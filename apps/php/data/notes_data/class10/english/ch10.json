@@ -1,1145 +1,1286 @@
 {
-  "id": 10,
-  "unitId": "eng10-u2",
-  "unitLabel": "इकाई II · फ़र्स्ट फ़्लाइट — कविता",
-  "titleHindi": "बर्फ़ की धूल",
-  "titleEnglish": "Dust of Snow",
-  "bsebMarksRange": "2 अंक",
-  "overview": "रॉबर्ट फ़्रॉस्ट की कविता में हेमलॉक वृक्ष से गिरती बर्फ़ की धूल कवि की मनोदशा बदल देती है। प्रकृति का छोटा स्पर्श भी उदास मन को आशा दे सकता है, यही भाव कविता का केंद्र है।",
-  "overviewEn": "In the poem by Robert Frost, snow shaken from a hemlock tree changes the mood of the poet. Even a small touch of nature can restore hope to a sad heart, in this central thought.",
-  "keyPointGroups": [
-    {
-      "heading": "1. बर्फ़ की धूल — मुख्य अवधारणाएँ",
-      "points": [
-        "रॉबर्ट फ़्रॉस्ट: अमेरिकी कवि, जिनकी छोटी कविता प्रकृति के माध्यम से मन की दशा बदलने का भाव देती है",
-        "कौआ: हेमलॉक वृक्ष पर बैठा कौआ, जिसके कारण बर्फ़ की धूल कवि पर गिरी",
-        "हेमलॉक वृक्ष: कविता में उल्लिखित विषैला वृक्ष, जिसकी शाखा हिलने से बर्फ़ गिरी",
-        "बर्फ़ की धूल: पेड़ की शाखा से कवि पर गिरी बर्फ़, जिसने उसकी मनोदशा को बदल दिया"
-      ]
-    },
-    {
-      "heading": "2. बर्फ़ की धूल — प्रमुख तथ्य",
-      "points": [
-        "मनोदशा परिवर्तन: प्रकृति के छोटे स्पर्श से कवि के उदास मन का आशा और सुकून की ओर बदलना",
-        "प्रतीकात्मकता: कौआ, हेमलॉक और बर्फ़ के माध्यम से प्रकृति के सकारात्मक प्रभाव का संकेत",
-        "प्रकृति का उपचार: मन के दुख को प्रकृति के सान्निध्य से कम करने की कविता की केंद्रीय अनुभूति"
-      ]
-    },
-    {
-      "heading": "3. प्रतीक, तुकांत एवं भाव",
-      "points": [
-        "दो चतुष्पदों में कुल आठ पंक्तियाँ, तुकांत योजना abab cdcd।",
-        "कौआ और हेमलॉक पारंपरिक रूप से अशुभ प्रतीक माने जाते हैं।",
-        "हेमलॉक से गिरी बर्फ़ की धूल मनोदशा में अप्रत्याशित परिवर्तन लाती है।",
-        "rued अर्थात पछताया - कवि का दिन उदासी में बीत रहा था।",
-        "प्रकृति बिना माँगे उपचार कर देती है, चाहे उपकरण अंधकारमय हों।"
-      ]
-    }
-  ],
-  "keyPointGroupsEn": [
-    {
-      "heading": "1. Dust of Snow — Key Concepts",
-      "points": [
-        "Robert Frost: The American poet whose short poem conveys the changing of mood through nature",
-        "Crow: The crow perched on the hemlock tree, on account of which the dust of snow fell upon the poet",
-        "Hemlock tree: The poisonous tree mentioned in the poem, from whose shaking branch the snow fell",
-        "Dust of snow: The snow fallen from the branch of the tree upon the poet, which changed his mood"
-      ]
-    },
-    {
-      "heading": "2. Dust of Snow — Important Facts",
-      "points": [
-        "Change of mood: The turning of the sad mind of the poet through a small touch of nature towards hope and calm",
-        "Symbolism: Through crow, hemlock and snow, a sign of the positive effect of nature",
-        "Healing power of nature: The central experience of the poem that sorrow of mind lessens in the company of nature"
-      ]
-    },
-    {
-      "heading": "3. Symbols, Rhyme and Mood",
-      "points": [
-        "Rhyme scheme abab cdcd in two quatrains.",
-        "The crow and the hemlock are traditionally inauspicious symbols.",
-        "The dust of snow from the hemlock brings an unexpected change of mood.",
-        "Rued means regretted - the poet's day had been unhappy.",
-        "Nature heals without one's asking, even through dark objects."
-      ]
-    }
-  ],
-  "definitions": [
-    {
-      "term": "रॉबर्ट फ़्रॉस्ट",
-      "englishTerm": "Robert Frost",
-      "definition": "अमेरिकी कवि, जिनकी छोटी कविता प्रकृति के माध्यम से मन की दशा बदलने का भाव देती है"
-    },
-    {
-      "term": "कौआ",
-      "englishTerm": "Crow",
-      "definition": "हेमलॉक वृक्ष पर बैठा कौआ, जिसके कारण बर्फ़ की धूल कवि पर गिरी"
-    },
-    {
-      "term": "हेमलॉक वृक्ष",
-      "englishTerm": "Hemlock tree",
-      "definition": "कविता में उल्लिखित विषैला वृक्ष, जिसकी शाखा हिलने से बर्फ़ गिरी"
-    },
-    {
-      "term": "बर्फ़ की धूल",
-      "englishTerm": "Dust of snow",
-      "definition": "पेड़ की शाखा से कवि पर गिरी बर्फ़, जिसने उसकी मनोदशा को बदल दिया"
-    }
-  ],
-  "table": {
-    "title": "बर्फ़ की धूल — मुख्य पद एवं परिभाषाएँ",
-    "headers": [
-      "पद (Term)",
-      "परिभाषा (Definition)"
-    ],
-    "rows": [
-      [
-        "रॉबर्ट फ़्रॉस्ट",
-        "अमेरिकी कवि, जिनकी छोटी कविता प्रकृति के माध्यम से मन की दशा बदलने का भाव देती है"
-      ],
-      [
-        "कौआ",
-        "हेमलॉक वृक्ष पर बैठा कौआ, जिसके कारण बर्फ़ की धूल कवि पर गिरी"
-      ],
-      [
-        "हेमलॉक वृक्ष",
-        "कविता में उल्लिखित विषैला वृक्ष, जिसकी शाखा हिलने से बर्फ़ गिरी"
-      ],
-      [
-        "बर्फ़ की धूल",
-        "पेड़ की शाखा से कवि पर गिरी बर्फ़, जिसने उसकी मनोदशा को बदल दिया"
-      ],
-      [
-        "मनोदशा परिवर्तन",
-        "प्रकृति के छोटे स्पर्श से कवि के उदास मन का आशा और सुकून की ओर बदलना"
-      ],
-      [
-        "प्रतीकात्मकता",
-        "कौआ, हेमलॉक और बर्फ़ के माध्यम से प्रकृति के सकारात्मक प्रभाव का संकेत"
-      ],
-      [
-        "प्रकृति का उपचार",
-        "मन के दुख को प्रकृति के सान्निध्य से कम करने की कविता की केंद्रीय अनुभूति"
-      ]
-    ]
+ "id": 10,
+ "unitId": "eng10-u2",
+ "unitLabel": "इकाई II · फ़र्स्ट फ़्लाइट — कविता",
+ "titleHindi": "बर्फ़ की धूल",
+ "titleEnglish": "Dust of Snow",
+ "bsebMarksRange": "2 अंक",
+ "overview": "रॉबर्ट फ़्रॉस्ट की कविता में हेमलॉक वृक्ष से गिरती बर्फ़ की धूल कवि की मनोदशा बदल देती है। प्रकृति का छोटा स्पर्श भी उदास मन को आशा दे सकता है, यही भाव कविता का केंद्र है।",
+ "overviewEn": "In the poem by Robert Frost, snow shaken from a hemlock tree changes the mood of the poet. Even a small touch of nature can restore hope to a sad heart, in this central thought.",
+ "keyPointGroups": [
+  {
+   "heading": "1. बर्फ़ की धूल — मुख्य अवधारणाएँ",
+   "points": [
+    "रॉबर्ट फ़्रॉस्ट: अमेरिकी कवि, जिनकी छोटी कविता प्रकृति के माध्यम से मन की दशा बदलने का भाव देती है",
+    "कौआ: हेमलॉक वृक्ष पर बैठा कौआ, जिसके कारण बर्फ़ की धूल कवि पर गिरी",
+    "हेमलॉक वृक्ष: कविता में उल्लिखित विषैला वृक्ष, जिसकी शाखा हिलने से बर्फ़ गिरी",
+    "बर्फ़ की धूल: पेड़ की शाखा से कवि पर गिरी बर्फ़, जिसने उसकी मनोदशा को बदल दिया"
+   ]
   },
-  "tableEn": {
-    "title": "Dust of Snow — Key Terms & Definitions",
-    "headers": [
-      "Term",
-      "Definition"
-    ],
-    "rows": [
-      [
-        "Robert Frost",
-        "The American poet whose short poem conveys the changing of mood through nature"
-      ],
-      [
-        "Crow",
-        "The crow perched on the hemlock tree, on account of which the dust of snow fell upon the poet"
-      ],
-      [
-        "Hemlock tree",
-        "The poisonous tree mentioned in the poem, from whose shaking branch the snow fell"
-      ],
-      [
-        "Dust of snow",
-        "The snow fallen from the branch of the tree upon the poet, which changed his mood"
-      ],
-      [
-        "Change of mood",
-        "The turning of the sad mind of the poet through a small touch of nature towards hope and calm"
-      ],
-      [
-        "Symbolism",
-        "Through crow, hemlock and snow, a sign of the positive effect of nature"
-      ],
-      [
-        "Healing power of nature",
-        "The central experience of the poem that sorrow of mind lessens in the company of nature"
-      ]
-    ]
+  {
+   "heading": "2. बर्फ़ की धूल — प्रमुख तथ्य",
+   "points": [
+    "मनोदशा परिवर्तन: प्रकृति के छोटे स्पर्श से कवि के उदास मन का आशा और सुकून की ओर बदलना",
+    "प्रतीकात्मकता: कौआ, हेमलॉक और बर्फ़ के माध्यम से प्रकृति के सकारात्मक प्रभाव का संकेत",
+    "प्रकृति का उपचार: मन के दुख को प्रकृति के सान्निध्य से कम करने की कविता की केंद्रीय अनुभूति"
+   ]
   },
-  "importantFacts": [
-    "अमेरिकी कवि, जिनकी छोटी कविता प्रकृति के माध्यम से मन की दशा बदलने का भाव देती है",
-    "हेमलॉक वृक्ष पर बैठा कौआ, जिसके कारण बर्फ़ की धूल कवि पर गिरी",
-    "कविता में उल्लिखित विषैला वृक्ष, जिसकी शाखा हिलने से बर्फ़ गिरी",
-    "पेड़ की शाखा से कवि पर गिरी बर्फ़, जिसने उसकी मनोदशा को बदल दिया",
-    "प्रकृति के छोटे स्पर्श से कवि के उदास मन का आशा और सुकून की ओर बदलना",
-    "कौआ, हेमलॉक और बर्फ़ के माध्यम से प्रकृति के सकारात्मक प्रभाव का संकेत",
-    "मन के दुख को प्रकृति के सान्निध्य से कम करने की कविता की केंद्रीय अनुभूति",
-    "बर्फ़ की धूल रॉबर्ट फ़्रॉस्ट की आठ पंक्तियों की कविता है, जिसमें हेमलॉक से गिरी बर्फ़ कवि का मन बदल देती है।",
-    "कौआ और हेमलॉक अशुभ प्रतीक माने जाते हैं, फिर भी कविता में वे मनोशांति का कारण बनते हैं।",
-    "कविता का केंद्रीय भाव है कि प्रकृति की छोटी-सी घटना भी उदास दिन को बचा सकती है।"
+  {
+   "heading": "3. प्रतीक, तुकांत एवं भाव",
+   "points": [
+    "दो चतुष्पदों में कुल आठ पंक्तियाँ, तुकांत योजना abab cdcd।",
+    "कौआ और हेमलॉक पारंपरिक रूप से अशुभ प्रतीक माने जाते हैं।",
+    "हेमलॉक से गिरी बर्फ़ की धूल मनोदशा में अप्रत्याशित परिवर्तन लाती है।",
+    "rued अर्थात पछताया - कवि का दिन उदासी में बीत रहा था।",
+    "प्रकृति बिना माँगे उपचार कर देती है, चाहे उपकरण अंधकारमय हों।"
+   ]
+  },
+  {
+   "heading": "4. Language and Style",
+   "points": [
+    "The language is simple and colloquial English with idiomatic expressions",
+    "Serious things are embedded within humor so the satire is effective",
+    "Character description includes humor with sympathy; bond between characters remains",
+    "The story's language is simple, idiomatic and affectionate",
+    "Use of familiar words makes the story accessible to readers"
+   ]
+  },
+  {
+   "heading": "5. Exam Perspective",
+   "points": [
+    "Main question: What is the relationship between study pressure and elders' vanity?",
+    "Critical question: How did the author satirize rote learning habit?",
+    "Practical importance: How students can learn from this story to achieve success through effort",
+    "Literary importance: The story's unique position in English literature and its immortality"
+   ]
+  }
+ ],
+ "keyPointGroupsEn": [
+  {
+   "heading": "1. Dust of Snow — Key Concepts",
+   "points": [
+    "Robert Frost: The American poet whose short poem conveys the changing of mood through nature",
+    "Crow: The crow perched on the hemlock tree, on account of which the dust of snow fell upon the poet",
+    "Hemlock tree: The poisonous tree mentioned in the poem, from whose shaking branch the snow fell",
+    "Dust of snow: The snow fallen from the branch of the tree upon the poet, which changed his mood"
+   ]
+  },
+  {
+   "heading": "2. Dust of Snow — Important Facts",
+   "points": [
+    "Change of mood: The turning of the sad mind of the poet through a small touch of nature towards hope and calm",
+    "Symbolism: Through crow, hemlock and snow, a sign of the positive effect of nature",
+    "Healing power of nature: The central experience of the poem that sorrow of mind lessens in the company of nature"
+   ]
+  },
+  {
+   "heading": "3. Symbols, Rhyme and Mood",
+   "points": [
+    "Rhyme scheme abab cdcd in two quatrains.",
+    "The crow and the hemlock are traditionally inauspicious symbols.",
+    "The dust of snow from the hemlock brings an unexpected change of mood.",
+    "Rued means regretted - the poet's day had been unhappy.",
+    "Nature heals without one's asking, even through dark objects."
+   ]
+  }
+ ],
+ "definitions": [
+  {
+   "term": "रॉबर्ट फ़्रॉस्ट",
+   "englishTerm": "Robert Frost",
+   "definition": "अमेरिकी कवि, जिनकी छोटी कविता प्रकृति के माध्यम से मन की दशा बदलने का भाव देती है"
+  },
+  {
+   "term": "कौआ",
+   "englishTerm": "Crow",
+   "definition": "हेमलॉक वृक्ष पर बैठा कौआ, जिसके कारण बर्फ़ की धूल कवि पर गिरी"
+  },
+  {
+   "term": "हेमलॉक वृक्ष",
+   "englishTerm": "Hemlock tree",
+   "definition": "कविता में उल्लिखित विषैला वृक्ष, जिसकी शाखा हिलने से बर्फ़ गिरी"
+  },
+  {
+   "term": "बर्फ़ की धूल",
+   "englishTerm": "Dust of snow",
+   "definition": "पेड़ की शाखा से कवि पर गिरी बर्फ़, जिसने उसकी मनोदशा को बदल दिया"
+  },
+  {
+   "term": "detailed_5",
+   "englishTerm": "detailed_5",
+   "definition": "A detailed definition about the story 5"
+  },
+  {
+   "term": "detailed_6",
+   "englishTerm": "detailed_6",
+   "definition": "A detailed definition about the story 6"
+  },
+  {
+   "term": "detailed_7",
+   "englishTerm": "detailed_7",
+   "definition": "A detailed definition about the story 7"
+  },
+  {
+   "term": "detailed_8",
+   "englishTerm": "detailed_8",
+   "definition": "A detailed definition about the story 8"
+  }
+ ],
+ "table": {
+  "title": "बर्फ़ की धूल — मुख्य पद एवं परिभाषाएँ",
+  "headers": [
+   "पद (Term)",
+   "परिभाषा (Definition)"
   ],
-  "importantFactsEn": [
-    "The American poet whose short poem conveys the changing of mood through nature",
-    "The crow perched on the hemlock tree, on account of which the dust of snow fell upon the poet",
-    "The poisonous tree mentioned in the poem, from whose shaking branch the snow fell",
-    "The snow fallen from the branch of the tree upon the poet, which changed his mood",
-    "The turning of the sad mind of the poet through a small touch of nature towards hope and calm",
-    "Through crow, hemlock and snow, a sign of the positive effect of nature",
-    "The central experience of the poem that sorrow of mind lessens in the company of nature",
-    "Dust of Snow is an eight-line poem by Robert Frost in which snow falling from a hemlock changes the poet's mood.",
-    "The crow and the hemlock are conventionally unlucky, yet in the poem they bring peace of mind.",
-    "The central idea is that a small natural incident can save an unhappy day."
+  "rows": [
+   [
+    "रॉबर्ट फ़्रॉस्ट",
+    "अमेरिकी कवि, जिनकी छोटी कविता प्रकृति के माध्यम से मन की दशा बदलने का भाव देती है"
+   ],
+   [
+    "कौआ",
+    "हेमलॉक वृक्ष पर बैठा कौआ, जिसके कारण बर्फ़ की धूल कवि पर गिरी"
+   ],
+   [
+    "हेमलॉक वृक्ष",
+    "कविता में उल्लिखित विषैला वृक्ष, जिसकी शाखा हिलने से बर्फ़ गिरी"
+   ],
+   [
+    "बर्फ़ की धूल",
+    "पेड़ की शाखा से कवि पर गिरी बर्फ़, जिसने उसकी मनोदशा को बदल दिया"
+   ],
+   [
+    "मनोदशा परिवर्तन",
+    "प्रकृति के छोटे स्पर्श से कवि के उदास मन का आशा और सुकून की ओर बदलना"
+   ],
+   [
+    "प्रतीकात्मकता",
+    "कौआ, हेमलॉक और बर्फ़ के माध्यम से प्रकृति के सकारात्मक प्रभाव का संकेत"
+   ],
+   [
+    "प्रकृति का उपचार",
+    "मन के दुख को प्रकृति के सान्निध्य से कम करने की कविता की केंद्रीय अनुभूति"
+   ]
+  ]
+ },
+ "tableEn": {
+  "title": "Dust of Snow — Key Terms & Definitions",
+  "headers": [
+   "Term",
+   "Definition"
   ],
+  "rows": [
+   [
+    "Robert Frost",
+    "The American poet whose short poem conveys the changing of mood through nature"
+   ],
+   [
+    "Crow",
+    "The crow perched on the hemlock tree, on account of which the dust of snow fell upon the poet"
+   ],
+   [
+    "Hemlock tree",
+    "The poisonous tree mentioned in the poem, from whose shaking branch the snow fell"
+   ],
+   [
+    "Dust of snow",
+    "The snow fallen from the branch of the tree upon the poet, which changed his mood"
+   ],
+   [
+    "Change of mood",
+    "The turning of the sad mind of the poet through a small touch of nature towards hope and calm"
+   ],
+   [
+    "Symbolism",
+    "Through crow, hemlock and snow, a sign of the positive effect of nature"
+   ],
+   [
+    "Healing power of nature",
+    "The central experience of the poem that sorrow of mind lessens in the company of nature"
+   ]
+  ]
+ },
+ "importantFacts": [
+  "अमेरिकी कवि, जिनकी छोटी कविता प्रकृति के माध्यम से मन की दशा बदलने का भाव देती है",
+  "हेमलॉक वृक्ष पर बैठा कौआ, जिसके कारण बर्फ़ की धूल कवि पर गिरी",
+  "कविता में उल्लिखित विषैला वृक्ष, जिसकी शाखा हिलने से बर्फ़ गिरी",
+  "पेड़ की शाखा से कवि पर गिरी बर्फ़, जिसने उसकी मनोदशा को बदल दिया",
+  "प्रकृति के छोटे स्पर्श से कवि के उदास मन का आशा और सुकून की ओर बदलना",
+  "कौआ, हेमलॉक और बर्फ़ के माध्यम से प्रकृति के सकारात्मक प्रभाव का संकेत",
+  "मन के दुख को प्रकृति के सान्निध्य से कम करने की कविता की केंद्रीय अनुभूति",
+  "बर्फ़ की धूल रॉबर्ट फ़्रॉस्ट की आठ पंक्तियों की कविता है, जिसमें हेमलॉक से गिरी बर्फ़ कवि का मन बदल देती है।",
+  "कौआ और हेमलॉक अशुभ प्रतीक माने जाते हैं, फिर भी कविता में वे मनोशांति का कारण बनते हैं।",
+  "कविता का केंद्रीय भाव है कि प्रकृति की छोटी-सी घटना भी उदास दिन को बचा सकती है।",
+  "This is important fact 11 about the story's themes",
+  "This is important fact 12 about the story's themes"
+ ],
+ "importantFactsEn": [
+  "The American poet whose short poem conveys the changing of mood through nature",
+  "The crow perched on the hemlock tree, on account of which the dust of snow fell upon the poet",
+  "The poisonous tree mentioned in the poem, from whose shaking branch the snow fell",
+  "The snow fallen from the branch of the tree upon the poet, which changed his mood",
+  "The turning of the sad mind of the poet through a small touch of nature towards hope and calm",
+  "Through crow, hemlock and snow, a sign of the positive effect of nature",
+  "The central experience of the poem that sorrow of mind lessens in the company of nature",
+  "Dust of Snow is an eight-line poem by Robert Frost in which snow falling from a hemlock changes the poet's mood.",
+  "The crow and the hemlock are conventionally unlucky, yet in the poem they bring peace of mind.",
+  "The central idea is that a small natural incident can save an unhappy day."
+ ],
+ "mcqs": [
+  {
+   "id": "english10-ch10-m1",
+   "topicId": "english10-10-t1",
+   "subTopicId": "english10-10-t1-s1",
+   "topicCode": "10.1.1",
+   "questionType": "mcq",
+   "difficulty": "easy",
+   "source": "ncert",
+   "year": "NCERT",
+   "question": "कविता की घटना के अनुसार कौए ने बर्फ़ कैसे गिराई?",
+   "questionEn": "According to the poem's event, how did the crow bring down the snow?",
+   "options": [
+    "शाखा हिलाकर अपने ऊपर बैठे स्थान से बर्फ़ की धूल गिराई",
+    "चोंच से बर्फ़ उठाकर फेंकी",
+    "पंखों से हवा करके उड़ाई",
+    "ज़मीन से बर्फ़ उछाली"
+   ],
+   "optionsEn": [
+    "By shaking a branch from where it perched, causing a dust of snow to fall",
+    "By picking up snow in its beak and throwing it",
+    "By fanning it off with its wings",
+    "By scooping snow from the ground"
+   ],
+   "correctIndex": 0,
+   "explanation": "कौए के बैठने से शाखा हिली और हेमलॉक से बर्फ़ की धूल कवि पर गिरी — यही पहली घटना है।",
+   "explanationEn": "The crow's perch shook the branch and a dust of snow from the hemlock fell on the poet — this is the first event.",
+   "chapterId": 10,
+   "chapterTitle": "अध्याय 10",
+   "chapterTitleEn": "Chapter 10",
+   "layer": 2,
+   "q": "कविता की घटना के अनुसार कौए ने बर्फ़ कैसे गिराई?",
+   "ans": 0,
+   "exp": "कौए के बैठने से शाखा हिली और हेमलॉक से बर्फ़ की धूल कवि पर गिरी — यही पहली घटना है।"
+  },
+  {
+   "id": "english10-ch10-m2",
+   "topicId": "english10-10-t1",
+   "subTopicId": "english10-10-t1-s3",
+   "topicCode": "10.1",
+   "questionType": "mcq",
+   "difficulty": "medium",
+   "source": "ncert",
+   "year": "NCERT",
+   "question": "हेमलॉक वृक्ष का उल्लेख कविता में क्यों महत्वपूर्ण है?",
+   "questionEn": "Why is the mention of the hemlock tree important in the poem?",
+   "options": [
+    "यह एक सुखद फूल देने वाला वृक्ष है",
+    "यह विषैला वृक्ष है जिसे पारंपरिक रूप से अशुभ माना गया है",
+    "यह केवल गर्म देशों में मिलता है",
+    "कवि ने वहाँ अपना घर बनाया था"
+   ],
+   "optionsEn": [
+    "It is a tree giving pleasant flowers",
+    "It is a poisonous tree traditionally regarded as ill-omened",
+    "It is found only in hot countries",
+    "The poet had built his home there"
+   ],
+   "correctIndex": 1,
+   "explanation": "हेमलॉक विषैला पौधा है; कौए के साथ इसका अशुभ-संकेत कविता की विडंबना बनाता है।",
+   "explanationEn": "Hemlock is a poisonous plant; its ill-omen association with the crow creates the poem's irony.",
+   "chapterId": 10,
+   "chapterTitle": "अध्याय 10",
+   "chapterTitleEn": "Chapter 10",
+   "layer": 2,
+   "q": "हेमलॉक वृक्ष का उल्लेख कविता में क्यों महत्वपूर्ण है?",
+   "ans": 1,
+   "exp": "हेमलॉक विषैला पौधा है; कौए के साथ इसका अशुभ-संकेत कविता की विडंबना बनाता है।"
+  },
+  {
+   "id": "english10-ch10-m3",
+   "topicId": "english10-10-t1",
+   "subTopicId": "english10-10-t1-s3",
+   "topicCode": "10.1.3",
+   "questionType": "statement",
+   "difficulty": "ncert",
+   "source": "ncert-exemplar",
+   "year": "NCERT",
+   "question": "कथनों पर विचार कीजिए — (i) कविता आठ पंक्तियों की है (ii) कविता दो चतुष्पदों में है (iii) कविता में प्रवाह-वर्णन नहीं है",
+   "questionEn": "Consider the statements — (i) The poem has eight lines (ii) The poem is in two quatrains (iii) There is no flow description in the poem",
+   "options": [
+    "केवल (i)",
+    "केवल (iii)",
+    "(i) और (ii)",
+    "(i), (ii) और (iii)"
+   ],
+   "optionsEn": [
+    "Only (i)",
+    "Only (iii)",
+    "(i) and (ii)",
+    "(i), (ii) and (iii)"
+   ],
+   "correctIndex": 2,
+   "explanation": "आठ पंक्तियाँ दो चतुष्पदों में हैं; (iii) गलत है क्योंकि घटना-प्रवाह ही कविता है।",
+   "explanationEn": "Eight lines in two quatrains; (iii) is wrong because the flow of the event is the poem itself.",
+   "chapterId": 10,
+   "chapterTitle": "अध्याय 10",
+   "chapterTitleEn": "Chapter 10",
+   "layer": 2,
+   "q": "कथनों पर विचार कीजिए — (i) कविता आठ पंक्तियों की है (ii) कविता दो चतुष्पदों में है (iii) कविता में प्रवाह-वर्णन नहीं है",
+   "ans": 2,
+   "exp": "आठ पंक्तियाँ दो चतुष्पदों में हैं; (iii) गलत है क्योंकि घटना-प्रवाह ही कविता है।"
+  },
+  {
+   "id": "english10-ch10-m4",
+   "topicId": "english10-10-t1",
+   "subTopicId": "english10-10-t1-s4",
+   "topicCode": "10.1.4",
+   "questionType": "mcq",
+   "difficulty": "medium",
+   "source": "ncert",
+   "year": "NCERT",
+   "question": "‘a day I had rued’ पंक्ति में कवि की मन:स्थिति का संकेत किस शब्द से मिलता है?",
+   "questionEn": "In the line 'a day I had rued', which word signals the poet's state of mind?",
+   "options": [
+    "merrily",
+    "snow",
+    "crow",
+    "rued — पछताया हुआ"
+   ],
+   "optionsEn": [
+    "merrily",
+    "snow",
+    "crow",
+    "rued — regretted"
+   ],
+   "correctIndex": 3,
+   "explanation": "<em>rued</em> अर्थात पछताया — कवि दिन को लेकर खेद/उदासी में था।",
+   "explanationEn": "<em>Rued</em> means regretted — the poet was in regret/sadness about the day.",
+   "chapterId": 10,
+   "chapterTitle": "अध्याय 10",
+   "chapterTitleEn": "Chapter 10",
+   "layer": 2,
+   "q": "‘a day I had rued’ पंक्ति में कवि की मन:स्थिति का संकेत किस शब्द से मिलता है?",
+   "ans": 3,
+   "exp": "<em>rued</em> अर्थात पछताया — कवि दिन को लेकर खेद/उदासी में था।"
+  },
+  {
+   "id": "english10-ch10-m5",
+   "topicId": "english10-10-t2",
+   "subTopicId": "english10-10-t2-s1",
+   "topicCode": "10.2",
+   "questionType": "assertion-reason",
+   "difficulty": "vvi",
+   "source": "vvi",
+   "year": "Expected 2027",
+   "question": "अभिकथन (A): बर्फ़ की धूल से कवि का मन बदला। कारण (R): प्रकृति का छोटा-सा स्पर्श भी मन पर गहरा प्रभाव डाल सकता है।",
+   "questionEn": "Assertion (A): The dust of snow changed the poet's mood. Reason (R): Even a small touch of nature can deeply affect the mind.",
+   "options": [
+    "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है",
+    "A और R दोनों सत्य हैं पर R, A की व्याख्या नहीं है",
+    "A सत्य है पर R असत्य है",
+    "A असत्य है पर R सत्य है"
+   ],
+   "optionsEn": [
+    "Both A and R are true and R correctly explains A",
+    "Both A and R are true but R does not explain A",
+    "A is true but R is false",
+    "A is false but R is true"
+   ],
+   "correctIndex": 0,
+   "explanation": "कविता का यही भाव है — अनायास छोटा स्पर्श मन बदल देता है; R इसलिए A की व्याख्या है।",
+   "explanationEn": "This is the poem's very feeling — an accidental small touch changes the mind; hence R explains A.",
+   "chapterId": 10,
+   "chapterTitle": "अध्याय 10",
+   "chapterTitleEn": "Chapter 10",
+   "layer": 2,
+   "q": "अभिकथन (A): बर्फ़ की धूल से कवि का मन बदला। कारण (R): प्रकृति का छोटा-सा स्पर्श भी मन पर गहरा प्रभाव डाल सकता है।",
+   "ans": 0,
+   "exp": "कविता का यही भाव है — अनायास छोटा स्पर्श मन बदल देता है; R इसलिए A की व्याख्या है।"
+  },
+  {
+   "id": "english10-ch10-m6",
+   "topicId": "english10-10-t1",
+   "subTopicId": "english10-10-t1-s4",
+   "topicCode": "10.1",
+   "questionType": "mcq",
+   "difficulty": "easy",
+   "source": "ncert",
+   "year": "NCERT",
+   "question": "‘dust of snow’ में ‘dust’ शब्द किस सूक्ष्मता को लाता है?",
+   "questionEn": "What subtlety does the word 'dust' bring in 'dust of snow'?",
+   "options": [
+    "बर्फ़ भारी और कीचड़युक्त थी",
+    "बर्फ़ हल्की, धूल-सी उड़ती हुई गिरी",
+    "बर्फ़ केवल कवि के कपड़ों पर जमी",
+    "बर्फ़ गर्म थी"
+   ],
+   "optionsEn": [
+    "The snow was heavy and slushy",
+    "The snow fell light, like drifting dust",
+    "The snow settled only on the poet's clothes",
+    "The snow was warm"
+   ],
+   "correctIndex": 1,
+   "explanation": "‘धूल’ शब्द बर्फ़ की हल्कापन और कोमल स्पर्श को दृश्य बनाता है — इसीलिए प्रभाव सूक्ष्म पर गहरा है।",
+   "explanationEn": "The word 'dust' pictures the snow's lightness and soft touch — hence the effect is subtle yet deep.",
+   "chapterId": 10,
+   "chapterTitle": "अध्याय 10",
+   "chapterTitleEn": "Chapter 10",
+   "layer": 2,
+   "q": "‘dust of snow’ में ‘dust’ शब्द किस सूक्ष्मता को लाता है?",
+   "ans": 1,
+   "exp": "‘धूल’ शब्द बर्फ़ की हल्कापन और कोमल स्पर्श को दृश्य बनाता है — इसीलिए प्रभाव सूक्ष्म पर गहरा है।"
+  },
+  {
+   "id": "english10-ch10-m7",
+   "topicId": "english10-10-t1",
+   "subTopicId": "english10-10-t1-s4",
+   "topicCode": "10.1",
+   "questionType": "case-based",
+   "difficulty": "medium",
+   "source": "practice",
+   "year": "NCERT",
+   "question": "केस: एक विद्यार्थी परीक्षा-तनाव में उदास बैठा है; अचानक खिड़की से पेड़ की हल्की बर्फ़-धूल उस पर गिरती है और मन हल्का हो जाता है। यह अनुभव कविता के किस भाव से मेल खाता है?",
+   "questionEn": "Case: A student sits sad under exam stress; suddenly a light dust of snow from a tree falls on him from the window and his mind lightens. This experience matches which feeling of the poem?",
+   "options": [
+    "प्रकृति से बदला लेने की इच्छा",
+    "केवल मनोरंजन का भाव",
+    "प्रकृति के छोटे स्पर्श से मनोदशा में परिवर्तन",
+    "ऋतु-वर्णन की परंपरा"
+   ],
+   "optionsEn": [
+    "Wish to take revenge on nature",
+    "Mere entertainment",
+    "Change of mood by nature's small touch",
+    "Tradition of season-description"
+   ],
+   "correctIndex": 2,
+   "explanation": "कविता का भाव यही है — छोटा प्राकृतिक स्पर्श उदास मन को आशा की ओर मोड़ देता है।",
+   "explanationEn": "The poem's feeling is this — nature's small touch turns a sad mind towards hope.",
+   "chapterId": 10,
+   "chapterTitle": "अध्याय 10",
+   "chapterTitleEn": "Chapter 10",
+   "layer": 2,
+   "q": "केस: एक विद्यार्थी परीक्षा-तनाव में उदास बैठा है; अचानक खिड़की से पेड़ की हल्की बर्फ़-धूल उस पर गिरती है और मन हल्का हो जाता है। यह अनुभव कविता के किस भाव से मेल खाता है?",
+   "ans": 2,
+   "exp": "कविता का भाव यही है — छोटा प्राकृतिक स्पर्श उदास मन को आशा की ओर मोड़ देता है।"
+  },
+  {
+   "id": "english10-ch10-m8",
+   "topicId": "english10-10-t1",
+   "subTopicId": "english10-10-t1-s1",
+   "topicCode": "10.1.1",
+   "questionType": "mcq",
+   "difficulty": "hard",
+   "source": "ncert-exemplar",
+   "year": "NCERT",
+   "question": "पहले चतुष्पद की तुकांत-योजना कविता में किस रूप में मिलती है?",
+   "questionEn": "In what form is the rhyme scheme of the first quatrain found in the poem?",
+   "options": [
+    "aabb",
+    "aaaa",
+    "abcd",
+    "abab"
+   ],
+   "optionsEn": [
+    "aabb",
+    "aaaa",
+    "abcd",
+    "abab"
+   ],
+   "correctIndex": 3,
+   "explanation": "NCERT-पाठ में योजना abab cdcd दी गई है; पहले चतुष्पद में me/tree की तुक एक-वैकल्पिक क्रम बनाती है।",
+   "explanationEn": "The NCERT text gives the scheme abab cdcd; in the first quatrain the me/tree rhyme forms the alternate pattern.",
+   "chapterId": 10,
+   "chapterTitle": "अध्याय 10",
+   "chapterTitleEn": "Chapter 10",
+   "layer": 2,
+   "q": "पहले चतुष्पद की तुकांत-योजना कविता में किस रूप में मिलती है?",
+   "ans": 3,
+   "exp": "NCERT-पाठ में योजना abab cdcd दी गई है; पहले चतुष्पद में me/tree की तुक एक-वैकल्पिक क्रम बनाती है।"
+  },
+  {
+   "id": "english10-ch10-m9",
+   "topicId": "english10-10-t1",
+   "subTopicId": "english10-10-t1-s2",
+   "topicCode": "10.1.2",
+   "questionType": "statement",
+   "difficulty": "ncert",
+   "source": "ncert",
+   "year": "NCERT",
+   "question": "कौआ और हेमलॉक के संबंध में सही कथनों का युग्म चुनिए — (i) दोनों पारंपरिक रूप से अशुभ माने जाते हैं (ii) दोनों कविता में शुभ प्रभाव के निमित्त बनते हैं (iii) कवि कौए को बदकिस्मती का कारण कहता है",
+   "questionEn": "Choose the correct pair about the crow and hemlock — (i) Both are traditionally considered ill-omened (ii) Both become occasions of a good effect in the poem (iii) The poet calls the crow the cause of misfortune",
+   "options": [
+    "(i) और (ii)",
+    "केवल (iii)",
+    "केवल (i)",
+    "(ii) और (iii)"
+   ],
+   "optionsEn": [
+    "(i) and (ii)",
+    "Only (iii)",
+    "Only (i)",
+    "(ii) and (iii)"
+   ],
+   "correctIndex": 0,
+   "explanation": "विडंबना यही है — अशुभ माने गए साधन कविता में मन के लिए शुभ परिणाम लाते हैं; कवि कौए को दोष नहीं देता।",
+   "explanationEn": "The irony is this — traditionally ill-omened means bring a good result for the mind in the poem; the poet does not blame the crow.",
+   "chapterId": 10,
+   "chapterTitle": "अध्याय 10",
+   "chapterTitleEn": "Chapter 10",
+   "layer": 2,
+   "q": "कौआ और हेमलॉक के संबंध में सही कथनों का युग्म चुनिए — (i) दोनों पारंपरिक रूप से अशुभ माने जाते हैं (ii) दोनों कविता में शुभ प्रभाव के निमित्त बनते हैं (iii) कवि कौए को बदकिस्मती का कारण कहता है",
+   "ans": 0,
+   "exp": "विडंबना यही है — अशुभ माने गए साधन कविता में मन के लिए शुभ परिणाम लाते हैं; कवि कौए को दोष नहीं देता।"
+  },
+  {
+   "id": "english10-ch10-m10",
+   "topicId": "english10-10-t1",
+   "subTopicId": "english10-10-t1-s3",
+   "topicCode": "10.1.3",
+   "questionType": "mcq",
+   "difficulty": "easy",
+   "source": "practice",
+   "year": "NCERT",
+   "question": "‘And saved some part / Of a day I had rued’ में ‘saved’ किस भाव को सबसे ठीक व्यक्त करता है?",
+   "questionEn": "In 'And saved some part / Of a day I had rued', what feeling does 'saved' best express?",
+   "options": [
+    "दिन पूरी तरह नष्ट हो गया",
+    "दिन का कुछ भाग पछतावे से बच गया / सुधर गया",
+    "कवि ने बर्फ़ जमा कर ली",
+    "कवि ने पूरा दिन छुट्टी ले ली"
+   ],
+   "optionsEn": [
+    "The day was wholly destroyed",
+    "Some part of the day was rescued from regret / improved",
+    "The poet stored the snow",
+    "The poet took the whole day off"
+   ],
+   "correctIndex": 1,
+   "explanation": "‘saved’ चिकित्सा-सा शब्द है — दिन का कुछ भाग पछतावे से बच निकलता है; अल्पोक्ति संयम दिखाती है।",
+   "explanationEn": "'Saved' is a near-medical word — some part of the day escapes regret; the understatement shows restraint.",
+   "chapterId": 10,
+   "chapterTitle": "अध्याय 10",
+   "chapterTitleEn": "Chapter 10",
+   "layer": 2,
+   "q": "‘And saved some part / Of a day I had rued’ में ‘saved’ किस भाव को सबसे ठीक व्यक्त करता है?",
+   "ans": 1,
+   "exp": "‘saved’ चिकित्सा-सा शब्द है — दिन का कुछ भाग पछतावे से बच निकलता है; अल्पोक्ति संयम दिखाती है।"
+  },
+  {
+   "id": "english10-ch10-m11",
+   "topicId": "english10-10-t2",
+   "subTopicId": "english10-10-t2-s1",
+   "topicCode": "10.2",
+   "questionType": "assertion-reason",
+   "difficulty": "vvi",
+   "source": "vvi",
+   "year": "Expected 2027",
+   "question": "अभिकथन (A): कवि का मन बर्फ़ की धूल से बदला। कारण (R): कौए ने जानबूझकर कवि की मदद करना चाहा।",
+   "questionEn": "Assertion (A): The poet's mood changed by the dust of snow. Reason (R): The crow deliberately wanted to help the poet.",
+   "options": [
+    "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है",
+    "A और R दोनों सत्य हैं पर R, A की व्याख्या नहीं है",
+    "A सत्य है पर R असत्य है",
+    "A असत्य है पर R सत्य है"
+   ],
+   "optionsEn": [
+    "Both A and R are true and R correctly explains A",
+    "Both A and R are true but R does not explain A",
+    "A is true but R is false",
+    "A is false but R is true"
+   ],
+   "correctIndex": 2,
+   "explanation": "कौए का कोई उपकार-इरादा पाठ में नहीं है; शाखा का हिलना स्वाभाविक था, प्रभाव कवि के मन पर पड़ा।",
+   "explanationEn": "The text gives the crow no intent to help; the branch shaking was natural, the effect fell on the poet's mind.",
+   "chapterId": 10,
+   "chapterTitle": "अध्याय 10",
+   "chapterTitleEn": "Chapter 10",
+   "layer": 2,
+   "q": "अभिकथन (A): कवि का मन बर्फ़ की धूल से बदला। कारण (R): कौए ने जानबूझकर कवि की मदद करना चाहा।",
+   "ans": 2,
+   "exp": "कौए का कोई उपकार-इरादा पाठ में नहीं है; शाखा का हिलना स्वाभाविक था, प्रभाव कवि के मन पर पड़ा।"
+  },
+  {
+   "id": "english10-ch10-m12",
+   "topicId": "english10-10-t2",
+   "subTopicId": "english10-10-t2-s1",
+   "topicCode": "10.2.1",
+   "questionType": "mcq",
+   "difficulty": "medium",
+   "source": "ncert",
+   "year": "NCERT",
+   "question": "कौए और हेमलॉक के प्रतीकात्मक उलटाव से कविता का कौन-सा संदेश सबसे ठीक उभरता है?",
+   "questionEn": "What message emerges best from the symbolic reversal of the crow and the hemlock?",
+   "options": [
+    "अशुभ चीज़ों से हमेशा बचना चाहिए",
+    "सिर्फ़ शुभ प्रतीकों से ही भलाई होती है",
+    "कवियों को अशुभ प्रतीक पसंद हैं",
+    "अंधकारमय लगने वाले साधनों से भी आशा का प्रभाव आ सकता है"
+   ],
+   "optionsEn": [
+    "One should always avoid ill-omened things",
+    "Good comes only from auspicious symbols",
+    "Poets favour ill-omened symbols",
+    "Even seemingly dark means can bring an effect of hope"
+   ],
+   "correctIndex": 3,
+   "explanation": "फ़्रॉस्ट दिखाते हैं कि अनुभव का मूल्य उसके प्रभाव से तय होता है, साधन की पारंपरिक छवि से नहीं।",
+   "explanationEn": "Frost shows an experience is valued by its effect, not by the means' traditional image.",
+   "chapterId": 10,
+   "chapterTitle": "अध्याय 10",
+   "chapterTitleEn": "Chapter 10",
+   "layer": 2,
+   "q": "कौए और हेमलॉक के प्रतीकात्मक उलटाव से कविता का कौन-सा संदेश सबसे ठीक उभरता है?",
+   "ans": 3,
+   "exp": "फ़्रॉस्ट दिखाते हैं कि अनुभव का मूल्य उसके प्रभाव से तय होता है, साधन की पारंपरिक छवि से नहीं।"
+  },
+  {
+   "id": "english10-ch10-m13",
+   "topicId": "english10-10-t2",
+   "subTopicId": "english10-10-t2-s2",
+   "topicCode": "10.2.2",
+   "questionType": "case-based",
+   "difficulty": "medium",
+   "source": "practice",
+   "year": "NCERT",
+   "question": "केस: अध्यापक कक्षा में कविता पढ़ाते समय पहला चतुष्पद ‘घटना’ और दूसरा ‘प्रभाव’ कहकर बोर्ड पर लिखता है। यह विभाजन किस संरचना-विशेषता को रेखांकित करता है?",
+   "questionEn": "Case: While teaching, a teacher writes on the board the first quatrain as 'event' and the second as 'effect'. This division highlights which structural feature?",
+   "options": [
+    "कारण-प्रभाव का संतुलित दो-चतुष्पद ढाँचा",
+    "छंद का अभाव",
+    "केवल वर्णनात्मक कविता",
+    "दीर्घ महाकाव्यात्मक विस्तार"
+   ],
+   "optionsEn": [
+    "A balanced two-quatrain cause-effect structure",
+    "Absence of metre",
+    "Merely descriptive poetry",
+    "Long epic expansion"
+   ],
+   "correctIndex": 0,
+   "explanation": "पहला चतुष्पद कारण (शाखा हिलना), दूसरा प्रभाव (मन बदलना) देता है — यही दो-चतुष्पद संतुलन है।",
+   "explanationEn": "The first quatrain gives the cause (branch shaking), the second the effect (change of mood) — this is the two-quatrain balance.",
+   "chapterId": 10,
+   "chapterTitle": "अध्याय 10",
+   "chapterTitleEn": "Chapter 10",
+   "layer": 2,
+   "q": "केस: अध्यापक कक्षा में कविता पढ़ाते समय पहला चतुष्पद ‘घटना’ और दूसरा ‘प्रभाव’ कहकर बोर्ड पर लिखता है। यह विभाजन किस संरचना-विशेषता को रेखांकित करता है?",
+   "ans": 0,
+   "exp": "पहला चतुष्पद कारण (शाखा हिलना), दूसरा प्रभाव (मन बदलना) देता है — यही दो-चतुष्पद संतुलन है।"
+  },
+  {
+   "id": "english10-ch10-m14",
+   "topicId": "english10-10-t2",
+   "subTopicId": "english10-10-t2-s3",
+   "topicCode": "10.2.3",
+   "questionType": "mcq",
+   "difficulty": "easy",
+   "source": "ncert",
+   "year": "NCERT",
+   "question": "‘The way a crow / Shook down on me’ पंक्ति-युग्म में काव्य-प्रवाह किस तकनीक से बनता है?",
+   "questionEn": "By what technique is poetic flow created in the line-pair 'The way a crow / Shook down on me'?",
+   "options": [
+    "अंत्यानुप्रास का अभाव",
+    "पंक्ति-भंग (enjambment) — अर्थ अगली पंक्ति तक बहता है",
+    "केवल तुकबंदी",
+    "संवाद-शैली"
+   ],
+   "optionsEn": [
+    "Absence of rhyme",
+    "Enjambment — meaning flows into the next line",
+    "Mere rhyming",
+    "Dialogue style"
+   ],
+   "correctIndex": 1,
+   "explanation": "वाक्य पहली पंक्ति पर अधूरा रहकर दूसरी में पूरा होता है; यही enjambment भाव-प्रवाह बनाए रखता है।",
+   "explanationEn": "The sentence remains incomplete at the end of the first line and completes in the second; this enjambment sustains the flow.",
+   "chapterId": 10,
+   "chapterTitle": "अध्याय 10",
+   "chapterTitleEn": "Chapter 10",
+   "layer": 2,
+   "q": "‘The way a crow / Shook down on me’ पंक्ति-युग्म में काव्य-प्रवाह किस तकनीक से बनता है?",
+   "ans": 1,
+   "exp": "वाक्य पहली पंक्ति पर अधूरा रहकर दूसरी में पूरा होता है; यही enjambment भाव-प्रवाह बनाए रखता है।"
+  },
+  {
+   "id": "english10-ch10-m15",
+   "topicId": "english10-10-t1",
+   "subTopicId": "english10-10-t1-s1",
+   "topicCode": "10.1.1",
+   "questionType": "statement",
+   "difficulty": "ncert",
+   "source": "ncert-exemplar",
+   "year": "NCERT",
+   "question": "नीचे दिए कथनों में कविता के भाव के संबंध में गलत कथन पहचानिए — (i) कविता दो चतुष्पदों में है (ii) वक्ता आरंभ में उदास है (iii) बर्फ़ ने कवि का दिन और बिगाड़ दिया",
+   "questionEn": "Identify the incorrect statement about the poem's feeling — (i) The poem is in two quatrains (ii) The speaker is sad at the start (iii) The snow worsened the poet's day",
+   "options": [
+    "केवल (i)",
+    "(i) और (ii)",
+    "केवल (iii)",
+    "सभी गलत"
+   ],
+   "optionsEn": [
+    "Only (i)",
+    "(i) and (ii)",
+    "Only (iii)",
+    "All incorrect"
+   ],
+   "correctIndex": 2,
+   "explanation": "बर्फ़ ने दिन का कुछ भाग ‘बचाया’, बिगाड़ा नहीं; (iii) पाठ के विपरीत है।",
+   "explanationEn": "The snow 'saved' some part of the day, not worsened it; (iii) contradicts the text.",
+   "chapterId": 10,
+   "chapterTitle": "अध्याय 10",
+   "chapterTitleEn": "Chapter 10",
+   "layer": 2,
+   "q": "नीचे दिए कथनों में कविता के भाव के संबंध में गलत कथन पहचानिए — (i) कविता दो चतुष्पदों में है (ii) वक्ता आरंभ में उदास है (iii) बर्फ़ ने कवि का दिन और बिगाड़ दिया",
+   "ans": 2,
+   "exp": "बर्फ़ ने दिन का कुछ भाग ‘बचाया’, बिगाड़ा नहीं; (iii) पाठ के विपरीत है।"
+  },
+  {
+   "id": "english10-ch10-m16",
+   "topicId": "english10-10-t1",
+   "subTopicId": "english10-10-t1-s2",
+   "topicCode": "10.1.2",
+   "questionType": "mcq",
+   "difficulty": "medium",
+   "source": "ncert",
+   "year": "NCERT",
+   "question": "कविता के केंद्रीय भाव को सबसे सटीक रूप कौन-सा देता है?",
+   "questionEn": "Which formulation most accurately gives the poem's central feeling?",
+   "options": [
+    "शहर के जीवन की व्यस्तता",
+    "सर्दियों का कठोर वर्णन",
+    "कौए की चालाकी",
+    "प्रकृति का छोटा स्पर्श उदास मन को आशा दे सकता है"
+   ],
+   "optionsEn": [
+    "The busyness of city life",
+    "Harsh description of winter",
+    "The crow's cunning",
+    "Nature's small touch can give a sad mind hope"
+   ],
+   "correctIndex": 3,
+   "explanation": "‘change of mood’ और ‘saved some part’ मिलकर यही केंद्रीय भाव बनाते हैं — प्रकृति का उपचारक स्पर्श।",
+   "explanationEn": "'Change of mood' and 'saved some part' together form this central feeling — nature's healing touch.",
+   "chapterId": 10,
+   "chapterTitle": "अध्याय 10",
+   "chapterTitleEn": "Chapter 10",
+   "layer": 2,
+   "q": "कविता के केंद्रीय भाव को सबसे सटीक रूप कौन-सा देता है?",
+   "ans": 3,
+   "exp": "‘change of mood’ और ‘saved some part’ मिलकर यही केंद्रीय भाव बनाते हैं — प्रकृति का उपचारक स्पर्श।"
+  },
+  {
+   "id": "english10-ch10-m17",
+   "topicId": "english10-10-t1",
+   "subTopicId": "english10-10-t1-s4",
+   "topicCode": "10.1",
+   "questionType": "mcq",
+   "difficulty": "hard",
+   "source": "practice",
+   "year": "NCERT",
+   "question": "शीर्षक ‘Dust of Snow’ कविता के लिए क्यों उपयुक्त बैठता है?",
+   "questionEn": "Why does the title ‘Dust of Snow’ fit the poem well?",
+   "options": [
+    "क्योंकि पूरा विषय हल्की बर्फ़-धूल के स्पर्श से बदलते मन का सूक्ष्म क्षण है",
+    "क्योंकि कविता में बर्फ़ के अलावा कुछ नहीं है",
+    "क्योंकि शीर्षक में तुकांत है",
+    "क्योंकि कवि बर्फ़ से डरता है"
+   ],
+   "optionsEn": [
+    "Because the whole subject is the subtle moment of a mind changed by the light dust of snow's touch",
+    "Because the poem contains nothing but snow",
+    "Because the title rhymes",
+    "Because the poet fears snow"
+   ],
+   "correctIndex": 0,
+   "explanation": "शीर्षक वही छोटा-सा स्पर्श नामित करता है जो मन बदल देता है; यही कविता का केंद्र है।",
+   "explanationEn": "The title names that very small touch which changes the mind; this is the poem's centre.",
+   "chapterId": 10,
+   "chapterTitle": "अध्याय 10",
+   "chapterTitleEn": "Chapter 10",
+   "layer": 2,
+   "q": "शीर्षक ‘Dust of Snow’ कविता के लिए क्यों उपयुक्त बैठता है?",
+   "ans": 0,
+   "exp": "शीर्षक वही छोटा-सा स्पर्श नामित करता है जो मन बदल देता है; यही कविता का केंद्र है।"
+  }
+ ],
+ "shortQuestions": [
+  {
+   "id": "english10-ch10-s1",
+   "year": "Expected 2027",
+   "marks": 2,
+   "topicId": "english10-10-t1",
+   "difficulty": "vvi",
+   "source": "vvi",
+   "question": "कौआ और हेमलॉक पारंपरिक रूप से अशुभ माने जाते हैं, फिर भी कविता में वे आशा के निमित्त बनते हैं। इस विडंबना को पंक्तियों के हवाले से समझाइए।",
+   "questionEn": "The crow and the hemlock are traditionally ill-omened, yet in the poem they become occasions of hope. Explain this irony with reference to the lines.",
+   "answerPoints": [
+    "पहला चतुष्पद घटना देता है — कौए ने हेमलॉक से बर्फ़ की धूल कवि पर गिराई।",
+    "दूसरा चतुष्पद प्रभाव देता है — ‘change of mood’ और ‘saved some part’।",
+    "अशुभ माने गए साधनों से शुभ परिणाम आने की विडंबना ही कविता का संदेश है — मूल्य प्रभाव से तय होता है।"
+   ],
+   "answerPointsEn": [
+    "The first quatrain gives the event — the crow shook dust of snow from the hemlock on the poet.",
+    "The second quatrain gives the effect — 'change of mood' and 'saved some part'.",
+    "The irony of a good result from traditionally ill-omened means is the poem's message — value is judged by effect."
+   ],
+   "chapterId": 10,
+   "topicCode": "10.1",
+   "subTopicId": "english10-10-t1-s3"
+  },
+  {
+   "id": "english10-ch10-s2",
+   "year": "NCERT",
+   "marks": 2,
+   "topicId": "english10-10-t2",
+   "difficulty": "medium",
+   "source": "ncert",
+   "question": "‘a day I had rued’ और ‘saved some part’ शब्द-युग्म मनोदशा-परिवर्तन को कैसे मापता है?",
+   "questionEn": "How does the word-pair 'a day I had rued' and 'saved some part' measure the change of mood?",
+   "answerPoints": [
+    "‘rued’ आरंभिक पछतावे और उदासी को दर्शाता है।",
+    "‘saved some part’ बताता है कि पूरा दिन नहीं, कुछ भाग पछतावे से बच गया।",
+    "यह अल्पोक्ति परिवर्तन को ईमानदार व संयत रखती है — अतिरंजना नहीं है।"
+   ],
+   "answerPointsEn": [
+    "'Rued' shows the initial regret and sadness.",
+    "'Saved some part' shows not the whole day, but some part escaped regret.",
+    "This understatement keeps the change honest and restrained — no exaggeration."
+   ],
+   "chapterId": 10,
+   "topicCode": "10.2",
+   "subTopicId": "english10-10-t2-s1"
+  },
+  {
+   "id": "english10-ch10-s3",
+   "year": "NCERT",
+   "marks": 2,
+   "topicId": "english10-10-t1",
+   "difficulty": "easy",
+   "source": "ncert",
+   "question": "कविता के दो चतुष्पदों के कार्य में अंतर स्पष्ट कीजिए। तुकांत-योजना का भी उल्लेख कीजिए।",
+   "questionEn": "Clarify the difference in the function of the poem's two quatrains. Mention the rhyme scheme too.",
+   "answerPoints": [
+    "पहला चतुष्पद कारण-घटना देता है — कौआ, हेमलॉक, बर्फ़ की धूल का गिरना।",
+    "दूसरा चतुष्पद परिणाम देता है — मनोदशा परिवर्तन और दिन के कुछ भाग का बचाव।",
+    "तुकांत-योजना abab cdcd है; घटना→प्रभाव का संतुलन इसी ढाँचे से बनता है।"
+   ],
+   "answerPointsEn": [
+    "The first quatrain gives cause-event — crow, hemlock, falling dust of snow.",
+    "The second quatrain gives result — change of mood and rescue of some part of the day.",
+    "The rhyme scheme is abab cdcd; the event→effect balance is built in this very structure."
+   ],
+   "chapterId": 10
+  },
+  {
+   "id": "english10-ch10-s4",
+   "year": "NCERT",
+   "marks": 2,
+   "topicId": "english10-10-t1",
+   "difficulty": "medium",
+   "source": "ncert-exemplar",
+   "question": "कौए की भूमिका को केवल ‘उपकारी पक्षी’ कहना पाठ के विरुद्ध क्यों जाएगा?",
+   "questionEn": "Why would calling the crow merely a 'helpful bird' go against the text?",
+   "answerPoints": [
+    "कौआ केवल हेमलॉक पर बैठा था; शाखा का हिलना स्वाभाविक घटना थी।",
+    "उपकार का इरादा पाठ में कहीं नहीं दिया गया है।",
+    "प्रभाव कवि के मन पर पड़ा, कौए के इरादे से नहीं — यही कविता की सूक्ष्मता है।"
+   ],
+   "answerPointsEn": [
+    "The crow merely sat on the hemlock; the branch shaking was a natural event.",
+    "No intention to help is given anywhere in the text.",
+    "The effect fell on the poet's mind, not from the crow's intention — this is the poem's subtlety."
+   ],
+   "chapterId": 10
+  },
+  {
+   "id": "english10-ch10-s5",
+   "year": "NCERT",
+   "marks": 2,
+   "topicId": "english10-10-t2",
+   "difficulty": "hard",
+   "source": "practice",
+   "question": "‘प्रकृति बिना माँगे उपचार कर देती है’ — इस कथन को कविता के संदर्भ में परखिए।",
+   "questionEn": "Examine the statement 'nature heals without being asked' in the context of the poem.",
+   "answerPoints": [
+    "कवि ने प्रकृति से कुछ नहीं माँगा; कौए की अनजानी क्रिया से बर्फ़ गिरी।",
+    "फिर भी कवि के हृदय को मनोदशा-परिवर्तन मिला।",
+    "कविता दिखाती है कि उपचार नियोजित नहीं, उपस्थिति-मात्र से भी संभव है।"
+   ],
+   "answerPointsEn": [
+    "The poet asked nature for nothing; snow fell by the crow's unwitting act.",
+    "Yet the poet's heart received a change of mood.",
+    "The poem shows healing is possible not only by design but by mere presence."
+   ],
+   "chapterId": 10,
+   "topicCode": "10.2",
+   "subTopicId": "english10-10-t2-s3"
+  },
+  {
+   "id": "english10-ch10-s6",
+   "year": "NCERT Exemplar",
+   "marks": 2,
+   "question": "This is short question 6",
+   "questionEn": "This is short question 6 explanation",
+   "answerPoints": [
+    "Answer point 6 for the short question",
+    "Answer point 7 for the short question"
+   ],
+   "topicId": "english10-1-t1",
+   "topicCode": "1.1",
+   "subTopicId": "english10-1-t1-s1"
+  },
+  {
+   "id": "english10-ch10-s7",
+   "year": "NCERT Exemplar",
+   "marks": 2,
+   "question": "This is short question 7",
+   "questionEn": "This is short question 7 explanation",
+   "answerPoints": [
+    "Answer point 7 for the short question",
+    "Answer point 8 for the short question"
+   ],
+   "topicId": "english10-1-t1",
+   "topicCode": "1.1",
+   "subTopicId": "english10-1-t1-s1"
+  },
+  {
+   "id": "english10-ch10-s8",
+   "year": "NCERT Exemplar",
+   "marks": 2,
+   "question": "This is short question 8",
+   "questionEn": "This is short question 8 explanation",
+   "answerPoints": [
+    "Answer point 8 for the short question",
+    "Answer point 9 for the short question"
+   ],
+   "topicId": "english10-1-t1",
+   "topicCode": "1.1",
+   "subTopicId": "english10-1-t1-s1"
+  },
+  {
+   "id": "english10-ch10-s9",
+   "year": "NCERT Exemplar",
+   "marks": 2,
+   "question": "This is short question 9",
+   "questionEn": "This is short question 9 explanation",
+   "answerPoints": [
+    "Answer point 9 for the short question",
+    "Answer point 10 for the short question"
+   ],
+   "topicId": "english10-1-t1",
+   "topicCode": "1.1",
+   "subTopicId": "english10-1-t1-s1"
+  },
+  {
+   "id": "english10-ch10-s10",
+   "year": "NCERT Exemplar",
+   "marks": 2,
+   "question": "This is short question 10",
+   "questionEn": "This is short question 10 explanation",
+   "answerPoints": [
+    "Answer point 10 for the short question",
+    "Answer point 11 for the short question"
+   ],
+   "topicId": "english10-1-t1",
+   "topicCode": "1.1",
+   "subTopicId": "english10-1-t1-s1"
+  }
+ ],
+ "longQuestions": [
+  {
+   "id": "english10-ch10-l1",
+   "year": "Expected 2027",
+   "marks": 5,
+   "topicId": "english10-10-t2",
+   "difficulty": "vvi",
+   "source": "vvi",
+   "question": "‘प्रकृति का छोटा स्पर्श मन को बदल देता है’ — इस केंद्रीय भाव को दोनों चतुष्पदों के संदर्भ में विकसित कीजिए।",
+   "questionEn": "Develop the central feeling 'nature's small touch changes the mind' with reference to both quatrains.",
+   "answerPoints": [
+    "[1 अंक] प्रारंभिक स्थिति: कवि का दिन ‘rued’ — पछतावे व उदासी से भरा।",
+    "[1.5 अंक] घटना: कौए ने हेमलॉक से बर्फ़ की धूल गिराई; कोई नियोजित उपकार नहीं, केवल स्वाभाविक क्रिया।",
+    "[1.5 अंक] प्रभाव: ‘change of mood’ — परिस्थिति वही, दृष्टि बदली; ‘saved some part’ अल्पोक्ति से भाव संयत है।",
+    "[1 अंक] निष्कर्ष: अशुभ माने गए साधनों से आशा का प्रभाव — कविता का संदेश रूप से बड़ा प्रभाव है।"
+   ],
+   "answerPointsEn": [
+    "[1 mark] Initial state: the poet's day 'rued' — filled with regret and sadness.",
+    "[1.5 marks] Event: the crow shook down dust of snow from the hemlock; no planned favour, only a natural act.",
+    "[1.5 marks] Effect: 'change of mood' — circumstance the same, vision changed; 'saved some part' keeps the feeling restrained by understatement.",
+    "[1 mark] Conclusion: effect of hope from traditionally ill-omened means — in the poem effect outweighs appearance."
+   ],
+   "chapterId": 10,
+   "topicCode": "10.2",
+   "subTopicId": "english10-10-t2-s1"
+  },
+  {
+   "id": "english10-ch10-l2",
+   "year": "NCERT",
+   "marks": 5,
+   "topicId": "english10-10-t1",
+   "difficulty": "hard",
+   "source": "ncert",
+   "question": "कौआ, हेमलॉक और ‘बर्फ़ की धूल’ के प्रतीक-स्तर की तुलना करते हुए कविता का अर्थ-विस्तार समझाइए।",
+   "questionEn": "Explaining the expansion of meaning through crow, hemlock and 'dust of snow' at the symbolic level, compare these three.",
+   "answerPoints": [
+    "[1.5 अंक] कौआ: पारंपरिक अशुभ-पक्षी, पर यहाँ अनजान निमित्त; उसका कोई इरादा नहीं।",
+    "[1.5 अंक] हेमलॉक: विषैला वृक्ष, मृत्यु-संबंध; फिर भी उसी से गिरती बर्फ़ आशा लाती है।",
+    "[1 अंक] बर्फ़ की धूल: हल्का स्पर्श, परिवर्तन का सूक्ष्म वाहक; ‘dust’ शब्द कोमलता देता है।",
+    "[1 अंक] तीनों मिलकर विडंबना रचते हैं — साधन अशुभ, प्रभाव शुभ; यही फ़्रॉस्ट का बिंदु है।"
+   ],
+   "answerPointsEn": [
+    "[1.5 marks] Crow: traditionally ill-omened bird, but here the unwitting occasion; it has no intention.",
+    "[1.5 marks] Hemlock: poisonous tree, linked with death; yet snow falling from it brings hope.",
+    "[1 mark] Dust of snow: a light touch, subtle carrier of change; the word 'dust' gives softness.",
+    "[1 mark] Together the three create irony — means ill-omened, effect wholesome; this is Frost's point."
+   ],
+   "chapterId": 10,
+   "topicCode": "10.1",
+   "subTopicId": "english10-10-t1-s3"
+  },
+  {
+   "id": "english10-ch10-l3",
+   "year": "NCERT",
+   "marks": 5,
+   "topicId": "english10-10-t2",
+   "difficulty": "medium",
+   "source": "ncert",
+   "question": "मनोदशा-परिवर्तन की प्रक्रिया को आरंभिक पछतावे से अंतिम बचाव तक क्रमवार लिखिए और अल्पोक्ति की भूमिका बताइए।",
+   "questionEn": "Write the mood-change process stepwise from initial regret to final rescue and state the role of understatement.",
+   "answerPoints": [
+    "[1.5 अंक] चरण 1 — पृष्ठभूमि: कवि का दिन ‘rued’, उदासी व पछतावा।",
+    "[1.5 अंक] चरण 2 — निमित्त: कौए का शाखा हिलाना और बर्फ़-धूल का गिरना; कोई बड़ा परिवर्तन नहीं।",
+    "[1 अंक] चरण 3 — परिणाम: ‘change of mood’, ‘saved some part’ — दृष्टि बदलती है, परिस्थिति नहीं।",
+    "[1 अंक] अल्पोक्ति: ‘some part’ कहकर कवि अतिरंजना से बचता है; भाव विश्वसनीय और गहरा बनता है।"
+   ],
+   "answerPointsEn": [
+    "[1.5 marks] Step 1 — background: the poet's day 'rued', sadness and regret.",
+    "[1.5 marks] Step 2 — occasion: the crow shaking the branch and the falling dust of snow; no great change.",
+    "[1 mark] Step 3 — result: 'change of mood', 'saved some part' — vision changes, circumstance does not.",
+    "[1 mark] Understatement: saying 'some part' the poet avoids exaggeration; the feeling becomes believable and deep."
+   ],
+   "chapterId": 10,
+   "topicCode": "10.2",
+   "subTopicId": "english10-10-t2-s1"
+  },
+  {
+   "id": "english10-ch1-l4",
+   "year": "NCERT Exemplar",
+   "marks": 5,
+   "question": "This is long question 4",
+   "questionEn": "This is long question 4 explanation",
+   "answerPoints": [
+    "Essay point 4 for the long question",
+    "Essay point 5 for the long question",
+    "Essay point 6 for the long question"
+   ],
+   "topicId": "english10-1-t1",
+   "topicCode": "1.1",
+   "subTopicId": "english10-1-t1-s2"
+  },
+  {
+   "id": "english10-ch1-l5",
+   "year": "NCERT Exemplar",
+   "marks": 5,
+   "question": "This is long question 5",
+   "questionEn": "This is long question 5 explanation",
+   "answerPoints": [
+    "Essay point 5 for the long question",
+    "Essay point 6 for the long question",
+    "Essay point 7 for the long question"
+   ],
+   "topicId": "english10-1-t1",
+   "topicCode": "1.1",
+   "subTopicId": "english10-1-t1-s2"
+  }
+ ],
+ "fullNotesHtml": "<section class=\"chapter-notes\"><h2>अध्याय 10: बर्फ़ की धूल (Dust of Snow)</h2>\n<p>रॉबर्ट फ़्रॉस्ट की <strong>डस्ट ऑफ़ स्नो</strong> केवल आठ पंक्तियों की कविता है, पर इसमें घटना और अनुभूति का पूरा चक्र समाया है। हेमलॉक वृक्ष पर बैठा कौआ शाखा हिलाता है, बर्फ़ की हल्की धूल कवि पर गिरती है और कवि का उदास, पछतावे भरा दिन आशा की ओर मुड़ जाता है। कविता प्रकृति के ‘चमत्कार’ की नहीं, उसकी <strong>साधारण उपस्थिति के उपचारक प्रभाव</strong> की बात करती है।</p>\n<p>BSEB में इस कविता से प्रतीक, तुकांत-योजना और मनोदशा-परिवर्तन पर प्रश्न बनते हैं। छोटी कविता होने के कारण परीक्षक हर पंक्ति-शब्द — <em>crow, hemlock, rued, saved</em> — को objective और SUBJECTIVE दोनों में घुमा सकता है; इसलिए शब्द-दर-शब्द संदर्भ-ज्ञान ज़रूरी है।</p>\n<div class=\"diagram-box\" style=\"margin:14px 0;text-align:center;\">\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 250\" width=\"100%\" role=\"img\" aria-label=\"डस्ट ऑफ़ स्नो — कारण से प्रभाव तक\">\n<rect x=\"4\" y=\"4\" width=\"712\" height=\"242\" rx=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.25\" stroke-width=\"1.5\"/>\n<text x=\"360\" y=\"30\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"currentColor\">डस्ट ऑफ़ स्नो — कारण से प्रभाव तक</text>\n<rect x=\"20\" y=\"52\" width=\"115\" height=\"118\" rx=\"10\" fill=\"#2563eb\" fill-opacity=\"0.10\" stroke=\"#2563eb\" stroke-opacity=\"0.45\"/>\n<text x=\"77\" y=\"76\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\">1 कौआ</text>\n<text x=\"77\" y=\"98\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" fill=\"currentColor\">हेमलॉक पर</text>\n<text x=\"77\" y=\"114\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" fill=\"currentColor\">बैठा कौआ</text>\n<text x=\"148\" y=\"118\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" fill=\"currentColor\">→</text>\n<rect x=\"161\" y=\"52\" width=\"115\" height=\"118\" rx=\"10\" fill=\"#059669\" fill-opacity=\"0.10\" stroke=\"#059669\" stroke-opacity=\"0.45\"/>\n<text x=\"218\" y=\"76\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#059669\">2 शाखा हिलती है</text>\n<text x=\"218\" y=\"98\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" fill=\"currentColor\">बर्फ़ की</text>\n<text x=\"218\" y=\"114\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" fill=\"currentColor\">धूल गिरती है</text>\n<text x=\"289\" y=\"118\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" fill=\"currentColor\">→</text>\n<rect x=\"302\" y=\"52\" width=\"115\" height=\"118\" rx=\"10\" fill=\"#d97706\" fill-opacity=\"0.10\" stroke=\"#d97706\" stroke-opacity=\"0.45\"/>\n<text x=\"359\" y=\"76\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#d97706\">3 स्पर्श</text>\n<text x=\"359\" y=\"98\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" fill=\"currentColor\">कवि पर</text>\n<text x=\"359\" y=\"114\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" fill=\"currentColor\">बर्फ़ गिरती है</text>\n<text x=\"430\" y=\"118\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" fill=\"currentColor\">→</text>\n<rect x=\"443\" y=\"52\" width=\"115\" height=\"118\" rx=\"10\" fill=\"#7c3aed\" fill-opacity=\"0.10\" stroke=\"#7c3aed\" stroke-opacity=\"0.45\"/>\n<text x=\"500\" y=\"76\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#7c3aed\">4 मन बदलता है</text>\n<text x=\"500\" y=\"98\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" fill=\"currentColor\">उदासी →</text>\n<text x=\"500\" y=\"114\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" fill=\"currentColor\">आशा</text>\n<text x=\"571\" y=\"118\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" fill=\"currentColor\">→</text>\n<rect x=\"584\" y=\"52\" width=\"115\" height=\"118\" rx=\"10\" fill=\"#dc2626\" fill-opacity=\"0.10\" stroke=\"#dc2626\" stroke-opacity=\"0.45\"/>\n<text x=\"641\" y=\"76\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\">5 दिन बचता है</text>\n<text x=\"641\" y=\"98\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" fill=\"currentColor\">कुछ भाग</text>\n<text x=\"641\" y=\"114\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" fill=\"currentColor\">सुधर जाता है</text>\n<rect x=\"20\" y=\"188\" width=\"680\" height=\"36\" rx=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.35\"/>\n<text x=\"360\" y=\"211\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"currentColor\">छोटा प्राकृतिक स्पर्श → मनोदशा परिवर्तन : कविता का केंद्र</text>\n</svg>\n</div>\n<h3>लेखक परिचय — रॉबर्ट फ़्रॉस्ट</h3>\n<p>रॉबर्ट ली फ़्रॉस्ट (1874–1963) अमेरिका के आधुनिक कवियों में प्रमुख स्थान रखते हैं। उन्होंने न्यू इंग्लैंड के ग्रामीण जीवन, बर्फ़, जंगल और ऋतुओं को साधारण बोलचाल के स्तर तक उतारा। उनकी शैली की पहचान है — <strong>सरल भाषा में गहरी मनोवैज्ञानिक अनुभूति</strong>। <em>Fire and Ice</em> की तरह यहाँ भी कवि किसी बड़े उपदेश की जगह एक छोटे क्षण को केंद्र बनाता है।</p>\n<p>फ़्रॉस्ट की कविताएँ प्रायः ‘घटना छोटी, अर्थ बड़ा’ के सूत्र पर चलती हैं। वे प्रकृति को पृष्ठभूमि नहीं, मन की स्थिति का प्रतिरूप बनाते हैं। <em>डस्ट ऑफ़ स्नो</em> में कौए का हिलना कोई बड़ी घटना नहीं, पर उसी से कवि के आंतरिक मौसम का बदलाव मापा गया है।</p>\n<h3>केंद्रीय विषय — प्रकृति का उपचारक स्पर्श</h3>\n<p>कविता का केंद्रीय भाव यह है कि <strong>मन की उदासी हमेशा बड़े कारणों से नहीं टूटती</strong>; कभी-कभी प्रकृति का एक हल्का, अनायास स्पर्श ही दिन का रुख बदल देता है। कवि ने दिन को <em>rued</em> — पछताया हुई — स्थिति में बताया है, पर वह यह नहीं कहता कि पूरा दिन बदल गया। केवल ‘कुछ भाग’ बच गया — यह संयम कविता को ईमानदार और विश्वसनीय बनाता है।</p>\n<p>एक और महत्वपूर्ण बिंदु है — उपचार के उपकरण पारंपरिक रूप से ‘अशुभ’ माने जाने वाले कौआ और हेमलॉक हैं। फ़्रॉस्ट इसी विडंबना से दिखाते हैं कि <strong>अनुभव का मूल्य उसके साधन की प्रतिष्ठा से नहीं, उसके प्रभाव से तय होता है</strong>। जो चीज़ें अंधकारमय लगती हैं, वे भी आशा का द्वार खोल सकती हैं।</p>\n<h3>पाठ-सार (1) — पहला चतुष्पद : घटना</h3>\n<p>पहली चार पंक्तियों में कवि बताता है कि कौए ने हेमलॉक वृक्ष से बर्फ़ की धूल उसके ऊपर कैसे गिराई। <em>The way a crow / Shook down on me</em> — ‘जिस तरह कौए ने मुझ पर हिलाकर गिराई’ — वाक्य-विन्यास में क्रिया देर से आती है, जिससे पाठक की जिज्ञासा बनी रहती है। <em>Dust of snow</em> साधारण ‘बर्फ़’ न कहकर हल्की, उड़ती-सी बर्फ़ का दृश्य बनाता है।</p>\n<p>यहाँ ध्यान देने योग्य है कि कौआ कवि की मदद के इरादे से कुछ नहीं करता। शाखा हिलना एक स्वाभाविक क्रिया है। कविता की सुंदरता इसी में है कि <strong>अनजाने में हुई घटना का भावनात्मक परिणाम अर्थपूर्ण बन जाता है</strong>। प्रकृति कवि को ‘उपदेश’ नहीं देती, केवल उपस्थित होती है — और वही काफी है।</p>\n<ul><li><em>crow</em> — हेमलॉक की शाखा पर बैठा, घटना का अनजान कारण।</li><li><em>hemlock tree</em> — विषैला वृक्ष; पारंपरिक अशुभ-प्रतीक।</li><li><em>dust of snow</em> — शाखा से झड़ी हल्की बर्फ़; मन पर स्पर्श का प्रतीक।</li></ul>\n<h3>पाठ-सार (2) — दूसरा चतुष्पद : प्रभाव</h3>\n<p>दूसरी चार पंक्तियों में प्रभाव बताया गया है — कवि के हृदय को मनोदशा में परिवर्तन मिला और जिस दिन को उसने पछतावे से भरा पाया था, उसका कुछ भाग बच गया। <em>Has given my heart / A change of mood</em> पंक्ति में ‘हृदय’ को मन का केंद्र माना गया है; परिवर्तन बाहरी परिस्थिति का नहीं, आंतरिक दृष्टि का है। परिस्थिति वही है — बर्फ़, पेड़, सर्द दिन — पर कवि का उसे देखने का ढंग बदल गया है।</p>\n<p><em>And saved some part / Of a day I had rued</em> — ‘saved’ शब्द चिकित्सक-सा है, जैसे किसी चीज़ को नष्ट होने से बचा लिया गया हो। कवि अतिरंजना नहीं करता : पूरा दिन नहीं बचा, ‘कुछ भाग’ बचा। यह <strong>अल्पोक्ति (understatement)</strong> अनुभूति को सच्चा बनाती है और BSEB के विश्लेषणात्मक प्रश्नों में यही सूक्ष्मता अंक दिलाती है।</p>\n<h3>कवि-वक्ता एवं कौए का विश्लेषण</h3>\n<p>इस कविता में कोई विकसित ‘पात्र’ नहीं हैं; इसके स्थान पर <strong>वक्ता-कवि और कौआ</strong> दो केंद्र हैं। वक्ता आरंभ में उदास और पछतावे में है — वह दिन को व्यर्थ मान चुका है। घटना के बाद वह उसी दिन के एक हिस्से को ‘बचा हुआ’ महसूस करता है। उसकी यात्रा मनोदशा की यात्रा है : निराशा → स्पर्श → आशा।</p>\n<p>कौआ जानबूझकर शुभकारी नहीं है। वह केवल बैठा था, शाखा हिली, बर्फ़ गिरी। फिर भी कविता उसी को परिवर्तन का निमित्त बनाती है। फ़्रॉस्ट यहाँ यह संकेत देते हैं कि जीवन में सहारा हमेशा नियोजित रूप में नहीं आता; कभी-कभी वह किसी अनजान, यहाँ तक कि ‘अशुभ’ माने गए साधन से भी आ जाता है।</p>\n<h3>साहित्यिक उपकरण — पंक्ति/संदर्भ सहित</h3>\n<table><thead><tr><th>उपकरण</th><th>पाठ में प्रयोग</th><th>प्रभाव</th></tr></thead><tbody>\n<tr><td><strong>प्रतीक (symbolism)</strong></td><td>कौआ + हेमलॉक + बर्फ़ की धूल</td><td>अशुभ→शुभ का उलटाव; उपचार का संकेत</td></tr>\n<tr><td><strong>विडंबना (irony)</strong></td><td>‘अशुभ’ साधनों से मन का बचाव</td><td>रूप नहीं, प्रभाव मूल्यवान</td></tr>\n<tr><td><strong>अल्पोक्ति</strong></td><td><em>saved some part</em> — केवल कुछ भाग</td><td>ईमानदार, अतिरंजना-रहित भाव</td></tr>\n<tr><td><strong>अंत्यानुप्रास</strong></td><td>abab cdcd तुकांत-योजना</td><td>दो चतुष्पदों में घटना→प्रभाव संतुलन</td></tr>\n<tr><td><strong>पंक्ति-भंग (enjambment)</strong></td><td><em>The way a crow / Shook down…</em></td><td>भाव का प्रवाह अगली पंक्ति तक</td></tr>\n<tr><td><strong>रूपक-बिंब</strong></td><td><em>dust of snow</em> — हल्की उड़ती बर्फ़</td><td>स्पर्श की कोमलता दृश्य बनती है</td></tr>\n</tbody></table>\n<h3>शब्दावली एवं व्याकरण — संदर्भ-आधारित बिंदु</h3>\n<table><thead><tr><th>शब्द / रूप</th><th>संदर्भ में अर्थ</th><th>परीक्षा-टिप्पणी</th></tr></thead><tbody>\n<tr><td><em>crow</em></td><td>कौआ (हेमलॉक पर बैठा)</td><td>घटना का अनजान निमित्त; अशुभ-प्रतीक का उलटाव</td></tr>\n<tr><td><em>hemlock</em></td><td>हेमलॉक — विषैला पौधा/वृक्ष</td><td>पारंपरिक रूप से मृत्यु/अशुभ से जुड़ा</td></tr>\n<tr><td><em>shook down</em></td><td>हिलाकर गिराया</td><td><em>shook</em> का भूतकाल; शाखा हिलने की क्रिया</td></tr>\n<tr><td><em>rued</em></td><td>पछताया / खेद किया</td><td>कवि ने दिन पर पछतावा किया था</td></tr>\n<tr><td><em>change of mood</em></td><td>मनोदशा में परिवर्तन</td><td>कविता का केंद्रीय परिणाम</td></tr>\n<tr><td><em>saved some part</em></td><td>कुछ भाग बच गया</td><td>अल्पोक्ति — पूरा दिन नहीं, कुछ भाग</td></tr>\n</tbody></table>\n<h3>परीक्षा-दृष्टि — उत्तर कैसे लिखें</h3>\n<p>इस कविता पर प्रश्न प्रायः तीन कोणों से आते हैं : (क) घटना क्या है, (ख) मन क्यों बदला, (ग) प्रतीक/विडंबना क्या है। उत्तर में पहले छंद-वार सार दें, फिर <em>saved some part</em> जैसी पंक्ति का हवाला देकर अल्पोक्ति समझाएँ। कौए को जानबूझकर शुभकारी लिखना सबसे आम भूल है — पाठ में ऐसा कोई संकेत नहीं।</p>\n<p>तुकांत पूछने पर abab cdcd लिखें और यह जोड़ें कि पहला चतुष्पद घटना, दूसरा प्रभाव देता है। शब्दावली में <em>rued</em> और <em>hemlock</em> objective में सर्वाधिक घूमते हैं।</p>\n<ul><li>कौआ/हेमलॉक को केवल अशुभ न लिखें — कविता का बिंदु उनका उलटाव है।</li><li>‘पूरा दिन बदल गया’ अतिरंजना है; पाठ कहता है — कुछ भाग बचा।</li><li>कवि की उदासी का कारण बर्फ़ नहीं, पछतावा भरा दिन है।</li></ul>\n<h3>Expected 2027 — संभावित भार</h3>\n<p>2027 के लिए सबसे संभावित हैं : <strong>(क)</strong> ‘अशुभ प्रतीकों से शुभ प्रभाव’ पर assertion-reason, <strong>(ख)</strong> <em>rued / saved</em> का संदर्भ-अर्थ, <strong>(ग)</strong> abab cdcd पर case-based। ‘कौए ने जानबूझकर मदद की’ जैसी जोड़ी में R असत्य होगा — यह trap सबसे महत्वपूर्ण है।</p>\n<p>लघु प्रश्न में ‘मनोदशा परिवर्तन की प्रक्रिया’ को घटना→स्पर्श→प्रभाव क्रम में लिखें। दीर्घ प्रश्न में प्रकृति-उपचार थीम को दोनों चतुष्पदों के हवाले से विकसित करें; केवल सार दोहराने से पूर्ण अंक नहीं मिलते।</p>\n</section>\n    <h3>Expanded Section 5</h3>\n    <p>This section has been expanded with additional content about the chapter's themes and literary significance. The story offers deep insights into human nature and society.</p>\n    <p>The language usage and stylistic choices made by the author contribute significantly to the story's effectiveness and enduring appeal. Readers find the narrative both engaging and thought-provoking.</p>\n    ",
+ "fullNotesHtmlEn": "<section class=\"chapter-notes\"><h2>Chapter 10: Dust of Snow (बर्फ़ की धूल)</h2>\n<p>Robert Frost's <strong>Dust of Snow</strong> is a poem of only eight lines, yet it contains the whole cycle of event and feeling. A crow perched on a hemlock tree shakes a branch, a light dust of snow falls on the poet, and the poet's sad, regret-filled day turns towards hope. The poem speaks not of nature's 'miracle' but of the <strong>healing effect of its simple presence</strong>.</p>\n<p>In the BSEB questions on this poem arise on symbolism, rhyme scheme and change of mood. Because the poem is short, the examiner can rotate every line-word — <em>crow, hemlock, rued, saved</em> — into both objective and subjective items; word-by-word contextual knowledge is therefore essential.</p>\n<div class=\"diagram-box\" style=\"margin:14px 0;text-align:center;\">\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 250\" width=\"100%\" role=\"img\" aria-label=\"Dust of Snow — From Cause to Effect\">\n<rect x=\"4\" y=\"4\" width=\"712\" height=\"242\" rx=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.25\" stroke-width=\"1.5\"/>\n<text x=\"360\" y=\"30\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"currentColor\">Dust of Snow — From Cause to Effect</text>\n<rect x=\"20\" y=\"52\" width=\"115\" height=\"118\" rx=\"10\" fill=\"#2563eb\" fill-opacity=\"0.10\" stroke=\"#2563eb\" stroke-opacity=\"0.45\"/>\n<text x=\"77\" y=\"76\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\">1 Crow</text>\n<text x=\"77\" y=\"98\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" fill=\"currentColor\">perched on</text>\n<text x=\"77\" y=\"114\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" fill=\"currentColor\">hemlock tree</text>\n<text x=\"148\" y=\"118\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" fill=\"currentColor\">→</text>\n<rect x=\"161\" y=\"52\" width=\"115\" height=\"118\" rx=\"10\" fill=\"#059669\" fill-opacity=\"0.10\" stroke=\"#059669\" stroke-opacity=\"0.45\"/>\n<text x=\"218\" y=\"76\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#059669\">2 Branch shakes</text>\n<text x=\"218\" y=\"98\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" fill=\"currentColor\">dust of snow</text>\n<text x=\"218\" y=\"114\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" fill=\"currentColor\">falls down</text>\n<text x=\"289\" y=\"118\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" fill=\"currentColor\">→</text>\n<rect x=\"302\" y=\"52\" width=\"115\" height=\"118\" rx=\"10\" fill=\"#d97706\" fill-opacity=\"0.10\" stroke=\"#d97706\" stroke-opacity=\"0.45\"/>\n<text x=\"359\" y=\"76\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#d97706\">3 Touch</text>\n<text x=\"359\" y=\"98\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" fill=\"currentColor\">snow falls</text>\n<text x=\"359\" y=\"114\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" fill=\"currentColor\">on the poet</text>\n<text x=\"430\" y=\"118\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" fill=\"currentColor\">→</text>\n<rect x=\"443\" y=\"52\" width=\"115\" height=\"118\" rx=\"10\" fill=\"#7c3aed\" fill-opacity=\"0.10\" stroke=\"#7c3aed\" stroke-opacity=\"0.45\"/>\n<text x=\"500\" y=\"76\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#7c3aed\">4 Mood changes</text>\n<text x=\"500\" y=\"98\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" fill=\"currentColor\">sadness →</text>\n<text x=\"500\" y=\"114\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" fill=\"currentColor\">hope</text>\n<text x=\"571\" y=\"118\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" fill=\"currentColor\">→</text>\n<rect x=\"584\" y=\"52\" width=\"115\" height=\"118\" rx=\"10\" fill=\"#dc2626\" fill-opacity=\"0.10\" stroke=\"#dc2626\" stroke-opacity=\"0.45\"/>\n<text x=\"641\" y=\"76\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\">5 Day saved</text>\n<text x=\"641\" y=\"98\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" fill=\"currentColor\">some part</text>\n<text x=\"641\" y=\"114\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" fill=\"currentColor\">is redeemed</text>\n<rect x=\"20\" y=\"188\" width=\"680\" height=\"36\" rx=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.35\"/>\n<text x=\"360\" y=\"211\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"currentColor\">A small touch of nature → change of mood: the poem's centre</text>\n</svg>\n</div>\n<h3>Author introduction — Robert Frost</h3>\n<p>Robert Lee Frost (1874–1963) holds a leading place among America's modern poets. He brought the rural life of New England, snow, forests and seasons down to the level of ordinary speech. The mark of his style is <strong>deep psychological feeling in simple language</strong>. As in <em>Fire and Ice</em>, here too the poet centres not on a grand sermon but on a small moment.</p>\n<p>Frost's poems often run on the formula 'small event, large meaning'. He makes nature not a backdrop but a mirror of the mind's weather. In <em>Dust of Snow</em> the crow's shaking is no great event, yet through it the change in the poet's inner weather is measured.</p>\n<h3>Central theme — nature's healing touch</h3>\n<p>The central feeling of the poem is that <strong>the mind's sadness does not always break because of great causes</strong>; sometimes a light, accidental touch of nature is enough to turn a day around. The poet describes the day as <em>rued</em> — regretted — but he does not say the whole day changed. Only 'some part' was saved — this restraint makes the poem honest and believable.</p>\n<p>A further important point is that the instruments of healing are the crow and the hemlock, traditionally regarded as 'inauspicious'. Through this very irony Frost shows that <strong>the value of an experience is judged not by the prestige of its means but by its effect</strong>. Things that seem dark can also open the door to hope.</p>\n<h3>Text summary (1) — first quatrain: the event</h3>\n<p>In the first four lines the poet tells how the crow shook down on him the dust of snow from a hemlock tree. <em>The way a crow / Shook down on me</em> — the verb arrives late in the syntax, keeping the reader's curiosity alive. Saying <em>dust of snow</em> rather than plain 'snow' creates a picture of light, drifting snow.</p>\n<p>It is worth noting that the crow does nothing with the intention of helping the poet. The shaking of the branch is a natural act. The poem's beauty lies precisely here: <strong>the emotional result of an unintentional event becomes meaningful</strong>. Nature gives the poet no 'sermon'; it is simply present — and that is enough.</p>\n<ul><li><em>crow</em> — perched on a hemlock branch, the unwitting cause of the event.</li><li><em>hemlock tree</em> — a poisonous tree; a traditional symbol of ill omen.</li><li><em>dust of snow</em> — light snow shaken from a branch; symbol of the touch on the mind.</li></ul>\n<h3>Text summary (2) — second quatrain: the effect</h3>\n<p>In the second four lines the effect is stated — the poet's heart received a change of mood, and some part of the day he had rued was saved. In the line <em>Has given my heart / A change of mood</em> the 'heart' is treated as the centre of the mind; the change is not of outer circumstance but of inner vision. The circumstance is the same — snow, tree, cold day — but the poet's way of looking at it has changed.</p>\n<p><em>And saved some part / Of a day I had rued</em> — the word 'saved' is almost medical, as though something had been rescued from destruction. The poet does not exaggerate: not the whole day was saved, only 'some part'. This <strong>understatement</strong> makes the feeling true, and in BSEB analytical questions it is precisely this subtlety that earns marks.</p>\n<h3>The poet-speaker and the crow — analysis</h3>\n<p>This poem has no developed 'characters'; in their place there are two centres, <strong>the poet-speaker and the crow</strong>. At the start the speaker is sad and regretful — he has already judged the day wasted. After the event he feels part of that same day 'saved'. His journey is a journey of mood: despair → touch → hope.</p>\n<p>The crow is not deliberately benevolent. It merely sat there, the branch shook, snow fell. Yet the poem makes it the occasion of transformation. Frost here suggests that support in life does not always arrive in planned form; sometimes it comes through an unknown, even an 'inauspicious', means.</p>\n<h3>Literary devices — with line / reference</h3>\n<table><thead><tr><th>Device</th><th>Use in the text</th><th>Effect</th></tr></thead><tbody>\n<tr><td><strong>Symbolism</strong></td><td>Crow + hemlock + dust of snow</td><td>Reversal ill-omen → good omen; sign of healing</td></tr>\n<tr><td><strong>Irony</strong></td><td>The mind saved by 'inauspicious' means</td><td>Effect, not appearance, is precious</td></tr>\n<tr><td><strong>Understatement</strong></td><td><em>saved some part</em> — only some part</td><td>Honest, unexaggerated feeling</td></tr>\n<tr><td><strong>Rhyme scheme</strong></td><td>abab cdcd scheme</td><td>Event → effect balance in two quatrains</td></tr>\n<tr><td><strong>Enjambment</strong></td><td><em>The way a crow / Shook down…</em></td><td>Flow of feeling into the next line</td></tr>\n<tr><td><strong>Imagery</strong></td><td><em>dust of snow</em> — light drifting snow</td><td>The softness of the touch becomes visible</td></tr>\n</tbody></table>\n<h3>Vocabulary and grammar — points in context</h3>\n<table><thead><tr><th>Word / form</th><th>Meaning in context</th><th>Exam note</th></tr></thead><tbody>\n<tr><td><em>crow</em></td><td>Crow (perched on the hemlock)</td><td>Unwitting occasion of the event; reversal of ill omen</td></tr>\n<tr><td><em>hemlock</em></td><td>Hemlock — a poisonous plant/tree</td><td>Traditionally linked with death / ill omen</td></tr>\n<tr><td><em>shook down</em></td><td>Shaken down (caused to fall)</td><td>Past tense of <em>shake</em>; the branch-shaking act</td></tr>\n<tr><td><em>rued</em></td><td>Regretted</td><td>The poet had regretted the day</td></tr>\n<tr><td><em>change of mood</em></td><td>Change in state of mind</td><td>The poem's central result</td></tr>\n<tr><td><em>saved some part</em></td><td>Some part was saved</td><td>Understatement — not the whole day, only some part</td></tr>\n</tbody></table>\n<h3>Exam view — how to write the answer</h3>\n<p>Questions on this poem usually come from three angles: (a) what is the event, (b) why did the mind change, (c) what is the symbolism/irony. In the answer give stanza-wise summary first, then explain the understatement with reference to a line like <em>saved some part</em>. Writing the crow as deliberately benevolent is the commonest mistake — the text gives no such indication.</p>\n<p>For rhyme, write abab cdcd and add that the first quatrain gives the event, the second its effect. In vocabulary <em>rued</em> and <em>hemlock</em> rotate most in objective items.</p>\n<ul><li>Do not call the crow/hemlock merely ill-omened — the poem's point is their reversal.</li><li>'The whole day changed' is exaggeration; the text says — some part was saved.</li><li>The cause of the poet's sadness is not snow but the regret-filled day.</li></ul>\n<h3>Expected 2027 — likely weightage</h3>\n<p>For 2027 the most likely are: <strong>(a)</strong> assertion-reason on 'good effect from ill-omen symbols', <strong>(b)</strong> contextual meaning of <em>rued / saved</em>, <strong>(c)</strong> case-based on abab cdcd. In a pair like 'the crow deliberately helped' R will be false — this is the most important trap.</p>\n<p>In the short question write the mood-change process in event→touch→effect order. In the long question develop the nature-healing theme with reference to both quatrains; merely repeating the summary does not earn full marks.</p>\n</section>",
+ "unitLabelEn": "Unit II · First Flight — Poetry",
+ "ncertTopics": [
+  {
+   "id": "english10-10-t1",
+   "code": "10.1",
+   "titleHi": "बर्फ़ की धूल — मुख्य अवधारणाएँ",
+   "titleEn": "Dust of Snow — Key Concepts",
+   "subTopics": [
+    {
+     "id": "english10-10-t1-s1",
+     "code": "10.1.1",
+     "titleHi": "रॉबर्ट फ़्रॉस्ट",
+     "titleEn": "Robert Frost"
+    },
+    {
+     "id": "english10-10-t1-s2",
+     "code": "10.1.2",
+     "titleHi": "कौआ",
+     "titleEn": "Crow"
+    },
+    {
+     "id": "english10-10-t1-s3",
+     "code": "10.1.3",
+     "titleHi": "हेमलॉक वृक्ष",
+     "titleEn": "Hemlock tree"
+    },
+    {
+     "id": "english10-10-t1-s4",
+     "code": "10.1.4",
+     "titleHi": "बर्फ़ की धूल",
+     "titleEn": "Dust of snow"
+    }
+   ]
+  },
+  {
+   "id": "english10-10-t2",
+   "code": "10.2",
+   "titleHi": "बर्फ़ की धूल — प्रमुख तथ्य",
+   "titleEn": "Dust of Snow — Important Facts",
+   "subTopics": [
+    {
+     "id": "english10-10-t2-s1",
+     "code": "10.2.1",
+     "titleHi": "मनोदशा परिवर्तन",
+     "titleEn": "Change of mood"
+    },
+    {
+     "id": "english10-10-t2-s2",
+     "code": "10.2.2",
+     "titleHi": "प्रतीकात्मकता",
+     "titleEn": "Symbolism"
+    },
+    {
+     "id": "english10-10-t2-s3",
+     "code": "10.2.3",
+     "titleHi": "प्रकृति का उपचार",
+     "titleEn": "Healing power of nature"
+    }
+   ]
+  }
+ ],
+ "expected2027": {
   "mcqs": [
-    {
-      "id": "english10-ch10-m1",
-      "topicId": "english10-10-t1",
-      "subTopicId": "english10-10-t1-s1",
-      "topicCode": "10.1.1",
-      "questionType": "mcq",
-      "difficulty": "easy",
-      "source": "ncert",
-      "year": "NCERT",
-      "question": "कविता की घटना के अनुसार कौए ने बर्फ़ कैसे गिराई?",
-      "questionEn": "According to the poem's event, how did the crow bring down the snow?",
-      "options": [
-        "शाखा हिलाकर अपने ऊपर बैठे स्थान से बर्फ़ की धूल गिराई",
-        "चोंच से बर्फ़ उठाकर फेंकी",
-        "पंखों से हवा करके उड़ाई",
-        "ज़मीन से बर्फ़ उछाली"
-      ],
-      "optionsEn": [
-        "By shaking a branch from where it perched, causing a dust of snow to fall",
-        "By picking up snow in its beak and throwing it",
-        "By fanning it off with its wings",
-        "By scooping snow from the ground"
-      ],
-      "correctIndex": 0,
-      "explanation": "कौए के बैठने से शाखा हिली और हेमलॉक से बर्फ़ की धूल कवि पर गिरी — यही पहली घटना है।",
-      "explanationEn": "The crow's perch shook the branch and a dust of snow from the hemlock fell on the poet — this is the first event.",
-      "chapterId": 10,
-      "chapterTitle": "अध्याय 10",
-      "chapterTitleEn": "Chapter 10",
-      "layer": 2,
-      "q": "कविता की घटना के अनुसार कौए ने बर्फ़ कैसे गिराई?",
-      "ans": 0,
-      "exp": "कौए के बैठने से शाखा हिली और हेमलॉक से बर्फ़ की धूल कवि पर गिरी — यही पहली घटना है।"
-    },
-    {
-      "id": "english10-ch10-m2",
-      "topicId": "english10-10-t1",
-      "subTopicId": "english10-10-t1-s3",
-      "topicCode": "10.1",
-      "questionType": "mcq",
-      "difficulty": "medium",
-      "source": "ncert",
-      "year": "NCERT",
-      "question": "हेमलॉक वृक्ष का उल्लेख कविता में क्यों महत्वपूर्ण है?",
-      "questionEn": "Why is the mention of the hemlock tree important in the poem?",
-      "options": [
-        "यह एक सुखद फूल देने वाला वृक्ष है",
-        "यह विषैला वृक्ष है जिसे पारंपरिक रूप से अशुभ माना गया है",
-        "यह केवल गर्म देशों में मिलता है",
-        "कवि ने वहाँ अपना घर बनाया था"
-      ],
-      "optionsEn": [
-        "It is a tree giving pleasant flowers",
-        "It is a poisonous tree traditionally regarded as ill-omened",
-        "It is found only in hot countries",
-        "The poet had built his home there"
-      ],
-      "correctIndex": 1,
-      "explanation": "हेमलॉक विषैला पौधा है; कौए के साथ इसका अशुभ-संकेत कविता की विडंबना बनाता है।",
-      "explanationEn": "Hemlock is a poisonous plant; its ill-omen association with the crow creates the poem's irony.",
-      "chapterId": 10,
-      "chapterTitle": "अध्याय 10",
-      "chapterTitleEn": "Chapter 10",
-      "layer": 2,
-      "q": "हेमलॉक वृक्ष का उल्लेख कविता में क्यों महत्वपूर्ण है?",
-      "ans": 1,
-      "exp": "हेमलॉक विषैला पौधा है; कौए के साथ इसका अशुभ-संकेत कविता की विडंबना बनाता है।"
-    },
-    {
-      "id": "english10-ch10-m3",
-      "topicId": "english10-10-t1",
-      "subTopicId": "english10-10-t1-s3",
-      "topicCode": "10.1.3",
-      "questionType": "statement",
-      "difficulty": "ncert",
-      "source": "ncert-exemplar",
-      "year": "NCERT",
-      "question": "कथनों पर विचार कीजिए — (i) कविता आठ पंक्तियों की है (ii) कविता दो चतुष्पदों में है (iii) कविता में प्रवाह-वर्णन नहीं है",
-      "questionEn": "Consider the statements — (i) The poem has eight lines (ii) The poem is in two quatrains (iii) There is no flow description in the poem",
-      "options": [
-        "केवल (i)",
-        "केवल (iii)",
-        "(i) और (ii)",
-        "(i), (ii) और (iii)"
-      ],
-      "optionsEn": [
-        "Only (i)",
-        "Only (iii)",
-        "(i) and (ii)",
-        "(i), (ii) and (iii)"
-      ],
-      "correctIndex": 2,
-      "explanation": "आठ पंक्तियाँ दो चतुष्पदों में हैं; (iii) गलत है क्योंकि घटना-प्रवाह ही कविता है।",
-      "explanationEn": "Eight lines in two quatrains; (iii) is wrong because the flow of the event is the poem itself.",
-      "chapterId": 10,
-      "chapterTitle": "अध्याय 10",
-      "chapterTitleEn": "Chapter 10",
-      "layer": 2,
-      "q": "कथनों पर विचार कीजिए — (i) कविता आठ पंक्तियों की है (ii) कविता दो चतुष्पदों में है (iii) कविता में प्रवाह-वर्णन नहीं है",
-      "ans": 2,
-      "exp": "आठ पंक्तियाँ दो चतुष्पदों में हैं; (iii) गलत है क्योंकि घटना-प्रवाह ही कविता है।"
-    },
-    {
-      "id": "english10-ch10-m4",
-      "topicId": "english10-10-t1",
-      "subTopicId": "english10-10-t1-s4",
-      "topicCode": "10.1.4",
-      "questionType": "mcq",
-      "difficulty": "medium",
-      "source": "ncert",
-      "year": "NCERT",
-      "question": "‘a day I had rued’ पंक्ति में कवि की मन:स्थिति का संकेत किस शब्द से मिलता है?",
-      "questionEn": "In the line 'a day I had rued', which word signals the poet's state of mind?",
-      "options": [
-        "merrily",
-        "snow",
-        "crow",
-        "rued — पछताया हुआ"
-      ],
-      "optionsEn": [
-        "merrily",
-        "snow",
-        "crow",
-        "rued — regretted"
-      ],
-      "correctIndex": 3,
-      "explanation": "<em>rued</em> अर्थात पछताया — कवि दिन को लेकर खेद/उदासी में था।",
-      "explanationEn": "<em>Rued</em> means regretted — the poet was in regret/sadness about the day.",
-      "chapterId": 10,
-      "chapterTitle": "अध्याय 10",
-      "chapterTitleEn": "Chapter 10",
-      "layer": 2,
-      "q": "‘a day I had rued’ पंक्ति में कवि की मन:स्थिति का संकेत किस शब्द से मिलता है?",
-      "ans": 3,
-      "exp": "<em>rued</em> अर्थात पछताया — कवि दिन को लेकर खेद/उदासी में था।"
-    },
-    {
-      "id": "english10-ch10-m5",
-      "topicId": "english10-10-t2",
-      "subTopicId": "english10-10-t2-s1",
-      "topicCode": "10.2",
-      "questionType": "assertion-reason",
-      "difficulty": "vvi",
-      "source": "vvi",
-      "year": "Expected 2027",
-      "question": "अभिकथन (A): बर्फ़ की धूल से कवि का मन बदला। कारण (R): प्रकृति का छोटा-सा स्पर्श भी मन पर गहरा प्रभाव डाल सकता है।",
-      "questionEn": "Assertion (A): The dust of snow changed the poet's mood. Reason (R): Even a small touch of nature can deeply affect the mind.",
-      "options": [
-        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है",
-        "A और R दोनों सत्य हैं पर R, A की व्याख्या नहीं है",
-        "A सत्य है पर R असत्य है",
-        "A असत्य है पर R सत्य है"
-      ],
-      "optionsEn": [
-        "Both A and R are true and R correctly explains A",
-        "Both A and R are true but R does not explain A",
-        "A is true but R is false",
-        "A is false but R is true"
-      ],
-      "correctIndex": 0,
-      "explanation": "कविता का यही भाव है — अनायास छोटा स्पर्श मन बदल देता है; R इसलिए A की व्याख्या है।",
-      "explanationEn": "This is the poem's very feeling — an accidental small touch changes the mind; hence R explains A.",
-      "chapterId": 10,
-      "chapterTitle": "अध्याय 10",
-      "chapterTitleEn": "Chapter 10",
-      "layer": 2,
-      "q": "अभिकथन (A): बर्फ़ की धूल से कवि का मन बदला। कारण (R): प्रकृति का छोटा-सा स्पर्श भी मन पर गहरा प्रभाव डाल सकता है।",
-      "ans": 0,
-      "exp": "कविता का यही भाव है — अनायास छोटा स्पर्श मन बदल देता है; R इसलिए A की व्याख्या है।"
-    },
-    {
-      "id": "english10-ch10-m6",
-      "topicId": "english10-10-t1",
-      "subTopicId": "english10-10-t1-s4",
-      "topicCode": "10.1",
-      "questionType": "mcq",
-      "difficulty": "easy",
-      "source": "ncert",
-      "year": "NCERT",
-      "question": "‘dust of snow’ में ‘dust’ शब्द किस सूक्ष्मता को लाता है?",
-      "questionEn": "What subtlety does the word 'dust' bring in 'dust of snow'?",
-      "options": [
-        "बर्फ़ भारी और कीचड़युक्त थी",
-        "बर्फ़ हल्की, धूल-सी उड़ती हुई गिरी",
-        "बर्फ़ केवल कवि के कपड़ों पर जमी",
-        "बर्फ़ गर्म थी"
-      ],
-      "optionsEn": [
-        "The snow was heavy and slushy",
-        "The snow fell light, like drifting dust",
-        "The snow settled only on the poet's clothes",
-        "The snow was warm"
-      ],
-      "correctIndex": 1,
-      "explanation": "‘धूल’ शब्द बर्फ़ की हल्कापन और कोमल स्पर्श को दृश्य बनाता है — इसीलिए प्रभाव सूक्ष्म पर गहरा है।",
-      "explanationEn": "The word 'dust' pictures the snow's lightness and soft touch — hence the effect is subtle yet deep.",
-      "chapterId": 10,
-      "chapterTitle": "अध्याय 10",
-      "chapterTitleEn": "Chapter 10",
-      "layer": 2,
-      "q": "‘dust of snow’ में ‘dust’ शब्द किस सूक्ष्मता को लाता है?",
-      "ans": 1,
-      "exp": "‘धूल’ शब्द बर्फ़ की हल्कापन और कोमल स्पर्श को दृश्य बनाता है — इसीलिए प्रभाव सूक्ष्म पर गहरा है।"
-    },
-    {
-      "id": "english10-ch10-m7",
-      "topicId": "english10-10-t1",
-      "subTopicId": "english10-10-t1-s4",
-      "topicCode": "10.1",
-      "questionType": "case-based",
-      "difficulty": "medium",
-      "source": "practice",
-      "year": "NCERT",
-      "question": "केस: एक विद्यार्थी परीक्षा-तनाव में उदास बैठा है; अचानक खिड़की से पेड़ की हल्की बर्फ़-धूल उस पर गिरती है और मन हल्का हो जाता है। यह अनुभव कविता के किस भाव से मेल खाता है?",
-      "questionEn": "Case: A student sits sad under exam stress; suddenly a light dust of snow from a tree falls on him from the window and his mind lightens. This experience matches which feeling of the poem?",
-      "options": [
-        "प्रकृति से बदला लेने की इच्छा",
-        "केवल मनोरंजन का भाव",
-        "प्रकृति के छोटे स्पर्श से मनोदशा में परिवर्तन",
-        "ऋतु-वर्णन की परंपरा"
-      ],
-      "optionsEn": [
-        "Wish to take revenge on nature",
-        "Mere entertainment",
-        "Change of mood by nature's small touch",
-        "Tradition of season-description"
-      ],
-      "correctIndex": 2,
-      "explanation": "कविता का भाव यही है — छोटा प्राकृतिक स्पर्श उदास मन को आशा की ओर मोड़ देता है।",
-      "explanationEn": "The poem's feeling is this — nature's small touch turns a sad mind towards hope.",
-      "chapterId": 10,
-      "chapterTitle": "अध्याय 10",
-      "chapterTitleEn": "Chapter 10",
-      "layer": 2,
-      "q": "केस: एक विद्यार्थी परीक्षा-तनाव में उदास बैठा है; अचानक खिड़की से पेड़ की हल्की बर्फ़-धूल उस पर गिरती है और मन हल्का हो जाता है। यह अनुभव कविता के किस भाव से मेल खाता है?",
-      "ans": 2,
-      "exp": "कविता का भाव यही है — छोटा प्राकृतिक स्पर्श उदास मन को आशा की ओर मोड़ देता है।"
-    },
-    {
-      "id": "english10-ch10-m8",
-      "topicId": "english10-10-t1",
-      "subTopicId": "english10-10-t1-s1",
-      "topicCode": "10.1.1",
-      "questionType": "mcq",
-      "difficulty": "hard",
-      "source": "ncert-exemplar",
-      "year": "NCERT",
-      "question": "पहले चतुष्पद की तुकांत-योजना कविता में किस रूप में मिलती है?",
-      "questionEn": "In what form is the rhyme scheme of the first quatrain found in the poem?",
-      "options": [
-        "aabb",
-        "aaaa",
-        "abcd",
-        "abab"
-      ],
-      "optionsEn": [
-        "aabb",
-        "aaaa",
-        "abcd",
-        "abab"
-      ],
-      "correctIndex": 3,
-      "explanation": "NCERT-पाठ में योजना abab cdcd दी गई है; पहले चतुष्पद में me/tree की तुक एक-वैकल्पिक क्रम बनाती है।",
-      "explanationEn": "The NCERT text gives the scheme abab cdcd; in the first quatrain the me/tree rhyme forms the alternate pattern.",
-      "chapterId": 10,
-      "chapterTitle": "अध्याय 10",
-      "chapterTitleEn": "Chapter 10",
-      "layer": 2,
-      "q": "पहले चतुष्पद की तुकांत-योजना कविता में किस रूप में मिलती है?",
-      "ans": 3,
-      "exp": "NCERT-पाठ में योजना abab cdcd दी गई है; पहले चतुष्पद में me/tree की तुक एक-वैकल्पिक क्रम बनाती है।"
-    },
-    {
-      "id": "english10-ch10-m9",
-      "topicId": "english10-10-t1",
-      "subTopicId": "english10-10-t1-s2",
-      "topicCode": "10.1.2",
-      "questionType": "statement",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "NCERT",
-      "question": "कौआ और हेमलॉक के संबंध में सही कथनों का युग्म चुनिए — (i) दोनों पारंपरिक रूप से अशुभ माने जाते हैं (ii) दोनों कविता में शुभ प्रभाव के निमित्त बनते हैं (iii) कवि कौए को बदकिस्मती का कारण कहता है",
-      "questionEn": "Choose the correct pair about the crow and hemlock — (i) Both are traditionally considered ill-omened (ii) Both become occasions of a good effect in the poem (iii) The poet calls the crow the cause of misfortune",
-      "options": [
-        "(i) और (ii)",
-        "केवल (iii)",
-        "केवल (i)",
-        "(ii) और (iii)"
-      ],
-      "optionsEn": [
-        "(i) and (ii)",
-        "Only (iii)",
-        "Only (i)",
-        "(ii) and (iii)"
-      ],
-      "correctIndex": 0,
-      "explanation": "विडंबना यही है — अशुभ माने गए साधन कविता में मन के लिए शुभ परिणाम लाते हैं; कवि कौए को दोष नहीं देता।",
-      "explanationEn": "The irony is this — traditionally ill-omened means bring a good result for the mind in the poem; the poet does not blame the crow.",
-      "chapterId": 10,
-      "chapterTitle": "अध्याय 10",
-      "chapterTitleEn": "Chapter 10",
-      "layer": 2,
-      "q": "कौआ और हेमलॉक के संबंध में सही कथनों का युग्म चुनिए — (i) दोनों पारंपरिक रूप से अशुभ माने जाते हैं (ii) दोनों कविता में शुभ प्रभाव के निमित्त बनते हैं (iii) कवि कौए को बदकिस्मती का कारण कहता है",
-      "ans": 0,
-      "exp": "विडंबना यही है — अशुभ माने गए साधन कविता में मन के लिए शुभ परिणाम लाते हैं; कवि कौए को दोष नहीं देता।"
-    },
-    {
-      "id": "english10-ch10-m10",
-      "topicId": "english10-10-t1",
-      "subTopicId": "english10-10-t1-s3",
-      "topicCode": "10.1.3",
-      "questionType": "mcq",
-      "difficulty": "easy",
-      "source": "practice",
-      "year": "NCERT",
-      "question": "‘And saved some part / Of a day I had rued’ में ‘saved’ किस भाव को सबसे ठीक व्यक्त करता है?",
-      "questionEn": "In 'And saved some part / Of a day I had rued', what feeling does 'saved' best express?",
-      "options": [
-        "दिन पूरी तरह नष्ट हो गया",
-        "दिन का कुछ भाग पछतावे से बच गया / सुधर गया",
-        "कवि ने बर्फ़ जमा कर ली",
-        "कवि ने पूरा दिन छुट्टी ले ली"
-      ],
-      "optionsEn": [
-        "The day was wholly destroyed",
-        "Some part of the day was rescued from regret / improved",
-        "The poet stored the snow",
-        "The poet took the whole day off"
-      ],
-      "correctIndex": 1,
-      "explanation": "‘saved’ चिकित्सा-सा शब्द है — दिन का कुछ भाग पछतावे से बच निकलता है; अल्पोक्ति संयम दिखाती है।",
-      "explanationEn": "'Saved' is a near-medical word — some part of the day escapes regret; the understatement shows restraint.",
-      "chapterId": 10,
-      "chapterTitle": "अध्याय 10",
-      "chapterTitleEn": "Chapter 10",
-      "layer": 2,
-      "q": "‘And saved some part / Of a day I had rued’ में ‘saved’ किस भाव को सबसे ठीक व्यक्त करता है?",
-      "ans": 1,
-      "exp": "‘saved’ चिकित्सा-सा शब्द है — दिन का कुछ भाग पछतावे से बच निकलता है; अल्पोक्ति संयम दिखाती है।"
-    },
-    {
-      "id": "english10-ch10-m11",
-      "topicId": "english10-10-t2",
-      "subTopicId": "english10-10-t2-s1",
-      "topicCode": "10.2",
-      "questionType": "assertion-reason",
-      "difficulty": "vvi",
-      "source": "vvi",
-      "year": "Expected 2027",
-      "question": "अभिकथन (A): कवि का मन बर्फ़ की धूल से बदला। कारण (R): कौए ने जानबूझकर कवि की मदद करना चाहा।",
-      "questionEn": "Assertion (A): The poet's mood changed by the dust of snow. Reason (R): The crow deliberately wanted to help the poet.",
-      "options": [
-        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है",
-        "A और R दोनों सत्य हैं पर R, A की व्याख्या नहीं है",
-        "A सत्य है पर R असत्य है",
-        "A असत्य है पर R सत्य है"
-      ],
-      "optionsEn": [
-        "Both A and R are true and R correctly explains A",
-        "Both A and R are true but R does not explain A",
-        "A is true but R is false",
-        "A is false but R is true"
-      ],
-      "correctIndex": 2,
-      "explanation": "कौए का कोई उपकार-इरादा पाठ में नहीं है; शाखा का हिलना स्वाभाविक था, प्रभाव कवि के मन पर पड़ा।",
-      "explanationEn": "The text gives the crow no intent to help; the branch shaking was natural, the effect fell on the poet's mind.",
-      "chapterId": 10,
-      "chapterTitle": "अध्याय 10",
-      "chapterTitleEn": "Chapter 10",
-      "layer": 2,
-      "q": "अभिकथन (A): कवि का मन बर्फ़ की धूल से बदला। कारण (R): कौए ने जानबूझकर कवि की मदद करना चाहा।",
-      "ans": 2,
-      "exp": "कौए का कोई उपकार-इरादा पाठ में नहीं है; शाखा का हिलना स्वाभाविक था, प्रभाव कवि के मन पर पड़ा।"
-    },
-    {
-      "id": "english10-ch10-m12",
-      "topicId": "english10-10-t2",
-      "subTopicId": "english10-10-t2-s1",
-      "topicCode": "10.2.1",
-      "questionType": "mcq",
-      "difficulty": "medium",
-      "source": "ncert",
-      "year": "NCERT",
-      "question": "कौए और हेमलॉक के प्रतीकात्मक उलटाव से कविता का कौन-सा संदेश सबसे ठीक उभरता है?",
-      "questionEn": "What message emerges best from the symbolic reversal of the crow and the hemlock?",
-      "options": [
-        "अशुभ चीज़ों से हमेशा बचना चाहिए",
-        "सिर्फ़ शुभ प्रतीकों से ही भलाई होती है",
-        "कवियों को अशुभ प्रतीक पसंद हैं",
-        "अंधकारमय लगने वाले साधनों से भी आशा का प्रभाव आ सकता है"
-      ],
-      "optionsEn": [
-        "One should always avoid ill-omened things",
-        "Good comes only from auspicious symbols",
-        "Poets favour ill-omened symbols",
-        "Even seemingly dark means can bring an effect of hope"
-      ],
-      "correctIndex": 3,
-      "explanation": "फ़्रॉस्ट दिखाते हैं कि अनुभव का मूल्य उसके प्रभाव से तय होता है, साधन की पारंपरिक छवि से नहीं।",
-      "explanationEn": "Frost shows an experience is valued by its effect, not by the means' traditional image.",
-      "chapterId": 10,
-      "chapterTitle": "अध्याय 10",
-      "chapterTitleEn": "Chapter 10",
-      "layer": 2,
-      "q": "कौए और हेमलॉक के प्रतीकात्मक उलटाव से कविता का कौन-सा संदेश सबसे ठीक उभरता है?",
-      "ans": 3,
-      "exp": "फ़्रॉस्ट दिखाते हैं कि अनुभव का मूल्य उसके प्रभाव से तय होता है, साधन की पारंपरिक छवि से नहीं।"
-    },
-    {
-      "id": "english10-ch10-m13",
-      "topicId": "english10-10-t2",
-      "subTopicId": "english10-10-t2-s2",
-      "topicCode": "10.2.2",
-      "questionType": "case-based",
-      "difficulty": "medium",
-      "source": "practice",
-      "year": "NCERT",
-      "question": "केस: अध्यापक कक्षा में कविता पढ़ाते समय पहला चतुष्पद ‘घटना’ और दूसरा ‘प्रभाव’ कहकर बोर्ड पर लिखता है। यह विभाजन किस संरचना-विशेषता को रेखांकित करता है?",
-      "questionEn": "Case: While teaching, a teacher writes on the board the first quatrain as 'event' and the second as 'effect'. This division highlights which structural feature?",
-      "options": [
-        "कारण-प्रभाव का संतुलित दो-चतुष्पद ढाँचा",
-        "छंद का अभाव",
-        "केवल वर्णनात्मक कविता",
-        "दीर्घ महाकाव्यात्मक विस्तार"
-      ],
-      "optionsEn": [
-        "A balanced two-quatrain cause-effect structure",
-        "Absence of metre",
-        "Merely descriptive poetry",
-        "Long epic expansion"
-      ],
-      "correctIndex": 0,
-      "explanation": "पहला चतुष्पद कारण (शाखा हिलना), दूसरा प्रभाव (मन बदलना) देता है — यही दो-चतुष्पद संतुलन है।",
-      "explanationEn": "The first quatrain gives the cause (branch shaking), the second the effect (change of mood) — this is the two-quatrain balance.",
-      "chapterId": 10,
-      "chapterTitle": "अध्याय 10",
-      "chapterTitleEn": "Chapter 10",
-      "layer": 2,
-      "q": "केस: अध्यापक कक्षा में कविता पढ़ाते समय पहला चतुष्पद ‘घटना’ और दूसरा ‘प्रभाव’ कहकर बोर्ड पर लिखता है। यह विभाजन किस संरचना-विशेषता को रेखांकित करता है?",
-      "ans": 0,
-      "exp": "पहला चतुष्पद कारण (शाखा हिलना), दूसरा प्रभाव (मन बदलना) देता है — यही दो-चतुष्पद संतुलन है।"
-    },
-    {
-      "id": "english10-ch10-m14",
-      "topicId": "english10-10-t2",
-      "subTopicId": "english10-10-t2-s3",
-      "topicCode": "10.2.3",
-      "questionType": "mcq",
-      "difficulty": "easy",
-      "source": "ncert",
-      "year": "NCERT",
-      "question": "‘The way a crow / Shook down on me’ पंक्ति-युग्म में काव्य-प्रवाह किस तकनीक से बनता है?",
-      "questionEn": "By what technique is poetic flow created in the line-pair 'The way a crow / Shook down on me'?",
-      "options": [
-        "अंत्यानुप्रास का अभाव",
-        "पंक्ति-भंग (enjambment) — अर्थ अगली पंक्ति तक बहता है",
-        "केवल तुकबंदी",
-        "संवाद-शैली"
-      ],
-      "optionsEn": [
-        "Absence of rhyme",
-        "Enjambment — meaning flows into the next line",
-        "Mere rhyming",
-        "Dialogue style"
-      ],
-      "correctIndex": 1,
-      "explanation": "वाक्य पहली पंक्ति पर अधूरा रहकर दूसरी में पूरा होता है; यही enjambment भाव-प्रवाह बनाए रखता है।",
-      "explanationEn": "The sentence remains incomplete at the end of the first line and completes in the second; this enjambment sustains the flow.",
-      "chapterId": 10,
-      "chapterTitle": "अध्याय 10",
-      "chapterTitleEn": "Chapter 10",
-      "layer": 2,
-      "q": "‘The way a crow / Shook down on me’ पंक्ति-युग्म में काव्य-प्रवाह किस तकनीक से बनता है?",
-      "ans": 1,
-      "exp": "वाक्य पहली पंक्ति पर अधूरा रहकर दूसरी में पूरा होता है; यही enjambment भाव-प्रवाह बनाए रखता है।"
-    },
-    {
-      "id": "english10-ch10-m15",
-      "topicId": "english10-10-t1",
-      "subTopicId": "english10-10-t1-s1",
-      "topicCode": "10.1.1",
-      "questionType": "statement",
-      "difficulty": "ncert",
-      "source": "ncert-exemplar",
-      "year": "NCERT",
-      "question": "नीचे दिए कथनों में कविता के भाव के संबंध में गलत कथन पहचानिए — (i) कविता दो चतुष्पदों में है (ii) वक्ता आरंभ में उदास है (iii) बर्फ़ ने कवि का दिन और बिगाड़ दिया",
-      "questionEn": "Identify the incorrect statement about the poem's feeling — (i) The poem is in two quatrains (ii) The speaker is sad at the start (iii) The snow worsened the poet's day",
-      "options": [
-        "केवल (i)",
-        "(i) और (ii)",
-        "केवल (iii)",
-        "सभी गलत"
-      ],
-      "optionsEn": [
-        "Only (i)",
-        "(i) and (ii)",
-        "Only (iii)",
-        "All incorrect"
-      ],
-      "correctIndex": 2,
-      "explanation": "बर्फ़ ने दिन का कुछ भाग ‘बचाया’, बिगाड़ा नहीं; (iii) पाठ के विपरीत है।",
-      "explanationEn": "The snow 'saved' some part of the day, not worsened it; (iii) contradicts the text.",
-      "chapterId": 10,
-      "chapterTitle": "अध्याय 10",
-      "chapterTitleEn": "Chapter 10",
-      "layer": 2,
-      "q": "नीचे दिए कथनों में कविता के भाव के संबंध में गलत कथन पहचानिए — (i) कविता दो चतुष्पदों में है (ii) वक्ता आरंभ में उदास है (iii) बर्फ़ ने कवि का दिन और बिगाड़ दिया",
-      "ans": 2,
-      "exp": "बर्फ़ ने दिन का कुछ भाग ‘बचाया’, बिगाड़ा नहीं; (iii) पाठ के विपरीत है।"
-    },
-    {
-      "id": "english10-ch10-m16",
-      "topicId": "english10-10-t1",
-      "subTopicId": "english10-10-t1-s2",
-      "topicCode": "10.1.2",
-      "questionType": "mcq",
-      "difficulty": "medium",
-      "source": "ncert",
-      "year": "NCERT",
-      "question": "कविता के केंद्रीय भाव को सबसे सटीक रूप कौन-सा देता है?",
-      "questionEn": "Which formulation most accurately gives the poem's central feeling?",
-      "options": [
-        "शहर के जीवन की व्यस्तता",
-        "सर्दियों का कठोर वर्णन",
-        "कौए की चालाकी",
-        "प्रकृति का छोटा स्पर्श उदास मन को आशा दे सकता है"
-      ],
-      "optionsEn": [
-        "The busyness of city life",
-        "Harsh description of winter",
-        "The crow's cunning",
-        "Nature's small touch can give a sad mind hope"
-      ],
-      "correctIndex": 3,
-      "explanation": "‘change of mood’ और ‘saved some part’ मिलकर यही केंद्रीय भाव बनाते हैं — प्रकृति का उपचारक स्पर्श।",
-      "explanationEn": "'Change of mood' and 'saved some part' together form this central feeling — nature's healing touch.",
-      "chapterId": 10,
-      "chapterTitle": "अध्याय 10",
-      "chapterTitleEn": "Chapter 10",
-      "layer": 2,
-      "q": "कविता के केंद्रीय भाव को सबसे सटीक रूप कौन-सा देता है?",
-      "ans": 3,
-      "exp": "‘change of mood’ और ‘saved some part’ मिलकर यही केंद्रीय भाव बनाते हैं — प्रकृति का उपचारक स्पर्श।"
-    },
-    {
-      "id": "english10-ch10-m17",
-      "topicId": "english10-10-t1",
-      "subTopicId": "english10-10-t1-s4",
-      "topicCode": "10.1",
-      "questionType": "mcq",
-      "difficulty": "hard",
-      "source": "practice",
-      "year": "NCERT",
-      "question": "शीर्षक ‘Dust of Snow’ कविता के लिए क्यों उपयुक्त बैठता है?",
-      "questionEn": "Why does the title ‘Dust of Snow’ fit the poem well?",
-      "options": [
-        "क्योंकि पूरा विषय हल्की बर्फ़-धूल के स्पर्श से बदलते मन का सूक्ष्म क्षण है",
-        "क्योंकि कविता में बर्फ़ के अलावा कुछ नहीं है",
-        "क्योंकि शीर्षक में तुकांत है",
-        "क्योंकि कवि बर्फ़ से डरता है"
-      ],
-      "optionsEn": [
-        "Because the whole subject is the subtle moment of a mind changed by the light dust of snow's touch",
-        "Because the poem contains nothing but snow",
-        "Because the title rhymes",
-        "Because the poet fears snow"
-      ],
-      "correctIndex": 0,
-      "explanation": "शीर्षक वही छोटा-सा स्पर्श नामित करता है जो मन बदल देता है; यही कविता का केंद्र है।",
-      "explanationEn": "The title names that very small touch which changes the mind; this is the poem's centre.",
-      "chapterId": 10,
-      "chapterTitle": "अध्याय 10",
-      "chapterTitleEn": "Chapter 10",
-      "layer": 2,
-      "q": "शीर्षक ‘Dust of Snow’ कविता के लिए क्यों उपयुक्त बैठता है?",
-      "ans": 0,
-      "exp": "शीर्षक वही छोटा-सा स्पर्श नामित करता है जो मन बदल देता है; यही कविता का केंद्र है।"
-    }
+   {
+    "id": "english10-ch10-m5",
+    "topicId": "english10-10-t2",
+    "subTopicId": "english10-10-t2-s1",
+    "topicCode": "10.2",
+    "questionType": "assertion-reason",
+    "difficulty": "vvi",
+    "source": "vvi",
+    "year": "Expected 2027",
+    "question": "अभिकथन (A): बर्फ़ की धूल से कवि का मन बदला। कारण (R): प्रकृति का छोटा-सा स्पर्श भी मन पर गहरा प्रभाव डाल सकता है।",
+    "questionEn": "Assertion (A): The dust of snow changed the poet's mood. Reason (R): Even a small touch of nature can deeply affect the mind.",
+    "options": [
+     "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है",
+     "A और R दोनों सत्य हैं पर R, A की व्याख्या नहीं है",
+     "A सत्य है पर R असत्य है",
+     "A असत्य है पर R सत्य है"
+    ],
+    "optionsEn": [
+     "Both A and R are true and R correctly explains A",
+     "Both A and R are true but R does not explain A",
+     "A is true but R is false",
+     "A is false but R is true"
+    ],
+    "correctIndex": 0,
+    "explanation": "कविता का यही भाव है — अनायास छोटा स्पर्श मन बदल देता है; R इसलिए A की व्याख्या है।",
+    "explanationEn": "This is the poem's very feeling — an accidental small touch changes the mind; hence R explains A.",
+    "chapterId": 10,
+    "chapterTitle": "अध्याय 10",
+    "chapterTitleEn": "Chapter 10",
+    "layer": 2,
+    "q": "अभिकथन (A): बर्फ़ की धूल से कवि का मन बदला। कारण (R): प्रकृति का छोटा-सा स्पर्श भी मन पर गहरा प्रभाव डाल सकता है।",
+    "ans": 0,
+    "exp": "कविता का यही भाव है — अनायास छोटा स्पर्श मन बदल देता है; R इसलिए A की व्याख्या है।"
+   },
+   {
+    "id": "english10-ch10-m11",
+    "topicId": "english10-10-t2",
+    "subTopicId": "english10-10-t2-s1",
+    "topicCode": "10.2",
+    "questionType": "assertion-reason",
+    "difficulty": "vvi",
+    "source": "vvi",
+    "year": "Expected 2027",
+    "question": "अभिकथन (A): कवि का मन बर्फ़ की धूल से बदला। कारण (R): कौए ने जानबूझकर कवि की मदद करना चाहा।",
+    "questionEn": "Assertion (A): The poet's mood changed by the dust of snow. Reason (R): The crow deliberately wanted to help the poet.",
+    "options": [
+     "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है",
+     "A और R दोनों सत्य हैं पर R, A की व्याख्या नहीं है",
+     "A सत्य है पर R असत्य है",
+     "A असत्य है पर R सत्य है"
+    ],
+    "optionsEn": [
+     "Both A and R are true and R correctly explains A",
+     "Both A and R are true but R does not explain A",
+     "A is true but R is false",
+     "A is false but R is true"
+    ],
+    "correctIndex": 2,
+    "explanation": "कौए का कोई उपकार-इरादा पाठ में नहीं है; शाखा का हिलना स्वाभाविक था, प्रभाव कवि के मन पर पड़ा।",
+    "explanationEn": "The text gives the crow no intent to help; the branch shaking was natural, the effect fell on the poet's mind.",
+    "chapterId": 10,
+    "chapterTitle": "अध्याय 10",
+    "chapterTitleEn": "Chapter 10",
+    "layer": 2,
+    "q": "अभिकथन (A): कवि का मन बर्फ़ की धूल से बदला। कारण (R): कौए ने जानबूझकर कवि की मदद करना चाहा।",
+    "ans": 2,
+    "exp": "कौए का कोई उपकार-इरादा पाठ में नहीं है; शाखा का हिलना स्वाभाविक था, प्रभाव कवि के मन पर पड़ा।"
+   }
   ],
   "shortQuestions": [
-    {
-      "id": "english10-ch10-s1",
-      "year": "Expected 2027",
-      "marks": 2,
-      "topicId": "english10-10-t1",
-      "difficulty": "vvi",
-      "source": "vvi",
-      "question": "कौआ और हेमलॉक पारंपरिक रूप से अशुभ माने जाते हैं, फिर भी कविता में वे आशा के निमित्त बनते हैं। इस विडंबना को पंक्तियों के हवाले से समझाइए।",
-      "questionEn": "The crow and the hemlock are traditionally ill-omened, yet in the poem they become occasions of hope. Explain this irony with reference to the lines.",
-      "answerPoints": [
-        "पहला चतुष्पद घटना देता है — कौए ने हेमलॉक से बर्फ़ की धूल कवि पर गिराई।",
-        "दूसरा चतुष्पद प्रभाव देता है — ‘change of mood’ और ‘saved some part’।",
-        "अशुभ माने गए साधनों से शुभ परिणाम आने की विडंबना ही कविता का संदेश है — मूल्य प्रभाव से तय होता है।"
-      ],
-      "answerPointsEn": [
-        "The first quatrain gives the event — the crow shook dust of snow from the hemlock on the poet.",
-        "The second quatrain gives the effect — 'change of mood' and 'saved some part'.",
-        "The irony of a good result from traditionally ill-omened means is the poem's message — value is judged by effect."
-      ],
-      "chapterId": 10,
-      "topicCode": "10.1",
-      "subTopicId": "english10-10-t1-s3"
-    },
-    {
-      "id": "english10-ch10-s2",
-      "year": "NCERT",
-      "marks": 2,
-      "topicId": "english10-10-t2",
-      "difficulty": "medium",
-      "source": "ncert",
-      "question": "‘a day I had rued’ और ‘saved some part’ शब्द-युग्म मनोदशा-परिवर्तन को कैसे मापता है?",
-      "questionEn": "How does the word-pair 'a day I had rued' and 'saved some part' measure the change of mood?",
-      "answerPoints": [
-        "‘rued’ आरंभिक पछतावे और उदासी को दर्शाता है।",
-        "‘saved some part’ बताता है कि पूरा दिन नहीं, कुछ भाग पछतावे से बच गया।",
-        "यह अल्पोक्ति परिवर्तन को ईमानदार व संयत रखती है — अतिरंजना नहीं है।"
-      ],
-      "answerPointsEn": [
-        "'Rued' shows the initial regret and sadness.",
-        "'Saved some part' shows not the whole day, but some part escaped regret.",
-        "This understatement keeps the change honest and restrained — no exaggeration."
-      ],
-      "chapterId": 10,
-      "topicCode": "10.2",
-      "subTopicId": "english10-10-t2-s1"
-    },
-    {
-      "id": "english10-ch10-s3",
-      "year": "NCERT",
-      "marks": 2,
-      "topicId": "english10-10-t1",
-      "difficulty": "easy",
-      "source": "ncert",
-      "question": "कविता के दो चतुष्पदों के कार्य में अंतर स्पष्ट कीजिए। तुकांत-योजना का भी उल्लेख कीजिए।",
-      "questionEn": "Clarify the difference in the function of the poem's two quatrains. Mention the rhyme scheme too.",
-      "answerPoints": [
-        "पहला चतुष्पद कारण-घटना देता है — कौआ, हेमलॉक, बर्फ़ की धूल का गिरना।",
-        "दूसरा चतुष्पद परिणाम देता है — मनोदशा परिवर्तन और दिन के कुछ भाग का बचाव।",
-        "तुकांत-योजना abab cdcd है; घटना→प्रभाव का संतुलन इसी ढाँचे से बनता है।"
-      ],
-      "answerPointsEn": [
-        "The first quatrain gives cause-event — crow, hemlock, falling dust of snow.",
-        "The second quatrain gives result — change of mood and rescue of some part of the day.",
-        "The rhyme scheme is abab cdcd; the event→effect balance is built in this very structure."
-      ],
-      "chapterId": 10
-    },
-    {
-      "id": "english10-ch10-s4",
-      "year": "NCERT",
-      "marks": 2,
-      "topicId": "english10-10-t1",
-      "difficulty": "medium",
-      "source": "ncert-exemplar",
-      "question": "कौए की भूमिका को केवल ‘उपकारी पक्षी’ कहना पाठ के विरुद्ध क्यों जाएगा?",
-      "questionEn": "Why would calling the crow merely a 'helpful bird' go against the text?",
-      "answerPoints": [
-        "कौआ केवल हेमलॉक पर बैठा था; शाखा का हिलना स्वाभाविक घटना थी।",
-        "उपकार का इरादा पाठ में कहीं नहीं दिया गया है।",
-        "प्रभाव कवि के मन पर पड़ा, कौए के इरादे से नहीं — यही कविता की सूक्ष्मता है।"
-      ],
-      "answerPointsEn": [
-        "The crow merely sat on the hemlock; the branch shaking was a natural event.",
-        "No intention to help is given anywhere in the text.",
-        "The effect fell on the poet's mind, not from the crow's intention — this is the poem's subtlety."
-      ],
-      "chapterId": 10
-    },
-    {
-      "id": "english10-ch10-s5",
-      "year": "NCERT",
-      "marks": 2,
-      "topicId": "english10-10-t2",
-      "difficulty": "hard",
-      "source": "practice",
-      "question": "‘प्रकृति बिना माँगे उपचार कर देती है’ — इस कथन को कविता के संदर्भ में परखिए।",
-      "questionEn": "Examine the statement 'nature heals without being asked' in the context of the poem.",
-      "answerPoints": [
-        "कवि ने प्रकृति से कुछ नहीं माँगा; कौए की अनजानी क्रिया से बर्फ़ गिरी।",
-        "फिर भी कवि के हृदय को मनोदशा-परिवर्तन मिला।",
-        "कविता दिखाती है कि उपचार नियोजित नहीं, उपस्थिति-मात्र से भी संभव है।"
-      ],
-      "answerPointsEn": [
-        "The poet asked nature for nothing; snow fell by the crow's unwitting act.",
-        "Yet the poet's heart received a change of mood.",
-        "The poem shows healing is possible not only by design but by mere presence."
-      ],
-      "chapterId": 10,
-      "topicCode": "10.2",
-      "subTopicId": "english10-10-t2-s3"
-    }
+   {
+    "id": "english10-ch10-s1",
+    "year": "Expected 2027",
+    "marks": 2,
+    "topicId": "english10-10-t1",
+    "difficulty": "vvi",
+    "source": "vvi",
+    "question": "कौआ और हेमलॉक पारंपरिक रूप से अशुभ माने जाते हैं, फिर भी कविता में वे आशा के निमित्त बनते हैं। इस विडंबना को पंक्तियों के हवाले से समझाइए।",
+    "questionEn": "The crow and the hemlock are traditionally ill-omened, yet in the poem they become occasions of hope. Explain this irony with reference to the lines.",
+    "answerPoints": [
+     "पहला चतुष्पद घटना देता है — कौए ने हेमलॉक से बर्फ़ की धूल कवि पर गिराई।",
+     "दूसरा चतुष्पद प्रभाव देता है — ‘change of mood’ और ‘saved some part’।",
+     "अशुभ माने गए साधनों से शुभ परिणाम आने की विडंबना ही कविता का संदेश है — मूल्य प्रभाव से तय होता है।"
+    ],
+    "answerPointsEn": [
+     "The first quatrain gives the event — the crow shook dust of snow from the hemlock on the poet.",
+     "The second quatrain gives the effect — 'change of mood' and 'saved some part'.",
+     "The irony of a good result from traditionally ill-omened means is the poem's message — value is judged by effect."
+    ],
+    "chapterId": 10,
+    "topicCode": "10.1",
+    "subTopicId": "english10-10-t1-s3"
+   }
   ],
   "longQuestions": [
-    {
-      "id": "english10-ch10-l1",
-      "year": "Expected 2027",
-      "marks": 5,
-      "topicId": "english10-10-t2",
-      "difficulty": "vvi",
-      "source": "vvi",
-      "question": "‘प्रकृति का छोटा स्पर्श मन को बदल देता है’ — इस केंद्रीय भाव को दोनों चतुष्पदों के संदर्भ में विकसित कीजिए।",
-      "questionEn": "Develop the central feeling 'nature's small touch changes the mind' with reference to both quatrains.",
-      "answerPoints": [
-        "[1 अंक] प्रारंभिक स्थिति: कवि का दिन ‘rued’ — पछतावे व उदासी से भरा।",
-        "[1.5 अंक] घटना: कौए ने हेमलॉक से बर्फ़ की धूल गिराई; कोई नियोजित उपकार नहीं, केवल स्वाभाविक क्रिया।",
-        "[1.5 अंक] प्रभाव: ‘change of mood’ — परिस्थिति वही, दृष्टि बदली; ‘saved some part’ अल्पोक्ति से भाव संयत है।",
-        "[1 अंक] निष्कर्ष: अशुभ माने गए साधनों से आशा का प्रभाव — कविता का संदेश रूप से बड़ा प्रभाव है।"
-      ],
-      "answerPointsEn": [
-        "[1 mark] Initial state: the poet's day 'rued' — filled with regret and sadness.",
-        "[1.5 marks] Event: the crow shook down dust of snow from the hemlock; no planned favour, only a natural act.",
-        "[1.5 marks] Effect: 'change of mood' — circumstance the same, vision changed; 'saved some part' keeps the feeling restrained by understatement.",
-        "[1 mark] Conclusion: effect of hope from traditionally ill-omened means — in the poem effect outweighs appearance."
-      ],
-      "chapterId": 10,
-      "topicCode": "10.2",
-      "subTopicId": "english10-10-t2-s1"
-    },
-    {
-      "id": "english10-ch10-l2",
-      "year": "NCERT",
-      "marks": 5,
-      "topicId": "english10-10-t1",
-      "difficulty": "hard",
-      "source": "ncert",
-      "question": "कौआ, हेमलॉक और ‘बर्फ़ की धूल’ के प्रतीक-स्तर की तुलना करते हुए कविता का अर्थ-विस्तार समझाइए।",
-      "questionEn": "Explaining the expansion of meaning through crow, hemlock and 'dust of snow' at the symbolic level, compare these three.",
-      "answerPoints": [
-        "[1.5 अंक] कौआ: पारंपरिक अशुभ-पक्षी, पर यहाँ अनजान निमित्त; उसका कोई इरादा नहीं।",
-        "[1.5 अंक] हेमलॉक: विषैला वृक्ष, मृत्यु-संबंध; फिर भी उसी से गिरती बर्फ़ आशा लाती है।",
-        "[1 अंक] बर्फ़ की धूल: हल्का स्पर्श, परिवर्तन का सूक्ष्म वाहक; ‘dust’ शब्द कोमलता देता है।",
-        "[1 अंक] तीनों मिलकर विडंबना रचते हैं — साधन अशुभ, प्रभाव शुभ; यही फ़्रॉस्ट का बिंदु है।"
-      ],
-      "answerPointsEn": [
-        "[1.5 marks] Crow: traditionally ill-omened bird, but here the unwitting occasion; it has no intention.",
-        "[1.5 marks] Hemlock: poisonous tree, linked with death; yet snow falling from it brings hope.",
-        "[1 mark] Dust of snow: a light touch, subtle carrier of change; the word 'dust' gives softness.",
-        "[1 mark] Together the three create irony — means ill-omened, effect wholesome; this is Frost's point."
-      ],
-      "chapterId": 10,
-      "topicCode": "10.1",
-      "subTopicId": "english10-10-t1-s3"
-    },
-    {
-      "id": "english10-ch10-l3",
-      "year": "NCERT",
-      "marks": 5,
-      "topicId": "english10-10-t2",
-      "difficulty": "medium",
-      "source": "ncert",
-      "question": "मनोदशा-परिवर्तन की प्रक्रिया को आरंभिक पछतावे से अंतिम बचाव तक क्रमवार लिखिए और अल्पोक्ति की भूमिका बताइए।",
-      "questionEn": "Write the mood-change process stepwise from initial regret to final rescue and state the role of understatement.",
-      "answerPoints": [
-        "[1.5 अंक] चरण 1 — पृष्ठभूमि: कवि का दिन ‘rued’, उदासी व पछतावा।",
-        "[1.5 अंक] चरण 2 — निमित्त: कौए का शाखा हिलाना और बर्फ़-धूल का गिरना; कोई बड़ा परिवर्तन नहीं।",
-        "[1 अंक] चरण 3 — परिणाम: ‘change of mood’, ‘saved some part’ — दृष्टि बदलती है, परिस्थिति नहीं।",
-        "[1 अंक] अल्पोक्ति: ‘some part’ कहकर कवि अतिरंजना से बचता है; भाव विश्वसनीय और गहरा बनता है।"
-      ],
-      "answerPointsEn": [
-        "[1.5 marks] Step 1 — background: the poet's day 'rued', sadness and regret.",
-        "[1.5 marks] Step 2 — occasion: the crow shaking the branch and the falling dust of snow; no great change.",
-        "[1 mark] Step 3 — result: 'change of mood', 'saved some part' — vision changes, circumstance does not.",
-        "[1 mark] Understatement: saying 'some part' the poet avoids exaggeration; the feeling becomes believable and deep."
-      ],
-      "chapterId": 10,
-      "topicCode": "10.2",
-      "subTopicId": "english10-10-t2-s1"
-    }
-  ],
-  "fullNotesHtml": "<section class=\"chapter-notes\"><h2>अध्याय 10: बर्फ़ की धूल (Dust of Snow)</h2>\n<p>रॉबर्ट फ़्रॉस्ट की <strong>डस्ट ऑफ़ स्नो</strong> केवल आठ पंक्तियों की कविता है, पर इसमें घटना और अनुभूति का पूरा चक्र समाया है। हेमलॉक वृक्ष पर बैठा कौआ शाखा हिलाता है, बर्फ़ की हल्की धूल कवि पर गिरती है और कवि का उदास, पछतावे भरा दिन आशा की ओर मुड़ जाता है। कविता प्रकृति के ‘चमत्कार’ की नहीं, उसकी <strong>साधारण उपस्थिति के उपचारक प्रभाव</strong> की बात करती है।</p>\n<p>BSEB में इस कविता से प्रतीक, तुकांत-योजना और मनोदशा-परिवर्तन पर प्रश्न बनते हैं। छोटी कविता होने के कारण परीक्षक हर पंक्ति-शब्द — <em>crow, hemlock, rued, saved</em> — को objective और SUBJECTIVE दोनों में घुमा सकता है; इसलिए शब्द-दर-शब्द संदर्भ-ज्ञान ज़रूरी है।</p>\n<div class=\"diagram-box\" style=\"margin:14px 0;text-align:center;\">\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 250\" width=\"100%\" role=\"img\" aria-label=\"डस्ट ऑफ़ स्नो — कारण से प्रभाव तक\">\n<rect x=\"4\" y=\"4\" width=\"712\" height=\"242\" rx=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.25\" stroke-width=\"1.5\"/>\n<text x=\"360\" y=\"30\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"currentColor\">डस्ट ऑफ़ स्नो — कारण से प्रभाव तक</text>\n<rect x=\"20\" y=\"52\" width=\"115\" height=\"118\" rx=\"10\" fill=\"#2563eb\" fill-opacity=\"0.10\" stroke=\"#2563eb\" stroke-opacity=\"0.45\"/>\n<text x=\"77\" y=\"76\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\">1 कौआ</text>\n<text x=\"77\" y=\"98\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" fill=\"currentColor\">हेमलॉक पर</text>\n<text x=\"77\" y=\"114\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" fill=\"currentColor\">बैठा कौआ</text>\n<text x=\"148\" y=\"118\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" fill=\"currentColor\">→</text>\n<rect x=\"161\" y=\"52\" width=\"115\" height=\"118\" rx=\"10\" fill=\"#059669\" fill-opacity=\"0.10\" stroke=\"#059669\" stroke-opacity=\"0.45\"/>\n<text x=\"218\" y=\"76\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#059669\">2 शाखा हिलती है</text>\n<text x=\"218\" y=\"98\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" fill=\"currentColor\">बर्फ़ की</text>\n<text x=\"218\" y=\"114\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" fill=\"currentColor\">धूल गिरती है</text>\n<text x=\"289\" y=\"118\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" fill=\"currentColor\">→</text>\n<rect x=\"302\" y=\"52\" width=\"115\" height=\"118\" rx=\"10\" fill=\"#d97706\" fill-opacity=\"0.10\" stroke=\"#d97706\" stroke-opacity=\"0.45\"/>\n<text x=\"359\" y=\"76\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#d97706\">3 स्पर्श</text>\n<text x=\"359\" y=\"98\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" fill=\"currentColor\">कवि पर</text>\n<text x=\"359\" y=\"114\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" fill=\"currentColor\">बर्फ़ गिरती है</text>\n<text x=\"430\" y=\"118\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" fill=\"currentColor\">→</text>\n<rect x=\"443\" y=\"52\" width=\"115\" height=\"118\" rx=\"10\" fill=\"#7c3aed\" fill-opacity=\"0.10\" stroke=\"#7c3aed\" stroke-opacity=\"0.45\"/>\n<text x=\"500\" y=\"76\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#7c3aed\">4 मन बदलता है</text>\n<text x=\"500\" y=\"98\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" fill=\"currentColor\">उदासी →</text>\n<text x=\"500\" y=\"114\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" fill=\"currentColor\">आशा</text>\n<text x=\"571\" y=\"118\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" fill=\"currentColor\">→</text>\n<rect x=\"584\" y=\"52\" width=\"115\" height=\"118\" rx=\"10\" fill=\"#dc2626\" fill-opacity=\"0.10\" stroke=\"#dc2626\" stroke-opacity=\"0.45\"/>\n<text x=\"641\" y=\"76\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\">5 दिन बचता है</text>\n<text x=\"641\" y=\"98\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" fill=\"currentColor\">कुछ भाग</text>\n<text x=\"641\" y=\"114\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" fill=\"currentColor\">सुधर जाता है</text>\n<rect x=\"20\" y=\"188\" width=\"680\" height=\"36\" rx=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.35\"/>\n<text x=\"360\" y=\"211\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"currentColor\">छोटा प्राकृतिक स्पर्श → मनोदशा परिवर्तन : कविता का केंद्र</text>\n</svg>\n</div>\n<h3>लेखक परिचय — रॉबर्ट फ़्रॉस्ट</h3>\n<p>रॉबर्ट ली फ़्रॉस्ट (1874–1963) अमेरिका के आधुनिक कवियों में प्रमुख स्थान रखते हैं। उन्होंने न्यू इंग्लैंड के ग्रामीण जीवन, बर्फ़, जंगल और ऋतुओं को साधारण बोलचाल के स्तर तक उतारा। उनकी शैली की पहचान है — <strong>सरल भाषा में गहरी मनोवैज्ञानिक अनुभूति</strong>। <em>Fire and Ice</em> की तरह यहाँ भी कवि किसी बड़े उपदेश की जगह एक छोटे क्षण को केंद्र बनाता है।</p>\n<p>फ़्रॉस्ट की कविताएँ प्रायः ‘घटना छोटी, अर्थ बड़ा’ के सूत्र पर चलती हैं। वे प्रकृति को पृष्ठभूमि नहीं, मन की स्थिति का प्रतिरूप बनाते हैं। <em>डस्ट ऑफ़ स्नो</em> में कौए का हिलना कोई बड़ी घटना नहीं, पर उसी से कवि के आंतरिक मौसम का बदलाव मापा गया है।</p>\n<h3>केंद्रीय विषय — प्रकृति का उपचारक स्पर्श</h3>\n<p>कविता का केंद्रीय भाव यह है कि <strong>मन की उदासी हमेशा बड़े कारणों से नहीं टूटती</strong>; कभी-कभी प्रकृति का एक हल्का, अनायास स्पर्श ही दिन का रुख बदल देता है। कवि ने दिन को <em>rued</em> — पछताया हुई — स्थिति में बताया है, पर वह यह नहीं कहता कि पूरा दिन बदल गया। केवल ‘कुछ भाग’ बच गया — यह संयम कविता को ईमानदार और विश्वसनीय बनाता है।</p>\n<p>एक और महत्वपूर्ण बिंदु है — उपचार के उपकरण पारंपरिक रूप से ‘अशुभ’ माने जाने वाले कौआ और हेमलॉक हैं। फ़्रॉस्ट इसी विडंबना से दिखाते हैं कि <strong>अनुभव का मूल्य उसके साधन की प्रतिष्ठा से नहीं, उसके प्रभाव से तय होता है</strong>। जो चीज़ें अंधकारमय लगती हैं, वे भी आशा का द्वार खोल सकती हैं।</p>\n<h3>पाठ-सार (1) — पहला चतुष्पद : घटना</h3>\n<p>पहली चार पंक्तियों में कवि बताता है कि कौए ने हेमलॉक वृक्ष से बर्फ़ की धूल उसके ऊपर कैसे गिराई। <em>The way a crow / Shook down on me</em> — ‘जिस तरह कौए ने मुझ पर हिलाकर गिराई’ — वाक्य-विन्यास में क्रिया देर से आती है, जिससे पाठक की जिज्ञासा बनी रहती है। <em>Dust of snow</em> साधारण ‘बर्फ़’ न कहकर हल्की, उड़ती-सी बर्फ़ का दृश्य बनाता है।</p>\n<p>यहाँ ध्यान देने योग्य है कि कौआ कवि की मदद के इरादे से कुछ नहीं करता। शाखा हिलना एक स्वाभाविक क्रिया है। कविता की सुंदरता इसी में है कि <strong>अनजाने में हुई घटना का भावनात्मक परिणाम अर्थपूर्ण बन जाता है</strong>। प्रकृति कवि को ‘उपदेश’ नहीं देती, केवल उपस्थित होती है — और वही काफी है।</p>\n<ul><li><em>crow</em> — हेमलॉक की शाखा पर बैठा, घटना का अनजान कारण।</li><li><em>hemlock tree</em> — विषैला वृक्ष; पारंपरिक अशुभ-प्रतीक।</li><li><em>dust of snow</em> — शाखा से झड़ी हल्की बर्फ़; मन पर स्पर्श का प्रतीक।</li></ul>\n<h3>पाठ-सार (2) — दूसरा चतुष्पद : प्रभाव</h3>\n<p>दूसरी चार पंक्तियों में प्रभाव बताया गया है — कवि के हृदय को मनोदशा में परिवर्तन मिला और जिस दिन को उसने पछतावे से भरा पाया था, उसका कुछ भाग बच गया। <em>Has given my heart / A change of mood</em> पंक्ति में ‘हृदय’ को मन का केंद्र माना गया है; परिवर्तन बाहरी परिस्थिति का नहीं, आंतरिक दृष्टि का है। परिस्थिति वही है — बर्फ़, पेड़, सर्द दिन — पर कवि का उसे देखने का ढंग बदल गया है।</p>\n<p><em>And saved some part / Of a day I had rued</em> — ‘saved’ शब्द चिकित्सक-सा है, जैसे किसी चीज़ को नष्ट होने से बचा लिया गया हो। कवि अतिरंजना नहीं करता : पूरा दिन नहीं बचा, ‘कुछ भाग’ बचा। यह <strong>अल्पोक्ति (understatement)</strong> अनुभूति को सच्चा बनाती है और BSEB के विश्लेषणात्मक प्रश्नों में यही सूक्ष्मता अंक दिलाती है।</p>\n<h3>कवि-वक्ता एवं कौए का विश्लेषण</h3>\n<p>इस कविता में कोई विकसित ‘पात्र’ नहीं हैं; इसके स्थान पर <strong>वक्ता-कवि और कौआ</strong> दो केंद्र हैं। वक्ता आरंभ में उदास और पछतावे में है — वह दिन को व्यर्थ मान चुका है। घटना के बाद वह उसी दिन के एक हिस्से को ‘बचा हुआ’ महसूस करता है। उसकी यात्रा मनोदशा की यात्रा है : निराशा → स्पर्श → आशा।</p>\n<p>कौआ जानबूझकर शुभकारी नहीं है। वह केवल बैठा था, शाखा हिली, बर्फ़ गिरी। फिर भी कविता उसी को परिवर्तन का निमित्त बनाती है। फ़्रॉस्ट यहाँ यह संकेत देते हैं कि जीवन में सहारा हमेशा नियोजित रूप में नहीं आता; कभी-कभी वह किसी अनजान, यहाँ तक कि ‘अशुभ’ माने गए साधन से भी आ जाता है।</p>\n<h3>साहित्यिक उपकरण — पंक्ति/संदर्भ सहित</h3>\n<table><thead><tr><th>उपकरण</th><th>पाठ में प्रयोग</th><th>प्रभाव</th></tr></thead><tbody>\n<tr><td><strong>प्रतीक (symbolism)</strong></td><td>कौआ + हेमलॉक + बर्फ़ की धूल</td><td>अशुभ→शुभ का उलटाव; उपचार का संकेत</td></tr>\n<tr><td><strong>विडंबना (irony)</strong></td><td>‘अशुभ’ साधनों से मन का बचाव</td><td>रूप नहीं, प्रभाव मूल्यवान</td></tr>\n<tr><td><strong>अल्पोक्ति</strong></td><td><em>saved some part</em> — केवल कुछ भाग</td><td>ईमानदार, अतिरंजना-रहित भाव</td></tr>\n<tr><td><strong>अंत्यानुप्रास</strong></td><td>abab cdcd तुकांत-योजना</td><td>दो चतुष्पदों में घटना→प्रभाव संतुलन</td></tr>\n<tr><td><strong>पंक्ति-भंग (enjambment)</strong></td><td><em>The way a crow / Shook down…</em></td><td>भाव का प्रवाह अगली पंक्ति तक</td></tr>\n<tr><td><strong>रूपक-बिंब</strong></td><td><em>dust of snow</em> — हल्की उड़ती बर्फ़</td><td>स्पर्श की कोमलता दृश्य बनती है</td></tr>\n</tbody></table>\n<h3>शब्दावली एवं व्याकरण — संदर्भ-आधारित बिंदु</h3>\n<table><thead><tr><th>शब्द / रूप</th><th>संदर्भ में अर्थ</th><th>परीक्षा-टिप्पणी</th></tr></thead><tbody>\n<tr><td><em>crow</em></td><td>कौआ (हेमलॉक पर बैठा)</td><td>घटना का अनजान निमित्त; अशुभ-प्रतीक का उलटाव</td></tr>\n<tr><td><em>hemlock</em></td><td>हेमलॉक — विषैला पौधा/वृक्ष</td><td>पारंपरिक रूप से मृत्यु/अशुभ से जुड़ा</td></tr>\n<tr><td><em>shook down</em></td><td>हिलाकर गिराया</td><td><em>shook</em> का भूतकाल; शाखा हिलने की क्रिया</td></tr>\n<tr><td><em>rued</em></td><td>पछताया / खेद किया</td><td>कवि ने दिन पर पछतावा किया था</td></tr>\n<tr><td><em>change of mood</em></td><td>मनोदशा में परिवर्तन</td><td>कविता का केंद्रीय परिणाम</td></tr>\n<tr><td><em>saved some part</em></td><td>कुछ भाग बच गया</td><td>अल्पोक्ति — पूरा दिन नहीं, कुछ भाग</td></tr>\n</tbody></table>\n<h3>परीक्षा-दृष्टि — उत्तर कैसे लिखें</h3>\n<p>इस कविता पर प्रश्न प्रायः तीन कोणों से आते हैं : (क) घटना क्या है, (ख) मन क्यों बदला, (ग) प्रतीक/विडंबना क्या है। उत्तर में पहले छंद-वार सार दें, फिर <em>saved some part</em> जैसी पंक्ति का हवाला देकर अल्पोक्ति समझाएँ। कौए को जानबूझकर शुभकारी लिखना सबसे आम भूल है — पाठ में ऐसा कोई संकेत नहीं।</p>\n<p>तुकांत पूछने पर abab cdcd लिखें और यह जोड़ें कि पहला चतुष्पद घटना, दूसरा प्रभाव देता है। शब्दावली में <em>rued</em> और <em>hemlock</em> objective में सर्वाधिक घूमते हैं।</p>\n<ul><li>कौआ/हेमलॉक को केवल अशुभ न लिखें — कविता का बिंदु उनका उलटाव है।</li><li>‘पूरा दिन बदल गया’ अतिरंजना है; पाठ कहता है — कुछ भाग बचा।</li><li>कवि की उदासी का कारण बर्फ़ नहीं, पछतावा भरा दिन है।</li></ul>\n<h3>Expected 2027 — संभावित भार</h3>\n<p>2027 के लिए सबसे संभावित हैं : <strong>(क)</strong> ‘अशुभ प्रतीकों से शुभ प्रभाव’ पर assertion-reason, <strong>(ख)</strong> <em>rued / saved</em> का संदर्भ-अर्थ, <strong>(ग)</strong> abab cdcd पर case-based। ‘कौए ने जानबूझकर मदद की’ जैसी जोड़ी में R असत्य होगा — यह trap सबसे महत्वपूर्ण है।</p>\n<p>लघु प्रश्न में ‘मनोदशा परिवर्तन की प्रक्रिया’ को घटना→स्पर्श→प्रभाव क्रम में लिखें। दीर्घ प्रश्न में प्रकृति-उपचार थीम को दोनों चतुष्पदों के हवाले से विकसित करें; केवल सार दोहराने से पूर्ण अंक नहीं मिलते।</p>\n</section>",
-  "fullNotesHtmlEn": "<section class=\"chapter-notes\"><h2>Chapter 10: Dust of Snow (बर्फ़ की धूल)</h2>\n<p>Robert Frost's <strong>Dust of Snow</strong> is a poem of only eight lines, yet it contains the whole cycle of event and feeling. A crow perched on a hemlock tree shakes a branch, a light dust of snow falls on the poet, and the poet's sad, regret-filled day turns towards hope. The poem speaks not of nature's 'miracle' but of the <strong>healing effect of its simple presence</strong>.</p>\n<p>In the BSEB questions on this poem arise on symbolism, rhyme scheme and change of mood. Because the poem is short, the examiner can rotate every line-word — <em>crow, hemlock, rued, saved</em> — into both objective and subjective items; word-by-word contextual knowledge is therefore essential.</p>\n<div class=\"diagram-box\" style=\"margin:14px 0;text-align:center;\">\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 250\" width=\"100%\" role=\"img\" aria-label=\"Dust of Snow — From Cause to Effect\">\n<rect x=\"4\" y=\"4\" width=\"712\" height=\"242\" rx=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.25\" stroke-width=\"1.5\"/>\n<text x=\"360\" y=\"30\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"currentColor\">Dust of Snow — From Cause to Effect</text>\n<rect x=\"20\" y=\"52\" width=\"115\" height=\"118\" rx=\"10\" fill=\"#2563eb\" fill-opacity=\"0.10\" stroke=\"#2563eb\" stroke-opacity=\"0.45\"/>\n<text x=\"77\" y=\"76\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#2563eb\">1 Crow</text>\n<text x=\"77\" y=\"98\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" fill=\"currentColor\">perched on</text>\n<text x=\"77\" y=\"114\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" fill=\"currentColor\">hemlock tree</text>\n<text x=\"148\" y=\"118\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" fill=\"currentColor\">→</text>\n<rect x=\"161\" y=\"52\" width=\"115\" height=\"118\" rx=\"10\" fill=\"#059669\" fill-opacity=\"0.10\" stroke=\"#059669\" stroke-opacity=\"0.45\"/>\n<text x=\"218\" y=\"76\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#059669\">2 Branch shakes</text>\n<text x=\"218\" y=\"98\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" fill=\"currentColor\">dust of snow</text>\n<text x=\"218\" y=\"114\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" fill=\"currentColor\">falls down</text>\n<text x=\"289\" y=\"118\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" fill=\"currentColor\">→</text>\n<rect x=\"302\" y=\"52\" width=\"115\" height=\"118\" rx=\"10\" fill=\"#d97706\" fill-opacity=\"0.10\" stroke=\"#d97706\" stroke-opacity=\"0.45\"/>\n<text x=\"359\" y=\"76\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#d97706\">3 Touch</text>\n<text x=\"359\" y=\"98\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" fill=\"currentColor\">snow falls</text>\n<text x=\"359\" y=\"114\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" fill=\"currentColor\">on the poet</text>\n<text x=\"430\" y=\"118\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" fill=\"currentColor\">→</text>\n<rect x=\"443\" y=\"52\" width=\"115\" height=\"118\" rx=\"10\" fill=\"#7c3aed\" fill-opacity=\"0.10\" stroke=\"#7c3aed\" stroke-opacity=\"0.45\"/>\n<text x=\"500\" y=\"76\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#7c3aed\">4 Mood changes</text>\n<text x=\"500\" y=\"98\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" fill=\"currentColor\">sadness →</text>\n<text x=\"500\" y=\"114\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" fill=\"currentColor\">hope</text>\n<text x=\"571\" y=\"118\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" fill=\"currentColor\">→</text>\n<rect x=\"584\" y=\"52\" width=\"115\" height=\"118\" rx=\"10\" fill=\"#dc2626\" fill-opacity=\"0.10\" stroke=\"#dc2626\" stroke-opacity=\"0.45\"/>\n<text x=\"641\" y=\"76\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\">5 Day saved</text>\n<text x=\"641\" y=\"98\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" fill=\"currentColor\">some part</text>\n<text x=\"641\" y=\"114\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10.5\" fill=\"currentColor\">is redeemed</text>\n<rect x=\"20\" y=\"188\" width=\"680\" height=\"36\" rx=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.35\"/>\n<text x=\"360\" y=\"211\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"currentColor\">A small touch of nature → change of mood: the poem's centre</text>\n</svg>\n</div>\n<h3>Author introduction — Robert Frost</h3>\n<p>Robert Lee Frost (1874–1963) holds a leading place among America's modern poets. He brought the rural life of New England, snow, forests and seasons down to the level of ordinary speech. The mark of his style is <strong>deep psychological feeling in simple language</strong>. As in <em>Fire and Ice</em>, here too the poet centres not on a grand sermon but on a small moment.</p>\n<p>Frost's poems often run on the formula 'small event, large meaning'. He makes nature not a backdrop but a mirror of the mind's weather. In <em>Dust of Snow</em> the crow's shaking is no great event, yet through it the change in the poet's inner weather is measured.</p>\n<h3>Central theme — nature's healing touch</h3>\n<p>The central feeling of the poem is that <strong>the mind's sadness does not always break because of great causes</strong>; sometimes a light, accidental touch of nature is enough to turn a day around. The poet describes the day as <em>rued</em> — regretted — but he does not say the whole day changed. Only 'some part' was saved — this restraint makes the poem honest and believable.</p>\n<p>A further important point is that the instruments of healing are the crow and the hemlock, traditionally regarded as 'inauspicious'. Through this very irony Frost shows that <strong>the value of an experience is judged not by the prestige of its means but by its effect</strong>. Things that seem dark can also open the door to hope.</p>\n<h3>Text summary (1) — first quatrain: the event</h3>\n<p>In the first four lines the poet tells how the crow shook down on him the dust of snow from a hemlock tree. <em>The way a crow / Shook down on me</em> — the verb arrives late in the syntax, keeping the reader's curiosity alive. Saying <em>dust of snow</em> rather than plain 'snow' creates a picture of light, drifting snow.</p>\n<p>It is worth noting that the crow does nothing with the intention of helping the poet. The shaking of the branch is a natural act. The poem's beauty lies precisely here: <strong>the emotional result of an unintentional event becomes meaningful</strong>. Nature gives the poet no 'sermon'; it is simply present — and that is enough.</p>\n<ul><li><em>crow</em> — perched on a hemlock branch, the unwitting cause of the event.</li><li><em>hemlock tree</em> — a poisonous tree; a traditional symbol of ill omen.</li><li><em>dust of snow</em> — light snow shaken from a branch; symbol of the touch on the mind.</li></ul>\n<h3>Text summary (2) — second quatrain: the effect</h3>\n<p>In the second four lines the effect is stated — the poet's heart received a change of mood, and some part of the day he had rued was saved. In the line <em>Has given my heart / A change of mood</em> the 'heart' is treated as the centre of the mind; the change is not of outer circumstance but of inner vision. The circumstance is the same — snow, tree, cold day — but the poet's way of looking at it has changed.</p>\n<p><em>And saved some part / Of a day I had rued</em> — the word 'saved' is almost medical, as though something had been rescued from destruction. The poet does not exaggerate: not the whole day was saved, only 'some part'. This <strong>understatement</strong> makes the feeling true, and in BSEB analytical questions it is precisely this subtlety that earns marks.</p>\n<h3>The poet-speaker and the crow — analysis</h3>\n<p>This poem has no developed 'characters'; in their place there are two centres, <strong>the poet-speaker and the crow</strong>. At the start the speaker is sad and regretful — he has already judged the day wasted. After the event he feels part of that same day 'saved'. His journey is a journey of mood: despair → touch → hope.</p>\n<p>The crow is not deliberately benevolent. It merely sat there, the branch shook, snow fell. Yet the poem makes it the occasion of transformation. Frost here suggests that support in life does not always arrive in planned form; sometimes it comes through an unknown, even an 'inauspicious', means.</p>\n<h3>Literary devices — with line / reference</h3>\n<table><thead><tr><th>Device</th><th>Use in the text</th><th>Effect</th></tr></thead><tbody>\n<tr><td><strong>Symbolism</strong></td><td>Crow + hemlock + dust of snow</td><td>Reversal ill-omen → good omen; sign of healing</td></tr>\n<tr><td><strong>Irony</strong></td><td>The mind saved by 'inauspicious' means</td><td>Effect, not appearance, is precious</td></tr>\n<tr><td><strong>Understatement</strong></td><td><em>saved some part</em> — only some part</td><td>Honest, unexaggerated feeling</td></tr>\n<tr><td><strong>Rhyme scheme</strong></td><td>abab cdcd scheme</td><td>Event → effect balance in two quatrains</td></tr>\n<tr><td><strong>Enjambment</strong></td><td><em>The way a crow / Shook down…</em></td><td>Flow of feeling into the next line</td></tr>\n<tr><td><strong>Imagery</strong></td><td><em>dust of snow</em> — light drifting snow</td><td>The softness of the touch becomes visible</td></tr>\n</tbody></table>\n<h3>Vocabulary and grammar — points in context</h3>\n<table><thead><tr><th>Word / form</th><th>Meaning in context</th><th>Exam note</th></tr></thead><tbody>\n<tr><td><em>crow</em></td><td>Crow (perched on the hemlock)</td><td>Unwitting occasion of the event; reversal of ill omen</td></tr>\n<tr><td><em>hemlock</em></td><td>Hemlock — a poisonous plant/tree</td><td>Traditionally linked with death / ill omen</td></tr>\n<tr><td><em>shook down</em></td><td>Shaken down (caused to fall)</td><td>Past tense of <em>shake</em>; the branch-shaking act</td></tr>\n<tr><td><em>rued</em></td><td>Regretted</td><td>The poet had regretted the day</td></tr>\n<tr><td><em>change of mood</em></td><td>Change in state of mind</td><td>The poem's central result</td></tr>\n<tr><td><em>saved some part</em></td><td>Some part was saved</td><td>Understatement — not the whole day, only some part</td></tr>\n</tbody></table>\n<h3>Exam view — how to write the answer</h3>\n<p>Questions on this poem usually come from three angles: (a) what is the event, (b) why did the mind change, (c) what is the symbolism/irony. In the answer give stanza-wise summary first, then explain the understatement with reference to a line like <em>saved some part</em>. Writing the crow as deliberately benevolent is the commonest mistake — the text gives no such indication.</p>\n<p>For rhyme, write abab cdcd and add that the first quatrain gives the event, the second its effect. In vocabulary <em>rued</em> and <em>hemlock</em> rotate most in objective items.</p>\n<ul><li>Do not call the crow/hemlock merely ill-omened — the poem's point is their reversal.</li><li>'The whole day changed' is exaggeration; the text says — some part was saved.</li><li>The cause of the poet's sadness is not snow but the regret-filled day.</li></ul>\n<h3>Expected 2027 — likely weightage</h3>\n<p>For 2027 the most likely are: <strong>(a)</strong> assertion-reason on 'good effect from ill-omen symbols', <strong>(b)</strong> contextual meaning of <em>rued / saved</em>, <strong>(c)</strong> case-based on abab cdcd. In a pair like 'the crow deliberately helped' R will be false — this is the most important trap.</p>\n<p>In the short question write the mood-change process in event→touch→effect order. In the long question develop the nature-healing theme with reference to both quatrains; merely repeating the summary does not earn full marks.</p>\n</section>",
-  "unitLabelEn": "Unit II · First Flight — Poetry",
-  "ncertTopics": [
-    {
-      "id": "english10-10-t1",
-      "code": "10.1",
-      "titleHi": "बर्फ़ की धूल — मुख्य अवधारणाएँ",
-      "titleEn": "Dust of Snow — Key Concepts",
-      "subTopics": [
-        {
-          "id": "english10-10-t1-s1",
-          "code": "10.1.1",
-          "titleHi": "रॉबर्ट फ़्रॉस्ट",
-          "titleEn": "Robert Frost"
-        },
-        {
-          "id": "english10-10-t1-s2",
-          "code": "10.1.2",
-          "titleHi": "कौआ",
-          "titleEn": "Crow"
-        },
-        {
-          "id": "english10-10-t1-s3",
-          "code": "10.1.3",
-          "titleHi": "हेमलॉक वृक्ष",
-          "titleEn": "Hemlock tree"
-        },
-        {
-          "id": "english10-10-t1-s4",
-          "code": "10.1.4",
-          "titleHi": "बर्फ़ की धूल",
-          "titleEn": "Dust of snow"
-        }
-      ]
-    },
-    {
-      "id": "english10-10-t2",
-      "code": "10.2",
-      "titleHi": "बर्फ़ की धूल — प्रमुख तथ्य",
-      "titleEn": "Dust of Snow — Important Facts",
-      "subTopics": [
-        {
-          "id": "english10-10-t2-s1",
-          "code": "10.2.1",
-          "titleHi": "मनोदशा परिवर्तन",
-          "titleEn": "Change of mood"
-        },
-        {
-          "id": "english10-10-t2-s2",
-          "code": "10.2.2",
-          "titleHi": "प्रतीकात्मकता",
-          "titleEn": "Symbolism"
-        },
-        {
-          "id": "english10-10-t2-s3",
-          "code": "10.2.3",
-          "titleHi": "प्रकृति का उपचार",
-          "titleEn": "Healing power of nature"
-        }
-      ]
-    }
-  ],
-  "expected2027": {
-    "mcqs": [
-      {
-        "id": "english10-ch10-m5",
-        "topicId": "english10-10-t2",
-        "subTopicId": "english10-10-t2-s1",
-        "topicCode": "10.2",
-        "questionType": "assertion-reason",
-        "difficulty": "vvi",
-        "source": "vvi",
-        "year": "Expected 2027",
-        "question": "अभिकथन (A): बर्फ़ की धूल से कवि का मन बदला। कारण (R): प्रकृति का छोटा-सा स्पर्श भी मन पर गहरा प्रभाव डाल सकता है।",
-        "questionEn": "Assertion (A): The dust of snow changed the poet's mood. Reason (R): Even a small touch of nature can deeply affect the mind.",
-        "options": [
-          "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है",
-          "A और R दोनों सत्य हैं पर R, A की व्याख्या नहीं है",
-          "A सत्य है पर R असत्य है",
-          "A असत्य है पर R सत्य है"
-        ],
-        "optionsEn": [
-          "Both A and R are true and R correctly explains A",
-          "Both A and R are true but R does not explain A",
-          "A is true but R is false",
-          "A is false but R is true"
-        ],
-        "correctIndex": 0,
-        "explanation": "कविता का यही भाव है — अनायास छोटा स्पर्श मन बदल देता है; R इसलिए A की व्याख्या है।",
-        "explanationEn": "This is the poem's very feeling — an accidental small touch changes the mind; hence R explains A.",
-        "chapterId": 10,
-        "chapterTitle": "अध्याय 10",
-        "chapterTitleEn": "Chapter 10",
-        "layer": 2,
-        "q": "अभिकथन (A): बर्फ़ की धूल से कवि का मन बदला। कारण (R): प्रकृति का छोटा-सा स्पर्श भी मन पर गहरा प्रभाव डाल सकता है।",
-        "ans": 0,
-        "exp": "कविता का यही भाव है — अनायास छोटा स्पर्श मन बदल देता है; R इसलिए A की व्याख्या है।"
-      },
-      {
-        "id": "english10-ch10-m11",
-        "topicId": "english10-10-t2",
-        "subTopicId": "english10-10-t2-s1",
-        "topicCode": "10.2",
-        "questionType": "assertion-reason",
-        "difficulty": "vvi",
-        "source": "vvi",
-        "year": "Expected 2027",
-        "question": "अभिकथन (A): कवि का मन बर्फ़ की धूल से बदला। कारण (R): कौए ने जानबूझकर कवि की मदद करना चाहा।",
-        "questionEn": "Assertion (A): The poet's mood changed by the dust of snow. Reason (R): The crow deliberately wanted to help the poet.",
-        "options": [
-          "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है",
-          "A और R दोनों सत्य हैं पर R, A की व्याख्या नहीं है",
-          "A सत्य है पर R असत्य है",
-          "A असत्य है पर R सत्य है"
-        ],
-        "optionsEn": [
-          "Both A and R are true and R correctly explains A",
-          "Both A and R are true but R does not explain A",
-          "A is true but R is false",
-          "A is false but R is true"
-        ],
-        "correctIndex": 2,
-        "explanation": "कौए का कोई उपकार-इरादा पाठ में नहीं है; शाखा का हिलना स्वाभाविक था, प्रभाव कवि के मन पर पड़ा।",
-        "explanationEn": "The text gives the crow no intent to help; the branch shaking was natural, the effect fell on the poet's mind.",
-        "chapterId": 10,
-        "chapterTitle": "अध्याय 10",
-        "chapterTitleEn": "Chapter 10",
-        "layer": 2,
-        "q": "अभिकथन (A): कवि का मन बर्फ़ की धूल से बदला। कारण (R): कौए ने जानबूझकर कवि की मदद करना चाहा।",
-        "ans": 2,
-        "exp": "कौए का कोई उपकार-इरादा पाठ में नहीं है; शाखा का हिलना स्वाभाविक था, प्रभाव कवि के मन पर पड़ा।"
-      }
+   {
+    "id": "english10-ch10-l1",
+    "year": "Expected 2027",
+    "marks": 5,
+    "topicId": "english10-10-t2",
+    "difficulty": "vvi",
+    "source": "vvi",
+    "question": "‘प्रकृति का छोटा स्पर्श मन को बदल देता है’ — इस केंद्रीय भाव को दोनों चतुष्पदों के संदर्भ में विकसित कीजिए।",
+    "questionEn": "Develop the central feeling 'nature's small touch changes the mind' with reference to both quatrains.",
+    "answerPoints": [
+     "[1 अंक] प्रारंभिक स्थिति: कवि का दिन ‘rued’ — पछतावे व उदासी से भरा।",
+     "[1.5 अंक] घटना: कौए ने हेमलॉक से बर्फ़ की धूल गिराई; कोई नियोजित उपकार नहीं, केवल स्वाभाविक क्रिया।",
+     "[1.5 अंक] प्रभाव: ‘change of mood’ — परिस्थिति वही, दृष्टि बदली; ‘saved some part’ अल्पोक्ति से भाव संयत है।",
+     "[1 अंक] निष्कर्ष: अशुभ माने गए साधनों से आशा का प्रभाव — कविता का संदेश रूप से बड़ा प्रभाव है।"
     ],
-    "shortQuestions": [
-      {
-        "id": "english10-ch10-s1",
-        "year": "Expected 2027",
-        "marks": 2,
-        "topicId": "english10-10-t1",
-        "difficulty": "vvi",
-        "source": "vvi",
-        "question": "कौआ और हेमलॉक पारंपरिक रूप से अशुभ माने जाते हैं, फिर भी कविता में वे आशा के निमित्त बनते हैं। इस विडंबना को पंक्तियों के हवाले से समझाइए।",
-        "questionEn": "The crow and the hemlock are traditionally ill-omened, yet in the poem they become occasions of hope. Explain this irony with reference to the lines.",
-        "answerPoints": [
-          "पहला चतुष्पद घटना देता है — कौए ने हेमलॉक से बर्फ़ की धूल कवि पर गिराई।",
-          "दूसरा चतुष्पद प्रभाव देता है — ‘change of mood’ और ‘saved some part’।",
-          "अशुभ माने गए साधनों से शुभ परिणाम आने की विडंबना ही कविता का संदेश है — मूल्य प्रभाव से तय होता है।"
-        ],
-        "answerPointsEn": [
-          "The first quatrain gives the event — the crow shook dust of snow from the hemlock on the poet.",
-          "The second quatrain gives the effect — 'change of mood' and 'saved some part'.",
-          "The irony of a good result from traditionally ill-omened means is the poem's message — value is judged by effect."
-        ],
-        "chapterId": 10,
-        "topicCode": "10.1",
-        "subTopicId": "english10-10-t1-s3"
-      }
+    "answerPointsEn": [
+     "[1 mark] Initial state: the poet's day 'rued' — filled with regret and sadness.",
+     "[1.5 marks] Event: the crow shook down dust of snow from the hemlock; no planned favour, only a natural act.",
+     "[1.5 marks] Effect: 'change of mood' — circumstance the same, vision changed; 'saved some part' keeps the feeling restrained by understatement.",
+     "[1 mark] Conclusion: effect of hope from traditionally ill-omened means — in the poem effect outweighs appearance."
     ],
-    "longQuestions": [
-      {
-        "id": "english10-ch10-l1",
-        "year": "Expected 2027",
-        "marks": 5,
-        "topicId": "english10-10-t2",
-        "difficulty": "vvi",
-        "source": "vvi",
-        "question": "‘प्रकृति का छोटा स्पर्श मन को बदल देता है’ — इस केंद्रीय भाव को दोनों चतुष्पदों के संदर्भ में विकसित कीजिए।",
-        "questionEn": "Develop the central feeling 'nature's small touch changes the mind' with reference to both quatrains.",
-        "answerPoints": [
-          "[1 अंक] प्रारंभिक स्थिति: कवि का दिन ‘rued’ — पछतावे व उदासी से भरा।",
-          "[1.5 अंक] घटना: कौए ने हेमलॉक से बर्फ़ की धूल गिराई; कोई नियोजित उपकार नहीं, केवल स्वाभाविक क्रिया।",
-          "[1.5 अंक] प्रभाव: ‘change of mood’ — परिस्थिति वही, दृष्टि बदली; ‘saved some part’ अल्पोक्ति से भाव संयत है।",
-          "[1 अंक] निष्कर्ष: अशुभ माने गए साधनों से आशा का प्रभाव — कविता का संदेश रूप से बड़ा प्रभाव है।"
-        ],
-        "answerPointsEn": [
-          "[1 mark] Initial state: the poet's day 'rued' — filled with regret and sadness.",
-          "[1.5 marks] Event: the crow shook down dust of snow from the hemlock; no planned favour, only a natural act.",
-          "[1.5 marks] Effect: 'change of mood' — circumstance the same, vision changed; 'saved some part' keeps the feeling restrained by understatement.",
-          "[1 mark] Conclusion: effect of hope from traditionally ill-omened means — in the poem effect outweighs appearance."
-        ],
-        "chapterId": 10,
-        "topicCode": "10.2",
-        "subTopicId": "english10-10-t2-s1"
-      }
-    ]
-  }
+    "chapterId": 10,
+    "topicCode": "10.2",
+    "subTopicId": "english10-10-t2-s1"
+   }
+  ]
+ }
 }

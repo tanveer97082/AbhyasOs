@@ -317,7 +317,7 @@ function renderKatexPreview(html) {
 function updateCmsPreview(immediate = false) {
   const ta = activeCmsTextarea();
   const wc = document.getElementById('cmsWordCount');
-  if (wc && ta) wc.textContent = `${ta.value.length.toLocaleString()} chars`;
+  if (wc && ta) wc.textContent = `${ta.value.length.toLocaleString()} ${t('cms_chars')}`;
   const run = () => {
     const katexBox = document.getElementById('cmsKatexPreview');
     const frame = document.getElementById('cmsPreviewFrame');
@@ -496,7 +496,7 @@ function renderTaxonomyVisual() {
         writeTaxJson(taxObj);
         renderTaxonomyVisual();
       },
-    }, svgIcon('trash', 'wp-svg wp-svg-xs'), 'Remove');
+    }, svgIcon('trash', 'wp-svg wp-svg-xs'), t('tax_remove'));
 
     const idIn = el('input', { type: 'text', class: 'wp-code', value: topic.id || '', placeholder: `${cmsTaxSubjectKey}-${chId}-t${tIdx + 1}` });
     idIn.value = topic.id || '';
@@ -561,7 +561,7 @@ function renderTaxonomyVisual() {
     const addSubBtn = el('button', {
       type: 'button',
       class: 'wp-btn wp-btn-sm',
-      text: '+ Subtopic',
+      text: t('tax_add_subtopic'),
       onclick: () => {
         if (!Array.isArray(topic.subTopics)) topic.subTopics = [];
         const nextNum = topic.subTopics.length + 1;
@@ -580,12 +580,12 @@ function renderTaxonomyVisual() {
       el('summary', {}, summaryTitle, removeBtn),
       el('div', { class: 'wp-tax-card-body' },
         el('div', { class: 'wp-grid-2' },
-          el('label', { class: 'wp-field' }, el('span', { text: 'Topic ID' }), idIn),
-          el('label', { class: 'wp-field' }, el('span', { text: 'Topic Code' }), codeIn)
+          el('label', { class: 'wp-field' }, el('span', { text: t('tax_topic_id') }), idIn),
+          el('label', { class: 'wp-field' }, el('span', { text: t('tax_topic_code') }), codeIn)
         ),
         el('div', { class: 'wp-grid-2' },
-          el('label', { class: 'wp-field' }, el('span', { text: 'Title (English)' }), enIn),
-          el('label', { class: 'wp-field' }, el('span', { text: 'Title (Hindi)' }), hiIn)
+          el('label', { class: 'wp-field' }, el('span', { text: t('cms_title_en') }), enIn),
+          el('label', { class: 'wp-field' }, el('span', { text: t('cms_title_hi') }), hiIn)
         ),
         subWrap,
         el('div', { class: 'wp-row-start' }, addSubBtn)

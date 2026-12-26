@@ -73,6 +73,291 @@ const ADMIN_I18N = {
     logOut: 'Log Out',
     visitPortal: 'Visit Portal',
     breadcrumbPrefix: 'Admin /',
+    users_status_active: 'Active',
+    users_status_suspended: 'Suspended',
+    confirm_btn: 'Confirm',
+    theme_system: 'System',
+    theme_light: 'Light',
+    theme_dark: 'Dark',
+    tbl_code: 'Code',
+    tbl_team_name: 'Team Name',
+    tbl_track: 'Track',
+    tbl_members: 'Members',
+    btn_edit: 'Edit',
+    btn_delete: 'Delete',
+    btn_open: 'Open',
+    btn_manage: 'Manage',
+    btn_password: 'Password',
+    btn_reset: 'Reset',
+    btn_retry: 'Retry',
+    users_table_user: 'User',
+    users_table_email: 'Email',
+    users_table_status: 'Status',
+    users_portal_user: 'Portal user',
+    mcq_options_hi: 'Options (Hindi)',
+    mcq_options_en: 'Options (English)',
+    tax_topic_id: 'Topic ID',
+    tax_topic_code: 'Topic Code',
+    tax_remove: 'Remove',
+    tax_add_subtopic: '+ Subtopic',
+    cms_no_chapters: 'No matching chapters',
+    cms_chars: 'chars',
+    pg_prev: 'Prev',
+    pg_next: 'Next',
+    // KPI labels (wpGlanceGrid)
+    kpi_total_students: 'Total Students',
+    kpi_active_teachers: 'Active Teachers',
+    kpi_indexed_chapters: 'Indexed Chapters',
+    kpi_today_quizzes: 'Today Quiz Attempts',
+    kpi_total_quizzes: 'Total Quiz Attempts',
+    kpi_pending_reports: 'Pending Reports',
+    kpi_active_teams: 'Active Teams',
+    kpi_avg_accuracy: 'Avg Accuracy',
+    // Dashboard
+    dashboard_quick_notice: 'Quick Notice',
+    dashboard_quick_notice_desc: 'Publish an official BSEB, NEET, or JEE update straight to student feeds.',
+    dashboard_notice_title: 'Notice Title',
+    dashboard_category: 'Category',
+    dashboard_circular_no: 'Circular No',
+    dashboard_official_url: 'Official URL',
+    dashboard_summary: 'Summary',
+    dashboard_publish_notice: 'Publish Notice',
+    dashboard_recent_activity: 'Recent Activity',
+    dashboard_audit_logs: 'Audit Logs',
+    dashboard_pending_reports: 'Pending Reports',
+    dashboard_review_all: 'Review All',
+    // Chapters & Notes CMS
+    cms_class: 'Class',
+    cms_subject: 'Subject',
+    cms_find_chapter: 'Find Chapter',
+    cms_chapter: 'Chapter',
+    cms_load_chapter: 'Load Chapter',
+    cms_title_en: 'Title (English)',
+    cms_title_hi: 'Title (Hindi)',
+    cms_publish_status: 'Publish Status',
+    cms_status_published: 'Published',
+    cms_status_draft: 'Draft',
+    cms_overview: 'Chapter Overview',
+    cms_lang_hi: 'Primary / Hindi HTML',
+    cms_lang_en: 'English HTML',
+    cms_view_write: 'Write',
+    cms_view_split: 'Split',
+    cms_view_preview: 'Preview',
+    cms_rte_bold: 'Bold',
+    cms_rte_italic: 'Italic',
+    cms_rte_h2: 'Heading 2',
+    cms_rte_h3: 'Heading 3',
+    cms_rte_formula: 'Formula',
+    cms_rte_callout: 'Callout',
+    cms_rte_list: 'Bullet list',
+    cms_rte_table: 'Table',
+    cms_rte_link: 'Link',
+    cms_rte_image: 'Image',
+    cms_rte_format_html: 'Format HTML',
+    cms_save_notes: 'Save Chapter Notes',
+    cms_taxonomy: 'Topic Taxonomy Editor',
+    cms_taxonomy_desc: 'Visual topic cards & JSON synced bidirectionally for Notes and MCQ filtering',
+    cms_add_topic: 'Add Topic',
+    cms_raw_taxonomy: 'Raw Taxonomy JSON',
+    cms_raw_taxonomy_desc: 'Full subject taxonomy JSON',
+    cms_validate_format: 'Validate & Format',
+    cms_save_taxonomy: 'Save Taxonomy',
+    // MCQ Bank
+    mcq_load: 'Load',
+    mcq_add: 'Add MCQ',
+    mcq_import: 'Import',
+    mcq_csv: 'CSV',
+    mcq_json: 'JSON',
+    mcq_save_tags: 'Save Tags',
+    mcq_save_all: 'Save Full Chapter',
+    mcq_tier_all: 'All',
+    mcq_tier_foundation: 'Foundation',
+    mcq_tier_board: 'Board',
+    mcq_tier_neet: 'NEET',
+    mcq_tier_jee: 'JEE',
+    mcq_bulk_topic: 'Apply topicId...',
+    mcq_bulk_tier: 'Apply tier...',
+    mcq_bulk_apply: 'Apply to Selected',
+    mcq_bulk_clear: 'Clear',
+    mcq_question_hi: 'Question (Hindi)',
+    mcq_question_en: 'Question (English)',
+    mcq_options_bilingual: 'Bilingual Options A–D (select radio for correct answer — synced across HI & EN)',
+    mcq_explanation_hi: 'Explanation (Hindi)',
+    mcq_explanation_en: 'Explanation (English)',
+    mcq_topic: 'Topic (topicId)',
+    mcq_delete: 'Delete MCQ',
+    mcq_save: 'Save MCQ',
+    // Media & Ebooks
+    media_upload_title: 'Upload Media or Diagram',
+    media_upload_desc: 'Allowed: PDF, PNG, JPG, JPEG, WEBP up to 5 MB.',
+    media_choose_file: 'Choose a PDF or image file',
+    media_no_file: 'No file selected',
+    media_upload_btn: 'Upload File',
+    media_uploaded_assets: 'Uploaded Assets',
+    media_ebook_title: 'Official Ebook Entry',
+    media_ebook_desc: 'Add or update a textbook chapter link in official_ebooks.json.',
+    media_chapter_no: 'Chapter #',
+    media_title_en: 'Title (English)',
+    media_title_hi: 'Title (Hindi)',
+    media_url_en: 'English PDF URL',
+    media_url_hi: 'Hindi PDF URL',
+    media_save_ebook: 'Save Ebook Entry',
+    media_ebook_chapters: 'Official Ebook Chapters',
+    media_en_pdf: 'EN PDF',
+    media_hi_pdf: 'HI PDF',
+    media_edit: 'Edit',
+    // Feeds & Notices
+    feeds_title: 'Published Notices',
+    feeds_desc: 'Official announcements synced to bseb_2027_notices.json.',
+    feeds_new: 'New Notice',
+    feeds_edit: 'Edit',
+    feeds_delete: 'Delete',
+    feeds_source: 'Source',
+    // Teams & Batches
+    teams_title: 'Active Teams & Batches',
+    teams_desc: 'Group test cohorts and invite codes across classes.',
+    teams_new: 'New Team / Batch',
+    teams_hub: 'Team Hub',
+    teams_team_name: 'Team / Batch Name',
+    teams_max_members: 'Max Members',
+    teams_save: 'Save Team',
+    // Users & Roles
+    users_all_roles: 'All Roles',
+    users_matrix_title: 'Roles & Capabilities Matrix',
+    users_matrix_desc: 'Manage built-in permissions and create or clone custom staff roles.',
+    users_new_role: 'New Custom Role',
+    users_role_key: 'Role Key',
+    users_display_name: 'Display Name',
+    users_clone_from: 'Clone Capabilities From (optional)',
+    users_capabilities: 'Capabilities',
+    users_clone_placeholder: 'Custom checkboxes below',
+    users_clone_label: 'Clone:',
+    users_table_role: 'Role',
+    users_table_type: 'Type',
+    users_table_caps: 'Capabilities',
+    users_table_actions: 'Actions',
+    users_type_system: 'System',
+    users_type_custom: 'Custom',
+    users_no_admin_access: 'No admin access',
+    users_manage_user: 'Manage User',
+    users_assigned_role: 'Assigned Role',
+    users_suspend_account: 'Suspend Account',
+    users_suspend_desc: 'Blocks sign-in and portal access until lifted',
+    users_suspend_reason: 'Suspension Reason',
+    users_cancel: 'Cancel',
+    users_save_changes: 'Save Changes',
+    users_reset_pw: 'Reset User Password',
+    users_new_pw: 'New Password (8–128 chars)',
+    users_update_pw: 'Update Password',
+    users_add_user: 'Add New User',
+    users_add_user_desc: 'Create a student or staff account directly.',
+    users_full_name: 'Full Name',
+    users_email: 'Email Address',
+    users_password: 'Password (8–128 chars)',
+    users_role: 'Role',
+    users_class: 'Class',
+    users_board: 'Board',
+    users_create_user: 'Create User',
+    users_student: 'Student',
+    users_edit_notice: 'Edit Notice',
+    users_notice_desc: 'Update official circular or notice details.',
+    users_notice_title_en: 'Title (English)',
+    users_notice_title_hi: 'Title (Hindi)',
+    users_notice_category: 'Category',
+    users_notice_circular: 'Circular No',
+    users_notice_issued: 'Issued Date',
+    users_notice_url: 'Official URL',
+    users_notice_summary: 'Summary',
+    users_save_notice: 'Save Notice',
+    teams_modal_title: 'New Team / Batch',
+    teams_modal_desc: 'Configure cohort track, tier, and capacity.',
+    teams_modal_team_name: 'Team / Batch Name',
+    teams_modal_class: 'Class',
+    teams_modal_subject: 'Subject',
+    teams_modal_tier: 'Tier',
+    teams_modal_max_members: 'Max Members',
+    teams_confirm_title: 'Confirm Action',
+    image_modal_title: 'Insert Image or Diagram',
+    image_modal_desc: 'Paste an image URL or choose from uploaded assets.',
+    image_url: 'Image URL',
+    image_alt: 'Alt Text / Caption',
+    image_pick: 'Pick from Uploaded Media',
+    image_insert: 'Insert Image',
+    import_modal_title: 'Import MCQs (CSV / JSON)',
+    import_modal_desc: 'Upload a file or paste JSON array / CSV with headers: question, questionEn, optA..optD, optAEn..optDEn, correctIndex, explanation, explanationEn, topicId, tier.',
+    import_choose_file: 'Choose CSV or JSON file',
+    import_paste: 'Or paste CSV / JSON content',
+    import_mode: 'Import Mode',
+    import_mode_append: 'Append to existing chapter MCQs',
+    import_mode_replace: 'Replace all chapter MCQs',
+    import_btn: 'Import MCQs',
+    // Reports
+    reports_pending: 'Pending',
+    reports_all: 'All',
+    reports_approved: 'Approved',
+    reports_resolved: 'Resolved',
+    reports_rejected: 'Rejected',
+    reports_refresh: 'Refresh',
+    reports_no_reports: 'No reports found',
+    // Appearance & Feature Flags
+    appearance_title: 'Appearance & Feature Flags',
+    appearance_desc: 'Control banners, guest preview access, and default CBT exam parameters.',
+    appearance_maintenance: 'Maintenance Mode',
+    appearance_maintenance_desc: 'Show a maintenance banner across learner pages',
+    appearance_countdown: 'Exam Countdown Banner',
+    appearance_countdown_desc: 'Display upcoming BSEB/NEET/JEE countdown on portal home',
+    appearance_guest: 'Guest Notes & Quiz Preview',
+    appearance_guest_desc: 'Allow visitors to read notes and try quizzes before signing in',
+    appearance_countdown_text_en: 'Countdown Banner Text (English)',
+    appearance_countdown_text_hi: 'Countdown Banner Text (Hindi)',
+    appearance_countdown_date: 'Countdown Target Date',
+    appearance_theme: 'Default Theme',
+    appearance_cbt_tier: 'Default CBT Tier',
+    appearance_cbt_count: 'Default CBT Question Count',
+    appearance_save: 'Save Feature Flags',
+    // Tools & Backup
+    tools_backup_title: 'Database Backup & Export',
+    tools_backup_desc: 'Exports users (without password hashes), roles, settings, teams, reports, and recent audit logs.',
+    tools_download_backup: 'Download Backup JSON',
+    tools_restore_title: 'Restore / Import JSON',
+    tools_restore_desc: 'Restores settings, custom roles, teams, and report statuses from a valid backup JSON.',
+    tools_restore_btn: 'Restore / Import JSON',
+    tools_health_title: 'Data Health Check',
+    tools_health_desc: 'Runtime driver and required notes_data files.',
+    tools_audit_title: 'Audit Logs',
+    tools_audit_desc: 'Chronological record of admin, CMS, and moderation actions.',
+    tools_present: 'Present',
+    tools_missing: 'Missing',
+    tools_audit_when: 'When',
+    tools_audit_actor: 'Actor',
+    tools_audit_action: 'Action',
+    tools_audit_target: 'Target',
+    tools_no_audit_logs: 'No audit logs yet',
+    tools_audit_desc2: 'Actions performed by staff accounts will be recorded here.',
+    // Settings
+    settings_title: 'General Settings',
+    settings_desc: 'Core branding, default language, and team invitation link configuration.',
+    settings_site_title: 'Site Title',
+    settings_invite_url: 'Team Invite Base URL',
+    settings_logo_url: 'Site Logo URL',
+    settings_favicon_url: 'Site Favicon URL',
+    settings_default_lang: 'Default Language',
+    settings_hi: 'Hindi (हिंदी)',
+    settings_en: 'English',
+    settings_save: 'Save Settings',
+    // Auth Gate
+    auth_setup_title: 'First-Run Super Admin Setup',
+    auth_setup_desc: 'No Super Admin exists yet. Create the owner account to lock this setup form.',
+    auth_full_name: 'Full Name',
+    auth_email: 'Email Address',
+    auth_password: 'Password (min 10 characters)',
+    auth_setup_token: 'Setup Token',
+    auth_claim: 'Claim Super Admin',
+    auth_signin_title: 'Sign in to AbhyasOS Admin',
+    auth_signin_desc: 'Use any authorized staff account to access content, exams, users, and settings.',
+    auth_login_email: 'Email Address',
+    auth_login_password: 'Password',
+    auth_login_btn: 'Log In',
   },
   hi: {
     groups: { Overview: 'अवलोकन', Content: 'सामग्री', Community: 'समुदाय', System: 'सिस्टम' },
@@ -86,6 +371,291 @@ const ADMIN_I18N = {
     logOut: 'लॉग आउट',
     visitPortal: 'पोर्टल देखें',
     breadcrumbPrefix: 'एडमिन /',
+    users_status_active: 'सक्रिय',
+    users_status_suspended: 'निलंबित',
+    confirm_btn: 'पुष्टि करें',
+    theme_system: 'सिस्टम',
+    theme_light: 'हल्का',
+    theme_dark: 'गहरा',
+    tbl_code: 'कोड',
+    tbl_team_name: 'टीम नाम',
+    tbl_track: 'ट्रैक',
+    tbl_members: 'सदस्य',
+    btn_edit: 'संपादित करें',
+    btn_delete: 'हटाएं',
+    btn_open: 'खोलें',
+    btn_manage: 'प्रबंधित करें',
+    btn_password: 'पासवर्ड',
+    btn_reset: 'रीसेट',
+    btn_retry: 'पुनः प्रयास करें',
+    users_table_user: 'उपयोगकर्ता',
+    users_table_email: 'ईमेल',
+    users_table_status: 'स्थिति',
+    users_portal_user: 'पोर्टल उपयोगकर्ता',
+    mcq_options_hi: 'विकल्प (हिन्दी)',
+    mcq_options_en: 'विकल्प (अंग्रेज़ी)',
+    tax_topic_id: 'विषय आईडी',
+    tax_topic_code: 'विषय कोड',
+    tax_remove: 'हटाएं',
+    tax_add_subtopic: '+ उप-विषय',
+    cms_no_chapters: 'कोई मेल खाता अध्याय नहीं',
+    cms_chars: 'वर्ण',
+    pg_prev: 'पिछला',
+    pg_next: 'अगला',
+    // KPI labels (wpGlanceGrid)
+    kpi_total_students: 'कुल छात्र',
+    kpi_active_teachers: 'सक्रिय शिक्षक',
+    kpi_indexed_chapters: 'अनुक्रमित अध्याय',
+    kpi_today_quizzes: 'आज के क्विज़ प्रयास',
+    kpi_total_quizzes: 'कुल क्विज़ प्रयास',
+    kpi_pending_reports: 'लंबित रिपोर्टें',
+    kpi_active_teams: 'सक्रिय टीमें',
+    kpi_avg_accuracy: 'औसत सटीकता',
+    // Dashboard
+    dashboard_quick_notice: 'त्वरित सूचना',
+    dashboard_quick_notice_desc: 'आधिकारिक बीएसईबी, नीट, या जेईई अपडेट सीधे छात्र फीड्स पर प्रकाशित करें।',
+    dashboard_notice_title: 'सूचना शीर्षक',
+    dashboard_category: 'श्रेणी',
+    dashboard_circular_no: 'परिपत्र संख्या',
+    dashboard_official_url: 'आधिकारिक URL',
+    dashboard_summary: 'सारांश',
+    dashboard_publish_notice: 'सूचना प्रकाशित करें',
+    dashboard_recent_activity: 'हाल की गतिविधि',
+    dashboard_audit_logs: 'ऑडिट लॉग',
+    dashboard_pending_reports: 'लंबित रिपोर्टें',
+    dashboard_review_all: 'सभी समीक्षा करें',
+    // Chapters & Notes CMS
+    cms_class: 'कक्षा',
+    cms_subject: 'विषय',
+    cms_find_chapter: 'अध्याय खोजें',
+    cms_chapter: 'अध्याय',
+    cms_load_chapter: 'अध्याय लोड करें',
+    cms_title_en: 'शीर्षक (अंग्रेज़ी)',
+    cms_title_hi: 'शीर्षक (हिन्दी)',
+    cms_publish_status: 'प्रकाशन स्थिति',
+    cms_status_published: 'प्रकाशित',
+    cms_status_draft: 'ड्राफ़्ट',
+    cms_overview: 'अध्याय अवलोकन',
+    cms_lang_hi: 'प्राथमिक / हिन्दी एचटीएमएल',
+    cms_lang_en: 'अंग्रेज़ी एचटीएमएल',
+    cms_view_write: 'लिखें',
+    cms_view_split: 'विभाजित',
+    cms_view_preview: 'पूर्वावलोकन',
+    cms_rte_bold: 'बोल्ड',
+    cms_rte_italic: 'इटैलिक',
+    cms_rte_h2: 'शीर्षक 2',
+    cms_rte_h3: 'शीर्षक 3',
+    cms_rte_formula: 'सूत्र',
+    cms_rte_callout: 'कॉलआउट',
+    cms_rte_list: 'बुलेट सूची',
+    cms_rte_table: 'तालिका',
+    cms_rte_link: 'लिंक',
+    cms_rte_image: 'छवि',
+    cms_rte_format_html: 'एचटीएमएल प्रारूपित करें',
+    cms_save_notes: 'अध्याय नोट्स सहेजें',
+    cms_taxonomy: 'विषय टैक्सोनॉमी संपादक',
+    cms_taxonomy_desc: 'विषय कार्ड और जेसन नोट्स और एमसीक्यू फ़िल्टरिंग के लिए द्वि-दिशात्मक सिंक',
+    cms_add_topic: 'विषय जोड़ें',
+    cms_raw_taxonomy: 'कच्चा टैक्सोनॉमी जेसन',
+    cms_raw_taxonomy_desc: 'पूरा विषय टैक्सोनॉमी जेसन',
+    cms_validate_format: 'सत्यापित और प्रारूपित करें',
+    cms_save_taxonomy: 'टैक्सोनॉमी सहेजें',
+    // MCQ Bank
+    mcq_load: 'लोड करें',
+    mcq_add: 'एमसीक्यू जोड़ें',
+    mcq_import: 'आयात करें',
+    mcq_csv: 'सीएसवी',
+    mcq_json: 'जेसन',
+    mcq_save_tags: 'टैग सहेजें',
+    mcq_save_all: 'पूरा अध्याय सहेजें',
+    mcq_tier_all: 'सभी',
+    mcq_tier_foundation: 'फाउंडेशन',
+    mcq_tier_board: 'बोर्ड',
+    mcq_tier_neet: 'नीट',
+    mcq_tier_jee: 'जेईई',
+    mcq_bulk_topic: 'विषय आईडी लागू करें...',
+    mcq_bulk_tier: 'स्तर लागू करें...',
+    mcq_bulk_apply: 'चयनित पर लागू करें',
+    mcq_bulk_clear: 'साफ़ करें',
+    mcq_question_hi: 'प्रश्न (हिन्दी)',
+    mcq_question_en: 'प्रश्न (अंग्रेज़ी)',
+    mcq_options_bilingual: 'द्विभाषी विकल्प ए–डी (सही उत्तर के लिए रेडियो चुनें — एचआई और एन में सिंक)',
+    mcq_explanation_hi: 'व्याख्या (हिन्दी)',
+    mcq_explanation_en: 'व्याख्या (अंग्रेज़ी)',
+    mcq_topic: 'विषय (विषयआईडी)',
+    mcq_delete: 'एमसीक्यू हटाएं',
+    mcq_save: 'एमसीक्यू सहेजें',
+    // Media & Ebooks
+    media_upload_title: 'मीडिया या आरेख अपलोड करें',
+    media_upload_desc: 'अनुमत: पीडीएफ, पीएनजी, जेपीजी, जेपीईजी, वेबपी 5 एमबी तक।',
+    media_choose_file: 'पीडीएफ या छवि फ़ाइल चुनें',
+    media_no_file: 'कोई फ़ाइल नहीं चुनी गई',
+    media_upload_btn: 'फ़ाइल अपलोड करें',
+    media_uploaded_assets: 'अपलोड की गई संपत्तियां',
+    media_ebook_title: 'आधिकारिक ईबुक प्रविष्टि',
+    media_ebook_desc: 'आधिकारिक_ईबुक्स.जेसन में पाठ्यपुस्तक अध्याय लिंक जोड़ें या अपडेट करें।',
+    media_chapter_no: 'अध्याय #',
+    media_title_en: 'शीर्षक (अंग्रेज़ी)',
+    media_title_hi: 'शीर्षक (हिन्दी)',
+    media_url_en: 'अंग्रेज़ी पीडीएफ यूआरएल',
+    media_url_hi: 'हिन्दी पीडीएफ यूआरएल',
+    media_save_ebook: 'ईबुक प्रविष्टि सहेजें',
+    media_ebook_chapters: 'आधिकारिक ईबुक अध्याय',
+    media_en_pdf: 'एन पीडीएफ',
+    media_hi_pdf: 'एचआई पीडीएफ',
+    media_edit: 'संपादित करें',
+    // Feeds & Notices
+    feeds_title: 'प्रकाशित सूचनाएं',
+    feeds_desc: 'बीएसईबी_2027_नोटिसेस.जेसन से सिंक की गई आधिकारिक घोषणाएं।',
+    feeds_new: 'नई सूचना',
+    feeds_edit: 'संपादित करें',
+    feeds_delete: 'हटाएं',
+    feeds_source: 'स्रोत',
+    // Teams & Batches
+    teams_title: 'सक्रिय टीमें और बैच',
+    teams_desc: 'कक्षाओं में समूह परीक्षण समूह और आमंत्रण कोड।',
+    teams_new: 'नई टीम / बैच',
+    teams_hub: 'टीम हब',
+    teams_team_name: 'टीम / बैच नाम',
+    teams_max_members: 'अधिकतम सदस्य',
+    teams_save: 'टीम सहेजें',
+    // Users & Roles
+    users_all_roles: 'सभी भूमिकाएं',
+    users_matrix_title: 'भूमिका और क्षमता मैट्रिक्स',
+    users_matrix_desc: 'अंतर्निहित अनुमतियाँ प्रबंधित करें और कस्टम स्टाफ भूमिकाएँ बनाएं या क्लोन करें।',
+    users_new_role: 'नई कस्टम भूमिका',
+    users_role_key: 'भूमिका कुंजी',
+    users_display_name: 'प्रदर्शन नाम',
+    users_clone_from: 'क्षमताओं को क्लोन करें (वैकल्पिक)',
+    users_capabilities: 'क्षमताएं',
+    users_clone_placeholder: 'नीचे कस्टम चेकबॉक्स',
+    users_clone_label: 'क्लोन करें:',
+    users_table_role: 'भूमिका',
+    users_table_type: 'प्रकार',
+    users_table_caps: 'क्षमताएं',
+    users_table_actions: 'क्रियाएं',
+    users_type_system: 'सिस्टम',
+    users_type_custom: 'कस्टम',
+    users_no_admin_access: 'कोई एडमिन एक्सेस नहीं',
+    users_manage_user: 'उपयोगकर्ता प्रबंधित करें',
+    users_assigned_role: 'निर्दिष्ट भूमिका',
+    users_suspend_account: 'खाता निलंबित करें',
+    users_suspend_desc: 'हटाए जाने तक साइन-इन और पोर्टल एक्सेस ब्लॉक करता है',
+    users_suspend_reason: 'निलंबन कारण',
+    users_cancel: 'रद्द करें',
+    users_save_changes: 'परिवर्तन सहेजें',
+    users_reset_pw: 'उपयोगकर्ता पासवर्ड रीसेट करें',
+    users_new_pw: 'नया पासवर्ड (8–128 वर्ण)',
+    users_update_pw: 'पासवर्ड अपडेट करें',
+    users_add_user: 'नया उपयोगकर्ता जोड़ें',
+    users_add_user_desc: 'सीधे छात्र या स्टाफ खाता बनाएं।',
+    users_full_name: 'पूरा नाम',
+    users_email: 'ईमेल पता',
+    users_password: 'पासवर्ड (8–128 वर्ण)',
+    users_role: 'भूमिका',
+    users_class: 'कक्षा',
+    users_board: 'बोर्ड',
+    users_create_user: 'उपयोगकर्ता बनाएं',
+    users_student: 'छात्र',
+    users_edit_notice: 'सूचना संपादित करें',
+    users_notice_desc: 'आधिकारिक परिपत्र या सूचना विवरण अपडेट करें।',
+    users_notice_title_en: 'शीर्षक (अंग्रेज़ी)',
+    users_notice_title_hi: 'शीर्षक (हिन्दी)',
+    users_notice_category: 'श्रेणी',
+    users_notice_circular: 'परिपत्र संख्या',
+    users_notice_issued: 'जारी तिथि',
+    users_notice_url: 'आधिकारिक URL',
+    users_notice_summary: 'सारांश',
+    users_save_notice: 'सूचना सहेजें',
+    teams_modal_title: 'नई टीम / बैच',
+    teams_modal_desc: 'समूह ट्रैक, स्तर और क्षमता कॉन्फ़िगर करें।',
+    teams_modal_team_name: 'टीम / बैच नाम',
+    teams_modal_class: 'कक्षा',
+    teams_modal_subject: 'विषय',
+    teams_modal_tier: 'स्तर',
+    teams_modal_max_members: 'अधिकतम सदस्य',
+    teams_confirm_title: 'क्रिया की पुष्टि करें',
+    image_modal_title: 'छवि या आरेख डालें',
+    image_modal_desc: 'एक छवि यूआरएल पेस्ट करें या अपलोड की गई संपत्तियों में से चुनें।',
+    image_url: 'छवि यूआरएल',
+    image_alt: 'वैकल्पिक पाठ / शीर्षक',
+    image_pick: 'अपलोड की गई संपत्तियों से चुनें',
+    image_insert: 'छवि डालें',
+    import_modal_title: 'एमसीक्यू आयात करें (सीएसवी / जेसन)',
+    import_modal_desc: 'एक फ़ाइल अपलोड करें या जेसन सरणी / सीएसवी पेस्ट करें जिसमें हेडर हों: प्रश्न, प्रश्नएन, विकल्पए..विकल्पडी, विकल्पएएन..विकल्पडीएन, सहीसूचकांक, व्याख्या, व्याख्याएन, विषयआईडी, स्तर।',
+    import_choose_file: 'सीएसवी या जेसन फ़ाइल चुनें',
+    import_paste: 'या सीएसवी / जेसन सामग्री पेस्ट करें',
+    import_mode: 'आयात मोड',
+    import_mode_append: 'मौजूदा अध्याय एमसीक्यू में जोड़ें',
+    import_mode_replace: 'सभी अध्याय एमसीक्यू बदलें',
+    import_btn: 'एमसीक्यू आयात करें',
+    // Reports
+    reports_pending: 'लंबित',
+    reports_all: 'सभी',
+    reports_approved: 'स्वीकृत',
+    reports_resolved: 'हल किया गया',
+    reports_rejected: 'अस्वीकृत',
+    reports_refresh: 'ताज़ा करें',
+    reports_no_reports: 'कोई रिपोर्ट नहीं मिली',
+    // Appearance & Feature Flags
+    appearance_title: 'स्वरूप और फीचर फ़्लैग',
+    appearance_desc: 'बैनर, अतिथि पूर्वावलोकन एक्सेस और डिफ़ॉल्ट सीबीटी परीक्षा पैरामीटर नियंत्रित करें।',
+    appearance_maintenance: 'रखरखाव मोड',
+    appearance_maintenance_desc: 'शिक्षार्थी पृष्ठों पर रखरखाव बैनर दिखाएं',
+    appearance_countdown: 'परीक्षा उलटी गिनती बैनर',
+    appearance_countdown_desc: 'पोर्टल होम पर आगामी बीएसईबी/नीट/जेईई उलटी गिनती प्रदर्शित करें',
+    appearance_guest: 'अतिथि नोट्स और क्विज़ पूर्वावलोकन',
+    appearance_guest_desc: 'आगंतुकों को साइन इन करने से पहले नोट्स पढ़ने और क्विज़ आज़माने की अनुमति दें',
+    appearance_countdown_text_en: 'उलटी गिनती बैनर पाठ (अंग्रेज़ी)',
+    appearance_countdown_text_hi: 'उलटी गिनती बैनर पाठ (हिन्दी)',
+    appearance_countdown_date: 'उलटी गिनती लक्ष्य तिथि',
+    appearance_theme: 'डिफ़ॉल्ट थीम',
+    appearance_cbt_tier: 'डिफ़ॉल्ट सीबीटी स्तर',
+    appearance_cbt_count: 'डिफ़ॉल्ट सीबीटी प्रश्न संख्या',
+    appearance_save: 'फीचर फ़्लैग सहेजें',
+    // Tools & Backup
+    tools_backup_title: 'डेटाबेस बैकअप और निर्यात',
+    tools_backup_desc: 'उपयोगकर्ता (पासवर्ड हैश के बिना), भूमिकाएँ, सेटिंग्स, टीमें, रिपोर्टें और हाल के ऑडिट लॉग निर्यात करता है।',
+    tools_download_backup: 'बैकअप जेसन डाउनलोड करें',
+    tools_restore_title: 'बहाल करें / जेसन आयात करें',
+    tools_restore_desc: 'एक वैध बैकअप जेसन से सेटिंग्स, कस्टम भूमिकाएँ, टीमें और रिपोर्ट स्थितियाँ बहाल करता है।',
+    tools_restore_btn: 'बहाल करें / जेसन आयात करें',
+    tools_health_title: 'डेटा स्वास्थ्य जांच',
+    tools_health_desc: 'रनटाइम ड्राइवर और आवश्यक नोट्स_डेटा फ़ाइलें।',
+    tools_audit_title: 'ऑडिट लॉग',
+    tools_audit_desc: 'एडमिन, सीएमएस और मॉडरेशन कार्यों का कालानुक्रमिक रिकॉर्ड।',
+    tools_present: 'उपस्थित',
+    tools_missing: 'गायब',
+    tools_audit_when: 'कब',
+    tools_audit_actor: 'अभिनेता',
+    tools_audit_action: 'क्रिया',
+    tools_audit_target: 'लक्ष्य',
+    tools_no_audit_logs: 'अभी तक कोई ऑडिट लॉग नहीं',
+    tools_audit_desc2: 'कर्मचारी खातों द्वारा किए गए कार्यों को यहाँ दर्ज किया जाएगा।',
+    // Settings
+    settings_title: 'सामान्य सेटिंग्स',
+    settings_desc: 'मूल ब्रांडिंग, डिफ़ॉल्ट भाषा और टीम आमंत्रण लिंक कॉन्फ़िगरेशन।',
+    settings_site_title: 'साइट शीर्षक',
+    settings_invite_url: 'टीम आमंत्रण आधार यूआरएल',
+    settings_logo_url: 'साइट लोगो यूआरएल',
+    settings_favicon_url: 'साइट फ़ेविकॉन यूआरएल',
+    settings_default_lang: 'डिफ़ॉल्ट भाषा',
+    settings_hi: 'हिन्दी (हिन्दी)',
+    settings_en: 'अंग्रेज़ी',
+    settings_save: 'सेटिंग्स सहेजें',
+    // Auth Gate
+    auth_setup_title: 'प्रथम-रन सुपर एडमिन सेटअप',
+    auth_setup_desc: 'अभी तक कोई सुपर एडमिन मौजूद नहीं है। इस सेटअप फॉर्म को लॉक करने के लिए मालिक खाता बनाएं।',
+    auth_full_name: 'पूरा नाम',
+    auth_email: 'ईमेल पता',
+    auth_password: 'पासवर्ड (न्यूनतम 10 वर्ण)',
+    auth_setup_token: 'सेटअप टोकन',
+    auth_claim: 'सुपर एडमिन दावा करें',
+    auth_signin_title: 'अभ्यासओएस एडमिन में साइन इन करें',
+    auth_signin_desc: 'सामग्री, परीक्षाओं, उपयोगकर्ताओं और सेटिंग्स तक पहुंचने के लिए कोई भी अधिकृत स्टाफ खाता उपयोग करें।',
+    auth_login_email: 'ईमेल पता',
+    auth_login_password: 'पासवर्ड',
+    auth_login_btn: 'लॉग इन करें',
   },
 };
 
@@ -100,6 +670,8 @@ let allCapabilities = [];
 let activeTab = 'dashboard';
 let uiLang = 'en';
 try { uiLang = localStorage.getItem('abhyas_lang') === 'hi' ? 'hi' : 'en'; } catch { /* ignore */ }
+
+function t(key) { const d = ADMIN_I18N[uiLang] || ADMIN_I18N.en; return d[key] ?? ADMIN_I18N.en[key] ?? key; }
 
 // Catalog state for cascading Class -> Subject -> Chapter selectors
 const subjectsCache = {};
@@ -228,7 +800,7 @@ function renderErrorEmpty(title, desc, onRetry) {
   const retry = el('button', {
     type: 'button',
     class: 'wp-btn wp-btn-sm wp-btn-primary',
-    text: 'Retry',
+    text: t('btn_retry'),
     onclick: onRetry ? () => { onRetry(); } : undefined,
   });
   return el('div', { class: 'wp-empty' },
@@ -244,7 +816,7 @@ function renderPagination(container, page, total, perPage, onPage) {
   const totalPages = Math.max(1, Math.ceil(total / perPage));
   const start = (page - 1) * perPage + 1;
   const end = Math.min(total, page * perPage);
-  const info = el('span', { class: 'wp-tabular', text: `Showing ${start}–${end} of ${total}` });
+  const info = el('span', { class: 'wp-tabular', text: uiLang === 'hi' ? `दिखा रहे हैं ${start}–${end} / ${total}` : `Showing ${start}–${end} of ${total}` });
   const btns = el('div', { class: 'wp-page-btns' });
 
   const addBtn = (label, target, disabled, active) => {
@@ -257,11 +829,11 @@ function renderPagination(container, page, total, perPage, onPage) {
     }));
   };
 
-  addBtn('Prev', page - 1, page <= 1, false);
+  addBtn(t('pg_prev'), page - 1, page <= 1, false);
   const from = Math.max(1, page - 2);
   const to = Math.min(totalPages, from + 4);
   for (let p = from; p <= to; p++) addBtn(String(p), p, false, p === page);
-  addBtn('Next', page + 1, page >= totalPages, false);
+  addBtn(t('pg_next'), page + 1, page >= totalPages, false);
 
   container.appendChild(info);
   container.appendChild(btns);
@@ -291,7 +863,7 @@ function askConfirm(title, message, okLabel, onConfirm) {
   document.getElementById('wpConfirmTitle').textContent = title;
   document.getElementById('wpConfirmBody').textContent = message;
   const okBtn = document.getElementById('wpConfirmOkBtn');
-  okBtn.textContent = okLabel || 'Confirm';
+  okBtn.textContent = okLabel || t('confirm_btn');
   confirmCallback = onConfirm;
   openModal('wpConfirmModal');
 }
@@ -418,7 +990,7 @@ function renderChapterOptions(selectEl, chapters, filterText, preferredId) {
       || String(ch.h || '').toLowerCase().includes(q);
   });
   if (!matches.length) {
-    selectEl.appendChild(el('option', { value: '1', text: 'No matching chapters' }));
+    selectEl.appendChild(el('option', { value: '1', text: t('cms_no_chapters') }));
     return;
   }
   let foundPreferred = false;
@@ -492,6 +1064,7 @@ function switchTab(tab) {
   document.querySelectorAll('[data-wp-nav]').forEach((b) => b.classList.toggle('is-active', b.dataset.wpNav === tab));
   document.querySelectorAll('[data-wp-panel]').forEach((p) => { p.hidden = p.dataset.wpPanel !== tab; });
   setMobileDrawer(false);
+  applyAdminLang();
 
   if (tab === 'dashboard') loadDashboard();
   else if (tab === 'chapters') syncSubjectAndChapters('cms', loadChapterCms);
@@ -592,14 +1165,14 @@ function renderDashboard(ov) {
   const grid = document.getElementById('wpGlanceGrid');
   clear(grid);
   for (const [label, val] of [
-    ['Total Students', m.users ?? 0],
-    ['Active Teachers', m.activeTeachers ?? 0],
-    ['Indexed Chapters', m.indexedChapters ?? 0],
-    ['Today Quiz Attempts', m.todayQuizzes ?? 0],
-    ['Total Quiz Attempts', m.submittedQuizzes ?? 0],
-    ['Pending Reports', m.pendingReports ?? 0],
-    ['Active Teams', m.teams ?? 0],
-    ['Avg Accuracy', `${m.avgAccuracyPct ?? 0}%`],
+    [t('kpi_total_students'), m.users ?? 0],
+    [t('kpi_active_teachers'), m.activeTeachers ?? 0],
+    [t('kpi_indexed_chapters'), m.indexedChapters ?? 0],
+    [t('kpi_today_quizzes'), m.todayQuizzes ?? 0],
+    [t('kpi_total_quizzes'), m.submittedQuizzes ?? 0],
+    [t('kpi_pending_reports'), m.pendingReports ?? 0],
+    [t('kpi_active_teams'), m.teams ?? 0],
+    [t('kpi_avg_accuracy'), `${m.avgAccuracyPct ?? 0}%`],
   ]) {
     grid.appendChild(el('div', { class: 'wp-kpi' },
       el('span', { class: 'wp-kpi-label', text: label }),
@@ -628,7 +1201,7 @@ function renderDashboard(ov) {
         el('span', { class: 'wp-item-title', text: r.message }),
         el('span', { class: 'wp-muted', text: `${r.target_type} · ${r.subject_id || 'general'}` })
       ),
-      el('span', { class: 'wp-badge wp-badge-warn', text: 'Pending' })
+      el('span', { class: 'wp-badge wp-badge-warn', text: t('reports_pending') })
     ));
   }
   if (!(ov.pendingReports || []).length) pr.appendChild(renderEmpty('All caught up', 'No pending question or mistake reports right now.'));
@@ -647,7 +1220,7 @@ function renderDashboard(ov) {
             type: 'button',
             class: 'wp-btn wp-btn-sm',
             onclick: () => openTeamModal(t),
-          }, svgIcon('edit', 'wp-svg wp-svg-xs'), 'Edit'),
+          }, svgIcon('edit', 'wp-svg wp-svg-xs'), t('btn_edit')),
           el('button', {
             type: 'button',
             class: 'wp-btn wp-btn-sm wp-btn-danger',
@@ -663,7 +1236,7 @@ function renderDashboard(ov) {
                 } catch (err) { toast(err.message, 'error'); }
               }
             ),
-          }, svgIcon('trash', 'wp-svg wp-svg-xs'), 'Delete')
+          }, svgIcon('trash', 'wp-svg wp-svg-xs'), t('btn_delete'))
         );
         tbody.appendChild(el('tr', {},
           el('td', {}, el('code', { class: 'wp-code', text: t.code })),
@@ -676,11 +1249,11 @@ function renderDashboard(ov) {
       teamsBox.appendChild(el('div', { class: 'wp-table-wrap' },
         el('table', { class: 'wp-table' },
           el('thead', {}, el('tr', {},
-            el('th', { text: 'Code' }),
-            el('th', { text: 'Team Name' }),
-            el('th', { text: 'Track' }),
-            el('th', { class: 'wp-num-col', text: 'Members' }),
-            el('th', { text: 'Actions' })
+            el('th', { text: t('tbl_code') }),
+            el('th', { text: t('tbl_team_name') }),
+            el('th', { text: t('tbl_track') }),
+            el('th', { class: 'wp-num-col', text: t('tbl_members') }),
+            el('th', { text: t('users_table_actions') })
           )),
           tbody
         )
@@ -695,7 +1268,7 @@ function openTeamModal(team = null) {
   if (!form || !title) return;
   form.reset();
   if (team && team.id) {
-    title.textContent = `Edit Team: ${team.code}`;
+    title.textContent = uiLang === 'hi' ? `टीम संपादित करें: ${team.code}` : `Edit Team: ${team.code}`;
     form.elements.id.value = String(team.id);
     form.elements.name.value = team.name || '';
     form.elements.classId.value = team.class_id || 'class12';
@@ -703,7 +1276,7 @@ function openTeamModal(team = null) {
     form.elements.tier.value = team.tier || 'board';
     form.elements.maxMembers.value = String(team.max_members ?? 50);
   } else {
-    title.textContent = 'New Team / Batch';
+    title.textContent = t('teams_modal_title');
     form.elements.id.value = '0';
     form.elements.maxMembers.value = '50';
   }
@@ -1066,7 +1639,7 @@ function renderKatexPreview(html) {
 function updateCmsPreview(immediate = false) {
   const ta = activeCmsTextarea();
   const wc = document.getElementById('cmsWordCount');
-  if (wc && ta) wc.textContent = `${ta.value.length.toLocaleString()} chars`;
+  if (wc && ta) wc.textContent = `${ta.value.length.toLocaleString()} ${t('cms_chars')}`;
   const run = () => {
     const katexBox = document.getElementById('cmsKatexPreview');
     const frame = document.getElementById('cmsPreviewFrame');
@@ -1245,7 +1818,7 @@ function renderTaxonomyVisual() {
         writeTaxJson(taxObj);
         renderTaxonomyVisual();
       },
-    }, svgIcon('trash', 'wp-svg wp-svg-xs'), 'Remove');
+    }, svgIcon('trash', 'wp-svg wp-svg-xs'), t('tax_remove'));
 
     const idIn = el('input', { type: 'text', class: 'wp-code', value: topic.id || '', placeholder: `${cmsTaxSubjectKey}-${chId}-t${tIdx + 1}` });
     idIn.value = topic.id || '';
@@ -1310,7 +1883,7 @@ function renderTaxonomyVisual() {
     const addSubBtn = el('button', {
       type: 'button',
       class: 'wp-btn wp-btn-sm',
-      text: '+ Subtopic',
+      text: t('tax_add_subtopic'),
       onclick: () => {
         if (!Array.isArray(topic.subTopics)) topic.subTopics = [];
         const nextNum = topic.subTopics.length + 1;
@@ -1329,12 +1902,12 @@ function renderTaxonomyVisual() {
       el('summary', {}, summaryTitle, removeBtn),
       el('div', { class: 'wp-tax-card-body' },
         el('div', { class: 'wp-grid-2' },
-          el('label', { class: 'wp-field' }, el('span', { text: 'Topic ID' }), idIn),
-          el('label', { class: 'wp-field' }, el('span', { text: 'Topic Code' }), codeIn)
+          el('label', { class: 'wp-field' }, el('span', { text: t('tax_topic_id') }), idIn),
+          el('label', { class: 'wp-field' }, el('span', { text: t('tax_topic_code') }), codeIn)
         ),
         el('div', { class: 'wp-grid-2' },
-          el('label', { class: 'wp-field' }, el('span', { text: 'Title (English)' }), enIn),
-          el('label', { class: 'wp-field' }, el('span', { text: 'Title (Hindi)' }), hiIn)
+          el('label', { class: 'wp-field' }, el('span', { text: t('cms_title_en') }), enIn),
+          el('label', { class: 'wp-field' }, el('span', { text: t('cms_title_hi') }), hiIn)
         ),
         subWrap,
         el('div', { class: 'wp-row-start' }, addSubBtn)
@@ -1586,14 +2159,14 @@ function updateBulkBar() {
   if (!bar || !count) return;
   if (mcqSelectedIds.size > 0) {
     bar.hidden = false;
-    count.textContent = `${mcqSelectedIds.size} selected`;
+    count.textContent = uiLang === 'hi' ? `${mcqSelectedIds.size} चयनित` : `${mcqSelectedIds.size} selected`;
   } else {
     bar.hidden = true;
   }
   const selTopic = document.getElementById('mcqBulkTopicSel');
   if (selTopic && selTopic.options.length <= 1 && mcqTopicsList.length) {
     populateTopicSelect(selTopic, '', true);
-    if (selTopic.options[0]) selTopic.options[0].textContent = 'Apply topicId...';
+    if (selTopic.options[0]) selTopic.options[0].textContent = t('mcq_bulk_topic');
   }
 }
 
@@ -1689,8 +2262,8 @@ function renderMcqCards() {
     qEn.value = m.questionEn || '';
     qEn.addEventListener('input', () => { m.questionEn = qEn.value; });
 
-    const optsHiCol = el('div', { class: 'wp-opt-col' }, el('span', { class: 'wp-opt-col-head', text: 'Options (Hindi)' }));
-    const optsEnCol = el('div', { class: 'wp-opt-col' }, el('span', { class: 'wp-opt-col-head', text: 'Options (English)' }));
+    const optsHiCol = el('div', { class: 'wp-opt-col' }, el('span', { class: 'wp-opt-col-head', text: t('mcq_options_hi') }));
+    const optsEnCol = el('div', { class: 'wp-opt-col' }, el('span', { class: 'wp-opt-col-head', text: t('mcq_options_en') }));
     const hiRows = [];
     const enRows = [];
     ['A', 'B', 'C', 'D'].forEach((letter, idx) => {
@@ -1757,7 +2330,7 @@ function renderMcqCards() {
           catch (err) { toast(err.message, 'error'); }
         }
       ),
-    }, svgIcon('trash', 'wp-svg wp-svg-xs'), 'Delete');
+    }, svgIcon('trash', 'wp-svg wp-svg-xs'), t('mcq_delete'));
 
     const saveBtn = el('button', {
       type: 'button',
@@ -1772,23 +2345,23 @@ function renderMcqCards() {
           saveBtn.disabled = false;
         }
       },
-    }, svgIcon('save', 'wp-svg wp-svg-xs'), 'Save MCQ');
+    }, svgIcon('save', 'wp-svg wp-svg-xs'), t('mcq_save'));
 
     card.appendChild(head);
     card.appendChild(el('div', { class: 'wp-grid-2' },
-      el('label', { class: 'wp-field' }, el('span', { text: 'Question (Hindi)' }), qHi),
-      el('label', { class: 'wp-field' }, el('span', { text: 'Question (English)' }), qEn)
+      el('label', { class: 'wp-field' }, el('span', { text: t('mcq_question_hi') }), qHi),
+      el('label', { class: 'wp-field' }, el('span', { text: t('mcq_question_en') }), qEn)
     ));
     card.appendChild(el('div', { class: 'wp-field' },
-      el('span', { text: 'Bilingual Options A–D (select radio for correct answer — synced across HI & EN)' }),
+      el('span', { text: t('mcq_options_bilingual') }),
       optsGrid
     ));
     card.appendChild(el('div', { class: 'wp-grid-2' },
-      el('label', { class: 'wp-field' }, el('span', { text: 'Explanation (Hindi)' }), expHi),
-      el('label', { class: 'wp-field' }, el('span', { text: 'Explanation (English)' }), expEn)
+      el('label', { class: 'wp-field' }, el('span', { text: t('mcq_explanation_hi') }), expHi),
+      el('label', { class: 'wp-field' }, el('span', { text: t('mcq_explanation_en') }), expEn)
     ));
     card.appendChild(el('div', { class: 'wp-mcq-foot' },
-      el('label', { class: 'wp-field wp-mcq-topic-wrap' }, el('span', { text: 'Topic (topicId)' }), topicSel),
+      el('label', { class: 'wp-field wp-mcq-topic-wrap' }, el('span', { text: t('mcq_topic') }), topicSel),
       el('div', { class: 'wp-toolbar' }, delBtn, saveBtn)
     ));
     box.appendChild(card);
@@ -1823,7 +2396,7 @@ async function loadMcqs() {
     const bulkTopic = document.getElementById('mcqBulkTopicSel');
     if (bulkTopic) {
       populateTopicSelect(bulkTopic, '', true);
-      if (bulkTopic.options[0]) bulkTopic.options[0].textContent = 'Apply topicId...';
+      if (bulkTopic.options[0]) bulkTopic.options[0].textContent = t('mcq_bulk_topic');
     }
     renderMcqCards();
     toast(`Loaded ${loadedMcqs.length} MCQs.`, 'ok');
@@ -2111,8 +2684,8 @@ function renderEbooksList() {
         el('span', { class: 'wp-muted', text: ch.titleHi || '' })
       ),
       el('div', { class: 'wp-toolbar' },
-        ch.urlEn ? el('span', { class: 'wp-badge wp-badge-ok', text: 'EN PDF' }) : null,
-        ch.urlHi ? el('span', { class: 'wp-badge wp-badge-ok', text: 'HI PDF' }) : null,
+        ch.urlEn ? el('span', { class: 'wp-badge wp-badge-ok', text: t('media_en_pdf') }) : null,
+        ch.urlHi ? el('span', { class: 'wp-badge wp-badge-ok', text: t('media_hi_pdf') }) : null,
         el('button', {
           type: 'button',
           class: 'wp-btn wp-btn-sm',
@@ -2126,7 +2699,7 @@ function renderEbooksList() {
             form.elements.urlHi.value = ch.urlHi || '';
             form.elements.titleEn.focus();
           },
-        }, svgIcon('edit', 'wp-svg wp-svg-xs'), 'Edit')
+        }, svgIcon('edit', 'wp-svg wp-svg-xs'), t('btn_edit'))
       )
     ));
   }
@@ -2150,7 +2723,7 @@ async function loadMedia() {
           )
         ),
         el('a', { class: 'wp-btn wp-btn-sm', href: f.url, target: '_blank', rel: 'noopener noreferrer' },
-          svgIcon('external', 'wp-svg wp-svg-xs'), 'Open'
+          svgIcon('external', 'wp-svg wp-svg-xs'), t('btn_open')
         )
       ));
     }
@@ -2223,7 +2796,7 @@ function renderNoticesList() {
         type: 'button',
         class: 'wp-btn wp-btn-sm',
         onclick: () => openNoticeModal(n),
-      }, svgIcon('edit', 'wp-svg wp-svg-xs'), 'Edit'),
+      }, svgIcon('edit', 'wp-svg wp-svg-xs'), t('btn_edit')),
       el('button', {
         type: 'button',
         class: 'wp-btn wp-btn-sm wp-btn-danger',
@@ -2239,9 +2812,9 @@ function renderNoticesList() {
             } catch (err) { toast(err.message, 'error'); }
           }
         ),
-      }, svgIcon('trash', 'wp-svg wp-svg-xs'), 'Delete'),
+      }, svgIcon('trash', 'wp-svg wp-svg-xs'), t('btn_delete')),
       n.url ? el('a', { class: 'wp-btn wp-btn-sm', href: n.url, target: '_blank', rel: 'noopener noreferrer' },
-        svgIcon('external', 'wp-svg wp-svg-xs'), 'Source'
+        svgIcon('external', 'wp-svg wp-svg-xs'), t('feeds_source')
       ) : null
     );
     box.appendChild(el('div', { class: 'wp-item' },
@@ -2282,7 +2855,7 @@ function openRoleModal(role = null) {
   form.reset();
   const keyInput = form.elements.roleKey;
   if (role) {
-    title.textContent = `Edit Role: ${role.display_name}`;
+    title.textContent = uiLang === 'hi' ? `भूमिका संपादित करें: ${role.display_name}` : `Edit Role: ${role.display_name}`;
     keyInput.value = role.role_key;
     keyInput.readOnly = true;
     form.elements.displayName.value = role.display_name;
@@ -2290,7 +2863,7 @@ function openRoleModal(role = null) {
       cb.checked = (role.capabilities || []).includes(cb.value);
     });
   } else {
-    title.textContent = 'Create Custom Role';
+    title.textContent = t('users_new_role');
     keyInput.readOnly = false;
     form.querySelectorAll('input[name="cap"]').forEach((cb) => { cb.checked = false; });
   }
@@ -2312,7 +2885,7 @@ function renderRoleFilterPills() {
       loadUsers();
     },
   });
-  bar.appendChild(makePill('', 'All Roles'));
+  bar.appendChild(makePill('', t('users_all_roles')));
   for (const r of allRoles) bar.appendChild(makePill(r.role_key, r.display_name));
 }
 
@@ -2328,8 +2901,8 @@ async function loadRoles() {
     const cloneSel = document.getElementById('wpCloneFrom');
     if (cloneSel) {
       clear(cloneSel);
-      cloneSel.appendChild(el('option', { value: '', text: 'Custom checkboxes below' }));
-      for (const r of allRoles) cloneSel.appendChild(el('option', { value: r.role_key, text: `Clone: ${r.display_name}` }));
+      cloneSel.appendChild(el('option', { value: '', text: t('users_clone_placeholder') }));
+      for (const r of allRoles) cloneSel.appendChild(el('option', { value: r.role_key, text: `${t('users_clone_label')} ${r.display_name}` }));
     }
 
     const createRoleSel = document.getElementById('wpCreateUserRole');
@@ -2371,7 +2944,7 @@ async function loadRoles() {
           type: 'button',
           class: 'wp-btn wp-btn-sm',
           onclick: () => openRoleModal(r),
-        }, svgIcon('edit', 'wp-svg wp-svg-xs'), 'Edit'));
+        }, svgIcon('edit', 'wp-svg wp-svg-xs'), t('btn_edit')));
         if (!r.is_system) {
           actions.appendChild(el('button', {
             type: 'button',
@@ -2389,16 +2962,16 @@ async function loadRoles() {
                 } catch (err) { toast(err.message, 'error'); }
               }
             ),
-          }, svgIcon('trash', 'wp-svg wp-svg-xs'), 'Delete'));
+          }, svgIcon('trash', 'wp-svg wp-svg-xs'), t('btn_delete')));
         }
       }
-      const capsText = (r.capabilities || []).length ? r.capabilities.join(' · ') : 'No admin access';
+      const capsText = (r.capabilities || []).length ? r.capabilities.join(' · ') : t('users_no_admin_access');
       tbody.appendChild(el('tr', {},
         el('td', {},
           el('div', { class: 'wp-user-name', text: r.display_name }),
           el('code', { class: 'wp-code wp-muted', text: r.role_key })
         ),
-        el('td', {}, el('span', { class: r.is_system ? 'wp-badge wp-badge-neutral' : 'wp-badge', text: r.is_system ? 'System' : 'Custom' })),
+        el('td', {}, el('span', { class: r.is_system ? 'wp-badge wp-badge-neutral' : 'wp-badge', text: r.is_system ? t('users_type_system') : t('users_type_custom') })),
         el('td', { class: 'wp-muted', text: capsText }),
         el('td', {}, actions)
       ));
@@ -2406,10 +2979,10 @@ async function loadRoles() {
     matrix.appendChild(el('div', { class: 'wp-table-wrap' },
       el('table', { class: 'wp-table' },
         el('thead', {}, el('tr', {},
-          el('th', { text: 'Role' }),
-          el('th', { text: 'Type' }),
-          el('th', { text: 'Capabilities' }),
-          el('th', { text: 'Actions' })
+          el('th', { text: t('users_table_role') }),
+          el('th', { text: t('users_table_type') }),
+          el('th', { text: t('users_table_caps') }),
+          el('th', { text: t('users_table_actions') })
         )),
         tbody
       )
@@ -2425,7 +2998,7 @@ async function loadRoles() {
 
 function openUserEditModal(u) {
   document.getElementById('wpModalUserId').value = String(u.id);
-  document.getElementById('wpUserModalTitle').textContent = u.name || 'Manage User';
+  document.getElementById('wpUserModalTitle').textContent = u.name || t('users_manage_user');
   document.getElementById('wpUserModalSub').textContent = u.email || '';
   const sel = document.getElementById('wpModalUserRole');
   clear(sel);
@@ -2472,14 +3045,14 @@ function renderUsersPage() {
       acts.appendChild(el('button', {
         type: 'button', class: 'wp-btn wp-btn-sm',
         onclick: () => openUserEditModal(u),
-      }, svgIcon('edit', 'wp-svg wp-svg-xs'), 'Manage'));
+      }, svgIcon('edit', 'wp-svg wp-svg-xs'), t('btn_manage')));
     }
     if (currentCaps.includes('manage_users')) {
       acts.appendChild(el('button', {
         type: 'button', class: 'wp-btn wp-btn-sm',
         title: 'Reset password',
         onclick: () => openPasswordModal(u),
-      }, svgIcon('key', 'wp-svg wp-svg-xs'), 'Password'));
+      }, svgIcon('key', 'wp-svg wp-svg-xs'), t('btn_password')));
       acts.appendChild(el('button', {
         type: 'button', class: 'wp-btn wp-btn-sm wp-btn-danger',
         onclick: () => askConfirm(
@@ -2493,7 +3066,7 @@ function renderUsersPage() {
             } catch (err) { toast(err.message, 'error'); }
           }
         ),
-      }, 'Reset'));
+      }, t('btn_reset')));
     }
 
     tbody.appendChild(el('tr', {},
@@ -2501,11 +3074,11 @@ function renderUsersPage() {
         el('span', { class: 'wp-avatar', text: initials }),
         el('div', {},
           el('div', { class: 'wp-user-name', text: u.name }),
-          el('div', { class: 'wp-user-sub', text: [u.student_class, u.board].filter(Boolean).join(' · ') || 'Portal user' })
+          el('div', { class: 'wp-user-sub', text: [u.student_class, u.board].filter(Boolean).join(' · ') || t('users_portal_user') })
         )
       )),
       el('td', { text: u.email }),
-      el('td', {}, el('span', { class: u.is_banned ? 'wp-badge wp-badge-danger' : 'wp-badge wp-badge-ok', text: u.is_banned ? 'Suspended' : 'Active' })),
+      el('td', {}, el('span', { class: u.is_banned ? 'wp-badge wp-badge-danger' : 'wp-badge wp-badge-ok', text: u.is_banned ? t('users_status_suspended') : t('users_status_active') })),
       el('td', {}, el('span', { class: 'wp-badge wp-badge-neutral', text: u.role })),
       el('td', {}, acts)
     ));
@@ -2514,11 +3087,11 @@ function renderUsersPage() {
   box.appendChild(el('div', { class: 'wp-table-wrap' },
     el('table', { class: 'wp-table' },
       el('thead', {}, el('tr', {},
-        el('th', { text: 'User' }),
-        el('th', { text: 'Email' }),
-        el('th', { text: 'Status' }),
-        el('th', { text: 'Role' }),
-        el('th', { text: 'Actions' })
+        el('th', { text: t('users_table_user') }),
+        el('th', { text: t('users_table_email') }),
+        el('th', { text: t('users_table_status') }),
+        el('th', { text: t('users_table_role') }),
+        el('th', { text: t('users_table_actions') })
       )),
       tbody
     )
@@ -2553,7 +3126,7 @@ function bindMediaAndUsersEvents() {
   // Media & Ebooks
   document.getElementById('mediaFileInput')?.addEventListener('change', (e) => {
     const f = e.target.files?.[0];
-    document.getElementById('mediaFileName').textContent = f ? `${f.name} (${Math.round(f.size / 1024)} KB)` : 'No file selected';
+    document.getElementById('mediaFileName').textContent = f ? `${f.name} (${Math.round(f.size / 1024)} KB)` : t('media_no_file');
   });
   document.getElementById('mediaUploadForm')?.addEventListener('submit', async (e) => {
     e.preventDefault();
@@ -2564,7 +3137,7 @@ function bindMediaAndUsersEvents() {
     try {
       await api('/api/admin/media/upload', { method: 'POST', body: fd });
       e.target.reset();
-      document.getElementById('mediaFileName').textContent = 'No file selected';
+      document.getElementById('mediaFileName').textContent = t('media_no_file');
       toast('Media uploaded.', 'ok');
       loadMedia();
     } catch (err) { toast(err.message, 'error'); }
@@ -2758,7 +3331,7 @@ async function loadReports() {
       box.appendChild(el('div', { class: 'wp-card wp-stack' },
         el('div', { class: 'wp-row' },
           el('div', { class: 'wp-toolbar' },
-            el('span', { class: badgeClass, text: r.status.charAt(0).toUpperCase() + r.status.slice(1) }),
+            el('span', { class: badgeClass, text: ({ pending: t('reports_pending'), approved: t('reports_approved'), resolved: t('reports_resolved'), rejected: t('reports_rejected') })[r.status] || r.status.charAt(0).toUpperCase() + r.status.slice(1) }),
             el('span', { class: 'wp-muted', text: `${r.target_type} · ${r.subject_id || 'general'}${r.reporter_name ? ` · by ${r.reporter_name}` : ''}` })
           ),
           el('span', { class: 'wp-muted wp-tabular', text: r.created_at || '' })
@@ -2815,7 +3388,7 @@ async function loadToolHealth() {
     for (const f of (h.dataFiles || [])) {
       hb.appendChild(el('div', { class: 'wp-item' },
         el('code', { class: 'wp-code', text: f.file }),
-        el('span', { class: f.present ? 'wp-badge wp-badge-ok' : 'wp-badge wp-badge-danger', text: f.present ? 'Present' : 'Missing' })
+        el('span', { class: f.present ? 'wp-badge wp-badge-ok' : 'wp-badge wp-badge-danger', text: f.present ? t('tools_present') : t('tools_missing') })
       ));
     }
   } catch (err) {
@@ -2846,7 +3419,7 @@ async function loadAuditLogs() {
       }
       ab.appendChild(el('div', { class: 'wp-table-wrap' },
         el('table', { class: 'wp-table' },
-          el('thead', {}, el('tr', {}, el('th', { text: 'When' }), el('th', { text: 'Actor' }), el('th', { text: 'Action' }), el('th', { text: 'Target' }))),
+          el('thead', {}, el('tr', {}, el('th', { text: t('tools_audit_when') }), el('th', { text: t('tools_audit_actor') }), el('th', { text: t('tools_audit_action') }), el('th', { text: t('tools_audit_target') }))),
           tbody
         )
       ));
@@ -3044,6 +3617,7 @@ document.getElementById('wpLangToggle')?.addEventListener('click', () => {
   uiLang = uiLang === 'en' ? 'hi' : 'en';
   try { localStorage.setItem('abhyas_lang', uiLang); } catch { /* ignore */ }
   applyAdminLang();
+  if (allowedTabs.length) switchTab(activeTab);
   toast(uiLang === 'hi' ? 'भाषा बदली गई: हिंदी' : 'Language switched: English', 'info');
 });
 document.querySelectorAll('[data-preview-mode]').forEach((btn) => {

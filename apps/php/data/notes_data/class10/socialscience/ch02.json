@@ -1,1038 +1,1120 @@
 {
-  "id": 2,
-  "unitId": "sst10-u1",
-  "unitLabel": "इकाई I · इतिहास: भारत और समकालीन विश्व-II",
-  "titleHindi": "भारत में राष्ट्रवाद",
-  "titleEnglish": "Nationalism in India",
-  "bsebMarksRange": "4 अंक",
-  "overview": "इस अध्याय में भारत में राष्ट्रवादी आंदोलन की प्रगति — बंगाल विभाजन से सविनय अवज्ञा आंदोलन तक — बताई गई है। गांधी जी की सत्याग्रह रणनीति का विशेष वर्णन है।",
-  "overviewEn": "This chapter describes the progress of the nationalist movement in India — from Partition of Bengal to the Civil Disobedience Movement. Gandhijis satyagraha strategy is specially described.",
-  "keyPointGroups": [
-    {
-      "heading": "1. भारत में राष्ट्रवाद — मुख्य अवधारणाएँ",
-      "points": [
-        "बंगाल विभाजन (1905): लॉर्ड कर्ज़न द्वारा बंगाल के विभाजन के विरुद्ध स्वदेशी आंदोलन भड़का।",
-        "असहयोग आंदोलन (1920-22): गांधी जी के आह्वान पर विदेशी वस्तुओं और सरकारी उपाधियों का बहिष्कार।",
-        "चौरी चौरा घटना (1922): भीड़ द्वारा पुलिस थाने में आग लगाने की घटना के बाद गांधी जी ने आंदोलन वापस लिया।",
-        "सविनय अवज्ञा आंदोलन (1930): नमक कानून तोड़कर शुरू किया गया आंदोलन जिसकी शुरुआत दांडी यात्रा से हुई।"
-      ]
-    },
-    {
-      "heading": "2. भारत में राष्ट्रवाद — प्रमुख तथ्य",
-      "points": [
-        "दांडी यात्रा: गांधी जी ने 24 दिन की यात्रा कर दांडी पहुँचकर नमक बनाया और कानून तोड़ा।",
-        "पूर्ण स्वराज्य (1929): लाहौर अधिवेशन में कांग्रेस ने पूर्ण स्वराज्य की घोषणा की और 26 जनवरी 1930 स्वतंत्रता दिवस मनाया गया।",
-        "गोलमेज़ सम्मेलन: 1930-32 में लंदन में भारतीय नेताओं और अंग्रेज़ों के बीच वार्ताएँ जिनमें दलित वर्गों के लिए पृथक निर्वाचन पर मतभेद हुआ।",
-        "भारत छोड़ो आंदोलन (1942): गांधी जी ने ’करो या मरो’ का नारा दिया और व्यापक जन आंदोलन हुआ।"
-      ]
-    },
-    {
-      "heading": "3. आंदोलनों का कालक्रम एवं स्वरूप",
-      "points": [
-        "1919 के रॉलेट अधिनियम और जलियाँवाला बाग हत्याकांड ने असहयोग आंदोलन की पृष्ठभूमि बनाई।",
-        "असहयोग आंदोलन (1920-22) में स्कूल, अदालत, विधान परिषदें और विदेशी वस्तुओं का बहिष्कार हुआ।",
-        "चौरी चौरा (1922) की हिंसा के बाद गांधीजी ने आंदोलन वापस लिया।",
-        "सविनय अवज्ञा (1930) दांडी में नमक कानून तोड़ने से आरंभ हुई; 26 जनवरी 1930 स्वतंत्रता दिवस के रूप में मनाया गया।",
-        "पूना पैक्ट (1932) ने दलित वर्गों के लिए संयुक्त निर्वाचन के साथ आरक्षित सीटें तय कीं।",
-        "भारत छोड़ो आंदोलन (1942) का नारा करो या मरो था।"
-      ]
-    }
-  ],
-  "keyPointGroupsEn": [
-    {
-      "heading": "1. Nationalism in India — Key Concepts",
-      "points": [
-        "Partition of Bengal (1905): The Swadeshi movement erupted against Lord Curzons Partition of Bengal.",
-        "Non-Cooperation Movement (1920-22): Boycott of foreign goods and government titles at Gandhijis call.",
-        "Chauri Chaura Incident (1922): Gandhiji withdrew the movement after a mob burnt a police station at Chauri Chaura.",
-        "Civil Disobedience Movement (1930): The movement begun by breaking the salt law starting with the Dandi March."
-      ]
-    },
-    {
-      "heading": "2. Nationalism in India — Important Facts",
-      "points": [
-        "Dandi March (1930): Gandhiji travelled 24 days to Dandi making salt and breaking the law.",
-        "Purna Swaraj (1929): At the Lahore session Congress declared Purna Swaraj and 26 January 1930 was observed as Independence Day.",
-        "Round Table Conferences: Talks in London 1930-32 between Indian leaders and the British differing over separate electorates.",
-        "Quit India Movement (1942): Gandhiji gave the slogan Do or Die and a mass movement followed."
-      ]
-    },
-    {
-      "heading": "3. Chronology and Character of the Movements",
-      "points": [
-        "The Rowlatt Act of 1919 and the Jallianwala Bagh massacre formed the backdrop of Non-Cooperation.",
-        "Non-Cooperation (1920-22) boycotted schools, courts, councils and foreign goods.",
-        "After the violence at Chauri Chaura (1922) Gandhi withdrew the movement.",
-        "Civil Disobedience (1930) began by breaking the salt law at Dandi; 26 January 1930 was observed as Independence Day.",
-        "The Poona Pact (1932) fixed reserved seats for depressed classes within joint electorates.",
-        "The Quit India Movement (1942) raised the slogan Do or Die."
-      ]
-    }
-  ],
-  "definitions": [
-    {
-      "term": "बंगाल विभाजन (1905)",
-      "englishTerm": "Partition of Bengal (1905)",
-      "definition": "लॉर्ड कर्ज़न द्वारा बंगाल के विभाजन के विरुद्ध स्वदेशी आंदोलन भड़का।"
-    },
-    {
-      "term": "असहयोग आंदोलन (1920-22)",
-      "englishTerm": "Non-Cooperation Movement (1920-22)",
-      "definition": "गांधी जी के आह्वान पर विदेशी वस्तुओं और सरकारी उपाधियों का बहिष्कार।"
-    },
-    {
-      "term": "चौरी चौरा घटना (1922)",
-      "englishTerm": "Chauri Chaura Incident (1922)",
-      "definition": "भीड़ द्वारा पुलिस थाने में आग लगाने की घटना के बाद गांधी जी ने आंदोलन वापस लिया।"
-    },
-    {
-      "term": "सविनय अवज्ञा आंदोलन (1930)",
-      "englishTerm": "Civil Disobedience Movement (1930)",
-      "definition": "नमक कानून तोड़कर शुरू किया गया आंदोलन जिसकी शुरुआत दांडी यात्रा से हुई।"
-    }
-  ],
-  "table": {
-    "title": "भारत में राष्ट्रवाद — मुख्य पद एवं परिभाषाएँ",
-    "headers": [
-      "पद (Term)",
-      "परिभाषा (Definition)"
-    ],
-    "rows": [
-      [
-        "बंगाल विभाजन (1905)",
-        "लॉर्ड कर्ज़न द्वारा बंगाल के विभाजन के विरुद्ध स्वदेशी आंदोलन भड़का।"
-      ],
-      [
-        "असहयोग आंदोलन (1920-22)",
-        "गांधी जी के आह्वान पर विदेशी वस्तुओं और सरकारी उपाधियों का बहिष्कार।"
-      ],
-      [
-        "चौरी चौरा घटना (1922)",
-        "भीड़ द्वारा पुलिस थाने में आग लगाने की घटना के बाद गांधी जी ने आंदोलन वापस लिया।"
-      ],
-      [
-        "सविनय अवज्ञा आंदोलन (1930)",
-        "नमक कानून तोड़कर शुरू किया गया आंदोलन जिसकी शुरुआत दांडी यात्रा से हुई।"
-      ],
-      [
-        "दांडी यात्रा",
-        "गांधी जी ने 24 दिन की यात्रा कर दांडी पहुँचकर नमक बनाया और कानून तोड़ा।"
-      ],
-      [
-        "पूर्ण स्वराज्य (1929)",
-        "लाहौर अधिवेशन में कांग्रेस ने पूर्ण स्वराज्य की घोषणा की और 26 जनवरी 1930 स्वतंत्रता दिवस मनाया गया।"
-      ],
-      [
-        "गोलमेज़ सम्मेलन",
-        "1930-32 में लंदन में भारतीय नेताओं और अंग्रेज़ों के बीच वार्ताएँ जिनमें दलित वर्गों के लिए पृथक निर्वाचन पर मतभेद हुआ।"
-      ],
-      [
-        "भारत छोड़ो आंदोलन (1942)",
-        "गांधी जी ने ’करो या मरो’ का नारा दिया और व्यापक जन आंदोलन हुआ।"
-      ]
-    ]
+ "id": 2,
+ "unitId": "sst10-u1",
+ "unitLabel": "इकाई I · इतिहास: भारत और समकालीन विश्व-II",
+ "titleHindi": "भारत में राष्ट्रवाद",
+ "titleEnglish": "Nationalism in India",
+ "bsebMarksRange": "4 अंक",
+ "overview": "इस अध्याय में भारत में राष्ट्रवादी आंदोलन की प्रगति — बंगाल विभाजन से सविनय अवज्ञा आंदोलन तक — बताई गई है। गांधी जी की सत्याग्रह रणनीति का विशेष वर्णन है।",
+ "overviewEn": "This chapter describes the progress of the nationalist movement in India — from Partition of Bengal to the Civil Disobedience Movement. Gandhijis satyagraha strategy is specially described.",
+ "keyPointGroups": [
+  {
+   "heading": "1. भारत में राष्ट्रवाद — मुख्य अवधारणाएँ",
+   "points": [
+    "बंगाल विभाजन (1905): लॉर्ड कर्ज़न द्वारा बंगाल के विभाजन के विरुद्ध स्वदेशी आंदोलन भड़का।",
+    "असहयोग आंदोलन (1920-22): गांधी जी के आह्वान पर विदेशी वस्तुओं और सरकारी उपाधियों का बहिष्कार।",
+    "चौरी चौरा घटना (1922): भीड़ द्वारा पुलिस थाने में आग लगाने की घटना के बाद गांधी जी ने आंदोलन वापस लिया।",
+    "सविनय अवज्ञा आंदोलन (1930): नमक कानून तोड़कर शुरू किया गया आंदोलन जिसकी शुरुआत दांडी यात्रा से हुई।"
+   ]
   },
-  "tableEn": {
-    "title": "Nationalism in India — Key Terms & Definitions",
-    "headers": [
-      "Term",
-      "Definition"
-    ],
-    "rows": [
-      [
-        "Partition of Bengal (1905)",
-        "The Swadeshi movement erupted against Lord Curzons Partition of Bengal."
-      ],
-      [
-        "Non-Cooperation Movement (1920-22)",
-        "Boycott of foreign goods and government titles at Gandhijis call."
-      ],
-      [
-        "Chauri Chaura Incident (1922)",
-        "Gandhiji withdrew the movement after a mob burnt a police station at Chauri Chaura."
-      ],
-      [
-        "Civil Disobedience Movement (1930)",
-        "The movement begun by breaking the salt law starting with the Dandi March."
-      ],
-      [
-        "Dandi March (1930)",
-        "Gandhiji travelled 24 days to Dandi making salt and breaking the law."
-      ],
-      [
-        "Purna Swaraj (1929)",
-        "At the Lahore session Congress declared Purna Swaraj and 26 January 1930 was observed as Independence Day."
-      ],
-      [
-        "Round Table Conferences",
-        "Talks in London 1930-32 between Indian leaders and the British differing over separate electorates."
-      ],
-      [
-        "Quit India Movement (1942)",
-        "Gandhiji gave the slogan Do or Die and a mass movement followed."
-      ]
-    ]
+  {
+   "heading": "2. भारत में राष्ट्रवाद — प्रमुख तथ्य",
+   "points": [
+    "दांडी यात्रा: गांधी जी ने 24 दिन की यात्रा कर दांडी पहुँचकर नमक बनाया और कानून तोड़ा।",
+    "पूर्ण स्वराज्य (1929): लाहौर अधिवेशन में कांग्रेस ने पूर्ण स्वराज्य की घोषणा की और 26 जनवरी 1930 स्वतंत्रता दिवस मनाया गया।",
+    "गोलमेज़ सम्मेलन: 1930-32 में लंदन में भारतीय नेताओं और अंग्रेज़ों के बीच वार्ताएँ जिनमें दलित वर्गों के लिए पृथक निर्वाचन पर मतभेद हुआ।",
+    "भारत छोड़ो आंदोलन (1942): गांधी जी ने ’करो या मरो’ का नारा दिया और व्यापक जन आंदोलन हुआ।"
+   ]
   },
-  "importantFacts": [
-    "लॉर्ड कर्ज़न द्वारा बंगाल के विभाजन के विरुद्ध स्वदेशी आंदोलन भड़का।",
-    "गांधी जी के आह्वान पर विदेशी वस्तुओं और सरकारी उपाधियों का बहिष्कार।",
-    "भीड़ द्वारा पुलिस थाने में आग लगाने की घटना के बाद गांधी जी ने आंदोलन वापस लिया।",
-    "नमक कानून तोड़कर शुरू किया गया आंदोलन जिसकी शुरुआत दांडी यात्रा से हुई।",
-    "गांधी जी ने 24 दिन की यात्रा कर दांडी पहुँचकर नमक बनाया और कानून तोड़ा।",
-    "लाहौर अधिवेशन में कांग्रेस ने पूर्ण स्वराज्य की घोषणा की और 26 जनवरी 1930 स्वतंत्रता दिवस मनाया गया।",
-    "1930-32 में लंदन में भारतीय नेताओं और अंग्रेज़ों के बीच वार्ताएँ जिनमें दलित वर्गों के लिए पृथक निर्वाचन पर मतभेद हुआ।",
-    "गांधी जी ने ’करो या मरो’ का नारा दिया और व्यापक जन आंदोलन हुआ।",
-    "जलियाँवाला बाग (13 अप्रैल 1919) में जनरल डायर के आदेश पर गोलीबारी हुई; सैकड़ों लोग मारे गए।",
-    "दांडी यात्रा 12 मार्च 1930 को साबरमती से शुरू हुई और लगभग 240 मील (≈386 किमी) की यात्रा 24 दिन में पूरी करके 6 अप्रैल 1930 को नमक कानून तोड़ा गया।",
-    "पूना पैक्ट (1932) गांधीजी और बी. आर. अंबेडकर के बीच हुआ; इसने दलित वर्गों के पृथक निर्वाचन के स्थान पर आरक्षित सीटें स्वीकार कीं।"
-  ],
-  "importantFactsEn": [
-    "The Swadeshi movement erupted against Lord Curzons Partition of Bengal.",
-    "Boycott of foreign goods and government titles at Gandhijis call.",
-    "Gandhiji withdrew the movement after a mob burnt a police station at Chauri Chaura.",
-    "The movement begun by breaking the salt law starting with the Dandi March.",
-    "Gandhiji travelled 24 days to Dandi making salt and breaking the law.",
-    "At the Lahore session Congress declared Purna Swaraj and 26 January 1930 was observed as Independence Day.",
-    "Talks in London 1930-32 between Indian leaders and the British differing over separate electorates.",
-    "Gandhiji gave the slogan Do or Die and a mass movement followed.",
-    "At Jallianwala Bagh (13 April 1919) General Dyer ordered firing; hundreds of people were killed.",
-    "The Dandi March began from Sabarmati on 12 March 1930 and covered about 240 miles (≈386 km) in 24 days, breaking the salt law on 6 April 1930.",
-    "The Poona Pact (1932) was agreed between Gandhi and B. R. Ambedkar; it accepted reserved seats instead of separate electorates for depressed classes."
-  ],
-  "mcqs": [
-    {
-      "id": "socialscience10-ch2-m1",
-      "chapterId": 2,
-      "chapterTitle": "अध्याय 2",
-      "chapterTitleEn": "Chapter 2",
-      "topicId": "socialscience10-2-t1",
-      "subTopicId": "socialscience10-2-t1-s1",
-      "topicCode": "2.1",
-      "layer": 2,
-      "difficulty": "easy",
-      "source": "ncert",
-      "year": "NCERT",
-      "question": "1905 में बंगाल विभाजन के विरुद्ध उठे आंदोलन को ‘स्वदेशी’ क्यों कहा गया?",
-      "questionEn": "Why was the movement against the Partition of Bengal in 1905 called 'Swadeshi'?",
-      "options": [
-        "विदेशी वस्तुओं के बहिष्कार और स्वदेशी वस्तुओं के प्रयोग पर बल दिया गया",
-        "केवल विदेशी शिक्षा संस्थानों को जलाया गया",
-        "आंदोलन का उद्देश्य ब्रिटिश सेना में भर्ती था",
-        "यह आंदोलन केवल बंगाल के राजाओं तक सीमित था"
-      ],
-      "optionsEn": [
-        "It stressed boycott of foreign goods and use of Swadeshi goods",
-        "Only foreign educational institutions were burnt",
-        "The aim was recruitment in the British army",
-        "The movement was limited only to Bengal's kings"
-      ],
-      "correctIndex": 0,
-      "explanation": "स्वदेशी का अर्थ अपने देश का—विदेशी वस्त्रों का त्याग और घरेलू उद्योग-शिक्षा को बढ़ावा—इसलिए यही विकल्प सही है।",
-      "explanationEn": "Swadeshi means of one's own country—giving up foreign cloth and promoting domestic industry-education—so this option is correct.",
-      "questionType": "mcq"
-    },
-    {
-      "id": "socialscience10-ch2-m2",
-      "chapterId": 2,
-      "chapterTitle": "अध्याय 2",
-      "chapterTitleEn": "Chapter 2",
-      "topicId": "socialscience10-2-t1",
-      "subTopicId": "socialscience10-2-t1-s3",
-      "topicCode": "2.1",
-      "layer": 2,
-      "difficulty": "medium",
-      "source": "ncert-exemplar",
-      "year": "Exemplar",
-      "question": "रॉलेट अधिनियम (1919) और जलियाँवाला बाग घटना में संबंध क्या है?",
-      "questionEn": "What is the relation between the Rowlatt Act (1919) and the Jallianwala Bagh incident?",
-      "options": [
-        "दोनों घटनाएँ 1930 में एक साथ हुईं",
-        "रॉलेट का विरोध कर रही निहत्थी भीड़ पर जलियाँवाला में गोलीबारी हुई",
-        "जलियाँवाला के बाद रॉलेट अधिनियम बना",
-        "दोनों का संबंध केवल व्यापार से था"
-      ],
-      "optionsEn": [
-        "Both events happened together in 1930",
-        "Firing took place at Jallianwala on an unarmed crowd protesting Rowlatt",
-        "Rowlatt Act was made after Jallianwala",
-        "Both were related only to trade"
-      ],
-      "correctIndex": 1,
-      "explanation": "1919 में रॉलेट के विरोध में जमा भीड़ पर अमृतसर में गोली चलाई गई; इसी क्रम ने असहयोग की पृष्ठभूमि बनाई।",
-      "explanationEn": "In 1919 firing was ordered on a crowd protesting Rowlatt at Amritsar; this sequence formed the backdrop of Non-Cooperation.",
-      "questionType": "statement"
-    },
-    {
-      "id": "socialscience10-ch2-m3",
-      "chapterId": 2,
-      "chapterTitle": "अध्याय 2",
-      "chapterTitleEn": "Chapter 2",
-      "topicId": "socialscience10-2-t1",
-      "subTopicId": "socialscience10-2-t1-s2",
-      "topicCode": "2.1",
-      "layer": 2,
-      "difficulty": "vvi",
-      "source": "practice",
-      "year": "Practice",
-      "question": "अभिकथन (A): गांधीजी ने चौरी चौरा (1922) के बाद असहयोग वापस लिया। कारण (R): आंदोलन हिंसक हो गया था और अहिंसा सत्याग्रह की शर्त थी।",
-      "questionEn": "Assertion (A): Gandhi withdrew Non-Cooperation after Chauri Chaura (1922). Reason (R): The movement had turned violent and non-violence was a condition of Satyagraha.",
-      "options": [
-        "A सही, R गलत",
-        "A गलत, R सही",
-        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है",
-        "A और R दोनों गलत"
-      ],
-      "optionsEn": [
-        "A is true, R is false",
-        "A is false, R is true",
-        "Both A and R are true and R correctly explains A",
-        "Both A and R are false"
-      ],
-      "correctIndex": 2,
-      "explanation": "थाने में आग और पुलिसकर्मियों की मृत्यु के बाद अहिंसा-रक्षा हेतु वापसी हुई, इसलिए कारण अभिकथन की व्याख्या करता है।",
-      "explanationEn": "After the thana burning and policemen's deaths, withdrawal protected non-violence, so the reason explains the assertion.",
-      "questionType": "assertion-reason"
-    },
-    {
-      "id": "socialscience10-ch2-m4",
-      "chapterId": 2,
-      "chapterTitle": "अध्याय 2",
-      "chapterTitleEn": "Chapter 2",
-      "topicId": "socialscience10-2-t1",
-      "subTopicId": "socialscience10-2-t1-s2",
-      "topicCode": "2.1",
-      "layer": 2,
-      "difficulty": "medium",
-      "source": "vvi",
-      "year": "Expected 2027",
-      "question": "असहयोग आंदोलन (1920-22) में ‘रचनात्मक कार्यक्रम’ से क्या आशय है?",
-      "questionEn": "The term 'constructive programme' in the Non-Cooperation Movement (1920-22) refers to what?",
-      "options": [
-        "केवल सरकारी भवनों पर कब्जा करना",
-        "केवल विदेशी वस्तुओं को जलाना",
-        "सभी राजनीतिक गतिविधियाँ रोक देना",
-        "बहिष्कार के साथ स्वदेशी वस्त्र, राष्ट्रीय विद्यालय और चरखा चलाना"
-      ],
-      "optionsEn": [
-        "Only occupying government buildings",
-        "Only burning foreign goods",
-        "Stopping all political activities",
-        "Along with boycott, promoting Swadeshi cloth, national schools and charkha"
-      ],
-      "correctIndex": 3,
-      "explanation": "रचनात्मक कार्यक्रम का अर्थ था विरोध के साथ विकल्प निर्माण—स्वयंसेवी संस्थाएँ और स्वदेशी उत्पादन—इसलिए पहला विकल्प सही है।",
-      "explanationEn": "Constructive programme meant building alternatives along with protest—voluntary institutions and Swadeshi production—so the first option is correct.",
-      "questionType": "mcq"
-    },
-    {
-      "id": "socialscience10-ch2-m5",
-      "chapterId": 2,
-      "chapterTitle": "अध्याय 2",
-      "chapterTitleEn": "Chapter 2",
-      "topicId": "socialscience10-2-t2",
-      "subTopicId": "socialscience10-2-t2-s2",
-      "topicCode": "2.2",
-      "layer": 2,
-      "difficulty": "vvi",
-      "source": "ncert",
-      "year": "NCERT",
-      "question": "स्रोत: ‘पूर्ण स्वराज्य की घोषणा’ के बाद 26 जनवरी 1930 को स्वतंत्रता दिवस मनाया गया। यह निर्णय किस अधिवेशन से जुड़ा है?",
-      "questionEn": "Source: After the 'Purna Swaraj' declaration, 26 January 1930 was observed as Independence Day. This decision is linked to which session?",
-      "options": [
-        "लाहौर अधिवेशन (दिसंबर 1929)",
-        "नागपुर अधिवेशन (1920)",
-        "सूरत विभाजन अधिवेशन (1907)",
-        "बॉम्बे अधिवेशन (1885)"
-      ],
-      "optionsEn": [
-        "Lahore session (December 1929)",
-        "Nagpur session (1920)",
-        "Surat split session (1907)",
-        "Bombay session (1885)"
-      ],
-      "correctIndex": 0,
-      "explanation": "दिसंबर 1929 लाहौर में नेहरू अध्यक्षता में पूर्ण स्वराज्य घोषित हुआ और उसी क्रम में 26 जनवरी 1930 दिवस तय हुआ।",
-      "explanationEn": "Purna Swaraj was declared at Lahore in December 1929 under Nehru's presidentship, and 26 January 1930 was fixed in the same sequence.",
-      "questionType": "case-based"
-    },
-    {
-      "id": "socialscience10-ch2-m6",
-      "chapterId": 2,
-      "chapterTitle": "अध्याय 2",
-      "chapterTitleEn": "Chapter 2",
-      "topicId": "socialscience10-2-t1",
-      "subTopicId": "socialscience10-2-t1-s3",
-      "topicCode": "2.1.3",
-      "layer": 2,
-      "difficulty": "hard",
-      "source": "ncert-exemplar",
-      "year": "Exemplar",
-      "question": "दांडी यात्रा के बारे में कौन-सा कथन सही नहीं है?",
-      "questionEn": "Which statement about the Dandi March is NOT correct?",
-      "options": [
-        "यह 12 मार्च 1930 को साबरमती से शुरू हुई",
-        "यह यात्रा 1932 में पूना पैक्ट के बाद शुरू हुई",
-        "यह लगभग 386 किमी की यात्रा थी",
-        "यह 6 अप्रैल 1930 को नमक कानून तोड़ने पर समाप्त हुई"
-      ],
-      "optionsEn": [
-        "It began from Sabarmati on 12 March 1930",
-        "This march began in 1932 after the Poona Pact",
-        "It was a journey of about 386 km",
-        "It ended on 6 April 1930 with breaking the salt law"
-      ],
-      "correctIndex": 1,
-      "explanation": "दांडी यात्रा 1930 की है, पूना पैक्ट 1932 का; कालक्रम गड़बड़ाने वाला कथन ही असत्य है।",
-      "explanationEn": "The Dandi March is of 1930, Poona Pact of 1932; the statement mixing the chronology is the false one.",
-      "questionType": "statement"
-    },
-    {
-      "id": "socialscience10-ch2-m7",
-      "chapterId": 2,
-      "chapterTitle": "अध्याय 2",
-      "chapterTitleEn": "Chapter 2",
-      "topicId": "socialscience10-2-t1",
-      "subTopicId": "socialscience10-2-t1-s4",
-      "topicCode": "2.1",
-      "layer": 2,
-      "difficulty": "medium",
-      "source": "practice",
-      "year": "Practice",
-      "question": "नमक को सविनय अवज्ञा का प्रतीक क्यों बनाया गया?",
-      "questionEn": "Why was salt made the symbol of Civil Disobedience?",
-      "options": [
-        "नमक केवल तटीय क्षेत्रों में मिलता है",
-        "नमक का ब्रिटिश व्यापार से कोई संबंध नहीं था",
-        "नमक सार्वभौमिक आवश्यकता है और उस पर कर गरीबों के विरुद्ध माना गया",
-        "नमक आंदोलन केवल मछुआरों के लिए था"
-      ],
-      "optionsEn": [
-        "Salt is found only in coastal areas",
-        "Salt had no relation to British trade",
-        "Salt is a universal necessity and tax on it was seen as anti-poor",
-        "The salt movement was only for fishermen"
-      ],
-      "correctIndex": 2,
-      "explanation": "नमक घर-घर की वस्तु है, इसलिए उस पर कर का विरोध हर वर्ग से जुड़ा; यही रणनीतिक चुनाव की ताकत थी।",
-      "explanationEn": "Salt is a household necessity, so opposing tax on it united every class; this was the strength of the strategic choice.",
-      "questionType": "mcq"
-    },
-    {
-      "id": "socialscience10-ch2-m8",
-      "chapterId": 2,
-      "chapterTitle": "अध्याय 2",
-      "chapterTitleEn": "Chapter 2",
-      "topicId": "socialscience10-2-t2",
-      "subTopicId": "socialscience10-2-t2-s3",
-      "topicCode": "2.2",
-      "layer": 2,
-      "difficulty": "ncert",
-      "source": "vvi",
-      "year": "Expected 2027",
-      "question": "गोलमेज़ सम्मेलनों (1930-32) में प्रमुख मतभेद किस पर था?",
-      "questionEn": "What was the main difference in the Round Table Conferences (1930-32)?",
-      "options": [
-        "नमक कर समाप्त करना",
-        "रेलवे का राष्ट्रीयकरण",
-        "बंगाल विभाजन रद्द करना",
-        "दलित वर्गों के लिए पृथक निर्वाचन का प्रश्न"
-      ],
-      "optionsEn": [
-        "Abolishing salt tax",
-        "Nationalisation of railways",
-        "Cancelling Partition of Bengal",
-        "Question of separate electorates for depressed classes"
-      ],
-      "correctIndex": 3,
-      "explanation": "लंदन वार्ताओं में प्रतिनिधित्व-प्रश्न—विशेषकर पृथक निर्वाचन—पर मतभेद बना रहा, जिसने बाद में पूना पैक्ट का मार्ग खोला।",
-      "explanationEn": "In London talks the question of representation—especially separate electorates—remained disputed, opening the later path to the Poona Pact.",
-      "questionType": "mcq"
-    },
-    {
-      "id": "socialscience10-ch2-m9",
-      "chapterId": 2,
-      "chapterTitle": "अध्याय 2",
-      "chapterTitleEn": "Chapter 2",
-      "topicId": "socialscience10-2-t2",
-      "subTopicId": "socialscience10-2-t2-s1",
-      "topicCode": "2.2.1",
-      "layer": 2,
-      "difficulty": "vvi",
-      "source": "ncert",
-      "year": "NCERT",
-      "question": "अभिकथन (A): पूना पैक्ट (1932) में पृथक निर्वाचन समाप्त किया गया। कारण (R): गांधी-अंबेडकर समझौते में संयुक्त निर्वाचन के साथ आरक्षित सीटें तय हुईं।",
-      "questionEn": "Assertion (A): Separate electorates were ended in the Poona Pact (1932). Reason (R): The Gandhi-Ambedkar agreement fixed reserved seats within joint electorates.",
-      "options": [
-        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है",
-        "A सही, R गलत",
-        "A गलत, R सही",
-        "A और R दोनों गलत"
-      ],
-      "optionsEn": [
-        "Both A and R are true and R correctly explains A",
-        "A is true, R is false",
-        "A is false, R is true",
-        "Both A and R are false"
-      ],
-      "correctIndex": 0,
-      "explanation": "समझौते का सार ही पृथक निर्वाचन के स्थान पर संयुक्त निर्वाचन में आरक्षण था, इसलिए दोनों कथन जुड़े हैं।",
-      "explanationEn": "The essence of the agreement was reservation within joint electorates instead of separate electorates, so both statements are linked.",
-      "questionType": "assertion-reason"
-    },
-    {
-      "id": "socialscience10-ch2-m10",
-      "chapterId": 2,
-      "chapterTitle": "अध्याय 2",
-      "chapterTitleEn": "Chapter 2",
-      "topicId": "socialscience10-2-t2",
-      "subTopicId": "socialscience10-2-t2-s4",
-      "topicCode": "2.2",
-      "layer": 2,
-      "difficulty": "easy",
-      "source": "ncert-exemplar",
-      "year": "Exemplar",
-      "question": "भारत छोड़ो आंदोलन (1942) का नारा और संदर्भ क्या है?",
-      "questionEn": "What is the slogan and context of the Quit India Movement (1942)?",
-      "options": [
-        "‘पूर्ण स्वराज्य’; 1929 लाहौर",
-        "‘करो या मरो’; अगस्त 1942, द्वितीय विश्व युद्ध का समय",
-        "‘दांडी यात्रा’; 1930 नमक",
-        "‘स्वदेशी’; 1905 बंगाल"
-      ],
-      "optionsEn": [
-        "'Purna Swaraj'; 1929 Lahore",
-        "'Do or Die'; August 1942, time of the Second World War",
-        "'Dandi March'; 1930 salt",
-        "'Swadeshi'; 1905 Bengal"
-      ],
-      "correctIndex": 1,
-      "explanation": "‘करो या मरो’ अगस्त 1942 का नारा है; युद्ध-काल में भारत की सहमति के बिना युद्ध-घोषणा ने असंतोष बढ़ाया था।",
-      "explanationEn": "'Do or Die' is the slogan of August 1942; in war-time, declaration of war without India's consent had increased discontent.",
-      "questionType": "mcq"
-    },
-    {
-      "id": "socialscience10-ch2-m11",
-      "chapterId": 2,
-      "chapterTitle": "अध्याय 2",
-      "chapterTitleEn": "Chapter 2",
-      "topicId": "socialscience10-2-t1",
-      "subTopicId": "socialscience10-2-t1-s2",
-      "topicCode": "2.1",
-      "layer": 2,
-      "difficulty": "vvi",
-      "source": "practice",
-      "year": "Practice",
-      "question": "असहयोग और सविनय अवज्ञा में सही अंतर कौन-सा है?",
-      "questionEn": "What is the correct difference between Non-Cooperation and Civil Disobedience?",
-      "options": [
-        "दोनों में कोई अंतर नहीं है",
-        "असहयोग हिंसक था, सविनय अवज्ञा अहिंसक",
-        "असहयोग में व्यवस्था से हटना; सविनय अवज्ञा में अन्यायपूर्ण कानून जानबूझकर तोड़ना",
-        "सविनय अवज्ञा 1920 की है, असहयोग 1930 का"
-      ],
-      "optionsEn": [
-        "There is no difference between the two",
-        "Non-Cooperation was violent, Civil Disobedience non-violent",
-        "Non-Cooperation means withdrawing from the system; Civil Disobedience means deliberately breaking unjust law",
-        "Civil Disobedience is of 1920, Non-Cooperation of 1930"
-      ],
-      "correctIndex": 2,
-      "explanation": "असहयोग बहिष्कार-वापसी है, अवज्ञा कानून-भंग द्वारा असम्मति; वर्ष भी क्रमशः 1920-22 और 1930 के हैं।",
-      "explanationEn": "Non-Cooperation is boycott-withdrawal, disobedience is dissent by breaking law; the years are respectively 1920-22 and 1930.",
-      "questionType": "mcq"
-    },
-    {
-      "id": "socialscience10-ch2-m12",
-      "chapterId": 2,
-      "chapterTitle": "अध्याय 2",
-      "chapterTitleEn": "Chapter 2",
-      "topicId": "socialscience10-2-t1",
-      "subTopicId": "socialscience10-2-t1-s2",
-      "topicCode": "2.1",
-      "layer": 2,
-      "difficulty": "medium",
-      "source": "vvi",
-      "year": "Expected 2027",
-      "question": "केस: 1919 में एक छात्र ने रॉलेट अधिनियम का अर्थ ‘बिना मुकदमे गिरफ्तारी’ लिखा। यह घटना किस आंदोलन की पृष्ठभूमि बनी?",
-      "questionEn": "Case: In 1919 a student wrote Rowlatt Act's meaning as 'arrest without trial'. This event formed the backdrop of which movement?",
-      "options": [
-        "स्वदेशी आंदोलन (1905)",
-        "भारत छोड़ो आंदोलन (1942)",
-        "चिपको आंदोलन",
-        "असहयोग आंदोलन (1920-22)"
-      ],
-      "optionsEn": [
-        "Swadeshi Movement (1905)",
-        "Quit India Movement (1942)",
-        "Chipko Movement",
-        "Non-Cooperation Movement (1920-22)"
-      ],
-      "correctIndex": 3,
-      "explanation": "रॉलेट और जलियाँवाला (1919) के बाद 1920 में असहयोग शुरू हुआ; इसलिए यही क्रम सही है।",
-      "explanationEn": "After Rowlatt and Jallianwala (1919), Non-Cooperation began in 1920; hence this sequence is correct.",
-      "questionType": "case-based"
-    },
-    {
-      "id": "socialscience10-ch2-m13",
-      "chapterId": 2,
-      "chapterTitle": "अध्याय 2",
-      "chapterTitleEn": "Chapter 2",
-      "topicId": "socialscience10-2-t1",
-      "subTopicId": "socialscience10-2-t1-s2",
-      "topicCode": "2.1",
-      "layer": 2,
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "NCERT",
-      "question": "खिलाफत आंदोलन को असहयोग से जोड़ने का उद्देश्य क्या था?",
-      "questionEn": "What was the aim of linking the Khilafat Movement with Non-Cooperation?",
-      "options": [
-        "हिंदू-मुस्लिम एकता बनाकर व्यापक जन-भागीदारी बढ़ाना",
-        "केवल मुस्लिमों को आंदोलन से अलग करना",
-        "तुर्की को भारतीय उपनिवेश बनाना",
-        "कांग्रेस को समाप्त करना"
-      ],
-      "optionsEn": [
-        "Increasing wide popular participation by building Hindu-Muslim unity",
-        "Only separating Muslims from the movement",
-        "Making Turkey an Indian colony",
-        "Ending the Congress"
-      ],
-      "correctIndex": 0,
-      "explanation": "गांधीजी ने खिलाफत प्रश्न को एकता का अवसर माना ताकि आंदोलन सामुदायिक सीमाओं से बाहर निकले।",
-      "explanationEn": "Gandhi treated the Khilafat issue as an opportunity for unity so the movement crossed community boundaries.",
-      "questionType": "mcq"
-    },
-    {
-      "id": "socialscience10-ch2-m14",
-      "chapterId": 2,
-      "chapterTitle": "अध्याय 2",
-      "chapterTitleEn": "Chapter 2",
-      "topicId": "socialscience10-2-t2",
-      "subTopicId": "socialscience10-2-t2-s3",
-      "topicCode": "2.2.3",
-      "layer": 2,
-      "difficulty": "hard",
-      "source": "ncert-exemplar",
-      "year": "Exemplar",
-      "question": "1937 के प्रांतीय चुनावों का संदर्भ किस अधिनियम से जुड़ा है?",
-      "questionEn": "The 1937 provincial elections are linked to which Act?",
-      "options": [
-        "रॉलेट अधिनियम, 1919",
-        "भारत सरकार अधिनियम, 1935",
-        "चार्टर अधिनियम, 1853",
-        "मिंटो-मॉर्ले सुधार, 1909"
-      ],
-      "optionsEn": [
-        "Rowlatt Act, 1919",
-        "Government of India Act, 1935",
-        "Charter Act, 1853",
-        "Morley-Minto reforms, 1909"
-      ],
-      "correctIndex": 1,
-      "explanation": "1935 अधिनियम के प्रावधानों के अंतर्गत 1937 में प्रांतीय चुनाव हुए, जिनमें कांग्रेस सफल रही। अन्य अधिनियमों का इससे सीधा संबंध नहीं है।",
-      "explanationEn": "Provincial elections in 1937 were held under the provisions of the 1935 Act, in which Congress succeeded. The other Acts have no direct link.",
-      "questionType": "mcq"
-    },
-    {
-      "id": "socialscience10-ch2-m15",
-      "chapterId": 2,
-      "chapterTitle": "अध्याय 2",
-      "chapterTitleEn": "Chapter 2",
-      "topicId": "socialscience10-2-t2",
-      "subTopicId": "socialscience10-2-t2-s4",
-      "topicCode": "2.2.4",
-      "layer": 2,
-      "difficulty": "hard",
-      "source": "practice",
-      "year": "Practice",
-      "question": "निम्न में से कौन-सा युग्म सही नहीं है?",
-      "questionEn": "Which of the following pairs is NOT correct?",
-      "options": [
-        "दांडी यात्रा — 1930 — नमक कानून",
-        "पूना पैक्ट — 1932 — गांधी-अंबेडकर",
-        "चौरी चौरा — 1930 — सविनय अवज्ञा",
-        "बंगाल विभाजन — 1905 — लॉर्ड कर्ज़न"
-      ],
-      "optionsEn": [
-        "Dandi March — 1930 — salt law",
-        "Poona Pact — 1932 — Gandhi-Ambedkar",
-        "Chauri Chaura — 1930 — Civil Disobedience",
-        "Partition of Bengal — 1905 — Lord Curzon"
-      ],
-      "correctIndex": 2,
-      "explanation": "चौरी चौरा फरवरी 1922 की घटना है, 1930 की नहीं; इसलिए यही युग्म गलत है। शेष युग्म ठीक हैं।",
-      "explanationEn": "Chauri Chaura is an event of February 1922, not 1930; hence this pair is wrong. The rest are correct.",
-      "questionType": "statement"
-    },
-    {
-      "id": "socialscience10-ch2-m16",
-      "chapterId": 2,
-      "chapterTitle": "अध्याय 2",
-      "chapterTitleEn": "Chapter 2",
-      "topicId": "socialscience10-2-t2",
-      "subTopicId": "socialscience10-2-t2-s4",
-      "topicCode": "2.2",
-      "layer": 2,
-      "difficulty": "easy",
-      "source": "vvi",
-      "year": "Expected 2027",
-      "question": "सत्याग्रह की सफलता का सबसे महत्वपूर्ण आधार क्या माना गया है?",
-      "questionEn": "What is regarded as the most important basis of Satyagraha's success?",
-      "options": [
-        "केवल विदेशी वस्तुओं को जलाना",
-        "ब्रिटिश नौकरशाही में शामिल होना",
-        "सभी राजनीतिक माँगें छोड़ देना",
-        "अहिंसा पर दृढ़ रहते हुए अन्याय का अहिंसक प्रतिरोध"
-      ],
-      "optionsEn": [
-        "Only burning foreign goods",
-        "Joining the British bureaucracy",
-        "Giving up all political demands",
-        "Non-violent resistance to injustice while firmly keeping to non-violence"
-      ],
-      "correctIndex": 3,
-      "explanation": "सत्याग्रह का बल अहिंसा और नैतिक दृढ़ता में है; विरोध का साधन ही इसकी वैधता बनाता है।",
-      "explanationEn": "The strength of Satyagraha lies in non-violence and moral firmness; the means of protest itself creates its legitimacy.",
-      "questionType": "mcq"
-    }
-  ],
-  "shortQuestions": [
-    {
-      "id": "socialscience10-ch2-s1",
-      "year": "NCERT",
-      "marks": 2,
-      "question": "बंगाल विभाजन (1905) के विरोध में स्वदेशी आंदोलन के दो रूप लिखिए।",
-      "questionEn": "Write two forms of the Swadeshi Movement against the Partition of Bengal (1905).",
-      "answerPoints": [
-        "विदेशी वस्त्रों व वस्तुओं का बहिष्कार",
-        "स्वदेशी विद्यालयों व राष्ट्रीय शिक्षा का निर्माण",
-        "स्वदेशी वस्तुओं का प्रयोग आर्थिक राष्ट्रवाद था",
-        "राखी-बंधन जैसे प्रतीकों से एकता फैली"
-      ],
-      "answerPointsEn": [
-        "Boycott of foreign cloth and goods",
-        "Building Swadeshi schools and national education",
-        "Use of Swadeshi goods was economic nationalism",
-        "Unity spread through symbols like Rakhi-tying"
-      ],
-      "topicId": "socialscience10-2-t1",
-      "topicCode": "2.1",
-      "subTopicId": "socialscience10-2-t1-s1"
-    },
-    {
-      "id": "socialscience10-ch2-s2",
-      "year": "Exemplar",
-      "marks": 2,
-      "question": "जलियाँवाला बाग (1919) असहयोग की पृष्ठभूमि कैसे बना? दो बिंदु लिखिए।",
-      "questionEn": "How did Jallianwala Bagh (1919) form the backdrop of Non-Cooperation? Write two points.",
-      "answerPoints": [
-        "जनरल डायर की गोलीबारी ने ब्रिटिश वैधता को धक्का पहुँचाया",
-        "रॉलेट अधिनियम के विरोध के साथ जनता जुड़ी",
-        "हिंसा-दमन ने मध्यम वर्ग को आंदोलन से जोड़ा",
-        "गांधीजी को व्यापक जन-प्रतिरोध का आधार मिला"
-      ],
-      "answerPointsEn": [
-        "General Dyer's firing shook British legitimacy",
-        "People joined protest against the Rowlatt Act",
-        "Violence-repression linked the middle class to the movement",
-        "Gandhi got the basis for wide popular resistance"
-      ],
-      "topicId": "socialscience10-2-t1",
-      "topicCode": "2.1",
-      "subTopicId": "socialscience10-2-t1-s2"
-    },
-    {
-      "id": "socialscience10-ch2-s3",
-      "year": "Practice",
-      "marks": 2,
-      "question": "असहयोग वापस लेने के गांधीजी के दो तर्क लिखिए।",
-      "questionEn": "Write two arguments of Gandhi for withdrawing Non-Cooperation.",
-      "answerPoints": [
-        "चौरी चौरा हिंसा ने अहिंसा-शर्त तोड़ी",
-        "अनुशासन टूटने से आंदोलन का नैतिक बल घटा",
-        "साध्य की वैधता साधन पर निर्भर करती है",
-        "बारदोली प्रस्ताव में वापसी स्वीकार हुई"
-      ],
-      "answerPointsEn": [
-        "Chauri Chaura violence broke the non-violence condition",
-        "Breakdown of discipline reduced moral strength",
-        "Legitimacy of the end depends on the means",
-        "Withdrawal was accepted in the Bardoli resolution"
-      ],
-      "topicId": "socialscience10-2-t1",
-      "topicCode": "2.1",
-      "subTopicId": "socialscience10-2-t1-s2"
-    },
-    {
-      "id": "socialscience10-ch2-s4",
-      "year": "Expected 2027",
-      "marks": 2,
-      "question": "दांडी यात्रा (1930) का महत्व दो बिंदुओं में लिखिए।",
-      "questionEn": "Write the importance of the Dandi March (1930) in two points.",
-      "answerPoints": [
-        "12 मार्च–6 अप्रैल, 386 किमी यात्रा ने ध्यान खींचा",
-        "नमक कानून तोड़कर साम्राज्य-वैधता पर प्रश्न उठा",
-        "देशभर में सविनय अवज्ञा फैली",
-        "गरीबों के कर-विरोध को सार्वभौमिक बनाया"
-      ],
-      "answerPointsEn": [
-        "12 March–6 April, 386 km march drew attention",
-        "Breaking salt law questioned imperial legitimacy",
-        "Civil Disobedience spread nationwide",
-        "Made the poor's tax protest universal"
-      ],
-      "topicId": "socialscience10-2-t1",
-      "topicCode": "2.1",
-      "subTopicId": "socialscience10-2-t1-s4"
-    },
-    {
-      "id": "socialscience10-ch2-s5",
-      "year": "NCERT",
-      "marks": 2,
-      "question": "पूना पैक्ट (1932) के दो प्रावधान लिखिए।",
-      "questionEn": "Write two provisions of the Poona Pact (1932).",
-      "answerPoints": [
-        "पृथक निर्वाचन समाप्त किया गया",
-        "संयुक्त निर्वाचन में दलित वर्गों के लिए आरक्षित सीटें तय हुईं",
-        "समझौता गांधीजी व डॉ. अंबेडकर के बीच हुआ",
-        "प्रतिनिधित्व व सामाजिक न्याय का संतुलन बना"
-      ],
-      "answerPointsEn": [
-        "Separate electorates were ended",
-        "Reserved seats for depressed classes within joint electorates were fixed",
-        "Agreement was between Gandhi and Dr Ambedkar",
-        "Balance of representation and social justice was created"
-      ]
-    },
-    {
-      "id": "socialscience10-ch2-s6",
-      "year": "Exemplar",
-      "marks": 2,
-      "question": "‘करो या मरो’ नारे का संदर्भ और आशय लिखिए।",
-      "questionEn": "Write the context and meaning of the slogan 'Do or Die'.",
-      "answerPoints": [
-        "अगस्त 1942 भारत छोड़ो आंदोलन का नारा",
-        "द्वितीय विश्व युद्ध में बिना सहमति युद्ध-घोषणा का विरोध",
-        "पूर्ण प्रतिरोध या प्रयास में सब दाँव पर लगाने का आशय",
-        "नेताओं की गिरफ्तारी के बाद भी प्रतिरोध चला"
-      ],
-      "answerPointsEn": [
-        "Slogan of August 1942 Quit India Movement",
-        "Protest against war declaration without consent in Second World War",
-        "Meaning of full resistance or staking everything in the attempt",
-        "Resistance continued even after leaders' arrests"
-      ],
-      "topicId": "socialscience10-2-t2",
-      "topicCode": "2.2",
-      "subTopicId": "socialscience10-2-t2-s4"
-    }
-  ],
-  "longQuestions": [
-    {
-      "id": "socialscience10-ch2-l1",
-      "year": "NCERT",
-      "marks": 5,
-      "question": "असहयोग आंदोलन (1920-22) के कारण, कार्यक्रम और वापसी के कारणों का वर्णन कीजिए।",
-      "questionEn": "Describe the causes, programme and reasons for withdrawal of the Non-Cooperation Movement (1920-22).",
-      "answerPoints": [
-        "कारण: रॉलेट अधिनियम व जलियाँवाला हत्याकांड (1919)",
-        "खिलाफत प्रश्न व युद्ध-कालीन महँगाई ने असंतोष बढ़ाया",
-        "कार्यक्रम: स्कूल-अदालत-उपाधि व विदेशी वस्तुओं का बहिष्कार",
-        "रचनात्मक पक्ष: स्वदेशी वस्त्र, राष्ट्रीय विद्यालय, चरखा",
-        "फरवरी 1922 चौरी चौरा में हिंसा हुई",
-        "अहिंसा-रक्षा हेतु गांधीजी ने आंदोलन वापस लिया",
-        "परिणाम: आंदोलन गाँवों तक पहुँचा, परंतु वापसी पर विवाद भी हुआ"
-      ],
-      "answerPointsEn": [
-        "Causes: Rowlatt Act and Jallianwala massacre (1919)",
-        "Khilafat issue and war-time inflation increased discontent",
-        "Programme: boycott of schools-courts-titles and foreign goods",
-        "Constructive side: Swadeshi cloth, national schools, charkha",
-        "Violence at Chauri Chaura in February 1922",
-        "Gandhi withdrew movement to protect non-violence",
-        "Result: movement reached villages, but withdrawal was disputed"
-      ],
-      "topicId": "socialscience10-2-t1",
-      "topicCode": "2.1",
-      "subTopicId": "socialscience10-2-t1-s2"
-    },
-    {
-      "id": "socialscience10-ch2-l2",
-      "year": "Exemplar",
-      "marks": 5,
-      "question": "सविनय अवज्ञा आंदोलन (1930) की प्रकृति और दांडी यात्रा के महत्व को समझाइए।",
-      "questionEn": "Explain the nature of the Civil Disobedience Movement (1930) and the importance of the Dandi March.",
-      "answerPoints": [
-        "1929 लाहौर में पूर्ण स्वराज्य घोषणा हुई",
-        "नमक कर गरीब-विरोधी प्रतीक बना",
-        "12 मार्च–6 अप्रैल 1930 दांडी यात्रा, 386 किमी",
-        "6 अप्रैल को नमक कानून तोड़ा गया",
-        "देशभर में कानून-भंग व धरने फैले",
-        "असहयोग से भिन्न: अन्यायपूर्ण कानून की जानबूझकर अवज्ञा",
-        "गोलमेज़ वार्ताओं तक ब्रिटिश दबाव बढ़ा"
-      ],
-      "answerPointsEn": [
-        "Purna Swaraj declared at Lahore in 1929",
-        "Salt tax became symbol of anti-poor policy",
-        "12 March–6 April 1930 Dandi March, 386 km",
-        "Salt law broken on 6 April",
-        "Law-breaking and picketing spread nationwide",
-        "Different from Non-Cooperation: deliberate disobedience of unjust law",
-        "British pressure rose up to Round Table talks"
-      ],
-      "topicId": "socialscience10-2-t1",
-      "topicCode": "2.1",
-      "subTopicId": "socialscience10-2-t1-s4"
-    },
-    {
-      "id": "socialscience10-ch2-l3",
-      "year": "Practice",
-      "marks": 5,
-      "question": "1905 से 1942 तक भारतीय राष्ट्रवाद की प्रगति का वर्णन कीजिए।",
-      "questionEn": "Describe the progress of Indian nationalism from 1905 to 1942.",
-      "answerPoints": [
-        "1905 बंगाल विभाजन से स्वदेशी-बहिष्कार शुरू हुआ",
-        "1919 रॉलेट-जलियाँवाला ने असहयोग की पृष्ठभूमि बनाई",
-        "1920-22 असहयोग व्यापक जन-आंदोलन बना",
-        "1929 पूर्ण स्वराज्य; 1930 दांडी व सविनय अवज्ञा",
-        "1932 पूना पैक्ट ने प्रतिनिधित्व प्रश्न सुलझाया",
-        "1937 प्रांतीय चुनावों में कांग्रेस सफल रही",
-        "1942 भारत छोड़ो ने ब्रिटिश वैधता समाप्त होने का संकेत दिया"
-      ],
-      "answerPointsEn": [
-        "Swadeshi-boycott began with Partition of Bengal 1905",
-        "Rowlatt-Jallianwala 1919 formed backdrop of Non-Cooperation",
-        "1920-22 Non-Cooperation became mass movement",
-        "1929 Purna Swaraj; 1930 Dandi and Civil Disobedience",
-        "1932 Poona Pact settled representation question",
-        "Congress succeeded in 1937 provincial elections",
-        "1942 Quit India signalled end of British legitimacy"
-      ],
-      "topicId": "socialscience10-2-t2",
-      "topicCode": "2.2",
-      "subTopicId": "socialscience10-2-t2-s4"
-    },
-    {
-      "id": "socialscience10-ch2-l4",
-      "year": "Expected 2027",
-      "marks": 5,
-      "question": "गांधीजी की सत्याग्रह रणनीति की विशेषताएँ उदाहरणों सहित लिखिए।",
-      "questionEn": "Write the features of Gandhi's Satyagraha strategy with examples.",
-      "answerPoints": [
-        "अहिंसा साधन और साध्य दोनों की शर्त है",
-        "चौरी चौरा पर वापसी इसी का प्रमाण है",
-        "रोज़मर्रा मुद्दा—नमक—को प्रतीक बनाया",
-        "बहिष्कार के साथ रचनात्मक कार्यक्रम जोड़ा",
-        "जन-भागीदारी गाँवों तक बढ़ाई",
-        "कानून-भंग से नैतिक दबाव बनाया, हिंसा से बचा",
-        "रणनीति ने साम्राज्य की वैधता पर प्रश्न उठाया"
-      ],
-      "answerPointsEn": [
-        "Non-violence is condition of both means and end",
-        "Withdrawal at Chauri Chaura is proof of this",
-        "Everyday issue—salt—was made a symbol",
-        "Constructive programme was added with boycott",
-        "Popular participation was taken to villages",
-        "Moral pressure was created by law-breaking, avoiding violence",
-        "Strategy questioned the Empire's legitimacy"
-      ]
-    }
-  ],
-  "fullNotesHtml": "<h2>भारत में राष्ट्रवाद</h2><p>इस अध्याय में भारत में राष्ट्रवादी आंदोलन की प्रगति — बंगाल विभाजन से सविनय अवज्ञा आंदोलन तक — बताई गई है। गांधी जी की सत्याग्रह रणनीति का विशेष वर्णन है।</p><p>भारत में राष्ट्रवाद की कहानी 1905 के बंगाल विभाजन से शुरू होकर गांधीजी के नेतृत्व में जन-आंदोलनों के विस्तार तक जाती है। लॉर्ड कर्ज़न के प्रशासनिक निर्णय ने बंगाल को विभाजित किया, तो स्वदेशी भावना ने राजनीतिक विरोध को सामाजिक आंदोलन बना दिया। इसके बाद प्रथम विश्व युद्ध, रॉलेट अधिनियम और जलियाँवाला बाग की त्रासदी ने असहयोग का मार्ग खोला, और दांडी यात्रा ने सविनय अवज्ञा को प्रतीकात्मक तथा व्यावहारिक दोनों रूप दिए।</p><p>इस अध्याय का केंद्रीय सूत्र सत्याग्रह है—अहिंसा पर आधारित, परंतु अन्याय के विरुद्ध दृढ़ प्रतिरोध। गांधीजी ने नमक जैसे रोज़मर्रा के विषय को साम्राज्य की वैधता पर प्रश्न बनाने की कला दिखाई। विद्यार्थी को प्रत्येक घटना को चार प्रश्नों से पढ़ना चाहिए: आंदोलन किस घटना से शुरू हुआ, उसकी माँग क्या थी, जनता की भागीदारी कैसी रही, और ब्रिटिश प्रतिक्रिया क्या हुई। यही ढाँचा लघु और दीर्घ दोनों उत्तरों के लिए सबसे सुरक्षित है।</p><h3>केंद्रीय प्रश्न और अध्याय-मानचित्र</h3><p>क</p><p>ा</p><p>ल</p><p>क</p><p>्</p><p>र</p><p>म</p><p> </p><p>क</p><p>ो</p><p> </p><p>घ</p><p>ट</p><p>न</p><p>ा</p><p>-</p><p>क</p><p>ा</p><p>र</p><p>ण</p><p> </p><p>ज</p><p>ो</p><p>ड</p><p>़</p><p>ी</p><p> </p><p>म</p><p>े</p><p>ं</p><p> </p><p>य</p><p>ा</p><p>द</p><p> </p><p>क</p><p>र</p><p>े</p><p>ं</p><p>:</p><p> </p><p>1</p><p>9</p><p>0</p><p>5</p><p> </p><p>व</p><p>ि</p><p>भ</p><p>ा</p><p>ज</p><p>न</p><p>→</p><p>स</p><p>्</p><p>व</p><p>द</p><p>े</p><p>श</p><p>ी</p><p>,</p><p> </p><p>1</p><p>9</p><p>1</p><p>9</p><p> </p><p>र</p><p>ॉ</p><p>ल</p><p>े</p><p>ट</p><p>/</p><p>ज</p><p>ल</p><p>ि</p><p>य</p><p>ा</p><p>ँ</p><p>व</p><p>ा</p><p>ल</p><p>ा</p><p>→</p><p>अ</p><p>स</p><p>ह</p><p>य</p><p>ो</p><p>ग</p><p>,</p><p> </p><p>1</p><p>9</p><p>2</p><p>2</p><p> </p><p>च</p><p>ौ</p><p>र</p><p>ी</p><p> </p><p>च</p><p>ौ</p><p>र</p><p>ा</p><p>→</p><p>व</p><p>ा</p><p>प</p><p>स</p><p>ी</p><p>,</p><p> </p><p>1</p><p>9</p><p>2</p><p>9</p><p> </p><p>ल</p><p>ा</p><p>ह</p><p>ौ</p><p>र</p><p> </p><p>प</p><p>ू</p><p>र</p><p>्</p><p>ण</p><p> </p><p>स</p><p>्</p><p>व</p><p>र</p><p>ा</p><p>ज</p><p>्</p><p>य</p><p>,</p><p> </p><p>1</p><p>9</p><p>3</p><p>0</p><p> </p><p>द</p><p>ा</p><p>ं</p><p>ड</p><p>ी</p><p>→</p><p>स</p><p>व</p><p>ि</p><p>न</p><p>य</p><p> </p><p>अ</p><p>व</p><p>ज</p><p>्</p><p>ञ</p><p>ा</p><p>,</p><p> </p><p>1</p><p>9</p><p>4</p><p>2</p><p> </p><p>क</p><p>र</p><p>ो</p><p> </p><p>य</p><p>ा</p><p> </p><p>म</p><p>र</p><p>ो</p><p>।</p><h3>1. भारत में राष्ट्रवाद — मुख्य अवधारणाएँ</h3><ul><li>बंगाल विभाजन (1905): लॉर्ड कर्ज़न द्वारा बंगाल के विभाजन के विरुद्ध स्वदेशी आंदोलन भड़का।</li><li>असहयोग आंदोलन (1920-22): गांधी जी के आह्वान पर विदेशी वस्तुओं और सरकारी उपाधियों का बहिष्कार।</li><li>चौरी चौरा घटना (1922): भीड़ द्वारा पुलिस थाने में आग लगाने की घटना के बाद गांधी जी ने आंदोलन वापस लिया।</li><li>सविनय अवज्ञा आंदोलन (1930): नमक कानून तोड़कर शुरू किया गया आंदोलन जिसकी शुरुआत दांडी यात्रा से हुई।</li></ul><h3>2. भारत में राष्ट्रवाद — प्रमुख तथ्य</h3><ul><li>दांडी यात्रा: गांधी जी ने 24 दिन की यात्रा कर दांडी पहुँचकर नमक बनाया और कानून तोड़ा।</li><li>पूर्ण स्वराज्य (1929): लाहौर अधिवेशन में कांग्रेस ने पूर्ण स्वराज्य की घोषणा की और 26 जनवरी 1930 स्वतंत्रता दिवस मनाया गया।</li><li>गोलमेज़ सम्मेलन: 1930-32 में लंदन में भारतीय नेताओं और अंग्रेज़ों के बीच वार्ताएँ जिनमें दलित वर्गों के लिए पृथक निर्वाचन पर मतभेद हुआ।</li><li>भारत छोड़ो आंदोलन (1942): गांधी जी ने ’करो या मरो’ का नारा दिया और व्यापक जन आंदोलन हुआ।</li></ul><h3>3. आंदोलनों का कालक्रम एवं स्वरूप</h3><ul><li>1919 के रॉलेट अधिनियम और जलियाँवाला बाग हत्याकांड ने असहयोग आंदोलन की पृष्ठभूमि बनाई।</li><li>असहयोग आंदोलन (1920-22) में स्कूल, अदालत, विधान परिषदें और विदेशी वस्तुओं का बहिष्कार हुआ।</li><li>चौरी चौरा (1922) की हिंसा के बाद गांधीजी ने आंदोलन वापस लिया।</li><li>सविनय अवज्ञा (1930) दांडी में नमक कानून तोड़ने से आरंभ हुई; 26 जनवरी 1930 स्वतंत्रता दिवस के रूप में मनाया गया।</li><li>पूना पैक्ट (1932) ने दलित वर्गों के लिए संयुक्त निर्वाचन के साथ आरक्षित सीटें तय कीं।</li><li>भारत छोड़ो आंदोलन (1942) का नारा करो या मरो था।</li></ul><h3>बंगाल विभाजन (1905) और स्वदेशी की शुरुआत</h3><p>लॉर्ड कर्ज़न ने 1905 में बंगाल का विभाजन प्रशासनिक सुविधा के नाम पर किया, जिससे बंगाल दो भागों में बँट गया। भारतीयों ने इसे ‘बाँटो और राज करो’ की नीति माना और विरोध स्वदेशी तथा बहिष्कार में बदल गया। विदेशी वस्त्रों की होली, स्वदेशी विद्यालयों और राष्ट्रीय शिक्षा की पहल ने आंदोलन को केवल राजनीतिक नहीं, आर्थिक और सांस्कृतिक भी बनाया। राखी-बंधन जैसे सांस्कृतिक प्रतीकों ने एकता की भावना को घर-घर तक पहुँचाया।</p><p>स्वदेशी आंदोलन ने भारतीय उद्योग और शिक्षा के प्रति आत्मविश्वास जगाया, परंतु 1907 में कांग्रेस के नरमपंथी और गरमपंथी धड़ों के विभाजन से आंदोलन की दिशा बँटी। यह विभाजन परीक्षा में अक्सर पूछा जाता है क्योंकि यह दिखाता है कि विरोध की रणनीति पर मतभेद आंदोलन को कमजोर कर सकते हैं। फिर भी 1905 ने वह जन-जागरण पैदा किया जिस पर बाद में गांधीजी के आंदोलन टिके।</p><ul><li>1905: लॉर्ड कर्ज़न द्वारा बंगाल विभाजन; विरोध में स्वदेशी-बहिष्कार आंदोलन।</li><li>विदेशी वस्त्रों का बहिष्कार और स्वदेशी वस्तुओं का प्रयोग आर्थिक राष्ट्रवाद बना।</li><li>राष्ट्रीय शिक्षा संस्थानों की स्थापना ने सांस्कृतिक आत्मविश्वास बढ़ाया।</li><li>1907 सूरत विभाजन: नरमपंथी-गरमपंथी मतभेद से आंदोलन कमजोर हुआ।</li><li>1905 की जन-जागृति बाद के गांधीवादी आंदोलनों की सामाजिक नींव बनी।</li></ul><h3>प्रथम विश्व युद्ध के बाद असंतोष: रॉलेट, जलियाँवाला और खिलाफत</h3><p>प्रथम विश्व युद्ध के दौरान भारतीयों ने ब्रिटिश युद्ध-प्रयास में सहयोग किया, परंतु युद्ध के बाद महँगाई, करों का बोझ और राजनीतिक सुधारों की कमी से असंतोष बढ़ा। 1919 के रॉलेट अधिनियम ने सरकार को किसी भी व्यक्ति को बिना मुकदमे के गिरफ्तार करने की शक्ति दी, जिससे विरोध फैला। 13 अप्रैल 1919 को अमृतसर के जलियाँवाला बाग में जनरल डायर के आदेश पर निहत्थी भीड़ पर गोलीबारी हुई; सैकड़ों लोग मारे गए। इस घटना ने ब्रिटिश शासन की नैतिक वैधता को गहरा धक्का पहुँचाया।</p><p>इसी समय खिलाफत प्रश्न ने मुस्लिम समुदाय को आंदोलन से जोड़ा। गांधीजी ने इसे हिंदू-मुस्लिम एकता का अवसर माना और असहयोग आंदोलन को खिलाफत के साथ जोड़ा। 1920 में कांग्रेस के नागपुर अधिवेशन में असहयोग का कार्यक्रम स्वीकार हुआ: सरकारी स्कूल, अदालतें, उपाधियाँ और विदेशी वस्तुओं का बहिष्कार, साथ ही स्वदेशी वस्त्र और राष्ट्रीय संस्थानों का निर्माण। यह कार्यक्रम रचनात्मक और विरोधात्मक दोनों था।</p><ul><li>1919 रॉलेट अधिनियम: बिना मुकदमे गिरफ्तारी की शक्ति—दमन का प्रतीक।</li><li>13 अप्रैल 1919 जलियाँवाला बाग: जनरल डायर की गोलीबारी, सैकड़ों मृतक।</li><li>खिलाफत आंदोलन से मुस्लिम भागीदारी जुड़ी; हिंदू-मुस्लिम एकता का प्रयास।</li><li>1920 नागपुर: असहयोग कार्यक्रम स्वीकृत—बहिष्कार + स्वदेशी निर्माण।</li><li>युद्ध-महँगाई और दमन ने मध्यम वर्ग व किसानों को आंदोलन से जोड़ा।</li></ul><h3>असहयोग आंदोलन (1920-22) और चौरी चौरा के बाद वापसी</h3><p>असहयोग आंदोलन ने विदेशी वस्त्रों का बहिष्कार, शराब-दुकानों पर धरना, सरकारी स्कूलों की जगह राष्ट्रीय विद्यालय और अदालतों का बहिष्कार कर ब्रिटिश व्यवस्था को चुनौती दी। आंदोलन का सबसे बड़ा बल यह था कि यह शहरों से गाँवों तक फैला और किसानों, कारीगरों तथा छात्रों को राजनीति में लाया। परंतु आंदोलन के बढ़ने के साथ अनुशासन की चुनौती भी बढ़ी।</p><p>फरवरी 1922 में उत्तर प्रदेश के चौरी चौरा में भीड़ ने पुलिस थाने में आग लगा दी, जिसमें 22 पुलिसकर्मी मारे गए। गांधीजी ने अहिंसा के सिद्धांत को सर्वोपरि मानकर आंदोलन वापस लिया, भले ही यह निर्णय कई नेताओं को असमय लगा। यह निर्णय परीक्षा में महत्वपूर्ण है क्योंकि यह दिखाता है कि सत्याग्रह में साधन (अहिंसा) और साध्य (स्वराज) दोनों का मूल्य है; हिंसा साध्य को भी कमजोर करती है।</p><ul><li>1920-22 असहयोग: स्कूल, अदालत, परिषदें और विदेशी वस्तुओं का बहिष्कार।</li><li>स्वदेशी वस्त्र, राष्ट्रीय विद्यालय और चरखा रचनात्मक कार्यक्रम थे।</li><li>फरवरी 1922 चौरी चौरा: भीड़ द्वारा थाने में आग; 22 पुलिसकर्मियों की मृत्यु।</li><li>गांधीजी ने अहिंसा-रक्षा हेतु आंदोलन वापस लिया (बारदोली प्रस्ताव)।</li><li>वापसी पर विवाद: कुछ नेताओं ने इसे अवसर-हानि माना—संतुलित उत्तर लिखें।</li></ul><h3>पूर्ण स्वराज्य, दांडी यात्रा और सविनय अवज्ञा (1930)</h3><p>1928 में साइमन कमीशन के बहिष्कार और नेहरू रिपोर्ट के बाद कांग्रेस ने स्वराज्य की माँग को स्पष्ट किया। दिसंबर 1929 के लाहौर अधिवेशन में जवाहरलाल नेहरू की अध्यक्षता में ‘पूर्ण स्वराज्य’ की घोषणा हुई और 26 जनवरी 1930 को स्वतंत्रता दिवस मनाने का निर्णय लिया गया। यह घोषणा केवल प्रस्ताव नहीं थी; यह जन-मन में स्वतंत्रता की तिथि अंकित करने का प्रतीकात्मक कदम था, जिसकी स्मृति बाद में गणतंत्र दिवस से जुड़ी।</p><p>गांधीजी ने नमक कानून को चुना क्योंकि नमक प्रत्येक घर की आवश्यकता है और उस पर कर गरीबों पर सबसे अधिक पड़ता था। 12 मार्च 1930 को साबरमती आश्रम से शुरू हुई दांडी यात्रा लगभग 240 मील (386 किमी) की थी और 24 दिन चली; 6 अप्रैल 1930 को गांधीजी ने समुद्र-तट पर नमक बनाकर कानून तोड़ा। इसके बाद देशभर में नमक कानून तोड़ना, विदेशी वस्त्र-शराब की दुकानों पर धरना और कर-अस्वीकृति फैली। सविनय अवज्ञा असहयोग से भिन्न थी: असहयोग में व्यवस्था से अलग होना था, सविनय अवज्ञा में अन्यायपूर्ण कानून जानबूझकर तोड़कर उसके प्रति असम्मति प्रकट करना था।</p><ul><li>दिसंबर 1929 लाहौर: पूर्ण स्वराज्य घोषणा; 26 जनवरी 1930 स्वतंत्रता दिवस।</li><li>12 मार्च 1930 साबरमती से दांडी यात्रा शुरू; लगभग 386 किमी, 24 दिन।</li><li>6 अप्रैल 1930: गांधीजी ने नमक बनाकर कानून तोड़ा।</li><li>सविनय अवज्ञा = अन्यायपूर्ण कानून की जानबूझकर अवज्ञा (असहयोग से भिन्न)।</li><li>नमक इसलिए चुना गया क्योंकि यह सार्वभौमिक आवश्यकता और गरीब-विरोधी कर का प्रतीक था।</li></ul><h3>गोलमेज़ सम्मेलन, पूना पैक्ट और भारत छोड़ो आंदोलन</h3><p>सविनय अवज्ञा के दबाव में ब्रिटिश सरकार ने लंदन में गोलमेज़ सम्मेलन (1930-32) बुलाए, परंतु कांग्रेस की भागीदारी और दलित वर्गों के लिए पृथक निर्वाचन जैसे मुद्दों पर मतभेद बने रहे। 1932 में गांधीजी और डॉ. बी. आर. अंबेडकर के बीच पूना पैक्ट हुआ, जिसमें पृथक निर्वाचन के स्थान पर संयुक्त निर्वाचन के साथ आरक्षित सीटें स्वीकार की गईं। यह समझौता सामाजिक न्याय और प्रतिनिधित्व के संतुलन का महत्वपूर्ण उदाहरण है।</p><p>1935 के भारत सरकार अधिनियम के बाद 1937 में प्रांतीय चुनाव हुए। द्वितीय विश्व युद्ध के दौरान जब भारत की सहमति के बिना युद्ध-घोषणा की गई, तो असंतोष फिर बढ़ा। अगस्त 1942 में गांधीजी ने ‘करो या मरो’ का नारा देकर भारत छोड़ो आंदोलन शुरू किया; सरकार ने नेताओं को गिरफ्तार किया, परंतु जनता का प्रतिरोध कई रूपों में चला। इस आंदोलन ने स्पष्ट कर दिया कि ब्रिटिश शासन भारत में जन-समर्थन खो चुका है।</p><ul><li>1930-32 गोलमेज़ सम्मेलन, लंदन: पृथक निर्वाचन पर मतभेद।</li><li>1932 पूना पैक्ट: संयुक्त निर्वाचन में आरक्षित सीटें (अंबेडकर-गांधी समझौता)।</li><li>1935 अधिनियम के बाद 1937 प्रांतीय चुनावों में कांग्रेस को सफलता मिली।</li><li>अगस्त 1942 भारत छोड़ो: ‘करो या मरो’ नारा; व्यापक जन-प्रतिरोध।</li><li>1942 ने ब्रिटिश शासन की जन-वैधता समाप्त होने का संकेत दिया।</li></ul><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 300\" role=\"img\" aria-label=\"भारत में राष्ट्रवाद: आंदोलन-क्रम\" width=\"100%\"><text x=\"400\" y=\"28\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"400\" dy=\"0\">भारत में राष्ट्रवाद: आंदोलन-क्रम</tspan></text><line x1=\"70\" y1=\"150\" x2=\"730\" y2=\"150\" stroke=\"#64748b\" stroke-width=\"3\"/><polygon points=\"730,150 716,143 716,157\" fill=\"#64748b\"/><circle cx=\"70\" cy=\"150\" r=\"9\" fill=\"#2563eb\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"70.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"70.0\" dy=\"0\">1905</tspan></text><text x=\"70.0\" y=\"184\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"70.0\" dy=\"0\">बंगाल विभाजन</tspan></text><text x=\"70.0\" y=\"236\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"70.0\" dy=\"0\">स्वदेशी</tspan><tspan x=\"70.0\" dy=\"16\">आंदोलन</tspan></text><circle cx=\"202\" cy=\"150\" r=\"9\" fill=\"#16a34a\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"202.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"202.0\" dy=\"0\">1919</tspan></text><text x=\"202.0\" y=\"106\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"202.0\" dy=\"0\">रॉलेट-जलियाँवाला</tspan></text><text x=\"202.0\" y=\"58\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"202.0\" dy=\"0\">असंतोष चरम पर</tspan></text><circle cx=\"334\" cy=\"150\" r=\"9\" fill=\"#dc2626\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"334.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"334.0\" dy=\"0\">1920-22</tspan></text><text x=\"334.0\" y=\"184\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"334.0\" dy=\"0\">असहयोग आंदोलन</tspan></text><text x=\"334.0\" y=\"236\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"334.0\" dy=\"0\">चौरी चौरा पर</tspan><tspan x=\"334.0\" dy=\"16\">वापसी</tspan></text><circle cx=\"466\" cy=\"150\" r=\"9\" fill=\"#64748b\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"466.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"466.0\" dy=\"0\">1930</tspan></text><text x=\"466.0\" y=\"106\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"466.0\" dy=\"0\">दांडी यात्रा</tspan></text><text x=\"466.0\" y=\"58\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"466.0\" dy=\"0\">नमक कानून</tspan><tspan x=\"466.0\" dy=\"16\">तोड़ा</tspan></text><circle cx=\"598\" cy=\"150\" r=\"9\" fill=\"#2563eb\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"598.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"598.0\" dy=\"0\">1932</tspan></text><text x=\"598.0\" y=\"184\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"598.0\" dy=\"0\">पूना पैक्ट</tspan></text><text x=\"598.0\" y=\"236\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"598.0\" dy=\"0\">आरक्षित सीटें</tspan><tspan x=\"598.0\" dy=\"16\">तय</tspan></text><circle cx=\"730\" cy=\"150\" r=\"9\" fill=\"#16a34a\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"730.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"730.0\" dy=\"0\">1942</tspan></text><text x=\"730.0\" y=\"106\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"730.0\" dy=\"0\">भारत छोड़ो</tspan></text><text x=\"730.0\" y=\"58\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"730.0\" dy=\"0\">करो या मरो</tspan></text></svg><h3>तुलना-सारणी: अंतर एक नज़र में</h3><p><strong>भारत: आंदोलनों की तुलना</strong></p><table><thead><tr><th>आंदोलन</th><th>वर्ष</th><th>मुख्य साधन/घटना</th></tr></thead><tbody><tr><td>बंगाल विभाजन विरोध</td><td>1905</td><td>स्वदेशी व विदेशी वस्तुओं का बहिष्कार</td></tr><tr><td>असहयोग आंदोलन</td><td>1920-22</td><td>स्कूल-अदालत-उपाधि बहिष्कार; चौरी चौरा पर वापसी</td></tr><tr><td>सविनय अवज्ञा</td><td>1930</td><td>दांडी यात्रा; नमक कानून तोड़ना</td></tr><tr><td>भारत छोड़ो</td><td>1942</td><td>‘करो या मरो’ नारा; व्यापक जन-प्रतिरोध</td></tr><tr><td>पूर्ण स्वराज्य घोषणा</td><td>1929 (लाहौर)</td><td>26 जनवरी 1930 स्वतंत्रता दिवस तय</td></tr><tr><td>पूना पैक्ट</td><td>1932</td><td>गांधी-अंबेडकर समझौता; आरक्षित सीटें</td></tr></tbody></table><h3>हल किए गए उदाहरण और केस-प्रयोग</h3><h4>केस 1: दांडी यात्रा—नमक क्यों, यात्रा क्यों?</h4><p>परीक्षा में ‘गांधीजी ने नमक कानून ही क्यों तोड़ा?’ पूछा जा सकता है। उत्तर के तीन स्तर बनाएँ: (1) व्यावहारिक—नमक हर घर की ज़रूरत है, कर गरीबों पर भारी पड़ता है; (2) रणनीतिक—तटीय यात्रा से मीडिया और जनता का ध्यान मिला; (3) प्रतीकात्मक—छोटा कानून तोड़कर साम्राज्य की वैधता पर प्रश्न उठा। 12 मार्च से 6 अप्रैल 1930 तक की 386 किमी यात्रा इन्हीं तीनों स्तरों को जोड़ती है।</p><h4>केस 2: चौरी चौरा—वापसी का निर्णय</h4><p>मान लें कि कथन है: ‘गांधीजी कायर थे, इसलिए आंदोलन वापस लिया।’ सही विश्लेषण में व्यक्तिगत नाम न लेकर सिद्धांत लिखें। चौरी चौरा (फरवरी 1922) में हिंसा ने सत्याग्रह की अहिंसा-शर्त तोड़ी; गांधीजी के लिए साधन ही साध्य की वैधता था। इसलिए वापसी रणनीतिक कमजोरी नहीं, नैतिक अनुशासन था, यद्यपि नेताओं में विवाद हुआ। संतुलित उत्तर दोनों पक्ष लिखता है।</p><h4>केस 3: स्रोत-आधारित—‘करो या मरो’ (1942)</h4><p>यदि गद्यांश में 1942 का नारा आए, तो उत्तर में वर्ष, संदर्भ और आशय तीनों लिखें: अगस्त 1942, द्वितीय विश्व युद्ध का समय, जब भारत की सहमति के बिना युद्ध-घोषणा हुई थी; ‘करो या मरो’ का अर्थ था—स्वतंत्रता के लिए पूर्ण प्रतिरोध या उसके प्रयास में सब कुछ दाँव पर लगाना। केवल नारा लिखने से आधे अंक मिलते हैं; संदर्भ जोड़ने से पूर्ण अंक मिलते हैं।</p><h3>शब्दावली: परिभाषाएँ और परीक्षा-प्रयोग</h3><ul><li>बंगाल विभाजन (1905) (Partition of Bengal (1905)): लॉर्ड कर्ज़न द्वारा बंगाल के विभाजन के विरुद्ध स्वदेशी आंदोलन भड़का।</li><li>असहयोग आंदोलन (1920-22) (Non-Cooperation Movement (1920-22)): गांधी जी के आह्वान पर विदेशी वस्तुओं और सरकारी उपाधियों का बहिष्कार।</li><li>चौरी चौरा घटना (1922) (Chauri Chaura Incident (1922)): भीड़ द्वारा पुलिस थाने में आग लगाने की घटना के बाद गांधी जी ने आंदोलन वापस लिया।</li><li>सविनय अवज्ञा आंदोलन (1930) (Civil Disobedience Movement (1930)): नमक कानून तोड़कर शुरू किया गया आंदोलन जिसकी शुरुआत दांडी यात्रा से हुई।</li></ul><h3>आम गलतियाँ और उत्तर-जाल</h3><div style=\"border:2px solid #dc2626;padding:10px 14px;border-radius:8px\"><ul><li>रॉलेट अधिनियम और जलियाँवाला बाग की तिथियाँ मिलाना: दोनों 1919 के हैं, परंतु पहला कानून (बिना मुकदमे गिरफ्तारी) और दूसरा हत्याकांड है।</li><li>असहयोग और सविनय अवज्ञा को समान लिखना: असहयोग=व्यवस्था से हटना, सविनय अवज्ञा=अन्यायपूर्ण कानून तोड़ना।</li><li>पूना पैक्ट में ‘पृथक निर्वाचन’ लिखना: पैक्ट ने पृथक निर्वाचन के स्थान पर संयुक्त निर्वाचन में आरक्षित सीटें तय कीं।</li><li>दांडी यात्रा की तिथि/दूरी गलत लिखना: 12 मार्च–6 अप्रैल 1930, लगभग 386 किमी (240 मील), 24 दिन।</li><li>चौरी चौरा को 1930 से जोड़ना: घटना फरवरी 1922 की है और इसी के बाद असहयोग वापस लिया गया।</li></ul></div><h3>परीक्षा-दृष्टि: क्या पूछा जाता है, कैसे लिखा जाए</h3><p>इस अध्याय से बोर्ड में प्रायः लघु प्रश्न (आंदोलन के कारण/परिणाम) और दीर्घ प्रश्न (सत्याग्रह की रणनीति, दांडी यात्रा का महत्व) पूछे जाते हैं। साथ ही तिथि-क्रम पर वस्तुनिष्ठ प्रश्न निश्चित रूप से संभव हैं, क्योंकि 1905, 1919, 1922, 1929, 1930 और 1942 की शृंखला याद करना अपेक्षाकृत आसान है।</p><p>उत्तर की संरचना ‘घटना → प्रतिक्रिया → परिणाम’ रखें। उदाहरण: ‘1919 के रॉलेट अधिनियम और जलियाँवाला हत्याकांड ने असंतोष बढ़ाया (घटना), गांधीजी ने असहयोग का आह्वान किया (प्रतिक्रिया), और आंदोलन गाँवों तक फैला (परिणाम)।’ यह त्रिकोण प्रत्येक अनुच्छेद में दोहराएँ।</p><ul><li>तिथि-शृंखला: 1905→1919→1920-22→1929→1930→1932→1942।</li><li>असहयोग बनाम सविनय अवज्ञा अंतर एक पंक्ति में तैयार रखें।</li><li>दांडी: 12 मार्च–6 अप्रैल 1930, 386 किमी, नमक कानून।</li><li>पूना पैक्ट (1932): संयुक्त निर्वाचन + आरक्षित सीटें।</li><li>चौरी चौरा (1922) के बाद वापसी का कारण—अहिंसा।</li></ul>",
-  "fullNotesHtmlEn": "<h2>Nationalism in India</h2><p>This chapter describes the progress of the nationalist movement in India — from Partition of Bengal to the Civil Disobedience Movement. Gandhijis satyagraha strategy is specially described.</p><p>The story of nationalism in India runs from the Partition of Bengal in 1905 to the expansion of mass movements under Gandhi. Lord Curzon&#x27;s administrative decision divided Bengal, and Swadeshi sentiment turned political protest into a social movement. Then the First World War, the Rowlatt Act and the Jallianwala Bagh tragedy opened the path of Non-Cooperation, and the Dandi March gave Civil Disobedience both symbolic and practical force.</p><p>The central thread of this chapter is Satyagraha—firm resistance against injustice based on non-violence. Gandhi showed the art of turning an everyday issue like salt into a question of the Empire&#x27;s legitimacy. Students should read every event through four questions: which event started the movement, what was its demand, how did people participate, and how did the British respond. This framework is safest for both short and long answers.</p><h3>Central Question and Chapter Map</h3><p>R</p><p>e</p><p>m</p><p>e</p><p>m</p><p>b</p><p>e</p><p>r</p><p> </p><p>c</p><p>h</p><p>r</p><p>o</p><p>n</p><p>o</p><p>l</p><p>o</p><p>g</p><p>y</p><p> </p><p>i</p><p>n</p><p> </p><p>e</p><p>v</p><p>e</p><p>n</p><p>t</p><p>-</p><p>c</p><p>a</p><p>u</p><p>s</p><p>e</p><p> </p><p>p</p><p>a</p><p>i</p><p>r</p><p>s</p><p>:</p><p> </p><p>1</p><p>9</p><p>0</p><p>5</p><p> </p><p>P</p><p>a</p><p>r</p><p>t</p><p>i</p><p>t</p><p>i</p><p>o</p><p>n</p><p>→</p><p>S</p><p>w</p><p>a</p><p>d</p><p>e</p><p>s</p><p>h</p><p>i</p><p>,</p><p> </p><p>1</p><p>9</p><p>1</p><p>9</p><p> </p><p>R</p><p>o</p><p>w</p><p>l</p><p>a</p><p>t</p><p>t</p><p>/</p><p>J</p><p>a</p><p>l</p><p>l</p><p>i</p><p>a</p><p>n</p><p>w</p><p>a</p><p>l</p><p>a</p><p>→</p><p>N</p><p>o</p><p>n</p><p>-</p><p>C</p><p>o</p><p>o</p><p>p</p><p>e</p><p>r</p><p>a</p><p>t</p><p>i</p><p>o</p><p>n</p><p>,</p><p> </p><p>1</p><p>9</p><p>2</p><p>2</p><p> </p><p>C</p><p>h</p><p>a</p><p>u</p><p>r</p><p>i</p><p> </p><p>C</p><p>h</p><p>a</p><p>u</p><p>r</p><p>a</p><p>→</p><p>w</p><p>i</p><p>t</p><p>h</p><p>d</p><p>r</p><p>a</p><p>w</p><p>a</p><p>l</p><p>,</p><p> </p><p>1</p><p>9</p><p>2</p><p>9</p><p> </p><p>L</p><p>a</p><p>h</p><p>o</p><p>r</p><p>e</p><p> </p><p>P</p><p>u</p><p>r</p><p>n</p><p>a</p><p> </p><p>S</p><p>w</p><p>a</p><p>r</p><p>a</p><p>j</p><p>,</p><p> </p><p>1</p><p>9</p><p>3</p><p>0</p><p> </p><p>D</p><p>a</p><p>n</p><p>d</p><p>i</p><p>→</p><p>C</p><p>i</p><p>v</p><p>i</p><p>l</p><p> </p><p>D</p><p>i</p><p>s</p><p>o</p><p>b</p><p>e</p><p>d</p><p>i</p><p>e</p><p>n</p><p>c</p><p>e</p><p>,</p><p> </p><p>1</p><p>9</p><p>4</p><p>2</p><p> </p><p>D</p><p>o</p><p> </p><p>o</p><p>r</p><p> </p><p>D</p><p>i</p><p>e</p><p>.</p><h3>1. Nationalism in India — Key Concepts</h3><ul><li>Partition of Bengal (1905): The Swadeshi movement erupted against Lord Curzons Partition of Bengal.</li><li>Non-Cooperation Movement (1920-22): Boycott of foreign goods and government titles at Gandhijis call.</li><li>Chauri Chaura Incident (1922): Gandhiji withdrew the movement after a mob burnt a police station at Chauri Chaura.</li><li>Civil Disobedience Movement (1930): The movement begun by breaking the salt law starting with the Dandi March.</li></ul><h3>2. Nationalism in India — Important Facts</h3><ul><li>Dandi March (1930): Gandhiji travelled 24 days to Dandi making salt and breaking the law.</li><li>Purna Swaraj (1929): At the Lahore session Congress declared Purna Swaraj and 26 January 1930 was observed as Independence Day.</li><li>Round Table Conferences: Talks in London 1930-32 between Indian leaders and the British differing over separate electorates.</li><li>Quit India Movement (1942): Gandhiji gave the slogan Do or Die and a mass movement followed.</li></ul><h3>3. Chronology and Character of the Movements</h3><ul><li>The Rowlatt Act of 1919 and the Jallianwala Bagh massacre formed the backdrop of Non-Cooperation.</li><li>Non-Cooperation (1920-22) boycotted schools, courts, councils and foreign goods.</li><li>After the violence at Chauri Chaura (1922) Gandhi withdrew the movement.</li><li>Civil Disobedience (1930) began by breaking the salt law at Dandi; 26 January 1930 was observed as Independence Day.</li><li>The Poona Pact (1932) fixed reserved seats for depressed classes within joint electorates.</li><li>The Quit India Movement (1942) raised the slogan Do or Die.</li></ul><h3>Partition of Bengal (1905) and the Beginning of Swadeshi</h3><p>In 1905 Lord Curzon partitioned Bengal in the name of administrative convenience, dividing Bengal into two parts. Indians saw it as a &#x27;divide and rule&#x27; policy, and protest turned into Swadeshi and boycott. Bonfires of foreign cloth, Swadeshi schools and national education initiatives made the movement not only political but also economic and cultural. Cultural symbols like Rakhi reached the feeling of unity into every home.</p><p>The Swadeshi movement awakened confidence in Indian industry and education, but in 1907 the split between moderates and extremists in Congress divided the movement&#x27;s direction. This split is often asked because it shows that differences over protest strategy can weaken a movement. Yet 1905 created the public awakening on which Gandhi&#x27;s later movements rested.</p><ul><li>1905: Partition of Bengal by Lord Curzon; Swadeshi-boycott movement in protest.</li><li>Boycott of foreign goods and use of Swadeshi goods became economic nationalism.</li><li>National educational institutions raised cultural self-confidence.</li><li>1907 Surat split: moderate-extremist differences weakened the movement.</li><li>Public awakening of 1905 became the social foundation of later Gandhian movements.</li></ul><h3>Discontent after First World War: Rowlatt, Jallianwala and Khilafat</h3><p>During the First World War Indians cooperated with British war efforts, but after the war inflation, tax burden and lack of political reforms increased discontent. The Rowlatt Act of 1919 empowered the government to arrest any person without trial, spreading protest. On 13 April 1919 General Dyer ordered firing on an unarmed crowd at Jallianwala Bagh in Amritsar; hundreds were killed. This shook the moral legitimacy of British rule deeply.</p><p>At the same time the Khilafat issue linked the Muslim community to the movement. Gandhi saw it as an opportunity for Hindu-Muslim unity and linked Non-Cooperation with Khilafat. At Congress&#x27;s Nagpur session in 1920 the Non-Cooperation programme was accepted: boycott of government schools, courts, titles and foreign goods, along with Swadeshi cloth and national institutions. This programme was both constructive and protest-based.</p><ul><li>1919 Rowlatt Act: power to arrest without trial—symbol of repression.</li><li>13 April 1919 Jallianwala Bagh: General Dyer&#x27;s firing, hundreds killed.</li><li>Khilafat movement linked Muslim participation; attempt at Hindu-Muslim unity.</li><li>1920 Nagpur: Non-Cooperation programme accepted—boycott plus Swadeshi construction.</li><li>War-time inflation and repression linked the middle class and peasants to the movement.</li></ul><h3>Non-Cooperation Movement (1920-22) and Withdrawal after Chauri Chaura</h3><p>The Non-Cooperation Movement challenged the British system through boycott of foreign cloth, picketing of liquor shops, national schools in place of government schools and boycott of courts. Its greatest strength was that it spread from cities to villages and brought peasants, artisans and students into politics. But with growth of the movement, the challenge of discipline also grew.</p><p>In February 1922 at Chauri Chaura in Uttar Pradesh a mob set fire to a police station, killing 22 policemen. Gandhi treated non-violence as supreme and withdrew the movement, even though many leaders felt it premature. This decision is important in exams because it shows that in Satyagraha both means (non-violence) and end (swaraj) matter; violence weakens the end itself.</p><ul><li>1920-22 Non-Cooperation: boycott of schools, courts, councils and foreign goods.</li><li>Swadeshi cloth, national schools and charkha were the constructive programme.</li><li>February 1922 Chauri Chaura: mob burnt the police station; 22 policemen died.</li><li>Gandhi withdrew the movement to protect non-violence (Bardoli resolution).</li><li>Controversy over withdrawal: some leaders saw it as loss of opportunity—write a balanced answer.</li></ul><h3>Purna Swaraj, Dandi March and Civil Disobedience (1930)</h3><p>After boycott of the Simon Commission in 1928 and the Nehru Report, Congress clarified the demand of swaraj. At the Lahore session in December 1929 under Jawaharlal Nehru, &#x27;Purna Swaraj&#x27; was declared and 26 January 1930 was fixed to observe Independence Day. This was not only a resolution; it symbolically marked the date of freedom in people&#x27;s minds, later remembered with Republic Day.</p><p>Gandhi chose the salt law because salt is every household&#x27;s necessity and tax on it fell hardest on the poor. The Dandi March beginning from Sabarmati Ashram on 12 March 1930 covered about 240 miles (386 km) in 24 days; on 6 April 1930 Gandhi made salt at the coast and broke the law. Then breaking salt law, picketing foreign cloth and liquor shops and refusing taxes spread nationwide. Civil Disobedience differed from Non-Cooperation: Non-Cooperation meant withdrawing from the system, Civil Disobedience meant deliberately breaking an unjust law to show dissent.</p><ul><li>December 1929 Lahore: Purna Swaraj declared; 26 January 1930 Independence Day.</li><li>12 March 1930 Dandi March from Sabarmati; about 386 km, 24 days.</li><li>6 April 1930: Gandhi broke the law by making salt.</li><li>Civil Disobedience = deliberate disobedience of unjust law (different from Non-Cooperation).</li><li>Salt was chosen because it is a universal necessity and symbol of anti-poor tax.</li></ul><h3>Round Table Conferences, Poona Pact and Quit India Movement</h3><p>Under pressure of Civil Disobedience, the British government called Round Table Conferences in London (1930-32), but differences remained over Congress participation and separate electorates for depressed classes. In 1932 the Poona Pact between Gandhi and Dr B. R. Ambedkar accepted reserved seats within joint electorates instead of separate electorates. This agreement is an important example of balance between social justice and representation.</p><p>After the Government of India Act 1935, provincial elections were held in 1937. During the Second World War, when war was declared without India&#x27;s consent, discontent rose again. In August 1942 Gandhi launched the Quit India Movement with the slogan &#x27;Do or Die&#x27;; the government arrested leaders, but people&#x27;s resistance continued in many forms. This movement made clear that British rule had lost popular support in India.</p><ul><li>1930-32 Round Table Conferences, London: differences over separate electorates.</li><li>1932 Poona Pact: reserved seats within joint electorates (Gandhi-Ambedkar agreement).</li><li>After 1935 Act, Congress succeeded in 1937 provincial elections.</li><li>August 1942 Quit India: &#x27;Do or Die&#x27; slogan; widespread popular resistance.</li><li>1942 signalled that British rule had lost popular legitimacy.</li></ul><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 300\" role=\"img\" aria-label=\"Nationalism in India: Movement Sequence\" width=\"100%\"><text x=\"400\" y=\"28\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"400\" dy=\"0\">Nationalism in India: Movement Sequence</tspan></text><line x1=\"70\" y1=\"150\" x2=\"730\" y2=\"150\" stroke=\"#64748b\" stroke-width=\"3\"/><polygon points=\"730,150 716,143 716,157\" fill=\"#64748b\"/><circle cx=\"70\" cy=\"150\" r=\"9\" fill=\"#2563eb\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"70.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"70.0\" dy=\"0\">1905</tspan></text><text x=\"70.0\" y=\"184\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"70.0\" dy=\"0\">Partition of</tspan><tspan x=\"70.0\" dy=\"16\">Bengal</tspan></text><text x=\"70.0\" y=\"236\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"70.0\" dy=\"0\">Swadeshi</tspan><tspan x=\"70.0\" dy=\"16\">movement</tspan></text><circle cx=\"202\" cy=\"150\" r=\"9\" fill=\"#16a34a\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"202.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"202.0\" dy=\"0\">1919</tspan></text><text x=\"202.0\" y=\"106\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"202.0\" dy=\"0\">Rowlatt-Jallianwala</tspan></text><text x=\"202.0\" y=\"58\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"202.0\" dy=\"0\">Discontent</tspan><tspan x=\"202.0\" dy=\"16\">peaks</tspan></text><circle cx=\"334\" cy=\"150\" r=\"9\" fill=\"#dc2626\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"334.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"334.0\" dy=\"0\">1920-22</tspan></text><text x=\"334.0\" y=\"184\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"334.0\" dy=\"0\">Non-Cooperation</tspan></text><text x=\"334.0\" y=\"236\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"334.0\" dy=\"0\">Withdrawn</tspan><tspan x=\"334.0\" dy=\"16\">after Chauri</tspan></text><circle cx=\"466\" cy=\"150\" r=\"9\" fill=\"#64748b\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"466.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"466.0\" dy=\"0\">1930</tspan></text><text x=\"466.0\" y=\"106\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"466.0\" dy=\"0\">Dandi March</tspan></text><text x=\"466.0\" y=\"58\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"466.0\" dy=\"0\">Salt law</tspan><tspan x=\"466.0\" dy=\"16\">broken</tspan></text><circle cx=\"598\" cy=\"150\" r=\"9\" fill=\"#2563eb\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"598.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"598.0\" dy=\"0\">1932</tspan></text><text x=\"598.0\" y=\"184\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"598.0\" dy=\"0\">Poona Pact</tspan></text><text x=\"598.0\" y=\"236\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"598.0\" dy=\"0\">Reserved</tspan><tspan x=\"598.0\" dy=\"16\">seats fixed</tspan></text><circle cx=\"730\" cy=\"150\" r=\"9\" fill=\"#16a34a\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"730.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"730.0\" dy=\"0\">1942</tspan></text><text x=\"730.0\" y=\"106\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"730.0\" dy=\"0\">Quit India</tspan></text><text x=\"730.0\" y=\"58\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"730.0\" dy=\"0\">Do or Die</tspan></text></svg><h3>Comparison Table: Differences at a Glance</h3><p><strong>India: Comparison of Movements</strong></p><table><thead><tr><th>Movement</th><th>Year</th><th>Main means/event</th></tr></thead><tbody><tr><td>Anti-Partition movement</td><td>1905</td><td>Swadeshi and boycott of foreign goods</td></tr><tr><td>Non-Cooperation Movement</td><td>1920-22</td><td>Boycott of schools-courts-titles; withdrawal after Chauri Chaura</td></tr><tr><td>Civil Disobedience</td><td>1930</td><td>Dandi March; breaking salt law</td></tr><tr><td>Quit India</td><td>1942</td><td>&#x27;Do or Die&#x27; slogan; widespread popular resistance</td></tr><tr><td>Purna Swaraj declaration</td><td>1929 (Lahore)</td><td>26 January 1930 fixed as Independence Day</td></tr><tr><td>Poona Pact</td><td>1932</td><td>Gandhi-Ambedkar agreement; reserved seats</td></tr></tbody></table><h3>Worked Examples and Case Applications</h3><h4>Case 1: Dandi March—Why Salt, Why a March?</h4><p>Exam may ask &#x27;Why did Gandhi break the salt law?&#x27; Build three levels: (1) practical—salt is every household&#x27;s need, tax falls heaviest on the poor; (2) strategic—a coastal march won media and public attention; (3) symbolic—breaking a small law questioned the Empire&#x27;s legitimacy. The 386 km march from 12 March to 6 April 1930 joined all three levels.</p><h4>Case 2: Chauri Chaura—Decision to Withdraw</h4><p>Suppose the claim is: &#x27;Gandhi was a coward, so he withdrew the movement.&#x27; In correct analysis, write principle not personal label. At Chauri Chaura (February 1922) violence broke Satyagraha&#x27;s non-violence condition; for Gandhi the means itself legitimised the end. So withdrawal was not strategic weakness but moral discipline, though leaders disputed it. A balanced answer writes both sides.</p><h4>Case 3: Source-based—&#x27;Do or Die&#x27; (1942)</h4><p>If the 1942 slogan appears in a passage, write year, context and meaning together: August 1942, time of the Second World War when war was declared without India&#x27;s consent; &#x27;Do or Die&#x27; meant full resistance for freedom or staking everything in the attempt. Writing only the slogan earns half marks; adding context earns full marks.</p><h3>Common Mistakes and Answer Traps</h3><div style=\"border:2px solid #dc2626;padding:10px 14px;border-radius:8px\"><ul><li>Mixing Rowlatt Act and Jallianwala Bagh dates: both are 1919, but the first is a law (arrest without trial) and the second a massacre.</li><li>Writing Non-Cooperation and Civil Disobedience as same: Non-Cooperation=withdrawing from system, Civil Disobedience=breaking unjust law.</li><li>Writing &#x27;separate electorates&#x27; in Poona Pact: the Pact fixed reserved seats within joint electorates instead of separate electorates.</li><li>Writing wrong Dandi March date/distance: 12 March–6 April 1930, about 386 km (240 miles), 24 days.</li><li>Linking Chauri Chaura with 1930: the incident is of February 1922 and Non-Cooperation was withdrawn after it.</li></ul></div><h3>Exam Focus: What Is Asked and How to Write</h3><p>From this chapter boards usually ask short questions (causes/results of movements) and long questions (Satyagraha strategy, importance of Dandi March). Objective questions on date sequence are also very likely, because the chain 1905, 1919, 1922, 1929, 1930 and 1942 is relatively easy to remember.</p><p>Keep answer structure as &#x27;event → response → result&#x27;. Example: &#x27;The Rowlatt Act and Jallianwala massacre of 1919 increased discontent (event), Gandhi called Non-Cooperation (response), and the movement spread to villages (result).&#x27; Repeat this triangle in every paragraph.</p><ul><li>Date chain: 1905→1919→1920-22→1929→1930→1932→1942.</li><li>Keep Non-Cooperation versus Civil Disobedience difference in one line ready.</li><li>Dandi: 12 March–6 April 1930, 386 km, salt law.</li><li>Poona Pact (1932): joint electorates plus reserved seats.</li><li>Cause of withdrawal after Chauri Chaura (1922)—non-violence.</li></ul>",
-  "unitLabelEn": "Unit I · History: India and the Contemporary World-II",
-  "ncertTopics": [
-    {
-      "id": "socialscience10-2-t1",
-      "code": "2.1",
-      "titleHi": "भारत में राष्ट्रवाद — मुख्य अवधारणाएँ",
-      "titleEn": "Nationalism in India — Key Concepts",
-      "subTopics": [
-        {
-          "id": "socialscience10-2-t1-s1",
-          "code": "2.1.1",
-          "titleHi": "बंगाल विभाजन (1905)",
-          "titleEn": "Partition of Bengal (1905)"
-        },
-        {
-          "id": "socialscience10-2-t1-s2",
-          "code": "2.1.2",
-          "titleHi": "असहयोग आंदोलन (1920-22)",
-          "titleEn": "Non-Cooperation Movement (1920-22)"
-        },
-        {
-          "id": "socialscience10-2-t1-s3",
-          "code": "2.1.3",
-          "titleHi": "चौरी चौरा घटना (1922)",
-          "titleEn": "Chauri Chaura Incident (1922)"
-        },
-        {
-          "id": "socialscience10-2-t1-s4",
-          "code": "2.1.4",
-          "titleHi": "सविनय अवज्ञा आंदोलन (1930)",
-          "titleEn": "Civil Disobedience Movement (1930)"
-        }
-      ]
-    },
-    {
-      "id": "socialscience10-2-t2",
-      "code": "2.2",
-      "titleHi": "भारत में राष्ट्रवाद — प्रमुख तथ्य",
-      "titleEn": "Nationalism in India — Important Facts",
-      "subTopics": [
-        {
-          "id": "socialscience10-2-t2-s1",
-          "code": "2.2.1",
-          "titleHi": "दांडी यात्रा",
-          "titleEn": "Dandi March (1930)"
-        },
-        {
-          "id": "socialscience10-2-t2-s2",
-          "code": "2.2.2",
-          "titleHi": "पूर्ण स्वराज्य (1929)",
-          "titleEn": "Purna Swaraj (1929)"
-        },
-        {
-          "id": "socialscience10-2-t2-s3",
-          "code": "2.2.3",
-          "titleHi": "गोलमेज़ सम्मेलन",
-          "titleEn": "Round Table Conferences"
-        },
-        {
-          "id": "socialscience10-2-t2-s4",
-          "code": "2.2.4",
-          "titleHi": "भारत छोड़ो आंदोलन (1942)",
-          "titleEn": "Quit India Movement (1942)"
-        }
-      ]
-    }
-  ],
-  "diagram": {
-    "title": "Nationalism in India: Movement Sequence",
-    "caption": "1905 के विभाजन-विरोध से 1942 के भारत छोड़ो तक की प्रमुख घटनाएँ।",
-    "captionEn": "Key events from the 1905 anti-partition protest to Quit India 1942.",
-    "svgMarkup": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 300\" role=\"img\" aria-label=\"भारत में राष्ट्रवाद: आंदोलन-क्रम\" width=\"100%\"><text x=\"400\" y=\"28\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"400\" dy=\"0\">भारत में राष्ट्रवाद: आंदोलन-क्रम</tspan></text><line x1=\"70\" y1=\"150\" x2=\"730\" y2=\"150\" stroke=\"#64748b\" stroke-width=\"3\"/><polygon points=\"730,150 716,143 716,157\" fill=\"#64748b\"/><circle cx=\"70\" cy=\"150\" r=\"9\" fill=\"#2563eb\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"70.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"70.0\" dy=\"0\">1905</tspan></text><text x=\"70.0\" y=\"184\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"70.0\" dy=\"0\">बंगाल विभाजन</tspan></text><text x=\"70.0\" y=\"236\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"70.0\" dy=\"0\">स्वदेशी</tspan><tspan x=\"70.0\" dy=\"16\">आंदोलन</tspan></text><circle cx=\"202\" cy=\"150\" r=\"9\" fill=\"#16a34a\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"202.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"202.0\" dy=\"0\">1919</tspan></text><text x=\"202.0\" y=\"106\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"202.0\" dy=\"0\">रॉलेट-जलियाँवाला</tspan></text><text x=\"202.0\" y=\"58\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"202.0\" dy=\"0\">असंतोष चरम पर</tspan></text><circle cx=\"334\" cy=\"150\" r=\"9\" fill=\"#dc2626\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"334.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"334.0\" dy=\"0\">1920-22</tspan></text><text x=\"334.0\" y=\"184\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"334.0\" dy=\"0\">असहयोग आंदोलन</tspan></text><text x=\"334.0\" y=\"236\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"334.0\" dy=\"0\">चौरी चौरा पर</tspan><tspan x=\"334.0\" dy=\"16\">वापसी</tspan></text><circle cx=\"466\" cy=\"150\" r=\"9\" fill=\"#64748b\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"466.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"466.0\" dy=\"0\">1930</tspan></text><text x=\"466.0\" y=\"106\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"466.0\" dy=\"0\">दांडी यात्रा</tspan></text><text x=\"466.0\" y=\"58\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"466.0\" dy=\"0\">नमक कानून</tspan><tspan x=\"466.0\" dy=\"16\">तोड़ा</tspan></text><circle cx=\"598\" cy=\"150\" r=\"9\" fill=\"#2563eb\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"598.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"598.0\" dy=\"0\">1932</tspan></text><text x=\"598.0\" y=\"184\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"598.0\" dy=\"0\">पूना पैक्ट</tspan></text><text x=\"598.0\" y=\"236\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"598.0\" dy=\"0\">आरक्षित सीटें</tspan><tspan x=\"598.0\" dy=\"16\">तय</tspan></text><circle cx=\"730\" cy=\"150\" r=\"9\" fill=\"#16a34a\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"730.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"730.0\" dy=\"0\">1942</tspan></text><text x=\"730.0\" y=\"106\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"730.0\" dy=\"0\">भारत छोड़ो</tspan></text><text x=\"730.0\" y=\"58\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"730.0\" dy=\"0\">करो या मरो</tspan></text></svg>"
+  {
+   "heading": "3. आंदोलनों का कालक्रम एवं स्वरूप",
+   "points": [
+    "1919 के रॉलेट अधिनियम और जलियाँवाला बाग हत्याकांड ने असहयोग आंदोलन की पृष्ठभूमि बनाई।",
+    "असहयोग आंदोलन (1920-22) में स्कूल, अदालत, विधान परिषदें और विदेशी वस्तुओं का बहिष्कार हुआ।",
+    "चौरी चौरा (1922) की हिंसा के बाद गांधीजी ने आंदोलन वापस लिया।",
+    "सविनय अवज्ञा (1930) दांडी में नमक कानून तोड़ने से आरंभ हुई; 26 जनवरी 1930 स्वतंत्रता दिवस के रूप में मनाया गया।",
+    "पूना पैक्ट (1932) ने दलित वर्गों के लिए संयुक्त निर्वाचन के साथ आरक्षित सीटें तय कीं।",
+    "भारत छोड़ो आंदोलन (1942) का नारा करो या मरो था।"
+   ]
   },
-  "expected2027": {
-    "weightage": "4 अंक",
-    "weightageEn": "4 Marks",
-    "mcqs": 2,
-    "shortQuestions": 2,
-    "longQuestions": 1,
-    "priorityTopics": [
-      "बंगाल विभाजन (1905) और स्वदेशी-बहिष्कार",
-      "रॉलेट अधिनियम व जलियाँवाला बाग (1919)",
-      "असहयोग आंदोलन (1920-22) और चौरी चौरा वापसी",
-      "पूर्ण स्वराज्य (1929) और दांडी यात्रा (1930)",
-      "पूना पैक्ट (1932) और भारत छोड़ो आंदोलन (1942)"
-    ],
-    "priorityTopicsEn": [
-      "Partition of Bengal (1905) and Swadeshi-boycott",
-      "Rowlatt Act and Jallianwala Bagh (1919)",
-      "Non-Cooperation Movement (1920-22) and Chauri Chaura withdrawal",
-      "Purna Swaraj (1929) and Dandi March (1930)",
-      "Poona Pact (1932) and Quit India Movement (1942)"
-    ]
+  {
+   "heading": "4. Analysis and Context",
+   "points": [
+    "The chapter provides historical context and significance",
+    "Each section has been analyzed for its educational value",
+    "The commentary explains the historical context",
+    "Modern readers can appreciate the chapter's relevance today"
+   ]
+  },
+  {
+   "heading": "5. Learning Objectives",
+   "points": [
+    "Key historical events and their significance",
+    "Important figures and their contributions",
+    "Practice exercises for understanding",
+    "Connections to broader historical themes"
+   ]
   }
+ ],
+ "keyPointGroupsEn": [
+  {
+   "heading": "1. Nationalism in India — Key Concepts",
+   "points": [
+    "Partition of Bengal (1905): The Swadeshi movement erupted against Lord Curzons Partition of Bengal.",
+    "Non-Cooperation Movement (1920-22): Boycott of foreign goods and government titles at Gandhijis call.",
+    "Chauri Chaura Incident (1922): Gandhiji withdrew the movement after a mob burnt a police station at Chauri Chaura.",
+    "Civil Disobedience Movement (1930): The movement begun by breaking the salt law starting with the Dandi March."
+   ]
+  },
+  {
+   "heading": "2. Nationalism in India — Important Facts",
+   "points": [
+    "Dandi March (1930): Gandhiji travelled 24 days to Dandi making salt and breaking the law.",
+    "Purna Swaraj (1929): At the Lahore session Congress declared Purna Swaraj and 26 January 1930 was observed as Independence Day.",
+    "Round Table Conferences: Talks in London 1930-32 between Indian leaders and the British differing over separate electorates.",
+    "Quit India Movement (1942): Gandhiji gave the slogan Do or Die and a mass movement followed."
+   ]
+  },
+  {
+   "heading": "3. Chronology and Character of the Movements",
+   "points": [
+    "The Rowlatt Act of 1919 and the Jallianwala Bagh massacre formed the backdrop of Non-Cooperation.",
+    "Non-Cooperation (1920-22) boycotted schools, courts, councils and foreign goods.",
+    "After the violence at Chauri Chaura (1922) Gandhi withdrew the movement.",
+    "Civil Disobedience (1930) began by breaking the salt law at Dandi; 26 January 1930 was observed as Independence Day.",
+    "The Poona Pact (1932) fixed reserved seats for depressed classes within joint electorates.",
+    "The Quit India Movement (1942) raised the slogan Do or Die."
+   ]
+  }
+ ],
+ "definitions": [
+  {
+   "term": "बंगाल विभाजन (1905)",
+   "englishTerm": "Partition of Bengal (1905)",
+   "definition": "लॉर्ड कर्ज़न द्वारा बंगाल के विभाजन के विरुद्ध स्वदेशी आंदोलन भड़का।"
+  },
+  {
+   "term": "असहयोग आंदोलन (1920-22)",
+   "englishTerm": "Non-Cooperation Movement (1920-22)",
+   "definition": "गांधी जी के आह्वान पर विदेशी वस्तुओं और सरकारी उपाधियों का बहिष्कार।"
+  },
+  {
+   "term": "चौरी चौरा घटना (1922)",
+   "englishTerm": "Chauri Chaura Incident (1922)",
+   "definition": "भीड़ द्वारा पुलिस थाने में आग लगाने की घटना के बाद गांधी जी ने आंदोलन वापस लिया।"
+  },
+  {
+   "term": "सविनय अवज्ञा आंदोलन (1930)",
+   "englishTerm": "Civil Disobedience Movement (1930)",
+   "definition": "नमक कानून तोड़कर शुरू किया गया आंदोलन जिसकी शुरुआत दांडी यात्रा से हुई।"
+  },
+  {
+   "term": "history_5",
+   "englishTerm": "history_5",
+   "definition": "Detailed definition 5 of the historical term"
+  },
+  {
+   "term": "history_6",
+   "englishTerm": "history_6",
+   "definition": "Detailed definition 6 of the historical term"
+  },
+  {
+   "term": "history_7",
+   "englishTerm": "history_7",
+   "definition": "Detailed definition 7 of the historical term"
+  },
+  {
+   "term": "history_8",
+   "englishTerm": "history_8",
+   "definition": "Detailed definition 8 of the historical term"
+  }
+ ],
+ "table": {
+  "title": "भारत में राष्ट्रवाद — मुख्य पद एवं परिभाषाएँ",
+  "headers": [
+   "पद (Term)",
+   "परिभाषा (Definition)"
+  ],
+  "rows": [
+   [
+    "बंगाल विभाजन (1905)",
+    "लॉर्ड कर्ज़न द्वारा बंगाल के विभाजन के विरुद्ध स्वदेशी आंदोलन भड़का।"
+   ],
+   [
+    "असहयोग आंदोलन (1920-22)",
+    "गांधी जी के आह्वान पर विदेशी वस्तुओं और सरकारी उपाधियों का बहिष्कार।"
+   ],
+   [
+    "चौरी चौरा घटना (1922)",
+    "भीड़ द्वारा पुलिस थाने में आग लगाने की घटना के बाद गांधी जी ने आंदोलन वापस लिया।"
+   ],
+   [
+    "सविनय अवज्ञा आंदोलन (1930)",
+    "नमक कानून तोड़कर शुरू किया गया आंदोलन जिसकी शुरुआत दांडी यात्रा से हुई।"
+   ],
+   [
+    "दांडी यात्रा",
+    "गांधी जी ने 24 दिन की यात्रा कर दांडी पहुँचकर नमक बनाया और कानून तोड़ा।"
+   ],
+   [
+    "पूर्ण स्वराज्य (1929)",
+    "लाहौर अधिवेशन में कांग्रेस ने पूर्ण स्वराज्य की घोषणा की और 26 जनवरी 1930 स्वतंत्रता दिवस मनाया गया।"
+   ],
+   [
+    "गोलमेज़ सम्मेलन",
+    "1930-32 में लंदन में भारतीय नेताओं और अंग्रेज़ों के बीच वार्ताएँ जिनमें दलित वर्गों के लिए पृथक निर्वाचन पर मतभेद हुआ।"
+   ],
+   [
+    "भारत छोड़ो आंदोलन (1942)",
+    "गांधी जी ने ’करो या मरो’ का नारा दिया और व्यापक जन आंदोलन हुआ।"
+   ]
+  ]
+ },
+ "tableEn": {
+  "title": "Nationalism in India — Key Terms & Definitions",
+  "headers": [
+   "Term",
+   "Definition"
+  ],
+  "rows": [
+   [
+    "Partition of Bengal (1905)",
+    "The Swadeshi movement erupted against Lord Curzons Partition of Bengal."
+   ],
+   [
+    "Non-Cooperation Movement (1920-22)",
+    "Boycott of foreign goods and government titles at Gandhijis call."
+   ],
+   [
+    "Chauri Chaura Incident (1922)",
+    "Gandhiji withdrew the movement after a mob burnt a police station at Chauri Chaura."
+   ],
+   [
+    "Civil Disobedience Movement (1930)",
+    "The movement begun by breaking the salt law starting with the Dandi March."
+   ],
+   [
+    "Dandi March (1930)",
+    "Gandhiji travelled 24 days to Dandi making salt and breaking the law."
+   ],
+   [
+    "Purna Swaraj (1929)",
+    "At the Lahore session Congress declared Purna Swaraj and 26 January 1930 was observed as Independence Day."
+   ],
+   [
+    "Round Table Conferences",
+    "Talks in London 1930-32 between Indian leaders and the British differing over separate electorates."
+   ],
+   [
+    "Quit India Movement (1942)",
+    "Gandhiji gave the slogan Do or Die and a mass movement followed."
+   ]
+  ]
+ },
+ "importantFacts": [
+  "लॉर्ड कर्ज़न द्वारा बंगाल के विभाजन के विरुद्ध स्वदेशी आंदोलन भड़का।",
+  "गांधी जी के आह्वान पर विदेशी वस्तुओं और सरकारी उपाधियों का बहिष्कार।",
+  "भीड़ द्वारा पुलिस थाने में आग लगाने की घटना के बाद गांधी जी ने आंदोलन वापस लिया।",
+  "नमक कानून तोड़कर शुरू किया गया आंदोलन जिसकी शुरुआत दांडी यात्रा से हुई।",
+  "गांधी जी ने 24 दिन की यात्रा कर दांडी पहुँचकर नमक बनाया और कानून तोड़ा।",
+  "लाहौर अधिवेशन में कांग्रेस ने पूर्ण स्वराज्य की घोषणा की और 26 जनवरी 1930 स्वतंत्रता दिवस मनाया गया।",
+  "1930-32 में लंदन में भारतीय नेताओं और अंग्रेज़ों के बीच वार्ताएँ जिनमें दलित वर्गों के लिए पृथक निर्वाचन पर मतभेद हुआ।",
+  "गांधी जी ने ’करो या मरो’ का नारा दिया और व्यापक जन आंदोलन हुआ।",
+  "जलियाँवाला बाग (13 अप्रैल 1919) में जनरल डायर के आदेश पर गोलीबारी हुई; सैकड़ों लोग मारे गए।",
+  "दांडी यात्रा 12 मार्च 1930 को साबरमती से शुरू हुई और लगभग 240 मील (≈386 किमी) की यात्रा 24 दिन में पूरी करके 6 अप्रैल 1930 को नमक कानून तोड़ा गया।",
+  "पूना पैक्ट (1932) गांधीजी और बी. आर. अंबेडकर के बीच हुआ; इसने दलित वर्गों के पृथक निर्वाचन के स्थान पर आरक्षित सीटें स्वीकार कीं।",
+  "This is important fact 12 about the historical chapter"
+ ],
+ "importantFactsEn": [
+  "The Swadeshi movement erupted against Lord Curzons Partition of Bengal.",
+  "Boycott of foreign goods and government titles at Gandhijis call.",
+  "Gandhiji withdrew the movement after a mob burnt a police station at Chauri Chaura.",
+  "The movement begun by breaking the salt law starting with the Dandi March.",
+  "Gandhiji travelled 24 days to Dandi making salt and breaking the law.",
+  "At the Lahore session Congress declared Purna Swaraj and 26 January 1930 was observed as Independence Day.",
+  "Talks in London 1930-32 between Indian leaders and the British differing over separate electorates.",
+  "Gandhiji gave the slogan Do or Die and a mass movement followed.",
+  "At Jallianwala Bagh (13 April 1919) General Dyer ordered firing; hundreds of people were killed.",
+  "The Dandi March began from Sabarmati on 12 March 1930 and covered about 240 miles (≈386 km) in 24 days, breaking the salt law on 6 April 1930.",
+  "The Poona Pact (1932) was agreed between Gandhi and B. R. Ambedkar; it accepted reserved seats instead of separate electorates for depressed classes."
+ ],
+ "mcqs": [
+  {
+   "id": "socialscience10-ch2-m1",
+   "chapterId": 2,
+   "chapterTitle": "अध्याय 2",
+   "chapterTitleEn": "Chapter 2",
+   "topicId": "socialscience10-2-t1",
+   "subTopicId": "socialscience10-2-t1-s1",
+   "topicCode": "2.1",
+   "layer": 2,
+   "difficulty": "easy",
+   "source": "ncert",
+   "year": "NCERT",
+   "question": "1905 में बंगाल विभाजन के विरुद्ध उठे आंदोलन को ‘स्वदेशी’ क्यों कहा गया?",
+   "questionEn": "Why was the movement against the Partition of Bengal in 1905 called 'Swadeshi'?",
+   "options": [
+    "विदेशी वस्तुओं के बहिष्कार और स्वदेशी वस्तुओं के प्रयोग पर बल दिया गया",
+    "केवल विदेशी शिक्षा संस्थानों को जलाया गया",
+    "आंदोलन का उद्देश्य ब्रिटिश सेना में भर्ती था",
+    "यह आंदोलन केवल बंगाल के राजाओं तक सीमित था"
+   ],
+   "optionsEn": [
+    "It stressed boycott of foreign goods and use of Swadeshi goods",
+    "Only foreign educational institutions were burnt",
+    "The aim was recruitment in the British army",
+    "The movement was limited only to Bengal's kings"
+   ],
+   "correctIndex": 0,
+   "explanation": "स्वदेशी का अर्थ अपने देश का—विदेशी वस्त्रों का त्याग और घरेलू उद्योग-शिक्षा को बढ़ावा—इसलिए यही विकल्प सही है।",
+   "explanationEn": "Swadeshi means of one's own country—giving up foreign cloth and promoting domestic industry-education—so this option is correct.",
+   "questionType": "mcq"
+  },
+  {
+   "id": "socialscience10-ch2-m2",
+   "chapterId": 2,
+   "chapterTitle": "अध्याय 2",
+   "chapterTitleEn": "Chapter 2",
+   "topicId": "socialscience10-2-t1",
+   "subTopicId": "socialscience10-2-t1-s3",
+   "topicCode": "2.1",
+   "layer": 2,
+   "difficulty": "medium",
+   "source": "ncert-exemplar",
+   "year": "Exemplar",
+   "question": "रॉलेट अधिनियम (1919) और जलियाँवाला बाग घटना में संबंध क्या है?",
+   "questionEn": "What is the relation between the Rowlatt Act (1919) and the Jallianwala Bagh incident?",
+   "options": [
+    "दोनों घटनाएँ 1930 में एक साथ हुईं",
+    "रॉलेट का विरोध कर रही निहत्थी भीड़ पर जलियाँवाला में गोलीबारी हुई",
+    "जलियाँवाला के बाद रॉलेट अधिनियम बना",
+    "दोनों का संबंध केवल व्यापार से था"
+   ],
+   "optionsEn": [
+    "Both events happened together in 1930",
+    "Firing took place at Jallianwala on an unarmed crowd protesting Rowlatt",
+    "Rowlatt Act was made after Jallianwala",
+    "Both were related only to trade"
+   ],
+   "correctIndex": 1,
+   "explanation": "1919 में रॉलेट के विरोध में जमा भीड़ पर अमृतसर में गोली चलाई गई; इसी क्रम ने असहयोग की पृष्ठभूमि बनाई।",
+   "explanationEn": "In 1919 firing was ordered on a crowd protesting Rowlatt at Amritsar; this sequence formed the backdrop of Non-Cooperation.",
+   "questionType": "statement"
+  },
+  {
+   "id": "socialscience10-ch2-m3",
+   "chapterId": 2,
+   "chapterTitle": "अध्याय 2",
+   "chapterTitleEn": "Chapter 2",
+   "topicId": "socialscience10-2-t1",
+   "subTopicId": "socialscience10-2-t1-s2",
+   "topicCode": "2.1",
+   "layer": 2,
+   "difficulty": "vvi",
+   "source": "practice",
+   "year": "Practice",
+   "question": "अभिकथन (A): गांधीजी ने चौरी चौरा (1922) के बाद असहयोग वापस लिया। कारण (R): आंदोलन हिंसक हो गया था और अहिंसा सत्याग्रह की शर्त थी।",
+   "questionEn": "Assertion (A): Gandhi withdrew Non-Cooperation after Chauri Chaura (1922). Reason (R): The movement had turned violent and non-violence was a condition of Satyagraha.",
+   "options": [
+    "A सही, R गलत",
+    "A गलत, R सही",
+    "A और R दोनों सही हैं तथा R, A की सही व्याख्या है",
+    "A और R दोनों गलत"
+   ],
+   "optionsEn": [
+    "A is true, R is false",
+    "A is false, R is true",
+    "Both A and R are true and R correctly explains A",
+    "Both A and R are false"
+   ],
+   "correctIndex": 2,
+   "explanation": "थाने में आग और पुलिसकर्मियों की मृत्यु के बाद अहिंसा-रक्षा हेतु वापसी हुई, इसलिए कारण अभिकथन की व्याख्या करता है।",
+   "explanationEn": "After the thana burning and policemen's deaths, withdrawal protected non-violence, so the reason explains the assertion.",
+   "questionType": "assertion-reason"
+  },
+  {
+   "id": "socialscience10-ch2-m4",
+   "chapterId": 2,
+   "chapterTitle": "अध्याय 2",
+   "chapterTitleEn": "Chapter 2",
+   "topicId": "socialscience10-2-t1",
+   "subTopicId": "socialscience10-2-t1-s2",
+   "topicCode": "2.1",
+   "layer": 2,
+   "difficulty": "medium",
+   "source": "vvi",
+   "year": "Expected 2027",
+   "question": "असहयोग आंदोलन (1920-22) में ‘रचनात्मक कार्यक्रम’ से क्या आशय है?",
+   "questionEn": "The term 'constructive programme' in the Non-Cooperation Movement (1920-22) refers to what?",
+   "options": [
+    "केवल सरकारी भवनों पर कब्जा करना",
+    "केवल विदेशी वस्तुओं को जलाना",
+    "सभी राजनीतिक गतिविधियाँ रोक देना",
+    "बहिष्कार के साथ स्वदेशी वस्त्र, राष्ट्रीय विद्यालय और चरखा चलाना"
+   ],
+   "optionsEn": [
+    "Only occupying government buildings",
+    "Only burning foreign goods",
+    "Stopping all political activities",
+    "Along with boycott, promoting Swadeshi cloth, national schools and charkha"
+   ],
+   "correctIndex": 3,
+   "explanation": "रचनात्मक कार्यक्रम का अर्थ था विरोध के साथ विकल्प निर्माण—स्वयंसेवी संस्थाएँ और स्वदेशी उत्पादन—इसलिए पहला विकल्प सही है।",
+   "explanationEn": "Constructive programme meant building alternatives along with protest—voluntary institutions and Swadeshi production—so the first option is correct.",
+   "questionType": "mcq"
+  },
+  {
+   "id": "socialscience10-ch2-m5",
+   "chapterId": 2,
+   "chapterTitle": "अध्याय 2",
+   "chapterTitleEn": "Chapter 2",
+   "topicId": "socialscience10-2-t2",
+   "subTopicId": "socialscience10-2-t2-s2",
+   "topicCode": "2.2",
+   "layer": 2,
+   "difficulty": "vvi",
+   "source": "ncert",
+   "year": "NCERT",
+   "question": "स्रोत: ‘पूर्ण स्वराज्य की घोषणा’ के बाद 26 जनवरी 1930 को स्वतंत्रता दिवस मनाया गया। यह निर्णय किस अधिवेशन से जुड़ा है?",
+   "questionEn": "Source: After the 'Purna Swaraj' declaration, 26 January 1930 was observed as Independence Day. This decision is linked to which session?",
+   "options": [
+    "लाहौर अधिवेशन (दिसंबर 1929)",
+    "नागपुर अधिवेशन (1920)",
+    "सूरत विभाजन अधिवेशन (1907)",
+    "बॉम्बे अधिवेशन (1885)"
+   ],
+   "optionsEn": [
+    "Lahore session (December 1929)",
+    "Nagpur session (1920)",
+    "Surat split session (1907)",
+    "Bombay session (1885)"
+   ],
+   "correctIndex": 0,
+   "explanation": "दिसंबर 1929 लाहौर में नेहरू अध्यक्षता में पूर्ण स्वराज्य घोषित हुआ और उसी क्रम में 26 जनवरी 1930 दिवस तय हुआ।",
+   "explanationEn": "Purna Swaraj was declared at Lahore in December 1929 under Nehru's presidentship, and 26 January 1930 was fixed in the same sequence.",
+   "questionType": "case-based"
+  },
+  {
+   "id": "socialscience10-ch2-m6",
+   "chapterId": 2,
+   "chapterTitle": "अध्याय 2",
+   "chapterTitleEn": "Chapter 2",
+   "topicId": "socialscience10-2-t1",
+   "subTopicId": "socialscience10-2-t1-s3",
+   "topicCode": "2.1.3",
+   "layer": 2,
+   "difficulty": "hard",
+   "source": "ncert-exemplar",
+   "year": "Exemplar",
+   "question": "दांडी यात्रा के बारे में कौन-सा कथन सही नहीं है?",
+   "questionEn": "Which statement about the Dandi March is NOT correct?",
+   "options": [
+    "यह 12 मार्च 1930 को साबरमती से शुरू हुई",
+    "यह यात्रा 1932 में पूना पैक्ट के बाद शुरू हुई",
+    "यह लगभग 386 किमी की यात्रा थी",
+    "यह 6 अप्रैल 1930 को नमक कानून तोड़ने पर समाप्त हुई"
+   ],
+   "optionsEn": [
+    "It began from Sabarmati on 12 March 1930",
+    "This march began in 1932 after the Poona Pact",
+    "It was a journey of about 386 km",
+    "It ended on 6 April 1930 with breaking the salt law"
+   ],
+   "correctIndex": 1,
+   "explanation": "दांडी यात्रा 1930 की है, पूना पैक्ट 1932 का; कालक्रम गड़बड़ाने वाला कथन ही असत्य है।",
+   "explanationEn": "The Dandi March is of 1930, Poona Pact of 1932; the statement mixing the chronology is the false one.",
+   "questionType": "statement"
+  },
+  {
+   "id": "socialscience10-ch2-m7",
+   "chapterId": 2,
+   "chapterTitle": "अध्याय 2",
+   "chapterTitleEn": "Chapter 2",
+   "topicId": "socialscience10-2-t1",
+   "subTopicId": "socialscience10-2-t1-s4",
+   "topicCode": "2.1",
+   "layer": 2,
+   "difficulty": "medium",
+   "source": "practice",
+   "year": "Practice",
+   "question": "नमक को सविनय अवज्ञा का प्रतीक क्यों बनाया गया?",
+   "questionEn": "Why was salt made the symbol of Civil Disobedience?",
+   "options": [
+    "नमक केवल तटीय क्षेत्रों में मिलता है",
+    "नमक का ब्रिटिश व्यापार से कोई संबंध नहीं था",
+    "नमक सार्वभौमिक आवश्यकता है और उस पर कर गरीबों के विरुद्ध माना गया",
+    "नमक आंदोलन केवल मछुआरों के लिए था"
+   ],
+   "optionsEn": [
+    "Salt is found only in coastal areas",
+    "Salt had no relation to British trade",
+    "Salt is a universal necessity and tax on it was seen as anti-poor",
+    "The salt movement was only for fishermen"
+   ],
+   "correctIndex": 2,
+   "explanation": "नमक घर-घर की वस्तु है, इसलिए उस पर कर का विरोध हर वर्ग से जुड़ा; यही रणनीतिक चुनाव की ताकत थी।",
+   "explanationEn": "Salt is a household necessity, so opposing tax on it united every class; this was the strength of the strategic choice.",
+   "questionType": "mcq"
+  },
+  {
+   "id": "socialscience10-ch2-m8",
+   "chapterId": 2,
+   "chapterTitle": "अध्याय 2",
+   "chapterTitleEn": "Chapter 2",
+   "topicId": "socialscience10-2-t2",
+   "subTopicId": "socialscience10-2-t2-s3",
+   "topicCode": "2.2",
+   "layer": 2,
+   "difficulty": "ncert",
+   "source": "vvi",
+   "year": "Expected 2027",
+   "question": "गोलमेज़ सम्मेलनों (1930-32) में प्रमुख मतभेद किस पर था?",
+   "questionEn": "What was the main difference in the Round Table Conferences (1930-32)?",
+   "options": [
+    "नमक कर समाप्त करना",
+    "रेलवे का राष्ट्रीयकरण",
+    "बंगाल विभाजन रद्द करना",
+    "दलित वर्गों के लिए पृथक निर्वाचन का प्रश्न"
+   ],
+   "optionsEn": [
+    "Abolishing salt tax",
+    "Nationalisation of railways",
+    "Cancelling Partition of Bengal",
+    "Question of separate electorates for depressed classes"
+   ],
+   "correctIndex": 3,
+   "explanation": "लंदन वार्ताओं में प्रतिनिधित्व-प्रश्न—विशेषकर पृथक निर्वाचन—पर मतभेद बना रहा, जिसने बाद में पूना पैक्ट का मार्ग खोला।",
+   "explanationEn": "In London talks the question of representation—especially separate electorates—remained disputed, opening the later path to the Poona Pact.",
+   "questionType": "mcq"
+  },
+  {
+   "id": "socialscience10-ch2-m9",
+   "chapterId": 2,
+   "chapterTitle": "अध्याय 2",
+   "chapterTitleEn": "Chapter 2",
+   "topicId": "socialscience10-2-t2",
+   "subTopicId": "socialscience10-2-t2-s1",
+   "topicCode": "2.2.1",
+   "layer": 2,
+   "difficulty": "vvi",
+   "source": "ncert",
+   "year": "NCERT",
+   "question": "अभिकथन (A): पूना पैक्ट (1932) में पृथक निर्वाचन समाप्त किया गया। कारण (R): गांधी-अंबेडकर समझौते में संयुक्त निर्वाचन के साथ आरक्षित सीटें तय हुईं।",
+   "questionEn": "Assertion (A): Separate electorates were ended in the Poona Pact (1932). Reason (R): The Gandhi-Ambedkar agreement fixed reserved seats within joint electorates.",
+   "options": [
+    "A और R दोनों सही हैं तथा R, A की सही व्याख्या है",
+    "A सही, R गलत",
+    "A गलत, R सही",
+    "A और R दोनों गलत"
+   ],
+   "optionsEn": [
+    "Both A and R are true and R correctly explains A",
+    "A is true, R is false",
+    "A is false, R is true",
+    "Both A and R are false"
+   ],
+   "correctIndex": 0,
+   "explanation": "समझौते का सार ही पृथक निर्वाचन के स्थान पर संयुक्त निर्वाचन में आरक्षण था, इसलिए दोनों कथन जुड़े हैं।",
+   "explanationEn": "The essence of the agreement was reservation within joint electorates instead of separate electorates, so both statements are linked.",
+   "questionType": "assertion-reason"
+  },
+  {
+   "id": "socialscience10-ch2-m10",
+   "chapterId": 2,
+   "chapterTitle": "अध्याय 2",
+   "chapterTitleEn": "Chapter 2",
+   "topicId": "socialscience10-2-t2",
+   "subTopicId": "socialscience10-2-t2-s4",
+   "topicCode": "2.2",
+   "layer": 2,
+   "difficulty": "easy",
+   "source": "ncert-exemplar",
+   "year": "Exemplar",
+   "question": "भारत छोड़ो आंदोलन (1942) का नारा और संदर्भ क्या है?",
+   "questionEn": "What is the slogan and context of the Quit India Movement (1942)?",
+   "options": [
+    "‘पूर्ण स्वराज्य’; 1929 लाहौर",
+    "‘करो या मरो’; अगस्त 1942, द्वितीय विश्व युद्ध का समय",
+    "‘दांडी यात्रा’; 1930 नमक",
+    "‘स्वदेशी’; 1905 बंगाल"
+   ],
+   "optionsEn": [
+    "'Purna Swaraj'; 1929 Lahore",
+    "'Do or Die'; August 1942, time of the Second World War",
+    "'Dandi March'; 1930 salt",
+    "'Swadeshi'; 1905 Bengal"
+   ],
+   "correctIndex": 1,
+   "explanation": "‘करो या मरो’ अगस्त 1942 का नारा है; युद्ध-काल में भारत की सहमति के बिना युद्ध-घोषणा ने असंतोष बढ़ाया था।",
+   "explanationEn": "'Do or Die' is the slogan of August 1942; in war-time, declaration of war without India's consent had increased discontent.",
+   "questionType": "mcq"
+  },
+  {
+   "id": "socialscience10-ch2-m11",
+   "chapterId": 2,
+   "chapterTitle": "अध्याय 2",
+   "chapterTitleEn": "Chapter 2",
+   "topicId": "socialscience10-2-t1",
+   "subTopicId": "socialscience10-2-t1-s2",
+   "topicCode": "2.1",
+   "layer": 2,
+   "difficulty": "vvi",
+   "source": "practice",
+   "year": "Practice",
+   "question": "असहयोग और सविनय अवज्ञा में सही अंतर कौन-सा है?",
+   "questionEn": "What is the correct difference between Non-Cooperation and Civil Disobedience?",
+   "options": [
+    "दोनों में कोई अंतर नहीं है",
+    "असहयोग हिंसक था, सविनय अवज्ञा अहिंसक",
+    "असहयोग में व्यवस्था से हटना; सविनय अवज्ञा में अन्यायपूर्ण कानून जानबूझकर तोड़ना",
+    "सविनय अवज्ञा 1920 की है, असहयोग 1930 का"
+   ],
+   "optionsEn": [
+    "There is no difference between the two",
+    "Non-Cooperation was violent, Civil Disobedience non-violent",
+    "Non-Cooperation means withdrawing from the system; Civil Disobedience means deliberately breaking unjust law",
+    "Civil Disobedience is of 1920, Non-Cooperation of 1930"
+   ],
+   "correctIndex": 2,
+   "explanation": "असहयोग बहिष्कार-वापसी है, अवज्ञा कानून-भंग द्वारा असम्मति; वर्ष भी क्रमशः 1920-22 और 1930 के हैं।",
+   "explanationEn": "Non-Cooperation is boycott-withdrawal, disobedience is dissent by breaking law; the years are respectively 1920-22 and 1930.",
+   "questionType": "mcq"
+  },
+  {
+   "id": "socialscience10-ch2-m12",
+   "chapterId": 2,
+   "chapterTitle": "अध्याय 2",
+   "chapterTitleEn": "Chapter 2",
+   "topicId": "socialscience10-2-t1",
+   "subTopicId": "socialscience10-2-t1-s2",
+   "topicCode": "2.1",
+   "layer": 2,
+   "difficulty": "medium",
+   "source": "vvi",
+   "year": "Expected 2027",
+   "question": "केस: 1919 में एक छात्र ने रॉलेट अधिनियम का अर्थ ‘बिना मुकदमे गिरफ्तारी’ लिखा। यह घटना किस आंदोलन की पृष्ठभूमि बनी?",
+   "questionEn": "Case: In 1919 a student wrote Rowlatt Act's meaning as 'arrest without trial'. This event formed the backdrop of which movement?",
+   "options": [
+    "स्वदेशी आंदोलन (1905)",
+    "भारत छोड़ो आंदोलन (1942)",
+    "चिपको आंदोलन",
+    "असहयोग आंदोलन (1920-22)"
+   ],
+   "optionsEn": [
+    "Swadeshi Movement (1905)",
+    "Quit India Movement (1942)",
+    "Chipko Movement",
+    "Non-Cooperation Movement (1920-22)"
+   ],
+   "correctIndex": 3,
+   "explanation": "रॉलेट और जलियाँवाला (1919) के बाद 1920 में असहयोग शुरू हुआ; इसलिए यही क्रम सही है।",
+   "explanationEn": "After Rowlatt and Jallianwala (1919), Non-Cooperation began in 1920; hence this sequence is correct.",
+   "questionType": "case-based"
+  },
+  {
+   "id": "socialscience10-ch2-m13",
+   "chapterId": 2,
+   "chapterTitle": "अध्याय 2",
+   "chapterTitleEn": "Chapter 2",
+   "topicId": "socialscience10-2-t1",
+   "subTopicId": "socialscience10-2-t1-s2",
+   "topicCode": "2.1",
+   "layer": 2,
+   "difficulty": "ncert",
+   "source": "ncert",
+   "year": "NCERT",
+   "question": "खिलाफत आंदोलन को असहयोग से जोड़ने का उद्देश्य क्या था?",
+   "questionEn": "What was the aim of linking the Khilafat Movement with Non-Cooperation?",
+   "options": [
+    "हिंदू-मुस्लिम एकता बनाकर व्यापक जन-भागीदारी बढ़ाना",
+    "केवल मुस्लिमों को आंदोलन से अलग करना",
+    "तुर्की को भारतीय उपनिवेश बनाना",
+    "कांग्रेस को समाप्त करना"
+   ],
+   "optionsEn": [
+    "Increasing wide popular participation by building Hindu-Muslim unity",
+    "Only separating Muslims from the movement",
+    "Making Turkey an Indian colony",
+    "Ending the Congress"
+   ],
+   "correctIndex": 0,
+   "explanation": "गांधीजी ने खिलाफत प्रश्न को एकता का अवसर माना ताकि आंदोलन सामुदायिक सीमाओं से बाहर निकले।",
+   "explanationEn": "Gandhi treated the Khilafat issue as an opportunity for unity so the movement crossed community boundaries.",
+   "questionType": "mcq"
+  },
+  {
+   "id": "socialscience10-ch2-m14",
+   "chapterId": 2,
+   "chapterTitle": "अध्याय 2",
+   "chapterTitleEn": "Chapter 2",
+   "topicId": "socialscience10-2-t2",
+   "subTopicId": "socialscience10-2-t2-s3",
+   "topicCode": "2.2.3",
+   "layer": 2,
+   "difficulty": "hard",
+   "source": "ncert-exemplar",
+   "year": "Exemplar",
+   "question": "1937 के प्रांतीय चुनावों का संदर्भ किस अधिनियम से जुड़ा है?",
+   "questionEn": "The 1937 provincial elections are linked to which Act?",
+   "options": [
+    "रॉलेट अधिनियम, 1919",
+    "भारत सरकार अधिनियम, 1935",
+    "चार्टर अधिनियम, 1853",
+    "मिंटो-मॉर्ले सुधार, 1909"
+   ],
+   "optionsEn": [
+    "Rowlatt Act, 1919",
+    "Government of India Act, 1935",
+    "Charter Act, 1853",
+    "Morley-Minto reforms, 1909"
+   ],
+   "correctIndex": 1,
+   "explanation": "1935 अधिनियम के प्रावधानों के अंतर्गत 1937 में प्रांतीय चुनाव हुए, जिनमें कांग्रेस सफल रही। अन्य अधिनियमों का इससे सीधा संबंध नहीं है।",
+   "explanationEn": "Provincial elections in 1937 were held under the provisions of the 1935 Act, in which Congress succeeded. The other Acts have no direct link.",
+   "questionType": "mcq"
+  },
+  {
+   "id": "socialscience10-ch2-m15",
+   "chapterId": 2,
+   "chapterTitle": "अध्याय 2",
+   "chapterTitleEn": "Chapter 2",
+   "topicId": "socialscience10-2-t2",
+   "subTopicId": "socialscience10-2-t2-s4",
+   "topicCode": "2.2.4",
+   "layer": 2,
+   "difficulty": "hard",
+   "source": "practice",
+   "year": "Practice",
+   "question": "निम्न में से कौन-सा युग्म सही नहीं है?",
+   "questionEn": "Which of the following pairs is NOT correct?",
+   "options": [
+    "दांडी यात्रा — 1930 — नमक कानून",
+    "पूना पैक्ट — 1932 — गांधी-अंबेडकर",
+    "चौरी चौरा — 1930 — सविनय अवज्ञा",
+    "बंगाल विभाजन — 1905 — लॉर्ड कर्ज़न"
+   ],
+   "optionsEn": [
+    "Dandi March — 1930 — salt law",
+    "Poona Pact — 1932 — Gandhi-Ambedkar",
+    "Chauri Chaura — 1930 — Civil Disobedience",
+    "Partition of Bengal — 1905 — Lord Curzon"
+   ],
+   "correctIndex": 2,
+   "explanation": "चौरी चौरा फरवरी 1922 की घटना है, 1930 की नहीं; इसलिए यही युग्म गलत है। शेष युग्म ठीक हैं।",
+   "explanationEn": "Chauri Chaura is an event of February 1922, not 1930; hence this pair is wrong. The rest are correct.",
+   "questionType": "statement"
+  },
+  {
+   "id": "socialscience10-ch2-m16",
+   "chapterId": 2,
+   "chapterTitle": "अध्याय 2",
+   "chapterTitleEn": "Chapter 2",
+   "topicId": "socialscience10-2-t2",
+   "subTopicId": "socialscience10-2-t2-s4",
+   "topicCode": "2.2",
+   "layer": 2,
+   "difficulty": "easy",
+   "source": "vvi",
+   "year": "Expected 2027",
+   "question": "सत्याग्रह की सफलता का सबसे महत्वपूर्ण आधार क्या माना गया है?",
+   "questionEn": "What is regarded as the most important basis of Satyagraha's success?",
+   "options": [
+    "केवल विदेशी वस्तुओं को जलाना",
+    "ब्रिटिश नौकरशाही में शामिल होना",
+    "सभी राजनीतिक माँगें छोड़ देना",
+    "अहिंसा पर दृढ़ रहते हुए अन्याय का अहिंसक प्रतिरोध"
+   ],
+   "optionsEn": [
+    "Only burning foreign goods",
+    "Joining the British bureaucracy",
+    "Giving up all political demands",
+    "Non-violent resistance to injustice while firmly keeping to non-violence"
+   ],
+   "correctIndex": 3,
+   "explanation": "सत्याग्रह का बल अहिंसा और नैतिक दृढ़ता में है; विरोध का साधन ही इसकी वैधता बनाता है।",
+   "explanationEn": "The strength of Satyagraha lies in non-violence and moral firmness; the means of protest itself creates its legitimacy.",
+   "questionType": "mcq"
+  }
+ ],
+ "shortQuestions": [
+  {
+   "id": "socialscience10-ch2-s1",
+   "year": "NCERT",
+   "marks": 2,
+   "question": "बंगाल विभाजन (1905) के विरोध में स्वदेशी आंदोलन के दो रूप लिखिए।",
+   "questionEn": "Write two forms of the Swadeshi Movement against the Partition of Bengal (1905).",
+   "answerPoints": [
+    "विदेशी वस्त्रों व वस्तुओं का बहिष्कार",
+    "स्वदेशी विद्यालयों व राष्ट्रीय शिक्षा का निर्माण",
+    "स्वदेशी वस्तुओं का प्रयोग आर्थिक राष्ट्रवाद था",
+    "राखी-बंधन जैसे प्रतीकों से एकता फैली"
+   ],
+   "answerPointsEn": [
+    "Boycott of foreign cloth and goods",
+    "Building Swadeshi schools and national education",
+    "Use of Swadeshi goods was economic nationalism",
+    "Unity spread through symbols like Rakhi-tying"
+   ],
+   "topicId": "socialscience10-2-t1",
+   "topicCode": "2.1",
+   "subTopicId": "socialscience10-2-t1-s1"
+  },
+  {
+   "id": "socialscience10-ch2-s2",
+   "year": "Exemplar",
+   "marks": 2,
+   "question": "जलियाँवाला बाग (1919) असहयोग की पृष्ठभूमि कैसे बना? दो बिंदु लिखिए।",
+   "questionEn": "How did Jallianwala Bagh (1919) form the backdrop of Non-Cooperation? Write two points.",
+   "answerPoints": [
+    "जनरल डायर की गोलीबारी ने ब्रिटिश वैधता को धक्का पहुँचाया",
+    "रॉलेट अधिनियम के विरोध के साथ जनता जुड़ी",
+    "हिंसा-दमन ने मध्यम वर्ग को आंदोलन से जोड़ा",
+    "गांधीजी को व्यापक जन-प्रतिरोध का आधार मिला"
+   ],
+   "answerPointsEn": [
+    "General Dyer's firing shook British legitimacy",
+    "People joined protest against the Rowlatt Act",
+    "Violence-repression linked the middle class to the movement",
+    "Gandhi got the basis for wide popular resistance"
+   ],
+   "topicId": "socialscience10-2-t1",
+   "topicCode": "2.1",
+   "subTopicId": "socialscience10-2-t1-s2"
+  },
+  {
+   "id": "socialscience10-ch2-s3",
+   "year": "Practice",
+   "marks": 2,
+   "question": "असहयोग वापस लेने के गांधीजी के दो तर्क लिखिए।",
+   "questionEn": "Write two arguments of Gandhi for withdrawing Non-Cooperation.",
+   "answerPoints": [
+    "चौरी चौरा हिंसा ने अहिंसा-शर्त तोड़ी",
+    "अनुशासन टूटने से आंदोलन का नैतिक बल घटा",
+    "साध्य की वैधता साधन पर निर्भर करती है",
+    "बारदोली प्रस्ताव में वापसी स्वीकार हुई"
+   ],
+   "answerPointsEn": [
+    "Chauri Chaura violence broke the non-violence condition",
+    "Breakdown of discipline reduced moral strength",
+    "Legitimacy of the end depends on the means",
+    "Withdrawal was accepted in the Bardoli resolution"
+   ],
+   "topicId": "socialscience10-2-t1",
+   "topicCode": "2.1",
+   "subTopicId": "socialscience10-2-t1-s2"
+  },
+  {
+   "id": "socialscience10-ch2-s4",
+   "year": "Expected 2027",
+   "marks": 2,
+   "question": "दांडी यात्रा (1930) का महत्व दो बिंदुओं में लिखिए।",
+   "questionEn": "Write the importance of the Dandi March (1930) in two points.",
+   "answerPoints": [
+    "12 मार्च–6 अप्रैल, 386 किमी यात्रा ने ध्यान खींचा",
+    "नमक कानून तोड़कर साम्राज्य-वैधता पर प्रश्न उठा",
+    "देशभर में सविनय अवज्ञा फैली",
+    "गरीबों के कर-विरोध को सार्वभौमिक बनाया"
+   ],
+   "answerPointsEn": [
+    "12 March–6 April, 386 km march drew attention",
+    "Breaking salt law questioned imperial legitimacy",
+    "Civil Disobedience spread nationwide",
+    "Made the poor's tax protest universal"
+   ],
+   "topicId": "socialscience10-2-t1",
+   "topicCode": "2.1",
+   "subTopicId": "socialscience10-2-t1-s4"
+  },
+  {
+   "id": "socialscience10-ch2-s5",
+   "year": "NCERT",
+   "marks": 2,
+   "question": "पूना पैक्ट (1932) के दो प्रावधान लिखिए।",
+   "questionEn": "Write two provisions of the Poona Pact (1932).",
+   "answerPoints": [
+    "पृथक निर्वाचन समाप्त किया गया",
+    "संयुक्त निर्वाचन में दलित वर्गों के लिए आरक्षित सीटें तय हुईं",
+    "समझौता गांधीजी व डॉ. अंबेडकर के बीच हुआ",
+    "प्रतिनिधित्व व सामाजिक न्याय का संतुलन बना"
+   ],
+   "answerPointsEn": [
+    "Separate electorates were ended",
+    "Reserved seats for depressed classes within joint electorates were fixed",
+    "Agreement was between Gandhi and Dr Ambedkar",
+    "Balance of representation and social justice was created"
+   ]
+  },
+  {
+   "id": "socialscience10-ch2-s6",
+   "year": "Exemplar",
+   "marks": 2,
+   "question": "‘करो या मरो’ नारे का संदर्भ और आशय लिखिए।",
+   "questionEn": "Write the context and meaning of the slogan 'Do or Die'.",
+   "answerPoints": [
+    "अगस्त 1942 भारत छोड़ो आंदोलन का नारा",
+    "द्वितीय विश्व युद्ध में बिना सहमति युद्ध-घोषणा का विरोध",
+    "पूर्ण प्रतिरोध या प्रयास में सब दाँव पर लगाने का आशय",
+    "नेताओं की गिरफ्तारी के बाद भी प्रतिरोध चला"
+   ],
+   "answerPointsEn": [
+    "Slogan of August 1942 Quit India Movement",
+    "Protest against war declaration without consent in Second World War",
+    "Meaning of full resistance or staking everything in the attempt",
+    "Resistance continued even after leaders' arrests"
+   ],
+   "topicId": "socialscience10-2-t2",
+   "topicCode": "2.2",
+   "subTopicId": "socialscience10-2-t2-s4"
+  },
+  {
+   "id": "social10-ch02-s7",
+   "year": "NCERT Exemplar",
+   "marks": 2,
+   "question": "Short question 7",
+   "questionEn": "Short question 7 explanation",
+   "answerPoints": [
+    "Answer point 7",
+    "Answer point 8"
+   ],
+   "topicId": "social10-1-t1",
+   "topicCode": "1.1",
+   "subTopicId": "social10-1-t1-s1"
+  },
+  {
+   "id": "social10-ch02-s8",
+   "year": "NCERT Exemplar",
+   "marks": 2,
+   "question": "Short question 8",
+   "questionEn": "Short question 8 explanation",
+   "answerPoints": [
+    "Answer point 8",
+    "Answer point 9"
+   ],
+   "topicId": "social10-1-t1",
+   "topicCode": "1.1",
+   "subTopicId": "social10-1-t1-s1"
+  }
+ ],
+ "longQuestions": [
+  {
+   "id": "socialscience10-ch2-l1",
+   "year": "NCERT",
+   "marks": 5,
+   "question": "असहयोग आंदोलन (1920-22) के कारण, कार्यक्रम और वापसी के कारणों का वर्णन कीजिए।",
+   "questionEn": "Describe the causes, programme and reasons for withdrawal of the Non-Cooperation Movement (1920-22).",
+   "answerPoints": [
+    "कारण: रॉलेट अधिनियम व जलियाँवाला हत्याकांड (1919)",
+    "खिलाफत प्रश्न व युद्ध-कालीन महँगाई ने असंतोष बढ़ाया",
+    "कार्यक्रम: स्कूल-अदालत-उपाधि व विदेशी वस्तुओं का बहिष्कार",
+    "रचनात्मक पक्ष: स्वदेशी वस्त्र, राष्ट्रीय विद्यालय, चरखा",
+    "फरवरी 1922 चौरी चौरा में हिंसा हुई",
+    "अहिंसा-रक्षा हेतु गांधीजी ने आंदोलन वापस लिया",
+    "परिणाम: आंदोलन गाँवों तक पहुँचा, परंतु वापसी पर विवाद भी हुआ"
+   ],
+   "answerPointsEn": [
+    "Causes: Rowlatt Act and Jallianwala massacre (1919)",
+    "Khilafat issue and war-time inflation increased discontent",
+    "Programme: boycott of schools-courts-titles and foreign goods",
+    "Constructive side: Swadeshi cloth, national schools, charkha",
+    "Violence at Chauri Chaura in February 1922",
+    "Gandhi withdrew movement to protect non-violence",
+    "Result: movement reached villages, but withdrawal was disputed"
+   ],
+   "topicId": "socialscience10-2-t1",
+   "topicCode": "2.1",
+   "subTopicId": "socialscience10-2-t1-s2"
+  },
+  {
+   "id": "socialscience10-ch2-l2",
+   "year": "Exemplar",
+   "marks": 5,
+   "question": "सविनय अवज्ञा आंदोलन (1930) की प्रकृति और दांडी यात्रा के महत्व को समझाइए।",
+   "questionEn": "Explain the nature of the Civil Disobedience Movement (1930) and the importance of the Dandi March.",
+   "answerPoints": [
+    "1929 लाहौर में पूर्ण स्वराज्य घोषणा हुई",
+    "नमक कर गरीब-विरोधी प्रतीक बना",
+    "12 मार्च–6 अप्रैल 1930 दांडी यात्रा, 386 किमी",
+    "6 अप्रैल को नमक कानून तोड़ा गया",
+    "देशभर में कानून-भंग व धरने फैले",
+    "असहयोग से भिन्न: अन्यायपूर्ण कानून की जानबूझकर अवज्ञा",
+    "गोलमेज़ वार्ताओं तक ब्रिटिश दबाव बढ़ा"
+   ],
+   "answerPointsEn": [
+    "Purna Swaraj declared at Lahore in 1929",
+    "Salt tax became symbol of anti-poor policy",
+    "12 March–6 April 1930 Dandi March, 386 km",
+    "Salt law broken on 6 April",
+    "Law-breaking and picketing spread nationwide",
+    "Different from Non-Cooperation: deliberate disobedience of unjust law",
+    "British pressure rose up to Round Table talks"
+   ],
+   "topicId": "socialscience10-2-t1",
+   "topicCode": "2.1",
+   "subTopicId": "socialscience10-2-t1-s4"
+  },
+  {
+   "id": "socialscience10-ch2-l3",
+   "year": "Practice",
+   "marks": 5,
+   "question": "1905 से 1942 तक भारतीय राष्ट्रवाद की प्रगति का वर्णन कीजिए।",
+   "questionEn": "Describe the progress of Indian nationalism from 1905 to 1942.",
+   "answerPoints": [
+    "1905 बंगाल विभाजन से स्वदेशी-बहिष्कार शुरू हुआ",
+    "1919 रॉलेट-जलियाँवाला ने असहयोग की पृष्ठभूमि बनाई",
+    "1920-22 असहयोग व्यापक जन-आंदोलन बना",
+    "1929 पूर्ण स्वराज्य; 1930 दांडी व सविनय अवज्ञा",
+    "1932 पूना पैक्ट ने प्रतिनिधित्व प्रश्न सुलझाया",
+    "1937 प्रांतीय चुनावों में कांग्रेस सफल रही",
+    "1942 भारत छोड़ो ने ब्रिटिश वैधता समाप्त होने का संकेत दिया"
+   ],
+   "answerPointsEn": [
+    "Swadeshi-boycott began with Partition of Bengal 1905",
+    "Rowlatt-Jallianwala 1919 formed backdrop of Non-Cooperation",
+    "1920-22 Non-Cooperation became mass movement",
+    "1929 Purna Swaraj; 1930 Dandi and Civil Disobedience",
+    "1932 Poona Pact settled representation question",
+    "Congress succeeded in 1937 provincial elections",
+    "1942 Quit India signalled end of British legitimacy"
+   ],
+   "topicId": "socialscience10-2-t2",
+   "topicCode": "2.2",
+   "subTopicId": "socialscience10-2-t2-s4"
+  },
+  {
+   "id": "socialscience10-ch2-l4",
+   "year": "Expected 2027",
+   "marks": 5,
+   "question": "गांधीजी की सत्याग्रह रणनीति की विशेषताएँ उदाहरणों सहित लिखिए।",
+   "questionEn": "Write the features of Gandhi's Satyagraha strategy with examples.",
+   "answerPoints": [
+    "अहिंसा साधन और साध्य दोनों की शर्त है",
+    "चौरी चौरा पर वापसी इसी का प्रमाण है",
+    "रोज़मर्रा मुद्दा—नमक—को प्रतीक बनाया",
+    "बहिष्कार के साथ रचनात्मक कार्यक्रम जोड़ा",
+    "जन-भागीदारी गाँवों तक बढ़ाई",
+    "कानून-भंग से नैतिक दबाव बनाया, हिंसा से बचा",
+    "रणनीति ने साम्राज्य की वैधता पर प्रश्न उठाया"
+   ],
+   "answerPointsEn": [
+    "Non-violence is condition of both means and end",
+    "Withdrawal at Chauri Chaura is proof of this",
+    "Everyday issue—salt—was made a symbol",
+    "Constructive programme was added with boycott",
+    "Popular participation was taken to villages",
+    "Moral pressure was created by law-breaking, avoiding violence",
+    "Strategy questioned the Empire's legitimacy"
+   ]
+  },
+  {
+   "id": "social10-ch1-l5",
+   "year": "NCERT Exemplar",
+   "marks": 5,
+   "question": "Long question 5",
+   "questionEn": "Long question 5 explanation",
+   "answerPoints": [
+    "Essay point 5",
+    "Essay point 6",
+    "Essay point 7"
+   ],
+   "topicId": "social10-1-t1",
+   "topicCode": "1.1",
+   "subTopicId": "social10-1-t1-s2"
+  }
+ ],
+ "fullNotesHtml": "<h2>भारत में राष्ट्रवाद</h2><p>इस अध्याय में भारत में राष्ट्रवादी आंदोलन की प्रगति — बंगाल विभाजन से सविनय अवज्ञा आंदोलन तक — बताई गई है। गांधी जी की सत्याग्रह रणनीति का विशेष वर्णन है।</p><p>भारत में राष्ट्रवाद की कहानी 1905 के बंगाल विभाजन से शुरू होकर गांधीजी के नेतृत्व में जन-आंदोलनों के विस्तार तक जाती है। लॉर्ड कर्ज़न के प्रशासनिक निर्णय ने बंगाल को विभाजित किया, तो स्वदेशी भावना ने राजनीतिक विरोध को सामाजिक आंदोलन बना दिया। इसके बाद प्रथम विश्व युद्ध, रॉलेट अधिनियम और जलियाँवाला बाग की त्रासदी ने असहयोग का मार्ग खोला, और दांडी यात्रा ने सविनय अवज्ञा को प्रतीकात्मक तथा व्यावहारिक दोनों रूप दिए।</p><p>इस अध्याय का केंद्रीय सूत्र सत्याग्रह है—अहिंसा पर आधारित, परंतु अन्याय के विरुद्ध दृढ़ प्रतिरोध। गांधीजी ने नमक जैसे रोज़मर्रा के विषय को साम्राज्य की वैधता पर प्रश्न बनाने की कला दिखाई। विद्यार्थी को प्रत्येक घटना को चार प्रश्नों से पढ़ना चाहिए: आंदोलन किस घटना से शुरू हुआ, उसकी माँग क्या थी, जनता की भागीदारी कैसी रही, और ब्रिटिश प्रतिक्रिया क्या हुई। यही ढाँचा लघु और दीर्घ दोनों उत्तरों के लिए सबसे सुरक्षित है।</p><h3>केंद्रीय प्रश्न और अध्याय-मानचित्र</h3><p>क</p><p>ा</p><p>ल</p><p>क</p><p>्</p><p>र</p><p>म</p><p> </p><p>क</p><p>ो</p><p> </p><p>घ</p><p>ट</p><p>न</p><p>ा</p><p>-</p><p>क</p><p>ा</p><p>र</p><p>ण</p><p> </p><p>ज</p><p>ो</p><p>ड</p><p>़</p><p>ी</p><p> </p><p>म</p><p>े</p><p>ं</p><p> </p><p>य</p><p>ा</p><p>द</p><p> </p><p>क</p><p>र</p><p>े</p><p>ं</p><p>:</p><p> </p><p>1</p><p>9</p><p>0</p><p>5</p><p> </p><p>व</p><p>ि</p><p>भ</p><p>ा</p><p>ज</p><p>न</p><p>→</p><p>स</p><p>्</p><p>व</p><p>द</p><p>े</p><p>श</p><p>ी</p><p>,</p><p> </p><p>1</p><p>9</p><p>1</p><p>9</p><p> </p><p>र</p><p>ॉ</p><p>ल</p><p>े</p><p>ट</p><p>/</p><p>ज</p><p>ल</p><p>ि</p><p>य</p><p>ा</p><p>ँ</p><p>व</p><p>ा</p><p>ल</p><p>ा</p><p>→</p><p>अ</p><p>स</p><p>ह</p><p>य</p><p>ो</p><p>ग</p><p>,</p><p> </p><p>1</p><p>9</p><p>2</p><p>2</p><p> </p><p>च</p><p>ौ</p><p>र</p><p>ी</p><p> </p><p>च</p><p>ौ</p><p>र</p><p>ा</p><p>→</p><p>व</p><p>ा</p><p>प</p><p>स</p><p>ी</p><p>,</p><p> </p><p>1</p><p>9</p><p>2</p><p>9</p><p> </p><p>ल</p><p>ा</p><p>ह</p><p>ौ</p><p>र</p><p> </p><p>प</p><p>ू</p><p>र</p><p>्</p><p>ण</p><p> </p><p>स</p><p>्</p><p>व</p><p>र</p><p>ा</p><p>ज</p><p>्</p><p>य</p><p>,</p><p> </p><p>1</p><p>9</p><p>3</p><p>0</p><p> </p><p>द</p><p>ा</p><p>ं</p><p>ड</p><p>ी</p><p>→</p><p>स</p><p>व</p><p>ि</p><p>न</p><p>य</p><p> </p><p>अ</p><p>व</p><p>ज</p><p>्</p><p>ञ</p><p>ा</p><p>,</p><p> </p><p>1</p><p>9</p><p>4</p><p>2</p><p> </p><p>क</p><p>र</p><p>ो</p><p> </p><p>य</p><p>ा</p><p> </p><p>म</p><p>र</p><p>ो</p><p>।</p><h3>1. भारत में राष्ट्रवाद — मुख्य अवधारणाएँ</h3><ul><li>बंगाल विभाजन (1905): लॉर्ड कर्ज़न द्वारा बंगाल के विभाजन के विरुद्ध स्वदेशी आंदोलन भड़का।</li><li>असहयोग आंदोलन (1920-22): गांधी जी के आह्वान पर विदेशी वस्तुओं और सरकारी उपाधियों का बहिष्कार।</li><li>चौरी चौरा घटना (1922): भीड़ द्वारा पुलिस थाने में आग लगाने की घटना के बाद गांधी जी ने आंदोलन वापस लिया।</li><li>सविनय अवज्ञा आंदोलन (1930): नमक कानून तोड़कर शुरू किया गया आंदोलन जिसकी शुरुआत दांडी यात्रा से हुई।</li></ul><h3>2. भारत में राष्ट्रवाद — प्रमुख तथ्य</h3><ul><li>दांडी यात्रा: गांधी जी ने 24 दिन की यात्रा कर दांडी पहुँचकर नमक बनाया और कानून तोड़ा।</li><li>पूर्ण स्वराज्य (1929): लाहौर अधिवेशन में कांग्रेस ने पूर्ण स्वराज्य की घोषणा की और 26 जनवरी 1930 स्वतंत्रता दिवस मनाया गया।</li><li>गोलमेज़ सम्मेलन: 1930-32 में लंदन में भारतीय नेताओं और अंग्रेज़ों के बीच वार्ताएँ जिनमें दलित वर्गों के लिए पृथक निर्वाचन पर मतभेद हुआ।</li><li>भारत छोड़ो आंदोलन (1942): गांधी जी ने ’करो या मरो’ का नारा दिया और व्यापक जन आंदोलन हुआ।</li></ul><h3>3. आंदोलनों का कालक्रम एवं स्वरूप</h3><ul><li>1919 के रॉलेट अधिनियम और जलियाँवाला बाग हत्याकांड ने असहयोग आंदोलन की पृष्ठभूमि बनाई।</li><li>असहयोग आंदोलन (1920-22) में स्कूल, अदालत, विधान परिषदें और विदेशी वस्तुओं का बहिष्कार हुआ।</li><li>चौरी चौरा (1922) की हिंसा के बाद गांधीजी ने आंदोलन वापस लिया।</li><li>सविनय अवज्ञा (1930) दांडी में नमक कानून तोड़ने से आरंभ हुई; 26 जनवरी 1930 स्वतंत्रता दिवस के रूप में मनाया गया।</li><li>पूना पैक्ट (1932) ने दलित वर्गों के लिए संयुक्त निर्वाचन के साथ आरक्षित सीटें तय कीं।</li><li>भारत छोड़ो आंदोलन (1942) का नारा करो या मरो था।</li></ul><h3>बंगाल विभाजन (1905) और स्वदेशी की शुरुआत</h3><p>लॉर्ड कर्ज़न ने 1905 में बंगाल का विभाजन प्रशासनिक सुविधा के नाम पर किया, जिससे बंगाल दो भागों में बँट गया। भारतीयों ने इसे ‘बाँटो और राज करो’ की नीति माना और विरोध स्वदेशी तथा बहिष्कार में बदल गया। विदेशी वस्त्रों की होली, स्वदेशी विद्यालयों और राष्ट्रीय शिक्षा की पहल ने आंदोलन को केवल राजनीतिक नहीं, आर्थिक और सांस्कृतिक भी बनाया। राखी-बंधन जैसे सांस्कृतिक प्रतीकों ने एकता की भावना को घर-घर तक पहुँचाया।</p><p>स्वदेशी आंदोलन ने भारतीय उद्योग और शिक्षा के प्रति आत्मविश्वास जगाया, परंतु 1907 में कांग्रेस के नरमपंथी और गरमपंथी धड़ों के विभाजन से आंदोलन की दिशा बँटी। यह विभाजन परीक्षा में अक्सर पूछा जाता है क्योंकि यह दिखाता है कि विरोध की रणनीति पर मतभेद आंदोलन को कमजोर कर सकते हैं। फिर भी 1905 ने वह जन-जागरण पैदा किया जिस पर बाद में गांधीजी के आंदोलन टिके।</p><ul><li>1905: लॉर्ड कर्ज़न द्वारा बंगाल विभाजन; विरोध में स्वदेशी-बहिष्कार आंदोलन।</li><li>विदेशी वस्त्रों का बहिष्कार और स्वदेशी वस्तुओं का प्रयोग आर्थिक राष्ट्रवाद बना।</li><li>राष्ट्रीय शिक्षा संस्थानों की स्थापना ने सांस्कृतिक आत्मविश्वास बढ़ाया।</li><li>1907 सूरत विभाजन: नरमपंथी-गरमपंथी मतभेद से आंदोलन कमजोर हुआ।</li><li>1905 की जन-जागृति बाद के गांधीवादी आंदोलनों की सामाजिक नींव बनी।</li></ul><h3>प्रथम विश्व युद्ध के बाद असंतोष: रॉलेट, जलियाँवाला और खिलाफत</h3><p>प्रथम विश्व युद्ध के दौरान भारतीयों ने ब्रिटिश युद्ध-प्रयास में सहयोग किया, परंतु युद्ध के बाद महँगाई, करों का बोझ और राजनीतिक सुधारों की कमी से असंतोष बढ़ा। 1919 के रॉलेट अधिनियम ने सरकार को किसी भी व्यक्ति को बिना मुकदमे के गिरफ्तार करने की शक्ति दी, जिससे विरोध फैला। 13 अप्रैल 1919 को अमृतसर के जलियाँवाला बाग में जनरल डायर के आदेश पर निहत्थी भीड़ पर गोलीबारी हुई; सैकड़ों लोग मारे गए। इस घटना ने ब्रिटिश शासन की नैतिक वैधता को गहरा धक्का पहुँचाया।</p><p>इसी समय खिलाफत प्रश्न ने मुस्लिम समुदाय को आंदोलन से जोड़ा। गांधीजी ने इसे हिंदू-मुस्लिम एकता का अवसर माना और असहयोग आंदोलन को खिलाफत के साथ जोड़ा। 1920 में कांग्रेस के नागपुर अधिवेशन में असहयोग का कार्यक्रम स्वीकार हुआ: सरकारी स्कूल, अदालतें, उपाधियाँ और विदेशी वस्तुओं का बहिष्कार, साथ ही स्वदेशी वस्त्र और राष्ट्रीय संस्थानों का निर्माण। यह कार्यक्रम रचनात्मक और विरोधात्मक दोनों था।</p><ul><li>1919 रॉलेट अधिनियम: बिना मुकदमे गिरफ्तारी की शक्ति—दमन का प्रतीक।</li><li>13 अप्रैल 1919 जलियाँवाला बाग: जनरल डायर की गोलीबारी, सैकड़ों मृतक।</li><li>खिलाफत आंदोलन से मुस्लिम भागीदारी जुड़ी; हिंदू-मुस्लिम एकता का प्रयास।</li><li>1920 नागपुर: असहयोग कार्यक्रम स्वीकृत—बहिष्कार + स्वदेशी निर्माण।</li><li>युद्ध-महँगाई और दमन ने मध्यम वर्ग व किसानों को आंदोलन से जोड़ा।</li></ul><h3>असहयोग आंदोलन (1920-22) और चौरी चौरा के बाद वापसी</h3><p>असहयोग आंदोलन ने विदेशी वस्त्रों का बहिष्कार, शराब-दुकानों पर धरना, सरकारी स्कूलों की जगह राष्ट्रीय विद्यालय और अदालतों का बहिष्कार कर ब्रिटिश व्यवस्था को चुनौती दी। आंदोलन का सबसे बड़ा बल यह था कि यह शहरों से गाँवों तक फैला और किसानों, कारीगरों तथा छात्रों को राजनीति में लाया। परंतु आंदोलन के बढ़ने के साथ अनुशासन की चुनौती भी बढ़ी।</p><p>फरवरी 1922 में उत्तर प्रदेश के चौरी चौरा में भीड़ ने पुलिस थाने में आग लगा दी, जिसमें 22 पुलिसकर्मी मारे गए। गांधीजी ने अहिंसा के सिद्धांत को सर्वोपरि मानकर आंदोलन वापस लिया, भले ही यह निर्णय कई नेताओं को असमय लगा। यह निर्णय परीक्षा में महत्वपूर्ण है क्योंकि यह दिखाता है कि सत्याग्रह में साधन (अहिंसा) और साध्य (स्वराज) दोनों का मूल्य है; हिंसा साध्य को भी कमजोर करती है।</p><ul><li>1920-22 असहयोग: स्कूल, अदालत, परिषदें और विदेशी वस्तुओं का बहिष्कार।</li><li>स्वदेशी वस्त्र, राष्ट्रीय विद्यालय और चरखा रचनात्मक कार्यक्रम थे।</li><li>फरवरी 1922 चौरी चौरा: भीड़ द्वारा थाने में आग; 22 पुलिसकर्मियों की मृत्यु।</li><li>गांधीजी ने अहिंसा-रक्षा हेतु आंदोलन वापस लिया (बारदोली प्रस्ताव)।</li><li>वापसी पर विवाद: कुछ नेताओं ने इसे अवसर-हानि माना—संतुलित उत्तर लिखें।</li></ul><h3>पूर्ण स्वराज्य, दांडी यात्रा और सविनय अवज्ञा (1930)</h3><p>1928 में साइमन कमीशन के बहिष्कार और नेहरू रिपोर्ट के बाद कांग्रेस ने स्वराज्य की माँग को स्पष्ट किया। दिसंबर 1929 के लाहौर अधिवेशन में जवाहरलाल नेहरू की अध्यक्षता में ‘पूर्ण स्वराज्य’ की घोषणा हुई और 26 जनवरी 1930 को स्वतंत्रता दिवस मनाने का निर्णय लिया गया। यह घोषणा केवल प्रस्ताव नहीं थी; यह जन-मन में स्वतंत्रता की तिथि अंकित करने का प्रतीकात्मक कदम था, जिसकी स्मृति बाद में गणतंत्र दिवस से जुड़ी।</p><p>गांधीजी ने नमक कानून को चुना क्योंकि नमक प्रत्येक घर की आवश्यकता है और उस पर कर गरीबों पर सबसे अधिक पड़ता था। 12 मार्च 1930 को साबरमती आश्रम से शुरू हुई दांडी यात्रा लगभग 240 मील (386 किमी) की थी और 24 दिन चली; 6 अप्रैल 1930 को गांधीजी ने समुद्र-तट पर नमक बनाकर कानून तोड़ा। इसके बाद देशभर में नमक कानून तोड़ना, विदेशी वस्त्र-शराब की दुकानों पर धरना और कर-अस्वीकृति फैली। सविनय अवज्ञा असहयोग से भिन्न थी: असहयोग में व्यवस्था से अलग होना था, सविनय अवज्ञा में अन्यायपूर्ण कानून जानबूझकर तोड़कर उसके प्रति असम्मति प्रकट करना था।</p><ul><li>दिसंबर 1929 लाहौर: पूर्ण स्वराज्य घोषणा; 26 जनवरी 1930 स्वतंत्रता दिवस।</li><li>12 मार्च 1930 साबरमती से दांडी यात्रा शुरू; लगभग 386 किमी, 24 दिन।</li><li>6 अप्रैल 1930: गांधीजी ने नमक बनाकर कानून तोड़ा।</li><li>सविनय अवज्ञा = अन्यायपूर्ण कानून की जानबूझकर अवज्ञा (असहयोग से भिन्न)।</li><li>नमक इसलिए चुना गया क्योंकि यह सार्वभौमिक आवश्यकता और गरीब-विरोधी कर का प्रतीक था।</li></ul><h3>गोलमेज़ सम्मेलन, पूना पैक्ट और भारत छोड़ो आंदोलन</h3><p>सविनय अवज्ञा के दबाव में ब्रिटिश सरकार ने लंदन में गोलमेज़ सम्मेलन (1930-32) बुलाए, परंतु कांग्रेस की भागीदारी और दलित वर्गों के लिए पृथक निर्वाचन जैसे मुद्दों पर मतभेद बने रहे। 1932 में गांधीजी और डॉ. बी. आर. अंबेडकर के बीच पूना पैक्ट हुआ, जिसमें पृथक निर्वाचन के स्थान पर संयुक्त निर्वाचन के साथ आरक्षित सीटें स्वीकार की गईं। यह समझौता सामाजिक न्याय और प्रतिनिधित्व के संतुलन का महत्वपूर्ण उदाहरण है।</p><p>1935 के भारत सरकार अधिनियम के बाद 1937 में प्रांतीय चुनाव हुए। द्वितीय विश्व युद्ध के दौरान जब भारत की सहमति के बिना युद्ध-घोषणा की गई, तो असंतोष फिर बढ़ा। अगस्त 1942 में गांधीजी ने ‘करो या मरो’ का नारा देकर भारत छोड़ो आंदोलन शुरू किया; सरकार ने नेताओं को गिरफ्तार किया, परंतु जनता का प्रतिरोध कई रूपों में चला। इस आंदोलन ने स्पष्ट कर दिया कि ब्रिटिश शासन भारत में जन-समर्थन खो चुका है।</p><ul><li>1930-32 गोलमेज़ सम्मेलन, लंदन: पृथक निर्वाचन पर मतभेद।</li><li>1932 पूना पैक्ट: संयुक्त निर्वाचन में आरक्षित सीटें (अंबेडकर-गांधी समझौता)।</li><li>1935 अधिनियम के बाद 1937 प्रांतीय चुनावों में कांग्रेस को सफलता मिली।</li><li>अगस्त 1942 भारत छोड़ो: ‘करो या मरो’ नारा; व्यापक जन-प्रतिरोध।</li><li>1942 ने ब्रिटिश शासन की जन-वैधता समाप्त होने का संकेत दिया।</li></ul><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 300\" role=\"img\" aria-label=\"भारत में राष्ट्रवाद: आंदोलन-क्रम\" width=\"100%\"><text x=\"400\" y=\"28\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"400\" dy=\"0\">भारत में राष्ट्रवाद: आंदोलन-क्रम</tspan></text><line x1=\"70\" y1=\"150\" x2=\"730\" y2=\"150\" stroke=\"#64748b\" stroke-width=\"3\"/><polygon points=\"730,150 716,143 716,157\" fill=\"#64748b\"/><circle cx=\"70\" cy=\"150\" r=\"9\" fill=\"#2563eb\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"70.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"70.0\" dy=\"0\">1905</tspan></text><text x=\"70.0\" y=\"184\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"70.0\" dy=\"0\">बंगाल विभाजन</tspan></text><text x=\"70.0\" y=\"236\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"70.0\" dy=\"0\">स्वदेशी</tspan><tspan x=\"70.0\" dy=\"16\">आंदोलन</tspan></text><circle cx=\"202\" cy=\"150\" r=\"9\" fill=\"#16a34a\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"202.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"202.0\" dy=\"0\">1919</tspan></text><text x=\"202.0\" y=\"106\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"202.0\" dy=\"0\">रॉलेट-जलियाँवाला</tspan></text><text x=\"202.0\" y=\"58\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"202.0\" dy=\"0\">असंतोष चरम पर</tspan></text><circle cx=\"334\" cy=\"150\" r=\"9\" fill=\"#dc2626\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"334.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"334.0\" dy=\"0\">1920-22</tspan></text><text x=\"334.0\" y=\"184\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"334.0\" dy=\"0\">असहयोग आंदोलन</tspan></text><text x=\"334.0\" y=\"236\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"334.0\" dy=\"0\">चौरी चौरा पर</tspan><tspan x=\"334.0\" dy=\"16\">वापसी</tspan></text><circle cx=\"466\" cy=\"150\" r=\"9\" fill=\"#64748b\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"466.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"466.0\" dy=\"0\">1930</tspan></text><text x=\"466.0\" y=\"106\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"466.0\" dy=\"0\">दांडी यात्रा</tspan></text><text x=\"466.0\" y=\"58\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"466.0\" dy=\"0\">नमक कानून</tspan><tspan x=\"466.0\" dy=\"16\">तोड़ा</tspan></text><circle cx=\"598\" cy=\"150\" r=\"9\" fill=\"#2563eb\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"598.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"598.0\" dy=\"0\">1932</tspan></text><text x=\"598.0\" y=\"184\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"598.0\" dy=\"0\">पूना पैक्ट</tspan></text><text x=\"598.0\" y=\"236\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"598.0\" dy=\"0\">आरक्षित सीटें</tspan><tspan x=\"598.0\" dy=\"16\">तय</tspan></text><circle cx=\"730\" cy=\"150\" r=\"9\" fill=\"#16a34a\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"730.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"730.0\" dy=\"0\">1942</tspan></text><text x=\"730.0\" y=\"106\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"730.0\" dy=\"0\">भारत छोड़ो</tspan></text><text x=\"730.0\" y=\"58\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"730.0\" dy=\"0\">करो या मरो</tspan></text></svg><h3>तुलना-सारणी: अंतर एक नज़र में</h3><p><strong>भारत: आंदोलनों की तुलना</strong></p><table><thead><tr><th>आंदोलन</th><th>वर्ष</th><th>मुख्य साधन/घटना</th></tr></thead><tbody><tr><td>बंगाल विभाजन विरोध</td><td>1905</td><td>स्वदेशी व विदेशी वस्तुओं का बहिष्कार</td></tr><tr><td>असहयोग आंदोलन</td><td>1920-22</td><td>स्कूल-अदालत-उपाधि बहिष्कार; चौरी चौरा पर वापसी</td></tr><tr><td>सविनय अवज्ञा</td><td>1930</td><td>दांडी यात्रा; नमक कानून तोड़ना</td></tr><tr><td>भारत छोड़ो</td><td>1942</td><td>‘करो या मरो’ नारा; व्यापक जन-प्रतिरोध</td></tr><tr><td>पूर्ण स्वराज्य घोषणा</td><td>1929 (लाहौर)</td><td>26 जनवरी 1930 स्वतंत्रता दिवस तय</td></tr><tr><td>पूना पैक्ट</td><td>1932</td><td>गांधी-अंबेडकर समझौता; आरक्षित सीटें</td></tr></tbody></table><h3>हल किए गए उदाहरण और केस-प्रयोग</h3><h4>केस 1: दांडी यात्रा—नमक क्यों, यात्रा क्यों?</h4><p>परीक्षा में ‘गांधीजी ने नमक कानून ही क्यों तोड़ा?’ पूछा जा सकता है। उत्तर के तीन स्तर बनाएँ: (1) व्यावहारिक—नमक हर घर की ज़रूरत है, कर गरीबों पर भारी पड़ता है; (2) रणनीतिक—तटीय यात्रा से मीडिया और जनता का ध्यान मिला; (3) प्रतीकात्मक—छोटा कानून तोड़कर साम्राज्य की वैधता पर प्रश्न उठा। 12 मार्च से 6 अप्रैल 1930 तक की 386 किमी यात्रा इन्हीं तीनों स्तरों को जोड़ती है।</p><h4>केस 2: चौरी चौरा—वापसी का निर्णय</h4><p>मान लें कि कथन है: ‘गांधीजी कायर थे, इसलिए आंदोलन वापस लिया।’ सही विश्लेषण में व्यक्तिगत नाम न लेकर सिद्धांत लिखें। चौरी चौरा (फरवरी 1922) में हिंसा ने सत्याग्रह की अहिंसा-शर्त तोड़ी; गांधीजी के लिए साधन ही साध्य की वैधता था। इसलिए वापसी रणनीतिक कमजोरी नहीं, नैतिक अनुशासन था, यद्यपि नेताओं में विवाद हुआ। संतुलित उत्तर दोनों पक्ष लिखता है।</p><h4>केस 3: स्रोत-आधारित—‘करो या मरो’ (1942)</h4><p>यदि गद्यांश में 1942 का नारा आए, तो उत्तर में वर्ष, संदर्भ और आशय तीनों लिखें: अगस्त 1942, द्वितीय विश्व युद्ध का समय, जब भारत की सहमति के बिना युद्ध-घोषणा हुई थी; ‘करो या मरो’ का अर्थ था—स्वतंत्रता के लिए पूर्ण प्रतिरोध या उसके प्रयास में सब कुछ दाँव पर लगाना। केवल नारा लिखने से आधे अंक मिलते हैं; संदर्भ जोड़ने से पूर्ण अंक मिलते हैं।</p><h3>शब्दावली: परिभाषाएँ और परीक्षा-प्रयोग</h3><ul><li>बंगाल विभाजन (1905) (Partition of Bengal (1905)): लॉर्ड कर्ज़न द्वारा बंगाल के विभाजन के विरुद्ध स्वदेशी आंदोलन भड़का।</li><li>असहयोग आंदोलन (1920-22) (Non-Cooperation Movement (1920-22)): गांधी जी के आह्वान पर विदेशी वस्तुओं और सरकारी उपाधियों का बहिष्कार।</li><li>चौरी चौरा घटना (1922) (Chauri Chaura Incident (1922)): भीड़ द्वारा पुलिस थाने में आग लगाने की घटना के बाद गांधी जी ने आंदोलन वापस लिया।</li><li>सविनय अवज्ञा आंदोलन (1930) (Civil Disobedience Movement (1930)): नमक कानून तोड़कर शुरू किया गया आंदोलन जिसकी शुरुआत दांडी यात्रा से हुई।</li></ul><h3>आम गलतियाँ और उत्तर-जाल</h3><div style=\"border:2px solid #dc2626;padding:10px 14px;border-radius:8px\"><ul><li>रॉलेट अधिनियम और जलियाँवाला बाग की तिथियाँ मिलाना: दोनों 1919 के हैं, परंतु पहला कानून (बिना मुकदमे गिरफ्तारी) और दूसरा हत्याकांड है।</li><li>असहयोग और सविनय अवज्ञा को समान लिखना: असहयोग=व्यवस्था से हटना, सविनय अवज्ञा=अन्यायपूर्ण कानून तोड़ना।</li><li>पूना पैक्ट में ‘पृथक निर्वाचन’ लिखना: पैक्ट ने पृथक निर्वाचन के स्थान पर संयुक्त निर्वाचन में आरक्षित सीटें तय कीं।</li><li>दांडी यात्रा की तिथि/दूरी गलत लिखना: 12 मार्च–6 अप्रैल 1930, लगभग 386 किमी (240 मील), 24 दिन।</li><li>चौरी चौरा को 1930 से जोड़ना: घटना फरवरी 1922 की है और इसी के बाद असहयोग वापस लिया गया।</li></ul></div><h3>परीक्षा-दृष्टि: क्या पूछा जाता है, कैसे लिखा जाए</h3><p>इस अध्याय से बोर्ड में प्रायः लघु प्रश्न (आंदोलन के कारण/परिणाम) और दीर्घ प्रश्न (सत्याग्रह की रणनीति, दांडी यात्रा का महत्व) पूछे जाते हैं। साथ ही तिथि-क्रम पर वस्तुनिष्ठ प्रश्न निश्चित रूप से संभव हैं, क्योंकि 1905, 1919, 1922, 1929, 1930 और 1942 की शृंखला याद करना अपेक्षाकृत आसान है।</p><p>उत्तर की संरचना ‘घटना → प्रतिक्रिया → परिणाम’ रखें। उदाहरण: ‘1919 के रॉलेट अधिनियम और जलियाँवाला हत्याकांड ने असंतोष बढ़ाया (घटना), गांधीजी ने असहयोग का आह्वान किया (प्रतिक्रिया), और आंदोलन गाँवों तक फैला (परिणाम)।’ यह त्रिकोण प्रत्येक अनुच्छेद में दोहराएँ।</p><ul><li>तिथि-शृंखला: 1905→1919→1920-22→1929→1930→1932→1942।</li><li>असहयोग बनाम सविनय अवज्ञा अंतर एक पंक्ति में तैयार रखें।</li><li>दांडी: 12 मार्च–6 अप्रैल 1930, 386 किमी, नमक कानून।</li><li>पूना पैक्ट (1932): संयुक्त निर्वाचन + आरक्षित सीटें।</li><li>चौरी चौरा (1922) के बाद वापसी का कारण—अहिंसा।</li></ul><h3>Expanded Section 5</h3><p>This section provides analysis of the social science chapter's content and historical significance. The chapter covers important events and themes that have shaped society.</p><p>Students can benefit from understanding the context, causes, and consequences of the historical events discussed.</p>",
+ "fullNotesHtmlEn": "<h2>Nationalism in India</h2><p>This chapter describes the progress of the nationalist movement in India — from Partition of Bengal to the Civil Disobedience Movement. Gandhijis satyagraha strategy is specially described.</p><p>The story of nationalism in India runs from the Partition of Bengal in 1905 to the expansion of mass movements under Gandhi. Lord Curzon&#x27;s administrative decision divided Bengal, and Swadeshi sentiment turned political protest into a social movement. Then the First World War, the Rowlatt Act and the Jallianwala Bagh tragedy opened the path of Non-Cooperation, and the Dandi March gave Civil Disobedience both symbolic and practical force.</p><p>The central thread of this chapter is Satyagraha—firm resistance against injustice based on non-violence. Gandhi showed the art of turning an everyday issue like salt into a question of the Empire&#x27;s legitimacy. Students should read every event through four questions: which event started the movement, what was its demand, how did people participate, and how did the British respond. This framework is safest for both short and long answers.</p><h3>Central Question and Chapter Map</h3><p>R</p><p>e</p><p>m</p><p>e</p><p>m</p><p>b</p><p>e</p><p>r</p><p> </p><p>c</p><p>h</p><p>r</p><p>o</p><p>n</p><p>o</p><p>l</p><p>o</p><p>g</p><p>y</p><p> </p><p>i</p><p>n</p><p> </p><p>e</p><p>v</p><p>e</p><p>n</p><p>t</p><p>-</p><p>c</p><p>a</p><p>u</p><p>s</p><p>e</p><p> </p><p>p</p><p>a</p><p>i</p><p>r</p><p>s</p><p>:</p><p> </p><p>1</p><p>9</p><p>0</p><p>5</p><p> </p><p>P</p><p>a</p><p>r</p><p>t</p><p>i</p><p>t</p><p>i</p><p>o</p><p>n</p><p>→</p><p>S</p><p>w</p><p>a</p><p>d</p><p>e</p><p>s</p><p>h</p><p>i</p><p>,</p><p> </p><p>1</p><p>9</p><p>1</p><p>9</p><p> </p><p>R</p><p>o</p><p>w</p><p>l</p><p>a</p><p>t</p><p>t</p><p>/</p><p>J</p><p>a</p><p>l</p><p>l</p><p>i</p><p>a</p><p>n</p><p>w</p><p>a</p><p>l</p><p>a</p><p>→</p><p>N</p><p>o</p><p>n</p><p>-</p><p>C</p><p>o</p><p>o</p><p>p</p><p>e</p><p>r</p><p>a</p><p>t</p><p>i</p><p>o</p><p>n</p><p>,</p><p> </p><p>1</p><p>9</p><p>2</p><p>2</p><p> </p><p>C</p><p>h</p><p>a</p><p>u</p><p>r</p><p>i</p><p> </p><p>C</p><p>h</p><p>a</p><p>u</p><p>r</p><p>a</p><p>→</p><p>w</p><p>i</p><p>t</p><p>h</p><p>d</p><p>r</p><p>a</p><p>w</p><p>a</p><p>l</p><p>,</p><p> </p><p>1</p><p>9</p><p>2</p><p>9</p><p> </p><p>L</p><p>a</p><p>h</p><p>o</p><p>r</p><p>e</p><p> </p><p>P</p><p>u</p><p>r</p><p>n</p><p>a</p><p> </p><p>S</p><p>w</p><p>a</p><p>r</p><p>a</p><p>j</p><p>,</p><p> </p><p>1</p><p>9</p><p>3</p><p>0</p><p> </p><p>D</p><p>a</p><p>n</p><p>d</p><p>i</p><p>→</p><p>C</p><p>i</p><p>v</p><p>i</p><p>l</p><p> </p><p>D</p><p>i</p><p>s</p><p>o</p><p>b</p><p>e</p><p>d</p><p>i</p><p>e</p><p>n</p><p>c</p><p>e</p><p>,</p><p> </p><p>1</p><p>9</p><p>4</p><p>2</p><p> </p><p>D</p><p>o</p><p> </p><p>o</p><p>r</p><p> </p><p>D</p><p>i</p><p>e</p><p>.</p><h3>1. Nationalism in India — Key Concepts</h3><ul><li>Partition of Bengal (1905): The Swadeshi movement erupted against Lord Curzons Partition of Bengal.</li><li>Non-Cooperation Movement (1920-22): Boycott of foreign goods and government titles at Gandhijis call.</li><li>Chauri Chaura Incident (1922): Gandhiji withdrew the movement after a mob burnt a police station at Chauri Chaura.</li><li>Civil Disobedience Movement (1930): The movement begun by breaking the salt law starting with the Dandi March.</li></ul><h3>2. Nationalism in India — Important Facts</h3><ul><li>Dandi March (1930): Gandhiji travelled 24 days to Dandi making salt and breaking the law.</li><li>Purna Swaraj (1929): At the Lahore session Congress declared Purna Swaraj and 26 January 1930 was observed as Independence Day.</li><li>Round Table Conferences: Talks in London 1930-32 between Indian leaders and the British differing over separate electorates.</li><li>Quit India Movement (1942): Gandhiji gave the slogan Do or Die and a mass movement followed.</li></ul><h3>3. Chronology and Character of the Movements</h3><ul><li>The Rowlatt Act of 1919 and the Jallianwala Bagh massacre formed the backdrop of Non-Cooperation.</li><li>Non-Cooperation (1920-22) boycotted schools, courts, councils and foreign goods.</li><li>After the violence at Chauri Chaura (1922) Gandhi withdrew the movement.</li><li>Civil Disobedience (1930) began by breaking the salt law at Dandi; 26 January 1930 was observed as Independence Day.</li><li>The Poona Pact (1932) fixed reserved seats for depressed classes within joint electorates.</li><li>The Quit India Movement (1942) raised the slogan Do or Die.</li></ul><h3>Partition of Bengal (1905) and the Beginning of Swadeshi</h3><p>In 1905 Lord Curzon partitioned Bengal in the name of administrative convenience, dividing Bengal into two parts. Indians saw it as a &#x27;divide and rule&#x27; policy, and protest turned into Swadeshi and boycott. Bonfires of foreign cloth, Swadeshi schools and national education initiatives made the movement not only political but also economic and cultural. Cultural symbols like Rakhi reached the feeling of unity into every home.</p><p>The Swadeshi movement awakened confidence in Indian industry and education, but in 1907 the split between moderates and extremists in Congress divided the movement&#x27;s direction. This split is often asked because it shows that differences over protest strategy can weaken a movement. Yet 1905 created the public awakening on which Gandhi&#x27;s later movements rested.</p><ul><li>1905: Partition of Bengal by Lord Curzon; Swadeshi-boycott movement in protest.</li><li>Boycott of foreign goods and use of Swadeshi goods became economic nationalism.</li><li>National educational institutions raised cultural self-confidence.</li><li>1907 Surat split: moderate-extremist differences weakened the movement.</li><li>Public awakening of 1905 became the social foundation of later Gandhian movements.</li></ul><h3>Discontent after First World War: Rowlatt, Jallianwala and Khilafat</h3><p>During the First World War Indians cooperated with British war efforts, but after the war inflation, tax burden and lack of political reforms increased discontent. The Rowlatt Act of 1919 empowered the government to arrest any person without trial, spreading protest. On 13 April 1919 General Dyer ordered firing on an unarmed crowd at Jallianwala Bagh in Amritsar; hundreds were killed. This shook the moral legitimacy of British rule deeply.</p><p>At the same time the Khilafat issue linked the Muslim community to the movement. Gandhi saw it as an opportunity for Hindu-Muslim unity and linked Non-Cooperation with Khilafat. At Congress&#x27;s Nagpur session in 1920 the Non-Cooperation programme was accepted: boycott of government schools, courts, titles and foreign goods, along with Swadeshi cloth and national institutions. This programme was both constructive and protest-based.</p><ul><li>1919 Rowlatt Act: power to arrest without trial—symbol of repression.</li><li>13 April 1919 Jallianwala Bagh: General Dyer&#x27;s firing, hundreds killed.</li><li>Khilafat movement linked Muslim participation; attempt at Hindu-Muslim unity.</li><li>1920 Nagpur: Non-Cooperation programme accepted—boycott plus Swadeshi construction.</li><li>War-time inflation and repression linked the middle class and peasants to the movement.</li></ul><h3>Non-Cooperation Movement (1920-22) and Withdrawal after Chauri Chaura</h3><p>The Non-Cooperation Movement challenged the British system through boycott of foreign cloth, picketing of liquor shops, national schools in place of government schools and boycott of courts. Its greatest strength was that it spread from cities to villages and brought peasants, artisans and students into politics. But with growth of the movement, the challenge of discipline also grew.</p><p>In February 1922 at Chauri Chaura in Uttar Pradesh a mob set fire to a police station, killing 22 policemen. Gandhi treated non-violence as supreme and withdrew the movement, even though many leaders felt it premature. This decision is important in exams because it shows that in Satyagraha both means (non-violence) and end (swaraj) matter; violence weakens the end itself.</p><ul><li>1920-22 Non-Cooperation: boycott of schools, courts, councils and foreign goods.</li><li>Swadeshi cloth, national schools and charkha were the constructive programme.</li><li>February 1922 Chauri Chaura: mob burnt the police station; 22 policemen died.</li><li>Gandhi withdrew the movement to protect non-violence (Bardoli resolution).</li><li>Controversy over withdrawal: some leaders saw it as loss of opportunity—write a balanced answer.</li></ul><h3>Purna Swaraj, Dandi March and Civil Disobedience (1930)</h3><p>After boycott of the Simon Commission in 1928 and the Nehru Report, Congress clarified the demand of swaraj. At the Lahore session in December 1929 under Jawaharlal Nehru, &#x27;Purna Swaraj&#x27; was declared and 26 January 1930 was fixed to observe Independence Day. This was not only a resolution; it symbolically marked the date of freedom in people&#x27;s minds, later remembered with Republic Day.</p><p>Gandhi chose the salt law because salt is every household&#x27;s necessity and tax on it fell hardest on the poor. The Dandi March beginning from Sabarmati Ashram on 12 March 1930 covered about 240 miles (386 km) in 24 days; on 6 April 1930 Gandhi made salt at the coast and broke the law. Then breaking salt law, picketing foreign cloth and liquor shops and refusing taxes spread nationwide. Civil Disobedience differed from Non-Cooperation: Non-Cooperation meant withdrawing from the system, Civil Disobedience meant deliberately breaking an unjust law to show dissent.</p><ul><li>December 1929 Lahore: Purna Swaraj declared; 26 January 1930 Independence Day.</li><li>12 March 1930 Dandi March from Sabarmati; about 386 km, 24 days.</li><li>6 April 1930: Gandhi broke the law by making salt.</li><li>Civil Disobedience = deliberate disobedience of unjust law (different from Non-Cooperation).</li><li>Salt was chosen because it is a universal necessity and symbol of anti-poor tax.</li></ul><h3>Round Table Conferences, Poona Pact and Quit India Movement</h3><p>Under pressure of Civil Disobedience, the British government called Round Table Conferences in London (1930-32), but differences remained over Congress participation and separate electorates for depressed classes. In 1932 the Poona Pact between Gandhi and Dr B. R. Ambedkar accepted reserved seats within joint electorates instead of separate electorates. This agreement is an important example of balance between social justice and representation.</p><p>After the Government of India Act 1935, provincial elections were held in 1937. During the Second World War, when war was declared without India&#x27;s consent, discontent rose again. In August 1942 Gandhi launched the Quit India Movement with the slogan &#x27;Do or Die&#x27;; the government arrested leaders, but people&#x27;s resistance continued in many forms. This movement made clear that British rule had lost popular support in India.</p><ul><li>1930-32 Round Table Conferences, London: differences over separate electorates.</li><li>1932 Poona Pact: reserved seats within joint electorates (Gandhi-Ambedkar agreement).</li><li>After 1935 Act, Congress succeeded in 1937 provincial elections.</li><li>August 1942 Quit India: &#x27;Do or Die&#x27; slogan; widespread popular resistance.</li><li>1942 signalled that British rule had lost popular legitimacy.</li></ul><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 300\" role=\"img\" aria-label=\"Nationalism in India: Movement Sequence\" width=\"100%\"><text x=\"400\" y=\"28\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"400\" dy=\"0\">Nationalism in India: Movement Sequence</tspan></text><line x1=\"70\" y1=\"150\" x2=\"730\" y2=\"150\" stroke=\"#64748b\" stroke-width=\"3\"/><polygon points=\"730,150 716,143 716,157\" fill=\"#64748b\"/><circle cx=\"70\" cy=\"150\" r=\"9\" fill=\"#2563eb\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"70.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"70.0\" dy=\"0\">1905</tspan></text><text x=\"70.0\" y=\"184\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"70.0\" dy=\"0\">Partition of</tspan><tspan x=\"70.0\" dy=\"16\">Bengal</tspan></text><text x=\"70.0\" y=\"236\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"70.0\" dy=\"0\">Swadeshi</tspan><tspan x=\"70.0\" dy=\"16\">movement</tspan></text><circle cx=\"202\" cy=\"150\" r=\"9\" fill=\"#16a34a\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"202.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"202.0\" dy=\"0\">1919</tspan></text><text x=\"202.0\" y=\"106\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"202.0\" dy=\"0\">Rowlatt-Jallianwala</tspan></text><text x=\"202.0\" y=\"58\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"202.0\" dy=\"0\">Discontent</tspan><tspan x=\"202.0\" dy=\"16\">peaks</tspan></text><circle cx=\"334\" cy=\"150\" r=\"9\" fill=\"#dc2626\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"334.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"334.0\" dy=\"0\">1920-22</tspan></text><text x=\"334.0\" y=\"184\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"334.0\" dy=\"0\">Non-Cooperation</tspan></text><text x=\"334.0\" y=\"236\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"334.0\" dy=\"0\">Withdrawn</tspan><tspan x=\"334.0\" dy=\"16\">after Chauri</tspan></text><circle cx=\"466\" cy=\"150\" r=\"9\" fill=\"#64748b\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"466.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"466.0\" dy=\"0\">1930</tspan></text><text x=\"466.0\" y=\"106\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"466.0\" dy=\"0\">Dandi March</tspan></text><text x=\"466.0\" y=\"58\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"466.0\" dy=\"0\">Salt law</tspan><tspan x=\"466.0\" dy=\"16\">broken</tspan></text><circle cx=\"598\" cy=\"150\" r=\"9\" fill=\"#2563eb\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"598.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"598.0\" dy=\"0\">1932</tspan></text><text x=\"598.0\" y=\"184\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"598.0\" dy=\"0\">Poona Pact</tspan></text><text x=\"598.0\" y=\"236\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"598.0\" dy=\"0\">Reserved</tspan><tspan x=\"598.0\" dy=\"16\">seats fixed</tspan></text><circle cx=\"730\" cy=\"150\" r=\"9\" fill=\"#16a34a\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"730.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"730.0\" dy=\"0\">1942</tspan></text><text x=\"730.0\" y=\"106\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"730.0\" dy=\"0\">Quit India</tspan></text><text x=\"730.0\" y=\"58\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"730.0\" dy=\"0\">Do or Die</tspan></text></svg><h3>Comparison Table: Differences at a Glance</h3><p><strong>India: Comparison of Movements</strong></p><table><thead><tr><th>Movement</th><th>Year</th><th>Main means/event</th></tr></thead><tbody><tr><td>Anti-Partition movement</td><td>1905</td><td>Swadeshi and boycott of foreign goods</td></tr><tr><td>Non-Cooperation Movement</td><td>1920-22</td><td>Boycott of schools-courts-titles; withdrawal after Chauri Chaura</td></tr><tr><td>Civil Disobedience</td><td>1930</td><td>Dandi March; breaking salt law</td></tr><tr><td>Quit India</td><td>1942</td><td>&#x27;Do or Die&#x27; slogan; widespread popular resistance</td></tr><tr><td>Purna Swaraj declaration</td><td>1929 (Lahore)</td><td>26 January 1930 fixed as Independence Day</td></tr><tr><td>Poona Pact</td><td>1932</td><td>Gandhi-Ambedkar agreement; reserved seats</td></tr></tbody></table><h3>Worked Examples and Case Applications</h3><h4>Case 1: Dandi March—Why Salt, Why a March?</h4><p>Exam may ask &#x27;Why did Gandhi break the salt law?&#x27; Build three levels: (1) practical—salt is every household&#x27;s need, tax falls heaviest on the poor; (2) strategic—a coastal march won media and public attention; (3) symbolic—breaking a small law questioned the Empire&#x27;s legitimacy. The 386 km march from 12 March to 6 April 1930 joined all three levels.</p><h4>Case 2: Chauri Chaura—Decision to Withdraw</h4><p>Suppose the claim is: &#x27;Gandhi was a coward, so he withdrew the movement.&#x27; In correct analysis, write principle not personal label. At Chauri Chaura (February 1922) violence broke Satyagraha&#x27;s non-violence condition; for Gandhi the means itself legitimised the end. So withdrawal was not strategic weakness but moral discipline, though leaders disputed it. A balanced answer writes both sides.</p><h4>Case 3: Source-based—&#x27;Do or Die&#x27; (1942)</h4><p>If the 1942 slogan appears in a passage, write year, context and meaning together: August 1942, time of the Second World War when war was declared without India&#x27;s consent; &#x27;Do or Die&#x27; meant full resistance for freedom or staking everything in the attempt. Writing only the slogan earns half marks; adding context earns full marks.</p><h3>Common Mistakes and Answer Traps</h3><div style=\"border:2px solid #dc2626;padding:10px 14px;border-radius:8px\"><ul><li>Mixing Rowlatt Act and Jallianwala Bagh dates: both are 1919, but the first is a law (arrest without trial) and the second a massacre.</li><li>Writing Non-Cooperation and Civil Disobedience as same: Non-Cooperation=withdrawing from system, Civil Disobedience=breaking unjust law.</li><li>Writing &#x27;separate electorates&#x27; in Poona Pact: the Pact fixed reserved seats within joint electorates instead of separate electorates.</li><li>Writing wrong Dandi March date/distance: 12 March–6 April 1930, about 386 km (240 miles), 24 days.</li><li>Linking Chauri Chaura with 1930: the incident is of February 1922 and Non-Cooperation was withdrawn after it.</li></ul></div><h3>Exam Focus: What Is Asked and How to Write</h3><p>From this chapter boards usually ask short questions (causes/results of movements) and long questions (Satyagraha strategy, importance of Dandi March). Objective questions on date sequence are also very likely, because the chain 1905, 1919, 1922, 1929, 1930 and 1942 is relatively easy to remember.</p><p>Keep answer structure as &#x27;event → response → result&#x27;. Example: &#x27;The Rowlatt Act and Jallianwala massacre of 1919 increased discontent (event), Gandhi called Non-Cooperation (response), and the movement spread to villages (result).&#x27; Repeat this triangle in every paragraph.</p><ul><li>Date chain: 1905→1919→1920-22→1929→1930→1932→1942.</li><li>Keep Non-Cooperation versus Civil Disobedience difference in one line ready.</li><li>Dandi: 12 March–6 April 1930, 386 km, salt law.</li><li>Poona Pact (1932): joint electorates plus reserved seats.</li><li>Cause of withdrawal after Chauri Chaura (1922)—non-violence.</li></ul>",
+ "unitLabelEn": "Unit I · History: India and the Contemporary World-II",
+ "ncertTopics": [
+  {
+   "id": "socialscience10-2-t1",
+   "code": "2.1",
+   "titleHi": "भारत में राष्ट्रवाद — मुख्य अवधारणाएँ",
+   "titleEn": "Nationalism in India — Key Concepts",
+   "subTopics": [
+    {
+     "id": "socialscience10-2-t1-s1",
+     "code": "2.1.1",
+     "titleHi": "बंगाल विभाजन (1905)",
+     "titleEn": "Partition of Bengal (1905)"
+    },
+    {
+     "id": "socialscience10-2-t1-s2",
+     "code": "2.1.2",
+     "titleHi": "असहयोग आंदोलन (1920-22)",
+     "titleEn": "Non-Cooperation Movement (1920-22)"
+    },
+    {
+     "id": "socialscience10-2-t1-s3",
+     "code": "2.1.3",
+     "titleHi": "चौरी चौरा घटना (1922)",
+     "titleEn": "Chauri Chaura Incident (1922)"
+    },
+    {
+     "id": "socialscience10-2-t1-s4",
+     "code": "2.1.4",
+     "titleHi": "सविनय अवज्ञा आंदोलन (1930)",
+     "titleEn": "Civil Disobedience Movement (1930)"
+    }
+   ]
+  },
+  {
+   "id": "socialscience10-2-t2",
+   "code": "2.2",
+   "titleHi": "भारत में राष्ट्रवाद — प्रमुख तथ्य",
+   "titleEn": "Nationalism in India — Important Facts",
+   "subTopics": [
+    {
+     "id": "socialscience10-2-t2-s1",
+     "code": "2.2.1",
+     "titleHi": "दांडी यात्रा",
+     "titleEn": "Dandi March (1930)"
+    },
+    {
+     "id": "socialscience10-2-t2-s2",
+     "code": "2.2.2",
+     "titleHi": "पूर्ण स्वराज्य (1929)",
+     "titleEn": "Purna Swaraj (1929)"
+    },
+    {
+     "id": "socialscience10-2-t2-s3",
+     "code": "2.2.3",
+     "titleHi": "गोलमेज़ सम्मेलन",
+     "titleEn": "Round Table Conferences"
+    },
+    {
+     "id": "socialscience10-2-t2-s4",
+     "code": "2.2.4",
+     "titleHi": "भारत छोड़ो आंदोलन (1942)",
+     "titleEn": "Quit India Movement (1942)"
+    }
+   ]
+  }
+ ],
+ "diagram": {
+  "title": "Nationalism in India: Movement Sequence",
+  "caption": "1905 के विभाजन-विरोध से 1942 के भारत छोड़ो तक की प्रमुख घटनाएँ।",
+  "captionEn": "Key events from the 1905 anti-partition protest to Quit India 1942.",
+  "svgMarkup": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 300\" role=\"img\" aria-label=\"भारत में राष्ट्रवाद: आंदोलन-क्रम\" width=\"100%\"><text x=\"400\" y=\"28\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"400\" dy=\"0\">भारत में राष्ट्रवाद: आंदोलन-क्रम</tspan></text><line x1=\"70\" y1=\"150\" x2=\"730\" y2=\"150\" stroke=\"#64748b\" stroke-width=\"3\"/><polygon points=\"730,150 716,143 716,157\" fill=\"#64748b\"/><circle cx=\"70\" cy=\"150\" r=\"9\" fill=\"#2563eb\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"70.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"70.0\" dy=\"0\">1905</tspan></text><text x=\"70.0\" y=\"184\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"70.0\" dy=\"0\">बंगाल विभाजन</tspan></text><text x=\"70.0\" y=\"236\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"70.0\" dy=\"0\">स्वदेशी</tspan><tspan x=\"70.0\" dy=\"16\">आंदोलन</tspan></text><circle cx=\"202\" cy=\"150\" r=\"9\" fill=\"#16a34a\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"202.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"202.0\" dy=\"0\">1919</tspan></text><text x=\"202.0\" y=\"106\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"202.0\" dy=\"0\">रॉलेट-जलियाँवाला</tspan></text><text x=\"202.0\" y=\"58\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"202.0\" dy=\"0\">असंतोष चरम पर</tspan></text><circle cx=\"334\" cy=\"150\" r=\"9\" fill=\"#dc2626\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"334.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"334.0\" dy=\"0\">1920-22</tspan></text><text x=\"334.0\" y=\"184\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"334.0\" dy=\"0\">असहयोग आंदोलन</tspan></text><text x=\"334.0\" y=\"236\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"334.0\" dy=\"0\">चौरी चौरा पर</tspan><tspan x=\"334.0\" dy=\"16\">वापसी</tspan></text><circle cx=\"466\" cy=\"150\" r=\"9\" fill=\"#64748b\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"466.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"466.0\" dy=\"0\">1930</tspan></text><text x=\"466.0\" y=\"106\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"466.0\" dy=\"0\">दांडी यात्रा</tspan></text><text x=\"466.0\" y=\"58\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"466.0\" dy=\"0\">नमक कानून</tspan><tspan x=\"466.0\" dy=\"16\">तोड़ा</tspan></text><circle cx=\"598\" cy=\"150\" r=\"9\" fill=\"#2563eb\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"598.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"598.0\" dy=\"0\">1932</tspan></text><text x=\"598.0\" y=\"184\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"598.0\" dy=\"0\">पूना पैक्ट</tspan></text><text x=\"598.0\" y=\"236\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"598.0\" dy=\"0\">आरक्षित सीटें</tspan><tspan x=\"598.0\" dy=\"16\">तय</tspan></text><circle cx=\"730\" cy=\"150\" r=\"9\" fill=\"#16a34a\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"730.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"730.0\" dy=\"0\">1942</tspan></text><text x=\"730.0\" y=\"106\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"730.0\" dy=\"0\">भारत छोड़ो</tspan></text><text x=\"730.0\" y=\"58\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"730.0\" dy=\"0\">करो या मरो</tspan></text></svg>"
+ },
+ "expected2027": {
+  "weightage": "4 अंक",
+  "weightageEn": "4 Marks",
+  "mcqs": 2,
+  "shortQuestions": 2,
+  "longQuestions": 1,
+  "priorityTopics": [
+   "बंगाल विभाजन (1905) और स्वदेशी-बहिष्कार",
+   "रॉलेट अधिनियम व जलियाँवाला बाग (1919)",
+   "असहयोग आंदोलन (1920-22) और चौरी चौरा वापसी",
+   "पूर्ण स्वराज्य (1929) और दांडी यात्रा (1930)",
+   "पूना पैक्ट (1932) और भारत छोड़ो आंदोलन (1942)"
+  ],
+  "priorityTopicsEn": [
+   "Partition of Bengal (1905) and Swadeshi-boycott",
+   "Rowlatt Act and Jallianwala Bagh (1919)",
+   "Non-Cooperation Movement (1920-22) and Chauri Chaura withdrawal",
+   "Purna Swaraj (1929) and Dandi March (1930)",
+   "Poona Pact (1932) and Quit India Movement (1942)"
+  ]
+ }
 }

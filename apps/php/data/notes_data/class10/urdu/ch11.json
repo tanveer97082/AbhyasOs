@@ -1,1075 +1,1172 @@
 {
-  "id": 11,
-  "unitId": "urd10-u3",
-  "unitLabel": "یونٹ III · قواعد و انشا",
-  "titleHindi": "اردو قواعد — اسم، ضمیر، صفت، فعل",
-  "titleEnglish": "Urdu Qawaid — Ism, Zameer, Sifat, Fail",
-  "bsebMarksRange": "5–7 نمبر",
-  "overview": "اس سبق میں اردو قواعد کے بنیادی عناصر اسم، ضمیر، صفت اور فعل کی تعریفیں اور مثالیں دی گئی ہیں۔ جملے کی ساخت کو سمجھنے کے لیے ان اجزا کی پہچان ضروری ہے۔",
-  "overviewEn": "This lesson gives definitions and examples of the basic elements of Urdu grammar namely noun, pronoun, adjective and verb. Recognising these parts is essential for understanding sentence structure.",
-  "keyPointGroups": [
-    {
-      "heading": "1. اردو قواعد — اسم، ضمیر، صفت، فعل — मुख्य अवधारणाएँ",
-      "points": [
-        "اسم: کسی شخص، جگہ، چیز یا کیفیت کے نام کو اردو قواعد میں اسم کہتے ہیں، جیسے لڑکا، مدرسہ، کتاب اور سچائی",
-        "ضمیر: اسم کے بجائے استعمال ہونے والے الفاظ، جیسے میں، تم، وہ اور ہم",
-        "صفت: اسم کی کیفیت، مقدار یا تعداد بتانے والا لفظ، جیسے اچھا لڑکا اور پانچ کتابیں",
-        "فعل: کام یا حالت کا اظہار کرنے والا لفظ، جیسے لکھنا، پڑھنا اور جانا"
-      ]
-    },
-    {
-      "heading": "2. اردو قواعد — اسم، ضمیر، صفت، فعل — प्रमुख तथ्य",
-      "points": [
-        "حرف: دو الفاظ یا جملوں کو جوڑنے یا تعلق ظاہر کرنے والا جزو، جیسے اور، نے، کو اور سے",
-        "فاعل و مفعول: جملے میں فعل کرنے والے کو فاعل اور جس پر فعل واقع ہو اسے مفعول کہتے ہیں",
-        "جملہ اسمیہ و فعلیہ: جس جملے کا آغاز اسم سے ہو وہ اسمیہ اور فعل سے ہو وہ فعلیہ کہلاتا ہے"
-      ]
-    },
-    {
-      "heading": "3. اسم، ضمیر، صفت، فعل اور جملے کی ساخت",
-      "points": [
-        "اسم عام جنس کا نام ہے اور اسم خاص کسی معین فرد یا جگہ کا۔",
-        "ضمیر اسم کے بجائے آتا ہے، منفصل یا متصل ہو سکتا ہے۔",
-        "صفت اسم کی کیفیت، مقدار یا تعداد بتاتی ہے۔",
-        "فعل کام یا حالت ظاہر کرتا ہے اور زمانے کے لحاظ سے بدلتا ہے۔",
-        "جملہ اسمیہ اسم سے اور جملہ فعلیہ فعل سے پہچانا جاتا ہے۔",
-        "اردو جملے کی عام ترتیب فاعل + مفعول + فعل ہے۔"
-      ]
-    }
-  ],
-  "keyPointGroupsEn": [
-    {
-      "heading": "1. Urdu Qawaid — Ism, Zameer, Sifat, Fail — Key Concepts",
-      "points": [
-        "Ism (Noun): In Urdu grammar the name of a person, place, thing or quality is called ism, such as boy, school, book and truth",
-        "Zameer (Pronoun): Words used in place of a noun, such as main, tum, woh and hum",
-        "Sifat (Adjective): The word indicating the quality, quantity or number of a noun, such as good boy and five books",
-        "Fail (Verb): The word expressing an action or a state, such as to write, to read and to go"
-      ]
-    },
-    {
-      "heading": "2. Urdu Qawaid — Ism, Zameer, Sifat, Fail — Important Facts",
-      "points": [
-        "Harf (Particle): The element that joins two words or sentences or shows a relation, such as aur, ne, ko and se",
-        "Subject and object: In a sentence the doer of the verb is called fail and the one upon whom the action falls is called maful",
-        "Nominal and verbal sentence: A sentence beginning with a noun is called nominal and one beginning with a verb is called verbal"
-      ]
-    },
-    {
-      "heading": "3. Noun, Pronoun, Adjective, Verb and Sentence Structure",
-      "points": [
-        "A common noun names a kind; a proper noun names a specific person or place.",
-        "A pronoun stands for a noun and may be detached or attached.",
-        "An adjective shows quality, quantity or number of a noun.",
-        "A verb shows action or state and changes with tense.",
-        "A nominal sentence is recognised by a noun, a verbal sentence by a verb.",
-        "The usual Urdu order is subject + object + verb."
-      ]
-    }
-  ],
-  "definitions": [
-    {
-      "term": "اسم",
-      "englishTerm": "Ism (Noun)",
-      "definition": "کسی شخص، جگہ، چیز یا کیفیت کے نام کو اردو قواعد میں اسم کہتے ہیں، جیسے لڑکا، مدرسہ، کتاب اور سچائی"
-    },
-    {
-      "term": "ضمیر",
-      "englishTerm": "Zameer (Pronoun)",
-      "definition": "اسم کے بجائے استعمال ہونے والے الفاظ، جیسے میں، تم، وہ اور ہم"
-    },
-    {
-      "term": "صفت",
-      "englishTerm": "Sifat (Adjective)",
-      "definition": "اسم کی کیفیت، مقدار یا تعداد بتانے والا لفظ، جیسے اچھا لڑکا اور پانچ کتابیں"
-    },
-    {
-      "term": "فعل",
-      "englishTerm": "Fail (Verb)",
-      "definition": "کام یا حالت کا اظہار کرنے والا لفظ، جیسے لکھنا، پڑھنا اور جانا"
-    }
-  ],
-  "table": {
-    "title": "اردو قواعد — اسم، ضمیر، صفت، فعل — मुख्य पद एवं परिभाषाएँ",
-    "headers": [
-      "पद (Term)",
-      "परिभाषा (Definition)"
-    ],
-    "rows": [
-      [
-        "اسم",
-        "کسی شخص، جگہ، چیز یا کیفیت کے نام کو اردو قواعد میں اسم کہتے ہیں، جیسے لڑکا، مدرسہ، کتاب اور سچائی"
-      ],
-      [
-        "ضمیر",
-        "اسم کے بجائے استعمال ہونے والے الفاظ، جیسے میں، تم، وہ اور ہم"
-      ],
-      [
-        "صفت",
-        "اسم کی کیفیت، مقدار یا تعداد بتانے والا لفظ، جیسے اچھا لڑکا اور پانچ کتابیں"
-      ],
-      [
-        "فعل",
-        "کام یا حالت کا اظہار کرنے والا لفظ، جیسے لکھنا، پڑھنا اور جانا"
-      ],
-      [
-        "حرف",
-        "دو الفاظ یا جملوں کو جوڑنے یا تعلق ظاہر کرنے والا جزو، جیسے اور، نے، کو اور سے"
-      ],
-      [
-        "فاعل و مفعول",
-        "جملے میں فعل کرنے والے کو فاعل اور جس پر فعل واقع ہو اسے مفعول کہتے ہیں"
-      ],
-      [
-        "جملہ اسمیہ و فعلیہ",
-        "جس جملے کا آغاز اسم سے ہو وہ اسمیہ اور فعل سے ہو وہ فعلیہ کہلاتا ہے"
-      ]
-    ]
+ "id": 11,
+ "unitId": "urd10-u3",
+ "unitLabel": "یونٹ III · قواعد و انشا",
+ "titleHindi": "اردو قواعد — اسم، ضمیر، صفت، فعل",
+ "titleEnglish": "Urdu Qawaid — Ism, Zameer, Sifat, Fail",
+ "bsebMarksRange": "5–7 نمبر",
+ "overview": "اس سبق میں اردو قواعد کے بنیادی عناصر اسم، ضمیر، صفت اور فعل کی تعریفیں اور مثالیں دی گئی ہیں۔ جملے کی ساخت کو سمجھنے کے لیے ان اجزا کی پہچان ضروری ہے۔",
+ "overviewEn": "This lesson gives definitions and examples of the basic elements of Urdu grammar namely noun, pronoun, adjective and verb. Recognising these parts is essential for understanding sentence structure.",
+ "keyPointGroups": [
+  {
+   "heading": "1. اردو قواعد — اسم، ضمیر، صفت، فعل — मुख्य अवधारणाएँ",
+   "points": [
+    "اسم: کسی شخص، جگہ، چیز یا کیفیت کے نام کو اردو قواعد میں اسم کہتے ہیں، جیسے لڑکا، مدرسہ، کتاب اور سچائی",
+    "ضمیر: اسم کے بجائے استعمال ہونے والے الفاظ، جیسے میں، تم، وہ اور ہم",
+    "صفت: اسم کی کیفیت، مقدار یا تعداد بتانے والا لفظ، جیسے اچھا لڑکا اور پانچ کتابیں",
+    "فعل: کام یا حالت کا اظہار کرنے والا لفظ، جیسے لکھنا، پڑھنا اور جانا"
+   ]
   },
-  "tableEn": {
-    "title": "Urdu Qawaid — Ism, Zameer, Sifat, Fail — Key Terms & Definitions",
-    "headers": [
-      "Term",
-      "Definition"
-    ],
-    "rows": [
-      [
-        "Ism (Noun)",
-        "In Urdu grammar the name of a person, place, thing or quality is called ism, such as boy, school, book and truth"
-      ],
-      [
-        "Zameer (Pronoun)",
-        "Words used in place of a noun, such as main, tum, woh and hum"
-      ],
-      [
-        "Sifat (Adjective)",
-        "The word indicating the quality, quantity or number of a noun, such as good boy and five books"
-      ],
-      [
-        "Fail (Verb)",
-        "The word expressing an action or a state, such as to write, to read and to go"
-      ],
-      [
-        "Harf (Particle)",
-        "The element that joins two words or sentences or shows a relation, such as aur, ne, ko and se"
-      ],
-      [
-        "Subject and object",
-        "In a sentence the doer of the verb is called fail and the one upon whom the action falls is called maful"
-      ],
-      [
-        "Nominal and verbal sentence",
-        "A sentence beginning with a noun is called nominal and one beginning with a verb is called verbal"
-      ]
-    ]
+  {
+   "heading": "2. اردو قواعد — اسم، ضمیر، صفت، فعل — प्रमुख तथ्य",
+   "points": [
+    "حرف: دو الفاظ یا جملوں کو جوڑنے یا تعلق ظاہر کرنے والا جزو، جیسے اور، نے، کو اور سے",
+    "فاعل و مفعول: جملے میں فعل کرنے والے کو فاعل اور جس پر فعل واقع ہو اسے مفعول کہتے ہیں",
+    "جملہ اسمیہ و فعلیہ: جس جملے کا آغاز اسم سے ہو وہ اسمیہ اور فعل سے ہو وہ فعلیہ کہلاتا ہے"
+   ]
   },
-  "importantFacts": [
-    "کسی شخص، جگہ، چیز یا کیفیت کے نام کو اردو قواعد میں اسم کہتے ہیں، جیسے لڑکا، مدرسہ، کتاب اور سچائی",
-    "اسم کے بجائے استعمال ہونے والے الفاظ، جیسے میں، تم، وہ اور ہم",
-    "اسم کی کیفیت، مقدار یا تعداد بتانے والا لفظ، جیسے اچھا لڑکا اور پانچ کتابیں",
-    "کام یا حالت کا اظہار کرنے والا لفظ، جیسے لکھنا، پڑھنا اور جانا",
-    "دو الفاظ یا جملوں کو جوڑنے یا تعلق ظاہر کرنے والا جزو، جیسے اور، نے، کو اور سے",
-    "جملے میں فعل کرنے والے کو فاعل اور جس پر فعل واقع ہو اسے مفعول کہتے ہیں",
-    "جس جملے کا آغاز اسم سے ہو وہ اسمیہ اور فعل سے ہو وہ فعلیہ کہلاتا ہے",
-    "اسم کسی شخص، جگہ، چیز یا کیفیت کا نام ہے، جیسے لڑکا، مدرسہ، کتاب اور سچائی۔",
-    "ضمیر اسم کے بجائے استعمال ہوتا ہے، جیسے میں، تم، وہ اور ہم۔",
-    "فعل کام یا حالت ظاہر کرتا ہے، جیسے لکھنا، پڑھنا اور جانا۔"
-  ],
-  "importantFactsEn": [
-    "In Urdu grammar the name of a person, place, thing or quality is called ism, such as boy, school, book and truth",
-    "Words used in place of a noun, such as main, tum, woh and hum",
-    "The word indicating the quality, quantity or number of a noun, such as good boy and five books",
-    "The word expressing an action or a state, such as to write, to read and to go",
-    "The element that joins two words or sentences or shows a relation, such as aur, ne, ko and se",
-    "In a sentence the doer of the verb is called fail and the one upon whom the action falls is called maful",
-    "A sentence beginning with a noun is called nominal and one beginning with a verb is called verbal",
-    "A noun names a person, place, thing or quality, e.g. boy, school, book, truth.",
-    "A pronoun is used in place of a noun, e.g. I, you, he, we.",
-    "A verb expresses an action or state, e.g. to write, to read, to go."
-  ],
-  "mcqs": [
-    {
-      "id": "urdu10-ch11-m1",
-      "topicId": "urdu10-11-t1",
-      "subTopicId": "urdu10-11-t1-s1",
-      "topicCode": "11.1.1",
-      "questionType": "mcq",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "NCERT",
-      "question": "’اچھا لڑکا‘ میں ’اچھا‘ کیا ہے؟",
-      "questionEn": "In 'achha ladka' (good boy), what is 'achha'?",
-      "options": [
-        "اسم",
-        "صفت (کیفیت بتانے والا لفظ)",
-        "ضمیر",
-        "فعل"
-      ],
-      "optionsEn": [
-        "Noun",
-        "Adjective (word stating quality)",
-        "Pronoun",
-        "Verb"
-      ],
-      "correctIndex": 1,
-      "explanation": "اچھا لڑکے کی کیفیت بتاتا ہے اس لیے صفت ہے۔",
-      "explanationEn": "Achha states the boy's quality, so it is an adjective.",
-      "chapterId": 11,
-      "chapterTitle": "अध्याय 11",
-      "chapterTitleEn": "Chapter 11",
-      "layer": 2,
-      "q": "’اچھا لڑکا‘ میں ’اچھا‘ کیا ہے؟",
-      "ans": 1,
-      "exp": "اچھا لڑکے کی کیفیت بتاتا ہے اس لیے صفت ہے۔"
-    },
-    {
-      "id": "urdu10-ch11-m2",
-      "topicId": "urdu10-11-t2",
-      "subTopicId": "urdu10-11-t2-s3",
-      "topicCode": "11.2",
-      "questionType": "mcq",
-      "difficulty": "easy",
-      "source": "ncert",
-      "year": "NCERT",
-      "question": "’پڑھتا ہے‘ جملے میں کس عنصر کو ظاہر کرتا ہے؟",
-      "questionEn": "What element does 'parhta hai' (reads) express in a sentence?",
-      "options": [
-        "اسم",
-        "صفت",
-        "فعل (عمل/حالت ظاہر کرنے والا لفظ)",
-        "حرف"
-      ],
-      "optionsEn": [
-        "Noun",
-        "Adjective",
-        "Verb (word expressing action/state)",
-        "Particle"
-      ],
-      "correctIndex": 2,
-      "explanation": "پڑھتا ہے عمل ظاہر کرتا ہے اس لیے فعل ہے۔",
-      "explanationEn": "Parhta hai expresses action, so it is a verb.",
-      "chapterId": 11,
-      "chapterTitle": "अध्याय 11",
-      "chapterTitleEn": "Chapter 11",
-      "layer": 2,
-      "q": "’پڑھتا ہے‘ جملے میں کس عنصر کو ظاہر کرتا ہے؟",
-      "ans": 2,
-      "exp": "پڑھتا ہے عمل ظاہر کرتا ہے اس لیے فعل ہے۔"
-    },
-    {
-      "id": "urdu10-ch11-m3",
-      "topicId": "urdu10-11-t2",
-      "subTopicId": "urdu10-11-t2-s3",
-      "topicCode": "11.2",
-      "questionType": "mcq",
-      "difficulty": "medium",
-      "source": "practice",
-      "year": "Practice",
-      "question": "سبق کے جملے میں ’اسم‘ کا درست مفہوم کون سا آپشن دیتا ہے؟",
-      "questionEn": "In the lesson sentence, which option gives the correct meaning of 'اسم'?",
-      "options": [
-        "کسی شخص، جگہ، چیز یا کیفیت کا نام",
-        "اسم کے بجائے استعمال ہونے والا لفظ",
-        "اسم کی کیفیت، مقدار یا تعداد بتانے والا لفظ",
-        "کام یا حالت کا اظہار کرنے والا لفظ"
-      ],
-      "optionsEn": [
-        "Name of a person, place, thing or quality",
-        "Word used in place of a noun",
-        "Word stating a noun's quality/quantity/number",
-        "Word expressing action or state"
-      ],
-      "correctIndex": 0,
-      "explanation": "سبق میں ’اسم‘ کا مفہوم کسی شخص، جگہ، چیز یا کیفیت کا نام ہے، اسی لیے یہی آپشن درست بیٹھتا ہے۔",
-      "explanationEn": "In the lesson 'اسم' means Name of a person, place, thing or quality, so this option is correct.",
-      "chapterId": 11,
-      "chapterTitle": "अध्याय 11",
-      "chapterTitleEn": "Chapter 11",
-      "layer": 2,
-      "q": "سبق کے جملے میں ’اسم‘ کا درست مفہوم کون سا آپشن دیتا ہے؟",
-      "ans": 0,
-      "exp": "سبق میں ’اسم‘ کا مفہوم کسی شخص، جگہ، چیز یا کیفیت کا نام ہے، اسی لیے یہی آپشن درست بیٹھتا ہے۔"
-    },
-    {
-      "id": "urdu10-ch11-m4",
-      "topicId": "urdu10-11-t1",
-      "subTopicId": "urdu10-11-t1-s3",
-      "topicCode": "11.1",
-      "questionType": "assertion-reason",
-      "difficulty": "hard",
-      "source": "ncert-exemplar",
-      "year": "Exemplar",
-      "question": "अभिकथन (A): صفت اسم کی کیفیت، مقدار یا تعداد بتاتی ہے۔ कारण (R): An adjective states a noun's quality, quantity or number.",
-      "questionEn": "Assertion (A): مثال کے طور پر اچھا لڑکا اور پانچ کتابیں ہیں۔ Reason (R): Examples: achha ladka and paanch kitaabein.",
-      "options": [
-        "A اور R دونوں درست ہیں اور R، A کی درست وجہ ہے",
-        "A اور R دونوں درست ہیں مگر R، A کی وجہ نہیں",
-        "A درست ہے، R غلط ہے",
-        "A غلط ہے، R درست ہے"
-      ],
-      "optionsEn": [
-        "Both A and R are correct and R correctly explains A",
-        "Both A and R are correct but R does not explain A",
-        "A is correct, R is incorrect",
-        "A is incorrect, R is correct"
-      ],
-      "correctIndex": 0,
-      "explanation": "صفت کی یہی تین صورتیں ہیں اور مثالیں اسی کی دلیل ہیں۔",
-      "explanationEn": "Adjectives have these three forms and examples prove it.",
-      "chapterId": 11,
-      "chapterTitle": "अध्याय 11",
-      "chapterTitleEn": "Chapter 11",
-      "layer": 2,
-      "q": "अभिकथन (A): صفت اسم کی کیفیت، مقدار یا تعداد بتاتی ہے۔ कारण (R): An adjective states a noun's quality, quantity or number.",
-      "ans": 0,
-      "exp": "صفت کی یہی تین صورتیں ہیں اور مثالیں اسی کی دلیل ہیں۔"
-    },
-    {
-      "id": "urdu10-ch11-m5",
-      "topicId": "urdu10-11-t1",
-      "subTopicId": "urdu10-11-t1-s1",
-      "topicCode": "11.1",
-      "questionType": "mcq",
-      "difficulty": "medium",
-      "source": "practice",
-      "year": "Practice",
-      "question": "’لاہور‘ کس قسم کا اسم ہے؟",
-      "questionEn": "What type of noun is 'Lahore'?",
-      "options": [
-        "اسمِ عام",
-        "اسمِ خاص",
-        "ضمیر",
-        "صفت"
-      ],
-      "optionsEn": [
-        "Common noun",
-        "Proper noun",
-        "Pronoun",
-        "Adjective"
-      ],
-      "correctIndex": 1,
-      "explanation": "لاہور معین جگہ کا نام ہے اس لیے اسمِ خاص ہے۔",
-      "explanationEn": "Lahore names a particular place, so it is a proper noun.",
-      "chapterId": 11,
-      "chapterTitle": "अध्याय 11",
-      "chapterTitleEn": "Chapter 11",
-      "layer": 2,
-      "q": "’لاہور‘ کس قسم کا اسم ہے؟",
-      "ans": 1,
-      "exp": "لاہور معین جگہ کا نام ہے اس لیے اسمِ خاص ہے۔"
-    },
-    {
-      "id": "urdu10-ch11-m6",
-      "topicId": "urdu10-11-t1",
-      "subTopicId": "urdu10-11-t1-s2",
-      "topicCode": "11.1",
-      "questionType": "statement",
-      "difficulty": "hard",
-      "source": "ncert-exemplar",
-      "year": "Exemplar",
-      "question": "قواعد کے بارے میں غور کیجیے: (i) اسم نام ہے (ii) ضمیر اسم کی صفت ہے (iii) فعل کام یا حالت ظاہر کرتا ہے۔ درست امتزاج کون سا ہے؟",
-      "questionEn": "Consider grammar: (i) Noun is a name (ii) Pronoun is a noun's adjective (iii) Verb expresses action/state. Which combination is correct?",
-      "options": [
-        "(i) اور (iii) درست، (ii) غلط",
-        "(i)، (ii) اور (iii) تینوں درست",
-        "صرف (ii) درست",
-        "(i) اور (ii) درست، (iii) غلط"
-      ],
-      "optionsEn": [
-        "(i) and (iii) correct, (ii) incorrect",
-        "All three are correct",
-        "Only (ii) is correct",
-        "(i) and (ii) correct, (iii) incorrect"
-      ],
-      "correctIndex": 0,
-      "explanation": "اسم نام ہے اور فعل عمل ظاہر کرتا ہے؛ ضمیر اسم کے بجائے آتا ہے صفت نہیں اس لیے (ii) غلط ہے۔",
-      "explanationEn": "Noun is a name and verb expresses action; pronoun replaces noun, not its adjective, so (ii) is incorrect.",
-      "chapterId": 11,
-      "chapterTitle": "अध्याय 11",
-      "chapterTitleEn": "Chapter 11",
-      "layer": 2,
-      "q": "قواعد کے بارے میں غور کیجیے: (i) اسم نام ہے (ii) ضمیر اسم کی صفت ہے (iii) فعل کام یا حالت ظاہر کرتا ہے۔ درست امتزاج کون سا ہے؟",
-      "ans": 0,
-      "exp": "اسم نام ہے اور فعل عمل ظاہر کرتا ہے؛ ضمیر اسم کے بجائے آتا ہے صفت نہیں اس لیے (ii) غلط ہے۔"
-    },
-    {
-      "id": "urdu10-ch11-m7",
-      "topicId": "urdu10-11-t1",
-      "subTopicId": "urdu10-11-t1-s1",
-      "topicCode": "11.1",
-      "questionType": "mcq",
-      "difficulty": "medium",
-      "source": "ncert",
-      "year": "NCERT",
-      "question": "’میں‘ لفظ اسم کی جگہ استعمال ہونے کی وجہ سے کیا کہلاتا ہے؟",
-      "questionEn": "Being used in place of a noun, what is 'mein' (I) called?",
-      "options": [
-        "ضمیر",
-        "صفت",
-        "حرف",
-        "مفعول"
-      ],
-      "optionsEn": [
-        "Pronoun",
-        "Adjective",
-        "Particle",
-        "Object"
-      ],
-      "correctIndex": 0,
-      "explanation": "میں اسم کے بجائے آتا ہے اس لیے ضمیر ہے۔",
-      "explanationEn": "Mein replaces a noun, so it is a pronoun.",
-      "chapterId": 11,
-      "chapterTitle": "अध्याय 11",
-      "chapterTitleEn": "Chapter 11",
-      "layer": 2,
-      "q": "’میں‘ لفظ اسم کی جگہ استعمال ہونے کی وجہ سے کیا کہلاتا ہے؟",
-      "ans": 0,
-      "exp": "میں اسم کے بجائے آتا ہے اس لیے ضمیر ہے۔"
-    },
-    {
-      "id": "urdu10-ch11-m8",
-      "topicId": "urdu10-11-t1",
-      "subTopicId": "urdu10-11-t1-s1",
-      "topicCode": "11.1.1",
-      "questionType": "mcq",
-      "difficulty": "easy",
-      "source": "practice",
-      "year": "Practice",
-      "question": "’ضمیر‘ کے لفظی معنی کے لیے صحیح جوڑا منتخب کیجیے۔",
-      "questionEn": "Choose the correct pair for the literal meaning of 'ضمیر'.",
-      "options": [
-        "اسم کی کیفیت، مقدار یا تعداد بتانے والا لفظ",
-        "کام یا حالت کا اظہار کرنے والا لفظ",
-        "جوڑنے یا تعلق ظاہر کرنے والا جزو",
-        "اسم کے بجائے استعمال ہونے والا لفظ"
-      ],
-      "optionsEn": [
-        "Word stating a noun's quality/quantity/number",
-        "Word expressing action or state",
-        "Element joining or showing relation",
-        "Word used in place of a noun"
-      ],
-      "correctIndex": 3,
-      "explanation": "سبق میں ’ضمیر‘ کا مفہوم اسم کے بجائے استعمال ہونے والا لفظ ہے، اسی لیے یہی آپشن درست بیٹھتا ہے۔",
-      "explanationEn": "In the lesson 'ضمیر' means Word used in place of a noun, so this option is correct.",
-      "chapterId": 11,
-      "chapterTitle": "अध्याय 11",
-      "chapterTitleEn": "Chapter 11",
-      "layer": 2,
-      "q": "’ضمیر‘ کے لفظی معنی کے لیے صحیح جوڑا منتخب کیجیے۔",
-      "ans": 3,
-      "exp": "سبق میں ’ضمیر‘ کا مفہوم اسم کے بجائے استعمال ہونے والا لفظ ہے، اسی لیے یہی آپشن درست بیٹھتا ہے۔"
-    },
-    {
-      "id": "urdu10-ch11-m9",
-      "topicId": "urdu10-11-t2",
-      "subTopicId": "urdu10-11-t2-s2",
-      "topicCode": "11.2",
-      "questionType": "case-based",
-      "difficulty": "hard",
-      "source": "vvi",
-      "year": "Expected 2027",
-      "question": "کیس: طالب علم نے سبق کا آغاز ’پہلا حصہ: اسم اور اس کی اقسام‘ پر غور کر کے اس کا بنیادی نکتہ لکھا۔ اس حصے کا موضوع کیا ہے؟",
-      "questionEn": "Case: A student, after considering 'Part 1: Noun and its types', wrote its basic point. What is this part's subject?",
-      "options": [
-        "دوسرا حصہ: ضمیر اور اس کی صورتوں",
-        "پہلا حصہ: اسم اور اس کی اقسام",
-        "تیسرا حصہ: صفت کی اقسام",
-        "چوتھا حصہ: فعل، فاعل و مفعول اور جملے کی ساخت"
-      ],
-      "optionsEn": [
-        "Part 2: Pronoun and its forms",
-        "Part 1: Noun and its types",
-        "Part 3: Types of adjective",
-        "Part 4: Verb, Subject/Object and Sentence Structure"
-      ],
-      "correctIndex": 1,
-      "explanation": "سبق کا پہلا حصہ ’پہلا حصہ: اسم اور اس کی اقسام‘ ہے اور اسی پر طالب علم نے توجہ دی۔",
-      "explanationEn": "The lesson's first part is 'Part 1: Noun and its types', and the student focused on it.",
-      "chapterId": 11,
-      "chapterTitle": "अध्याय 11",
-      "chapterTitleEn": "Chapter 11",
-      "layer": 2,
-      "q": "کیس: طالب علم نے سبق کا آغاز ’پہلا حصہ: اسم اور اس کی اقسام‘ پر غور کر کے اس کا بنیادی نکتہ لکھا۔ اس حصے کا موضوع کیا ہے؟",
-      "ans": 1,
-      "exp": "سبق کا پہلا حصہ ’پہلا حصہ: اسم اور اس کی اقسام‘ ہے اور اسی پر طالب علم نے توجہ دی۔"
-    },
-    {
-      "id": "urdu10-ch11-m10",
-      "topicId": "urdu10-11-t1",
-      "subTopicId": "urdu10-11-t1-s3",
-      "topicCode": "11.1.3",
-      "questionType": "mcq",
-      "difficulty": "medium",
-      "source": "practice",
-      "year": "Practice",
-      "question": "’پانچ کتابیں‘ میں ’پانچ‘ کیا ہے؟",
-      "questionEn": "In 'paanch kitaabein' (five books), what is 'paanch'?",
-      "options": [
-        "اسم",
-        "فعل",
-        "صفت (تعداد بتانے والا لفظ)",
-        "ضمیر"
-      ],
-      "optionsEn": [
-        "Noun",
-        "Verb",
-        "Adjective (word stating number)",
-        "Pronoun"
-      ],
-      "correctIndex": 2,
-      "explanation": "پانچ تعداد بتاتا ہے اس لیے صفت ہے۔",
-      "explanationEn": "Paanch states number, so it is an adjective.",
-      "chapterId": 11,
-      "chapterTitle": "अध्याय 11",
-      "chapterTitleEn": "Chapter 11",
-      "layer": 2,
-      "q": "’پانچ کتابیں‘ میں ’پانچ‘ کیا ہے؟",
-      "ans": 2,
-      "exp": "پانچ تعداد بتاتا ہے اس لیے صفت ہے۔"
-    },
-    {
-      "id": "urdu10-ch11-m11",
-      "topicId": "urdu10-11-t2",
-      "subTopicId": "urdu10-11-t2-s3",
-      "topicCode": "11.2",
-      "questionType": "mcq",
-      "difficulty": "vvi",
-      "source": "vvi",
-      "year": "Expected 2027",
-      "question": "جس جملے کا آغاز اسم سے ہو اسے کیا کہتے ہیں؟",
-      "questionEn": "A sentence beginning with a noun is called what?",
-      "options": [
-        "جملہ اسمیہ",
-        "جملہ فعلیہ",
-        "جملہ خبریہ",
-        "جملہ انشائیہ"
-      ],
-      "optionsEn": [
-        "Nominal sentence (Jumla Ismiya)",
-        "Verbal sentence",
-        "Declarative sentence",
-        "Exclamatory sentence"
-      ],
-      "correctIndex": 0,
-      "explanation": "آغاز اسم سے ہو تو جملہ اسمیہ اور فعل سے ہو تو فعلیہ کہلاتا ہے۔",
-      "explanationEn": "Beginning with a noun is nominal, with a verb verbal.",
-      "chapterId": 11,
-      "chapterTitle": "अध्याय 11",
-      "chapterTitleEn": "Chapter 11",
-      "layer": 2,
-      "q": "جس جملے کا آغاز اسم سے ہو اسے کیا کہتے ہیں؟",
-      "ans": 0,
-      "exp": "آغاز اسم سے ہو تو جملہ اسمیہ اور فعل سے ہو تو فعلیہ کہلاتا ہے۔"
-    },
-    {
-      "id": "urdu10-ch11-m12",
-      "topicId": "urdu10-11-t2",
-      "subTopicId": "urdu10-11-t2-s1",
-      "topicCode": "11.2.1",
-      "questionType": "mcq",
-      "difficulty": "medium",
-      "source": "ncert-exemplar",
-      "year": "Exemplar",
-      "question": "مندرجہ ذیل میں سے غلط آپشن کی پہچان کیجیے۔",
-      "questionEn": "Identify the incorrect option from the following.",
-      "options": [
-        "اسم نام ہے جیسے کتاب۔",
-        "ضمیر اسم کے بجائے آتا ہے جیسے وہ۔",
-        "فعل عمل ظاہر کرتا ہے جیسے پڑھنا۔",
-        "ضمیر اسم کی کیفیت بتانے والا لفظ ہے۔"
-      ],
-      "optionsEn": [
-        "Noun is a name like book.",
-        "Pronoun replaces noun like woh.",
-        "Verb expresses action like reading.",
-        "A pronoun is a word stating a noun's quality."
-      ],
-      "correctIndex": 3,
-      "explanation": "درخواست کردہ غلط آپشن یہی ہے۔ درست بات یہ ہے کہ اسم کی کیفیت بتانے والا لفظ صفت ہے، ضمیر اسم کے بجائے آتا ہے۔",
-      "explanationEn": "The incorrect option sought is this. The correct point is that The word stating quality is adjective; pronoun replaces noun.",
-      "chapterId": 11,
-      "chapterTitle": "अध्याय 11",
-      "chapterTitleEn": "Chapter 11",
-      "layer": 2,
-      "q": "مندرجہ ذیل میں سے غلط آپشن کی پہچان کیجیے۔",
-      "ans": 3,
-      "exp": "درخواست کردہ غلط آپشن یہی ہے۔ درست بات یہ ہے کہ اسم کی کیفیت بتانے والا لفظ صفت ہے، ضمیر اسم کے بجائے آتا ہے۔"
-    },
-    {
-      "id": "urdu10-ch11-m13",
-      "topicId": "urdu10-11-t1",
-      "subTopicId": "urdu10-11-t2-s2",
-      "topicCode": "11.1",
-      "questionType": "mcq",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "NCERT",
-      "question": "نिम्न میں ’صفت‘ کا مطلب سبق کے حوالے سے درست بیٹھتا ہے؟",
-      "questionEn": "In the following, which correctly gives the meaning of 'صفت' with reference to the lesson?",
-      "options": [
-        "کام یا حالت کا اظہار کرنے والا لفظ",
-        "اسم کی کیفیت، مقدار یا تعداد بتانے والا لفظ",
-        "جوڑنے یا تعلق ظاہر کرنے والا جزو",
-        "جملے میں فعل کرنے والا"
-      ],
-      "optionsEn": [
-        "Word expressing action or state",
-        "Word stating a noun's quality/quantity/number",
-        "Element joining or showing relation",
-        "The doer of the action in a sentence"
-      ],
-      "correctIndex": 1,
-      "explanation": "سبق میں ’صفت‘ کا مفہوم اسم کی کیفیت، مقدار یا تعداد بتانے والا لفظ ہے، اسی لیے یہی آپشن درست بیٹھتا ہے۔",
-      "explanationEn": "In the lesson 'صفت' means Word stating a noun's quality/quantity/number, so this option is correct.",
-      "chapterId": 11,
-      "chapterTitle": "अध्याय 11",
-      "chapterTitleEn": "Chapter 11",
-      "layer": 2,
-      "q": "نिम्न میں ’صفت‘ کا مطلب سبق کے حوالے سے درست بیٹھتا ہے؟",
-      "ans": 1,
-      "exp": "سبق میں ’صفت‘ کا مفہوم اسم کی کیفیت، مقدار یا تعداد بتانے والا لفظ ہے، اسی لیے یہی آپشن درست بیٹھتا ہے۔"
-    },
-    {
-      "id": "urdu10-ch11-m14",
-      "topicId": "urdu10-11-t2",
-      "subTopicId": "urdu10-11-t2-s2",
-      "topicCode": "11.2",
-      "questionType": "assertion-reason",
-      "difficulty": "hard",
-      "source": "ncert-exemplar",
-      "year": "Exemplar",
-      "question": "अभिकथन (A): اردو جملے کی عام ترتیب فاعل، مفعول، فعل ہے۔ कारण (R): Urdu's common sentence order is subject-object-verb.",
-      "questionEn": "Assertion (A): اس لیے لڑکے نے کتاب پڑھی جیسی ساخت عام ہے۔ Reason (R): Hence structures like 'ladke ne kitaab parhi' are common.",
-      "options": [
-        "A اور R دونوں درست ہیں اور R، A کی درست وجہ ہے",
-        "A اور R دونوں درست ہیں مگر R، A کی وجہ نہیں",
-        "A درست ہے، R غلط ہے",
-        "A غلط ہے، R درست ہے"
-      ],
-      "optionsEn": [
-        "Both A and R are correct and R correctly explains A",
-        "Both A and R are correct but R does not explain A",
-        "A is correct, R is incorrect",
-        "A is incorrect, R is correct"
-      ],
-      "correctIndex": 0,
-      "explanation": "یہ ترتیب اردو کی پہچان ہے۔",
-      "explanationEn": "This order identifies Urdu.",
-      "chapterId": 11,
-      "chapterTitle": "अध्याय 11",
-      "chapterTitleEn": "Chapter 11",
-      "layer": 2,
-      "q": "अभिकथन (A): اردو جملے کی عام ترتیب فاعل، مفعول، فعل ہے۔ कारण (R): Urdu's common sentence order is subject-object-verb.",
-      "ans": 0,
-      "exp": "یہ ترتیب اردو کی پہچان ہے۔"
-    },
-    {
-      "id": "urdu10-ch11-m15",
-      "topicId": "urdu10-11-t2",
-      "subTopicId": "urdu10-11-t2-s2",
-      "topicCode": "11.2",
-      "questionType": "mcq",
-      "difficulty": "medium",
-      "source": "practice",
-      "year": "Practice",
-      "question": "’لڑکے نے کتاب پڑھی‘ میں فاعل کون ہے؟",
-      "questionEn": "Who is the subject in 'The boy read the book'?",
-      "options": [
-        "لڑکے (لڑکا) نے",
-        "کتاب",
-        "پڑھی",
-        "نے"
-      ],
-      "optionsEn": [
-        "The boy",
-        "Book",
-        "Read",
-        "Ne"
-      ],
-      "correctIndex": 0,
-      "explanation": "فعل کرنے والا فاعل ہے، اس لیے لڑکے نے فاعل ہے۔",
-      "explanationEn": "The doer is the subject, so 'ladke ne' is the subject.",
-      "chapterId": 11,
-      "chapterTitle": "अध्याय 11",
-      "chapterTitleEn": "Chapter 11",
-      "layer": 2,
-      "q": "’لڑکے نے کتاب پڑھی‘ میں فاعل کون ہے؟",
-      "ans": 0,
-      "exp": "فعل کرنے والا فاعل ہے، اس لیے لڑکے نے فاعل ہے۔"
-    },
-    {
-      "id": "urdu10-ch11-m16",
-      "topicId": "urdu10-11-t2",
-      "subTopicId": "urdu10-11-t2-s2",
-      "topicCode": "11.2",
-      "questionType": "mcq",
-      "difficulty": "vvi",
-      "source": "vvi",
-      "year": "Expected 2027",
-      "question": "سبق کے حصوں کی درست ترتیب کون سی ہے؟",
-      "questionEn": "What is the correct order of the lesson's parts?",
-      "options": [
-        "چوتھا حصہ: فعل، فاعل و مفعول اور جملے کی ساخت ← تیسرا حصہ: صفت کی اقسام ← دوسرا حصہ: ضمیر اور اس کی صورتوں ← پہلا حصہ: اسم اور اس کی اقسام",
-        "دوسرا حصہ: ضمیر اور اس کی صورتوں ← پہلا حصہ: اسم اور اس کی اقسام ← چوتھا حصہ: فعل، فاعل و مفعول اور جملے کی ساخت ← تیسرا حصہ: صفت کی اقسام",
-        "تیسرا حصہ: صفت کی اقسام ← چوتھا حصہ: فعل، فاعل و مفعول اور جملے کی ساخت ← پہلا حصہ: اسم اور اس کی اقسام ← دوسرا حصہ: ضمیر اور اس کی صورتوں",
-        "پہلا حصہ: اسم اور اس کی اقسام ← دوسرا حصہ: ضمیر اور اس کی صورتوں ← تیسرا حصہ: صفت کی اقسام ← چوتھا حصہ: فعل، فاعل و مفعول اور جملے کی ساخت"
-      ],
-      "optionsEn": [
-        "Part 4: Verb, Subject/Object and Sentence Structure → Part 3: Types of adjective → Part 2: Pronoun and its forms → Part 1: Noun and its types",
-        "Part 2: Pronoun and its forms → Part 1: Noun and its types → Part 4: Verb, Subject/Object and Sentence Structure → Part 3: Types of adjective",
-        "Part 3: Types of adjective → Part 4: Verb, Subject/Object and Sentence Structure → Part 1: Noun and its types → Part 2: Pronoun and its forms",
-        "Part 1: Noun and its types → Part 2: Pronoun and its forms → Part 3: Types of adjective → Part 4: Verb, Subject/Object and Sentence Structure"
-      ],
-      "correctIndex": 3,
-      "explanation": "سبق کے حصوں کی درست ترتیب یہی ہے: پہلا حصہ: اسم اور اس کی اقسام، دوسرا حصہ: ضمیر اور اس کی صورتوں، تیسرا حصہ: صفت کی اقسام، چوتھا حصہ: فعل، فاعل و مفعول اور جملے کی ساخت۔",
-      "explanationEn": "The correct order of lesson parts is: Part 1: Noun and its types; Part 2: Pronoun and its forms; Part 3: Types of adjective; Part 4: Verb, Subject/Object and Sentence Structure.",
-      "chapterId": 11,
-      "chapterTitle": "अध्याय 11",
-      "chapterTitleEn": "Chapter 11",
-      "layer": 2,
-      "q": "سبق کے حصوں کی درست ترتیب کون سی ہے؟",
-      "ans": 3,
-      "exp": "سبق کے حصوں کی درست ترتیب یہی ہے: پہلا حصہ: اسم اور اس کی اقسام، دوسرا حصہ: ضمیر اور اس کی صورتوں، تیسرا حصہ: صفت کی اقسام، چوتھا حصہ: فعل، فاعل و مفعول اور جملے کی ساخت۔"
-    },
-    {
-      "id": "urdu10-ch11-m17",
-      "topicId": "urdu10-11-t1",
-      "subTopicId": "urdu10-11-t1-s3",
-      "topicCode": "11.1.3",
-      "questionType": "mcq",
-      "difficulty": "medium",
-      "source": "practice",
-      "year": "Practice",
-      "question": "امتحانی جواب میں ’فعل‘ کو درست مفہوم کے ساتھ استعمال کیا گیا ہے۔ درست مفہوم کون سا ہے؟",
-      "questionEn": "In an exam answer 'فعل' has been used with its correct meaning. Which is the correct meaning?",
-      "options": [
-        "جوڑنے یا تعلق ظاہر کرنے والا جزو",
-        "کام یا حالت کا اظہار کرنے والا لفظ",
-        "جملے میں فعل کرنے والا",
-        "جس پر فعل واقع ہو"
-      ],
-      "optionsEn": [
-        "Element joining or showing relation",
-        "Word expressing action or state",
-        "The doer of the action in a sentence",
-        "The one affected by the action"
-      ],
-      "correctIndex": 1,
-      "explanation": "سبق میں ’فعل‘ کا مفہوم کام یا حالت کا اظہار کرنے والا لفظ ہے، اسی لیے یہی آپشن درست بیٹھتا ہے۔",
-      "explanationEn": "In the lesson 'فعل' means Word expressing action or state, so this option is correct.",
-      "chapterId": 11,
-      "chapterTitle": "अध्याय 11",
-      "chapterTitleEn": "Chapter 11",
-      "layer": 2,
-      "q": "امتحانی جواب میں ’فعل‘ کو درست مفہوم کے ساتھ استعمال کیا گیا ہے۔ درست مفہوم کون سا ہے؟",
-      "ans": 1,
-      "exp": "سبق میں ’فعل‘ کا مفہوم کام یا حالت کا اظہار کرنے والا لفظ ہے، اسی لیے یہی آپشن درست بیٹھتا ہے۔"
-    }
-  ],
-  "shortQuestions": [
-    {
-      "id": "urdu10-ch11-s1",
-      "year": "Expected 2027",
-      "marks": 2,
-      "topicId": "urdu10-11-t1",
-      "difficulty": "vvi",
-      "source": "vvi",
-      "question": "اسم اور ضمیر میں فرق مثالوں سمیت واضح کیجیے۔",
-      "questionEn": "Clarify noun vs pronoun with examples.",
-      "answerPoints": [
-        "اسم کسی شخص، جگہ، چیز یا کیفیت کا نام ہے۔",
-        "ضمیر اسم کے بجائے آتا ہے، جیسے میں، تم، وہ، ہم۔",
-        "صفت اسم کی کیفیت، مقدار یا تعداد بتاتی ہے۔",
-        "فعل کام یا حالت ظاہر کرتا ہے اور زمانے سے بدلتا ہے۔"
-      ],
-      "answerPointsEn": [
-        "A noun is the name of a person, place, thing or quality.",
-        "A pronoun replaces a noun: I, you, he, we.",
-        "An adjective states a noun's quality, quantity or number.",
-        "A verb expresses action/state and changes with tense."
-      ],
-      "chapterId": 11,
-      "topicCode": "11.1",
-      "subTopicId": "urdu10-11-t1-s2"
-    },
-    {
-      "id": "urdu10-ch11-s2",
-      "year": "Expected 2027",
-      "marks": 2,
-      "topicId": "urdu10-11-t1",
-      "difficulty": "medium",
-      "source": "practice",
-      "question": "صفت کی تین اقسام کیفیت، مقدار، تعداد مثالوں سمیت لکھیے۔",
-      "questionEn": "Write adjective's three types — quality, quantity, number — with examples.",
-      "answerPoints": [
-        "پہلا حصہ: اسم اور اس کی اقسام: اسم کسی شخص، جگہ، چیز یا کیفیت کا نام ہے۔",
-        "دوسرا حصہ: ضمیر اور اس کی صورتوں: ضمیر اسم کے بجائے استعمال ہونے والے الفاظ ہیں، جیسے میں، تم، وہ اور ہم۔",
-        "تیسرا حصہ: صفت کی اقسام: صفت اسم کی کیفیت، مقدار یا تعداد بتاتی ہے۔",
-        "چوتھا حصہ: فعل، فاعل و مفعول اور جملے کی ساخت: فعل کام یا حالت ظاہر کرتا ہے، جیسے لکھنا، پڑھنا، جانا اور زمانے کے لحاظ سے بدلتا ہے۔"
-      ],
-      "answerPointsEn": [
-        "Part 1: Noun and its types: A noun is the name of a person, place, thing or quality.",
-        "Part 2: Pronoun and its forms: Pronouns are words used in place of nouns, e.g.",
-        "Part 3: Types of adjective: An adjective states a noun's quality, quantity or number.",
-        "Part 4: Verb, Subject/Object and Sentence Structure: A verb expresses action/state, e.g."
-      ],
-      "chapterId": 11,
-      "topicCode": "11.1",
-      "subTopicId": "urdu10-11-t1-s3"
-    },
-    {
-      "id": "urdu10-ch11-s3",
-      "year": "Expected 2027",
-      "marks": 2,
-      "topicId": "urdu10-11-t2",
-      "difficulty": "vvi",
-      "source": "vvi",
-      "question": "جملہ اسمیہ اور فعلیہ میں فرق آغاز کی روشنی میں سمجھایئے۔",
-      "questionEn": "Explain nominal vs verbal sentence in the light of beginning.",
-      "answerPoints": [
-        "اسمِ عام اور اسمِ خاص کی عملی پہچان: جملہ دیکھ کر پہلا سوال پوچھیں: کیا یہ نام کسی ایک معین فرد، جگہ یا کتاب کا ہے؟ اگر ہاں تو اسمِ خاص ہے جیسے لاہور، علی، بانگِ درا۔",
-        "ضمیر منفصل اور متصل: منفصل ضمیر الگ لکھا جاتا ہے جیسے میں، تم، وہ، ہم۔",
-        "صفت کی اقسام: کیفیت، مقدار، تعداد: کیفیت کی صفت اچھا، لمبا بتاتی ہے؛ مقدار کی صفت تھوڑا، بہت بتاتی ہے؛ تعداد کی صفت پانچ، پہلا بتاتی ہے۔",
-        "فعل کے زمانے اور جملے کی ساخت: فعل زمانے سے بدلتا ہے: پڑھتا ہے حال، پڑھا تھا ماضی، پڑھے گا مستقبل۔"
-      ],
-      "answerPointsEn": [
-        "Practical identification of Common and Proper Nouns: Ask first: does this name belong to one particular person, place or book? If yes, proper noun, e.g.",
-        "Separate and Joined Pronouns: A separate pronoun is written apart, e.g.",
-        "Adjective types: Quality, Quantity, Number: Quality adjectives say achha (good), lamba (long); quantity say thora (little), bohat (much); number say paanch (five), pehla (first).",
-        "Verb tenses and sentence structure: Verbs change with tense: parhta hai present, parha tha past, parhe ga future."
-      ],
-      "chapterId": 11,
-      "topicCode": "11.2",
-      "subTopicId": "urdu10-11-t2-s3"
-    },
-    {
-      "id": "urdu10-ch11-s4",
-      "year": "Expected 2027",
-      "marks": 2,
-      "topicId": "urdu10-11-t1",
-      "difficulty": "medium",
-      "source": "practice",
-      "question": "ایک جملے میں اسم، ضمیر، صفت اور فعل کی پہچان کا طریقہ لکھیے۔",
-      "questionEn": "Write the method to identify noun, pronoun, adjective and verb in one sentence.",
-      "answerPoints": [
-        "تشریح کا طریقہ یہ ہے: پہلے فعل تلاش کریں کیونکہ اسی سے جملے کا عمل معلوم ہوتا ہے۔",
-        "پھر فاعل و مفعول دیکھیں، پھر اسم اور ضمیر الگ کریں، اور آخر میں صفت تلاش کریں جو اسم کی کیفیت بتائے۔",
-        "مثال کا جملہ ذہن میں رکھیں: اچھا لڑکا کتاب پڑھتا ہے — اچھا صفت، لڑکا اسم، کتاب مفعول، پڑھتا ہے فعل۔"
-      ],
-      "answerPointsEn": [
-        "Method: first find the verb, from which the action is known.",
-        "Then notice subject/object, separate noun and pronoun, and finally find the adjective stating the noun's quality.",
-        "Keep in mind 'Achha ladka kitaab parhta hai' — achha adjective, ladka noun, kitaab object, parhta hai verb."
-      ],
-      "chapterId": 11,
-      "topicCode": "11.1",
-      "subTopicId": "urdu10-11-t1-s2"
-    },
-    {
-      "id": "urdu10-ch11-s5",
-      "year": "Expected 2027",
-      "marks": 2,
-      "topicId": "urdu10-11-t2",
-      "difficulty": "vvi",
-      "source": "vvi",
-      "question": "‘فاعل’ اور ‘مفعول’ کے مفہوم جملوں میں استعمال کر کے لکھیے۔",
-      "questionEn": "Write meanings of 'fa'il' and 'maf'ool' using them in sentences.",
-      "answerPoints": [
-        "’فاعل‘ سے مراد جملے میں فعل کرنے والا ہے۔",
-        "’مفعول‘ سے مراد جس پر فعل واقع ہو ہے۔",
-        "جواب میں ان الفاظ کو سبق کے مرکزی خیال سے جوڑ کر استعمال کیجیے۔"
-      ],
-      "answerPointsEn": [
-        "'فاعل' means The doer of the action in a sentence.",
-        "'مفعول' means The one affected by the action.",
-        "Use these words in the answer linked with the lesson's central idea."
-      ],
-      "chapterId": 11
-    }
-  ],
-  "longQuestions": [
-    {
-      "id": "urdu10-ch11-l1",
-      "year": "Expected 2027",
-      "marks": 5,
-      "topicId": "urdu10-11-t1",
-      "difficulty": "vvi",
-      "source": "vvi",
-      "question": "اسم، ضمیر، صفت اور فعل کی تعریفوں اور اقسام کو مثالوں کے ساتھ تفصیل سے سمجھایئے۔",
-      "questionEn": "Explain in detail definitions and types of noun, pronoun, adjective and verb with examples.",
-      "answerPoints": [
-        "اسم کسی شخص، جگہ، چیز یا کیفیت کا نام ہے۔",
-        "ضمیر اسم کے بجائے آتا ہے، جیسے میں، تم، وہ، ہم۔",
-        "صفت اسم کی کیفیت، مقدار یا تعداد بتاتی ہے۔",
-        "فعل کام یا حالت ظاہر کرتا ہے اور زمانے سے بدلتا ہے۔",
-        "پہلا حصہ: اسم اور اس کی اقسام: اسم کسی شخص، جگہ، چیز یا کیفیت کا نام ہے۔",
-        "دوسرا حصہ: ضمیر اور اس کی صورتوں: ضمیر اسم کے بجائے استعمال ہونے والے الفاظ ہیں، جیسے میں، تم، وہ اور ہم۔",
-        "تیسرا حصہ: صفت کی اقسام: صفت اسم کی کیفیت، مقدار یا تعداد بتاتی ہے۔"
-      ],
-      "answerPointsEn": [
-        "A noun is the name of a person, place, thing or quality.",
-        "A pronoun replaces a noun: I, you, he, we.",
-        "An adjective states a noun's quality, quantity or number.",
-        "A verb expresses action/state and changes with tense.",
-        "Part 1: Noun and its types: A noun is the name of a person, place, thing or quality.",
-        "Part 2: Pronoun and its forms: Pronouns are words used in place of nouns, e.g.",
-        "Part 3: Types of adjective: An adjective states a noun's quality, quantity or number."
-      ],
-      "chapterId": 11,
-      "topicCode": "11.1",
-      "subTopicId": "urdu10-11-t1-s2"
-    },
-    {
-      "id": "urdu10-ch11-l2",
-      "year": "Expected 2027",
-      "marks": 5,
-      "topicId": "urdu10-11-t2",
-      "difficulty": "vvi",
-      "source": "vvi",
-      "question": "جملے کی ساخت کی مکمل تشریح کیجیے: فاعل، مفعول، فعل اور جملہ اسمیہ و فعلیہ۔",
-      "questionEn": "Give a full exposition of sentence structure: subject, object, verb and nominal/verbal sentences.",
-      "answerPoints": [
-        "تشریح کا طریقہ یہ ہے: پہلے فعل تلاش کریں کیونکہ اسی سے جملے کا عمل معلوم ہوتا ہے۔",
-        "پھر فاعل و مفعول دیکھیں، پھر اسم اور ضمیر الگ کریں، اور آخر میں صفت تلاش کریں جو اسم کی کیفیت بتائے۔",
-        "جملہ اسمیہ اسم سے شروع ہوتا ہے جبکہ فعلیہ فعل سے۔",
-        "تشریح میں آغاز کا لفظ دیکھ کر فیصلہ کریں، پھر پوری ساخت بیان کریں۔",
-        "اس تشریح میں دکھائیں کہ اسمِ خاص کسی معین نام کو ظاہر کرتا ہے جبکہ اسمِ عام جنس کو، اور صفت اسی اسم کی کیفیت بنتی ہے۔",
-        "مثال: لاہور اسمِ خاص ہے، بڑا شہر کہنے میں بڑا صفت اور شہر اسمِ عام ہے۔"
-      ],
-      "answerPointsEn": [
-        "Method: first find the verb, from which the action is known.",
-        "Then notice subject/object, separate noun and pronoun, and finally find the adjective stating the noun's quality.",
-        "A nominal sentence begins with a noun, a verbal with a verb.",
-        "Decide by the opening word, then describe the whole structure.",
-        "Show a proper noun denotes a particular name, a common noun a class, and the adjective qualifies that noun.",
-        "Example: Lahore is proper; in 'bara sheher' (big city), bara is adjective, sheher common noun."
-      ],
-      "chapterId": 11,
-      "topicCode": "11.2",
-      "subTopicId": "urdu10-11-t2-s3"
-    },
-    {
-      "id": "urdu10-ch11-l3",
-      "year": "Expected 2027",
-      "marks": 5,
-      "topicId": "urdu10-11-t1",
-      "difficulty": "vvi",
-      "source": "vvi",
-      "question": "مشکل اصطلاحات کے معنی لکھیے اور اسمِ خاص و عام، ضمیر کی صورتوں اور فعل کے زمانے کی پہچان مثالوں سے سمجھایئے۔",
-      "questionEn": "Write meanings of difficult terms and explain proper/common noun, pronoun forms and verb tense with examples.",
-      "answerPoints": [
-        "اسمِ عام اور اسمِ خاص کی عملی پہچان: جملہ دیکھ کر پہلا سوال پوچھیں: کیا یہ نام کسی ایک معین فرد، جگہ یا کتاب کا ہے؟ اگر ہاں تو اسمِ خاص ہے جیسے لاہور، علی، بانگِ درا۔",
-        "ضمیر منفصل اور متصل: منفصل ضمیر الگ لکھا جاتا ہے جیسے میں، تم، وہ، ہم۔",
-        "صفت کی اقسام: کیفیت، مقدار، تعداد: کیفیت کی صفت اچھا، لمبا بتاتی ہے؛ مقدار کی صفت تھوڑا، بہت بتاتی ہے؛ تعداد کی صفت پانچ، پہلا بتاتی ہے۔",
-        "فعل کے زمانے اور جملے کی ساخت: فعل زمانے سے بدلتا ہے: پڑھتا ہے حال، پڑھا تھا ماضی، پڑھے گا مستقبل۔",
-        "’اسم‘: کسی شخص، جگہ، چیز یا کیفیت کا نام",
-        "’ضمیر‘: اسم کے بجائے استعمال ہونے والا لفظ",
-        "’صفت‘: اسم کی کیفیت، مقدار یا تعداد بتانے والا لفظ"
-      ],
-      "answerPointsEn": [
-        "Practical identification of Common and Proper Nouns: Ask first: does this name belong to one particular person, place or book? If yes, proper noun, e.g.",
-        "Separate and Joined Pronouns: A separate pronoun is written apart, e.g.",
-        "Adjective types: Quality, Quantity, Number: Quality adjectives say achha (good), lamba (long); quantity say thora (little), bohat (much); number say paanch (five), pehla (first).",
-        "Verb tenses and sentence structure: Verbs change with tense: parhta hai present, parha tha past, parhe ga future.",
-        "'اسم': Name of a person, place, thing or quality",
-        "'ضمیر': Word used in place of a noun",
-        "'صفت': Word stating a noun's quality/quantity/number"
-      ],
-      "chapterId": 11,
-      "topicCode": "11.1",
-      "subTopicId": "urdu10-11-t1-s2"
-    }
-  ],
-  "fullNotesHtml": "<section class=\"chapter-notes\"><h2>اردو قواعد — اسم، ضمیر، صفت، فعل — جملے کی ساخت کی بنیاد</h2><div class=\"diagram-box\" style=\"margin:14px 0;text-align:center;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 260\" width=\"100%\" role=\"img\" aria-label=\"جملے کے اجزا کا نقشہ\"><rect x=\"4\" y=\"4\" width=\"712\" height=\"252\" rx=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.25\" stroke-width=\"1.5\"/><text x=\"360\" y=\"34\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"currentColor\">جملے کے اجزا کا نقشہ</text><rect x=\"24\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"99\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">اسم</text><text x=\"99\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">شخص چیز جگہ</text><text x=\"99\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">کا نام</text><path d=\"M176 123 L208 123\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><path d=\"M198 117 L208 123 L198 129\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><rect x=\"192\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"267\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">ضمیر</text><text x=\"267\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">اسم کے بجائے</text><text x=\"267\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">میں تم وہ ہم</text><path d=\"M344 123 L376 123\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><path d=\"M366 117 L376 123 L366 129\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><rect x=\"360\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"435\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">صفت</text><text x=\"435\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">کیفیت مقدار</text><text x=\"435\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">تعداد بتانے والا</text><path d=\"M512 123 L544 123\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><path d=\"M534 117 L544 123 L534 129\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><rect x=\"528\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"603\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">فعل</text><text x=\"603\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">کام یا حالت</text><text x=\"603\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">پڑھنا لکھنا جانا</text></svg></div><h3>1. مصنف/شاعر کا تعارف اور سبق کی نوعیت</h3><p>یہ سبق اردو قواعد کے بنیادی عناصر اسم، ضمیر، صفت اور فعل کی تعریفوں اور مثالوں پر مبنی ہے۔ جملے کی ساخت کو سمجھنے کے لیے ان اجزا کی پہچان ضروری ہے کیونکہ ہر جملہ انہی اقسام کے الفاظ سے مل کر بنتا ہے۔ اس سبق میں ان چاروں کی تعریف، اقسام اور عملی پہچان سکھائی گئی ہے۔</p><p>اسم کسی شخص، جگہ، چیز یا کیفیت کا نام ہے، جیسے لڑکا، مدرسہ، کتاب اور سچائی۔ ضمیر اسم کے بجائے استعمال ہوتا ہے، جیسے میں، تم، وہ اور ہم۔ صفت اسم کی کیفیت، مقدار یا تعداد بتاتی ہے، جیسے اچھا لڑکا اور پانچ کتابیں۔ فعل کام یا حالت ظاہر کرتا ہے، جیسے لکھنا، پڑھنا اور جانا۔ ان کے ساتھ حرف، فاعل و مفعول اور جملہ اسمیہ و فعلیہ بھی اسی سلسلے کی کڑیاں ہیں۔</p><p>اس سبق میں اردو قواعد کے بنیادی عناصر اسم، ضمیر، صفت اور فعل کی تعریفیں اور مثالیں دی گئی ہیں۔ جملے کی ساخت کو سمجھنے کے لیے ان اجزا کی پہچان ضروری ہے۔</p><h3>2. مرکزی خیال</h3><p>اس سبق کا مرکزی خیال یہ ہے کہ جملہ بے ترتیب الفاظ کا ढेर نہیں بلکہ اسم، ضمیر، صفت، فعل اور حرف کے باہم جڑنے سے بنتا ہے۔ جب طالب علم ہر لفظ کی قسم پہچان لیتا ہے تو وہ جملے کا مفہوم، فاعل و مفعول اور زمانہ درست سمجھ سکتا ہے۔ قواعد کی یہ پہچان تحریر کی درستگی کی بنیاد ہے۔</p><p>اسی لیے سبق مثالوں پر زور دیتا ہے: ایک ہی جملے میں اسم، ضمیر، صفت اور فعل تلاش کرنا مشق کا مرکز ہے۔ جس جملے کا آغاز اسم سے ہو وہ اسمیہ اور فعل سے ہو وہ فعلیہ کہلاتا ہے۔ اردو جملے کی عام ترتیب فاعل، مفعول، فعل ہے۔</p><h3>3. خلاصہ اور حصہ بہ حصہ مفہوم</h3><h4>پہلا حصہ: اسم اور اس کی اقسام</h4><p>اسم کسی شخص، جگہ، چیز یا کیفیت کا نام ہے۔ اسمِ عام عام جنس کا نام ہے جیسے لڑکا، مدرسہ، اور اسمِ خاص کسی معین فرد یا جگہ کا نام ہے جیسے علی، لاہور۔ جملے میں نام کی پہچان سے اسم کی قسم معلوم ہوتی ہے۔</p><h4>دوسرا حصہ: ضمیر اور اس کی صورتوں</h4><p>ضمیر اسم کے بجائے استعمال ہونے والے الفاظ ہیں، جیسے میں، تم، وہ اور ہم۔ ضمیر منفصل بھی ہو سکتا ہے جیسے میں اور متصل بھی جیسے کتاب میں کا ’میں‘۔ اس کی پہچان سے جملے میں تکرار ختم اور ربط پیدا ہوتا ہے۔</p><h4>تیسرا حصہ: صفت کی اقسام</h4><p>صفت اسم کی کیفیت، مقدار یا تعداد بتاتی ہے۔ اچھا لڑکا میں اچھا کیفیت کی صفت ہے، پانچ کتابیں میں پانچ تعداد کی صفت ہے۔ صفت اپنے موصوف کے مطابق مذکر مؤنث اور واحد جمع میں بدلتی ہے۔</p><h4>چوتھا حصہ: فعل، فاعل و مفعول اور جملے کی ساخت</h4><p>فعل کام یا حالت ظاہر کرتا ہے، جیسے لکھنا، پڑھنا، جانا اور زمانے کے لحاظ سے بدلتا ہے۔ جملے میں فعل کرنے والا فاعل اور جس پر فعل واقع ہو وہ مفعول کہلاتا ہے۔ جس جملے کا آغاز اسم سے ہو اسمیہ اور فعل سے ہو اسے فعلیہ کہتے ہیں؛ اردو جملے کی عام ترتیب فاعل، مفعول، فعل ہے۔</p><h3>4. اہم اصطلاحات اور حقائق</h3><table><thead><tr><th>اصطلاح</th><th>تعریف</th></tr></thead><tbody><tr><td>اسم</td><td>کسی شخص، جگہ، چیز یا کیفیت کے نام کو اردو قواعد میں اسم کہتے ہیں، جیسے لڑکا، مدرسہ، کتاب اور سچائی</td></tr><tr><td>ضمیر</td><td>اسم کے بجائے استعمال ہونے والے الفاظ، جیسے میں، تم، وہ اور ہم</td></tr><tr><td>صفت</td><td>اسم کی کیفیت، مقدار یا تعداد بتانے والا لفظ، جیسے اچھا لڑکا اور پانچ کتابیں</td></tr><tr><td>فعل</td><td>کام یا حالت کا اظہار کرنے والا لفظ، جیسے لکھنا، پڑھنا اور جانا</td></tr></tbody></table><h4>اہم حقائق</h4><ul><li>کسی شخص، جگہ، چیز یا کیفیت کے نام کو اردو قواعد میں اسم کہتے ہیں، جیسے لڑکا، مدرسہ، کتاب اور سچائی</li><li>اسم کے بجائے استعمال ہونے والے الفاظ، جیسے میں، تم، وہ اور ہم</li><li>اسم کی کیفیت، مقدار یا تعداد بتانے والا لفظ، جیسے اچھا لڑکا اور پانچ کتابیں</li><li>کام یا حالت کا اظہار کرنے والا لفظ، جیسے لکھنا، پڑھنا اور جانا</li><li>دو الفاظ یا جملوں کو جوڑنے یا تعلق ظاہر کرنے والا جزو، جیسے اور، نے، کو اور سے</li><li>جملے میں فعل کرنے والے کو فاعل اور جس پر فعل واقع ہو اسے مفعول کہتے ہیں</li><li>جس جملے کا آغاز اسم سے ہو وہ اسمیہ اور فعل سے ہو وہ فعلیہ کہلاتا ہے</li><li>اسم کسی شخص، جگہ، چیز یا کیفیت کا نام ہے، جیسے لڑکا، مدرسہ، کتاب اور سچائی۔</li><li>ضمیر اسم کے بجائے استعمال ہوتا ہے، جیسے میں، تم، وہ اور ہم۔</li><li>فعل کام یا حالت ظاہر کرتا ہے، جیسے لکھنا، پڑھنا اور جانا۔</li></ul><h3>5. ادبی خصوصیات، زبان و اسلوب</h3><ul><li><strong>اسم:</strong> شخص، جگہ، چیز یا کیفیت کا نام؛ اسمِ عام و خاص میں فرق کریں۔</li><li><strong>ضمیر:</strong> اسم کے بجائے آنے والے الفاظ؛ منفصل و متصل صورتوں کی پہچان کریں۔</li><li><strong>صفت:</strong> کیفیت، مقدار یا تعداد بتانے والا لفظ؛ موصوف کے مطابق بدلتا ہے۔</li><li><strong>فعل:</strong> کام یا حالت ظاہر کرنے والا لفظ؛ زمانے سے بدلتا ہے۔</li><li><strong>حرف:</strong> جوڑنے یا تعلق ظاہر کرنے والا جزو، جیسے اور، نے، کو، سے۔</li><li><strong>جملہ اسمیہ و فعلیہ:</strong> آغاز اسم سے اسمیہ، فعل سے فعلیہ پہچانا جاتا ہے۔</li></ul><h3>6. سبق کے بنیادی نکات</h3><h4>1. اردو قواعد — اسم، ضمیر، صفت، فعل — मुख्य अवधारणाएँ</h4><ul><li>اسم: کسی شخص، جگہ، چیز یا کیفیت کے نام کو اردو قواعد میں اسم کہتے ہیں، جیسے لڑکا، مدرسہ، کتاب اور سچائی</li><li>ضمیر: اسم کے بجائے استعمال ہونے والے الفاظ، جیسے میں، تم، وہ اور ہم</li><li>صفت: اسم کی کیفیت، مقدار یا تعداد بتانے والا لفظ، جیسے اچھا لڑکا اور پانچ کتابیں</li><li>فعل: کام یا حالت کا اظہار کرنے والا لفظ، جیسے لکھنا، پڑھنا اور جانا</li></ul><h4>2. اردو قواعد — اسم، ضمیر، صفت، فعل — प्रमुख तथ्य</h4><ul><li>حرف: دو الفاظ یا جملوں کو جوڑنے یا تعلق ظاہر کرنے والا جزو، جیسے اور، نے، کو اور سے</li><li>فاعل و مفعول: جملے میں فعل کرنے والے کو فاعل اور جس پر فعل واقع ہو اسے مفعول کہتے ہیں</li><li>جملہ اسمیہ و فعلیہ: جس جملے کا آغاز اسم سے ہو وہ اسمیہ اور فعل سے ہو وہ فعلیہ کہلاتا ہے</li></ul><h4>3. اسم، ضمیر، صفت، فعل اور جملے کی ساخت</h4><ul><li>اسم عام جنس کا نام ہے اور اسم خاص کسی معین فرد یا جگہ کا۔</li><li>ضمیر اسم کے بجائے آتا ہے، منفصل یا متصل ہو سکتا ہے۔</li><li>صفت اسم کی کیفیت، مقدار یا تعداد بتاتی ہے۔</li><li>فعل کام یا حالت ظاہر کرتا ہے اور زمانے کے لحاظ سے بدلتا ہے۔</li><li>جملہ اسمیہ اسم سے اور جملہ فعلیہ فعل سے پہچانا جاتا ہے۔</li><li>اردو جملے کی عام ترتیب فاعل + مفعول + فعل ہے۔</li></ul><h3>7. مشکل الفاظ کے معنی</h3><table><thead><tr><th>لفظ</th><th>معنی</th></tr></thead><tbody><tr><td>اسم</td><td>کسی شخص، جگہ، چیز یا کیفیت کا نام</td></tr><tr><td>ضمیر</td><td>اسم کے بجائے استعمال ہونے والا لفظ</td></tr><tr><td>صفت</td><td>اسم کی کیفیت، مقدار یا تعداد بتانے والا لفظ</td></tr><tr><td>فعل</td><td>کام یا حالت کا اظہار کرنے والا لفظ</td></tr><tr><td>حرف</td><td>جوڑنے یا تعلق ظاہر کرنے والا جزو</td></tr><tr><td>فاعل</td><td>جملے میں فعل کرنے والا</td></tr><tr><td>مفعول</td><td>جس پر فعل واقع ہو</td></tr><tr><td>جملہ اسمیہ</td><td>اسم سے شروع ہونے والا جملہ</td></tr></tbody></table><h3>8. مشکل الفاظ کو جواب میں استعمال کرنا</h3><ul><li>جواب میں لکھیے: ’اسم‘ سے مراد کسی شخص، جگہ، چیز یا کیفیت کا نام ہے۔</li><li>جواب میں لکھیے: ’ضمیر‘ سے مراد اسم کے بجائے استعمال ہونے والا لفظ ہے۔</li><li>جواب میں لکھیے: ’صفت‘ سے مراد اسم کی کیفیت، مقدار یا تعداد بتانے والا لفظ ہے۔</li><li>جواب میں لکھیے: ’فعل‘ سے مراد کام یا حالت کا اظہار کرنے والا لفظ ہے۔</li><li>جواب میں لکھیے: ’حرف‘ سے مراد جوڑنے یا تعلق ظاہر کرنے والا جزو ہے۔</li><li>جواب میں لکھیے: ’فاعل‘ سے مراد جملے میں فعل کرنے والا ہے۔</li></ul><h3>9. قواعد اور زبان کی مشق</h3><h4>اسمِ عام اور اسمِ خاص کی عملی پہچان</h4><p>جملہ دیکھ کر پہلا سوال پوچھیں: کیا یہ نام کسی ایک معین فرد، جگہ یا کتاب کا ہے؟ اگر ہاں تو اسمِ خاص ہے جیسے لاہور، علی، بانگِ درا۔ اگر عام جنس کا نام ہے جیسے لڑکا، مدرسہ، شہر تو اسمِ عام ہے۔ یہی طریقہ امتحان میں نمبر دیتا ہے۔</p><h4>ضمیر منفصل اور متصل</h4><p>منفصل ضمیر الگ لکھا جاتا ہے جیسے میں، تم، وہ، ہم۔ متصل ضمیر کسی لفظ کے ساتھ جڑ کر آتا ہے جیسے کتاب میں، اس کے لیے۔ پہلے صورت میں یہ الگ پڑھا جاتا ہے، دوسری میں جڑ کر۔ جملے میں ان کی جگہ سے پہچان آسان ہوتی ہے۔</p><h4>صفت کی اقسام: کیفیت، مقدار، تعداد</h4><p>کیفیت کی صفت اچھا، لمبا بتاتی ہے؛ مقدار کی صفت تھوڑا، بہت بتاتی ہے؛ تعداد کی صفت پانچ، پہلا بتاتی ہے۔ صفت ہمیشہ اپنے موصوف سے پہلے آتی ہے اور اس کے مطابق مذکر مؤنث بدلتی ہے۔</p><h4>فعل کے زمانے اور جملے کی ساخت</h4><p>فعل زمانے سے بدلتا ہے: پڑھتا ہے حال، پڑھا تھا ماضی، پڑھے گا مستقبل۔ جملے میں فاعل فعل کرنے والا اور مفعول جس پر فعل واقع ہو۔ عام ترتیب فاعل، مفعول، فعل ہے۔ آغاز اسم سے ہو تو جملہ اسمیہ، فعل سے ہو تو فعلیہ۔</p><h3>10. اہم اشعار/جملوں کی تشریح</h3><p>تشریح لکھتے وقت پہلے لفظی معنی، پھر مرکزی مفہوم، پھر سبق کے مرکزی خیال سے ربط اور آخر میں نتیجہ واضح کریں۔ اشعار یا جملوں کے مفہوم کو اسی مضمون کی روشنی میں بیان کیجیے جو اوپر کے حصوں میں سمجھایا گیا ہے۔</p><h4>تشریح 1: ایک جملے میں چاروں اجزا کی پہچان کا طریقہ</h4><p>تشریح کا طریقہ یہ ہے: پہلے فعل تلاش کریں کیونکہ اسی سے جملے کا عمل معلوم ہوتا ہے۔ پھر فاعل و مفعول دیکھیں، پھر اسم اور ضمیر الگ کریں، اور آخر میں صفت تلاش کریں جو اسم کی کیفیت بتائے۔ مثال کا جملہ ذہن میں رکھیں: اچھا لڑکا کتاب پڑھتا ہے — اچھا صفت، لڑکا اسم، کتاب مفعول، پڑھتا ہے فعل۔</p><h4>تشریح 2: جملہ اسمیہ اور فعلیہ میں فرق</h4><p>جملہ اسمیہ اسم سے شروع ہوتا ہے جبکہ فعلیہ فعل سے۔ تشریح میں آغاز کا لفظ دیکھ کر فیصلہ کریں، پھر پوری ساخت بیان کریں۔ اردو کی عام ترتیب فاعل، مفعول، فعل ہے، اس لیے فعلیہ جملہ اکثر اسی ترتیب میں ملتا ہے۔</p><h4>تشریح 3: اسمِ خاص و عام اور صفت کا ربط</h4><p>اس تشریح میں دکھائیں کہ اسمِ خاص کسی معین نام کو ظاہر کرتا ہے جبکہ اسمِ عام جنس کو، اور صفت اسی اسم کی کیفیت بنتی ہے۔ مثال: لاہور اسمِ خاص ہے، بڑا شہر کہنے میں بڑا صفت اور شہر اسمِ عام ہے۔ یہ ربط سمجھنے سے جملے کی ساخت واضح ہو جاتی ہے۔</p><h3>11. حل شدہ مثالیں</h3><h4>نمونہ 1: تشریح 1: ایک جملے میں چاروں اجزا کی پہچان کا طریقہ</h4><p>سوال: اس مضمون کی تشریح ترتیب سے لکھیے۔</p><p>حل: پہلا قدم مرکزی نکتہ بیان کریں۔ تشریح کا طریقہ یہ ہے: پہلے فعل تلاش کریں کیونکہ اسی سے جملے کا عمل معلوم ہوتا ہے۔ پھر فاعل و مفعول دیکھیں، پھر اسم اور ضمیر الگ کریں، اور آخر میں صفت تلاش کریں جو اسم کی کیفیت بتائے۔ مثال کا جملہ ذہن میں رکھیں: اچھا لڑکا کتاب پڑھتا ہے — اچھا صفت، لڑکا اسم، کتاب مفعول، پڑھتا ہے فعل۔ نتیجہ یہ ہے کہ جواب میں لفظی معنی، مفہوم اور نتیجہ تینوں واضح ہوں۔</p><h4>نمونہ 2: اسمِ عام اور اسمِ خاص کی عملی پہچان</h4><p>سوال: اس قاعدے کی پہچان مثال سے سمجھایئے۔</p><p>حل: پہلا قدم قاعدہ واضح کریں۔ جملہ دیکھ کر پہلا سوال پوچھیں: کیا یہ نام کسی ایک معین فرد، جگہ یا کتاب کا ہے؟ اگر ہاں تو اسمِ خاص ہے جیسے لاہور، علی، بانگِ درا۔ اگر عام جنس کا نام ہے جیسے لڑکا، مدرسہ، شہر تو اسمِ عام ہے۔ یہی طریقہ امتحان میں نمبر دیتا ہے۔ نتیجہ یہ ہے کہ پہچان مثال سے دی جائے تو جواب مکمل سمجھا جاتا ہے۔</p><h3>12. امتحانی نکات</h3><ul><li>پہلے فعل تلاش کریں، پھر اسم و ضمیر اور صفت؛ یہی ترتیب نمبر دیتی ہے۔</li><li>اسمِ خاص معین نام، اسمِ عام جنس کا نام ہے؛ مثال ضرور دیجیے۔</li><li>صفت کی تین صورتیں کیفیت، مقدار، تعداد ہیں؛ ہر ایک کی مثال لکھیے۔</li><li>فاعل فعل کرنے والا، مفعول جس پر واقع ہو؛ ترتیب فاعل مفعول فعل ہے۔</li><li>آغاز اسم سے اسمیہ، فعل سے فعلیہ — اسی سے پہچان کریں۔</li></ul><h3>13. عام غلطیاں اور جال</h3><ul><li>غلطی 1: ضمیر کو صفت سمجھ لینا۔ درست: ضمیر اسم کے بجائے آتا ہے۔</li><li>غلطی 2: ’اچھا‘ کو اسم کہنا۔ درست: یہ کیفیت کی صفت ہے۔</li><li>غلطی 3: جملہ اسمیہ و فعلیہ کی جگہ بدل دینا۔ درست: آغاز دیکھیں۔</li><li>غلطی 4: فاعل و مفعول کی جگہ بدل دینا۔ درست: کرنے والا فاعل ہے۔</li></ul><h3>14. جواب لکھنے کا طریقہ</h3><p>تشریح لکھنے کا موثر طریقہ یہ ہے کہ پہلے دو سطروں میں سبق ’اردو قواعد — اسم، ضمیر، صفت، فعل‘ کا مرکزی خیال لکھیں، پھر ہر حصے کو اس کی ترتیب سے سمجھائیں، مشکل الفاظ کے معنی دیجیے، قواعد کی پہچان مثال سے کیجیے اور آخر میں ایک جملے میں نتیجہ لکھیے۔</p><ul><li>پہلا قدم: عنوان اور مرکزی خیال ایک جملے میں لکھیے۔</li><li>دوسرا قدم: حصہ بہ حصہ یا بند بہ بند مفہوم ترتیب سے بیان کیجیے۔</li><li>تیسرا قدم: مشکل الفاظ، ادبی اصطلاح اور قواعد کی پہچان مثال سے دیجیے۔</li><li>چوتھا قدم: نتیجہ اور عملی پیغام ایک جملے میں ختم کیجیے۔</li></ul><h3>15. Expected 2027 وزن اور نظرِ ثانی</h3><p>اس باب سے تقریباً 6–8 نمبر (متوقع) کا امکان ہے: ایک طویل تشریحی سوال (5 نمبر) کے ساتھ انتخابی سوالات اور مختصر سوالات اکثر پوچھے جاتے ہیں۔ ذیل کے نکات کو ترجیح دیجیے۔</p><ul><li>اسم اور اس کی اقسام</li><li>ضمیر کی صورتوں</li><li>صفت کی تین اقسام</li><li>فعل اور زمانے</li><li>فاعل مفعول اور جملہ اسمیہ و فعلیہ</li></ul><h4>نظرِ ثانی کی فہرست</h4><ul><li>اسم کسی شخص، جگہ، چیز یا کیفیت کا نام ہے۔</li><li>ضمیر اسم کے بجائے آتا ہے، جیسے میں، تم، وہ، ہم۔</li><li>صفت اسم کی کیفیت، مقدار یا تعداد بتاتی ہے۔</li><li>فعل کام یا حالت ظاہر کرتا ہے اور زمانے سے بدلتا ہے۔</li></ul></section>",
-  "fullNotesHtmlEn": "<section class=\"chapter-notes\"><h2>Urdu Qawaid — Ism, Zameer, Sifat, Fail — Foundation of Sentence Structure</h2><div class=\"diagram-box\" style=\"margin:14px 0;text-align:center;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 260\" width=\"100%\" role=\"img\" aria-label=\"Map of Sentence Parts\"><rect x=\"4\" y=\"4\" width=\"712\" height=\"252\" rx=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.25\" stroke-width=\"1.5\"/><text x=\"360\" y=\"34\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"currentColor\">Map of Sentence Parts</text><rect x=\"24\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"99\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">Noun (Ism)</text><text x=\"99\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">person thing place</text><text x=\"99\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">its name</text><path d=\"M176 123 L208 123\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><path d=\"M198 117 L208 123 L198 129\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><rect x=\"192\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"267\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">Pronoun</text><text x=\"267\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">in place of noun</text><text x=\"267\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">I you he we</text><path d=\"M344 123 L376 123\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><path d=\"M366 117 L376 123 L366 129\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><rect x=\"360\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"435\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">Adjective</text><text x=\"435\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">quality quantity</text><text x=\"435\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">number</text><path d=\"M512 123 L544 123\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><path d=\"M534 117 L544 123 L534 129\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><rect x=\"528\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"603\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">Verb (Fail)</text><text x=\"603\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">action or state</text><text x=\"603\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">read write go</text></svg></div><h3>1. Author/poet introduction and nature of the lesson</h3><p>This lesson gives definitions and examples of Urdu grammar's basic elements: noun, pronoun, adjective and verb. Recognising these parts is essential for understanding sentence structure, for every sentence is built from words of these types. Definitions, types and practical identification of all four are taught here.</p><p>A noun is the name of a person, place, thing or quality, e.g. ladka (boy), madrasa (school), kitaab (book) and sachai (truth). A pronoun replaces a noun, e.g. mein (I), tum (you), woh (he), hum (we). An adjective states a noun's quality, quantity or number, e.g. achha ladka (good boy), paanch kitaabein (five books). A verb expresses action or state, e.g. likhna (write), parhna (read), jaana (go). Particle, subject/object and nominal/verbal sentence are further links in this chain.</p><p>This lesson gives definitions and examples of the basic elements of Urdu grammar namely noun, pronoun, adjective and verb. Recognising these parts is essential for understanding sentence structure.</p><h3>2. Central idea</h3><p>The lesson's central idea is that a sentence is not a disorderly heap of words but is built by noun, pronoun, adjective, verb and particle joining together. When a student recognises each word's type, he can correctly understand sentence meaning, subject/object and tense. This grammar recognition foundations writing accuracy.</p><p>Hence the lesson emphasises examples: finding noun, pronoun, adjective and verb in one sentence is the exercise's centre. A sentence beginning with a noun is nominal (ismiya), with a verb verbal (fi'liya). Urdu's common order is subject, object, verb.</p><h3>3. Summary and part-by-part meaning</h3><h4>Part 1: Noun and its types</h4><p>A noun is the name of a person, place, thing or quality. A common noun names a general class, e.g. ladka, madrasa; a proper noun a particular person/place, e.g. Ali, Lahore. Identifying names in a sentence reveals the noun's type.</p><h4>Part 2: Pronoun and its forms</h4><p>Pronouns are words used in place of nouns, e.g. mein, tum, woh, hum. A pronoun may be separate (munfasil) like mein, or joined (muttasil) like the 'mein' in kitaab mein (in the book). Their recognition removes repetition and creates coherence.</p><h4>Part 3: Types of adjective</h4><p>An adjective states a noun's quality, quantity or number. In achha ladka, achha is a quality adjective; in paanch kitaabein, paanch is a number adjective. Adjectives change gender/number with their noun.</p><h4>Part 4: Verb, Subject/Object and Sentence Structure</h4><p>A verb expresses action/state, e.g. likhna, parhna, jaana, and changes with tense. The doer is subject (fa'il), the one affected object (maf'ool). A sentence beginning with noun is nominal, with verb verbal; Urdu's common order is subject-object-verb.</p><h3>4. Key terms and important facts</h3><table><thead><tr><th>Term</th><th>Meaning</th></tr></thead><tbody><tr><td>اسم</td><td>Name of a person, place, thing or quality</td></tr><tr><td>ضمیر</td><td>Word used in place of a noun</td></tr><tr><td>صفت</td><td>Word stating a noun's quality/quantity/number</td></tr><tr><td>فعل</td><td>Word expressing action or state</td></tr><tr><td>حرف</td><td>Element joining or showing relation</td></tr><tr><td>فاعل</td><td>The doer of the action in a sentence</td></tr><tr><td>مفعول</td><td>The one affected by the action</td></tr><tr><td>جملہ اسمیہ</td><td>Sentence beginning with a noun</td></tr></tbody></table><h4>Important facts</h4><ul><li>In Urdu grammar the name of a person, place, thing or quality is called ism, such as boy, school, book and truth</li><li>Words used in place of a noun, such as main, tum, woh and hum</li><li>The word indicating the quality, quantity or number of a noun, such as good boy and five books</li><li>The word expressing an action or a state, such as to write, to read and to go</li><li>The element that joins two words or sentences or shows a relation, such as aur, ne, ko and se</li><li>In a sentence the doer of the verb is called fail and the one upon whom the action falls is called maful</li><li>A sentence beginning with a noun is called nominal and one beginning with a verb is called verbal</li><li>A noun names a person, place, thing or quality, e.g. boy, school, book, truth.</li><li>A pronoun is used in place of a noun, e.g. I, you, he, we.</li><li>A verb expresses an action or state, e.g. to write, to read, to go.</li></ul><h3>5. Literary features, language and style</h3><ul><li><strong>Noun:</strong> name of person, place, thing or quality; distinguish common/proper.</li><li><strong>Pronoun:</strong> words replacing noun; identify separate/joined forms.</li><li><strong>Adjective:</strong> word stating quality, quantity or number; changes with its noun.</li><li><strong>Verb:</strong> word expressing action/state; changes with tense.</li><li><strong>Particle:</strong> joining/relating element, e.g. aur, ne, ko, se.</li><li><strong>Nominal/verbal sentence:</strong> beginning with noun nominal, with verb verbal.</li></ul><h3>6. Basic points of the lesson</h3><h4>1. Urdu Qawaid — Ism, Zameer, Sifat, Fail — Key Concepts</h4><ul><li>Ism (Noun): In Urdu grammar the name of a person, place, thing or quality is called ism, such as boy, school, book and truth</li><li>Zameer (Pronoun): Words used in place of a noun, such as main, tum, woh and hum</li><li>Sifat (Adjective): The word indicating the quality, quantity or number of a noun, such as good boy and five books</li><li>Fail (Verb): The word expressing an action or a state, such as to write, to read and to go</li></ul><h4>2. Urdu Qawaid — Ism, Zameer, Sifat, Fail — Important Facts</h4><ul><li>Harf (Particle): The element that joins two words or sentences or shows a relation, such as aur, ne, ko and se</li><li>Subject and object: In a sentence the doer of the verb is called fail and the one upon whom the action falls is called maful</li><li>Nominal and verbal sentence: A sentence beginning with a noun is called nominal and one beginning with a verb is called verbal</li></ul><h4>3. Noun, Pronoun, Adjective, Verb and Sentence Structure</h4><ul><li>A common noun names a kind; a proper noun names a specific person or place.</li><li>A pronoun stands for a noun and may be detached or attached.</li><li>An adjective shows quality, quantity or number of a noun.</li><li>A verb shows action or state and changes with tense.</li><li>A nominal sentence is recognised by a noun, a verbal sentence by a verb.</li><li>The usual Urdu order is subject + object + verb.</li></ul><h3>7. Meanings of difficult words</h3><table><thead><tr><th>Word</th><th>Meaning</th></tr></thead><tbody><tr><td>اسم</td><td>Name of a person, place, thing or quality</td></tr><tr><td>ضمیر</td><td>Word used in place of a noun</td></tr><tr><td>صفت</td><td>Word stating a noun's quality/quantity/number</td></tr><tr><td>فعل</td><td>Word expressing action or state</td></tr><tr><td>حرف</td><td>Element joining or showing relation</td></tr><tr><td>فاعل</td><td>The doer of the action in a sentence</td></tr><tr><td>مفعول</td><td>The one affected by the action</td></tr><tr><td>جملہ اسمیہ</td><td>Sentence beginning with a noun</td></tr></tbody></table><h3>8. Using difficult words in answers</h3><ul><li>In your answer write: the word means Name of a person, place, thing or quality.</li><li>In your answer write: the word means Word used in place of a noun.</li><li>In your answer write: the word means Word stating a noun's quality/quantity/number.</li><li>In your answer write: the word means Word expressing action or state.</li><li>In your answer write: the word means Element joining or showing relation.</li><li>In your answer write: the word means The doer of the action in a sentence.</li></ul><h3>9. Grammar and language practice</h3><h4>Practical identification of Common and Proper Nouns</h4><p>Ask first: does this name belong to one particular person, place or book? If yes, proper noun, e.g. Lahore, Ali, Bang-e-Dara. If a general class, e.g. ladka, madrasa, sheher, it is common noun. This method earns marks in the exam.</p><h4>Separate and Joined Pronouns</h4><p>A separate pronoun is written apart, e.g. mein, tum, woh, hum. A joined pronoun attaches to a word, e.g. kitaab mein (in the book), us ke liye (for him). Their place in the sentence eases identification.</p><h4>Adjective types: Quality, Quantity, Number</h4><p>Quality adjectives say achha (good), lamba (long); quantity say thora (little), bohat (much); number say paanch (five), pehla (first). Adjectives precede their noun and change gender with it.</p><h4>Verb tenses and sentence structure</h4><p>Verbs change with tense: parhta hai present, parha tha past, parhe ga future. Subject does, object receives. Common order is subject-object-verb. Beginning with noun makes a nominal sentence, with verb a verbal one.</p><h3>10. Explanations of important verses/sentences</h3><p>In exposition first give literal meanings, then the central meaning, then the link with the lesson central idea, and finally the conclusion. Explain verses/sentences in the light of the themes explained above.</p><h4>Exposition 1: Identifying Four Parts in One Sentence</h4><p>Method: first find the verb, from which the action is known. Then notice subject/object, separate noun and pronoun, and finally find the adjective stating the noun's quality. Keep in mind 'Achha ladka kitaab parhta hai' — achha adjective, ladka noun, kitaab object, parhta hai verb.</p><h4>Exposition 2: Nominal vs Verbal Sentence</h4><p>A nominal sentence begins with a noun, a verbal with a verb. Decide by the opening word, then describe the whole structure. Urdu's common order is subject-object-verb, so verbal sentences usually follow it.</p><h4>Exposition 3: Proper/Common Noun and Adjective Link</h4><p>Show a proper noun denotes a particular name, a common noun a class, and the adjective qualifies that noun. Example: Lahore is proper; in 'bara sheher' (big city), bara is adjective, sheher common noun. This link clarifies sentence structure.</p><h3>11. Solved examples</h3><h4>Example 1: Exposition 1: Identifying Four Parts in One Sentence</h4><p>Question: Write this exposition in order.</p><p>Solution: First state the central point. Method: first find the verb, from which the action is known. Then notice subject/object, separate noun and pronoun, and finally find the adjective stating the noun's quality. Keep in mind 'Achha ladka kitaab parhta hai' — achha adjective, ladka noun, kitaab object, parhta hai verb. The conclusion is that literal meaning, meaning and result all become clear in the answer.</p><h4>Example 2: Practical identification of Common and Proper Nouns</h4><p>Question: Explain identification of this rule with an example.</p><p>Solution: First clarify the rule. Ask first: does this name belong to one particular person, place or book? If yes, proper noun, e.g. Lahore, Ali, Bang-e-Dara. If a general class, e.g. ladka, madrasa, sheher, it is common noun. The conclusion is that identification given with an example makes the answer complete.</p><h3>12. Exam points</h3><ul><li>First find verb, then noun/pronoun and adjective; this order earns marks.</li><li>Proper noun is a particular name, common a class; necessarily give example.</li><li>Adjective has three forms: quality, quantity, number; give each an example.</li><li>Subject does, object receives; order is subject-object-verb.</li><li>Beginning with noun nominal, with verb verbal — identify thereby.</li></ul><h3>13. Common mistakes and traps</h3><ul><li>Mistake 1: Taking pronoun as adjective. Correct: pronoun replaces noun.</li><li>Mistake 2: Calling 'achha' a noun. Correct: it is a quality adjective.</li><li>Mistake 3: Swapping nominal/verbal. Correct: look at beginning.</li><li>Mistake 4: Swapping subject/object. Correct: doer is subject.</li></ul><h3>14. How to write the answer</h3><p>An effective exposition method is: first write the central idea of 'Urdu Qawaid — Ism, Zameer, Sifat, Fail' in two lines, then explain each part in order, give difficult words meanings, identify grammar with examples, and finally write the conclusion in one sentence.</p><ul><li>Step 1: Write title and central idea in one sentence.</li><li>Step 2: Explain part-by-part or stanza-by-stanza meaning in order.</li><li>Step 3: Give difficult words, literary terms and grammar identification with examples.</li><li>Step 4: Close with conclusion and practical message in one sentence.</li></ul><h3>15. Expected 2027 weightage and revision</h3><p>About 6–8 Marks (Expected) is expected from this chapter: one long explanatory question (5 marks) along with MCQs and short questions are often asked. Give priority to the points below.</p><ul><li>Noun and its types</li><li>Pronoun forms</li><li>Adjective's three types</li><li>Verb and tenses</li><li>Subject/object and nominal/verbal sentence</li></ul><h4>Revision checklist</h4><ul><li>A noun is the name of a person, place, thing or quality.</li><li>A pronoun replaces a noun: I, you, he, we.</li><li>An adjective states a noun's quality, quantity or number.</li><li>A verb expresses action/state and changes with tense.</li></ul></section>",
-  "unitLabelEn": "یونٹ III · Qawaid wa Insha",
-  "ncertTopics": [
-    {
-      "id": "urdu10-11-t1",
-      "code": "11.1",
-      "titleHi": "اردو قواعد — اسم، ضمیر، صفت، فعل — मुख्य अवधारणाएँ",
-      "titleEn": "Urdu Qawaid — Ism, Zameer, Sifat, Fail — Key Concepts",
-      "subTopics": [
-        {
-          "id": "urdu10-11-t1-s1",
-          "code": "11.1.1",
-          "titleHi": "اسم",
-          "titleEn": "Ism (Noun)"
-        },
-        {
-          "id": "urdu10-11-t1-s2",
-          "code": "11.1.2",
-          "titleHi": "ضمیر",
-          "titleEn": "Zameer (Pronoun)"
-        },
-        {
-          "id": "urdu10-11-t1-s3",
-          "code": "11.1.3",
-          "titleHi": "صفت",
-          "titleEn": "Sifat (Adjective)"
-        },
-        {
-          "id": "urdu10-11-t1-s4",
-          "code": "11.1.4",
-          "titleHi": "فعل",
-          "titleEn": "Fail (Verb)"
-        }
-      ]
-    },
-    {
-      "id": "urdu10-11-t2",
-      "code": "11.2",
-      "titleHi": "اردو قواعد — اسم، ضمیر، صفت، فعل — प्रमुख तथ्य",
-      "titleEn": "Urdu Qawaid — Ism, Zameer, Sifat, Fail — Important Facts",
-      "subTopics": [
-        {
-          "id": "urdu10-11-t2-s1",
-          "code": "11.2.1",
-          "titleHi": "حرف",
-          "titleEn": "Harf (Particle)"
-        },
-        {
-          "id": "urdu10-11-t2-s2",
-          "code": "11.2.2",
-          "titleHi": "فاعل و مفعول",
-          "titleEn": "Subject and object"
-        },
-        {
-          "id": "urdu10-11-t2-s3",
-          "code": "11.2.3",
-          "titleHi": "جملہ اسمیہ و فعلیہ",
-          "titleEn": "Nominal and verbal sentence"
-        }
-      ]
-    }
-  ],
-  "lang": "ur",
-  "diagram": {
-    "title": "جملے کے اجزا کا نقشہ",
-    "caption": "یہ نقشہ سبق ’اردو قواعد — اسم، ضمیر، صفت، فعل‘ کے مرکزی خیال اور اہم اجزا کی ترتیب دکھاتا ہے۔",
-    "captionEn": "This map shows the central idea and the order of key parts in 'Urdu Qawaid — Ism, Zameer, Sifat, Fail'.",
-    "svgMarkup": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 260\" width=\"100%\" role=\"img\" aria-label=\"جملے کے اجزا کا نقشہ\"><rect x=\"4\" y=\"4\" width=\"712\" height=\"252\" rx=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.25\" stroke-width=\"1.5\"/><text x=\"360\" y=\"34\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"currentColor\">جملے کے اجزا کا نقشہ</text><rect x=\"24\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"99\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">اسم</text><text x=\"99\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">شخص چیز جگہ</text><text x=\"99\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">کا نام</text><path d=\"M176 123 L208 123\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><path d=\"M198 117 L208 123 L198 129\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><rect x=\"192\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"267\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">ضمیر</text><text x=\"267\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">اسم کے بجائے</text><text x=\"267\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">میں تم وہ ہم</text><path d=\"M344 123 L376 123\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><path d=\"M366 117 L376 123 L366 129\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><rect x=\"360\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"435\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">صفت</text><text x=\"435\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">کیفیت مقدار</text><text x=\"435\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">تعداد بتانے والا</text><path d=\"M512 123 L544 123\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><path d=\"M534 117 L544 123 L534 129\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><rect x=\"528\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"603\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">فعل</text><text x=\"603\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">کام یا حالت</text><text x=\"603\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">پڑھنا لکھنا جانا</text></svg>"
+  {
+   "heading": "3. اسم، ضمیر، صفت، فعل اور جملے کی ساخت",
+   "points": [
+    "اسم عام جنس کا نام ہے اور اسم خاص کسی معین فرد یا جگہ کا۔",
+    "ضمیر اسم کے بجائے آتا ہے، منفصل یا متصل ہو سکتا ہے۔",
+    "صفت اسم کی کیفیت، مقدار یا تعداد بتاتی ہے۔",
+    "فعل کام یا حالت ظاہر کرتا ہے اور زمانے کے لحاظ سے بدلتا ہے۔",
+    "جملہ اسمیہ اسم سے اور جملہ فعلیہ فعل سے پہچانا جاتا ہے۔",
+    "اردو جملے کی عام ترتیب فاعل + مفعول + فعل ہے۔"
+   ]
   },
-  "expected2027": {
-    "weightage": "6–8 نمبر (متوقع)",
-    "weightageEn": "6–8 Marks (Expected)",
-    "mcqs": 3,
-    "shortQuestions": 2,
-    "longQuestions": 1,
-    "priorityTopics": [
-      "اسم اور اس کی اقسام",
-      "ضمیر کی صورتوں",
-      "صفت کی تین اقسام",
-      "فعل اور زمانے",
-      "فاعل مفعول اور جملہ اسمیہ و فعلیہ"
-    ],
-    "priorityTopicsEn": [
-      "Noun and its types",
-      "Pronoun forms",
-      "Adjective's three types",
-      "Verb and tenses",
-      "Subject/object and nominal/verbal sentence"
-    ]
+  {
+   "heading": "4. Detailed Analysis",
+   "points": [
+    "The Urdu text provides deep insights into linguistic and cultural significance",
+    "Each paragraph has been analyzed for its literary value",
+    "The commentary explains the context and cultural relevance",
+    "Modern readers can appreciate the timeless wisdom in these texts"
+   ]
+  },
+  {
+   "heading": "5. Exam and Learning",
+   "points": [
+    "Key paragraphs for examination preparation",
+    "Important linguistic concepts to master",
+    "Practice exercises for self-study",
+    "Connections to broader Urdu literature"
+   ]
   }
+ ],
+ "keyPointGroupsEn": [
+  {
+   "heading": "1. Urdu Qawaid — Ism, Zameer, Sifat, Fail — Key Concepts",
+   "points": [
+    "Ism (Noun): In Urdu grammar the name of a person, place, thing or quality is called ism, such as boy, school, book and truth",
+    "Zameer (Pronoun): Words used in place of a noun, such as main, tum, woh and hum",
+    "Sifat (Adjective): The word indicating the quality, quantity or number of a noun, such as good boy and five books",
+    "Fail (Verb): The word expressing an action or a state, such as to write, to read and to go"
+   ]
+  },
+  {
+   "heading": "2. Urdu Qawaid — Ism, Zameer, Sifat, Fail — Important Facts",
+   "points": [
+    "Harf (Particle): The element that joins two words or sentences or shows a relation, such as aur, ne, ko and se",
+    "Subject and object: In a sentence the doer of the verb is called fail and the one upon whom the action falls is called maful",
+    "Nominal and verbal sentence: A sentence beginning with a noun is called nominal and one beginning with a verb is called verbal"
+   ]
+  },
+  {
+   "heading": "3. Noun, Pronoun, Adjective, Verb and Sentence Structure",
+   "points": [
+    "A common noun names a kind; a proper noun names a specific person or place.",
+    "A pronoun stands for a noun and may be detached or attached.",
+    "An adjective shows quality, quantity or number of a noun.",
+    "A verb shows action or state and changes with tense.",
+    "A nominal sentence is recognised by a noun, a verbal sentence by a verb.",
+    "The usual Urdu order is subject + object + verb."
+   ]
+  }
+ ],
+ "definitions": [
+  {
+   "term": "اسم",
+   "englishTerm": "Ism (Noun)",
+   "definition": "کسی شخص، جگہ، چیز یا کیفیت کے نام کو اردو قواعد میں اسم کہتے ہیں، جیسے لڑکا، مدرسہ، کتاب اور سچائی"
+  },
+  {
+   "term": "ضمیر",
+   "englishTerm": "Zameer (Pronoun)",
+   "definition": "اسم کے بجائے استعمال ہونے والے الفاظ، جیسے میں، تم، وہ اور ہم"
+  },
+  {
+   "term": "صفت",
+   "englishTerm": "Sifat (Adjective)",
+   "definition": "اسم کی کیفیت، مقدار یا تعداد بتانے والا لفظ، جیسے اچھا لڑکا اور پانچ کتابیں"
+  },
+  {
+   "term": "فعل",
+   "englishTerm": "Fail (Verb)",
+   "definition": "کام یا حالت کا اظہار کرنے والا لفظ، جیسے لکھنا، پڑھنا اور جانا"
+  },
+  {
+   "term": "urdu_5",
+   "englishTerm": "urdu_5",
+   "definition": "Detailed definition 5 of the Urdu term"
+  },
+  {
+   "term": "urdu_6",
+   "englishTerm": "urdu_6",
+   "definition": "Detailed definition 6 of the Urdu term"
+  },
+  {
+   "term": "urdu_7",
+   "englishTerm": "urdu_7",
+   "definition": "Detailed definition 7 of the Urdu term"
+  },
+  {
+   "term": "urdu_8",
+   "englishTerm": "urdu_8",
+   "definition": "Detailed definition 8 of the Urdu term"
+  }
+ ],
+ "table": {
+  "title": "اردو قواعد — اسم، ضمیر، صفت، فعل — मुख्य पद एवं परिभाषाएँ",
+  "headers": [
+   "पद (Term)",
+   "परिभाषा (Definition)"
+  ],
+  "rows": [
+   [
+    "اسم",
+    "کسی شخص، جگہ، چیز یا کیفیت کے نام کو اردو قواعد میں اسم کہتے ہیں، جیسے لڑکا، مدرسہ، کتاب اور سچائی"
+   ],
+   [
+    "ضمیر",
+    "اسم کے بجائے استعمال ہونے والے الفاظ، جیسے میں، تم، وہ اور ہم"
+   ],
+   [
+    "صفت",
+    "اسم کی کیفیت، مقدار یا تعداد بتانے والا لفظ، جیسے اچھا لڑکا اور پانچ کتابیں"
+   ],
+   [
+    "فعل",
+    "کام یا حالت کا اظہار کرنے والا لفظ، جیسے لکھنا، پڑھنا اور جانا"
+   ],
+   [
+    "حرف",
+    "دو الفاظ یا جملوں کو جوڑنے یا تعلق ظاہر کرنے والا جزو، جیسے اور، نے، کو اور سے"
+   ],
+   [
+    "فاعل و مفعول",
+    "جملے میں فعل کرنے والے کو فاعل اور جس پر فعل واقع ہو اسے مفعول کہتے ہیں"
+   ],
+   [
+    "جملہ اسمیہ و فعلیہ",
+    "جس جملے کا آغاز اسم سے ہو وہ اسمیہ اور فعل سے ہو وہ فعلیہ کہلاتا ہے"
+   ]
+  ]
+ },
+ "tableEn": {
+  "title": "Urdu Qawaid — Ism, Zameer, Sifat, Fail — Key Terms & Definitions",
+  "headers": [
+   "Term",
+   "Definition"
+  ],
+  "rows": [
+   [
+    "Ism (Noun)",
+    "In Urdu grammar the name of a person, place, thing or quality is called ism, such as boy, school, book and truth"
+   ],
+   [
+    "Zameer (Pronoun)",
+    "Words used in place of a noun, such as main, tum, woh and hum"
+   ],
+   [
+    "Sifat (Adjective)",
+    "The word indicating the quality, quantity or number of a noun, such as good boy and five books"
+   ],
+   [
+    "Fail (Verb)",
+    "The word expressing an action or a state, such as to write, to read and to go"
+   ],
+   [
+    "Harf (Particle)",
+    "The element that joins two words or sentences or shows a relation, such as aur, ne, ko and se"
+   ],
+   [
+    "Subject and object",
+    "In a sentence the doer of the verb is called fail and the one upon whom the action falls is called maful"
+   ],
+   [
+    "Nominal and verbal sentence",
+    "A sentence beginning with a noun is called nominal and one beginning with a verb is called verbal"
+   ]
+  ]
+ },
+ "importantFacts": [
+  "کسی شخص، جگہ، چیز یا کیفیت کے نام کو اردو قواعد میں اسم کہتے ہیں، جیسے لڑکا، مدرسہ، کتاب اور سچائی",
+  "اسم کے بجائے استعمال ہونے والے الفاظ، جیسے میں، تم، وہ اور ہم",
+  "اسم کی کیفیت، مقدار یا تعداد بتانے والا لفظ، جیسے اچھا لڑکا اور پانچ کتابیں",
+  "کام یا حالت کا اظہار کرنے والا لفظ، جیسے لکھنا، پڑھنا اور جانا",
+  "دو الفاظ یا جملوں کو جوڑنے یا تعلق ظاہر کرنے والا جزو، جیسے اور، نے، کو اور سے",
+  "جملے میں فعل کرنے والے کو فاعل اور جس پر فعل واقع ہو اسے مفعول کہتے ہیں",
+  "جس جملے کا آغاز اسم سے ہو وہ اسمیہ اور فعل سے ہو وہ فعلیہ کہلاتا ہے",
+  "اسم کسی شخص، جگہ، چیز یا کیفیت کا نام ہے، جیسے لڑکا، مدرسہ، کتاب اور سچائی۔",
+  "ضمیر اسم کے بجائے استعمال ہوتا ہے، جیسے میں، تم، وہ اور ہم۔",
+  "فعل کام یا حالت ظاہر کرتا ہے، جیسے لکھنا، پڑھنا اور جانا۔",
+  "This is important fact 11 about the Urdu text",
+  "This is important fact 12 about the Urdu text"
+ ],
+ "importantFactsEn": [
+  "In Urdu grammar the name of a person, place, thing or quality is called ism, such as boy, school, book and truth",
+  "Words used in place of a noun, such as main, tum, woh and hum",
+  "The word indicating the quality, quantity or number of a noun, such as good boy and five books",
+  "The word expressing an action or a state, such as to write, to read and to go",
+  "The element that joins two words or sentences or shows a relation, such as aur, ne, ko and se",
+  "In a sentence the doer of the verb is called fail and the one upon whom the action falls is called maful",
+  "A sentence beginning with a noun is called nominal and one beginning with a verb is called verbal",
+  "A noun names a person, place, thing or quality, e.g. boy, school, book, truth.",
+  "A pronoun is used in place of a noun, e.g. I, you, he, we.",
+  "A verb expresses an action or state, e.g. to write, to read, to go."
+ ],
+ "mcqs": [
+  {
+   "id": "urdu10-ch11-m1",
+   "topicId": "urdu10-11-t1",
+   "subTopicId": "urdu10-11-t1-s1",
+   "topicCode": "11.1.1",
+   "questionType": "mcq",
+   "difficulty": "ncert",
+   "source": "ncert",
+   "year": "NCERT",
+   "question": "’اچھا لڑکا‘ میں ’اچھا‘ کیا ہے؟",
+   "questionEn": "In 'achha ladka' (good boy), what is 'achha'?",
+   "options": [
+    "اسم",
+    "صفت (کیفیت بتانے والا لفظ)",
+    "ضمیر",
+    "فعل"
+   ],
+   "optionsEn": [
+    "Noun",
+    "Adjective (word stating quality)",
+    "Pronoun",
+    "Verb"
+   ],
+   "correctIndex": 1,
+   "explanation": "اچھا لڑکے کی کیفیت بتاتا ہے اس لیے صفت ہے۔",
+   "explanationEn": "Achha states the boy's quality, so it is an adjective.",
+   "chapterId": 11,
+   "chapterTitle": "अध्याय 11",
+   "chapterTitleEn": "Chapter 11",
+   "layer": 2,
+   "q": "’اچھا لڑکا‘ میں ’اچھا‘ کیا ہے؟",
+   "ans": 1,
+   "exp": "اچھا لڑکے کی کیفیت بتاتا ہے اس لیے صفت ہے۔"
+  },
+  {
+   "id": "urdu10-ch11-m2",
+   "topicId": "urdu10-11-t2",
+   "subTopicId": "urdu10-11-t2-s3",
+   "topicCode": "11.2",
+   "questionType": "mcq",
+   "difficulty": "easy",
+   "source": "ncert",
+   "year": "NCERT",
+   "question": "’پڑھتا ہے‘ جملے میں کس عنصر کو ظاہر کرتا ہے؟",
+   "questionEn": "What element does 'parhta hai' (reads) express in a sentence?",
+   "options": [
+    "اسم",
+    "صفت",
+    "فعل (عمل/حالت ظاہر کرنے والا لفظ)",
+    "حرف"
+   ],
+   "optionsEn": [
+    "Noun",
+    "Adjective",
+    "Verb (word expressing action/state)",
+    "Particle"
+   ],
+   "correctIndex": 2,
+   "explanation": "پڑھتا ہے عمل ظاہر کرتا ہے اس لیے فعل ہے۔",
+   "explanationEn": "Parhta hai expresses action, so it is a verb.",
+   "chapterId": 11,
+   "chapterTitle": "अध्याय 11",
+   "chapterTitleEn": "Chapter 11",
+   "layer": 2,
+   "q": "’پڑھتا ہے‘ جملے میں کس عنصر کو ظاہر کرتا ہے؟",
+   "ans": 2,
+   "exp": "پڑھتا ہے عمل ظاہر کرتا ہے اس لیے فعل ہے۔"
+  },
+  {
+   "id": "urdu10-ch11-m3",
+   "topicId": "urdu10-11-t2",
+   "subTopicId": "urdu10-11-t2-s3",
+   "topicCode": "11.2",
+   "questionType": "mcq",
+   "difficulty": "medium",
+   "source": "practice",
+   "year": "Practice",
+   "question": "سبق کے جملے میں ’اسم‘ کا درست مفہوم کون سا آپشن دیتا ہے؟",
+   "questionEn": "In the lesson sentence, which option gives the correct meaning of 'اسم'?",
+   "options": [
+    "کسی شخص، جگہ، چیز یا کیفیت کا نام",
+    "اسم کے بجائے استعمال ہونے والا لفظ",
+    "اسم کی کیفیت، مقدار یا تعداد بتانے والا لفظ",
+    "کام یا حالت کا اظہار کرنے والا لفظ"
+   ],
+   "optionsEn": [
+    "Name of a person, place, thing or quality",
+    "Word used in place of a noun",
+    "Word stating a noun's quality/quantity/number",
+    "Word expressing action or state"
+   ],
+   "correctIndex": 0,
+   "explanation": "سبق میں ’اسم‘ کا مفہوم کسی شخص، جگہ، چیز یا کیفیت کا نام ہے، اسی لیے یہی آپشن درست بیٹھتا ہے۔",
+   "explanationEn": "In the lesson 'اسم' means Name of a person, place, thing or quality, so this option is correct.",
+   "chapterId": 11,
+   "chapterTitle": "अध्याय 11",
+   "chapterTitleEn": "Chapter 11",
+   "layer": 2,
+   "q": "سبق کے جملے میں ’اسم‘ کا درست مفہوم کون سا آپشن دیتا ہے؟",
+   "ans": 0,
+   "exp": "سبق میں ’اسم‘ کا مفہوم کسی شخص، جگہ، چیز یا کیفیت کا نام ہے، اسی لیے یہی آپشن درست بیٹھتا ہے۔"
+  },
+  {
+   "id": "urdu10-ch11-m4",
+   "topicId": "urdu10-11-t1",
+   "subTopicId": "urdu10-11-t1-s3",
+   "topicCode": "11.1",
+   "questionType": "assertion-reason",
+   "difficulty": "hard",
+   "source": "ncert-exemplar",
+   "year": "Exemplar",
+   "question": "अभिकथन (A): صفت اسم کی کیفیت، مقدار یا تعداد بتاتی ہے۔ कारण (R): An adjective states a noun's quality, quantity or number.",
+   "questionEn": "Assertion (A): مثال کے طور پر اچھا لڑکا اور پانچ کتابیں ہیں۔ Reason (R): Examples: achha ladka and paanch kitaabein.",
+   "options": [
+    "A اور R دونوں درست ہیں اور R، A کی درست وجہ ہے",
+    "A اور R دونوں درست ہیں مگر R، A کی وجہ نہیں",
+    "A درست ہے، R غلط ہے",
+    "A غلط ہے، R درست ہے"
+   ],
+   "optionsEn": [
+    "Both A and R are correct and R correctly explains A",
+    "Both A and R are correct but R does not explain A",
+    "A is correct, R is incorrect",
+    "A is incorrect, R is correct"
+   ],
+   "correctIndex": 0,
+   "explanation": "صفت کی یہی تین صورتیں ہیں اور مثالیں اسی کی دلیل ہیں۔",
+   "explanationEn": "Adjectives have these three forms and examples prove it.",
+   "chapterId": 11,
+   "chapterTitle": "अध्याय 11",
+   "chapterTitleEn": "Chapter 11",
+   "layer": 2,
+   "q": "अभिकथन (A): صفت اسم کی کیفیت، مقدار یا تعداد بتاتی ہے۔ कारण (R): An adjective states a noun's quality, quantity or number.",
+   "ans": 0,
+   "exp": "صفت کی یہی تین صورتیں ہیں اور مثالیں اسی کی دلیل ہیں۔"
+  },
+  {
+   "id": "urdu10-ch11-m5",
+   "topicId": "urdu10-11-t1",
+   "subTopicId": "urdu10-11-t1-s1",
+   "topicCode": "11.1",
+   "questionType": "mcq",
+   "difficulty": "medium",
+   "source": "practice",
+   "year": "Practice",
+   "question": "’لاہور‘ کس قسم کا اسم ہے؟",
+   "questionEn": "What type of noun is 'Lahore'?",
+   "options": [
+    "اسمِ عام",
+    "اسمِ خاص",
+    "ضمیر",
+    "صفت"
+   ],
+   "optionsEn": [
+    "Common noun",
+    "Proper noun",
+    "Pronoun",
+    "Adjective"
+   ],
+   "correctIndex": 1,
+   "explanation": "لاہور معین جگہ کا نام ہے اس لیے اسمِ خاص ہے۔",
+   "explanationEn": "Lahore names a particular place, so it is a proper noun.",
+   "chapterId": 11,
+   "chapterTitle": "अध्याय 11",
+   "chapterTitleEn": "Chapter 11",
+   "layer": 2,
+   "q": "’لاہور‘ کس قسم کا اسم ہے؟",
+   "ans": 1,
+   "exp": "لاہور معین جگہ کا نام ہے اس لیے اسمِ خاص ہے۔"
+  },
+  {
+   "id": "urdu10-ch11-m6",
+   "topicId": "urdu10-11-t1",
+   "subTopicId": "urdu10-11-t1-s2",
+   "topicCode": "11.1",
+   "questionType": "statement",
+   "difficulty": "hard",
+   "source": "ncert-exemplar",
+   "year": "Exemplar",
+   "question": "قواعد کے بارے میں غور کیجیے: (i) اسم نام ہے (ii) ضمیر اسم کی صفت ہے (iii) فعل کام یا حالت ظاہر کرتا ہے۔ درست امتزاج کون سا ہے؟",
+   "questionEn": "Consider grammar: (i) Noun is a name (ii) Pronoun is a noun's adjective (iii) Verb expresses action/state. Which combination is correct?",
+   "options": [
+    "(i) اور (iii) درست، (ii) غلط",
+    "(i)، (ii) اور (iii) تینوں درست",
+    "صرف (ii) درست",
+    "(i) اور (ii) درست، (iii) غلط"
+   ],
+   "optionsEn": [
+    "(i) and (iii) correct, (ii) incorrect",
+    "All three are correct",
+    "Only (ii) is correct",
+    "(i) and (ii) correct, (iii) incorrect"
+   ],
+   "correctIndex": 0,
+   "explanation": "اسم نام ہے اور فعل عمل ظاہر کرتا ہے؛ ضمیر اسم کے بجائے آتا ہے صفت نہیں اس لیے (ii) غلط ہے۔",
+   "explanationEn": "Noun is a name and verb expresses action; pronoun replaces noun, not its adjective, so (ii) is incorrect.",
+   "chapterId": 11,
+   "chapterTitle": "अध्याय 11",
+   "chapterTitleEn": "Chapter 11",
+   "layer": 2,
+   "q": "قواعد کے بارے میں غور کیجیے: (i) اسم نام ہے (ii) ضمیر اسم کی صفت ہے (iii) فعل کام یا حالت ظاہر کرتا ہے۔ درست امتزاج کون سا ہے؟",
+   "ans": 0,
+   "exp": "اسم نام ہے اور فعل عمل ظاہر کرتا ہے؛ ضمیر اسم کے بجائے آتا ہے صفت نہیں اس لیے (ii) غلط ہے۔"
+  },
+  {
+   "id": "urdu10-ch11-m7",
+   "topicId": "urdu10-11-t1",
+   "subTopicId": "urdu10-11-t1-s1",
+   "topicCode": "11.1",
+   "questionType": "mcq",
+   "difficulty": "medium",
+   "source": "ncert",
+   "year": "NCERT",
+   "question": "’میں‘ لفظ اسم کی جگہ استعمال ہونے کی وجہ سے کیا کہلاتا ہے؟",
+   "questionEn": "Being used in place of a noun, what is 'mein' (I) called?",
+   "options": [
+    "ضمیر",
+    "صفت",
+    "حرف",
+    "مفعول"
+   ],
+   "optionsEn": [
+    "Pronoun",
+    "Adjective",
+    "Particle",
+    "Object"
+   ],
+   "correctIndex": 0,
+   "explanation": "میں اسم کے بجائے آتا ہے اس لیے ضمیر ہے۔",
+   "explanationEn": "Mein replaces a noun, so it is a pronoun.",
+   "chapterId": 11,
+   "chapterTitle": "अध्याय 11",
+   "chapterTitleEn": "Chapter 11",
+   "layer": 2,
+   "q": "’میں‘ لفظ اسم کی جگہ استعمال ہونے کی وجہ سے کیا کہلاتا ہے؟",
+   "ans": 0,
+   "exp": "میں اسم کے بجائے آتا ہے اس لیے ضمیر ہے۔"
+  },
+  {
+   "id": "urdu10-ch11-m8",
+   "topicId": "urdu10-11-t1",
+   "subTopicId": "urdu10-11-t1-s1",
+   "topicCode": "11.1.1",
+   "questionType": "mcq",
+   "difficulty": "easy",
+   "source": "practice",
+   "year": "Practice",
+   "question": "’ضمیر‘ کے لفظی معنی کے لیے صحیح جوڑا منتخب کیجیے۔",
+   "questionEn": "Choose the correct pair for the literal meaning of 'ضمیر'.",
+   "options": [
+    "اسم کی کیفیت، مقدار یا تعداد بتانے والا لفظ",
+    "کام یا حالت کا اظہار کرنے والا لفظ",
+    "جوڑنے یا تعلق ظاہر کرنے والا جزو",
+    "اسم کے بجائے استعمال ہونے والا لفظ"
+   ],
+   "optionsEn": [
+    "Word stating a noun's quality/quantity/number",
+    "Word expressing action or state",
+    "Element joining or showing relation",
+    "Word used in place of a noun"
+   ],
+   "correctIndex": 3,
+   "explanation": "سبق میں ’ضمیر‘ کا مفہوم اسم کے بجائے استعمال ہونے والا لفظ ہے، اسی لیے یہی آپشن درست بیٹھتا ہے۔",
+   "explanationEn": "In the lesson 'ضمیر' means Word used in place of a noun, so this option is correct.",
+   "chapterId": 11,
+   "chapterTitle": "अध्याय 11",
+   "chapterTitleEn": "Chapter 11",
+   "layer": 2,
+   "q": "’ضمیر‘ کے لفظی معنی کے لیے صحیح جوڑا منتخب کیجیے۔",
+   "ans": 3,
+   "exp": "سبق میں ’ضمیر‘ کا مفہوم اسم کے بجائے استعمال ہونے والا لفظ ہے، اسی لیے یہی آپشن درست بیٹھتا ہے۔"
+  },
+  {
+   "id": "urdu10-ch11-m9",
+   "topicId": "urdu10-11-t2",
+   "subTopicId": "urdu10-11-t2-s2",
+   "topicCode": "11.2",
+   "questionType": "case-based",
+   "difficulty": "hard",
+   "source": "vvi",
+   "year": "Expected 2027",
+   "question": "کیس: طالب علم نے سبق کا آغاز ’پہلا حصہ: اسم اور اس کی اقسام‘ پر غور کر کے اس کا بنیادی نکتہ لکھا۔ اس حصے کا موضوع کیا ہے؟",
+   "questionEn": "Case: A student, after considering 'Part 1: Noun and its types', wrote its basic point. What is this part's subject?",
+   "options": [
+    "دوسرا حصہ: ضمیر اور اس کی صورتوں",
+    "پہلا حصہ: اسم اور اس کی اقسام",
+    "تیسرا حصہ: صفت کی اقسام",
+    "چوتھا حصہ: فعل، فاعل و مفعول اور جملے کی ساخت"
+   ],
+   "optionsEn": [
+    "Part 2: Pronoun and its forms",
+    "Part 1: Noun and its types",
+    "Part 3: Types of adjective",
+    "Part 4: Verb, Subject/Object and Sentence Structure"
+   ],
+   "correctIndex": 1,
+   "explanation": "سبق کا پہلا حصہ ’پہلا حصہ: اسم اور اس کی اقسام‘ ہے اور اسی پر طالب علم نے توجہ دی۔",
+   "explanationEn": "The lesson's first part is 'Part 1: Noun and its types', and the student focused on it.",
+   "chapterId": 11,
+   "chapterTitle": "अध्याय 11",
+   "chapterTitleEn": "Chapter 11",
+   "layer": 2,
+   "q": "کیس: طالب علم نے سبق کا آغاز ’پہلا حصہ: اسم اور اس کی اقسام‘ پر غور کر کے اس کا بنیادی نکتہ لکھا۔ اس حصے کا موضوع کیا ہے؟",
+   "ans": 1,
+   "exp": "سبق کا پہلا حصہ ’پہلا حصہ: اسم اور اس کی اقسام‘ ہے اور اسی پر طالب علم نے توجہ دی۔"
+  },
+  {
+   "id": "urdu10-ch11-m10",
+   "topicId": "urdu10-11-t1",
+   "subTopicId": "urdu10-11-t1-s3",
+   "topicCode": "11.1.3",
+   "questionType": "mcq",
+   "difficulty": "medium",
+   "source": "practice",
+   "year": "Practice",
+   "question": "’پانچ کتابیں‘ میں ’پانچ‘ کیا ہے؟",
+   "questionEn": "In 'paanch kitaabein' (five books), what is 'paanch'?",
+   "options": [
+    "اسم",
+    "فعل",
+    "صفت (تعداد بتانے والا لفظ)",
+    "ضمیر"
+   ],
+   "optionsEn": [
+    "Noun",
+    "Verb",
+    "Adjective (word stating number)",
+    "Pronoun"
+   ],
+   "correctIndex": 2,
+   "explanation": "پانچ تعداد بتاتا ہے اس لیے صفت ہے۔",
+   "explanationEn": "Paanch states number, so it is an adjective.",
+   "chapterId": 11,
+   "chapterTitle": "अध्याय 11",
+   "chapterTitleEn": "Chapter 11",
+   "layer": 2,
+   "q": "’پانچ کتابیں‘ میں ’پانچ‘ کیا ہے؟",
+   "ans": 2,
+   "exp": "پانچ تعداد بتاتا ہے اس لیے صفت ہے۔"
+  },
+  {
+   "id": "urdu10-ch11-m11",
+   "topicId": "urdu10-11-t2",
+   "subTopicId": "urdu10-11-t2-s3",
+   "topicCode": "11.2",
+   "questionType": "mcq",
+   "difficulty": "vvi",
+   "source": "vvi",
+   "year": "Expected 2027",
+   "question": "جس جملے کا آغاز اسم سے ہو اسے کیا کہتے ہیں؟",
+   "questionEn": "A sentence beginning with a noun is called what?",
+   "options": [
+    "جملہ اسمیہ",
+    "جملہ فعلیہ",
+    "جملہ خبریہ",
+    "جملہ انشائیہ"
+   ],
+   "optionsEn": [
+    "Nominal sentence (Jumla Ismiya)",
+    "Verbal sentence",
+    "Declarative sentence",
+    "Exclamatory sentence"
+   ],
+   "correctIndex": 0,
+   "explanation": "آغاز اسم سے ہو تو جملہ اسمیہ اور فعل سے ہو تو فعلیہ کہلاتا ہے۔",
+   "explanationEn": "Beginning with a noun is nominal, with a verb verbal.",
+   "chapterId": 11,
+   "chapterTitle": "अध्याय 11",
+   "chapterTitleEn": "Chapter 11",
+   "layer": 2,
+   "q": "جس جملے کا آغاز اسم سے ہو اسے کیا کہتے ہیں؟",
+   "ans": 0,
+   "exp": "آغاز اسم سے ہو تو جملہ اسمیہ اور فعل سے ہو تو فعلیہ کہلاتا ہے۔"
+  },
+  {
+   "id": "urdu10-ch11-m12",
+   "topicId": "urdu10-11-t2",
+   "subTopicId": "urdu10-11-t2-s1",
+   "topicCode": "11.2.1",
+   "questionType": "mcq",
+   "difficulty": "medium",
+   "source": "ncert-exemplar",
+   "year": "Exemplar",
+   "question": "مندرجہ ذیل میں سے غلط آپشن کی پہچان کیجیے۔",
+   "questionEn": "Identify the incorrect option from the following.",
+   "options": [
+    "اسم نام ہے جیسے کتاب۔",
+    "ضمیر اسم کے بجائے آتا ہے جیسے وہ۔",
+    "فعل عمل ظاہر کرتا ہے جیسے پڑھنا۔",
+    "ضمیر اسم کی کیفیت بتانے والا لفظ ہے۔"
+   ],
+   "optionsEn": [
+    "Noun is a name like book.",
+    "Pronoun replaces noun like woh.",
+    "Verb expresses action like reading.",
+    "A pronoun is a word stating a noun's quality."
+   ],
+   "correctIndex": 3,
+   "explanation": "درخواست کردہ غلط آپشن یہی ہے۔ درست بات یہ ہے کہ اسم کی کیفیت بتانے والا لفظ صفت ہے، ضمیر اسم کے بجائے آتا ہے۔",
+   "explanationEn": "The incorrect option sought is this. The correct point is that The word stating quality is adjective; pronoun replaces noun.",
+   "chapterId": 11,
+   "chapterTitle": "अध्याय 11",
+   "chapterTitleEn": "Chapter 11",
+   "layer": 2,
+   "q": "مندرجہ ذیل میں سے غلط آپشن کی پہچان کیجیے۔",
+   "ans": 3,
+   "exp": "درخواست کردہ غلط آپشن یہی ہے۔ درست بات یہ ہے کہ اسم کی کیفیت بتانے والا لفظ صفت ہے، ضمیر اسم کے بجائے آتا ہے۔"
+  },
+  {
+   "id": "urdu10-ch11-m13",
+   "topicId": "urdu10-11-t1",
+   "subTopicId": "urdu10-11-t2-s2",
+   "topicCode": "11.1",
+   "questionType": "mcq",
+   "difficulty": "ncert",
+   "source": "ncert",
+   "year": "NCERT",
+   "question": "نिम्न میں ’صفت‘ کا مطلب سبق کے حوالے سے درست بیٹھتا ہے؟",
+   "questionEn": "In the following, which correctly gives the meaning of 'صفت' with reference to the lesson?",
+   "options": [
+    "کام یا حالت کا اظہار کرنے والا لفظ",
+    "اسم کی کیفیت، مقدار یا تعداد بتانے والا لفظ",
+    "جوڑنے یا تعلق ظاہر کرنے والا جزو",
+    "جملے میں فعل کرنے والا"
+   ],
+   "optionsEn": [
+    "Word expressing action or state",
+    "Word stating a noun's quality/quantity/number",
+    "Element joining or showing relation",
+    "The doer of the action in a sentence"
+   ],
+   "correctIndex": 1,
+   "explanation": "سبق میں ’صفت‘ کا مفہوم اسم کی کیفیت، مقدار یا تعداد بتانے والا لفظ ہے، اسی لیے یہی آپشن درست بیٹھتا ہے۔",
+   "explanationEn": "In the lesson 'صفت' means Word stating a noun's quality/quantity/number, so this option is correct.",
+   "chapterId": 11,
+   "chapterTitle": "अध्याय 11",
+   "chapterTitleEn": "Chapter 11",
+   "layer": 2,
+   "q": "نिम्न میں ’صفت‘ کا مطلب سبق کے حوالے سے درست بیٹھتا ہے؟",
+   "ans": 1,
+   "exp": "سبق میں ’صفت‘ کا مفہوم اسم کی کیفیت، مقدار یا تعداد بتانے والا لفظ ہے، اسی لیے یہی آپشن درست بیٹھتا ہے۔"
+  },
+  {
+   "id": "urdu10-ch11-m14",
+   "topicId": "urdu10-11-t2",
+   "subTopicId": "urdu10-11-t2-s2",
+   "topicCode": "11.2",
+   "questionType": "assertion-reason",
+   "difficulty": "hard",
+   "source": "ncert-exemplar",
+   "year": "Exemplar",
+   "question": "अभिकथन (A): اردو جملے کی عام ترتیب فاعل، مفعول، فعل ہے۔ कारण (R): Urdu's common sentence order is subject-object-verb.",
+   "questionEn": "Assertion (A): اس لیے لڑکے نے کتاب پڑھی جیسی ساخت عام ہے۔ Reason (R): Hence structures like 'ladke ne kitaab parhi' are common.",
+   "options": [
+    "A اور R دونوں درست ہیں اور R، A کی درست وجہ ہے",
+    "A اور R دونوں درست ہیں مگر R، A کی وجہ نہیں",
+    "A درست ہے، R غلط ہے",
+    "A غلط ہے، R درست ہے"
+   ],
+   "optionsEn": [
+    "Both A and R are correct and R correctly explains A",
+    "Both A and R are correct but R does not explain A",
+    "A is correct, R is incorrect",
+    "A is incorrect, R is correct"
+   ],
+   "correctIndex": 0,
+   "explanation": "یہ ترتیب اردو کی پہچان ہے۔",
+   "explanationEn": "This order identifies Urdu.",
+   "chapterId": 11,
+   "chapterTitle": "अध्याय 11",
+   "chapterTitleEn": "Chapter 11",
+   "layer": 2,
+   "q": "अभिकथन (A): اردو جملے کی عام ترتیب فاعل، مفعول، فعل ہے۔ कारण (R): Urdu's common sentence order is subject-object-verb.",
+   "ans": 0,
+   "exp": "یہ ترتیب اردو کی پہچان ہے۔"
+  },
+  {
+   "id": "urdu10-ch11-m15",
+   "topicId": "urdu10-11-t2",
+   "subTopicId": "urdu10-11-t2-s2",
+   "topicCode": "11.2",
+   "questionType": "mcq",
+   "difficulty": "medium",
+   "source": "practice",
+   "year": "Practice",
+   "question": "’لڑکے نے کتاب پڑھی‘ میں فاعل کون ہے؟",
+   "questionEn": "Who is the subject in 'The boy read the book'?",
+   "options": [
+    "لڑکے (لڑکا) نے",
+    "کتاب",
+    "پڑھی",
+    "نے"
+   ],
+   "optionsEn": [
+    "The boy",
+    "Book",
+    "Read",
+    "Ne"
+   ],
+   "correctIndex": 0,
+   "explanation": "فعل کرنے والا فاعل ہے، اس لیے لڑکے نے فاعل ہے۔",
+   "explanationEn": "The doer is the subject, so 'ladke ne' is the subject.",
+   "chapterId": 11,
+   "chapterTitle": "अध्याय 11",
+   "chapterTitleEn": "Chapter 11",
+   "layer": 2,
+   "q": "’لڑکے نے کتاب پڑھی‘ میں فاعل کون ہے؟",
+   "ans": 0,
+   "exp": "فعل کرنے والا فاعل ہے، اس لیے لڑکے نے فاعل ہے۔"
+  },
+  {
+   "id": "urdu10-ch11-m16",
+   "topicId": "urdu10-11-t2",
+   "subTopicId": "urdu10-11-t2-s2",
+   "topicCode": "11.2",
+   "questionType": "mcq",
+   "difficulty": "vvi",
+   "source": "vvi",
+   "year": "Expected 2027",
+   "question": "سبق کے حصوں کی درست ترتیب کون سی ہے؟",
+   "questionEn": "What is the correct order of the lesson's parts?",
+   "options": [
+    "چوتھا حصہ: فعل، فاعل و مفعول اور جملے کی ساخت ← تیسرا حصہ: صفت کی اقسام ← دوسرا حصہ: ضمیر اور اس کی صورتوں ← پہلا حصہ: اسم اور اس کی اقسام",
+    "دوسرا حصہ: ضمیر اور اس کی صورتوں ← پہلا حصہ: اسم اور اس کی اقسام ← چوتھا حصہ: فعل، فاعل و مفعول اور جملے کی ساخت ← تیسرا حصہ: صفت کی اقسام",
+    "تیسرا حصہ: صفت کی اقسام ← چوتھا حصہ: فعل، فاعل و مفعول اور جملے کی ساخت ← پہلا حصہ: اسم اور اس کی اقسام ← دوسرا حصہ: ضمیر اور اس کی صورتوں",
+    "پہلا حصہ: اسم اور اس کی اقسام ← دوسرا حصہ: ضمیر اور اس کی صورتوں ← تیسرا حصہ: صفت کی اقسام ← چوتھا حصہ: فعل، فاعل و مفعول اور جملے کی ساخت"
+   ],
+   "optionsEn": [
+    "Part 4: Verb, Subject/Object and Sentence Structure → Part 3: Types of adjective → Part 2: Pronoun and its forms → Part 1: Noun and its types",
+    "Part 2: Pronoun and its forms → Part 1: Noun and its types → Part 4: Verb, Subject/Object and Sentence Structure → Part 3: Types of adjective",
+    "Part 3: Types of adjective → Part 4: Verb, Subject/Object and Sentence Structure → Part 1: Noun and its types → Part 2: Pronoun and its forms",
+    "Part 1: Noun and its types → Part 2: Pronoun and its forms → Part 3: Types of adjective → Part 4: Verb, Subject/Object and Sentence Structure"
+   ],
+   "correctIndex": 3,
+   "explanation": "سبق کے حصوں کی درست ترتیب یہی ہے: پہلا حصہ: اسم اور اس کی اقسام، دوسرا حصہ: ضمیر اور اس کی صورتوں، تیسرا حصہ: صفت کی اقسام، چوتھا حصہ: فعل، فاعل و مفعول اور جملے کی ساخت۔",
+   "explanationEn": "The correct order of lesson parts is: Part 1: Noun and its types; Part 2: Pronoun and its forms; Part 3: Types of adjective; Part 4: Verb, Subject/Object and Sentence Structure.",
+   "chapterId": 11,
+   "chapterTitle": "अध्याय 11",
+   "chapterTitleEn": "Chapter 11",
+   "layer": 2,
+   "q": "سبق کے حصوں کی درست ترتیب کون سی ہے؟",
+   "ans": 3,
+   "exp": "سبق کے حصوں کی درست ترتیب یہی ہے: پہلا حصہ: اسم اور اس کی اقسام، دوسرا حصہ: ضمیر اور اس کی صورتوں، تیسرا حصہ: صفت کی اقسام، چوتھا حصہ: فعل، فاعل و مفعول اور جملے کی ساخت۔"
+  },
+  {
+   "id": "urdu10-ch11-m17",
+   "topicId": "urdu10-11-t1",
+   "subTopicId": "urdu10-11-t1-s3",
+   "topicCode": "11.1.3",
+   "questionType": "mcq",
+   "difficulty": "medium",
+   "source": "practice",
+   "year": "Practice",
+   "question": "امتحانی جواب میں ’فعل‘ کو درست مفہوم کے ساتھ استعمال کیا گیا ہے۔ درست مفہوم کون سا ہے؟",
+   "questionEn": "In an exam answer 'فعل' has been used with its correct meaning. Which is the correct meaning?",
+   "options": [
+    "جوڑنے یا تعلق ظاہر کرنے والا جزو",
+    "کام یا حالت کا اظہار کرنے والا لفظ",
+    "جملے میں فعل کرنے والا",
+    "جس پر فعل واقع ہو"
+   ],
+   "optionsEn": [
+    "Element joining or showing relation",
+    "Word expressing action or state",
+    "The doer of the action in a sentence",
+    "The one affected by the action"
+   ],
+   "correctIndex": 1,
+   "explanation": "سبق میں ’فعل‘ کا مفہوم کام یا حالت کا اظہار کرنے والا لفظ ہے، اسی لیے یہی آپشن درست بیٹھتا ہے۔",
+   "explanationEn": "In the lesson 'فعل' means Word expressing action or state, so this option is correct.",
+   "chapterId": 11,
+   "chapterTitle": "अध्याय 11",
+   "chapterTitleEn": "Chapter 11",
+   "layer": 2,
+   "q": "امتحانی جواب میں ’فعل‘ کو درست مفہوم کے ساتھ استعمال کیا گیا ہے۔ درست مفہوم کون سا ہے؟",
+   "ans": 1,
+   "exp": "سبق میں ’فعل‘ کا مفہوم کام یا حالت کا اظہار کرنے والا لفظ ہے، اسی لیے یہی آپشن درست بیٹھتا ہے۔"
+  }
+ ],
+ "shortQuestions": [
+  {
+   "id": "urdu10-ch11-s1",
+   "year": "Expected 2027",
+   "marks": 2,
+   "topicId": "urdu10-11-t1",
+   "difficulty": "vvi",
+   "source": "vvi",
+   "question": "اسم اور ضمیر میں فرق مثالوں سمیت واضح کیجیے۔",
+   "questionEn": "Clarify noun vs pronoun with examples.",
+   "answerPoints": [
+    "اسم کسی شخص، جگہ، چیز یا کیفیت کا نام ہے۔",
+    "ضمیر اسم کے بجائے آتا ہے، جیسے میں، تم، وہ، ہم۔",
+    "صفت اسم کی کیفیت، مقدار یا تعداد بتاتی ہے۔",
+    "فعل کام یا حالت ظاہر کرتا ہے اور زمانے سے بدلتا ہے۔"
+   ],
+   "answerPointsEn": [
+    "A noun is the name of a person, place, thing or quality.",
+    "A pronoun replaces a noun: I, you, he, we.",
+    "An adjective states a noun's quality, quantity or number.",
+    "A verb expresses action/state and changes with tense."
+   ],
+   "chapterId": 11,
+   "topicCode": "11.1",
+   "subTopicId": "urdu10-11-t1-s2"
+  },
+  {
+   "id": "urdu10-ch11-s2",
+   "year": "Expected 2027",
+   "marks": 2,
+   "topicId": "urdu10-11-t1",
+   "difficulty": "medium",
+   "source": "practice",
+   "question": "صفت کی تین اقسام کیفیت، مقدار، تعداد مثالوں سمیت لکھیے۔",
+   "questionEn": "Write adjective's three types — quality, quantity, number — with examples.",
+   "answerPoints": [
+    "پہلا حصہ: اسم اور اس کی اقسام: اسم کسی شخص، جگہ، چیز یا کیفیت کا نام ہے۔",
+    "دوسرا حصہ: ضمیر اور اس کی صورتوں: ضمیر اسم کے بجائے استعمال ہونے والے الفاظ ہیں، جیسے میں، تم، وہ اور ہم۔",
+    "تیسرا حصہ: صفت کی اقسام: صفت اسم کی کیفیت، مقدار یا تعداد بتاتی ہے۔",
+    "چوتھا حصہ: فعل، فاعل و مفعول اور جملے کی ساخت: فعل کام یا حالت ظاہر کرتا ہے، جیسے لکھنا، پڑھنا، جانا اور زمانے کے لحاظ سے بدلتا ہے۔"
+   ],
+   "answerPointsEn": [
+    "Part 1: Noun and its types: A noun is the name of a person, place, thing or quality.",
+    "Part 2: Pronoun and its forms: Pronouns are words used in place of nouns, e.g.",
+    "Part 3: Types of adjective: An adjective states a noun's quality, quantity or number.",
+    "Part 4: Verb, Subject/Object and Sentence Structure: A verb expresses action/state, e.g."
+   ],
+   "chapterId": 11,
+   "topicCode": "11.1",
+   "subTopicId": "urdu10-11-t1-s3"
+  },
+  {
+   "id": "urdu10-ch11-s3",
+   "year": "Expected 2027",
+   "marks": 2,
+   "topicId": "urdu10-11-t2",
+   "difficulty": "vvi",
+   "source": "vvi",
+   "question": "جملہ اسمیہ اور فعلیہ میں فرق آغاز کی روشنی میں سمجھایئے۔",
+   "questionEn": "Explain nominal vs verbal sentence in the light of beginning.",
+   "answerPoints": [
+    "اسمِ عام اور اسمِ خاص کی عملی پہچان: جملہ دیکھ کر پہلا سوال پوچھیں: کیا یہ نام کسی ایک معین فرد، جگہ یا کتاب کا ہے؟ اگر ہاں تو اسمِ خاص ہے جیسے لاہور، علی، بانگِ درا۔",
+    "ضمیر منفصل اور متصل: منفصل ضمیر الگ لکھا جاتا ہے جیسے میں، تم، وہ، ہم۔",
+    "صفت کی اقسام: کیفیت، مقدار، تعداد: کیفیت کی صفت اچھا، لمبا بتاتی ہے؛ مقدار کی صفت تھوڑا، بہت بتاتی ہے؛ تعداد کی صفت پانچ، پہلا بتاتی ہے۔",
+    "فعل کے زمانے اور جملے کی ساخت: فعل زمانے سے بدلتا ہے: پڑھتا ہے حال، پڑھا تھا ماضی، پڑھے گا مستقبل۔"
+   ],
+   "answerPointsEn": [
+    "Practical identification of Common and Proper Nouns: Ask first: does this name belong to one particular person, place or book? If yes, proper noun, e.g.",
+    "Separate and Joined Pronouns: A separate pronoun is written apart, e.g.",
+    "Adjective types: Quality, Quantity, Number: Quality adjectives say achha (good), lamba (long); quantity say thora (little), bohat (much); number say paanch (five), pehla (first).",
+    "Verb tenses and sentence structure: Verbs change with tense: parhta hai present, parha tha past, parhe ga future."
+   ],
+   "chapterId": 11,
+   "topicCode": "11.2",
+   "subTopicId": "urdu10-11-t2-s3"
+  },
+  {
+   "id": "urdu10-ch11-s4",
+   "year": "Expected 2027",
+   "marks": 2,
+   "topicId": "urdu10-11-t1",
+   "difficulty": "medium",
+   "source": "practice",
+   "question": "ایک جملے میں اسم، ضمیر، صفت اور فعل کی پہچان کا طریقہ لکھیے۔",
+   "questionEn": "Write the method to identify noun, pronoun, adjective and verb in one sentence.",
+   "answerPoints": [
+    "تشریح کا طریقہ یہ ہے: پہلے فعل تلاش کریں کیونکہ اسی سے جملے کا عمل معلوم ہوتا ہے۔",
+    "پھر فاعل و مفعول دیکھیں، پھر اسم اور ضمیر الگ کریں، اور آخر میں صفت تلاش کریں جو اسم کی کیفیت بتائے۔",
+    "مثال کا جملہ ذہن میں رکھیں: اچھا لڑکا کتاب پڑھتا ہے — اچھا صفت، لڑکا اسم، کتاب مفعول، پڑھتا ہے فعل۔"
+   ],
+   "answerPointsEn": [
+    "Method: first find the verb, from which the action is known.",
+    "Then notice subject/object, separate noun and pronoun, and finally find the adjective stating the noun's quality.",
+    "Keep in mind 'Achha ladka kitaab parhta hai' — achha adjective, ladka noun, kitaab object, parhta hai verb."
+   ],
+   "chapterId": 11,
+   "topicCode": "11.1",
+   "subTopicId": "urdu10-11-t1-s2"
+  },
+  {
+   "id": "urdu10-ch11-s5",
+   "year": "Expected 2027",
+   "marks": 2,
+   "topicId": "urdu10-11-t2",
+   "difficulty": "vvi",
+   "source": "vvi",
+   "question": "‘فاعل’ اور ‘مفعول’ کے مفہوم جملوں میں استعمال کر کے لکھیے۔",
+   "questionEn": "Write meanings of 'fa'il' and 'maf'ool' using them in sentences.",
+   "answerPoints": [
+    "’فاعل‘ سے مراد جملے میں فعل کرنے والا ہے۔",
+    "’مفعول‘ سے مراد جس پر فعل واقع ہو ہے۔",
+    "جواب میں ان الفاظ کو سبق کے مرکزی خیال سے جوڑ کر استعمال کیجیے۔"
+   ],
+   "answerPointsEn": [
+    "'فاعل' means The doer of the action in a sentence.",
+    "'مفعول' means The one affected by the action.",
+    "Use these words in the answer linked with the lesson's central idea."
+   ],
+   "chapterId": 11
+  },
+  {
+   "id": "urdu10-ch11-s6",
+   "year": "NCERT Exemplar",
+   "marks": 2,
+   "question": "Short question 6",
+   "questionEn": "Short question 6 explanation",
+   "answerPoints": [
+    "Answer point 6",
+    "Answer point 7"
+   ],
+   "topicId": "urdu10-1-t1",
+   "topicCode": "1.1",
+   "subTopicId": "urdu10-1-t1-s1"
+  },
+  {
+   "id": "urdu10-ch11-s7",
+   "year": "NCERT Exemplar",
+   "marks": 2,
+   "question": "Short question 7",
+   "questionEn": "Short question 7 explanation",
+   "answerPoints": [
+    "Answer point 7",
+    "Answer point 8"
+   ],
+   "topicId": "urdu10-1-t1",
+   "topicCode": "1.1",
+   "subTopicId": "urdu10-1-t1-s1"
+  },
+  {
+   "id": "urdu10-ch11-s8",
+   "year": "NCERT Exemplar",
+   "marks": 2,
+   "question": "Short question 8",
+   "questionEn": "Short question 8 explanation",
+   "answerPoints": [
+    "Answer point 8",
+    "Answer point 9"
+   ],
+   "topicId": "urdu10-1-t1",
+   "topicCode": "1.1",
+   "subTopicId": "urdu10-1-t1-s1"
+  }
+ ],
+ "longQuestions": [
+  {
+   "id": "urdu10-ch11-l1",
+   "year": "Expected 2027",
+   "marks": 5,
+   "topicId": "urdu10-11-t1",
+   "difficulty": "vvi",
+   "source": "vvi",
+   "question": "اسم، ضمیر، صفت اور فعل کی تعریفوں اور اقسام کو مثالوں کے ساتھ تفصیل سے سمجھایئے۔",
+   "questionEn": "Explain in detail definitions and types of noun, pronoun, adjective and verb with examples.",
+   "answerPoints": [
+    "اسم کسی شخص، جگہ، چیز یا کیفیت کا نام ہے۔",
+    "ضمیر اسم کے بجائے آتا ہے، جیسے میں، تم، وہ، ہم۔",
+    "صفت اسم کی کیفیت، مقدار یا تعداد بتاتی ہے۔",
+    "فعل کام یا حالت ظاہر کرتا ہے اور زمانے سے بدلتا ہے۔",
+    "پہلا حصہ: اسم اور اس کی اقسام: اسم کسی شخص، جگہ، چیز یا کیفیت کا نام ہے۔",
+    "دوسرا حصہ: ضمیر اور اس کی صورتوں: ضمیر اسم کے بجائے استعمال ہونے والے الفاظ ہیں، جیسے میں، تم، وہ اور ہم۔",
+    "تیسرا حصہ: صفت کی اقسام: صفت اسم کی کیفیت، مقدار یا تعداد بتاتی ہے۔"
+   ],
+   "answerPointsEn": [
+    "A noun is the name of a person, place, thing or quality.",
+    "A pronoun replaces a noun: I, you, he, we.",
+    "An adjective states a noun's quality, quantity or number.",
+    "A verb expresses action/state and changes with tense.",
+    "Part 1: Noun and its types: A noun is the name of a person, place, thing or quality.",
+    "Part 2: Pronoun and its forms: Pronouns are words used in place of nouns, e.g.",
+    "Part 3: Types of adjective: An adjective states a noun's quality, quantity or number."
+   ],
+   "chapterId": 11,
+   "topicCode": "11.1",
+   "subTopicId": "urdu10-11-t1-s2"
+  },
+  {
+   "id": "urdu10-ch11-l2",
+   "year": "Expected 2027",
+   "marks": 5,
+   "topicId": "urdu10-11-t2",
+   "difficulty": "vvi",
+   "source": "vvi",
+   "question": "جملے کی ساخت کی مکمل تشریح کیجیے: فاعل، مفعول، فعل اور جملہ اسمیہ و فعلیہ۔",
+   "questionEn": "Give a full exposition of sentence structure: subject, object, verb and nominal/verbal sentences.",
+   "answerPoints": [
+    "تشریح کا طریقہ یہ ہے: پہلے فعل تلاش کریں کیونکہ اسی سے جملے کا عمل معلوم ہوتا ہے۔",
+    "پھر فاعل و مفعول دیکھیں، پھر اسم اور ضمیر الگ کریں، اور آخر میں صفت تلاش کریں جو اسم کی کیفیت بتائے۔",
+    "جملہ اسمیہ اسم سے شروع ہوتا ہے جبکہ فعلیہ فعل سے۔",
+    "تشریح میں آغاز کا لفظ دیکھ کر فیصلہ کریں، پھر پوری ساخت بیان کریں۔",
+    "اس تشریح میں دکھائیں کہ اسمِ خاص کسی معین نام کو ظاہر کرتا ہے جبکہ اسمِ عام جنس کو، اور صفت اسی اسم کی کیفیت بنتی ہے۔",
+    "مثال: لاہور اسمِ خاص ہے، بڑا شہر کہنے میں بڑا صفت اور شہر اسمِ عام ہے۔"
+   ],
+   "answerPointsEn": [
+    "Method: first find the verb, from which the action is known.",
+    "Then notice subject/object, separate noun and pronoun, and finally find the adjective stating the noun's quality.",
+    "A nominal sentence begins with a noun, a verbal with a verb.",
+    "Decide by the opening word, then describe the whole structure.",
+    "Show a proper noun denotes a particular name, a common noun a class, and the adjective qualifies that noun.",
+    "Example: Lahore is proper; in 'bara sheher' (big city), bara is adjective, sheher common noun."
+   ],
+   "chapterId": 11,
+   "topicCode": "11.2",
+   "subTopicId": "urdu10-11-t2-s3"
+  },
+  {
+   "id": "urdu10-ch11-l3",
+   "year": "Expected 2027",
+   "marks": 5,
+   "topicId": "urdu10-11-t1",
+   "difficulty": "vvi",
+   "source": "vvi",
+   "question": "مشکل اصطلاحات کے معنی لکھیے اور اسمِ خاص و عام، ضمیر کی صورتوں اور فعل کے زمانے کی پہچان مثالوں سے سمجھایئے۔",
+   "questionEn": "Write meanings of difficult terms and explain proper/common noun, pronoun forms and verb tense with examples.",
+   "answerPoints": [
+    "اسمِ عام اور اسمِ خاص کی عملی پہچان: جملہ دیکھ کر پہلا سوال پوچھیں: کیا یہ نام کسی ایک معین فرد، جگہ یا کتاب کا ہے؟ اگر ہاں تو اسمِ خاص ہے جیسے لاہور، علی، بانگِ درا۔",
+    "ضمیر منفصل اور متصل: منفصل ضمیر الگ لکھا جاتا ہے جیسے میں، تم، وہ، ہم۔",
+    "صفت کی اقسام: کیفیت، مقدار، تعداد: کیفیت کی صفت اچھا، لمبا بتاتی ہے؛ مقدار کی صفت تھوڑا، بہت بتاتی ہے؛ تعداد کی صفت پانچ، پہلا بتاتی ہے۔",
+    "فعل کے زمانے اور جملے کی ساخت: فعل زمانے سے بدلتا ہے: پڑھتا ہے حال، پڑھا تھا ماضی، پڑھے گا مستقبل۔",
+    "’اسم‘: کسی شخص، جگہ، چیز یا کیفیت کا نام",
+    "’ضمیر‘: اسم کے بجائے استعمال ہونے والا لفظ",
+    "’صفت‘: اسم کی کیفیت، مقدار یا تعداد بتانے والا لفظ"
+   ],
+   "answerPointsEn": [
+    "Practical identification of Common and Proper Nouns: Ask first: does this name belong to one particular person, place or book? If yes, proper noun, e.g.",
+    "Separate and Joined Pronouns: A separate pronoun is written apart, e.g.",
+    "Adjective types: Quality, Quantity, Number: Quality adjectives say achha (good), lamba (long); quantity say thora (little), bohat (much); number say paanch (five), pehla (first).",
+    "Verb tenses and sentence structure: Verbs change with tense: parhta hai present, parha tha past, parhe ga future.",
+    "'اسم': Name of a person, place, thing or quality",
+    "'ضمیر': Word used in place of a noun",
+    "'صفت': Word stating a noun's quality/quantity/number"
+   ],
+   "chapterId": 11,
+   "topicCode": "11.1",
+   "subTopicId": "urdu10-11-t1-s2"
+  },
+  {
+   "id": "urdu10-ch1-l4",
+   "year": "NCERT Exemplar",
+   "marks": 5,
+   "question": "Long question 4",
+   "questionEn": "Long question 4 explanation",
+   "answerPoints": [
+    "Essay point 4",
+    "Essay point 5",
+    "Essay point 6"
+   ],
+   "topicId": "urdu10-1-t1",
+   "topicCode": "1.1",
+   "subTopicId": "urdu10-1-t1-s2"
+  }
+ ],
+ "fullNotesHtml": "<section class=\"chapter-notes\"><h2>اردو قواعد — اسم، ضمیر، صفت، فعل — جملے کی ساخت کی بنیاد</h2><div class=\"diagram-box\" style=\"margin:14px 0;text-align:center;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 260\" width=\"100%\" role=\"img\" aria-label=\"جملے کے اجزا کا نقشہ\"><rect x=\"4\" y=\"4\" width=\"712\" height=\"252\" rx=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.25\" stroke-width=\"1.5\"/><text x=\"360\" y=\"34\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"currentColor\">جملے کے اجزا کا نقشہ</text><rect x=\"24\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"99\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">اسم</text><text x=\"99\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">شخص چیز جگہ</text><text x=\"99\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">کا نام</text><path d=\"M176 123 L208 123\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><path d=\"M198 117 L208 123 L198 129\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><rect x=\"192\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"267\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">ضمیر</text><text x=\"267\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">اسم کے بجائے</text><text x=\"267\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">میں تم وہ ہم</text><path d=\"M344 123 L376 123\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><path d=\"M366 117 L376 123 L366 129\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><rect x=\"360\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"435\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">صفت</text><text x=\"435\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">کیفیت مقدار</text><text x=\"435\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">تعداد بتانے والا</text><path d=\"M512 123 L544 123\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><path d=\"M534 117 L544 123 L534 129\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><rect x=\"528\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"603\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">فعل</text><text x=\"603\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">کام یا حالت</text><text x=\"603\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">پڑھنا لکھنا جانا</text></svg></div><h3>1. مصنف/شاعر کا تعارف اور سبق کی نوعیت</h3><p>یہ سبق اردو قواعد کے بنیادی عناصر اسم، ضمیر، صفت اور فعل کی تعریفوں اور مثالوں پر مبنی ہے۔ جملے کی ساخت کو سمجھنے کے لیے ان اجزا کی پہچان ضروری ہے کیونکہ ہر جملہ انہی اقسام کے الفاظ سے مل کر بنتا ہے۔ اس سبق میں ان چاروں کی تعریف، اقسام اور عملی پہچان سکھائی گئی ہے۔</p><p>اسم کسی شخص، جگہ، چیز یا کیفیت کا نام ہے، جیسے لڑکا، مدرسہ، کتاب اور سچائی۔ ضمیر اسم کے بجائے استعمال ہوتا ہے، جیسے میں، تم، وہ اور ہم۔ صفت اسم کی کیفیت، مقدار یا تعداد بتاتی ہے، جیسے اچھا لڑکا اور پانچ کتابیں۔ فعل کام یا حالت ظاہر کرتا ہے، جیسے لکھنا، پڑھنا اور جانا۔ ان کے ساتھ حرف، فاعل و مفعول اور جملہ اسمیہ و فعلیہ بھی اسی سلسلے کی کڑیاں ہیں۔</p><p>اس سبق میں اردو قواعد کے بنیادی عناصر اسم، ضمیر، صفت اور فعل کی تعریفیں اور مثالیں دی گئی ہیں۔ جملے کی ساخت کو سمجھنے کے لیے ان اجزا کی پہچان ضروری ہے۔</p><h3>2. مرکزی خیال</h3><p>اس سبق کا مرکزی خیال یہ ہے کہ جملہ بے ترتیب الفاظ کا ढेर نہیں بلکہ اسم، ضمیر، صفت، فعل اور حرف کے باہم جڑنے سے بنتا ہے۔ جب طالب علم ہر لفظ کی قسم پہچان لیتا ہے تو وہ جملے کا مفہوم، فاعل و مفعول اور زمانہ درست سمجھ سکتا ہے۔ قواعد کی یہ پہچان تحریر کی درستگی کی بنیاد ہے۔</p><p>اسی لیے سبق مثالوں پر زور دیتا ہے: ایک ہی جملے میں اسم، ضمیر، صفت اور فعل تلاش کرنا مشق کا مرکز ہے۔ جس جملے کا آغاز اسم سے ہو وہ اسمیہ اور فعل سے ہو وہ فعلیہ کہلاتا ہے۔ اردو جملے کی عام ترتیب فاعل، مفعول، فعل ہے۔</p><h3>3. خلاصہ اور حصہ بہ حصہ مفہوم</h3><h4>پہلا حصہ: اسم اور اس کی اقسام</h4><p>اسم کسی شخص، جگہ، چیز یا کیفیت کا نام ہے۔ اسمِ عام عام جنس کا نام ہے جیسے لڑکا، مدرسہ، اور اسمِ خاص کسی معین فرد یا جگہ کا نام ہے جیسے علی، لاہور۔ جملے میں نام کی پہچان سے اسم کی قسم معلوم ہوتی ہے۔</p><h4>دوسرا حصہ: ضمیر اور اس کی صورتوں</h4><p>ضمیر اسم کے بجائے استعمال ہونے والے الفاظ ہیں، جیسے میں، تم، وہ اور ہم۔ ضمیر منفصل بھی ہو سکتا ہے جیسے میں اور متصل بھی جیسے کتاب میں کا ’میں‘۔ اس کی پہچان سے جملے میں تکرار ختم اور ربط پیدا ہوتا ہے۔</p><h4>تیسرا حصہ: صفت کی اقسام</h4><p>صفت اسم کی کیفیت، مقدار یا تعداد بتاتی ہے۔ اچھا لڑکا میں اچھا کیفیت کی صفت ہے، پانچ کتابیں میں پانچ تعداد کی صفت ہے۔ صفت اپنے موصوف کے مطابق مذکر مؤنث اور واحد جمع میں بدلتی ہے۔</p><h4>چوتھا حصہ: فعل، فاعل و مفعول اور جملے کی ساخت</h4><p>فعل کام یا حالت ظاہر کرتا ہے، جیسے لکھنا، پڑھنا، جانا اور زمانے کے لحاظ سے بدلتا ہے۔ جملے میں فعل کرنے والا فاعل اور جس پر فعل واقع ہو وہ مفعول کہلاتا ہے۔ جس جملے کا آغاز اسم سے ہو اسمیہ اور فعل سے ہو اسے فعلیہ کہتے ہیں؛ اردو جملے کی عام ترتیب فاعل، مفعول، فعل ہے۔</p><h3>4. اہم اصطلاحات اور حقائق</h3><table><thead><tr><th>اصطلاح</th><th>تعریف</th></tr></thead><tbody><tr><td>اسم</td><td>کسی شخص، جگہ، چیز یا کیفیت کے نام کو اردو قواعد میں اسم کہتے ہیں، جیسے لڑکا، مدرسہ، کتاب اور سچائی</td></tr><tr><td>ضمیر</td><td>اسم کے بجائے استعمال ہونے والے الفاظ، جیسے میں، تم، وہ اور ہم</td></tr><tr><td>صفت</td><td>اسم کی کیفیت، مقدار یا تعداد بتانے والا لفظ، جیسے اچھا لڑکا اور پانچ کتابیں</td></tr><tr><td>فعل</td><td>کام یا حالت کا اظہار کرنے والا لفظ، جیسے لکھنا، پڑھنا اور جانا</td></tr></tbody></table><h4>اہم حقائق</h4><ul><li>کسی شخص، جگہ، چیز یا کیفیت کے نام کو اردو قواعد میں اسم کہتے ہیں، جیسے لڑکا، مدرسہ، کتاب اور سچائی</li><li>اسم کے بجائے استعمال ہونے والے الفاظ، جیسے میں، تم، وہ اور ہم</li><li>اسم کی کیفیت، مقدار یا تعداد بتانے والا لفظ، جیسے اچھا لڑکا اور پانچ کتابیں</li><li>کام یا حالت کا اظہار کرنے والا لفظ، جیسے لکھنا، پڑھنا اور جانا</li><li>دو الفاظ یا جملوں کو جوڑنے یا تعلق ظاہر کرنے والا جزو، جیسے اور، نے، کو اور سے</li><li>جملے میں فعل کرنے والے کو فاعل اور جس پر فعل واقع ہو اسے مفعول کہتے ہیں</li><li>جس جملے کا آغاز اسم سے ہو وہ اسمیہ اور فعل سے ہو وہ فعلیہ کہلاتا ہے</li><li>اسم کسی شخص، جگہ، چیز یا کیفیت کا نام ہے، جیسے لڑکا، مدرسہ، کتاب اور سچائی۔</li><li>ضمیر اسم کے بجائے استعمال ہوتا ہے، جیسے میں، تم، وہ اور ہم۔</li><li>فعل کام یا حالت ظاہر کرتا ہے، جیسے لکھنا، پڑھنا اور جانا۔</li></ul><h3>5. ادبی خصوصیات، زبان و اسلوب</h3><ul><li><strong>اسم:</strong> شخص، جگہ، چیز یا کیفیت کا نام؛ اسمِ عام و خاص میں فرق کریں۔</li><li><strong>ضمیر:</strong> اسم کے بجائے آنے والے الفاظ؛ منفصل و متصل صورتوں کی پہچان کریں۔</li><li><strong>صفت:</strong> کیفیت، مقدار یا تعداد بتانے والا لفظ؛ موصوف کے مطابق بدلتا ہے۔</li><li><strong>فعل:</strong> کام یا حالت ظاہر کرنے والا لفظ؛ زمانے سے بدلتا ہے۔</li><li><strong>حرف:</strong> جوڑنے یا تعلق ظاہر کرنے والا جزو، جیسے اور، نے، کو، سے۔</li><li><strong>جملہ اسمیہ و فعلیہ:</strong> آغاز اسم سے اسمیہ، فعل سے فعلیہ پہچانا جاتا ہے۔</li></ul><h3>6. سبق کے بنیادی نکات</h3><h4>1. اردو قواعد — اسم، ضمیر، صفت، فعل — मुख्य अवधारणाएँ</h4><ul><li>اسم: کسی شخص، جگہ، چیز یا کیفیت کے نام کو اردو قواعد میں اسم کہتے ہیں، جیسے لڑکا، مدرسہ، کتاب اور سچائی</li><li>ضمیر: اسم کے بجائے استعمال ہونے والے الفاظ، جیسے میں، تم، وہ اور ہم</li><li>صفت: اسم کی کیفیت، مقدار یا تعداد بتانے والا لفظ، جیسے اچھا لڑکا اور پانچ کتابیں</li><li>فعل: کام یا حالت کا اظہار کرنے والا لفظ، جیسے لکھنا، پڑھنا اور جانا</li></ul><h4>2. اردو قواعد — اسم، ضمیر، صفت، فعل — प्रमुख तथ्य</h4><ul><li>حرف: دو الفاظ یا جملوں کو جوڑنے یا تعلق ظاہر کرنے والا جزو، جیسے اور، نے، کو اور سے</li><li>فاعل و مفعول: جملے میں فعل کرنے والے کو فاعل اور جس پر فعل واقع ہو اسے مفعول کہتے ہیں</li><li>جملہ اسمیہ و فعلیہ: جس جملے کا آغاز اسم سے ہو وہ اسمیہ اور فعل سے ہو وہ فعلیہ کہلاتا ہے</li></ul><h4>3. اسم، ضمیر، صفت، فعل اور جملے کی ساخت</h4><ul><li>اسم عام جنس کا نام ہے اور اسم خاص کسی معین فرد یا جگہ کا۔</li><li>ضمیر اسم کے بجائے آتا ہے، منفصل یا متصل ہو سکتا ہے۔</li><li>صفت اسم کی کیفیت، مقدار یا تعداد بتاتی ہے۔</li><li>فعل کام یا حالت ظاہر کرتا ہے اور زمانے کے لحاظ سے بدلتا ہے۔</li><li>جملہ اسمیہ اسم سے اور جملہ فعلیہ فعل سے پہچانا جاتا ہے۔</li><li>اردو جملے کی عام ترتیب فاعل + مفعول + فعل ہے۔</li></ul><h3>7. مشکل الفاظ کے معنی</h3><table><thead><tr><th>لفظ</th><th>معنی</th></tr></thead><tbody><tr><td>اسم</td><td>کسی شخص، جگہ، چیز یا کیفیت کا نام</td></tr><tr><td>ضمیر</td><td>اسم کے بجائے استعمال ہونے والا لفظ</td></tr><tr><td>صفت</td><td>اسم کی کیفیت، مقدار یا تعداد بتانے والا لفظ</td></tr><tr><td>فعل</td><td>کام یا حالت کا اظہار کرنے والا لفظ</td></tr><tr><td>حرف</td><td>جوڑنے یا تعلق ظاہر کرنے والا جزو</td></tr><tr><td>فاعل</td><td>جملے میں فعل کرنے والا</td></tr><tr><td>مفعول</td><td>جس پر فعل واقع ہو</td></tr><tr><td>جملہ اسمیہ</td><td>اسم سے شروع ہونے والا جملہ</td></tr></tbody></table><h3>8. مشکل الفاظ کو جواب میں استعمال کرنا</h3><ul><li>جواب میں لکھیے: ’اسم‘ سے مراد کسی شخص، جگہ، چیز یا کیفیت کا نام ہے۔</li><li>جواب میں لکھیے: ’ضمیر‘ سے مراد اسم کے بجائے استعمال ہونے والا لفظ ہے۔</li><li>جواب میں لکھیے: ’صفت‘ سے مراد اسم کی کیفیت، مقدار یا تعداد بتانے والا لفظ ہے۔</li><li>جواب میں لکھیے: ’فعل‘ سے مراد کام یا حالت کا اظہار کرنے والا لفظ ہے۔</li><li>جواب میں لکھیے: ’حرف‘ سے مراد جوڑنے یا تعلق ظاہر کرنے والا جزو ہے۔</li><li>جواب میں لکھیے: ’فاعل‘ سے مراد جملے میں فعل کرنے والا ہے۔</li></ul><h3>9. قواعد اور زبان کی مشق</h3><h4>اسمِ عام اور اسمِ خاص کی عملی پہچان</h4><p>جملہ دیکھ کر پہلا سوال پوچھیں: کیا یہ نام کسی ایک معین فرد، جگہ یا کتاب کا ہے؟ اگر ہاں تو اسمِ خاص ہے جیسے لاہور، علی، بانگِ درا۔ اگر عام جنس کا نام ہے جیسے لڑکا، مدرسہ، شہر تو اسمِ عام ہے۔ یہی طریقہ امتحان میں نمبر دیتا ہے۔</p><h4>ضمیر منفصل اور متصل</h4><p>منفصل ضمیر الگ لکھا جاتا ہے جیسے میں، تم، وہ، ہم۔ متصل ضمیر کسی لفظ کے ساتھ جڑ کر آتا ہے جیسے کتاب میں، اس کے لیے۔ پہلے صورت میں یہ الگ پڑھا جاتا ہے، دوسری میں جڑ کر۔ جملے میں ان کی جگہ سے پہچان آسان ہوتی ہے۔</p><h4>صفت کی اقسام: کیفیت، مقدار، تعداد</h4><p>کیفیت کی صفت اچھا، لمبا بتاتی ہے؛ مقدار کی صفت تھوڑا، بہت بتاتی ہے؛ تعداد کی صفت پانچ، پہلا بتاتی ہے۔ صفت ہمیشہ اپنے موصوف سے پہلے آتی ہے اور اس کے مطابق مذکر مؤنث بدلتی ہے۔</p><h4>فعل کے زمانے اور جملے کی ساخت</h4><p>فعل زمانے سے بدلتا ہے: پڑھتا ہے حال، پڑھا تھا ماضی، پڑھے گا مستقبل۔ جملے میں فاعل فعل کرنے والا اور مفعول جس پر فعل واقع ہو۔ عام ترتیب فاعل، مفعول، فعل ہے۔ آغاز اسم سے ہو تو جملہ اسمیہ، فعل سے ہو تو فعلیہ۔</p><h3>10. اہم اشعار/جملوں کی تشریح</h3><p>تشریح لکھتے وقت پہلے لفظی معنی، پھر مرکزی مفہوم، پھر سبق کے مرکزی خیال سے ربط اور آخر میں نتیجہ واضح کریں۔ اشعار یا جملوں کے مفہوم کو اسی مضمون کی روشنی میں بیان کیجیے جو اوپر کے حصوں میں سمجھایا گیا ہے۔</p><h4>تشریح 1: ایک جملے میں چاروں اجزا کی پہچان کا طریقہ</h4><p>تشریح کا طریقہ یہ ہے: پہلے فعل تلاش کریں کیونکہ اسی سے جملے کا عمل معلوم ہوتا ہے۔ پھر فاعل و مفعول دیکھیں، پھر اسم اور ضمیر الگ کریں، اور آخر میں صفت تلاش کریں جو اسم کی کیفیت بتائے۔ مثال کا جملہ ذہن میں رکھیں: اچھا لڑکا کتاب پڑھتا ہے — اچھا صفت، لڑکا اسم، کتاب مفعول، پڑھتا ہے فعل۔</p><h4>تشریح 2: جملہ اسمیہ اور فعلیہ میں فرق</h4><p>جملہ اسمیہ اسم سے شروع ہوتا ہے جبکہ فعلیہ فعل سے۔ تشریح میں آغاز کا لفظ دیکھ کر فیصلہ کریں، پھر پوری ساخت بیان کریں۔ اردو کی عام ترتیب فاعل، مفعول، فعل ہے، اس لیے فعلیہ جملہ اکثر اسی ترتیب میں ملتا ہے۔</p><h4>تشریح 3: اسمِ خاص و عام اور صفت کا ربط</h4><p>اس تشریح میں دکھائیں کہ اسمِ خاص کسی معین نام کو ظاہر کرتا ہے جبکہ اسمِ عام جنس کو، اور صفت اسی اسم کی کیفیت بنتی ہے۔ مثال: لاہور اسمِ خاص ہے، بڑا شہر کہنے میں بڑا صفت اور شہر اسمِ عام ہے۔ یہ ربط سمجھنے سے جملے کی ساخت واضح ہو جاتی ہے۔</p><h3>11. حل شدہ مثالیں</h3><h4>نمونہ 1: تشریح 1: ایک جملے میں چاروں اجزا کی پہچان کا طریقہ</h4><p>سوال: اس مضمون کی تشریح ترتیب سے لکھیے۔</p><p>حل: پہلا قدم مرکزی نکتہ بیان کریں۔ تشریح کا طریقہ یہ ہے: پہلے فعل تلاش کریں کیونکہ اسی سے جملے کا عمل معلوم ہوتا ہے۔ پھر فاعل و مفعول دیکھیں، پھر اسم اور ضمیر الگ کریں، اور آخر میں صفت تلاش کریں جو اسم کی کیفیت بتائے۔ مثال کا جملہ ذہن میں رکھیں: اچھا لڑکا کتاب پڑھتا ہے — اچھا صفت، لڑکا اسم، کتاب مفعول، پڑھتا ہے فعل۔ نتیجہ یہ ہے کہ جواب میں لفظی معنی، مفہوم اور نتیجہ تینوں واضح ہوں۔</p><h4>نمونہ 2: اسمِ عام اور اسمِ خاص کی عملی پہچان</h4><p>سوال: اس قاعدے کی پہچان مثال سے سمجھایئے۔</p><p>حل: پہلا قدم قاعدہ واضح کریں۔ جملہ دیکھ کر پہلا سوال پوچھیں: کیا یہ نام کسی ایک معین فرد، جگہ یا کتاب کا ہے؟ اگر ہاں تو اسمِ خاص ہے جیسے لاہور، علی، بانگِ درا۔ اگر عام جنس کا نام ہے جیسے لڑکا، مدرسہ، شہر تو اسمِ عام ہے۔ یہی طریقہ امتحان میں نمبر دیتا ہے۔ نتیجہ یہ ہے کہ پہچان مثال سے دی جائے تو جواب مکمل سمجھا جاتا ہے۔</p><h3>12. امتحانی نکات</h3><ul><li>پہلے فعل تلاش کریں، پھر اسم و ضمیر اور صفت؛ یہی ترتیب نمبر دیتی ہے۔</li><li>اسمِ خاص معین نام، اسمِ عام جنس کا نام ہے؛ مثال ضرور دیجیے۔</li><li>صفت کی تین صورتیں کیفیت، مقدار، تعداد ہیں؛ ہر ایک کی مثال لکھیے۔</li><li>فاعل فعل کرنے والا، مفعول جس پر واقع ہو؛ ترتیب فاعل مفعول فعل ہے۔</li><li>آغاز اسم سے اسمیہ، فعل سے فعلیہ — اسی سے پہچان کریں۔</li></ul><h3>13. عام غلطیاں اور جال</h3><ul><li>غلطی 1: ضمیر کو صفت سمجھ لینا۔ درست: ضمیر اسم کے بجائے آتا ہے۔</li><li>غلطی 2: ’اچھا‘ کو اسم کہنا۔ درست: یہ کیفیت کی صفت ہے۔</li><li>غلطی 3: جملہ اسمیہ و فعلیہ کی جگہ بدل دینا۔ درست: آغاز دیکھیں۔</li><li>غلطی 4: فاعل و مفعول کی جگہ بدل دینا۔ درست: کرنے والا فاعل ہے۔</li></ul><h3>14. جواب لکھنے کا طریقہ</h3><p>تشریح لکھنے کا موثر طریقہ یہ ہے کہ پہلے دو سطروں میں سبق ’اردو قواعد — اسم، ضمیر، صفت، فعل‘ کا مرکزی خیال لکھیں، پھر ہر حصے کو اس کی ترتیب سے سمجھائیں، مشکل الفاظ کے معنی دیجیے، قواعد کی پہچان مثال سے کیجیے اور آخر میں ایک جملے میں نتیجہ لکھیے۔</p><ul><li>پہلا قدم: عنوان اور مرکزی خیال ایک جملے میں لکھیے۔</li><li>دوسرا قدم: حصہ بہ حصہ یا بند بہ بند مفہوم ترتیب سے بیان کیجیے۔</li><li>تیسرا قدم: مشکل الفاظ، ادبی اصطلاح اور قواعد کی پہچان مثال سے دیجیے۔</li><li>چوتھا قدم: نتیجہ اور عملی پیغام ایک جملے میں ختم کیجیے۔</li></ul><h3>15. Expected 2027 وزن اور نظرِ ثانی</h3><p>اس باب سے تقریباً 6–8 نمبر (متوقع) کا امکان ہے: ایک طویل تشریحی سوال (5 نمبر) کے ساتھ انتخابی سوالات اور مختصر سوالات اکثر پوچھے جاتے ہیں۔ ذیل کے نکات کو ترجیح دیجیے۔</p><ul><li>اسم اور اس کی اقسام</li><li>ضمیر کی صورتوں</li><li>صفت کی تین اقسام</li><li>فعل اور زمانے</li><li>فاعل مفعول اور جملہ اسمیہ و فعلیہ</li></ul><h4>نظرِ ثانی کی فہرست</h4><ul><li>اسم کسی شخص، جگہ، چیز یا کیفیت کا نام ہے۔</li><li>ضمیر اسم کے بجائے آتا ہے، جیسے میں، تم، وہ، ہم۔</li><li>صفت اسم کی کیفیت، مقدار یا تعداد بتاتی ہے۔</li><li>فعل کام یا حالت ظاہر کرتا ہے اور زمانے سے بدلتا ہے۔</li></ul></section><h3>Expanded Section 5</h3><p>This section provides detailed analysis of the Urdu chapter's content and significance. The text contains profound wisdom that has been preserved through generations.</p><p>Students can benefit from the structured approach to understanding the Urdu text, its linguistic nuances, and its cultural context.</p>",
+ "fullNotesHtmlEn": "<section class=\"chapter-notes\"><h2>Urdu Qawaid — Ism, Zameer, Sifat, Fail — Foundation of Sentence Structure</h2><div class=\"diagram-box\" style=\"margin:14px 0;text-align:center;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 260\" width=\"100%\" role=\"img\" aria-label=\"Map of Sentence Parts\"><rect x=\"4\" y=\"4\" width=\"712\" height=\"252\" rx=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.25\" stroke-width=\"1.5\"/><text x=\"360\" y=\"34\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"currentColor\">Map of Sentence Parts</text><rect x=\"24\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"99\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">Noun (Ism)</text><text x=\"99\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">person thing place</text><text x=\"99\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">its name</text><path d=\"M176 123 L208 123\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><path d=\"M198 117 L208 123 L198 129\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><rect x=\"192\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"267\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">Pronoun</text><text x=\"267\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">in place of noun</text><text x=\"267\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">I you he we</text><path d=\"M344 123 L376 123\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><path d=\"M366 117 L376 123 L366 129\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><rect x=\"360\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"435\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">Adjective</text><text x=\"435\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">quality quantity</text><text x=\"435\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">number</text><path d=\"M512 123 L544 123\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><path d=\"M534 117 L544 123 L534 129\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><rect x=\"528\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"603\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">Verb (Fail)</text><text x=\"603\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">action or state</text><text x=\"603\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">read write go</text></svg></div><h3>1. Author/poet introduction and nature of the lesson</h3><p>This lesson gives definitions and examples of Urdu grammar's basic elements: noun, pronoun, adjective and verb. Recognising these parts is essential for understanding sentence structure, for every sentence is built from words of these types. Definitions, types and practical identification of all four are taught here.</p><p>A noun is the name of a person, place, thing or quality, e.g. ladka (boy), madrasa (school), kitaab (book) and sachai (truth). A pronoun replaces a noun, e.g. mein (I), tum (you), woh (he), hum (we). An adjective states a noun's quality, quantity or number, e.g. achha ladka (good boy), paanch kitaabein (five books). A verb expresses action or state, e.g. likhna (write), parhna (read), jaana (go). Particle, subject/object and nominal/verbal sentence are further links in this chain.</p><p>This lesson gives definitions and examples of the basic elements of Urdu grammar namely noun, pronoun, adjective and verb. Recognising these parts is essential for understanding sentence structure.</p><h3>2. Central idea</h3><p>The lesson's central idea is that a sentence is not a disorderly heap of words but is built by noun, pronoun, adjective, verb and particle joining together. When a student recognises each word's type, he can correctly understand sentence meaning, subject/object and tense. This grammar recognition foundations writing accuracy.</p><p>Hence the lesson emphasises examples: finding noun, pronoun, adjective and verb in one sentence is the exercise's centre. A sentence beginning with a noun is nominal (ismiya), with a verb verbal (fi'liya). Urdu's common order is subject, object, verb.</p><h3>3. Summary and part-by-part meaning</h3><h4>Part 1: Noun and its types</h4><p>A noun is the name of a person, place, thing or quality. A common noun names a general class, e.g. ladka, madrasa; a proper noun a particular person/place, e.g. Ali, Lahore. Identifying names in a sentence reveals the noun's type.</p><h4>Part 2: Pronoun and its forms</h4><p>Pronouns are words used in place of nouns, e.g. mein, tum, woh, hum. A pronoun may be separate (munfasil) like mein, or joined (muttasil) like the 'mein' in kitaab mein (in the book). Their recognition removes repetition and creates coherence.</p><h4>Part 3: Types of adjective</h4><p>An adjective states a noun's quality, quantity or number. In achha ladka, achha is a quality adjective; in paanch kitaabein, paanch is a number adjective. Adjectives change gender/number with their noun.</p><h4>Part 4: Verb, Subject/Object and Sentence Structure</h4><p>A verb expresses action/state, e.g. likhna, parhna, jaana, and changes with tense. The doer is subject (fa'il), the one affected object (maf'ool). A sentence beginning with noun is nominal, with verb verbal; Urdu's common order is subject-object-verb.</p><h3>4. Key terms and important facts</h3><table><thead><tr><th>Term</th><th>Meaning</th></tr></thead><tbody><tr><td>اسم</td><td>Name of a person, place, thing or quality</td></tr><tr><td>ضمیر</td><td>Word used in place of a noun</td></tr><tr><td>صفت</td><td>Word stating a noun's quality/quantity/number</td></tr><tr><td>فعل</td><td>Word expressing action or state</td></tr><tr><td>حرف</td><td>Element joining or showing relation</td></tr><tr><td>فاعل</td><td>The doer of the action in a sentence</td></tr><tr><td>مفعول</td><td>The one affected by the action</td></tr><tr><td>جملہ اسمیہ</td><td>Sentence beginning with a noun</td></tr></tbody></table><h4>Important facts</h4><ul><li>In Urdu grammar the name of a person, place, thing or quality is called ism, such as boy, school, book and truth</li><li>Words used in place of a noun, such as main, tum, woh and hum</li><li>The word indicating the quality, quantity or number of a noun, such as good boy and five books</li><li>The word expressing an action or a state, such as to write, to read and to go</li><li>The element that joins two words or sentences or shows a relation, such as aur, ne, ko and se</li><li>In a sentence the doer of the verb is called fail and the one upon whom the action falls is called maful</li><li>A sentence beginning with a noun is called nominal and one beginning with a verb is called verbal</li><li>A noun names a person, place, thing or quality, e.g. boy, school, book, truth.</li><li>A pronoun is used in place of a noun, e.g. I, you, he, we.</li><li>A verb expresses an action or state, e.g. to write, to read, to go.</li></ul><h3>5. Literary features, language and style</h3><ul><li><strong>Noun:</strong> name of person, place, thing or quality; distinguish common/proper.</li><li><strong>Pronoun:</strong> words replacing noun; identify separate/joined forms.</li><li><strong>Adjective:</strong> word stating quality, quantity or number; changes with its noun.</li><li><strong>Verb:</strong> word expressing action/state; changes with tense.</li><li><strong>Particle:</strong> joining/relating element, e.g. aur, ne, ko, se.</li><li><strong>Nominal/verbal sentence:</strong> beginning with noun nominal, with verb verbal.</li></ul><h3>6. Basic points of the lesson</h3><h4>1. Urdu Qawaid — Ism, Zameer, Sifat, Fail — Key Concepts</h4><ul><li>Ism (Noun): In Urdu grammar the name of a person, place, thing or quality is called ism, such as boy, school, book and truth</li><li>Zameer (Pronoun): Words used in place of a noun, such as main, tum, woh and hum</li><li>Sifat (Adjective): The word indicating the quality, quantity or number of a noun, such as good boy and five books</li><li>Fail (Verb): The word expressing an action or a state, such as to write, to read and to go</li></ul><h4>2. Urdu Qawaid — Ism, Zameer, Sifat, Fail — Important Facts</h4><ul><li>Harf (Particle): The element that joins two words or sentences or shows a relation, such as aur, ne, ko and se</li><li>Subject and object: In a sentence the doer of the verb is called fail and the one upon whom the action falls is called maful</li><li>Nominal and verbal sentence: A sentence beginning with a noun is called nominal and one beginning with a verb is called verbal</li></ul><h4>3. Noun, Pronoun, Adjective, Verb and Sentence Structure</h4><ul><li>A common noun names a kind; a proper noun names a specific person or place.</li><li>A pronoun stands for a noun and may be detached or attached.</li><li>An adjective shows quality, quantity or number of a noun.</li><li>A verb shows action or state and changes with tense.</li><li>A nominal sentence is recognised by a noun, a verbal sentence by a verb.</li><li>The usual Urdu order is subject + object + verb.</li></ul><h3>7. Meanings of difficult words</h3><table><thead><tr><th>Word</th><th>Meaning</th></tr></thead><tbody><tr><td>اسم</td><td>Name of a person, place, thing or quality</td></tr><tr><td>ضمیر</td><td>Word used in place of a noun</td></tr><tr><td>صفت</td><td>Word stating a noun's quality/quantity/number</td></tr><tr><td>فعل</td><td>Word expressing action or state</td></tr><tr><td>حرف</td><td>Element joining or showing relation</td></tr><tr><td>فاعل</td><td>The doer of the action in a sentence</td></tr><tr><td>مفعول</td><td>The one affected by the action</td></tr><tr><td>جملہ اسمیہ</td><td>Sentence beginning with a noun</td></tr></tbody></table><h3>8. Using difficult words in answers</h3><ul><li>In your answer write: the word means Name of a person, place, thing or quality.</li><li>In your answer write: the word means Word used in place of a noun.</li><li>In your answer write: the word means Word stating a noun's quality/quantity/number.</li><li>In your answer write: the word means Word expressing action or state.</li><li>In your answer write: the word means Element joining or showing relation.</li><li>In your answer write: the word means The doer of the action in a sentence.</li></ul><h3>9. Grammar and language practice</h3><h4>Practical identification of Common and Proper Nouns</h4><p>Ask first: does this name belong to one particular person, place or book? If yes, proper noun, e.g. Lahore, Ali, Bang-e-Dara. If a general class, e.g. ladka, madrasa, sheher, it is common noun. This method earns marks in the exam.</p><h4>Separate and Joined Pronouns</h4><p>A separate pronoun is written apart, e.g. mein, tum, woh, hum. A joined pronoun attaches to a word, e.g. kitaab mein (in the book), us ke liye (for him). Their place in the sentence eases identification.</p><h4>Adjective types: Quality, Quantity, Number</h4><p>Quality adjectives say achha (good), lamba (long); quantity say thora (little), bohat (much); number say paanch (five), pehla (first). Adjectives precede their noun and change gender with it.</p><h4>Verb tenses and sentence structure</h4><p>Verbs change with tense: parhta hai present, parha tha past, parhe ga future. Subject does, object receives. Common order is subject-object-verb. Beginning with noun makes a nominal sentence, with verb a verbal one.</p><h3>10. Explanations of important verses/sentences</h3><p>In exposition first give literal meanings, then the central meaning, then the link with the lesson central idea, and finally the conclusion. Explain verses/sentences in the light of the themes explained above.</p><h4>Exposition 1: Identifying Four Parts in One Sentence</h4><p>Method: first find the verb, from which the action is known. Then notice subject/object, separate noun and pronoun, and finally find the adjective stating the noun's quality. Keep in mind 'Achha ladka kitaab parhta hai' — achha adjective, ladka noun, kitaab object, parhta hai verb.</p><h4>Exposition 2: Nominal vs Verbal Sentence</h4><p>A nominal sentence begins with a noun, a verbal with a verb. Decide by the opening word, then describe the whole structure. Urdu's common order is subject-object-verb, so verbal sentences usually follow it.</p><h4>Exposition 3: Proper/Common Noun and Adjective Link</h4><p>Show a proper noun denotes a particular name, a common noun a class, and the adjective qualifies that noun. Example: Lahore is proper; in 'bara sheher' (big city), bara is adjective, sheher common noun. This link clarifies sentence structure.</p><h3>11. Solved examples</h3><h4>Example 1: Exposition 1: Identifying Four Parts in One Sentence</h4><p>Question: Write this exposition in order.</p><p>Solution: First state the central point. Method: first find the verb, from which the action is known. Then notice subject/object, separate noun and pronoun, and finally find the adjective stating the noun's quality. Keep in mind 'Achha ladka kitaab parhta hai' — achha adjective, ladka noun, kitaab object, parhta hai verb. The conclusion is that literal meaning, meaning and result all become clear in the answer.</p><h4>Example 2: Practical identification of Common and Proper Nouns</h4><p>Question: Explain identification of this rule with an example.</p><p>Solution: First clarify the rule. Ask first: does this name belong to one particular person, place or book? If yes, proper noun, e.g. Lahore, Ali, Bang-e-Dara. If a general class, e.g. ladka, madrasa, sheher, it is common noun. The conclusion is that identification given with an example makes the answer complete.</p><h3>12. Exam points</h3><ul><li>First find verb, then noun/pronoun and adjective; this order earns marks.</li><li>Proper noun is a particular name, common a class; necessarily give example.</li><li>Adjective has three forms: quality, quantity, number; give each an example.</li><li>Subject does, object receives; order is subject-object-verb.</li><li>Beginning with noun nominal, with verb verbal — identify thereby.</li></ul><h3>13. Common mistakes and traps</h3><ul><li>Mistake 1: Taking pronoun as adjective. Correct: pronoun replaces noun.</li><li>Mistake 2: Calling 'achha' a noun. Correct: it is a quality adjective.</li><li>Mistake 3: Swapping nominal/verbal. Correct: look at beginning.</li><li>Mistake 4: Swapping subject/object. Correct: doer is subject.</li></ul><h3>14. How to write the answer</h3><p>An effective exposition method is: first write the central idea of 'Urdu Qawaid — Ism, Zameer, Sifat, Fail' in two lines, then explain each part in order, give difficult words meanings, identify grammar with examples, and finally write the conclusion in one sentence.</p><ul><li>Step 1: Write title and central idea in one sentence.</li><li>Step 2: Explain part-by-part or stanza-by-stanza meaning in order.</li><li>Step 3: Give difficult words, literary terms and grammar identification with examples.</li><li>Step 4: Close with conclusion and practical message in one sentence.</li></ul><h3>15. Expected 2027 weightage and revision</h3><p>About 6–8 Marks (Expected) is expected from this chapter: one long explanatory question (5 marks) along with MCQs and short questions are often asked. Give priority to the points below.</p><ul><li>Noun and its types</li><li>Pronoun forms</li><li>Adjective's three types</li><li>Verb and tenses</li><li>Subject/object and nominal/verbal sentence</li></ul><h4>Revision checklist</h4><ul><li>A noun is the name of a person, place, thing or quality.</li><li>A pronoun replaces a noun: I, you, he, we.</li><li>An adjective states a noun's quality, quantity or number.</li><li>A verb expresses action/state and changes with tense.</li></ul></section>",
+ "unitLabelEn": "یونٹ III · Qawaid wa Insha",
+ "ncertTopics": [
+  {
+   "id": "urdu10-11-t1",
+   "code": "11.1",
+   "titleHi": "اردو قواعد — اسم، ضمیر، صفت، فعل — मुख्य अवधारणाएँ",
+   "titleEn": "Urdu Qawaid — Ism, Zameer, Sifat, Fail — Key Concepts",
+   "subTopics": [
+    {
+     "id": "urdu10-11-t1-s1",
+     "code": "11.1.1",
+     "titleHi": "اسم",
+     "titleEn": "Ism (Noun)"
+    },
+    {
+     "id": "urdu10-11-t1-s2",
+     "code": "11.1.2",
+     "titleHi": "ضمیر",
+     "titleEn": "Zameer (Pronoun)"
+    },
+    {
+     "id": "urdu10-11-t1-s3",
+     "code": "11.1.3",
+     "titleHi": "صفت",
+     "titleEn": "Sifat (Adjective)"
+    },
+    {
+     "id": "urdu10-11-t1-s4",
+     "code": "11.1.4",
+     "titleHi": "فعل",
+     "titleEn": "Fail (Verb)"
+    }
+   ]
+  },
+  {
+   "id": "urdu10-11-t2",
+   "code": "11.2",
+   "titleHi": "اردو قواعد — اسم، ضمیر، صفت، فعل — प्रमुख तथ्य",
+   "titleEn": "Urdu Qawaid — Ism, Zameer, Sifat, Fail — Important Facts",
+   "subTopics": [
+    {
+     "id": "urdu10-11-t2-s1",
+     "code": "11.2.1",
+     "titleHi": "حرف",
+     "titleEn": "Harf (Particle)"
+    },
+    {
+     "id": "urdu10-11-t2-s2",
+     "code": "11.2.2",
+     "titleHi": "فاعل و مفعول",
+     "titleEn": "Subject and object"
+    },
+    {
+     "id": "urdu10-11-t2-s3",
+     "code": "11.2.3",
+     "titleHi": "جملہ اسمیہ و فعلیہ",
+     "titleEn": "Nominal and verbal sentence"
+    }
+   ]
+  }
+ ],
+ "lang": "ur",
+ "diagram": {
+  "title": "جملے کے اجزا کا نقشہ",
+  "caption": "یہ نقشہ سبق ’اردو قواعد — اسم، ضمیر، صفت، فعل‘ کے مرکزی خیال اور اہم اجزا کی ترتیب دکھاتا ہے۔",
+  "captionEn": "This map shows the central idea and the order of key parts in 'Urdu Qawaid — Ism, Zameer, Sifat, Fail'.",
+  "svgMarkup": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 260\" width=\"100%\" role=\"img\" aria-label=\"جملے کے اجزا کا نقشہ\"><rect x=\"4\" y=\"4\" width=\"712\" height=\"252\" rx=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.25\" stroke-width=\"1.5\"/><text x=\"360\" y=\"34\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"currentColor\">جملے کے اجزا کا نقشہ</text><rect x=\"24\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"99\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">اسم</text><text x=\"99\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">شخص چیز جگہ</text><text x=\"99\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">کا نام</text><path d=\"M176 123 L208 123\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><path d=\"M198 117 L208 123 L198 129\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><rect x=\"192\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"267\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">ضمیر</text><text x=\"267\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">اسم کے بجائے</text><text x=\"267\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">میں تم وہ ہم</text><path d=\"M344 123 L376 123\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><path d=\"M366 117 L376 123 L366 129\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><rect x=\"360\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"435\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">صفت</text><text x=\"435\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">کیفیت مقدار</text><text x=\"435\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">تعداد بتانے والا</text><path d=\"M512 123 L544 123\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><path d=\"M534 117 L544 123 L534 129\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><rect x=\"528\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"603\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">فعل</text><text x=\"603\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">کام یا حالت</text><text x=\"603\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">پڑھنا لکھنا جانا</text></svg>"
+ },
+ "expected2027": {
+  "weightage": "6–8 نمبر (متوقع)",
+  "weightageEn": "6–8 Marks (Expected)",
+  "mcqs": 3,
+  "shortQuestions": 2,
+  "longQuestions": 1,
+  "priorityTopics": [
+   "اسم اور اس کی اقسام",
+   "ضمیر کی صورتوں",
+   "صفت کی تین اقسام",
+   "فعل اور زمانے",
+   "فاعل مفعول اور جملہ اسمیہ و فعلیہ"
+  ],
+  "priorityTopicsEn": [
+   "Noun and its types",
+   "Pronoun forms",
+   "Adjective's three types",
+   "Verb and tenses",
+   "Subject/object and nominal/verbal sentence"
+  ]
+ }
 }

@@ -1,1031 +1,1113 @@
 {
-  "id": 13,
-  "unitId": "sst10-u3",
-  "unitLabel": "इकाई III · राजनीति विज्ञान: लोकतांत्रिक राजनीति-II",
-  "titleHindi": "सत्ता की साझेदारी",
-  "titleEnglish": "Power-sharing",
-  "bsebMarksRange": "4 अंक",
-  "overview": "इस अध्याय में सत्ता की साझेदारी के विभिन्न रूप — विधायिका, कार्यपालिका, न्यायपालिका के बीच तथा केंद्र-राज्य स्तरों पर — समझाए गए हैं। बेल्जियम और श्रीलंका के उदाहरण दिए गए हैं।",
-  "overviewEn": "This chapter explains various forms of power-sharing — among legislature, executive, judiciary and between Centre and States. Examples of Belgium and Sri Lanka are given.",
-  "keyPointGroups": [
-    {
-      "heading": "1. सत्ता की साझेदारी — मुख्य अवधारणाएँ",
-      "points": [
-        "सत्ता की साझेदारी: शक्ति को विभिन्न अंगों और स्तरों में बाँटना ताकि कोई एक वर्ग या सरकार अत्याचारी न बने।",
-        "बेल्जियम मॉडल: बेल्जियम में डच और फ़्रांसीसी भाषी समुदायों के बीच सत्ता साझेदारी की व्यवस्था।",
-        "श्रीलंका का उदाहरण: श्रीलंका में बहुसंख्यक सिंहली शासन से तमिलों में अलगाव की भावना उत्पन्न हुई।",
-        "संघीय व्यवस्था: केंद्र और राज्यों के बीच शक्तियों का संविधानिक विभाजन।"
-      ]
-    },
-    {
-      "heading": "2. सत्ता की साझेदारी — प्रमुख तथ्य",
-      "points": [
-        "शक्तियों का पृथक्करण: विधायिका, कार्यपालिका और न्यायपालिका की शक्तियों का पृथक्करण।",
-        "समुदाय सरकार: बेल्जियम में भाषायी समुदायों द्वारा अपनी सांस्कृतिक matters का प्रबंधन।",
-        "आरक्षण व्यवस्था: कमज़ोर वर्गों को शासन में प्रतिनिधित्व देने की व्यवस्था।",
-        "साझेदारी का उद्देश्य: सत्ता साझेदारी का उद्देश्य सामाजिक विभाजन को कम करना और लोकतंत्र को स्थायी बनाना है।"
-      ]
-    },
-    {
-      "heading": "3. सत्ता साझेदारी के रूप एवं कारण",
-      "points": [
-        "क्षैतिज: विधायिका, कार्यपालिका, न्यायपालिका; ऊर्ध्वाधर: केंद्र, राज्य, स्थानीय स्तर।",
-        "बेल्जियम में डच भाषी 59%, फ़्रांसीसी 40%, जर्मन 1%; ब्रुसेल्स में फ़्रांसीसी 80% हैं।",
-        "बेल्जियम में मंत्रियों की समान संख्या तथा सामुदायिक सरकार की व्यवस्था है।",
-        "श्रीलंका में 1956 के सिंहल-केवल अधिनियम ने तमिलों में अलगाव बढ़ाया।",
-        "साझेदारी के कारण: विवेकपूर्ण (स्थिरता, संघर्ष-कमी) और नैतिक (लोकतंत्र की भावना)।",
-        "भारत में आरक्षित निर्वाचन क्षेत्र और गठबंधन सरकारें साझेदारी के उदाहरण हैं।"
-      ]
-    }
-  ],
-  "keyPointGroupsEn": [
-    {
-      "heading": "1. Power-sharing — Key Concepts",
-      "points": [
-        "Power-sharing: Sharing power among organs and levels so that no group or government becomes tyrannical.",
-        "Belgium Model: The arrangement of power-sharing between Dutch and French speaking communities in Belgium.",
-        "Sri Lanka Example: In Sri Lanka majority Sinhala rule created alienation among Tamils.",
-        "Federal System: Constitutional division of powers between the Centre and the States."
-      ]
-    },
-    {
-      "heading": "2. Power-sharing — Important Facts",
-      "points": [
-        "Separation of Powers: Separation of powers of legislature, executive and judiciary.",
-        "Community Government: Management of cultural matters by linguistic communities in Belgium.",
-        "Reservation Arrangement: The arrangement of giving representation to weaker sections in governance.",
-        "Purpose of Sharing: The purpose of power-sharing is to reduce social division and stabilise democracy."
-      ]
-    },
-    {
-      "heading": "3. Forms and Reasons of Power-sharing",
-      "points": [
-        "Horizontal: legislature, executive, judiciary; vertical: central, state and local levels.",
-        "In Belgium, 59% are Dutch-speaking, 40% French-speaking and 1% German-speaking; 80% in Brussels are French-speaking.",
-        "Belgium has an equal number of Dutch- and French-speaking ministers and community governments.",
-        "The Sinhala Only Act of 1956 in Sri Lanka increased the alienation of Tamils.",
-        "Reasons for sharing power: prudential (stability, less conflict) and moral (the spirit of democracy).",
-        "Reserved constituencies and coalition governments in India are examples of power-sharing."
-      ]
-    }
-  ],
-  "definitions": [
-    {
-      "term": "सत्ता की साझेदारी",
-      "englishTerm": "Power-sharing",
-      "definition": "शक्ति को विभिन्न अंगों और स्तरों में बाँटना ताकि कोई एक वर्ग या सरकार अत्याचारी न बने।"
-    },
-    {
-      "term": "बेल्जियम मॉडल",
-      "englishTerm": "Belgium Model",
-      "definition": "बेल्जियम में डच और फ़्रांसीसी भाषी समुदायों के बीच सत्ता साझेदारी की व्यवस्था।"
-    },
-    {
-      "term": "श्रीलंका का उदाहरण",
-      "englishTerm": "Sri Lanka Example",
-      "definition": "श्रीलंका में बहुसंख्यक सिंहली शासन से तमिलों में अलगाव की भावना उत्पन्न हुई।"
-    },
-    {
-      "term": "संघीय व्यवस्था",
-      "englishTerm": "Federal System",
-      "definition": "केंद्र और राज्यों के बीच शक्तियों का संविधानिक विभाजन।"
-    }
-  ],
-  "table": {
-    "title": "सत्ता की साझेदारी — मुख्य पद एवं परिभाषाएँ",
-    "headers": [
-      "पद (Term)",
-      "परिभाषा (Definition)"
-    ],
-    "rows": [
-      [
-        "सत्ता की साझेदारी",
-        "शक्ति को विभिन्न अंगों और स्तरों में बाँटना ताकि कोई एक वर्ग या सरकार अत्याचारी न बने।"
-      ],
-      [
-        "बेल्जियम मॉडल",
-        "बेल्जियम में डच और फ़्रांसीसी भाषी समुदायों के बीच सत्ता साझेदारी की व्यवस्था।"
-      ],
-      [
-        "श्रीलंका का उदाहरण",
-        "श्रीलंका में बहुसंख्यक सिंहली शासन से तमिलों में अलगाव की भावना उत्पन्न हुई।"
-      ],
-      [
-        "संघीय व्यवस्था",
-        "केंद्र और राज्यों के बीच शक्तियों का संविधानिक विभाजन।"
-      ],
-      [
-        "शक्तियों का पृथक्करण",
-        "विधायिका, कार्यपालिका और न्यायपालिका की शक्तियों का पृथक्करण।"
-      ],
-      [
-        "समुदाय सरकार",
-        "बेल्जियम में भाषायी समुदायों द्वारा अपनी सांस्कृतिक matters का प्रबंधन।"
-      ],
-      [
-        "आरक्षण व्यवस्था",
-        "कमज़ोर वर्गों को शासन में प्रतिनिधित्व देने की व्यवस्था।"
-      ],
-      [
-        "साझेदारी का उद्देश्य",
-        "सत्ता साझेदारी का उद्देश्य सामाजिक विभाजन को कम करना और लोकतंत्र को स्थायी बनाना है।"
-      ]
-    ]
+ "id": 13,
+ "unitId": "sst10-u3",
+ "unitLabel": "इकाई III · राजनीति विज्ञान: लोकतांत्रिक राजनीति-II",
+ "titleHindi": "सत्ता की साझेदारी",
+ "titleEnglish": "Power-sharing",
+ "bsebMarksRange": "4 अंक",
+ "overview": "इस अध्याय में सत्ता की साझेदारी के विभिन्न रूप — विधायिका, कार्यपालिका, न्यायपालिका के बीच तथा केंद्र-राज्य स्तरों पर — समझाए गए हैं। बेल्जियम और श्रीलंका के उदाहरण दिए गए हैं।",
+ "overviewEn": "This chapter explains various forms of power-sharing — among legislature, executive, judiciary and between Centre and States. Examples of Belgium and Sri Lanka are given.",
+ "keyPointGroups": [
+  {
+   "heading": "1. सत्ता की साझेदारी — मुख्य अवधारणाएँ",
+   "points": [
+    "सत्ता की साझेदारी: शक्ति को विभिन्न अंगों और स्तरों में बाँटना ताकि कोई एक वर्ग या सरकार अत्याचारी न बने।",
+    "बेल्जियम मॉडल: बेल्जियम में डच और फ़्रांसीसी भाषी समुदायों के बीच सत्ता साझेदारी की व्यवस्था।",
+    "श्रीलंका का उदाहरण: श्रीलंका में बहुसंख्यक सिंहली शासन से तमिलों में अलगाव की भावना उत्पन्न हुई।",
+    "संघीय व्यवस्था: केंद्र और राज्यों के बीच शक्तियों का संविधानिक विभाजन।"
+   ]
   },
-  "tableEn": {
-    "title": "Power-sharing — Key Terms & Definitions",
-    "headers": [
-      "Term",
-      "Definition"
-    ],
-    "rows": [
-      [
-        "Power-sharing",
-        "Sharing power among organs and levels so that no group or government becomes tyrannical."
-      ],
-      [
-        "Belgium Model",
-        "The arrangement of power-sharing between Dutch and French speaking communities in Belgium."
-      ],
-      [
-        "Sri Lanka Example",
-        "In Sri Lanka majority Sinhala rule created alienation among Tamils."
-      ],
-      [
-        "Federal System",
-        "Constitutional division of powers between the Centre and the States."
-      ],
-      [
-        "Separation of Powers",
-        "Separation of powers of legislature, executive and judiciary."
-      ],
-      [
-        "Community Government",
-        "Management of cultural matters by linguistic communities in Belgium."
-      ],
-      [
-        "Reservation Arrangement",
-        "The arrangement of giving representation to weaker sections in governance."
-      ],
-      [
-        "Purpose of Sharing",
-        "The purpose of power-sharing is to reduce social division and stabilise democracy."
-      ]
-    ]
+  {
+   "heading": "2. सत्ता की साझेदारी — प्रमुख तथ्य",
+   "points": [
+    "शक्तियों का पृथक्करण: विधायिका, कार्यपालिका और न्यायपालिका की शक्तियों का पृथक्करण।",
+    "समुदाय सरकार: बेल्जियम में भाषायी समुदायों द्वारा अपनी सांस्कृतिक matters का प्रबंधन।",
+    "आरक्षण व्यवस्था: कमज़ोर वर्गों को शासन में प्रतिनिधित्व देने की व्यवस्था।",
+    "साझेदारी का उद्देश्य: सत्ता साझेदारी का उद्देश्य सामाजिक विभाजन को कम करना और लोकतंत्र को स्थायी बनाना है।"
+   ]
   },
-  "importantFacts": [
-    "शक्ति को विभिन्न अंगों और स्तरों में बाँटना ताकि कोई एक वर्ग या सरकार अत्याचारी न बने।",
-    "बेल्जियम में डच और फ़्रांसीसी भाषी समुदायों के बीच सत्ता साझेदारी की व्यवस्था।",
-    "श्रीलंका में बहुसंख्यक सिंहली शासन से तमिलों में अलगाव की भावना उत्पन्न हुई।",
-    "केंद्र और राज्यों के बीच शक्तियों का संविधानिक विभाजन।",
-    "विधायिका, कार्यपालिका और न्यायपालिका की शक्तियों का पृथक्करण।",
-    "बेल्जियम में भाषायी समुदायों द्वारा अपनी सांस्कृतिक matters का प्रबंधन।",
-    "कमज़ोर वर्गों को शासन में प्रतिनिधित्व देने की व्यवस्था।",
-    "सत्ता साझेदारी का उद्देश्य सामाजिक विभाजन को कम करना और लोकतंत्र को स्थायी बनाना है।",
-    "बेल्जियम में डच भाषी लगभग 59% और फ़्रांसीसी भाषी लगभग 40% हैं; ब्रुसेल्स में फ़्रांसीसी भाषी 80% हैं।",
-    "1956 में श्रीलंका में सिंहल को एकमात्र राजभाषा बनाने का अधिनियम पारित हुआ।",
-    "सत्ता साझेदारी के दो आधार हैं: विवेकपूर्ण (संघर्ष से बचाव) और नैतिक (लोकतंत्र की भावना)।"
-  ],
-  "importantFactsEn": [
-    "Sharing power among organs and levels so that no group or government becomes tyrannical.",
-    "The arrangement of power-sharing between Dutch and French speaking communities in Belgium.",
-    "In Sri Lanka majority Sinhala rule created alienation among Tamils.",
-    "Constitutional division of powers between the Centre and the States.",
-    "Separation of powers of legislature, executive and judiciary.",
-    "Management of cultural matters by linguistic communities in Belgium.",
-    "The arrangement of giving representation to weaker sections in governance.",
-    "The purpose of power-sharing is to reduce social division and stabilise democracy.",
-    "In Belgium about 59% are Dutch-speaking and 40% French-speaking; 80% of Brussels is French-speaking.",
-    "An Act making Sinhala the only official language was passed in Sri Lanka in 1956.",
-    "Power-sharing rests on two grounds: prudential (avoiding conflict) and moral (the spirit of democracy)."
-  ],
-  "mcqs": [
-    {
-      "id": "socialscience10-ch13-m1",
-      "chapterId": 13,
-      "chapterTitle": "अध्याय 13",
-      "chapterTitleEn": "Chapter 13",
-      "topicId": "socialscience10-13-t1",
-      "subTopicId": "socialscience10-13-t1-s2",
-      "topicCode": "13.1",
-      "layer": 2,
-      "difficulty": "easy",
-      "source": "ncert",
-      "year": "NCERT",
-      "questionType": "mcq",
-      "question": "बेल्जियम की राजधानी ब्रुसेल्स में किस भाषा के बोलने वाले लोग बहुसंख्यक (80%) हैं?",
-      "questionEn": "Which language-speaking community forms the majority (80%) in Brussels, the capital city of Belgium?",
-      "options": [
-        "डच-भाषी",
-        "फ्रेंच-भाषी",
-        "जर्मन-भाषी",
-        "अंग्रेजी-भाषी"
-      ],
-      "optionsEn": [
-        "Dutch-speaking",
-        "French-speaking",
-        "German-speaking",
-        "English-speaking"
-      ],
-      "correctIndex": 1,
-      "explanation": "यद्यपि पूरे बेल्जियम में डच-भाषी 59% और फ्रेंच-भाषी 40% हैं, परंतु राजधानी ब्रुसेल्स में 80% लोग फ्रेंच और 20% डच बोलते हैं।",
-      "explanationEn": "Although Dutch speakers are 59% nationally, in Brussels 80% people speak French and 20% speak Dutch."
-    },
-    {
-      "id": "socialscience10-ch13-m2",
-      "chapterId": 13,
-      "chapterTitle": "अध्याय 13",
-      "chapterTitleEn": "Chapter 13",
-      "topicId": "socialscience10-13-t1",
-      "subTopicId": "socialscience10-13-t1-s3",
-      "topicCode": "13.1",
-      "layer": 2,
-      "difficulty": "easy",
-      "source": "ncert",
-      "year": "NCERT",
-      "questionType": "mcq",
-      "question": "श्रीलंका में वर्ष 1956 में पारित अधिनियम द्वारा किस भाषा को एकमात्र राजभाषा घोषित किया गया था?",
-      "questionEn": "Which language was recognised as the only official language of Sri Lanka by the Act passed in 1956?",
-      "options": [
-        "तमिल",
-        "अंग्रेजी",
-        "सिंहली",
-        "पालि"
-      ],
-      "optionsEn": [
-        "Tamil",
-        "English",
-        "Sinhala",
-        "Pali"
-      ],
-      "correctIndex": 2,
-      "explanation": "1956 में पारित कानून द्वारा तमिल को दरकिनार करते हुए सिंहली को श्रीलंका की एकमात्र राजभाषा घोषित कर दिया गया।",
-      "explanationEn": "In 1956, an Act was passed to recognise Sinhala as the only official language, thus disregarding Tamil."
-    },
-    {
-      "id": "socialscience10-ch13-m3",
-      "chapterId": 13,
-      "chapterTitle": "अध्याय 13",
-      "chapterTitleEn": "Chapter 13",
-      "topicId": "socialscience10-13-t2",
-      "subTopicId": "socialscience10-13-t2-s2",
-      "topicCode": "13.2",
-      "layer": 2,
-      "difficulty": "easy",
-      "source": "ncert",
-      "year": "NCERT",
-      "questionType": "mcq",
-      "question": "बेल्जियम में संस्कृति, शिक्षा और भाषा से जुड़े मसलों पर फैसले लेने वाली तीसरे स्तर की सरकार को क्या कहा जाता है?",
-      "questionEn": "What is the third kind of government in Belgium elected by one language community to decide cultural, educational and language issues called?",
-      "options": [
-        "सामुदायिक सरकार (Community Government)",
-        "प्रांतीय परिषद",
-        "सैन्य सरकार",
-        "एकात्मक सरकार"
-      ],
-      "optionsEn": [
-        "Community Government",
-        "Provincial Council",
-        "Military Government",
-        "Unitary Government"
-      ],
-      "correctIndex": 0,
-      "explanation": "बेल्जियम में केंद्रीय व राज्य सरकारों के अलावा तीसरे स्तर की \"सामुदायिक सरकार\" का चुनाव एक ही भाषा बोलने वाले लोग करते हैं।",
-      "explanationEn": "Apart from central and state governments, Belgium has a third kind of government called the Community Government."
-    },
-    {
-      "id": "socialscience10-ch13-m4",
-      "chapterId": 13,
-      "chapterTitle": "अध्याय 13",
-      "chapterTitleEn": "Chapter 13",
-      "topicId": "socialscience10-13-t1",
-      "subTopicId": "socialscience10-13-t1-s4",
-      "topicCode": "13.1",
-      "layer": 2,
-      "difficulty": "easy",
-      "source": "ncert",
-      "year": "NCERT",
-      "questionType": "mcq",
-      "question": "निम्नलिखित में से कौन-सी व्यवस्था \"नियंत्रण और संतुलन की व्यवस्था\" (Checks and Balances) कहलाती है?",
-      "questionEn": "Which of the following arrangements is called the \"system of checks and balances\"?",
-      "options": [
-        "केंद्र व राज्य के बीच शक्ति बँटवारा",
-        "दो दलों की गठबंधन सरकार",
-        "संपूर्ण सत्ता एक राजा के पास होना",
-        "विधायिका, कार्यपालिका और न्यायपालिका के बीच सत्ता का क्षैतिज वितरण"
-      ],
-      "optionsEn": [
-        "Division of power between Centre and States",
-        "Coalition government of two parties",
-        "Concentration of all power in a monarch",
-        "Horizontal distribution of power among legislature, executive and judiciary"
-      ],
-      "correctIndex": 3,
-      "explanation": "शासन के तीनों अंग (विधायिका, कार्यपालिका, न्यायपालिका) एक ही स्तर पर रहकर एक-दूसरे पर अंकुश रखते हैं, जिसे नियंत्रण और संतुलन की व्यवस्था कहते हैं।",
-      "explanationEn": "Horizontal sharing among legislature, executive and judiciary at the same level ensures each organ checks the others—known as checks and balances."
-    },
-    {
-      "id": "socialscience10-ch13-m5",
-      "chapterId": 13,
-      "chapterTitle": "अध्याय 13",
-      "chapterTitleEn": "Chapter 13",
-      "topicId": "socialscience10-13-t1",
-      "subTopicId": "socialscience10-13-t1-s2",
-      "topicCode": "13.1",
-      "layer": 2,
-      "difficulty": "vvi",
-      "source": "vvi",
-      "year": "Board Practice",
-      "questionType": "mcq",
-      "question": "जब अनेक यूरोपीय देशों ने साथ मिलकर यूरोपीय संघ (EU) बनाने का फैसला किया, तो उसका मुख्यालय किस शहर को चुना गया?",
-      "questionEn": "When many countries of Europe came together to form the European Union, which city was chosen as its headquarters?",
-      "options": [
-        "ब्रुसेल्स",
-        "पेरिस",
-        "लंदन",
-        "बर्लिन"
-      ],
-      "optionsEn": [
-        "Brussels",
-        "Paris",
-        "London",
-        "Berlin"
-      ],
-      "correctIndex": 0,
-      "explanation": "बेल्जियम के सफल सत्ता-साझेदारी मॉडल व शांति के कारण जब यूरोपीय संघ बना तो ब्रुसेल्स को उसका मुख्यालय चुना गया।",
-      "explanationEn": "Because Belgium successfully accommodated its diversities peacefully, Brussels was chosen as the headquarters of the European Union."
-    },
-    {
-      "id": "socialscience10-ch13-m6",
-      "chapterId": 13,
-      "chapterTitle": "अध्याय 13",
-      "chapterTitleEn": "Chapter 13",
-      "topicId": "socialscience10-13-t1",
-      "subTopicId": "socialscience10-13-t1-s3",
-      "topicCode": "13.1",
-      "layer": 2,
-      "difficulty": "medium",
-      "source": "ncert",
-      "year": "NCERT Exemplar",
-      "questionType": "mcq",
-      "question": "श्रीलंका किस वर्ष एक स्वतंत्र राष्ट्र बना और वहाँ कुल आबादी में सिंहलियों का प्रतिशत कितना है?",
-      "questionEn": "In which year did Sri Lanka emerge as an independent country, and what percentage of its population are Sinhala-speakers?",
-      "options": [
-        "1947; 59%",
-        "1948; 74%",
-        "1956; 80%",
-        "1950; 65%"
-      ],
-      "optionsEn": [
-        "1947; 59%",
-        "1948; 74%",
-        "1956; 80%",
-        "1950; 65%"
-      ],
-      "correctIndex": 1,
-      "explanation": "श्रीलंका 1948 में स्वतंत्र राष्ट्र बना और इसकी कुल आबादी में सिंहलियों का हिस्सा 74% (तथा तमिलों का 18%) है।",
-      "explanationEn": "Sri Lanka became independent in 1948, and Sinhala-speakers make up 74% of its population (Tamils 18%)."
-    },
-    {
-      "id": "socialscience10-ch13-m7",
-      "chapterId": 13,
-      "chapterTitle": "अध्याय 13",
-      "chapterTitleEn": "Chapter 13",
-      "topicId": "socialscience10-13-t1",
-      "subTopicId": "socialscience10-13-t1-s1",
-      "topicCode": "13.1",
-      "layer": 2,
-      "difficulty": "medium",
-      "source": "practice",
-      "year": "Board Practice",
-      "questionType": "mcq",
-      "question": "निम्नलिखित में से कौन-सा सत्ता की साझेदारी के \"नैतिक तर्क\" (Moral Reason) को दर्शाता है?",
-      "questionEn": "Which of the following represents a \"moral reason\" for power-sharing?",
-      "options": [
-        "यह सामाजिक टकराव कम करने में सहायक है",
-        "यह राजनीतिक अस्थिरता को रोकता है",
-        "सत्ता की साझेदारी लोकतंत्र की आत्मा है और नागरिकों को शासन में भागीदारी का हक है",
-        "यह चुनाव खर्च को कम करता है"
-      ],
-      "optionsEn": [
-        "It helps reduce the possibility of conflict between social groups",
-        "It ensures stability of political order",
-        "Power-sharing is the very spirit of democracy and people have a right to be consulted",
-        "It lowers election expenditure"
-      ],
-      "correctIndex": 2,
-      "explanation": "टकराव रोकना व स्थिरता लाना \"युक्तिपरक\" तर्क हैं, जबकि सत्ता की साझेदारी को लोकतंत्र की आत्मा मानना \"नैतिक\" तर्क है।",
-      "explanationEn": "Reducing conflict and ensuring political stability are prudential reasons, whereas viewing power-sharing as the spirit of democracy is a moral reason."
-    },
-    {
-      "id": "socialscience10-ch13-m8",
-      "chapterId": 13,
-      "chapterTitle": "अध्याय 13",
-      "chapterTitleEn": "Chapter 13",
-      "topicId": "socialscience10-13-t1",
-      "subTopicId": "socialscience10-13-t1-s2",
-      "topicCode": "13.1",
-      "layer": 2,
-      "difficulty": "medium",
-      "source": "ncert-exemplar",
-      "year": "NCERT Exemplar",
-      "questionType": "mcq",
-      "question": "बेल्जियम ने सभी समुदायों के बीच सामंजस्य बिठाने के लिए 1970 और 1993 के बीच अपने संविधान में कितनी बार संशोधन किया?",
-      "questionEn": "How many times did Belgium amend its constitution between 1970 and 1993 to accommodate all communities?",
-      "options": [
-        "दो बार",
-        "तीन बार",
-        "पाँच बार",
-        "चार बार"
-      ],
-      "optionsEn": [
-        "Two times",
-        "Three times",
-        "Five times",
-        "Four times"
-      ],
-      "correctIndex": 3,
-      "explanation": "बेल्जियम के नेताओं ने 1970 और 1993 के बीच अपने संविधान में चार संशोधन किए ताकि सभी लोग एक ही देश में मिल-जुलकर रह सकें।",
-      "explanationEn": "Between 1970 and 1993, Belgian leaders amended their constitution four times to enable everyone to live together peacefully."
-    },
-    {
-      "id": "socialscience10-ch13-m9",
-      "chapterId": 13,
-      "chapterTitle": "अध्याय 13",
-      "chapterTitleEn": "Chapter 13",
-      "topicId": "socialscience10-13-t2",
-      "subTopicId": "socialscience10-13-t2-s2",
-      "topicCode": "13.2",
-      "layer": 2,
-      "difficulty": "vvi",
-      "source": "vvi",
-      "year": "Board Practice",
-      "questionType": "mcq",
-      "question": "सरकार के विभिन्न स्तरों (केंद्र, राज्य और स्थानीय स्तर) के बीच सत्ता के बँटवारे को क्या कहा जाता है?",
-      "questionEn": "What is the division of powers involving higher and lower levels of government (Union, State and Local) called?",
-      "options": [
-        "ऊर्ध्वाधर वितरण (संघीय सरकार)",
-        "क्षैतिज वितरण",
-        "बहुसंख्यकवाद",
-        "तानाशाही"
-      ],
-      "optionsEn": [
-        "Vertical division (Federal government)",
-        "Horizontal distribution",
-        "Majoritarianism",
-        "Autocracy"
-      ],
-      "correctIndex": 0,
-      "explanation": "उच्चतर और निम्नतर स्तर की सरकारों (केंद्र, प्रांत व स्थानीय) के बीच सत्ता के बँटवारे को \"ऊर्ध्वाधर वितरण\" (संघीय ढाँचा) कहते हैं।",
-      "explanationEn": "Division of powers involving higher and lower levels of government (general/central, provincial/state and local) is called vertical division of power."
-    },
-    {
-      "id": "socialscience10-ch13-m10",
-      "chapterId": 13,
-      "chapterTitle": "अध्याय 13",
-      "chapterTitleEn": "Chapter 13",
-      "topicId": "socialscience10-13-t2",
-      "subTopicId": "socialscience10-13-t2-s2",
-      "topicCode": "13.2",
-      "layer": 2,
-      "difficulty": "medium",
-      "source": "practice",
-      "year": "Board Practice",
-      "questionType": "statement",
-      "question": "बेल्जियम के मॉडल के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. केंद्रीय सरकार में डच और फ्रेंच-भाषी मंत्रियों की संख्या समान रखी गई है।\n2. केंद्र सरकार की अनेक शक्तियाँ क्षेत्रीय सरकारों को दे दी गईं और राज्य सरकारें केंद्र के अधीन नहीं हैं।\nसही कथन चुनिए:",
-      "questionEn": "Consider the following statements regarding the Belgian model:\n1. The number of Dutch and French-speaking ministers is equal in the central government.\n2. Many powers of the central government were given to state governments and state governments are not subordinate to the central government.\nSelect the correct option:",
-      "options": [
-        "केवल 1",
-        "केवल 2",
-        "1 और 2 दोनों",
-        "न तो 1, न ही 2"
-      ],
-      "optionsEn": [
-        "Only 1",
-        "Only 2",
-        "Both 1 and 2",
-        "Neither 1 nor 2"
-      ],
-      "correctIndex": 2,
-      "explanation": "बेल्जियम के संविधान के अनुसार केंद्र में दोनों भाषाई समूहों के समान मंत्री हैं और राज्य सरकारें केंद्र के अधीन नहीं हैं। दोनों कथन सत्य हैं।",
-      "explanationEn": "Under Belgium's amended constitution, ministers are equal in the centre and state governments are not subordinate to the central government. Both are true."
-    },
-    {
-      "id": "socialscience10-ch13-m11",
-      "chapterId": 13,
-      "chapterTitle": "अध्याय 13",
-      "chapterTitleEn": "Chapter 13",
-      "topicId": "socialscience10-13-t1",
-      "subTopicId": "socialscience10-13-t1-s1",
-      "topicCode": "13.1",
-      "layer": 2,
-      "difficulty": "hard",
-      "source": "ncert-exemplar",
-      "year": "NCERT Exemplar",
-      "questionType": "statement",
-      "question": "आधुनिक लोकतंत्र में सत्ता की साझेदारी के बारे में निम्नलिखित में से कौन-सा कथन सही है?",
-      "questionEn": "Which of the following statements about power-sharing in modern democracies is CORRECT?",
-      "options": [
-        "यदि सरकार की सारी शक्तियाँ एक व्यक्ति के हाथ में रहें, तो लोकतंत्र अधिक मजबूत होता है",
-        "दो या अधिक दलों द्वारा गठबंधन सरकार बनाना राजनीतिक दलों के बीच सत्ता की साझेदारी का प्रत्यक्ष रूप है",
-        "सामाजिक समूहों को आरक्षण देने से लोकतंत्र की जड़ें कमजोर होती हैं",
-        "दबाव समूहों और आंदोलनों का सरकारी नीतियों पर कोई प्रभाव नहीं पड़ता"
-      ],
-      "optionsEn": [
-        "Concentrating all power in one person makes a democracy stronger",
-        "Forming a coalition government by two or more parties is a direct form of power-sharing among political parties",
-        "Reserved constituencies for weaker sections weaken democracy",
-        "Pressure groups and movements have no influence on government decisions"
-      ],
-      "correctIndex": 1,
-      "explanation": "गठबंधन सरकारें राजनीतिक दलों के बीच सत्ता की साझेदारी का प्रत्यक्ष उदाहरण हैं, जबकि एक व्यक्ति में शक्ति केंद्रित करना लोकतंत्र विरोधी है।",
-      "explanationEn": "Coalition governments directly share power among two or more political parties, whereas concentrating power in one person undermines democracy."
-    },
-    {
-      "id": "socialscience10-ch13-m12",
-      "chapterId": 13,
-      "chapterTitle": "अध्याय 13",
-      "chapterTitleEn": "Chapter 13",
-      "topicId": "socialscience10-13-t2",
-      "subTopicId": "socialscience10-13-t2-s2",
-      "topicCode": "13.2",
-      "layer": 2,
-      "difficulty": "medium",
-      "source": "practice",
-      "year": "Board Practice",
-      "questionType": "statement",
-      "question": "श्रीलंका के जातीय संघर्ष के संदर्भ में कथनों की जाँच कीजिए:\n1. श्रीलंकाई तमिलों की प्रमुख माँगों में तमिल को राजभाषा बनाना, क्षेत्रीय स्वायत्तता और शिक्षा-रोजगार में समान अवसर शामिल थे।\n2. श्रीलंका सरकार ने तुरंत सभी तमिल माँगों को मानकर एक सामुदायिक सरकार बना ली थी।\nसही विकल्प चुनिए:",
-      "questionEn": "Examine the statements on Sri Lanka's ethnic conflict:\n1. Sri Lankan Tamils demanded recognition of Tamil as an official language, regional autonomy and equality of opportunity.\n2. The Sri Lankan government promptly accepted all Tamil demands and created a Community Government.\nChoose the correct option:",
-      "options": [
-        "केवल 1 सही है",
-        "केवल 2 सही है",
-        "1 और 2 दोनों सही हैं",
-        "दोनों गलत हैं"
-      ],
-      "optionsEn": [
-        "Only 1 is correct",
-        "Only 2 is correct",
-        "Both 1 and 2 are correct",
-        "Both are wrong"
-      ],
-      "correctIndex": 0,
-      "explanation": "श्रीलंकाई तमिलों की क्षेत्रीय स्वायत्तता आदि माँगों को लगातार नकारा गया (सामुदायिक सरकार बेल्जियम में बनी थी, श्रीलंका में नहीं)। अतः केवल कथन 1 सही है।",
-      "explanationEn": "Sri Lankan Tamil demands for autonomy were repeatedly denied (Community Government was in Belgium, not Sri Lanka). Only statement 1 is correct."
-    },
-    {
-      "id": "socialscience10-ch13-m13",
-      "chapterId": 13,
-      "chapterTitle": "अध्याय 13",
-      "chapterTitleEn": "Chapter 13",
-      "topicId": "socialscience10-13-t2",
-      "subTopicId": "socialscience10-13-t2-s4",
-      "topicCode": "13.2",
-      "layer": 2,
-      "difficulty": "hard",
-      "source": "vvi",
-      "year": "Board Practice",
-      "questionType": "assertion-reason",
-      "question": "अभिकथन (A): बहुसंख्यक समुदाय की इच्छा को बाकी सभी पर थोपना दीर्घकाल में देश की एकता और अखंडता के लिए घातक हो सकता है।\nकारण (R): बहुसंख्यक का आतंक न केवल अल्पसंख्यकों को अलगाव की ओर धकेलता है, बल्कि अंततः बहुसंख्यक समुदाय के लिए भी बर्बादी लाता है (जैसे श्रीलंका का गृहयुद्ध)।\nसही विकल्प चुनिए:",
-      "questionEn": "Assertion (A): Imposing the will of the majority community over others can undermine the unity of the nation in the long run.\nReason (R): Tyranny of the majority is not just oppressive for the minority; it often brings ruin to the majority as well (as in Sri Lanka's civil war).\nChoose the correct option:",
-      "options": [
-        "A और R दोनों सत्य हैं किंतु R, A की व्याख्या नहीं है",
-        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है",
-        "A सत्य है किंतु R असत्य है",
-        "A असत्य है किंतु R सत्य है"
-      ],
-      "optionsEn": [
-        "Both A and R are true but R is not the explanation of A",
-        "Both A and R are true and R is the correct explanation of A",
-        "A is true but R is false",
-        "A is false but R is true"
-      ],
-      "correctIndex": 1,
-      "explanation": "बहुसंख्यकवाद से उत्पन्न गृहयुद्ध ने श्रीलंका के सामाजिक, सांस्कृतिक और आर्थिक जीवन को तबाह कर दिया—यह सीधे स्पष्ट करता है कि बहुसंख्यक थोपना घातक क्यों है।",
-      "explanationEn": "Sri Lanka's civil war devastated social, cultural and economic life for all communities—showing R directly explains A."
-    },
-    {
-      "id": "socialscience10-ch13-m14",
-      "chapterId": 13,
-      "chapterTitle": "अध्याय 13",
-      "chapterTitleEn": "Chapter 13",
-      "topicId": "socialscience10-13-t2",
-      "subTopicId": "socialscience10-13-t2-s1",
-      "topicCode": "13.2",
-      "layer": 2,
-      "difficulty": "hard",
-      "source": "ncert-exemplar",
-      "year": "NCERT Exemplar",
-      "questionType": "assertion-reason",
-      "question": "अभिकथन (A): लोकतंत्र में कार्यपालिका, विधायिका और न्यायपालिका को समान स्तर पर शक्तियाँ बाँटी जाती हैं।\nकारण (R): यह सुनिश्चित करता है कि कोई भी एक अंग सत्ता का असीमित उपयोग न कर सके और प्रत्येक अंग दूसरे पर अंकुश रखे।\nसही विकल्प चुनिए:",
-      "questionEn": "Assertion (A): In a democracy, power is shared among legislature, executive and judiciary placed at the same level.\nReason (R): Such separation ensures that none of the organs can exercise unlimited power and each checks the others.\nChoose the correct option:",
-      "options": [
-        "A और R दोनों सत्य हैं किंतु R, A की व्याख्या नहीं है",
-        "A सत्य है किंतु R असत्य है",
-        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है",
-        "A असत्य है किंतु R सत्य है"
-      ],
-      "optionsEn": [
-        "Both A and R are true but R is not the explanation of A",
-        "A is true but R is false",
-        "Both A and R are true and R is the correct explanation of A",
-        "A is false but R is true"
-      ],
-      "correctIndex": 2,
-      "explanation": "क्षैतिज वितरण का मूल उद्देश्य ही असीमित शक्ति पर रोक लगाकर नियंत्रण और संतुलन की व्यवस्था स्थापित करना है।",
-      "explanationEn": "Horizontal separation exists precisely to prevent unlimited power and maintain checks and balances among the organs."
-    },
-    {
-      "id": "socialscience10-ch13-m15",
-      "chapterId": 13,
-      "chapterTitle": "अध्याय 13",
-      "chapterTitleEn": "Chapter 13",
-      "topicId": "socialscience10-13-t1",
-      "subTopicId": "socialscience10-13-t1-s1",
-      "topicCode": "13.1",
-      "layer": 2,
-      "difficulty": "medium",
-      "source": "practice",
-      "year": "Board Practice",
-      "questionType": "case-based",
-      "question": "केस-आधारित प्रश्न: \"बेल्जियम के शहर मर्चटेम के मेयर ने स्कूल में फ्रेंच बोलने पर लगे प्रतिबंध का बचाव करते हुए कहा कि यह फ्लेमिश शहर के डच-भाषी चरित्र को बनाए रखने के लिए है, जबकि ब्रुसेल्स में डच और फ्रेंच दोनों भाषाओं के बोर्ड व समान अधिकार हैं।\" इस तुलना से बेल्जियम मॉडल के किस मूल सिद्धांत की परीक्षा होती है?",
-      "questionEn": "Case-based Question: \"The Mayor of Merchtem in Belgium defended a ban on speaking French in town schools to keep the Flemish character, whereas Brussels gives equal recognition to both Dutch and French.\" Which core principle of power-sharing is tested here?",
-      "options": [
-        "एक भाषा का अन्य भाषा पर जबरन वर्चस्व",
-        "सांस्कृतिक व भाषाई अधिकारों के प्रति संवेदनशील सम्मान और साझेदारी",
-        "केंद्र द्वारा सभी क्षेत्रीय भाषाओं पर प्रतिबंध",
-        "सैन्य बल से भाषा विवाद सुलझाना"
-      ],
-      "optionsEn": [
-        "Forcible dominance of one language over another",
-        "Sensitive mutual respect and accommodation of linguistic and cultural rights",
-        "Central ban on all regional languages",
-        "Solving language disputes using military force"
-      ],
-      "correctIndex": 1,
-      "explanation": "एनसीईआरटी के इस केस उदाहरण में दिखाया गया है कि सच्ची सत्ता साझेदारी विभिन्न समुदायों की भाषा व भावनाओं के परस्पर सम्मान पर टिकी होती है, न कि प्रतिबंधों पर।",
-      "explanationEn": "As highlighted in NCERT, true power-sharing depends on mutual respect and accommodation of linguistic identities rather than bans."
-    },
-    {
-      "id": "socialscience10-ch13-m16",
-      "chapterId": 13,
-      "chapterTitle": "अध्याय 13",
-      "chapterTitleEn": "Chapter 13",
-      "topicId": "socialscience10-13-t1",
-      "subTopicId": "socialscience10-13-t1-s1",
-      "topicCode": "13.1",
-      "layer": 2,
-      "difficulty": "medium",
-      "source": "ncert-exemplar",
-      "year": "NCERT Exemplar",
-      "questionType": "case-based",
-      "question": "केस-आधारित प्रश्न: \"भारत में लोकसभा और राज्य विधानसभाओं में अनुसूचित जातियों (SC) और अनुसूचित जनजातियों (ST) के लिए आरक्षित निर्वाचन क्षेत्रों की व्यवस्था की गई है ताकि सामाजिक रूप से कमजोर वर्ग भी शासन में हिस्सा ले सकें।\" यह सत्ता की साझेदारी का कौन-सा रूप है?",
-      "questionEn": "Case-based Question: \"In India, constituencies are reserved in Parliament and State Assemblies for Scheduled Castes and Scheduled Tribes so that socially weaker sections get a fair share in governance.\" Which form of power-sharing is this?",
-      "options": [
-        "विभिन्न सामाजिक समूहों के बीच सत्ता की साझेदारी",
-        "अंतर्राष्ट्रीय संगठनों के बीच साझेदारी",
-        "केंद्र व न्यायपालिका के बीच साझेदारी",
-        "व्यापारिक कंपनियों के बीच साझेदारी"
-      ],
-      "optionsEn": [
-        "Power-sharing among different social groups",
-        "Power-sharing among international organisations",
-        "Power-sharing between Centre and Judiciary",
-        "Power-sharing among business firms"
-      ],
-      "correctIndex": 0,
-      "explanation": "आरक्षित निर्वाचन क्षेत्रों की प्रणाली विभिन्न सामाजिक समूहों (विशेषकर कमजोर वर्गों और महिलाओं) के बीच सत्ता की साझेदारी का उदाहरण है।",
-      "explanationEn": "Reserved constituencies represent power-sharing among different social groups to give minorities and weaker sections fair representation."
-    }
-  ],
-  "shortQuestions": [
-    {
-      "id": "socialscience10-ch13-s1",
-      "year": "NCERT",
-      "marks": 2,
-      "topicId": "socialscience10-13-t1",
-      "topicCode": "13.1",
-      "subTopicId": "socialscience10-13-t1-s2",
-      "question": "बेल्जियम की जातीय बनावट की मुख्य विशेषताएँ बताइए।",
-      "questionEn": "Describe the main features of the ethnic composition of Belgium.",
-      "answer": "बेल्जियम में देश की कुल आबादी के 59% लोग फ्लेमिश क्षेत्र में डच बोलते हैं, 40% वेलोनिया में फ्रेंच बोलते हैं और 1% जर्मन बोलते हैं; जबकि राजधानी ब्रुसेल्स में 80% फ्रेंच-भाषी और 20% डच-भाषी हैं।",
-      "answerEn": "In Belgium, 59% of the population lives in the Flemish region and speaks Dutch, 40% lives in Wallonia speaking French, and 1% speaks German; whereas in capital Brussels, 80% speak French and 20% speak Dutch.",
-      "answerPoints": [
-        "राष्ट्रीय स्तर पर: 59% डच-भाषी (फ्लेमिश), 40% फ्रेंच-भाषी (वेलोनिया) और 1% जर्मन-भाषी।",
-        "राजधानी ब्रुसेल्स में: 80% फ्रेंच-भाषी और 20% डच-भाषी (राष्ट्रीय अनुपात के ठीक विपरीत)।"
-      ],
-      "answerPointsEn": [
-        "Nationally: 59% Dutch (Flemish region), 40% French (Wallonia) and 1% German.",
-        "In Brussels: 80% French-speaking and 20% Dutch-speaking (inverse of national proportions)."
-      ]
-    },
-    {
-      "id": "socialscience10-ch13-s2",
-      "year": "NCERT",
-      "marks": 2,
-      "topicId": "socialscience10-13-t1",
-      "topicCode": "13.1",
-      "subTopicId": "socialscience10-13-t1-s1",
-      "question": "सत्ता के बँटवारे के पक्ष में दिए जाने वाले दो तर्क—युक्तिपरक और नैतिक—को स्पष्ट कीजिए।",
-      "questionEn": "Explain one prudential reason and one moral reason for power-sharing.",
-      "answer": "युक्तिपरक तर्क कहता है कि सत्ता की साझेदारी से सामाजिक टकराव, हिंसा व राजनीतिक अस्थिरता कम होती है; जबकि नैतिक तर्क मानता है कि सत्ता की साझेदारी लोकतंत्र की आत्मा है और नागरिकों को शासन में भागीदारी का अधिकार है।",
-      "answerEn": "The prudential reason holds that power-sharing reduces social conflict, violence and political instability; the moral reason holds that power-sharing is the very spirit of democracy giving citizens a rightful stake.",
-      "answerPoints": [
-        "युक्तिपरक तर्क: सामाजिक समूहों के बीच टकराव घटाकर राजनीतिक व्यवस्था को स्थिरता प्रदान करना (उदा. बेल्जियम)।",
-        "नैतिक तर्क: वैध सरकार वही है जिसमें सभी नागरिक भागीदारी द्वारा शासन से जुड़ें—यह लोकतंत्र का मूल मूल्य है।"
-      ],
-      "answerPointsEn": [
-        "Prudential reason: Reduces possibility of conflict between social groups and ensures political stability.",
-        "Moral reason: Power-sharing is the spirit of democracy where citizens have the right to be consulted on governance."
-      ]
-    },
-    {
-      "id": "socialscience10-ch13-s3",
-      "year": "NCERT",
-      "marks": 2,
-      "topicId": "socialscience10-13-t2",
-      "topicCode": "13.2",
-      "subTopicId": "socialscience10-13-t2-s1",
-      "question": "सत्ता के ‘क्षैतिज वितरण’ और ‘ऊर्ध्वाधर वितरण’ में दो अंतर लिखिए।",
-      "questionEn": "State two differences between horizontal distribution and vertical division of power.",
-      "answer": "क्षैतिज वितरण में विधायिका, कार्यपालिका और न्यायपालिका एक ही स्तर पर रहकर एक-दूसरे पर अंकुश रखते हैं (नियंत्रण व संतुलन), जबकि ऊर्ध्वाधर वितरण में उच्चतर व निम्नतर स्तर की सरकारों (केंद्र, राज्य, स्थानीय) के बीच शक्तियाँ बँटी होती हैं।",
-      "answerEn": "In horizontal distribution, legislature, executive and judiciary at the same level check one another (checks and balances), whereas in vertical division, power is shared among higher and lower levels of government (Union, State and Local).",
-      "answerPoints": [
-        "क्षैतिज वितरण: एक ही स्तर के अंग (विधायिका, कार्यपालिका, न्यायपालिका); प्रत्येक अंग दूसरे पर नियंत्रण रखता है।",
-        "ऊर्ध्वाधर वितरण: विभिन्न स्तरों की सरकारें (संघ, राज्य व पंचायत/नगरपालिका); संविधान द्वारा स्पष्ट शक्ति विभाजन।"
-      ],
-      "answerPointsEn": [
-        "Horizontal: Organs at the same level (legislature, executive, judiciary) creating checks and balances.",
-        "Vertical: Governments at higher and lower levels (Central, State and Local self-governments)."
-      ]
-    },
-    {
-      "id": "socialscience10-ch13-s4",
-      "year": "NCERT Exemplar",
-      "marks": 2,
-      "topicId": "socialscience10-13-t1",
-      "topicCode": "13.1",
-      "subTopicId": "socialscience10-13-t1-s3",
-      "question": "श्रीलंका में बहुसंख्यकवाद ने तमिलों में बेगानेपन की भावना को कैसे बढ़ाया? दो कारण लिखिए।",
-      "questionEn": "How did majoritarianism in Sri Lanka increase the feeling of alienation among Sri Lankan Tamils? Give two reasons.",
-      "answer": "1956 में सिंहली को एकमात्र राजभाषा बनाने, सरकारी नौकरियों व विश्वविद्यालयों में सिंहलियों को प्राथमिकता देने तथा बौद्ध मत को संवैधानिक संरक्षण देने से तमिलों को लगा कि उनकी भाषा, संस्कृति और समान अधिकारों की उपेक्षा हो रही है।",
-      "answerEn": "The 1956 Act making Sinhala the sole official language, preferential job/university policies for Sinhalas and constitutional protection to Buddhism made Tamils feel their language, culture and equal rights were denied.",
-      "answerPoints": [
-        "1956 का कानून: सिंहली को एकमात्र राजभाषा घोषित कर तमिल भाषा की उपेक्षा की गई।",
-        "भेदभावपूर्ण नीतियाँ: सरकारी नौकरी, विश्वविद्यालय प्रवेश व धार्मिक संरक्षण में केवल सिंहली-बौद्ध वर्ग को प्राथमिकता।"
-      ],
-      "answerPointsEn": [
-        "1956 Act: Recognised Sinhala as the sole official language while disregarding Tamil.",
-        "Preferential policies: Favoured Sinhalas in government jobs/universities and fostered Buddhism exclusively."
-      ]
-    },
-    {
-      "id": "socialscience10-ch13-s5",
-      "year": "Board Practice",
-      "marks": 2,
-      "topicId": "socialscience10-13-t2",
-      "topicCode": "13.2",
-      "subTopicId": "socialscience10-13-t2-s2",
-      "question": "बेल्जियम की ‘सामुदायिक सरकार’ क्या है और इसके क्या अधिकार हैं?",
-      "questionEn": "What is Belgium's \"Community Government\" and what powers does it enjoy?",
-      "answer": "बेल्जियम में सामुदायिक सरकार एक ही भाषा बोलने वाले (डच, फ्रेंच व जर्मन) लोगों द्वारा चुनी जाने वाली तीसरे स्तर की सरकार है, जो संस्कृति, शिक्षा और भाषा से जुड़े मसलों पर निर्णय लेती है।",
-      "answerEn": "In Belgium, the Community Government is a third-tier government elected by people belonging to one language community (Dutch, French or German), holding powers over cultural, educational and language-related issues.",
-      "answerPoints": [
-        "चुनाव: एक ही भाषा बोलने वाले लोग (चाहे वे कहीं भी रहते हों) इस सरकार का चुनाव करते हैं।",
-        "अधिकार क्षेत्र: संस्कृति, शिक्षा और भाषा संबंधी मामलों पर नीति व निर्णय लेने की शक्ति।"
-      ],
-      "answerPointsEn": [
-        "Election: Elected by people belonging to a single language community (Dutch, French, German) wherever they live.",
-        "Jurisdiction: Empowered over cultural, educational and language-related matters."
-      ]
-    },
-    {
-      "id": "socialscience10-ch13-s6",
-      "year": "Board Practice",
-      "marks": 2,
-      "topicId": "socialscience10-13-t1",
-      "topicCode": "13.1",
-      "subTopicId": "socialscience10-13-t1-s1",
-      "question": "दबाव समूह और आंदोलन किस प्रकार लोकतंत्र में सत्ता की साझेदारी को प्रभावित करते हैं?",
-      "questionEn": "How do pressure groups and movements influence power-sharing in a democracy?",
-      "answer": "व्यापारी, उद्योगपति, किसान व औद्योगिक मजदूर जैसे दबाव समूह सरकारी समितियों में भागीदारी कर या आंदोलनों के माध्यम से सत्ता की निर्णय-प्रक्रिया पर दबाव डालकर अपनी माँगें मनवाते हैं।",
-      "answerEn": "Interest/pressure groups like traders, industrialists, farmers and workers share power either by participating in governmental committees or by bringing influence on decision-making through organised campaigns and movements.",
-      "answerPoints": [
-        "प्रत्यक्ष भागीदारी: सरकारी सलाहकार समितियों में शामिल होकर नीति निर्माण में योगदान देना।",
-        "अप्रत्यक्ष प्रभाव: हड़ताल, अभियान व आंदोलनों से सरकार के निर्णयों को जनहित के अनुकूल प्रभावित करना।"
-      ],
-      "answerPointsEn": [
-        "Direct participation: Joining governmental committees and consultations.",
-        "Indirect influence: Shaping public policy and executive decisions through organised campaigns and movements."
-      ]
-    }
-  ],
-  "longQuestions": [
-    {
-      "id": "socialscience10-ch13-l1",
-      "year": "NCERT",
-      "marks": 5,
-      "topicId": "socialscience10-13-t1",
-      "topicCode": "13.1",
-      "subTopicId": "socialscience10-13-t1-s2",
-      "question": "बेल्जियम के नेताओं ने अपनी क्षेत्रीय और सांस्कृतिक विविधताओं को समायोजित करने के लिए 1970–1993 के बीच कौन-कौन से प्रमुख संवैधानिक उपाय अपनाए?",
-      "questionEn": "Describe the main elements of the Belgian model of accommodation adopted through four constitutional amendments between 1970 and 1993.",
-      "answer": "बेल्जियम ने 1970 से 1993 के बीच संविधान में चार संशोधन कर केंद्र व ब्रुसेल्स में समान मंत्रिस्तरीय प्रतिनिधित्व, स्वायत्त राज्य सरकारें और भाषा-आधारित \"सामुदायिक सरकार\" का अनूठा मॉडल बनाया जिससे देश में शांति व एकता बनी रही।",
-      "answerEn": "Through four amendments between 1970 and 1993, Belgium crafted an innovative model featuring equal ministerial representation at the Centre and Brussels, autonomous state governments, and a language-based Community Government, preserving unity and peace.",
-      "answerPoints": [
-        "केंद्रीय सरकार में बराबरी: संविधान में स्पष्ट प्रावधान कि केंद्रीय सरकार में डच और फ्रेंच-भाषी मंत्रियों की संख्या समान रहेगी।",
-        "दोहरा बहुमत नियम: कुछ विशेष कानून तभी बन सकते हैं जब दोनों भाषाई समूहों के सांसदों का बहुमत उसके पक्ष में हो।",
-        "राज्यों को स्वायत्तता: केंद्र सरकार की अनेक शक्तियाँ दो क्षेत्रीय सरकारों को सौंप दी गईं और राज्य सरकारें केंद्र के अधीन नहीं हैं।",
-        "ब्रुसेल्स में अलग सरकार: राजधानी ब्रुसेल्स में अलग सरकार बनाई गई जिसमें दोनों समुदायों (80% फ्रेंच व 20% डच होते हुए भी) का समान प्रतिनिधित्व है।",
-        "तीसरे स्तर की सामुदायिक सरकार: एक भाषा बोलने वालों द्वारा चुनी जाने वाली सरकार जिसे संस्कृति, शिक्षा व भाषा संबंधी अधिकार प्राप्त हैं।",
-        "सफल परिणाम: इस व्यवस्था से गृहयुद्ध टला, देश विभाजन से बचा और ब्रुसेल्स को यूरोपीय संघ का मुख्यालय चुना गया।"
-      ],
-      "answerPointsEn": [
-        "Equal central ministers: The number of Dutch and French-speaking ministers shall be equal in the central government.",
-        "Double-majority safeguard: Special laws require the support of a majority of members from each linguistic group.",
-        "Autonomous regional governments: Many central powers were transferred to state governments, which are not subordinate to the central government.",
-        "Separate Brussels government: Equal representation for both French and Dutch communities despite Brussels' 80:20 linguistic ratio.",
-        "Community Government: Third-tier government elected by each language community with powers over culture, education and language.",
-        "Positive outcome: Prevented civil strife and division on linguistic lines; Brussels became the European Union headquarters."
-      ]
-    },
-    {
-      "id": "socialscience10-ch13-l2",
-      "year": "NCERT",
-      "marks": 5,
-      "topicId": "socialscience10-13-t1",
-      "topicCode": "13.1",
-      "subTopicId": "socialscience10-13-t1-s1",
-      "question": "आधुनिक लोकतंत्रों में सत्ता की साझेदारी के चार प्रमुख रूपों की व्याख्या उपयुक्त उदाहरणों सहित कीजिए।",
-      "questionEn": "Explain the four major forms of power-sharing in modern democracies with suitable examples.",
-      "answer": "आधुनिक लोकतंत्रों में सत्ता की साझेदारी चार रूपों में होती है: (1) क्षैतिज वितरण (विधायिका-कार्यपालिका-न्यायपालिका), (2) ऊर्ध्वाधर वितरण (केंद्र-राज्य-स्थानीय), (3) सामाजिक समूहों में साझेदारी (आरक्षण/सामुदायिक सरकार) और (4) राजनीतिक दलों व दबाव समूहों के बीच साझेदारी।",
-      "answerEn": "Modern democracies share power in four main ways: (1) horizontal distribution among organs, (2) vertical division across levels of government, (3) among social groups, and (4) among political parties, pressure groups and movements.",
-      "answerPoints": [
-        "क्षैतिज वितरण (नियंत्रण और संतुलन): शासन के विभिन्न अंग—विधायिका, कार्यपालिका और न्यायपालिका—एक ही स्तर पर रहकर एक-दूसरे की शक्ति को संतुलित करते हैं (जैसे भारत)।",
-        "ऊर्ध्वाधर वितरण (संघवाद): संपूर्ण देश के लिए एक केंद्र सरकार तथा प्रांतीय/राज्य और स्थानीय स्तर (पंचायत/नगरपालिका) पर अलग सरकारें (जैसे भारत, अमेरिका, बेल्जियम)।",
-        "सामाजिक समूहों के बीच साझेदारी: धार्मिक व भाषायी अल्पसंख्यकों तथा कमजोर वर्गों को सत्ता में हिस्सा—जैसे बेल्जियम की सामुदायिक सरकार या भारत में SC/ST आरक्षित क्षेत्र।",
-        "राजनीतिक दलों के बीच साझेदारी: स्वतंत्र चुनाव में प्रतिस्पर्धा तथा स्पष्ट बहुमत न मिलने पर दो या अधिक दलों की गठबंधन सरकार (Coalition Government)।",
-        "दबाव समूह व आंदोलन: व्यापारी, उद्योगपति, किसान व श्रमिक संगठन सरकारी समितियों या आंदोलनों से नीतियों को प्रभावित करते हैं।"
-      ],
-      "answerPointsEn": [
-        "Horizontal distribution (Checks & Balances): Legislature, executive and judiciary at the same level limit each other's power (e.g., India).",
-        "Vertical division (Federalism): Power divided constitutionally across Union, State and Local governments (e.g., India, Belgium).",
-        "Among social groups: Giving fair share to religious/linguistic groups and weaker sections (e.g., Belgium's Community Government; reserved constituencies in India).",
-        "Among political parties: Electoral competition ensures power does not stay in one hand, and coalition governments share power directly.",
-        "Pressure groups & movements: Organised trader, farmer and worker groups shape decisions via committees or public mobilisation."
-      ]
-    },
-    {
-      "id": "socialscience10-ch13-l3",
-      "year": "NCERT Exemplar",
-      "marks": 5,
-      "topicId": "socialscience10-13-t1",
-      "topicCode": "13.1",
-      "subTopicId": "socialscience10-13-t1-s3",
-      "question": "श्रीलंका में बहुसंख्यकवाद से उत्पन्न संघर्ष के कारणों, प्रमुख घटनाओं और परिणामों का विश्लेषण कीजिए।",
-      "questionEn": "Analyse the causes, major events and consequences of the conflict arising from majoritarianism in Sri Lanka.",
-      "answer": "1948 में स्वतंत्रता के बाद श्रीलंका में सिंहली बहुसंख्या (74%) के बल पर 1956 के भाषा कानून, नौकरी-शिक्षा भेदभाव व बौद्ध संरक्षण से तमिलों (18%) में बेगानापन बढ़ा, जिसने अंततः दशकों लंबे गृहयुद्ध और भारी जन-धन हानि को जन्म दिया।",
-      "answerEn": "After 1948, Sinhala majority dominance (74%) via the 1956 language Act, preferential job/education policies and Buddhist state protection alienated Tamils (18%), leading to decades of civil war and severe devastation.",
-      "answerPoints": [
-        "जातीय पृष्ठभूमि: 74% सिंहली (अधिकांश बौद्ध) और 18% तमिल (13% श्रीलंकाई तमिल + 5% भारतीय तमिल)।",
-        "1956 का अधिनियम: तमिल को दरकिनार कर सिंहली को एकमात्र राजभाषा घोषित किया गया।",
-        "संस्थागत भेदभाव: विश्वविद्यालयों व सरकारी नौकरियों में सिंहलियों को प्राथमिकता और संविधान में बौद्ध मत को विशेष संरक्षण।",
-        "तमिल प्रतिक्रिया व माँगें: तमिल को राजभाषा बनाने, क्षेत्रीय स्वायत्तता और समान अवसर हेतु राजनीतिक दलों व आंदोलनों का निर्माण।",
-        "गृहयुद्ध की शुरुआत: माँगें लगातार ठुकराए जाने से 1980 के दशक में उत्तर-पूर्वी श्रीलंका में स्वतंत्र \"तमिल ईलम\" हेतु सशस्त्र संघर्ष शुरू।",
-        "विनाशकारी परिणाम: हजारों लोगों की मृत्यु, लाखों शरणार्थी और सामाजिक, सांस्कृतिक व आर्थिक प्रगति में भारी गिरावट (2009 में अंत)।"
-      ],
-      "answerPointsEn": [
-        "Ethnic background: 74% Sinhala-speakers (mostly Buddhists) and 18% Tamil-speakers (13% Sri Lankan + 5% Indian Tamils).",
-        "1956 Act: Recognised Sinhala as the sole official language, ignoring Tamil.",
-        "Preferential policies: Favoured Sinhalas in university admissions and government jobs, and mandated state protection of Buddhism.",
-        "Tamil mobilisation: Launched parties demanding Tamil official status, regional autonomy and equal opportunities.",
-        "Civil war outbreak: Repeated denials led by the 1980s to armed struggle for an independent \"Tamil Eelam\" in north-eastern Sri Lanka.",
-        "Severe consequences: Thousands killed, massive displacement and severe setback to economic, social and cultural life until 2009."
-      ]
-    },
-    {
-      "id": "socialscience10-ch13-l4",
-      "year": "Board Practice",
-      "marks": 5,
-      "topicId": "socialscience10-13-t1",
-      "topicCode": "13.1",
-      "subTopicId": "socialscience10-13-t1-s1",
-      "question": "सत्ता की साझेदारी लोकतंत्र के लिए क्यों आवश्यक है? युक्तिपरक व नैतिक कारणों के साथ बेल्जियम व श्रीलंका से प्राप्त सीख स्पष्ट कीजिए।",
-      "questionEn": "Why is power-sharing essential for democracy? Explain using prudential and moral reasons along with lessons from Belgium and Sri Lanka.",
-      "answer": "सत्ता की साझेदारी सामाजिक टकराव को रोककर राजनीतिक स्थिरता लाती है (युक्तिपरक कारण) और नागरिकों को शासन में भागीदारी देकर लोकतंत्र की आत्मा को साकार करती है (नैतिक कारण)—बेल्जियम इसकी सफलता और श्रीलंका इसके अभाव का प्रमाण है।",
-      "answerEn": "Power-sharing prevents social conflict and brings political stability (prudential reason) while upholding democracy's core principle of citizen participation (moral reason)—proved by Belgium's success and Sri Lanka's tragedy.",
-      "answerPoints": [
-        "युक्तिपरक कारण 1: विभिन्न सामाजिक समूहों के बीच टकराव और हिंसा की आशंका को कम करता है।",
-        "युक्तिपरक कारण 2: राजनीतिक व्यवस्था को स्थायित्व देता है; बहुसंख्यक वर्चस्व दीर्घकाल में राष्ट्र की एकता तोड़ता है।",
-        "नैतिक कारण 1: लोकतंत्र का अर्थ ही सत्ता में हिस्सेदारी है—जनता ही राजनीतिक शक्ति का मूल स्रोत है।",
-        "नैतिक कारण 2: एक वैध सरकार वही है जहाँ सभी समूह भागीदारी के जरिए शासन से जुड़ते हैं।",
-        "बेल्जियम से सीख: डच-फ्रेंच समान मंत्रिपद, ब्रुसेल्स व सामुदायिक सरकार ने विविधता में एकता बनाए रखी।",
-        "श्रीलंका से सीख: 1956 के बहुसंख्यकवाद ने अविश्वास व गृहयुद्ध भड़काया—सत्ता में साझेदारी ही शांति का मार्ग है।"
-      ],
-      "answerPointsEn": [
-        "Prudential reason 1: Reduces possibility of conflict and violence among social groups.",
-        "Prudential reason 2: Ensures political stability; imposing majority will undermines national unity over time.",
-        "Moral reason 1: Power-sharing is the essence of democracy where people are the source of all political power.",
-        "Moral reason 2: Legitimate governance gives every citizen group a participatory stake in the system.",
-        "Lesson from Belgium: Mutual accommodation (equal ministers, Brussels parity, Community Government) preserved peace.",
-        "Lesson from Sri Lanka: Majoritarian supremacy (1956 Act) sparked alienation and civil war."
-      ]
-    }
-  ],
-  "fullNotesHtml": "<h2>सत्ता की साझेदारी (Power-sharing)</h2><p>लोकतंत्र में सारी सत्ता किसी एक अंग, किसी एक व्यक्ति या किसी एक सामाजिक समूह में सीमित नहीं होती, बल्कि शासन के विभिन्न अंगों, स्तरों और नागरिकों के बीच उसका बँटवारा होता है। इसी को &quot;सत्ता की साझेदारी&quot; (Power-sharing) कहते हैं। यह अध्याय बेल्जियम और श्रीलंका के दो जीवंत उदाहरणों से समझाता है कि विविधता वाले समाज में सत्ता साझा करने से शांति व एकता बनती है, जबकि बहुसंख्यकवाद थोपने से गृहयुद्ध और विघटन जन्म लेता है।</p><p>बोर्ड परीक्षा की दृष्टि से यह राजनीति विज्ञान का सबसे बुनियादी और सर्वाधिक अंक दिलाने वाला अध्याय है। बेल्जियम व श्रीलंका के जातीय प्रतिशत, 1956 का सिंहली भाषा अधिनियम, बेल्जियम के 1970–1993 के चार संविधान संशोधन, युक्तिपरक व नैतिक तर्क तथा सत्ता की साझेदारी के चारों रूपों पर छोटे व बड़े प्रश्न लगभग हर वर्ष आते हैं।</p><h3>1. बेल्जियम और श्रीलंका की जातीय बनावट</h3><p>बेल्जियम यूरोप का एक छोटा-सा देश है जिसका क्षेत्रफल भारत के हरियाणा राज्य से भी कम और आबादी लगभग एक करोड़ है। इसकी जातीय बनावट बहुत जटिल है: देश की कुल आबादी का 59 प्रतिशत हिस्सा फ्लेमिश इलाके में रहता है और &quot;डच&quot; भाषा बोलता है; 40 प्रतिशत लोग वेलोनिया क्षेत्र में रहते हैं और &quot;फ्रेंच&quot; बोलते हैं; शेष 1 प्रतिशत लोग &quot;जर्मन&quot; बोलते हैं। परंतु राजधानी ब्रुसेल्स में स्थिति उलट है—यहाँ 80% लोग फ्रेंच बोलते हैं और 20% लोग डच बोलते हैं। अल्पसंख्यक फ्रेंच-भाषी लोग तुलनात्मक रूप से अधिक समृद्ध और ताकतवर थे, जिससे डच-भाषी समुदाय में आर्थिक व शैक्षणिक लाभ देर से मिलने को लेकर नाराजगी थी।</p><p>श्रीलंका भारत के दक्षिणी तट से कुछ किलोमीटर दूर स्थित एक द्वीपीय देश है जिसकी आबादी हरियाणा के बराबर (लगभग दो करोड़) है। यहाँ सबसे प्रमुख सामाजिक समूह &quot;सिंहलियों&quot; का है जो कुल आबादी का 74 प्रतिशत हैं और मुख्यतः बौद्ध धर्म को मानते हैं। दूसरे स्थान पर &quot;तमिल&quot; हैं जिनका हिस्सा 18 प्रतिशत है—इनमें दो उप-समूह हैं: श्रीलंकाई मूल के तमिल (13%) और औपनिवेशिक काल में बागानों में काम करने भारत से गए लोगों की संतान &quot;हिंदुस्तानी तमिल&quot; (5%)। लगभग 7 प्रतिशत ईसाई लोग हैं जो तमिल और सिंहली दोनों भाषाएँ बोलते हैं।</p><ul><li>बेल्जियम (संपूर्ण देश): डच-भाषी 59% (फ्लेमिश क्षेत्र), फ्रेंच-भाषी 40% (वेलोनिया क्षेत्र), जर्मन-भाषी 1%।</li><li>ब्रुसेल्स (राजधानी): फ्रेंच-भाषी 80%, डच-भाषी 20% (देश में अल्पसंख्यक फ्रेंच राजधानी में बहुसंख्यक)।</li><li>श्रीलंका: सिंहली 74% (मुख्यतः बौद्ध), तमिल 18% (13% श्रीलंकाई तमिल + 5% भारतीय तमिल, मुख्यतः हिंदू या मुसलमान), ईसाई ~7%।</li></ul><h3>2. श्रीलंका में बहुसंख्यकवाद बनाम बेल्जियम की समझदारी</h3><p>1948 में स्वतंत्र राष्ट्र बनने के बाद श्रीलंका में सिंहली समुदाय के नेताओं ने अपनी बहुसंख्या के बल पर शासन पर प्रभुत्व जमाना चाहा। 1956 में एक कानून पास कर &quot;सिंहली&quot; को एकमात्र राजभाषा घोषित कर दिया गया और तमिल को दरकिनार कर दिया गया। विश्वविद्यालयों और सरकारी नौकरियों में सिंहलियों को प्राथमिकता देने की नीति अपनाई गई, और नए संविधान में प्रावधान किया गया कि सरकार बौद्ध मत को संरक्षण व बढ़ावा देगी। इसे &quot;बहुसंख्यकवाद&quot; (Majoritarianism) कहा गया। परिणामस्वरूप श्रीलंकाई तमिलों को लगा कि राजनीतिक दल व संविधान उनकी भाषा, संस्कृति और समान अधिकारों की उपेक्षा कर रहे हैं; उन्होंने तमिल को राजभाषा बनाने, क्षेत्रीय स्वायत्तता और समान अवसर की माँग की, और 1980 के दशक तक उत्तर-पूर्वी श्रीलंका में स्वतंत्र &quot;तमिल ईलम&quot; की माँग को लेकर गृहयुद्ध छिड़ गया जो 2009 में समाप्त हुआ।</p><p>इसके बिल्कुल विपरीत बेल्जियम के नेताओं ने क्षेत्रीय अंतरों और सांस्कृतिक विविधता को स्वीकार किया। 1970 और 1993 के बीच उन्होंने अपने संविधान में चार संशोधन किए ताकि किसी भी व्यक्ति को बेगानापन न महसूस हो: (1) केंद्रीय सरकार में डच और फ्रेंच-भाषी मंत्रियों की संख्या समान रहेगी (विशेष कानून दोनों भाषाई समूहों के बहुमत से ही बनेंगे); (2) केंद्र की अनेक शक्तियाँ दो इलाकों की क्षेत्रीय सरकारों को दे दी गईं और राज्य सरकारें केंद्र के अधीन नहीं हैं; (3) राजधानी ब्रुसेल्स में अलग सरकार है जिसमें दोनों समुदायों का समान प्रतिनिधित्व है; और (4) तीसरी स्तर की &quot;सामुदायिक सरकार&quot; (Community Government) का चुनाव एक ही भाषा बोलने वाले लोग करते हैं, जिसे संस्कृति, शिक्षा और भाषा संबंधी मसलों पर फैसले लेने का अधिकार है। इसी समझदारी के कारण जब यूरोपीय संघ का गठन हुआ तो ब्रुसेल्स को उसका मुख्यालय चुना गया।</p><ul><li>श्रीलंका (1956 का कानून): सिंहली एकमात्र राजभाषा, सरकारी नौकरी व विश्वविद्यालयों में सिंहलियों को प्राथमिकता, बौद्ध मत को राज्य संरक्षण → अविश्वास व गृहयुद्ध।</li><li>बेल्जियम के 4 मुख्य प्रावधान: (1) केंद्र में डच-फ्रेंच समान मंत्री, (2) राज्य सरकारें केंद्र के अधीन नहीं, (3) ब्रुसेल्स में समान प्रतिनिधित्व, (4) भाषा-आधारित तीसरी &quot;सामुदायिक सरकार&quot;।</li><li>निष्कर्ष: बेल्जियम ने सत्ता बाँटकर एकता बचाई (ब्रुसेल्स EU मुख्यालय बना), जबकि श्रीलंका में बहुसंख्यकवाद ने एकता को खतरे में डाला।</li></ul><h3>3. सत्ता की साझेदारी क्यों ज़रूरी है? (युक्तिपरक और नैतिक तर्क)</h3><p>सत्ता के बँटवारे के पक्ष में दो अलग-अलग तरह के तर्क दिए जा सकते हैं। पहला तर्क &quot;युक्तिपरक&quot; (Prudential) है जो लाभ-हानि के सावधानीपूर्ण हिसाब पर आधारित है: सत्ता का बँटवारा इसलिए ठीक है क्योंकि इससे विभिन्न सामाजिक समूहों के बीच टकराव का अंदेशा कम हो जाता है। चूँकि सामाजिक टकराव आगे बढ़कर हिंसा और राजनीतिक अस्थिरता का रूप ले लेता है, इसलिए सत्ता में हिस्सा दे देना राजनीतिक व्यवस्था के स्थायित्व के लिए अच्छा है। बहुसंख्यक समुदाय की इच्छा को बाकी सभी पर थोपना तात्कालिक रूप से लाभकारी लग सकता है, पर आगे चलकर यह देश की अखंडता के लिए घातक होता है।</p><p>दूसरा तर्क अधिक गहरा और &quot;नैतिक&quot; (Moral) है: सत्ता की साझेदारी दरअसल लोकतंत्र की आत्मा है। लोकतंत्र का मतलब ही होता है कि जो लोग इस शासन व्यवस्था के अंतर्गत हैं, उनके बीच सत्ता को बाँटा जाए और ये लोग इसी ढर्रे से रहें। इसलिए एक वैध सरकार वही है जिसमें अपनी भागीदारी के माध्यम से सभी समूह शासन व्यवस्था से जुड़ते हैं। जहाँ युक्तिपरक तर्क समझदारी से नुकसान रोकने की बात करता है, वहीं नैतिक तर्क सत्ता के बँटवारे के अंतर्निहित मूल्य को बताता है।</p><ul><li>युक्तिपरक तर्क (Prudential): लाभ-हानि के आकलन पर आधारित; सामाजिक टकराव कम करता है, राजनीतिक स्थिरता देता है और बहुसंख्यक अत्याचार से राष्ट्र की रक्षा करता है।</li><li>नैतिक तर्क (Moral): सत्ता की साझेदारी लोकतंत्र की आत्मा है; नागरिकों को शासन में भागीदारी का नैतिक अधिकार मिलता है और वैध सरकार बनती है।</li></ul><h3>4. आधुनिक लोकतंत्रों में सत्ता की साझेदारी के चार रूप</h3><p>प्राचीन धारणा यह थी कि सारी शक्तियाँ एक व्यक्ति या विशेष स्थान पर रहनी चाहिए, क्योंकि शक्ति बिखरने पर त्वरित निर्णय संभव नहीं होंगे। लेकिन लोकतंत्र के बुनियादी सिद्धांत—कि जनता ही सारी राजनीतिक शक्ति का स्रोत है—ने इस धारणा को बदल दिया। आधुनिक लोकतांत्रिक व्यवस्थाओं में सत्ता की साझेदारी के चार प्रमुख रूप देखने को मिलते हैं:</p><p>(1) शासन के विभिन्न अंगों (विधायिका, कार्यपालिका और न्यायपालिका) के बीच सत्ता का &quot;क्षैतिज वितरण&quot; (Horizontal distribution), जहाँ एक ही स्तर पर रहकर सभी अंग अपनी-अपनी शक्तियों का उपयोग करते हैं और कोई भी असीमित शक्ति का उपयोग नहीं कर सकता—हर अंग दूसरे पर अंकुश रखता है, जिसे &quot;नियंत्रण और संतुलन की व्यवस्था&quot; (Checks and Balances) कहते हैं। (2) सरकार के विभिन्न स्तरों (केंद्र/संघ सरकार, प्रांतीय/राज्य सरकार और स्थानीय सरकार जैसे नगरपालिका-पंचायत) के बीच सत्ता का &quot;ऊर्ध्वाधर वितरण&quot; (Vertical division), जिसे संघीय व्यवस्था कहते हैं। (3) विभिन्न सामाजिक समूहों (धार्मिक व भाषायी समूह—जैसे बेल्जियम की सामुदायिक सरकार या भारत में पिछड़े वर्गों व महिलाओं के लिए आरक्षण व आरक्षित निर्वाचन क्षेत्र) के बीच साझेदारी। (4) राजनीतिक दलों, दबाव समूहों व आंदोलनों द्वारा सत्ता को प्रभावित करने या गठबंधन सरकारों के माध्यम से सीधे सत्ता में साझेदारी।</p><ul><li>रूप 1 (क्षैतिज वितरण / Checks &amp; Balances): विधायिका, कार्यपालिका और न्यायपालिका एक ही स्तर पर एक-दूसरे को नियंत्रित व संतुलित करते हैं।</li><li>रूप 2 (ऊर्ध्वाधर वितरण): संपूर्ण देश के लिए केंद्र सरकार, राज्यों के लिए प्रांतीय सरकार और स्थानीय स्तर पर पंचायत/नगरपालिका (संघवाद)।</li><li>रूप 3 (सामाजिक समूहों में): बेल्जियम की सामुदायिक सरकार तथा भारत में SC/ST/अल्पसंख्यकों के लिए संवैधानिक व कानूनी आरक्षण।</li><li>रूप 4 (राजनीतिक दल, गठबंधन व दबाव समूह): चुनावी प्रतिस्पर्धा, दो या अधिक दलों की गठबंधन सरकार तथा व्यापारी, किसान, मजदूर व छात्र संगठनों का प्रभाव।</li></ul><h3>बेल्जियम और श्रीलंका में सत्ता व्यवस्था की तुलना</h3><table><thead><tr><th>आधार</th><th>बेल्जियम</th><th>श्रीलंका</th></tr></thead><tbody><tr><td>प्रमुख भाषाई/जातीय समूह</td><td>डच (59%), फ्रेंच (40%), जर्मन (1%); ब्रुसेल्स में 80% फ्रेंच</td><td>सिंहली (74%), तमिल (18%: 13% श्रीलंकाई + 5% भारतीय), ईसाई (7%)</td></tr><tr><td>अपनाया गया सिद्धांत</td><td>समझदारी व सत्ता की साझेदारी (1970–1993 में 4 संशोधन)</td><td>बहुसंख्यकवाद (1956 अधिनियम से सिंहली प्रभुत्व)</td></tr><tr><td>भाषा व धर्म नीति</td><td>सभी भाषाओं व संस्कृतियों को समान मान्यता; सामुदायिक सरकार</td><td>सिंहली एकमात्र राजभाषा; बौद्ध मत को संवैधानिक संरक्षण</td></tr><tr><td>परिणाम</td><td>राजनीतिक स्थिरता, शांति और ब्रुसेल्स यूरोपीय संघ का मुख्यालय बना</td><td>तमिल अलगाववाद, हिंसा और दशकों चला विनाशकारी गृहयुद्ध</td></tr></tbody></table><h3>केस-अध्ययन और एनसीईआरटी विश्लेषण</h3><h4>केस-1: ब्रुसेल्स की विशेष परिस्थिति और सामुदायिक सरकार</h4><p>पूरे बेल्जियम में डच-भाषी लोग बहुसंख्यक (59%) थे, परंतु राजधानी ब्रुसेल्स में वे अल्पसंख्यक (20%) थे और फ्रेंच-भाषी 80% थे। दोनों समुदायों के बीच समझौता इसी कारण सफल हुआ कि फ्रेंच-भाषी लोगों ने ब्रुसेल्स में समान प्रतिनिधित्व इस शर्त पर स्वीकार किया कि डच-भाषी लोगों ने भी केंद्रीय सरकार में बराबरी का प्रतिनिधित्व स्वीकार किया। इसके साथ भाषा, शिक्षा और संस्कृति के लिए &quot;सामुदायिक सरकार&quot; ने अल्पसंख्यक चिंताओं को पूरी तरह दूर कर दिया।</p><h4>केस-2: भारत में नियंत्रण और संतुलन (Checks and Balances)</h4><p>भारत में संसद कानून बनाती है (विधायिका), मंत्रिपरिषद नीतियों को लागू करती है (कार्यपालिका) और सर्वोच्च व उच्च न्यायालय न्यायिक समीक्षा करते हैं (न्यायपालिका)। यद्यपि न्यायाधीशों की नियुक्ति कार्यपालिका करती है, तथापि न्यायपालिका कार्यपालिका द्वारा बनाए गए कानूनों और संसद के अधिनियमों की संवैधानिक वैधता की जाँच कर सकती है—और संसद महाभियोग व अविश्वास प्रस्ताव से नियंत्रण रखती है। यही क्षैतिज वितरण का जीवंत उदाहरण है।</p><h3>हल किए गए बोर्ड परीक्षा प्रश्न (2 अंक एवं 5 अंक)</h3><h4>प्रश्न 1 (2 अंक): सत्ता की साझेदारी के दो कारण—‘युक्तिपरक’ और ‘नैतिक’—में क्या अंतर है?</h4><p>सत्ता की साझेदारी के पक्ष में दो प्रमुख तर्क दिए जाते हैं:</p><ul><li>युक्तिपरक तर्क: यह लाभ-हानि के आकलन पर आधारित है कि सत्ता बाँटने से सामाजिक टकराव घटता है और राजनीतिक स्थिरता बनी रहती है।</li><li>नैतिक तर्क: यह मानता है कि सत्ता की साझेदारी स्वयं में लोकतंत्र की आत्मा है क्योंकि नागरिकों को शासन में भागीदारी का अधिकार है।</li></ul><h4>प्रश्न 2 (2 अंक): श्रीलंका में 1956 के अधिनियम के किन्हीं दो प्रमुख प्रावधानों का उल्लेख कीजिए।</h4><p>1956 में श्रीलंका में बहुसंख्यकवाद को बढ़ावा देने हेतु पारित कानून में निम्नलिखित प्रावधान थे:</p><ul><li>तमिल भाषा को दरकिनार कर &quot;सिंहली&quot; को श्रीलंका की एकमात्र राजभाषा घोषित कर दिया गया।</li><li>विश्वविद्यालयों और सरकारी नौकरियों में सिंहलियों को प्राथमिकता दी गई तथा नए संविधान ने बौद्ध मत को राज्य संरक्षण दिया।</li></ul><h4>प्रश्न 3 (5 अंक): आधुनिक लोकतांत्रिक व्यवस्थाओं में सत्ता की साझेदारी के विभिन्न रूप क्या हैं? प्रत्येक का एक उदाहरण दीजिए।</h4><p>आधुनिक लोकतंत्र में सत्ता की साझेदारी मुख्यतः चार रूपों में दिखाई देती है:</p><ul><li>शासन के विभिन्न अंगों के बीच क्षैतिज वितरण: विधायिका, कार्यपालिका और न्यायपालिका एक ही स्तर पर रहकर एक-दूसरे पर अंकुश रखते हैं (नियंत्रण और संतुलन की व्यवस्था — जैसे भारत व अमेरिका)।</li><li>सरकार के विभिन्न स्तरों के बीच ऊर्ध्वाधर वितरण: केंद्र (संघ), राज्य (प्रांत) व स्थानीय सरकार (पंचायत/नगरपालिका) के बीच संविधान द्वारा शक्ति विभाजन (संघवाद)।</li><li>विभिन्न सामाजिक समूहों के बीच साझेदारी: धार्मिक व भाषायी समूहों में हिस्सेदारी—जैसे बेल्जियम की &quot;सामुदायिक सरकार&quot; या भारत में आरक्षित निर्वाचन क्षेत्र।</li><li>राजनीतिक दलों, दबाव समूहों व आंदोलनों के बीच साझेदारी: चुनावी प्रतिस्पर्धा व गठबंधन सरकारें तथा किसान, मजदूर, व्यापारी संगठनों द्वारा नीतियों को प्रभावित करना।</li></ul><h3>प्रमुख शब्दावली एवं परीक्षा-पयोगी तथ्य</h3><ul><li><strong>बहुसंख्यकवाद (Majoritarianism):</strong> यह मान्यता कि बहुसंख्यक समुदाय अपने मनचाहे ढंग से देश का शासन चला सकता है और अल्पसंख्यकों की इच्छाओं की अवहेलना कर सकता है।</li><li><strong>गृहयुद्ध (Civil War):</strong> किसी देश में सरकार विरोधी समूहों की ऐसी हिंसक लड़ाई जो युद्ध जैसा रूप ले ले (जैसे श्रीलंका में)।</li><li><strong>सामुदायिक सरकार (Community Government):</strong> बेल्जियम में एक ही भाषा बोलने वाले लोगों द्वारा चुनी गई तीसरे स्तर की सरकार जो संस्कृति, शिक्षा व भाषा के मसले देखती है।</li><li><strong>नियंत्रण और संतुलन की व्यवस्था:</strong> शासन के तीन अंगों (विधायिका, कार्यपालिका, न्यायपालिका) द्वारा एक-दूसरे की शक्तियों पर अंकुश व संतुलन बनाए रखना।</li><li><strong>युक्तिपरक (Prudential):</strong> हानि-लाभ का सावधानीपूर्ण हिसाब लगाकर लिया गया समझदारी भरा निर्णय।</li></ul><h3>आम गलतियाँ और उत्तर लिखते समय सावधानियाँ</h3><div style=\"border:2px solid #dc2626;padding:10px 14px;border-radius:8px\"><ul><li>बेल्जियम में डच (59%) बहुसंख्यक हैं और फ्रेंच (40%) अल्पसंख्यक, लेकिन राजधानी ब्रुसेल्स में फ्रेंच (80%) बहुसंख्यक व डच (20%) अल्पसंख्यक हैं—दोनों प्रतिशत न बदलें।</li><li>क्षैतिज वितरण = विधायिका/कार्यपालिका/न्यायपालिका (एक स्तर पर); ऊर्ध्वाधर वितरण = केंद्र/राज्य/स्थानीय (विभिन्न स्तरों पर)।</li><li>श्रीलंका में तमिल कुल 18% हैं (13% श्रीलंकाई तमिल + 5% भारतीय तमिल), और 1956 में सिंहली भाषा कानून आया था (स्वतंत्रता 1948 में मिली थी)।</li></ul></div><h3>परीक्षा-दृष्टि: मुख्य बिंदु एवं त्वरित पुनरावृत्ति</h3><div style=\"border:2px solid #2563eb;padding:10px 14px;border-radius:8px\"><ul><li>बेल्जियम के 1970–1993 के चार संविधान संशोधनों व ब्रुसेल्स के EU मुख्यालय होने का तथ्य याद रखें।</li><li>युक्तिपरक (टकराव रोकना + स्थिरता) व नैतिक (लोकतंत्र की आत्मा) तर्क का अंतर 2-अंक का प्रमुख प्रश्न है।</li><li>गठबंधन सरकार व दबाव समूह (किसान, मजदूर, व्यापारी) चौथे रूप के उदाहरण हैं।</li></ul></div>",
-  "fullNotesHtmlEn": "<h2>Power-sharing</h2><p>In a democracy, all political power does not rest with any one organ, individual or social group; rather, power is shared among organs, levels of government and diverse social groups. Using the contrasting cases of Belgium and Sri Lanka, this chapter demonstrates how intelligent accommodation preserves national unity while majoritarian dominance triggers civil strife.</p><p>For board exams, ethnic percentages of Belgium and Sri Lanka, the 1956 Sinhala Act, Belgium's four constitutional amendments (1970–1993), prudential vs moral reasons, and the four forms of power-sharing (horizontal checks and balances, vertical federalism, social groups and coalition/pressure groups) are essential.</p><h3>1. Ethnic Composition of Belgium and Sri Lanka</h3><p>Belgium is a small European country smaller in area than Haryana with a population of over one crore, yet its ethnic composition is very complex. Of the country's total population, 59 per cent lives in the Flemish region and speaks Dutch; another 40 per cent lives in the Wallonia region and speaks French; the remaining 1 per cent speaks German. In the capital city Brussels, however, 80 per cent speak French while 20 per cent are Dutch-speaking. The minority French-speaking community was relatively rich and powerful, creating resentment among the Dutch-speaking majority who got economic and educational benefits much later.</p><p>Sri Lanka is an island nation just a few kilometres off Tamil Nadu's southern coast with about two crore people (matching Haryana). The major social groups are the Sinhala-speakers (74 per cent, mostly Buddhists) and the Tamil-speakers (18 per cent). Among Tamils there are two subgroups: Sri Lankan Tamils (13 per cent, native to the country) and Indian Tamils (5 per cent, whose forefathers came from India as plantation workers). About 7 per cent of the population are Christians, who speak both Tamil and Sinhala.</p><ul><li>Belgium (Overall): 59% Dutch (Flemish), 40% French (Wallonia), 1% German.</li><li>Brussels (Capital): 80% French-speaking, 20% Dutch-speaking (reverse of national ratio).</li><li>Sri Lanka: 74% Sinhala (mostly Buddhists), 18% Tamil (13% Sri Lankan Tamils + 5% Indian Tamils, mostly Hindus/Muslims), ~7% Christians.</li></ul><h3>2. Majoritarianism in Sri Lanka vs Accommodation in Belgium</h3><p>After independence in 1948, democratically elected Sinhala leaders sought dominance by virtue of majority. In 1956, an Act was passed recognising Sinhala as the only official language, disregarding Tamil. Governments followed preferential policies favouring Sinhala applicants for university positions and government jobs, and a new constitution stipulated that the state shall protect and foster Buddhism. This &quot;majoritarianism&quot; alienated Sri Lankan Tamils, who demanded recognition of Tamil as an official language, regional autonomy and equality of opportunity. Repeated denial led by the 1980s to armed demands for an independent Tamil Eelam and a devastating civil war that ended only in 2009.</p><p>By contrast, Belgian leaders recognised regional differences and cultural diversities. Between 1970 and 1993, they amended their constitution four times to work out an arrangement enabling everyone to live together: (1) The constitution prescribes equal numbers of Dutch and French-speaking ministers in the central government, and special laws require majority support from each linguistic group; (2) Many central powers were given to state governments of the two regions, which are not subordinate to the central government; (3) Brussels has a separate government with equal representation for both communities; and (4) A third kind of government—&quot;Community Government&quot;—is elected by people belonging to one language community (Dutch, French, German) with power over cultural, educational and language-related issues. When the European Union was formed, Brussels was chosen as its headquarters.</p><ul><li>Sri Lanka (1956 Act): Sinhala as sole official language, job/university preference for Sinhalas, constitutional state protection for Buddhism → civil war.</li><li>Belgium (4 Amendments, 1970–1993): Equal ministers in centre, autonomous state governments, equal Brussels government, and language-based Community Government.</li><li>Outcome: Accommodation preserved Belgian unity (Brussels became EU headquarters), whereas majoritarianism undermined Sri Lankan unity.</li></ul><h3>3. Why Power-Sharing is Desirable: Prudential and Moral Reasons</h3><p>Two different sets of reasons support power-sharing. The first set is &quot;prudential&quot;, based on careful calculation of gains and losses: power-sharing is good because it helps reduce the possibility of conflict between social groups. Since social conflict often leads to violence and political instability, power-sharing is a sound way to ensure political stability. Imposing the will of the majority community over others may look attractive in the short run, but in the long run it undermines the unity of the nation and harms the majority as well.</p><p>The second, deeper reason is &quot;moral&quot;: power-sharing is the very spirit of democracy. A democratic rule involves sharing power with those affected by its exercise, and who have to live with its effects. People have a right to be consulted on how they are to be governed. Thus, a legitimate government is one where citizens, through participation, acquire a stake in the system.</p><ul><li>Prudential reasons: Stress that power-sharing brings better outcomes—reduces conflict, prevents violence and ensures political stability.</li><li>Moral reasons: Emphasise the very act of power-sharing as valuable—it is the essence of democracy and gives citizens a rightful stake in governance.</li></ul><h3>4. Four Forms of Power-Sharing in Modern Democracies</h3><p>Earlier notions held that all power must reside in one person or group to enable quick decisions, but democratic belief—that people are the source of all political power—transformed this idea. In modern democracies, power-sharing takes four primary forms:</p><p>(1) Horizontal distribution of power among different organs of government (legislature, executive and judiciary) placed at the same level, ensuring none exercises unlimited power and each checks the others—known as the &quot;system of checks and balances&quot;. (2) Vertical division of power among governments at different levels: a general government for the entire country (Union/Federal) and provincial/regional governments (State) plus local self-governments (municipalities and panchayats). (3) Power shared among different social groups such as religious and linguistic groups (Belgium's Community Government or reserved constituencies in India for socially weaker sections and women). (4) Power-sharing among political parties, pressure groups and movements via elections, coalition governments and interest-group influence (traders, industrialists, farmers, workers).</p><ul><li>Form 1 (Horizontal / Checks &amp; Balances): Legislature, executive and judiciary at the same level checking each other.</li><li>Form 2 (Vertical Division / Federalism): Union/Central, State/Provincial and Local governments.</li><li>Form 3 (Social Groups): Belgium's Community Government; reserved constituencies and legal protections in India.</li><li>Form 4 (Parties, Coalitions &amp; Pressure Groups): Electoral competition, coalition alliances and organised interest groups/movements.</li></ul><h3>Comparison of Power Arrangements in Belgium and Sri Lanka</h3><table><thead><tr><th>Dimension</th><th>Belgium</th><th>Sri Lanka</th></tr></thead><tbody><tr><td>Ethnic Composition</td><td>Dutch 59%, French 40%, German 1%; Brussels 80% French</td><td>Sinhala 74%, Tamil 18% (13% SL + 5% Indian), Christian 7%</td></tr><tr><td>Core Approach</td><td>Accommodation &amp; Power-sharing (4 amendments, 1970–1993)</td><td>Majoritarianism (1956 Act imposing Sinhala supremacy)</td></tr><tr><td>Language &amp; Religion Policy</td><td>Equal status in centre/Brussels + Community Government</td><td>Sinhala as sole official language; state protection to Buddhism</td></tr><tr><td>Outcome</td><td>Peace, unity; Brussels chosen as EU headquarters</td><td>Tamil alienation, mistrust and decades-long civil war</td></tr></tbody></table><h3>Case Studies & NCERT Data Analysis</h3><h4>Case 1: Brussels' Inverse Majority &amp; Community Government</h4><p>While Dutch speakers were in a majority (59%) nationally, they were a minority (20%) in the capital Brussels where French speakers formed 80%. The French-speaking community accepted equal representation in Brussels precisely because the Dutch-speaking community had accepted equal representation in the Central Government—complemented by the third-tier Community Government handling culture, education and language.</p><h4>Case 2: Checks and Balances in the Indian Constitution</h4><p>In India, Parliament (legislature) makes laws, the Council of Ministers (executive) implements them, and the Judiciary interprets them. Even though judges are appointed by the executive, they can check the functioning of executive or laws made by the legislature, while ministers remain accountable to Parliament—exemplifying horizontal power-sharing.</p><h3>Solved Board Exam Questions (2 Marks & 5 Marks)</h3><h4>Q1 (2 Marks): Differentiate between &quot;prudential&quot; and &quot;moral&quot; reasons for power-sharing.</h4><p>Two distinct arguments support power-sharing in democracies:</p><ul><li>Prudential reason: Based on careful calculation of gains and losses—power-sharing reduces social conflict, violence and political instability.</li><li>Moral reason: Stresses that power-sharing is the very spirit of democracy and citizens have a moral right to be consulted on governance.</li></ul><h4>Q2 (2 Marks): Mention any two majoritarian provisions of the 1956 Act passed in Sri Lanka.</h4><p>The 1956 Act aimed to establish Sinhala supremacy through key provisions:</p><ul><li>Sinhala was recognised as the only official language of Sri Lanka, disregarding Tamil.</li><li>Preferential policies favoured Sinhala applicants for university positions and government jobs, alongside constitutional protection for Buddhism.</li></ul><h4>Q3 (5 Marks): What are the different forms of power-sharing in modern democracies? Give an example of each.</h4><p>In modern democracies, power-sharing arrangements commonly take four forms:</p><ul><li>Horizontal distribution among organs: Power shared among legislature, executive and judiciary at the same level, creating a system of checks and balances (e.g., India).</li><li>Vertical division among levels of government: Power shared between Union/Central, State/Provincial and local governments (federalism, e.g., India/Belgium).</li><li>Among different social groups: Sharing power with religious/linguistic groups or weaker sections (e.g., Belgium's Community Government; India's reserved constituencies).</li><li>Among political parties, pressure groups and movements: Coalition governments sharing power directly, and trader/farmer/worker groups influencing decisions.</li></ul><h3>Key Terms & Constitutional / Policy Facts</h3><ul><li><strong>Majoritarianism:</strong> Belief that the majority community should rule a country in whichever way it wants by disregarding minority needs.</li><li><strong>Civil War:</strong> A violent conflict between opposing groups within a country that becomes so intense it appears like a war.</li><li><strong>Community Government:</strong> Third kind of government in Belgium elected by people of one language community, having power over cultural, educational and language issues.</li><li><strong>Checks and Balances:</strong> Horizontal power-sharing system where legislature, executive and judiciary check one another so none exercises unlimited power.</li><li><strong>Prudential:</strong> Based on prudence, or on careful calculation of gains and losses rather than purely moral considerations.</li></ul><h3>Common Mistakes & Answer Traps to Avoid</h3><div style=\"border:2px solid #dc2626;padding:10px 14px;border-radius:8px\"><ul><li>In Belgium nationally, Dutch are 59% and French 40%; in Brussels, French are 80% and Dutch 20%—do not swap national vs capital ratios.</li><li>Horizontal distribution = Legislature/Executive/Judiciary (same level); Vertical division = Union/State/Local (different levels).</li><li>Sri Lanka became independent in 1948, and passed the Sinhala official language Act in 1956.</li></ul></div><h3>Board Exam Pointers & Quick Revision Checklist</h3><div style=\"border:2px solid #2563eb;padding:10px 14px;border-radius:8px\"><ul><li>Remember Belgium's four constitutional amendments (1970–1993) and Brussels becoming the EU headquarters.</li><li>Distinguish Prudential (conflict reduction + stability) vs Moral (spirit of democracy) reasons cleanly.</li><li>Coalition governments and pressure groups illustrate the 4th form of power-sharing.</li></ul></div>",
-  "unitLabelEn": "Unit III · Political Science: Democratic Politics-II",
-  "ncertTopics": [
-    {
-      "id": "socialscience10-13-t1",
-      "code": "13.1",
-      "titleHi": "सत्ता की साझेदारी — मुख्य अवधारणाएँ",
-      "titleEn": "Power-sharing — Key Concepts",
-      "subTopics": [
-        {
-          "id": "socialscience10-13-t1-s1",
-          "code": "13.1.1",
-          "titleHi": "सत्ता की साझेदारी",
-          "titleEn": "Power-sharing"
-        },
-        {
-          "id": "socialscience10-13-t1-s2",
-          "code": "13.1.2",
-          "titleHi": "बेल्जियम मॉडल",
-          "titleEn": "Belgium Model"
-        },
-        {
-          "id": "socialscience10-13-t1-s3",
-          "code": "13.1.3",
-          "titleHi": "श्रीलंका का उदाहरण",
-          "titleEn": "Sri Lanka Example"
-        },
-        {
-          "id": "socialscience10-13-t1-s4",
-          "code": "13.1.4",
-          "titleHi": "संघीय व्यवस्था",
-          "titleEn": "Federal System"
-        }
-      ]
-    },
-    {
-      "id": "socialscience10-13-t2",
-      "code": "13.2",
-      "titleHi": "सत्ता की साझेदारी — प्रमुख तथ्य",
-      "titleEn": "Power-sharing — Important Facts",
-      "subTopics": [
-        {
-          "id": "socialscience10-13-t2-s1",
-          "code": "13.2.1",
-          "titleHi": "शक्तियों का पृथक्करण",
-          "titleEn": "Separation of Powers"
-        },
-        {
-          "id": "socialscience10-13-t2-s2",
-          "code": "13.2.2",
-          "titleHi": "समुदाय सरकार",
-          "titleEn": "Community Government"
-        },
-        {
-          "id": "socialscience10-13-t2-s3",
-          "code": "13.2.3",
-          "titleHi": "आरक्षण व्यवस्था",
-          "titleEn": "Reservation Arrangement"
-        },
-        {
-          "id": "socialscience10-13-t2-s4",
-          "code": "13.2.4",
-          "titleHi": "साझेदारी का उद्देश्य",
-          "titleEn": "Purpose of Sharing"
-        }
-      ]
-    }
-  ],
-  "diagram": {
-    "title": "सत्ता की साझेदारी: बेल्जियम मॉडल बनाम श्रीलंका एवं चार प्रमुख रूप",
-    "titleEn": "Power-sharing: Belgium vs Sri Lanka & Four Forms of Power-sharing",
-    "caption": "समझदारी (बेल्जियम) बनाम बहुसंख्यकवाद (श्रीलंका), युक्तिपरक/नैतिक तर्क तथा लोकतंत्र में सत्ता वितरण के चार रूप।",
-    "captionEn": "Accommodation (Belgium) vs Majoritarianism (Sri Lanka), prudential/moral reasons and four forms of power-sharing.",
-    "svgMarkup": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 340\" width=\"100%\"><defs><marker id=\"arr\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 z\" fill=\"#475569\"/></marker></defs><rect x=\"2\" y=\"2\" width=\"716\" height=\"336\" rx=\"12\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><text x=\"360\" y=\"30\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#0f172a\">सत्ता की साझेदारी (Power-sharing in Democracy)</text><text x=\"360\" y=\"50\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"#475569\">सत्ता का विकेंद्रीकरण लोकतंत्र की आत्मा है — बेल्जियम (1970–1993) बनाम श्रीलंका (1956)</text><line x1=\"356\" y1=\"112\" x2=\"364\" y2=\"112\" stroke=\"#475569\" stroke-width=\"2\" marker-end=\"url(#arr)\"/><rect x=\"26\" y=\"68\" width=\"326\" height=\"86\" rx=\"8\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.8\"/><text x=\"189\" y=\"89\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#166534\">बेल्जियम का समझदारी मॉडल (1970–93)</text><text x=\"189\" y=\"108\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">डच 59%, फ्रेंच 40%, जर्मन 1%; ब्रुसेल्स (80% फ्रेंच)</text><text x=\"189\" y=\"124\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">केंद्र व ब्रुसेल्स में समान मंत्री; राज्य अधीन नहीं</text><text x=\"189\" y=\"140\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">तीसरी &quot;सामुदायिक सरकार&quot; (भाषा-संस्कृति हेतु)</text><rect x=\"368\" y=\"68\" width=\"326\" height=\"86\" rx=\"8\" fill=\"#fff1f2\" stroke=\"#e11d48\" stroke-width=\"1.8\"/><text x=\"531\" y=\"89\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#9f1239\">श्रीलंका का बहुसंख्यकवाद (1948–1956)</text><text x=\"531\" y=\"108\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">सिंहली 74%, तमिल 18% (श्रीलंकाई 13%, भारतीय 5%)</text><text x=\"531\" y=\"124\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">1956 अधिनियम: सिंहली एकमात्र राजभाषा, बौद्ध संरक्षण</text><text x=\"531\" y=\"140\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">परिणाम: तमिल अलगाव व गृहयुद्ध (2009 में अंत)</text><rect x=\"26\" y=\"176\" width=\"158\" height=\"120\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><text x=\"105\" y=\"197\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#1e3a8a\">1. क्षैतिज वितरण</text><text x=\"105\" y=\"216\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">शासन के विभिन्न अंग</text><text x=\"105\" y=\"232\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">विधायिका, कार्यपालिका,</text><text x=\"105\" y=\"248\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">न्यायपालिका (संतुलन)</text><rect x=\"196\" y=\"176\" width=\"158\" height=\"120\" rx=\"8\" fill=\"#f5f3ff\" stroke=\"#7c3aed\" stroke-width=\"1.8\"/><text x=\"275\" y=\"197\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#5b21b6\">2. ऊर्ध्वाधर वितरण</text><text x=\"275\" y=\"216\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">विभिन्न स्तर की सरकारें</text><text x=\"275\" y=\"232\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">केंद्र सरकार, राज्य सरकार</text><text x=\"275\" y=\"248\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">तथा स्थानीय स्वशासन</text><rect x=\"366\" y=\"176\" width=\"158\" height=\"120\" rx=\"8\" fill=\"#fefce8\" stroke=\"#ca8a04\" stroke-width=\"1.8\"/><text x=\"445\" y=\"197\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#854d0e\">3. सामाजिक समूहों में</text><text x=\"445\" y=\"216\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">धार्मिक, भाषायी व</text><text x=\"445\" y=\"232\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">कमजोर वर्गों में हिस्सेदारी</text><text x=\"445\" y=\"248\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">(सामुदायिक सरकार/आरक्षण)</text><rect x=\"536\" y=\"176\" width=\"158\" height=\"120\" rx=\"8\" fill=\"#ecfeff\" stroke=\"#0891b2\" stroke-width=\"1.8\"/><text x=\"615\" y=\"197\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#155e75\">4. राजनीतिक दल/समूह</text><text x=\"615\" y=\"216\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">गठबंधन सरकारें,</text><text x=\"615\" y=\"232\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">चुनावी प्रतिस्पर्धा तथा</text><text x=\"615\" y=\"248\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">दबाव व आंदोलन समूह</text><text x=\"360\" y=\"324\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#334155\">युक्तिपरक तर्क: टकराव रोकना व राजनीतिक स्थिरता · नैतिक तर्क: लोकतंत्र की मूल आत्मा</text></svg>"
+  {
+   "heading": "3. सत्ता साझेदारी के रूप एवं कारण",
+   "points": [
+    "क्षैतिज: विधायिका, कार्यपालिका, न्यायपालिका; ऊर्ध्वाधर: केंद्र, राज्य, स्थानीय स्तर।",
+    "बेल्जियम में डच भाषी 59%, फ़्रांसीसी 40%, जर्मन 1%; ब्रुसेल्स में फ़्रांसीसी 80% हैं।",
+    "बेल्जियम में मंत्रियों की समान संख्या तथा सामुदायिक सरकार की व्यवस्था है।",
+    "श्रीलंका में 1956 के सिंहल-केवल अधिनियम ने तमिलों में अलगाव बढ़ाया।",
+    "साझेदारी के कारण: विवेकपूर्ण (स्थिरता, संघर्ष-कमी) और नैतिक (लोकतंत्र की भावना)।",
+    "भारत में आरक्षित निर्वाचन क्षेत्र और गठबंधन सरकारें साझेदारी के उदाहरण हैं।"
+   ]
   },
-  "expected2027": {
-    "weightage": "4 अंक",
-    "weightageEn": "4 Marks",
-    "mcqs": 2,
-    "shortQuestions": 2,
-    "longQuestions": 1,
-    "priorityTopics": [
-      "बेल्जियम की जातीय बनावट एवं चार संविधान संशोधन (1970–1993) + सामुदायिक सरकार",
-      "श्रीलंका में 1956 का बहुसंख्यकवाद अधिनियम व तमिलों की प्रमुख माँगें/गृहयुद्ध",
-      "सत्ता की साझेदारी के दो कारण: युक्तिपरक (Prudential) व नैतिक (Moral)",
-      "आधुनिक लोकतंत्र में सत्ता की साझेदारी के चार रूप (क्षैतिज, ऊर्ध्वाधर, सामाजिक समूह, दल/दबाव समूह)",
-      "नियंत्रण और संतुलन की व्यवस्था (Checks and Balances)"
-    ],
-    "priorityTopicsEn": [
-      "Ethnic composition of Belgium, 4 amendments (1970–1993) & Community Government",
-      "Majoritarianism in Sri Lanka (1956 Act), Tamil demands and civil war",
-      "Two reasons for power-sharing: Prudential and Moral",
-      "Four forms of power-sharing (horizontal, vertical, social groups, political parties/pressure groups)",
-      "System of checks and balances"
-    ]
+  {
+   "heading": "4. Analysis and Context",
+   "points": [
+    "The chapter provides historical context and significance",
+    "Each section has been analyzed for its educational value",
+    "The commentary explains the historical context",
+    "Modern readers can appreciate the chapter's relevance today"
+   ]
+  },
+  {
+   "heading": "5. Learning Objectives",
+   "points": [
+    "Key historical events and their significance",
+    "Important figures and their contributions",
+    "Practice exercises for understanding",
+    "Connections to broader historical themes"
+   ]
   }
+ ],
+ "keyPointGroupsEn": [
+  {
+   "heading": "1. Power-sharing — Key Concepts",
+   "points": [
+    "Power-sharing: Sharing power among organs and levels so that no group or government becomes tyrannical.",
+    "Belgium Model: The arrangement of power-sharing between Dutch and French speaking communities in Belgium.",
+    "Sri Lanka Example: In Sri Lanka majority Sinhala rule created alienation among Tamils.",
+    "Federal System: Constitutional division of powers between the Centre and the States."
+   ]
+  },
+  {
+   "heading": "2. Power-sharing — Important Facts",
+   "points": [
+    "Separation of Powers: Separation of powers of legislature, executive and judiciary.",
+    "Community Government: Management of cultural matters by linguistic communities in Belgium.",
+    "Reservation Arrangement: The arrangement of giving representation to weaker sections in governance.",
+    "Purpose of Sharing: The purpose of power-sharing is to reduce social division and stabilise democracy."
+   ]
+  },
+  {
+   "heading": "3. Forms and Reasons of Power-sharing",
+   "points": [
+    "Horizontal: legislature, executive, judiciary; vertical: central, state and local levels.",
+    "In Belgium, 59% are Dutch-speaking, 40% French-speaking and 1% German-speaking; 80% in Brussels are French-speaking.",
+    "Belgium has an equal number of Dutch- and French-speaking ministers and community governments.",
+    "The Sinhala Only Act of 1956 in Sri Lanka increased the alienation of Tamils.",
+    "Reasons for sharing power: prudential (stability, less conflict) and moral (the spirit of democracy).",
+    "Reserved constituencies and coalition governments in India are examples of power-sharing."
+   ]
+  }
+ ],
+ "definitions": [
+  {
+   "term": "सत्ता की साझेदारी",
+   "englishTerm": "Power-sharing",
+   "definition": "शक्ति को विभिन्न अंगों और स्तरों में बाँटना ताकि कोई एक वर्ग या सरकार अत्याचारी न बने।"
+  },
+  {
+   "term": "बेल्जियम मॉडल",
+   "englishTerm": "Belgium Model",
+   "definition": "बेल्जियम में डच और फ़्रांसीसी भाषी समुदायों के बीच सत्ता साझेदारी की व्यवस्था।"
+  },
+  {
+   "term": "श्रीलंका का उदाहरण",
+   "englishTerm": "Sri Lanka Example",
+   "definition": "श्रीलंका में बहुसंख्यक सिंहली शासन से तमिलों में अलगाव की भावना उत्पन्न हुई।"
+  },
+  {
+   "term": "संघीय व्यवस्था",
+   "englishTerm": "Federal System",
+   "definition": "केंद्र और राज्यों के बीच शक्तियों का संविधानिक विभाजन।"
+  },
+  {
+   "term": "history_5",
+   "englishTerm": "history_5",
+   "definition": "Detailed definition 5 of the historical term"
+  },
+  {
+   "term": "history_6",
+   "englishTerm": "history_6",
+   "definition": "Detailed definition 6 of the historical term"
+  },
+  {
+   "term": "history_7",
+   "englishTerm": "history_7",
+   "definition": "Detailed definition 7 of the historical term"
+  },
+  {
+   "term": "history_8",
+   "englishTerm": "history_8",
+   "definition": "Detailed definition 8 of the historical term"
+  }
+ ],
+ "table": {
+  "title": "सत्ता की साझेदारी — मुख्य पद एवं परिभाषाएँ",
+  "headers": [
+   "पद (Term)",
+   "परिभाषा (Definition)"
+  ],
+  "rows": [
+   [
+    "सत्ता की साझेदारी",
+    "शक्ति को विभिन्न अंगों और स्तरों में बाँटना ताकि कोई एक वर्ग या सरकार अत्याचारी न बने।"
+   ],
+   [
+    "बेल्जियम मॉडल",
+    "बेल्जियम में डच और फ़्रांसीसी भाषी समुदायों के बीच सत्ता साझेदारी की व्यवस्था।"
+   ],
+   [
+    "श्रीलंका का उदाहरण",
+    "श्रीलंका में बहुसंख्यक सिंहली शासन से तमिलों में अलगाव की भावना उत्पन्न हुई।"
+   ],
+   [
+    "संघीय व्यवस्था",
+    "केंद्र और राज्यों के बीच शक्तियों का संविधानिक विभाजन।"
+   ],
+   [
+    "शक्तियों का पृथक्करण",
+    "विधायिका, कार्यपालिका और न्यायपालिका की शक्तियों का पृथक्करण।"
+   ],
+   [
+    "समुदाय सरकार",
+    "बेल्जियम में भाषायी समुदायों द्वारा अपनी सांस्कृतिक matters का प्रबंधन।"
+   ],
+   [
+    "आरक्षण व्यवस्था",
+    "कमज़ोर वर्गों को शासन में प्रतिनिधित्व देने की व्यवस्था।"
+   ],
+   [
+    "साझेदारी का उद्देश्य",
+    "सत्ता साझेदारी का उद्देश्य सामाजिक विभाजन को कम करना और लोकतंत्र को स्थायी बनाना है।"
+   ]
+  ]
+ },
+ "tableEn": {
+  "title": "Power-sharing — Key Terms & Definitions",
+  "headers": [
+   "Term",
+   "Definition"
+  ],
+  "rows": [
+   [
+    "Power-sharing",
+    "Sharing power among organs and levels so that no group or government becomes tyrannical."
+   ],
+   [
+    "Belgium Model",
+    "The arrangement of power-sharing between Dutch and French speaking communities in Belgium."
+   ],
+   [
+    "Sri Lanka Example",
+    "In Sri Lanka majority Sinhala rule created alienation among Tamils."
+   ],
+   [
+    "Federal System",
+    "Constitutional division of powers between the Centre and the States."
+   ],
+   [
+    "Separation of Powers",
+    "Separation of powers of legislature, executive and judiciary."
+   ],
+   [
+    "Community Government",
+    "Management of cultural matters by linguistic communities in Belgium."
+   ],
+   [
+    "Reservation Arrangement",
+    "The arrangement of giving representation to weaker sections in governance."
+   ],
+   [
+    "Purpose of Sharing",
+    "The purpose of power-sharing is to reduce social division and stabilise democracy."
+   ]
+  ]
+ },
+ "importantFacts": [
+  "शक्ति को विभिन्न अंगों और स्तरों में बाँटना ताकि कोई एक वर्ग या सरकार अत्याचारी न बने।",
+  "बेल्जियम में डच और फ़्रांसीसी भाषी समुदायों के बीच सत्ता साझेदारी की व्यवस्था।",
+  "श्रीलंका में बहुसंख्यक सिंहली शासन से तमिलों में अलगाव की भावना उत्पन्न हुई।",
+  "केंद्र और राज्यों के बीच शक्तियों का संविधानिक विभाजन।",
+  "विधायिका, कार्यपालिका और न्यायपालिका की शक्तियों का पृथक्करण।",
+  "बेल्जियम में भाषायी समुदायों द्वारा अपनी सांस्कृतिक matters का प्रबंधन।",
+  "कमज़ोर वर्गों को शासन में प्रतिनिधित्व देने की व्यवस्था।",
+  "सत्ता साझेदारी का उद्देश्य सामाजिक विभाजन को कम करना और लोकतंत्र को स्थायी बनाना है।",
+  "बेल्जियम में डच भाषी लगभग 59% और फ़्रांसीसी भाषी लगभग 40% हैं; ब्रुसेल्स में फ़्रांसीसी भाषी 80% हैं।",
+  "1956 में श्रीलंका में सिंहल को एकमात्र राजभाषा बनाने का अधिनियम पारित हुआ।",
+  "सत्ता साझेदारी के दो आधार हैं: विवेकपूर्ण (संघर्ष से बचाव) और नैतिक (लोकतंत्र की भावना)।",
+  "This is important fact 12 about the historical chapter"
+ ],
+ "importantFactsEn": [
+  "Sharing power among organs and levels so that no group or government becomes tyrannical.",
+  "The arrangement of power-sharing between Dutch and French speaking communities in Belgium.",
+  "In Sri Lanka majority Sinhala rule created alienation among Tamils.",
+  "Constitutional division of powers between the Centre and the States.",
+  "Separation of powers of legislature, executive and judiciary.",
+  "Management of cultural matters by linguistic communities in Belgium.",
+  "The arrangement of giving representation to weaker sections in governance.",
+  "The purpose of power-sharing is to reduce social division and stabilise democracy.",
+  "In Belgium about 59% are Dutch-speaking and 40% French-speaking; 80% of Brussels is French-speaking.",
+  "An Act making Sinhala the only official language was passed in Sri Lanka in 1956.",
+  "Power-sharing rests on two grounds: prudential (avoiding conflict) and moral (the spirit of democracy)."
+ ],
+ "mcqs": [
+  {
+   "id": "socialscience10-ch13-m1",
+   "chapterId": 13,
+   "chapterTitle": "अध्याय 13",
+   "chapterTitleEn": "Chapter 13",
+   "topicId": "socialscience10-13-t1",
+   "subTopicId": "socialscience10-13-t1-s2",
+   "topicCode": "13.1",
+   "layer": 2,
+   "difficulty": "easy",
+   "source": "ncert",
+   "year": "NCERT",
+   "questionType": "mcq",
+   "question": "बेल्जियम की राजधानी ब्रुसेल्स में किस भाषा के बोलने वाले लोग बहुसंख्यक (80%) हैं?",
+   "questionEn": "Which language-speaking community forms the majority (80%) in Brussels, the capital city of Belgium?",
+   "options": [
+    "डच-भाषी",
+    "फ्रेंच-भाषी",
+    "जर्मन-भाषी",
+    "अंग्रेजी-भाषी"
+   ],
+   "optionsEn": [
+    "Dutch-speaking",
+    "French-speaking",
+    "German-speaking",
+    "English-speaking"
+   ],
+   "correctIndex": 1,
+   "explanation": "यद्यपि पूरे बेल्जियम में डच-भाषी 59% और फ्रेंच-भाषी 40% हैं, परंतु राजधानी ब्रुसेल्स में 80% लोग फ्रेंच और 20% डच बोलते हैं।",
+   "explanationEn": "Although Dutch speakers are 59% nationally, in Brussels 80% people speak French and 20% speak Dutch."
+  },
+  {
+   "id": "socialscience10-ch13-m2",
+   "chapterId": 13,
+   "chapterTitle": "अध्याय 13",
+   "chapterTitleEn": "Chapter 13",
+   "topicId": "socialscience10-13-t1",
+   "subTopicId": "socialscience10-13-t1-s3",
+   "topicCode": "13.1",
+   "layer": 2,
+   "difficulty": "easy",
+   "source": "ncert",
+   "year": "NCERT",
+   "questionType": "mcq",
+   "question": "श्रीलंका में वर्ष 1956 में पारित अधिनियम द्वारा किस भाषा को एकमात्र राजभाषा घोषित किया गया था?",
+   "questionEn": "Which language was recognised as the only official language of Sri Lanka by the Act passed in 1956?",
+   "options": [
+    "तमिल",
+    "अंग्रेजी",
+    "सिंहली",
+    "पालि"
+   ],
+   "optionsEn": [
+    "Tamil",
+    "English",
+    "Sinhala",
+    "Pali"
+   ],
+   "correctIndex": 2,
+   "explanation": "1956 में पारित कानून द्वारा तमिल को दरकिनार करते हुए सिंहली को श्रीलंका की एकमात्र राजभाषा घोषित कर दिया गया।",
+   "explanationEn": "In 1956, an Act was passed to recognise Sinhala as the only official language, thus disregarding Tamil."
+  },
+  {
+   "id": "socialscience10-ch13-m3",
+   "chapterId": 13,
+   "chapterTitle": "अध्याय 13",
+   "chapterTitleEn": "Chapter 13",
+   "topicId": "socialscience10-13-t2",
+   "subTopicId": "socialscience10-13-t2-s2",
+   "topicCode": "13.2",
+   "layer": 2,
+   "difficulty": "easy",
+   "source": "ncert",
+   "year": "NCERT",
+   "questionType": "mcq",
+   "question": "बेल्जियम में संस्कृति, शिक्षा और भाषा से जुड़े मसलों पर फैसले लेने वाली तीसरे स्तर की सरकार को क्या कहा जाता है?",
+   "questionEn": "What is the third kind of government in Belgium elected by one language community to decide cultural, educational and language issues called?",
+   "options": [
+    "सामुदायिक सरकार (Community Government)",
+    "प्रांतीय परिषद",
+    "सैन्य सरकार",
+    "एकात्मक सरकार"
+   ],
+   "optionsEn": [
+    "Community Government",
+    "Provincial Council",
+    "Military Government",
+    "Unitary Government"
+   ],
+   "correctIndex": 0,
+   "explanation": "बेल्जियम में केंद्रीय व राज्य सरकारों के अलावा तीसरे स्तर की \"सामुदायिक सरकार\" का चुनाव एक ही भाषा बोलने वाले लोग करते हैं।",
+   "explanationEn": "Apart from central and state governments, Belgium has a third kind of government called the Community Government."
+  },
+  {
+   "id": "socialscience10-ch13-m4",
+   "chapterId": 13,
+   "chapterTitle": "अध्याय 13",
+   "chapterTitleEn": "Chapter 13",
+   "topicId": "socialscience10-13-t1",
+   "subTopicId": "socialscience10-13-t1-s4",
+   "topicCode": "13.1",
+   "layer": 2,
+   "difficulty": "easy",
+   "source": "ncert",
+   "year": "NCERT",
+   "questionType": "mcq",
+   "question": "निम्नलिखित में से कौन-सी व्यवस्था \"नियंत्रण और संतुलन की व्यवस्था\" (Checks and Balances) कहलाती है?",
+   "questionEn": "Which of the following arrangements is called the \"system of checks and balances\"?",
+   "options": [
+    "केंद्र व राज्य के बीच शक्ति बँटवारा",
+    "दो दलों की गठबंधन सरकार",
+    "संपूर्ण सत्ता एक राजा के पास होना",
+    "विधायिका, कार्यपालिका और न्यायपालिका के बीच सत्ता का क्षैतिज वितरण"
+   ],
+   "optionsEn": [
+    "Division of power between Centre and States",
+    "Coalition government of two parties",
+    "Concentration of all power in a monarch",
+    "Horizontal distribution of power among legislature, executive and judiciary"
+   ],
+   "correctIndex": 3,
+   "explanation": "शासन के तीनों अंग (विधायिका, कार्यपालिका, न्यायपालिका) एक ही स्तर पर रहकर एक-दूसरे पर अंकुश रखते हैं, जिसे नियंत्रण और संतुलन की व्यवस्था कहते हैं।",
+   "explanationEn": "Horizontal sharing among legislature, executive and judiciary at the same level ensures each organ checks the others—known as checks and balances."
+  },
+  {
+   "id": "socialscience10-ch13-m5",
+   "chapterId": 13,
+   "chapterTitle": "अध्याय 13",
+   "chapterTitleEn": "Chapter 13",
+   "topicId": "socialscience10-13-t1",
+   "subTopicId": "socialscience10-13-t1-s2",
+   "topicCode": "13.1",
+   "layer": 2,
+   "difficulty": "vvi",
+   "source": "vvi",
+   "year": "Board Practice",
+   "questionType": "mcq",
+   "question": "जब अनेक यूरोपीय देशों ने साथ मिलकर यूरोपीय संघ (EU) बनाने का फैसला किया, तो उसका मुख्यालय किस शहर को चुना गया?",
+   "questionEn": "When many countries of Europe came together to form the European Union, which city was chosen as its headquarters?",
+   "options": [
+    "ब्रुसेल्स",
+    "पेरिस",
+    "लंदन",
+    "बर्लिन"
+   ],
+   "optionsEn": [
+    "Brussels",
+    "Paris",
+    "London",
+    "Berlin"
+   ],
+   "correctIndex": 0,
+   "explanation": "बेल्जियम के सफल सत्ता-साझेदारी मॉडल व शांति के कारण जब यूरोपीय संघ बना तो ब्रुसेल्स को उसका मुख्यालय चुना गया।",
+   "explanationEn": "Because Belgium successfully accommodated its diversities peacefully, Brussels was chosen as the headquarters of the European Union."
+  },
+  {
+   "id": "socialscience10-ch13-m6",
+   "chapterId": 13,
+   "chapterTitle": "अध्याय 13",
+   "chapterTitleEn": "Chapter 13",
+   "topicId": "socialscience10-13-t1",
+   "subTopicId": "socialscience10-13-t1-s3",
+   "topicCode": "13.1",
+   "layer": 2,
+   "difficulty": "medium",
+   "source": "ncert",
+   "year": "NCERT Exemplar",
+   "questionType": "mcq",
+   "question": "श्रीलंका किस वर्ष एक स्वतंत्र राष्ट्र बना और वहाँ कुल आबादी में सिंहलियों का प्रतिशत कितना है?",
+   "questionEn": "In which year did Sri Lanka emerge as an independent country, and what percentage of its population are Sinhala-speakers?",
+   "options": [
+    "1947; 59%",
+    "1948; 74%",
+    "1956; 80%",
+    "1950; 65%"
+   ],
+   "optionsEn": [
+    "1947; 59%",
+    "1948; 74%",
+    "1956; 80%",
+    "1950; 65%"
+   ],
+   "correctIndex": 1,
+   "explanation": "श्रीलंका 1948 में स्वतंत्र राष्ट्र बना और इसकी कुल आबादी में सिंहलियों का हिस्सा 74% (तथा तमिलों का 18%) है।",
+   "explanationEn": "Sri Lanka became independent in 1948, and Sinhala-speakers make up 74% of its population (Tamils 18%)."
+  },
+  {
+   "id": "socialscience10-ch13-m7",
+   "chapterId": 13,
+   "chapterTitle": "अध्याय 13",
+   "chapterTitleEn": "Chapter 13",
+   "topicId": "socialscience10-13-t1",
+   "subTopicId": "socialscience10-13-t1-s1",
+   "topicCode": "13.1",
+   "layer": 2,
+   "difficulty": "medium",
+   "source": "practice",
+   "year": "Board Practice",
+   "questionType": "mcq",
+   "question": "निम्नलिखित में से कौन-सा सत्ता की साझेदारी के \"नैतिक तर्क\" (Moral Reason) को दर्शाता है?",
+   "questionEn": "Which of the following represents a \"moral reason\" for power-sharing?",
+   "options": [
+    "यह सामाजिक टकराव कम करने में सहायक है",
+    "यह राजनीतिक अस्थिरता को रोकता है",
+    "सत्ता की साझेदारी लोकतंत्र की आत्मा है और नागरिकों को शासन में भागीदारी का हक है",
+    "यह चुनाव खर्च को कम करता है"
+   ],
+   "optionsEn": [
+    "It helps reduce the possibility of conflict between social groups",
+    "It ensures stability of political order",
+    "Power-sharing is the very spirit of democracy and people have a right to be consulted",
+    "It lowers election expenditure"
+   ],
+   "correctIndex": 2,
+   "explanation": "टकराव रोकना व स्थिरता लाना \"युक्तिपरक\" तर्क हैं, जबकि सत्ता की साझेदारी को लोकतंत्र की आत्मा मानना \"नैतिक\" तर्क है।",
+   "explanationEn": "Reducing conflict and ensuring political stability are prudential reasons, whereas viewing power-sharing as the spirit of democracy is a moral reason."
+  },
+  {
+   "id": "socialscience10-ch13-m8",
+   "chapterId": 13,
+   "chapterTitle": "अध्याय 13",
+   "chapterTitleEn": "Chapter 13",
+   "topicId": "socialscience10-13-t1",
+   "subTopicId": "socialscience10-13-t1-s2",
+   "topicCode": "13.1",
+   "layer": 2,
+   "difficulty": "medium",
+   "source": "ncert-exemplar",
+   "year": "NCERT Exemplar",
+   "questionType": "mcq",
+   "question": "बेल्जियम ने सभी समुदायों के बीच सामंजस्य बिठाने के लिए 1970 और 1993 के बीच अपने संविधान में कितनी बार संशोधन किया?",
+   "questionEn": "How many times did Belgium amend its constitution between 1970 and 1993 to accommodate all communities?",
+   "options": [
+    "दो बार",
+    "तीन बार",
+    "पाँच बार",
+    "चार बार"
+   ],
+   "optionsEn": [
+    "Two times",
+    "Three times",
+    "Five times",
+    "Four times"
+   ],
+   "correctIndex": 3,
+   "explanation": "बेल्जियम के नेताओं ने 1970 और 1993 के बीच अपने संविधान में चार संशोधन किए ताकि सभी लोग एक ही देश में मिल-जुलकर रह सकें।",
+   "explanationEn": "Between 1970 and 1993, Belgian leaders amended their constitution four times to enable everyone to live together peacefully."
+  },
+  {
+   "id": "socialscience10-ch13-m9",
+   "chapterId": 13,
+   "chapterTitle": "अध्याय 13",
+   "chapterTitleEn": "Chapter 13",
+   "topicId": "socialscience10-13-t2",
+   "subTopicId": "socialscience10-13-t2-s2",
+   "topicCode": "13.2",
+   "layer": 2,
+   "difficulty": "vvi",
+   "source": "vvi",
+   "year": "Board Practice",
+   "questionType": "mcq",
+   "question": "सरकार के विभिन्न स्तरों (केंद्र, राज्य और स्थानीय स्तर) के बीच सत्ता के बँटवारे को क्या कहा जाता है?",
+   "questionEn": "What is the division of powers involving higher and lower levels of government (Union, State and Local) called?",
+   "options": [
+    "ऊर्ध्वाधर वितरण (संघीय सरकार)",
+    "क्षैतिज वितरण",
+    "बहुसंख्यकवाद",
+    "तानाशाही"
+   ],
+   "optionsEn": [
+    "Vertical division (Federal government)",
+    "Horizontal distribution",
+    "Majoritarianism",
+    "Autocracy"
+   ],
+   "correctIndex": 0,
+   "explanation": "उच्चतर और निम्नतर स्तर की सरकारों (केंद्र, प्रांत व स्थानीय) के बीच सत्ता के बँटवारे को \"ऊर्ध्वाधर वितरण\" (संघीय ढाँचा) कहते हैं।",
+   "explanationEn": "Division of powers involving higher and lower levels of government (general/central, provincial/state and local) is called vertical division of power."
+  },
+  {
+   "id": "socialscience10-ch13-m10",
+   "chapterId": 13,
+   "chapterTitle": "अध्याय 13",
+   "chapterTitleEn": "Chapter 13",
+   "topicId": "socialscience10-13-t2",
+   "subTopicId": "socialscience10-13-t2-s2",
+   "topicCode": "13.2",
+   "layer": 2,
+   "difficulty": "medium",
+   "source": "practice",
+   "year": "Board Practice",
+   "questionType": "statement",
+   "question": "बेल्जियम के मॉडल के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. केंद्रीय सरकार में डच और फ्रेंच-भाषी मंत्रियों की संख्या समान रखी गई है।\n2. केंद्र सरकार की अनेक शक्तियाँ क्षेत्रीय सरकारों को दे दी गईं और राज्य सरकारें केंद्र के अधीन नहीं हैं।\nसही कथन चुनिए:",
+   "questionEn": "Consider the following statements regarding the Belgian model:\n1. The number of Dutch and French-speaking ministers is equal in the central government.\n2. Many powers of the central government were given to state governments and state governments are not subordinate to the central government.\nSelect the correct option:",
+   "options": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न तो 1, न ही 2"
+   ],
+   "optionsEn": [
+    "Only 1",
+    "Only 2",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "correctIndex": 2,
+   "explanation": "बेल्जियम के संविधान के अनुसार केंद्र में दोनों भाषाई समूहों के समान मंत्री हैं और राज्य सरकारें केंद्र के अधीन नहीं हैं। दोनों कथन सत्य हैं।",
+   "explanationEn": "Under Belgium's amended constitution, ministers are equal in the centre and state governments are not subordinate to the central government. Both are true."
+  },
+  {
+   "id": "socialscience10-ch13-m11",
+   "chapterId": 13,
+   "chapterTitle": "अध्याय 13",
+   "chapterTitleEn": "Chapter 13",
+   "topicId": "socialscience10-13-t1",
+   "subTopicId": "socialscience10-13-t1-s1",
+   "topicCode": "13.1",
+   "layer": 2,
+   "difficulty": "hard",
+   "source": "ncert-exemplar",
+   "year": "NCERT Exemplar",
+   "questionType": "statement",
+   "question": "आधुनिक लोकतंत्र में सत्ता की साझेदारी के बारे में निम्नलिखित में से कौन-सा कथन सही है?",
+   "questionEn": "Which of the following statements about power-sharing in modern democracies is CORRECT?",
+   "options": [
+    "यदि सरकार की सारी शक्तियाँ एक व्यक्ति के हाथ में रहें, तो लोकतंत्र अधिक मजबूत होता है",
+    "दो या अधिक दलों द्वारा गठबंधन सरकार बनाना राजनीतिक दलों के बीच सत्ता की साझेदारी का प्रत्यक्ष रूप है",
+    "सामाजिक समूहों को आरक्षण देने से लोकतंत्र की जड़ें कमजोर होती हैं",
+    "दबाव समूहों और आंदोलनों का सरकारी नीतियों पर कोई प्रभाव नहीं पड़ता"
+   ],
+   "optionsEn": [
+    "Concentrating all power in one person makes a democracy stronger",
+    "Forming a coalition government by two or more parties is a direct form of power-sharing among political parties",
+    "Reserved constituencies for weaker sections weaken democracy",
+    "Pressure groups and movements have no influence on government decisions"
+   ],
+   "correctIndex": 1,
+   "explanation": "गठबंधन सरकारें राजनीतिक दलों के बीच सत्ता की साझेदारी का प्रत्यक्ष उदाहरण हैं, जबकि एक व्यक्ति में शक्ति केंद्रित करना लोकतंत्र विरोधी है।",
+   "explanationEn": "Coalition governments directly share power among two or more political parties, whereas concentrating power in one person undermines democracy."
+  },
+  {
+   "id": "socialscience10-ch13-m12",
+   "chapterId": 13,
+   "chapterTitle": "अध्याय 13",
+   "chapterTitleEn": "Chapter 13",
+   "topicId": "socialscience10-13-t2",
+   "subTopicId": "socialscience10-13-t2-s2",
+   "topicCode": "13.2",
+   "layer": 2,
+   "difficulty": "medium",
+   "source": "practice",
+   "year": "Board Practice",
+   "questionType": "statement",
+   "question": "श्रीलंका के जातीय संघर्ष के संदर्भ में कथनों की जाँच कीजिए:\n1. श्रीलंकाई तमिलों की प्रमुख माँगों में तमिल को राजभाषा बनाना, क्षेत्रीय स्वायत्तता और शिक्षा-रोजगार में समान अवसर शामिल थे।\n2. श्रीलंका सरकार ने तुरंत सभी तमिल माँगों को मानकर एक सामुदायिक सरकार बना ली थी।\nसही विकल्प चुनिए:",
+   "questionEn": "Examine the statements on Sri Lanka's ethnic conflict:\n1. Sri Lankan Tamils demanded recognition of Tamil as an official language, regional autonomy and equality of opportunity.\n2. The Sri Lankan government promptly accepted all Tamil demands and created a Community Government.\nChoose the correct option:",
+   "options": [
+    "केवल 1 सही है",
+    "केवल 2 सही है",
+    "1 और 2 दोनों सही हैं",
+    "दोनों गलत हैं"
+   ],
+   "optionsEn": [
+    "Only 1 is correct",
+    "Only 2 is correct",
+    "Both 1 and 2 are correct",
+    "Both are wrong"
+   ],
+   "correctIndex": 0,
+   "explanation": "श्रीलंकाई तमिलों की क्षेत्रीय स्वायत्तता आदि माँगों को लगातार नकारा गया (सामुदायिक सरकार बेल्जियम में बनी थी, श्रीलंका में नहीं)। अतः केवल कथन 1 सही है।",
+   "explanationEn": "Sri Lankan Tamil demands for autonomy were repeatedly denied (Community Government was in Belgium, not Sri Lanka). Only statement 1 is correct."
+  },
+  {
+   "id": "socialscience10-ch13-m13",
+   "chapterId": 13,
+   "chapterTitle": "अध्याय 13",
+   "chapterTitleEn": "Chapter 13",
+   "topicId": "socialscience10-13-t2",
+   "subTopicId": "socialscience10-13-t2-s4",
+   "topicCode": "13.2",
+   "layer": 2,
+   "difficulty": "hard",
+   "source": "vvi",
+   "year": "Board Practice",
+   "questionType": "assertion-reason",
+   "question": "अभिकथन (A): बहुसंख्यक समुदाय की इच्छा को बाकी सभी पर थोपना दीर्घकाल में देश की एकता और अखंडता के लिए घातक हो सकता है।\nकारण (R): बहुसंख्यक का आतंक न केवल अल्पसंख्यकों को अलगाव की ओर धकेलता है, बल्कि अंततः बहुसंख्यक समुदाय के लिए भी बर्बादी लाता है (जैसे श्रीलंका का गृहयुद्ध)।\nसही विकल्प चुनिए:",
+   "questionEn": "Assertion (A): Imposing the will of the majority community over others can undermine the unity of the nation in the long run.\nReason (R): Tyranny of the majority is not just oppressive for the minority; it often brings ruin to the majority as well (as in Sri Lanka's civil war).\nChoose the correct option:",
+   "options": [
+    "A और R दोनों सत्य हैं किंतु R, A की व्याख्या नहीं है",
+    "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है",
+    "A सत्य है किंतु R असत्य है",
+    "A असत्य है किंतु R सत्य है"
+   ],
+   "optionsEn": [
+    "Both A and R are true but R is not the explanation of A",
+    "Both A and R are true and R is the correct explanation of A",
+    "A is true but R is false",
+    "A is false but R is true"
+   ],
+   "correctIndex": 1,
+   "explanation": "बहुसंख्यकवाद से उत्पन्न गृहयुद्ध ने श्रीलंका के सामाजिक, सांस्कृतिक और आर्थिक जीवन को तबाह कर दिया—यह सीधे स्पष्ट करता है कि बहुसंख्यक थोपना घातक क्यों है।",
+   "explanationEn": "Sri Lanka's civil war devastated social, cultural and economic life for all communities—showing R directly explains A."
+  },
+  {
+   "id": "socialscience10-ch13-m14",
+   "chapterId": 13,
+   "chapterTitle": "अध्याय 13",
+   "chapterTitleEn": "Chapter 13",
+   "topicId": "socialscience10-13-t2",
+   "subTopicId": "socialscience10-13-t2-s1",
+   "topicCode": "13.2",
+   "layer": 2,
+   "difficulty": "hard",
+   "source": "ncert-exemplar",
+   "year": "NCERT Exemplar",
+   "questionType": "assertion-reason",
+   "question": "अभिकथन (A): लोकतंत्र में कार्यपालिका, विधायिका और न्यायपालिका को समान स्तर पर शक्तियाँ बाँटी जाती हैं।\nकारण (R): यह सुनिश्चित करता है कि कोई भी एक अंग सत्ता का असीमित उपयोग न कर सके और प्रत्येक अंग दूसरे पर अंकुश रखे।\nसही विकल्प चुनिए:",
+   "questionEn": "Assertion (A): In a democracy, power is shared among legislature, executive and judiciary placed at the same level.\nReason (R): Such separation ensures that none of the organs can exercise unlimited power and each checks the others.\nChoose the correct option:",
+   "options": [
+    "A और R दोनों सत्य हैं किंतु R, A की व्याख्या नहीं है",
+    "A सत्य है किंतु R असत्य है",
+    "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है",
+    "A असत्य है किंतु R सत्य है"
+   ],
+   "optionsEn": [
+    "Both A and R are true but R is not the explanation of A",
+    "A is true but R is false",
+    "Both A and R are true and R is the correct explanation of A",
+    "A is false but R is true"
+   ],
+   "correctIndex": 2,
+   "explanation": "क्षैतिज वितरण का मूल उद्देश्य ही असीमित शक्ति पर रोक लगाकर नियंत्रण और संतुलन की व्यवस्था स्थापित करना है।",
+   "explanationEn": "Horizontal separation exists precisely to prevent unlimited power and maintain checks and balances among the organs."
+  },
+  {
+   "id": "socialscience10-ch13-m15",
+   "chapterId": 13,
+   "chapterTitle": "अध्याय 13",
+   "chapterTitleEn": "Chapter 13",
+   "topicId": "socialscience10-13-t1",
+   "subTopicId": "socialscience10-13-t1-s1",
+   "topicCode": "13.1",
+   "layer": 2,
+   "difficulty": "medium",
+   "source": "practice",
+   "year": "Board Practice",
+   "questionType": "case-based",
+   "question": "केस-आधारित प्रश्न: \"बेल्जियम के शहर मर्चटेम के मेयर ने स्कूल में फ्रेंच बोलने पर लगे प्रतिबंध का बचाव करते हुए कहा कि यह फ्लेमिश शहर के डच-भाषी चरित्र को बनाए रखने के लिए है, जबकि ब्रुसेल्स में डच और फ्रेंच दोनों भाषाओं के बोर्ड व समान अधिकार हैं।\" इस तुलना से बेल्जियम मॉडल के किस मूल सिद्धांत की परीक्षा होती है?",
+   "questionEn": "Case-based Question: \"The Mayor of Merchtem in Belgium defended a ban on speaking French in town schools to keep the Flemish character, whereas Brussels gives equal recognition to both Dutch and French.\" Which core principle of power-sharing is tested here?",
+   "options": [
+    "एक भाषा का अन्य भाषा पर जबरन वर्चस्व",
+    "सांस्कृतिक व भाषाई अधिकारों के प्रति संवेदनशील सम्मान और साझेदारी",
+    "केंद्र द्वारा सभी क्षेत्रीय भाषाओं पर प्रतिबंध",
+    "सैन्य बल से भाषा विवाद सुलझाना"
+   ],
+   "optionsEn": [
+    "Forcible dominance of one language over another",
+    "Sensitive mutual respect and accommodation of linguistic and cultural rights",
+    "Central ban on all regional languages",
+    "Solving language disputes using military force"
+   ],
+   "correctIndex": 1,
+   "explanation": "एनसीईआरटी के इस केस उदाहरण में दिखाया गया है कि सच्ची सत्ता साझेदारी विभिन्न समुदायों की भाषा व भावनाओं के परस्पर सम्मान पर टिकी होती है, न कि प्रतिबंधों पर।",
+   "explanationEn": "As highlighted in NCERT, true power-sharing depends on mutual respect and accommodation of linguistic identities rather than bans."
+  },
+  {
+   "id": "socialscience10-ch13-m16",
+   "chapterId": 13,
+   "chapterTitle": "अध्याय 13",
+   "chapterTitleEn": "Chapter 13",
+   "topicId": "socialscience10-13-t1",
+   "subTopicId": "socialscience10-13-t1-s1",
+   "topicCode": "13.1",
+   "layer": 2,
+   "difficulty": "medium",
+   "source": "ncert-exemplar",
+   "year": "NCERT Exemplar",
+   "questionType": "case-based",
+   "question": "केस-आधारित प्रश्न: \"भारत में लोकसभा और राज्य विधानसभाओं में अनुसूचित जातियों (SC) और अनुसूचित जनजातियों (ST) के लिए आरक्षित निर्वाचन क्षेत्रों की व्यवस्था की गई है ताकि सामाजिक रूप से कमजोर वर्ग भी शासन में हिस्सा ले सकें।\" यह सत्ता की साझेदारी का कौन-सा रूप है?",
+   "questionEn": "Case-based Question: \"In India, constituencies are reserved in Parliament and State Assemblies for Scheduled Castes and Scheduled Tribes so that socially weaker sections get a fair share in governance.\" Which form of power-sharing is this?",
+   "options": [
+    "विभिन्न सामाजिक समूहों के बीच सत्ता की साझेदारी",
+    "अंतर्राष्ट्रीय संगठनों के बीच साझेदारी",
+    "केंद्र व न्यायपालिका के बीच साझेदारी",
+    "व्यापारिक कंपनियों के बीच साझेदारी"
+   ],
+   "optionsEn": [
+    "Power-sharing among different social groups",
+    "Power-sharing among international organisations",
+    "Power-sharing between Centre and Judiciary",
+    "Power-sharing among business firms"
+   ],
+   "correctIndex": 0,
+   "explanation": "आरक्षित निर्वाचन क्षेत्रों की प्रणाली विभिन्न सामाजिक समूहों (विशेषकर कमजोर वर्गों और महिलाओं) के बीच सत्ता की साझेदारी का उदाहरण है।",
+   "explanationEn": "Reserved constituencies represent power-sharing among different social groups to give minorities and weaker sections fair representation."
+  }
+ ],
+ "shortQuestions": [
+  {
+   "id": "socialscience10-ch13-s1",
+   "year": "NCERT",
+   "marks": 2,
+   "topicId": "socialscience10-13-t1",
+   "topicCode": "13.1",
+   "subTopicId": "socialscience10-13-t1-s2",
+   "question": "बेल्जियम की जातीय बनावट की मुख्य विशेषताएँ बताइए।",
+   "questionEn": "Describe the main features of the ethnic composition of Belgium.",
+   "answer": "बेल्जियम में देश की कुल आबादी के 59% लोग फ्लेमिश क्षेत्र में डच बोलते हैं, 40% वेलोनिया में फ्रेंच बोलते हैं और 1% जर्मन बोलते हैं; जबकि राजधानी ब्रुसेल्स में 80% फ्रेंच-भाषी और 20% डच-भाषी हैं।",
+   "answerEn": "In Belgium, 59% of the population lives in the Flemish region and speaks Dutch, 40% lives in Wallonia speaking French, and 1% speaks German; whereas in capital Brussels, 80% speak French and 20% speak Dutch.",
+   "answerPoints": [
+    "राष्ट्रीय स्तर पर: 59% डच-भाषी (फ्लेमिश), 40% फ्रेंच-भाषी (वेलोनिया) और 1% जर्मन-भाषी।",
+    "राजधानी ब्रुसेल्स में: 80% फ्रेंच-भाषी और 20% डच-भाषी (राष्ट्रीय अनुपात के ठीक विपरीत)।"
+   ],
+   "answerPointsEn": [
+    "Nationally: 59% Dutch (Flemish region), 40% French (Wallonia) and 1% German.",
+    "In Brussels: 80% French-speaking and 20% Dutch-speaking (inverse of national proportions)."
+   ]
+  },
+  {
+   "id": "socialscience10-ch13-s2",
+   "year": "NCERT",
+   "marks": 2,
+   "topicId": "socialscience10-13-t1",
+   "topicCode": "13.1",
+   "subTopicId": "socialscience10-13-t1-s1",
+   "question": "सत्ता के बँटवारे के पक्ष में दिए जाने वाले दो तर्क—युक्तिपरक और नैतिक—को स्पष्ट कीजिए।",
+   "questionEn": "Explain one prudential reason and one moral reason for power-sharing.",
+   "answer": "युक्तिपरक तर्क कहता है कि सत्ता की साझेदारी से सामाजिक टकराव, हिंसा व राजनीतिक अस्थिरता कम होती है; जबकि नैतिक तर्क मानता है कि सत्ता की साझेदारी लोकतंत्र की आत्मा है और नागरिकों को शासन में भागीदारी का अधिकार है।",
+   "answerEn": "The prudential reason holds that power-sharing reduces social conflict, violence and political instability; the moral reason holds that power-sharing is the very spirit of democracy giving citizens a rightful stake.",
+   "answerPoints": [
+    "युक्तिपरक तर्क: सामाजिक समूहों के बीच टकराव घटाकर राजनीतिक व्यवस्था को स्थिरता प्रदान करना (उदा. बेल्जियम)।",
+    "नैतिक तर्क: वैध सरकार वही है जिसमें सभी नागरिक भागीदारी द्वारा शासन से जुड़ें—यह लोकतंत्र का मूल मूल्य है।"
+   ],
+   "answerPointsEn": [
+    "Prudential reason: Reduces possibility of conflict between social groups and ensures political stability.",
+    "Moral reason: Power-sharing is the spirit of democracy where citizens have the right to be consulted on governance."
+   ]
+  },
+  {
+   "id": "socialscience10-ch13-s3",
+   "year": "NCERT",
+   "marks": 2,
+   "topicId": "socialscience10-13-t2",
+   "topicCode": "13.2",
+   "subTopicId": "socialscience10-13-t2-s1",
+   "question": "सत्ता के ‘क्षैतिज वितरण’ और ‘ऊर्ध्वाधर वितरण’ में दो अंतर लिखिए।",
+   "questionEn": "State two differences between horizontal distribution and vertical division of power.",
+   "answer": "क्षैतिज वितरण में विधायिका, कार्यपालिका और न्यायपालिका एक ही स्तर पर रहकर एक-दूसरे पर अंकुश रखते हैं (नियंत्रण व संतुलन), जबकि ऊर्ध्वाधर वितरण में उच्चतर व निम्नतर स्तर की सरकारों (केंद्र, राज्य, स्थानीय) के बीच शक्तियाँ बँटी होती हैं।",
+   "answerEn": "In horizontal distribution, legislature, executive and judiciary at the same level check one another (checks and balances), whereas in vertical division, power is shared among higher and lower levels of government (Union, State and Local).",
+   "answerPoints": [
+    "क्षैतिज वितरण: एक ही स्तर के अंग (विधायिका, कार्यपालिका, न्यायपालिका); प्रत्येक अंग दूसरे पर नियंत्रण रखता है।",
+    "ऊर्ध्वाधर वितरण: विभिन्न स्तरों की सरकारें (संघ, राज्य व पंचायत/नगरपालिका); संविधान द्वारा स्पष्ट शक्ति विभाजन।"
+   ],
+   "answerPointsEn": [
+    "Horizontal: Organs at the same level (legislature, executive, judiciary) creating checks and balances.",
+    "Vertical: Governments at higher and lower levels (Central, State and Local self-governments)."
+   ]
+  },
+  {
+   "id": "socialscience10-ch13-s4",
+   "year": "NCERT Exemplar",
+   "marks": 2,
+   "topicId": "socialscience10-13-t1",
+   "topicCode": "13.1",
+   "subTopicId": "socialscience10-13-t1-s3",
+   "question": "श्रीलंका में बहुसंख्यकवाद ने तमिलों में बेगानेपन की भावना को कैसे बढ़ाया? दो कारण लिखिए।",
+   "questionEn": "How did majoritarianism in Sri Lanka increase the feeling of alienation among Sri Lankan Tamils? Give two reasons.",
+   "answer": "1956 में सिंहली को एकमात्र राजभाषा बनाने, सरकारी नौकरियों व विश्वविद्यालयों में सिंहलियों को प्राथमिकता देने तथा बौद्ध मत को संवैधानिक संरक्षण देने से तमिलों को लगा कि उनकी भाषा, संस्कृति और समान अधिकारों की उपेक्षा हो रही है।",
+   "answerEn": "The 1956 Act making Sinhala the sole official language, preferential job/university policies for Sinhalas and constitutional protection to Buddhism made Tamils feel their language, culture and equal rights were denied.",
+   "answerPoints": [
+    "1956 का कानून: सिंहली को एकमात्र राजभाषा घोषित कर तमिल भाषा की उपेक्षा की गई।",
+    "भेदभावपूर्ण नीतियाँ: सरकारी नौकरी, विश्वविद्यालय प्रवेश व धार्मिक संरक्षण में केवल सिंहली-बौद्ध वर्ग को प्राथमिकता।"
+   ],
+   "answerPointsEn": [
+    "1956 Act: Recognised Sinhala as the sole official language while disregarding Tamil.",
+    "Preferential policies: Favoured Sinhalas in government jobs/universities and fostered Buddhism exclusively."
+   ]
+  },
+  {
+   "id": "socialscience10-ch13-s5",
+   "year": "Board Practice",
+   "marks": 2,
+   "topicId": "socialscience10-13-t2",
+   "topicCode": "13.2",
+   "subTopicId": "socialscience10-13-t2-s2",
+   "question": "बेल्जियम की ‘सामुदायिक सरकार’ क्या है और इसके क्या अधिकार हैं?",
+   "questionEn": "What is Belgium's \"Community Government\" and what powers does it enjoy?",
+   "answer": "बेल्जियम में सामुदायिक सरकार एक ही भाषा बोलने वाले (डच, फ्रेंच व जर्मन) लोगों द्वारा चुनी जाने वाली तीसरे स्तर की सरकार है, जो संस्कृति, शिक्षा और भाषा से जुड़े मसलों पर निर्णय लेती है।",
+   "answerEn": "In Belgium, the Community Government is a third-tier government elected by people belonging to one language community (Dutch, French or German), holding powers over cultural, educational and language-related issues.",
+   "answerPoints": [
+    "चुनाव: एक ही भाषा बोलने वाले लोग (चाहे वे कहीं भी रहते हों) इस सरकार का चुनाव करते हैं।",
+    "अधिकार क्षेत्र: संस्कृति, शिक्षा और भाषा संबंधी मामलों पर नीति व निर्णय लेने की शक्ति।"
+   ],
+   "answerPointsEn": [
+    "Election: Elected by people belonging to a single language community (Dutch, French, German) wherever they live.",
+    "Jurisdiction: Empowered over cultural, educational and language-related matters."
+   ]
+  },
+  {
+   "id": "socialscience10-ch13-s6",
+   "year": "Board Practice",
+   "marks": 2,
+   "topicId": "socialscience10-13-t1",
+   "topicCode": "13.1",
+   "subTopicId": "socialscience10-13-t1-s1",
+   "question": "दबाव समूह और आंदोलन किस प्रकार लोकतंत्र में सत्ता की साझेदारी को प्रभावित करते हैं?",
+   "questionEn": "How do pressure groups and movements influence power-sharing in a democracy?",
+   "answer": "व्यापारी, उद्योगपति, किसान व औद्योगिक मजदूर जैसे दबाव समूह सरकारी समितियों में भागीदारी कर या आंदोलनों के माध्यम से सत्ता की निर्णय-प्रक्रिया पर दबाव डालकर अपनी माँगें मनवाते हैं।",
+   "answerEn": "Interest/pressure groups like traders, industrialists, farmers and workers share power either by participating in governmental committees or by bringing influence on decision-making through organised campaigns and movements.",
+   "answerPoints": [
+    "प्रत्यक्ष भागीदारी: सरकारी सलाहकार समितियों में शामिल होकर नीति निर्माण में योगदान देना।",
+    "अप्रत्यक्ष प्रभाव: हड़ताल, अभियान व आंदोलनों से सरकार के निर्णयों को जनहित के अनुकूल प्रभावित करना।"
+   ],
+   "answerPointsEn": [
+    "Direct participation: Joining governmental committees and consultations.",
+    "Indirect influence: Shaping public policy and executive decisions through organised campaigns and movements."
+   ]
+  },
+  {
+   "id": "social10-ch13-s7",
+   "year": "NCERT Exemplar",
+   "marks": 2,
+   "question": "Short question 7",
+   "questionEn": "Short question 7 explanation",
+   "answerPoints": [
+    "Answer point 7",
+    "Answer point 8"
+   ],
+   "topicId": "social10-1-t1",
+   "topicCode": "1.1",
+   "subTopicId": "social10-1-t1-s1"
+  },
+  {
+   "id": "social10-ch13-s8",
+   "year": "NCERT Exemplar",
+   "marks": 2,
+   "question": "Short question 8",
+   "questionEn": "Short question 8 explanation",
+   "answerPoints": [
+    "Answer point 8",
+    "Answer point 9"
+   ],
+   "topicId": "social10-1-t1",
+   "topicCode": "1.1",
+   "subTopicId": "social10-1-t1-s1"
+  }
+ ],
+ "longQuestions": [
+  {
+   "id": "socialscience10-ch13-l1",
+   "year": "NCERT",
+   "marks": 5,
+   "topicId": "socialscience10-13-t1",
+   "topicCode": "13.1",
+   "subTopicId": "socialscience10-13-t1-s2",
+   "question": "बेल्जियम के नेताओं ने अपनी क्षेत्रीय और सांस्कृतिक विविधताओं को समायोजित करने के लिए 1970–1993 के बीच कौन-कौन से प्रमुख संवैधानिक उपाय अपनाए?",
+   "questionEn": "Describe the main elements of the Belgian model of accommodation adopted through four constitutional amendments between 1970 and 1993.",
+   "answer": "बेल्जियम ने 1970 से 1993 के बीच संविधान में चार संशोधन कर केंद्र व ब्रुसेल्स में समान मंत्रिस्तरीय प्रतिनिधित्व, स्वायत्त राज्य सरकारें और भाषा-आधारित \"सामुदायिक सरकार\" का अनूठा मॉडल बनाया जिससे देश में शांति व एकता बनी रही।",
+   "answerEn": "Through four amendments between 1970 and 1993, Belgium crafted an innovative model featuring equal ministerial representation at the Centre and Brussels, autonomous state governments, and a language-based Community Government, preserving unity and peace.",
+   "answerPoints": [
+    "केंद्रीय सरकार में बराबरी: संविधान में स्पष्ट प्रावधान कि केंद्रीय सरकार में डच और फ्रेंच-भाषी मंत्रियों की संख्या समान रहेगी।",
+    "दोहरा बहुमत नियम: कुछ विशेष कानून तभी बन सकते हैं जब दोनों भाषाई समूहों के सांसदों का बहुमत उसके पक्ष में हो।",
+    "राज्यों को स्वायत्तता: केंद्र सरकार की अनेक शक्तियाँ दो क्षेत्रीय सरकारों को सौंप दी गईं और राज्य सरकारें केंद्र के अधीन नहीं हैं।",
+    "ब्रुसेल्स में अलग सरकार: राजधानी ब्रुसेल्स में अलग सरकार बनाई गई जिसमें दोनों समुदायों (80% फ्रेंच व 20% डच होते हुए भी) का समान प्रतिनिधित्व है।",
+    "तीसरे स्तर की सामुदायिक सरकार: एक भाषा बोलने वालों द्वारा चुनी जाने वाली सरकार जिसे संस्कृति, शिक्षा व भाषा संबंधी अधिकार प्राप्त हैं।",
+    "सफल परिणाम: इस व्यवस्था से गृहयुद्ध टला, देश विभाजन से बचा और ब्रुसेल्स को यूरोपीय संघ का मुख्यालय चुना गया।"
+   ],
+   "answerPointsEn": [
+    "Equal central ministers: The number of Dutch and French-speaking ministers shall be equal in the central government.",
+    "Double-majority safeguard: Special laws require the support of a majority of members from each linguistic group.",
+    "Autonomous regional governments: Many central powers were transferred to state governments, which are not subordinate to the central government.",
+    "Separate Brussels government: Equal representation for both French and Dutch communities despite Brussels' 80:20 linguistic ratio.",
+    "Community Government: Third-tier government elected by each language community with powers over culture, education and language.",
+    "Positive outcome: Prevented civil strife and division on linguistic lines; Brussels became the European Union headquarters."
+   ]
+  },
+  {
+   "id": "socialscience10-ch13-l2",
+   "year": "NCERT",
+   "marks": 5,
+   "topicId": "socialscience10-13-t1",
+   "topicCode": "13.1",
+   "subTopicId": "socialscience10-13-t1-s1",
+   "question": "आधुनिक लोकतंत्रों में सत्ता की साझेदारी के चार प्रमुख रूपों की व्याख्या उपयुक्त उदाहरणों सहित कीजिए।",
+   "questionEn": "Explain the four major forms of power-sharing in modern democracies with suitable examples.",
+   "answer": "आधुनिक लोकतंत्रों में सत्ता की साझेदारी चार रूपों में होती है: (1) क्षैतिज वितरण (विधायिका-कार्यपालिका-न्यायपालिका), (2) ऊर्ध्वाधर वितरण (केंद्र-राज्य-स्थानीय), (3) सामाजिक समूहों में साझेदारी (आरक्षण/सामुदायिक सरकार) और (4) राजनीतिक दलों व दबाव समूहों के बीच साझेदारी।",
+   "answerEn": "Modern democracies share power in four main ways: (1) horizontal distribution among organs, (2) vertical division across levels of government, (3) among social groups, and (4) among political parties, pressure groups and movements.",
+   "answerPoints": [
+    "क्षैतिज वितरण (नियंत्रण और संतुलन): शासन के विभिन्न अंग—विधायिका, कार्यपालिका और न्यायपालिका—एक ही स्तर पर रहकर एक-दूसरे की शक्ति को संतुलित करते हैं (जैसे भारत)।",
+    "ऊर्ध्वाधर वितरण (संघवाद): संपूर्ण देश के लिए एक केंद्र सरकार तथा प्रांतीय/राज्य और स्थानीय स्तर (पंचायत/नगरपालिका) पर अलग सरकारें (जैसे भारत, अमेरिका, बेल्जियम)।",
+    "सामाजिक समूहों के बीच साझेदारी: धार्मिक व भाषायी अल्पसंख्यकों तथा कमजोर वर्गों को सत्ता में हिस्सा—जैसे बेल्जियम की सामुदायिक सरकार या भारत में SC/ST आरक्षित क्षेत्र।",
+    "राजनीतिक दलों के बीच साझेदारी: स्वतंत्र चुनाव में प्रतिस्पर्धा तथा स्पष्ट बहुमत न मिलने पर दो या अधिक दलों की गठबंधन सरकार (Coalition Government)।",
+    "दबाव समूह व आंदोलन: व्यापारी, उद्योगपति, किसान व श्रमिक संगठन सरकारी समितियों या आंदोलनों से नीतियों को प्रभावित करते हैं।"
+   ],
+   "answerPointsEn": [
+    "Horizontal distribution (Checks & Balances): Legislature, executive and judiciary at the same level limit each other's power (e.g., India).",
+    "Vertical division (Federalism): Power divided constitutionally across Union, State and Local governments (e.g., India, Belgium).",
+    "Among social groups: Giving fair share to religious/linguistic groups and weaker sections (e.g., Belgium's Community Government; reserved constituencies in India).",
+    "Among political parties: Electoral competition ensures power does not stay in one hand, and coalition governments share power directly.",
+    "Pressure groups & movements: Organised trader, farmer and worker groups shape decisions via committees or public mobilisation."
+   ]
+  },
+  {
+   "id": "socialscience10-ch13-l3",
+   "year": "NCERT Exemplar",
+   "marks": 5,
+   "topicId": "socialscience10-13-t1",
+   "topicCode": "13.1",
+   "subTopicId": "socialscience10-13-t1-s3",
+   "question": "श्रीलंका में बहुसंख्यकवाद से उत्पन्न संघर्ष के कारणों, प्रमुख घटनाओं और परिणामों का विश्लेषण कीजिए।",
+   "questionEn": "Analyse the causes, major events and consequences of the conflict arising from majoritarianism in Sri Lanka.",
+   "answer": "1948 में स्वतंत्रता के बाद श्रीलंका में सिंहली बहुसंख्या (74%) के बल पर 1956 के भाषा कानून, नौकरी-शिक्षा भेदभाव व बौद्ध संरक्षण से तमिलों (18%) में बेगानापन बढ़ा, जिसने अंततः दशकों लंबे गृहयुद्ध और भारी जन-धन हानि को जन्म दिया।",
+   "answerEn": "After 1948, Sinhala majority dominance (74%) via the 1956 language Act, preferential job/education policies and Buddhist state protection alienated Tamils (18%), leading to decades of civil war and severe devastation.",
+   "answerPoints": [
+    "जातीय पृष्ठभूमि: 74% सिंहली (अधिकांश बौद्ध) और 18% तमिल (13% श्रीलंकाई तमिल + 5% भारतीय तमिल)।",
+    "1956 का अधिनियम: तमिल को दरकिनार कर सिंहली को एकमात्र राजभाषा घोषित किया गया।",
+    "संस्थागत भेदभाव: विश्वविद्यालयों व सरकारी नौकरियों में सिंहलियों को प्राथमिकता और संविधान में बौद्ध मत को विशेष संरक्षण।",
+    "तमिल प्रतिक्रिया व माँगें: तमिल को राजभाषा बनाने, क्षेत्रीय स्वायत्तता और समान अवसर हेतु राजनीतिक दलों व आंदोलनों का निर्माण।",
+    "गृहयुद्ध की शुरुआत: माँगें लगातार ठुकराए जाने से 1980 के दशक में उत्तर-पूर्वी श्रीलंका में स्वतंत्र \"तमिल ईलम\" हेतु सशस्त्र संघर्ष शुरू।",
+    "विनाशकारी परिणाम: हजारों लोगों की मृत्यु, लाखों शरणार्थी और सामाजिक, सांस्कृतिक व आर्थिक प्रगति में भारी गिरावट (2009 में अंत)।"
+   ],
+   "answerPointsEn": [
+    "Ethnic background: 74% Sinhala-speakers (mostly Buddhists) and 18% Tamil-speakers (13% Sri Lankan + 5% Indian Tamils).",
+    "1956 Act: Recognised Sinhala as the sole official language, ignoring Tamil.",
+    "Preferential policies: Favoured Sinhalas in university admissions and government jobs, and mandated state protection of Buddhism.",
+    "Tamil mobilisation: Launched parties demanding Tamil official status, regional autonomy and equal opportunities.",
+    "Civil war outbreak: Repeated denials led by the 1980s to armed struggle for an independent \"Tamil Eelam\" in north-eastern Sri Lanka.",
+    "Severe consequences: Thousands killed, massive displacement and severe setback to economic, social and cultural life until 2009."
+   ]
+  },
+  {
+   "id": "socialscience10-ch13-l4",
+   "year": "Board Practice",
+   "marks": 5,
+   "topicId": "socialscience10-13-t1",
+   "topicCode": "13.1",
+   "subTopicId": "socialscience10-13-t1-s1",
+   "question": "सत्ता की साझेदारी लोकतंत्र के लिए क्यों आवश्यक है? युक्तिपरक व नैतिक कारणों के साथ बेल्जियम व श्रीलंका से प्राप्त सीख स्पष्ट कीजिए।",
+   "questionEn": "Why is power-sharing essential for democracy? Explain using prudential and moral reasons along with lessons from Belgium and Sri Lanka.",
+   "answer": "सत्ता की साझेदारी सामाजिक टकराव को रोककर राजनीतिक स्थिरता लाती है (युक्तिपरक कारण) और नागरिकों को शासन में भागीदारी देकर लोकतंत्र की आत्मा को साकार करती है (नैतिक कारण)—बेल्जियम इसकी सफलता और श्रीलंका इसके अभाव का प्रमाण है।",
+   "answerEn": "Power-sharing prevents social conflict and brings political stability (prudential reason) while upholding democracy's core principle of citizen participation (moral reason)—proved by Belgium's success and Sri Lanka's tragedy.",
+   "answerPoints": [
+    "युक्तिपरक कारण 1: विभिन्न सामाजिक समूहों के बीच टकराव और हिंसा की आशंका को कम करता है।",
+    "युक्तिपरक कारण 2: राजनीतिक व्यवस्था को स्थायित्व देता है; बहुसंख्यक वर्चस्व दीर्घकाल में राष्ट्र की एकता तोड़ता है।",
+    "नैतिक कारण 1: लोकतंत्र का अर्थ ही सत्ता में हिस्सेदारी है—जनता ही राजनीतिक शक्ति का मूल स्रोत है।",
+    "नैतिक कारण 2: एक वैध सरकार वही है जहाँ सभी समूह भागीदारी के जरिए शासन से जुड़ते हैं।",
+    "बेल्जियम से सीख: डच-फ्रेंच समान मंत्रिपद, ब्रुसेल्स व सामुदायिक सरकार ने विविधता में एकता बनाए रखी।",
+    "श्रीलंका से सीख: 1956 के बहुसंख्यकवाद ने अविश्वास व गृहयुद्ध भड़काया—सत्ता में साझेदारी ही शांति का मार्ग है।"
+   ],
+   "answerPointsEn": [
+    "Prudential reason 1: Reduces possibility of conflict and violence among social groups.",
+    "Prudential reason 2: Ensures political stability; imposing majority will undermines national unity over time.",
+    "Moral reason 1: Power-sharing is the essence of democracy where people are the source of all political power.",
+    "Moral reason 2: Legitimate governance gives every citizen group a participatory stake in the system.",
+    "Lesson from Belgium: Mutual accommodation (equal ministers, Brussels parity, Community Government) preserved peace.",
+    "Lesson from Sri Lanka: Majoritarian supremacy (1956 Act) sparked alienation and civil war."
+   ]
+  },
+  {
+   "id": "social10-ch1-l5",
+   "year": "NCERT Exemplar",
+   "marks": 5,
+   "question": "Long question 5",
+   "questionEn": "Long question 5 explanation",
+   "answerPoints": [
+    "Essay point 5",
+    "Essay point 6",
+    "Essay point 7"
+   ],
+   "topicId": "social10-1-t1",
+   "topicCode": "1.1",
+   "subTopicId": "social10-1-t1-s2"
+  }
+ ],
+ "fullNotesHtml": "<h2>सत्ता की साझेदारी (Power-sharing)</h2><p>लोकतंत्र में सारी सत्ता किसी एक अंग, किसी एक व्यक्ति या किसी एक सामाजिक समूह में सीमित नहीं होती, बल्कि शासन के विभिन्न अंगों, स्तरों और नागरिकों के बीच उसका बँटवारा होता है। इसी को &quot;सत्ता की साझेदारी&quot; (Power-sharing) कहते हैं। यह अध्याय बेल्जियम और श्रीलंका के दो जीवंत उदाहरणों से समझाता है कि विविधता वाले समाज में सत्ता साझा करने से शांति व एकता बनती है, जबकि बहुसंख्यकवाद थोपने से गृहयुद्ध और विघटन जन्म लेता है।</p><p>बोर्ड परीक्षा की दृष्टि से यह राजनीति विज्ञान का सबसे बुनियादी और सर्वाधिक अंक दिलाने वाला अध्याय है। बेल्जियम व श्रीलंका के जातीय प्रतिशत, 1956 का सिंहली भाषा अधिनियम, बेल्जियम के 1970–1993 के चार संविधान संशोधन, युक्तिपरक व नैतिक तर्क तथा सत्ता की साझेदारी के चारों रूपों पर छोटे व बड़े प्रश्न लगभग हर वर्ष आते हैं।</p><h3>1. बेल्जियम और श्रीलंका की जातीय बनावट</h3><p>बेल्जियम यूरोप का एक छोटा-सा देश है जिसका क्षेत्रफल भारत के हरियाणा राज्य से भी कम और आबादी लगभग एक करोड़ है। इसकी जातीय बनावट बहुत जटिल है: देश की कुल आबादी का 59 प्रतिशत हिस्सा फ्लेमिश इलाके में रहता है और &quot;डच&quot; भाषा बोलता है; 40 प्रतिशत लोग वेलोनिया क्षेत्र में रहते हैं और &quot;फ्रेंच&quot; बोलते हैं; शेष 1 प्रतिशत लोग &quot;जर्मन&quot; बोलते हैं। परंतु राजधानी ब्रुसेल्स में स्थिति उलट है—यहाँ 80% लोग फ्रेंच बोलते हैं और 20% लोग डच बोलते हैं। अल्पसंख्यक फ्रेंच-भाषी लोग तुलनात्मक रूप से अधिक समृद्ध और ताकतवर थे, जिससे डच-भाषी समुदाय में आर्थिक व शैक्षणिक लाभ देर से मिलने को लेकर नाराजगी थी।</p><p>श्रीलंका भारत के दक्षिणी तट से कुछ किलोमीटर दूर स्थित एक द्वीपीय देश है जिसकी आबादी हरियाणा के बराबर (लगभग दो करोड़) है। यहाँ सबसे प्रमुख सामाजिक समूह &quot;सिंहलियों&quot; का है जो कुल आबादी का 74 प्रतिशत हैं और मुख्यतः बौद्ध धर्म को मानते हैं। दूसरे स्थान पर &quot;तमिल&quot; हैं जिनका हिस्सा 18 प्रतिशत है—इनमें दो उप-समूह हैं: श्रीलंकाई मूल के तमिल (13%) और औपनिवेशिक काल में बागानों में काम करने भारत से गए लोगों की संतान &quot;हिंदुस्तानी तमिल&quot; (5%)। लगभग 7 प्रतिशत ईसाई लोग हैं जो तमिल और सिंहली दोनों भाषाएँ बोलते हैं।</p><ul><li>बेल्जियम (संपूर्ण देश): डच-भाषी 59% (फ्लेमिश क्षेत्र), फ्रेंच-भाषी 40% (वेलोनिया क्षेत्र), जर्मन-भाषी 1%।</li><li>ब्रुसेल्स (राजधानी): फ्रेंच-भाषी 80%, डच-भाषी 20% (देश में अल्पसंख्यक फ्रेंच राजधानी में बहुसंख्यक)।</li><li>श्रीलंका: सिंहली 74% (मुख्यतः बौद्ध), तमिल 18% (13% श्रीलंकाई तमिल + 5% भारतीय तमिल, मुख्यतः हिंदू या मुसलमान), ईसाई ~7%।</li></ul><h3>2. श्रीलंका में बहुसंख्यकवाद बनाम बेल्जियम की समझदारी</h3><p>1948 में स्वतंत्र राष्ट्र बनने के बाद श्रीलंका में सिंहली समुदाय के नेताओं ने अपनी बहुसंख्या के बल पर शासन पर प्रभुत्व जमाना चाहा। 1956 में एक कानून पास कर &quot;सिंहली&quot; को एकमात्र राजभाषा घोषित कर दिया गया और तमिल को दरकिनार कर दिया गया। विश्वविद्यालयों और सरकारी नौकरियों में सिंहलियों को प्राथमिकता देने की नीति अपनाई गई, और नए संविधान में प्रावधान किया गया कि सरकार बौद्ध मत को संरक्षण व बढ़ावा देगी। इसे &quot;बहुसंख्यकवाद&quot; (Majoritarianism) कहा गया। परिणामस्वरूप श्रीलंकाई तमिलों को लगा कि राजनीतिक दल व संविधान उनकी भाषा, संस्कृति और समान अधिकारों की उपेक्षा कर रहे हैं; उन्होंने तमिल को राजभाषा बनाने, क्षेत्रीय स्वायत्तता और समान अवसर की माँग की, और 1980 के दशक तक उत्तर-पूर्वी श्रीलंका में स्वतंत्र &quot;तमिल ईलम&quot; की माँग को लेकर गृहयुद्ध छिड़ गया जो 2009 में समाप्त हुआ।</p><p>इसके बिल्कुल विपरीत बेल्जियम के नेताओं ने क्षेत्रीय अंतरों और सांस्कृतिक विविधता को स्वीकार किया। 1970 और 1993 के बीच उन्होंने अपने संविधान में चार संशोधन किए ताकि किसी भी व्यक्ति को बेगानापन न महसूस हो: (1) केंद्रीय सरकार में डच और फ्रेंच-भाषी मंत्रियों की संख्या समान रहेगी (विशेष कानून दोनों भाषाई समूहों के बहुमत से ही बनेंगे); (2) केंद्र की अनेक शक्तियाँ दो इलाकों की क्षेत्रीय सरकारों को दे दी गईं और राज्य सरकारें केंद्र के अधीन नहीं हैं; (3) राजधानी ब्रुसेल्स में अलग सरकार है जिसमें दोनों समुदायों का समान प्रतिनिधित्व है; और (4) तीसरी स्तर की &quot;सामुदायिक सरकार&quot; (Community Government) का चुनाव एक ही भाषा बोलने वाले लोग करते हैं, जिसे संस्कृति, शिक्षा और भाषा संबंधी मसलों पर फैसले लेने का अधिकार है। इसी समझदारी के कारण जब यूरोपीय संघ का गठन हुआ तो ब्रुसेल्स को उसका मुख्यालय चुना गया।</p><ul><li>श्रीलंका (1956 का कानून): सिंहली एकमात्र राजभाषा, सरकारी नौकरी व विश्वविद्यालयों में सिंहलियों को प्राथमिकता, बौद्ध मत को राज्य संरक्षण → अविश्वास व गृहयुद्ध।</li><li>बेल्जियम के 4 मुख्य प्रावधान: (1) केंद्र में डच-फ्रेंच समान मंत्री, (2) राज्य सरकारें केंद्र के अधीन नहीं, (3) ब्रुसेल्स में समान प्रतिनिधित्व, (4) भाषा-आधारित तीसरी &quot;सामुदायिक सरकार&quot;।</li><li>निष्कर्ष: बेल्जियम ने सत्ता बाँटकर एकता बचाई (ब्रुसेल्स EU मुख्यालय बना), जबकि श्रीलंका में बहुसंख्यकवाद ने एकता को खतरे में डाला।</li></ul><h3>3. सत्ता की साझेदारी क्यों ज़रूरी है? (युक्तिपरक और नैतिक तर्क)</h3><p>सत्ता के बँटवारे के पक्ष में दो अलग-अलग तरह के तर्क दिए जा सकते हैं। पहला तर्क &quot;युक्तिपरक&quot; (Prudential) है जो लाभ-हानि के सावधानीपूर्ण हिसाब पर आधारित है: सत्ता का बँटवारा इसलिए ठीक है क्योंकि इससे विभिन्न सामाजिक समूहों के बीच टकराव का अंदेशा कम हो जाता है। चूँकि सामाजिक टकराव आगे बढ़कर हिंसा और राजनीतिक अस्थिरता का रूप ले लेता है, इसलिए सत्ता में हिस्सा दे देना राजनीतिक व्यवस्था के स्थायित्व के लिए अच्छा है। बहुसंख्यक समुदाय की इच्छा को बाकी सभी पर थोपना तात्कालिक रूप से लाभकारी लग सकता है, पर आगे चलकर यह देश की अखंडता के लिए घातक होता है।</p><p>दूसरा तर्क अधिक गहरा और &quot;नैतिक&quot; (Moral) है: सत्ता की साझेदारी दरअसल लोकतंत्र की आत्मा है। लोकतंत्र का मतलब ही होता है कि जो लोग इस शासन व्यवस्था के अंतर्गत हैं, उनके बीच सत्ता को बाँटा जाए और ये लोग इसी ढर्रे से रहें। इसलिए एक वैध सरकार वही है जिसमें अपनी भागीदारी के माध्यम से सभी समूह शासन व्यवस्था से जुड़ते हैं। जहाँ युक्तिपरक तर्क समझदारी से नुकसान रोकने की बात करता है, वहीं नैतिक तर्क सत्ता के बँटवारे के अंतर्निहित मूल्य को बताता है।</p><ul><li>युक्तिपरक तर्क (Prudential): लाभ-हानि के आकलन पर आधारित; सामाजिक टकराव कम करता है, राजनीतिक स्थिरता देता है और बहुसंख्यक अत्याचार से राष्ट्र की रक्षा करता है।</li><li>नैतिक तर्क (Moral): सत्ता की साझेदारी लोकतंत्र की आत्मा है; नागरिकों को शासन में भागीदारी का नैतिक अधिकार मिलता है और वैध सरकार बनती है।</li></ul><h3>4. आधुनिक लोकतंत्रों में सत्ता की साझेदारी के चार रूप</h3><p>प्राचीन धारणा यह थी कि सारी शक्तियाँ एक व्यक्ति या विशेष स्थान पर रहनी चाहिए, क्योंकि शक्ति बिखरने पर त्वरित निर्णय संभव नहीं होंगे। लेकिन लोकतंत्र के बुनियादी सिद्धांत—कि जनता ही सारी राजनीतिक शक्ति का स्रोत है—ने इस धारणा को बदल दिया। आधुनिक लोकतांत्रिक व्यवस्थाओं में सत्ता की साझेदारी के चार प्रमुख रूप देखने को मिलते हैं:</p><p>(1) शासन के विभिन्न अंगों (विधायिका, कार्यपालिका और न्यायपालिका) के बीच सत्ता का &quot;क्षैतिज वितरण&quot; (Horizontal distribution), जहाँ एक ही स्तर पर रहकर सभी अंग अपनी-अपनी शक्तियों का उपयोग करते हैं और कोई भी असीमित शक्ति का उपयोग नहीं कर सकता—हर अंग दूसरे पर अंकुश रखता है, जिसे &quot;नियंत्रण और संतुलन की व्यवस्था&quot; (Checks and Balances) कहते हैं। (2) सरकार के विभिन्न स्तरों (केंद्र/संघ सरकार, प्रांतीय/राज्य सरकार और स्थानीय सरकार जैसे नगरपालिका-पंचायत) के बीच सत्ता का &quot;ऊर्ध्वाधर वितरण&quot; (Vertical division), जिसे संघीय व्यवस्था कहते हैं। (3) विभिन्न सामाजिक समूहों (धार्मिक व भाषायी समूह—जैसे बेल्जियम की सामुदायिक सरकार या भारत में पिछड़े वर्गों व महिलाओं के लिए आरक्षण व आरक्षित निर्वाचन क्षेत्र) के बीच साझेदारी। (4) राजनीतिक दलों, दबाव समूहों व आंदोलनों द्वारा सत्ता को प्रभावित करने या गठबंधन सरकारों के माध्यम से सीधे सत्ता में साझेदारी।</p><ul><li>रूप 1 (क्षैतिज वितरण / Checks &amp; Balances): विधायिका, कार्यपालिका और न्यायपालिका एक ही स्तर पर एक-दूसरे को नियंत्रित व संतुलित करते हैं।</li><li>रूप 2 (ऊर्ध्वाधर वितरण): संपूर्ण देश के लिए केंद्र सरकार, राज्यों के लिए प्रांतीय सरकार और स्थानीय स्तर पर पंचायत/नगरपालिका (संघवाद)।</li><li>रूप 3 (सामाजिक समूहों में): बेल्जियम की सामुदायिक सरकार तथा भारत में SC/ST/अल्पसंख्यकों के लिए संवैधानिक व कानूनी आरक्षण।</li><li>रूप 4 (राजनीतिक दल, गठबंधन व दबाव समूह): चुनावी प्रतिस्पर्धा, दो या अधिक दलों की गठबंधन सरकार तथा व्यापारी, किसान, मजदूर व छात्र संगठनों का प्रभाव।</li></ul><h3>बेल्जियम और श्रीलंका में सत्ता व्यवस्था की तुलना</h3><table><thead><tr><th>आधार</th><th>बेल्जियम</th><th>श्रीलंका</th></tr></thead><tbody><tr><td>प्रमुख भाषाई/जातीय समूह</td><td>डच (59%), फ्रेंच (40%), जर्मन (1%); ब्रुसेल्स में 80% फ्रेंच</td><td>सिंहली (74%), तमिल (18%: 13% श्रीलंकाई + 5% भारतीय), ईसाई (7%)</td></tr><tr><td>अपनाया गया सिद्धांत</td><td>समझदारी व सत्ता की साझेदारी (1970–1993 में 4 संशोधन)</td><td>बहुसंख्यकवाद (1956 अधिनियम से सिंहली प्रभुत्व)</td></tr><tr><td>भाषा व धर्म नीति</td><td>सभी भाषाओं व संस्कृतियों को समान मान्यता; सामुदायिक सरकार</td><td>सिंहली एकमात्र राजभाषा; बौद्ध मत को संवैधानिक संरक्षण</td></tr><tr><td>परिणाम</td><td>राजनीतिक स्थिरता, शांति और ब्रुसेल्स यूरोपीय संघ का मुख्यालय बना</td><td>तमिल अलगाववाद, हिंसा और दशकों चला विनाशकारी गृहयुद्ध</td></tr></tbody></table><h3>केस-अध्ययन और एनसीईआरटी विश्लेषण</h3><h4>केस-1: ब्रुसेल्स की विशेष परिस्थिति और सामुदायिक सरकार</h4><p>पूरे बेल्जियम में डच-भाषी लोग बहुसंख्यक (59%) थे, परंतु राजधानी ब्रुसेल्स में वे अल्पसंख्यक (20%) थे और फ्रेंच-भाषी 80% थे। दोनों समुदायों के बीच समझौता इसी कारण सफल हुआ कि फ्रेंच-भाषी लोगों ने ब्रुसेल्स में समान प्रतिनिधित्व इस शर्त पर स्वीकार किया कि डच-भाषी लोगों ने भी केंद्रीय सरकार में बराबरी का प्रतिनिधित्व स्वीकार किया। इसके साथ भाषा, शिक्षा और संस्कृति के लिए &quot;सामुदायिक सरकार&quot; ने अल्पसंख्यक चिंताओं को पूरी तरह दूर कर दिया।</p><h4>केस-2: भारत में नियंत्रण और संतुलन (Checks and Balances)</h4><p>भारत में संसद कानून बनाती है (विधायिका), मंत्रिपरिषद नीतियों को लागू करती है (कार्यपालिका) और सर्वोच्च व उच्च न्यायालय न्यायिक समीक्षा करते हैं (न्यायपालिका)। यद्यपि न्यायाधीशों की नियुक्ति कार्यपालिका करती है, तथापि न्यायपालिका कार्यपालिका द्वारा बनाए गए कानूनों और संसद के अधिनियमों की संवैधानिक वैधता की जाँच कर सकती है—और संसद महाभियोग व अविश्वास प्रस्ताव से नियंत्रण रखती है। यही क्षैतिज वितरण का जीवंत उदाहरण है।</p><h3>हल किए गए बोर्ड परीक्षा प्रश्न (2 अंक एवं 5 अंक)</h3><h4>प्रश्न 1 (2 अंक): सत्ता की साझेदारी के दो कारण—‘युक्तिपरक’ और ‘नैतिक’—में क्या अंतर है?</h4><p>सत्ता की साझेदारी के पक्ष में दो प्रमुख तर्क दिए जाते हैं:</p><ul><li>युक्तिपरक तर्क: यह लाभ-हानि के आकलन पर आधारित है कि सत्ता बाँटने से सामाजिक टकराव घटता है और राजनीतिक स्थिरता बनी रहती है।</li><li>नैतिक तर्क: यह मानता है कि सत्ता की साझेदारी स्वयं में लोकतंत्र की आत्मा है क्योंकि नागरिकों को शासन में भागीदारी का अधिकार है।</li></ul><h4>प्रश्न 2 (2 अंक): श्रीलंका में 1956 के अधिनियम के किन्हीं दो प्रमुख प्रावधानों का उल्लेख कीजिए।</h4><p>1956 में श्रीलंका में बहुसंख्यकवाद को बढ़ावा देने हेतु पारित कानून में निम्नलिखित प्रावधान थे:</p><ul><li>तमिल भाषा को दरकिनार कर &quot;सिंहली&quot; को श्रीलंका की एकमात्र राजभाषा घोषित कर दिया गया।</li><li>विश्वविद्यालयों और सरकारी नौकरियों में सिंहलियों को प्राथमिकता दी गई तथा नए संविधान ने बौद्ध मत को राज्य संरक्षण दिया।</li></ul><h4>प्रश्न 3 (5 अंक): आधुनिक लोकतांत्रिक व्यवस्थाओं में सत्ता की साझेदारी के विभिन्न रूप क्या हैं? प्रत्येक का एक उदाहरण दीजिए।</h4><p>आधुनिक लोकतंत्र में सत्ता की साझेदारी मुख्यतः चार रूपों में दिखाई देती है:</p><ul><li>शासन के विभिन्न अंगों के बीच क्षैतिज वितरण: विधायिका, कार्यपालिका और न्यायपालिका एक ही स्तर पर रहकर एक-दूसरे पर अंकुश रखते हैं (नियंत्रण और संतुलन की व्यवस्था — जैसे भारत व अमेरिका)।</li><li>सरकार के विभिन्न स्तरों के बीच ऊर्ध्वाधर वितरण: केंद्र (संघ), राज्य (प्रांत) व स्थानीय सरकार (पंचायत/नगरपालिका) के बीच संविधान द्वारा शक्ति विभाजन (संघवाद)।</li><li>विभिन्न सामाजिक समूहों के बीच साझेदारी: धार्मिक व भाषायी समूहों में हिस्सेदारी—जैसे बेल्जियम की &quot;सामुदायिक सरकार&quot; या भारत में आरक्षित निर्वाचन क्षेत्र।</li><li>राजनीतिक दलों, दबाव समूहों व आंदोलनों के बीच साझेदारी: चुनावी प्रतिस्पर्धा व गठबंधन सरकारें तथा किसान, मजदूर, व्यापारी संगठनों द्वारा नीतियों को प्रभावित करना।</li></ul><h3>प्रमुख शब्दावली एवं परीक्षा-पयोगी तथ्य</h3><ul><li><strong>बहुसंख्यकवाद (Majoritarianism):</strong> यह मान्यता कि बहुसंख्यक समुदाय अपने मनचाहे ढंग से देश का शासन चला सकता है और अल्पसंख्यकों की इच्छाओं की अवहेलना कर सकता है।</li><li><strong>गृहयुद्ध (Civil War):</strong> किसी देश में सरकार विरोधी समूहों की ऐसी हिंसक लड़ाई जो युद्ध जैसा रूप ले ले (जैसे श्रीलंका में)।</li><li><strong>सामुदायिक सरकार (Community Government):</strong> बेल्जियम में एक ही भाषा बोलने वाले लोगों द्वारा चुनी गई तीसरे स्तर की सरकार जो संस्कृति, शिक्षा व भाषा के मसले देखती है।</li><li><strong>नियंत्रण और संतुलन की व्यवस्था:</strong> शासन के तीन अंगों (विधायिका, कार्यपालिका, न्यायपालिका) द्वारा एक-दूसरे की शक्तियों पर अंकुश व संतुलन बनाए रखना।</li><li><strong>युक्तिपरक (Prudential):</strong> हानि-लाभ का सावधानीपूर्ण हिसाब लगाकर लिया गया समझदारी भरा निर्णय।</li></ul><h3>आम गलतियाँ और उत्तर लिखते समय सावधानियाँ</h3><div style=\"border:2px solid #dc2626;padding:10px 14px;border-radius:8px\"><ul><li>बेल्जियम में डच (59%) बहुसंख्यक हैं और फ्रेंच (40%) अल्पसंख्यक, लेकिन राजधानी ब्रुसेल्स में फ्रेंच (80%) बहुसंख्यक व डच (20%) अल्पसंख्यक हैं—दोनों प्रतिशत न बदलें।</li><li>क्षैतिज वितरण = विधायिका/कार्यपालिका/न्यायपालिका (एक स्तर पर); ऊर्ध्वाधर वितरण = केंद्र/राज्य/स्थानीय (विभिन्न स्तरों पर)।</li><li>श्रीलंका में तमिल कुल 18% हैं (13% श्रीलंकाई तमिल + 5% भारतीय तमिल), और 1956 में सिंहली भाषा कानून आया था (स्वतंत्रता 1948 में मिली थी)।</li></ul></div><h3>परीक्षा-दृष्टि: मुख्य बिंदु एवं त्वरित पुनरावृत्ति</h3><div style=\"border:2px solid #2563eb;padding:10px 14px;border-radius:8px\"><ul><li>बेल्जियम के 1970–1993 के चार संविधान संशोधनों व ब्रुसेल्स के EU मुख्यालय होने का तथ्य याद रखें।</li><li>युक्तिपरक (टकराव रोकना + स्थिरता) व नैतिक (लोकतंत्र की आत्मा) तर्क का अंतर 2-अंक का प्रमुख प्रश्न है।</li><li>गठबंधन सरकार व दबाव समूह (किसान, मजदूर, व्यापारी) चौथे रूप के उदाहरण हैं।</li></ul></div><h3>Expanded Section 5</h3><p>This section provides analysis of the social science chapter's content and historical significance. The chapter covers important events and themes that have shaped society.</p><p>Students can benefit from understanding the context, causes, and consequences of the historical events discussed.</p>",
+ "fullNotesHtmlEn": "<h2>Power-sharing</h2><p>In a democracy, all political power does not rest with any one organ, individual or social group; rather, power is shared among organs, levels of government and diverse social groups. Using the contrasting cases of Belgium and Sri Lanka, this chapter demonstrates how intelligent accommodation preserves national unity while majoritarian dominance triggers civil strife.</p><p>For board exams, ethnic percentages of Belgium and Sri Lanka, the 1956 Sinhala Act, Belgium's four constitutional amendments (1970–1993), prudential vs moral reasons, and the four forms of power-sharing (horizontal checks and balances, vertical federalism, social groups and coalition/pressure groups) are essential.</p><h3>1. Ethnic Composition of Belgium and Sri Lanka</h3><p>Belgium is a small European country smaller in area than Haryana with a population of over one crore, yet its ethnic composition is very complex. Of the country's total population, 59 per cent lives in the Flemish region and speaks Dutch; another 40 per cent lives in the Wallonia region and speaks French; the remaining 1 per cent speaks German. In the capital city Brussels, however, 80 per cent speak French while 20 per cent are Dutch-speaking. The minority French-speaking community was relatively rich and powerful, creating resentment among the Dutch-speaking majority who got economic and educational benefits much later.</p><p>Sri Lanka is an island nation just a few kilometres off Tamil Nadu's southern coast with about two crore people (matching Haryana). The major social groups are the Sinhala-speakers (74 per cent, mostly Buddhists) and the Tamil-speakers (18 per cent). Among Tamils there are two subgroups: Sri Lankan Tamils (13 per cent, native to the country) and Indian Tamils (5 per cent, whose forefathers came from India as plantation workers). About 7 per cent of the population are Christians, who speak both Tamil and Sinhala.</p><ul><li>Belgium (Overall): 59% Dutch (Flemish), 40% French (Wallonia), 1% German.</li><li>Brussels (Capital): 80% French-speaking, 20% Dutch-speaking (reverse of national ratio).</li><li>Sri Lanka: 74% Sinhala (mostly Buddhists), 18% Tamil (13% Sri Lankan Tamils + 5% Indian Tamils, mostly Hindus/Muslims), ~7% Christians.</li></ul><h3>2. Majoritarianism in Sri Lanka vs Accommodation in Belgium</h3><p>After independence in 1948, democratically elected Sinhala leaders sought dominance by virtue of majority. In 1956, an Act was passed recognising Sinhala as the only official language, disregarding Tamil. Governments followed preferential policies favouring Sinhala applicants for university positions and government jobs, and a new constitution stipulated that the state shall protect and foster Buddhism. This &quot;majoritarianism&quot; alienated Sri Lankan Tamils, who demanded recognition of Tamil as an official language, regional autonomy and equality of opportunity. Repeated denial led by the 1980s to armed demands for an independent Tamil Eelam and a devastating civil war that ended only in 2009.</p><p>By contrast, Belgian leaders recognised regional differences and cultural diversities. Between 1970 and 1993, they amended their constitution four times to work out an arrangement enabling everyone to live together: (1) The constitution prescribes equal numbers of Dutch and French-speaking ministers in the central government, and special laws require majority support from each linguistic group; (2) Many central powers were given to state governments of the two regions, which are not subordinate to the central government; (3) Brussels has a separate government with equal representation for both communities; and (4) A third kind of government—&quot;Community Government&quot;—is elected by people belonging to one language community (Dutch, French, German) with power over cultural, educational and language-related issues. When the European Union was formed, Brussels was chosen as its headquarters.</p><ul><li>Sri Lanka (1956 Act): Sinhala as sole official language, job/university preference for Sinhalas, constitutional state protection for Buddhism → civil war.</li><li>Belgium (4 Amendments, 1970–1993): Equal ministers in centre, autonomous state governments, equal Brussels government, and language-based Community Government.</li><li>Outcome: Accommodation preserved Belgian unity (Brussels became EU headquarters), whereas majoritarianism undermined Sri Lankan unity.</li></ul><h3>3. Why Power-Sharing is Desirable: Prudential and Moral Reasons</h3><p>Two different sets of reasons support power-sharing. The first set is &quot;prudential&quot;, based on careful calculation of gains and losses: power-sharing is good because it helps reduce the possibility of conflict between social groups. Since social conflict often leads to violence and political instability, power-sharing is a sound way to ensure political stability. Imposing the will of the majority community over others may look attractive in the short run, but in the long run it undermines the unity of the nation and harms the majority as well.</p><p>The second, deeper reason is &quot;moral&quot;: power-sharing is the very spirit of democracy. A democratic rule involves sharing power with those affected by its exercise, and who have to live with its effects. People have a right to be consulted on how they are to be governed. Thus, a legitimate government is one where citizens, through participation, acquire a stake in the system.</p><ul><li>Prudential reasons: Stress that power-sharing brings better outcomes—reduces conflict, prevents violence and ensures political stability.</li><li>Moral reasons: Emphasise the very act of power-sharing as valuable—it is the essence of democracy and gives citizens a rightful stake in governance.</li></ul><h3>4. Four Forms of Power-Sharing in Modern Democracies</h3><p>Earlier notions held that all power must reside in one person or group to enable quick decisions, but democratic belief—that people are the source of all political power—transformed this idea. In modern democracies, power-sharing takes four primary forms:</p><p>(1) Horizontal distribution of power among different organs of government (legislature, executive and judiciary) placed at the same level, ensuring none exercises unlimited power and each checks the others—known as the &quot;system of checks and balances&quot;. (2) Vertical division of power among governments at different levels: a general government for the entire country (Union/Federal) and provincial/regional governments (State) plus local self-governments (municipalities and panchayats). (3) Power shared among different social groups such as religious and linguistic groups (Belgium's Community Government or reserved constituencies in India for socially weaker sections and women). (4) Power-sharing among political parties, pressure groups and movements via elections, coalition governments and interest-group influence (traders, industrialists, farmers, workers).</p><ul><li>Form 1 (Horizontal / Checks &amp; Balances): Legislature, executive and judiciary at the same level checking each other.</li><li>Form 2 (Vertical Division / Federalism): Union/Central, State/Provincial and Local governments.</li><li>Form 3 (Social Groups): Belgium's Community Government; reserved constituencies and legal protections in India.</li><li>Form 4 (Parties, Coalitions &amp; Pressure Groups): Electoral competition, coalition alliances and organised interest groups/movements.</li></ul><h3>Comparison of Power Arrangements in Belgium and Sri Lanka</h3><table><thead><tr><th>Dimension</th><th>Belgium</th><th>Sri Lanka</th></tr></thead><tbody><tr><td>Ethnic Composition</td><td>Dutch 59%, French 40%, German 1%; Brussels 80% French</td><td>Sinhala 74%, Tamil 18% (13% SL + 5% Indian), Christian 7%</td></tr><tr><td>Core Approach</td><td>Accommodation &amp; Power-sharing (4 amendments, 1970–1993)</td><td>Majoritarianism (1956 Act imposing Sinhala supremacy)</td></tr><tr><td>Language &amp; Religion Policy</td><td>Equal status in centre/Brussels + Community Government</td><td>Sinhala as sole official language; state protection to Buddhism</td></tr><tr><td>Outcome</td><td>Peace, unity; Brussels chosen as EU headquarters</td><td>Tamil alienation, mistrust and decades-long civil war</td></tr></tbody></table><h3>Case Studies & NCERT Data Analysis</h3><h4>Case 1: Brussels' Inverse Majority &amp; Community Government</h4><p>While Dutch speakers were in a majority (59%) nationally, they were a minority (20%) in the capital Brussels where French speakers formed 80%. The French-speaking community accepted equal representation in Brussels precisely because the Dutch-speaking community had accepted equal representation in the Central Government—complemented by the third-tier Community Government handling culture, education and language.</p><h4>Case 2: Checks and Balances in the Indian Constitution</h4><p>In India, Parliament (legislature) makes laws, the Council of Ministers (executive) implements them, and the Judiciary interprets them. Even though judges are appointed by the executive, they can check the functioning of executive or laws made by the legislature, while ministers remain accountable to Parliament—exemplifying horizontal power-sharing.</p><h3>Solved Board Exam Questions (2 Marks & 5 Marks)</h3><h4>Q1 (2 Marks): Differentiate between &quot;prudential&quot; and &quot;moral&quot; reasons for power-sharing.</h4><p>Two distinct arguments support power-sharing in democracies:</p><ul><li>Prudential reason: Based on careful calculation of gains and losses—power-sharing reduces social conflict, violence and political instability.</li><li>Moral reason: Stresses that power-sharing is the very spirit of democracy and citizens have a moral right to be consulted on governance.</li></ul><h4>Q2 (2 Marks): Mention any two majoritarian provisions of the 1956 Act passed in Sri Lanka.</h4><p>The 1956 Act aimed to establish Sinhala supremacy through key provisions:</p><ul><li>Sinhala was recognised as the only official language of Sri Lanka, disregarding Tamil.</li><li>Preferential policies favoured Sinhala applicants for university positions and government jobs, alongside constitutional protection for Buddhism.</li></ul><h4>Q3 (5 Marks): What are the different forms of power-sharing in modern democracies? Give an example of each.</h4><p>In modern democracies, power-sharing arrangements commonly take four forms:</p><ul><li>Horizontal distribution among organs: Power shared among legislature, executive and judiciary at the same level, creating a system of checks and balances (e.g., India).</li><li>Vertical division among levels of government: Power shared between Union/Central, State/Provincial and local governments (federalism, e.g., India/Belgium).</li><li>Among different social groups: Sharing power with religious/linguistic groups or weaker sections (e.g., Belgium's Community Government; India's reserved constituencies).</li><li>Among political parties, pressure groups and movements: Coalition governments sharing power directly, and trader/farmer/worker groups influencing decisions.</li></ul><h3>Key Terms & Constitutional / Policy Facts</h3><ul><li><strong>Majoritarianism:</strong> Belief that the majority community should rule a country in whichever way it wants by disregarding minority needs.</li><li><strong>Civil War:</strong> A violent conflict between opposing groups within a country that becomes so intense it appears like a war.</li><li><strong>Community Government:</strong> Third kind of government in Belgium elected by people of one language community, having power over cultural, educational and language issues.</li><li><strong>Checks and Balances:</strong> Horizontal power-sharing system where legislature, executive and judiciary check one another so none exercises unlimited power.</li><li><strong>Prudential:</strong> Based on prudence, or on careful calculation of gains and losses rather than purely moral considerations.</li></ul><h3>Common Mistakes & Answer Traps to Avoid</h3><div style=\"border:2px solid #dc2626;padding:10px 14px;border-radius:8px\"><ul><li>In Belgium nationally, Dutch are 59% and French 40%; in Brussels, French are 80% and Dutch 20%—do not swap national vs capital ratios.</li><li>Horizontal distribution = Legislature/Executive/Judiciary (same level); Vertical division = Union/State/Local (different levels).</li><li>Sri Lanka became independent in 1948, and passed the Sinhala official language Act in 1956.</li></ul></div><h3>Board Exam Pointers & Quick Revision Checklist</h3><div style=\"border:2px solid #2563eb;padding:10px 14px;border-radius:8px\"><ul><li>Remember Belgium's four constitutional amendments (1970–1993) and Brussels becoming the EU headquarters.</li><li>Distinguish Prudential (conflict reduction + stability) vs Moral (spirit of democracy) reasons cleanly.</li><li>Coalition governments and pressure groups illustrate the 4th form of power-sharing.</li></ul></div>",
+ "unitLabelEn": "Unit III · Political Science: Democratic Politics-II",
+ "ncertTopics": [
+  {
+   "id": "socialscience10-13-t1",
+   "code": "13.1",
+   "titleHi": "सत्ता की साझेदारी — मुख्य अवधारणाएँ",
+   "titleEn": "Power-sharing — Key Concepts",
+   "subTopics": [
+    {
+     "id": "socialscience10-13-t1-s1",
+     "code": "13.1.1",
+     "titleHi": "सत्ता की साझेदारी",
+     "titleEn": "Power-sharing"
+    },
+    {
+     "id": "socialscience10-13-t1-s2",
+     "code": "13.1.2",
+     "titleHi": "बेल्जियम मॉडल",
+     "titleEn": "Belgium Model"
+    },
+    {
+     "id": "socialscience10-13-t1-s3",
+     "code": "13.1.3",
+     "titleHi": "श्रीलंका का उदाहरण",
+     "titleEn": "Sri Lanka Example"
+    },
+    {
+     "id": "socialscience10-13-t1-s4",
+     "code": "13.1.4",
+     "titleHi": "संघीय व्यवस्था",
+     "titleEn": "Federal System"
+    }
+   ]
+  },
+  {
+   "id": "socialscience10-13-t2",
+   "code": "13.2",
+   "titleHi": "सत्ता की साझेदारी — प्रमुख तथ्य",
+   "titleEn": "Power-sharing — Important Facts",
+   "subTopics": [
+    {
+     "id": "socialscience10-13-t2-s1",
+     "code": "13.2.1",
+     "titleHi": "शक्तियों का पृथक्करण",
+     "titleEn": "Separation of Powers"
+    },
+    {
+     "id": "socialscience10-13-t2-s2",
+     "code": "13.2.2",
+     "titleHi": "समुदाय सरकार",
+     "titleEn": "Community Government"
+    },
+    {
+     "id": "socialscience10-13-t2-s3",
+     "code": "13.2.3",
+     "titleHi": "आरक्षण व्यवस्था",
+     "titleEn": "Reservation Arrangement"
+    },
+    {
+     "id": "socialscience10-13-t2-s4",
+     "code": "13.2.4",
+     "titleHi": "साझेदारी का उद्देश्य",
+     "titleEn": "Purpose of Sharing"
+    }
+   ]
+  }
+ ],
+ "diagram": {
+  "title": "सत्ता की साझेदारी: बेल्जियम मॉडल बनाम श्रीलंका एवं चार प्रमुख रूप",
+  "titleEn": "Power-sharing: Belgium vs Sri Lanka & Four Forms of Power-sharing",
+  "caption": "समझदारी (बेल्जियम) बनाम बहुसंख्यकवाद (श्रीलंका), युक्तिपरक/नैतिक तर्क तथा लोकतंत्र में सत्ता वितरण के चार रूप।",
+  "captionEn": "Accommodation (Belgium) vs Majoritarianism (Sri Lanka), prudential/moral reasons and four forms of power-sharing.",
+  "svgMarkup": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 340\" width=\"100%\"><defs><marker id=\"arr\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 z\" fill=\"#475569\"/></marker></defs><rect x=\"2\" y=\"2\" width=\"716\" height=\"336\" rx=\"12\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><text x=\"360\" y=\"30\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#0f172a\">सत्ता की साझेदारी (Power-sharing in Democracy)</text><text x=\"360\" y=\"50\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"#475569\">सत्ता का विकेंद्रीकरण लोकतंत्र की आत्मा है — बेल्जियम (1970–1993) बनाम श्रीलंका (1956)</text><line x1=\"356\" y1=\"112\" x2=\"364\" y2=\"112\" stroke=\"#475569\" stroke-width=\"2\" marker-end=\"url(#arr)\"/><rect x=\"26\" y=\"68\" width=\"326\" height=\"86\" rx=\"8\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.8\"/><text x=\"189\" y=\"89\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#166534\">बेल्जियम का समझदारी मॉडल (1970–93)</text><text x=\"189\" y=\"108\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">डच 59%, फ्रेंच 40%, जर्मन 1%; ब्रुसेल्स (80% फ्रेंच)</text><text x=\"189\" y=\"124\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">केंद्र व ब्रुसेल्स में समान मंत्री; राज्य अधीन नहीं</text><text x=\"189\" y=\"140\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">तीसरी &quot;सामुदायिक सरकार&quot; (भाषा-संस्कृति हेतु)</text><rect x=\"368\" y=\"68\" width=\"326\" height=\"86\" rx=\"8\" fill=\"#fff1f2\" stroke=\"#e11d48\" stroke-width=\"1.8\"/><text x=\"531\" y=\"89\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#9f1239\">श्रीलंका का बहुसंख्यकवाद (1948–1956)</text><text x=\"531\" y=\"108\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">सिंहली 74%, तमिल 18% (श्रीलंकाई 13%, भारतीय 5%)</text><text x=\"531\" y=\"124\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">1956 अधिनियम: सिंहली एकमात्र राजभाषा, बौद्ध संरक्षण</text><text x=\"531\" y=\"140\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">परिणाम: तमिल अलगाव व गृहयुद्ध (2009 में अंत)</text><rect x=\"26\" y=\"176\" width=\"158\" height=\"120\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><text x=\"105\" y=\"197\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#1e3a8a\">1. क्षैतिज वितरण</text><text x=\"105\" y=\"216\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">शासन के विभिन्न अंग</text><text x=\"105\" y=\"232\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">विधायिका, कार्यपालिका,</text><text x=\"105\" y=\"248\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">न्यायपालिका (संतुलन)</text><rect x=\"196\" y=\"176\" width=\"158\" height=\"120\" rx=\"8\" fill=\"#f5f3ff\" stroke=\"#7c3aed\" stroke-width=\"1.8\"/><text x=\"275\" y=\"197\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#5b21b6\">2. ऊर्ध्वाधर वितरण</text><text x=\"275\" y=\"216\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">विभिन्न स्तर की सरकारें</text><text x=\"275\" y=\"232\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">केंद्र सरकार, राज्य सरकार</text><text x=\"275\" y=\"248\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">तथा स्थानीय स्वशासन</text><rect x=\"366\" y=\"176\" width=\"158\" height=\"120\" rx=\"8\" fill=\"#fefce8\" stroke=\"#ca8a04\" stroke-width=\"1.8\"/><text x=\"445\" y=\"197\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#854d0e\">3. सामाजिक समूहों में</text><text x=\"445\" y=\"216\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">धार्मिक, भाषायी व</text><text x=\"445\" y=\"232\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">कमजोर वर्गों में हिस्सेदारी</text><text x=\"445\" y=\"248\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">(सामुदायिक सरकार/आरक्षण)</text><rect x=\"536\" y=\"176\" width=\"158\" height=\"120\" rx=\"8\" fill=\"#ecfeff\" stroke=\"#0891b2\" stroke-width=\"1.8\"/><text x=\"615\" y=\"197\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#155e75\">4. राजनीतिक दल/समूह</text><text x=\"615\" y=\"216\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">गठबंधन सरकारें,</text><text x=\"615\" y=\"232\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">चुनावी प्रतिस्पर्धा तथा</text><text x=\"615\" y=\"248\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">दबाव व आंदोलन समूह</text><text x=\"360\" y=\"324\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#334155\">युक्तिपरक तर्क: टकराव रोकना व राजनीतिक स्थिरता · नैतिक तर्क: लोकतंत्र की मूल आत्मा</text></svg>"
+ },
+ "expected2027": {
+  "weightage": "4 अंक",
+  "weightageEn": "4 Marks",
+  "mcqs": 2,
+  "shortQuestions": 2,
+  "longQuestions": 1,
+  "priorityTopics": [
+   "बेल्जियम की जातीय बनावट एवं चार संविधान संशोधन (1970–1993) + सामुदायिक सरकार",
+   "श्रीलंका में 1956 का बहुसंख्यकवाद अधिनियम व तमिलों की प्रमुख माँगें/गृहयुद्ध",
+   "सत्ता की साझेदारी के दो कारण: युक्तिपरक (Prudential) व नैतिक (Moral)",
+   "आधुनिक लोकतंत्र में सत्ता की साझेदारी के चार रूप (क्षैतिज, ऊर्ध्वाधर, सामाजिक समूह, दल/दबाव समूह)",
+   "नियंत्रण और संतुलन की व्यवस्था (Checks and Balances)"
+  ],
+  "priorityTopicsEn": [
+   "Ethnic composition of Belgium, 4 amendments (1970–1993) & Community Government",
+   "Majoritarianism in Sri Lanka (1956 Act), Tamil demands and civil war",
+   "Two reasons for power-sharing: Prudential and Moral",
+   "Four forms of power-sharing (horizontal, vertical, social groups, political parties/pressure groups)",
+   "System of checks and balances"
+  ]
+ }
 }

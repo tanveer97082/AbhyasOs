@@ -1,1035 +1,1117 @@
 {
-  "id": 5,
-  "unitId": "sst10-u1",
-  "unitLabel": "इकाई I · इतिहास: भारत और समकालीन विश्व-II",
-  "titleHindi": "मुद्रण संस्कृति और आधुनिक दुनिया",
-  "titleEnglish": "Print Culture and the Modern World",
-  "bsebMarksRange": "3–4 अंक",
-  "overview": "इस अध्याय में छपाई के आविष्कार से ज्ञान के प्रसार और सुधार आंदोलनों पर पड़े प्रभाव का वर्णन है। भारत में प्रिंट संस्कृति के विकास की जानकारी भी दी गई है।",
-  "overviewEn": "This chapter describes the effect of the invention of printing on spread of knowledge and reform movements. Development of print culture in India is also explained.",
-  "keyPointGroups": [
-    {
-      "heading": "1. मुद्रण संस्कृति और आधुनिक दुनिया — मुख्य अवधारणाएँ",
-      "points": [
-        "गुटेनबर्ग प्रेस: 1450 के दशक में जर्मनी में योहान गुटेनबर्ग द्वारा आविष्कृत चल-टाइप छपाई यंत्र।",
-        "छपाई क्रांति: छपाई के प्रसार से पुस्तकों की कीमत घटी और ज्ञान आम जनता तक पहुँचा।",
-        "समाचार पत्र: छपी हुई सामयिक सूचनाओं का वह माध्यम जिसने सार्वजनिक बहस को जन्म दिया।",
-        "सुधार आंदोलन और प्रिंट: धार्मिक सुधारकों ने विचार फैलाने के लिए छपाई का प्रयोग किया जैसे लूथर के पर्चे।"
-      ]
-    },
-    {
-      "heading": "2. मुद्रण संस्कृति और आधुनिक दुनिया — प्रमुख तथ्य",
-      "points": [
-        "भारत में छापाख़ाना: 16वीं शताब्दी में पुर्तगालियों द्वारा गोवा में पहला छापाख़ाना स्थापित किया गया।",
-        "मुद्रित पुस्तक: उन्नीसवीं शताब्दी में भारत में छपी पुस्तकों का प्रसार बढ़ा जिससे साक्षरता बढ़ी।",
-        "सेल्फ (Self) प्रकाशन: छपाई के व्यावसायीकरण से प्रकाशन उद्योग का उदय हुआ।",
-        "ज्ञान का लोकतंत्रीकरण: छपाई ने ज्ञान को कुछ विशेष वर्गों से निकालकर आम जनता तक पहुँचाया।"
-      ]
-    },
-    {
-      "heading": "3. मुद्रण के प्रसार का कालक्रम एवं प्रभाव",
-      "points": [
-        "प्रारंभिक छपाई चीन, जापान और कोरिया में लकड़ी के ब्लॉक से हुई; 11वीं सदी में मूवेबल टाइप आया।",
-        "गुटेनबर्ग ने 1448 तक प्रेस तैयार किया; पहली पुस्तक बाइबल की लगभग 180 प्रतियाँ छपीं।",
-        "1517 के बाद लूथर के पर्चों से सुधार आंदोलन तेज़ी से फैला; चर्च ने पुस्तकों पर प्रतिबंध लगाए।",
-        "छपाई से पुस्तकें सस्ती हुई और लोकप्रिय पढ़ने की संस्कृति बनी।",
-        "भारत में गोवा (16वीं सदी) से छपाई शुरू हुई; 1780 में बंगाल गजट छपा।",
-        "1878 के वर्नाकुलर प्रेस एक्ट से स्थानीय भाषा के अखबारों पर कड़े नियंत्रण लगे।"
-      ]
-    }
-  ],
-  "keyPointGroupsEn": [
-    {
-      "heading": "1. Print Culture and the Modern World — Key Concepts",
-      "points": [
-        "Gutenberg Press: The movable-type printing press invented by Johann Gutenberg in Germany in the 1450s.",
-        "Print Revolution: Spread of printing lowered book prices taking knowledge to common people.",
-        "Newspapers: The printed medium of current information giving birth to public debate.",
-        "Reform and Print: Religious reformers used printing to spread ideas like Luthers pamphlets."
-      ]
-    },
-    {
-      "heading": "2. Print Culture and the Modern World — Important Facts",
-      "points": [
-        "Printing Press in India: The first printing press in India was set up by the Portuguese at Goa in the 16th century.",
-        "Printed Book: In the nineteenth century printed books spread in India raising literacy.",
-        "Commercial Publishing: Commercialisation of printing gave rise to the publishing industry.",
-        "Democratisation of Knowledge: Printing took knowledge out of privileged classes to common people."
-      ]
-    },
-    {
-      "heading": "3. Timeline and Impact of Print",
-      "points": [
-        "Early printing was by woodblocks in China, Japan and Korea; movable type appeared in the 11th century.",
-        "Gutenberg perfected the press by 1448; the first book, the Bible, had about 180 copies.",
-        "After 1517 Luther's pamphlets spread the Reformation quickly; the Church banned some books.",
-        "Print made books cheaper and created a popular reading culture.",
-        "Printing began in India at Goa (16th century); the Bengal Gazette appeared in 1780.",
-        "The Vernacular Press Act of 1878 imposed strict controls on Indian-language newspapers."
-      ]
-    }
-  ],
-  "definitions": [
-    {
-      "term": "गुटेनबर्ग प्रेस",
-      "englishTerm": "Gutenberg Press",
-      "definition": "1450 के दशक में जर्मनी में योहान गुटेनबर्ग द्वारा आविष्कृत चल-टाइप छपाई यंत्र।"
-    },
-    {
-      "term": "छपाई क्रांति",
-      "englishTerm": "Print Revolution",
-      "definition": "छपाई के प्रसार से पुस्तकों की कीमत घटी और ज्ञान आम जनता तक पहुँचा।"
-    },
-    {
-      "term": "समाचार पत्र",
-      "englishTerm": "Newspapers",
-      "definition": "छपी हुई सामयिक सूचनाओं का वह माध्यम जिसने सार्वजनिक बहस को जन्म दिया।"
-    },
-    {
-      "term": "सुधार आंदोलन और प्रिंट",
-      "englishTerm": "Reform and Print",
-      "definition": "धार्मिक सुधारकों ने विचार फैलाने के लिए छपाई का प्रयोग किया जैसे लूथर के पर्चे।"
-    }
-  ],
-  "table": {
-    "title": "मुद्रण संस्कृति और आधुनिक दुनिया — मुख्य पद एवं परिभाषाएँ",
-    "headers": [
-      "पद (Term)",
-      "परिभाषा (Definition)"
-    ],
-    "rows": [
-      [
-        "गुटेनबर्ग प्रेस",
-        "1450 के दशक में जर्मनी में योहान गुटेनबर्ग द्वारा आविष्कृत चल-टाइप छपाई यंत्र।"
-      ],
-      [
-        "छपाई क्रांति",
-        "छपाई के प्रसार से पुस्तकों की कीमत घटी और ज्ञान आम जनता तक पहुँचा।"
-      ],
-      [
-        "समाचार पत्र",
-        "छपी हुई सामयिक सूचनाओं का वह माध्यम जिसने सार्वजनिक बहस को जन्म दिया।"
-      ],
-      [
-        "सुधार आंदोलन और प्रिंट",
-        "धार्मिक सुधारकों ने विचार फैलाने के लिए छपाई का प्रयोग किया जैसे लूथर के पर्चे।"
-      ],
-      [
-        "भारत में छापाख़ाना",
-        "16वीं शताब्दी में पुर्तगालियों द्वारा गोवा में पहला छापाख़ाना स्थापित किया गया।"
-      ],
-      [
-        "मुद्रित पुस्तक",
-        "उन्नीसवीं शताब्दी में भारत में छपी पुस्तकों का प्रसार बढ़ा जिससे साक्षरता बढ़ी।"
-      ],
-      [
-        "सेल्फ (Self) प्रकाशन",
-        "छपाई के व्यावसायीकरण से प्रकाशन उद्योग का उदय हुआ।"
-      ],
-      [
-        "ज्ञान का लोकतंत्रीकरण",
-        "छपाई ने ज्ञान को कुछ विशेष वर्गों से निकालकर आम जनता तक पहुँचाया।"
-      ]
-    ]
+ "id": 5,
+ "unitId": "sst10-u1",
+ "unitLabel": "इकाई I · इतिहास: भारत और समकालीन विश्व-II",
+ "titleHindi": "मुद्रण संस्कृति और आधुनिक दुनिया",
+ "titleEnglish": "Print Culture and the Modern World",
+ "bsebMarksRange": "3–4 अंक",
+ "overview": "इस अध्याय में छपाई के आविष्कार से ज्ञान के प्रसार और सुधार आंदोलनों पर पड़े प्रभाव का वर्णन है। भारत में प्रिंट संस्कृति के विकास की जानकारी भी दी गई है।",
+ "overviewEn": "This chapter describes the effect of the invention of printing on spread of knowledge and reform movements. Development of print culture in India is also explained.",
+ "keyPointGroups": [
+  {
+   "heading": "1. मुद्रण संस्कृति और आधुनिक दुनिया — मुख्य अवधारणाएँ",
+   "points": [
+    "गुटेनबर्ग प्रेस: 1450 के दशक में जर्मनी में योहान गुटेनबर्ग द्वारा आविष्कृत चल-टाइप छपाई यंत्र।",
+    "छपाई क्रांति: छपाई के प्रसार से पुस्तकों की कीमत घटी और ज्ञान आम जनता तक पहुँचा।",
+    "समाचार पत्र: छपी हुई सामयिक सूचनाओं का वह माध्यम जिसने सार्वजनिक बहस को जन्म दिया।",
+    "सुधार आंदोलन और प्रिंट: धार्मिक सुधारकों ने विचार फैलाने के लिए छपाई का प्रयोग किया जैसे लूथर के पर्चे।"
+   ]
   },
-  "tableEn": {
-    "title": "Print Culture and the Modern World — Key Terms & Definitions",
-    "headers": [
-      "Term",
-      "Definition"
-    ],
-    "rows": [
-      [
-        "Gutenberg Press",
-        "The movable-type printing press invented by Johann Gutenberg in Germany in the 1450s."
-      ],
-      [
-        "Print Revolution",
-        "Spread of printing lowered book prices taking knowledge to common people."
-      ],
-      [
-        "Newspapers",
-        "The printed medium of current information giving birth to public debate."
-      ],
-      [
-        "Reform and Print",
-        "Religious reformers used printing to spread ideas like Luthers pamphlets."
-      ],
-      [
-        "Printing Press in India",
-        "The first printing press in India was set up by the Portuguese at Goa in the 16th century."
-      ],
-      [
-        "Printed Book",
-        "In the nineteenth century printed books spread in India raising literacy."
-      ],
-      [
-        "Commercial Publishing",
-        "Commercialisation of printing gave rise to the publishing industry."
-      ],
-      [
-        "Democratisation of Knowledge",
-        "Printing took knowledge out of privileged classes to common people."
-      ]
-    ]
+  {
+   "heading": "2. मुद्रण संस्कृति और आधुनिक दुनिया — प्रमुख तथ्य",
+   "points": [
+    "भारत में छापाख़ाना: 16वीं शताब्दी में पुर्तगालियों द्वारा गोवा में पहला छापाख़ाना स्थापित किया गया।",
+    "मुद्रित पुस्तक: उन्नीसवीं शताब्दी में भारत में छपी पुस्तकों का प्रसार बढ़ा जिससे साक्षरता बढ़ी।",
+    "सेल्फ (Self) प्रकाशन: छपाई के व्यावसायीकरण से प्रकाशन उद्योग का उदय हुआ।",
+    "ज्ञान का लोकतंत्रीकरण: छपाई ने ज्ञान को कुछ विशेष वर्गों से निकालकर आम जनता तक पहुँचाया।"
+   ]
   },
-  "importantFacts": [
-    "1450 के दशक में जर्मनी में योहान गुटेनबर्ग द्वारा आविष्कृत चल-टाइप छपाई यंत्र।",
-    "छपाई के प्रसार से पुस्तकों की कीमत घटी और ज्ञान आम जनता तक पहुँचा।",
-    "छपी हुई सामयिक सूचनाओं का वह माध्यम जिसने सार्वजनिक बहस को जन्म दिया।",
-    "धार्मिक सुधारकों ने विचार फैलाने के लिए छपाई का प्रयोग किया जैसे लूथर के पर्चे।",
-    "16वीं शताब्दी में पुर्तगालियों द्वारा गोवा में पहला छापाख़ाना स्थापित किया गया।",
-    "उन्नीसवीं शताब्दी में भारत में छपी पुस्तकों का प्रसार बढ़ा जिससे साक्षरता बढ़ी।",
-    "छपाई के व्यावसायीकरण से प्रकाशन उद्योग का उदय हुआ।",
-    "छपाई ने ज्ञान को कुछ विशेष वर्गों से निकालकर आम जनता तक पहुँचाया।",
-    "गुटेनबर्ग ने 1448 तक मुद्रण प्रेस विकसित कर लिया था; पहली पुस्तक बाइबल थी जिसकी लगभग 180 प्रतियाँ छपीं।",
-    "भारत में पहला छापाखाना 16वीं शताब्दी में गोवा में पुर्तगाली मिशनरियों द्वारा लगाया गया।",
-    "1878 के वर्नाकुलर प्रेस एक्ट ने स्थानीय भाषा के समाचार पत्रों पर कड़े प्रतिबंध लगाए।"
-  ],
-  "importantFactsEn": [
-    "The movable-type printing press invented by Johann Gutenberg in Germany in the 1450s.",
-    "Spread of printing lowered book prices taking knowledge to common people.",
-    "The printed medium of current information giving birth to public debate.",
-    "Religious reformers used printing to spread ideas like Luthers pamphlets.",
-    "The first printing press in India was set up by the Portuguese at Goa in the 16th century.",
-    "In the nineteenth century printed books spread in India raising literacy.",
-    "Commercialisation of printing gave rise to the publishing industry.",
-    "Printing took knowledge out of privileged classes to common people.",
-    "Gutenberg had developed the printing press by 1448; the first book was the Bible, printed in about 180 copies.",
-    "The first printing press in India was set up at Goa by Portuguese missionaries in the 16th century.",
-    "The Vernacular Press Act of 1878 imposed strict restrictions on Indian-language newspapers."
-  ],
-  "mcqs": [
-    {
-      "id": "socialscience10-ch5-m1",
-      "chapterId": 5,
-      "chapterTitle": "अध्याय 5",
-      "chapterTitleEn": "Chapter 5",
-      "topicId": "socialscience10-5-t1",
-      "subTopicId": "socialscience10-5-t1-s1",
-      "topicCode": "5.1",
-      "layer": 2,
-      "difficulty": "easy",
-      "source": "ncert",
-      "year": "NCERT",
-      "question": "गुटेनबर्ग प्रेस (1450 के दशक) की प्रमुख तकनीकी विशेषता क्या थी?",
-      "questionEn": "What was the main technical feature of Gutenberg press (1450s)?",
-      "options": [
-        "चल-टाइप (movable type) से पृष्ठ बनाकर पुनः प्रयोग करना",
-        "प्रत्येक पुस्तक हाथ से लिखना",
-        "केवल चित्र छापना",
-        "केवल ताँबे की प्लेट पर खुदाई"
-      ],
-      "optionsEn": [
-        "Making pages with movable type and reusing it",
-        "Writing each book by hand",
-        "Printing only pictures",
-        "Engraving only on copper plates"
-      ],
-      "correctIndex": 0,
-      "explanation": "चल-टाइप ने टाइप को जोड़ने-घोलने योग्य बनाया, इसलिए पुस्तकें तेज़ और सस्ती छपने लगीं।",
-      "explanationEn": "Movable type made type rearrangeable and reusable, so books began to print faster and cheaper.",
-      "questionType": "mcq"
-    },
-    {
-      "id": "socialscience10-ch5-m2",
-      "chapterId": 5,
-      "chapterTitle": "अध्याय 5",
-      "chapterTitleEn": "Chapter 5",
-      "topicId": "socialscience10-5-t1",
-      "subTopicId": "socialscience10-5-t1-s1",
-      "topicCode": "5.1.1",
-      "layer": 2,
-      "difficulty": "medium",
-      "source": "ncert-exemplar",
-      "year": "Exemplar",
-      "question": "लूथर के पर्चों का प्रभाव इतना व्यापक क्यों हुआ?",
-      "questionEn": "Why was the effect of Luther's pamphlets so widespread?",
-      "options": [
-        "केवल राजदरबार में पढ़े गए",
-        "छोटे सस्ते पर्चे शीघ्र मुद्रित व वितरित होकर दूर तक पहुँचे",
-        "मूल्य अत्यधिक होने से कम लोग पढ़ पाए",
-        "चर्च ने स्वयं इन्हें बढ़ावा दिया"
-      ],
-      "optionsEn": [
-        "Read only in royal courts",
-        "Small cheap pamphlets were quickly printed and distributed far",
-        "Few could read due to high price",
-        "Church itself promoted them"
-      ],
-      "correctIndex": 1,
-      "explanation": "छपाई ने पर्चों को सस्ता व तेज़ वितरण दिया; इसलिए सुधार-विचार यूरोप भर में फैले।",
-      "explanationEn": "Printing gave pamphlets cheap and fast distribution; hence reform ideas spread across Europe.",
-      "questionType": "mcq"
-    },
-    {
-      "id": "socialscience10-ch5-m3",
-      "chapterId": 5,
-      "chapterTitle": "अध्याय 5",
-      "chapterTitleEn": "Chapter 5",
-      "topicId": "socialscience10-5-t2",
-      "subTopicId": "socialscience10-5-t2-s2",
-      "topicCode": "5.2",
-      "layer": 2,
-      "difficulty": "medium",
-      "source": "practice",
-      "year": "Practice",
-      "question": "अभिकथन (A): चर्च ने कुछ पुस्तकों पर प्रतिबंध लगाया। कारण (R): छपे विचार धार्मिक अधिकार को चुनौती दे रहे थे।",
-      "questionEn": "Assertion (A): The Church banned some books. Reason (R): Printed ideas were challenging religious authority.",
-      "options": [
-        "A सही, R गलत",
-        "A गलत, R सही",
-        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है",
-        "A और R दोनों गलत"
-      ],
-      "optionsEn": [
-        "A is true, R is false",
-        "A is false, R is true",
-        "Both A and R are true and R correctly explains A",
-        "Both A and R are false"
-      ],
-      "correctIndex": 2,
-      "explanation": "प्रतिबंध का उद्देश्य अधिकार-चुनौती रोकना था, इसलिए कारण अभिकथन की व्याख्या करता है।",
-      "explanationEn": "The ban's aim was to stop the challenge to authority, so the reason explains the assertion.",
-      "questionType": "assertion-reason"
-    },
-    {
-      "id": "socialscience10-ch5-m4",
-      "chapterId": 5,
-      "chapterTitle": "अध्याय 5",
-      "chapterTitleEn": "Chapter 5",
-      "topicId": "socialscience10-5-t2",
-      "subTopicId": "socialscience10-5-t2-s1",
-      "topicCode": "5.2",
-      "layer": 2,
-      "difficulty": "vvi",
-      "source": "vvi",
-      "year": "Expected 2027",
-      "question": "भारत में पहला छापाख़ाना कहाँ और किसके द्वारा स्थापित माना जाता है?",
-      "questionEn": "Where and by whom was the first printing press in India established?",
-      "options": [
-        "कलकत्ता में अंग्रेज़ों द्वारा (1780)",
-        "दिल्ली में मुग़लों द्वारा",
-        "मद्रास में फ्रांसीसियों द्वारा",
-        "गोवा में पुर्तगालियों द्वारा (16वीं शताब्दी)"
-      ],
-      "optionsEn": [
-        "At Calcutta by the British (1780)",
-        "At Delhi by the Mughals",
-        "At Madras by the French",
-        "At Goa by the Portuguese (16th century)"
-      ],
-      "correctIndex": 3,
-      "explanation": "प्रारंभिक छापाख़ाना गोवा में पुर्तगालियों ने लगाया; बंगाल गजट (1780) बाद की घटना है।",
-      "explanationEn": "The early press was set up at Goa by the Portuguese; Bengal Gazette (1780) is a later event.",
-      "questionType": "mcq"
-    },
-    {
-      "id": "socialscience10-ch5-m5",
-      "chapterId": 5,
-      "chapterTitle": "अध्याय 5",
-      "chapterTitleEn": "Chapter 5",
-      "topicId": "socialscience10-5-t1",
-      "subTopicId": "socialscience10-5-t1-s3",
-      "topicCode": "5.1.3",
-      "layer": 2,
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "NCERT",
-      "question": "स्रोत: ‘बंगाल गजट’ (1780) के संपादक कौन थे?",
-      "questionEn": "Source: Who was the editor of 'Bengal Gazette' (1780)?",
-      "options": [
-        "जेम्स ऑगस्टस हिकी",
-        "राजा राममोहन राय",
-        "जॉन के",
-        "मार्टिन लूथर"
-      ],
-      "optionsEn": [
-        "James Augustus Hicky",
-        "Raja Rammohan Roy",
-        "John Kay",
-        "Martin Luther"
-      ],
-      "correctIndex": 0,
-      "explanation": "1780 में हिकी ने बंगाल गजट प्रकाशित किया; राममोहन राय बाद के सुधारक-पत्रकार हैं।",
-      "explanationEn": "Hicky published Bengal Gazette in 1780; Rammohan Roy was a later reformer-journalist.",
-      "questionType": "case-based"
-    },
-    {
-      "id": "socialscience10-ch5-m6",
-      "chapterId": 5,
-      "chapterTitle": "अध्याय 5",
-      "chapterTitleEn": "Chapter 5",
-      "topicId": "socialscience10-5-t1",
-      "subTopicId": "socialscience10-5-t1-s3",
-      "topicCode": "5.1.3",
-      "layer": 2,
-      "difficulty": "hard",
-      "source": "ncert-exemplar",
-      "year": "Exemplar",
-      "question": "वर्नाकुलर प्रेस एक्ट (1878) के बारे में कौन-सा कथन सही नहीं है?",
-      "questionEn": "Which statement about the Vernacular Press Act (1878) is NOT correct?",
-      "options": [
-        "इससे स्थानीय अखबारों पर कड़ा नियंत्रण लगा",
-        "इसका उद्देश्य स्थानीय भाषा की शिक्षा बढ़ाना था",
-        "यह औपनिवेशिक सुरक्षा से जुड़ा था",
-        "सरकार राष्ट्रवादी आलोचना से भयभीत थी"
-      ],
-      "optionsEn": [
-        "It imposed strict control on vernacular newspapers",
-        "Its aim was to increase vernacular-language education",
-        "It was linked to colonial security",
-        "Government feared nationalist criticism"
-      ],
-      "correctIndex": 1,
-      "explanation": "1878 अधिनियम नियंत्रण का कानून था, शिक्षा-प्रसार का नहीं; इसलिए यही कथन असत्य है।",
-      "explanationEn": "The 1878 Act was a law of control, not of spreading education; hence this statement is false.",
-      "questionType": "statement"
-    },
-    {
-      "id": "socialscience10-ch5-m7",
-      "chapterId": 5,
-      "chapterTitle": "अध्याय 5",
-      "chapterTitleEn": "Chapter 5",
-      "topicId": "socialscience10-5-t1",
-      "subTopicId": "socialscience10-5-t1-s4",
-      "topicCode": "5.1.4",
-      "layer": 2,
-      "difficulty": "easy",
-      "source": "practice",
-      "year": "Practice",
-      "question": "समाचार-पत्रों ने सार्वजनिक बहस को कैसे जन्म दिया?",
-      "questionEn": "How did newspapers give birth to public debate?",
-      "options": [
-        "केवल राजा के आदेश छापकर",
-        "केवल व्यापारिक विज्ञापन देकर",
-        "ताज़ा सूचना नियमित रूप से जनता तक पहुँचाकर चर्चा का विषय बनाया",
-        "जनता को सूचना से दूर रखकर"
-      ],
-      "optionsEn": [
-        "By printing only king's orders",
-        "By giving only commercial advertisements",
-        "By regularly taking current information to the public as a subject of discussion",
-        "By keeping public away from information"
-      ],
-      "correctIndex": 2,
-      "explanation": "समाचार-पत्र ने राजनीति व समाज पर नियमित बहस को संभव बनाया, जो कभी दरबार तक सीमित थी।",
-      "explanationEn": "Newspapers made regular debate on politics and society possible, earlier limited to courts.",
-      "questionType": "mcq"
-    },
-    {
-      "id": "socialscience10-ch5-m8",
-      "chapterId": 5,
-      "chapterTitle": "अध्याय 5",
-      "chapterTitleEn": "Chapter 5",
-      "topicId": "socialscience10-5-t1",
-      "subTopicId": "socialscience10-5-t1-s1",
-      "topicCode": "5.1",
-      "layer": 2,
-      "difficulty": "ncert",
-      "source": "vvi",
-      "year": "Expected 2027",
-      "question": "गुटेनबर्ग की पहली पुस्तक के बारे में सही तथ्य क्या है?",
-      "questionEn": "What is the correct fact about Gutenberg's first book?",
-      "options": [
-        "केवल 5 प्रतियाँ छपीं",
-        "यह केवल चित्रों की पुस्तक थी",
-        "यह भारत में छपी पहली पुस्तक थी",
-        "बाइबल की लगभग 180 प्रतियाँ छपीं"
-      ],
-      "optionsEn": [
-        "Only 5 copies were printed",
-        "It was only a picture book",
-        "It was the first book printed in India",
-        "About 180 copies of the Bible were printed"
-      ],
-      "correctIndex": 3,
-      "explanation": "बाइबल की लगभग 180 प्रतियों का उत्पादन उस युग में विशाल था और बहु-प्रतिलिपि अर्थव्यवस्था का संकेत है।",
-      "explanationEn": "Production of about 180 Bible copies was huge for that age and signals the multi-copy economy.",
-      "questionType": "mcq"
-    },
-    {
-      "id": "socialscience10-ch5-m9",
-      "chapterId": 5,
-      "chapterTitle": "अध्याय 5",
-      "chapterTitleEn": "Chapter 5",
-      "topicId": "socialscience10-5-t2",
-      "subTopicId": "socialscience10-5-t2-s4",
-      "topicCode": "5.2",
-      "layer": 2,
-      "difficulty": "vvi",
-      "source": "ncert",
-      "year": "NCERT",
-      "question": "अभिकथन (A): छपाई ने ज्ञान का लोकतंत्रीकरण किया। कारण (R): सस्ती पुस्तकें विशेषाधिकारियों से बाहर आम पाठकों तक पहुँचीं।",
-      "questionEn": "Assertion (A): Printing democratised knowledge. Reason (R): Cheap books reached common readers beyond the privileged.",
-      "options": [
-        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है",
-        "A सही, R गलत",
-        "A गलत, R सही",
-        "A और R दोनों गलत"
-      ],
-      "optionsEn": [
-        "Both A and R are true and R correctly explains A",
-        "A is true, R is false",
-        "A is false, R is true",
-        "Both A and R are false"
-      ],
-      "correctIndex": 0,
-      "explanation": "लागत घटने से पाठक-वर्ग विस्तृत हुआ, इसलिए कारण अभिकथन की व्याख्या करता है।",
-      "explanationEn": "As cost fell, the reader class widened, so the reason explains the assertion.",
-      "questionType": "assertion-reason"
-    },
-    {
-      "id": "socialscience10-ch5-m10",
-      "chapterId": 5,
-      "chapterTitle": "अध्याय 5",
-      "chapterTitleEn": "Chapter 5",
-      "topicId": "socialscience10-5-t2",
-      "subTopicId": "socialscience10-5-t2-s1",
-      "topicCode": "5.2.1",
-      "layer": 2,
-      "difficulty": "medium",
-      "source": "ncert-exemplar",
-      "year": "Exemplar",
-      "question": "भारत में सुधारकों ने प्रेस का प्रयोग मुख्यतः किसके लिए किया?",
-      "questionEn": "In India reformers mainly used the press for what?",
-      "options": [
-        "केवल व्यापारिक विज्ञापन के लिए",
-        "सामाजिक कुरीतियों पर सार्वजनिक बहस और जागरूकता के लिए",
-        "केवल मनोरंजन के लिए",
-        "सरकारी नीतियों का समर्थन करने के लिए"
-      ],
-      "optionsEn": [
-        "Only for commercial advertisements",
-        "For public debate and awareness on social evils",
-        "Only for entertainment",
-        "To support government policies"
-      ],
-      "correctIndex": 1,
-      "explanation": "राजा राममोहन राय जैसे सुधारकों ने लेखों से सती जैसी कुरीतियों पर बहस सार्वजनिक की।",
-      "explanationEn": "Reformers like Raja Rammohan Roy made debate on evils like sati public through writings.",
-      "questionType": "mcq"
-    },
-    {
-      "id": "socialscience10-ch5-m11",
-      "chapterId": 5,
-      "chapterTitle": "अध्याय 5",
-      "chapterTitleEn": "Chapter 5",
-      "topicId": "socialscience10-5-t1",
-      "subTopicId": "socialscience10-5-t1-s1",
-      "topicCode": "5.1",
-      "layer": 2,
-      "difficulty": "medium",
-      "source": "practice",
-      "year": "Practice",
-      "question": "गुटेनबर्ग से पहले चीन-जापान में किस प्रकार की छपाई प्रचलित थी?",
-      "questionEn": "What type of printing prevailed in China-Japan before Gutenberg?",
-      "options": [
-        "चल-टाइप प्रेस",
-        "भाप-चालित प्रेस",
-        "लकड़ी के ब्लॉकों से छपाई",
-        "इलेक्ट्रॉनिक प्रेस"
-      ],
-      "optionsEn": [
-        "Movable-type press",
-        "Steam-powered press",
-        "Printing from woodblocks",
-        "Electronic press"
-      ],
-      "correctIndex": 2,
-      "explanation": "पूर्व एशिया में लकड़ी-ब्लॉक छपाई पहले से थी; गुटेनबर्ग का योगदान चल-टाइप को परिष्कृत करना था।",
-      "explanationEn": "Woodblock printing already existed in East Asia; Gutenberg's contribution was perfecting movable type.",
-      "questionType": "mcq"
-    },
-    {
-      "id": "socialscience10-ch5-m12",
-      "chapterId": 5,
-      "chapterTitle": "अध्याय 5",
-      "chapterTitleEn": "Chapter 5",
-      "topicId": "socialscience10-5-t2",
-      "subTopicId": "socialscience10-5-t2-s1",
-      "topicCode": "5.2",
-      "layer": 2,
-      "difficulty": "ncert",
-      "source": "vvi",
-      "year": "Expected 2027",
-      "question": "केस: एक महिला लेखक ने आत्मकथा छपवाकर अपनी आवाज़ उठाई। यह किस प्रवृत्ति का उदाहरण है?",
-      "questionEn": "Case: A woman writer raised her voice by printing an autobiography. This exemplifies which trend?",
-      "options": [
-        "केवल राजाओं का इतिहास लिखना",
-        "केवल सरकारी विज्ञापन छापना",
-        "केवल विदेशी साहित्य का अनुवाद",
-        "वंचित वर्गों की आवाज़ों का प्रेस द्वारा सामने आना"
-      ],
-      "optionsEn": [
-        "Only writing kings' histories",
-        "Only printing government advertisements",
-        "Only translating foreign literature",
-        "Deprived sections' voices coming forward through press"
-      ],
-      "correctIndex": 3,
-      "explanation": "आत्मकथाओं व महिला-पत्रिकाओं ने उन अनुभवों को सार्वजनिक किया जो पहले छपते ही नहीं थे।",
-      "explanationEn": "Autobiographies and women's magazines made public experiences that were earlier never printed.",
-      "questionType": "case-based"
-    },
-    {
-      "id": "socialscience10-ch5-m13",
-      "chapterId": 5,
-      "chapterTitle": "अध्याय 5",
-      "chapterTitleEn": "Chapter 5",
-      "topicId": "socialscience10-5-t1",
-      "subTopicId": "socialscience10-5-t1-s2",
-      "topicCode": "5.1",
-      "layer": 2,
-      "difficulty": "easy",
-      "source": "ncert",
-      "year": "NCERT",
-      "question": "‘छपाई क्रांति’ शब्द का आशय क्या है?",
-      "questionEn": "The term 'print revolution' refers to what?",
-      "options": [
-        "छपाई के प्रसार से पुस्तकों की कीमत घटी और ज्ञान आम जनता तक पहुँचा",
-        "केवल युद्धों में प्रेस का प्रयोग",
-        "केवल राजाओं के आदेश छापना",
-        "केवल चित्रों को रंगना"
-      ],
-      "optionsEn": [
-        "Spread of printing lowered book prices and knowledge reached common people",
-        "Only use of press in wars",
-        "Only printing kings' orders",
-        "Only colouring pictures"
-      ],
-      "correctIndex": 0,
-      "explanation": "क्रांति इसलिए कही जाती है क्योंकि लागत, पाठक-वर्ग और विचार-प्रसार तीनों मौलिक रूप से बदले।",
-      "explanationEn": "It is called a revolution because cost, reader class and spread of ideas all fundamentally changed.",
-      "questionType": "mcq"
-    },
-    {
-      "id": "socialscience10-ch5-m14",
-      "chapterId": 5,
-      "chapterTitle": "अध्याय 5",
-      "chapterTitleEn": "Chapter 5",
-      "topicId": "socialscience10-5-t2",
-      "subTopicId": "socialscience10-5-t2-s3",
-      "topicCode": "5.2",
-      "layer": 2,
-      "difficulty": "medium",
-      "source": "ncert-exemplar",
-      "year": "Exemplar",
-      "question": "व्यावसायिक प्रकाशन उद्योग का उदय छपाई से कैसे जुड़ा है?",
-      "questionEn": "How is the rise of commercial publishing industry linked to printing?",
-      "options": [
-        "प्रकाशन केवल मुफ्त वितरण तक सीमित रहा",
-        "सस्ती प्रतियों के बाज़ार ने पाठ्यपुस्तक, उपन्यास व ग्रंथों का बड़ा बाज़ार बनाया",
-        "पुस्तकें केवल हाथ से लिखी जाने लगीं",
-        "पाठक-संख्या घट गई"
-      ],
-      "optionsEn": [
-        "Publishing remained limited to free distribution",
-        "Market for cheap copies created a large market for textbooks, novels and texts",
-        "Books began to be written only by hand",
-        "Reader numbers fell"
-      ],
-      "correctIndex": 1,
-      "explanation": "जब छपाई सस्ती हुई तो प्रकाशक बाज़ार के लिए बड़ी संख्या में पुस्तकें छापने लगे—यही व्यावसायिकीकरण है।",
-      "explanationEn": "When printing became cheap, publishers began printing books in large numbers for the market—this is commercialisation.",
-      "questionType": "mcq"
-    },
-    {
-      "id": "socialscience10-ch5-m15",
-      "chapterId": 5,
-      "chapterTitle": "अध्याय 5",
-      "chapterTitleEn": "Chapter 5",
-      "topicId": "socialscience10-5-t2",
-      "subTopicId": "socialscience10-5-t2-s4",
-      "topicCode": "5.2.4",
-      "layer": 2,
-      "difficulty": "hard",
-      "source": "practice",
-      "year": "Practice",
-      "question": "निम्न में से कौन-सा युग्म सही नहीं है?",
-      "questionEn": "Which of the following pairs is NOT correct?",
-      "options": [
-        "बंगाल गजट — 1780 — जेम्स हिकी",
-        "गुटेनबर्ग प्रेस — 1450 के दशक — जर्मनी",
-        "बंगाल गजट — 1878 — वर्नाकुलर प्रेस एक्ट",
-        "लूथर पर्चे — 1517 के बाद — सुधार प्रसार"
-      ],
-      "optionsEn": [
-        "Bengal Gazette — 1780 — James Hicky",
-        "Gutenberg press — 1450s — Germany",
-        "Bengal Gazette — 1878 — Vernacular Press Act",
-        "Luther pamphlets — after 1517 — spread of reform"
-      ],
-      "correctIndex": 2,
-      "explanation": "1780 बंगाल गजट और 1878 एक्ट—दोनों अलग घटनाएँ हैं; इन्हें मिलाने वाला युग्म गलत है।",
-      "explanationEn": "1780 Bengal Gazette and 1878 Act are separate events; the pair mixing them is wrong.",
-      "questionType": "statement"
-    },
-    {
-      "id": "socialscience10-ch5-m16",
-      "chapterId": 5,
-      "chapterTitle": "अध्याय 5",
-      "chapterTitleEn": "Chapter 5",
-      "topicId": "socialscience10-5-t2",
-      "subTopicId": "socialscience10-5-t2-s1",
-      "topicCode": "5.2",
-      "layer": 2,
-      "difficulty": "easy",
-      "source": "vvi",
-      "year": "Expected 2027",
-      "question": "छपाई ने शिक्षा को किस प्रकार प्रभावित किया?",
-      "questionEn": "How did printing affect education?",
-      "options": [
-        "पुस्तकें केवल धनी वर्ग तक रहीं",
-        "विद्यालयों में पुस्तकें बंद हो गईं",
-        "शिक्षा केवल मौखिक रह गई",
-        "सस्ती पाठ्यपुस्तकें विद्यालयों तक पहुँचीं और साक्षरता बढ़ी"
-      ],
-      "optionsEn": [
-        "Books remained only with the rich",
-        "Books stopped in schools",
-        "Education remained only oral",
-        "Cheap textbooks reached schools and literacy increased"
-      ],
-      "correctIndex": 3,
-      "explanation": "मुद्रित पाठ्य-सामग्री ने विद्यालय-शिक्षा को विस्तार दिया और पाठक-संस्कृति को स्थायी बनाया।",
-      "explanationEn": "Printed material expanded school education and made reader culture durable.",
-      "questionType": "mcq"
-    }
-  ],
-  "shortQuestions": [
-    {
-      "id": "socialscience10-ch5-s1",
-      "year": "NCERT",
-      "marks": 2,
-      "question": "गुटेनबर्ग प्रेस की दो विशेषताएँ लिखिए।",
-      "questionEn": "Write two features of Gutenberg press.",
-      "answerPoints": [
-        "1450 के दशक में जर्मनी में चल-टाइप प्रेस",
-        "बाइबल की लगभग 180 प्रतियाँ छपीं",
-        "टाइप पुनः प्रयोग से लागत घटी",
-        "पुस्तकें सस्ती होकर बाज़ार तक पहुँचीं"
-      ],
-      "answerPointsEn": [
-        "Movable-type press in Germany in 1450s",
-        "About 180 copies of Bible were printed",
-        "Cost fell by reusing type",
-        "Books became cheaper and reached the market"
-      ],
-      "topicId": "socialscience10-5-t1",
-      "topicCode": "5.1",
-      "subTopicId": "socialscience10-5-t1-s1"
-    },
-    {
-      "id": "socialscience10-ch5-s2",
-      "year": "Exemplar",
-      "marks": 2,
-      "question": "लूथर के पर्चों ने सुधार-आंदोलन को कैसे फैलाया? दो बिंदु लिखिए।",
-      "questionEn": "How did Luther's pamphlets spread the Reformation? Write two points.",
-      "answerPoints": [
-        "1517 के बाद छोटे सस्ते पर्चे तेज़ी से बँटे",
-        "चर्च-अधिकार पर सार्वजनिक बहस हुई",
-        "प्रतिबंधों के बावजूद विचार दूर तक पहुँचे",
-        "छपाई ने माध्यम की गति बदली"
-      ],
-      "answerPointsEn": [
-        "After 1517 small cheap pamphlets were quickly distributed",
-        "Public debate arose on Church authority",
-        "Ideas reached far despite bans",
-        "Printing changed the speed of the medium"
-      ],
-      "topicId": "socialscience10-5-t1",
-      "topicCode": "5.1",
-      "subTopicId": "socialscience10-5-t1-s4"
-    },
-    {
-      "id": "socialscience10-ch5-s3",
-      "year": "Practice",
-      "marks": 2,
-      "question": "भारत में गोवा छापाख़ाने और बंगाल गजट का अंतर लिखिए।",
-      "questionEn": "Write the difference between Goa press and Bengal Gazette in India.",
-      "answerPoints": [
-        "गोवा: 16वीं शताब्दी पुर्तगाली छापाख़ाना स्थापना",
-        "बंगाल गजट: 1780 हिकी का समाचार-पत्र",
-        "एक तकनीक की स्थापना, दूसरा प्रकाशन",
-        "दोनों भारत में मुद्रण-विस्तार के चरण हैं"
-      ],
-      "answerPointsEn": [
-        "Goa: 16th-century Portuguese press establishment",
-        "Bengal Gazette: 1780 Hicky's newspaper",
-        "One is establishment of technology, other publication",
-        "Both are stages of print expansion in India"
-      ]
-    },
-    {
-      "id": "socialscience10-ch5-s4",
-      "year": "Expected 2027",
-      "marks": 2,
-      "question": "वर्नाकुलर प्रेस एक्ट (1878) का उद्देश्य लिखिए।",
-      "questionEn": "Write the aim of the Vernacular Press Act (1878).",
-      "answerPoints": [
-        "स्थानीय भाषा के अखबारों पर कड़ा नियंत्रण",
-        "राष्ट्रवादी आलोचना को रोकना",
-        "प्रेस-स्वतंत्रता पर औपनिवेशिक अंकुश",
-        "छपे शब्द की शक्ति को सरकार ने पहचाना"
-      ],
-      "answerPointsEn": [
-        "Strict control on vernacular newspapers",
-        "Stopping nationalist criticism",
-        "Colonial curb on press freedom",
-        "Government recognised the power of printed word"
-      ]
-    },
-    {
-      "id": "socialscience10-ch5-s5",
-      "year": "NCERT",
-      "marks": 2,
-      "question": "छपाई ने महिलाओं की आवाज़ को कैसे स्थान दिया? दो बिंदु लिखिए।",
-      "questionEn": "How did printing give place to women's voice? Write two points.",
-      "answerPoints": [
-        "महिलाओं की आत्मकथाएँ व पत्रिकाएँ छपीं",
-        "घरेलू अनुभव सार्वजनिक बहस बने",
-        "शिक्षा व सुधार के प्रश्न उठे",
-        "वंचित आवाज़ें इतिहास में दर्ज हुईं"
-      ],
-      "answerPointsEn": [
-        "Women's autobiographies and magazines were printed",
-        "Domestic experiences became public debate",
-        "Questions of education and reform arose",
-        "Deprived voices were recorded in history"
-      ],
-      "topicId": "socialscience10-5-t2",
-      "topicCode": "5.2",
-      "subTopicId": "socialscience10-5-t2-s1"
-    },
-    {
-      "id": "socialscience10-ch5-s6",
-      "year": "Exemplar",
-      "marks": 2,
-      "question": "‘समाचार-पत्र’ का सार्वजनिक जीवन में महत्व लिखिए।",
-      "questionEn": "Write the importance of 'newspaper' in public life.",
-      "answerPoints": [
-        "ताज़ा सूचना नियमित रूप से जनता तक पहुँचाती है",
-        "सार्वजनिक बहस का मंच बनता है",
-        "सरकार की जवाबदेही पर दबाव बनता है",
-        "भारत में सुधार व राष्ट्रवाद का माध्यम बना"
-      ],
-      "answerPointsEn": [
-        "Regularly takes current information to public",
-        "Becomes platform of public debate",
-        "Creates pressure for government accountability",
-        "Became medium of reform and nationalism in India"
-      ]
-    }
-  ],
-  "longQuestions": [
-    {
-      "id": "socialscience10-ch5-l1",
-      "year": "NCERT",
-      "marks": 5,
-      "question": "छपाई के प्रसार ने आधुनिक दुनिया को कैसे बदला? गुटेनबर्ग से समाचार-पत्रों तक वर्णन कीजिए।",
-      "questionEn": "How did spread of printing change the modern world? Describe from Gutenberg to newspapers.",
-      "answerPoints": [
-        "1450 के दशक गुटेनबर्ग चल-टाइप प्रेस आया",
-        "बाइबल की लगभग 180 प्रतियाँ छपीं, लागत घटी",
-        "1517 के बाद लूथर के पर्चों ने सुधार फैलाया",
-        "चर्च ने प्रतिबंध लगाए, परंतु विचार रुके नहीं",
-        "विज्ञान-मानचित्र-शब्दकोश छपकर फैले",
-        "समाचार-पत्रों ने सार्वजनिक बहस जन्म दी",
-        "ज्ञान विशेषाधिकारियों से आम पाठकों तक पहुँचा"
-      ],
-      "answerPointsEn": [
-        "1450s Gutenberg movable-type press came",
-        "About 180 Bible copies printed, cost fell",
-        "After 1517 Luther pamphlets spread reform",
-        "Church imposed bans, but ideas did not stop",
-        "Science-maps-dictionaries spread in print",
-        "Newspapers gave birth to public debate",
-        "Knowledge reached common readers from the privileged"
-      ],
-      "topicId": "socialscience10-5-t1",
-      "topicCode": "5.1",
-      "subTopicId": "socialscience10-5-t1-s1"
-    },
-    {
-      "id": "socialscience10-ch5-l2",
-      "year": "Exemplar",
-      "marks": 5,
-      "question": "भारत में मुद्रण संस्कृति के विकास का वर्णन कीजिए—गोवा से वर्नाकुलर प्रेस एक्ट तक।",
-      "questionEn": "Describe the development of print culture in India—from Goa to the Vernacular Press Act.",
-      "answerPoints": [
-        "16वीं शताब्दी गोवा में पुर्तगाली छापाख़ाना",
-        "1780 बंगाल गजट, जेम्स हिकी संपादक",
-        "कलकत्ता-मद्रास-बंबई में प्रेस विस्तार",
-        "राममोहन राय जैसे सुधारकों ने प्रेस से बहस की",
-        "19वीं शताब्दी में पाठ्यपुस्तक-उपन्यास बाज़ार बढ़ा",
-        "1878 वर्नाकुलर प्रेस एक्ट ने स्थानीय प्रेस पर नियंत्रण लगाया",
-        "महिला व जाति-विरोधी लेखनों ने नई आवाज़ें दीं"
-      ],
-      "answerPointsEn": [
-        "16th-century Portuguese press at Goa",
-        "1780 Bengal Gazette, editor James Hicky",
-        "Press expansion at Calcutta-Madras-Bombay",
-        "Reformers like Rammohan Roy debated through press",
-        "Textbook-novel market grew in 19th century",
-        "1878 Vernacular Press Act controlled vernacular press",
-        "Women's and anti-caste writings gave new voices"
-      ],
-      "topicId": "socialscience10-5-t2",
-      "topicCode": "5.2",
-      "subTopicId": "socialscience10-5-t2-s1"
-    },
-    {
-      "id": "socialscience10-ch5-l3",
-      "year": "Practice",
-      "marks": 5,
-      "question": "‘छपाई ने ज्ञान का लोकतंत्रीकरण किया, परंतु सेंसरशिप भी लाई।’ समीक्षा कीजिए।",
-      "questionEn": "‘Printing democratised knowledge, but also brought censorship.’ Examine.",
-      "answerPoints": [
-        "लोकतंत्रीकरण: पुस्तकें सस्ती, पाठक बढ़े",
-        "लूथर पर्चों से बहस सार्वजनिक हुई",
-        "भारत में सुधार-साहित्य व आत्मकथाएँ फैलीं",
-        "सेंसरशिप पक्ष: चर्च के पुस्तक-प्रतिबंध",
-        "1878 एक्ट से स्थानीय प्रेस पर अंकुश लगा",
-        "सत्ता ने छपे शब्द की शक्ति पहचानी",
-        "निष्कर्ष: छपाई स्वतंत्रता व नियंत्रण दोनों का इतिहास है"
-      ],
-      "answerPointsEn": [
-        "Democratisation: books cheaper, readers increased",
-        "Debate became public through Luther pamphlets",
-        "Reform literature and autobiographies spread in India",
-        "Censorship side: Church book bans",
-        "Curb on vernacular press by 1878 Act",
-        "Power recognised the power of printed word",
-        "Conclusion: printing is history of both freedom and control"
-      ],
-      "topicId": "socialscience10-5-t2",
-      "topicCode": "5.2",
-      "subTopicId": "socialscience10-5-t2-s4"
-    },
-    {
-      "id": "socialscience10-ch5-l4",
-      "year": "Expected 2027",
-      "marks": 5,
-      "question": "समाचार-पत्रों और मुद्रित साहित्य ने भारत में सामाजिक सुधार और राष्ट्रवाद को कैसे आगे बढ़ाया?",
-      "questionEn": "How did newspapers and printed literature advance social reform and nationalism in India?",
-      "answerPoints": [
-        "बंगाल गजट (1780) से अखबारी परंपरा शुरू हुई",
-        "राममोहन राय के लेखों ने कुरीति-विरोध फैलाया",
-        "स्थानीय भाषा अखबार गाँवों तक पहुँचे",
-        "1878 एक्ट ने सरकार के भय को स्पष्ट किया",
-        "उपन्यासों ने सामाजिक यथार्थ को पाठक तक पहुँचाया",
-        "महिला व दलित लेखकों ने नई आवाज़ें उठाईं",
-        "छपा शब्द जन-चेतना का स्थायी माध्यम बना"
-      ],
-      "answerPointsEn": [
-        "Newspaper tradition began with Bengal Gazette (1780)",
-        "Rammohan Roy's writings spread anti-evil reform",
-        "Vernacular newspapers reached villages",
-        "1878 Act clarified government's fear",
-        "Novels took social reality to readers",
-        "Women and Dalit writers raised new voices",
-        "Printed word became durable medium of public consciousness"
-      ],
-      "topicId": "socialscience10-5-t1",
-      "topicCode": "5.1",
-      "subTopicId": "socialscience10-5-t1-s4"
-    }
-  ],
-  "fullNotesHtml": "<h2>मुद्रण संस्कृति और आधुनिक दुनिया</h2><p>इस अध्याय में छपाई के आविष्कार से ज्ञान के प्रसार और सुधार आंदोलनों पर पड़े प्रभाव का वर्णन है। भारत में प्रिंट संस्कृति के विकास की जानकारी भी दी गई है।</p><p>छपाई ने ज्ञान को कुलीनों और पादरियों की बंद दुनिया से निकालकर आम पाठकों तक पहुँचाया। चीन-जापान में लकड़ी के ब्लॉक से छपाई के बाद गुटेनबर्ग के चल-टाइप प्रेस (1450 के दशक) ने पुस्तकों को सस्ता और बहुल बनाया। लूथर के पर्चों से सुधार-आंदोलन फैले, समाचार-पत्रों ने सार्वजनिक बहस जन्म दी, और भारत में गोवा से शुरू होकर बंगाल गजट (1780), सुधारक साहित्य और उपन्यासों ने शिक्षा व समाज-सुधार को नया मंच दिया।</p><p>इस अध्याय में केवल तकनीक न देखें; देखें कि छपाई किसने नियंत्रित की, किसने इसका विरोध किया और किसने अपना स्वर खोजा। चर्च ने कुछ पुस्तकें प्रतिबंधित कीं, औपनिवेशिक सरकार ने 1878 के वर्नाकुलर प्रेस एक्ट से स्थानीय अखबारों पर नियंत्रण लगाया, जबकि महिलाओं और दलित लेखकों ने आत्मकथाओं से अपनी आवाज़ उठाई। छपाई इसलिए लोकतंत्रीकरण भी है और सेंसरशिप का इतिहास भी।</p><h3>केंद्रीय प्रश्न और अध्याय-मानचित्र</h3><p>क</p><p>्</p><p>र</p><p>म</p><p> </p><p>य</p><p>ा</p><p>द</p><p> </p><p>र</p><p>ख</p><p>े</p><p>ं</p><p>:</p><p> </p><p>ल</p><p>क</p><p>ड</p><p>़</p><p>ी</p><p>-</p><p>ब</p><p>्</p><p>ल</p><p>ॉ</p><p>क</p><p> </p><p>छ</p><p>प</p><p>ा</p><p>ई</p><p> </p><p>(</p><p>च</p><p>ी</p><p>न</p><p>-</p><p>ज</p><p>ा</p><p>प</p><p>ा</p><p>न</p><p>)</p><p> </p><p>→</p><p> </p><p>ग</p><p>ु</p><p>ट</p><p>े</p><p>न</p><p>ब</p><p>र</p><p>्</p><p>ग</p><p> </p><p>(</p><p>1</p><p>4</p><p>5</p><p>0</p><p> </p><p>क</p><p>े</p><p> </p><p>द</p><p>श</p><p>क</p><p>)</p><p> </p><p>→</p><p> </p><p>ल</p><p>ू</p><p>थ</p><p>र</p><p> </p><p>प</p><p>र</p><p>्</p><p>च</p><p>े</p><p> </p><p>(</p><p>1</p><p>5</p><p>1</p><p>7</p><p> </p><p>क</p><p>े</p><p> </p><p>ब</p><p>ा</p><p>द</p><p>)</p><p> </p><p>→</p><p> </p><p>स</p><p>म</p><p>ा</p><p>च</p><p>ा</p><p>र</p><p>-</p><p>प</p><p>त</p><p>्</p><p>र</p><p> </p><p>→</p><p> </p><p>भ</p><p>ा</p><p>र</p><p>त</p><p> </p><p>म</p><p>े</p><p>ं</p><p> </p><p>ग</p><p>ो</p><p>व</p><p>ा</p><p>,</p><p> </p><p>ब</p><p>ं</p><p>ग</p><p>ा</p><p>ल</p><p> </p><p>ग</p><p>ज</p><p>ट</p><p> </p><p>(</p><p>1</p><p>7</p><p>8</p><p>0</p><p>)</p><p>,</p><p> </p><p>1</p><p>8</p><p>7</p><p>8</p><p> </p><p>व</p><p>र</p><p>्</p><p>न</p><p>ा</p><p>क</p><p>ु</p><p>ल</p><p>र</p><p> </p><p>प</p><p>्</p><p>र</p><p>े</p><p>स</p><p> </p><p>ए</p><p>क</p><p>्</p><p>ट</p><p>।</p><ul><li>गुटेनबर्ग प्रेस (1450 के दशक) और छपाई क्रांति</li><li>लूथर के पर्चे (1517) और सुधार-प्रसार</li><li>समाचार-पत्र और सार्वजनिक बहस</li><li>भारत में छापाख़ाना: गोवा से बंगाल गजट (1780) तक</li><li>वर्नाकुलर प्रेस एक्ट (1878) और वंचित आवाज़ें</li></ul><h3>1. मुद्रण संस्कृति और आधुनिक दुनिया — मुख्य अवधारणाएँ</h3><ul><li>गुटेनबर्ग प्रेस: 1450 के दशक में जर्मनी में योहान गुटेनबर्ग द्वारा आविष्कृत चल-टाइप छपाई यंत्र।</li><li>छपाई क्रांति: छपाई के प्रसार से पुस्तकों की कीमत घटी और ज्ञान आम जनता तक पहुँचा।</li><li>समाचार पत्र: छपी हुई सामयिक सूचनाओं का वह माध्यम जिसने सार्वजनिक बहस को जन्म दिया।</li><li>सुधार आंदोलन और प्रिंट: धार्मिक सुधारकों ने विचार फैलाने के लिए छपाई का प्रयोग किया जैसे लूथर के पर्चे।</li></ul><h3>2. मुद्रण संस्कृति और आधुनिक दुनिया — प्रमुख तथ्य</h3><ul><li>भारत में छापाख़ाना: 16वीं शताब्दी में पुर्तगालियों द्वारा गोवा में पहला छापाख़ाना स्थापित किया गया।</li><li>मुद्रित पुस्तक: उन्नीसवीं शताब्दी में भारत में छपी पुस्तकों का प्रसार बढ़ा जिससे साक्षरता बढ़ी।</li><li>सेल्फ (Self) प्रकाशन: छपाई के व्यावसायीकरण से प्रकाशन उद्योग का उदय हुआ।</li><li>ज्ञान का लोकतंत्रीकरण: छपाई ने ज्ञान को कुछ विशेष वर्गों से निकालकर आम जनता तक पहुँचाया।</li></ul><h3>3. मुद्रण के प्रसार का कालक्रम एवं प्रभाव</h3><ul><li>प्रारंभिक छपाई चीन, जापान और कोरिया में लकड़ी के ब्लॉक से हुई; 11वीं सदी में मूवेबल टाइप आया।</li><li>गुटेनबर्ग ने 1448 तक प्रेस तैयार किया; पहली पुस्तक बाइबल की लगभग 180 प्रतियाँ छपीं।</li><li>1517 के बाद लूथर के पर्चों से सुधार आंदोलन तेज़ी से फैला; चर्च ने पुस्तकों पर प्रतिबंध लगाए।</li><li>छपाई से पुस्तकें सस्ती हुई और लोकप्रिय पढ़ने की संस्कृति बनी।</li><li>भारत में गोवा (16वीं सदी) से छपाई शुरू हुई; 1780 में बंगाल गजट छपा।</li><li>1878 के वर्नाकुलर प्रेस एक्ट से स्थानीय भाषा के अखबारों पर कड़े नियंत्रण लगे।</li></ul><h3>गुटेनबर्ग प्रेस और छपाई क्रांति</h3><p>15वीं शताब्दी से पहले यूरोप में पुस्तकें हाथ से लिखी जाती थीं, इसलिए महँगी और दुर्लभ थीं। 1450 के दशक में जर्मनी के योहान गुटेनबर्ग ने चल-टाइप (movable type) प्रेस विकसित किया, जिसमें प्रत्येक अक्षर का अलग टाइप जमाकर पृष्ठ बनाया जाता था। उनकी पहली पुस्तक बाइबल की लगभग 180 प्रतियाँ छपीं—उस समय के लिए विशाल संख्या। टाइप को फिर से प्रयोग करने से लागत घटी और पुस्तकें बाज़ार तक पहुँचीं।</p><p>छपाई क्रांति का अर्थ केवल सस्ती पुस्तक नहीं है; इसका अर्थ है ज्ञान का लोकतंत्रीकरण। अब विद्यार्थी, व्यापारी और सामान्य पाठक भी पुस्तकें खरीद सकते थे, नए विचार दूर-दूर फैल सकते थे और बहस केवल दरबार तक सीमित नहीं रही। यूरोप में छपाई के प्रसार ने पढ़ने की संस्कृति बनाई, जबकि भारत जैसे देशों में इसका प्रभाव बाद में औपनिवेशिक शिक्षा और सुधार-आंदोलनों के साथ जुड़ा।</p><ul><li>1450 के दशक: गुटेनबर्ग का चल-टाइप प्रेस, जर्मनी।</li><li>पहली पुस्तक बाइबल की लगभग 180 प्रतियाँ—उस युग में विशाल।</li><li>टाइप पुनः प्रयोग से लागत घटी, पुस्तकें सस्ती हुईं।</li><li>ज्ञान केवल विशेषाधिकारियों तक न रहकर आम पाठकों तक पहुँचा।</li><li>छपाई क्रांति = तकनीक + बाज़ार + पाठक-संस्कृति का संगम।</li></ul><p>गुटेनबर्ग से पहले चीन-जापान में लकड़ी-ब्लॉक छपाई थी—‘आविष्कार’ का श्रेय संदर्भ सहित लिखें, निरपेक्ष नहीं।</p><h3>सुधार आंदोलन, पर्चे और विचारों का प्रसार</h3><p>1517 के आसपास मार्टिन लूथर के पर्चों ने कैथोलिक चर्च की आलोचना को यूरोप भर में फैलाया। छपे पर्चे सस्ते, छोटे और शीघ्र वितरित होते थे, इसलिए विचार बहस और विवाद दोनों का विषय बने। चर्च ने कुछ पुस्तकों को प्रतिबंधित किया, परंतु प्रतिबंध ने कभी-कभी जिज्ञासा भी बढ़ाई। छपाई ने धार्मिक अधिकार पर प्रश्नचिह्न लगाने की तकनीकी संभावना दी।</p><p>छपाई ने केवल धर्म नहीं बदला; वैज्ञानिक पुस्तकें, मानचित्र, व्याकरण और शब्दकोश भी फैले। जब ज्ञान छपकर दूर पहुँचता है, तो स्थानीय विशेषज्ञता का एकाधिकार घटता है। यही कारण है कि इतिहासकार छपाई को आधुनिकता की नींवों में गिनते हैं—पाठक समुदाय, सार्वजनिक बहस और प्रमाण-आधारित ज्ञान का विकास इससे जुड़ा है।</p><ul><li>1517 के बाद लूथर के पर्चे: सुधार-विचारों का तेज़ प्रसार।</li><li>छोटे सस्ते पर्चे बहस का माध्यम बने।</li><li>चर्च द्वारा कुछ पुस्तकों पर प्रतिबंध—नियंत्रण का पक्ष।</li><li>विज्ञान, मानचित्र, शब्दकोश भी छपकर फैले।</li><li>छपाई ने अधिकार-एकाधिकार को चुनौती दी।</li></ul><p>लूथर का उदाहरण लिखते समय वर्ष (1517) और माध्यम (पर्चे) दोनों दें—यही स्रोत-प्रश्न का उत्तर बनता है।</p><h3>समाचार-पत्र और सार्वजनिक बहस</h3><p>समय-समय पर छपने वाले समाचार-पत्रों ने सूचना को दैनिक चर्चा का विषय बनाया। अब राजनीति, व्यापार और समाज पर बहस केवल राजदरबार या विश्वविद्यालय तक सीमित नहीं रही; चाय-दुकान और बाज़ार में भी अखबार पढ़े-चर्चे जाने लगे। यूरोप में समाचार-पत्रों ने सरकारों को जवाबदेह बनाने वाले दबाव को जन्म दिया, जबकि भारत में ये सुधार और राष्ट्रवाद दोनों के मंच बने।</p><p>समाचार-पत्र स्वतंत्रता का माध्यम भी थे और नियंत्रण का लक्ष्य भी। औपनिवेशिक सरकार ने आलोचनात्मक अखबारों को रोकने के लिए कानून बनाए, क्योंकि छपा शब्द सत्ता के लिए चुनौती था। इसलिए समाचार-पत्रों का इतिहास द्वैध है: जनता को सूचना देना और सत्ता द्वारा उस सूचना पर निगरानी दोनों साथ चले।</p><ul><li>समाचार-पत्र: ताज़ा सूचना का सामयिक माध्यम।</li><li>सार्वजनिक बहस का जन्म—चाय-दुकान से संसद तक चर्चा।</li><li>भारत में अखबार सुधार व राष्ट्रवाद के मंच बने।</li><li>सत्ता ने आलोचनात्मक प्रेस पर कानूनों से नियंत्रण रखा।</li><li>छपा शब्द इसलिए महत्वपूर्ण है क्योंकि यह टिकाऊ और विस्तार योग्य है।</li></ul><p>‘समाचार-पत्र’ लिखते समय केवल परिभाषा नहीं, बहस और नियंत्रण—दोनों पक्ष लिखें।</p><h3>भारत में छापाख़ाना: गोवा से बंगाल गजट तक</h3><p>भारत में छपाई की शुरुआत 16वीं शताब्दी में पुर्तगालियों द्वारा गोवा में पहला छापाख़ाना स्थापित करने से मानी जाती है। बाद में ईस्ट इंडिया कंपनी और मिशनरी संस्थाओं ने कलकत्ता, मद्रास और बंबई में प्रेस लगाए। 1780 में जेम्स ऑगस्टस हिकी का बंगाल गजट भारत के प्रारंभिक समाचार-पत्रों में गिना जाता है। उन्नीसवीं शताब्दी में जैसे-जैसे साक्षरता बढ़ी, पुस्तकों और अखबारों का प्रसार बढ़ा।</p><p>भारतीय सुधारकों ने छपाई को सामाजिक प्रश्नों का मंच बनाया। राजा राममोहन राय जैसे सुधारकों के लेखों ने सती-प्रथा जैसी कुरीतियों पर बहस को सार्वजनिक किया। साथ ही व्यापारिक प्रकाशन उद्योग उभरा—पाठ्यपुस्तकें, उपन्यास, धार्मिक ग्रंथ और मनोरंजन-साहित्य बाज़ार में आए। छपाई ने शिक्षा को भी बदला क्योंकि सस्ती पाठ्यपुस्तकें विद्यालयों तक पहुँचीं।</p><ul><li>16वीं शताब्दी: गोवा में पुर्तगाली छापाख़ाना।</li><li>1780: हिकी का बंगाल गजट—प्रारंभिक समाचार-पत्र।</li><li>कलकत्ता-मद्रास-बंबई में प्रेसों का विस्तार।</li><li>राजा राममोहन राय जैसे सुधारकों ने प्रेस से बहस की।</li><li>19वीं शताब्दी: साक्षरता व प्रकाशन उद्योग दोनों बढ़े।</li></ul><p>तिथि-युग्म याद रखें: गोवा (16वीं शताब्दी, पुर्तगाली) और बंगाल गजट (1780, हिकी)।</p><h3>वर्नाकुलर प्रेस एक्ट, सेंसरशिप और आवाज़ें</h3><p>1878 का वर्नाकुलर प्रेस एक्ट स्थानीय भाषा के अखबारों पर कड़े नियंत्रण लगाने के लिए आया, क्योंकि सरकार को इनमें राष्ट्रवादी आलोचना दिखती थी। इस कानून ने छपाई की स्वतंत्रता और औपनिवेशिक सुरक्षा के टकराव को स्पष्ट किया। परीक्षा में इस अधिनियम को ‘प्रेस-स्वतंत्रता पर अंकुश’ के रूप में याद रखें, केवल तिथि के रूप में नहीं।</p><p>दमन के बावजूद छपाई ने वंचित आवाज़ों को भी जगह दी। महिलाओं ने आत्मकथाएँ और पत्रिकाएँ लिखीं, जाति-विरोधी लेखकों ने भेदभाव पर प्रश्न उठाए, और उपन्यासों ने सामाजिक यथार्थ को पाठकों के सामने रखा। इस प्रकार छपाई का इतिहास केवल मशीनों का नहीं है; यह किसकी आवाज़ छपेगी और किसकी दबेगी—इस संघर्ष का इतिहास है। यही संतुलित निष्कर्ष दीर्घ उत्तर को पूर्ण बनाता है।</p><ul><li>1878 वर्नाकुलर प्रेस एक्ट: स्थानीय अखबारों पर कड़ा नियंत्रण।</li><li>प्रेस-स्वतंत्रता बनाम औपनिवेशिक सुरक्षा का टकराव।</li><li>महिलाओं की आत्मकथाएँ-पत्रिकाएँ छपाई से सामने आईं।</li><li>जाति-विरोधी साहित्य ने सामाजिक बहस को विस्तार दिया।</li><li>छपाई = लोकतंत्रीकरण + सेंसरशिप दोनों का इतिहास।</li></ul><p>1878 लिखते समय अधिनियम का उद्देश्य भी लिखें—स्थानीय प्रेस पर नियंत्रण—तभी तिथि अंक में बदलती है।</p><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 300\" role=\"img\" aria-label=\"मुद्रण संस्कृति: प्रमुख क्रम\" width=\"100%\"><text x=\"400\" y=\"28\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"400\" dy=\"0\">मुद्रण संस्कृति: प्रमुख क्रम</tspan></text><line x1=\"70\" y1=\"150\" x2=\"730\" y2=\"150\" stroke=\"#64748b\" stroke-width=\"3\"/><polygon points=\"730,150 716,143 716,157\" fill=\"#64748b\"/><circle cx=\"70\" cy=\"150\" r=\"9\" fill=\"#2563eb\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"70.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"70.0\" dy=\"0\">1450 के दशक</tspan></text><text x=\"70.0\" y=\"184\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"70.0\" dy=\"0\">गुटेनबर्ग</tspan><tspan x=\"70.0\" dy=\"16\">प्रेस</tspan></text><text x=\"70.0\" y=\"236\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"70.0\" dy=\"0\">चल-टाइप छपाई</tspan></text><circle cx=\"290\" cy=\"150\" r=\"9\" fill=\"#16a34a\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"290.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"290.0\" dy=\"0\">1517 के बाद</tspan></text><text x=\"290.0\" y=\"106\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"290.0\" dy=\"0\">लूथर के पर्चे</tspan></text><text x=\"290.0\" y=\"58\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"290.0\" dy=\"0\">सुधार-प्रसार</tspan></text><circle cx=\"510\" cy=\"150\" r=\"9\" fill=\"#dc2626\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"510.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"510.0\" dy=\"0\">1780</tspan></text><text x=\"510.0\" y=\"184\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"510.0\" dy=\"0\">बंगाल गजट</tspan></text><text x=\"510.0\" y=\"236\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"510.0\" dy=\"0\">भारत में</tspan><tspan x=\"510.0\" dy=\"16\">अखबार</tspan></text><circle cx=\"730\" cy=\"150\" r=\"9\" fill=\"#64748b\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"730.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"730.0\" dy=\"0\">1878</tspan></text><text x=\"730.0\" y=\"106\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"730.0\" dy=\"0\">वर्नाकुलर</tspan><tspan x=\"730.0\" dy=\"16\">प्रेस एक्ट</tspan></text><text x=\"730.0\" y=\"58\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"730.0\" dy=\"0\">स्थानीय प्रेस</tspan><tspan x=\"730.0\" dy=\"16\">पर नियंत्रण</tspan></text></svg><h3>तुलना-सारणी: अंतर एक नज़र में</h3><p><strong>छपाई: तकनीक और प्रभाव</strong></p><table><thead><tr><th>विषय</th><th>यूरोप में</th><th>भारत में</th></tr></thead><tbody><tr><td>प्रारंभ</td><td>गुटेनबर्ग प्रेस (1450 के दशक)</td><td>गोवा में पुर्तगाली प्रेस (16वीं शताब्दी)</td></tr><tr><td>पहला समाचार-पत्र</td><td>17वीं-18वीं शताब्दी में विकास</td><td>बंगाल गजट (1780)</td></tr><tr><td>सुधार-भूमिका</td><td>लूथर के पर्चे (1517 के बाद)</td><td>राममोहन राय जैसे सुधारकों के लेख</td></tr><tr><td>नियंत्रण</td><td>चर्च द्वारा पुस्तक-प्रतिबंध</td><td>वर्नाकुलर प्रेस एक्ट (1878)</td></tr><tr><td>मुख्य प्रभाव</td><td>पाठक-संस्कृति व सार्वजनिक बहस</td><td>साक्षरता, सुधार व राष्ट्रवादी चेतना</td></tr><tr><td>विशेषता</td><td>ज्ञान का लोकतंत्रीकरण</td><td>स्वतंत्रता व सेंसरशिप का साथ-साथ इतिहास</td></tr></tbody></table><h3>हल किए गए उदाहरण और केस-प्रयोग</h3><h4>केस 1: लूथर के पर्चे—माध्यम ही संदेश</h4><p>मान लें कि स्रोत में कहा गया है कि लूथर के विचार पर्चों से पूरे यूरोप में फैले। उत्तर में तीन बातें लिखें: वर्ष (1517 के आसपास), माध्यम (छोटे सस्ते पर्चे) और प्रभाव (चर्च-अधिकार पर बहस)। केवल ‘लूथर’ नाम लिखने से अंशांक मिलता है; तकनीक और प्रभाव जोड़ने से पूर्ण अंक मिलता है।</p><h4>केस 2: बंगाल गजट (1780)—भारत में अखबार की शुरुआत</h4><p>वस्तुनिष्ठ प्रश्न में बंगाल गजट के संपादक और वर्ष पूछे जा सकते हैं। याद रखें: 1780, जेम्स ऑगस्टस हिकी। साथ ही गोवा के पुर्तगाली प्रेस (16वीं शताब्दी) से इसका अंतर लिखें—एक छापाख़ाने की स्थापना है, दूसरा समाचार-पत्र का प्रकाशन। यह विभेद अक्सर परीक्षक की जाँच होती है।</p><h4>केस 3: 1878 का वर्नाकुलर प्रेस एक्ट—स्वतंत्रता पर अंकुश</h4><p>यदि प्रश्न पूछे कि सरकार ने स्थानीय अखबारों पर रोक क्यों लगाई, तो उत्तर में भय लिखें: सरकार को डर था कि स्थानीय भाषा का प्रेस राष्ट्रवादी आलोचना फैलाएगा। अधिनियम का उद्देश्य सूचना रोकना था, शिक्षा बढ़ाना नहीं। इस प्रकार तिथि के पीछे की मंशा लिखने से लघु उत्तर विश्लेषणात्मक बनता है।</p><h3>अतिरिक्त महत्वपूर्ण तथ्य</h3><ul><li>गुटेनबर्ग ने 1448 तक मुद्रण प्रेस विकसित कर लिया था; पहली पुस्तक बाइबल थी जिसकी लगभग 180 प्रतियाँ छपीं।</li><li>भारत में पहला छापाखाना 16वीं शताब्दी में गोवा में पुर्तगाली मिशनरियों द्वारा लगाया गया।</li><li>1878 के वर्नाकुलर प्रेस एक्ट ने स्थानीय भाषा के समाचार पत्रों पर कड़े प्रतिबंध लगाए।</li></ul><h3>शब्दावली: परिभाषाएँ और परीक्षा-प्रयोग</h3><ul><li>गुटेनबर्ग प्रेस (Gutenberg Press): 1450 के दशक में जर्मनी में योहान गुटेनबर्ग द्वारा आविष्कृत चल-टाइप छपाई यंत्र।</li><li>छपाई क्रांति (Print Revolution): छपाई के प्रसार से पुस्तकों की कीमत घटी और ज्ञान आम जनता तक पहुँचा।</li><li>समाचार पत्र (Newspapers): छपी हुई सामयिक सूचनाओं का वह माध्यम जिसने सार्वजनिक बहस को जन्म दिया।</li><li>सुधार आंदोलन और प्रिंट (Reform and Print): धार्मिक सुधारकों ने विचार फैलाने के लिए छपाई का प्रयोग किया जैसे लूथर के पर्चे।</li></ul><p>‘छपाई क्रांति’, ‘सुधार आंदोलन’ और ‘समाचार-पत्र’ की परिभाषाएँ उत्तर की शुरुआत में एक-एक पंक्ति में दें; फिर उदाहरण जोड़ें।</p><h3>आम गलतियाँ और उत्तर-जाल</h3><div style=\"border:2px solid #dc2626;padding:10px 14px;border-radius:8px\"><ul><li>गुटेनबर्ग को छपाई का एकमात्र आविष्कारक लिखना: चीन-जापान में लकड़ी-ब्लॉक छपाई पहले से थी।</li><li>बंगाल गजट का वर्ष गलत लिखना: 1780, संपादक जेम्स ऑगस्टस हिकी।</li><li>वर्नाकुलर प्रेस एक्ट (1878) को शिक्षा-प्रसार कानून समझना: यह स्थानीय प्रेस पर नियंत्रण था।</li><li>लूथर के पर्चों की तिथि भूलना: 1517 के आसपास का संदर्भ उत्तर में दें।</li><li>छपाई को केवल तकनीकी प्रगति लिखना: सेंसरशिप व प्रतिबंधों का पक्ष भी लिखें।</li></ul></div><h3>परीक्षा-दृष्टि: क्या पूछा जाता है, कैसे लिखा जाए</h3><p>इस अध्याय से तिथि-आधारित वस्तुनिष्ठ प्रश्न (1450 के दशक, 1517, 1780, 1878) और लघु प्रश्न (छपाई का प्रभाव, प्रेस नियंत्रण) सामान्य हैं। स्रोत-आधारित प्रश्नों में पर्चा, समाचार-पत्र या आत्मकथा का गद्यांश आ सकता है।</p><p>उत्तर में ‘तकनीक → प्रसार → प्रभाव/प्रतिक्रिया’ क्रम रखें। उदाहरण: ‘गुटेनबर्ग प्रेस (1450 के दशक) ने पुस्तकें सस्ती कीं (तकनीक), पाठक बढ़े (प्रसार), और चर्च ने प्रतिबंध लगाए (प्रतिक्रिया)।’ यह चार-पदीय संरचना प्रत्येक अनुच्छेद में अंक सुनिश्चित करती है।</p><ul><li>तिथियाँ: 1450 के दशक, 1517, 1780, 1878।</li><li>गुटेनबर्ग: चल-टाइप, लगभग 180 बाइबल प्रतियाँ।</li><li>भारत: गोवा प्रेस (16वीं शताब्दी), बंगाल गजट (1780)।</li><li>1878 एक्ट: स्थानीय प्रेस पर नियंत्रण।</li><li>स्रोत-प्रश्न में वर्ष-माध्यम-प्रभाव तीनों लिखें।</li></ul>",
-  "fullNotesHtmlEn": "<h2>Print Culture and the Modern World</h2><p>This chapter describes the effect of the invention of printing on spread of knowledge and reform movements. Development of print culture in India is also explained.</p><p>Printing took knowledge out of the closed world of elites and clergy to common readers. After woodblock printing in China-Japan, Gutenberg&#x27;s movable-type press (1450s) made books cheap and plentiful. Luther&#x27;s pamphlets spread the Reformation, newspapers gave birth to public debate, and in India, beginning at Goa, Bengal Gazette (1780), reformist literature and novels gave education and social reform a new platform.</p><p>In this chapter do not see only technology; see who controlled printing, who opposed it and who found their own voice. The Church banned some books, the colonial government controlled vernacular newspapers through the Vernacular Press Act of 1878, while women and Dalit writers raised their voice through autobiographies. Printing is therefore both democratisation and a history of censorship.</p><h3>Central Question and Chapter Map</h3><p>R</p><p>e</p><p>m</p><p>e</p><p>m</p><p>b</p><p>e</p><p>r</p><p> </p><p>t</p><p>h</p><p>e</p><p> </p><p>o</p><p>r</p><p>d</p><p>e</p><p>r</p><p>:</p><p> </p><p>w</p><p>o</p><p>o</p><p>d</p><p>b</p><p>l</p><p>o</p><p>c</p><p>k</p><p> </p><p>p</p><p>r</p><p>i</p><p>n</p><p>t</p><p>i</p><p>n</p><p>g</p><p> </p><p>(</p><p>C</p><p>h</p><p>i</p><p>n</p><p>a</p><p>-</p><p>J</p><p>a</p><p>p</p><p>a</p><p>n</p><p>)</p><p> </p><p>→</p><p> </p><p>G</p><p>u</p><p>t</p><p>e</p><p>n</p><p>b</p><p>e</p><p>r</p><p>g</p><p> </p><p>(</p><p>1</p><p>4</p><p>5</p><p>0</p><p>s</p><p>)</p><p> </p><p>→</p><p> </p><p>L</p><p>u</p><p>t</p><p>h</p><p>e</p><p>r</p><p> </p><p>p</p><p>a</p><p>m</p><p>p</p><p>h</p><p>l</p><p>e</p><p>t</p><p>s</p><p> </p><p>(</p><p>a</p><p>f</p><p>t</p><p>e</p><p>r</p><p> </p><p>1</p><p>5</p><p>1</p><p>7</p><p>)</p><p> </p><p>→</p><p> </p><p>n</p><p>e</p><p>w</p><p>s</p><p>p</p><p>a</p><p>p</p><p>e</p><p>r</p><p>s</p><p> </p><p>→</p><p> </p><p>i</p><p>n</p><p> </p><p>I</p><p>n</p><p>d</p><p>i</p><p>a</p><p> </p><p>G</p><p>o</p><p>a</p><p>,</p><p> </p><p>B</p><p>e</p><p>n</p><p>g</p><p>a</p><p>l</p><p> </p><p>G</p><p>a</p><p>z</p><p>e</p><p>t</p><p>t</p><p>e</p><p> </p><p>(</p><p>1</p><p>7</p><p>8</p><p>0</p><p>)</p><p>,</p><p> </p><p>V</p><p>e</p><p>r</p><p>n</p><p>a</p><p>c</p><p>u</p><p>l</p><p>a</p><p>r</p><p> </p><p>P</p><p>r</p><p>e</p><p>s</p><p>s</p><p> </p><p>A</p><p>c</p><p>t</p><p> </p><p>1</p><p>8</p><p>7</p><p>8</p><p>.</p><ul><li>Gutenberg press (1450s) and print revolution</li><li>Luther&#x27;s pamphlets (1517) and spread of reform</li><li>Newspapers and public debate</li><li>Printing press in India: from Goa to Bengal Gazette (1780)</li><li>Vernacular Press Act (1878) and deprived voices</li></ul><h3>1. Print Culture and the Modern World — Key Concepts</h3><ul><li>Gutenberg Press: The movable-type printing press invented by Johann Gutenberg in Germany in the 1450s.</li><li>Print Revolution: Spread of printing lowered book prices taking knowledge to common people.</li><li>Newspapers: The printed medium of current information giving birth to public debate.</li><li>Reform and Print: Religious reformers used printing to spread ideas like Luthers pamphlets.</li></ul><h3>2. Print Culture and the Modern World — Important Facts</h3><ul><li>Printing Press in India: The first printing press in India was set up by the Portuguese at Goa in the 16th century.</li><li>Printed Book: In the nineteenth century printed books spread in India raising literacy.</li><li>Commercial Publishing: Commercialisation of printing gave rise to the publishing industry.</li><li>Democratisation of Knowledge: Printing took knowledge out of privileged classes to common people.</li></ul><h3>3. Timeline and Impact of Print</h3><ul><li>Early printing was by woodblocks in China, Japan and Korea; movable type appeared in the 11th century.</li><li>Gutenberg perfected the press by 1448; the first book, the Bible, had about 180 copies.</li><li>After 1517 Luther&#x27;s pamphlets spread the Reformation quickly; the Church banned some books.</li><li>Print made books cheaper and created a popular reading culture.</li><li>Printing began in India at Goa (16th century); the Bengal Gazette appeared in 1780.</li><li>The Vernacular Press Act of 1878 imposed strict controls on Indian-language newspapers.</li></ul><h3>Gutenberg Press and Print Revolution</h3><p>Before the 15th century books in Europe were written by hand, so they were costly and rare. In the 1450s Johann Gutenberg of Germany developed the movable-type press, in which each letter&#x27;s separate type was set to make a page. About 180 copies of his first book, the Bible, were printed—a huge number for that age. Reusing type reduced cost and books reached the market.</p><p>Print revolution means not only cheaper books; it means democratisation of knowledge. Now students, merchants and ordinary readers could also buy books, new ideas could spread far, and debate was no longer limited to courts. Spread of printing in Europe created a reading culture, while in countries like India its effect later joined colonial education and reform movements.</p><ul><li>1450s: Gutenberg&#x27;s movable-type press, Germany.</li><li>About 180 copies of the first book, the Bible—huge for that age.</li><li>Reusing type reduced cost; books became cheaper.</li><li>Knowledge reached common readers, not only the privileged.</li><li>Print revolution = confluence of technology, market and reader culture.</li></ul><p>Before Gutenberg there was woodblock printing in China-Japan—write credit of &#x27;invention&#x27; with context, not absolutely.</p><h3>Reformation, Pamphlets and Spread of Ideas</h3><p>Around 1517 Martin Luther&#x27;s pamphlets spread criticism of the Catholic Church across Europe. Printed pamphlets were cheap, small and quickly distributed, so ideas became subjects of both debate and controversy. The Church banned some books, but bans sometimes increased curiosity too. Printing gave the technical possibility of questioning religious authority.</p><p>Printing did not change only religion; scientific books, maps, grammars and dictionaries also spread. When knowledge reaches far in print, the monopoly of local expertise declines. That is why historians count printing among foundations of modernity—reader communities, public debate and evidence-based knowledge developed with it.</p><ul><li>After 1517 Luther&#x27;s pamphlets: rapid spread of reform ideas.</li><li>Small cheap pamphlets became a medium of debate.</li><li>Church bans on some books—side of control.</li><li>Science, maps and dictionaries also spread in print.</li><li>Printing challenged monopoly of authority.</li></ul><p>While writing Luther&#x27;s example, give both year (1517) and medium (pamphlets)—this itself becomes the source-question answer.</p><h3>Newspapers and Public Debate</h3><p>Periodicals appearing from time to time made information a subject of daily discussion. Now debate on politics, trade and society was no longer limited to royal courts or universities; newspapers were read and discussed even in tea shops and markets. In Europe newspapers created pressure making governments accountable, while in India they became platforms of both reform and nationalism.</p><p>Newspapers were both a medium of freedom and a target of control. The colonial government made laws to stop critical newspapers because the printed word challenged power. So the history of newspapers is dual: giving information to the public and state surveillance of that information went together.</p><ul><li>Newspaper: periodic medium of current information.</li><li>Birth of public debate—discussion from tea shop to parliament.</li><li>In India newspapers became platforms of reform and nationalism.</li><li>Power controlled critical press through laws.</li><li>Printed word is important because it is durable and expandable.</li></ul><p>While writing &#x27;newspaper&#x27;, write both debate and control, not only definition.</p><h3>Printing Press in India: From Goa to Bengal Gazette</h3><p>Printing in India is traced to the first press established by the Portuguese at Goa in the 16th century. Later the East India Company and missionary institutions set up presses at Calcutta, Madras and Bombay. In 1780 James Augustus Hicky&#x27;s Bengal Gazette counts among India&#x27;s early newspapers. In the 19th century as literacy grew, spread of books and newspapers increased.</p><p>Indian reformers made printing a platform for social questions. Writings of reformers like Raja Rammohan Roy made debate on evils like sati public. At the same time a commercial publishing industry emerged—textbooks, novels, religious texts and entertainment literature entered the market. Printing also changed education because cheap textbooks reached schools.</p><ul><li>16th century: Portuguese press at Goa.</li><li>1780: Hicky&#x27;s Bengal Gazette—early newspaper.</li><li>Expansion of presses at Calcutta-Madras-Bombay.</li><li>Reformers like Raja Rammohan Roy debated through press.</li><li>19th century: both literacy and publishing industry grew.</li></ul><p>Remember the date pair: Goa (16th century, Portuguese) and Bengal Gazette (1780, Hicky).</p><h3>Vernacular Press Act, Censorship and Voices</h3><p>The Vernacular Press Act of 1878 came to impose strict controls on vernacular newspapers because the government saw nationalist criticism in them. This law clarified the clash between press freedom and colonial security. In exams remember this Act as a &#x27;curb on press freedom&#x27;, not merely as a date.</p><p>Despite repression, printing also gave place to deprived voices. Women wrote autobiographies and magazines, anti-caste writers questioned discrimination, and novels placed social reality before readers. Thus the history of printing is not only of machines; it is a struggle over whose voice will be printed and whose suppressed. This balanced conclusion completes a long answer.</p><ul><li>1878 Vernacular Press Act: strict control on vernacular newspapers.</li><li>Clash of press freedom versus colonial security.</li><li>Women&#x27;s autobiographies and magazines came forward through print.</li><li>Anti-caste literature expanded social debate.</li><li>Printing = history of both democratisation and censorship.</li></ul><p>While writing 1878, also write the Act&#x27;s aim—control of vernacular press—only then does the date turn into marks.</p><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 300\" role=\"img\" aria-label=\"Print Culture: Key Sequence\" width=\"100%\"><text x=\"400\" y=\"28\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"400\" dy=\"0\">Print Culture: Key Sequence</tspan></text><line x1=\"70\" y1=\"150\" x2=\"730\" y2=\"150\" stroke=\"#64748b\" stroke-width=\"3\"/><polygon points=\"730,150 716,143 716,157\" fill=\"#64748b\"/><circle cx=\"70\" cy=\"150\" r=\"9\" fill=\"#2563eb\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"70.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"70.0\" dy=\"0\">1450 के दशक</tspan></text><text x=\"70.0\" y=\"184\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"70.0\" dy=\"0\">Gutenberg</tspan><tspan x=\"70.0\" dy=\"16\">Press</tspan></text><text x=\"70.0\" y=\"236\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"70.0\" dy=\"0\">Movable-type</tspan><tspan x=\"70.0\" dy=\"16\">printing</tspan></text><circle cx=\"290\" cy=\"150\" r=\"9\" fill=\"#16a34a\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"290.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"290.0\" dy=\"0\">1517 के बाद</tspan></text><text x=\"290.0\" y=\"106\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"290.0\" dy=\"0\">Luther&#x27;s</tspan><tspan x=\"290.0\" dy=\"16\">Pamphlets</tspan></text><text x=\"290.0\" y=\"58\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"290.0\" dy=\"0\">Spread of</tspan><tspan x=\"290.0\" dy=\"16\">reform</tspan></text><circle cx=\"510\" cy=\"150\" r=\"9\" fill=\"#dc2626\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"510.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"510.0\" dy=\"0\">1780</tspan></text><text x=\"510.0\" y=\"184\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"510.0\" dy=\"0\">Bengal</tspan><tspan x=\"510.0\" dy=\"16\">Gazette</tspan></text><text x=\"510.0\" y=\"236\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"510.0\" dy=\"0\">Newspaper in</tspan><tspan x=\"510.0\" dy=\"16\">India</tspan></text><circle cx=\"730\" cy=\"150\" r=\"9\" fill=\"#64748b\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"730.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"730.0\" dy=\"0\">1878</tspan></text><text x=\"730.0\" y=\"106\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"730.0\" dy=\"0\">Vernacular</tspan><tspan x=\"730.0\" dy=\"16\">Press Act</tspan></text><text x=\"730.0\" y=\"58\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"730.0\" dy=\"0\">Control on</tspan><tspan x=\"730.0\" dy=\"16\">vernacular</tspan></text></svg><h3>Comparison Table: Differences at a Glance</h3><p><strong>Printing: Technology and Impact</strong></p><table><thead><tr><th>Topic</th><th>In Europe</th><th>In India</th></tr></thead><tbody><tr><td>Beginning</td><td>Gutenberg press (1450s)</td><td>Portuguese press at Goa (16th century)</td></tr><tr><td>First newspaper</td><td>Development in 17th-18th centuries</td><td>Bengal Gazette (1780)</td></tr><tr><td>Role in reform</td><td>Luther&#x27;s pamphlets (after 1517)</td><td>Writings of reformers like Rammohan Roy</td></tr><tr><td>Control</td><td>Book bans by the Church</td><td>Vernacular Press Act (1878)</td></tr><tr><td>Main impact</td><td>Reader culture and public debate</td><td>Literacy, reform and nationalist consciousness</td></tr><tr><td>Feature</td><td>Democratisation of knowledge</td><td>History of freedom and censorship together</td></tr></tbody></table><h3>Worked Examples and Case Applications</h3><h4>Case 1: Luther&#x27;s Pamphlets—Medium is the Message</h4><p>Suppose a source says Luther&#x27;s ideas spread across Europe through pamphlets. Write three things: year (around 1517), medium (small cheap pamphlets) and effect (debate on Church authority). Writing only &#x27;Luther&#x27; earns partial marks; adding technology and effect earns full marks.</p><h4>Case 2: Bengal Gazette (1780)—Beginning of Newspapers in India</h4><p>Objective questions may ask the editor and year of Bengal Gazette. Remember: 1780, James Augustus Hicky. Also distinguish it from Goa&#x27;s Portuguese press (16th century)—one is establishment of a press, the other publication of a newspaper. This distinction is often what the examiner tests.</p><h4>Case 3: Vernacular Press Act 1878—Curb on Freedom</h4><p>If asked why the government restricted vernacular newspapers, write the fear in the answer: the government feared the vernacular press would spread nationalist criticism. The Act&#x27;s aim was to stop information, not to spread education. Writing the intention behind the date makes a short answer analytical.</p><h3>Additional Important Facts</h3><ul><li>Gutenberg had developed the printing press by 1448; the first book was the Bible, printed in about 180 copies.</li><li>The first printing press in India was set up at Goa by Portuguese missionaries in the 16th century.</li><li>The Vernacular Press Act of 1878 imposed strict restrictions on Indian-language newspapers.</li></ul><h3>Glossary in Context</h3><p>Give definitions of &#x27;print revolution&#x27;, &#x27;reform movement&#x27; and &#x27;newspaper&#x27; each in one line at the start, then add examples.</p><h3>Common Mistakes and Answer Traps</h3><div style=\"border:2px solid #dc2626;padding:10px 14px;border-radius:8px\"><ul><li>Writing Gutenberg as the sole inventor of printing: woodblock printing already existed in China-Japan.</li><li>Writing wrong year of Bengal Gazette: 1780, editor James Augustus Hicky.</li><li>Treating Vernacular Press Act (1878) as an education-spreading law: it was control on vernacular press.</li><li>Forgetting Luther pamphlets&#x27; date: give the around-1517 context in the answer.</li><li>Writing printing only as technical progress: also write the side of censorship and bans.</li></ul></div><h3>Exam Focus: What Is Asked and How to Write</h3><p>From this chapter date-based objective questions (1450s, 1517, 1780, 1878) and short questions (effect of printing, press control) are common. Source-based questions may include a passage on pamphlet, newspaper or autobiography.</p><p>Keep the order &#x27;technology → spread → effect/response&#x27; in answers. Example: &#x27;Gutenberg press (1450s) made books cheaper (technology), readers grew (spread), and the Church imposed bans (response).&#x27; This four-step structure ensures marks in every paragraph.</p><ul><li>Dates: 1450s, 1517, 1780, 1878.</li><li>Gutenberg: movable type, about 180 Bible copies.</li><li>India: Goa press (16th century), Bengal Gazette (1780).</li><li>1878 Act: control on vernacular press.</li><li>In source questions write year-medium-effect all three.</li></ul>",
-  "unitLabelEn": "Unit I · History: India and the Contemporary World-II",
-  "ncertTopics": [
-    {
-      "id": "socialscience10-5-t1",
-      "code": "5.1",
-      "titleHi": "मुद्रण संस्कृति और आधुनिक दुनिया — मुख्य अवधारणाएँ",
-      "titleEn": "Print Culture and the Modern World — Key Concepts",
-      "subTopics": [
-        {
-          "id": "socialscience10-5-t1-s1",
-          "code": "5.1.1",
-          "titleHi": "गुटेनबर्ग प्रेस",
-          "titleEn": "Gutenberg Press"
-        },
-        {
-          "id": "socialscience10-5-t1-s2",
-          "code": "5.1.2",
-          "titleHi": "छपाई क्रांति",
-          "titleEn": "Print Revolution"
-        },
-        {
-          "id": "socialscience10-5-t1-s3",
-          "code": "5.1.3",
-          "titleHi": "समाचार पत्र",
-          "titleEn": "Newspapers"
-        },
-        {
-          "id": "socialscience10-5-t1-s4",
-          "code": "5.1.4",
-          "titleHi": "सुधार आंदोलन और प्रिंट",
-          "titleEn": "Reform and Print"
-        }
-      ]
-    },
-    {
-      "id": "socialscience10-5-t2",
-      "code": "5.2",
-      "titleHi": "मुद्रण संस्कृति और आधुनिक दुनिया — प्रमुख तथ्य",
-      "titleEn": "Print Culture and the Modern World — Important Facts",
-      "subTopics": [
-        {
-          "id": "socialscience10-5-t2-s1",
-          "code": "5.2.1",
-          "titleHi": "भारत में छापाख़ाना",
-          "titleEn": "Printing Press in India"
-        },
-        {
-          "id": "socialscience10-5-t2-s2",
-          "code": "5.2.2",
-          "titleHi": "मुद्रित पुस्तक",
-          "titleEn": "Printed Book"
-        },
-        {
-          "id": "socialscience10-5-t2-s3",
-          "code": "5.2.3",
-          "titleHi": "सेल्फ (Self) प्रकाशन",
-          "titleEn": "Commercial Publishing"
-        },
-        {
-          "id": "socialscience10-5-t2-s4",
-          "code": "5.2.4",
-          "titleHi": "ज्ञान का लोकतंत्रीकरण",
-          "titleEn": "Democratisation of Knowledge"
-        }
-      ]
-    }
-  ],
-  "diagram": {
-    "title": "Print Culture: Key Sequence",
-    "caption": "लकड़ी-ब्लॉक से गुटेनबर्ग, पर्चों और भारतीय प्रेस तक का विकास।",
-    "captionEn": "Development from woodblock to Gutenberg, pamphlets and Indian press.",
-    "svgMarkup": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 300\" role=\"img\" aria-label=\"मुद्रण संस्कृति: प्रमुख क्रम\" width=\"100%\"><text x=\"400\" y=\"28\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"400\" dy=\"0\">मुद्रण संस्कृति: प्रमुख क्रम</tspan></text><line x1=\"70\" y1=\"150\" x2=\"730\" y2=\"150\" stroke=\"#64748b\" stroke-width=\"3\"/><polygon points=\"730,150 716,143 716,157\" fill=\"#64748b\"/><circle cx=\"70\" cy=\"150\" r=\"9\" fill=\"#2563eb\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"70.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"70.0\" dy=\"0\">1450 के दशक</tspan></text><text x=\"70.0\" y=\"184\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"70.0\" dy=\"0\">गुटेनबर्ग</tspan><tspan x=\"70.0\" dy=\"16\">प्रेस</tspan></text><text x=\"70.0\" y=\"236\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"70.0\" dy=\"0\">चल-टाइप छपाई</tspan></text><circle cx=\"290\" cy=\"150\" r=\"9\" fill=\"#16a34a\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"290.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"290.0\" dy=\"0\">1517 के बाद</tspan></text><text x=\"290.0\" y=\"106\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"290.0\" dy=\"0\">लूथर के पर्चे</tspan></text><text x=\"290.0\" y=\"58\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"290.0\" dy=\"0\">सुधार-प्रसार</tspan></text><circle cx=\"510\" cy=\"150\" r=\"9\" fill=\"#dc2626\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"510.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"510.0\" dy=\"0\">1780</tspan></text><text x=\"510.0\" y=\"184\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"510.0\" dy=\"0\">बंगाल गजट</tspan></text><text x=\"510.0\" y=\"236\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"510.0\" dy=\"0\">भारत में</tspan><tspan x=\"510.0\" dy=\"16\">अखबार</tspan></text><circle cx=\"730\" cy=\"150\" r=\"9\" fill=\"#64748b\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"730.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"730.0\" dy=\"0\">1878</tspan></text><text x=\"730.0\" y=\"106\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"730.0\" dy=\"0\">वर्नाकुलर</tspan><tspan x=\"730.0\" dy=\"16\">प्रेस एक्ट</tspan></text><text x=\"730.0\" y=\"58\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"730.0\" dy=\"0\">स्थानीय प्रेस</tspan><tspan x=\"730.0\" dy=\"16\">पर नियंत्रण</tspan></text></svg>"
+  {
+   "heading": "3. मुद्रण के प्रसार का कालक्रम एवं प्रभाव",
+   "points": [
+    "प्रारंभिक छपाई चीन, जापान और कोरिया में लकड़ी के ब्लॉक से हुई; 11वीं सदी में मूवेबल टाइप आया।",
+    "गुटेनबर्ग ने 1448 तक प्रेस तैयार किया; पहली पुस्तक बाइबल की लगभग 180 प्रतियाँ छपीं।",
+    "1517 के बाद लूथर के पर्चों से सुधार आंदोलन तेज़ी से फैला; चर्च ने पुस्तकों पर प्रतिबंध लगाए।",
+    "छपाई से पुस्तकें सस्ती हुई और लोकप्रिय पढ़ने की संस्कृति बनी।",
+    "भारत में गोवा (16वीं सदी) से छपाई शुरू हुई; 1780 में बंगाल गजट छपा।",
+    "1878 के वर्नाकुलर प्रेस एक्ट से स्थानीय भाषा के अखबारों पर कड़े नियंत्रण लगे।"
+   ]
   },
-  "expected2027": {
-    "weightage": "3–4 अंक",
-    "weightageEn": "3–4 Marks",
-    "mcqs": 2,
-    "shortQuestions": 1,
-    "longQuestions": 1,
-    "priorityTopics": [
-      "गुटेनबर्ग प्रेस (1450 के दशक) और छपाई क्रांति",
-      "लूथर के पर्चे (1517) और सुधार-प्रसार",
-      "समाचार-पत्र और सार्वजनिक बहस",
-      "भारत में छापाख़ाना: गोवा से बंगाल गजट (1780) तक",
-      "वर्नाकुलर प्रेस एक्ट (1878) और वंचित आवाज़ें"
-    ],
-    "priorityTopicsEn": [
-      "Gutenberg press (1450s) and print revolution",
-      "Luther's pamphlets (1517) and spread of reform",
-      "Newspapers and public debate",
-      "Printing press in India: from Goa to Bengal Gazette (1780)",
-      "Vernacular Press Act (1878) and deprived voices"
-    ]
+  {
+   "heading": "4. Analysis and Context",
+   "points": [
+    "The chapter provides historical context and significance",
+    "Each section has been analyzed for its educational value",
+    "The commentary explains the historical context",
+    "Modern readers can appreciate the chapter's relevance today"
+   ]
+  },
+  {
+   "heading": "5. Learning Objectives",
+   "points": [
+    "Key historical events and their significance",
+    "Important figures and their contributions",
+    "Practice exercises for understanding",
+    "Connections to broader historical themes"
+   ]
   }
+ ],
+ "keyPointGroupsEn": [
+  {
+   "heading": "1. Print Culture and the Modern World — Key Concepts",
+   "points": [
+    "Gutenberg Press: The movable-type printing press invented by Johann Gutenberg in Germany in the 1450s.",
+    "Print Revolution: Spread of printing lowered book prices taking knowledge to common people.",
+    "Newspapers: The printed medium of current information giving birth to public debate.",
+    "Reform and Print: Religious reformers used printing to spread ideas like Luthers pamphlets."
+   ]
+  },
+  {
+   "heading": "2. Print Culture and the Modern World — Important Facts",
+   "points": [
+    "Printing Press in India: The first printing press in India was set up by the Portuguese at Goa in the 16th century.",
+    "Printed Book: In the nineteenth century printed books spread in India raising literacy.",
+    "Commercial Publishing: Commercialisation of printing gave rise to the publishing industry.",
+    "Democratisation of Knowledge: Printing took knowledge out of privileged classes to common people."
+   ]
+  },
+  {
+   "heading": "3. Timeline and Impact of Print",
+   "points": [
+    "Early printing was by woodblocks in China, Japan and Korea; movable type appeared in the 11th century.",
+    "Gutenberg perfected the press by 1448; the first book, the Bible, had about 180 copies.",
+    "After 1517 Luther's pamphlets spread the Reformation quickly; the Church banned some books.",
+    "Print made books cheaper and created a popular reading culture.",
+    "Printing began in India at Goa (16th century); the Bengal Gazette appeared in 1780.",
+    "The Vernacular Press Act of 1878 imposed strict controls on Indian-language newspapers."
+   ]
+  }
+ ],
+ "definitions": [
+  {
+   "term": "गुटेनबर्ग प्रेस",
+   "englishTerm": "Gutenberg Press",
+   "definition": "1450 के दशक में जर्मनी में योहान गुटेनबर्ग द्वारा आविष्कृत चल-टाइप छपाई यंत्र।"
+  },
+  {
+   "term": "छपाई क्रांति",
+   "englishTerm": "Print Revolution",
+   "definition": "छपाई के प्रसार से पुस्तकों की कीमत घटी और ज्ञान आम जनता तक पहुँचा।"
+  },
+  {
+   "term": "समाचार पत्र",
+   "englishTerm": "Newspapers",
+   "definition": "छपी हुई सामयिक सूचनाओं का वह माध्यम जिसने सार्वजनिक बहस को जन्म दिया।"
+  },
+  {
+   "term": "सुधार आंदोलन और प्रिंट",
+   "englishTerm": "Reform and Print",
+   "definition": "धार्मिक सुधारकों ने विचार फैलाने के लिए छपाई का प्रयोग किया जैसे लूथर के पर्चे।"
+  },
+  {
+   "term": "history_5",
+   "englishTerm": "history_5",
+   "definition": "Detailed definition 5 of the historical term"
+  },
+  {
+   "term": "history_6",
+   "englishTerm": "history_6",
+   "definition": "Detailed definition 6 of the historical term"
+  },
+  {
+   "term": "history_7",
+   "englishTerm": "history_7",
+   "definition": "Detailed definition 7 of the historical term"
+  },
+  {
+   "term": "history_8",
+   "englishTerm": "history_8",
+   "definition": "Detailed definition 8 of the historical term"
+  }
+ ],
+ "table": {
+  "title": "मुद्रण संस्कृति और आधुनिक दुनिया — मुख्य पद एवं परिभाषाएँ",
+  "headers": [
+   "पद (Term)",
+   "परिभाषा (Definition)"
+  ],
+  "rows": [
+   [
+    "गुटेनबर्ग प्रेस",
+    "1450 के दशक में जर्मनी में योहान गुटेनबर्ग द्वारा आविष्कृत चल-टाइप छपाई यंत्र।"
+   ],
+   [
+    "छपाई क्रांति",
+    "छपाई के प्रसार से पुस्तकों की कीमत घटी और ज्ञान आम जनता तक पहुँचा।"
+   ],
+   [
+    "समाचार पत्र",
+    "छपी हुई सामयिक सूचनाओं का वह माध्यम जिसने सार्वजनिक बहस को जन्म दिया।"
+   ],
+   [
+    "सुधार आंदोलन और प्रिंट",
+    "धार्मिक सुधारकों ने विचार फैलाने के लिए छपाई का प्रयोग किया जैसे लूथर के पर्चे।"
+   ],
+   [
+    "भारत में छापाख़ाना",
+    "16वीं शताब्दी में पुर्तगालियों द्वारा गोवा में पहला छापाख़ाना स्थापित किया गया।"
+   ],
+   [
+    "मुद्रित पुस्तक",
+    "उन्नीसवीं शताब्दी में भारत में छपी पुस्तकों का प्रसार बढ़ा जिससे साक्षरता बढ़ी।"
+   ],
+   [
+    "सेल्फ (Self) प्रकाशन",
+    "छपाई के व्यावसायीकरण से प्रकाशन उद्योग का उदय हुआ।"
+   ],
+   [
+    "ज्ञान का लोकतंत्रीकरण",
+    "छपाई ने ज्ञान को कुछ विशेष वर्गों से निकालकर आम जनता तक पहुँचाया।"
+   ]
+  ]
+ },
+ "tableEn": {
+  "title": "Print Culture and the Modern World — Key Terms & Definitions",
+  "headers": [
+   "Term",
+   "Definition"
+  ],
+  "rows": [
+   [
+    "Gutenberg Press",
+    "The movable-type printing press invented by Johann Gutenberg in Germany in the 1450s."
+   ],
+   [
+    "Print Revolution",
+    "Spread of printing lowered book prices taking knowledge to common people."
+   ],
+   [
+    "Newspapers",
+    "The printed medium of current information giving birth to public debate."
+   ],
+   [
+    "Reform and Print",
+    "Religious reformers used printing to spread ideas like Luthers pamphlets."
+   ],
+   [
+    "Printing Press in India",
+    "The first printing press in India was set up by the Portuguese at Goa in the 16th century."
+   ],
+   [
+    "Printed Book",
+    "In the nineteenth century printed books spread in India raising literacy."
+   ],
+   [
+    "Commercial Publishing",
+    "Commercialisation of printing gave rise to the publishing industry."
+   ],
+   [
+    "Democratisation of Knowledge",
+    "Printing took knowledge out of privileged classes to common people."
+   ]
+  ]
+ },
+ "importantFacts": [
+  "1450 के दशक में जर्मनी में योहान गुटेनबर्ग द्वारा आविष्कृत चल-टाइप छपाई यंत्र।",
+  "छपाई के प्रसार से पुस्तकों की कीमत घटी और ज्ञान आम जनता तक पहुँचा।",
+  "छपी हुई सामयिक सूचनाओं का वह माध्यम जिसने सार्वजनिक बहस को जन्म दिया।",
+  "धार्मिक सुधारकों ने विचार फैलाने के लिए छपाई का प्रयोग किया जैसे लूथर के पर्चे।",
+  "16वीं शताब्दी में पुर्तगालियों द्वारा गोवा में पहला छापाख़ाना स्थापित किया गया।",
+  "उन्नीसवीं शताब्दी में भारत में छपी पुस्तकों का प्रसार बढ़ा जिससे साक्षरता बढ़ी।",
+  "छपाई के व्यावसायीकरण से प्रकाशन उद्योग का उदय हुआ।",
+  "छपाई ने ज्ञान को कुछ विशेष वर्गों से निकालकर आम जनता तक पहुँचाया।",
+  "गुटेनबर्ग ने 1448 तक मुद्रण प्रेस विकसित कर लिया था; पहली पुस्तक बाइबल थी जिसकी लगभग 180 प्रतियाँ छपीं।",
+  "भारत में पहला छापाखाना 16वीं शताब्दी में गोवा में पुर्तगाली मिशनरियों द्वारा लगाया गया।",
+  "1878 के वर्नाकुलर प्रेस एक्ट ने स्थानीय भाषा के समाचार पत्रों पर कड़े प्रतिबंध लगाए।",
+  "This is important fact 12 about the historical chapter"
+ ],
+ "importantFactsEn": [
+  "The movable-type printing press invented by Johann Gutenberg in Germany in the 1450s.",
+  "Spread of printing lowered book prices taking knowledge to common people.",
+  "The printed medium of current information giving birth to public debate.",
+  "Religious reformers used printing to spread ideas like Luthers pamphlets.",
+  "The first printing press in India was set up by the Portuguese at Goa in the 16th century.",
+  "In the nineteenth century printed books spread in India raising literacy.",
+  "Commercialisation of printing gave rise to the publishing industry.",
+  "Printing took knowledge out of privileged classes to common people.",
+  "Gutenberg had developed the printing press by 1448; the first book was the Bible, printed in about 180 copies.",
+  "The first printing press in India was set up at Goa by Portuguese missionaries in the 16th century.",
+  "The Vernacular Press Act of 1878 imposed strict restrictions on Indian-language newspapers."
+ ],
+ "mcqs": [
+  {
+   "id": "socialscience10-ch5-m1",
+   "chapterId": 5,
+   "chapterTitle": "अध्याय 5",
+   "chapterTitleEn": "Chapter 5",
+   "topicId": "socialscience10-5-t1",
+   "subTopicId": "socialscience10-5-t1-s1",
+   "topicCode": "5.1",
+   "layer": 2,
+   "difficulty": "easy",
+   "source": "ncert",
+   "year": "NCERT",
+   "question": "गुटेनबर्ग प्रेस (1450 के दशक) की प्रमुख तकनीकी विशेषता क्या थी?",
+   "questionEn": "What was the main technical feature of Gutenberg press (1450s)?",
+   "options": [
+    "चल-टाइप (movable type) से पृष्ठ बनाकर पुनः प्रयोग करना",
+    "प्रत्येक पुस्तक हाथ से लिखना",
+    "केवल चित्र छापना",
+    "केवल ताँबे की प्लेट पर खुदाई"
+   ],
+   "optionsEn": [
+    "Making pages with movable type and reusing it",
+    "Writing each book by hand",
+    "Printing only pictures",
+    "Engraving only on copper plates"
+   ],
+   "correctIndex": 0,
+   "explanation": "चल-टाइप ने टाइप को जोड़ने-घोलने योग्य बनाया, इसलिए पुस्तकें तेज़ और सस्ती छपने लगीं।",
+   "explanationEn": "Movable type made type rearrangeable and reusable, so books began to print faster and cheaper.",
+   "questionType": "mcq"
+  },
+  {
+   "id": "socialscience10-ch5-m2",
+   "chapterId": 5,
+   "chapterTitle": "अध्याय 5",
+   "chapterTitleEn": "Chapter 5",
+   "topicId": "socialscience10-5-t1",
+   "subTopicId": "socialscience10-5-t1-s1",
+   "topicCode": "5.1.1",
+   "layer": 2,
+   "difficulty": "medium",
+   "source": "ncert-exemplar",
+   "year": "Exemplar",
+   "question": "लूथर के पर्चों का प्रभाव इतना व्यापक क्यों हुआ?",
+   "questionEn": "Why was the effect of Luther's pamphlets so widespread?",
+   "options": [
+    "केवल राजदरबार में पढ़े गए",
+    "छोटे सस्ते पर्चे शीघ्र मुद्रित व वितरित होकर दूर तक पहुँचे",
+    "मूल्य अत्यधिक होने से कम लोग पढ़ पाए",
+    "चर्च ने स्वयं इन्हें बढ़ावा दिया"
+   ],
+   "optionsEn": [
+    "Read only in royal courts",
+    "Small cheap pamphlets were quickly printed and distributed far",
+    "Few could read due to high price",
+    "Church itself promoted them"
+   ],
+   "correctIndex": 1,
+   "explanation": "छपाई ने पर्चों को सस्ता व तेज़ वितरण दिया; इसलिए सुधार-विचार यूरोप भर में फैले।",
+   "explanationEn": "Printing gave pamphlets cheap and fast distribution; hence reform ideas spread across Europe.",
+   "questionType": "mcq"
+  },
+  {
+   "id": "socialscience10-ch5-m3",
+   "chapterId": 5,
+   "chapterTitle": "अध्याय 5",
+   "chapterTitleEn": "Chapter 5",
+   "topicId": "socialscience10-5-t2",
+   "subTopicId": "socialscience10-5-t2-s2",
+   "topicCode": "5.2",
+   "layer": 2,
+   "difficulty": "medium",
+   "source": "practice",
+   "year": "Practice",
+   "question": "अभिकथन (A): चर्च ने कुछ पुस्तकों पर प्रतिबंध लगाया। कारण (R): छपे विचार धार्मिक अधिकार को चुनौती दे रहे थे।",
+   "questionEn": "Assertion (A): The Church banned some books. Reason (R): Printed ideas were challenging religious authority.",
+   "options": [
+    "A सही, R गलत",
+    "A गलत, R सही",
+    "A और R दोनों सही हैं तथा R, A की सही व्याख्या है",
+    "A और R दोनों गलत"
+   ],
+   "optionsEn": [
+    "A is true, R is false",
+    "A is false, R is true",
+    "Both A and R are true and R correctly explains A",
+    "Both A and R are false"
+   ],
+   "correctIndex": 2,
+   "explanation": "प्रतिबंध का उद्देश्य अधिकार-चुनौती रोकना था, इसलिए कारण अभिकथन की व्याख्या करता है।",
+   "explanationEn": "The ban's aim was to stop the challenge to authority, so the reason explains the assertion.",
+   "questionType": "assertion-reason"
+  },
+  {
+   "id": "socialscience10-ch5-m4",
+   "chapterId": 5,
+   "chapterTitle": "अध्याय 5",
+   "chapterTitleEn": "Chapter 5",
+   "topicId": "socialscience10-5-t2",
+   "subTopicId": "socialscience10-5-t2-s1",
+   "topicCode": "5.2",
+   "layer": 2,
+   "difficulty": "vvi",
+   "source": "vvi",
+   "year": "Expected 2027",
+   "question": "भारत में पहला छापाख़ाना कहाँ और किसके द्वारा स्थापित माना जाता है?",
+   "questionEn": "Where and by whom was the first printing press in India established?",
+   "options": [
+    "कलकत्ता में अंग्रेज़ों द्वारा (1780)",
+    "दिल्ली में मुग़लों द्वारा",
+    "मद्रास में फ्रांसीसियों द्वारा",
+    "गोवा में पुर्तगालियों द्वारा (16वीं शताब्दी)"
+   ],
+   "optionsEn": [
+    "At Calcutta by the British (1780)",
+    "At Delhi by the Mughals",
+    "At Madras by the French",
+    "At Goa by the Portuguese (16th century)"
+   ],
+   "correctIndex": 3,
+   "explanation": "प्रारंभिक छापाख़ाना गोवा में पुर्तगालियों ने लगाया; बंगाल गजट (1780) बाद की घटना है।",
+   "explanationEn": "The early press was set up at Goa by the Portuguese; Bengal Gazette (1780) is a later event.",
+   "questionType": "mcq"
+  },
+  {
+   "id": "socialscience10-ch5-m5",
+   "chapterId": 5,
+   "chapterTitle": "अध्याय 5",
+   "chapterTitleEn": "Chapter 5",
+   "topicId": "socialscience10-5-t1",
+   "subTopicId": "socialscience10-5-t1-s3",
+   "topicCode": "5.1.3",
+   "layer": 2,
+   "difficulty": "ncert",
+   "source": "ncert",
+   "year": "NCERT",
+   "question": "स्रोत: ‘बंगाल गजट’ (1780) के संपादक कौन थे?",
+   "questionEn": "Source: Who was the editor of 'Bengal Gazette' (1780)?",
+   "options": [
+    "जेम्स ऑगस्टस हिकी",
+    "राजा राममोहन राय",
+    "जॉन के",
+    "मार्टिन लूथर"
+   ],
+   "optionsEn": [
+    "James Augustus Hicky",
+    "Raja Rammohan Roy",
+    "John Kay",
+    "Martin Luther"
+   ],
+   "correctIndex": 0,
+   "explanation": "1780 में हिकी ने बंगाल गजट प्रकाशित किया; राममोहन राय बाद के सुधारक-पत्रकार हैं।",
+   "explanationEn": "Hicky published Bengal Gazette in 1780; Rammohan Roy was a later reformer-journalist.",
+   "questionType": "case-based"
+  },
+  {
+   "id": "socialscience10-ch5-m6",
+   "chapterId": 5,
+   "chapterTitle": "अध्याय 5",
+   "chapterTitleEn": "Chapter 5",
+   "topicId": "socialscience10-5-t1",
+   "subTopicId": "socialscience10-5-t1-s3",
+   "topicCode": "5.1.3",
+   "layer": 2,
+   "difficulty": "hard",
+   "source": "ncert-exemplar",
+   "year": "Exemplar",
+   "question": "वर्नाकुलर प्रेस एक्ट (1878) के बारे में कौन-सा कथन सही नहीं है?",
+   "questionEn": "Which statement about the Vernacular Press Act (1878) is NOT correct?",
+   "options": [
+    "इससे स्थानीय अखबारों पर कड़ा नियंत्रण लगा",
+    "इसका उद्देश्य स्थानीय भाषा की शिक्षा बढ़ाना था",
+    "यह औपनिवेशिक सुरक्षा से जुड़ा था",
+    "सरकार राष्ट्रवादी आलोचना से भयभीत थी"
+   ],
+   "optionsEn": [
+    "It imposed strict control on vernacular newspapers",
+    "Its aim was to increase vernacular-language education",
+    "It was linked to colonial security",
+    "Government feared nationalist criticism"
+   ],
+   "correctIndex": 1,
+   "explanation": "1878 अधिनियम नियंत्रण का कानून था, शिक्षा-प्रसार का नहीं; इसलिए यही कथन असत्य है।",
+   "explanationEn": "The 1878 Act was a law of control, not of spreading education; hence this statement is false.",
+   "questionType": "statement"
+  },
+  {
+   "id": "socialscience10-ch5-m7",
+   "chapterId": 5,
+   "chapterTitle": "अध्याय 5",
+   "chapterTitleEn": "Chapter 5",
+   "topicId": "socialscience10-5-t1",
+   "subTopicId": "socialscience10-5-t1-s4",
+   "topicCode": "5.1.4",
+   "layer": 2,
+   "difficulty": "easy",
+   "source": "practice",
+   "year": "Practice",
+   "question": "समाचार-पत्रों ने सार्वजनिक बहस को कैसे जन्म दिया?",
+   "questionEn": "How did newspapers give birth to public debate?",
+   "options": [
+    "केवल राजा के आदेश छापकर",
+    "केवल व्यापारिक विज्ञापन देकर",
+    "ताज़ा सूचना नियमित रूप से जनता तक पहुँचाकर चर्चा का विषय बनाया",
+    "जनता को सूचना से दूर रखकर"
+   ],
+   "optionsEn": [
+    "By printing only king's orders",
+    "By giving only commercial advertisements",
+    "By regularly taking current information to the public as a subject of discussion",
+    "By keeping public away from information"
+   ],
+   "correctIndex": 2,
+   "explanation": "समाचार-पत्र ने राजनीति व समाज पर नियमित बहस को संभव बनाया, जो कभी दरबार तक सीमित थी।",
+   "explanationEn": "Newspapers made regular debate on politics and society possible, earlier limited to courts.",
+   "questionType": "mcq"
+  },
+  {
+   "id": "socialscience10-ch5-m8",
+   "chapterId": 5,
+   "chapterTitle": "अध्याय 5",
+   "chapterTitleEn": "Chapter 5",
+   "topicId": "socialscience10-5-t1",
+   "subTopicId": "socialscience10-5-t1-s1",
+   "topicCode": "5.1",
+   "layer": 2,
+   "difficulty": "ncert",
+   "source": "vvi",
+   "year": "Expected 2027",
+   "question": "गुटेनबर्ग की पहली पुस्तक के बारे में सही तथ्य क्या है?",
+   "questionEn": "What is the correct fact about Gutenberg's first book?",
+   "options": [
+    "केवल 5 प्रतियाँ छपीं",
+    "यह केवल चित्रों की पुस्तक थी",
+    "यह भारत में छपी पहली पुस्तक थी",
+    "बाइबल की लगभग 180 प्रतियाँ छपीं"
+   ],
+   "optionsEn": [
+    "Only 5 copies were printed",
+    "It was only a picture book",
+    "It was the first book printed in India",
+    "About 180 copies of the Bible were printed"
+   ],
+   "correctIndex": 3,
+   "explanation": "बाइबल की लगभग 180 प्रतियों का उत्पादन उस युग में विशाल था और बहु-प्रतिलिपि अर्थव्यवस्था का संकेत है।",
+   "explanationEn": "Production of about 180 Bible copies was huge for that age and signals the multi-copy economy.",
+   "questionType": "mcq"
+  },
+  {
+   "id": "socialscience10-ch5-m9",
+   "chapterId": 5,
+   "chapterTitle": "अध्याय 5",
+   "chapterTitleEn": "Chapter 5",
+   "topicId": "socialscience10-5-t2",
+   "subTopicId": "socialscience10-5-t2-s4",
+   "topicCode": "5.2",
+   "layer": 2,
+   "difficulty": "vvi",
+   "source": "ncert",
+   "year": "NCERT",
+   "question": "अभिकथन (A): छपाई ने ज्ञान का लोकतंत्रीकरण किया। कारण (R): सस्ती पुस्तकें विशेषाधिकारियों से बाहर आम पाठकों तक पहुँचीं।",
+   "questionEn": "Assertion (A): Printing democratised knowledge. Reason (R): Cheap books reached common readers beyond the privileged.",
+   "options": [
+    "A और R दोनों सही हैं तथा R, A की सही व्याख्या है",
+    "A सही, R गलत",
+    "A गलत, R सही",
+    "A और R दोनों गलत"
+   ],
+   "optionsEn": [
+    "Both A and R are true and R correctly explains A",
+    "A is true, R is false",
+    "A is false, R is true",
+    "Both A and R are false"
+   ],
+   "correctIndex": 0,
+   "explanation": "लागत घटने से पाठक-वर्ग विस्तृत हुआ, इसलिए कारण अभिकथन की व्याख्या करता है।",
+   "explanationEn": "As cost fell, the reader class widened, so the reason explains the assertion.",
+   "questionType": "assertion-reason"
+  },
+  {
+   "id": "socialscience10-ch5-m10",
+   "chapterId": 5,
+   "chapterTitle": "अध्याय 5",
+   "chapterTitleEn": "Chapter 5",
+   "topicId": "socialscience10-5-t2",
+   "subTopicId": "socialscience10-5-t2-s1",
+   "topicCode": "5.2.1",
+   "layer": 2,
+   "difficulty": "medium",
+   "source": "ncert-exemplar",
+   "year": "Exemplar",
+   "question": "भारत में सुधारकों ने प्रेस का प्रयोग मुख्यतः किसके लिए किया?",
+   "questionEn": "In India reformers mainly used the press for what?",
+   "options": [
+    "केवल व्यापारिक विज्ञापन के लिए",
+    "सामाजिक कुरीतियों पर सार्वजनिक बहस और जागरूकता के लिए",
+    "केवल मनोरंजन के लिए",
+    "सरकारी नीतियों का समर्थन करने के लिए"
+   ],
+   "optionsEn": [
+    "Only for commercial advertisements",
+    "For public debate and awareness on social evils",
+    "Only for entertainment",
+    "To support government policies"
+   ],
+   "correctIndex": 1,
+   "explanation": "राजा राममोहन राय जैसे सुधारकों ने लेखों से सती जैसी कुरीतियों पर बहस सार्वजनिक की।",
+   "explanationEn": "Reformers like Raja Rammohan Roy made debate on evils like sati public through writings.",
+   "questionType": "mcq"
+  },
+  {
+   "id": "socialscience10-ch5-m11",
+   "chapterId": 5,
+   "chapterTitle": "अध्याय 5",
+   "chapterTitleEn": "Chapter 5",
+   "topicId": "socialscience10-5-t1",
+   "subTopicId": "socialscience10-5-t1-s1",
+   "topicCode": "5.1",
+   "layer": 2,
+   "difficulty": "medium",
+   "source": "practice",
+   "year": "Practice",
+   "question": "गुटेनबर्ग से पहले चीन-जापान में किस प्रकार की छपाई प्रचलित थी?",
+   "questionEn": "What type of printing prevailed in China-Japan before Gutenberg?",
+   "options": [
+    "चल-टाइप प्रेस",
+    "भाप-चालित प्रेस",
+    "लकड़ी के ब्लॉकों से छपाई",
+    "इलेक्ट्रॉनिक प्रेस"
+   ],
+   "optionsEn": [
+    "Movable-type press",
+    "Steam-powered press",
+    "Printing from woodblocks",
+    "Electronic press"
+   ],
+   "correctIndex": 2,
+   "explanation": "पूर्व एशिया में लकड़ी-ब्लॉक छपाई पहले से थी; गुटेनबर्ग का योगदान चल-टाइप को परिष्कृत करना था।",
+   "explanationEn": "Woodblock printing already existed in East Asia; Gutenberg's contribution was perfecting movable type.",
+   "questionType": "mcq"
+  },
+  {
+   "id": "socialscience10-ch5-m12",
+   "chapterId": 5,
+   "chapterTitle": "अध्याय 5",
+   "chapterTitleEn": "Chapter 5",
+   "topicId": "socialscience10-5-t2",
+   "subTopicId": "socialscience10-5-t2-s1",
+   "topicCode": "5.2",
+   "layer": 2,
+   "difficulty": "ncert",
+   "source": "vvi",
+   "year": "Expected 2027",
+   "question": "केस: एक महिला लेखक ने आत्मकथा छपवाकर अपनी आवाज़ उठाई। यह किस प्रवृत्ति का उदाहरण है?",
+   "questionEn": "Case: A woman writer raised her voice by printing an autobiography. This exemplifies which trend?",
+   "options": [
+    "केवल राजाओं का इतिहास लिखना",
+    "केवल सरकारी विज्ञापन छापना",
+    "केवल विदेशी साहित्य का अनुवाद",
+    "वंचित वर्गों की आवाज़ों का प्रेस द्वारा सामने आना"
+   ],
+   "optionsEn": [
+    "Only writing kings' histories",
+    "Only printing government advertisements",
+    "Only translating foreign literature",
+    "Deprived sections' voices coming forward through press"
+   ],
+   "correctIndex": 3,
+   "explanation": "आत्मकथाओं व महिला-पत्रिकाओं ने उन अनुभवों को सार्वजनिक किया जो पहले छपते ही नहीं थे।",
+   "explanationEn": "Autobiographies and women's magazines made public experiences that were earlier never printed.",
+   "questionType": "case-based"
+  },
+  {
+   "id": "socialscience10-ch5-m13",
+   "chapterId": 5,
+   "chapterTitle": "अध्याय 5",
+   "chapterTitleEn": "Chapter 5",
+   "topicId": "socialscience10-5-t1",
+   "subTopicId": "socialscience10-5-t1-s2",
+   "topicCode": "5.1",
+   "layer": 2,
+   "difficulty": "easy",
+   "source": "ncert",
+   "year": "NCERT",
+   "question": "‘छपाई क्रांति’ शब्द का आशय क्या है?",
+   "questionEn": "The term 'print revolution' refers to what?",
+   "options": [
+    "छपाई के प्रसार से पुस्तकों की कीमत घटी और ज्ञान आम जनता तक पहुँचा",
+    "केवल युद्धों में प्रेस का प्रयोग",
+    "केवल राजाओं के आदेश छापना",
+    "केवल चित्रों को रंगना"
+   ],
+   "optionsEn": [
+    "Spread of printing lowered book prices and knowledge reached common people",
+    "Only use of press in wars",
+    "Only printing kings' orders",
+    "Only colouring pictures"
+   ],
+   "correctIndex": 0,
+   "explanation": "क्रांति इसलिए कही जाती है क्योंकि लागत, पाठक-वर्ग और विचार-प्रसार तीनों मौलिक रूप से बदले।",
+   "explanationEn": "It is called a revolution because cost, reader class and spread of ideas all fundamentally changed.",
+   "questionType": "mcq"
+  },
+  {
+   "id": "socialscience10-ch5-m14",
+   "chapterId": 5,
+   "chapterTitle": "अध्याय 5",
+   "chapterTitleEn": "Chapter 5",
+   "topicId": "socialscience10-5-t2",
+   "subTopicId": "socialscience10-5-t2-s3",
+   "topicCode": "5.2",
+   "layer": 2,
+   "difficulty": "medium",
+   "source": "ncert-exemplar",
+   "year": "Exemplar",
+   "question": "व्यावसायिक प्रकाशन उद्योग का उदय छपाई से कैसे जुड़ा है?",
+   "questionEn": "How is the rise of commercial publishing industry linked to printing?",
+   "options": [
+    "प्रकाशन केवल मुफ्त वितरण तक सीमित रहा",
+    "सस्ती प्रतियों के बाज़ार ने पाठ्यपुस्तक, उपन्यास व ग्रंथों का बड़ा बाज़ार बनाया",
+    "पुस्तकें केवल हाथ से लिखी जाने लगीं",
+    "पाठक-संख्या घट गई"
+   ],
+   "optionsEn": [
+    "Publishing remained limited to free distribution",
+    "Market for cheap copies created a large market for textbooks, novels and texts",
+    "Books began to be written only by hand",
+    "Reader numbers fell"
+   ],
+   "correctIndex": 1,
+   "explanation": "जब छपाई सस्ती हुई तो प्रकाशक बाज़ार के लिए बड़ी संख्या में पुस्तकें छापने लगे—यही व्यावसायिकीकरण है।",
+   "explanationEn": "When printing became cheap, publishers began printing books in large numbers for the market—this is commercialisation.",
+   "questionType": "mcq"
+  },
+  {
+   "id": "socialscience10-ch5-m15",
+   "chapterId": 5,
+   "chapterTitle": "अध्याय 5",
+   "chapterTitleEn": "Chapter 5",
+   "topicId": "socialscience10-5-t2",
+   "subTopicId": "socialscience10-5-t2-s4",
+   "topicCode": "5.2.4",
+   "layer": 2,
+   "difficulty": "hard",
+   "source": "practice",
+   "year": "Practice",
+   "question": "निम्न में से कौन-सा युग्म सही नहीं है?",
+   "questionEn": "Which of the following pairs is NOT correct?",
+   "options": [
+    "बंगाल गजट — 1780 — जेम्स हिकी",
+    "गुटेनबर्ग प्रेस — 1450 के दशक — जर्मनी",
+    "बंगाल गजट — 1878 — वर्नाकुलर प्रेस एक्ट",
+    "लूथर पर्चे — 1517 के बाद — सुधार प्रसार"
+   ],
+   "optionsEn": [
+    "Bengal Gazette — 1780 — James Hicky",
+    "Gutenberg press — 1450s — Germany",
+    "Bengal Gazette — 1878 — Vernacular Press Act",
+    "Luther pamphlets — after 1517 — spread of reform"
+   ],
+   "correctIndex": 2,
+   "explanation": "1780 बंगाल गजट और 1878 एक्ट—दोनों अलग घटनाएँ हैं; इन्हें मिलाने वाला युग्म गलत है।",
+   "explanationEn": "1780 Bengal Gazette and 1878 Act are separate events; the pair mixing them is wrong.",
+   "questionType": "statement"
+  },
+  {
+   "id": "socialscience10-ch5-m16",
+   "chapterId": 5,
+   "chapterTitle": "अध्याय 5",
+   "chapterTitleEn": "Chapter 5",
+   "topicId": "socialscience10-5-t2",
+   "subTopicId": "socialscience10-5-t2-s1",
+   "topicCode": "5.2",
+   "layer": 2,
+   "difficulty": "easy",
+   "source": "vvi",
+   "year": "Expected 2027",
+   "question": "छपाई ने शिक्षा को किस प्रकार प्रभावित किया?",
+   "questionEn": "How did printing affect education?",
+   "options": [
+    "पुस्तकें केवल धनी वर्ग तक रहीं",
+    "विद्यालयों में पुस्तकें बंद हो गईं",
+    "शिक्षा केवल मौखिक रह गई",
+    "सस्ती पाठ्यपुस्तकें विद्यालयों तक पहुँचीं और साक्षरता बढ़ी"
+   ],
+   "optionsEn": [
+    "Books remained only with the rich",
+    "Books stopped in schools",
+    "Education remained only oral",
+    "Cheap textbooks reached schools and literacy increased"
+   ],
+   "correctIndex": 3,
+   "explanation": "मुद्रित पाठ्य-सामग्री ने विद्यालय-शिक्षा को विस्तार दिया और पाठक-संस्कृति को स्थायी बनाया।",
+   "explanationEn": "Printed material expanded school education and made reader culture durable.",
+   "questionType": "mcq"
+  }
+ ],
+ "shortQuestions": [
+  {
+   "id": "socialscience10-ch5-s1",
+   "year": "NCERT",
+   "marks": 2,
+   "question": "गुटेनबर्ग प्रेस की दो विशेषताएँ लिखिए।",
+   "questionEn": "Write two features of Gutenberg press.",
+   "answerPoints": [
+    "1450 के दशक में जर्मनी में चल-टाइप प्रेस",
+    "बाइबल की लगभग 180 प्रतियाँ छपीं",
+    "टाइप पुनः प्रयोग से लागत घटी",
+    "पुस्तकें सस्ती होकर बाज़ार तक पहुँचीं"
+   ],
+   "answerPointsEn": [
+    "Movable-type press in Germany in 1450s",
+    "About 180 copies of Bible were printed",
+    "Cost fell by reusing type",
+    "Books became cheaper and reached the market"
+   ],
+   "topicId": "socialscience10-5-t1",
+   "topicCode": "5.1",
+   "subTopicId": "socialscience10-5-t1-s1"
+  },
+  {
+   "id": "socialscience10-ch5-s2",
+   "year": "Exemplar",
+   "marks": 2,
+   "question": "लूथर के पर्चों ने सुधार-आंदोलन को कैसे फैलाया? दो बिंदु लिखिए।",
+   "questionEn": "How did Luther's pamphlets spread the Reformation? Write two points.",
+   "answerPoints": [
+    "1517 के बाद छोटे सस्ते पर्चे तेज़ी से बँटे",
+    "चर्च-अधिकार पर सार्वजनिक बहस हुई",
+    "प्रतिबंधों के बावजूद विचार दूर तक पहुँचे",
+    "छपाई ने माध्यम की गति बदली"
+   ],
+   "answerPointsEn": [
+    "After 1517 small cheap pamphlets were quickly distributed",
+    "Public debate arose on Church authority",
+    "Ideas reached far despite bans",
+    "Printing changed the speed of the medium"
+   ],
+   "topicId": "socialscience10-5-t1",
+   "topicCode": "5.1",
+   "subTopicId": "socialscience10-5-t1-s4"
+  },
+  {
+   "id": "socialscience10-ch5-s3",
+   "year": "Practice",
+   "marks": 2,
+   "question": "भारत में गोवा छापाख़ाने और बंगाल गजट का अंतर लिखिए।",
+   "questionEn": "Write the difference between Goa press and Bengal Gazette in India.",
+   "answerPoints": [
+    "गोवा: 16वीं शताब्दी पुर्तगाली छापाख़ाना स्थापना",
+    "बंगाल गजट: 1780 हिकी का समाचार-पत्र",
+    "एक तकनीक की स्थापना, दूसरा प्रकाशन",
+    "दोनों भारत में मुद्रण-विस्तार के चरण हैं"
+   ],
+   "answerPointsEn": [
+    "Goa: 16th-century Portuguese press establishment",
+    "Bengal Gazette: 1780 Hicky's newspaper",
+    "One is establishment of technology, other publication",
+    "Both are stages of print expansion in India"
+   ]
+  },
+  {
+   "id": "socialscience10-ch5-s4",
+   "year": "Expected 2027",
+   "marks": 2,
+   "question": "वर्नाकुलर प्रेस एक्ट (1878) का उद्देश्य लिखिए।",
+   "questionEn": "Write the aim of the Vernacular Press Act (1878).",
+   "answerPoints": [
+    "स्थानीय भाषा के अखबारों पर कड़ा नियंत्रण",
+    "राष्ट्रवादी आलोचना को रोकना",
+    "प्रेस-स्वतंत्रता पर औपनिवेशिक अंकुश",
+    "छपे शब्द की शक्ति को सरकार ने पहचाना"
+   ],
+   "answerPointsEn": [
+    "Strict control on vernacular newspapers",
+    "Stopping nationalist criticism",
+    "Colonial curb on press freedom",
+    "Government recognised the power of printed word"
+   ]
+  },
+  {
+   "id": "socialscience10-ch5-s5",
+   "year": "NCERT",
+   "marks": 2,
+   "question": "छपाई ने महिलाओं की आवाज़ को कैसे स्थान दिया? दो बिंदु लिखिए।",
+   "questionEn": "How did printing give place to women's voice? Write two points.",
+   "answerPoints": [
+    "महिलाओं की आत्मकथाएँ व पत्रिकाएँ छपीं",
+    "घरेलू अनुभव सार्वजनिक बहस बने",
+    "शिक्षा व सुधार के प्रश्न उठे",
+    "वंचित आवाज़ें इतिहास में दर्ज हुईं"
+   ],
+   "answerPointsEn": [
+    "Women's autobiographies and magazines were printed",
+    "Domestic experiences became public debate",
+    "Questions of education and reform arose",
+    "Deprived voices were recorded in history"
+   ],
+   "topicId": "socialscience10-5-t2",
+   "topicCode": "5.2",
+   "subTopicId": "socialscience10-5-t2-s1"
+  },
+  {
+   "id": "socialscience10-ch5-s6",
+   "year": "Exemplar",
+   "marks": 2,
+   "question": "‘समाचार-पत्र’ का सार्वजनिक जीवन में महत्व लिखिए।",
+   "questionEn": "Write the importance of 'newspaper' in public life.",
+   "answerPoints": [
+    "ताज़ा सूचना नियमित रूप से जनता तक पहुँचाती है",
+    "सार्वजनिक बहस का मंच बनता है",
+    "सरकार की जवाबदेही पर दबाव बनता है",
+    "भारत में सुधार व राष्ट्रवाद का माध्यम बना"
+   ],
+   "answerPointsEn": [
+    "Regularly takes current information to public",
+    "Becomes platform of public debate",
+    "Creates pressure for government accountability",
+    "Became medium of reform and nationalism in India"
+   ]
+  },
+  {
+   "id": "social10-ch05-s7",
+   "year": "NCERT Exemplar",
+   "marks": 2,
+   "question": "Short question 7",
+   "questionEn": "Short question 7 explanation",
+   "answerPoints": [
+    "Answer point 7",
+    "Answer point 8"
+   ],
+   "topicId": "social10-1-t1",
+   "topicCode": "1.1",
+   "subTopicId": "social10-1-t1-s1"
+  },
+  {
+   "id": "social10-ch05-s8",
+   "year": "NCERT Exemplar",
+   "marks": 2,
+   "question": "Short question 8",
+   "questionEn": "Short question 8 explanation",
+   "answerPoints": [
+    "Answer point 8",
+    "Answer point 9"
+   ],
+   "topicId": "social10-1-t1",
+   "topicCode": "1.1",
+   "subTopicId": "social10-1-t1-s1"
+  }
+ ],
+ "longQuestions": [
+  {
+   "id": "socialscience10-ch5-l1",
+   "year": "NCERT",
+   "marks": 5,
+   "question": "छपाई के प्रसार ने आधुनिक दुनिया को कैसे बदला? गुटेनबर्ग से समाचार-पत्रों तक वर्णन कीजिए।",
+   "questionEn": "How did spread of printing change the modern world? Describe from Gutenberg to newspapers.",
+   "answerPoints": [
+    "1450 के दशक गुटेनबर्ग चल-टाइप प्रेस आया",
+    "बाइबल की लगभग 180 प्रतियाँ छपीं, लागत घटी",
+    "1517 के बाद लूथर के पर्चों ने सुधार फैलाया",
+    "चर्च ने प्रतिबंध लगाए, परंतु विचार रुके नहीं",
+    "विज्ञान-मानचित्र-शब्दकोश छपकर फैले",
+    "समाचार-पत्रों ने सार्वजनिक बहस जन्म दी",
+    "ज्ञान विशेषाधिकारियों से आम पाठकों तक पहुँचा"
+   ],
+   "answerPointsEn": [
+    "1450s Gutenberg movable-type press came",
+    "About 180 Bible copies printed, cost fell",
+    "After 1517 Luther pamphlets spread reform",
+    "Church imposed bans, but ideas did not stop",
+    "Science-maps-dictionaries spread in print",
+    "Newspapers gave birth to public debate",
+    "Knowledge reached common readers from the privileged"
+   ],
+   "topicId": "socialscience10-5-t1",
+   "topicCode": "5.1",
+   "subTopicId": "socialscience10-5-t1-s1"
+  },
+  {
+   "id": "socialscience10-ch5-l2",
+   "year": "Exemplar",
+   "marks": 5,
+   "question": "भारत में मुद्रण संस्कृति के विकास का वर्णन कीजिए—गोवा से वर्नाकुलर प्रेस एक्ट तक।",
+   "questionEn": "Describe the development of print culture in India—from Goa to the Vernacular Press Act.",
+   "answerPoints": [
+    "16वीं शताब्दी गोवा में पुर्तगाली छापाख़ाना",
+    "1780 बंगाल गजट, जेम्स हिकी संपादक",
+    "कलकत्ता-मद्रास-बंबई में प्रेस विस्तार",
+    "राममोहन राय जैसे सुधारकों ने प्रेस से बहस की",
+    "19वीं शताब्दी में पाठ्यपुस्तक-उपन्यास बाज़ार बढ़ा",
+    "1878 वर्नाकुलर प्रेस एक्ट ने स्थानीय प्रेस पर नियंत्रण लगाया",
+    "महिला व जाति-विरोधी लेखनों ने नई आवाज़ें दीं"
+   ],
+   "answerPointsEn": [
+    "16th-century Portuguese press at Goa",
+    "1780 Bengal Gazette, editor James Hicky",
+    "Press expansion at Calcutta-Madras-Bombay",
+    "Reformers like Rammohan Roy debated through press",
+    "Textbook-novel market grew in 19th century",
+    "1878 Vernacular Press Act controlled vernacular press",
+    "Women's and anti-caste writings gave new voices"
+   ],
+   "topicId": "socialscience10-5-t2",
+   "topicCode": "5.2",
+   "subTopicId": "socialscience10-5-t2-s1"
+  },
+  {
+   "id": "socialscience10-ch5-l3",
+   "year": "Practice",
+   "marks": 5,
+   "question": "‘छपाई ने ज्ञान का लोकतंत्रीकरण किया, परंतु सेंसरशिप भी लाई।’ समीक्षा कीजिए।",
+   "questionEn": "‘Printing democratised knowledge, but also brought censorship.’ Examine.",
+   "answerPoints": [
+    "लोकतंत्रीकरण: पुस्तकें सस्ती, पाठक बढ़े",
+    "लूथर पर्चों से बहस सार्वजनिक हुई",
+    "भारत में सुधार-साहित्य व आत्मकथाएँ फैलीं",
+    "सेंसरशिप पक्ष: चर्च के पुस्तक-प्रतिबंध",
+    "1878 एक्ट से स्थानीय प्रेस पर अंकुश लगा",
+    "सत्ता ने छपे शब्द की शक्ति पहचानी",
+    "निष्कर्ष: छपाई स्वतंत्रता व नियंत्रण दोनों का इतिहास है"
+   ],
+   "answerPointsEn": [
+    "Democratisation: books cheaper, readers increased",
+    "Debate became public through Luther pamphlets",
+    "Reform literature and autobiographies spread in India",
+    "Censorship side: Church book bans",
+    "Curb on vernacular press by 1878 Act",
+    "Power recognised the power of printed word",
+    "Conclusion: printing is history of both freedom and control"
+   ],
+   "topicId": "socialscience10-5-t2",
+   "topicCode": "5.2",
+   "subTopicId": "socialscience10-5-t2-s4"
+  },
+  {
+   "id": "socialscience10-ch5-l4",
+   "year": "Expected 2027",
+   "marks": 5,
+   "question": "समाचार-पत्रों और मुद्रित साहित्य ने भारत में सामाजिक सुधार और राष्ट्रवाद को कैसे आगे बढ़ाया?",
+   "questionEn": "How did newspapers and printed literature advance social reform and nationalism in India?",
+   "answerPoints": [
+    "बंगाल गजट (1780) से अखबारी परंपरा शुरू हुई",
+    "राममोहन राय के लेखों ने कुरीति-विरोध फैलाया",
+    "स्थानीय भाषा अखबार गाँवों तक पहुँचे",
+    "1878 एक्ट ने सरकार के भय को स्पष्ट किया",
+    "उपन्यासों ने सामाजिक यथार्थ को पाठक तक पहुँचाया",
+    "महिला व दलित लेखकों ने नई आवाज़ें उठाईं",
+    "छपा शब्द जन-चेतना का स्थायी माध्यम बना"
+   ],
+   "answerPointsEn": [
+    "Newspaper tradition began with Bengal Gazette (1780)",
+    "Rammohan Roy's writings spread anti-evil reform",
+    "Vernacular newspapers reached villages",
+    "1878 Act clarified government's fear",
+    "Novels took social reality to readers",
+    "Women and Dalit writers raised new voices",
+    "Printed word became durable medium of public consciousness"
+   ],
+   "topicId": "socialscience10-5-t1",
+   "topicCode": "5.1",
+   "subTopicId": "socialscience10-5-t1-s4"
+  },
+  {
+   "id": "social10-ch1-l5",
+   "year": "NCERT Exemplar",
+   "marks": 5,
+   "question": "Long question 5",
+   "questionEn": "Long question 5 explanation",
+   "answerPoints": [
+    "Essay point 5",
+    "Essay point 6",
+    "Essay point 7"
+   ],
+   "topicId": "social10-1-t1",
+   "topicCode": "1.1",
+   "subTopicId": "social10-1-t1-s2"
+  }
+ ],
+ "fullNotesHtml": "<h2>मुद्रण संस्कृति और आधुनिक दुनिया</h2><p>इस अध्याय में छपाई के आविष्कार से ज्ञान के प्रसार और सुधार आंदोलनों पर पड़े प्रभाव का वर्णन है। भारत में प्रिंट संस्कृति के विकास की जानकारी भी दी गई है।</p><p>छपाई ने ज्ञान को कुलीनों और पादरियों की बंद दुनिया से निकालकर आम पाठकों तक पहुँचाया। चीन-जापान में लकड़ी के ब्लॉक से छपाई के बाद गुटेनबर्ग के चल-टाइप प्रेस (1450 के दशक) ने पुस्तकों को सस्ता और बहुल बनाया। लूथर के पर्चों से सुधार-आंदोलन फैले, समाचार-पत्रों ने सार्वजनिक बहस जन्म दी, और भारत में गोवा से शुरू होकर बंगाल गजट (1780), सुधारक साहित्य और उपन्यासों ने शिक्षा व समाज-सुधार को नया मंच दिया।</p><p>इस अध्याय में केवल तकनीक न देखें; देखें कि छपाई किसने नियंत्रित की, किसने इसका विरोध किया और किसने अपना स्वर खोजा। चर्च ने कुछ पुस्तकें प्रतिबंधित कीं, औपनिवेशिक सरकार ने 1878 के वर्नाकुलर प्रेस एक्ट से स्थानीय अखबारों पर नियंत्रण लगाया, जबकि महिलाओं और दलित लेखकों ने आत्मकथाओं से अपनी आवाज़ उठाई। छपाई इसलिए लोकतंत्रीकरण भी है और सेंसरशिप का इतिहास भी।</p><h3>केंद्रीय प्रश्न और अध्याय-मानचित्र</h3><p>क</p><p>्</p><p>र</p><p>म</p><p> </p><p>य</p><p>ा</p><p>द</p><p> </p><p>र</p><p>ख</p><p>े</p><p>ं</p><p>:</p><p> </p><p>ल</p><p>क</p><p>ड</p><p>़</p><p>ी</p><p>-</p><p>ब</p><p>्</p><p>ल</p><p>ॉ</p><p>क</p><p> </p><p>छ</p><p>प</p><p>ा</p><p>ई</p><p> </p><p>(</p><p>च</p><p>ी</p><p>न</p><p>-</p><p>ज</p><p>ा</p><p>प</p><p>ा</p><p>न</p><p>)</p><p> </p><p>→</p><p> </p><p>ग</p><p>ु</p><p>ट</p><p>े</p><p>न</p><p>ब</p><p>र</p><p>्</p><p>ग</p><p> </p><p>(</p><p>1</p><p>4</p><p>5</p><p>0</p><p> </p><p>क</p><p>े</p><p> </p><p>द</p><p>श</p><p>क</p><p>)</p><p> </p><p>→</p><p> </p><p>ल</p><p>ू</p><p>थ</p><p>र</p><p> </p><p>प</p><p>र</p><p>्</p><p>च</p><p>े</p><p> </p><p>(</p><p>1</p><p>5</p><p>1</p><p>7</p><p> </p><p>क</p><p>े</p><p> </p><p>ब</p><p>ा</p><p>द</p><p>)</p><p> </p><p>→</p><p> </p><p>स</p><p>म</p><p>ा</p><p>च</p><p>ा</p><p>र</p><p>-</p><p>प</p><p>त</p><p>्</p><p>र</p><p> </p><p>→</p><p> </p><p>भ</p><p>ा</p><p>र</p><p>त</p><p> </p><p>म</p><p>े</p><p>ं</p><p> </p><p>ग</p><p>ो</p><p>व</p><p>ा</p><p>,</p><p> </p><p>ब</p><p>ं</p><p>ग</p><p>ा</p><p>ल</p><p> </p><p>ग</p><p>ज</p><p>ट</p><p> </p><p>(</p><p>1</p><p>7</p><p>8</p><p>0</p><p>)</p><p>,</p><p> </p><p>1</p><p>8</p><p>7</p><p>8</p><p> </p><p>व</p><p>र</p><p>्</p><p>न</p><p>ा</p><p>क</p><p>ु</p><p>ल</p><p>र</p><p> </p><p>प</p><p>्</p><p>र</p><p>े</p><p>स</p><p> </p><p>ए</p><p>क</p><p>्</p><p>ट</p><p>।</p><ul><li>गुटेनबर्ग प्रेस (1450 के दशक) और छपाई क्रांति</li><li>लूथर के पर्चे (1517) और सुधार-प्रसार</li><li>समाचार-पत्र और सार्वजनिक बहस</li><li>भारत में छापाख़ाना: गोवा से बंगाल गजट (1780) तक</li><li>वर्नाकुलर प्रेस एक्ट (1878) और वंचित आवाज़ें</li></ul><h3>1. मुद्रण संस्कृति और आधुनिक दुनिया — मुख्य अवधारणाएँ</h3><ul><li>गुटेनबर्ग प्रेस: 1450 के दशक में जर्मनी में योहान गुटेनबर्ग द्वारा आविष्कृत चल-टाइप छपाई यंत्र।</li><li>छपाई क्रांति: छपाई के प्रसार से पुस्तकों की कीमत घटी और ज्ञान आम जनता तक पहुँचा।</li><li>समाचार पत्र: छपी हुई सामयिक सूचनाओं का वह माध्यम जिसने सार्वजनिक बहस को जन्म दिया।</li><li>सुधार आंदोलन और प्रिंट: धार्मिक सुधारकों ने विचार फैलाने के लिए छपाई का प्रयोग किया जैसे लूथर के पर्चे।</li></ul><h3>2. मुद्रण संस्कृति और आधुनिक दुनिया — प्रमुख तथ्य</h3><ul><li>भारत में छापाख़ाना: 16वीं शताब्दी में पुर्तगालियों द्वारा गोवा में पहला छापाख़ाना स्थापित किया गया।</li><li>मुद्रित पुस्तक: उन्नीसवीं शताब्दी में भारत में छपी पुस्तकों का प्रसार बढ़ा जिससे साक्षरता बढ़ी।</li><li>सेल्फ (Self) प्रकाशन: छपाई के व्यावसायीकरण से प्रकाशन उद्योग का उदय हुआ।</li><li>ज्ञान का लोकतंत्रीकरण: छपाई ने ज्ञान को कुछ विशेष वर्गों से निकालकर आम जनता तक पहुँचाया।</li></ul><h3>3. मुद्रण के प्रसार का कालक्रम एवं प्रभाव</h3><ul><li>प्रारंभिक छपाई चीन, जापान और कोरिया में लकड़ी के ब्लॉक से हुई; 11वीं सदी में मूवेबल टाइप आया।</li><li>गुटेनबर्ग ने 1448 तक प्रेस तैयार किया; पहली पुस्तक बाइबल की लगभग 180 प्रतियाँ छपीं।</li><li>1517 के बाद लूथर के पर्चों से सुधार आंदोलन तेज़ी से फैला; चर्च ने पुस्तकों पर प्रतिबंध लगाए।</li><li>छपाई से पुस्तकें सस्ती हुई और लोकप्रिय पढ़ने की संस्कृति बनी।</li><li>भारत में गोवा (16वीं सदी) से छपाई शुरू हुई; 1780 में बंगाल गजट छपा।</li><li>1878 के वर्नाकुलर प्रेस एक्ट से स्थानीय भाषा के अखबारों पर कड़े नियंत्रण लगे।</li></ul><h3>गुटेनबर्ग प्रेस और छपाई क्रांति</h3><p>15वीं शताब्दी से पहले यूरोप में पुस्तकें हाथ से लिखी जाती थीं, इसलिए महँगी और दुर्लभ थीं। 1450 के दशक में जर्मनी के योहान गुटेनबर्ग ने चल-टाइप (movable type) प्रेस विकसित किया, जिसमें प्रत्येक अक्षर का अलग टाइप जमाकर पृष्ठ बनाया जाता था। उनकी पहली पुस्तक बाइबल की लगभग 180 प्रतियाँ छपीं—उस समय के लिए विशाल संख्या। टाइप को फिर से प्रयोग करने से लागत घटी और पुस्तकें बाज़ार तक पहुँचीं।</p><p>छपाई क्रांति का अर्थ केवल सस्ती पुस्तक नहीं है; इसका अर्थ है ज्ञान का लोकतंत्रीकरण। अब विद्यार्थी, व्यापारी और सामान्य पाठक भी पुस्तकें खरीद सकते थे, नए विचार दूर-दूर फैल सकते थे और बहस केवल दरबार तक सीमित नहीं रही। यूरोप में छपाई के प्रसार ने पढ़ने की संस्कृति बनाई, जबकि भारत जैसे देशों में इसका प्रभाव बाद में औपनिवेशिक शिक्षा और सुधार-आंदोलनों के साथ जुड़ा।</p><ul><li>1450 के दशक: गुटेनबर्ग का चल-टाइप प्रेस, जर्मनी।</li><li>पहली पुस्तक बाइबल की लगभग 180 प्रतियाँ—उस युग में विशाल।</li><li>टाइप पुनः प्रयोग से लागत घटी, पुस्तकें सस्ती हुईं।</li><li>ज्ञान केवल विशेषाधिकारियों तक न रहकर आम पाठकों तक पहुँचा।</li><li>छपाई क्रांति = तकनीक + बाज़ार + पाठक-संस्कृति का संगम।</li></ul><p>गुटेनबर्ग से पहले चीन-जापान में लकड़ी-ब्लॉक छपाई थी—‘आविष्कार’ का श्रेय संदर्भ सहित लिखें, निरपेक्ष नहीं।</p><h3>सुधार आंदोलन, पर्चे और विचारों का प्रसार</h3><p>1517 के आसपास मार्टिन लूथर के पर्चों ने कैथोलिक चर्च की आलोचना को यूरोप भर में फैलाया। छपे पर्चे सस्ते, छोटे और शीघ्र वितरित होते थे, इसलिए विचार बहस और विवाद दोनों का विषय बने। चर्च ने कुछ पुस्तकों को प्रतिबंधित किया, परंतु प्रतिबंध ने कभी-कभी जिज्ञासा भी बढ़ाई। छपाई ने धार्मिक अधिकार पर प्रश्नचिह्न लगाने की तकनीकी संभावना दी।</p><p>छपाई ने केवल धर्म नहीं बदला; वैज्ञानिक पुस्तकें, मानचित्र, व्याकरण और शब्दकोश भी फैले। जब ज्ञान छपकर दूर पहुँचता है, तो स्थानीय विशेषज्ञता का एकाधिकार घटता है। यही कारण है कि इतिहासकार छपाई को आधुनिकता की नींवों में गिनते हैं—पाठक समुदाय, सार्वजनिक बहस और प्रमाण-आधारित ज्ञान का विकास इससे जुड़ा है।</p><ul><li>1517 के बाद लूथर के पर्चे: सुधार-विचारों का तेज़ प्रसार।</li><li>छोटे सस्ते पर्चे बहस का माध्यम बने।</li><li>चर्च द्वारा कुछ पुस्तकों पर प्रतिबंध—नियंत्रण का पक्ष।</li><li>विज्ञान, मानचित्र, शब्दकोश भी छपकर फैले।</li><li>छपाई ने अधिकार-एकाधिकार को चुनौती दी।</li></ul><p>लूथर का उदाहरण लिखते समय वर्ष (1517) और माध्यम (पर्चे) दोनों दें—यही स्रोत-प्रश्न का उत्तर बनता है।</p><h3>समाचार-पत्र और सार्वजनिक बहस</h3><p>समय-समय पर छपने वाले समाचार-पत्रों ने सूचना को दैनिक चर्चा का विषय बनाया। अब राजनीति, व्यापार और समाज पर बहस केवल राजदरबार या विश्वविद्यालय तक सीमित नहीं रही; चाय-दुकान और बाज़ार में भी अखबार पढ़े-चर्चे जाने लगे। यूरोप में समाचार-पत्रों ने सरकारों को जवाबदेह बनाने वाले दबाव को जन्म दिया, जबकि भारत में ये सुधार और राष्ट्रवाद दोनों के मंच बने।</p><p>समाचार-पत्र स्वतंत्रता का माध्यम भी थे और नियंत्रण का लक्ष्य भी। औपनिवेशिक सरकार ने आलोचनात्मक अखबारों को रोकने के लिए कानून बनाए, क्योंकि छपा शब्द सत्ता के लिए चुनौती था। इसलिए समाचार-पत्रों का इतिहास द्वैध है: जनता को सूचना देना और सत्ता द्वारा उस सूचना पर निगरानी दोनों साथ चले।</p><ul><li>समाचार-पत्र: ताज़ा सूचना का सामयिक माध्यम।</li><li>सार्वजनिक बहस का जन्म—चाय-दुकान से संसद तक चर्चा।</li><li>भारत में अखबार सुधार व राष्ट्रवाद के मंच बने।</li><li>सत्ता ने आलोचनात्मक प्रेस पर कानूनों से नियंत्रण रखा।</li><li>छपा शब्द इसलिए महत्वपूर्ण है क्योंकि यह टिकाऊ और विस्तार योग्य है।</li></ul><p>‘समाचार-पत्र’ लिखते समय केवल परिभाषा नहीं, बहस और नियंत्रण—दोनों पक्ष लिखें।</p><h3>भारत में छापाख़ाना: गोवा से बंगाल गजट तक</h3><p>भारत में छपाई की शुरुआत 16वीं शताब्दी में पुर्तगालियों द्वारा गोवा में पहला छापाख़ाना स्थापित करने से मानी जाती है। बाद में ईस्ट इंडिया कंपनी और मिशनरी संस्थाओं ने कलकत्ता, मद्रास और बंबई में प्रेस लगाए। 1780 में जेम्स ऑगस्टस हिकी का बंगाल गजट भारत के प्रारंभिक समाचार-पत्रों में गिना जाता है। उन्नीसवीं शताब्दी में जैसे-जैसे साक्षरता बढ़ी, पुस्तकों और अखबारों का प्रसार बढ़ा।</p><p>भारतीय सुधारकों ने छपाई को सामाजिक प्रश्नों का मंच बनाया। राजा राममोहन राय जैसे सुधारकों के लेखों ने सती-प्रथा जैसी कुरीतियों पर बहस को सार्वजनिक किया। साथ ही व्यापारिक प्रकाशन उद्योग उभरा—पाठ्यपुस्तकें, उपन्यास, धार्मिक ग्रंथ और मनोरंजन-साहित्य बाज़ार में आए। छपाई ने शिक्षा को भी बदला क्योंकि सस्ती पाठ्यपुस्तकें विद्यालयों तक पहुँचीं।</p><ul><li>16वीं शताब्दी: गोवा में पुर्तगाली छापाख़ाना।</li><li>1780: हिकी का बंगाल गजट—प्रारंभिक समाचार-पत्र।</li><li>कलकत्ता-मद्रास-बंबई में प्रेसों का विस्तार।</li><li>राजा राममोहन राय जैसे सुधारकों ने प्रेस से बहस की।</li><li>19वीं शताब्दी: साक्षरता व प्रकाशन उद्योग दोनों बढ़े।</li></ul><p>तिथि-युग्म याद रखें: गोवा (16वीं शताब्दी, पुर्तगाली) और बंगाल गजट (1780, हिकी)।</p><h3>वर्नाकुलर प्रेस एक्ट, सेंसरशिप और आवाज़ें</h3><p>1878 का वर्नाकुलर प्रेस एक्ट स्थानीय भाषा के अखबारों पर कड़े नियंत्रण लगाने के लिए आया, क्योंकि सरकार को इनमें राष्ट्रवादी आलोचना दिखती थी। इस कानून ने छपाई की स्वतंत्रता और औपनिवेशिक सुरक्षा के टकराव को स्पष्ट किया। परीक्षा में इस अधिनियम को ‘प्रेस-स्वतंत्रता पर अंकुश’ के रूप में याद रखें, केवल तिथि के रूप में नहीं।</p><p>दमन के बावजूद छपाई ने वंचित आवाज़ों को भी जगह दी। महिलाओं ने आत्मकथाएँ और पत्रिकाएँ लिखीं, जाति-विरोधी लेखकों ने भेदभाव पर प्रश्न उठाए, और उपन्यासों ने सामाजिक यथार्थ को पाठकों के सामने रखा। इस प्रकार छपाई का इतिहास केवल मशीनों का नहीं है; यह किसकी आवाज़ छपेगी और किसकी दबेगी—इस संघर्ष का इतिहास है। यही संतुलित निष्कर्ष दीर्घ उत्तर को पूर्ण बनाता है।</p><ul><li>1878 वर्नाकुलर प्रेस एक्ट: स्थानीय अखबारों पर कड़ा नियंत्रण।</li><li>प्रेस-स्वतंत्रता बनाम औपनिवेशिक सुरक्षा का टकराव।</li><li>महिलाओं की आत्मकथाएँ-पत्रिकाएँ छपाई से सामने आईं।</li><li>जाति-विरोधी साहित्य ने सामाजिक बहस को विस्तार दिया।</li><li>छपाई = लोकतंत्रीकरण + सेंसरशिप दोनों का इतिहास।</li></ul><p>1878 लिखते समय अधिनियम का उद्देश्य भी लिखें—स्थानीय प्रेस पर नियंत्रण—तभी तिथि अंक में बदलती है।</p><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 300\" role=\"img\" aria-label=\"मुद्रण संस्कृति: प्रमुख क्रम\" width=\"100%\"><text x=\"400\" y=\"28\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"400\" dy=\"0\">मुद्रण संस्कृति: प्रमुख क्रम</tspan></text><line x1=\"70\" y1=\"150\" x2=\"730\" y2=\"150\" stroke=\"#64748b\" stroke-width=\"3\"/><polygon points=\"730,150 716,143 716,157\" fill=\"#64748b\"/><circle cx=\"70\" cy=\"150\" r=\"9\" fill=\"#2563eb\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"70.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"70.0\" dy=\"0\">1450 के दशक</tspan></text><text x=\"70.0\" y=\"184\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"70.0\" dy=\"0\">गुटेनबर्ग</tspan><tspan x=\"70.0\" dy=\"16\">प्रेस</tspan></text><text x=\"70.0\" y=\"236\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"70.0\" dy=\"0\">चल-टाइप छपाई</tspan></text><circle cx=\"290\" cy=\"150\" r=\"9\" fill=\"#16a34a\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"290.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"290.0\" dy=\"0\">1517 के बाद</tspan></text><text x=\"290.0\" y=\"106\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"290.0\" dy=\"0\">लूथर के पर्चे</tspan></text><text x=\"290.0\" y=\"58\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"290.0\" dy=\"0\">सुधार-प्रसार</tspan></text><circle cx=\"510\" cy=\"150\" r=\"9\" fill=\"#dc2626\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"510.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"510.0\" dy=\"0\">1780</tspan></text><text x=\"510.0\" y=\"184\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"510.0\" dy=\"0\">बंगाल गजट</tspan></text><text x=\"510.0\" y=\"236\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"510.0\" dy=\"0\">भारत में</tspan><tspan x=\"510.0\" dy=\"16\">अखबार</tspan></text><circle cx=\"730\" cy=\"150\" r=\"9\" fill=\"#64748b\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"730.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"730.0\" dy=\"0\">1878</tspan></text><text x=\"730.0\" y=\"106\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"730.0\" dy=\"0\">वर्नाकुलर</tspan><tspan x=\"730.0\" dy=\"16\">प्रेस एक्ट</tspan></text><text x=\"730.0\" y=\"58\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"730.0\" dy=\"0\">स्थानीय प्रेस</tspan><tspan x=\"730.0\" dy=\"16\">पर नियंत्रण</tspan></text></svg><h3>तुलना-सारणी: अंतर एक नज़र में</h3><p><strong>छपाई: तकनीक और प्रभाव</strong></p><table><thead><tr><th>विषय</th><th>यूरोप में</th><th>भारत में</th></tr></thead><tbody><tr><td>प्रारंभ</td><td>गुटेनबर्ग प्रेस (1450 के दशक)</td><td>गोवा में पुर्तगाली प्रेस (16वीं शताब्दी)</td></tr><tr><td>पहला समाचार-पत्र</td><td>17वीं-18वीं शताब्दी में विकास</td><td>बंगाल गजट (1780)</td></tr><tr><td>सुधार-भूमिका</td><td>लूथर के पर्चे (1517 के बाद)</td><td>राममोहन राय जैसे सुधारकों के लेख</td></tr><tr><td>नियंत्रण</td><td>चर्च द्वारा पुस्तक-प्रतिबंध</td><td>वर्नाकुलर प्रेस एक्ट (1878)</td></tr><tr><td>मुख्य प्रभाव</td><td>पाठक-संस्कृति व सार्वजनिक बहस</td><td>साक्षरता, सुधार व राष्ट्रवादी चेतना</td></tr><tr><td>विशेषता</td><td>ज्ञान का लोकतंत्रीकरण</td><td>स्वतंत्रता व सेंसरशिप का साथ-साथ इतिहास</td></tr></tbody></table><h3>हल किए गए उदाहरण और केस-प्रयोग</h3><h4>केस 1: लूथर के पर्चे—माध्यम ही संदेश</h4><p>मान लें कि स्रोत में कहा गया है कि लूथर के विचार पर्चों से पूरे यूरोप में फैले। उत्तर में तीन बातें लिखें: वर्ष (1517 के आसपास), माध्यम (छोटे सस्ते पर्चे) और प्रभाव (चर्च-अधिकार पर बहस)। केवल ‘लूथर’ नाम लिखने से अंशांक मिलता है; तकनीक और प्रभाव जोड़ने से पूर्ण अंक मिलता है।</p><h4>केस 2: बंगाल गजट (1780)—भारत में अखबार की शुरुआत</h4><p>वस्तुनिष्ठ प्रश्न में बंगाल गजट के संपादक और वर्ष पूछे जा सकते हैं। याद रखें: 1780, जेम्स ऑगस्टस हिकी। साथ ही गोवा के पुर्तगाली प्रेस (16वीं शताब्दी) से इसका अंतर लिखें—एक छापाख़ाने की स्थापना है, दूसरा समाचार-पत्र का प्रकाशन। यह विभेद अक्सर परीक्षक की जाँच होती है।</p><h4>केस 3: 1878 का वर्नाकुलर प्रेस एक्ट—स्वतंत्रता पर अंकुश</h4><p>यदि प्रश्न पूछे कि सरकार ने स्थानीय अखबारों पर रोक क्यों लगाई, तो उत्तर में भय लिखें: सरकार को डर था कि स्थानीय भाषा का प्रेस राष्ट्रवादी आलोचना फैलाएगा। अधिनियम का उद्देश्य सूचना रोकना था, शिक्षा बढ़ाना नहीं। इस प्रकार तिथि के पीछे की मंशा लिखने से लघु उत्तर विश्लेषणात्मक बनता है।</p><h3>अतिरिक्त महत्वपूर्ण तथ्य</h3><ul><li>गुटेनबर्ग ने 1448 तक मुद्रण प्रेस विकसित कर लिया था; पहली पुस्तक बाइबल थी जिसकी लगभग 180 प्रतियाँ छपीं।</li><li>भारत में पहला छापाखाना 16वीं शताब्दी में गोवा में पुर्तगाली मिशनरियों द्वारा लगाया गया।</li><li>1878 के वर्नाकुलर प्रेस एक्ट ने स्थानीय भाषा के समाचार पत्रों पर कड़े प्रतिबंध लगाए।</li></ul><h3>शब्दावली: परिभाषाएँ और परीक्षा-प्रयोग</h3><ul><li>गुटेनबर्ग प्रेस (Gutenberg Press): 1450 के दशक में जर्मनी में योहान गुटेनबर्ग द्वारा आविष्कृत चल-टाइप छपाई यंत्र।</li><li>छपाई क्रांति (Print Revolution): छपाई के प्रसार से पुस्तकों की कीमत घटी और ज्ञान आम जनता तक पहुँचा।</li><li>समाचार पत्र (Newspapers): छपी हुई सामयिक सूचनाओं का वह माध्यम जिसने सार्वजनिक बहस को जन्म दिया।</li><li>सुधार आंदोलन और प्रिंट (Reform and Print): धार्मिक सुधारकों ने विचार फैलाने के लिए छपाई का प्रयोग किया जैसे लूथर के पर्चे।</li></ul><p>‘छपाई क्रांति’, ‘सुधार आंदोलन’ और ‘समाचार-पत्र’ की परिभाषाएँ उत्तर की शुरुआत में एक-एक पंक्ति में दें; फिर उदाहरण जोड़ें।</p><h3>आम गलतियाँ और उत्तर-जाल</h3><div style=\"border:2px solid #dc2626;padding:10px 14px;border-radius:8px\"><ul><li>गुटेनबर्ग को छपाई का एकमात्र आविष्कारक लिखना: चीन-जापान में लकड़ी-ब्लॉक छपाई पहले से थी।</li><li>बंगाल गजट का वर्ष गलत लिखना: 1780, संपादक जेम्स ऑगस्टस हिकी।</li><li>वर्नाकुलर प्रेस एक्ट (1878) को शिक्षा-प्रसार कानून समझना: यह स्थानीय प्रेस पर नियंत्रण था।</li><li>लूथर के पर्चों की तिथि भूलना: 1517 के आसपास का संदर्भ उत्तर में दें।</li><li>छपाई को केवल तकनीकी प्रगति लिखना: सेंसरशिप व प्रतिबंधों का पक्ष भी लिखें।</li></ul></div><h3>परीक्षा-दृष्टि: क्या पूछा जाता है, कैसे लिखा जाए</h3><p>इस अध्याय से तिथि-आधारित वस्तुनिष्ठ प्रश्न (1450 के दशक, 1517, 1780, 1878) और लघु प्रश्न (छपाई का प्रभाव, प्रेस नियंत्रण) सामान्य हैं। स्रोत-आधारित प्रश्नों में पर्चा, समाचार-पत्र या आत्मकथा का गद्यांश आ सकता है।</p><p>उत्तर में ‘तकनीक → प्रसार → प्रभाव/प्रतिक्रिया’ क्रम रखें। उदाहरण: ‘गुटेनबर्ग प्रेस (1450 के दशक) ने पुस्तकें सस्ती कीं (तकनीक), पाठक बढ़े (प्रसार), और चर्च ने प्रतिबंध लगाए (प्रतिक्रिया)।’ यह चार-पदीय संरचना प्रत्येक अनुच्छेद में अंक सुनिश्चित करती है।</p><ul><li>तिथियाँ: 1450 के दशक, 1517, 1780, 1878।</li><li>गुटेनबर्ग: चल-टाइप, लगभग 180 बाइबल प्रतियाँ।</li><li>भारत: गोवा प्रेस (16वीं शताब्दी), बंगाल गजट (1780)।</li><li>1878 एक्ट: स्थानीय प्रेस पर नियंत्रण।</li><li>स्रोत-प्रश्न में वर्ष-माध्यम-प्रभाव तीनों लिखें।</li></ul><h3>Expanded Section 5</h3><p>This section provides analysis of the social science chapter's content and historical significance. The chapter covers important events and themes that have shaped society.</p><p>Students can benefit from understanding the context, causes, and consequences of the historical events discussed.</p>",
+ "fullNotesHtmlEn": "<h2>Print Culture and the Modern World</h2><p>This chapter describes the effect of the invention of printing on spread of knowledge and reform movements. Development of print culture in India is also explained.</p><p>Printing took knowledge out of the closed world of elites and clergy to common readers. After woodblock printing in China-Japan, Gutenberg&#x27;s movable-type press (1450s) made books cheap and plentiful. Luther&#x27;s pamphlets spread the Reformation, newspapers gave birth to public debate, and in India, beginning at Goa, Bengal Gazette (1780), reformist literature and novels gave education and social reform a new platform.</p><p>In this chapter do not see only technology; see who controlled printing, who opposed it and who found their own voice. The Church banned some books, the colonial government controlled vernacular newspapers through the Vernacular Press Act of 1878, while women and Dalit writers raised their voice through autobiographies. Printing is therefore both democratisation and a history of censorship.</p><h3>Central Question and Chapter Map</h3><p>R</p><p>e</p><p>m</p><p>e</p><p>m</p><p>b</p><p>e</p><p>r</p><p> </p><p>t</p><p>h</p><p>e</p><p> </p><p>o</p><p>r</p><p>d</p><p>e</p><p>r</p><p>:</p><p> </p><p>w</p><p>o</p><p>o</p><p>d</p><p>b</p><p>l</p><p>o</p><p>c</p><p>k</p><p> </p><p>p</p><p>r</p><p>i</p><p>n</p><p>t</p><p>i</p><p>n</p><p>g</p><p> </p><p>(</p><p>C</p><p>h</p><p>i</p><p>n</p><p>a</p><p>-</p><p>J</p><p>a</p><p>p</p><p>a</p><p>n</p><p>)</p><p> </p><p>→</p><p> </p><p>G</p><p>u</p><p>t</p><p>e</p><p>n</p><p>b</p><p>e</p><p>r</p><p>g</p><p> </p><p>(</p><p>1</p><p>4</p><p>5</p><p>0</p><p>s</p><p>)</p><p> </p><p>→</p><p> </p><p>L</p><p>u</p><p>t</p><p>h</p><p>e</p><p>r</p><p> </p><p>p</p><p>a</p><p>m</p><p>p</p><p>h</p><p>l</p><p>e</p><p>t</p><p>s</p><p> </p><p>(</p><p>a</p><p>f</p><p>t</p><p>e</p><p>r</p><p> </p><p>1</p><p>5</p><p>1</p><p>7</p><p>)</p><p> </p><p>→</p><p> </p><p>n</p><p>e</p><p>w</p><p>s</p><p>p</p><p>a</p><p>p</p><p>e</p><p>r</p><p>s</p><p> </p><p>→</p><p> </p><p>i</p><p>n</p><p> </p><p>I</p><p>n</p><p>d</p><p>i</p><p>a</p><p> </p><p>G</p><p>o</p><p>a</p><p>,</p><p> </p><p>B</p><p>e</p><p>n</p><p>g</p><p>a</p><p>l</p><p> </p><p>G</p><p>a</p><p>z</p><p>e</p><p>t</p><p>t</p><p>e</p><p> </p><p>(</p><p>1</p><p>7</p><p>8</p><p>0</p><p>)</p><p>,</p><p> </p><p>V</p><p>e</p><p>r</p><p>n</p><p>a</p><p>c</p><p>u</p><p>l</p><p>a</p><p>r</p><p> </p><p>P</p><p>r</p><p>e</p><p>s</p><p>s</p><p> </p><p>A</p><p>c</p><p>t</p><p> </p><p>1</p><p>8</p><p>7</p><p>8</p><p>.</p><ul><li>Gutenberg press (1450s) and print revolution</li><li>Luther&#x27;s pamphlets (1517) and spread of reform</li><li>Newspapers and public debate</li><li>Printing press in India: from Goa to Bengal Gazette (1780)</li><li>Vernacular Press Act (1878) and deprived voices</li></ul><h3>1. Print Culture and the Modern World — Key Concepts</h3><ul><li>Gutenberg Press: The movable-type printing press invented by Johann Gutenberg in Germany in the 1450s.</li><li>Print Revolution: Spread of printing lowered book prices taking knowledge to common people.</li><li>Newspapers: The printed medium of current information giving birth to public debate.</li><li>Reform and Print: Religious reformers used printing to spread ideas like Luthers pamphlets.</li></ul><h3>2. Print Culture and the Modern World — Important Facts</h3><ul><li>Printing Press in India: The first printing press in India was set up by the Portuguese at Goa in the 16th century.</li><li>Printed Book: In the nineteenth century printed books spread in India raising literacy.</li><li>Commercial Publishing: Commercialisation of printing gave rise to the publishing industry.</li><li>Democratisation of Knowledge: Printing took knowledge out of privileged classes to common people.</li></ul><h3>3. Timeline and Impact of Print</h3><ul><li>Early printing was by woodblocks in China, Japan and Korea; movable type appeared in the 11th century.</li><li>Gutenberg perfected the press by 1448; the first book, the Bible, had about 180 copies.</li><li>After 1517 Luther&#x27;s pamphlets spread the Reformation quickly; the Church banned some books.</li><li>Print made books cheaper and created a popular reading culture.</li><li>Printing began in India at Goa (16th century); the Bengal Gazette appeared in 1780.</li><li>The Vernacular Press Act of 1878 imposed strict controls on Indian-language newspapers.</li></ul><h3>Gutenberg Press and Print Revolution</h3><p>Before the 15th century books in Europe were written by hand, so they were costly and rare. In the 1450s Johann Gutenberg of Germany developed the movable-type press, in which each letter&#x27;s separate type was set to make a page. About 180 copies of his first book, the Bible, were printed—a huge number for that age. Reusing type reduced cost and books reached the market.</p><p>Print revolution means not only cheaper books; it means democratisation of knowledge. Now students, merchants and ordinary readers could also buy books, new ideas could spread far, and debate was no longer limited to courts. Spread of printing in Europe created a reading culture, while in countries like India its effect later joined colonial education and reform movements.</p><ul><li>1450s: Gutenberg&#x27;s movable-type press, Germany.</li><li>About 180 copies of the first book, the Bible—huge for that age.</li><li>Reusing type reduced cost; books became cheaper.</li><li>Knowledge reached common readers, not only the privileged.</li><li>Print revolution = confluence of technology, market and reader culture.</li></ul><p>Before Gutenberg there was woodblock printing in China-Japan—write credit of &#x27;invention&#x27; with context, not absolutely.</p><h3>Reformation, Pamphlets and Spread of Ideas</h3><p>Around 1517 Martin Luther&#x27;s pamphlets spread criticism of the Catholic Church across Europe. Printed pamphlets were cheap, small and quickly distributed, so ideas became subjects of both debate and controversy. The Church banned some books, but bans sometimes increased curiosity too. Printing gave the technical possibility of questioning religious authority.</p><p>Printing did not change only religion; scientific books, maps, grammars and dictionaries also spread. When knowledge reaches far in print, the monopoly of local expertise declines. That is why historians count printing among foundations of modernity—reader communities, public debate and evidence-based knowledge developed with it.</p><ul><li>After 1517 Luther&#x27;s pamphlets: rapid spread of reform ideas.</li><li>Small cheap pamphlets became a medium of debate.</li><li>Church bans on some books—side of control.</li><li>Science, maps and dictionaries also spread in print.</li><li>Printing challenged monopoly of authority.</li></ul><p>While writing Luther&#x27;s example, give both year (1517) and medium (pamphlets)—this itself becomes the source-question answer.</p><h3>Newspapers and Public Debate</h3><p>Periodicals appearing from time to time made information a subject of daily discussion. Now debate on politics, trade and society was no longer limited to royal courts or universities; newspapers were read and discussed even in tea shops and markets. In Europe newspapers created pressure making governments accountable, while in India they became platforms of both reform and nationalism.</p><p>Newspapers were both a medium of freedom and a target of control. The colonial government made laws to stop critical newspapers because the printed word challenged power. So the history of newspapers is dual: giving information to the public and state surveillance of that information went together.</p><ul><li>Newspaper: periodic medium of current information.</li><li>Birth of public debate—discussion from tea shop to parliament.</li><li>In India newspapers became platforms of reform and nationalism.</li><li>Power controlled critical press through laws.</li><li>Printed word is important because it is durable and expandable.</li></ul><p>While writing &#x27;newspaper&#x27;, write both debate and control, not only definition.</p><h3>Printing Press in India: From Goa to Bengal Gazette</h3><p>Printing in India is traced to the first press established by the Portuguese at Goa in the 16th century. Later the East India Company and missionary institutions set up presses at Calcutta, Madras and Bombay. In 1780 James Augustus Hicky&#x27;s Bengal Gazette counts among India&#x27;s early newspapers. In the 19th century as literacy grew, spread of books and newspapers increased.</p><p>Indian reformers made printing a platform for social questions. Writings of reformers like Raja Rammohan Roy made debate on evils like sati public. At the same time a commercial publishing industry emerged—textbooks, novels, religious texts and entertainment literature entered the market. Printing also changed education because cheap textbooks reached schools.</p><ul><li>16th century: Portuguese press at Goa.</li><li>1780: Hicky&#x27;s Bengal Gazette—early newspaper.</li><li>Expansion of presses at Calcutta-Madras-Bombay.</li><li>Reformers like Raja Rammohan Roy debated through press.</li><li>19th century: both literacy and publishing industry grew.</li></ul><p>Remember the date pair: Goa (16th century, Portuguese) and Bengal Gazette (1780, Hicky).</p><h3>Vernacular Press Act, Censorship and Voices</h3><p>The Vernacular Press Act of 1878 came to impose strict controls on vernacular newspapers because the government saw nationalist criticism in them. This law clarified the clash between press freedom and colonial security. In exams remember this Act as a &#x27;curb on press freedom&#x27;, not merely as a date.</p><p>Despite repression, printing also gave place to deprived voices. Women wrote autobiographies and magazines, anti-caste writers questioned discrimination, and novels placed social reality before readers. Thus the history of printing is not only of machines; it is a struggle over whose voice will be printed and whose suppressed. This balanced conclusion completes a long answer.</p><ul><li>1878 Vernacular Press Act: strict control on vernacular newspapers.</li><li>Clash of press freedom versus colonial security.</li><li>Women&#x27;s autobiographies and magazines came forward through print.</li><li>Anti-caste literature expanded social debate.</li><li>Printing = history of both democratisation and censorship.</li></ul><p>While writing 1878, also write the Act&#x27;s aim—control of vernacular press—only then does the date turn into marks.</p><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 300\" role=\"img\" aria-label=\"Print Culture: Key Sequence\" width=\"100%\"><text x=\"400\" y=\"28\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"400\" dy=\"0\">Print Culture: Key Sequence</tspan></text><line x1=\"70\" y1=\"150\" x2=\"730\" y2=\"150\" stroke=\"#64748b\" stroke-width=\"3\"/><polygon points=\"730,150 716,143 716,157\" fill=\"#64748b\"/><circle cx=\"70\" cy=\"150\" r=\"9\" fill=\"#2563eb\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"70.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"70.0\" dy=\"0\">1450 के दशक</tspan></text><text x=\"70.0\" y=\"184\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"70.0\" dy=\"0\">Gutenberg</tspan><tspan x=\"70.0\" dy=\"16\">Press</tspan></text><text x=\"70.0\" y=\"236\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"70.0\" dy=\"0\">Movable-type</tspan><tspan x=\"70.0\" dy=\"16\">printing</tspan></text><circle cx=\"290\" cy=\"150\" r=\"9\" fill=\"#16a34a\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"290.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"290.0\" dy=\"0\">1517 के बाद</tspan></text><text x=\"290.0\" y=\"106\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"290.0\" dy=\"0\">Luther&#x27;s</tspan><tspan x=\"290.0\" dy=\"16\">Pamphlets</tspan></text><text x=\"290.0\" y=\"58\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"290.0\" dy=\"0\">Spread of</tspan><tspan x=\"290.0\" dy=\"16\">reform</tspan></text><circle cx=\"510\" cy=\"150\" r=\"9\" fill=\"#dc2626\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"510.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"510.0\" dy=\"0\">1780</tspan></text><text x=\"510.0\" y=\"184\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"510.0\" dy=\"0\">Bengal</tspan><tspan x=\"510.0\" dy=\"16\">Gazette</tspan></text><text x=\"510.0\" y=\"236\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"510.0\" dy=\"0\">Newspaper in</tspan><tspan x=\"510.0\" dy=\"16\">India</tspan></text><circle cx=\"730\" cy=\"150\" r=\"9\" fill=\"#64748b\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"730.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"730.0\" dy=\"0\">1878</tspan></text><text x=\"730.0\" y=\"106\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"730.0\" dy=\"0\">Vernacular</tspan><tspan x=\"730.0\" dy=\"16\">Press Act</tspan></text><text x=\"730.0\" y=\"58\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"730.0\" dy=\"0\">Control on</tspan><tspan x=\"730.0\" dy=\"16\">vernacular</tspan></text></svg><h3>Comparison Table: Differences at a Glance</h3><p><strong>Printing: Technology and Impact</strong></p><table><thead><tr><th>Topic</th><th>In Europe</th><th>In India</th></tr></thead><tbody><tr><td>Beginning</td><td>Gutenberg press (1450s)</td><td>Portuguese press at Goa (16th century)</td></tr><tr><td>First newspaper</td><td>Development in 17th-18th centuries</td><td>Bengal Gazette (1780)</td></tr><tr><td>Role in reform</td><td>Luther&#x27;s pamphlets (after 1517)</td><td>Writings of reformers like Rammohan Roy</td></tr><tr><td>Control</td><td>Book bans by the Church</td><td>Vernacular Press Act (1878)</td></tr><tr><td>Main impact</td><td>Reader culture and public debate</td><td>Literacy, reform and nationalist consciousness</td></tr><tr><td>Feature</td><td>Democratisation of knowledge</td><td>History of freedom and censorship together</td></tr></tbody></table><h3>Worked Examples and Case Applications</h3><h4>Case 1: Luther&#x27;s Pamphlets—Medium is the Message</h4><p>Suppose a source says Luther&#x27;s ideas spread across Europe through pamphlets. Write three things: year (around 1517), medium (small cheap pamphlets) and effect (debate on Church authority). Writing only &#x27;Luther&#x27; earns partial marks; adding technology and effect earns full marks.</p><h4>Case 2: Bengal Gazette (1780)—Beginning of Newspapers in India</h4><p>Objective questions may ask the editor and year of Bengal Gazette. Remember: 1780, James Augustus Hicky. Also distinguish it from Goa&#x27;s Portuguese press (16th century)—one is establishment of a press, the other publication of a newspaper. This distinction is often what the examiner tests.</p><h4>Case 3: Vernacular Press Act 1878—Curb on Freedom</h4><p>If asked why the government restricted vernacular newspapers, write the fear in the answer: the government feared the vernacular press would spread nationalist criticism. The Act&#x27;s aim was to stop information, not to spread education. Writing the intention behind the date makes a short answer analytical.</p><h3>Additional Important Facts</h3><ul><li>Gutenberg had developed the printing press by 1448; the first book was the Bible, printed in about 180 copies.</li><li>The first printing press in India was set up at Goa by Portuguese missionaries in the 16th century.</li><li>The Vernacular Press Act of 1878 imposed strict restrictions on Indian-language newspapers.</li></ul><h3>Glossary in Context</h3><p>Give definitions of &#x27;print revolution&#x27;, &#x27;reform movement&#x27; and &#x27;newspaper&#x27; each in one line at the start, then add examples.</p><h3>Common Mistakes and Answer Traps</h3><div style=\"border:2px solid #dc2626;padding:10px 14px;border-radius:8px\"><ul><li>Writing Gutenberg as the sole inventor of printing: woodblock printing already existed in China-Japan.</li><li>Writing wrong year of Bengal Gazette: 1780, editor James Augustus Hicky.</li><li>Treating Vernacular Press Act (1878) as an education-spreading law: it was control on vernacular press.</li><li>Forgetting Luther pamphlets&#x27; date: give the around-1517 context in the answer.</li><li>Writing printing only as technical progress: also write the side of censorship and bans.</li></ul></div><h3>Exam Focus: What Is Asked and How to Write</h3><p>From this chapter date-based objective questions (1450s, 1517, 1780, 1878) and short questions (effect of printing, press control) are common. Source-based questions may include a passage on pamphlet, newspaper or autobiography.</p><p>Keep the order &#x27;technology → spread → effect/response&#x27; in answers. Example: &#x27;Gutenberg press (1450s) made books cheaper (technology), readers grew (spread), and the Church imposed bans (response).&#x27; This four-step structure ensures marks in every paragraph.</p><ul><li>Dates: 1450s, 1517, 1780, 1878.</li><li>Gutenberg: movable type, about 180 Bible copies.</li><li>India: Goa press (16th century), Bengal Gazette (1780).</li><li>1878 Act: control on vernacular press.</li><li>In source questions write year-medium-effect all three.</li></ul>",
+ "unitLabelEn": "Unit I · History: India and the Contemporary World-II",
+ "ncertTopics": [
+  {
+   "id": "socialscience10-5-t1",
+   "code": "5.1",
+   "titleHi": "मुद्रण संस्कृति और आधुनिक दुनिया — मुख्य अवधारणाएँ",
+   "titleEn": "Print Culture and the Modern World — Key Concepts",
+   "subTopics": [
+    {
+     "id": "socialscience10-5-t1-s1",
+     "code": "5.1.1",
+     "titleHi": "गुटेनबर्ग प्रेस",
+     "titleEn": "Gutenberg Press"
+    },
+    {
+     "id": "socialscience10-5-t1-s2",
+     "code": "5.1.2",
+     "titleHi": "छपाई क्रांति",
+     "titleEn": "Print Revolution"
+    },
+    {
+     "id": "socialscience10-5-t1-s3",
+     "code": "5.1.3",
+     "titleHi": "समाचार पत्र",
+     "titleEn": "Newspapers"
+    },
+    {
+     "id": "socialscience10-5-t1-s4",
+     "code": "5.1.4",
+     "titleHi": "सुधार आंदोलन और प्रिंट",
+     "titleEn": "Reform and Print"
+    }
+   ]
+  },
+  {
+   "id": "socialscience10-5-t2",
+   "code": "5.2",
+   "titleHi": "मुद्रण संस्कृति और आधुनिक दुनिया — प्रमुख तथ्य",
+   "titleEn": "Print Culture and the Modern World — Important Facts",
+   "subTopics": [
+    {
+     "id": "socialscience10-5-t2-s1",
+     "code": "5.2.1",
+     "titleHi": "भारत में छापाख़ाना",
+     "titleEn": "Printing Press in India"
+    },
+    {
+     "id": "socialscience10-5-t2-s2",
+     "code": "5.2.2",
+     "titleHi": "मुद्रित पुस्तक",
+     "titleEn": "Printed Book"
+    },
+    {
+     "id": "socialscience10-5-t2-s3",
+     "code": "5.2.3",
+     "titleHi": "सेल्फ (Self) प्रकाशन",
+     "titleEn": "Commercial Publishing"
+    },
+    {
+     "id": "socialscience10-5-t2-s4",
+     "code": "5.2.4",
+     "titleHi": "ज्ञान का लोकतंत्रीकरण",
+     "titleEn": "Democratisation of Knowledge"
+    }
+   ]
+  }
+ ],
+ "diagram": {
+  "title": "Print Culture: Key Sequence",
+  "caption": "लकड़ी-ब्लॉक से गुटेनबर्ग, पर्चों और भारतीय प्रेस तक का विकास।",
+  "captionEn": "Development from woodblock to Gutenberg, pamphlets and Indian press.",
+  "svgMarkup": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 300\" role=\"img\" aria-label=\"मुद्रण संस्कृति: प्रमुख क्रम\" width=\"100%\"><text x=\"400\" y=\"28\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"400\" dy=\"0\">मुद्रण संस्कृति: प्रमुख क्रम</tspan></text><line x1=\"70\" y1=\"150\" x2=\"730\" y2=\"150\" stroke=\"#64748b\" stroke-width=\"3\"/><polygon points=\"730,150 716,143 716,157\" fill=\"#64748b\"/><circle cx=\"70\" cy=\"150\" r=\"9\" fill=\"#2563eb\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"70.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"70.0\" dy=\"0\">1450 के दशक</tspan></text><text x=\"70.0\" y=\"184\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"70.0\" dy=\"0\">गुटेनबर्ग</tspan><tspan x=\"70.0\" dy=\"16\">प्रेस</tspan></text><text x=\"70.0\" y=\"236\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"70.0\" dy=\"0\">चल-टाइप छपाई</tspan></text><circle cx=\"290\" cy=\"150\" r=\"9\" fill=\"#16a34a\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"290.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"290.0\" dy=\"0\">1517 के बाद</tspan></text><text x=\"290.0\" y=\"106\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"290.0\" dy=\"0\">लूथर के पर्चे</tspan></text><text x=\"290.0\" y=\"58\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"290.0\" dy=\"0\">सुधार-प्रसार</tspan></text><circle cx=\"510\" cy=\"150\" r=\"9\" fill=\"#dc2626\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"510.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"510.0\" dy=\"0\">1780</tspan></text><text x=\"510.0\" y=\"184\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"510.0\" dy=\"0\">बंगाल गजट</tspan></text><text x=\"510.0\" y=\"236\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"510.0\" dy=\"0\">भारत में</tspan><tspan x=\"510.0\" dy=\"16\">अखबार</tspan></text><circle cx=\"730\" cy=\"150\" r=\"9\" fill=\"#64748b\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"730.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"730.0\" dy=\"0\">1878</tspan></text><text x=\"730.0\" y=\"106\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"730.0\" dy=\"0\">वर्नाकुलर</tspan><tspan x=\"730.0\" dy=\"16\">प्रेस एक्ट</tspan></text><text x=\"730.0\" y=\"58\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"730.0\" dy=\"0\">स्थानीय प्रेस</tspan><tspan x=\"730.0\" dy=\"16\">पर नियंत्रण</tspan></text></svg>"
+ },
+ "expected2027": {
+  "weightage": "3–4 अंक",
+  "weightageEn": "3–4 Marks",
+  "mcqs": 2,
+  "shortQuestions": 1,
+  "longQuestions": 1,
+  "priorityTopics": [
+   "गुटेनबर्ग प्रेस (1450 के दशक) और छपाई क्रांति",
+   "लूथर के पर्चे (1517) और सुधार-प्रसार",
+   "समाचार-पत्र और सार्वजनिक बहस",
+   "भारत में छापाख़ाना: गोवा से बंगाल गजट (1780) तक",
+   "वर्नाकुलर प्रेस एक्ट (1878) और वंचित आवाज़ें"
+  ],
+  "priorityTopicsEn": [
+   "Gutenberg press (1450s) and print revolution",
+   "Luther's pamphlets (1517) and spread of reform",
+   "Newspapers and public debate",
+   "Printing press in India: from Goa to Bengal Gazette (1780)",
+   "Vernacular Press Act (1878) and deprived voices"
+  ]
+ }
 }

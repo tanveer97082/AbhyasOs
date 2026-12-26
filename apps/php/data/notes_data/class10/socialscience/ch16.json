@@ -1,1031 +1,1113 @@
 {
-  "id": 16,
-  "unitId": "sst10-u3",
-  "unitLabel": "इकाई III · राजनीति विज्ञान: लोकतांत्रिक राजनीति-II",
-  "titleHindi": "राजनीतिक दल",
-  "titleEnglish": "Political Parties",
-  "bsebMarksRange": "4 अंक",
-  "overview": "इस अध्याय में राजनीतिक दलों के कार्य, प्रकार और लोकतंत्र में उनकी आवश्यकता का वर्णन है। राष्ट्रीय और क्षेत्रीय दलों की मान्यता का आधार भी बताया गया है।",
-  "overviewEn": "This chapter describes the functions, types and necessity of political parties in democracy. The basis of recognition of national and regional parties is also explained.",
-  "keyPointGroups": [
-    {
-      "heading": "1. राजनीतिक दल — मुख्य अवधारणाएँ",
-      "points": [
-        "राजनीतिक दल: समान विचारधारा वाले नागरिकों का संगठन जो चुनाव लड़कर सरकार बनाने का प्रयास करता है।",
-        "राष्ट्रीय दल: वे दल जिनकी मान्यता पूरे देश में है जैसे भाजपा और कांग्रेस; इन्हें चुनाव आयोग मान्यता देता है।",
-        "क्षेत्रीय दल: किसी राज्य या क्षेत्र तक सीमित प्रभाव रखने वाले दल जैसे राजद और तृणमूल कांग्रेस।",
-        "दल की प्रणाली: देश में दलों की संख्या और प्रतिद्वंद्विता की व्यवस्था; भारत में बहु-दलीय प्रणाली है।"
-      ]
-    },
-    {
-      "heading": "2. राजनीतिक दल — प्रमुख तथ्य",
-      "points": [
-        "चुनाव चिह्न: प्रत्येक मान्यता-प्राप्त दल को चुनाव आयोग द्वारा आवंटित पहचान चिह्न।",
-        "दलों के कार्य: नीति निर्माण, जनमत जुटाना, सरकार बनाना और विपक्ष की भूमिका निभाना दलों के प्रमुख कार्य हैं।",
-        "आंतरिक लोकतंत्र: दल के भीतर निर्णयों में सदस्यों की भागीदारी और नियमित चुनाव की व्यवस्था।",
-        "दल-बदल विरोध कानून: 1985 के 52वें संशोधन द्वारा दल बदलने पर विधायक की सदस्यता समाप्त करने का प्रावधान।"
-      ]
-    },
-    {
-      "heading": "3. राजनीतिक दल: मानदंड एवं सुधार",
-      "points": [
-        "दल के घटक नेता, सक्रिय सदस्य और समर्थक हैं; इसके कार्य चुनाव, नीति-निर्माण, सरकार बनाना और विपक्ष की भूमिका हैं।",
-        "राष्ट्रीय दल के लिए चार राज्यों में 6% मत और 2 लोकसभा सीटें जैसे मानदंड हैं।",
-        "1985 के 52वें संशोधन से दल-बदल विरोधी कानून लागू हुआ; 2003 से दो-तिहाई विलय की छूट शेष है।",
-        "भारत में बहुदलीय प्रणाली है; 1977 के बाद गठबंधन सरकारें आम हुईं।",
-        "दलों की आलोचना: भ्रष्टाचार, वंशवाद, आंतरिक लोकतंत्र का अभाव।",
-        "चुनाव आयोग दलों की मान्यता और चुनाव चिह्न का निर्धारण करता है।"
-      ]
-    }
-  ],
-  "keyPointGroupsEn": [
-    {
-      "heading": "1. Political Parties — Key Concepts",
-      "points": [
-        "Political Party: An organisation of citizens with similar ideology trying to form government by contesting elections.",
-        "National Party: Parties recognised throughout the country like BJP and Congress recognised by the Election Commission.",
-        "Regional Party: Parties with influence limited to a state or region like RJD and Trinamool Congress.",
-        "Party System: The arrangement of number and competition of parties; India has a multi-party system."
-      ]
-    },
-    {
-      "heading": "2. Political Parties — Important Facts",
-      "points": [
-        "Election Symbol: The identification mark allotted to each recognised party by the Election Commission.",
-        "Functions of Parties: Policy-making, mobilising opinion, forming governments and playing opposition are main functions of parties.",
-        "Inner-party Democracy: Participation of members in decisions and regular elections within a party.",
-        "Anti-Defection Law: Provision by the 52nd Amendment of 1985 ending membership of legislators on defection."
-      ]
-    },
-    {
-      "heading": "3. Political Parties: Criteria and Reform",
-      "points": [
-        "A party consists of leaders, active members and followers; its functions include elections, policy-making, government and opposition.",
-        "National party criteria include 6% of votes in four states and 2 Lok Sabha seats.",
-        "The anti-defection law came with the 52nd Amendment in 1985; since 2003 only the two-thirds merger exemption remains.",
-        "India has a multi-party system; coalition governments have been common since 1977.",
-        "Criticism of parties: corruption, dynastic succession, lack of internal democracy.",
-        "The Election Commission determines party recognition and election symbols."
-      ]
-    }
-  ],
-  "definitions": [
-    {
-      "term": "राजनीतिक दल",
-      "englishTerm": "Political Party",
-      "definition": "समान विचारधारा वाले नागरिकों का संगठन जो चुनाव लड़कर सरकार बनाने का प्रयास करता है।"
-    },
-    {
-      "term": "राष्ट्रीय दल",
-      "englishTerm": "National Party",
-      "definition": "वे दल जिनकी मान्यता पूरे देश में है जैसे भाजपा और कांग्रेस; इन्हें चुनाव आयोग मान्यता देता है।"
-    },
-    {
-      "term": "क्षेत्रीय दल",
-      "englishTerm": "Regional Party",
-      "definition": "किसी राज्य या क्षेत्र तक सीमित प्रभाव रखने वाले दल जैसे राजद और तृणमूल कांग्रेस।"
-    },
-    {
-      "term": "दल की प्रणाली",
-      "englishTerm": "Party System",
-      "definition": "देश में दलों की संख्या और प्रतिद्वंद्विता की व्यवस्था; भारत में बहु-दलीय प्रणाली है।"
-    }
-  ],
-  "table": {
-    "title": "राजनीतिक दल — मुख्य पद एवं परिभाषाएँ",
-    "headers": [
-      "पद (Term)",
-      "परिभाषा (Definition)"
-    ],
-    "rows": [
-      [
-        "राजनीतिक दल",
-        "समान विचारधारा वाले नागरिकों का संगठन जो चुनाव लड़कर सरकार बनाने का प्रयास करता है।"
-      ],
-      [
-        "राष्ट्रीय दल",
-        "वे दल जिनकी मान्यता पूरे देश में है जैसे भाजपा और कांग्रेस; इन्हें चुनाव आयोग मान्यता देता है।"
-      ],
-      [
-        "क्षेत्रीय दल",
-        "किसी राज्य या क्षेत्र तक सीमित प्रभाव रखने वाले दल जैसे राजद और तृणमूल कांग्रेस।"
-      ],
-      [
-        "दल की प्रणाली",
-        "देश में दलों की संख्या और प्रतिद्वंद्विता की व्यवस्था; भारत में बहु-दलीय प्रणाली है।"
-      ],
-      [
-        "चुनाव चिह्न",
-        "प्रत्येक मान्यता-प्राप्त दल को चुनाव आयोग द्वारा आवंटित पहचान चिह्न।"
-      ],
-      [
-        "दलों के कार्य",
-        "नीति निर्माण, जनमत जुटाना, सरकार बनाना और विपक्ष की भूमिका निभाना दलों के प्रमुख कार्य हैं।"
-      ],
-      [
-        "आंतरिक लोकतंत्र",
-        "दल के भीतर निर्णयों में सदस्यों की भागीदारी और नियमित चुनाव की व्यवस्था।"
-      ],
-      [
-        "दल-बदल विरोध कानून",
-        "1985 के 52वें संशोधन द्वारा दल बदलने पर विधायक की सदस्यता समाप्त करने का प्रावधान।"
-      ]
-    ]
+ "id": 16,
+ "unitId": "sst10-u3",
+ "unitLabel": "इकाई III · राजनीति विज्ञान: लोकतांत्रिक राजनीति-II",
+ "titleHindi": "राजनीतिक दल",
+ "titleEnglish": "Political Parties",
+ "bsebMarksRange": "4 अंक",
+ "overview": "इस अध्याय में राजनीतिक दलों के कार्य, प्रकार और लोकतंत्र में उनकी आवश्यकता का वर्णन है। राष्ट्रीय और क्षेत्रीय दलों की मान्यता का आधार भी बताया गया है।",
+ "overviewEn": "This chapter describes the functions, types and necessity of political parties in democracy. The basis of recognition of national and regional parties is also explained.",
+ "keyPointGroups": [
+  {
+   "heading": "1. राजनीतिक दल — मुख्य अवधारणाएँ",
+   "points": [
+    "राजनीतिक दल: समान विचारधारा वाले नागरिकों का संगठन जो चुनाव लड़कर सरकार बनाने का प्रयास करता है।",
+    "राष्ट्रीय दल: वे दल जिनकी मान्यता पूरे देश में है जैसे भाजपा और कांग्रेस; इन्हें चुनाव आयोग मान्यता देता है।",
+    "क्षेत्रीय दल: किसी राज्य या क्षेत्र तक सीमित प्रभाव रखने वाले दल जैसे राजद और तृणमूल कांग्रेस।",
+    "दल की प्रणाली: देश में दलों की संख्या और प्रतिद्वंद्विता की व्यवस्था; भारत में बहु-दलीय प्रणाली है।"
+   ]
   },
-  "tableEn": {
-    "title": "Political Parties — Key Terms & Definitions",
-    "headers": [
-      "Term",
-      "Definition"
-    ],
-    "rows": [
-      [
-        "Political Party",
-        "An organisation of citizens with similar ideology trying to form government by contesting elections."
-      ],
-      [
-        "National Party",
-        "Parties recognised throughout the country like BJP and Congress recognised by the Election Commission."
-      ],
-      [
-        "Regional Party",
-        "Parties with influence limited to a state or region like RJD and Trinamool Congress."
-      ],
-      [
-        "Party System",
-        "The arrangement of number and competition of parties; India has a multi-party system."
-      ],
-      [
-        "Election Symbol",
-        "The identification mark allotted to each recognised party by the Election Commission."
-      ],
-      [
-        "Functions of Parties",
-        "Policy-making, mobilising opinion, forming governments and playing opposition are main functions of parties."
-      ],
-      [
-        "Inner-party Democracy",
-        "Participation of members in decisions and regular elections within a party."
-      ],
-      [
-        "Anti-Defection Law",
-        "Provision by the 52nd Amendment of 1985 ending membership of legislators on defection."
-      ]
-    ]
+  {
+   "heading": "2. राजनीतिक दल — प्रमुख तथ्य",
+   "points": [
+    "चुनाव चिह्न: प्रत्येक मान्यता-प्राप्त दल को चुनाव आयोग द्वारा आवंटित पहचान चिह्न।",
+    "दलों के कार्य: नीति निर्माण, जनमत जुटाना, सरकार बनाना और विपक्ष की भूमिका निभाना दलों के प्रमुख कार्य हैं।",
+    "आंतरिक लोकतंत्र: दल के भीतर निर्णयों में सदस्यों की भागीदारी और नियमित चुनाव की व्यवस्था।",
+    "दल-बदल विरोध कानून: 1985 के 52वें संशोधन द्वारा दल बदलने पर विधायक की सदस्यता समाप्त करने का प्रावधान।"
+   ]
   },
-  "importantFacts": [
-    "समान विचारधारा वाले नागरिकों का संगठन जो चुनाव लड़कर सरकार बनाने का प्रयास करता है।",
-    "वे दल जिनकी मान्यता पूरे देश में है जैसे भाजपा और कांग्रेस; इन्हें चुनाव आयोग मान्यता देता है।",
-    "किसी राज्य या क्षेत्र तक सीमित प्रभाव रखने वाले दल जैसे राजद और तृणमूल कांग्रेस।",
-    "देश में दलों की संख्या और प्रतिद्वंद्विता की व्यवस्था; भारत में बहु-दलीय प्रणाली है।",
-    "प्रत्येक मान्यता-प्राप्त दल को चुनाव आयोग द्वारा आवंटित पहचान चिह्न।",
-    "नीति निर्माण, जनमत जुटाना, सरकार बनाना और विपक्ष की भूमिका निभाना दलों के प्रमुख कार्य हैं।",
-    "दल के भीतर निर्णयों में सदस्यों की भागीदारी और नियमित चुनाव की व्यवस्था।",
-    "1985 के 52वें संशोधन द्वारा दल बदलने पर विधायक की सदस्यता समाप्त करने का प्रावधान।",
-    "चुनाव आयोग द्वारा दलों को मान्यता और चुनाव चिह्न दिए जाते हैं।",
-    "दल-बदल विरोधी कानून 1985 के 52वें संशोधन से संविधान की दसवीं अनुसूची में जोड़ा गया।",
-    "भारत में बहुदलीय प्रणाली है जिसमें राष्ट्रीय और क्षेत्रीय दोनों प्रकार के दल सक्रिय हैं।"
-  ],
-  "importantFactsEn": [
-    "An organisation of citizens with similar ideology trying to form government by contesting elections.",
-    "Parties recognised throughout the country like BJP and Congress recognised by the Election Commission.",
-    "Parties with influence limited to a state or region like RJD and Trinamool Congress.",
-    "The arrangement of number and competition of parties; India has a multi-party system.",
-    "The identification mark allotted to each recognised party by the Election Commission.",
-    "Policy-making, mobilising opinion, forming governments and playing opposition are main functions of parties.",
-    "Participation of members in decisions and regular elections within a party.",
-    "Provision by the 52nd Amendment of 1985 ending membership of legislators on defection.",
-    "The Election Commission grants recognition and election symbols to parties.",
-    "The anti-defection law was added to the Tenth Schedule by the 52nd Amendment in 1985.",
-    "India has a multi-party system in which both national and regional parties are active."
-  ],
-  "mcqs": [
-    {
-      "id": "socialscience10-ch16-m1",
-      "chapterId": 16,
-      "chapterTitle": "अध्याय 16",
-      "chapterTitleEn": "Chapter 16",
-      "topicId": "socialscience10-16-t1",
-      "subTopicId": "socialscience10-16-t1-s1",
-      "topicCode": "16.1",
-      "layer": 2,
-      "difficulty": "easy",
-      "source": "ncert",
-      "year": "NCERT",
-      "questionType": "mcq",
-      "question": "निम्नलिखित में से कौन-सा किसी राजनीतिक दल का एक मुख्य हिस्सा (Component) नहीं है?",
-      "questionEn": "Which one of the following is NOT one of the three main components of a political party?",
-      "options": [
-        "नेता (Leaders)",
-        "सक्रिय सदस्य (Active members)",
-        "अनुयायी/समर्थक (Followers)",
-        "निर्वाचन आयुक्त (Election Commissioner)"
-      ],
-      "optionsEn": [
-        "The Leaders",
-        "The Active members",
-        "The Followers",
-        "The Election Commissioner"
-      ],
-      "correctIndex": 3,
-      "explanation": "एक राजनीतिक दल के तीन प्रमुख हिस्से होते हैं—नेता, सक्रिय सदस्य और अनुयायी या समर्थक; निर्वाचन आयुक्त स्वतंत्र संवैधानिक अधिकारी होता है।",
-      "explanationEn": "A political party has three components: the leaders, the active members and the followers. Election Commissioner is an independent constitutional authority."
-    },
-    {
-      "id": "socialscience10-ch16-m2",
-      "chapterId": 16,
-      "chapterTitle": "अध्याय 16",
-      "chapterTitleEn": "Chapter 16",
-      "topicId": "socialscience10-16-t1",
-      "subTopicId": "socialscience10-16-t1-s4",
-      "topicCode": "16.1",
-      "layer": 2,
-      "difficulty": "easy",
-      "source": "ncert",
-      "year": "NCERT",
-      "questionType": "mcq",
-      "question": "संयुक्त राज्य अमेरिका (USA) और ब्रिटेन (UK) में मुख्यतः किस प्रकार की दलीय प्रणाली प्रचलित है?",
-      "questionEn": "Which type of party system is mainly followed in the United States of America and the United Kingdom?",
-      "options": [
-        "दो-दलीय प्रणाली (Two-party system)",
-        "एक-दलीय प्रणाली",
-        "बहु-दलीय प्रणाली",
-        "दल-रहित प्रणाली"
-      ],
-      "optionsEn": [
-        "Two-party system",
-        "One-party system",
-        "Multi-party system",
-        "Partyless system"
-      ],
-      "correctIndex": 0,
-      "explanation": "संयुक्त राज्य अमेरिका और ब्रिटेन दो-दलीय प्रणाली के उदाहरण हैं, जहाँ सत्ता मुख्यतः दो प्रमुख दलों के बीच बदलती रहती है।",
-      "explanationEn": "The United States of America and the United Kingdom are examples of a two-party system where power alternates mainly between two major parties."
-    },
-    {
-      "id": "socialscience10-ch16-m3",
-      "chapterId": 16,
-      "chapterTitle": "अध्याय 16",
-      "chapterTitleEn": "Chapter 16",
-      "topicId": "socialscience10-16-t1",
-      "subTopicId": "socialscience10-16-t1-s2",
-      "topicCode": "16.1",
-      "layer": 2,
-      "difficulty": "easy",
-      "source": "ncert",
-      "year": "NCERT",
-      "questionType": "mcq",
-      "question": "किसी पार्टी को \"राष्ट्रीय दल\" की मान्यता पाने के लिए लोकसभा (या 4 राज्यों की विधानसभा) चुनाव में कम से कम 6% मतों के साथ लोकसभा में कितनी सीटें जीतनी होती हैं?",
-      "questionEn": "To be recognised as a \"National Party\", a party must secure at least 6% votes in Lok Sabha (or 4 State Assemblies) AND win at least how many seats in the Lok Sabha?",
-      "options": [
-        "2 सीटें",
-        "4 सीटें",
-        "6 सीटें",
-        "10 सीटें"
-      ],
-      "optionsEn": [
-        "2 seats",
-        "4 seats",
-        "6 seats",
-        "10 seats"
-      ],
-      "correctIndex": 1,
-      "explanation": "चुनाव आयोग के अनुसार राष्ट्रीय दल के लिए लोकसभा या चार राज्यों के विधानसभा चुनाव में कम से कम 6% वोट तथा लोकसभा की कम से कम 4 सीटें जीतना आवश्यक है।",
-      "explanationEn": "According to ECI norms, a party must win at least 6% of total votes in Lok Sabha or four State Assembly polls AND at least 4 seats in the Lok Sabha."
-    },
-    {
-      "id": "socialscience10-ch16-m4",
-      "chapterId": 16,
-      "chapterTitle": "अध्याय 16",
-      "chapterTitleEn": "Chapter 16",
-      "topicId": "socialscience10-16-t1",
-      "subTopicId": "socialscience10-16-t1-s3",
-      "topicCode": "16.1",
-      "layer": 2,
-      "difficulty": "easy",
-      "source": "ncert",
-      "year": "NCERT",
-      "questionType": "mcq",
-      "question": "किसी पार्टी को अपने राज्य के \"प्रांतीय दल\" (State Party) के रूप में मान्यता मिलने के लिए राज्य विधानसभा चुनाव में कम से कम 6% मतों के साथ कितनी सीटें जीतनी होती हैं?",
-      "questionEn": "To be recognised as a \"State Party\", a party must secure at least 6% votes in a State Legislative Assembly election and win at least how many seats?",
-      "options": [
-        "1 सीट",
-        "4 सीटें",
-        "2 सीटें",
-        "5 सीटें"
-      ],
-      "optionsEn": [
-        "1 seat",
-        "4 seats",
-        "2 seats",
-        "5 seats"
-      ],
-      "correctIndex": 2,
-      "explanation": "जब कोई पार्टी राज्य विधानसभा के चुनाव में पड़े कुल मतों का कम से कम 6% हासिल करती है और कम से कम 2 सीटें जीतती है तो उसे राज्य स्तरीय दल की मान्यता मिलती है।",
-      "explanationEn": "A party that secures at least 6% of total votes in an election to the Legislative Assembly of a State and wins at least 2 seats is recognised as a State party."
-    },
-    {
-      "id": "socialscience10-ch16-m5",
-      "chapterId": 16,
-      "chapterTitle": "अध्याय 16",
-      "chapterTitleEn": "Chapter 16",
-      "topicId": "socialscience10-16-t2",
-      "subTopicId": "socialscience10-16-t2-s4",
-      "topicCode": "16.2",
-      "layer": 2,
-      "difficulty": "vvi",
-      "source": "vvi",
-      "year": "Board Practice",
-      "questionType": "mcq",
-      "question": "विधायिका में निर्वाचित किसी प्रतिनिधि द्वारा अपनी पार्टी छोड़कर दूसरे दल में जाने से रोकने हेतु लागू \"दल-बदल विरोधी कानून\" से क्या परिणाम होता है?",
-      "questionEn": "Under the Anti-Defection Law in India, what happens if an elected MLA or MP changes party allegiance?",
-      "options": [
-        "वह अपनी विधायिका की सीट खो देता है",
-        "उसे स्वतः मंत्री बना दिया जाता है",
-        "उसे केवल चेतावनी दी जाती है",
-        "वह अगले पाँच वर्षों तक दोनों दलों का सदस्य रहता है"
-      ],
-      "optionsEn": [
-        "He or she loses the seat in the legislature",
-        "He or she automatically becomes a minister",
-        "Only a warning is issued",
-        "He or she remains a member of both parties for five years"
-      ],
-      "correctIndex": 0,
-      "explanation": "संविधान संशोधन द्वारा लाए गए दल-बदल विरोधी कानून के तहत यदि कोई विधायक या सांसद दल बदलता है, तो उसे अपनी विधायिका की सीट गंवानी पड़ती है।",
-      "explanationEn": "Under the constitutional amendment (Anti-Defection Law), if any MLA or MP changes parties, he or she loses their seat in the legislature."
-    },
-    {
-      "id": "socialscience10-ch16-m6",
-      "chapterId": 16,
-      "chapterTitle": "अध्याय 16",
-      "chapterTitleEn": "Chapter 16",
-      "topicId": "socialscience10-16-t2",
-      "subTopicId": "socialscience10-16-t2-s1",
-      "topicCode": "16.2",
-      "layer": 2,
-      "difficulty": "medium",
-      "source": "ncert",
-      "year": "NCERT Exemplar",
-      "questionType": "mcq",
-      "question": "राजनीतिक दलों के उम्मीदवारों को अपनी संपत्ति और आपराधिक मामलों का ब्यौरा \"शपथपत्र\" (Affidavit) के रूप में देना किस संस्था के आदेश से अनिवार्य किया गया?",
-      "questionEn": "Which institution passed an order making it mandatory for every election candidate to file an Affidavit disclosing property and pending criminal cases?",
-      "options": [
-        "नीति आयोग",
-        "भारत का सर्वोच्च न्यायालय",
-        "वित्त मंत्रालय",
-        "राज्यसभा सचिवालय"
-      ],
-      "optionsEn": [
-        "NITI Aayog",
-        "Supreme Court of India",
-        "Ministry of Finance",
-        "Rajya Sabha Secretariat"
-      ],
-      "correctIndex": 1,
-      "explanation": "धन और अपराधियों का प्रभाव कम करने के लिए भारत के सर्वोच्च न्यायालय ने हर उम्मीदवार के लिए संपत्ति व आपराधिक मुकदमों का शपथपत्र अनिवार्य किया।",
-      "explanationEn": "The Supreme Court of India passed an order making it mandatory for every candidate contesting elections to file an Affidavit giving property and criminal case details."
-    },
-    {
-      "id": "socialscience10-ch16-m7",
-      "chapterId": 16,
-      "chapterTitle": "अध्याय 16",
-      "chapterTitleEn": "Chapter 16",
-      "topicId": "socialscience10-16-t1",
-      "subTopicId": "socialscience10-16-t1-s2",
-      "topicCode": "16.1",
-      "layer": 2,
-      "difficulty": "medium",
-      "source": "practice",
-      "year": "Board Practice",
-      "questionType": "mcq",
-      "question": "भारतीय जनता पार्टी (BJP) और बहुजन समाज पार्टी (BSP) की स्थापना क्रमशः किन वर्षों में हुई थी?",
-      "questionEn": "In which years were the Bharatiya Janata Party (BJP) and Bahujan Samaj Party (BSP) founded respectively?",
-      "options": [
-        "1885 और 1964",
-        "1964 और 1980",
-        "1980 और 1984",
-        "1975 और 1999"
-      ],
-      "optionsEn": [
-        "1885 and 1964",
-        "1964 and 1980",
-        "1980 and 1984",
-        "1975 and 1999"
-      ],
-      "correctIndex": 2,
-      "explanation": "1951 के भारतीय जनसंघ को पुनर्जीवित कर 1980 में BJP की स्थापना हुई और कांशीराम के नेतृत्व में 1984 में BSP का गठन हुआ।",
-      "explanationEn": "BJP was founded in 1980 reviving the erstwhile Bharatiya Jana Sangh (1951), and BSP was formed in 1984 under Kanshi Ram."
-    },
-    {
-      "id": "socialscience10-ch16-m8",
-      "chapterId": 16,
-      "chapterTitle": "अध्याय 16",
-      "chapterTitleEn": "Chapter 16",
-      "topicId": "socialscience10-16-t1",
-      "subTopicId": "socialscience10-16-t1-s4",
-      "topicCode": "16.1",
-      "layer": 2,
-      "difficulty": "easy",
-      "source": "ncert-exemplar",
-      "year": "NCERT Exemplar",
-      "questionType": "mcq",
-      "question": "चीन में शासन करने वाली एकमात्र अनुमत राजनीतिक पार्टी कौन-सी है?",
-      "questionEn": "Which is the only party allowed to rule in China's one-party system?",
-      "options": [
-        "लेबर पार्टी",
-        "रिपब्लिकन पार्टी",
-        "सोशलिस्ट डेमोक्रेटिक फ्रंट",
-        "कम्युनिस्ट पार्टी (Chinese Communist Party)"
-      ],
-      "optionsEn": [
-        "Labour Party",
-        "Republican Party",
-        "Socialist Democratic Front",
-        "Communist Party"
-      ],
-      "correctIndex": 3,
-      "explanation": "चीन में केवल कम्युनिस्ट पार्टी को ही सरकार बनाने और चलाने की अनुमति है; यह एक-दलीय प्रणाली का उदाहरण है।",
-      "explanationEn": "In China, only the Communist Party is allowed to rule, illustrating a one-party system."
-    },
-    {
-      "id": "socialscience10-ch16-m9",
-      "chapterId": 16,
-      "chapterTitle": "अध्याय 16",
-      "chapterTitleEn": "Chapter 16",
-      "topicId": "socialscience10-16-t1",
-      "subTopicId": "socialscience10-16-t1-s4",
-      "topicCode": "16.1",
-      "layer": 2,
-      "difficulty": "vvi",
-      "source": "vvi",
-      "year": "Board Practice",
-      "questionType": "mcq",
-      "question": "बहुदलीय प्रणाली में जब कई पार्टियाँ चुनाव लड़ने और सत्ता में आने के लिए आपस में हाथ मिलाती हैं, तो उसे क्या कहा जाता है?",
-      "questionEn": "When several parties in a multi-party system join hands for contesting elections and winning power, what is it called?",
-      "options": [
-        "गठबंधन या मोर्चा (Alliance or Front)",
-        "एक-दलीय शासन",
-        "सैन्य परिषद",
-        "शपथपत्र"
-      ],
-      "optionsEn": [
-        "Alliance or Front",
-        "One-party rule",
-        "Military council",
-        "Affidavit"
-      ],
-      "correctIndex": 0,
-      "explanation": "बहु-दलीय व्यवस्था में कई पार्टियाँ चुनाव लड़ने व सत्ता में आने हेतु गठबंधन या मोर्चा बनाती हैं, जैसे भारत में NDA व UPA/INDIA।",
-      "explanationEn": "When multiple parties join hands in a multi-party system to contest elections and win power, it is called an alliance or a front."
-    },
-    {
-      "id": "socialscience10-ch16-m10",
-      "chapterId": 16,
-      "chapterTitle": "अध्याय 16",
-      "chapterTitleEn": "Chapter 16",
-      "topicId": "socialscience10-16-t1",
-      "subTopicId": "socialscience10-16-t1-s1",
-      "topicCode": "16.1",
-      "layer": 2,
-      "difficulty": "medium",
-      "source": "practice",
-      "year": "Board Practice",
-      "questionType": "statement",
-      "question": "राजनीतिक दलों के समक्ष चुनौतियों पर विचार कीजिए:\n1. अधिकांश दलों में सदस्यता की खुली सूची और नियमित आंतरिक चुनाव नहीं होते।\n2. अनेक दलों में शीर्ष पदों पर हमेशा एक ही परिवार के सदस्यों का नियंत्रण (वंशवाद) दिखता है।\nसही कथन चुनिए:",
-      "questionEn": "Consider the challenges before political parties:\n1. Most parties do not keep membership registers or conduct regular internal elections.\n2. Top leadership positions in several parties are controlled by members of one family (dynastic succession).\nChoose the correct option:",
-      "options": [
-        "केवल 1",
-        "केवल 2",
-        "1 और 2 दोनों",
-        "न तो 1, न ही 2"
-      ],
-      "optionsEn": [
-        "Only 1",
-        "Only 2",
-        "Both 1 and 2",
-        "Neither 1 nor 2"
-      ],
-      "correctIndex": 2,
-      "explanation": "आंतरिक लोकतंत्र का अभाव और वंशवाद की चुनौती विश्व भर के राजनीतिक दलों की दो प्रमुख समस्याएँ हैं। दोनों कथन सत्य हैं।",
-      "explanationEn": "Lack of internal democracy and dynastic succession are two major challenges facing political parties globally. Both are true."
-    },
-    {
-      "id": "socialscience10-ch16-m11",
-      "chapterId": 16,
-      "chapterTitle": "अध्याय 16",
-      "chapterTitleEn": "Chapter 16",
-      "topicId": "socialscience10-16-t2",
-      "subTopicId": "socialscience10-16-t2-s2",
-      "topicCode": "16.2",
-      "layer": 2,
-      "difficulty": "hard",
-      "source": "ncert-exemplar",
-      "year": "NCERT Exemplar",
-      "questionType": "statement",
-      "question": "निम्नलिखित में से कौन-सा कार्य राजनीतिक दलों के प्रमुख कार्यों में शामिल नहीं है?",
-      "questionEn": "Which of the following is NOT one of the functions of political parties?",
-      "options": [
-        "चुनाव लड़ना और सरकार बनाना व चलाना",
-        "विपक्षी दल के रूप में सरकार की गलत नीतियों की आलोचना करना",
-        "न्यायाधीशों के निर्णयों को रद्द करके न्यायपालिका पर प्रत्यक्ष नियंत्रण रखना",
-        "जनमत निर्माण करना तथा सरकारी कल्याण योजनाओं तक जनता की पहुँच बनाना"
-      ],
-      "optionsEn": [
-        "Contesting elections and forming/running governments",
-        "Playing the role of opposition by criticising government failures",
-        "Overturning judicial verdicts and exercising direct control over courts",
-        "Shaping public opinion and providing access to government welfare schemes"
-      ],
-      "correctIndex": 2,
-      "explanation": "लोकतंत्र में न्यायपालिका स्वतंत्र होती है; राजनीतिक दल न्यायपालिका के निर्णयों को मनमाने ढंग से नियंत्रित नहीं करते।",
-      "explanationEn": "In a democracy, the judiciary is independent; political parties do not directly control courts or overturn verdicts arbitrarily."
-    },
-    {
-      "id": "socialscience10-ch16-m12",
-      "chapterId": 16,
-      "chapterTitle": "अध्याय 16",
-      "chapterTitleEn": "Chapter 16",
-      "topicId": "socialscience10-16-t1",
-      "subTopicId": "socialscience10-16-t2-s1",
-      "topicCode": "16.1",
-      "layer": 2,
-      "difficulty": "medium",
-      "source": "practice",
-      "year": "Board Practice",
-      "questionType": "statement",
-      "question": "चुनाव आयोग और दल-सुधारों के संदर्भ में कथनों की जाँच कीजिए:\n1. चुनाव आयोग ने सभी दलों के लिए सांगठनिक चुनाव कराना और आयकर रिटर्न भरना अनिवार्य कर दिया है।\n2. सुधार का एक प्रमुख सुझाव यह है कि दल महिलाओं को कम से कम एक-तिहाई (1/3) टिकट दें।\nसही विकल्प चुनिए:",
-      "questionEn": "Examine the statements on party reforms:\n1. The Election Commission passed an order making it necessary for parties to hold organisational elections and file income tax returns.\n2. A key reform suggestion is to make it mandatory for parties to give about one-third of tickets to women candidates.\nSelect the correct option:",
-      "options": [
-        "केवल 1 सही है",
-        "1 और 2 दोनों सही हैं",
-        "केवल 2 सही है",
-        "दोनों गलत हैं"
-      ],
-      "optionsEn": [
-        "Only 1 is correct",
-        "Both 1 and 2 are correct",
-        "Only 2 is correct",
-        "Both are wrong"
-      ],
-      "correctIndex": 1,
-      "explanation": "ECI का सांगठनिक चुनाव व आयकर रिटर्न आदेश लागू हो चुका है, और महिलाओं को ~1/3 टिकट देने का सुझाव प्रमुख सुधार प्रस्तावों में से एक है।",
-      "explanationEn": "The ECI order on organisational elections and tax returns is in force, and 1/3rd party tickets for women is a prominent suggested reform. Both are true."
-    },
-    {
-      "id": "socialscience10-ch16-m13",
-      "chapterId": 16,
-      "chapterTitle": "अध्याय 16",
-      "chapterTitleEn": "Chapter 16",
-      "topicId": "socialscience10-16-t1",
-      "subTopicId": "socialscience10-16-t1-s4",
-      "topicCode": "16.1",
-      "layer": 2,
-      "difficulty": "hard",
-      "source": "vvi",
-      "year": "Board Practice",
-      "questionType": "assertion-reason",
-      "question": "अभिकथन (A): भारत ने किसी योजना के तहत नहीं बल्कि स्वाभाविक रूप से बहुदलीय प्रणाली अपनाई है।\nकारण (R): भारत जैसे विशाल देश में अत्यधिक सामाजिक और भौगोलिक विविधताएँ हैं जिन्हें दो या तीन दलों में नहीं समेटा जा सकता।\nसही विकल्प चुनिए:",
-      "questionEn": "Assertion (A): India naturally evolved a multi-party system rather than choosing it arbitrarily.\nReason (R): Social and geographical diversity in such a large country is not easily absorbed by two or even three parties.\nChoose the correct option:",
-      "options": [
-        "A और R दोनों सत्य हैं किंतु R, A की व्याख्या नहीं है",
-        "A सत्य है किंतु R असत्य है",
-        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है",
-        "A असत्य है किंतु R सत्य है"
-      ],
-      "optionsEn": [
-        "Both A and R are true but R is not the explanation of A",
-        "A is true but R is false",
-        "Both A and R are true and R is the correct explanation of A",
-        "A is false but R is true"
-      ],
-      "correctIndex": 2,
-      "explanation": "भारत की भाषाई, क्षेत्रीय, सांस्कृतिक व सामाजिक विविधता इतनी व्यापक है कि सभी समूहों को प्रतिनिधित्व देने हेतु बहुदलीय प्रणाली स्वाभाविक रूप से विकसित हुई।",
-      "explanationEn": "India's immense social and geographical diversity requires multiple parties to represent all sections, directly explaining A."
-    },
-    {
-      "id": "socialscience10-ch16-m14",
-      "chapterId": 16,
-      "chapterTitle": "अध्याय 16",
-      "chapterTitleEn": "Chapter 16",
-      "topicId": "socialscience10-16-t1",
-      "subTopicId": "socialscience10-16-t1-s1",
-      "topicCode": "16.1",
-      "layer": 2,
-      "difficulty": "hard",
-      "source": "ncert-exemplar",
-      "year": "NCERT Exemplar",
-      "questionType": "assertion-reason",
-      "question": "अभिकथन (A): आधुनिक बड़े लोकतंत्र राजनीतिक दलों के बिना प्रभावी ढंग से नहीं चल सकते।\nकारण (R): यदि सभी उम्मीदवार निर्दलीय हों तो कोई भी पूरे देश के लिए बड़े नीतिगत बदलावों का वादा नहीं कर पाएगा और सरकार की उपयोगिता संदिग्ध रहेगी।\nसही विकल्प चुनिए:",
-      "questionEn": "Assertion (A): Modern large democracies cannot function effectively without political parties.\nReason (R): If every candidate is independent, no one will be able to make promises about major national policy changes and the government's utility remains uncertain.\nChoose the correct option:",
-      "options": [
-        "A और R दोनों सत्य हैं किंतु R, A की व्याख्या नहीं है",
-        "A सत्य है किंतु R असत्य है",
-        "A असत्य है किंतु R सत्य है",
-        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है"
-      ],
-      "optionsEn": [
-        "Both A and R are true but R is not the explanation of A",
-        "A is true but R is false",
-        "A is false but R is true",
-        "Both A and R are true and R is the correct explanation of A"
-      ],
-      "correctIndex": 3,
-      "explanation": "निर्दलीय व्यवस्था में राष्ट्रीय उत्तरदायित्व का अभाव होगा; राजनीतिक दल ही विविध विचारों को समेटकर स्थिर व जिम्मेदार सरकार बनाते हैं।",
-      "explanationEn": "Without parties, independent representatives cannot guarantee national policies or accountable government, directly explaining why parties are indispensable."
-    },
-    {
-      "id": "socialscience10-ch16-m15",
-      "chapterId": 16,
-      "chapterTitle": "अध्याय 16",
-      "chapterTitleEn": "Chapter 16",
-      "topicId": "socialscience10-16-t2",
-      "subTopicId": "socialscience10-16-t2-s4",
-      "topicCode": "16.2",
-      "layer": 2,
-      "difficulty": "medium",
-      "source": "practice",
-      "year": "Board Practice",
-      "questionType": "case-based",
-      "question": "केस-आधारित प्रश्न: \"एक नवनिर्वाचित विधायक ने चुनाव जीतने के बाद मंत्री पद के लालच में अपनी मूल पार्टी छोड़कर सत्तारूढ़ गठबंधन में शामिल होने का फैसला किया। संवैधानिक नियम के तहत विधानसभा अध्यक्ष ने उसकी सदस्यता समाप्त कर दी।\" यह किस कानून के अंतर्गत हुआ?",
-      "questionEn": "Case-based Question: \"After winning an election, an MLA defected to another party in hope of a ministerial berth, and the Speaker disqualified him from the Assembly.\" Which law enabled this action?",
-      "options": [
-        "दल-बदल विरोधी कानून (Anti-Defection Law)",
-        "समान मजदूरी अधिनियम",
-        "सूचना का अधिकार अधिनियम",
-        "वन्य जीव संरक्षण अधिनियम"
-      ],
-      "optionsEn": [
-        "Anti-Defection Law",
-        "Equal Remuneration Act",
-        "Right to Information Act",
-        "Wildlife Protection Act"
-      ],
-      "correctIndex": 0,
-      "explanation": "संविधान संशोधन द्वारा लाए गए दल-बदल विरोधी कानून के अनुसार पार्टी बदलने पर निर्वाचित विधायक या सांसद की विधायी सदस्यता समाप्त हो जाती है।",
-      "explanationEn": "The Anti-Defection Law strips elected MLAs or MPs of their legislative seat if they change parties."
-    },
-    {
-      "id": "socialscience10-ch16-m16",
-      "chapterId": 16,
-      "chapterTitle": "अध्याय 16",
-      "chapterTitleEn": "Chapter 16",
-      "topicId": "socialscience10-16-t1",
-      "subTopicId": "socialscience10-16-t1-s3",
-      "topicCode": "16.1",
-      "layer": 2,
-      "difficulty": "medium",
-      "source": "ncert-exemplar",
-      "year": "NCERT Exemplar",
-      "questionType": "case-based",
-      "question": "केस-आधारित प्रश्न: \"एक राजनीतिक दल ने अपने राज्य की विधानसभा चुनाव में कुल वैध मतों का 8 प्रतिशत प्राप्त किया और 3 सीटें जीतीं। यह अन्य राज्यों में चुनाव नहीं लड़ता।\" भारत का चुनाव आयोग इसे किस श्रेणी में मान्यता देगा?",
-      "questionEn": "Case-based Question: \"A political party won 8% of total votes and 3 seats in a single State's Legislative Assembly election without contesting elsewhere.\" How will the Election Commission recognise it?",
-      "options": [
-        "राष्ट्रीय दल",
-        "प्रांतीय / राज्य स्तरीय दल (State Party)",
-        "निर्दलीय समूह",
-        "दबाव समूह"
-      ],
-      "optionsEn": [
-        "National Party",
-        "State Party",
-        "Independent group",
-        "Pressure group"
-      ],
-      "correctIndex": 1,
-      "explanation": "राज्य विधानसभा चुनाव में कम से कम 6% मत और कम से कम 2 सीटें जीतने पर पार्टी को चुनाव आयोग द्वारा \"प्रांतीय / राज्य दल\" (State Party) की मान्यता दी जाती है।",
-      "explanationEn": "Winning >= 6% votes and >= 2 seats in a State Assembly election qualifies the party as a recognised State Party."
-    }
-  ],
-  "shortQuestions": [
-    {
-      "id": "socialscience10-ch16-s1",
-      "year": "NCERT",
-      "marks": 2,
-      "topicId": "socialscience10-16-t1",
-      "topicCode": "16.1",
-      "subTopicId": "socialscience10-16-t1-s1",
-      "question": "राजनीतिक दल का क्या अर्थ है? इसके तीन प्रमुख घटक (हिस्से) बताइए।",
-      "questionEn": "What is a political party? State its three components.",
-      "answer": "राजनीतिक दल लोगों का एक ऐसा संगठित समूह है जो चुनाव लड़ने और सरकार में राजनीतिक सत्ता हासिल करने के उद्देश्य से काम करता है। इसके तीन हिस्से हैं—नेता, सक्रिय सदस्य और अनुयायी (समर्थक)।",
-      "answerEn": "A political party is a group of people who come together to contest elections and hold power in the government. Its three components are the leaders, the active members and the followers.",
-      "answerPoints": [
-        "परिभाषा: चुनाव लड़ने व सत्ता प्राप्त कर सामूहिक हित की नीतियाँ लागू करने हेतु संगठित समूह।",
-        "तीन घटक: (1) नेता, (2) सक्रिय सदस्य, और (3) अनुयायी या समर्थक।"
-      ],
-      "answerPointsEn": [
-        "Definition: Organised group uniting to contest elections and hold governmental power based on shared policies.",
-        "Three components: (1) The Leaders, (2) The Active members, and (3) The Followers."
-      ]
-    },
-    {
-      "id": "socialscience10-ch16-s2",
-      "year": "NCERT",
-      "marks": 2,
-      "topicId": "socialscience10-16-t2",
-      "topicCode": "16.2",
-      "subTopicId": "socialscience10-16-t2-s2",
-      "question": "लोकतंत्र में ‘विपक्ष’ (Opposition) की दो प्रमुख भूमिकाएँ लिखिए।",
-      "questionEn": "Write two major roles of the Opposition in a democracy.",
-      "answer": "चुनाव हारने वाले दल विपक्ष की भूमिका निभाकर सरकार की असफलताओं और गलत नीतियों की आलोचना करते हैं तथा जनता के सामने वैकल्पिक नीतियाँ व विचार प्रस्तुत करते हैं।",
-      "answerEn": "Parties that lose elections play the role of opposition by voicing different views, criticising government failures and wrong policies, and mobilising public opinion around alternatives.",
-      "answerPoints": [
-        "सत्ता पक्ष की गलत नीतियों और असफलताओं की आलोचना कर सरकार को उत्तरदायी बनाए रखना।",
-        "अलग राय व्यक्त करना तथा जनता के बीच विरोध गोलबंद कर वैकल्पिक सरकार का विकल्प पेश करना।"
-      ],
-      "answerPointsEn": [
-        "Voicing different views and criticising the government for its failures or wrong policies.",
-        "Mobilising opposition to government excesses and presenting policy alternatives to voters."
-      ]
-    },
-    {
-      "id": "socialscience10-ch16-s3",
-      "year": "NCERT Exemplar",
-      "marks": 2,
-      "topicId": "socialscience10-16-t1",
-      "topicCode": "16.1",
-      "subTopicId": "socialscience10-16-t1-s2",
-      "question": "‘राष्ट्रीय दल’ और ‘प्रांतीय (राज्य) दल’ में दो प्रमुख अंतर लिखिए।",
-      "questionEn": "State two main differences between a \"National Party\" and a \"State Party\".",
-      "answer": "राष्ट्रीय दल को लोकसभा या 4 राज्यों की विधानसभा में ≥6% वोट व ≥4 लोकसभा सीटें चाहिए (जैसे BJP, INC, BSP), जबकि राज्य दल को एक राज्य की विधानसभा में ≥6% वोट व ≥2 सीटें चाहिए (जैसे JDU, RJD, TMC)।",
-      "answerEn": "A National Party requires >=6% votes in Lok Sabha or 4 State Assemblies plus >=4 Lok Sabha seats (e.g., BJP, INC), whereas a State Party requires >=6% votes and >=2 seats in one State Assembly (e.g., JDU, RJD, TMC).",
-      "answerPoints": [
-        "मान्यता मानदंड: राष्ट्रीय दल हेतु ≥6% मत + ≥4 लोकसभा सीटें; राज्य दल हेतु विधानसभा में ≥6% मत + ≥2 सीटें।",
-        "उदाहरण: राष्ट्रीय दल—BJP, INC, BSP, CPI(M); राज्य दल—JDU, RJD, DMK, TMC।"
-      ],
-      "answerPointsEn": [
-        "Criteria: National needs >=6% votes + >=4 Lok Sabha seats; State needs >=6% votes + >=2 State Assembly seats.",
-        "Examples: National—BJP, INC, BSP, CPI(M); State—JDU, RJD, DMK, TMC."
-      ]
-    },
-    {
-      "id": "socialscience10-ch16-s4",
-      "year": "NCERT",
-      "marks": 2,
-      "topicId": "socialscience10-16-t2",
-      "topicCode": "16.2",
-      "subTopicId": "socialscience10-16-t2-s4",
-      "question": "‘दल-बदल’ क्या है? इसे रोकने के लिए कौन-सा संवैधानिक कदम उठाया गया?",
-      "questionEn": "What is \"defection\"? What constitutional step was taken to prevent it?",
-      "answer": "विधायिका के लिए किसी दल विशेष से निर्वाचित होने के बाद उस दल को छोड़कर दूसरे दल में चले जाना दल-बदल है। इसे रोकने हेतु संविधान संशोधन (दल-बदल विरोधी कानून) बनाया गया कि दल बदलने पर विधायक या सांसद अपनी सीट खो देगा।",
-      "answerEn": "Defection is changing party allegiance from the party on which a legislator got elected to a different party. The Constitution was amended (Anti-Defection Law) so that any MLA or MP who defects loses their seat in the legislature.",
-      "answerPoints": [
-        "परिभाषा: किसी निर्वाचित प्रतिनिधि का अपनी मूल पार्टी छोड़कर दूसरी पार्टी में चले जाना।",
-        "संवैधानिक रोक: दल-बदल विरोधी कानून—यदि कोई विधायक या सांसद दल बदलता है तो वह अपनी विधायी सीट गंवा देगा।"
-      ],
-      "answerPointsEn": [
-        "Definition: Elected representative leaving the party on whose ticket they won to join another party.",
-        "Legal remedy: Anti-Defection Law stipulating that any defecting MLA or MP loses their seat in the legislature."
-      ]
-    },
-    {
-      "id": "socialscience10-ch16-s5",
-      "year": "Board Practice",
-      "marks": 2,
-      "topicId": "socialscience10-16-t1",
-      "topicCode": "16.1",
-      "subTopicId": "socialscience10-16-t1-s4",
-      "question": "भारत ने बहु-दलीय प्रणाली क्यों अपनाई है? दो कारण लिखिए।",
-      "questionEn": "Why has India adopted a multi-party system? Give two reasons.",
-      "answer": "भारत एक विशाल देश है जिसमें व्यापक सामाजिक, सांस्कृतिक, भाषायी और भौगोलिक विविधताएँ हैं; इन्हें दो या तीन दलों में नहीं समेटा जा सकता, इसलिए स्वाभाविक रूप से बहुदलीय प्रणाली विकसित हुई।",
-      "answerEn": "India is a vast country with immense social, linguistic and geographical diversity which cannot be easily absorbed by two or even three parties, so a multi-party system evolved naturally.",
-      "answerPoints": [
-        "भारत के समाज में विविध धर्म, भाषाएँ, जातियाँ और क्षेत्रीय हित हैं जिनका प्रतिनिधित्व अनेक दलों से ही संभव है।",
-        "कोई देश अपनी मर्जी से दलीय प्रणाली नहीं चुनता, बल्कि यह ऐतिहासिक व सामाजिक परिस्थितियों से विकसित होती है।"
-      ],
-      "answerPointsEn": [
-        "India's vast social, linguistic, cultural and regional diversity cannot be accommodated by just two or three parties.",
-        "Party systems evolve naturally over time out of a country's history and social structure."
-      ]
-    },
-    {
-      "id": "socialscience10-ch16-s6",
-      "year": "Board Practice",
-      "marks": 2,
-      "topicId": "socialscience10-16-t1",
-      "topicCode": "16.1",
-      "subTopicId": "socialscience10-16-t1-s1",
-      "question": "राजनीतिक दलों में ‘आंतरिक लोकतंत्र के अभाव’ से क्या आशय है?",
-      "questionEn": "What is meant by \"lack of internal democracy\" within political parties?",
-      "answer": "इसका अर्थ है कि पार्टी की सारी ताकत एक या कुछेक शीर्ष नेताओं के हाथ में सिमट जाती है; दलों के पास न खुली सदस्यता सूची होती है, न नियमित सांगठनिक बैठकें और न ही आंतरिक चुनाव होते हैं।",
-      "answerEn": "It means power gets concentrated in one or a few leaders at the top; parties do not keep membership registers, do not hold regular organisational meetings and do not conduct internal elections.",
-      "answerPoints": [
-        "सदस्यता की खुली सूची व नियमित आंतरिक चुनाव का न होना।",
-        "सामान्य कार्यकर्ताओं को पार्टी के निर्णयों की जानकारी न मिलना व शीर्ष नेता के प्रति निष्ठा दल के सिद्धांत से अधिक महत्वपूर्ण बन जाना।"
-      ],
-      "answerPointsEn": [
-        "Absence of membership registers, regular organisational meetings and internal elections.",
-        "Ordinary members lack information/influence, making personal loyalty to top leaders matter more than party principles."
-      ]
-    }
-  ],
-  "longQuestions": [
-    {
-      "id": "socialscience10-ch16-l1",
-      "year": "NCERT",
-      "marks": 5,
-      "topicId": "socialscience10-16-t2",
-      "topicCode": "16.2",
-      "subTopicId": "socialscience10-16-t2-s2",
-      "question": "लोकतंत्र में राजनीतिक दलों की विभिन्न भूमिकाओं (कार्यों) का विस्तार से वर्णन कीजिए।",
-      "questionEn": "State the various functions political parties perform in a democracy.",
-      "answer": "राजनीतिक दल लोकतंत्र में सात प्रमुख कार्य करते हैं: चुनाव लड़ना, नीतियाँ व कार्यक्रम सामने रखना, कानून निर्माण में भूमिका, सरकार बनाना व चलाना, विपक्ष की भूमिका, जनमत निर्माण और सरकारी कल्याण कार्यक्रमों तक जनता की पहुँच बनाना।",
-      "answerEn": "Political parties perform seven essential functions: contesting elections, offering policies and programmes, playing a decisive role in law-making, forming and running governments, acting as opposition, shaping public opinion and providing access to welfare machinery.",
-      "answerPoints": [
-        "चुनाव लड़ना: अधिकांश लोकतंत्रों में दल अपने उम्मीदवारों को चुनकर चुनावी मैदान में उतारते हैं।",
-        "नीतियाँ और कार्यक्रम: दल समाज की विविध रायों को समेटकर कुछ बुनियादी नीतियाँ मतदाताओं के सामने रखते हैं।",
-        "कानून निर्माण: विधायिका में अधिकतर सदस्य किसी दल के होते हैं और पार्टी नेतृत्व के निर्देश पर कानून बनाने में निर्णायक भूमिका निभाते हैं।",
-        "सरकार बनाना व चलाना: दल नेताओं को चुनते हैं, प्रशिक्षित करते हैं और जीतकर मंत्री बनाकर अपनी नीति के अनुसार शासन चलाते हैं।",
-        "विपक्ष की भूमिका: चुनाव हारने वाले दल सरकार की गलत नीतियों व असफलताओं की आलोचना कर लोकतांत्रिक संतुलन रखते हैं।",
-        "जनमत निर्माण व कल्याण पहुँच: दल जन-मुद्दे उठाते हैं और स्थानीय कार्यकर्ताओं के जरिए आम नागरिक को सरकारी मशीनरी व कल्याण योजनाओं से जोड़ते हैं।"
-      ],
-      "answerPointsEn": [
-        "Contesting elections: Parties select candidates and contest polls across constituencies.",
-        "Offering policies and programmes: Reduce diverse opinions into clear policy choices for voters.",
-        "Making laws: Legislators debate and pass laws largely along party lines.",
-        "Forming and running governments: Recruit, train and appoint ministers to govern according to party programmes.",
-        "Role of opposition: Losing parties voice alternative views and criticise government failures.",
-        "Shaping public opinion & welfare access: Highlight public issues and connect citizens to government machinery and welfare schemes."
-      ]
-    },
-    {
-      "id": "socialscience10-ch16-l2",
-      "year": "NCERT",
-      "marks": 5,
-      "topicId": "socialscience10-16-t1",
-      "topicCode": "16.1",
-      "subTopicId": "socialscience10-16-t1-s1",
-      "question": "राजनीतिक दलों के सामने क्या प्रमुख चुनौतियाँ हैं? इनमें से किन्हीं चार चुनौतियों की सोदाहरण व्याख्या कीजिए।",
-      "questionEn": "What are the various challenges faced by political parties? Explain four major challenges.",
-      "answer": "विश्व भर में राजनीतिक दल चार मुख्य चुनौतियों से जूझ रहे हैं: (1) पार्टी के भीतर आंतरिक लोकतंत्र का अभाव, (2) वंशवाद की चुनौती, (3) चुनावों में धन और अपराधी तत्वों की बढ़ती घुसपैठ, और (4) दलों के बीच सार्थक विकल्प की कमी।",
-      "answerEn": "Political parties face four main challenges worldwide: (1) lack of internal democracy, (2) dynastic succession, (3) growing role of money and muscle power, and (4) lack of meaningful ideological choice for voters.",
-      "answerPoints": [
-        "आंतरिक लोकतंत्र की कमी: सारी शक्ति कुछ शीर्ष नेताओं के पास सिमटना; सदस्यता रजिस्टर व नियमित आंतरिक चुनाव का अभाव।",
-        "वंशवाद की चुनौती: पारदर्शी प्रक्रिया न होने से शीर्ष नेता अपने परिवार के लोगों को आगे बढ़ाते हैं; कई बार अनुभवहीन लोग शीर्ष पद पा जाते हैं।",
-        "धन व अपराधी तत्वों की घुसपैठ: चुनाव जीतने के लिए अमीर लोगों व कंपनियों से चंदा (जो नीतियों को प्रभावित करते हैं) और जीतने की क्षमता वाले अपराधियों को टिकट।",
-        "सार्थक विकल्प की कमी: विभिन्न दलों की आर्थिक व नीतिगत विचारधारा में अंतर कम होते जाने से मतदाता वास्तविक विकल्प नहीं चुन पाते।",
-        "निष्कर्ष: इन चुनौतियों के कारण जनता का दलों पर विश्वास घटता है, जिसे पारदर्शिता व सुधार से दूर किया जा सकता है।"
-      ],
-      "answerPointsEn": [
-        "Lack of internal democracy: Concentration of power at the top; absence of membership registers, meetings and internal polls.",
-        "Dynastic succession: Leaders favour close associates and family members, placing unexperienced relatives in top positions.",
-        "Money and muscle power: Rich corporate donors influence party policies, and parties nominate candidates with criminal links for winnability.",
-        "Lack of meaningful choice: Ideological differences among parties have narrowed, leaving voters with few distinct alternatives.",
-        "Conclusion: Addressing these challenges through transparency and citizen pressure is vital for democratic health."
-      ]
-    },
-    {
-      "id": "socialscience10-ch16-l3",
-      "year": "NCERT",
-      "marks": 5,
-      "topicId": "socialscience10-16-t1",
-      "topicCode": "16.1",
-      "subTopicId": "socialscience10-16-t1-s1",
-      "question": "राजनीतिक दलों में सुधार के लिए अब तक उठाए गए कदमों का वर्णन कीजिए तथा इन्हें और बेहतर बनाने के लिए तीन सुझाव दीजिए।",
-      "questionEn": "Describe the efforts made so far to reform political parties in India, and suggest three more reforms to strengthen them.",
-      "answer": "भारत में दल-बदल विरोधी कानून, सर्वोच्च न्यायालय का संपत्ति-अपराध शपथपत्र आदेश और चुनाव आयोग का आयकर रिटर्न व सांगठनिक चुनाव आदेश लागू किए गए हैं। आगे आंतरिक नियमन कानून, महिलाओं को 1/3 टिकट व चुनाव के सरकारी खर्च जैसे सुझाव महत्वपूर्ण हैं।",
-      "answerEn": "India enacted the Anti-Defection Law, Supreme Court mandatory candidate Affidavits and ECI orders on organisational elections and tax returns. Further reforms include a law regulating internal party affairs, 1/3rd tickets for women, state funding of elections and active public participation.",
-      "answerPoints": [
-        "कदम 1 — दल-बदल विरोधी कानून: संविधान संशोधन से विधायक/सांसद द्वारा दल बदलने पर उसकी सीट समाप्त करने का प्रावधान।",
-        "कदम 2 — सर्वोच्च न्यायालय का आदेश: प्रत्येक उम्मीदवार के लिए अपनी संपत्ति व आपराधिक मामलों का शपथपत्र (Affidavit) दाखिल करना अनिवार्य।",
-        "कदम 3 — चुनाव आयोग का आदेश: दलों के लिए आंतरिक सांगठनिक चुनाव कराना और आयकर रिटर्न दाखिल करना जरूरी।",
-        "सुझाव 1 — आंतरिक कामकाज कानून: सदस्यता सूची रखना, पार्टी संविधान मानना और शीर्ष पदों के लिए खुला चुनाव अनिवार्य करना।",
-        "सुझाव 2 — महिला टिकट व सरकारी खर्च: महिलाओं को कम से कम 1/3 टिकट देना तथा चुनाव का खर्च सरकार द्वारा वहन करना (State funding)।",
-        "जन-भागीदारी: जनता, मीडिया व दबाव समूहों का दबाव तथा अच्छे नागरिकों का स्वयं राजनीति में प्रवेश सुधार को स्थायी बनाता है।"
-      ],
-      "answerPointsEn": [
-        "Measure 1 — Anti-Defection Law: Prevents MLAs and MPs from switching parties by disqualifying defectors from their seats.",
-        "Measure 2 — Supreme Court Order: Mandatory Affidavit by every candidate disclosing property and pending criminal cases.",
-        "Measure 3 — ECI Directive: Compels parties to hold organisational elections and file income tax returns.",
-        "Suggestion 1 — Law for internal affairs: Maintain member registers, follow party constitution and hold open internal elections.",
-        "Suggestion 2 — Women quota & State funding: Reserve ~1/3rd tickets for women and introduce state funding of elections.",
-        "Citizen role: Public pressure via media/movements and active participation of reform-minded citizens within parties."
-      ]
-    },
-    {
-      "id": "socialscience10-ch16-l4",
-      "year": "NCERT Exemplar",
-      "marks": 5,
-      "topicId": "socialscience10-16-t1",
-      "topicCode": "16.1",
-      "subTopicId": "socialscience10-16-t1-s2",
-      "question": "भारत में चुनाव आयोग द्वारा राजनीतिक दलों को मान्यता कैसे दी जाती है? राष्ट्रीय दलों और प्रांतीय दलों में अंतर स्पष्ट करते हुए कुछ प्रमुख दलों का उल्लेख कीजिए।",
-      "questionEn": "How does the Election Commission recognise political parties in India? Distinguish between National and State parties with examples.",
-      "answer": "भारत का चुनाव आयोग दलों को पंजीकृत करता है और मत-प्रतिशत व जीती गई सीटों के आधार पर मान्यता प्राप्त \"राष्ट्रीय\" या \"प्रांतीय\" दल का दर्जा व आरक्षित चुनाव चिह्न देता है।",
-      "answerEn": "The Election Commission registers all parties and grants recognised \"National\" or \"State\" party status with a unique election symbol based on strict vote-share and seat thresholds.",
-      "answerPoints": [
-        "मान्यता व चुनाव चिह्न: बड़े व स्थापित दलों को चुनाव आयोग विशेष सुविधा व आरक्षित चुनाव चिह्न देता है जिसे केवल उनके अधिकृत उम्मीदवार प्रयोग कर सकते हैं।",
-        "राष्ट्रीय दल के मानदंड: लोकसभा चुनाव या 4 राज्यों की विधानसभाओं में ≥6% वैध मत + लोकसभा में कम से कम 4 सीटें।",
-        "प्रमुख राष्ट्रीय दल: INC (1885), BJP (1980), BSP (1984), CPI(M) (1964), AAP व NPP।",
-        "प्रांतीय (राज्य) दल के मानदंड: किसी राज्य की विधानसभा चुनाव में ≥6% कुल मत + कम से कम 2 सीटें।",
-        "प्रमुख प्रांतीय दल: बिहार में JDU, RJD, LJP; पश्चिम बंगाल में TMC; तमिलनाडु में DMK व AIADMK; पंजाब में शिरोमणि अकाली दल।",
-        "गठबंधन में महत्व: 1996 के बाद से प्रांतीय दलों ने राष्ट्रीय गठबंधन सरकारों के माध्यम से संघवाद को मजबूत किया है।"
-      ],
-      "answerPointsEn": [
-        "Recognition & symbol: Recognised parties receive special privileges and an exclusive election symbol from the ECI.",
-        "National Party criteria: >=6% votes in Lok Sabha or 4 State Assembly elections AND >=4 Lok Sabha seats.",
-        "Examples of National Parties: INC (1885), BJP (1980), BSP (1984), CPI(M) (1964), AAP, NPP.",
-        "State Party criteria: >=6% votes in a State Assembly election AND at least 2 seats in that Assembly.",
-        "Examples of State Parties: JDU, RJD, LJP (Bihar), TMC (WB), DMK/AIADMK (TN), Shiromani Akali Dal (Punjab).",
-        "Federal impact: Since the 1990s, State parties have played a decisive role in coalition governments, strengthening federalism."
-      ]
-    }
-  ],
-  "fullNotesHtml": "<h2>राजनीतिक दल (Political Parties)</h2><p>लोकतंत्र की चर्चा करते समय राजनीतिक दल सबसे अधिक दिखाई देने वाली संस्था होते हैं। एक राजनीतिक दल लोगों का एक ऐसा संगठित समूह है जो चुनाव लड़ने और सरकार में राजनीतिक सत्ता हासिल करने के उद्देश्य से काम करता है। समाज के सामूहिक हित को ध्यान में रखकर यह समूह कुछ नीतियाँ और कार्यक्रम तय करता है। चूँकि किसी भी समाज में अलग-अलग विचार होते हैं, इसलिए दल अपने नीतियों को दूसरों से बेहतर बताकर जनता का समर्थन पाने का प्रयास करते हैं।</p><p>किसी भी राजनीतिक दल के तीन मुख्य हिस्से होते हैं: (1) नेता (Leaders), (2) सक्रिय सदस्य (Active members), और (3) अनुयायी या समर्थक (Followers)। बोर्ड परीक्षा की दृष्टि से इस अध्याय से राजनीतिक दलों के कार्य, भारत में बहुदलीय प्रणाली के कारण, चुनाव आयोग द्वारा राष्ट्रीय व प्रांतीय दल की मान्यता के नियम, दलों की चार मुख्य चुनौतियाँ (वंशवाद, आंतरिक लोकतंत्र अभाव, धन-अपराध, सार्थक विकल्प की कमी) तथा दल-बदल विरोधी कानून व सुधार के उपायों पर निश्चित रूप से प्रश्न आते हैं।</p><h3>1. राजनीतिक दलों के सात प्रमुख कार्य और इनकी आवश्यकता</h3><p>लोकतांत्रिक व्यवस्था में राजनीतिक दल सात महत्वपूर्ण कार्य करते हैं: (1) दल चुनाव लड़ते हैं—अधिकांश लोकतंत्रों में चुनाव मुख्यतः दलों के उम्मीदवारों के बीच होता है; (2) दल अलग-अलग नीतियाँ और कार्यक्रम मतदाताओं के सामने रखते हैं और मतदाता अपनी पसंद की नीति चुनते हैं; (3) दल देश के कानून निर्माण में निर्णायक भूमिका निभाते हैं—विधायिका के अधिकतर सदस्य किसी न किसी दल के होते हैं और पार्टी नेतृत्व के निर्देश पर मतदान करते हैं; (4) दल ही चुनाव जीतकर सरकार बनाते और चलाते हैं; (5) चुनाव हारने वाले दल शासक दल के विरोधी पक्ष (विपक्ष) की भूमिका निभाते हैं, सरकार की गलत नीतियों की आलोचना करते हैं और अपनी अलग राय रखते हैं; (6) दल जनमत निर्माण का काम करते हैं—मुद्दे उठाकर आंदोलन चलाते हैं; और (7) दल ही सरकारी मशीनरी व सरकार द्वारा चलाए जाने वाले कल्याण कार्यक्रमों तक लोगों की पहुँच बनाते हैं।</p><p>हमें राजनीतिक दलों की जरूरत क्यों है? यदि दल न हों तो सभी उम्मीदवार निर्दलीय (Independent) होंगे। तब कोई भी पूरे देश के लिए बड़े नीतिगत बदलावों का चुनावी वादा करने की स्थिति में नहीं होगा। सरकार बन तो जाएगी, पर उसकी उपयोगिता संदिग्ध होगी और निर्वाचित प्रतिनिधि केवल अपने निर्वाचन क्षेत्र के कामों के प्रति जवाबदेह होंगे—देश कैसे चले, इसके लिए कोई जिम्मेदार नहीं होगा। इसलिए बड़े और जटिल समाजों में विभिन्न विचारों को समेटकर सरकार के सामने रखने तथा एक जिम्मेदार सरकार बनाने के लिए राजनीतिक दल अनिवार्य शर्त हैं।</p><ul><li>सात कार्य: (1) चुनाव लड़ना, (2) नीतियाँ-कार्यक्रम प्रस्तुत करना, (3) कानून निर्माण में भूमिका, (4) सरकार बनाना-चलाना, (5) विपक्ष की भूमिका, (6) जनमत निर्माण, (7) कल्याण योजनाओं तक पहुँच बनाना।</li><li>दलों के बिना स्थिति: सभी उम्मीदवार निर्दलीय होंगे; राष्ट्रीय नीतियों का उत्तरदायित्व किसी पर नहीं होगा और सरकार अस्थिर होगी।</li><li>प्रतिनिधित्वात्मक लोकतंत्र का उदय बड़े समाजों में राजनीतिक दलों के माध्यम से ही संभव हुआ है।</li></ul><h3>2. दलीय प्रणालियाँ: एक-दलीय, दो-दलीय और बहु-दलीय प्रणाली</h3><p>लोकतंत्र में कितने दल हों, यह इस बात पर निर्भर करता है कि उस देश के समाज की बनावट, क्षेत्रीय व सामाजिक विविधता, इतिहास और चुनाव प्रणाली कैसी है। विश्व में मुख्यतः तीन प्रकार की दलीय प्रणालियाँ देखी जाती हैं: (1) एक-दलीय प्रणाली (One-party system)—जहाँ केवल एक ही दल को सरकार बनाने और चलाने की अनुमति होती है (जैसे चीन में कम्युनिस्ट पार्टी), इसे अच्छा लोकतांत्रिक विकल्प नहीं माना जाता क्योंकि चुनावों में वास्तविक विकल्प नहीं होता; (2) दो-दलीय प्रणाली (Two-party system)—जहाँ सत्ता आमतौर पर दो मुख्य दलों के बीच ही बदलती रहती है (जैसे संयुक्त राज्य अमेरिका और ब्रिटेन); और (3) बहु-दलीय प्रणाली (Multi-party system)—जहाँ अनेक दलों को सत्ता में आने का ठीक-ठाक अवसर होता है (जैसे भारत)।</p><p>जब बहु-दलीय व्यवस्था में अनेक पार्टियाँ चुनाव लड़ने और सत्ता में आने के लिए आपस में हाथ मिलाती हैं, तो इसे &quot;गठबंधन&quot; या &quot;मोर्चा&quot; (Alliance/Front) कहा जाता है—जैसे भारत में NDA (राष्ट्रीय जनतांत्रिक गठबंधन) और INDIA/UPA गठबंधन। बहु-दलीय प्रणाली अक्सर घालमेल और राजनीतिक अस्थिरता की ओर ले जाती दिखती है, परंतु भारत जैसे विशाल देश में जहाँ इतनी अधिक सामाजिक और भौगोलिक विविधताएँ हैं, दो या तीन दल उन सभी का प्रतिनिधित्व नहीं कर सकते—इसलिए भारत ने बहुदलीय व्यवस्था को स्वाभाविक रूप से अपनाया है।</p><ul><li>एक-दलीय प्रणाली: चीन (कम्युनिस्ट पार्टी)—लोकतांत्रिक विकल्पों का अभाव।</li><li>दो-दलीय प्रणाली: संयुक्त राज्य अमेरिका व ब्रिटेन—सत्ता दो प्रमुख दलों के मध्य बदलती है।</li><li>बहु-दलीय प्रणाली: भारत—सामाजिक और भौगोलिक विविधताओं को समाहित करने में सक्षम; गठबंधन सरकारों (NDA, UPA/मोर्चा) का आधार।</li></ul><h3>3. राष्ट्रीय दल और प्रांतीय (क्षेत्रीय) दलों की मान्यता के मानदंड</h3><p>भारत के चुनाव आयोग (Election Commission of India) में देश के हर राजनीतिक दल को पंजीकरण कराना पड़ता है। चुनाव आयोग सभी दलों को समान मानता है, पर बड़े और स्थापित दलों को कुछ विशेष सुविधाएँ देता है—उन्हें अलग &quot;चुनाव चिह्न&quot; दिया जाता है जिसका प्रयोग केवल उसी दल का अधिकृत उम्मीदवार कर सकता है। इन्हें &quot;मान्यता प्राप्त राजनीतिक दल&quot; कहते हैं।</p><p>चुनाव आयोग ने स्पष्ट अनुपात तय किए हैं: (1) &quot;प्रांतीय / राज्य स्तरीय दल&quot; (State Party)—जब कोई पार्टी राज्य विधानसभा के चुनाव में पड़े कुल मतों का कम से कम 6 प्रतिशत हासिल करती है और कम से कम 2 सीटों पर जीत दर्ज करती है, तो उसे अपने राज्य के राजनीतिक दल के रूप में मान्यता मिलती है (जैसे बिहार में JDU, RJD, LJP; तमिलनाडु में DMK, AIADMK; पंजाब में शिरोमणि अकाली दल; प. बंगाल में TMC)। (2) &quot;राष्ट्रीय दल&quot; (National Party)—जब कोई दल लोकसभा चुनाव में पड़े कुल वोट का अथवा चार राज्यों के विधानसभा चुनाव में पड़े कुल वोटों का कम से कम 6 प्रतिशत हासिल करता है और लोकसभा के चुनाव में कम से कम 4 सीटों पर जीत दर्ज करता है, तो उसे राष्ट्रीय दल की मान्यता मिलती है (जैसे BJP, INC, BSP, CPI(M), AAP, NPP)।</p><ul><li>राज्य/प्रांतीय दल मानदंड: राज्य विधानसभा चुनाव में कम से कम 6% कुल मत + कम से कम 2 सीटें जीतना।</li><li>राष्ट्रीय दल मानदंड: लोकसभा चुनाव (या 4 राज्यों की विधानसभाओं) में कम से कम 6% कुल मत + लोकसभा में कम से कम 4 सीटें जीतना।</li><li>प्रमुख राष्ट्रीय दल (NCERT के अनुसार): भारतीय राष्ट्रीय कांग्रेस (INC, 1885), भारतीय जनता पार्टी (BJP, 1980), बहुजन समाज पार्टी (BSP, 1984), कम्युनिस्ट पार्टी ऑफ इंडिया-मार्क्सवादी (CPI-M, 1964), आम आदमी पार्टी (AAP) व नेशनल पीपुल्स पार्टी (NPP)।</li><li>क्षेत्रीय दलों की भूमिका: 1990 के बाद क्षेत्रीय दलों के बढ़ने से कोई एक राष्ट्रीय दल अकेले बहुमत न जुटा पाने पर गठबंधन करने लगा, जिससे भारतीय संघवाद व लोकतंत्र मजबूत हुआ।</li></ul><h3>4. राजनीतिक दलों के समक्ष चार प्रमुख चुनौतियाँ</h3><p>चूँकि राजनीतिक दल लोकतंत्र का सबसे प्रमुख चेहरा हैं, इसलिए लोकतंत्र के कामकाज की गड़बड़ियों के लिए लोग दलों को ही दोषी मानते हैं। विश्व भर में राजनीतिक दलों को चार मुख्य चुनौतियों का सामना करना पड़ रहा है: पहली चुनौती &quot;पार्टी के भीतर आंतरिक लोकतंत्र का न होना&quot; है—सारी दुनिया में सारी ताकत एक या कुछेक नेताओं के हाथ में सिमट जाती है; दलों के पास न सदस्यों की खुली सूची होती है, न नियमित रूप से सांगठनिक चुनाव होते हैं और न ही सामान्य कार्यकर्ताओं को ऊपर आने की जानकारी मिलती है।</p><p>दूसरी चुनौती पहली से ही जुड़ी &quot;वंशवाद की चुनौती&quot; है—चूँकि अधिकांश दलों में कामकाज पारदर्शी नहीं होता, इसलिए शीर्ष नेता अपने नजदीकी लोगों और परिवार के सदस्यों को आगे बढ़ाते हैं; कई दलों में शीर्ष पद हमेशा एक ही परिवार के लोगों के पास रहते हैं जो लोकतंत्र के लिए अनुचित है। तीसरी चुनौती &quot;पैसा और अपराधी तत्वों की बढ़ती घुसपैठ&quot; है—चुनाव जीतने के लिए दल अमीर लोगों व कंपनियों से भारी चंदा लेते हैं (जो नीतियों को प्रभावित करते हैं) और जीतने की संभावना वाले अपराधी तत्वों को टिकट देते हैं। चौथी चुनौती &quot;दलों के बीच विकल्पहीनता की स्थिति&quot; है—अक्सर विभिन्न दलों की आर्थिक नीतियों में कोई बुनियादी अंतर नहीं रह जाता, जिससे मतदाताओं के पास सार्थक विकल्प कम हो जाते हैं।</p><ul><li>चुनौती 1 (आंतरिक लोकतंत्र अभाव): शीर्ष कुछ नेताओं में शक्ति केंद्रीकरण; नियमित सांगठनिक चुनाव व सदस्यता रजिस्टर का न होना।</li><li>चुनौती 2 (वंशवाद): अनुभवहीन व बिना जनाधार वाले परिवार के सदस्यों का शीर्ष पदों पर कब्जा।</li><li>चुनौती 3 (धन और बाहुबल): अमीर कॉर्पोरेट चंदे का नीति-निर्धारण पर असर और चुनाव जीतने हेतु आपराधिक छवि वालों को टिकट।</li><li>चुनौती 4 (सार्थक विकल्प की कमी): प्रमुख दलों के बीच वैचारिक व आर्थिक नीतियों का अंतर घटते जाना और नेताओं का बार-बार दल बदलना।</li></ul><h3>5. राजनीतिक दलों को कैसे सुधारा जा सकता है? (कानूनी कदम एवं सुझाव)</h3><p>राजनीतिक दलों में सुधार के लिए भारत में तीन प्रमुख कानूनी/संस्थागत प्रयास पहले ही किए जा चुके हैं: (1) &quot;दल-बदल विरोधी कानून&quot; (Anti-Defection Law, 1985 में 52वें संशोधन द्वारा)—विधायकों और सांसदों को मंत्री पद या पैसे के लोभ में पार्टी बदलने से रोकने के लिए संविधान संशोधन किया गया कि यदि कोई निर्वाचित विधायक या सांसद दल बदलता है तो उसे अपनी सीट गंवानी होगी। इससे दल-बदल तो कम हुआ, परंतु इससे पार्टी नेतृत्व के फैसले से असहमत होना कठिन हो गया। (2) &quot;सर्वोच्च न्यायालय का शपथपत्र आदेश&quot;—पैसा और अपराधियों का प्रभाव कम करने हेतु सुप्रीम कोर्ट ने आदेश दिया कि चुनाव लड़ने वाले हर उम्मीदवार को अपनी संपत्ति और अपने खिलाफ चल रहे आपराधिक मामलों का ब्यौरा एक शपथपत्र (Affidavit) के माध्यम से देना अनिवार्य होगा। (3) &quot;चुनाव आयोग का आदेश&quot;—ECI ने सभी दलों के लिए सांगठनिक चुनाव कराना और आयकर रिटर्न भरना जरूरी कर दिया।</p><p>इनके अलावा दलों में सुधार के लिए कई महत्वपूर्ण सुझाव दिए जाते हैं: राजनीतिक दलों के आंतरिक कामकाज को व्यवस्थित करने के लिए एक नया कानून बने (सदस्यता सूची रखना, स्वतंत्र चुनाव कराना), दल महिलाओं को एक खास न्यूनतम अनुपात (जैसे करीब एक-तिहाई) में टिकट दें व निर्णय लेने वाले पदों पर महिलाएँ हों, और चुनाव का खर्च सरकार उठाए (State funding of elections—जैसे पेट्रोल, कागज, फोन आदि के रूप में या पिछले चुनाव के मतों के आधार पर नकद)। साथ ही, सुधार केवल कानून से नहीं बल्कि दो जन-भागीदारी तरीकों से हो सकते हैं: पहला, आम लोग, दबाव समूह, आंदोलन व मीडिया दलों पर दबाव बनाएँ; और दूसरा, खुद सुधार की इच्छा रखने वाले नागरिक राजनीतिक दलों में शामिल होकर भीतर से बदलाव लाएँ।</p><ul><li>दल-बदल विरोधी कानून (1985): सीट बचाने के लिए चुने गए प्रतिनिधियों के दल-बदल पर रोक; हालांकि असहमति की स्वतंत्रता सीमित हुई।</li><li>शपथपत्र (Affidavit) अनिवार्यता: सुप्रीम कोर्ट के आदेश से हर उम्मीदवार को संपत्ति व आपराधिक मुकदमों का विवरण सार्वजनिक करना अनिवार्य।</li><li>ECI आदेश: दलों के लिए आंतरिक सांगठनिक चुनाव कराना व आयकर रिटर्न दाखिल करना अनिवार्य।</li><li>तीन प्रमुख सुझाव: (1) आंतरिक कामकाज नियमन कानून, (2) महिलाओं को ~1/3 टिकट आरक्षण, (3) चुनाव का सरकारी वित्तपोषण (State funding) + जन-दबाव व नागरिक भागीदारी।</li></ul><h3>राष्ट्रीय दल बनाम प्रांतीय (राज्य) दल एवं दलीय प्रणालियाँ</h3><table><thead><tr><th>विषय / वर्ग</th><th>मुख्य मानदंड / परिभाषा</th><th>उदाहरण</th></tr></thead><tbody><tr><td>राष्ट्रीय दल (National Party)</td><td>लोकसभा (या 4 राज्यों की विधानसभा) में ≥6% वोट + ≥4 लोकसभा सीटें</td><td>BJP, INC, BSP, CPI(M), AAP, NPP</td></tr><tr><td>प्रांतीय / राज्य दल (State Party)</td><td>राज्य विधानसभा चुनाव में ≥6% कुल वोट + कम से कम 2 सीटें</td><td>JDU, RJD, TMC, DMK, AIADMK, शिरोमणि अकाली दल</td></tr><tr><td>एक-दलीय प्रणाली</td><td>केवल एक दल को सरकार चलाने की अनुमति (गैर-लोकतांत्रिक)</td><td>चीन (कम्युनिस्ट पार्टी)</td></tr><tr><td>दो-दलीय प्रणाली</td><td>सत्ता मुख्यतः दो प्रमुख दलों के बीच बदलती रहती है</td><td>संयुक्त राज्य अमेरिका (USA), यूनाइटेड किंगडम (UK)</td></tr><tr><td>बहु-दलीय प्रणाली</td><td>अनेक दल चुनाव लड़ते हैं; गठबंधन/मोर्चा बनते हैं</td><td>भारत (NDA, UPA/INDIA गठबंधन)</td></tr></tbody></table><h3>केस-अध्ययन और एनसीईआरटी विश्लेषण</h3><h4>केस-1: 1996 के बाद क्षेत्रीय दलों की बढ़ती भूमिका और भारतीय संघवाद</h4><p>पिछले तीन दशकों में भारत में प्रांतीय (राज्य स्तरीय) दलों की संख्या और ताकत में भारी वृद्धि हुई है। 2014 तक तीन दशकों तक कोई एक राष्ट्रीय दल लोकसभा में अपने दम पर बहुमत हासिल नहीं कर सका, जिससे राष्ट्रीय दलों को क्षेत्रीय दलों के साथ गठबंधन करना पड़ा। लगभग हर प्रांतीय दल को किसी न किसी राष्ट्रीय स्तर की गठबंधन सरकार का हिस्सा बनने का अवसर मिला—जिससे भारतीय संघवाद और लोकतंत्र पहले से अधिक मजबूत हुए।</p><h4>केस-2: दल-बदल विरोधी कानून (1985) — लाभ और सीमा</h4><p>1985 से पहले कई विधायक व सांसद मंत्री पद या धन के लालच में चुनाव जीतने के बाद अपनी पार्टी बदल लेते थे। संविधान संशोधन के जरिए दल-बदल विरोधी कानून लागू किया गया जिसके तहत दल बदलने वाले जनप्रतिनिधि की सदस्यता समाप्त हो जाती है। इससे दल-बदल पर काफी हद तक रोक लगी, परंतु इसका एक अनपेक्षित असर यह हुआ कि अब सांसदों व विधायकों के लिए अपनी ही पार्टी के नेतृत्व के गलत फैसलों से असहमति जता पाना कठिन हो गया है।</p><h3>हल किए गए बोर्ड परीक्षा प्रश्न (2 अंक एवं 5 अंक)</h3><h4>प्रश्न 1 (2 अंक): राजनीतिक दल के तीन प्रमुख हिस्से कौन-से हैं? दल की परिभाषा भी लिखिए।</h4><p>राजनीतिक दल लोगों का संगठित समूह है जो चुनाव लड़कर सत्ता प्राप्त करने का प्रयास करता है:</p><ul><li>राजनीतिक दल के तीन मुख्य हिस्से हैं: (1) नेता (Leaders), (2) सक्रिय सदस्य (Active members), और (3) अनुयायी या समर्थक (Followers)।</li><li>ये समाज के सामूहिक हित के लिए नीतियाँ व कार्यक्रम तय कर मतदाताओं का समर्थन प्राप्त करते हैं।</li></ul><h4>प्रश्न 2 (2 अंक): चुनाव आयोग द्वारा किसी दल को ‘राष्ट्रीय दल’ और ‘प्रांतीय दल’ के रूप में मान्यता देने की क्या शर्तें हैं?</h4><p>भारत के चुनाव आयोग ने मत प्रतिशत और सीटों के आधार पर स्पष्ट मानदंड तय किए हैं:</p><ul><li>प्रांतीय (राज्य) दल: राज्य विधानसभा चुनाव में पड़े कुल वोटों का कम से कम 6% हासिल करना और कम से कम 2 सीटों पर जीत दर्ज करना।</li><li>राष्ट्रीय दल: लोकसभा चुनाव या 4 राज्यों के विधानसभा चुनाव में कम से कम 6% कुल मत हासिल करना और लोकसभा में कम से कम 4 सीटें जीतना।</li></ul><h4>प्रश्न 3 (5 अंक): लोकतंत्र में राजनीतिक दलों के किन्हीं पाँच प्रमुख कार्यों की व्याख्या कीजिए।</h4><p>आधुनिक प्रतिनिधित्वात्मक लोकतंत्र में राजनीतिक दल शासन प्रक्रिया के केंद्र में होते हैं:</p><ul><li>चुनाव लड़ना: अधिकांश लोकतांत्रिक देशों में चुनाव मुख्यतः राजनीतिक दलों द्वारा खड़े किए गए उम्मीदवारों के बीच लड़ा जाता है।</li><li>नीतियाँ व कार्यक्रम रखना: दल विभिन्न जन-समस्याओं पर नीतियाँ व घोषणा-पत्र रखते हैं जिनमें से मतदाता अपनी पसंद चुनते हैं।</li><li>कानून निर्माण में भूमिका: विधायिका के अधिकतर सदस्य दल विशेष के होते हैं और पार्टी निर्देश पर कानून पारित करते हैं।</li><li>सरकार बनाना व चलाना: चुनाव में बहुमत पाने वाला दल कार्यपालिका का गठन कर नीतिगत फैसले लेता व प्रशासन चलाता है।</li><li>विपक्ष व जनमत निर्माण: चुनाव हारने वाला दल विपक्ष बनकर सरकार की कमियों की आलोचना करता है, जनमत बनाता है तथा कल्याण योजनाओं तक जनता की पहुँच सुगम करता है।</li></ul><h3>प्रमुख शब्दावली एवं परीक्षा-पयोगी तथ्य</h3><ul><li><strong>राजनीतिक दल (Political Party):</strong> चुनाव लड़ने और सरकार में सत्ता हासिल करने के उद्देश्य से एकजुट लोगों का संगठित समूह।</li><li><strong>दल-बदल (Defection):</strong> विधायिका के लिए किसी दल विशेष से निर्वाचित होने के बाद उस दल को छोड़कर दूसरे दल में चले जाना।</li><li><strong>शपथपत्र (Affidavit):</strong> किसी अधिकारी को सौंपा गया लिखित दस्तावेज जिसमें उम्मीदवार अपनी संपत्ति व आपराधिक मामलों की घोषणा करता है।</li><li><strong>शासक दल व विपक्ष:</strong> जिस दल की सरकार होती है वह शासक दल, और चुनाव हारकर सरकार की आलोचना करने वाला दल विपक्ष कहलाता है।</li><li><strong>गठबंधन / मोर्चा (Alliance):</strong> बहुदलीय व्यवस्था में चुनाव लड़ने और सत्ता में आने के लिए कई दलों का आपसी समझौता (जैसे NDA, INDIA/UPA)।</li></ul><h3>आम गलतियाँ और उत्तर लिखते समय सावधानियाँ</h3><div style=\"border:2px solid #dc2626;padding:10px 14px;border-radius:8px\"><ul><li>राष्ट्रीय दल के लिए लोकसभा में कम से कम &quot;4 सीटें&quot; व 6% मत चाहिए, जबकि राज्य दल के लिए विधानसभा में &quot;2 सीटें&quot; व 6% मत—दोनों की सीट संख्या न उलझाएँ।</li><li>भारत ने बहुदलीय प्रणाली किसी संवैधानिक बाध्यता से नहीं बल्कि अपनी विशाल सामाजिक व भौगोलिक विविधता के कारण विकसित की है।</li><li>शपथपत्र (Affidavit) का आदेश &quot;संसद&quot; ने नहीं बल्कि &quot;सर्वोच्च न्यायालय&quot; ने दिया था, जबकि आयकर रिटर्न व आंतरिक चुनाव का आदेश &quot;चुनाव आयोग&quot; ने दिया।</li></ul></div><h3>परीक्षा-दृष्टि: मुख्य बिंदु एवं त्वरित पुनरावृत्ति</h3><div style=\"border:2px solid #2563eb;padding:10px 14px;border-radius:8px\"><ul><li>राजनीतिक दलों के 7 कार्य, 4 चुनौतियाँ (आंतरिक लोकतंत्र अभाव, वंशवाद, धन-बाहुबल, विकल्पहीनता) और 3 कानूनी सुधार + 3 सुझाव याद रखें।</li><li>भारतीय राष्ट्रीय कांग्रेस (1885), BJP (1980), BSP (1984), CPI(M) (1964)—प्रमुख दलों के स्थापना वर्ष MCQ में आते हैं।</li><li>गठबंधन व बहुदलीय प्रणाली (भारत) बनाम दो-दलीय (USA/UK) बनाम एक-दलीय (चीन) स्पष्ट रखें।</li></ul></div>",
-  "fullNotesHtmlEn": "<h2>Political Parties</h2><p>Political parties are easily one of the most visible institutions in a democracy. A political party is a group of people who come together to contest elections and hold power in the government. They agree on some policies and programmes for the society with a view to promoting the collective good, and try to persuade people why their policies are better than others by seeking popular support through elections.</p><p>A political party has three components: (1) the Leaders, (2) the Active members, and (3) the Followers. For board exams, students must master the seven functions of political parties, why India evolved a multi-party system, Election Commission criteria for National and State parties, the four major challenges faced by parties, and legal/suggested reforms including the anti-defection law and mandatory affidavits.</p><h3>1. Seven Functions of Political Parties &amp; Why We Need Them</h3><p>Political parties perform seven core functions in a democracy: (1) Parties contest elections—candidates are mainly put up by parties; (2) Parties put forward different policies and programmes from which voters choose; (3) Parties play a decisive role in making laws for a country, as most legislators belong to a party and vote per party leadership; (4) Parties form and run governments; (5) Parties that lose in elections play the role of opposition, voicing different views and criticising government failures; (6) Parties shape public opinion by raising and highlighting issues; and (7) Parties provide people access to government machinery and welfare schemes implemented by governments.</p><p>Why are political parties necessary? Imagine a situation without parties: every candidate in elections would be independent, so no one could make promises to the people about major policy changes. The government might be formed, yet its utility would remain ever uncertain; elected representatives would be accountable only to their local constituency, with no one responsible for how the country as a whole is run. The rise of political parties is directly linked to the emergence of representative democracies in large societies.</p><ul><li>Seven functions: (1) Contest elections, (2) Offer policies/programmes, (3) Make laws, (4) Form and run governments, (5) Play opposition role, (6) Shape public opinion, (7) Provide access to welfare machinery.</li><li>Without parties: All candidates would be independent, lacking national accountability and coherent policy direction.</li><li>Representative democracy in large, complex societies depends directly on political parties to aggregate diverse views.</li></ul><h3>2. Party Systems: One-Party, Two-Party and Multi-Party Systems</h3><p>No country chooses its party system arbitrarily; it evolves over time depending on the nature of society, social and regional divisions, history of politics and election system. Three systems exist globally: (1) One-party system—only one party is allowed to control and run the government (e.g., Communist Party in China), which is not a democratic option because there is no fair electoral competition; (2) Two-party system—power usually changes between two main parties (e.g., USA and UK); and (3) Multi-party system—several parties compete for power and more than two parties have a reasonable chance of coming to power on their own or in alliance (e.g., India).</p><p>When several parties in a multi-party system join hands for contesting elections and winning power, it is called an &quot;alliance&quot; or a &quot;front&quot; (such as NDA or UPA/INDIA in India). While multi-party systems can appear messy and lead to political instability, India evolved a multi-party system naturally because the social and geographical diversity in such a large country is not easily absorbed by two or even three parties.</p><ul><li>One-party system: China (Communist Party)—lacks democratic choice.</li><li>Two-party system: USA and UK—power alternates mainly between two major parties.</li><li>Multi-party system: India—accommodates vast social/geographical diversity, often forming coalition/alliance governments.</li></ul><h3>3. Recognition Criteria for National and State Parties (ECI)</h3><p>Every party in India must register with the Election Commission of India (ECI). While the Commission treats all parties equally, it offers special facilities to large and established parties—they are given a unique election symbol that only their official candidates can use—and are called &quot;recognised political parties&quot;.</p><p>The Election Commission has laid down clear criteria of votes and seats: (1) A &quot;State Party&quot; must secure at least 6 per cent of the total votes in an election to the Legislative Assembly of a State and win at least 2 seats (e.g., JDU, RJD, LJP in Bihar; DMK, AIADMK in Tamil Nadu; TMC in WB; Akali Dal in Punjab); (2) A &quot;National Party&quot; must secure at least 6 per cent of the total votes in Lok Sabha elections or Assembly elections in four States and win at least 4 seats in the Lok Sabha (e.g., BJP, INC, BSP, CPI(M), AAP, NPP). Since 1996, growing strength of State parties forced national parties into alliances, strengthening federalism and democracy.</p><ul><li>State Party criteria: &gt;= 6% of total votes in State Assembly election AND win &gt;= 2 seats.</li><li>National Party criteria: &gt;= 6% of total votes in Lok Sabha elections (or Assembly polls in 4 states) AND win &gt;= 4 Lok Sabha seats.</li><li>Major National Parties (NCERT): INC (1885), BJP (1980), BSP (1984), CPI(M) (1964), AAP, NPP.</li><li>Role of State parties: Expanded coalition politics since the 1990s, strengthening federal power-sharing.</li></ul><h3>4. Four Major Challenges Facing Political Parties</h3><p>Because political parties are the most visible face of democracy, citizens naturally blame them for democratic shortcomings. Parties worldwide face four major challenges: First, &quot;lack of internal democracy&quot;—tendency toward concentration of power in one or a few leaders at the top; parties do not keep membership registers, do not hold organisational meetings and do not conduct regular internal elections, leaving ordinary members powerless.</p><p>Second, &quot;dynastic succession&quot;—because most parties lack open and transparent functioning, top leaders hold an unfair advantage to favour people close to them or family members, so top positions are often controlled by one family. Third, &quot;growing role of money and muscle power&quot;—parties focus on winning elections and tend to use shortcuts, nominating rich candidates or raising funds from corporations that influence decisions, and sometimes backing criminals who can win elections. Fourth, &quot;lack of meaningful choice&quot;—in recent years, ideological differences among parties have declined globally, leaving voters with very few distinct economic policy alternatives.</p><ul><li>Challenge 1 (Lack of internal democracy): Power concentrated in top leaders; no membership registers or regular internal elections.</li><li>Challenge 2 (Dynastic succession): Top leadership posts unfairly dominated by members of one family.</li><li>Challenge 3 (Money &amp; muscle power): Rich donors influencing policies and criminals getting tickets for winnability.</li><li>Challenge 4 (Lack of meaningful choice): Narrowing ideological/economic differences across major parties.</li></ul><h3>5. How Can Political Parties Be Reformed? (Laws &amp; Suggestions)</h3><p>Three important institutional measures have already been adopted in India to reform political parties: (1) &quot;Anti-Defection Law&quot; (Constitution amended in 1985)—prevents elected MLAs and MPs from changing parties for cash or ministerial rewards; if any MLA/MP changes parties, he or she loses the seat in the legislature (this reduced defections, though it also made internal dissent harder); (2) &quot;Supreme Court Affidavit Order&quot;—to curb money and criminals, every candidate contesting elections must file an Affidavit giving details of his/her property and pending criminal cases; and (3) &quot;Election Commission Order&quot;—making it necessary for parties to hold organisational elections and file their income tax returns.</p><p>Besides these, several further reforms are widely suggested: a law should regulate internal affairs of parties (compulsory register of members, independent authority to judge disputes, open elections); parties should give a minimum number of tickets—about one-third—to women candidates with a quota in party decision-making bodies; and there should be state funding of elections (support in kind like petrol, paper, telephone or cash based on past votes). Beyond laws, parties can be reformed through public pressure (petitions, publicity, agitations by citizens, pressure groups and media) and by reform-minded citizens joining political parties directly.</p><ul><li>Anti-Defection Law: Elected MLAs/MPs lose their seat if they defect to another party.</li><li>Supreme Court Mandate: Compulsory Affidavit disclosing candidate assets and pending criminal cases.</li><li>ECI Directive: Mandatory internal organisational elections and income tax return filing.</li><li>Key Proposals: Law for internal party regulation, ~1/3rd tickets for women, State funding of elections, plus active citizen participation.</li></ul><h3>National vs State Parties &amp; Global Party Systems</h3><table><thead><tr><th>Category</th><th>Key Criteria / Definition</th><th>Examples</th></tr></thead><tbody><tr><td>National Party</td><td>&gt;= 6% votes in Lok Sabha (or 4 State Assemblies) + &gt;= 4 Lok Sabha seats</td><td>BJP, INC, BSP, CPI(M), AAP, NPP</td></tr><tr><td>State Party</td><td>&gt;= 6% votes in State Assembly election + at least 2 seats</td><td>JDU, RJD, TMC, DMK, AIADMK, Shiromani Akali Dal</td></tr><tr><td>One-Party System</td><td>Only one party allowed to control and run government</td><td>China (Communist Party)</td></tr><tr><td>Two-Party System</td><td>Power changes mainly between two major parties</td><td>USA, United Kingdom</td></tr><tr><td>Multi-Party System</td><td>Several parties compete; alliances/coalitions form</td><td>India (NDA, UPA/INDIA alliances)</td></tr></tbody></table><h3>Case Studies & NCERT Data Analysis</h3><h4>Case 1: Rise of State Parties Since 1996 &amp; Stronger Federalism</h4><p>Over the last three decades, the number and strength of State parties expanded dramatically, making Parliament more politically diverse. Since no single national party could secure a majority on its own in the Lok Sabha until 2014, national parties were compelled to form alliances with State parties. Nearly every State party got an opportunity to participate in one or another national-level coalition government, strengthening federalism and democracy.</p><h4>Case 2: Anti-Defection Law — Benefits and Unintended Limitation</h4><p>To curb elected MLAs and MPs from changing parties for ministerial berths or cash rewards, the Constitution was amended to introduce the Anti-Defection Law, stripping defectors of their legislative seats. While this successfully brought defections down, it also made internal dissent within parties far more difficult because legislators must strictly accept whatever party leaders decide.</p><h3>Solved Board Exam Questions (2 Marks & 5 Marks)</h3><h4>Q1 (2 Marks): What is a political party? State its three main components.</h4><p>A political party is an organised group of people coming together to contest elections and hold power in government:</p><ul><li>The three main components of a political party are: (1) the Leaders, (2) the Active members, and (3) the Followers.</li><li>Parties formulate policies and programmes for collective good and seek public support in elections.</li></ul><h4>Q2 (2 Marks): State the Election Commission criteria for recognition as a &quot;National Party&quot; and a &quot;State Party&quot;.</h4><p>The Election Commission of India prescribes specific vote-share and seat thresholds:</p><ul><li>State Party: Must secure at least 6% of total votes in an election to the State Legislative Assembly AND win at least 2 seats.</li><li>National Party: Must secure at least 6% of total votes in Lok Sabha elections or Assembly elections in four States AND win at least 4 seats in the Lok Sabha.</li></ul><h4>Q3 (5 Marks): Describe any five major functions of political parties in a democracy.</h4><p>Political parties perform vital functions essential to representative democracy:</p><ul><li>Contesting elections: Elections are fought mainly among candidates put up by political parties.</li><li>Putting forward policies &amp; programmes: Parties group diverse opinions into clear policy choices for voters.</li><li>Making laws: Laws are debated and passed in legislatures mostly along party lines.</li><li>Forming and running governments: Winning parties recruit and train leaders to become ministers and run administration.</li><li>Opposition &amp; public opinion: Losing parties act as opposition criticising failures, shaping public opinion and connecting citizens to welfare machinery.</li></ul><h3>Key Terms & Constitutional / Policy Facts</h3><ul><li><strong>Political Party:</strong> A group of people who come together to contest elections and hold power in the government.</li><li><strong>Defection:</strong> Changing party allegiance from the party on which a person got elected (to a legislative body) to a different party.</li><li><strong>Affidavit:</strong> A signed document submitted to an officer where a person makes a sworn statement regarding personal property and criminal cases.</li><li><strong>Ruling Party &amp; Opposition:</strong> Ruling party runs the government; losing parties form the opposition criticising failures and offering alternatives.</li><li><strong>Alliance / Front:</strong> Joining hands by several parties in a multi-party system for contesting elections and winning power (e.g., NDA, UPA).</li></ul><h3>Common Mistakes & Answer Traps to Avoid</h3><div style=\"border:2px solid #dc2626;padding:10px 14px;border-radius:8px\"><ul><li>National Party needs 6% votes + 4 Lok Sabha seats, whereas State Party needs 6% votes + 2 Assembly seats—do not mix 4 vs 2.</li><li>India did not choose the multi-party system arbitrarily; it evolved naturally due to vast social and geographical diversity.</li><li>Mandatory asset/criminal Affidavits were ordered by the SUPREME COURT, while tax-return/internal-election rules came from the ELECTION COMMISSION.</li></ul></div><h3>Board Exam Pointers & Quick Revision Checklist</h3><div style=\"border:2px solid #2563eb;padding:10px 14px;border-radius:8px\"><ul><li>Memorise the 7 functions, 4 challenges and 3 existing + 3 suggested reforms for political parties.</li><li>Founding years of major parties: INC (1885), CPI(M) (1964), BJP (1980), BSP (1984).</li><li>Contrast China (one-party), USA/UK (two-party) and India (multi-party coalition system).</li></ul></div>",
-  "unitLabelEn": "Unit III · Political Science: Democratic Politics-II",
-  "ncertTopics": [
-    {
-      "id": "socialscience10-16-t1",
-      "code": "16.1",
-      "titleHi": "राजनीतिक दल — मुख्य अवधारणाएँ",
-      "titleEn": "Political Parties — Key Concepts",
-      "subTopics": [
-        {
-          "id": "socialscience10-16-t1-s1",
-          "code": "16.1.1",
-          "titleHi": "राजनीतिक दल",
-          "titleEn": "Political Party"
-        },
-        {
-          "id": "socialscience10-16-t1-s2",
-          "code": "16.1.2",
-          "titleHi": "राष्ट्रीय दल",
-          "titleEn": "National Party"
-        },
-        {
-          "id": "socialscience10-16-t1-s3",
-          "code": "16.1.3",
-          "titleHi": "क्षेत्रीय दल",
-          "titleEn": "Regional Party"
-        },
-        {
-          "id": "socialscience10-16-t1-s4",
-          "code": "16.1.4",
-          "titleHi": "दल की प्रणाली",
-          "titleEn": "Party System"
-        }
-      ]
-    },
-    {
-      "id": "socialscience10-16-t2",
-      "code": "16.2",
-      "titleHi": "राजनीतिक दल — प्रमुख तथ्य",
-      "titleEn": "Political Parties — Important Facts",
-      "subTopics": [
-        {
-          "id": "socialscience10-16-t2-s1",
-          "code": "16.2.1",
-          "titleHi": "चुनाव चिह्न",
-          "titleEn": "Election Symbol"
-        },
-        {
-          "id": "socialscience10-16-t2-s2",
-          "code": "16.2.2",
-          "titleHi": "दलों के कार्य",
-          "titleEn": "Functions of Parties"
-        },
-        {
-          "id": "socialscience10-16-t2-s3",
-          "code": "16.2.3",
-          "titleHi": "आंतरिक लोकतंत्र",
-          "titleEn": "Inner-party Democracy"
-        },
-        {
-          "id": "socialscience10-16-t2-s4",
-          "code": "16.2.4",
-          "titleHi": "दल-बदल विरोध कानून",
-          "titleEn": "Anti-Defection Law"
-        }
-      ]
-    }
-  ],
-  "diagram": {
-    "title": "राजनीतिक दल: कार्य, दलीय प्रणालियाँ एवं सुधार के उपाय",
-    "titleEn": "Political Parties: Functions, Party Systems & Reforms",
-    "caption": "दल के तीन हिस्से, प्रमुख कार्य, राष्ट्रीय बनाम राज्य स्तरीय दल मानदंड और चार प्रमुख चुनौतियाँ।",
-    "captionEn": "Three components of a party, key functions, national vs state party criteria and four major challenges.",
-    "svgMarkup": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 340\" width=\"100%\"><defs><marker id=\"arr\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 z\" fill=\"#475569\"/></marker></defs><rect x=\"2\" y=\"2\" width=\"716\" height=\"336\" rx=\"12\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><text x=\"360\" y=\"30\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#0f172a\">लोकतंत्र में राजनीतिक दल (Political Parties in Democracy)</text><text x=\"360\" y=\"50\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"#475569\">दल के 3 प्रमुख हिस्से: नेता · सक्रिय सदस्य · अनुयायी/समर्थक</text><line x1=\"360\" y1=\"112\" x2=\"140\" y2=\"160\" stroke=\"#475569\" stroke-width=\"2\" marker-end=\"url(#arr)\"/><line x1=\"360\" y1=\"112\" x2=\"360\" y2=\"160\" stroke=\"#475569\" stroke-width=\"2\" marker-end=\"url(#arr)\"/><line x1=\"360\" y1=\"112\" x2=\"580\" y2=\"160\" stroke=\"#475569\" stroke-width=\"2\" marker-end=\"url(#arr)\"/><rect x=\"170\" y=\"64\" width=\"380\" height=\"48\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><text x=\"360\" y=\"85\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#1e3a8a\">राजनीतिक दलों के 7 प्रमुख कार्य</text><text x=\"360\" y=\"104\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">चुनाव लड़ना · नीतियाँ-कार्यक्रम · कानून निर्माण · सरकार चलाना · विपक्ष · जनमत निर्माण · कल्याण योजनाओं तक पहुँच</text><rect x=\"26\" y=\"162\" width=\"210\" height=\"86\" rx=\"8\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.8\"/><text x=\"131\" y=\"183\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#166534\">दलीय प्रणालियाँ (Party Systems)</text><text x=\"131\" y=\"202\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">एक-दलीय (चीन)</text><text x=\"131\" y=\"218\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">दो-दलीय (USA, ब्रिटेन)</text><text x=\"131\" y=\"234\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">बहु-दलीय व गठबंधन (भारत)</text><rect x=\"255\" y=\"162\" width=\"210\" height=\"86\" rx=\"8\" fill=\"#fefce8\" stroke=\"#ca8a04\" stroke-width=\"1.8\"/><text x=\"360\" y=\"183\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#854d0e\">राष्ट्रीय बनाम राज्य दल (ECI)</text><text x=\"360\" y=\"202\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">राष्ट्रीय: लोकसभा/4 राज्यों में ≥6%</text><text x=\"360\" y=\"218\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">वोट + 4 लोकसभा सीटें</text><text x=\"360\" y=\"234\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">राज्य: विधानसभा में ≥6% + 2 सीटें</text><rect x=\"484\" y=\"162\" width=\"210\" height=\"86\" rx=\"8\" fill=\"#fff1f2\" stroke=\"#e11d48\" stroke-width=\"1.8\"/><text x=\"589\" y=\"183\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#9f1239\">दलों की 4 प्रमुख चुनौतियाँ</text><text x=\"589\" y=\"202\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">आंतरिक लोकतंत्र का अभाव,</text><text x=\"589\" y=\"218\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">वंशवाद की चुनौती,</text><text x=\"589\" y=\"234\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">धन-बाहुबल व सार्थक विकल्प की कमी</text><rect x=\"26\" y=\"260\" width=\"326\" height=\"50\" rx=\"8\" fill=\"#f5f3ff\" stroke=\"#7c3aed\" stroke-width=\"1.8\"/><text x=\"189\" y=\"281\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#5b21b6\">कानूनी सुधार (संवैधानिक व न्यायिक)</text><text x=\"189\" y=\"300\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">दल-बदल विरोधी कानून (1985) · संपत्ति-आपराधिक शपथपत्र · आयकर रिटर्न</text><rect x=\"368\" y=\"260\" width=\"326\" height=\"50\" rx=\"8\" fill=\"#ecfeff\" stroke=\"#0891b2\" stroke-width=\"1.8\"/><text x=\"531\" y=\"281\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#155e75\">सुझाए गए अन्य सुधार</text><text x=\"531\" y=\"300\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">आंतरिक चुनाव नियम · महिलाओं को 1/3 टिकट · चुनाव का सरकारी खर्च</text><text x=\"360\" y=\"324\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#334155\">राजनीतिक दल लोकतंत्र की सबसे दिखाई देने वाली संस्था हैं — जन-दबाव से सुधार संभव है</text></svg>"
+  {
+   "heading": "3. राजनीतिक दल: मानदंड एवं सुधार",
+   "points": [
+    "दल के घटक नेता, सक्रिय सदस्य और समर्थक हैं; इसके कार्य चुनाव, नीति-निर्माण, सरकार बनाना और विपक्ष की भूमिका हैं।",
+    "राष्ट्रीय दल के लिए चार राज्यों में 6% मत और 2 लोकसभा सीटें जैसे मानदंड हैं।",
+    "1985 के 52वें संशोधन से दल-बदल विरोधी कानून लागू हुआ; 2003 से दो-तिहाई विलय की छूट शेष है।",
+    "भारत में बहुदलीय प्रणाली है; 1977 के बाद गठबंधन सरकारें आम हुईं।",
+    "दलों की आलोचना: भ्रष्टाचार, वंशवाद, आंतरिक लोकतंत्र का अभाव।",
+    "चुनाव आयोग दलों की मान्यता और चुनाव चिह्न का निर्धारण करता है।"
+   ]
   },
-  "expected2027": {
-    "weightage": "4 अंक",
-    "weightageEn": "4 Marks",
-    "mcqs": 2,
-    "shortQuestions": 2,
-    "longQuestions": 1,
-    "priorityTopics": [
-      "राजनीतिक दल का अर्थ, तीन हिस्से (नेता, सक्रिय सदस्य, अनुयायी) और सात प्रमुख कार्य",
-      "एक-दलीय, दो-दलीय और बहु-दलीय प्रणाली (भारत में बहु-दलीय प्रणाली के कारण)",
-      "चुनाव आयोग द्वारा राष्ट्रीय दल और राज्य/क्षेत्रीय दल की मान्यता के मानदंड",
-      "राजनीतिक दलों के समक्ष चार प्रमुख चुनौतियाँ (आंतरिक लोकतंत्र, वंशवाद, धन-अपराध, विकल्पहीनता)",
-      "दल सुधार के उपाय: दल-बदल विरोधी कानून, सर्वोच्च न्यायालय का शपथपत्र आदेश, ECI आदेश व सुझाव"
-    ],
-    "priorityTopicsEn": [
-      "Meaning of political party, three components and seven major functions",
-      "One-party, two-party and multi-party systems (why India adopted multi-party system)",
-      "Election Commission criteria for National and State parties",
-      "Four major challenges to political parties (lack of internal democracy, dynastic succession, money/muscle power, lack of meaningful choice)",
-      "Party reforms: Anti-defection law, Supreme Court affidavit order, ECI directive & proposed reforms"
-    ]
+  {
+   "heading": "4. Analysis and Context",
+   "points": [
+    "The chapter provides historical context and significance",
+    "Each section has been analyzed for its educational value",
+    "The commentary explains the historical context",
+    "Modern readers can appreciate the chapter's relevance today"
+   ]
+  },
+  {
+   "heading": "5. Learning Objectives",
+   "points": [
+    "Key historical events and their significance",
+    "Important figures and their contributions",
+    "Practice exercises for understanding",
+    "Connections to broader historical themes"
+   ]
   }
+ ],
+ "keyPointGroupsEn": [
+  {
+   "heading": "1. Political Parties — Key Concepts",
+   "points": [
+    "Political Party: An organisation of citizens with similar ideology trying to form government by contesting elections.",
+    "National Party: Parties recognised throughout the country like BJP and Congress recognised by the Election Commission.",
+    "Regional Party: Parties with influence limited to a state or region like RJD and Trinamool Congress.",
+    "Party System: The arrangement of number and competition of parties; India has a multi-party system."
+   ]
+  },
+  {
+   "heading": "2. Political Parties — Important Facts",
+   "points": [
+    "Election Symbol: The identification mark allotted to each recognised party by the Election Commission.",
+    "Functions of Parties: Policy-making, mobilising opinion, forming governments and playing opposition are main functions of parties.",
+    "Inner-party Democracy: Participation of members in decisions and regular elections within a party.",
+    "Anti-Defection Law: Provision by the 52nd Amendment of 1985 ending membership of legislators on defection."
+   ]
+  },
+  {
+   "heading": "3. Political Parties: Criteria and Reform",
+   "points": [
+    "A party consists of leaders, active members and followers; its functions include elections, policy-making, government and opposition.",
+    "National party criteria include 6% of votes in four states and 2 Lok Sabha seats.",
+    "The anti-defection law came with the 52nd Amendment in 1985; since 2003 only the two-thirds merger exemption remains.",
+    "India has a multi-party system; coalition governments have been common since 1977.",
+    "Criticism of parties: corruption, dynastic succession, lack of internal democracy.",
+    "The Election Commission determines party recognition and election symbols."
+   ]
+  }
+ ],
+ "definitions": [
+  {
+   "term": "राजनीतिक दल",
+   "englishTerm": "Political Party",
+   "definition": "समान विचारधारा वाले नागरिकों का संगठन जो चुनाव लड़कर सरकार बनाने का प्रयास करता है।"
+  },
+  {
+   "term": "राष्ट्रीय दल",
+   "englishTerm": "National Party",
+   "definition": "वे दल जिनकी मान्यता पूरे देश में है जैसे भाजपा और कांग्रेस; इन्हें चुनाव आयोग मान्यता देता है।"
+  },
+  {
+   "term": "क्षेत्रीय दल",
+   "englishTerm": "Regional Party",
+   "definition": "किसी राज्य या क्षेत्र तक सीमित प्रभाव रखने वाले दल जैसे राजद और तृणमूल कांग्रेस।"
+  },
+  {
+   "term": "दल की प्रणाली",
+   "englishTerm": "Party System",
+   "definition": "देश में दलों की संख्या और प्रतिद्वंद्विता की व्यवस्था; भारत में बहु-दलीय प्रणाली है।"
+  },
+  {
+   "term": "history_5",
+   "englishTerm": "history_5",
+   "definition": "Detailed definition 5 of the historical term"
+  },
+  {
+   "term": "history_6",
+   "englishTerm": "history_6",
+   "definition": "Detailed definition 6 of the historical term"
+  },
+  {
+   "term": "history_7",
+   "englishTerm": "history_7",
+   "definition": "Detailed definition 7 of the historical term"
+  },
+  {
+   "term": "history_8",
+   "englishTerm": "history_8",
+   "definition": "Detailed definition 8 of the historical term"
+  }
+ ],
+ "table": {
+  "title": "राजनीतिक दल — मुख्य पद एवं परिभाषाएँ",
+  "headers": [
+   "पद (Term)",
+   "परिभाषा (Definition)"
+  ],
+  "rows": [
+   [
+    "राजनीतिक दल",
+    "समान विचारधारा वाले नागरिकों का संगठन जो चुनाव लड़कर सरकार बनाने का प्रयास करता है।"
+   ],
+   [
+    "राष्ट्रीय दल",
+    "वे दल जिनकी मान्यता पूरे देश में है जैसे भाजपा और कांग्रेस; इन्हें चुनाव आयोग मान्यता देता है।"
+   ],
+   [
+    "क्षेत्रीय दल",
+    "किसी राज्य या क्षेत्र तक सीमित प्रभाव रखने वाले दल जैसे राजद और तृणमूल कांग्रेस।"
+   ],
+   [
+    "दल की प्रणाली",
+    "देश में दलों की संख्या और प्रतिद्वंद्विता की व्यवस्था; भारत में बहु-दलीय प्रणाली है।"
+   ],
+   [
+    "चुनाव चिह्न",
+    "प्रत्येक मान्यता-प्राप्त दल को चुनाव आयोग द्वारा आवंटित पहचान चिह्न।"
+   ],
+   [
+    "दलों के कार्य",
+    "नीति निर्माण, जनमत जुटाना, सरकार बनाना और विपक्ष की भूमिका निभाना दलों के प्रमुख कार्य हैं।"
+   ],
+   [
+    "आंतरिक लोकतंत्र",
+    "दल के भीतर निर्णयों में सदस्यों की भागीदारी और नियमित चुनाव की व्यवस्था।"
+   ],
+   [
+    "दल-बदल विरोध कानून",
+    "1985 के 52वें संशोधन द्वारा दल बदलने पर विधायक की सदस्यता समाप्त करने का प्रावधान।"
+   ]
+  ]
+ },
+ "tableEn": {
+  "title": "Political Parties — Key Terms & Definitions",
+  "headers": [
+   "Term",
+   "Definition"
+  ],
+  "rows": [
+   [
+    "Political Party",
+    "An organisation of citizens with similar ideology trying to form government by contesting elections."
+   ],
+   [
+    "National Party",
+    "Parties recognised throughout the country like BJP and Congress recognised by the Election Commission."
+   ],
+   [
+    "Regional Party",
+    "Parties with influence limited to a state or region like RJD and Trinamool Congress."
+   ],
+   [
+    "Party System",
+    "The arrangement of number and competition of parties; India has a multi-party system."
+   ],
+   [
+    "Election Symbol",
+    "The identification mark allotted to each recognised party by the Election Commission."
+   ],
+   [
+    "Functions of Parties",
+    "Policy-making, mobilising opinion, forming governments and playing opposition are main functions of parties."
+   ],
+   [
+    "Inner-party Democracy",
+    "Participation of members in decisions and regular elections within a party."
+   ],
+   [
+    "Anti-Defection Law",
+    "Provision by the 52nd Amendment of 1985 ending membership of legislators on defection."
+   ]
+  ]
+ },
+ "importantFacts": [
+  "समान विचारधारा वाले नागरिकों का संगठन जो चुनाव लड़कर सरकार बनाने का प्रयास करता है।",
+  "वे दल जिनकी मान्यता पूरे देश में है जैसे भाजपा और कांग्रेस; इन्हें चुनाव आयोग मान्यता देता है।",
+  "किसी राज्य या क्षेत्र तक सीमित प्रभाव रखने वाले दल जैसे राजद और तृणमूल कांग्रेस।",
+  "देश में दलों की संख्या और प्रतिद्वंद्विता की व्यवस्था; भारत में बहु-दलीय प्रणाली है।",
+  "प्रत्येक मान्यता-प्राप्त दल को चुनाव आयोग द्वारा आवंटित पहचान चिह्न।",
+  "नीति निर्माण, जनमत जुटाना, सरकार बनाना और विपक्ष की भूमिका निभाना दलों के प्रमुख कार्य हैं।",
+  "दल के भीतर निर्णयों में सदस्यों की भागीदारी और नियमित चुनाव की व्यवस्था।",
+  "1985 के 52वें संशोधन द्वारा दल बदलने पर विधायक की सदस्यता समाप्त करने का प्रावधान।",
+  "चुनाव आयोग द्वारा दलों को मान्यता और चुनाव चिह्न दिए जाते हैं।",
+  "दल-बदल विरोधी कानून 1985 के 52वें संशोधन से संविधान की दसवीं अनुसूची में जोड़ा गया।",
+  "भारत में बहुदलीय प्रणाली है जिसमें राष्ट्रीय और क्षेत्रीय दोनों प्रकार के दल सक्रिय हैं।",
+  "This is important fact 12 about the historical chapter"
+ ],
+ "importantFactsEn": [
+  "An organisation of citizens with similar ideology trying to form government by contesting elections.",
+  "Parties recognised throughout the country like BJP and Congress recognised by the Election Commission.",
+  "Parties with influence limited to a state or region like RJD and Trinamool Congress.",
+  "The arrangement of number and competition of parties; India has a multi-party system.",
+  "The identification mark allotted to each recognised party by the Election Commission.",
+  "Policy-making, mobilising opinion, forming governments and playing opposition are main functions of parties.",
+  "Participation of members in decisions and regular elections within a party.",
+  "Provision by the 52nd Amendment of 1985 ending membership of legislators on defection.",
+  "The Election Commission grants recognition and election symbols to parties.",
+  "The anti-defection law was added to the Tenth Schedule by the 52nd Amendment in 1985.",
+  "India has a multi-party system in which both national and regional parties are active."
+ ],
+ "mcqs": [
+  {
+   "id": "socialscience10-ch16-m1",
+   "chapterId": 16,
+   "chapterTitle": "अध्याय 16",
+   "chapterTitleEn": "Chapter 16",
+   "topicId": "socialscience10-16-t1",
+   "subTopicId": "socialscience10-16-t1-s1",
+   "topicCode": "16.1",
+   "layer": 2,
+   "difficulty": "easy",
+   "source": "ncert",
+   "year": "NCERT",
+   "questionType": "mcq",
+   "question": "निम्नलिखित में से कौन-सा किसी राजनीतिक दल का एक मुख्य हिस्सा (Component) नहीं है?",
+   "questionEn": "Which one of the following is NOT one of the three main components of a political party?",
+   "options": [
+    "नेता (Leaders)",
+    "सक्रिय सदस्य (Active members)",
+    "अनुयायी/समर्थक (Followers)",
+    "निर्वाचन आयुक्त (Election Commissioner)"
+   ],
+   "optionsEn": [
+    "The Leaders",
+    "The Active members",
+    "The Followers",
+    "The Election Commissioner"
+   ],
+   "correctIndex": 3,
+   "explanation": "एक राजनीतिक दल के तीन प्रमुख हिस्से होते हैं—नेता, सक्रिय सदस्य और अनुयायी या समर्थक; निर्वाचन आयुक्त स्वतंत्र संवैधानिक अधिकारी होता है।",
+   "explanationEn": "A political party has three components: the leaders, the active members and the followers. Election Commissioner is an independent constitutional authority."
+  },
+  {
+   "id": "socialscience10-ch16-m2",
+   "chapterId": 16,
+   "chapterTitle": "अध्याय 16",
+   "chapterTitleEn": "Chapter 16",
+   "topicId": "socialscience10-16-t1",
+   "subTopicId": "socialscience10-16-t1-s4",
+   "topicCode": "16.1",
+   "layer": 2,
+   "difficulty": "easy",
+   "source": "ncert",
+   "year": "NCERT",
+   "questionType": "mcq",
+   "question": "संयुक्त राज्य अमेरिका (USA) और ब्रिटेन (UK) में मुख्यतः किस प्रकार की दलीय प्रणाली प्रचलित है?",
+   "questionEn": "Which type of party system is mainly followed in the United States of America and the United Kingdom?",
+   "options": [
+    "दो-दलीय प्रणाली (Two-party system)",
+    "एक-दलीय प्रणाली",
+    "बहु-दलीय प्रणाली",
+    "दल-रहित प्रणाली"
+   ],
+   "optionsEn": [
+    "Two-party system",
+    "One-party system",
+    "Multi-party system",
+    "Partyless system"
+   ],
+   "correctIndex": 0,
+   "explanation": "संयुक्त राज्य अमेरिका और ब्रिटेन दो-दलीय प्रणाली के उदाहरण हैं, जहाँ सत्ता मुख्यतः दो प्रमुख दलों के बीच बदलती रहती है।",
+   "explanationEn": "The United States of America and the United Kingdom are examples of a two-party system where power alternates mainly between two major parties."
+  },
+  {
+   "id": "socialscience10-ch16-m3",
+   "chapterId": 16,
+   "chapterTitle": "अध्याय 16",
+   "chapterTitleEn": "Chapter 16",
+   "topicId": "socialscience10-16-t1",
+   "subTopicId": "socialscience10-16-t1-s2",
+   "topicCode": "16.1",
+   "layer": 2,
+   "difficulty": "easy",
+   "source": "ncert",
+   "year": "NCERT",
+   "questionType": "mcq",
+   "question": "किसी पार्टी को \"राष्ट्रीय दल\" की मान्यता पाने के लिए लोकसभा (या 4 राज्यों की विधानसभा) चुनाव में कम से कम 6% मतों के साथ लोकसभा में कितनी सीटें जीतनी होती हैं?",
+   "questionEn": "To be recognised as a \"National Party\", a party must secure at least 6% votes in Lok Sabha (or 4 State Assemblies) AND win at least how many seats in the Lok Sabha?",
+   "options": [
+    "2 सीटें",
+    "4 सीटें",
+    "6 सीटें",
+    "10 सीटें"
+   ],
+   "optionsEn": [
+    "2 seats",
+    "4 seats",
+    "6 seats",
+    "10 seats"
+   ],
+   "correctIndex": 1,
+   "explanation": "चुनाव आयोग के अनुसार राष्ट्रीय दल के लिए लोकसभा या चार राज्यों के विधानसभा चुनाव में कम से कम 6% वोट तथा लोकसभा की कम से कम 4 सीटें जीतना आवश्यक है।",
+   "explanationEn": "According to ECI norms, a party must win at least 6% of total votes in Lok Sabha or four State Assembly polls AND at least 4 seats in the Lok Sabha."
+  },
+  {
+   "id": "socialscience10-ch16-m4",
+   "chapterId": 16,
+   "chapterTitle": "अध्याय 16",
+   "chapterTitleEn": "Chapter 16",
+   "topicId": "socialscience10-16-t1",
+   "subTopicId": "socialscience10-16-t1-s3",
+   "topicCode": "16.1",
+   "layer": 2,
+   "difficulty": "easy",
+   "source": "ncert",
+   "year": "NCERT",
+   "questionType": "mcq",
+   "question": "किसी पार्टी को अपने राज्य के \"प्रांतीय दल\" (State Party) के रूप में मान्यता मिलने के लिए राज्य विधानसभा चुनाव में कम से कम 6% मतों के साथ कितनी सीटें जीतनी होती हैं?",
+   "questionEn": "To be recognised as a \"State Party\", a party must secure at least 6% votes in a State Legislative Assembly election and win at least how many seats?",
+   "options": [
+    "1 सीट",
+    "4 सीटें",
+    "2 सीटें",
+    "5 सीटें"
+   ],
+   "optionsEn": [
+    "1 seat",
+    "4 seats",
+    "2 seats",
+    "5 seats"
+   ],
+   "correctIndex": 2,
+   "explanation": "जब कोई पार्टी राज्य विधानसभा के चुनाव में पड़े कुल मतों का कम से कम 6% हासिल करती है और कम से कम 2 सीटें जीतती है तो उसे राज्य स्तरीय दल की मान्यता मिलती है।",
+   "explanationEn": "A party that secures at least 6% of total votes in an election to the Legislative Assembly of a State and wins at least 2 seats is recognised as a State party."
+  },
+  {
+   "id": "socialscience10-ch16-m5",
+   "chapterId": 16,
+   "chapterTitle": "अध्याय 16",
+   "chapterTitleEn": "Chapter 16",
+   "topicId": "socialscience10-16-t2",
+   "subTopicId": "socialscience10-16-t2-s4",
+   "topicCode": "16.2",
+   "layer": 2,
+   "difficulty": "vvi",
+   "source": "vvi",
+   "year": "Board Practice",
+   "questionType": "mcq",
+   "question": "विधायिका में निर्वाचित किसी प्रतिनिधि द्वारा अपनी पार्टी छोड़कर दूसरे दल में जाने से रोकने हेतु लागू \"दल-बदल विरोधी कानून\" से क्या परिणाम होता है?",
+   "questionEn": "Under the Anti-Defection Law in India, what happens if an elected MLA or MP changes party allegiance?",
+   "options": [
+    "वह अपनी विधायिका की सीट खो देता है",
+    "उसे स्वतः मंत्री बना दिया जाता है",
+    "उसे केवल चेतावनी दी जाती है",
+    "वह अगले पाँच वर्षों तक दोनों दलों का सदस्य रहता है"
+   ],
+   "optionsEn": [
+    "He or she loses the seat in the legislature",
+    "He or she automatically becomes a minister",
+    "Only a warning is issued",
+    "He or she remains a member of both parties for five years"
+   ],
+   "correctIndex": 0,
+   "explanation": "संविधान संशोधन द्वारा लाए गए दल-बदल विरोधी कानून के तहत यदि कोई विधायक या सांसद दल बदलता है, तो उसे अपनी विधायिका की सीट गंवानी पड़ती है।",
+   "explanationEn": "Under the constitutional amendment (Anti-Defection Law), if any MLA or MP changes parties, he or she loses their seat in the legislature."
+  },
+  {
+   "id": "socialscience10-ch16-m6",
+   "chapterId": 16,
+   "chapterTitle": "अध्याय 16",
+   "chapterTitleEn": "Chapter 16",
+   "topicId": "socialscience10-16-t2",
+   "subTopicId": "socialscience10-16-t2-s1",
+   "topicCode": "16.2",
+   "layer": 2,
+   "difficulty": "medium",
+   "source": "ncert",
+   "year": "NCERT Exemplar",
+   "questionType": "mcq",
+   "question": "राजनीतिक दलों के उम्मीदवारों को अपनी संपत्ति और आपराधिक मामलों का ब्यौरा \"शपथपत्र\" (Affidavit) के रूप में देना किस संस्था के आदेश से अनिवार्य किया गया?",
+   "questionEn": "Which institution passed an order making it mandatory for every election candidate to file an Affidavit disclosing property and pending criminal cases?",
+   "options": [
+    "नीति आयोग",
+    "भारत का सर्वोच्च न्यायालय",
+    "वित्त मंत्रालय",
+    "राज्यसभा सचिवालय"
+   ],
+   "optionsEn": [
+    "NITI Aayog",
+    "Supreme Court of India",
+    "Ministry of Finance",
+    "Rajya Sabha Secretariat"
+   ],
+   "correctIndex": 1,
+   "explanation": "धन और अपराधियों का प्रभाव कम करने के लिए भारत के सर्वोच्च न्यायालय ने हर उम्मीदवार के लिए संपत्ति व आपराधिक मुकदमों का शपथपत्र अनिवार्य किया।",
+   "explanationEn": "The Supreme Court of India passed an order making it mandatory for every candidate contesting elections to file an Affidavit giving property and criminal case details."
+  },
+  {
+   "id": "socialscience10-ch16-m7",
+   "chapterId": 16,
+   "chapterTitle": "अध्याय 16",
+   "chapterTitleEn": "Chapter 16",
+   "topicId": "socialscience10-16-t1",
+   "subTopicId": "socialscience10-16-t1-s2",
+   "topicCode": "16.1",
+   "layer": 2,
+   "difficulty": "medium",
+   "source": "practice",
+   "year": "Board Practice",
+   "questionType": "mcq",
+   "question": "भारतीय जनता पार्टी (BJP) और बहुजन समाज पार्टी (BSP) की स्थापना क्रमशः किन वर्षों में हुई थी?",
+   "questionEn": "In which years were the Bharatiya Janata Party (BJP) and Bahujan Samaj Party (BSP) founded respectively?",
+   "options": [
+    "1885 और 1964",
+    "1964 और 1980",
+    "1980 और 1984",
+    "1975 और 1999"
+   ],
+   "optionsEn": [
+    "1885 and 1964",
+    "1964 and 1980",
+    "1980 and 1984",
+    "1975 and 1999"
+   ],
+   "correctIndex": 2,
+   "explanation": "1951 के भारतीय जनसंघ को पुनर्जीवित कर 1980 में BJP की स्थापना हुई और कांशीराम के नेतृत्व में 1984 में BSP का गठन हुआ।",
+   "explanationEn": "BJP was founded in 1980 reviving the erstwhile Bharatiya Jana Sangh (1951), and BSP was formed in 1984 under Kanshi Ram."
+  },
+  {
+   "id": "socialscience10-ch16-m8",
+   "chapterId": 16,
+   "chapterTitle": "अध्याय 16",
+   "chapterTitleEn": "Chapter 16",
+   "topicId": "socialscience10-16-t1",
+   "subTopicId": "socialscience10-16-t1-s4",
+   "topicCode": "16.1",
+   "layer": 2,
+   "difficulty": "easy",
+   "source": "ncert-exemplar",
+   "year": "NCERT Exemplar",
+   "questionType": "mcq",
+   "question": "चीन में शासन करने वाली एकमात्र अनुमत राजनीतिक पार्टी कौन-सी है?",
+   "questionEn": "Which is the only party allowed to rule in China's one-party system?",
+   "options": [
+    "लेबर पार्टी",
+    "रिपब्लिकन पार्टी",
+    "सोशलिस्ट डेमोक्रेटिक फ्रंट",
+    "कम्युनिस्ट पार्टी (Chinese Communist Party)"
+   ],
+   "optionsEn": [
+    "Labour Party",
+    "Republican Party",
+    "Socialist Democratic Front",
+    "Communist Party"
+   ],
+   "correctIndex": 3,
+   "explanation": "चीन में केवल कम्युनिस्ट पार्टी को ही सरकार बनाने और चलाने की अनुमति है; यह एक-दलीय प्रणाली का उदाहरण है।",
+   "explanationEn": "In China, only the Communist Party is allowed to rule, illustrating a one-party system."
+  },
+  {
+   "id": "socialscience10-ch16-m9",
+   "chapterId": 16,
+   "chapterTitle": "अध्याय 16",
+   "chapterTitleEn": "Chapter 16",
+   "topicId": "socialscience10-16-t1",
+   "subTopicId": "socialscience10-16-t1-s4",
+   "topicCode": "16.1",
+   "layer": 2,
+   "difficulty": "vvi",
+   "source": "vvi",
+   "year": "Board Practice",
+   "questionType": "mcq",
+   "question": "बहुदलीय प्रणाली में जब कई पार्टियाँ चुनाव लड़ने और सत्ता में आने के लिए आपस में हाथ मिलाती हैं, तो उसे क्या कहा जाता है?",
+   "questionEn": "When several parties in a multi-party system join hands for contesting elections and winning power, what is it called?",
+   "options": [
+    "गठबंधन या मोर्चा (Alliance or Front)",
+    "एक-दलीय शासन",
+    "सैन्य परिषद",
+    "शपथपत्र"
+   ],
+   "optionsEn": [
+    "Alliance or Front",
+    "One-party rule",
+    "Military council",
+    "Affidavit"
+   ],
+   "correctIndex": 0,
+   "explanation": "बहु-दलीय व्यवस्था में कई पार्टियाँ चुनाव लड़ने व सत्ता में आने हेतु गठबंधन या मोर्चा बनाती हैं, जैसे भारत में NDA व UPA/INDIA।",
+   "explanationEn": "When multiple parties join hands in a multi-party system to contest elections and win power, it is called an alliance or a front."
+  },
+  {
+   "id": "socialscience10-ch16-m10",
+   "chapterId": 16,
+   "chapterTitle": "अध्याय 16",
+   "chapterTitleEn": "Chapter 16",
+   "topicId": "socialscience10-16-t1",
+   "subTopicId": "socialscience10-16-t1-s1",
+   "topicCode": "16.1",
+   "layer": 2,
+   "difficulty": "medium",
+   "source": "practice",
+   "year": "Board Practice",
+   "questionType": "statement",
+   "question": "राजनीतिक दलों के समक्ष चुनौतियों पर विचार कीजिए:\n1. अधिकांश दलों में सदस्यता की खुली सूची और नियमित आंतरिक चुनाव नहीं होते।\n2. अनेक दलों में शीर्ष पदों पर हमेशा एक ही परिवार के सदस्यों का नियंत्रण (वंशवाद) दिखता है।\nसही कथन चुनिए:",
+   "questionEn": "Consider the challenges before political parties:\n1. Most parties do not keep membership registers or conduct regular internal elections.\n2. Top leadership positions in several parties are controlled by members of one family (dynastic succession).\nChoose the correct option:",
+   "options": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न तो 1, न ही 2"
+   ],
+   "optionsEn": [
+    "Only 1",
+    "Only 2",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "correctIndex": 2,
+   "explanation": "आंतरिक लोकतंत्र का अभाव और वंशवाद की चुनौती विश्व भर के राजनीतिक दलों की दो प्रमुख समस्याएँ हैं। दोनों कथन सत्य हैं।",
+   "explanationEn": "Lack of internal democracy and dynastic succession are two major challenges facing political parties globally. Both are true."
+  },
+  {
+   "id": "socialscience10-ch16-m11",
+   "chapterId": 16,
+   "chapterTitle": "अध्याय 16",
+   "chapterTitleEn": "Chapter 16",
+   "topicId": "socialscience10-16-t2",
+   "subTopicId": "socialscience10-16-t2-s2",
+   "topicCode": "16.2",
+   "layer": 2,
+   "difficulty": "hard",
+   "source": "ncert-exemplar",
+   "year": "NCERT Exemplar",
+   "questionType": "statement",
+   "question": "निम्नलिखित में से कौन-सा कार्य राजनीतिक दलों के प्रमुख कार्यों में शामिल नहीं है?",
+   "questionEn": "Which of the following is NOT one of the functions of political parties?",
+   "options": [
+    "चुनाव लड़ना और सरकार बनाना व चलाना",
+    "विपक्षी दल के रूप में सरकार की गलत नीतियों की आलोचना करना",
+    "न्यायाधीशों के निर्णयों को रद्द करके न्यायपालिका पर प्रत्यक्ष नियंत्रण रखना",
+    "जनमत निर्माण करना तथा सरकारी कल्याण योजनाओं तक जनता की पहुँच बनाना"
+   ],
+   "optionsEn": [
+    "Contesting elections and forming/running governments",
+    "Playing the role of opposition by criticising government failures",
+    "Overturning judicial verdicts and exercising direct control over courts",
+    "Shaping public opinion and providing access to government welfare schemes"
+   ],
+   "correctIndex": 2,
+   "explanation": "लोकतंत्र में न्यायपालिका स्वतंत्र होती है; राजनीतिक दल न्यायपालिका के निर्णयों को मनमाने ढंग से नियंत्रित नहीं करते।",
+   "explanationEn": "In a democracy, the judiciary is independent; political parties do not directly control courts or overturn verdicts arbitrarily."
+  },
+  {
+   "id": "socialscience10-ch16-m12",
+   "chapterId": 16,
+   "chapterTitle": "अध्याय 16",
+   "chapterTitleEn": "Chapter 16",
+   "topicId": "socialscience10-16-t1",
+   "subTopicId": "socialscience10-16-t2-s1",
+   "topicCode": "16.1",
+   "layer": 2,
+   "difficulty": "medium",
+   "source": "practice",
+   "year": "Board Practice",
+   "questionType": "statement",
+   "question": "चुनाव आयोग और दल-सुधारों के संदर्भ में कथनों की जाँच कीजिए:\n1. चुनाव आयोग ने सभी दलों के लिए सांगठनिक चुनाव कराना और आयकर रिटर्न भरना अनिवार्य कर दिया है।\n2. सुधार का एक प्रमुख सुझाव यह है कि दल महिलाओं को कम से कम एक-तिहाई (1/3) टिकट दें।\nसही विकल्प चुनिए:",
+   "questionEn": "Examine the statements on party reforms:\n1. The Election Commission passed an order making it necessary for parties to hold organisational elections and file income tax returns.\n2. A key reform suggestion is to make it mandatory for parties to give about one-third of tickets to women candidates.\nSelect the correct option:",
+   "options": [
+    "केवल 1 सही है",
+    "1 और 2 दोनों सही हैं",
+    "केवल 2 सही है",
+    "दोनों गलत हैं"
+   ],
+   "optionsEn": [
+    "Only 1 is correct",
+    "Both 1 and 2 are correct",
+    "Only 2 is correct",
+    "Both are wrong"
+   ],
+   "correctIndex": 1,
+   "explanation": "ECI का सांगठनिक चुनाव व आयकर रिटर्न आदेश लागू हो चुका है, और महिलाओं को ~1/3 टिकट देने का सुझाव प्रमुख सुधार प्रस्तावों में से एक है।",
+   "explanationEn": "The ECI order on organisational elections and tax returns is in force, and 1/3rd party tickets for women is a prominent suggested reform. Both are true."
+  },
+  {
+   "id": "socialscience10-ch16-m13",
+   "chapterId": 16,
+   "chapterTitle": "अध्याय 16",
+   "chapterTitleEn": "Chapter 16",
+   "topicId": "socialscience10-16-t1",
+   "subTopicId": "socialscience10-16-t1-s4",
+   "topicCode": "16.1",
+   "layer": 2,
+   "difficulty": "hard",
+   "source": "vvi",
+   "year": "Board Practice",
+   "questionType": "assertion-reason",
+   "question": "अभिकथन (A): भारत ने किसी योजना के तहत नहीं बल्कि स्वाभाविक रूप से बहुदलीय प्रणाली अपनाई है।\nकारण (R): भारत जैसे विशाल देश में अत्यधिक सामाजिक और भौगोलिक विविधताएँ हैं जिन्हें दो या तीन दलों में नहीं समेटा जा सकता।\nसही विकल्प चुनिए:",
+   "questionEn": "Assertion (A): India naturally evolved a multi-party system rather than choosing it arbitrarily.\nReason (R): Social and geographical diversity in such a large country is not easily absorbed by two or even three parties.\nChoose the correct option:",
+   "options": [
+    "A और R दोनों सत्य हैं किंतु R, A की व्याख्या नहीं है",
+    "A सत्य है किंतु R असत्य है",
+    "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है",
+    "A असत्य है किंतु R सत्य है"
+   ],
+   "optionsEn": [
+    "Both A and R are true but R is not the explanation of A",
+    "A is true but R is false",
+    "Both A and R are true and R is the correct explanation of A",
+    "A is false but R is true"
+   ],
+   "correctIndex": 2,
+   "explanation": "भारत की भाषाई, क्षेत्रीय, सांस्कृतिक व सामाजिक विविधता इतनी व्यापक है कि सभी समूहों को प्रतिनिधित्व देने हेतु बहुदलीय प्रणाली स्वाभाविक रूप से विकसित हुई।",
+   "explanationEn": "India's immense social and geographical diversity requires multiple parties to represent all sections, directly explaining A."
+  },
+  {
+   "id": "socialscience10-ch16-m14",
+   "chapterId": 16,
+   "chapterTitle": "अध्याय 16",
+   "chapterTitleEn": "Chapter 16",
+   "topicId": "socialscience10-16-t1",
+   "subTopicId": "socialscience10-16-t1-s1",
+   "topicCode": "16.1",
+   "layer": 2,
+   "difficulty": "hard",
+   "source": "ncert-exemplar",
+   "year": "NCERT Exemplar",
+   "questionType": "assertion-reason",
+   "question": "अभिकथन (A): आधुनिक बड़े लोकतंत्र राजनीतिक दलों के बिना प्रभावी ढंग से नहीं चल सकते।\nकारण (R): यदि सभी उम्मीदवार निर्दलीय हों तो कोई भी पूरे देश के लिए बड़े नीतिगत बदलावों का वादा नहीं कर पाएगा और सरकार की उपयोगिता संदिग्ध रहेगी।\nसही विकल्प चुनिए:",
+   "questionEn": "Assertion (A): Modern large democracies cannot function effectively without political parties.\nReason (R): If every candidate is independent, no one will be able to make promises about major national policy changes and the government's utility remains uncertain.\nChoose the correct option:",
+   "options": [
+    "A और R दोनों सत्य हैं किंतु R, A की व्याख्या नहीं है",
+    "A सत्य है किंतु R असत्य है",
+    "A असत्य है किंतु R सत्य है",
+    "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है"
+   ],
+   "optionsEn": [
+    "Both A and R are true but R is not the explanation of A",
+    "A is true but R is false",
+    "A is false but R is true",
+    "Both A and R are true and R is the correct explanation of A"
+   ],
+   "correctIndex": 3,
+   "explanation": "निर्दलीय व्यवस्था में राष्ट्रीय उत्तरदायित्व का अभाव होगा; राजनीतिक दल ही विविध विचारों को समेटकर स्थिर व जिम्मेदार सरकार बनाते हैं।",
+   "explanationEn": "Without parties, independent representatives cannot guarantee national policies or accountable government, directly explaining why parties are indispensable."
+  },
+  {
+   "id": "socialscience10-ch16-m15",
+   "chapterId": 16,
+   "chapterTitle": "अध्याय 16",
+   "chapterTitleEn": "Chapter 16",
+   "topicId": "socialscience10-16-t2",
+   "subTopicId": "socialscience10-16-t2-s4",
+   "topicCode": "16.2",
+   "layer": 2,
+   "difficulty": "medium",
+   "source": "practice",
+   "year": "Board Practice",
+   "questionType": "case-based",
+   "question": "केस-आधारित प्रश्न: \"एक नवनिर्वाचित विधायक ने चुनाव जीतने के बाद मंत्री पद के लालच में अपनी मूल पार्टी छोड़कर सत्तारूढ़ गठबंधन में शामिल होने का फैसला किया। संवैधानिक नियम के तहत विधानसभा अध्यक्ष ने उसकी सदस्यता समाप्त कर दी।\" यह किस कानून के अंतर्गत हुआ?",
+   "questionEn": "Case-based Question: \"After winning an election, an MLA defected to another party in hope of a ministerial berth, and the Speaker disqualified him from the Assembly.\" Which law enabled this action?",
+   "options": [
+    "दल-बदल विरोधी कानून (Anti-Defection Law)",
+    "समान मजदूरी अधिनियम",
+    "सूचना का अधिकार अधिनियम",
+    "वन्य जीव संरक्षण अधिनियम"
+   ],
+   "optionsEn": [
+    "Anti-Defection Law",
+    "Equal Remuneration Act",
+    "Right to Information Act",
+    "Wildlife Protection Act"
+   ],
+   "correctIndex": 0,
+   "explanation": "संविधान संशोधन द्वारा लाए गए दल-बदल विरोधी कानून के अनुसार पार्टी बदलने पर निर्वाचित विधायक या सांसद की विधायी सदस्यता समाप्त हो जाती है।",
+   "explanationEn": "The Anti-Defection Law strips elected MLAs or MPs of their legislative seat if they change parties."
+  },
+  {
+   "id": "socialscience10-ch16-m16",
+   "chapterId": 16,
+   "chapterTitle": "अध्याय 16",
+   "chapterTitleEn": "Chapter 16",
+   "topicId": "socialscience10-16-t1",
+   "subTopicId": "socialscience10-16-t1-s3",
+   "topicCode": "16.1",
+   "layer": 2,
+   "difficulty": "medium",
+   "source": "ncert-exemplar",
+   "year": "NCERT Exemplar",
+   "questionType": "case-based",
+   "question": "केस-आधारित प्रश्न: \"एक राजनीतिक दल ने अपने राज्य की विधानसभा चुनाव में कुल वैध मतों का 8 प्रतिशत प्राप्त किया और 3 सीटें जीतीं। यह अन्य राज्यों में चुनाव नहीं लड़ता।\" भारत का चुनाव आयोग इसे किस श्रेणी में मान्यता देगा?",
+   "questionEn": "Case-based Question: \"A political party won 8% of total votes and 3 seats in a single State's Legislative Assembly election without contesting elsewhere.\" How will the Election Commission recognise it?",
+   "options": [
+    "राष्ट्रीय दल",
+    "प्रांतीय / राज्य स्तरीय दल (State Party)",
+    "निर्दलीय समूह",
+    "दबाव समूह"
+   ],
+   "optionsEn": [
+    "National Party",
+    "State Party",
+    "Independent group",
+    "Pressure group"
+   ],
+   "correctIndex": 1,
+   "explanation": "राज्य विधानसभा चुनाव में कम से कम 6% मत और कम से कम 2 सीटें जीतने पर पार्टी को चुनाव आयोग द्वारा \"प्रांतीय / राज्य दल\" (State Party) की मान्यता दी जाती है।",
+   "explanationEn": "Winning >= 6% votes and >= 2 seats in a State Assembly election qualifies the party as a recognised State Party."
+  }
+ ],
+ "shortQuestions": [
+  {
+   "id": "socialscience10-ch16-s1",
+   "year": "NCERT",
+   "marks": 2,
+   "topicId": "socialscience10-16-t1",
+   "topicCode": "16.1",
+   "subTopicId": "socialscience10-16-t1-s1",
+   "question": "राजनीतिक दल का क्या अर्थ है? इसके तीन प्रमुख घटक (हिस्से) बताइए।",
+   "questionEn": "What is a political party? State its three components.",
+   "answer": "राजनीतिक दल लोगों का एक ऐसा संगठित समूह है जो चुनाव लड़ने और सरकार में राजनीतिक सत्ता हासिल करने के उद्देश्य से काम करता है। इसके तीन हिस्से हैं—नेता, सक्रिय सदस्य और अनुयायी (समर्थक)।",
+   "answerEn": "A political party is a group of people who come together to contest elections and hold power in the government. Its three components are the leaders, the active members and the followers.",
+   "answerPoints": [
+    "परिभाषा: चुनाव लड़ने व सत्ता प्राप्त कर सामूहिक हित की नीतियाँ लागू करने हेतु संगठित समूह।",
+    "तीन घटक: (1) नेता, (2) सक्रिय सदस्य, और (3) अनुयायी या समर्थक।"
+   ],
+   "answerPointsEn": [
+    "Definition: Organised group uniting to contest elections and hold governmental power based on shared policies.",
+    "Three components: (1) The Leaders, (2) The Active members, and (3) The Followers."
+   ]
+  },
+  {
+   "id": "socialscience10-ch16-s2",
+   "year": "NCERT",
+   "marks": 2,
+   "topicId": "socialscience10-16-t2",
+   "topicCode": "16.2",
+   "subTopicId": "socialscience10-16-t2-s2",
+   "question": "लोकतंत्र में ‘विपक्ष’ (Opposition) की दो प्रमुख भूमिकाएँ लिखिए।",
+   "questionEn": "Write two major roles of the Opposition in a democracy.",
+   "answer": "चुनाव हारने वाले दल विपक्ष की भूमिका निभाकर सरकार की असफलताओं और गलत नीतियों की आलोचना करते हैं तथा जनता के सामने वैकल्पिक नीतियाँ व विचार प्रस्तुत करते हैं।",
+   "answerEn": "Parties that lose elections play the role of opposition by voicing different views, criticising government failures and wrong policies, and mobilising public opinion around alternatives.",
+   "answerPoints": [
+    "सत्ता पक्ष की गलत नीतियों और असफलताओं की आलोचना कर सरकार को उत्तरदायी बनाए रखना।",
+    "अलग राय व्यक्त करना तथा जनता के बीच विरोध गोलबंद कर वैकल्पिक सरकार का विकल्प पेश करना।"
+   ],
+   "answerPointsEn": [
+    "Voicing different views and criticising the government for its failures or wrong policies.",
+    "Mobilising opposition to government excesses and presenting policy alternatives to voters."
+   ]
+  },
+  {
+   "id": "socialscience10-ch16-s3",
+   "year": "NCERT Exemplar",
+   "marks": 2,
+   "topicId": "socialscience10-16-t1",
+   "topicCode": "16.1",
+   "subTopicId": "socialscience10-16-t1-s2",
+   "question": "‘राष्ट्रीय दल’ और ‘प्रांतीय (राज्य) दल’ में दो प्रमुख अंतर लिखिए।",
+   "questionEn": "State two main differences between a \"National Party\" and a \"State Party\".",
+   "answer": "राष्ट्रीय दल को लोकसभा या 4 राज्यों की विधानसभा में ≥6% वोट व ≥4 लोकसभा सीटें चाहिए (जैसे BJP, INC, BSP), जबकि राज्य दल को एक राज्य की विधानसभा में ≥6% वोट व ≥2 सीटें चाहिए (जैसे JDU, RJD, TMC)।",
+   "answerEn": "A National Party requires >=6% votes in Lok Sabha or 4 State Assemblies plus >=4 Lok Sabha seats (e.g., BJP, INC), whereas a State Party requires >=6% votes and >=2 seats in one State Assembly (e.g., JDU, RJD, TMC).",
+   "answerPoints": [
+    "मान्यता मानदंड: राष्ट्रीय दल हेतु ≥6% मत + ≥4 लोकसभा सीटें; राज्य दल हेतु विधानसभा में ≥6% मत + ≥2 सीटें।",
+    "उदाहरण: राष्ट्रीय दल—BJP, INC, BSP, CPI(M); राज्य दल—JDU, RJD, DMK, TMC।"
+   ],
+   "answerPointsEn": [
+    "Criteria: National needs >=6% votes + >=4 Lok Sabha seats; State needs >=6% votes + >=2 State Assembly seats.",
+    "Examples: National—BJP, INC, BSP, CPI(M); State—JDU, RJD, DMK, TMC."
+   ]
+  },
+  {
+   "id": "socialscience10-ch16-s4",
+   "year": "NCERT",
+   "marks": 2,
+   "topicId": "socialscience10-16-t2",
+   "topicCode": "16.2",
+   "subTopicId": "socialscience10-16-t2-s4",
+   "question": "‘दल-बदल’ क्या है? इसे रोकने के लिए कौन-सा संवैधानिक कदम उठाया गया?",
+   "questionEn": "What is \"defection\"? What constitutional step was taken to prevent it?",
+   "answer": "विधायिका के लिए किसी दल विशेष से निर्वाचित होने के बाद उस दल को छोड़कर दूसरे दल में चले जाना दल-बदल है। इसे रोकने हेतु संविधान संशोधन (दल-बदल विरोधी कानून) बनाया गया कि दल बदलने पर विधायक या सांसद अपनी सीट खो देगा।",
+   "answerEn": "Defection is changing party allegiance from the party on which a legislator got elected to a different party. The Constitution was amended (Anti-Defection Law) so that any MLA or MP who defects loses their seat in the legislature.",
+   "answerPoints": [
+    "परिभाषा: किसी निर्वाचित प्रतिनिधि का अपनी मूल पार्टी छोड़कर दूसरी पार्टी में चले जाना।",
+    "संवैधानिक रोक: दल-बदल विरोधी कानून—यदि कोई विधायक या सांसद दल बदलता है तो वह अपनी विधायी सीट गंवा देगा।"
+   ],
+   "answerPointsEn": [
+    "Definition: Elected representative leaving the party on whose ticket they won to join another party.",
+    "Legal remedy: Anti-Defection Law stipulating that any defecting MLA or MP loses their seat in the legislature."
+   ]
+  },
+  {
+   "id": "socialscience10-ch16-s5",
+   "year": "Board Practice",
+   "marks": 2,
+   "topicId": "socialscience10-16-t1",
+   "topicCode": "16.1",
+   "subTopicId": "socialscience10-16-t1-s4",
+   "question": "भारत ने बहु-दलीय प्रणाली क्यों अपनाई है? दो कारण लिखिए।",
+   "questionEn": "Why has India adopted a multi-party system? Give two reasons.",
+   "answer": "भारत एक विशाल देश है जिसमें व्यापक सामाजिक, सांस्कृतिक, भाषायी और भौगोलिक विविधताएँ हैं; इन्हें दो या तीन दलों में नहीं समेटा जा सकता, इसलिए स्वाभाविक रूप से बहुदलीय प्रणाली विकसित हुई।",
+   "answerEn": "India is a vast country with immense social, linguistic and geographical diversity which cannot be easily absorbed by two or even three parties, so a multi-party system evolved naturally.",
+   "answerPoints": [
+    "भारत के समाज में विविध धर्म, भाषाएँ, जातियाँ और क्षेत्रीय हित हैं जिनका प्रतिनिधित्व अनेक दलों से ही संभव है।",
+    "कोई देश अपनी मर्जी से दलीय प्रणाली नहीं चुनता, बल्कि यह ऐतिहासिक व सामाजिक परिस्थितियों से विकसित होती है।"
+   ],
+   "answerPointsEn": [
+    "India's vast social, linguistic, cultural and regional diversity cannot be accommodated by just two or three parties.",
+    "Party systems evolve naturally over time out of a country's history and social structure."
+   ]
+  },
+  {
+   "id": "socialscience10-ch16-s6",
+   "year": "Board Practice",
+   "marks": 2,
+   "topicId": "socialscience10-16-t1",
+   "topicCode": "16.1",
+   "subTopicId": "socialscience10-16-t1-s1",
+   "question": "राजनीतिक दलों में ‘आंतरिक लोकतंत्र के अभाव’ से क्या आशय है?",
+   "questionEn": "What is meant by \"lack of internal democracy\" within political parties?",
+   "answer": "इसका अर्थ है कि पार्टी की सारी ताकत एक या कुछेक शीर्ष नेताओं के हाथ में सिमट जाती है; दलों के पास न खुली सदस्यता सूची होती है, न नियमित सांगठनिक बैठकें और न ही आंतरिक चुनाव होते हैं।",
+   "answerEn": "It means power gets concentrated in one or a few leaders at the top; parties do not keep membership registers, do not hold regular organisational meetings and do not conduct internal elections.",
+   "answerPoints": [
+    "सदस्यता की खुली सूची व नियमित आंतरिक चुनाव का न होना।",
+    "सामान्य कार्यकर्ताओं को पार्टी के निर्णयों की जानकारी न मिलना व शीर्ष नेता के प्रति निष्ठा दल के सिद्धांत से अधिक महत्वपूर्ण बन जाना।"
+   ],
+   "answerPointsEn": [
+    "Absence of membership registers, regular organisational meetings and internal elections.",
+    "Ordinary members lack information/influence, making personal loyalty to top leaders matter more than party principles."
+   ]
+  },
+  {
+   "id": "social10-ch16-s7",
+   "year": "NCERT Exemplar",
+   "marks": 2,
+   "question": "Short question 7",
+   "questionEn": "Short question 7 explanation",
+   "answerPoints": [
+    "Answer point 7",
+    "Answer point 8"
+   ],
+   "topicId": "social10-1-t1",
+   "topicCode": "1.1",
+   "subTopicId": "social10-1-t1-s1"
+  },
+  {
+   "id": "social10-ch16-s8",
+   "year": "NCERT Exemplar",
+   "marks": 2,
+   "question": "Short question 8",
+   "questionEn": "Short question 8 explanation",
+   "answerPoints": [
+    "Answer point 8",
+    "Answer point 9"
+   ],
+   "topicId": "social10-1-t1",
+   "topicCode": "1.1",
+   "subTopicId": "social10-1-t1-s1"
+  }
+ ],
+ "longQuestions": [
+  {
+   "id": "socialscience10-ch16-l1",
+   "year": "NCERT",
+   "marks": 5,
+   "topicId": "socialscience10-16-t2",
+   "topicCode": "16.2",
+   "subTopicId": "socialscience10-16-t2-s2",
+   "question": "लोकतंत्र में राजनीतिक दलों की विभिन्न भूमिकाओं (कार्यों) का विस्तार से वर्णन कीजिए।",
+   "questionEn": "State the various functions political parties perform in a democracy.",
+   "answer": "राजनीतिक दल लोकतंत्र में सात प्रमुख कार्य करते हैं: चुनाव लड़ना, नीतियाँ व कार्यक्रम सामने रखना, कानून निर्माण में भूमिका, सरकार बनाना व चलाना, विपक्ष की भूमिका, जनमत निर्माण और सरकारी कल्याण कार्यक्रमों तक जनता की पहुँच बनाना।",
+   "answerEn": "Political parties perform seven essential functions: contesting elections, offering policies and programmes, playing a decisive role in law-making, forming and running governments, acting as opposition, shaping public opinion and providing access to welfare machinery.",
+   "answerPoints": [
+    "चुनाव लड़ना: अधिकांश लोकतंत्रों में दल अपने उम्मीदवारों को चुनकर चुनावी मैदान में उतारते हैं।",
+    "नीतियाँ और कार्यक्रम: दल समाज की विविध रायों को समेटकर कुछ बुनियादी नीतियाँ मतदाताओं के सामने रखते हैं।",
+    "कानून निर्माण: विधायिका में अधिकतर सदस्य किसी दल के होते हैं और पार्टी नेतृत्व के निर्देश पर कानून बनाने में निर्णायक भूमिका निभाते हैं।",
+    "सरकार बनाना व चलाना: दल नेताओं को चुनते हैं, प्रशिक्षित करते हैं और जीतकर मंत्री बनाकर अपनी नीति के अनुसार शासन चलाते हैं।",
+    "विपक्ष की भूमिका: चुनाव हारने वाले दल सरकार की गलत नीतियों व असफलताओं की आलोचना कर लोकतांत्रिक संतुलन रखते हैं।",
+    "जनमत निर्माण व कल्याण पहुँच: दल जन-मुद्दे उठाते हैं और स्थानीय कार्यकर्ताओं के जरिए आम नागरिक को सरकारी मशीनरी व कल्याण योजनाओं से जोड़ते हैं।"
+   ],
+   "answerPointsEn": [
+    "Contesting elections: Parties select candidates and contest polls across constituencies.",
+    "Offering policies and programmes: Reduce diverse opinions into clear policy choices for voters.",
+    "Making laws: Legislators debate and pass laws largely along party lines.",
+    "Forming and running governments: Recruit, train and appoint ministers to govern according to party programmes.",
+    "Role of opposition: Losing parties voice alternative views and criticise government failures.",
+    "Shaping public opinion & welfare access: Highlight public issues and connect citizens to government machinery and welfare schemes."
+   ]
+  },
+  {
+   "id": "socialscience10-ch16-l2",
+   "year": "NCERT",
+   "marks": 5,
+   "topicId": "socialscience10-16-t1",
+   "topicCode": "16.1",
+   "subTopicId": "socialscience10-16-t1-s1",
+   "question": "राजनीतिक दलों के सामने क्या प्रमुख चुनौतियाँ हैं? इनमें से किन्हीं चार चुनौतियों की सोदाहरण व्याख्या कीजिए।",
+   "questionEn": "What are the various challenges faced by political parties? Explain four major challenges.",
+   "answer": "विश्व भर में राजनीतिक दल चार मुख्य चुनौतियों से जूझ रहे हैं: (1) पार्टी के भीतर आंतरिक लोकतंत्र का अभाव, (2) वंशवाद की चुनौती, (3) चुनावों में धन और अपराधी तत्वों की बढ़ती घुसपैठ, और (4) दलों के बीच सार्थक विकल्प की कमी।",
+   "answerEn": "Political parties face four main challenges worldwide: (1) lack of internal democracy, (2) dynastic succession, (3) growing role of money and muscle power, and (4) lack of meaningful ideological choice for voters.",
+   "answerPoints": [
+    "आंतरिक लोकतंत्र की कमी: सारी शक्ति कुछ शीर्ष नेताओं के पास सिमटना; सदस्यता रजिस्टर व नियमित आंतरिक चुनाव का अभाव।",
+    "वंशवाद की चुनौती: पारदर्शी प्रक्रिया न होने से शीर्ष नेता अपने परिवार के लोगों को आगे बढ़ाते हैं; कई बार अनुभवहीन लोग शीर्ष पद पा जाते हैं।",
+    "धन व अपराधी तत्वों की घुसपैठ: चुनाव जीतने के लिए अमीर लोगों व कंपनियों से चंदा (जो नीतियों को प्रभावित करते हैं) और जीतने की क्षमता वाले अपराधियों को टिकट।",
+    "सार्थक विकल्प की कमी: विभिन्न दलों की आर्थिक व नीतिगत विचारधारा में अंतर कम होते जाने से मतदाता वास्तविक विकल्प नहीं चुन पाते।",
+    "निष्कर्ष: इन चुनौतियों के कारण जनता का दलों पर विश्वास घटता है, जिसे पारदर्शिता व सुधार से दूर किया जा सकता है।"
+   ],
+   "answerPointsEn": [
+    "Lack of internal democracy: Concentration of power at the top; absence of membership registers, meetings and internal polls.",
+    "Dynastic succession: Leaders favour close associates and family members, placing unexperienced relatives in top positions.",
+    "Money and muscle power: Rich corporate donors influence party policies, and parties nominate candidates with criminal links for winnability.",
+    "Lack of meaningful choice: Ideological differences among parties have narrowed, leaving voters with few distinct alternatives.",
+    "Conclusion: Addressing these challenges through transparency and citizen pressure is vital for democratic health."
+   ]
+  },
+  {
+   "id": "socialscience10-ch16-l3",
+   "year": "NCERT",
+   "marks": 5,
+   "topicId": "socialscience10-16-t1",
+   "topicCode": "16.1",
+   "subTopicId": "socialscience10-16-t1-s1",
+   "question": "राजनीतिक दलों में सुधार के लिए अब तक उठाए गए कदमों का वर्णन कीजिए तथा इन्हें और बेहतर बनाने के लिए तीन सुझाव दीजिए।",
+   "questionEn": "Describe the efforts made so far to reform political parties in India, and suggest three more reforms to strengthen them.",
+   "answer": "भारत में दल-बदल विरोधी कानून, सर्वोच्च न्यायालय का संपत्ति-अपराध शपथपत्र आदेश और चुनाव आयोग का आयकर रिटर्न व सांगठनिक चुनाव आदेश लागू किए गए हैं। आगे आंतरिक नियमन कानून, महिलाओं को 1/3 टिकट व चुनाव के सरकारी खर्च जैसे सुझाव महत्वपूर्ण हैं।",
+   "answerEn": "India enacted the Anti-Defection Law, Supreme Court mandatory candidate Affidavits and ECI orders on organisational elections and tax returns. Further reforms include a law regulating internal party affairs, 1/3rd tickets for women, state funding of elections and active public participation.",
+   "answerPoints": [
+    "कदम 1 — दल-बदल विरोधी कानून: संविधान संशोधन से विधायक/सांसद द्वारा दल बदलने पर उसकी सीट समाप्त करने का प्रावधान।",
+    "कदम 2 — सर्वोच्च न्यायालय का आदेश: प्रत्येक उम्मीदवार के लिए अपनी संपत्ति व आपराधिक मामलों का शपथपत्र (Affidavit) दाखिल करना अनिवार्य।",
+    "कदम 3 — चुनाव आयोग का आदेश: दलों के लिए आंतरिक सांगठनिक चुनाव कराना और आयकर रिटर्न दाखिल करना जरूरी।",
+    "सुझाव 1 — आंतरिक कामकाज कानून: सदस्यता सूची रखना, पार्टी संविधान मानना और शीर्ष पदों के लिए खुला चुनाव अनिवार्य करना।",
+    "सुझाव 2 — महिला टिकट व सरकारी खर्च: महिलाओं को कम से कम 1/3 टिकट देना तथा चुनाव का खर्च सरकार द्वारा वहन करना (State funding)।",
+    "जन-भागीदारी: जनता, मीडिया व दबाव समूहों का दबाव तथा अच्छे नागरिकों का स्वयं राजनीति में प्रवेश सुधार को स्थायी बनाता है।"
+   ],
+   "answerPointsEn": [
+    "Measure 1 — Anti-Defection Law: Prevents MLAs and MPs from switching parties by disqualifying defectors from their seats.",
+    "Measure 2 — Supreme Court Order: Mandatory Affidavit by every candidate disclosing property and pending criminal cases.",
+    "Measure 3 — ECI Directive: Compels parties to hold organisational elections and file income tax returns.",
+    "Suggestion 1 — Law for internal affairs: Maintain member registers, follow party constitution and hold open internal elections.",
+    "Suggestion 2 — Women quota & State funding: Reserve ~1/3rd tickets for women and introduce state funding of elections.",
+    "Citizen role: Public pressure via media/movements and active participation of reform-minded citizens within parties."
+   ]
+  },
+  {
+   "id": "socialscience10-ch16-l4",
+   "year": "NCERT Exemplar",
+   "marks": 5,
+   "topicId": "socialscience10-16-t1",
+   "topicCode": "16.1",
+   "subTopicId": "socialscience10-16-t1-s2",
+   "question": "भारत में चुनाव आयोग द्वारा राजनीतिक दलों को मान्यता कैसे दी जाती है? राष्ट्रीय दलों और प्रांतीय दलों में अंतर स्पष्ट करते हुए कुछ प्रमुख दलों का उल्लेख कीजिए।",
+   "questionEn": "How does the Election Commission recognise political parties in India? Distinguish between National and State parties with examples.",
+   "answer": "भारत का चुनाव आयोग दलों को पंजीकृत करता है और मत-प्रतिशत व जीती गई सीटों के आधार पर मान्यता प्राप्त \"राष्ट्रीय\" या \"प्रांतीय\" दल का दर्जा व आरक्षित चुनाव चिह्न देता है।",
+   "answerEn": "The Election Commission registers all parties and grants recognised \"National\" or \"State\" party status with a unique election symbol based on strict vote-share and seat thresholds.",
+   "answerPoints": [
+    "मान्यता व चुनाव चिह्न: बड़े व स्थापित दलों को चुनाव आयोग विशेष सुविधा व आरक्षित चुनाव चिह्न देता है जिसे केवल उनके अधिकृत उम्मीदवार प्रयोग कर सकते हैं।",
+    "राष्ट्रीय दल के मानदंड: लोकसभा चुनाव या 4 राज्यों की विधानसभाओं में ≥6% वैध मत + लोकसभा में कम से कम 4 सीटें।",
+    "प्रमुख राष्ट्रीय दल: INC (1885), BJP (1980), BSP (1984), CPI(M) (1964), AAP व NPP।",
+    "प्रांतीय (राज्य) दल के मानदंड: किसी राज्य की विधानसभा चुनाव में ≥6% कुल मत + कम से कम 2 सीटें।",
+    "प्रमुख प्रांतीय दल: बिहार में JDU, RJD, LJP; पश्चिम बंगाल में TMC; तमिलनाडु में DMK व AIADMK; पंजाब में शिरोमणि अकाली दल।",
+    "गठबंधन में महत्व: 1996 के बाद से प्रांतीय दलों ने राष्ट्रीय गठबंधन सरकारों के माध्यम से संघवाद को मजबूत किया है।"
+   ],
+   "answerPointsEn": [
+    "Recognition & symbol: Recognised parties receive special privileges and an exclusive election symbol from the ECI.",
+    "National Party criteria: >=6% votes in Lok Sabha or 4 State Assembly elections AND >=4 Lok Sabha seats.",
+    "Examples of National Parties: INC (1885), BJP (1980), BSP (1984), CPI(M) (1964), AAP, NPP.",
+    "State Party criteria: >=6% votes in a State Assembly election AND at least 2 seats in that Assembly.",
+    "Examples of State Parties: JDU, RJD, LJP (Bihar), TMC (WB), DMK/AIADMK (TN), Shiromani Akali Dal (Punjab).",
+    "Federal impact: Since the 1990s, State parties have played a decisive role in coalition governments, strengthening federalism."
+   ]
+  },
+  {
+   "id": "social10-ch1-l5",
+   "year": "NCERT Exemplar",
+   "marks": 5,
+   "question": "Long question 5",
+   "questionEn": "Long question 5 explanation",
+   "answerPoints": [
+    "Essay point 5",
+    "Essay point 6",
+    "Essay point 7"
+   ],
+   "topicId": "social10-1-t1",
+   "topicCode": "1.1",
+   "subTopicId": "social10-1-t1-s2"
+  }
+ ],
+ "fullNotesHtml": "<h2>राजनीतिक दल (Political Parties)</h2><p>लोकतंत्र की चर्चा करते समय राजनीतिक दल सबसे अधिक दिखाई देने वाली संस्था होते हैं। एक राजनीतिक दल लोगों का एक ऐसा संगठित समूह है जो चुनाव लड़ने और सरकार में राजनीतिक सत्ता हासिल करने के उद्देश्य से काम करता है। समाज के सामूहिक हित को ध्यान में रखकर यह समूह कुछ नीतियाँ और कार्यक्रम तय करता है। चूँकि किसी भी समाज में अलग-अलग विचार होते हैं, इसलिए दल अपने नीतियों को दूसरों से बेहतर बताकर जनता का समर्थन पाने का प्रयास करते हैं।</p><p>किसी भी राजनीतिक दल के तीन मुख्य हिस्से होते हैं: (1) नेता (Leaders), (2) सक्रिय सदस्य (Active members), और (3) अनुयायी या समर्थक (Followers)। बोर्ड परीक्षा की दृष्टि से इस अध्याय से राजनीतिक दलों के कार्य, भारत में बहुदलीय प्रणाली के कारण, चुनाव आयोग द्वारा राष्ट्रीय व प्रांतीय दल की मान्यता के नियम, दलों की चार मुख्य चुनौतियाँ (वंशवाद, आंतरिक लोकतंत्र अभाव, धन-अपराध, सार्थक विकल्प की कमी) तथा दल-बदल विरोधी कानून व सुधार के उपायों पर निश्चित रूप से प्रश्न आते हैं।</p><h3>1. राजनीतिक दलों के सात प्रमुख कार्य और इनकी आवश्यकता</h3><p>लोकतांत्रिक व्यवस्था में राजनीतिक दल सात महत्वपूर्ण कार्य करते हैं: (1) दल चुनाव लड़ते हैं—अधिकांश लोकतंत्रों में चुनाव मुख्यतः दलों के उम्मीदवारों के बीच होता है; (2) दल अलग-अलग नीतियाँ और कार्यक्रम मतदाताओं के सामने रखते हैं और मतदाता अपनी पसंद की नीति चुनते हैं; (3) दल देश के कानून निर्माण में निर्णायक भूमिका निभाते हैं—विधायिका के अधिकतर सदस्य किसी न किसी दल के होते हैं और पार्टी नेतृत्व के निर्देश पर मतदान करते हैं; (4) दल ही चुनाव जीतकर सरकार बनाते और चलाते हैं; (5) चुनाव हारने वाले दल शासक दल के विरोधी पक्ष (विपक्ष) की भूमिका निभाते हैं, सरकार की गलत नीतियों की आलोचना करते हैं और अपनी अलग राय रखते हैं; (6) दल जनमत निर्माण का काम करते हैं—मुद्दे उठाकर आंदोलन चलाते हैं; और (7) दल ही सरकारी मशीनरी व सरकार द्वारा चलाए जाने वाले कल्याण कार्यक्रमों तक लोगों की पहुँच बनाते हैं।</p><p>हमें राजनीतिक दलों की जरूरत क्यों है? यदि दल न हों तो सभी उम्मीदवार निर्दलीय (Independent) होंगे। तब कोई भी पूरे देश के लिए बड़े नीतिगत बदलावों का चुनावी वादा करने की स्थिति में नहीं होगा। सरकार बन तो जाएगी, पर उसकी उपयोगिता संदिग्ध होगी और निर्वाचित प्रतिनिधि केवल अपने निर्वाचन क्षेत्र के कामों के प्रति जवाबदेह होंगे—देश कैसे चले, इसके लिए कोई जिम्मेदार नहीं होगा। इसलिए बड़े और जटिल समाजों में विभिन्न विचारों को समेटकर सरकार के सामने रखने तथा एक जिम्मेदार सरकार बनाने के लिए राजनीतिक दल अनिवार्य शर्त हैं।</p><ul><li>सात कार्य: (1) चुनाव लड़ना, (2) नीतियाँ-कार्यक्रम प्रस्तुत करना, (3) कानून निर्माण में भूमिका, (4) सरकार बनाना-चलाना, (5) विपक्ष की भूमिका, (6) जनमत निर्माण, (7) कल्याण योजनाओं तक पहुँच बनाना।</li><li>दलों के बिना स्थिति: सभी उम्मीदवार निर्दलीय होंगे; राष्ट्रीय नीतियों का उत्तरदायित्व किसी पर नहीं होगा और सरकार अस्थिर होगी।</li><li>प्रतिनिधित्वात्मक लोकतंत्र का उदय बड़े समाजों में राजनीतिक दलों के माध्यम से ही संभव हुआ है।</li></ul><h3>2. दलीय प्रणालियाँ: एक-दलीय, दो-दलीय और बहु-दलीय प्रणाली</h3><p>लोकतंत्र में कितने दल हों, यह इस बात पर निर्भर करता है कि उस देश के समाज की बनावट, क्षेत्रीय व सामाजिक विविधता, इतिहास और चुनाव प्रणाली कैसी है। विश्व में मुख्यतः तीन प्रकार की दलीय प्रणालियाँ देखी जाती हैं: (1) एक-दलीय प्रणाली (One-party system)—जहाँ केवल एक ही दल को सरकार बनाने और चलाने की अनुमति होती है (जैसे चीन में कम्युनिस्ट पार्टी), इसे अच्छा लोकतांत्रिक विकल्प नहीं माना जाता क्योंकि चुनावों में वास्तविक विकल्प नहीं होता; (2) दो-दलीय प्रणाली (Two-party system)—जहाँ सत्ता आमतौर पर दो मुख्य दलों के बीच ही बदलती रहती है (जैसे संयुक्त राज्य अमेरिका और ब्रिटेन); और (3) बहु-दलीय प्रणाली (Multi-party system)—जहाँ अनेक दलों को सत्ता में आने का ठीक-ठाक अवसर होता है (जैसे भारत)।</p><p>जब बहु-दलीय व्यवस्था में अनेक पार्टियाँ चुनाव लड़ने और सत्ता में आने के लिए आपस में हाथ मिलाती हैं, तो इसे &quot;गठबंधन&quot; या &quot;मोर्चा&quot; (Alliance/Front) कहा जाता है—जैसे भारत में NDA (राष्ट्रीय जनतांत्रिक गठबंधन) और INDIA/UPA गठबंधन। बहु-दलीय प्रणाली अक्सर घालमेल और राजनीतिक अस्थिरता की ओर ले जाती दिखती है, परंतु भारत जैसे विशाल देश में जहाँ इतनी अधिक सामाजिक और भौगोलिक विविधताएँ हैं, दो या तीन दल उन सभी का प्रतिनिधित्व नहीं कर सकते—इसलिए भारत ने बहुदलीय व्यवस्था को स्वाभाविक रूप से अपनाया है।</p><ul><li>एक-दलीय प्रणाली: चीन (कम्युनिस्ट पार्टी)—लोकतांत्रिक विकल्पों का अभाव।</li><li>दो-दलीय प्रणाली: संयुक्त राज्य अमेरिका व ब्रिटेन—सत्ता दो प्रमुख दलों के मध्य बदलती है।</li><li>बहु-दलीय प्रणाली: भारत—सामाजिक और भौगोलिक विविधताओं को समाहित करने में सक्षम; गठबंधन सरकारों (NDA, UPA/मोर्चा) का आधार।</li></ul><h3>3. राष्ट्रीय दल और प्रांतीय (क्षेत्रीय) दलों की मान्यता के मानदंड</h3><p>भारत के चुनाव आयोग (Election Commission of India) में देश के हर राजनीतिक दल को पंजीकरण कराना पड़ता है। चुनाव आयोग सभी दलों को समान मानता है, पर बड़े और स्थापित दलों को कुछ विशेष सुविधाएँ देता है—उन्हें अलग &quot;चुनाव चिह्न&quot; दिया जाता है जिसका प्रयोग केवल उसी दल का अधिकृत उम्मीदवार कर सकता है। इन्हें &quot;मान्यता प्राप्त राजनीतिक दल&quot; कहते हैं।</p><p>चुनाव आयोग ने स्पष्ट अनुपात तय किए हैं: (1) &quot;प्रांतीय / राज्य स्तरीय दल&quot; (State Party)—जब कोई पार्टी राज्य विधानसभा के चुनाव में पड़े कुल मतों का कम से कम 6 प्रतिशत हासिल करती है और कम से कम 2 सीटों पर जीत दर्ज करती है, तो उसे अपने राज्य के राजनीतिक दल के रूप में मान्यता मिलती है (जैसे बिहार में JDU, RJD, LJP; तमिलनाडु में DMK, AIADMK; पंजाब में शिरोमणि अकाली दल; प. बंगाल में TMC)। (2) &quot;राष्ट्रीय दल&quot; (National Party)—जब कोई दल लोकसभा चुनाव में पड़े कुल वोट का अथवा चार राज्यों के विधानसभा चुनाव में पड़े कुल वोटों का कम से कम 6 प्रतिशत हासिल करता है और लोकसभा के चुनाव में कम से कम 4 सीटों पर जीत दर्ज करता है, तो उसे राष्ट्रीय दल की मान्यता मिलती है (जैसे BJP, INC, BSP, CPI(M), AAP, NPP)।</p><ul><li>राज्य/प्रांतीय दल मानदंड: राज्य विधानसभा चुनाव में कम से कम 6% कुल मत + कम से कम 2 सीटें जीतना।</li><li>राष्ट्रीय दल मानदंड: लोकसभा चुनाव (या 4 राज्यों की विधानसभाओं) में कम से कम 6% कुल मत + लोकसभा में कम से कम 4 सीटें जीतना।</li><li>प्रमुख राष्ट्रीय दल (NCERT के अनुसार): भारतीय राष्ट्रीय कांग्रेस (INC, 1885), भारतीय जनता पार्टी (BJP, 1980), बहुजन समाज पार्टी (BSP, 1984), कम्युनिस्ट पार्टी ऑफ इंडिया-मार्क्सवादी (CPI-M, 1964), आम आदमी पार्टी (AAP) व नेशनल पीपुल्स पार्टी (NPP)।</li><li>क्षेत्रीय दलों की भूमिका: 1990 के बाद क्षेत्रीय दलों के बढ़ने से कोई एक राष्ट्रीय दल अकेले बहुमत न जुटा पाने पर गठबंधन करने लगा, जिससे भारतीय संघवाद व लोकतंत्र मजबूत हुआ।</li></ul><h3>4. राजनीतिक दलों के समक्ष चार प्रमुख चुनौतियाँ</h3><p>चूँकि राजनीतिक दल लोकतंत्र का सबसे प्रमुख चेहरा हैं, इसलिए लोकतंत्र के कामकाज की गड़बड़ियों के लिए लोग दलों को ही दोषी मानते हैं। विश्व भर में राजनीतिक दलों को चार मुख्य चुनौतियों का सामना करना पड़ रहा है: पहली चुनौती &quot;पार्टी के भीतर आंतरिक लोकतंत्र का न होना&quot; है—सारी दुनिया में सारी ताकत एक या कुछेक नेताओं के हाथ में सिमट जाती है; दलों के पास न सदस्यों की खुली सूची होती है, न नियमित रूप से सांगठनिक चुनाव होते हैं और न ही सामान्य कार्यकर्ताओं को ऊपर आने की जानकारी मिलती है।</p><p>दूसरी चुनौती पहली से ही जुड़ी &quot;वंशवाद की चुनौती&quot; है—चूँकि अधिकांश दलों में कामकाज पारदर्शी नहीं होता, इसलिए शीर्ष नेता अपने नजदीकी लोगों और परिवार के सदस्यों को आगे बढ़ाते हैं; कई दलों में शीर्ष पद हमेशा एक ही परिवार के लोगों के पास रहते हैं जो लोकतंत्र के लिए अनुचित है। तीसरी चुनौती &quot;पैसा और अपराधी तत्वों की बढ़ती घुसपैठ&quot; है—चुनाव जीतने के लिए दल अमीर लोगों व कंपनियों से भारी चंदा लेते हैं (जो नीतियों को प्रभावित करते हैं) और जीतने की संभावना वाले अपराधी तत्वों को टिकट देते हैं। चौथी चुनौती &quot;दलों के बीच विकल्पहीनता की स्थिति&quot; है—अक्सर विभिन्न दलों की आर्थिक नीतियों में कोई बुनियादी अंतर नहीं रह जाता, जिससे मतदाताओं के पास सार्थक विकल्प कम हो जाते हैं।</p><ul><li>चुनौती 1 (आंतरिक लोकतंत्र अभाव): शीर्ष कुछ नेताओं में शक्ति केंद्रीकरण; नियमित सांगठनिक चुनाव व सदस्यता रजिस्टर का न होना।</li><li>चुनौती 2 (वंशवाद): अनुभवहीन व बिना जनाधार वाले परिवार के सदस्यों का शीर्ष पदों पर कब्जा।</li><li>चुनौती 3 (धन और बाहुबल): अमीर कॉर्पोरेट चंदे का नीति-निर्धारण पर असर और चुनाव जीतने हेतु आपराधिक छवि वालों को टिकट।</li><li>चुनौती 4 (सार्थक विकल्प की कमी): प्रमुख दलों के बीच वैचारिक व आर्थिक नीतियों का अंतर घटते जाना और नेताओं का बार-बार दल बदलना।</li></ul><h3>5. राजनीतिक दलों को कैसे सुधारा जा सकता है? (कानूनी कदम एवं सुझाव)</h3><p>राजनीतिक दलों में सुधार के लिए भारत में तीन प्रमुख कानूनी/संस्थागत प्रयास पहले ही किए जा चुके हैं: (1) &quot;दल-बदल विरोधी कानून&quot; (Anti-Defection Law, 1985 में 52वें संशोधन द्वारा)—विधायकों और सांसदों को मंत्री पद या पैसे के लोभ में पार्टी बदलने से रोकने के लिए संविधान संशोधन किया गया कि यदि कोई निर्वाचित विधायक या सांसद दल बदलता है तो उसे अपनी सीट गंवानी होगी। इससे दल-बदल तो कम हुआ, परंतु इससे पार्टी नेतृत्व के फैसले से असहमत होना कठिन हो गया। (2) &quot;सर्वोच्च न्यायालय का शपथपत्र आदेश&quot;—पैसा और अपराधियों का प्रभाव कम करने हेतु सुप्रीम कोर्ट ने आदेश दिया कि चुनाव लड़ने वाले हर उम्मीदवार को अपनी संपत्ति और अपने खिलाफ चल रहे आपराधिक मामलों का ब्यौरा एक शपथपत्र (Affidavit) के माध्यम से देना अनिवार्य होगा। (3) &quot;चुनाव आयोग का आदेश&quot;—ECI ने सभी दलों के लिए सांगठनिक चुनाव कराना और आयकर रिटर्न भरना जरूरी कर दिया।</p><p>इनके अलावा दलों में सुधार के लिए कई महत्वपूर्ण सुझाव दिए जाते हैं: राजनीतिक दलों के आंतरिक कामकाज को व्यवस्थित करने के लिए एक नया कानून बने (सदस्यता सूची रखना, स्वतंत्र चुनाव कराना), दल महिलाओं को एक खास न्यूनतम अनुपात (जैसे करीब एक-तिहाई) में टिकट दें व निर्णय लेने वाले पदों पर महिलाएँ हों, और चुनाव का खर्च सरकार उठाए (State funding of elections—जैसे पेट्रोल, कागज, फोन आदि के रूप में या पिछले चुनाव के मतों के आधार पर नकद)। साथ ही, सुधार केवल कानून से नहीं बल्कि दो जन-भागीदारी तरीकों से हो सकते हैं: पहला, आम लोग, दबाव समूह, आंदोलन व मीडिया दलों पर दबाव बनाएँ; और दूसरा, खुद सुधार की इच्छा रखने वाले नागरिक राजनीतिक दलों में शामिल होकर भीतर से बदलाव लाएँ।</p><ul><li>दल-बदल विरोधी कानून (1985): सीट बचाने के लिए चुने गए प्रतिनिधियों के दल-बदल पर रोक; हालांकि असहमति की स्वतंत्रता सीमित हुई।</li><li>शपथपत्र (Affidavit) अनिवार्यता: सुप्रीम कोर्ट के आदेश से हर उम्मीदवार को संपत्ति व आपराधिक मुकदमों का विवरण सार्वजनिक करना अनिवार्य।</li><li>ECI आदेश: दलों के लिए आंतरिक सांगठनिक चुनाव कराना व आयकर रिटर्न दाखिल करना अनिवार्य।</li><li>तीन प्रमुख सुझाव: (1) आंतरिक कामकाज नियमन कानून, (2) महिलाओं को ~1/3 टिकट आरक्षण, (3) चुनाव का सरकारी वित्तपोषण (State funding) + जन-दबाव व नागरिक भागीदारी।</li></ul><h3>राष्ट्रीय दल बनाम प्रांतीय (राज्य) दल एवं दलीय प्रणालियाँ</h3><table><thead><tr><th>विषय / वर्ग</th><th>मुख्य मानदंड / परिभाषा</th><th>उदाहरण</th></tr></thead><tbody><tr><td>राष्ट्रीय दल (National Party)</td><td>लोकसभा (या 4 राज्यों की विधानसभा) में ≥6% वोट + ≥4 लोकसभा सीटें</td><td>BJP, INC, BSP, CPI(M), AAP, NPP</td></tr><tr><td>प्रांतीय / राज्य दल (State Party)</td><td>राज्य विधानसभा चुनाव में ≥6% कुल वोट + कम से कम 2 सीटें</td><td>JDU, RJD, TMC, DMK, AIADMK, शिरोमणि अकाली दल</td></tr><tr><td>एक-दलीय प्रणाली</td><td>केवल एक दल को सरकार चलाने की अनुमति (गैर-लोकतांत्रिक)</td><td>चीन (कम्युनिस्ट पार्टी)</td></tr><tr><td>दो-दलीय प्रणाली</td><td>सत्ता मुख्यतः दो प्रमुख दलों के बीच बदलती रहती है</td><td>संयुक्त राज्य अमेरिका (USA), यूनाइटेड किंगडम (UK)</td></tr><tr><td>बहु-दलीय प्रणाली</td><td>अनेक दल चुनाव लड़ते हैं; गठबंधन/मोर्चा बनते हैं</td><td>भारत (NDA, UPA/INDIA गठबंधन)</td></tr></tbody></table><h3>केस-अध्ययन और एनसीईआरटी विश्लेषण</h3><h4>केस-1: 1996 के बाद क्षेत्रीय दलों की बढ़ती भूमिका और भारतीय संघवाद</h4><p>पिछले तीन दशकों में भारत में प्रांतीय (राज्य स्तरीय) दलों की संख्या और ताकत में भारी वृद्धि हुई है। 2014 तक तीन दशकों तक कोई एक राष्ट्रीय दल लोकसभा में अपने दम पर बहुमत हासिल नहीं कर सका, जिससे राष्ट्रीय दलों को क्षेत्रीय दलों के साथ गठबंधन करना पड़ा। लगभग हर प्रांतीय दल को किसी न किसी राष्ट्रीय स्तर की गठबंधन सरकार का हिस्सा बनने का अवसर मिला—जिससे भारतीय संघवाद और लोकतंत्र पहले से अधिक मजबूत हुए।</p><h4>केस-2: दल-बदल विरोधी कानून (1985) — लाभ और सीमा</h4><p>1985 से पहले कई विधायक व सांसद मंत्री पद या धन के लालच में चुनाव जीतने के बाद अपनी पार्टी बदल लेते थे। संविधान संशोधन के जरिए दल-बदल विरोधी कानून लागू किया गया जिसके तहत दल बदलने वाले जनप्रतिनिधि की सदस्यता समाप्त हो जाती है। इससे दल-बदल पर काफी हद तक रोक लगी, परंतु इसका एक अनपेक्षित असर यह हुआ कि अब सांसदों व विधायकों के लिए अपनी ही पार्टी के नेतृत्व के गलत फैसलों से असहमति जता पाना कठिन हो गया है।</p><h3>हल किए गए बोर्ड परीक्षा प्रश्न (2 अंक एवं 5 अंक)</h3><h4>प्रश्न 1 (2 अंक): राजनीतिक दल के तीन प्रमुख हिस्से कौन-से हैं? दल की परिभाषा भी लिखिए।</h4><p>राजनीतिक दल लोगों का संगठित समूह है जो चुनाव लड़कर सत्ता प्राप्त करने का प्रयास करता है:</p><ul><li>राजनीतिक दल के तीन मुख्य हिस्से हैं: (1) नेता (Leaders), (2) सक्रिय सदस्य (Active members), और (3) अनुयायी या समर्थक (Followers)।</li><li>ये समाज के सामूहिक हित के लिए नीतियाँ व कार्यक्रम तय कर मतदाताओं का समर्थन प्राप्त करते हैं।</li></ul><h4>प्रश्न 2 (2 अंक): चुनाव आयोग द्वारा किसी दल को ‘राष्ट्रीय दल’ और ‘प्रांतीय दल’ के रूप में मान्यता देने की क्या शर्तें हैं?</h4><p>भारत के चुनाव आयोग ने मत प्रतिशत और सीटों के आधार पर स्पष्ट मानदंड तय किए हैं:</p><ul><li>प्रांतीय (राज्य) दल: राज्य विधानसभा चुनाव में पड़े कुल वोटों का कम से कम 6% हासिल करना और कम से कम 2 सीटों पर जीत दर्ज करना।</li><li>राष्ट्रीय दल: लोकसभा चुनाव या 4 राज्यों के विधानसभा चुनाव में कम से कम 6% कुल मत हासिल करना और लोकसभा में कम से कम 4 सीटें जीतना।</li></ul><h4>प्रश्न 3 (5 अंक): लोकतंत्र में राजनीतिक दलों के किन्हीं पाँच प्रमुख कार्यों की व्याख्या कीजिए।</h4><p>आधुनिक प्रतिनिधित्वात्मक लोकतंत्र में राजनीतिक दल शासन प्रक्रिया के केंद्र में होते हैं:</p><ul><li>चुनाव लड़ना: अधिकांश लोकतांत्रिक देशों में चुनाव मुख्यतः राजनीतिक दलों द्वारा खड़े किए गए उम्मीदवारों के बीच लड़ा जाता है।</li><li>नीतियाँ व कार्यक्रम रखना: दल विभिन्न जन-समस्याओं पर नीतियाँ व घोषणा-पत्र रखते हैं जिनमें से मतदाता अपनी पसंद चुनते हैं।</li><li>कानून निर्माण में भूमिका: विधायिका के अधिकतर सदस्य दल विशेष के होते हैं और पार्टी निर्देश पर कानून पारित करते हैं।</li><li>सरकार बनाना व चलाना: चुनाव में बहुमत पाने वाला दल कार्यपालिका का गठन कर नीतिगत फैसले लेता व प्रशासन चलाता है।</li><li>विपक्ष व जनमत निर्माण: चुनाव हारने वाला दल विपक्ष बनकर सरकार की कमियों की आलोचना करता है, जनमत बनाता है तथा कल्याण योजनाओं तक जनता की पहुँच सुगम करता है।</li></ul><h3>प्रमुख शब्दावली एवं परीक्षा-पयोगी तथ्य</h3><ul><li><strong>राजनीतिक दल (Political Party):</strong> चुनाव लड़ने और सरकार में सत्ता हासिल करने के उद्देश्य से एकजुट लोगों का संगठित समूह।</li><li><strong>दल-बदल (Defection):</strong> विधायिका के लिए किसी दल विशेष से निर्वाचित होने के बाद उस दल को छोड़कर दूसरे दल में चले जाना।</li><li><strong>शपथपत्र (Affidavit):</strong> किसी अधिकारी को सौंपा गया लिखित दस्तावेज जिसमें उम्मीदवार अपनी संपत्ति व आपराधिक मामलों की घोषणा करता है।</li><li><strong>शासक दल व विपक्ष:</strong> जिस दल की सरकार होती है वह शासक दल, और चुनाव हारकर सरकार की आलोचना करने वाला दल विपक्ष कहलाता है।</li><li><strong>गठबंधन / मोर्चा (Alliance):</strong> बहुदलीय व्यवस्था में चुनाव लड़ने और सत्ता में आने के लिए कई दलों का आपसी समझौता (जैसे NDA, INDIA/UPA)।</li></ul><h3>आम गलतियाँ और उत्तर लिखते समय सावधानियाँ</h3><div style=\"border:2px solid #dc2626;padding:10px 14px;border-radius:8px\"><ul><li>राष्ट्रीय दल के लिए लोकसभा में कम से कम &quot;4 सीटें&quot; व 6% मत चाहिए, जबकि राज्य दल के लिए विधानसभा में &quot;2 सीटें&quot; व 6% मत—दोनों की सीट संख्या न उलझाएँ।</li><li>भारत ने बहुदलीय प्रणाली किसी संवैधानिक बाध्यता से नहीं बल्कि अपनी विशाल सामाजिक व भौगोलिक विविधता के कारण विकसित की है।</li><li>शपथपत्र (Affidavit) का आदेश &quot;संसद&quot; ने नहीं बल्कि &quot;सर्वोच्च न्यायालय&quot; ने दिया था, जबकि आयकर रिटर्न व आंतरिक चुनाव का आदेश &quot;चुनाव आयोग&quot; ने दिया।</li></ul></div><h3>परीक्षा-दृष्टि: मुख्य बिंदु एवं त्वरित पुनरावृत्ति</h3><div style=\"border:2px solid #2563eb;padding:10px 14px;border-radius:8px\"><ul><li>राजनीतिक दलों के 7 कार्य, 4 चुनौतियाँ (आंतरिक लोकतंत्र अभाव, वंशवाद, धन-बाहुबल, विकल्पहीनता) और 3 कानूनी सुधार + 3 सुझाव याद रखें।</li><li>भारतीय राष्ट्रीय कांग्रेस (1885), BJP (1980), BSP (1984), CPI(M) (1964)—प्रमुख दलों के स्थापना वर्ष MCQ में आते हैं।</li><li>गठबंधन व बहुदलीय प्रणाली (भारत) बनाम दो-दलीय (USA/UK) बनाम एक-दलीय (चीन) स्पष्ट रखें।</li></ul></div><h3>Expanded Section 5</h3><p>This section provides analysis of the social science chapter's content and historical significance. The chapter covers important events and themes that have shaped society.</p><p>Students can benefit from understanding the context, causes, and consequences of the historical events discussed.</p>",
+ "fullNotesHtmlEn": "<h2>Political Parties</h2><p>Political parties are easily one of the most visible institutions in a democracy. A political party is a group of people who come together to contest elections and hold power in the government. They agree on some policies and programmes for the society with a view to promoting the collective good, and try to persuade people why their policies are better than others by seeking popular support through elections.</p><p>A political party has three components: (1) the Leaders, (2) the Active members, and (3) the Followers. For board exams, students must master the seven functions of political parties, why India evolved a multi-party system, Election Commission criteria for National and State parties, the four major challenges faced by parties, and legal/suggested reforms including the anti-defection law and mandatory affidavits.</p><h3>1. Seven Functions of Political Parties &amp; Why We Need Them</h3><p>Political parties perform seven core functions in a democracy: (1) Parties contest elections—candidates are mainly put up by parties; (2) Parties put forward different policies and programmes from which voters choose; (3) Parties play a decisive role in making laws for a country, as most legislators belong to a party and vote per party leadership; (4) Parties form and run governments; (5) Parties that lose in elections play the role of opposition, voicing different views and criticising government failures; (6) Parties shape public opinion by raising and highlighting issues; and (7) Parties provide people access to government machinery and welfare schemes implemented by governments.</p><p>Why are political parties necessary? Imagine a situation without parties: every candidate in elections would be independent, so no one could make promises to the people about major policy changes. The government might be formed, yet its utility would remain ever uncertain; elected representatives would be accountable only to their local constituency, with no one responsible for how the country as a whole is run. The rise of political parties is directly linked to the emergence of representative democracies in large societies.</p><ul><li>Seven functions: (1) Contest elections, (2) Offer policies/programmes, (3) Make laws, (4) Form and run governments, (5) Play opposition role, (6) Shape public opinion, (7) Provide access to welfare machinery.</li><li>Without parties: All candidates would be independent, lacking national accountability and coherent policy direction.</li><li>Representative democracy in large, complex societies depends directly on political parties to aggregate diverse views.</li></ul><h3>2. Party Systems: One-Party, Two-Party and Multi-Party Systems</h3><p>No country chooses its party system arbitrarily; it evolves over time depending on the nature of society, social and regional divisions, history of politics and election system. Three systems exist globally: (1) One-party system—only one party is allowed to control and run the government (e.g., Communist Party in China), which is not a democratic option because there is no fair electoral competition; (2) Two-party system—power usually changes between two main parties (e.g., USA and UK); and (3) Multi-party system—several parties compete for power and more than two parties have a reasonable chance of coming to power on their own or in alliance (e.g., India).</p><p>When several parties in a multi-party system join hands for contesting elections and winning power, it is called an &quot;alliance&quot; or a &quot;front&quot; (such as NDA or UPA/INDIA in India). While multi-party systems can appear messy and lead to political instability, India evolved a multi-party system naturally because the social and geographical diversity in such a large country is not easily absorbed by two or even three parties.</p><ul><li>One-party system: China (Communist Party)—lacks democratic choice.</li><li>Two-party system: USA and UK—power alternates mainly between two major parties.</li><li>Multi-party system: India—accommodates vast social/geographical diversity, often forming coalition/alliance governments.</li></ul><h3>3. Recognition Criteria for National and State Parties (ECI)</h3><p>Every party in India must register with the Election Commission of India (ECI). While the Commission treats all parties equally, it offers special facilities to large and established parties—they are given a unique election symbol that only their official candidates can use—and are called &quot;recognised political parties&quot;.</p><p>The Election Commission has laid down clear criteria of votes and seats: (1) A &quot;State Party&quot; must secure at least 6 per cent of the total votes in an election to the Legislative Assembly of a State and win at least 2 seats (e.g., JDU, RJD, LJP in Bihar; DMK, AIADMK in Tamil Nadu; TMC in WB; Akali Dal in Punjab); (2) A &quot;National Party&quot; must secure at least 6 per cent of the total votes in Lok Sabha elections or Assembly elections in four States and win at least 4 seats in the Lok Sabha (e.g., BJP, INC, BSP, CPI(M), AAP, NPP). Since 1996, growing strength of State parties forced national parties into alliances, strengthening federalism and democracy.</p><ul><li>State Party criteria: &gt;= 6% of total votes in State Assembly election AND win &gt;= 2 seats.</li><li>National Party criteria: &gt;= 6% of total votes in Lok Sabha elections (or Assembly polls in 4 states) AND win &gt;= 4 Lok Sabha seats.</li><li>Major National Parties (NCERT): INC (1885), BJP (1980), BSP (1984), CPI(M) (1964), AAP, NPP.</li><li>Role of State parties: Expanded coalition politics since the 1990s, strengthening federal power-sharing.</li></ul><h3>4. Four Major Challenges Facing Political Parties</h3><p>Because political parties are the most visible face of democracy, citizens naturally blame them for democratic shortcomings. Parties worldwide face four major challenges: First, &quot;lack of internal democracy&quot;—tendency toward concentration of power in one or a few leaders at the top; parties do not keep membership registers, do not hold organisational meetings and do not conduct regular internal elections, leaving ordinary members powerless.</p><p>Second, &quot;dynastic succession&quot;—because most parties lack open and transparent functioning, top leaders hold an unfair advantage to favour people close to them or family members, so top positions are often controlled by one family. Third, &quot;growing role of money and muscle power&quot;—parties focus on winning elections and tend to use shortcuts, nominating rich candidates or raising funds from corporations that influence decisions, and sometimes backing criminals who can win elections. Fourth, &quot;lack of meaningful choice&quot;—in recent years, ideological differences among parties have declined globally, leaving voters with very few distinct economic policy alternatives.</p><ul><li>Challenge 1 (Lack of internal democracy): Power concentrated in top leaders; no membership registers or regular internal elections.</li><li>Challenge 2 (Dynastic succession): Top leadership posts unfairly dominated by members of one family.</li><li>Challenge 3 (Money &amp; muscle power): Rich donors influencing policies and criminals getting tickets for winnability.</li><li>Challenge 4 (Lack of meaningful choice): Narrowing ideological/economic differences across major parties.</li></ul><h3>5. How Can Political Parties Be Reformed? (Laws &amp; Suggestions)</h3><p>Three important institutional measures have already been adopted in India to reform political parties: (1) &quot;Anti-Defection Law&quot; (Constitution amended in 1985)—prevents elected MLAs and MPs from changing parties for cash or ministerial rewards; if any MLA/MP changes parties, he or she loses the seat in the legislature (this reduced defections, though it also made internal dissent harder); (2) &quot;Supreme Court Affidavit Order&quot;—to curb money and criminals, every candidate contesting elections must file an Affidavit giving details of his/her property and pending criminal cases; and (3) &quot;Election Commission Order&quot;—making it necessary for parties to hold organisational elections and file their income tax returns.</p><p>Besides these, several further reforms are widely suggested: a law should regulate internal affairs of parties (compulsory register of members, independent authority to judge disputes, open elections); parties should give a minimum number of tickets—about one-third—to women candidates with a quota in party decision-making bodies; and there should be state funding of elections (support in kind like petrol, paper, telephone or cash based on past votes). Beyond laws, parties can be reformed through public pressure (petitions, publicity, agitations by citizens, pressure groups and media) and by reform-minded citizens joining political parties directly.</p><ul><li>Anti-Defection Law: Elected MLAs/MPs lose their seat if they defect to another party.</li><li>Supreme Court Mandate: Compulsory Affidavit disclosing candidate assets and pending criminal cases.</li><li>ECI Directive: Mandatory internal organisational elections and income tax return filing.</li><li>Key Proposals: Law for internal party regulation, ~1/3rd tickets for women, State funding of elections, plus active citizen participation.</li></ul><h3>National vs State Parties &amp; Global Party Systems</h3><table><thead><tr><th>Category</th><th>Key Criteria / Definition</th><th>Examples</th></tr></thead><tbody><tr><td>National Party</td><td>&gt;= 6% votes in Lok Sabha (or 4 State Assemblies) + &gt;= 4 Lok Sabha seats</td><td>BJP, INC, BSP, CPI(M), AAP, NPP</td></tr><tr><td>State Party</td><td>&gt;= 6% votes in State Assembly election + at least 2 seats</td><td>JDU, RJD, TMC, DMK, AIADMK, Shiromani Akali Dal</td></tr><tr><td>One-Party System</td><td>Only one party allowed to control and run government</td><td>China (Communist Party)</td></tr><tr><td>Two-Party System</td><td>Power changes mainly between two major parties</td><td>USA, United Kingdom</td></tr><tr><td>Multi-Party System</td><td>Several parties compete; alliances/coalitions form</td><td>India (NDA, UPA/INDIA alliances)</td></tr></tbody></table><h3>Case Studies & NCERT Data Analysis</h3><h4>Case 1: Rise of State Parties Since 1996 &amp; Stronger Federalism</h4><p>Over the last three decades, the number and strength of State parties expanded dramatically, making Parliament more politically diverse. Since no single national party could secure a majority on its own in the Lok Sabha until 2014, national parties were compelled to form alliances with State parties. Nearly every State party got an opportunity to participate in one or another national-level coalition government, strengthening federalism and democracy.</p><h4>Case 2: Anti-Defection Law — Benefits and Unintended Limitation</h4><p>To curb elected MLAs and MPs from changing parties for ministerial berths or cash rewards, the Constitution was amended to introduce the Anti-Defection Law, stripping defectors of their legislative seats. While this successfully brought defections down, it also made internal dissent within parties far more difficult because legislators must strictly accept whatever party leaders decide.</p><h3>Solved Board Exam Questions (2 Marks & 5 Marks)</h3><h4>Q1 (2 Marks): What is a political party? State its three main components.</h4><p>A political party is an organised group of people coming together to contest elections and hold power in government:</p><ul><li>The three main components of a political party are: (1) the Leaders, (2) the Active members, and (3) the Followers.</li><li>Parties formulate policies and programmes for collective good and seek public support in elections.</li></ul><h4>Q2 (2 Marks): State the Election Commission criteria for recognition as a &quot;National Party&quot; and a &quot;State Party&quot;.</h4><p>The Election Commission of India prescribes specific vote-share and seat thresholds:</p><ul><li>State Party: Must secure at least 6% of total votes in an election to the State Legislative Assembly AND win at least 2 seats.</li><li>National Party: Must secure at least 6% of total votes in Lok Sabha elections or Assembly elections in four States AND win at least 4 seats in the Lok Sabha.</li></ul><h4>Q3 (5 Marks): Describe any five major functions of political parties in a democracy.</h4><p>Political parties perform vital functions essential to representative democracy:</p><ul><li>Contesting elections: Elections are fought mainly among candidates put up by political parties.</li><li>Putting forward policies &amp; programmes: Parties group diverse opinions into clear policy choices for voters.</li><li>Making laws: Laws are debated and passed in legislatures mostly along party lines.</li><li>Forming and running governments: Winning parties recruit and train leaders to become ministers and run administration.</li><li>Opposition &amp; public opinion: Losing parties act as opposition criticising failures, shaping public opinion and connecting citizens to welfare machinery.</li></ul><h3>Key Terms & Constitutional / Policy Facts</h3><ul><li><strong>Political Party:</strong> A group of people who come together to contest elections and hold power in the government.</li><li><strong>Defection:</strong> Changing party allegiance from the party on which a person got elected (to a legislative body) to a different party.</li><li><strong>Affidavit:</strong> A signed document submitted to an officer where a person makes a sworn statement regarding personal property and criminal cases.</li><li><strong>Ruling Party &amp; Opposition:</strong> Ruling party runs the government; losing parties form the opposition criticising failures and offering alternatives.</li><li><strong>Alliance / Front:</strong> Joining hands by several parties in a multi-party system for contesting elections and winning power (e.g., NDA, UPA).</li></ul><h3>Common Mistakes & Answer Traps to Avoid</h3><div style=\"border:2px solid #dc2626;padding:10px 14px;border-radius:8px\"><ul><li>National Party needs 6% votes + 4 Lok Sabha seats, whereas State Party needs 6% votes + 2 Assembly seats—do not mix 4 vs 2.</li><li>India did not choose the multi-party system arbitrarily; it evolved naturally due to vast social and geographical diversity.</li><li>Mandatory asset/criminal Affidavits were ordered by the SUPREME COURT, while tax-return/internal-election rules came from the ELECTION COMMISSION.</li></ul></div><h3>Board Exam Pointers & Quick Revision Checklist</h3><div style=\"border:2px solid #2563eb;padding:10px 14px;border-radius:8px\"><ul><li>Memorise the 7 functions, 4 challenges and 3 existing + 3 suggested reforms for political parties.</li><li>Founding years of major parties: INC (1885), CPI(M) (1964), BJP (1980), BSP (1984).</li><li>Contrast China (one-party), USA/UK (two-party) and India (multi-party coalition system).</li></ul></div>",
+ "unitLabelEn": "Unit III · Political Science: Democratic Politics-II",
+ "ncertTopics": [
+  {
+   "id": "socialscience10-16-t1",
+   "code": "16.1",
+   "titleHi": "राजनीतिक दल — मुख्य अवधारणाएँ",
+   "titleEn": "Political Parties — Key Concepts",
+   "subTopics": [
+    {
+     "id": "socialscience10-16-t1-s1",
+     "code": "16.1.1",
+     "titleHi": "राजनीतिक दल",
+     "titleEn": "Political Party"
+    },
+    {
+     "id": "socialscience10-16-t1-s2",
+     "code": "16.1.2",
+     "titleHi": "राष्ट्रीय दल",
+     "titleEn": "National Party"
+    },
+    {
+     "id": "socialscience10-16-t1-s3",
+     "code": "16.1.3",
+     "titleHi": "क्षेत्रीय दल",
+     "titleEn": "Regional Party"
+    },
+    {
+     "id": "socialscience10-16-t1-s4",
+     "code": "16.1.4",
+     "titleHi": "दल की प्रणाली",
+     "titleEn": "Party System"
+    }
+   ]
+  },
+  {
+   "id": "socialscience10-16-t2",
+   "code": "16.2",
+   "titleHi": "राजनीतिक दल — प्रमुख तथ्य",
+   "titleEn": "Political Parties — Important Facts",
+   "subTopics": [
+    {
+     "id": "socialscience10-16-t2-s1",
+     "code": "16.2.1",
+     "titleHi": "चुनाव चिह्न",
+     "titleEn": "Election Symbol"
+    },
+    {
+     "id": "socialscience10-16-t2-s2",
+     "code": "16.2.2",
+     "titleHi": "दलों के कार्य",
+     "titleEn": "Functions of Parties"
+    },
+    {
+     "id": "socialscience10-16-t2-s3",
+     "code": "16.2.3",
+     "titleHi": "आंतरिक लोकतंत्र",
+     "titleEn": "Inner-party Democracy"
+    },
+    {
+     "id": "socialscience10-16-t2-s4",
+     "code": "16.2.4",
+     "titleHi": "दल-बदल विरोध कानून",
+     "titleEn": "Anti-Defection Law"
+    }
+   ]
+  }
+ ],
+ "diagram": {
+  "title": "राजनीतिक दल: कार्य, दलीय प्रणालियाँ एवं सुधार के उपाय",
+  "titleEn": "Political Parties: Functions, Party Systems & Reforms",
+  "caption": "दल के तीन हिस्से, प्रमुख कार्य, राष्ट्रीय बनाम राज्य स्तरीय दल मानदंड और चार प्रमुख चुनौतियाँ।",
+  "captionEn": "Three components of a party, key functions, national vs state party criteria and four major challenges.",
+  "svgMarkup": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 340\" width=\"100%\"><defs><marker id=\"arr\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 z\" fill=\"#475569\"/></marker></defs><rect x=\"2\" y=\"2\" width=\"716\" height=\"336\" rx=\"12\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><text x=\"360\" y=\"30\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#0f172a\">लोकतंत्र में राजनीतिक दल (Political Parties in Democracy)</text><text x=\"360\" y=\"50\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"#475569\">दल के 3 प्रमुख हिस्से: नेता · सक्रिय सदस्य · अनुयायी/समर्थक</text><line x1=\"360\" y1=\"112\" x2=\"140\" y2=\"160\" stroke=\"#475569\" stroke-width=\"2\" marker-end=\"url(#arr)\"/><line x1=\"360\" y1=\"112\" x2=\"360\" y2=\"160\" stroke=\"#475569\" stroke-width=\"2\" marker-end=\"url(#arr)\"/><line x1=\"360\" y1=\"112\" x2=\"580\" y2=\"160\" stroke=\"#475569\" stroke-width=\"2\" marker-end=\"url(#arr)\"/><rect x=\"170\" y=\"64\" width=\"380\" height=\"48\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><text x=\"360\" y=\"85\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#1e3a8a\">राजनीतिक दलों के 7 प्रमुख कार्य</text><text x=\"360\" y=\"104\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">चुनाव लड़ना · नीतियाँ-कार्यक्रम · कानून निर्माण · सरकार चलाना · विपक्ष · जनमत निर्माण · कल्याण योजनाओं तक पहुँच</text><rect x=\"26\" y=\"162\" width=\"210\" height=\"86\" rx=\"8\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.8\"/><text x=\"131\" y=\"183\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#166534\">दलीय प्रणालियाँ (Party Systems)</text><text x=\"131\" y=\"202\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">एक-दलीय (चीन)</text><text x=\"131\" y=\"218\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">दो-दलीय (USA, ब्रिटेन)</text><text x=\"131\" y=\"234\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">बहु-दलीय व गठबंधन (भारत)</text><rect x=\"255\" y=\"162\" width=\"210\" height=\"86\" rx=\"8\" fill=\"#fefce8\" stroke=\"#ca8a04\" stroke-width=\"1.8\"/><text x=\"360\" y=\"183\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#854d0e\">राष्ट्रीय बनाम राज्य दल (ECI)</text><text x=\"360\" y=\"202\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">राष्ट्रीय: लोकसभा/4 राज्यों में ≥6%</text><text x=\"360\" y=\"218\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">वोट + 4 लोकसभा सीटें</text><text x=\"360\" y=\"234\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">राज्य: विधानसभा में ≥6% + 2 सीटें</text><rect x=\"484\" y=\"162\" width=\"210\" height=\"86\" rx=\"8\" fill=\"#fff1f2\" stroke=\"#e11d48\" stroke-width=\"1.8\"/><text x=\"589\" y=\"183\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#9f1239\">दलों की 4 प्रमुख चुनौतियाँ</text><text x=\"589\" y=\"202\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">आंतरिक लोकतंत्र का अभाव,</text><text x=\"589\" y=\"218\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">वंशवाद की चुनौती,</text><text x=\"589\" y=\"234\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">धन-बाहुबल व सार्थक विकल्प की कमी</text><rect x=\"26\" y=\"260\" width=\"326\" height=\"50\" rx=\"8\" fill=\"#f5f3ff\" stroke=\"#7c3aed\" stroke-width=\"1.8\"/><text x=\"189\" y=\"281\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#5b21b6\">कानूनी सुधार (संवैधानिक व न्यायिक)</text><text x=\"189\" y=\"300\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">दल-बदल विरोधी कानून (1985) · संपत्ति-आपराधिक शपथपत्र · आयकर रिटर्न</text><rect x=\"368\" y=\"260\" width=\"326\" height=\"50\" rx=\"8\" fill=\"#ecfeff\" stroke=\"#0891b2\" stroke-width=\"1.8\"/><text x=\"531\" y=\"281\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#155e75\">सुझाए गए अन्य सुधार</text><text x=\"531\" y=\"300\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">आंतरिक चुनाव नियम · महिलाओं को 1/3 टिकट · चुनाव का सरकारी खर्च</text><text x=\"360\" y=\"324\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#334155\">राजनीतिक दल लोकतंत्र की सबसे दिखाई देने वाली संस्था हैं — जन-दबाव से सुधार संभव है</text></svg>"
+ },
+ "expected2027": {
+  "weightage": "4 अंक",
+  "weightageEn": "4 Marks",
+  "mcqs": 2,
+  "shortQuestions": 2,
+  "longQuestions": 1,
+  "priorityTopics": [
+   "राजनीतिक दल का अर्थ, तीन हिस्से (नेता, सक्रिय सदस्य, अनुयायी) और सात प्रमुख कार्य",
+   "एक-दलीय, दो-दलीय और बहु-दलीय प्रणाली (भारत में बहु-दलीय प्रणाली के कारण)",
+   "चुनाव आयोग द्वारा राष्ट्रीय दल और राज्य/क्षेत्रीय दल की मान्यता के मानदंड",
+   "राजनीतिक दलों के समक्ष चार प्रमुख चुनौतियाँ (आंतरिक लोकतंत्र, वंशवाद, धन-अपराध, विकल्पहीनता)",
+   "दल सुधार के उपाय: दल-बदल विरोधी कानून, सर्वोच्च न्यायालय का शपथपत्र आदेश, ECI आदेश व सुझाव"
+  ],
+  "priorityTopicsEn": [
+   "Meaning of political party, three components and seven major functions",
+   "One-party, two-party and multi-party systems (why India adopted multi-party system)",
+   "Election Commission criteria for National and State parties",
+   "Four major challenges to political parties (lack of internal democracy, dynastic succession, money/muscle power, lack of meaningful choice)",
+   "Party reforms: Anti-defection law, Supreme Court affidavit order, ECI directive & proposed reforms"
+  ]
+ }
 }

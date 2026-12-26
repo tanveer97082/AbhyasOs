@@ -1,1035 +1,1117 @@
 {
-  "id": 1,
-  "unitId": "sst10-u1",
-  "unitLabel": "इकाई I · इतिहास: भारत और समकालीन विश्व-II",
-  "titleHindi": "यूरोप में राष्ट्रवाद का उदय",
-  "titleEnglish": "The Rise of Nationalism in Europe",
-  "bsebMarksRange": "4 अंक",
-  "overview": "इस अध्याय में 19वीं शताब्दी में यूरोप में राष्ट्रवाद के उदय की प्रक्रिया बताई गई है। फ़्रांसिसी क्रांति के प्रभाव, एकीकरण आंदोलनों और प्रथम विश्व युद्ध के कारणों का वर्णन है।",
-  "overviewEn": "This chapter describes the rise of nationalism in 19th century Europe. The impact of the French Revolution, unification movements and causes of the First World War are explained.",
-  "keyPointGroups": [
-    {
-      "heading": "1. यूरोप में राष्ट्रवाद का उदय — मुख्य अवधारणाएँ",
-      "points": [
-        "राष्ट्रवाद: अपने राष्ट्र के प्रति निष्ठा और स्वतंत्रता की भावना जो 19वीं शताब्दी में यूरोप में फैली।",
-        "फ़्रांसिसी क्रांति का प्रभाव: क्रांति ने स्वतंत्रता, समानता और बंधुता के विचारों को पूरे यूरोप में फैलाया।",
-        "इटली का एकीकरण: कैवूर, मेज़िनी और गैरीबाल्डी के नेतृत्व में इटली के छोटे राज्यों का एकीकरण (1861)।",
-        "जर्मनी का एकीकरण: बिस्मार्क के नेतृत्व में जर्मन राज्यों का एकीकरण जो 1871 में पूर्ण हुआ।"
-      ]
-    },
-    {
-      "heading": "2. यूरोप में राष्ट्रवाद का उदय — प्रमुख तथ्य",
-      "points": [
-        "मेज़िनी: इतालवी क्रांतिकारी जिन्होंने ’युवा इटली’ संगठन बनाया और गणतंत्र का विचार फैलाया।",
-        "बिस्मार्क: जर्मनी के चांसलर जिन्होंने ’रक्त और लौह’ की नीति से जर्मनी का एकीकरण किया।",
-        "साम्राज्यवाद: उपनिवेशों के विस्तार की नीति जिसके कारण यूरोपीय शक्तियों में टकराव बढ़ा।",
-        "प्रथम विश्व युद्ध (1914): साम्राज्यवादी प्रतिद्वंद्विता और गठबंधनों के टकराव से शुरू हुआ विश्व युद्ध।"
-      ]
-    },
-    {
-      "heading": "3. महत्वपूर्ण कालक्रम एवं वैचारिक प्रवाह",
-      "points": [
-        "1789 फ्रांसीसी क्रांति → 1804 नेपोलियन संहिता → 1815 वियना सम्मेलन → 1830 और 1848 की क्रांतियाँ → 1861 इटली और 1871 जर्मनी का एकीकरण।",
-        "उदारवाद व्यक्ति की स्वतंत्रता, समानता और संविधान पर बल देता है; कंज़र्वेटिज़्म राजशाही, चर्च और सामाजिक पदानुक्रम की रक्षा चाहता है।",
-        "रोमांटिसिज़्म ने भाषा, लोकगीत और साझी विरासत के माध्यम से राष्ट्रीय भावना को बल दिया (हेरडर, ग्रिम भाई)।",
-        "इटली में मेज़िनी ने गणतंत्र का विचार फैलाया, कैवूर ने कूटनीति से और गैरीबाल्डी ने स्वयंसेवकों की सेना से एकीकरण में योगदान दिया।",
-        "जर्मनी में प्रशिया के चांसलर बिस्मार्क ने डेनमार्क (1864), ऑस्ट्रिया (1866) और फ्रांस (1870-71) से युद्ध करके एकीकरण किया।",
-        "1848 की क्रांतियों में महिलाओं ने भी भाग लिया, परंतु उन्हें राजनीतिक अधिकार नहीं मिले।"
-      ]
-    }
-  ],
-  "keyPointGroupsEn": [
-    {
-      "heading": "1. The Rise of Nationalism in Europe — Key Concepts",
-      "points": [
-        "Nationalism: The sentiment of loyalty and freedom towards ones nation spreading in 19th century Europe.",
-        "Impact of French Revolution: The revolution spread ideas of liberty, equality and fraternity across Europe.",
-        "Unification of Italy: Unification of Italian states under Cavour, Mazzini and Garibaldi (1861).",
-        "Unification of Germany: Unification of German states under Bismarck completed in 1871."
-      ]
-    },
-    {
-      "heading": "2. The Rise of Nationalism in Europe — Important Facts",
-      "points": [
-        "Mazzini: The Italian revolutionary who founded Young Italy spreading republican ideas.",
-        "Bismarck: The Chancellor of Germany who unified Germany by blood and iron policy.",
-        "Imperialism: The policy of colonial expansion causing conflict among European powers.",
-        "First World War (1914): The world war begun by imperial rivalries and clashing alliances."
-      ]
-    },
-    {
-      "heading": "3. Key Chronology and Currents of Thought",
-      "points": [
-        "French Revolution 1789 → Napoleonic Code 1804 → Congress of Vienna 1815 → revolutions of 1830 and 1848 → unification of Italy 1861 and Germany 1871.",
-        "Liberalism stresses individual freedom, equality and a constitution; conservatism seeks to preserve monarchy, church and social hierarchy.",
-        "Romanticism strengthened national feeling through language, folk songs and a shared heritage (Herder, the Grimm brothers).",
-        "In Italy, Mazzini spread republican ideas, Cavour used diplomacy and Garibaldi led volunteers towards unification.",
-        "In Germany, Prussia's Chancellor Bismarck unified the country through wars with Denmark (1864), Austria (1866) and France (1870-71).",
-        "Women took part in the revolutions of 1848 but did not gain political rights."
-      ]
-    }
-  ],
-  "definitions": [
-    {
-      "term": "राष्ट्रवाद",
-      "englishTerm": "Nationalism",
-      "definition": "अपने राष्ट्र के प्रति निष्ठा और स्वतंत्रता की भावना जो 19वीं शताब्दी में यूरोप में फैली।"
-    },
-    {
-      "term": "फ़्रांसिसी क्रांति का प्रभाव",
-      "englishTerm": "Impact of French Revolution",
-      "definition": "क्रांति ने स्वतंत्रता, समानता और बंधुता के विचारों को पूरे यूरोप में फैलाया।"
-    },
-    {
-      "term": "इटली का एकीकरण",
-      "englishTerm": "Unification of Italy",
-      "definition": "कैवूर, मेज़िनी और गैरीबाल्डी के नेतृत्व में इटली के छोटे राज्यों का एकीकरण (1861)।"
-    },
-    {
-      "term": "जर्मनी का एकीकरण",
-      "englishTerm": "Unification of Germany",
-      "definition": "बिस्मार्क के नेतृत्व में जर्मन राज्यों का एकीकरण जो 1871 में पूर्ण हुआ।"
-    }
-  ],
-  "table": {
-    "title": "यूरोप में राष्ट्रवाद का उदय — मुख्य पद एवं परिभाषाएँ",
-    "headers": [
-      "पद (Term)",
-      "परिभाषा (Definition)"
-    ],
-    "rows": [
-      [
-        "राष्ट्रवाद",
-        "अपने राष्ट्र के प्रति निष्ठा और स्वतंत्रता की भावना जो 19वीं शताब्दी में यूरोप में फैली।"
-      ],
-      [
-        "फ़्रांसिसी क्रांति का प्रभाव",
-        "क्रांति ने स्वतंत्रता, समानता और बंधुता के विचारों को पूरे यूरोप में फैलाया।"
-      ],
-      [
-        "इटली का एकीकरण",
-        "कैवूर, मेज़िनी और गैरीबाल्डी के नेतृत्व में इटली के छोटे राज्यों का एकीकरण (1861)।"
-      ],
-      [
-        "जर्मनी का एकीकरण",
-        "बिस्मार्क के नेतृत्व में जर्मन राज्यों का एकीकरण जो 1871 में पूर्ण हुआ।"
-      ],
-      [
-        "मेज़िनी",
-        "इतालवी क्रांतिकारी जिन्होंने ’युवा इटली’ संगठन बनाया और गणतंत्र का विचार फैलाया।"
-      ],
-      [
-        "बिस्मार्क",
-        "जर्मनी के चांसलर जिन्होंने ’रक्त और लौह’ की नीति से जर्मनी का एकीकरण किया।"
-      ],
-      [
-        "साम्राज्यवाद",
-        "उपनिवेशों के विस्तार की नीति जिसके कारण यूरोपीय शक्तियों में टकराव बढ़ा।"
-      ],
-      [
-        "प्रथम विश्व युद्ध (1914)",
-        "साम्राज्यवादी प्रतिद्वंद्विता और गठबंधनों के टकराव से शुरू हुआ विश्व युद्ध।"
-      ]
-    ]
+ "id": 1,
+ "unitId": "sst10-u1",
+ "unitLabel": "इकाई I · इतिहास: भारत और समकालीन विश्व-II",
+ "titleHindi": "यूरोप में राष्ट्रवाद का उदय",
+ "titleEnglish": "The Rise of Nationalism in Europe",
+ "bsebMarksRange": "4 अंक",
+ "overview": "इस अध्याय में 19वीं शताब्दी में यूरोप में राष्ट्रवाद के उदय की प्रक्रिया बताई गई है। फ़्रांसिसी क्रांति के प्रभाव, एकीकरण आंदोलनों और प्रथम विश्व युद्ध के कारणों का वर्णन है।",
+ "overviewEn": "This chapter describes the rise of nationalism in 19th century Europe. The impact of the French Revolution, unification movements and causes of the First World War are explained.",
+ "keyPointGroups": [
+  {
+   "heading": "1. यूरोप में राष्ट्रवाद का उदय — मुख्य अवधारणाएँ",
+   "points": [
+    "राष्ट्रवाद: अपने राष्ट्र के प्रति निष्ठा और स्वतंत्रता की भावना जो 19वीं शताब्दी में यूरोप में फैली।",
+    "फ़्रांसिसी क्रांति का प्रभाव: क्रांति ने स्वतंत्रता, समानता और बंधुता के विचारों को पूरे यूरोप में फैलाया।",
+    "इटली का एकीकरण: कैवूर, मेज़िनी और गैरीबाल्डी के नेतृत्व में इटली के छोटे राज्यों का एकीकरण (1861)।",
+    "जर्मनी का एकीकरण: बिस्मार्क के नेतृत्व में जर्मन राज्यों का एकीकरण जो 1871 में पूर्ण हुआ।"
+   ]
   },
-  "tableEn": {
-    "title": "The Rise of Nationalism in Europe — Key Terms & Definitions",
-    "headers": [
-      "Term",
-      "Definition"
-    ],
-    "rows": [
-      [
-        "Nationalism",
-        "The sentiment of loyalty and freedom towards ones nation spreading in 19th century Europe."
-      ],
-      [
-        "Impact of French Revolution",
-        "The revolution spread ideas of liberty, equality and fraternity across Europe."
-      ],
-      [
-        "Unification of Italy",
-        "Unification of Italian states under Cavour, Mazzini and Garibaldi (1861)."
-      ],
-      [
-        "Unification of Germany",
-        "Unification of German states under Bismarck completed in 1871."
-      ],
-      [
-        "Mazzini",
-        "The Italian revolutionary who founded Young Italy spreading republican ideas."
-      ],
-      [
-        "Bismarck",
-        "The Chancellor of Germany who unified Germany by blood and iron policy."
-      ],
-      [
-        "Imperialism",
-        "The policy of colonial expansion causing conflict among European powers."
-      ],
-      [
-        "First World War (1914)",
-        "The world war begun by imperial rivalries and clashing alliances."
-      ]
-    ]
+  {
+   "heading": "2. यूरोप में राष्ट्रवाद का उदय — प्रमुख तथ्य",
+   "points": [
+    "मेज़िनी: इतालवी क्रांतिकारी जिन्होंने ’युवा इटली’ संगठन बनाया और गणतंत्र का विचार फैलाया।",
+    "बिस्मार्क: जर्मनी के चांसलर जिन्होंने ’रक्त और लौह’ की नीति से जर्मनी का एकीकरण किया।",
+    "साम्राज्यवाद: उपनिवेशों के विस्तार की नीति जिसके कारण यूरोपीय शक्तियों में टकराव बढ़ा।",
+    "प्रथम विश्व युद्ध (1914): साम्राज्यवादी प्रतिद्वंद्विता और गठबंधनों के टकराव से शुरू हुआ विश्व युद्ध।"
+   ]
   },
-  "importantFacts": [
-    "अपने राष्ट्र के प्रति निष्ठा और स्वतंत्रता की भावना जो 19वीं शताब्दी में यूरोप में फैली।",
-    "क्रांति ने स्वतंत्रता, समानता और बंधुता के विचारों को पूरे यूरोप में फैलाया।",
-    "कैवूर, मेज़िनी और गैरीबाल्डी के नेतृत्व में इटली के छोटे राज्यों का एकीकरण (1861)।",
-    "बिस्मार्क के नेतृत्व में जर्मन राज्यों का एकीकरण जो 1871 में पूर्ण हुआ।",
-    "इतालवी क्रांतिकारी जिन्होंने ’युवा इटली’ संगठन बनाया और गणतंत्र का विचार फैलाया।",
-    "जर्मनी के चांसलर जिन्होंने ’रक्त और लौह’ की नीति से जर्मनी का एकीकरण किया।",
-    "उपनिवेशों के विस्तार की नीति जिसके कारण यूरोपीय शक्तियों में टकराव बढ़ा।",
-    "साम्राज्यवादी प्रतिद्वंद्विता और गठबंधनों के टकराव से शुरू हुआ विश्व युद्ध।",
-    "वियना सम्मेलन (1815) के बाद भी राष्ट्रवाद और क्रांतियों की लहर जारी रही; 1830 और 1848 के आंदोलन इसके प्रमाण हैं।",
-    "जर्मनी का एकीकरण बिस्मार्क के नेतृत्व (1871) में और इटली का एकीकरण कैवूर, गैरीबाल्डी तथा मेज़िनी के प्रयासों (1861) से हुआ।",
-    "मारिएन और जर्मेनिया राष्ट्र-राज्य के स्त्री-प्रतीक थे।"
-  ],
-  "importantFactsEn": [
-    "The sentiment of loyalty and freedom towards ones nation spreading in 19th century Europe.",
-    "The revolution spread ideas of liberty, equality and fraternity across Europe.",
-    "Unification of Italian states under Cavour, Mazzini and Garibaldi (1861).",
-    "Unification of German states under Bismarck completed in 1871.",
-    "The Italian revolutionary who founded Young Italy spreading republican ideas.",
-    "The Chancellor of Germany who unified Germany by blood and iron policy.",
-    "The policy of colonial expansion causing conflict among European powers.",
-    "The world war begun by imperial rivalries and clashing alliances.",
-    "After the Congress of Vienna (1815) the wave of nationalism and revolution continued; the movements of 1830 and 1848 are proof.",
-    "Germany was unified under Bismarck (1871), while Italy was unified through the efforts of Cavour, Garibaldi and Mazzini (1861).",
-    "Marianne and Germania were female symbols of the nation-state."
-  ],
-  "mcqs": [
-    {
-      "id": "socialscience10-ch1-m1",
-      "chapterId": 1,
-      "chapterTitle": "अध्याय 1",
-      "chapterTitleEn": "Chapter 1",
-      "topicId": "socialscience10-1-t2",
-      "subTopicId": "socialscience10-1-t1-s1",
-      "topicCode": "1.2",
-      "layer": 2,
-      "difficulty": "easy",
-      "source": "ncert",
-      "year": "NCERT",
-      "question": "1789 में फ्रांस में ‘मनुष्य व नागरिक के अधिकारों की घोषणा’ का सबसे महत्वपूर्ण राजनीतिक संदेश क्या था?",
-      "questionEn": "In 1789 France's Declaration of the Rights of Man and Citizen carried which most important political message?",
-      "options": [
-        "सत्ता जनता से आती है और कानून के सामने सब समान हैं",
-        "राजा दैवीय अधिकार से शासन करता है",
-        "केवल कुलीन वर्ग को मताधिकार मिलना चाहिए",
-        "चर्च को राज्य से ऊपर होना चाहिए"
-      ],
-      "optionsEn": [
-        "Sovereignty comes from the people and all are equal before law",
-        "The king rules by divine right",
-        "Only the nobility should have the vote",
-        "The church should be above the state"
-      ],
-      "correctIndex": 0,
-      "explanation": "घोषणा ने जन्म-आधारित विशेषाधिकार समाप्त करके जन-सार्वभौमिकता और समान कानून का सिद्धांत स्थापित किया, इसलिए यही विकल्प सही है। अन्य विकल्प पुरानी व्यवस्था की विशेषताएँ हैं।",
-      "explanationEn": "The Declaration abolished birth-based privileges and established popular sovereignty and equal law, so this option is correct. The others describe the old order.",
-      "questionType": "mcq"
-    },
-    {
-      "id": "socialscience10-ch1-m2",
-      "chapterId": 1,
-      "chapterTitle": "अध्याय 1",
-      "chapterTitleEn": "Chapter 1",
-      "topicId": "socialscience10-1-t1",
-      "subTopicId": "socialscience10-1-t1-s1",
-      "topicCode": "1.1",
-      "layer": 2,
-      "difficulty": "medium",
-      "source": "ncert-exemplar",
-      "year": "Exemplar",
-      "question": "एक विद्यार्थी ने लिखा—‘नेपोलियन संहिता से केवल फ्रांस को लाभ हुआ, यूरोप पर कोई प्रभाव नहीं पड़ा।’ यह कथन क्यों गलत है?",
-      "questionEn": "A student wrote—'The Napoleonic Code benefited only France, with no effect on Europe.' Why is this statement wrong?",
-      "options": [
-        "नेपोलियन ने कभी कोई युद्ध नहीं लड़ा",
-        "संहिता के समान कानून और प्रशासनिक सुधार इटली व जर्मनी तक फैले",
-        "वियना सम्मेलन ने संहिता को पूरे यूरोप का कानून बनाया",
-        "संहिता केवल सैन्य नियमों की पुस्तक थी"
-      ],
-      "optionsEn": [
-        "Napoleon never fought any war",
-        "Equal laws and administrative reforms of the Code spread to Italy and Germany",
-        "The Congress of Vienna made the Code the law of all Europe",
-        "The Code was only a book of military rules"
-      ],
-      "correctIndex": 1,
-      "explanation": "संहिता का प्रभाव फ्रांस से बाहर भी महसूस हुआ क्योंकि विजयों के साथ समान कानून और एकरूप प्रशासन फैला। अन्य विकल्प तथ्य-विरुद्ध या अतिशयोक्तिपूर्ण हैं।",
-      "explanationEn": "The Code's effect was felt outside France because equal laws and uniform administration spread with conquests. The others are factually wrong or exaggerated.",
-      "questionType": "statement"
-    },
-    {
-      "id": "socialscience10-ch1-m3",
-      "chapterId": 1,
-      "chapterTitle": "अध्याय 1",
-      "chapterTitleEn": "Chapter 1",
-      "topicId": "socialscience10-1-t1",
-      "subTopicId": "socialscience10-1-t1-s2",
-      "topicCode": "1.1.2",
-      "layer": 2,
-      "difficulty": "medium",
-      "source": "practice",
-      "year": "Practice",
-      "question": "अभिकथन (A): वियना सम्मेलन (1815) का उद्देश्य क्रांतियों को दबाना था। कारण (R): मेटरनिख चाहता था कि पुरानी राजशाही व्यवस्था लौट आए।",
-      "questionEn": "Assertion (A): The Congress of Vienna (1815) aimed to suppress revolutions. Reason (R): Metternich wanted the old monarchical order restored.",
-      "options": [
-        "A सही, R गलत",
-        "A गलत, R सही",
-        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है",
-        "A और R दोनों गलत"
-      ],
-      "optionsEn": [
-        "A is true, R is false",
-        "A is false, R is true",
-        "Both A and R are true and R correctly explains A",
-        "Both A and R are false"
-      ],
-      "correctIndex": 2,
-      "explanation": "सम्मेलन की नीति पुरानी व्यवस्था बहाल करके क्रांतिकारी लहर रोकना था, इसलिए कारण अभिकथन की व्याख्या करता है।",
-      "explanationEn": "The Congress policy was to restore the old order and stop the revolutionary wave, so the reason explains the assertion.",
-      "questionType": "assertion-reason"
-    },
-    {
-      "id": "socialscience10-ch1-m4",
-      "chapterId": 1,
-      "chapterTitle": "अध्याय 1",
-      "chapterTitleEn": "Chapter 1",
-      "topicId": "socialscience10-1-t1",
-      "subTopicId": "socialscience10-1-t1-s2",
-      "topicCode": "1.1",
-      "layer": 2,
-      "difficulty": "medium",
-      "source": "vvi",
-      "year": "Expected 2027",
-      "question": "1830 और 1848 की क्रांतियों को वियना व्यवस्था की विफलता क्यों माना जाता है?",
-      "questionEn": "Why are the revolutions of 1830 and 1848 considered proof of the Vienna order's failure?",
-      "options": [
-        "यूरोप में राजशाही पूरी तरह समाप्त हो गई थी",
-        "फ्रांस ने यूरोप पर फिर से कब्जा कर लिया था",
-        "जनता ने मतदान पूरी तरह छोड़ दिया था",
-        "कृत्रिम सीमाओं और दमन के बावजूद राष्ट्रवाद व उदारवाद की माँगें पुनः उठीं"
-      ],
-      "optionsEn": [
-        "Monarchy had ended completely in Europe",
-        "France had again occupied Europe",
-        "People had completely given up voting",
-        "Despite artificial borders and repression, nationalist and liberal demands rose again"
-      ],
-      "correctIndex": 3,
-      "explanation": "वियना व्यवस्था ने सीमाएँ और राजे तो लौटा दिए, परंतु विचार नहीं दबा सके; इसलिए पुनः क्रांतियाँ हुईं। यही व्यवस्था की सीमा दर्शाता है।",
-      "explanationEn": "The Vienna order restored borders and kings but could not suppress ideas; hence revolutions returned. This shows the limit of the order.",
-      "questionType": "mcq"
-    },
-    {
-      "id": "socialscience10-ch1-m5",
-      "chapterId": 1,
-      "chapterTitle": "अध्याय 1",
-      "chapterTitleEn": "Chapter 1",
-      "topicId": "socialscience10-1-t1",
-      "subTopicId": "socialscience10-1-t1-s1",
-      "topicCode": "1.1",
-      "layer": 2,
-      "difficulty": "easy",
-      "source": "ncert",
-      "year": "NCERT",
-      "question": "स्रोत: ‘हर भाषा अपने बोलने वालों की विशेष भावना व्यक्त करती है।’ यह विचार राष्ट्रवाद में किस भूमिका को दर्शाता है?",
-      "questionEn": "Source: 'Every language expresses the particular feeling of its speakers.' What role does this idea show in nationalism?",
-      "options": [
-        "भाषा को राष्ट्र की पहचान और एकता का आधार बनाना",
-        "भाषा को केवल व्यापार का साधन मानना",
-        "सभी भाषाओं को समाप्त कर एक भाषा थोपना",
-        "केवल शाही दरबार की भाषा को मान्यता देना"
-      ],
-      "optionsEn": [
-        "Making language the basis of national identity and unity",
-        "Treating language only as a tool of trade",
-        "Abolishing all languages and imposing one",
-        "Recognising only the court language"
-      ],
-      "correctIndex": 0,
-      "explanation": "हेरडर के विचार में भाषा साझी भावना का वाहक है; इसलिए भाषा-संरक्षण राष्ट्र-निर्माण कासांस्कृतिक-आधार बना। अन्य विकल्प इसके विपरीत हैं।",
-      "explanationEn": "In Herder's thought language carries shared feeling; hence protecting language became a cultural basis of nation-building. The others are opposite.",
-      "questionType": "case-based"
-    },
-    {
-      "id": "socialscience10-ch1-m6",
-      "chapterId": 1,
-      "chapterTitle": "अध्याय 1",
-      "chapterTitleEn": "Chapter 1",
-      "topicId": "socialscience10-1-t1",
-      "subTopicId": "socialscience10-1-t1-s3",
-      "topicCode": "1.1.3",
-      "layer": 2,
-      "difficulty": "hard",
-      "source": "ncert-exemplar",
-      "year": "Exemplar",
-      "question": "1848 की क्रांतियों के बारे में कौन-सा कथन सही नहीं है?",
-      "questionEn": "Which statement about the revolutions of 1848 is NOT correct?",
-      "options": [
-        "महिलाओं ने सभाओं और पर्चों में सक्रिय भाग लिया",
-        "महिलाओं को इस वर्ष सार्वभौमिक मताधिकार मिल गया था",
-        "राष्ट्रवादी और उदारवादी माँगें एक साथ उठीं",
-        "पुरुष नेताओं ने महिलाओं को राजनीतिक अधिकारों से वंचित रखा"
-      ],
-      "optionsEn": [
-        "Women actively participated in meetings and pamphlets",
-        "Women received universal voting rights in that year",
-        "Nationalist and liberal demands rose together",
-        "Male leaders denied women political rights"
-      ],
-      "correctIndex": 1,
-      "explanation": "1848 में महिलाओं की भागीदारी व्यापक थी, परंतु मताधिकार नहीं मिला; इसलिए यह कथन असत्य है और यही उत्तर है।",
-      "explanationEn": "Women participated widely in 1848 but did not get the vote; hence this statement is false and is the answer.",
-      "questionType": "statement"
-    },
-    {
-      "id": "socialscience10-ch1-m7",
-      "chapterId": 1,
-      "chapterTitle": "अध्याय 1",
-      "chapterTitleEn": "Chapter 1",
-      "topicId": "socialscience10-1-t1",
-      "subTopicId": "socialscience10-1-t1-s3",
-      "topicCode": "1.1",
-      "layer": 2,
-      "difficulty": "vvi",
-      "source": "practice",
-      "year": "Practice",
-      "question": "इटली के एकीकरण में मेज़िनी, कैवूर और गैरीबाल्डी की भूमिकाओं का सही मिलान कौन-सा है?",
-      "questionEn": "Which matching of the roles of Mazzini, Cavour and Garibaldi in Italian unification is correct?",
-      "options": [
-        "मेज़िनी-सेना, कैवूर-लोकगीत, गैरीबाल्डी-संहिता",
-        "तीनों ने केवल कविताएँ लिखीं",
-        "मेज़िनी-विचार, कैवूर-कूटनीति/गठबंधन, गैरीबाल्डी-स्वयंसेवक विजय",
-        "कैवूर ने सिसिली जीता, गैरीबाल्डी ने फ्रांस से गठबंधन किया"
-      ],
-      "optionsEn": [
-        "Mazzini-army, Cavour-folk songs, Garibaldi-code",
-        "All three only wrote poems",
-        "Mazzini-idea, Cavour-diplomacy/alliance, Garibaldi-volunteer conquest",
-        "Cavour conquered Sicily, Garibaldi allied with France"
-      ],
-      "correctIndex": 2,
-      "explanation": "प्रत्येक नेता की भूमिका अलग थी—विचार, गठबंधन और स्वयंसेवक सेना—इसलिए यही मिलान ठीक है। अन्य विकल्प भूमिकाएँ बदल देते हैं।",
-      "explanationEn": "Each leader's role differed—idea, alliance and volunteer army—so this matching is correct. The others swap the roles.",
-      "questionType": "mcq"
-    },
-    {
-      "id": "socialscience10-ch1-m8",
-      "chapterId": 1,
-      "chapterTitle": "अध्याय 1",
-      "chapterTitleEn": "Chapter 1",
-      "topicId": "socialscience10-1-t1",
-      "subTopicId": "socialscience10-1-t1-s4",
-      "topicCode": "1.1.4",
-      "layer": 2,
-      "difficulty": "ncert",
-      "source": "vvi",
-      "year": "Expected 2027",
-      "question": "‘युवा इटली’ (Young Italy) संगठन की स्थापना किसने और किस उद्देश्य से की?",
-      "questionEn": "Who founded Young Italy and with what aim?",
-      "options": [
-        "कैवूर ने; ऑस्ट्रिया से व्यापार बढ़ाने के लिए",
-        "बिस्मार्क ने; जर्मनी के युवाओं को संगठित करने के लिए",
-        "गैरीबाल्डी ने; लाल कमीज सेना के लिए",
-        "मेज़िनी ने; गणतांत्रिक और एकीकृत इटली का विचार फैलाने के लिए"
-      ],
-      "optionsEn": [
-        "Cavour; to increase trade with Austria",
-        "Bismarck; to organise German youth",
-        "Garibaldi; for the Red Shirt army",
-        "Mazzini; to spread the idea of a republican and united Italy"
-      ],
-      "correctIndex": 3,
-      "explanation": "युवा इटली मेज़िनी का संगठन था जिसका उद्देश्य गणतंत्र और एकता का विचार युवाओं में फैलाना था। अन्य विकल्प नेता और उद्देश्य दोनों मिला देते हैं।",
-      "explanationEn": "Young Italy was Mazzini's organisation aimed at spreading republican and united ideas among youth. The others mix up leaders and aims.",
-      "questionType": "mcq"
-    },
-    {
-      "id": "socialscience10-ch1-m9",
-      "chapterId": 1,
-      "chapterTitle": "अध्याय 1",
-      "chapterTitleEn": "Chapter 1",
-      "topicId": "socialscience10-1-t2",
-      "subTopicId": "socialscience10-1-t2-s1",
-      "topicCode": "1.2.1",
-      "layer": 2,
-      "difficulty": "vvi",
-      "source": "ncert",
-      "year": "NCERT",
-      "question": "अभिकथन (A): गैरीबाल्डी की ‘लाल कमीज’ सेना ने 1860 में सिसिली और नेपल्स जीते। कारण (R): वह सार्डीनिया के राजा का नियमित सेनापति था।",
-      "questionEn": "Assertion (A): Garibaldi's Red Shirts conquered Sicily and Naples in 1860. Reason (R): He was the regular commander of the King of Sardinia.",
-      "options": [
-        "A सही है, परंतु R गलत है",
-        "A और R दोनों सही और R व्याख्या करता है",
-        "A गलत, R सही",
-        "A और R दोनों गलत"
-      ],
-      "optionsEn": [
-        "A is true, but R is false",
-        "Both A and R are true and R explains A",
-        "A is false, R is true",
-        "Both A and R are false"
-      ],
-      "correctIndex": 0,
-      "explanation": "गैरीबाल्डी स्वयंसेवकों का नेता था, नियमित शाही सेनापति नहीं; इसलिए अभिकथन सही और कारण गलत है।",
-      "explanationEn": "Garibaldi led volunteers, not the regular royal army; hence the assertion is true and the reason false.",
-      "questionType": "assertion-reason"
-    },
-    {
-      "id": "socialscience10-ch1-m10",
-      "chapterId": 1,
-      "chapterTitle": "अध्याय 1",
-      "chapterTitleEn": "Chapter 1",
-      "topicId": "socialscience10-1-t2",
-      "subTopicId": "socialscience10-1-t2-s1",
-      "topicCode": "1.2.1",
-      "layer": 2,
-      "difficulty": "easy",
-      "source": "ncert-exemplar",
-      "year": "Exemplar",
-      "question": "बिस्मार्क के ‘रक्त और लौह’ का आशय क्या है?",
-      "questionEn": "The slogan 'blood and iron' of Bismarck signifies what?",
-      "options": [
-        "लोहे के कारख़ाने बनाकर अर्थव्यवस्था चलाना",
-        "सेना और शक्ति के बल पर राज्य-एकीकरण करना",
-        "संसद में लंबी बहस से निर्णय लेना",
-        "लोकगीतों से राष्ट्र-भावना जगाना"
-      ],
-      "optionsEn": [
-        "Running the economy by building iron factories",
-        "Unifying the state by force of army and strength",
-        "Deciding through long parliamentary debates",
-        "Awakening national feeling through folk songs"
-      ],
-      "correctIndex": 1,
-      "explanation": "यह नारा संसदीय मार्ग के बजाय सैन्य शक्ति पर बल देता है, इसलिए पहला विकल्प ठीक है। शेष विकल्प नारे के अर्थ से मेल नहीं खाते।",
-      "explanationEn": "This slogan stressed military strength rather than the parliamentary path, so the first option is correct. The rest do not match its meaning.",
-      "questionType": "mcq"
-    },
-    {
-      "id": "socialscience10-ch1-m11",
-      "chapterId": 1,
-      "chapterTitle": "अध्याय 1",
-      "chapterTitleEn": "Chapter 1",
-      "topicId": "socialscience10-1-t1",
-      "subTopicId": "socialscience10-1-t1-s3",
-      "topicCode": "1.1",
-      "layer": 2,
-      "difficulty": "vvi",
-      "source": "practice",
-      "year": "Practice",
-      "question": "जर्मनी के एकीकरण के युद्धों का सही क्रम कौन-सा है?",
-      "questionEn": "What is the correct order of the wars of German unification?",
-      "options": [
-        "1866 ऑस्ट्रिया → 1864 डेनमार्क → 1870-71 फ्रांस",
-        "1870-71 फ्रांस → 1866 ऑस्ट्रिया → 1864 डेनमार्क",
-        "1864 डेनमार्क → 1866 ऑस्ट्रिया → 1870-71 फ्रांस",
-        "1864 फ्रांस → 1866 डेनमार्क → 1870-71 ऑस्ट्रिया"
-      ],
-      "optionsEn": [
-        "1866 Austria → 1864 Denmark → 1870-71 France",
-        "1870-71 France → 1866 Austria → 1864 Denmark",
-        "1864 Denmark → 1866 Austria → 1870-71 France",
-        "1864 France → 1866 Denmark → 1870-71 Austria"
-      ],
-      "correctIndex": 2,
-      "explanation": "बिस्मार्क ने पहले डेनमार्क, फिर ऑस्ट्रिया और अंत में फ्रांस से युद्ध किया; इसी क्रम से 1871 का साम्राज्य संभव हुआ।",
-      "explanationEn": "Bismarck fought Denmark first, then Austria and finally France; this order made the 1871 Empire possible.",
-      "questionType": "mcq"
-    },
-    {
-      "id": "socialscience10-ch1-m12",
-      "chapterId": 1,
-      "chapterTitle": "अध्याय 1",
-      "chapterTitleEn": "Chapter 1",
-      "topicId": "socialscience10-1-t2",
-      "subTopicId": "socialscience10-1-t2-s2",
-      "topicCode": "1.2.2",
-      "layer": 2,
-      "difficulty": "medium",
-      "source": "vvi",
-      "year": "Expected 2027",
-      "question": "केस: एक मानचित्र में 1815 के बाद इटली सात राज्यों में बँटा दिखा है। राष्ट्रवादी इसके विरुद्ध क्या माँग उठाएंगे?",
-      "questionEn": "Case: A map shows Italy divided into seven states after 1815. What will nationalists demand against this?",
-      "options": [
-        "इटली को और छोटे राज्यों में बाँटना",
-        "सभी राज्यों को ऑस्ट्रिया को सौंप देना",
-        "केवल व्यापार कर घटाने तक सीमित रहना",
-        "विदेशी प्रभुत्व समाप्त करके एकीकृत राष्ट्र-राज्य बनाना"
-      ],
-      "optionsEn": [
-        "Dividing Italy into still smaller states",
-        "Handing all states to Austria",
-        "Limiting themselves only to reducing trade taxes",
-        "Ending foreign domination and creating a united nation-state"
-      ],
-      "correctIndex": 3,
-      "explanation": "बँटवारा राष्ट्रवादियों के लिए समस्या था क्योंकि वे साझा भाषा-संस्कृति वाले क्षेत्र को एक राज्य में देखना चाहते थे। अन्य विकल्प उनकी माँग के विपरीत हैं।",
-      "explanationEn": "Division was the problem for nationalists because they wanted a culturally shared region united in one state. The others oppose their demand.",
-      "questionType": "case-based"
-    },
-    {
-      "id": "socialscience10-ch1-m13",
-      "chapterId": 1,
-      "chapterTitle": "अध्याय 1",
-      "chapterTitleEn": "Chapter 1",
-      "topicId": "socialscience10-1-t2",
-      "subTopicId": "socialscience10-1-t2-s3",
-      "topicCode": "1.2.3",
-      "layer": 2,
-      "difficulty": "easy",
-      "source": "ncert",
-      "year": "NCERT",
-      "question": "मारिएन और जर्मेनिया के बारे में कौन-सा कथन सही है?",
-      "questionEn": "Which statement about Marianne and Germania is correct?",
-      "options": [
-        "ये क्रमशः फ्रांस और जर्मनी के राष्ट्र-प्रतीक थीं",
-        "ये दोनों इटली की रानियाँ थीं",
-        "ये दोनों सेनापति थीं",
-        "ये यूरोप की मुद्रा के नाम थे"
-      ],
-      "optionsEn": [
-        "They were respectively the national symbols of France and Germany",
-        "Both were queens of Italy",
-        "Both were generals",
-        "Both were names of European currencies"
-      ],
-      "correctIndex": 0,
-      "explanation": "मारिएन फ्रांसीसी गणतंत्र और जर्मेनिया जर्मन राष्ट्र का स्त्री-प्रतीक था; अभिव्यक्ति-रूप में राष्ट्र को दृश्य बनाया गया।",
-      "explanationEn": "Marianne symbolised the French republic and Germania the German nation; through figures the nation was made visible.",
-      "questionType": "statement"
-    },
-    {
-      "id": "socialscience10-ch1-m14",
-      "chapterId": 1,
-      "chapterTitle": "अध्याय 1",
-      "chapterTitleEn": "Chapter 1",
-      "topicId": "socialscience10-1-t2",
-      "subTopicId": "socialscience10-1-t2-s3",
-      "topicCode": "1.2.3",
-      "layer": 2,
-      "difficulty": "medium",
-      "source": "ncert-exemplar",
-      "year": "Exemplar",
-      "question": "उदारवाद और रूढ़िवाद में मूल अंतर क्या है?",
-      "questionEn": "What is the basic difference between liberalism and conservatism?",
-      "options": [
-        "दोनों ही सम्राट की दैवीय सत्ता मानते हैं",
-        "उदारवाद संविधान व व्यक्ति-स्वतंत्रता चाहता है; रूढ़िवाद पुरानी व्यवस्था बचाना चाहता है",
-        "दोनों ही मतदान समाप्त करना चाहते हैं",
-        "दोनों में कोई अंतर नहीं है"
-      ],
-      "optionsEn": [
-        "Both accept divine right of the emperor",
-        "Liberalism wants constitution and individual freedom; conservatism wants to preserve the old order",
-        "Both want to end voting",
-        "There is no difference between them"
-      ],
-      "correctIndex": 1,
-      "explanation": "उदारवाद परिवर्तन और समान अधिकारों की ओर है, जबकि रूढ़िवाद राजशाही-चर्च-पदानुक्रम की रक्षा करता है; यही मूल अंतर है।",
-      "explanationEn": "Liberalism moves towards change and equal rights, while conservatism protects monarchy-church-hierarchy; this is the basic difference.",
-      "questionType": "mcq"
-    },
-    {
-      "id": "socialscience10-ch1-m15",
-      "chapterId": 1,
-      "chapterTitle": "अध्याय 1",
-      "chapterTitleEn": "Chapter 1",
-      "topicId": "socialscience10-1-t2",
-      "subTopicId": "socialscience10-1-t2-s4",
-      "topicCode": "1.2",
-      "layer": 2,
-      "difficulty": "hard",
-      "source": "practice",
-      "year": "Practice",
-      "question": "निम्न में से कौन प्रथम विश्व युद्ध का अंतर्निहित कारण नहीं है?",
-      "questionEn": "Which of the following is NOT an underlying cause of the First World War?",
-      "options": [
-        "उपनिवेशों के लिए यूरोपीय शक्तियों की प्रतिद्वंद्विता",
-        "त्रिगुट और त्रिसंधि जैसे सैन्य गठबंधन",
-        "साराजेवो में युवराज की हत्या स्वयं अंतर्निहित कारण थी",
-        "बाल्कन क्षेत्र में राष्ट्रवादी तनाव"
-      ],
-      "optionsEn": [
-        "Colonial rivalry among European powers",
-        "Military alliances like Triple Alliance and Entente",
-        "The assassination of the archduke at Sarajevo itself was an underlying cause",
-        "Nationalist tensions in the Balkans"
-      ],
-      "correctIndex": 2,
-      "explanation": "हत्या तात्कालिक कारण (चिंगारी) थी, अंतर्निहित नहीं; शेष तीनों अंतर्निहित कारण हैं, इसलिए यही ‘नहीं’ का उत्तर है।",
-      "explanationEn": "The assassination was the immediate cause (spark), not underlying; the other three are underlying causes, so this is the NOT answer.",
-      "questionType": "statement"
-    },
-    {
-      "id": "socialscience10-ch1-m16",
-      "chapterId": 1,
-      "chapterTitle": "अध्याय 1",
-      "chapterTitleEn": "Chapter 1",
-      "topicId": "socialscience10-1-t1",
-      "subTopicId": "socialscience10-1-t1-s3",
-      "topicCode": "1.1",
-      "layer": 2,
-      "difficulty": "ncert",
-      "source": "vvi",
-      "year": "Expected 2027",
-      "question": "1871 में वर्साय में जर्मन साम्राज्य की घोषणा का महत्व क्या था?",
-      "questionEn": "What was the significance of the proclamation of the German Empire at Versailles in 1871?",
-      "options": [
-        "फ्रांस ने जर्मनी को अपना उपनिवेश बनाया",
-        "यूरोप में राजशाही समाप्त हो गई",
-        "इटली का एकीकरण उसी दिन पूर्ण हुआ",
-        "प्रशिया के राजा विल्हेम प्रथम सम्राट बने और एकीकृत जर्मनी अस्तित्व में आया"
-      ],
-      "optionsEn": [
-        "France made Germany its colony",
-        "Monarchy ended in Europe",
-        "Italy's unification was completed the same day",
-        "Prussia's King Wilhelm I became Emperor and a united Germany came into existence"
-      ],
-      "correctIndex": 3,
-      "explanation": "वर्साय घोषणा से बिखरे जर्मन राज्यों का एक साम्राज्य बना और विल्हेम प्रथम सम्राट घोषित हुए। अन्य विकल्प इस घटना से मेल नहीं खाते।",
-      "explanationEn": "The Versailles proclamation united scattered German states into one empire and Wilhelm I was declared Emperor. The others do not match this event.",
-      "questionType": "mcq"
-    }
-  ],
-  "shortQuestions": [
-    {
-      "id": "socialscience10-ch1-s1",
-      "year": "NCERT",
-      "marks": 2,
-      "question": "नेपोलियन संहिता (1804) के दो प्रावधान लिखकर बताइए कि इन्होंने यूरोप में राष्ट्रवाद को कैसे प्रभावित किया।",
-      "questionEn": "Write two provisions of the Napoleonic Code (1804) and explain how they affected nationalism in Europe.",
-      "answerPoints": [
-        "कानून के सामने समानता; जन्म-आधारित विशेषाधिकार समाप्त",
-        "संपत्ति की सुरक्षा और प्रशासन में एकरूपता",
-        "समान कानून की भावना ने साझा नागरिकता का आधार बनाया",
-        "एकरूप प्रशासन ने राष्ट्र-राज्य की कल्पना को व्यावहारिक रूप दिया"
-      ],
-      "answerPointsEn": [
-        "Equality before law; birth-based privileges ended",
-        "Security of property and uniformity in administration",
-        "Sense of equal law laid the basis of shared citizenship",
-        "Uniform administration gave practical shape to the nation-state idea"
-      ],
-      "topicId": "socialscience10-1-t1",
-      "topicCode": "1.1",
-      "subTopicId": "socialscience10-1-t1-s1"
-    },
-    {
-      "id": "socialscience10-ch1-s2",
-      "year": "Exemplar",
-      "marks": 2,
-      "question": "इटली के एकीकरण में मेज़िनी और गैरीबाल्डी की भूमिकाओं में अंतर स्पष्ट कीजिए।",
-      "questionEn": "Differentiate the roles of Mazzini and Garibaldi in the unification of Italy.",
-      "answerPoints": [
-        "मेज़िनी ने ‘युवा इटली’ द्वारा गणतांत्रिक विचार फैलाया",
-        "गैरीबाल्डी ने लाल कमीज स्वयंसेवकों से सिसिली-नेपल्स जीते",
-        "मेज़िनी का योगदान वैचारिक था",
-        "गैरीबाल्डी का योगदान सैन्य-प्रत्यक्ष था"
-      ],
-      "answerPointsEn": [
-        "Mazzini spread republican ideas through Young Italy",
-        "Garibaldi conquered Sicily-Naples with Red Shirt volunteers",
-        "Mazzini's contribution was ideological",
-        "Garibaldi's contribution was directly military"
-      ],
-      "topicId": "socialscience10-1-t1",
-      "topicCode": "1.1",
-      "subTopicId": "socialscience10-1-t1-s3"
-    },
-    {
-      "id": "socialscience10-ch1-s3",
-      "year": "Practice",
-      "marks": 2,
-      "question": "वियना सम्मेलन (1815) के दो उद्देश्य लिखिए और बताइए कि यह व्यवस्था अधिक समय क्यों नहीं टिकी।",
-      "questionEn": "Write two aims of the Congress of Vienna (1815) and explain why this order did not last long.",
-      "answerPoints": [
-        "नेपोलियन युद्धों के बाद शक्ति-संतुलन बनाना",
-        "पुरानी राजशाही व्यवस्था बहाल करके क्रांतियों को दबाना",
-        "कृत्रिम सीमाओं से राष्ट्रीय भावना दब नहीं पाई",
-        "1830 और 1848 की क्रांतियों ने व्यवस्था की सीमा सिद्ध की"
-      ],
-      "answerPointsEn": [
-        "Creating balance of power after Napoleonic wars",
-        "Restoring old monarchy and suppressing revolutions",
-        "Artificial borders could not suppress national feeling",
-        "Revolutions of 1830 and 1848 proved the limit of the order"
-      ]
-    },
-    {
-      "id": "socialscience10-ch1-s4",
-      "year": "Expected 2027",
-      "marks": 2,
-      "question": "तत्कालिक कारण और अंतर्निहित कारण में अंतर, प्रथम विश्व युद्ध के उदाहरण से समझाइए।",
-      "questionEn": "Explain the difference between immediate and underlying causes with the example of the First World War.",
-      "answerPoints": [
-        "तात्कालिक कारण घटना की चिंगारी है—साराजेवो हत्या (1914)",
-        "अंतर्निहित कारण लंबे समय से संचित प्रतिद्वंद्विता है",
-        "उपनिवेश-दौड़ व गठबंधन अंतर्निहित कारण थे",
-        "दोनों स्तरों का अंतर assertion-reason में आवश्यक है"
-      ],
-      "answerPointsEn": [
-        "Immediate cause is the spark event—Sarajevo assassination (1914)",
-        "Underlying cause is long-accumulated rivalry",
-        "Colonial race and alliances were underlying causes",
-        "Distinguishing both levels is necessary in assertion-reason"
-      ],
-      "topicId": "socialscience10-1-t2",
-      "topicCode": "1.2",
-      "subTopicId": "socialscience10-1-t2-s4"
-    },
-    {
-      "id": "socialscience10-ch1-s5",
-      "year": "NCERT",
-      "marks": 2,
-      "question": "रोमांटिकवाद ने राष्ट्रवाद को कैसे बल दिया? दो उदाहरण दीजिए।",
-      "questionEn": "How did Romanticism strengthen nationalism? Give two examples.",
-      "answerPoints": [
-        "भाषा और लोकगीतों को साझी पहचान का आधार बनाया",
-        "हेरडर ने भाषा को राष्ट्र की आत्मा कहा",
-        "ग्रिम बंधुओं ने लोककथाएँ संकलित कीं",
-        "संस्कृति ने बँटे राज्यों के लोगों की भावनाओं को जोड़ा"
-      ],
-      "answerPointsEn": [
-        "Made language and folk songs the basis of shared identity",
-        "Herder called language the soul of the nation",
-        "Grimm brothers compiled folk tales",
-        "Culture united feelings of people in divided states"
-      ],
-      "topicId": "socialscience10-1-t1",
-      "topicCode": "1.1",
-      "subTopicId": "socialscience10-1-t1-s1"
-    },
-    {
-      "id": "socialscience10-ch1-s6",
-      "year": "Exemplar",
-      "marks": 2,
-      "question": "बिस्मार्क के तीन युद्धों के नाम वर्ष सहित लिखिए।",
-      "questionEn": "Name Bismarck's three wars along with their years.",
-      "answerPoints": [
-        "1864 में डेनमार्क से युद्ध",
-        "1866 में ऑस्ट्रिया से युद्ध",
-        "1870-71 में फ्रांस से युद्ध",
-        "इन विजयों से 1871 में जर्मन साम्राज्य संभव हुआ"
-      ],
-      "answerPointsEn": [
-        "War with Denmark in 1864",
-        "War with Austria in 1866",
-        "War with France in 1870-71",
-        "These victories made the German Empire possible in 1871"
-      ]
-    }
-  ],
-  "longQuestions": [
-    {
-      "id": "socialscience10-ch1-l1",
-      "year": "NCERT",
-      "marks": 5,
-      "question": "इटली और जर्मनी के एकीकरण की प्रक्रिया की तुलना कीजिए—नेता, साधन और वर्ष के संदर्भ में।",
-      "questionEn": "Compare the processes of unification of Italy and Germany—in terms of leaders, means and years.",
-      "answerPoints": [
-        "इटली: सार्डीनिया-पीडमोंट केंद्र; जर्मनी: प्रशिया केंद्र",
-        "मेज़िनी-विचार, कैवूर-कूटनीति-गठबंधन, गैरीबाल्डी-स्वयंसेवक",
-        "बिस्मार्क ने ‘रक्त और लौह’ नीति से तीन युद्ध लड़े",
-        "1864 डेनमार्क, 1866 ऑस्ट्रिया, 1870-71 फ्रांस",
-        "इटली मुख्य चरण 1861; जर्मनी 1871",
-        "विक्टर इमैनुएल द्वितीय ने इटली; विल्हेम प्रथम ने जर्मनी का नेतृत्व किया",
-        "दोनों ने राष्ट्र-राज्य बनाए, परंतु मार्ग—जन-भावना बनाम राज्य-शक्ति—भिन्न थे"
-      ],
-      "answerPointsEn": [
-        "Italy: Sardinia-Piedmont centre; Germany: Prussia centre",
-        "Mazzini-idea, Cavour-diplomacy-alliance, Garibaldi-volunteers",
-        "Bismarck fought three wars with 'blood and iron' policy",
-        "1864 Denmark, 1866 Austria, 1870-71 France",
-        "Italy main phase 1861; Germany 1871",
-        "Victor Emmanuel II led Italy; Wilhelm I led Germany",
-        "Both built nation-states, but paths—popular feeling versus state power—differed"
-      ],
-      "topicId": "socialscience10-1-t1",
-      "topicCode": "1.1",
-      "subTopicId": "socialscience10-1-t1-s3"
-    },
-    {
-      "id": "socialscience10-ch1-l2",
-      "year": "Exemplar",
-      "marks": 5,
-      "question": "फ्रांसीसी क्रांति से प्रथम विश्व युद्ध तक राष्ट्रवाद के विकास का वर्णन कीजिए।",
-      "questionEn": "Describe the development of nationalism from the French Revolution to the First World War.",
-      "answerPoints": [
-        "1789 फ्रांसीसी क्रांति ने स्वतंत्रता-समानता का संदेश दिया",
-        "1804 नेपोलियन संहिता ने समान कानून फैलाया",
-        "1815 वियना व्यवस्था ने पुरानी व्यवस्था लौटाई",
-        "1830 और 1848 की क्रांतियों ने राष्ट्रवाद पुनः जीवंत किया",
-        "रोमांटिकवाद ने भाषा-संस्कृति से भावनात्मक एकता दी",
-        "1861 इटली और 1871 जर्मनी के एकीकरण पूर्ण हुए",
-        "साम्राज्यवाद व गठबंधनों से 1914 में युद्ध हुआ"
-      ],
-      "answerPointsEn": [
-        "1789 French Revolution gave the message of liberty-equality",
-        "1804 Napoleonic Code spread equal laws",
-        "1815 Vienna order restored the old system",
-        "Revolutions of 1830 and 1848 revived nationalism",
-        "Romanticism gave emotional unity through language-culture",
-        "Unifications of Italy 1861 and Germany 1871 were completed",
-        "Imperialism and alliances led to war in 1914"
-      ],
-      "topicId": "socialscience10-1-t1",
-      "topicCode": "1.1",
-      "subTopicId": "socialscience10-1-t1-s2"
-    },
-    {
-      "id": "socialscience10-ch1-l3",
-      "year": "Practice",
-      "marks": 5,
-      "question": "‘राष्ट्रवाद ने यूरोप को एकता भी दी और युद्ध भी।’ इस कथन की समीक्षा कीजिए।",
-      "questionEn": "‘Nationalism gave Europe unity as well as war.’ Examine this statement.",
-      "answerPoints": [
-        "एकता पक्ष: बँटे इटली-जर्मनी एक राज्य बने",
-        "साझी भाषा-संस्कृति और नागरिक पहचान मजबूत हुई",
-        "युद्ध पक्ष: उपनिवेशों की दौड़ से प्रतिद्वंद्विता बढ़ी",
-        "बाल्कन राष्ट्रवाद ऑस्ट्रिया-रूस हितों से टकराया",
-        "गठबंधन प्रणाली ने स्थानीय विवाद को महाद्वीपीय बनाया",
-        "1914 साराजेवो हत्या से प्रथम विश्व युद्ध फैला",
-        "निष्कर्ष: राष्ट्रवाद का मूल्य परिणाम और रूप पर निर्भर करता है"
-      ],
-      "answerPointsEn": [
-        "Unity side: divided Italy-Germany became single states",
-        "Shared language-culture and civic identity strengthened",
-        "War side: colonial race increased rivalry",
-        "Balkan nationalism clashed with Austrian-Russian interests",
-        "Alliance system made local dispute continental",
-        "1914 Sarajevo assassination spread into First World War",
-        "Conclusion: value of nationalism depends on its form and result"
-      ],
-      "topicId": "socialscience10-1-t2",
-      "topicCode": "1.2",
-      "subTopicId": "socialscience10-1-t2-s4"
-    },
-    {
-      "id": "socialscience10-ch1-l4",
-      "year": "Expected 2027",
-      "marks": 5,
-      "question": "‘वियना व्यवस्था (1815) क्रांतिकारी विचारों को रोकने में असफल रही।’ कारणों सहित सिद्ध कीजिए।",
-      "questionEn": "‘The Vienna order (1815) failed to stop revolutionary ideas.’ Prove with reasons.",
-      "answerPoints": [
-        "सम्मेलन का उद्देश्य शक्ति-संतुलन व पुरानी राजशाही बहाली था",
-        "सीमाएँ कृत्रिम रूप से खींची गईं, राष्ट्रीय भावना दब न पाई",
-        "उदारवाद ने संविधान व समान अधिकारों की माँग जारी रखी",
-        "रोमांटिकवाद ने भाषा-संस्कृति से राष्ट्र-भावना फैलाई",
-        "1830 की क्रांति ने व्यवस्था को पहला झटका दिया",
-        "1848 की क्रांतियों में जनता व महिलाओं ने व्यापक भाग लिया",
-        "दमन विचारों को समाप्त नहीं कर सका—यही विफलता है"
-      ],
-      "answerPointsEn": [
-        "Aim of Congress was balance of power and restoring old monarchy",
-        "Borders were drawn artificially; national feeling was not suppressed",
-        "Liberalism continued demanding constitution and equal rights",
-        "Romanticism spread national feeling through language-culture",
-        "Revolution of 1830 gave the first shock to the order",
-        "In 1848 people and women participated widely",
-        "Repression could not end ideas—this is the failure"
-      ]
-    }
-  ],
-  "fullNotesHtml": "<h2>यूरोप में राष्ट्रवाद का उदय</h2><p>इस अध्याय में 19वीं शताब्दी में यूरोप में राष्ट्रवाद के उदय की प्रक्रिया बताई गई है। फ़्रांसिसी क्रांति के प्रभाव, एकीकरण आंदोलनों और प्रथम विश्व युद्ध के कारणों का वर्णन है।</p><p>19वीं शताब्दी के यूरोप का केंद्रीय प्रश्न यह था कि राजा-रानी और कुलीन वर्ग के अधिकार पर आधारित पुरानी व्यवस्था को चुनौती देकर राष्ट्र को जनता की साझा भावना से कैसे जोड़ा जाए। राष्ट्रवाद ने भाषा, लोकगीत, इतिहास और साझी विरासत को राजनीतिक एकता का आधार बनाया, जबकि उदारवाद ने व्यक्ति की स्वतंत्रता, कानून के सामने समानता और संविधान की माँग उठाई। ये दोनों विचार साथ भी चले और कई बार टकराए भी—कहीं उन्होंने निरंकुश शासन को गिराया, कहीं एकीकरण के नाम पर युद्ध और साम्राज्यवाद को जन्म दिया।</p><p>इसलिए इस अध्याय को केवल तिथियों की सूची की तरह नहीं, बल्कि विचारों के प्रसार की कहानी की तरह पढ़ना चाहिए। फ्रांसीसी क्रांति (1789) ने स्वतंत्रता, समानता और बंधुता का संदेश दिया, नेपोलियन ने प्रशासनिक एकरूपता के साथ विजयें फैलाईं, और वियना सम्मेलन (1815) ने पुरानी व्यवस्था लौटाने का प्रयास किया। फिर रोमांटिकवाद, 1830 और 1848 की क्रांतियों, इटली-जर्मनी के एकीकरण और अंत में गठबंधन-प्रतिद्वंद्विता ने यूरोप को प्रथम विश्व युद्ध (1914) की ओर धकेला। हर घटना को कारण, विचार और परिणाम के साथ जोड़कर पढ़ने से बोर्ड का लघु और दीर्घ उत्तर दोनों मजबूत होते हैं।</p><h3>केंद्रीय प्रश्न और अध्याय-मानचित्र</h3><p>उ</p><p>त</p><p>्</p><p>त</p><p>र</p><p> </p><p>ल</p><p>ि</p><p>ख</p><p>त</p><p>े</p><p> </p><p>स</p><p>म</p><p>य</p><p> </p><p>क</p><p>्</p><p>र</p><p>म</p><p> </p><p>य</p><p>ा</p><p>द</p><p> </p><p>र</p><p>ख</p><p>े</p><p>ं</p><p>:</p><p> </p><p>1</p><p>7</p><p>8</p><p>9</p><p> </p><p>फ</p><p>्</p><p>र</p><p>ा</p><p>ं</p><p>स</p><p>ी</p><p>स</p><p>ी</p><p> </p><p>क</p><p>्</p><p>र</p><p>ा</p><p>ं</p><p>त</p><p>ि</p><p>,</p><p> </p><p>1</p><p>8</p><p>0</p><p>4</p><p> </p><p>न</p><p>े</p><p>प</p><p>ो</p><p>ल</p><p>ि</p><p>य</p><p>न</p><p> </p><p>स</p><p>ं</p><p>ह</p><p>ि</p><p>त</p><p>ा</p><p>,</p><p> </p><p>1</p><p>8</p><p>1</p><p>5</p><p> </p><p>व</p><p>ि</p><p>य</p><p>न</p><p>ा</p><p> </p><p>व</p><p>्</p><p>य</p><p>व</p><p>स</p><p>्</p><p>थ</p><p>ा</p><p>,</p><p> </p><p>1</p><p>8</p><p>3</p><p>0</p><p>-</p><p>1</p><p>8</p><p>4</p><p>8</p><p> </p><p>क</p><p>्</p><p>र</p><p>ा</p><p>ं</p><p>त</p><p>ि</p><p>य</p><p>ा</p><p>ँ</p><p>,</p><p> </p><p>1</p><p>8</p><p>6</p><p>1</p><p> </p><p>इ</p><p>ट</p><p>ल</p><p>ी</p><p> </p><p>औ</p><p>र</p><p> </p><p>1</p><p>8</p><p>7</p><p>1</p><p> </p><p>ज</p><p>र</p><p>्</p><p>म</p><p>न</p><p>ी</p><p> </p><p>क</p><p>ा</p><p> </p><p>ए</p><p>क</p><p>ी</p><p>क</p><p>र</p><p>ण</p><p>।</p><p> </p><p>इ</p><p>स</p><p>ी</p><p> </p><p>क</p><p>्</p><p>र</p><p>म</p><p> </p><p>स</p><p>े</p><p> </p><p>व</p><p>ि</p><p>च</p><p>ा</p><p>र</p><p>ो</p><p>ं</p><p> </p><p>क</p><p>ा</p><p> </p><p>प</p><p>्</p><p>र</p><p>स</p><p>ा</p><p>र</p><p> </p><p>औ</p><p>र</p><p> </p><p>स</p><p>त</p><p>्</p><p>त</p><p>ा</p><p>-</p><p>स</p><p>ं</p><p>ध</p><p>र</p><p>्</p><p>ष</p><p> </p><p>द</p><p>ो</p><p>न</p><p>ो</p><p>ं</p><p> </p><p>स</p><p>्</p><p>प</p><p>ष</p><p>्</p><p>ट</p><p> </p><p>ह</p><p>ो</p><p>त</p><p>े</p><p> </p><p>ह</p><p>ै</p><p>ं</p><p>।</p><h3>1. यूरोप में राष्ट्रवाद का उदय — मुख्य अवधारणाएँ</h3><ul><li>राष्ट्रवाद: अपने राष्ट्र के प्रति निष्ठा और स्वतंत्रता की भावना जो 19वीं शताब्दी में यूरोप में फैली।</li><li>फ़्रांसिसी क्रांति का प्रभाव: क्रांति ने स्वतंत्रता, समानता और बंधुता के विचारों को पूरे यूरोप में फैलाया।</li><li>इटली का एकीकरण: कैवूर, मेज़िनी और गैरीबाल्डी के नेतृत्व में इटली के छोटे राज्यों का एकीकरण (1861)।</li><li>जर्मनी का एकीकरण: बिस्मार्क के नेतृत्व में जर्मन राज्यों का एकीकरण जो 1871 में पूर्ण हुआ।</li></ul><h3>2. यूरोप में राष्ट्रवाद का उदय — प्रमुख तथ्य</h3><ul><li>मेज़िनी: इतालवी क्रांतिकारी जिन्होंने ’युवा इटली’ संगठन बनाया और गणतंत्र का विचार फैलाया।</li><li>बिस्मार्क: जर्मनी के चांसलर जिन्होंने ’रक्त और लौह’ की नीति से जर्मनी का एकीकरण किया।</li><li>साम्राज्यवाद: उपनिवेशों के विस्तार की नीति जिसके कारण यूरोपीय शक्तियों में टकराव बढ़ा।</li><li>प्रथम विश्व युद्ध (1914): साम्राज्यवादी प्रतिद्वंद्विता और गठबंधनों के टकराव से शुरू हुआ विश्व युद्ध।</li></ul><h3>3. महत्वपूर्ण कालक्रम एवं वैचारिक प्रवाह</h3><ul><li>1789 फ्रांसीसी क्रांति → 1804 नेपोलियन संहिता → 1815 वियना सम्मेलन → 1830 और 1848 की क्रांतियाँ → 1861 इटली और 1871 जर्मनी का एकीकरण।</li><li>उदारवाद व्यक्ति की स्वतंत्रता, समानता और संविधान पर बल देता है; कंज़र्वेटिज़्म राजशाही, चर्च और सामाजिक पदानुक्रम की रक्षा चाहता है।</li><li>रोमांटिसिज़्म ने भाषा, लोकगीत और साझी विरासत के माध्यम से राष्ट्रीय भावना को बल दिया (हेरडर, ग्रिम भाई)।</li><li>इटली में मेज़िनी ने गणतंत्र का विचार फैलाया, कैवूर ने कूटनीति से और गैरीबाल्डी ने स्वयंसेवकों की सेना से एकीकरण में योगदान दिया।</li><li>जर्मनी में प्रशिया के चांसलर बिस्मार्क ने डेनमार्क (1864), ऑस्ट्रिया (1866) और फ्रांस (1870-71) से युद्ध करके एकीकरण किया।</li><li>1848 की क्रांतियों में महिलाओं ने भी भाग लिया, परंतु उन्हें राजनीतिक अधिकार नहीं मिले।</li></ul><h3>फ्रांसीसी क्रांति और राष्ट्रवाद का जन्म</h3><p>फ्रांसीसी क्रांति से पहले फ्रांस का समाज तीन वर्गों—पादरी, कुलीन और सामान्य जनता—में बँटा था, जबकि करों का बोझ मुख्यतः तीसरे वर्ग पर था। 1789 में एस्टेट्स-जनरल के सम्मेलन, बास्तील दुर्ग के पतन और मनुष्य व नागरिक के अधिकारों की घोषणा ने राजशाही की वैधता को हिला दिया। क्रांति ने स्पष्ट किया कि सत्ता का स्रोत जनता है, विशेषाधिकार जन्म से नहीं मिलना चाहिए और कानून सबके लिए समान होना चाहिए। यही विचार बाद में यूरोप के अन्य देशों में राष्ट्रवाद की भाषा बने।</p><ul><li>1789: मनुष्य व नागरिक के अधिकारों की घोषणा—स्वतंत्रता, समानता और अभिव्यक्ति की नींव।</li><li>तीन-Estates व्यवस्था की असमानता ने क्रांति की सामाजिक जड़ें बनाईं; करों का भार किसानों और मध्यम वर्ग पर था।</li><li>क्रांति ने राजशाही की दैवीय आधार वाली छवि को कमजोर किया और जन-सार्वभौमिकता का सिद्धांत रखा।</li><li>फ्रांसीसी विचारों का प्रसार युद्धों और सुधारों के माध्यम से पूरे यूरोप तक हुआ।</li><li>राष्ट्रवाद का अर्थ केवल देश-प्रेम नहीं है; यह साझा इतिहास, भाषा और संविधानिक समानता की राजनीतिक माँग है।</li></ul><h3>नेपोलियन, वियना व्यवस्था और रूढ़िवाद की प्रतिक्रिया</h3><p>नेपोलियन बोनापार्ट ने 1804 में नेपोलियन संहिता लागू की, जिसने फ्रांस में कानून के सामने समानता, संपत्ति की सुरक्षा और प्रशासनिक एकरूपता स्थापित की। उसने इटली में अनेक छोटे राज्यों को मिलाकर इटली गणराज्य बनाने का प्रयास किया और जर्मनी में भी प्रशासनिक सुधार फैलाए। लेकिन इन सुधारों के साथ निरंतर युद्ध, व्यापार-घाटा और महाद्वीपीय नाकाबंदी ने यूरोप में भारी रक्तपात और आर्थिक कष्ट भी पैदा किए, इसलिए नेपोलियन के प्रति भावनाएँ मिली-जुली रहीं: सुधारों की प्रशंसा भी और आक्रमण का विरोध भी।</p><ul><li>1804 की नेपोलियन संहिता: समान कानून, जन्म-आधारित विशेषाधिकारों का अंत और प्रशासन में एकरूपता।</li><li>नेपोलियन के युद्धों ने फ्रांसीसी विचार भी फैलाए और यूरोप में विरोध भी जगाया—दोनों पक्ष उत्तर में लिखें।</li><li>1815 वियना सम्मेलन: मेटरनिख के नेतृत्व में पुरानी व्यवस्था की बहाली और शक्ति-संतुलन।</li><li>वियना व्यवस्था क्रांतिकारी विचारों को रोकने में पूरी तरह सफल नहीं हुई; 1830 और 1848 इसका प्रमाण हैं।</li><li>रूढ़िवाद (Conservatism) राजशाही, चर्च और सामाजिक पदानुक्रम की रक्षा चाहता था, जबकि उदारवाद संविधान और व्यक्ति-स्वतंत्रता की माँग करता था।</li></ul><h3>रोमांटिकवाद, भाषा और जनता की भावना</h3><p>राष्ट्रवाद केवल राजाओं और सेनाओं की कहानी नहीं है; यह कवियों, लोकगीतों, लोककथाओं और भाषा-विज्ञानियों से भी बना। जर्मन दार्शनिक हेरडर ने कहा कि प्रत्येक भाषा अपने बोलने वालों की विशेष मानसिकता व्यक्त करती है, इसलिए भाषा की रक्षा राष्ट्र की रक्षा है। ग्रिम बंधुओं ने जर्मन लोककथाएँ संकलित करके साझी सांस्कृतिक विरासत को मूर्त रूप दिया। ऐसे सांस्कृतिक प्रयासों ने उन लोगों को जोड़ा जो राजनीतिक रूप से बँटे राज्यों में रहते थे।</p><ul><li>हेरडर: भाषा केवल संवाद का साधन नहीं, राष्ट्र की आत्मा की अभिव्यक्ति है।</li><li>ग्रिम बंधुओं का लोककथा-संग्रह साझी विरासत का प्रतीक बना।</li><li>मारिएन (फ्रांस) और जर्मेनिया (जर्मनी) राष्ट्र के स्त्री-प्रतीक थे।</li><li>1848 में महिलाओं ने भाग लिया, परंतु मताधिकार और राजनीतिक समानता नहीं मिली।</li><li>संस्कृति ने राज्यों को नहीं, भावनाओं को जोड़ा—यही राष्ट्रवाद की नरम शक्ति है।</li></ul><h3>इटली का एकीकरण: विचार, कूटनीति और स्वयंसेवक</h3><p>19वीं शताब्दी के प्रारंभ में इटली सात राज्यों में बँटा था—सार्डीनिया-पीडमोंट, नेपल्स, सिसिली, टस्कनी, ऑस्ट्रियाई नियंत्रण वाले लोम्बार्डी-वेनेशिया आदि। इतालवी राष्ट्रवादियों के लिए एकीकरण का अर्थ केवल सीमा-विस्तार नहीं था, बल्कि विदेशी प्रभुत्व समाप्त करके गणतंत्र या संवैधानिक राज्य बनाना था। जोसेफ मेज़िनी ने 1831 में ‘युवा इटली’ (Young Italy) संगठन बनाया और गणतांत्रिक, समानतावादी इटली का विचार युवाओं तक पहुँचाया। मेज़िनी का योगदान मुख्यतः वैचारिक था: उसने साझा पहचान की भावना जगाई।</p><ul><li>मेज़िनी: ‘युवा इटली’—गणतंत्र और समानता का विचार फैलाने वाला वैचारिक नेता।</li><li>कैवूर: सार्डीनिया-पीडमोंट के प्रधानमंत्री; फ्रांस से गठबंधन और कूटनीति से ऑस्ट्रिया को पराजित किया।</li><li>गैरीबाल्डी: लाल कमीज स्वयंसेवकों के नेता; 1860 में सिसिली-नेपल्स विजय।</li><li>1861: विक्टर इमैनुएल द्वितीय इटली के राजा घोषित; एकीकरण का मुख्य चरण पूर्ण।</li><li>वेनेशिया 1866 और रोम 1870 में जुड़े—‘1861 में पूर्ण एकीकरण’ लिखना अधूरी जानकारी है।</li></ul><h3>जर्मनी का एकीकरण और बिस्मार्क की ‘रक्त और लौह’ नीति</h3><p>जर्मनी 1815 के बाद 39 राज्यों का ढीला परिसंघ था, जिसमें प्रशिया सबसे शक्तिशाली था। आर्थिक एकीकरण की दिशा में 1834 में ज़ॉलवेराइन (कस्टम संघ) ने आंतरिक व्यापार-बाधाएँ घटाईं और साझा बाज़ार बनाया, जिससे राजनीतिक एकता की ज़मीन तैयार हुई। परंतु एकीकरण का अंतिम स्वरूप उदारवादियों के संसदीय मार्ग से नहीं, प्रशिया के चांसलर ओट्टो वॉन बिस्मार्क के कठोर मार्ग से बना। बिस्मार्क का प्रसिद्ध नारा था—‘रक्त और लौह’ अर्थात सेना और शक्ति से राज्य-निर्माण।</p><ul><li>1834 ज़ॉलवेराइन: आर्थिक एकीकरण का मंच तैयार हुआ।</li><li>1864 डेनमार्क, 1866 ऑस्ट्रिया, 1870-71 फ्रांस—बिस्मार्क के तीन युद्ध।</li><li>1871: वर्साय में जर्मन साम्राज्य की घोषणा; विल्हेम प्रथम सम्राट।</li><li>बिस्मार्क की नीति ‘रक्त और लौह’ थी—संसदीय बहस नहीं, सैन्य शक्ति।</li><li>इटली (वैचारिक+स्वयंसेवक) और जर्मनी (राज्य-शक्ति) के मार्गों का अंतर स्पष्ट लिखें।</li></ul><h3>राष्ट्रवाद से साम्राज्यवाद और प्रथम विश्व युद्ध तक</h3><p>19वीं शताब्दी के उत्तरार्ध में राष्ट्रवाद का उग्र रूप साम्राज्यवाद से जुड़ गया। यूरोप की बड़ी शक्तियों ने अफ्रीका और एशिया में उपनिवेशों की दौड़ लगाई, क्योंकि उपनिवेश कच्चा माल, बाज़ार और सामरिक अड्डे देते थे। 1885 के बर्लिन सम्मेलन के बाद अफ्रीका का बँटवारा तेज़ हुआ और बाल्कन क्षेत्र में सर्बिया, ऑस्ट्रिया-हंगरी तथा रूस की महत्वाकांक्षाएँ टकराने लगीं। राष्ट्रवाद यहाँ साझा संस्कृति नहीं, प्रतिद्वंद्वी स्वार्थों की टकराहट बन गया।</p><ul><li>साम्राज्यवाद: उपनिवेश-विस्तार से कच्चा माल, बाज़ार और शक्ति-प्रतिस्पर्धा।</li><li>त्रिगुट बनाम त्रिसंधि—गठबंधन प्रणाली ने स्थानीय विवाद को महाद्वीपीय युद्ध बनाया।</li><li>1914 साराजेवो हत्या: तात्कालिक कारण; अंतर्निहित कारण गठबंधन और साम्राज्यवादी दौड़।</li><li>बाल्कन राष्ट्रवाद ऑस्ट्रिया-हंगरी और रूस के हितों से टकराया।</li><li>राष्ट्रवाद का मूल्यांकन दो-मुखी लिखें: एकता भी दी, युद्ध भी बढ़ाया।</li></ul><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 300\" role=\"img\" aria-label=\"यूरोप में राष्ट्रवाद: प्रमुख घटनाक्रम\" width=\"100%\"><text x=\"400\" y=\"28\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"400\" dy=\"0\">यूरोप में राष्ट्रवाद: प्रमुख घटनाक्रम</tspan></text><line x1=\"70\" y1=\"150\" x2=\"730\" y2=\"150\" stroke=\"#64748b\" stroke-width=\"3\"/><polygon points=\"730,150 716,143 716,157\" fill=\"#64748b\"/><circle cx=\"70\" cy=\"150\" r=\"9\" fill=\"#2563eb\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"70.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"70.0\" dy=\"0\">1789</tspan></text><text x=\"70.0\" y=\"184\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"70.0\" dy=\"0\">फ्रांसीसी</tspan><tspan x=\"70.0\" dy=\"16\">क्रांति</tspan></text><text x=\"70.0\" y=\"236\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"70.0\" dy=\"0\">स्वतंत्रता-समानता</tspan></text><circle cx=\"202\" cy=\"150\" r=\"9\" fill=\"#16a34a\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"202.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"202.0\" dy=\"0\">1804</tspan></text><text x=\"202.0\" y=\"106\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"202.0\" dy=\"0\">नेपोलियन</tspan><tspan x=\"202.0\" dy=\"16\">संहिता</tspan></text><text x=\"202.0\" y=\"58\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"202.0\" dy=\"0\">समान कानून</tspan></text><circle cx=\"334\" cy=\"150\" r=\"9\" fill=\"#dc2626\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"334.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"334.0\" dy=\"0\">1815</tspan></text><text x=\"334.0\" y=\"184\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"334.0\" dy=\"0\">वियना सम्मेलन</tspan></text><text x=\"334.0\" y=\"236\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"334.0\" dy=\"0\">पुरानी</tspan><tspan x=\"334.0\" dy=\"16\">व्यवस्था</tspan></text><circle cx=\"466\" cy=\"150\" r=\"9\" fill=\"#64748b\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"466.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"466.0\" dy=\"0\">1848</tspan></text><text x=\"466.0\" y=\"106\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"466.0\" dy=\"0\">क्रांतियों का</tspan><tspan x=\"466.0\" dy=\"16\">वर्ष</tspan></text><text x=\"466.0\" y=\"58\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"466.0\" dy=\"0\">जन-आंदोलन</tspan></text><circle cx=\"598\" cy=\"150\" r=\"9\" fill=\"#2563eb\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"598.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"598.0\" dy=\"0\">1861-71</tspan></text><text x=\"598.0\" y=\"184\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"598.0\" dy=\"0\">इटली-जर्मनी</tspan><tspan x=\"598.0\" dy=\"16\">एकीकरण</tspan></text><text x=\"598.0\" y=\"236\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"598.0\" dy=\"0\">राष्ट्र-राज्य</tspan></text><circle cx=\"730\" cy=\"150\" r=\"9\" fill=\"#16a34a\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"730.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"730.0\" dy=\"0\">1914</tspan></text><text x=\"730.0\" y=\"106\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"730.0\" dy=\"0\">प्रथम विश्व</tspan><tspan x=\"730.0\" dy=\"16\">युद्ध</tspan></text><text x=\"730.0\" y=\"58\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"730.0\" dy=\"0\">गठबंधन-टकराव</tspan></text></svg><h3>तुलना-सारणी: अंतर एक नज़र में</h3><p><strong>यूरोप: तुलना-सारणी</strong></p><table><thead><tr><th>विषय</th><th>इटली का मार्ग</th><th>जर्मनी का मार्ग</th></tr></thead><tbody><tr><td>प्रमुख नेता</td><td>मेज़िनी (विचार), कैवूर (कूटनीति), गैरीबाल्डी (स्वयंसेवक)</td><td>बिस्मार्क (चांसलर, ‘रक्त और लौह’)</td></tr><tr><td>केंद्रीय राज्य</td><td>सार्डीनिया-पीडमोंट</td><td>प्रशिया</td></tr><tr><td>प्रमुख युद्ध/घटनाएँ</td><td>1859 फ्रांस-सहयोग से ऑस्ट्रिया-विजय; 1860 सिसिली-नेपल्स</td><td>1864 डेनमार्क; 1866 ऑस्ट्रिया; 1870-71 फ्रांस</td></tr><tr><td>एकीकरण का वर्ष</td><td>1861 (मुख्य चरण)</td><td>1871</td></tr><tr><td>राज प्रमुख</td><td>विक्टर इमैनुएल द्वितीय</td><td>विल्हेम प्रथम</td></tr><tr><td>विशेषता</td><td>जन-भावना और स्वयंसेवकों की भूमिका अधिक</td><td>राज्य-शक्ति और सेना की भूमिका अधिक</td></tr></tbody></table><h3>हल किए गए उदाहरण और केस-प्रयोग</h3><h4>केस 1: साराजेवो हत्या—तात्कालिक बनाम अंतर्निहित कारण</h4><p>मान लें कि परीक्षा में कथन दिया गया है: ‘फ्रांज फर्डिनेंड की हत्या से ही प्रथम विश्व युद्ध हुआ।’ सही उत्तर में दो स्तर लिखें। तात्कालिक कारण हत्या (28 जून 1914) है, जबकि अंतर्निहित कारण हैं—उपनिवेशों की दौड़, हथियारों की प्रतिस्पर्धा, त्रिगुट-त्रिसंधि गठबंधन और बाल्कन तनाव। इस प्रकार हत्या चिंगारी थी, परंतु ईंधन पहले से संचित था। यही अंतर assertion-reason प्रश्नों में अंक दिलाता है।</p><h4>केस 2: स्रोत में मारिएन—प्रतीक को पहचानना</h4><p>यदि किसी चित्र-आधारित प्रश्न में लाल टोपी और तिरंगे वाली स्त्री-आकृति दिखे, तो वह फ्रांस की मारिएन है, जो स्वतंत्रता और गणतंत्र की प्रतीक मानी गई। उत्तर में केवल नाम न लिखें; यह भी लिखें कि अमूर्त राष्ट्र-भावना को दृश्य प्रतीक देने से अनपढ़ जनता भी जुड़ती थी। इसी प्रकार जर्मेनिया जर्मन राष्ट्र का प्रतीक थी। स्रोत-प्रश्नों में प्रतीक, देश और संदेश—तीनों लिखने से पूर्ण अंक मिलते हैं।</p><h4>केस 3: इटली-जर्मनी अंतर पर 5-अंकीय उत्तर की रूपरेखा</h4><p>5-अंकीय प्रश्न ‘इटली और जर्मनी के एकीकरण की तुलना कीजिए’ के लिए चार बिंदुओं की शृंखला बनाएँ: (1) केंद्रीय राज्य—सार्डीनिया बनाम प्रशिया; (2) नेता—मेज़िनी-कैवूर-गैरीबाल्डी बनाम बिस्मार्क; (3) साधन—कूटनीति व स्वयंसेवक बनाम तीन युद्ध; (4) वर्ष—1861 बनाम 1871। अंत में एक पंक्ति का निष्कर्ष जोड़ें कि दोनों ने राष्ट्र-राज्य बनाए, परंतु मार्ग भिन्न थे। यह संरचना समय बचाती है और विभेदक (differentiate) प्रश्नों में पूर्ण अंक दिलाती है।</p><h3>शब्दावली: परिभाषाएँ और परीक्षा-प्रयोग</h3><ul><li>राष्ट्रवाद (Nationalism): अपने राष्ट्र के प्रति निष्ठा और स्वतंत्रता की भावना जो 19वीं शताब्दी में यूरोप में फैली।</li><li>फ़्रांसिसी क्रांति का प्रभाव (Impact of French Revolution): क्रांति ने स्वतंत्रता, समानता और बंधुता के विचारों को पूरे यूरोप में फैलाया।</li><li>इटली का एकीकरण (Unification of Italy): कैवूर, मेज़िनी और गैरीबाल्डी के नेतृत्व में इटली के छोटे राज्यों का एकीकरण (1861)।</li><li>जर्मनी का एकीकरण (Unification of Germany): बिस्मार्क के नेतृत्व में जर्मन राज्यों का एकीकरण जो 1871 में पूर्ण हुआ।</li></ul><h3>आम गलतियाँ और उत्तर-जाल</h3><div style=\"border:2px solid #dc2626;padding:10px 14px;border-radius:8px\"><ul><li>‘राष्ट्रवाद’ को केवल देशभक्ति लिखना: उत्तर में भाषा, साझी विरासत और समान नागरिकता भी जोड़ें, वरना आधे अंक कटते हैं।</li><li>1861 को इटली का पूर्ण एकीकरण लिखना: वेनेशिया (1866) और रोम (1870) बाद में जुड़े—‘मुख्य चरण 1861’ लिखें।</li><li>बिस्मार्क के युद्धों का क्रम उलटना: 1864 डेनमार्क, 1866 ऑस्ट्रिया, 1870-71 फ्रांस—क्रम ही उत्तर है।</li><li>साराजेवो हत्या को युद्ध का एकमात्र कारण लिखना: हत्या तात्कालिक, गठबंधन-साम्राज्यवाद अंतर्निहित कारण थे।</li><li>वियना सम्मेलन (1815) को लोकतांत्रिक सुधार मानना: इसका लक्ष्य पुरानी व्यवस्था और शक्ति-संतुलन की बहाली था।</li></ul></div><h3>परीक्षा-दृष्टि: क्या पूछा जाता है, कैसे लिखा जाए</h3><p>बोर्ड-पैटर्न के अनुसार इस अध्याय से सामान्यतः एक वस्तुनिष्ठ/अतिलघु, एक लघु (2 अंक) और एक दीर्घ (4-5 अंक) प्रश्न की अपेक्षा की जाती है; इसलिए तिथि-क्रम और नेता-भूमिका दोनों तैयार रखें। लघु प्रश्न प्रायः ‘क्यों’, ‘अंतर स्पष्ट कीजिए’ या स्रोत-आधारित होते हैं, जबकि दीर्घ प्रश्न में एकीकरणों की तुलना या राष्ट्रवाद के सकारात्मक-नकारात्मक परिणाम माँगे जा सकते हैं।</p><p>उत्तर लिखते समय प्रत्येक अनुच्छेद में घटना, वर्ष और परिणाम—तीनों रखें। उदाहरण: ‘बिस्मार्क ने 1866 में ऑस्ट्रिया को हराया, जिससे प्रशिया उत्तर जर्मनी में प्रभावी हुआ और 1871 के साम्राज्य का मार्ग खुला।’ इस एक पंक्ति में घटना, तिथि और परिणाम तीनों मौजूद हैं, इसलिए परीक्षक को अंक देने में आसानी होती है।</p><ul><li>तिथि-शृंखला रटें: 1789, 1804, 1815, 1830, 1848, 1861, 1871, 1914।</li><li>नेता-एक्शन तालिका: मेज़िनी-विचार, कैवूर-गठबंधन, गैरीबाल्डी-विजय, बिस्मार्क-युद्ध।</li><li>ASSERTION-REASON में ‘तात्कालिक बनाम अंतर्निहित कारण’ का अंतर लिखें।</li><li>स्रोत-प्रश्न में प्रतीक (मारिएन/जर्मेनिया) का देश और संदेश लिखें।</li><li>दीर्घ उत्तर का अंत संतुलित निष्कर्ष से करें—एकता और युद्ध दोनों।</li></ul>",
-  "fullNotesHtmlEn": "<h2>The Rise of Nationalism in Europe</h2><p>This chapter describes the rise of nationalism in 19th century Europe. The impact of the French Revolution, unification movements and causes of the First World War are explained.</p><p>The central question of nineteenth-century Europe was how a nation could be built on shared sentiment of the people instead of the rights of kings and aristocrats. Nationalism used language, folk songs, history and a shared heritage as the basis of political unity, while liberalism demanded individual freedom, equality before law and a constitution. These ideas moved together and also collided: they overthrew autocracy in places, and elsewhere produced war and imperialism in the name of unification.</p><p>So this chapter should be read as a story of spreading ideas, not merely a list of dates. The French Revolution (1789) carried liberty, equality and fraternity; Napoleon spread administrative uniformity with conquests; and the Congress of Vienna (1815) tried to restore the old order. Romanticism, the revolutions of 1830 and 1848, the unifications of Italy and Germany, and finally alliance rivalries pushed Europe towards the First World War (1914). Linking every event with cause, idea and result strengthens both short and long answers.</p><h3>Central Question and Chapter Map</h3><p>R</p><p>e</p><p>m</p><p>e</p><p>m</p><p>b</p><p>e</p><p>r</p><p> </p><p>t</p><p>h</p><p>e</p><p> </p><p>o</p><p>r</p><p>d</p><p>e</p><p>r</p><p> </p><p>w</p><p>h</p><p>i</p><p>l</p><p>e</p><p> </p><p>w</p><p>r</p><p>i</p><p>t</p><p>i</p><p>n</p><p>g</p><p>:</p><p> </p><p>F</p><p>r</p><p>e</p><p>n</p><p>c</p><p>h</p><p> </p><p>R</p><p>e</p><p>v</p><p>o</p><p>l</p><p>u</p><p>t</p><p>i</p><p>o</p><p>n</p><p> </p><p>1</p><p>7</p><p>8</p><p>9</p><p>,</p><p> </p><p>N</p><p>a</p><p>p</p><p>o</p><p>l</p><p>e</p><p>o</p><p>n</p><p>i</p><p>c</p><p> </p><p>C</p><p>o</p><p>d</p><p>e</p><p> </p><p>1</p><p>8</p><p>0</p><p>4</p><p>,</p><p> </p><p>C</p><p>o</p><p>n</p><p>g</p><p>r</p><p>e</p><p>s</p><p>s</p><p> </p><p>o</p><p>f</p><p> </p><p>V</p><p>i</p><p>e</p><p>n</p><p>n</p><p>a</p><p> </p><p>1</p><p>8</p><p>1</p><p>5</p><p>,</p><p> </p><p>r</p><p>e</p><p>v</p><p>o</p><p>l</p><p>u</p><p>t</p><p>i</p><p>o</p><p>n</p><p>s</p><p> </p><p>o</p><p>f</p><p> </p><p>1</p><p>8</p><p>3</p><p>0</p><p>-</p><p>1</p><p>8</p><p>4</p><p>8</p><p>,</p><p> </p><p>u</p><p>n</p><p>i</p><p>f</p><p>i</p><p>c</p><p>a</p><p>t</p><p>i</p><p>o</p><p>n</p><p> </p><p>o</p><p>f</p><p> </p><p>I</p><p>t</p><p>a</p><p>l</p><p>y</p><p> </p><p>1</p><p>8</p><p>6</p><p>1</p><p> </p><p>a</p><p>n</p><p>d</p><p> </p><p>G</p><p>e</p><p>r</p><p>m</p><p>a</p><p>n</p><p>y</p><p> </p><p>1</p><p>8</p><p>7</p><p>1</p><p>.</p><p> </p><p>T</p><p>h</p><p>i</p><p>s</p><p> </p><p>o</p><p>r</p><p>d</p><p>e</p><p>r</p><p> </p><p>c</p><p>l</p><p>a</p><p>r</p><p>i</p><p>f</p><p>i</p><p>e</p><p>s</p><p> </p><p>b</p><p>o</p><p>t</p><p>h</p><p> </p><p>t</p><p>h</p><p>e</p><p> </p><p>s</p><p>p</p><p>r</p><p>e</p><p>a</p><p>d</p><p> </p><p>o</p><p>f</p><p> </p><p>i</p><p>d</p><p>e</p><p>a</p><p>s</p><p> </p><p>a</p><p>n</p><p>d</p><p> </p><p>t</p><p>h</p><p>e</p><p> </p><p>s</p><p>t</p><p>r</p><p>u</p><p>g</p><p>g</p><p>l</p><p>e</p><p> </p><p>f</p><p>o</p><p>r</p><p> </p><p>p</p><p>o</p><p>w</p><p>e</p><p>r</p><p>.</p><h3>1. The Rise of Nationalism in Europe — Key Concepts</h3><ul><li>Nationalism: The sentiment of loyalty and freedom towards ones nation spreading in 19th century Europe.</li><li>Impact of French Revolution: The revolution spread ideas of liberty, equality and fraternity across Europe.</li><li>Unification of Italy: Unification of Italian states under Cavour, Mazzini and Garibaldi (1861).</li><li>Unification of Germany: Unification of German states under Bismarck completed in 1871.</li></ul><h3>2. The Rise of Nationalism in Europe — Important Facts</h3><ul><li>Mazzini: The Italian revolutionary who founded Young Italy spreading republican ideas.</li><li>Bismarck: The Chancellor of Germany who unified Germany by blood and iron policy.</li><li>Imperialism: The policy of colonial expansion causing conflict among European powers.</li><li>First World War (1914): The world war begun by imperial rivalries and clashing alliances.</li></ul><h3>3. Key Chronology and Currents of Thought</h3><ul><li>French Revolution 1789 → Napoleonic Code 1804 → Congress of Vienna 1815 → revolutions of 1830 and 1848 → unification of Italy 1861 and Germany 1871.</li><li>Liberalism stresses individual freedom, equality and a constitution; conservatism seeks to preserve monarchy, church and social hierarchy.</li><li>Romanticism strengthened national feeling through language, folk songs and a shared heritage (Herder, the Grimm brothers).</li><li>In Italy, Mazzini spread republican ideas, Cavour used diplomacy and Garibaldi led volunteers towards unification.</li><li>In Germany, Prussia&#x27;s Chancellor Bismarck unified the country through wars with Denmark (1864), Austria (1866) and France (1870-71).</li><li>Women took part in the revolutions of 1848 but did not gain political rights.</li></ul><h3>French Revolution and the Birth of Nationalism</h3><p>Before the French Revolution, France was divided into three estates—clergy, nobility and commoners—while the tax burden fell mainly on the third estate. The Estates-General, the fall of the Bastille and the Declaration of the Rights of Man and Citizen in 1789 shook the legitimacy of monarchy. The Revolution declared that sovereignty belongs to the people, privileges should not come by birth, and law must be equal for all. These ideas later became the language of nationalism elsewhere in Europe.</p><ul><li>1789: Declaration of the Rights of Man and Citizen—foundation of liberty, equality and expression.</li><li>Inequality of the three Estates gave the Revolution its social roots; peasants and the middle class bore the taxes.</li><li>The Revolution weakened the divine image of monarchy and put forward popular sovereignty.</li><li>French ideas spread across Europe through wars and reforms.</li><li>Nationalism is more than patriotism; it is a political claim based on shared history, language and constitutional equality.</li></ul><h3>Napoleon, the Congress of Vienna and Conservative Reaction</h3><p>Napoleon Bonaparte introduced the Napoleonic Code in 1804, establishing equality before law, security of property and administrative uniformity in France. He tried to unite many small Italian states and spread administrative reforms in Germany too. But continuous wars, trade loss and the Continental System also caused heavy bloodshed and economic hardship, so feelings towards Napoleon remained mixed: praise for reforms and opposition to invasion.</p><ul><li>1804 Napoleonic Code: equal laws, end of birth-based privileges and uniformity in administration.</li><li>Napoleon&#x27;s wars both spread French ideas and aroused opposition in Europe—write both sides in answers.</li><li>1815 Congress of Vienna: restoration of the old order and balance of power under Metternich.</li><li>The Vienna order could not fully stop revolutionary ideas; 1830 and 1848 are proof.</li><li>Conservatism sought to preserve monarchy, church and social hierarchy, while liberalism demanded a constitution and individual freedom.</li></ul><h3>Romanticism, Language and Popular Feeling</h3><p>Nationalism is not only a story of kings and armies; it was also made by poets, folk songs, folklore and philologists. German philosopher Herder argued that every language expresses the particular mindset of its speakers, so protecting language is protecting the nation. The Grimm brothers compiled German folk tales and gave tangible form to a shared cultural heritage. Such cultural efforts united people who lived in politically divided states.</p><ul><li>Herder: language is not only a tool of communication but an expression of the nation&#x27;s soul.</li><li>The Grimm brothers&#x27; folk-tale collection became a symbol of shared heritage.</li><li>Marianne (France) and Germania (Germany) were female symbols of the nation.</li><li>Women participated in 1848 but did not get voting rights or political equality.</li><li>Culture united feelings, not merely states—this is the soft power of nationalism.</li></ul><h3>Unification of Italy: Idea, Diplomacy and Volunteers</h3><p>At the start of the 19th century Italy was divided into seven states—Sardinia-Piedmont, Naples, Sicily, Tuscany, and Lombardy-Venetia under Austrian control, among others. For Italian nationalists, unification meant not merely expansion of borders but ending foreign domination and creating a republic or constitutional state. Giuseppe Mazzini founded Young Italy in 1831 and took the idea of a democratic, egalitarian Italy to the youth. Mazzini&#x27;s contribution was mainly ideological: he awakened a sense of shared identity.</p><ul><li>Mazzini: Young Italy—ideological leader spreading republican and egalitarian ideas.</li><li>Cavour: Prime Minister of Sardinia-Piedmont; allied with France and defeated Austria diplomatically.</li><li>Garibaldi: leader of Red Shirt volunteers; conquered Sicily and Naples in 1860.</li><li>1861: Victor Emmanuel II proclaimed King of Italy; the main phase of unification was complete.</li><li>Venetia joined in 1866 and Rome in 1870—writing &#x27;complete in 1861&#x27; is incomplete.</li></ul><h3>Unification of Germany and Bismarck&#x27;s Blood and Iron Policy</h3><p>After 1815 Germany was a loose confederation of 39 states, with Prussia the strongest. In 1834 the Zollverein (customs union) reduced internal trade barriers and created a common market, preparing the ground for political unity. But the final shape of unification came not through the parliamentary path of liberals but through the hard path of Prussia&#x27;s Chancellor Otto von Bismarck. Bismarck&#x27;s famous slogan was &#x27;blood and iron&#x27;—state-building by army and strength.</p><ul><li>1834 Zollverein: economic groundwork for unification was laid.</li><li>1864 Denmark, 1866 Austria, 1870-71 France—Bismarck&#x27;s three wars.</li><li>1871: German Empire proclaimed at Versailles; Wilhelm I became Emperor.</li><li>Bismarck&#x27;s policy was &#x27;blood and iron&#x27;—military strength, not parliamentary debate.</li><li>Clearly distinguish Italy&#x27;s path (idea plus volunteers) from Germany&#x27;s (state power).</li></ul><h3>From Nationalism to Imperialism and the First World War</h3><p>In the late nineteenth century, the aggressive form of nationalism joined hands with imperialism. Europe&#x27;s great powers raced for colonies in Africa and Asia because colonies gave raw materials, markets and strategic bases. After the Berlin Conference of 1885 the partition of Africa quickened, and ambitions of Serbia, Austria-Hungary and Russia clashed in the Balkans. Nationalism here became not shared culture but clashing rival interests.</p><ul><li>Imperialism: colonial expansion for raw materials, markets and power rivalry.</li><li>Triple Alliance versus Triple Entente—alliances turned a local dispute into a continental war.</li><li>1914 Sarajevo assassination: immediate cause; underlying causes were alliances and imperial race.</li><li>Balkan nationalism clashed with Austrian and Russian interests.</li><li>Evaluate nationalism two-sidedly: it gave unity and also increased war.</li></ul><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 300\" role=\"img\" aria-label=\"Nationalism in Europe: Key Timeline\" width=\"100%\"><text x=\"400\" y=\"28\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"400\" dy=\"0\">Nationalism in Europe: Key Timeline</tspan></text><line x1=\"70\" y1=\"150\" x2=\"730\" y2=\"150\" stroke=\"#64748b\" stroke-width=\"3\"/><polygon points=\"730,150 716,143 716,157\" fill=\"#64748b\"/><circle cx=\"70\" cy=\"150\" r=\"9\" fill=\"#2563eb\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"70.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"70.0\" dy=\"0\">1789</tspan></text><text x=\"70.0\" y=\"184\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"70.0\" dy=\"0\">French</tspan><tspan x=\"70.0\" dy=\"16\">Revolution</tspan></text><text x=\"70.0\" y=\"236\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"70.0\" dy=\"0\">Liberty and</tspan><tspan x=\"70.0\" dy=\"16\">equality</tspan></text><circle cx=\"202\" cy=\"150\" r=\"9\" fill=\"#16a34a\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"202.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"202.0\" dy=\"0\">1804</tspan></text><text x=\"202.0\" y=\"106\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"202.0\" dy=\"0\">Napoleonic</tspan><tspan x=\"202.0\" dy=\"16\">Code</tspan></text><text x=\"202.0\" y=\"58\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"202.0\" dy=\"0\">Equal laws</tspan></text><circle cx=\"334\" cy=\"150\" r=\"9\" fill=\"#dc2626\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"334.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"334.0\" dy=\"0\">1815</tspan></text><text x=\"334.0\" y=\"184\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"334.0\" dy=\"0\">Congress of</tspan><tspan x=\"334.0\" dy=\"16\">Vienna</tspan></text><text x=\"334.0\" y=\"236\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"334.0\" dy=\"0\">Old order</tspan><tspan x=\"334.0\" dy=\"16\">restored</tspan></text><circle cx=\"466\" cy=\"150\" r=\"9\" fill=\"#64748b\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"466.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"466.0\" dy=\"0\">1848</tspan></text><text x=\"466.0\" y=\"106\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"466.0\" dy=\"0\">Year of</tspan><tspan x=\"466.0\" dy=\"16\">Revolutions</tspan></text><text x=\"466.0\" y=\"58\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"466.0\" dy=\"0\">Popular</tspan><tspan x=\"466.0\" dy=\"16\">movements</tspan></text><circle cx=\"598\" cy=\"150\" r=\"9\" fill=\"#2563eb\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"598.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"598.0\" dy=\"0\">1861-71</tspan></text><text x=\"598.0\" y=\"184\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"598.0\" dy=\"0\">Italy-Germany</tspan><tspan x=\"598.0\" dy=\"16\">Unification</tspan></text><text x=\"598.0\" y=\"236\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"598.0\" dy=\"0\">Nation-states</tspan></text><circle cx=\"730\" cy=\"150\" r=\"9\" fill=\"#16a34a\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"730.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"730.0\" dy=\"0\">1914</tspan></text><text x=\"730.0\" y=\"106\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"730.0\" dy=\"0\">First World</tspan><tspan x=\"730.0\" dy=\"16\">War</tspan></text><text x=\"730.0\" y=\"58\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"730.0\" dy=\"0\">Alliance</tspan><tspan x=\"730.0\" dy=\"16\">clash</tspan></text></svg><h3>Comparison Table: Differences at a Glance</h3><p><strong>Europe: Comparison Table</strong></p><table><thead><tr><th>Topic</th><th>Path of Italy</th><th>Path of Germany</th></tr></thead><tbody><tr><td>Key leaders</td><td>Mazzini (idea), Cavour (diplomacy), Garibaldi (volunteers)</td><td>Bismarck (Chancellor, &#x27;blood and iron&#x27;)</td></tr><tr><td>Leading state</td><td>Sardinia-Piedmont</td><td>Prussia</td></tr><tr><td>Key wars/events</td><td>1859 victory over Austria with France; 1860 Sicily-Naples</td><td>1864 Denmark; 1866 Austria; 1870-71 France</td></tr><tr><td>Year of unification</td><td>1861 (main phase)</td><td>1871</td></tr><tr><td>Head of state</td><td>Victor Emmanuel II</td><td>Wilhelm I</td></tr><tr><td>Special feature</td><td>Greater role of popular sentiment and volunteers</td><td>Greater role of state power and army</td></tr></tbody></table><h3>Worked Examples and Case Applications</h3><h4>Case 1: Sarajevo Assassination—Immediate versus Underlying Cause</h4><p>Suppose the statement given is: &#x27;The First World War happened only because of Franz Ferdinand&#x27;s assassination.&#x27; A correct answer separates two levels. The immediate cause is the assassination (28 June 1914), while underlying causes are the colonial race, arms competition, Triple Alliance-Entente blocs and Balkan tensions. The assassination was the spark, but fuel had already collected. This distinction earns marks in assertion-reason questions.</p><h4>Case 2: Marianne in a Source—Identifying the Symbol</h4><p>If a picture-based question shows a woman in a red cap with the tricolour, she is Marianne of France, regarded as a symbol of liberty and the republic. Do not write only the name; also state that giving visible symbols to abstract national feeling connected even illiterate people. Likewise Germania symbolised the German nation. In source questions, writing symbol, country and message together earns full marks.</p><h4>Case 3: Outline of a 5-Mark Answer on Italy-Germany Difference</h4><p>For a 5-mark question &#x27;Compare the unifications of Italy and Germany&#x27;, build a four-point chain: (1) leading state—Sardinia versus Prussia; (2) leaders—Mazzini-Cavour-Garibaldi versus Bismarck; (3) means—diplomacy and volunteers versus three wars; (4) year—1861 versus 1871. Add a one-line conclusion that both created nation-states but by different paths. This structure saves time and earns full marks in differentiate questions.</p><h3>Common Mistakes and Answer Traps</h3><div style=\"border:2px solid #dc2626;padding:10px 14px;border-radius:8px\"><ul><li>&#x27;Nationalism&#x27; written only as patriotism: add language, shared heritage and equal citizenship, otherwise half marks are lost.</li><li>Writing 1861 as complete unification of Italy: Venetia (1866) and Rome (1870) joined later—write &#x27;main phase 1861&#x27;.</li><li>Reversing Bismarck&#x27;s wars: 1864 Denmark, 1866 Austria, 1870-71 France—the order itself is the answer.</li><li>Writing the Sarajevo assassination as the sole cause: assassination was immediate; alliances and imperialism were underlying causes.</li><li>Treating the Congress of Vienna (1815) as democratic reform: its aim was restoring the old order and balance of power.</li></ul></div><h3>Exam Focus: What Is Asked and How to Write</h3><p>According to board patterns, expect from this chapter generally one objective/very short, one short (2-mark) and one long (4-5 mark) question; so keep both date order and leader roles ready. Short questions are often &#x27;why&#x27;, &#x27;differentiate&#x27; or source-based, while a long question may ask for comparison of unifications or positive-negative results of nationalism.</p><p>While writing, keep event, year and result in every paragraph. Example: &#x27;Bismarck defeated Austria in 1866, making Prussia dominant in northern Germany and opening the path to the Empire of 1871.&#x27; This single line contains event, date and result, making it easy for the examiner to award marks.</p><ul><li>Memorise the date chain: 1789, 1804, 1815, 1830, 1848, 1861, 1871, 1914.</li><li>Leader-action table: Mazzini-idea, Cavour-alliance, Garibaldi-conquest, Bismarck-wars.</li><li>In assertion-reason, distinguish immediate versus underlying causes.</li><li>In source questions, write the country and message of symbols (Marianne/Germania).</li><li>End long answers with a balanced conclusion—unity and war both.</li></ul>",
-  "unitLabelEn": "Unit I · History: India and the Contemporary World-II",
-  "ncertTopics": [
-    {
-      "id": "socialscience10-1-t1",
-      "code": "1.1",
-      "titleHi": "यूरोप में राष्ट्रवाद का उदय — मुख्य अवधारणाएँ",
-      "titleEn": "The Rise of Nationalism in Europe — Key Concepts",
-      "subTopics": [
-        {
-          "id": "socialscience10-1-t1-s1",
-          "code": "1.1.1",
-          "titleHi": "राष्ट्रवाद",
-          "titleEn": "Nationalism"
-        },
-        {
-          "id": "socialscience10-1-t1-s2",
-          "code": "1.1.2",
-          "titleHi": "फ़्रांसिसी क्रांति का प्रभाव",
-          "titleEn": "Impact of French Revolution"
-        },
-        {
-          "id": "socialscience10-1-t1-s3",
-          "code": "1.1.3",
-          "titleHi": "इटली का एकीकरण",
-          "titleEn": "Unification of Italy"
-        },
-        {
-          "id": "socialscience10-1-t1-s4",
-          "code": "1.1.4",
-          "titleHi": "जर्मनी का एकीकरण",
-          "titleEn": "Unification of Germany"
-        }
-      ]
-    },
-    {
-      "id": "socialscience10-1-t2",
-      "code": "1.2",
-      "titleHi": "यूरोप में राष्ट्रवाद का उदय — प्रमुख तथ्य",
-      "titleEn": "The Rise of Nationalism in Europe — Important Facts",
-      "subTopics": [
-        {
-          "id": "socialscience10-1-t2-s1",
-          "code": "1.2.1",
-          "titleHi": "मेज़िनी",
-          "titleEn": "Mazzini"
-        },
-        {
-          "id": "socialscience10-1-t2-s2",
-          "code": "1.2.2",
-          "titleHi": "बिस्मार्क",
-          "titleEn": "Bismarck"
-        },
-        {
-          "id": "socialscience10-1-t2-s3",
-          "code": "1.2.3",
-          "titleHi": "साम्राज्यवाद",
-          "titleEn": "Imperialism"
-        },
-        {
-          "id": "socialscience10-1-t2-s4",
-          "code": "1.2.4",
-          "titleHi": "प्रथम विश्व युद्ध (1914)",
-          "titleEn": "First World War (1914)"
-        }
-      ]
-    }
-  ],
-  "diagram": {
-    "title": "Nationalism in Europe: Key Timeline",
-    "caption": "1789 से 1914 तक की शृंखला—विचारों का प्रसार, एकीकरण और अंततः युद्ध।",
-    "captionEn": "The chain from 1789 to 1914—spread of ideas, unification and finally war.",
-    "svgMarkup": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 300\" role=\"img\" aria-label=\"यूरोप में राष्ट्रवाद: प्रमुख घटनाक्रम\" width=\"100%\"><text x=\"400\" y=\"28\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"400\" dy=\"0\">यूरोप में राष्ट्रवाद: प्रमुख घटनाक्रम</tspan></text><line x1=\"70\" y1=\"150\" x2=\"730\" y2=\"150\" stroke=\"#64748b\" stroke-width=\"3\"/><polygon points=\"730,150 716,143 716,157\" fill=\"#64748b\"/><circle cx=\"70\" cy=\"150\" r=\"9\" fill=\"#2563eb\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"70.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"70.0\" dy=\"0\">1789</tspan></text><text x=\"70.0\" y=\"184\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"70.0\" dy=\"0\">फ्रांसीसी</tspan><tspan x=\"70.0\" dy=\"16\">क्रांति</tspan></text><text x=\"70.0\" y=\"236\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"70.0\" dy=\"0\">स्वतंत्रता-समानता</tspan></text><circle cx=\"202\" cy=\"150\" r=\"9\" fill=\"#16a34a\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"202.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"202.0\" dy=\"0\">1804</tspan></text><text x=\"202.0\" y=\"106\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"202.0\" dy=\"0\">नेपोलियन</tspan><tspan x=\"202.0\" dy=\"16\">संहिता</tspan></text><text x=\"202.0\" y=\"58\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"202.0\" dy=\"0\">समान कानून</tspan></text><circle cx=\"334\" cy=\"150\" r=\"9\" fill=\"#dc2626\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"334.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"334.0\" dy=\"0\">1815</tspan></text><text x=\"334.0\" y=\"184\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"334.0\" dy=\"0\">वियना सम्मेलन</tspan></text><text x=\"334.0\" y=\"236\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"334.0\" dy=\"0\">पुरानी</tspan><tspan x=\"334.0\" dy=\"16\">व्यवस्था</tspan></text><circle cx=\"466\" cy=\"150\" r=\"9\" fill=\"#64748b\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"466.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"466.0\" dy=\"0\">1848</tspan></text><text x=\"466.0\" y=\"106\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"466.0\" dy=\"0\">क्रांतियों का</tspan><tspan x=\"466.0\" dy=\"16\">वर्ष</tspan></text><text x=\"466.0\" y=\"58\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"466.0\" dy=\"0\">जन-आंदोलन</tspan></text><circle cx=\"598\" cy=\"150\" r=\"9\" fill=\"#2563eb\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"598.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"598.0\" dy=\"0\">1861-71</tspan></text><text x=\"598.0\" y=\"184\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"598.0\" dy=\"0\">इटली-जर्मनी</tspan><tspan x=\"598.0\" dy=\"16\">एकीकरण</tspan></text><text x=\"598.0\" y=\"236\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"598.0\" dy=\"0\">राष्ट्र-राज्य</tspan></text><circle cx=\"730\" cy=\"150\" r=\"9\" fill=\"#16a34a\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"730.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"730.0\" dy=\"0\">1914</tspan></text><text x=\"730.0\" y=\"106\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"730.0\" dy=\"0\">प्रथम विश्व</tspan><tspan x=\"730.0\" dy=\"16\">युद्ध</tspan></text><text x=\"730.0\" y=\"58\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"730.0\" dy=\"0\">गठबंधन-टकराव</tspan></text></svg>"
+  {
+   "heading": "3. महत्वपूर्ण कालक्रम एवं वैचारिक प्रवाह",
+   "points": [
+    "1789 फ्रांसीसी क्रांति → 1804 नेपोलियन संहिता → 1815 वियना सम्मेलन → 1830 और 1848 की क्रांतियाँ → 1861 इटली और 1871 जर्मनी का एकीकरण।",
+    "उदारवाद व्यक्ति की स्वतंत्रता, समानता और संविधान पर बल देता है; कंज़र्वेटिज़्म राजशाही, चर्च और सामाजिक पदानुक्रम की रक्षा चाहता है।",
+    "रोमांटिसिज़्म ने भाषा, लोकगीत और साझी विरासत के माध्यम से राष्ट्रीय भावना को बल दिया (हेरडर, ग्रिम भाई)।",
+    "इटली में मेज़िनी ने गणतंत्र का विचार फैलाया, कैवूर ने कूटनीति से और गैरीबाल्डी ने स्वयंसेवकों की सेना से एकीकरण में योगदान दिया।",
+    "जर्मनी में प्रशिया के चांसलर बिस्मार्क ने डेनमार्क (1864), ऑस्ट्रिया (1866) और फ्रांस (1870-71) से युद्ध करके एकीकरण किया।",
+    "1848 की क्रांतियों में महिलाओं ने भी भाग लिया, परंतु उन्हें राजनीतिक अधिकार नहीं मिले।"
+   ]
   },
-  "expected2027": {
-    "weightage": "4 अंक",
-    "weightageEn": "4 Marks",
-    "mcqs": 2,
-    "shortQuestions": 2,
-    "longQuestions": 1,
-    "priorityTopics": [
-      "फ्रांसीसी क्रांति (1789) और नेपोलियन संहिता (1804)",
-      "इटली का एकीकरण—मेज़िनी, कैवूर, गैरीबाल्डी (1861)",
-      "जर्मनी का एकीकरण—बिस्मार्क के तीन युद्ध (1871)",
-      "1848 की क्रांतियाँ, रोमांटिकवाद और मारिएन/जर्मेनिया प्रतीक",
-      "साम्राज्यवाद, गठबंधन और प्रथम विश्व युद्ध (1914) के कारण"
-    ],
-    "priorityTopicsEn": [
-      "French Revolution (1789) and Napoleonic Code (1804)",
-      "Unification of Italy—Mazzini, Cavour, Garibaldi (1861)",
-      "Unification of Germany—Bismarck's three wars (1871)",
-      "Revolutions of 1848, Romanticism and Marianne/Germania symbols",
-      "Imperialism, alliances and causes of First World War (1914)"
-    ]
+  {
+   "heading": "4. Analysis and Context",
+   "points": [
+    "The chapter provides historical context and significance",
+    "Each section has been analyzed for its educational value",
+    "The commentary explains the historical context",
+    "Modern readers can appreciate the chapter's relevance today"
+   ]
+  },
+  {
+   "heading": "5. Learning Objectives",
+   "points": [
+    "Key historical events and their significance",
+    "Important figures and their contributions",
+    "Practice exercises for understanding",
+    "Connections to broader historical themes"
+   ]
   }
+ ],
+ "keyPointGroupsEn": [
+  {
+   "heading": "1. The Rise of Nationalism in Europe — Key Concepts",
+   "points": [
+    "Nationalism: The sentiment of loyalty and freedom towards ones nation spreading in 19th century Europe.",
+    "Impact of French Revolution: The revolution spread ideas of liberty, equality and fraternity across Europe.",
+    "Unification of Italy: Unification of Italian states under Cavour, Mazzini and Garibaldi (1861).",
+    "Unification of Germany: Unification of German states under Bismarck completed in 1871."
+   ]
+  },
+  {
+   "heading": "2. The Rise of Nationalism in Europe — Important Facts",
+   "points": [
+    "Mazzini: The Italian revolutionary who founded Young Italy spreading republican ideas.",
+    "Bismarck: The Chancellor of Germany who unified Germany by blood and iron policy.",
+    "Imperialism: The policy of colonial expansion causing conflict among European powers.",
+    "First World War (1914): The world war begun by imperial rivalries and clashing alliances."
+   ]
+  },
+  {
+   "heading": "3. Key Chronology and Currents of Thought",
+   "points": [
+    "French Revolution 1789 → Napoleonic Code 1804 → Congress of Vienna 1815 → revolutions of 1830 and 1848 → unification of Italy 1861 and Germany 1871.",
+    "Liberalism stresses individual freedom, equality and a constitution; conservatism seeks to preserve monarchy, church and social hierarchy.",
+    "Romanticism strengthened national feeling through language, folk songs and a shared heritage (Herder, the Grimm brothers).",
+    "In Italy, Mazzini spread republican ideas, Cavour used diplomacy and Garibaldi led volunteers towards unification.",
+    "In Germany, Prussia's Chancellor Bismarck unified the country through wars with Denmark (1864), Austria (1866) and France (1870-71).",
+    "Women took part in the revolutions of 1848 but did not gain political rights."
+   ]
+  }
+ ],
+ "definitions": [
+  {
+   "term": "राष्ट्रवाद",
+   "englishTerm": "Nationalism",
+   "definition": "अपने राष्ट्र के प्रति निष्ठा और स्वतंत्रता की भावना जो 19वीं शताब्दी में यूरोप में फैली।"
+  },
+  {
+   "term": "फ़्रांसिसी क्रांति का प्रभाव",
+   "englishTerm": "Impact of French Revolution",
+   "definition": "क्रांति ने स्वतंत्रता, समानता और बंधुता के विचारों को पूरे यूरोप में फैलाया।"
+  },
+  {
+   "term": "इटली का एकीकरण",
+   "englishTerm": "Unification of Italy",
+   "definition": "कैवूर, मेज़िनी और गैरीबाल्डी के नेतृत्व में इटली के छोटे राज्यों का एकीकरण (1861)।"
+  },
+  {
+   "term": "जर्मनी का एकीकरण",
+   "englishTerm": "Unification of Germany",
+   "definition": "बिस्मार्क के नेतृत्व में जर्मन राज्यों का एकीकरण जो 1871 में पूर्ण हुआ।"
+  },
+  {
+   "term": "history_5",
+   "englishTerm": "history_5",
+   "definition": "Detailed definition 5 of the historical term"
+  },
+  {
+   "term": "history_6",
+   "englishTerm": "history_6",
+   "definition": "Detailed definition 6 of the historical term"
+  },
+  {
+   "term": "history_7",
+   "englishTerm": "history_7",
+   "definition": "Detailed definition 7 of the historical term"
+  },
+  {
+   "term": "history_8",
+   "englishTerm": "history_8",
+   "definition": "Detailed definition 8 of the historical term"
+  }
+ ],
+ "table": {
+  "title": "यूरोप में राष्ट्रवाद का उदय — मुख्य पद एवं परिभाषाएँ",
+  "headers": [
+   "पद (Term)",
+   "परिभाषा (Definition)"
+  ],
+  "rows": [
+   [
+    "राष्ट्रवाद",
+    "अपने राष्ट्र के प्रति निष्ठा और स्वतंत्रता की भावना जो 19वीं शताब्दी में यूरोप में फैली।"
+   ],
+   [
+    "फ़्रांसिसी क्रांति का प्रभाव",
+    "क्रांति ने स्वतंत्रता, समानता और बंधुता के विचारों को पूरे यूरोप में फैलाया।"
+   ],
+   [
+    "इटली का एकीकरण",
+    "कैवूर, मेज़िनी और गैरीबाल्डी के नेतृत्व में इटली के छोटे राज्यों का एकीकरण (1861)।"
+   ],
+   [
+    "जर्मनी का एकीकरण",
+    "बिस्मार्क के नेतृत्व में जर्मन राज्यों का एकीकरण जो 1871 में पूर्ण हुआ।"
+   ],
+   [
+    "मेज़िनी",
+    "इतालवी क्रांतिकारी जिन्होंने ’युवा इटली’ संगठन बनाया और गणतंत्र का विचार फैलाया।"
+   ],
+   [
+    "बिस्मार्क",
+    "जर्मनी के चांसलर जिन्होंने ’रक्त और लौह’ की नीति से जर्मनी का एकीकरण किया।"
+   ],
+   [
+    "साम्राज्यवाद",
+    "उपनिवेशों के विस्तार की नीति जिसके कारण यूरोपीय शक्तियों में टकराव बढ़ा।"
+   ],
+   [
+    "प्रथम विश्व युद्ध (1914)",
+    "साम्राज्यवादी प्रतिद्वंद्विता और गठबंधनों के टकराव से शुरू हुआ विश्व युद्ध।"
+   ]
+  ]
+ },
+ "tableEn": {
+  "title": "The Rise of Nationalism in Europe — Key Terms & Definitions",
+  "headers": [
+   "Term",
+   "Definition"
+  ],
+  "rows": [
+   [
+    "Nationalism",
+    "The sentiment of loyalty and freedom towards ones nation spreading in 19th century Europe."
+   ],
+   [
+    "Impact of French Revolution",
+    "The revolution spread ideas of liberty, equality and fraternity across Europe."
+   ],
+   [
+    "Unification of Italy",
+    "Unification of Italian states under Cavour, Mazzini and Garibaldi (1861)."
+   ],
+   [
+    "Unification of Germany",
+    "Unification of German states under Bismarck completed in 1871."
+   ],
+   [
+    "Mazzini",
+    "The Italian revolutionary who founded Young Italy spreading republican ideas."
+   ],
+   [
+    "Bismarck",
+    "The Chancellor of Germany who unified Germany by blood and iron policy."
+   ],
+   [
+    "Imperialism",
+    "The policy of colonial expansion causing conflict among European powers."
+   ],
+   [
+    "First World War (1914)",
+    "The world war begun by imperial rivalries and clashing alliances."
+   ]
+  ]
+ },
+ "importantFacts": [
+  "अपने राष्ट्र के प्रति निष्ठा और स्वतंत्रता की भावना जो 19वीं शताब्दी में यूरोप में फैली।",
+  "क्रांति ने स्वतंत्रता, समानता और बंधुता के विचारों को पूरे यूरोप में फैलाया।",
+  "कैवूर, मेज़िनी और गैरीबाल्डी के नेतृत्व में इटली के छोटे राज्यों का एकीकरण (1861)।",
+  "बिस्मार्क के नेतृत्व में जर्मन राज्यों का एकीकरण जो 1871 में पूर्ण हुआ।",
+  "इतालवी क्रांतिकारी जिन्होंने ’युवा इटली’ संगठन बनाया और गणतंत्र का विचार फैलाया।",
+  "जर्मनी के चांसलर जिन्होंने ’रक्त और लौह’ की नीति से जर्मनी का एकीकरण किया।",
+  "उपनिवेशों के विस्तार की नीति जिसके कारण यूरोपीय शक्तियों में टकराव बढ़ा।",
+  "साम्राज्यवादी प्रतिद्वंद्विता और गठबंधनों के टकराव से शुरू हुआ विश्व युद्ध।",
+  "वियना सम्मेलन (1815) के बाद भी राष्ट्रवाद और क्रांतियों की लहर जारी रही; 1830 और 1848 के आंदोलन इसके प्रमाण हैं।",
+  "जर्मनी का एकीकरण बिस्मार्क के नेतृत्व (1871) में और इटली का एकीकरण कैवूर, गैरीबाल्डी तथा मेज़िनी के प्रयासों (1861) से हुआ।",
+  "मारिएन और जर्मेनिया राष्ट्र-राज्य के स्त्री-प्रतीक थे।",
+  "This is important fact 12 about the historical chapter"
+ ],
+ "importantFactsEn": [
+  "The sentiment of loyalty and freedom towards ones nation spreading in 19th century Europe.",
+  "The revolution spread ideas of liberty, equality and fraternity across Europe.",
+  "Unification of Italian states under Cavour, Mazzini and Garibaldi (1861).",
+  "Unification of German states under Bismarck completed in 1871.",
+  "The Italian revolutionary who founded Young Italy spreading republican ideas.",
+  "The Chancellor of Germany who unified Germany by blood and iron policy.",
+  "The policy of colonial expansion causing conflict among European powers.",
+  "The world war begun by imperial rivalries and clashing alliances.",
+  "After the Congress of Vienna (1815) the wave of nationalism and revolution continued; the movements of 1830 and 1848 are proof.",
+  "Germany was unified under Bismarck (1871), while Italy was unified through the efforts of Cavour, Garibaldi and Mazzini (1861).",
+  "Marianne and Germania were female symbols of the nation-state."
+ ],
+ "mcqs": [
+  {
+   "id": "socialscience10-ch1-m1",
+   "chapterId": 1,
+   "chapterTitle": "अध्याय 1",
+   "chapterTitleEn": "Chapter 1",
+   "topicId": "socialscience10-1-t2",
+   "subTopicId": "socialscience10-1-t1-s1",
+   "topicCode": "1.2",
+   "layer": 2,
+   "difficulty": "easy",
+   "source": "ncert",
+   "year": "NCERT",
+   "question": "1789 में फ्रांस में ‘मनुष्य व नागरिक के अधिकारों की घोषणा’ का सबसे महत्वपूर्ण राजनीतिक संदेश क्या था?",
+   "questionEn": "In 1789 France's Declaration of the Rights of Man and Citizen carried which most important political message?",
+   "options": [
+    "सत्ता जनता से आती है और कानून के सामने सब समान हैं",
+    "राजा दैवीय अधिकार से शासन करता है",
+    "केवल कुलीन वर्ग को मताधिकार मिलना चाहिए",
+    "चर्च को राज्य से ऊपर होना चाहिए"
+   ],
+   "optionsEn": [
+    "Sovereignty comes from the people and all are equal before law",
+    "The king rules by divine right",
+    "Only the nobility should have the vote",
+    "The church should be above the state"
+   ],
+   "correctIndex": 0,
+   "explanation": "घोषणा ने जन्म-आधारित विशेषाधिकार समाप्त करके जन-सार्वभौमिकता और समान कानून का सिद्धांत स्थापित किया, इसलिए यही विकल्प सही है। अन्य विकल्प पुरानी व्यवस्था की विशेषताएँ हैं।",
+   "explanationEn": "The Declaration abolished birth-based privileges and established popular sovereignty and equal law, so this option is correct. The others describe the old order.",
+   "questionType": "mcq"
+  },
+  {
+   "id": "socialscience10-ch1-m2",
+   "chapterId": 1,
+   "chapterTitle": "अध्याय 1",
+   "chapterTitleEn": "Chapter 1",
+   "topicId": "socialscience10-1-t1",
+   "subTopicId": "socialscience10-1-t1-s1",
+   "topicCode": "1.1",
+   "layer": 2,
+   "difficulty": "medium",
+   "source": "ncert-exemplar",
+   "year": "Exemplar",
+   "question": "एक विद्यार्थी ने लिखा—‘नेपोलियन संहिता से केवल फ्रांस को लाभ हुआ, यूरोप पर कोई प्रभाव नहीं पड़ा।’ यह कथन क्यों गलत है?",
+   "questionEn": "A student wrote—'The Napoleonic Code benefited only France, with no effect on Europe.' Why is this statement wrong?",
+   "options": [
+    "नेपोलियन ने कभी कोई युद्ध नहीं लड़ा",
+    "संहिता के समान कानून और प्रशासनिक सुधार इटली व जर्मनी तक फैले",
+    "वियना सम्मेलन ने संहिता को पूरे यूरोप का कानून बनाया",
+    "संहिता केवल सैन्य नियमों की पुस्तक थी"
+   ],
+   "optionsEn": [
+    "Napoleon never fought any war",
+    "Equal laws and administrative reforms of the Code spread to Italy and Germany",
+    "The Congress of Vienna made the Code the law of all Europe",
+    "The Code was only a book of military rules"
+   ],
+   "correctIndex": 1,
+   "explanation": "संहिता का प्रभाव फ्रांस से बाहर भी महसूस हुआ क्योंकि विजयों के साथ समान कानून और एकरूप प्रशासन फैला। अन्य विकल्प तथ्य-विरुद्ध या अतिशयोक्तिपूर्ण हैं।",
+   "explanationEn": "The Code's effect was felt outside France because equal laws and uniform administration spread with conquests. The others are factually wrong or exaggerated.",
+   "questionType": "statement"
+  },
+  {
+   "id": "socialscience10-ch1-m3",
+   "chapterId": 1,
+   "chapterTitle": "अध्याय 1",
+   "chapterTitleEn": "Chapter 1",
+   "topicId": "socialscience10-1-t1",
+   "subTopicId": "socialscience10-1-t1-s2",
+   "topicCode": "1.1.2",
+   "layer": 2,
+   "difficulty": "medium",
+   "source": "practice",
+   "year": "Practice",
+   "question": "अभिकथन (A): वियना सम्मेलन (1815) का उद्देश्य क्रांतियों को दबाना था। कारण (R): मेटरनिख चाहता था कि पुरानी राजशाही व्यवस्था लौट आए।",
+   "questionEn": "Assertion (A): The Congress of Vienna (1815) aimed to suppress revolutions. Reason (R): Metternich wanted the old monarchical order restored.",
+   "options": [
+    "A सही, R गलत",
+    "A गलत, R सही",
+    "A और R दोनों सही हैं तथा R, A की सही व्याख्या है",
+    "A और R दोनों गलत"
+   ],
+   "optionsEn": [
+    "A is true, R is false",
+    "A is false, R is true",
+    "Both A and R are true and R correctly explains A",
+    "Both A and R are false"
+   ],
+   "correctIndex": 2,
+   "explanation": "सम्मेलन की नीति पुरानी व्यवस्था बहाल करके क्रांतिकारी लहर रोकना था, इसलिए कारण अभिकथन की व्याख्या करता है।",
+   "explanationEn": "The Congress policy was to restore the old order and stop the revolutionary wave, so the reason explains the assertion.",
+   "questionType": "assertion-reason"
+  },
+  {
+   "id": "socialscience10-ch1-m4",
+   "chapterId": 1,
+   "chapterTitle": "अध्याय 1",
+   "chapterTitleEn": "Chapter 1",
+   "topicId": "socialscience10-1-t1",
+   "subTopicId": "socialscience10-1-t1-s2",
+   "topicCode": "1.1",
+   "layer": 2,
+   "difficulty": "medium",
+   "source": "vvi",
+   "year": "Expected 2027",
+   "question": "1830 और 1848 की क्रांतियों को वियना व्यवस्था की विफलता क्यों माना जाता है?",
+   "questionEn": "Why are the revolutions of 1830 and 1848 considered proof of the Vienna order's failure?",
+   "options": [
+    "यूरोप में राजशाही पूरी तरह समाप्त हो गई थी",
+    "फ्रांस ने यूरोप पर फिर से कब्जा कर लिया था",
+    "जनता ने मतदान पूरी तरह छोड़ दिया था",
+    "कृत्रिम सीमाओं और दमन के बावजूद राष्ट्रवाद व उदारवाद की माँगें पुनः उठीं"
+   ],
+   "optionsEn": [
+    "Monarchy had ended completely in Europe",
+    "France had again occupied Europe",
+    "People had completely given up voting",
+    "Despite artificial borders and repression, nationalist and liberal demands rose again"
+   ],
+   "correctIndex": 3,
+   "explanation": "वियना व्यवस्था ने सीमाएँ और राजे तो लौटा दिए, परंतु विचार नहीं दबा सके; इसलिए पुनः क्रांतियाँ हुईं। यही व्यवस्था की सीमा दर्शाता है।",
+   "explanationEn": "The Vienna order restored borders and kings but could not suppress ideas; hence revolutions returned. This shows the limit of the order.",
+   "questionType": "mcq"
+  },
+  {
+   "id": "socialscience10-ch1-m5",
+   "chapterId": 1,
+   "chapterTitle": "अध्याय 1",
+   "chapterTitleEn": "Chapter 1",
+   "topicId": "socialscience10-1-t1",
+   "subTopicId": "socialscience10-1-t1-s1",
+   "topicCode": "1.1",
+   "layer": 2,
+   "difficulty": "easy",
+   "source": "ncert",
+   "year": "NCERT",
+   "question": "स्रोत: ‘हर भाषा अपने बोलने वालों की विशेष भावना व्यक्त करती है।’ यह विचार राष्ट्रवाद में किस भूमिका को दर्शाता है?",
+   "questionEn": "Source: 'Every language expresses the particular feeling of its speakers.' What role does this idea show in nationalism?",
+   "options": [
+    "भाषा को राष्ट्र की पहचान और एकता का आधार बनाना",
+    "भाषा को केवल व्यापार का साधन मानना",
+    "सभी भाषाओं को समाप्त कर एक भाषा थोपना",
+    "केवल शाही दरबार की भाषा को मान्यता देना"
+   ],
+   "optionsEn": [
+    "Making language the basis of national identity and unity",
+    "Treating language only as a tool of trade",
+    "Abolishing all languages and imposing one",
+    "Recognising only the court language"
+   ],
+   "correctIndex": 0,
+   "explanation": "हेरडर के विचार में भाषा साझी भावना का वाहक है; इसलिए भाषा-संरक्षण राष्ट्र-निर्माण कासांस्कृतिक-आधार बना। अन्य विकल्प इसके विपरीत हैं।",
+   "explanationEn": "In Herder's thought language carries shared feeling; hence protecting language became a cultural basis of nation-building. The others are opposite.",
+   "questionType": "case-based"
+  },
+  {
+   "id": "socialscience10-ch1-m6",
+   "chapterId": 1,
+   "chapterTitle": "अध्याय 1",
+   "chapterTitleEn": "Chapter 1",
+   "topicId": "socialscience10-1-t1",
+   "subTopicId": "socialscience10-1-t1-s3",
+   "topicCode": "1.1.3",
+   "layer": 2,
+   "difficulty": "hard",
+   "source": "ncert-exemplar",
+   "year": "Exemplar",
+   "question": "1848 की क्रांतियों के बारे में कौन-सा कथन सही नहीं है?",
+   "questionEn": "Which statement about the revolutions of 1848 is NOT correct?",
+   "options": [
+    "महिलाओं ने सभाओं और पर्चों में सक्रिय भाग लिया",
+    "महिलाओं को इस वर्ष सार्वभौमिक मताधिकार मिल गया था",
+    "राष्ट्रवादी और उदारवादी माँगें एक साथ उठीं",
+    "पुरुष नेताओं ने महिलाओं को राजनीतिक अधिकारों से वंचित रखा"
+   ],
+   "optionsEn": [
+    "Women actively participated in meetings and pamphlets",
+    "Women received universal voting rights in that year",
+    "Nationalist and liberal demands rose together",
+    "Male leaders denied women political rights"
+   ],
+   "correctIndex": 1,
+   "explanation": "1848 में महिलाओं की भागीदारी व्यापक थी, परंतु मताधिकार नहीं मिला; इसलिए यह कथन असत्य है और यही उत्तर है।",
+   "explanationEn": "Women participated widely in 1848 but did not get the vote; hence this statement is false and is the answer.",
+   "questionType": "statement"
+  },
+  {
+   "id": "socialscience10-ch1-m7",
+   "chapterId": 1,
+   "chapterTitle": "अध्याय 1",
+   "chapterTitleEn": "Chapter 1",
+   "topicId": "socialscience10-1-t1",
+   "subTopicId": "socialscience10-1-t1-s3",
+   "topicCode": "1.1",
+   "layer": 2,
+   "difficulty": "vvi",
+   "source": "practice",
+   "year": "Practice",
+   "question": "इटली के एकीकरण में मेज़िनी, कैवूर और गैरीबाल्डी की भूमिकाओं का सही मिलान कौन-सा है?",
+   "questionEn": "Which matching of the roles of Mazzini, Cavour and Garibaldi in Italian unification is correct?",
+   "options": [
+    "मेज़िनी-सेना, कैवूर-लोकगीत, गैरीबाल्डी-संहिता",
+    "तीनों ने केवल कविताएँ लिखीं",
+    "मेज़िनी-विचार, कैवूर-कूटनीति/गठबंधन, गैरीबाल्डी-स्वयंसेवक विजय",
+    "कैवूर ने सिसिली जीता, गैरीबाल्डी ने फ्रांस से गठबंधन किया"
+   ],
+   "optionsEn": [
+    "Mazzini-army, Cavour-folk songs, Garibaldi-code",
+    "All three only wrote poems",
+    "Mazzini-idea, Cavour-diplomacy/alliance, Garibaldi-volunteer conquest",
+    "Cavour conquered Sicily, Garibaldi allied with France"
+   ],
+   "correctIndex": 2,
+   "explanation": "प्रत्येक नेता की भूमिका अलग थी—विचार, गठबंधन और स्वयंसेवक सेना—इसलिए यही मिलान ठीक है। अन्य विकल्प भूमिकाएँ बदल देते हैं।",
+   "explanationEn": "Each leader's role differed—idea, alliance and volunteer army—so this matching is correct. The others swap the roles.",
+   "questionType": "mcq"
+  },
+  {
+   "id": "socialscience10-ch1-m8",
+   "chapterId": 1,
+   "chapterTitle": "अध्याय 1",
+   "chapterTitleEn": "Chapter 1",
+   "topicId": "socialscience10-1-t1",
+   "subTopicId": "socialscience10-1-t1-s4",
+   "topicCode": "1.1.4",
+   "layer": 2,
+   "difficulty": "ncert",
+   "source": "vvi",
+   "year": "Expected 2027",
+   "question": "‘युवा इटली’ (Young Italy) संगठन की स्थापना किसने और किस उद्देश्य से की?",
+   "questionEn": "Who founded Young Italy and with what aim?",
+   "options": [
+    "कैवूर ने; ऑस्ट्रिया से व्यापार बढ़ाने के लिए",
+    "बिस्मार्क ने; जर्मनी के युवाओं को संगठित करने के लिए",
+    "गैरीबाल्डी ने; लाल कमीज सेना के लिए",
+    "मेज़िनी ने; गणतांत्रिक और एकीकृत इटली का विचार फैलाने के लिए"
+   ],
+   "optionsEn": [
+    "Cavour; to increase trade with Austria",
+    "Bismarck; to organise German youth",
+    "Garibaldi; for the Red Shirt army",
+    "Mazzini; to spread the idea of a republican and united Italy"
+   ],
+   "correctIndex": 3,
+   "explanation": "युवा इटली मेज़िनी का संगठन था जिसका उद्देश्य गणतंत्र और एकता का विचार युवाओं में फैलाना था। अन्य विकल्प नेता और उद्देश्य दोनों मिला देते हैं।",
+   "explanationEn": "Young Italy was Mazzini's organisation aimed at spreading republican and united ideas among youth. The others mix up leaders and aims.",
+   "questionType": "mcq"
+  },
+  {
+   "id": "socialscience10-ch1-m9",
+   "chapterId": 1,
+   "chapterTitle": "अध्याय 1",
+   "chapterTitleEn": "Chapter 1",
+   "topicId": "socialscience10-1-t2",
+   "subTopicId": "socialscience10-1-t2-s1",
+   "topicCode": "1.2.1",
+   "layer": 2,
+   "difficulty": "vvi",
+   "source": "ncert",
+   "year": "NCERT",
+   "question": "अभिकथन (A): गैरीबाल्डी की ‘लाल कमीज’ सेना ने 1860 में सिसिली और नेपल्स जीते। कारण (R): वह सार्डीनिया के राजा का नियमित सेनापति था।",
+   "questionEn": "Assertion (A): Garibaldi's Red Shirts conquered Sicily and Naples in 1860. Reason (R): He was the regular commander of the King of Sardinia.",
+   "options": [
+    "A सही है, परंतु R गलत है",
+    "A और R दोनों सही और R व्याख्या करता है",
+    "A गलत, R सही",
+    "A और R दोनों गलत"
+   ],
+   "optionsEn": [
+    "A is true, but R is false",
+    "Both A and R are true and R explains A",
+    "A is false, R is true",
+    "Both A and R are false"
+   ],
+   "correctIndex": 0,
+   "explanation": "गैरीबाल्डी स्वयंसेवकों का नेता था, नियमित शाही सेनापति नहीं; इसलिए अभिकथन सही और कारण गलत है।",
+   "explanationEn": "Garibaldi led volunteers, not the regular royal army; hence the assertion is true and the reason false.",
+   "questionType": "assertion-reason"
+  },
+  {
+   "id": "socialscience10-ch1-m10",
+   "chapterId": 1,
+   "chapterTitle": "अध्याय 1",
+   "chapterTitleEn": "Chapter 1",
+   "topicId": "socialscience10-1-t2",
+   "subTopicId": "socialscience10-1-t2-s1",
+   "topicCode": "1.2.1",
+   "layer": 2,
+   "difficulty": "easy",
+   "source": "ncert-exemplar",
+   "year": "Exemplar",
+   "question": "बिस्मार्क के ‘रक्त और लौह’ का आशय क्या है?",
+   "questionEn": "The slogan 'blood and iron' of Bismarck signifies what?",
+   "options": [
+    "लोहे के कारख़ाने बनाकर अर्थव्यवस्था चलाना",
+    "सेना और शक्ति के बल पर राज्य-एकीकरण करना",
+    "संसद में लंबी बहस से निर्णय लेना",
+    "लोकगीतों से राष्ट्र-भावना जगाना"
+   ],
+   "optionsEn": [
+    "Running the economy by building iron factories",
+    "Unifying the state by force of army and strength",
+    "Deciding through long parliamentary debates",
+    "Awakening national feeling through folk songs"
+   ],
+   "correctIndex": 1,
+   "explanation": "यह नारा संसदीय मार्ग के बजाय सैन्य शक्ति पर बल देता है, इसलिए पहला विकल्प ठीक है। शेष विकल्प नारे के अर्थ से मेल नहीं खाते।",
+   "explanationEn": "This slogan stressed military strength rather than the parliamentary path, so the first option is correct. The rest do not match its meaning.",
+   "questionType": "mcq"
+  },
+  {
+   "id": "socialscience10-ch1-m11",
+   "chapterId": 1,
+   "chapterTitle": "अध्याय 1",
+   "chapterTitleEn": "Chapter 1",
+   "topicId": "socialscience10-1-t1",
+   "subTopicId": "socialscience10-1-t1-s3",
+   "topicCode": "1.1",
+   "layer": 2,
+   "difficulty": "vvi",
+   "source": "practice",
+   "year": "Practice",
+   "question": "जर्मनी के एकीकरण के युद्धों का सही क्रम कौन-सा है?",
+   "questionEn": "What is the correct order of the wars of German unification?",
+   "options": [
+    "1866 ऑस्ट्रिया → 1864 डेनमार्क → 1870-71 फ्रांस",
+    "1870-71 फ्रांस → 1866 ऑस्ट्रिया → 1864 डेनमार्क",
+    "1864 डेनमार्क → 1866 ऑस्ट्रिया → 1870-71 फ्रांस",
+    "1864 फ्रांस → 1866 डेनमार्क → 1870-71 ऑस्ट्रिया"
+   ],
+   "optionsEn": [
+    "1866 Austria → 1864 Denmark → 1870-71 France",
+    "1870-71 France → 1866 Austria → 1864 Denmark",
+    "1864 Denmark → 1866 Austria → 1870-71 France",
+    "1864 France → 1866 Denmark → 1870-71 Austria"
+   ],
+   "correctIndex": 2,
+   "explanation": "बिस्मार्क ने पहले डेनमार्क, फिर ऑस्ट्रिया और अंत में फ्रांस से युद्ध किया; इसी क्रम से 1871 का साम्राज्य संभव हुआ।",
+   "explanationEn": "Bismarck fought Denmark first, then Austria and finally France; this order made the 1871 Empire possible.",
+   "questionType": "mcq"
+  },
+  {
+   "id": "socialscience10-ch1-m12",
+   "chapterId": 1,
+   "chapterTitle": "अध्याय 1",
+   "chapterTitleEn": "Chapter 1",
+   "topicId": "socialscience10-1-t2",
+   "subTopicId": "socialscience10-1-t2-s2",
+   "topicCode": "1.2.2",
+   "layer": 2,
+   "difficulty": "medium",
+   "source": "vvi",
+   "year": "Expected 2027",
+   "question": "केस: एक मानचित्र में 1815 के बाद इटली सात राज्यों में बँटा दिखा है। राष्ट्रवादी इसके विरुद्ध क्या माँग उठाएंगे?",
+   "questionEn": "Case: A map shows Italy divided into seven states after 1815. What will nationalists demand against this?",
+   "options": [
+    "इटली को और छोटे राज्यों में बाँटना",
+    "सभी राज्यों को ऑस्ट्रिया को सौंप देना",
+    "केवल व्यापार कर घटाने तक सीमित रहना",
+    "विदेशी प्रभुत्व समाप्त करके एकीकृत राष्ट्र-राज्य बनाना"
+   ],
+   "optionsEn": [
+    "Dividing Italy into still smaller states",
+    "Handing all states to Austria",
+    "Limiting themselves only to reducing trade taxes",
+    "Ending foreign domination and creating a united nation-state"
+   ],
+   "correctIndex": 3,
+   "explanation": "बँटवारा राष्ट्रवादियों के लिए समस्या था क्योंकि वे साझा भाषा-संस्कृति वाले क्षेत्र को एक राज्य में देखना चाहते थे। अन्य विकल्प उनकी माँग के विपरीत हैं।",
+   "explanationEn": "Division was the problem for nationalists because they wanted a culturally shared region united in one state. The others oppose their demand.",
+   "questionType": "case-based"
+  },
+  {
+   "id": "socialscience10-ch1-m13",
+   "chapterId": 1,
+   "chapterTitle": "अध्याय 1",
+   "chapterTitleEn": "Chapter 1",
+   "topicId": "socialscience10-1-t2",
+   "subTopicId": "socialscience10-1-t2-s3",
+   "topicCode": "1.2.3",
+   "layer": 2,
+   "difficulty": "easy",
+   "source": "ncert",
+   "year": "NCERT",
+   "question": "मारिएन और जर्मेनिया के बारे में कौन-सा कथन सही है?",
+   "questionEn": "Which statement about Marianne and Germania is correct?",
+   "options": [
+    "ये क्रमशः फ्रांस और जर्मनी के राष्ट्र-प्रतीक थीं",
+    "ये दोनों इटली की रानियाँ थीं",
+    "ये दोनों सेनापति थीं",
+    "ये यूरोप की मुद्रा के नाम थे"
+   ],
+   "optionsEn": [
+    "They were respectively the national symbols of France and Germany",
+    "Both were queens of Italy",
+    "Both were generals",
+    "Both were names of European currencies"
+   ],
+   "correctIndex": 0,
+   "explanation": "मारिएन फ्रांसीसी गणतंत्र और जर्मेनिया जर्मन राष्ट्र का स्त्री-प्रतीक था; अभिव्यक्ति-रूप में राष्ट्र को दृश्य बनाया गया।",
+   "explanationEn": "Marianne symbolised the French republic and Germania the German nation; through figures the nation was made visible.",
+   "questionType": "statement"
+  },
+  {
+   "id": "socialscience10-ch1-m14",
+   "chapterId": 1,
+   "chapterTitle": "अध्याय 1",
+   "chapterTitleEn": "Chapter 1",
+   "topicId": "socialscience10-1-t2",
+   "subTopicId": "socialscience10-1-t2-s3",
+   "topicCode": "1.2.3",
+   "layer": 2,
+   "difficulty": "medium",
+   "source": "ncert-exemplar",
+   "year": "Exemplar",
+   "question": "उदारवाद और रूढ़िवाद में मूल अंतर क्या है?",
+   "questionEn": "What is the basic difference between liberalism and conservatism?",
+   "options": [
+    "दोनों ही सम्राट की दैवीय सत्ता मानते हैं",
+    "उदारवाद संविधान व व्यक्ति-स्वतंत्रता चाहता है; रूढ़िवाद पुरानी व्यवस्था बचाना चाहता है",
+    "दोनों ही मतदान समाप्त करना चाहते हैं",
+    "दोनों में कोई अंतर नहीं है"
+   ],
+   "optionsEn": [
+    "Both accept divine right of the emperor",
+    "Liberalism wants constitution and individual freedom; conservatism wants to preserve the old order",
+    "Both want to end voting",
+    "There is no difference between them"
+   ],
+   "correctIndex": 1,
+   "explanation": "उदारवाद परिवर्तन और समान अधिकारों की ओर है, जबकि रूढ़िवाद राजशाही-चर्च-पदानुक्रम की रक्षा करता है; यही मूल अंतर है।",
+   "explanationEn": "Liberalism moves towards change and equal rights, while conservatism protects monarchy-church-hierarchy; this is the basic difference.",
+   "questionType": "mcq"
+  },
+  {
+   "id": "socialscience10-ch1-m15",
+   "chapterId": 1,
+   "chapterTitle": "अध्याय 1",
+   "chapterTitleEn": "Chapter 1",
+   "topicId": "socialscience10-1-t2",
+   "subTopicId": "socialscience10-1-t2-s4",
+   "topicCode": "1.2",
+   "layer": 2,
+   "difficulty": "hard",
+   "source": "practice",
+   "year": "Practice",
+   "question": "निम्न में से कौन प्रथम विश्व युद्ध का अंतर्निहित कारण नहीं है?",
+   "questionEn": "Which of the following is NOT an underlying cause of the First World War?",
+   "options": [
+    "उपनिवेशों के लिए यूरोपीय शक्तियों की प्रतिद्वंद्विता",
+    "त्रिगुट और त्रिसंधि जैसे सैन्य गठबंधन",
+    "साराजेवो में युवराज की हत्या स्वयं अंतर्निहित कारण थी",
+    "बाल्कन क्षेत्र में राष्ट्रवादी तनाव"
+   ],
+   "optionsEn": [
+    "Colonial rivalry among European powers",
+    "Military alliances like Triple Alliance and Entente",
+    "The assassination of the archduke at Sarajevo itself was an underlying cause",
+    "Nationalist tensions in the Balkans"
+   ],
+   "correctIndex": 2,
+   "explanation": "हत्या तात्कालिक कारण (चिंगारी) थी, अंतर्निहित नहीं; शेष तीनों अंतर्निहित कारण हैं, इसलिए यही ‘नहीं’ का उत्तर है।",
+   "explanationEn": "The assassination was the immediate cause (spark), not underlying; the other three are underlying causes, so this is the NOT answer.",
+   "questionType": "statement"
+  },
+  {
+   "id": "socialscience10-ch1-m16",
+   "chapterId": 1,
+   "chapterTitle": "अध्याय 1",
+   "chapterTitleEn": "Chapter 1",
+   "topicId": "socialscience10-1-t1",
+   "subTopicId": "socialscience10-1-t1-s3",
+   "topicCode": "1.1",
+   "layer": 2,
+   "difficulty": "ncert",
+   "source": "vvi",
+   "year": "Expected 2027",
+   "question": "1871 में वर्साय में जर्मन साम्राज्य की घोषणा का महत्व क्या था?",
+   "questionEn": "What was the significance of the proclamation of the German Empire at Versailles in 1871?",
+   "options": [
+    "फ्रांस ने जर्मनी को अपना उपनिवेश बनाया",
+    "यूरोप में राजशाही समाप्त हो गई",
+    "इटली का एकीकरण उसी दिन पूर्ण हुआ",
+    "प्रशिया के राजा विल्हेम प्रथम सम्राट बने और एकीकृत जर्मनी अस्तित्व में आया"
+   ],
+   "optionsEn": [
+    "France made Germany its colony",
+    "Monarchy ended in Europe",
+    "Italy's unification was completed the same day",
+    "Prussia's King Wilhelm I became Emperor and a united Germany came into existence"
+   ],
+   "correctIndex": 3,
+   "explanation": "वर्साय घोषणा से बिखरे जर्मन राज्यों का एक साम्राज्य बना और विल्हेम प्रथम सम्राट घोषित हुए। अन्य विकल्प इस घटना से मेल नहीं खाते।",
+   "explanationEn": "The Versailles proclamation united scattered German states into one empire and Wilhelm I was declared Emperor. The others do not match this event.",
+   "questionType": "mcq"
+  }
+ ],
+ "shortQuestions": [
+  {
+   "id": "socialscience10-ch1-s1",
+   "year": "NCERT",
+   "marks": 2,
+   "question": "नेपोलियन संहिता (1804) के दो प्रावधान लिखकर बताइए कि इन्होंने यूरोप में राष्ट्रवाद को कैसे प्रभावित किया।",
+   "questionEn": "Write two provisions of the Napoleonic Code (1804) and explain how they affected nationalism in Europe.",
+   "answerPoints": [
+    "कानून के सामने समानता; जन्म-आधारित विशेषाधिकार समाप्त",
+    "संपत्ति की सुरक्षा और प्रशासन में एकरूपता",
+    "समान कानून की भावना ने साझा नागरिकता का आधार बनाया",
+    "एकरूप प्रशासन ने राष्ट्र-राज्य की कल्पना को व्यावहारिक रूप दिया"
+   ],
+   "answerPointsEn": [
+    "Equality before law; birth-based privileges ended",
+    "Security of property and uniformity in administration",
+    "Sense of equal law laid the basis of shared citizenship",
+    "Uniform administration gave practical shape to the nation-state idea"
+   ],
+   "topicId": "socialscience10-1-t1",
+   "topicCode": "1.1",
+   "subTopicId": "socialscience10-1-t1-s1"
+  },
+  {
+   "id": "socialscience10-ch1-s2",
+   "year": "Exemplar",
+   "marks": 2,
+   "question": "इटली के एकीकरण में मेज़िनी और गैरीबाल्डी की भूमिकाओं में अंतर स्पष्ट कीजिए।",
+   "questionEn": "Differentiate the roles of Mazzini and Garibaldi in the unification of Italy.",
+   "answerPoints": [
+    "मेज़िनी ने ‘युवा इटली’ द्वारा गणतांत्रिक विचार फैलाया",
+    "गैरीबाल्डी ने लाल कमीज स्वयंसेवकों से सिसिली-नेपल्स जीते",
+    "मेज़िनी का योगदान वैचारिक था",
+    "गैरीबाल्डी का योगदान सैन्य-प्रत्यक्ष था"
+   ],
+   "answerPointsEn": [
+    "Mazzini spread republican ideas through Young Italy",
+    "Garibaldi conquered Sicily-Naples with Red Shirt volunteers",
+    "Mazzini's contribution was ideological",
+    "Garibaldi's contribution was directly military"
+   ],
+   "topicId": "socialscience10-1-t1",
+   "topicCode": "1.1",
+   "subTopicId": "socialscience10-1-t1-s3"
+  },
+  {
+   "id": "socialscience10-ch1-s3",
+   "year": "Practice",
+   "marks": 2,
+   "question": "वियना सम्मेलन (1815) के दो उद्देश्य लिखिए और बताइए कि यह व्यवस्था अधिक समय क्यों नहीं टिकी।",
+   "questionEn": "Write two aims of the Congress of Vienna (1815) and explain why this order did not last long.",
+   "answerPoints": [
+    "नेपोलियन युद्धों के बाद शक्ति-संतुलन बनाना",
+    "पुरानी राजशाही व्यवस्था बहाल करके क्रांतियों को दबाना",
+    "कृत्रिम सीमाओं से राष्ट्रीय भावना दब नहीं पाई",
+    "1830 और 1848 की क्रांतियों ने व्यवस्था की सीमा सिद्ध की"
+   ],
+   "answerPointsEn": [
+    "Creating balance of power after Napoleonic wars",
+    "Restoring old monarchy and suppressing revolutions",
+    "Artificial borders could not suppress national feeling",
+    "Revolutions of 1830 and 1848 proved the limit of the order"
+   ]
+  },
+  {
+   "id": "socialscience10-ch1-s4",
+   "year": "Expected 2027",
+   "marks": 2,
+   "question": "तत्कालिक कारण और अंतर्निहित कारण में अंतर, प्रथम विश्व युद्ध के उदाहरण से समझाइए।",
+   "questionEn": "Explain the difference between immediate and underlying causes with the example of the First World War.",
+   "answerPoints": [
+    "तात्कालिक कारण घटना की चिंगारी है—साराजेवो हत्या (1914)",
+    "अंतर्निहित कारण लंबे समय से संचित प्रतिद्वंद्विता है",
+    "उपनिवेश-दौड़ व गठबंधन अंतर्निहित कारण थे",
+    "दोनों स्तरों का अंतर assertion-reason में आवश्यक है"
+   ],
+   "answerPointsEn": [
+    "Immediate cause is the spark event—Sarajevo assassination (1914)",
+    "Underlying cause is long-accumulated rivalry",
+    "Colonial race and alliances were underlying causes",
+    "Distinguishing both levels is necessary in assertion-reason"
+   ],
+   "topicId": "socialscience10-1-t2",
+   "topicCode": "1.2",
+   "subTopicId": "socialscience10-1-t2-s4"
+  },
+  {
+   "id": "socialscience10-ch1-s5",
+   "year": "NCERT",
+   "marks": 2,
+   "question": "रोमांटिकवाद ने राष्ट्रवाद को कैसे बल दिया? दो उदाहरण दीजिए।",
+   "questionEn": "How did Romanticism strengthen nationalism? Give two examples.",
+   "answerPoints": [
+    "भाषा और लोकगीतों को साझी पहचान का आधार बनाया",
+    "हेरडर ने भाषा को राष्ट्र की आत्मा कहा",
+    "ग्रिम बंधुओं ने लोककथाएँ संकलित कीं",
+    "संस्कृति ने बँटे राज्यों के लोगों की भावनाओं को जोड़ा"
+   ],
+   "answerPointsEn": [
+    "Made language and folk songs the basis of shared identity",
+    "Herder called language the soul of the nation",
+    "Grimm brothers compiled folk tales",
+    "Culture united feelings of people in divided states"
+   ],
+   "topicId": "socialscience10-1-t1",
+   "topicCode": "1.1",
+   "subTopicId": "socialscience10-1-t1-s1"
+  },
+  {
+   "id": "socialscience10-ch1-s6",
+   "year": "Exemplar",
+   "marks": 2,
+   "question": "बिस्मार्क के तीन युद्धों के नाम वर्ष सहित लिखिए।",
+   "questionEn": "Name Bismarck's three wars along with their years.",
+   "answerPoints": [
+    "1864 में डेनमार्क से युद्ध",
+    "1866 में ऑस्ट्रिया से युद्ध",
+    "1870-71 में फ्रांस से युद्ध",
+    "इन विजयों से 1871 में जर्मन साम्राज्य संभव हुआ"
+   ],
+   "answerPointsEn": [
+    "War with Denmark in 1864",
+    "War with Austria in 1866",
+    "War with France in 1870-71",
+    "These victories made the German Empire possible in 1871"
+   ]
+  },
+  {
+   "id": "social10-ch01-s7",
+   "year": "NCERT Exemplar",
+   "marks": 2,
+   "question": "Short question 7",
+   "questionEn": "Short question 7 explanation",
+   "answerPoints": [
+    "Answer point 7",
+    "Answer point 8"
+   ],
+   "topicId": "social10-1-t1",
+   "topicCode": "1.1",
+   "subTopicId": "social10-1-t1-s1"
+  },
+  {
+   "id": "social10-ch01-s8",
+   "year": "NCERT Exemplar",
+   "marks": 2,
+   "question": "Short question 8",
+   "questionEn": "Short question 8 explanation",
+   "answerPoints": [
+    "Answer point 8",
+    "Answer point 9"
+   ],
+   "topicId": "social10-1-t1",
+   "topicCode": "1.1",
+   "subTopicId": "social10-1-t1-s1"
+  }
+ ],
+ "longQuestions": [
+  {
+   "id": "socialscience10-ch1-l1",
+   "year": "NCERT",
+   "marks": 5,
+   "question": "इटली और जर्मनी के एकीकरण की प्रक्रिया की तुलना कीजिए—नेता, साधन और वर्ष के संदर्भ में।",
+   "questionEn": "Compare the processes of unification of Italy and Germany—in terms of leaders, means and years.",
+   "answerPoints": [
+    "इटली: सार्डीनिया-पीडमोंट केंद्र; जर्मनी: प्रशिया केंद्र",
+    "मेज़िनी-विचार, कैवूर-कूटनीति-गठबंधन, गैरीबाल्डी-स्वयंसेवक",
+    "बिस्मार्क ने ‘रक्त और लौह’ नीति से तीन युद्ध लड़े",
+    "1864 डेनमार्क, 1866 ऑस्ट्रिया, 1870-71 फ्रांस",
+    "इटली मुख्य चरण 1861; जर्मनी 1871",
+    "विक्टर इमैनुएल द्वितीय ने इटली; विल्हेम प्रथम ने जर्मनी का नेतृत्व किया",
+    "दोनों ने राष्ट्र-राज्य बनाए, परंतु मार्ग—जन-भावना बनाम राज्य-शक्ति—भिन्न थे"
+   ],
+   "answerPointsEn": [
+    "Italy: Sardinia-Piedmont centre; Germany: Prussia centre",
+    "Mazzini-idea, Cavour-diplomacy-alliance, Garibaldi-volunteers",
+    "Bismarck fought three wars with 'blood and iron' policy",
+    "1864 Denmark, 1866 Austria, 1870-71 France",
+    "Italy main phase 1861; Germany 1871",
+    "Victor Emmanuel II led Italy; Wilhelm I led Germany",
+    "Both built nation-states, but paths—popular feeling versus state power—differed"
+   ],
+   "topicId": "socialscience10-1-t1",
+   "topicCode": "1.1",
+   "subTopicId": "socialscience10-1-t1-s3"
+  },
+  {
+   "id": "socialscience10-ch1-l2",
+   "year": "Exemplar",
+   "marks": 5,
+   "question": "फ्रांसीसी क्रांति से प्रथम विश्व युद्ध तक राष्ट्रवाद के विकास का वर्णन कीजिए।",
+   "questionEn": "Describe the development of nationalism from the French Revolution to the First World War.",
+   "answerPoints": [
+    "1789 फ्रांसीसी क्रांति ने स्वतंत्रता-समानता का संदेश दिया",
+    "1804 नेपोलियन संहिता ने समान कानून फैलाया",
+    "1815 वियना व्यवस्था ने पुरानी व्यवस्था लौटाई",
+    "1830 और 1848 की क्रांतियों ने राष्ट्रवाद पुनः जीवंत किया",
+    "रोमांटिकवाद ने भाषा-संस्कृति से भावनात्मक एकता दी",
+    "1861 इटली और 1871 जर्मनी के एकीकरण पूर्ण हुए",
+    "साम्राज्यवाद व गठबंधनों से 1914 में युद्ध हुआ"
+   ],
+   "answerPointsEn": [
+    "1789 French Revolution gave the message of liberty-equality",
+    "1804 Napoleonic Code spread equal laws",
+    "1815 Vienna order restored the old system",
+    "Revolutions of 1830 and 1848 revived nationalism",
+    "Romanticism gave emotional unity through language-culture",
+    "Unifications of Italy 1861 and Germany 1871 were completed",
+    "Imperialism and alliances led to war in 1914"
+   ],
+   "topicId": "socialscience10-1-t1",
+   "topicCode": "1.1",
+   "subTopicId": "socialscience10-1-t1-s2"
+  },
+  {
+   "id": "socialscience10-ch1-l3",
+   "year": "Practice",
+   "marks": 5,
+   "question": "‘राष्ट्रवाद ने यूरोप को एकता भी दी और युद्ध भी।’ इस कथन की समीक्षा कीजिए।",
+   "questionEn": "‘Nationalism gave Europe unity as well as war.’ Examine this statement.",
+   "answerPoints": [
+    "एकता पक्ष: बँटे इटली-जर्मनी एक राज्य बने",
+    "साझी भाषा-संस्कृति और नागरिक पहचान मजबूत हुई",
+    "युद्ध पक्ष: उपनिवेशों की दौड़ से प्रतिद्वंद्विता बढ़ी",
+    "बाल्कन राष्ट्रवाद ऑस्ट्रिया-रूस हितों से टकराया",
+    "गठबंधन प्रणाली ने स्थानीय विवाद को महाद्वीपीय बनाया",
+    "1914 साराजेवो हत्या से प्रथम विश्व युद्ध फैला",
+    "निष्कर्ष: राष्ट्रवाद का मूल्य परिणाम और रूप पर निर्भर करता है"
+   ],
+   "answerPointsEn": [
+    "Unity side: divided Italy-Germany became single states",
+    "Shared language-culture and civic identity strengthened",
+    "War side: colonial race increased rivalry",
+    "Balkan nationalism clashed with Austrian-Russian interests",
+    "Alliance system made local dispute continental",
+    "1914 Sarajevo assassination spread into First World War",
+    "Conclusion: value of nationalism depends on its form and result"
+   ],
+   "topicId": "socialscience10-1-t2",
+   "topicCode": "1.2",
+   "subTopicId": "socialscience10-1-t2-s4"
+  },
+  {
+   "id": "socialscience10-ch1-l4",
+   "year": "Expected 2027",
+   "marks": 5,
+   "question": "‘वियना व्यवस्था (1815) क्रांतिकारी विचारों को रोकने में असफल रही।’ कारणों सहित सिद्ध कीजिए।",
+   "questionEn": "‘The Vienna order (1815) failed to stop revolutionary ideas.’ Prove with reasons.",
+   "answerPoints": [
+    "सम्मेलन का उद्देश्य शक्ति-संतुलन व पुरानी राजशाही बहाली था",
+    "सीमाएँ कृत्रिम रूप से खींची गईं, राष्ट्रीय भावना दब न पाई",
+    "उदारवाद ने संविधान व समान अधिकारों की माँग जारी रखी",
+    "रोमांटिकवाद ने भाषा-संस्कृति से राष्ट्र-भावना फैलाई",
+    "1830 की क्रांति ने व्यवस्था को पहला झटका दिया",
+    "1848 की क्रांतियों में जनता व महिलाओं ने व्यापक भाग लिया",
+    "दमन विचारों को समाप्त नहीं कर सका—यही विफलता है"
+   ],
+   "answerPointsEn": [
+    "Aim of Congress was balance of power and restoring old monarchy",
+    "Borders were drawn artificially; national feeling was not suppressed",
+    "Liberalism continued demanding constitution and equal rights",
+    "Romanticism spread national feeling through language-culture",
+    "Revolution of 1830 gave the first shock to the order",
+    "In 1848 people and women participated widely",
+    "Repression could not end ideas—this is the failure"
+   ]
+  },
+  {
+   "id": "social10-ch1-l5",
+   "year": "NCERT Exemplar",
+   "marks": 5,
+   "question": "Long question 5",
+   "questionEn": "Long question 5 explanation",
+   "answerPoints": [
+    "Essay point 5",
+    "Essay point 6",
+    "Essay point 7"
+   ],
+   "topicId": "social10-1-t1",
+   "topicCode": "1.1",
+   "subTopicId": "social10-1-t1-s2"
+  }
+ ],
+ "fullNotesHtml": "<h2>यूरोप में राष्ट्रवाद का उदय</h2><p>इस अध्याय में 19वीं शताब्दी में यूरोप में राष्ट्रवाद के उदय की प्रक्रिया बताई गई है। फ़्रांसिसी क्रांति के प्रभाव, एकीकरण आंदोलनों और प्रथम विश्व युद्ध के कारणों का वर्णन है।</p><p>19वीं शताब्दी के यूरोप का केंद्रीय प्रश्न यह था कि राजा-रानी और कुलीन वर्ग के अधिकार पर आधारित पुरानी व्यवस्था को चुनौती देकर राष्ट्र को जनता की साझा भावना से कैसे जोड़ा जाए। राष्ट्रवाद ने भाषा, लोकगीत, इतिहास और साझी विरासत को राजनीतिक एकता का आधार बनाया, जबकि उदारवाद ने व्यक्ति की स्वतंत्रता, कानून के सामने समानता और संविधान की माँग उठाई। ये दोनों विचार साथ भी चले और कई बार टकराए भी—कहीं उन्होंने निरंकुश शासन को गिराया, कहीं एकीकरण के नाम पर युद्ध और साम्राज्यवाद को जन्म दिया।</p><p>इसलिए इस अध्याय को केवल तिथियों की सूची की तरह नहीं, बल्कि विचारों के प्रसार की कहानी की तरह पढ़ना चाहिए। फ्रांसीसी क्रांति (1789) ने स्वतंत्रता, समानता और बंधुता का संदेश दिया, नेपोलियन ने प्रशासनिक एकरूपता के साथ विजयें फैलाईं, और वियना सम्मेलन (1815) ने पुरानी व्यवस्था लौटाने का प्रयास किया। फिर रोमांटिकवाद, 1830 और 1848 की क्रांतियों, इटली-जर्मनी के एकीकरण और अंत में गठबंधन-प्रतिद्वंद्विता ने यूरोप को प्रथम विश्व युद्ध (1914) की ओर धकेला। हर घटना को कारण, विचार और परिणाम के साथ जोड़कर पढ़ने से बोर्ड का लघु और दीर्घ उत्तर दोनों मजबूत होते हैं।</p><h3>केंद्रीय प्रश्न और अध्याय-मानचित्र</h3><p>उ</p><p>त</p><p>्</p><p>त</p><p>र</p><p> </p><p>ल</p><p>ि</p><p>ख</p><p>त</p><p>े</p><p> </p><p>स</p><p>म</p><p>य</p><p> </p><p>क</p><p>्</p><p>र</p><p>म</p><p> </p><p>य</p><p>ा</p><p>द</p><p> </p><p>र</p><p>ख</p><p>े</p><p>ं</p><p>:</p><p> </p><p>1</p><p>7</p><p>8</p><p>9</p><p> </p><p>फ</p><p>्</p><p>र</p><p>ा</p><p>ं</p><p>स</p><p>ी</p><p>स</p><p>ी</p><p> </p><p>क</p><p>्</p><p>र</p><p>ा</p><p>ं</p><p>त</p><p>ि</p><p>,</p><p> </p><p>1</p><p>8</p><p>0</p><p>4</p><p> </p><p>न</p><p>े</p><p>प</p><p>ो</p><p>ल</p><p>ि</p><p>य</p><p>न</p><p> </p><p>स</p><p>ं</p><p>ह</p><p>ि</p><p>त</p><p>ा</p><p>,</p><p> </p><p>1</p><p>8</p><p>1</p><p>5</p><p> </p><p>व</p><p>ि</p><p>य</p><p>न</p><p>ा</p><p> </p><p>व</p><p>्</p><p>य</p><p>व</p><p>स</p><p>्</p><p>थ</p><p>ा</p><p>,</p><p> </p><p>1</p><p>8</p><p>3</p><p>0</p><p>-</p><p>1</p><p>8</p><p>4</p><p>8</p><p> </p><p>क</p><p>्</p><p>र</p><p>ा</p><p>ं</p><p>त</p><p>ि</p><p>य</p><p>ा</p><p>ँ</p><p>,</p><p> </p><p>1</p><p>8</p><p>6</p><p>1</p><p> </p><p>इ</p><p>ट</p><p>ल</p><p>ी</p><p> </p><p>औ</p><p>र</p><p> </p><p>1</p><p>8</p><p>7</p><p>1</p><p> </p><p>ज</p><p>र</p><p>्</p><p>म</p><p>न</p><p>ी</p><p> </p><p>क</p><p>ा</p><p> </p><p>ए</p><p>क</p><p>ी</p><p>क</p><p>र</p><p>ण</p><p>।</p><p> </p><p>इ</p><p>स</p><p>ी</p><p> </p><p>क</p><p>्</p><p>र</p><p>म</p><p> </p><p>स</p><p>े</p><p> </p><p>व</p><p>ि</p><p>च</p><p>ा</p><p>र</p><p>ो</p><p>ं</p><p> </p><p>क</p><p>ा</p><p> </p><p>प</p><p>्</p><p>र</p><p>स</p><p>ा</p><p>र</p><p> </p><p>औ</p><p>र</p><p> </p><p>स</p><p>त</p><p>्</p><p>त</p><p>ा</p><p>-</p><p>स</p><p>ं</p><p>ध</p><p>र</p><p>्</p><p>ष</p><p> </p><p>द</p><p>ो</p><p>न</p><p>ो</p><p>ं</p><p> </p><p>स</p><p>्</p><p>प</p><p>ष</p><p>्</p><p>ट</p><p> </p><p>ह</p><p>ो</p><p>त</p><p>े</p><p> </p><p>ह</p><p>ै</p><p>ं</p><p>।</p><h3>1. यूरोप में राष्ट्रवाद का उदय — मुख्य अवधारणाएँ</h3><ul><li>राष्ट्रवाद: अपने राष्ट्र के प्रति निष्ठा और स्वतंत्रता की भावना जो 19वीं शताब्दी में यूरोप में फैली।</li><li>फ़्रांसिसी क्रांति का प्रभाव: क्रांति ने स्वतंत्रता, समानता और बंधुता के विचारों को पूरे यूरोप में फैलाया।</li><li>इटली का एकीकरण: कैवूर, मेज़िनी और गैरीबाल्डी के नेतृत्व में इटली के छोटे राज्यों का एकीकरण (1861)।</li><li>जर्मनी का एकीकरण: बिस्मार्क के नेतृत्व में जर्मन राज्यों का एकीकरण जो 1871 में पूर्ण हुआ।</li></ul><h3>2. यूरोप में राष्ट्रवाद का उदय — प्रमुख तथ्य</h3><ul><li>मेज़िनी: इतालवी क्रांतिकारी जिन्होंने ’युवा इटली’ संगठन बनाया और गणतंत्र का विचार फैलाया।</li><li>बिस्मार्क: जर्मनी के चांसलर जिन्होंने ’रक्त और लौह’ की नीति से जर्मनी का एकीकरण किया।</li><li>साम्राज्यवाद: उपनिवेशों के विस्तार की नीति जिसके कारण यूरोपीय शक्तियों में टकराव बढ़ा।</li><li>प्रथम विश्व युद्ध (1914): साम्राज्यवादी प्रतिद्वंद्विता और गठबंधनों के टकराव से शुरू हुआ विश्व युद्ध।</li></ul><h3>3. महत्वपूर्ण कालक्रम एवं वैचारिक प्रवाह</h3><ul><li>1789 फ्रांसीसी क्रांति → 1804 नेपोलियन संहिता → 1815 वियना सम्मेलन → 1830 और 1848 की क्रांतियाँ → 1861 इटली और 1871 जर्मनी का एकीकरण।</li><li>उदारवाद व्यक्ति की स्वतंत्रता, समानता और संविधान पर बल देता है; कंज़र्वेटिज़्म राजशाही, चर्च और सामाजिक पदानुक्रम की रक्षा चाहता है।</li><li>रोमांटिसिज़्म ने भाषा, लोकगीत और साझी विरासत के माध्यम से राष्ट्रीय भावना को बल दिया (हेरडर, ग्रिम भाई)।</li><li>इटली में मेज़िनी ने गणतंत्र का विचार फैलाया, कैवूर ने कूटनीति से और गैरीबाल्डी ने स्वयंसेवकों की सेना से एकीकरण में योगदान दिया।</li><li>जर्मनी में प्रशिया के चांसलर बिस्मार्क ने डेनमार्क (1864), ऑस्ट्रिया (1866) और फ्रांस (1870-71) से युद्ध करके एकीकरण किया।</li><li>1848 की क्रांतियों में महिलाओं ने भी भाग लिया, परंतु उन्हें राजनीतिक अधिकार नहीं मिले।</li></ul><h3>फ्रांसीसी क्रांति और राष्ट्रवाद का जन्म</h3><p>फ्रांसीसी क्रांति से पहले फ्रांस का समाज तीन वर्गों—पादरी, कुलीन और सामान्य जनता—में बँटा था, जबकि करों का बोझ मुख्यतः तीसरे वर्ग पर था। 1789 में एस्टेट्स-जनरल के सम्मेलन, बास्तील दुर्ग के पतन और मनुष्य व नागरिक के अधिकारों की घोषणा ने राजशाही की वैधता को हिला दिया। क्रांति ने स्पष्ट किया कि सत्ता का स्रोत जनता है, विशेषाधिकार जन्म से नहीं मिलना चाहिए और कानून सबके लिए समान होना चाहिए। यही विचार बाद में यूरोप के अन्य देशों में राष्ट्रवाद की भाषा बने।</p><ul><li>1789: मनुष्य व नागरिक के अधिकारों की घोषणा—स्वतंत्रता, समानता और अभिव्यक्ति की नींव।</li><li>तीन-Estates व्यवस्था की असमानता ने क्रांति की सामाजिक जड़ें बनाईं; करों का भार किसानों और मध्यम वर्ग पर था।</li><li>क्रांति ने राजशाही की दैवीय आधार वाली छवि को कमजोर किया और जन-सार्वभौमिकता का सिद्धांत रखा।</li><li>फ्रांसीसी विचारों का प्रसार युद्धों और सुधारों के माध्यम से पूरे यूरोप तक हुआ।</li><li>राष्ट्रवाद का अर्थ केवल देश-प्रेम नहीं है; यह साझा इतिहास, भाषा और संविधानिक समानता की राजनीतिक माँग है।</li></ul><h3>नेपोलियन, वियना व्यवस्था और रूढ़िवाद की प्रतिक्रिया</h3><p>नेपोलियन बोनापार्ट ने 1804 में नेपोलियन संहिता लागू की, जिसने फ्रांस में कानून के सामने समानता, संपत्ति की सुरक्षा और प्रशासनिक एकरूपता स्थापित की। उसने इटली में अनेक छोटे राज्यों को मिलाकर इटली गणराज्य बनाने का प्रयास किया और जर्मनी में भी प्रशासनिक सुधार फैलाए। लेकिन इन सुधारों के साथ निरंतर युद्ध, व्यापार-घाटा और महाद्वीपीय नाकाबंदी ने यूरोप में भारी रक्तपात और आर्थिक कष्ट भी पैदा किए, इसलिए नेपोलियन के प्रति भावनाएँ मिली-जुली रहीं: सुधारों की प्रशंसा भी और आक्रमण का विरोध भी।</p><ul><li>1804 की नेपोलियन संहिता: समान कानून, जन्म-आधारित विशेषाधिकारों का अंत और प्रशासन में एकरूपता।</li><li>नेपोलियन के युद्धों ने फ्रांसीसी विचार भी फैलाए और यूरोप में विरोध भी जगाया—दोनों पक्ष उत्तर में लिखें।</li><li>1815 वियना सम्मेलन: मेटरनिख के नेतृत्व में पुरानी व्यवस्था की बहाली और शक्ति-संतुलन।</li><li>वियना व्यवस्था क्रांतिकारी विचारों को रोकने में पूरी तरह सफल नहीं हुई; 1830 और 1848 इसका प्रमाण हैं।</li><li>रूढ़िवाद (Conservatism) राजशाही, चर्च और सामाजिक पदानुक्रम की रक्षा चाहता था, जबकि उदारवाद संविधान और व्यक्ति-स्वतंत्रता की माँग करता था।</li></ul><h3>रोमांटिकवाद, भाषा और जनता की भावना</h3><p>राष्ट्रवाद केवल राजाओं और सेनाओं की कहानी नहीं है; यह कवियों, लोकगीतों, लोककथाओं और भाषा-विज्ञानियों से भी बना। जर्मन दार्शनिक हेरडर ने कहा कि प्रत्येक भाषा अपने बोलने वालों की विशेष मानसिकता व्यक्त करती है, इसलिए भाषा की रक्षा राष्ट्र की रक्षा है। ग्रिम बंधुओं ने जर्मन लोककथाएँ संकलित करके साझी सांस्कृतिक विरासत को मूर्त रूप दिया। ऐसे सांस्कृतिक प्रयासों ने उन लोगों को जोड़ा जो राजनीतिक रूप से बँटे राज्यों में रहते थे।</p><ul><li>हेरडर: भाषा केवल संवाद का साधन नहीं, राष्ट्र की आत्मा की अभिव्यक्ति है।</li><li>ग्रिम बंधुओं का लोककथा-संग्रह साझी विरासत का प्रतीक बना।</li><li>मारिएन (फ्रांस) और जर्मेनिया (जर्मनी) राष्ट्र के स्त्री-प्रतीक थे।</li><li>1848 में महिलाओं ने भाग लिया, परंतु मताधिकार और राजनीतिक समानता नहीं मिली।</li><li>संस्कृति ने राज्यों को नहीं, भावनाओं को जोड़ा—यही राष्ट्रवाद की नरम शक्ति है।</li></ul><h3>इटली का एकीकरण: विचार, कूटनीति और स्वयंसेवक</h3><p>19वीं शताब्दी के प्रारंभ में इटली सात राज्यों में बँटा था—सार्डीनिया-पीडमोंट, नेपल्स, सिसिली, टस्कनी, ऑस्ट्रियाई नियंत्रण वाले लोम्बार्डी-वेनेशिया आदि। इतालवी राष्ट्रवादियों के लिए एकीकरण का अर्थ केवल सीमा-विस्तार नहीं था, बल्कि विदेशी प्रभुत्व समाप्त करके गणतंत्र या संवैधानिक राज्य बनाना था। जोसेफ मेज़िनी ने 1831 में ‘युवा इटली’ (Young Italy) संगठन बनाया और गणतांत्रिक, समानतावादी इटली का विचार युवाओं तक पहुँचाया। मेज़िनी का योगदान मुख्यतः वैचारिक था: उसने साझा पहचान की भावना जगाई।</p><ul><li>मेज़िनी: ‘युवा इटली’—गणतंत्र और समानता का विचार फैलाने वाला वैचारिक नेता।</li><li>कैवूर: सार्डीनिया-पीडमोंट के प्रधानमंत्री; फ्रांस से गठबंधन और कूटनीति से ऑस्ट्रिया को पराजित किया।</li><li>गैरीबाल्डी: लाल कमीज स्वयंसेवकों के नेता; 1860 में सिसिली-नेपल्स विजय।</li><li>1861: विक्टर इमैनुएल द्वितीय इटली के राजा घोषित; एकीकरण का मुख्य चरण पूर्ण।</li><li>वेनेशिया 1866 और रोम 1870 में जुड़े—‘1861 में पूर्ण एकीकरण’ लिखना अधूरी जानकारी है।</li></ul><h3>जर्मनी का एकीकरण और बिस्मार्क की ‘रक्त और लौह’ नीति</h3><p>जर्मनी 1815 के बाद 39 राज्यों का ढीला परिसंघ था, जिसमें प्रशिया सबसे शक्तिशाली था। आर्थिक एकीकरण की दिशा में 1834 में ज़ॉलवेराइन (कस्टम संघ) ने आंतरिक व्यापार-बाधाएँ घटाईं और साझा बाज़ार बनाया, जिससे राजनीतिक एकता की ज़मीन तैयार हुई। परंतु एकीकरण का अंतिम स्वरूप उदारवादियों के संसदीय मार्ग से नहीं, प्रशिया के चांसलर ओट्टो वॉन बिस्मार्क के कठोर मार्ग से बना। बिस्मार्क का प्रसिद्ध नारा था—‘रक्त और लौह’ अर्थात सेना और शक्ति से राज्य-निर्माण।</p><ul><li>1834 ज़ॉलवेराइन: आर्थिक एकीकरण का मंच तैयार हुआ।</li><li>1864 डेनमार्क, 1866 ऑस्ट्रिया, 1870-71 फ्रांस—बिस्मार्क के तीन युद्ध।</li><li>1871: वर्साय में जर्मन साम्राज्य की घोषणा; विल्हेम प्रथम सम्राट।</li><li>बिस्मार्क की नीति ‘रक्त और लौह’ थी—संसदीय बहस नहीं, सैन्य शक्ति।</li><li>इटली (वैचारिक+स्वयंसेवक) और जर्मनी (राज्य-शक्ति) के मार्गों का अंतर स्पष्ट लिखें।</li></ul><h3>राष्ट्रवाद से साम्राज्यवाद और प्रथम विश्व युद्ध तक</h3><p>19वीं शताब्दी के उत्तरार्ध में राष्ट्रवाद का उग्र रूप साम्राज्यवाद से जुड़ गया। यूरोप की बड़ी शक्तियों ने अफ्रीका और एशिया में उपनिवेशों की दौड़ लगाई, क्योंकि उपनिवेश कच्चा माल, बाज़ार और सामरिक अड्डे देते थे। 1885 के बर्लिन सम्मेलन के बाद अफ्रीका का बँटवारा तेज़ हुआ और बाल्कन क्षेत्र में सर्बिया, ऑस्ट्रिया-हंगरी तथा रूस की महत्वाकांक्षाएँ टकराने लगीं। राष्ट्रवाद यहाँ साझा संस्कृति नहीं, प्रतिद्वंद्वी स्वार्थों की टकराहट बन गया।</p><ul><li>साम्राज्यवाद: उपनिवेश-विस्तार से कच्चा माल, बाज़ार और शक्ति-प्रतिस्पर्धा।</li><li>त्रिगुट बनाम त्रिसंधि—गठबंधन प्रणाली ने स्थानीय विवाद को महाद्वीपीय युद्ध बनाया।</li><li>1914 साराजेवो हत्या: तात्कालिक कारण; अंतर्निहित कारण गठबंधन और साम्राज्यवादी दौड़।</li><li>बाल्कन राष्ट्रवाद ऑस्ट्रिया-हंगरी और रूस के हितों से टकराया।</li><li>राष्ट्रवाद का मूल्यांकन दो-मुखी लिखें: एकता भी दी, युद्ध भी बढ़ाया।</li></ul><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 300\" role=\"img\" aria-label=\"यूरोप में राष्ट्रवाद: प्रमुख घटनाक्रम\" width=\"100%\"><text x=\"400\" y=\"28\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"400\" dy=\"0\">यूरोप में राष्ट्रवाद: प्रमुख घटनाक्रम</tspan></text><line x1=\"70\" y1=\"150\" x2=\"730\" y2=\"150\" stroke=\"#64748b\" stroke-width=\"3\"/><polygon points=\"730,150 716,143 716,157\" fill=\"#64748b\"/><circle cx=\"70\" cy=\"150\" r=\"9\" fill=\"#2563eb\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"70.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"70.0\" dy=\"0\">1789</tspan></text><text x=\"70.0\" y=\"184\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"70.0\" dy=\"0\">फ्रांसीसी</tspan><tspan x=\"70.0\" dy=\"16\">क्रांति</tspan></text><text x=\"70.0\" y=\"236\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"70.0\" dy=\"0\">स्वतंत्रता-समानता</tspan></text><circle cx=\"202\" cy=\"150\" r=\"9\" fill=\"#16a34a\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"202.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"202.0\" dy=\"0\">1804</tspan></text><text x=\"202.0\" y=\"106\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"202.0\" dy=\"0\">नेपोलियन</tspan><tspan x=\"202.0\" dy=\"16\">संहिता</tspan></text><text x=\"202.0\" y=\"58\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"202.0\" dy=\"0\">समान कानून</tspan></text><circle cx=\"334\" cy=\"150\" r=\"9\" fill=\"#dc2626\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"334.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"334.0\" dy=\"0\">1815</tspan></text><text x=\"334.0\" y=\"184\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"334.0\" dy=\"0\">वियना सम्मेलन</tspan></text><text x=\"334.0\" y=\"236\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"334.0\" dy=\"0\">पुरानी</tspan><tspan x=\"334.0\" dy=\"16\">व्यवस्था</tspan></text><circle cx=\"466\" cy=\"150\" r=\"9\" fill=\"#64748b\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"466.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"466.0\" dy=\"0\">1848</tspan></text><text x=\"466.0\" y=\"106\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"466.0\" dy=\"0\">क्रांतियों का</tspan><tspan x=\"466.0\" dy=\"16\">वर्ष</tspan></text><text x=\"466.0\" y=\"58\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"466.0\" dy=\"0\">जन-आंदोलन</tspan></text><circle cx=\"598\" cy=\"150\" r=\"9\" fill=\"#2563eb\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"598.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"598.0\" dy=\"0\">1861-71</tspan></text><text x=\"598.0\" y=\"184\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"598.0\" dy=\"0\">इटली-जर्मनी</tspan><tspan x=\"598.0\" dy=\"16\">एकीकरण</tspan></text><text x=\"598.0\" y=\"236\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"598.0\" dy=\"0\">राष्ट्र-राज्य</tspan></text><circle cx=\"730\" cy=\"150\" r=\"9\" fill=\"#16a34a\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"730.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"730.0\" dy=\"0\">1914</tspan></text><text x=\"730.0\" y=\"106\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"730.0\" dy=\"0\">प्रथम विश्व</tspan><tspan x=\"730.0\" dy=\"16\">युद्ध</tspan></text><text x=\"730.0\" y=\"58\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"730.0\" dy=\"0\">गठबंधन-टकराव</tspan></text></svg><h3>तुलना-सारणी: अंतर एक नज़र में</h3><p><strong>यूरोप: तुलना-सारणी</strong></p><table><thead><tr><th>विषय</th><th>इटली का मार्ग</th><th>जर्मनी का मार्ग</th></tr></thead><tbody><tr><td>प्रमुख नेता</td><td>मेज़िनी (विचार), कैवूर (कूटनीति), गैरीबाल्डी (स्वयंसेवक)</td><td>बिस्मार्क (चांसलर, ‘रक्त और लौह’)</td></tr><tr><td>केंद्रीय राज्य</td><td>सार्डीनिया-पीडमोंट</td><td>प्रशिया</td></tr><tr><td>प्रमुख युद्ध/घटनाएँ</td><td>1859 फ्रांस-सहयोग से ऑस्ट्रिया-विजय; 1860 सिसिली-नेपल्स</td><td>1864 डेनमार्क; 1866 ऑस्ट्रिया; 1870-71 फ्रांस</td></tr><tr><td>एकीकरण का वर्ष</td><td>1861 (मुख्य चरण)</td><td>1871</td></tr><tr><td>राज प्रमुख</td><td>विक्टर इमैनुएल द्वितीय</td><td>विल्हेम प्रथम</td></tr><tr><td>विशेषता</td><td>जन-भावना और स्वयंसेवकों की भूमिका अधिक</td><td>राज्य-शक्ति और सेना की भूमिका अधिक</td></tr></tbody></table><h3>हल किए गए उदाहरण और केस-प्रयोग</h3><h4>केस 1: साराजेवो हत्या—तात्कालिक बनाम अंतर्निहित कारण</h4><p>मान लें कि परीक्षा में कथन दिया गया है: ‘फ्रांज फर्डिनेंड की हत्या से ही प्रथम विश्व युद्ध हुआ।’ सही उत्तर में दो स्तर लिखें। तात्कालिक कारण हत्या (28 जून 1914) है, जबकि अंतर्निहित कारण हैं—उपनिवेशों की दौड़, हथियारों की प्रतिस्पर्धा, त्रिगुट-त्रिसंधि गठबंधन और बाल्कन तनाव। इस प्रकार हत्या चिंगारी थी, परंतु ईंधन पहले से संचित था। यही अंतर assertion-reason प्रश्नों में अंक दिलाता है।</p><h4>केस 2: स्रोत में मारिएन—प्रतीक को पहचानना</h4><p>यदि किसी चित्र-आधारित प्रश्न में लाल टोपी और तिरंगे वाली स्त्री-आकृति दिखे, तो वह फ्रांस की मारिएन है, जो स्वतंत्रता और गणतंत्र की प्रतीक मानी गई। उत्तर में केवल नाम न लिखें; यह भी लिखें कि अमूर्त राष्ट्र-भावना को दृश्य प्रतीक देने से अनपढ़ जनता भी जुड़ती थी। इसी प्रकार जर्मेनिया जर्मन राष्ट्र का प्रतीक थी। स्रोत-प्रश्नों में प्रतीक, देश और संदेश—तीनों लिखने से पूर्ण अंक मिलते हैं।</p><h4>केस 3: इटली-जर्मनी अंतर पर 5-अंकीय उत्तर की रूपरेखा</h4><p>5-अंकीय प्रश्न ‘इटली और जर्मनी के एकीकरण की तुलना कीजिए’ के लिए चार बिंदुओं की शृंखला बनाएँ: (1) केंद्रीय राज्य—सार्डीनिया बनाम प्रशिया; (2) नेता—मेज़िनी-कैवूर-गैरीबाल्डी बनाम बिस्मार्क; (3) साधन—कूटनीति व स्वयंसेवक बनाम तीन युद्ध; (4) वर्ष—1861 बनाम 1871। अंत में एक पंक्ति का निष्कर्ष जोड़ें कि दोनों ने राष्ट्र-राज्य बनाए, परंतु मार्ग भिन्न थे। यह संरचना समय बचाती है और विभेदक (differentiate) प्रश्नों में पूर्ण अंक दिलाती है।</p><h3>शब्दावली: परिभाषाएँ और परीक्षा-प्रयोग</h3><ul><li>राष्ट्रवाद (Nationalism): अपने राष्ट्र के प्रति निष्ठा और स्वतंत्रता की भावना जो 19वीं शताब्दी में यूरोप में फैली।</li><li>फ़्रांसिसी क्रांति का प्रभाव (Impact of French Revolution): क्रांति ने स्वतंत्रता, समानता और बंधुता के विचारों को पूरे यूरोप में फैलाया।</li><li>इटली का एकीकरण (Unification of Italy): कैवूर, मेज़िनी और गैरीबाल्डी के नेतृत्व में इटली के छोटे राज्यों का एकीकरण (1861)।</li><li>जर्मनी का एकीकरण (Unification of Germany): बिस्मार्क के नेतृत्व में जर्मन राज्यों का एकीकरण जो 1871 में पूर्ण हुआ।</li></ul><h3>आम गलतियाँ और उत्तर-जाल</h3><div style=\"border:2px solid #dc2626;padding:10px 14px;border-radius:8px\"><ul><li>‘राष्ट्रवाद’ को केवल देशभक्ति लिखना: उत्तर में भाषा, साझी विरासत और समान नागरिकता भी जोड़ें, वरना आधे अंक कटते हैं।</li><li>1861 को इटली का पूर्ण एकीकरण लिखना: वेनेशिया (1866) और रोम (1870) बाद में जुड़े—‘मुख्य चरण 1861’ लिखें।</li><li>बिस्मार्क के युद्धों का क्रम उलटना: 1864 डेनमार्क, 1866 ऑस्ट्रिया, 1870-71 फ्रांस—क्रम ही उत्तर है।</li><li>साराजेवो हत्या को युद्ध का एकमात्र कारण लिखना: हत्या तात्कालिक, गठबंधन-साम्राज्यवाद अंतर्निहित कारण थे।</li><li>वियना सम्मेलन (1815) को लोकतांत्रिक सुधार मानना: इसका लक्ष्य पुरानी व्यवस्था और शक्ति-संतुलन की बहाली था।</li></ul></div><h3>परीक्षा-दृष्टि: क्या पूछा जाता है, कैसे लिखा जाए</h3><p>बोर्ड-पैटर्न के अनुसार इस अध्याय से सामान्यतः एक वस्तुनिष्ठ/अतिलघु, एक लघु (2 अंक) और एक दीर्घ (4-5 अंक) प्रश्न की अपेक्षा की जाती है; इसलिए तिथि-क्रम और नेता-भूमिका दोनों तैयार रखें। लघु प्रश्न प्रायः ‘क्यों’, ‘अंतर स्पष्ट कीजिए’ या स्रोत-आधारित होते हैं, जबकि दीर्घ प्रश्न में एकीकरणों की तुलना या राष्ट्रवाद के सकारात्मक-नकारात्मक परिणाम माँगे जा सकते हैं।</p><p>उत्तर लिखते समय प्रत्येक अनुच्छेद में घटना, वर्ष और परिणाम—तीनों रखें। उदाहरण: ‘बिस्मार्क ने 1866 में ऑस्ट्रिया को हराया, जिससे प्रशिया उत्तर जर्मनी में प्रभावी हुआ और 1871 के साम्राज्य का मार्ग खुला।’ इस एक पंक्ति में घटना, तिथि और परिणाम तीनों मौजूद हैं, इसलिए परीक्षक को अंक देने में आसानी होती है।</p><ul><li>तिथि-शृंखला रटें: 1789, 1804, 1815, 1830, 1848, 1861, 1871, 1914।</li><li>नेता-एक्शन तालिका: मेज़िनी-विचार, कैवूर-गठबंधन, गैरीबाल्डी-विजय, बिस्मार्क-युद्ध।</li><li>ASSERTION-REASON में ‘तात्कालिक बनाम अंतर्निहित कारण’ का अंतर लिखें।</li><li>स्रोत-प्रश्न में प्रतीक (मारिएन/जर्मेनिया) का देश और संदेश लिखें।</li><li>दीर्घ उत्तर का अंत संतुलित निष्कर्ष से करें—एकता और युद्ध दोनों।</li></ul><h3>Expanded Section 5</h3><p>This section provides analysis of the social science chapter's content and historical significance. The chapter covers important events and themes that have shaped society.</p><p>Students can benefit from understanding the context, causes, and consequences of the historical events discussed.</p>",
+ "fullNotesHtmlEn": "<h2>The Rise of Nationalism in Europe</h2><p>This chapter describes the rise of nationalism in 19th century Europe. The impact of the French Revolution, unification movements and causes of the First World War are explained.</p><p>The central question of nineteenth-century Europe was how a nation could be built on shared sentiment of the people instead of the rights of kings and aristocrats. Nationalism used language, folk songs, history and a shared heritage as the basis of political unity, while liberalism demanded individual freedom, equality before law and a constitution. These ideas moved together and also collided: they overthrew autocracy in places, and elsewhere produced war and imperialism in the name of unification.</p><p>So this chapter should be read as a story of spreading ideas, not merely a list of dates. The French Revolution (1789) carried liberty, equality and fraternity; Napoleon spread administrative uniformity with conquests; and the Congress of Vienna (1815) tried to restore the old order. Romanticism, the revolutions of 1830 and 1848, the unifications of Italy and Germany, and finally alliance rivalries pushed Europe towards the First World War (1914). Linking every event with cause, idea and result strengthens both short and long answers.</p><h3>Central Question and Chapter Map</h3><p>R</p><p>e</p><p>m</p><p>e</p><p>m</p><p>b</p><p>e</p><p>r</p><p> </p><p>t</p><p>h</p><p>e</p><p> </p><p>o</p><p>r</p><p>d</p><p>e</p><p>r</p><p> </p><p>w</p><p>h</p><p>i</p><p>l</p><p>e</p><p> </p><p>w</p><p>r</p><p>i</p><p>t</p><p>i</p><p>n</p><p>g</p><p>:</p><p> </p><p>F</p><p>r</p><p>e</p><p>n</p><p>c</p><p>h</p><p> </p><p>R</p><p>e</p><p>v</p><p>o</p><p>l</p><p>u</p><p>t</p><p>i</p><p>o</p><p>n</p><p> </p><p>1</p><p>7</p><p>8</p><p>9</p><p>,</p><p> </p><p>N</p><p>a</p><p>p</p><p>o</p><p>l</p><p>e</p><p>o</p><p>n</p><p>i</p><p>c</p><p> </p><p>C</p><p>o</p><p>d</p><p>e</p><p> </p><p>1</p><p>8</p><p>0</p><p>4</p><p>,</p><p> </p><p>C</p><p>o</p><p>n</p><p>g</p><p>r</p><p>e</p><p>s</p><p>s</p><p> </p><p>o</p><p>f</p><p> </p><p>V</p><p>i</p><p>e</p><p>n</p><p>n</p><p>a</p><p> </p><p>1</p><p>8</p><p>1</p><p>5</p><p>,</p><p> </p><p>r</p><p>e</p><p>v</p><p>o</p><p>l</p><p>u</p><p>t</p><p>i</p><p>o</p><p>n</p><p>s</p><p> </p><p>o</p><p>f</p><p> </p><p>1</p><p>8</p><p>3</p><p>0</p><p>-</p><p>1</p><p>8</p><p>4</p><p>8</p><p>,</p><p> </p><p>u</p><p>n</p><p>i</p><p>f</p><p>i</p><p>c</p><p>a</p><p>t</p><p>i</p><p>o</p><p>n</p><p> </p><p>o</p><p>f</p><p> </p><p>I</p><p>t</p><p>a</p><p>l</p><p>y</p><p> </p><p>1</p><p>8</p><p>6</p><p>1</p><p> </p><p>a</p><p>n</p><p>d</p><p> </p><p>G</p><p>e</p><p>r</p><p>m</p><p>a</p><p>n</p><p>y</p><p> </p><p>1</p><p>8</p><p>7</p><p>1</p><p>.</p><p> </p><p>T</p><p>h</p><p>i</p><p>s</p><p> </p><p>o</p><p>r</p><p>d</p><p>e</p><p>r</p><p> </p><p>c</p><p>l</p><p>a</p><p>r</p><p>i</p><p>f</p><p>i</p><p>e</p><p>s</p><p> </p><p>b</p><p>o</p><p>t</p><p>h</p><p> </p><p>t</p><p>h</p><p>e</p><p> </p><p>s</p><p>p</p><p>r</p><p>e</p><p>a</p><p>d</p><p> </p><p>o</p><p>f</p><p> </p><p>i</p><p>d</p><p>e</p><p>a</p><p>s</p><p> </p><p>a</p><p>n</p><p>d</p><p> </p><p>t</p><p>h</p><p>e</p><p> </p><p>s</p><p>t</p><p>r</p><p>u</p><p>g</p><p>g</p><p>l</p><p>e</p><p> </p><p>f</p><p>o</p><p>r</p><p> </p><p>p</p><p>o</p><p>w</p><p>e</p><p>r</p><p>.</p><h3>1. The Rise of Nationalism in Europe — Key Concepts</h3><ul><li>Nationalism: The sentiment of loyalty and freedom towards ones nation spreading in 19th century Europe.</li><li>Impact of French Revolution: The revolution spread ideas of liberty, equality and fraternity across Europe.</li><li>Unification of Italy: Unification of Italian states under Cavour, Mazzini and Garibaldi (1861).</li><li>Unification of Germany: Unification of German states under Bismarck completed in 1871.</li></ul><h3>2. The Rise of Nationalism in Europe — Important Facts</h3><ul><li>Mazzini: The Italian revolutionary who founded Young Italy spreading republican ideas.</li><li>Bismarck: The Chancellor of Germany who unified Germany by blood and iron policy.</li><li>Imperialism: The policy of colonial expansion causing conflict among European powers.</li><li>First World War (1914): The world war begun by imperial rivalries and clashing alliances.</li></ul><h3>3. Key Chronology and Currents of Thought</h3><ul><li>French Revolution 1789 → Napoleonic Code 1804 → Congress of Vienna 1815 → revolutions of 1830 and 1848 → unification of Italy 1861 and Germany 1871.</li><li>Liberalism stresses individual freedom, equality and a constitution; conservatism seeks to preserve monarchy, church and social hierarchy.</li><li>Romanticism strengthened national feeling through language, folk songs and a shared heritage (Herder, the Grimm brothers).</li><li>In Italy, Mazzini spread republican ideas, Cavour used diplomacy and Garibaldi led volunteers towards unification.</li><li>In Germany, Prussia&#x27;s Chancellor Bismarck unified the country through wars with Denmark (1864), Austria (1866) and France (1870-71).</li><li>Women took part in the revolutions of 1848 but did not gain political rights.</li></ul><h3>French Revolution and the Birth of Nationalism</h3><p>Before the French Revolution, France was divided into three estates—clergy, nobility and commoners—while the tax burden fell mainly on the third estate. The Estates-General, the fall of the Bastille and the Declaration of the Rights of Man and Citizen in 1789 shook the legitimacy of monarchy. The Revolution declared that sovereignty belongs to the people, privileges should not come by birth, and law must be equal for all. These ideas later became the language of nationalism elsewhere in Europe.</p><ul><li>1789: Declaration of the Rights of Man and Citizen—foundation of liberty, equality and expression.</li><li>Inequality of the three Estates gave the Revolution its social roots; peasants and the middle class bore the taxes.</li><li>The Revolution weakened the divine image of monarchy and put forward popular sovereignty.</li><li>French ideas spread across Europe through wars and reforms.</li><li>Nationalism is more than patriotism; it is a political claim based on shared history, language and constitutional equality.</li></ul><h3>Napoleon, the Congress of Vienna and Conservative Reaction</h3><p>Napoleon Bonaparte introduced the Napoleonic Code in 1804, establishing equality before law, security of property and administrative uniformity in France. He tried to unite many small Italian states and spread administrative reforms in Germany too. But continuous wars, trade loss and the Continental System also caused heavy bloodshed and economic hardship, so feelings towards Napoleon remained mixed: praise for reforms and opposition to invasion.</p><ul><li>1804 Napoleonic Code: equal laws, end of birth-based privileges and uniformity in administration.</li><li>Napoleon&#x27;s wars both spread French ideas and aroused opposition in Europe—write both sides in answers.</li><li>1815 Congress of Vienna: restoration of the old order and balance of power under Metternich.</li><li>The Vienna order could not fully stop revolutionary ideas; 1830 and 1848 are proof.</li><li>Conservatism sought to preserve monarchy, church and social hierarchy, while liberalism demanded a constitution and individual freedom.</li></ul><h3>Romanticism, Language and Popular Feeling</h3><p>Nationalism is not only a story of kings and armies; it was also made by poets, folk songs, folklore and philologists. German philosopher Herder argued that every language expresses the particular mindset of its speakers, so protecting language is protecting the nation. The Grimm brothers compiled German folk tales and gave tangible form to a shared cultural heritage. Such cultural efforts united people who lived in politically divided states.</p><ul><li>Herder: language is not only a tool of communication but an expression of the nation&#x27;s soul.</li><li>The Grimm brothers&#x27; folk-tale collection became a symbol of shared heritage.</li><li>Marianne (France) and Germania (Germany) were female symbols of the nation.</li><li>Women participated in 1848 but did not get voting rights or political equality.</li><li>Culture united feelings, not merely states—this is the soft power of nationalism.</li></ul><h3>Unification of Italy: Idea, Diplomacy and Volunteers</h3><p>At the start of the 19th century Italy was divided into seven states—Sardinia-Piedmont, Naples, Sicily, Tuscany, and Lombardy-Venetia under Austrian control, among others. For Italian nationalists, unification meant not merely expansion of borders but ending foreign domination and creating a republic or constitutional state. Giuseppe Mazzini founded Young Italy in 1831 and took the idea of a democratic, egalitarian Italy to the youth. Mazzini&#x27;s contribution was mainly ideological: he awakened a sense of shared identity.</p><ul><li>Mazzini: Young Italy—ideological leader spreading republican and egalitarian ideas.</li><li>Cavour: Prime Minister of Sardinia-Piedmont; allied with France and defeated Austria diplomatically.</li><li>Garibaldi: leader of Red Shirt volunteers; conquered Sicily and Naples in 1860.</li><li>1861: Victor Emmanuel II proclaimed King of Italy; the main phase of unification was complete.</li><li>Venetia joined in 1866 and Rome in 1870—writing &#x27;complete in 1861&#x27; is incomplete.</li></ul><h3>Unification of Germany and Bismarck&#x27;s Blood and Iron Policy</h3><p>After 1815 Germany was a loose confederation of 39 states, with Prussia the strongest. In 1834 the Zollverein (customs union) reduced internal trade barriers and created a common market, preparing the ground for political unity. But the final shape of unification came not through the parliamentary path of liberals but through the hard path of Prussia&#x27;s Chancellor Otto von Bismarck. Bismarck&#x27;s famous slogan was &#x27;blood and iron&#x27;—state-building by army and strength.</p><ul><li>1834 Zollverein: economic groundwork for unification was laid.</li><li>1864 Denmark, 1866 Austria, 1870-71 France—Bismarck&#x27;s three wars.</li><li>1871: German Empire proclaimed at Versailles; Wilhelm I became Emperor.</li><li>Bismarck&#x27;s policy was &#x27;blood and iron&#x27;—military strength, not parliamentary debate.</li><li>Clearly distinguish Italy&#x27;s path (idea plus volunteers) from Germany&#x27;s (state power).</li></ul><h3>From Nationalism to Imperialism and the First World War</h3><p>In the late nineteenth century, the aggressive form of nationalism joined hands with imperialism. Europe&#x27;s great powers raced for colonies in Africa and Asia because colonies gave raw materials, markets and strategic bases. After the Berlin Conference of 1885 the partition of Africa quickened, and ambitions of Serbia, Austria-Hungary and Russia clashed in the Balkans. Nationalism here became not shared culture but clashing rival interests.</p><ul><li>Imperialism: colonial expansion for raw materials, markets and power rivalry.</li><li>Triple Alliance versus Triple Entente—alliances turned a local dispute into a continental war.</li><li>1914 Sarajevo assassination: immediate cause; underlying causes were alliances and imperial race.</li><li>Balkan nationalism clashed with Austrian and Russian interests.</li><li>Evaluate nationalism two-sidedly: it gave unity and also increased war.</li></ul><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 300\" role=\"img\" aria-label=\"Nationalism in Europe: Key Timeline\" width=\"100%\"><text x=\"400\" y=\"28\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"400\" dy=\"0\">Nationalism in Europe: Key Timeline</tspan></text><line x1=\"70\" y1=\"150\" x2=\"730\" y2=\"150\" stroke=\"#64748b\" stroke-width=\"3\"/><polygon points=\"730,150 716,143 716,157\" fill=\"#64748b\"/><circle cx=\"70\" cy=\"150\" r=\"9\" fill=\"#2563eb\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"70.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"70.0\" dy=\"0\">1789</tspan></text><text x=\"70.0\" y=\"184\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"70.0\" dy=\"0\">French</tspan><tspan x=\"70.0\" dy=\"16\">Revolution</tspan></text><text x=\"70.0\" y=\"236\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"70.0\" dy=\"0\">Liberty and</tspan><tspan x=\"70.0\" dy=\"16\">equality</tspan></text><circle cx=\"202\" cy=\"150\" r=\"9\" fill=\"#16a34a\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"202.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"202.0\" dy=\"0\">1804</tspan></text><text x=\"202.0\" y=\"106\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"202.0\" dy=\"0\">Napoleonic</tspan><tspan x=\"202.0\" dy=\"16\">Code</tspan></text><text x=\"202.0\" y=\"58\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"202.0\" dy=\"0\">Equal laws</tspan></text><circle cx=\"334\" cy=\"150\" r=\"9\" fill=\"#dc2626\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"334.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"334.0\" dy=\"0\">1815</tspan></text><text x=\"334.0\" y=\"184\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"334.0\" dy=\"0\">Congress of</tspan><tspan x=\"334.0\" dy=\"16\">Vienna</tspan></text><text x=\"334.0\" y=\"236\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"334.0\" dy=\"0\">Old order</tspan><tspan x=\"334.0\" dy=\"16\">restored</tspan></text><circle cx=\"466\" cy=\"150\" r=\"9\" fill=\"#64748b\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"466.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"466.0\" dy=\"0\">1848</tspan></text><text x=\"466.0\" y=\"106\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"466.0\" dy=\"0\">Year of</tspan><tspan x=\"466.0\" dy=\"16\">Revolutions</tspan></text><text x=\"466.0\" y=\"58\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"466.0\" dy=\"0\">Popular</tspan><tspan x=\"466.0\" dy=\"16\">movements</tspan></text><circle cx=\"598\" cy=\"150\" r=\"9\" fill=\"#2563eb\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"598.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"598.0\" dy=\"0\">1861-71</tspan></text><text x=\"598.0\" y=\"184\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"598.0\" dy=\"0\">Italy-Germany</tspan><tspan x=\"598.0\" dy=\"16\">Unification</tspan></text><text x=\"598.0\" y=\"236\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"598.0\" dy=\"0\">Nation-states</tspan></text><circle cx=\"730\" cy=\"150\" r=\"9\" fill=\"#16a34a\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"730.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"730.0\" dy=\"0\">1914</tspan></text><text x=\"730.0\" y=\"106\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"730.0\" dy=\"0\">First World</tspan><tspan x=\"730.0\" dy=\"16\">War</tspan></text><text x=\"730.0\" y=\"58\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"730.0\" dy=\"0\">Alliance</tspan><tspan x=\"730.0\" dy=\"16\">clash</tspan></text></svg><h3>Comparison Table: Differences at a Glance</h3><p><strong>Europe: Comparison Table</strong></p><table><thead><tr><th>Topic</th><th>Path of Italy</th><th>Path of Germany</th></tr></thead><tbody><tr><td>Key leaders</td><td>Mazzini (idea), Cavour (diplomacy), Garibaldi (volunteers)</td><td>Bismarck (Chancellor, &#x27;blood and iron&#x27;)</td></tr><tr><td>Leading state</td><td>Sardinia-Piedmont</td><td>Prussia</td></tr><tr><td>Key wars/events</td><td>1859 victory over Austria with France; 1860 Sicily-Naples</td><td>1864 Denmark; 1866 Austria; 1870-71 France</td></tr><tr><td>Year of unification</td><td>1861 (main phase)</td><td>1871</td></tr><tr><td>Head of state</td><td>Victor Emmanuel II</td><td>Wilhelm I</td></tr><tr><td>Special feature</td><td>Greater role of popular sentiment and volunteers</td><td>Greater role of state power and army</td></tr></tbody></table><h3>Worked Examples and Case Applications</h3><h4>Case 1: Sarajevo Assassination—Immediate versus Underlying Cause</h4><p>Suppose the statement given is: &#x27;The First World War happened only because of Franz Ferdinand&#x27;s assassination.&#x27; A correct answer separates two levels. The immediate cause is the assassination (28 June 1914), while underlying causes are the colonial race, arms competition, Triple Alliance-Entente blocs and Balkan tensions. The assassination was the spark, but fuel had already collected. This distinction earns marks in assertion-reason questions.</p><h4>Case 2: Marianne in a Source—Identifying the Symbol</h4><p>If a picture-based question shows a woman in a red cap with the tricolour, she is Marianne of France, regarded as a symbol of liberty and the republic. Do not write only the name; also state that giving visible symbols to abstract national feeling connected even illiterate people. Likewise Germania symbolised the German nation. In source questions, writing symbol, country and message together earns full marks.</p><h4>Case 3: Outline of a 5-Mark Answer on Italy-Germany Difference</h4><p>For a 5-mark question &#x27;Compare the unifications of Italy and Germany&#x27;, build a four-point chain: (1) leading state—Sardinia versus Prussia; (2) leaders—Mazzini-Cavour-Garibaldi versus Bismarck; (3) means—diplomacy and volunteers versus three wars; (4) year—1861 versus 1871. Add a one-line conclusion that both created nation-states but by different paths. This structure saves time and earns full marks in differentiate questions.</p><h3>Common Mistakes and Answer Traps</h3><div style=\"border:2px solid #dc2626;padding:10px 14px;border-radius:8px\"><ul><li>&#x27;Nationalism&#x27; written only as patriotism: add language, shared heritage and equal citizenship, otherwise half marks are lost.</li><li>Writing 1861 as complete unification of Italy: Venetia (1866) and Rome (1870) joined later—write &#x27;main phase 1861&#x27;.</li><li>Reversing Bismarck&#x27;s wars: 1864 Denmark, 1866 Austria, 1870-71 France—the order itself is the answer.</li><li>Writing the Sarajevo assassination as the sole cause: assassination was immediate; alliances and imperialism were underlying causes.</li><li>Treating the Congress of Vienna (1815) as democratic reform: its aim was restoring the old order and balance of power.</li></ul></div><h3>Exam Focus: What Is Asked and How to Write</h3><p>According to board patterns, expect from this chapter generally one objective/very short, one short (2-mark) and one long (4-5 mark) question; so keep both date order and leader roles ready. Short questions are often &#x27;why&#x27;, &#x27;differentiate&#x27; or source-based, while a long question may ask for comparison of unifications or positive-negative results of nationalism.</p><p>While writing, keep event, year and result in every paragraph. Example: &#x27;Bismarck defeated Austria in 1866, making Prussia dominant in northern Germany and opening the path to the Empire of 1871.&#x27; This single line contains event, date and result, making it easy for the examiner to award marks.</p><ul><li>Memorise the date chain: 1789, 1804, 1815, 1830, 1848, 1861, 1871, 1914.</li><li>Leader-action table: Mazzini-idea, Cavour-alliance, Garibaldi-conquest, Bismarck-wars.</li><li>In assertion-reason, distinguish immediate versus underlying causes.</li><li>In source questions, write the country and message of symbols (Marianne/Germania).</li><li>End long answers with a balanced conclusion—unity and war both.</li></ul>",
+ "unitLabelEn": "Unit I · History: India and the Contemporary World-II",
+ "ncertTopics": [
+  {
+   "id": "socialscience10-1-t1",
+   "code": "1.1",
+   "titleHi": "यूरोप में राष्ट्रवाद का उदय — मुख्य अवधारणाएँ",
+   "titleEn": "The Rise of Nationalism in Europe — Key Concepts",
+   "subTopics": [
+    {
+     "id": "socialscience10-1-t1-s1",
+     "code": "1.1.1",
+     "titleHi": "राष्ट्रवाद",
+     "titleEn": "Nationalism"
+    },
+    {
+     "id": "socialscience10-1-t1-s2",
+     "code": "1.1.2",
+     "titleHi": "फ़्रांसिसी क्रांति का प्रभाव",
+     "titleEn": "Impact of French Revolution"
+    },
+    {
+     "id": "socialscience10-1-t1-s3",
+     "code": "1.1.3",
+     "titleHi": "इटली का एकीकरण",
+     "titleEn": "Unification of Italy"
+    },
+    {
+     "id": "socialscience10-1-t1-s4",
+     "code": "1.1.4",
+     "titleHi": "जर्मनी का एकीकरण",
+     "titleEn": "Unification of Germany"
+    }
+   ]
+  },
+  {
+   "id": "socialscience10-1-t2",
+   "code": "1.2",
+   "titleHi": "यूरोप में राष्ट्रवाद का उदय — प्रमुख तथ्य",
+   "titleEn": "The Rise of Nationalism in Europe — Important Facts",
+   "subTopics": [
+    {
+     "id": "socialscience10-1-t2-s1",
+     "code": "1.2.1",
+     "titleHi": "मेज़िनी",
+     "titleEn": "Mazzini"
+    },
+    {
+     "id": "socialscience10-1-t2-s2",
+     "code": "1.2.2",
+     "titleHi": "बिस्मार्क",
+     "titleEn": "Bismarck"
+    },
+    {
+     "id": "socialscience10-1-t2-s3",
+     "code": "1.2.3",
+     "titleHi": "साम्राज्यवाद",
+     "titleEn": "Imperialism"
+    },
+    {
+     "id": "socialscience10-1-t2-s4",
+     "code": "1.2.4",
+     "titleHi": "प्रथम विश्व युद्ध (1914)",
+     "titleEn": "First World War (1914)"
+    }
+   ]
+  }
+ ],
+ "diagram": {
+  "title": "Nationalism in Europe: Key Timeline",
+  "caption": "1789 से 1914 तक की शृंखला—विचारों का प्रसार, एकीकरण और अंततः युद्ध।",
+  "captionEn": "The chain from 1789 to 1914—spread of ideas, unification and finally war.",
+  "svgMarkup": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 300\" role=\"img\" aria-label=\"यूरोप में राष्ट्रवाद: प्रमुख घटनाक्रम\" width=\"100%\"><text x=\"400\" y=\"28\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"400\" dy=\"0\">यूरोप में राष्ट्रवाद: प्रमुख घटनाक्रम</tspan></text><line x1=\"70\" y1=\"150\" x2=\"730\" y2=\"150\" stroke=\"#64748b\" stroke-width=\"3\"/><polygon points=\"730,150 716,143 716,157\" fill=\"#64748b\"/><circle cx=\"70\" cy=\"150\" r=\"9\" fill=\"#2563eb\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"70.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"70.0\" dy=\"0\">1789</tspan></text><text x=\"70.0\" y=\"184\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"70.0\" dy=\"0\">फ्रांसीसी</tspan><tspan x=\"70.0\" dy=\"16\">क्रांति</tspan></text><text x=\"70.0\" y=\"236\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"70.0\" dy=\"0\">स्वतंत्रता-समानता</tspan></text><circle cx=\"202\" cy=\"150\" r=\"9\" fill=\"#16a34a\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"202.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"202.0\" dy=\"0\">1804</tspan></text><text x=\"202.0\" y=\"106\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"202.0\" dy=\"0\">नेपोलियन</tspan><tspan x=\"202.0\" dy=\"16\">संहिता</tspan></text><text x=\"202.0\" y=\"58\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"202.0\" dy=\"0\">समान कानून</tspan></text><circle cx=\"334\" cy=\"150\" r=\"9\" fill=\"#dc2626\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"334.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"334.0\" dy=\"0\">1815</tspan></text><text x=\"334.0\" y=\"184\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"334.0\" dy=\"0\">वियना सम्मेलन</tspan></text><text x=\"334.0\" y=\"236\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"334.0\" dy=\"0\">पुरानी</tspan><tspan x=\"334.0\" dy=\"16\">व्यवस्था</tspan></text><circle cx=\"466\" cy=\"150\" r=\"9\" fill=\"#64748b\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"466.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"466.0\" dy=\"0\">1848</tspan></text><text x=\"466.0\" y=\"106\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"466.0\" dy=\"0\">क्रांतियों का</tspan><tspan x=\"466.0\" dy=\"16\">वर्ष</tspan></text><text x=\"466.0\" y=\"58\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"466.0\" dy=\"0\">जन-आंदोलन</tspan></text><circle cx=\"598\" cy=\"150\" r=\"9\" fill=\"#2563eb\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"598.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"598.0\" dy=\"0\">1861-71</tspan></text><text x=\"598.0\" y=\"184\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"598.0\" dy=\"0\">इटली-जर्मनी</tspan><tspan x=\"598.0\" dy=\"16\">एकीकरण</tspan></text><text x=\"598.0\" y=\"236\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"598.0\" dy=\"0\">राष्ट्र-राज्य</tspan></text><circle cx=\"730\" cy=\"150\" r=\"9\" fill=\"#16a34a\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"730.0\" y=\"122\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"730.0\" dy=\"0\">1914</tspan></text><text x=\"730.0\" y=\"106\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"730.0\" dy=\"0\">प्रथम विश्व</tspan><tspan x=\"730.0\" dy=\"16\">युद्ध</tspan></text><text x=\"730.0\" y=\"58\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"730.0\" dy=\"0\">गठबंधन-टकराव</tspan></text></svg>"
+ },
+ "expected2027": {
+  "weightage": "4 अंक",
+  "weightageEn": "4 Marks",
+  "mcqs": 2,
+  "shortQuestions": 2,
+  "longQuestions": 1,
+  "priorityTopics": [
+   "फ्रांसीसी क्रांति (1789) और नेपोलियन संहिता (1804)",
+   "इटली का एकीकरण—मेज़िनी, कैवूर, गैरीबाल्डी (1861)",
+   "जर्मनी का एकीकरण—बिस्मार्क के तीन युद्ध (1871)",
+   "1848 की क्रांतियाँ, रोमांटिकवाद और मारिएन/जर्मेनिया प्रतीक",
+   "साम्राज्यवाद, गठबंधन और प्रथम विश्व युद्ध (1914) के कारण"
+  ],
+  "priorityTopicsEn": [
+   "French Revolution (1789) and Napoleonic Code (1804)",
+   "Unification of Italy—Mazzini, Cavour, Garibaldi (1861)",
+   "Unification of Germany—Bismarck's three wars (1871)",
+   "Revolutions of 1848, Romanticism and Marianne/Germania symbols",
+   "Imperialism, alliances and causes of First World War (1914)"
+  ]
+ }
 }

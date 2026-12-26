@@ -2853,7 +2853,7 @@
       "answerPoints": [
         "वक्र परिचय: विभिन्न नाभिकों की प्रति न्यूक्लिऑन औसत बंधन ऊर्जा ($\\text{BE}/A$) तथा द्रव्यमान संख्या ($A$) के बीच खींचा गया ग्राफ बंधन ऊर्जा वक्र कहलाता है। प्रत्येक नाभिक हेतु यह धनात्मक होता है।",
         "अधिकतम स्थायित्व: $A = 50$ से $A = 80$ के बीच वक्र समतल अधिकतम ($\\approx 8.5\\text{ MeV}$) होता है, जो सर्वाधिक स्थायी नाभिक दर्शाता है।",
-        "$A < 50$ तथा $A > 80$ के लिए $\\text{BE}/A$ घटती है जिससे स्थायित्व कम होता है; $A = 4, 12, 16$ पर तीक्ष्ण चोटियाँ विशेष स्थायित्व दर्शाती हैं।",
+        "$A < 50$ तथा $A > 80$ के लिए $\\(\\text{BE}/A\\)$ घटती है जिससे स्थायित्व कम होता है; $A = 4, 12, 16$ पर तीक्ष्ण चोटियाँ विशेष स्थायित्व दर्शाती हैं।",
         "नाभिकीय विखण्डन: जब एक भारी नाभिक ($A > 200$, जैसे $^{235}\\text{U}$) दो हल्के नाभिकों में टूटता है, तो $\\text{BE}/A$ बढ़ जाती है और अपार ऊर्जा मुक्त होती है।",
         "नाभिकीय संलयन: जब दो हल्के नाभिक ($A < 20$, जैसे $^2\\text{H}$) मिलकर भारी नाभिक ($^4\\text{He}$) बनाते हैं, तो $\\text{BE}/A$ बढ़ जाती है और ऊर्जा मुक्त होती है।"
       ],
@@ -2861,7 +2861,7 @@
       "answerPointsEn": [
         "Curve overview: Graph of average binding energy per nucleon ($\\text{BE}/A$) vs mass number ($A$). It is positive for all nuclei.",
         "Maximum stability: Broad flat maximum ($\\approx 8.5\\text{ MeV}$) between $A = 50$ and $A = 80$ indicates the most stable nuclei.",
-        "For $A < 50$ and $A > 80$, $\\text{BE}/A$ decreases; sharp peaks at $A = 4, 12, 16$ indicate extra stability.",
+        "For $A < 50$ and $A > 80$, $\\(\\text{BE}/A\\)$ decreases; sharp peaks at $A = 4, 12, 16$ indicate extra stability.",
         "Nuclear fission: Splitting a heavy nucleus ($^{235}\\text{U}$) into lighter fragments increases $\\text{BE}/A$, releasing large energy.",
         "Nuclear fusion: Combining very light nuclei ($^2\\text{H}$) into a heavier nucleus ($^4\\text{He}$) increases $\\text{BE}/A$, releasing enormous energy."
       ],
@@ -2925,7 +2925,7 @@
       "answerPoints": [
         "प्रति न्यूक्लिऑन बंधन ऊर्जा ($\\text{BE}/A$) व द्रव्यमान संख्या ($A$) का ग्राफ बंधन ऊर्जा वक्र कहलाता है; यह सभी नाभिकों के लिए धनात्मक है।",
         "$A = 50$ से $80$ के बीच समतल अधिकतम ($\\approx 8.5\\text{ MeV}$) होने से ये नाभिक सर्वाधिक स्थायी हैं।",
-        "$A < 50$ और $A > 80$ पर $\\text{BE}/A$ घटती है; $A = 4, 12, 16$ पर विशेष स्थायित्व की चोटियाँ मिलती हैं।",
+        "$A < 50$ और $A > 80$ पर $\\(\\text{BE}/A\\)$ घटती है; $A = 4, 12, 16$ पर विशेष स्थायित्व की चोटियाँ मिलती हैं।",
         "विखण्डन: भारी नाभिक ($^{235}\\text{U}$) के दो हल्के नाभिकों में टूटने पर $\\text{BE}/A$ बढ़ती है व ऊर्जा मुक्त होती है।",
         "संलयन: दो हल्के नाभिकों ($^2\\text{H}$) के मिलकर भारी नाभिक ($^4\\text{He}$) बनाने पर $\\text{BE}/A$ बढ़ती है व अपार ऊर्जा मुक्त होती है।"
       ],

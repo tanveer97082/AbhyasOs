@@ -1,1025 +1,1107 @@
 {
-  "id": 18,
-  "unitId": "sst10-u4",
-  "unitLabel": "इकाई IV · अर्थशास्त्र: आर्थिक विकास की समझ",
-  "titleHindi": "विकास",
-  "titleEnglish": "Development",
-  "bsebMarksRange": "4 अंक",
-  "overview": "इस अध्याय में विकास का अर्थ, विभिन्न लोगों की विकास संबंधी आकांक्षाएँ और राष्ट्रीय आय के मापन का वर्णन है। प्रति व्यक्ति आय और मानव विकास सूचकांक समझाए गए हैं।",
-  "overviewEn": "This chapter describes the meaning of development, developmental goals of different people and measurement of national income. Per capita income and Human Development Index are explained.",
-  "keyPointGroups": [
-    {
-      "heading": "1. विकास — मुख्य अवधारणाएँ",
-      "points": [
-        "विकास: जीवन में सुधार और प्रगति की प्रक्रिया जिसमें आय, सुविधाएँ और स्वतंत्रताएँ बढ़ती हैं।",
-        "प्रति व्यक्ति आय: राष्ट्रीय आय को कुल जनसंख्या से भाग देकर प्राप्त औसत आय।",
-        "सकल घरेलू उत्पाद (GDP): देश के भीतर एक वर्ष में उत्पादित सभी अंतिम वस्तुओं और सेवाओं का कुल मूल्य।",
-        "राष्ट्रीय आय: देश के सभी नागरिकों द्वारा एक वर्ष में अर्जित कुल आय।"
-      ]
-    },
-    {
-      "heading": "2. विकास — प्रमुख तथ्य",
-      "points": [
-        "मानव विकास सूचकांक: शिक्षा, स्वास्थ्य और आय के आधार पर मानव विकास का संयुक्त मापक।",
-        "धारणीय विकास: वह विकास जो वर्तमान आवश्यकताओं को भविष्य की क्षमता से समझौता किए बिना पूरा करे।",
-        "औसत आय: कुल आय को जनसंख्या से भाग देने पर प्राप्त आय जो देशों की तुलना में प्रयुक्त होती है।",
-        "असमानताओं का मापन: आय वितरण में असमानता को मापने के लिए गिनी गुणांक जैसे मापक प्रयुक्त होते हैं।"
-      ]
-    },
-    {
-      "heading": "3. विकास की माप एवं सीमाएँ",
-      "points": [
-        "प्रति व्यक्ति आय = राष्ट्रीय आय ÷ जनसंख्या; यह देशों की आय-तुलना का सामान्य मापक है।",
-        "प्रति व्यक्ति आय आय के वितरण की असमानता नहीं दिखाती।",
-        "HDI तीन आयामों पर आधारित है: स्वास्थ्य (जीवन प्रत्याशा), शिक्षा तथा जीवन-स्तर (आय)।",
-        "जीवन-प्रत्याशा सूचकांक = (वास्तविक आयु − 20) ÷ (85 − 20)।",
-        "धारणीय विकास भावी पीढ़ियों की क्षमता की रक्षा करता है।",
-        "विकास के लक्ष्य व्यक्ति-दर-व्यक्ति भिन्न होते हैं और आपस में टकरा सकते हैं।"
-      ]
-    }
-  ],
-  "keyPointGroupsEn": [
-    {
-      "heading": "1. Development — Key Concepts",
-      "points": [
-        "Development: The process of improvement and progress in life increasing income, facilities and freedoms.",
-        "Per Capita Income: The average income obtained by dividing national income by total population.",
-        "Gross Domestic Product (GDP): The total value of all final goods and services produced within the country in a year.",
-        "National Income: The total income earned by all citizens of the country in a year."
-      ]
-    },
-    {
-      "heading": "2. Development — Important Facts",
-      "points": [
-        "Human Development Index (HDI): The combined measure of human development based on education, health and income.",
-        "Sustainable Development: Development meeting present needs without compromising future capability.",
-        "Average Income: Income obtained by dividing total income by population used for comparing countries.",
-        "Measurement of Inequalities: Measures like Gini coefficient are used to measure inequality in income distribution."
-      ]
-    },
-    {
-      "heading": "3. Measuring Development and Its Limits",
-      "points": [
-        "Per capita income = national income ÷ population; it is the usual measure for comparing countries.",
-        "Per capita income hides inequality in the distribution of income.",
-        "HDI rests on three dimensions: health (life expectancy), education and standard of living (income).",
-        "Life-expectancy index = (actual age − 20) ÷ (85 − 20).",
-        "Sustainable development protects the capacity of future generations.",
-        "Development goals differ from person to person and may clash."
-      ]
-    }
-  ],
-  "definitions": [
-    {
-      "term": "विकास",
-      "englishTerm": "Development",
-      "definition": "जीवन में सुधार और प्रगति की प्रक्रिया जिसमें आय, सुविधाएँ और स्वतंत्रताएँ बढ़ती हैं।"
-    },
-    {
-      "term": "प्रति व्यक्ति आय",
-      "englishTerm": "Per Capita Income",
-      "definition": "राष्ट्रीय आय को कुल जनसंख्या से भाग देकर प्राप्त औसत आय।"
-    },
-    {
-      "term": "सकल घरेलू उत्पाद (GDP)",
-      "englishTerm": "Gross Domestic Product (GDP)",
-      "definition": "देश के भीतर एक वर्ष में उत्पादित सभी अंतिम वस्तुओं और सेवाओं का कुल मूल्य।"
-    },
-    {
-      "term": "राष्ट्रीय आय",
-      "englishTerm": "National Income",
-      "definition": "देश के सभी नागरिकों द्वारा एक वर्ष में अर्जित कुल आय।"
-    }
-  ],
-  "table": {
-    "title": "विकास — मुख्य पद एवं परिभाषाएँ",
-    "headers": [
-      "पद (Term)",
-      "परिभाषा (Definition)"
-    ],
-    "rows": [
-      [
-        "विकास",
-        "जीवन में सुधार और प्रगति की प्रक्रिया जिसमें आय, सुविधाएँ और स्वतंत्रताएँ बढ़ती हैं।"
-      ],
-      [
-        "प्रति व्यक्ति आय",
-        "राष्ट्रीय आय को कुल जनसंख्या से भाग देकर प्राप्त औसत आय।"
-      ],
-      [
-        "सकल घरेलू उत्पाद (GDP)",
-        "देश के भीतर एक वर्ष में उत्पादित सभी अंतिम वस्तुओं और सेवाओं का कुल मूल्य।"
-      ],
-      [
-        "राष्ट्रीय आय",
-        "देश के सभी नागरिकों द्वारा एक वर्ष में अर्जित कुल आय।"
-      ],
-      [
-        "मानव विकास सूचकांक",
-        "शिक्षा, स्वास्थ्य और आय के आधार पर मानव विकास का संयुक्त मापक।"
-      ],
-      [
-        "धारणीय विकास",
-        "वह विकास जो वर्तमान आवश्यकताओं को भविष्य की क्षमता से समझौता किए बिना पूरा करे।"
-      ],
-      [
-        "औसत आय",
-        "कुल आय को जनसंख्या से भाग देने पर प्राप्त आय जो देशों की तुलना में प्रयुक्त होती है।"
-      ],
-      [
-        "असमानताओं का मापन",
-        "आय वितरण में असमानता को मापने के लिए गिनी गुणांक जैसे मापक प्रयुक्त होते हैं।"
-      ]
-    ]
+ "id": 18,
+ "unitId": "sst10-u4",
+ "unitLabel": "इकाई IV · अर्थशास्त्र: आर्थिक विकास की समझ",
+ "titleHindi": "विकास",
+ "titleEnglish": "Development",
+ "bsebMarksRange": "4 अंक",
+ "overview": "इस अध्याय में विकास का अर्थ, विभिन्न लोगों की विकास संबंधी आकांक्षाएँ और राष्ट्रीय आय के मापन का वर्णन है। प्रति व्यक्ति आय और मानव विकास सूचकांक समझाए गए हैं।",
+ "overviewEn": "This chapter describes the meaning of development, developmental goals of different people and measurement of national income. Per capita income and Human Development Index are explained.",
+ "keyPointGroups": [
+  {
+   "heading": "1. विकास — मुख्य अवधारणाएँ",
+   "points": [
+    "विकास: जीवन में सुधार और प्रगति की प्रक्रिया जिसमें आय, सुविधाएँ और स्वतंत्रताएँ बढ़ती हैं।",
+    "प्रति व्यक्ति आय: राष्ट्रीय आय को कुल जनसंख्या से भाग देकर प्राप्त औसत आय।",
+    "सकल घरेलू उत्पाद (GDP): देश के भीतर एक वर्ष में उत्पादित सभी अंतिम वस्तुओं और सेवाओं का कुल मूल्य।",
+    "राष्ट्रीय आय: देश के सभी नागरिकों द्वारा एक वर्ष में अर्जित कुल आय।"
+   ]
   },
-  "tableEn": {
-    "title": "Development — Key Terms & Definitions",
-    "headers": [
-      "Term",
-      "Definition"
-    ],
-    "rows": [
-      [
-        "Development",
-        "The process of improvement and progress in life increasing income, facilities and freedoms."
-      ],
-      [
-        "Per Capita Income",
-        "The average income obtained by dividing national income by total population."
-      ],
-      [
-        "Gross Domestic Product (GDP)",
-        "The total value of all final goods and services produced within the country in a year."
-      ],
-      [
-        "National Income",
-        "The total income earned by all citizens of the country in a year."
-      ],
-      [
-        "Human Development Index (HDI)",
-        "The combined measure of human development based on education, health and income."
-      ],
-      [
-        "Sustainable Development",
-        "Development meeting present needs without compromising future capability."
-      ],
-      [
-        "Average Income",
-        "Income obtained by dividing total income by population used for comparing countries."
-      ],
-      [
-        "Measurement of Inequalities",
-        "Measures like Gini coefficient are used to measure inequality in income distribution."
-      ]
-    ]
+  {
+   "heading": "2. विकास — प्रमुख तथ्य",
+   "points": [
+    "मानव विकास सूचकांक: शिक्षा, स्वास्थ्य और आय के आधार पर मानव विकास का संयुक्त मापक।",
+    "धारणीय विकास: वह विकास जो वर्तमान आवश्यकताओं को भविष्य की क्षमता से समझौता किए बिना पूरा करे।",
+    "औसत आय: कुल आय को जनसंख्या से भाग देने पर प्राप्त आय जो देशों की तुलना में प्रयुक्त होती है।",
+    "असमानताओं का मापन: आय वितरण में असमानता को मापने के लिए गिनी गुणांक जैसे मापक प्रयुक्त होते हैं।"
+   ]
   },
-  "importantFacts": [
-    "जीवन में सुधार और प्रगति की प्रक्रिया जिसमें आय, सुविधाएँ और स्वतंत्रताएँ बढ़ती हैं।",
-    "राष्ट्रीय आय को कुल जनसंख्या से भाग देकर प्राप्त औसत आय।",
-    "देश के भीतर एक वर्ष में उत्पादित सभी अंतिम वस्तुओं और सेवाओं का कुल मूल्य।",
-    "देश के सभी नागरिकों द्वारा एक वर्ष में अर्जित कुल आय।",
-    "शिक्षा, स्वास्थ्य और आय के आधार पर मानव विकास का संयुक्त मापक।",
-    "वह विकास जो वर्तमान आवश्यकताओं को भविष्य की क्षमता से समझौता किए बिना पूरा करे।",
-    "कुल आय को जनसंख्या से भाग देने पर प्राप्त आय जो देशों की तुलना में प्रयुक्त होती है।",
-    "आय वितरण में असमानता को मापने के लिए गिनी गुणांक जैसे मापक प्रयुक्त होते हैं।",
-    "प्रति व्यक्ति आय केवल औसत है, इसलिए यह धनी और निर्धन के बीच के अंतर को छिपा देती है।",
-    "HDI का विकास 1990 में महबूब उल हक तथा अमर्त्य सेन के विचारों की पृष्ठभूमि में UNDP द्वारा किया गया।",
-    "भूजल का अति-दोहन धारणीय विकास के लिए एक प्रमुख चिंता है।"
-  ],
-  "importantFactsEn": [
-    "The process of improvement and progress in life increasing income, facilities and freedoms.",
-    "The average income obtained by dividing national income by total population.",
-    "The total value of all final goods and services produced within the country in a year.",
-    "The total income earned by all citizens of the country in a year.",
-    "The combined measure of human development based on education, health and income.",
-    "Development meeting present needs without compromising future capability.",
-    "Income obtained by dividing total income by population used for comparing countries.",
-    "Measures like Gini coefficient are used to measure inequality in income distribution.",
-    "Per capita income is only an average, so it hides the gap between rich and poor.",
-    "HDI was developed by UNDP in 1990 against the background of ideas of Mahbub ul Haq and Amartya Sen.",
-    "Over-extraction of groundwater is a major concern for sustainable development."
-  ],
-  "mcqs": [
-    {
-      "id": "socialscience10-ch18-m1",
-      "chapterId": 18,
-      "chapterTitle": "अध्याय 18",
-      "chapterTitleEn": "Chapter 18",
-      "topicId": "socialscience10-18-t1",
-      "subTopicId": "socialscience10-18-t1-s2",
-      "topicCode": "18.1",
-      "layer": 2,
-      "difficulty": "easy",
-      "source": "ncert",
-      "year": "NCERT",
-      "questionType": "mcq",
-      "question": "सामान्यतः किसी देश का विकास किस आधार पर निर्धारित किया जा सकता है?",
-      "questionEn": "Development of a country can generally be determined by:",
-      "options": [
-        "उसकी प्रति व्यक्ति आय, औसत साक्षरता स्तर तथा लोगों की स्वास्थ्य स्थिति से",
-        "केवल प्रति व्यक्ति आय से",
-        "केवल क्षेत्रफल के आकार से",
-        "केवल जनसंख्या के आकार से"
-      ],
-      "optionsEn": [
-        "Its per capita income, average literacy level and health status of its people",
-        "Its per capita income alone",
-        "Its geographical area alone",
-        "Its total population size alone"
-      ],
-      "correctIndex": 0,
-      "explanation": "किसी देश का समग्र विकास केवल आय से नहीं बल्कि प्रति व्यक्ति आय, औसत साक्षरता स्तर (शिक्षा) और स्वास्थ्य स्थिति (जीवन प्रत्याशा) से मापा जाता है।",
-      "explanationEn": "Overall development of a country is determined by per capita income, average literacy level and health status of its people."
-    },
-    {
-      "id": "socialscience10-ch18-m2",
-      "chapterId": 18,
-      "chapterTitle": "अध्याय 18",
-      "chapterTitleEn": "Chapter 18",
-      "topicId": "socialscience10-18-t2",
-      "subTopicId": "socialscience10-18-t2-s1",
-      "topicCode": "18.2",
-      "layer": 2,
-      "difficulty": "easy",
-      "source": "ncert",
-      "year": "NCERT",
-      "questionType": "mcq",
-      "question": "निम्नलिखित पड़ोसी देशों में से मानव विकास (HDI) के लिहाज से किस देश की स्थिति भारत से बेहतर रही है?",
-      "questionEn": "Which of the following neighbouring countries has better performance in terms of human development (HDI) than India?",
-      "options": [
-        "बांग्लादेश",
-        "श्रीलंका",
-        "नेपाल",
-        "पाकिस्तान"
-      ],
-      "optionsEn": [
-        "Bangladesh",
-        "Sri Lanka",
-        "Nepal",
-        "Pakistan"
-      ],
-      "correctIndex": 1,
-      "explanation": "एनसीईआरटी की मानव विकास रिपोर्ट तालिका के अनुसार श्रीलंका (जीवन प्रत्याशा, स्कूली वर्ष व प्रति व्यक्ति GNI में) भारत से आगे है।",
-      "explanationEn": "As shown in NCERT's Human Development Report data, Sri Lanka ranks ahead of India on key HDI indicators."
-    },
-    {
-      "id": "socialscience10-ch18-m3",
-      "chapterId": 18,
-      "chapterTitle": "अध्याय 18",
-      "chapterTitleEn": "Chapter 18",
-      "topicId": "socialscience10-18-t1",
-      "subTopicId": "socialscience10-18-t1-s2",
-      "topicCode": "18.1",
-      "layer": 2,
-      "difficulty": "easy",
-      "source": "ncert",
-      "year": "NCERT",
-      "questionType": "mcq",
-      "question": "विश्व बैंक अपनी \"विश्व विकास रिपोर्ट\" में विभिन्न देशों का वर्गीकरण करने के लिए मुख्यतः किस मापदंड का उपयोग करता है?",
-      "questionEn": "What is the main criterion used by the World Bank in classifying different countries in its World Development Report?",
-      "options": [
-        "साक्षरता दर",
-        "शिशु मृत्यु दर",
-        "प्रति व्यक्ति आय (औसत आय)",
-        "भूमि क्षेत्रफल"
-      ],
-      "optionsEn": [
-        "Literacy rate",
-        "Infant mortality rate",
-        "Per Capita Income (Average income)",
-        "Land area"
-      ],
-      "correctIndex": 2,
-      "explanation": "विश्व बैंक विभिन्न देशों का वर्गीकरण करने के लिए देश की कुल आय को जनसंख्या से भाग देकर प्राप्त \"प्रति व्यक्ति आय\" का उपयोग करता है।",
-      "explanationEn": "The World Bank uses Per Capita Income (total income divided by total population) as the main criterion for classifying countries."
-    },
-    {
-      "id": "socialscience10-ch18-m4",
-      "chapterId": 18,
-      "chapterTitle": "अध्याय 18",
-      "chapterTitleEn": "Chapter 18",
-      "topicId": "socialscience10-18-t2",
-      "subTopicId": "socialscience10-18-t2-s4",
-      "topicCode": "18.2",
-      "layer": 2,
-      "difficulty": "easy",
-      "source": "ncert",
-      "year": "NCERT",
-      "questionType": "mcq",
-      "question": "किसी वर्ष में पैदा हुए 1,000 जीवित बच्चों में से एक वर्ष की आयु से पहले मर जाने वाले बच्चों के अनुपात को क्या कहा जाता है?",
-      "questionEn": "What is the number of children who die before the age of one year as a proportion of 1,000 live children born in that particular year called?",
-      "options": [
-        "निवल उपस्थिति अनुपात",
-        "साक्षरता दर",
-        "शरीर द्रव्यमान सूचकांक",
-        "शिशु मृत्यु दर (IMR)"
-      ],
-      "optionsEn": [
-        "Net Attendance Ratio",
-        "Literacy Rate",
-        "Body Mass Index",
-        "Infant Mortality Rate (IMR)"
-      ],
-      "correctIndex": 3,
-      "explanation": "एक वर्ष से कम आयु में प्रति 1,000 जीवित जन्मों पर होने वाली शिशु मृत्यु की संख्या को \"शिशु मृत्यु दर\" (Infant Mortality Rate) कहते हैं।",
-      "explanationEn": "Infant Mortality Rate (IMR) indicates the number of children dying before age one per 1,000 live births in that year."
-    },
-    {
-      "id": "socialscience10-ch18-m5",
-      "chapterId": 18,
-      "chapterTitle": "अध्याय 18",
-      "chapterTitleEn": "Chapter 18",
-      "topicId": "socialscience10-18-t2",
-      "subTopicId": "socialscience10-18-t2-s1",
-      "topicCode": "18.2",
-      "layer": 2,
-      "difficulty": "vvi",
-      "source": "vvi",
-      "year": "Board Practice",
-      "questionType": "mcq",
-      "question": "केरल में शिशु मृत्यु दर (IMR) हरियाणा की तुलना में बहुत कम होने का प्रमुख कारण क्या है?",
-      "questionEn": "Why does Kerala have a much lower Infant Mortality Rate (IMR) than Haryana?",
-      "options": [
-        "यहाँ स्वास्थ्य और शिक्षा की बुनियादी सुविधाओं की पर्याप्त व्यवस्था है",
-        "केरल की प्रति व्यक्ति आय हरियाणा से दोगुनी है",
-        "केरल में कोई अस्पताल नहीं है",
-        "केरल में केवल भारी उद्योग हैं"
-      ],
-      "optionsEn": [
-        "Because it has adequate provision of basic health and educational facilities",
-        "Because Kerala's per capita income is double that of Haryana",
-        "Because Kerala has no hospitals",
-        "Because Kerala relies solely on heavy industries"
-      ],
-      "correctIndex": 0,
-      "explanation": "केरल में शिशु मृत्यु दर कम होने का कारण वहाँ स्वास्थ्य व शिक्षा की बुनियादी सार्वजनिक सुविधाओं तथा PDS का बेहतर होना है।",
-      "explanationEn": "Kerala has a low IMR because it provides adequate basic health, educational facilities and an effective PDS."
-    },
-    {
-      "id": "socialscience10-ch18-m6",
-      "chapterId": 18,
-      "chapterTitle": "अध्याय 18",
-      "chapterTitleEn": "Chapter 18",
-      "topicId": "socialscience10-18-t2",
-      "subTopicId": "socialscience10-18-t2-s4",
-      "topicCode": "18.2",
-      "layer": 2,
-      "difficulty": "medium",
-      "source": "ncert",
-      "year": "NCERT Exemplar",
-      "questionType": "mcq",
-      "question": "वयस्कों के पोषण स्तर को जाँचने के लिए \"शरीर द्रव्यमान सूचकांक\" (BMI) की गणना का सही सूत्र क्या है?",
-      "questionEn": "What is the correct formula to compute Body Mass Index (BMI) for assessing adult nutrition?",
-      "options": [
-        "ऊँचाई (मीटर) ÷ भार (किग्रा)",
-        "भार (किग्रा) ÷ [ऊँचाई (मीटर)]²",
-        "भार (ग्राम) × ऊँचाई (सेमी)",
-        "[भार (किग्रा)]² ÷ ऊँचाई (मीटर)"
-      ],
-      "optionsEn": [
-        "Height (m) ÷ Weight (kg)",
-        "Weight (kg) ÷ [Height (m)]²",
-        "Weight (g) × Height (cm)",
-        "[Weight (kg)]² ÷ Height (m)"
-      ],
-      "correctIndex": 1,
-      "explanation": "व्यक्ति के किलोग्राम में भार को मीटर में नापी गई ऊँचाई के वर्ग से भाग देने पर BMI प्राप्त होता है (<18.5 अल्पपोषित; >25 अधिक भार)।",
-      "explanationEn": "BMI is calculated by dividing weight in kg by the square of height in metres (<18.5 = undernourished; >25 = overweight)."
-    },
-    {
-      "id": "socialscience10-ch18-m7",
-      "chapterId": 18,
-      "chapterTitle": "अध्याय 18",
-      "chapterTitleEn": "Chapter 18",
-      "topicId": "socialscience10-18-t2",
-      "subTopicId": "socialscience10-18-t2-s1",
-      "topicCode": "18.2",
-      "layer": 2,
-      "difficulty": "medium",
-      "source": "practice",
-      "year": "Board Practice",
-      "questionType": "mcq",
-      "question": "संयुक्त राष्ट्र विकास कार्यक्रम (UNDP) की मानव विकास रिपोर्ट देशों की तुलना किन तीन प्रमुख आधारों पर करती है?",
-      "questionEn": "On which three criteria does the UNDP Human Development Report compare countries?",
-      "options": [
-        "केवल सैन्य शक्ति, क्षेत्रफल और निर्यात",
-        "जनसंख्या, खनिज भंडार और वन क्षेत्र",
-        "लोगों का शैक्षिक स्तर, स्वास्थ्य स्थिति (जीवन प्रत्याशा) और प्रति व्यक्ति आय",
-        "केवल कर संग्रह और औद्योगिक उत्पादन"
-      ],
-      "optionsEn": [
-        "Military strength, area and exports alone",
-        "Population, mineral reserves and forest cover",
-        "Educational levels of the people, their health status and per capita income",
-        "Tax revenue and industrial output alone"
-      ],
-      "correctIndex": 2,
-      "explanation": "UNDP द्वारा प्रकाशित मानव विकास रिपोर्ट देशों की तुलना शिक्षा, स्वास्थ्य स्थिति (जन्म के समय आयु) व प्रति व्यक्ति आय के आधार पर करती है।",
-      "explanationEn": "The UNDP Human Development Report compares countries based on educational levels, health status and per capita income."
-    },
-    {
-      "id": "socialscience10-ch18-m8",
-      "chapterId": 18,
-      "chapterTitle": "अध्याय 18",
-      "chapterTitleEn": "Chapter 18",
-      "topicId": "socialscience10-18-t2",
-      "subTopicId": "socialscience10-18-t2-s1",
-      "topicCode": "18.2",
-      "layer": 2,
-      "difficulty": "medium",
-      "source": "ncert-exemplar",
-      "year": "NCERT Exemplar",
-      "questionType": "mcq",
-      "question": "एक भूमिहीन ग्रामीण मजदूर की विकास के लिए सबसे संभावित आकांक्षा क्या होगी?",
-      "questionEn": "What is likely to be the most important developmental goal of a landless rural labourer?",
-      "options": [
-        "फसल के लिए न्यूनतम समर्थन मूल्य बढ़ाना",
-        "विदेश में उच्च शिक्षा के लिए छात्रवृत्ति",
-        "बड़ी कारखाना इकाई स्थापित करना",
-        "काम करने के अधिक दिन और बेहतर मजदूरी तथा बच्चों के लिए स्थानीय उत्तम स्कूल"
-      ],
-      "optionsEn": [
-        "Higher support price for farm produce",
-        "Scholarship to study abroad",
-        "Setting up a large factory",
-        "More days of work, better wages and a quality local school for children"
-      ],
-      "correctIndex": 3,
-      "explanation": "भूमिहीन ग्रामीण मजदूर के पास भूमि न होने के कारण उसकी प्राथमिकता अधिक दिन रोजगार, बेहतर मजदूरी व बच्चों की स्थानीय शिक्षा होती है।",
-      "explanationEn": "A landless rural labourer seeks more days of work, better wages and good local schooling for their children."
-    },
-    {
-      "id": "socialscience10-ch18-m9",
-      "chapterId": 18,
-      "chapterTitle": "अध्याय 18",
-      "chapterTitleEn": "Chapter 18",
-      "topicId": "socialscience10-18-t2",
-      "subTopicId": "socialscience10-18-t2-s2",
-      "topicCode": "18.2",
-      "layer": 2,
-      "difficulty": "vvi",
-      "source": "vvi",
-      "year": "Board Practice",
-      "questionType": "mcq",
-      "question": "\"हमने विश्व को अपने पूर्वजों से उत्तराधिकार में प्राप्त नहीं किया है, हमने इसे अपने बच्चों से उधार लिया है\"—यह कथन विकास के किस पहलू पर बल देता है?",
-      "questionEn": "\"We have not inherited the world from our forefathers — we have borrowed it from our children.\" This quote emphasises:",
-      "options": [
-        "विकास की धारणीयता (Sustainability)",
-        "केवल औद्योगीकरण",
-        "जनसंख्या वृद्धि",
-        "अल्पकालीन लाभ"
-      ],
-      "optionsEn": [
-        "Sustainability of development",
-        "Rapid industrialisation alone",
-        "Population growth",
-        "Short-term profit"
-      ],
-      "correctIndex": 0,
-      "explanation": "यह प्रसिद्ध कथन प्राकृतिक संसाधनों के विवेकपूर्ण उपयोग और भावी पीढ़ियों के लिए उन्हें सुरक्षित रखने (धारणीय विकास) पर बल देता है।",
-      "explanationEn": "This quote highlights sustainable development—preserving resources and environment for future generations."
-    },
-    {
-      "id": "socialscience10-ch18-m10",
-      "chapterId": 18,
-      "chapterTitle": "अध्याय 18",
-      "chapterTitleEn": "Chapter 18",
-      "topicId": "socialscience10-18-t1",
-      "subTopicId": "socialscience10-18-t1-s2",
-      "topicCode": "18.1",
-      "layer": 2,
-      "difficulty": "medium",
-      "source": "practice",
-      "year": "Board Practice",
-      "questionType": "statement",
-      "question": "औसत आय (प्रति व्यक्ति आय) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. औसत आय विभिन्न देशों के बीच तुलना करने के लिए उपयोगी होती है।\n2. औसत आय यह नहीं बताती कि आय लोगों के बीच किस प्रकार वितरित है (यह असमानताओं को छिपाती है)।\nसही कथन चुनिए:",
-      "questionEn": "Consider the following statements regarding Average (Per Capita) Income:\n1. Average income is useful for comparing different countries.\n2. Average income does not tell us how income is distributed among people (it hides disparities).\nChoose the correct option:",
-      "options": [
-        "केवल 1",
-        "केवल 2",
-        "1 और 2 दोनों",
-        "न तो 1, न ही 2"
-      ],
-      "optionsEn": [
-        "Only 1",
-        "Only 2",
-        "Both 1 and 2",
-        "Neither 1 nor 2"
-      ],
-      "correctIndex": 2,
-      "explanation": "दोनों कथन सत्य हैं: औसत आय तुलना में उपयोगी है परंतु अमीरी-गरीबी की असमानता को छिपा देती है।",
-      "explanationEn": "Both statements are correct: average income aids comparison across nations, yet hides income disparities within a country."
-    },
-    {
-      "id": "socialscience10-ch18-m11",
-      "chapterId": 18,
-      "chapterTitle": "अध्याय 18",
-      "chapterTitleEn": "Chapter 18",
-      "topicId": "socialscience10-18-t1",
-      "subTopicId": "socialscience10-18-t1-s1",
-      "topicCode": "18.1",
-      "layer": 2,
-      "difficulty": "hard",
-      "source": "ncert-exemplar",
-      "year": "NCERT Exemplar",
-      "questionType": "statement",
-      "question": "विकास के संदर्भ में निम्नलिखित में से कौन-सा कथन सही नहीं है?",
-      "questionEn": "Which of the following statements about development is INCORRECT?",
-      "options": [
-        "अलग-अलग लोगों के विकास के लक्ष्य अलग हो सकते हैं",
-        "एक व्यक्ति के लिए जो विकास है वह दूसरे के लिए विनाशकारी भी हो सकता है",
-        "किसी देश में केवल मुद्रा (व्यक्तिगत आय) के बल पर हर व्यक्ति संक्रामक रोगों और प्रदूषण से बच सकता है",
-        "लोग बेहतर जीवन के लिए आय के साथ-साथ सुरक्षा, समानता व आदर जैसे मिले-जुले लक्ष्य चाहते हैं"
-      ],
-      "optionsEn": [
-        "Different persons can have different developmental goals",
-        "What may be development for one may be destructive for another",
-        "Individual money in your pocket alone can protect you from infectious diseases and pollution",
-        "People look at a mix of goals including income, security, equality and respect"
-      ],
-      "correctIndex": 2,
-      "explanation": "व्यक्तिगत धन प्रदूषण-मुक्त वातावरण या संक्रामक रोगों से सुरक्षा नहीं खरीद सकता जब तक पूरा समुदाय व सरकार सार्वजनिक सुविधाएँ न जुटाएँ। अतः कथन (C) गलत है।",
-      "explanationEn": "Money in your pocket cannot buy a pollution-free environment or protect you from infectious diseases without public/community action. Statement (C) is incorrect."
-    },
-    {
-      "id": "socialscience10-ch18-m12",
-      "chapterId": 18,
-      "chapterTitle": "अध्याय 18",
-      "chapterTitleEn": "Chapter 18",
-      "topicId": "socialscience10-18-t1",
-      "subTopicId": "socialscience10-18-t1-s1",
-      "topicCode": "18.1",
-      "layer": 2,
-      "difficulty": "medium",
-      "source": "practice",
-      "year": "Board Practice",
-      "questionType": "statement",
-      "question": "संसाधनों और विकास की धारणीयता के संबंध में कथनों की जाँच कीजिए:\n1. भूमिगत जल एक नवीकरणीय संसाधन है, पर पुनर्भरण से अधिक उपयोग करने पर यह भी कम हो सकता है।\n2. कच्चा तेल एक अनवीकरणीय संसाधन है जिसके ज्ञात विश्व भंडार सीमित हैं।\nसही विकल्प चुनिए:",
-      "questionEn": "Examine the statements on sustainability of development:\n1. Groundwater is a renewable resource, yet extracting more than replenishment can deplete it.\n2. Crude oil is a non-renewable resource with limited known global reserves.\nChoose the correct option:",
-      "options": [
-        "केवल 1 सही है",
-        "1 और 2 दोनों सही हैं",
-        "केवल 2 सही है",
-        "दोनों गलत हैं"
-      ],
-      "optionsEn": [
-        "Only 1 is correct",
-        "Both 1 and 2 are correct",
-        "Only 2 is correct",
-        "Both are wrong"
-      ],
-      "correctIndex": 1,
-      "explanation": "नवीकरणीय (भूमिगत जल) और अनवीकरणीय (कच्चा तेल) दोनों संसाधनों का अविवेकपूर्ण दोहन भविष्य के विकास को संकट में डालता है। दोनों कथन सत्य हैं।",
-      "explanationEn": "Overusing renewable groundwater or exhausting finite crude oil both threaten sustainability. Both statements are true."
-    },
-    {
-      "id": "socialscience10-ch18-m13",
-      "chapterId": 18,
-      "chapterTitle": "अध्याय 18",
-      "chapterTitleEn": "Chapter 18",
-      "topicId": "socialscience10-18-t1",
-      "subTopicId": "socialscience10-18-t1-s1",
-      "topicCode": "18.1",
-      "layer": 2,
-      "difficulty": "hard",
-      "source": "vvi",
-      "year": "Board Practice",
-      "questionType": "assertion-reason",
-      "question": "अभिकथन (A): विकास के लिए व्यक्ति केवल अधिक आय के बजाय मिले-जुले लक्ष्यों (आय + सुरक्षा + सम्मान) को महत्व देते हैं।\nकारण (R): जीवन की गुणवत्ता केवल भौतिक वस्तुओं पर नहीं, बल्कि समान व्यवहार, स्वतंत्रता, सुरक्षा और आदर जैसी गैर-भौतिक चीजों पर भी निर्भर करती है।\nसही विकल्प चुनिए:",
-      "questionEn": "Assertion (A): For development, people look at a mix of goals rather than income alone.\nReason (R): Quality of life depends not only on material things, but also on non-material things like equal treatment, freedom, security and respect.\nChoose the correct option:",
-      "options": [
-        "A और R दोनों सत्य हैं किंतु R, A की व्याख्या नहीं है",
-        "A सत्य है किंतु R असत्य है",
-        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है",
-        "A असत्य है किंतु R सत्य है"
-      ],
-      "optionsEn": [
-        "Both A and R are true but R is not the explanation of A",
-        "A is true but R is false",
-        "Both A and R are true and R is the correct explanation of A",
-        "A is false but R is true"
-      ],
-      "correctIndex": 2,
-      "explanation": "गैर-भौतिक आवश्यकताएँ (सुरक्षा, सम्मान, स्वतंत्रता, समान व्यवहार) जीवन की गुणवत्ता तय करती हैं, इसलिए लोग मिले-जुले विकास लक्ष्य चुनते हैं।",
-      "explanationEn": "Because non-material factors like security, dignity and equality strongly shape well-being, people pursue a mix of goals—R explains A."
-    },
-    {
-      "id": "socialscience10-ch18-m14",
-      "chapterId": 18,
-      "chapterTitle": "अध्याय 18",
-      "chapterTitleEn": "Chapter 18",
-      "topicId": "socialscience10-18-t2",
-      "subTopicId": "socialscience10-18-t2-s2",
-      "topicCode": "18.2",
-      "layer": 2,
-      "difficulty": "hard",
-      "source": "ncert-exemplar",
-      "year": "NCERT Exemplar",
-      "questionType": "assertion-reason",
-      "question": "अभिकथन (A): भारत के पंजाब और पश्चिमी उत्तर प्रदेश जैसे समृद्ध कृषि क्षेत्रों में भूमिगत जल स्तर तेजी से गिर रहा है।\nकारण (R): सिंचाई हेतु वर्षा द्वारा होने वाले पुनर्भरण की तुलना में नलकूपों से भूमिगत जल का दोहन कहीं अधिक हो रहा है।\nसही विकल्प चुनिए:",
-      "questionEn": "Assertion (A): Groundwater levels are falling rapidly in agriculturally prosperous regions like Punjab and western Uttar Pradesh.\nReason (R): People in these regions are extracting more groundwater for irrigation than is being replenished by rain.\nChoose the correct option:",
-      "options": [
-        "A और R दोनों सत्य हैं किंतु R, A की व्याख्या नहीं है",
-        "A सत्य है किंतु R असत्य है",
-        "A असत्य है किंतु R सत्य है",
-        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है"
-      ],
-      "optionsEn": [
-        "Both A and R are true but R is not the explanation of A",
-        "A is true but R is false",
-        "A is false but R is true",
-        "Both A and R are true and R is the correct explanation of A"
-      ],
-      "correctIndex": 3,
-      "explanation": "नवीकरणीय होने के बावजूद जब हम वर्षा से होने वाले पुनर्भरण से अधिक पानी निकालते हैं तो भूमिगत जल का अति-उपयोग होता है।",
-      "explanationEn": "Over-extraction beyond natural rainfall replenishment directly explains why groundwater tables are dropping in Punjab and western UP."
-    },
-    {
-      "id": "socialscience10-ch18-m15",
-      "chapterId": 18,
-      "chapterTitle": "अध्याय 18",
-      "chapterTitleEn": "Chapter 18",
-      "topicId": "socialscience10-18-t2",
-      "subTopicId": "socialscience10-18-t2-s4",
-      "topicCode": "18.2",
-      "layer": 2,
-      "difficulty": "medium",
-      "source": "practice",
-      "year": "Board Practice",
-      "questionType": "case-based",
-      "question": "केस-आधारित प्रश्न: \"एक वयस्क व्यक्ति का वजन 45 किलोग्राम है और उसकी ऊँचाई 1.6 मीटर है। उसके शरीर द्रव्यमान सूचकांक (BMI) की गणना करने पर मान लगभग 17.58 आता है।\" इस व्यक्ति के पोषण स्तर के बारे में क्या निष्कर्ष निकलता है?",
-      "questionEn": "Case-based Question: \"An adult weighs 45 kg and has a height of 1.6 m, giving a Body Mass Index (BMI) of about 17.58.\" What does this indicate about the person's nutritional status?",
-      "options": [
-        "व्यक्ति अल्पपोषित (Undernourished) है क्योंकि BMI 18.5 से कम है",
-        "व्यक्ति अधिक भार वाला (Overweight) है",
-        "व्यक्ति सामान्य से अधिक पोषित है",
-        "BMI से पोषण का कोई संबंध नहीं है"
-      ],
-      "optionsEn": [
-        "The person is undernourished because BMI is less than 18.5",
-        "The person is overweight",
-        "The person is over-nourished",
-        "BMI has no relation to nutrition"
-      ],
-      "correctIndex": 0,
-      "explanation": "एनसीईआरटी के अनुसार यदि वयस्क का BMI 18.5 से कम है तो उसे अल्पपोषित (Undernourished) माना जाता है और 25 से अधिक होने पर अधिक भार वाला।",
-      "explanationEn": "According to NCERT norms, a BMI below 18.5 indicates the adult is undernourished, whereas above 25 indicates overweight."
-    },
-    {
-      "id": "socialscience10-ch18-m16",
-      "chapterId": 18,
-      "chapterTitle": "अध्याय 18",
-      "chapterTitleEn": "Chapter 18",
-      "topicId": "socialscience10-18-t1",
-      "subTopicId": "socialscience10-18-t1-s1",
-      "topicCode": "18.1",
-      "layer": 2,
-      "difficulty": "medium",
-      "source": "ncert-exemplar",
-      "year": "NCERT Exemplar",
-      "questionType": "case-based",
-      "question": "केस-आधारित प्रश्न: \"एक कंपनी शहर में सस्ती दरों पर फ्लैट बेच रही है, लेकिन वहाँ न कोई सरकारी स्कूल है, न सार्वजनिक अस्पताल, न साफ सड़कें और न ही राशन (PDS) प्रणाली की सुविधा।\" यहाँ किस आवश्यक विकास घटक की कमी है?",
-      "questionEn": "Case-based Question: \"A housing colony offers cheap flats, yet there is no government school, public clinic, clean street or Public Distribution System (PDS) shop nearby.\" Which vital component of development is missing here?",
-      "options": [
-        "केवल प्रति व्यक्ति आय",
-        "सार्वजनिक सुविधाएँ (Public Facilities)",
-        "विदेशी मुद्रा भंडार",
-        "निजी विलासिता वस्तुएँ"
-      ],
-      "optionsEn": [
-        "Per capita income alone",
-        "Public facilities",
-        "Foreign exchange reserves",
-        "Private luxury goods"
-      ],
-      "correctIndex": 1,
-      "explanation": "शिक्षा, स्वास्थ्य, स्वच्छता व राशन (PDS) जैसी सामूहिक सेवाएँ \"सार्वजनिक सुविधाएँ\" कहलाती हैं जिन्हें व्यक्तिगत पैसे से अकेले नहीं खरीदा जा सकता।",
-      "explanationEn": "Collective services like schooling, healthcare, sanitation and PDS shops are essential \"Public Facilities\" that individuals cannot buy on their own."
-    }
-  ],
-  "shortQuestions": [
-    {
-      "id": "socialscience10-ch18-s1",
-      "year": "NCERT",
-      "marks": 2,
-      "topicId": "socialscience10-18-t1",
-      "topicCode": "18.1",
-      "subTopicId": "socialscience10-18-t1-s2",
-      "question": "‘प्रति व्यक्ति आय’ (औसत आय) क्या है? इसकी एक प्रमुख सीमा लिखिए।",
-      "questionEn": "What is \"Per Capita Income\" (average income)? State one major limitation of using averages.",
-      "answer": "देश की कुल आय को कुल जनसंख्या से भाग देने पर प्राप्त आय को प्रति व्यक्ति आय कहते हैं। इसकी प्रमुख सीमा यह है कि यह तुलना में उपयोगी होने पर भी देश के भीतर आय की असमानताओं को छिपा देती है।",
-      "answerEn": "Per Capita Income is the total income of a country divided by its total population. Its major limitation is that while useful for comparison, it hides disparities in how income is distributed among citizens.",
-      "answerPoints": [
-        "सूत्र: प्रति व्यक्ति आय = देश की कुल आय ÷ देश की कुल जनसंख्या।",
-        "सीमा: यह अमीर और गरीब के बीच आय के वितरण की असमानता तथा स्वास्थ्य-शिक्षा जैसे पहलुओं को नहीं दर्शाती।"
-      ],
-      "answerPointsEn": [
-        "Formula: Per Capita Income = Total Income ÷ Total Population.",
-        "Limitation: Hides income distribution disparities and ignores non-income indicators like health and education."
-      ]
-    },
-    {
-      "id": "socialscience10-ch18-s2",
-      "year": "NCERT",
-      "marks": 2,
-      "topicId": "socialscience10-18-t2",
-      "topicCode": "18.2",
-      "subTopicId": "socialscience10-18-t2-s1",
-      "question": "UNDP द्वारा प्रकाशित मानव विकास सूचकांक (HDI) के तीन मुख्य घटक कौन-से हैं?",
-      "questionEn": "Name the three main indicators used by UNDP to calculate the Human Development Index (HDI).",
-      "answer": "संयुक्त राष्ट्र विकास कार्यक्रम (UNDP) अपनी मानव विकास रिपोर्ट में देशों की तुलना तीन मुख्य आधारों पर करता है: (1) प्रति व्यक्ति आय (GNI), (2) शैक्षिक स्तर (साक्षरता/स्कूली वर्ष), और (3) स्वास्थ्य स्थिति (जन्म के समय जीवन प्रत्याशा)।",
-      "answerEn": "UNDP compares countries in its Human Development Report using three indicators: (1) Per Capita Income (GNI), (2) Educational levels (schooling years/literacy), and (3) Health status (life expectancy at birth).",
-      "answerPoints": [
-        "आर्थिक आधार: प्रति व्यक्ति आय (सकल राष्ट्रीय आय)।",
-        "सामाजिक आधार: लोगों का शैक्षिक स्तर तथा स्वास्थ्य स्थिति (जन्म के समय संभावित आयु)।"
-      ],
-      "answerPointsEn": [
-        "Economic indicator: Per Capita Income (GNI).",
-        "Social indicators: Educational levels and Health status (life expectancy at birth)."
-      ]
-    },
-    {
-      "id": "socialscience10-ch18-s3",
-      "year": "NCERT Exemplar",
-      "marks": 2,
-      "topicId": "socialscience10-18-t2",
-      "topicCode": "18.2",
-      "subTopicId": "socialscience10-18-t2-s1",
-      "question": "आय के अतिरिक्त वे कौन-से चार कारक हैं जिन्हें लोग अपने विकास के लिए महत्वपूर्ण मानते हैं?",
-      "questionEn": "Apart from income, mention four factors that people consider important for their development.",
-      "answer": "आय के अतिरिक्त लोग समान व्यवहार, स्वतंत्रता, सुरक्षा और दूसरों से आदर मिलने जैसी गैर-भौतिक वस्तुओं को भी अपने विकास और बेहतर जीवन के लिए अत्यंत आवश्यक मानते हैं।",
-      "answerEn": "Besides income, people value non-material goals such as equal treatment, freedom, security and respect from others for a better quality of life.",
-      "answerPoints": [
-        "समान व्यवहार (भेदभाव से मुक्ति) तथा व्यक्तिगत स्वतंत्रता।",
-        "कार्यस्थल व परिवार में सुरक्षा तथा दूसरों से सम्मान (आदर)।"
-      ],
-      "answerPointsEn": [
-        "Equal treatment (freedom from discrimination) and personal freedom.",
-        "Security at workplace/home and respect from others."
-      ]
-    },
-    {
-      "id": "socialscience10-ch18-s4",
-      "year": "NCERT",
-      "marks": 2,
-      "topicId": "socialscience10-18-t2",
-      "topicCode": "18.2",
-      "subTopicId": "socialscience10-18-t2-s4",
-      "question": "‘शिशु मृत्यु दर’ (IMR) और ‘निवल उपस्थिति अनुपात’ (Net Attendance Ratio) को परिभाषित कीजिए।",
-      "questionEn": "Define \"Infant Mortality Rate\" (IMR) and \"Net Attendance Ratio\".",
-      "answer": "शिशु मृत्यु दर किसी वर्ष में पैदा हुए 1,000 जीवित बच्चों में से 1 वर्ष की आयु से पहले मरने वाले बच्चों का अनुपात है। निवल उपस्थिति अनुपात 14–15 वर्ष के स्कूल जाने वाले बच्चों का उस आयु वर्ग के कुल बच्चों के साथ प्रतिशत है।",
-      "answerEn": "Infant Mortality Rate is the number of children dying before age one per 1,000 live births in that year. Net Attendance Ratio is the total number of children aged 14–15 attending school as a percentage of total children in that age group.",
-      "answerPoints": [
-        "शिशु मृत्यु दर (IMR): प्रति 1,000 जीवित जन्मों में 1 वर्ष की आयु से पूर्व मृत्यु होने वाले शिशुओं की संख्या।",
-        "निवल उपस्थिति अनुपात: 14–15 वर्ष आयु वर्ग के कुल बच्चों में से स्कूल जाने वाले बच्चों का प्रतिशत।"
-      ],
-      "answerPointsEn": [
-        "IMR: Children dying before age one per 1,000 live births in a given year.",
-        "Net Attendance Ratio: Percentage of children aged 14–15 years attending school out of total children in that age group."
-      ]
-    },
-    {
-      "id": "socialscience10-ch18-s5",
-      "year": "Board Practice",
-      "marks": 2,
-      "topicId": "socialscience10-18-t2",
-      "topicCode": "18.2",
-      "subTopicId": "socialscience10-18-t2-s2",
-      "question": "धारणीय विकास (Sustainable Development) क्यों महत्वपूर्ण है? दो कारण लिखिए।",
-      "questionEn": "Why is the issue of sustainability important for development? Give two reasons.",
-      "answer": "धारणीय विकास इसलिए जरूरी है ताकि नवीकरणीय संसाधनों (जैसे भू-जल) का दोहन पुनर्भरण से अधिक न हो और अनवीकरणीय संसाधन (जैसे कच्चा तेल) भावी पीढ़ियों के लिए बचे रहें व पर्यावरणीय संतुलन बना रहे।",
-      "answerEn": "Sustainability is vital so that renewable resources like groundwater are not depleted faster than replenishment, and finite non-renewable resources like crude oil and ecological balance are preserved for future generations.",
-      "answerPoints": [
-        "पर्यावरणीय गिरावट को रोकना और भूमिगत जल जैसे नवीकरणीय संसाधनों की रक्षा करना।",
-        "कोयला व कच्चे तेल जैसे सीमित अनवीकरणीय संसाधनों के साथ भावी पीढ़ियों के विकास अवसर सुरक्षित रखना।"
-      ],
-      "answerPointsEn": [
-        "Prevents ecological degradation and overuse of renewable resources like groundwater.",
-        "Preserves finite non-renewable reserves (oil, coal) and development opportunities for future generations."
-      ]
-    },
-    {
-      "id": "socialscience10-ch18-s6",
-      "year": "Board Practice",
-      "marks": 2,
-      "topicId": "socialscience10-18-t1",
-      "topicCode": "18.1",
-      "subTopicId": "socialscience10-18-t1-s1",
-      "question": "‘सार्वजनिक सुविधाएँ’ क्या होती हैं? भारत में इनकी आवश्यकता के दो उदाहरण दीजिए।",
-      "questionEn": "What are \"public facilities\"? Give two examples explaining why they are needed.",
-      "answer": "वे सेवाएँ व वस्तुएँ जो सरकार/समुदाय द्वारा सामूहिक रूप से सबके लिए उपलब्ध कराई जाती हैं, सार्वजनिक सुविधाएँ कहलाती हैं (जैसे सरकारी स्कूल, अस्पताल, PDS राशन दुकानें)। व्यक्तिगत पैसा प्रदूषण-मुक्त हवा या संक्रामक रोगों से सुरक्षा अकेले नहीं खरीद सकता।",
-      "answerEn": "Goods and services provided collectively for all citizens are public facilities (e.g., government schools, hospitals, PDS shops). Individual money cannot buy a pollution-free environment or shield against infectious diseases on its own.",
-      "answerPoints": [
-        "सामूहिक व्यवस्था सस्ती और सबके लिए सुलभ होती है (जैसे गाँव का सरकारी स्कूल व स्वास्थ्य केंद्र)।",
-        "रुपये से अकेले प्रदूषण-मुक्त वातावरण, मिलावट-रहित दवाएँ या संक्रामक रोगों से बचाव नहीं खरीदा जा सकता।"
-      ],
-      "answerPointsEn": [
-        "Collective provision is the cheapest and most accessible way to deliver schooling, healthcare and PDS rations.",
-        "Individual money alone cannot buy a pollution-free environment, unadulterated medicines or community protection from epidemics."
-      ]
-    }
-  ],
-  "longQuestions": [
-    {
-      "id": "socialscience10-ch18-l1",
-      "year": "NCERT",
-      "marks": 5,
-      "topicId": "socialscience10-18-t2",
-      "topicCode": "18.2",
-      "subTopicId": "socialscience10-18-t2-s1",
-      "question": "विकास मापने का यूएनडीपी (UNDP) का मापदंड किन पहलुओं में विश्व बैंक के मापदंड से अलग है? हरियाणा, केरल और बिहार के उदाहरण से स्पष्ट कीजिए।",
-      "questionEn": "In what respects is the criterion used by the UNDP for measuring development different from the one used by the World Bank? Illustrate with Haryana, Kerala and Bihar.",
-      "answer": "विश्व बैंक केवल प्रति व्यक्ति आय को विकास का मापदंड मानता है, जबकि UNDP आय के साथ-साथ शिक्षा और स्वास्थ्य (जीवन प्रत्याशा) को जोड़ता है। हरियाणा की प्रति व्यक्ति आय केरल से अधिक होने पर भी केरल कम शिशु मृत्यु दर व उच्च साक्षरता के कारण मानव विकास में बेहतर है।",
-      "answerEn": "While the World Bank uses Per Capita Income alone, UNDP combines income with education and health (life expectancy). Although Haryana has higher per capita income than Kerala, Kerala leads in human development due to far lower IMR and higher literacy.",
-      "answerPoints": [
-        "विश्व बैंक मानदंड: केवल \"प्रति व्यक्ति आय\" (औसत आय) पर आधारित, जो अमीरी-गरीबी की खाई और जीवन-गुणवत्ता नहीं दिखाता।",
-        "UNDP (मानव विकास रिपोर्ट) मानदंड: प्रति व्यक्ति आय + शैक्षिक स्तर (स्कूली वर्ष/साक्षरता) + स्वास्थ्य स्थिति (जीवन प्रत्याशा)।",
-        "हरियाणा बनाम केरल आय: हरियाणा की प्रति व्यक्ति आय केरल व बिहार दोनों से अधिक है।",
-        "मानव सूचकों में केरल की बढ़त: केरल में शिशु मृत्यु दर (IMR) हरियाणा से बहुत कम है और साक्षरता व स्कूल उपस्थिति अनुपात काफी ऊँचा है।",
-        "कारण व निष्कर्ष: केरल में सार्वजनिक स्वास्थ्य, शिक्षा और PDS जैसी सुविधाओं की बेहतर व्यवस्था सिद्ध करती है कि केवल ऊँची आय पर्याप्त नहीं।"
-      ],
-      "answerPointsEn": [
-        "World Bank criterion: Relies solely on Per Capita Income, hiding inequalities and ignoring quality of life.",
-        "UNDP (Human Development Report) criterion: Combines Per Capita Income + Educational attainment + Health status (life expectancy).",
-        "Haryana vs Kerala income: Haryana records higher per capita income than both Kerala and Bihar.",
-        "Kerala's lead in human indicators: Kerala has a vastly lower IMR, higher literacy and stronger secondary school attendance than Haryana.",
-        "Conclusion: Kerala's strong public healthcare, schooling and PDS prove income alone cannot capture true development."
-      ]
-    },
-    {
-      "id": "socialscience10-ch18-l2",
-      "year": "NCERT",
-      "marks": 5,
-      "topicId": "socialscience10-18-t2",
-      "topicCode": "18.2",
-      "subTopicId": "socialscience10-18-t2-s2",
-      "question": "“पृथ्वी के पास सब लोगों की आवश्यकताओं को पूरा करने के लिए पर्याप्त संसाधन हैं, लेकिन एक भी व्यक्ति के लालच को पूरा करने के लिए नहीं।” — यह कथन विकास की चर्चा में कैसे प्रासंगिक है?",
-      "questionEn": "\"The Earth has enough resources to meet the needs of all but not enough to satisfy the greed of even one person.\" How is this statement relevant to the discussion of development?",
-      "answer": "महात्मा गांधी का यह कथन विकास की धारणीयता से जुड़ा है: प्रकृति ने हमें जीवन के लिए पर्याप्त संसाधन दिए हैं, परंतु अंधाधुंध दोहन व लालच से भू-जल और कच्चे तेल जैसे संसाधन समाप्त हो रहे हैं और भावी पीढ़ियों का भविष्य संकट में पड़ रहा है।",
-      "answerEn": "This statement captures the essence of sustainable development: Earth provides adequately for human needs, yet reckless exploitation driven by greed depletes groundwater, crude oil and forests, endangering future generations.",
-      "answerPoints": [
-        "आवश्यकता बनाम लालच: टिकाऊ विकास मानव की मूलभूत आवश्यकताओं (भोजन, आवास, शिक्षा, स्वास्थ्य) की पूर्ति पर केंद्रित है, न कि असीमित उपभोग पर।",
-        "भूमिगत जल का संकट: नवीकरणीय होने पर भी पंजाब व पश्चिमी यूपी में लालच व अति-दोहन से ~300 जिलों में भू-जल 4 मीटर से ज्यादा गिरा है।",
-        "कच्चे तेल की समाप्ति: अनवीकरणीय जीवाश्म ईंधन के भंडार सीमित (~50 वर्ष) हैं, जिनका अंधाधुंध प्रयोग ऊर्जा संकट व प्रदूषण ला रहा है।",
-        "पर्यावरणीय क्षरण: वनोन्मूलन व औद्योगिक प्रदूषण किसी एक देश की सीमा में नहीं रहते, बल्कि संपूर्ण पृथ्वी के भविष्य को खतरे में डालते हैं।",
-        "समाधान: संसाधनों का न्यायसंगत वितरण, पुनर्चक्रण व स्वच्छ ऊर्जा अपनाकर ही वर्तमान व भावी पीढ़ियों का विकास संभव है।"
-      ],
-      "answerPointsEn": [
-        "Need vs Greed: Sustainable development satisfies genuine human needs while curbing wasteful overconsumption.",
-        "Groundwater crisis: Even renewable groundwater fell by >4 m in ~300 Indian districts due to excessive irrigation extraction.",
-        "Crude oil limits: Non-renewable fossil fuel reserves are finite (~50 years left globally), warning against reckless use.",
-        "Shared ecological consequences: Environmental degradation crosses national boundaries and harms humanity as a whole.",
-        "Way forward: Equitable distribution, conservation and shift to renewable energy ensure development lasts for future generations."
-      ]
-    },
-    {
-      "id": "socialscience10-ch18-l3",
-      "year": "NCERT Exemplar",
-      "marks": 5,
-      "topicId": "socialscience10-18-t1",
-      "topicCode": "18.1",
-      "subTopicId": "socialscience10-18-t1-s1",
-      "question": "“विभिन्न व्यक्तियों के विकास के लक्ष्य अलग-अलग और कई बार परस्पर विरोधी भी हो सकते हैं, और लोग विकास के लिए मिले-जुले लक्ष्यों को देखते हैं।” — इस कथन को उपयुक्त उदाहरणों से सिद्ध कीजिए।",
-      "questionEn": "\"Different persons can have different as well as conflicting developmental goals, and people look at a mix of goals for development.\" Prove with suitable examples.",
-      "answer": "व्यक्ति की परिस्थिति के अनुसार लक्ष्य बदलते हैं—एक भूमिहीन मजदूर, पंजाब का अमीर किसान और शहरी लड़की की आकांक्षाएँ भिन्न हैं; बाँध से उद्योगपति को लाभ व आदिवासी को हानि होती है; और नौकरी चुनते समय लोग वेतन के साथ सुरक्षा व सम्मान भी देखते हैं।",
-      "answerEn": "Goals vary by life situation—a landless labourer, prosperous Punjab farmer and urban girl hold distinct goals; dams benefit industrialists while displacing tribals; and workers weigh security, freedom and respect alongside salary.",
-      "answerPoints": [
-        "अलग-अलग लक्ष्य: भूमिहीन मजदूर अधिक दिन मजदूरी व स्थानीय स्कूल चाहता है, जबकि पंजाब का समृद्ध किसान ऊँचा समर्थन मूल्य व बच्चों की विदेश शिक्षा।",
-        "शहरी महिला की आकांक्षा: भाई जैसी स्वतंत्रता व अपने निर्णय स्वयं लेने की आजादी।",
-        "परस्पर विरोधी लक्ष्य: उद्योगपति अधिक बिजली हेतु बड़े बाँध चाहते हैं, परंतु इससे प्रभावित किसान व आदिवासी विस्थापन व जलमग्नता का विरोध करते हैं।",
-        "आय से परे गैर-भौतिक लक्ष्य: वेतन के साथ-साथ बराबरी का व्यवहार, स्वतंत्रता, सुरक्षा व दूसरों से आदर।",
-        "मिला-जुला लक्ष्य: दूर अधिक वेतन की नौकरी के बजाय लोग परिवार की सुरक्षा, सीखने के अवसर व सम्मानजनक कार्य वातावरण वाली नौकरी चुनते हैं।"
-      ],
-      "answerPointsEn": [
-        "Diverse goals: A landless labourer seeks steady wages and local school, whereas a prosperous farmer wants higher crop prices.",
-        "Gender aspiration: An urban girl desires equal freedom as her brother and independence to decide her career.",
-        "Conflicting goals: Industrialists want large dams for power, while displaced farmers/tribals oppose submergence of their land and homes.",
-        "Non-material goals: People value equal treatment, freedom, security and respect just as strongly as higher income.",
-        "Mix of goals: Workers often prefer a slightly lower-paying job with job security, family time and dignity over an insecure high-paying job."
-      ]
-    },
-    {
-      "id": "socialscience10-ch18-l4",
-      "year": "Board Practice",
-      "marks": 5,
-      "topicId": "socialscience10-18-t2",
-      "topicCode": "18.2",
-      "subTopicId": "socialscience10-18-t2-s3",
-      "question": "हम औसत का प्रयोग क्यों करते हैं? राष्ट्रीय विकास की तुलना में इसके प्रयोग से जुड़ी कौन-सी महत्वपूर्ण असमानताएँ छिप जाती हैं? उदाहरण सहित समझाइए।",
-      "questionEn": "Why do we use averages? What are the limitations to their use in comparing national development? Illustrate with an example.",
-      "answer": "विभिन्न जनसंख्या वाले देशों या राज्यों की तुलना को सरल बनाने के लिए कुल आय को जनसंख्या से भाग देकर औसत (प्रति व्यक्ति) आय निकाली जाती है, परंतु यह आय वितरण की असमानता तथा स्वास्थ्य व शिक्षा जैसी जीवन दशाओं को छिपा लेती है।",
-      "answerEn": "Averages (Per Capita Income) simplify comparison across countries with different population sizes, yet they mask how equitably income is distributed and ignore health, education and public facilities.",
-      "answerPoints": [
-        "औसत का प्रयोग क्यों: अलग-अलग जनसंख्या वाले देशों की कुल आय से व्यक्ति की स्थिति नहीं पता चलती, इसलिए प्रति व्यक्ति (औसत) आय निकाली जाती है।",
-        "सीमा 1 — आय असमानता छिपना: दो देशों की औसत आय ₹10,000 समान होने पर भी देश A में सब ₹9,500–₹10,500 कमा सकते हैं, जबकि देश B में चार लोग ₹500 व एक ₹48,000 कमा सकता है।",
-        "सीमा 2 — गैर-आय पहलुओं की अनदेखी: औसत आय शिशु मृत्यु दर, साक्षरता, जीवन प्रत्याशा और लिंगानुपात नहीं बताती।",
-        "सीमा 3 — सार्वजनिक सुविधाओं का अभाव: केरल की तुलना में हरियाणा की औसत आय अधिक है, पर जन-स्वास्थ्य व शिक्षा में केरल आगे है।",
-        "निष्कर्ष: औसत उपयोगी प्रारंभिक सूचक है, पर वास्तविक विकास जानने के लिए HDI और आय-वितरण देखना आवश्यक है।"
-      ],
-      "answerPointsEn": [
-        "Why averages are used: Countries differ in population size, so Per Capita (average) income enables quick comparison of typical earnings.",
-        "Limit 1 — Hides disparities: Two countries averaging ₹10,000 can look identical even if Country A is egalitarian (₹9,500–₹10,500) and Country B is extreme (four at ₹500, one at ₹48,000).",
-        "Limit 2 — Ignores social indicators: Does not capture IMR, literacy rate, life expectancy or gender equality.",
-        "Limit 3 — Overlooks public facilities: Haryana leads Kerala in average income yet trails in IMR and school attendance.",
-        "Conclusion: Averages must be supplemented with UNDP's HDI and distribution metrics."
-      ]
-    }
-  ],
-  "fullNotesHtml": "<h2>विकास (Development)</h2><p>विकास का विचार केवल अधिक आय या आर्थिक वृद्धि तक सीमित नहीं है, बल्कि इसमें व्यक्ति की आकांक्षाएँ—समान व्यवहार, स्वतंत्रता, सुरक्षा, सम्मान, शिक्षा और बेहतर स्वास्थ्य—सभी शामिल हैं। अलग-अलग व्यक्तियों के जीवन की परिस्थितियाँ भिन्न होती हैं, इसलिए उनके विकास के लक्ष्य भी अलग और कई बार परस्पर विरोधी हो सकते हैं (जैसे बाँध बनाने से उद्योगपतियों को बिजली मिलती है, पर विस्थापित किसानों और आदिवासियों की जमीन छिन जाती है)।</p><p>विभिन्न देशों और राज्यों के विकास की तुलना करने के लिए विश्व बैंक मुख्यतः &quot;प्रति व्यक्ति आय&quot; (औसत आय) को आधार बनाता है, जबकि संयुक्त राष्ट्र विकास कार्यक्रम (UNDP) अपनी मानव विकास रिपोर्ट में प्रति व्यक्ति आय के साथ शैक्षिक स्तर और स्वास्थ्य स्थिति (जीवन प्रत्याशा) को भी शामिल करता है। बोर्ड परीक्षा में प्रति व्यक्ति आय की सीमाएँ, शिशु मृत्यु दर (IMR), साक्षरता दर, हरियाणा-केरल-बिहार तुलना, सार्वजनिक सुविधाओं का महत्व, BMI और विकास की धारणीयता (भू-जल व कच्चा तेल) से नियमित प्रश्न पूछे जाते हैं।</p><h3>1. विकास क्या वादा करता है? विभिन्न व्यक्ति, विभिन्न लक्ष्य व आय से परे मापदंड</h3><p>हम देखते हैं कि अलग-अलग लोगों की विकास की धारणाएँ भिन्न होती हैं—एक भूमिहीन ग्रामीण मजदूर अधिक काम के दिन और बेहतर मजदूरी चाहेगा; पंजाब का समृद्ध किसान अपनी उपज के लिए अधिक समर्थन मूल्य और सस्ते मजदूर चाहेगा; और एक शहरी अमीर परिवार की लड़की अपने भाई जैसी आजादी और विदेश में पढ़ाई के अवसर चाहेगी। इससे दो बातें स्पष्ट होती हैं: (1) अलग-अलग लोगों के विकास के लक्ष्य अलग हो सकते हैं, और (2) एक के लिए जो विकास है वह दूसरे के लिए विकास न हो, यहाँ तक कि विनाशकारी भी हो सकता है।</p><p>लोग नियमित काम, बेहतर मजदूरी और उचित कीमत अर्थात अधिक आय चाहते हैं, लेकिन वे आय के अतिरिक्त बराबरी का व्यवहार, स्वतंत्रता, सुरक्षा और दूसरों से आदर मिलने की इच्छा भी रखते हैं। कई बार ये गैर-भौतिक चीजें अधिक आय से भी महत्वपूर्ण होती हैं—जैसे यदि आपको दूर स्थान पर अधिक वेतन वाली नौकरी मिले पर वहाँ परिवार की सुरक्षा और कार्यस्थल पर सम्मान न हो, तो आप कम वेतन वाली सुरक्षित नौकरी पसंद करेंगे। इसलिए विकास के लिए लोग मिले-जुले लक्ष्यों को देखते हैं।</p><ul><li>दो मुख्य निष्कर्ष: (1) अलग लोगों के अलग लक्ष्य; (2) एक का विकास दूसरे के लिए विनाश हो सकता है (जैसे नर्मदा बाँध से उद्योगपति बनाम विस्थापित आदिवासी)।</li><li>आय के अतिरिक्त लक्ष्य: समान व्यवहार, स्वतंत्रता, सुरक्षा और दूसरों से सम्मान (गैर-भौतिक कारक)।</li><li>मिला-जुला लक्ष्य: महिलाओं के सुरक्षित कार्य वातावरण से वे घर से बाहर विभिन्न नौकरियाँ व व्यवसाय चुन सकती हैं।</li></ul><h3>2. राष्ट्रीय विकास और देशों की तुलना (प्रति व्यक्ति आय की अवधारणा व सीमाएँ)</h3><p>विभिन्न देशों की तुलना करने के लिए देश की कुल आय सबसे महत्वपूर्ण मानी जाती है क्योंकि अधिक आय का अर्थ मानवीय आवश्यकताओं की सभी वस्तुओं का अधिक होना है। परंतु देशों की जनसंख्या अलग-अलग होने के कारण कुल आय की तुलना से यह पता नहीं चलता कि औसत व्यक्ति क्या कमा सकता है। इसलिए देश की कुल आय को कुल जनसंख्या से भाग देकर &quot;औसत आय&quot; निकाली जाती है, जिसे &quot;प्रति व्यक्ति आय&quot; (Per Capita Income) भी कहते हैं।</p><p>विश्व बैंक अपनी &quot;विश्व विकास रिपोर्ट&quot; में देशों का वर्गीकरण करने के लिए प्रति व्यक्ति आय का उपयोग करता है—अधिक प्रति व्यक्ति आय वाले देश &quot;समृद्ध/उच्च आय देश&quot; और कम प्रति व्यक्ति आय वाले देश &quot;निम्न आय देश&quot; कहलाते हैं (भारत निम्न-मध्यम आय वर्ग में आता है)। किंतु औसत आय तुलना के लिए उपयोगी होते हुए भी एक बड़ी कमजोरी रखती है: यह &quot;असमानताओं को छिपा देती है&quot;। उदाहरण के लिए, दो देशों की औसत आय समान हो सकती है, लेकिन एक देश में अधिकांश लोग लगभग समान आय वाले (मध्यम वर्गीय) हो सकते हैं जबकि दूसरे देश में एक व्यक्ति अत्यंत अमीर और बाकी सभी अत्यंत गरीब हो सकते हैं।</p><ul><li>प्रति व्यक्ति आय (औसत आय) = देश की कुल आय ÷ देश की कुल जनसंख्या।</li><li>विश्व बैंक का आधार: विश्व विकास रिपोर्ट (WDR) में केवल प्रति व्यक्ति आय से देशों का वर्गीकरण।</li><li>औसत आय की सीमा: यह आय के वितरण (अमीरी-गरीबी की खाई) को नहीं दिखाती—असमानता छिपाती है।</li></ul><h3>3. आय और अन्य मापदंड: हरियाणा, केरल और बिहार की तुलना एवं सार्वजनिक सुविधाएँ</h3><p>यदि हम भारत के तीन राज्यों—हरियाणा, केरल और बिहार—की तुलना करें, तो प्रति व्यक्ति आय के मामले में हरियाणा सबसे आगे है, उसके बाद केरल और सबसे नीचे बिहार है। यदि केवल प्रति व्यक्ति आय को ही विकास मान लिया जाए तो हरियाणा सबसे विकसित दिखेगा। लेकिन जब हम शिशु मृत्यु दर (IMR), साक्षरता दर और निवल उपस्थिति अनुपात देखते हैं, तो तस्वीर बदल जाती है: केरल में शिशु मृत्यु दर हरियाणा से बहुत कम है और केरल की साक्षरता दर व माध्यमिक स्तर पर बच्चों की स्कूल उपस्थिति हरियाणा व बिहार से कहीं बेहतर है।</p><p>ऐसा क्यों है कि हरियाणा में अधिक प्रति व्यक्ति आय होने के बावजूद अधिक बच्चे एक वर्ष की आयु से पहले मर जाते हैं या स्कूल से बाहर रहते हैं? इसका उत्तर &quot;सार्वजनिक सुविधाओं&quot; (Public Facilities) में है। आपकी जेब में रखा रुपया वे सब वस्तुएँ और सेवाएँ नहीं खरीद सकता जिनकी आपको बेहतर जीवन के लिए आवश्यकता हो सकती है—जैसे मुद्रा आपको प्रदूषण-मुक्त वातावरण नहीं दिला सकती, मिलावट-रहित दवाएँ नहीं दिला सकती, और संक्रामक बीमारियों से नहीं बचा सकती जब तक पूरा समुदाय निवारक कदम न उठाए। केरल में शिशु मृत्यु दर इसलिए कम है क्योंकि वहाँ स्वास्थ्य और शिक्षा की बुनियादी सुविधाएँ तथा सार्वजनिक वितरण प्रणाली (PDS राशन दुकानें) पर्याप्त मात्रा में उपलब्ध हैं।</p><ul><li>शिशु मृत्यु दर (IMR): किसी वर्ष में पैदा हुए 1,000 जीवित बच्चों में से एक वर्ष की आयु से पहले मर जाने वाले बच्चों का अनुपात।</li><li>साक्षरता दर: 7 वर्ष और उससे अधिक आयु के लोगों में साक्षर जनसंख्या का अनुपात।</li><li>निवल उपस्थिति अनुपात (Net Attendance Ratio): 14–15 वर्ष की आयु के स्कूल जाने वाले कुल बच्चों का उस आयु वर्ग के कुल बच्चों के साथ प्रतिशत।</li><li>सार्वजनिक सुविधाएँ (Public Facilities): सरकारी स्कूल, अस्पताल, स्वच्छ पेयजल व PDS (राशन प्रणाली)—जो सामूहिक रूप से सस्ती व सबके लिए सुलभ होती हैं।</li></ul><h3>4. मानव विकास सूचकांक (UNDP / HDI), BMI और विकास की धारणीयता</h3><p>संयुक्त राष्ट्र विकास कार्यक्रम (UNDP) द्वारा प्रकाशित &quot;मानव विकास रिपोर्ट&quot; देशों की तुलना लोगों के शैक्षिक स्तर, उनकी स्वास्थ्य स्थिति (जन्म के समय संभावित आयु) और प्रति व्यक्ति आय के आधार पर करती है। इस सूचकांक को &quot;मानव विकास सूचकांक&quot; (HDI) कहते हैं—इसमें विश्व के 189+ देशों में श्रीलंका जैसे छोटे पड़ोसी देश का प्रदर्शन भी कई संकेतकों में भारत से बेहतर रहा है। वयस्क व्यक्ति के पोषण स्तर की जाँच के लिए &quot;शरीर द्रव्यमान सूचकांक&quot; (BMI) प्रयोग होता है: व्यक्ति के किलोग्राम में भार को मीटर में ऊँचाई के वर्ग से भाग देने पर BMI मिलता है; यदि यह 18.5 से कम हो तो व्यक्ति अल्पपोषित (Undernourished) और 25 से अधिक हो तो अधिक भार वाला माना जाता है।</p><p>अंततः &quot;विकास की धारणीयता&quot; (Sustainability of Development) का अर्थ है कि विकास का वर्तमान स्तर भविष्य की पीढ़ियों के लिए भी कायम रहे और संसाधन समाप्त न हों। भारत में भूमिगत जल एक नवीकरणीय संसाधन होने के बावजूद पंजाब, पश्चिमी यूपी और दक्कन के कई हिस्सों में पुनर्भरण से अधिक दोहन के कारण भू-जल स्तर तेजी से गिर रहा है—देश के लगभग एक-तिहाई जिले भूमिगत जल के अति-उपयोग से जूझ रहे हैं। इसी प्रकार कच्चा तेल (Crude Oil) एक अनवीकरणीय प्राकृतिक संसाधन है जिसके ज्ञात विश्व भंडार वर्तमान दर से लगभग 50 वर्षों में समाप्त होने की संभावना है। एक प्रसिद्ध कथन है: &quot;हमने विश्व को अपने पूर्वजों से उत्तराधिकार में प्राप्त नहीं किया है—हमने इसे अपने बच्चों से उधार लिया है।&quot;</p><ul><li>UNDP का मानव विकास सूचकांक (HDI): 3 मुख्य घटक—(1) प्रति व्यक्ति आय, (2) शैक्षिक स्तर (औसत/अपेक्षित स्कूली वर्ष), (3) स्वास्थ्य स्थिति (जन्म के समय जीवन प्रत्याशा)।</li><li>BMI (Body Mass Index) = भार (किग्रा) ÷ [ऊँचाई (मीटर)]² (&lt; 18.5 अल्पपोषित; &gt; 25 अधिक भार; बढ़ते बच्चों पर लागू नहीं)।</li><li>नवीकरणीय संसाधन संकट: भारत में ~300 जिलों में पिछले 20 वर्षों में भू-जल स्तर 4 मीटर से अधिक नीचे गिरा है।</li><li>अनवीकरणीय संसाधन संकट: कच्चा तेल सीमित है; इसलिए वैकल्पिक व स्वच्छ ऊर्जा की खोज ही धारणीय विकास का मार्ग है।</li></ul><h3>विश्व बैंक (WDR) बनाम UNDP (मानव विकास रिपोर्ट) तुलनात्मक सारणी</h3><table><thead><tr><th>आधार</th><th>विश्व बैंक (World Bank)</th><th>संयुक्त राष्ट्र विकास कार्यक्रम (UNDP)</th></tr></thead><tbody><tr><td>प्रकाशन का नाम</td><td>विश्व विकास रिपोर्ट (World Development Report)</td><td>मानव विकास रिपोर्ट (Human Development Report / HDI)</td></tr><tr><td>प्रमुख मापदंड</td><td>केवल प्रति व्यक्ति आय (औसत आय)</td><td>प्रति व्यक्ति आय + शैक्षिक स्तर + स्वास्थ्य स्थिति (जीवन प्रत्याशा)</td></tr><tr><td>दृष्टिकोण की सीमा/ताकत</td><td>भौतिक आय की तुलना आसान, पर आय असमानता व जीवन गुणवत्ता छिपाता है</td><td>मानव कल्याण के समग्र व वास्तविक स्तर को दर्शाता है</td></tr><tr><td>वर्गीकरण उदाहरण</td><td>उच्च आय, निम्न-मध्यम आय (भारत) व निम्न आय देश</td><td>HDI रैंक (श्रीलंका भारत से ऊपर कई संकेतकों में)</td></tr></tbody></table><h3>केस-अध्ययन और एनसीईआरटी विश्लेषण</h3><h4>केस-1: औसत आय असमानता कैसे छिपाती है? (देश A बनाम देश B)</h4><p>मान लीजिए देश A और देश B दोनों में केवल 5 नागरिक रहते हैं। देश A के पाँचों नागरिकों की मासिक आय क्रमशः ₹9,500, ₹10,500, ₹9,800, ₹10,000 और ₹10,200 है—औसत आय ₹10,000 है। देश B में चार नागरिकों की आय मात्र ₹500 प्रति व्यक्ति है और पाँचवें व्यक्ति की आय ₹48,000 है—यहाँ भी औसत आय ₹10,000 है! स्पष्ट है कि औसत समान होने पर भी कोई भी न्यायप्रिय व्यक्ति देश A में रहना चाहेगा क्योंकि वहाँ आय का वितरण समान है, जबकि देश B में भारी असमानता है।</p><h4>केस-2: भारत में भूमिगत जल का अति-उपयोग — नवीकरणीय संसाधन पर संकट</h4><p>भारत में पिछले 20 वर्षों में लगभग 300 जिलों में भूमिगत जल स्तर में 4 मीटर से अधिक की गिरावट दर्ज की गई है और देश का लगभग एक-तिहाई हिस्सा भूमिगत जल भंडारों का अति-उपयोग कर रहा है। यह संकट केवल सूखे इलाकों तक सीमित नहीं है, बल्कि पंजाब और पश्चिमी उत्तर प्रदेश जैसे कृषि की दृष्टि से समृद्ध क्षेत्रों तथा मध्य व दक्षिण भारत के चट्टानी पठारी भागों में अधिक गंभीर है, जो दर्शाता है कि &quot;नवीकरणीय&quot; संसाधन भी पुनर्भरण से अधिक दोहन होने पर समाप्त हो सकते हैं।</p><h3>हल किए गए बोर्ड परीक्षा प्रश्न (2 अंक एवं 5 अंक)</h3><h4>प्रश्न 1 (2 अंक): &quot;एक व्यक्ति के लिए जो विकास है, वह दूसरे के लिए विकास न हो&quot;—एक उदाहरण देकर स्पष्ट कीजिए।</h4><p>विकास के लक्ष्य विभिन्न व्यक्तियों की परिस्थितियों के अनुसार परस्पर विरोधी हो सकते हैं:</p><ul><li>बिजली उत्पादन के लिए उद्योगपति नदियों पर बड़े बाँध बनवाना चाहते हैं क्योंकि यह उनके उद्योग के लिए विकास है।</li><li>परंतु इससे विस्थापित होने वाले किसानों व आदिवासियों की जमीन जलमग्न हो जाती है और जीवन अस्त-व्यस्त हो जाता है—इसलिए उनके लिए यह विनाश है।</li></ul><h4>प्रश्न 2 (2 अंक): विश्व बैंक और UNDP द्वारा विकास मापने के मापदंडों में क्या मुख्य अंतर है?</h4><p>दोनों अंतर्राष्ट्रीय संस्थाएँ अलग-अलग सूचकों से देशों की तुलना करती हैं:</p><ul><li>विश्व बैंक (WDR): देशों के वर्गीकरण के लिए केवल &quot;प्रति व्यक्ति आय&quot; (औसत आय) को मुख्य मापदंड मानता है।</li><li>UNDP (मानव विकास रिपोर्ट): प्रति व्यक्ति आय के साथ-साथ लोगों के शैक्षिक स्तर और स्वास्थ्य स्थिति (जीवन प्रत्याशा) को भी मापदंड में शामिल करता है।</li></ul><h4>प्रश्न 3 (5 अंक): &quot;विकास की धारणीयता&quot; से क्या तात्पर्य है? यह विकास के लिए क्यों महत्वपूर्ण है? भारत के भूमिगत जल और विश्व के कच्चे तेल के उदाहरण से समझाइए।</h4><p>विकास की धारणीयता का अर्थ ऐसा विकास है जो वर्तमान आवश्यकताओं को पूरा करे बिना भावी पीढ़ियों के संसाधनों को नष्ट किए:</p><ul><li>अर्थ: प्राकृतिक संसाधनों का ऐसे विवेकपूर्ण ढंग से उपयोग करना कि विकास का वर्तमान स्तर भविष्य की पीढ़ियों के लिए भी बना रहे।</li><li>भूमिगत जल (नवीकरणीय उदाहरण): वर्षा से पुनर्भरित होने के बावजूद भारत के ~300 जिलों में पुनर्भरण से अधिक दोहन से जल स्तर 4 मीटर से ज्यादा गिरा है।</li><li>कच्चा तेल (अनवीकरणीय उदाहरण): पृथ्वी के गर्भ में करोड़ों वर्षों में बना सीमित भंडार है जो वर्तमान खपत दर से ~50 वर्षों में समाप्त होने की आशंका है।</li><li>वैकल्पिक समाधान: यदि हम बिना धारणीयता के विकास करेंगे, तो भावी पीढ़ियों के लिए संसाधन खत्म हो जाएँगे और पर्यावरण संकट बढ़ेगा।</li><li>वैश्विक मंत्र: &quot;हमने विश्व को पूर्वजों से विरासत में नहीं पाया, बल्कि अपने बच्चों से उधार लिया है&quot;—अतः वैकल्पिक ऊर्जा व संरक्षण अनिवार्य है।</li></ul><h3>प्रमुख शब्दावली एवं परीक्षा-पयोगी तथ्य</h3><ul><li><strong>प्रति व्यक्ति आय (Per Capita Income):</strong> देश की कुल आय को कुल जनसंख्या से भाग देने पर प्राप्त औसत आय।</li><li><strong>शिशु मृत्यु दर (IMR):</strong> किसी वर्ष में पैदा हुए 1,000 जीवित बच्चों में से एक वर्ष की आयु से पहले मर जाने वाले बच्चों का अनुपात।</li><li><strong>मानव विकास सूचकांक (HDI):</strong> UNDP द्वारा आय, शिक्षा और स्वास्थ्य (जीवन प्रत्याशा) के आधार पर तैयार विकास सूचकांक।</li><li><strong>शरीर द्रव्यमान सूचकांक (BMI):</strong> व्यक्ति के पोषण स्तर का सूचक = भार (किग्रा) ÷ [ऊँचाई (मीटर)]²।</li><li><strong>विकास की धारणीयता (Sustainability):</strong> पर्यावरण व भावी पीढ़ियों के अवसरों को नुकसान पहुँचाए बिना टिकाऊ आर्थिक विकास।</li></ul><h3>आम गलतियाँ और उत्तर लिखते समय सावधानियाँ</h3><div style=\"border:2px solid #dc2626;padding:10px 14px;border-radius:8px\"><ul><li>औसत आय (प्रति व्यक्ति आय) दो देशों की तुलना तो करती है, पर यह &quot;आय की असमानता&quot; को छिपाती है—इसे संपूर्ण विकास का सूचक न मानें।</li><li>केरल में शिशु मृत्यु दर कम होने का कारण केवल उच्च आय नहीं, बल्कि &quot;स्वास्थ्य व शिक्षा की बुनियादी सार्वजनिक सुविधाओं&quot; और PDS की अच्छी व्यवस्था है।</li><li>BMI = भार (kg) ÷ [ऊँचाई (m)]² में ऊँचाई मीटर में ली जाती है (सेंटीमीटर में नहीं), और BMI 18.5 से कम होने पर व्यक्ति अल्पपोषित माना जाता है।</li></ul></div><h3>परीक्षा-दृष्टि: मुख्य बिंदु एवं त्वरित पुनरावृत्ति</h3><div style=\"border:2px solid #2563eb;padding:10px 14px;border-radius:8px\"><ul><li>विकास के गैर-भौतिक लक्ष्य (समान व्यवहार, स्वतंत्रता, सुरक्षा, दूसरों से आदर) 2-अंक के लिए याद रखें।</li><li>IMR, साक्षरता दर और निवल उपस्थिति अनुपात (14–15 वर्ष) की सटीक परिभाषाएँ तैयार रखें।</li><li>UNDP HDI के 3 स्तंभ (आय + शिक्षा + स्वास्थ्य) व श्रीलंका की बेहतर रैंक (NCERT तथ्य) याद रखें।</li></ul></div>",
-  "fullNotesHtmlEn": "<h2>Development</h2><p>The idea of development extends far beyond higher income; it encompasses aspirations for equal treatment, freedom, security, respect from others, education and good health. Because people live in varied situations, different persons can have different as well as conflicting notions of development—for example, industrialists seeking large dams for electricity versus tribals whose land gets submerged.</p><p>To compare countries and states, the World Bank uses Per Capita Income (average income) as the main criterion in its World Development Reports, whereas the United Nations Development Programme (UNDP) publishes the Human Development Report comparing nations on health status (life expectancy), educational levels and per capita income. Board exams heavily test limitations of average income, IMR/literacy/attendance comparisons (Haryana vs Kerala vs Bihar), public facilities, BMI and sustainability of development.</p><h3>1. What Development Promises: Diverse &amp; Conflicting Goals Beyond Income</h3><p>Different people have different notions of development depending on their life situation: a landless rural labourer desires more days of work and better wages; a prosperous farmer from Punjab wants higher support prices and cheap labour; and a girl from a rich urban family desires as much freedom as her brother and the chance to study abroad. This highlights two truths: (1) different persons can have different developmental goals, and (2) what may be development for one may not be development—and may even be destructive—for another (e.g., industrialists wanting dams vs displaced tribals).</p><p>Besides seeking regular work, better wages and decent crop prices (more income), people also seek non-material things like equal treatment, freedom, security and respect from others. Often these matter even more than higher pay: a job offering high pay far away without security or family time may be rejected for a lower-paying secure job nearby. Hence, for development, people look at a mix of goals.</p><ul><li>Two principles: (1) Different persons have different goals; (2) One's development may be another's destruction (dams vs displaced communities).</li><li>Non-material goals: Equal treatment, freedom, security, respect from others and non-discrimination.</li><li>Mix of goals: A safe and secure environment enables more women to take up varied jobs or run businesses.</li></ul><h3>2. National Development &amp; Comparing Countries (Per Capita Income &amp; Its Limits)</h3><p>For comparing countries, total income is considered an important attribute because higher income means greater access to goods people need. However, since countries have different populations, comparing total income does not tell us what an average person is likely to earn. Hence, we compare &quot;average income&quot; (total income of the country divided by total population), also called &quot;Per Capita Income&quot;.</p><p>In World Development Reports brought out by the World Bank, Per Capita Income is the primary criterion used to classify countries into rich (high-income) and low-income groups (India falls in the low-middle income category). Yet while averages are useful for comparison, they also &quot;hide disparities&quot;: two countries may have identical average incomes, yet one may have equitable distribution while another has one super-rich person and four very poor citizens.</p><ul><li>Per Capita Income (Average Income) = Total Income of Country ÷ Total Population.</li><li>World Bank criterion: Uses Per Capita Income alone in its World Development Reports.</li><li>Limitation of averages: Hides income disparities and ignores non-income dimensions like health, education and equality.</li></ul><h3>3. Income and Other Criteria: Haryana, Kerala &amp; Bihar + Public Facilities</h3><p>Comparing three Indian states—Haryana, Kerala and Bihar—shows Haryana leads in Per Capita Income, followed by Kerala and then Bihar. If Per Capita Income alone measured development, Haryana would seem most developed. Yet comparing Infant Mortality Rate (IMR), Literacy Rate and Net Attendance Ratio reverses the picture: Kerala has a far lower IMR than Haryana, higher literacy and a much stronger school attendance ratio at secondary stage.</p><p>Why does Haryana have higher IMR despite higher per capita income? The answer lies in &quot;Public Facilities&quot;. Money in your pocket cannot buy all the goods and services you may need to live well—for instance, money alone cannot buy a pollution-free environment, ensure unadulterated medicines, or protect you from infectious diseases unless the whole community takes preventive steps. Kerala has a low IMR because it has adequate provision of basic health and educational facilities alongside a well-functioning Public Distribution System (PDS ration shops).</p><ul><li>Infant Mortality Rate (IMR): Number of children dying before age one as a proportion of 1,000 live children born in that year.</li><li>Literacy Rate: Proportion of literate population in the 7-and-above age group.</li><li>Net Attendance Ratio: Total number of children aged 14–15 attending school as a percentage of total children in that age group.</li><li>Public Facilities: Schools, hospitals, clean water and PDS—cheapest and best provided collectively for all.</li></ul><h3>4. Human Development Index (UNDP), BMI &amp; Sustainability of Development</h3><p>The Human Development Report published by the United Nations Development Programme (UNDP) compares countries based on educational levels of the people, their health status (life expectancy at birth) and per capita income—known as the Human Development Index (HDI). Notably, smaller neighbouring Sri Lanka has outperformed India on key human development indicators. To measure adult nutritional status scientifically, Body Mass Index (BMI) is computed by dividing weight in kg by the square of height in metres; BMI under 18.5 indicates undernourishment while over 25 indicates overweight.</p><p>Finally, &quot;Sustainability of Development&quot; demands that present levels of development do not compromise future generations by exhausting resources. In India, groundwater is a renewable resource, yet overuse (especially in agriculturally prosperous Punjab and western UP and hard-rock plateau areas) has caused water tables to drop by over 4 metres in ~300 districts. Similarly, crude oil is a non-renewable resource whose known global reserves may last only about 50 years at current extraction rates. As the famous quote reminds us: &quot;We have not inherited the world from our forefathers — we have borrowed it from our children.&quot;</p><ul><li>UNDP Human Development Index (HDI): Combines (1) Per Capita Income (GNI), (2) Education (schooling years), and (3) Health (life expectancy at birth).</li><li>BMI = Weight (kg) ÷ [Height (m)]² (&lt; 18.5 = undernourished; &gt; 25 = overweight; not applied to growing children).</li><li>Renewable resource overuse: Nearly one-third of India's districts overusing groundwater.</li><li>Non-renewable resource depletion: Crude oil reserves are finite, making energy transition and sustainability urgent.</li></ul><h3>Comparison: World Bank (WDR) vs UNDP (Human Development Report)</h3><table><thead><tr><th>Criterion</th><th>World Bank</th><th>United Nations Development Programme (UNDP)</th></tr></thead><tbody><tr><td>Report Name</td><td>World Development Report (WDR)</td><td>Human Development Report (HDI)</td></tr><tr><td>Indicators Used</td><td>Per Capita Income (Average Income) only</td><td>Per Capita Income + Educational Levels + Health Status (Life Expectancy)</td></tr><tr><td>Strength / Limit</td><td>Simple quantitative measure, but hides disparities and ignores quality of life</td><td>Broad, holistic measure capturing real human well-being</td></tr><tr><td>Classification / Rank</td><td>High-income, low-middle-income (India) and low-income</td><td>Global HDI Rank (Sri Lanka ranks ahead of India on key human indicators)</td></tr></tbody></table><h3>Case Studies & NCERT Data Analysis</h3><h4>Case 1: How Average Income Hides Disparities (Country A vs Country B)</h4><p>Suppose Countries A and B each have 5 citizens. In Country A, monthly incomes are ₹9,500, ₹10,500, ₹9,800, ₹10,000 and ₹10,200—average = ₹10,000. In Country B, four citizens earn ₹500 each while one earns ₹48,000—average is also ₹10,000! Most people would strongly prefer living in Country A because income is equitably distributed, proving that averages alone hide severe inequalities.</p><h4>Case 2: Groundwater Overuse in India — Threat to a Renewable Resource</h4><p>Recent evidence indicates groundwater is under serious threat of overuse in many parts of India: about 300 districts reported a water-level decline of over 4 metres in 20 years, and nearly one-third of the country is overusing groundwater reserves—particularly in agriculturally prosperous Punjab and western UP and hard-rock plateau areas. This demonstrates that even renewable resources get depleted if extraction exceeds natural replenishment.</p><h3>Solved Board Exam Questions (2 Marks & 5 Marks)</h3><h4>Q1 (2 Marks): &quot;What may be development for one may not be development for the other.&quot; Explain with one example.</h4><p>Developmental goals of different groups can directly conflict with one another:</p><ul><li>Industrialists may want more large dams to generate electricity for expanding factories.</li><li>However, dams submerge land and disrupt the lives of displaced farmers and tribals—for whom it is destruction rather than development.</li></ul><h4>Q2 (2 Marks): What is the main criterion used by the World Bank in classifying different countries, and how does UNDP differ?</h4><p>The World Bank and UNDP measure development differently:</p><ul><li>World Bank (World Development Report): Uses Per Capita Income (average income) as the sole primary criterion.</li><li>UNDP (Human Development Report): Compares countries based on educational levels, health status (life expectancy) and per capita income.</li></ul><h4>Q3 (5 Marks): Why is the issue of sustainability important for development? Illustrate with groundwater in India and global crude oil.</h4><p>Sustainability ensures that present development does not exhaust resources needed by future generations:</p><ul><li>Meaning: Using renewable and non-renewable resources judiciously so current progress continues without ecological collapse.</li><li>Groundwater (Renewable example): Though replenished by rain, over-extraction in ~300 Indian districts (Punjab, western UP) lowered water tables by over 4 metres.</li><li>Crude oil (Non-renewable example): Fixed geological stock projected to last only ~50 years at current extraction rates.</li><li>Consequence of neglect: Unchecked depletion will stall future growth and create severe environmental and economic crises.</li><li>Principle: &quot;We have not inherited the world from our forefathers—we have borrowed it from our children&quot;—requiring conservation and clean energy.</li></ul><h3>Key Terms & Constitutional / Policy Facts</h3><ul><li><strong>Per Capita Income:</strong> Total income of a country divided by its total population (average income).</li><li><strong>Infant Mortality Rate (IMR):</strong> Number of children that die before the age of one year as a proportion of 1,000 live children born in that year.</li><li><strong>Human Development Index (HDI):</strong> Composite UNDP index measuring per capita income, education and health status (life expectancy).</li><li><strong>Body Mass Index (BMI):</strong> Measure of adult nutrition calculated as weight in kg divided by the square of height in metres.</li><li><strong>Sustainability of Development:</strong> Ensuring present development continues without depleting natural resources for future generations.</li></ul><h3>Common Mistakes & Answer Traps to Avoid</h3><div style=\"border:2px solid #dc2626;padding:10px 14px;border-radius:8px\"><ul><li>Average (Per Capita) income is useful for comparison, but it HIDES income disparities.</li><li>Kerala's low IMR stems from strong public health, education facilities and PDS, NOT higher per capita income than Haryana.</li><li>In BMI = Weight (kg) / Height (m)², height must be in metres; BMI &lt; 18.5 indicates undernourishment and &gt; 25 indicates overweight.</li></ul></div><h3>Board Exam Pointers & Quick Revision Checklist</h3><div style=\"border:2px solid #2563eb;padding:10px 14px;border-radius:8px\"><ul><li>Remember non-material goals of development: equal treatment, freedom, security and respect from others.</li><li>Keep exact definitions of IMR, Literacy Rate and Net Attendance Ratio (14–15 years) ready.</li><li>Recall UNDP HDI's 3 pillars (Income + Education + Health) and Sri Lanka ranking ahead of India on key HDI indicators.</li></ul></div>",
-  "unitLabelEn": "Unit IV · Economics: Understanding Economic Development",
-  "ncertTopics": [
-    {
-      "id": "socialscience10-18-t1",
-      "code": "18.1",
-      "titleHi": "विकास — मुख्य अवधारणाएँ",
-      "titleEn": "Development — Key Concepts",
-      "subTopics": [
-        {
-          "id": "socialscience10-18-t1-s1",
-          "code": "18.1.1",
-          "titleHi": "विकास",
-          "titleEn": "Development"
-        },
-        {
-          "id": "socialscience10-18-t1-s2",
-          "code": "18.1.2",
-          "titleHi": "प्रति व्यक्ति आय",
-          "titleEn": "Per Capita Income"
-        },
-        {
-          "id": "socialscience10-18-t1-s3",
-          "code": "18.1.3",
-          "titleHi": "सकल घरेलू उत्पाद (GDP)",
-          "titleEn": "Gross Domestic Product (GDP)"
-        },
-        {
-          "id": "socialscience10-18-t1-s4",
-          "code": "18.1.4",
-          "titleHi": "राष्ट्रीय आय",
-          "titleEn": "National Income"
-        }
-      ]
-    },
-    {
-      "id": "socialscience10-18-t2",
-      "code": "18.2",
-      "titleHi": "विकास — प्रमुख तथ्य",
-      "titleEn": "Development — Important Facts",
-      "subTopics": [
-        {
-          "id": "socialscience10-18-t2-s1",
-          "code": "18.2.1",
-          "titleHi": "मानव विकास सूचकांक",
-          "titleEn": "Human Development Index (HDI)"
-        },
-        {
-          "id": "socialscience10-18-t2-s2",
-          "code": "18.2.2",
-          "titleHi": "धारणीय विकास",
-          "titleEn": "Sustainable Development"
-        },
-        {
-          "id": "socialscience10-18-t2-s3",
-          "code": "18.2.3",
-          "titleHi": "औसत आय",
-          "titleEn": "Average Income"
-        },
-        {
-          "id": "socialscience10-18-t2-s4",
-          "code": "18.2.4",
-          "titleHi": "असमानताओं का मापन",
-          "titleEn": "Measurement of Inequalities"
-        }
-      ]
-    }
-  ],
-  "diagram": {
-    "title": "विकास के मापदंड: प्रति व्यक्ति आय, मानव विकास सूचकांक (HDI) एवं धारणीय विकास",
-    "titleEn": "Measures of Development: Per Capita Income, HDI & Sustainable Development",
-    "caption": "व्यक्तिगत विकास लक्ष्य, आय बनाम जन-सुविधाएँ (हरियाणा-केरल-बिहार तुलना), विश्व बैंक बनाम UNDP सूचकांक और धारणीयता।",
-    "captionEn": "Conflicting development goals, income vs public facilities, World Bank vs UNDP HDI criteria and sustainability.",
-    "svgMarkup": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 340\" width=\"100%\"><defs><marker id=\"arr\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 z\" fill=\"#475569\"/></marker></defs><rect x=\"2\" y=\"2\" width=\"716\" height=\"336\" rx=\"12\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><text x=\"360\" y=\"30\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#0f172a\">आर्थिक एवं मानव विकास के आयाम (Dimensions of Development)</text><text x=\"360\" y=\"50\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"#475569\">विकास के दो पहलू: अलग-अलग लोगों के अलग लक्ष्य · आय के साथ सुरक्षा, सम्मान व समान व्यवहार</text><line x1=\"230\" y1=\"112\" x2=\"258\" y2=\"112\" stroke=\"#475569\" stroke-width=\"2\" marker-end=\"url(#arr)\"/><line x1=\"462\" y1=\"112\" x2=\"490\" y2=\"112\" stroke=\"#475569\" stroke-width=\"2\" marker-end=\"url(#arr)\"/><rect x=\"26\" y=\"70\" width=\"204\" height=\"86\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><text x=\"128\" y=\"91\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#1e3a8a\">विश्व बैंक मानदंड (WDR)</text><text x=\"128\" y=\"110\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">मुख्य मापक: प्रति व्यक्ति आय</text><text x=\"128\" y=\"126\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">कुल आय ÷ कुल जनसंख्या</text><text x=\"128\" y=\"142\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">केवल भौतिक आय तुलना (सीमित)</text><rect x=\"258\" y=\"70\" width=\"204\" height=\"86\" rx=\"8\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.8\"/><text x=\"360\" y=\"91\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#166534\">UNDP मानदंड (HDI)</text><text x=\"360\" y=\"110\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">1. प्रति व्यक्ति आय (GNI)</text><text x=\"360\" y=\"126\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">2. शिक्षा (साक्षरता/नामांकन)</text><text x=\"360\" y=\"142\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">3. स्वास्थ्य (जन्म के समय आयु)</text><rect x=\"490\" y=\"70\" width=\"204\" height=\"86\" rx=\"8\" fill=\"#fefce8\" stroke=\"#ca8a04\" stroke-width=\"1.8\"/><text x=\"592\" y=\"91\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#854d0e\">सार्वजनिक सुविधाएँ (Public)</text><text x=\"592\" y=\"110\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">केवल जेब का पैसा प्रदूषण-मुक्त</text><text x=\"592\" y=\"126\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">वातावरण या संक्रामक रोगों से</text><text x=\"592\" y=\"142\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">सुरक्षा नहीं खरीद सकता (PDS, स्कूल)</text><rect x=\"26\" y=\"182\" width=\"210\" height=\"118\" rx=\"8\" fill=\"#fff1f2\" stroke=\"#e11d48\" stroke-width=\"1.8\"/><text x=\"131\" y=\"203\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#9f1239\">राज्य तुलना: हरियाणा बनाम केरल</text><text x=\"131\" y=\"222\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">हरियाणा: प्रति व्यक्ति आय अधिक,</text><text x=\"131\" y=\"238\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">पर शिशु मृत्यु दर (IMR) उच्च</text><text x=\"131\" y=\"254\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">केरल: कम IMR व उच्च साक्षरता,</text><text x=\"131\" y=\"270\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">बेहतर स्वास्थ्य व शिक्षा सुविधाएँ</text><rect x=\"255\" y=\"182\" width=\"210\" height=\"118\" rx=\"8\" fill=\"#f5f3ff\" stroke=\"#7c3aed\" stroke-width=\"1.8\"/><text x=\"360\" y=\"203\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#5b21b6\">BMI (बॉडी मास इंडेक्स)</text><text x=\"360\" y=\"222\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">पोषण स्तर की वैज्ञानिक माप:</text><text x=\"360\" y=\"238\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">भार (किग्रा) ÷ [ऊँचाई (मी)]²</text><text x=\"360\" y=\"254\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">&lt;18.5 = अल्पपोषित · &gt;25 = अधिक भार</text><rect x=\"484\" y=\"182\" width=\"210\" height=\"118\" rx=\"8\" fill=\"#ecfeff\" stroke=\"#0891b2\" stroke-width=\"1.8\"/><text x=\"589\" y=\"203\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#155e75\">विकास की धारणीयता</text><text x=\"589\" y=\"222\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">भू-जल का अत्यधिक दोहन व</text><text x=\"589\" y=\"238\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">कच्चे तेल के सीमित भंडार:</text><text x=\"589\" y=\"254\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">&quot;हमने पृथ्वी पूर्वजों से विरासत नहीं,</text><text x=\"589\" y=\"270\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">बच्चों से उधार ली है&quot;</text><text x=\"360\" y=\"324\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#334155\">विकास का अर्थ केवल ऊँची आय नहीं—स्वास्थ्य, शिक्षा, समानता और पर्यावरणीय धारणीयता भी है</text></svg>"
+  {
+   "heading": "3. विकास की माप एवं सीमाएँ",
+   "points": [
+    "प्रति व्यक्ति आय = राष्ट्रीय आय ÷ जनसंख्या; यह देशों की आय-तुलना का सामान्य मापक है।",
+    "प्रति व्यक्ति आय आय के वितरण की असमानता नहीं दिखाती।",
+    "HDI तीन आयामों पर आधारित है: स्वास्थ्य (जीवन प्रत्याशा), शिक्षा तथा जीवन-स्तर (आय)।",
+    "जीवन-प्रत्याशा सूचकांक = (वास्तविक आयु − 20) ÷ (85 − 20)।",
+    "धारणीय विकास भावी पीढ़ियों की क्षमता की रक्षा करता है।",
+    "विकास के लक्ष्य व्यक्ति-दर-व्यक्ति भिन्न होते हैं और आपस में टकरा सकते हैं।"
+   ]
   },
-  "expected2027": {
-    "weightage": "4 अंक",
-    "weightageEn": "4 Marks",
-    "mcqs": 2,
-    "shortQuestions": 2,
-    "longQuestions": 1,
-    "priorityTopics": [
-      "विकास के विविध व परस्पर विरोधी लक्ष्य (एक के लिए विकास दूसरे के लिए विनाश हो सकता है)",
-      "आय और अन्य लक्ष्य (समान व्यवहार, स्वतंत्रता, सुरक्षा, दूसरों से आदर)",
-      "प्रति व्यक्ति आय (विश्व बैंक का मानदंड) और औसत आय की सीमाएँ (असमानता छिपाना)",
-      "मानव विकास सूचकांक (UNDP: आय + शिक्षा + स्वास्थ्य) व हरियाणा-केरल-बिहार तुलना (IMR, साक्षरता, निवल उपस्थिति अनुपात)",
-      "सार्वजनिक सुविधाएँ (PDS, स्वास्थ्य, शिक्षा), BMI तथा विकास की धारणीयता (भू-जल व कच्चा तेल)"
-    ],
-    "priorityTopicsEn": [
-      "Different and conflicting developmental goals",
-      "Income and other non-material goals (equal treatment, freedom, security, respect)",
-      "Per Capita Income (World Bank criterion) and limitations of averages",
-      "Human Development Index (UNDP: income + education + health) and Haryana–Kerala–Bihar comparison",
-      "Public facilities (PDS, schooling, healthcare), BMI and sustainability of development"
-    ]
+  {
+   "heading": "4. Analysis and Context",
+   "points": [
+    "The chapter provides historical context and significance",
+    "Each section has been analyzed for its educational value",
+    "The commentary explains the historical context",
+    "Modern readers can appreciate the chapter's relevance today"
+   ]
+  },
+  {
+   "heading": "5. Learning Objectives",
+   "points": [
+    "Key historical events and their significance",
+    "Important figures and their contributions",
+    "Practice exercises for understanding",
+    "Connections to broader historical themes"
+   ]
   }
+ ],
+ "keyPointGroupsEn": [
+  {
+   "heading": "1. Development — Key Concepts",
+   "points": [
+    "Development: The process of improvement and progress in life increasing income, facilities and freedoms.",
+    "Per Capita Income: The average income obtained by dividing national income by total population.",
+    "Gross Domestic Product (GDP): The total value of all final goods and services produced within the country in a year.",
+    "National Income: The total income earned by all citizens of the country in a year."
+   ]
+  },
+  {
+   "heading": "2. Development — Important Facts",
+   "points": [
+    "Human Development Index (HDI): The combined measure of human development based on education, health and income.",
+    "Sustainable Development: Development meeting present needs without compromising future capability.",
+    "Average Income: Income obtained by dividing total income by population used for comparing countries.",
+    "Measurement of Inequalities: Measures like Gini coefficient are used to measure inequality in income distribution."
+   ]
+  },
+  {
+   "heading": "3. Measuring Development and Its Limits",
+   "points": [
+    "Per capita income = national income ÷ population; it is the usual measure for comparing countries.",
+    "Per capita income hides inequality in the distribution of income.",
+    "HDI rests on three dimensions: health (life expectancy), education and standard of living (income).",
+    "Life-expectancy index = (actual age − 20) ÷ (85 − 20).",
+    "Sustainable development protects the capacity of future generations.",
+    "Development goals differ from person to person and may clash."
+   ]
+  }
+ ],
+ "definitions": [
+  {
+   "term": "विकास",
+   "englishTerm": "Development",
+   "definition": "जीवन में सुधार और प्रगति की प्रक्रिया जिसमें आय, सुविधाएँ और स्वतंत्रताएँ बढ़ती हैं।"
+  },
+  {
+   "term": "प्रति व्यक्ति आय",
+   "englishTerm": "Per Capita Income",
+   "definition": "राष्ट्रीय आय को कुल जनसंख्या से भाग देकर प्राप्त औसत आय।"
+  },
+  {
+   "term": "सकल घरेलू उत्पाद (GDP)",
+   "englishTerm": "Gross Domestic Product (GDP)",
+   "definition": "देश के भीतर एक वर्ष में उत्पादित सभी अंतिम वस्तुओं और सेवाओं का कुल मूल्य।"
+  },
+  {
+   "term": "राष्ट्रीय आय",
+   "englishTerm": "National Income",
+   "definition": "देश के सभी नागरिकों द्वारा एक वर्ष में अर्जित कुल आय।"
+  },
+  {
+   "term": "history_5",
+   "englishTerm": "history_5",
+   "definition": "Detailed definition 5 of the historical term"
+  },
+  {
+   "term": "history_6",
+   "englishTerm": "history_6",
+   "definition": "Detailed definition 6 of the historical term"
+  },
+  {
+   "term": "history_7",
+   "englishTerm": "history_7",
+   "definition": "Detailed definition 7 of the historical term"
+  },
+  {
+   "term": "history_8",
+   "englishTerm": "history_8",
+   "definition": "Detailed definition 8 of the historical term"
+  }
+ ],
+ "table": {
+  "title": "विकास — मुख्य पद एवं परिभाषाएँ",
+  "headers": [
+   "पद (Term)",
+   "परिभाषा (Definition)"
+  ],
+  "rows": [
+   [
+    "विकास",
+    "जीवन में सुधार और प्रगति की प्रक्रिया जिसमें आय, सुविधाएँ और स्वतंत्रताएँ बढ़ती हैं।"
+   ],
+   [
+    "प्रति व्यक्ति आय",
+    "राष्ट्रीय आय को कुल जनसंख्या से भाग देकर प्राप्त औसत आय।"
+   ],
+   [
+    "सकल घरेलू उत्पाद (GDP)",
+    "देश के भीतर एक वर्ष में उत्पादित सभी अंतिम वस्तुओं और सेवाओं का कुल मूल्य।"
+   ],
+   [
+    "राष्ट्रीय आय",
+    "देश के सभी नागरिकों द्वारा एक वर्ष में अर्जित कुल आय।"
+   ],
+   [
+    "मानव विकास सूचकांक",
+    "शिक्षा, स्वास्थ्य और आय के आधार पर मानव विकास का संयुक्त मापक।"
+   ],
+   [
+    "धारणीय विकास",
+    "वह विकास जो वर्तमान आवश्यकताओं को भविष्य की क्षमता से समझौता किए बिना पूरा करे।"
+   ],
+   [
+    "औसत आय",
+    "कुल आय को जनसंख्या से भाग देने पर प्राप्त आय जो देशों की तुलना में प्रयुक्त होती है।"
+   ],
+   [
+    "असमानताओं का मापन",
+    "आय वितरण में असमानता को मापने के लिए गिनी गुणांक जैसे मापक प्रयुक्त होते हैं।"
+   ]
+  ]
+ },
+ "tableEn": {
+  "title": "Development — Key Terms & Definitions",
+  "headers": [
+   "Term",
+   "Definition"
+  ],
+  "rows": [
+   [
+    "Development",
+    "The process of improvement and progress in life increasing income, facilities and freedoms."
+   ],
+   [
+    "Per Capita Income",
+    "The average income obtained by dividing national income by total population."
+   ],
+   [
+    "Gross Domestic Product (GDP)",
+    "The total value of all final goods and services produced within the country in a year."
+   ],
+   [
+    "National Income",
+    "The total income earned by all citizens of the country in a year."
+   ],
+   [
+    "Human Development Index (HDI)",
+    "The combined measure of human development based on education, health and income."
+   ],
+   [
+    "Sustainable Development",
+    "Development meeting present needs without compromising future capability."
+   ],
+   [
+    "Average Income",
+    "Income obtained by dividing total income by population used for comparing countries."
+   ],
+   [
+    "Measurement of Inequalities",
+    "Measures like Gini coefficient are used to measure inequality in income distribution."
+   ]
+  ]
+ },
+ "importantFacts": [
+  "जीवन में सुधार और प्रगति की प्रक्रिया जिसमें आय, सुविधाएँ और स्वतंत्रताएँ बढ़ती हैं।",
+  "राष्ट्रीय आय को कुल जनसंख्या से भाग देकर प्राप्त औसत आय।",
+  "देश के भीतर एक वर्ष में उत्पादित सभी अंतिम वस्तुओं और सेवाओं का कुल मूल्य।",
+  "देश के सभी नागरिकों द्वारा एक वर्ष में अर्जित कुल आय।",
+  "शिक्षा, स्वास्थ्य और आय के आधार पर मानव विकास का संयुक्त मापक।",
+  "वह विकास जो वर्तमान आवश्यकताओं को भविष्य की क्षमता से समझौता किए बिना पूरा करे।",
+  "कुल आय को जनसंख्या से भाग देने पर प्राप्त आय जो देशों की तुलना में प्रयुक्त होती है।",
+  "आय वितरण में असमानता को मापने के लिए गिनी गुणांक जैसे मापक प्रयुक्त होते हैं।",
+  "प्रति व्यक्ति आय केवल औसत है, इसलिए यह धनी और निर्धन के बीच के अंतर को छिपा देती है।",
+  "HDI का विकास 1990 में महबूब उल हक तथा अमर्त्य सेन के विचारों की पृष्ठभूमि में UNDP द्वारा किया गया।",
+  "भूजल का अति-दोहन धारणीय विकास के लिए एक प्रमुख चिंता है।",
+  "This is important fact 12 about the historical chapter"
+ ],
+ "importantFactsEn": [
+  "The process of improvement and progress in life increasing income, facilities and freedoms.",
+  "The average income obtained by dividing national income by total population.",
+  "The total value of all final goods and services produced within the country in a year.",
+  "The total income earned by all citizens of the country in a year.",
+  "The combined measure of human development based on education, health and income.",
+  "Development meeting present needs without compromising future capability.",
+  "Income obtained by dividing total income by population used for comparing countries.",
+  "Measures like Gini coefficient are used to measure inequality in income distribution.",
+  "Per capita income is only an average, so it hides the gap between rich and poor.",
+  "HDI was developed by UNDP in 1990 against the background of ideas of Mahbub ul Haq and Amartya Sen.",
+  "Over-extraction of groundwater is a major concern for sustainable development."
+ ],
+ "mcqs": [
+  {
+   "id": "socialscience10-ch18-m1",
+   "chapterId": 18,
+   "chapterTitle": "अध्याय 18",
+   "chapterTitleEn": "Chapter 18",
+   "topicId": "socialscience10-18-t1",
+   "subTopicId": "socialscience10-18-t1-s2",
+   "topicCode": "18.1",
+   "layer": 2,
+   "difficulty": "easy",
+   "source": "ncert",
+   "year": "NCERT",
+   "questionType": "mcq",
+   "question": "सामान्यतः किसी देश का विकास किस आधार पर निर्धारित किया जा सकता है?",
+   "questionEn": "Development of a country can generally be determined by:",
+   "options": [
+    "उसकी प्रति व्यक्ति आय, औसत साक्षरता स्तर तथा लोगों की स्वास्थ्य स्थिति से",
+    "केवल प्रति व्यक्ति आय से",
+    "केवल क्षेत्रफल के आकार से",
+    "केवल जनसंख्या के आकार से"
+   ],
+   "optionsEn": [
+    "Its per capita income, average literacy level and health status of its people",
+    "Its per capita income alone",
+    "Its geographical area alone",
+    "Its total population size alone"
+   ],
+   "correctIndex": 0,
+   "explanation": "किसी देश का समग्र विकास केवल आय से नहीं बल्कि प्रति व्यक्ति आय, औसत साक्षरता स्तर (शिक्षा) और स्वास्थ्य स्थिति (जीवन प्रत्याशा) से मापा जाता है।",
+   "explanationEn": "Overall development of a country is determined by per capita income, average literacy level and health status of its people."
+  },
+  {
+   "id": "socialscience10-ch18-m2",
+   "chapterId": 18,
+   "chapterTitle": "अध्याय 18",
+   "chapterTitleEn": "Chapter 18",
+   "topicId": "socialscience10-18-t2",
+   "subTopicId": "socialscience10-18-t2-s1",
+   "topicCode": "18.2",
+   "layer": 2,
+   "difficulty": "easy",
+   "source": "ncert",
+   "year": "NCERT",
+   "questionType": "mcq",
+   "question": "निम्नलिखित पड़ोसी देशों में से मानव विकास (HDI) के लिहाज से किस देश की स्थिति भारत से बेहतर रही है?",
+   "questionEn": "Which of the following neighbouring countries has better performance in terms of human development (HDI) than India?",
+   "options": [
+    "बांग्लादेश",
+    "श्रीलंका",
+    "नेपाल",
+    "पाकिस्तान"
+   ],
+   "optionsEn": [
+    "Bangladesh",
+    "Sri Lanka",
+    "Nepal",
+    "Pakistan"
+   ],
+   "correctIndex": 1,
+   "explanation": "एनसीईआरटी की मानव विकास रिपोर्ट तालिका के अनुसार श्रीलंका (जीवन प्रत्याशा, स्कूली वर्ष व प्रति व्यक्ति GNI में) भारत से आगे है।",
+   "explanationEn": "As shown in NCERT's Human Development Report data, Sri Lanka ranks ahead of India on key HDI indicators."
+  },
+  {
+   "id": "socialscience10-ch18-m3",
+   "chapterId": 18,
+   "chapterTitle": "अध्याय 18",
+   "chapterTitleEn": "Chapter 18",
+   "topicId": "socialscience10-18-t1",
+   "subTopicId": "socialscience10-18-t1-s2",
+   "topicCode": "18.1",
+   "layer": 2,
+   "difficulty": "easy",
+   "source": "ncert",
+   "year": "NCERT",
+   "questionType": "mcq",
+   "question": "विश्व बैंक अपनी \"विश्व विकास रिपोर्ट\" में विभिन्न देशों का वर्गीकरण करने के लिए मुख्यतः किस मापदंड का उपयोग करता है?",
+   "questionEn": "What is the main criterion used by the World Bank in classifying different countries in its World Development Report?",
+   "options": [
+    "साक्षरता दर",
+    "शिशु मृत्यु दर",
+    "प्रति व्यक्ति आय (औसत आय)",
+    "भूमि क्षेत्रफल"
+   ],
+   "optionsEn": [
+    "Literacy rate",
+    "Infant mortality rate",
+    "Per Capita Income (Average income)",
+    "Land area"
+   ],
+   "correctIndex": 2,
+   "explanation": "विश्व बैंक विभिन्न देशों का वर्गीकरण करने के लिए देश की कुल आय को जनसंख्या से भाग देकर प्राप्त \"प्रति व्यक्ति आय\" का उपयोग करता है।",
+   "explanationEn": "The World Bank uses Per Capita Income (total income divided by total population) as the main criterion for classifying countries."
+  },
+  {
+   "id": "socialscience10-ch18-m4",
+   "chapterId": 18,
+   "chapterTitle": "अध्याय 18",
+   "chapterTitleEn": "Chapter 18",
+   "topicId": "socialscience10-18-t2",
+   "subTopicId": "socialscience10-18-t2-s4",
+   "topicCode": "18.2",
+   "layer": 2,
+   "difficulty": "easy",
+   "source": "ncert",
+   "year": "NCERT",
+   "questionType": "mcq",
+   "question": "किसी वर्ष में पैदा हुए 1,000 जीवित बच्चों में से एक वर्ष की आयु से पहले मर जाने वाले बच्चों के अनुपात को क्या कहा जाता है?",
+   "questionEn": "What is the number of children who die before the age of one year as a proportion of 1,000 live children born in that particular year called?",
+   "options": [
+    "निवल उपस्थिति अनुपात",
+    "साक्षरता दर",
+    "शरीर द्रव्यमान सूचकांक",
+    "शिशु मृत्यु दर (IMR)"
+   ],
+   "optionsEn": [
+    "Net Attendance Ratio",
+    "Literacy Rate",
+    "Body Mass Index",
+    "Infant Mortality Rate (IMR)"
+   ],
+   "correctIndex": 3,
+   "explanation": "एक वर्ष से कम आयु में प्रति 1,000 जीवित जन्मों पर होने वाली शिशु मृत्यु की संख्या को \"शिशु मृत्यु दर\" (Infant Mortality Rate) कहते हैं।",
+   "explanationEn": "Infant Mortality Rate (IMR) indicates the number of children dying before age one per 1,000 live births in that year."
+  },
+  {
+   "id": "socialscience10-ch18-m5",
+   "chapterId": 18,
+   "chapterTitle": "अध्याय 18",
+   "chapterTitleEn": "Chapter 18",
+   "topicId": "socialscience10-18-t2",
+   "subTopicId": "socialscience10-18-t2-s1",
+   "topicCode": "18.2",
+   "layer": 2,
+   "difficulty": "vvi",
+   "source": "vvi",
+   "year": "Board Practice",
+   "questionType": "mcq",
+   "question": "केरल में शिशु मृत्यु दर (IMR) हरियाणा की तुलना में बहुत कम होने का प्रमुख कारण क्या है?",
+   "questionEn": "Why does Kerala have a much lower Infant Mortality Rate (IMR) than Haryana?",
+   "options": [
+    "यहाँ स्वास्थ्य और शिक्षा की बुनियादी सुविधाओं की पर्याप्त व्यवस्था है",
+    "केरल की प्रति व्यक्ति आय हरियाणा से दोगुनी है",
+    "केरल में कोई अस्पताल नहीं है",
+    "केरल में केवल भारी उद्योग हैं"
+   ],
+   "optionsEn": [
+    "Because it has adequate provision of basic health and educational facilities",
+    "Because Kerala's per capita income is double that of Haryana",
+    "Because Kerala has no hospitals",
+    "Because Kerala relies solely on heavy industries"
+   ],
+   "correctIndex": 0,
+   "explanation": "केरल में शिशु मृत्यु दर कम होने का कारण वहाँ स्वास्थ्य व शिक्षा की बुनियादी सार्वजनिक सुविधाओं तथा PDS का बेहतर होना है।",
+   "explanationEn": "Kerala has a low IMR because it provides adequate basic health, educational facilities and an effective PDS."
+  },
+  {
+   "id": "socialscience10-ch18-m6",
+   "chapterId": 18,
+   "chapterTitle": "अध्याय 18",
+   "chapterTitleEn": "Chapter 18",
+   "topicId": "socialscience10-18-t2",
+   "subTopicId": "socialscience10-18-t2-s4",
+   "topicCode": "18.2",
+   "layer": 2,
+   "difficulty": "medium",
+   "source": "ncert",
+   "year": "NCERT Exemplar",
+   "questionType": "mcq",
+   "question": "वयस्कों के पोषण स्तर को जाँचने के लिए \"शरीर द्रव्यमान सूचकांक\" (BMI) की गणना का सही सूत्र क्या है?",
+   "questionEn": "What is the correct formula to compute Body Mass Index (BMI) for assessing adult nutrition?",
+   "options": [
+    "ऊँचाई (मीटर) ÷ भार (किग्रा)",
+    "भार (किग्रा) ÷ [ऊँचाई (मीटर)]²",
+    "भार (ग्राम) × ऊँचाई (सेमी)",
+    "[भार (किग्रा)]² ÷ ऊँचाई (मीटर)"
+   ],
+   "optionsEn": [
+    "Height (m) ÷ Weight (kg)",
+    "Weight (kg) ÷ [Height (m)]²",
+    "Weight (g) × Height (cm)",
+    "[Weight (kg)]² ÷ Height (m)"
+   ],
+   "correctIndex": 1,
+   "explanation": "व्यक्ति के किलोग्राम में भार को मीटर में नापी गई ऊँचाई के वर्ग से भाग देने पर BMI प्राप्त होता है (<18.5 अल्पपोषित; >25 अधिक भार)।",
+   "explanationEn": "BMI is calculated by dividing weight in kg by the square of height in metres (<18.5 = undernourished; >25 = overweight)."
+  },
+  {
+   "id": "socialscience10-ch18-m7",
+   "chapterId": 18,
+   "chapterTitle": "अध्याय 18",
+   "chapterTitleEn": "Chapter 18",
+   "topicId": "socialscience10-18-t2",
+   "subTopicId": "socialscience10-18-t2-s1",
+   "topicCode": "18.2",
+   "layer": 2,
+   "difficulty": "medium",
+   "source": "practice",
+   "year": "Board Practice",
+   "questionType": "mcq",
+   "question": "संयुक्त राष्ट्र विकास कार्यक्रम (UNDP) की मानव विकास रिपोर्ट देशों की तुलना किन तीन प्रमुख आधारों पर करती है?",
+   "questionEn": "On which three criteria does the UNDP Human Development Report compare countries?",
+   "options": [
+    "केवल सैन्य शक्ति, क्षेत्रफल और निर्यात",
+    "जनसंख्या, खनिज भंडार और वन क्षेत्र",
+    "लोगों का शैक्षिक स्तर, स्वास्थ्य स्थिति (जीवन प्रत्याशा) और प्रति व्यक्ति आय",
+    "केवल कर संग्रह और औद्योगिक उत्पादन"
+   ],
+   "optionsEn": [
+    "Military strength, area and exports alone",
+    "Population, mineral reserves and forest cover",
+    "Educational levels of the people, their health status and per capita income",
+    "Tax revenue and industrial output alone"
+   ],
+   "correctIndex": 2,
+   "explanation": "UNDP द्वारा प्रकाशित मानव विकास रिपोर्ट देशों की तुलना शिक्षा, स्वास्थ्य स्थिति (जन्म के समय आयु) व प्रति व्यक्ति आय के आधार पर करती है।",
+   "explanationEn": "The UNDP Human Development Report compares countries based on educational levels, health status and per capita income."
+  },
+  {
+   "id": "socialscience10-ch18-m8",
+   "chapterId": 18,
+   "chapterTitle": "अध्याय 18",
+   "chapterTitleEn": "Chapter 18",
+   "topicId": "socialscience10-18-t2",
+   "subTopicId": "socialscience10-18-t2-s1",
+   "topicCode": "18.2",
+   "layer": 2,
+   "difficulty": "medium",
+   "source": "ncert-exemplar",
+   "year": "NCERT Exemplar",
+   "questionType": "mcq",
+   "question": "एक भूमिहीन ग्रामीण मजदूर की विकास के लिए सबसे संभावित आकांक्षा क्या होगी?",
+   "questionEn": "What is likely to be the most important developmental goal of a landless rural labourer?",
+   "options": [
+    "फसल के लिए न्यूनतम समर्थन मूल्य बढ़ाना",
+    "विदेश में उच्च शिक्षा के लिए छात्रवृत्ति",
+    "बड़ी कारखाना इकाई स्थापित करना",
+    "काम करने के अधिक दिन और बेहतर मजदूरी तथा बच्चों के लिए स्थानीय उत्तम स्कूल"
+   ],
+   "optionsEn": [
+    "Higher support price for farm produce",
+    "Scholarship to study abroad",
+    "Setting up a large factory",
+    "More days of work, better wages and a quality local school for children"
+   ],
+   "correctIndex": 3,
+   "explanation": "भूमिहीन ग्रामीण मजदूर के पास भूमि न होने के कारण उसकी प्राथमिकता अधिक दिन रोजगार, बेहतर मजदूरी व बच्चों की स्थानीय शिक्षा होती है।",
+   "explanationEn": "A landless rural labourer seeks more days of work, better wages and good local schooling for their children."
+  },
+  {
+   "id": "socialscience10-ch18-m9",
+   "chapterId": 18,
+   "chapterTitle": "अध्याय 18",
+   "chapterTitleEn": "Chapter 18",
+   "topicId": "socialscience10-18-t2",
+   "subTopicId": "socialscience10-18-t2-s2",
+   "topicCode": "18.2",
+   "layer": 2,
+   "difficulty": "vvi",
+   "source": "vvi",
+   "year": "Board Practice",
+   "questionType": "mcq",
+   "question": "\"हमने विश्व को अपने पूर्वजों से उत्तराधिकार में प्राप्त नहीं किया है, हमने इसे अपने बच्चों से उधार लिया है\"—यह कथन विकास के किस पहलू पर बल देता है?",
+   "questionEn": "\"We have not inherited the world from our forefathers — we have borrowed it from our children.\" This quote emphasises:",
+   "options": [
+    "विकास की धारणीयता (Sustainability)",
+    "केवल औद्योगीकरण",
+    "जनसंख्या वृद्धि",
+    "अल्पकालीन लाभ"
+   ],
+   "optionsEn": [
+    "Sustainability of development",
+    "Rapid industrialisation alone",
+    "Population growth",
+    "Short-term profit"
+   ],
+   "correctIndex": 0,
+   "explanation": "यह प्रसिद्ध कथन प्राकृतिक संसाधनों के विवेकपूर्ण उपयोग और भावी पीढ़ियों के लिए उन्हें सुरक्षित रखने (धारणीय विकास) पर बल देता है।",
+   "explanationEn": "This quote highlights sustainable development—preserving resources and environment for future generations."
+  },
+  {
+   "id": "socialscience10-ch18-m10",
+   "chapterId": 18,
+   "chapterTitle": "अध्याय 18",
+   "chapterTitleEn": "Chapter 18",
+   "topicId": "socialscience10-18-t1",
+   "subTopicId": "socialscience10-18-t1-s2",
+   "topicCode": "18.1",
+   "layer": 2,
+   "difficulty": "medium",
+   "source": "practice",
+   "year": "Board Practice",
+   "questionType": "statement",
+   "question": "औसत आय (प्रति व्यक्ति आय) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. औसत आय विभिन्न देशों के बीच तुलना करने के लिए उपयोगी होती है।\n2. औसत आय यह नहीं बताती कि आय लोगों के बीच किस प्रकार वितरित है (यह असमानताओं को छिपाती है)।\nसही कथन चुनिए:",
+   "questionEn": "Consider the following statements regarding Average (Per Capita) Income:\n1. Average income is useful for comparing different countries.\n2. Average income does not tell us how income is distributed among people (it hides disparities).\nChoose the correct option:",
+   "options": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न तो 1, न ही 2"
+   ],
+   "optionsEn": [
+    "Only 1",
+    "Only 2",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "correctIndex": 2,
+   "explanation": "दोनों कथन सत्य हैं: औसत आय तुलना में उपयोगी है परंतु अमीरी-गरीबी की असमानता को छिपा देती है।",
+   "explanationEn": "Both statements are correct: average income aids comparison across nations, yet hides income disparities within a country."
+  },
+  {
+   "id": "socialscience10-ch18-m11",
+   "chapterId": 18,
+   "chapterTitle": "अध्याय 18",
+   "chapterTitleEn": "Chapter 18",
+   "topicId": "socialscience10-18-t1",
+   "subTopicId": "socialscience10-18-t1-s1",
+   "topicCode": "18.1",
+   "layer": 2,
+   "difficulty": "hard",
+   "source": "ncert-exemplar",
+   "year": "NCERT Exemplar",
+   "questionType": "statement",
+   "question": "विकास के संदर्भ में निम्नलिखित में से कौन-सा कथन सही नहीं है?",
+   "questionEn": "Which of the following statements about development is INCORRECT?",
+   "options": [
+    "अलग-अलग लोगों के विकास के लक्ष्य अलग हो सकते हैं",
+    "एक व्यक्ति के लिए जो विकास है वह दूसरे के लिए विनाशकारी भी हो सकता है",
+    "किसी देश में केवल मुद्रा (व्यक्तिगत आय) के बल पर हर व्यक्ति संक्रामक रोगों और प्रदूषण से बच सकता है",
+    "लोग बेहतर जीवन के लिए आय के साथ-साथ सुरक्षा, समानता व आदर जैसे मिले-जुले लक्ष्य चाहते हैं"
+   ],
+   "optionsEn": [
+    "Different persons can have different developmental goals",
+    "What may be development for one may be destructive for another",
+    "Individual money in your pocket alone can protect you from infectious diseases and pollution",
+    "People look at a mix of goals including income, security, equality and respect"
+   ],
+   "correctIndex": 2,
+   "explanation": "व्यक्तिगत धन प्रदूषण-मुक्त वातावरण या संक्रामक रोगों से सुरक्षा नहीं खरीद सकता जब तक पूरा समुदाय व सरकार सार्वजनिक सुविधाएँ न जुटाएँ। अतः कथन (C) गलत है।",
+   "explanationEn": "Money in your pocket cannot buy a pollution-free environment or protect you from infectious diseases without public/community action. Statement (C) is incorrect."
+  },
+  {
+   "id": "socialscience10-ch18-m12",
+   "chapterId": 18,
+   "chapterTitle": "अध्याय 18",
+   "chapterTitleEn": "Chapter 18",
+   "topicId": "socialscience10-18-t1",
+   "subTopicId": "socialscience10-18-t1-s1",
+   "topicCode": "18.1",
+   "layer": 2,
+   "difficulty": "medium",
+   "source": "practice",
+   "year": "Board Practice",
+   "questionType": "statement",
+   "question": "संसाधनों और विकास की धारणीयता के संबंध में कथनों की जाँच कीजिए:\n1. भूमिगत जल एक नवीकरणीय संसाधन है, पर पुनर्भरण से अधिक उपयोग करने पर यह भी कम हो सकता है।\n2. कच्चा तेल एक अनवीकरणीय संसाधन है जिसके ज्ञात विश्व भंडार सीमित हैं।\nसही विकल्प चुनिए:",
+   "questionEn": "Examine the statements on sustainability of development:\n1. Groundwater is a renewable resource, yet extracting more than replenishment can deplete it.\n2. Crude oil is a non-renewable resource with limited known global reserves.\nChoose the correct option:",
+   "options": [
+    "केवल 1 सही है",
+    "1 और 2 दोनों सही हैं",
+    "केवल 2 सही है",
+    "दोनों गलत हैं"
+   ],
+   "optionsEn": [
+    "Only 1 is correct",
+    "Both 1 and 2 are correct",
+    "Only 2 is correct",
+    "Both are wrong"
+   ],
+   "correctIndex": 1,
+   "explanation": "नवीकरणीय (भूमिगत जल) और अनवीकरणीय (कच्चा तेल) दोनों संसाधनों का अविवेकपूर्ण दोहन भविष्य के विकास को संकट में डालता है। दोनों कथन सत्य हैं।",
+   "explanationEn": "Overusing renewable groundwater or exhausting finite crude oil both threaten sustainability. Both statements are true."
+  },
+  {
+   "id": "socialscience10-ch18-m13",
+   "chapterId": 18,
+   "chapterTitle": "अध्याय 18",
+   "chapterTitleEn": "Chapter 18",
+   "topicId": "socialscience10-18-t1",
+   "subTopicId": "socialscience10-18-t1-s1",
+   "topicCode": "18.1",
+   "layer": 2,
+   "difficulty": "hard",
+   "source": "vvi",
+   "year": "Board Practice",
+   "questionType": "assertion-reason",
+   "question": "अभिकथन (A): विकास के लिए व्यक्ति केवल अधिक आय के बजाय मिले-जुले लक्ष्यों (आय + सुरक्षा + सम्मान) को महत्व देते हैं।\nकारण (R): जीवन की गुणवत्ता केवल भौतिक वस्तुओं पर नहीं, बल्कि समान व्यवहार, स्वतंत्रता, सुरक्षा और आदर जैसी गैर-भौतिक चीजों पर भी निर्भर करती है।\nसही विकल्प चुनिए:",
+   "questionEn": "Assertion (A): For development, people look at a mix of goals rather than income alone.\nReason (R): Quality of life depends not only on material things, but also on non-material things like equal treatment, freedom, security and respect.\nChoose the correct option:",
+   "options": [
+    "A और R दोनों सत्य हैं किंतु R, A की व्याख्या नहीं है",
+    "A सत्य है किंतु R असत्य है",
+    "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है",
+    "A असत्य है किंतु R सत्य है"
+   ],
+   "optionsEn": [
+    "Both A and R are true but R is not the explanation of A",
+    "A is true but R is false",
+    "Both A and R are true and R is the correct explanation of A",
+    "A is false but R is true"
+   ],
+   "correctIndex": 2,
+   "explanation": "गैर-भौतिक आवश्यकताएँ (सुरक्षा, सम्मान, स्वतंत्रता, समान व्यवहार) जीवन की गुणवत्ता तय करती हैं, इसलिए लोग मिले-जुले विकास लक्ष्य चुनते हैं।",
+   "explanationEn": "Because non-material factors like security, dignity and equality strongly shape well-being, people pursue a mix of goals—R explains A."
+  },
+  {
+   "id": "socialscience10-ch18-m14",
+   "chapterId": 18,
+   "chapterTitle": "अध्याय 18",
+   "chapterTitleEn": "Chapter 18",
+   "topicId": "socialscience10-18-t2",
+   "subTopicId": "socialscience10-18-t2-s2",
+   "topicCode": "18.2",
+   "layer": 2,
+   "difficulty": "hard",
+   "source": "ncert-exemplar",
+   "year": "NCERT Exemplar",
+   "questionType": "assertion-reason",
+   "question": "अभिकथन (A): भारत के पंजाब और पश्चिमी उत्तर प्रदेश जैसे समृद्ध कृषि क्षेत्रों में भूमिगत जल स्तर तेजी से गिर रहा है।\nकारण (R): सिंचाई हेतु वर्षा द्वारा होने वाले पुनर्भरण की तुलना में नलकूपों से भूमिगत जल का दोहन कहीं अधिक हो रहा है।\nसही विकल्प चुनिए:",
+   "questionEn": "Assertion (A): Groundwater levels are falling rapidly in agriculturally prosperous regions like Punjab and western Uttar Pradesh.\nReason (R): People in these regions are extracting more groundwater for irrigation than is being replenished by rain.\nChoose the correct option:",
+   "options": [
+    "A और R दोनों सत्य हैं किंतु R, A की व्याख्या नहीं है",
+    "A सत्य है किंतु R असत्य है",
+    "A असत्य है किंतु R सत्य है",
+    "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है"
+   ],
+   "optionsEn": [
+    "Both A and R are true but R is not the explanation of A",
+    "A is true but R is false",
+    "A is false but R is true",
+    "Both A and R are true and R is the correct explanation of A"
+   ],
+   "correctIndex": 3,
+   "explanation": "नवीकरणीय होने के बावजूद जब हम वर्षा से होने वाले पुनर्भरण से अधिक पानी निकालते हैं तो भूमिगत जल का अति-उपयोग होता है।",
+   "explanationEn": "Over-extraction beyond natural rainfall replenishment directly explains why groundwater tables are dropping in Punjab and western UP."
+  },
+  {
+   "id": "socialscience10-ch18-m15",
+   "chapterId": 18,
+   "chapterTitle": "अध्याय 18",
+   "chapterTitleEn": "Chapter 18",
+   "topicId": "socialscience10-18-t2",
+   "subTopicId": "socialscience10-18-t2-s4",
+   "topicCode": "18.2",
+   "layer": 2,
+   "difficulty": "medium",
+   "source": "practice",
+   "year": "Board Practice",
+   "questionType": "case-based",
+   "question": "केस-आधारित प्रश्न: \"एक वयस्क व्यक्ति का वजन 45 किलोग्राम है और उसकी ऊँचाई 1.6 मीटर है। उसके शरीर द्रव्यमान सूचकांक (BMI) की गणना करने पर मान लगभग 17.58 आता है।\" इस व्यक्ति के पोषण स्तर के बारे में क्या निष्कर्ष निकलता है?",
+   "questionEn": "Case-based Question: \"An adult weighs 45 kg and has a height of 1.6 m, giving a Body Mass Index (BMI) of about 17.58.\" What does this indicate about the person's nutritional status?",
+   "options": [
+    "व्यक्ति अल्पपोषित (Undernourished) है क्योंकि BMI 18.5 से कम है",
+    "व्यक्ति अधिक भार वाला (Overweight) है",
+    "व्यक्ति सामान्य से अधिक पोषित है",
+    "BMI से पोषण का कोई संबंध नहीं है"
+   ],
+   "optionsEn": [
+    "The person is undernourished because BMI is less than 18.5",
+    "The person is overweight",
+    "The person is over-nourished",
+    "BMI has no relation to nutrition"
+   ],
+   "correctIndex": 0,
+   "explanation": "एनसीईआरटी के अनुसार यदि वयस्क का BMI 18.5 से कम है तो उसे अल्पपोषित (Undernourished) माना जाता है और 25 से अधिक होने पर अधिक भार वाला।",
+   "explanationEn": "According to NCERT norms, a BMI below 18.5 indicates the adult is undernourished, whereas above 25 indicates overweight."
+  },
+  {
+   "id": "socialscience10-ch18-m16",
+   "chapterId": 18,
+   "chapterTitle": "अध्याय 18",
+   "chapterTitleEn": "Chapter 18",
+   "topicId": "socialscience10-18-t1",
+   "subTopicId": "socialscience10-18-t1-s1",
+   "topicCode": "18.1",
+   "layer": 2,
+   "difficulty": "medium",
+   "source": "ncert-exemplar",
+   "year": "NCERT Exemplar",
+   "questionType": "case-based",
+   "question": "केस-आधारित प्रश्न: \"एक कंपनी शहर में सस्ती दरों पर फ्लैट बेच रही है, लेकिन वहाँ न कोई सरकारी स्कूल है, न सार्वजनिक अस्पताल, न साफ सड़कें और न ही राशन (PDS) प्रणाली की सुविधा।\" यहाँ किस आवश्यक विकास घटक की कमी है?",
+   "questionEn": "Case-based Question: \"A housing colony offers cheap flats, yet there is no government school, public clinic, clean street or Public Distribution System (PDS) shop nearby.\" Which vital component of development is missing here?",
+   "options": [
+    "केवल प्रति व्यक्ति आय",
+    "सार्वजनिक सुविधाएँ (Public Facilities)",
+    "विदेशी मुद्रा भंडार",
+    "निजी विलासिता वस्तुएँ"
+   ],
+   "optionsEn": [
+    "Per capita income alone",
+    "Public facilities",
+    "Foreign exchange reserves",
+    "Private luxury goods"
+   ],
+   "correctIndex": 1,
+   "explanation": "शिक्षा, स्वास्थ्य, स्वच्छता व राशन (PDS) जैसी सामूहिक सेवाएँ \"सार्वजनिक सुविधाएँ\" कहलाती हैं जिन्हें व्यक्तिगत पैसे से अकेले नहीं खरीदा जा सकता।",
+   "explanationEn": "Collective services like schooling, healthcare, sanitation and PDS shops are essential \"Public Facilities\" that individuals cannot buy on their own."
+  }
+ ],
+ "shortQuestions": [
+  {
+   "id": "socialscience10-ch18-s1",
+   "year": "NCERT",
+   "marks": 2,
+   "topicId": "socialscience10-18-t1",
+   "topicCode": "18.1",
+   "subTopicId": "socialscience10-18-t1-s2",
+   "question": "‘प्रति व्यक्ति आय’ (औसत आय) क्या है? इसकी एक प्रमुख सीमा लिखिए।",
+   "questionEn": "What is \"Per Capita Income\" (average income)? State one major limitation of using averages.",
+   "answer": "देश की कुल आय को कुल जनसंख्या से भाग देने पर प्राप्त आय को प्रति व्यक्ति आय कहते हैं। इसकी प्रमुख सीमा यह है कि यह तुलना में उपयोगी होने पर भी देश के भीतर आय की असमानताओं को छिपा देती है।",
+   "answerEn": "Per Capita Income is the total income of a country divided by its total population. Its major limitation is that while useful for comparison, it hides disparities in how income is distributed among citizens.",
+   "answerPoints": [
+    "सूत्र: प्रति व्यक्ति आय = देश की कुल आय ÷ देश की कुल जनसंख्या।",
+    "सीमा: यह अमीर और गरीब के बीच आय के वितरण की असमानता तथा स्वास्थ्य-शिक्षा जैसे पहलुओं को नहीं दर्शाती।"
+   ],
+   "answerPointsEn": [
+    "Formula: Per Capita Income = Total Income ÷ Total Population.",
+    "Limitation: Hides income distribution disparities and ignores non-income indicators like health and education."
+   ]
+  },
+  {
+   "id": "socialscience10-ch18-s2",
+   "year": "NCERT",
+   "marks": 2,
+   "topicId": "socialscience10-18-t2",
+   "topicCode": "18.2",
+   "subTopicId": "socialscience10-18-t2-s1",
+   "question": "UNDP द्वारा प्रकाशित मानव विकास सूचकांक (HDI) के तीन मुख्य घटक कौन-से हैं?",
+   "questionEn": "Name the three main indicators used by UNDP to calculate the Human Development Index (HDI).",
+   "answer": "संयुक्त राष्ट्र विकास कार्यक्रम (UNDP) अपनी मानव विकास रिपोर्ट में देशों की तुलना तीन मुख्य आधारों पर करता है: (1) प्रति व्यक्ति आय (GNI), (2) शैक्षिक स्तर (साक्षरता/स्कूली वर्ष), और (3) स्वास्थ्य स्थिति (जन्म के समय जीवन प्रत्याशा)।",
+   "answerEn": "UNDP compares countries in its Human Development Report using three indicators: (1) Per Capita Income (GNI), (2) Educational levels (schooling years/literacy), and (3) Health status (life expectancy at birth).",
+   "answerPoints": [
+    "आर्थिक आधार: प्रति व्यक्ति आय (सकल राष्ट्रीय आय)।",
+    "सामाजिक आधार: लोगों का शैक्षिक स्तर तथा स्वास्थ्य स्थिति (जन्म के समय संभावित आयु)।"
+   ],
+   "answerPointsEn": [
+    "Economic indicator: Per Capita Income (GNI).",
+    "Social indicators: Educational levels and Health status (life expectancy at birth)."
+   ]
+  },
+  {
+   "id": "socialscience10-ch18-s3",
+   "year": "NCERT Exemplar",
+   "marks": 2,
+   "topicId": "socialscience10-18-t2",
+   "topicCode": "18.2",
+   "subTopicId": "socialscience10-18-t2-s1",
+   "question": "आय के अतिरिक्त वे कौन-से चार कारक हैं जिन्हें लोग अपने विकास के लिए महत्वपूर्ण मानते हैं?",
+   "questionEn": "Apart from income, mention four factors that people consider important for their development.",
+   "answer": "आय के अतिरिक्त लोग समान व्यवहार, स्वतंत्रता, सुरक्षा और दूसरों से आदर मिलने जैसी गैर-भौतिक वस्तुओं को भी अपने विकास और बेहतर जीवन के लिए अत्यंत आवश्यक मानते हैं।",
+   "answerEn": "Besides income, people value non-material goals such as equal treatment, freedom, security and respect from others for a better quality of life.",
+   "answerPoints": [
+    "समान व्यवहार (भेदभाव से मुक्ति) तथा व्यक्तिगत स्वतंत्रता।",
+    "कार्यस्थल व परिवार में सुरक्षा तथा दूसरों से सम्मान (आदर)।"
+   ],
+   "answerPointsEn": [
+    "Equal treatment (freedom from discrimination) and personal freedom.",
+    "Security at workplace/home and respect from others."
+   ]
+  },
+  {
+   "id": "socialscience10-ch18-s4",
+   "year": "NCERT",
+   "marks": 2,
+   "topicId": "socialscience10-18-t2",
+   "topicCode": "18.2",
+   "subTopicId": "socialscience10-18-t2-s4",
+   "question": "‘शिशु मृत्यु दर’ (IMR) और ‘निवल उपस्थिति अनुपात’ (Net Attendance Ratio) को परिभाषित कीजिए।",
+   "questionEn": "Define \"Infant Mortality Rate\" (IMR) and \"Net Attendance Ratio\".",
+   "answer": "शिशु मृत्यु दर किसी वर्ष में पैदा हुए 1,000 जीवित बच्चों में से 1 वर्ष की आयु से पहले मरने वाले बच्चों का अनुपात है। निवल उपस्थिति अनुपात 14–15 वर्ष के स्कूल जाने वाले बच्चों का उस आयु वर्ग के कुल बच्चों के साथ प्रतिशत है।",
+   "answerEn": "Infant Mortality Rate is the number of children dying before age one per 1,000 live births in that year. Net Attendance Ratio is the total number of children aged 14–15 attending school as a percentage of total children in that age group.",
+   "answerPoints": [
+    "शिशु मृत्यु दर (IMR): प्रति 1,000 जीवित जन्मों में 1 वर्ष की आयु से पूर्व मृत्यु होने वाले शिशुओं की संख्या।",
+    "निवल उपस्थिति अनुपात: 14–15 वर्ष आयु वर्ग के कुल बच्चों में से स्कूल जाने वाले बच्चों का प्रतिशत।"
+   ],
+   "answerPointsEn": [
+    "IMR: Children dying before age one per 1,000 live births in a given year.",
+    "Net Attendance Ratio: Percentage of children aged 14–15 years attending school out of total children in that age group."
+   ]
+  },
+  {
+   "id": "socialscience10-ch18-s5",
+   "year": "Board Practice",
+   "marks": 2,
+   "topicId": "socialscience10-18-t2",
+   "topicCode": "18.2",
+   "subTopicId": "socialscience10-18-t2-s2",
+   "question": "धारणीय विकास (Sustainable Development) क्यों महत्वपूर्ण है? दो कारण लिखिए।",
+   "questionEn": "Why is the issue of sustainability important for development? Give two reasons.",
+   "answer": "धारणीय विकास इसलिए जरूरी है ताकि नवीकरणीय संसाधनों (जैसे भू-जल) का दोहन पुनर्भरण से अधिक न हो और अनवीकरणीय संसाधन (जैसे कच्चा तेल) भावी पीढ़ियों के लिए बचे रहें व पर्यावरणीय संतुलन बना रहे।",
+   "answerEn": "Sustainability is vital so that renewable resources like groundwater are not depleted faster than replenishment, and finite non-renewable resources like crude oil and ecological balance are preserved for future generations.",
+   "answerPoints": [
+    "पर्यावरणीय गिरावट को रोकना और भूमिगत जल जैसे नवीकरणीय संसाधनों की रक्षा करना।",
+    "कोयला व कच्चे तेल जैसे सीमित अनवीकरणीय संसाधनों के साथ भावी पीढ़ियों के विकास अवसर सुरक्षित रखना।"
+   ],
+   "answerPointsEn": [
+    "Prevents ecological degradation and overuse of renewable resources like groundwater.",
+    "Preserves finite non-renewable reserves (oil, coal) and development opportunities for future generations."
+   ]
+  },
+  {
+   "id": "socialscience10-ch18-s6",
+   "year": "Board Practice",
+   "marks": 2,
+   "topicId": "socialscience10-18-t1",
+   "topicCode": "18.1",
+   "subTopicId": "socialscience10-18-t1-s1",
+   "question": "‘सार्वजनिक सुविधाएँ’ क्या होती हैं? भारत में इनकी आवश्यकता के दो उदाहरण दीजिए।",
+   "questionEn": "What are \"public facilities\"? Give two examples explaining why they are needed.",
+   "answer": "वे सेवाएँ व वस्तुएँ जो सरकार/समुदाय द्वारा सामूहिक रूप से सबके लिए उपलब्ध कराई जाती हैं, सार्वजनिक सुविधाएँ कहलाती हैं (जैसे सरकारी स्कूल, अस्पताल, PDS राशन दुकानें)। व्यक्तिगत पैसा प्रदूषण-मुक्त हवा या संक्रामक रोगों से सुरक्षा अकेले नहीं खरीद सकता।",
+   "answerEn": "Goods and services provided collectively for all citizens are public facilities (e.g., government schools, hospitals, PDS shops). Individual money cannot buy a pollution-free environment or shield against infectious diseases on its own.",
+   "answerPoints": [
+    "सामूहिक व्यवस्था सस्ती और सबके लिए सुलभ होती है (जैसे गाँव का सरकारी स्कूल व स्वास्थ्य केंद्र)।",
+    "रुपये से अकेले प्रदूषण-मुक्त वातावरण, मिलावट-रहित दवाएँ या संक्रामक रोगों से बचाव नहीं खरीदा जा सकता।"
+   ],
+   "answerPointsEn": [
+    "Collective provision is the cheapest and most accessible way to deliver schooling, healthcare and PDS rations.",
+    "Individual money alone cannot buy a pollution-free environment, unadulterated medicines or community protection from epidemics."
+   ]
+  },
+  {
+   "id": "social10-ch18-s7",
+   "year": "NCERT Exemplar",
+   "marks": 2,
+   "question": "Short question 7",
+   "questionEn": "Short question 7 explanation",
+   "answerPoints": [
+    "Answer point 7",
+    "Answer point 8"
+   ],
+   "topicId": "social10-1-t1",
+   "topicCode": "1.1",
+   "subTopicId": "social10-1-t1-s1"
+  },
+  {
+   "id": "social10-ch18-s8",
+   "year": "NCERT Exemplar",
+   "marks": 2,
+   "question": "Short question 8",
+   "questionEn": "Short question 8 explanation",
+   "answerPoints": [
+    "Answer point 8",
+    "Answer point 9"
+   ],
+   "topicId": "social10-1-t1",
+   "topicCode": "1.1",
+   "subTopicId": "social10-1-t1-s1"
+  }
+ ],
+ "longQuestions": [
+  {
+   "id": "socialscience10-ch18-l1",
+   "year": "NCERT",
+   "marks": 5,
+   "topicId": "socialscience10-18-t2",
+   "topicCode": "18.2",
+   "subTopicId": "socialscience10-18-t2-s1",
+   "question": "विकास मापने का यूएनडीपी (UNDP) का मापदंड किन पहलुओं में विश्व बैंक के मापदंड से अलग है? हरियाणा, केरल और बिहार के उदाहरण से स्पष्ट कीजिए।",
+   "questionEn": "In what respects is the criterion used by the UNDP for measuring development different from the one used by the World Bank? Illustrate with Haryana, Kerala and Bihar.",
+   "answer": "विश्व बैंक केवल प्रति व्यक्ति आय को विकास का मापदंड मानता है, जबकि UNDP आय के साथ-साथ शिक्षा और स्वास्थ्य (जीवन प्रत्याशा) को जोड़ता है। हरियाणा की प्रति व्यक्ति आय केरल से अधिक होने पर भी केरल कम शिशु मृत्यु दर व उच्च साक्षरता के कारण मानव विकास में बेहतर है।",
+   "answerEn": "While the World Bank uses Per Capita Income alone, UNDP combines income with education and health (life expectancy). Although Haryana has higher per capita income than Kerala, Kerala leads in human development due to far lower IMR and higher literacy.",
+   "answerPoints": [
+    "विश्व बैंक मानदंड: केवल \"प्रति व्यक्ति आय\" (औसत आय) पर आधारित, जो अमीरी-गरीबी की खाई और जीवन-गुणवत्ता नहीं दिखाता।",
+    "UNDP (मानव विकास रिपोर्ट) मानदंड: प्रति व्यक्ति आय + शैक्षिक स्तर (स्कूली वर्ष/साक्षरता) + स्वास्थ्य स्थिति (जीवन प्रत्याशा)।",
+    "हरियाणा बनाम केरल आय: हरियाणा की प्रति व्यक्ति आय केरल व बिहार दोनों से अधिक है।",
+    "मानव सूचकों में केरल की बढ़त: केरल में शिशु मृत्यु दर (IMR) हरियाणा से बहुत कम है और साक्षरता व स्कूल उपस्थिति अनुपात काफी ऊँचा है।",
+    "कारण व निष्कर्ष: केरल में सार्वजनिक स्वास्थ्य, शिक्षा और PDS जैसी सुविधाओं की बेहतर व्यवस्था सिद्ध करती है कि केवल ऊँची आय पर्याप्त नहीं।"
+   ],
+   "answerPointsEn": [
+    "World Bank criterion: Relies solely on Per Capita Income, hiding inequalities and ignoring quality of life.",
+    "UNDP (Human Development Report) criterion: Combines Per Capita Income + Educational attainment + Health status (life expectancy).",
+    "Haryana vs Kerala income: Haryana records higher per capita income than both Kerala and Bihar.",
+    "Kerala's lead in human indicators: Kerala has a vastly lower IMR, higher literacy and stronger secondary school attendance than Haryana.",
+    "Conclusion: Kerala's strong public healthcare, schooling and PDS prove income alone cannot capture true development."
+   ]
+  },
+  {
+   "id": "socialscience10-ch18-l2",
+   "year": "NCERT",
+   "marks": 5,
+   "topicId": "socialscience10-18-t2",
+   "topicCode": "18.2",
+   "subTopicId": "socialscience10-18-t2-s2",
+   "question": "“पृथ्वी के पास सब लोगों की आवश्यकताओं को पूरा करने के लिए पर्याप्त संसाधन हैं, लेकिन एक भी व्यक्ति के लालच को पूरा करने के लिए नहीं।” — यह कथन विकास की चर्चा में कैसे प्रासंगिक है?",
+   "questionEn": "\"The Earth has enough resources to meet the needs of all but not enough to satisfy the greed of even one person.\" How is this statement relevant to the discussion of development?",
+   "answer": "महात्मा गांधी का यह कथन विकास की धारणीयता से जुड़ा है: प्रकृति ने हमें जीवन के लिए पर्याप्त संसाधन दिए हैं, परंतु अंधाधुंध दोहन व लालच से भू-जल और कच्चे तेल जैसे संसाधन समाप्त हो रहे हैं और भावी पीढ़ियों का भविष्य संकट में पड़ रहा है।",
+   "answerEn": "This statement captures the essence of sustainable development: Earth provides adequately for human needs, yet reckless exploitation driven by greed depletes groundwater, crude oil and forests, endangering future generations.",
+   "answerPoints": [
+    "आवश्यकता बनाम लालच: टिकाऊ विकास मानव की मूलभूत आवश्यकताओं (भोजन, आवास, शिक्षा, स्वास्थ्य) की पूर्ति पर केंद्रित है, न कि असीमित उपभोग पर।",
+    "भूमिगत जल का संकट: नवीकरणीय होने पर भी पंजाब व पश्चिमी यूपी में लालच व अति-दोहन से ~300 जिलों में भू-जल 4 मीटर से ज्यादा गिरा है।",
+    "कच्चे तेल की समाप्ति: अनवीकरणीय जीवाश्म ईंधन के भंडार सीमित (~50 वर्ष) हैं, जिनका अंधाधुंध प्रयोग ऊर्जा संकट व प्रदूषण ला रहा है।",
+    "पर्यावरणीय क्षरण: वनोन्मूलन व औद्योगिक प्रदूषण किसी एक देश की सीमा में नहीं रहते, बल्कि संपूर्ण पृथ्वी के भविष्य को खतरे में डालते हैं।",
+    "समाधान: संसाधनों का न्यायसंगत वितरण, पुनर्चक्रण व स्वच्छ ऊर्जा अपनाकर ही वर्तमान व भावी पीढ़ियों का विकास संभव है।"
+   ],
+   "answerPointsEn": [
+    "Need vs Greed: Sustainable development satisfies genuine human needs while curbing wasteful overconsumption.",
+    "Groundwater crisis: Even renewable groundwater fell by >4 m in ~300 Indian districts due to excessive irrigation extraction.",
+    "Crude oil limits: Non-renewable fossil fuel reserves are finite (~50 years left globally), warning against reckless use.",
+    "Shared ecological consequences: Environmental degradation crosses national boundaries and harms humanity as a whole.",
+    "Way forward: Equitable distribution, conservation and shift to renewable energy ensure development lasts for future generations."
+   ]
+  },
+  {
+   "id": "socialscience10-ch18-l3",
+   "year": "NCERT Exemplar",
+   "marks": 5,
+   "topicId": "socialscience10-18-t1",
+   "topicCode": "18.1",
+   "subTopicId": "socialscience10-18-t1-s1",
+   "question": "“विभिन्न व्यक्तियों के विकास के लक्ष्य अलग-अलग और कई बार परस्पर विरोधी भी हो सकते हैं, और लोग विकास के लिए मिले-जुले लक्ष्यों को देखते हैं।” — इस कथन को उपयुक्त उदाहरणों से सिद्ध कीजिए।",
+   "questionEn": "\"Different persons can have different as well as conflicting developmental goals, and people look at a mix of goals for development.\" Prove with suitable examples.",
+   "answer": "व्यक्ति की परिस्थिति के अनुसार लक्ष्य बदलते हैं—एक भूमिहीन मजदूर, पंजाब का अमीर किसान और शहरी लड़की की आकांक्षाएँ भिन्न हैं; बाँध से उद्योगपति को लाभ व आदिवासी को हानि होती है; और नौकरी चुनते समय लोग वेतन के साथ सुरक्षा व सम्मान भी देखते हैं।",
+   "answerEn": "Goals vary by life situation—a landless labourer, prosperous Punjab farmer and urban girl hold distinct goals; dams benefit industrialists while displacing tribals; and workers weigh security, freedom and respect alongside salary.",
+   "answerPoints": [
+    "अलग-अलग लक्ष्य: भूमिहीन मजदूर अधिक दिन मजदूरी व स्थानीय स्कूल चाहता है, जबकि पंजाब का समृद्ध किसान ऊँचा समर्थन मूल्य व बच्चों की विदेश शिक्षा।",
+    "शहरी महिला की आकांक्षा: भाई जैसी स्वतंत्रता व अपने निर्णय स्वयं लेने की आजादी।",
+    "परस्पर विरोधी लक्ष्य: उद्योगपति अधिक बिजली हेतु बड़े बाँध चाहते हैं, परंतु इससे प्रभावित किसान व आदिवासी विस्थापन व जलमग्नता का विरोध करते हैं।",
+    "आय से परे गैर-भौतिक लक्ष्य: वेतन के साथ-साथ बराबरी का व्यवहार, स्वतंत्रता, सुरक्षा व दूसरों से आदर।",
+    "मिला-जुला लक्ष्य: दूर अधिक वेतन की नौकरी के बजाय लोग परिवार की सुरक्षा, सीखने के अवसर व सम्मानजनक कार्य वातावरण वाली नौकरी चुनते हैं।"
+   ],
+   "answerPointsEn": [
+    "Diverse goals: A landless labourer seeks steady wages and local school, whereas a prosperous farmer wants higher crop prices.",
+    "Gender aspiration: An urban girl desires equal freedom as her brother and independence to decide her career.",
+    "Conflicting goals: Industrialists want large dams for power, while displaced farmers/tribals oppose submergence of their land and homes.",
+    "Non-material goals: People value equal treatment, freedom, security and respect just as strongly as higher income.",
+    "Mix of goals: Workers often prefer a slightly lower-paying job with job security, family time and dignity over an insecure high-paying job."
+   ]
+  },
+  {
+   "id": "socialscience10-ch18-l4",
+   "year": "Board Practice",
+   "marks": 5,
+   "topicId": "socialscience10-18-t2",
+   "topicCode": "18.2",
+   "subTopicId": "socialscience10-18-t2-s3",
+   "question": "हम औसत का प्रयोग क्यों करते हैं? राष्ट्रीय विकास की तुलना में इसके प्रयोग से जुड़ी कौन-सी महत्वपूर्ण असमानताएँ छिप जाती हैं? उदाहरण सहित समझाइए।",
+   "questionEn": "Why do we use averages? What are the limitations to their use in comparing national development? Illustrate with an example.",
+   "answer": "विभिन्न जनसंख्या वाले देशों या राज्यों की तुलना को सरल बनाने के लिए कुल आय को जनसंख्या से भाग देकर औसत (प्रति व्यक्ति) आय निकाली जाती है, परंतु यह आय वितरण की असमानता तथा स्वास्थ्य व शिक्षा जैसी जीवन दशाओं को छिपा लेती है।",
+   "answerEn": "Averages (Per Capita Income) simplify comparison across countries with different population sizes, yet they mask how equitably income is distributed and ignore health, education and public facilities.",
+   "answerPoints": [
+    "औसत का प्रयोग क्यों: अलग-अलग जनसंख्या वाले देशों की कुल आय से व्यक्ति की स्थिति नहीं पता चलती, इसलिए प्रति व्यक्ति (औसत) आय निकाली जाती है।",
+    "सीमा 1 — आय असमानता छिपना: दो देशों की औसत आय ₹10,000 समान होने पर भी देश A में सब ₹9,500–₹10,500 कमा सकते हैं, जबकि देश B में चार लोग ₹500 व एक ₹48,000 कमा सकता है।",
+    "सीमा 2 — गैर-आय पहलुओं की अनदेखी: औसत आय शिशु मृत्यु दर, साक्षरता, जीवन प्रत्याशा और लिंगानुपात नहीं बताती।",
+    "सीमा 3 — सार्वजनिक सुविधाओं का अभाव: केरल की तुलना में हरियाणा की औसत आय अधिक है, पर जन-स्वास्थ्य व शिक्षा में केरल आगे है।",
+    "निष्कर्ष: औसत उपयोगी प्रारंभिक सूचक है, पर वास्तविक विकास जानने के लिए HDI और आय-वितरण देखना आवश्यक है।"
+   ],
+   "answerPointsEn": [
+    "Why averages are used: Countries differ in population size, so Per Capita (average) income enables quick comparison of typical earnings.",
+    "Limit 1 — Hides disparities: Two countries averaging ₹10,000 can look identical even if Country A is egalitarian (₹9,500–₹10,500) and Country B is extreme (four at ₹500, one at ₹48,000).",
+    "Limit 2 — Ignores social indicators: Does not capture IMR, literacy rate, life expectancy or gender equality.",
+    "Limit 3 — Overlooks public facilities: Haryana leads Kerala in average income yet trails in IMR and school attendance.",
+    "Conclusion: Averages must be supplemented with UNDP's HDI and distribution metrics."
+   ]
+  },
+  {
+   "id": "social10-ch1-l5",
+   "year": "NCERT Exemplar",
+   "marks": 5,
+   "question": "Long question 5",
+   "questionEn": "Long question 5 explanation",
+   "answerPoints": [
+    "Essay point 5",
+    "Essay point 6",
+    "Essay point 7"
+   ],
+   "topicId": "social10-1-t1",
+   "topicCode": "1.1",
+   "subTopicId": "social10-1-t1-s2"
+  }
+ ],
+ "fullNotesHtml": "<h2>विकास (Development)</h2><p>विकास का विचार केवल अधिक आय या आर्थिक वृद्धि तक सीमित नहीं है, बल्कि इसमें व्यक्ति की आकांक्षाएँ—समान व्यवहार, स्वतंत्रता, सुरक्षा, सम्मान, शिक्षा और बेहतर स्वास्थ्य—सभी शामिल हैं। अलग-अलग व्यक्तियों के जीवन की परिस्थितियाँ भिन्न होती हैं, इसलिए उनके विकास के लक्ष्य भी अलग और कई बार परस्पर विरोधी हो सकते हैं (जैसे बाँध बनाने से उद्योगपतियों को बिजली मिलती है, पर विस्थापित किसानों और आदिवासियों की जमीन छिन जाती है)।</p><p>विभिन्न देशों और राज्यों के विकास की तुलना करने के लिए विश्व बैंक मुख्यतः &quot;प्रति व्यक्ति आय&quot; (औसत आय) को आधार बनाता है, जबकि संयुक्त राष्ट्र विकास कार्यक्रम (UNDP) अपनी मानव विकास रिपोर्ट में प्रति व्यक्ति आय के साथ शैक्षिक स्तर और स्वास्थ्य स्थिति (जीवन प्रत्याशा) को भी शामिल करता है। बोर्ड परीक्षा में प्रति व्यक्ति आय की सीमाएँ, शिशु मृत्यु दर (IMR), साक्षरता दर, हरियाणा-केरल-बिहार तुलना, सार्वजनिक सुविधाओं का महत्व, BMI और विकास की धारणीयता (भू-जल व कच्चा तेल) से नियमित प्रश्न पूछे जाते हैं।</p><h3>1. विकास क्या वादा करता है? विभिन्न व्यक्ति, विभिन्न लक्ष्य व आय से परे मापदंड</h3><p>हम देखते हैं कि अलग-अलग लोगों की विकास की धारणाएँ भिन्न होती हैं—एक भूमिहीन ग्रामीण मजदूर अधिक काम के दिन और बेहतर मजदूरी चाहेगा; पंजाब का समृद्ध किसान अपनी उपज के लिए अधिक समर्थन मूल्य और सस्ते मजदूर चाहेगा; और एक शहरी अमीर परिवार की लड़की अपने भाई जैसी आजादी और विदेश में पढ़ाई के अवसर चाहेगी। इससे दो बातें स्पष्ट होती हैं: (1) अलग-अलग लोगों के विकास के लक्ष्य अलग हो सकते हैं, और (2) एक के लिए जो विकास है वह दूसरे के लिए विकास न हो, यहाँ तक कि विनाशकारी भी हो सकता है।</p><p>लोग नियमित काम, बेहतर मजदूरी और उचित कीमत अर्थात अधिक आय चाहते हैं, लेकिन वे आय के अतिरिक्त बराबरी का व्यवहार, स्वतंत्रता, सुरक्षा और दूसरों से आदर मिलने की इच्छा भी रखते हैं। कई बार ये गैर-भौतिक चीजें अधिक आय से भी महत्वपूर्ण होती हैं—जैसे यदि आपको दूर स्थान पर अधिक वेतन वाली नौकरी मिले पर वहाँ परिवार की सुरक्षा और कार्यस्थल पर सम्मान न हो, तो आप कम वेतन वाली सुरक्षित नौकरी पसंद करेंगे। इसलिए विकास के लिए लोग मिले-जुले लक्ष्यों को देखते हैं।</p><ul><li>दो मुख्य निष्कर्ष: (1) अलग लोगों के अलग लक्ष्य; (2) एक का विकास दूसरे के लिए विनाश हो सकता है (जैसे नर्मदा बाँध से उद्योगपति बनाम विस्थापित आदिवासी)।</li><li>आय के अतिरिक्त लक्ष्य: समान व्यवहार, स्वतंत्रता, सुरक्षा और दूसरों से सम्मान (गैर-भौतिक कारक)।</li><li>मिला-जुला लक्ष्य: महिलाओं के सुरक्षित कार्य वातावरण से वे घर से बाहर विभिन्न नौकरियाँ व व्यवसाय चुन सकती हैं।</li></ul><h3>2. राष्ट्रीय विकास और देशों की तुलना (प्रति व्यक्ति आय की अवधारणा व सीमाएँ)</h3><p>विभिन्न देशों की तुलना करने के लिए देश की कुल आय सबसे महत्वपूर्ण मानी जाती है क्योंकि अधिक आय का अर्थ मानवीय आवश्यकताओं की सभी वस्तुओं का अधिक होना है। परंतु देशों की जनसंख्या अलग-अलग होने के कारण कुल आय की तुलना से यह पता नहीं चलता कि औसत व्यक्ति क्या कमा सकता है। इसलिए देश की कुल आय को कुल जनसंख्या से भाग देकर &quot;औसत आय&quot; निकाली जाती है, जिसे &quot;प्रति व्यक्ति आय&quot; (Per Capita Income) भी कहते हैं।</p><p>विश्व बैंक अपनी &quot;विश्व विकास रिपोर्ट&quot; में देशों का वर्गीकरण करने के लिए प्रति व्यक्ति आय का उपयोग करता है—अधिक प्रति व्यक्ति आय वाले देश &quot;समृद्ध/उच्च आय देश&quot; और कम प्रति व्यक्ति आय वाले देश &quot;निम्न आय देश&quot; कहलाते हैं (भारत निम्न-मध्यम आय वर्ग में आता है)। किंतु औसत आय तुलना के लिए उपयोगी होते हुए भी एक बड़ी कमजोरी रखती है: यह &quot;असमानताओं को छिपा देती है&quot;। उदाहरण के लिए, दो देशों की औसत आय समान हो सकती है, लेकिन एक देश में अधिकांश लोग लगभग समान आय वाले (मध्यम वर्गीय) हो सकते हैं जबकि दूसरे देश में एक व्यक्ति अत्यंत अमीर और बाकी सभी अत्यंत गरीब हो सकते हैं।</p><ul><li>प्रति व्यक्ति आय (औसत आय) = देश की कुल आय ÷ देश की कुल जनसंख्या।</li><li>विश्व बैंक का आधार: विश्व विकास रिपोर्ट (WDR) में केवल प्रति व्यक्ति आय से देशों का वर्गीकरण।</li><li>औसत आय की सीमा: यह आय के वितरण (अमीरी-गरीबी की खाई) को नहीं दिखाती—असमानता छिपाती है।</li></ul><h3>3. आय और अन्य मापदंड: हरियाणा, केरल और बिहार की तुलना एवं सार्वजनिक सुविधाएँ</h3><p>यदि हम भारत के तीन राज्यों—हरियाणा, केरल और बिहार—की तुलना करें, तो प्रति व्यक्ति आय के मामले में हरियाणा सबसे आगे है, उसके बाद केरल और सबसे नीचे बिहार है। यदि केवल प्रति व्यक्ति आय को ही विकास मान लिया जाए तो हरियाणा सबसे विकसित दिखेगा। लेकिन जब हम शिशु मृत्यु दर (IMR), साक्षरता दर और निवल उपस्थिति अनुपात देखते हैं, तो तस्वीर बदल जाती है: केरल में शिशु मृत्यु दर हरियाणा से बहुत कम है और केरल की साक्षरता दर व माध्यमिक स्तर पर बच्चों की स्कूल उपस्थिति हरियाणा व बिहार से कहीं बेहतर है।</p><p>ऐसा क्यों है कि हरियाणा में अधिक प्रति व्यक्ति आय होने के बावजूद अधिक बच्चे एक वर्ष की आयु से पहले मर जाते हैं या स्कूल से बाहर रहते हैं? इसका उत्तर &quot;सार्वजनिक सुविधाओं&quot; (Public Facilities) में है। आपकी जेब में रखा रुपया वे सब वस्तुएँ और सेवाएँ नहीं खरीद सकता जिनकी आपको बेहतर जीवन के लिए आवश्यकता हो सकती है—जैसे मुद्रा आपको प्रदूषण-मुक्त वातावरण नहीं दिला सकती, मिलावट-रहित दवाएँ नहीं दिला सकती, और संक्रामक बीमारियों से नहीं बचा सकती जब तक पूरा समुदाय निवारक कदम न उठाए। केरल में शिशु मृत्यु दर इसलिए कम है क्योंकि वहाँ स्वास्थ्य और शिक्षा की बुनियादी सुविधाएँ तथा सार्वजनिक वितरण प्रणाली (PDS राशन दुकानें) पर्याप्त मात्रा में उपलब्ध हैं।</p><ul><li>शिशु मृत्यु दर (IMR): किसी वर्ष में पैदा हुए 1,000 जीवित बच्चों में से एक वर्ष की आयु से पहले मर जाने वाले बच्चों का अनुपात।</li><li>साक्षरता दर: 7 वर्ष और उससे अधिक आयु के लोगों में साक्षर जनसंख्या का अनुपात।</li><li>निवल उपस्थिति अनुपात (Net Attendance Ratio): 14–15 वर्ष की आयु के स्कूल जाने वाले कुल बच्चों का उस आयु वर्ग के कुल बच्चों के साथ प्रतिशत।</li><li>सार्वजनिक सुविधाएँ (Public Facilities): सरकारी स्कूल, अस्पताल, स्वच्छ पेयजल व PDS (राशन प्रणाली)—जो सामूहिक रूप से सस्ती व सबके लिए सुलभ होती हैं।</li></ul><h3>4. मानव विकास सूचकांक (UNDP / HDI), BMI और विकास की धारणीयता</h3><p>संयुक्त राष्ट्र विकास कार्यक्रम (UNDP) द्वारा प्रकाशित &quot;मानव विकास रिपोर्ट&quot; देशों की तुलना लोगों के शैक्षिक स्तर, उनकी स्वास्थ्य स्थिति (जन्म के समय संभावित आयु) और प्रति व्यक्ति आय के आधार पर करती है। इस सूचकांक को &quot;मानव विकास सूचकांक&quot; (HDI) कहते हैं—इसमें विश्व के 189+ देशों में श्रीलंका जैसे छोटे पड़ोसी देश का प्रदर्शन भी कई संकेतकों में भारत से बेहतर रहा है। वयस्क व्यक्ति के पोषण स्तर की जाँच के लिए &quot;शरीर द्रव्यमान सूचकांक&quot; (BMI) प्रयोग होता है: व्यक्ति के किलोग्राम में भार को मीटर में ऊँचाई के वर्ग से भाग देने पर BMI मिलता है; यदि यह 18.5 से कम हो तो व्यक्ति अल्पपोषित (Undernourished) और 25 से अधिक हो तो अधिक भार वाला माना जाता है।</p><p>अंततः &quot;विकास की धारणीयता&quot; (Sustainability of Development) का अर्थ है कि विकास का वर्तमान स्तर भविष्य की पीढ़ियों के लिए भी कायम रहे और संसाधन समाप्त न हों। भारत में भूमिगत जल एक नवीकरणीय संसाधन होने के बावजूद पंजाब, पश्चिमी यूपी और दक्कन के कई हिस्सों में पुनर्भरण से अधिक दोहन के कारण भू-जल स्तर तेजी से गिर रहा है—देश के लगभग एक-तिहाई जिले भूमिगत जल के अति-उपयोग से जूझ रहे हैं। इसी प्रकार कच्चा तेल (Crude Oil) एक अनवीकरणीय प्राकृतिक संसाधन है जिसके ज्ञात विश्व भंडार वर्तमान दर से लगभग 50 वर्षों में समाप्त होने की संभावना है। एक प्रसिद्ध कथन है: &quot;हमने विश्व को अपने पूर्वजों से उत्तराधिकार में प्राप्त नहीं किया है—हमने इसे अपने बच्चों से उधार लिया है।&quot;</p><ul><li>UNDP का मानव विकास सूचकांक (HDI): 3 मुख्य घटक—(1) प्रति व्यक्ति आय, (2) शैक्षिक स्तर (औसत/अपेक्षित स्कूली वर्ष), (3) स्वास्थ्य स्थिति (जन्म के समय जीवन प्रत्याशा)।</li><li>BMI (Body Mass Index) = भार (किग्रा) ÷ [ऊँचाई (मीटर)]² (&lt; 18.5 अल्पपोषित; &gt; 25 अधिक भार; बढ़ते बच्चों पर लागू नहीं)।</li><li>नवीकरणीय संसाधन संकट: भारत में ~300 जिलों में पिछले 20 वर्षों में भू-जल स्तर 4 मीटर से अधिक नीचे गिरा है।</li><li>अनवीकरणीय संसाधन संकट: कच्चा तेल सीमित है; इसलिए वैकल्पिक व स्वच्छ ऊर्जा की खोज ही धारणीय विकास का मार्ग है।</li></ul><h3>विश्व बैंक (WDR) बनाम UNDP (मानव विकास रिपोर्ट) तुलनात्मक सारणी</h3><table><thead><tr><th>आधार</th><th>विश्व बैंक (World Bank)</th><th>संयुक्त राष्ट्र विकास कार्यक्रम (UNDP)</th></tr></thead><tbody><tr><td>प्रकाशन का नाम</td><td>विश्व विकास रिपोर्ट (World Development Report)</td><td>मानव विकास रिपोर्ट (Human Development Report / HDI)</td></tr><tr><td>प्रमुख मापदंड</td><td>केवल प्रति व्यक्ति आय (औसत आय)</td><td>प्रति व्यक्ति आय + शैक्षिक स्तर + स्वास्थ्य स्थिति (जीवन प्रत्याशा)</td></tr><tr><td>दृष्टिकोण की सीमा/ताकत</td><td>भौतिक आय की तुलना आसान, पर आय असमानता व जीवन गुणवत्ता छिपाता है</td><td>मानव कल्याण के समग्र व वास्तविक स्तर को दर्शाता है</td></tr><tr><td>वर्गीकरण उदाहरण</td><td>उच्च आय, निम्न-मध्यम आय (भारत) व निम्न आय देश</td><td>HDI रैंक (श्रीलंका भारत से ऊपर कई संकेतकों में)</td></tr></tbody></table><h3>केस-अध्ययन और एनसीईआरटी विश्लेषण</h3><h4>केस-1: औसत आय असमानता कैसे छिपाती है? (देश A बनाम देश B)</h4><p>मान लीजिए देश A और देश B दोनों में केवल 5 नागरिक रहते हैं। देश A के पाँचों नागरिकों की मासिक आय क्रमशः ₹9,500, ₹10,500, ₹9,800, ₹10,000 और ₹10,200 है—औसत आय ₹10,000 है। देश B में चार नागरिकों की आय मात्र ₹500 प्रति व्यक्ति है और पाँचवें व्यक्ति की आय ₹48,000 है—यहाँ भी औसत आय ₹10,000 है! स्पष्ट है कि औसत समान होने पर भी कोई भी न्यायप्रिय व्यक्ति देश A में रहना चाहेगा क्योंकि वहाँ आय का वितरण समान है, जबकि देश B में भारी असमानता है।</p><h4>केस-2: भारत में भूमिगत जल का अति-उपयोग — नवीकरणीय संसाधन पर संकट</h4><p>भारत में पिछले 20 वर्षों में लगभग 300 जिलों में भूमिगत जल स्तर में 4 मीटर से अधिक की गिरावट दर्ज की गई है और देश का लगभग एक-तिहाई हिस्सा भूमिगत जल भंडारों का अति-उपयोग कर रहा है। यह संकट केवल सूखे इलाकों तक सीमित नहीं है, बल्कि पंजाब और पश्चिमी उत्तर प्रदेश जैसे कृषि की दृष्टि से समृद्ध क्षेत्रों तथा मध्य व दक्षिण भारत के चट्टानी पठारी भागों में अधिक गंभीर है, जो दर्शाता है कि &quot;नवीकरणीय&quot; संसाधन भी पुनर्भरण से अधिक दोहन होने पर समाप्त हो सकते हैं।</p><h3>हल किए गए बोर्ड परीक्षा प्रश्न (2 अंक एवं 5 अंक)</h3><h4>प्रश्न 1 (2 अंक): &quot;एक व्यक्ति के लिए जो विकास है, वह दूसरे के लिए विकास न हो&quot;—एक उदाहरण देकर स्पष्ट कीजिए।</h4><p>विकास के लक्ष्य विभिन्न व्यक्तियों की परिस्थितियों के अनुसार परस्पर विरोधी हो सकते हैं:</p><ul><li>बिजली उत्पादन के लिए उद्योगपति नदियों पर बड़े बाँध बनवाना चाहते हैं क्योंकि यह उनके उद्योग के लिए विकास है।</li><li>परंतु इससे विस्थापित होने वाले किसानों व आदिवासियों की जमीन जलमग्न हो जाती है और जीवन अस्त-व्यस्त हो जाता है—इसलिए उनके लिए यह विनाश है।</li></ul><h4>प्रश्न 2 (2 अंक): विश्व बैंक और UNDP द्वारा विकास मापने के मापदंडों में क्या मुख्य अंतर है?</h4><p>दोनों अंतर्राष्ट्रीय संस्थाएँ अलग-अलग सूचकों से देशों की तुलना करती हैं:</p><ul><li>विश्व बैंक (WDR): देशों के वर्गीकरण के लिए केवल &quot;प्रति व्यक्ति आय&quot; (औसत आय) को मुख्य मापदंड मानता है।</li><li>UNDP (मानव विकास रिपोर्ट): प्रति व्यक्ति आय के साथ-साथ लोगों के शैक्षिक स्तर और स्वास्थ्य स्थिति (जीवन प्रत्याशा) को भी मापदंड में शामिल करता है।</li></ul><h4>प्रश्न 3 (5 अंक): &quot;विकास की धारणीयता&quot; से क्या तात्पर्य है? यह विकास के लिए क्यों महत्वपूर्ण है? भारत के भूमिगत जल और विश्व के कच्चे तेल के उदाहरण से समझाइए।</h4><p>विकास की धारणीयता का अर्थ ऐसा विकास है जो वर्तमान आवश्यकताओं को पूरा करे बिना भावी पीढ़ियों के संसाधनों को नष्ट किए:</p><ul><li>अर्थ: प्राकृतिक संसाधनों का ऐसे विवेकपूर्ण ढंग से उपयोग करना कि विकास का वर्तमान स्तर भविष्य की पीढ़ियों के लिए भी बना रहे।</li><li>भूमिगत जल (नवीकरणीय उदाहरण): वर्षा से पुनर्भरित होने के बावजूद भारत के ~300 जिलों में पुनर्भरण से अधिक दोहन से जल स्तर 4 मीटर से ज्यादा गिरा है।</li><li>कच्चा तेल (अनवीकरणीय उदाहरण): पृथ्वी के गर्भ में करोड़ों वर्षों में बना सीमित भंडार है जो वर्तमान खपत दर से ~50 वर्षों में समाप्त होने की आशंका है।</li><li>वैकल्पिक समाधान: यदि हम बिना धारणीयता के विकास करेंगे, तो भावी पीढ़ियों के लिए संसाधन खत्म हो जाएँगे और पर्यावरण संकट बढ़ेगा।</li><li>वैश्विक मंत्र: &quot;हमने विश्व को पूर्वजों से विरासत में नहीं पाया, बल्कि अपने बच्चों से उधार लिया है&quot;—अतः वैकल्पिक ऊर्जा व संरक्षण अनिवार्य है।</li></ul><h3>प्रमुख शब्दावली एवं परीक्षा-पयोगी तथ्य</h3><ul><li><strong>प्रति व्यक्ति आय (Per Capita Income):</strong> देश की कुल आय को कुल जनसंख्या से भाग देने पर प्राप्त औसत आय।</li><li><strong>शिशु मृत्यु दर (IMR):</strong> किसी वर्ष में पैदा हुए 1,000 जीवित बच्चों में से एक वर्ष की आयु से पहले मर जाने वाले बच्चों का अनुपात।</li><li><strong>मानव विकास सूचकांक (HDI):</strong> UNDP द्वारा आय, शिक्षा और स्वास्थ्य (जीवन प्रत्याशा) के आधार पर तैयार विकास सूचकांक।</li><li><strong>शरीर द्रव्यमान सूचकांक (BMI):</strong> व्यक्ति के पोषण स्तर का सूचक = भार (किग्रा) ÷ [ऊँचाई (मीटर)]²।</li><li><strong>विकास की धारणीयता (Sustainability):</strong> पर्यावरण व भावी पीढ़ियों के अवसरों को नुकसान पहुँचाए बिना टिकाऊ आर्थिक विकास।</li></ul><h3>आम गलतियाँ और उत्तर लिखते समय सावधानियाँ</h3><div style=\"border:2px solid #dc2626;padding:10px 14px;border-radius:8px\"><ul><li>औसत आय (प्रति व्यक्ति आय) दो देशों की तुलना तो करती है, पर यह &quot;आय की असमानता&quot; को छिपाती है—इसे संपूर्ण विकास का सूचक न मानें।</li><li>केरल में शिशु मृत्यु दर कम होने का कारण केवल उच्च आय नहीं, बल्कि &quot;स्वास्थ्य व शिक्षा की बुनियादी सार्वजनिक सुविधाओं&quot; और PDS की अच्छी व्यवस्था है।</li><li>BMI = भार (kg) ÷ [ऊँचाई (m)]² में ऊँचाई मीटर में ली जाती है (सेंटीमीटर में नहीं), और BMI 18.5 से कम होने पर व्यक्ति अल्पपोषित माना जाता है।</li></ul></div><h3>परीक्षा-दृष्टि: मुख्य बिंदु एवं त्वरित पुनरावृत्ति</h3><div style=\"border:2px solid #2563eb;padding:10px 14px;border-radius:8px\"><ul><li>विकास के गैर-भौतिक लक्ष्य (समान व्यवहार, स्वतंत्रता, सुरक्षा, दूसरों से आदर) 2-अंक के लिए याद रखें।</li><li>IMR, साक्षरता दर और निवल उपस्थिति अनुपात (14–15 वर्ष) की सटीक परिभाषाएँ तैयार रखें।</li><li>UNDP HDI के 3 स्तंभ (आय + शिक्षा + स्वास्थ्य) व श्रीलंका की बेहतर रैंक (NCERT तथ्य) याद रखें।</li></ul></div><h3>Expanded Section 5</h3><p>This section provides analysis of the social science chapter's content and historical significance. The chapter covers important events and themes that have shaped society.</p><p>Students can benefit from understanding the context, causes, and consequences of the historical events discussed.</p>",
+ "fullNotesHtmlEn": "<h2>Development</h2><p>The idea of development extends far beyond higher income; it encompasses aspirations for equal treatment, freedom, security, respect from others, education and good health. Because people live in varied situations, different persons can have different as well as conflicting notions of development—for example, industrialists seeking large dams for electricity versus tribals whose land gets submerged.</p><p>To compare countries and states, the World Bank uses Per Capita Income (average income) as the main criterion in its World Development Reports, whereas the United Nations Development Programme (UNDP) publishes the Human Development Report comparing nations on health status (life expectancy), educational levels and per capita income. Board exams heavily test limitations of average income, IMR/literacy/attendance comparisons (Haryana vs Kerala vs Bihar), public facilities, BMI and sustainability of development.</p><h3>1. What Development Promises: Diverse &amp; Conflicting Goals Beyond Income</h3><p>Different people have different notions of development depending on their life situation: a landless rural labourer desires more days of work and better wages; a prosperous farmer from Punjab wants higher support prices and cheap labour; and a girl from a rich urban family desires as much freedom as her brother and the chance to study abroad. This highlights two truths: (1) different persons can have different developmental goals, and (2) what may be development for one may not be development—and may even be destructive—for another (e.g., industrialists wanting dams vs displaced tribals).</p><p>Besides seeking regular work, better wages and decent crop prices (more income), people also seek non-material things like equal treatment, freedom, security and respect from others. Often these matter even more than higher pay: a job offering high pay far away without security or family time may be rejected for a lower-paying secure job nearby. Hence, for development, people look at a mix of goals.</p><ul><li>Two principles: (1) Different persons have different goals; (2) One's development may be another's destruction (dams vs displaced communities).</li><li>Non-material goals: Equal treatment, freedom, security, respect from others and non-discrimination.</li><li>Mix of goals: A safe and secure environment enables more women to take up varied jobs or run businesses.</li></ul><h3>2. National Development &amp; Comparing Countries (Per Capita Income &amp; Its Limits)</h3><p>For comparing countries, total income is considered an important attribute because higher income means greater access to goods people need. However, since countries have different populations, comparing total income does not tell us what an average person is likely to earn. Hence, we compare &quot;average income&quot; (total income of the country divided by total population), also called &quot;Per Capita Income&quot;.</p><p>In World Development Reports brought out by the World Bank, Per Capita Income is the primary criterion used to classify countries into rich (high-income) and low-income groups (India falls in the low-middle income category). Yet while averages are useful for comparison, they also &quot;hide disparities&quot;: two countries may have identical average incomes, yet one may have equitable distribution while another has one super-rich person and four very poor citizens.</p><ul><li>Per Capita Income (Average Income) = Total Income of Country ÷ Total Population.</li><li>World Bank criterion: Uses Per Capita Income alone in its World Development Reports.</li><li>Limitation of averages: Hides income disparities and ignores non-income dimensions like health, education and equality.</li></ul><h3>3. Income and Other Criteria: Haryana, Kerala &amp; Bihar + Public Facilities</h3><p>Comparing three Indian states—Haryana, Kerala and Bihar—shows Haryana leads in Per Capita Income, followed by Kerala and then Bihar. If Per Capita Income alone measured development, Haryana would seem most developed. Yet comparing Infant Mortality Rate (IMR), Literacy Rate and Net Attendance Ratio reverses the picture: Kerala has a far lower IMR than Haryana, higher literacy and a much stronger school attendance ratio at secondary stage.</p><p>Why does Haryana have higher IMR despite higher per capita income? The answer lies in &quot;Public Facilities&quot;. Money in your pocket cannot buy all the goods and services you may need to live well—for instance, money alone cannot buy a pollution-free environment, ensure unadulterated medicines, or protect you from infectious diseases unless the whole community takes preventive steps. Kerala has a low IMR because it has adequate provision of basic health and educational facilities alongside a well-functioning Public Distribution System (PDS ration shops).</p><ul><li>Infant Mortality Rate (IMR): Number of children dying before age one as a proportion of 1,000 live children born in that year.</li><li>Literacy Rate: Proportion of literate population in the 7-and-above age group.</li><li>Net Attendance Ratio: Total number of children aged 14–15 attending school as a percentage of total children in that age group.</li><li>Public Facilities: Schools, hospitals, clean water and PDS—cheapest and best provided collectively for all.</li></ul><h3>4. Human Development Index (UNDP), BMI &amp; Sustainability of Development</h3><p>The Human Development Report published by the United Nations Development Programme (UNDP) compares countries based on educational levels of the people, their health status (life expectancy at birth) and per capita income—known as the Human Development Index (HDI). Notably, smaller neighbouring Sri Lanka has outperformed India on key human development indicators. To measure adult nutritional status scientifically, Body Mass Index (BMI) is computed by dividing weight in kg by the square of height in metres; BMI under 18.5 indicates undernourishment while over 25 indicates overweight.</p><p>Finally, &quot;Sustainability of Development&quot; demands that present levels of development do not compromise future generations by exhausting resources. In India, groundwater is a renewable resource, yet overuse (especially in agriculturally prosperous Punjab and western UP and hard-rock plateau areas) has caused water tables to drop by over 4 metres in ~300 districts. Similarly, crude oil is a non-renewable resource whose known global reserves may last only about 50 years at current extraction rates. As the famous quote reminds us: &quot;We have not inherited the world from our forefathers — we have borrowed it from our children.&quot;</p><ul><li>UNDP Human Development Index (HDI): Combines (1) Per Capita Income (GNI), (2) Education (schooling years), and (3) Health (life expectancy at birth).</li><li>BMI = Weight (kg) ÷ [Height (m)]² (&lt; 18.5 = undernourished; &gt; 25 = overweight; not applied to growing children).</li><li>Renewable resource overuse: Nearly one-third of India's districts overusing groundwater.</li><li>Non-renewable resource depletion: Crude oil reserves are finite, making energy transition and sustainability urgent.</li></ul><h3>Comparison: World Bank (WDR) vs UNDP (Human Development Report)</h3><table><thead><tr><th>Criterion</th><th>World Bank</th><th>United Nations Development Programme (UNDP)</th></tr></thead><tbody><tr><td>Report Name</td><td>World Development Report (WDR)</td><td>Human Development Report (HDI)</td></tr><tr><td>Indicators Used</td><td>Per Capita Income (Average Income) only</td><td>Per Capita Income + Educational Levels + Health Status (Life Expectancy)</td></tr><tr><td>Strength / Limit</td><td>Simple quantitative measure, but hides disparities and ignores quality of life</td><td>Broad, holistic measure capturing real human well-being</td></tr><tr><td>Classification / Rank</td><td>High-income, low-middle-income (India) and low-income</td><td>Global HDI Rank (Sri Lanka ranks ahead of India on key human indicators)</td></tr></tbody></table><h3>Case Studies & NCERT Data Analysis</h3><h4>Case 1: How Average Income Hides Disparities (Country A vs Country B)</h4><p>Suppose Countries A and B each have 5 citizens. In Country A, monthly incomes are ₹9,500, ₹10,500, ₹9,800, ₹10,000 and ₹10,200—average = ₹10,000. In Country B, four citizens earn ₹500 each while one earns ₹48,000—average is also ₹10,000! Most people would strongly prefer living in Country A because income is equitably distributed, proving that averages alone hide severe inequalities.</p><h4>Case 2: Groundwater Overuse in India — Threat to a Renewable Resource</h4><p>Recent evidence indicates groundwater is under serious threat of overuse in many parts of India: about 300 districts reported a water-level decline of over 4 metres in 20 years, and nearly one-third of the country is overusing groundwater reserves—particularly in agriculturally prosperous Punjab and western UP and hard-rock plateau areas. This demonstrates that even renewable resources get depleted if extraction exceeds natural replenishment.</p><h3>Solved Board Exam Questions (2 Marks & 5 Marks)</h3><h4>Q1 (2 Marks): &quot;What may be development for one may not be development for the other.&quot; Explain with one example.</h4><p>Developmental goals of different groups can directly conflict with one another:</p><ul><li>Industrialists may want more large dams to generate electricity for expanding factories.</li><li>However, dams submerge land and disrupt the lives of displaced farmers and tribals—for whom it is destruction rather than development.</li></ul><h4>Q2 (2 Marks): What is the main criterion used by the World Bank in classifying different countries, and how does UNDP differ?</h4><p>The World Bank and UNDP measure development differently:</p><ul><li>World Bank (World Development Report): Uses Per Capita Income (average income) as the sole primary criterion.</li><li>UNDP (Human Development Report): Compares countries based on educational levels, health status (life expectancy) and per capita income.</li></ul><h4>Q3 (5 Marks): Why is the issue of sustainability important for development? Illustrate with groundwater in India and global crude oil.</h4><p>Sustainability ensures that present development does not exhaust resources needed by future generations:</p><ul><li>Meaning: Using renewable and non-renewable resources judiciously so current progress continues without ecological collapse.</li><li>Groundwater (Renewable example): Though replenished by rain, over-extraction in ~300 Indian districts (Punjab, western UP) lowered water tables by over 4 metres.</li><li>Crude oil (Non-renewable example): Fixed geological stock projected to last only ~50 years at current extraction rates.</li><li>Consequence of neglect: Unchecked depletion will stall future growth and create severe environmental and economic crises.</li><li>Principle: &quot;We have not inherited the world from our forefathers—we have borrowed it from our children&quot;—requiring conservation and clean energy.</li></ul><h3>Key Terms & Constitutional / Policy Facts</h3><ul><li><strong>Per Capita Income:</strong> Total income of a country divided by its total population (average income).</li><li><strong>Infant Mortality Rate (IMR):</strong> Number of children that die before the age of one year as a proportion of 1,000 live children born in that year.</li><li><strong>Human Development Index (HDI):</strong> Composite UNDP index measuring per capita income, education and health status (life expectancy).</li><li><strong>Body Mass Index (BMI):</strong> Measure of adult nutrition calculated as weight in kg divided by the square of height in metres.</li><li><strong>Sustainability of Development:</strong> Ensuring present development continues without depleting natural resources for future generations.</li></ul><h3>Common Mistakes & Answer Traps to Avoid</h3><div style=\"border:2px solid #dc2626;padding:10px 14px;border-radius:8px\"><ul><li>Average (Per Capita) income is useful for comparison, but it HIDES income disparities.</li><li>Kerala's low IMR stems from strong public health, education facilities and PDS, NOT higher per capita income than Haryana.</li><li>In BMI = Weight (kg) / Height (m)², height must be in metres; BMI &lt; 18.5 indicates undernourishment and &gt; 25 indicates overweight.</li></ul></div><h3>Board Exam Pointers & Quick Revision Checklist</h3><div style=\"border:2px solid #2563eb;padding:10px 14px;border-radius:8px\"><ul><li>Remember non-material goals of development: equal treatment, freedom, security and respect from others.</li><li>Keep exact definitions of IMR, Literacy Rate and Net Attendance Ratio (14–15 years) ready.</li><li>Recall UNDP HDI's 3 pillars (Income + Education + Health) and Sri Lanka ranking ahead of India on key HDI indicators.</li></ul></div>",
+ "unitLabelEn": "Unit IV · Economics: Understanding Economic Development",
+ "ncertTopics": [
+  {
+   "id": "socialscience10-18-t1",
+   "code": "18.1",
+   "titleHi": "विकास — मुख्य अवधारणाएँ",
+   "titleEn": "Development — Key Concepts",
+   "subTopics": [
+    {
+     "id": "socialscience10-18-t1-s1",
+     "code": "18.1.1",
+     "titleHi": "विकास",
+     "titleEn": "Development"
+    },
+    {
+     "id": "socialscience10-18-t1-s2",
+     "code": "18.1.2",
+     "titleHi": "प्रति व्यक्ति आय",
+     "titleEn": "Per Capita Income"
+    },
+    {
+     "id": "socialscience10-18-t1-s3",
+     "code": "18.1.3",
+     "titleHi": "सकल घरेलू उत्पाद (GDP)",
+     "titleEn": "Gross Domestic Product (GDP)"
+    },
+    {
+     "id": "socialscience10-18-t1-s4",
+     "code": "18.1.4",
+     "titleHi": "राष्ट्रीय आय",
+     "titleEn": "National Income"
+    }
+   ]
+  },
+  {
+   "id": "socialscience10-18-t2",
+   "code": "18.2",
+   "titleHi": "विकास — प्रमुख तथ्य",
+   "titleEn": "Development — Important Facts",
+   "subTopics": [
+    {
+     "id": "socialscience10-18-t2-s1",
+     "code": "18.2.1",
+     "titleHi": "मानव विकास सूचकांक",
+     "titleEn": "Human Development Index (HDI)"
+    },
+    {
+     "id": "socialscience10-18-t2-s2",
+     "code": "18.2.2",
+     "titleHi": "धारणीय विकास",
+     "titleEn": "Sustainable Development"
+    },
+    {
+     "id": "socialscience10-18-t2-s3",
+     "code": "18.2.3",
+     "titleHi": "औसत आय",
+     "titleEn": "Average Income"
+    },
+    {
+     "id": "socialscience10-18-t2-s4",
+     "code": "18.2.4",
+     "titleHi": "असमानताओं का मापन",
+     "titleEn": "Measurement of Inequalities"
+    }
+   ]
+  }
+ ],
+ "diagram": {
+  "title": "विकास के मापदंड: प्रति व्यक्ति आय, मानव विकास सूचकांक (HDI) एवं धारणीय विकास",
+  "titleEn": "Measures of Development: Per Capita Income, HDI & Sustainable Development",
+  "caption": "व्यक्तिगत विकास लक्ष्य, आय बनाम जन-सुविधाएँ (हरियाणा-केरल-बिहार तुलना), विश्व बैंक बनाम UNDP सूचकांक और धारणीयता।",
+  "captionEn": "Conflicting development goals, income vs public facilities, World Bank vs UNDP HDI criteria and sustainability.",
+  "svgMarkup": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 340\" width=\"100%\"><defs><marker id=\"arr\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 z\" fill=\"#475569\"/></marker></defs><rect x=\"2\" y=\"2\" width=\"716\" height=\"336\" rx=\"12\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><text x=\"360\" y=\"30\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#0f172a\">आर्थिक एवं मानव विकास के आयाम (Dimensions of Development)</text><text x=\"360\" y=\"50\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"#475569\">विकास के दो पहलू: अलग-अलग लोगों के अलग लक्ष्य · आय के साथ सुरक्षा, सम्मान व समान व्यवहार</text><line x1=\"230\" y1=\"112\" x2=\"258\" y2=\"112\" stroke=\"#475569\" stroke-width=\"2\" marker-end=\"url(#arr)\"/><line x1=\"462\" y1=\"112\" x2=\"490\" y2=\"112\" stroke=\"#475569\" stroke-width=\"2\" marker-end=\"url(#arr)\"/><rect x=\"26\" y=\"70\" width=\"204\" height=\"86\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><text x=\"128\" y=\"91\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#1e3a8a\">विश्व बैंक मानदंड (WDR)</text><text x=\"128\" y=\"110\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">मुख्य मापक: प्रति व्यक्ति आय</text><text x=\"128\" y=\"126\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">कुल आय ÷ कुल जनसंख्या</text><text x=\"128\" y=\"142\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">केवल भौतिक आय तुलना (सीमित)</text><rect x=\"258\" y=\"70\" width=\"204\" height=\"86\" rx=\"8\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.8\"/><text x=\"360\" y=\"91\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#166534\">UNDP मानदंड (HDI)</text><text x=\"360\" y=\"110\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">1. प्रति व्यक्ति आय (GNI)</text><text x=\"360\" y=\"126\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">2. शिक्षा (साक्षरता/नामांकन)</text><text x=\"360\" y=\"142\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">3. स्वास्थ्य (जन्म के समय आयु)</text><rect x=\"490\" y=\"70\" width=\"204\" height=\"86\" rx=\"8\" fill=\"#fefce8\" stroke=\"#ca8a04\" stroke-width=\"1.8\"/><text x=\"592\" y=\"91\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#854d0e\">सार्वजनिक सुविधाएँ (Public)</text><text x=\"592\" y=\"110\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">केवल जेब का पैसा प्रदूषण-मुक्त</text><text x=\"592\" y=\"126\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">वातावरण या संक्रामक रोगों से</text><text x=\"592\" y=\"142\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">सुरक्षा नहीं खरीद सकता (PDS, स्कूल)</text><rect x=\"26\" y=\"182\" width=\"210\" height=\"118\" rx=\"8\" fill=\"#fff1f2\" stroke=\"#e11d48\" stroke-width=\"1.8\"/><text x=\"131\" y=\"203\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#9f1239\">राज्य तुलना: हरियाणा बनाम केरल</text><text x=\"131\" y=\"222\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">हरियाणा: प्रति व्यक्ति आय अधिक,</text><text x=\"131\" y=\"238\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">पर शिशु मृत्यु दर (IMR) उच्च</text><text x=\"131\" y=\"254\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">केरल: कम IMR व उच्च साक्षरता,</text><text x=\"131\" y=\"270\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">बेहतर स्वास्थ्य व शिक्षा सुविधाएँ</text><rect x=\"255\" y=\"182\" width=\"210\" height=\"118\" rx=\"8\" fill=\"#f5f3ff\" stroke=\"#7c3aed\" stroke-width=\"1.8\"/><text x=\"360\" y=\"203\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#5b21b6\">BMI (बॉडी मास इंडेक्स)</text><text x=\"360\" y=\"222\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">पोषण स्तर की वैज्ञानिक माप:</text><text x=\"360\" y=\"238\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">भार (किग्रा) ÷ [ऊँचाई (मी)]²</text><text x=\"360\" y=\"254\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">&lt;18.5 = अल्पपोषित · &gt;25 = अधिक भार</text><rect x=\"484\" y=\"182\" width=\"210\" height=\"118\" rx=\"8\" fill=\"#ecfeff\" stroke=\"#0891b2\" stroke-width=\"1.8\"/><text x=\"589\" y=\"203\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#155e75\">विकास की धारणीयता</text><text x=\"589\" y=\"222\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">भू-जल का अत्यधिक दोहन व</text><text x=\"589\" y=\"238\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">कच्चे तेल के सीमित भंडार:</text><text x=\"589\" y=\"254\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">&quot;हमने पृथ्वी पूर्वजों से विरासत नहीं,</text><text x=\"589\" y=\"270\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">बच्चों से उधार ली है&quot;</text><text x=\"360\" y=\"324\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#334155\">विकास का अर्थ केवल ऊँची आय नहीं—स्वास्थ्य, शिक्षा, समानता और पर्यावरणीय धारणीयता भी है</text></svg>"
+ },
+ "expected2027": {
+  "weightage": "4 अंक",
+  "weightageEn": "4 Marks",
+  "mcqs": 2,
+  "shortQuestions": 2,
+  "longQuestions": 1,
+  "priorityTopics": [
+   "विकास के विविध व परस्पर विरोधी लक्ष्य (एक के लिए विकास दूसरे के लिए विनाश हो सकता है)",
+   "आय और अन्य लक्ष्य (समान व्यवहार, स्वतंत्रता, सुरक्षा, दूसरों से आदर)",
+   "प्रति व्यक्ति आय (विश्व बैंक का मानदंड) और औसत आय की सीमाएँ (असमानता छिपाना)",
+   "मानव विकास सूचकांक (UNDP: आय + शिक्षा + स्वास्थ्य) व हरियाणा-केरल-बिहार तुलना (IMR, साक्षरता, निवल उपस्थिति अनुपात)",
+   "सार्वजनिक सुविधाएँ (PDS, स्वास्थ्य, शिक्षा), BMI तथा विकास की धारणीयता (भू-जल व कच्चा तेल)"
+  ],
+  "priorityTopicsEn": [
+   "Different and conflicting developmental goals",
+   "Income and other non-material goals (equal treatment, freedom, security, respect)",
+   "Per Capita Income (World Bank criterion) and limitations of averages",
+   "Human Development Index (UNDP: income + education + health) and Haryana–Kerala–Bihar comparison",
+   "Public facilities (PDS, schooling, healthcare), BMI and sustainability of development"
+  ]
+ }
 }

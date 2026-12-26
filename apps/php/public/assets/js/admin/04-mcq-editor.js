@@ -61,14 +61,14 @@ function updateBulkBar() {
   if (!bar || !count) return;
   if (mcqSelectedIds.size > 0) {
     bar.hidden = false;
-    count.textContent = `${mcqSelectedIds.size} selected`;
+    count.textContent = uiLang === 'hi' ? `${mcqSelectedIds.size} चयनित` : `${mcqSelectedIds.size} selected`;
   } else {
     bar.hidden = true;
   }
   const selTopic = document.getElementById('mcqBulkTopicSel');
   if (selTopic && selTopic.options.length <= 1 && mcqTopicsList.length) {
     populateTopicSelect(selTopic, '', true);
-    if (selTopic.options[0]) selTopic.options[0].textContent = 'Apply topicId...';
+    if (selTopic.options[0]) selTopic.options[0].textContent = t('mcq_bulk_topic');
   }
 }
 
@@ -164,8 +164,8 @@ function renderMcqCards() {
     qEn.value = m.questionEn || '';
     qEn.addEventListener('input', () => { m.questionEn = qEn.value; });
 
-    const optsHiCol = el('div', { class: 'wp-opt-col' }, el('span', { class: 'wp-opt-col-head', text: 'Options (Hindi)' }));
-    const optsEnCol = el('div', { class: 'wp-opt-col' }, el('span', { class: 'wp-opt-col-head', text: 'Options (English)' }));
+    const optsHiCol = el('div', { class: 'wp-opt-col' }, el('span', { class: 'wp-opt-col-head', text: t('mcq_options_hi') }));
+    const optsEnCol = el('div', { class: 'wp-opt-col' }, el('span', { class: 'wp-opt-col-head', text: t('mcq_options_en') }));
     const hiRows = [];
     const enRows = [];
     ['A', 'B', 'C', 'D'].forEach((letter, idx) => {
@@ -232,7 +232,7 @@ function renderMcqCards() {
           catch (err) { toast(err.message, 'error'); }
         }
       ),
-    }, svgIcon('trash', 'wp-svg wp-svg-xs'), 'Delete');
+    }, svgIcon('trash', 'wp-svg wp-svg-xs'), t('mcq_delete'));
 
     const saveBtn = el('button', {
       type: 'button',
@@ -247,23 +247,23 @@ function renderMcqCards() {
           saveBtn.disabled = false;
         }
       },
-    }, svgIcon('save', 'wp-svg wp-svg-xs'), 'Save MCQ');
+    }, svgIcon('save', 'wp-svg wp-svg-xs'), t('mcq_save'));
 
     card.appendChild(head);
     card.appendChild(el('div', { class: 'wp-grid-2' },
-      el('label', { class: 'wp-field' }, el('span', { text: 'Question (Hindi)' }), qHi),
-      el('label', { class: 'wp-field' }, el('span', { text: 'Question (English)' }), qEn)
+      el('label', { class: 'wp-field' }, el('span', { text: t('mcq_question_hi') }), qHi),
+      el('label', { class: 'wp-field' }, el('span', { text: t('mcq_question_en') }), qEn)
     ));
     card.appendChild(el('div', { class: 'wp-field' },
-      el('span', { text: 'Bilingual Options A–D (select radio for correct answer — synced across HI & EN)' }),
+      el('span', { text: t('mcq_options_bilingual') }),
       optsGrid
     ));
     card.appendChild(el('div', { class: 'wp-grid-2' },
-      el('label', { class: 'wp-field' }, el('span', { text: 'Explanation (Hindi)' }), expHi),
-      el('label', { class: 'wp-field' }, el('span', { text: 'Explanation (English)' }), expEn)
+      el('label', { class: 'wp-field' }, el('span', { text: t('mcq_explanation_hi') }), expHi),
+      el('label', { class: 'wp-field' }, el('span', { text: t('mcq_explanation_en') }), expEn)
     ));
     card.appendChild(el('div', { class: 'wp-mcq-foot' },
-      el('label', { class: 'wp-field wp-mcq-topic-wrap' }, el('span', { text: 'Topic (topicId)' }), topicSel),
+      el('label', { class: 'wp-field wp-mcq-topic-wrap' }, el('span', { text: t('mcq_topic') }), topicSel),
       el('div', { class: 'wp-toolbar' }, delBtn, saveBtn)
     ));
     box.appendChild(card);
@@ -298,7 +298,7 @@ async function loadMcqs() {
     const bulkTopic = document.getElementById('mcqBulkTopicSel');
     if (bulkTopic) {
       populateTopicSelect(bulkTopic, '', true);
-      if (bulkTopic.options[0]) bulkTopic.options[0].textContent = 'Apply topicId...';
+      if (bulkTopic.options[0]) bulkTopic.options[0].textContent = t('mcq_bulk_topic');
     }
     renderMcqCards();
     toast(`Loaded ${loadedMcqs.length} MCQs.`, 'ok');

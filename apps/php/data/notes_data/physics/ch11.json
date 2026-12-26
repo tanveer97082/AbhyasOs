@@ -830,8 +830,8 @@
         "$\\lambda = 2\\lambda_0$"
       ],
       "correctIndex": 1,
-      "explanation": "उत्सर्जन हेतु $E > W \\implies \\frac{hc}{\\lambda} > \\frac{hc}{\\lambda_0} \\implies \\lambda < \\lambda_0$ (या $\\nu > \\nu_0$) होना चाहिए।",
-      "explanationEn": "Emission requires $E > W \\implies \\frac{hc}{\\lambda} > \\frac{hc}{\\lambda_0} \\implies \\lambda < \\lambda_0$ (or $\\nu > \\nu_0$).",
+      "explanation": "उत्सर्जन हेतु $\\(E > W \\implies \\frac{hc}{\\lambda} > \\frac{hc}{\\lambda_0} \\implies \\lambda\\) < \\lambda_0$ (या $\\nu > \\nu_0$) होना चाहिए।",
+      "explanationEn": "Emission requires $\\(E > W \\implies \\frac{hc}{\\lambda} > \\frac{hc}{\\lambda_0} \\implies \\lambda\\) < \\lambda_0$ (or $\\nu > \\nu_0$).",
       "questionType": "mcq"
     },
     {
@@ -1950,7 +1950,7 @@
         "प्रकाश वैद्युत प्रभाव: धातु पृष्ठ पर उपयुक्त आवृत्ति का फोटॉन आपतित होने पर मुक्त इलेक्ट्रॉनों (फोटो-इलेक्ट्रॉन) का उत्सर्जन।",
         "आइन्सटीन समीकरण: फोटॉन की ऊर्जा $E = h\\nu$ दो भागों में व्यय होती है — कार्यफलन ($W = h\\nu_0$) तथा अधिकतम गतिज ऊर्जा ($E_{k,\\max}$)। अतः $E = W + E_{k,\\max} \\implies \\frac{1}{2}mv_{\\max}^2 = eV_0 = h\\nu - h\\nu_0 = \\frac{hc}{\\lambda} - \\frac{hc}{\\lambda_0}$।",
         "नियम 1 व 2: आपतित प्रकाश की आवृत्ति बढ़ाने पर उत्सर्जित इलेक्ट्रॉनों की गतिज ऊर्जा बढ़ती है (संख्या नहीं); तीव्रता बढ़ाने पर इलेक्ट्रॉनों की संख्या बढ़ती है (गतिज ऊर्जा नहीं)।",
-        "नियम 3 व 4: उत्सर्जन केवल तभी होता है जब $\\nu > \\nu_0$ (अर्थात् $E > W$) अथवा $\\lambda < \\lambda_0$ हो; $\\nu < \\nu_0$ या $\\lambda > \\lambda_0$ पर कोई उत्सर्जन नहीं होता।",
+        "नियम 3 व 4: उत्सर्जन केवल तभी होता है जब $\\nu > \\nu_0$ (अर्थात् $E > W$) अथवा $\\(\\lambda\\) < \\lambda_0$ हो; $\\nu < \\nu_0$ या $\\lambda > \\lambda_0$ पर कोई उत्सर्जन नहीं होता।",
         "नियम 5: प्रकाश वैद्युत उत्सर्जन तात्क्षणिक क्रिया है जो लगभग $10^{-8}\\text{ s}$ में सम्पन्न हो जाती है।"
       ],
       "questionEn": "What is the photoelectric effect? State all five laws of photoelectric emission and derive Einstein's photoelectric equation.",
@@ -1958,7 +1958,7 @@
         "Photoelectric effect: Ejection of electrons (photoelectrons) when photons of suitable frequency strike a metal surface.",
         "Einstein's equation: Photon energy $E = h\\nu$ is spent in work function ($W = h\\nu_0$) and maximum kinetic energy ($E_{k,\\max}$), giving $\\frac{1}{2}mv_{\\max}^2 = eV_0 = h\\nu - h\\nu_0 = \\frac{hc}{\\lambda} - \\frac{hc}{\\lambda_0}$.",
         "Laws 1 & 2: Increasing frequency increases kinetic energy (not number); increasing intensity increases number of photoelectrons (not kinetic energy).",
-        "Laws 3 & 4: Emission occurs only if $\\nu > \\nu_0$ ($E > W$) or $\\lambda < \\lambda_0$; no emission occurs for $\\nu < \\nu_0$ or $\\lambda > \\lambda_0$.",
+        "Laws 3 & 4: Emission occurs only if $\\nu > \\nu_0$ ($E > W$) or $\\(\\lambda\\) < \\lambda_0$; no emission occurs for $\\nu < \\nu_0$ or $\\lambda > \\lambda_0$.",
         "Law 5: Photoelectric emission is instantaneous, occurring within $\\sim 10^{-8}\\text{ s}$."
       ],
       "variants": [],

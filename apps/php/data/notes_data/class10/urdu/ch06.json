@@ -1,1071 +1,1168 @@
 {
-  "id": 6,
-  "unitId": "urd10-u1",
-  "unitLabel": "یونٹ I · نظم",
-  "titleHindi": "اکبر الٰہ آبادی",
-  "titleEnglish": "Akbar Allahabadi",
-  "bsebMarksRange": "5–7 نمبر",
-  "overview": "یہ سبق اکبر الٰہ آبادی کی طنزیہ و مزاحیہ شاعری سے تعارف کراتا ہے۔ اپنے زمانے کی سماجی و سیاسی صورت حال پر طنز ان کے کلام کی نمایاں خصوصیت ہے۔",
-  "overviewEn": "This lesson introduces the satirical and humorous poetry of Akbar Allahabadi. Satire on the social and political condition of his time is a striking feature of his verse.",
-  "keyPointGroups": [
-    {
-      "heading": "1. اکبر الٰہ آبادی — मुख्य अवधारणाएँ",
-      "points": [
-        "اکبر الٰہ آبادی: طنز و مزاح کے مشہور شاعر، جنہوں نے اپنے زمانے کی سماجی و سیاسی صورت حال پر چوٹ کی",
-        "طنز: براہِ راست تنقید کے بجائے مزاح کے انداز میں سماجی برائیوں پر چوٹ کرنے کا اسلوب",
-        "مزاح: ہنسی کے ساتھ سنجیدہ بات کہنے کا فن، جو اکبر کے کلام کی نمایاں خصوصیت ہے",
-        "جدید تعلیم پر تنقید: اکبر نے جدید تعلیمی نظام پر طنز کیا اور اسے مشرقی اقدار سے دور جانے کا باعث بتایا"
-      ]
-    },
-    {
-      "heading": "2. اکبر الٰہ آبادی — प्रमुख तथ्य",
-      "points": [
-        "سماجی اصلاح: طنز و مزاح کے ذریعے معاشرے کی برائیوں کی نشاندہی کر کے اصلاح کی کوشش",
-        "الٰہ آباد سے نسبت: اکبر الٰہ آبادی اسی نام سے مشہور ہوئے، جو ان کے آبائی شہر الٰہ آباد کی نسبت ظاہر کرتا ہے",
-        "معاصر صورت حال: اپنے دور کی سیاسی و سماجی حالت پر اکبر کے تبصروں کا موضوع"
-      ]
-    },
-    {
-      "heading": "3. اکبر الٰہ آبادی: طنز و مزاح اور اصلاح",
-      "points": [
-        "اکبر الٰہ آبادی 1846 میں الٰہ آباد میں پیدا ہوئے اور 1921 میں وفات پائی۔",
-        "مزاح ہنسانے کا فن ہے اور طنز ہنسی کے پردے میں تنقید، اکبر کا ہدف اصلاح تھا۔",
-        "انہوں نے مغرب زدگی اور اندھی نقالی پر چوٹ کی۔",
-        "ان کے کلام میں اردو کے ساتھ انگریزی اور فارسی الفاظ کی آمیزش ہے۔",
-        "کلیاتِ اکبر ان کی شاعری کا مجموعہ ہے۔",
-        "ان کے ہاں غزل، قطعہ، رباعی، مثنوی اور نظم دونوں ملتی ہیں۔"
-      ]
-    }
-  ],
-  "keyPointGroupsEn": [
-    {
-      "heading": "1. Akbar Allahabadi — Key Concepts",
-      "points": [
-        "Akbar Allahabadi: The famed poet of satire and humour who struck at the social and political condition of his time",
-        "Satire: The style of striking at social evils in a humorous manner instead of direct criticism",
-        "Humour: The art of stating a serious matter with laughter, which is a striking feature of the verse of Akbar",
-        "Critique of modern education: Akbar satirised the modern education system and described it as a cause of distance from Eastern values"
-      ]
-    },
-    {
-      "heading": "2. Akbar Allahabadi — Important Facts",
-      "points": [
-        "Social reform: The effort at reform by pointing out the evils of society through satire and humour",
-        "Association with Allahabad: Akbar became famous as Allahabadi, which shows his association with his ancestral city Allahabad",
-        "Contemporary situation: The subject of the remarks of Akbar on the political and social condition of his own period"
-      ]
-    },
-    {
-      "heading": "3. Akbar Allahabadi: Satire, Humour and Reform",
-      "points": [
-        "Akbar Allahabadi was born in Allahabad in 1846 and died in 1921.",
-        "Humour entertains while satire criticises through laughter; his aim was reform.",
-        "He attacked Westernisation and blind imitation.",
-        "His verse mixes Urdu with English and Persian words.",
-        "Kulliyat-e-Akbar is the collection of his poetry.",
-        "He wrote ghazal, qata, rubai, mathnavi and nazm."
-      ]
-    }
-  ],
-  "definitions": [
-    {
-      "term": "اکبر الٰہ آبادی",
-      "englishTerm": "Akbar Allahabadi",
-      "definition": "طنز و مزاح کے مشہور شاعر، جنہوں نے اپنے زمانے کی سماجی و سیاسی صورت حال پر چوٹ کی"
-    },
-    {
-      "term": "طنز",
-      "englishTerm": "Satire",
-      "definition": "براہِ راست تنقید کے بجائے مزاح کے انداز میں سماجی برائیوں پر چوٹ کرنے کا اسلوب"
-    },
-    {
-      "term": "مزاح",
-      "englishTerm": "Humour",
-      "definition": "ہنسی کے ساتھ سنجیدہ بات کہنے کا فن، جو اکبر کے کلام کی نمایاں خصوصیت ہے"
-    },
-    {
-      "term": "جدید تعلیم پر تنقید",
-      "englishTerm": "Critique of modern education",
-      "definition": "اکبر نے جدید تعلیمی نظام پر طنز کیا اور اسے مشرقی اقدار سے دور جانے کا باعث بتایا"
-    }
-  ],
-  "table": {
-    "title": "اکبر الٰہ آبادی — मुख्य पद एवं परिभाषाएँ",
-    "headers": [
-      "पद (Term)",
-      "परिभाषा (Definition)"
-    ],
-    "rows": [
-      [
-        "اکبر الٰہ آبادی",
-        "طنز و مزاح کے مشہور شاعر، جنہوں نے اپنے زمانے کی سماجی و سیاسی صورت حال پر چوٹ کی"
-      ],
-      [
-        "طنز",
-        "براہِ راست تنقید کے بجائے مزاح کے انداز میں سماجی برائیوں پر چوٹ کرنے کا اسلوب"
-      ],
-      [
-        "مزاح",
-        "ہنسی کے ساتھ سنجیدہ بات کہنے کا فن، جو اکبر کے کلام کی نمایاں خصوصیت ہے"
-      ],
-      [
-        "جدید تعلیم پر تنقید",
-        "اکبر نے جدید تعلیمی نظام پر طنز کیا اور اسے مشرقی اقدار سے دور جانے کا باعث بتایا"
-      ],
-      [
-        "سماجی اصلاح",
-        "طنز و مزاح کے ذریعے معاشرے کی برائیوں کی نشاندہی کر کے اصلاح کی کوشش"
-      ],
-      [
-        "الٰہ آباد سے نسبت",
-        "اکبر الٰہ آبادی اسی نام سے مشہور ہوئے، جو ان کے آبائی شہر الٰہ آباد کی نسبت ظاہر کرتا ہے"
-      ],
-      [
-        "معاصر صورت حال",
-        "اپنے دور کی سیاسی و سماجی حالت پر اکبر کے تبصروں کا موضوع"
-      ]
-    ]
+ "id": 6,
+ "unitId": "urd10-u1",
+ "unitLabel": "یونٹ I · نظم",
+ "titleHindi": "اکبر الٰہ آبادی",
+ "titleEnglish": "Akbar Allahabadi",
+ "bsebMarksRange": "5–7 نمبر",
+ "overview": "یہ سبق اکبر الٰہ آبادی کی طنزیہ و مزاحیہ شاعری سے تعارف کراتا ہے۔ اپنے زمانے کی سماجی و سیاسی صورت حال پر طنز ان کے کلام کی نمایاں خصوصیت ہے۔",
+ "overviewEn": "This lesson introduces the satirical and humorous poetry of Akbar Allahabadi. Satire on the social and political condition of his time is a striking feature of his verse.",
+ "keyPointGroups": [
+  {
+   "heading": "1. اکبر الٰہ آبادی — मुख्य अवधारणाएँ",
+   "points": [
+    "اکبر الٰہ آبادی: طنز و مزاح کے مشہور شاعر، جنہوں نے اپنے زمانے کی سماجی و سیاسی صورت حال پر چوٹ کی",
+    "طنز: براہِ راست تنقید کے بجائے مزاح کے انداز میں سماجی برائیوں پر چوٹ کرنے کا اسلوب",
+    "مزاح: ہنسی کے ساتھ سنجیدہ بات کہنے کا فن، جو اکبر کے کلام کی نمایاں خصوصیت ہے",
+    "جدید تعلیم پر تنقید: اکبر نے جدید تعلیمی نظام پر طنز کیا اور اسے مشرقی اقدار سے دور جانے کا باعث بتایا"
+   ]
   },
-  "tableEn": {
-    "title": "Akbar Allahabadi — Key Terms & Definitions",
-    "headers": [
-      "Term",
-      "Definition"
-    ],
-    "rows": [
-      [
-        "Akbar Allahabadi",
-        "The famed poet of satire and humour who struck at the social and political condition of his time"
-      ],
-      [
-        "Satire",
-        "The style of striking at social evils in a humorous manner instead of direct criticism"
-      ],
-      [
-        "Humour",
-        "The art of stating a serious matter with laughter, which is a striking feature of the verse of Akbar"
-      ],
-      [
-        "Critique of modern education",
-        "Akbar satirised the modern education system and described it as a cause of distance from Eastern values"
-      ],
-      [
-        "Social reform",
-        "The effort at reform by pointing out the evils of society through satire and humour"
-      ],
-      [
-        "Association with Allahabad",
-        "Akbar became famous as Allahabadi, which shows his association with his ancestral city Allahabad"
-      ],
-      [
-        "Contemporary situation",
-        "The subject of the remarks of Akbar on the political and social condition of his own period"
-      ]
-    ]
+  {
+   "heading": "2. اکبر الٰہ آبادی — प्रमुख तथ्य",
+   "points": [
+    "سماجی اصلاح: طنز و مزاح کے ذریعے معاشرے کی برائیوں کی نشاندہی کر کے اصلاح کی کوشش",
+    "الٰہ آباد سے نسبت: اکبر الٰہ آبادی اسی نام سے مشہور ہوئے، جو ان کے آبائی شہر الٰہ آباد کی نسبت ظاہر کرتا ہے",
+    "معاصر صورت حال: اپنے دور کی سیاسی و سماجی حالت پر اکبر کے تبصروں کا موضوع"
+   ]
   },
-  "importantFacts": [
-    "طنز و مزاح کے مشہور شاعر، جنہوں نے اپنے زمانے کی سماجی و سیاسی صورت حال پر چوٹ کی",
-    "براہِ راست تنقید کے بجائے مزاح کے انداز میں سماجی برائیوں پر چوٹ کرنے کا اسلوب",
-    "ہنسی کے ساتھ سنجیدہ بات کہنے کا فن، جو اکبر کے کلام کی نمایاں خصوصیت ہے",
-    "اکبر نے جدید تعلیمی نظام پر طنز کیا اور اسے مشرقی اقدار سے دور جانے کا باعث بتایا",
-    "طنز و مزاح کے ذریعے معاشرے کی برائیوں کی نشاندہی کر کے اصلاح کی کوشش",
-    "اکبر الٰہ آبادی اسی نام سے مشہور ہوئے، جو ان کے آبائی شہر الٰہ آباد کی نسبت ظاہر کرتا ہے",
-    "اپنے دور کی سیاسی و سماجی حالت پر اکبر کے تبصروں کا موضوع",
-    "اکبر الٰہ آبادی (1846–1921) اردو کے مشہور طنزیہ و مزاحیہ شاعر ہیں، جنہوں نے معاشرتی برائیوں پر چوٹ کی۔",
-    "طنز میں ہنسی کے ساتھ تنقید اور اصلاح کا مقصد ہوتا ہے، محض تفریح نہیں۔",
-    "ان کے کلام میں انگریزی الفاظ کی آمیزش اور روزمرہ زبان کی ہلکی پھلکی چاشنی نمایاں ہے۔"
-  ],
-  "importantFactsEn": [
-    "The famed poet of satire and humour who struck at the social and political condition of his time",
-    "The style of striking at social evils in a humorous manner instead of direct criticism",
-    "The art of stating a serious matter with laughter, which is a striking feature of the verse of Akbar",
-    "Akbar satirised the modern education system and described it as a cause of distance from Eastern values",
-    "The effort at reform by pointing out the evils of society through satire and humour",
-    "Akbar became famous as Allahabadi, which shows his association with his ancestral city Allahabad",
-    "The subject of the remarks of Akbar on the political and social condition of his own period",
-    "Akbar Allahabadi (1846–1921) is a famous Urdu satirical and humorous poet who attacked social evils.",
-    "Satire uses laughter for criticism and reform, not mere entertainment.",
-    "His verse is noted for English words mixed with light, everyday Urdu."
-  ],
-  "mcqs": [
-    {
-      "id": "urdu10-ch6-m1",
-      "topicId": "urdu10-6-t1",
-      "subTopicId": "urdu10-6-t1-s1",
-      "topicCode": "6.1",
-      "questionType": "mcq",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "NCERT",
-      "question": "اکبر الٰہ آبادی کس وجہ سے مشہور ہوئے؟",
-      "questionEn": "For what is Akbar Allahabadi famous?",
-      "options": [
-        "غزل میں ردیف کے استعمال کے لیے",
-        "طنز و مزاح کے ذریعے سماجی و سیاسی برائیوں پر چوٹ کے لیے",
-        "فارسی مثنوی کے لیے",
-        "تاریخی ناولوں کے لیے"
-      ],
-      "optionsEn": [
-        "Use of radif in ghazal",
-        "Striking at social-political evils through satire and humour",
-        "Persian masnavi",
-        "Historical novels"
-      ],
-      "correctIndex": 1,
-      "explanation": "اکبر طنز و مزاح کے مشہور شاعر ہیں جنہوں نے زمانے کی صورت حال پر چوٹ کی۔",
-      "explanationEn": "Akbar is the famous satirical-humorous poet who struck at his age.",
-      "chapterId": 6,
-      "chapterTitle": "अध्याय 6",
-      "chapterTitleEn": "Chapter 6",
-      "layer": 2,
-      "q": "اکبر الٰہ آبادی کس وجہ سے مشہور ہوئے؟",
-      "ans": 1,
-      "exp": "اکبر طنز و مزاح کے مشہور شاعر ہیں جنہوں نے زمانے کی صورت حال پر چوٹ کی۔"
-    },
-    {
-      "id": "urdu10-ch6-m2",
-      "topicId": "urdu10-6-t1",
-      "subTopicId": "urdu10-6-t1-s1",
-      "topicCode": "6.1",
-      "questionType": "mcq",
-      "difficulty": "easy",
-      "source": "ncert",
-      "year": "NCERT",
-      "question": "’کلیاتِ اکبر‘ کیا ہے؟",
-      "questionEn": "What is 'Kulliyat-e-Akbar'?",
-      "options": [
-        "ان کے خطوط کا مجموعہ",
-        "سوانح عمری",
-        "اکبر کی شاعری کا مکمل مجموعہ",
-        "نثری افسانوں کا مجموعہ"
-      ],
-      "optionsEn": [
-        "Collection of his letters",
-        "Autobiography",
-        "The complete collection of Akbar's poetry",
-        "Prose stories collection"
-      ],
-      "correctIndex": 2,
-      "explanation": "کلیاتِ اکبر ان کی شاعری کا مجموعہ ہے جس میں غزل، قطعہ، رباعی، مثنوی اور نظم شامل ہیں۔",
-      "explanationEn": "Kulliyat-e-Akbar collects his poetry including ghazal, qata, rubai, masnavi and nazm.",
-      "chapterId": 6,
-      "chapterTitle": "अध्याय 6",
-      "chapterTitleEn": "Chapter 6",
-      "layer": 2,
-      "q": "’کلیاتِ اکبر‘ کیا ہے؟",
-      "ans": 2,
-      "exp": "کلیاتِ اکبر ان کی شاعری کا مجموعہ ہے جس میں غزل، قطعہ، رباعی، مثنوی اور نظم شامل ہیں۔"
-    },
-    {
-      "id": "urdu10-ch6-m3",
-      "topicId": "urdu10-6-t1",
-      "subTopicId": "urdu10-6-t1-s3",
-      "topicCode": "6.1.3",
-      "questionType": "mcq",
-      "difficulty": "medium",
-      "source": "practice",
-      "year": "Practice",
-      "question": "سبق کے جملے میں ’طنز‘ کا درست مفہوم کون سا آپشن دیتا ہے؟",
-      "questionEn": "In the lesson sentence, which option gives the correct meaning of 'طنز'?",
-      "options": [
-        "ہنسی کے پردے میں تنقید کرنا",
-        "ہنسانے اور دلچسپ بات کہنے کا فن",
-        "مغربی تہذیب کی اندھی نقالی",
-        "کسی کی بغیر سوچے نقل اتارنا"
-      ],
-      "optionsEn": [
-        "To criticise veiled in laughter",
-        "Art of amusing and witty speech",
-        "Blind imitation of Western culture",
-        "Thoughtless imitation of someone"
-      ],
-      "correctIndex": 0,
-      "explanation": "سبق میں ’طنز‘ کا مفہوم ہنسی کے پردے میں تنقید کرنا ہے، اسی لیے یہی آپشن درست بیٹھتا ہے۔",
-      "explanationEn": "In the lesson 'طنز' means To criticise veiled in laughter, so this option is correct.",
-      "chapterId": 6,
-      "chapterTitle": "अध्याय 6",
-      "chapterTitleEn": "Chapter 6",
-      "layer": 2,
-      "q": "سبق کے جملے میں ’طنز‘ کا درست مفہوم کون سا آپشن دیتا ہے؟",
-      "ans": 0,
-      "exp": "سبق میں ’طنز‘ کا مفہوم ہنسی کے پردے میں تنقید کرنا ہے، اسی لیے یہی آپشن درست بیٹھتا ہے۔"
-    },
-    {
-      "id": "urdu10-ch6-m4",
-      "topicId": "urdu10-6-t1",
-      "subTopicId": "urdu10-6-t1-s2",
-      "topicCode": "6.1",
-      "questionType": "assertion-reason",
-      "difficulty": "hard",
-      "source": "ncert-exemplar",
-      "year": "Exemplar",
-      "question": "अभिकथन (A): طنز میں ہنسی کے ساتھ اصلاح کا مقصد ہوتا ہے۔ कारण (R): Satire aims at reform along with laughter.",
-      "questionEn": "Assertion (A): طنز محض تفریح نہیں بلکہ ہنسی کے پردے میں تنقید ہے۔ Reason (R): Satire is not mere amusement but criticism veiled in laughter.",
-      "options": [
-        "A اور R دونوں درست ہیں اور R، A کی درست وجہ ہے",
-        "A اور R دونوں درست ہیں مگر R، A کی وجہ نہیں",
-        "A درست ہے، R غلط ہے",
-        "A غلط ہے، R درست ہے"
-      ],
-      "optionsEn": [
-        "Both A and R are correct and R correctly explains A",
-        "Both A and R are correct but R does not explain A",
-        "A is correct, R is incorrect",
-        "A is incorrect, R is correct"
-      ],
-      "correctIndex": 0,
-      "explanation": "طنز کا مقصد تنقید و اصلاح ہے اسی لیے ہنسی استعمال ہوتی ہے۔",
-      "explanationEn": "Satire aims at criticism and reform, hence laughter is used.",
-      "chapterId": 6,
-      "chapterTitle": "अध्याय 6",
-      "chapterTitleEn": "Chapter 6",
-      "layer": 2,
-      "q": "अभिकथन (A): طنز میں ہنسی کے ساتھ اصلاح کا مقصد ہوتا ہے۔ कारण (R): Satire aims at reform along with laughter.",
-      "ans": 0,
-      "exp": "طنز کا مقصد تنقید و اصلاح ہے اسی لیے ہنسی استعمال ہوتی ہے۔"
-    },
-    {
-      "id": "urdu10-ch6-m5",
-      "topicId": "urdu10-6-t2",
-      "subTopicId": "urdu10-6-t2-s1",
-      "topicCode": "6.2.1",
-      "questionType": "mcq",
-      "difficulty": "medium",
-      "source": "practice",
-      "year": "Practice",
-      "question": "‘نظام’ کی جمع کے طور پر کون سی صورت مستعمل ہے؟",
-      "questionEn": "Which form is used as plural of 'nizaam'? (system)",
-      "options": [
-        "نظامی",
-        "نظامات / انظار",
-        "نظاموں",
-        "نظامدار"
-      ],
-      "optionsEn": [
-        "Nizaami",
-        "Nizaamaat / Anzaar",
-        "Nizaamon",
-        "Nizaamdaar"
-      ],
-      "correctIndex": 1,
-      "explanation": "نظام کی جمع نظامات اور انظار مستعمل ہیں۔",
-      "explanationEn": "Plurals of nizaam in use are nizaamaat and anzaar.",
-      "chapterId": 6,
-      "chapterTitle": "अध्याय 6",
-      "chapterTitleEn": "Chapter 6",
-      "layer": 2,
-      "q": "‘نظام’ کی جمع کے طور پر کون سی صورت مستعمل ہے؟",
-      "ans": 1,
-      "exp": "نظام کی جمع نظامات اور انظار مستعمل ہیں۔"
-    },
-    {
-      "id": "urdu10-ch6-m6",
-      "topicId": "urdu10-6-t1",
-      "subTopicId": "urdu10-6-t1-s1",
-      "topicCode": "6.1",
-      "questionType": "statement",
-      "difficulty": "hard",
-      "source": "ncert-exemplar",
-      "year": "Exemplar",
-      "question": "اکبر الٰہ آبادی کے بارے میں غور کیجیے: (i) ان کا ہدف اصلاح تھا (ii) انہوں نے اندھی نقالی کی تعریف کی (iii) کلیاتِ اکبر ان کا مجموعہ ہے۔ درست امتزاج کون سا ہے؟",
-      "questionEn": "Consider Akbar Allahabadi: (i) His aim was reform (ii) He praised blind imitation (iii) Kulliyat-e-Akbar is his collection. Which combination is correct?",
-      "options": [
-        "(i) اور (iii) درست، (ii) غلط",
-        "(i)، (ii) اور (iii) تینوں درست",
-        "صرف (ii) درست",
-        "(i) اور (ii) درست، (iii) غلط"
-      ],
-      "optionsEn": [
-        "(i) and (iii) correct, (ii) incorrect",
-        "All three are correct",
-        "Only (ii) is correct",
-        "(i) and (ii) correct, (iii) incorrect"
-      ],
-      "correctIndex": 0,
-      "explanation": "اکبر کا ہدف اصلاح تھا اور کلیات ان کا مجموعہ ہے؛ انہوں نے اندھی نقالی پر چوٹ کی تعریف نہیں کی اس لیے (ii) غلط ہے۔",
-      "explanationEn": "Akbar's aim was reform and Kulliyat is his collection; he struck at blind imitation, not praised it, so (ii) is incorrect.",
-      "chapterId": 6,
-      "chapterTitle": "अध्याय 6",
-      "chapterTitleEn": "Chapter 6",
-      "layer": 2,
-      "q": "اکبر الٰہ آبادی کے بارے میں غور کیجیے: (i) ان کا ہدف اصلاح تھا (ii) انہوں نے اندھی نقالی کی تعریف کی (iii) کلیاتِ اکبر ان کا مجموعہ ہے۔ درست امتزاج کون سا ہے؟",
-      "ans": 0,
-      "exp": "اکبر کا ہدف اصلاح تھا اور کلیات ان کا مجموعہ ہے؛ انہوں نے اندھی نقالی پر چوٹ کی تعریف نہیں کی اس لیے (ii) غلط ہے۔"
-    },
-    {
-      "id": "urdu10-ch6-m7",
-      "topicId": "urdu10-6-t1",
-      "subTopicId": "urdu10-6-t1-s4",
-      "topicCode": "6.1",
-      "questionType": "mcq",
-      "difficulty": "medium",
-      "source": "ncert",
-      "year": "NCERT",
-      "question": "اکبر نے جدید تعلیم پر کس پہلو سے تنقید کی؟",
-      "questionEn": "From what aspect did Akbar critique modern education?",
-      "options": [
-        "اسے مشرقی اقدار سے دور کرنے والی اندھی نقالی قرار دیا",
-        "اسے بالکل ختم کر دینے کا مطالبہ",
-        "اسے صرف امیروں کے لیے بتایا",
-        "اسے غیر ضروری کہا"
-      ],
-      "optionsEn": [
-        "Called blind imitation distancing from Eastern values",
-        "Demanded its abolition",
-        "Called it only for the rich",
-        "Called it unnecessary"
-      ],
-      "correctIndex": 0,
-      "explanation": "اکبر نے جدید تعلیم پر طنز کیا اور اسے مشرقی اقدار سے دور جانے کا باعث بتایا۔",
-      "explanationEn": "Akbar satirised modern education as causing distance from Eastern values.",
-      "chapterId": 6,
-      "chapterTitle": "अध्याय 6",
-      "chapterTitleEn": "Chapter 6",
-      "layer": 2,
-      "q": "اکبر نے جدید تعلیم پر کس پہلو سے تنقید کی؟",
-      "ans": 0,
-      "exp": "اکبر نے جدید تعلیم پر طنز کیا اور اسے مشرقی اقدار سے دور جانے کا باعث بتایا۔"
-    },
-    {
-      "id": "urdu10-ch6-m8",
-      "topicId": "urdu10-6-t1",
-      "subTopicId": "urdu10-6-t1-s1",
-      "topicCode": "6.1.1",
-      "questionType": "mcq",
-      "difficulty": "easy",
-      "source": "practice",
-      "year": "Practice",
-      "question": "’مزاح‘ کے لفظی معنی کے لیے صحیح جوڑا منتخب کیجیے۔",
-      "questionEn": "Choose the correct pair for the literal meaning of 'مزاح'.",
-      "options": [
-        "مغربی تہذیب کی اندھی نقالی",
-        "کسی کی بغیر سوچے نقل اتارنا",
-        "بگاڑ دور کر کے بہتری لانا",
-        "ہنسانے اور دلچسپ بات کہنے کا فن"
-      ],
-      "optionsEn": [
-        "Blind imitation of Western culture",
-        "Thoughtless imitation of someone",
-        "Removing flaws to bring improvement",
-        "Art of amusing and witty speech"
-      ],
-      "correctIndex": 3,
-      "explanation": "سبق میں ’مزاح‘ کا مفہوم ہنسانے اور دلچسپ بات کہنے کا فن ہے، اسی لیے یہی آپشن درست بیٹھتا ہے۔",
-      "explanationEn": "In the lesson 'مزاح' means Art of amusing and witty speech, so this option is correct.",
-      "chapterId": 6,
-      "chapterTitle": "अध्याय 6",
-      "chapterTitleEn": "Chapter 6",
-      "layer": 2,
-      "q": "’مزاح‘ کے لفظی معنی کے لیے صحیح جوڑا منتخب کیجیے۔",
-      "ans": 3,
-      "exp": "سبق میں ’مزاح‘ کا مفہوم ہنسانے اور دلچسپ بات کہنے کا فن ہے، اسی لیے یہی آپشن درست بیٹھتا ہے۔"
-    },
-    {
-      "id": "urdu10-ch6-m9",
-      "topicId": "urdu10-6-t1",
-      "subTopicId": "urdu10-6-t1-s4",
-      "topicCode": "6.1",
-      "questionType": "case-based",
-      "difficulty": "hard",
-      "source": "vvi",
-      "year": "Expected 2027",
-      "question": "کیس: طالب علم نے سبق کا آغاز ’پہلا حصہ: اکبر کی زندگی اور طنز کا اسلوب‘ پر غور کر کے اس کا بنیادی نکتہ لکھا۔ اس حصے کا موضوع کیا ہے؟",
-      "questionEn": "Case: A student, after considering 'Part 1: Akbar's life and satirical style', wrote its basic point. What is this part's subject?",
-      "options": [
-        "دوسرا حصہ: طنز اور مزاح میں فرق",
-        "پہلا حصہ: اکبر کی زندگی اور طنز کا اسلوب",
-        "تیسرا حصہ: جدید تعلیم اور مغرب زدگی پر تنقید",
-        "چوتھا حصہ: زبان و اسلوب اور اصلاح کا مقصد"
-      ],
-      "optionsEn": [
-        "Part 2: Difference between Satire and Humour",
-        "Part 1: Akbar's life and satirical style",
-        "Part 3: Critique of Modern Education and Westernisation",
-        "Part 4: Language, Style and Aim of Reform"
-      ],
-      "correctIndex": 1,
-      "explanation": "سبق کا پہلا حصہ ’پہلا حصہ: اکبر کی زندگی اور طنز کا اسلوب‘ ہے اور اسی پر طالب علم نے توجہ دی۔",
-      "explanationEn": "The lesson's first part is 'Part 1: Akbar's life and satirical style', and the student focused on it.",
-      "chapterId": 6,
-      "chapterTitle": "अध्याय 6",
-      "chapterTitleEn": "Chapter 6",
-      "layer": 2,
-      "q": "کیس: طالب علم نے سبق کا آغاز ’پہلا حصہ: اکبر کی زندگی اور طنز کا اسلوب‘ پر غور کر کے اس کا بنیادی نکتہ لکھا۔ اس حصے کا موضوع کیا ہے؟",
-      "ans": 1,
-      "exp": "سبق کا پہلا حصہ ’پہلا حصہ: اکبر کی زندگی اور طنز کا اسلوب‘ ہے اور اسی پر طالب علم نے توجہ دی۔"
-    },
-    {
-      "id": "urdu10-ch6-m10",
-      "topicId": "urdu10-6-t1",
-      "subTopicId": "urdu10-6-t1-s3",
-      "topicCode": "6.1.3",
-      "questionType": "mcq",
-      "difficulty": "medium",
-      "source": "practice",
-      "year": "Practice",
-      "question": "‘ہنسی’ کا متضاد کون سا لفظ ہے؟",
-      "questionEn": "What is the antonym of 'hansi' (laughter)?",
-      "options": [
-        "مسکراہٹ",
-        "مزاح",
-        "رونا",
-        "طنز"
-      ],
-      "optionsEn": [
-        "Muskurahat (smile)",
-        "Mazaah (humour)",
-        "Rona (weeping)",
-        "Tanz (satire)"
-      ],
-      "correctIndex": 2,
-      "explanation": "ہنسی کی ضد رونا ہے؛ مترادف و متضاد کی یہ جوڑی امتحان میں پوچھی جاتی ہے۔",
-      "explanationEn": "The opposite of hansi is rona; this pair is asked in exams.",
-      "chapterId": 6,
-      "chapterTitle": "अध्याय 6",
-      "chapterTitleEn": "Chapter 6",
-      "layer": 2,
-      "q": "‘ہنسی’ کا متضاد کون سا لفظ ہے؟",
-      "ans": 2,
-      "exp": "ہنسی کی ضد رونا ہے؛ مترادف و متضاد کی یہ جوڑی امتحان میں پوچھی جاتی ہے۔"
-    },
-    {
-      "id": "urdu10-ch6-m11",
-      "topicId": "urdu10-6-t1",
-      "subTopicId": "urdu10-6-t1-s1",
-      "topicCode": "6.1",
-      "questionType": "mcq",
-      "difficulty": "vvi",
-      "source": "vvi",
-      "year": "Expected 2027",
-      "question": "اکبر کے کلام کی زبان کی خصوصیت کیا ہے؟",
-      "questionEn": "What is the feature of Akbar's verse language?",
-      "options": [
-        "روزمرہ زبان کی چاشنی اور انگریزی الفاظ کی آمیزش",
-        "صرف عربی الفاظ",
-        "بھاری فارسی الفاظ",
-        "قدیم ہندی الفاظ"
-      ],
-      "optionsEn": [
-        "Sparkle of everyday language mixed with English words",
-        "Only Arabic words",
-        "Heavy Persian words",
-        "Old Hindi words"
-      ],
-      "correctIndex": 0,
-      "explanation": "ان کے کلام میں انگریزی الفاظ کی آمیزش اور روزمرہ زبان کی چاشنی نمایاں ہے۔",
-      "explanationEn": "English mixing and everyday sparkle are prominent in his verse.",
-      "chapterId": 6,
-      "chapterTitle": "अध्याय 6",
-      "chapterTitleEn": "Chapter 6",
-      "layer": 2,
-      "q": "اکبر کے کلام کی زبان کی خصوصیت کیا ہے؟",
-      "ans": 0,
-      "exp": "ان کے کلام میں انگریزی الفاظ کی آمیزش اور روزمرہ زبان کی چاشنی نمایاں ہے۔"
-    },
-    {
-      "id": "urdu10-ch6-m12",
-      "topicId": "urdu10-6-t2",
-      "subTopicId": "urdu10-6-t2-s1",
-      "topicCode": "6.2.1",
-      "questionType": "mcq",
-      "difficulty": "medium",
-      "source": "ncert-exemplar",
-      "year": "Exemplar",
-      "question": "مندرجہ ذیل میں سے غلط آپشن کی پہچان کیجیے۔",
-      "questionEn": "Identify the incorrect option from the following.",
-      "options": [
-        "طنز میں اصلاح کا مقصد ہوتا ہے۔",
-        "کلیاتِ اکبر ان کا مجموعہ ہے۔",
-        "ان کے کلام میں انگریزی آمیزش ہے۔",
-        "اکبر نے مغرب زدگی اور اندھی نقالی کی حمایت کی۔"
-      ],
-      "optionsEn": [
-        "Satire aims at reform.",
-        "Kulliyat-e-Akbar is his collection.",
-        "English mixes in his verse.",
-        "Akbar supported westernisation and blind imitation."
-      ],
-      "correctIndex": 3,
-      "explanation": "درخواست کردہ غلط آپشن یہی ہے۔ درست بات یہ ہے کہ اکبر نے مغرب زدگی پر چوٹ کی اور مشرقی اقدار کی حفاظت چاہی۔",
-      "explanationEn": "The incorrect option sought is this. The correct point is that Akbar struck at westernisation and wanted Eastern values preserved.",
-      "chapterId": 6,
-      "chapterTitle": "अध्याय 6",
-      "chapterTitleEn": "Chapter 6",
-      "layer": 2,
-      "q": "مندرجہ ذیل میں سے غلط آپشن کی پہچان کیجیے۔",
-      "ans": 3,
-      "exp": "درخواست کردہ غلط آپشن یہی ہے۔ درست بات یہ ہے کہ اکبر نے مغرب زدگی پر چوٹ کی اور مشرقی اقدار کی حفاظت چاہی۔"
-    },
-    {
-      "id": "urdu10-ch6-m13",
-      "topicId": "urdu10-6-t2",
-      "subTopicId": "urdu10-6-t2-s2",
-      "topicCode": "6.2.2",
-      "questionType": "mcq",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "NCERT",
-      "question": "نिम्न میں ’مغرب زدگی‘ کا مطلب سبق کے حوالے سے درست بیٹھتا ہے؟",
-      "questionEn": "In the following, which correctly gives the meaning of 'مغرب زدگی' with reference to the lesson?",
-      "options": [
-        "کسی کی بغیر سوچے نقل اتارنا",
-        "مغربی تہذیب کی اندھی نقالی",
-        "بگاڑ دور کر کے بہتری لانا",
-        "کسی تہذیب کے اخلاقی و سماجی اصول"
-      ],
-      "optionsEn": [
-        "Thoughtless imitation of someone",
-        "Blind imitation of Western culture",
-        "Removing flaws to bring improvement",
-        "Moral and social principles of a culture"
-      ],
-      "correctIndex": 1,
-      "explanation": "سبق میں ’مغرب زدگی‘ کا مفہوم مغربی تہذیب کی اندھی نقالی ہے، اسی لیے یہی آپشن درست بیٹھتا ہے۔",
-      "explanationEn": "In the lesson 'مغرب زدگی' means Blind imitation of Western culture, so this option is correct.",
-      "chapterId": 6,
-      "chapterTitle": "अध्याय 6",
-      "chapterTitleEn": "Chapter 6",
-      "layer": 2,
-      "q": "نिम्न میں ’مغرب زدگی‘ کا مطلب سبق کے حوالے سے درست بیٹھتا ہے؟",
-      "ans": 1,
-      "exp": "سبق میں ’مغرب زدگی‘ کا مفہوم مغربی تہذیب کی اندھی نقالی ہے، اسی لیے یہی آپشن درست بیٹھتا ہے۔"
-    },
-    {
-      "id": "urdu10-ch6-m14",
-      "topicId": "urdu10-6-t1",
-      "subTopicId": "urdu10-6-t1-s2",
-      "topicCode": "6.1",
-      "questionType": "assertion-reason",
-      "difficulty": "hard",
-      "source": "ncert-exemplar",
-      "year": "Exemplar",
-      "question": "अभिकथन (A): مزاح اور طنز بالکل ایک ہی چیز ہیں۔ कारण (R): Humour and satire are exactly the same thing.",
-      "questionEn": "Assertion (A): مزاح ہنسانے کا فن ہے جبکہ طنز ہنسی میں تنقید ہے۔ Reason (R): Humour makes laugh while satire criticises within laughter.",
-      "options": [
-        "A اور R دونوں درست ہیں اور R، A کی درست وجہ ہے",
-        "A اور R دونوں درست ہیں مگر R، A کی وجہ نہیں",
-        "A درست ہے، R غلط ہے",
-        "A غلط ہے، R درست ہے"
-      ],
-      "optionsEn": [
-        "Both A and R are correct and R correctly explains A",
-        "Both A and R are correct but R does not explain A",
-        "A is correct, R is incorrect",
-        "A is incorrect, R is correct"
-      ],
-      "correctIndex": 3,
-      "explanation": "مزاح و طنز میں مقصد کا فرق ہے اس لیے پہلا بیان غلط ہے۔",
-      "explanationEn": "Humour and satire differ in aim, so the first statement is wrong.",
-      "chapterId": 6,
-      "chapterTitle": "अध्याय 6",
-      "chapterTitleEn": "Chapter 6",
-      "layer": 2,
-      "q": "अभिकथन (A): مزاح اور طنز بالکل ایک ہی چیز ہیں۔ कारण (R): Humour and satire are exactly the same thing.",
-      "ans": 3,
-      "exp": "مزاح و طنز میں مقصد کا فرق ہے اس لیے پہلا بیان غلط ہے۔"
-    },
-    {
-      "id": "urdu10-ch6-m15",
-      "topicId": "urdu10-6-t1",
-      "subTopicId": "urdu10-6-t1-s1",
-      "topicCode": "6.1.1",
-      "questionType": "mcq",
-      "difficulty": "medium",
-      "source": "practice",
-      "year": "Practice",
-      "question": "‘شاعر نے معاشرے کو جھنجھوڑا’ میں فاعل کون ہے؟",
-      "questionEn": "Who is the subject in 'The poet shook society'?",
-      "options": [
-        "شاعر",
-        "معاشرے کو",
-        "جھنجھوڑا",
-        "کو"
-      ],
-      "optionsEn": [
-        "The poet",
-        "Society",
-        "Shook",
-        "Ko"
-      ],
-      "correctIndex": 0,
-      "explanation": "فعل کرنے والا فاعل ہے، اس لیے شاعر فاعل ہے۔",
-      "explanationEn": "The doer of the action is the subject, so the poet is the subject.",
-      "chapterId": 6,
-      "chapterTitle": "अध्याय 6",
-      "chapterTitleEn": "Chapter 6",
-      "layer": 2,
-      "q": "‘شاعر نے معاشرے کو جھنجھوڑا’ میں فاعل کون ہے؟",
-      "ans": 0,
-      "exp": "فعل کرنے والا فاعل ہے، اس لیے شاعر فاعل ہے۔"
-    },
-    {
-      "id": "urdu10-ch6-m16",
-      "topicId": "urdu10-6-t1",
-      "subTopicId": "urdu10-6-t1-s4",
-      "topicCode": "6.1",
-      "questionType": "mcq",
-      "difficulty": "vvi",
-      "source": "vvi",
-      "year": "Expected 2027",
-      "question": "سبق کے حصوں کی درست ترتیب کون سی ہے؟",
-      "questionEn": "What is the correct order of the lesson's parts?",
-      "options": [
-        "چوتھا حصہ: زبان و اسلوب اور اصلاح کا مقصد ← تیسرا حصہ: جدید تعلیم اور مغرب زدگی پر تنقید ← دوسرا حصہ: طنز اور مزاح میں فرق ← پہلا حصہ: اکبر کی زندگی اور طنز کا اسلوب",
-        "دوسرا حصہ: طنز اور مزاح میں فرق ← پہلا حصہ: اکبر کی زندگی اور طنز کا اسلوب ← چوتھا حصہ: زبان و اسلوب اور اصلاح کا مقصد ← تیسرا حصہ: جدید تعلیم اور مغرب زدگی پر تنقید",
-        "تیسرا حصہ: جدید تعلیم اور مغرب زدگی پر تنقید ← چوتھا حصہ: زبان و اسلوب اور اصلاح کا مقصد ← پہلا حصہ: اکبر کی زندگی اور طنز کا اسلوب ← دوسرا حصہ: طنز اور مزاح میں فرق",
-        "پہلا حصہ: اکبر کی زندگی اور طنز کا اسلوب ← دوسرا حصہ: طنز اور مزاح میں فرق ← تیسرا حصہ: جدید تعلیم اور مغرب زدگی پر تنقید ← چوتھا حصہ: زبان و اسلوب اور اصلاح کا مقصد"
-      ],
-      "optionsEn": [
-        "Part 4: Language, Style and Aim of Reform → Part 3: Critique of Modern Education and Westernisation → Part 2: Difference between Satire and Humour → Part 1: Akbar's life and satirical style",
-        "Part 2: Difference between Satire and Humour → Part 1: Akbar's life and satirical style → Part 4: Language, Style and Aim of Reform → Part 3: Critique of Modern Education and Westernisation",
-        "Part 3: Critique of Modern Education and Westernisation → Part 4: Language, Style and Aim of Reform → Part 1: Akbar's life and satirical style → Part 2: Difference between Satire and Humour",
-        "Part 1: Akbar's life and satirical style → Part 2: Difference between Satire and Humour → Part 3: Critique of Modern Education and Westernisation → Part 4: Language, Style and Aim of Reform"
-      ],
-      "correctIndex": 3,
-      "explanation": "سبق کے حصوں کی درست ترتیب یہی ہے: پہلا حصہ: اکبر کی زندگی اور طنز کا اسلوب، دوسرا حصہ: طنز اور مزاح میں فرق، تیسرا حصہ: جدید تعلیم اور مغرب زدگی پر تنقید، چوتھا حصہ: زبان و اسلوب اور اصلاح کا مقصد۔",
-      "explanationEn": "The correct order of lesson parts is: Part 1: Akbar's life and satirical style; Part 2: Difference between Satire and Humour; Part 3: Critique of Modern Education and Westernisation; Part 4: Language, Style and Aim of Reform.",
-      "chapterId": 6,
-      "chapterTitle": "अध्याय 6",
-      "chapterTitleEn": "Chapter 6",
-      "layer": 2,
-      "q": "سبق کے حصوں کی درست ترتیب کون سی ہے؟",
-      "ans": 3,
-      "exp": "سبق کے حصوں کی درست ترتیب یہی ہے: پہلا حصہ: اکبر کی زندگی اور طنز کا اسلوب، دوسرا حصہ: طنز اور مزاح میں فرق، تیسرا حصہ: جدید تعلیم اور مغرب زدگی پر تنقید، چوتھا حصہ: زبان و اسلوب اور اصلاح کا مقصد۔"
-    },
-    {
-      "id": "urdu10-ch6-m17",
-      "topicId": "urdu10-6-t1",
-      "subTopicId": "urdu10-6-t1-s3",
-      "topicCode": "6.1.3",
-      "questionType": "mcq",
-      "difficulty": "medium",
-      "source": "practice",
-      "year": "Practice",
-      "question": "امتحانی جواب میں ’نقالی‘ کو درست مفہوم کے ساتھ استعمال کیا گیا ہے۔ درست مفہوم کون سا ہے؟",
-      "questionEn": "In an exam answer 'نقالی' has been used with its correct meaning. Which is the correct meaning?",
-      "options": [
-        "بگاڑ دور کر کے بہتری لانا",
-        "کسی کی بغیر سوچے نقل اتارنا",
-        "کسی تہذیب کے اخلاقی و سماجی اصول",
-        "کسی شاعر کے تمام کلام کا مجموعہ"
-      ],
-      "optionsEn": [
-        "Removing flaws to bring improvement",
-        "Thoughtless imitation of someone",
-        "Moral and social principles of a culture",
-        "Complete collected works of a poet"
-      ],
-      "correctIndex": 1,
-      "explanation": "سبق میں ’نقالی‘ کا مفہوم کسی کی بغیر سوچے نقل اتارنا ہے، اسی لیے یہی آپشن درست بیٹھتا ہے۔",
-      "explanationEn": "In the lesson 'نقالی' means Thoughtless imitation of someone, so this option is correct.",
-      "chapterId": 6,
-      "chapterTitle": "अध्याय 6",
-      "chapterTitleEn": "Chapter 6",
-      "layer": 2,
-      "q": "امتحانی جواب میں ’نقالی‘ کو درست مفہوم کے ساتھ استعمال کیا گیا ہے۔ درست مفہوم کون سا ہے؟",
-      "ans": 1,
-      "exp": "سبق میں ’نقالی‘ کا مفہوم کسی کی بغیر سوچے نقل اتارنا ہے، اسی لیے یہی آپشن درست بیٹھتا ہے۔"
-    }
-  ],
-  "shortQuestions": [
-    {
-      "id": "urdu10-ch6-s1",
-      "year": "Expected 2027",
-      "marks": 2,
-      "topicId": "urdu10-6-t1",
-      "difficulty": "vvi",
-      "source": "vvi",
-      "question": "طنز اور مزاح میں فرق مقصد سمیت واضح کیجیے۔",
-      "questionEn": "Clarify satire vs humour including aim.",
-      "answerPoints": [
-        "طنز ہنسی کے پردے میں تنقید ہے؛ مزاح ہنسانے کا فن، مقصد دونوں کا اصلاح ہے۔",
-        "اکبر کا ہدف مغرب زدگی اور اندھی نقالی تھا۔",
-        "کلیاتِ اکبر ان کا شعری مجموعہ ہے۔",
-        "ان کے کلام میں روزمرہ زبان اور انگریزی الفاظ کی آمیزش ہے۔"
-      ],
-      "answerPointsEn": [
-        "Satire is criticism veiled in laughter; humour is the art of making laugh — reform is both aims.",
-        "Akbar's target was westernisation and blind imitation.",
-        "Kulliyat-e-Akbar is his poetry collection.",
-        "Everyday language and English words mix in his verse."
-      ],
-      "chapterId": 6,
-      "topicCode": "6.1",
-      "subTopicId": "urdu10-6-t1-s2"
-    },
-    {
-      "id": "urdu10-ch6-s2",
-      "year": "Expected 2027",
-      "marks": 2,
-      "topicId": "urdu10-6-t1",
-      "difficulty": "medium",
-      "source": "practice",
-      "question": "اکبر کی شاعری کے اہم موضوعات ترتیب سے لکھیے۔",
-      "questionEn": "Write the main themes of Akbar's poetry in order.",
-      "answerPoints": [
-        "پہلا حصہ: اکبر کی زندگی اور طنز کا اسلوب: اکبر الٰہ آبادی 1846 میں الٰہ آباد میں پیدا ہوئے اور 1921 میں وفات پائی۔",
-        "دوسرا حصہ: طنز اور مزاح میں فرق: مزاح ہنسانے کا فن ہے جبکہ طنز ہنسی کے پردے میں تنقید ہے۔",
-        "تیسرا حصہ: جدید تعلیم اور مغرب زدگی پر تنقید: اکبر نے جدید تعلیمی نظام پر طنز کیا اور اسے مشرقی اقدار سے دور جانے کا باعث بتایا۔",
-        "چوتھا حصہ: زبان و اسلوب اور اصلاح کا مقصد: اکبر کے کلام میں اردو کے ساتھ انگریزی اور فارسی الفاظ کی آمیزش ہے اور روزمرہ زبان کی ہلکی پھلکی چاشنی نمایاں ہے۔"
-      ],
-      "answerPointsEn": [
-        "Part 1: Akbar's life and satirical style: Akbar Allahabadi was born in Allahabad in 1846 and died in 1921.",
-        "Part 2: Difference between Satire and Humour: Humour is the art of making laugh, while satire is criticism behind laughter.",
-        "Part 3: Critique of Modern Education and Westernisation: Akbar satirised the modern education system, calling it a cause of drifting from Eastern values.",
-        "Part 4: Language, Style and Aim of Reform: Akbar's verse mixes Urdu with English and Persian words, and a light sparkle of everyday language is prominent."
-      ],
-      "chapterId": 6,
-      "topicCode": "6.1",
-      "subTopicId": "urdu10-6-t1-s1"
-    },
-    {
-      "id": "urdu10-ch6-s3",
-      "year": "Expected 2027",
-      "marks": 2,
-      "topicId": "urdu10-6-t1",
-      "difficulty": "vvi",
-      "source": "vvi",
-      "question": "مترادف اور متضاد میں فرق مثالوں سے سمجھایئے۔",
-      "questionEn": "Explain synonym vs antonym with examples.",
-      "answerPoints": [
-        "مترادف اور متضاد الفاظ: طنز و مزاح کے جملوں میں مترادف (ہم معنی) اور متضاد (مخالف معنی) الفاظ کا درست استعمال ضروری ہے۔",
-        "محاورے کا استعمال: اکبر کے کلام میں روزمرہ محاورے عام ہیں جو بات کو دل نشین بناتے ہیں۔",
-        "واحد جمع اور مذکر مؤنث: نظام واحد اور انظار / نظامات جمع کے طور پر استعمال ہوتا ہے۔",
-        "جملہ سازی: فاعل مفعول فعل: اردو جملے کی عام ترتیب فاعل، مفعول، فعل ہے۔"
-      ],
-      "answerPointsEn": [
-        "Synonyms and antonyms: Correct use of synonyms (same meaning) and antonyms (opposite meaning) is needed in satire-humour sentences.",
-        "Use of idioms: Everyday idioms are common in Akbar's verse, making speech heart-touching.",
-        "Singular/plural and gender: Nizaam is singular with anzaar/nizaamaat as plurals in use.",
-        "Sentence making: Subject-Object-Verb: Urdu's common order is subject, object, verb."
-      ],
-      "chapterId": 6
-    },
-    {
-      "id": "urdu10-ch6-s4",
-      "year": "Expected 2027",
-      "marks": 2,
-      "topicId": "urdu10-6-t1",
-      "difficulty": "medium",
-      "source": "practice",
-      "question": "مغرب زدگی پر اکبر کی تنقید کا خلاصہ لکھیے۔",
-      "questionEn": "Write the gist of Akbar's critique of westernisation.",
-      "answerPoints": [
-        "تشریح میں پہلے دونوں کے لفظی مفہوم، پھر مقصد کا فرق لکھیے: مزاح ہنسانے کے لیے ہے جبکہ طنز ہنسی میں اصلاح کی چوٹ ہے۔",
-        "تیسرا قدم اکبر کی مثال دیجیے کہ ان کے ہاں ہنسی کے بعد بات دل میں اترتی ہے۔",
-        "نتیجہ یہ کہ دونوں قریب ہیں مگر مقصد میں جدا ہیں۔"
-      ],
-      "answerPointsEn": [
-        "Write first literal meanings, then difference of aim: humour is to amuse, satire a reforming strike within laughter.",
-        "Third, give Akbar's example that after laughter the point enters the heart.",
-        "Conclude they are close yet distinct in aim."
-      ],
-      "chapterId": 6,
-      "topicCode": "6.1",
-      "subTopicId": "urdu10-6-t1-s4"
-    },
-    {
-      "id": "urdu10-ch6-s5",
-      "year": "Expected 2027",
-      "marks": 2,
-      "topicId": "urdu10-6-t2",
-      "difficulty": "vvi",
-      "source": "vvi",
-      "question": "‘نقالی’ اور ‘اقدار’ کے معنی جملوں میں استعمال کر کے لکھیے۔",
-      "questionEn": "Write meanings of 'naqaali' and 'aqdaar' using them in sentences.",
-      "answerPoints": [
-        "’نقالی‘ سے مراد کسی کی بغیر سوچے نقل اتارنا ہے۔",
-        "’اقدار‘ سے مراد کسی تہذیب کے اخلاقی و سماجی اصول ہے۔",
-        "جواب میں ان الفاظ کو سبق کے مرکزی خیال سے جوڑ کر استعمال کیجیے۔"
-      ],
-      "answerPointsEn": [
-        "'نقالی' means Thoughtless imitation of someone.",
-        "'اقدار' means Moral and social principles of a culture.",
-        "Use these words in the answer linked with the lesson's central idea."
-      ],
-      "chapterId": 6
-    }
-  ],
-  "longQuestions": [
-    {
-      "id": "urdu10-ch6-l1",
-      "year": "Expected 2027",
-      "marks": 5,
-      "topicId": "urdu10-6-t1",
-      "difficulty": "vvi",
-      "source": "vvi",
-      "question": "اکبر الٰہ آبادی کی شاعری کے مرکزی خیال طنز، مزاح اور اصلاح کو تفصیل سے سمجھایئے۔",
-      "questionEn": "Explain in detail the central idea of Akbar Allahabadi's poetry: satire, humour and reform.",
-      "answerPoints": [
-        "طنز ہنسی کے پردے میں تنقید ہے؛ مزاح ہنسانے کا فن، مقصد دونوں کا اصلاح ہے۔",
-        "اکبر کا ہدف مغرب زدگی اور اندھی نقالی تھا۔",
-        "کلیاتِ اکبر ان کا شعری مجموعہ ہے۔",
-        "ان کے کلام میں روزمرہ زبان اور انگریزی الفاظ کی آمیزش ہے۔",
-        "پہلا حصہ: اکبر کی زندگی اور طنز کا اسلوب: اکبر الٰہ آبادی 1846 میں الٰہ آباد میں پیدا ہوئے اور 1921 میں وفات پائی۔",
-        "دوسرا حصہ: طنز اور مزاح میں فرق: مزاح ہنسانے کا فن ہے جبکہ طنز ہنسی کے پردے میں تنقید ہے۔",
-        "تیسرا حصہ: جدید تعلیم اور مغرب زدگی پر تنقید: اکبر نے جدید تعلیمی نظام پر طنز کیا اور اسے مشرقی اقدار سے دور جانے کا باعث بتایا۔"
-      ],
-      "answerPointsEn": [
-        "Satire is criticism veiled in laughter; humour is the art of making laugh — reform is both aims.",
-        "Akbar's target was westernisation and blind imitation.",
-        "Kulliyat-e-Akbar is his poetry collection.",
-        "Everyday language and English words mix in his verse.",
-        "Part 1: Akbar's life and satirical style: Akbar Allahabadi was born in Allahabad in 1846 and died in 1921.",
-        "Part 2: Difference between Satire and Humour: Humour is the art of making laugh, while satire is criticism behind laughter.",
-        "Part 3: Critique of Modern Education and Westernisation: Akbar satirised the modern education system, calling it a cause of drifting from Eastern values."
-      ],
-      "chapterId": 6,
-      "topicCode": "6.1",
-      "subTopicId": "urdu10-6-t1-s1"
-    },
-    {
-      "id": "urdu10-ch6-l2",
-      "year": "Expected 2027",
-      "marks": 5,
-      "topicId": "urdu10-6-t1",
-      "difficulty": "vvi",
-      "source": "vvi",
-      "question": "جدید تعلیم اور مغرب زدگی پر اکبر کی تنقید کی مکمل تشریح کیجیے، مشرقی اقدار کے حوالے سمیت۔",
-      "questionEn": "Give a full exposition of Akbar's critique of modern education and westernisation, with Eastern values.",
-      "answerPoints": [
-        "تشریح میں پہلے دونوں کے لفظی مفہوم، پھر مقصد کا فرق لکھیے: مزاح ہنسانے کے لیے ہے جبکہ طنز ہنسی میں اصلاح کی چوٹ ہے۔",
-        "تیسرا قدم اکبر کی مثال دیجیے کہ ان کے ہاں ہنسی کے بعد بات دل میں اترتی ہے۔",
-        "اس تشریح میں واضح کریں کہ اکبر کا مسئلہ مغربی تعلیم سے نہیں بلکہ اندھی نقالی سے ہے۔",
-        "وہ چاہتے ہیں کہ انسان اپنی تہذیب پہچانے اور اچھی باتیں اختیار کرے مگر اقدار نہ چھوڑے۔",
-        "اکبر کے کلام کا نتیجہ اصلاح ہے۔",
-        "شاعر ہنسی کے ذریعے سماجی برائیوں کی نشاندہی کرتا ہے تاکہ سننے والا خود احتسابی کرے۔"
-      ],
-      "answerPointsEn": [
-        "Write first literal meanings, then difference of aim: humour is to amuse, satire a reforming strike within laughter.",
-        "Third, give Akbar's example that after laughter the point enters the heart.",
-        "Clarify Akbar's problem is not Western education but blind imitation.",
-        "He wants man to recognise his culture, adopt good things, yet not abandon values.",
-        "The outcome of Akbar's verse is reform.",
-        "Through laughter the poet points out social evils so the listener indulges self-accounting."
-      ],
-      "chapterId": 6,
-      "topicCode": "6.1",
-      "subTopicId": "urdu10-6-t1-s4"
-    },
-    {
-      "id": "urdu10-ch6-l3",
-      "year": "Expected 2027",
-      "marks": 5,
-      "topicId": "urdu10-6-t1",
-      "difficulty": "vvi",
-      "source": "vvi",
-      "question": "مشکل الفاظ کے معنی لکھیے اور مترادف، متضاد اور محاورے کی پہچان مثالوں سے سمجھایئے۔",
-      "questionEn": "Write meanings of difficult words and explain synonym, antonym and idiom with examples.",
-      "answerPoints": [
-        "مترادف اور متضاد الفاظ: طنز و مزاح کے جملوں میں مترادف (ہم معنی) اور متضاد (مخالف معنی) الفاظ کا درست استعمال ضروری ہے۔",
-        "محاورے کا استعمال: اکبر کے کلام میں روزمرہ محاورے عام ہیں جو بات کو دل نشین بناتے ہیں۔",
-        "واحد جمع اور مذکر مؤنث: نظام واحد اور انظار / نظامات جمع کے طور پر استعمال ہوتا ہے۔",
-        "جملہ سازی: فاعل مفعول فعل: اردو جملے کی عام ترتیب فاعل، مفعول، فعل ہے۔",
-        "’طنز‘: ہنسی کے پردے میں تنقید کرنا",
-        "’مزاح‘: ہنسانے اور دلچسپ بات کہنے کا فن",
-        "’مغرب زدگی‘: مغربی تہذیب کی اندھی نقالی"
-      ],
-      "answerPointsEn": [
-        "Synonyms and antonyms: Correct use of synonyms (same meaning) and antonyms (opposite meaning) is needed in satire-humour sentences.",
-        "Use of idioms: Everyday idioms are common in Akbar's verse, making speech heart-touching.",
-        "Singular/plural and gender: Nizaam is singular with anzaar/nizaamaat as plurals in use.",
-        "Sentence making: Subject-Object-Verb: Urdu's common order is subject, object, verb.",
-        "'طنز': To criticise veiled in laughter",
-        "'مزاح': Art of amusing and witty speech",
-        "'مغرب زدگی': Blind imitation of Western culture"
-      ],
-      "chapterId": 6
-    }
-  ],
-  "fullNotesHtml": "<section class=\"chapter-notes\"><h2>اکبر الٰہ آبادی — طنز، مزاح اور اصلاح</h2><div class=\"diagram-box\" style=\"margin:14px 0;text-align:center;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 260\" width=\"100%\" role=\"img\" aria-label=\"طنز و مزاح کا نقشہ\"><rect x=\"4\" y=\"4\" width=\"712\" height=\"252\" rx=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.25\" stroke-width=\"1.5\"/><text x=\"360\" y=\"34\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"currentColor\">طنز و مزاح کا نقشہ</text><rect x=\"24\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"99\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">طنز</text><text x=\"99\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">ہنسی میں تنقید</text><text x=\"99\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">اصلاح کا مقصد</text><path d=\"M176 123 L208 123\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><path d=\"M198 117 L208 123 L198 129\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><rect x=\"192\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"267\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">مزاح</text><text x=\"267\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">ہلکی پھلکی چاشنی</text><text x=\"267\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">دلچسپ انداز</text><path d=\"M344 123 L376 123\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><path d=\"M366 117 L376 123 L366 129\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><rect x=\"360\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"435\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">مغرب زدگی</text><text x=\"435\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">اندھی نقالی پر چوٹ</text><text x=\"435\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">مشرقی اقدار</text><path d=\"M512 123 L544 123\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><path d=\"M534 117 L544 123 L534 129\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><rect x=\"528\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"603\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">اصلاح</text><text x=\"603\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">سماجی برائیوں کی</text><text x=\"603\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">نشاندہی</text></svg></div><h3>1. مصنف/شاعر کا تعارف اور سبق کی نوعیت</h3><p>اکبر الٰہ آبادی (1846–1921) اردو کے مشہور طنزیہ و مزاحیہ شاعر ہیں۔ وہ 1846 میں الٰہ آباد میں پیدا ہوئے اور 1921 میں وفات پائی، اسی نسبت سے انہیں اکبر الٰہ آبادی کہا جاتا ہے۔ انہوں نے اپنے زمانے کی سماجی و سیاسی صورت حال پر چوٹ کی اور طنز و مزاح کو اصلاح کا ذریعہ بنایا۔</p><p>ان کے کلام میں غزل، قطعہ، رباعی، مثنوی اور نظم سب ملتی ہیں اور کلیاتِ اکبر ان کی شاعری کا مجموعہ ہے۔ ان کے کلام میں روزمرہ زبان کی ہلکی پھلکی چاشنی اور انگریزی الفاظ کی آمیزش نمایاں ہے۔ اس سبق میں طنز و مزاح کے توسط سے اصلاح کے مقصد کو سمجھنا مقصود ہے۔</p><p>یہ سبق اکبر الٰہ آبادی کی طنزیہ و مزاحیہ شاعری سے تعارف کراتا ہے۔ اپنے زمانے کی سماجی و سیاسی صورت حال پر طنز ان کے کلام کی نمایاں خصوصیت ہے۔</p><h3>2. مرکزی خیال</h3><p>اکبر الٰہ آبادی کی شاعری کا مرکزی خیال طنز و مزاح کے ذریعے اصلاح ہے۔ وہ براہِ راست ڈانٹ ڈپٹ کے بجائے ہنسی کے پردے میں سماجی برائیوں پر چوٹ کرتے ہیں تاکہ بات دل میں اترے اور سننے والا خود سوچنے پر مجبور ہو۔ طنز میں ہنسی کے ساتھ تنقید اور اصلاح کا مقصد ہوتا ہے، محض تفریح نہیں۔</p><p>ان کا خاص ہدف مغرب زدگی اور اندھی نقالی تھا۔ اکبر نے بتایا کہ جدید تعلیم اور مغربی تہذیب کی اندھی تقلید مشرقی اقدار سے دور لے جاتی ہے۔ وہ چاہتے تھے کہ انسان اپنی تہذیب پہچانے اور بغیر سوچے نقالی سے بچے۔</p><h3>3. خلاصہ اور حصہ بہ حصہ مفہوم</h3><h4>پہلا حصہ: اکبر کی زندگی اور طنز کا اسلوب</h4><p>اکبر الٰہ آبادی 1846 میں الٰہ آباد میں پیدا ہوئے اور 1921 میں وفات پائی۔ انہوں نے اپنے زمانے کی سماجی و سیاسی صورت حال کو گہرائی سے دیکھا اور طنز و مزاح کو اسلوب بنایا۔ کلیاتِ اکبر میں ان کے کلام کی مکمل جھلک ملتی ہے، جس میں غزل سے لے کر نظم تک سب اصناف شامل ہیں۔</p><h4>دوسرا حصہ: طنز اور مزاح میں فرق</h4><p>مزاح ہنسانے کا فن ہے جبکہ طنز ہنسی کے پردے میں تنقید ہے۔ اکبر کے ہاں دونوں مل کر کام کرتے ہیں: پہلے ہنسی دل کو نرم کرتی ہے، پھر تنقید اصلاح کی بات دل میں اتارتی ہے۔ یہی فرق سمجھنا اس سبق کا اہم نکتہ ہے کیونکہ امتحان میں اکثر دونوں کو الگ الگ پوچھا جاتا ہے۔</p><h4>تیسرا حصہ: جدید تعلیم اور مغرب زدگی پر تنقید</h4><p>اکبر نے جدید تعلیمی نظام پر طنز کیا اور اسے مشرقی اقدار سے دور جانے کا باعث بتایا۔ ان کے نزدیک مسئلہ تعلیم نہیں بلکہ اندھی نقالی ہے۔ وہ چاہتے تھے کہ انسان مغرب کی اچھی باتیں لے مگر اپنی تہذیب و اقدار کو نہ چھوڑے۔ یہ تنقید آج بھی اتنی ہی تازہ معلوم ہوتی ہے۔</p><h4>چوتھا حصہ: زبان و اسلوب اور اصلاح کا مقصد</h4><p>اکبر کے کلام میں اردو کے ساتھ انگریزی اور فارسی الفاظ کی آمیزش ہے اور روزمرہ زبان کی ہلکی پھلکی چاشنی نمایاں ہے۔ اس سادگی کی وجہ سے ان کی بات عام آدمی تک پہنچتی ہے۔ ان کا مقصد محض ہنسانا نہیں بلکہ معاشرے کی برائیوں کی نشاندہی کر کے اصلاح کرنا ہے۔</p><h3>4. اہم اصطلاحات اور حقائق</h3><table><thead><tr><th>اصطلاح</th><th>تعریف</th></tr></thead><tbody><tr><td>اکبر الٰہ آبادی</td><td>طنز و مزاح کے مشہور شاعر، جنہوں نے اپنے زمانے کی سماجی و سیاسی صورت حال پر چوٹ کی</td></tr><tr><td>طنز</td><td>براہِ راست تنقید کے بجائے مزاح کے انداز میں سماجی برائیوں پر چوٹ کرنے کا اسلوب</td></tr><tr><td>مزاح</td><td>ہنسی کے ساتھ سنجیدہ بات کہنے کا فن، جو اکبر کے کلام کی نمایاں خصوصیت ہے</td></tr><tr><td>جدید تعلیم پر تنقید</td><td>اکبر نے جدید تعلیمی نظام پر طنز کیا اور اسے مشرقی اقدار سے دور جانے کا باعث بتایا</td></tr></tbody></table><h4>اہم حقائق</h4><ul><li>طنز و مزاح کے مشہور شاعر، جنہوں نے اپنے زمانے کی سماجی و سیاسی صورت حال پر چوٹ کی</li><li>براہِ راست تنقید کے بجائے مزاح کے انداز میں سماجی برائیوں پر چوٹ کرنے کا اسلوب</li><li>ہنسی کے ساتھ سنجیدہ بات کہنے کا فن، جو اکبر کے کلام کی نمایاں خصوصیت ہے</li><li>اکبر نے جدید تعلیمی نظام پر طنز کیا اور اسے مشرقی اقدار سے دور جانے کا باعث بتایا</li><li>طنز و مزاح کے ذریعے معاشرے کی برائیوں کی نشاندہی کر کے اصلاح کی کوشش</li><li>اکبر الٰہ آبادی اسی نام سے مشہور ہوئے، جو ان کے آبائی شہر الٰہ آباد کی نسبت ظاہر کرتا ہے</li><li>اپنے دور کی سیاسی و سماجی حالت پر اکبر کے تبصروں کا موضوع</li><li>اکبر الٰہ آبادی (1846–1921) اردو کے مشہور طنزیہ و مزاحیہ شاعر ہیں، جنہوں نے معاشرتی برائیوں پر چوٹ کی۔</li><li>طنز میں ہنسی کے ساتھ تنقید اور اصلاح کا مقصد ہوتا ہے، محض تفریح نہیں۔</li><li>ان کے کلام میں انگریزی الفاظ کی آمیزش اور روزمرہ زبان کی ہلکی پھلکی چاشنی نمایاں ہے۔</li></ul><h3>5. ادبی خصوصیات، زبان و اسلوب</h3><ul><li><strong>طنز:</strong> ہنسی کے پردے میں سماجی برائیوں پر چوٹ؛ مقصد اصلاح، محض تفریح نہیں۔</li><li><strong>مزاح:</strong> ہنسانے کا فن، ہلکی پھلکی چاشنی کے ساتھ سنجیدہ بات کہنا۔</li><li><strong>جدید تعلیم پر تنقید:</strong> اندھی نقالی کو مشرقی اقدار سے دوری کا باعث قرار دینا۔</li><li><strong>زبان و اسلوب:</strong> اردو، فارسی اور انگریزی الفاظ کی آمیزش، روزمرہ زبان کا رنگ۔</li><li><strong>اصناف:</strong> غزل، قطعہ، رباعی، مثنوی اور نظم — کلیاتِ اکبر میں سب شامل۔</li><li><strong>اصلاحی مقصد:</strong> برائیوں کی نشاندہی کر کے سوچ بدلنے کی کوشش۔</li></ul><h3>6. سبق کے بنیادی نکات</h3><h4>1. اکبر الٰہ آبادی — मुख्य अवधारणाएँ</h4><ul><li>اکبر الٰہ آبادی: طنز و مزاح کے مشہور شاعر، جنہوں نے اپنے زمانے کی سماجی و سیاسی صورت حال پر چوٹ کی</li><li>طنز: براہِ راست تنقید کے بجائے مزاح کے انداز میں سماجی برائیوں پر چوٹ کرنے کا اسلوب</li><li>مزاح: ہنسی کے ساتھ سنجیدہ بات کہنے کا فن، جو اکبر کے کلام کی نمایاں خصوصیت ہے</li><li>جدید تعلیم پر تنقید: اکبر نے جدید تعلیمی نظام پر طنز کیا اور اسے مشرقی اقدار سے دور جانے کا باعث بتایا</li></ul><h4>2. اکبر الٰہ آبادی — प्रमुख तथ्य</h4><ul><li>سماجی اصلاح: طنز و مزاح کے ذریعے معاشرے کی برائیوں کی نشاندہی کر کے اصلاح کی کوشش</li><li>الٰہ آباد سے نسبت: اکبر الٰہ آبادی اسی نام سے مشہور ہوئے، جو ان کے آبائی شہر الٰہ آباد کی نسبت ظاہر کرتا ہے</li><li>معاصر صورت حال: اپنے دور کی سیاسی و سماجی حالت پر اکبر کے تبصروں کا موضوع</li></ul><h4>3. اکبر الٰہ آبادی: طنز و مزاح اور اصلاح</h4><ul><li>اکبر الٰہ آبادی 1846 میں الٰہ آباد میں پیدا ہوئے اور 1921 میں وفات پائی۔</li><li>مزاح ہنسانے کا فن ہے اور طنز ہنسی کے پردے میں تنقید، اکبر کا ہدف اصلاح تھا۔</li><li>انہوں نے مغرب زدگی اور اندھی نقالی پر چوٹ کی۔</li><li>ان کے کلام میں اردو کے ساتھ انگریزی اور فارسی الفاظ کی آمیزش ہے۔</li><li>کلیاتِ اکبر ان کی شاعری کا مجموعہ ہے۔</li><li>ان کے ہاں غزل، قطعہ، رباعی، مثنوی اور نظم دونوں ملتی ہیں۔</li></ul><h3>7. مشکل الفاظ کے معنی</h3><table><thead><tr><th>لفظ</th><th>معنی</th></tr></thead><tbody><tr><td>طنز</td><td>ہنسی کے پردے میں تنقید کرنا</td></tr><tr><td>مزاح</td><td>ہنسانے اور دلچسپ بات کہنے کا فن</td></tr><tr><td>مغرب زدگی</td><td>مغربی تہذیب کی اندھی نقالی</td></tr><tr><td>نقالی</td><td>کسی کی بغیر سوچے نقل اتارنا</td></tr><tr><td>اصلاح</td><td>بگاڑ دور کر کے بہتری لانا</td></tr><tr><td>اقدار</td><td>کسی تہذیب کے اخلاقی و سماجی اصول</td></tr><tr><td>کلیات</td><td>کسی شاعر کے تمام کلام کا مجموعہ</td></tr><tr><td>چاشنی</td><td>دلچسپ و خوشگوار انداز کا مزہ</td></tr></tbody></table><h3>8. مشکل الفاظ کو جواب میں استعمال کرنا</h3><ul><li>جواب میں لکھیے: ’طنز‘ سے مراد ہنسی کے پردے میں تنقید کرنا ہے۔</li><li>جواب میں لکھیے: ’مزاح‘ سے مراد ہنسانے اور دلچسپ بات کہنے کا فن ہے۔</li><li>جواب میں لکھیے: ’مغرب زدگی‘ سے مراد مغربی تہذیب کی اندھی نقالی ہے۔</li><li>جواب میں لکھیے: ’نقالی‘ سے مراد کسی کی بغیر سوچے نقل اتارنا ہے۔</li><li>جواب میں لکھیے: ’اصلاح‘ سے مراد بگاڑ دور کر کے بہتری لانا ہے۔</li><li>جواب میں لکھیے: ’اقدار‘ سے مراد کسی تہذیب کے اخلاقی و سماجی اصول ہے۔</li></ul><h3>9. قواعد اور زبان کی مشق</h3><h4>مترادف اور متضاد الفاظ</h4><p>طنز و مزاح کے جملوں میں مترادف (ہم معنی) اور متضاد (مخالف معنی) الفاظ کا درست استعمال ضروری ہے۔ مثال کے طور پر ہنسی کا مترادف مسکراہٹ اور متضاد رونا ہے۔ امتحان میں مترادف و متضاد پوچھے جاتے ہیں، اس لیے سبق کے اہم الفاظ کی جوڑیاں یاد کریں۔</p><h4>محاورے کا استعمال</h4><p>اکبر کے کلام میں روزمرہ محاورے عام ہیں جو بات کو دل نشین بناتے ہیں۔ محاورہ لفظی معنی سے ہٹ کر خاص مفہوم دیتا ہے۔ تشریح میں محاورے کا مفہوم سمجھ کر لکھنا ضروری ہے، ورنہ معنی بدل جاتے ہیں۔</p><h4>واحد جمع اور مذکر مؤنث</h4><p>نظام واحد اور انظار / نظامات جمع کے طور پر استعمال ہوتا ہے۔ لڑکا مذکر اور لڑکی مؤنث ہے۔ اکبر کے جملوں میں ان کی درست صورت لکھنے سے قواعد کے نمبر ملتے ہیں۔</p><h4>جملہ سازی: فاعل مفعول فعل</h4><p>اردو جملے کی عام ترتیب فاعل، مفعول، فعل ہے۔ جملہ بناتے وقت اس ترتیب کا خیال رکھیں۔ مثال کے طور پر شاعر نے معاشرے کو جھنجھوڑا — یہاں شاعر فاعل، معاشرے کو مفعول اور جھنجھوڑا فعل ہے۔</p><h3>10. اہم اشعار/جملوں کی تشریح</h3><p>تشریح لکھتے وقت پہلے لفظی معنی، پھر مرکزی مفہوم، پھر سبق کے مرکزی خیال سے ربط اور آخر میں نتیجہ واضح کریں۔ اشعار یا جملوں کے مفہوم کو اسی مضمون کی روشنی میں بیان کیجیے جو اوپر کے حصوں میں سمجھایا گیا ہے۔</p><h4>تشریح 1: طنز اور مزاح میں فرق</h4><p>تشریح میں پہلے دونوں کے لفظی مفہوم، پھر مقصد کا فرق لکھیے: مزاح ہنسانے کے لیے ہے جبکہ طنز ہنسی میں اصلاح کی چوٹ ہے۔ تیسرا قدم اکبر کی مثال دیجیے کہ ان کے ہاں ہنسی کے بعد بات دل میں اترتی ہے۔ نتیجہ یہ کہ دونوں قریب ہیں مگر مقصد میں جدا ہیں۔</p><h4>تشریح 2: مغرب زدگی پر تنقید</h4><p>اس تشریح میں واضح کریں کہ اکبر کا مسئلہ مغربی تعلیم سے نہیں بلکہ اندھی نقالی سے ہے۔ وہ چاہتے ہیں کہ انسان اپنی تہذیب پہچانے اور اچھی باتیں اختیار کرے مگر اقدار نہ چھوڑے۔ جواب میں مشرقی اقدار اور نقالی کا فرق مثال سے سمجھایئے۔</p><h4>تشریح 3: اصلاحی مقصد</h4><p>اکبر کے کلام کا نتیجہ اصلاح ہے۔ شاعر ہنسی کے ذریعے سماجی برائیوں کی نشاندہی کرتا ہے تاکہ سننے والا خود احتسابی کرے۔ تشریح میں اس ربط کو دکھائیں: ہنسی دل کو نرم کرتی ہے، تنقید سوچ بدلتی ہے، اصلاح عمل میں آتی ہے۔</p><h3>11. حل شدہ مثالیں</h3><h4>نمونہ 1: تشریح 1: طنز اور مزاح میں فرق</h4><p>سوال: اس مضمون کی تشریح ترتیب سے لکھیے۔</p><p>حل: پہلا قدم مرکزی نکتہ بیان کریں۔ تشریح میں پہلے دونوں کے لفظی مفہوم، پھر مقصد کا فرق لکھیے: مزاح ہنسانے کے لیے ہے جبکہ طنز ہنسی میں اصلاح کی چوٹ ہے۔ تیسرا قدم اکبر کی مثال دیجیے کہ ان کے ہاں ہنسی کے بعد بات دل میں اترتی ہے۔ نتیجہ یہ کہ دونوں قریب ہیں مگر مقصد میں جدا ہیں۔ نتیجہ یہ ہے کہ جواب میں لفظی معنی، مفہوم اور نتیجہ تینوں واضح ہوں۔</p><h4>نمونہ 2: مترادف اور متضاد الفاظ</h4><p>سوال: اس قاعدے کی پہچان مثال سے سمجھایئے۔</p><p>حل: پہلا قدم قاعدہ واضح کریں۔ طنز و مزاح کے جملوں میں مترادف (ہم معنی) اور متضاد (مخالف معنی) الفاظ کا درست استعمال ضروری ہے۔ مثال کے طور پر ہنسی کا مترادف مسکراہٹ اور متضاد رونا ہے۔ امتحان میں مترادف و متضاد پوچھے جاتے ہیں، اس لیے سبق کے اہم الفاظ کی جوڑیاں یاد کریں۔ نتیجہ یہ ہے کہ پہچان مثال سے دی جائے تو جواب مکمل سمجھا جاتا ہے۔</p><h3>12. امتحانی نکات</h3><ul><li>طنز = ہنسی میں تنقید و اصلاح؛ مزاح = ہنسانے کا فن۔ دونوں کی جوڑی نہ بھولیں۔</li><li>اکبر کا ہدف مغرب زدگی و اندھی نقالی تھا، تعلیم نہیں؛ یہ فرق لکھیے۔</li><li>کلیاتِ اکبر شعری مجموعہ ہے؛ خطوط نہیں۔</li><li>ان کے کلام میں انگریزی آمیزش اور روزمرہ چاشنی نمایاں ہے۔</li><li>محاورے کو لفظی معنی میں نہ لیں؛ مجازی مفہوم لکھیے۔</li></ul><h3>13. عام غلطیاں اور جال</h3><ul><li>غلطی 1: طنز اور مزاح کو ایک سمجھ لینا۔ درست: مقصد کا فرق لکھیے۔</li><li>غلطی 2: اکبر کو تعلیم کا دشمن کہنا۔ درست: دشمنی اندھی نقالی سے ہے۔</li><li>غلطی 3: کلیات کو خطوط کا مجموعہ کہنا۔ درست: یہ شعری کلیات ہے۔</li><li>غلطی 4: محاورے کا لفظی مفہوم لکھنا۔ درست: محاورہ مجازی معنی دیتا ہے۔</li></ul><h3>14. جواب لکھنے کا طریقہ</h3><p>تشریح لکھنے کا موثر طریقہ یہ ہے کہ پہلے دو سطروں میں سبق ’اکبر الٰہ آبادی‘ کا مرکزی خیال لکھیں، پھر ہر حصے کو اس کی ترتیب سے سمجھائیں، مشکل الفاظ کے معنی دیجیے، قواعد کی پہچان مثال سے کیجیے اور آخر میں ایک جملے میں نتیجہ لکھیے۔</p><ul><li>پہلا قدم: عنوان اور مرکزی خیال ایک جملے میں لکھیے۔</li><li>دوسرا قدم: حصہ بہ حصہ یا بند بہ بند مفہوم ترتیب سے بیان کیجیے۔</li><li>تیسرا قدم: مشکل الفاظ، ادبی اصطلاح اور قواعد کی پہچان مثال سے دیجیے۔</li><li>چوتھا قدم: نتیجہ اور عملی پیغام ایک جملے میں ختم کیجیے۔</li></ul><h3>15. Expected 2027 وزن اور نظرِ ثانی</h3><p>اس باب سے تقریباً 5–7 نمبر (متوقع) کا امکان ہے: ایک طویل تشریحی سوال (5 نمبر) کے ساتھ انتخابی سوالات اور مختصر سوالات اکثر پوچھے جاتے ہیں۔ ذیل کے نکات کو ترجیح دیجیے۔</p><ul><li>طنز اور مزاح کا فرق و مقصد</li><li>مغرب زدگی اور جدید تعلیم پر تنقید</li><li>کلیاتِ اکبر اور اصناف</li><li>زبان و اسلوب: انگریزی آمیزش</li><li>مترادف، متضاد اور محاورہ</li></ul><h4>نظرِ ثانی کی فہرست</h4><ul><li>طنز ہنسی کے پردے میں تنقید ہے؛ مزاح ہنسانے کا فن، مقصد دونوں کا اصلاح ہے۔</li><li>اکبر کا ہدف مغرب زدگی اور اندھی نقالی تھا۔</li><li>کلیاتِ اکبر ان کا شعری مجموعہ ہے۔</li><li>ان کے کلام میں روزمرہ زبان اور انگریزی الفاظ کی آمیزش ہے۔</li></ul></section>",
-  "fullNotesHtmlEn": "<section class=\"chapter-notes\"><h2>Akbar Allahabadi — Satire, Humour and Reform</h2><div class=\"diagram-box\" style=\"margin:14px 0;text-align:center;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 260\" width=\"100%\" role=\"img\" aria-label=\"Map of Satire and Humour\"><rect x=\"4\" y=\"4\" width=\"712\" height=\"252\" rx=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.25\" stroke-width=\"1.5\"/><text x=\"360\" y=\"34\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"currentColor\">Map of Satire and Humour</text><rect x=\"24\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"99\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">Satire</text><text x=\"99\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">criticism in laughter</text><text x=\"99\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">aim of reform</text><path d=\"M176 123 L208 123\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><path d=\"M198 117 L208 123 L198 129\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><rect x=\"192\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"267\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">Humour</text><text x=\"267\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">light sparkle</text><text x=\"267\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">interesting style</text><path d=\"M344 123 L376 123\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><path d=\"M366 117 L376 123 L366 129\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><rect x=\"360\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"435\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">Westernisation</text><text x=\"435\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">blind imitation</text><text x=\"435\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">Eastern values</text><path d=\"M512 123 L544 123\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><path d=\"M534 117 L544 123 L534 129\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><rect x=\"528\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"603\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">Reform</text><text x=\"603\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">pointing out</text><text x=\"603\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">social evils</text></svg></div><h3>1. Author/poet introduction and nature of the lesson</h3><p>Akbar Allahabadi (1846–1921) was Urdu's famous satirical and humorous poet. Born in Allahabad in 1846 and died in 1921, he is called Akbar Allahabadi after his city. He struck at his age's social and political condition and made satire and humour a means of reform.</p><p>His verse includes ghazal, qata, rubai, masnavi and nazm, and Kulliyat-e-Akbar collects his poetry. A light sparkle of everyday language and a mixing of English words are prominent in his verse. This lesson seeks to understand reform's purpose through satire and humour.</p><p>This lesson introduces the satirical and humorous poetry of Akbar Allahabadi. Satire on the social and political condition of his time is a striking feature of his verse.</p><h3>2. Central idea</h3><p>The central idea of Akbar Allahabadi's poetry is reform through satire and humour. Instead of direct scolding he strikes at social evils behind laughter so the point enters the heart and the listener is forced to think. Satire aims at criticism and reform with laughter, not mere entertainment.</p><p>His special target was westernisation and blind imitation. Akbar showed that blind imitation of modern education and Western culture distances one from Eastern values. He wanted man to recognise his own culture and avoid thoughtless imitation.</p><h3>3. Summary and part-by-part meaning</h3><h4>Part 1: Akbar's life and satirical style</h4><p>Akbar Allahabadi was born in Allahabad in 1846 and died in 1921. He observed his age's social and political condition deeply and adopted satire and humour as style. Kulliyat-e-Akbar reflects his verse fully, including ghazal to nazm.</p><h4>Part 2: Difference between Satire and Humour</h4><p>Humour is the art of making laugh, while satire is criticism behind laughter. In Akbar both work together: first laughter softens the heart, then criticism implants the reforming point. Understanding this difference is key, as the exam often asks them separately.</p><h4>Part 3: Critique of Modern Education and Westernisation</h4><p>Akbar satirised the modern education system, calling it a cause of drifting from Eastern values. For him the problem was not education but blind imitation. He wanted man to take the West's good while not abandoning his own culture and values. This critique still feels fresh today.</p><h4>Part 4: Language, Style and Aim of Reform</h4><p>Akbar's verse mixes Urdu with English and Persian words, and a light sparkle of everyday language is prominent. Through this simplicity his point reaches the common man. His aim is not merely to amuse but to point out society's evils and reform them.</p><h3>4. Key terms and important facts</h3><table><thead><tr><th>Term</th><th>Meaning</th></tr></thead><tbody><tr><td>طنز</td><td>To criticise veiled in laughter</td></tr><tr><td>مزاح</td><td>Art of amusing and witty speech</td></tr><tr><td>مغرب زدگی</td><td>Blind imitation of Western culture</td></tr><tr><td>نقالی</td><td>Thoughtless imitation of someone</td></tr><tr><td>اصلاح</td><td>Removing flaws to bring improvement</td></tr><tr><td>اقدار</td><td>Moral and social principles of a culture</td></tr><tr><td>کلیات</td><td>Complete collected works of a poet</td></tr><tr><td>چاشنی</td><td>Sparkle, pleasant flavour of expression</td></tr></tbody></table><h4>Important facts</h4><ul><li>The famed poet of satire and humour who struck at the social and political condition of his time</li><li>The style of striking at social evils in a humorous manner instead of direct criticism</li><li>The art of stating a serious matter with laughter, which is a striking feature of the verse of Akbar</li><li>Akbar satirised the modern education system and described it as a cause of distance from Eastern values</li><li>The effort at reform by pointing out the evils of society through satire and humour</li><li>Akbar became famous as Allahabadi, which shows his association with his ancestral city Allahabad</li><li>The subject of the remarks of Akbar on the political and social condition of his own period</li><li>Akbar Allahabadi (1846–1921) is a famous Urdu satirical and humorous poet who attacked social evils.</li><li>Satire uses laughter for criticism and reform, not mere entertainment.</li><li>His verse is noted for English words mixed with light, everyday Urdu.</li></ul><h3>5. Literary features, language and style</h3><ul><li><strong>Satire:</strong> striking at social evils veiled in laughter; aim is reform, not mere amusement.</li><li><strong>Humour:</strong> art of making laugh, saying serious things with light sparkle.</li><li><strong>Critique of modern education:</strong> calling blind imitation a cause of distance from Eastern values.</li><li><strong>Language and style:</strong> mixing Urdu, Persian and English words, colour of everyday speech.</li><li><strong>Genres:</strong> ghazal, qata, rubai, masnavi and nazm — all in Kulliyat-e-Akbar.</li><li><strong>Reforming aim:</strong> pointing out evils to change thinking.</li></ul><h3>6. Basic points of the lesson</h3><h4>1. Akbar Allahabadi — Key Concepts</h4><ul><li>Akbar Allahabadi: The famed poet of satire and humour who struck at the social and political condition of his time</li><li>Satire: The style of striking at social evils in a humorous manner instead of direct criticism</li><li>Humour: The art of stating a serious matter with laughter, which is a striking feature of the verse of Akbar</li><li>Critique of modern education: Akbar satirised the modern education system and described it as a cause of distance from Eastern values</li></ul><h4>2. Akbar Allahabadi — Important Facts</h4><ul><li>Social reform: The effort at reform by pointing out the evils of society through satire and humour</li><li>Association with Allahabad: Akbar became famous as Allahabadi, which shows his association with his ancestral city Allahabad</li><li>Contemporary situation: The subject of the remarks of Akbar on the political and social condition of his own period</li></ul><h4>3. Akbar Allahabadi: Satire, Humour and Reform</h4><ul><li>Akbar Allahabadi was born in Allahabad in 1846 and died in 1921.</li><li>Humour entertains while satire criticises through laughter; his aim was reform.</li><li>He attacked Westernisation and blind imitation.</li><li>His verse mixes Urdu with English and Persian words.</li><li>Kulliyat-e-Akbar is the collection of his poetry.</li><li>He wrote ghazal, qata, rubai, mathnavi and nazm.</li></ul><h3>7. Meanings of difficult words</h3><table><thead><tr><th>Word</th><th>Meaning</th></tr></thead><tbody><tr><td>طنز</td><td>To criticise veiled in laughter</td></tr><tr><td>مزاح</td><td>Art of amusing and witty speech</td></tr><tr><td>مغرب زدگی</td><td>Blind imitation of Western culture</td></tr><tr><td>نقالی</td><td>Thoughtless imitation of someone</td></tr><tr><td>اصلاح</td><td>Removing flaws to bring improvement</td></tr><tr><td>اقدار</td><td>Moral and social principles of a culture</td></tr><tr><td>کلیات</td><td>Complete collected works of a poet</td></tr><tr><td>چاشنی</td><td>Sparkle, pleasant flavour of expression</td></tr></tbody></table><h3>8. Using difficult words in answers</h3><ul><li>In your answer write: the word means To criticise veiled in laughter.</li><li>In your answer write: the word means Art of amusing and witty speech.</li><li>In your answer write: the word means Blind imitation of Western culture.</li><li>In your answer write: the word means Thoughtless imitation of someone.</li><li>In your answer write: the word means Removing flaws to bring improvement.</li><li>In your answer write: the word means Moral and social principles of a culture.</li></ul><h3>9. Grammar and language practice</h3><h4>Synonyms and antonyms</h4><p>Correct use of synonyms (same meaning) and antonyms (opposite meaning) is needed in satire-humour sentences. E.g. muskurahat (smile) is a synonym-neighbour of hansi (laughter) and rona (weeping) its opposite. Synonyms/antonyms are asked, so learn the lesson's key word pairs.</p><h4>Use of idioms</h4><p>Everyday idioms are common in Akbar's verse, making speech heart-touching. An idiom conveys a special meaning beyond the literal. In exposition idioms must be understood figuratively, otherwise meaning changes.</p><h4>Singular/plural and gender</h4><p>Nizaam is singular with anzaar/nizaamaat as plurals in use. Ladka is masculine, ladki feminine. Writing their correct forms in Akbar's sentences earns grammar marks.</p><h4>Sentence making: Subject-Object-Verb</h4><p>Urdu's common order is subject, object, verb. Observe it in sentence-making. E.g. 'Shair ne muashre ko jhanjhoda' — poet is subject, society object, shook verb.</p><h3>10. Explanations of important verses/sentences</h3><p>In exposition first give literal meanings, then the central meaning, then the link with the lesson central idea, and finally the conclusion. Explain verses/sentences in the light of the themes explained above.</p><h4>Exposition 1: Difference between Satire and Humour</h4><p>Write first literal meanings, then difference of aim: humour is to amuse, satire a reforming strike within laughter. Third, give Akbar's example that after laughter the point enters the heart. Conclude they are close yet distinct in aim.</p><h4>Exposition 2: Critique of Westernisation</h4><p>Clarify Akbar's problem is not Western education but blind imitation. He wants man to recognise his culture, adopt good things, yet not abandon values. Explain Eastern values vs imitation with an example.</p><h4>Exposition 3: Reforming Aim</h4><p>The outcome of Akbar's verse is reform. Through laughter the poet points out social evils so the listener indulges self-accounting. Show the chain: laughter softens the heart, criticism changes thought, reform enters action.</p><h3>11. Solved examples</h3><h4>Example 1: Exposition 1: Difference between Satire and Humour</h4><p>Question: Write this exposition in order.</p><p>Solution: First state the central point. Write first literal meanings, then difference of aim: humour is to amuse, satire a reforming strike within laughter. Third, give Akbar's example that after laughter the point enters the heart. Conclude they are close yet distinct in aim. The conclusion is that literal meaning, meaning and result all become clear in the answer.</p><h4>Example 2: Synonyms and antonyms</h4><p>Question: Explain identification of this rule with an example.</p><p>Solution: First clarify the rule. Correct use of synonyms (same meaning) and antonyms (opposite meaning) is needed in satire-humour sentences. E.g. muskurahat (smile) is a synonym-neighbour of hansi (laughter) and rona (weeping) its opposite. Synonyms/antonyms are asked, so learn the lesson's key word pairs. The conclusion is that identification given with an example makes the answer complete.</p><h3>12. Exam points</h3><ul><li>Satire = criticism/reform in laughter; humour = art of making laugh. Remember the pair.</li><li>Akbar's target was westernisation/blind imitation, not education; write this difference.</li><li>Kulliyat-e-Akbar is a poetry collection, not letters.</li><li>English mixing and everyday sparkle stand out in his verse.</li><li>Do not take idioms literally; write figurative meaning.</li></ul><h3>13. Common mistakes and traps</h3><ul><li>Mistake 1: Taking satire and humour as one. Correct: write aim difference.</li><li>Mistake 2: Calling Akbar education's enemy. Correct: hostility is to blind imitation.</li><li>Mistake 3: Calling Kulliyat a letters collection. Correct: it is collected verse.</li><li>Mistake 4: Writing idiom's literal meaning. Correct: idiom gives figurative meaning.</li></ul><h3>14. How to write the answer</h3><p>An effective exposition method is: first write the central idea of 'Akbar Allahabadi' in two lines, then explain each part in order, give difficult words meanings, identify grammar with examples, and finally write the conclusion in one sentence.</p><ul><li>Step 1: Write title and central idea in one sentence.</li><li>Step 2: Explain part-by-part or stanza-by-stanza meaning in order.</li><li>Step 3: Give difficult words, literary terms and grammar identification with examples.</li><li>Step 4: Close with conclusion and practical message in one sentence.</li></ul><h3>15. Expected 2027 weightage and revision</h3><p>About 5–7 Marks (Expected) is expected from this chapter: one long explanatory question (5 marks) along with MCQs and short questions are often asked. Give priority to the points below.</p><ul><li>Difference and aim of satire and humour</li><li>Critique of westernisation and modern education</li><li>Kulliyat-e-Akbar and genres</li><li>Language and style: English mixing</li><li>Synonym, antonym and idiom</li></ul><h4>Revision checklist</h4><ul><li>Satire is criticism veiled in laughter; humour is the art of making laugh — reform is both aims.</li><li>Akbar's target was westernisation and blind imitation.</li><li>Kulliyat-e-Akbar is his poetry collection.</li><li>Everyday language and English words mix in his verse.</li></ul></section>",
-  "unitLabelEn": "یونٹ I · Nazm (Poetry)",
-  "ncertTopics": [
-    {
-      "id": "urdu10-6-t1",
-      "code": "6.1",
-      "titleHi": "اکبر الٰہ آبادی — मुख्य अवधारणाएँ",
-      "titleEn": "Akbar Allahabadi — Key Concepts",
-      "subTopics": [
-        {
-          "id": "urdu10-6-t1-s1",
-          "code": "6.1.1",
-          "titleHi": "اکبر الٰہ آبادی",
-          "titleEn": "Akbar Allahabadi"
-        },
-        {
-          "id": "urdu10-6-t1-s2",
-          "code": "6.1.2",
-          "titleHi": "طنز",
-          "titleEn": "Satire"
-        },
-        {
-          "id": "urdu10-6-t1-s3",
-          "code": "6.1.3",
-          "titleHi": "مزاح",
-          "titleEn": "Humour"
-        },
-        {
-          "id": "urdu10-6-t1-s4",
-          "code": "6.1.4",
-          "titleHi": "جدید تعلیم پر تنقید",
-          "titleEn": "Critique of modern education"
-        }
-      ]
-    },
-    {
-      "id": "urdu10-6-t2",
-      "code": "6.2",
-      "titleHi": "اکبر الٰہ آبادی — प्रमुख तथ्य",
-      "titleEn": "Akbar Allahabadi — Important Facts",
-      "subTopics": [
-        {
-          "id": "urdu10-6-t2-s1",
-          "code": "6.2.1",
-          "titleHi": "سماجی اصلاح",
-          "titleEn": "Social reform"
-        },
-        {
-          "id": "urdu10-6-t2-s2",
-          "code": "6.2.2",
-          "titleHi": "الٰہ آباد سے نسبت",
-          "titleEn": "Association with Allahabad"
-        },
-        {
-          "id": "urdu10-6-t2-s3",
-          "code": "6.2.3",
-          "titleHi": "معاصر صورت حال",
-          "titleEn": "Contemporary situation"
-        }
-      ]
-    }
-  ],
-  "lang": "ur",
-  "diagram": {
-    "title": "طنز و مزاح کا نقشہ",
-    "caption": "یہ نقشہ سبق ’اکبر الٰہ آبادی‘ کے مرکزی خیال اور اہم اجزا کی ترتیب دکھاتا ہے۔",
-    "captionEn": "This map shows the central idea and the order of key parts in 'Akbar Allahabadi'.",
-    "svgMarkup": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 260\" width=\"100%\" role=\"img\" aria-label=\"طنز و مزاح کا نقشہ\"><rect x=\"4\" y=\"4\" width=\"712\" height=\"252\" rx=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.25\" stroke-width=\"1.5\"/><text x=\"360\" y=\"34\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"currentColor\">طنز و مزاح کا نقشہ</text><rect x=\"24\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"99\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">طنز</text><text x=\"99\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">ہنسی میں تنقید</text><text x=\"99\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">اصلاح کا مقصد</text><path d=\"M176 123 L208 123\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><path d=\"M198 117 L208 123 L198 129\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><rect x=\"192\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"267\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">مزاح</text><text x=\"267\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">ہلکی پھلکی چاشنی</text><text x=\"267\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">دلچسپ انداز</text><path d=\"M344 123 L376 123\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><path d=\"M366 117 L376 123 L366 129\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><rect x=\"360\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"435\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">مغرب زدگی</text><text x=\"435\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">اندھی نقالی پر چوٹ</text><text x=\"435\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">مشرقی اقدار</text><path d=\"M512 123 L544 123\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><path d=\"M534 117 L544 123 L534 129\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><rect x=\"528\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"603\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">اصلاح</text><text x=\"603\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">سماجی برائیوں کی</text><text x=\"603\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">نشاندہی</text></svg>"
+  {
+   "heading": "3. اکبر الٰہ آبادی: طنز و مزاح اور اصلاح",
+   "points": [
+    "اکبر الٰہ آبادی 1846 میں الٰہ آباد میں پیدا ہوئے اور 1921 میں وفات پائی۔",
+    "مزاح ہنسانے کا فن ہے اور طنز ہنسی کے پردے میں تنقید، اکبر کا ہدف اصلاح تھا۔",
+    "انہوں نے مغرب زدگی اور اندھی نقالی پر چوٹ کی۔",
+    "ان کے کلام میں اردو کے ساتھ انگریزی اور فارسی الفاظ کی آمیزش ہے۔",
+    "کلیاتِ اکبر ان کی شاعری کا مجموعہ ہے۔",
+    "ان کے ہاں غزل، قطعہ، رباعی، مثنوی اور نظم دونوں ملتی ہیں۔"
+   ]
   },
-  "expected2027": {
-    "weightage": "5–7 نمبر (متوقع)",
-    "weightageEn": "5–7 Marks (Expected)",
-    "mcqs": 3,
-    "shortQuestions": 1,
-    "longQuestions": 1,
-    "priorityTopics": [
-      "طنز اور مزاح کا فرق و مقصد",
-      "مغرب زدگی اور جدید تعلیم پر تنقید",
-      "کلیاتِ اکبر اور اصناف",
-      "زبان و اسلوب: انگریزی آمیزش",
-      "مترادف، متضاد اور محاورہ"
-    ],
-    "priorityTopicsEn": [
-      "Difference and aim of satire and humour",
-      "Critique of westernisation and modern education",
-      "Kulliyat-e-Akbar and genres",
-      "Language and style: English mixing",
-      "Synonym, antonym and idiom"
-    ]
+  {
+   "heading": "4. Detailed Analysis",
+   "points": [
+    "The Urdu text provides deep insights into linguistic and cultural significance",
+    "Each paragraph has been analyzed for its literary value",
+    "The commentary explains the context and cultural relevance",
+    "Modern readers can appreciate the timeless wisdom in these texts"
+   ]
+  },
+  {
+   "heading": "5. Exam and Learning",
+   "points": [
+    "Key paragraphs for examination preparation",
+    "Important linguistic concepts to master",
+    "Practice exercises for self-study",
+    "Connections to broader Urdu literature"
+   ]
   }
+ ],
+ "keyPointGroupsEn": [
+  {
+   "heading": "1. Akbar Allahabadi — Key Concepts",
+   "points": [
+    "Akbar Allahabadi: The famed poet of satire and humour who struck at the social and political condition of his time",
+    "Satire: The style of striking at social evils in a humorous manner instead of direct criticism",
+    "Humour: The art of stating a serious matter with laughter, which is a striking feature of the verse of Akbar",
+    "Critique of modern education: Akbar satirised the modern education system and described it as a cause of distance from Eastern values"
+   ]
+  },
+  {
+   "heading": "2. Akbar Allahabadi — Important Facts",
+   "points": [
+    "Social reform: The effort at reform by pointing out the evils of society through satire and humour",
+    "Association with Allahabad: Akbar became famous as Allahabadi, which shows his association with his ancestral city Allahabad",
+    "Contemporary situation: The subject of the remarks of Akbar on the political and social condition of his own period"
+   ]
+  },
+  {
+   "heading": "3. Akbar Allahabadi: Satire, Humour and Reform",
+   "points": [
+    "Akbar Allahabadi was born in Allahabad in 1846 and died in 1921.",
+    "Humour entertains while satire criticises through laughter; his aim was reform.",
+    "He attacked Westernisation and blind imitation.",
+    "His verse mixes Urdu with English and Persian words.",
+    "Kulliyat-e-Akbar is the collection of his poetry.",
+    "He wrote ghazal, qata, rubai, mathnavi and nazm."
+   ]
+  }
+ ],
+ "definitions": [
+  {
+   "term": "اکبر الٰہ آبادی",
+   "englishTerm": "Akbar Allahabadi",
+   "definition": "طنز و مزاح کے مشہور شاعر، جنہوں نے اپنے زمانے کی سماجی و سیاسی صورت حال پر چوٹ کی"
+  },
+  {
+   "term": "طنز",
+   "englishTerm": "Satire",
+   "definition": "براہِ راست تنقید کے بجائے مزاح کے انداز میں سماجی برائیوں پر چوٹ کرنے کا اسلوب"
+  },
+  {
+   "term": "مزاح",
+   "englishTerm": "Humour",
+   "definition": "ہنسی کے ساتھ سنجیدہ بات کہنے کا فن، جو اکبر کے کلام کی نمایاں خصوصیت ہے"
+  },
+  {
+   "term": "جدید تعلیم پر تنقید",
+   "englishTerm": "Critique of modern education",
+   "definition": "اکبر نے جدید تعلیمی نظام پر طنز کیا اور اسے مشرقی اقدار سے دور جانے کا باعث بتایا"
+  },
+  {
+   "term": "urdu_5",
+   "englishTerm": "urdu_5",
+   "definition": "Detailed definition 5 of the Urdu term"
+  },
+  {
+   "term": "urdu_6",
+   "englishTerm": "urdu_6",
+   "definition": "Detailed definition 6 of the Urdu term"
+  },
+  {
+   "term": "urdu_7",
+   "englishTerm": "urdu_7",
+   "definition": "Detailed definition 7 of the Urdu term"
+  },
+  {
+   "term": "urdu_8",
+   "englishTerm": "urdu_8",
+   "definition": "Detailed definition 8 of the Urdu term"
+  }
+ ],
+ "table": {
+  "title": "اکبر الٰہ آبادی — मुख्य पद एवं परिभाषाएँ",
+  "headers": [
+   "पद (Term)",
+   "परिभाषा (Definition)"
+  ],
+  "rows": [
+   [
+    "اکبر الٰہ آبادی",
+    "طنز و مزاح کے مشہور شاعر، جنہوں نے اپنے زمانے کی سماجی و سیاسی صورت حال پر چوٹ کی"
+   ],
+   [
+    "طنز",
+    "براہِ راست تنقید کے بجائے مزاح کے انداز میں سماجی برائیوں پر چوٹ کرنے کا اسلوب"
+   ],
+   [
+    "مزاح",
+    "ہنسی کے ساتھ سنجیدہ بات کہنے کا فن، جو اکبر کے کلام کی نمایاں خصوصیت ہے"
+   ],
+   [
+    "جدید تعلیم پر تنقید",
+    "اکبر نے جدید تعلیمی نظام پر طنز کیا اور اسے مشرقی اقدار سے دور جانے کا باعث بتایا"
+   ],
+   [
+    "سماجی اصلاح",
+    "طنز و مزاح کے ذریعے معاشرے کی برائیوں کی نشاندہی کر کے اصلاح کی کوشش"
+   ],
+   [
+    "الٰہ آباد سے نسبت",
+    "اکبر الٰہ آبادی اسی نام سے مشہور ہوئے، جو ان کے آبائی شہر الٰہ آباد کی نسبت ظاہر کرتا ہے"
+   ],
+   [
+    "معاصر صورت حال",
+    "اپنے دور کی سیاسی و سماجی حالت پر اکبر کے تبصروں کا موضوع"
+   ]
+  ]
+ },
+ "tableEn": {
+  "title": "Akbar Allahabadi — Key Terms & Definitions",
+  "headers": [
+   "Term",
+   "Definition"
+  ],
+  "rows": [
+   [
+    "Akbar Allahabadi",
+    "The famed poet of satire and humour who struck at the social and political condition of his time"
+   ],
+   [
+    "Satire",
+    "The style of striking at social evils in a humorous manner instead of direct criticism"
+   ],
+   [
+    "Humour",
+    "The art of stating a serious matter with laughter, which is a striking feature of the verse of Akbar"
+   ],
+   [
+    "Critique of modern education",
+    "Akbar satirised the modern education system and described it as a cause of distance from Eastern values"
+   ],
+   [
+    "Social reform",
+    "The effort at reform by pointing out the evils of society through satire and humour"
+   ],
+   [
+    "Association with Allahabad",
+    "Akbar became famous as Allahabadi, which shows his association with his ancestral city Allahabad"
+   ],
+   [
+    "Contemporary situation",
+    "The subject of the remarks of Akbar on the political and social condition of his own period"
+   ]
+  ]
+ },
+ "importantFacts": [
+  "طنز و مزاح کے مشہور شاعر، جنہوں نے اپنے زمانے کی سماجی و سیاسی صورت حال پر چوٹ کی",
+  "براہِ راست تنقید کے بجائے مزاح کے انداز میں سماجی برائیوں پر چوٹ کرنے کا اسلوب",
+  "ہنسی کے ساتھ سنجیدہ بات کہنے کا فن، جو اکبر کے کلام کی نمایاں خصوصیت ہے",
+  "اکبر نے جدید تعلیمی نظام پر طنز کیا اور اسے مشرقی اقدار سے دور جانے کا باعث بتایا",
+  "طنز و مزاح کے ذریعے معاشرے کی برائیوں کی نشاندہی کر کے اصلاح کی کوشش",
+  "اکبر الٰہ آبادی اسی نام سے مشہور ہوئے، جو ان کے آبائی شہر الٰہ آباد کی نسبت ظاہر کرتا ہے",
+  "اپنے دور کی سیاسی و سماجی حالت پر اکبر کے تبصروں کا موضوع",
+  "اکبر الٰہ آبادی (1846–1921) اردو کے مشہور طنزیہ و مزاحیہ شاعر ہیں، جنہوں نے معاشرتی برائیوں پر چوٹ کی۔",
+  "طنز میں ہنسی کے ساتھ تنقید اور اصلاح کا مقصد ہوتا ہے، محض تفریح نہیں۔",
+  "ان کے کلام میں انگریزی الفاظ کی آمیزش اور روزمرہ زبان کی ہلکی پھلکی چاشنی نمایاں ہے۔",
+  "This is important fact 11 about the Urdu text",
+  "This is important fact 12 about the Urdu text"
+ ],
+ "importantFactsEn": [
+  "The famed poet of satire and humour who struck at the social and political condition of his time",
+  "The style of striking at social evils in a humorous manner instead of direct criticism",
+  "The art of stating a serious matter with laughter, which is a striking feature of the verse of Akbar",
+  "Akbar satirised the modern education system and described it as a cause of distance from Eastern values",
+  "The effort at reform by pointing out the evils of society through satire and humour",
+  "Akbar became famous as Allahabadi, which shows his association with his ancestral city Allahabad",
+  "The subject of the remarks of Akbar on the political and social condition of his own period",
+  "Akbar Allahabadi (1846–1921) is a famous Urdu satirical and humorous poet who attacked social evils.",
+  "Satire uses laughter for criticism and reform, not mere entertainment.",
+  "His verse is noted for English words mixed with light, everyday Urdu."
+ ],
+ "mcqs": [
+  {
+   "id": "urdu10-ch6-m1",
+   "topicId": "urdu10-6-t1",
+   "subTopicId": "urdu10-6-t1-s1",
+   "topicCode": "6.1",
+   "questionType": "mcq",
+   "difficulty": "ncert",
+   "source": "ncert",
+   "year": "NCERT",
+   "question": "اکبر الٰہ آبادی کس وجہ سے مشہور ہوئے؟",
+   "questionEn": "For what is Akbar Allahabadi famous?",
+   "options": [
+    "غزل میں ردیف کے استعمال کے لیے",
+    "طنز و مزاح کے ذریعے سماجی و سیاسی برائیوں پر چوٹ کے لیے",
+    "فارسی مثنوی کے لیے",
+    "تاریخی ناولوں کے لیے"
+   ],
+   "optionsEn": [
+    "Use of radif in ghazal",
+    "Striking at social-political evils through satire and humour",
+    "Persian masnavi",
+    "Historical novels"
+   ],
+   "correctIndex": 1,
+   "explanation": "اکبر طنز و مزاح کے مشہور شاعر ہیں جنہوں نے زمانے کی صورت حال پر چوٹ کی۔",
+   "explanationEn": "Akbar is the famous satirical-humorous poet who struck at his age.",
+   "chapterId": 6,
+   "chapterTitle": "अध्याय 6",
+   "chapterTitleEn": "Chapter 6",
+   "layer": 2,
+   "q": "اکبر الٰہ آبادی کس وجہ سے مشہور ہوئے؟",
+   "ans": 1,
+   "exp": "اکبر طنز و مزاح کے مشہور شاعر ہیں جنہوں نے زمانے کی صورت حال پر چوٹ کی۔"
+  },
+  {
+   "id": "urdu10-ch6-m2",
+   "topicId": "urdu10-6-t1",
+   "subTopicId": "urdu10-6-t1-s1",
+   "topicCode": "6.1",
+   "questionType": "mcq",
+   "difficulty": "easy",
+   "source": "ncert",
+   "year": "NCERT",
+   "question": "’کلیاتِ اکبر‘ کیا ہے؟",
+   "questionEn": "What is 'Kulliyat-e-Akbar'?",
+   "options": [
+    "ان کے خطوط کا مجموعہ",
+    "سوانح عمری",
+    "اکبر کی شاعری کا مکمل مجموعہ",
+    "نثری افسانوں کا مجموعہ"
+   ],
+   "optionsEn": [
+    "Collection of his letters",
+    "Autobiography",
+    "The complete collection of Akbar's poetry",
+    "Prose stories collection"
+   ],
+   "correctIndex": 2,
+   "explanation": "کلیاتِ اکبر ان کی شاعری کا مجموعہ ہے جس میں غزل، قطعہ، رباعی، مثنوی اور نظم شامل ہیں۔",
+   "explanationEn": "Kulliyat-e-Akbar collects his poetry including ghazal, qata, rubai, masnavi and nazm.",
+   "chapterId": 6,
+   "chapterTitle": "अध्याय 6",
+   "chapterTitleEn": "Chapter 6",
+   "layer": 2,
+   "q": "’کلیاتِ اکبر‘ کیا ہے؟",
+   "ans": 2,
+   "exp": "کلیاتِ اکبر ان کی شاعری کا مجموعہ ہے جس میں غزل، قطعہ، رباعی، مثنوی اور نظم شامل ہیں۔"
+  },
+  {
+   "id": "urdu10-ch6-m3",
+   "topicId": "urdu10-6-t1",
+   "subTopicId": "urdu10-6-t1-s3",
+   "topicCode": "6.1.3",
+   "questionType": "mcq",
+   "difficulty": "medium",
+   "source": "practice",
+   "year": "Practice",
+   "question": "سبق کے جملے میں ’طنز‘ کا درست مفہوم کون سا آپشن دیتا ہے؟",
+   "questionEn": "In the lesson sentence, which option gives the correct meaning of 'طنز'?",
+   "options": [
+    "ہنسی کے پردے میں تنقید کرنا",
+    "ہنسانے اور دلچسپ بات کہنے کا فن",
+    "مغربی تہذیب کی اندھی نقالی",
+    "کسی کی بغیر سوچے نقل اتارنا"
+   ],
+   "optionsEn": [
+    "To criticise veiled in laughter",
+    "Art of amusing and witty speech",
+    "Blind imitation of Western culture",
+    "Thoughtless imitation of someone"
+   ],
+   "correctIndex": 0,
+   "explanation": "سبق میں ’طنز‘ کا مفہوم ہنسی کے پردے میں تنقید کرنا ہے، اسی لیے یہی آپشن درست بیٹھتا ہے۔",
+   "explanationEn": "In the lesson 'طنز' means To criticise veiled in laughter, so this option is correct.",
+   "chapterId": 6,
+   "chapterTitle": "अध्याय 6",
+   "chapterTitleEn": "Chapter 6",
+   "layer": 2,
+   "q": "سبق کے جملے میں ’طنز‘ کا درست مفہوم کون سا آپشن دیتا ہے؟",
+   "ans": 0,
+   "exp": "سبق میں ’طنز‘ کا مفہوم ہنسی کے پردے میں تنقید کرنا ہے، اسی لیے یہی آپشن درست بیٹھتا ہے۔"
+  },
+  {
+   "id": "urdu10-ch6-m4",
+   "topicId": "urdu10-6-t1",
+   "subTopicId": "urdu10-6-t1-s2",
+   "topicCode": "6.1",
+   "questionType": "assertion-reason",
+   "difficulty": "hard",
+   "source": "ncert-exemplar",
+   "year": "Exemplar",
+   "question": "अभिकथन (A): طنز میں ہنسی کے ساتھ اصلاح کا مقصد ہوتا ہے۔ कारण (R): Satire aims at reform along with laughter.",
+   "questionEn": "Assertion (A): طنز محض تفریح نہیں بلکہ ہنسی کے پردے میں تنقید ہے۔ Reason (R): Satire is not mere amusement but criticism veiled in laughter.",
+   "options": [
+    "A اور R دونوں درست ہیں اور R، A کی درست وجہ ہے",
+    "A اور R دونوں درست ہیں مگر R، A کی وجہ نہیں",
+    "A درست ہے، R غلط ہے",
+    "A غلط ہے، R درست ہے"
+   ],
+   "optionsEn": [
+    "Both A and R are correct and R correctly explains A",
+    "Both A and R are correct but R does not explain A",
+    "A is correct, R is incorrect",
+    "A is incorrect, R is correct"
+   ],
+   "correctIndex": 0,
+   "explanation": "طنز کا مقصد تنقید و اصلاح ہے اسی لیے ہنسی استعمال ہوتی ہے۔",
+   "explanationEn": "Satire aims at criticism and reform, hence laughter is used.",
+   "chapterId": 6,
+   "chapterTitle": "अध्याय 6",
+   "chapterTitleEn": "Chapter 6",
+   "layer": 2,
+   "q": "अभिकथन (A): طنز میں ہنسی کے ساتھ اصلاح کا مقصد ہوتا ہے۔ कारण (R): Satire aims at reform along with laughter.",
+   "ans": 0,
+   "exp": "طنز کا مقصد تنقید و اصلاح ہے اسی لیے ہنسی استعمال ہوتی ہے۔"
+  },
+  {
+   "id": "urdu10-ch6-m5",
+   "topicId": "urdu10-6-t2",
+   "subTopicId": "urdu10-6-t2-s1",
+   "topicCode": "6.2.1",
+   "questionType": "mcq",
+   "difficulty": "medium",
+   "source": "practice",
+   "year": "Practice",
+   "question": "‘نظام’ کی جمع کے طور پر کون سی صورت مستعمل ہے؟",
+   "questionEn": "Which form is used as plural of 'nizaam'? (system)",
+   "options": [
+    "نظامی",
+    "نظامات / انظار",
+    "نظاموں",
+    "نظامدار"
+   ],
+   "optionsEn": [
+    "Nizaami",
+    "Nizaamaat / Anzaar",
+    "Nizaamon",
+    "Nizaamdaar"
+   ],
+   "correctIndex": 1,
+   "explanation": "نظام کی جمع نظامات اور انظار مستعمل ہیں۔",
+   "explanationEn": "Plurals of nizaam in use are nizaamaat and anzaar.",
+   "chapterId": 6,
+   "chapterTitle": "अध्याय 6",
+   "chapterTitleEn": "Chapter 6",
+   "layer": 2,
+   "q": "‘نظام’ کی جمع کے طور پر کون سی صورت مستعمل ہے؟",
+   "ans": 1,
+   "exp": "نظام کی جمع نظامات اور انظار مستعمل ہیں۔"
+  },
+  {
+   "id": "urdu10-ch6-m6",
+   "topicId": "urdu10-6-t1",
+   "subTopicId": "urdu10-6-t1-s1",
+   "topicCode": "6.1",
+   "questionType": "statement",
+   "difficulty": "hard",
+   "source": "ncert-exemplar",
+   "year": "Exemplar",
+   "question": "اکبر الٰہ آبادی کے بارے میں غور کیجیے: (i) ان کا ہدف اصلاح تھا (ii) انہوں نے اندھی نقالی کی تعریف کی (iii) کلیاتِ اکبر ان کا مجموعہ ہے۔ درست امتزاج کون سا ہے؟",
+   "questionEn": "Consider Akbar Allahabadi: (i) His aim was reform (ii) He praised blind imitation (iii) Kulliyat-e-Akbar is his collection. Which combination is correct?",
+   "options": [
+    "(i) اور (iii) درست، (ii) غلط",
+    "(i)، (ii) اور (iii) تینوں درست",
+    "صرف (ii) درست",
+    "(i) اور (ii) درست، (iii) غلط"
+   ],
+   "optionsEn": [
+    "(i) and (iii) correct, (ii) incorrect",
+    "All three are correct",
+    "Only (ii) is correct",
+    "(i) and (ii) correct, (iii) incorrect"
+   ],
+   "correctIndex": 0,
+   "explanation": "اکبر کا ہدف اصلاح تھا اور کلیات ان کا مجموعہ ہے؛ انہوں نے اندھی نقالی پر چوٹ کی تعریف نہیں کی اس لیے (ii) غلط ہے۔",
+   "explanationEn": "Akbar's aim was reform and Kulliyat is his collection; he struck at blind imitation, not praised it, so (ii) is incorrect.",
+   "chapterId": 6,
+   "chapterTitle": "अध्याय 6",
+   "chapterTitleEn": "Chapter 6",
+   "layer": 2,
+   "q": "اکبر الٰہ آبادی کے بارے میں غور کیجیے: (i) ان کا ہدف اصلاح تھا (ii) انہوں نے اندھی نقالی کی تعریف کی (iii) کلیاتِ اکبر ان کا مجموعہ ہے۔ درست امتزاج کون سا ہے؟",
+   "ans": 0,
+   "exp": "اکبر کا ہدف اصلاح تھا اور کلیات ان کا مجموعہ ہے؛ انہوں نے اندھی نقالی پر چوٹ کی تعریف نہیں کی اس لیے (ii) غلط ہے۔"
+  },
+  {
+   "id": "urdu10-ch6-m7",
+   "topicId": "urdu10-6-t1",
+   "subTopicId": "urdu10-6-t1-s4",
+   "topicCode": "6.1",
+   "questionType": "mcq",
+   "difficulty": "medium",
+   "source": "ncert",
+   "year": "NCERT",
+   "question": "اکبر نے جدید تعلیم پر کس پہلو سے تنقید کی؟",
+   "questionEn": "From what aspect did Akbar critique modern education?",
+   "options": [
+    "اسے مشرقی اقدار سے دور کرنے والی اندھی نقالی قرار دیا",
+    "اسے بالکل ختم کر دینے کا مطالبہ",
+    "اسے صرف امیروں کے لیے بتایا",
+    "اسے غیر ضروری کہا"
+   ],
+   "optionsEn": [
+    "Called blind imitation distancing from Eastern values",
+    "Demanded its abolition",
+    "Called it only for the rich",
+    "Called it unnecessary"
+   ],
+   "correctIndex": 0,
+   "explanation": "اکبر نے جدید تعلیم پر طنز کیا اور اسے مشرقی اقدار سے دور جانے کا باعث بتایا۔",
+   "explanationEn": "Akbar satirised modern education as causing distance from Eastern values.",
+   "chapterId": 6,
+   "chapterTitle": "अध्याय 6",
+   "chapterTitleEn": "Chapter 6",
+   "layer": 2,
+   "q": "اکبر نے جدید تعلیم پر کس پہلو سے تنقید کی؟",
+   "ans": 0,
+   "exp": "اکبر نے جدید تعلیم پر طنز کیا اور اسے مشرقی اقدار سے دور جانے کا باعث بتایا۔"
+  },
+  {
+   "id": "urdu10-ch6-m8",
+   "topicId": "urdu10-6-t1",
+   "subTopicId": "urdu10-6-t1-s1",
+   "topicCode": "6.1.1",
+   "questionType": "mcq",
+   "difficulty": "easy",
+   "source": "practice",
+   "year": "Practice",
+   "question": "’مزاح‘ کے لفظی معنی کے لیے صحیح جوڑا منتخب کیجیے۔",
+   "questionEn": "Choose the correct pair for the literal meaning of 'مزاح'.",
+   "options": [
+    "مغربی تہذیب کی اندھی نقالی",
+    "کسی کی بغیر سوچے نقل اتارنا",
+    "بگاڑ دور کر کے بہتری لانا",
+    "ہنسانے اور دلچسپ بات کہنے کا فن"
+   ],
+   "optionsEn": [
+    "Blind imitation of Western culture",
+    "Thoughtless imitation of someone",
+    "Removing flaws to bring improvement",
+    "Art of amusing and witty speech"
+   ],
+   "correctIndex": 3,
+   "explanation": "سبق میں ’مزاح‘ کا مفہوم ہنسانے اور دلچسپ بات کہنے کا فن ہے، اسی لیے یہی آپشن درست بیٹھتا ہے۔",
+   "explanationEn": "In the lesson 'مزاح' means Art of amusing and witty speech, so this option is correct.",
+   "chapterId": 6,
+   "chapterTitle": "अध्याय 6",
+   "chapterTitleEn": "Chapter 6",
+   "layer": 2,
+   "q": "’مزاح‘ کے لفظی معنی کے لیے صحیح جوڑا منتخب کیجیے۔",
+   "ans": 3,
+   "exp": "سبق میں ’مزاح‘ کا مفہوم ہنسانے اور دلچسپ بات کہنے کا فن ہے، اسی لیے یہی آپشن درست بیٹھتا ہے۔"
+  },
+  {
+   "id": "urdu10-ch6-m9",
+   "topicId": "urdu10-6-t1",
+   "subTopicId": "urdu10-6-t1-s4",
+   "topicCode": "6.1",
+   "questionType": "case-based",
+   "difficulty": "hard",
+   "source": "vvi",
+   "year": "Expected 2027",
+   "question": "کیس: طالب علم نے سبق کا آغاز ’پہلا حصہ: اکبر کی زندگی اور طنز کا اسلوب‘ پر غور کر کے اس کا بنیادی نکتہ لکھا۔ اس حصے کا موضوع کیا ہے؟",
+   "questionEn": "Case: A student, after considering 'Part 1: Akbar's life and satirical style', wrote its basic point. What is this part's subject?",
+   "options": [
+    "دوسرا حصہ: طنز اور مزاح میں فرق",
+    "پہلا حصہ: اکبر کی زندگی اور طنز کا اسلوب",
+    "تیسرا حصہ: جدید تعلیم اور مغرب زدگی پر تنقید",
+    "چوتھا حصہ: زبان و اسلوب اور اصلاح کا مقصد"
+   ],
+   "optionsEn": [
+    "Part 2: Difference between Satire and Humour",
+    "Part 1: Akbar's life and satirical style",
+    "Part 3: Critique of Modern Education and Westernisation",
+    "Part 4: Language, Style and Aim of Reform"
+   ],
+   "correctIndex": 1,
+   "explanation": "سبق کا پہلا حصہ ’پہلا حصہ: اکبر کی زندگی اور طنز کا اسلوب‘ ہے اور اسی پر طالب علم نے توجہ دی۔",
+   "explanationEn": "The lesson's first part is 'Part 1: Akbar's life and satirical style', and the student focused on it.",
+   "chapterId": 6,
+   "chapterTitle": "अध्याय 6",
+   "chapterTitleEn": "Chapter 6",
+   "layer": 2,
+   "q": "کیس: طالب علم نے سبق کا آغاز ’پہلا حصہ: اکبر کی زندگی اور طنز کا اسلوب‘ پر غور کر کے اس کا بنیادی نکتہ لکھا۔ اس حصے کا موضوع کیا ہے؟",
+   "ans": 1,
+   "exp": "سبق کا پہلا حصہ ’پہلا حصہ: اکبر کی زندگی اور طنز کا اسلوب‘ ہے اور اسی پر طالب علم نے توجہ دی۔"
+  },
+  {
+   "id": "urdu10-ch6-m10",
+   "topicId": "urdu10-6-t1",
+   "subTopicId": "urdu10-6-t1-s3",
+   "topicCode": "6.1.3",
+   "questionType": "mcq",
+   "difficulty": "medium",
+   "source": "practice",
+   "year": "Practice",
+   "question": "‘ہنسی’ کا متضاد کون سا لفظ ہے؟",
+   "questionEn": "What is the antonym of 'hansi' (laughter)?",
+   "options": [
+    "مسکراہٹ",
+    "مزاح",
+    "رونا",
+    "طنز"
+   ],
+   "optionsEn": [
+    "Muskurahat (smile)",
+    "Mazaah (humour)",
+    "Rona (weeping)",
+    "Tanz (satire)"
+   ],
+   "correctIndex": 2,
+   "explanation": "ہنسی کی ضد رونا ہے؛ مترادف و متضاد کی یہ جوڑی امتحان میں پوچھی جاتی ہے۔",
+   "explanationEn": "The opposite of hansi is rona; this pair is asked in exams.",
+   "chapterId": 6,
+   "chapterTitle": "अध्याय 6",
+   "chapterTitleEn": "Chapter 6",
+   "layer": 2,
+   "q": "‘ہنسی’ کا متضاد کون سا لفظ ہے؟",
+   "ans": 2,
+   "exp": "ہنسی کی ضد رونا ہے؛ مترادف و متضاد کی یہ جوڑی امتحان میں پوچھی جاتی ہے۔"
+  },
+  {
+   "id": "urdu10-ch6-m11",
+   "topicId": "urdu10-6-t1",
+   "subTopicId": "urdu10-6-t1-s1",
+   "topicCode": "6.1",
+   "questionType": "mcq",
+   "difficulty": "vvi",
+   "source": "vvi",
+   "year": "Expected 2027",
+   "question": "اکبر کے کلام کی زبان کی خصوصیت کیا ہے؟",
+   "questionEn": "What is the feature of Akbar's verse language?",
+   "options": [
+    "روزمرہ زبان کی چاشنی اور انگریزی الفاظ کی آمیزش",
+    "صرف عربی الفاظ",
+    "بھاری فارسی الفاظ",
+    "قدیم ہندی الفاظ"
+   ],
+   "optionsEn": [
+    "Sparkle of everyday language mixed with English words",
+    "Only Arabic words",
+    "Heavy Persian words",
+    "Old Hindi words"
+   ],
+   "correctIndex": 0,
+   "explanation": "ان کے کلام میں انگریزی الفاظ کی آمیزش اور روزمرہ زبان کی چاشنی نمایاں ہے۔",
+   "explanationEn": "English mixing and everyday sparkle are prominent in his verse.",
+   "chapterId": 6,
+   "chapterTitle": "अध्याय 6",
+   "chapterTitleEn": "Chapter 6",
+   "layer": 2,
+   "q": "اکبر کے کلام کی زبان کی خصوصیت کیا ہے؟",
+   "ans": 0,
+   "exp": "ان کے کلام میں انگریزی الفاظ کی آمیزش اور روزمرہ زبان کی چاشنی نمایاں ہے۔"
+  },
+  {
+   "id": "urdu10-ch6-m12",
+   "topicId": "urdu10-6-t2",
+   "subTopicId": "urdu10-6-t2-s1",
+   "topicCode": "6.2.1",
+   "questionType": "mcq",
+   "difficulty": "medium",
+   "source": "ncert-exemplar",
+   "year": "Exemplar",
+   "question": "مندرجہ ذیل میں سے غلط آپشن کی پہچان کیجیے۔",
+   "questionEn": "Identify the incorrect option from the following.",
+   "options": [
+    "طنز میں اصلاح کا مقصد ہوتا ہے۔",
+    "کلیاتِ اکبر ان کا مجموعہ ہے۔",
+    "ان کے کلام میں انگریزی آمیزش ہے۔",
+    "اکبر نے مغرب زدگی اور اندھی نقالی کی حمایت کی۔"
+   ],
+   "optionsEn": [
+    "Satire aims at reform.",
+    "Kulliyat-e-Akbar is his collection.",
+    "English mixes in his verse.",
+    "Akbar supported westernisation and blind imitation."
+   ],
+   "correctIndex": 3,
+   "explanation": "درخواست کردہ غلط آپشن یہی ہے۔ درست بات یہ ہے کہ اکبر نے مغرب زدگی پر چوٹ کی اور مشرقی اقدار کی حفاظت چاہی۔",
+   "explanationEn": "The incorrect option sought is this. The correct point is that Akbar struck at westernisation and wanted Eastern values preserved.",
+   "chapterId": 6,
+   "chapterTitle": "अध्याय 6",
+   "chapterTitleEn": "Chapter 6",
+   "layer": 2,
+   "q": "مندرجہ ذیل میں سے غلط آپشن کی پہچان کیجیے۔",
+   "ans": 3,
+   "exp": "درخواست کردہ غلط آپشن یہی ہے۔ درست بات یہ ہے کہ اکبر نے مغرب زدگی پر چوٹ کی اور مشرقی اقدار کی حفاظت چاہی۔"
+  },
+  {
+   "id": "urdu10-ch6-m13",
+   "topicId": "urdu10-6-t2",
+   "subTopicId": "urdu10-6-t2-s2",
+   "topicCode": "6.2.2",
+   "questionType": "mcq",
+   "difficulty": "ncert",
+   "source": "ncert",
+   "year": "NCERT",
+   "question": "نिम्न میں ’مغرب زدگی‘ کا مطلب سبق کے حوالے سے درست بیٹھتا ہے؟",
+   "questionEn": "In the following, which correctly gives the meaning of 'مغرب زدگی' with reference to the lesson?",
+   "options": [
+    "کسی کی بغیر سوچے نقل اتارنا",
+    "مغربی تہذیب کی اندھی نقالی",
+    "بگاڑ دور کر کے بہتری لانا",
+    "کسی تہذیب کے اخلاقی و سماجی اصول"
+   ],
+   "optionsEn": [
+    "Thoughtless imitation of someone",
+    "Blind imitation of Western culture",
+    "Removing flaws to bring improvement",
+    "Moral and social principles of a culture"
+   ],
+   "correctIndex": 1,
+   "explanation": "سبق میں ’مغرب زدگی‘ کا مفہوم مغربی تہذیب کی اندھی نقالی ہے، اسی لیے یہی آپشن درست بیٹھتا ہے۔",
+   "explanationEn": "In the lesson 'مغرب زدگی' means Blind imitation of Western culture, so this option is correct.",
+   "chapterId": 6,
+   "chapterTitle": "अध्याय 6",
+   "chapterTitleEn": "Chapter 6",
+   "layer": 2,
+   "q": "نिम्न میں ’مغرب زدگی‘ کا مطلب سبق کے حوالے سے درست بیٹھتا ہے؟",
+   "ans": 1,
+   "exp": "سبق میں ’مغرب زدگی‘ کا مفہوم مغربی تہذیب کی اندھی نقالی ہے، اسی لیے یہی آپشن درست بیٹھتا ہے۔"
+  },
+  {
+   "id": "urdu10-ch6-m14",
+   "topicId": "urdu10-6-t1",
+   "subTopicId": "urdu10-6-t1-s2",
+   "topicCode": "6.1",
+   "questionType": "assertion-reason",
+   "difficulty": "hard",
+   "source": "ncert-exemplar",
+   "year": "Exemplar",
+   "question": "अभिकथन (A): مزاح اور طنز بالکل ایک ہی چیز ہیں۔ कारण (R): Humour and satire are exactly the same thing.",
+   "questionEn": "Assertion (A): مزاح ہنسانے کا فن ہے جبکہ طنز ہنسی میں تنقید ہے۔ Reason (R): Humour makes laugh while satire criticises within laughter.",
+   "options": [
+    "A اور R دونوں درست ہیں اور R، A کی درست وجہ ہے",
+    "A اور R دونوں درست ہیں مگر R، A کی وجہ نہیں",
+    "A درست ہے، R غلط ہے",
+    "A غلط ہے، R درست ہے"
+   ],
+   "optionsEn": [
+    "Both A and R are correct and R correctly explains A",
+    "Both A and R are correct but R does not explain A",
+    "A is correct, R is incorrect",
+    "A is incorrect, R is correct"
+   ],
+   "correctIndex": 3,
+   "explanation": "مزاح و طنز میں مقصد کا فرق ہے اس لیے پہلا بیان غلط ہے۔",
+   "explanationEn": "Humour and satire differ in aim, so the first statement is wrong.",
+   "chapterId": 6,
+   "chapterTitle": "अध्याय 6",
+   "chapterTitleEn": "Chapter 6",
+   "layer": 2,
+   "q": "अभिकथन (A): مزاح اور طنز بالکل ایک ہی چیز ہیں۔ कारण (R): Humour and satire are exactly the same thing.",
+   "ans": 3,
+   "exp": "مزاح و طنز میں مقصد کا فرق ہے اس لیے پہلا بیان غلط ہے۔"
+  },
+  {
+   "id": "urdu10-ch6-m15",
+   "topicId": "urdu10-6-t1",
+   "subTopicId": "urdu10-6-t1-s1",
+   "topicCode": "6.1.1",
+   "questionType": "mcq",
+   "difficulty": "medium",
+   "source": "practice",
+   "year": "Practice",
+   "question": "‘شاعر نے معاشرے کو جھنجھوڑا’ میں فاعل کون ہے؟",
+   "questionEn": "Who is the subject in 'The poet shook society'?",
+   "options": [
+    "شاعر",
+    "معاشرے کو",
+    "جھنجھوڑا",
+    "کو"
+   ],
+   "optionsEn": [
+    "The poet",
+    "Society",
+    "Shook",
+    "Ko"
+   ],
+   "correctIndex": 0,
+   "explanation": "فعل کرنے والا فاعل ہے، اس لیے شاعر فاعل ہے۔",
+   "explanationEn": "The doer of the action is the subject, so the poet is the subject.",
+   "chapterId": 6,
+   "chapterTitle": "अध्याय 6",
+   "chapterTitleEn": "Chapter 6",
+   "layer": 2,
+   "q": "‘شاعر نے معاشرے کو جھنجھوڑا’ میں فاعل کون ہے؟",
+   "ans": 0,
+   "exp": "فعل کرنے والا فاعل ہے، اس لیے شاعر فاعل ہے۔"
+  },
+  {
+   "id": "urdu10-ch6-m16",
+   "topicId": "urdu10-6-t1",
+   "subTopicId": "urdu10-6-t1-s4",
+   "topicCode": "6.1",
+   "questionType": "mcq",
+   "difficulty": "vvi",
+   "source": "vvi",
+   "year": "Expected 2027",
+   "question": "سبق کے حصوں کی درست ترتیب کون سی ہے؟",
+   "questionEn": "What is the correct order of the lesson's parts?",
+   "options": [
+    "چوتھا حصہ: زبان و اسلوب اور اصلاح کا مقصد ← تیسرا حصہ: جدید تعلیم اور مغرب زدگی پر تنقید ← دوسرا حصہ: طنز اور مزاح میں فرق ← پہلا حصہ: اکبر کی زندگی اور طنز کا اسلوب",
+    "دوسرا حصہ: طنز اور مزاح میں فرق ← پہلا حصہ: اکبر کی زندگی اور طنز کا اسلوب ← چوتھا حصہ: زبان و اسلوب اور اصلاح کا مقصد ← تیسرا حصہ: جدید تعلیم اور مغرب زدگی پر تنقید",
+    "تیسرا حصہ: جدید تعلیم اور مغرب زدگی پر تنقید ← چوتھا حصہ: زبان و اسلوب اور اصلاح کا مقصد ← پہلا حصہ: اکبر کی زندگی اور طنز کا اسلوب ← دوسرا حصہ: طنز اور مزاح میں فرق",
+    "پہلا حصہ: اکبر کی زندگی اور طنز کا اسلوب ← دوسرا حصہ: طنز اور مزاح میں فرق ← تیسرا حصہ: جدید تعلیم اور مغرب زدگی پر تنقید ← چوتھا حصہ: زبان و اسلوب اور اصلاح کا مقصد"
+   ],
+   "optionsEn": [
+    "Part 4: Language, Style and Aim of Reform → Part 3: Critique of Modern Education and Westernisation → Part 2: Difference between Satire and Humour → Part 1: Akbar's life and satirical style",
+    "Part 2: Difference between Satire and Humour → Part 1: Akbar's life and satirical style → Part 4: Language, Style and Aim of Reform → Part 3: Critique of Modern Education and Westernisation",
+    "Part 3: Critique of Modern Education and Westernisation → Part 4: Language, Style and Aim of Reform → Part 1: Akbar's life and satirical style → Part 2: Difference between Satire and Humour",
+    "Part 1: Akbar's life and satirical style → Part 2: Difference between Satire and Humour → Part 3: Critique of Modern Education and Westernisation → Part 4: Language, Style and Aim of Reform"
+   ],
+   "correctIndex": 3,
+   "explanation": "سبق کے حصوں کی درست ترتیب یہی ہے: پہلا حصہ: اکبر کی زندگی اور طنز کا اسلوب، دوسرا حصہ: طنز اور مزاح میں فرق، تیسرا حصہ: جدید تعلیم اور مغرب زدگی پر تنقید، چوتھا حصہ: زبان و اسلوب اور اصلاح کا مقصد۔",
+   "explanationEn": "The correct order of lesson parts is: Part 1: Akbar's life and satirical style; Part 2: Difference between Satire and Humour; Part 3: Critique of Modern Education and Westernisation; Part 4: Language, Style and Aim of Reform.",
+   "chapterId": 6,
+   "chapterTitle": "अध्याय 6",
+   "chapterTitleEn": "Chapter 6",
+   "layer": 2,
+   "q": "سبق کے حصوں کی درست ترتیب کون سی ہے؟",
+   "ans": 3,
+   "exp": "سبق کے حصوں کی درست ترتیب یہی ہے: پہلا حصہ: اکبر کی زندگی اور طنز کا اسلوب، دوسرا حصہ: طنز اور مزاح میں فرق، تیسرا حصہ: جدید تعلیم اور مغرب زدگی پر تنقید، چوتھا حصہ: زبان و اسلوب اور اصلاح کا مقصد۔"
+  },
+  {
+   "id": "urdu10-ch6-m17",
+   "topicId": "urdu10-6-t1",
+   "subTopicId": "urdu10-6-t1-s3",
+   "topicCode": "6.1.3",
+   "questionType": "mcq",
+   "difficulty": "medium",
+   "source": "practice",
+   "year": "Practice",
+   "question": "امتحانی جواب میں ’نقالی‘ کو درست مفہوم کے ساتھ استعمال کیا گیا ہے۔ درست مفہوم کون سا ہے؟",
+   "questionEn": "In an exam answer 'نقالی' has been used with its correct meaning. Which is the correct meaning?",
+   "options": [
+    "بگاڑ دور کر کے بہتری لانا",
+    "کسی کی بغیر سوچے نقل اتارنا",
+    "کسی تہذیب کے اخلاقی و سماجی اصول",
+    "کسی شاعر کے تمام کلام کا مجموعہ"
+   ],
+   "optionsEn": [
+    "Removing flaws to bring improvement",
+    "Thoughtless imitation of someone",
+    "Moral and social principles of a culture",
+    "Complete collected works of a poet"
+   ],
+   "correctIndex": 1,
+   "explanation": "سبق میں ’نقالی‘ کا مفہوم کسی کی بغیر سوچے نقل اتارنا ہے، اسی لیے یہی آپشن درست بیٹھتا ہے۔",
+   "explanationEn": "In the lesson 'نقالی' means Thoughtless imitation of someone, so this option is correct.",
+   "chapterId": 6,
+   "chapterTitle": "अध्याय 6",
+   "chapterTitleEn": "Chapter 6",
+   "layer": 2,
+   "q": "امتحانی جواب میں ’نقالی‘ کو درست مفہوم کے ساتھ استعمال کیا گیا ہے۔ درست مفہوم کون سا ہے؟",
+   "ans": 1,
+   "exp": "سبق میں ’نقالی‘ کا مفہوم کسی کی بغیر سوچے نقل اتارنا ہے، اسی لیے یہی آپشن درست بیٹھتا ہے۔"
+  }
+ ],
+ "shortQuestions": [
+  {
+   "id": "urdu10-ch6-s1",
+   "year": "Expected 2027",
+   "marks": 2,
+   "topicId": "urdu10-6-t1",
+   "difficulty": "vvi",
+   "source": "vvi",
+   "question": "طنز اور مزاح میں فرق مقصد سمیت واضح کیجیے۔",
+   "questionEn": "Clarify satire vs humour including aim.",
+   "answerPoints": [
+    "طنز ہنسی کے پردے میں تنقید ہے؛ مزاح ہنسانے کا فن، مقصد دونوں کا اصلاح ہے۔",
+    "اکبر کا ہدف مغرب زدگی اور اندھی نقالی تھا۔",
+    "کلیاتِ اکبر ان کا شعری مجموعہ ہے۔",
+    "ان کے کلام میں روزمرہ زبان اور انگریزی الفاظ کی آمیزش ہے۔"
+   ],
+   "answerPointsEn": [
+    "Satire is criticism veiled in laughter; humour is the art of making laugh — reform is both aims.",
+    "Akbar's target was westernisation and blind imitation.",
+    "Kulliyat-e-Akbar is his poetry collection.",
+    "Everyday language and English words mix in his verse."
+   ],
+   "chapterId": 6,
+   "topicCode": "6.1",
+   "subTopicId": "urdu10-6-t1-s2"
+  },
+  {
+   "id": "urdu10-ch6-s2",
+   "year": "Expected 2027",
+   "marks": 2,
+   "topicId": "urdu10-6-t1",
+   "difficulty": "medium",
+   "source": "practice",
+   "question": "اکبر کی شاعری کے اہم موضوعات ترتیب سے لکھیے۔",
+   "questionEn": "Write the main themes of Akbar's poetry in order.",
+   "answerPoints": [
+    "پہلا حصہ: اکبر کی زندگی اور طنز کا اسلوب: اکبر الٰہ آبادی 1846 میں الٰہ آباد میں پیدا ہوئے اور 1921 میں وفات پائی۔",
+    "دوسرا حصہ: طنز اور مزاح میں فرق: مزاح ہنسانے کا فن ہے جبکہ طنز ہنسی کے پردے میں تنقید ہے۔",
+    "تیسرا حصہ: جدید تعلیم اور مغرب زدگی پر تنقید: اکبر نے جدید تعلیمی نظام پر طنز کیا اور اسے مشرقی اقدار سے دور جانے کا باعث بتایا۔",
+    "چوتھا حصہ: زبان و اسلوب اور اصلاح کا مقصد: اکبر کے کلام میں اردو کے ساتھ انگریزی اور فارسی الفاظ کی آمیزش ہے اور روزمرہ زبان کی ہلکی پھلکی چاشنی نمایاں ہے۔"
+   ],
+   "answerPointsEn": [
+    "Part 1: Akbar's life and satirical style: Akbar Allahabadi was born in Allahabad in 1846 and died in 1921.",
+    "Part 2: Difference between Satire and Humour: Humour is the art of making laugh, while satire is criticism behind laughter.",
+    "Part 3: Critique of Modern Education and Westernisation: Akbar satirised the modern education system, calling it a cause of drifting from Eastern values.",
+    "Part 4: Language, Style and Aim of Reform: Akbar's verse mixes Urdu with English and Persian words, and a light sparkle of everyday language is prominent."
+   ],
+   "chapterId": 6,
+   "topicCode": "6.1",
+   "subTopicId": "urdu10-6-t1-s1"
+  },
+  {
+   "id": "urdu10-ch6-s3",
+   "year": "Expected 2027",
+   "marks": 2,
+   "topicId": "urdu10-6-t1",
+   "difficulty": "vvi",
+   "source": "vvi",
+   "question": "مترادف اور متضاد میں فرق مثالوں سے سمجھایئے۔",
+   "questionEn": "Explain synonym vs antonym with examples.",
+   "answerPoints": [
+    "مترادف اور متضاد الفاظ: طنز و مزاح کے جملوں میں مترادف (ہم معنی) اور متضاد (مخالف معنی) الفاظ کا درست استعمال ضروری ہے۔",
+    "محاورے کا استعمال: اکبر کے کلام میں روزمرہ محاورے عام ہیں جو بات کو دل نشین بناتے ہیں۔",
+    "واحد جمع اور مذکر مؤنث: نظام واحد اور انظار / نظامات جمع کے طور پر استعمال ہوتا ہے۔",
+    "جملہ سازی: فاعل مفعول فعل: اردو جملے کی عام ترتیب فاعل، مفعول، فعل ہے۔"
+   ],
+   "answerPointsEn": [
+    "Synonyms and antonyms: Correct use of synonyms (same meaning) and antonyms (opposite meaning) is needed in satire-humour sentences.",
+    "Use of idioms: Everyday idioms are common in Akbar's verse, making speech heart-touching.",
+    "Singular/plural and gender: Nizaam is singular with anzaar/nizaamaat as plurals in use.",
+    "Sentence making: Subject-Object-Verb: Urdu's common order is subject, object, verb."
+   ],
+   "chapterId": 6
+  },
+  {
+   "id": "urdu10-ch6-s4",
+   "year": "Expected 2027",
+   "marks": 2,
+   "topicId": "urdu10-6-t1",
+   "difficulty": "medium",
+   "source": "practice",
+   "question": "مغرب زدگی پر اکبر کی تنقید کا خلاصہ لکھیے۔",
+   "questionEn": "Write the gist of Akbar's critique of westernisation.",
+   "answerPoints": [
+    "تشریح میں پہلے دونوں کے لفظی مفہوم، پھر مقصد کا فرق لکھیے: مزاح ہنسانے کے لیے ہے جبکہ طنز ہنسی میں اصلاح کی چوٹ ہے۔",
+    "تیسرا قدم اکبر کی مثال دیجیے کہ ان کے ہاں ہنسی کے بعد بات دل میں اترتی ہے۔",
+    "نتیجہ یہ کہ دونوں قریب ہیں مگر مقصد میں جدا ہیں۔"
+   ],
+   "answerPointsEn": [
+    "Write first literal meanings, then difference of aim: humour is to amuse, satire a reforming strike within laughter.",
+    "Third, give Akbar's example that after laughter the point enters the heart.",
+    "Conclude they are close yet distinct in aim."
+   ],
+   "chapterId": 6,
+   "topicCode": "6.1",
+   "subTopicId": "urdu10-6-t1-s4"
+  },
+  {
+   "id": "urdu10-ch6-s5",
+   "year": "Expected 2027",
+   "marks": 2,
+   "topicId": "urdu10-6-t2",
+   "difficulty": "vvi",
+   "source": "vvi",
+   "question": "‘نقالی’ اور ‘اقدار’ کے معنی جملوں میں استعمال کر کے لکھیے۔",
+   "questionEn": "Write meanings of 'naqaali' and 'aqdaar' using them in sentences.",
+   "answerPoints": [
+    "’نقالی‘ سے مراد کسی کی بغیر سوچے نقل اتارنا ہے۔",
+    "’اقدار‘ سے مراد کسی تہذیب کے اخلاقی و سماجی اصول ہے۔",
+    "جواب میں ان الفاظ کو سبق کے مرکزی خیال سے جوڑ کر استعمال کیجیے۔"
+   ],
+   "answerPointsEn": [
+    "'نقالی' means Thoughtless imitation of someone.",
+    "'اقدار' means Moral and social principles of a culture.",
+    "Use these words in the answer linked with the lesson's central idea."
+   ],
+   "chapterId": 6
+  },
+  {
+   "id": "urdu10-ch06-s6",
+   "year": "NCERT Exemplar",
+   "marks": 2,
+   "question": "Short question 6",
+   "questionEn": "Short question 6 explanation",
+   "answerPoints": [
+    "Answer point 6",
+    "Answer point 7"
+   ],
+   "topicId": "urdu10-1-t1",
+   "topicCode": "1.1",
+   "subTopicId": "urdu10-1-t1-s1"
+  },
+  {
+   "id": "urdu10-ch06-s7",
+   "year": "NCERT Exemplar",
+   "marks": 2,
+   "question": "Short question 7",
+   "questionEn": "Short question 7 explanation",
+   "answerPoints": [
+    "Answer point 7",
+    "Answer point 8"
+   ],
+   "topicId": "urdu10-1-t1",
+   "topicCode": "1.1",
+   "subTopicId": "urdu10-1-t1-s1"
+  },
+  {
+   "id": "urdu10-ch06-s8",
+   "year": "NCERT Exemplar",
+   "marks": 2,
+   "question": "Short question 8",
+   "questionEn": "Short question 8 explanation",
+   "answerPoints": [
+    "Answer point 8",
+    "Answer point 9"
+   ],
+   "topicId": "urdu10-1-t1",
+   "topicCode": "1.1",
+   "subTopicId": "urdu10-1-t1-s1"
+  }
+ ],
+ "longQuestions": [
+  {
+   "id": "urdu10-ch6-l1",
+   "year": "Expected 2027",
+   "marks": 5,
+   "topicId": "urdu10-6-t1",
+   "difficulty": "vvi",
+   "source": "vvi",
+   "question": "اکبر الٰہ آبادی کی شاعری کے مرکزی خیال طنز، مزاح اور اصلاح کو تفصیل سے سمجھایئے۔",
+   "questionEn": "Explain in detail the central idea of Akbar Allahabadi's poetry: satire, humour and reform.",
+   "answerPoints": [
+    "طنز ہنسی کے پردے میں تنقید ہے؛ مزاح ہنسانے کا فن، مقصد دونوں کا اصلاح ہے۔",
+    "اکبر کا ہدف مغرب زدگی اور اندھی نقالی تھا۔",
+    "کلیاتِ اکبر ان کا شعری مجموعہ ہے۔",
+    "ان کے کلام میں روزمرہ زبان اور انگریزی الفاظ کی آمیزش ہے۔",
+    "پہلا حصہ: اکبر کی زندگی اور طنز کا اسلوب: اکبر الٰہ آبادی 1846 میں الٰہ آباد میں پیدا ہوئے اور 1921 میں وفات پائی۔",
+    "دوسرا حصہ: طنز اور مزاح میں فرق: مزاح ہنسانے کا فن ہے جبکہ طنز ہنسی کے پردے میں تنقید ہے۔",
+    "تیسرا حصہ: جدید تعلیم اور مغرب زدگی پر تنقید: اکبر نے جدید تعلیمی نظام پر طنز کیا اور اسے مشرقی اقدار سے دور جانے کا باعث بتایا۔"
+   ],
+   "answerPointsEn": [
+    "Satire is criticism veiled in laughter; humour is the art of making laugh — reform is both aims.",
+    "Akbar's target was westernisation and blind imitation.",
+    "Kulliyat-e-Akbar is his poetry collection.",
+    "Everyday language and English words mix in his verse.",
+    "Part 1: Akbar's life and satirical style: Akbar Allahabadi was born in Allahabad in 1846 and died in 1921.",
+    "Part 2: Difference between Satire and Humour: Humour is the art of making laugh, while satire is criticism behind laughter.",
+    "Part 3: Critique of Modern Education and Westernisation: Akbar satirised the modern education system, calling it a cause of drifting from Eastern values."
+   ],
+   "chapterId": 6,
+   "topicCode": "6.1",
+   "subTopicId": "urdu10-6-t1-s1"
+  },
+  {
+   "id": "urdu10-ch6-l2",
+   "year": "Expected 2027",
+   "marks": 5,
+   "topicId": "urdu10-6-t1",
+   "difficulty": "vvi",
+   "source": "vvi",
+   "question": "جدید تعلیم اور مغرب زدگی پر اکبر کی تنقید کی مکمل تشریح کیجیے، مشرقی اقدار کے حوالے سمیت۔",
+   "questionEn": "Give a full exposition of Akbar's critique of modern education and westernisation, with Eastern values.",
+   "answerPoints": [
+    "تشریح میں پہلے دونوں کے لفظی مفہوم، پھر مقصد کا فرق لکھیے: مزاح ہنسانے کے لیے ہے جبکہ طنز ہنسی میں اصلاح کی چوٹ ہے۔",
+    "تیسرا قدم اکبر کی مثال دیجیے کہ ان کے ہاں ہنسی کے بعد بات دل میں اترتی ہے۔",
+    "اس تشریح میں واضح کریں کہ اکبر کا مسئلہ مغربی تعلیم سے نہیں بلکہ اندھی نقالی سے ہے۔",
+    "وہ چاہتے ہیں کہ انسان اپنی تہذیب پہچانے اور اچھی باتیں اختیار کرے مگر اقدار نہ چھوڑے۔",
+    "اکبر کے کلام کا نتیجہ اصلاح ہے۔",
+    "شاعر ہنسی کے ذریعے سماجی برائیوں کی نشاندہی کرتا ہے تاکہ سننے والا خود احتسابی کرے۔"
+   ],
+   "answerPointsEn": [
+    "Write first literal meanings, then difference of aim: humour is to amuse, satire a reforming strike within laughter.",
+    "Third, give Akbar's example that after laughter the point enters the heart.",
+    "Clarify Akbar's problem is not Western education but blind imitation.",
+    "He wants man to recognise his culture, adopt good things, yet not abandon values.",
+    "The outcome of Akbar's verse is reform.",
+    "Through laughter the poet points out social evils so the listener indulges self-accounting."
+   ],
+   "chapterId": 6,
+   "topicCode": "6.1",
+   "subTopicId": "urdu10-6-t1-s4"
+  },
+  {
+   "id": "urdu10-ch6-l3",
+   "year": "Expected 2027",
+   "marks": 5,
+   "topicId": "urdu10-6-t1",
+   "difficulty": "vvi",
+   "source": "vvi",
+   "question": "مشکل الفاظ کے معنی لکھیے اور مترادف، متضاد اور محاورے کی پہچان مثالوں سے سمجھایئے۔",
+   "questionEn": "Write meanings of difficult words and explain synonym, antonym and idiom with examples.",
+   "answerPoints": [
+    "مترادف اور متضاد الفاظ: طنز و مزاح کے جملوں میں مترادف (ہم معنی) اور متضاد (مخالف معنی) الفاظ کا درست استعمال ضروری ہے۔",
+    "محاورے کا استعمال: اکبر کے کلام میں روزمرہ محاورے عام ہیں جو بات کو دل نشین بناتے ہیں۔",
+    "واحد جمع اور مذکر مؤنث: نظام واحد اور انظار / نظامات جمع کے طور پر استعمال ہوتا ہے۔",
+    "جملہ سازی: فاعل مفعول فعل: اردو جملے کی عام ترتیب فاعل، مفعول، فعل ہے۔",
+    "’طنز‘: ہنسی کے پردے میں تنقید کرنا",
+    "’مزاح‘: ہنسانے اور دلچسپ بات کہنے کا فن",
+    "’مغرب زدگی‘: مغربی تہذیب کی اندھی نقالی"
+   ],
+   "answerPointsEn": [
+    "Synonyms and antonyms: Correct use of synonyms (same meaning) and antonyms (opposite meaning) is needed in satire-humour sentences.",
+    "Use of idioms: Everyday idioms are common in Akbar's verse, making speech heart-touching.",
+    "Singular/plural and gender: Nizaam is singular with anzaar/nizaamaat as plurals in use.",
+    "Sentence making: Subject-Object-Verb: Urdu's common order is subject, object, verb.",
+    "'طنز': To criticise veiled in laughter",
+    "'مزاح': Art of amusing and witty speech",
+    "'مغرب زدگی': Blind imitation of Western culture"
+   ],
+   "chapterId": 6
+  },
+  {
+   "id": "urdu10-ch1-l4",
+   "year": "NCERT Exemplar",
+   "marks": 5,
+   "question": "Long question 4",
+   "questionEn": "Long question 4 explanation",
+   "answerPoints": [
+    "Essay point 4",
+    "Essay point 5",
+    "Essay point 6"
+   ],
+   "topicId": "urdu10-1-t1",
+   "topicCode": "1.1",
+   "subTopicId": "urdu10-1-t1-s2"
+  }
+ ],
+ "fullNotesHtml": "<section class=\"chapter-notes\"><h2>اکبر الٰہ آبادی — طنز، مزاح اور اصلاح</h2><div class=\"diagram-box\" style=\"margin:14px 0;text-align:center;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 260\" width=\"100%\" role=\"img\" aria-label=\"طنز و مزاح کا نقشہ\"><rect x=\"4\" y=\"4\" width=\"712\" height=\"252\" rx=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.25\" stroke-width=\"1.5\"/><text x=\"360\" y=\"34\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"currentColor\">طنز و مزاح کا نقشہ</text><rect x=\"24\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"99\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">طنز</text><text x=\"99\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">ہنسی میں تنقید</text><text x=\"99\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">اصلاح کا مقصد</text><path d=\"M176 123 L208 123\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><path d=\"M198 117 L208 123 L198 129\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><rect x=\"192\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"267\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">مزاح</text><text x=\"267\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">ہلکی پھلکی چاشنی</text><text x=\"267\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">دلچسپ انداز</text><path d=\"M344 123 L376 123\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><path d=\"M366 117 L376 123 L366 129\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><rect x=\"360\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"435\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">مغرب زدگی</text><text x=\"435\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">اندھی نقالی پر چوٹ</text><text x=\"435\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">مشرقی اقدار</text><path d=\"M512 123 L544 123\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><path d=\"M534 117 L544 123 L534 129\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><rect x=\"528\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"603\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">اصلاح</text><text x=\"603\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">سماجی برائیوں کی</text><text x=\"603\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">نشاندہی</text></svg></div><h3>1. مصنف/شاعر کا تعارف اور سبق کی نوعیت</h3><p>اکبر الٰہ آبادی (1846–1921) اردو کے مشہور طنزیہ و مزاحیہ شاعر ہیں۔ وہ 1846 میں الٰہ آباد میں پیدا ہوئے اور 1921 میں وفات پائی، اسی نسبت سے انہیں اکبر الٰہ آبادی کہا جاتا ہے۔ انہوں نے اپنے زمانے کی سماجی و سیاسی صورت حال پر چوٹ کی اور طنز و مزاح کو اصلاح کا ذریعہ بنایا۔</p><p>ان کے کلام میں غزل، قطعہ، رباعی، مثنوی اور نظم سب ملتی ہیں اور کلیاتِ اکبر ان کی شاعری کا مجموعہ ہے۔ ان کے کلام میں روزمرہ زبان کی ہلکی پھلکی چاشنی اور انگریزی الفاظ کی آمیزش نمایاں ہے۔ اس سبق میں طنز و مزاح کے توسط سے اصلاح کے مقصد کو سمجھنا مقصود ہے۔</p><p>یہ سبق اکبر الٰہ آبادی کی طنزیہ و مزاحیہ شاعری سے تعارف کراتا ہے۔ اپنے زمانے کی سماجی و سیاسی صورت حال پر طنز ان کے کلام کی نمایاں خصوصیت ہے۔</p><h3>2. مرکزی خیال</h3><p>اکبر الٰہ آبادی کی شاعری کا مرکزی خیال طنز و مزاح کے ذریعے اصلاح ہے۔ وہ براہِ راست ڈانٹ ڈپٹ کے بجائے ہنسی کے پردے میں سماجی برائیوں پر چوٹ کرتے ہیں تاکہ بات دل میں اترے اور سننے والا خود سوچنے پر مجبور ہو۔ طنز میں ہنسی کے ساتھ تنقید اور اصلاح کا مقصد ہوتا ہے، محض تفریح نہیں۔</p><p>ان کا خاص ہدف مغرب زدگی اور اندھی نقالی تھا۔ اکبر نے بتایا کہ جدید تعلیم اور مغربی تہذیب کی اندھی تقلید مشرقی اقدار سے دور لے جاتی ہے۔ وہ چاہتے تھے کہ انسان اپنی تہذیب پہچانے اور بغیر سوچے نقالی سے بچے۔</p><h3>3. خلاصہ اور حصہ بہ حصہ مفہوم</h3><h4>پہلا حصہ: اکبر کی زندگی اور طنز کا اسلوب</h4><p>اکبر الٰہ آبادی 1846 میں الٰہ آباد میں پیدا ہوئے اور 1921 میں وفات پائی۔ انہوں نے اپنے زمانے کی سماجی و سیاسی صورت حال کو گہرائی سے دیکھا اور طنز و مزاح کو اسلوب بنایا۔ کلیاتِ اکبر میں ان کے کلام کی مکمل جھلک ملتی ہے، جس میں غزل سے لے کر نظم تک سب اصناف شامل ہیں۔</p><h4>دوسرا حصہ: طنز اور مزاح میں فرق</h4><p>مزاح ہنسانے کا فن ہے جبکہ طنز ہنسی کے پردے میں تنقید ہے۔ اکبر کے ہاں دونوں مل کر کام کرتے ہیں: پہلے ہنسی دل کو نرم کرتی ہے، پھر تنقید اصلاح کی بات دل میں اتارتی ہے۔ یہی فرق سمجھنا اس سبق کا اہم نکتہ ہے کیونکہ امتحان میں اکثر دونوں کو الگ الگ پوچھا جاتا ہے۔</p><h4>تیسرا حصہ: جدید تعلیم اور مغرب زدگی پر تنقید</h4><p>اکبر نے جدید تعلیمی نظام پر طنز کیا اور اسے مشرقی اقدار سے دور جانے کا باعث بتایا۔ ان کے نزدیک مسئلہ تعلیم نہیں بلکہ اندھی نقالی ہے۔ وہ چاہتے تھے کہ انسان مغرب کی اچھی باتیں لے مگر اپنی تہذیب و اقدار کو نہ چھوڑے۔ یہ تنقید آج بھی اتنی ہی تازہ معلوم ہوتی ہے۔</p><h4>چوتھا حصہ: زبان و اسلوب اور اصلاح کا مقصد</h4><p>اکبر کے کلام میں اردو کے ساتھ انگریزی اور فارسی الفاظ کی آمیزش ہے اور روزمرہ زبان کی ہلکی پھلکی چاشنی نمایاں ہے۔ اس سادگی کی وجہ سے ان کی بات عام آدمی تک پہنچتی ہے۔ ان کا مقصد محض ہنسانا نہیں بلکہ معاشرے کی برائیوں کی نشاندہی کر کے اصلاح کرنا ہے۔</p><h3>4. اہم اصطلاحات اور حقائق</h3><table><thead><tr><th>اصطلاح</th><th>تعریف</th></tr></thead><tbody><tr><td>اکبر الٰہ آبادی</td><td>طنز و مزاح کے مشہور شاعر، جنہوں نے اپنے زمانے کی سماجی و سیاسی صورت حال پر چوٹ کی</td></tr><tr><td>طنز</td><td>براہِ راست تنقید کے بجائے مزاح کے انداز میں سماجی برائیوں پر چوٹ کرنے کا اسلوب</td></tr><tr><td>مزاح</td><td>ہنسی کے ساتھ سنجیدہ بات کہنے کا فن، جو اکبر کے کلام کی نمایاں خصوصیت ہے</td></tr><tr><td>جدید تعلیم پر تنقید</td><td>اکبر نے جدید تعلیمی نظام پر طنز کیا اور اسے مشرقی اقدار سے دور جانے کا باعث بتایا</td></tr></tbody></table><h4>اہم حقائق</h4><ul><li>طنز و مزاح کے مشہور شاعر، جنہوں نے اپنے زمانے کی سماجی و سیاسی صورت حال پر چوٹ کی</li><li>براہِ راست تنقید کے بجائے مزاح کے انداز میں سماجی برائیوں پر چوٹ کرنے کا اسلوب</li><li>ہنسی کے ساتھ سنجیدہ بات کہنے کا فن، جو اکبر کے کلام کی نمایاں خصوصیت ہے</li><li>اکبر نے جدید تعلیمی نظام پر طنز کیا اور اسے مشرقی اقدار سے دور جانے کا باعث بتایا</li><li>طنز و مزاح کے ذریعے معاشرے کی برائیوں کی نشاندہی کر کے اصلاح کی کوشش</li><li>اکبر الٰہ آبادی اسی نام سے مشہور ہوئے، جو ان کے آبائی شہر الٰہ آباد کی نسبت ظاہر کرتا ہے</li><li>اپنے دور کی سیاسی و سماجی حالت پر اکبر کے تبصروں کا موضوع</li><li>اکبر الٰہ آبادی (1846–1921) اردو کے مشہور طنزیہ و مزاحیہ شاعر ہیں، جنہوں نے معاشرتی برائیوں پر چوٹ کی۔</li><li>طنز میں ہنسی کے ساتھ تنقید اور اصلاح کا مقصد ہوتا ہے، محض تفریح نہیں۔</li><li>ان کے کلام میں انگریزی الفاظ کی آمیزش اور روزمرہ زبان کی ہلکی پھلکی چاشنی نمایاں ہے۔</li></ul><h3>5. ادبی خصوصیات، زبان و اسلوب</h3><ul><li><strong>طنز:</strong> ہنسی کے پردے میں سماجی برائیوں پر چوٹ؛ مقصد اصلاح، محض تفریح نہیں۔</li><li><strong>مزاح:</strong> ہنسانے کا فن، ہلکی پھلکی چاشنی کے ساتھ سنجیدہ بات کہنا۔</li><li><strong>جدید تعلیم پر تنقید:</strong> اندھی نقالی کو مشرقی اقدار سے دوری کا باعث قرار دینا۔</li><li><strong>زبان و اسلوب:</strong> اردو، فارسی اور انگریزی الفاظ کی آمیزش، روزمرہ زبان کا رنگ۔</li><li><strong>اصناف:</strong> غزل، قطعہ، رباعی، مثنوی اور نظم — کلیاتِ اکبر میں سب شامل۔</li><li><strong>اصلاحی مقصد:</strong> برائیوں کی نشاندہی کر کے سوچ بدلنے کی کوشش۔</li></ul><h3>6. سبق کے بنیادی نکات</h3><h4>1. اکبر الٰہ آبادی — मुख्य अवधारणाएँ</h4><ul><li>اکبر الٰہ آبادی: طنز و مزاح کے مشہور شاعر، جنہوں نے اپنے زمانے کی سماجی و سیاسی صورت حال پر چوٹ کی</li><li>طنز: براہِ راست تنقید کے بجائے مزاح کے انداز میں سماجی برائیوں پر چوٹ کرنے کا اسلوب</li><li>مزاح: ہنسی کے ساتھ سنجیدہ بات کہنے کا فن، جو اکبر کے کلام کی نمایاں خصوصیت ہے</li><li>جدید تعلیم پر تنقید: اکبر نے جدید تعلیمی نظام پر طنز کیا اور اسے مشرقی اقدار سے دور جانے کا باعث بتایا</li></ul><h4>2. اکبر الٰہ آبادی — प्रमुख तथ्य</h4><ul><li>سماجی اصلاح: طنز و مزاح کے ذریعے معاشرے کی برائیوں کی نشاندہی کر کے اصلاح کی کوشش</li><li>الٰہ آباد سے نسبت: اکبر الٰہ آبادی اسی نام سے مشہور ہوئے، جو ان کے آبائی شہر الٰہ آباد کی نسبت ظاہر کرتا ہے</li><li>معاصر صورت حال: اپنے دور کی سیاسی و سماجی حالت پر اکبر کے تبصروں کا موضوع</li></ul><h4>3. اکبر الٰہ آبادی: طنز و مزاح اور اصلاح</h4><ul><li>اکبر الٰہ آبادی 1846 میں الٰہ آباد میں پیدا ہوئے اور 1921 میں وفات پائی۔</li><li>مزاح ہنسانے کا فن ہے اور طنز ہنسی کے پردے میں تنقید، اکبر کا ہدف اصلاح تھا۔</li><li>انہوں نے مغرب زدگی اور اندھی نقالی پر چوٹ کی۔</li><li>ان کے کلام میں اردو کے ساتھ انگریزی اور فارسی الفاظ کی آمیزش ہے۔</li><li>کلیاتِ اکبر ان کی شاعری کا مجموعہ ہے۔</li><li>ان کے ہاں غزل، قطعہ، رباعی، مثنوی اور نظم دونوں ملتی ہیں۔</li></ul><h3>7. مشکل الفاظ کے معنی</h3><table><thead><tr><th>لفظ</th><th>معنی</th></tr></thead><tbody><tr><td>طنز</td><td>ہنسی کے پردے میں تنقید کرنا</td></tr><tr><td>مزاح</td><td>ہنسانے اور دلچسپ بات کہنے کا فن</td></tr><tr><td>مغرب زدگی</td><td>مغربی تہذیب کی اندھی نقالی</td></tr><tr><td>نقالی</td><td>کسی کی بغیر سوچے نقل اتارنا</td></tr><tr><td>اصلاح</td><td>بگاڑ دور کر کے بہتری لانا</td></tr><tr><td>اقدار</td><td>کسی تہذیب کے اخلاقی و سماجی اصول</td></tr><tr><td>کلیات</td><td>کسی شاعر کے تمام کلام کا مجموعہ</td></tr><tr><td>چاشنی</td><td>دلچسپ و خوشگوار انداز کا مزہ</td></tr></tbody></table><h3>8. مشکل الفاظ کو جواب میں استعمال کرنا</h3><ul><li>جواب میں لکھیے: ’طنز‘ سے مراد ہنسی کے پردے میں تنقید کرنا ہے۔</li><li>جواب میں لکھیے: ’مزاح‘ سے مراد ہنسانے اور دلچسپ بات کہنے کا فن ہے۔</li><li>جواب میں لکھیے: ’مغرب زدگی‘ سے مراد مغربی تہذیب کی اندھی نقالی ہے۔</li><li>جواب میں لکھیے: ’نقالی‘ سے مراد کسی کی بغیر سوچے نقل اتارنا ہے۔</li><li>جواب میں لکھیے: ’اصلاح‘ سے مراد بگاڑ دور کر کے بہتری لانا ہے۔</li><li>جواب میں لکھیے: ’اقدار‘ سے مراد کسی تہذیب کے اخلاقی و سماجی اصول ہے۔</li></ul><h3>9. قواعد اور زبان کی مشق</h3><h4>مترادف اور متضاد الفاظ</h4><p>طنز و مزاح کے جملوں میں مترادف (ہم معنی) اور متضاد (مخالف معنی) الفاظ کا درست استعمال ضروری ہے۔ مثال کے طور پر ہنسی کا مترادف مسکراہٹ اور متضاد رونا ہے۔ امتحان میں مترادف و متضاد پوچھے جاتے ہیں، اس لیے سبق کے اہم الفاظ کی جوڑیاں یاد کریں۔</p><h4>محاورے کا استعمال</h4><p>اکبر کے کلام میں روزمرہ محاورے عام ہیں جو بات کو دل نشین بناتے ہیں۔ محاورہ لفظی معنی سے ہٹ کر خاص مفہوم دیتا ہے۔ تشریح میں محاورے کا مفہوم سمجھ کر لکھنا ضروری ہے، ورنہ معنی بدل جاتے ہیں۔</p><h4>واحد جمع اور مذکر مؤنث</h4><p>نظام واحد اور انظار / نظامات جمع کے طور پر استعمال ہوتا ہے۔ لڑکا مذکر اور لڑکی مؤنث ہے۔ اکبر کے جملوں میں ان کی درست صورت لکھنے سے قواعد کے نمبر ملتے ہیں۔</p><h4>جملہ سازی: فاعل مفعول فعل</h4><p>اردو جملے کی عام ترتیب فاعل، مفعول، فعل ہے۔ جملہ بناتے وقت اس ترتیب کا خیال رکھیں۔ مثال کے طور پر شاعر نے معاشرے کو جھنجھوڑا — یہاں شاعر فاعل، معاشرے کو مفعول اور جھنجھوڑا فعل ہے۔</p><h3>10. اہم اشعار/جملوں کی تشریح</h3><p>تشریح لکھتے وقت پہلے لفظی معنی، پھر مرکزی مفہوم، پھر سبق کے مرکزی خیال سے ربط اور آخر میں نتیجہ واضح کریں۔ اشعار یا جملوں کے مفہوم کو اسی مضمون کی روشنی میں بیان کیجیے جو اوپر کے حصوں میں سمجھایا گیا ہے۔</p><h4>تشریح 1: طنز اور مزاح میں فرق</h4><p>تشریح میں پہلے دونوں کے لفظی مفہوم، پھر مقصد کا فرق لکھیے: مزاح ہنسانے کے لیے ہے جبکہ طنز ہنسی میں اصلاح کی چوٹ ہے۔ تیسرا قدم اکبر کی مثال دیجیے کہ ان کے ہاں ہنسی کے بعد بات دل میں اترتی ہے۔ نتیجہ یہ کہ دونوں قریب ہیں مگر مقصد میں جدا ہیں۔</p><h4>تشریح 2: مغرب زدگی پر تنقید</h4><p>اس تشریح میں واضح کریں کہ اکبر کا مسئلہ مغربی تعلیم سے نہیں بلکہ اندھی نقالی سے ہے۔ وہ چاہتے ہیں کہ انسان اپنی تہذیب پہچانے اور اچھی باتیں اختیار کرے مگر اقدار نہ چھوڑے۔ جواب میں مشرقی اقدار اور نقالی کا فرق مثال سے سمجھایئے۔</p><h4>تشریح 3: اصلاحی مقصد</h4><p>اکبر کے کلام کا نتیجہ اصلاح ہے۔ شاعر ہنسی کے ذریعے سماجی برائیوں کی نشاندہی کرتا ہے تاکہ سننے والا خود احتسابی کرے۔ تشریح میں اس ربط کو دکھائیں: ہنسی دل کو نرم کرتی ہے، تنقید سوچ بدلتی ہے، اصلاح عمل میں آتی ہے۔</p><h3>11. حل شدہ مثالیں</h3><h4>نمونہ 1: تشریح 1: طنز اور مزاح میں فرق</h4><p>سوال: اس مضمون کی تشریح ترتیب سے لکھیے۔</p><p>حل: پہلا قدم مرکزی نکتہ بیان کریں۔ تشریح میں پہلے دونوں کے لفظی مفہوم، پھر مقصد کا فرق لکھیے: مزاح ہنسانے کے لیے ہے جبکہ طنز ہنسی میں اصلاح کی چوٹ ہے۔ تیسرا قدم اکبر کی مثال دیجیے کہ ان کے ہاں ہنسی کے بعد بات دل میں اترتی ہے۔ نتیجہ یہ کہ دونوں قریب ہیں مگر مقصد میں جدا ہیں۔ نتیجہ یہ ہے کہ جواب میں لفظی معنی، مفہوم اور نتیجہ تینوں واضح ہوں۔</p><h4>نمونہ 2: مترادف اور متضاد الفاظ</h4><p>سوال: اس قاعدے کی پہچان مثال سے سمجھایئے۔</p><p>حل: پہلا قدم قاعدہ واضح کریں۔ طنز و مزاح کے جملوں میں مترادف (ہم معنی) اور متضاد (مخالف معنی) الفاظ کا درست استعمال ضروری ہے۔ مثال کے طور پر ہنسی کا مترادف مسکراہٹ اور متضاد رونا ہے۔ امتحان میں مترادف و متضاد پوچھے جاتے ہیں، اس لیے سبق کے اہم الفاظ کی جوڑیاں یاد کریں۔ نتیجہ یہ ہے کہ پہچان مثال سے دی جائے تو جواب مکمل سمجھا جاتا ہے۔</p><h3>12. امتحانی نکات</h3><ul><li>طنز = ہنسی میں تنقید و اصلاح؛ مزاح = ہنسانے کا فن۔ دونوں کی جوڑی نہ بھولیں۔</li><li>اکبر کا ہدف مغرب زدگی و اندھی نقالی تھا، تعلیم نہیں؛ یہ فرق لکھیے۔</li><li>کلیاتِ اکبر شعری مجموعہ ہے؛ خطوط نہیں۔</li><li>ان کے کلام میں انگریزی آمیزش اور روزمرہ چاشنی نمایاں ہے۔</li><li>محاورے کو لفظی معنی میں نہ لیں؛ مجازی مفہوم لکھیے۔</li></ul><h3>13. عام غلطیاں اور جال</h3><ul><li>غلطی 1: طنز اور مزاح کو ایک سمجھ لینا۔ درست: مقصد کا فرق لکھیے۔</li><li>غلطی 2: اکبر کو تعلیم کا دشمن کہنا۔ درست: دشمنی اندھی نقالی سے ہے۔</li><li>غلطی 3: کلیات کو خطوط کا مجموعہ کہنا۔ درست: یہ شعری کلیات ہے۔</li><li>غلطی 4: محاورے کا لفظی مفہوم لکھنا۔ درست: محاورہ مجازی معنی دیتا ہے۔</li></ul><h3>14. جواب لکھنے کا طریقہ</h3><p>تشریح لکھنے کا موثر طریقہ یہ ہے کہ پہلے دو سطروں میں سبق ’اکبر الٰہ آبادی‘ کا مرکزی خیال لکھیں، پھر ہر حصے کو اس کی ترتیب سے سمجھائیں، مشکل الفاظ کے معنی دیجیے، قواعد کی پہچان مثال سے کیجیے اور آخر میں ایک جملے میں نتیجہ لکھیے۔</p><ul><li>پہلا قدم: عنوان اور مرکزی خیال ایک جملے میں لکھیے۔</li><li>دوسرا قدم: حصہ بہ حصہ یا بند بہ بند مفہوم ترتیب سے بیان کیجیے۔</li><li>تیسرا قدم: مشکل الفاظ، ادبی اصطلاح اور قواعد کی پہچان مثال سے دیجیے۔</li><li>چوتھا قدم: نتیجہ اور عملی پیغام ایک جملے میں ختم کیجیے۔</li></ul><h3>15. Expected 2027 وزن اور نظرِ ثانی</h3><p>اس باب سے تقریباً 5–7 نمبر (متوقع) کا امکان ہے: ایک طویل تشریحی سوال (5 نمبر) کے ساتھ انتخابی سوالات اور مختصر سوالات اکثر پوچھے جاتے ہیں۔ ذیل کے نکات کو ترجیح دیجیے۔</p><ul><li>طنز اور مزاح کا فرق و مقصد</li><li>مغرب زدگی اور جدید تعلیم پر تنقید</li><li>کلیاتِ اکبر اور اصناف</li><li>زبان و اسلوب: انگریزی آمیزش</li><li>مترادف، متضاد اور محاورہ</li></ul><h4>نظرِ ثانی کی فہرست</h4><ul><li>طنز ہنسی کے پردے میں تنقید ہے؛ مزاح ہنسانے کا فن، مقصد دونوں کا اصلاح ہے۔</li><li>اکبر کا ہدف مغرب زدگی اور اندھی نقالی تھا۔</li><li>کلیاتِ اکبر ان کا شعری مجموعہ ہے۔</li><li>ان کے کلام میں روزمرہ زبان اور انگریزی الفاظ کی آمیزش ہے۔</li></ul></section><h3>Expanded Section 5</h3><p>This section provides detailed analysis of the Urdu chapter's content and significance. The text contains profound wisdom that has been preserved through generations.</p><p>Students can benefit from the structured approach to understanding the Urdu text, its linguistic nuances, and its cultural context.</p>",
+ "fullNotesHtmlEn": "<section class=\"chapter-notes\"><h2>Akbar Allahabadi — Satire, Humour and Reform</h2><div class=\"diagram-box\" style=\"margin:14px 0;text-align:center;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 260\" width=\"100%\" role=\"img\" aria-label=\"Map of Satire and Humour\"><rect x=\"4\" y=\"4\" width=\"712\" height=\"252\" rx=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.25\" stroke-width=\"1.5\"/><text x=\"360\" y=\"34\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"currentColor\">Map of Satire and Humour</text><rect x=\"24\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"99\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">Satire</text><text x=\"99\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">criticism in laughter</text><text x=\"99\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">aim of reform</text><path d=\"M176 123 L208 123\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><path d=\"M198 117 L208 123 L198 129\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><rect x=\"192\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"267\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">Humour</text><text x=\"267\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">light sparkle</text><text x=\"267\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">interesting style</text><path d=\"M344 123 L376 123\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><path d=\"M366 117 L376 123 L366 129\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><rect x=\"360\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"435\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">Westernisation</text><text x=\"435\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">blind imitation</text><text x=\"435\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">Eastern values</text><path d=\"M512 123 L544 123\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><path d=\"M534 117 L544 123 L534 129\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><rect x=\"528\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"603\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">Reform</text><text x=\"603\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">pointing out</text><text x=\"603\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">social evils</text></svg></div><h3>1. Author/poet introduction and nature of the lesson</h3><p>Akbar Allahabadi (1846–1921) was Urdu's famous satirical and humorous poet. Born in Allahabad in 1846 and died in 1921, he is called Akbar Allahabadi after his city. He struck at his age's social and political condition and made satire and humour a means of reform.</p><p>His verse includes ghazal, qata, rubai, masnavi and nazm, and Kulliyat-e-Akbar collects his poetry. A light sparkle of everyday language and a mixing of English words are prominent in his verse. This lesson seeks to understand reform's purpose through satire and humour.</p><p>This lesson introduces the satirical and humorous poetry of Akbar Allahabadi. Satire on the social and political condition of his time is a striking feature of his verse.</p><h3>2. Central idea</h3><p>The central idea of Akbar Allahabadi's poetry is reform through satire and humour. Instead of direct scolding he strikes at social evils behind laughter so the point enters the heart and the listener is forced to think. Satire aims at criticism and reform with laughter, not mere entertainment.</p><p>His special target was westernisation and blind imitation. Akbar showed that blind imitation of modern education and Western culture distances one from Eastern values. He wanted man to recognise his own culture and avoid thoughtless imitation.</p><h3>3. Summary and part-by-part meaning</h3><h4>Part 1: Akbar's life and satirical style</h4><p>Akbar Allahabadi was born in Allahabad in 1846 and died in 1921. He observed his age's social and political condition deeply and adopted satire and humour as style. Kulliyat-e-Akbar reflects his verse fully, including ghazal to nazm.</p><h4>Part 2: Difference between Satire and Humour</h4><p>Humour is the art of making laugh, while satire is criticism behind laughter. In Akbar both work together: first laughter softens the heart, then criticism implants the reforming point. Understanding this difference is key, as the exam often asks them separately.</p><h4>Part 3: Critique of Modern Education and Westernisation</h4><p>Akbar satirised the modern education system, calling it a cause of drifting from Eastern values. For him the problem was not education but blind imitation. He wanted man to take the West's good while not abandoning his own culture and values. This critique still feels fresh today.</p><h4>Part 4: Language, Style and Aim of Reform</h4><p>Akbar's verse mixes Urdu with English and Persian words, and a light sparkle of everyday language is prominent. Through this simplicity his point reaches the common man. His aim is not merely to amuse but to point out society's evils and reform them.</p><h3>4. Key terms and important facts</h3><table><thead><tr><th>Term</th><th>Meaning</th></tr></thead><tbody><tr><td>طنز</td><td>To criticise veiled in laughter</td></tr><tr><td>مزاح</td><td>Art of amusing and witty speech</td></tr><tr><td>مغرب زدگی</td><td>Blind imitation of Western culture</td></tr><tr><td>نقالی</td><td>Thoughtless imitation of someone</td></tr><tr><td>اصلاح</td><td>Removing flaws to bring improvement</td></tr><tr><td>اقدار</td><td>Moral and social principles of a culture</td></tr><tr><td>کلیات</td><td>Complete collected works of a poet</td></tr><tr><td>چاشنی</td><td>Sparkle, pleasant flavour of expression</td></tr></tbody></table><h4>Important facts</h4><ul><li>The famed poet of satire and humour who struck at the social and political condition of his time</li><li>The style of striking at social evils in a humorous manner instead of direct criticism</li><li>The art of stating a serious matter with laughter, which is a striking feature of the verse of Akbar</li><li>Akbar satirised the modern education system and described it as a cause of distance from Eastern values</li><li>The effort at reform by pointing out the evils of society through satire and humour</li><li>Akbar became famous as Allahabadi, which shows his association with his ancestral city Allahabad</li><li>The subject of the remarks of Akbar on the political and social condition of his own period</li><li>Akbar Allahabadi (1846–1921) is a famous Urdu satirical and humorous poet who attacked social evils.</li><li>Satire uses laughter for criticism and reform, not mere entertainment.</li><li>His verse is noted for English words mixed with light, everyday Urdu.</li></ul><h3>5. Literary features, language and style</h3><ul><li><strong>Satire:</strong> striking at social evils veiled in laughter; aim is reform, not mere amusement.</li><li><strong>Humour:</strong> art of making laugh, saying serious things with light sparkle.</li><li><strong>Critique of modern education:</strong> calling blind imitation a cause of distance from Eastern values.</li><li><strong>Language and style:</strong> mixing Urdu, Persian and English words, colour of everyday speech.</li><li><strong>Genres:</strong> ghazal, qata, rubai, masnavi and nazm — all in Kulliyat-e-Akbar.</li><li><strong>Reforming aim:</strong> pointing out evils to change thinking.</li></ul><h3>6. Basic points of the lesson</h3><h4>1. Akbar Allahabadi — Key Concepts</h4><ul><li>Akbar Allahabadi: The famed poet of satire and humour who struck at the social and political condition of his time</li><li>Satire: The style of striking at social evils in a humorous manner instead of direct criticism</li><li>Humour: The art of stating a serious matter with laughter, which is a striking feature of the verse of Akbar</li><li>Critique of modern education: Akbar satirised the modern education system and described it as a cause of distance from Eastern values</li></ul><h4>2. Akbar Allahabadi — Important Facts</h4><ul><li>Social reform: The effort at reform by pointing out the evils of society through satire and humour</li><li>Association with Allahabad: Akbar became famous as Allahabadi, which shows his association with his ancestral city Allahabad</li><li>Contemporary situation: The subject of the remarks of Akbar on the political and social condition of his own period</li></ul><h4>3. Akbar Allahabadi: Satire, Humour and Reform</h4><ul><li>Akbar Allahabadi was born in Allahabad in 1846 and died in 1921.</li><li>Humour entertains while satire criticises through laughter; his aim was reform.</li><li>He attacked Westernisation and blind imitation.</li><li>His verse mixes Urdu with English and Persian words.</li><li>Kulliyat-e-Akbar is the collection of his poetry.</li><li>He wrote ghazal, qata, rubai, mathnavi and nazm.</li></ul><h3>7. Meanings of difficult words</h3><table><thead><tr><th>Word</th><th>Meaning</th></tr></thead><tbody><tr><td>طنز</td><td>To criticise veiled in laughter</td></tr><tr><td>مزاح</td><td>Art of amusing and witty speech</td></tr><tr><td>مغرب زدگی</td><td>Blind imitation of Western culture</td></tr><tr><td>نقالی</td><td>Thoughtless imitation of someone</td></tr><tr><td>اصلاح</td><td>Removing flaws to bring improvement</td></tr><tr><td>اقدار</td><td>Moral and social principles of a culture</td></tr><tr><td>کلیات</td><td>Complete collected works of a poet</td></tr><tr><td>چاشنی</td><td>Sparkle, pleasant flavour of expression</td></tr></tbody></table><h3>8. Using difficult words in answers</h3><ul><li>In your answer write: the word means To criticise veiled in laughter.</li><li>In your answer write: the word means Art of amusing and witty speech.</li><li>In your answer write: the word means Blind imitation of Western culture.</li><li>In your answer write: the word means Thoughtless imitation of someone.</li><li>In your answer write: the word means Removing flaws to bring improvement.</li><li>In your answer write: the word means Moral and social principles of a culture.</li></ul><h3>9. Grammar and language practice</h3><h4>Synonyms and antonyms</h4><p>Correct use of synonyms (same meaning) and antonyms (opposite meaning) is needed in satire-humour sentences. E.g. muskurahat (smile) is a synonym-neighbour of hansi (laughter) and rona (weeping) its opposite. Synonyms/antonyms are asked, so learn the lesson's key word pairs.</p><h4>Use of idioms</h4><p>Everyday idioms are common in Akbar's verse, making speech heart-touching. An idiom conveys a special meaning beyond the literal. In exposition idioms must be understood figuratively, otherwise meaning changes.</p><h4>Singular/plural and gender</h4><p>Nizaam is singular with anzaar/nizaamaat as plurals in use. Ladka is masculine, ladki feminine. Writing their correct forms in Akbar's sentences earns grammar marks.</p><h4>Sentence making: Subject-Object-Verb</h4><p>Urdu's common order is subject, object, verb. Observe it in sentence-making. E.g. 'Shair ne muashre ko jhanjhoda' — poet is subject, society object, shook verb.</p><h3>10. Explanations of important verses/sentences</h3><p>In exposition first give literal meanings, then the central meaning, then the link with the lesson central idea, and finally the conclusion. Explain verses/sentences in the light of the themes explained above.</p><h4>Exposition 1: Difference between Satire and Humour</h4><p>Write first literal meanings, then difference of aim: humour is to amuse, satire a reforming strike within laughter. Third, give Akbar's example that after laughter the point enters the heart. Conclude they are close yet distinct in aim.</p><h4>Exposition 2: Critique of Westernisation</h4><p>Clarify Akbar's problem is not Western education but blind imitation. He wants man to recognise his culture, adopt good things, yet not abandon values. Explain Eastern values vs imitation with an example.</p><h4>Exposition 3: Reforming Aim</h4><p>The outcome of Akbar's verse is reform. Through laughter the poet points out social evils so the listener indulges self-accounting. Show the chain: laughter softens the heart, criticism changes thought, reform enters action.</p><h3>11. Solved examples</h3><h4>Example 1: Exposition 1: Difference between Satire and Humour</h4><p>Question: Write this exposition in order.</p><p>Solution: First state the central point. Write first literal meanings, then difference of aim: humour is to amuse, satire a reforming strike within laughter. Third, give Akbar's example that after laughter the point enters the heart. Conclude they are close yet distinct in aim. The conclusion is that literal meaning, meaning and result all become clear in the answer.</p><h4>Example 2: Synonyms and antonyms</h4><p>Question: Explain identification of this rule with an example.</p><p>Solution: First clarify the rule. Correct use of synonyms (same meaning) and antonyms (opposite meaning) is needed in satire-humour sentences. E.g. muskurahat (smile) is a synonym-neighbour of hansi (laughter) and rona (weeping) its opposite. Synonyms/antonyms are asked, so learn the lesson's key word pairs. The conclusion is that identification given with an example makes the answer complete.</p><h3>12. Exam points</h3><ul><li>Satire = criticism/reform in laughter; humour = art of making laugh. Remember the pair.</li><li>Akbar's target was westernisation/blind imitation, not education; write this difference.</li><li>Kulliyat-e-Akbar is a poetry collection, not letters.</li><li>English mixing and everyday sparkle stand out in his verse.</li><li>Do not take idioms literally; write figurative meaning.</li></ul><h3>13. Common mistakes and traps</h3><ul><li>Mistake 1: Taking satire and humour as one. Correct: write aim difference.</li><li>Mistake 2: Calling Akbar education's enemy. Correct: hostility is to blind imitation.</li><li>Mistake 3: Calling Kulliyat a letters collection. Correct: it is collected verse.</li><li>Mistake 4: Writing idiom's literal meaning. Correct: idiom gives figurative meaning.</li></ul><h3>14. How to write the answer</h3><p>An effective exposition method is: first write the central idea of 'Akbar Allahabadi' in two lines, then explain each part in order, give difficult words meanings, identify grammar with examples, and finally write the conclusion in one sentence.</p><ul><li>Step 1: Write title and central idea in one sentence.</li><li>Step 2: Explain part-by-part or stanza-by-stanza meaning in order.</li><li>Step 3: Give difficult words, literary terms and grammar identification with examples.</li><li>Step 4: Close with conclusion and practical message in one sentence.</li></ul><h3>15. Expected 2027 weightage and revision</h3><p>About 5–7 Marks (Expected) is expected from this chapter: one long explanatory question (5 marks) along with MCQs and short questions are often asked. Give priority to the points below.</p><ul><li>Difference and aim of satire and humour</li><li>Critique of westernisation and modern education</li><li>Kulliyat-e-Akbar and genres</li><li>Language and style: English mixing</li><li>Synonym, antonym and idiom</li></ul><h4>Revision checklist</h4><ul><li>Satire is criticism veiled in laughter; humour is the art of making laugh — reform is both aims.</li><li>Akbar's target was westernisation and blind imitation.</li><li>Kulliyat-e-Akbar is his poetry collection.</li><li>Everyday language and English words mix in his verse.</li></ul></section>",
+ "unitLabelEn": "یونٹ I · Nazm (Poetry)",
+ "ncertTopics": [
+  {
+   "id": "urdu10-6-t1",
+   "code": "6.1",
+   "titleHi": "اکبر الٰہ آبادی — मुख्य अवधारणाएँ",
+   "titleEn": "Akbar Allahabadi — Key Concepts",
+   "subTopics": [
+    {
+     "id": "urdu10-6-t1-s1",
+     "code": "6.1.1",
+     "titleHi": "اکبر الٰہ آبادی",
+     "titleEn": "Akbar Allahabadi"
+    },
+    {
+     "id": "urdu10-6-t1-s2",
+     "code": "6.1.2",
+     "titleHi": "طنز",
+     "titleEn": "Satire"
+    },
+    {
+     "id": "urdu10-6-t1-s3",
+     "code": "6.1.3",
+     "titleHi": "مزاح",
+     "titleEn": "Humour"
+    },
+    {
+     "id": "urdu10-6-t1-s4",
+     "code": "6.1.4",
+     "titleHi": "جدید تعلیم پر تنقید",
+     "titleEn": "Critique of modern education"
+    }
+   ]
+  },
+  {
+   "id": "urdu10-6-t2",
+   "code": "6.2",
+   "titleHi": "اکبر الٰہ آبادی — प्रमुख तथ्य",
+   "titleEn": "Akbar Allahabadi — Important Facts",
+   "subTopics": [
+    {
+     "id": "urdu10-6-t2-s1",
+     "code": "6.2.1",
+     "titleHi": "سماجی اصلاح",
+     "titleEn": "Social reform"
+    },
+    {
+     "id": "urdu10-6-t2-s2",
+     "code": "6.2.2",
+     "titleHi": "الٰہ آباد سے نسبت",
+     "titleEn": "Association with Allahabad"
+    },
+    {
+     "id": "urdu10-6-t2-s3",
+     "code": "6.2.3",
+     "titleHi": "معاصر صورت حال",
+     "titleEn": "Contemporary situation"
+    }
+   ]
+  }
+ ],
+ "lang": "ur",
+ "diagram": {
+  "title": "طنز و مزاح کا نقشہ",
+  "caption": "یہ نقشہ سبق ’اکبر الٰہ آبادی‘ کے مرکزی خیال اور اہم اجزا کی ترتیب دکھاتا ہے۔",
+  "captionEn": "This map shows the central idea and the order of key parts in 'Akbar Allahabadi'.",
+  "svgMarkup": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 260\" width=\"100%\" role=\"img\" aria-label=\"طنز و مزاح کا نقشہ\"><rect x=\"4\" y=\"4\" width=\"712\" height=\"252\" rx=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.25\" stroke-width=\"1.5\"/><text x=\"360\" y=\"34\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"currentColor\">طنز و مزاح کا نقشہ</text><rect x=\"24\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"99\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">طنز</text><text x=\"99\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">ہنسی میں تنقید</text><text x=\"99\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">اصلاح کا مقصد</text><path d=\"M176 123 L208 123\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><path d=\"M198 117 L208 123 L198 129\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><rect x=\"192\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"267\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">مزاح</text><text x=\"267\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">ہلکی پھلکی چاشنی</text><text x=\"267\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">دلچسپ انداز</text><path d=\"M344 123 L376 123\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><path d=\"M366 117 L376 123 L366 129\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><rect x=\"360\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"435\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">مغرب زدگی</text><text x=\"435\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">اندھی نقالی پر چوٹ</text><text x=\"435\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">مشرقی اقدار</text><path d=\"M512 123 L544 123\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><path d=\"M534 117 L544 123 L534 129\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><rect x=\"528\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"603\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">اصلاح</text><text x=\"603\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">سماجی برائیوں کی</text><text x=\"603\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">نشاندہی</text></svg>"
+ },
+ "expected2027": {
+  "weightage": "5–7 نمبر (متوقع)",
+  "weightageEn": "5–7 Marks (Expected)",
+  "mcqs": 3,
+  "shortQuestions": 1,
+  "longQuestions": 1,
+  "priorityTopics": [
+   "طنز اور مزاح کا فرق و مقصد",
+   "مغرب زدگی اور جدید تعلیم پر تنقید",
+   "کلیاتِ اکبر اور اصناف",
+   "زبان و اسلوب: انگریزی آمیزش",
+   "مترادف، متضاد اور محاورہ"
+  ],
+  "priorityTopicsEn": [
+   "Difference and aim of satire and humour",
+   "Critique of westernisation and modern education",
+   "Kulliyat-e-Akbar and genres",
+   "Language and style: English mixing",
+   "Synonym, antonym and idiom"
+  ]
+ }
 }

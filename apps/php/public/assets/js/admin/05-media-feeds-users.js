@@ -20,8 +20,8 @@ function renderEbooksList() {
         el('span', { class: 'wp-muted', text: ch.titleHi || '' })
       ),
       el('div', { class: 'wp-toolbar' },
-        ch.urlEn ? el('span', { class: 'wp-badge wp-badge-ok', text: 'EN PDF' }) : null,
-        ch.urlHi ? el('span', { class: 'wp-badge wp-badge-ok', text: 'HI PDF' }) : null,
+        ch.urlEn ? el('span', { class: 'wp-badge wp-badge-ok', text: t('media_en_pdf') }) : null,
+        ch.urlHi ? el('span', { class: 'wp-badge wp-badge-ok', text: t('media_hi_pdf') }) : null,
         el('button', {
           type: 'button',
           class: 'wp-btn wp-btn-sm',
@@ -35,7 +35,7 @@ function renderEbooksList() {
             form.elements.urlHi.value = ch.urlHi || '';
             form.elements.titleEn.focus();
           },
-        }, svgIcon('edit', 'wp-svg wp-svg-xs'), 'Edit')
+        }, svgIcon('edit', 'wp-svg wp-svg-xs'), t('btn_edit'))
       )
     ));
   }
@@ -59,7 +59,7 @@ async function loadMedia() {
           )
         ),
         el('a', { class: 'wp-btn wp-btn-sm', href: f.url, target: '_blank', rel: 'noopener noreferrer' },
-          svgIcon('external', 'wp-svg wp-svg-xs'), 'Open'
+          svgIcon('external', 'wp-svg wp-svg-xs'), t('btn_open')
         )
       ));
     }
@@ -132,7 +132,7 @@ function renderNoticesList() {
         type: 'button',
         class: 'wp-btn wp-btn-sm',
         onclick: () => openNoticeModal(n),
-      }, svgIcon('edit', 'wp-svg wp-svg-xs'), 'Edit'),
+      }, svgIcon('edit', 'wp-svg wp-svg-xs'), t('btn_edit')),
       el('button', {
         type: 'button',
         class: 'wp-btn wp-btn-sm wp-btn-danger',
@@ -148,9 +148,9 @@ function renderNoticesList() {
             } catch (err) { toast(err.message, 'error'); }
           }
         ),
-      }, svgIcon('trash', 'wp-svg wp-svg-xs'), 'Delete'),
+      }, svgIcon('trash', 'wp-svg wp-svg-xs'), t('btn_delete')),
       n.url ? el('a', { class: 'wp-btn wp-btn-sm', href: n.url, target: '_blank', rel: 'noopener noreferrer' },
-        svgIcon('external', 'wp-svg wp-svg-xs'), 'Source'
+        svgIcon('external', 'wp-svg wp-svg-xs'), t('feeds_source')
       ) : null
     );
     box.appendChild(el('div', { class: 'wp-item' },
@@ -191,7 +191,7 @@ function openRoleModal(role = null) {
   form.reset();
   const keyInput = form.elements.roleKey;
   if (role) {
-    title.textContent = `Edit Role: ${role.display_name}`;
+    title.textContent = uiLang === 'hi' ? `भूमिका संपादित करें: ${role.display_name}` : `Edit Role: ${role.display_name}`;
     keyInput.value = role.role_key;
     keyInput.readOnly = true;
     form.elements.displayName.value = role.display_name;
@@ -199,7 +199,7 @@ function openRoleModal(role = null) {
       cb.checked = (role.capabilities || []).includes(cb.value);
     });
   } else {
-    title.textContent = 'Create Custom Role';
+    title.textContent = t('users_new_role');
     keyInput.readOnly = false;
     form.querySelectorAll('input[name="cap"]').forEach((cb) => { cb.checked = false; });
   }
@@ -221,7 +221,7 @@ function renderRoleFilterPills() {
       loadUsers();
     },
   });
-  bar.appendChild(makePill('', 'All Roles'));
+  bar.appendChild(makePill('', t('users_all_roles')));
   for (const r of allRoles) bar.appendChild(makePill(r.role_key, r.display_name));
 }
 
@@ -237,8 +237,8 @@ async function loadRoles() {
     const cloneSel = document.getElementById('wpCloneFrom');
     if (cloneSel) {
       clear(cloneSel);
-      cloneSel.appendChild(el('option', { value: '', text: 'Custom checkboxes below' }));
-      for (const r of allRoles) cloneSel.appendChild(el('option', { value: r.role_key, text: `Clone: ${r.display_name}` }));
+      cloneSel.appendChild(el('option', { value: '', text: t('users_clone_placeholder') }));
+      for (const r of allRoles) cloneSel.appendChild(el('option', { value: r.role_key, text: `${t('users_clone_label')} ${r.display_name}` }));
     }
 
     const createRoleSel = document.getElementById('wpCreateUserRole');
@@ -280,7 +280,7 @@ async function loadRoles() {
           type: 'button',
           class: 'wp-btn wp-btn-sm',
           onclick: () => openRoleModal(r),
-        }, svgIcon('edit', 'wp-svg wp-svg-xs'), 'Edit'));
+        }, svgIcon('edit', 'wp-svg wp-svg-xs'), t('btn_edit')));
         if (!r.is_system) {
           actions.appendChild(el('button', {
             type: 'button',
@@ -298,16 +298,16 @@ async function loadRoles() {
                 } catch (err) { toast(err.message, 'error'); }
               }
             ),
-          }, svgIcon('trash', 'wp-svg wp-svg-xs'), 'Delete'));
+          }, svgIcon('trash', 'wp-svg wp-svg-xs'), t('btn_delete')));
         }
       }
-      const capsText = (r.capabilities || []).length ? r.capabilities.join(' · ') : 'No admin access';
+      const capsText = (r.capabilities || []).length ? r.capabilities.join(' · ') : t('users_no_admin_access');
       tbody.appendChild(el('tr', {},
         el('td', {},
           el('div', { class: 'wp-user-name', text: r.display_name }),
           el('code', { class: 'wp-code wp-muted', text: r.role_key })
         ),
-        el('td', {}, el('span', { class: r.is_system ? 'wp-badge wp-badge-neutral' : 'wp-badge', text: r.is_system ? 'System' : 'Custom' })),
+        el('td', {}, el('span', { class: r.is_system ? 'wp-badge wp-badge-neutral' : 'wp-badge', text: r.is_system ? t('users_type_system') : t('users_type_custom') })),
         el('td', { class: 'wp-muted', text: capsText }),
         el('td', {}, actions)
       ));
@@ -315,10 +315,10 @@ async function loadRoles() {
     matrix.appendChild(el('div', { class: 'wp-table-wrap' },
       el('table', { class: 'wp-table' },
         el('thead', {}, el('tr', {},
-          el('th', { text: 'Role' }),
-          el('th', { text: 'Type' }),
-          el('th', { text: 'Capabilities' }),
-          el('th', { text: 'Actions' })
+          el('th', { text: t('users_table_role') }),
+          el('th', { text: t('users_table_type') }),
+          el('th', { text: t('users_table_caps') }),
+          el('th', { text: t('users_table_actions') })
         )),
         tbody
       )
@@ -334,7 +334,7 @@ async function loadRoles() {
 
 function openUserEditModal(u) {
   document.getElementById('wpModalUserId').value = String(u.id);
-  document.getElementById('wpUserModalTitle').textContent = u.name || 'Manage User';
+  document.getElementById('wpUserModalTitle').textContent = u.name || t('users_manage_user');
   document.getElementById('wpUserModalSub').textContent = u.email || '';
   const sel = document.getElementById('wpModalUserRole');
   clear(sel);
@@ -381,14 +381,14 @@ function renderUsersPage() {
       acts.appendChild(el('button', {
         type: 'button', class: 'wp-btn wp-btn-sm',
         onclick: () => openUserEditModal(u),
-      }, svgIcon('edit', 'wp-svg wp-svg-xs'), 'Manage'));
+      }, svgIcon('edit', 'wp-svg wp-svg-xs'), t('btn_manage')));
     }
     if (currentCaps.includes('manage_users')) {
       acts.appendChild(el('button', {
         type: 'button', class: 'wp-btn wp-btn-sm',
         title: 'Reset password',
         onclick: () => openPasswordModal(u),
-      }, svgIcon('key', 'wp-svg wp-svg-xs'), 'Password'));
+      }, svgIcon('key', 'wp-svg wp-svg-xs'), t('btn_password')));
       acts.appendChild(el('button', {
         type: 'button', class: 'wp-btn wp-btn-sm wp-btn-danger',
         onclick: () => askConfirm(
@@ -402,7 +402,7 @@ function renderUsersPage() {
             } catch (err) { toast(err.message, 'error'); }
           }
         ),
-      }, 'Reset'));
+      }, t('btn_reset')));
     }
 
     tbody.appendChild(el('tr', {},
@@ -410,11 +410,11 @@ function renderUsersPage() {
         el('span', { class: 'wp-avatar', text: initials }),
         el('div', {},
           el('div', { class: 'wp-user-name', text: u.name }),
-          el('div', { class: 'wp-user-sub', text: [u.student_class, u.board].filter(Boolean).join(' · ') || 'Portal user' })
+          el('div', { class: 'wp-user-sub', text: [u.student_class, u.board].filter(Boolean).join(' · ') || t('users_portal_user') })
         )
       )),
       el('td', { text: u.email }),
-      el('td', {}, el('span', { class: u.is_banned ? 'wp-badge wp-badge-danger' : 'wp-badge wp-badge-ok', text: u.is_banned ? 'Suspended' : 'Active' })),
+      el('td', {}, el('span', { class: u.is_banned ? 'wp-badge wp-badge-danger' : 'wp-badge wp-badge-ok', text: u.is_banned ? t('users_status_suspended') : t('users_status_active') })),
       el('td', {}, el('span', { class: 'wp-badge wp-badge-neutral', text: u.role })),
       el('td', {}, acts)
     ));
@@ -423,11 +423,11 @@ function renderUsersPage() {
   box.appendChild(el('div', { class: 'wp-table-wrap' },
     el('table', { class: 'wp-table' },
       el('thead', {}, el('tr', {},
-        el('th', { text: 'User' }),
-        el('th', { text: 'Email' }),
-        el('th', { text: 'Status' }),
-        el('th', { text: 'Role' }),
-        el('th', { text: 'Actions' })
+        el('th', { text: t('users_table_user') }),
+        el('th', { text: t('users_table_email') }),
+        el('th', { text: t('users_table_status') }),
+        el('th', { text: t('users_table_role') }),
+        el('th', { text: t('users_table_actions') })
       )),
       tbody
     )
@@ -462,7 +462,7 @@ function bindMediaAndUsersEvents() {
   // Media & Ebooks
   document.getElementById('mediaFileInput')?.addEventListener('change', (e) => {
     const f = e.target.files?.[0];
-    document.getElementById('mediaFileName').textContent = f ? `${f.name} (${Math.round(f.size / 1024)} KB)` : 'No file selected';
+    document.getElementById('mediaFileName').textContent = f ? `${f.name} (${Math.round(f.size / 1024)} KB)` : t('media_no_file');
   });
   document.getElementById('mediaUploadForm')?.addEventListener('submit', async (e) => {
     e.preventDefault();
@@ -473,7 +473,7 @@ function bindMediaAndUsersEvents() {
     try {
       await api('/api/admin/media/upload', { method: 'POST', body: fd });
       e.target.reset();
-      document.getElementById('mediaFileName').textContent = 'No file selected';
+      document.getElementById('mediaFileName').textContent = t('media_no_file');
       toast('Media uploaded.', 'ok');
       loadMedia();
     } catch (err) { toast(err.message, 'error'); }

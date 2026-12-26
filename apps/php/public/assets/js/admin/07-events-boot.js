@@ -75,6 +75,7 @@ document.getElementById('wpLangToggle')?.addEventListener('click', () => {
   uiLang = uiLang === 'en' ? 'hi' : 'en';
   try { localStorage.setItem('abhyas_lang', uiLang); } catch { /* ignore */ }
   applyAdminLang();
+  if (allowedTabs.length) switchTab(activeTab);
   toast(uiLang === 'hi' ? 'भाषा बदली गई: हिंदी' : 'Language switched: English', 'info');
 });
 document.querySelectorAll('[data-preview-mode]').forEach((btn) => {

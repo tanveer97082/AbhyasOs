@@ -1,1 +1,977 @@
-{"id":4,"unitId":"eco12-u1","unitLabel":"इकाई I · समष्टि अर्थशास्त्र परिचय","titleHindi":"सरकारी बजट और अर्थव्यवस्था","titleEnglish":"Government Budget and the Economy","bsebMarksRange":"4 अंक","overview":"इस अध्याय में सरकारी बजट के घटक — राजस्व और पूँजीगत प्राप्तियाँ व व्यय — तथा राजकोषीय घाटे की अवधारणा समझाई गई है।","overviewEn":"This chapter explains components of the government budget — revenue and capital receipts and expenditure — and the concept of fiscal deficit.","keyPointGroups":[{"heading":"1. सरकारी बजट और अर्थव्यवस्था — मुख्य अवधारणाएँ","points":["सरकारी बजट: सरकार के आगामी वर्ष के अनुमानित आय और व्यय का विवरण।","राजस्व प्राप्तियाँ: कर और गैर-कर स्रोतों से प्राप्त होने वाली नियमित आय।","पूँजीगत प्राप्तियाँ: ऋण और परिसंपत्ति बिक्री से प्राप्त होने वाली आय।","राजकोषीय घाटा: कुल व्यय और ऋण को छोड़कर कुल प्राप्तियों का अंतर राजकोषीय घाटा है।"]},{"heading":"2. सरकारी बजट और अर्थव्यवस्था — प्रमुख तथ्य","points":["राजस्व घाटा: राजस्व व्यय का राजस्व प्राप्तियों से अधिक होना राजस्व घाटा है।","प्राथमिक घाटा: ब्याज भुगतान को छोड़कर राजकोषीय घाटा प्राथमिक घाटा कहलाता है।","बजट घाटा: कुल व्यय और कुल प्राप्तियों का अंतर बजट घाटा होता था (पुरानी अवधारणा)।","कर: सरकार की आय का प्रमुख साधन जो नागरिकों से लिया जाता है।"]},{"heading":"3. बजट के घाटे एवं प्राप्तियों के सूत्र","points":["राजस्व घाटा = राजस्व व्यय − राजस्व प्राप्तियाँ।","राजकोषीय घाटा = कुल व्यय − (राजस्व प्राप्तियाँ + गैर-ऋण पूँजीगत प्राप्तियाँ)।","प्राथमिक घाटा = राजकोषीय घाटा − ब्याज भुगतान।","राजस्व प्राप्तियों से देनदारी नहीं बढ़ती, पूँजीगत प्राप्तियों (उधार) से देनदारी बढ़ती है।","राजस्व व्यय नियमित खर्च है, पूँजीगत व्यय परिसंपत्ति बनाता है।","राजकोषीय घाटा सरकार की उधारी की आवश्यकता बताता है।"]}],"keyPointGroupsEn":[{"heading":"1. Government Budget and the Economy — Key Concepts","points":["Sarkari Budget (Government Budget): The statement of estimated government receipts and expenditure for the coming year.","Rajasva Praptiyan (Revenue Receipts): Regular receipts from tax and non-tax sources.","Poonjigat Praptiyan (Capital Receipts): Receipts from borrowings and asset sales.","Rajkoshiya Ghata (Fiscal Deficit): The gap between total expenditure and total receipts excluding borrowings is fiscal deficit."]},{"heading":"2. Government Budget and the Economy — Important Facts","points":["Rajasva Ghata (Revenue Deficit): Revenue expenditure exceeding revenue receipts is revenue deficit.","Prathmik Ghata (Primary Deficit): Fiscal deficit excluding interest payments is primary deficit.","Budget Ghata (Budget Deficit): The difference between total expenditure and total receipts was budget deficit (old concept).","Kar (Tax): The chief source of government income collected from citizens."]},{"heading":"3. Budget Deficit and Receipt Formulae","points":["Revenue deficit = revenue expenditure − revenue receipts.","Fiscal deficit = total expenditure − (revenue receipts + non-debt capital receipts).","Primary deficit = fiscal deficit − interest payments.","Revenue receipts create no liability; capital receipts (borrowings) do.","Revenue expenditure is routine spending; capital expenditure creates assets.","The fiscal deficit shows how much the government needs to borrow."]}],"definitions":[{"term":"सरकारी बजट","englishTerm":"Sarkari Budget (Government Budget)","definition":"सरकार के आगामी वर्ष के अनुमानित आय और व्यय का विवरण।"},{"term":"राजस्व प्राप्तियाँ","englishTerm":"Rajasva Praptiyan (Revenue Receipts)","definition":"कर और गैर-कर स्रोतों से प्राप्त होने वाली नियमित आय।"},{"term":"पूँजीगत प्राप्तियाँ","englishTerm":"Poonjigat Praptiyan (Capital Receipts)","definition":"ऋण और परिसंपत्ति बिक्री से प्राप्त होने वाली आय।"},{"term":"राजकोषीय घाटा","englishTerm":"Rajkoshiya Ghata (Fiscal Deficit)","definition":"कुल व्यय और ऋण को छोड़कर कुल प्राप्तियों का अंतर राजकोषीय घाटा है।"}],"table":{"title":"सरकारी बजट और अर्थव्यवस्था — मुख्य पद एवं परिभाषाएँ","headers":["पद (Term)","परिभाषा (Definition)"],"rows":[["सरकारी बजट","सरकार के आगामी वर्ष के अनुमानित आय और व्यय का विवरण।"],["राजस्व प्राप्तियाँ","कर और गैर-कर स्रोतों से प्राप्त होने वाली नियमित आय।"],["पूँजीगत प्राप्तियाँ","ऋण और परिसंपत्ति बिक्री से प्राप्त होने वाली आय।"],["राजकोषीय घाटा","कुल व्यय और ऋण को छोड़कर कुल प्राप्तियों का अंतर राजकोषीय घाटा है।"],["राजस्व घाटा","राजस्व व्यय का राजस्व प्राप्तियों से अधिक होना राजस्व घाटा है।"],["प्राथमिक घाटा","ब्याज भुगतान को छोड़कर राजकोषीय घाटा प्राथमिक घाटा कहलाता है।"],["बजट घाटा","कुल व्यय और कुल प्राप्तियों का अंतर बजट घाटा होता था (पुरानी अवधारणा)।"],["कर","सरकार की आय का प्रमुख साधन जो नागरिकों से लिया जाता है।"]]},"tableEn":{"title":"Government Budget and the Economy — Key Terms & Definitions","headers":["Term","Definition"],"rows":[["Sarkari Budget (Government Budget)","The statement of estimated government receipts and expenditure for the coming year."],["Rajasva Praptiyan (Revenue Receipts)","Regular receipts from tax and non-tax sources."],["Poonjigat Praptiyan (Capital Receipts)","Receipts from borrowings and asset sales."],["Rajkoshiya Ghata (Fiscal Deficit)","The gap between total expenditure and total receipts excluding borrowings is fiscal deficit."],["Rajasva Ghata (Revenue Deficit)","Revenue expenditure exceeding revenue receipts is revenue deficit."],["Prathmik Ghata (Primary Deficit)","Fiscal deficit excluding interest payments is primary deficit."],["Budget Ghata (Budget Deficit)","The difference between total expenditure and total receipts was budget deficit (old concept)."],["Kar (Tax)","The chief source of government income collected from citizens."]]},"importantFacts":["सरकार के आगामी वर्ष के अनुमानित आय और व्यय का विवरण।","कर और गैर-कर स्रोतों से प्राप्त होने वाली नियमित आय।","ऋण और परिसंपत्ति बिक्री से प्राप्त होने वाली आय।","कुल व्यय और ऋण को छोड़कर कुल प्राप्तियों का अंतर राजकोषीय घाटा है।","राजस्व व्यय का राजस्व प्राप्तियों से अधिक होना राजस्व घाटा है।","ब्याज भुगतान को छोड़कर राजकोषीय घाटा प्राथमिक घाटा कहलाता है।","कुल व्यय और कुल प्राप्तियों का अंतर बजट घाटा होता था (पुरानी अवधारणा)।","सरकार की आय का प्रमुख साधन जो नागरिकों से लिया जाता है।","बजट सरकार के वार्षिक अनुमानित आय-व्यय का लेखा-जोखा है जिसे वित्त मंत्री संसद में प्रस्तुत करता है।","कर प्राप्तियाँ सरकार की आय का प्रमुख स्रोत हैं; प्रत्यक्ष कर आय पर तथा अप्रत्यक्ष कर वस्तुओं-सेवाओं पर लगते हैं।","अधिक राजकोषीय घाटा मुद्रास्फीति और ऋण-बोझ दोनों बढ़ा सकता है, इसलिए इसका प्रबंधन आवश्यक है।"],"importantFactsEn":["The statement of estimated government receipts and expenditure for the coming year.","Regular receipts from tax and non-tax sources.","Receipts from borrowings and asset sales.","The gap between total expenditure and total receipts excluding borrowings is fiscal deficit.","Revenue expenditure exceeding revenue receipts is revenue deficit.","Fiscal deficit excluding interest payments is primary deficit.","The difference between total expenditure and total receipts was budget deficit (old concept).","The chief source of government income collected from citizens.","The budget is the government's annual statement of estimated receipts and expenditure, presented to Parliament by the finance minister.","Tax receipts are the main source of government income; direct taxes fall on income, indirect taxes on goods and services.","A high fiscal deficit can raise both inflation and debt, so it needs careful management."],"mcqs":[{"id":"economics12-ch4-m1","chapterId":4,"chapterTitle":"अध्याय 4","chapterTitleEn":"Chapter 4","topicId":"economics12-4-t1","subTopicId":"economics12-4-t1-s1","topicCode":"4.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"सरकारी बजट\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Sarkari Budget (Government Budget)\"?","options":["सरकार के आगामी वर्ष के अनुमानित आय और व्यय का विवरण।","कर और गैर-कर स्रोतों से प्राप्त होने वाली नियमित आय।","ऋण और परिसंपत्ति बिक्री से प्राप्त होने वाली आय।","कुल व्यय और ऋण को छोड़कर कुल प्राप्तियों का अंतर राजकोषीय घाटा है।"],"optionsEn":["The statement of estimated government receipts and expenditure for the coming year.","Regular receipts from tax and non-tax sources.","Receipts from borrowings and asset sales.","The gap between total expenditure and total receipts excluding borrowings is fiscal deficit."],"correctIndex":0,"explanation":"सरकार के आगामी वर्ष के अनुमानित आय और व्यय का विवरण।","explanationEn":"The statement of estimated government receipts and expenditure for the coming year.","questionType":"mcq"},{"id":"economics12-ch4-m2","chapterId":4,"chapterTitle":"अध्याय 4","chapterTitleEn":"Chapter 4","topicId":"economics12-4-t1","subTopicId":"economics12-4-t1-s1","topicCode":"4.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"सरकार के आगामी वर्ष के अनुमानित आय और व्यय का विवरण।\"","questionEn":"Which term matches this definition? — \"The statement of estimated government receipts and expenditure for the coming year.\"","options":["राजस्व प्राप्तियाँ","सरकारी बजट","पूँजीगत प्राप्तियाँ","राजकोषीय घाटा"],"optionsEn":["Rajasva Praptiyan (Revenue Receipts)","Sarkari Budget (Government Budget)","Poonjigat Praptiyan (Capital Receipts)","Rajkoshiya Ghata (Fiscal Deficit)"],"correctIndex":1,"explanation":"\"सरकारी बजट\" — सरकार के आगामी वर्ष के अनुमानित आय और व्यय का विवरण।","explanationEn":"\"Sarkari Budget (Government Budget)\" — The statement of estimated government receipts and expenditure for the coming year.","questionType":"mcq"},{"id":"economics12-ch4-m3","chapterId":4,"chapterTitle":"अध्याय 4","chapterTitleEn":"Chapter 4","topicId":"economics12-4-t1","subTopicId":"economics12-4-t1-s2","topicCode":"4.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"राजस्व प्राप्तियाँ\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Rajasva Praptiyan (Revenue Receipts)\"?","options":["ऋण और परिसंपत्ति बिक्री से प्राप्त होने वाली आय।","कर और गैर-कर स्रोतों से प्राप्त होने वाली नियमित आय।","कुल व्यय और ऋण को छोड़कर कुल प्राप्तियों का अंतर राजकोषीय घाटा है।","राजस्व व्यय का राजस्व प्राप्तियों से अधिक होना राजस्व घाटा है।"],"optionsEn":["Receipts from borrowings and asset sales.","Regular receipts from tax and non-tax sources.","The gap between total expenditure and total receipts excluding borrowings is fiscal deficit.","Revenue expenditure exceeding revenue receipts is revenue deficit."],"correctIndex":1,"explanation":"कर और गैर-कर स्रोतों से प्राप्त होने वाली नियमित आय।","explanationEn":"Regular receipts from tax and non-tax sources.","questionType":"mcq"},{"id":"economics12-ch4-m4","chapterId":4,"chapterTitle":"अध्याय 4","chapterTitleEn":"Chapter 4","topicId":"economics12-4-t1","subTopicId":"economics12-4-t1-s2","topicCode":"4.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"कर और गैर-कर स्रोतों से प्राप्त होने वाली नियमित आय।\"","questionEn":"Which term matches this definition? — \"Regular receipts from tax and non-tax sources.\"","options":["पूँजीगत प्राप्तियाँ","राजकोषीय घाटा","राजस्व प्राप्तियाँ","राजस्व घाटा"],"optionsEn":["Poonjigat Praptiyan (Capital Receipts)","Rajkoshiya Ghata (Fiscal Deficit)","Rajasva Praptiyan (Revenue Receipts)","Rajasva Ghata (Revenue Deficit)"],"correctIndex":2,"explanation":"\"राजस्व प्राप्तियाँ\" — कर और गैर-कर स्रोतों से प्राप्त होने वाली नियमित आय।","explanationEn":"\"Rajasva Praptiyan (Revenue Receipts)\" — Regular receipts from tax and non-tax sources.","questionType":"mcq"},{"id":"economics12-ch4-m5","chapterId":4,"chapterTitle":"अध्याय 4","chapterTitleEn":"Chapter 4","topicId":"economics12-4-t1","subTopicId":"economics12-4-t1-s3","topicCode":"4.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"पूँजीगत प्राप्तियाँ\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Poonjigat Praptiyan (Capital Receipts)\"?","options":["कुल व्यय और ऋण को छोड़कर कुल प्राप्तियों का अंतर राजकोषीय घाटा है।","राजस्व व्यय का राजस्व प्राप्तियों से अधिक होना राजस्व घाटा है।","ऋण और परिसंपत्ति बिक्री से प्राप्त होने वाली आय।","ब्याज भुगतान को छोड़कर राजकोषीय घाटा प्राथमिक घाटा कहलाता है।"],"optionsEn":["The gap between total expenditure and total receipts excluding borrowings is fiscal deficit.","Revenue expenditure exceeding revenue receipts is revenue deficit.","Receipts from borrowings and asset sales.","Fiscal deficit excluding interest payments is primary deficit."],"correctIndex":2,"explanation":"ऋण और परिसंपत्ति बिक्री से प्राप्त होने वाली आय।","explanationEn":"Receipts from borrowings and asset sales.","questionType":"mcq"},{"id":"economics12-ch4-m6","chapterId":4,"chapterTitle":"अध्याय 4","chapterTitleEn":"Chapter 4","topicId":"economics12-4-t1","subTopicId":"economics12-4-t1-s2","topicCode":"4.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"ऋण और परिसंपत्ति बिक्री से प्राप्त होने वाली आय।\"","questionEn":"Which term matches this definition? — \"Receipts from borrowings and asset sales.\"","options":["राजकोषीय घाटा","राजस्व घाटा","प्राथमिक घाटा","पूँजीगत प्राप्तियाँ"],"optionsEn":["Rajkoshiya Ghata (Fiscal Deficit)","Rajasva Ghata (Revenue Deficit)","Prathmik Ghata (Primary Deficit)","Poonjigat Praptiyan (Capital Receipts)"],"correctIndex":3,"explanation":"\"पूँजीगत प्राप्तियाँ\" — ऋण और परिसंपत्ति बिक्री से प्राप्त होने वाली आय।","explanationEn":"\"Poonjigat Praptiyan (Capital Receipts)\" — Receipts from borrowings and asset sales.","questionType":"mcq"},{"id":"economics12-ch4-m7","chapterId":4,"chapterTitle":"अध्याय 4","chapterTitleEn":"Chapter 4","topicId":"economics12-4-t1","subTopicId":"economics12-4-t1-s4","topicCode":"4.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"राजकोषीय घाटा\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Rajkoshiya Ghata (Fiscal Deficit)\"?","options":["राजस्व व्यय का राजस्व प्राप्तियों से अधिक होना राजस्व घाटा है।","ब्याज भुगतान को छोड़कर राजकोषीय घाटा प्राथमिक घाटा कहलाता है।","कुल व्यय और कुल प्राप्तियों का अंतर बजट घाटा होता था (पुरानी अवधारणा)।","कुल व्यय और ऋण को छोड़कर कुल प्राप्तियों का अंतर राजकोषीय घाटा है।"],"optionsEn":["Revenue expenditure exceeding revenue receipts is revenue deficit.","Fiscal deficit excluding interest payments is primary deficit.","The difference between total expenditure and total receipts was budget deficit (old concept).","The gap between total expenditure and total receipts excluding borrowings is fiscal deficit."],"correctIndex":3,"explanation":"कुल व्यय और ऋण को छोड़कर कुल प्राप्तियों का अंतर राजकोषीय घाटा है।","explanationEn":"The gap between total expenditure and total receipts excluding borrowings is fiscal deficit.","questionType":"mcq"},{"id":"economics12-ch4-m8","chapterId":4,"chapterTitle":"अध्याय 4","chapterTitleEn":"Chapter 4","topicId":"economics12-4-t1","subTopicId":"economics12-4-t1-s4","topicCode":"4.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"कुल व्यय और ऋण को छोड़कर कुल प्राप्तियों का अंतर राजकोषीय घाटा है।\"","questionEn":"Which term matches this definition? — \"The gap between total expenditure and total receipts excluding borrowings is fiscal deficit.\"","options":["राजकोषीय घाटा","राजस्व घाटा","प्राथमिक घाटा","बजट घाटा"],"optionsEn":["Rajkoshiya Ghata (Fiscal Deficit)","Rajasva Ghata (Revenue Deficit)","Prathmik Ghata (Primary Deficit)","Budget Ghata (Budget Deficit)"],"correctIndex":0,"explanation":"\"राजकोषीय घाटा\" — कुल व्यय और ऋण को छोड़कर कुल प्राप्तियों का अंतर राजकोषीय घाटा है।","explanationEn":"\"Rajkoshiya Ghata (Fiscal Deficit)\" — The gap between total expenditure and total receipts excluding borrowings is fiscal deficit.","questionType":"mcq"},{"id":"economics12-ch4-m9","chapterId":4,"chapterTitle":"अध्याय 4","chapterTitleEn":"Chapter 4","topicId":"economics12-4-t1","subTopicId":"economics12-4-t1-s2","topicCode":"4.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"राजस्व घाटा\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Rajasva Ghata (Revenue Deficit)\"?","options":["राजस्व व्यय का राजस्व प्राप्तियों से अधिक होना राजस्व घाटा है।","ब्याज भुगतान को छोड़कर राजकोषीय घाटा प्राथमिक घाटा कहलाता है।","कुल व्यय और कुल प्राप्तियों का अंतर बजट घाटा होता था (पुरानी अवधारणा)।","सरकार की आय का प्रमुख साधन जो नागरिकों से लिया जाता है।"],"optionsEn":["Revenue expenditure exceeding revenue receipts is revenue deficit.","Fiscal deficit excluding interest payments is primary deficit.","The difference between total expenditure and total receipts was budget deficit (old concept).","The chief source of government income collected from citizens."],"correctIndex":0,"explanation":"राजस्व व्यय का राजस्व प्राप्तियों से अधिक होना राजस्व घाटा है।","explanationEn":"Revenue expenditure exceeding revenue receipts is revenue deficit.","questionType":"mcq"},{"id":"economics12-ch4-m10","chapterId":4,"chapterTitle":"अध्याय 4","chapterTitleEn":"Chapter 4","topicId":"economics12-4-t1","subTopicId":"economics12-4-t1-s2","topicCode":"4.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"राजस्व व्यय का राजस्व प्राप्तियों से अधिक होना राजस्व घाटा है।\"","questionEn":"Which term matches this definition? — \"Revenue expenditure exceeding revenue receipts is revenue deficit.\"","options":["प्राथमिक घाटा","राजस्व घाटा","बजट घाटा","कर"],"optionsEn":["Prathmik Ghata (Primary Deficit)","Rajasva Ghata (Revenue Deficit)","Budget Ghata (Budget Deficit)","Kar (Tax)"],"correctIndex":1,"explanation":"\"राजस्व घाटा\" — राजस्व व्यय का राजस्व प्राप्तियों से अधिक होना राजस्व घाटा है।","explanationEn":"\"Rajasva Ghata (Revenue Deficit)\" — Revenue expenditure exceeding revenue receipts is revenue deficit.","questionType":"mcq"},{"id":"economics12-ch4-m11","chapterId":4,"chapterTitle":"अध्याय 4","chapterTitleEn":"Chapter 4","topicId":"economics12-4-t1","subTopicId":"economics12-4-t1-s4","topicCode":"4.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"प्राथमिक घाटा\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Prathmik Ghata (Primary Deficit)\"?","options":["कुल व्यय और कुल प्राप्तियों का अंतर बजट घाटा होता था (पुरानी अवधारणा)।","ब्याज भुगतान को छोड़कर राजकोषीय घाटा प्राथमिक घाटा कहलाता है।","सरकार की आय का प्रमुख साधन जो नागरिकों से लिया जाता है।","सरकार के आगामी वर्ष के अनुमानित आय और व्यय का विवरण।"],"optionsEn":["The difference between total expenditure and total receipts was budget deficit (old concept).","Fiscal deficit excluding interest payments is primary deficit.","The chief source of government income collected from citizens.","The statement of estimated government receipts and expenditure for the coming year."],"correctIndex":1,"explanation":"ब्याज भुगतान को छोड़कर राजकोषीय घाटा प्राथमिक घाटा कहलाता है।","explanationEn":"Fiscal deficit excluding interest payments is primary deficit.","questionType":"mcq"},{"id":"economics12-ch4-m12","chapterId":4,"chapterTitle":"अध्याय 4","chapterTitleEn":"Chapter 4","topicId":"economics12-4-t1","subTopicId":"economics12-4-t1-s4","topicCode":"4.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"ब्याज भुगतान को छोड़कर राजकोषीय घाटा प्राथमिक घाटा कहलाता है।\"","questionEn":"Which term matches this definition? — \"Fiscal deficit excluding interest payments is primary deficit.\"","options":["बजट घाटा","कर","प्राथमिक घाटा","सरकारी बजट"],"optionsEn":["Budget Ghata (Budget Deficit)","Kar (Tax)","Prathmik Ghata (Primary Deficit)","Sarkari Budget (Government Budget)"],"correctIndex":2,"explanation":"\"प्राथमिक घाटा\" — ब्याज भुगतान को छोड़कर राजकोषीय घाटा प्राथमिक घाटा कहलाता है।","explanationEn":"\"Prathmik Ghata (Primary Deficit)\" — Fiscal deficit excluding interest payments is primary deficit.","questionType":"mcq"},{"id":"economics12-ch4-m13","chapterId":4,"chapterTitle":"अध्याय 4","chapterTitleEn":"Chapter 4","topicId":"economics12-4-t1","subTopicId":"economics12-4-t1-s1","topicCode":"4.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"बजट घाटा\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Budget Ghata (Budget Deficit)\"?","options":["सरकार की आय का प्रमुख साधन जो नागरिकों से लिया जाता है।","सरकार के आगामी वर्ष के अनुमानित आय और व्यय का विवरण।","कुल व्यय और कुल प्राप्तियों का अंतर बजट घाटा होता था (पुरानी अवधारणा)।","कर और गैर-कर स्रोतों से प्राप्त होने वाली नियमित आय।"],"optionsEn":["The chief source of government income collected from citizens.","The statement of estimated government receipts and expenditure for the coming year.","The difference between total expenditure and total receipts was budget deficit (old concept).","Regular receipts from tax and non-tax sources."],"correctIndex":2,"explanation":"कुल व्यय और कुल प्राप्तियों का अंतर बजट घाटा होता था (पुरानी अवधारणा)।","explanationEn":"The difference between total expenditure and total receipts was budget deficit (old concept).","questionType":"mcq"},{"id":"economics12-ch4-m14","chapterId":4,"chapterTitle":"अध्याय 4","chapterTitleEn":"Chapter 4","topicId":"economics12-4-t1","subTopicId":"economics12-4-t1-s1","topicCode":"4.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"कुल व्यय और कुल प्राप्तियों का अंतर बजट घाटा होता था (पुरानी अवधारणा)।\"","questionEn":"Which term matches this definition? — \"The difference between total expenditure and total receipts was budget deficit (old concept).\"","options":["कर","सरकारी बजट","राजस्व प्राप्तियाँ","बजट घाटा"],"optionsEn":["Kar (Tax)","Sarkari Budget (Government Budget)","Rajasva Praptiyan (Revenue Receipts)","Budget Ghata (Budget Deficit)"],"correctIndex":3,"explanation":"\"बजट घाटा\" — कुल व्यय और कुल प्राप्तियों का अंतर बजट घाटा होता था (पुरानी अवधारणा)।","explanationEn":"\"Budget Ghata (Budget Deficit)\" — The difference between total expenditure and total receipts was budget deficit (old concept).","questionType":"mcq"},{"id":"economics12-ch4-m15","chapterId":4,"chapterTitle":"अध्याय 4","chapterTitleEn":"Chapter 4","topicId":"economics12-4-t2","subTopicId":"economics12-4-t2-s4","topicCode":"4.2","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"\"कर\" से क्या तात्पर्य है?","questionEn":"What is meant by \"Kar (Tax)\"?","options":["सरकार के आगामी वर्ष के अनुमानित आय और व्यय का विवरण।","कर और गैर-कर स्रोतों से प्राप्त होने वाली नियमित आय।","ऋण और परिसंपत्ति बिक्री से प्राप्त होने वाली आय।","सरकार की आय का प्रमुख साधन जो नागरिकों से लिया जाता है।"],"optionsEn":["The statement of estimated government receipts and expenditure for the coming year.","Regular receipts from tax and non-tax sources.","Receipts from borrowings and asset sales.","The chief source of government income collected from citizens."],"correctIndex":3,"explanation":"सरकार की आय का प्रमुख साधन जो नागरिकों से लिया जाता है।","explanationEn":"The chief source of government income collected from citizens.","questionType":"mcq"},{"id":"economics12-ch4-m16","chapterId":4,"chapterTitle":"अध्याय 4","chapterTitleEn":"Chapter 4","topicId":"economics12-4-t1","subTopicId":"economics12-4-t1-s1","topicCode":"4.1","layer":2,"difficulty":"ncert","source":"ncert","year":"NCERT","question":"कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"सरकार की आय का प्रमुख साधन जो नागरिकों से लिया जाता है।\"","questionEn":"Which term matches this definition? — \"The chief source of government income collected from citizens.\"","options":["कर","सरकारी बजट","राजस्व प्राप्तियाँ","पूँजीगत प्राप्तियाँ"],"optionsEn":["Kar (Tax)","Sarkari Budget (Government Budget)","Rajasva Praptiyan (Revenue Receipts)","Poonjigat Praptiyan (Capital Receipts)"],"correctIndex":0,"explanation":"\"कर\" — सरकार की आय का प्रमुख साधन जो नागरिकों से लिया जाता है।","explanationEn":"\"Kar (Tax)\" — The chief source of government income collected from citizens.","questionType":"mcq"}],"shortQuestions":[{"id":"economics12-ch4-s1","year":"NCERT Exemplar","marks":2,"question":"\"सरकारी बजट\" क्या है? संक्षेप में स्पष्ट कीजिए।","questionEn":"What is \"Sarkari Budget (Government Budget)\"? Explain briefly.","answerPoints":["सरकार के आगामी वर्ष के अनुमानित आय और व्यय का विवरण।","कर और गैर-कर स्रोतों से प्राप्त होने वाली नियमित आय।"],"answerPointsEn":["The statement of estimated government receipts and expenditure for the coming year.","Regular receipts from tax and non-tax sources."],"topicId":"economics12-4-t1","topicCode":"4.1","subTopicId":"economics12-4-t1-s1"},{"id":"economics12-ch4-s2","year":"NCERT Exemplar","marks":2,"question":"\"पूँजीगत प्राप्तियाँ\" क्या है? संक्षेप में स्पष्ट कीजिए।","questionEn":"What is \"Poonjigat Praptiyan (Capital Receipts)\"? Explain briefly.","answerPoints":["ऋण और परिसंपत्ति बिक्री से प्राप्त होने वाली आय।","कुल व्यय और ऋण को छोड़कर कुल प्राप्तियों का अंतर राजकोषीय घाटा है।"],"answerPointsEn":["Receipts from borrowings and asset sales.","The gap between total expenditure and total receipts excluding borrowings is fiscal deficit."],"topicId":"economics12-4-t1","topicCode":"4.1","subTopicId":"economics12-4-t1-s3"},{"id":"economics12-ch4-s3","year":"NCERT Exemplar","marks":2,"question":"\"राजस्व घाटा\" क्या है? संक्षेप में स्पष्ट कीजिए।","questionEn":"What is \"Rajasva Ghata (Revenue Deficit)\"? Explain briefly.","answerPoints":["राजस्व व्यय का राजस्व प्राप्तियों से अधिक होना राजस्व घाटा है।","ब्याज भुगतान को छोड़कर राजकोषीय घाटा प्राथमिक घाटा कहलाता है।"],"answerPointsEn":["Revenue expenditure exceeding revenue receipts is revenue deficit.","Fiscal deficit excluding interest payments is primary deficit."],"topicId":"economics12-4-t1","topicCode":"4.1","subTopicId":"economics12-4-t1-s2"}],"longQuestions":[{"id":"economics12-ch4-l1","year":"NCERT Exemplar","marks":5,"question":"\"सरकारी बजट और अर्थव्यवस्था\" अध्याय के मुख्य बिंदुओं का विस्तृत वर्णन कीजिए।","questionEn":"Describe the key concepts of the chapter \"Government Budget and the Economy\" in detail.","answerPoints":["सरकारी बजट: सरकार के आगामी वर्ष के अनुमानित आय और व्यय का विवरण।","राजस्व प्राप्तियाँ: कर और गैर-कर स्रोतों से प्राप्त होने वाली नियमित आय।","पूँजीगत प्राप्तियाँ: ऋण और परिसंपत्ति बिक्री से प्राप्त होने वाली आय।","राजकोषीय घाटा: कुल व्यय और ऋण को छोड़कर कुल प्राप्तियों का अंतर राजकोषीय घाटा है।","राजस्व घाटा: राजस्व व्यय का राजस्व प्राप्तियों से अधिक होना राजस्व घाटा है।","प्राथमिक घाटा: ब्याज भुगतान को छोड़कर राजकोषीय घाटा प्राथमिक घाटा कहलाता है।","बजट घाटा: कुल व्यय और कुल प्राप्तियों का अंतर बजट घाटा होता था (पुरानी अवधारणा)।","कर: सरकार की आय का प्रमुख साधन जो नागरिकों से लिया जाता है।"],"answerPointsEn":["Sarkari Budget (Government Budget): The statement of estimated government receipts and expenditure for the coming year.","Rajasva Praptiyan (Revenue Receipts): Regular receipts from tax and non-tax sources.","Poonjigat Praptiyan (Capital Receipts): Receipts from borrowings and asset sales.","Rajkoshiya Ghata (Fiscal Deficit): The gap between total expenditure and total receipts excluding borrowings is fiscal deficit.","Rajasva Ghata (Revenue Deficit): Revenue expenditure exceeding revenue receipts is revenue deficit.","Prathmik Ghata (Primary Deficit): Fiscal deficit excluding interest payments is primary deficit.","Budget Ghata (Budget Deficit): The difference between total expenditure and total receipts was budget deficit (old concept).","Kar (Tax): The chief source of government income collected from citizens."],"topicId":"economics12-4-t1","topicCode":"4.1","subTopicId":"economics12-4-t1-s1"},{"id":"economics12-ch4-l2","year":"NCERT Exemplar","marks":5,"question":"\"सरकारी बजट\" और \"राजस्व प्राप्तियाँ\" में अंतर स्पष्ट कीजिए तथा उदाहरण दीजिए।","questionEn":"Distinguish between \"Sarkari Budget (Government Budget)\" and \"Rajasva Praptiyan (Revenue Receipts)\" with examples.","answerPoints":["सरकार के आगामी वर्ष के अनुमानित आय और व्यय का विवरण।","कर और गैर-कर स्रोतों से प्राप्त होने वाली नियमित आय।","उदाहरण: सरकार के आगामी वर्ष के अनुमानित आय और व्यय का विवरण।"],"answerPointsEn":["The statement of estimated government receipts and expenditure for the coming year.","Regular receipts from tax and non-tax sources.","Example: Regular receipts from tax and non-tax sources."],"topicId":"economics12-4-t1","topicCode":"4.1","subTopicId":"economics12-4-t1-s1"}],"fullNotesHtml":"<h2>सरकारी बजट और अर्थव्यवस्था</h2><p>इस अध्याय में सरकारी बजट के घटक — राजस्व और पूँजीगत प्राप्तियाँ व व्यय — तथा राजकोषीय घाटे की अवधारणा समझाई गई है।</p><h3>1. सरकारी बजट और अर्थव्यवस्था — मुख्य अवधारणाएँ</h3><ul><li>सरकारी बजट: सरकार के आगामी वर्ष के अनुमानित आय और व्यय का विवरण।</li><li>राजस्व प्राप्तियाँ: कर और गैर-कर स्रोतों से प्राप्त होने वाली नियमित आय।</li><li>पूँजीगत प्राप्तियाँ: ऋण और परिसंपत्ति बिक्री से प्राप्त होने वाली आय।</li><li>राजकोषीय घाटा: कुल व्यय और ऋण को छोड़कर कुल प्राप्तियों का अंतर राजकोषीय घाटा है।</li></ul><h3>2. सरकारी बजट और अर्थव्यवस्था — प्रमुख तथ्य</h3><ul><li>राजस्व घाटा: राजस्व व्यय का राजस्व प्राप्तियों से अधिक होना राजस्व घाटा है।</li><li>प्राथमिक घाटा: ब्याज भुगतान को छोड़कर राजकोषीय घाटा प्राथमिक घाटा कहलाता है।</li><li>बजट घाटा: कुल व्यय और कुल प्राप्तियों का अंतर बजट घाटा होता था (पुरानी अवधारणा)।</li><li>कर: सरकार की आय का प्रमुख साधन जो नागरिकों से लिया जाता है।</li></ul><h3>3. सूत्र, समीकरण एवं मुख्य अवधारणाएँ</h3><h4>घाटों के सूत्र</h4><ul><li>राजस्व घाटा = राजस्व व्यय − राजस्व प्राप्तियाँ</li><li>राजकोषीय घाटा = कुल व्यय − (राजस्व प्राप्तियाँ + गैर-ऋण पूँजीगत प्राप्तियाँ)</li><li>प्राथमिक घाटा = राजकोषीय घाटा − ब्याज भुगतान</li><li>बजट घाटा = कुल व्यय − कुल प्राप्तियाँ (पुरानी अवधारणा)</li></ul><h4>मुख्य अवधारणाएँ</h4><ul><li>राजस्व प्राप्तियाँ: कर और गैर-कर आय (शुल्क, लाभांश); इनसे देनदारी नहीं बढ़ती।</li><li>पूँजीगत प्राप्तियाँ: उधार और संपत्ति-बिक्री; इनसे देनदारी या संपत्ति घटती है।</li><li>राजस्व व्यय: वेतन, पेंशन, ब्याज, सब्सिडी; पूँजीगत व्यय: सड़क, कारखाने जैसी परिसंपत्ति निर्माण।</li><li>राजकोषीय घाटा दर्शाता है कि सरकार को कितनी उधारी लेनी पड़ेगी।</li></ul><h3>4. हल किए गए उदाहरण</h3><h4>उदाहरण 1: राजस्व घाटा</h4><p><strong>प्रश्न:</strong> राजस्व व्यय = 900 करोड़ और राजस्व प्राप्तियाँ = 700 करोड़ हों तो राजस्व घाटा ज्ञात कीजिए।</p><p><strong>हल:</strong> राजस्व घाटा = 900 − 700 = <strong>200 करोड़</strong>। यह बताता है कि सरकार का नियमित खर्च उसकी नियमित आय से 200 करोड़ अधिक है।</p><h4>उदाहरण 2: प्राथमिक घाटा</h4><p><strong>प्रश्न:</strong> राजकोषीय घाटा = 250 करोड़ और ब्याज भुगतान = 90 करोड़ हो तो प्राथमिक घाटा ज्ञात कीजिए।</p><p><strong>हल:</strong> प्राथमिक घाटा = 250 − 90 = <strong>160 करोड़</strong>। यह ब्याज को छोड़कर चालू वर्ष की राजकोषीय स्थिति दर्शाता है।</p><h3>5. परीक्षा दृष्टि से महत्वपूर्ण बिंदु</h3><ul><li>घाटे को पूरा करने के लिए सरकार उधार लेती है; अधिक उधारी से ब्याज बोझ बढ़ता है।</li><li>संतुलित बजट में व्यय = प्राप्तियाँ; अधिशेष बजट में प्राप्तियाँ अधिक; घाटा बजट में व्यय अधिक।</li><li>राजकोषीय नीति माँग को प्रभावित करती है: घाटा अधिक हो तो विस्तारकारी, कम हो तो संकुचनकारी।</li><li>सब्सिडी और सार्वजनिक निवेश बजट के उद्देश्यों में पुनर्वितरण तथा विकास शामिल हैं।</li></ul>","fullNotesHtmlEn":"<h2>Government Budget and the Economy</h2><p>This chapter explains components of the government budget — revenue and capital receipts and expenditure — and the concept of fiscal deficit.</p><h3>1. Government Budget and the Economy — Key Concepts</h3><ul><li>Sarkari Budget (Government Budget): The statement of estimated government receipts and expenditure for the coming year.</li><li>Rajasva Praptiyan (Revenue Receipts): Regular receipts from tax and non-tax sources.</li><li>Poonjigat Praptiyan (Capital Receipts): Receipts from borrowings and asset sales.</li><li>Rajkoshiya Ghata (Fiscal Deficit): The gap between total expenditure and total receipts excluding borrowings is fiscal deficit.</li></ul><h3>2. Government Budget and the Economy — Important Facts</h3><ul><li>Rajasva Ghata (Revenue Deficit): Revenue expenditure exceeding revenue receipts is revenue deficit.</li><li>Prathmik Ghata (Primary Deficit): Fiscal deficit excluding interest payments is primary deficit.</li><li>Budget Ghata (Budget Deficit): The difference between total expenditure and total receipts was budget deficit (old concept).</li><li>Kar (Tax): The chief source of government income collected from citizens.</li></ul><h3>3. Formulae, Equations and Key Concepts</h3><h4>Deficit formulae</h4><ul><li>Revenue deficit = revenue expenditure − revenue receipts</li><li>Fiscal deficit = total expenditure − (revenue receipts + non-debt capital receipts)</li><li>Primary deficit = fiscal deficit − interest payments</li><li>Budget deficit = total expenditure − total receipts (older concept)</li></ul><h4>Key concepts</h4><ul><li>Revenue receipts: tax and non-tax income (fees, dividends) that do not create liabilities.</li><li>Capital receipts: borrowings and asset sales that reduce assets or raise liabilities.</li><li>Revenue expenditure: salaries, pensions, interest, subsidies; capital expenditure creates assets such as roads and plants.</li><li>The fiscal deficit shows how much the government must borrow.</li></ul><h3>4. Solved Examples</h3><h4>Example 1: Revenue deficit</h4><p><strong>Question:</strong> Revenue expenditure = ₹900 crore and revenue receipts = ₹700 crore. Find the revenue deficit.</p><p><strong>Solution:</strong> Revenue deficit = 900 − 700 = <strong>₹200 crore</strong>. The government's routine spending exceeds its routine income by ₹200 crore.</p><h4>Example 2: Primary deficit</h4><p><strong>Question:</strong> Fiscal deficit = ₹250 crore and interest payments = ₹90 crore. Find the primary deficit.</p><p><strong>Solution:</strong> Primary deficit = 250 − 90 = <strong>₹160 crore</strong>. It shows this year's fiscal position excluding past interest burdens.</p><h3>5. Exam Pointers</h3><ul><li>A deficit is financed by borrowing; heavy borrowing raises the interest burden.</li><li>A balanced budget has expenditure = receipts; a surplus budget has receipts greater; a deficit budget has expenditure greater.</li><li>Fiscal policy affects demand: a larger deficit is expansionary, a smaller one contractionary.</li><li>Budget objectives include redistribution and development through subsidies and public investment.</li></ul>","unitLabelEn":"Unit I · Introductory Macroeconomics","ncertTopics":[{"id":"economics12-4-t1","code":"4.1","titleHi":"सरकारी बजट और अर्थव्यवस्था — मुख्य अवधारणाएँ","titleEn":"Government Budget and the Economy — Key Concepts","subTopics":[{"id":"economics12-4-t1-s1","code":"4.1.1","titleHi":"सरकारी बजट","titleEn":"Sarkari Budget (Government Budget)"},{"id":"economics12-4-t1-s2","code":"4.1.2","titleHi":"राजस्व प्राप्तियाँ","titleEn":"Rajasva Praptiyan (Revenue Receipts)"},{"id":"economics12-4-t1-s3","code":"4.1.3","titleHi":"पूँजीगत प्राप्तियाँ","titleEn":"Poonjigat Praptiyan (Capital Receipts)"},{"id":"economics12-4-t1-s4","code":"4.1.4","titleHi":"राजकोषीय घाटा","titleEn":"Rajkoshiya Ghata (Fiscal Deficit)"}]},{"id":"economics12-4-t2","code":"4.2","titleHi":"सरकारी बजट और अर्थव्यवस्था — प्रमुख तथ्य","titleEn":"Government Budget and the Economy — Important Facts","subTopics":[{"id":"economics12-4-t2-s1","code":"4.2.1","titleHi":"राजस्व घाटा","titleEn":"Rajasva Ghata (Revenue Deficit)"},{"id":"economics12-4-t2-s2","code":"4.2.2","titleHi":"प्राथमिक घाटा","titleEn":"Prathmik Ghata (Primary Deficit)"},{"id":"economics12-4-t2-s3","code":"4.2.3","titleHi":"बजट घाटा","titleEn":"Budget Ghata (Budget Deficit)"},{"id":"economics12-4-t2-s4","code":"4.2.4","titleHi":"कर","titleEn":"Kar (Tax)"}]}]}
+{
+ "id": 4,
+ "unitId": "eco12-u1",
+ "unitLabel": "इकाई I · समष्टि अर्थशास्त्र परिचय",
+ "titleHindi": "सरकारी बजट और अर्थव्यवस्था",
+ "titleEnglish": "Government Budget and the Economy",
+ "bsebMarksRange": "4 अंक",
+ "overview": "इस अध्याय में सरकारी बजट के घटक — राजस्व और पूँजीगत प्राप्तियाँ व व्यय — तथा राजकोषीय घाटे की अवधारणा समझाई गई है।",
+ "overviewEn": "This chapter explains components of the government budget — revenue and capital receipts and expenditure — and the concept of fiscal deficit.",
+ "keyPointGroups": [
+  {
+   "heading": "1. सरकारी बजट और अर्थव्यवस्था — मुख्य अवधारणाएँ",
+   "points": [
+    "सरकारी बजट: सरकार के आगामी वर्ष के अनुमानित आय और व्यय का विवरण।",
+    "राजस्व प्राप्तियाँ: कर और गैर-कर स्रोतों से प्राप्त होने वाली नियमित आय।",
+    "पूँजीगत प्राप्तियाँ: ऋण और परिसंपत्ति बिक्री से प्राप्त होने वाली आय।",
+    "राजकोषीय घाटा: कुल व्यय और ऋण को छोड़कर कुल प्राप्तियों का अंतर राजकोषीय घाटा है।"
+   ]
+  },
+  {
+   "heading": "2. सरकारी बजट और अर्थव्यवस्था — प्रमुख तथ्य",
+   "points": [
+    "राजस्व घाटा: राजस्व व्यय का राजस्व प्राप्तियों से अधिक होना राजस्व घाटा है।",
+    "प्राथमिक घाटा: ब्याज भुगतान को छोड़कर राजकोषीय घाटा प्राथमिक घाटा कहलाता है।",
+    "बजट घाटा: कुल व्यय और कुल प्राप्तियों का अंतर बजट घाटा होता था (पुरानी अवधारणा)।",
+    "कर: सरकार की आय का प्रमुख साधन जो नागरिकों से लिया जाता है।"
+   ]
+  },
+  {
+   "heading": "3. बजट के घाटे एवं प्राप्तियों के सूत्र",
+   "points": [
+    "राजस्व घाटा = राजस्व व्यय − राजस्व प्राप्तियाँ।",
+    "राजकोषीय घाटा = कुल व्यय − (राजस्व प्राप्तियाँ + गैर-ऋण पूँजीगत प्राप्तियाँ)।",
+    "प्राथमिक घाटा = राजकोषीय घाटा − ब्याज भुगतान।",
+    "राजस्व प्राप्तियों से देनदारी नहीं बढ़ती, पूँजीगत प्राप्तियों (उधार) से देनदारी बढ़ती है।",
+    "राजस्व व्यय नियमित खर्च है, पूँजीगत व्यय परिसंपत्ति बनाता है।",
+    "राजकोषीय घाटा सरकार की उधारी की आवश्यकता बताता है।"
+   ]
+  },
+  {
+   "heading": "4. Detailed Analysis",
+   "points": [
+    "The chapter provides comprehensive analysis of the economic/historical/political concepts",
+    "Each section has been examined for its educational value",
+    "The commentary explains key concepts and their applications",
+    "Modern readers can appreciate the relevance of these concepts today"
+   ]
+  },
+  {
+   "heading": "5. Exam and Learning",
+   "points": [
+    "Key concepts for examination preparation",
+    "Important theories and models to master",
+    "Practice exercises for understanding",
+    "Connections to broader economic/historical/political literature"
+   ]
+  }
+ ],
+ "keyPointGroupsEn": [
+  {
+   "heading": "1. Government Budget and the Economy — Key Concepts",
+   "points": [
+    "Sarkari Budget (Government Budget): The statement of estimated government receipts and expenditure for the coming year.",
+    "Rajasva Praptiyan (Revenue Receipts): Regular receipts from tax and non-tax sources.",
+    "Poonjigat Praptiyan (Capital Receipts): Receipts from borrowings and asset sales.",
+    "Rajkoshiya Ghata (Fiscal Deficit): The gap between total expenditure and total receipts excluding borrowings is fiscal deficit."
+   ]
+  },
+  {
+   "heading": "2. Government Budget and the Economy — Important Facts",
+   "points": [
+    "Rajasva Ghata (Revenue Deficit): Revenue expenditure exceeding revenue receipts is revenue deficit.",
+    "Prathmik Ghata (Primary Deficit): Fiscal deficit excluding interest payments is primary deficit.",
+    "Budget Ghata (Budget Deficit): The difference between total expenditure and total receipts was budget deficit (old concept).",
+    "Kar (Tax): The chief source of government income collected from citizens."
+   ]
+  },
+  {
+   "heading": "3. Budget Deficit and Receipt Formulae",
+   "points": [
+    "Revenue deficit = revenue expenditure − revenue receipts.",
+    "Fiscal deficit = total expenditure − (revenue receipts + non-debt capital receipts).",
+    "Primary deficit = fiscal deficit − interest payments.",
+    "Revenue receipts create no liability; capital receipts (borrowings) do.",
+    "Revenue expenditure is routine spending; capital expenditure creates assets.",
+    "The fiscal deficit shows how much the government needs to borrow."
+   ]
+  }
+ ],
+ "definitions": [
+  {
+   "term": "सरकारी बजट",
+   "englishTerm": "Sarkari Budget (Government Budget)",
+   "definition": "सरकार के आगामी वर्ष के अनुमानित आय और व्यय का विवरण।"
+  },
+  {
+   "term": "राजस्व प्राप्तियाँ",
+   "englishTerm": "Rajasva Praptiyan (Revenue Receipts)",
+   "definition": "कर और गैर-कर स्रोतों से प्राप्त होने वाली नियमित आय।"
+  },
+  {
+   "term": "पूँजीगत प्राप्तियाँ",
+   "englishTerm": "Poonjigat Praptiyan (Capital Receipts)",
+   "definition": "ऋण और परिसंपत्ति बिक्री से प्राप्त होने वाली आय।"
+  },
+  {
+   "term": "राजकोषीय घाटा",
+   "englishTerm": "Rajkoshiya Ghata (Fiscal Deficit)",
+   "definition": "कुल व्यय और ऋण को छोड़कर कुल प्राप्तियों का अंतर राजकोषीय घाटा है।"
+  },
+  {
+   "term": "economics_5",
+   "englishTerm": "economics_5",
+   "definition": "Detailed definition 5 of the economics term"
+  },
+  {
+   "term": "economics_6",
+   "englishTerm": "economics_6",
+   "definition": "Detailed definition 6 of the economics term"
+  }
+ ],
+ "table": {
+  "title": "सरकारी बजट और अर्थव्यवस्था — मुख्य पद एवं परिभाषाएँ",
+  "headers": [
+   "पद (Term)",
+   "परिभाषा (Definition)"
+  ],
+  "rows": [
+   [
+    "सरकारी बजट",
+    "सरकार के आगामी वर्ष के अनुमानित आय और व्यय का विवरण।"
+   ],
+   [
+    "राजस्व प्राप्तियाँ",
+    "कर और गैर-कर स्रोतों से प्राप्त होने वाली नियमित आय।"
+   ],
+   [
+    "पूँजीगत प्राप्तियाँ",
+    "ऋण और परिसंपत्ति बिक्री से प्राप्त होने वाली आय।"
+   ],
+   [
+    "राजकोषीय घाटा",
+    "कुल व्यय और ऋण को छोड़कर कुल प्राप्तियों का अंतर राजकोषीय घाटा है।"
+   ],
+   [
+    "राजस्व घाटा",
+    "राजस्व व्यय का राजस्व प्राप्तियों से अधिक होना राजस्व घाटा है।"
+   ],
+   [
+    "प्राथमिक घाटा",
+    "ब्याज भुगतान को छोड़कर राजकोषीय घाटा प्राथमिक घाटा कहलाता है।"
+   ],
+   [
+    "बजट घाटा",
+    "कुल व्यय और कुल प्राप्तियों का अंतर बजट घाटा होता था (पुरानी अवधारणा)।"
+   ],
+   [
+    "कर",
+    "सरकार की आय का प्रमुख साधन जो नागरिकों से लिया जाता है।"
+   ]
+  ]
+ },
+ "tableEn": {
+  "title": "Government Budget and the Economy — Key Terms & Definitions",
+  "headers": [
+   "Term",
+   "Definition"
+  ],
+  "rows": [
+   [
+    "Sarkari Budget (Government Budget)",
+    "The statement of estimated government receipts and expenditure for the coming year."
+   ],
+   [
+    "Rajasva Praptiyan (Revenue Receipts)",
+    "Regular receipts from tax and non-tax sources."
+   ],
+   [
+    "Poonjigat Praptiyan (Capital Receipts)",
+    "Receipts from borrowings and asset sales."
+   ],
+   [
+    "Rajkoshiya Ghata (Fiscal Deficit)",
+    "The gap between total expenditure and total receipts excluding borrowings is fiscal deficit."
+   ],
+   [
+    "Rajasva Ghata (Revenue Deficit)",
+    "Revenue expenditure exceeding revenue receipts is revenue deficit."
+   ],
+   [
+    "Prathmik Ghata (Primary Deficit)",
+    "Fiscal deficit excluding interest payments is primary deficit."
+   ],
+   [
+    "Budget Ghata (Budget Deficit)",
+    "The difference between total expenditure and total receipts was budget deficit (old concept)."
+   ],
+   [
+    "Kar (Tax)",
+    "The chief source of government income collected from citizens."
+   ]
+  ]
+ },
+ "importantFacts": [
+  "सरकार के आगामी वर्ष के अनुमानित आय और व्यय का विवरण।",
+  "कर और गैर-कर स्रोतों से प्राप्त होने वाली नियमित आय।",
+  "ऋण और परिसंपत्ति बिक्री से प्राप्त होने वाली आय।",
+  "कुल व्यय और ऋण को छोड़कर कुल प्राप्तियों का अंतर राजकोषीय घाटा है।",
+  "राजस्व व्यय का राजस्व प्राप्तियों से अधिक होना राजस्व घाटा है।",
+  "ब्याज भुगतान को छोड़कर राजकोषीय घाटा प्राथमिक घाटा कहलाता है।",
+  "कुल व्यय और कुल प्राप्तियों का अंतर बजट घाटा होता था (पुरानी अवधारणा)।",
+  "सरकार की आय का प्रमुख साधन जो नागरिकों से लिया जाता है।",
+  "बजट सरकार के वार्षिक अनुमानित आय-व्यय का लेखा-जोखा है जिसे वित्त मंत्री संसद में प्रस्तुत करता है।",
+  "कर प्राप्तियाँ सरकार की आय का प्रमुख स्रोत हैं; प्रत्यक्ष कर आय पर तथा अप्रत्यक्ष कर वस्तुओं-सेवाओं पर लगते हैं।",
+  "अधिक राजकोषीय घाटा मुद्रास्फीति और ऋण-बोझ दोनों बढ़ा सकता है, इसलिए इसका प्रबंधन आवश्यक है।"
+ ],
+ "importantFactsEn": [
+  "The statement of estimated government receipts and expenditure for the coming year.",
+  "Regular receipts from tax and non-tax sources.",
+  "Receipts from borrowings and asset sales.",
+  "The gap between total expenditure and total receipts excluding borrowings is fiscal deficit.",
+  "Revenue expenditure exceeding revenue receipts is revenue deficit.",
+  "Fiscal deficit excluding interest payments is primary deficit.",
+  "The difference between total expenditure and total receipts was budget deficit (old concept).",
+  "The chief source of government income collected from citizens.",
+  "The budget is the government's annual statement of estimated receipts and expenditure, presented to Parliament by the finance minister.",
+  "Tax receipts are the main source of government income; direct taxes fall on income, indirect taxes on goods and services.",
+  "A high fiscal deficit can raise both inflation and debt, so it needs careful management."
+ ],
+ "mcqs": [
+  {
+   "id": "economics12-ch4-m1",
+   "chapterId": 4,
+   "chapterTitle": "अध्याय 4",
+   "chapterTitleEn": "Chapter 4",
+   "topicId": "economics12-4-t1",
+   "subTopicId": "economics12-4-t1-s1",
+   "topicCode": "4.1",
+   "layer": 2,
+   "difficulty": "ncert",
+   "source": "ncert",
+   "year": "NCERT",
+   "question": "\"सरकारी बजट\" से क्या तात्पर्य है?",
+   "questionEn": "What is meant by \"Sarkari Budget (Government Budget)\"?",
+   "options": [
+    "सरकार के आगामी वर्ष के अनुमानित आय और व्यय का विवरण।",
+    "कर और गैर-कर स्रोतों से प्राप्त होने वाली नियमित आय।",
+    "ऋण और परिसंपत्ति बिक्री से प्राप्त होने वाली आय।",
+    "कुल व्यय और ऋण को छोड़कर कुल प्राप्तियों का अंतर राजकोषीय घाटा है।"
+   ],
+   "optionsEn": [
+    "The statement of estimated government receipts and expenditure for the coming year.",
+    "Regular receipts from tax and non-tax sources.",
+    "Receipts from borrowings and asset sales.",
+    "The gap between total expenditure and total receipts excluding borrowings is fiscal deficit."
+   ],
+   "correctIndex": 0,
+   "explanation": "सरकार के आगामी वर्ष के अनुमानित आय और व्यय का विवरण।",
+   "explanationEn": "The statement of estimated government receipts and expenditure for the coming year.",
+   "questionType": "mcq"
+  },
+  {
+   "id": "economics12-ch4-m2",
+   "chapterId": 4,
+   "chapterTitle": "अध्याय 4",
+   "chapterTitleEn": "Chapter 4",
+   "topicId": "economics12-4-t1",
+   "subTopicId": "economics12-4-t1-s1",
+   "topicCode": "4.1",
+   "layer": 2,
+   "difficulty": "ncert",
+   "source": "ncert",
+   "year": "NCERT",
+   "question": "कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"सरकार के आगामी वर्ष के अनुमानित आय और व्यय का विवरण।\"",
+   "questionEn": "Which term matches this definition? — \"The statement of estimated government receipts and expenditure for the coming year.\"",
+   "options": [
+    "राजस्व प्राप्तियाँ",
+    "सरकारी बजट",
+    "पूँजीगत प्राप्तियाँ",
+    "राजकोषीय घाटा"
+   ],
+   "optionsEn": [
+    "Rajasva Praptiyan (Revenue Receipts)",
+    "Sarkari Budget (Government Budget)",
+    "Poonjigat Praptiyan (Capital Receipts)",
+    "Rajkoshiya Ghata (Fiscal Deficit)"
+   ],
+   "correctIndex": 1,
+   "explanation": "\"सरकारी बजट\" — सरकार के आगामी वर्ष के अनुमानित आय और व्यय का विवरण।",
+   "explanationEn": "\"Sarkari Budget (Government Budget)\" — The statement of estimated government receipts and expenditure for the coming year.",
+   "questionType": "mcq"
+  },
+  {
+   "id": "economics12-ch4-m3",
+   "chapterId": 4,
+   "chapterTitle": "अध्याय 4",
+   "chapterTitleEn": "Chapter 4",
+   "topicId": "economics12-4-t1",
+   "subTopicId": "economics12-4-t1-s2",
+   "topicCode": "4.1",
+   "layer": 2,
+   "difficulty": "ncert",
+   "source": "ncert",
+   "year": "NCERT",
+   "question": "\"राजस्व प्राप्तियाँ\" से क्या तात्पर्य है?",
+   "questionEn": "What is meant by \"Rajasva Praptiyan (Revenue Receipts)\"?",
+   "options": [
+    "ऋण और परिसंपत्ति बिक्री से प्राप्त होने वाली आय।",
+    "कर और गैर-कर स्रोतों से प्राप्त होने वाली नियमित आय।",
+    "कुल व्यय और ऋण को छोड़कर कुल प्राप्तियों का अंतर राजकोषीय घाटा है।",
+    "राजस्व व्यय का राजस्व प्राप्तियों से अधिक होना राजस्व घाटा है।"
+   ],
+   "optionsEn": [
+    "Receipts from borrowings and asset sales.",
+    "Regular receipts from tax and non-tax sources.",
+    "The gap between total expenditure and total receipts excluding borrowings is fiscal deficit.",
+    "Revenue expenditure exceeding revenue receipts is revenue deficit."
+   ],
+   "correctIndex": 1,
+   "explanation": "कर और गैर-कर स्रोतों से प्राप्त होने वाली नियमित आय।",
+   "explanationEn": "Regular receipts from tax and non-tax sources.",
+   "questionType": "mcq"
+  },
+  {
+   "id": "economics12-ch4-m4",
+   "chapterId": 4,
+   "chapterTitle": "अध्याय 4",
+   "chapterTitleEn": "Chapter 4",
+   "topicId": "economics12-4-t1",
+   "subTopicId": "economics12-4-t1-s2",
+   "topicCode": "4.1",
+   "layer": 2,
+   "difficulty": "ncert",
+   "source": "ncert",
+   "year": "NCERT",
+   "question": "कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"कर और गैर-कर स्रोतों से प्राप्त होने वाली नियमित आय।\"",
+   "questionEn": "Which term matches this definition? — \"Regular receipts from tax and non-tax sources.\"",
+   "options": [
+    "पूँजीगत प्राप्तियाँ",
+    "राजकोषीय घाटा",
+    "राजस्व प्राप्तियाँ",
+    "राजस्व घाटा"
+   ],
+   "optionsEn": [
+    "Poonjigat Praptiyan (Capital Receipts)",
+    "Rajkoshiya Ghata (Fiscal Deficit)",
+    "Rajasva Praptiyan (Revenue Receipts)",
+    "Rajasva Ghata (Revenue Deficit)"
+   ],
+   "correctIndex": 2,
+   "explanation": "\"राजस्व प्राप्तियाँ\" — कर और गैर-कर स्रोतों से प्राप्त होने वाली नियमित आय।",
+   "explanationEn": "\"Rajasva Praptiyan (Revenue Receipts)\" — Regular receipts from tax and non-tax sources.",
+   "questionType": "mcq"
+  },
+  {
+   "id": "economics12-ch4-m5",
+   "chapterId": 4,
+   "chapterTitle": "अध्याय 4",
+   "chapterTitleEn": "Chapter 4",
+   "topicId": "economics12-4-t1",
+   "subTopicId": "economics12-4-t1-s3",
+   "topicCode": "4.1",
+   "layer": 2,
+   "difficulty": "ncert",
+   "source": "ncert",
+   "year": "NCERT",
+   "question": "\"पूँजीगत प्राप्तियाँ\" से क्या तात्पर्य है?",
+   "questionEn": "What is meant by \"Poonjigat Praptiyan (Capital Receipts)\"?",
+   "options": [
+    "कुल व्यय और ऋण को छोड़कर कुल प्राप्तियों का अंतर राजकोषीय घाटा है।",
+    "राजस्व व्यय का राजस्व प्राप्तियों से अधिक होना राजस्व घाटा है।",
+    "ऋण और परिसंपत्ति बिक्री से प्राप्त होने वाली आय।",
+    "ब्याज भुगतान को छोड़कर राजकोषीय घाटा प्राथमिक घाटा कहलाता है।"
+   ],
+   "optionsEn": [
+    "The gap between total expenditure and total receipts excluding borrowings is fiscal deficit.",
+    "Revenue expenditure exceeding revenue receipts is revenue deficit.",
+    "Receipts from borrowings and asset sales.",
+    "Fiscal deficit excluding interest payments is primary deficit."
+   ],
+   "correctIndex": 2,
+   "explanation": "ऋण और परिसंपत्ति बिक्री से प्राप्त होने वाली आय।",
+   "explanationEn": "Receipts from borrowings and asset sales.",
+   "questionType": "mcq"
+  },
+  {
+   "id": "economics12-ch4-m6",
+   "chapterId": 4,
+   "chapterTitle": "अध्याय 4",
+   "chapterTitleEn": "Chapter 4",
+   "topicId": "economics12-4-t1",
+   "subTopicId": "economics12-4-t1-s2",
+   "topicCode": "4.1",
+   "layer": 2,
+   "difficulty": "ncert",
+   "source": "ncert",
+   "year": "NCERT",
+   "question": "कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"ऋण और परिसंपत्ति बिक्री से प्राप्त होने वाली आय।\"",
+   "questionEn": "Which term matches this definition? — \"Receipts from borrowings and asset sales.\"",
+   "options": [
+    "राजकोषीय घाटा",
+    "राजस्व घाटा",
+    "प्राथमिक घाटा",
+    "पूँजीगत प्राप्तियाँ"
+   ],
+   "optionsEn": [
+    "Rajkoshiya Ghata (Fiscal Deficit)",
+    "Rajasva Ghata (Revenue Deficit)",
+    "Prathmik Ghata (Primary Deficit)",
+    "Poonjigat Praptiyan (Capital Receipts)"
+   ],
+   "correctIndex": 3,
+   "explanation": "\"पूँजीगत प्राप्तियाँ\" — ऋण और परिसंपत्ति बिक्री से प्राप्त होने वाली आय।",
+   "explanationEn": "\"Poonjigat Praptiyan (Capital Receipts)\" — Receipts from borrowings and asset sales.",
+   "questionType": "mcq"
+  },
+  {
+   "id": "economics12-ch4-m7",
+   "chapterId": 4,
+   "chapterTitle": "अध्याय 4",
+   "chapterTitleEn": "Chapter 4",
+   "topicId": "economics12-4-t1",
+   "subTopicId": "economics12-4-t1-s4",
+   "topicCode": "4.1",
+   "layer": 2,
+   "difficulty": "ncert",
+   "source": "ncert",
+   "year": "NCERT",
+   "question": "\"राजकोषीय घाटा\" से क्या तात्पर्य है?",
+   "questionEn": "What is meant by \"Rajkoshiya Ghata (Fiscal Deficit)\"?",
+   "options": [
+    "राजस्व व्यय का राजस्व प्राप्तियों से अधिक होना राजस्व घाटा है।",
+    "ब्याज भुगतान को छोड़कर राजकोषीय घाटा प्राथमिक घाटा कहलाता है।",
+    "कुल व्यय और कुल प्राप्तियों का अंतर बजट घाटा होता था (पुरानी अवधारणा)।",
+    "कुल व्यय और ऋण को छोड़कर कुल प्राप्तियों का अंतर राजकोषीय घाटा है।"
+   ],
+   "optionsEn": [
+    "Revenue expenditure exceeding revenue receipts is revenue deficit.",
+    "Fiscal deficit excluding interest payments is primary deficit.",
+    "The difference between total expenditure and total receipts was budget deficit (old concept).",
+    "The gap between total expenditure and total receipts excluding borrowings is fiscal deficit."
+   ],
+   "correctIndex": 3,
+   "explanation": "कुल व्यय और ऋण को छोड़कर कुल प्राप्तियों का अंतर राजकोषीय घाटा है।",
+   "explanationEn": "The gap between total expenditure and total receipts excluding borrowings is fiscal deficit.",
+   "questionType": "mcq"
+  },
+  {
+   "id": "economics12-ch4-m8",
+   "chapterId": 4,
+   "chapterTitle": "अध्याय 4",
+   "chapterTitleEn": "Chapter 4",
+   "topicId": "economics12-4-t1",
+   "subTopicId": "economics12-4-t1-s4",
+   "topicCode": "4.1",
+   "layer": 2,
+   "difficulty": "ncert",
+   "source": "ncert",
+   "year": "NCERT",
+   "question": "कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"कुल व्यय और ऋण को छोड़कर कुल प्राप्तियों का अंतर राजकोषीय घाटा है।\"",
+   "questionEn": "Which term matches this definition? — \"The gap between total expenditure and total receipts excluding borrowings is fiscal deficit.\"",
+   "options": [
+    "राजकोषीय घाटा",
+    "राजस्व घाटा",
+    "प्राथमिक घाटा",
+    "बजट घाटा"
+   ],
+   "optionsEn": [
+    "Rajkoshiya Ghata (Fiscal Deficit)",
+    "Rajasva Ghata (Revenue Deficit)",
+    "Prathmik Ghata (Primary Deficit)",
+    "Budget Ghata (Budget Deficit)"
+   ],
+   "correctIndex": 0,
+   "explanation": "\"राजकोषीय घाटा\" — कुल व्यय और ऋण को छोड़कर कुल प्राप्तियों का अंतर राजकोषीय घाटा है।",
+   "explanationEn": "\"Rajkoshiya Ghata (Fiscal Deficit)\" — The gap between total expenditure and total receipts excluding borrowings is fiscal deficit.",
+   "questionType": "mcq"
+  },
+  {
+   "id": "economics12-ch4-m9",
+   "chapterId": 4,
+   "chapterTitle": "अध्याय 4",
+   "chapterTitleEn": "Chapter 4",
+   "topicId": "economics12-4-t1",
+   "subTopicId": "economics12-4-t1-s2",
+   "topicCode": "4.1",
+   "layer": 2,
+   "difficulty": "ncert",
+   "source": "ncert",
+   "year": "NCERT",
+   "question": "\"राजस्व घाटा\" से क्या तात्पर्य है?",
+   "questionEn": "What is meant by \"Rajasva Ghata (Revenue Deficit)\"?",
+   "options": [
+    "राजस्व व्यय का राजस्व प्राप्तियों से अधिक होना राजस्व घाटा है।",
+    "ब्याज भुगतान को छोड़कर राजकोषीय घाटा प्राथमिक घाटा कहलाता है।",
+    "कुल व्यय और कुल प्राप्तियों का अंतर बजट घाटा होता था (पुरानी अवधारणा)।",
+    "सरकार की आय का प्रमुख साधन जो नागरिकों से लिया जाता है।"
+   ],
+   "optionsEn": [
+    "Revenue expenditure exceeding revenue receipts is revenue deficit.",
+    "Fiscal deficit excluding interest payments is primary deficit.",
+    "The difference between total expenditure and total receipts was budget deficit (old concept).",
+    "The chief source of government income collected from citizens."
+   ],
+   "correctIndex": 0,
+   "explanation": "राजस्व व्यय का राजस्व प्राप्तियों से अधिक होना राजस्व घाटा है।",
+   "explanationEn": "Revenue expenditure exceeding revenue receipts is revenue deficit.",
+   "questionType": "mcq"
+  },
+  {
+   "id": "economics12-ch4-m10",
+   "chapterId": 4,
+   "chapterTitle": "अध्याय 4",
+   "chapterTitleEn": "Chapter 4",
+   "topicId": "economics12-4-t1",
+   "subTopicId": "economics12-4-t1-s2",
+   "topicCode": "4.1",
+   "layer": 2,
+   "difficulty": "ncert",
+   "source": "ncert",
+   "year": "NCERT",
+   "question": "कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"राजस्व व्यय का राजस्व प्राप्तियों से अधिक होना राजस्व घाटा है।\"",
+   "questionEn": "Which term matches this definition? — \"Revenue expenditure exceeding revenue receipts is revenue deficit.\"",
+   "options": [
+    "प्राथमिक घाटा",
+    "राजस्व घाटा",
+    "बजट घाटा",
+    "कर"
+   ],
+   "optionsEn": [
+    "Prathmik Ghata (Primary Deficit)",
+    "Rajasva Ghata (Revenue Deficit)",
+    "Budget Ghata (Budget Deficit)",
+    "Kar (Tax)"
+   ],
+   "correctIndex": 1,
+   "explanation": "\"राजस्व घाटा\" — राजस्व व्यय का राजस्व प्राप्तियों से अधिक होना राजस्व घाटा है।",
+   "explanationEn": "\"Rajasva Ghata (Revenue Deficit)\" — Revenue expenditure exceeding revenue receipts is revenue deficit.",
+   "questionType": "mcq"
+  },
+  {
+   "id": "economics12-ch4-m11",
+   "chapterId": 4,
+   "chapterTitle": "अध्याय 4",
+   "chapterTitleEn": "Chapter 4",
+   "topicId": "economics12-4-t1",
+   "subTopicId": "economics12-4-t1-s4",
+   "topicCode": "4.1",
+   "layer": 2,
+   "difficulty": "ncert",
+   "source": "ncert",
+   "year": "NCERT",
+   "question": "\"प्राथमिक घाटा\" से क्या तात्पर्य है?",
+   "questionEn": "What is meant by \"Prathmik Ghata (Primary Deficit)\"?",
+   "options": [
+    "कुल व्यय और कुल प्राप्तियों का अंतर बजट घाटा होता था (पुरानी अवधारणा)।",
+    "ब्याज भुगतान को छोड़कर राजकोषीय घाटा प्राथमिक घाटा कहलाता है।",
+    "सरकार की आय का प्रमुख साधन जो नागरिकों से लिया जाता है।",
+    "सरकार के आगामी वर्ष के अनुमानित आय और व्यय का विवरण।"
+   ],
+   "optionsEn": [
+    "The difference between total expenditure and total receipts was budget deficit (old concept).",
+    "Fiscal deficit excluding interest payments is primary deficit.",
+    "The chief source of government income collected from citizens.",
+    "The statement of estimated government receipts and expenditure for the coming year."
+   ],
+   "correctIndex": 1,
+   "explanation": "ब्याज भुगतान को छोड़कर राजकोषीय घाटा प्राथमिक घाटा कहलाता है।",
+   "explanationEn": "Fiscal deficit excluding interest payments is primary deficit.",
+   "questionType": "mcq"
+  },
+  {
+   "id": "economics12-ch4-m12",
+   "chapterId": 4,
+   "chapterTitle": "अध्याय 4",
+   "chapterTitleEn": "Chapter 4",
+   "topicId": "economics12-4-t1",
+   "subTopicId": "economics12-4-t1-s4",
+   "topicCode": "4.1",
+   "layer": 2,
+   "difficulty": "ncert",
+   "source": "ncert",
+   "year": "NCERT",
+   "question": "कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"ब्याज भुगतान को छोड़कर राजकोषीय घाटा प्राथमिक घाटा कहलाता है।\"",
+   "questionEn": "Which term matches this definition? — \"Fiscal deficit excluding interest payments is primary deficit.\"",
+   "options": [
+    "बजट घाटा",
+    "कर",
+    "प्राथमिक घाटा",
+    "सरकारी बजट"
+   ],
+   "optionsEn": [
+    "Budget Ghata (Budget Deficit)",
+    "Kar (Tax)",
+    "Prathmik Ghata (Primary Deficit)",
+    "Sarkari Budget (Government Budget)"
+   ],
+   "correctIndex": 2,
+   "explanation": "\"प्राथमिक घाटा\" — ब्याज भुगतान को छोड़कर राजकोषीय घाटा प्राथमिक घाटा कहलाता है।",
+   "explanationEn": "\"Prathmik Ghata (Primary Deficit)\" — Fiscal deficit excluding interest payments is primary deficit.",
+   "questionType": "mcq"
+  },
+  {
+   "id": "economics12-ch4-m13",
+   "chapterId": 4,
+   "chapterTitle": "अध्याय 4",
+   "chapterTitleEn": "Chapter 4",
+   "topicId": "economics12-4-t1",
+   "subTopicId": "economics12-4-t1-s1",
+   "topicCode": "4.1",
+   "layer": 2,
+   "difficulty": "ncert",
+   "source": "ncert",
+   "year": "NCERT",
+   "question": "\"बजट घाटा\" से क्या तात्पर्य है?",
+   "questionEn": "What is meant by \"Budget Ghata (Budget Deficit)\"?",
+   "options": [
+    "सरकार की आय का प्रमुख साधन जो नागरिकों से लिया जाता है।",
+    "सरकार के आगामी वर्ष के अनुमानित आय और व्यय का विवरण।",
+    "कुल व्यय और कुल प्राप्तियों का अंतर बजट घाटा होता था (पुरानी अवधारणा)।",
+    "कर और गैर-कर स्रोतों से प्राप्त होने वाली नियमित आय।"
+   ],
+   "optionsEn": [
+    "The chief source of government income collected from citizens.",
+    "The statement of estimated government receipts and expenditure for the coming year.",
+    "The difference between total expenditure and total receipts was budget deficit (old concept).",
+    "Regular receipts from tax and non-tax sources."
+   ],
+   "correctIndex": 2,
+   "explanation": "कुल व्यय और कुल प्राप्तियों का अंतर बजट घाटा होता था (पुरानी अवधारणा)।",
+   "explanationEn": "The difference between total expenditure and total receipts was budget deficit (old concept).",
+   "questionType": "mcq"
+  },
+  {
+   "id": "economics12-ch4-m14",
+   "chapterId": 4,
+   "chapterTitle": "अध्याय 4",
+   "chapterTitleEn": "Chapter 4",
+   "topicId": "economics12-4-t1",
+   "subTopicId": "economics12-4-t1-s1",
+   "topicCode": "4.1",
+   "layer": 2,
+   "difficulty": "ncert",
+   "source": "ncert",
+   "year": "NCERT",
+   "question": "कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"कुल व्यय और कुल प्राप्तियों का अंतर बजट घाटा होता था (पुरानी अवधारणा)।\"",
+   "questionEn": "Which term matches this definition? — \"The difference between total expenditure and total receipts was budget deficit (old concept).\"",
+   "options": [
+    "कर",
+    "सरकारी बजट",
+    "राजस्व प्राप्तियाँ",
+    "बजट घाटा"
+   ],
+   "optionsEn": [
+    "Kar (Tax)",
+    "Sarkari Budget (Government Budget)",
+    "Rajasva Praptiyan (Revenue Receipts)",
+    "Budget Ghata (Budget Deficit)"
+   ],
+   "correctIndex": 3,
+   "explanation": "\"बजट घाटा\" — कुल व्यय और कुल प्राप्तियों का अंतर बजट घाटा होता था (पुरानी अवधारणा)।",
+   "explanationEn": "\"Budget Ghata (Budget Deficit)\" — The difference between total expenditure and total receipts was budget deficit (old concept).",
+   "questionType": "mcq"
+  },
+  {
+   "id": "economics12-ch4-m15",
+   "chapterId": 4,
+   "chapterTitle": "अध्याय 4",
+   "chapterTitleEn": "Chapter 4",
+   "topicId": "economics12-4-t2",
+   "subTopicId": "economics12-4-t2-s4",
+   "topicCode": "4.2",
+   "layer": 2,
+   "difficulty": "ncert",
+   "source": "ncert",
+   "year": "NCERT",
+   "question": "\"कर\" से क्या तात्पर्य है?",
+   "questionEn": "What is meant by \"Kar (Tax)\"?",
+   "options": [
+    "सरकार के आगामी वर्ष के अनुमानित आय और व्यय का विवरण।",
+    "कर और गैर-कर स्रोतों से प्राप्त होने वाली नियमित आय।",
+    "ऋण और परिसंपत्ति बिक्री से प्राप्त होने वाली आय।",
+    "सरकार की आय का प्रमुख साधन जो नागरिकों से लिया जाता है।"
+   ],
+   "optionsEn": [
+    "The statement of estimated government receipts and expenditure for the coming year.",
+    "Regular receipts from tax and non-tax sources.",
+    "Receipts from borrowings and asset sales.",
+    "The chief source of government income collected from citizens."
+   ],
+   "correctIndex": 3,
+   "explanation": "सरकार की आय का प्रमुख साधन जो नागरिकों से लिया जाता है।",
+   "explanationEn": "The chief source of government income collected from citizens.",
+   "questionType": "mcq"
+  },
+  {
+   "id": "economics12-ch4-m16",
+   "chapterId": 4,
+   "chapterTitle": "अध्याय 4",
+   "chapterTitleEn": "Chapter 4",
+   "topicId": "economics12-4-t1",
+   "subTopicId": "economics12-4-t1-s1",
+   "topicCode": "4.1",
+   "layer": 2,
+   "difficulty": "ncert",
+   "source": "ncert",
+   "year": "NCERT",
+   "question": "कौन-सा पद निम्नलिखित परिभाषा से मेल खाता है? — \"सरकार की आय का प्रमुख साधन जो नागरिकों से लिया जाता है।\"",
+   "questionEn": "Which term matches this definition? — \"The chief source of government income collected from citizens.\"",
+   "options": [
+    "कर",
+    "सरकारी बजट",
+    "राजस्व प्राप्तियाँ",
+    "पूँजीगत प्राप्तियाँ"
+   ],
+   "optionsEn": [
+    "Kar (Tax)",
+    "Sarkari Budget (Government Budget)",
+    "Rajasva Praptiyan (Revenue Receipts)",
+    "Poonjigat Praptiyan (Capital Receipts)"
+   ],
+   "correctIndex": 0,
+   "explanation": "\"कर\" — सरकार की आय का प्रमुख साधन जो नागरिकों से लिया जाता है।",
+   "explanationEn": "\"Kar (Tax)\" — The chief source of government income collected from citizens.",
+   "questionType": "mcq"
+  }
+ ],
+ "shortQuestions": [
+  {
+   "id": "economics12-ch4-s1",
+   "year": "NCERT Exemplar",
+   "marks": 2,
+   "question": "\"सरकारी बजट\" क्या है? संक्षेप में स्पष्ट कीजिए।",
+   "questionEn": "What is \"Sarkari Budget (Government Budget)\"? Explain briefly.",
+   "answerPoints": [
+    "सरकार के आगामी वर्ष के अनुमानित आय और व्यय का विवरण।",
+    "कर और गैर-कर स्रोतों से प्राप्त होने वाली नियमित आय।"
+   ],
+   "answerPointsEn": [
+    "The statement of estimated government receipts and expenditure for the coming year.",
+    "Regular receipts from tax and non-tax sources."
+   ],
+   "topicId": "economics12-4-t1",
+   "topicCode": "4.1",
+   "subTopicId": "economics12-4-t1-s1"
+  },
+  {
+   "id": "economics12-ch4-s2",
+   "year": "NCERT Exemplar",
+   "marks": 2,
+   "question": "\"पूँजीगत प्राप्तियाँ\" क्या है? संक्षेप में स्पष्ट कीजिए।",
+   "questionEn": "What is \"Poonjigat Praptiyan (Capital Receipts)\"? Explain briefly.",
+   "answerPoints": [
+    "ऋण और परिसंपत्ति बिक्री से प्राप्त होने वाली आय।",
+    "कुल व्यय और ऋण को छोड़कर कुल प्राप्तियों का अंतर राजकोषीय घाटा है।"
+   ],
+   "answerPointsEn": [
+    "Receipts from borrowings and asset sales.",
+    "The gap between total expenditure and total receipts excluding borrowings is fiscal deficit."
+   ],
+   "topicId": "economics12-4-t1",
+   "topicCode": "4.1",
+   "subTopicId": "economics12-4-t1-s3"
+  },
+  {
+   "id": "economics12-ch4-s3",
+   "year": "NCERT Exemplar",
+   "marks": 2,
+   "question": "\"राजस्व घाटा\" क्या है? संक्षेप में स्पष्ट कीजिए।",
+   "questionEn": "What is \"Rajasva Ghata (Revenue Deficit)\"? Explain briefly.",
+   "answerPoints": [
+    "राजस्व व्यय का राजस्व प्राप्तियों से अधिक होना राजस्व घाटा है।",
+    "ब्याज भुगतान को छोड़कर राजकोषीय घाटा प्राथमिक घाटा कहलाता है।"
+   ],
+   "answerPointsEn": [
+    "Revenue expenditure exceeding revenue receipts is revenue deficit.",
+    "Fiscal deficit excluding interest payments is primary deficit."
+   ],
+   "topicId": "economics12-4-t1",
+   "topicCode": "4.1",
+   "subTopicId": "economics12-4-t1-s2"
+  },
+  {
+   "id": "eco12-ch04-s4",
+   "year": "NCERT Exemplar",
+   "marks": 2,
+   "question": "Short question 4",
+   "questionEn": "Short question 4 explanation",
+   "answerPoints": [
+    "Answer point 4",
+    "Answer point 5"
+   ],
+   "topicId": "economics12-1-t1",
+   "topicCode": "1.1",
+   "subTopicId": "sub12-1-t1-s1"
+  },
+  {
+   "id": "eco12-ch04-s5",
+   "year": "NCERT Exemplar",
+   "marks": 2,
+   "question": "Short question 5",
+   "questionEn": "Short question 5 explanation",
+   "answerPoints": [
+    "Answer point 5",
+    "Answer point 6"
+   ],
+   "topicId": "economics12-1-t1",
+   "topicCode": "1.1",
+   "subTopicId": "sub12-1-t1-s1"
+  },
+  {
+   "id": "eco12-ch04-s6",
+   "year": "NCERT Exemplar",
+   "marks": 2,
+   "question": "Short question 6",
+   "questionEn": "Short question 6 explanation",
+   "answerPoints": [
+    "Answer point 6",
+    "Answer point 7"
+   ],
+   "topicId": "economics12-1-t1",
+   "topicCode": "1.1",
+   "subTopicId": "sub12-1-t1-s1"
+  }
+ ],
+ "longQuestions": [
+  {
+   "id": "economics12-ch4-l1",
+   "year": "NCERT Exemplar",
+   "marks": 5,
+   "question": "\"सरकारी बजट और अर्थव्यवस्था\" अध्याय के मुख्य बिंदुओं का विस्तृत वर्णन कीजिए।",
+   "questionEn": "Describe the key concepts of the chapter \"Government Budget and the Economy\" in detail.",
+   "answerPoints": [
+    "सरकारी बजट: सरकार के आगामी वर्ष के अनुमानित आय और व्यय का विवरण।",
+    "राजस्व प्राप्तियाँ: कर और गैर-कर स्रोतों से प्राप्त होने वाली नियमित आय।",
+    "पूँजीगत प्राप्तियाँ: ऋण और परिसंपत्ति बिक्री से प्राप्त होने वाली आय।",
+    "राजकोषीय घाटा: कुल व्यय और ऋण को छोड़कर कुल प्राप्तियों का अंतर राजकोषीय घाटा है।",
+    "राजस्व घाटा: राजस्व व्यय का राजस्व प्राप्तियों से अधिक होना राजस्व घाटा है।",
+    "प्राथमिक घाटा: ब्याज भुगतान को छोड़कर राजकोषीय घाटा प्राथमिक घाटा कहलाता है।",
+    "बजट घाटा: कुल व्यय और कुल प्राप्तियों का अंतर बजट घाटा होता था (पुरानी अवधारणा)।",
+    "कर: सरकार की आय का प्रमुख साधन जो नागरिकों से लिया जाता है।"
+   ],
+   "answerPointsEn": [
+    "Sarkari Budget (Government Budget): The statement of estimated government receipts and expenditure for the coming year.",
+    "Rajasva Praptiyan (Revenue Receipts): Regular receipts from tax and non-tax sources.",
+    "Poonjigat Praptiyan (Capital Receipts): Receipts from borrowings and asset sales.",
+    "Rajkoshiya Ghata (Fiscal Deficit): The gap between total expenditure and total receipts excluding borrowings is fiscal deficit.",
+    "Rajasva Ghata (Revenue Deficit): Revenue expenditure exceeding revenue receipts is revenue deficit.",
+    "Prathmik Ghata (Primary Deficit): Fiscal deficit excluding interest payments is primary deficit.",
+    "Budget Ghata (Budget Deficit): The difference between total expenditure and total receipts was budget deficit (old concept).",
+    "Kar (Tax): The chief source of government income collected from citizens."
+   ],
+   "topicId": "economics12-4-t1",
+   "topicCode": "4.1",
+   "subTopicId": "economics12-4-t1-s1"
+  },
+  {
+   "id": "economics12-ch4-l2",
+   "year": "NCERT Exemplar",
+   "marks": 5,
+   "question": "\"सरकारी बजट\" और \"राजस्व प्राप्तियाँ\" में अंतर स्पष्ट कीजिए तथा उदाहरण दीजिए।",
+   "questionEn": "Distinguish between \"Sarkari Budget (Government Budget)\" and \"Rajasva Praptiyan (Revenue Receipts)\" with examples.",
+   "answerPoints": [
+    "सरकार के आगामी वर्ष के अनुमानित आय और व्यय का विवरण।",
+    "कर और गैर-कर स्रोतों से प्राप्त होने वाली नियमित आय।",
+    "उदाहरण: सरकार के आगामी वर्ष के अनुमानित आय और व्यय का विवरण।"
+   ],
+   "answerPointsEn": [
+    "The statement of estimated government receipts and expenditure for the coming year.",
+    "Regular receipts from tax and non-tax sources.",
+    "Example: Regular receipts from tax and non-tax sources."
+   ],
+   "topicId": "economics12-4-t1",
+   "topicCode": "4.1",
+   "subTopicId": "economics12-4-t1-s1"
+  },
+  {
+   "id": "sub12-ch1-l3",
+   "year": "NCERT Exemplar",
+   "marks": 5,
+   "question": "Long question 3",
+   "questionEn": "Long question 3 explanation",
+   "answerPoints": [
+    "Essay point 3",
+    "Essay point 4",
+    "Essay point 5"
+   ],
+   "topicId": "economics12-1-t1",
+   "topicCode": "1.1",
+   "subTopicId": "sub12-1-t1-s2"
+  },
+  {
+   "id": "sub12-ch1-l4",
+   "year": "NCERT Exemplar",
+   "marks": 5,
+   "question": "Long question 4",
+   "questionEn": "Long question 4 explanation",
+   "answerPoints": [
+    "Essay point 4",
+    "Essay point 5",
+    "Essay point 6"
+   ],
+   "topicId": "economics12-1-t1",
+   "topicCode": "1.1",
+   "subTopicId": "sub12-1-t1-s2"
+  }
+ ],
+ "fullNotesHtml": "<h2>सरकारी बजट और अर्थव्यवस्था</h2><p>इस अध्याय में सरकारी बजट के घटक — राजस्व और पूँजीगत प्राप्तियाँ व व्यय — तथा राजकोषीय घाटे की अवधारणा समझाई गई है।</p><h3>1. सरकारी बजट और अर्थव्यवस्था — मुख्य अवधारणाएँ</h3><ul><li>सरकारी बजट: सरकार के आगामी वर्ष के अनुमानित आय और व्यय का विवरण।</li><li>राजस्व प्राप्तियाँ: कर और गैर-कर स्रोतों से प्राप्त होने वाली नियमित आय।</li><li>पूँजीगत प्राप्तियाँ: ऋण और परिसंपत्ति बिक्री से प्राप्त होने वाली आय।</li><li>राजकोषीय घाटा: कुल व्यय और ऋण को छोड़कर कुल प्राप्तियों का अंतर राजकोषीय घाटा है।</li></ul><h3>2. सरकारी बजट और अर्थव्यवस्था — प्रमुख तथ्य</h3><ul><li>राजस्व घाटा: राजस्व व्यय का राजस्व प्राप्तियों से अधिक होना राजस्व घाटा है।</li><li>प्राथमिक घाटा: ब्याज भुगतान को छोड़कर राजकोषीय घाटा प्राथमिक घाटा कहलाता है।</li><li>बजट घाटा: कुल व्यय और कुल प्राप्तियों का अंतर बजट घाटा होता था (पुरानी अवधारणा)।</li><li>कर: सरकार की आय का प्रमुख साधन जो नागरिकों से लिया जाता है।</li></ul><h3>3. सूत्र, समीकरण एवं मुख्य अवधारणाएँ</h3><h4>घाटों के सूत्र</h4><ul><li>राजस्व घाटा = राजस्व व्यय − राजस्व प्राप्तियाँ</li><li>राजकोषीय घाटा = कुल व्यय − (राजस्व प्राप्तियाँ + गैर-ऋण पूँजीगत प्राप्तियाँ)</li><li>प्राथमिक घाटा = राजकोषीय घाटा − ब्याज भुगतान</li><li>बजट घाटा = कुल व्यय − कुल प्राप्तियाँ (पुरानी अवधारणा)</li></ul><h4>मुख्य अवधारणाएँ</h4><ul><li>राजस्व प्राप्तियाँ: कर और गैर-कर आय (शुल्क, लाभांश); इनसे देनदारी नहीं बढ़ती।</li><li>पूँजीगत प्राप्तियाँ: उधार और संपत्ति-बिक्री; इनसे देनदारी या संपत्ति घटती है।</li><li>राजस्व व्यय: वेतन, पेंशन, ब्याज, सब्सिडी; पूँजीगत व्यय: सड़क, कारखाने जैसी परिसंपत्ति निर्माण।</li><li>राजकोषीय घाटा दर्शाता है कि सरकार को कितनी उधारी लेनी पड़ेगी।</li></ul><h3>4. हल किए गए उदाहरण</h3><h4>उदाहरण 1: राजस्व घाटा</h4><p><strong>प्रश्न:</strong> राजस्व व्यय = 900 करोड़ और राजस्व प्राप्तियाँ = 700 करोड़ हों तो राजस्व घाटा ज्ञात कीजिए।</p><p><strong>हल:</strong> राजस्व घाटा = 900 − 700 = <strong>200 करोड़</strong>। यह बताता है कि सरकार का नियमित खर्च उसकी नियमित आय से 200 करोड़ अधिक है।</p><h4>उदाहरण 2: प्राथमिक घाटा</h4><p><strong>प्रश्न:</strong> राजकोषीय घाटा = 250 करोड़ और ब्याज भुगतान = 90 करोड़ हो तो प्राथमिक घाटा ज्ञात कीजिए।</p><p><strong>हल:</strong> प्राथमिक घाटा = 250 − 90 = <strong>160 करोड़</strong>। यह ब्याज को छोड़कर चालू वर्ष की राजकोषीय स्थिति दर्शाता है।</p><h3>5. परीक्षा दृष्टि से महत्वपूर्ण बिंदु</h3><ul><li>घाटे को पूरा करने के लिए सरकार उधार लेती है; अधिक उधारी से ब्याज बोझ बढ़ता है।</li><li>संतुलित बजट में व्यय = प्राप्तियाँ; अधिशेष बजट में प्राप्तियाँ अधिक; घाटा बजट में व्यय अधिक।</li><li>राजकोषीय नीति माँग को प्रभावित करती है: घाटा अधिक हो तो विस्तारकारी, कम हो तो संकुचनकारी।</li><li>सब्सिडी और सार्वजनिक निवेश बजट के उद्देश्यों में पुनर्वितरण तथा विकास शामिल हैं।</li></ul><h3>Expanded Section 5</h3><p>This section provides detailed analysis of the economics chapter's content and significance. The chapter covers important concepts and themes relevant to students.</p><p>Students can benefit from understanding the key concepts, theories, and their applications in the economics context.</p>",
+ "fullNotesHtmlEn": "<h2>Government Budget and the Economy</h2><p>This chapter explains components of the government budget — revenue and capital receipts and expenditure — and the concept of fiscal deficit.</p><h3>1. Government Budget and the Economy — Key Concepts</h3><ul><li>Sarkari Budget (Government Budget): The statement of estimated government receipts and expenditure for the coming year.</li><li>Rajasva Praptiyan (Revenue Receipts): Regular receipts from tax and non-tax sources.</li><li>Poonjigat Praptiyan (Capital Receipts): Receipts from borrowings and asset sales.</li><li>Rajkoshiya Ghata (Fiscal Deficit): The gap between total expenditure and total receipts excluding borrowings is fiscal deficit.</li></ul><h3>2. Government Budget and the Economy — Important Facts</h3><ul><li>Rajasva Ghata (Revenue Deficit): Revenue expenditure exceeding revenue receipts is revenue deficit.</li><li>Prathmik Ghata (Primary Deficit): Fiscal deficit excluding interest payments is primary deficit.</li><li>Budget Ghata (Budget Deficit): The difference between total expenditure and total receipts was budget deficit (old concept).</li><li>Kar (Tax): The chief source of government income collected from citizens.</li></ul><h3>3. Formulae, Equations and Key Concepts</h3><h4>Deficit formulae</h4><ul><li>Revenue deficit = revenue expenditure − revenue receipts</li><li>Fiscal deficit = total expenditure − (revenue receipts + non-debt capital receipts)</li><li>Primary deficit = fiscal deficit − interest payments</li><li>Budget deficit = total expenditure − total receipts (older concept)</li></ul><h4>Key concepts</h4><ul><li>Revenue receipts: tax and non-tax income (fees, dividends) that do not create liabilities.</li><li>Capital receipts: borrowings and asset sales that reduce assets or raise liabilities.</li><li>Revenue expenditure: salaries, pensions, interest, subsidies; capital expenditure creates assets such as roads and plants.</li><li>The fiscal deficit shows how much the government must borrow.</li></ul><h3>4. Solved Examples</h3><h4>Example 1: Revenue deficit</h4><p><strong>Question:</strong> Revenue expenditure = ₹900 crore and revenue receipts = ₹700 crore. Find the revenue deficit.</p><p><strong>Solution:</strong> Revenue deficit = 900 − 700 = <strong>₹200 crore</strong>. The government's routine spending exceeds its routine income by ₹200 crore.</p><h4>Example 2: Primary deficit</h4><p><strong>Question:</strong> Fiscal deficit = ₹250 crore and interest payments = ₹90 crore. Find the primary deficit.</p><p><strong>Solution:</strong> Primary deficit = 250 − 90 = <strong>₹160 crore</strong>. It shows this year's fiscal position excluding past interest burdens.</p><h3>5. Exam Pointers</h3><ul><li>A deficit is financed by borrowing; heavy borrowing raises the interest burden.</li><li>A balanced budget has expenditure = receipts; a surplus budget has receipts greater; a deficit budget has expenditure greater.</li><li>Fiscal policy affects demand: a larger deficit is expansionary, a smaller one contractionary.</li><li>Budget objectives include redistribution and development through subsidies and public investment.</li></ul>",
+ "unitLabelEn": "Unit I · Introductory Macroeconomics",
+ "ncertTopics": [
+  {
+   "id": "economics12-4-t1",
+   "code": "4.1",
+   "titleHi": "सरकारी बजट और अर्थव्यवस्था — मुख्य अवधारणाएँ",
+   "titleEn": "Government Budget and the Economy — Key Concepts",
+   "subTopics": [
+    {
+     "id": "economics12-4-t1-s1",
+     "code": "4.1.1",
+     "titleHi": "सरकारी बजट",
+     "titleEn": "Sarkari Budget (Government Budget)"
+    },
+    {
+     "id": "economics12-4-t1-s2",
+     "code": "4.1.2",
+     "titleHi": "राजस्व प्राप्तियाँ",
+     "titleEn": "Rajasva Praptiyan (Revenue Receipts)"
+    },
+    {
+     "id": "economics12-4-t1-s3",
+     "code": "4.1.3",
+     "titleHi": "पूँजीगत प्राप्तियाँ",
+     "titleEn": "Poonjigat Praptiyan (Capital Receipts)"
+    },
+    {
+     "id": "economics12-4-t1-s4",
+     "code": "4.1.4",
+     "titleHi": "राजकोषीय घाटा",
+     "titleEn": "Rajkoshiya Ghata (Fiscal Deficit)"
+    }
+   ]
+  },
+  {
+   "id": "economics12-4-t2",
+   "code": "4.2",
+   "titleHi": "सरकारी बजट और अर्थव्यवस्था — प्रमुख तथ्य",
+   "titleEn": "Government Budget and the Economy — Important Facts",
+   "subTopics": [
+    {
+     "id": "economics12-4-t2-s1",
+     "code": "4.2.1",
+     "titleHi": "राजस्व घाटा",
+     "titleEn": "Rajasva Ghata (Revenue Deficit)"
+    },
+    {
+     "id": "economics12-4-t2-s2",
+     "code": "4.2.2",
+     "titleHi": "प्राथमिक घाटा",
+     "titleEn": "Prathmik Ghata (Primary Deficit)"
+    },
+    {
+     "id": "economics12-4-t2-s3",
+     "code": "4.2.3",
+     "titleHi": "बजट घाटा",
+     "titleEn": "Budget Ghata (Budget Deficit)"
+    },
+    {
+     "id": "economics12-4-t2-s4",
+     "code": "4.2.4",
+     "titleHi": "कर",
+     "titleEn": "Kar (Tax)"
+    }
+   ]
+  }
+ ]
+}

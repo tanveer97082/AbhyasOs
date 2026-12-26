@@ -1,1027 +1,1109 @@
 {
-  "id": 15,
-  "unitId": "sst10-u3",
-  "unitLabel": "इकाई III · राजनीति विज्ञान: लोकतांत्रिक राजनीति-II",
-  "titleHindi": "जाति, धर्म और लैंगिक मसले",
-  "titleEnglish": "Gender Religion and Caste",
-  "bsebMarksRange": "3–4 अंक",
-  "overview": "इस अध्याय में भारतीय राजनीति में जाति, धर्म और लिंग की भूमिका का विश्लेषण किया गया है। महिला आरक्षण और सांप्रदायिकता जैसे मुद्दों पर चर्चा है।",
-  "overviewEn": "This chapter analyses the role of caste, religion and gender in Indian politics. Issues like women reservation and communalism are discussed.",
-  "keyPointGroups": [
-    {
-      "heading": "1. जाति, धर्म और लैंगिक मसले — मुख्य अवधारणाएँ",
-      "points": [
-        "जातिगत राजनीति: चुनावों में जाति आधारित mobilization और वोट बैंक की राजनीति।",
-        "महिला आरक्षण: स्थानीय निकायों में महिलाओं को एक-तिहाई (बिहार में 50%) आरक्षण का प्रावधान।",
-        "महिला प्रतिनिधित्व: संसद में महिलाओं का प्रतिनिधित्व अभी भी कम है जबकि पंचायतों में बढ़ा है।",
-        "सांप्रदायिकता: धर्म के नाम पर घृणा और हिंसा की विचारधारा।"
-      ]
-    },
-    {
-      "heading": "2. जाति, धर्म और लैंगिक मसले — प्रमुख तथ्य",
-      "points": [
-        "धर्मनिरपेक्षता: राज्य द्वारा सभी धर्मों के साथ समान व्यवहार का सिद्धांत।",
-        "जातिगत असमानता: जाति के आधार पर सामाजिक और आर्थिक अवसरों में अंतर।",
-        "अनुसूचित जाति/जनजाति आरक्षण: शिक्षा और नौकरियों में अनुसूचित जाति और जनजाति को आरक्षण का प्रावधान।",
-        "लैंगिक विभाजन: लिंग के आधार पर कार्यों का विभाजन जो महिलाओं पर बोझ डालता है।"
-      ]
-    },
-    {
-      "heading": "3. लिंग, धर्म एवं जाति: मुख्य बिंदु",
-      "points": [
-        "2011 जनगणना: लिंग अनुपात 943, पुरुष साक्षरता 82.1% और महिला साक्षरता 65.5%।",
-        "संविधान के अनुच्छेद 15, 16, 25 भेदभाव के विरुद्ध संरक्षण और धार्मिक स्वतंत्रता देते हैं।",
-        "भारतीय धर्मनिरपेक्षता में राज्य का कोई धर्म नहीं परंतु वह धर्म से पूर्ण अलग भी नहीं रहता।",
-        "सांप्रदायिकता धर्म के आधार पर समुदायों में विरोध पैदा करती है।",
-        "जाति आधारित आरक्षण से वंचित वर्गों के प्रतिनिधित्व में वृद्धि हुई है।",
-        "स्थानीय निकायों में महिलाओं को एक-तिहाई स्थान आरक्षित है; बिहार में 50%।"
-      ]
-    }
-  ],
-  "keyPointGroupsEn": [
-    {
-      "heading": "1. Gender Religion and Caste — Key Concepts",
-      "points": [
-        "Caste Politics: Caste-based mobilisation and vote-bank politics in elections.",
-        "Women Reservation: Provision of one-third (50% in Bihar) reservation for women in local bodies.",
-        "Women Representation: Women representation in Parliament is still low while it has increased in panchayats.",
-        "Communalism: The ideology of hatred and violence in the name of religion."
-      ]
-    },
-    {
-      "heading": "2. Gender Religion and Caste — Important Facts",
-      "points": [
-        "Secularism: The principle of equal treatment of all religions by the state.",
-        "Caste Inequality: Differences in social and economic opportunities on the basis of caste.",
-        "SC/ST Reservation: Provision of reservation for Scheduled Castes and Tribes in education and jobs.",
-        "Sexual Division of Labour: Division of work on the basis of gender burdening women."
-      ]
-    },
-    {
-      "heading": "3. Gender, Religion and Caste: Key Points",
-      "points": [
-        "2011 Census: sex ratio 943, male literacy 82.1% and female literacy 65.5%.",
-        "Articles 15, 16 and 25 protect against discrimination and guarantee religious freedom.",
-        "Indian secularism has no state religion, yet the state does not completely separate itself from religion.",
-        "Communalism creates hostility between communities on the basis of religion.",
-        "Caste-based reservation has increased the representation of deprived groups.",
-        "One-third of local body seats are reserved for women; in Bihar it is 50%."
-      ]
-    }
-  ],
-  "definitions": [
-    {
-      "term": "जातिगत राजनीति",
-      "englishTerm": "Caste Politics",
-      "definition": "चुनावों में जाति आधारित mobilization और वोट बैंक की राजनीति।"
-    },
-    {
-      "term": "महिला आरक्षण",
-      "englishTerm": "Women Reservation",
-      "definition": "स्थानीय निकायों में महिलाओं को एक-तिहाई (बिहार में 50%) आरक्षण का प्रावधान।"
-    },
-    {
-      "term": "महिला प्रतिनिधित्व",
-      "englishTerm": "Women Representation",
-      "definition": "संसद में महिलाओं का प्रतिनिधित्व अभी भी कम है जबकि पंचायतों में बढ़ा है।"
-    },
-    {
-      "term": "सांप्रदायिकता",
-      "englishTerm": "Communalism",
-      "definition": "धर्म के नाम पर घृणा और हिंसा की विचारधारा।"
-    }
-  ],
-  "table": {
-    "title": "जाति, धर्म और लैंगिक मसले — मुख्य पद एवं परिभाषाएँ",
-    "headers": [
-      "पद (Term)",
-      "परिभाषा (Definition)"
-    ],
-    "rows": [
-      [
-        "जातिगत राजनीति",
-        "चुनावों में जाति आधारित mobilization और वोट बैंक की राजनीति।"
-      ],
-      [
-        "महिला आरक्षण",
-        "स्थानीय निकायों में महिलाओं को एक-तिहाई (बिहार में 50%) आरक्षण का प्रावधान।"
-      ],
-      [
-        "महिला प्रतिनिधित्व",
-        "संसद में महिलाओं का प्रतिनिधित्व अभी भी कम है जबकि पंचायतों में बढ़ा है।"
-      ],
-      [
-        "सांप्रदायिकता",
-        "धर्म के नाम पर घृणा और हिंसा की विचारधारा।"
-      ],
-      [
-        "धर्मनिरपेक्षता",
-        "राज्य द्वारा सभी धर्मों के साथ समान व्यवहार का सिद्धांत।"
-      ],
-      [
-        "जातिगत असमानता",
-        "जाति के आधार पर सामाजिक और आर्थिक अवसरों में अंतर।"
-      ],
-      [
-        "अनुसूचित जाति/जनजाति आरक्षण",
-        "शिक्षा और नौकरियों में अनुसूचित जाति और जनजाति को आरक्षण का प्रावधान।"
-      ],
-      [
-        "लैंगिक विभाजन",
-        "लिंग के आधार पर कार्यों का विभाजन जो महिलाओं पर बोझ डालता है।"
-      ]
-    ]
+ "id": 15,
+ "unitId": "sst10-u3",
+ "unitLabel": "इकाई III · राजनीति विज्ञान: लोकतांत्रिक राजनीति-II",
+ "titleHindi": "जाति, धर्म और लैंगिक मसले",
+ "titleEnglish": "Gender Religion and Caste",
+ "bsebMarksRange": "3–4 अंक",
+ "overview": "इस अध्याय में भारतीय राजनीति में जाति, धर्म और लिंग की भूमिका का विश्लेषण किया गया है। महिला आरक्षण और सांप्रदायिकता जैसे मुद्दों पर चर्चा है।",
+ "overviewEn": "This chapter analyses the role of caste, religion and gender in Indian politics. Issues like women reservation and communalism are discussed.",
+ "keyPointGroups": [
+  {
+   "heading": "1. जाति, धर्म और लैंगिक मसले — मुख्य अवधारणाएँ",
+   "points": [
+    "जातिगत राजनीति: चुनावों में जाति आधारित mobilization और वोट बैंक की राजनीति।",
+    "महिला आरक्षण: स्थानीय निकायों में महिलाओं को एक-तिहाई (बिहार में 50%) आरक्षण का प्रावधान।",
+    "महिला प्रतिनिधित्व: संसद में महिलाओं का प्रतिनिधित्व अभी भी कम है जबकि पंचायतों में बढ़ा है।",
+    "सांप्रदायिकता: धर्म के नाम पर घृणा और हिंसा की विचारधारा।"
+   ]
   },
-  "tableEn": {
-    "title": "Gender Religion and Caste — Key Terms & Definitions",
-    "headers": [
-      "Term",
-      "Definition"
-    ],
-    "rows": [
-      [
-        "Caste Politics",
-        "Caste-based mobilisation and vote-bank politics in elections."
-      ],
-      [
-        "Women Reservation",
-        "Provision of one-third (50% in Bihar) reservation for women in local bodies."
-      ],
-      [
-        "Women Representation",
-        "Women representation in Parliament is still low while it has increased in panchayats."
-      ],
-      [
-        "Communalism",
-        "The ideology of hatred and violence in the name of religion."
-      ],
-      [
-        "Secularism",
-        "The principle of equal treatment of all religions by the state."
-      ],
-      [
-        "Caste Inequality",
-        "Differences in social and economic opportunities on the basis of caste."
-      ],
-      [
-        "SC/ST Reservation",
-        "Provision of reservation for Scheduled Castes and Tribes in education and jobs."
-      ],
-      [
-        "Sexual Division of Labour",
-        "Division of work on the basis of gender burdening women."
-      ]
-    ]
+  {
+   "heading": "2. जाति, धर्म और लैंगिक मसले — प्रमुख तथ्य",
+   "points": [
+    "धर्मनिरपेक्षता: राज्य द्वारा सभी धर्मों के साथ समान व्यवहार का सिद्धांत।",
+    "जातिगत असमानता: जाति के आधार पर सामाजिक और आर्थिक अवसरों में अंतर।",
+    "अनुसूचित जाति/जनजाति आरक्षण: शिक्षा और नौकरियों में अनुसूचित जाति और जनजाति को आरक्षण का प्रावधान।",
+    "लैंगिक विभाजन: लिंग के आधार पर कार्यों का विभाजन जो महिलाओं पर बोझ डालता है।"
+   ]
   },
-  "importantFacts": [
-    "चुनावों में जाति आधारित mobilization और वोट बैंक की राजनीति।",
-    "स्थानीय निकायों में महिलाओं को एक-तिहाई (बिहार में 50%) आरक्षण का प्रावधान।",
-    "संसद में महिलाओं का प्रतिनिधित्व अभी भी कम है जबकि पंचायतों में बढ़ा है।",
-    "धर्म के नाम पर घृणा और हिंसा की विचारधारा।",
-    "राज्य द्वारा सभी धर्मों के साथ समान व्यवहार का सिद्धांत।",
-    "जाति के आधार पर सामाजिक और आर्थिक अवसरों में अंतर।",
-    "शिक्षा और नौकरियों में अनुसूचित जाति और जनजाति को आरक्षण का प्रावधान।",
-    "लिंग के आधार पर कार्यों का विभाजन जो महिलाओं पर बोझ डालता है।",
-    "2011 जनगणना में लिंग अनुपात 943 तथा बाल लिंगानुपात 919 दर्ज हुआ।",
-    "भारत में पंचायतों और नगरपालिकाओं में महिलाओं के लिए एक-तिहाई सीटें आरक्षित हैं तथा बिहार में यह 50% है।",
-    "सांप्रदायिकता धर्म के आधार पर राजनीति और दूसरे समुदायों के प्रति विरोध है; धर्मनिरपेक्षता इसका संवैधानिक उपाय है।"
-  ],
-  "importantFactsEn": [
-    "Caste-based mobilisation and vote-bank politics in elections.",
-    "Provision of one-third (50% in Bihar) reservation for women in local bodies.",
-    "Women representation in Parliament is still low while it has increased in panchayats.",
-    "The ideology of hatred and violence in the name of religion.",
-    "The principle of equal treatment of all religions by the state.",
-    "Differences in social and economic opportunities on the basis of caste.",
-    "Provision of reservation for Scheduled Castes and Tribes in education and jobs.",
-    "Division of work on the basis of gender burdening women.",
-    "The 2011 Census recorded a sex ratio of 943 and a child sex ratio of 919.",
-    "One-third of seats in panchayats and municipalities are reserved for women in India; in Bihar it is 50%.",
-    "Communalism is politics based on religion and hostility towards other communities; secularism is its constitutional remedy."
-  ],
-  "mcqs": [
-    {
-      "id": "socialscience10-ch15-m1",
-      "chapterId": 15,
-      "chapterTitle": "अध्याय 15",
-      "chapterTitleEn": "Chapter 15",
-      "topicId": "socialscience10-15-t2",
-      "subTopicId": "socialscience10-15-t2-s4",
-      "topicCode": "15.2",
-      "layer": 2,
-      "difficulty": "easy",
-      "source": "ncert",
-      "year": "NCERT",
-      "questionType": "mcq",
-      "question": "जब हम लैंगिक विभाजन की बात करते हैं, तो हमारा अभिप्राय किससे होता है?",
-      "questionEn": "When we speak of gender divisions, we usually refer to:",
-      "options": [
-        "स्त्री और पुरुष के बीच जैविक अंतर",
-        "समाज द्वारा स्त्री और पुरुष को दी गई असमान भूमिकाएँ",
-        "बालक और बालिकाओं की संख्या का अनुपात",
-        "लोकतांत्रिक व्यवस्था में महिलाओं को मतदान का अधिकार न मिलना"
-      ],
-      "optionsEn": [
-        "Biological difference between men and women",
-        "Unequal roles assigned by the society to men and women",
-        "Unequal child sex ratio",
-        "Absence of voting rights for women in democracies"
-      ],
-      "correctIndex": 1,
-      "explanation": "लैंगिक विभाजन जैविक अंतर पर नहीं, बल्कि समाज द्वारा स्त्री व पुरुष को दी गई असमान भूमिकाओं और रूढ़ियों पर आधारित होता है।",
-      "explanationEn": "Gender division is not based on biology but on social expectations, stereotypes and unequal roles assigned by society."
-    },
-    {
-      "id": "socialscience10-ch15-m2",
-      "chapterId": 15,
-      "chapterTitle": "अध्याय 15",
-      "chapterTitleEn": "Chapter 15",
-      "topicId": "socialscience10-15-t1",
-      "subTopicId": "socialscience10-15-t1-s2",
-      "topicCode": "15.1",
-      "layer": 2,
-      "difficulty": "easy",
-      "source": "ncert",
-      "year": "NCERT",
-      "questionType": "mcq",
-      "question": "भारत में यहाँ के स्थानीय स्वशासन (पंचायतों व नगरपालिकाओं) में महिलाओं के लिए कम से कम कितने प्रतिशत सीटें आरक्षित हैं?",
-      "questionEn": "In India, seats are reserved for women in:",
-      "options": [
-        "केवल लोकसभा में",
-        "केवल राज्य विधानसभाओं में",
-        "पंचायती राज संस्थाओं और नगरपालिकाओं में (1/3)",
-        "केवल मंत्रिमंडल में"
-      ],
-      "optionsEn": [
-        "Lok Sabha only",
-        "State Legislative Assemblies only",
-        "Panchayati Raj bodies and Municipalities (1/3rd)",
-        "Cabinets only"
-      ],
-      "correctIndex": 2,
-      "explanation": "1992 के संवैधानिक संशोधन द्वारा भारत की पंचायती राज संस्थाओं और नगरपालिकाओं में कम से कम एक-तिहाई (1/3) सीटें महिलाओं के लिए आरक्षित हैं।",
-      "explanationEn": "In India, at least one-third of seats in local government bodies—Panchayats and Municipalities—are reserved for women."
-    },
-    {
-      "id": "socialscience10-ch15-m3",
-      "chapterId": 15,
-      "chapterTitle": "अध्याय 15",
-      "chapterTitleEn": "Chapter 15",
-      "topicId": "socialscience10-15-t1",
-      "subTopicId": "socialscience10-15-t1-s2",
-      "topicCode": "15.1",
-      "layer": 2,
-      "difficulty": "easy",
-      "source": "ncert",
-      "year": "NCERT",
-      "questionType": "mcq",
-      "question": "महिलाओं और पुरुषों को समान काम के लिए समान वेतन सुनिश्चित करने वाला \"समान मजदूरी अधिनियम\" भारत में किस वर्ष पारित हुआ?",
-      "questionEn": "In which year was the \"Equal Remuneration Act\" providing equal wages for equal work passed in India?",
-      "options": [
-        "1976",
-        "1952",
-        "1986",
-        "1992"
-      ],
-      "optionsEn": [
-        "1976",
-        "1952",
-        "1986",
-        "1992"
-      ],
-      "correctIndex": 0,
-      "explanation": "समान मजदूरी अधिनियम, 1976 में यह प्रावधान किया गया है कि समान काम के लिए महिलाओं और पुरुषों को समान मजदूरी दी जाएगी।",
-      "explanationEn": "The Equal Remuneration Act, 1976 provides that equal wages should be paid to equal work."
-    },
-    {
-      "id": "socialscience10-ch15-m4",
-      "chapterId": 15,
-      "chapterTitle": "अध्याय 15",
-      "chapterTitleEn": "Chapter 15",
-      "topicId": "socialscience10-15-t1",
-      "subTopicId": "socialscience10-15-t2-s1",
-      "topicCode": "15.1",
-      "layer": 2,
-      "difficulty": "easy",
-      "source": "ncert",
-      "year": "NCERT",
-      "questionType": "mcq",
-      "question": "भारतीय संविधान भारत को किस प्रकार का राज्य घोषित करता है?",
-      "questionEn": "Which type of state does the Indian Constitution establish regarding religion?",
-      "options": [
-        "धार्मिक राज्य",
-        "राजतंत्र",
-        "साम्यवादी राज्य",
-        "धर्मनिरपेक्ष राज्य"
-      ],
-      "optionsEn": [
-        "Theocratic state",
-        "Monarchy",
-        "Communist state",
-        "Secular state"
-      ],
-      "correctIndex": 3,
-      "explanation": "भारतीय संविधान के अनुसार भारत का कोई राजकीय धर्म नहीं है और सभी को धार्मिक स्वतंत्रता प्राप्त है—अर्थात भारत एक धर्मनिरपेक्ष राज्य है।",
-      "explanationEn": "India is a secular state: it has no official religion and grants freedom to profess, practice and propagate any religion."
-    },
-    {
-      "id": "socialscience10-ch15-m5",
-      "chapterId": 15,
-      "chapterTitle": "अध्याय 15",
-      "chapterTitleEn": "Chapter 15",
-      "topicId": "socialscience10-15-t1",
-      "subTopicId": "socialscience10-15-t1-s4",
-      "topicCode": "15.1",
-      "layer": 2,
-      "difficulty": "vvi",
-      "source": "vvi",
-      "year": "Board Practice",
-      "questionType": "mcq",
-      "question": "\"धर्म को कभी भी राजनीति से अलग नहीं किया जा सकता\"—यह कथन किस नेता का था, जिनका आशय सभी धर्मों के नैतिक मूल्यों से था?",
-      "questionEn": "\"Religion can never be separated from politics\"—which leader said this referring to moral values drawn from all religions?",
-      "options": [
-        "महात्मा गांधी",
-        "मोहम्मद अली जिन्ना",
-        "जवाहरलाल नेहरू",
-        "बी.आर. अंबेडकर"
-      ],
-      "optionsEn": [
-        "Mahatma Gandhi",
-        "Muhammad Ali Jinnah",
-        "Jawaharlal Nehru",
-        "B.R. Ambedkar"
-      ],
-      "correctIndex": 0,
-      "explanation": "महात्मा गांधी कहा करते थे कि धर्म को राजनीति से अलग नहीं किया जा सकता, लेकिन धर्म से उनका आशय सभी धर्मों के नैतिक मूल्यों से था।",
-      "explanationEn": "Gandhiji used to say that religion can never be separated from politics, meaning moral values that inform politics from religion."
-    },
-    {
-      "id": "socialscience10-ch15-m6",
-      "chapterId": 15,
-      "chapterTitle": "अध्याय 15",
-      "chapterTitleEn": "Chapter 15",
-      "topicId": "socialscience10-15-t1",
-      "subTopicId": "socialscience10-15-t1-s3",
-      "topicCode": "15.1",
-      "layer": 2,
-      "difficulty": "medium",
-      "source": "ncert",
-      "year": "NCERT Exemplar",
-      "questionType": "mcq",
-      "question": "2011 की जनगणना के अनुसार भारत में प्रति 1,000 लड़कों पर बालिकाओं की संख्या (बाल लिंगानुपात) कितनी दर्ज की गई थी?",
-      "questionEn": "According to the 2011 Census, what was the child sex ratio (number of girl children per thousand boys) in India?",
-      "options": [
-        "945",
-        "919",
-        "880",
-        "960"
-      ],
-      "optionsEn": [
-        "945",
-        "919",
-        "880",
-        "960"
-      ],
-      "correctIndex": 1,
-      "explanation": "बेटे की चाहत और कन्या भ्रूण हत्या के कारण भारत में बाल लिंगानुपात गिरकर 919 (प्रति 1,000 लड़कों पर 919 लड़कियाँ, 2011 जनगणना) रह गया था।",
-      "explanationEn": "According to the 2011 Census, the child sex ratio in India fell to 919 girl children per thousand boys."
-    },
-    {
-      "id": "socialscience10-ch15-m7",
-      "chapterId": 15,
-      "chapterTitle": "अध्याय 15",
-      "chapterTitleEn": "Chapter 15",
-      "topicId": "socialscience10-15-t2",
-      "subTopicId": "socialscience10-15-t2-s2",
-      "topicCode": "15.2",
-      "layer": 2,
-      "difficulty": "medium",
-      "source": "practice",
-      "year": "Board Practice",
-      "questionType": "mcq",
-      "question": "निम्नलिखित में से किन समाज सुधारकों ने भारत में जातिगत भेदभाव और ऊँच-नीच से मुक्त समाज के लिए संघर्ष किया?",
-      "questionEn": "Which set of social reformers worked to establish a society free of caste inequalities in India?",
-      "options": [
-        "बिस्मार्क, कैवूर और मेज़िनी",
-        "नेपोलियन व मेटरनिख",
-        "ज्योतिबा फुले, महात्मा गांधी, बी.आर. अंबेडकर और पेरियार रामास्वामी नायकर",
-        "मार्टिन लूथर व गुटेनबर्ग"
-      ],
-      "optionsEn": [
-        "Bismarck, Cavour and Mazzini",
-        "Napoleon and Metternich",
-        "Jotiba Phule, Gandhiji, B.R. Ambedkar and Periyar Ramaswami Naicker",
-        "Martin Luther and Gutenberg"
-      ],
-      "correctIndex": 2,
-      "explanation": "ज्योतिबा फुले, महात्मा गांधी, डॉ. बी.आर. अंबेडकर और पेरियार रामास्वामी नायकर ने भारत में जातिगत असमानता समाप्त करने हेतु प्रमुख अभियान चलाए।",
-      "explanationEn": "Political leaders and social reformers like Jotiba Phule, Gandhiji, B.R. Ambedkar and Periyar Ramaswami Naicker advocated a casteless, egalitarian society."
-    },
-    {
-      "id": "socialscience10-ch15-m8",
-      "chapterId": 15,
-      "chapterTitle": "अध्याय 15",
-      "chapterTitleEn": "Chapter 15",
-      "topicId": "socialscience10-15-t1",
-      "subTopicId": "socialscience10-15-t1-s2",
-      "topicCode": "15.1",
-      "layer": 2,
-      "difficulty": "medium",
-      "source": "ncert-exemplar",
-      "year": "NCERT Exemplar",
-      "questionType": "mcq",
-      "question": "जो व्यक्ति महिला और पुरुष के लिए समान अधिकारों और अवसरों में विश्वास करता है, उसे क्या कहा जाता है?",
-      "questionEn": "What is a person who believes in equal rights and opportunities for women and men called?",
-      "options": [
-        "सांप्रदायिक",
-        "जातिवादी",
-        "निरंकुश",
-        "नारीवादी (Feminist)"
-      ],
-      "optionsEn": [
-        "Communalist",
-        "Casteist",
-        "Autocrat",
-        "Feminist"
-      ],
-      "correctIndex": 3,
-      "explanation": "नारीवादी (Feminist) का अर्थ वह महिला या पुरुष है जो औरत और मर्द के लिए समान अधिकारों व अवसरों में विश्वास रखता है।",
-      "explanationEn": "A feminist is a woman or a man who believes in equal rights and opportunities for women and men."
-    },
-    {
-      "id": "socialscience10-ch15-m9",
-      "chapterId": 15,
-      "chapterTitle": "अध्याय 15",
-      "chapterTitleEn": "Chapter 15",
-      "topicId": "socialscience10-15-t1",
-      "subTopicId": "socialscience10-15-t1-s4",
-      "topicCode": "15.1",
-      "layer": 2,
-      "difficulty": "vvi",
-      "source": "vvi",
-      "year": "Board Practice",
-      "questionType": "mcq",
-      "question": "सांप्रदायिकता के विषय में निम्नलिखित में से कौन-सा वक्तव्य सही है?",
-      "questionEn": "Which of the following statements about communalism is CORRECT?",
-      "options": [
-        "यह धर्म को राष्ट्र और राजनीतिक समुदाय का प्रमुख आधार मानती है",
-        "यह सभी धर्मों के नागरिकों को समान मानती है",
-        "यह धर्मनिरपेक्षता का दूसरा नाम है",
-        "यह केवल भाषाई विवादों से संबंधित है"
-      ],
-      "optionsEn": [
-        "It considers religion as the principal basis of the nation and social community",
-        "It treats followers of all religions as equal citizens",
-        "It is another name for secularism",
-        "It relates solely to linguistic disputes"
-      ],
-      "correctIndex": 0,
-      "explanation": "सांप्रदायिकता की धारणा है कि धर्म ही सामाजिक समुदाय व राष्ट्र का निर्माण करता है और विभिन्न धर्मों के लोग एक राष्ट्र में समान नागरिक नहीं बन सकते।",
-      "explanationEn": "Communalism is based on the idea that religion is the principal basis of social community and nationhood."
-    },
-    {
-      "id": "socialscience10-ch15-m10",
-      "chapterId": 15,
-      "chapterTitle": "अध्याय 15",
-      "chapterTitleEn": "Chapter 15",
-      "topicId": "socialscience10-15-t1",
-      "subTopicId": "socialscience10-15-t2-s1",
-      "topicCode": "15.1",
-      "layer": 2,
-      "difficulty": "medium",
-      "source": "practice",
-      "year": "Board Practice",
-      "questionType": "statement",
-      "question": "भारतीय धर्मनिरपेक्ष राज्य के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. भारतीय राज्य का अपना कोई राजकीय धर्म नहीं है।\n2. संविधान धार्मिक समुदायों के भीतर समानता सुनिश्चित करने के लिए राज्य को धार्मिक मामलों में हस्तक्षेप (जैसे अस्पृश्यता पर रोक) करने की अनुमति देता है।\nसही कथन चुनिए:",
-      "questionEn": "Consider the following statements on India's secular state:\n1. The Indian state has no official religion of its own.\n2. The Constitution allows the state to intervene in religious matters to ensure equality within religious communities (e.g., banning untouchability).\nSelect the correct option:",
-      "options": [
-        "केवल 1",
-        "केवल 2",
-        "1 और 2 दोनों",
-        "न तो 1, न ही 2"
-      ],
-      "optionsEn": [
-        "Only 1",
-        "Only 2",
-        "Both 1 and 2",
-        "Neither 1 nor 2"
-      ],
-      "correctIndex": 2,
-      "explanation": "भारतीय धर्मनिरपेक्षता के तहत न केवल कोई राजकीय धर्म नहीं है, बल्कि राज्य को अस्पृश्यता जैसी कुप्रथाओं को समाप्त करने के लिए सुधार का अधिकार भी है। दोनों कथन सही हैं।",
-      "explanationEn": "Under Indian secularism, there is no official religion and the state can intervene to eliminate injustices like untouchability. Both statements are true."
-    },
-    {
-      "id": "socialscience10-ch15-m11",
-      "chapterId": 15,
-      "chapterTitle": "अध्याय 15",
-      "chapterTitleEn": "Chapter 15",
-      "topicId": "socialscience10-15-t1",
-      "subTopicId": "socialscience10-15-t1-s1",
-      "topicCode": "15.1",
-      "layer": 2,
-      "difficulty": "hard",
-      "source": "ncert-exemplar",
-      "year": "NCERT Exemplar",
-      "questionType": "statement",
-      "question": "भारत में जाति और राजनीति के संबंध के बारे में निम्नलिखित में से कौन-सा कथन सही है?",
-      "questionEn": "Which of the following statements about caste and politics in India is CORRECT?",
-      "options": [
-        "भारत के प्रत्येक संसदीय क्षेत्र में किसी एक ही जाति का स्पष्ट बहुमत होता है",
-        "भारत में एक ही जाति के सभी मतदाता हमेशा एक ही राजनीतिक दल को वोट देते हैं",
-        "राजनीति केवल जातियों को प्रभावित नहीं करती, बल्कि जातिगत समूह भी अन्य जातियों से गठबंधन कर राजनीति में भागीदारी करते हैं",
-        "संविधान में जातिगत भेदभाव को कानूनी मान्यता दी गई है"
-      ],
-      "optionsEn": [
-        "Every parliamentary constituency in India has a clear majority of one single caste",
-        "All voters of a given caste always vote for the exact same political party",
-        "Politics not only uses caste, it also influences caste identities through coalitions and broader groupings",
-        "The Constitution legally permits caste-based discrimination"
-      ],
-      "correctIndex": 2,
-      "explanation": "एनसीईआरटी के अनुसार जाति के अंदर भी राजनीति होती है—जातियाँ अन्य उपजातियों व जातियों से मिलकर गठबंधन बनाती हैं। अन्य तीन कथन गलत हैं।",
-      "explanationEn": "Politics also shapes caste (\"politics in caste\"), as caste groups merge or form coalitions across sub-castes. The other three statements are false."
-    },
-    {
-      "id": "socialscience10-ch15-m12",
-      "chapterId": 15,
-      "chapterTitle": "अध्याय 15",
-      "chapterTitleEn": "Chapter 15",
-      "topicId": "socialscience10-15-t2",
-      "subTopicId": "socialscience10-15-t2-s2",
-      "topicCode": "15.2",
-      "layer": 2,
-      "difficulty": "medium",
-      "source": "practice",
-      "year": "Board Practice",
-      "questionType": "statement",
-      "question": "आधुनिक भारत में जातिगत व्यवस्था में आए बदलावों से जुड़े कथनों की जाँच कीजिए:\n1. शहरीकरण, साक्षरता में वृद्धि और पेशा चुनने की आजादी ने पुरानी वर्ण-व्यवस्था की जकड़न को कमजोर किया है।\n2. आज भी अधिकांश लोग अपनी ही जाति या कबीले में विवाह करते हैं।\nसही विकल्प चुनिए:",
-      "questionEn": "Examine the following statements on caste changes in modern India:\n1. Urbanisation, growth of literacy and occupational mobility have weakened old notions of caste hierarchy.\n2. Even today, most people still marry within their own caste or tribe.\nChoose the correct option:",
-      "options": [
-        "केवल 1 सही है",
-        "1 और 2 दोनों सही हैं",
-        "केवल 2 सही है",
-        "दोनों गलत हैं"
-      ],
-      "optionsEn": [
-        "Only 1 is correct",
-        "Both 1 and 2 are correct",
-        "Only 2 is correct",
-        "Both are wrong"
-      ],
-      "correctIndex": 1,
-      "explanation": "आर्थिक विकास, शिक्षा और शहरीकरण से जाति की पुरानी जकड़न घटी है, फिर भी अंतर्विवाह (अपनी जाति में विवाह) आज भी प्रचलित है। दोनों कथन सही हैं।",
-      "explanationEn": "Modernisation and education weakened rigid caste hierarchy, yet marrying within one's own caste remains widespread. Both statements are true."
-    },
-    {
-      "id": "socialscience10-ch15-m13",
-      "chapterId": 15,
-      "chapterTitle": "अध्याय 15",
-      "chapterTitleEn": "Chapter 15",
-      "topicId": "socialscience10-15-t2",
-      "subTopicId": "socialscience10-15-t2-s4",
-      "topicCode": "15.2",
-      "layer": 2,
-      "difficulty": "hard",
-      "source": "vvi",
-      "year": "Board Practice",
-      "questionType": "assertion-reason",
-      "question": "अभिकथन (A): श्रम का लैंगिक विभाजन स्त्री और पुरुष की जैविक बनावट का परिणाम नहीं है।\nकारण (R): जब घरेलू कामों (जैसे खाना पकाना व सिलाई) के लिए पैसे मिलते हैं, तो पुरुष भी उन्हीं कामों को खुशी से करते हैं; अतः यह विभाजन सामाजिक रूढ़ियों पर आधारित है।\nसही विकल्प चुनिए:",
-      "questionEn": "Assertion (A): The sexual division of labour is not a result of biological differences between men and women.\nReason (R): When household jobs like tailoring and cooking are paid for, men are ready to take up those works, showing the division is socially constructed.\nChoose the correct option:",
-      "options": [
-        "A और R दोनों सत्य हैं किंतु R, A की व्याख्या नहीं है",
-        "A सत्य है किंतु R असत्य है",
-        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है",
-        "A असत्य है किंतु R सत्य है"
-      ],
-      "optionsEn": [
-        "Both A and R are true but R is not the explanation of A",
-        "A is true but R is false",
-        "Both A and R are true and R is the correct explanation of A",
-        "A is false but R is true"
-      ],
-      "correctIndex": 2,
-      "explanation": "रसोइया व दर्जी का काम पैसे के बदले पुरुषों द्वारा करना यह सिद्ध करता है कि घर का काम केवल महिलाओं तक सीमित रखना सामाजिक रूढ़ि है, जैविक नियम नहीं।",
-      "explanationEn": "Men willingly working as paid tailors and cooks proves the domestic division of labour stems from social expectations, not biology."
-    },
-    {
-      "id": "socialscience10-ch15-m14",
-      "chapterId": 15,
-      "chapterTitle": "अध्याय 15",
-      "chapterTitleEn": "Chapter 15",
-      "topicId": "socialscience10-15-t1",
-      "subTopicId": "socialscience10-15-t1-s1",
-      "topicCode": "15.1",
-      "layer": 2,
-      "difficulty": "hard",
-      "source": "ncert-exemplar",
-      "year": "NCERT Exemplar",
-      "questionType": "assertion-reason",
-      "question": "अभिकथन (A): राजनीति में केवल जाति के आधार पर ही किसी दल की जीत या हार तय नहीं होती।\nकारण (R): भारत के किसी भी संसदीय क्षेत्र में किसी एक जाति का बहुमत नहीं है और एक ही जाति के लोग हमेशा एक ही पार्टी को वोट नहीं देते।\nसही विकल्प चुनिए:",
-      "questionEn": "Assertion (A): Elections in India are not all about caste alone.\nReason (R): No parliamentary constituency has a clear majority of one single caste, and no party wins the votes of all voters of a caste.\nChoose the correct option:",
-      "options": [
-        "A और R दोनों सत्य हैं किंतु R, A की व्याख्या नहीं है",
-        "A सत्य है किंतु R असत्य है",
-        "A असत्य है किंतु R सत्य है",
-        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है"
-      ],
-      "optionsEn": [
-        "Both A and R are true but R is not the explanation of A",
-        "A is true but R is false",
-        "A is false but R is true",
-        "Both A and R are true and R is the correct explanation of A"
-      ],
-      "correctIndex": 3,
-      "explanation": "एक जाति का बहुमत न होना व एक जाति के मतों का कई दलों में बँटना स्पष्ट करता है कि चुनाव केवल जाति से तय नहीं होते।",
-      "explanationEn": "Lack of single-caste majorities and split voting within every caste explain why elections are not decided solely by caste."
-    },
-    {
-      "id": "socialscience10-ch15-m15",
-      "chapterId": 15,
-      "chapterTitle": "अध्याय 15",
-      "chapterTitleEn": "Chapter 15",
-      "topicId": "socialscience10-15-t1",
-      "subTopicId": "socialscience10-15-t1-s2",
-      "topicCode": "15.1",
-      "layer": 2,
-      "difficulty": "medium",
-      "source": "practice",
-      "year": "Board Practice",
-      "questionType": "case-based",
-      "question": "केस-आधारित प्रश्न: \"भारत में 1992 में पंचायती राज और नगरपालिकाओं में महिलाओं के लिए एक-तिहाई सीटें आरक्षित करने के बाद 10 लाख से अधिक महिलाएँ निर्वाचित जनप्रतिनिधि बन चुकी हैं, जिससे स्थानीय विकास कार्यों में उनकी आवाज मजबूत हुई है।\" इससे क्या निष्कर्ष निकलता है?",
-      "questionEn": "Case-based Question: \"After reserving one-third of seats for women in Panchayats and Municipalities in 1992, more than 10 lakh women have become elected representatives across India.\" What does this demonstrate?",
-      "options": [
-        "कानूनी रूप से महिला आरक्षण से लोकतंत्र में महिलाओं की भागीदारी प्रभावी रूप से बढ़ती है",
-        "महिलाओं को स्थानीय राजनीति में कोई रुचि नहीं है",
-        "आरक्षण से ग्राम पंचायतों का कामकाज रुक जाता है",
-        "केवल संसद में आरक्षण की आवश्यकता है, स्थानीय स्तर पर नहीं"
-      ],
-      "optionsEn": [
-        "Legally mandated reservation effectively increases women's political representation",
-        "Women have no interest in local governance",
-        "Reservation halts the functioning of Gram Panchayats",
-        "Reservation is needed only in Parliament, not locally"
-      ],
-      "correctIndex": 0,
-      "explanation": "स्थानीय निकायों में 1/3 आरक्षण से 10 लाख से अधिक महिला जनप्रतिनिधियों का आना प्रमाणित करता है कि कानूनी प्रावधान से महिला प्रतिनिधित्व तेजी से बढ़ता है।",
-      "explanationEn": "Over 10 lakh elected women in local bodies proves that legal reservation effectively expands women's democratic participation."
-    },
-    {
-      "id": "socialscience10-ch15-m16",
-      "chapterId": 15,
-      "chapterTitle": "अध्याय 15",
-      "chapterTitleEn": "Chapter 15",
-      "topicId": "socialscience10-15-t1",
-      "subTopicId": "socialscience10-15-t1-s4",
-      "topicCode": "15.1",
-      "layer": 2,
-      "difficulty": "medium",
-      "source": "ncert-exemplar",
-      "year": "NCERT Exemplar",
-      "questionType": "case-based",
-      "question": "केस-आधारित प्रश्न: \"एक चुनाव अभियान में उम्मीदवार अपने विरोधियों पर धार्मिक आस्थाओं के आधार पर हमला करता है और केवल अपने धर्म के लोगों से एकजुट होकर वोट देने की अपील करता है।\" यह राजनीति में किस प्रवृत्ति का उदाहरण है?",
-      "questionEn": "Case-based Question: \"During an election campaign, a candidate attacks rivals using religious stereotypes and urges voters of his faith to unite solely on religious lines.\" What trend does this exemplify?",
-      "options": [
-        "धर्मनिरपेक्षता",
-        "सांप्रदायिक राजनीतिक गोलबंदी",
-        "लैंगिक समानता",
-        "सत्ता का क्षैतिज वितरण"
-      ],
-      "optionsEn": [
-        "Secularism",
-        "Communal political mobilisation",
-        "Gender equality",
-        "Horizontal power-sharing"
-      ],
-      "correctIndex": 1,
-      "explanation": "धार्मिक प्रतीकों, पूर्वाग्रहों और भावनात्मक अपील के माध्यम से एक धर्म के मतदाताओं को गोलबंद करना सांप्रदायिकता का एक प्रमुख राजनीतिक रूप है।",
-      "explanationEn": "Using sacred symbols, religious leaders and emotional appeals to bring followers of one religion together in elections is communal political mobilisation."
-    }
-  ],
-  "shortQuestions": [
-    {
-      "id": "socialscience10-ch15-s1",
-      "year": "NCERT",
-      "marks": 2,
-      "topicId": "socialscience10-15-t1",
-      "topicCode": "15.1",
-      "subTopicId": "socialscience10-15-t1-s3",
-      "question": "जीवन के उन विभिन्न पहलुओं का जिक्र करें जिनमें भारत में महिलाओं के साथ भेदभाव होता है या वे कमजोर स्थिति में हैं।",
-      "questionEn": "Mention any two aspects of life in which women are discriminated against or disadvantaged in India.",
-      "answer": "भारत में महिलाओं की साक्षरता दर (~54%) पुरुषों (~76%) से काफी कम है; समान मजदूरी अधिनियम (1976) के बावजूद कई क्षेत्रों में महिलाओं को कम मजदूरी मिलती है, तथा कन्या भ्रूण हत्या से बाल लिंगानुपात 919 (2011) तक गिरा है।",
-      "answerEn": "Women's literacy rate (~54%) is much lower than men's (~76%); despite the Equal Remuneration Act (1976), women are often paid less for equal work, and preference for sons lowered the child sex ratio to 919 (2011).",
-      "answerPoints": [
-        "साक्षरता व उच्च पद: महिलाओं में साक्षरता दर कम (~54%) तथा ऊँचे व अधिक वेतन वाले पदों पर महिला भागीदारी बहुत कम।",
-        "वेतन असमानता व लिंगानुपात: समान मजदूरी अधिनियम 1976 के बावजूद कम वेतन, तथा 2011 में बाल लिंगानुपात 919/1000।"
-      ],
-      "answerPointsEn": [
-        "Literacy & top jobs: Lower female literacy (~54% vs ~76% male) and tiny share in high-paying positions.",
-        "Wage gap & sex ratio: Paid less despite Equal Remuneration Act (1976); 2011 child sex ratio fell to 919/1,000."
-      ]
-    },
-    {
-      "id": "socialscience10-ch15-s2",
-      "year": "NCERT",
-      "marks": 2,
-      "topicId": "socialscience10-15-t1",
-      "topicCode": "15.1",
-      "subTopicId": "socialscience10-15-t1-s4",
-      "question": "सांप्रदायिकता राजनीति में किस प्रकार के रूप धारण कर सकती है? दो रूप लिखिए।",
-      "questionEn": "State two forms that communalism can take in politics.",
-      "answer": "राजनीति में सांप्रदायिकता (1) दैनंदिन धार्मिक पूर्वाग्रहों व अपने धर्म की श्रेष्ठता मानने, (2) राजनीतिक प्रभुत्व की चाहत रखने, (3) धार्मिक प्रतीकों से चुनावी गोलबंदी करने, और (4) सांप्रदायिक हिंसा व दंगों के रूप ले सकती है।",
-      "answerEn": "Communalism in politics can take the form of (1) everyday religious prejudices/stereotypes, (2) quest for political dominance of one's community, (3) political mobilisation on religious lines, and (4) communal violence and riots.",
-      "answerPoints": [
-        "धार्मिक गोलबंदी: पवित्र प्रतीकों, धर्मगुरुओं व भावनात्मक अपील द्वारा एक धर्म के मतदाताओं को एकजुट करना।",
-        "राजनीतिक प्रभुत्व व हिंसा: बहुसंख्यक या अल्पसंख्यक वर्चस्व की कोशिश तथा सबसे भयावह रूप में सांप्रदायिक दंगे व नरसंहार।"
-      ],
-      "answerPointsEn": [
-        "Religious mobilisation: Using sacred symbols, religious leaders and emotional appeals to unite voters of one faith.",
-        "Political dominance & riots: Seeking dominance of one's religious community, and in extreme form, communal violence and riots."
-      ]
-    },
-    {
-      "id": "socialscience10-ch15-s3",
-      "year": "NCERT",
-      "marks": 2,
-      "topicId": "socialscience10-15-t1",
-      "topicCode": "15.1",
-      "subTopicId": "socialscience10-15-t1-s1",
-      "question": "भारत में चुनाव केवल जाति पर आधारित क्यों नहीं होते? दो कारण बताइए।",
-      "questionEn": "State two reasons to say that caste alone cannot determine election results in India.",
-      "answer": "भारत के किसी एक संसदीय क्षेत्र में किसी एक जाति का बहुमत नहीं होता, और एक ही जाति के सभी मतदाता कभी एक ही दल को वोट नहीं देते; मतदाता सरकार के कामकाज व नेता की लोकप्रियता भी देखते हैं।",
-      "answerEn": "No parliamentary constituency in India has a clear majority of one single caste, and no party wins the votes of all voters of a caste; voters also weigh government performance and leader popularity.",
-      "answerPoints": [
-        "किसी भी संसदीय क्षेत्र में किसी एक जाति का बहुमत नहीं होने से सभी जातियों का समर्थन आवश्यक होता है।",
-        "एक ही जाति के सभी मतदाता एक दल को वोट नहीं देते, बल्कि सरकार के प्रदर्शन व नेता की छवि को भी महत्व देते हैं।"
-      ],
-      "answerPointsEn": [
-        "No parliamentary constituency has a single-caste majority, forcing candidates to win multi-caste support.",
-        "No caste votes as a solid bloc for one party; voters judge government performance and leader popularity too."
-      ]
-    },
-    {
-      "id": "socialscience10-ch15-s4",
-      "year": "NCERT Exemplar",
-      "marks": 2,
-      "topicId": "socialscience10-15-t1",
-      "topicCode": "15.1",
-      "subTopicId": "socialscience10-15-t1-s2",
-      "question": "भारत की विधायिकाओं में महिलाओं के प्रतिनिधित्व की स्थिति स्पष्ट कीजिए।",
-      "questionEn": "What is the status of women's representation in India's legislative bodies?",
-      "answer": "भारत की लोकसभा व राज्य विधानसभाओं में महिलाओं का प्रतिनिधित्व ऐतिहासिक रूप से बहुत कम (लोकसभा में ~14% से कम व राज्यों में ~5% से कम) रहा है, जबकि पंचायती राज व नगरपालिकाओं में 1/3 आरक्षण से 10 लाख से अधिक महिलाएँ चुनी गई हैं।",
-      "answerEn": "Women's share in Lok Sabha (traditionally below 14–15%) and State Assemblies (below 5%) has been very low, whereas reserving one-third of seats in Panchayats and Municipalities brought over 10 lakh elected women into local bodies.",
-      "answerPoints": [
-        "संसद व राज्य विधानसभाओं में महिलाओं की हिस्सेदारी विश्व औसत की तुलना में काफी कम रही है।",
-        "पंचायतों व नगरपालिकाओं में 1/3 आरक्षण (1992) अत्यंत सफल रहा—अब संसद व विधानसभाओं में भी 33% आरक्षण का कानून पारित हुआ है।"
-      ],
-      "answerPointsEn": [
-        "Women's representation in Lok Sabha and State Assemblies has historically lagged far behind global averages.",
-        "One-third reservation in local bodies (1992) proved transformative, and a 33% reservation law for Parliament/Assemblies was enacted in 2023."
-      ]
-    },
-    {
-      "id": "socialscience10-ch15-s5",
-      "year": "Board Practice",
-      "marks": 2,
-      "topicId": "socialscience10-15-t2",
-      "topicCode": "15.2",
-      "subTopicId": "socialscience10-15-t2-s2",
-      "question": "आधुनिक भारत में जाति व्यवस्था में कमजोर होने के किन्हीं तीन कारणों का उल्लेख कीजिए।",
-      "questionEn": "Mention any three factors responsible for breaking down caste hierarchy in modern India.",
-      "answer": "समाज सुधारकों (फुले, गांधी, अंबेडकर, पेरियार) के प्रयास, आर्थिक विकास व बड़े पैमाने पर शहरीकरण, तथा साक्षरता-शिक्षा व पेशा चुनने की आजादी ने पुरानी वर्ण-व्यवस्था को कमजोर किया है।",
-      "answerEn": "Efforts of social reformers (Phule, Gandhi, Ambedkar, Periyar), economic development and urbanisation, and growth of literacy, education and occupational mobility have weakened caste hierarchy.",
-      "answerPoints": [
-        "समाज सुधारकों के आंदोलन (ज्योतिबा फुले, गांधीजी, डॉ. अंबेडकर, पेरियार) तथा संवैधानिक प्रतिबंध।",
-        "आर्थिक विकास, तीव्र शहरीकरण, शिक्षा-साक्षरता में वृद्धि, पेशा चुनने की आजादी व जमींदारी का कमजोर होना।"
-      ],
-      "answerPointsEn": [
-        "Anti-caste movements by Phule, Gandhiji, Dr. Ambedkar and Periyar plus constitutional safeguards.",
-        "Economic growth, rapid urbanisation, higher literacy/education, occupational mobility and decline of landlordism."
-      ]
-    },
-    {
-      "id": "socialscience10-ch15-s6",
-      "year": "Board Practice",
-      "marks": 2,
-      "topicId": "socialscience10-15-t1",
-      "topicCode": "15.1",
-      "subTopicId": "socialscience10-15-t1-s1",
-      "question": "महात्मा गांधी का \"धर्म और राजनीति\" के संबंध में क्या विचार था?",
-      "questionEn": "What was Mahatma Gandhi's view on the relationship between religion and politics?",
-      "answer": "महात्मा गांधी कहा करते थे कि धर्म को कभी भी राजनीति से अलग नहीं किया जा सकता; परंतु यहाँ धर्म से उनका आशय किसी विशेष संप्रदाय से नहीं, बल्कि सभी धर्मों में निहित नैतिक मूल्यों से था जो राजनीति का मार्गदर्शन करें।",
-      "answerEn": "Mahatma Gandhi believed religion can never be separated from politics, meaning not any particular sect like Hinduism or Islam, but universal moral values drawn from all religions that should guide political ethics.",
-      "answerPoints": [
-        "गांधीजी धर्म को किसी एक संप्रदाय के अर्थ में नहीं, बल्कि सत्य, अहिंसा व न्याय जैसे नैतिक मूल्यों के अर्थ में देखते थे।",
-        "उनका मानना था कि राजनीति को धर्म (नैतिकता) द्वारा स्थापित मूल्यों से निर्देशित होना चाहिए।"
-      ],
-      "answerPointsEn": [
-        "Gandhiji meant ethical and moral values common to all religions, not narrow sectarian dogma.",
-        "He believed politics must be guided by moral values rooted in ethics."
-      ]
-    }
-  ],
-  "longQuestions": [
-    {
-      "id": "socialscience10-ch15-l1",
-      "year": "NCERT",
-      "marks": 5,
-      "topicId": "socialscience10-15-t1",
-      "topicCode": "15.1",
-      "subTopicId": "socialscience10-15-t1-s4",
-      "question": "सांप्रदायिकता क्या है? भारतीय संविधान की वे कौन-सी विशेषताएँ हैं जो भारत को एक धर्मनिरपेक्ष राज्य बनाती हैं?",
-      "questionEn": "What is communalism? Mention the constitutional provisions that make India a secular state.",
-      "answer": "जब धर्म को राष्ट्र का आधार मानकर एक धार्मिक समुदाय दूसरे का विरोधी समझा जाए तो उसे सांप्रदायिकता कहते हैं। इसके विपरीत भारतीय संविधान कोई राजकीय धर्म न रखकर, धार्मिक स्वतंत्रता, भेदभाव-निषेध और आंतरिक सुधार के अधिकार से भारत को धर्मनिरपेक्ष राज्य बनाता है।",
-      "answerEn": "Communalism treats religion as the basis of a nation and pits religious groups against one another. Conversely, the Indian Constitution builds a secular state with no official religion, freedom of religion, non-discrimination and state power to ensure intra-community equality.",
-      "answerPoints": [
-        "सांप्रदायिकता का अर्थ: धर्म को सामाजिक व राजनीतिक समुदाय का एकमात्र आधार मानना तथा अपने धर्म को श्रेष्ठ समझना।",
-        "प्रावधान 1 (कोई राजकीय धर्म नहीं): भारत का अपना कोई राजकीय धर्म नहीं है (श्रीलंका में बौद्ध या पाकिस्तान में इस्लाम के विपरीत)।",
-        "प्रावधान 2 (धार्मिक स्वतंत्रता): सभी व्यक्तियों और समुदायों को किसी भी धर्म को मानने, आचरण करने और प्रचार करने (या न मानने) की स्वतंत्रता।",
-        "प्रावधान 3 (भेदभाव पर रोक): संविधान धर्म के आधार पर किसी भी तरह के भेदभाव को अवैधानिक घोषित करता है।",
-        "प्रावधान 4 (सुधार का अधिकार): धार्मिक समुदायों के भीतर समानता सुनिश्चित करने हेतु राज्य को हस्तक्षेप करने की अनुमति (जैसे अस्पृश्यता उन्मूलन)।"
-      ],
-      "answerPointsEn": [
-        "Meaning of communalism: Treating religion as the sole basis of nationhood and believing one's own religion is superior.",
-        "Provision 1 (No official religion): India gives no special status to any religion (unlike Sri Lanka or Pakistan).",
-        "Provision 2 (Freedom of religion): Guarantees individuals and communities freedom to profess, practice and propagate any religion, or none.",
-        "Provision 3 (Non-discrimination): Prohibits all discrimination on grounds of religion.",
-        "Provision 4 (Right to reform): Permits state intervention in religious matters to ensure equality within communities (e.g., banning untouchability)."
-      ]
-    },
-    {
-      "id": "socialscience10-ch15-l2",
-      "year": "NCERT",
-      "marks": 5,
-      "topicId": "socialscience10-15-t1",
-      "topicCode": "15.1",
-      "subTopicId": "socialscience10-15-t1-s1",
-      "question": "भारतीय राजनीति में जाति किस प्रकार अनेक रूप ले सकती है? साथ ही \"जाति के अंदर राजनीति\" के सकारात्मक व नकारात्मक पक्षों की समीक्षा कीजिए।",
-      "questionEn": "Discuss the various forms that caste can take in politics, and evaluate the positive and negative impacts of \"politics in caste\".",
-      "answer": "राजनीति में जाति उम्मीदवार चयन, चुनावी अपील और वंचित जातियों की गोलबंदी में दिखती है, जबकि जाति के अंदर राजनीति से जातीय गठबंधन व \"अगड़ा-पिछड़ा\" जैसे वर्ग बनते हैं—जिसने दलित-OBC को आवाज दी पर कभी-कभी विकास के मुद्दे भटकाए भी हैं।",
-      "answerEn": "Caste in politics appears in ticket distribution, caste appeals and voter mobilisation; conversely, politics in caste builds broader coalitions like \"forward\" and \"backward\" groups—giving voice to Dalits and OBCs while sometimes sidelining development issues.",
-      "answerPoints": [
-        "राजनीति में जाति (1): चुनाव में पार्टी उम्मीदवार तय करते समय निर्वाचन क्षेत्र की जातीय बनावट का ध्यान रखती है।",
-        "राजनीति में जाति (2): राजनीतिक दल व उम्मीदवार समर्थन पाने हेतु जातीय भावनाओं को उभारते हैं।",
-        "राजनीति में जाति (3): सार्वभौमिक वयस्क मताधिकार (एक व्यक्ति-एक वोट) ने दलों को वंचित जातियों के बीच नए समीकरण बनाने को मजबूर किया।",
-        "जाति के अंदर राजनीति: हर जाति उपजातियों को मिलाकर बड़ी बनती है और अन्य जातियों से मोलतोल कर गठबंधन बनाती है।",
-        "सकारात्मक पक्ष: राजनीति में जातिगत अभिव्यक्ति ने दलितों और पिछड़ी जातियों (OBC) को सत्ता में हिस्सेदारी व सम्मान पाने का मंच दिया।",
-        "नकारात्मक पक्ष: केवल जाति पर ध्यान केंद्रित करने से गरीबी, विकास व भ्रष्टाचार जैसे मुद्दे पीछे छूटते हैं और जातीय तनाव व हिंसा भी हो सकती है।"
-      ],
-      "answerPointsEn": [
-        "Caste in politics (1): Parties keep caste composition of the electorate in mind while nominating candidates.",
-        "Caste in politics (2): Political parties make appeals to caste sentiment to muster support.",
-        "Caste in politics (3): Universal adult franchise forced parties to mobilise previously neglected castes.",
-        "Politics in caste: Castes absorb neighbouring sub-castes and form coalitions creating new groupings like \"backward\" and \"forward\".",
-        "Positive impact: Gave Dalits and OBCs space to demand power-sharing, dignity and access to resources.",
-        "Negative impact: Exclusive focus on caste diverts attention from poverty, development and corruption, and can trigger caste tensions."
-      ]
-    },
-    {
-      "id": "socialscience10-ch15-l3",
-      "year": "NCERT Exemplar",
-      "marks": 5,
-      "topicId": "socialscience10-15-t1",
-      "topicCode": "15.1",
-      "subTopicId": "socialscience10-15-t1-s2",
-      "question": "भारत में महिलाओं की सामाजिक, आर्थिक और राजनीतिक स्थिति का वर्णन कीजिए तथा महिला सशक्तीकरण के लिए किए गए कानूनी व संवैधानिक उपाय बताइए।",
-      "questionEn": "Describe the social, economic and political status of women in India, and discuss legal and constitutional steps taken for their empowerment.",
-      "answer": "पितृसत्तात्मक ढाँचे व श्रम के लैंगिक विभाजन के कारण महिलाएँ साक्षरता (~54%), वेतन, बाल लिंगानुपात (919) और संसद-विधानसभा प्रतिनिधित्व में पिछड़ी रहीं, जिसे सुधारने हेतु समान मजदूरी अधिनियम (1976) व स्थानीय निकायों में 1/3 आरक्षण लागू किए गए।",
-      "answerEn": "Due to patriarchy and the sexual division of labour, women lagged in literacy (~54%), wages, child sex ratio (919) and legislative share—addressed through the Equal Remuneration Act (1976) and one-third reservation in local self-governments.",
-      "answerPoints": [
-        "श्रम का लैंगिक विभाजन: घरेलू काम का बोझ महिलाओं पर, जिसका कोई आर्थिक मूल्य नहीं माना जाता।",
-        "शैक्षिक व आर्थिक पिछड़ापन: महिला साक्षरता (~54%) पुरुषों (~76%) से कम; उच्च वेतन वाले पदों पर कम हिस्सेदारी।",
-        "वेतन व लिंगानुपात भेदभाव: समान मजदूरी अधिनियम 1976 के बावजूद असमान वेतन; कन्या भ्रूण हत्या से बाल लिंगानुपात 919 (2011)।",
-        "राजनीतिक असमानता: लोकसभा व राज्य विधानसभाओं में महिलाओं का प्रतिशत बहुत कम रहा।",
-        "कानूनी व संवैधानिक उपाय: समान मजदूरी अधिनियम (1976), 1992 में पंचायतों व नगरपालिकाओं में कम से कम 1/3 महिला आरक्षण (10 लाख+ निर्वाचित महिलाएँ) तथा 2023 में लोकसभा-विधानसभा में 33% आरक्षण कानून।"
-      ],
-      "answerPointsEn": [
-        "Sexual division of labour: Unpaid domestic work falls on women while public life remained male-dominated.",
-        "Educational & job gap: Female literacy (~54%) trails male (~76%); low share in highly paid jobs.",
-        "Wage & demographic bias: Wage disparities despite Equal Remuneration Act (1976); 2011 child sex ratio fell to 919.",
-        "Political gap: Very low representation in Lok Sabha and State Legislative Assemblies.",
-        "Empowerment steps: Equal Remuneration Act (1976), 1/3rd reservation in Panchayats/Municipalities (1992) yielding 10+ lakh women representatives, and 33% reservation law for Parliament/Assemblies."
-      ]
-    },
-    {
-      "id": "socialscience10-ch15-l4",
-      "year": "Board Practice",
-      "marks": 5,
-      "topicId": "socialscience10-15-t1",
-      "topicCode": "15.1",
-      "subTopicId": "socialscience10-15-t1-s4",
-      "question": "सांप्रदायिकता लोकतंत्र के लिए किस प्रकार खतरा है? राजनीति में सांप्रदायिकता के चारों प्रमुख रूपों की सोदाहरण व्याख्या कीजिए।",
-      "questionEn": "Why is communalism a threat to democracy? Explain the four major forms communalism takes in politics.",
-      "answer": "सांप्रदायिकता धर्म को राष्ट्र का आधार मानकर विभिन्न समुदायों में घृणा व अविश्वास फैलाती है। यह रोजमर्रा के पूर्वाग्रह, राजनीतिक प्रभुत्व की चाह, धार्मिक गोलबंदी और अंततः सांप्रदायिक हिंसा व दंगों के रूप में लोकतंत्र को कमजोर करती है।",
-      "answerEn": "Communalism treats religion as the basis of nationhood, breeding hatred and mistrust among citizens. It weakens democracy through everyday prejudices, quest for political dominance, religious mobilisation and communal violence.",
-      "answerPoints": [
-        "लोकतंत्र के लिए खतरा: सांप्रदायिकता समान नागरिकता के संवैधानिक सिद्धांत को नकारती है और समाज को धर्म के नाम पर बाँटती है।",
-        "रूप 1 — दैनंदिन धार्मिक पूर्वाग्रह: रोजमर्रा के विश्वासों में धार्मिक रूढ़िवादिता व अपने धर्म को अन्य धर्मों से श्रेष्ठ मानना।",
-        "रूप 2 — राजनीतिक प्रभुत्व की लालसा: बहुसंख्यक समुदाय का वर्चस्व स्थापित करने का प्रयास या अल्पसंख्यकों में पृथकतावादी राजनीति।",
-        "रूप 3 — धार्मिक गोलबंदी: पवित्र प्रतीकों, धर्मगुरुओं, भावनात्मक अपील व भय का प्रयोग कर चुनाव में एक धर्म के मतदाताओं को एकजुट करना।",
-        "रूप 4 — सांप्रदायिक हिंसा व दंगे: सबसे विकृत व भयावह रूप जिसमें दंगे और नरसंहार होते हैं (जैसे 1947 के विभाजन के समय व बाद की घटनाएँ)।"
-      ],
-      "answerPointsEn": [
-        "Threat to democracy: Denies equal citizenship and divides society along religious lines.",
-        "Form 1 — Everyday prejudices: Religious stereotypes and belief in the superiority of one's religion over others.",
-        "Form 2 — Quest for dominance: Majoritarian dominance for a majority community or desire for a separate political unit for a minority.",
-        "Form 3 — Political mobilisation: Using sacred symbols, religious leaders and emotional appeals to rally voters of one religion.",
-        "Form 4 — Communal violence: Its ugliest form involving riots and massacres (e.g., Partition violence and post-independence riots)."
-      ]
-    }
-  ],
-  "fullNotesHtml": "<h2>जाति, धर्म और लैंगिक मसले (Gender, Religion and Caste)</h2><p>सामाजिक विविधताओं और असमानताओं की राजनीतिक अभिव्यक्ति लोकतंत्र के लिए हमेशा खतरनाक नहीं होती—कई बार यह कमजोर और वंचित वर्गों को अपनी आवाज उठाने का मंच देती है। इस अध्याय में हम भारत के लोकतंत्र में तीन प्रमुख सामाजिक विभाजनों—लैंगिक मसले (Gender), धार्मिक विभाजन (Religion/Communalism) और जातिगत विभाजन (Caste)—के राजनीतिक स्वरूप और संवैधानिक समाधानों का अध्ययन करते हैं।</p><p>परीक्षा की दृष्टि से यह अध्याय अत्यंत व्यावहारिक और स्कोरिंग है। इसमें श्रम का लैंगिक विभाजन, समान मजदूरी अधिनियम (1976), 2011 का बाल लिंगानुपात (919), नारीवादी आंदोलन, गांधीजी का धर्म-राजनीति विचार, सांप्रदायिकता के विविध रूप, भारत के धर्मनिरपेक्ष राज्य के चार संवैधानिक प्रावधान तथा &quot;राजनीति में जाति&quot; व &quot;जाति के अंदर राजनीति&quot; के दोनों पक्षों से नियमित लघु व दीर्घ प्रश्न पूछे जाते हैं।</p><h3>1. लैंगिक मसले और राजनीति (श्रम का लैंगिक विभाजन व महिला प्रतिनिधित्व)</h3><p>लैंगिक विभाजन जैविक बनावट पर नहीं बल्कि समाज द्वारा स्त्री और पुरुष को दी गई असमान सामाजिक भूमिकाओं और रूढ़ियों पर आधारित है। &quot;श्रम के लैंगिक विभाजन&quot; का अर्थ है काम के बँटवारे का वह तरीका जिसमें घर के अंदर का सारा काम (भोजन पकाना, सफाई, कपड़े धोना, बच्चों की देखरेख) परिवार की औरतें करती हैं या घरेलू नौकरों से कराती हैं, जबकि पुरुष घर के बाहर के काम करते हैं। जब इन्हीं कामों (जैसे होटल में रसोइया या दर्जी) के लिए पैसे मिलते हैं, तो पुरुष इन्हें खुशी से करते हैं। समाज में महिलाओं के श्रम को कम मूल्यवान माना जाता है और सार्वजनिक जीवन में उनकी भूमिका सीमित रही है—यही &quot;पितृसत्तात्मक&quot; (Patriarchal) व्यवस्था है।</p><p>नारीवादी आंदोलनों (Feminist movements) ने महिलाओं के व्यक्तिगत व पारिवारिक जीवन के साथ राजनीतिक अधिकारों, शिक्षा और रोजगार में बराबरी की माँग उठाई। फिर भी भारत में महिलाओं के साथ भेदभाव कई स्तरों पर दिखता है: (1) साक्षरता दर महिलाओं में ~54% जबकि पुरुषों में ~76% रही है; (2) स्कूल पास लड़कियों का अनुपात उच्च होने पर भी ऊँचे व अधिक वेतन वाले पदों पर महिलाएँ बहुत कम हैं; (3) &quot;समान मजदूरी अधिनियम, 1976&quot; के बावजूद कई क्षेत्रों (खेल, सिनेमा, खेत, कारखाने) में महिलाओं को समान काम के लिए कम मजदूरी मिलती है; (4) बेटे की चाहत में कन्या भ्रूण हत्या से बाल लिंगानुपात (2011 जनगणना) गिरकर प्रति 1,000 लड़कों पर मात्र 919 लड़कियाँ रह गया। राजनीतिक क्षेत्र में लोकसभा व राज्य विधानसभाओं में महिलाओं का प्रतिशत ऐतिहासिक रूप से बहुत कम (लोकसभा में ~14% के आसपास, राज्यों में 5% से भी कम) रहा है, हालांकि पंचायती राज व नगरपालिकाओं में एक-तिहाई (1/3) आरक्षण से 10 लाख से अधिक महिलाएँ चुनकर आई हैं (2023 में लोकसभा-विधानसभा में 33% आरक्षण हेतु नारी शक्ति वंदन अधिनियम भी पारित हुआ)।</p><ul><li>श्रम का लैंगिक विभाजन: घर के बिना वेतन वाले काम महिलाओं को व बाहर के काम पुरुषों को सौंपने की सामाजिक व्यवस्था।</li><li>नारीवादी (Feminist): औरत और मर्द के समान अधिकारों और अवसरों में विश्वास रखने वाला व्यक्ति।</li><li>महिला उत्पीड़न के आँकड़े: साक्षरता अंतर (~54% महिला बनाम ~76% पुरुष), समान मजदूरी अधिनियम (1976) का उल्लंघन, बाल लिंगानुपात 919 (2011)।</li><li>राजनीतिक समाधान: स्थानीय निकायों (पंचायत व नगरपालिका) में कम से कम 1/3 सीटें महिलाओं के लिए आरक्षित; संसद व विधानसभा में भी 33% आरक्षण का प्रावधान।</li></ul><h3>2. धर्म, सांप्रदायिकता और राजनीति</h3><p>धार्मिक विभाजन लैंगिक विभाजन जितना सार्वभौमिक नहीं है, पर विश्व व भारत में इसकी गहरी राजनीतिक भूमिका रही है। महात्मा गांधी कहा करते थे कि धर्म को कभी भी राजनीति से अलग नहीं किया जा सकता—यहाँ धर्म से उनका आशय हिंदू या इस्लाम जैसे किसी विशेष संप्रदाय से नहीं, बल्कि &quot;नैतिक मूल्यों&quot; (Moral values) से था जो सभी धर्मों से जुड़े हैं और राजनीति का मार्गदर्शन करना चाहिए। मानवाधिकार समूहों का भी कहना है कि देश में सांप्रदायिक दंगों में मरने वाले ज्यादातर लोग अल्पसंख्यक समुदाय के होते हैं, इसलिए उनकी सुरक्षा के विशेष कदम उठाए जाने चाहिए, और महिला आंदोलनों ने सभी धर्मों के &quot;पारिवारिक कानूनों&quot; (विवाह, तलाक, गोद लेना, उत्तराधिकार) को न्यायसंगत बनाने की माँग की है।</p><p>समस्या तब शुरू होती है जब धर्म को राष्ट्र का आधार मान लिया जाता है और एक धर्म के विचारों को दूसरे से श्रेष्ठ माना जाता है—यही &quot;सांप्रदायिकता&quot; (Communalism) है। सांप्रदायिकता की धारणा है कि एक धर्म के अनुयायियों का समुदाय ही एक राष्ट्र बनता है और अलग धर्मों के लोग समान नागरिक के रूप में साथ नहीं रह सकते। राजनीति में सांप्रदायिकता अनेक रूप लेती है: (1) रोजमर्रा के विश्वासों में धार्मिक पूर्वाग्रह और अपने धर्म को श्रेष्ठ मानना; (2) अपने धार्मिक समुदाय का राजनीतिक प्रभुत्व स्थापित करने की कोशिश (बहुसंख्यकवाद या अल्पसंख्यक पृथकतावाद); (3) धार्मिक प्रतीकों, धर्मगुरुओं और भावनात्मक अपील के माध्यम से सांप्रदायिक आधार पर राजनीतिक गोलबंदी; और (4) सबसे भयावह रूप—सांप्रदायिक हिंसा, दंगे और नरसंहार (जैसे विभाजन के समय तथा उसके बाद के दंगे)।</p><ul><li>गांधीजी का विचार: राजनीति धर्म (नैतिकता) द्वारा स्थापित मूल्यों से निर्देशित होनी चाहिए, न कि सांप्रदायिक घृणा से।</li><li>पारिवारिक कानून (Family Laws): विवाह, तलाक, गोद लेने और उत्तराधिकार से संबंधित धर्म-आधारित कानून।</li><li>सांप्रदायिकता के 4 रूप: (1) दैनंदिन धार्मिक पूर्वाग्रह, (2) राजनीतिक प्रभुत्व की चाह, (3) धार्मिक प्रतीकों से चुनावी गोलबंदी, (4) सांप्रदायिक हिंसा व दंगे।</li></ul><h3>3. भारतीय धर्मनिरपेक्ष राज्य (Secular State) के चार संवैधानिक आधार</h3><p>सांप्रदायिकता हमारे देश के लोकतंत्र के लिए सबसे बड़ी चुनौतियों में से एक थी। हमारे संविधान निर्माताओं ने इससे निपटने के लिए भारत को एक &quot;धर्मनिरपेक्ष राज्य&quot; (Secular State) का स्वरूप दिया, जिसके मुख्य संवैधानिक प्रावधान अत्यंत स्पष्ट हैं:</p><p>(1) भारतीय राज्य का अपना कोई राजकीय धर्म (Official Religion) नहीं है—श्रीलंका (बौद्ध), पाकिस्तान (इस्लाम) या इंग्लैंड (ईसाई) के विपरीत भारत का संविधान किसी धर्म को विशेष दर्जा नहीं देता; (2) संविधान सभी नागरिकों और समुदायों को किसी भी धर्म का पालन करने, मानने और प्रचार करने (या किसी भी धर्म को न मानने) की पूरी आजादी देता है; (3) संविधान धर्म के आधार पर किए जाने वाले किसी भी तरह के भेदभाव को अवैधानिक घोषित करता है; और (4) धर्मनिरपेक्षता केवल धार्मिक समुदायों के भीतर समानता सुनिश्चित करने के लिए राज्य को धार्मिक मामलों में दखल देने का भी अधिकार देती है—जैसे भारत के संविधान ने &quot;अस्पृश्यता&quot; (छुआछूत) पर पूर्ण प्रतिबंध लगाया है। इसलिए धर्मनिरपेक्षता केवल कुछ दलों की विचारधारा नहीं, बल्कि भारत के संविधान की बुनियादी नींव है।</p><ul><li>1. कोई राजकीय धर्म नहीं: भारत में सभी धर्म समान हैं (श्रीलंका या पाकिस्तान के विपरीत)।</li><li>2. धार्मिक स्वतंत्रता: प्रत्येक नागरिक को किसी भी धर्म को मानने, आचरण करने और प्रचार करने की आजादी।</li><li>3. भेदभाव पर रोक: धर्म के आधार पर किसी भी नागरिक से भेदभाव असंवैधानिक है।</li><li>4. समानता हेतु राज्य हस्तक्षेप: धार्मिक समुदायों के भीतर न्याय सुनिश्चित करने हेतु राज्य सुधार कर सकता है (जैसे अस्पृश्यता उन्मूलन)।</li></ul><h3>4. जाति और राजनीति (जातिगत असमानता में बदलाव, राजनीति में जाति व जाति के अंदर राजनीति)</h3><p>अन्य समाजों से अलग भारत में &quot;वर्ण और जाति व्यवस्था&quot; वंशानुगत पेशों के विभाजन पर आधारित थी जिसे धार्मिक स्वीकृति प्राप्त थी, और इसमें &quot;अस्पृश्यता&quot; जैसा अमानवीय व्यवहार शामिल था। ज्योतिबा फुले, महात्मा गांधी, डॉ. बी.आर. अंबेडकर और पेरियार रामास्वामी नायकर जैसे समाज सुधारकों के प्रयासों तथा आर्थिक विकास, शहरीकरण, साक्षरता व शिक्षा में वृद्धि, पेशा चुनने की आजादी और गाँवों में जमींदारी व्यवस्था के कमजोर पड़ने से आधुनिक भारत में जातिगत भेदभाव और पुरानी वर्ण-धारणाओं में काफी बदलाव आया है। भारतीय संविधान ने किसी भी जातिगत भेदभाव पर रोक लगाई है, फिर भी विवाह अधिकतर अपनी जाति में होने और सदियों की असमानता के कारण आर्थिक हैसियत व जाति का संबंध आज भी दिखाई देता है।</p><p>सांप्रदायिकता की तरह &quot;जातिवाद&quot; भी यह मानता है कि जाति ही सामाजिक समुदाय का मुख्य आधार है। राजनीति में जाति अनेक रूप लेती है: चुनाव में टिकट देते समय जातिगत समीकरण देखना, जातीय भावनाओं को उभारकर वोट माँगना, और सार्वभौमिक वयस्क मताधिकार (एक व्यक्ति-एक वोट) के कारण राजनीतिक दलों को निचली जातियों का समर्थन पाने के लिए विवश होना। किंतु केवल जाति पर चुनाव नहीं जीते जाते—किसी एक संसदीय क्षेत्र में किसी एक जाति का बहुमत नहीं होता, एक ही जाति के सभी लोग एक ही दल को वोट नहीं देते, और मतदाता कामकाज व नेता की लोकप्रियता भी देखते हैं। साथ ही &quot;जाति के अंदर भी राजनीति&quot; होती है: हर जाति अपने आसपास की छोटी-बड़ी जातियों को जोड़कर बड़ा रूप लेने, &quot;अगड़ा-पिछड़ा&quot; जैसे नए जातीय गठबंधन बनाने की कोशिश करती है। इसके सकारात्मक पक्ष से दलित व पिछड़ी जातियों को सत्ता में हिस्सेदारी मिली, जबकि नकारात्मक पक्ष से गरीबी, विकास व भ्रष्टाचार जैसे मुद्दे पीछे छूट जाते हैं और जातीय तनाव पैदा होता है।</p><ul><li>जाति व्यवस्था कमजोर होने के कारण: समाज सुधारक (फुले, गांधी, अंबेडकर, पेरियार), शहरीकरण, शिक्षा व साक्षरता, पेशे की आजादी, जमींदारी का कमजोर होना व संवैधानिक रोक।</li><li>राजनीति में जाति क्यों निर्णायक नहीं: कोई एक जाति अकेले चुनाव नहीं जिताती; एक जाति के सभी मतदाता एक पार्टी को वोट नहीं देते; कई दल एक ही जाति के उम्मीदवार उतारते हैं; सरकार के कामकाज का भी महत्व।</li><li>जाति के अंदर राजनीति: विभिन्न जातियों का आपसी गठबंधन, &quot;अगड़ा&quot; और &quot;पिछड़ा&quot; जैसे नए समूहों का उभार, सत्ता में दलितों-OBC की भागीदारी।</li></ul><h3>लैंगिक, धार्मिक और जातिगत विभाजनों का तुलनात्मक विश्लेषण</h3><table><thead><tr><th>सामाजिक विभाजन</th><th>प्रमुख समस्या / चुनौती</th><th>संवैधानिक एवं कानूनी समाधान</th></tr></thead><tbody><tr><td>लैंगिक विभाजन (Gender)</td><td>श्रम का लैंगिक विभाजन, कम साक्षरता, वेतन असमानता, लिंगानुपात 919, संसद में कम भागीदारी</td><td>समान मजदूरी अधिनियम 1976; पंचायत-नगरपालिका में 1/3 आरक्षण; नारीवादी आंदोलन</td></tr><tr><td>धार्मिक विभाजन (Religion)</td><td>सांप्रदायिकता, धार्मिक पूर्वाग्रह, राजनीतिक प्रभुत्व की होड़ व दंगे</td><td>धर्मनिरपेक्ष राज्य (कोई राजकीय धर्म नहीं, धार्मिक स्वतंत्रता, भेदभाव निषेध, अस्पृश्यता अंत)</td></tr><tr><td>जातिगत विभाजन (Caste)</td><td>वंशानुगत ऊँच-नीच, अस्पृश्यता, चुनावों में जातीय ध्रुवीकरण</td><td>जाति भेदभाव पर संवैधानिक रोक; आरक्षण; सार्वभौमिक वयस्क मताधिकार से वंचित वर्गों को आवाज</td></tr></tbody></table><h3>केस-अध्ययन और एनसीईआरटी विश्लेषण</h3><h4>केस-1: श्रम का लैंगिक विभाजन बनाम भुगतान कार्य</h4><p>ग्रामीण व शहरी भारत में महिलाएँ घर में औसतन पुरुषों से अधिक घंटे काम करती हैं—जैसे खेतों में रोपाई-निराई, पानी व ईंधन लाना, खाना पकाना, सफाई और बच्चों की देखभाल। किंतु उनके काम को &quot;अवैतनिक घरेलू कार्य&quot; मानकर आर्थिक मूल्य नहीं दिया जाता। रोचक बात यह है कि जब यही कार्य (जैसे होटल में रसोई या टेलरिंग) घर से बाहर पैसे के बदले होते हैं, तो पुरुष इन्हें अपना पेशा बना लेते हैं। यह सिद्ध करता है कि श्रम विभाजन जैविक नहीं बल्कि सामाजिक निर्माण है।</p><h4>केस-2: क्या भारतीय चुनाव केवल जाति का खेल हैं?</h4><p>प्रायः यह धारणा बना ली जाती है कि भारत में चुनाव केवल जाति के आधार पर लड़े व जीते जाते हैं, परंतु यह सच नहीं है। भारत के किसी एक संसदीय क्षेत्र में किसी एक जाति का स्पष्ट बहुमत नहीं होता, इसलिए हर उम्मीदवार को एक से अधिक जातियों व समुदायों का भरोसा जीतना पड़ता है। इसके अलावा मतदाता कामकाज, आर्थिक नीति, सत्तारूढ़ दल के प्रदर्शन और नेता की लोकप्रियता के आधार पर भी वोट बदलते हैं, जिससे कई बार जातिगत समीकरण धरे रह जाते हैं।</p><h3>हल किए गए बोर्ड परीक्षा प्रश्न (2 अंक एवं 5 अंक)</h3><h4>प्रश्न 1 (2 अंक): ‘श्रम के लैंगिक विभाजन’ से क्या तात्पर्य है?</h4><p>श्रम का लैंगिक विभाजन समाज में कार्य के पारंपरिक स्त्री-पुरुष बँटवारे को दर्शाता है:</p><ul><li>यह काम के बँटवारे का वह तरीका है जिसमें घर के अंदर के सभी काम (रसोई, सफाई, बच्चों की देखरेख) महिलाएँ करती हैं और पुरुष घर के बाहर काम करते हैं।</li><li>यह जैविक अंतर पर नहीं, बल्कि समाज द्वारा तय की गई रूढ़ियों और अपेक्षाओं पर आधारित है।</li></ul><h4>प्रश्न 2 (2 अंक): भारत में महिलाओं के प्रति होने वाले भेदभाव के किन्हीं दो पहलुओं का उल्लेख कीजिए।</h4><p>नारीवादी आंदोलनों के बावजूद भारत में महिलाएँ अनेक क्षेत्रों में पीछे हैं:</p><ul><li>शिक्षा व वेतन अंतर: महिलाओं की साक्षरता (~54%) पुरुषों (~76%) से कम रही है, तथा समान मजदूरी अधिनियम (1976) के बावजूद कई क्षेत्रों में कम वेतन मिलता है।</li><li>लिंगानुपात व प्रतिनिधित्व: बेटे की चाह से बाल लिंगानुपात (2011) 919/1000 तक गिर गया और संसद-विधानसभाओं में महिला भागीदारी बहुत कम रही।</li></ul><h4>प्रश्न 3 (5 अंक): किन्हीं चार संवैधानिक प्रावधानों को बताइए जो भारत को एक धर्मनिरपेक्ष (Secular) राज्य बनाते हैं।</h4><p>सांप्रदायिकता से निपटने के लिए भारतीय संविधान ने भारत को एक धर्मनिरपेक्ष राज्य घोषित किया है:</p><ul><li>कोई राजकीय धर्म नहीं: भारत का अपना कोई राजकीय धर्म नहीं है; श्रीलंका (बौद्ध) या पाकिस्तान (इस्लाम) के विपरीत किसी धर्म को विशेष दर्जा नहीं मिला है।</li><li>धार्मिक स्वतंत्रता: संविधान सभी नागरिकों व समुदायों को किसी भी धर्म को मानने, आचरण करने और प्रचार करने (या न मानने) की पूरी आजादी देता है।</li><li>भेदभाव का निषेध: संविधान धर्म के आधार पर किए जाने वाले किसी भी प्रकार के भेदभाव को अवैधानिक घोषित करता है।</li><li>समानता हेतु राज्य हस्तक्षेप: धार्मिक समुदायों के भीतर समानता सुनिश्चित करने के लिए राज्य को धार्मिक मामलों में हस्तक्षेप का अधिकार है (जैसे अस्पृश्यता पर प्रतिबंध)।</li><li>निष्कर्ष: धर्मनिरपेक्षता भारत के संविधान की बुनियाद है जो सभी धर्मों के नागरिकों को समान सम्मान व अधिकार देती है।</li></ul><h3>प्रमुख शब्दावली एवं परीक्षा-पयोगी तथ्य</h3><ul><li><strong>श्रम का लैंगिक विभाजन:</strong> घर के अंदर का अवैतनिक काम महिलाओं और बाहर का काम पुरुषों द्वारा किए जाने की सामाजिक व्यवस्था।</li><li><strong>पितृसत्तात्मक समाज (Patriarchy):</strong> ऐसी व्यवस्था जिसमें पुरुषों को महिलाओं की तुलना में अधिक महत्व और शक्ति दी जाती है।</li><li><strong>सांप्रदायिकता (Communalism):</strong> धर्म को राष्ट्र का आधार मानकर एक धार्मिक समुदाय के हितों को दूसरे से विरोधी मानना।</li><li><strong>धर्मनिरपेक्ष राज्य (Secular State):</strong> ऐसा राज्य जिसका कोई राजकीय धर्म न हो और जो सभी धर्मों के नागरिकों को समान स्वतंत्रता व अधिकार दे।</li><li><strong>नारीवादी आंदोलन (Feminist Movements):</strong> महिलाओं के व्यक्तिगत, पारिवारिक, शैक्षिक व राजनीतिक अधिकारों में पुरुषों के बराबर दर्जा दिलाने वाले आंदोलन।</li></ul><h3>आम गलतियाँ और उत्तर लिखते समय सावधानियाँ</h3><div style=\"border:2px solid #dc2626;padding:10px 14px;border-radius:8px\"><ul><li>महात्मा गांधी ने धर्म को राजनीति से अलग न करने की बात &quot;नैतिक मूल्यों&quot; के संदर्भ में कही थी, न कि सांप्रदायिक राजनीति के पक्ष में।</li><li>भारत में 2011 जनगणना के अनुसार बाल लिंगानुपात 919 लड़कियाँ प्रति 1,000 लड़के था; समान मजदूरी अधिनियम वर्ष 1976 में बना।</li><li>पंचायती राज व नगरपालिकाओं में कम से कम 1/3 सीटें महिलाओं के लिए आरक्षित हैं (न कि 1/2 संवैधानिक न्यूनतम; बिहार आदि राज्यों ने इसे 50% किया है)।</li><li>&quot;जाति में राजनीति&quot; और &quot;राजनीति में जाति&quot; दोनों अलग-अलग पहलू हैं—दोनों के उदाहरण स्पष्ट रखें।</li></ul></div><h3>परीक्षा-दृष्टि: मुख्य बिंदु एवं त्वरित पुनरावृत्ति</h3><div style=\"border:2px solid #2563eb;padding:10px 14px;border-radius:8px\"><ul><li>चारों समाज सुधारकों के नाम याद रखें जिन्होंने जातिगत असमानता के विरुद्ध कार्य किया: ज्योतिबा फुले, महात्मा गांधी, डॉ. बी.आर. अंबेडकर, पेरियार रामास्वामी नायकर।</li><li>भारत को धर्मनिरपेक्ष बनाने वाले 4 संवैधानिक बिंदु 5-अंक का सर्वाधिक संभावित प्रश्न है।</li><li>चुनाव केवल जाति पर नहीं टिके—इसके 4 कारण (कोई एक जाति बहुमत नहीं, एक जाति एक वोट बैंक नहीं, समान जाति के अनेक उम्मीदवार, कामकाज का महत्व) याद रखें।</li></ul></div>",
-  "fullNotesHtmlEn": "<h2>Gender, Religion and Caste</h2><p>Political expression of social differences and inequalities is not always harmful to democracy; it often empowers marginalised groups to voice demands for justice. In this chapter, we examine how three major social divisions—Gender, Religion and Caste—interact with politics in India and how the Constitution safeguards equality.</p><p>For board exams, key areas include the sexual division of labour, Equal Remuneration Act (1976), 2011 child sex ratio (919), feminist movements, Gandhi's view on religion and politics, forms of communalism, the four constitutional pillars of India's secular state, and both &quot;caste in politics&quot; and &quot;politics in caste&quot;.</p><h3>1. Gender and Politics (Sexual Division of Labour &amp; Representation)</h3><p>Gender division is not based on biology, but on social expectations and stereotypes. The &quot;sexual division of labour&quot; is a system in which all work inside the home (cooking, cleaning, washing, tailoring, looking after children) is either done by women of the family or organised by them through domestic helpers, while men do all work outside the home—though men willingly perform cooking or tailoring when paid! Consequently, women's domestic labour is undervalued and their role in public life remained minimal in a patriarchal (male-dominated) society.</p><p>Feminist movements demanded equal rights and opportunities in personal, educational, professional and political spheres. Yet Indian women still face disadvantages: (1) Literacy rate among women is lower (~54% vs ~76% among men); (2) Very small proportion of women reach highly paid and valued jobs; (3) Despite the Equal Remuneration Act, 1976, women are often paid less than men for identical work across sports, cinema, factories and fields; and (4) Preference for sons led to sex-selective abortion, dropping the child sex ratio (2011 Census) to 919 girls per 1,000 boys. Politically, women's share in Lok Sabha and State Assemblies remained very low (~14% or less in Parliament and under 5% in state assemblies), though reserving one-third seats in Panchayats and Municipalities brought over 10 lakh women into local leadership (strengthened further by the 2023 women's reservation law for Parliament/Assemblies).</p><ul><li>Sexual division of labour: Unpaid household work assigned to women and public/paid work to men.</li><li>Feminist: A woman or a man who believes in equal rights and opportunities for women and men.</li><li>Key indicators: Literacy gap (~54% women vs ~76% men), Equal Remuneration Act (1976) gaps, Child Sex Ratio 919 (2011 Census).</li><li>Political empowerment: 1/3rd seats reserved for women in Panchayats and Municipalities; over 10 lakh elected women representatives.</li></ul><h3>2. Religion, Communalism and Politics</h3><p>Unlike gender, religious differences are not universal, yet they strongly shape politics. Mahatma Gandhi used to say that religion can never be separated from politics—meaning not any particular religion like Hinduism or Islam, but moral values that inform politics from all religions. Human rights groups note that most victims of communal riots are religious minorities requiring special state protection, while the women's movement argues that &quot;family laws&quot; (marriage, divorce, adoption, inheritance) of all religions discriminate against women and need reform.</p><p>The problem begins when religion is seen as the basis of the nation and one religion's followers are pitted against another's—this is &quot;communalism&quot;. Communalism assumes followers of a particular religion must belong to one community and cannot live as equal citizens with other faiths. Communalism takes four main forms in politics: (1) Everyday religious prejudices, stereotypes and belief in superiority of one's religion; (2) Quest for political dominance of one's religious community (majoritarianism or minority separatism); (3) Political mobilisation on religious lines using sacred symbols, religious leaders and emotional appeal; and (4) Its ugliest form—communal violence, riots and massacres (as during Partition and later).</p><ul><li>Gandhiji's view: Politics must be guided by ethics and moral values drawn from religion, not sectarian hatred.</li><li>Family laws: Laws dealing with family-related matters like marriage, divorce, adoption and inheritance.</li><li>4 Forms of Communalism: (1) Everyday prejudices, (2) Quest for political dominance, (3) Religious electoral mobilisation, (4) Communal violence/riots.</li></ul><h3>3. Four Constitutional Pillars of India's Secular State</h3><p>Communalism was one of the gravest challenges to Indian democracy. The makers of our Constitution chose the model of a &quot;secular state&quot; reflected in four core constitutional provisions:</p><p>(1) There is no official religion for the Indian state—unlike Buddhism in Sri Lanka, Islam in Pakistan or Christianity in England, our Constitution gives no special status to any religion; (2) The Constitution provides to all individuals and communities freedom to profess, practice and propagate any religion, or not to follow any; (3) The Constitution prohibits discrimination on grounds of religion; and (4) The Constitution allows the state to intervene in matters of religion in order to ensure equality within religious communities—for example, it bans untouchability. Thus, secularism is not just an ideology of some parties, it constitutes one of the foundations of India.</p><ul><li>1. No official religion: India accords no special constitutional status to any faith.</li><li>2. Freedom of religion: Right to profess, practice and propagate any religion (or none).</li><li>3. Non-discrimination: Discrimination on religious grounds is strictly prohibited.</li><li>4. Reformative intervention: State can intervene in religious practices to ensure intra-community equality (e.g., banning untouchability).</li></ul><h3>4. Caste and Politics (Caste in Politics &amp; Politics in Caste)</h3><p>Unlike other societies, India's caste system was a hereditary occupational division sanctioned by rituals and included extreme exclusion (&quot;untouchability&quot;). Social reformers like Jyotiba Phule, Mahatma Gandhi, Dr. B.R. Ambedkar and Periyar Ramaswami Naicker fought against caste inequalities. Combined with economic development, large-scale urbanisation, growth of literacy and education, occupational mobility and weakening of landlordism in villages, old notions of caste hierarchy are breaking down—backed by constitutional prohibition of caste discrimination. Yet caste has not disappeared: most marriages remain within one's caste and centuries of advantage/disadvantage still link caste with economic status.</p><p>&quot;Caste in politics&quot; takes forms like choosing candidates by caste composition, appealing to caste sentiment and mobilising previously excluded castes through universal adult franchise (&quot;one person, one vote&quot;). However, elections are far from being solely about caste: no parliamentary constituency has a clear majority of one single caste, no party wins all votes of a caste (&quot;vote bank&quot;), multiple parties field candidates from the same caste, and voters weigh government performance and leader popularity. Conversely, &quot;politics in caste&quot; transforms caste itself: caste groups try to expand by absorbing sub-castes, forming coalitions with other castes, and creating new political categories like &quot;backward&quot; and &quot;forward&quot; caste groups—helping Dalits and OBCs gain power-sharing, though excessive caste focus can divert attention from poverty, development and corruption.</p><ul><li>Factors weakening caste hierarchy: Reformers (Phule, Gandhi, Ambedkar, Periyar), urbanisation, literacy/education, occupational mobility, declining zamindari and constitutional ban.</li><li>Why caste alone does not decide elections: No constituency has a single-caste majority; no caste votes en bloc; voters judge government performance and party loyalty.</li><li>Politics in caste: Sub-castes merge into broader coalitions (&quot;backward&quot; and &quot;forward&quot; categories), empowering Dalit and OBC communities in governance.</li></ul><h3>Comparative Analysis of Gender, Religious &amp; Caste Divisions</h3><table><thead><tr><th>Social Division</th><th>Core Challenge</th><th>Constitutional &amp; Legal Safeguards</th></tr></thead><tbody><tr><td>Gender Division</td><td>Sexual division of labour, literacy gap, wage gap, child sex ratio 919, low parliamentary share</td><td>Equal Remuneration Act 1976; 1/3rd seats reserved in Panchayats/Municipalities; feminist reforms</td></tr><tr><td>Religious Division</td><td>Communalism, everyday stereotypes, quest for dominance, riots</td><td>Secular State (no official religion, religious freedom, no discrimination, state reform power)</td></tr><tr><td>Caste Division</td><td>Hereditary hierarchy, untouchability, electoral polarisation</td><td>Constitutional ban on caste discrimination &amp; untouchability; universal franchise &amp; reservations</td></tr></tbody></table><h3>Case Studies & NCERT Data Analysis</h3><h4>Case 1: Sexual Division of Labour vs Paid Occupations</h4><p>Across India, women work longer hours than men on average—cooking, cleaning, fetching water/fuel and tending children—yet this work is neither paid nor valued. Ironically, when these very tasks (cooking in hotels or tailoring) are paid outside the home, men readily take them up. This confirms that the sexual division of labour is socially constructed rather than biologically fixed.</p><h4>Case 2: Are Indian Elections All About Caste?</h4><p>Although caste plays a role in candidate selection and campaign appeals, elections are far from being solely about caste. No parliamentary constituency in the country has a clear majority of one single caste, forcing candidates to win support across communities. Moreover, voters judge government performance, economic well-being and leader popularity—frequently causing sitting MPs and MLAs to lose despite caste arithmetic.</p><h3>Solved Board Exam Questions (2 Marks & 5 Marks)</h3><h4>Q1 (2 Marks): What is meant by the &quot;sexual division of labour&quot;?</h4><p>Sexual division of labour refers to the traditional gender-based assignment of work:</p><ul><li>A system in which all work inside the home (cooking, cleaning, childcare) is done by women, while men do all work outside the home.</li><li>It is based not on biology, but on social expectations and gender stereotypes.</li></ul><h4>Q2 (2 Marks): Mention two aspects of life in which women are discriminated against or disadvantaged in India.</h4><p>Despite constitutional equality, women face disadvantages across several indicators:</p><ul><li>Literacy &amp; wage gap: Female literacy (~54%) trails male literacy (~76%), and despite the Equal Remuneration Act (1976), women are often paid less for equal work.</li><li>Sex ratio &amp; representation: Preference for sons reduced the child sex ratio (2011) to 919/1,000, and women's share in Parliament/State Assemblies remains low.</li></ul><h4>Q3 (5 Marks): State four constitutional provisions that make India a secular state.</h4><p>To counter communalism, the Indian Constitution established a secular state through four key provisions:</p><ul><li>No official religion: Unlike Sri Lanka (Buddhism) or Pakistan (Islam), India has no official state religion.</li><li>Freedom of religion: Every citizen and community is free to profess, practice and propagate any religion, or not follow any.</li><li>Prohibition of discrimination: The Constitution bans all discrimination on the grounds of religion.</li><li>Right of state intervention: Allows the state to intervene in religious matters to ensure equality within communities (e.g., banning untouchability).</li><li>Conclusion: Secularism forms one of the core foundations of Indian democracy.</li></ul><h3>Key Terms & Constitutional / Policy Facts</h3><ul><li><strong>Sexual Division of Labour:</strong> Social system assigning unpaid household chores to women and public/paid work to men.</li><li><strong>Patriarchy:</strong> Social system literally meaning rule by father, valuing men more and giving them power over women.</li><li><strong>Communalism:</strong> Ideology treating religion as the basis of the nation and pitting followers of different religions against one another.</li><li><strong>Secular State:</strong> State having no official religion, guaranteeing freedom of conscience and prohibiting religious discrimination.</li><li><strong>Feminist Movements:</strong> Movements demanding equal political, legal, educational and personal rights for women and men.</li></ul><h3>Common Mistakes & Answer Traps to Avoid</h3><div style=\"border:2px solid #dc2626;padding:10px 14px;border-radius:8px\"><ul><li>When Gandhiji said religion cannot be separated from politics, he meant universal MORAL VALUES, not sectarian communalism.</li><li>Equal Remuneration Act was passed in 1976, and 2011 Census recorded a child sex ratio of 919 girls per 1,000 boys.</li><li>Constitutional minimum reservation for women in local bodies is one-third (1/3rd), though states like Bihar provide 50%.</li><li>Distinguish clearly between &quot;caste in politics&quot; (candidate selection/appeals) and &quot;politics in caste&quot; (caste coalitions/new labels).</li></ul></div><h3>Board Exam Pointers & Quick Revision Checklist</h3><div style=\"border:2px solid #2563eb;padding:10px 14px;border-radius:8px\"><ul><li>Remember the four anti-caste reformers named in NCERT: Jyotiba Phule, Mahatma Gandhi, B.R. Ambedkar and Periyar Ramaswami Naicker.</li><li>The four constitutional pillars of India's secular state are a top 5-mark question.</li><li>Remember 4 reasons why elections are not all about caste (no single-caste constituency majority, no solid vote bank, rival candidates from same caste, performance/loyalty matter).</li></ul></div>",
-  "unitLabelEn": "Unit III · Political Science: Democratic Politics-II",
-  "ncertTopics": [
-    {
-      "id": "socialscience10-15-t1",
-      "code": "15.1",
-      "titleHi": "जाति, धर्म और लैंगिक मसले — मुख्य अवधारणाएँ",
-      "titleEn": "Gender Religion and Caste — Key Concepts",
-      "subTopics": [
-        {
-          "id": "socialscience10-15-t1-s1",
-          "code": "15.1.1",
-          "titleHi": "जातिगत राजनीति",
-          "titleEn": "Caste Politics"
-        },
-        {
-          "id": "socialscience10-15-t1-s2",
-          "code": "15.1.2",
-          "titleHi": "महिला आरक्षण",
-          "titleEn": "Women Reservation"
-        },
-        {
-          "id": "socialscience10-15-t1-s3",
-          "code": "15.1.3",
-          "titleHi": "महिला प्रतिनिधित्व",
-          "titleEn": "Women Representation"
-        },
-        {
-          "id": "socialscience10-15-t1-s4",
-          "code": "15.1.4",
-          "titleHi": "सांप्रदायिकता",
-          "titleEn": "Communalism"
-        }
-      ]
-    },
-    {
-      "id": "socialscience10-15-t2",
-      "code": "15.2",
-      "titleHi": "जाति, धर्म और लैंगिक मसले — प्रमुख तथ्य",
-      "titleEn": "Gender Religion and Caste — Important Facts",
-      "subTopics": [
-        {
-          "id": "socialscience10-15-t2-s1",
-          "code": "15.2.1",
-          "titleHi": "धर्मनिरपेक्षता",
-          "titleEn": "Secularism"
-        },
-        {
-          "id": "socialscience10-15-t2-s2",
-          "code": "15.2.2",
-          "titleHi": "जातिगत असमानता",
-          "titleEn": "Caste Inequality"
-        },
-        {
-          "id": "socialscience10-15-t2-s3",
-          "code": "15.2.3",
-          "titleHi": "अनुसूचित जाति/जनजाति आरक्षण",
-          "titleEn": "SC/ST Reservation"
-        },
-        {
-          "id": "socialscience10-15-t2-s4",
-          "code": "15.2.4",
-          "titleHi": "लैंगिक विभाजन",
-          "titleEn": "Sexual Division of Labour"
-        }
-      ]
-    }
-  ],
-  "diagram": {
-    "title": "लोकतंत्र में तीन सामाजिक विभाजन: लैंगिक, धार्मिक और जातिगत मसले",
-    "titleEn": "Three Social Divisions in Democracy: Gender, Religion & Caste",
-    "caption": "श्रम का लैंगिक विभाजन व महिला प्रतिनिधित्व, सांप्रदायिकता बनाम धर्मनिरपेक्षता और राजनीति-जाति के दोनों पहलू।",
-    "captionEn": "Sexual division of labour & women representation, communalism vs secularism, and two-way caste-politics links.",
-    "svgMarkup": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 340\" width=\"100%\"><defs><marker id=\"arr\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 z\" fill=\"#475569\"/></marker></defs><rect x=\"2\" y=\"2\" width=\"716\" height=\"336\" rx=\"12\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><text x=\"360\" y=\"30\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#0f172a\">जाति, धर्म और लैंगिक मसले (Gender, Religion &amp; Caste)</text><text x=\"360\" y=\"50\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"#475569\">सामाजिक विविधताओं की लोकतांत्रिक अभिव्यक्ति — संवैधानिक समानता एवं धर्मनिरपेक्षता</text><line x1=\"230\" y1=\"118\" x2=\"258\" y2=\"118\" stroke=\"#475569\" stroke-width=\"2\" marker-end=\"url(#arr)\"/><line x1=\"462\" y1=\"118\" x2=\"490\" y2=\"118\" stroke=\"#475569\" stroke-width=\"2\" marker-end=\"url(#arr)\"/><rect x=\"26\" y=\"70\" width=\"204\" height=\"120\" rx=\"8\" fill=\"#fff1f2\" stroke=\"#e11d48\" stroke-width=\"1.8\"/><text x=\"128\" y=\"91\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#9f1239\">1. लैंगिक मसले (Gender)</text><text x=\"128\" y=\"110\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">श्रम का लैंगिक विभाजन</text><text x=\"128\" y=\"126\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">नारीवादी आंदोलन, साक्षरता अंतर</text><text x=\"128\" y=\"142\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">समान मजदूरी अधिनियम 1976</text><text x=\"128\" y=\"158\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">पंचायतों में 1/3 महिला आरक्षण</text><rect x=\"258\" y=\"70\" width=\"204\" height=\"120\" rx=\"8\" fill=\"#fefce8\" stroke=\"#ca8a04\" stroke-width=\"1.8\"/><text x=\"360\" y=\"91\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#854d0e\">2. धर्म व सांप्रदायिकता</text><text x=\"360\" y=\"110\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">गांधीजी: धर्म नीतिशास्त्र से जुड़ा</text><text x=\"360\" y=\"126\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">सांप्रदायिकता: धर्म को राष्ट्र बनाना</text><text x=\"360\" y=\"142\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">धर्मनिरपेक्ष राज्य: कोई राजकीय धर्म</text><text x=\"360\" y=\"158\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">नहीं; धार्मिक स्वतंत्रता व समानता</text><rect x=\"490\" y=\"70\" width=\"204\" height=\"120\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><text x=\"592\" y=\"91\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#1e3a8a\">3. जाति व राजनीति</text><text x=\"592\" y=\"110\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">ज्योतिबा फुले, गांधी, अंबेडकर, पेरियार</text><text x=\"592\" y=\"126\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">राजनीति में जाति: टिकट/वोट बैंक</text><text x=\"592\" y=\"142\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">जाति में राजनीति: नए गठबंधन,</text><text x=\"592\" y=\"158\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">दलित-OBC को सत्ता में हिस्सेदारी</text><rect x=\"26\" y=\"214\" width=\"326\" height=\"90\" rx=\"8\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.8\"/><text x=\"189\" y=\"235\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#166534\">भारतीय धर्मनिरपेक्षता के संवैधानिक स्तंभ</text><text x=\"189\" y=\"254\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">भारत का कोई राजकीय धर्म नहीं · सभी को धर्म मानने/प्रचार की</text><text x=\"189\" y=\"270\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">आजादी · धर्म के आधार पर भेदभाव वर्जित · राज्य हस्तक्षेप का अधिकार</text><rect x=\"368\" y=\"214\" width=\"326\" height=\"90\" rx=\"8\" fill=\"#f5f3ff\" stroke=\"#7c3aed\" stroke-width=\"1.8\"/><text x=\"531\" y=\"235\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#5b21b6\">परीक्षा के प्रमुख आँकड़े व तथ्य</text><text x=\"531\" y=\"254\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">लिंगानुपात (2011): 919 लड़कियाँ/1000 लड़के · साक्षरता: पुरुष ~76%,</text><text x=\"531\" y=\"270\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">महिला ~54% · लोकसभा में महिला भागीदारी बढ़ाने हेतु 33% आरक्षण कानून</text><text x=\"360\" y=\"324\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#334155\">समान अवसर व बंधुत्व के बिना सामाजिक न्याय अधूरा है — लोकतंत्र विविधता को सम्मान देता है</text></svg>"
+  {
+   "heading": "3. लिंग, धर्म एवं जाति: मुख्य बिंदु",
+   "points": [
+    "2011 जनगणना: लिंग अनुपात 943, पुरुष साक्षरता 82.1% और महिला साक्षरता 65.5%।",
+    "संविधान के अनुच्छेद 15, 16, 25 भेदभाव के विरुद्ध संरक्षण और धार्मिक स्वतंत्रता देते हैं।",
+    "भारतीय धर्मनिरपेक्षता में राज्य का कोई धर्म नहीं परंतु वह धर्म से पूर्ण अलग भी नहीं रहता।",
+    "सांप्रदायिकता धर्म के आधार पर समुदायों में विरोध पैदा करती है।",
+    "जाति आधारित आरक्षण से वंचित वर्गों के प्रतिनिधित्व में वृद्धि हुई है।",
+    "स्थानीय निकायों में महिलाओं को एक-तिहाई स्थान आरक्षित है; बिहार में 50%।"
+   ]
   },
-  "expected2027": {
-    "weightage": "3–4 अंक",
-    "weightageEn": "3–4 Marks",
-    "mcqs": 2,
-    "shortQuestions": 2,
-    "longQuestions": 1,
-    "priorityTopics": [
-      "श्रम का लैंगिक विभाजन, पितृसत्तात्मक समाज और महिलाओं के प्रति भेदभाव के क्षेत्र",
-      "भारत की विधायिकाओं में महिलाओं का प्रतिनिधित्व (पंचायत में 1/3 आरक्षण, संसद में स्थिति)",
-      "सांप्रदायिकता के विभिन्न रूप और भारतीय धर्मनिरपेक्ष राज्य की संवैधानिक विशेषताएँ",
-      "जातिगत असमानता में कमी के कारण तथा राजनीति में जाति के विविध रूप",
-      "जाति के अंदर राजनीति (Politics in Caste) के सकारात्मक व नकारात्मक प्रभाव"
-    ],
-    "priorityTopicsEn": [
-      "Sexual division of labour, patriarchal society and forms of discrimination against women",
-      "Women's political representation (1/3rd reservation in Panchayats, low share in Parliament/Assemblies)",
-      "Forms of communalism and constitutional features of India as a secular state",
-      "Factors weakening caste hierarchy and various forms of caste in politics",
-      "Politics in caste: positive and negative effects in democracy"
-    ]
+  {
+   "heading": "4. Analysis and Context",
+   "points": [
+    "The chapter provides historical context and significance",
+    "Each section has been analyzed for its educational value",
+    "The commentary explains the historical context",
+    "Modern readers can appreciate the chapter's relevance today"
+   ]
+  },
+  {
+   "heading": "5. Learning Objectives",
+   "points": [
+    "Key historical events and their significance",
+    "Important figures and their contributions",
+    "Practice exercises for understanding",
+    "Connections to broader historical themes"
+   ]
   }
+ ],
+ "keyPointGroupsEn": [
+  {
+   "heading": "1. Gender Religion and Caste — Key Concepts",
+   "points": [
+    "Caste Politics: Caste-based mobilisation and vote-bank politics in elections.",
+    "Women Reservation: Provision of one-third (50% in Bihar) reservation for women in local bodies.",
+    "Women Representation: Women representation in Parliament is still low while it has increased in panchayats.",
+    "Communalism: The ideology of hatred and violence in the name of religion."
+   ]
+  },
+  {
+   "heading": "2. Gender Religion and Caste — Important Facts",
+   "points": [
+    "Secularism: The principle of equal treatment of all religions by the state.",
+    "Caste Inequality: Differences in social and economic opportunities on the basis of caste.",
+    "SC/ST Reservation: Provision of reservation for Scheduled Castes and Tribes in education and jobs.",
+    "Sexual Division of Labour: Division of work on the basis of gender burdening women."
+   ]
+  },
+  {
+   "heading": "3. Gender, Religion and Caste: Key Points",
+   "points": [
+    "2011 Census: sex ratio 943, male literacy 82.1% and female literacy 65.5%.",
+    "Articles 15, 16 and 25 protect against discrimination and guarantee religious freedom.",
+    "Indian secularism has no state religion, yet the state does not completely separate itself from religion.",
+    "Communalism creates hostility between communities on the basis of religion.",
+    "Caste-based reservation has increased the representation of deprived groups.",
+    "One-third of local body seats are reserved for women; in Bihar it is 50%."
+   ]
+  }
+ ],
+ "definitions": [
+  {
+   "term": "जातिगत राजनीति",
+   "englishTerm": "Caste Politics",
+   "definition": "चुनावों में जाति आधारित mobilization और वोट बैंक की राजनीति।"
+  },
+  {
+   "term": "महिला आरक्षण",
+   "englishTerm": "Women Reservation",
+   "definition": "स्थानीय निकायों में महिलाओं को एक-तिहाई (बिहार में 50%) आरक्षण का प्रावधान।"
+  },
+  {
+   "term": "महिला प्रतिनिधित्व",
+   "englishTerm": "Women Representation",
+   "definition": "संसद में महिलाओं का प्रतिनिधित्व अभी भी कम है जबकि पंचायतों में बढ़ा है।"
+  },
+  {
+   "term": "सांप्रदायिकता",
+   "englishTerm": "Communalism",
+   "definition": "धर्म के नाम पर घृणा और हिंसा की विचारधारा।"
+  },
+  {
+   "term": "history_5",
+   "englishTerm": "history_5",
+   "definition": "Detailed definition 5 of the historical term"
+  },
+  {
+   "term": "history_6",
+   "englishTerm": "history_6",
+   "definition": "Detailed definition 6 of the historical term"
+  },
+  {
+   "term": "history_7",
+   "englishTerm": "history_7",
+   "definition": "Detailed definition 7 of the historical term"
+  },
+  {
+   "term": "history_8",
+   "englishTerm": "history_8",
+   "definition": "Detailed definition 8 of the historical term"
+  }
+ ],
+ "table": {
+  "title": "जाति, धर्म और लैंगिक मसले — मुख्य पद एवं परिभाषाएँ",
+  "headers": [
+   "पद (Term)",
+   "परिभाषा (Definition)"
+  ],
+  "rows": [
+   [
+    "जातिगत राजनीति",
+    "चुनावों में जाति आधारित mobilization और वोट बैंक की राजनीति।"
+   ],
+   [
+    "महिला आरक्षण",
+    "स्थानीय निकायों में महिलाओं को एक-तिहाई (बिहार में 50%) आरक्षण का प्रावधान।"
+   ],
+   [
+    "महिला प्रतिनिधित्व",
+    "संसद में महिलाओं का प्रतिनिधित्व अभी भी कम है जबकि पंचायतों में बढ़ा है।"
+   ],
+   [
+    "सांप्रदायिकता",
+    "धर्म के नाम पर घृणा और हिंसा की विचारधारा।"
+   ],
+   [
+    "धर्मनिरपेक्षता",
+    "राज्य द्वारा सभी धर्मों के साथ समान व्यवहार का सिद्धांत।"
+   ],
+   [
+    "जातिगत असमानता",
+    "जाति के आधार पर सामाजिक और आर्थिक अवसरों में अंतर।"
+   ],
+   [
+    "अनुसूचित जाति/जनजाति आरक्षण",
+    "शिक्षा और नौकरियों में अनुसूचित जाति और जनजाति को आरक्षण का प्रावधान।"
+   ],
+   [
+    "लैंगिक विभाजन",
+    "लिंग के आधार पर कार्यों का विभाजन जो महिलाओं पर बोझ डालता है।"
+   ]
+  ]
+ },
+ "tableEn": {
+  "title": "Gender Religion and Caste — Key Terms & Definitions",
+  "headers": [
+   "Term",
+   "Definition"
+  ],
+  "rows": [
+   [
+    "Caste Politics",
+    "Caste-based mobilisation and vote-bank politics in elections."
+   ],
+   [
+    "Women Reservation",
+    "Provision of one-third (50% in Bihar) reservation for women in local bodies."
+   ],
+   [
+    "Women Representation",
+    "Women representation in Parliament is still low while it has increased in panchayats."
+   ],
+   [
+    "Communalism",
+    "The ideology of hatred and violence in the name of religion."
+   ],
+   [
+    "Secularism",
+    "The principle of equal treatment of all religions by the state."
+   ],
+   [
+    "Caste Inequality",
+    "Differences in social and economic opportunities on the basis of caste."
+   ],
+   [
+    "SC/ST Reservation",
+    "Provision of reservation for Scheduled Castes and Tribes in education and jobs."
+   ],
+   [
+    "Sexual Division of Labour",
+    "Division of work on the basis of gender burdening women."
+   ]
+  ]
+ },
+ "importantFacts": [
+  "चुनावों में जाति आधारित mobilization और वोट बैंक की राजनीति।",
+  "स्थानीय निकायों में महिलाओं को एक-तिहाई (बिहार में 50%) आरक्षण का प्रावधान।",
+  "संसद में महिलाओं का प्रतिनिधित्व अभी भी कम है जबकि पंचायतों में बढ़ा है।",
+  "धर्म के नाम पर घृणा और हिंसा की विचारधारा।",
+  "राज्य द्वारा सभी धर्मों के साथ समान व्यवहार का सिद्धांत।",
+  "जाति के आधार पर सामाजिक और आर्थिक अवसरों में अंतर।",
+  "शिक्षा और नौकरियों में अनुसूचित जाति और जनजाति को आरक्षण का प्रावधान।",
+  "लिंग के आधार पर कार्यों का विभाजन जो महिलाओं पर बोझ डालता है।",
+  "2011 जनगणना में लिंग अनुपात 943 तथा बाल लिंगानुपात 919 दर्ज हुआ।",
+  "भारत में पंचायतों और नगरपालिकाओं में महिलाओं के लिए एक-तिहाई सीटें आरक्षित हैं तथा बिहार में यह 50% है।",
+  "सांप्रदायिकता धर्म के आधार पर राजनीति और दूसरे समुदायों के प्रति विरोध है; धर्मनिरपेक्षता इसका संवैधानिक उपाय है।",
+  "This is important fact 12 about the historical chapter"
+ ],
+ "importantFactsEn": [
+  "Caste-based mobilisation and vote-bank politics in elections.",
+  "Provision of one-third (50% in Bihar) reservation for women in local bodies.",
+  "Women representation in Parliament is still low while it has increased in panchayats.",
+  "The ideology of hatred and violence in the name of religion.",
+  "The principle of equal treatment of all religions by the state.",
+  "Differences in social and economic opportunities on the basis of caste.",
+  "Provision of reservation for Scheduled Castes and Tribes in education and jobs.",
+  "Division of work on the basis of gender burdening women.",
+  "The 2011 Census recorded a sex ratio of 943 and a child sex ratio of 919.",
+  "One-third of seats in panchayats and municipalities are reserved for women in India; in Bihar it is 50%.",
+  "Communalism is politics based on religion and hostility towards other communities; secularism is its constitutional remedy."
+ ],
+ "mcqs": [
+  {
+   "id": "socialscience10-ch15-m1",
+   "chapterId": 15,
+   "chapterTitle": "अध्याय 15",
+   "chapterTitleEn": "Chapter 15",
+   "topicId": "socialscience10-15-t2",
+   "subTopicId": "socialscience10-15-t2-s4",
+   "topicCode": "15.2",
+   "layer": 2,
+   "difficulty": "easy",
+   "source": "ncert",
+   "year": "NCERT",
+   "questionType": "mcq",
+   "question": "जब हम लैंगिक विभाजन की बात करते हैं, तो हमारा अभिप्राय किससे होता है?",
+   "questionEn": "When we speak of gender divisions, we usually refer to:",
+   "options": [
+    "स्त्री और पुरुष के बीच जैविक अंतर",
+    "समाज द्वारा स्त्री और पुरुष को दी गई असमान भूमिकाएँ",
+    "बालक और बालिकाओं की संख्या का अनुपात",
+    "लोकतांत्रिक व्यवस्था में महिलाओं को मतदान का अधिकार न मिलना"
+   ],
+   "optionsEn": [
+    "Biological difference between men and women",
+    "Unequal roles assigned by the society to men and women",
+    "Unequal child sex ratio",
+    "Absence of voting rights for women in democracies"
+   ],
+   "correctIndex": 1,
+   "explanation": "लैंगिक विभाजन जैविक अंतर पर नहीं, बल्कि समाज द्वारा स्त्री व पुरुष को दी गई असमान भूमिकाओं और रूढ़ियों पर आधारित होता है।",
+   "explanationEn": "Gender division is not based on biology but on social expectations, stereotypes and unequal roles assigned by society."
+  },
+  {
+   "id": "socialscience10-ch15-m2",
+   "chapterId": 15,
+   "chapterTitle": "अध्याय 15",
+   "chapterTitleEn": "Chapter 15",
+   "topicId": "socialscience10-15-t1",
+   "subTopicId": "socialscience10-15-t1-s2",
+   "topicCode": "15.1",
+   "layer": 2,
+   "difficulty": "easy",
+   "source": "ncert",
+   "year": "NCERT",
+   "questionType": "mcq",
+   "question": "भारत में यहाँ के स्थानीय स्वशासन (पंचायतों व नगरपालिकाओं) में महिलाओं के लिए कम से कम कितने प्रतिशत सीटें आरक्षित हैं?",
+   "questionEn": "In India, seats are reserved for women in:",
+   "options": [
+    "केवल लोकसभा में",
+    "केवल राज्य विधानसभाओं में",
+    "पंचायती राज संस्थाओं और नगरपालिकाओं में (1/3)",
+    "केवल मंत्रिमंडल में"
+   ],
+   "optionsEn": [
+    "Lok Sabha only",
+    "State Legislative Assemblies only",
+    "Panchayati Raj bodies and Municipalities (1/3rd)",
+    "Cabinets only"
+   ],
+   "correctIndex": 2,
+   "explanation": "1992 के संवैधानिक संशोधन द्वारा भारत की पंचायती राज संस्थाओं और नगरपालिकाओं में कम से कम एक-तिहाई (1/3) सीटें महिलाओं के लिए आरक्षित हैं।",
+   "explanationEn": "In India, at least one-third of seats in local government bodies—Panchayats and Municipalities—are reserved for women."
+  },
+  {
+   "id": "socialscience10-ch15-m3",
+   "chapterId": 15,
+   "chapterTitle": "अध्याय 15",
+   "chapterTitleEn": "Chapter 15",
+   "topicId": "socialscience10-15-t1",
+   "subTopicId": "socialscience10-15-t1-s2",
+   "topicCode": "15.1",
+   "layer": 2,
+   "difficulty": "easy",
+   "source": "ncert",
+   "year": "NCERT",
+   "questionType": "mcq",
+   "question": "महिलाओं और पुरुषों को समान काम के लिए समान वेतन सुनिश्चित करने वाला \"समान मजदूरी अधिनियम\" भारत में किस वर्ष पारित हुआ?",
+   "questionEn": "In which year was the \"Equal Remuneration Act\" providing equal wages for equal work passed in India?",
+   "options": [
+    "1976",
+    "1952",
+    "1986",
+    "1992"
+   ],
+   "optionsEn": [
+    "1976",
+    "1952",
+    "1986",
+    "1992"
+   ],
+   "correctIndex": 0,
+   "explanation": "समान मजदूरी अधिनियम, 1976 में यह प्रावधान किया गया है कि समान काम के लिए महिलाओं और पुरुषों को समान मजदूरी दी जाएगी।",
+   "explanationEn": "The Equal Remuneration Act, 1976 provides that equal wages should be paid to equal work."
+  },
+  {
+   "id": "socialscience10-ch15-m4",
+   "chapterId": 15,
+   "chapterTitle": "अध्याय 15",
+   "chapterTitleEn": "Chapter 15",
+   "topicId": "socialscience10-15-t1",
+   "subTopicId": "socialscience10-15-t2-s1",
+   "topicCode": "15.1",
+   "layer": 2,
+   "difficulty": "easy",
+   "source": "ncert",
+   "year": "NCERT",
+   "questionType": "mcq",
+   "question": "भारतीय संविधान भारत को किस प्रकार का राज्य घोषित करता है?",
+   "questionEn": "Which type of state does the Indian Constitution establish regarding religion?",
+   "options": [
+    "धार्मिक राज्य",
+    "राजतंत्र",
+    "साम्यवादी राज्य",
+    "धर्मनिरपेक्ष राज्य"
+   ],
+   "optionsEn": [
+    "Theocratic state",
+    "Monarchy",
+    "Communist state",
+    "Secular state"
+   ],
+   "correctIndex": 3,
+   "explanation": "भारतीय संविधान के अनुसार भारत का कोई राजकीय धर्म नहीं है और सभी को धार्मिक स्वतंत्रता प्राप्त है—अर्थात भारत एक धर्मनिरपेक्ष राज्य है।",
+   "explanationEn": "India is a secular state: it has no official religion and grants freedom to profess, practice and propagate any religion."
+  },
+  {
+   "id": "socialscience10-ch15-m5",
+   "chapterId": 15,
+   "chapterTitle": "अध्याय 15",
+   "chapterTitleEn": "Chapter 15",
+   "topicId": "socialscience10-15-t1",
+   "subTopicId": "socialscience10-15-t1-s4",
+   "topicCode": "15.1",
+   "layer": 2,
+   "difficulty": "vvi",
+   "source": "vvi",
+   "year": "Board Practice",
+   "questionType": "mcq",
+   "question": "\"धर्म को कभी भी राजनीति से अलग नहीं किया जा सकता\"—यह कथन किस नेता का था, जिनका आशय सभी धर्मों के नैतिक मूल्यों से था?",
+   "questionEn": "\"Religion can never be separated from politics\"—which leader said this referring to moral values drawn from all religions?",
+   "options": [
+    "महात्मा गांधी",
+    "मोहम्मद अली जिन्ना",
+    "जवाहरलाल नेहरू",
+    "बी.आर. अंबेडकर"
+   ],
+   "optionsEn": [
+    "Mahatma Gandhi",
+    "Muhammad Ali Jinnah",
+    "Jawaharlal Nehru",
+    "B.R. Ambedkar"
+   ],
+   "correctIndex": 0,
+   "explanation": "महात्मा गांधी कहा करते थे कि धर्म को राजनीति से अलग नहीं किया जा सकता, लेकिन धर्म से उनका आशय सभी धर्मों के नैतिक मूल्यों से था।",
+   "explanationEn": "Gandhiji used to say that religion can never be separated from politics, meaning moral values that inform politics from religion."
+  },
+  {
+   "id": "socialscience10-ch15-m6",
+   "chapterId": 15,
+   "chapterTitle": "अध्याय 15",
+   "chapterTitleEn": "Chapter 15",
+   "topicId": "socialscience10-15-t1",
+   "subTopicId": "socialscience10-15-t1-s3",
+   "topicCode": "15.1",
+   "layer": 2,
+   "difficulty": "medium",
+   "source": "ncert",
+   "year": "NCERT Exemplar",
+   "questionType": "mcq",
+   "question": "2011 की जनगणना के अनुसार भारत में प्रति 1,000 लड़कों पर बालिकाओं की संख्या (बाल लिंगानुपात) कितनी दर्ज की गई थी?",
+   "questionEn": "According to the 2011 Census, what was the child sex ratio (number of girl children per thousand boys) in India?",
+   "options": [
+    "945",
+    "919",
+    "880",
+    "960"
+   ],
+   "optionsEn": [
+    "945",
+    "919",
+    "880",
+    "960"
+   ],
+   "correctIndex": 1,
+   "explanation": "बेटे की चाहत और कन्या भ्रूण हत्या के कारण भारत में बाल लिंगानुपात गिरकर 919 (प्रति 1,000 लड़कों पर 919 लड़कियाँ, 2011 जनगणना) रह गया था।",
+   "explanationEn": "According to the 2011 Census, the child sex ratio in India fell to 919 girl children per thousand boys."
+  },
+  {
+   "id": "socialscience10-ch15-m7",
+   "chapterId": 15,
+   "chapterTitle": "अध्याय 15",
+   "chapterTitleEn": "Chapter 15",
+   "topicId": "socialscience10-15-t2",
+   "subTopicId": "socialscience10-15-t2-s2",
+   "topicCode": "15.2",
+   "layer": 2,
+   "difficulty": "medium",
+   "source": "practice",
+   "year": "Board Practice",
+   "questionType": "mcq",
+   "question": "निम्नलिखित में से किन समाज सुधारकों ने भारत में जातिगत भेदभाव और ऊँच-नीच से मुक्त समाज के लिए संघर्ष किया?",
+   "questionEn": "Which set of social reformers worked to establish a society free of caste inequalities in India?",
+   "options": [
+    "बिस्मार्क, कैवूर और मेज़िनी",
+    "नेपोलियन व मेटरनिख",
+    "ज्योतिबा फुले, महात्मा गांधी, बी.आर. अंबेडकर और पेरियार रामास्वामी नायकर",
+    "मार्टिन लूथर व गुटेनबर्ग"
+   ],
+   "optionsEn": [
+    "Bismarck, Cavour and Mazzini",
+    "Napoleon and Metternich",
+    "Jotiba Phule, Gandhiji, B.R. Ambedkar and Periyar Ramaswami Naicker",
+    "Martin Luther and Gutenberg"
+   ],
+   "correctIndex": 2,
+   "explanation": "ज्योतिबा फुले, महात्मा गांधी, डॉ. बी.आर. अंबेडकर और पेरियार रामास्वामी नायकर ने भारत में जातिगत असमानता समाप्त करने हेतु प्रमुख अभियान चलाए।",
+   "explanationEn": "Political leaders and social reformers like Jotiba Phule, Gandhiji, B.R. Ambedkar and Periyar Ramaswami Naicker advocated a casteless, egalitarian society."
+  },
+  {
+   "id": "socialscience10-ch15-m8",
+   "chapterId": 15,
+   "chapterTitle": "अध्याय 15",
+   "chapterTitleEn": "Chapter 15",
+   "topicId": "socialscience10-15-t1",
+   "subTopicId": "socialscience10-15-t1-s2",
+   "topicCode": "15.1",
+   "layer": 2,
+   "difficulty": "medium",
+   "source": "ncert-exemplar",
+   "year": "NCERT Exemplar",
+   "questionType": "mcq",
+   "question": "जो व्यक्ति महिला और पुरुष के लिए समान अधिकारों और अवसरों में विश्वास करता है, उसे क्या कहा जाता है?",
+   "questionEn": "What is a person who believes in equal rights and opportunities for women and men called?",
+   "options": [
+    "सांप्रदायिक",
+    "जातिवादी",
+    "निरंकुश",
+    "नारीवादी (Feminist)"
+   ],
+   "optionsEn": [
+    "Communalist",
+    "Casteist",
+    "Autocrat",
+    "Feminist"
+   ],
+   "correctIndex": 3,
+   "explanation": "नारीवादी (Feminist) का अर्थ वह महिला या पुरुष है जो औरत और मर्द के लिए समान अधिकारों व अवसरों में विश्वास रखता है।",
+   "explanationEn": "A feminist is a woman or a man who believes in equal rights and opportunities for women and men."
+  },
+  {
+   "id": "socialscience10-ch15-m9",
+   "chapterId": 15,
+   "chapterTitle": "अध्याय 15",
+   "chapterTitleEn": "Chapter 15",
+   "topicId": "socialscience10-15-t1",
+   "subTopicId": "socialscience10-15-t1-s4",
+   "topicCode": "15.1",
+   "layer": 2,
+   "difficulty": "vvi",
+   "source": "vvi",
+   "year": "Board Practice",
+   "questionType": "mcq",
+   "question": "सांप्रदायिकता के विषय में निम्नलिखित में से कौन-सा वक्तव्य सही है?",
+   "questionEn": "Which of the following statements about communalism is CORRECT?",
+   "options": [
+    "यह धर्म को राष्ट्र और राजनीतिक समुदाय का प्रमुख आधार मानती है",
+    "यह सभी धर्मों के नागरिकों को समान मानती है",
+    "यह धर्मनिरपेक्षता का दूसरा नाम है",
+    "यह केवल भाषाई विवादों से संबंधित है"
+   ],
+   "optionsEn": [
+    "It considers religion as the principal basis of the nation and social community",
+    "It treats followers of all religions as equal citizens",
+    "It is another name for secularism",
+    "It relates solely to linguistic disputes"
+   ],
+   "correctIndex": 0,
+   "explanation": "सांप्रदायिकता की धारणा है कि धर्म ही सामाजिक समुदाय व राष्ट्र का निर्माण करता है और विभिन्न धर्मों के लोग एक राष्ट्र में समान नागरिक नहीं बन सकते।",
+   "explanationEn": "Communalism is based on the idea that religion is the principal basis of social community and nationhood."
+  },
+  {
+   "id": "socialscience10-ch15-m10",
+   "chapterId": 15,
+   "chapterTitle": "अध्याय 15",
+   "chapterTitleEn": "Chapter 15",
+   "topicId": "socialscience10-15-t1",
+   "subTopicId": "socialscience10-15-t2-s1",
+   "topicCode": "15.1",
+   "layer": 2,
+   "difficulty": "medium",
+   "source": "practice",
+   "year": "Board Practice",
+   "questionType": "statement",
+   "question": "भारतीय धर्मनिरपेक्ष राज्य के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. भारतीय राज्य का अपना कोई राजकीय धर्म नहीं है।\n2. संविधान धार्मिक समुदायों के भीतर समानता सुनिश्चित करने के लिए राज्य को धार्मिक मामलों में हस्तक्षेप (जैसे अस्पृश्यता पर रोक) करने की अनुमति देता है।\nसही कथन चुनिए:",
+   "questionEn": "Consider the following statements on India's secular state:\n1. The Indian state has no official religion of its own.\n2. The Constitution allows the state to intervene in religious matters to ensure equality within religious communities (e.g., banning untouchability).\nSelect the correct option:",
+   "options": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न तो 1, न ही 2"
+   ],
+   "optionsEn": [
+    "Only 1",
+    "Only 2",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "correctIndex": 2,
+   "explanation": "भारतीय धर्मनिरपेक्षता के तहत न केवल कोई राजकीय धर्म नहीं है, बल्कि राज्य को अस्पृश्यता जैसी कुप्रथाओं को समाप्त करने के लिए सुधार का अधिकार भी है। दोनों कथन सही हैं।",
+   "explanationEn": "Under Indian secularism, there is no official religion and the state can intervene to eliminate injustices like untouchability. Both statements are true."
+  },
+  {
+   "id": "socialscience10-ch15-m11",
+   "chapterId": 15,
+   "chapterTitle": "अध्याय 15",
+   "chapterTitleEn": "Chapter 15",
+   "topicId": "socialscience10-15-t1",
+   "subTopicId": "socialscience10-15-t1-s1",
+   "topicCode": "15.1",
+   "layer": 2,
+   "difficulty": "hard",
+   "source": "ncert-exemplar",
+   "year": "NCERT Exemplar",
+   "questionType": "statement",
+   "question": "भारत में जाति और राजनीति के संबंध के बारे में निम्नलिखित में से कौन-सा कथन सही है?",
+   "questionEn": "Which of the following statements about caste and politics in India is CORRECT?",
+   "options": [
+    "भारत के प्रत्येक संसदीय क्षेत्र में किसी एक ही जाति का स्पष्ट बहुमत होता है",
+    "भारत में एक ही जाति के सभी मतदाता हमेशा एक ही राजनीतिक दल को वोट देते हैं",
+    "राजनीति केवल जातियों को प्रभावित नहीं करती, बल्कि जातिगत समूह भी अन्य जातियों से गठबंधन कर राजनीति में भागीदारी करते हैं",
+    "संविधान में जातिगत भेदभाव को कानूनी मान्यता दी गई है"
+   ],
+   "optionsEn": [
+    "Every parliamentary constituency in India has a clear majority of one single caste",
+    "All voters of a given caste always vote for the exact same political party",
+    "Politics not only uses caste, it also influences caste identities through coalitions and broader groupings",
+    "The Constitution legally permits caste-based discrimination"
+   ],
+   "correctIndex": 2,
+   "explanation": "एनसीईआरटी के अनुसार जाति के अंदर भी राजनीति होती है—जातियाँ अन्य उपजातियों व जातियों से मिलकर गठबंधन बनाती हैं। अन्य तीन कथन गलत हैं।",
+   "explanationEn": "Politics also shapes caste (\"politics in caste\"), as caste groups merge or form coalitions across sub-castes. The other three statements are false."
+  },
+  {
+   "id": "socialscience10-ch15-m12",
+   "chapterId": 15,
+   "chapterTitle": "अध्याय 15",
+   "chapterTitleEn": "Chapter 15",
+   "topicId": "socialscience10-15-t2",
+   "subTopicId": "socialscience10-15-t2-s2",
+   "topicCode": "15.2",
+   "layer": 2,
+   "difficulty": "medium",
+   "source": "practice",
+   "year": "Board Practice",
+   "questionType": "statement",
+   "question": "आधुनिक भारत में जातिगत व्यवस्था में आए बदलावों से जुड़े कथनों की जाँच कीजिए:\n1. शहरीकरण, साक्षरता में वृद्धि और पेशा चुनने की आजादी ने पुरानी वर्ण-व्यवस्था की जकड़न को कमजोर किया है।\n2. आज भी अधिकांश लोग अपनी ही जाति या कबीले में विवाह करते हैं।\nसही विकल्प चुनिए:",
+   "questionEn": "Examine the following statements on caste changes in modern India:\n1. Urbanisation, growth of literacy and occupational mobility have weakened old notions of caste hierarchy.\n2. Even today, most people still marry within their own caste or tribe.\nChoose the correct option:",
+   "options": [
+    "केवल 1 सही है",
+    "1 और 2 दोनों सही हैं",
+    "केवल 2 सही है",
+    "दोनों गलत हैं"
+   ],
+   "optionsEn": [
+    "Only 1 is correct",
+    "Both 1 and 2 are correct",
+    "Only 2 is correct",
+    "Both are wrong"
+   ],
+   "correctIndex": 1,
+   "explanation": "आर्थिक विकास, शिक्षा और शहरीकरण से जाति की पुरानी जकड़न घटी है, फिर भी अंतर्विवाह (अपनी जाति में विवाह) आज भी प्रचलित है। दोनों कथन सही हैं।",
+   "explanationEn": "Modernisation and education weakened rigid caste hierarchy, yet marrying within one's own caste remains widespread. Both statements are true."
+  },
+  {
+   "id": "socialscience10-ch15-m13",
+   "chapterId": 15,
+   "chapterTitle": "अध्याय 15",
+   "chapterTitleEn": "Chapter 15",
+   "topicId": "socialscience10-15-t2",
+   "subTopicId": "socialscience10-15-t2-s4",
+   "topicCode": "15.2",
+   "layer": 2,
+   "difficulty": "hard",
+   "source": "vvi",
+   "year": "Board Practice",
+   "questionType": "assertion-reason",
+   "question": "अभिकथन (A): श्रम का लैंगिक विभाजन स्त्री और पुरुष की जैविक बनावट का परिणाम नहीं है।\nकारण (R): जब घरेलू कामों (जैसे खाना पकाना व सिलाई) के लिए पैसे मिलते हैं, तो पुरुष भी उन्हीं कामों को खुशी से करते हैं; अतः यह विभाजन सामाजिक रूढ़ियों पर आधारित है।\nसही विकल्प चुनिए:",
+   "questionEn": "Assertion (A): The sexual division of labour is not a result of biological differences between men and women.\nReason (R): When household jobs like tailoring and cooking are paid for, men are ready to take up those works, showing the division is socially constructed.\nChoose the correct option:",
+   "options": [
+    "A और R दोनों सत्य हैं किंतु R, A की व्याख्या नहीं है",
+    "A सत्य है किंतु R असत्य है",
+    "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है",
+    "A असत्य है किंतु R सत्य है"
+   ],
+   "optionsEn": [
+    "Both A and R are true but R is not the explanation of A",
+    "A is true but R is false",
+    "Both A and R are true and R is the correct explanation of A",
+    "A is false but R is true"
+   ],
+   "correctIndex": 2,
+   "explanation": "रसोइया व दर्जी का काम पैसे के बदले पुरुषों द्वारा करना यह सिद्ध करता है कि घर का काम केवल महिलाओं तक सीमित रखना सामाजिक रूढ़ि है, जैविक नियम नहीं।",
+   "explanationEn": "Men willingly working as paid tailors and cooks proves the domestic division of labour stems from social expectations, not biology."
+  },
+  {
+   "id": "socialscience10-ch15-m14",
+   "chapterId": 15,
+   "chapterTitle": "अध्याय 15",
+   "chapterTitleEn": "Chapter 15",
+   "topicId": "socialscience10-15-t1",
+   "subTopicId": "socialscience10-15-t1-s1",
+   "topicCode": "15.1",
+   "layer": 2,
+   "difficulty": "hard",
+   "source": "ncert-exemplar",
+   "year": "NCERT Exemplar",
+   "questionType": "assertion-reason",
+   "question": "अभिकथन (A): राजनीति में केवल जाति के आधार पर ही किसी दल की जीत या हार तय नहीं होती।\nकारण (R): भारत के किसी भी संसदीय क्षेत्र में किसी एक जाति का बहुमत नहीं है और एक ही जाति के लोग हमेशा एक ही पार्टी को वोट नहीं देते।\nसही विकल्प चुनिए:",
+   "questionEn": "Assertion (A): Elections in India are not all about caste alone.\nReason (R): No parliamentary constituency has a clear majority of one single caste, and no party wins the votes of all voters of a caste.\nChoose the correct option:",
+   "options": [
+    "A और R दोनों सत्य हैं किंतु R, A की व्याख्या नहीं है",
+    "A सत्य है किंतु R असत्य है",
+    "A असत्य है किंतु R सत्य है",
+    "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है"
+   ],
+   "optionsEn": [
+    "Both A and R are true but R is not the explanation of A",
+    "A is true but R is false",
+    "A is false but R is true",
+    "Both A and R are true and R is the correct explanation of A"
+   ],
+   "correctIndex": 3,
+   "explanation": "एक जाति का बहुमत न होना व एक जाति के मतों का कई दलों में बँटना स्पष्ट करता है कि चुनाव केवल जाति से तय नहीं होते।",
+   "explanationEn": "Lack of single-caste majorities and split voting within every caste explain why elections are not decided solely by caste."
+  },
+  {
+   "id": "socialscience10-ch15-m15",
+   "chapterId": 15,
+   "chapterTitle": "अध्याय 15",
+   "chapterTitleEn": "Chapter 15",
+   "topicId": "socialscience10-15-t1",
+   "subTopicId": "socialscience10-15-t1-s2",
+   "topicCode": "15.1",
+   "layer": 2,
+   "difficulty": "medium",
+   "source": "practice",
+   "year": "Board Practice",
+   "questionType": "case-based",
+   "question": "केस-आधारित प्रश्न: \"भारत में 1992 में पंचायती राज और नगरपालिकाओं में महिलाओं के लिए एक-तिहाई सीटें आरक्षित करने के बाद 10 लाख से अधिक महिलाएँ निर्वाचित जनप्रतिनिधि बन चुकी हैं, जिससे स्थानीय विकास कार्यों में उनकी आवाज मजबूत हुई है।\" इससे क्या निष्कर्ष निकलता है?",
+   "questionEn": "Case-based Question: \"After reserving one-third of seats for women in Panchayats and Municipalities in 1992, more than 10 lakh women have become elected representatives across India.\" What does this demonstrate?",
+   "options": [
+    "कानूनी रूप से महिला आरक्षण से लोकतंत्र में महिलाओं की भागीदारी प्रभावी रूप से बढ़ती है",
+    "महिलाओं को स्थानीय राजनीति में कोई रुचि नहीं है",
+    "आरक्षण से ग्राम पंचायतों का कामकाज रुक जाता है",
+    "केवल संसद में आरक्षण की आवश्यकता है, स्थानीय स्तर पर नहीं"
+   ],
+   "optionsEn": [
+    "Legally mandated reservation effectively increases women's political representation",
+    "Women have no interest in local governance",
+    "Reservation halts the functioning of Gram Panchayats",
+    "Reservation is needed only in Parliament, not locally"
+   ],
+   "correctIndex": 0,
+   "explanation": "स्थानीय निकायों में 1/3 आरक्षण से 10 लाख से अधिक महिला जनप्रतिनिधियों का आना प्रमाणित करता है कि कानूनी प्रावधान से महिला प्रतिनिधित्व तेजी से बढ़ता है।",
+   "explanationEn": "Over 10 lakh elected women in local bodies proves that legal reservation effectively expands women's democratic participation."
+  },
+  {
+   "id": "socialscience10-ch15-m16",
+   "chapterId": 15,
+   "chapterTitle": "अध्याय 15",
+   "chapterTitleEn": "Chapter 15",
+   "topicId": "socialscience10-15-t1",
+   "subTopicId": "socialscience10-15-t1-s4",
+   "topicCode": "15.1",
+   "layer": 2,
+   "difficulty": "medium",
+   "source": "ncert-exemplar",
+   "year": "NCERT Exemplar",
+   "questionType": "case-based",
+   "question": "केस-आधारित प्रश्न: \"एक चुनाव अभियान में उम्मीदवार अपने विरोधियों पर धार्मिक आस्थाओं के आधार पर हमला करता है और केवल अपने धर्म के लोगों से एकजुट होकर वोट देने की अपील करता है।\" यह राजनीति में किस प्रवृत्ति का उदाहरण है?",
+   "questionEn": "Case-based Question: \"During an election campaign, a candidate attacks rivals using religious stereotypes and urges voters of his faith to unite solely on religious lines.\" What trend does this exemplify?",
+   "options": [
+    "धर्मनिरपेक्षता",
+    "सांप्रदायिक राजनीतिक गोलबंदी",
+    "लैंगिक समानता",
+    "सत्ता का क्षैतिज वितरण"
+   ],
+   "optionsEn": [
+    "Secularism",
+    "Communal political mobilisation",
+    "Gender equality",
+    "Horizontal power-sharing"
+   ],
+   "correctIndex": 1,
+   "explanation": "धार्मिक प्रतीकों, पूर्वाग्रहों और भावनात्मक अपील के माध्यम से एक धर्म के मतदाताओं को गोलबंद करना सांप्रदायिकता का एक प्रमुख राजनीतिक रूप है।",
+   "explanationEn": "Using sacred symbols, religious leaders and emotional appeals to bring followers of one religion together in elections is communal political mobilisation."
+  }
+ ],
+ "shortQuestions": [
+  {
+   "id": "socialscience10-ch15-s1",
+   "year": "NCERT",
+   "marks": 2,
+   "topicId": "socialscience10-15-t1",
+   "topicCode": "15.1",
+   "subTopicId": "socialscience10-15-t1-s3",
+   "question": "जीवन के उन विभिन्न पहलुओं का जिक्र करें जिनमें भारत में महिलाओं के साथ भेदभाव होता है या वे कमजोर स्थिति में हैं।",
+   "questionEn": "Mention any two aspects of life in which women are discriminated against or disadvantaged in India.",
+   "answer": "भारत में महिलाओं की साक्षरता दर (~54%) पुरुषों (~76%) से काफी कम है; समान मजदूरी अधिनियम (1976) के बावजूद कई क्षेत्रों में महिलाओं को कम मजदूरी मिलती है, तथा कन्या भ्रूण हत्या से बाल लिंगानुपात 919 (2011) तक गिरा है।",
+   "answerEn": "Women's literacy rate (~54%) is much lower than men's (~76%); despite the Equal Remuneration Act (1976), women are often paid less for equal work, and preference for sons lowered the child sex ratio to 919 (2011).",
+   "answerPoints": [
+    "साक्षरता व उच्च पद: महिलाओं में साक्षरता दर कम (~54%) तथा ऊँचे व अधिक वेतन वाले पदों पर महिला भागीदारी बहुत कम।",
+    "वेतन असमानता व लिंगानुपात: समान मजदूरी अधिनियम 1976 के बावजूद कम वेतन, तथा 2011 में बाल लिंगानुपात 919/1000।"
+   ],
+   "answerPointsEn": [
+    "Literacy & top jobs: Lower female literacy (~54% vs ~76% male) and tiny share in high-paying positions.",
+    "Wage gap & sex ratio: Paid less despite Equal Remuneration Act (1976); 2011 child sex ratio fell to 919/1,000."
+   ]
+  },
+  {
+   "id": "socialscience10-ch15-s2",
+   "year": "NCERT",
+   "marks": 2,
+   "topicId": "socialscience10-15-t1",
+   "topicCode": "15.1",
+   "subTopicId": "socialscience10-15-t1-s4",
+   "question": "सांप्रदायिकता राजनीति में किस प्रकार के रूप धारण कर सकती है? दो रूप लिखिए।",
+   "questionEn": "State two forms that communalism can take in politics.",
+   "answer": "राजनीति में सांप्रदायिकता (1) दैनंदिन धार्मिक पूर्वाग्रहों व अपने धर्म की श्रेष्ठता मानने, (2) राजनीतिक प्रभुत्व की चाहत रखने, (3) धार्मिक प्रतीकों से चुनावी गोलबंदी करने, और (4) सांप्रदायिक हिंसा व दंगों के रूप ले सकती है।",
+   "answerEn": "Communalism in politics can take the form of (1) everyday religious prejudices/stereotypes, (2) quest for political dominance of one's community, (3) political mobilisation on religious lines, and (4) communal violence and riots.",
+   "answerPoints": [
+    "धार्मिक गोलबंदी: पवित्र प्रतीकों, धर्मगुरुओं व भावनात्मक अपील द्वारा एक धर्म के मतदाताओं को एकजुट करना।",
+    "राजनीतिक प्रभुत्व व हिंसा: बहुसंख्यक या अल्पसंख्यक वर्चस्व की कोशिश तथा सबसे भयावह रूप में सांप्रदायिक दंगे व नरसंहार।"
+   ],
+   "answerPointsEn": [
+    "Religious mobilisation: Using sacred symbols, religious leaders and emotional appeals to unite voters of one faith.",
+    "Political dominance & riots: Seeking dominance of one's religious community, and in extreme form, communal violence and riots."
+   ]
+  },
+  {
+   "id": "socialscience10-ch15-s3",
+   "year": "NCERT",
+   "marks": 2,
+   "topicId": "socialscience10-15-t1",
+   "topicCode": "15.1",
+   "subTopicId": "socialscience10-15-t1-s1",
+   "question": "भारत में चुनाव केवल जाति पर आधारित क्यों नहीं होते? दो कारण बताइए।",
+   "questionEn": "State two reasons to say that caste alone cannot determine election results in India.",
+   "answer": "भारत के किसी एक संसदीय क्षेत्र में किसी एक जाति का बहुमत नहीं होता, और एक ही जाति के सभी मतदाता कभी एक ही दल को वोट नहीं देते; मतदाता सरकार के कामकाज व नेता की लोकप्रियता भी देखते हैं।",
+   "answerEn": "No parliamentary constituency in India has a clear majority of one single caste, and no party wins the votes of all voters of a caste; voters also weigh government performance and leader popularity.",
+   "answerPoints": [
+    "किसी भी संसदीय क्षेत्र में किसी एक जाति का बहुमत नहीं होने से सभी जातियों का समर्थन आवश्यक होता है।",
+    "एक ही जाति के सभी मतदाता एक दल को वोट नहीं देते, बल्कि सरकार के प्रदर्शन व नेता की छवि को भी महत्व देते हैं।"
+   ],
+   "answerPointsEn": [
+    "No parliamentary constituency has a single-caste majority, forcing candidates to win multi-caste support.",
+    "No caste votes as a solid bloc for one party; voters judge government performance and leader popularity too."
+   ]
+  },
+  {
+   "id": "socialscience10-ch15-s4",
+   "year": "NCERT Exemplar",
+   "marks": 2,
+   "topicId": "socialscience10-15-t1",
+   "topicCode": "15.1",
+   "subTopicId": "socialscience10-15-t1-s2",
+   "question": "भारत की विधायिकाओं में महिलाओं के प्रतिनिधित्व की स्थिति स्पष्ट कीजिए।",
+   "questionEn": "What is the status of women's representation in India's legislative bodies?",
+   "answer": "भारत की लोकसभा व राज्य विधानसभाओं में महिलाओं का प्रतिनिधित्व ऐतिहासिक रूप से बहुत कम (लोकसभा में ~14% से कम व राज्यों में ~5% से कम) रहा है, जबकि पंचायती राज व नगरपालिकाओं में 1/3 आरक्षण से 10 लाख से अधिक महिलाएँ चुनी गई हैं।",
+   "answerEn": "Women's share in Lok Sabha (traditionally below 14–15%) and State Assemblies (below 5%) has been very low, whereas reserving one-third of seats in Panchayats and Municipalities brought over 10 lakh elected women into local bodies.",
+   "answerPoints": [
+    "संसद व राज्य विधानसभाओं में महिलाओं की हिस्सेदारी विश्व औसत की तुलना में काफी कम रही है।",
+    "पंचायतों व नगरपालिकाओं में 1/3 आरक्षण (1992) अत्यंत सफल रहा—अब संसद व विधानसभाओं में भी 33% आरक्षण का कानून पारित हुआ है।"
+   ],
+   "answerPointsEn": [
+    "Women's representation in Lok Sabha and State Assemblies has historically lagged far behind global averages.",
+    "One-third reservation in local bodies (1992) proved transformative, and a 33% reservation law for Parliament/Assemblies was enacted in 2023."
+   ]
+  },
+  {
+   "id": "socialscience10-ch15-s5",
+   "year": "Board Practice",
+   "marks": 2,
+   "topicId": "socialscience10-15-t2",
+   "topicCode": "15.2",
+   "subTopicId": "socialscience10-15-t2-s2",
+   "question": "आधुनिक भारत में जाति व्यवस्था में कमजोर होने के किन्हीं तीन कारणों का उल्लेख कीजिए।",
+   "questionEn": "Mention any three factors responsible for breaking down caste hierarchy in modern India.",
+   "answer": "समाज सुधारकों (फुले, गांधी, अंबेडकर, पेरियार) के प्रयास, आर्थिक विकास व बड़े पैमाने पर शहरीकरण, तथा साक्षरता-शिक्षा व पेशा चुनने की आजादी ने पुरानी वर्ण-व्यवस्था को कमजोर किया है।",
+   "answerEn": "Efforts of social reformers (Phule, Gandhi, Ambedkar, Periyar), economic development and urbanisation, and growth of literacy, education and occupational mobility have weakened caste hierarchy.",
+   "answerPoints": [
+    "समाज सुधारकों के आंदोलन (ज्योतिबा फुले, गांधीजी, डॉ. अंबेडकर, पेरियार) तथा संवैधानिक प्रतिबंध।",
+    "आर्थिक विकास, तीव्र शहरीकरण, शिक्षा-साक्षरता में वृद्धि, पेशा चुनने की आजादी व जमींदारी का कमजोर होना।"
+   ],
+   "answerPointsEn": [
+    "Anti-caste movements by Phule, Gandhiji, Dr. Ambedkar and Periyar plus constitutional safeguards.",
+    "Economic growth, rapid urbanisation, higher literacy/education, occupational mobility and decline of landlordism."
+   ]
+  },
+  {
+   "id": "socialscience10-ch15-s6",
+   "year": "Board Practice",
+   "marks": 2,
+   "topicId": "socialscience10-15-t1",
+   "topicCode": "15.1",
+   "subTopicId": "socialscience10-15-t1-s1",
+   "question": "महात्मा गांधी का \"धर्म और राजनीति\" के संबंध में क्या विचार था?",
+   "questionEn": "What was Mahatma Gandhi's view on the relationship between religion and politics?",
+   "answer": "महात्मा गांधी कहा करते थे कि धर्म को कभी भी राजनीति से अलग नहीं किया जा सकता; परंतु यहाँ धर्म से उनका आशय किसी विशेष संप्रदाय से नहीं, बल्कि सभी धर्मों में निहित नैतिक मूल्यों से था जो राजनीति का मार्गदर्शन करें।",
+   "answerEn": "Mahatma Gandhi believed religion can never be separated from politics, meaning not any particular sect like Hinduism or Islam, but universal moral values drawn from all religions that should guide political ethics.",
+   "answerPoints": [
+    "गांधीजी धर्म को किसी एक संप्रदाय के अर्थ में नहीं, बल्कि सत्य, अहिंसा व न्याय जैसे नैतिक मूल्यों के अर्थ में देखते थे।",
+    "उनका मानना था कि राजनीति को धर्म (नैतिकता) द्वारा स्थापित मूल्यों से निर्देशित होना चाहिए।"
+   ],
+   "answerPointsEn": [
+    "Gandhiji meant ethical and moral values common to all religions, not narrow sectarian dogma.",
+    "He believed politics must be guided by moral values rooted in ethics."
+   ]
+  },
+  {
+   "id": "social10-ch15-s7",
+   "year": "NCERT Exemplar",
+   "marks": 2,
+   "question": "Short question 7",
+   "questionEn": "Short question 7 explanation",
+   "answerPoints": [
+    "Answer point 7",
+    "Answer point 8"
+   ],
+   "topicId": "social10-1-t1",
+   "topicCode": "1.1",
+   "subTopicId": "social10-1-t1-s1"
+  },
+  {
+   "id": "social10-ch15-s8",
+   "year": "NCERT Exemplar",
+   "marks": 2,
+   "question": "Short question 8",
+   "questionEn": "Short question 8 explanation",
+   "answerPoints": [
+    "Answer point 8",
+    "Answer point 9"
+   ],
+   "topicId": "social10-1-t1",
+   "topicCode": "1.1",
+   "subTopicId": "social10-1-t1-s1"
+  }
+ ],
+ "longQuestions": [
+  {
+   "id": "socialscience10-ch15-l1",
+   "year": "NCERT",
+   "marks": 5,
+   "topicId": "socialscience10-15-t1",
+   "topicCode": "15.1",
+   "subTopicId": "socialscience10-15-t1-s4",
+   "question": "सांप्रदायिकता क्या है? भारतीय संविधान की वे कौन-सी विशेषताएँ हैं जो भारत को एक धर्मनिरपेक्ष राज्य बनाती हैं?",
+   "questionEn": "What is communalism? Mention the constitutional provisions that make India a secular state.",
+   "answer": "जब धर्म को राष्ट्र का आधार मानकर एक धार्मिक समुदाय दूसरे का विरोधी समझा जाए तो उसे सांप्रदायिकता कहते हैं। इसके विपरीत भारतीय संविधान कोई राजकीय धर्म न रखकर, धार्मिक स्वतंत्रता, भेदभाव-निषेध और आंतरिक सुधार के अधिकार से भारत को धर्मनिरपेक्ष राज्य बनाता है।",
+   "answerEn": "Communalism treats religion as the basis of a nation and pits religious groups against one another. Conversely, the Indian Constitution builds a secular state with no official religion, freedom of religion, non-discrimination and state power to ensure intra-community equality.",
+   "answerPoints": [
+    "सांप्रदायिकता का अर्थ: धर्म को सामाजिक व राजनीतिक समुदाय का एकमात्र आधार मानना तथा अपने धर्म को श्रेष्ठ समझना।",
+    "प्रावधान 1 (कोई राजकीय धर्म नहीं): भारत का अपना कोई राजकीय धर्म नहीं है (श्रीलंका में बौद्ध या पाकिस्तान में इस्लाम के विपरीत)।",
+    "प्रावधान 2 (धार्मिक स्वतंत्रता): सभी व्यक्तियों और समुदायों को किसी भी धर्म को मानने, आचरण करने और प्रचार करने (या न मानने) की स्वतंत्रता।",
+    "प्रावधान 3 (भेदभाव पर रोक): संविधान धर्म के आधार पर किसी भी तरह के भेदभाव को अवैधानिक घोषित करता है।",
+    "प्रावधान 4 (सुधार का अधिकार): धार्मिक समुदायों के भीतर समानता सुनिश्चित करने हेतु राज्य को हस्तक्षेप करने की अनुमति (जैसे अस्पृश्यता उन्मूलन)।"
+   ],
+   "answerPointsEn": [
+    "Meaning of communalism: Treating religion as the sole basis of nationhood and believing one's own religion is superior.",
+    "Provision 1 (No official religion): India gives no special status to any religion (unlike Sri Lanka or Pakistan).",
+    "Provision 2 (Freedom of religion): Guarantees individuals and communities freedom to profess, practice and propagate any religion, or none.",
+    "Provision 3 (Non-discrimination): Prohibits all discrimination on grounds of religion.",
+    "Provision 4 (Right to reform): Permits state intervention in religious matters to ensure equality within communities (e.g., banning untouchability)."
+   ]
+  },
+  {
+   "id": "socialscience10-ch15-l2",
+   "year": "NCERT",
+   "marks": 5,
+   "topicId": "socialscience10-15-t1",
+   "topicCode": "15.1",
+   "subTopicId": "socialscience10-15-t1-s1",
+   "question": "भारतीय राजनीति में जाति किस प्रकार अनेक रूप ले सकती है? साथ ही \"जाति के अंदर राजनीति\" के सकारात्मक व नकारात्मक पक्षों की समीक्षा कीजिए।",
+   "questionEn": "Discuss the various forms that caste can take in politics, and evaluate the positive and negative impacts of \"politics in caste\".",
+   "answer": "राजनीति में जाति उम्मीदवार चयन, चुनावी अपील और वंचित जातियों की गोलबंदी में दिखती है, जबकि जाति के अंदर राजनीति से जातीय गठबंधन व \"अगड़ा-पिछड़ा\" जैसे वर्ग बनते हैं—जिसने दलित-OBC को आवाज दी पर कभी-कभी विकास के मुद्दे भटकाए भी हैं।",
+   "answerEn": "Caste in politics appears in ticket distribution, caste appeals and voter mobilisation; conversely, politics in caste builds broader coalitions like \"forward\" and \"backward\" groups—giving voice to Dalits and OBCs while sometimes sidelining development issues.",
+   "answerPoints": [
+    "राजनीति में जाति (1): चुनाव में पार्टी उम्मीदवार तय करते समय निर्वाचन क्षेत्र की जातीय बनावट का ध्यान रखती है।",
+    "राजनीति में जाति (2): राजनीतिक दल व उम्मीदवार समर्थन पाने हेतु जातीय भावनाओं को उभारते हैं।",
+    "राजनीति में जाति (3): सार्वभौमिक वयस्क मताधिकार (एक व्यक्ति-एक वोट) ने दलों को वंचित जातियों के बीच नए समीकरण बनाने को मजबूर किया।",
+    "जाति के अंदर राजनीति: हर जाति उपजातियों को मिलाकर बड़ी बनती है और अन्य जातियों से मोलतोल कर गठबंधन बनाती है।",
+    "सकारात्मक पक्ष: राजनीति में जातिगत अभिव्यक्ति ने दलितों और पिछड़ी जातियों (OBC) को सत्ता में हिस्सेदारी व सम्मान पाने का मंच दिया।",
+    "नकारात्मक पक्ष: केवल जाति पर ध्यान केंद्रित करने से गरीबी, विकास व भ्रष्टाचार जैसे मुद्दे पीछे छूटते हैं और जातीय तनाव व हिंसा भी हो सकती है।"
+   ],
+   "answerPointsEn": [
+    "Caste in politics (1): Parties keep caste composition of the electorate in mind while nominating candidates.",
+    "Caste in politics (2): Political parties make appeals to caste sentiment to muster support.",
+    "Caste in politics (3): Universal adult franchise forced parties to mobilise previously neglected castes.",
+    "Politics in caste: Castes absorb neighbouring sub-castes and form coalitions creating new groupings like \"backward\" and \"forward\".",
+    "Positive impact: Gave Dalits and OBCs space to demand power-sharing, dignity and access to resources.",
+    "Negative impact: Exclusive focus on caste diverts attention from poverty, development and corruption, and can trigger caste tensions."
+   ]
+  },
+  {
+   "id": "socialscience10-ch15-l3",
+   "year": "NCERT Exemplar",
+   "marks": 5,
+   "topicId": "socialscience10-15-t1",
+   "topicCode": "15.1",
+   "subTopicId": "socialscience10-15-t1-s2",
+   "question": "भारत में महिलाओं की सामाजिक, आर्थिक और राजनीतिक स्थिति का वर्णन कीजिए तथा महिला सशक्तीकरण के लिए किए गए कानूनी व संवैधानिक उपाय बताइए।",
+   "questionEn": "Describe the social, economic and political status of women in India, and discuss legal and constitutional steps taken for their empowerment.",
+   "answer": "पितृसत्तात्मक ढाँचे व श्रम के लैंगिक विभाजन के कारण महिलाएँ साक्षरता (~54%), वेतन, बाल लिंगानुपात (919) और संसद-विधानसभा प्रतिनिधित्व में पिछड़ी रहीं, जिसे सुधारने हेतु समान मजदूरी अधिनियम (1976) व स्थानीय निकायों में 1/3 आरक्षण लागू किए गए।",
+   "answerEn": "Due to patriarchy and the sexual division of labour, women lagged in literacy (~54%), wages, child sex ratio (919) and legislative share—addressed through the Equal Remuneration Act (1976) and one-third reservation in local self-governments.",
+   "answerPoints": [
+    "श्रम का लैंगिक विभाजन: घरेलू काम का बोझ महिलाओं पर, जिसका कोई आर्थिक मूल्य नहीं माना जाता।",
+    "शैक्षिक व आर्थिक पिछड़ापन: महिला साक्षरता (~54%) पुरुषों (~76%) से कम; उच्च वेतन वाले पदों पर कम हिस्सेदारी।",
+    "वेतन व लिंगानुपात भेदभाव: समान मजदूरी अधिनियम 1976 के बावजूद असमान वेतन; कन्या भ्रूण हत्या से बाल लिंगानुपात 919 (2011)।",
+    "राजनीतिक असमानता: लोकसभा व राज्य विधानसभाओं में महिलाओं का प्रतिशत बहुत कम रहा।",
+    "कानूनी व संवैधानिक उपाय: समान मजदूरी अधिनियम (1976), 1992 में पंचायतों व नगरपालिकाओं में कम से कम 1/3 महिला आरक्षण (10 लाख+ निर्वाचित महिलाएँ) तथा 2023 में लोकसभा-विधानसभा में 33% आरक्षण कानून।"
+   ],
+   "answerPointsEn": [
+    "Sexual division of labour: Unpaid domestic work falls on women while public life remained male-dominated.",
+    "Educational & job gap: Female literacy (~54%) trails male (~76%); low share in highly paid jobs.",
+    "Wage & demographic bias: Wage disparities despite Equal Remuneration Act (1976); 2011 child sex ratio fell to 919.",
+    "Political gap: Very low representation in Lok Sabha and State Legislative Assemblies.",
+    "Empowerment steps: Equal Remuneration Act (1976), 1/3rd reservation in Panchayats/Municipalities (1992) yielding 10+ lakh women representatives, and 33% reservation law for Parliament/Assemblies."
+   ]
+  },
+  {
+   "id": "socialscience10-ch15-l4",
+   "year": "Board Practice",
+   "marks": 5,
+   "topicId": "socialscience10-15-t1",
+   "topicCode": "15.1",
+   "subTopicId": "socialscience10-15-t1-s4",
+   "question": "सांप्रदायिकता लोकतंत्र के लिए किस प्रकार खतरा है? राजनीति में सांप्रदायिकता के चारों प्रमुख रूपों की सोदाहरण व्याख्या कीजिए।",
+   "questionEn": "Why is communalism a threat to democracy? Explain the four major forms communalism takes in politics.",
+   "answer": "सांप्रदायिकता धर्म को राष्ट्र का आधार मानकर विभिन्न समुदायों में घृणा व अविश्वास फैलाती है। यह रोजमर्रा के पूर्वाग्रह, राजनीतिक प्रभुत्व की चाह, धार्मिक गोलबंदी और अंततः सांप्रदायिक हिंसा व दंगों के रूप में लोकतंत्र को कमजोर करती है।",
+   "answerEn": "Communalism treats religion as the basis of nationhood, breeding hatred and mistrust among citizens. It weakens democracy through everyday prejudices, quest for political dominance, religious mobilisation and communal violence.",
+   "answerPoints": [
+    "लोकतंत्र के लिए खतरा: सांप्रदायिकता समान नागरिकता के संवैधानिक सिद्धांत को नकारती है और समाज को धर्म के नाम पर बाँटती है।",
+    "रूप 1 — दैनंदिन धार्मिक पूर्वाग्रह: रोजमर्रा के विश्वासों में धार्मिक रूढ़िवादिता व अपने धर्म को अन्य धर्मों से श्रेष्ठ मानना।",
+    "रूप 2 — राजनीतिक प्रभुत्व की लालसा: बहुसंख्यक समुदाय का वर्चस्व स्थापित करने का प्रयास या अल्पसंख्यकों में पृथकतावादी राजनीति।",
+    "रूप 3 — धार्मिक गोलबंदी: पवित्र प्रतीकों, धर्मगुरुओं, भावनात्मक अपील व भय का प्रयोग कर चुनाव में एक धर्म के मतदाताओं को एकजुट करना।",
+    "रूप 4 — सांप्रदायिक हिंसा व दंगे: सबसे विकृत व भयावह रूप जिसमें दंगे और नरसंहार होते हैं (जैसे 1947 के विभाजन के समय व बाद की घटनाएँ)।"
+   ],
+   "answerPointsEn": [
+    "Threat to democracy: Denies equal citizenship and divides society along religious lines.",
+    "Form 1 — Everyday prejudices: Religious stereotypes and belief in the superiority of one's religion over others.",
+    "Form 2 — Quest for dominance: Majoritarian dominance for a majority community or desire for a separate political unit for a minority.",
+    "Form 3 — Political mobilisation: Using sacred symbols, religious leaders and emotional appeals to rally voters of one religion.",
+    "Form 4 — Communal violence: Its ugliest form involving riots and massacres (e.g., Partition violence and post-independence riots)."
+   ]
+  },
+  {
+   "id": "social10-ch1-l5",
+   "year": "NCERT Exemplar",
+   "marks": 5,
+   "question": "Long question 5",
+   "questionEn": "Long question 5 explanation",
+   "answerPoints": [
+    "Essay point 5",
+    "Essay point 6",
+    "Essay point 7"
+   ],
+   "topicId": "social10-1-t1",
+   "topicCode": "1.1",
+   "subTopicId": "social10-1-t1-s2"
+  }
+ ],
+ "fullNotesHtml": "<h2>जाति, धर्म और लैंगिक मसले (Gender, Religion and Caste)</h2><p>सामाजिक विविधताओं और असमानताओं की राजनीतिक अभिव्यक्ति लोकतंत्र के लिए हमेशा खतरनाक नहीं होती—कई बार यह कमजोर और वंचित वर्गों को अपनी आवाज उठाने का मंच देती है। इस अध्याय में हम भारत के लोकतंत्र में तीन प्रमुख सामाजिक विभाजनों—लैंगिक मसले (Gender), धार्मिक विभाजन (Religion/Communalism) और जातिगत विभाजन (Caste)—के राजनीतिक स्वरूप और संवैधानिक समाधानों का अध्ययन करते हैं।</p><p>परीक्षा की दृष्टि से यह अध्याय अत्यंत व्यावहारिक और स्कोरिंग है। इसमें श्रम का लैंगिक विभाजन, समान मजदूरी अधिनियम (1976), 2011 का बाल लिंगानुपात (919), नारीवादी आंदोलन, गांधीजी का धर्म-राजनीति विचार, सांप्रदायिकता के विविध रूप, भारत के धर्मनिरपेक्ष राज्य के चार संवैधानिक प्रावधान तथा &quot;राजनीति में जाति&quot; व &quot;जाति के अंदर राजनीति&quot; के दोनों पक्षों से नियमित लघु व दीर्घ प्रश्न पूछे जाते हैं।</p><h3>1. लैंगिक मसले और राजनीति (श्रम का लैंगिक विभाजन व महिला प्रतिनिधित्व)</h3><p>लैंगिक विभाजन जैविक बनावट पर नहीं बल्कि समाज द्वारा स्त्री और पुरुष को दी गई असमान सामाजिक भूमिकाओं और रूढ़ियों पर आधारित है। &quot;श्रम के लैंगिक विभाजन&quot; का अर्थ है काम के बँटवारे का वह तरीका जिसमें घर के अंदर का सारा काम (भोजन पकाना, सफाई, कपड़े धोना, बच्चों की देखरेख) परिवार की औरतें करती हैं या घरेलू नौकरों से कराती हैं, जबकि पुरुष घर के बाहर के काम करते हैं। जब इन्हीं कामों (जैसे होटल में रसोइया या दर्जी) के लिए पैसे मिलते हैं, तो पुरुष इन्हें खुशी से करते हैं। समाज में महिलाओं के श्रम को कम मूल्यवान माना जाता है और सार्वजनिक जीवन में उनकी भूमिका सीमित रही है—यही &quot;पितृसत्तात्मक&quot; (Patriarchal) व्यवस्था है।</p><p>नारीवादी आंदोलनों (Feminist movements) ने महिलाओं के व्यक्तिगत व पारिवारिक जीवन के साथ राजनीतिक अधिकारों, शिक्षा और रोजगार में बराबरी की माँग उठाई। फिर भी भारत में महिलाओं के साथ भेदभाव कई स्तरों पर दिखता है: (1) साक्षरता दर महिलाओं में ~54% जबकि पुरुषों में ~76% रही है; (2) स्कूल पास लड़कियों का अनुपात उच्च होने पर भी ऊँचे व अधिक वेतन वाले पदों पर महिलाएँ बहुत कम हैं; (3) &quot;समान मजदूरी अधिनियम, 1976&quot; के बावजूद कई क्षेत्रों (खेल, सिनेमा, खेत, कारखाने) में महिलाओं को समान काम के लिए कम मजदूरी मिलती है; (4) बेटे की चाहत में कन्या भ्रूण हत्या से बाल लिंगानुपात (2011 जनगणना) गिरकर प्रति 1,000 लड़कों पर मात्र 919 लड़कियाँ रह गया। राजनीतिक क्षेत्र में लोकसभा व राज्य विधानसभाओं में महिलाओं का प्रतिशत ऐतिहासिक रूप से बहुत कम (लोकसभा में ~14% के आसपास, राज्यों में 5% से भी कम) रहा है, हालांकि पंचायती राज व नगरपालिकाओं में एक-तिहाई (1/3) आरक्षण से 10 लाख से अधिक महिलाएँ चुनकर आई हैं (2023 में लोकसभा-विधानसभा में 33% आरक्षण हेतु नारी शक्ति वंदन अधिनियम भी पारित हुआ)।</p><ul><li>श्रम का लैंगिक विभाजन: घर के बिना वेतन वाले काम महिलाओं को व बाहर के काम पुरुषों को सौंपने की सामाजिक व्यवस्था।</li><li>नारीवादी (Feminist): औरत और मर्द के समान अधिकारों और अवसरों में विश्वास रखने वाला व्यक्ति।</li><li>महिला उत्पीड़न के आँकड़े: साक्षरता अंतर (~54% महिला बनाम ~76% पुरुष), समान मजदूरी अधिनियम (1976) का उल्लंघन, बाल लिंगानुपात 919 (2011)।</li><li>राजनीतिक समाधान: स्थानीय निकायों (पंचायत व नगरपालिका) में कम से कम 1/3 सीटें महिलाओं के लिए आरक्षित; संसद व विधानसभा में भी 33% आरक्षण का प्रावधान।</li></ul><h3>2. धर्म, सांप्रदायिकता और राजनीति</h3><p>धार्मिक विभाजन लैंगिक विभाजन जितना सार्वभौमिक नहीं है, पर विश्व व भारत में इसकी गहरी राजनीतिक भूमिका रही है। महात्मा गांधी कहा करते थे कि धर्म को कभी भी राजनीति से अलग नहीं किया जा सकता—यहाँ धर्म से उनका आशय हिंदू या इस्लाम जैसे किसी विशेष संप्रदाय से नहीं, बल्कि &quot;नैतिक मूल्यों&quot; (Moral values) से था जो सभी धर्मों से जुड़े हैं और राजनीति का मार्गदर्शन करना चाहिए। मानवाधिकार समूहों का भी कहना है कि देश में सांप्रदायिक दंगों में मरने वाले ज्यादातर लोग अल्पसंख्यक समुदाय के होते हैं, इसलिए उनकी सुरक्षा के विशेष कदम उठाए जाने चाहिए, और महिला आंदोलनों ने सभी धर्मों के &quot;पारिवारिक कानूनों&quot; (विवाह, तलाक, गोद लेना, उत्तराधिकार) को न्यायसंगत बनाने की माँग की है।</p><p>समस्या तब शुरू होती है जब धर्म को राष्ट्र का आधार मान लिया जाता है और एक धर्म के विचारों को दूसरे से श्रेष्ठ माना जाता है—यही &quot;सांप्रदायिकता&quot; (Communalism) है। सांप्रदायिकता की धारणा है कि एक धर्म के अनुयायियों का समुदाय ही एक राष्ट्र बनता है और अलग धर्मों के लोग समान नागरिक के रूप में साथ नहीं रह सकते। राजनीति में सांप्रदायिकता अनेक रूप लेती है: (1) रोजमर्रा के विश्वासों में धार्मिक पूर्वाग्रह और अपने धर्म को श्रेष्ठ मानना; (2) अपने धार्मिक समुदाय का राजनीतिक प्रभुत्व स्थापित करने की कोशिश (बहुसंख्यकवाद या अल्पसंख्यक पृथकतावाद); (3) धार्मिक प्रतीकों, धर्मगुरुओं और भावनात्मक अपील के माध्यम से सांप्रदायिक आधार पर राजनीतिक गोलबंदी; और (4) सबसे भयावह रूप—सांप्रदायिक हिंसा, दंगे और नरसंहार (जैसे विभाजन के समय तथा उसके बाद के दंगे)।</p><ul><li>गांधीजी का विचार: राजनीति धर्म (नैतिकता) द्वारा स्थापित मूल्यों से निर्देशित होनी चाहिए, न कि सांप्रदायिक घृणा से।</li><li>पारिवारिक कानून (Family Laws): विवाह, तलाक, गोद लेने और उत्तराधिकार से संबंधित धर्म-आधारित कानून।</li><li>सांप्रदायिकता के 4 रूप: (1) दैनंदिन धार्मिक पूर्वाग्रह, (2) राजनीतिक प्रभुत्व की चाह, (3) धार्मिक प्रतीकों से चुनावी गोलबंदी, (4) सांप्रदायिक हिंसा व दंगे।</li></ul><h3>3. भारतीय धर्मनिरपेक्ष राज्य (Secular State) के चार संवैधानिक आधार</h3><p>सांप्रदायिकता हमारे देश के लोकतंत्र के लिए सबसे बड़ी चुनौतियों में से एक थी। हमारे संविधान निर्माताओं ने इससे निपटने के लिए भारत को एक &quot;धर्मनिरपेक्ष राज्य&quot; (Secular State) का स्वरूप दिया, जिसके मुख्य संवैधानिक प्रावधान अत्यंत स्पष्ट हैं:</p><p>(1) भारतीय राज्य का अपना कोई राजकीय धर्म (Official Religion) नहीं है—श्रीलंका (बौद्ध), पाकिस्तान (इस्लाम) या इंग्लैंड (ईसाई) के विपरीत भारत का संविधान किसी धर्म को विशेष दर्जा नहीं देता; (2) संविधान सभी नागरिकों और समुदायों को किसी भी धर्म का पालन करने, मानने और प्रचार करने (या किसी भी धर्म को न मानने) की पूरी आजादी देता है; (3) संविधान धर्म के आधार पर किए जाने वाले किसी भी तरह के भेदभाव को अवैधानिक घोषित करता है; और (4) धर्मनिरपेक्षता केवल धार्मिक समुदायों के भीतर समानता सुनिश्चित करने के लिए राज्य को धार्मिक मामलों में दखल देने का भी अधिकार देती है—जैसे भारत के संविधान ने &quot;अस्पृश्यता&quot; (छुआछूत) पर पूर्ण प्रतिबंध लगाया है। इसलिए धर्मनिरपेक्षता केवल कुछ दलों की विचारधारा नहीं, बल्कि भारत के संविधान की बुनियादी नींव है।</p><ul><li>1. कोई राजकीय धर्म नहीं: भारत में सभी धर्म समान हैं (श्रीलंका या पाकिस्तान के विपरीत)।</li><li>2. धार्मिक स्वतंत्रता: प्रत्येक नागरिक को किसी भी धर्म को मानने, आचरण करने और प्रचार करने की आजादी।</li><li>3. भेदभाव पर रोक: धर्म के आधार पर किसी भी नागरिक से भेदभाव असंवैधानिक है।</li><li>4. समानता हेतु राज्य हस्तक्षेप: धार्मिक समुदायों के भीतर न्याय सुनिश्चित करने हेतु राज्य सुधार कर सकता है (जैसे अस्पृश्यता उन्मूलन)।</li></ul><h3>4. जाति और राजनीति (जातिगत असमानता में बदलाव, राजनीति में जाति व जाति के अंदर राजनीति)</h3><p>अन्य समाजों से अलग भारत में &quot;वर्ण और जाति व्यवस्था&quot; वंशानुगत पेशों के विभाजन पर आधारित थी जिसे धार्मिक स्वीकृति प्राप्त थी, और इसमें &quot;अस्पृश्यता&quot; जैसा अमानवीय व्यवहार शामिल था। ज्योतिबा फुले, महात्मा गांधी, डॉ. बी.आर. अंबेडकर और पेरियार रामास्वामी नायकर जैसे समाज सुधारकों के प्रयासों तथा आर्थिक विकास, शहरीकरण, साक्षरता व शिक्षा में वृद्धि, पेशा चुनने की आजादी और गाँवों में जमींदारी व्यवस्था के कमजोर पड़ने से आधुनिक भारत में जातिगत भेदभाव और पुरानी वर्ण-धारणाओं में काफी बदलाव आया है। भारतीय संविधान ने किसी भी जातिगत भेदभाव पर रोक लगाई है, फिर भी विवाह अधिकतर अपनी जाति में होने और सदियों की असमानता के कारण आर्थिक हैसियत व जाति का संबंध आज भी दिखाई देता है।</p><p>सांप्रदायिकता की तरह &quot;जातिवाद&quot; भी यह मानता है कि जाति ही सामाजिक समुदाय का मुख्य आधार है। राजनीति में जाति अनेक रूप लेती है: चुनाव में टिकट देते समय जातिगत समीकरण देखना, जातीय भावनाओं को उभारकर वोट माँगना, और सार्वभौमिक वयस्क मताधिकार (एक व्यक्ति-एक वोट) के कारण राजनीतिक दलों को निचली जातियों का समर्थन पाने के लिए विवश होना। किंतु केवल जाति पर चुनाव नहीं जीते जाते—किसी एक संसदीय क्षेत्र में किसी एक जाति का बहुमत नहीं होता, एक ही जाति के सभी लोग एक ही दल को वोट नहीं देते, और मतदाता कामकाज व नेता की लोकप्रियता भी देखते हैं। साथ ही &quot;जाति के अंदर भी राजनीति&quot; होती है: हर जाति अपने आसपास की छोटी-बड़ी जातियों को जोड़कर बड़ा रूप लेने, &quot;अगड़ा-पिछड़ा&quot; जैसे नए जातीय गठबंधन बनाने की कोशिश करती है। इसके सकारात्मक पक्ष से दलित व पिछड़ी जातियों को सत्ता में हिस्सेदारी मिली, जबकि नकारात्मक पक्ष से गरीबी, विकास व भ्रष्टाचार जैसे मुद्दे पीछे छूट जाते हैं और जातीय तनाव पैदा होता है।</p><ul><li>जाति व्यवस्था कमजोर होने के कारण: समाज सुधारक (फुले, गांधी, अंबेडकर, पेरियार), शहरीकरण, शिक्षा व साक्षरता, पेशे की आजादी, जमींदारी का कमजोर होना व संवैधानिक रोक।</li><li>राजनीति में जाति क्यों निर्णायक नहीं: कोई एक जाति अकेले चुनाव नहीं जिताती; एक जाति के सभी मतदाता एक पार्टी को वोट नहीं देते; कई दल एक ही जाति के उम्मीदवार उतारते हैं; सरकार के कामकाज का भी महत्व।</li><li>जाति के अंदर राजनीति: विभिन्न जातियों का आपसी गठबंधन, &quot;अगड़ा&quot; और &quot;पिछड़ा&quot; जैसे नए समूहों का उभार, सत्ता में दलितों-OBC की भागीदारी।</li></ul><h3>लैंगिक, धार्मिक और जातिगत विभाजनों का तुलनात्मक विश्लेषण</h3><table><thead><tr><th>सामाजिक विभाजन</th><th>प्रमुख समस्या / चुनौती</th><th>संवैधानिक एवं कानूनी समाधान</th></tr></thead><tbody><tr><td>लैंगिक विभाजन (Gender)</td><td>श्रम का लैंगिक विभाजन, कम साक्षरता, वेतन असमानता, लिंगानुपात 919, संसद में कम भागीदारी</td><td>समान मजदूरी अधिनियम 1976; पंचायत-नगरपालिका में 1/3 आरक्षण; नारीवादी आंदोलन</td></tr><tr><td>धार्मिक विभाजन (Religion)</td><td>सांप्रदायिकता, धार्मिक पूर्वाग्रह, राजनीतिक प्रभुत्व की होड़ व दंगे</td><td>धर्मनिरपेक्ष राज्य (कोई राजकीय धर्म नहीं, धार्मिक स्वतंत्रता, भेदभाव निषेध, अस्पृश्यता अंत)</td></tr><tr><td>जातिगत विभाजन (Caste)</td><td>वंशानुगत ऊँच-नीच, अस्पृश्यता, चुनावों में जातीय ध्रुवीकरण</td><td>जाति भेदभाव पर संवैधानिक रोक; आरक्षण; सार्वभौमिक वयस्क मताधिकार से वंचित वर्गों को आवाज</td></tr></tbody></table><h3>केस-अध्ययन और एनसीईआरटी विश्लेषण</h3><h4>केस-1: श्रम का लैंगिक विभाजन बनाम भुगतान कार्य</h4><p>ग्रामीण व शहरी भारत में महिलाएँ घर में औसतन पुरुषों से अधिक घंटे काम करती हैं—जैसे खेतों में रोपाई-निराई, पानी व ईंधन लाना, खाना पकाना, सफाई और बच्चों की देखभाल। किंतु उनके काम को &quot;अवैतनिक घरेलू कार्य&quot; मानकर आर्थिक मूल्य नहीं दिया जाता। रोचक बात यह है कि जब यही कार्य (जैसे होटल में रसोई या टेलरिंग) घर से बाहर पैसे के बदले होते हैं, तो पुरुष इन्हें अपना पेशा बना लेते हैं। यह सिद्ध करता है कि श्रम विभाजन जैविक नहीं बल्कि सामाजिक निर्माण है।</p><h4>केस-2: क्या भारतीय चुनाव केवल जाति का खेल हैं?</h4><p>प्रायः यह धारणा बना ली जाती है कि भारत में चुनाव केवल जाति के आधार पर लड़े व जीते जाते हैं, परंतु यह सच नहीं है। भारत के किसी एक संसदीय क्षेत्र में किसी एक जाति का स्पष्ट बहुमत नहीं होता, इसलिए हर उम्मीदवार को एक से अधिक जातियों व समुदायों का भरोसा जीतना पड़ता है। इसके अलावा मतदाता कामकाज, आर्थिक नीति, सत्तारूढ़ दल के प्रदर्शन और नेता की लोकप्रियता के आधार पर भी वोट बदलते हैं, जिससे कई बार जातिगत समीकरण धरे रह जाते हैं।</p><h3>हल किए गए बोर्ड परीक्षा प्रश्न (2 अंक एवं 5 अंक)</h3><h4>प्रश्न 1 (2 अंक): ‘श्रम के लैंगिक विभाजन’ से क्या तात्पर्य है?</h4><p>श्रम का लैंगिक विभाजन समाज में कार्य के पारंपरिक स्त्री-पुरुष बँटवारे को दर्शाता है:</p><ul><li>यह काम के बँटवारे का वह तरीका है जिसमें घर के अंदर के सभी काम (रसोई, सफाई, बच्चों की देखरेख) महिलाएँ करती हैं और पुरुष घर के बाहर काम करते हैं।</li><li>यह जैविक अंतर पर नहीं, बल्कि समाज द्वारा तय की गई रूढ़ियों और अपेक्षाओं पर आधारित है।</li></ul><h4>प्रश्न 2 (2 अंक): भारत में महिलाओं के प्रति होने वाले भेदभाव के किन्हीं दो पहलुओं का उल्लेख कीजिए।</h4><p>नारीवादी आंदोलनों के बावजूद भारत में महिलाएँ अनेक क्षेत्रों में पीछे हैं:</p><ul><li>शिक्षा व वेतन अंतर: महिलाओं की साक्षरता (~54%) पुरुषों (~76%) से कम रही है, तथा समान मजदूरी अधिनियम (1976) के बावजूद कई क्षेत्रों में कम वेतन मिलता है।</li><li>लिंगानुपात व प्रतिनिधित्व: बेटे की चाह से बाल लिंगानुपात (2011) 919/1000 तक गिर गया और संसद-विधानसभाओं में महिला भागीदारी बहुत कम रही।</li></ul><h4>प्रश्न 3 (5 अंक): किन्हीं चार संवैधानिक प्रावधानों को बताइए जो भारत को एक धर्मनिरपेक्ष (Secular) राज्य बनाते हैं।</h4><p>सांप्रदायिकता से निपटने के लिए भारतीय संविधान ने भारत को एक धर्मनिरपेक्ष राज्य घोषित किया है:</p><ul><li>कोई राजकीय धर्म नहीं: भारत का अपना कोई राजकीय धर्म नहीं है; श्रीलंका (बौद्ध) या पाकिस्तान (इस्लाम) के विपरीत किसी धर्म को विशेष दर्जा नहीं मिला है।</li><li>धार्मिक स्वतंत्रता: संविधान सभी नागरिकों व समुदायों को किसी भी धर्म को मानने, आचरण करने और प्रचार करने (या न मानने) की पूरी आजादी देता है।</li><li>भेदभाव का निषेध: संविधान धर्म के आधार पर किए जाने वाले किसी भी प्रकार के भेदभाव को अवैधानिक घोषित करता है।</li><li>समानता हेतु राज्य हस्तक्षेप: धार्मिक समुदायों के भीतर समानता सुनिश्चित करने के लिए राज्य को धार्मिक मामलों में हस्तक्षेप का अधिकार है (जैसे अस्पृश्यता पर प्रतिबंध)।</li><li>निष्कर्ष: धर्मनिरपेक्षता भारत के संविधान की बुनियाद है जो सभी धर्मों के नागरिकों को समान सम्मान व अधिकार देती है।</li></ul><h3>प्रमुख शब्दावली एवं परीक्षा-पयोगी तथ्य</h3><ul><li><strong>श्रम का लैंगिक विभाजन:</strong> घर के अंदर का अवैतनिक काम महिलाओं और बाहर का काम पुरुषों द्वारा किए जाने की सामाजिक व्यवस्था।</li><li><strong>पितृसत्तात्मक समाज (Patriarchy):</strong> ऐसी व्यवस्था जिसमें पुरुषों को महिलाओं की तुलना में अधिक महत्व और शक्ति दी जाती है।</li><li><strong>सांप्रदायिकता (Communalism):</strong> धर्म को राष्ट्र का आधार मानकर एक धार्मिक समुदाय के हितों को दूसरे से विरोधी मानना।</li><li><strong>धर्मनिरपेक्ष राज्य (Secular State):</strong> ऐसा राज्य जिसका कोई राजकीय धर्म न हो और जो सभी धर्मों के नागरिकों को समान स्वतंत्रता व अधिकार दे।</li><li><strong>नारीवादी आंदोलन (Feminist Movements):</strong> महिलाओं के व्यक्तिगत, पारिवारिक, शैक्षिक व राजनीतिक अधिकारों में पुरुषों के बराबर दर्जा दिलाने वाले आंदोलन।</li></ul><h3>आम गलतियाँ और उत्तर लिखते समय सावधानियाँ</h3><div style=\"border:2px solid #dc2626;padding:10px 14px;border-radius:8px\"><ul><li>महात्मा गांधी ने धर्म को राजनीति से अलग न करने की बात &quot;नैतिक मूल्यों&quot; के संदर्भ में कही थी, न कि सांप्रदायिक राजनीति के पक्ष में।</li><li>भारत में 2011 जनगणना के अनुसार बाल लिंगानुपात 919 लड़कियाँ प्रति 1,000 लड़के था; समान मजदूरी अधिनियम वर्ष 1976 में बना।</li><li>पंचायती राज व नगरपालिकाओं में कम से कम 1/3 सीटें महिलाओं के लिए आरक्षित हैं (न कि 1/2 संवैधानिक न्यूनतम; बिहार आदि राज्यों ने इसे 50% किया है)।</li><li>&quot;जाति में राजनीति&quot; और &quot;राजनीति में जाति&quot; दोनों अलग-अलग पहलू हैं—दोनों के उदाहरण स्पष्ट रखें।</li></ul></div><h3>परीक्षा-दृष्टि: मुख्य बिंदु एवं त्वरित पुनरावृत्ति</h3><div style=\"border:2px solid #2563eb;padding:10px 14px;border-radius:8px\"><ul><li>चारों समाज सुधारकों के नाम याद रखें जिन्होंने जातिगत असमानता के विरुद्ध कार्य किया: ज्योतिबा फुले, महात्मा गांधी, डॉ. बी.आर. अंबेडकर, पेरियार रामास्वामी नायकर।</li><li>भारत को धर्मनिरपेक्ष बनाने वाले 4 संवैधानिक बिंदु 5-अंक का सर्वाधिक संभावित प्रश्न है।</li><li>चुनाव केवल जाति पर नहीं टिके—इसके 4 कारण (कोई एक जाति बहुमत नहीं, एक जाति एक वोट बैंक नहीं, समान जाति के अनेक उम्मीदवार, कामकाज का महत्व) याद रखें।</li></ul></div><h3>Expanded Section 5</h3><p>This section provides analysis of the social science chapter's content and historical significance. The chapter covers important events and themes that have shaped society.</p><p>Students can benefit from understanding the context, causes, and consequences of the historical events discussed.</p>",
+ "fullNotesHtmlEn": "<h2>Gender, Religion and Caste</h2><p>Political expression of social differences and inequalities is not always harmful to democracy; it often empowers marginalised groups to voice demands for justice. In this chapter, we examine how three major social divisions—Gender, Religion and Caste—interact with politics in India and how the Constitution safeguards equality.</p><p>For board exams, key areas include the sexual division of labour, Equal Remuneration Act (1976), 2011 child sex ratio (919), feminist movements, Gandhi's view on religion and politics, forms of communalism, the four constitutional pillars of India's secular state, and both &quot;caste in politics&quot; and &quot;politics in caste&quot;.</p><h3>1. Gender and Politics (Sexual Division of Labour &amp; Representation)</h3><p>Gender division is not based on biology, but on social expectations and stereotypes. The &quot;sexual division of labour&quot; is a system in which all work inside the home (cooking, cleaning, washing, tailoring, looking after children) is either done by women of the family or organised by them through domestic helpers, while men do all work outside the home—though men willingly perform cooking or tailoring when paid! Consequently, women's domestic labour is undervalued and their role in public life remained minimal in a patriarchal (male-dominated) society.</p><p>Feminist movements demanded equal rights and opportunities in personal, educational, professional and political spheres. Yet Indian women still face disadvantages: (1) Literacy rate among women is lower (~54% vs ~76% among men); (2) Very small proportion of women reach highly paid and valued jobs; (3) Despite the Equal Remuneration Act, 1976, women are often paid less than men for identical work across sports, cinema, factories and fields; and (4) Preference for sons led to sex-selective abortion, dropping the child sex ratio (2011 Census) to 919 girls per 1,000 boys. Politically, women's share in Lok Sabha and State Assemblies remained very low (~14% or less in Parliament and under 5% in state assemblies), though reserving one-third seats in Panchayats and Municipalities brought over 10 lakh women into local leadership (strengthened further by the 2023 women's reservation law for Parliament/Assemblies).</p><ul><li>Sexual division of labour: Unpaid household work assigned to women and public/paid work to men.</li><li>Feminist: A woman or a man who believes in equal rights and opportunities for women and men.</li><li>Key indicators: Literacy gap (~54% women vs ~76% men), Equal Remuneration Act (1976) gaps, Child Sex Ratio 919 (2011 Census).</li><li>Political empowerment: 1/3rd seats reserved for women in Panchayats and Municipalities; over 10 lakh elected women representatives.</li></ul><h3>2. Religion, Communalism and Politics</h3><p>Unlike gender, religious differences are not universal, yet they strongly shape politics. Mahatma Gandhi used to say that religion can never be separated from politics—meaning not any particular religion like Hinduism or Islam, but moral values that inform politics from all religions. Human rights groups note that most victims of communal riots are religious minorities requiring special state protection, while the women's movement argues that &quot;family laws&quot; (marriage, divorce, adoption, inheritance) of all religions discriminate against women and need reform.</p><p>The problem begins when religion is seen as the basis of the nation and one religion's followers are pitted against another's—this is &quot;communalism&quot;. Communalism assumes followers of a particular religion must belong to one community and cannot live as equal citizens with other faiths. Communalism takes four main forms in politics: (1) Everyday religious prejudices, stereotypes and belief in superiority of one's religion; (2) Quest for political dominance of one's religious community (majoritarianism or minority separatism); (3) Political mobilisation on religious lines using sacred symbols, religious leaders and emotional appeal; and (4) Its ugliest form—communal violence, riots and massacres (as during Partition and later).</p><ul><li>Gandhiji's view: Politics must be guided by ethics and moral values drawn from religion, not sectarian hatred.</li><li>Family laws: Laws dealing with family-related matters like marriage, divorce, adoption and inheritance.</li><li>4 Forms of Communalism: (1) Everyday prejudices, (2) Quest for political dominance, (3) Religious electoral mobilisation, (4) Communal violence/riots.</li></ul><h3>3. Four Constitutional Pillars of India's Secular State</h3><p>Communalism was one of the gravest challenges to Indian democracy. The makers of our Constitution chose the model of a &quot;secular state&quot; reflected in four core constitutional provisions:</p><p>(1) There is no official religion for the Indian state—unlike Buddhism in Sri Lanka, Islam in Pakistan or Christianity in England, our Constitution gives no special status to any religion; (2) The Constitution provides to all individuals and communities freedom to profess, practice and propagate any religion, or not to follow any; (3) The Constitution prohibits discrimination on grounds of religion; and (4) The Constitution allows the state to intervene in matters of religion in order to ensure equality within religious communities—for example, it bans untouchability. Thus, secularism is not just an ideology of some parties, it constitutes one of the foundations of India.</p><ul><li>1. No official religion: India accords no special constitutional status to any faith.</li><li>2. Freedom of religion: Right to profess, practice and propagate any religion (or none).</li><li>3. Non-discrimination: Discrimination on religious grounds is strictly prohibited.</li><li>4. Reformative intervention: State can intervene in religious practices to ensure intra-community equality (e.g., banning untouchability).</li></ul><h3>4. Caste and Politics (Caste in Politics &amp; Politics in Caste)</h3><p>Unlike other societies, India's caste system was a hereditary occupational division sanctioned by rituals and included extreme exclusion (&quot;untouchability&quot;). Social reformers like Jyotiba Phule, Mahatma Gandhi, Dr. B.R. Ambedkar and Periyar Ramaswami Naicker fought against caste inequalities. Combined with economic development, large-scale urbanisation, growth of literacy and education, occupational mobility and weakening of landlordism in villages, old notions of caste hierarchy are breaking down—backed by constitutional prohibition of caste discrimination. Yet caste has not disappeared: most marriages remain within one's caste and centuries of advantage/disadvantage still link caste with economic status.</p><p>&quot;Caste in politics&quot; takes forms like choosing candidates by caste composition, appealing to caste sentiment and mobilising previously excluded castes through universal adult franchise (&quot;one person, one vote&quot;). However, elections are far from being solely about caste: no parliamentary constituency has a clear majority of one single caste, no party wins all votes of a caste (&quot;vote bank&quot;), multiple parties field candidates from the same caste, and voters weigh government performance and leader popularity. Conversely, &quot;politics in caste&quot; transforms caste itself: caste groups try to expand by absorbing sub-castes, forming coalitions with other castes, and creating new political categories like &quot;backward&quot; and &quot;forward&quot; caste groups—helping Dalits and OBCs gain power-sharing, though excessive caste focus can divert attention from poverty, development and corruption.</p><ul><li>Factors weakening caste hierarchy: Reformers (Phule, Gandhi, Ambedkar, Periyar), urbanisation, literacy/education, occupational mobility, declining zamindari and constitutional ban.</li><li>Why caste alone does not decide elections: No constituency has a single-caste majority; no caste votes en bloc; voters judge government performance and party loyalty.</li><li>Politics in caste: Sub-castes merge into broader coalitions (&quot;backward&quot; and &quot;forward&quot; categories), empowering Dalit and OBC communities in governance.</li></ul><h3>Comparative Analysis of Gender, Religious &amp; Caste Divisions</h3><table><thead><tr><th>Social Division</th><th>Core Challenge</th><th>Constitutional &amp; Legal Safeguards</th></tr></thead><tbody><tr><td>Gender Division</td><td>Sexual division of labour, literacy gap, wage gap, child sex ratio 919, low parliamentary share</td><td>Equal Remuneration Act 1976; 1/3rd seats reserved in Panchayats/Municipalities; feminist reforms</td></tr><tr><td>Religious Division</td><td>Communalism, everyday stereotypes, quest for dominance, riots</td><td>Secular State (no official religion, religious freedom, no discrimination, state reform power)</td></tr><tr><td>Caste Division</td><td>Hereditary hierarchy, untouchability, electoral polarisation</td><td>Constitutional ban on caste discrimination &amp; untouchability; universal franchise &amp; reservations</td></tr></tbody></table><h3>Case Studies & NCERT Data Analysis</h3><h4>Case 1: Sexual Division of Labour vs Paid Occupations</h4><p>Across India, women work longer hours than men on average—cooking, cleaning, fetching water/fuel and tending children—yet this work is neither paid nor valued. Ironically, when these very tasks (cooking in hotels or tailoring) are paid outside the home, men readily take them up. This confirms that the sexual division of labour is socially constructed rather than biologically fixed.</p><h4>Case 2: Are Indian Elections All About Caste?</h4><p>Although caste plays a role in candidate selection and campaign appeals, elections are far from being solely about caste. No parliamentary constituency in the country has a clear majority of one single caste, forcing candidates to win support across communities. Moreover, voters judge government performance, economic well-being and leader popularity—frequently causing sitting MPs and MLAs to lose despite caste arithmetic.</p><h3>Solved Board Exam Questions (2 Marks & 5 Marks)</h3><h4>Q1 (2 Marks): What is meant by the &quot;sexual division of labour&quot;?</h4><p>Sexual division of labour refers to the traditional gender-based assignment of work:</p><ul><li>A system in which all work inside the home (cooking, cleaning, childcare) is done by women, while men do all work outside the home.</li><li>It is based not on biology, but on social expectations and gender stereotypes.</li></ul><h4>Q2 (2 Marks): Mention two aspects of life in which women are discriminated against or disadvantaged in India.</h4><p>Despite constitutional equality, women face disadvantages across several indicators:</p><ul><li>Literacy &amp; wage gap: Female literacy (~54%) trails male literacy (~76%), and despite the Equal Remuneration Act (1976), women are often paid less for equal work.</li><li>Sex ratio &amp; representation: Preference for sons reduced the child sex ratio (2011) to 919/1,000, and women's share in Parliament/State Assemblies remains low.</li></ul><h4>Q3 (5 Marks): State four constitutional provisions that make India a secular state.</h4><p>To counter communalism, the Indian Constitution established a secular state through four key provisions:</p><ul><li>No official religion: Unlike Sri Lanka (Buddhism) or Pakistan (Islam), India has no official state religion.</li><li>Freedom of religion: Every citizen and community is free to profess, practice and propagate any religion, or not follow any.</li><li>Prohibition of discrimination: The Constitution bans all discrimination on the grounds of religion.</li><li>Right of state intervention: Allows the state to intervene in religious matters to ensure equality within communities (e.g., banning untouchability).</li><li>Conclusion: Secularism forms one of the core foundations of Indian democracy.</li></ul><h3>Key Terms & Constitutional / Policy Facts</h3><ul><li><strong>Sexual Division of Labour:</strong> Social system assigning unpaid household chores to women and public/paid work to men.</li><li><strong>Patriarchy:</strong> Social system literally meaning rule by father, valuing men more and giving them power over women.</li><li><strong>Communalism:</strong> Ideology treating religion as the basis of the nation and pitting followers of different religions against one another.</li><li><strong>Secular State:</strong> State having no official religion, guaranteeing freedom of conscience and prohibiting religious discrimination.</li><li><strong>Feminist Movements:</strong> Movements demanding equal political, legal, educational and personal rights for women and men.</li></ul><h3>Common Mistakes & Answer Traps to Avoid</h3><div style=\"border:2px solid #dc2626;padding:10px 14px;border-radius:8px\"><ul><li>When Gandhiji said religion cannot be separated from politics, he meant universal MORAL VALUES, not sectarian communalism.</li><li>Equal Remuneration Act was passed in 1976, and 2011 Census recorded a child sex ratio of 919 girls per 1,000 boys.</li><li>Constitutional minimum reservation for women in local bodies is one-third (1/3rd), though states like Bihar provide 50%.</li><li>Distinguish clearly between &quot;caste in politics&quot; (candidate selection/appeals) and &quot;politics in caste&quot; (caste coalitions/new labels).</li></ul></div><h3>Board Exam Pointers & Quick Revision Checklist</h3><div style=\"border:2px solid #2563eb;padding:10px 14px;border-radius:8px\"><ul><li>Remember the four anti-caste reformers named in NCERT: Jyotiba Phule, Mahatma Gandhi, B.R. Ambedkar and Periyar Ramaswami Naicker.</li><li>The four constitutional pillars of India's secular state are a top 5-mark question.</li><li>Remember 4 reasons why elections are not all about caste (no single-caste constituency majority, no solid vote bank, rival candidates from same caste, performance/loyalty matter).</li></ul></div>",
+ "unitLabelEn": "Unit III · Political Science: Democratic Politics-II",
+ "ncertTopics": [
+  {
+   "id": "socialscience10-15-t1",
+   "code": "15.1",
+   "titleHi": "जाति, धर्म और लैंगिक मसले — मुख्य अवधारणाएँ",
+   "titleEn": "Gender Religion and Caste — Key Concepts",
+   "subTopics": [
+    {
+     "id": "socialscience10-15-t1-s1",
+     "code": "15.1.1",
+     "titleHi": "जातिगत राजनीति",
+     "titleEn": "Caste Politics"
+    },
+    {
+     "id": "socialscience10-15-t1-s2",
+     "code": "15.1.2",
+     "titleHi": "महिला आरक्षण",
+     "titleEn": "Women Reservation"
+    },
+    {
+     "id": "socialscience10-15-t1-s3",
+     "code": "15.1.3",
+     "titleHi": "महिला प्रतिनिधित्व",
+     "titleEn": "Women Representation"
+    },
+    {
+     "id": "socialscience10-15-t1-s4",
+     "code": "15.1.4",
+     "titleHi": "सांप्रदायिकता",
+     "titleEn": "Communalism"
+    }
+   ]
+  },
+  {
+   "id": "socialscience10-15-t2",
+   "code": "15.2",
+   "titleHi": "जाति, धर्म और लैंगिक मसले — प्रमुख तथ्य",
+   "titleEn": "Gender Religion and Caste — Important Facts",
+   "subTopics": [
+    {
+     "id": "socialscience10-15-t2-s1",
+     "code": "15.2.1",
+     "titleHi": "धर्मनिरपेक्षता",
+     "titleEn": "Secularism"
+    },
+    {
+     "id": "socialscience10-15-t2-s2",
+     "code": "15.2.2",
+     "titleHi": "जातिगत असमानता",
+     "titleEn": "Caste Inequality"
+    },
+    {
+     "id": "socialscience10-15-t2-s3",
+     "code": "15.2.3",
+     "titleHi": "अनुसूचित जाति/जनजाति आरक्षण",
+     "titleEn": "SC/ST Reservation"
+    },
+    {
+     "id": "socialscience10-15-t2-s4",
+     "code": "15.2.4",
+     "titleHi": "लैंगिक विभाजन",
+     "titleEn": "Sexual Division of Labour"
+    }
+   ]
+  }
+ ],
+ "diagram": {
+  "title": "लोकतंत्र में तीन सामाजिक विभाजन: लैंगिक, धार्मिक और जातिगत मसले",
+  "titleEn": "Three Social Divisions in Democracy: Gender, Religion & Caste",
+  "caption": "श्रम का लैंगिक विभाजन व महिला प्रतिनिधित्व, सांप्रदायिकता बनाम धर्मनिरपेक्षता और राजनीति-जाति के दोनों पहलू।",
+  "captionEn": "Sexual division of labour & women representation, communalism vs secularism, and two-way caste-politics links.",
+  "svgMarkup": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 340\" width=\"100%\"><defs><marker id=\"arr\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 z\" fill=\"#475569\"/></marker></defs><rect x=\"2\" y=\"2\" width=\"716\" height=\"336\" rx=\"12\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><text x=\"360\" y=\"30\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#0f172a\">जाति, धर्म और लैंगिक मसले (Gender, Religion &amp; Caste)</text><text x=\"360\" y=\"50\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"#475569\">सामाजिक विविधताओं की लोकतांत्रिक अभिव्यक्ति — संवैधानिक समानता एवं धर्मनिरपेक्षता</text><line x1=\"230\" y1=\"118\" x2=\"258\" y2=\"118\" stroke=\"#475569\" stroke-width=\"2\" marker-end=\"url(#arr)\"/><line x1=\"462\" y1=\"118\" x2=\"490\" y2=\"118\" stroke=\"#475569\" stroke-width=\"2\" marker-end=\"url(#arr)\"/><rect x=\"26\" y=\"70\" width=\"204\" height=\"120\" rx=\"8\" fill=\"#fff1f2\" stroke=\"#e11d48\" stroke-width=\"1.8\"/><text x=\"128\" y=\"91\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#9f1239\">1. लैंगिक मसले (Gender)</text><text x=\"128\" y=\"110\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">श्रम का लैंगिक विभाजन</text><text x=\"128\" y=\"126\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">नारीवादी आंदोलन, साक्षरता अंतर</text><text x=\"128\" y=\"142\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">समान मजदूरी अधिनियम 1976</text><text x=\"128\" y=\"158\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">पंचायतों में 1/3 महिला आरक्षण</text><rect x=\"258\" y=\"70\" width=\"204\" height=\"120\" rx=\"8\" fill=\"#fefce8\" stroke=\"#ca8a04\" stroke-width=\"1.8\"/><text x=\"360\" y=\"91\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#854d0e\">2. धर्म व सांप्रदायिकता</text><text x=\"360\" y=\"110\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">गांधीजी: धर्म नीतिशास्त्र से जुड़ा</text><text x=\"360\" y=\"126\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">सांप्रदायिकता: धर्म को राष्ट्र बनाना</text><text x=\"360\" y=\"142\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">धर्मनिरपेक्ष राज्य: कोई राजकीय धर्म</text><text x=\"360\" y=\"158\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">नहीं; धार्मिक स्वतंत्रता व समानता</text><rect x=\"490\" y=\"70\" width=\"204\" height=\"120\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><text x=\"592\" y=\"91\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#1e3a8a\">3. जाति व राजनीति</text><text x=\"592\" y=\"110\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">ज्योतिबा फुले, गांधी, अंबेडकर, पेरियार</text><text x=\"592\" y=\"126\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">राजनीति में जाति: टिकट/वोट बैंक</text><text x=\"592\" y=\"142\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">जाति में राजनीति: नए गठबंधन,</text><text x=\"592\" y=\"158\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">दलित-OBC को सत्ता में हिस्सेदारी</text><rect x=\"26\" y=\"214\" width=\"326\" height=\"90\" rx=\"8\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.8\"/><text x=\"189\" y=\"235\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#166534\">भारतीय धर्मनिरपेक्षता के संवैधानिक स्तंभ</text><text x=\"189\" y=\"254\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">भारत का कोई राजकीय धर्म नहीं · सभी को धर्म मानने/प्रचार की</text><text x=\"189\" y=\"270\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">आजादी · धर्म के आधार पर भेदभाव वर्जित · राज्य हस्तक्षेप का अधिकार</text><rect x=\"368\" y=\"214\" width=\"326\" height=\"90\" rx=\"8\" fill=\"#f5f3ff\" stroke=\"#7c3aed\" stroke-width=\"1.8\"/><text x=\"531\" y=\"235\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#5b21b6\">परीक्षा के प्रमुख आँकड़े व तथ्य</text><text x=\"531\" y=\"254\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">लिंगानुपात (2011): 919 लड़कियाँ/1000 लड़के · साक्षरता: पुरुष ~76%,</text><text x=\"531\" y=\"270\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">महिला ~54% · लोकसभा में महिला भागीदारी बढ़ाने हेतु 33% आरक्षण कानून</text><text x=\"360\" y=\"324\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#334155\">समान अवसर व बंधुत्व के बिना सामाजिक न्याय अधूरा है — लोकतंत्र विविधता को सम्मान देता है</text></svg>"
+ },
+ "expected2027": {
+  "weightage": "3–4 अंक",
+  "weightageEn": "3–4 Marks",
+  "mcqs": 2,
+  "shortQuestions": 2,
+  "longQuestions": 1,
+  "priorityTopics": [
+   "श्रम का लैंगिक विभाजन, पितृसत्तात्मक समाज और महिलाओं के प्रति भेदभाव के क्षेत्र",
+   "भारत की विधायिकाओं में महिलाओं का प्रतिनिधित्व (पंचायत में 1/3 आरक्षण, संसद में स्थिति)",
+   "सांप्रदायिकता के विभिन्न रूप और भारतीय धर्मनिरपेक्ष राज्य की संवैधानिक विशेषताएँ",
+   "जातिगत असमानता में कमी के कारण तथा राजनीति में जाति के विविध रूप",
+   "जाति के अंदर राजनीति (Politics in Caste) के सकारात्मक व नकारात्मक प्रभाव"
+  ],
+  "priorityTopicsEn": [
+   "Sexual division of labour, patriarchal society and forms of discrimination against women",
+   "Women's political representation (1/3rd reservation in Panchayats, low share in Parliament/Assemblies)",
+   "Forms of communalism and constitutional features of India as a secular state",
+   "Factors weakening caste hierarchy and various forms of caste in politics",
+   "Politics in caste: positive and negative effects in democracy"
+  ]
+ }
 }

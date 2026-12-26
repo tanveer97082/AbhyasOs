@@ -1,1029 +1,1111 @@
 {
-  "id": 9,
-  "unitId": "sst10-u2",
-  "unitLabel": "इकाई II · भूगोल: समकालीन भारत-II",
-  "titleHindi": "कृषि",
-  "titleEnglish": "Agriculture",
-  "bsebMarksRange": "4 अंक",
-  "overview": "इस अध्याय में भारत की कृषि के प्रकार, प्रमुख फसलें और ऋतुओं का वर्णन है। तकनीकी सुधारों से उत्पादन वृद्धि और कृषि की समस्याएँ भी बताई गई हैं।",
-  "overviewEn": "This chapter describes types of farming in India, major crops and seasons. Production increase through technological reforms and problems of agriculture are also explained.",
-  "keyPointGroups": [
-    {
-      "heading": "1. कृषि — मुख्य अवधारणाएँ",
-      "points": [
-        "प्राथमिक कृषि: झूम खेती जैसी आदिम विधि जिसमें भूमि की उत्पादकता कम रहती है।",
-        "गहन कृषि: छोटे भूमि-खंड पर अधिक श्रम और पूँजी लगाकर अधिक उत्पादन की विधि।",
-        "व्यापारिक कृषि: बिक्री के लिए बड़े स्तर पर की जाने वाली यंत्रीकृत खेती।",
-        "रबी फसल: शीत ऋतु में बोई जाने वाली फसल जैसे गेहूँ, सरसों और चना।"
-      ]
-    },
-    {
-      "heading": "2. कृषि — प्रमुख तथ्य",
-      "points": [
-        "खरीफ़ फसल: वर्षा ऋतु में बोई जाने वाली फसल जैसे धान, मक्का और बाजरा।",
-        "ज़ायद फसल: गर्मियों में अल्पकाल में उगाई जाने वाली फसल जैसे तरबूज़ और खीरा।",
-        "धान: भारत की प्रमुख खाद्य फसल जो अधिक जल और उष्ण-आर्द्र जलवायु माँगती है।",
-        "हरित क्रांति: उच्च उत्पादक बीजों और उर्वरकों से 1960 के दशक में हुई कृषि उत्पादन क्रांति।"
-      ]
-    },
-    {
-      "heading": "3. फसल ऋतुएँ एवं कृषि सुधार",
-      "points": [
-        "खरीफ़ (जून-जुलाई बोआई): धान, मक्का, कपास; रबी (अक्टूबर-नवंबर बोआई): गेहूँ, चना, सरसों; ज़ायद: तरबूज़, खीरा।",
-        "धान अधिक जल और उष्ण-आर्द्र जलवायु चाहता है; गेहूँ ठंडे बढ़वार काल और धूप चाहता है।",
-        "कपास काली मृदा में उगती है; चाय ढालू, अच्छी जल-निकास वाली भूमि में।",
-        "संस्थागत सुधार: भूमि सुधार, ज़मींदारी उन्मूलन, चकबंदी और कृषि ऋण।",
-        "तकनीकी सुधार: हरित क्रांति, उच्च उत्पादक बीज, उर्वरक, सिंचाई और यंत्रीकरण।",
-        "दलहन नाइट्रोजन स्थिरीकरण से मृदा की उपजाऊ शक्ति बनाए रखते हैं।"
-      ]
-    }
-  ],
-  "keyPointGroupsEn": [
-    {
-      "heading": "1. Agriculture — Key Concepts",
-      "points": [
-        "Primitive Farming: The primitive method like shifting cultivation with low land productivity.",
-        "Intensive Farming: The method of higher output from small land with heavy labour and capital input.",
-        "Commercial Farming: Large-scale mechanised farming for marketing.",
-        "Rabi Crop: Crop sown in winter season such as wheat, mustard and gram."
-      ]
-    },
-    {
-      "heading": "2. Agriculture — Important Facts",
-      "points": [
-        "Kharif Crop: Crop sown in the rainy season such as rice, maize and bajra.",
-        "Zaid Crop: Short-duration crop grown in summer such as watermelon and cucumber.",
-        "Rice: Indias staple food crop requiring abundant water and hot humid climate.",
-        "Green Revolution: The farm production revolution of the 1960s through high-yielding seeds and fertilisers."
-      ]
-    },
-    {
-      "heading": "3. Cropping Seasons and Agricultural Reforms",
-      "points": [
-        "Kharif (sown June-July): rice, maize, cotton; rabi (sown October-November): wheat, gram, mustard; zaid: watermelon, cucumber.",
-        "Rice needs abundant water and a hot humid climate; wheat needs a cool growing season and sunshine.",
-        "Cotton grows in black soil; tea on sloping, well-drained land.",
-        "Institutional reforms: land reform, abolition of zamindari, consolidation of holdings and farm credit.",
-        "Technical reforms: Green Revolution, high-yielding seeds, fertiliser, irrigation and mechanisation.",
-        "Pulses keep soil fertile by fixing nitrogen."
-      ]
-    }
-  ],
-  "definitions": [
-    {
-      "term": "प्राथमिक कृषि",
-      "englishTerm": "Primitive Farming",
-      "definition": "झूम खेती जैसी आदिम विधि जिसमें भूमि की उत्पादकता कम रहती है।"
-    },
-    {
-      "term": "गहन कृषि",
-      "englishTerm": "Intensive Farming",
-      "definition": "छोटे भूमि-खंड पर अधिक श्रम और पूँजी लगाकर अधिक उत्पादन की विधि।"
-    },
-    {
-      "term": "व्यापारिक कृषि",
-      "englishTerm": "Commercial Farming",
-      "definition": "बिक्री के लिए बड़े स्तर पर की जाने वाली यंत्रीकृत खेती।"
-    },
-    {
-      "term": "रबी फसल",
-      "englishTerm": "Rabi Crop",
-      "definition": "शीत ऋतु में बोई जाने वाली फसल जैसे गेहूँ, सरसों और चना।"
-    }
-  ],
-  "table": {
-    "title": "कृषि — मुख्य पद एवं परिभाषाएँ",
-    "headers": [
-      "पद (Term)",
-      "परिभाषा (Definition)"
-    ],
-    "rows": [
-      [
-        "प्राथमिक कृषि",
-        "झूम खेती जैसी आदिम विधि जिसमें भूमि की उत्पादकता कम रहती है।"
-      ],
-      [
-        "गहन कृषि",
-        "छोटे भूमि-खंड पर अधिक श्रम और पूँजी लगाकर अधिक उत्पादन की विधि।"
-      ],
-      [
-        "व्यापारिक कृषि",
-        "बिक्री के लिए बड़े स्तर पर की जाने वाली यंत्रीकृत खेती।"
-      ],
-      [
-        "रबी फसल",
-        "शीत ऋतु में बोई जाने वाली फसल जैसे गेहूँ, सरसों और चना।"
-      ],
-      [
-        "खरीफ़ फसल",
-        "वर्षा ऋतु में बोई जाने वाली फसल जैसे धान, मक्का और बाजरा।"
-      ],
-      [
-        "ज़ायद फसल",
-        "गर्मियों में अल्पकाल में उगाई जाने वाली फसल जैसे तरबूज़ और खीरा।"
-      ],
-      [
-        "धान",
-        "भारत की प्रमुख खाद्य फसल जो अधिक जल और उष्ण-आर्द्र जलवायु माँगती है।"
-      ],
-      [
-        "हरित क्रांति",
-        "उच्च उत्पादक बीजों और उर्वरकों से 1960 के दशक में हुई कृषि उत्पादन क्रांति।"
-      ]
-    ]
+ "id": 9,
+ "unitId": "sst10-u2",
+ "unitLabel": "इकाई II · भूगोल: समकालीन भारत-II",
+ "titleHindi": "कृषि",
+ "titleEnglish": "Agriculture",
+ "bsebMarksRange": "4 अंक",
+ "overview": "इस अध्याय में भारत की कृषि के प्रकार, प्रमुख फसलें और ऋतुओं का वर्णन है। तकनीकी सुधारों से उत्पादन वृद्धि और कृषि की समस्याएँ भी बताई गई हैं।",
+ "overviewEn": "This chapter describes types of farming in India, major crops and seasons. Production increase through technological reforms and problems of agriculture are also explained.",
+ "keyPointGroups": [
+  {
+   "heading": "1. कृषि — मुख्य अवधारणाएँ",
+   "points": [
+    "प्राथमिक कृषि: झूम खेती जैसी आदिम विधि जिसमें भूमि की उत्पादकता कम रहती है।",
+    "गहन कृषि: छोटे भूमि-खंड पर अधिक श्रम और पूँजी लगाकर अधिक उत्पादन की विधि।",
+    "व्यापारिक कृषि: बिक्री के लिए बड़े स्तर पर की जाने वाली यंत्रीकृत खेती।",
+    "रबी फसल: शीत ऋतु में बोई जाने वाली फसल जैसे गेहूँ, सरसों और चना।"
+   ]
   },
-  "tableEn": {
-    "title": "Agriculture — Key Terms & Definitions",
-    "headers": [
-      "Term",
-      "Definition"
-    ],
-    "rows": [
-      [
-        "Primitive Farming",
-        "The primitive method like shifting cultivation with low land productivity."
-      ],
-      [
-        "Intensive Farming",
-        "The method of higher output from small land with heavy labour and capital input."
-      ],
-      [
-        "Commercial Farming",
-        "Large-scale mechanised farming for marketing."
-      ],
-      [
-        "Rabi Crop",
-        "Crop sown in winter season such as wheat, mustard and gram."
-      ],
-      [
-        "Kharif Crop",
-        "Crop sown in the rainy season such as rice, maize and bajra."
-      ],
-      [
-        "Zaid Crop",
-        "Short-duration crop grown in summer such as watermelon and cucumber."
-      ],
-      [
-        "Rice",
-        "Indias staple food crop requiring abundant water and hot humid climate."
-      ],
-      [
-        "Green Revolution",
-        "The farm production revolution of the 1960s through high-yielding seeds and fertilisers."
-      ]
-    ]
+  {
+   "heading": "2. कृषि — प्रमुख तथ्य",
+   "points": [
+    "खरीफ़ फसल: वर्षा ऋतु में बोई जाने वाली फसल जैसे धान, मक्का और बाजरा।",
+    "ज़ायद फसल: गर्मियों में अल्पकाल में उगाई जाने वाली फसल जैसे तरबूज़ और खीरा।",
+    "धान: भारत की प्रमुख खाद्य फसल जो अधिक जल और उष्ण-आर्द्र जलवायु माँगती है।",
+    "हरित क्रांति: उच्च उत्पादक बीजों और उर्वरकों से 1960 के दशक में हुई कृषि उत्पादन क्रांति।"
+   ]
   },
-  "importantFacts": [
-    "झूम खेती जैसी आदिम विधि जिसमें भूमि की उत्पादकता कम रहती है।",
-    "छोटे भूमि-खंड पर अधिक श्रम और पूँजी लगाकर अधिक उत्पादन की विधि।",
-    "बिक्री के लिए बड़े स्तर पर की जाने वाली यंत्रीकृत खेती।",
-    "शीत ऋतु में बोई जाने वाली फसल जैसे गेहूँ, सरसों और चना।",
-    "वर्षा ऋतु में बोई जाने वाली फसल जैसे धान, मक्का और बाजरा।",
-    "गर्मियों में अल्पकाल में उगाई जाने वाली फसल जैसे तरबूज़ और खीरा।",
-    "भारत की प्रमुख खाद्य फसल जो अधिक जल और उष्ण-आर्द्र जलवायु माँगती है।",
-    "उच्च उत्पादक बीजों और उर्वरकों से 1960 के दशक में हुई कृषि उत्पादन क्रांति।",
-    "भारत में तीन फसल ऋतुएँ हैं: खरीफ़ (मानसूनी), रबी (शीतकालीन) और ज़ायद (गर्मी की अल्पकालिक फसलें)।",
-    "1960 के दशक में हरित क्रांति ने उच्च उत्पादक बीजों और उर्वरकों से गेहूँ उत्पादन बढ़ाया।",
-    "दलहन फसलें नाइट्रोजन स्थिरीकरण से मृदा की उपजाऊ शक्ति बनाए रखती हैं।"
-  ],
-  "importantFactsEn": [
-    "The primitive method like shifting cultivation with low land productivity.",
-    "The method of higher output from small land with heavy labour and capital input.",
-    "Large-scale mechanised farming for marketing.",
-    "Crop sown in winter season such as wheat, mustard and gram.",
-    "Crop sown in the rainy season such as rice, maize and bajra.",
-    "Short-duration crop grown in summer such as watermelon and cucumber.",
-    "Indias staple food crop requiring abundant water and hot humid climate.",
-    "The farm production revolution of the 1960s through high-yielding seeds and fertilisers.",
-    "India has three cropping seasons: kharif (monsoon), rabi (winter) and zaid (short summer crops).",
-    "In the 1960s the Green Revolution raised wheat output with high-yielding seeds and fertilisers.",
-    "Pulses keep soil fertility through nitrogen fixation."
-  ],
-  "mcqs": [
-    {
-      "id": "socialscience10-ch9-m1",
-      "chapterId": 9,
-      "chapterTitle": "अध्याय 9",
-      "chapterTitleEn": "Chapter 9",
-      "topicId": "socialscience10-9-t1",
-      "subTopicId": "socialscience10-9-t1-s3",
-      "topicCode": "9.1",
-      "layer": 2,
-      "difficulty": "easy",
-      "source": "ncert",
-      "year": "NCERT",
-      "questionType": "mcq",
-      "question": "निम्नलिखित में से कौन-सी एक रोपण कृषि (Plantation Agriculture) की फसल है?",
-      "questionEn": "Which one of the following describes a system of agriculture where a single crop is grown on a large area (Plantation)?",
-      "options": [
-        "चाय",
-        "चना",
-        "गेहूँ",
-        "सरसों"
-      ],
-      "optionsEn": [
-        "Tea",
-        "Gram",
-        "Wheat",
-        "Mustard"
-      ],
-      "correctIndex": 0,
-      "explanation": "चाय, कॉफी, रबर, गन्ना और केला रोपण कृषि की प्रमुख फसलें हैं जिनमें लंबे-चौड़े क्षेत्र में एकल फसल बोई जाती है।",
-      "explanationEn": "Tea, coffee, rubber, sugarcane and banana are major plantation crops grown as a single crop over large estates."
-    },
-    {
-      "id": "socialscience10-ch9-m2",
-      "chapterId": 9,
-      "chapterTitle": "अध्याय 9",
-      "chapterTitleEn": "Chapter 9",
-      "topicId": "socialscience10-9-t1",
-      "subTopicId": "socialscience10-9-t1-s4",
-      "topicCode": "9.1",
-      "layer": 2,
-      "difficulty": "easy",
-      "source": "ncert",
-      "year": "NCERT",
-      "questionType": "mcq",
-      "question": "निम्नलिखित में से कौन-सी एक रबी फसल है?",
-      "questionEn": "Which one of the following is a Rabi crop?",
-      "options": [
-        "चावल",
-        "चना",
-        "मोटे अनाज (बाजरा)",
-        "कपास"
-      ],
-      "optionsEn": [
-        "Rice",
-        "Gram",
-        "Millets (Bajra)",
-        "Cotton"
-      ],
-      "correctIndex": 1,
-      "explanation": "चना, गेहूँ, जौ, मटर और सरसों प्रमुख रबी फसलें हैं जिन्हें शीत ऋतु में बोया और ग्रीष्म ऋतु में काटा जाता है।",
-      "explanationEn": "Gram, wheat, barley, peas and mustard are Rabi crops sown in winter and harvested in summer."
-    },
-    {
-      "id": "socialscience10-ch9-m3",
-      "chapterId": 9,
-      "chapterTitle": "अध्याय 9",
-      "chapterTitleEn": "Chapter 9",
-      "topicId": "socialscience10-9-t2",
-      "subTopicId": "socialscience10-9-t2-s1",
-      "topicCode": "9.2",
-      "layer": 2,
-      "difficulty": "easy",
-      "source": "ncert",
-      "year": "NCERT",
-      "questionType": "mcq",
-      "question": "निम्नलिखित में से कौन-सी एक फलीदार फसल है जो वायु से नाइट्रोजन लेकर भूमि की उर्वरता बनाए रखती है?",
-      "questionEn": "Which one of the following is a leguminous crop that helps restore soil fertility by fixing nitrogen?",
-      "options": [
-        "ज्वार",
-        "तिल",
-        "दालें (मूँग/उड़द/चना)",
-        "चावल"
-      ],
-      "optionsEn": [
-        "Jowar",
-        "Sesamum",
-        "Pulses (Moong/Urad/Gram)",
-        "Rice"
-      ],
-      "correctIndex": 2,
-      "explanation": "अरहर को छोड़कर अन्य सभी दालें फलीदार फसलें हैं जो वायु से नाइट्रोजन ग्रहण कर मिट्टी की उर्वरता बनाए रखती हैं।",
-      "explanationEn": "All pulses except arhar are leguminous crops that fix atmospheric nitrogen to restore soil fertility."
-    },
-    {
-      "id": "socialscience10-ch9-m4",
-      "chapterId": 9,
-      "chapterTitle": "अध्याय 9",
-      "chapterTitleEn": "Chapter 9",
-      "topicId": "socialscience10-9-t1",
-      "subTopicId": "socialscience10-9-t1-s1",
-      "topicCode": "9.1",
-      "layer": 2,
-      "difficulty": "easy",
-      "source": "ncert",
-      "year": "NCERT",
-      "questionType": "mcq",
-      "question": "भारत के पूर्वोत्तर राज्यों (असम, मेघालय, मिज़ोरम, नागालैंड) में कर्तन-दहन प्रणाली कृषि को किस नाम से जाना जाता है?",
-      "questionEn": "What is \"slash and burn\" agriculture called in Assam, Meghalaya, Mizoram and Nagaland?",
-      "options": [
-        "बेवर",
-        "पोडू",
-        "रोका",
-        "झूम (Jhumming)"
-      ],
-      "optionsEn": [
-        "Bewar",
-        "Podu",
-        "Roca",
-        "Jhumming"
-      ],
-      "correctIndex": 3,
-      "explanation": "कर्तन-दहन प्रणाली को असम, मेघालय, मिज़ोरम और नागालैंड में \"झूम\" (Jhumming) कहा जाता है।",
-      "explanationEn": "Slash-and-burn shifting cultivation is called \"Jhumming\" in Assam, Meghalaya, Mizoram and Nagaland."
-    },
-    {
-      "id": "socialscience10-ch9-m5",
-      "chapterId": 9,
-      "chapterTitle": "अध्याय 9",
-      "chapterTitleEn": "Chapter 9",
-      "topicId": "socialscience10-9-t2",
-      "subTopicId": "socialscience10-9-t2-s1",
-      "topicCode": "9.2",
-      "layer": 2,
-      "difficulty": "vvi",
-      "source": "vvi",
-      "year": "Board Practice",
-      "questionType": "mcq",
-      "question": "निम्नलिखित में से किस फसल को \"सुनहरा रेशा\" (Golden Fibre) कहा जाता है?",
-      "questionEn": "Which one of the following crops is known as the \"Golden Fibre\"?",
-      "options": [
-        "जूट (पटसन)",
-        "कपास",
-        "सन",
-        "रेशम"
-      ],
-      "optionsEn": [
-        "Jute",
-        "Cotton",
-        "Hemp",
-        "Silk"
-      ],
-      "correctIndex": 0,
-      "explanation": "जूट को उसके सुनहरे रंग और बोरे, चटाई, रस्सी, गलीचे आदि बनाने में उपयोग के कारण \"सुनहरा रेशा\" कहा जाता है।",
-      "explanationEn": "Jute is known as the Golden Fibre due to its colour and commercial importance in making gunny bags, mats, ropes and carpets."
-    },
-    {
-      "id": "socialscience10-ch9-m6",
-      "chapterId": 9,
-      "chapterTitle": "अध्याय 9",
-      "chapterTitleEn": "Chapter 9",
-      "topicId": "socialscience10-9-t2",
-      "subTopicId": "socialscience10-9-t2-s2",
-      "topicCode": "9.2",
-      "layer": 2,
-      "difficulty": "medium",
-      "source": "ncert",
-      "year": "NCERT Exemplar",
-      "questionType": "mcq",
-      "question": "रबी और खरीफ ऋतुओं के मध्य ग्रीष्म ऋतु में बोई जाने वाली फसलों (तरबूज, खरबूजा, खीरा) को क्या कहा जाता है?",
-      "questionEn": "What are crops like watermelon, muskmelon and cucumber sown in summer between Rabi and Kharif seasons called?",
-      "options": [
-        "रोपण फसलें",
-        "ज़ायद फसलें",
-        "अमन फसलें",
-        "बागानी फसलें"
-      ],
-      "optionsEn": [
-        "Plantation crops",
-        "Zaid crops",
-        "Aman crops",
-        "Horticulture crops"
-      ],
-      "correctIndex": 1,
-      "explanation": "रबी और खरीफ फसल ऋतुओं के बीच ग्रीष्म ऋतु में उगाई जाने वाली शस्य ऋतु को \"ज़ायद\" कहा जाता है।",
-      "explanationEn": "The short summer cropping season between Rabi and Kharif is known as the Zaid season."
-    },
-    {
-      "id": "socialscience10-ch9-m7",
-      "chapterId": 9,
-      "chapterTitle": "अध्याय 9",
-      "chapterTitleEn": "Chapter 9",
-      "topicId": "socialscience10-9-t2",
-      "subTopicId": "socialscience10-9-t2-s3",
-      "topicCode": "9.2",
-      "layer": 2,
-      "difficulty": "medium",
-      "source": "practice",
-      "year": "Board Practice",
-      "questionType": "mcq",
-      "question": "असम, पश्चिम बंगाल और ओडिशा में एक वर्ष में धान (चावल) की कितनी और कौन-सी फसलें उगाई जाती हैं?",
-      "questionEn": "Which three crops of paddy are grown in a single year in states like Assam, West Bengal and Odisha?",
-      "options": [
-        "रबी, खरीफ और ज़ायद",
-        "मिल्पा, रोका और बेवर",
-        "ऑस, अमन और बोरो",
-        "अरेबिका, रोबस्टा और लिबेरिका"
-      ],
-      "optionsEn": [
-        "Rabi, Kharif and Zaid",
-        "Milpa, Roca and Bewar",
-        "Aus, Aman and Boro",
-        "Arabica, Robusta and Liberica"
-      ],
-      "correctIndex": 2,
-      "explanation": "असम, पश्चिम बंगाल और ओडिशा में धान की तीन फसलें—ऑस (Aus), अमन (Aman) और बोरो (Boro)—एक वर्ष में उगाई जाती हैं।",
-      "explanationEn": "In Assam, West Bengal and Odisha, three crops of paddy are grown in a year: Aus, Aman and Boro."
-    },
-    {
-      "id": "socialscience10-ch9-m8",
-      "chapterId": 9,
-      "chapterTitle": "अध्याय 9",
-      "chapterTitleEn": "Chapter 9",
-      "topicId": "socialscience10-9-t2",
-      "subTopicId": "socialscience10-9-t2-s4",
-      "topicCode": "9.2",
-      "layer": 2,
-      "difficulty": "medium",
-      "source": "ncert-exemplar",
-      "year": "NCERT Exemplar",
-      "questionType": "mcq",
-      "question": "विनोबा भावे द्वारा आंध्र प्रदेश के पोचमपल्ली गाँव से प्रारंभ हुआ भूमि दान का आंदोलन किस नाम से प्रसिद्ध है?",
-      "questionEn": "By what name is the peaceful land-donation movement started by Vinoba Bhave from Pochampalli known?",
-      "options": [
-        "हरित क्रांति",
-        "श्वेत क्रांति",
-        "नीली क्रांति",
-        "भूदान-ग्रामदान (रक्तहीन क्रांति)"
-      ],
-      "optionsEn": [
-        "Green Revolution",
-        "White Revolution",
-        "Blue Revolution",
-        "Bhoodan-Gramdan (Blood-less Revolution)"
-      ],
-      "correctIndex": 3,
-      "explanation": "विनोबा भावे द्वारा प्रारंभ भूदान-ग्रामदान आंदोलन को \"रक्तहीन क्रांति\" (Blood-less Revolution) के नाम से भी जाना जाता है।",
-      "explanationEn": "The Bhoodan-Gramdan movement initiated by Vinoba Bhave is also known as the Blood-less Revolution."
-    },
-    {
-      "id": "socialscience10-ch9-m9",
-      "chapterId": 9,
-      "chapterTitle": "अध्याय 9",
-      "chapterTitleEn": "Chapter 9",
-      "topicId": "socialscience10-9-t1",
-      "subTopicId": "socialscience10-9-t1-s3",
-      "topicCode": "9.1",
-      "layer": 2,
-      "difficulty": "vvi",
-      "source": "vvi",
-      "year": "Board Practice",
-      "questionType": "mcq",
-      "question": "कपास की उत्तम खेती के लिए कम से कम कितने पाला-रहित दिन और खिली धूप की आवश्यकता होती है?",
-      "questionEn": "At least how many frost-free days and bright sunshine are required for good growth of cotton?",
-      "options": [
-        "210 पाला-रहित दिन",
-        "90 पाला-रहित दिन",
-        "120 पाला-रहित दिन",
-        "300 पाला-रहित दिन"
-      ],
-      "optionsEn": [
-        "210 frost-free days",
-        "90 frost-free days",
-        "120 frost-free days",
-        "300 frost-free days"
-      ],
-      "correctIndex": 0,
-      "explanation": "कपास की फसल को पककर तैयार होने में 6–8 महीने लगते हैं और इसके लिए उच्च तापमान, हल्की वर्षा तथा 210 पाला-रहित दिन व खिली धूप आवश्यक होती है।",
-      "explanationEn": "Cotton requires high temperature, light rainfall, 210 frost-free days and bright sunshine for its growth."
-    },
-    {
-      "id": "socialscience10-ch9-m10",
-      "chapterId": 9,
-      "chapterTitle": "अध्याय 9",
-      "chapterTitleEn": "Chapter 9",
-      "topicId": "socialscience10-9-t1",
-      "subTopicId": "socialscience10-9-t1-s4",
-      "topicCode": "9.1",
-      "layer": 2,
-      "difficulty": "medium",
-      "source": "practice",
-      "year": "Board Practice",
-      "questionType": "statement",
-      "question": "गेहूँ की कृषि के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. यह एक रबी फसल है जिसे उगाने के लिए शीत ऋतु और पकने के समय खिली धूप की आवश्यकता होती है।\n2. इसे 50 से 75 सेमी वार्षिक वर्षा की आवश्यकता होती है और भारत में इसके दो मुख्य क्षेत्र गंगा-सतलुज मैदान व दक्कन का काली मिट्टी प्रदेश हैं।\nसही कथन चुनिए:",
-      "questionEn": "Consider the following statements regarding wheat cultivation:\n1. It is a Rabi crop requiring a cool growing season and bright sunshine at ripening.\n2. It requires 50 to 75 cm of annual rainfall, with Ganga-Satluj plains and Deccan black soil region as the two main zones.\nChoose the correct option:",
-      "options": [
-        "केवल 1",
-        "केवल 2",
-        "1 और 2 दोनों",
-        "न तो 1, न ही 2"
-      ],
-      "optionsEn": [
-        "Only 1",
-        "Only 2",
-        "Both 1 and 2",
-        "Neither 1 nor 2"
-      ],
-      "correctIndex": 2,
-      "explanation": "गेहूँ रबी फसल है जिसके लिए शीत ऋतु, पकने पर खिली धूप और 50–75 सेमी वर्षा आवश्यक है; गंगा-सतलुज मैदान व दक्कन का काली मिट्टी प्रदेश प्रमुख उत्पादक हैं।",
-      "explanationEn": "Wheat is a Rabi crop needing a cool season, bright sunshine at ripening and 50–75 cm rainfall; both stated zones are major wheat belts."
-    },
-    {
-      "id": "socialscience10-ch9-m11",
-      "chapterId": 9,
-      "chapterTitle": "अध्याय 9",
-      "chapterTitleEn": "Chapter 9",
-      "topicId": "socialscience10-9-t1",
-      "subTopicId": "socialscience10-9-t1-s4",
-      "topicCode": "9.1",
-      "layer": 2,
-      "difficulty": "hard",
-      "source": "ncert-exemplar",
-      "year": "NCERT Exemplar",
-      "questionType": "statement",
-      "question": "मोटे अनाजों (Millets) के बारे में निम्नलिखित में से कौन-सा कथन असत्य है?",
-      "questionEn": "Which of the following statements about Millets is INCORRECT?",
-      "options": [
-        "रागी में लोहा, कैल्सियम, सूक्ष्म पोषक तत्व और भूसी प्रचुर मात्रा में मिलती है",
-        "मोटे अनाजों में किसी भी प्रकार का पोषक तत्व नहीं पाया जाता है",
-        "ज्वार क्षेत्रफल और उत्पादन की दृष्टि से देश की तीसरी महत्वपूर्ण खाद्यान्न फसल है",
-        "बाजरा बलुआ और उथली काली मिट्टी पर अच्छी तरह उगाया जाता है"
-      ],
-      "optionsEn": [
-        "Ragi is very rich in iron, calcium, other micro-nutrients and roughage",
-        "Millets contain virtually no nutritional value",
-        "Jowar is the third most important food crop with respect to area and production",
-        "Bajra grows well on sandy soils and shallow black soil"
-      ],
-      "correctIndex": 1,
-      "explanation": "यद्यपि ज्वार, बाजरा व रागी को मोटा अनाज कहा जाता है, परंतु इनमें पोषक तत्वों की मात्रा बहुत अधिक होती है; अतः कथन (B) असत्य है।",
-      "explanationEn": "Though known as coarse grains, millets have very high nutritional value; hence statement (B) is incorrect."
-    },
-    {
-      "id": "socialscience10-ch9-m12",
-      "chapterId": 9,
-      "chapterTitle": "अध्याय 9",
-      "chapterTitleEn": "Chapter 9",
-      "topicId": "socialscience10-9-t1",
-      "subTopicId": "socialscience10-9-t1-s3",
-      "topicCode": "9.1",
-      "layer": 2,
-      "difficulty": "medium",
-      "source": "practice",
-      "year": "Board Practice",
-      "questionType": "statement",
-      "question": "निम्नलिखित कथनों की जाँच कीजिए:\n1. हरियाणा और पंजाब में चावल एक वाणिज्यिक फसल है, जबकि ओडिशा में यह एक जीविका फसल है।\n2. भारत में यमन से लाई गई \"अरेबिका\" किस्म की कॉफी का उत्पादन किया जाता है।\nसही विकल्प चुनिए:",
-      "questionEn": "Examine the following statements:\n1. Rice is a commercial crop in Haryana and Punjab, whereas in Odisha it is a subsistence crop.\n2. India produces the \"Arabica\" variety of coffee initially brought from Yemen.\nSelect the correct option:",
-      "options": [
-        "1 और 2 दोनों सही हैं",
-        "केवल 1 सही है",
-        "केवल 2 सही है",
-        "दोनों गलत हैं"
-      ],
-      "optionsEn": [
-        "Both 1 and 2 are correct",
-        "Only 1 is correct",
-        "Only 2 is correct",
-        "Both are wrong"
-      ],
-      "correctIndex": 0,
-      "explanation": "वाणिज्यीकरण का स्तर प्रदेशानुसार बदलता है (पंजाब-हरियाणा बनाम ओडिशा में चावल), और भारत की अरेबिका कॉफी यमन से लाई गई थी। दोनों कथन सत्य हैं।",
-      "explanationEn": "Commercialisation varies regionally (rice in Punjab/Haryana vs Odisha), and India produces Arabica coffee brought from Yemen. Both are true."
-    },
-    {
-      "id": "socialscience10-ch9-m13",
-      "chapterId": 9,
-      "chapterTitle": "अध्याय 9",
-      "chapterTitleEn": "Chapter 9",
-      "topicId": "socialscience10-9-t2",
-      "subTopicId": "socialscience10-9-t2-s1",
-      "topicCode": "9.2",
-      "layer": 2,
-      "difficulty": "hard",
-      "source": "vvi",
-      "year": "Board Practice",
-      "questionType": "assertion-reason",
-      "question": "अभिकथन (A): किसानों को फसल आवर्तन (Crop Rotation) में अन्य फसलों के साथ दालें उगाने की सलाह दी जाती है।\nकारण (R): अरहर को छोड़कर अन्य सभी दालें फलीदार फसलें हैं जो वायु से नाइट्रोजन लेकर मिट्टी की उर्वरता बनाए रखती हैं।\nसही विकल्प चुनिए:",
-      "questionEn": "Assertion (A): Farmers are advised to grow pulses in rotation with other crops.\nReason (R): All pulses except arhar are leguminous crops that help restore soil fertility by fixing nitrogen from the air.\nChoose the correct option:",
-      "options": [
-        "A और R दोनों सत्य हैं किंतु R, A की व्याख्या नहीं है",
-        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है",
-        "A सत्य है किंतु R असत्य है",
-        "A असत्य है किंतु R सत्य है"
-      ],
-      "optionsEn": [
-        "Both A and R are true but R is not the explanation of A",
-        "Both A and R are true and R is the correct explanation of A",
-        "A is true but R is false",
-        "A is false but R is true"
-      ],
-      "correctIndex": 1,
-      "explanation": "फलीदार दालें (तूर/अरहर को छोड़कर) वायुमंडलीय नाइट्रोजन का स्थिरीकरण करके मिट्टी की उर्वरता पुनर्स्थापित करती हैं, इसलिए इन्हें फसल चक्र में बोया जाता है।",
-      "explanationEn": "Because leguminous pulses (except arhar) fix atmospheric nitrogen and restore soil fertility, they are grown in rotation with other crops."
-    },
-    {
-      "id": "socialscience10-ch9-m14",
-      "chapterId": 9,
-      "chapterTitle": "अध्याय 9",
-      "chapterTitleEn": "Chapter 9",
-      "topicId": "socialscience10-9-t2",
-      "subTopicId": "socialscience10-9-t2-s4",
-      "topicCode": "9.2",
-      "layer": 2,
-      "difficulty": "hard",
-      "source": "ncert-exemplar",
-      "year": "NCERT Exemplar",
-      "questionType": "assertion-reason",
-      "question": "अभिकथन (A): भारत सरकार फसलों के न्यूनतम समर्थन मूल्य (MSP) की घोषणा करती है।\nकारण (R): MSP का उद्देश्य सट्टेबाजों और बिचौलियों द्वारा किसानों के आर्थिक शोषण को रोकना है।\nसही विकल्प चुनिए:",
-      "questionEn": "Assertion (A): The Government of India announces Minimum Support Price (MSP) for important crops.\nReason (R): MSP aims to check the exploitation of farmers by speculators and middlemen.\nChoose the correct option:",
-      "options": [
-        "A और R दोनों सत्य हैं किंतु R, A की व्याख्या नहीं है",
-        "A सत्य है किंतु R असत्य है",
-        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है",
-        "A असत्य है किंतु R सत्य है"
-      ],
-      "optionsEn": [
-        "Both A and R are true but R is not the explanation of A",
-        "A is true but R is false",
-        "Both A and R are true and R is the correct explanation of A",
-        "A is false but R is true"
-      ],
-      "correctIndex": 2,
-      "explanation": "सरकार किसानों को बिचौलियों व सट्टेबाजों के शोषण से बचाने के लिए न्यूनतम समर्थन मूल्य व लाभकारी खरीद मूल्य घोषित करती है।",
-      "explanationEn": "The government announces MSP and procurement prices specifically to protect farmers from exploitation by speculators and middlemen."
-    },
-    {
-      "id": "socialscience10-ch9-m15",
-      "chapterId": 9,
-      "chapterTitle": "अध्याय 9",
-      "chapterTitleEn": "Chapter 9",
-      "topicId": "socialscience10-9-t1",
-      "subTopicId": "socialscience10-9-t1-s2",
-      "topicCode": "9.1",
-      "layer": 2,
-      "difficulty": "medium",
-      "source": "practice",
-      "year": "Board Practice",
-      "questionType": "case-based",
-      "question": "केस-आधारित प्रश्न: \"बिहार के एक मैदानी जिले में जनसंख्या का भूमि पर भारी दबाव है। पीढ़ी-दर-पीढ़ी जमीन के बँटवारे से खेत छोटे होते जा रहे हैं, फिर भी किसान जैव-रासायनिक निवेशों और सिंचाई के अधिक उपयोग से सीमित भूमि से अधिकतम उत्पादन लेने का प्रयास कर रहे हैं।\" यह किस प्रकार की कृषि है?",
-      "questionEn": "Case-based Question: \"In a plains district of Bihar, population pressure on land is very high. Though the right of inheritance has made holdings uneconomical, farmers apply high doses of biochemical inputs and irrigation to obtain higher output.\" Identify this type of farming.",
-      "options": [
-        "प्रारंभिक जीविका कृषि",
-        "रोपण कृषि",
-        "मरुस्थलीय चरागाह कृषि",
-        "गहन जीविका कृषि"
-      ],
-      "optionsEn": [
-        "Primitive subsistence farming",
-        "Plantation agriculture",
-        "Arid pastoral farming",
-        "Intensive subsistence farming"
-      ],
-      "correctIndex": 3,
-      "explanation": "अधिक जनसंख्या दबाव वाले क्षेत्रों में छोटे जोतों पर अधिक श्रम, जैव-रासायनिक निवेश और सिंचाई के प्रयोग द्वारा की जाने वाली खेती \"गहन जीविका कृषि\" कहलाती है।",
-      "explanationEn": "Labour-intensive farming in high-population-pressure areas using high biochemical inputs and irrigation on small holdings is Intensive Subsistence Farming."
-    },
-    {
-      "id": "socialscience10-ch9-m16",
-      "chapterId": 9,
-      "chapterTitle": "अध्याय 9",
-      "chapterTitleEn": "Chapter 9",
-      "topicId": "socialscience10-9-t2",
-      "subTopicId": "socialscience10-9-t2-s3",
-      "topicCode": "9.2",
-      "layer": 2,
-      "difficulty": "medium",
-      "source": "ncert-exemplar",
-      "year": "NCERT Exemplar",
-      "questionType": "case-based",
-      "question": "केस-आधारित प्रश्न: \"एक किसान के क्षेत्र में तापमान 25°C से ऊपर रहता है, वार्षिक वर्षा 100 सेमी से अधिक है और जल जमाव वाली उपजाऊ जलोढ़ मिट्टी उपलब्ध है। वह मानसून की शुरुआत में फसल बोता है।\" वह मुख्यतः कौन-सी खाद्यान्न फसल उगा रहा है?",
-      "questionEn": "Case-based Question: \"A farmer's region records temperatures above 25°C, annual rainfall over 100 cm, and fertile alluvial soil. He sows the crop with the onset of monsoon.\" Which major staple food crop is he growing?",
-      "options": [
-        "चावल (धान)",
-        "गेहूँ",
-        "चना",
-        "सरसों"
-      ],
-      "optionsEn": [
-        "Rice (Paddy)",
-        "Wheat",
-        "Gram",
-        "Mustard"
-      ],
-      "correctIndex": 0,
-      "explanation": "उच्च तापमान (>25°C), अधिक आर्द्रता व 100 सेमी से अधिक वर्षा और मानसूनी (खरीफ) बुआई चावल की खेती की आदर्श दशाएँ हैं।",
-      "explanationEn": "Temperatures above 25°C, high humidity with rainfall over 100 cm, and monsoon (Kharif) sowing are the exact conditions for Rice."
-    }
-  ],
-  "shortQuestions": [
-    {
-      "id": "socialscience10-ch9-s1",
-      "year": "NCERT",
-      "marks": 2,
-      "topicId": "socialscience10-9-t2",
-      "topicCode": "9.2",
-      "subTopicId": "socialscience10-9-t2-s3",
-      "question": "चावल की खेती के लिए उपयुक्त भौगोलिक परिस्थितियों का वर्णन कीजिए।",
-      "questionEn": "Describe the geographical conditions required for the growth of rice.",
-      "answer": "चावल एक खरीफ फसल है जिसके लिए उच्च तापमान (25°C से ऊपर), अधिक आर्द्रता और 100 सेमी से अधिक वार्षिक वर्षा आवश्यक होती है। कम वर्षा वाले क्षेत्रों में इसे सिंचाई द्वारा उगाया जाता है।",
-      "answerEn": "Rice is a Kharif crop requiring high temperature (above 25°C), high humidity and annual rainfall above 100 cm. In areas of lower rainfall, it grows with the help of irrigation.",
-      "answerPoints": [
-        "तापमान व वर्षा: 25°C से ऊपर उच्च तापमान और 100 सेमी से अधिक वर्षा (खरीफ फसल)।",
-        "क्षेत्र: उत्तर व उत्तर-पूर्वी मैदान (बिहार, प. बंगाल, असम), तटीय क्षेत्र व डेल्टा प्रदेश।"
-      ],
-      "answerPointsEn": [
-        "Temperature & rainfall: Above 25°C and annual rainfall above 100 cm (Kharif crop).",
-        "Regions: Plains of north and north-eastern India (Bihar, WB, Assam), coastal areas and deltas."
-      ]
-    },
-    {
-      "id": "socialscience10-ch9-s2",
-      "year": "NCERT",
-      "marks": 2,
-      "topicId": "socialscience10-9-t1",
-      "topicCode": "9.1",
-      "subTopicId": "socialscience10-9-t1-s1",
-      "question": "‘प्रारंभिक जीविका निर्वाह कृषि’ और ‘गहन जीविका कृषि’ में दो प्रमुख अंतर बताइए।",
-      "questionEn": "State two main differences between Primitive Subsistence Farming and Intensive Subsistence Farming.",
-      "answer": "प्रारंभिक जीविका कृषि आदिम औजारों व मानसून की प्राकृतिक उर्वरता पर निर्भर होती है (झूम खेती), जबकि गहन जीविका कृषि अधिक जनसंख्या दबाव वाले क्षेत्रों में अधिक श्रम, सिंचाई और जैव-रासायनिक निवेशों से की जाती है।",
-      "answerEn": "Primitive subsistence farming uses primitive tools and relies on monsoon and natural fertility (Jhumming), whereas intensive subsistence farming is practised in densely populated areas using heavy labour, irrigation and biochemical inputs.",
-      "answerPoints": [
-        "औजार व निवेश: प्रारंभिक कृषि में लकड़ी का हल/दाव व बिना खाद-सिंचाई; गहन कृषि में जैव-रासायनिक निवेशों व सिंचाई की अधिक मात्रा।",
-        "क्षेत्र व भूमि दबाव: प्रारंभिक कृषि विरल क्षेत्रों (झूम) में; गहन कृषि बिहार व प. बंगाल जैसे उच्च जनसंख्या दबाव वाले मैदानों में।"
-      ],
-      "answerPointsEn": [
-        "Tools & inputs: Primitive uses hoe/dao without modern inputs; Intensive uses high doses of biochemical inputs and irrigation.",
-        "Land pressure: Primitive occurs in forested hills (Jhumming); Intensive occurs in densely populated plains like Bihar and West Bengal."
-      ]
-    },
-    {
-      "id": "socialscience10-ch9-s3",
-      "year": "NCERT Exemplar",
-      "marks": 2,
-      "topicId": "socialscience10-9-t1",
-      "topicCode": "9.1",
-      "subTopicId": "socialscience10-9-t1-s3",
-      "question": "रोपण कृषि की दो प्रमुख विशेषताएँ उदाहरण सहित लिखिए।",
-      "questionEn": "Write two main features of plantation agriculture with examples.",
-      "answer": "रोपण कृषि एक वाणिज्यिक कृषि है जिसमें लंबे-चौड़े क्षेत्र में एकल फसल बोई जाती है। इसमें अत्यधिक पूँजी, प्रवासी श्रमिकों व उद्योग-बाजार नेटवर्क की आवश्यकता होती है (जैसे चाय, कॉफी, रबर, गन्ना, केला)।",
-      "answerEn": "Plantation agriculture is a type of commercial farming where a single crop is grown over a large area using capital-intensive inputs, migrant labourers and strong transport/industry links (e.g., tea, coffee, rubber, sugarcane, banana).",
-      "answerPoints": [
-        "लंबे-चौड़े क्षेत्र में एक ही फसल (Single crop) का उद्योग की भाँति उत्पादन, जिसमें सारा उत्पाद उद्योग में कच्चे माल के रूप में प्रयुक्त होता है।",
-        "प्रमुख उदाहरण: असम व उत्तर बंगाल में चाय, कर्नाटक में कॉफी तथा केरल में रबर।"
-      ],
-      "answerPointsEn": [
-        "Single crop grown on a large estate with capital-intensive inputs and migrant labour, serving as industrial raw material.",
-        "Examples: Tea in Assam/North Bengal, coffee in Karnataka and rubber in Kerala."
-      ]
-    },
-    {
-      "id": "socialscience10-ch9-s4",
-      "year": "Board Practice",
-      "marks": 2,
-      "topicId": "socialscience10-9-t2",
-      "topicCode": "9.2",
-      "subTopicId": "socialscience10-9-t2-s1",
-      "question": "कपास और जूट (सुनहरा रेशा) की खेती के लिए आवश्यक भौगोलिक दशाओं में दो अंतर लिखिए।",
-      "questionEn": "Write two differences in geographical conditions required for cotton and jute (golden fibre).",
-      "answer": "कपास दक्कन की शुष्क काली मिट्टी व हल्की वर्षा (210 पाला-रहित दिन) में उगती है, जबकि जूट बाढ़ के मैदानों की हर वर्ष नवीनीकृत होने वाली जलोढ़ मिट्टी व उच्च तापमान वाले आर्द्र प्रदेशों में उगता है।",
-      "answerEn": "Cotton grows in drier black soil with light rainfall (210 frost-free days), whereas jute requires well-drained fertile alluvial soils in floodplains renewed every year with high temperature.",
-      "answerPoints": [
-        "कपास: दक्कन की काली मिट्टी, उच्च तापमान, हल्की वर्षा व 210 पाला-रहित दिन (महाराष्ट्र, गुजरात)।",
-        "जूट: बाढ़ मैदान की नई जलोढ़ मिट्टी व उच्च तापमान (पश्चिम बंगाल, बिहार, असम)।"
-      ],
-      "answerPointsEn": [
-        "Cotton: Black cotton soil of Deccan, light rainfall and 210 frost-free days (Maharashtra, Gujarat).",
-        "Jute: Renewed floodplain alluvial soil and high temperature (West Bengal, Bihar, Assam)."
-      ]
-    },
-    {
-      "id": "socialscience10-ch9-s5",
-      "year": "Board Practice",
-      "marks": 2,
-      "topicId": "socialscience10-9-t1",
-      "topicCode": "9.1",
-      "subTopicId": "socialscience10-9-t1-s4",
-      "question": "‘ज़ायद’ शस्य ऋतु क्या है? इसकी चार प्रमुख फसलों के नाम लिखिए।",
-      "questionEn": "What is the \"Zaid\" cropping season? Name four major Zaid crops.",
-      "answer": "रबी और खरीफ फसल ऋतुओं के बीच ग्रीष्म ऋतु में बोई जाने वाली अल्पकालिक शस्य ऋतु को ज़ायद कहते हैं। इसकी प्रमुख फसलें तरबूज, खरबूजा, खीरा, सब्जियाँ और चारा फसलें हैं।",
-      "answerEn": "Zaid is the short cropping season during the summer months between the Rabi and Kharif seasons. Major crops include watermelon, muskmelon, cucumber, vegetables and fodder crops.",
-      "answerPoints": [
-        "अवधि: रबी की कटाई और खरीफ की बुआई के बीच ग्रीष्म काल (मार्च से जून)।",
-        "प्रमुख फसलें: तरबूज, खरबूजा, खीरा, हरी सब्जियाँ और चारा फसलें।"
-      ],
-      "answerPointsEn": [
-        "Season: Summer months between Rabi and Kharif seasons (March to June).",
-        "Crops: Watermelon, muskmelon, cucumber, vegetables and fodder crops."
-      ]
-    },
-    {
-      "id": "socialscience10-ch9-s6",
-      "year": "NCERT",
-      "marks": 2,
-      "topicId": "socialscience10-9-t2",
-      "topicCode": "9.2",
-      "subTopicId": "socialscience10-9-t2-s4",
-      "question": "‘भूदान-ग्रामदान’ आंदोलन को ‘रक्तहीन क्रांति’ क्यों कहा जाता है?",
-      "questionEn": "Why is the \"Bhoodan-Gramdan\" movement called a \"Blood-less Revolution\"?",
-      "answer": "विनोबा भावे द्वारा प्रारंभ भूदान-ग्रामदान आंदोलन में बिना किसी हिंसा, बल-प्रयोग या कानून के, जमींदारों व भूमिपतियों के हृदय परिवर्तन द्वारा स्वेच्छा से भूमिहीन किसानों को भूमि व गाँव दान किए गए, इसलिए इसे रक्तहीन क्रांति कहते हैं।",
-      "answerEn": "In the Bhoodan-Gramdan movement initiated by Vinoba Bhave, landlords voluntarily donated land and entire villages to landless farmers through persuasion without any violence or coercion, hence it is called the Blood-less Revolution.",
-      "answerPoints": [
-        "आंध्र प्रदेश के पोचमपल्ली गाँव में श्री रामचंद्र रेड्डी ने स्वेच्छा से 80 एकड़ भूमि दान से इसकी शुरुआत की।",
-        "बिना किसी संघर्ष या रक्तपात के भूमि-पुनर्वितरण होने के कारण इसे रक्तहीन क्रांति कहा गया।"
-      ],
-      "answerPointsEn": [
-        "Began in Pochampalli (Andhra Pradesh) when Shri Ram Chandra Reddy voluntarily donated 80 acres of land.",
-        "Achieved land redistribution peacefully through moral persuasion without violence, earning the name Blood-less Revolution."
-      ]
-    }
-  ],
-  "longQuestions": [
-    {
-      "id": "socialscience10-ch9-l1",
-      "year": "NCERT",
-      "marks": 5,
-      "topicId": "socialscience10-9-t2",
-      "topicCode": "9.2",
-      "subTopicId": "socialscience10-9-t2-s4",
-      "question": "भारतीय कृषि की उत्पादकता बढ़ाने के लिए सरकार द्वारा किए गए संस्थागत एवं प्रौद्योगिकीय सुधारों का संक्षेप में वर्णन कीजिए।",
-      "questionEn": "Suggest the initiative taken by the government to ensure the increase in agricultural production (institutional and technological reforms).",
-      "answer": "स्वतंत्रता के बाद भारतीय कृषि के आधुनिकीकरण हेतु भूमि सुधार (चकबंदी, जमींदारी उन्मूलन), हरित व श्वेत क्रांति, फसल बीमा, ग्रामीण बैंक व सहकारी ऋण, KCC, PAIS तथा न्यूनतम समर्थन मूल्य (MSP) जैसे संस्थागत व प्रौद्योगिकीय सुधार लागू किए गए।",
-      "answerEn": "After Independence, the government introduced land reforms (consolidation of holdings, abolition of zamindari), Green and White Revolutions, crop insurance, Grameen banks and cooperatives, KCC, PAIS, weather bulletins and Minimum Support Price (MSP) to raise agricultural productivity.",
-      "answerPoints": [
-        "प्रथम पंचवर्षीय योजना में भूमि सुधार: जोतों की चकबंदी, सहकारिता और जमींदारी प्रथा का उन्मूलन।",
-        "1960–70 के दशक में प्रौद्योगिकीय सुधार: पैकेज तकनीक पर आधारित \"हरित क्रांति\" (HYV बीज, उर्वरक, सिंचाई) तथा \"श्वेत क्रांति\" (ऑपरेशन फ्लड)।",
-        "1980–90 में व्यापक भूमि विकास कार्यक्रम: सूखा, बाढ़, चक्रवात, आग व बीमारी के लिए फसल बीमा।",
-        "सस्ते ऋण की व्यवस्था: किसानों को कम ब्याज दर पर ऋण उपलब्ध कराने हेतु ग्रामीण बैंक, सहकारी समितियाँ व बैंक।",
-        "किसान कल्याण कार्ड व बीमा: किसान क्रेडिट कार्ड (KCC) तथा व्यक्तिगत दुर्घटना बीमा योजना (PAIS)।",
-        "सूचना व मूल्य गारंटी: आकाशवाणी-दूरदर्शन पर मौसम व कृषि कार्यक्रम तथा बिचौलियों से सुरक्षा हेतु न्यूनतम समर्थन मूल्य (MSP)।"
-      ],
-      "answerPointsEn": [
-        "First Five Year Plan land reforms: Consolidation of holdings, cooperation and abolition of zamindari.",
-        "1960s–70s technological reforms: Green Revolution (HYV seeds, irrigation) and White Revolution (Operation Flood).",
-        "1980s–90s comprehensive land development: Crop insurance against drought, flood, cyclone, fire and disease.",
-        "Institutional credit: Grameen banks, cooperative societies and commercial banks providing loans at lower interest rates.",
-        "Farmer schemes: Kisan Credit Card (KCC) and Personal Accident Insurance Scheme (PAIS).",
-        "Information & price support: Weather bulletins/farm programmes on radio-TV and Minimum Support Price (MSP) to stop middlemen exploitation."
-      ]
-    },
-    {
-      "id": "socialscience10-ch9-l2",
-      "year": "NCERT",
-      "marks": 5,
-      "topicId": "socialscience10-9-t1",
-      "topicCode": "9.1",
-      "subTopicId": "socialscience10-9-t1-s4",
-      "question": "भारत की तीन प्रमुख शस्य ऋतुओं (रबी, खरीफ और ज़ायद) की तुलना बुआई-कटाई अवधि, जलवायु, प्रमुख फसलों और उत्पादक राज्यों के आधार पर कीजिए।",
-      "questionEn": "Compare the three cropping seasons of India (Rabi, Kharif and Zaid) on the basis of sowing-harvesting period, climate, major crops and producing states.",
-      "answer": "भारत में तीन शस्य ऋतुएँ हैं: रबी (शीत बुआई, अप्रैल-जून कटाई; गेहूँ, चना, सरसों), खरीफ (मानसून बुआई, सितंबर-अक्टूबर कटाई; चावल, मक्का, कपास, जूट) तथा ज़ायद (मार्च-जून ग्रीष्म; तरबूज, खरबूजा, खीरा, सब्जियाँ)।",
-      "answerEn": "India has three cropping seasons: Rabi (winter sowing, April–June harvest; wheat, gram, mustard), Kharif (monsoon sowing, Sep–Oct harvest; rice, maize, cotton, jute) and Zaid (March–June summer; watermelon, muskmelon, cucumber, vegetables).",
-      "answerPoints": [
-        "रबी ऋतु: अक्टूबर-दिसंबर में बुआई और अप्रैल-जून में कटाई; शीत ऋतु व पश्चिमी विक्षोभ वर्षा सहायक।",
-        "रबी फसलें व राज्य: गेहूँ, जौ, मटर, चना, सरसों; पंजाब, हरियाणा, उत्तर प्रदेश, बिहार, मध्य प्रदेश व राजस्थान।",
-        "खरीफ ऋतु: मानसून आगमन (जून-जुलाई) पर बुआई और सितंबर-अक्टूबर में कटाई; उच्च तापमान व अधिक वर्षा।",
-        "खरीफ फसलें व राज्य: चावल, मक्का, ज्वार, बाजरा, अरहर, कपास, जूट; असम, प. बंगाल, बिहार, ओडिशा, महाराष्ट्र (प. बंगाल-असम में ऑस, अमन, बोरो)।",
-        "ज़ायद ऋतु: रबी व खरीफ के बीच ग्रीष्म ऋतु (मार्च-जून) की अल्पकालिक फसलें।",
-        "ज़ायद फसलें: तरबूज, खरबूजा, खीरा, सब्जियाँ और चारा फसलें।"
-      ],
-      "answerPointsEn": [
-        "Rabi season: Sown Oct–Dec and harvested Apr–Jun; cool winter climate and western temperate cyclone rains help.",
-        "Rabi crops & states: Wheat, barley, peas, gram, mustard; Punjab, Haryana, UP, Bihar, MP, Rajasthan.",
-        "Kharif season: Sown with onset of monsoon and harvested Sep–Oct; high temperature and abundant moisture.",
-        "Kharif crops & states: Paddy, maize, jowar, bajra, arhar, cotton, jute; Assam, WB, Bihar, Odisha (Aus, Aman, Boro paddy in WB/Assam/Odisha).",
-        "Zaid season: Short summer season between Rabi and Kharif (March–June).",
-        "Zaid crops: Watermelon, muskmelon, cucumber, vegetables and fodder crops."
-      ]
-    },
-    {
-      "id": "socialscience10-ch9-l3",
-      "year": "NCERT Exemplar",
-      "marks": 5,
-      "topicId": "socialscience10-9-t2",
-      "topicCode": "9.2",
-      "subTopicId": "socialscience10-9-t2-s3",
-      "question": "भारत की चार प्रमुख फसलों—चावल, गेहूँ, चाय और कपास—की खेती के लिए आवश्यक तापमान, वर्षा, मृदा एवं प्रमुख उत्पादक राज्यों का तुलनात्मक विवरण दीजिए।",
-      "questionEn": "Give a comparative account of temperature, rainfall, soil and major producing states for four major crops of India: Rice, Wheat, Tea and Cotton.",
-      "answer": "भारत में विविध जलवायु के अनुसार चावल (>25°C, >100 सेमी), गेहूँ (शीत काल, 50–75 सेमी), चाय (ढलवाँ ह्यूमस मृदा, नम पाला-रहित मौसम) और कपास (काली मृदा, 210 पाला-रहित दिन) प्रमुख क्षेत्रों में उगाई जाती हैं।",
-      "answerEn": "Across India's diverse climates, Rice (>25°C, >100 cm rain), Wheat (cool season, 50–75 cm rain), Tea (sloping humus-rich soil, moist frost-free climate) and Cotton (black soil, 210 frost-free days) thrive in distinct belts.",
-      "answerPoints": [
-        "चावल (खरीफ): >25°C तापमान, >100 सेमी वर्षा, उपजाऊ जलोढ़ व डेल्टा मिट्टी; प. बंगाल, बिहार, यूपी, असम, ओडिशा, पंजाब।",
-        "गेहूँ (रबी): शीतल बुआई व पकने पर खिली धूप, 50–75 सेमी वर्षा, दोमट/काली मृदा; पंजाब, हरियाणा, यूपी, बिहार, मध्य प्रदेश।",
-        "चाय (रोपण पेय): उष्ण-उपोष्ण कोष्ण व पाला-रहित जलवायु, वर्ष भर बौछारें, जल-निकास युक्त ढलवाँ ह्यूमस मिट्टी; असम, दार्जिलिंग, तमिलनाडु।",
-        "कपास (रेशेदार): उच्च तापमान, हल्की वर्षा/सिंचाई, 210 पाला-रहित दिन व खिली धूप, दक्कन की काली मृदा; महाराष्ट्र, गुजरात, मध्य प्रदेश।",
-        "निष्कर्ष: भारत में मानसूनी विविधता खाद्यान्न तथा औद्योगिक कच्चे माल दोनों की आत्मनिर्भरता संभव बनाती है।"
-      ],
-      "answerPointsEn": [
-        "Rice (Kharif): >25°C temp, >100 cm rainfall, fertile alluvial/deltaic soil; WB, Bihar, UP, Assam, Odisha, Punjab.",
-        "Wheat (Rabi): Cool growing season, bright sunshine at ripening, 50–75 cm rain; Punjab, Haryana, UP, Bihar, MP.",
-        "Tea (Plantation beverage): Warm moist frost-free climate, frequent showers, deep humus-rich well-drained slopes; Assam, Darjeeling, Tamil Nadu.",
-        "Cotton (Fibre): High temperature, light rainfall, 210 frost-free days, Deccan black cotton soil; Maharashtra, Gujarat, MP.",
-        "Conclusion: India's agro-climatic diversity supports both staple food production and industrial raw-material crops."
-      ]
-    },
-    {
-      "id": "socialscience10-ch9-l4",
-      "year": "Board Practice",
-      "marks": 5,
-      "topicId": "socialscience10-9-t1",
-      "topicCode": "9.1",
-      "subTopicId": "socialscience10-9-t1-s1",
-      "question": "भारत में प्रचलित कृषि के विभिन्न प्रकारों (प्रारंभिक जीविका, गहन जीविका, वाणिज्यिक तथा रोपण कृषि) की विशेषताओं का वर्णन कीजिए।",
-      "questionEn": "Describe the main characteristics of the major types of farming practised in India: Primitive Subsistence, Intensive Subsistence, Commercial and Plantation.",
-      "answer": "भारत में कृषि प्रणालियाँ पारंपरिक जीवन-निर्वाह से लेकर आधुनिक पूँजी-प्रधान रोपण खेती तक फैली हैं—प्रारंभिक जीविका (झूम), गहन जीविका (उच्च जनसंख्या दबाव वाले क्षेत्रों में), वाणिज्यिक (HYV व उर्वरक) और रोपण कृषि (एकल व्यावसायिक फसल)।",
-      "answerEn": "Farming in India spans from traditional subsistence to modern commercial estates: Primitive Subsistence (Jhumming), Intensive Subsistence (high population pressure areas), Commercial (HYV and chemical inputs) and Plantation agriculture (single commercial crop on large estates).",
-      "answerPoints": [
-        "प्रारंभिक जीविका कृषि: छोटे टुकड़ों पर आदिम औजारों (हल, दाव, छड़ी) से; मानसून व प्राकृतिक उर्वरता पर निर्भर (असम में झूम, MP में बेवर)।",
-        "कर्तन-दहन विशेषता: उर्वरता कम होने पर किसान जमीन छोड़कर नया टुकड़ा साफ कर लेते हैं; उत्पादकता कम रहती है।",
-        "गहन जीविका कृषि: भूमि पर अधिक जनसंख्या दबाव वाले क्षेत्रों (बिहार, यूपी, प. बंगाल) में अधिक श्रम, सिंचाई व जैव-रासायनिक निवेश।",
-        "वाणिज्यिक कृषि: बाजार बिक्री हेतु HYV बीज, रासायनिक उर्वरक व कीटनाशकों का उच्च उपयोग (जैसे पंजाब-हरियाणा में चावल)।",
-        "रोपण कृषि: बड़े भू-भाग पर एकल फसल (चाय, कॉफी, रबर, गन्ना, केला) अधिक पूँजी व प्रवासी श्रमिकों द्वारा; परिवहन व उद्योग से सीधा जुड़ाव।"
-      ],
-      "answerPointsEn": [
-        "Primitive subsistence farming: Small patches using primitive tools (hoe, dao, digging sticks); depends on monsoon and natural fertility (Jhumming in NE, Bewar in MP).",
-        "Slash-and-burn cycle: Farmers shift to a fresh patch once soil fertility declines; productivity remains low.",
-        "Intensive subsistence farming: High population pressure areas (Bihar, UP, WB); heavy labour, irrigation and biochemical inputs on small holdings.",
-        "Commercial farming: Market-oriented farming with HYV seeds, chemical fertilisers and pesticides (e.g., rice in Punjab/Haryana).",
-        "Plantation agriculture: Single crop on a large area (tea, coffee, rubber, sugarcane, banana) with high capital, migrant labour and transport-industry links."
-      ]
-    }
-  ],
-  "fullNotesHtml": "<h2>कृषि (Agriculture)</h2><p>भारत एक कृषि-प्रधान देश है, जिसकी लगभग दो-तिहाई जनसंख्या कृषि कार्यों में संलग्न है। कृषि एक प्राथमिक क्रिया है जो हमारे लिए अधिकांश खाद्यान्न उत्पन्न करने के साथ-साथ विभिन्न उद्योगों (जैसे सूती वस्त्र, चीनी, जूट और चाय उद्योग) के लिए कच्चा माल भी उपलब्ध कराती है। भारत की भौतिक विविधता और विभिन्न संस्कृतियों के कारण देश में जीवन-निर्वाह से लेकर आधुनिक वाणिज्यिक कृषि तक अनेक कृषि प्रणालियाँ प्रचलित हैं।</p><p>बिहार सहित पूरे भारत में बोर्ड परीक्षाओं में इस अध्याय का महत्व बहुत अधिक है। विद्यार्थियों को रबी, खरीफ और ज़ायद फसलों के अंतर, झूम (कर्तन-दहन) कृषि के क्षेत्रीय नाम, चावल-गेहूँ-चाय-कपास-जूट के लिए आवश्यक तापमान व वर्षा की दशाएँ, तथा स्वतंत्रता के बाद किए गए भूमि व प्रौद्योगिकीय सुधारों (चकबंदी, हरित क्रांति, किसान क्रेडिट कार्ड, फसल बीमा, न्यूनतम समर्थन मूल्य) पर सटीक पकड़ रखनी चाहिए।</p><h3>1. कृषि के प्रकार (जीविका, गहन और वाणिज्यिक/रोपण कृषि)</h3><p>भौतिक पर्यावरण, प्रौद्योगिकी और सामाजिक-सांस्कृतिक रीति-रिवाजों के आधार पर भारत में खेती के तीन प्रमुख प्रकार पाए जाते हैं: प्रारंभिक जीविका निर्वाह कृषि, गहन जीविका कृषि और वाणिज्यिक कृषि। प्रारंभिक जीविका कृषि भूमि के छोटे टुकड़ों पर आदिम औजारों (लकड़ी के हल, दाव, खुदाई की छड़ी) और परिवार/समुदाय श्रम की मदद से मानसून व प्राकृतिक उर्वरता पर निर्भर होकर की जाती है। इसे &quot;कर्तन-दहन प्रणाली&quot; (Slash and Burn) कहते हैं—जब एक टुकड़े की उर्वरता घटती है, तो किसान दूसरा टुकड़ा साफ कर खेती करते हैं।</p><p>भारत के पूर्वोत्तर राज्यों (असम, मेघालय, मिज़ोरम, नागालैंड) में इसे &quot;झूम&quot; (Jhumming) कहा जाता है; मध्य प्रदेश में &quot;बेवर/दहिया&quot;, आंध्र प्रदेश में &quot;पोडू/पेंडा&quot;, ओडिशा में &quot;पामाडाबी/कोमान&quot;, और राजस्थान में &quot;वालरे/वाल्टरे&quot; कहते हैं (विश्व में मेक्सिको में मिल्पा, ब्राज़ील में रोका)। इसके विपरीत गहन जीविका कृषि उन क्षेत्रों में होती है जहाँ भूमि पर जनसंख्या का दबाव अधिक है (जैसे बिहार, पश्चिम बंगाल, पूर्वी यूपी)—इसमें अधिक उत्पादन के लिए जैव-रासायनिक निवेशों व सिंचाई का अधिक उपयोग होता है। वाणिज्यिक कृषि का मुख्य उद्देश्य बाजार में बिक्री हेतु अधिक पैदावार लेना है, जिसमें HYV बीज, रासायनिक उर्वरक व कीटनाशकों का प्रयोग होता है।</p><ul><li>प्रारंभिक जीविका (कर्तन-दहन/झूम): प्रकृति व मानसून पर निर्भर, बिना खाद-सिंचाई, उत्पादकता कम।</li><li>गहन जीविका कृषि: भू-स्वामित्व के विभाजन से छोटे खेत, पर श्रम-गहन व सिंचाई/उर्वरक से अधिकतम उत्पादन का प्रयास।</li><li>वाणिज्यिक कृषि: राज्यों के अनुसार बदलती है—हरियाणा व पंजाब में चावल वाणिज्यिक फसल है, परंतु ओडिशा में जीविका फसल।</li><li>रोपण कृषि (Plantation): यह वाणिज्यिक कृषि का ही प्रकार है जिसमें लंबे-चौड़े क्षेत्र में एकल फसल बोई जाती है; अधिक पूँजी व प्रवासी श्रमिकों की आवश्यकता (चाय, कॉफी, रबर, गन्ना, केला)।</li></ul><h3>2. भारत की तीन शस्य ऋतुएँ: रबी, खरीफ और ज़ायद</h3><p>भारत की विविध जलवायु के अनुरूप यहाँ तीन शस्य (फसल) ऋतुएँ हैं—रबी, खरीफ और ज़ायद। रबी फसलों को शीत ऋतु में अक्टूबर से दिसंबर के मध्य बोया जाता है और ग्रीष्म ऋतु में अप्रैल से जून के मध्य काटा जाता है। गेहूँ, जौ, मटर, चना और सरसों मुख्य रबी फसलें हैं। पंजाब, हरियाणा, हिमाचल प्रदेश, जम्मू-कश्मीर, उत्तराखंड और उत्तर प्रदेश रबी उत्पादन में अग्रणी हैं, और शीत ऋतु में पश्चिमी विक्षोभों से होने वाली वर्षा तथा हरित क्रांति की सफलता ने रबी उत्पादन में निर्णायक भूमिका निभाई है।</p><p>खरीफ फसलें देश के विभिन्न क्षेत्रों में मानसून के आगमन (जून-जुलाई) के साथ बोई जाती हैं और सितंबर-अक्टूबर में काटी जाती हैं। चावल, मक्का, ज्वार, बाजरा, तूर (अरहर), मूँग, उड़द, कपास, जूट, मूँगफली और सोयाबीन प्रमुख खरीफ फसलें हैं। असम, पश्चिम बंगाल, ओडिशा के तटीय क्षेत्र, बिहार, उत्तर प्रदेश, आंध्र प्रदेश व केरल प्रमुख चावल उत्पादक हैं—असम, पश्चिम बंगाल व ओडिशा में एक वर्ष में धान की तीन फसलें &quot;ऑस&quot;, &quot;अमन&quot; और &quot;बोरो&quot; उगाई जाती हैं। रबी और खरीफ के बीच ग्रीष्म ऋतु में बोई जाने वाली फसलों को &quot;ज़ायद&quot; कहते हैं (तरबूज, खरबूजा, खीरा, सब्जियाँ, चारा फसलें)।</p><ul><li>रबी (अक्टूबर-दिसंबर बुआई → अप्रैल-जून कटाई): गेहूँ, जौ, मटर, चना, सरसों; पश्चिमी विक्षोभ वर्षा सहायक।</li><li>खरीफ (मानसून बुआई → सितंबर-अक्टूबर कटाई): चावल, मक्का, ज्वार, बाजरा, अरहर, कपास, जूट, सोयाबीन।</li><li>ज़ायद (मार्च-जून): तरबूज, खरबूजा, खीरा, सब्जियाँ व चारा फसलें (गन्ने को तैयार होने में लगभग पूरा एक वर्ष लगता है)।</li><li>धान की तीन फसलें (असम, प. बंगाल, ओडिशा): ऑस (Aus), अमन (Aman) और बोरो (Boro)।</li></ul><h3>3. प्रमुख खाद्यान्न फसलें: चावल, गेहूँ, मोटे अनाज (Millets) और दालें</h3><p>चावल भारत में अधिकांश लोगों का मुख्य खाद्यान्न है और चीन के बाद भारत विश्व का दूसरा सबसे बड़ा चावल उत्पादक देश है। यह एक खरीफ फसल है जिसे उगाने के लिए उच्च तापमान (25°C से ऊपर) और अधिक आर्द्रता (100 सेमी से अधिक वार्षिक वर्षा) की आवश्यकता होती है; कम वर्षा क्षेत्रों में सिंचाई से उगाया जाता है। गेहूँ भारत की दूसरी सबसे महत्वपूर्ण खाद्यान्न फसल है—इस रबी फसल को उगाने के लिए शीत ऋतु और पकने के समय खिली धूप के साथ 50 से 75 सेमी वार्षिक वर्षा की आवश्यकता होती है। उत्तर-पश्चिम का गंगा-सतलुज मैदान और दक्कन का काली मिट्टी क्षेत्र भारत के दो प्रमुख गेहूँ उत्पादक क्षेत्र हैं।</p><p>ज्वार, बाजरा और रागी भारत में उगाए जाने वाले प्रमुख मोटे अनाज हैं। यद्यपि इन्हें मोटा अनाज कहा जाता है, परंतु इनमें पोषक तत्वों की मात्रा बहुत अधिक होती है—जैसे रागी में लोहा, कैल्सियम, सूक्ष्म पोषक और भूसी प्रचुर मात्रा में होती है। ज्वार क्षेत्रफल व उत्पादन में तीसरी महत्वपूर्ण खाद्यान्न फसल है जो वर्षा-निर्भर क्षेत्रों (महाराष्ट्र, कर्नाटक, आंध्र प्रदेश) में उगाई जाती है; बाजरा बलुआ व उथली काली मिट्टी (राजस्थान, यूपी, महाराष्ट्र) में अच्छा उगता है। भारत विश्व में दालों का सबसे बड़ा उत्पादक तथा उपभोक्ता दोनों है—तूर (अरहर), उड़द, मूँग, मसूर, मटर और चना प्रमुख दालें हैं जो शाकाहारी भोजन में प्रोटीन का मुख्य स्रोत हैं।</p><ul><li>चावल (खरीफ): &gt;25°C तापमान, &gt;100 सेमी वर्षा; बिहार, प. बंगाल, असम, ओडिशा, यूपी व पंजाब-हरियाणा में सिंचाई से।</li><li>गेहूँ (रबी): बुआई के समय शीतल जलवायु, पकने पर खिली धूप, 50–75 सेमी वर्षा; पंजाब, हरियाणा, यूपी, बिहार, मध्य प्रदेश, राजस्थान।</li><li>मोटे अनाज (Millets): ज्वार (महाराष्ट्र शीर्ष), बाजरा (राजस्थान शीर्ष), रागी (कर्नाटक शीर्ष—लोहा व कैल्सियम युक्त)।</li><li>मक्का (खरीफ, पर बिहार में रबी में भी): 21°C–27°C तापमान, पुरानी जलोढ़ मृदा; चारा व खाद्यान्न दोनों में प्रयुक्त।</li><li>दालें: फलीदार फसलें (अरहर को छोड़कर) वायु से नाइट्रोजन लेकर भूमि की उर्वरता बनाए रखती हैं, इसलिए इन्हें अन्य फसलों के साथ आवर्तन में बोया जाता है।</li></ul><h3>4. अखाद्य, पेय और रेशेदार फसलें (गन्ना, चाय, कॉफी, रबर, कपास, जूट)</h3><p>गन्ना एक उष्ण और उपोष्ण कटिबंधीय फसल है जिसे 21°C से 27°C तापमान तथा 75 से 100 सेमी वार्षिक वर्षा की आवश्यकता होती है; ब्राज़ील के बाद भारत गन्ने का दूसरा सबसे बड़ा उत्पादक है (यूपी, महाराष्ट्र, कर्नाटक, तमिलनाडु, बिहार)। चाय रोपण कृषि का प्रमुख उदाहरण है जिसे उष्ण व उपोष्ण कटिबंधीय जलवायु, ह्यूमस व जीवांश युक्त गहरी मिट्टी तथा सुगम जल निकास वाले ढलवाँ क्षेत्रों में उगाया जाता है। इसके लिए वर्ष भर कोष्ण, नम व पाला-रहित जलवायु और सस्ते कुशल श्रम की आवश्यकता होती है (असम, दार्जिलिंग, जलपाईगुड़ी, तमिलनाडु, केरल)। भारतीय कॉफी अपनी गुणवत्ता के लिए विश्व विख्यात है—भारत में यमन से लाई गई &quot;अरेबिका&quot; किस्म की कॉफी पैदा की जाती है (प्रारंभ बाबा बूदन पहाड़ियों से, आज नीलगिरी—कर्नाटक, केरल, तमिलनाडु)।</p><p>रबर भूमध्यरेखीय क्षेत्र की फसल है जिसे नम व आर्द्र जलवायु, 200 सेमी से अधिक वर्षा और 25°C से अधिक तापमान चाहिए (केरल, तमिलनाडु, कर्नाटक, अंडमान-निकोबार)। भारत की चार प्रमुख रेशेदार फसलें कपास, जूट, सन और प्राकृतिक रेशम हैं। कपास (खरीफ, पकने में 6–8 महीने) दक्कन पठार की शुष्क काली मिट्टी, उच्च तापमान, हल्की वर्षा व 210 पाला-रहित दिन और खिली धूप में उगती है। जूट को &quot;सुनहरा रेशा&quot; (Golden Fibre) कहा जाता है—यह बाढ़ के मैदानों की हर वर्ष नवीनीकृत जलोढ़ मिट्टी में उच्च तापमान के साथ उगता है (पश्चिम बंगाल, बिहार, असम, ओडिशा, मेघालय)।</p><ul><li>गन्ना: 21°C–27°C, 75–100 सेमी वर्षा; भारत ब्राज़ील के बाद विश्व में द्वितीय; बिहार सहित उत्तरी मैदान व महाराष्ट्र प्रमुख उत्पादक।</li><li>चाय: रोपण फसल, सुगम जल निकास वाले ढलवाँ क्षेत्र, पाला-रहित नम जलवायु, श्रम-प्रधान उद्योग (असम, दार्जिलिंग)।</li><li>कॉफी: विश्व प्रसिद्ध &quot;अरेबिका&quot; किस्म; शुरुआत बाबा बूदन पहाड़ियों से (कर्नाटक अग्रणी उत्पादक)।</li><li>कपास: काली मिट्टी, उच्च तापमान, 210 पाला-रहित दिन व खिली धूप; महाराष्ट्र, गुजरात, मध्य प्रदेश अग्रणी।</li><li>जूट (सुनहरा रेशा): बाढ़ मैदान की नई जलोढ़ मिट्टी व उच्च तापमान; पश्चिम बंगाल, बिहार, असम; बोरे, चटाई, रस्सी, गलीचे बनाने में प्रयोग।</li></ul><h3>5. प्रौद्योगिकीय और संस्थागत सुधार तथा भूदान-ग्रामदान आंदोलन</h3><p>भारत में हजारों वर्षों से कृषि हो रही है, किंतु तकनीकी और संस्थागत परिवर्तन के अभाव में लगातार भूमि उपयोग से कृषि विकास अवरुद्ध रहा। स्वतंत्रता के बाद प्रथम पंचवर्षीय योजना से ही &quot;भूमि सुधार&quot; मुख्य लक्ष्य रहा—जिसमें जोतों की चकबंदी (Consolidation of holdings), सहकारिता तथा जमींदारी प्रथा का उन्मूलन प्रमुख थे। 1960 और 1970 के दशकों में पैकेज तकनीक पर आधारित &quot;हरित क्रांति&quot; (गेहूँ-चावल उत्पादन में भारी वृद्धि) और &quot;श्वेत क्रांति&quot; (ऑपरेशन फ्लड — दुग्ध उत्पादन) लागू की गईं, किंतु इनका लाभ कुछ चुनिंदा क्षेत्रों (पंजाब, हरियाणा, पश्चिमी यूपी) तक सीमित रहा।</p><p>1980 और 1990 के दशकों में व्यापक भूमि विकास कार्यक्रम शुरू किया गया जो संस्थागत व तकनीकी सुधारों पर आधारित था। इसके तहत सूखा, बाढ़, चक्रवात, आग व बीमारी के लिए फसल बीमा का प्रावधान, किसानों को कम ब्याज दर पर ऋण देने के लिए ग्रामीण बैंक, सहकारी समितियाँ व बैंक स्थापित किए गए। सरकार ने किसान क्रेडिट कार्ड (KCC), व्यक्तिगत दुर्घटना बीमा योजना (PAIS), आकाशवाणी-दूरदर्शन पर मौसम बुलेटिन व कृषि कार्यक्रम तथा बिचौलियों के शोषण से बचाने हेतु फसलों के न्यूनतम समर्थन मूल्य (MSP) की घोषणा की। इसके अतिरिक्त महात्मा गांधी के आध्यात्मिक उत्तराधिकारी विनोबा भावे ने आंध्र प्रदेश के पोचमपल्ली गाँव में श्री रामचंद्र रेड्डी द्वारा 80 एकड़ भूमि दान से &quot;भूदान-ग्रामदान&quot; आंदोलन प्रारंभ किया, जिसे &quot;रक्तहीन क्रांति&quot; कहा जाता है।</p><ul><li>प्रथम चरण के सुधार: जमींदारी उन्मूलन, जोतों की चकबंदी, सहकारिता का विकास।</li><li>हरित क्रांति (1960s–70s) व श्वेत क्रांति (ऑपरेशन फ्लड): खाद्यान्न व दुग्ध उत्पादन में क्रांतिकारी वृद्धि।</li><li>वित्तीय व सुरक्षा योजनाएँ: किसान क्रेडिट कार्ड (KCC), व्यक्तिगत दुर्घटना बीमा योजना (PAIS), फसल बीमा, ग्रामीण बैंक।</li><li>मूल्य संरक्षण: न्यूनतम समर्थन मूल्य (MSP) व लाभकारी खरीद मूल्य द्वारा किसानों को शोषण से सुरक्षा।</li><li>भूदान-ग्रामदान (रक्तहीन क्रांति): विनोबा भावे द्वारा पोचमपल्ली (आंध्र प्रदेश/तेलंगाना) से आरंभ।</li></ul><h3>भारत की तीन शस्य ऋतुएँ एवं प्रमुख फसलों की भौगोलिक दशाएँ</h3><table><thead><tr><th>शस्य ऋतु / फसल</th><th>बुआई व कटाई अवधि</th><th>प्रमुख फसलें / तापमान-वर्षा</th><th>प्रमुख उत्पादक राज्य</th></tr></thead><tbody><tr><td>रबी ऋतु</td><td>बुआई: अक्टू–दिस; कटाई: अप्रै–जून</td><td>गेहूँ, जौ, मटर, चना, सरसों (शीत ऋतु)</td><td>पंजाब, हरियाणा, यूपी, बिहार, राजस्थान</td></tr><tr><td>खरीफ ऋतु</td><td>बुआई: मानसून; कटाई: सित–अक्टू</td><td>चावल, मक्का, ज्वार, बाजरा, कपास, जूट</td><td>असम, प. बंगाल, बिहार, ओडिशा, महाराष्ट्र</td></tr><tr><td>ज़ायद ऋतु</td><td>ग्रीष्म ऋतु (मार्च से जून)</td><td>तरबूज, खरबूजा, खीरा, सब्जियाँ, चारा</td><td>उत्तरी व मैदानी भारत के सिंचित क्षेत्र</td></tr><tr><td>चावल (खरीफ)</td><td>मानसून काल</td><td>&gt;25°C तापमान, &gt;100 सेमी वर्षा</td><td>प. बंगाल, यूपी, बिहार, पंजाब, असम, ओडिशा</td></tr><tr><td>गेहूँ (रबी)</td><td>शीत काल में बुआई</td><td>50–75 सेमी वर्षा, पकने पर खिली धूप</td><td>पंजाब, हरियाणा, यूपी, मध्य प्रदेश, बिहार</td></tr><tr><td>कपास व जूट</td><td>खरीफ अवधि</td><td>कपास: काली मृदा व 210 पाला-रहित दिन; जूट: जलोढ़ बाढ़ मैदान</td><td>कपास: महाराष्ट्र-गुजरात; जूट: प. बंगाल-बिहार</td></tr></tbody></table><h3>केस-अध्ययन और एनसीईआरटी विश्लेषण</h3><h4>केस-1: एक ही फसल, अलग भूमिका — पंजाब में चावल बनाम ओडिशा में चावल</h4><p>वाणिज्यिक कृषि में वाणिज्यीकरण का स्तर विभिन्न प्रदेशों में अलग-अलग होता है। उदाहरण के लिए हरियाणा और पंजाब में चावल एक प्रमुख वाणिज्यिक फसल है जिसे किसान मुख्य रूप से बाजार में बेचने के लिए सिंचाई, HYV बीजों व रासायनिक उर्वरकों से उगाते हैं; परंतु ओडिशा में यही चावल मुख्यतः एक जीविका फसल है जिसका अधिकांश उपयोग किसान परिवार के भरण-पोषण के लिए करता है।</p><h4>केस-2: पोचमपल्ली और ‘रक्तहीन क्रांति’ (भूदान-ग्रामदान)</h4><p>महात्मा गांधी के आध्यात्मिक उत्तराधिकारी विनोबा भावे जब आंध्र प्रदेश के पोचमपल्ली गाँव में भूमिहीन गरीब किसानों की समस्या सुन रहे थे, तब श्री रामचंद्र रेड्डी ने 80 भूमिहीन ग्रामीणों को बाँटने के लिए 80 एकड़ भूमि दान में दे दी—इसे &quot;भूदान&quot; कहा गया। बाद में अनेक जमींदारों ने पूरे-के-पूरे गाँव दान में देने की पेशकश की जिसे &quot;ग्रामदान&quot; कहा गया। बिना किसी हिंसा के भूमि सुधार के इस प्रयास को &quot;रक्तहीन क्रांति&quot; कहा जाता है।</p><h3>हल किए गए बोर्ड परीक्षा प्रश्न (2 अंक एवं 5 अंक)</h3><h4>प्रश्न 1 (2 अंक): एक पेय फसल का नाम बताइए तथा उसको उगाने के लिए अनुकूल भौगोलिक परिस्थितियों का विवरण दें।</h4><p>चाय भारत की एक प्रमुख पेय और रोपण फसल है, जिसके लिए निम्नलिखित भौगोलिक दशाएँ आवश्यक हैं:</p><ul><li>जलवायु: उष्ण और उपोष्ण कटिबंधीय जलवायु; वर्ष भर कोष्ण, नम और पाला-रहित मौसम तथा समान रूप से वितरित वर्षा।</li><li>मृदा व भूमि: ह्यूमस और जीवांश युक्त गहरी व उपजाऊ मिट्टी तथा सुगम जल निकास वाले ढलवाँ क्षेत्र (जैसे असम व दार्जिलिंग)।</li></ul><h4>प्रश्न 2 (2 अंक): रबी और खरीफ फसलों में दो मुख्य अंतर उदाहरण सहित स्पष्ट कीजिए।</h4><p>बुआई-कटाई के समय और जलवायु आवश्यकता के आधार पर रबी और खरीफ में प्रमुख अंतर हैं:</p><ul><li>समय: रबी फसलें शीत ऋतु (अक्टूबर-दिसंबर) में बोई और अप्रैल-जून में काटी जाती हैं; खरीफ मानसून (जून-जुलाई) में बोई और सितंबर-अक्टूबर में काटी जाती हैं।</li><li>उदाहरण: रबी—गेहूँ, चना, सरसों, मटर; खरीफ—चावल, मक्का, ज्वार, बाजरा, कपास, जूट।</li></ul><h4>प्रश्न 3 (5 अंक): कृषि उत्पादन में वृद्धि सुनिश्चित करने के लिए सरकार द्वारा किए गए संस्थागत व प्रौद्योगिकीय सुधारों को समझाइए।</h4><p>भारतीय किसानों की स्थिति सुधारने और उत्पादन बढ़ाने के लिए स्वतंत्रता के बाद कई संस्थागत और तकनीकी सुधार लागू किए गए:</p><ul><li>भूमि सुधार (प्रथम पंचवर्षीय योजना): जमींदारी उन्मूलन, जोतों की चकबंदी और सहकारिता को प्राथमिकता।</li><li>हरित व श्वेत क्रांति (1960–70): HYV बीज, सिंचाई व उर्वरकों से खाद्यान्न तथा ऑपरेशन फ्लड से दुग्ध उत्पादन में क्रांति।</li><li>फसल बीमा व ग्रामीण ऋण (1980–90): सूखा-बाढ़-चक्रवात से सुरक्षा हेतु फसल बीमा तथा कम ब्याज ऋण हेतु ग्रामीण बैंक व सहकारी समितियाँ।</li><li>KCC व PAIS योजनाएँ: किसान क्रेडिट कार्ड (KCC) और व्यक्तिगत दुर्घटना बीमा योजना (PAIS) की शुरुआत।</li><li>सूचना व मूल्य संरक्षण: आकाशवाणी-दूरदर्शन पर मौसम बुलेटिन तथा बिचौलियों से बचाव हेतु न्यूनतम समर्थन मूल्य (MSP) की घोषणा।</li></ul><h3>प्रमुख शब्दावली एवं परीक्षा-पयोगी तथ्य</h3><ul><li><strong>कर्तन-दहन प्रणाली (झूम कृषि):</strong> जमीन का टुकड़ा साफ कर फसल उगाना और उर्वरता घटने पर नए टुकड़े पर स्थानांतरित हो जाना।</li><li><strong>रोपण कृषि (Plantation):</strong> एकल फसल को बड़े क्षेत्र में पूँजी व प्रवासी श्रम की मदद से उद्योग की भाँति उगाना (चाय, कॉफी, रबर)।</li><li><strong>सुनहरा रेशा (Golden Fibre):</strong> जूट को उसके सुनहरे रंग और उच्च आर्थिक महत्व के कारण सुनहरा रेशा कहा जाता है।</li><li><strong>रेशम उत्पादन (Sericulture):</strong> रेशम के कीड़ों को पालकर रेशम का धागा प्राप्त करने की प्रक्रिया।</li><li><strong>न्यूनतम समर्थन मूल्य (MSP):</strong> सरकार द्वारा घोषित वह गारंटीकृत मूल्य जिस पर वह किसानों से अनाज खरीदने को तैयार रहती है।</li><li><strong>भूदान-ग्रामदान (रक्तहीन क्रांति):</strong> विनोबा भावे द्वारा प्रारंभ भूमिहीन किसानों को स्वैच्छिक भूमि व गाँव दान का आंदोलन।</li></ul><h3>आम गलतियाँ और उत्तर लिखते समय सावधानियाँ</h3><div style=\"border:2px solid #dc2626;padding:10px 14px;border-radius:8px\"><ul><li>अरहर (तूर) को छोड़कर अन्य सभी दालें फलीदार होकर वायु से नाइट्रोजन स्थिरीकरण करती हैं—अरहर इसका अपवाद है।</li><li>बिहार में मक्का मुख्यतः खरीफ के साथ-साथ &quot;रबी ऋतु&quot; में भी उगाया जाता है—यह एनसीईआरटी का विशिष्ट तथ्य है।</li><li>भारत विश्व में चावल और गन्ने में द्वितीय (क्रमशः चीन और ब्राज़ील के बाद) तथा दालों के उत्पादन व उपभोग दोनों में प्रथम स्थान पर है।</li><li>रोपण कृषि केवल चाय-कॉफी तक सीमित नहीं; इसमें रबर, गन्ना और केला भी शामिल हैं।</li></ul></div><h3>परीक्षा-दृष्टि: मुख्य बिंदु एवं त्वरित पुनरावृत्ति</h3><div style=\"border:2px solid #2563eb;padding:10px 14px;border-radius:8px\"><ul><li>झूम के नाम: पूर्वोत्तर—झूम, मध्य प्रदेश—बेवर/दहिया, आंध्र—पोडू/पेंडा, राजस्थान—वालरे, मेक्सिको—मिल्पा, ब्राज़ील—रोका।</li><li>रबी (गेहूँ-चना-सरसों) बनाम खरीफ (धान-मक्का-कपास-जूट) बनाम ज़ायद (तरबूज-खरबूजा-खीरा) की तालिका कंठस्थ रखें।</li><li>कपास: 210 पाला-रहित दिन व काली मिट्टी; जूट: सुनहरा रेशा व बाढ़ मैदान की नई जलोढ़।</li><li>KCC, PAIS, MSP, चकबंदी और भूदान-ग्रामदान (पोचमपल्ली, विनोबा भावे) 5-अंक उत्तर के प्रमुख बिंदु हैं।</li></ul></div>",
-  "fullNotesHtmlEn": "<h2>Agriculture</h2><p>India is an agriculturally important country where nearly two-thirds of the population is engaged in agricultural activities. Agriculture is a primary activity that produces most of the food we consume and also supplies raw materials for major agro-based industries such as cotton textiles, sugar, jute and tea. Due to variations in physical environment, technology and socio-cultural practices, farming systems in India range from subsistence to commercial.</p><p>This chapter carries high weightage in board examinations. Students must thoroughly master the three cropping seasons (Rabi, Kharif, Zaid), regional names of slash-and-burn shifting cultivation (Jhumming), climatic conditions for rice, wheat, tea, cotton and jute, and institutional/technological reforms such as land consolidation, Green Revolution, KCC, PAIS, MSP and Bhoodan-Gramdan.</p><h3>1. Types of Farming (Subsistence, Intensive and Commercial/Plantation)</h3><p>Depending upon physical environment, technological know-how and socio-cultural practices, India practises three main farming types: Primitive Subsistence, Intensive Subsistence and Commercial Farming. Primitive subsistence farming is practised on small patches of land with primitive tools like hoe, dao and digging sticks, relying on monsoon and natural soil fertility. Known as &quot;slash and burn&quot; agriculture, farmers shift to a fresh patch once soil fertility decreases.</p><p>In India, this shifting cultivation is called &quot;Jhumming&quot; in Assam, Meghalaya, Mizoram and Nagaland; &quot;Bewar/Dahiya&quot; in Madhya Pradesh; &quot;Podu/Penda&quot; in Andhra Pradesh; &quot;Pama Dabi/Koman&quot; in Odisha; and &quot;Valre/Waltre&quot; in Rajasthan. Conversely, Intensive Subsistence Farming is practised in areas of high population pressure on land (like Bihar, West Bengal, eastern UP), using high biochemical inputs and irrigation for maximum output. Commercial farming aims at market sale using HYV seeds, chemical fertilisers, insecticides and pesticides.</p><ul><li>Primitive subsistence (Slash &amp; burn / Jhumming): Monsoon-dependent, primitive tools, no modern inputs, low productivity.</li><li>Intensive subsistence: Small fragmented holdings due to right of inheritance, labour-intensive with heavy irrigation/biochemical inputs.</li><li>Commercial farming: Varies by region—rice is a commercial crop in Haryana and Punjab, but a subsistence crop in Odisha.</li><li>Plantation agriculture: Type of commercial farming where a single crop is grown over a large area using capital-intensive inputs and migrant labour (tea, coffee, rubber, sugarcane, banana).</li></ul><h3>2. Three Cropping Seasons of India: Rabi, Kharif and Zaid</h3><p>India has three cropping seasons: Rabi, Kharif and Zaid. Rabi crops are sown in winter from October to December and harvested in summer from April to June. Major Rabi crops are wheat, barley, peas, gram and mustard. Northern and north-western states like Punjab, Haryana, Himachal Pradesh, J&amp;K, Uttarakhand and Uttar Pradesh excel in wheat production; winter precipitation from western temperate cyclones and the Green Revolution greatly boosted these crops.</p><p>Kharif crops are grown with the onset of monsoon (June–July) and harvested in September–October. Important Kharif crops include paddy, maize, jowar, bajra, tur (arhar), moong, urad, cotton, jute, groundnut and soybean. In states like Assam, West Bengal and Odisha, three crops of paddy—Aus, Aman and Boro—are grown in a single year. Between Rabi and Kharif, there is a short summer season known as the Zaid season, producing watermelon, muskmelon, cucumber, vegetables and fodder crops.</p><ul><li>Rabi (Oct–Dec sowing → Apr–Jun harvest): Wheat, barley, peas, gram, mustard; aided by western cyclone winter rains.</li><li>Kharif (Monsoon sowing → Sep–Oct harvest): Paddy, maize, jowar, bajra, arhar, cotton, jute, groundnut, soybean.</li><li>Zaid (March–June): Watermelon, muskmelon, cucumber, vegetables and fodder crops (sugarcane takes almost a year to grow).</li><li>Three paddy crops (Assam, WB, Odisha): Aus, Aman and Boro.</li></ul><h3>3. Major Food Crops: Rice, Wheat, Millets and Pulses</h3><p>Rice is the staple food crop of most Indians, and India is the second largest producer in the world after China. As a Kharif crop, rice requires high temperature (above 25°C) and high humidity with annual rainfall above 100 cm; in low-rainfall areas like Punjab and Haryana, it grows with canal and tube-well irrigation. Wheat, the second most important cereal crop, is a Rabi crop needing a cool growing season and bright sunshine at ripening, with 50 to 75 cm of evenly distributed annual rainfall across the Ganga-Satluj plains and Deccan black soil region.</p><p>Jowar, bajra and ragi are the key millets grown in India. Though termed coarse grains, they have very high nutritional value—for example, ragi is very rich in iron, calcium, other micro-nutrients and roughage. Jowar is the third most important food crop (rain-fed in Maharashtra, Karnataka, Andhra Pradesh), while bajra thrives on sandy and shallow black soil (Rajasthan, UP, Maharashtra). India is the largest producer as well as consumer of pulses in the world (tur, urad, moong, masur, peas, gram), which are the main source of protein in a vegetarian diet.</p><ul><li>Rice (Kharif): &gt;25°C temp, &gt;100 cm rain; plains of North &amp; North-east India (including Bihar), coastal areas and deltas.</li><li>Wheat (Rabi): Cool growing season, bright sunshine at ripening, 50–75 cm rain; Punjab, Haryana, UP, MP, Bihar, Rajasthan.</li><li>Millets: Jowar (Maharashtra top), Bajra (Rajasthan top), Ragi (Karnataka top—rich in iron &amp; calcium).</li><li>Maize (Kharif, also Rabi in Bihar): 21°C–27°C temp, old alluvial soil; used as both food and fodder.</li><li>Pulses: Leguminous crops (except arhar) help restore soil fertility by fixing nitrogen from the air, hence grown in rotation.</li></ul><h3>4. Non-Food, Beverage &amp; Fibre Crops (Sugarcane, Tea, Coffee, Rubber, Cotton, Jute)</h3><p>Sugarcane is a tropical and subtropical crop thriving at 21°C–27°C with 75–100 cm rainfall; India is the second largest producer after Brazil (UP, Maharashtra, Karnataka, Tamil Nadu, Bihar). Tea is a classic plantation beverage crop growing well in tropical/sub-tropical climates with deep, fertile, well-drained soil rich in humus, warm moist frost-free climate all year and abundant cheap skilled labour (Assam, Darjeeling, Jalpaiguri, Tamil Nadu, Kerala). Indian coffee is known globally for quality—the Arabica variety initially brought from Yemen is cultivated mainly in the Nilgiri hills of Karnataka, Kerala and Tamil Nadu.</p><p>Rubber is an equatorial crop requiring moist, humid climate with rainfall above 200 cm and temperature above 25°C (Kerala, Tamil Nadu, Karnataka, Andaman &amp; Nicobar). India's four major fibre crops are cotton, jute, hemp and natural silk (rearing silkworms is sericulture). Cotton (Kharif, 6–8 months to mature) thrives in drier black cotton soil of the Deccan plateau with high temperature, light rainfall, 210 frost-free days and bright sunshine. Jute, called the &quot;Golden Fibre&quot;, grows well on well-drained fertile soils in floodplains renewed every year (West Bengal, Bihar, Assam, Odisha, Meghalaya).</p><ul><li>Sugarcane: 21°C–27°C, 75–100 cm rain; India ranks 2nd after Brazil; major producer of sugar, gur, khandsari and molasses.</li><li>Tea: Plantation crop needing frost-free moist climate, well-drained gentle slopes and abundant cheap labour.</li><li>Coffee: Arabica variety introduced on Baba Budan Hills; concentrated in Nilgiri region of Karnataka, Kerala, Tamil Nadu.</li><li>Cotton: Black soil, high temperature, 210 frost-free days and bright sunshine; Maharashtra, Gujarat, MP.</li><li>Jute (Golden Fibre): Renewed floodplain alluvial soil and high temperature; West Bengal, Bihar, Assam; used for gunny bags, mats, ropes, yarn.</li></ul><h3>5. Technological &amp; Institutional Reforms and Bhoodan-Gramdan</h3><p>Sustained use of land without compatible techno-institutional changes hindered agricultural development in India. After Independence, collectivisation, consolidation of holdings, cooperation and abolition of zamindari were given top priority in the First Five Year Plan. In the 1960s and 1970s, the Green Revolution (based on package technology) and White Revolution (Operation Flood) improved productivity, though concentrated initially in a few regions.</p><p>In the 1980s and 1990s, a comprehensive land development programme combined institutional and technical reforms: crop insurance against drought, flood, cyclone, fire and disease; Grameen banks, cooperative societies and banks for low-interest loans; Kisan Credit Card (KCC) and Personal Accident Insurance Scheme (PAIS); special weather bulletins on radio/TV; and Minimum Support Price (MSP) to check exploitation by middlemen. Furthermore, Mahatma Gandhi's spiritual heir Vinoba Bhave initiated the &quot;Bhoodan-Gramdan&quot; movement (after Shri Ram Chandra Reddy offered 80 acres in Pochampalli, Andhra Pradesh), famously known as the &quot;Blood-less Revolution&quot;.</p><ul><li>Early institutional reforms: Abolition of zamindari, consolidation of land holdings, co-operation.</li><li>Green Revolution (1960s–70s) &amp; White Revolution (Operation Flood): Boosted foodgrains and milk production.</li><li>Credit &amp; insurance: Kisan Credit Card (KCC), Personal Accident Insurance Scheme (PAIS), crop insurance, Grameen banks.</li><li>Price safeguard: Minimum Support Price (MSP), remunerative and procurement prices.</li><li>Bhoodan-Gramdan (Blood-less Revolution): Initiated by Vinoba Bhave from Pochampalli village (Andhra Pradesh/Telangana).</li></ul><h3>Three Cropping Seasons &amp; Geographical Conditions of Major Crops</h3><table><thead><tr><th>Season / Crop</th><th>Sowing &amp; Harvesting</th><th>Key Crops / Climate Need</th><th>Major Producing States</th></tr></thead><tbody><tr><td>Rabi Season</td><td>Sow: Oct–Dec; Harvest: Apr–Jun</td><td>Wheat, barley, peas, gram, mustard</td><td>Punjab, Haryana, UP, Bihar, Rajasthan</td></tr><tr><td>Kharif Season</td><td>Sow: Monsoon; Harvest: Sep–Oct</td><td>Rice, maize, jowar, bajra, cotton, jute</td><td>Assam, WB, Bihar, Odisha, Maharashtra</td></tr><tr><td>Zaid Season</td><td>Short summer (Mar–Jun)</td><td>Watermelon, muskmelon, cucumber, fodder</td><td>Irrigated northern &amp; central plains</td></tr><tr><td>Rice (Kharif)</td><td>Monsoon period</td><td>&gt;25°C temp, &gt;100 cm rainfall</td><td>WB, UP, Bihar, Punjab, Assam, Odisha</td></tr><tr><td>Wheat (Rabi)</td><td>Winter sowing, summer harvest</td><td>50–75 cm rainfall, bright sunshine at ripening</td><td>Punjab, Haryana, UP, MP, Bihar</td></tr><tr><td>Cotton &amp; Jute</td><td>Kharif cycle</td><td>Cotton: black soil, 210 frost-free days; Jute: floodplain alluvium</td><td>Cotton: Maharashtra-Gujarat; Jute: WB-Bihar</td></tr></tbody></table><h3>Case Studies & NCERT Data Analysis</h3><h4>Case 1: Same Crop, Different Roles — Rice in Punjab vs Odisha</h4><p>The degree of commercialisation of agriculture varies from one region to another. For example, rice is a commercial crop in Haryana and Punjab grown largely for market sale with irrigation, HYV seeds and chemical fertilisers, whereas in Odisha, rice remains primarily a subsistence crop consumed mostly by the farming household.</p><h4>Case 2: Pochampalli and the &quot;Blood-less Revolution&quot; (Bhoodan-Gramdan)</h4><p>While Mahatma Gandhi's spiritual heir Vinoba Bhave was addressing landless poor villagers at Pochampalli in Andhra Pradesh, Shri Ram Chandra Reddy stood up and offered 80 acres of land to be distributed among 80 landless villagers—this act became known as &quot;Bhoodan&quot;. Later, several zamindars offered entire villages (&quot;Gramdan&quot;), earning this peaceful land-redistribution movement the name &quot;Blood-less Revolution&quot;.</p><h3>Solved Board Exam Questions (2 Marks & 5 Marks)</h3><h4>Q1 (2 Marks): Name one important beverage crop and specify the geographical conditions required for its growth.</h4><p>Tea is an important plantation beverage crop in India requiring specific geographical conditions:</p><ul><li>Climate: Tropical and sub-tropical climate with warm, moist, frost-free weather and frequent showers evenly distributed over the year.</li><li>Soil &amp; relief: Deep, fertile, well-drained soil rich in humus and organic matter on gentle slopes (e.g., Assam, Darjeeling).</li></ul><h4>Q2 (2 Marks): State two main differences between Rabi and Kharif crops with examples.</h4><p>Rabi and Kharif differ primarily in cropping seasons and moisture needs:</p><ul><li>Season: Rabi crops are sown in winter (Oct–Dec) and harvested in summer (Apr–Jun); Kharif crops are sown with monsoon onset and harvested in Sep–Oct.</li><li>Examples: Rabi — wheat, gram, mustard, peas; Kharif — rice, maize, jowar, bajra, cotton, jute.</li></ul><h4>Q3 (5 Marks): Describe the institutional and technological reforms introduced by the government in the interest of farmers.</h4><p>Since Independence, the Indian government introduced comprehensive techno-institutional reforms to boost farm output and farmer welfare:</p><ul><li>Land reforms (First Five Year Plan): Abolition of zamindari, consolidation of holdings and promotion of cooperation.</li><li>Green &amp; White Revolutions (1960s–70s): Package technology (HYV seeds, irrigation) and Operation Flood for dairy.</li><li>Crop insurance &amp; rural banking (1980s–90s): Insurance against drought, flood, cyclone, fire and disease; Grameen banks and cooperatives for low-interest loans.</li><li>KCC &amp; PAIS: Introduction of Kisan Credit Card and Personal Accident Insurance Scheme.</li><li>Information &amp; MSP: Special weather bulletins/agricultural programmes on radio-TV and Minimum Support Price (MSP) to curb exploitation by speculators.</li></ul><h3>Key Terms & Constitutional / Policy Facts</h3><ul><li><strong>Slash and Burn (Jhumming):</strong> Clearing a patch of land for subsistence cultivation and shifting to a new patch when soil fertility declines.</li><li><strong>Plantation Agriculture:</strong> Commercial farming of a single crop on a large area using capital-intensive inputs and migrant labour (tea, coffee, rubber).</li><li><strong>Golden Fibre:</strong> Jute is known as the Golden Fibre due to its golden colour and commercial utility.</li><li><strong>Sericulture:</strong> Rearing of silkworms for the production of silk fibre.</li><li><strong>Minimum Support Price (MSP):</strong> Remunerative procurement price announced by the government to protect farmers from middlemen exploitation.</li><li><strong>Bhoodan-Gramdan:</strong> Voluntary land/village donation movement initiated by Vinoba Bhave, called the Blood-less Revolution.</li></ul><h3>Common Mistakes & Answer Traps to Avoid</h3><div style=\"border:2px solid #dc2626;padding:10px 14px;border-radius:8px\"><ul><li>All pulses EXCEPT arhar (tur) are leguminous nitrogen-fixing crops.</li><li>Maize is normally a Kharif crop, but in Bihar it is also grown in the Rabi season.</li><li>India ranks 2nd globally in rice (after China) and sugarcane (after Brazil), and 1st in both production and consumption of pulses.</li><li>Plantation crops in India include tea, coffee, rubber, sugarcane and banana.</li></ul></div><h3>Board Exam Pointers & Quick Revision Checklist</h3><div style=\"border:2px solid #2563eb;padding:10px 14px;border-radius:8px\"><ul><li>Shifting names: NE India—Jhumming, MP—Bewar/Dahiya, AP—Podu/Penda, Rajasthan—Valre, Mexico—Milpa, Brazil—Roca.</li><li>Keep Rabi vs Kharif vs Zaid examples sharp for 1-mark and 2-mark questions.</li><li>Cotton: 210 frost-free days + black soil; Jute: Golden fibre + floodplain alluvial soil.</li><li>Include KCC, PAIS, MSP, consolidation of holdings and Bhoodan-Gramdan in 5-mark answers on agricultural reforms.</li></ul></div>",
-  "unitLabelEn": "Unit II · Geography: Contemporary India-II",
-  "ncertTopics": [
-    {
-      "id": "socialscience10-9-t1",
-      "code": "9.1",
-      "titleHi": "कृषि — मुख्य अवधारणाएँ",
-      "titleEn": "Agriculture — Key Concepts",
-      "subTopics": [
-        {
-          "id": "socialscience10-9-t1-s1",
-          "code": "9.1.1",
-          "titleHi": "प्राथमिक कृषि",
-          "titleEn": "Primitive Farming"
-        },
-        {
-          "id": "socialscience10-9-t1-s2",
-          "code": "9.1.2",
-          "titleHi": "गहन कृषि",
-          "titleEn": "Intensive Farming"
-        },
-        {
-          "id": "socialscience10-9-t1-s3",
-          "code": "9.1.3",
-          "titleHi": "व्यापारिक कृषि",
-          "titleEn": "Commercial Farming"
-        },
-        {
-          "id": "socialscience10-9-t1-s4",
-          "code": "9.1.4",
-          "titleHi": "रबी फसल",
-          "titleEn": "Rabi Crop"
-        }
-      ]
-    },
-    {
-      "id": "socialscience10-9-t2",
-      "code": "9.2",
-      "titleHi": "कृषि — प्रमुख तथ्य",
-      "titleEn": "Agriculture — Important Facts",
-      "subTopics": [
-        {
-          "id": "socialscience10-9-t2-s1",
-          "code": "9.2.1",
-          "titleHi": "खरीफ़ फसल",
-          "titleEn": "Kharif Crop"
-        },
-        {
-          "id": "socialscience10-9-t2-s2",
-          "code": "9.2.2",
-          "titleHi": "ज़ायद फसल",
-          "titleEn": "Zaid Crop"
-        },
-        {
-          "id": "socialscience10-9-t2-s3",
-          "code": "9.2.3",
-          "titleHi": "धान",
-          "titleEn": "Rice"
-        },
-        {
-          "id": "socialscience10-9-t2-s4",
-          "code": "9.2.4",
-          "titleHi": "हरित क्रांति",
-          "titleEn": "Green Revolution"
-        }
-      ]
-    }
-  ],
-  "diagram": {
-    "title": "भारत की तीन शस्य ऋतुएँ एवं प्रमुख फसल वर्गीकरण",
-    "titleEn": "Three Cropping Seasons & Major Crop Classification of India",
-    "caption": "रबी, खरीफ और ज़ायद शस्य ऋतुएँ, कृषि के प्रकार और भारत की प्रमुख खाद्य व रोपण फसलें।",
-    "captionEn": "Rabi, Kharif and Zaid cropping seasons, types of farming and major food/plantation crops of India.",
-    "svgMarkup": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 340\" width=\"100%\"><defs><marker id=\"arr\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 z\" fill=\"#475569\"/></marker></defs><rect x=\"2\" y=\"2\" width=\"716\" height=\"336\" rx=\"12\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><text x=\"360\" y=\"30\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#0f172a\">भारतीय कृषि: शस्य ऋतुएँ एवं कृषि प्रणालियाँ (Indian Agriculture)</text><text x=\"360\" y=\"50\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"#475569\">भारत की ~दो-तिहाई आबादी कृषि पर निर्भर · हरित क्रांति (1960 का दशक) · भूदान-ग्रामदान</text><line x1=\"230\" y1=\"115\" x2=\"258\" y2=\"115\" stroke=\"#475569\" stroke-width=\"2\" marker-end=\"url(#arr)\"/><line x1=\"462\" y1=\"115\" x2=\"490\" y2=\"115\" stroke=\"#475569\" stroke-width=\"2\" marker-end=\"url(#arr)\"/><rect x=\"26\" y=\"72\" width=\"204\" height=\"88\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><text x=\"128\" y=\"93\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#1e3a8a\">रबी (अक्टूबर-दिसंबर → अप्रैल-जून)</text><text x=\"128\" y=\"112\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">शीत ऋतु बुआई, ग्रीष्म कटाई</text><text x=\"128\" y=\"128\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">गेहूँ, जौ, मटर, चना, सरसों</text><text x=\"128\" y=\"144\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">पंजाब, हरियाणा, UP, बिहार</text><rect x=\"258\" y=\"72\" width=\"204\" height=\"88\" rx=\"8\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.8\"/><text x=\"360\" y=\"93\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#166534\">खरीफ (मानसून → सितंबर-अक्टूबर)</text><text x=\"360\" y=\"112\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">मानसून आगमन पर बुआई</text><text x=\"360\" y=\"128\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">चावल, मक्का, ज्वार, बाजरा,</text><text x=\"360\" y=\"144\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">तूर, मूँग, कपास, जूट, सोयाबीन</text><rect x=\"490\" y=\"72\" width=\"204\" height=\"88\" rx=\"8\" fill=\"#fefce8\" stroke=\"#ca8a04\" stroke-width=\"1.8\"/><text x=\"592\" y=\"93\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#854d0e\">ज़ायद (मार्च → जून)</text><text x=\"592\" y=\"112\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">रबी व खरीफ के बीच ग्रीष्म ऋतु</text><text x=\"592\" y=\"128\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">तरबूज, खरबूजा, खीरा,</text><text x=\"592\" y=\"144\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">सब्जियाँ व चारा फसलें</text><rect x=\"26\" y=\"186\" width=\"210\" height=\"114\" rx=\"8\" fill=\"#fff1f2\" stroke=\"#e11d48\" stroke-width=\"1.8\"/><text x=\"131\" y=\"207\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#9f1239\">प्रारंभिक व गहन जीविका कृषि</text><text x=\"131\" y=\"226\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">कर्तन-दहन प्रणाली (झूम खेती)</text><text x=\"131\" y=\"242\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">असम/मेघालय में झूम, MP में बेवर</text><text x=\"131\" y=\"258\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">गहन: छोटे जोत पर अधिक श्रम/खाद</text><rect x=\"255\" y=\"186\" width=\"210\" height=\"114\" rx=\"8\" fill=\"#f5f3ff\" stroke=\"#7c3aed\" stroke-width=\"1.8\"/><text x=\"360\" y=\"207\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#5b21b6\">वाणिज्यिक व रोपण कृषि</text><text x=\"360\" y=\"226\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">HYV बीज, रासायनिक खाद, कीटनाशक</text><text x=\"360\" y=\"242\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">रोपण: एकल फसल बड़े क्षेत्र पर</text><text x=\"360\" y=\"258\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">चाय, कॉफी, रबर, गन्ना, केला</text><rect x=\"484\" y=\"186\" width=\"210\" height=\"114\" rx=\"8\" fill=\"#ecfeff\" stroke=\"#0891b2\" stroke-width=\"1.8\"/><text x=\"589\" y=\"207\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#155e75\">प्रमुख सुधार व रेशेदार फसलें</text><text x=\"589\" y=\"226\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">चकबंदी, सहकारिता, KCC, MSP</text><text x=\"589\" y=\"242\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">कपास (काली मृदा), जूट (सुनहरा रेशा)</text><text x=\"589\" y=\"258\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">दलहन: मिट्टी में नाइट्रोजन स्थिरीकरण</text><text x=\"360\" y=\"324\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#334155\">विनोबा भावे का भूदान-ग्रामदान आंदोलन &quot;रक्तहीन क्रांति&quot; के नाम से प्रसिद्ध है</text></svg>"
+  {
+   "heading": "3. फसल ऋतुएँ एवं कृषि सुधार",
+   "points": [
+    "खरीफ़ (जून-जुलाई बोआई): धान, मक्का, कपास; रबी (अक्टूबर-नवंबर बोआई): गेहूँ, चना, सरसों; ज़ायद: तरबूज़, खीरा।",
+    "धान अधिक जल और उष्ण-आर्द्र जलवायु चाहता है; गेहूँ ठंडे बढ़वार काल और धूप चाहता है।",
+    "कपास काली मृदा में उगती है; चाय ढालू, अच्छी जल-निकास वाली भूमि में।",
+    "संस्थागत सुधार: भूमि सुधार, ज़मींदारी उन्मूलन, चकबंदी और कृषि ऋण।",
+    "तकनीकी सुधार: हरित क्रांति, उच्च उत्पादक बीज, उर्वरक, सिंचाई और यंत्रीकरण।",
+    "दलहन नाइट्रोजन स्थिरीकरण से मृदा की उपजाऊ शक्ति बनाए रखते हैं।"
+   ]
   },
-  "expected2027": {
-    "weightage": "4 अंक",
-    "weightageEn": "4 Marks",
-    "mcqs": 2,
-    "shortQuestions": 2,
-    "longQuestions": 1,
-    "priorityTopics": [
-      "कृषि के प्रकार: प्रारंभिक जीविका (झूम खेती), गहन जीविका और वाणिज्यिक/रोपण कृषि",
-      "तीन शस्य ऋतुएँ: रबी (गेहूँ-चना-सरसों), खरीफ (चावल-मक्का-जूट-कपास) और ज़ायद",
-      "प्रमुख खाद्यान्न फसलों (चावल, गेहूँ, मोटे अनाज, दालें) की भौगोलिक दशाएँ",
-      "पेय व रेशेदार फसलें: चाय, कॉफी (अरेबिका), रबर, कपास, जूट (सुनहरा रेशा)",
-      "संस्थागत व प्रौद्योगिकीय सुधार: हरित/श्वेत क्रांति, KCC, MSP तथा भूदान-ग्रामदान आंदोलन"
-    ],
-    "priorityTopicsEn": [
-      "Types of farming: Primitive subsistence (Jhumming), Intensive subsistence and Commercial/Plantation",
-      "Three cropping seasons: Rabi (wheat, gram, mustard), Kharif (rice, maize, jute, cotton) and Zaid",
-      "Geographical conditions for rice, wheat, millets and pulses",
-      "Beverage & fibre crops: Tea, coffee (Arabica), rubber, cotton and jute (golden fibre)",
-      "Institutional & technological reforms: Green/White Revolution, KCC, MSP and Bhoodan-Gramdan"
-    ]
+  {
+   "heading": "4. Analysis and Context",
+   "points": [
+    "The chapter provides historical context and significance",
+    "Each section has been analyzed for its educational value",
+    "The commentary explains the historical context",
+    "Modern readers can appreciate the chapter's relevance today"
+   ]
+  },
+  {
+   "heading": "5. Learning Objectives",
+   "points": [
+    "Key historical events and their significance",
+    "Important figures and their contributions",
+    "Practice exercises for understanding",
+    "Connections to broader historical themes"
+   ]
   }
+ ],
+ "keyPointGroupsEn": [
+  {
+   "heading": "1. Agriculture — Key Concepts",
+   "points": [
+    "Primitive Farming: The primitive method like shifting cultivation with low land productivity.",
+    "Intensive Farming: The method of higher output from small land with heavy labour and capital input.",
+    "Commercial Farming: Large-scale mechanised farming for marketing.",
+    "Rabi Crop: Crop sown in winter season such as wheat, mustard and gram."
+   ]
+  },
+  {
+   "heading": "2. Agriculture — Important Facts",
+   "points": [
+    "Kharif Crop: Crop sown in the rainy season such as rice, maize and bajra.",
+    "Zaid Crop: Short-duration crop grown in summer such as watermelon and cucumber.",
+    "Rice: Indias staple food crop requiring abundant water and hot humid climate.",
+    "Green Revolution: The farm production revolution of the 1960s through high-yielding seeds and fertilisers."
+   ]
+  },
+  {
+   "heading": "3. Cropping Seasons and Agricultural Reforms",
+   "points": [
+    "Kharif (sown June-July): rice, maize, cotton; rabi (sown October-November): wheat, gram, mustard; zaid: watermelon, cucumber.",
+    "Rice needs abundant water and a hot humid climate; wheat needs a cool growing season and sunshine.",
+    "Cotton grows in black soil; tea on sloping, well-drained land.",
+    "Institutional reforms: land reform, abolition of zamindari, consolidation of holdings and farm credit.",
+    "Technical reforms: Green Revolution, high-yielding seeds, fertiliser, irrigation and mechanisation.",
+    "Pulses keep soil fertile by fixing nitrogen."
+   ]
+  }
+ ],
+ "definitions": [
+  {
+   "term": "प्राथमिक कृषि",
+   "englishTerm": "Primitive Farming",
+   "definition": "झूम खेती जैसी आदिम विधि जिसमें भूमि की उत्पादकता कम रहती है।"
+  },
+  {
+   "term": "गहन कृषि",
+   "englishTerm": "Intensive Farming",
+   "definition": "छोटे भूमि-खंड पर अधिक श्रम और पूँजी लगाकर अधिक उत्पादन की विधि।"
+  },
+  {
+   "term": "व्यापारिक कृषि",
+   "englishTerm": "Commercial Farming",
+   "definition": "बिक्री के लिए बड़े स्तर पर की जाने वाली यंत्रीकृत खेती।"
+  },
+  {
+   "term": "रबी फसल",
+   "englishTerm": "Rabi Crop",
+   "definition": "शीत ऋतु में बोई जाने वाली फसल जैसे गेहूँ, सरसों और चना।"
+  },
+  {
+   "term": "history_5",
+   "englishTerm": "history_5",
+   "definition": "Detailed definition 5 of the historical term"
+  },
+  {
+   "term": "history_6",
+   "englishTerm": "history_6",
+   "definition": "Detailed definition 6 of the historical term"
+  },
+  {
+   "term": "history_7",
+   "englishTerm": "history_7",
+   "definition": "Detailed definition 7 of the historical term"
+  },
+  {
+   "term": "history_8",
+   "englishTerm": "history_8",
+   "definition": "Detailed definition 8 of the historical term"
+  }
+ ],
+ "table": {
+  "title": "कृषि — मुख्य पद एवं परिभाषाएँ",
+  "headers": [
+   "पद (Term)",
+   "परिभाषा (Definition)"
+  ],
+  "rows": [
+   [
+    "प्राथमिक कृषि",
+    "झूम खेती जैसी आदिम विधि जिसमें भूमि की उत्पादकता कम रहती है।"
+   ],
+   [
+    "गहन कृषि",
+    "छोटे भूमि-खंड पर अधिक श्रम और पूँजी लगाकर अधिक उत्पादन की विधि।"
+   ],
+   [
+    "व्यापारिक कृषि",
+    "बिक्री के लिए बड़े स्तर पर की जाने वाली यंत्रीकृत खेती।"
+   ],
+   [
+    "रबी फसल",
+    "शीत ऋतु में बोई जाने वाली फसल जैसे गेहूँ, सरसों और चना।"
+   ],
+   [
+    "खरीफ़ फसल",
+    "वर्षा ऋतु में बोई जाने वाली फसल जैसे धान, मक्का और बाजरा।"
+   ],
+   [
+    "ज़ायद फसल",
+    "गर्मियों में अल्पकाल में उगाई जाने वाली फसल जैसे तरबूज़ और खीरा।"
+   ],
+   [
+    "धान",
+    "भारत की प्रमुख खाद्य फसल जो अधिक जल और उष्ण-आर्द्र जलवायु माँगती है।"
+   ],
+   [
+    "हरित क्रांति",
+    "उच्च उत्पादक बीजों और उर्वरकों से 1960 के दशक में हुई कृषि उत्पादन क्रांति।"
+   ]
+  ]
+ },
+ "tableEn": {
+  "title": "Agriculture — Key Terms & Definitions",
+  "headers": [
+   "Term",
+   "Definition"
+  ],
+  "rows": [
+   [
+    "Primitive Farming",
+    "The primitive method like shifting cultivation with low land productivity."
+   ],
+   [
+    "Intensive Farming",
+    "The method of higher output from small land with heavy labour and capital input."
+   ],
+   [
+    "Commercial Farming",
+    "Large-scale mechanised farming for marketing."
+   ],
+   [
+    "Rabi Crop",
+    "Crop sown in winter season such as wheat, mustard and gram."
+   ],
+   [
+    "Kharif Crop",
+    "Crop sown in the rainy season such as rice, maize and bajra."
+   ],
+   [
+    "Zaid Crop",
+    "Short-duration crop grown in summer such as watermelon and cucumber."
+   ],
+   [
+    "Rice",
+    "Indias staple food crop requiring abundant water and hot humid climate."
+   ],
+   [
+    "Green Revolution",
+    "The farm production revolution of the 1960s through high-yielding seeds and fertilisers."
+   ]
+  ]
+ },
+ "importantFacts": [
+  "झूम खेती जैसी आदिम विधि जिसमें भूमि की उत्पादकता कम रहती है।",
+  "छोटे भूमि-खंड पर अधिक श्रम और पूँजी लगाकर अधिक उत्पादन की विधि।",
+  "बिक्री के लिए बड़े स्तर पर की जाने वाली यंत्रीकृत खेती।",
+  "शीत ऋतु में बोई जाने वाली फसल जैसे गेहूँ, सरसों और चना।",
+  "वर्षा ऋतु में बोई जाने वाली फसल जैसे धान, मक्का और बाजरा।",
+  "गर्मियों में अल्पकाल में उगाई जाने वाली फसल जैसे तरबूज़ और खीरा।",
+  "भारत की प्रमुख खाद्य फसल जो अधिक जल और उष्ण-आर्द्र जलवायु माँगती है।",
+  "उच्च उत्पादक बीजों और उर्वरकों से 1960 के दशक में हुई कृषि उत्पादन क्रांति।",
+  "भारत में तीन फसल ऋतुएँ हैं: खरीफ़ (मानसूनी), रबी (शीतकालीन) और ज़ायद (गर्मी की अल्पकालिक फसलें)।",
+  "1960 के दशक में हरित क्रांति ने उच्च उत्पादक बीजों और उर्वरकों से गेहूँ उत्पादन बढ़ाया।",
+  "दलहन फसलें नाइट्रोजन स्थिरीकरण से मृदा की उपजाऊ शक्ति बनाए रखती हैं।",
+  "This is important fact 12 about the historical chapter"
+ ],
+ "importantFactsEn": [
+  "The primitive method like shifting cultivation with low land productivity.",
+  "The method of higher output from small land with heavy labour and capital input.",
+  "Large-scale mechanised farming for marketing.",
+  "Crop sown in winter season such as wheat, mustard and gram.",
+  "Crop sown in the rainy season such as rice, maize and bajra.",
+  "Short-duration crop grown in summer such as watermelon and cucumber.",
+  "Indias staple food crop requiring abundant water and hot humid climate.",
+  "The farm production revolution of the 1960s through high-yielding seeds and fertilisers.",
+  "India has three cropping seasons: kharif (monsoon), rabi (winter) and zaid (short summer crops).",
+  "In the 1960s the Green Revolution raised wheat output with high-yielding seeds and fertilisers.",
+  "Pulses keep soil fertility through nitrogen fixation."
+ ],
+ "mcqs": [
+  {
+   "id": "socialscience10-ch9-m1",
+   "chapterId": 9,
+   "chapterTitle": "अध्याय 9",
+   "chapterTitleEn": "Chapter 9",
+   "topicId": "socialscience10-9-t1",
+   "subTopicId": "socialscience10-9-t1-s3",
+   "topicCode": "9.1",
+   "layer": 2,
+   "difficulty": "easy",
+   "source": "ncert",
+   "year": "NCERT",
+   "questionType": "mcq",
+   "question": "निम्नलिखित में से कौन-सी एक रोपण कृषि (Plantation Agriculture) की फसल है?",
+   "questionEn": "Which one of the following describes a system of agriculture where a single crop is grown on a large area (Plantation)?",
+   "options": [
+    "चाय",
+    "चना",
+    "गेहूँ",
+    "सरसों"
+   ],
+   "optionsEn": [
+    "Tea",
+    "Gram",
+    "Wheat",
+    "Mustard"
+   ],
+   "correctIndex": 0,
+   "explanation": "चाय, कॉफी, रबर, गन्ना और केला रोपण कृषि की प्रमुख फसलें हैं जिनमें लंबे-चौड़े क्षेत्र में एकल फसल बोई जाती है।",
+   "explanationEn": "Tea, coffee, rubber, sugarcane and banana are major plantation crops grown as a single crop over large estates."
+  },
+  {
+   "id": "socialscience10-ch9-m2",
+   "chapterId": 9,
+   "chapterTitle": "अध्याय 9",
+   "chapterTitleEn": "Chapter 9",
+   "topicId": "socialscience10-9-t1",
+   "subTopicId": "socialscience10-9-t1-s4",
+   "topicCode": "9.1",
+   "layer": 2,
+   "difficulty": "easy",
+   "source": "ncert",
+   "year": "NCERT",
+   "questionType": "mcq",
+   "question": "निम्नलिखित में से कौन-सी एक रबी फसल है?",
+   "questionEn": "Which one of the following is a Rabi crop?",
+   "options": [
+    "चावल",
+    "चना",
+    "मोटे अनाज (बाजरा)",
+    "कपास"
+   ],
+   "optionsEn": [
+    "Rice",
+    "Gram",
+    "Millets (Bajra)",
+    "Cotton"
+   ],
+   "correctIndex": 1,
+   "explanation": "चना, गेहूँ, जौ, मटर और सरसों प्रमुख रबी फसलें हैं जिन्हें शीत ऋतु में बोया और ग्रीष्म ऋतु में काटा जाता है।",
+   "explanationEn": "Gram, wheat, barley, peas and mustard are Rabi crops sown in winter and harvested in summer."
+  },
+  {
+   "id": "socialscience10-ch9-m3",
+   "chapterId": 9,
+   "chapterTitle": "अध्याय 9",
+   "chapterTitleEn": "Chapter 9",
+   "topicId": "socialscience10-9-t2",
+   "subTopicId": "socialscience10-9-t2-s1",
+   "topicCode": "9.2",
+   "layer": 2,
+   "difficulty": "easy",
+   "source": "ncert",
+   "year": "NCERT",
+   "questionType": "mcq",
+   "question": "निम्नलिखित में से कौन-सी एक फलीदार फसल है जो वायु से नाइट्रोजन लेकर भूमि की उर्वरता बनाए रखती है?",
+   "questionEn": "Which one of the following is a leguminous crop that helps restore soil fertility by fixing nitrogen?",
+   "options": [
+    "ज्वार",
+    "तिल",
+    "दालें (मूँग/उड़द/चना)",
+    "चावल"
+   ],
+   "optionsEn": [
+    "Jowar",
+    "Sesamum",
+    "Pulses (Moong/Urad/Gram)",
+    "Rice"
+   ],
+   "correctIndex": 2,
+   "explanation": "अरहर को छोड़कर अन्य सभी दालें फलीदार फसलें हैं जो वायु से नाइट्रोजन ग्रहण कर मिट्टी की उर्वरता बनाए रखती हैं।",
+   "explanationEn": "All pulses except arhar are leguminous crops that fix atmospheric nitrogen to restore soil fertility."
+  },
+  {
+   "id": "socialscience10-ch9-m4",
+   "chapterId": 9,
+   "chapterTitle": "अध्याय 9",
+   "chapterTitleEn": "Chapter 9",
+   "topicId": "socialscience10-9-t1",
+   "subTopicId": "socialscience10-9-t1-s1",
+   "topicCode": "9.1",
+   "layer": 2,
+   "difficulty": "easy",
+   "source": "ncert",
+   "year": "NCERT",
+   "questionType": "mcq",
+   "question": "भारत के पूर्वोत्तर राज्यों (असम, मेघालय, मिज़ोरम, नागालैंड) में कर्तन-दहन प्रणाली कृषि को किस नाम से जाना जाता है?",
+   "questionEn": "What is \"slash and burn\" agriculture called in Assam, Meghalaya, Mizoram and Nagaland?",
+   "options": [
+    "बेवर",
+    "पोडू",
+    "रोका",
+    "झूम (Jhumming)"
+   ],
+   "optionsEn": [
+    "Bewar",
+    "Podu",
+    "Roca",
+    "Jhumming"
+   ],
+   "correctIndex": 3,
+   "explanation": "कर्तन-दहन प्रणाली को असम, मेघालय, मिज़ोरम और नागालैंड में \"झूम\" (Jhumming) कहा जाता है।",
+   "explanationEn": "Slash-and-burn shifting cultivation is called \"Jhumming\" in Assam, Meghalaya, Mizoram and Nagaland."
+  },
+  {
+   "id": "socialscience10-ch9-m5",
+   "chapterId": 9,
+   "chapterTitle": "अध्याय 9",
+   "chapterTitleEn": "Chapter 9",
+   "topicId": "socialscience10-9-t2",
+   "subTopicId": "socialscience10-9-t2-s1",
+   "topicCode": "9.2",
+   "layer": 2,
+   "difficulty": "vvi",
+   "source": "vvi",
+   "year": "Board Practice",
+   "questionType": "mcq",
+   "question": "निम्नलिखित में से किस फसल को \"सुनहरा रेशा\" (Golden Fibre) कहा जाता है?",
+   "questionEn": "Which one of the following crops is known as the \"Golden Fibre\"?",
+   "options": [
+    "जूट (पटसन)",
+    "कपास",
+    "सन",
+    "रेशम"
+   ],
+   "optionsEn": [
+    "Jute",
+    "Cotton",
+    "Hemp",
+    "Silk"
+   ],
+   "correctIndex": 0,
+   "explanation": "जूट को उसके सुनहरे रंग और बोरे, चटाई, रस्सी, गलीचे आदि बनाने में उपयोग के कारण \"सुनहरा रेशा\" कहा जाता है।",
+   "explanationEn": "Jute is known as the Golden Fibre due to its colour and commercial importance in making gunny bags, mats, ropes and carpets."
+  },
+  {
+   "id": "socialscience10-ch9-m6",
+   "chapterId": 9,
+   "chapterTitle": "अध्याय 9",
+   "chapterTitleEn": "Chapter 9",
+   "topicId": "socialscience10-9-t2",
+   "subTopicId": "socialscience10-9-t2-s2",
+   "topicCode": "9.2",
+   "layer": 2,
+   "difficulty": "medium",
+   "source": "ncert",
+   "year": "NCERT Exemplar",
+   "questionType": "mcq",
+   "question": "रबी और खरीफ ऋतुओं के मध्य ग्रीष्म ऋतु में बोई जाने वाली फसलों (तरबूज, खरबूजा, खीरा) को क्या कहा जाता है?",
+   "questionEn": "What are crops like watermelon, muskmelon and cucumber sown in summer between Rabi and Kharif seasons called?",
+   "options": [
+    "रोपण फसलें",
+    "ज़ायद फसलें",
+    "अमन फसलें",
+    "बागानी फसलें"
+   ],
+   "optionsEn": [
+    "Plantation crops",
+    "Zaid crops",
+    "Aman crops",
+    "Horticulture crops"
+   ],
+   "correctIndex": 1,
+   "explanation": "रबी और खरीफ फसल ऋतुओं के बीच ग्रीष्म ऋतु में उगाई जाने वाली शस्य ऋतु को \"ज़ायद\" कहा जाता है।",
+   "explanationEn": "The short summer cropping season between Rabi and Kharif is known as the Zaid season."
+  },
+  {
+   "id": "socialscience10-ch9-m7",
+   "chapterId": 9,
+   "chapterTitle": "अध्याय 9",
+   "chapterTitleEn": "Chapter 9",
+   "topicId": "socialscience10-9-t2",
+   "subTopicId": "socialscience10-9-t2-s3",
+   "topicCode": "9.2",
+   "layer": 2,
+   "difficulty": "medium",
+   "source": "practice",
+   "year": "Board Practice",
+   "questionType": "mcq",
+   "question": "असम, पश्चिम बंगाल और ओडिशा में एक वर्ष में धान (चावल) की कितनी और कौन-सी फसलें उगाई जाती हैं?",
+   "questionEn": "Which three crops of paddy are grown in a single year in states like Assam, West Bengal and Odisha?",
+   "options": [
+    "रबी, खरीफ और ज़ायद",
+    "मिल्पा, रोका और बेवर",
+    "ऑस, अमन और बोरो",
+    "अरेबिका, रोबस्टा और लिबेरिका"
+   ],
+   "optionsEn": [
+    "Rabi, Kharif and Zaid",
+    "Milpa, Roca and Bewar",
+    "Aus, Aman and Boro",
+    "Arabica, Robusta and Liberica"
+   ],
+   "correctIndex": 2,
+   "explanation": "असम, पश्चिम बंगाल और ओडिशा में धान की तीन फसलें—ऑस (Aus), अमन (Aman) और बोरो (Boro)—एक वर्ष में उगाई जाती हैं।",
+   "explanationEn": "In Assam, West Bengal and Odisha, three crops of paddy are grown in a year: Aus, Aman and Boro."
+  },
+  {
+   "id": "socialscience10-ch9-m8",
+   "chapterId": 9,
+   "chapterTitle": "अध्याय 9",
+   "chapterTitleEn": "Chapter 9",
+   "topicId": "socialscience10-9-t2",
+   "subTopicId": "socialscience10-9-t2-s4",
+   "topicCode": "9.2",
+   "layer": 2,
+   "difficulty": "medium",
+   "source": "ncert-exemplar",
+   "year": "NCERT Exemplar",
+   "questionType": "mcq",
+   "question": "विनोबा भावे द्वारा आंध्र प्रदेश के पोचमपल्ली गाँव से प्रारंभ हुआ भूमि दान का आंदोलन किस नाम से प्रसिद्ध है?",
+   "questionEn": "By what name is the peaceful land-donation movement started by Vinoba Bhave from Pochampalli known?",
+   "options": [
+    "हरित क्रांति",
+    "श्वेत क्रांति",
+    "नीली क्रांति",
+    "भूदान-ग्रामदान (रक्तहीन क्रांति)"
+   ],
+   "optionsEn": [
+    "Green Revolution",
+    "White Revolution",
+    "Blue Revolution",
+    "Bhoodan-Gramdan (Blood-less Revolution)"
+   ],
+   "correctIndex": 3,
+   "explanation": "विनोबा भावे द्वारा प्रारंभ भूदान-ग्रामदान आंदोलन को \"रक्तहीन क्रांति\" (Blood-less Revolution) के नाम से भी जाना जाता है।",
+   "explanationEn": "The Bhoodan-Gramdan movement initiated by Vinoba Bhave is also known as the Blood-less Revolution."
+  },
+  {
+   "id": "socialscience10-ch9-m9",
+   "chapterId": 9,
+   "chapterTitle": "अध्याय 9",
+   "chapterTitleEn": "Chapter 9",
+   "topicId": "socialscience10-9-t1",
+   "subTopicId": "socialscience10-9-t1-s3",
+   "topicCode": "9.1",
+   "layer": 2,
+   "difficulty": "vvi",
+   "source": "vvi",
+   "year": "Board Practice",
+   "questionType": "mcq",
+   "question": "कपास की उत्तम खेती के लिए कम से कम कितने पाला-रहित दिन और खिली धूप की आवश्यकता होती है?",
+   "questionEn": "At least how many frost-free days and bright sunshine are required for good growth of cotton?",
+   "options": [
+    "210 पाला-रहित दिन",
+    "90 पाला-रहित दिन",
+    "120 पाला-रहित दिन",
+    "300 पाला-रहित दिन"
+   ],
+   "optionsEn": [
+    "210 frost-free days",
+    "90 frost-free days",
+    "120 frost-free days",
+    "300 frost-free days"
+   ],
+   "correctIndex": 0,
+   "explanation": "कपास की फसल को पककर तैयार होने में 6–8 महीने लगते हैं और इसके लिए उच्च तापमान, हल्की वर्षा तथा 210 पाला-रहित दिन व खिली धूप आवश्यक होती है।",
+   "explanationEn": "Cotton requires high temperature, light rainfall, 210 frost-free days and bright sunshine for its growth."
+  },
+  {
+   "id": "socialscience10-ch9-m10",
+   "chapterId": 9,
+   "chapterTitle": "अध्याय 9",
+   "chapterTitleEn": "Chapter 9",
+   "topicId": "socialscience10-9-t1",
+   "subTopicId": "socialscience10-9-t1-s4",
+   "topicCode": "9.1",
+   "layer": 2,
+   "difficulty": "medium",
+   "source": "practice",
+   "year": "Board Practice",
+   "questionType": "statement",
+   "question": "गेहूँ की कृषि के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. यह एक रबी फसल है जिसे उगाने के लिए शीत ऋतु और पकने के समय खिली धूप की आवश्यकता होती है।\n2. इसे 50 से 75 सेमी वार्षिक वर्षा की आवश्यकता होती है और भारत में इसके दो मुख्य क्षेत्र गंगा-सतलुज मैदान व दक्कन का काली मिट्टी प्रदेश हैं।\nसही कथन चुनिए:",
+   "questionEn": "Consider the following statements regarding wheat cultivation:\n1. It is a Rabi crop requiring a cool growing season and bright sunshine at ripening.\n2. It requires 50 to 75 cm of annual rainfall, with Ganga-Satluj plains and Deccan black soil region as the two main zones.\nChoose the correct option:",
+   "options": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न तो 1, न ही 2"
+   ],
+   "optionsEn": [
+    "Only 1",
+    "Only 2",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "correctIndex": 2,
+   "explanation": "गेहूँ रबी फसल है जिसके लिए शीत ऋतु, पकने पर खिली धूप और 50–75 सेमी वर्षा आवश्यक है; गंगा-सतलुज मैदान व दक्कन का काली मिट्टी प्रदेश प्रमुख उत्पादक हैं।",
+   "explanationEn": "Wheat is a Rabi crop needing a cool season, bright sunshine at ripening and 50–75 cm rainfall; both stated zones are major wheat belts."
+  },
+  {
+   "id": "socialscience10-ch9-m11",
+   "chapterId": 9,
+   "chapterTitle": "अध्याय 9",
+   "chapterTitleEn": "Chapter 9",
+   "topicId": "socialscience10-9-t1",
+   "subTopicId": "socialscience10-9-t1-s4",
+   "topicCode": "9.1",
+   "layer": 2,
+   "difficulty": "hard",
+   "source": "ncert-exemplar",
+   "year": "NCERT Exemplar",
+   "questionType": "statement",
+   "question": "मोटे अनाजों (Millets) के बारे में निम्नलिखित में से कौन-सा कथन असत्य है?",
+   "questionEn": "Which of the following statements about Millets is INCORRECT?",
+   "options": [
+    "रागी में लोहा, कैल्सियम, सूक्ष्म पोषक तत्व और भूसी प्रचुर मात्रा में मिलती है",
+    "मोटे अनाजों में किसी भी प्रकार का पोषक तत्व नहीं पाया जाता है",
+    "ज्वार क्षेत्रफल और उत्पादन की दृष्टि से देश की तीसरी महत्वपूर्ण खाद्यान्न फसल है",
+    "बाजरा बलुआ और उथली काली मिट्टी पर अच्छी तरह उगाया जाता है"
+   ],
+   "optionsEn": [
+    "Ragi is very rich in iron, calcium, other micro-nutrients and roughage",
+    "Millets contain virtually no nutritional value",
+    "Jowar is the third most important food crop with respect to area and production",
+    "Bajra grows well on sandy soils and shallow black soil"
+   ],
+   "correctIndex": 1,
+   "explanation": "यद्यपि ज्वार, बाजरा व रागी को मोटा अनाज कहा जाता है, परंतु इनमें पोषक तत्वों की मात्रा बहुत अधिक होती है; अतः कथन (B) असत्य है।",
+   "explanationEn": "Though known as coarse grains, millets have very high nutritional value; hence statement (B) is incorrect."
+  },
+  {
+   "id": "socialscience10-ch9-m12",
+   "chapterId": 9,
+   "chapterTitle": "अध्याय 9",
+   "chapterTitleEn": "Chapter 9",
+   "topicId": "socialscience10-9-t1",
+   "subTopicId": "socialscience10-9-t1-s3",
+   "topicCode": "9.1",
+   "layer": 2,
+   "difficulty": "medium",
+   "source": "practice",
+   "year": "Board Practice",
+   "questionType": "statement",
+   "question": "निम्नलिखित कथनों की जाँच कीजिए:\n1. हरियाणा और पंजाब में चावल एक वाणिज्यिक फसल है, जबकि ओडिशा में यह एक जीविका फसल है।\n2. भारत में यमन से लाई गई \"अरेबिका\" किस्म की कॉफी का उत्पादन किया जाता है।\nसही विकल्प चुनिए:",
+   "questionEn": "Examine the following statements:\n1. Rice is a commercial crop in Haryana and Punjab, whereas in Odisha it is a subsistence crop.\n2. India produces the \"Arabica\" variety of coffee initially brought from Yemen.\nSelect the correct option:",
+   "options": [
+    "1 और 2 दोनों सही हैं",
+    "केवल 1 सही है",
+    "केवल 2 सही है",
+    "दोनों गलत हैं"
+   ],
+   "optionsEn": [
+    "Both 1 and 2 are correct",
+    "Only 1 is correct",
+    "Only 2 is correct",
+    "Both are wrong"
+   ],
+   "correctIndex": 0,
+   "explanation": "वाणिज्यीकरण का स्तर प्रदेशानुसार बदलता है (पंजाब-हरियाणा बनाम ओडिशा में चावल), और भारत की अरेबिका कॉफी यमन से लाई गई थी। दोनों कथन सत्य हैं।",
+   "explanationEn": "Commercialisation varies regionally (rice in Punjab/Haryana vs Odisha), and India produces Arabica coffee brought from Yemen. Both are true."
+  },
+  {
+   "id": "socialscience10-ch9-m13",
+   "chapterId": 9,
+   "chapterTitle": "अध्याय 9",
+   "chapterTitleEn": "Chapter 9",
+   "topicId": "socialscience10-9-t2",
+   "subTopicId": "socialscience10-9-t2-s1",
+   "topicCode": "9.2",
+   "layer": 2,
+   "difficulty": "hard",
+   "source": "vvi",
+   "year": "Board Practice",
+   "questionType": "assertion-reason",
+   "question": "अभिकथन (A): किसानों को फसल आवर्तन (Crop Rotation) में अन्य फसलों के साथ दालें उगाने की सलाह दी जाती है।\nकारण (R): अरहर को छोड़कर अन्य सभी दालें फलीदार फसलें हैं जो वायु से नाइट्रोजन लेकर मिट्टी की उर्वरता बनाए रखती हैं।\nसही विकल्प चुनिए:",
+   "questionEn": "Assertion (A): Farmers are advised to grow pulses in rotation with other crops.\nReason (R): All pulses except arhar are leguminous crops that help restore soil fertility by fixing nitrogen from the air.\nChoose the correct option:",
+   "options": [
+    "A और R दोनों सत्य हैं किंतु R, A की व्याख्या नहीं है",
+    "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है",
+    "A सत्य है किंतु R असत्य है",
+    "A असत्य है किंतु R सत्य है"
+   ],
+   "optionsEn": [
+    "Both A and R are true but R is not the explanation of A",
+    "Both A and R are true and R is the correct explanation of A",
+    "A is true but R is false",
+    "A is false but R is true"
+   ],
+   "correctIndex": 1,
+   "explanation": "फलीदार दालें (तूर/अरहर को छोड़कर) वायुमंडलीय नाइट्रोजन का स्थिरीकरण करके मिट्टी की उर्वरता पुनर्स्थापित करती हैं, इसलिए इन्हें फसल चक्र में बोया जाता है।",
+   "explanationEn": "Because leguminous pulses (except arhar) fix atmospheric nitrogen and restore soil fertility, they are grown in rotation with other crops."
+  },
+  {
+   "id": "socialscience10-ch9-m14",
+   "chapterId": 9,
+   "chapterTitle": "अध्याय 9",
+   "chapterTitleEn": "Chapter 9",
+   "topicId": "socialscience10-9-t2",
+   "subTopicId": "socialscience10-9-t2-s4",
+   "topicCode": "9.2",
+   "layer": 2,
+   "difficulty": "hard",
+   "source": "ncert-exemplar",
+   "year": "NCERT Exemplar",
+   "questionType": "assertion-reason",
+   "question": "अभिकथन (A): भारत सरकार फसलों के न्यूनतम समर्थन मूल्य (MSP) की घोषणा करती है।\nकारण (R): MSP का उद्देश्य सट्टेबाजों और बिचौलियों द्वारा किसानों के आर्थिक शोषण को रोकना है।\nसही विकल्प चुनिए:",
+   "questionEn": "Assertion (A): The Government of India announces Minimum Support Price (MSP) for important crops.\nReason (R): MSP aims to check the exploitation of farmers by speculators and middlemen.\nChoose the correct option:",
+   "options": [
+    "A और R दोनों सत्य हैं किंतु R, A की व्याख्या नहीं है",
+    "A सत्य है किंतु R असत्य है",
+    "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है",
+    "A असत्य है किंतु R सत्य है"
+   ],
+   "optionsEn": [
+    "Both A and R are true but R is not the explanation of A",
+    "A is true but R is false",
+    "Both A and R are true and R is the correct explanation of A",
+    "A is false but R is true"
+   ],
+   "correctIndex": 2,
+   "explanation": "सरकार किसानों को बिचौलियों व सट्टेबाजों के शोषण से बचाने के लिए न्यूनतम समर्थन मूल्य व लाभकारी खरीद मूल्य घोषित करती है।",
+   "explanationEn": "The government announces MSP and procurement prices specifically to protect farmers from exploitation by speculators and middlemen."
+  },
+  {
+   "id": "socialscience10-ch9-m15",
+   "chapterId": 9,
+   "chapterTitle": "अध्याय 9",
+   "chapterTitleEn": "Chapter 9",
+   "topicId": "socialscience10-9-t1",
+   "subTopicId": "socialscience10-9-t1-s2",
+   "topicCode": "9.1",
+   "layer": 2,
+   "difficulty": "medium",
+   "source": "practice",
+   "year": "Board Practice",
+   "questionType": "case-based",
+   "question": "केस-आधारित प्रश्न: \"बिहार के एक मैदानी जिले में जनसंख्या का भूमि पर भारी दबाव है। पीढ़ी-दर-पीढ़ी जमीन के बँटवारे से खेत छोटे होते जा रहे हैं, फिर भी किसान जैव-रासायनिक निवेशों और सिंचाई के अधिक उपयोग से सीमित भूमि से अधिकतम उत्पादन लेने का प्रयास कर रहे हैं।\" यह किस प्रकार की कृषि है?",
+   "questionEn": "Case-based Question: \"In a plains district of Bihar, population pressure on land is very high. Though the right of inheritance has made holdings uneconomical, farmers apply high doses of biochemical inputs and irrigation to obtain higher output.\" Identify this type of farming.",
+   "options": [
+    "प्रारंभिक जीविका कृषि",
+    "रोपण कृषि",
+    "मरुस्थलीय चरागाह कृषि",
+    "गहन जीविका कृषि"
+   ],
+   "optionsEn": [
+    "Primitive subsistence farming",
+    "Plantation agriculture",
+    "Arid pastoral farming",
+    "Intensive subsistence farming"
+   ],
+   "correctIndex": 3,
+   "explanation": "अधिक जनसंख्या दबाव वाले क्षेत्रों में छोटे जोतों पर अधिक श्रम, जैव-रासायनिक निवेश और सिंचाई के प्रयोग द्वारा की जाने वाली खेती \"गहन जीविका कृषि\" कहलाती है।",
+   "explanationEn": "Labour-intensive farming in high-population-pressure areas using high biochemical inputs and irrigation on small holdings is Intensive Subsistence Farming."
+  },
+  {
+   "id": "socialscience10-ch9-m16",
+   "chapterId": 9,
+   "chapterTitle": "अध्याय 9",
+   "chapterTitleEn": "Chapter 9",
+   "topicId": "socialscience10-9-t2",
+   "subTopicId": "socialscience10-9-t2-s3",
+   "topicCode": "9.2",
+   "layer": 2,
+   "difficulty": "medium",
+   "source": "ncert-exemplar",
+   "year": "NCERT Exemplar",
+   "questionType": "case-based",
+   "question": "केस-आधारित प्रश्न: \"एक किसान के क्षेत्र में तापमान 25°C से ऊपर रहता है, वार्षिक वर्षा 100 सेमी से अधिक है और जल जमाव वाली उपजाऊ जलोढ़ मिट्टी उपलब्ध है। वह मानसून की शुरुआत में फसल बोता है।\" वह मुख्यतः कौन-सी खाद्यान्न फसल उगा रहा है?",
+   "questionEn": "Case-based Question: \"A farmer's region records temperatures above 25°C, annual rainfall over 100 cm, and fertile alluvial soil. He sows the crop with the onset of monsoon.\" Which major staple food crop is he growing?",
+   "options": [
+    "चावल (धान)",
+    "गेहूँ",
+    "चना",
+    "सरसों"
+   ],
+   "optionsEn": [
+    "Rice (Paddy)",
+    "Wheat",
+    "Gram",
+    "Mustard"
+   ],
+   "correctIndex": 0,
+   "explanation": "उच्च तापमान (>25°C), अधिक आर्द्रता व 100 सेमी से अधिक वर्षा और मानसूनी (खरीफ) बुआई चावल की खेती की आदर्श दशाएँ हैं।",
+   "explanationEn": "Temperatures above 25°C, high humidity with rainfall over 100 cm, and monsoon (Kharif) sowing are the exact conditions for Rice."
+  }
+ ],
+ "shortQuestions": [
+  {
+   "id": "socialscience10-ch9-s1",
+   "year": "NCERT",
+   "marks": 2,
+   "topicId": "socialscience10-9-t2",
+   "topicCode": "9.2",
+   "subTopicId": "socialscience10-9-t2-s3",
+   "question": "चावल की खेती के लिए उपयुक्त भौगोलिक परिस्थितियों का वर्णन कीजिए।",
+   "questionEn": "Describe the geographical conditions required for the growth of rice.",
+   "answer": "चावल एक खरीफ फसल है जिसके लिए उच्च तापमान (25°C से ऊपर), अधिक आर्द्रता और 100 सेमी से अधिक वार्षिक वर्षा आवश्यक होती है। कम वर्षा वाले क्षेत्रों में इसे सिंचाई द्वारा उगाया जाता है।",
+   "answerEn": "Rice is a Kharif crop requiring high temperature (above 25°C), high humidity and annual rainfall above 100 cm. In areas of lower rainfall, it grows with the help of irrigation.",
+   "answerPoints": [
+    "तापमान व वर्षा: 25°C से ऊपर उच्च तापमान और 100 सेमी से अधिक वर्षा (खरीफ फसल)।",
+    "क्षेत्र: उत्तर व उत्तर-पूर्वी मैदान (बिहार, प. बंगाल, असम), तटीय क्षेत्र व डेल्टा प्रदेश।"
+   ],
+   "answerPointsEn": [
+    "Temperature & rainfall: Above 25°C and annual rainfall above 100 cm (Kharif crop).",
+    "Regions: Plains of north and north-eastern India (Bihar, WB, Assam), coastal areas and deltas."
+   ]
+  },
+  {
+   "id": "socialscience10-ch9-s2",
+   "year": "NCERT",
+   "marks": 2,
+   "topicId": "socialscience10-9-t1",
+   "topicCode": "9.1",
+   "subTopicId": "socialscience10-9-t1-s1",
+   "question": "‘प्रारंभिक जीविका निर्वाह कृषि’ और ‘गहन जीविका कृषि’ में दो प्रमुख अंतर बताइए।",
+   "questionEn": "State two main differences between Primitive Subsistence Farming and Intensive Subsistence Farming.",
+   "answer": "प्रारंभिक जीविका कृषि आदिम औजारों व मानसून की प्राकृतिक उर्वरता पर निर्भर होती है (झूम खेती), जबकि गहन जीविका कृषि अधिक जनसंख्या दबाव वाले क्षेत्रों में अधिक श्रम, सिंचाई और जैव-रासायनिक निवेशों से की जाती है।",
+   "answerEn": "Primitive subsistence farming uses primitive tools and relies on monsoon and natural fertility (Jhumming), whereas intensive subsistence farming is practised in densely populated areas using heavy labour, irrigation and biochemical inputs.",
+   "answerPoints": [
+    "औजार व निवेश: प्रारंभिक कृषि में लकड़ी का हल/दाव व बिना खाद-सिंचाई; गहन कृषि में जैव-रासायनिक निवेशों व सिंचाई की अधिक मात्रा।",
+    "क्षेत्र व भूमि दबाव: प्रारंभिक कृषि विरल क्षेत्रों (झूम) में; गहन कृषि बिहार व प. बंगाल जैसे उच्च जनसंख्या दबाव वाले मैदानों में।"
+   ],
+   "answerPointsEn": [
+    "Tools & inputs: Primitive uses hoe/dao without modern inputs; Intensive uses high doses of biochemical inputs and irrigation.",
+    "Land pressure: Primitive occurs in forested hills (Jhumming); Intensive occurs in densely populated plains like Bihar and West Bengal."
+   ]
+  },
+  {
+   "id": "socialscience10-ch9-s3",
+   "year": "NCERT Exemplar",
+   "marks": 2,
+   "topicId": "socialscience10-9-t1",
+   "topicCode": "9.1",
+   "subTopicId": "socialscience10-9-t1-s3",
+   "question": "रोपण कृषि की दो प्रमुख विशेषताएँ उदाहरण सहित लिखिए।",
+   "questionEn": "Write two main features of plantation agriculture with examples.",
+   "answer": "रोपण कृषि एक वाणिज्यिक कृषि है जिसमें लंबे-चौड़े क्षेत्र में एकल फसल बोई जाती है। इसमें अत्यधिक पूँजी, प्रवासी श्रमिकों व उद्योग-बाजार नेटवर्क की आवश्यकता होती है (जैसे चाय, कॉफी, रबर, गन्ना, केला)।",
+   "answerEn": "Plantation agriculture is a type of commercial farming where a single crop is grown over a large area using capital-intensive inputs, migrant labourers and strong transport/industry links (e.g., tea, coffee, rubber, sugarcane, banana).",
+   "answerPoints": [
+    "लंबे-चौड़े क्षेत्र में एक ही फसल (Single crop) का उद्योग की भाँति उत्पादन, जिसमें सारा उत्पाद उद्योग में कच्चे माल के रूप में प्रयुक्त होता है।",
+    "प्रमुख उदाहरण: असम व उत्तर बंगाल में चाय, कर्नाटक में कॉफी तथा केरल में रबर।"
+   ],
+   "answerPointsEn": [
+    "Single crop grown on a large estate with capital-intensive inputs and migrant labour, serving as industrial raw material.",
+    "Examples: Tea in Assam/North Bengal, coffee in Karnataka and rubber in Kerala."
+   ]
+  },
+  {
+   "id": "socialscience10-ch9-s4",
+   "year": "Board Practice",
+   "marks": 2,
+   "topicId": "socialscience10-9-t2",
+   "topicCode": "9.2",
+   "subTopicId": "socialscience10-9-t2-s1",
+   "question": "कपास और जूट (सुनहरा रेशा) की खेती के लिए आवश्यक भौगोलिक दशाओं में दो अंतर लिखिए।",
+   "questionEn": "Write two differences in geographical conditions required for cotton and jute (golden fibre).",
+   "answer": "कपास दक्कन की शुष्क काली मिट्टी व हल्की वर्षा (210 पाला-रहित दिन) में उगती है, जबकि जूट बाढ़ के मैदानों की हर वर्ष नवीनीकृत होने वाली जलोढ़ मिट्टी व उच्च तापमान वाले आर्द्र प्रदेशों में उगता है।",
+   "answerEn": "Cotton grows in drier black soil with light rainfall (210 frost-free days), whereas jute requires well-drained fertile alluvial soils in floodplains renewed every year with high temperature.",
+   "answerPoints": [
+    "कपास: दक्कन की काली मिट्टी, उच्च तापमान, हल्की वर्षा व 210 पाला-रहित दिन (महाराष्ट्र, गुजरात)।",
+    "जूट: बाढ़ मैदान की नई जलोढ़ मिट्टी व उच्च तापमान (पश्चिम बंगाल, बिहार, असम)।"
+   ],
+   "answerPointsEn": [
+    "Cotton: Black cotton soil of Deccan, light rainfall and 210 frost-free days (Maharashtra, Gujarat).",
+    "Jute: Renewed floodplain alluvial soil and high temperature (West Bengal, Bihar, Assam)."
+   ]
+  },
+  {
+   "id": "socialscience10-ch9-s5",
+   "year": "Board Practice",
+   "marks": 2,
+   "topicId": "socialscience10-9-t1",
+   "topicCode": "9.1",
+   "subTopicId": "socialscience10-9-t1-s4",
+   "question": "‘ज़ायद’ शस्य ऋतु क्या है? इसकी चार प्रमुख फसलों के नाम लिखिए।",
+   "questionEn": "What is the \"Zaid\" cropping season? Name four major Zaid crops.",
+   "answer": "रबी और खरीफ फसल ऋतुओं के बीच ग्रीष्म ऋतु में बोई जाने वाली अल्पकालिक शस्य ऋतु को ज़ायद कहते हैं। इसकी प्रमुख फसलें तरबूज, खरबूजा, खीरा, सब्जियाँ और चारा फसलें हैं।",
+   "answerEn": "Zaid is the short cropping season during the summer months between the Rabi and Kharif seasons. Major crops include watermelon, muskmelon, cucumber, vegetables and fodder crops.",
+   "answerPoints": [
+    "अवधि: रबी की कटाई और खरीफ की बुआई के बीच ग्रीष्म काल (मार्च से जून)।",
+    "प्रमुख फसलें: तरबूज, खरबूजा, खीरा, हरी सब्जियाँ और चारा फसलें।"
+   ],
+   "answerPointsEn": [
+    "Season: Summer months between Rabi and Kharif seasons (March to June).",
+    "Crops: Watermelon, muskmelon, cucumber, vegetables and fodder crops."
+   ]
+  },
+  {
+   "id": "socialscience10-ch9-s6",
+   "year": "NCERT",
+   "marks": 2,
+   "topicId": "socialscience10-9-t2",
+   "topicCode": "9.2",
+   "subTopicId": "socialscience10-9-t2-s4",
+   "question": "‘भूदान-ग्रामदान’ आंदोलन को ‘रक्तहीन क्रांति’ क्यों कहा जाता है?",
+   "questionEn": "Why is the \"Bhoodan-Gramdan\" movement called a \"Blood-less Revolution\"?",
+   "answer": "विनोबा भावे द्वारा प्रारंभ भूदान-ग्रामदान आंदोलन में बिना किसी हिंसा, बल-प्रयोग या कानून के, जमींदारों व भूमिपतियों के हृदय परिवर्तन द्वारा स्वेच्छा से भूमिहीन किसानों को भूमि व गाँव दान किए गए, इसलिए इसे रक्तहीन क्रांति कहते हैं।",
+   "answerEn": "In the Bhoodan-Gramdan movement initiated by Vinoba Bhave, landlords voluntarily donated land and entire villages to landless farmers through persuasion without any violence or coercion, hence it is called the Blood-less Revolution.",
+   "answerPoints": [
+    "आंध्र प्रदेश के पोचमपल्ली गाँव में श्री रामचंद्र रेड्डी ने स्वेच्छा से 80 एकड़ भूमि दान से इसकी शुरुआत की।",
+    "बिना किसी संघर्ष या रक्तपात के भूमि-पुनर्वितरण होने के कारण इसे रक्तहीन क्रांति कहा गया।"
+   ],
+   "answerPointsEn": [
+    "Began in Pochampalli (Andhra Pradesh) when Shri Ram Chandra Reddy voluntarily donated 80 acres of land.",
+    "Achieved land redistribution peacefully through moral persuasion without violence, earning the name Blood-less Revolution."
+   ]
+  },
+  {
+   "id": "social10-ch09-s7",
+   "year": "NCERT Exemplar",
+   "marks": 2,
+   "question": "Short question 7",
+   "questionEn": "Short question 7 explanation",
+   "answerPoints": [
+    "Answer point 7",
+    "Answer point 8"
+   ],
+   "topicId": "social10-1-t1",
+   "topicCode": "1.1",
+   "subTopicId": "social10-1-t1-s1"
+  },
+  {
+   "id": "social10-ch09-s8",
+   "year": "NCERT Exemplar",
+   "marks": 2,
+   "question": "Short question 8",
+   "questionEn": "Short question 8 explanation",
+   "answerPoints": [
+    "Answer point 8",
+    "Answer point 9"
+   ],
+   "topicId": "social10-1-t1",
+   "topicCode": "1.1",
+   "subTopicId": "social10-1-t1-s1"
+  }
+ ],
+ "longQuestions": [
+  {
+   "id": "socialscience10-ch9-l1",
+   "year": "NCERT",
+   "marks": 5,
+   "topicId": "socialscience10-9-t2",
+   "topicCode": "9.2",
+   "subTopicId": "socialscience10-9-t2-s4",
+   "question": "भारतीय कृषि की उत्पादकता बढ़ाने के लिए सरकार द्वारा किए गए संस्थागत एवं प्रौद्योगिकीय सुधारों का संक्षेप में वर्णन कीजिए।",
+   "questionEn": "Suggest the initiative taken by the government to ensure the increase in agricultural production (institutional and technological reforms).",
+   "answer": "स्वतंत्रता के बाद भारतीय कृषि के आधुनिकीकरण हेतु भूमि सुधार (चकबंदी, जमींदारी उन्मूलन), हरित व श्वेत क्रांति, फसल बीमा, ग्रामीण बैंक व सहकारी ऋण, KCC, PAIS तथा न्यूनतम समर्थन मूल्य (MSP) जैसे संस्थागत व प्रौद्योगिकीय सुधार लागू किए गए।",
+   "answerEn": "After Independence, the government introduced land reforms (consolidation of holdings, abolition of zamindari), Green and White Revolutions, crop insurance, Grameen banks and cooperatives, KCC, PAIS, weather bulletins and Minimum Support Price (MSP) to raise agricultural productivity.",
+   "answerPoints": [
+    "प्रथम पंचवर्षीय योजना में भूमि सुधार: जोतों की चकबंदी, सहकारिता और जमींदारी प्रथा का उन्मूलन।",
+    "1960–70 के दशक में प्रौद्योगिकीय सुधार: पैकेज तकनीक पर आधारित \"हरित क्रांति\" (HYV बीज, उर्वरक, सिंचाई) तथा \"श्वेत क्रांति\" (ऑपरेशन फ्लड)।",
+    "1980–90 में व्यापक भूमि विकास कार्यक्रम: सूखा, बाढ़, चक्रवात, आग व बीमारी के लिए फसल बीमा।",
+    "सस्ते ऋण की व्यवस्था: किसानों को कम ब्याज दर पर ऋण उपलब्ध कराने हेतु ग्रामीण बैंक, सहकारी समितियाँ व बैंक।",
+    "किसान कल्याण कार्ड व बीमा: किसान क्रेडिट कार्ड (KCC) तथा व्यक्तिगत दुर्घटना बीमा योजना (PAIS)।",
+    "सूचना व मूल्य गारंटी: आकाशवाणी-दूरदर्शन पर मौसम व कृषि कार्यक्रम तथा बिचौलियों से सुरक्षा हेतु न्यूनतम समर्थन मूल्य (MSP)।"
+   ],
+   "answerPointsEn": [
+    "First Five Year Plan land reforms: Consolidation of holdings, cooperation and abolition of zamindari.",
+    "1960s–70s technological reforms: Green Revolution (HYV seeds, irrigation) and White Revolution (Operation Flood).",
+    "1980s–90s comprehensive land development: Crop insurance against drought, flood, cyclone, fire and disease.",
+    "Institutional credit: Grameen banks, cooperative societies and commercial banks providing loans at lower interest rates.",
+    "Farmer schemes: Kisan Credit Card (KCC) and Personal Accident Insurance Scheme (PAIS).",
+    "Information & price support: Weather bulletins/farm programmes on radio-TV and Minimum Support Price (MSP) to stop middlemen exploitation."
+   ]
+  },
+  {
+   "id": "socialscience10-ch9-l2",
+   "year": "NCERT",
+   "marks": 5,
+   "topicId": "socialscience10-9-t1",
+   "topicCode": "9.1",
+   "subTopicId": "socialscience10-9-t1-s4",
+   "question": "भारत की तीन प्रमुख शस्य ऋतुओं (रबी, खरीफ और ज़ायद) की तुलना बुआई-कटाई अवधि, जलवायु, प्रमुख फसलों और उत्पादक राज्यों के आधार पर कीजिए।",
+   "questionEn": "Compare the three cropping seasons of India (Rabi, Kharif and Zaid) on the basis of sowing-harvesting period, climate, major crops and producing states.",
+   "answer": "भारत में तीन शस्य ऋतुएँ हैं: रबी (शीत बुआई, अप्रैल-जून कटाई; गेहूँ, चना, सरसों), खरीफ (मानसून बुआई, सितंबर-अक्टूबर कटाई; चावल, मक्का, कपास, जूट) तथा ज़ायद (मार्च-जून ग्रीष्म; तरबूज, खरबूजा, खीरा, सब्जियाँ)।",
+   "answerEn": "India has three cropping seasons: Rabi (winter sowing, April–June harvest; wheat, gram, mustard), Kharif (monsoon sowing, Sep–Oct harvest; rice, maize, cotton, jute) and Zaid (March–June summer; watermelon, muskmelon, cucumber, vegetables).",
+   "answerPoints": [
+    "रबी ऋतु: अक्टूबर-दिसंबर में बुआई और अप्रैल-जून में कटाई; शीत ऋतु व पश्चिमी विक्षोभ वर्षा सहायक।",
+    "रबी फसलें व राज्य: गेहूँ, जौ, मटर, चना, सरसों; पंजाब, हरियाणा, उत्तर प्रदेश, बिहार, मध्य प्रदेश व राजस्थान।",
+    "खरीफ ऋतु: मानसून आगमन (जून-जुलाई) पर बुआई और सितंबर-अक्टूबर में कटाई; उच्च तापमान व अधिक वर्षा।",
+    "खरीफ फसलें व राज्य: चावल, मक्का, ज्वार, बाजरा, अरहर, कपास, जूट; असम, प. बंगाल, बिहार, ओडिशा, महाराष्ट्र (प. बंगाल-असम में ऑस, अमन, बोरो)।",
+    "ज़ायद ऋतु: रबी व खरीफ के बीच ग्रीष्म ऋतु (मार्च-जून) की अल्पकालिक फसलें।",
+    "ज़ायद फसलें: तरबूज, खरबूजा, खीरा, सब्जियाँ और चारा फसलें।"
+   ],
+   "answerPointsEn": [
+    "Rabi season: Sown Oct–Dec and harvested Apr–Jun; cool winter climate and western temperate cyclone rains help.",
+    "Rabi crops & states: Wheat, barley, peas, gram, mustard; Punjab, Haryana, UP, Bihar, MP, Rajasthan.",
+    "Kharif season: Sown with onset of monsoon and harvested Sep–Oct; high temperature and abundant moisture.",
+    "Kharif crops & states: Paddy, maize, jowar, bajra, arhar, cotton, jute; Assam, WB, Bihar, Odisha (Aus, Aman, Boro paddy in WB/Assam/Odisha).",
+    "Zaid season: Short summer season between Rabi and Kharif (March–June).",
+    "Zaid crops: Watermelon, muskmelon, cucumber, vegetables and fodder crops."
+   ]
+  },
+  {
+   "id": "socialscience10-ch9-l3",
+   "year": "NCERT Exemplar",
+   "marks": 5,
+   "topicId": "socialscience10-9-t2",
+   "topicCode": "9.2",
+   "subTopicId": "socialscience10-9-t2-s3",
+   "question": "भारत की चार प्रमुख फसलों—चावल, गेहूँ, चाय और कपास—की खेती के लिए आवश्यक तापमान, वर्षा, मृदा एवं प्रमुख उत्पादक राज्यों का तुलनात्मक विवरण दीजिए।",
+   "questionEn": "Give a comparative account of temperature, rainfall, soil and major producing states for four major crops of India: Rice, Wheat, Tea and Cotton.",
+   "answer": "भारत में विविध जलवायु के अनुसार चावल (>25°C, >100 सेमी), गेहूँ (शीत काल, 50–75 सेमी), चाय (ढलवाँ ह्यूमस मृदा, नम पाला-रहित मौसम) और कपास (काली मृदा, 210 पाला-रहित दिन) प्रमुख क्षेत्रों में उगाई जाती हैं।",
+   "answerEn": "Across India's diverse climates, Rice (>25°C, >100 cm rain), Wheat (cool season, 50–75 cm rain), Tea (sloping humus-rich soil, moist frost-free climate) and Cotton (black soil, 210 frost-free days) thrive in distinct belts.",
+   "answerPoints": [
+    "चावल (खरीफ): >25°C तापमान, >100 सेमी वर्षा, उपजाऊ जलोढ़ व डेल्टा मिट्टी; प. बंगाल, बिहार, यूपी, असम, ओडिशा, पंजाब।",
+    "गेहूँ (रबी): शीतल बुआई व पकने पर खिली धूप, 50–75 सेमी वर्षा, दोमट/काली मृदा; पंजाब, हरियाणा, यूपी, बिहार, मध्य प्रदेश।",
+    "चाय (रोपण पेय): उष्ण-उपोष्ण कोष्ण व पाला-रहित जलवायु, वर्ष भर बौछारें, जल-निकास युक्त ढलवाँ ह्यूमस मिट्टी; असम, दार्जिलिंग, तमिलनाडु।",
+    "कपास (रेशेदार): उच्च तापमान, हल्की वर्षा/सिंचाई, 210 पाला-रहित दिन व खिली धूप, दक्कन की काली मृदा; महाराष्ट्र, गुजरात, मध्य प्रदेश।",
+    "निष्कर्ष: भारत में मानसूनी विविधता खाद्यान्न तथा औद्योगिक कच्चे माल दोनों की आत्मनिर्भरता संभव बनाती है।"
+   ],
+   "answerPointsEn": [
+    "Rice (Kharif): >25°C temp, >100 cm rainfall, fertile alluvial/deltaic soil; WB, Bihar, UP, Assam, Odisha, Punjab.",
+    "Wheat (Rabi): Cool growing season, bright sunshine at ripening, 50–75 cm rain; Punjab, Haryana, UP, Bihar, MP.",
+    "Tea (Plantation beverage): Warm moist frost-free climate, frequent showers, deep humus-rich well-drained slopes; Assam, Darjeeling, Tamil Nadu.",
+    "Cotton (Fibre): High temperature, light rainfall, 210 frost-free days, Deccan black cotton soil; Maharashtra, Gujarat, MP.",
+    "Conclusion: India's agro-climatic diversity supports both staple food production and industrial raw-material crops."
+   ]
+  },
+  {
+   "id": "socialscience10-ch9-l4",
+   "year": "Board Practice",
+   "marks": 5,
+   "topicId": "socialscience10-9-t1",
+   "topicCode": "9.1",
+   "subTopicId": "socialscience10-9-t1-s1",
+   "question": "भारत में प्रचलित कृषि के विभिन्न प्रकारों (प्रारंभिक जीविका, गहन जीविका, वाणिज्यिक तथा रोपण कृषि) की विशेषताओं का वर्णन कीजिए।",
+   "questionEn": "Describe the main characteristics of the major types of farming practised in India: Primitive Subsistence, Intensive Subsistence, Commercial and Plantation.",
+   "answer": "भारत में कृषि प्रणालियाँ पारंपरिक जीवन-निर्वाह से लेकर आधुनिक पूँजी-प्रधान रोपण खेती तक फैली हैं—प्रारंभिक जीविका (झूम), गहन जीविका (उच्च जनसंख्या दबाव वाले क्षेत्रों में), वाणिज्यिक (HYV व उर्वरक) और रोपण कृषि (एकल व्यावसायिक फसल)।",
+   "answerEn": "Farming in India spans from traditional subsistence to modern commercial estates: Primitive Subsistence (Jhumming), Intensive Subsistence (high population pressure areas), Commercial (HYV and chemical inputs) and Plantation agriculture (single commercial crop on large estates).",
+   "answerPoints": [
+    "प्रारंभिक जीविका कृषि: छोटे टुकड़ों पर आदिम औजारों (हल, दाव, छड़ी) से; मानसून व प्राकृतिक उर्वरता पर निर्भर (असम में झूम, MP में बेवर)।",
+    "कर्तन-दहन विशेषता: उर्वरता कम होने पर किसान जमीन छोड़कर नया टुकड़ा साफ कर लेते हैं; उत्पादकता कम रहती है।",
+    "गहन जीविका कृषि: भूमि पर अधिक जनसंख्या दबाव वाले क्षेत्रों (बिहार, यूपी, प. बंगाल) में अधिक श्रम, सिंचाई व जैव-रासायनिक निवेश।",
+    "वाणिज्यिक कृषि: बाजार बिक्री हेतु HYV बीज, रासायनिक उर्वरक व कीटनाशकों का उच्च उपयोग (जैसे पंजाब-हरियाणा में चावल)।",
+    "रोपण कृषि: बड़े भू-भाग पर एकल फसल (चाय, कॉफी, रबर, गन्ना, केला) अधिक पूँजी व प्रवासी श्रमिकों द्वारा; परिवहन व उद्योग से सीधा जुड़ाव।"
+   ],
+   "answerPointsEn": [
+    "Primitive subsistence farming: Small patches using primitive tools (hoe, dao, digging sticks); depends on monsoon and natural fertility (Jhumming in NE, Bewar in MP).",
+    "Slash-and-burn cycle: Farmers shift to a fresh patch once soil fertility declines; productivity remains low.",
+    "Intensive subsistence farming: High population pressure areas (Bihar, UP, WB); heavy labour, irrigation and biochemical inputs on small holdings.",
+    "Commercial farming: Market-oriented farming with HYV seeds, chemical fertilisers and pesticides (e.g., rice in Punjab/Haryana).",
+    "Plantation agriculture: Single crop on a large area (tea, coffee, rubber, sugarcane, banana) with high capital, migrant labour and transport-industry links."
+   ]
+  },
+  {
+   "id": "social10-ch1-l5",
+   "year": "NCERT Exemplar",
+   "marks": 5,
+   "question": "Long question 5",
+   "questionEn": "Long question 5 explanation",
+   "answerPoints": [
+    "Essay point 5",
+    "Essay point 6",
+    "Essay point 7"
+   ],
+   "topicId": "social10-1-t1",
+   "topicCode": "1.1",
+   "subTopicId": "social10-1-t1-s2"
+  }
+ ],
+ "fullNotesHtml": "<h2>कृषि (Agriculture)</h2><p>भारत एक कृषि-प्रधान देश है, जिसकी लगभग दो-तिहाई जनसंख्या कृषि कार्यों में संलग्न है। कृषि एक प्राथमिक क्रिया है जो हमारे लिए अधिकांश खाद्यान्न उत्पन्न करने के साथ-साथ विभिन्न उद्योगों (जैसे सूती वस्त्र, चीनी, जूट और चाय उद्योग) के लिए कच्चा माल भी उपलब्ध कराती है। भारत की भौतिक विविधता और विभिन्न संस्कृतियों के कारण देश में जीवन-निर्वाह से लेकर आधुनिक वाणिज्यिक कृषि तक अनेक कृषि प्रणालियाँ प्रचलित हैं।</p><p>बिहार सहित पूरे भारत में बोर्ड परीक्षाओं में इस अध्याय का महत्व बहुत अधिक है। विद्यार्थियों को रबी, खरीफ और ज़ायद फसलों के अंतर, झूम (कर्तन-दहन) कृषि के क्षेत्रीय नाम, चावल-गेहूँ-चाय-कपास-जूट के लिए आवश्यक तापमान व वर्षा की दशाएँ, तथा स्वतंत्रता के बाद किए गए भूमि व प्रौद्योगिकीय सुधारों (चकबंदी, हरित क्रांति, किसान क्रेडिट कार्ड, फसल बीमा, न्यूनतम समर्थन मूल्य) पर सटीक पकड़ रखनी चाहिए।</p><h3>1. कृषि के प्रकार (जीविका, गहन और वाणिज्यिक/रोपण कृषि)</h3><p>भौतिक पर्यावरण, प्रौद्योगिकी और सामाजिक-सांस्कृतिक रीति-रिवाजों के आधार पर भारत में खेती के तीन प्रमुख प्रकार पाए जाते हैं: प्रारंभिक जीविका निर्वाह कृषि, गहन जीविका कृषि और वाणिज्यिक कृषि। प्रारंभिक जीविका कृषि भूमि के छोटे टुकड़ों पर आदिम औजारों (लकड़ी के हल, दाव, खुदाई की छड़ी) और परिवार/समुदाय श्रम की मदद से मानसून व प्राकृतिक उर्वरता पर निर्भर होकर की जाती है। इसे &quot;कर्तन-दहन प्रणाली&quot; (Slash and Burn) कहते हैं—जब एक टुकड़े की उर्वरता घटती है, तो किसान दूसरा टुकड़ा साफ कर खेती करते हैं।</p><p>भारत के पूर्वोत्तर राज्यों (असम, मेघालय, मिज़ोरम, नागालैंड) में इसे &quot;झूम&quot; (Jhumming) कहा जाता है; मध्य प्रदेश में &quot;बेवर/दहिया&quot;, आंध्र प्रदेश में &quot;पोडू/पेंडा&quot;, ओडिशा में &quot;पामाडाबी/कोमान&quot;, और राजस्थान में &quot;वालरे/वाल्टरे&quot; कहते हैं (विश्व में मेक्सिको में मिल्पा, ब्राज़ील में रोका)। इसके विपरीत गहन जीविका कृषि उन क्षेत्रों में होती है जहाँ भूमि पर जनसंख्या का दबाव अधिक है (जैसे बिहार, पश्चिम बंगाल, पूर्वी यूपी)—इसमें अधिक उत्पादन के लिए जैव-रासायनिक निवेशों व सिंचाई का अधिक उपयोग होता है। वाणिज्यिक कृषि का मुख्य उद्देश्य बाजार में बिक्री हेतु अधिक पैदावार लेना है, जिसमें HYV बीज, रासायनिक उर्वरक व कीटनाशकों का प्रयोग होता है।</p><ul><li>प्रारंभिक जीविका (कर्तन-दहन/झूम): प्रकृति व मानसून पर निर्भर, बिना खाद-सिंचाई, उत्पादकता कम।</li><li>गहन जीविका कृषि: भू-स्वामित्व के विभाजन से छोटे खेत, पर श्रम-गहन व सिंचाई/उर्वरक से अधिकतम उत्पादन का प्रयास।</li><li>वाणिज्यिक कृषि: राज्यों के अनुसार बदलती है—हरियाणा व पंजाब में चावल वाणिज्यिक फसल है, परंतु ओडिशा में जीविका फसल।</li><li>रोपण कृषि (Plantation): यह वाणिज्यिक कृषि का ही प्रकार है जिसमें लंबे-चौड़े क्षेत्र में एकल फसल बोई जाती है; अधिक पूँजी व प्रवासी श्रमिकों की आवश्यकता (चाय, कॉफी, रबर, गन्ना, केला)।</li></ul><h3>2. भारत की तीन शस्य ऋतुएँ: रबी, खरीफ और ज़ायद</h3><p>भारत की विविध जलवायु के अनुरूप यहाँ तीन शस्य (फसल) ऋतुएँ हैं—रबी, खरीफ और ज़ायद। रबी फसलों को शीत ऋतु में अक्टूबर से दिसंबर के मध्य बोया जाता है और ग्रीष्म ऋतु में अप्रैल से जून के मध्य काटा जाता है। गेहूँ, जौ, मटर, चना और सरसों मुख्य रबी फसलें हैं। पंजाब, हरियाणा, हिमाचल प्रदेश, जम्मू-कश्मीर, उत्तराखंड और उत्तर प्रदेश रबी उत्पादन में अग्रणी हैं, और शीत ऋतु में पश्चिमी विक्षोभों से होने वाली वर्षा तथा हरित क्रांति की सफलता ने रबी उत्पादन में निर्णायक भूमिका निभाई है।</p><p>खरीफ फसलें देश के विभिन्न क्षेत्रों में मानसून के आगमन (जून-जुलाई) के साथ बोई जाती हैं और सितंबर-अक्टूबर में काटी जाती हैं। चावल, मक्का, ज्वार, बाजरा, तूर (अरहर), मूँग, उड़द, कपास, जूट, मूँगफली और सोयाबीन प्रमुख खरीफ फसलें हैं। असम, पश्चिम बंगाल, ओडिशा के तटीय क्षेत्र, बिहार, उत्तर प्रदेश, आंध्र प्रदेश व केरल प्रमुख चावल उत्पादक हैं—असम, पश्चिम बंगाल व ओडिशा में एक वर्ष में धान की तीन फसलें &quot;ऑस&quot;, &quot;अमन&quot; और &quot;बोरो&quot; उगाई जाती हैं। रबी और खरीफ के बीच ग्रीष्म ऋतु में बोई जाने वाली फसलों को &quot;ज़ायद&quot; कहते हैं (तरबूज, खरबूजा, खीरा, सब्जियाँ, चारा फसलें)।</p><ul><li>रबी (अक्टूबर-दिसंबर बुआई → अप्रैल-जून कटाई): गेहूँ, जौ, मटर, चना, सरसों; पश्चिमी विक्षोभ वर्षा सहायक।</li><li>खरीफ (मानसून बुआई → सितंबर-अक्टूबर कटाई): चावल, मक्का, ज्वार, बाजरा, अरहर, कपास, जूट, सोयाबीन।</li><li>ज़ायद (मार्च-जून): तरबूज, खरबूजा, खीरा, सब्जियाँ व चारा फसलें (गन्ने को तैयार होने में लगभग पूरा एक वर्ष लगता है)।</li><li>धान की तीन फसलें (असम, प. बंगाल, ओडिशा): ऑस (Aus), अमन (Aman) और बोरो (Boro)।</li></ul><h3>3. प्रमुख खाद्यान्न फसलें: चावल, गेहूँ, मोटे अनाज (Millets) और दालें</h3><p>चावल भारत में अधिकांश लोगों का मुख्य खाद्यान्न है और चीन के बाद भारत विश्व का दूसरा सबसे बड़ा चावल उत्पादक देश है। यह एक खरीफ फसल है जिसे उगाने के लिए उच्च तापमान (25°C से ऊपर) और अधिक आर्द्रता (100 सेमी से अधिक वार्षिक वर्षा) की आवश्यकता होती है; कम वर्षा क्षेत्रों में सिंचाई से उगाया जाता है। गेहूँ भारत की दूसरी सबसे महत्वपूर्ण खाद्यान्न फसल है—इस रबी फसल को उगाने के लिए शीत ऋतु और पकने के समय खिली धूप के साथ 50 से 75 सेमी वार्षिक वर्षा की आवश्यकता होती है। उत्तर-पश्चिम का गंगा-सतलुज मैदान और दक्कन का काली मिट्टी क्षेत्र भारत के दो प्रमुख गेहूँ उत्पादक क्षेत्र हैं।</p><p>ज्वार, बाजरा और रागी भारत में उगाए जाने वाले प्रमुख मोटे अनाज हैं। यद्यपि इन्हें मोटा अनाज कहा जाता है, परंतु इनमें पोषक तत्वों की मात्रा बहुत अधिक होती है—जैसे रागी में लोहा, कैल्सियम, सूक्ष्म पोषक और भूसी प्रचुर मात्रा में होती है। ज्वार क्षेत्रफल व उत्पादन में तीसरी महत्वपूर्ण खाद्यान्न फसल है जो वर्षा-निर्भर क्षेत्रों (महाराष्ट्र, कर्नाटक, आंध्र प्रदेश) में उगाई जाती है; बाजरा बलुआ व उथली काली मिट्टी (राजस्थान, यूपी, महाराष्ट्र) में अच्छा उगता है। भारत विश्व में दालों का सबसे बड़ा उत्पादक तथा उपभोक्ता दोनों है—तूर (अरहर), उड़द, मूँग, मसूर, मटर और चना प्रमुख दालें हैं जो शाकाहारी भोजन में प्रोटीन का मुख्य स्रोत हैं।</p><ul><li>चावल (खरीफ): &gt;25°C तापमान, &gt;100 सेमी वर्षा; बिहार, प. बंगाल, असम, ओडिशा, यूपी व पंजाब-हरियाणा में सिंचाई से।</li><li>गेहूँ (रबी): बुआई के समय शीतल जलवायु, पकने पर खिली धूप, 50–75 सेमी वर्षा; पंजाब, हरियाणा, यूपी, बिहार, मध्य प्रदेश, राजस्थान।</li><li>मोटे अनाज (Millets): ज्वार (महाराष्ट्र शीर्ष), बाजरा (राजस्थान शीर्ष), रागी (कर्नाटक शीर्ष—लोहा व कैल्सियम युक्त)।</li><li>मक्का (खरीफ, पर बिहार में रबी में भी): 21°C–27°C तापमान, पुरानी जलोढ़ मृदा; चारा व खाद्यान्न दोनों में प्रयुक्त।</li><li>दालें: फलीदार फसलें (अरहर को छोड़कर) वायु से नाइट्रोजन लेकर भूमि की उर्वरता बनाए रखती हैं, इसलिए इन्हें अन्य फसलों के साथ आवर्तन में बोया जाता है।</li></ul><h3>4. अखाद्य, पेय और रेशेदार फसलें (गन्ना, चाय, कॉफी, रबर, कपास, जूट)</h3><p>गन्ना एक उष्ण और उपोष्ण कटिबंधीय फसल है जिसे 21°C से 27°C तापमान तथा 75 से 100 सेमी वार्षिक वर्षा की आवश्यकता होती है; ब्राज़ील के बाद भारत गन्ने का दूसरा सबसे बड़ा उत्पादक है (यूपी, महाराष्ट्र, कर्नाटक, तमिलनाडु, बिहार)। चाय रोपण कृषि का प्रमुख उदाहरण है जिसे उष्ण व उपोष्ण कटिबंधीय जलवायु, ह्यूमस व जीवांश युक्त गहरी मिट्टी तथा सुगम जल निकास वाले ढलवाँ क्षेत्रों में उगाया जाता है। इसके लिए वर्ष भर कोष्ण, नम व पाला-रहित जलवायु और सस्ते कुशल श्रम की आवश्यकता होती है (असम, दार्जिलिंग, जलपाईगुड़ी, तमिलनाडु, केरल)। भारतीय कॉफी अपनी गुणवत्ता के लिए विश्व विख्यात है—भारत में यमन से लाई गई &quot;अरेबिका&quot; किस्म की कॉफी पैदा की जाती है (प्रारंभ बाबा बूदन पहाड़ियों से, आज नीलगिरी—कर्नाटक, केरल, तमिलनाडु)।</p><p>रबर भूमध्यरेखीय क्षेत्र की फसल है जिसे नम व आर्द्र जलवायु, 200 सेमी से अधिक वर्षा और 25°C से अधिक तापमान चाहिए (केरल, तमिलनाडु, कर्नाटक, अंडमान-निकोबार)। भारत की चार प्रमुख रेशेदार फसलें कपास, जूट, सन और प्राकृतिक रेशम हैं। कपास (खरीफ, पकने में 6–8 महीने) दक्कन पठार की शुष्क काली मिट्टी, उच्च तापमान, हल्की वर्षा व 210 पाला-रहित दिन और खिली धूप में उगती है। जूट को &quot;सुनहरा रेशा&quot; (Golden Fibre) कहा जाता है—यह बाढ़ के मैदानों की हर वर्ष नवीनीकृत जलोढ़ मिट्टी में उच्च तापमान के साथ उगता है (पश्चिम बंगाल, बिहार, असम, ओडिशा, मेघालय)।</p><ul><li>गन्ना: 21°C–27°C, 75–100 सेमी वर्षा; भारत ब्राज़ील के बाद विश्व में द्वितीय; बिहार सहित उत्तरी मैदान व महाराष्ट्र प्रमुख उत्पादक।</li><li>चाय: रोपण फसल, सुगम जल निकास वाले ढलवाँ क्षेत्र, पाला-रहित नम जलवायु, श्रम-प्रधान उद्योग (असम, दार्जिलिंग)।</li><li>कॉफी: विश्व प्रसिद्ध &quot;अरेबिका&quot; किस्म; शुरुआत बाबा बूदन पहाड़ियों से (कर्नाटक अग्रणी उत्पादक)।</li><li>कपास: काली मिट्टी, उच्च तापमान, 210 पाला-रहित दिन व खिली धूप; महाराष्ट्र, गुजरात, मध्य प्रदेश अग्रणी।</li><li>जूट (सुनहरा रेशा): बाढ़ मैदान की नई जलोढ़ मिट्टी व उच्च तापमान; पश्चिम बंगाल, बिहार, असम; बोरे, चटाई, रस्सी, गलीचे बनाने में प्रयोग।</li></ul><h3>5. प्रौद्योगिकीय और संस्थागत सुधार तथा भूदान-ग्रामदान आंदोलन</h3><p>भारत में हजारों वर्षों से कृषि हो रही है, किंतु तकनीकी और संस्थागत परिवर्तन के अभाव में लगातार भूमि उपयोग से कृषि विकास अवरुद्ध रहा। स्वतंत्रता के बाद प्रथम पंचवर्षीय योजना से ही &quot;भूमि सुधार&quot; मुख्य लक्ष्य रहा—जिसमें जोतों की चकबंदी (Consolidation of holdings), सहकारिता तथा जमींदारी प्रथा का उन्मूलन प्रमुख थे। 1960 और 1970 के दशकों में पैकेज तकनीक पर आधारित &quot;हरित क्रांति&quot; (गेहूँ-चावल उत्पादन में भारी वृद्धि) और &quot;श्वेत क्रांति&quot; (ऑपरेशन फ्लड — दुग्ध उत्पादन) लागू की गईं, किंतु इनका लाभ कुछ चुनिंदा क्षेत्रों (पंजाब, हरियाणा, पश्चिमी यूपी) तक सीमित रहा।</p><p>1980 और 1990 के दशकों में व्यापक भूमि विकास कार्यक्रम शुरू किया गया जो संस्थागत व तकनीकी सुधारों पर आधारित था। इसके तहत सूखा, बाढ़, चक्रवात, आग व बीमारी के लिए फसल बीमा का प्रावधान, किसानों को कम ब्याज दर पर ऋण देने के लिए ग्रामीण बैंक, सहकारी समितियाँ व बैंक स्थापित किए गए। सरकार ने किसान क्रेडिट कार्ड (KCC), व्यक्तिगत दुर्घटना बीमा योजना (PAIS), आकाशवाणी-दूरदर्शन पर मौसम बुलेटिन व कृषि कार्यक्रम तथा बिचौलियों के शोषण से बचाने हेतु फसलों के न्यूनतम समर्थन मूल्य (MSP) की घोषणा की। इसके अतिरिक्त महात्मा गांधी के आध्यात्मिक उत्तराधिकारी विनोबा भावे ने आंध्र प्रदेश के पोचमपल्ली गाँव में श्री रामचंद्र रेड्डी द्वारा 80 एकड़ भूमि दान से &quot;भूदान-ग्रामदान&quot; आंदोलन प्रारंभ किया, जिसे &quot;रक्तहीन क्रांति&quot; कहा जाता है।</p><ul><li>प्रथम चरण के सुधार: जमींदारी उन्मूलन, जोतों की चकबंदी, सहकारिता का विकास।</li><li>हरित क्रांति (1960s–70s) व श्वेत क्रांति (ऑपरेशन फ्लड): खाद्यान्न व दुग्ध उत्पादन में क्रांतिकारी वृद्धि।</li><li>वित्तीय व सुरक्षा योजनाएँ: किसान क्रेडिट कार्ड (KCC), व्यक्तिगत दुर्घटना बीमा योजना (PAIS), फसल बीमा, ग्रामीण बैंक।</li><li>मूल्य संरक्षण: न्यूनतम समर्थन मूल्य (MSP) व लाभकारी खरीद मूल्य द्वारा किसानों को शोषण से सुरक्षा।</li><li>भूदान-ग्रामदान (रक्तहीन क्रांति): विनोबा भावे द्वारा पोचमपल्ली (आंध्र प्रदेश/तेलंगाना) से आरंभ।</li></ul><h3>भारत की तीन शस्य ऋतुएँ एवं प्रमुख फसलों की भौगोलिक दशाएँ</h3><table><thead><tr><th>शस्य ऋतु / फसल</th><th>बुआई व कटाई अवधि</th><th>प्रमुख फसलें / तापमान-वर्षा</th><th>प्रमुख उत्पादक राज्य</th></tr></thead><tbody><tr><td>रबी ऋतु</td><td>बुआई: अक्टू–दिस; कटाई: अप्रै–जून</td><td>गेहूँ, जौ, मटर, चना, सरसों (शीत ऋतु)</td><td>पंजाब, हरियाणा, यूपी, बिहार, राजस्थान</td></tr><tr><td>खरीफ ऋतु</td><td>बुआई: मानसून; कटाई: सित–अक्टू</td><td>चावल, मक्का, ज्वार, बाजरा, कपास, जूट</td><td>असम, प. बंगाल, बिहार, ओडिशा, महाराष्ट्र</td></tr><tr><td>ज़ायद ऋतु</td><td>ग्रीष्म ऋतु (मार्च से जून)</td><td>तरबूज, खरबूजा, खीरा, सब्जियाँ, चारा</td><td>उत्तरी व मैदानी भारत के सिंचित क्षेत्र</td></tr><tr><td>चावल (खरीफ)</td><td>मानसून काल</td><td>&gt;25°C तापमान, &gt;100 सेमी वर्षा</td><td>प. बंगाल, यूपी, बिहार, पंजाब, असम, ओडिशा</td></tr><tr><td>गेहूँ (रबी)</td><td>शीत काल में बुआई</td><td>50–75 सेमी वर्षा, पकने पर खिली धूप</td><td>पंजाब, हरियाणा, यूपी, मध्य प्रदेश, बिहार</td></tr><tr><td>कपास व जूट</td><td>खरीफ अवधि</td><td>कपास: काली मृदा व 210 पाला-रहित दिन; जूट: जलोढ़ बाढ़ मैदान</td><td>कपास: महाराष्ट्र-गुजरात; जूट: प. बंगाल-बिहार</td></tr></tbody></table><h3>केस-अध्ययन और एनसीईआरटी विश्लेषण</h3><h4>केस-1: एक ही फसल, अलग भूमिका — पंजाब में चावल बनाम ओडिशा में चावल</h4><p>वाणिज्यिक कृषि में वाणिज्यीकरण का स्तर विभिन्न प्रदेशों में अलग-अलग होता है। उदाहरण के लिए हरियाणा और पंजाब में चावल एक प्रमुख वाणिज्यिक फसल है जिसे किसान मुख्य रूप से बाजार में बेचने के लिए सिंचाई, HYV बीजों व रासायनिक उर्वरकों से उगाते हैं; परंतु ओडिशा में यही चावल मुख्यतः एक जीविका फसल है जिसका अधिकांश उपयोग किसान परिवार के भरण-पोषण के लिए करता है।</p><h4>केस-2: पोचमपल्ली और ‘रक्तहीन क्रांति’ (भूदान-ग्रामदान)</h4><p>महात्मा गांधी के आध्यात्मिक उत्तराधिकारी विनोबा भावे जब आंध्र प्रदेश के पोचमपल्ली गाँव में भूमिहीन गरीब किसानों की समस्या सुन रहे थे, तब श्री रामचंद्र रेड्डी ने 80 भूमिहीन ग्रामीणों को बाँटने के लिए 80 एकड़ भूमि दान में दे दी—इसे &quot;भूदान&quot; कहा गया। बाद में अनेक जमींदारों ने पूरे-के-पूरे गाँव दान में देने की पेशकश की जिसे &quot;ग्रामदान&quot; कहा गया। बिना किसी हिंसा के भूमि सुधार के इस प्रयास को &quot;रक्तहीन क्रांति&quot; कहा जाता है।</p><h3>हल किए गए बोर्ड परीक्षा प्रश्न (2 अंक एवं 5 अंक)</h3><h4>प्रश्न 1 (2 अंक): एक पेय फसल का नाम बताइए तथा उसको उगाने के लिए अनुकूल भौगोलिक परिस्थितियों का विवरण दें।</h4><p>चाय भारत की एक प्रमुख पेय और रोपण फसल है, जिसके लिए निम्नलिखित भौगोलिक दशाएँ आवश्यक हैं:</p><ul><li>जलवायु: उष्ण और उपोष्ण कटिबंधीय जलवायु; वर्ष भर कोष्ण, नम और पाला-रहित मौसम तथा समान रूप से वितरित वर्षा।</li><li>मृदा व भूमि: ह्यूमस और जीवांश युक्त गहरी व उपजाऊ मिट्टी तथा सुगम जल निकास वाले ढलवाँ क्षेत्र (जैसे असम व दार्जिलिंग)।</li></ul><h4>प्रश्न 2 (2 अंक): रबी और खरीफ फसलों में दो मुख्य अंतर उदाहरण सहित स्पष्ट कीजिए।</h4><p>बुआई-कटाई के समय और जलवायु आवश्यकता के आधार पर रबी और खरीफ में प्रमुख अंतर हैं:</p><ul><li>समय: रबी फसलें शीत ऋतु (अक्टूबर-दिसंबर) में बोई और अप्रैल-जून में काटी जाती हैं; खरीफ मानसून (जून-जुलाई) में बोई और सितंबर-अक्टूबर में काटी जाती हैं।</li><li>उदाहरण: रबी—गेहूँ, चना, सरसों, मटर; खरीफ—चावल, मक्का, ज्वार, बाजरा, कपास, जूट।</li></ul><h4>प्रश्न 3 (5 अंक): कृषि उत्पादन में वृद्धि सुनिश्चित करने के लिए सरकार द्वारा किए गए संस्थागत व प्रौद्योगिकीय सुधारों को समझाइए।</h4><p>भारतीय किसानों की स्थिति सुधारने और उत्पादन बढ़ाने के लिए स्वतंत्रता के बाद कई संस्थागत और तकनीकी सुधार लागू किए गए:</p><ul><li>भूमि सुधार (प्रथम पंचवर्षीय योजना): जमींदारी उन्मूलन, जोतों की चकबंदी और सहकारिता को प्राथमिकता।</li><li>हरित व श्वेत क्रांति (1960–70): HYV बीज, सिंचाई व उर्वरकों से खाद्यान्न तथा ऑपरेशन फ्लड से दुग्ध उत्पादन में क्रांति।</li><li>फसल बीमा व ग्रामीण ऋण (1980–90): सूखा-बाढ़-चक्रवात से सुरक्षा हेतु फसल बीमा तथा कम ब्याज ऋण हेतु ग्रामीण बैंक व सहकारी समितियाँ।</li><li>KCC व PAIS योजनाएँ: किसान क्रेडिट कार्ड (KCC) और व्यक्तिगत दुर्घटना बीमा योजना (PAIS) की शुरुआत।</li><li>सूचना व मूल्य संरक्षण: आकाशवाणी-दूरदर्शन पर मौसम बुलेटिन तथा बिचौलियों से बचाव हेतु न्यूनतम समर्थन मूल्य (MSP) की घोषणा।</li></ul><h3>प्रमुख शब्दावली एवं परीक्षा-पयोगी तथ्य</h3><ul><li><strong>कर्तन-दहन प्रणाली (झूम कृषि):</strong> जमीन का टुकड़ा साफ कर फसल उगाना और उर्वरता घटने पर नए टुकड़े पर स्थानांतरित हो जाना।</li><li><strong>रोपण कृषि (Plantation):</strong> एकल फसल को बड़े क्षेत्र में पूँजी व प्रवासी श्रम की मदद से उद्योग की भाँति उगाना (चाय, कॉफी, रबर)।</li><li><strong>सुनहरा रेशा (Golden Fibre):</strong> जूट को उसके सुनहरे रंग और उच्च आर्थिक महत्व के कारण सुनहरा रेशा कहा जाता है।</li><li><strong>रेशम उत्पादन (Sericulture):</strong> रेशम के कीड़ों को पालकर रेशम का धागा प्राप्त करने की प्रक्रिया।</li><li><strong>न्यूनतम समर्थन मूल्य (MSP):</strong> सरकार द्वारा घोषित वह गारंटीकृत मूल्य जिस पर वह किसानों से अनाज खरीदने को तैयार रहती है।</li><li><strong>भूदान-ग्रामदान (रक्तहीन क्रांति):</strong> विनोबा भावे द्वारा प्रारंभ भूमिहीन किसानों को स्वैच्छिक भूमि व गाँव दान का आंदोलन।</li></ul><h3>आम गलतियाँ और उत्तर लिखते समय सावधानियाँ</h3><div style=\"border:2px solid #dc2626;padding:10px 14px;border-radius:8px\"><ul><li>अरहर (तूर) को छोड़कर अन्य सभी दालें फलीदार होकर वायु से नाइट्रोजन स्थिरीकरण करती हैं—अरहर इसका अपवाद है।</li><li>बिहार में मक्का मुख्यतः खरीफ के साथ-साथ &quot;रबी ऋतु&quot; में भी उगाया जाता है—यह एनसीईआरटी का विशिष्ट तथ्य है।</li><li>भारत विश्व में चावल और गन्ने में द्वितीय (क्रमशः चीन और ब्राज़ील के बाद) तथा दालों के उत्पादन व उपभोग दोनों में प्रथम स्थान पर है।</li><li>रोपण कृषि केवल चाय-कॉफी तक सीमित नहीं; इसमें रबर, गन्ना और केला भी शामिल हैं।</li></ul></div><h3>परीक्षा-दृष्टि: मुख्य बिंदु एवं त्वरित पुनरावृत्ति</h3><div style=\"border:2px solid #2563eb;padding:10px 14px;border-radius:8px\"><ul><li>झूम के नाम: पूर्वोत्तर—झूम, मध्य प्रदेश—बेवर/दहिया, आंध्र—पोडू/पेंडा, राजस्थान—वालरे, मेक्सिको—मिल्पा, ब्राज़ील—रोका।</li><li>रबी (गेहूँ-चना-सरसों) बनाम खरीफ (धान-मक्का-कपास-जूट) बनाम ज़ायद (तरबूज-खरबूजा-खीरा) की तालिका कंठस्थ रखें।</li><li>कपास: 210 पाला-रहित दिन व काली मिट्टी; जूट: सुनहरा रेशा व बाढ़ मैदान की नई जलोढ़।</li><li>KCC, PAIS, MSP, चकबंदी और भूदान-ग्रामदान (पोचमपल्ली, विनोबा भावे) 5-अंक उत्तर के प्रमुख बिंदु हैं।</li></ul></div><h3>Expanded Section 5</h3><p>This section provides analysis of the social science chapter's content and historical significance. The chapter covers important events and themes that have shaped society.</p><p>Students can benefit from understanding the context, causes, and consequences of the historical events discussed.</p>",
+ "fullNotesHtmlEn": "<h2>Agriculture</h2><p>India is an agriculturally important country where nearly two-thirds of the population is engaged in agricultural activities. Agriculture is a primary activity that produces most of the food we consume and also supplies raw materials for major agro-based industries such as cotton textiles, sugar, jute and tea. Due to variations in physical environment, technology and socio-cultural practices, farming systems in India range from subsistence to commercial.</p><p>This chapter carries high weightage in board examinations. Students must thoroughly master the three cropping seasons (Rabi, Kharif, Zaid), regional names of slash-and-burn shifting cultivation (Jhumming), climatic conditions for rice, wheat, tea, cotton and jute, and institutional/technological reforms such as land consolidation, Green Revolution, KCC, PAIS, MSP and Bhoodan-Gramdan.</p><h3>1. Types of Farming (Subsistence, Intensive and Commercial/Plantation)</h3><p>Depending upon physical environment, technological know-how and socio-cultural practices, India practises three main farming types: Primitive Subsistence, Intensive Subsistence and Commercial Farming. Primitive subsistence farming is practised on small patches of land with primitive tools like hoe, dao and digging sticks, relying on monsoon and natural soil fertility. Known as &quot;slash and burn&quot; agriculture, farmers shift to a fresh patch once soil fertility decreases.</p><p>In India, this shifting cultivation is called &quot;Jhumming&quot; in Assam, Meghalaya, Mizoram and Nagaland; &quot;Bewar/Dahiya&quot; in Madhya Pradesh; &quot;Podu/Penda&quot; in Andhra Pradesh; &quot;Pama Dabi/Koman&quot; in Odisha; and &quot;Valre/Waltre&quot; in Rajasthan. Conversely, Intensive Subsistence Farming is practised in areas of high population pressure on land (like Bihar, West Bengal, eastern UP), using high biochemical inputs and irrigation for maximum output. Commercial farming aims at market sale using HYV seeds, chemical fertilisers, insecticides and pesticides.</p><ul><li>Primitive subsistence (Slash &amp; burn / Jhumming): Monsoon-dependent, primitive tools, no modern inputs, low productivity.</li><li>Intensive subsistence: Small fragmented holdings due to right of inheritance, labour-intensive with heavy irrigation/biochemical inputs.</li><li>Commercial farming: Varies by region—rice is a commercial crop in Haryana and Punjab, but a subsistence crop in Odisha.</li><li>Plantation agriculture: Type of commercial farming where a single crop is grown over a large area using capital-intensive inputs and migrant labour (tea, coffee, rubber, sugarcane, banana).</li></ul><h3>2. Three Cropping Seasons of India: Rabi, Kharif and Zaid</h3><p>India has three cropping seasons: Rabi, Kharif and Zaid. Rabi crops are sown in winter from October to December and harvested in summer from April to June. Major Rabi crops are wheat, barley, peas, gram and mustard. Northern and north-western states like Punjab, Haryana, Himachal Pradesh, J&amp;K, Uttarakhand and Uttar Pradesh excel in wheat production; winter precipitation from western temperate cyclones and the Green Revolution greatly boosted these crops.</p><p>Kharif crops are grown with the onset of monsoon (June–July) and harvested in September–October. Important Kharif crops include paddy, maize, jowar, bajra, tur (arhar), moong, urad, cotton, jute, groundnut and soybean. In states like Assam, West Bengal and Odisha, three crops of paddy—Aus, Aman and Boro—are grown in a single year. Between Rabi and Kharif, there is a short summer season known as the Zaid season, producing watermelon, muskmelon, cucumber, vegetables and fodder crops.</p><ul><li>Rabi (Oct–Dec sowing → Apr–Jun harvest): Wheat, barley, peas, gram, mustard; aided by western cyclone winter rains.</li><li>Kharif (Monsoon sowing → Sep–Oct harvest): Paddy, maize, jowar, bajra, arhar, cotton, jute, groundnut, soybean.</li><li>Zaid (March–June): Watermelon, muskmelon, cucumber, vegetables and fodder crops (sugarcane takes almost a year to grow).</li><li>Three paddy crops (Assam, WB, Odisha): Aus, Aman and Boro.</li></ul><h3>3. Major Food Crops: Rice, Wheat, Millets and Pulses</h3><p>Rice is the staple food crop of most Indians, and India is the second largest producer in the world after China. As a Kharif crop, rice requires high temperature (above 25°C) and high humidity with annual rainfall above 100 cm; in low-rainfall areas like Punjab and Haryana, it grows with canal and tube-well irrigation. Wheat, the second most important cereal crop, is a Rabi crop needing a cool growing season and bright sunshine at ripening, with 50 to 75 cm of evenly distributed annual rainfall across the Ganga-Satluj plains and Deccan black soil region.</p><p>Jowar, bajra and ragi are the key millets grown in India. Though termed coarse grains, they have very high nutritional value—for example, ragi is very rich in iron, calcium, other micro-nutrients and roughage. Jowar is the third most important food crop (rain-fed in Maharashtra, Karnataka, Andhra Pradesh), while bajra thrives on sandy and shallow black soil (Rajasthan, UP, Maharashtra). India is the largest producer as well as consumer of pulses in the world (tur, urad, moong, masur, peas, gram), which are the main source of protein in a vegetarian diet.</p><ul><li>Rice (Kharif): &gt;25°C temp, &gt;100 cm rain; plains of North &amp; North-east India (including Bihar), coastal areas and deltas.</li><li>Wheat (Rabi): Cool growing season, bright sunshine at ripening, 50–75 cm rain; Punjab, Haryana, UP, MP, Bihar, Rajasthan.</li><li>Millets: Jowar (Maharashtra top), Bajra (Rajasthan top), Ragi (Karnataka top—rich in iron &amp; calcium).</li><li>Maize (Kharif, also Rabi in Bihar): 21°C–27°C temp, old alluvial soil; used as both food and fodder.</li><li>Pulses: Leguminous crops (except arhar) help restore soil fertility by fixing nitrogen from the air, hence grown in rotation.</li></ul><h3>4. Non-Food, Beverage &amp; Fibre Crops (Sugarcane, Tea, Coffee, Rubber, Cotton, Jute)</h3><p>Sugarcane is a tropical and subtropical crop thriving at 21°C–27°C with 75–100 cm rainfall; India is the second largest producer after Brazil (UP, Maharashtra, Karnataka, Tamil Nadu, Bihar). Tea is a classic plantation beverage crop growing well in tropical/sub-tropical climates with deep, fertile, well-drained soil rich in humus, warm moist frost-free climate all year and abundant cheap skilled labour (Assam, Darjeeling, Jalpaiguri, Tamil Nadu, Kerala). Indian coffee is known globally for quality—the Arabica variety initially brought from Yemen is cultivated mainly in the Nilgiri hills of Karnataka, Kerala and Tamil Nadu.</p><p>Rubber is an equatorial crop requiring moist, humid climate with rainfall above 200 cm and temperature above 25°C (Kerala, Tamil Nadu, Karnataka, Andaman &amp; Nicobar). India's four major fibre crops are cotton, jute, hemp and natural silk (rearing silkworms is sericulture). Cotton (Kharif, 6–8 months to mature) thrives in drier black cotton soil of the Deccan plateau with high temperature, light rainfall, 210 frost-free days and bright sunshine. Jute, called the &quot;Golden Fibre&quot;, grows well on well-drained fertile soils in floodplains renewed every year (West Bengal, Bihar, Assam, Odisha, Meghalaya).</p><ul><li>Sugarcane: 21°C–27°C, 75–100 cm rain; India ranks 2nd after Brazil; major producer of sugar, gur, khandsari and molasses.</li><li>Tea: Plantation crop needing frost-free moist climate, well-drained gentle slopes and abundant cheap labour.</li><li>Coffee: Arabica variety introduced on Baba Budan Hills; concentrated in Nilgiri region of Karnataka, Kerala, Tamil Nadu.</li><li>Cotton: Black soil, high temperature, 210 frost-free days and bright sunshine; Maharashtra, Gujarat, MP.</li><li>Jute (Golden Fibre): Renewed floodplain alluvial soil and high temperature; West Bengal, Bihar, Assam; used for gunny bags, mats, ropes, yarn.</li></ul><h3>5. Technological &amp; Institutional Reforms and Bhoodan-Gramdan</h3><p>Sustained use of land without compatible techno-institutional changes hindered agricultural development in India. After Independence, collectivisation, consolidation of holdings, cooperation and abolition of zamindari were given top priority in the First Five Year Plan. In the 1960s and 1970s, the Green Revolution (based on package technology) and White Revolution (Operation Flood) improved productivity, though concentrated initially in a few regions.</p><p>In the 1980s and 1990s, a comprehensive land development programme combined institutional and technical reforms: crop insurance against drought, flood, cyclone, fire and disease; Grameen banks, cooperative societies and banks for low-interest loans; Kisan Credit Card (KCC) and Personal Accident Insurance Scheme (PAIS); special weather bulletins on radio/TV; and Minimum Support Price (MSP) to check exploitation by middlemen. Furthermore, Mahatma Gandhi's spiritual heir Vinoba Bhave initiated the &quot;Bhoodan-Gramdan&quot; movement (after Shri Ram Chandra Reddy offered 80 acres in Pochampalli, Andhra Pradesh), famously known as the &quot;Blood-less Revolution&quot;.</p><ul><li>Early institutional reforms: Abolition of zamindari, consolidation of land holdings, co-operation.</li><li>Green Revolution (1960s–70s) &amp; White Revolution (Operation Flood): Boosted foodgrains and milk production.</li><li>Credit &amp; insurance: Kisan Credit Card (KCC), Personal Accident Insurance Scheme (PAIS), crop insurance, Grameen banks.</li><li>Price safeguard: Minimum Support Price (MSP), remunerative and procurement prices.</li><li>Bhoodan-Gramdan (Blood-less Revolution): Initiated by Vinoba Bhave from Pochampalli village (Andhra Pradesh/Telangana).</li></ul><h3>Three Cropping Seasons &amp; Geographical Conditions of Major Crops</h3><table><thead><tr><th>Season / Crop</th><th>Sowing &amp; Harvesting</th><th>Key Crops / Climate Need</th><th>Major Producing States</th></tr></thead><tbody><tr><td>Rabi Season</td><td>Sow: Oct–Dec; Harvest: Apr–Jun</td><td>Wheat, barley, peas, gram, mustard</td><td>Punjab, Haryana, UP, Bihar, Rajasthan</td></tr><tr><td>Kharif Season</td><td>Sow: Monsoon; Harvest: Sep–Oct</td><td>Rice, maize, jowar, bajra, cotton, jute</td><td>Assam, WB, Bihar, Odisha, Maharashtra</td></tr><tr><td>Zaid Season</td><td>Short summer (Mar–Jun)</td><td>Watermelon, muskmelon, cucumber, fodder</td><td>Irrigated northern &amp; central plains</td></tr><tr><td>Rice (Kharif)</td><td>Monsoon period</td><td>&gt;25°C temp, &gt;100 cm rainfall</td><td>WB, UP, Bihar, Punjab, Assam, Odisha</td></tr><tr><td>Wheat (Rabi)</td><td>Winter sowing, summer harvest</td><td>50–75 cm rainfall, bright sunshine at ripening</td><td>Punjab, Haryana, UP, MP, Bihar</td></tr><tr><td>Cotton &amp; Jute</td><td>Kharif cycle</td><td>Cotton: black soil, 210 frost-free days; Jute: floodplain alluvium</td><td>Cotton: Maharashtra-Gujarat; Jute: WB-Bihar</td></tr></tbody></table><h3>Case Studies & NCERT Data Analysis</h3><h4>Case 1: Same Crop, Different Roles — Rice in Punjab vs Odisha</h4><p>The degree of commercialisation of agriculture varies from one region to another. For example, rice is a commercial crop in Haryana and Punjab grown largely for market sale with irrigation, HYV seeds and chemical fertilisers, whereas in Odisha, rice remains primarily a subsistence crop consumed mostly by the farming household.</p><h4>Case 2: Pochampalli and the &quot;Blood-less Revolution&quot; (Bhoodan-Gramdan)</h4><p>While Mahatma Gandhi's spiritual heir Vinoba Bhave was addressing landless poor villagers at Pochampalli in Andhra Pradesh, Shri Ram Chandra Reddy stood up and offered 80 acres of land to be distributed among 80 landless villagers—this act became known as &quot;Bhoodan&quot;. Later, several zamindars offered entire villages (&quot;Gramdan&quot;), earning this peaceful land-redistribution movement the name &quot;Blood-less Revolution&quot;.</p><h3>Solved Board Exam Questions (2 Marks & 5 Marks)</h3><h4>Q1 (2 Marks): Name one important beverage crop and specify the geographical conditions required for its growth.</h4><p>Tea is an important plantation beverage crop in India requiring specific geographical conditions:</p><ul><li>Climate: Tropical and sub-tropical climate with warm, moist, frost-free weather and frequent showers evenly distributed over the year.</li><li>Soil &amp; relief: Deep, fertile, well-drained soil rich in humus and organic matter on gentle slopes (e.g., Assam, Darjeeling).</li></ul><h4>Q2 (2 Marks): State two main differences between Rabi and Kharif crops with examples.</h4><p>Rabi and Kharif differ primarily in cropping seasons and moisture needs:</p><ul><li>Season: Rabi crops are sown in winter (Oct–Dec) and harvested in summer (Apr–Jun); Kharif crops are sown with monsoon onset and harvested in Sep–Oct.</li><li>Examples: Rabi — wheat, gram, mustard, peas; Kharif — rice, maize, jowar, bajra, cotton, jute.</li></ul><h4>Q3 (5 Marks): Describe the institutional and technological reforms introduced by the government in the interest of farmers.</h4><p>Since Independence, the Indian government introduced comprehensive techno-institutional reforms to boost farm output and farmer welfare:</p><ul><li>Land reforms (First Five Year Plan): Abolition of zamindari, consolidation of holdings and promotion of cooperation.</li><li>Green &amp; White Revolutions (1960s–70s): Package technology (HYV seeds, irrigation) and Operation Flood for dairy.</li><li>Crop insurance &amp; rural banking (1980s–90s): Insurance against drought, flood, cyclone, fire and disease; Grameen banks and cooperatives for low-interest loans.</li><li>KCC &amp; PAIS: Introduction of Kisan Credit Card and Personal Accident Insurance Scheme.</li><li>Information &amp; MSP: Special weather bulletins/agricultural programmes on radio-TV and Minimum Support Price (MSP) to curb exploitation by speculators.</li></ul><h3>Key Terms & Constitutional / Policy Facts</h3><ul><li><strong>Slash and Burn (Jhumming):</strong> Clearing a patch of land for subsistence cultivation and shifting to a new patch when soil fertility declines.</li><li><strong>Plantation Agriculture:</strong> Commercial farming of a single crop on a large area using capital-intensive inputs and migrant labour (tea, coffee, rubber).</li><li><strong>Golden Fibre:</strong> Jute is known as the Golden Fibre due to its golden colour and commercial utility.</li><li><strong>Sericulture:</strong> Rearing of silkworms for the production of silk fibre.</li><li><strong>Minimum Support Price (MSP):</strong> Remunerative procurement price announced by the government to protect farmers from middlemen exploitation.</li><li><strong>Bhoodan-Gramdan:</strong> Voluntary land/village donation movement initiated by Vinoba Bhave, called the Blood-less Revolution.</li></ul><h3>Common Mistakes & Answer Traps to Avoid</h3><div style=\"border:2px solid #dc2626;padding:10px 14px;border-radius:8px\"><ul><li>All pulses EXCEPT arhar (tur) are leguminous nitrogen-fixing crops.</li><li>Maize is normally a Kharif crop, but in Bihar it is also grown in the Rabi season.</li><li>India ranks 2nd globally in rice (after China) and sugarcane (after Brazil), and 1st in both production and consumption of pulses.</li><li>Plantation crops in India include tea, coffee, rubber, sugarcane and banana.</li></ul></div><h3>Board Exam Pointers & Quick Revision Checklist</h3><div style=\"border:2px solid #2563eb;padding:10px 14px;border-radius:8px\"><ul><li>Shifting names: NE India—Jhumming, MP—Bewar/Dahiya, AP—Podu/Penda, Rajasthan—Valre, Mexico—Milpa, Brazil—Roca.</li><li>Keep Rabi vs Kharif vs Zaid examples sharp for 1-mark and 2-mark questions.</li><li>Cotton: 210 frost-free days + black soil; Jute: Golden fibre + floodplain alluvial soil.</li><li>Include KCC, PAIS, MSP, consolidation of holdings and Bhoodan-Gramdan in 5-mark answers on agricultural reforms.</li></ul></div>",
+ "unitLabelEn": "Unit II · Geography: Contemporary India-II",
+ "ncertTopics": [
+  {
+   "id": "socialscience10-9-t1",
+   "code": "9.1",
+   "titleHi": "कृषि — मुख्य अवधारणाएँ",
+   "titleEn": "Agriculture — Key Concepts",
+   "subTopics": [
+    {
+     "id": "socialscience10-9-t1-s1",
+     "code": "9.1.1",
+     "titleHi": "प्राथमिक कृषि",
+     "titleEn": "Primitive Farming"
+    },
+    {
+     "id": "socialscience10-9-t1-s2",
+     "code": "9.1.2",
+     "titleHi": "गहन कृषि",
+     "titleEn": "Intensive Farming"
+    },
+    {
+     "id": "socialscience10-9-t1-s3",
+     "code": "9.1.3",
+     "titleHi": "व्यापारिक कृषि",
+     "titleEn": "Commercial Farming"
+    },
+    {
+     "id": "socialscience10-9-t1-s4",
+     "code": "9.1.4",
+     "titleHi": "रबी फसल",
+     "titleEn": "Rabi Crop"
+    }
+   ]
+  },
+  {
+   "id": "socialscience10-9-t2",
+   "code": "9.2",
+   "titleHi": "कृषि — प्रमुख तथ्य",
+   "titleEn": "Agriculture — Important Facts",
+   "subTopics": [
+    {
+     "id": "socialscience10-9-t2-s1",
+     "code": "9.2.1",
+     "titleHi": "खरीफ़ फसल",
+     "titleEn": "Kharif Crop"
+    },
+    {
+     "id": "socialscience10-9-t2-s2",
+     "code": "9.2.2",
+     "titleHi": "ज़ायद फसल",
+     "titleEn": "Zaid Crop"
+    },
+    {
+     "id": "socialscience10-9-t2-s3",
+     "code": "9.2.3",
+     "titleHi": "धान",
+     "titleEn": "Rice"
+    },
+    {
+     "id": "socialscience10-9-t2-s4",
+     "code": "9.2.4",
+     "titleHi": "हरित क्रांति",
+     "titleEn": "Green Revolution"
+    }
+   ]
+  }
+ ],
+ "diagram": {
+  "title": "भारत की तीन शस्य ऋतुएँ एवं प्रमुख फसल वर्गीकरण",
+  "titleEn": "Three Cropping Seasons & Major Crop Classification of India",
+  "caption": "रबी, खरीफ और ज़ायद शस्य ऋतुएँ, कृषि के प्रकार और भारत की प्रमुख खाद्य व रोपण फसलें।",
+  "captionEn": "Rabi, Kharif and Zaid cropping seasons, types of farming and major food/plantation crops of India.",
+  "svgMarkup": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 340\" width=\"100%\"><defs><marker id=\"arr\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 z\" fill=\"#475569\"/></marker></defs><rect x=\"2\" y=\"2\" width=\"716\" height=\"336\" rx=\"12\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><text x=\"360\" y=\"30\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#0f172a\">भारतीय कृषि: शस्य ऋतुएँ एवं कृषि प्रणालियाँ (Indian Agriculture)</text><text x=\"360\" y=\"50\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"#475569\">भारत की ~दो-तिहाई आबादी कृषि पर निर्भर · हरित क्रांति (1960 का दशक) · भूदान-ग्रामदान</text><line x1=\"230\" y1=\"115\" x2=\"258\" y2=\"115\" stroke=\"#475569\" stroke-width=\"2\" marker-end=\"url(#arr)\"/><line x1=\"462\" y1=\"115\" x2=\"490\" y2=\"115\" stroke=\"#475569\" stroke-width=\"2\" marker-end=\"url(#arr)\"/><rect x=\"26\" y=\"72\" width=\"204\" height=\"88\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><text x=\"128\" y=\"93\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#1e3a8a\">रबी (अक्टूबर-दिसंबर → अप्रैल-जून)</text><text x=\"128\" y=\"112\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">शीत ऋतु बुआई, ग्रीष्म कटाई</text><text x=\"128\" y=\"128\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">गेहूँ, जौ, मटर, चना, सरसों</text><text x=\"128\" y=\"144\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">पंजाब, हरियाणा, UP, बिहार</text><rect x=\"258\" y=\"72\" width=\"204\" height=\"88\" rx=\"8\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.8\"/><text x=\"360\" y=\"93\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#166534\">खरीफ (मानसून → सितंबर-अक्टूबर)</text><text x=\"360\" y=\"112\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">मानसून आगमन पर बुआई</text><text x=\"360\" y=\"128\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">चावल, मक्का, ज्वार, बाजरा,</text><text x=\"360\" y=\"144\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">तूर, मूँग, कपास, जूट, सोयाबीन</text><rect x=\"490\" y=\"72\" width=\"204\" height=\"88\" rx=\"8\" fill=\"#fefce8\" stroke=\"#ca8a04\" stroke-width=\"1.8\"/><text x=\"592\" y=\"93\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#854d0e\">ज़ायद (मार्च → जून)</text><text x=\"592\" y=\"112\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">रबी व खरीफ के बीच ग्रीष्म ऋतु</text><text x=\"592\" y=\"128\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">तरबूज, खरबूजा, खीरा,</text><text x=\"592\" y=\"144\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">सब्जियाँ व चारा फसलें</text><rect x=\"26\" y=\"186\" width=\"210\" height=\"114\" rx=\"8\" fill=\"#fff1f2\" stroke=\"#e11d48\" stroke-width=\"1.8\"/><text x=\"131\" y=\"207\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#9f1239\">प्रारंभिक व गहन जीविका कृषि</text><text x=\"131\" y=\"226\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">कर्तन-दहन प्रणाली (झूम खेती)</text><text x=\"131\" y=\"242\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">असम/मेघालय में झूम, MP में बेवर</text><text x=\"131\" y=\"258\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">गहन: छोटे जोत पर अधिक श्रम/खाद</text><rect x=\"255\" y=\"186\" width=\"210\" height=\"114\" rx=\"8\" fill=\"#f5f3ff\" stroke=\"#7c3aed\" stroke-width=\"1.8\"/><text x=\"360\" y=\"207\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#5b21b6\">वाणिज्यिक व रोपण कृषि</text><text x=\"360\" y=\"226\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">HYV बीज, रासायनिक खाद, कीटनाशक</text><text x=\"360\" y=\"242\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">रोपण: एकल फसल बड़े क्षेत्र पर</text><text x=\"360\" y=\"258\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">चाय, कॉफी, रबर, गन्ना, केला</text><rect x=\"484\" y=\"186\" width=\"210\" height=\"114\" rx=\"8\" fill=\"#ecfeff\" stroke=\"#0891b2\" stroke-width=\"1.8\"/><text x=\"589\" y=\"207\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#155e75\">प्रमुख सुधार व रेशेदार फसलें</text><text x=\"589\" y=\"226\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">चकबंदी, सहकारिता, KCC, MSP</text><text x=\"589\" y=\"242\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">कपास (काली मृदा), जूट (सुनहरा रेशा)</text><text x=\"589\" y=\"258\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">दलहन: मिट्टी में नाइट्रोजन स्थिरीकरण</text><text x=\"360\" y=\"324\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#334155\">विनोबा भावे का भूदान-ग्रामदान आंदोलन &quot;रक्तहीन क्रांति&quot; के नाम से प्रसिद्ध है</text></svg>"
+ },
+ "expected2027": {
+  "weightage": "4 अंक",
+  "weightageEn": "4 Marks",
+  "mcqs": 2,
+  "shortQuestions": 2,
+  "longQuestions": 1,
+  "priorityTopics": [
+   "कृषि के प्रकार: प्रारंभिक जीविका (झूम खेती), गहन जीविका और वाणिज्यिक/रोपण कृषि",
+   "तीन शस्य ऋतुएँ: रबी (गेहूँ-चना-सरसों), खरीफ (चावल-मक्का-जूट-कपास) और ज़ायद",
+   "प्रमुख खाद्यान्न फसलों (चावल, गेहूँ, मोटे अनाज, दालें) की भौगोलिक दशाएँ",
+   "पेय व रेशेदार फसलें: चाय, कॉफी (अरेबिका), रबर, कपास, जूट (सुनहरा रेशा)",
+   "संस्थागत व प्रौद्योगिकीय सुधार: हरित/श्वेत क्रांति, KCC, MSP तथा भूदान-ग्रामदान आंदोलन"
+  ],
+  "priorityTopicsEn": [
+   "Types of farming: Primitive subsistence (Jhumming), Intensive subsistence and Commercial/Plantation",
+   "Three cropping seasons: Rabi (wheat, gram, mustard), Kharif (rice, maize, jute, cotton) and Zaid",
+   "Geographical conditions for rice, wheat, millets and pulses",
+   "Beverage & fibre crops: Tea, coffee (Arabica), rubber, cotton and jute (golden fibre)",
+   "Institutional & technological reforms: Green/White Revolution, KCC, MSP and Bhoodan-Gramdan"
+  ]
+ }
 }

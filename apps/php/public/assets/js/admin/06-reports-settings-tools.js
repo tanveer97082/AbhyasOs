@@ -26,7 +26,7 @@ async function loadReports() {
       box.appendChild(el('div', { class: 'wp-card wp-stack' },
         el('div', { class: 'wp-row' },
           el('div', { class: 'wp-toolbar' },
-            el('span', { class: badgeClass, text: r.status.charAt(0).toUpperCase() + r.status.slice(1) }),
+            el('span', { class: badgeClass, text: ({ pending: t('reports_pending'), approved: t('reports_approved'), resolved: t('reports_resolved'), rejected: t('reports_rejected') })[r.status] || r.status.charAt(0).toUpperCase() + r.status.slice(1) }),
             el('span', { class: 'wp-muted', text: `${r.target_type} · ${r.subject_id || 'general'}${r.reporter_name ? ` · by ${r.reporter_name}` : ''}` })
           ),
           el('span', { class: 'wp-muted wp-tabular', text: r.created_at || '' })
@@ -83,7 +83,7 @@ async function loadToolHealth() {
     for (const f of (h.dataFiles || [])) {
       hb.appendChild(el('div', { class: 'wp-item' },
         el('code', { class: 'wp-code', text: f.file }),
-        el('span', { class: f.present ? 'wp-badge wp-badge-ok' : 'wp-badge wp-badge-danger', text: f.present ? 'Present' : 'Missing' })
+        el('span', { class: f.present ? 'wp-badge wp-badge-ok' : 'wp-badge wp-badge-danger', text: f.present ? t('tools_present') : t('tools_missing') })
       ));
     }
   } catch (err) {
@@ -114,7 +114,7 @@ async function loadAuditLogs() {
       }
       ab.appendChild(el('div', { class: 'wp-table-wrap' },
         el('table', { class: 'wp-table' },
-          el('thead', {}, el('tr', {}, el('th', { text: 'When' }), el('th', { text: 'Actor' }), el('th', { text: 'Action' }), el('th', { text: 'Target' }))),
+          el('thead', {}, el('tr', {}, el('th', { text: t('tools_audit_when') }), el('th', { text: t('tools_audit_actor') }), el('th', { text: t('tools_audit_action') }), el('th', { text: t('tools_audit_target') }))),
           tbody
         )
       ));

@@ -1,1035 +1,1117 @@
 {
-  "id": 7,
-  "unitId": "sst10-u2",
-  "unitLabel": "इकाई II · भूगोल: समकालीन भारत-II",
-  "titleHindi": "वन एवं वन्य जीव संसाधन",
-  "titleEnglish": "Forest and Wildlife Resources",
-  "bsebMarksRange": "3 अंक",
-  "overview": "इस अध्याय में भारत के वनों का विस्तार, वन्य जीवों की स्थिति और संरक्षण के उपाय बताए गए हैं। वन संरक्षण के पारंपरिक तरीकों का भी उल्लेख है।",
-  "overviewEn": "This chapter describes the extent of Indias forests, status of wildlife and conservation measures. Traditional methods of forest conservation are also mentioned.",
-  "keyPointGroups": [
-    {
-      "heading": "1. वन एवं वन्य जीव संसाधन — मुख्य अवधारणाएँ",
-      "points": [
-        "आरक्षित वन: वे वन जिनमें सरकार की अनुमति के बिना कोई मानव गतिविधि प्रतिबंधित है।",
-        "संरक्षित वन: वे वन जिनमें लकड़ी काटने पर प्रतिबंध है किंतु स्थानीय लोगों के सीमित अधिकार रहते हैं।",
-        "अवर्गीकृत वन: वे वन जो सरकार या निजी स्वामित्व में नहीं आते और जिनमें अतिक्रमण अधिक होता है।",
-        "वन्य जीव संरक्षण अधिनियम: वन्य जीवों की सुरक्षा के लिए 1972 में बना कानून जिसने शिकार पर रोक लगाई।"
-      ]
-    },
-    {
-      "heading": "2. वन एवं वन्य जीव संसाधन — प्रमुख तथ्य",
-      "points": [
-        "प्रोजेक्ट टाइगर: बाघों की घटती संख्या को बचाने के लिए 1973 में शुरू हुई परियोजना।",
-        "वन महोत्सव: वृक्षारोपण को बढ़ावा देने के लिए मनाया जाने वाला वार्षिक उत्सव।",
-        "संयुक्त वन प्रबंधन: वन संरक्षण में स्थानीय समुदायों को भागीदार बनाने की नीति।",
-        "बायोस्फ़ियर रिज़र्व: जैव विविधता संरक्षण के लिए घोषित क्षेत्र जैसे नीलगिरि और सुंदरवन।"
-      ]
-    },
-    {
-      "heading": "3. वन संवर्ग एवं संरक्षण व्यवस्था",
-      "points": [
-        "आरक्षित वन, संरक्षित वन और अवर्गीकृत वन के अधिकार एवं नियंत्रण भिन्न-भिन्न हैं।",
-        "प्रोजेक्ट टाइगर (1973) बाघ संरक्षण के लिए शुरू हुई; इससे बाघों के आवास को संरक्षण मिला।",
-        "1972 का वन्य जीव अधिनियम और 1980 का वन संरक्षण अधिनियम प्रमुख कानूनी आधार हैं।",
-        "संयुक्त वन प्रबंधन (1991) से स्थानीय समुदायों की भागीदारी बढ़ी।",
-        "बायोस्फ़ियर रिज़र्व (नीलगिरि, सुंदरवन) जैव विविधता संरक्षण के क्षेत्र हैं।",
-        "भारत में विश्व की प्रजातियों का लगभग 8% है, जबकि भूमि क्षेत्र का केवल 2.4%।"
-      ]
-    }
-  ],
-  "keyPointGroupsEn": [
-    {
-      "heading": "1. Forest and Wildlife Resources — Key Concepts",
-      "points": [
-        "Reserved Forests: Forests where all human activities are restricted without government permission.",
-        "Protected Forests: Forests where felling is restricted but local people retain limited rights.",
-        "Unclassed Forests: Forests not under government or private ownership and prone to encroachment.",
-        "Wildlife Protection Act (1972): The 1972 law for wildlife protection banning hunting."
-      ]
-    },
-    {
-      "heading": "2. Forest and Wildlife Resources — Important Facts",
-      "points": [
-        "Project Tiger (1973): The project started in 1973 to save the declining tiger population.",
-        "Van Mahotsav: The annual festival celebrated to promote tree planting.",
-        "Joint Forest Management: The policy of making local communities partners in forest conservation.",
-        "Biosphere Reserves: Areas declared for biodiversity conservation like Nilgiri and Sunderbans."
-      ]
-    },
-    {
-      "heading": "3. Forest Categories and Conservation Framework",
-      "points": [
-        "Reserved, protected and unclassed forests differ in their rights and control.",
-        "Project Tiger (1973) began for tiger conservation and protected tiger habitat.",
-        "The Wildlife Act of 1972 and Forest Conservation Act of 1980 are the main legal bases.",
-        "Joint Forest Management (1991) increased community participation.",
-        "Biosphere reserves (Nilgiri, Sundarbans) are areas for biodiversity conservation.",
-        "India has about 8% of the world's species on only 2.4% of its land area."
-      ]
-    }
-  ],
-  "definitions": [
-    {
-      "term": "आरक्षित वन",
-      "englishTerm": "Reserved Forests",
-      "definition": "वे वन जिनमें सरकार की अनुमति के बिना कोई मानव गतिविधि प्रतिबंधित है।"
-    },
-    {
-      "term": "संरक्षित वन",
-      "englishTerm": "Protected Forests",
-      "definition": "वे वन जिनमें लकड़ी काटने पर प्रतिबंध है किंतु स्थानीय लोगों के सीमित अधिकार रहते हैं।"
-    },
-    {
-      "term": "अवर्गीकृत वन",
-      "englishTerm": "Unclassed Forests",
-      "definition": "वे वन जो सरकार या निजी स्वामित्व में नहीं आते और जिनमें अतिक्रमण अधिक होता है।"
-    },
-    {
-      "term": "वन्य जीव संरक्षण अधिनियम",
-      "englishTerm": "Wildlife Protection Act (1972)",
-      "definition": "वन्य जीवों की सुरक्षा के लिए 1972 में बना कानून जिसने शिकार पर रोक लगाई।"
-    }
-  ],
-  "table": {
-    "title": "वन एवं वन्य जीव संसाधन — मुख्य पद एवं परिभाषाएँ",
-    "headers": [
-      "पद (Term)",
-      "परिभाषा (Definition)"
-    ],
-    "rows": [
-      [
-        "आरक्षित वन",
-        "वे वन जिनमें सरकार की अनुमति के बिना कोई मानव गतिविधि प्रतिबंधित है।"
-      ],
-      [
-        "संरक्षित वन",
-        "वे वन जिनमें लकड़ी काटने पर प्रतिबंध है किंतु स्थानीय लोगों के सीमित अधिकार रहते हैं।"
-      ],
-      [
-        "अवर्गीकृत वन",
-        "वे वन जो सरकार या निजी स्वामित्व में नहीं आते और जिनमें अतिक्रमण अधिक होता है।"
-      ],
-      [
-        "वन्य जीव संरक्षण अधिनियम",
-        "वन्य जीवों की सुरक्षा के लिए 1972 में बना कानून जिसने शिकार पर रोक लगाई।"
-      ],
-      [
-        "प्रोजेक्ट टाइगर",
-        "बाघों की घटती संख्या को बचाने के लिए 1973 में शुरू हुई परियोजना।"
-      ],
-      [
-        "वन महोत्सव",
-        "वृक्षारोपण को बढ़ावा देने के लिए मनाया जाने वाला वार्षिक उत्सव।"
-      ],
-      [
-        "संयुक्त वन प्रबंधन",
-        "वन संरक्षण में स्थानीय समुदायों को भागीदार बनाने की नीति।"
-      ],
-      [
-        "बायोस्फ़ियर रिज़र्व",
-        "जैव विविधता संरक्षण के लिए घोषित क्षेत्र जैसे नीलगिरि और सुंदरवन।"
-      ]
-    ]
+ "id": 7,
+ "unitId": "sst10-u2",
+ "unitLabel": "इकाई II · भूगोल: समकालीन भारत-II",
+ "titleHindi": "वन एवं वन्य जीव संसाधन",
+ "titleEnglish": "Forest and Wildlife Resources",
+ "bsebMarksRange": "3 अंक",
+ "overview": "इस अध्याय में भारत के वनों का विस्तार, वन्य जीवों की स्थिति और संरक्षण के उपाय बताए गए हैं। वन संरक्षण के पारंपरिक तरीकों का भी उल्लेख है।",
+ "overviewEn": "This chapter describes the extent of Indias forests, status of wildlife and conservation measures. Traditional methods of forest conservation are also mentioned.",
+ "keyPointGroups": [
+  {
+   "heading": "1. वन एवं वन्य जीव संसाधन — मुख्य अवधारणाएँ",
+   "points": [
+    "आरक्षित वन: वे वन जिनमें सरकार की अनुमति के बिना कोई मानव गतिविधि प्रतिबंधित है।",
+    "संरक्षित वन: वे वन जिनमें लकड़ी काटने पर प्रतिबंध है किंतु स्थानीय लोगों के सीमित अधिकार रहते हैं।",
+    "अवर्गीकृत वन: वे वन जो सरकार या निजी स्वामित्व में नहीं आते और जिनमें अतिक्रमण अधिक होता है।",
+    "वन्य जीव संरक्षण अधिनियम: वन्य जीवों की सुरक्षा के लिए 1972 में बना कानून जिसने शिकार पर रोक लगाई।"
+   ]
   },
-  "tableEn": {
-    "title": "Forest and Wildlife Resources — Key Terms & Definitions",
-    "headers": [
-      "Term",
-      "Definition"
-    ],
-    "rows": [
-      [
-        "Reserved Forests",
-        "Forests where all human activities are restricted without government permission."
-      ],
-      [
-        "Protected Forests",
-        "Forests where felling is restricted but local people retain limited rights."
-      ],
-      [
-        "Unclassed Forests",
-        "Forests not under government or private ownership and prone to encroachment."
-      ],
-      [
-        "Wildlife Protection Act (1972)",
-        "The 1972 law for wildlife protection banning hunting."
-      ],
-      [
-        "Project Tiger (1973)",
-        "The project started in 1973 to save the declining tiger population."
-      ],
-      [
-        "Van Mahotsav",
-        "The annual festival celebrated to promote tree planting."
-      ],
-      [
-        "Joint Forest Management",
-        "The policy of making local communities partners in forest conservation."
-      ],
-      [
-        "Biosphere Reserves",
-        "Areas declared for biodiversity conservation like Nilgiri and Sunderbans."
-      ]
-    ]
+  {
+   "heading": "2. वन एवं वन्य जीव संसाधन — प्रमुख तथ्य",
+   "points": [
+    "प्रोजेक्ट टाइगर: बाघों की घटती संख्या को बचाने के लिए 1973 में शुरू हुई परियोजना।",
+    "वन महोत्सव: वृक्षारोपण को बढ़ावा देने के लिए मनाया जाने वाला वार्षिक उत्सव।",
+    "संयुक्त वन प्रबंधन: वन संरक्षण में स्थानीय समुदायों को भागीदार बनाने की नीति।",
+    "बायोस्फ़ियर रिज़र्व: जैव विविधता संरक्षण के लिए घोषित क्षेत्र जैसे नीलगिरि और सुंदरवन।"
+   ]
   },
-  "importantFacts": [
-    "वे वन जिनमें सरकार की अनुमति के बिना कोई मानव गतिविधि प्रतिबंधित है।",
-    "वे वन जिनमें लकड़ी काटने पर प्रतिबंध है किंतु स्थानीय लोगों के सीमित अधिकार रहते हैं।",
-    "वे वन जो सरकार या निजी स्वामित्व में नहीं आते और जिनमें अतिक्रमण अधिक होता है।",
-    "वन्य जीवों की सुरक्षा के लिए 1972 में बना कानून जिसने शिकार पर रोक लगाई।",
-    "बाघों की घटती संख्या को बचाने के लिए 1973 में शुरू हुई परियोजना।",
-    "वृक्षारोपण को बढ़ावा देने के लिए मनाया जाने वाला वार्षिक उत्सव।",
-    "वन संरक्षण में स्थानीय समुदायों को भागीदार बनाने की नीति।",
-    "जैव विविधता संरक्षण के लिए घोषित क्षेत्र जैसे नीलगिरि और सुंदरवन।",
-    "प्रोजेक्ट टाइगर 1973 में बाघों के संरक्षण के लिए आरंभ हुई।",
-    "1972 का वन्य जीव (संरक्षण) अधिनियम और 1980 का वन संरक्षण अधिनियम संरक्षण के प्रमुख कानूनी आधार हैं।",
-    "भारत विश्व के 17 विविध-समृद्ध देशों में गिना जाता है; यहाँ विश्व की लगभग 8% प्रजातियाँ हैं।"
-  ],
-  "importantFactsEn": [
-    "Forests where all human activities are restricted without government permission.",
-    "Forests where felling is restricted but local people retain limited rights.",
-    "Forests not under government or private ownership and prone to encroachment.",
-    "The 1972 law for wildlife protection banning hunting.",
-    "The project started in 1973 to save the declining tiger population.",
-    "The annual festival celebrated to promote tree planting.",
-    "The policy of making local communities partners in forest conservation.",
-    "Areas declared for biodiversity conservation like Nilgiri and Sunderbans.",
-    "Project Tiger was launched in 1973 to conserve tigers.",
-    "The Wildlife (Protection) Act of 1972 and Forest Conservation Act of 1980 are the main legal bases for conservation.",
-    "India is among the 17 mega-diverse countries and holds about 8% of the world's species."
-  ],
-  "mcqs": [
-    {
-      "id": "socialscience10-ch7-m1",
-      "chapterId": 7,
-      "chapterTitle": "अध्याय 7",
-      "chapterTitleEn": "Chapter 7",
-      "topicId": "socialscience10-7-t1",
-      "subTopicId": "socialscience10-7-t1-s4",
-      "topicCode": "7.1",
-      "layer": 2,
-      "difficulty": "easy",
-      "source": "ncert",
-      "year": "NCERT",
-      "questionType": "mcq",
-      "question": "भारतीय वन्य जीव (संरक्षण) अधिनियम किस वर्ष लागू किया गया था?",
-      "questionEn": "In which year was the Indian Wildlife (Protection) Act implemented?",
-      "options": [
-        "1972",
-        "1973",
-        "1980",
-        "1988"
-      ],
-      "optionsEn": [
-        "1972",
-        "1973",
-        "1980",
-        "1988"
-      ],
-      "correctIndex": 0,
-      "explanation": "संकटग्रस्त वन्य जातियों की रक्षा, शिकार पर प्रतिबंध और आवासों के कानूनी संरक्षण के लिए भारतीय वन्य जीव (संरक्षण) अधिनियम 1972 में लागू किया गया।",
-      "explanationEn": "The Indian Wildlife (Protection) Act was implemented in 1972 to protect habitats, ban hunting and restrict wildlife trade."
-    },
-    {
-      "id": "socialscience10-ch7-m2",
-      "chapterId": 7,
-      "chapterTitle": "अध्याय 7",
-      "chapterTitleEn": "Chapter 7",
-      "topicId": "socialscience10-7-t2",
-      "subTopicId": "socialscience10-7-t2-s1",
-      "topicCode": "7.2",
-      "layer": 2,
-      "difficulty": "easy",
-      "source": "ncert",
-      "year": "NCERT",
-      "questionType": "mcq",
-      "question": "भारत में \"प्रोजेक्ट टाइगर\" (बाघ परियोजना) किस वर्ष शुरू की गई थी?",
-      "questionEn": "In which year was \"Project Tiger\" launched in India?",
-      "options": [
-        "1970",
-        "1973",
-        "1986",
-        "1991"
-      ],
-      "optionsEn": [
-        "1970",
-        "1973",
-        "1986",
-        "1991"
-      ],
-      "correctIndex": 1,
-      "explanation": "बाघों की संख्या घटकर 1,827 रह जाने के बाद वर्ष 1973 में प्रोजेक्ट टाइगर प्रारंभ किया गया।",
-      "explanationEn": "Project Tiger was launched in 1973 after the tiger population declined sharply to 1,827."
-    },
-    {
-      "id": "socialscience10-ch7-m3",
-      "chapterId": 7,
-      "chapterTitle": "अध्याय 7",
-      "chapterTitleEn": "Chapter 7",
-      "topicId": "socialscience10-7-t2",
-      "subTopicId": "socialscience10-7-t2-s1",
-      "topicCode": "7.2",
-      "layer": 2,
-      "difficulty": "easy",
-      "source": "ncert",
-      "year": "NCERT",
-      "questionType": "mcq",
-      "question": "निम्नलिखित में से कौन-सा बाघ आरक्षित क्षेत्र (Tiger Reserve) और राज्य का युग्म सही नहीं है?",
-      "questionEn": "Which of the following pairs of Tiger Reserve and its state is NOT correctly matched?",
-      "options": [
-        "कॉर्बेट राष्ट्रीय उद्यान — उत्तराखंड",
-        "सुंदरबन राष्ट्रीय उद्यान — पश्चिम बंगाल",
-        "सरिस्का वन्य जीव पशुविहार — मध्य प्रदेश",
-        "पेरियार बाघ रिज़र्व — केरल"
-      ],
-      "optionsEn": [
-        "Corbett National Park — Uttarakhand",
-        "Sundarbans National Park — West Bengal",
-        "Sariska Wildlife Sanctuary — Madhya Pradesh",
-        "Periyar Tiger Reserve — Kerala"
-      ],
-      "correctIndex": 2,
-      "explanation": "सरिस्का बाघ आरक्षित क्षेत्र राजस्थान के अलवर जिले में स्थित है, मध्य प्रदेश में नहीं (मध्य प्रदेश में बांधवगढ़ है)।",
-      "explanationEn": "Sariska Tiger Reserve is located in Rajasthan, not Madhya Pradesh (Bandhavgarh is in Madhya Pradesh)."
-    },
-    {
-      "id": "socialscience10-ch7-m4",
-      "chapterId": 7,
-      "chapterTitle": "अध्याय 7",
-      "chapterTitleEn": "Chapter 7",
-      "topicId": "socialscience10-7-t1",
-      "subTopicId": "socialscience10-7-t1-s1",
-      "topicCode": "7.1",
-      "layer": 2,
-      "difficulty": "medium",
-      "source": "ncert",
-      "year": "NCERT",
-      "questionType": "mcq",
-      "question": "भारत में स्थायी वनों के अंतर्गत सर्वाधिक क्षेत्र किस राज्य में है?",
-      "questionEn": "Which Indian state has the largest area under permanent forests?",
-      "options": [
-        "राजस्थान",
-        "हरियाणा",
-        "बिहार",
-        "मध्य प्रदेश"
-      ],
-      "optionsEn": [
-        "Rajasthan",
-        "Haryana",
-        "Bihar",
-        "Madhya Pradesh"
-      ],
-      "correctIndex": 3,
-      "explanation": "मध्य प्रदेश में स्थायी वनों (आरक्षित व संरक्षित) के अंतर्गत सर्वाधिक क्षेत्र है जो इसके कुल वन क्षेत्र का 75% है।",
-      "explanationEn": "Madhya Pradesh has the largest area under permanent forests, constituting 75% of its total forest area."
-    },
-    {
-      "id": "socialscience10-ch7-m5",
-      "chapterId": 7,
-      "chapterTitle": "अध्याय 7",
-      "chapterTitleEn": "Chapter 7",
-      "topicId": "socialscience10-7-t2",
-      "subTopicId": "socialscience10-7-t2-s3",
-      "topicCode": "7.2",
-      "layer": 2,
-      "difficulty": "vvi",
-      "source": "vvi",
-      "year": "Board Practice",
-      "questionType": "mcq",
-      "question": "बिहार, हरियाणा, पंजाब, हिमाचल प्रदेश और राजस्थान में कुल वन क्षेत्र का बड़ा हिस्सा किस श्रेणी के अंतर्गत आता है?",
-      "questionEn": "In Bihar, Haryana, Punjab, Himachal Pradesh and Rajasthan, the bulk of total forest area falls under which category?",
-      "options": [
-        "संरक्षित वन (Protected Forests)",
-        "अवर्गीकृत वन",
-        "पवित्र उपवन",
-        "निजी उद्यान"
-      ],
-      "optionsEn": [
-        "Protected Forests",
-        "Unclassed Forests",
-        "Sacred Groves",
-        "Private Orchards"
-      ],
-      "correctIndex": 0,
-      "explanation": "बिहार, हरियाणा, पंजाब, हिमाचल प्रदेश, ओडिशा और राजस्थान में अपने कुल वनों का एक बड़ा हिस्सा संरक्षित वनों (Protected Forests) के अंतर्गत आता है।",
-      "explanationEn": "Bihar, Haryana, Punjab, Himachal Pradesh, Odisha and Rajasthan have a bulk of their forests under Protected Forests."
-    },
-    {
-      "id": "socialscience10-ch7-m6",
-      "chapterId": 7,
-      "chapterTitle": "अध्याय 7",
-      "chapterTitleEn": "Chapter 7",
-      "topicId": "socialscience10-7-t2",
-      "subTopicId": "socialscience10-7-t2-s3",
-      "topicCode": "7.2",
-      "layer": 2,
-      "difficulty": "medium",
-      "source": "ncert",
-      "year": "NCERT Exemplar",
-      "questionType": "mcq",
-      "question": "भारत में \"संयुक्त वन प्रबंधन\" (JFM) कार्यक्रम की औपचारिक शुरुआत 1988 में किस राज्य के प्रस्ताव से हुई?",
-      "questionEn": "Which state passed the first resolution for formal Joint Forest Management (JFM) in India in 1988?",
-      "options": [
-        "उत्तराखंड",
-        "ओडिशा",
-        "केरल",
-        "असम"
-      ],
-      "optionsEn": [
-        "Uttarakhand",
-        "Odisha",
-        "Kerala",
-        "Assam"
-      ],
-      "correctIndex": 1,
-      "explanation": "1988 में ओडिशा राज्य ने संयुक्त वन प्रबंधन (JFM) का पहला प्रस्ताव पारित किया था।",
-      "explanationEn": "In 1988, the state of Odisha passed the first resolution for Joint Forest Management (JFM)."
-    },
-    {
-      "id": "socialscience10-ch7-m7",
-      "chapterId": 7,
-      "chapterTitle": "अध्याय 7",
-      "chapterTitleEn": "Chapter 7",
-      "topicId": "socialscience10-7-t1",
-      "subTopicId": "socialscience10-7-t1-s4",
-      "topicCode": "7.1",
-      "layer": 2,
-      "difficulty": "medium",
-      "source": "ncert-exemplar",
-      "year": "NCERT Exemplar",
-      "questionType": "mcq",
-      "question": "वन्य जीव संरक्षण अधिनियम में किस वर्ष पहली बार पौधों की छह जातियों को संरक्षित सूची में शामिल किया गया?",
-      "questionEn": "In which year were six plant species added to the protected list under the Wildlife Act for the first time?",
-      "options": [
-        "1972",
-        "1980",
-        "1991",
-        "1998"
-      ],
-      "optionsEn": [
-        "1972",
-        "1980",
-        "1991",
-        "1998"
-      ],
-      "correctIndex": 2,
-      "explanation": "1980 व 1986 में कीटों-तितलियों के बाद 1991 में पहली बार पौधों की 6 जातियों को संरक्षित सूची में जोड़ा गया।",
-      "explanationEn": "After butterflies and beetles in 1980/1986, six plant species were added to the protected list for the first time in 1991."
-    },
-    {
-      "id": "socialscience10-ch7-m8",
-      "chapterId": 7,
-      "chapterTitle": "अध्याय 7",
-      "chapterTitleEn": "Chapter 7",
-      "topicId": "socialscience10-7-t2",
-      "subTopicId": "socialscience10-7-t2-s2",
-      "topicCode": "7.2",
-      "layer": 2,
-      "difficulty": "easy",
-      "source": "practice",
-      "year": "Board Practice",
-      "questionType": "mcq",
-      "question": "हिमालय क्षेत्र में वनों की कटाई रोकने और सामुदायिक वनीकरण को बढ़ावा देने वाला प्रसिद्ध आंदोलन कौन-सा है?",
-      "questionEn": "Which famous movement in the Himalayas successfully resisted deforestation and promoted community afforestation?",
-      "options": [
-        "बीज बचाओ आंदोलन",
-        "नर्मदा बचाओ आंदोलन",
-        "नवदान्य",
-        "चिपको आंदोलन"
-      ],
-      "optionsEn": [
-        "Beej Bachao Andolan",
-        "Narmada Bachao Andolan",
-        "Navdanya",
-        "Chipko Movement"
-      ],
-      "correctIndex": 3,
-      "explanation": "प्रसिद्ध चिपको आंदोलन ने हिमालय के कई क्षेत्रों में वन कटाई रोकी और स्थानीय प्रजातियों के सामुदायिक वनीकरण को सफल बनाया।",
-      "explanationEn": "The famous Chipko Movement in the Himalayas resisted deforestation and showed community afforestation with indigenous species can succeed."
-    },
-    {
-      "id": "socialscience10-ch7-m9",
-      "chapterId": 7,
-      "chapterTitle": "अध्याय 7",
-      "chapterTitleEn": "Chapter 7",
-      "topicId": "socialscience10-7-t2",
-      "subTopicId": "socialscience10-7-t2-s3",
-      "topicCode": "7.2",
-      "layer": 2,
-      "difficulty": "medium",
-      "source": "practice",
-      "year": "Board Practice",
-      "questionType": "mcq",
-      "question": "छोटानागपुर क्षेत्र की मुंडा और संथाल जनजातियाँ किन पेड़ों की पूजा करती हैं?",
-      "questionEn": "Which trees are worshipped by the Mundas and the Santhals of the Chota Nagpur region?",
-      "options": [
-        "महुआ और कदंब",
-        "इमली और आम",
-        "नीम और बबूल",
-        "चीड़ और देवदार"
-      ],
-      "optionsEn": [
-        "Mahua and Kadamba",
-        "Tamarind and Mango",
-        "Neem and Babool",
-        "Pine and Deodar"
-      ],
-      "correctIndex": 0,
-      "explanation": "छोटानागपुर क्षेत्र में मुंडा और संथाल जनजातियाँ महुआ और कदंब के पेड़ों की पूजा करती हैं, जबकि बिहार-ओडिशा की जनजातियाँ विवाह में इमली और आम की पूजा करती हैं।",
-      "explanationEn": "The Mundas and Santhals of Chota Nagpur worship mahua and kadamba trees, whereas tribals of Odisha and Bihar worship tamarind and mango during weddings."
-    },
-    {
-      "id": "socialscience10-ch7-m10",
-      "chapterId": 7,
-      "chapterTitle": "अध्याय 7",
-      "chapterTitleEn": "Chapter 7",
-      "topicId": "socialscience10-7-t1",
-      "subTopicId": "socialscience10-7-t1-s1",
-      "topicCode": "7.1",
-      "layer": 2,
-      "difficulty": "medium",
-      "source": "practice",
-      "year": "Board Practice",
-      "questionType": "statement",
-      "question": "वनों के वर्गीकरण से संबंधित निम्नलिखित कथनों पर विचार कीजिए:\n1. आरक्षित वन देश के कुल वन क्षेत्र के आधे से अधिक हिस्से में फैले हैं और संरक्षण की दृष्टि से सर्वाधिक मूल्यवान हैं।\n2. पूर्वोत्तर के सभी राज्यों और गुजरात के कुछ हिस्सों में अधिकतर वन अवर्गीकृत हैं जिनका प्रबंधन स्थानीय समुदाय करते हैं।\nसही कथन चुनिए:",
-      "questionEn": "Consider the following statements on forest classification:\n1. Reserved forests cover more than half of total forest land and are the most valuable for conservation.\n2. All North-eastern states and parts of Gujarat have a high percentage of unclassed forests managed by local communities.\nSelect the correct option:",
-      "options": [
-        "केवल 1",
-        "केवल 2",
-        "1 और 2 दोनों",
-        "न तो 1, न ही 2"
-      ],
-      "optionsEn": [
-        "Only 1",
-        "Only 2",
-        "Both 1 and 2",
-        "Neither 1 nor 2"
-      ],
-      "correctIndex": 2,
-      "explanation": "एनसीईआरटी के अनुसार आरक्षित वन >50% क्षेत्र में फैले सर्वाधिक मूल्यवान वन हैं, तथा पूर्वोत्तर राज्यों व गुजरात में अवर्गीकृत वन अधिक हैं। दोनों कथन सत्य हैं।",
-      "explanationEn": "Reserved forests cover over half of total forest land and are most valuable, while unclassed forests dominate the North-east and parts of Gujarat. Both statements are correct."
-    },
-    {
-      "id": "socialscience10-ch7-m11",
-      "chapterId": 7,
-      "chapterTitle": "अध्याय 7",
-      "chapterTitleEn": "Chapter 7",
-      "topicId": "socialscience10-7-t2",
-      "subTopicId": "socialscience10-7-t2-s4",
-      "topicCode": "7.2",
-      "layer": 2,
-      "difficulty": "hard",
-      "source": "ncert-exemplar",
-      "year": "NCERT Exemplar",
-      "questionType": "statement",
-      "question": "निम्नलिखित में से कौन-सी प्रथा जैव विविधता और स्थानीय वन संरक्षण के विरुद्ध है?",
-      "questionEn": "Which of the following practices goes against biodiversity and local forest conservation?",
-      "options": [
-        "संयुक्त वन प्रबंधन (JFM) के तहत ग्राम समितियों का गठन",
-        "संवेदनशील बाघ आवासों में अनियंत्रित वाणिज्यिक खनन",
-        "पवित्र उपवनों (Sacred Groves) की परंपरा का पालन",
-        "टिहरी के किसानों का बीज बचाओ आंदोलन"
-      ],
-      "optionsEn": [
-        "Forming village committees under Joint Forest Management",
-        "Unregulated commercial mining inside sensitive tiger habitats",
-        "Preserving traditional Sacred Groves",
-        "Farmers' Beej Bachao Andolan in Tehri"
-      ],
-      "correctIndex": 1,
-      "explanation": "अनियंत्रित खनन वन्य जीवों के आवास को नष्ट करता है; सरिस्का बाघ रिज़र्व में गाँव वालों ने खनन बंद करवाने हेतु संघर्ष किया था।",
-      "explanationEn": "Unregulated mining destroys wildlife habitats; villagers in Sariska Tiger Reserve actively fought against mining."
-    },
-    {
-      "id": "socialscience10-ch7-m12",
-      "chapterId": 7,
-      "chapterTitle": "अध्याय 7",
-      "chapterTitleEn": "Chapter 7",
-      "topicId": "socialscience10-7-t2",
-      "subTopicId": "socialscience10-7-t2-s1",
-      "topicCode": "7.2",
-      "layer": 2,
-      "difficulty": "medium",
-      "source": "vvi",
-      "year": "Board Practice",
-      "questionType": "statement",
-      "question": "प्रोजेक्ट टाइगर (1973) के संदर्भ में कथनों की जाँच कीजिए:\n1. इसका उद्देश्य केवल बाघों को बचाना नहीं बल्कि बड़े आकार के जैव-प्रकारों को बचाना भी है।\n2. मानस बाघ रिज़र्व असम में तथा पेरियार बाघ रिज़र्व केरल में स्थित है।\nकौन-सा विकल्प सही है?",
-      "questionEn": "Check the statements about Project Tiger (1973):\n1. Its objective is not only to save an endangered species, but also to preserve biotypes of sizeable magnitude.\n2. Manas Tiger Reserve is in Assam and Periyar Tiger Reserve is in Kerala.\nWhich option is correct?",
-      "options": [
-        "1 और 2 दोनों सही हैं",
-        "केवल 1 सही है",
-        "केवल 2 सही है",
-        "दोनों गलत हैं"
-      ],
-      "optionsEn": [
-        "Both 1 and 2 are correct",
-        "Only 1 is correct",
-        "Only 2 is correct",
-        "Both are wrong"
-      ],
-      "correctIndex": 0,
-      "explanation": "प्रोजेक्ट टाइगर बड़े जैव-प्रकारों के संरक्षण का भी अभियान है, और मानस (असम) तथा पेरियार (केरल) दोनों प्रमुख बाघ रिज़र्व हैं।",
-      "explanationEn": "Project Tiger aims to preserve large biotypes alongside tigers, and Manas (Assam) and Periyar (Kerala) are major reserves."
-    },
-    {
-      "id": "socialscience10-ch7-m13",
-      "chapterId": 7,
-      "chapterTitle": "अध्याय 7",
-      "chapterTitleEn": "Chapter 7",
-      "topicId": "socialscience10-7-t1",
-      "subTopicId": "socialscience10-7-t1-s1",
-      "topicCode": "7.1",
-      "layer": 2,
-      "difficulty": "hard",
-      "source": "vvi",
-      "year": "Board Practice",
-      "questionType": "assertion-reason",
-      "question": "अभिकथन (A): वनों और वन्य जीवों का संरक्षण हमारे जीवन-समर्थक तंत्र की रक्षा के लिए आवश्यक है।\nकारण (R): वन पारिस्थितिक तंत्र में प्राथमिक उत्पादक हैं और वे हवा, जल व मृदा की गुणवत्ता का पुनर्निर्माण करते हैं।\nसही उत्तर चुनिए:",
-      "questionEn": "Assertion (A): Conservation of forests and wildlife is essential to protect our life-support system.\nReason (R): Forests are primary producers in the ecological system and recreate the quality of air, water and soil.\nChoose the correct option:",
-      "options": [
-        "A और R दोनों सत्य हैं किंतु R, A की सही व्याख्या नहीं है",
-        "A सत्य है किंतु R असत्य है",
-        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है",
-        "A असत्य है किंतु R सत्य है"
-      ],
-      "optionsEn": [
-        "Both A and R are true but R is not the correct explanation of A",
-        "A is true but R is false",
-        "Both A and R are true and R is the correct explanation of A",
-        "A is false but R is true"
-      ],
-      "correctIndex": 2,
-      "explanation": "वन प्राथमिक उत्पादक होने के साथ-साथ वायु, जल व मृदा की गुणवत्ता बनाए रखते हैं, इसलिए उनका संरक्षण मानव अस्तित्व की रक्षा करता है।",
-      "explanationEn": "Forests act as primary producers and regenerate air, water and soil quality, making their conservation vital for human survival."
-    },
-    {
-      "id": "socialscience10-ch7-m14",
-      "chapterId": 7,
-      "chapterTitle": "अध्याय 7",
-      "chapterTitleEn": "Chapter 7",
-      "topicId": "socialscience10-7-t1",
-      "subTopicId": "socialscience10-7-t1-s1",
-      "topicCode": "7.1",
-      "layer": 2,
-      "difficulty": "hard",
-      "source": "ncert-exemplar",
-      "year": "NCERT Exemplar",
-      "questionType": "assertion-reason",
-      "question": "अभिकथन (A): स्थानीय समुदायों की भागीदारी के बिना दीर्घकालीन वन संरक्षण कठिन है।\nकारण (R): कई वन क्षेत्र स्थानीय समुदायों के आवास भी हैं और उनकी आजीविका व सांस्कृतिक परंपराएँ वनों से जुड़ी हैं।\nसही विकल्प चुनिए:",
-      "questionEn": "Assertion (A): Long-term forest conservation is difficult without involving local communities.\nReason (R): Many forest areas are home to traditional communities whose livelihoods and cultural traditions are linked to forests.\nChoose the correct option:",
-      "options": [
-        "A और R दोनों सत्य हैं किंतु R, A की व्याख्या नहीं है",
-        "A सत्य है किंतु R असत्य है",
-        "A असत्य है किंतु R सत्य है",
-        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है"
-      ],
-      "optionsEn": [
-        "Both A and R are true but R is not the explanation of A",
-        "A is true but R is false",
-        "A is false but R is true",
-        "Both A and R are true and R is the correct explanation of A"
-      ],
-      "correctIndex": 3,
-      "explanation": "चूँकि अनेक समुदाय वनों में निवास करते हैं और प्रकृति पूजा तथा JFM के माध्यम से वनों की रक्षा करते हैं, अतः उनकी भागीदारी संरक्षण के लिए अनिवार्य है।",
-      "explanationEn": "Because traditional communities inhabit forests and protect them via JFM and sacred traditions, their participation is vital for conservation."
-    },
-    {
-      "id": "socialscience10-ch7-m15",
-      "chapterId": 7,
-      "chapterTitle": "अध्याय 7",
-      "chapterTitleEn": "Chapter 7",
-      "topicId": "socialscience10-7-t1",
-      "subTopicId": "socialscience10-7-t1-s2",
-      "topicCode": "7.1",
-      "layer": 2,
-      "difficulty": "medium",
-      "source": "practice",
-      "year": "Board Practice",
-      "questionType": "case-based",
-      "question": "केस-आधारित प्रश्न: \"राजस्थान के अलवर जिले में पाँच गाँवों के लोगों ने 1,200 हेक्टेयर वन भूमि को अपने नियमों के अधीन लाकर शिकार पर पूर्ण रोक लगा दी और बाहरी हस्तक्षेप समाप्त कर दिया।\" इस सामुदायिक वन क्षेत्र का नाम क्या है?",
-      "questionEn": "Case-based Question: \"Inhabitants of five villages in Alwar district of Rajasthan brought 1,200 hectares of forest under their own rules, banning hunting and outside encroachments.\" What is this community-protected forest called?",
-      "options": [
-        "भैरोंदेव डाकव सेंचुरी",
-        "वाल्मीकि बाघ रिज़र्व",
-        "नवदान्य उपवन",
-        "बांधवगढ़ अभयारण्य"
-      ],
-      "optionsEn": [
-        "Bhairodev Dakav Sonchuri",
-        "Valmiki Tiger Reserve",
-        "Navdanya Grove",
-        "Bandhavgarh Sanctuary"
-      ],
-      "correctIndex": 0,
-      "explanation": "अलवर जिले के पाँच गाँवों के निवासियों ने 1,200 हेक्टेयर वन भूमि को \"भैरोंदेव डाकव सेंचुरी\" घोषित कर स्वयं के संरक्षण नियम लागू किए।",
-      "explanationEn": "Five villages in Alwar district declared 1,200 hectares of forest as the Bhairodev Dakav Sonchuri with self-made conservation rules."
-    },
-    {
-      "id": "socialscience10-ch7-m16",
-      "chapterId": 7,
-      "chapterTitle": "अध्याय 7",
-      "chapterTitleEn": "Chapter 7",
-      "topicId": "socialscience10-7-t2",
-      "subTopicId": "socialscience10-7-t2-s3",
-      "topicCode": "7.2",
-      "layer": 2,
-      "difficulty": "medium",
-      "source": "ncert-exemplar",
-      "year": "NCERT Exemplar",
-      "questionType": "case-based",
-      "question": "केस-आधारित प्रश्न: \"बिहार और ओडिशा की कुछ जनजातियाँ विवाह के समय इमली और आम के पेड़ों की पूजा करती हैं तथा ऐसे झुरमुटों को किसी भी नुकसान से बचाती हैं।\" इस संरक्षण परंपरा को क्या कहा जाता है?",
-      "questionEn": "Case-based Question: \"Certain tribes of Bihar and Odisha worship tamarind and mango trees during weddings and leave such forest patches untouched.\" What is this conservation tradition called?",
-      "options": [
-        "अवर्गीकृत खनन क्षेत्र",
-        "पवित्र उपवन (देवता के वन)",
-        "व्यापारिक बागान",
-        "आरक्षित लकड़ी डिपो"
-      ],
-      "optionsEn": [
-        "Unclassed mining zone",
-        "Sacred Groves (Forests of God)",
-        "Commercial plantation",
-        "Reserved timber depot"
-      ],
-      "correctIndex": 1,
-      "explanation": "प्रकृति पूजा पर आधारित ऐसे प्राचीन अक्षुण्ण वन-झुरमुटों को \"पवित्र उपवन\" (Sacred Groves या देवता के वन) कहा जाता है।",
-      "explanationEn": "Virgin forest patches preserved untouched due to age-old nature worship beliefs are known as Sacred Groves."
-    }
-  ],
-  "shortQuestions": [
-    {
-      "id": "socialscience10-ch7-s1",
-      "year": "NCERT",
-      "marks": 2,
-      "topicId": "socialscience10-7-t1",
-      "topicCode": "7.1",
-      "subTopicId": "socialscience10-7-t1-s1",
-      "question": "आरक्षित वन और संरक्षित वन में दो प्रमुख अंतर लिखिए।",
-      "questionEn": "State two main differences between Reserved Forests and Protected Forests.",
-      "answer": "आरक्षित वन देश के आधे से अधिक वन क्षेत्र में हैं और संरक्षण हेतु सर्वाधिक मूल्यवान हैं, जबकि संरक्षित वन लगभग एक-तिहाई क्षेत्र में हैं जिन्हें आगे नष्ट होने से बचाने के लिए सुरक्षित किया जाता है (जैसे बिहार में)।",
-      "answerEn": "Reserved forests cover more than half of total forest land and are considered most valuable for conservation, whereas protected forests cover about one-third of forest area and are protected from further depletion (e.g., in Bihar).",
-      "answerPoints": [
-        "क्षेत्रफल: आरक्षित वन देश के 50% से अधिक वन क्षेत्र में हैं; संरक्षित वन लगभग एक-तिहाई (33%) क्षेत्र में हैं।",
-        "वितरण: आरक्षित वन MP, उत्तराखंड व केरल में प्रमुख हैं; संरक्षित वन बिहार, हरियाणा, पंजाब व राजस्थान में प्रमुख हैं।"
-      ],
-      "answerPointsEn": [
-        "Share: Reserved forests cover more than 50% of total forest land; Protected forests cover nearly one-third.",
-        "Distribution: Reserved forests dominate MP, Uttarakhand and Kerala; Protected forests dominate Bihar, Haryana, Punjab and Rajasthan."
-      ]
-    },
-    {
-      "id": "socialscience10-ch7-s2",
-      "year": "NCERT",
-      "marks": 2,
-      "topicId": "socialscience10-7-t1",
-      "topicCode": "7.1",
-      "subTopicId": "socialscience10-7-t1-s4",
-      "question": "भारतीय वन्य जीव (संरक्षण) अधिनियम 1972 के दो प्रमुख प्रावधान लिखिए।",
-      "questionEn": "Write two major provisions of the Indian Wildlife (Protection) Act, 1972.",
-      "answer": "1972 के अधिनियम के तहत संकटग्रस्त जातियों के शिकार पर प्रतिबंध लगाया गया, उनके आवासों को कानूनी रक्षण दिया गया तथा जंगली जीवों के व्यापार पर रोक लगाई गई।",
-      "answerEn": "Under the 1972 Act, hunting of endangered species was banned, habitats were given legal protection and trade in wildlife was restricted.",
-      "answerPoints": [
-        "सारे भारत में रक्षित जातियों की सूची प्रकाशित कर शिकार पर प्रतिबंध लगाया गया।",
-        "वन्य जीवों के आवासों को कानूनी सुरक्षा दी गई तथा राष्ट्रीय उद्यान व पशुविहार स्थापित हुए।",
-        "जंगली जीवों व उनके अंगों के अवैध व्यापार पर कड़ी रोक लगाई गई।"
-      ],
-      "answerPointsEn": [
-        "An all-India list of protected species was published and hunting was banned.",
-        "Habitats were given legal protection alongside establishment of national parks and sanctuaries.",
-        "Trade in wildlife and animal products was strictly restricted."
-      ]
-    },
-    {
-      "id": "socialscience10-ch7-s3",
-      "year": "NCERT Exemplar",
-      "marks": 2,
-      "topicId": "socialscience10-7-t2",
-      "topicCode": "7.2",
-      "subTopicId": "socialscience10-7-t2-s4",
-      "question": "‘पवित्र उपवन’ (Sacred Groves) से क्या आशय है? भारत से दो उदाहरण दीजिए।",
-      "questionEn": "What are \"Sacred Groves\"? Give two examples from India.",
-      "answer": "प्रकृति पूजा के जनजातीय विश्वासों के कारण देवता का वन मानकर अक्षुण्ण रखे गए कौमार्य वन क्षेत्रों को पवित्र उपवन कहते हैं। उदाहरण: मुंडा-संथाल द्वारा महुआ व कदंब तथा बिहार-ओडिशा की जनजातियों द्वारा इमली व आम की पूजा।",
-      "answerEn": "Sacred Groves are patches of virgin forest left untouched as \"forests of God\" due to age-old nature worship beliefs. Examples: Mundas/Santhals worshipping mahua and kadamba; Bihar/Odisha tribes worshipping tamarind and mango.",
-      "answerPoints": [
-        "स्थानीय लोग धार्मिक आस्था के कारण इन वन-झुरमुटों में पेड़ों को कोई नुकसान नहीं पहुँचाते।",
-        "उदाहरण: छोटानागपुर में महुआ-कदंब (मुंडा-संथाल) तथा बिहार व ओडिशा में विवाह पर इमली-आम के पेड़ों की पूजा।"
-      ],
-      "answerPointsEn": [
-        "Local communities leave these forest patches untouched out of religious reverence.",
-        "Examples: Mahua and kadamba trees by Mundas/Santhals; tamarind and mango trees by tribes of Bihar and Odisha."
-      ]
-    },
-    {
-      "id": "socialscience10-ch7-s4",
-      "year": "Board Practice",
-      "marks": 2,
-      "topicId": "socialscience10-7-t2",
-      "topicCode": "7.2",
-      "subTopicId": "socialscience10-7-t2-s3",
-      "question": "संयुक्त वन प्रबंधन (JFM) क्या है और इसकी शुरुआत कब व कहाँ हुई?",
-      "questionEn": "What is Joint Forest Management (JFM), and when and where did it formally start?",
-      "answer": "संयुक्त वन प्रबंधन (JFM) क्षरित वनों के बचाव व पुनर्स्थापन में स्थानीय ग्राम समुदायों और वन विभाग के सहयोग का कार्यक्रम है। इसकी औपचारिक शुरुआत 1988 में ओडिशा से हुई।",
-      "answerEn": "Joint Forest Management (JFM) involves local village communities in protecting and restoring degraded forests alongside the Forest Department. It formally began in 1988 in Odisha.",
-      "answerPoints": [
-        "औपचारिक शुरुआत: वर्ष 1988 में ओडिशा राज्य के पहले प्रस्ताव से।",
-        "लाभ: ग्रामीण समितियाँ वनों की रक्षा करती हैं और बदले में गैर-इमारती वन उत्पाद व इमारती लकड़ी के लाभ में हिस्सेदार बनती हैं।"
-      ],
-      "answerPointsEn": [
-        "Formal start: In 1988 when Odisha passed the first JFM resolution.",
-        "Mechanism: Village institutions protect degraded forests and share non-timber produce and harvested timber benefits."
-      ]
-    },
-    {
-      "id": "socialscience10-ch7-s5",
-      "year": "Board Practice",
-      "marks": 2,
-      "topicId": "socialscience10-7-t2",
-      "topicCode": "7.2",
-      "subTopicId": "socialscience10-7-t2-s1",
-      "question": "भारत के किन्हीं चार प्रमुख बाघ आरक्षित क्षेत्रों के नाम उनके राज्यों सहित लिखिए।",
-      "questionEn": "Name any four major Tiger Reserves of India along with their respective states.",
-      "answer": "भारत के चार प्रमुख बाघ आरक्षित क्षेत्र हैं: कॉर्बेट (उत्तराखंड), सुंदरबन (पश्चिम बंगाल), बांधवगढ़ (मध्य प्रदेश) और सरिस्का (राजस्थान)।",
-      "answerEn": "Four major Tiger Reserves in India are Corbett (Uttarakhand), Sundarbans (West Bengal), Bandhavgarh (Madhya Pradesh) and Sariska (Rajasthan).",
-      "answerPoints": [
-        "कॉर्बेट राष्ट्रीय उद्यान — उत्तराखंड; सुंदरबन राष्ट्रीय उद्यान — पश्चिम बंगाल।",
-        "बांधवगढ़ राष्ट्रीय उद्यान — मध्य प्रदेश; सरिस्का वन्य जीव पशुविहार — राजस्थान (बिहार में वाल्मीकि टाइगर रिज़र्व)।"
-      ],
-      "answerPointsEn": [
-        "Corbett National Park — Uttarakhand; Sundarbans National Park — West Bengal.",
-        "Bandhavgarh National Park — Madhya Pradesh; Sariska Wildlife Sanctuary — Rajasthan (and Valmiki in Bihar)."
-      ]
-    },
-    {
-      "id": "socialscience10-ch7-s6",
-      "year": "NCERT",
-      "marks": 2,
-      "topicId": "socialscience10-7-t2",
-      "topicCode": "7.2",
-      "subTopicId": "socialscience10-7-t2-s2",
-      "question": "‘चिपको आंदोलन’ और ‘बीज बचाओ आंदोलन’ का पर्यावरण संरक्षण में क्या योगदान रहा?",
-      "questionEn": "What was the contribution of the \"Chipko Movement\" and \"Beej Bachao Andolan\" to environmental conservation?",
-      "answer": "चिपको आंदोलन ने हिमालय में वन कटाई रोककर स्थानीय प्रजातियों के वनीकरण को सफल बनाया, जबकि टिहरी के बीज बचाओ आंदोलन ने रसायन-मुक्त पारंपरिक विविध खेती को सिद्ध किया।",
-      "answerEn": "The Chipko Movement halted deforestation in the Himalayas and proved community afforestation with native species works, while Beej Bachao Andolan in Tehri proved chemical-free diversified traditional farming is viable.",
-      "answerPoints": [
-        "चिपको आंदोलन: अहिंसक जन-प्रतिरोध से वृक्ष कटाई रोकी और सामुदायिक वनीकरण को बढ़ावा दिया।",
-        "बीज बचाओ आंदोलन (टिहरी): सिंथेटिक रसायनों के बिना पारंपरिक बीजों से विविध फसल उत्पादन का सफल उदाहरण।"
-      ],
-      "answerPointsEn": [
-        "Chipko Movement: Stopped commercial felling through non-violent protest and promoted native afforestation.",
-        "Beej Bachao Andolan (Tehri): Demonstrated sustainable diversified cropping without synthetic chemicals."
-      ]
-    }
-  ],
-  "longQuestions": [
-    {
-      "id": "socialscience10-ch7-l1",
-      "year": "NCERT",
-      "marks": 5,
-      "topicId": "socialscience10-7-t1",
-      "topicCode": "7.1",
-      "subTopicId": "socialscience10-7-t1-s1",
-      "question": "भारत में वनों के प्रकार और वितरण का विस्तार से वर्णन कीजिए।",
-      "questionEn": "Describe the types and distribution of forests in India in detail.",
-      "answer": "भारत में वनों का स्वामित्व और प्रबंधन मुख्यतः वन विभाग के हाथ में है जिसे आरक्षित, संरक्षित और अवर्गीकृत तीन श्रेणियों में बाँटा जाता है। आरक्षित वन 50% से अधिक, संरक्षित वन लगभग एक-तिहाई और अवर्गीकृत वन पूर्वोत्तर व गुजरात में प्रमुख हैं।",
-      "answerEn": "In India, forests are largely owned and managed by the Forest Department and classified into Reserved, Protected and Unclassed forests. Reserved forests account for over 50%, Protected for nearly one-third, and Unclassed dominate the North-eastern states and parts of Gujarat.",
-      "answerPoints": [
-        "आरक्षित वन (Reserved Forests): देश के आधे से अधिक वन क्षेत्र; वन एवं वन्य जीवन संरक्षण की दृष्टि से सर्वाधिक मूल्यवान।",
-        "आरक्षित वनों के प्रमुख राज्य: मध्य प्रदेश, जम्मू-कश्मीर, आंध्र प्रदेश, उत्तराखंड, केरल, तमिलनाडु, पश्चिम बंगाल, महाराष्ट्र।",
-        "संरक्षित वन (Protected Forests): कुल वन क्षेत्र का लगभग एक-तिहाई हिस्सा; इन्हें और नष्ट होने से बचाने हेतु सुरक्षा।",
-        "संरक्षित वनों के प्रमुख राज्य: बिहार, हरियाणा, पंजाब, हिमाचल प्रदेश, ओडिशा और राजस्थान।",
-        "अवर्गीकृत वन (Unclassed Forests): सरकार, व्यक्तियों और समुदायों के स्वामित्व वाले वन व बंजर भूमि (पूर्वोत्तर राज्य व गुजरात)।",
-        "स्थायी वन क्षेत्र: आरक्षित व संरक्षित वन मिलकर स्थायी वन बनाते हैं; मध्य प्रदेश में कुल वन का 75% स्थायी वन है।"
-      ],
-      "answerPointsEn": [
-        "Reserved Forests: Over half of total forest land; regarded as most valuable for forest and wildlife conservation.",
-        "Major states with Reserved Forests: MP, J&K, Andhra Pradesh, Uttarakhand, Kerala, Tamil Nadu, West Bengal, Maharashtra.",
-        "Protected Forests: Nearly one-third of total forest area; safeguarded from further depletion.",
-        "Major states with Protected Forests: Bihar, Haryana, Punjab, Himachal Pradesh, Odisha and Rajasthan.",
-        "Unclassed Forests: Owned by government, individuals and communities (all North-eastern states and parts of Gujarat).",
-        "Permanent Forest Estates: Reserved and protected forests combined; MP has 75% of its forest area under this category."
-      ]
-    },
-    {
-      "id": "socialscience10-ch7-l2",
-      "year": "NCERT",
-      "marks": 5,
-      "topicId": "socialscience10-7-t1",
-      "topicCode": "7.1",
-      "subTopicId": "socialscience10-7-t1-s4",
-      "question": "जैव विविधता क्या है? भारत में वन और वन्य जीवन संरक्षण के लिए समुदाय आधारित और सरकारी प्रयासों की समीक्षा कीजिए।",
-      "questionEn": "What is biodiversity? Review the government and community-based initiatives for conserving forests and wildlife in India.",
-      "answer": "जैव विविधता जीवमंडल के सभी जीवों की पारिस्थितिक विविधता है। इसके संरक्षण के लिए सरकार ने 1972 का वन्य जीव अधिनियम और 1973 का प्रोजेक्ट टाइगर लागू किया, जबकि समुदायों ने चिपको, भैरोंदेव डाकव सेंचुरी, बीज बचाओ, पवित्र उपवन व JFM के माध्यम से रक्षा की।",
-      "answerEn": "Biodiversity is the ecological variety of living beings in the biosphere. For its conservation, the government enacted the Wildlife Protection Act (1972) and Project Tiger (1973), while communities contributed through Chipko, Bhairodev Dakav Sonchuri, Beej Bachao, Sacred Groves and JFM.",
-      "answerPoints": [
-        "जैव विविधता: वनस्पति, प्राणी व सूक्ष्मजीवों का परस्पर निर्भर जाल जो हवा, जल व मृदा की गुणवत्ता बनाए रखता है।",
-        "सरकारी कानून: भारतीय वन्य जीव (संरक्षण) अधिनियम 1972 द्वारा शिकार पर रोक व राष्ट्रीय उद्यानों की स्थापना।",
-        "प्रोजेक्ट टाइगर (1973): बाघों की घटती संख्या रोकने व बड़े जैव-प्रकारों के संरक्षण हेतु कॉर्बेट, सुंदरबन आदि रिज़र्व।",
-        "जन-आंदोलन: हिमालय में चिपको आंदोलन, टिहरी में बीज बचाओ आंदोलन तथा सरिस्का में खनन-विरोधी संघर्ष।",
-        "स्व-नियमन व सह-प्रबंधन: अलवर में भैरोंदेव डाकव सेंचुरी (1,200 हेक्टेयर) और ओडिशा से JFM (1988) कार्यक्रम।",
-        "सांस्कृतिक परंपरा: पवित्र उपवन (महुआ-कदंब, इमली-आम) और बिश्नोई समुदाय द्वारा वन्य जीव रक्षा।"
-      ],
-      "answerPointsEn": [
-        "Biodiversity: Interdependent web of flora, fauna and micro-organisms recreating air, water and soil quality.",
-        "Legal framework: Wildlife Protection Act (1972) banned hunting, protected habitats and restricted trade.",
-        "Project Tiger (1973): Established reserves like Corbett, Sundarbans, Bandhavgarh and Valmiki to save tigers and biotypes.",
-        "People's movements: Chipko Movement in the Himalayas, Beej Bachao in Tehri, and anti-mining struggles in Sariska.",
-        "Self-rule & Co-management: Bhairodev Dakav Sonchuri in Alwar (1,200 ha) and Joint Forest Management (1988).",
-        "Cultural traditions: Sacred Groves (mahua-kadamba, tamarind-mango) and Bishnoi community wildlife protection."
-      ]
-    },
-    {
-      "id": "socialscience10-ch7-l3",
-      "year": "NCERT Exemplar",
-      "marks": 5,
-      "topicId": "socialscience10-7-t2",
-      "topicCode": "7.2",
-      "subTopicId": "socialscience10-7-t2-s1",
-      "question": "प्रोजेक्ट टाइगर पर एक विस्तृत टिप्पणी लिखिए—इसके प्रारंभ होने के कारण, प्रमुख उद्देश्य तथा भारत के पाँच प्रमुख बाघ आरक्षित क्षेत्रों का उल्लेख कीजिए।",
-      "questionEn": "Write a detailed note on Project Tiger—explaining reasons for its launch, main objectives and five major Tiger Reserves of India.",
-      "answer": "1973 में बाघों की आबादी घटकर 1,827 रह जाने पर भारत सरकार ने प्रोजेक्ट टाइगर शुरू किया। इसका उद्देश्य न केवल बाघों को बचाना है बल्कि बड़े जैव-प्रकारों का संरक्षण करना है। कॉर्बेट, सुंदरबन, बांधवगढ़, सरिस्का और पेरियार प्रमुख बाघ रिज़र्व हैं।",
-      "answerEn": "Launched in 1973 when India's tiger count fell to 1,827, Project Tiger aims both to protect the endangered tiger and to preserve large biotypes. Corbett, Sundarbans, Bandhavgarh, Sariska and Periyar are five major reserves.",
-      "answerPoints": [
-        "प्रारंभ: वर्ष 1973 में, जब बाघों की संख्या सदी के आरंभ के 55,000 से घटकर मात्र 1,827 रह गई थी।",
-        "गिरावट के कारण: खाल व हड्डियों के लिए अवैध शिकार व व्यापार, आवास का सिकुड़ना, शिकार प्रजातियों में कमी और जनसंख्या वृद्धि।",
-        "भारत-नेपाल संदर्भ: विश्व के दो-तिहाई बाघ इन दोनों देशों में होने से तस्करी का भारी दबाव था।",
-        "मुख्य उद्देश्य: संकटग्रस्त बाघ के साथ-साथ बड़े आकार के पारिस्थितिक जैव-प्रकारों (Biotypes) की रक्षा करना।",
-        "प्रमुख 5 रिज़र्व: (1) कॉर्बेट (उत्तराखंड), (2) सुंदरबन (पश्चिम बंगाल), (3) बांधवगढ़ (मध्य प्रदेश), (4) सरिस्का (राजस्थान), (5) पेरियार (केरल)।",
-        "बिहार में वाल्मीकि टाइगर रिज़र्व (पश्चिमी चंपारण) भी इस नेटवर्क का महत्वपूर्ण हिस्सा है।"
-      ],
-      "answerPointsEn": [
-        "Launch: Started in 1973 when the tiger population fell from ~55,000 to just 1,827.",
-        "Causes of decline: Poaching for skins and bones, shrinking habitats, prey depletion and growing human population.",
-        "India-Nepal context: Hosting two-thirds of the world's surviving tigers made both nations prime poaching targets.",
-        "Dual aim: Protecting the endangered tiger and preserving sizeable natural biotypes.",
-        "Five major reserves: (1) Corbett (Uttarakhand), (2) Sundarbans (WB), (3) Bandhavgarh (MP), (4) Sariska (Rajasthan), (5) Periyar (Kerala).",
-        "Valmiki Tiger Reserve in West Champaran, Bihar is also part of this national conservation network."
-      ]
-    },
-    {
-      "id": "socialscience10-ch7-l4",
-      "year": "Board Practice",
-      "marks": 5,
-      "topicId": "socialscience10-7-t2",
-      "topicCode": "7.2",
-      "subTopicId": "socialscience10-7-t2-s4",
-      "question": "पवित्र उपवन (Sacred Groves) और प्रकृति-पूजा की परंपरा ने भारत में जैव विविधता को कैसे सुरक्षित रखा है? पांच बिंदुओं में स्पष्ट कीजिए।",
-      "questionEn": "How have Sacred Groves and traditions of nature worship helped preserve biodiversity in India? Explain in five points.",
-      "answer": "आदिकाल से प्रकृति-पूजा पर आधारित विश्वासों ने भारत के कई कौमार्य वनों को पवित्र उपवन (देवता के वन) के रूप में बचाया है। इनमें स्थानीय हस्तक्षेप वर्जित होने से दुर्लभ वृक्षों और वन्य जीवों को प्राकृतिक आश्रय मिला है।",
-      "answerEn": "Age-old beliefs in nature worship have preserved virgin forests across India as Sacred Groves (forests of God). Strict traditional prohibition of interference has given rare trees and wildlife safe natural refuges.",
-      "answerPoints": [
-        "कौमार्य वनों की रक्षा: पवित्र उपवनों में स्थानीय लोग न स्वयं पेड़ काटते हैं और न बाहरी हस्तक्षेप होने देते हैं।",
-        "जनजातीय वृक्ष पूजा: छोटानागपुर में मुंडा व संथाल महुआ और कदंब के पेड़ों का संरक्षण करते हैं।",
-        "विवाह एवं सांस्कृतिक अनुष्ठान: ओडिशा और बिहार की जनजातियाँ विवाह में इमली व आम के वृक्ष की पूजा करती हैं।",
-        "धार्मिक प्रतीक वृक्ष: भारतीय समाज में पीपल और वटवृक्ष को पवित्र मानकर काटा नहीं जाता।",
-        "जीव-जंतु संरक्षण: राजस्थान के बिश्नोई गाँवों के आसपास काला हिरण, चिंकारा, नीलगाय और मोर निर्भय विचरण करते हैं।",
-        "पारिस्थितिक परिणाम: ये क्षेत्र स्थानीय जल स्रोतों, औषधीय पौधों और लुप्तप्राय जीवों के प्राकृतिक बीज-कोष बन गए हैं।"
-      ],
-      "answerPointsEn": [
-        "Virgin forest protection: Local people leave Sacred Groves completely untouched and forbid external interference.",
-        "Tribal tree reverence: Mundas and Santhals in Chota Nagpur preserve mahua and kadamba trees.",
-        "Wedding & cultural rituals: Tribals of Odisha and Bihar worship tamarind and mango trees during weddings.",
-        "Pan-Indian sacred trees: Peepal and banyan trees are revered and protected from felling across Indian communities.",
-        "Faunal protection: Around Bishnoi villages in Rajasthan, blackbuck, chinkara, nilgai and peacocks live safely with villagers.",
-        "Ecological outcome: These groves act as natural gene banks for medicinal plants, local springs and rare wildlife."
-      ]
-    }
-  ],
-  "fullNotesHtml": "<h2>वन एवं वन्य जीव संसाधन (Forest and Wildlife Resources)</h2><p>पृथ्वी पर सूक्ष्म जीवाणुओं और बैक्टीरिया, जोंक से लेकर वटवृक्ष, हाथी और ब्लू व्हेल तक करोड़ों जीवधारी निवास करते हैं। यह संपूर्ण आवासीय स्थल जिसमें हम रहते हैं, अत्यधिक जैव विविधता से भरा हुआ है। मनुष्य और अन्य सभी जीवधारी एक जटिल पारिस्थितिक तंत्र का निर्माण करते हैं, जिसमें हम केवल एक हिस्सा हैं और अपने अस्तित्व के लिए इसके विभिन्न तत्वों पर निर्भर रहते हैं—जैसे वनस्पति, पशु और सूक्ष्मजीव हवा, जल और मृदा की गुणवत्ता का पुनर्निर्माण करते हैं।</p><p>भारत विश्व के उन चुनिंदा देशों में से एक है जहाँ जैव उपजातियों की अत्यधिक समृद्ध विविधता पाई जाती है। किंतु पिछले कुछ दशकों में आवास विनाश, जंगली जानवरों के शिकार, पर्यावरणीय प्रदूषण, दावानल और औपनिवेशिक व आधुनिक विकास परियोजनाओं के कारण वन और वन्य जीवों पर भारी संकट आया है। इसलिए भारत में कानूनी संरक्षण, बाघ परियोजना और स्थानीय समुदायों द्वारा वन रक्षा के प्रयास परीक्षा के लिए अत्यंत महत्वपूर्ण हैं।</p><h3>1. जैव विविधता, पारिस्थितिक तंत्र और भारत में वनस्पति-प्राणिजात</h3><p>वन पारिस्थितिक तंत्र में प्राथमिक उत्पादक होते हैं जिन पर दूसरे सभी जीव निर्भर करते हैं। वन्य जीवन और कृषि फसल उपजातियों में अत्यधिक जैव विविधता पाई जाती है, जो आकार और कार्य में भिन्न होते हुए भी अंतर्निर्भर तंत्र के माध्यम से आपस में गुँथे होते हैं।</p><p>नारक लपचन (एनसीईआरटी के अनुसार हिमालय क्षेत्र) और विविध वन्य जीवों का संरक्षण केवल सौंदर्य या पर्यटन के लिए नहीं है, बल्कि यह हमारे जीवन-समर्थक साधनों—जल, वायु और मृदा—की रक्षा करता है। यही कारण है कि वनों व वन्य जीवों का संरक्षण पारिस्थितिक विविधता के साथ-साथ हमारी आनुवंशिक विविधता (जैसे कृषि फसलों व मछलियों की विभिन्न किस्में) को भी सुरक्षित रखता है।</p><ul><li>जैव विविधता (Biodiversity): वन्य जीवन और कृषि फसल उपजातियों में पाई जाने वाली विविधता जो पारिस्थितिक अंतर्निर्भरता बनाती है।</li><li>प्राथमिक उत्पादक: वन और हरे पौधे जो सौर ऊर्जा को जैव ऊर्जा में बदलकर संपूर्ण खाद्य शृंखला का आधार बनते हैं।</li><li>आनुवंशिक विविधता: पारंपरिक बीजों व औषधीय पौधों की रक्षा खेती और मत्स्य पालन की निरंतरता के लिए अनिवार्य है।</li></ul><h3>2. भारतीय वन्य जीव (संरक्षण) अधिनियम 1972 और कानूनी संरक्षण</h3><p>1960 और 1970 के दशकों के दौरान पर्यावरण संरक्षकों ने राष्ट्रीय वन्य जीव सुरक्षा कार्यक्रम की जोरदार माँग की। इसके परिणामस्वरूप 1972 में &quot;भारतीय वन्य जीव (संरक्षण) अधिनियम&quot; लागू किया गया, जिसमें वन्य जीवों के आवास रक्षण के अनेक प्रावधान थे। सारे भारत में रक्षित जातियों की सूची प्रकाशित की गई और बची हुई संकटग्रस्त जातियों के शिकार पर रोक, आवासों के कानूनी रक्षण तथा जंगली जीवों के व्यापार पर प्रतिबंध पर बल दिया गया।</p><p>बाद में केंद्रीय सरकार व कई राज्य सरकारों ने राष्ट्रीय उद्यान और वन्य जीव पशुविहार स्थापित किए। 1980 और 1986 के वन्य जीव अधिनियमों के तहत सैकड़ों तितलियों, पतंगों, भृंगों और एक ड्रैगनफ्लाई को भी संरक्षित जातियों में जोड़ा गया। 1991 में पहली बार पौधों की भी छह जातियों को इस सूची में शामिल किया गया।</p><ul><li>वन्य जीव संरक्षण अधिनियम (1972): शिकार पर प्रतिबंध, आवासों का कानूनी रक्षण व वन्य जीव व्यापार पर रोक।</li><li>विशेष संरक्षण परियोजनाएँ: बाघ (1973), एक सींग वाला गैंडा, कश्मीरी हिरण (हंगुल), तीन प्रकार के मगरमच्छ (स्वच्छ जल, लवणीय जल व घड़ियाल), एशियाई शेर आदि।</li><li>पूर्ण व आंशिक कानूनी सुरक्षा वाली प्रजातियाँ: भारतीय हाथी, काला हिरण (चिंकारा), भारतीय गोडावण (ग्रेट इंडियन बस्टर्ड) और हिम तेंदुआ।</li><li>1980/1986 संशोधन: कीटों-तितलियों को संरक्षण; 1991 में पहली बार 6 पादप प्रजातियाँ सूची में जुड़ीं।</li></ul><h3>3. प्रोजेक्ट टाइगर (1973) और प्रमुख बाघ आरक्षित क्षेत्र</h3><p>वन्य जीव संरचना में बाघ एक महत्वपूर्ण जंगली जाति है। 1973 में अधिकारियों ने पाया कि देश में बाघों की संख्या सदी के आरंभ की अनुमानित 55,000 से घटकर मात्र 1,827 रह गई है। बाघों को मारकर उनकी खाल व हड्डियों का एशियाई देशों में पारंपरिक औषधियों के लिए अवैध व्यापार, आवास का सिकुड़ना, भोजन के लिए आवश्यक जंगली उपजातियों का कम होना और जनसंख्या वृद्धि इसके मुख्य कारण थे। चूँकि भारत और नेपाल दुनिया की दो-तिहाई बाघ आबादी को आवास उपलब्ध कराते हैं, इसलिए ये देश शिकार व तस्करी के प्रमुख निशाने पर थे।</p><p>विश्व की सबसे बेहतरीन वन्य जीव परियोजनाओं में से एक &quot;प्रोजेक्ट टाइगर&quot; की शुरुआत 1973 में हुई। बाघ संरक्षण मात्र एक संकटग्रस्त जाति को बचाने का प्रयास नहीं है, बल्कि इसका उद्देश्य बहुत बड़े आकार के जैव-प्रकारों (Biotypes) को भी बचाना है। उत्तराखंड में कॉर्बेट राष्ट्रीय उद्यान, पश्चिम बंगाल में सुंदरबन राष्ट्रीय उद्यान, मध्य प्रदेश में बांधवगढ़, राजस्थान में सरिस्का, असम में मानस और केरल में पेरियार भारत के प्रमुख बाघ रिज़र्व हैं। बिहार में वाल्मीकि नगर (पश्चिमी चंपारण) एक प्रसिद्ध बाघ आरक्षित क्षेत्र है।</p><ul><li>प्रोजेक्ट टाइगर प्रारंभ: वर्ष 1973 (1973 में भारत में बाघों की संख्या घटकर 1,827 रह गई थी)।</li><li>प्रमुख कारण: अवैध शिकार व व्यापार (खाल व हड्डियाँ), घटता आवास व शिकार आधार।</li><li>प्रमुख राष्ट्रीय बाघ रिज़र्व: जिम कॉर्बेट (उत्तराखंड), सुंदरबन (पश्चिम बंगाल), बांधवगढ़ (मध्य प्रदेश), सरिस्का (राजस्थान), मानस (असम), पेरियार (केरल)।</li><li>बिहार का प्रमुख रिज़र्व: वाल्मीकि टाइगर रिज़र्व (पश्चिमी चंपारण)।</li></ul><h3>4. वनों के प्रकार और प्रशासनिक वितरण (आरक्षित, संरक्षित, अवर्गीकृत)</h3><p>भारत में वन और वन्य जीव संसाधनों का स्वामित्व व प्रबंधन प्रत्यक्ष या परोक्ष रूप से सरकार के हाथ में है, जिसे वन विभाग या अन्य विभागों द्वारा नियंत्रित किया जाता है। प्रशासनिक दृष्टि से इन्हें तीन श्रेणियों में बाँटा गया है: आरक्षित वन (Reserved Forests), संरक्षित वन (Protected Forests) और अवर्गीकृत वन (Unclassed Forests)।</p><p>आरक्षित और संरक्षित वनों को &quot;स्थायी वन क्षेत्र&quot; (Permanent Forest Estates) भी कहा जाता है जिनका रखरखाव इमारती लकड़ी और अन्य वन उत्पादों तथा उनके बचाव के लिए किया जाता है। मध्य प्रदेश में स्थायी वनों के अंतर्गत सर्वाधिक क्षेत्र है जो इसके कुल वन क्षेत्र का लगभग 75 प्रतिशत है। बिहार, हरियाणा, पंजाब, हिमाचल प्रदेश, ओडिशा और राजस्थान में अपने कुल वनों का एक बड़ा हिस्सा &quot;संरक्षित वनों&quot; के अंतर्गत आता है।</p><ul><li>आरक्षित वन: देश के आधे से अधिक वन क्षेत्र आरक्षित घोषित हैं; वन व वन्य प्राणियों के संरक्षण की दृष्टि से सर्वाधिक मूल्यवान। (मध्य प्रदेश, जम्मू-कश्मीर, आंध्र प्रदेश, उत्तराखंड, केरल, तमिलनाडु, पश्चिम बंगाल, महाराष्ट्र)।</li><li>संरक्षित वन: वन विभाग के अनुसार देश के कुल वन क्षेत्र का लगभग एक-तिहाई हिस्सा संरक्षित है; इन्हें और अधिक नष्ट होने से बचाने के लिए सुरक्षा दी जाती है (बिहार, हरियाणा, पंजाब, हिमाचल प्रदेश, ओडिशा, राजस्थान)।</li><li>अवर्गीकृत वन: अन्य सभी प्रकार के वन और बंजर भूमि जो सरकार, व्यक्तियों और समुदायों के स्वामित्व में होते हैं (पूर्वोत्तर के सभी राज्य और गुजरात का कुछ भाग, जहाँ स्थानीय समुदाय प्रबंधन करते हैं)।</li></ul><h3>5. समुदाय और वन संरक्षण — जन-आंदोलन व JFM</h3><p>भारत में वन केवल सरकारी संपत्ति नहीं हैं बल्कि कई मानव प्रजातियों के आवास भी हैं। अनेक क्षेत्रों में स्थानीय समुदायों ने सरकारी अधिकारियों के साथ मिलकर अपने आवास स्थलों के संरक्षण के लिए संघर्ष किया है। राजस्थान के सरिस्का बाघ रिज़र्व में गाँव वालों ने वन्य जीव संरक्षण अधिनियम के तहत खनन कार्य बंद करवाने के लिए संघर्ष किया। अलवर जिले के पाँच गाँवों के लोगों ने तो 1,200 हेक्टेयर वन भूमि को &quot;भैरोंदेव डाकव सेंचुरी&quot; घोषित कर दिया, जहाँ शिकार वर्जित है और बाहरी लोगों की घुसपैठ से वन्य जीवन की रक्षा की जाती है।</p><p>हिमालय में प्रसिद्ध &quot;चिपको आंदोलन&quot; ने न केवल कई क्षेत्रों में वन कटाई को रोका, बल्कि यह भी दिखाया कि स्थानीय पौधों की जातियों को प्रयोग में लाकर सामुदायिक वनीकरण अभियान को सफल बनाया जा सकता है। टिहरी के किसानों के &quot;बीज बचाओ आंदोलन&quot; और &quot;नवदान्य&quot; ने दिखाया कि रासायनिक उर्वरकों के बिना भी विविध फसलों का आर्थिक रूप से व्यवहार्य उत्पादन संभव है। भारत में &quot;संयुक्त वन प्रबंधन&quot; (JFM) कार्यक्रम 1988 में ओडिशा द्वारा पहला प्रस्ताव पास करने के बाद औपचारिक रूप से प्रारंभ हुआ, जिसमें स्थानीय ग्राम संस्थाएँ क्षरित वनों के बचाव का कार्य करती हैं और बदले में गैर-इमारती वन उत्पादों व इमारती लकड़ी के लाभ में हिस्सेदार होती हैं।</p><ul><li>चिपको आंदोलन (उत्तराखंड/हिमालय): पेड़ों से चिपककर कटाई का अहिंसक विरोध और स्थानीय प्रजातियों के साथ सामुदायिक वनीकरण।</li><li>भैरोंदेव डाकव सेंचुरी (अलवर, राजस्थान): 5 गाँवों द्वारा 1,200 हेक्टेयर वन भूमि के स्वयं के नियम बनाकर संरक्षण।</li><li>बीज बचाओ आंदोलन व नवदान्य (टिहरी): रासायनिक उर्वरकों के बिना पारंपरिक विविध फसलों की खेती।</li><li>संयुक्त वन प्रबंधन (JFM, 1988): ओडिशा से औपचारिक शुरुआत; वन विभाग व स्थानीय ग्रामीणों के बीच सह-प्रबंधन व लाभ साझाकरण।</li></ul><h3>6. पवित्र उपवन (Sacred Groves) — प्रकृति पूजा की परंपरा</h3><p>प्रकृति की पूजा सदियों पुराना जनजातीय विश्वास रहा है जिसका आधार प्रकृति के हर रूप की रक्षा करना है। इन्हीं विश्वासों ने विभिन्न वनों को मूल एवं कौमार्य रूप में बचाकर रखा है जिन्हें &quot;पवित्र पेड़ों के झुरमुट&quot; या &quot;देवता के वन&quot; (Sacred Groves) कहा जाता है। वनों के इन भागों में या बड़े हिस्से में स्थानीय लोग न तो स्वयं घुसते हैं और न किसी और को छेड़छाड़ करने देते हैं।</p><p>कुछ समाज कुछ विशेष पेड़ों की पूजा करते हैं और आदिकाल से उनका संरक्षण करते आ रहे हैं। छोटानागपुर क्षेत्र में मुंडा और संथाल जनजातियाँ महुआ और कदंब के पेड़ों की पूजा करती हैं। ओडिशा और बिहार की जनजातियाँ शादी के दौरान इमली और आम के पेड़ की पूजा करती हैं। बहुत से भारतीय समाज पीपल और वटवृक्ष को पवित्र मानते हैं, तथा राजस्थान के बिश्नोई गाँवों के आसपास काले हिरण, चिंकारा, नीलगाय और मोरों के झुंड को समुदाय का अभिन्न अंग मानकर रक्षा की जाती है।</p><ul><li>छोटानागपुर (मुंडा व संथाल जनजाति): महुआ (Bassia latifolia) और कदंब (Anthocaphalus cadamba) के वृक्षों की पूजा।</li><li>ओडिशा और बिहार की जनजातियाँ: विवाह संस्कारों में इमली (Tamarindus indica) व आम (Mangifera indica) के वृक्षों की पूजा।</li><li>बिश्नोई समुदाय (राजस्थान): खेजड़ी वृक्ष, काला हिरण, चिंकारा, नीलगाय व मोर का सामुदायिक संरक्षण।</li></ul><h3>भारत में वनों के प्रशासनिक वर्गों की तुलनात्मक सारणी</h3><table><thead><tr><th>वन वर्ग</th><th>कुल वन क्षेत्र में हिस्सा</th><th>प्रमुख विशेषता</th><th>प्रमुख राज्य</th></tr></thead><tbody><tr><td>आरक्षित वन (Reserved)</td><td>50% से अधिक</td><td>वन्य जीवन संरक्षण की दृष्टि से सर्वाधिक मूल्यवान व कठोर नियंत्रण</td><td>मध्य प्रदेश, उत्तराखंड, केरल, पश्चिम बंगाल, महाराष्ट्र</td></tr><tr><td>संरक्षित वन (Protected)</td><td>लगभग एक-तिहाई (1/3)</td><td>और अधिक क्षरण से बचाने के लिए सुरक्षित स्थायी वन क्षेत्र</td><td>बिहार, हरियाणा, पंजाब, हिमाचल प्रदेश, राजस्थान, ओडिशा</td></tr><tr><td>अवर्गीकृत वन (Unclassed)</td><td>शेष भाग (~16%)</td><td>सरकार, व्यक्तियों व स्थानीय समुदायों के स्वामित्व वाले वन</td><td>सभी पूर्वोत्तर राज्य तथा गुजरात के भाग</td></tr></tbody></table><h3>केस-अध्ययन और एनसीईआरटी विश्लेषण</h3><h4>केस-1: अलवर की भैरोंदेव डाकव सेंचुरी — स्व-नियमन का मॉडल</h4><p>राजस्थान के अलवर जिले के पाँच गाँवों के निवासियों ने सरकारी मदद के बिना 1,200 हेक्टेयर वन भूमि को &quot;भैरोंदेव डाकव सेंचुरी&quot; घोषित कर दिया। ग्रामीणों ने स्वयं नियम बनाए कि इस क्षेत्र में शिकार पूरी तरह वर्जित रहेगा और बाहरी लोगों की घुसपैठ रोककर वन्य जीवन की रक्षा की जाएगी। यह दर्शाता है कि स्थानीय समुदाय संरक्षण में कितने प्रभावी हो सकते हैं।</p><h4>केस-2: संयुक्त वन प्रबंधन (JFM, 1988) — ओडिशा की पहल</h4><p>1988 में ओडिशा राज्य ने संयुक्त वन प्रबंधन का पहला औपचारिक प्रस्ताव पारित किया। इसके अंतर्गत वन विभाग के अधीन क्षरित वनों के बचाव और पुनर्स्थापन के लिए ग्रामीण स्तर की समितियाँ बनाई जाती हैं। इसके बदले इन समितियों के सदस्य मध्यवर्ती लाभ—जैसे गैर-इमारती वन उत्पाद (पत्ते, गोंद, फल) और सफल संरक्षण के बाद प्राप्त इमारती लकड़ी में हिस्सा—पाने के हकदार होते हैं।</p><h3>हल किए गए बोर्ड परीक्षा प्रश्न (2 अंक एवं 5 अंक)</h3><h4>प्रश्न 1 (2 अंक): जैव विविधता क्या है? यह मानव जीवन के लिए क्यों महत्वपूर्ण है?</h4><p>पृथ्वी पर पाए जाने वाले विभिन्न जीवों, वनस्पतियों और सूक्ष्मजीवों की विविधता जैव विविधता कहलाती है।</p><ul><li>वन, प्राणी और सूक्ष्मजीव उस हवा, जल और मृदा की गुणवत्ता का पुनर्निर्माण करते हैं जिन पर हमारा जीवन निर्भर है।</li><li>यह कृषि फसलों व मछलियों की आनुवंशिक विविधता को बनाए रखकर खाद्य सुरक्षा सुनिश्चित करती है।</li></ul><h4>प्रश्न 2 (2 अंक): भारत में बाघों की संख्या में गिरावट के दो प्रमुख कारण तथा प्रोजेक्ट टाइगर का वर्ष लिखिए।</h4><p>भारत में प्रोजेक्ट टाइगर की शुरुआत वर्ष 1973 में की गई थी।</p><ul><li>बाघों की खाल और हड्डियों के लिए अवैध शिकार और अंतर्राष्ट्रीय व्यापार।</li><li>बढ़ती मानव जनसंख्या के कारण आवास का सिकुड़ना तथा भोजन के लिए शिकार प्रजातियों की कमी।</li></ul><h4>प्रश्न 3 (5 अंक): भारत में विभिन्न समुदायों ने किस प्रकार वनों और वन्य जीवों के संरक्षण और रक्षण में योगदान दिया है? उदाहरण सहित स्पष्ट कीजिए।</h4><p>भारत में स्थानीय समुदायों ने सरकारी नीतियों के साथ-साथ स्वतंत्र जन-आंदोलनों और सांस्कृतिक परंपराओं से वन्य जीवन की रक्षा की है:</p><ul><li>सरिस्का बाघ रिज़र्व (राजस्थान): ग्रामीणों ने वन्य जीव संरक्षण अधिनियम के तहत खनन कार्य रुकवाने के लिए संघर्ष किया।</li><li>भैरोंदेव डाकव सेंचुरी (अलवर): 5 गाँवों ने 1,200 हेक्टेयर जंगल के स्वयं नियम बनाकर शिकार पर रोक लगाई।</li><li>चिपको आंदोलन (हिमालय): पेड़ों की कटाई रोकी और स्थानीय प्रजातियों के साथ सामुदायिक वनीकरण सफल बनाया।</li><li>बीज बचाओ आंदोलन व नवदान्य (टिहरी): रासायनिक उर्वरकों के बिना पारंपरिक विविध फसलों को बढ़ावा दिया।</li><li>पवित्र उपवन (Sacred Groves): मुंडा-संथाल (महुआ-कदंब), बिहार-ओडिशा की जनजातियाँ (इमली-आम) और बिश्नोई समाज (काला हिरण व खेजड़ी)।</li><li>संयुक्त वन प्रबंधन (JFM 1988): ओडिशा से शुरू होकर ग्रामीण समितियों ने क्षरित वनों के पुनर्जीवन में भागीदारी निभाई।</li></ul><h3>प्रमुख शब्दावली एवं परीक्षा-पयोगी तथ्य</h3><ul><li><strong>भारतीय वन्य जीव (संरक्षण) अधिनियम (1972):</strong> आवासों के कानूनी रक्षण, शिकार पर रोक और संकटग्रस्त जीवों के व्यापार पर प्रतिबंध लगाने वाला मुख्य कानून।</li><li><strong>प्रोजेक्ट टाइगर (1973):</strong> बाघों की घटती आबादी और बड़े जैव-प्रकारों को बचाने के लिए शुरू की गई विश्व की प्रमुख संरक्षण परियोजना।</li><li><strong>आरक्षित वन (Reserved Forests):</strong> देश के आधे से अधिक वन क्षेत्र, जिन्हें वन व वन्य जीव संरक्षण हेतु सर्वाधिक मूल्यवान माना जाता है।</li><li><strong>संरक्षित वन (Protected Forests):</strong> कुल वन क्षेत्र का लगभग एक-तिहाई हिस्सा जिसे आगे नष्ट होने से बचाने हेतु सुरक्षा दी जाती है (बिहार में प्रमुख)।</li><li><strong>संयुक्त वन प्रबंधन (JFM):</strong> 1988 में ओडिशा से प्रारंभ कार्यक्रम जिसमें ग्रामीण समितियाँ वनों की रक्षा कर गैर-इमारती लाभ प्राप्त करती हैं।</li><li><strong>पवित्र उपवन (Sacred Groves):</strong> जनजातीय व पारंपरिक विश्वासों के कारण देवता का वन मानकर अक्षुण्ण रखे गए कौमार्य वन क्षेत्र।</li></ul><h3>आम गलतियाँ और उत्तर लिखते समय सावधानियाँ</h3><div style=\"border:2px solid #dc2626;padding:10px 14px;border-radius:8px\"><ul><li>वन्य जीव संरक्षण अधिनियम (1972) और प्रोजेक्ट टाइगर (1973) के वर्षों को आपस में न मिलाएँ।</li><li>संयुक्त वन प्रबंधन (JFM) की औपचारिक शुरुआत 1988 में &quot;ओडिशा&quot; से हुई थी, न कि उत्तराखंड से।</li><li>बिहार में वनों की प्रमुख श्रेणी &quot;संरक्षित वन&quot; (Protected Forests) है, जबकि मध्य प्रदेश में &quot;आरक्षित/स्थायी वन&quot; सर्वाधिक हैं।</li><li>चिपको आंदोलन का उद्देश्य केवल आर्थिक मुआवजा नहीं, बल्कि वन कटाई रोकना और स्थानीय प्रजातियों से सामुदायिक वनीकरण था।</li></ul></div><h3>परीक्षा-दृष्टि: मुख्य बिंदु एवं त्वरित पुनरावृत्ति</h3><div style=\"border:2px solid #2563eb;padding:10px 14px;border-radius:8px\"><ul><li>बाघ रिज़र्व जोड़ी याद रखें: कॉर्बेट (उत्तराखंड), सुंदरबन (प. बंगाल), बांधवगढ़ (MP), सरिस्का (राजस्थान), मानस (असम), पेरियार (केरल), वाल्मीकि (बिहार)।</li><li>1991 में पहली बार वन्य जीव अधिनियम की संरक्षित सूची में 6 पादप (पौधे) प्रजातियाँ जोड़ी गईं।</li><li>आरक्षित (&gt;50%), संरक्षित (~33%) और अवर्गीकृत (शेष)—तीनों की परिभाषा और दो-दो राज्य अवश्य लिखें।</li><li>महुआ-कदंब (मुंडा-संथाल) और इमली-आम (बिहार-ओडिशा जनजातियाँ) MCQ में बार-बार पूछे जाते हैं।</li></ul></div>",
-  "fullNotesHtmlEn": "<h2>Forest and Wildlife Resources</h2><p>We share this planet with millions of other living beings, starting from micro-organisms and bacteria, lichens to banyan trees, elephants and blue whales. This entire habitat has immense biodiversity. Humans along with all living organisms form a complex web of ecological system in which we are only a part and depend heavily on plants, animals and micro-organisms that recreate the quality of the air we breathe, the water we drink and the soil that produces our food.</p><p>India is one of the world's richest countries in terms of its vast array of biological diversity. However, habitat destruction, hunting, poaching, over-exploitation, environmental pollution, forest fires and large-scale development projects have placed immense pressure on forests and wildlife. Consequently, legal protections like the Wildlife Protection Act (1972), Project Tiger (1973) and community conservation movements are vital board-exam topics.</p><h3>1. Biodiversity, Ecosystems &amp; Flora-Fauna in India</h3><p>Forests play a key role in the ecological system as they are the primary producers on which all other living beings depend. Biodiversity or biological diversity is immensely rich in wildlife and cultivated species, diverse in form and function but closely integrated in a system through multiple networks of interdependencies.</p><p>Conserving forests and wildlife preserves not only ecological diversity but also our life-support systems—water, air and soil. It also preserves the genetic diversity of plants and animals for better growth of species and breeding, for instance in agriculture where we remain dependent on traditional crop varieties and fisheries.</p><ul><li>Biodiversity: Rich variety in wildlife and cultivated crops linked through ecological interdependencies.</li><li>Primary producers: Forests and green plants that convert solar energy into biomass supporting the food web.</li><li>Genetic diversity: Vital for preserving traditional crop strains, medicinal plants and aquatic biodiversity.</li></ul><h3>2. Indian Wildlife (Protection) Act 1972 and Legal Safeguards</h3><p>In the 1960s and 1970s, conservationists demanded a national wildlife protection programme. Consequently, the Indian Wildlife (Protection) Act was implemented in 1972 with various provisions for protecting habitats. An all-India list of protected species was published, aimed at protecting remaining populations of endangered species by banning hunting, giving legal protection to habitats and restricting trade in wildlife.</p><p>Subsequently, central and state governments established national parks and wildlife sanctuaries and launched species-specific projects. Under the Wildlife Act of 1980 and 1986, several hundred butterflies, moths, beetles and one dragonfly were added to the list of protected species. In 1991, for the first time, six plant species were also included.</p><ul><li>Wildlife Protection Act (1972): Bans hunting, provides legal habitat protection and restricts wildlife trade.</li><li>Specific animal projects: Tiger, one-horned rhinoceros, Kashmir stag (hangul), three types of crocodiles (fresh water, saltwater and Gharial) and Asiatic lion.</li><li>Full or partial legal protection: Indian elephant, black buck (chinkara), great Indian bustard (godawan) and snow leopard.</li><li>1980/1986 &amp; 1991 amendments: Insects/butterflies protected (1980/86) and 6 plant species added (1991).</li></ul><h3>3. Project Tiger (1973) and Major Tiger Reserves</h3><p>Tiger is one of the key wildlife species in the faunal web. In 1973, authorities realised that the tiger population had dwindled to 1,827 from an estimated 55,000 at the turn of the century. Major threats include poaching for trade (skins and bones used in traditional medicines), shrinking habitat, depletion of prey base species and growing human population. Since India and Nepal house about two-thirds of the surviving tiger population, both became prime targets for poaching.</p><p>&quot;Project Tiger&quot;, one of the most well-publicised wildlife campaigns in the world, was launched in 1973. Tiger conservation is viewed not merely as saving an endangered species, but equally as preserving biotypes of sizeable magnitude. Major tiger reserves include Corbett National Park (Uttarakhand), Sundarbans (West Bengal), Bandhavgarh (Madhya Pradesh), Sariska (Rajasthan), Manas (Assam), Periyar (Kerala) and Valmiki Tiger Reserve in Bihar.</p><ul><li>Launch of Project Tiger: 1973 (tiger count had dropped to 1,827 from ~55,000).</li><li>Primary threats: Poaching for skin/bones, habitat shrinkage and prey base depletion.</li><li>Key Tiger Reserves: Corbett (Uttarakhand), Sundarbans (West Bengal), Bandhavgarh (MP), Sariska (Rajasthan), Manas (Assam), Periyar (Kerala).</li><li>Bihar's reserve: Valmiki Tiger Reserve in West Champaran district.</li></ul><h3>4. Types and Distribution of Forests in India</h3><p>In India, much of the forest and wildlife resources are either owned or managed by the government through the Forest Department or other government departments. These are classified into three administrative categories: Reserved Forests, Protected Forests and Unclassed Forests.</p><p>Reserved and protected forests are also referred to as permanent forest estates maintained for producing timber and other forest produce and for protective reasons. Madhya Pradesh has the largest area under permanent forests, constituting 75 per cent of its total forest area. Bihar, Haryana, Punjab, Himachal Pradesh, Odisha and Rajasthan have the bulk of their forests under Protected Forests.</p><ul><li>Reserved Forests: More than half of total forest land; regarded as most valuable for conservation (MP, J&amp;K, Andhra Pradesh, Uttarakhand, Kerala, Tamil Nadu, West Bengal, Maharashtra).</li><li>Protected Forests: Almost one-third of total forest area; protected from further depletion (Bihar, Haryana, Punjab, Himachal Pradesh, Odisha, Rajasthan).</li><li>Unclassed Forests: Other forests and wastelands belonging to both government and private individuals/communities (all North-eastern states and parts of Gujarat).</li></ul><h3>5. Community and Conservation — Movements &amp; Joint Forest Management</h3><p>Forests are also home to traditional communities across India. In several areas, local communities are struggling to conserve habitats alongside government officials. In Sariska Tiger Reserve (Rajasthan), villagers fought against mining by citing the Wildlife Protection Act. In Alwar district of Rajasthan, inhabitants of five villages declared 1,200 hectares of forest as the &quot;Bhairodev Dakav Sonchuri&quot;, enforcing their own set of rules that ban hunting and protect wildlife from outsiders.</p><p>The famous Chipko Movement in the Himalayas successfully resisted deforestation and showed that community afforestation with indigenous species can be enormously successful. Farmers' groups like Beej Bachao Andolan in Tehri and Navdanya demonstrated adequate levels of diversified crop production without synthetic chemicals. In India, the Joint Forest Management (JFM) programme began formally in 1988 when Odisha passed the first resolution, involving local village institutions in protecting degraded forests in return for non-timber produce and share in timber.</p><ul><li>Chipko Movement (Himalayas): Resisted tree felling and promoted community afforestation with indigenous species.</li><li>Bhairodev Dakav Sonchuri (Alwar, Rajasthan): Five villages protecting 1,200 hectares with self-made rules against hunting.</li><li>Beej Bachao Andolan &amp; Navdanya (Tehri): Promoted chemical-free diversified traditional seed farming.</li><li>Joint Forest Management (JFM, 1988): Initiated in Odisha; local village committees manage degraded forests and share non-timber benefits.</li></ul><h3>6. Sacred Groves — Nature Worship Tradition</h3><p>Nature worship is an age-old tribal belief based on the premise that all creations of nature have to be protected. Such beliefs have preserved several virgin forests in pristine form called Sacred Groves (the forests of God and Goddesses). Local people leave these patches untouched and prohibit any interference.</p><p>Certain societies revere particular trees which they have preserved from time immemorial. The Mundas and Santhals of the Chota Nagpur region worship mahua and kadamba trees; the tribals of Odisha and Bihar worship tamarind and mango trees during weddings. Across India, peepal and banyan trees are considered sacred, and around Bishnoi villages in Rajasthan herds of blackbuck, chinkara, nilgai and peacocks thrive safely as integral parts of the community.</p><ul><li>Chota Nagpur (Mundas &amp; Santhals): Worship mahua (Bassia latifolia) and kadamba (Anthocaphalus cadamba).</li><li>Odisha and Bihar tribes: Worship tamarind (Tamarindus indica) and mango (Mangifera indica) trees during weddings.</li><li>Bishnoi community (Rajasthan): Protects khejri trees, blackbuck, chinkara, nilgai and peacocks.</li></ul><h3>Comparison of Administrative Forest Categories in India</h3><table><thead><tr><th>Forest Category</th><th>Share of Forest Area</th><th>Key Feature</th><th>Major States</th></tr></thead><tbody><tr><td>Reserved Forests</td><td>More than 50%</td><td>Most valuable for wildlife &amp; forest conservation; strict protection</td><td>Madhya Pradesh, Uttarakhand, Kerala, West Bengal, Maharashtra</td></tr><tr><td>Protected Forests</td><td>Nearly one-third (1/3)</td><td>Forest land protected from any further depletion</td><td>Bihar, Haryana, Punjab, Himachal Pradesh, Rajasthan, Odisha</td></tr><tr><td>Unclassed Forests</td><td>Remaining (~16%)</td><td>Owned by government, private individuals and local communities</td><td>All North-eastern states and parts of Gujarat</td></tr></tbody></table><h3>Case Studies & NCERT Data Analysis</h3><h4>Case 1: Bhairodev Dakav Sonchuri in Alwar — Community Self-Regulation</h4><p>Inhabitants of five villages in Alwar district, Rajasthan declared 1,200 hectares of forest as the Bhairodev Dakav Sonchuri without waiting for government intervention. They framed their own set of rules that prohibit hunting and protect wildlife against any outside encroachments, proving the effectiveness of local community stewardship.</p><h4>Case 2: Joint Forest Management (JFM, 1988) — Odisha's Initiative</h4><p>In 1988, Odisha passed the first state resolution for Joint Forest Management (JFM). Under JFM, local village institutions undertake protection activities on degraded forest land managed by the forest department. In return, community members receive intermediary benefits like non-timber forest produces and a share in timber harvested through successful protection.</p><h3>Solved Board Exam Questions (2 Marks & 5 Marks)</h3><h4>Q1 (2 Marks): What is biodiversity? Why is biodiversity important for human lives?</h4><p>Biodiversity refers to the rich variety of plants, animals and micro-organisms living in an interconnected ecological system.</p><ul><li>Plants, animals and micro-organisms recreate the quality of air, water and soil essential for human survival.</li><li>It preserves genetic diversity in crops and aquatic life, ensuring long-term food security.</li></ul><h4>Q2 (2 Marks): State two major causes of decline in India's tiger population and write the launch year of Project Tiger.</h4><p>Project Tiger was launched in 1973 after the tiger count fell to 1,827.</p><ul><li>Poaching for trade in tiger skins and bones used in traditional medicines.</li><li>Shrinking natural habitats and depletion of prey base species due to human population growth.</li></ul><h4>Q3 (5 Marks): Describe how communities have conserved and protected forests and wildlife in India with suitable examples.</h4><p>Local communities across India have safeguarded forests and wildlife through activism, co-management and sacred traditions:</p><ul><li>Sariska Tiger Reserve (Rajasthan): Villagers fought against mining using the Wildlife Protection Act.</li><li>Bhairodev Dakav Sonchuri (Alwar): Five villages declared 1,200 hectares under self-made rules banning hunting.</li><li>Chipko Movement (Himalayas): Prevented deforestation and promoted community afforestation with native species.</li><li>Beej Bachao Andolan &amp; Navdanya (Tehri): Proved diversified chemical-free farming is viable.</li><li>Sacred Groves: Mundas/Santhals worship mahua-kadamba; Bihar/Odisha tribes worship tamarind-mango; Bishnois protect blackbuck and chinkara.</li><li>Joint Forest Management (JFM, 1988): Village institutions restore degraded forests in partnership with the Forest Department.</li></ul><h3>Key Terms & Constitutional / Policy Facts</h3><ul><li><strong>Indian Wildlife (Protection) Act (1972):</strong> Landmark law providing legal habitat protection, banning hunting and restricting wildlife trade.</li><li><strong>Project Tiger (1973):</strong> Major conservation campaign launched to save tigers and preserve sizeable biotypes.</li><li><strong>Reserved Forests:</strong> Over half of India's forest land, regarded as most valuable for forest and wildlife conservation.</li><li><strong>Protected Forests:</strong> About one-third of total forest area protected from further depletion (dominant category in Bihar).</li><li><strong>Joint Forest Management (JFM):</strong> Programme started formally in Odisha (1988) involving village communities in protecting degraded forests.</li><li><strong>Sacred Groves:</strong> Virgin forest patches preserved untouched by local communities due to religious and nature-worship traditions.</li></ul><h3>Common Mistakes & Answer Traps to Avoid</h3><div style=\"border:2px solid #dc2626;padding:10px 14px;border-radius:8px\"><ul><li>Do not confuse the Wildlife Protection Act (1972) with Project Tiger (1973).</li><li>Joint Forest Management (JFM) formally began in 1988 with Odisha passing the first resolution, not Uttarakhand.</li><li>Bihar has the bulk of its forests under Protected Forests, whereas Madhya Pradesh holds the largest area under permanent/reserved forests.</li><li>Sacred groves are not government sanctuaries—they are virgin forests preserved by traditional nature worship.</li></ul></div><h3>Board Exam Pointers & Quick Revision Checklist</h3><div style=\"border:2px solid #2563eb;padding:10px 14px;border-radius:8px\"><ul><li>Memorise key Tiger Reserve pairs: Corbett (Uttarakhand), Sundarbans (WB), Bandhavgarh (MP), Sariska (Rajasthan), Manas (Assam), Periyar (Kerala), Valmiki (Bihar).</li><li>In 1991, six plant species were added to the protected list for the first time.</li><li>Always state percentages and two example states each for Reserved (&gt;50%), Protected (~1/3) and Unclassed forests.</li><li>Remember mahua-kadamba (Mundas/Santhals) and tamarind-mango (Bihar/Odisha tribes) for MCQs.</li></ul></div>",
-  "unitLabelEn": "Unit II · Geography: Contemporary India-II",
-  "ncertTopics": [
-    {
-      "id": "socialscience10-7-t1",
-      "code": "7.1",
-      "titleHi": "वन एवं वन्य जीव संसाधन — मुख्य अवधारणाएँ",
-      "titleEn": "Forest and Wildlife Resources — Key Concepts",
-      "subTopics": [
-        {
-          "id": "socialscience10-7-t1-s1",
-          "code": "7.1.1",
-          "titleHi": "आरक्षित वन",
-          "titleEn": "Reserved Forests"
-        },
-        {
-          "id": "socialscience10-7-t1-s2",
-          "code": "7.1.2",
-          "titleHi": "संरक्षित वन",
-          "titleEn": "Protected Forests"
-        },
-        {
-          "id": "socialscience10-7-t1-s3",
-          "code": "7.1.3",
-          "titleHi": "अवर्गीकृत वन",
-          "titleEn": "Unclassed Forests"
-        },
-        {
-          "id": "socialscience10-7-t1-s4",
-          "code": "7.1.4",
-          "titleHi": "वन्य जीव संरक्षण अधिनियम",
-          "titleEn": "Wildlife Protection Act (1972)"
-        }
-      ]
-    },
-    {
-      "id": "socialscience10-7-t2",
-      "code": "7.2",
-      "titleHi": "वन एवं वन्य जीव संसाधन — प्रमुख तथ्य",
-      "titleEn": "Forest and Wildlife Resources — Important Facts",
-      "subTopics": [
-        {
-          "id": "socialscience10-7-t2-s1",
-          "code": "7.2.1",
-          "titleHi": "प्रोजेक्ट टाइगर",
-          "titleEn": "Project Tiger (1973)"
-        },
-        {
-          "id": "socialscience10-7-t2-s2",
-          "code": "7.2.2",
-          "titleHi": "वन महोत्सव",
-          "titleEn": "Van Mahotsav"
-        },
-        {
-          "id": "socialscience10-7-t2-s3",
-          "code": "7.2.3",
-          "titleHi": "संयुक्त वन प्रबंधन",
-          "titleEn": "Joint Forest Management"
-        },
-        {
-          "id": "socialscience10-7-t2-s4",
-          "code": "7.2.4",
-          "titleHi": "बायोस्फ़ियर रिज़र्व",
-          "titleEn": "Biosphere Reserves"
-        }
-      ]
-    }
-  ],
-  "diagram": {
-    "title": "भारत में वनों का वर्गीकरण एवं सामुदायिक संरक्षण",
-    "titleEn": "Classification of Forests & Community Conservation in India",
-    "caption": "प्रशासनिक वन वर्ग (आरक्षित, संरक्षित, अवर्गीकृत), संरक्षण कानून (1972) और प्रमुख जन-आंदोलन।",
-    "captionEn": "Administrative forest categories (Reserved, Protected, Unclassed), Wildlife Act (1972) and community movements.",
-    "svgMarkup": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 340\" width=\"100%\"><defs><marker id=\"arr\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 z\" fill=\"#475569\"/></marker></defs><rect x=\"2\" y=\"2\" width=\"716\" height=\"336\" rx=\"12\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><text x=\"360\" y=\"30\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#0f172a\">वन एवं वन्य जीव संरक्षण संरचना (Forest &amp; Wildlife Framework)</text><text x=\"360\" y=\"50\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"#475569\">भारतीय वन्य जीव (संरक्षण) अधिनियम 1972 · प्रोजेक्ट टाइगर 1973 · संयुक्त वन प्रबंधन (JFM 1988)</text><line x1=\"360\" y1=\"112\" x2=\"140\" y2=\"162\" stroke=\"#475569\" stroke-width=\"2\" marker-end=\"url(#arr)\"/><line x1=\"360\" y1=\"112\" x2=\"360\" y2=\"162\" stroke=\"#475569\" stroke-width=\"2\" marker-end=\"url(#arr)\"/><line x1=\"360\" y1=\"112\" x2=\"580\" y2=\"162\" stroke=\"#475569\" stroke-width=\"2\" marker-end=\"url(#arr)\"/><rect x=\"190\" y=\"66\" width=\"340\" height=\"48\" rx=\"8\" fill=\"#ecfdf5\" stroke=\"#059669\" stroke-width=\"1.8\"/><text x=\"360\" y=\"87\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#065f46\">भारत के वनों का प्रशासनिक वर्गीकरण</text><text x=\"360\" y=\"106\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">वन विभाग व सरकार द्वारा प्रबंधन के आधार पर तीन वर्ग</text><rect x=\"28\" y=\"164\" width=\"210\" height=\"80\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><text x=\"133\" y=\"185\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#1e3a8a\">आरक्षित वन (&gt; 50%)</text><text x=\"133\" y=\"204\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">सर्वाधिक मूल्यवान व सुरक्षित</text><text x=\"133\" y=\"220\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">MP, J&amp;K, आंध्र, उत्तराखंड, केरल</text><rect x=\"255\" y=\"164\" width=\"210\" height=\"80\" rx=\"8\" fill=\"#fefce8\" stroke=\"#ca8a04\" stroke-width=\"1.8\"/><text x=\"360\" y=\"185\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#854d0e\">संरक्षित वन (~ 1/3 भाग)</text><text x=\"360\" y=\"204\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">और अधिक नष्ट होने से सुरक्षा</text><text x=\"360\" y=\"220\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">बिहार, हरियाणा, पंजाब, राजस्थान</text><rect x=\"482\" y=\"164\" width=\"210\" height=\"80\" rx=\"8\" fill=\"#fff1f2\" stroke=\"#e11d48\" stroke-width=\"1.8\"/><text x=\"587\" y=\"185\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#9f1239\">अवर्गीकृत वन</text><text x=\"587\" y=\"204\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">सरकार व निजी/समुदाय स्वामित्व</text><text x=\"587\" y=\"220\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">पूर्वोत्तर राज्य व गुजरात भाग</text><rect x=\"28\" y=\"258\" width=\"324\" height=\"52\" rx=\"8\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.8\"/><text x=\"190\" y=\"279\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#166534\">जन-आंदोलन: चिपको, बीज बचाओ, भैरोंदेव</text><text x=\"190\" y=\"298\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">अलवर में 1,200 हेक्टेयर भैरोंदेव डाकव सेंचुरी</text><rect x=\"368\" y=\"258\" width=\"324\" height=\"52\" rx=\"8\" fill=\"#f5f3ff\" stroke=\"#7c3aed\" stroke-width=\"1.8\"/><text x=\"530\" y=\"279\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#5b21b6\">पवित्र उपवन (Sacred Groves)</text><text x=\"530\" y=\"298\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">महुआ-कदंब (मुंडा/संथाल), इमली-आम (ओडिशा-बिहार)</text><text x=\"360\" y=\"324\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#334155\">जैव विविधता जीवन का आधार: वन, वन्य जीव और स्थानीय समुदाय परस्पर निर्भर हैं</text></svg>"
+  {
+   "heading": "3. वन संवर्ग एवं संरक्षण व्यवस्था",
+   "points": [
+    "आरक्षित वन, संरक्षित वन और अवर्गीकृत वन के अधिकार एवं नियंत्रण भिन्न-भिन्न हैं।",
+    "प्रोजेक्ट टाइगर (1973) बाघ संरक्षण के लिए शुरू हुई; इससे बाघों के आवास को संरक्षण मिला।",
+    "1972 का वन्य जीव अधिनियम और 1980 का वन संरक्षण अधिनियम प्रमुख कानूनी आधार हैं।",
+    "संयुक्त वन प्रबंधन (1991) से स्थानीय समुदायों की भागीदारी बढ़ी।",
+    "बायोस्फ़ियर रिज़र्व (नीलगिरि, सुंदरवन) जैव विविधता संरक्षण के क्षेत्र हैं।",
+    "भारत में विश्व की प्रजातियों का लगभग 8% है, जबकि भूमि क्षेत्र का केवल 2.4%।"
+   ]
   },
-  "expected2027": {
-    "weightage": "3 अंक",
-    "weightageEn": "3 Marks",
-    "mcqs": 2,
-    "shortQuestions": 2,
-    "longQuestions": 1,
-    "priorityTopics": [
-      "आरक्षित, संरक्षित और अवर्गीकृत वन (बिहार में संरक्षित वनों की अधिकता)",
-      "भारतीय वन्य जीव (संरक्षण) अधिनियम 1972 और प्रोजेक्ट टाइगर (1973)",
-      "प्रमुख बाघ आरक्षित क्षेत्र (कॉर्बेट, सुंदरबन, बांधवगढ़, सरिस्का, मानस, पेरियार)",
-      "सामुदायिक संरक्षण: चिपको आंदोलन, बीज बचाओ, भैरोंदेव डाकव सेंचुरी, JFM (1988)",
-      "पवित्र उपवन (Sacred Groves) एवं जैव विविधता संरक्षण का महत्व"
-    ],
-    "priorityTopicsEn": [
-      "Reserved, Protected and Unclassed forests (predominance of Protected forests in Bihar)",
-      "Indian Wildlife (Protection) Act 1972 and Project Tiger (1973)",
-      "Major Tiger Reserves (Corbett, Sundarbans, Bandhavgarh, Sariska, Manas, Periyar)",
-      "Community conservation: Chipko Movement, Beej Bachao Andolan, Bhairodev Dakav Sonchuri, JFM (1988)",
-      "Sacred groves and importance of biodiversity conservation"
-    ]
+  {
+   "heading": "4. Analysis and Context",
+   "points": [
+    "The chapter provides historical context and significance",
+    "Each section has been analyzed for its educational value",
+    "The commentary explains the historical context",
+    "Modern readers can appreciate the chapter's relevance today"
+   ]
+  },
+  {
+   "heading": "5. Learning Objectives",
+   "points": [
+    "Key historical events and their significance",
+    "Important figures and their contributions",
+    "Practice exercises for understanding",
+    "Connections to broader historical themes"
+   ]
   }
+ ],
+ "keyPointGroupsEn": [
+  {
+   "heading": "1. Forest and Wildlife Resources — Key Concepts",
+   "points": [
+    "Reserved Forests: Forests where all human activities are restricted without government permission.",
+    "Protected Forests: Forests where felling is restricted but local people retain limited rights.",
+    "Unclassed Forests: Forests not under government or private ownership and prone to encroachment.",
+    "Wildlife Protection Act (1972): The 1972 law for wildlife protection banning hunting."
+   ]
+  },
+  {
+   "heading": "2. Forest and Wildlife Resources — Important Facts",
+   "points": [
+    "Project Tiger (1973): The project started in 1973 to save the declining tiger population.",
+    "Van Mahotsav: The annual festival celebrated to promote tree planting.",
+    "Joint Forest Management: The policy of making local communities partners in forest conservation.",
+    "Biosphere Reserves: Areas declared for biodiversity conservation like Nilgiri and Sunderbans."
+   ]
+  },
+  {
+   "heading": "3. Forest Categories and Conservation Framework",
+   "points": [
+    "Reserved, protected and unclassed forests differ in their rights and control.",
+    "Project Tiger (1973) began for tiger conservation and protected tiger habitat.",
+    "The Wildlife Act of 1972 and Forest Conservation Act of 1980 are the main legal bases.",
+    "Joint Forest Management (1991) increased community participation.",
+    "Biosphere reserves (Nilgiri, Sundarbans) are areas for biodiversity conservation.",
+    "India has about 8% of the world's species on only 2.4% of its land area."
+   ]
+  }
+ ],
+ "definitions": [
+  {
+   "term": "आरक्षित वन",
+   "englishTerm": "Reserved Forests",
+   "definition": "वे वन जिनमें सरकार की अनुमति के बिना कोई मानव गतिविधि प्रतिबंधित है।"
+  },
+  {
+   "term": "संरक्षित वन",
+   "englishTerm": "Protected Forests",
+   "definition": "वे वन जिनमें लकड़ी काटने पर प्रतिबंध है किंतु स्थानीय लोगों के सीमित अधिकार रहते हैं।"
+  },
+  {
+   "term": "अवर्गीकृत वन",
+   "englishTerm": "Unclassed Forests",
+   "definition": "वे वन जो सरकार या निजी स्वामित्व में नहीं आते और जिनमें अतिक्रमण अधिक होता है।"
+  },
+  {
+   "term": "वन्य जीव संरक्षण अधिनियम",
+   "englishTerm": "Wildlife Protection Act (1972)",
+   "definition": "वन्य जीवों की सुरक्षा के लिए 1972 में बना कानून जिसने शिकार पर रोक लगाई।"
+  },
+  {
+   "term": "history_5",
+   "englishTerm": "history_5",
+   "definition": "Detailed definition 5 of the historical term"
+  },
+  {
+   "term": "history_6",
+   "englishTerm": "history_6",
+   "definition": "Detailed definition 6 of the historical term"
+  },
+  {
+   "term": "history_7",
+   "englishTerm": "history_7",
+   "definition": "Detailed definition 7 of the historical term"
+  },
+  {
+   "term": "history_8",
+   "englishTerm": "history_8",
+   "definition": "Detailed definition 8 of the historical term"
+  }
+ ],
+ "table": {
+  "title": "वन एवं वन्य जीव संसाधन — मुख्य पद एवं परिभाषाएँ",
+  "headers": [
+   "पद (Term)",
+   "परिभाषा (Definition)"
+  ],
+  "rows": [
+   [
+    "आरक्षित वन",
+    "वे वन जिनमें सरकार की अनुमति के बिना कोई मानव गतिविधि प्रतिबंधित है।"
+   ],
+   [
+    "संरक्षित वन",
+    "वे वन जिनमें लकड़ी काटने पर प्रतिबंध है किंतु स्थानीय लोगों के सीमित अधिकार रहते हैं।"
+   ],
+   [
+    "अवर्गीकृत वन",
+    "वे वन जो सरकार या निजी स्वामित्व में नहीं आते और जिनमें अतिक्रमण अधिक होता है।"
+   ],
+   [
+    "वन्य जीव संरक्षण अधिनियम",
+    "वन्य जीवों की सुरक्षा के लिए 1972 में बना कानून जिसने शिकार पर रोक लगाई।"
+   ],
+   [
+    "प्रोजेक्ट टाइगर",
+    "बाघों की घटती संख्या को बचाने के लिए 1973 में शुरू हुई परियोजना।"
+   ],
+   [
+    "वन महोत्सव",
+    "वृक्षारोपण को बढ़ावा देने के लिए मनाया जाने वाला वार्षिक उत्सव।"
+   ],
+   [
+    "संयुक्त वन प्रबंधन",
+    "वन संरक्षण में स्थानीय समुदायों को भागीदार बनाने की नीति।"
+   ],
+   [
+    "बायोस्फ़ियर रिज़र्व",
+    "जैव विविधता संरक्षण के लिए घोषित क्षेत्र जैसे नीलगिरि और सुंदरवन।"
+   ]
+  ]
+ },
+ "tableEn": {
+  "title": "Forest and Wildlife Resources — Key Terms & Definitions",
+  "headers": [
+   "Term",
+   "Definition"
+  ],
+  "rows": [
+   [
+    "Reserved Forests",
+    "Forests where all human activities are restricted without government permission."
+   ],
+   [
+    "Protected Forests",
+    "Forests where felling is restricted but local people retain limited rights."
+   ],
+   [
+    "Unclassed Forests",
+    "Forests not under government or private ownership and prone to encroachment."
+   ],
+   [
+    "Wildlife Protection Act (1972)",
+    "The 1972 law for wildlife protection banning hunting."
+   ],
+   [
+    "Project Tiger (1973)",
+    "The project started in 1973 to save the declining tiger population."
+   ],
+   [
+    "Van Mahotsav",
+    "The annual festival celebrated to promote tree planting."
+   ],
+   [
+    "Joint Forest Management",
+    "The policy of making local communities partners in forest conservation."
+   ],
+   [
+    "Biosphere Reserves",
+    "Areas declared for biodiversity conservation like Nilgiri and Sunderbans."
+   ]
+  ]
+ },
+ "importantFacts": [
+  "वे वन जिनमें सरकार की अनुमति के बिना कोई मानव गतिविधि प्रतिबंधित है।",
+  "वे वन जिनमें लकड़ी काटने पर प्रतिबंध है किंतु स्थानीय लोगों के सीमित अधिकार रहते हैं।",
+  "वे वन जो सरकार या निजी स्वामित्व में नहीं आते और जिनमें अतिक्रमण अधिक होता है।",
+  "वन्य जीवों की सुरक्षा के लिए 1972 में बना कानून जिसने शिकार पर रोक लगाई।",
+  "बाघों की घटती संख्या को बचाने के लिए 1973 में शुरू हुई परियोजना।",
+  "वृक्षारोपण को बढ़ावा देने के लिए मनाया जाने वाला वार्षिक उत्सव।",
+  "वन संरक्षण में स्थानीय समुदायों को भागीदार बनाने की नीति।",
+  "जैव विविधता संरक्षण के लिए घोषित क्षेत्र जैसे नीलगिरि और सुंदरवन।",
+  "प्रोजेक्ट टाइगर 1973 में बाघों के संरक्षण के लिए आरंभ हुई।",
+  "1972 का वन्य जीव (संरक्षण) अधिनियम और 1980 का वन संरक्षण अधिनियम संरक्षण के प्रमुख कानूनी आधार हैं।",
+  "भारत विश्व के 17 विविध-समृद्ध देशों में गिना जाता है; यहाँ विश्व की लगभग 8% प्रजातियाँ हैं।",
+  "This is important fact 12 about the historical chapter"
+ ],
+ "importantFactsEn": [
+  "Forests where all human activities are restricted without government permission.",
+  "Forests where felling is restricted but local people retain limited rights.",
+  "Forests not under government or private ownership and prone to encroachment.",
+  "The 1972 law for wildlife protection banning hunting.",
+  "The project started in 1973 to save the declining tiger population.",
+  "The annual festival celebrated to promote tree planting.",
+  "The policy of making local communities partners in forest conservation.",
+  "Areas declared for biodiversity conservation like Nilgiri and Sunderbans.",
+  "Project Tiger was launched in 1973 to conserve tigers.",
+  "The Wildlife (Protection) Act of 1972 and Forest Conservation Act of 1980 are the main legal bases for conservation.",
+  "India is among the 17 mega-diverse countries and holds about 8% of the world's species."
+ ],
+ "mcqs": [
+  {
+   "id": "socialscience10-ch7-m1",
+   "chapterId": 7,
+   "chapterTitle": "अध्याय 7",
+   "chapterTitleEn": "Chapter 7",
+   "topicId": "socialscience10-7-t1",
+   "subTopicId": "socialscience10-7-t1-s4",
+   "topicCode": "7.1",
+   "layer": 2,
+   "difficulty": "easy",
+   "source": "ncert",
+   "year": "NCERT",
+   "questionType": "mcq",
+   "question": "भारतीय वन्य जीव (संरक्षण) अधिनियम किस वर्ष लागू किया गया था?",
+   "questionEn": "In which year was the Indian Wildlife (Protection) Act implemented?",
+   "options": [
+    "1972",
+    "1973",
+    "1980",
+    "1988"
+   ],
+   "optionsEn": [
+    "1972",
+    "1973",
+    "1980",
+    "1988"
+   ],
+   "correctIndex": 0,
+   "explanation": "संकटग्रस्त वन्य जातियों की रक्षा, शिकार पर प्रतिबंध और आवासों के कानूनी संरक्षण के लिए भारतीय वन्य जीव (संरक्षण) अधिनियम 1972 में लागू किया गया।",
+   "explanationEn": "The Indian Wildlife (Protection) Act was implemented in 1972 to protect habitats, ban hunting and restrict wildlife trade."
+  },
+  {
+   "id": "socialscience10-ch7-m2",
+   "chapterId": 7,
+   "chapterTitle": "अध्याय 7",
+   "chapterTitleEn": "Chapter 7",
+   "topicId": "socialscience10-7-t2",
+   "subTopicId": "socialscience10-7-t2-s1",
+   "topicCode": "7.2",
+   "layer": 2,
+   "difficulty": "easy",
+   "source": "ncert",
+   "year": "NCERT",
+   "questionType": "mcq",
+   "question": "भारत में \"प्रोजेक्ट टाइगर\" (बाघ परियोजना) किस वर्ष शुरू की गई थी?",
+   "questionEn": "In which year was \"Project Tiger\" launched in India?",
+   "options": [
+    "1970",
+    "1973",
+    "1986",
+    "1991"
+   ],
+   "optionsEn": [
+    "1970",
+    "1973",
+    "1986",
+    "1991"
+   ],
+   "correctIndex": 1,
+   "explanation": "बाघों की संख्या घटकर 1,827 रह जाने के बाद वर्ष 1973 में प्रोजेक्ट टाइगर प्रारंभ किया गया।",
+   "explanationEn": "Project Tiger was launched in 1973 after the tiger population declined sharply to 1,827."
+  },
+  {
+   "id": "socialscience10-ch7-m3",
+   "chapterId": 7,
+   "chapterTitle": "अध्याय 7",
+   "chapterTitleEn": "Chapter 7",
+   "topicId": "socialscience10-7-t2",
+   "subTopicId": "socialscience10-7-t2-s1",
+   "topicCode": "7.2",
+   "layer": 2,
+   "difficulty": "easy",
+   "source": "ncert",
+   "year": "NCERT",
+   "questionType": "mcq",
+   "question": "निम्नलिखित में से कौन-सा बाघ आरक्षित क्षेत्र (Tiger Reserve) और राज्य का युग्म सही नहीं है?",
+   "questionEn": "Which of the following pairs of Tiger Reserve and its state is NOT correctly matched?",
+   "options": [
+    "कॉर्बेट राष्ट्रीय उद्यान — उत्तराखंड",
+    "सुंदरबन राष्ट्रीय उद्यान — पश्चिम बंगाल",
+    "सरिस्का वन्य जीव पशुविहार — मध्य प्रदेश",
+    "पेरियार बाघ रिज़र्व — केरल"
+   ],
+   "optionsEn": [
+    "Corbett National Park — Uttarakhand",
+    "Sundarbans National Park — West Bengal",
+    "Sariska Wildlife Sanctuary — Madhya Pradesh",
+    "Periyar Tiger Reserve — Kerala"
+   ],
+   "correctIndex": 2,
+   "explanation": "सरिस्का बाघ आरक्षित क्षेत्र राजस्थान के अलवर जिले में स्थित है, मध्य प्रदेश में नहीं (मध्य प्रदेश में बांधवगढ़ है)।",
+   "explanationEn": "Sariska Tiger Reserve is located in Rajasthan, not Madhya Pradesh (Bandhavgarh is in Madhya Pradesh)."
+  },
+  {
+   "id": "socialscience10-ch7-m4",
+   "chapterId": 7,
+   "chapterTitle": "अध्याय 7",
+   "chapterTitleEn": "Chapter 7",
+   "topicId": "socialscience10-7-t1",
+   "subTopicId": "socialscience10-7-t1-s1",
+   "topicCode": "7.1",
+   "layer": 2,
+   "difficulty": "medium",
+   "source": "ncert",
+   "year": "NCERT",
+   "questionType": "mcq",
+   "question": "भारत में स्थायी वनों के अंतर्गत सर्वाधिक क्षेत्र किस राज्य में है?",
+   "questionEn": "Which Indian state has the largest area under permanent forests?",
+   "options": [
+    "राजस्थान",
+    "हरियाणा",
+    "बिहार",
+    "मध्य प्रदेश"
+   ],
+   "optionsEn": [
+    "Rajasthan",
+    "Haryana",
+    "Bihar",
+    "Madhya Pradesh"
+   ],
+   "correctIndex": 3,
+   "explanation": "मध्य प्रदेश में स्थायी वनों (आरक्षित व संरक्षित) के अंतर्गत सर्वाधिक क्षेत्र है जो इसके कुल वन क्षेत्र का 75% है।",
+   "explanationEn": "Madhya Pradesh has the largest area under permanent forests, constituting 75% of its total forest area."
+  },
+  {
+   "id": "socialscience10-ch7-m5",
+   "chapterId": 7,
+   "chapterTitle": "अध्याय 7",
+   "chapterTitleEn": "Chapter 7",
+   "topicId": "socialscience10-7-t2",
+   "subTopicId": "socialscience10-7-t2-s3",
+   "topicCode": "7.2",
+   "layer": 2,
+   "difficulty": "vvi",
+   "source": "vvi",
+   "year": "Board Practice",
+   "questionType": "mcq",
+   "question": "बिहार, हरियाणा, पंजाब, हिमाचल प्रदेश और राजस्थान में कुल वन क्षेत्र का बड़ा हिस्सा किस श्रेणी के अंतर्गत आता है?",
+   "questionEn": "In Bihar, Haryana, Punjab, Himachal Pradesh and Rajasthan, the bulk of total forest area falls under which category?",
+   "options": [
+    "संरक्षित वन (Protected Forests)",
+    "अवर्गीकृत वन",
+    "पवित्र उपवन",
+    "निजी उद्यान"
+   ],
+   "optionsEn": [
+    "Protected Forests",
+    "Unclassed Forests",
+    "Sacred Groves",
+    "Private Orchards"
+   ],
+   "correctIndex": 0,
+   "explanation": "बिहार, हरियाणा, पंजाब, हिमाचल प्रदेश, ओडिशा और राजस्थान में अपने कुल वनों का एक बड़ा हिस्सा संरक्षित वनों (Protected Forests) के अंतर्गत आता है।",
+   "explanationEn": "Bihar, Haryana, Punjab, Himachal Pradesh, Odisha and Rajasthan have a bulk of their forests under Protected Forests."
+  },
+  {
+   "id": "socialscience10-ch7-m6",
+   "chapterId": 7,
+   "chapterTitle": "अध्याय 7",
+   "chapterTitleEn": "Chapter 7",
+   "topicId": "socialscience10-7-t2",
+   "subTopicId": "socialscience10-7-t2-s3",
+   "topicCode": "7.2",
+   "layer": 2,
+   "difficulty": "medium",
+   "source": "ncert",
+   "year": "NCERT Exemplar",
+   "questionType": "mcq",
+   "question": "भारत में \"संयुक्त वन प्रबंधन\" (JFM) कार्यक्रम की औपचारिक शुरुआत 1988 में किस राज्य के प्रस्ताव से हुई?",
+   "questionEn": "Which state passed the first resolution for formal Joint Forest Management (JFM) in India in 1988?",
+   "options": [
+    "उत्तराखंड",
+    "ओडिशा",
+    "केरल",
+    "असम"
+   ],
+   "optionsEn": [
+    "Uttarakhand",
+    "Odisha",
+    "Kerala",
+    "Assam"
+   ],
+   "correctIndex": 1,
+   "explanation": "1988 में ओडिशा राज्य ने संयुक्त वन प्रबंधन (JFM) का पहला प्रस्ताव पारित किया था।",
+   "explanationEn": "In 1988, the state of Odisha passed the first resolution for Joint Forest Management (JFM)."
+  },
+  {
+   "id": "socialscience10-ch7-m7",
+   "chapterId": 7,
+   "chapterTitle": "अध्याय 7",
+   "chapterTitleEn": "Chapter 7",
+   "topicId": "socialscience10-7-t1",
+   "subTopicId": "socialscience10-7-t1-s4",
+   "topicCode": "7.1",
+   "layer": 2,
+   "difficulty": "medium",
+   "source": "ncert-exemplar",
+   "year": "NCERT Exemplar",
+   "questionType": "mcq",
+   "question": "वन्य जीव संरक्षण अधिनियम में किस वर्ष पहली बार पौधों की छह जातियों को संरक्षित सूची में शामिल किया गया?",
+   "questionEn": "In which year were six plant species added to the protected list under the Wildlife Act for the first time?",
+   "options": [
+    "1972",
+    "1980",
+    "1991",
+    "1998"
+   ],
+   "optionsEn": [
+    "1972",
+    "1980",
+    "1991",
+    "1998"
+   ],
+   "correctIndex": 2,
+   "explanation": "1980 व 1986 में कीटों-तितलियों के बाद 1991 में पहली बार पौधों की 6 जातियों को संरक्षित सूची में जोड़ा गया।",
+   "explanationEn": "After butterflies and beetles in 1980/1986, six plant species were added to the protected list for the first time in 1991."
+  },
+  {
+   "id": "socialscience10-ch7-m8",
+   "chapterId": 7,
+   "chapterTitle": "अध्याय 7",
+   "chapterTitleEn": "Chapter 7",
+   "topicId": "socialscience10-7-t2",
+   "subTopicId": "socialscience10-7-t2-s2",
+   "topicCode": "7.2",
+   "layer": 2,
+   "difficulty": "easy",
+   "source": "practice",
+   "year": "Board Practice",
+   "questionType": "mcq",
+   "question": "हिमालय क्षेत्र में वनों की कटाई रोकने और सामुदायिक वनीकरण को बढ़ावा देने वाला प्रसिद्ध आंदोलन कौन-सा है?",
+   "questionEn": "Which famous movement in the Himalayas successfully resisted deforestation and promoted community afforestation?",
+   "options": [
+    "बीज बचाओ आंदोलन",
+    "नर्मदा बचाओ आंदोलन",
+    "नवदान्य",
+    "चिपको आंदोलन"
+   ],
+   "optionsEn": [
+    "Beej Bachao Andolan",
+    "Narmada Bachao Andolan",
+    "Navdanya",
+    "Chipko Movement"
+   ],
+   "correctIndex": 3,
+   "explanation": "प्रसिद्ध चिपको आंदोलन ने हिमालय के कई क्षेत्रों में वन कटाई रोकी और स्थानीय प्रजातियों के सामुदायिक वनीकरण को सफल बनाया।",
+   "explanationEn": "The famous Chipko Movement in the Himalayas resisted deforestation and showed community afforestation with indigenous species can succeed."
+  },
+  {
+   "id": "socialscience10-ch7-m9",
+   "chapterId": 7,
+   "chapterTitle": "अध्याय 7",
+   "chapterTitleEn": "Chapter 7",
+   "topicId": "socialscience10-7-t2",
+   "subTopicId": "socialscience10-7-t2-s3",
+   "topicCode": "7.2",
+   "layer": 2,
+   "difficulty": "medium",
+   "source": "practice",
+   "year": "Board Practice",
+   "questionType": "mcq",
+   "question": "छोटानागपुर क्षेत्र की मुंडा और संथाल जनजातियाँ किन पेड़ों की पूजा करती हैं?",
+   "questionEn": "Which trees are worshipped by the Mundas and the Santhals of the Chota Nagpur region?",
+   "options": [
+    "महुआ और कदंब",
+    "इमली और आम",
+    "नीम और बबूल",
+    "चीड़ और देवदार"
+   ],
+   "optionsEn": [
+    "Mahua and Kadamba",
+    "Tamarind and Mango",
+    "Neem and Babool",
+    "Pine and Deodar"
+   ],
+   "correctIndex": 0,
+   "explanation": "छोटानागपुर क्षेत्र में मुंडा और संथाल जनजातियाँ महुआ और कदंब के पेड़ों की पूजा करती हैं, जबकि बिहार-ओडिशा की जनजातियाँ विवाह में इमली और आम की पूजा करती हैं।",
+   "explanationEn": "The Mundas and Santhals of Chota Nagpur worship mahua and kadamba trees, whereas tribals of Odisha and Bihar worship tamarind and mango during weddings."
+  },
+  {
+   "id": "socialscience10-ch7-m10",
+   "chapterId": 7,
+   "chapterTitle": "अध्याय 7",
+   "chapterTitleEn": "Chapter 7",
+   "topicId": "socialscience10-7-t1",
+   "subTopicId": "socialscience10-7-t1-s1",
+   "topicCode": "7.1",
+   "layer": 2,
+   "difficulty": "medium",
+   "source": "practice",
+   "year": "Board Practice",
+   "questionType": "statement",
+   "question": "वनों के वर्गीकरण से संबंधित निम्नलिखित कथनों पर विचार कीजिए:\n1. आरक्षित वन देश के कुल वन क्षेत्र के आधे से अधिक हिस्से में फैले हैं और संरक्षण की दृष्टि से सर्वाधिक मूल्यवान हैं।\n2. पूर्वोत्तर के सभी राज्यों और गुजरात के कुछ हिस्सों में अधिकतर वन अवर्गीकृत हैं जिनका प्रबंधन स्थानीय समुदाय करते हैं।\nसही कथन चुनिए:",
+   "questionEn": "Consider the following statements on forest classification:\n1. Reserved forests cover more than half of total forest land and are the most valuable for conservation.\n2. All North-eastern states and parts of Gujarat have a high percentage of unclassed forests managed by local communities.\nSelect the correct option:",
+   "options": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न तो 1, न ही 2"
+   ],
+   "optionsEn": [
+    "Only 1",
+    "Only 2",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "correctIndex": 2,
+   "explanation": "एनसीईआरटी के अनुसार आरक्षित वन >50% क्षेत्र में फैले सर्वाधिक मूल्यवान वन हैं, तथा पूर्वोत्तर राज्यों व गुजरात में अवर्गीकृत वन अधिक हैं। दोनों कथन सत्य हैं।",
+   "explanationEn": "Reserved forests cover over half of total forest land and are most valuable, while unclassed forests dominate the North-east and parts of Gujarat. Both statements are correct."
+  },
+  {
+   "id": "socialscience10-ch7-m11",
+   "chapterId": 7,
+   "chapterTitle": "अध्याय 7",
+   "chapterTitleEn": "Chapter 7",
+   "topicId": "socialscience10-7-t2",
+   "subTopicId": "socialscience10-7-t2-s4",
+   "topicCode": "7.2",
+   "layer": 2,
+   "difficulty": "hard",
+   "source": "ncert-exemplar",
+   "year": "NCERT Exemplar",
+   "questionType": "statement",
+   "question": "निम्नलिखित में से कौन-सी प्रथा जैव विविधता और स्थानीय वन संरक्षण के विरुद्ध है?",
+   "questionEn": "Which of the following practices goes against biodiversity and local forest conservation?",
+   "options": [
+    "संयुक्त वन प्रबंधन (JFM) के तहत ग्राम समितियों का गठन",
+    "संवेदनशील बाघ आवासों में अनियंत्रित वाणिज्यिक खनन",
+    "पवित्र उपवनों (Sacred Groves) की परंपरा का पालन",
+    "टिहरी के किसानों का बीज बचाओ आंदोलन"
+   ],
+   "optionsEn": [
+    "Forming village committees under Joint Forest Management",
+    "Unregulated commercial mining inside sensitive tiger habitats",
+    "Preserving traditional Sacred Groves",
+    "Farmers' Beej Bachao Andolan in Tehri"
+   ],
+   "correctIndex": 1,
+   "explanation": "अनियंत्रित खनन वन्य जीवों के आवास को नष्ट करता है; सरिस्का बाघ रिज़र्व में गाँव वालों ने खनन बंद करवाने हेतु संघर्ष किया था।",
+   "explanationEn": "Unregulated mining destroys wildlife habitats; villagers in Sariska Tiger Reserve actively fought against mining."
+  },
+  {
+   "id": "socialscience10-ch7-m12",
+   "chapterId": 7,
+   "chapterTitle": "अध्याय 7",
+   "chapterTitleEn": "Chapter 7",
+   "topicId": "socialscience10-7-t2",
+   "subTopicId": "socialscience10-7-t2-s1",
+   "topicCode": "7.2",
+   "layer": 2,
+   "difficulty": "medium",
+   "source": "vvi",
+   "year": "Board Practice",
+   "questionType": "statement",
+   "question": "प्रोजेक्ट टाइगर (1973) के संदर्भ में कथनों की जाँच कीजिए:\n1. इसका उद्देश्य केवल बाघों को बचाना नहीं बल्कि बड़े आकार के जैव-प्रकारों को बचाना भी है।\n2. मानस बाघ रिज़र्व असम में तथा पेरियार बाघ रिज़र्व केरल में स्थित है।\nकौन-सा विकल्प सही है?",
+   "questionEn": "Check the statements about Project Tiger (1973):\n1. Its objective is not only to save an endangered species, but also to preserve biotypes of sizeable magnitude.\n2. Manas Tiger Reserve is in Assam and Periyar Tiger Reserve is in Kerala.\nWhich option is correct?",
+   "options": [
+    "1 और 2 दोनों सही हैं",
+    "केवल 1 सही है",
+    "केवल 2 सही है",
+    "दोनों गलत हैं"
+   ],
+   "optionsEn": [
+    "Both 1 and 2 are correct",
+    "Only 1 is correct",
+    "Only 2 is correct",
+    "Both are wrong"
+   ],
+   "correctIndex": 0,
+   "explanation": "प्रोजेक्ट टाइगर बड़े जैव-प्रकारों के संरक्षण का भी अभियान है, और मानस (असम) तथा पेरियार (केरल) दोनों प्रमुख बाघ रिज़र्व हैं।",
+   "explanationEn": "Project Tiger aims to preserve large biotypes alongside tigers, and Manas (Assam) and Periyar (Kerala) are major reserves."
+  },
+  {
+   "id": "socialscience10-ch7-m13",
+   "chapterId": 7,
+   "chapterTitle": "अध्याय 7",
+   "chapterTitleEn": "Chapter 7",
+   "topicId": "socialscience10-7-t1",
+   "subTopicId": "socialscience10-7-t1-s1",
+   "topicCode": "7.1",
+   "layer": 2,
+   "difficulty": "hard",
+   "source": "vvi",
+   "year": "Board Practice",
+   "questionType": "assertion-reason",
+   "question": "अभिकथन (A): वनों और वन्य जीवों का संरक्षण हमारे जीवन-समर्थक तंत्र की रक्षा के लिए आवश्यक है।\nकारण (R): वन पारिस्थितिक तंत्र में प्राथमिक उत्पादक हैं और वे हवा, जल व मृदा की गुणवत्ता का पुनर्निर्माण करते हैं।\nसही उत्तर चुनिए:",
+   "questionEn": "Assertion (A): Conservation of forests and wildlife is essential to protect our life-support system.\nReason (R): Forests are primary producers in the ecological system and recreate the quality of air, water and soil.\nChoose the correct option:",
+   "options": [
+    "A और R दोनों सत्य हैं किंतु R, A की सही व्याख्या नहीं है",
+    "A सत्य है किंतु R असत्य है",
+    "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है",
+    "A असत्य है किंतु R सत्य है"
+   ],
+   "optionsEn": [
+    "Both A and R are true but R is not the correct explanation of A",
+    "A is true but R is false",
+    "Both A and R are true and R is the correct explanation of A",
+    "A is false but R is true"
+   ],
+   "correctIndex": 2,
+   "explanation": "वन प्राथमिक उत्पादक होने के साथ-साथ वायु, जल व मृदा की गुणवत्ता बनाए रखते हैं, इसलिए उनका संरक्षण मानव अस्तित्व की रक्षा करता है।",
+   "explanationEn": "Forests act as primary producers and regenerate air, water and soil quality, making their conservation vital for human survival."
+  },
+  {
+   "id": "socialscience10-ch7-m14",
+   "chapterId": 7,
+   "chapterTitle": "अध्याय 7",
+   "chapterTitleEn": "Chapter 7",
+   "topicId": "socialscience10-7-t1",
+   "subTopicId": "socialscience10-7-t1-s1",
+   "topicCode": "7.1",
+   "layer": 2,
+   "difficulty": "hard",
+   "source": "ncert-exemplar",
+   "year": "NCERT Exemplar",
+   "questionType": "assertion-reason",
+   "question": "अभिकथन (A): स्थानीय समुदायों की भागीदारी के बिना दीर्घकालीन वन संरक्षण कठिन है।\nकारण (R): कई वन क्षेत्र स्थानीय समुदायों के आवास भी हैं और उनकी आजीविका व सांस्कृतिक परंपराएँ वनों से जुड़ी हैं।\nसही विकल्प चुनिए:",
+   "questionEn": "Assertion (A): Long-term forest conservation is difficult without involving local communities.\nReason (R): Many forest areas are home to traditional communities whose livelihoods and cultural traditions are linked to forests.\nChoose the correct option:",
+   "options": [
+    "A और R दोनों सत्य हैं किंतु R, A की व्याख्या नहीं है",
+    "A सत्य है किंतु R असत्य है",
+    "A असत्य है किंतु R सत्य है",
+    "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है"
+   ],
+   "optionsEn": [
+    "Both A and R are true but R is not the explanation of A",
+    "A is true but R is false",
+    "A is false but R is true",
+    "Both A and R are true and R is the correct explanation of A"
+   ],
+   "correctIndex": 3,
+   "explanation": "चूँकि अनेक समुदाय वनों में निवास करते हैं और प्रकृति पूजा तथा JFM के माध्यम से वनों की रक्षा करते हैं, अतः उनकी भागीदारी संरक्षण के लिए अनिवार्य है।",
+   "explanationEn": "Because traditional communities inhabit forests and protect them via JFM and sacred traditions, their participation is vital for conservation."
+  },
+  {
+   "id": "socialscience10-ch7-m15",
+   "chapterId": 7,
+   "chapterTitle": "अध्याय 7",
+   "chapterTitleEn": "Chapter 7",
+   "topicId": "socialscience10-7-t1",
+   "subTopicId": "socialscience10-7-t1-s2",
+   "topicCode": "7.1",
+   "layer": 2,
+   "difficulty": "medium",
+   "source": "practice",
+   "year": "Board Practice",
+   "questionType": "case-based",
+   "question": "केस-आधारित प्रश्न: \"राजस्थान के अलवर जिले में पाँच गाँवों के लोगों ने 1,200 हेक्टेयर वन भूमि को अपने नियमों के अधीन लाकर शिकार पर पूर्ण रोक लगा दी और बाहरी हस्तक्षेप समाप्त कर दिया।\" इस सामुदायिक वन क्षेत्र का नाम क्या है?",
+   "questionEn": "Case-based Question: \"Inhabitants of five villages in Alwar district of Rajasthan brought 1,200 hectares of forest under their own rules, banning hunting and outside encroachments.\" What is this community-protected forest called?",
+   "options": [
+    "भैरोंदेव डाकव सेंचुरी",
+    "वाल्मीकि बाघ रिज़र्व",
+    "नवदान्य उपवन",
+    "बांधवगढ़ अभयारण्य"
+   ],
+   "optionsEn": [
+    "Bhairodev Dakav Sonchuri",
+    "Valmiki Tiger Reserve",
+    "Navdanya Grove",
+    "Bandhavgarh Sanctuary"
+   ],
+   "correctIndex": 0,
+   "explanation": "अलवर जिले के पाँच गाँवों के निवासियों ने 1,200 हेक्टेयर वन भूमि को \"भैरोंदेव डाकव सेंचुरी\" घोषित कर स्वयं के संरक्षण नियम लागू किए।",
+   "explanationEn": "Five villages in Alwar district declared 1,200 hectares of forest as the Bhairodev Dakav Sonchuri with self-made conservation rules."
+  },
+  {
+   "id": "socialscience10-ch7-m16",
+   "chapterId": 7,
+   "chapterTitle": "अध्याय 7",
+   "chapterTitleEn": "Chapter 7",
+   "topicId": "socialscience10-7-t2",
+   "subTopicId": "socialscience10-7-t2-s3",
+   "topicCode": "7.2",
+   "layer": 2,
+   "difficulty": "medium",
+   "source": "ncert-exemplar",
+   "year": "NCERT Exemplar",
+   "questionType": "case-based",
+   "question": "केस-आधारित प्रश्न: \"बिहार और ओडिशा की कुछ जनजातियाँ विवाह के समय इमली और आम के पेड़ों की पूजा करती हैं तथा ऐसे झुरमुटों को किसी भी नुकसान से बचाती हैं।\" इस संरक्षण परंपरा को क्या कहा जाता है?",
+   "questionEn": "Case-based Question: \"Certain tribes of Bihar and Odisha worship tamarind and mango trees during weddings and leave such forest patches untouched.\" What is this conservation tradition called?",
+   "options": [
+    "अवर्गीकृत खनन क्षेत्र",
+    "पवित्र उपवन (देवता के वन)",
+    "व्यापारिक बागान",
+    "आरक्षित लकड़ी डिपो"
+   ],
+   "optionsEn": [
+    "Unclassed mining zone",
+    "Sacred Groves (Forests of God)",
+    "Commercial plantation",
+    "Reserved timber depot"
+   ],
+   "correctIndex": 1,
+   "explanation": "प्रकृति पूजा पर आधारित ऐसे प्राचीन अक्षुण्ण वन-झुरमुटों को \"पवित्र उपवन\" (Sacred Groves या देवता के वन) कहा जाता है।",
+   "explanationEn": "Virgin forest patches preserved untouched due to age-old nature worship beliefs are known as Sacred Groves."
+  }
+ ],
+ "shortQuestions": [
+  {
+   "id": "socialscience10-ch7-s1",
+   "year": "NCERT",
+   "marks": 2,
+   "topicId": "socialscience10-7-t1",
+   "topicCode": "7.1",
+   "subTopicId": "socialscience10-7-t1-s1",
+   "question": "आरक्षित वन और संरक्षित वन में दो प्रमुख अंतर लिखिए।",
+   "questionEn": "State two main differences between Reserved Forests and Protected Forests.",
+   "answer": "आरक्षित वन देश के आधे से अधिक वन क्षेत्र में हैं और संरक्षण हेतु सर्वाधिक मूल्यवान हैं, जबकि संरक्षित वन लगभग एक-तिहाई क्षेत्र में हैं जिन्हें आगे नष्ट होने से बचाने के लिए सुरक्षित किया जाता है (जैसे बिहार में)।",
+   "answerEn": "Reserved forests cover more than half of total forest land and are considered most valuable for conservation, whereas protected forests cover about one-third of forest area and are protected from further depletion (e.g., in Bihar).",
+   "answerPoints": [
+    "क्षेत्रफल: आरक्षित वन देश के 50% से अधिक वन क्षेत्र में हैं; संरक्षित वन लगभग एक-तिहाई (33%) क्षेत्र में हैं।",
+    "वितरण: आरक्षित वन MP, उत्तराखंड व केरल में प्रमुख हैं; संरक्षित वन बिहार, हरियाणा, पंजाब व राजस्थान में प्रमुख हैं।"
+   ],
+   "answerPointsEn": [
+    "Share: Reserved forests cover more than 50% of total forest land; Protected forests cover nearly one-third.",
+    "Distribution: Reserved forests dominate MP, Uttarakhand and Kerala; Protected forests dominate Bihar, Haryana, Punjab and Rajasthan."
+   ]
+  },
+  {
+   "id": "socialscience10-ch7-s2",
+   "year": "NCERT",
+   "marks": 2,
+   "topicId": "socialscience10-7-t1",
+   "topicCode": "7.1",
+   "subTopicId": "socialscience10-7-t1-s4",
+   "question": "भारतीय वन्य जीव (संरक्षण) अधिनियम 1972 के दो प्रमुख प्रावधान लिखिए।",
+   "questionEn": "Write two major provisions of the Indian Wildlife (Protection) Act, 1972.",
+   "answer": "1972 के अधिनियम के तहत संकटग्रस्त जातियों के शिकार पर प्रतिबंध लगाया गया, उनके आवासों को कानूनी रक्षण दिया गया तथा जंगली जीवों के व्यापार पर रोक लगाई गई।",
+   "answerEn": "Under the 1972 Act, hunting of endangered species was banned, habitats were given legal protection and trade in wildlife was restricted.",
+   "answerPoints": [
+    "सारे भारत में रक्षित जातियों की सूची प्रकाशित कर शिकार पर प्रतिबंध लगाया गया।",
+    "वन्य जीवों के आवासों को कानूनी सुरक्षा दी गई तथा राष्ट्रीय उद्यान व पशुविहार स्थापित हुए।",
+    "जंगली जीवों व उनके अंगों के अवैध व्यापार पर कड़ी रोक लगाई गई।"
+   ],
+   "answerPointsEn": [
+    "An all-India list of protected species was published and hunting was banned.",
+    "Habitats were given legal protection alongside establishment of national parks and sanctuaries.",
+    "Trade in wildlife and animal products was strictly restricted."
+   ]
+  },
+  {
+   "id": "socialscience10-ch7-s3",
+   "year": "NCERT Exemplar",
+   "marks": 2,
+   "topicId": "socialscience10-7-t2",
+   "topicCode": "7.2",
+   "subTopicId": "socialscience10-7-t2-s4",
+   "question": "‘पवित्र उपवन’ (Sacred Groves) से क्या आशय है? भारत से दो उदाहरण दीजिए।",
+   "questionEn": "What are \"Sacred Groves\"? Give two examples from India.",
+   "answer": "प्रकृति पूजा के जनजातीय विश्वासों के कारण देवता का वन मानकर अक्षुण्ण रखे गए कौमार्य वन क्षेत्रों को पवित्र उपवन कहते हैं। उदाहरण: मुंडा-संथाल द्वारा महुआ व कदंब तथा बिहार-ओडिशा की जनजातियों द्वारा इमली व आम की पूजा।",
+   "answerEn": "Sacred Groves are patches of virgin forest left untouched as \"forests of God\" due to age-old nature worship beliefs. Examples: Mundas/Santhals worshipping mahua and kadamba; Bihar/Odisha tribes worshipping tamarind and mango.",
+   "answerPoints": [
+    "स्थानीय लोग धार्मिक आस्था के कारण इन वन-झुरमुटों में पेड़ों को कोई नुकसान नहीं पहुँचाते।",
+    "उदाहरण: छोटानागपुर में महुआ-कदंब (मुंडा-संथाल) तथा बिहार व ओडिशा में विवाह पर इमली-आम के पेड़ों की पूजा।"
+   ],
+   "answerPointsEn": [
+    "Local communities leave these forest patches untouched out of religious reverence.",
+    "Examples: Mahua and kadamba trees by Mundas/Santhals; tamarind and mango trees by tribes of Bihar and Odisha."
+   ]
+  },
+  {
+   "id": "socialscience10-ch7-s4",
+   "year": "Board Practice",
+   "marks": 2,
+   "topicId": "socialscience10-7-t2",
+   "topicCode": "7.2",
+   "subTopicId": "socialscience10-7-t2-s3",
+   "question": "संयुक्त वन प्रबंधन (JFM) क्या है और इसकी शुरुआत कब व कहाँ हुई?",
+   "questionEn": "What is Joint Forest Management (JFM), and when and where did it formally start?",
+   "answer": "संयुक्त वन प्रबंधन (JFM) क्षरित वनों के बचाव व पुनर्स्थापन में स्थानीय ग्राम समुदायों और वन विभाग के सहयोग का कार्यक्रम है। इसकी औपचारिक शुरुआत 1988 में ओडिशा से हुई।",
+   "answerEn": "Joint Forest Management (JFM) involves local village communities in protecting and restoring degraded forests alongside the Forest Department. It formally began in 1988 in Odisha.",
+   "answerPoints": [
+    "औपचारिक शुरुआत: वर्ष 1988 में ओडिशा राज्य के पहले प्रस्ताव से।",
+    "लाभ: ग्रामीण समितियाँ वनों की रक्षा करती हैं और बदले में गैर-इमारती वन उत्पाद व इमारती लकड़ी के लाभ में हिस्सेदार बनती हैं।"
+   ],
+   "answerPointsEn": [
+    "Formal start: In 1988 when Odisha passed the first JFM resolution.",
+    "Mechanism: Village institutions protect degraded forests and share non-timber produce and harvested timber benefits."
+   ]
+  },
+  {
+   "id": "socialscience10-ch7-s5",
+   "year": "Board Practice",
+   "marks": 2,
+   "topicId": "socialscience10-7-t2",
+   "topicCode": "7.2",
+   "subTopicId": "socialscience10-7-t2-s1",
+   "question": "भारत के किन्हीं चार प्रमुख बाघ आरक्षित क्षेत्रों के नाम उनके राज्यों सहित लिखिए।",
+   "questionEn": "Name any four major Tiger Reserves of India along with their respective states.",
+   "answer": "भारत के चार प्रमुख बाघ आरक्षित क्षेत्र हैं: कॉर्बेट (उत्तराखंड), सुंदरबन (पश्चिम बंगाल), बांधवगढ़ (मध्य प्रदेश) और सरिस्का (राजस्थान)।",
+   "answerEn": "Four major Tiger Reserves in India are Corbett (Uttarakhand), Sundarbans (West Bengal), Bandhavgarh (Madhya Pradesh) and Sariska (Rajasthan).",
+   "answerPoints": [
+    "कॉर्बेट राष्ट्रीय उद्यान — उत्तराखंड; सुंदरबन राष्ट्रीय उद्यान — पश्चिम बंगाल।",
+    "बांधवगढ़ राष्ट्रीय उद्यान — मध्य प्रदेश; सरिस्का वन्य जीव पशुविहार — राजस्थान (बिहार में वाल्मीकि टाइगर रिज़र्व)।"
+   ],
+   "answerPointsEn": [
+    "Corbett National Park — Uttarakhand; Sundarbans National Park — West Bengal.",
+    "Bandhavgarh National Park — Madhya Pradesh; Sariska Wildlife Sanctuary — Rajasthan (and Valmiki in Bihar)."
+   ]
+  },
+  {
+   "id": "socialscience10-ch7-s6",
+   "year": "NCERT",
+   "marks": 2,
+   "topicId": "socialscience10-7-t2",
+   "topicCode": "7.2",
+   "subTopicId": "socialscience10-7-t2-s2",
+   "question": "‘चिपको आंदोलन’ और ‘बीज बचाओ आंदोलन’ का पर्यावरण संरक्षण में क्या योगदान रहा?",
+   "questionEn": "What was the contribution of the \"Chipko Movement\" and \"Beej Bachao Andolan\" to environmental conservation?",
+   "answer": "चिपको आंदोलन ने हिमालय में वन कटाई रोककर स्थानीय प्रजातियों के वनीकरण को सफल बनाया, जबकि टिहरी के बीज बचाओ आंदोलन ने रसायन-मुक्त पारंपरिक विविध खेती को सिद्ध किया।",
+   "answerEn": "The Chipko Movement halted deforestation in the Himalayas and proved community afforestation with native species works, while Beej Bachao Andolan in Tehri proved chemical-free diversified traditional farming is viable.",
+   "answerPoints": [
+    "चिपको आंदोलन: अहिंसक जन-प्रतिरोध से वृक्ष कटाई रोकी और सामुदायिक वनीकरण को बढ़ावा दिया।",
+    "बीज बचाओ आंदोलन (टिहरी): सिंथेटिक रसायनों के बिना पारंपरिक बीजों से विविध फसल उत्पादन का सफल उदाहरण।"
+   ],
+   "answerPointsEn": [
+    "Chipko Movement: Stopped commercial felling through non-violent protest and promoted native afforestation.",
+    "Beej Bachao Andolan (Tehri): Demonstrated sustainable diversified cropping without synthetic chemicals."
+   ]
+  },
+  {
+   "id": "social10-ch07-s7",
+   "year": "NCERT Exemplar",
+   "marks": 2,
+   "question": "Short question 7",
+   "questionEn": "Short question 7 explanation",
+   "answerPoints": [
+    "Answer point 7",
+    "Answer point 8"
+   ],
+   "topicId": "social10-1-t1",
+   "topicCode": "1.1",
+   "subTopicId": "social10-1-t1-s1"
+  },
+  {
+   "id": "social10-ch07-s8",
+   "year": "NCERT Exemplar",
+   "marks": 2,
+   "question": "Short question 8",
+   "questionEn": "Short question 8 explanation",
+   "answerPoints": [
+    "Answer point 8",
+    "Answer point 9"
+   ],
+   "topicId": "social10-1-t1",
+   "topicCode": "1.1",
+   "subTopicId": "social10-1-t1-s1"
+  }
+ ],
+ "longQuestions": [
+  {
+   "id": "socialscience10-ch7-l1",
+   "year": "NCERT",
+   "marks": 5,
+   "topicId": "socialscience10-7-t1",
+   "topicCode": "7.1",
+   "subTopicId": "socialscience10-7-t1-s1",
+   "question": "भारत में वनों के प्रकार और वितरण का विस्तार से वर्णन कीजिए।",
+   "questionEn": "Describe the types and distribution of forests in India in detail.",
+   "answer": "भारत में वनों का स्वामित्व और प्रबंधन मुख्यतः वन विभाग के हाथ में है जिसे आरक्षित, संरक्षित और अवर्गीकृत तीन श्रेणियों में बाँटा जाता है। आरक्षित वन 50% से अधिक, संरक्षित वन लगभग एक-तिहाई और अवर्गीकृत वन पूर्वोत्तर व गुजरात में प्रमुख हैं।",
+   "answerEn": "In India, forests are largely owned and managed by the Forest Department and classified into Reserved, Protected and Unclassed forests. Reserved forests account for over 50%, Protected for nearly one-third, and Unclassed dominate the North-eastern states and parts of Gujarat.",
+   "answerPoints": [
+    "आरक्षित वन (Reserved Forests): देश के आधे से अधिक वन क्षेत्र; वन एवं वन्य जीवन संरक्षण की दृष्टि से सर्वाधिक मूल्यवान।",
+    "आरक्षित वनों के प्रमुख राज्य: मध्य प्रदेश, जम्मू-कश्मीर, आंध्र प्रदेश, उत्तराखंड, केरल, तमिलनाडु, पश्चिम बंगाल, महाराष्ट्र।",
+    "संरक्षित वन (Protected Forests): कुल वन क्षेत्र का लगभग एक-तिहाई हिस्सा; इन्हें और नष्ट होने से बचाने हेतु सुरक्षा।",
+    "संरक्षित वनों के प्रमुख राज्य: बिहार, हरियाणा, पंजाब, हिमाचल प्रदेश, ओडिशा और राजस्थान।",
+    "अवर्गीकृत वन (Unclassed Forests): सरकार, व्यक्तियों और समुदायों के स्वामित्व वाले वन व बंजर भूमि (पूर्वोत्तर राज्य व गुजरात)।",
+    "स्थायी वन क्षेत्र: आरक्षित व संरक्षित वन मिलकर स्थायी वन बनाते हैं; मध्य प्रदेश में कुल वन का 75% स्थायी वन है।"
+   ],
+   "answerPointsEn": [
+    "Reserved Forests: Over half of total forest land; regarded as most valuable for forest and wildlife conservation.",
+    "Major states with Reserved Forests: MP, J&K, Andhra Pradesh, Uttarakhand, Kerala, Tamil Nadu, West Bengal, Maharashtra.",
+    "Protected Forests: Nearly one-third of total forest area; safeguarded from further depletion.",
+    "Major states with Protected Forests: Bihar, Haryana, Punjab, Himachal Pradesh, Odisha and Rajasthan.",
+    "Unclassed Forests: Owned by government, individuals and communities (all North-eastern states and parts of Gujarat).",
+    "Permanent Forest Estates: Reserved and protected forests combined; MP has 75% of its forest area under this category."
+   ]
+  },
+  {
+   "id": "socialscience10-ch7-l2",
+   "year": "NCERT",
+   "marks": 5,
+   "topicId": "socialscience10-7-t1",
+   "topicCode": "7.1",
+   "subTopicId": "socialscience10-7-t1-s4",
+   "question": "जैव विविधता क्या है? भारत में वन और वन्य जीवन संरक्षण के लिए समुदाय आधारित और सरकारी प्रयासों की समीक्षा कीजिए।",
+   "questionEn": "What is biodiversity? Review the government and community-based initiatives for conserving forests and wildlife in India.",
+   "answer": "जैव विविधता जीवमंडल के सभी जीवों की पारिस्थितिक विविधता है। इसके संरक्षण के लिए सरकार ने 1972 का वन्य जीव अधिनियम और 1973 का प्रोजेक्ट टाइगर लागू किया, जबकि समुदायों ने चिपको, भैरोंदेव डाकव सेंचुरी, बीज बचाओ, पवित्र उपवन व JFM के माध्यम से रक्षा की।",
+   "answerEn": "Biodiversity is the ecological variety of living beings in the biosphere. For its conservation, the government enacted the Wildlife Protection Act (1972) and Project Tiger (1973), while communities contributed through Chipko, Bhairodev Dakav Sonchuri, Beej Bachao, Sacred Groves and JFM.",
+   "answerPoints": [
+    "जैव विविधता: वनस्पति, प्राणी व सूक्ष्मजीवों का परस्पर निर्भर जाल जो हवा, जल व मृदा की गुणवत्ता बनाए रखता है।",
+    "सरकारी कानून: भारतीय वन्य जीव (संरक्षण) अधिनियम 1972 द्वारा शिकार पर रोक व राष्ट्रीय उद्यानों की स्थापना।",
+    "प्रोजेक्ट टाइगर (1973): बाघों की घटती संख्या रोकने व बड़े जैव-प्रकारों के संरक्षण हेतु कॉर्बेट, सुंदरबन आदि रिज़र्व।",
+    "जन-आंदोलन: हिमालय में चिपको आंदोलन, टिहरी में बीज बचाओ आंदोलन तथा सरिस्का में खनन-विरोधी संघर्ष।",
+    "स्व-नियमन व सह-प्रबंधन: अलवर में भैरोंदेव डाकव सेंचुरी (1,200 हेक्टेयर) और ओडिशा से JFM (1988) कार्यक्रम।",
+    "सांस्कृतिक परंपरा: पवित्र उपवन (महुआ-कदंब, इमली-आम) और बिश्नोई समुदाय द्वारा वन्य जीव रक्षा।"
+   ],
+   "answerPointsEn": [
+    "Biodiversity: Interdependent web of flora, fauna and micro-organisms recreating air, water and soil quality.",
+    "Legal framework: Wildlife Protection Act (1972) banned hunting, protected habitats and restricted trade.",
+    "Project Tiger (1973): Established reserves like Corbett, Sundarbans, Bandhavgarh and Valmiki to save tigers and biotypes.",
+    "People's movements: Chipko Movement in the Himalayas, Beej Bachao in Tehri, and anti-mining struggles in Sariska.",
+    "Self-rule & Co-management: Bhairodev Dakav Sonchuri in Alwar (1,200 ha) and Joint Forest Management (1988).",
+    "Cultural traditions: Sacred Groves (mahua-kadamba, tamarind-mango) and Bishnoi community wildlife protection."
+   ]
+  },
+  {
+   "id": "socialscience10-ch7-l3",
+   "year": "NCERT Exemplar",
+   "marks": 5,
+   "topicId": "socialscience10-7-t2",
+   "topicCode": "7.2",
+   "subTopicId": "socialscience10-7-t2-s1",
+   "question": "प्रोजेक्ट टाइगर पर एक विस्तृत टिप्पणी लिखिए—इसके प्रारंभ होने के कारण, प्रमुख उद्देश्य तथा भारत के पाँच प्रमुख बाघ आरक्षित क्षेत्रों का उल्लेख कीजिए।",
+   "questionEn": "Write a detailed note on Project Tiger—explaining reasons for its launch, main objectives and five major Tiger Reserves of India.",
+   "answer": "1973 में बाघों की आबादी घटकर 1,827 रह जाने पर भारत सरकार ने प्रोजेक्ट टाइगर शुरू किया। इसका उद्देश्य न केवल बाघों को बचाना है बल्कि बड़े जैव-प्रकारों का संरक्षण करना है। कॉर्बेट, सुंदरबन, बांधवगढ़, सरिस्का और पेरियार प्रमुख बाघ रिज़र्व हैं।",
+   "answerEn": "Launched in 1973 when India's tiger count fell to 1,827, Project Tiger aims both to protect the endangered tiger and to preserve large biotypes. Corbett, Sundarbans, Bandhavgarh, Sariska and Periyar are five major reserves.",
+   "answerPoints": [
+    "प्रारंभ: वर्ष 1973 में, जब बाघों की संख्या सदी के आरंभ के 55,000 से घटकर मात्र 1,827 रह गई थी।",
+    "गिरावट के कारण: खाल व हड्डियों के लिए अवैध शिकार व व्यापार, आवास का सिकुड़ना, शिकार प्रजातियों में कमी और जनसंख्या वृद्धि।",
+    "भारत-नेपाल संदर्भ: विश्व के दो-तिहाई बाघ इन दोनों देशों में होने से तस्करी का भारी दबाव था।",
+    "मुख्य उद्देश्य: संकटग्रस्त बाघ के साथ-साथ बड़े आकार के पारिस्थितिक जैव-प्रकारों (Biotypes) की रक्षा करना।",
+    "प्रमुख 5 रिज़र्व: (1) कॉर्बेट (उत्तराखंड), (2) सुंदरबन (पश्चिम बंगाल), (3) बांधवगढ़ (मध्य प्रदेश), (4) सरिस्का (राजस्थान), (5) पेरियार (केरल)।",
+    "बिहार में वाल्मीकि टाइगर रिज़र्व (पश्चिमी चंपारण) भी इस नेटवर्क का महत्वपूर्ण हिस्सा है।"
+   ],
+   "answerPointsEn": [
+    "Launch: Started in 1973 when the tiger population fell from ~55,000 to just 1,827.",
+    "Causes of decline: Poaching for skins and bones, shrinking habitats, prey depletion and growing human population.",
+    "India-Nepal context: Hosting two-thirds of the world's surviving tigers made both nations prime poaching targets.",
+    "Dual aim: Protecting the endangered tiger and preserving sizeable natural biotypes.",
+    "Five major reserves: (1) Corbett (Uttarakhand), (2) Sundarbans (WB), (3) Bandhavgarh (MP), (4) Sariska (Rajasthan), (5) Periyar (Kerala).",
+    "Valmiki Tiger Reserve in West Champaran, Bihar is also part of this national conservation network."
+   ]
+  },
+  {
+   "id": "socialscience10-ch7-l4",
+   "year": "Board Practice",
+   "marks": 5,
+   "topicId": "socialscience10-7-t2",
+   "topicCode": "7.2",
+   "subTopicId": "socialscience10-7-t2-s4",
+   "question": "पवित्र उपवन (Sacred Groves) और प्रकृति-पूजा की परंपरा ने भारत में जैव विविधता को कैसे सुरक्षित रखा है? पांच बिंदुओं में स्पष्ट कीजिए।",
+   "questionEn": "How have Sacred Groves and traditions of nature worship helped preserve biodiversity in India? Explain in five points.",
+   "answer": "आदिकाल से प्रकृति-पूजा पर आधारित विश्वासों ने भारत के कई कौमार्य वनों को पवित्र उपवन (देवता के वन) के रूप में बचाया है। इनमें स्थानीय हस्तक्षेप वर्जित होने से दुर्लभ वृक्षों और वन्य जीवों को प्राकृतिक आश्रय मिला है।",
+   "answerEn": "Age-old beliefs in nature worship have preserved virgin forests across India as Sacred Groves (forests of God). Strict traditional prohibition of interference has given rare trees and wildlife safe natural refuges.",
+   "answerPoints": [
+    "कौमार्य वनों की रक्षा: पवित्र उपवनों में स्थानीय लोग न स्वयं पेड़ काटते हैं और न बाहरी हस्तक्षेप होने देते हैं।",
+    "जनजातीय वृक्ष पूजा: छोटानागपुर में मुंडा व संथाल महुआ और कदंब के पेड़ों का संरक्षण करते हैं।",
+    "विवाह एवं सांस्कृतिक अनुष्ठान: ओडिशा और बिहार की जनजातियाँ विवाह में इमली व आम के वृक्ष की पूजा करती हैं।",
+    "धार्मिक प्रतीक वृक्ष: भारतीय समाज में पीपल और वटवृक्ष को पवित्र मानकर काटा नहीं जाता।",
+    "जीव-जंतु संरक्षण: राजस्थान के बिश्नोई गाँवों के आसपास काला हिरण, चिंकारा, नीलगाय और मोर निर्भय विचरण करते हैं।",
+    "पारिस्थितिक परिणाम: ये क्षेत्र स्थानीय जल स्रोतों, औषधीय पौधों और लुप्तप्राय जीवों के प्राकृतिक बीज-कोष बन गए हैं।"
+   ],
+   "answerPointsEn": [
+    "Virgin forest protection: Local people leave Sacred Groves completely untouched and forbid external interference.",
+    "Tribal tree reverence: Mundas and Santhals in Chota Nagpur preserve mahua and kadamba trees.",
+    "Wedding & cultural rituals: Tribals of Odisha and Bihar worship tamarind and mango trees during weddings.",
+    "Pan-Indian sacred trees: Peepal and banyan trees are revered and protected from felling across Indian communities.",
+    "Faunal protection: Around Bishnoi villages in Rajasthan, blackbuck, chinkara, nilgai and peacocks live safely with villagers.",
+    "Ecological outcome: These groves act as natural gene banks for medicinal plants, local springs and rare wildlife."
+   ]
+  },
+  {
+   "id": "social10-ch1-l5",
+   "year": "NCERT Exemplar",
+   "marks": 5,
+   "question": "Long question 5",
+   "questionEn": "Long question 5 explanation",
+   "answerPoints": [
+    "Essay point 5",
+    "Essay point 6",
+    "Essay point 7"
+   ],
+   "topicId": "social10-1-t1",
+   "topicCode": "1.1",
+   "subTopicId": "social10-1-t1-s2"
+  }
+ ],
+ "fullNotesHtml": "<h2>वन एवं वन्य जीव संसाधन (Forest and Wildlife Resources)</h2><p>पृथ्वी पर सूक्ष्म जीवाणुओं और बैक्टीरिया, जोंक से लेकर वटवृक्ष, हाथी और ब्लू व्हेल तक करोड़ों जीवधारी निवास करते हैं। यह संपूर्ण आवासीय स्थल जिसमें हम रहते हैं, अत्यधिक जैव विविधता से भरा हुआ है। मनुष्य और अन्य सभी जीवधारी एक जटिल पारिस्थितिक तंत्र का निर्माण करते हैं, जिसमें हम केवल एक हिस्सा हैं और अपने अस्तित्व के लिए इसके विभिन्न तत्वों पर निर्भर रहते हैं—जैसे वनस्पति, पशु और सूक्ष्मजीव हवा, जल और मृदा की गुणवत्ता का पुनर्निर्माण करते हैं।</p><p>भारत विश्व के उन चुनिंदा देशों में से एक है जहाँ जैव उपजातियों की अत्यधिक समृद्ध विविधता पाई जाती है। किंतु पिछले कुछ दशकों में आवास विनाश, जंगली जानवरों के शिकार, पर्यावरणीय प्रदूषण, दावानल और औपनिवेशिक व आधुनिक विकास परियोजनाओं के कारण वन और वन्य जीवों पर भारी संकट आया है। इसलिए भारत में कानूनी संरक्षण, बाघ परियोजना और स्थानीय समुदायों द्वारा वन रक्षा के प्रयास परीक्षा के लिए अत्यंत महत्वपूर्ण हैं।</p><h3>1. जैव विविधता, पारिस्थितिक तंत्र और भारत में वनस्पति-प्राणिजात</h3><p>वन पारिस्थितिक तंत्र में प्राथमिक उत्पादक होते हैं जिन पर दूसरे सभी जीव निर्भर करते हैं। वन्य जीवन और कृषि फसल उपजातियों में अत्यधिक जैव विविधता पाई जाती है, जो आकार और कार्य में भिन्न होते हुए भी अंतर्निर्भर तंत्र के माध्यम से आपस में गुँथे होते हैं।</p><p>नारक लपचन (एनसीईआरटी के अनुसार हिमालय क्षेत्र) और विविध वन्य जीवों का संरक्षण केवल सौंदर्य या पर्यटन के लिए नहीं है, बल्कि यह हमारे जीवन-समर्थक साधनों—जल, वायु और मृदा—की रक्षा करता है। यही कारण है कि वनों व वन्य जीवों का संरक्षण पारिस्थितिक विविधता के साथ-साथ हमारी आनुवंशिक विविधता (जैसे कृषि फसलों व मछलियों की विभिन्न किस्में) को भी सुरक्षित रखता है।</p><ul><li>जैव विविधता (Biodiversity): वन्य जीवन और कृषि फसल उपजातियों में पाई जाने वाली विविधता जो पारिस्थितिक अंतर्निर्भरता बनाती है।</li><li>प्राथमिक उत्पादक: वन और हरे पौधे जो सौर ऊर्जा को जैव ऊर्जा में बदलकर संपूर्ण खाद्य शृंखला का आधार बनते हैं।</li><li>आनुवंशिक विविधता: पारंपरिक बीजों व औषधीय पौधों की रक्षा खेती और मत्स्य पालन की निरंतरता के लिए अनिवार्य है।</li></ul><h3>2. भारतीय वन्य जीव (संरक्षण) अधिनियम 1972 और कानूनी संरक्षण</h3><p>1960 और 1970 के दशकों के दौरान पर्यावरण संरक्षकों ने राष्ट्रीय वन्य जीव सुरक्षा कार्यक्रम की जोरदार माँग की। इसके परिणामस्वरूप 1972 में &quot;भारतीय वन्य जीव (संरक्षण) अधिनियम&quot; लागू किया गया, जिसमें वन्य जीवों के आवास रक्षण के अनेक प्रावधान थे। सारे भारत में रक्षित जातियों की सूची प्रकाशित की गई और बची हुई संकटग्रस्त जातियों के शिकार पर रोक, आवासों के कानूनी रक्षण तथा जंगली जीवों के व्यापार पर प्रतिबंध पर बल दिया गया।</p><p>बाद में केंद्रीय सरकार व कई राज्य सरकारों ने राष्ट्रीय उद्यान और वन्य जीव पशुविहार स्थापित किए। 1980 और 1986 के वन्य जीव अधिनियमों के तहत सैकड़ों तितलियों, पतंगों, भृंगों और एक ड्रैगनफ्लाई को भी संरक्षित जातियों में जोड़ा गया। 1991 में पहली बार पौधों की भी छह जातियों को इस सूची में शामिल किया गया।</p><ul><li>वन्य जीव संरक्षण अधिनियम (1972): शिकार पर प्रतिबंध, आवासों का कानूनी रक्षण व वन्य जीव व्यापार पर रोक।</li><li>विशेष संरक्षण परियोजनाएँ: बाघ (1973), एक सींग वाला गैंडा, कश्मीरी हिरण (हंगुल), तीन प्रकार के मगरमच्छ (स्वच्छ जल, लवणीय जल व घड़ियाल), एशियाई शेर आदि।</li><li>पूर्ण व आंशिक कानूनी सुरक्षा वाली प्रजातियाँ: भारतीय हाथी, काला हिरण (चिंकारा), भारतीय गोडावण (ग्रेट इंडियन बस्टर्ड) और हिम तेंदुआ।</li><li>1980/1986 संशोधन: कीटों-तितलियों को संरक्षण; 1991 में पहली बार 6 पादप प्रजातियाँ सूची में जुड़ीं।</li></ul><h3>3. प्रोजेक्ट टाइगर (1973) और प्रमुख बाघ आरक्षित क्षेत्र</h3><p>वन्य जीव संरचना में बाघ एक महत्वपूर्ण जंगली जाति है। 1973 में अधिकारियों ने पाया कि देश में बाघों की संख्या सदी के आरंभ की अनुमानित 55,000 से घटकर मात्र 1,827 रह गई है। बाघों को मारकर उनकी खाल व हड्डियों का एशियाई देशों में पारंपरिक औषधियों के लिए अवैध व्यापार, आवास का सिकुड़ना, भोजन के लिए आवश्यक जंगली उपजातियों का कम होना और जनसंख्या वृद्धि इसके मुख्य कारण थे। चूँकि भारत और नेपाल दुनिया की दो-तिहाई बाघ आबादी को आवास उपलब्ध कराते हैं, इसलिए ये देश शिकार व तस्करी के प्रमुख निशाने पर थे।</p><p>विश्व की सबसे बेहतरीन वन्य जीव परियोजनाओं में से एक &quot;प्रोजेक्ट टाइगर&quot; की शुरुआत 1973 में हुई। बाघ संरक्षण मात्र एक संकटग्रस्त जाति को बचाने का प्रयास नहीं है, बल्कि इसका उद्देश्य बहुत बड़े आकार के जैव-प्रकारों (Biotypes) को भी बचाना है। उत्तराखंड में कॉर्बेट राष्ट्रीय उद्यान, पश्चिम बंगाल में सुंदरबन राष्ट्रीय उद्यान, मध्य प्रदेश में बांधवगढ़, राजस्थान में सरिस्का, असम में मानस और केरल में पेरियार भारत के प्रमुख बाघ रिज़र्व हैं। बिहार में वाल्मीकि नगर (पश्चिमी चंपारण) एक प्रसिद्ध बाघ आरक्षित क्षेत्र है।</p><ul><li>प्रोजेक्ट टाइगर प्रारंभ: वर्ष 1973 (1973 में भारत में बाघों की संख्या घटकर 1,827 रह गई थी)।</li><li>प्रमुख कारण: अवैध शिकार व व्यापार (खाल व हड्डियाँ), घटता आवास व शिकार आधार।</li><li>प्रमुख राष्ट्रीय बाघ रिज़र्व: जिम कॉर्बेट (उत्तराखंड), सुंदरबन (पश्चिम बंगाल), बांधवगढ़ (मध्य प्रदेश), सरिस्का (राजस्थान), मानस (असम), पेरियार (केरल)।</li><li>बिहार का प्रमुख रिज़र्व: वाल्मीकि टाइगर रिज़र्व (पश्चिमी चंपारण)।</li></ul><h3>4. वनों के प्रकार और प्रशासनिक वितरण (आरक्षित, संरक्षित, अवर्गीकृत)</h3><p>भारत में वन और वन्य जीव संसाधनों का स्वामित्व व प्रबंधन प्रत्यक्ष या परोक्ष रूप से सरकार के हाथ में है, जिसे वन विभाग या अन्य विभागों द्वारा नियंत्रित किया जाता है। प्रशासनिक दृष्टि से इन्हें तीन श्रेणियों में बाँटा गया है: आरक्षित वन (Reserved Forests), संरक्षित वन (Protected Forests) और अवर्गीकृत वन (Unclassed Forests)।</p><p>आरक्षित और संरक्षित वनों को &quot;स्थायी वन क्षेत्र&quot; (Permanent Forest Estates) भी कहा जाता है जिनका रखरखाव इमारती लकड़ी और अन्य वन उत्पादों तथा उनके बचाव के लिए किया जाता है। मध्य प्रदेश में स्थायी वनों के अंतर्गत सर्वाधिक क्षेत्र है जो इसके कुल वन क्षेत्र का लगभग 75 प्रतिशत है। बिहार, हरियाणा, पंजाब, हिमाचल प्रदेश, ओडिशा और राजस्थान में अपने कुल वनों का एक बड़ा हिस्सा &quot;संरक्षित वनों&quot; के अंतर्गत आता है।</p><ul><li>आरक्षित वन: देश के आधे से अधिक वन क्षेत्र आरक्षित घोषित हैं; वन व वन्य प्राणियों के संरक्षण की दृष्टि से सर्वाधिक मूल्यवान। (मध्य प्रदेश, जम्मू-कश्मीर, आंध्र प्रदेश, उत्तराखंड, केरल, तमिलनाडु, पश्चिम बंगाल, महाराष्ट्र)।</li><li>संरक्षित वन: वन विभाग के अनुसार देश के कुल वन क्षेत्र का लगभग एक-तिहाई हिस्सा संरक्षित है; इन्हें और अधिक नष्ट होने से बचाने के लिए सुरक्षा दी जाती है (बिहार, हरियाणा, पंजाब, हिमाचल प्रदेश, ओडिशा, राजस्थान)।</li><li>अवर्गीकृत वन: अन्य सभी प्रकार के वन और बंजर भूमि जो सरकार, व्यक्तियों और समुदायों के स्वामित्व में होते हैं (पूर्वोत्तर के सभी राज्य और गुजरात का कुछ भाग, जहाँ स्थानीय समुदाय प्रबंधन करते हैं)।</li></ul><h3>5. समुदाय और वन संरक्षण — जन-आंदोलन व JFM</h3><p>भारत में वन केवल सरकारी संपत्ति नहीं हैं बल्कि कई मानव प्रजातियों के आवास भी हैं। अनेक क्षेत्रों में स्थानीय समुदायों ने सरकारी अधिकारियों के साथ मिलकर अपने आवास स्थलों के संरक्षण के लिए संघर्ष किया है। राजस्थान के सरिस्का बाघ रिज़र्व में गाँव वालों ने वन्य जीव संरक्षण अधिनियम के तहत खनन कार्य बंद करवाने के लिए संघर्ष किया। अलवर जिले के पाँच गाँवों के लोगों ने तो 1,200 हेक्टेयर वन भूमि को &quot;भैरोंदेव डाकव सेंचुरी&quot; घोषित कर दिया, जहाँ शिकार वर्जित है और बाहरी लोगों की घुसपैठ से वन्य जीवन की रक्षा की जाती है।</p><p>हिमालय में प्रसिद्ध &quot;चिपको आंदोलन&quot; ने न केवल कई क्षेत्रों में वन कटाई को रोका, बल्कि यह भी दिखाया कि स्थानीय पौधों की जातियों को प्रयोग में लाकर सामुदायिक वनीकरण अभियान को सफल बनाया जा सकता है। टिहरी के किसानों के &quot;बीज बचाओ आंदोलन&quot; और &quot;नवदान्य&quot; ने दिखाया कि रासायनिक उर्वरकों के बिना भी विविध फसलों का आर्थिक रूप से व्यवहार्य उत्पादन संभव है। भारत में &quot;संयुक्त वन प्रबंधन&quot; (JFM) कार्यक्रम 1988 में ओडिशा द्वारा पहला प्रस्ताव पास करने के बाद औपचारिक रूप से प्रारंभ हुआ, जिसमें स्थानीय ग्राम संस्थाएँ क्षरित वनों के बचाव का कार्य करती हैं और बदले में गैर-इमारती वन उत्पादों व इमारती लकड़ी के लाभ में हिस्सेदार होती हैं।</p><ul><li>चिपको आंदोलन (उत्तराखंड/हिमालय): पेड़ों से चिपककर कटाई का अहिंसक विरोध और स्थानीय प्रजातियों के साथ सामुदायिक वनीकरण।</li><li>भैरोंदेव डाकव सेंचुरी (अलवर, राजस्थान): 5 गाँवों द्वारा 1,200 हेक्टेयर वन भूमि के स्वयं के नियम बनाकर संरक्षण।</li><li>बीज बचाओ आंदोलन व नवदान्य (टिहरी): रासायनिक उर्वरकों के बिना पारंपरिक विविध फसलों की खेती।</li><li>संयुक्त वन प्रबंधन (JFM, 1988): ओडिशा से औपचारिक शुरुआत; वन विभाग व स्थानीय ग्रामीणों के बीच सह-प्रबंधन व लाभ साझाकरण।</li></ul><h3>6. पवित्र उपवन (Sacred Groves) — प्रकृति पूजा की परंपरा</h3><p>प्रकृति की पूजा सदियों पुराना जनजातीय विश्वास रहा है जिसका आधार प्रकृति के हर रूप की रक्षा करना है। इन्हीं विश्वासों ने विभिन्न वनों को मूल एवं कौमार्य रूप में बचाकर रखा है जिन्हें &quot;पवित्र पेड़ों के झुरमुट&quot; या &quot;देवता के वन&quot; (Sacred Groves) कहा जाता है। वनों के इन भागों में या बड़े हिस्से में स्थानीय लोग न तो स्वयं घुसते हैं और न किसी और को छेड़छाड़ करने देते हैं।</p><p>कुछ समाज कुछ विशेष पेड़ों की पूजा करते हैं और आदिकाल से उनका संरक्षण करते आ रहे हैं। छोटानागपुर क्षेत्र में मुंडा और संथाल जनजातियाँ महुआ और कदंब के पेड़ों की पूजा करती हैं। ओडिशा और बिहार की जनजातियाँ शादी के दौरान इमली और आम के पेड़ की पूजा करती हैं। बहुत से भारतीय समाज पीपल और वटवृक्ष को पवित्र मानते हैं, तथा राजस्थान के बिश्नोई गाँवों के आसपास काले हिरण, चिंकारा, नीलगाय और मोरों के झुंड को समुदाय का अभिन्न अंग मानकर रक्षा की जाती है।</p><ul><li>छोटानागपुर (मुंडा व संथाल जनजाति): महुआ (Bassia latifolia) और कदंब (Anthocaphalus cadamba) के वृक्षों की पूजा।</li><li>ओडिशा और बिहार की जनजातियाँ: विवाह संस्कारों में इमली (Tamarindus indica) व आम (Mangifera indica) के वृक्षों की पूजा।</li><li>बिश्नोई समुदाय (राजस्थान): खेजड़ी वृक्ष, काला हिरण, चिंकारा, नीलगाय व मोर का सामुदायिक संरक्षण।</li></ul><h3>भारत में वनों के प्रशासनिक वर्गों की तुलनात्मक सारणी</h3><table><thead><tr><th>वन वर्ग</th><th>कुल वन क्षेत्र में हिस्सा</th><th>प्रमुख विशेषता</th><th>प्रमुख राज्य</th></tr></thead><tbody><tr><td>आरक्षित वन (Reserved)</td><td>50% से अधिक</td><td>वन्य जीवन संरक्षण की दृष्टि से सर्वाधिक मूल्यवान व कठोर नियंत्रण</td><td>मध्य प्रदेश, उत्तराखंड, केरल, पश्चिम बंगाल, महाराष्ट्र</td></tr><tr><td>संरक्षित वन (Protected)</td><td>लगभग एक-तिहाई (1/3)</td><td>और अधिक क्षरण से बचाने के लिए सुरक्षित स्थायी वन क्षेत्र</td><td>बिहार, हरियाणा, पंजाब, हिमाचल प्रदेश, राजस्थान, ओडिशा</td></tr><tr><td>अवर्गीकृत वन (Unclassed)</td><td>शेष भाग (~16%)</td><td>सरकार, व्यक्तियों व स्थानीय समुदायों के स्वामित्व वाले वन</td><td>सभी पूर्वोत्तर राज्य तथा गुजरात के भाग</td></tr></tbody></table><h3>केस-अध्ययन और एनसीईआरटी विश्लेषण</h3><h4>केस-1: अलवर की भैरोंदेव डाकव सेंचुरी — स्व-नियमन का मॉडल</h4><p>राजस्थान के अलवर जिले के पाँच गाँवों के निवासियों ने सरकारी मदद के बिना 1,200 हेक्टेयर वन भूमि को &quot;भैरोंदेव डाकव सेंचुरी&quot; घोषित कर दिया। ग्रामीणों ने स्वयं नियम बनाए कि इस क्षेत्र में शिकार पूरी तरह वर्जित रहेगा और बाहरी लोगों की घुसपैठ रोककर वन्य जीवन की रक्षा की जाएगी। यह दर्शाता है कि स्थानीय समुदाय संरक्षण में कितने प्रभावी हो सकते हैं।</p><h4>केस-2: संयुक्त वन प्रबंधन (JFM, 1988) — ओडिशा की पहल</h4><p>1988 में ओडिशा राज्य ने संयुक्त वन प्रबंधन का पहला औपचारिक प्रस्ताव पारित किया। इसके अंतर्गत वन विभाग के अधीन क्षरित वनों के बचाव और पुनर्स्थापन के लिए ग्रामीण स्तर की समितियाँ बनाई जाती हैं। इसके बदले इन समितियों के सदस्य मध्यवर्ती लाभ—जैसे गैर-इमारती वन उत्पाद (पत्ते, गोंद, फल) और सफल संरक्षण के बाद प्राप्त इमारती लकड़ी में हिस्सा—पाने के हकदार होते हैं।</p><h3>हल किए गए बोर्ड परीक्षा प्रश्न (2 अंक एवं 5 अंक)</h3><h4>प्रश्न 1 (2 अंक): जैव विविधता क्या है? यह मानव जीवन के लिए क्यों महत्वपूर्ण है?</h4><p>पृथ्वी पर पाए जाने वाले विभिन्न जीवों, वनस्पतियों और सूक्ष्मजीवों की विविधता जैव विविधता कहलाती है।</p><ul><li>वन, प्राणी और सूक्ष्मजीव उस हवा, जल और मृदा की गुणवत्ता का पुनर्निर्माण करते हैं जिन पर हमारा जीवन निर्भर है।</li><li>यह कृषि फसलों व मछलियों की आनुवंशिक विविधता को बनाए रखकर खाद्य सुरक्षा सुनिश्चित करती है।</li></ul><h4>प्रश्न 2 (2 अंक): भारत में बाघों की संख्या में गिरावट के दो प्रमुख कारण तथा प्रोजेक्ट टाइगर का वर्ष लिखिए।</h4><p>भारत में प्रोजेक्ट टाइगर की शुरुआत वर्ष 1973 में की गई थी।</p><ul><li>बाघों की खाल और हड्डियों के लिए अवैध शिकार और अंतर्राष्ट्रीय व्यापार।</li><li>बढ़ती मानव जनसंख्या के कारण आवास का सिकुड़ना तथा भोजन के लिए शिकार प्रजातियों की कमी।</li></ul><h4>प्रश्न 3 (5 अंक): भारत में विभिन्न समुदायों ने किस प्रकार वनों और वन्य जीवों के संरक्षण और रक्षण में योगदान दिया है? उदाहरण सहित स्पष्ट कीजिए।</h4><p>भारत में स्थानीय समुदायों ने सरकारी नीतियों के साथ-साथ स्वतंत्र जन-आंदोलनों और सांस्कृतिक परंपराओं से वन्य जीवन की रक्षा की है:</p><ul><li>सरिस्का बाघ रिज़र्व (राजस्थान): ग्रामीणों ने वन्य जीव संरक्षण अधिनियम के तहत खनन कार्य रुकवाने के लिए संघर्ष किया।</li><li>भैरोंदेव डाकव सेंचुरी (अलवर): 5 गाँवों ने 1,200 हेक्टेयर जंगल के स्वयं नियम बनाकर शिकार पर रोक लगाई।</li><li>चिपको आंदोलन (हिमालय): पेड़ों की कटाई रोकी और स्थानीय प्रजातियों के साथ सामुदायिक वनीकरण सफल बनाया।</li><li>बीज बचाओ आंदोलन व नवदान्य (टिहरी): रासायनिक उर्वरकों के बिना पारंपरिक विविध फसलों को बढ़ावा दिया।</li><li>पवित्र उपवन (Sacred Groves): मुंडा-संथाल (महुआ-कदंब), बिहार-ओडिशा की जनजातियाँ (इमली-आम) और बिश्नोई समाज (काला हिरण व खेजड़ी)।</li><li>संयुक्त वन प्रबंधन (JFM 1988): ओडिशा से शुरू होकर ग्रामीण समितियों ने क्षरित वनों के पुनर्जीवन में भागीदारी निभाई।</li></ul><h3>प्रमुख शब्दावली एवं परीक्षा-पयोगी तथ्य</h3><ul><li><strong>भारतीय वन्य जीव (संरक्षण) अधिनियम (1972):</strong> आवासों के कानूनी रक्षण, शिकार पर रोक और संकटग्रस्त जीवों के व्यापार पर प्रतिबंध लगाने वाला मुख्य कानून।</li><li><strong>प्रोजेक्ट टाइगर (1973):</strong> बाघों की घटती आबादी और बड़े जैव-प्रकारों को बचाने के लिए शुरू की गई विश्व की प्रमुख संरक्षण परियोजना।</li><li><strong>आरक्षित वन (Reserved Forests):</strong> देश के आधे से अधिक वन क्षेत्र, जिन्हें वन व वन्य जीव संरक्षण हेतु सर्वाधिक मूल्यवान माना जाता है।</li><li><strong>संरक्षित वन (Protected Forests):</strong> कुल वन क्षेत्र का लगभग एक-तिहाई हिस्सा जिसे आगे नष्ट होने से बचाने हेतु सुरक्षा दी जाती है (बिहार में प्रमुख)।</li><li><strong>संयुक्त वन प्रबंधन (JFM):</strong> 1988 में ओडिशा से प्रारंभ कार्यक्रम जिसमें ग्रामीण समितियाँ वनों की रक्षा कर गैर-इमारती लाभ प्राप्त करती हैं।</li><li><strong>पवित्र उपवन (Sacred Groves):</strong> जनजातीय व पारंपरिक विश्वासों के कारण देवता का वन मानकर अक्षुण्ण रखे गए कौमार्य वन क्षेत्र।</li></ul><h3>आम गलतियाँ और उत्तर लिखते समय सावधानियाँ</h3><div style=\"border:2px solid #dc2626;padding:10px 14px;border-radius:8px\"><ul><li>वन्य जीव संरक्षण अधिनियम (1972) और प्रोजेक्ट टाइगर (1973) के वर्षों को आपस में न मिलाएँ।</li><li>संयुक्त वन प्रबंधन (JFM) की औपचारिक शुरुआत 1988 में &quot;ओडिशा&quot; से हुई थी, न कि उत्तराखंड से।</li><li>बिहार में वनों की प्रमुख श्रेणी &quot;संरक्षित वन&quot; (Protected Forests) है, जबकि मध्य प्रदेश में &quot;आरक्षित/स्थायी वन&quot; सर्वाधिक हैं।</li><li>चिपको आंदोलन का उद्देश्य केवल आर्थिक मुआवजा नहीं, बल्कि वन कटाई रोकना और स्थानीय प्रजातियों से सामुदायिक वनीकरण था।</li></ul></div><h3>परीक्षा-दृष्टि: मुख्य बिंदु एवं त्वरित पुनरावृत्ति</h3><div style=\"border:2px solid #2563eb;padding:10px 14px;border-radius:8px\"><ul><li>बाघ रिज़र्व जोड़ी याद रखें: कॉर्बेट (उत्तराखंड), सुंदरबन (प. बंगाल), बांधवगढ़ (MP), सरिस्का (राजस्थान), मानस (असम), पेरियार (केरल), वाल्मीकि (बिहार)।</li><li>1991 में पहली बार वन्य जीव अधिनियम की संरक्षित सूची में 6 पादप (पौधे) प्रजातियाँ जोड़ी गईं।</li><li>आरक्षित (&gt;50%), संरक्षित (~33%) और अवर्गीकृत (शेष)—तीनों की परिभाषा और दो-दो राज्य अवश्य लिखें।</li><li>महुआ-कदंब (मुंडा-संथाल) और इमली-आम (बिहार-ओडिशा जनजातियाँ) MCQ में बार-बार पूछे जाते हैं।</li></ul></div><h3>Expanded Section 5</h3><p>This section provides analysis of the social science chapter's content and historical significance. The chapter covers important events and themes that have shaped society.</p><p>Students can benefit from understanding the context, causes, and consequences of the historical events discussed.</p>",
+ "fullNotesHtmlEn": "<h2>Forest and Wildlife Resources</h2><p>We share this planet with millions of other living beings, starting from micro-organisms and bacteria, lichens to banyan trees, elephants and blue whales. This entire habitat has immense biodiversity. Humans along with all living organisms form a complex web of ecological system in which we are only a part and depend heavily on plants, animals and micro-organisms that recreate the quality of the air we breathe, the water we drink and the soil that produces our food.</p><p>India is one of the world's richest countries in terms of its vast array of biological diversity. However, habitat destruction, hunting, poaching, over-exploitation, environmental pollution, forest fires and large-scale development projects have placed immense pressure on forests and wildlife. Consequently, legal protections like the Wildlife Protection Act (1972), Project Tiger (1973) and community conservation movements are vital board-exam topics.</p><h3>1. Biodiversity, Ecosystems &amp; Flora-Fauna in India</h3><p>Forests play a key role in the ecological system as they are the primary producers on which all other living beings depend. Biodiversity or biological diversity is immensely rich in wildlife and cultivated species, diverse in form and function but closely integrated in a system through multiple networks of interdependencies.</p><p>Conserving forests and wildlife preserves not only ecological diversity but also our life-support systems—water, air and soil. It also preserves the genetic diversity of plants and animals for better growth of species and breeding, for instance in agriculture where we remain dependent on traditional crop varieties and fisheries.</p><ul><li>Biodiversity: Rich variety in wildlife and cultivated crops linked through ecological interdependencies.</li><li>Primary producers: Forests and green plants that convert solar energy into biomass supporting the food web.</li><li>Genetic diversity: Vital for preserving traditional crop strains, medicinal plants and aquatic biodiversity.</li></ul><h3>2. Indian Wildlife (Protection) Act 1972 and Legal Safeguards</h3><p>In the 1960s and 1970s, conservationists demanded a national wildlife protection programme. Consequently, the Indian Wildlife (Protection) Act was implemented in 1972 with various provisions for protecting habitats. An all-India list of protected species was published, aimed at protecting remaining populations of endangered species by banning hunting, giving legal protection to habitats and restricting trade in wildlife.</p><p>Subsequently, central and state governments established national parks and wildlife sanctuaries and launched species-specific projects. Under the Wildlife Act of 1980 and 1986, several hundred butterflies, moths, beetles and one dragonfly were added to the list of protected species. In 1991, for the first time, six plant species were also included.</p><ul><li>Wildlife Protection Act (1972): Bans hunting, provides legal habitat protection and restricts wildlife trade.</li><li>Specific animal projects: Tiger, one-horned rhinoceros, Kashmir stag (hangul), three types of crocodiles (fresh water, saltwater and Gharial) and Asiatic lion.</li><li>Full or partial legal protection: Indian elephant, black buck (chinkara), great Indian bustard (godawan) and snow leopard.</li><li>1980/1986 &amp; 1991 amendments: Insects/butterflies protected (1980/86) and 6 plant species added (1991).</li></ul><h3>3. Project Tiger (1973) and Major Tiger Reserves</h3><p>Tiger is one of the key wildlife species in the faunal web. In 1973, authorities realised that the tiger population had dwindled to 1,827 from an estimated 55,000 at the turn of the century. Major threats include poaching for trade (skins and bones used in traditional medicines), shrinking habitat, depletion of prey base species and growing human population. Since India and Nepal house about two-thirds of the surviving tiger population, both became prime targets for poaching.</p><p>&quot;Project Tiger&quot;, one of the most well-publicised wildlife campaigns in the world, was launched in 1973. Tiger conservation is viewed not merely as saving an endangered species, but equally as preserving biotypes of sizeable magnitude. Major tiger reserves include Corbett National Park (Uttarakhand), Sundarbans (West Bengal), Bandhavgarh (Madhya Pradesh), Sariska (Rajasthan), Manas (Assam), Periyar (Kerala) and Valmiki Tiger Reserve in Bihar.</p><ul><li>Launch of Project Tiger: 1973 (tiger count had dropped to 1,827 from ~55,000).</li><li>Primary threats: Poaching for skin/bones, habitat shrinkage and prey base depletion.</li><li>Key Tiger Reserves: Corbett (Uttarakhand), Sundarbans (West Bengal), Bandhavgarh (MP), Sariska (Rajasthan), Manas (Assam), Periyar (Kerala).</li><li>Bihar's reserve: Valmiki Tiger Reserve in West Champaran district.</li></ul><h3>4. Types and Distribution of Forests in India</h3><p>In India, much of the forest and wildlife resources are either owned or managed by the government through the Forest Department or other government departments. These are classified into three administrative categories: Reserved Forests, Protected Forests and Unclassed Forests.</p><p>Reserved and protected forests are also referred to as permanent forest estates maintained for producing timber and other forest produce and for protective reasons. Madhya Pradesh has the largest area under permanent forests, constituting 75 per cent of its total forest area. Bihar, Haryana, Punjab, Himachal Pradesh, Odisha and Rajasthan have the bulk of their forests under Protected Forests.</p><ul><li>Reserved Forests: More than half of total forest land; regarded as most valuable for conservation (MP, J&amp;K, Andhra Pradesh, Uttarakhand, Kerala, Tamil Nadu, West Bengal, Maharashtra).</li><li>Protected Forests: Almost one-third of total forest area; protected from further depletion (Bihar, Haryana, Punjab, Himachal Pradesh, Odisha, Rajasthan).</li><li>Unclassed Forests: Other forests and wastelands belonging to both government and private individuals/communities (all North-eastern states and parts of Gujarat).</li></ul><h3>5. Community and Conservation — Movements &amp; Joint Forest Management</h3><p>Forests are also home to traditional communities across India. In several areas, local communities are struggling to conserve habitats alongside government officials. In Sariska Tiger Reserve (Rajasthan), villagers fought against mining by citing the Wildlife Protection Act. In Alwar district of Rajasthan, inhabitants of five villages declared 1,200 hectares of forest as the &quot;Bhairodev Dakav Sonchuri&quot;, enforcing their own set of rules that ban hunting and protect wildlife from outsiders.</p><p>The famous Chipko Movement in the Himalayas successfully resisted deforestation and showed that community afforestation with indigenous species can be enormously successful. Farmers' groups like Beej Bachao Andolan in Tehri and Navdanya demonstrated adequate levels of diversified crop production without synthetic chemicals. In India, the Joint Forest Management (JFM) programme began formally in 1988 when Odisha passed the first resolution, involving local village institutions in protecting degraded forests in return for non-timber produce and share in timber.</p><ul><li>Chipko Movement (Himalayas): Resisted tree felling and promoted community afforestation with indigenous species.</li><li>Bhairodev Dakav Sonchuri (Alwar, Rajasthan): Five villages protecting 1,200 hectares with self-made rules against hunting.</li><li>Beej Bachao Andolan &amp; Navdanya (Tehri): Promoted chemical-free diversified traditional seed farming.</li><li>Joint Forest Management (JFM, 1988): Initiated in Odisha; local village committees manage degraded forests and share non-timber benefits.</li></ul><h3>6. Sacred Groves — Nature Worship Tradition</h3><p>Nature worship is an age-old tribal belief based on the premise that all creations of nature have to be protected. Such beliefs have preserved several virgin forests in pristine form called Sacred Groves (the forests of God and Goddesses). Local people leave these patches untouched and prohibit any interference.</p><p>Certain societies revere particular trees which they have preserved from time immemorial. The Mundas and Santhals of the Chota Nagpur region worship mahua and kadamba trees; the tribals of Odisha and Bihar worship tamarind and mango trees during weddings. Across India, peepal and banyan trees are considered sacred, and around Bishnoi villages in Rajasthan herds of blackbuck, chinkara, nilgai and peacocks thrive safely as integral parts of the community.</p><ul><li>Chota Nagpur (Mundas &amp; Santhals): Worship mahua (Bassia latifolia) and kadamba (Anthocaphalus cadamba).</li><li>Odisha and Bihar tribes: Worship tamarind (Tamarindus indica) and mango (Mangifera indica) trees during weddings.</li><li>Bishnoi community (Rajasthan): Protects khejri trees, blackbuck, chinkara, nilgai and peacocks.</li></ul><h3>Comparison of Administrative Forest Categories in India</h3><table><thead><tr><th>Forest Category</th><th>Share of Forest Area</th><th>Key Feature</th><th>Major States</th></tr></thead><tbody><tr><td>Reserved Forests</td><td>More than 50%</td><td>Most valuable for wildlife &amp; forest conservation; strict protection</td><td>Madhya Pradesh, Uttarakhand, Kerala, West Bengal, Maharashtra</td></tr><tr><td>Protected Forests</td><td>Nearly one-third (1/3)</td><td>Forest land protected from any further depletion</td><td>Bihar, Haryana, Punjab, Himachal Pradesh, Rajasthan, Odisha</td></tr><tr><td>Unclassed Forests</td><td>Remaining (~16%)</td><td>Owned by government, private individuals and local communities</td><td>All North-eastern states and parts of Gujarat</td></tr></tbody></table><h3>Case Studies & NCERT Data Analysis</h3><h4>Case 1: Bhairodev Dakav Sonchuri in Alwar — Community Self-Regulation</h4><p>Inhabitants of five villages in Alwar district, Rajasthan declared 1,200 hectares of forest as the Bhairodev Dakav Sonchuri without waiting for government intervention. They framed their own set of rules that prohibit hunting and protect wildlife against any outside encroachments, proving the effectiveness of local community stewardship.</p><h4>Case 2: Joint Forest Management (JFM, 1988) — Odisha's Initiative</h4><p>In 1988, Odisha passed the first state resolution for Joint Forest Management (JFM). Under JFM, local village institutions undertake protection activities on degraded forest land managed by the forest department. In return, community members receive intermediary benefits like non-timber forest produces and a share in timber harvested through successful protection.</p><h3>Solved Board Exam Questions (2 Marks & 5 Marks)</h3><h4>Q1 (2 Marks): What is biodiversity? Why is biodiversity important for human lives?</h4><p>Biodiversity refers to the rich variety of plants, animals and micro-organisms living in an interconnected ecological system.</p><ul><li>Plants, animals and micro-organisms recreate the quality of air, water and soil essential for human survival.</li><li>It preserves genetic diversity in crops and aquatic life, ensuring long-term food security.</li></ul><h4>Q2 (2 Marks): State two major causes of decline in India's tiger population and write the launch year of Project Tiger.</h4><p>Project Tiger was launched in 1973 after the tiger count fell to 1,827.</p><ul><li>Poaching for trade in tiger skins and bones used in traditional medicines.</li><li>Shrinking natural habitats and depletion of prey base species due to human population growth.</li></ul><h4>Q3 (5 Marks): Describe how communities have conserved and protected forests and wildlife in India with suitable examples.</h4><p>Local communities across India have safeguarded forests and wildlife through activism, co-management and sacred traditions:</p><ul><li>Sariska Tiger Reserve (Rajasthan): Villagers fought against mining using the Wildlife Protection Act.</li><li>Bhairodev Dakav Sonchuri (Alwar): Five villages declared 1,200 hectares under self-made rules banning hunting.</li><li>Chipko Movement (Himalayas): Prevented deforestation and promoted community afforestation with native species.</li><li>Beej Bachao Andolan &amp; Navdanya (Tehri): Proved diversified chemical-free farming is viable.</li><li>Sacred Groves: Mundas/Santhals worship mahua-kadamba; Bihar/Odisha tribes worship tamarind-mango; Bishnois protect blackbuck and chinkara.</li><li>Joint Forest Management (JFM, 1988): Village institutions restore degraded forests in partnership with the Forest Department.</li></ul><h3>Key Terms & Constitutional / Policy Facts</h3><ul><li><strong>Indian Wildlife (Protection) Act (1972):</strong> Landmark law providing legal habitat protection, banning hunting and restricting wildlife trade.</li><li><strong>Project Tiger (1973):</strong> Major conservation campaign launched to save tigers and preserve sizeable biotypes.</li><li><strong>Reserved Forests:</strong> Over half of India's forest land, regarded as most valuable for forest and wildlife conservation.</li><li><strong>Protected Forests:</strong> About one-third of total forest area protected from further depletion (dominant category in Bihar).</li><li><strong>Joint Forest Management (JFM):</strong> Programme started formally in Odisha (1988) involving village communities in protecting degraded forests.</li><li><strong>Sacred Groves:</strong> Virgin forest patches preserved untouched by local communities due to religious and nature-worship traditions.</li></ul><h3>Common Mistakes & Answer Traps to Avoid</h3><div style=\"border:2px solid #dc2626;padding:10px 14px;border-radius:8px\"><ul><li>Do not confuse the Wildlife Protection Act (1972) with Project Tiger (1973).</li><li>Joint Forest Management (JFM) formally began in 1988 with Odisha passing the first resolution, not Uttarakhand.</li><li>Bihar has the bulk of its forests under Protected Forests, whereas Madhya Pradesh holds the largest area under permanent/reserved forests.</li><li>Sacred groves are not government sanctuaries—they are virgin forests preserved by traditional nature worship.</li></ul></div><h3>Board Exam Pointers & Quick Revision Checklist</h3><div style=\"border:2px solid #2563eb;padding:10px 14px;border-radius:8px\"><ul><li>Memorise key Tiger Reserve pairs: Corbett (Uttarakhand), Sundarbans (WB), Bandhavgarh (MP), Sariska (Rajasthan), Manas (Assam), Periyar (Kerala), Valmiki (Bihar).</li><li>In 1991, six plant species were added to the protected list for the first time.</li><li>Always state percentages and two example states each for Reserved (&gt;50%), Protected (~1/3) and Unclassed forests.</li><li>Remember mahua-kadamba (Mundas/Santhals) and tamarind-mango (Bihar/Odisha tribes) for MCQs.</li></ul></div>",
+ "unitLabelEn": "Unit II · Geography: Contemporary India-II",
+ "ncertTopics": [
+  {
+   "id": "socialscience10-7-t1",
+   "code": "7.1",
+   "titleHi": "वन एवं वन्य जीव संसाधन — मुख्य अवधारणाएँ",
+   "titleEn": "Forest and Wildlife Resources — Key Concepts",
+   "subTopics": [
+    {
+     "id": "socialscience10-7-t1-s1",
+     "code": "7.1.1",
+     "titleHi": "आरक्षित वन",
+     "titleEn": "Reserved Forests"
+    },
+    {
+     "id": "socialscience10-7-t1-s2",
+     "code": "7.1.2",
+     "titleHi": "संरक्षित वन",
+     "titleEn": "Protected Forests"
+    },
+    {
+     "id": "socialscience10-7-t1-s3",
+     "code": "7.1.3",
+     "titleHi": "अवर्गीकृत वन",
+     "titleEn": "Unclassed Forests"
+    },
+    {
+     "id": "socialscience10-7-t1-s4",
+     "code": "7.1.4",
+     "titleHi": "वन्य जीव संरक्षण अधिनियम",
+     "titleEn": "Wildlife Protection Act (1972)"
+    }
+   ]
+  },
+  {
+   "id": "socialscience10-7-t2",
+   "code": "7.2",
+   "titleHi": "वन एवं वन्य जीव संसाधन — प्रमुख तथ्य",
+   "titleEn": "Forest and Wildlife Resources — Important Facts",
+   "subTopics": [
+    {
+     "id": "socialscience10-7-t2-s1",
+     "code": "7.2.1",
+     "titleHi": "प्रोजेक्ट टाइगर",
+     "titleEn": "Project Tiger (1973)"
+    },
+    {
+     "id": "socialscience10-7-t2-s2",
+     "code": "7.2.2",
+     "titleHi": "वन महोत्सव",
+     "titleEn": "Van Mahotsav"
+    },
+    {
+     "id": "socialscience10-7-t2-s3",
+     "code": "7.2.3",
+     "titleHi": "संयुक्त वन प्रबंधन",
+     "titleEn": "Joint Forest Management"
+    },
+    {
+     "id": "socialscience10-7-t2-s4",
+     "code": "7.2.4",
+     "titleHi": "बायोस्फ़ियर रिज़र्व",
+     "titleEn": "Biosphere Reserves"
+    }
+   ]
+  }
+ ],
+ "diagram": {
+  "title": "भारत में वनों का वर्गीकरण एवं सामुदायिक संरक्षण",
+  "titleEn": "Classification of Forests & Community Conservation in India",
+  "caption": "प्रशासनिक वन वर्ग (आरक्षित, संरक्षित, अवर्गीकृत), संरक्षण कानून (1972) और प्रमुख जन-आंदोलन।",
+  "captionEn": "Administrative forest categories (Reserved, Protected, Unclassed), Wildlife Act (1972) and community movements.",
+  "svgMarkup": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 340\" width=\"100%\"><defs><marker id=\"arr\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 z\" fill=\"#475569\"/></marker></defs><rect x=\"2\" y=\"2\" width=\"716\" height=\"336\" rx=\"12\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><text x=\"360\" y=\"30\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#0f172a\">वन एवं वन्य जीव संरक्षण संरचना (Forest &amp; Wildlife Framework)</text><text x=\"360\" y=\"50\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"#475569\">भारतीय वन्य जीव (संरक्षण) अधिनियम 1972 · प्रोजेक्ट टाइगर 1973 · संयुक्त वन प्रबंधन (JFM 1988)</text><line x1=\"360\" y1=\"112\" x2=\"140\" y2=\"162\" stroke=\"#475569\" stroke-width=\"2\" marker-end=\"url(#arr)\"/><line x1=\"360\" y1=\"112\" x2=\"360\" y2=\"162\" stroke=\"#475569\" stroke-width=\"2\" marker-end=\"url(#arr)\"/><line x1=\"360\" y1=\"112\" x2=\"580\" y2=\"162\" stroke=\"#475569\" stroke-width=\"2\" marker-end=\"url(#arr)\"/><rect x=\"190\" y=\"66\" width=\"340\" height=\"48\" rx=\"8\" fill=\"#ecfdf5\" stroke=\"#059669\" stroke-width=\"1.8\"/><text x=\"360\" y=\"87\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#065f46\">भारत के वनों का प्रशासनिक वर्गीकरण</text><text x=\"360\" y=\"106\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">वन विभाग व सरकार द्वारा प्रबंधन के आधार पर तीन वर्ग</text><rect x=\"28\" y=\"164\" width=\"210\" height=\"80\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><text x=\"133\" y=\"185\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#1e3a8a\">आरक्षित वन (&gt; 50%)</text><text x=\"133\" y=\"204\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">सर्वाधिक मूल्यवान व सुरक्षित</text><text x=\"133\" y=\"220\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">MP, J&amp;K, आंध्र, उत्तराखंड, केरल</text><rect x=\"255\" y=\"164\" width=\"210\" height=\"80\" rx=\"8\" fill=\"#fefce8\" stroke=\"#ca8a04\" stroke-width=\"1.8\"/><text x=\"360\" y=\"185\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#854d0e\">संरक्षित वन (~ 1/3 भाग)</text><text x=\"360\" y=\"204\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">और अधिक नष्ट होने से सुरक्षा</text><text x=\"360\" y=\"220\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">बिहार, हरियाणा, पंजाब, राजस्थान</text><rect x=\"482\" y=\"164\" width=\"210\" height=\"80\" rx=\"8\" fill=\"#fff1f2\" stroke=\"#e11d48\" stroke-width=\"1.8\"/><text x=\"587\" y=\"185\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#9f1239\">अवर्गीकृत वन</text><text x=\"587\" y=\"204\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">सरकार व निजी/समुदाय स्वामित्व</text><text x=\"587\" y=\"220\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">पूर्वोत्तर राज्य व गुजरात भाग</text><rect x=\"28\" y=\"258\" width=\"324\" height=\"52\" rx=\"8\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.8\"/><text x=\"190\" y=\"279\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#166534\">जन-आंदोलन: चिपको, बीज बचाओ, भैरोंदेव</text><text x=\"190\" y=\"298\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">अलवर में 1,200 हेक्टेयर भैरोंदेव डाकव सेंचुरी</text><rect x=\"368\" y=\"258\" width=\"324\" height=\"52\" rx=\"8\" fill=\"#f5f3ff\" stroke=\"#7c3aed\" stroke-width=\"1.8\"/><text x=\"530\" y=\"279\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#5b21b6\">पवित्र उपवन (Sacred Groves)</text><text x=\"530\" y=\"298\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">महुआ-कदंब (मुंडा/संथाल), इमली-आम (ओडिशा-बिहार)</text><text x=\"360\" y=\"324\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#334155\">जैव विविधता जीवन का आधार: वन, वन्य जीव और स्थानीय समुदाय परस्पर निर्भर हैं</text></svg>"
+ },
+ "expected2027": {
+  "weightage": "3 अंक",
+  "weightageEn": "3 Marks",
+  "mcqs": 2,
+  "shortQuestions": 2,
+  "longQuestions": 1,
+  "priorityTopics": [
+   "आरक्षित, संरक्षित और अवर्गीकृत वन (बिहार में संरक्षित वनों की अधिकता)",
+   "भारतीय वन्य जीव (संरक्षण) अधिनियम 1972 और प्रोजेक्ट टाइगर (1973)",
+   "प्रमुख बाघ आरक्षित क्षेत्र (कॉर्बेट, सुंदरबन, बांधवगढ़, सरिस्का, मानस, पेरियार)",
+   "सामुदायिक संरक्षण: चिपको आंदोलन, बीज बचाओ, भैरोंदेव डाकव सेंचुरी, JFM (1988)",
+   "पवित्र उपवन (Sacred Groves) एवं जैव विविधता संरक्षण का महत्व"
+  ],
+  "priorityTopicsEn": [
+   "Reserved, Protected and Unclassed forests (predominance of Protected forests in Bihar)",
+   "Indian Wildlife (Protection) Act 1972 and Project Tiger (1973)",
+   "Major Tiger Reserves (Corbett, Sundarbans, Bandhavgarh, Sariska, Manas, Periyar)",
+   "Community conservation: Chipko Movement, Beej Bachao Andolan, Bhairodev Dakav Sonchuri, JFM (1988)",
+   "Sacred groves and importance of biodiversity conservation"
+  ]
+ }
 }

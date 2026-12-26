@@ -1,1032 +1,1114 @@
 {
-  "id": 4,
-  "unitId": "sst10-u1",
-  "unitLabel": "इकाई I · इतिहास: भारत और समकालीन विश्व-II",
-  "titleHindi": "औद्योगीकरण का युग",
-  "titleEnglish": "The Age of Industrialisation",
-  "bsebMarksRange": "3 अंक",
-  "overview": "इस अध्याय में ब्रिटेन में औद्योगिक क्रांति और भारत में औद्योगीकरण के प्रभाव का वर्णन है। मशीनों का विकास, कारख़ानों का उदय और श्रमिकों की स्थिति बताई गई है।",
-  "overviewEn": "This chapter describes the Industrial Revolution in Britain and its impact in India. Development of machines, rise of factories and condition of workers are explained.",
-  "keyPointGroups": [
-    {
-      "heading": "1. औद्योगीकरण का युग — मुख्य अवधारणाएँ",
-      "points": [
-        "औद्योगिक क्रांति: 18वीं शताब्दी में ब्रिटेन से शुरू हुई मशीनों द्वारा बड़े पैमाने पर उत्पादन की क्रांति।",
-        "भाप का इंजन: जेम्स वाट द्वारा सुधारा गया इंजन जिसने कारख़ानों और परिवहन में क्रांति लाई।",
-        "कारख़ाना प्रणाली: घरेलू उत्पादन के स्थान पर कारख़ानों में मशीनों से उत्पादन की व्यवस्था।",
-        "भारत में सूती वस्त्र उद्योग: मुंबई और अहमदाबाद के कारख़ानों से भारत का वस्त्र उत्पादन बढ़ा किंतु पारंपरिक कारीगर प्रभावित हुए।"
-      ]
-    },
-    {
-      "heading": "2. औद्योगीकरण का युग — प्रमुख तथ्य",
-      "points": [
-        "श्रमिक वर्ग: कारख़ानों में काम करने वाले मज़दूरों का वर्ग जिनके कार्य घंटे लंबे थे।",
-        "जूट उद्योग: बंगाल में जूट के कारख़ानों का विकास रेशे की निर्यात माँग के कारण हुआ।",
-        "प्रोटोटाइप: नए आविष्कार का पहला प्रारूप जिसका परीक्षण कर सुधार किया जाता है।",
-        "औपनिवेशिक अर्थव्यवस्था: भारत की अर्थव्यवस्था को ब्रिटिश उद्योगों के लिए कच्चा माल आपूर्ति करने में बदलना।"
-      ]
-    },
-    {
-      "heading": "3. औद्योगिकरण के चरण एवं भारत पर प्रभाव",
-      "points": [
-        "प्रोटो-औद्योगिकीकरण: व्यापारी के कच्चे माल पर घरों में उत्पादन; 18वीं शताब्दी में यही कारख़ाना व्यवस्था में बदला।",
-        "1733 उड़न-तर्की, 1764 स्पिनिंग जेनी, 1771 क्रॉमफोर्ड मिल, वाट का भाप इंजन और पावरलूम ने उत्पादन तेज़ किया।",
-        "भारत में ईस्ट इंडिया कंपनी ने गोमाश्ता और मुन्शी नियुक्त करके सूती वस्त्र का निर्यात संगठित किया।",
-        "1854 में मुंबई में पहली सूती मिल और 1855 में बंगाल में पहली जूट मिल स्थापित हुई।",
-        "जमशेदजी टाटा ने 1907 में TISCO की स्थापना की; 1912 में उत्पादन शुरू हुआ।",
-        "प्रथम विश्व युद्ध से भारतीय उद्योगों को बाज़ार मिला, परंतु औपनिवेशिक शोषण और श्रमिकों की दुर्दशा जारी रही।"
-      ]
-    }
-  ],
-  "keyPointGroupsEn": [
-    {
-      "heading": "1. The Age of Industrialisation — Key Concepts",
-      "points": [
-        "Industrial Revolution: The revolution of large-scale machine production beginning in Britain in the 18th century.",
-        "Steam Engine: The engine improved by James Watt revolutionising factories and transport.",
-        "Factory System: The system of machine production in factories replacing domestic production.",
-        "Cotton Textiles in India: Cotton production grew from mills in Bombay and Ahmedabad but traditional artisans suffered."
-      ]
-    },
-    {
-      "heading": "2. The Age of Industrialisation — Important Facts",
-      "points": [
-        "Working Class: The class of labourers working in factories with long working hours.",
-        "Jute Industry: Development of jute mills in Bengal due to export demand for fibre.",
-        "Prototype: The first model of a new invention tested and improved.",
-        "Colonial Economy: Conversion of Indias economy to supply raw materials for British industries."
-      ]
-    },
-    {
-      "heading": "3. Stages of Industrialisation and its Impact on India",
-      "points": [
-        "Proto-industrialisation: household production on merchants' raw material; in the 18th century it gave way to the factory system.",
-        "The flying shuttle (1733), spinning jenny (1764), Cromford mill (1771), Watt's steam engine and the power loom speeded production.",
-        "In India the East India Company appointed gomasthas and munshis to organise cotton-cloth exports.",
-        "The first cotton mill at Bombay (1854) and the first jute mill in Bengal (1855) were established.",
-        "Jamsetji Tata founded TISCO in 1907; production began in 1912.",
-        "The First World War gave Indian industry a market, but colonial exploitation and workers' hardship continued."
-      ]
-    }
-  ],
-  "definitions": [
-    {
-      "term": "औद्योगिक क्रांति",
-      "englishTerm": "Industrial Revolution",
-      "definition": "18वीं शताब्दी में ब्रिटेन से शुरू हुई मशीनों द्वारा बड़े पैमाने पर उत्पादन की क्रांति।"
-    },
-    {
-      "term": "भाप का इंजन",
-      "englishTerm": "Steam Engine",
-      "definition": "जेम्स वाट द्वारा सुधारा गया इंजन जिसने कारख़ानों और परिवहन में क्रांति लाई।"
-    },
-    {
-      "term": "कारख़ाना प्रणाली",
-      "englishTerm": "Factory System",
-      "definition": "घरेलू उत्पादन के स्थान पर कारख़ानों में मशीनों से उत्पादन की व्यवस्था।"
-    },
-    {
-      "term": "भारत में सूती वस्त्र उद्योग",
-      "englishTerm": "Cotton Textiles in India",
-      "definition": "मुंबई और अहमदाबाद के कारख़ानों से भारत का वस्त्र उत्पादन बढ़ा किंतु पारंपरिक कारीगर प्रभावित हुए।"
-    }
-  ],
-  "table": {
-    "title": "औद्योगीकरण का युग — मुख्य पद एवं परिभाषाएँ",
-    "headers": [
-      "पद (Term)",
-      "परिभाषा (Definition)"
-    ],
-    "rows": [
-      [
-        "औद्योगिक क्रांति",
-        "18वीं शताब्दी में ब्रिटेन से शुरू हुई मशीनों द्वारा बड़े पैमाने पर उत्पादन की क्रांति।"
-      ],
-      [
-        "भाप का इंजन",
-        "जेम्स वाट द्वारा सुधारा गया इंजन जिसने कारख़ानों और परिवहन में क्रांति लाई।"
-      ],
-      [
-        "कारख़ाना प्रणाली",
-        "घरेलू उत्पादन के स्थान पर कारख़ानों में मशीनों से उत्पादन की व्यवस्था।"
-      ],
-      [
-        "भारत में सूती वस्त्र उद्योग",
-        "मुंबई और अहमदाबाद के कारख़ानों से भारत का वस्त्र उत्पादन बढ़ा किंतु पारंपरिक कारीगर प्रभावित हुए।"
-      ],
-      [
-        "श्रमिक वर्ग",
-        "कारख़ानों में काम करने वाले मज़दूरों का वर्ग जिनके कार्य घंटे लंबे थे।"
-      ],
-      [
-        "जूट उद्योग",
-        "बंगाल में जूट के कारख़ानों का विकास रेशे की निर्यात माँग के कारण हुआ।"
-      ],
-      [
-        "प्रोटोटाइप",
-        "नए आविष्कार का पहला प्रारूप जिसका परीक्षण कर सुधार किया जाता है।"
-      ],
-      [
-        "औपनिवेशिक अर्थव्यवस्था",
-        "भारत की अर्थव्यवस्था को ब्रिटिश उद्योगों के लिए कच्चा माल आपूर्ति करने में बदलना।"
-      ]
-    ]
+ "id": 4,
+ "unitId": "sst10-u1",
+ "unitLabel": "इकाई I · इतिहास: भारत और समकालीन विश्व-II",
+ "titleHindi": "औद्योगीकरण का युग",
+ "titleEnglish": "The Age of Industrialisation",
+ "bsebMarksRange": "3 अंक",
+ "overview": "इस अध्याय में ब्रिटेन में औद्योगिक क्रांति और भारत में औद्योगीकरण के प्रभाव का वर्णन है। मशीनों का विकास, कारख़ानों का उदय और श्रमिकों की स्थिति बताई गई है।",
+ "overviewEn": "This chapter describes the Industrial Revolution in Britain and its impact in India. Development of machines, rise of factories and condition of workers are explained.",
+ "keyPointGroups": [
+  {
+   "heading": "1. औद्योगीकरण का युग — मुख्य अवधारणाएँ",
+   "points": [
+    "औद्योगिक क्रांति: 18वीं शताब्दी में ब्रिटेन से शुरू हुई मशीनों द्वारा बड़े पैमाने पर उत्पादन की क्रांति।",
+    "भाप का इंजन: जेम्स वाट द्वारा सुधारा गया इंजन जिसने कारख़ानों और परिवहन में क्रांति लाई।",
+    "कारख़ाना प्रणाली: घरेलू उत्पादन के स्थान पर कारख़ानों में मशीनों से उत्पादन की व्यवस्था।",
+    "भारत में सूती वस्त्र उद्योग: मुंबई और अहमदाबाद के कारख़ानों से भारत का वस्त्र उत्पादन बढ़ा किंतु पारंपरिक कारीगर प्रभावित हुए।"
+   ]
   },
-  "tableEn": {
-    "title": "The Age of Industrialisation — Key Terms & Definitions",
-    "headers": [
-      "Term",
-      "Definition"
-    ],
-    "rows": [
-      [
-        "Industrial Revolution",
-        "The revolution of large-scale machine production beginning in Britain in the 18th century."
-      ],
-      [
-        "Steam Engine",
-        "The engine improved by James Watt revolutionising factories and transport."
-      ],
-      [
-        "Factory System",
-        "The system of machine production in factories replacing domestic production."
-      ],
-      [
-        "Cotton Textiles in India",
-        "Cotton production grew from mills in Bombay and Ahmedabad but traditional artisans suffered."
-      ],
-      [
-        "Working Class",
-        "The class of labourers working in factories with long working hours."
-      ],
-      [
-        "Jute Industry",
-        "Development of jute mills in Bengal due to export demand for fibre."
-      ],
-      [
-        "Prototype",
-        "The first model of a new invention tested and improved."
-      ],
-      [
-        "Colonial Economy",
-        "Conversion of Indias economy to supply raw materials for British industries."
-      ]
-    ]
+  {
+   "heading": "2. औद्योगीकरण का युग — प्रमुख तथ्य",
+   "points": [
+    "श्रमिक वर्ग: कारख़ानों में काम करने वाले मज़दूरों का वर्ग जिनके कार्य घंटे लंबे थे।",
+    "जूट उद्योग: बंगाल में जूट के कारख़ानों का विकास रेशे की निर्यात माँग के कारण हुआ।",
+    "प्रोटोटाइप: नए आविष्कार का पहला प्रारूप जिसका परीक्षण कर सुधार किया जाता है।",
+    "औपनिवेशिक अर्थव्यवस्था: भारत की अर्थव्यवस्था को ब्रिटिश उद्योगों के लिए कच्चा माल आपूर्ति करने में बदलना।"
+   ]
   },
-  "importantFacts": [
-    "18वीं शताब्दी में ब्रिटेन से शुरू हुई मशीनों द्वारा बड़े पैमाने पर उत्पादन की क्रांति।",
-    "जेम्स वाट द्वारा सुधारा गया इंजन जिसने कारख़ानों और परिवहन में क्रांति लाई।",
-    "घरेलू उत्पादन के स्थान पर कारख़ानों में मशीनों से उत्पादन की व्यवस्था।",
-    "मुंबई और अहमदाबाद के कारख़ानों से भारत का वस्त्र उत्पादन बढ़ा किंतु पारंपरिक कारीगर प्रभावित हुए।",
-    "कारख़ानों में काम करने वाले मज़दूरों का वर्ग जिनके कार्य घंटे लंबे थे।",
-    "बंगाल में जूट के कारख़ानों का विकास रेशे की निर्यात माँग के कारण हुआ।",
-    "नए आविष्कार का पहला प्रारूप जिसका परीक्षण कर सुधार किया जाता है।",
-    "भारत की अर्थव्यवस्था को ब्रिटिश उद्योगों के लिए कच्चा माल आपूर्ति करने में बदलना।",
-    "जेम्स वाट ने भाप इंजन में सुधार किया, जिससे कारख़ानों का विस्तार हुआ।",
-    "1854 में मुंबई में भारत की पहली सूती कपड़ा मिल और 1855 में बंगाल में पहली जूट मिल स्थापित हुई।",
-    "टाटा आयरन एंड स्टील कंपनी (TISCO) 1907 में स्थापित हुई और 1912 में उत्पादन आरंभ हुआ।"
-  ],
-  "importantFactsEn": [
-    "The revolution of large-scale machine production beginning in Britain in the 18th century.",
-    "The engine improved by James Watt revolutionising factories and transport.",
-    "The system of machine production in factories replacing domestic production.",
-    "Cotton production grew from mills in Bombay and Ahmedabad but traditional artisans suffered.",
-    "The class of labourers working in factories with long working hours.",
-    "Development of jute mills in Bengal due to export demand for fibre.",
-    "The first model of a new invention tested and improved.",
-    "Conversion of Indias economy to supply raw materials for British industries.",
-    "James Watt improved the steam engine, which allowed factories to expand.",
-    "India's first cotton mill was set up at Bombay in 1854 and the first jute mill in Bengal in 1855.",
-    "Tata Iron and Steel Company (TISCO) was founded in 1907 and began production in 1912."
-  ],
-  "mcqs": [
-    {
-      "id": "socialscience10-ch4-m1",
-      "chapterId": 4,
-      "chapterTitle": "अध्याय 4",
-      "chapterTitleEn": "Chapter 4",
-      "topicId": "socialscience10-4-t1",
-      "subTopicId": "socialscience10-4-t1-s1",
-      "topicCode": "4.1",
-      "layer": 2,
-      "difficulty": "easy",
-      "source": "ncert",
-      "year": "NCERT",
-      "question": "प्रोटो-औद्योगीकरण का अर्थ क्या है?",
-      "questionEn": "What is proto-industrialisation?",
-      "options": [
-        "व्यापारी द्वारा कच्चा माल देकर घरों में उत्पादन कराना",
-        "कारख़ानों में मशीनों से उत्पादन",
-        "विदेशों से मशीनें आयात करना",
-        "केवल कृषि-उत्पादन"
-      ],
-      "optionsEn": [
-        "Production in homes on raw material given by merchants",
-        "Machine production in factories",
-        "Importing machines from abroad",
-        "Only agricultural production"
-      ],
-      "correctIndex": 0,
-      "explanation": "प्रोटो-औद्योगीकरण कारख़ाने से पहले की घरेलू, व्यापारी-नियंत्रित उत्पादन व्यवस्था है।",
-      "explanationEn": "Proto-industrialisation is the pre-factory, merchant-controlled household production system.",
-      "questionType": "mcq"
-    },
-    {
-      "id": "socialscience10-ch4-m2",
-      "chapterId": 4,
-      "chapterTitle": "अध्याय 4",
-      "chapterTitleEn": "Chapter 4",
-      "topicId": "socialscience10-4-t1",
-      "subTopicId": "socialscience10-4-t1-s1",
-      "topicCode": "4.1.1",
-      "layer": 2,
-      "difficulty": "medium",
-      "source": "ncert-exemplar",
-      "year": "Exemplar",
-      "question": "उड़न-तर्की (1733) के बाद कताई में बाधा क्यों बढ़ी?",
-      "questionEn": "Why did the spinning bottleneck increase after the flying shuttle (1733)?",
-      "options": [
-        "कपास उत्पादन समाप्त हो गया",
-        "बुनाई तेज़ होने से सूत की माँग बढ़ गई",
-        "कारीगरों ने काम छोड़ दिया",
-        "मशीनें प्रतिबंधित हो गईं"
-      ],
-      "optionsEn": [
-        "Cotton production ended",
-        "Weaving became faster, so yarn demand increased",
-        "Artisans gave up work",
-        "Machines were banned"
-      ],
-      "correctIndex": 1,
-      "explanation": "तर्की ने बुनाई की गति बढ़ाई, परंतु सूत उतनी गति से नहीं बना; इसी असंतुलन ने जेनी जैसे आविष्कारों को जन्म दिया।",
-      "explanationEn": "The shuttle quickened weaving, but yarn was not made at that speed; this imbalance gave birth to inventions like the jenny.",
-      "questionType": "statement"
-    },
-    {
-      "id": "socialscience10-ch4-m3",
-      "chapterId": 4,
-      "chapterTitle": "अध्याय 4",
-      "chapterTitleEn": "Chapter 4",
-      "topicId": "socialscience10-4-t1",
-      "subTopicId": "socialscience10-4-t1-s2",
-      "topicCode": "4.1",
-      "layer": 2,
-      "difficulty": "medium",
-      "source": "practice",
-      "year": "Practice",
-      "question": "अभिकथन (A): वाट के भाप इंजन ने कारख़ानों को नदियों से स्वतंत्र किया। कारण (R): भाप शक्ति स्थान-बंधन घटाती है और परिवहन में भी प्रयुक्त हुई।",
-      "questionEn": "Assertion (A): Watt's steam engine freed factories from rivers. Reason (R): Steam power reduces place constraint and was also used in transport.",
-      "options": [
-        "A सही, R गलत",
-        "A गलत, R सही",
-        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है",
-        "A और R दोनों गलत"
-      ],
-      "optionsEn": [
-        "A is true, R is false",
-        "A is false, R is true",
-        "Both A and R are true and R correctly explains A",
-        "Both A and R are false"
-      ],
-      "correctIndex": 2,
-      "explanation": "भाप शक्ति से कारख़ाना जल-स्रोत के बिना भी चल सका, इसलिए कारण अभिकथन की व्याख्या करता है।",
-      "explanationEn": "With steam power factories could run without water sources, so the reason explains the assertion.",
-      "questionType": "assertion-reason"
-    },
-    {
-      "id": "socialscience10-ch4-m4",
-      "chapterId": 4,
-      "chapterTitle": "अध्याय 4",
-      "chapterTitleEn": "Chapter 4",
-      "topicId": "socialscience10-4-t1",
-      "subTopicId": "socialscience10-4-t1-s2",
-      "topicCode": "4.1.2",
-      "layer": 2,
-      "difficulty": "easy",
-      "source": "vvi",
-      "year": "Expected 2027",
-      "question": "स्पिनिंग जेनी (1764) का महत्व क्या है?",
-      "questionEn": "What is the importance of the spinning jenny (1764)?",
-      "options": [
-        "बुनाई मशीन बंद हो गई",
-        "कपास आयात समाप्त हुआ",
-        "कारख़ाने समाप्त हो गए",
-        "एक साथ अनेक धागों की कताई संभव हुई"
-      ],
-      "optionsEn": [
-        "Weaving machine stopped",
-        "Cotton import ended",
-        "Factories ended",
-        "Spinning of many threads at once became possible"
-      ],
-      "correctIndex": 3,
-      "explanation": "हरग्रीव्ज़ की जेनी ने कताई की गति कई गुना बढ़ाई, जिससे सूत-बाधा घटी।",
-      "explanationEn": "Hargreaves' jenny multiplied spinning speed, reducing the yarn bottleneck.",
-      "questionType": "mcq"
-    },
-    {
-      "id": "socialscience10-ch4-m5",
-      "chapterId": 4,
-      "chapterTitle": "अध्याय 4",
-      "chapterTitleEn": "Chapter 4",
-      "topicId": "socialscience10-4-t2",
-      "subTopicId": "socialscience10-4-t2-s3",
-      "topicCode": "4.2",
-      "layer": 2,
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "NCERT",
-      "question": "स्रोत: ‘प्रोटोटाइप’ नए आविष्कार का पहला प्रारूप है। यह अवधारणा क्यों महत्वपूर्ण है?",
-      "questionEn": "Source: A 'prototype' is the first model of a new invention. Why is this concept important?",
-      "options": [
-        "पहले प्रारूप का परीक्षण व सुधार नवाचार की प्रक्रिया है",
-        "प्रोटोटाइप केवल सजावट है",
-        "प्रारूप का कोई व्यावहारिक उपयोग नहीं",
-        "आविष्कार बिना परीक्षण के बाज़ार में आता है"
-      ],
-      "optionsEn": [
-        "Testing and improving the first model is the process of innovation",
-        "Prototype is only decoration",
-        "Model has no practical use",
-        "Invention enters market without testing"
-      ],
-      "correctIndex": 0,
-      "explanation": "हर आविष्कार पहले प्रारूप में परखा जाता है; सुधार के बाद ही वह उत्पादन में सफल होता है।",
-      "explanationEn": "Every invention is first tested as a model; only after improvement does it succeed in production.",
-      "questionType": "case-based"
-    },
-    {
-      "id": "socialscience10-ch4-m6",
-      "chapterId": 4,
-      "chapterTitle": "अध्याय 4",
-      "chapterTitleEn": "Chapter 4",
-      "topicId": "socialscience10-4-t1",
-      "subTopicId": "socialscience10-4-t1-s3",
-      "topicCode": "4.1",
-      "layer": 2,
-      "difficulty": "hard",
-      "source": "ncert-exemplar",
-      "year": "Exemplar",
-      "question": "कारख़ाना प्रणाली के बारे में कौन-सा कथन सही नहीं है?",
-      "questionEn": "Which statement about the factory system is NOT correct?",
-      "options": [
-        "उत्पादन एक स्थान पर मशीनों से होता है",
-        "कारख़ाने में श्रमिक को समय की कोई बाध्यता नहीं होती",
-        "समय-तालिका व जुर्माना लागू होता है",
-        "निगरानी व गति बढ़ जाती है"
-      ],
-      "optionsEn": [
-        "Production happens by machines at one place",
-        "In factories workers have no time constraint",
-        "Time-table and fines apply",
-        "Supervision and speed increase"
-      ],
-      "correctIndex": 1,
-      "explanation": "कारख़ाने की पहचान ही समय-अनुशासन है; ‘कोई बाध्यता नहीं’ कथन इसलिए असत्य है।",
-      "explanationEn": "Time-discipline is the very identity of factories; the statement 'no constraint' is therefore false.",
-      "questionType": "statement"
-    },
-    {
-      "id": "socialscience10-ch4-m7",
-      "chapterId": 4,
-      "chapterTitle": "अध्याय 4",
-      "chapterTitleEn": "Chapter 4",
-      "topicId": "socialscience10-4-t1",
-      "subTopicId": "socialscience10-4-t1-s4",
-      "topicCode": "4.1",
-      "layer": 2,
-      "difficulty": "vvi",
-      "source": "practice",
-      "year": "Practice",
-      "question": "भारत में पहली सूती कपड़ा मिल कब और कहाँ स्थापित हुई?",
-      "questionEn": "When and where was India's first cotton cloth mill established?",
-      "options": [
-        "1855, बंगाल",
-        "1907, जमशेदपुर",
-        "1854, मुंबई",
-        "1780, कलकत्ता"
-      ],
-      "optionsEn": [
-        "1855, Bengal",
-        "1907, Jamshedpur",
-        "1854, Bombay",
-        "1780, Calcutta"
-      ],
-      "correctIndex": 2,
-      "explanation": "1854 में मुंबई में पहली सूती मिल स्थापित हुई; 1855 बंगाल जूट मिल का वर्ष है, इसलिए विकल्पों का विभेद आवश्यक है।",
-      "explanationEn": "The first cotton mill was established at Bombay in 1854; 1855 is the year of the Bengal jute mill, so distinguishing the options is necessary.",
-      "questionType": "mcq"
-    },
-    {
-      "id": "socialscience10-ch4-m8",
-      "chapterId": 4,
-      "chapterTitle": "अध्याय 4",
-      "chapterTitleEn": "Chapter 4",
-      "topicId": "socialscience10-4-t1",
-      "subTopicId": "socialscience10-4-t1-s4",
-      "topicCode": "4.1.4",
-      "layer": 2,
-      "difficulty": "vvi",
-      "source": "vvi",
-      "year": "Expected 2027",
-      "question": "‘गोमाश्ता’ और ‘जॉबर’ शब्द किससे संबंधित हैं?",
-      "questionEn": "The words 'gomastha' and 'jobber' are related to what?",
-      "options": [
-        "दोनों ही राजा के मंत्री थे",
-        "दोनों ही कवि थे",
-        "दोनों ही जहाज़ के नाम थे",
-        "क्रमशः कंपनी के निर्यात-एजेंट और मिल-भर्ती के मध्यस्थ"
-      ],
-      "optionsEn": [
-        "Both were ministers of a king",
-        "Both were poets",
-        "Both were names of ships",
-        "Respectively the Company's export agent and the mill-recruitment middleman"
-      ],
-      "correctIndex": 3,
-      "explanation": "गोमाश्ता ईस्ट इंडिया कंपनी के लिए वस्त्र-निर्यात संगठित करता था, जबकि जॉबर मिलों में श्रमिक भर्ती का मध्यस्थ था।",
-      "explanationEn": "The gomastha organised cloth exports for the East India Company, while the jobber was the middleman for mill recruitment.",
-      "questionType": "mcq"
-    },
-    {
-      "id": "socialscience10-ch4-m9",
-      "chapterId": 4,
-      "chapterTitle": "अध्याय 4",
-      "chapterTitleEn": "Chapter 4",
-      "topicId": "socialscience10-4-t2",
-      "subTopicId": "socialscience10-4-t2-s1",
-      "topicCode": "4.2.1",
-      "layer": 2,
-      "difficulty": "vvi",
-      "source": "ncert",
-      "year": "NCERT",
-      "question": "अभिकथन (A): TISCO की स्थापना 1907 में हुई। कारण (R): जमशेदजी टाटा ने भारतीय पूँजी से इस्पात उद्योग शुरू किया।",
-      "questionEn": "Assertion (A): TISCO was founded in 1907. Reason (R): Jamsetji Tata started the steel industry with Indian capital.",
-      "options": [
-        "A और R दोनों सही हैं तथा R, A की सही व्याख्या है",
-        "A सही, R गलत",
-        "A गलत, R सही",
-        "A और R दोनों गलत"
-      ],
-      "optionsEn": [
-        "Both A and R are true and R correctly explains A",
-        "A is true, R is false",
-        "A is false, R is true",
-        "Both A and R are false"
-      ],
-      "correctIndex": 0,
-      "explanation": "1907 स्थापना और 1912 उत्पादन का भेद रखा जाए तो दोनों कथन ठीक हैं और कारण अभिकथन से जुड़ा है।",
-      "explanationEn": "Keeping the distinction of 1907 founding and 1912 production, both statements are correct and the reason is linked to the assertion.",
-      "questionType": "assertion-reason"
-    },
-    {
-      "id": "socialscience10-ch4-m10",
-      "chapterId": 4,
-      "chapterTitle": "अध्याय 4",
-      "chapterTitleEn": "Chapter 4",
-      "topicId": "socialscience10-4-t2",
-      "subTopicId": "socialscience10-4-t2-s4",
-      "topicCode": "4.2",
-      "layer": 2,
-      "difficulty": "medium",
-      "source": "ncert-exemplar",
-      "year": "Exemplar",
-      "question": "औपनिवेशिक अर्थव्यवस्था में भारत की भूमिका मुख्यतः क्या बनी?",
-      "questionEn": "In the colonial economy, what did India's role mainly become?",
-      "options": [
-        "केवल तैयार माल का निर्यातक",
-        "ब्रिटिश उद्योगों के लिए कच्चा माल आपूर्तिकर्ता",
-        "विश्व का सबसे बड़ा जहाज़-निर्माता",
-        "केवल स्वर्ण निर्यातक"
-      ],
-      "optionsEn": [
-        "Only exporter of finished goods",
-        "Supplier of raw materials for British industries",
-        "World's largest shipbuilder",
-        "Only gold exporter"
-      ],
-      "correctIndex": 1,
-      "explanation": "भारत से कपास-जूट-नील जैसे कच्चे माल का निर्यात और तैयार माल का आयात औपनिवेशिक चक्र था।",
-      "explanationEn": "Export of raw materials like cotton-jute-indigo from India and import of finished goods was the colonial cycle.",
-      "questionType": "mcq"
-    },
-    {
-      "id": "socialscience10-ch4-m11",
-      "chapterId": 4,
-      "chapterTitle": "अध्याय 4",
-      "chapterTitleEn": "Chapter 4",
-      "topicId": "socialscience10-4-t2",
-      "subTopicId": "socialscience10-4-t2-s2",
-      "topicCode": "4.2.2",
-      "layer": 2,
-      "difficulty": "medium",
-      "source": "practice",
-      "year": "Practice",
-      "question": "प्रथम विश्व युद्ध से भारतीय उद्योगों को लाभ कैसे मिला?",
-      "questionEn": "How did Indian industries benefit from the First World War?",
-      "options": [
-        "ब्रिटेन ने सभी कारख़ाने बंद कर दिए",
-        "भारत में कृषि समाप्त हो गई",
-        "आयात घटने से स्थानीय माल के लिए बाज़ार खुला",
-        "मज़दूरों के वेतन दोगुने हो गए"
-      ],
-      "optionsEn": [
-        "Britain closed all factories",
-        "Agriculture ended in India",
-        "Market opened for local goods as imports fell",
-        "Workers' wages doubled"
-      ],
-      "correctIndex": 2,
-      "explanation": "युद्ध-काल में आयात बाधित हुआ, इसलिए भारतीय मिलों को अवसर मिला; परंतु संरचनात्मक शोषण बना रहा।",
-      "explanationEn": "In war-time imports were disrupted, so Indian mills got opportunity; but structural exploitation remained.",
-      "questionType": "mcq"
-    },
-    {
-      "id": "socialscience10-ch4-m12",
-      "chapterId": 4,
-      "chapterTitle": "अध्याय 4",
-      "chapterTitleEn": "Chapter 4",
-      "topicId": "socialscience10-4-t2",
-      "subTopicId": "socialscience10-4-t2-s2",
-      "topicCode": "4.2.2",
-      "layer": 2,
-      "difficulty": "medium",
-      "source": "vvi",
-      "year": "Expected 2027",
-      "question": "केस: एक श्रमिक को कारख़ाने में काम मिला, परंतु लंबे घंटे व जुर्मानों का सामना करना पड़ा। निष्कर्ष क्या है?",
-      "questionEn": "Case: A worker got factory work, but faced long hours and fines. What is the conclusion?",
-      "options": [
-        "कारख़ाना केवल लाभ ही देता है",
-        "कारख़ाना केवल हानि ही देता है",
-        "श्रमिकों को कोई प्रभाव नहीं पड़ा",
-        "कारख़ाना रोज़गार का अवसर भी है और शोषण का नया रूप भी"
-      ],
-      "optionsEn": [
-        "Factory gives only benefit",
-        "Factory gives only loss",
-        "Workers were not affected at all",
-        "Factory is both employment opportunity and a new form of exploitation"
-      ],
-      "correctIndex": 3,
-      "explanation": "संतुलन ही सही मूल्यांकन है—रोज़गार मिला, परंतु शर्तें कठोर रहीं।",
-      "explanationEn": "Balance is the correct evaluation—employment was gained, but conditions remained harsh.",
-      "questionType": "case-based"
-    },
-    {
-      "id": "socialscience10-ch4-m13",
-      "chapterId": 4,
-      "chapterTitle": "अध्याय 4",
-      "chapterTitleEn": "Chapter 4",
-      "topicId": "socialscience10-4-t2",
-      "subTopicId": "socialscience10-4-t2-s3",
-      "topicCode": "4.2.3",
-      "layer": 2,
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "NCERT",
-      "question": "1771 की क्रॉमफोर्ड मिल किसके लिए प्रसिद्ध है?",
-      "questionEn": "Cromford mill of 1771 is famous for what?",
-      "options": [
-        "जल-शक्ति से चलने वाले कारख़ाने का प्रारूप",
-        "पहला रेलवे स्टेशन",
-        "पहली सूती मिल भारत में",
-        "भाप जहाज़ का पहला प्रयोग"
-      ],
-      "optionsEn": [
-        "Model of a water-powered factory",
-        "First railway station",
-        "First cotton mill in India",
-        "First use of steamship"
-      ],
-      "correctIndex": 0,
-      "explanation": "रिचर्ड आर्कराइट की मिल ने जल-शक्ति कारख़ाने का प्रारूप प्रस्तुत किया, जो बाद की प्रणाली का आधार बना।",
-      "explanationEn": "Richard Arkwright's mill presented the model of a water-powered factory, which became the basis of the later system.",
-      "questionType": "mcq"
-    },
-    {
-      "id": "socialscience10-ch4-m14",
-      "chapterId": 4,
-      "chapterTitle": "अध्याय 4",
-      "chapterTitleEn": "Chapter 4",
-      "topicId": "socialscience10-4-t2",
-      "subTopicId": "socialscience10-4-t2-s2",
-      "topicCode": "4.2",
-      "layer": 2,
-      "difficulty": "ncert",
-      "source": "ncert-exemplar",
-      "year": "Exemplar",
-      "question": "बंगाल में जूट उद्योग का विकास क्यों हुआ?",
-      "questionEn": "Why did the jute industry develop in Bengal?",
-      "options": [
-        "केवल स्थानीय माँग से",
-        "रेशे की निर्यात-माँग के कारण",
-        "कपास उपलब्ध न होने से",
-        "रेलवे बंद होने से"
-      ],
-      "optionsEn": [
-        "Only from local demand",
-        "Due to export demand for fibre",
-        "Because cotton was unavailable",
-        "Because railways closed"
-      ],
-      "correctIndex": 1,
-      "explanation": "1855 में बंगाल में पहली जूट मिल स्थापित हुई क्योंकि बोरा-बस्ता रेशे की अंतर्राष्ट्रीय माँग बढ़ी थी।",
-      "explanationEn": "The first jute mill was established in Bengal in 1855 because international demand for sack fibre had grown.",
-      "questionType": "mcq"
-    },
-    {
-      "id": "socialscience10-ch4-m15",
-      "chapterId": 4,
-      "chapterTitle": "अध्याय 4",
-      "chapterTitleEn": "Chapter 4",
-      "topicId": "socialscience10-4-t2",
-      "subTopicId": "socialscience10-4-t2-s4",
-      "topicCode": "4.2.4",
-      "layer": 2,
-      "difficulty": "hard",
-      "source": "practice",
-      "year": "Practice",
-      "question": "निम्न में से कौन-सा युग्म सही नहीं है?",
-      "questionEn": "Which of the following pairs is NOT correct?",
-      "options": [
-        "उड़न-तर्की — 1733 — जॉन के",
-        "स्पिनिंग जेनी — 1764 — हरग्रीव्ज़",
-        "स्पिनिंग जेनी — 1733 — जॉन के",
-        "TISCO — 1907 — जमशेदजी टाटा"
-      ],
-      "optionsEn": [
-        "Flying shuttle — 1733 — John Kay",
-        "Spinning jenny — 1764 — Hargreaves",
-        "Spinning jenny — 1733 — John Kay",
-        "TISCO — 1907 — Jamsetji Tata"
-      ],
-      "correctIndex": 2,
-      "explanation": "1733 जॉन के की उड़न-तर्की का वर्ष है, जेनी का नहीं (1764); इसलिए यही युग्म गलत है।",
-      "explanationEn": "1733 is the year of Kay's flying shuttle, not the jenny (1764); hence this pair is wrong.",
-      "questionType": "statement"
-    },
-    {
-      "id": "socialscience10-ch4-m16",
-      "chapterId": 4,
-      "chapterTitle": "अध्याय 4",
-      "chapterTitleEn": "Chapter 4",
-      "topicId": "socialscience10-4-t1",
-      "subTopicId": "socialscience10-4-t1-s3",
-      "topicCode": "4.1",
-      "layer": 2,
-      "difficulty": "easy",
-      "source": "vvi",
-      "year": "Expected 2027",
-      "question": "कारख़ाना प्रणाली को घरेलू उत्पादन से अलग करने वाला मुख्य तत्व क्या है?",
-      "questionEn": "What is the main element distinguishing factory system from household production?",
-      "options": [
-        "केवल कारीगर का कौशल",
-        "केवल कृषि-मानसून पर निर्भरता",
-        "केवल वस्तु-विनिमय",
-        "एक स्थान पर मशीनों से सामूहिक उत्पादन और समय-अनुशासन"
-      ],
-      "optionsEn": [
-        "Only artisan's skill",
-        "Only dependence on monsoon",
-        "Only barter",
-        "Collective production by machines at one place and time-discipline"
-      ],
-      "correctIndex": 3,
-      "explanation": "कारख़ाने की पहचान केंद्रीकृत मशीन-उत्पादन, निगरानी और समय-बद्धता है; घरेलू उत्पादन इससे भिन्न था।",
-      "explanationEn": "The identity of factories is centralised machine production, supervision and time-binding; household production differed from this.",
-      "questionType": "mcq"
-    }
-  ],
-  "shortQuestions": [
-    {
-      "id": "socialscience10-ch4-s1",
-      "year": "NCERT",
-      "marks": 2,
-      "question": "प्रोटो-औद्योगीकरण और कारख़ाना प्रणाली में दो अंतर लिखिए।",
-      "questionEn": "Write two differences between proto-industrialisation and factory system.",
-      "answerPoints": [
-        "प्रोटो में उत्पादन घर में, कारख़ाने में एक स्थान पर",
-        "प्रोटो में हाथ के औज़ार, कारख़ाने में मशीनें",
-        "प्रोटो में निगरानी कम, कारख़ाने में समय-अनुशासन",
-        "प्रोटो व्यापारी-नियंत्रित, कारख़ाना प्रबंध-नियंत्रित था"
-      ],
-      "answerPointsEn": [
-        "In proto, production at home; in factory, at one place",
-        "In proto, hand tools; in factory, machines",
-        "In proto, low supervision; in factory, time-discipline",
-        "Proto was merchant-controlled, factory was management-controlled"
-      ],
-      "topicId": "socialscience10-4-t1",
-      "topicCode": "4.1",
-      "subTopicId": "socialscience10-4-t1-s3"
-    },
-    {
-      "id": "socialscience10-ch4-s2",
-      "year": "Exemplar",
-      "marks": 2,
-      "question": "उड़न-तर्की और स्पिनिंग जेनी के आविष्कार-वर्ष लिखिए और इनका प्रभाव बताइए।",
-      "questionEn": "Write invention years of flying shuttle and spinning jenny and state their effects.",
-      "answerPoints": [
-        "1733 जॉन के की उड़न-तर्की ने बुनाई तेज़ की",
-        "1764 हरग्रीव्ज़ की जेनी ने कताई तेज़ की",
-        "बुनाई बढ़ने से सूत-माँग बढ़ी, जेनी ने बाधा घटाई",
-        "दोनों ने मशीन-उत्पादन की ओर बढ़ाया"
-      ],
-      "answerPointsEn": [
-        "1733 Kay's flying shuttle speeded weaving",
-        "1764 Hargreaves' jenny speeded spinning",
-        "Weaving growth raised yarn demand, jenny reduced bottleneck",
-        "Both advanced towards machine production"
-      ]
-    },
-    {
-      "id": "socialscience10-ch4-s3",
-      "year": "Practice",
-      "marks": 2,
-      "question": "वाट के भाप इंजन का महत्व लिखिए।",
-      "questionEn": "Write the importance of Watt's steam engine.",
-      "answerPoints": [
-        "कारख़ानों को जल-स्रोत से स्वतंत्रता मिली",
-        "खानों व परिवहन में क्रांति आई",
-        "रेलवे व जहाज़ों को गति मिली",
-        "स्थान की बाधा घटकर उत्पादन फैला"
-      ],
-      "answerPointsEn": [
-        "Factories became free from water sources",
-        "Revolution came in mines and transport",
-        "Railways and ships gained speed",
-        "Production spread as place constraint fell"
-      ],
-      "topicId": "socialscience10-4-t1",
-      "topicCode": "4.1",
-      "subTopicId": "socialscience10-4-t1-s2"
-    },
-    {
-      "id": "socialscience10-ch4-s4",
-      "year": "Expected 2027",
-      "marks": 2,
-      "question": "भारत में पहली सूती व पहली जूट मिल के वर्ष-स्थान लिखिए।",
-      "questionEn": "Write years and places of India's first cotton and first jute mills.",
-      "answerPoints": [
-        "1854 मुंबई में पहली सूती मिल",
-        "1855 बंगाल में पहली जूट मिल",
-        "मुंबई-अहमदाबाद सूती केंद्र बने",
-        "बंगाल जूट-रेशे निर्यात से प्रसिद्ध हुआ"
-      ],
-      "answerPointsEn": [
-        "1854 first cotton mill at Bombay",
-        "1855 first jute mill in Bengal",
-        "Bombay-Ahmedabad became cotton centres",
-        "Bengal became famous for jute-fibre export"
-      ],
-      "topicId": "socialscience10-4-t1",
-      "topicCode": "4.1",
-      "subTopicId": "socialscience10-4-t1-s4"
-    },
-    {
-      "id": "socialscience10-ch4-s5",
-      "year": "NCERT",
-      "marks": 2,
-      "question": "TISCO के संबंध में स्थापना व उत्पादन वर्ष लिखिए।",
-      "questionEn": "Write founding and production years regarding TISCO.",
-      "answerPoints": [
-        "1907 में जमशेदजी टाटा ने स्थापना की",
-        "1912 में इस्पात उत्पादन आरंभ हुआ",
-        "यह भारतीय पूँजी की पहल का प्रतीक है",
-        "औपनिवेशिक सीमा के भीतर भारतीय उद्यमिता दिखी"
-      ],
-      "answerPointsEn": [
-        "Founded by Jamsetji Tata in 1907",
-        "Steel production began in 1912",
-        "Symbol of Indian capital initiative",
-        "Indian entrepreneurship showed within colonial limits"
-      ]
-    },
-    {
-      "id": "socialscience10-ch4-s6",
-      "year": "Exemplar",
-      "marks": 2,
-      "question": "‘जॉबर’ कौन था? भारतीय मिलों में उसकी भूमिका लिखिए।",
-      "questionEn": "Who was the 'jobber'? Write his role in Indian mills.",
-      "answerPoints": [
-        "मिलों में श्रमिक भर्ती करने वाला मध्यस्थ",
-        "वेतन व कार्य-आवंटन पर प्रभाव रखता था",
-        "गाँवों से श्रमिक लाने का माध्यम था",
-        "यह भारतीय कारख़ाना-प्रणाली की विशेषता थी"
-      ],
-      "answerPointsEn": [
-        "Middleman recruiting workers in mills",
-        "Influenced wages and work allocation",
-        "Channel for bringing workers from villages",
-        "This was a feature of the Indian factory system"
-      ]
-    }
-  ],
-  "longQuestions": [
-    {
-      "id": "socialscience10-ch4-l1",
-      "year": "NCERT",
-      "marks": 5,
-      "question": "प्रोटो-औद्योगीकरण से कारख़ाना प्रणाली तक के परिवर्तन का वर्णन कीजिए।",
-      "questionEn": "Describe the change from proto-industrialisation to the factory system.",
-      "answerPoints": [
-        "प्रोटो में व्यापारी कच्चा माल देकर घरों में उत्पादन कराता था",
-        "हाथ-कताई की गति माँग से पीछे रह गई",
-        "1733 उड़न-तर्की व 1764 जेनी ने गति बढ़ाई",
-        "वाट के भाप इंजन ने शक्ति का नया स्रोत दिया",
-        "कारख़ाने में मशीन, निगरानी व समय-अनुशासन आया",
-        "श्रमिक स्वतंत्रता घटी, उत्पादन पैमाना बढ़ा",
-        "ब्रिटेन का सूती उद्योग इसका प्रमुख उदाहरण है"
-      ],
-      "answerPointsEn": [
-        "In proto, merchants got production done at homes on their raw material",
-        "Hand-spinning speed lagged behind demand",
-        "1733 flying shuttle and 1764 jenny raised speed",
-        "Watt's steam engine gave a new source of power",
-        "Machines, supervision and time-discipline came in factories",
-        "Worker freedom fell, production scale rose",
-        "Britain's cotton industry is its major example"
-      ],
-      "topicId": "socialscience10-4-t1",
-      "topicCode": "4.1",
-      "subTopicId": "socialscience10-4-t1-s3"
-    },
-    {
-      "id": "socialscience10-ch4-l2",
-      "year": "Exemplar",
-      "marks": 5,
-      "question": "भारत में औद्योगीकरण के विकास और औपनिवेशिक बाधाओं का वर्णन कीजिए।",
-      "questionEn": "Describe the growth of industrialisation in India and colonial constraints.",
-      "answerPoints": [
-        "ईस्ट इंडिया कंपनी ने गोमाश्ता-मुन्शी से निर्यात संगठित किया",
-        "1854 मुंबई सूती मिल, 1855 बंगाल जूट मिल स्थापित हुईं",
-        "भारत कच्चा माल देता, तैयार माल आयात करता था",
-        "कारीगरों पर ब्रिटिश कारख़ाना-माल का दबाव बढ़ा",
-        "1907 TISCO स्थापित, 1912 उत्पादन शुरू हुआ",
-        "प्रथम विश्व युद्ध में आयात घटने से बाज़ार मिला",
-        "शोषण बना रहा, परंतु भारतीय पहल भी स्पष्ट हुई"
-      ],
-      "answerPointsEn": [
-        "East India Company organised exports through gomasthas-munshis",
-        "1854 Bombay cotton mill, 1855 Bengal jute mill were established",
-        "India supplied raw material and imported finished goods",
-        "Pressure of British factory goods on artisans increased",
-        "1907 TISCO founded, 1912 production began",
-        "Market came in First World War as imports fell",
-        "Exploitation remained, but Indian initiative also became clear"
-      ],
-      "topicId": "socialscience10-4-t2",
-      "topicCode": "4.2",
-      "subTopicId": "socialscience10-4-t2-s4"
-    },
-    {
-      "id": "socialscience10-ch4-l3",
-      "year": "Practice",
-      "marks": 5,
-      "question": "कारख़ाना प्रणाली के श्रमिकों पर पड़ने वाले प्रभावों की समीक्षा कीजिए।",
-      "questionEn": "Examine the effects of the factory system on workers.",
-      "answerPoints": [
-        "रोज़गार का नया अवसर मिला",
-        "लंबे घंटे, जुर्माना व समय-अनुशासन लागू हुए",
-        "बच्चे-महिलाएँ कम वेतन पर काम करते थे",
-        "नगरीय बस्तियों में आवास-स्वास्थ्य खराब रहे",
-        "भारत में ‘जॉबर’ भर्ती-प्रणाली से मध्यस्थ प्रभाव बढ़ा",
-        "श्रमिक-संगठन व अधिकारों की माँग बाद में उठी",
-        "निष्कर्ष: अवसर व शोषण दोनों पक्ष लिखना आवश्यक है"
-      ],
-      "answerPointsEn": [
-        "New employment opportunity was gained",
-        "Long hours, fines and time-discipline applied",
-        "Children and women worked for low wages",
-        "Housing-health remained poor in urban settlements",
-        "Middleman influence rose through 'jobber' recruitment in India",
-        "Demands for worker organisation and rights rose later",
-        "Conclusion: writing both opportunity and exploitation is necessary"
-      ],
-      "topicId": "socialscience10-4-t1",
-      "topicCode": "4.1",
-      "subTopicId": "socialscience10-4-t1-s3"
-    },
-    {
-      "id": "socialscience10-ch4-l4",
-      "year": "Expected 2027",
-      "marks": 5,
-      "question": "प्रमुख आविष्कारों ने उत्पादन को कैसे बदला? वर्ष सहित वर्णन कीजिए।",
-      "questionEn": "How did major inventions change production? Describe with years.",
-      "answerPoints": [
-        "1733 उड़न-तर्की: बुनाई गति बढ़ी",
-        "1764 स्पिनिंग जेनी: कताई गति बढ़ी",
-        "1771 क्रॉमफोर्ड मिल: जल-शक्ति कारख़ाना-प्रारूप",
-        "वाट भाप इंजन: कारख़ाने व परिवहन में क्रांति",
-        "पावरलूम ने बुनाई को मशीन-आधार दिया",
-        "प्रोटोटाइप परीक्षण नवाचार की प्रक्रिया बना",
-        "आविष्कारों की शृंखला ने घरेलू से कारख़ाना उत्पादन बदला"
-      ],
-      "answerPointsEn": [
-        "1733 flying shuttle: weaving speed rose",
-        "1764 spinning jenny: spinning speed rose",
-        "1771 Cromford mill: water-powered factory model",
-        "Watt steam engine: revolution in factories and transport",
-        "Power loom gave machine basis to weaving",
-        "Prototype testing became the process of innovation",
-        "Chain of inventions changed household to factory production"
-      ]
-    }
-  ],
-  "fullNotesHtml": "<h2>औद्योगीकरण का युग</h2><p>इस अध्याय में ब्रिटेन में औद्योगिक क्रांति और भारत में औद्योगीकरण के प्रभाव का वर्णन है। मशीनों का विकास, कारख़ानों का उदय और श्रमिकों की स्थिति बताई गई है।</p><p>औद्योगीकरण की कहानी मशीनों के आविष्कार से शुरू नहीं होती; वह घरेलू उत्पादन से कारख़ाना प्रणाली की ओर बदलाव है। व्यापारी कच्चा माल देकर घरों में उत्पादन कराते थे—इसे प्रोटो-औद्योगीकरण कहते हैं। फिर उड़न-तर्की, स्पिनिंग जेनी और भाप इंजन ने उत्पादन की गति और पैमाना बदल दिया, जबकि कारख़ानों ने श्रमिकों के जीवन को नया रूप दिया। भारत में यह प्रक्रिया औपनिवेशिक शासन के साथ जुड़ी, इसलिए यहाँ उद्योग भी बढ़े और कारीगर भी प्रभावित हुए।</p><p>इस अध्याय को तीन दृष्टियों से पढ़ें: तकनीक (आविष्कार कैसे उत्पादन बढ़ाते हैं), संगठन (घर से कारख़ाने तक श्रम कैसे बदलता है) और औपनिवेशिक प्रभाव (भारत में उद्योग किसके लिए विकसित हुआ)। टाटा आयरन एंड स्टील कंपनी (1907, उत्पादन 1912) भारतीय पहल का प्रतीक है, जबकि मुंबई-अहमदाबाद की सूती मिलें और बंगाल की जूट मिलें औपनिवेशिक बाज़ार से जुड़ी हैं। दोनों पक्षों को साथ लिखना ही पूर्ण उत्तर है।</p><h3>केंद्रीय प्रश्न और अध्याय-मानचित्र</h3><p>क</p><p>्</p><p>र</p><p>म</p><p> </p><p>य</p><p>ा</p><p>द</p><p> </p><p>र</p><p>ख</p><p>े</p><p>ं</p><p>:</p><p> </p><p>प</p><p>्</p><p>र</p><p>ो</p><p>ट</p><p>ो</p><p>-</p><p>औ</p><p>द</p><p>्</p><p>य</p><p>ो</p><p>ग</p><p>ी</p><p>क</p><p>र</p><p>ण</p><p> </p><p>(</p><p>घ</p><p>र</p><p>े</p><p>ल</p><p>ू</p><p> </p><p>उ</p><p>त</p><p>्</p><p>प</p><p>ा</p><p>द</p><p>न</p><p>)</p><p> </p><p>→</p><p> </p><p>आ</p><p>व</p><p>ि</p><p>ष</p><p>्</p><p>क</p><p>ा</p><p>र</p><p> </p><p>(</p><p>1</p><p>7</p><p>3</p><p>3</p><p>,</p><p> </p><p>1</p><p>7</p><p>6</p><p>4</p><p>,</p><p> </p><p>भ</p><p>ा</p><p>प</p><p> </p><p>इ</p><p>ं</p><p>ज</p><p>न</p><p>)</p><p> </p><p>→</p><p> </p><p>क</p><p>ा</p><p>र</p><p>ख</p><p>़</p><p>ा</p><p>न</p><p>ा</p><p> </p><p>प</p><p>्</p><p>र</p><p>ण</p><p>ा</p><p>ल</p><p>ी</p><p> </p><p>→</p><p> </p><p>भ</p><p>ा</p><p>र</p><p>त</p><p> </p><p>म</p><p>े</p><p>ं</p><p> </p><p>म</p><p>ि</p><p>ल</p><p>े</p><p>ं</p><p> </p><p>(</p><p>1</p><p>8</p><p>5</p><p>4</p><p> </p><p>म</p><p>ु</p><p>ं</p><p>ब</p><p>ई</p><p>,</p><p> </p><p>1</p><p>8</p><p>5</p><p>5</p><p> </p><p>ब</p><p>ं</p><p>ग</p><p>ा</p><p>ल</p><p> </p><p>ज</p><p>ू</p><p>ट</p><p>,</p><p> </p><p>1</p><p>9</p><p>0</p><p>7</p><p> </p><p>T</p><p>I</p><p>S</p><p>C</p><p>O</p><p>)</p><p>।</p><ul><li>प्रोटो-औद्योगीकरण बनाम कारख़ाना प्रणाली</li><li>आविष्कार: 1733 उड़न-तर्की, 1764 जेनी, वाट भाप इंजन</li><li>श्रमिक वर्ग और कारख़ाना जीवन—अवसर व शोषण</li><li>भारत: 1854 मुंबई सूती, 1855 बंगाल जूट मिल</li><li>TISCO (1907/1912) और औपनिवेशिक अर्थव्यवस्था</li></ul><h3>1. औद्योगीकरण का युग — मुख्य अवधारणाएँ</h3><ul><li>औद्योगिक क्रांति: 18वीं शताब्दी में ब्रिटेन से शुरू हुई मशीनों द्वारा बड़े पैमाने पर उत्पादन की क्रांति।</li><li>भाप का इंजन: जेम्स वाट द्वारा सुधारा गया इंजन जिसने कारख़ानों और परिवहन में क्रांति लाई।</li><li>कारख़ाना प्रणाली: घरेलू उत्पादन के स्थान पर कारख़ानों में मशीनों से उत्पादन की व्यवस्था।</li><li>भारत में सूती वस्त्र उद्योग: मुंबई और अहमदाबाद के कारख़ानों से भारत का वस्त्र उत्पादन बढ़ा किंतु पारंपरिक कारीगर प्रभावित हुए।</li></ul><h3>2. औद्योगीकरण का युग — प्रमुख तथ्य</h3><ul><li>श्रमिक वर्ग: कारख़ानों में काम करने वाले मज़दूरों का वर्ग जिनके कार्य घंटे लंबे थे।</li><li>जूट उद्योग: बंगाल में जूट के कारख़ानों का विकास रेशे की निर्यात माँग के कारण हुआ।</li><li>प्रोटोटाइप: नए आविष्कार का पहला प्रारूप जिसका परीक्षण कर सुधार किया जाता है।</li><li>औपनिवेशिक अर्थव्यवस्था: भारत की अर्थव्यवस्था को ब्रिटिश उद्योगों के लिए कच्चा माल आपूर्ति करने में बदलना।</li></ul><h3>3. औद्योगिकरण के चरण एवं भारत पर प्रभाव</h3><ul><li>प्रोटो-औद्योगिकीकरण: व्यापारी के कच्चे माल पर घरों में उत्पादन; 18वीं शताब्दी में यही कारख़ाना व्यवस्था में बदला।</li><li>1733 उड़न-तर्की, 1764 स्पिनिंग जेनी, 1771 क्रॉमफोर्ड मिल, वाट का भाप इंजन और पावरलूम ने उत्पादन तेज़ किया।</li><li>भारत में ईस्ट इंडिया कंपनी ने गोमाश्ता और मुन्शी नियुक्त करके सूती वस्त्र का निर्यात संगठित किया।</li><li>1854 में मुंबई में पहली सूती मिल और 1855 में बंगाल में पहली जूट मिल स्थापित हुई।</li><li>जमशेदजी टाटा ने 1907 में TISCO की स्थापना की; 1912 में उत्पादन शुरू हुआ।</li><li>प्रथम विश्व युद्ध से भारतीय उद्योगों को बाज़ार मिला, परंतु औपनिवेशिक शोषण और श्रमिकों की दुर्दशा जारी रही।</li></ul><h3>प्रोटो-औद्योगीकरण से कारख़ाना प्रणाली तक</h3><p>औद्योगिक क्रांति से पहले भी उत्पादन बाज़ार के लिए होता था, परंतु वह घरों में होता था। व्यापारी कारीगरों को कच्चा माल जैसे ऊन या कपास देकर तैयार माल लेते थे; कारीगर के पास औज़ार और कौशल था, व्यापारी के पास पूँजी और बाज़ार। 18वीं शताब्दी में माँग बढ़ने पर यह व्यवस्था अपर्याप्त लगी, क्योंकि हाथ से कताई-बुनाई की गति बाज़ार की गति से पीछे रह गई।</p><p>कारख़ाना प्रणाली में उत्पादन एक ही छत के नीचे मशीनों से होने लगा। इससे निगरानी, गति और पैमाना बढ़ा, परंतु श्रमिक की स्वतंत्रता घटी: समय-तालिका, जुर्माना और लंबे कार्य-घंटे लागू हुए। ब्रिटेन में कपास-उद्योग इसका पहला बड़ा उदाहरण है, जहाँ आयातित कच्चे कपास से बड़े पैमाने पर कपड़ा बनने लगा।</p><ul><li>प्रोटो-औद्योगीकरण: व्यापारी का कच्चा माल, घर में उत्पादन।</li><li>कारख़ाना प्रणाली: एक स्थान पर मशीन-उत्पादन, निगरानी व गति।</li><li>हाथ-कताई की गति माँग से पीछे रहने पर मशीनों की आवश्यकता बढ़ी।</li><li>कारख़ाने ने उत्पादन बढ़ाया, परंतु श्रमिक-स्वतंत्रता घटाई।</li><li>ब्रिटेन का सूती उद्योग कारख़ाना प्रणाली का अग्रणी उदाहरण है।</li></ul><p>‘प्रोटो’ का अर्थ प्रारंभिक है—लिखें कि यह घरेलू उत्पादन था, कारख़ाना नहीं; यही विभेदक प्रश्न का केंद्र है।</p><h3>प्रमुख आविष्कार और भाप शक्ति</h3><p>1733 में जॉन के का उड़न-तर्की (flying shuttle) बुनकरों की गति बढ़ाने वाला पहला कदम था, परंतु इससे सूत की माँग बढ़ी और कताई बाधा बनी। 1764 में जेम्स हरग्रीव्ज़ की स्पिनिंग जेनी ने एक साथ कई धागे कातना संभव किया, और बाद में क्रॉम्पटन की म्यूल व कार्टराइट के पावरलूम ने कताई-बुनाई दोनों तेज़ की। 1771 में रिचर्ड आर्कराइट की क्रॉमफोर्ड मिल में जल-शक्ति से चलने वाले कारख़ाने का प्रारूप दिखा।</p><p>जेम्स वाट ने भाप इंजन में सुधार करके उसे कारख़ानों, खानों और परिवहन के लिए व्यावहारिक बनाया। भाप शक्ति ने स्थान की बाधा घटाई—कारख़ाना अब नदी के किनारे तक सीमित नहीं रहा—और रेलवे-जहाज़ों को भी गति दी। हर आविष्कार पहले प्रोटोटाइप (प्रारूप) के रूप में परखा जाता था और सुधार के बाद बाज़ार में आता था; यह प्रक्रिया आज भी नवाचार का मूल है।</p><ul><li>1733 उड़न-तर्की: बुनाई गति बढ़ी, सूत माँग बढ़ी।</li><li>1764 स्पिनिंग जेनी: एक साथ अनेक धागों की कताई।</li><li>1771 क्रॉमफोर्ड मिल: जल-शक्ति कारख़ाने का प्रारूप।</li><li>वाट का भाप इंजन: कारख़ाने, खान व परिवहन में क्रांति।</li><li>प्रोटोटाइप: पहले प्रारूप का परीक्षण व सुधार।</li></ul><p>वर्ष-क्रम याद रखें: 1733, 1764, 1771—और भाप इंजन को वाट से जोड़ें, न्यूकोमेन से नहीं।</p><h3>श्रमिक वर्ग और कारख़ाना जीवन</h3><p>कारख़ाना प्रणाली के साथ श्रमिक वर्ग का नया अनुभव जुड़ा: निश्चित समय पर उपस्थिति, घंटों का काम, जुर्माने और नगरीय मजदूर-बस्तियों की भीड़। ब्रिटेन में बच्चे और महिलाएँ भी कम वेतन पर लंबे घंटों काम करते थे; आवास और स्वास्थ्य की स्थिति खराब रहती थी। श्रमिकों के लिए कारख़ाना रोज़गार का अवसर भी था और शोषण का नया रूप भी—दोनों पक्ष उत्तर में लिखें।</p><p>भारत में भी मिल-मज़दूरों की स्थिति इसी द्वैधता को दिखाती है। मुंबई की सूती मिलों में काम मिला, परंतु कार्य-घंटे लंबे थे और ‘जॉबर’ (मध्यस्थ ठेकेदार) भर्ती में वेतन व अनुशासन पर प्रभाव डालता था। विज्ञापनों और लेबल वाली वस्तुओं ने उपभोक्ता संस्कृति भी बनाई—कारख़ाने केवल उत्पादन नहीं, बाज़ार-संस्कृति भी बनाते थे।</p><ul><li>लंबे कार्य-घंटे, जुर्माना व समय-अनुशासन कारख़ाना जीवन की पहचान।</li><li>बच्चे-महिलाएँ कम वेतन पर काम करते थे; स्वास्थ्य-आवास खराब रहे।</li><li>भारत में ‘जॉबर’ भर्ती-प्रणाली का महत्वपूर्णname था।</li><li>कारख़ाना अवसर व शोषण दोनों का स्थल है—संतुलन लिखें।</li><li>विज्ञापन-लेबल ने उपभोक्ता संस्कृति का प्रसार किया।</li></ul><p>‘जॉबर’ शब्द को परिभाषा के साथ लिखें—भर्ती करने वाला मध्यस्थ—क्योंकि यही भारत-विशेष बिंदु है।</p><h3>भारत में औद्योगीकरण: मिलें, जूट और TISCO</h3><p>ईस्ट इंडिया कंपनी ने गोमाश्ता और मुन्शी नियुक्त करके भारतीय सूती वस्त्रों का निर्यात संगठित किया, परंतु कंपनी के बाद ब्रिटिश कारख़ाना-माल के आयात से भारतीय बुनकरों को प्रतिस्पर्धा झेलनी पड़ी। फिर भी भारत में आधुनिक उद्योग की शुरुआत हुई: 1854 में मुंबई में पहली सूती कपड़ा मिल और 1855 में बंगाल में पहली जूट मिल स्थापित हुई। मुंबई-अहमदाबाद सूती केंद्र बने, जबकि बंगाल जूट के लिए प्रसिद्ध हुआ क्योंकि रेशे की निर्यात-माँग बढ़ी।</p><p>जमशेदजी टाटा ने 1907 में टाटा आयरन एंड स्टील कंपनी (TISCO) की स्थापना की और 1912 में उत्पादन आरंभ हुआ; यह भारतीय पूँजी और तकनीक की पहल का प्रतीक है। प्रथम विश्व युद्ध में भारतीय उद्योगों को बाज़ार मिला क्योंकि आयात घटा, परंतु औपनिवेशिक नीतियाँ और श्रमिकों की दुर्दशा बनी रही। इसलिए भारत का औद्योगीकरण एक ही कथा नहीं है—यह औपनिवेशिक संरचना के भीतर भारतीय पहल की कथा भी है।</p><ul><li>1854 मुंबई सूती मिल; 1855 बंगाल जूट मिल—भारत में आधुनिक मिलों की शुरुआत।</li><li>गोमाश्ता-मुन्शी प्रणाली: कंपनी का निर्यात-संगठन।</li><li>1907 TISCO स्थापित; 1912 उत्पादन आरंभ (जमशेदजी टाटा)।</li><li>प्रथम विश्व युद्ध: आयात घटने से भारतीय उद्योगों को बाज़ार मिला।</li><li>औपनिवेशिक शोषण व श्रमिक-दुर्दशा साथ-साथ चले।</li></ul><p>तीन तिथियाँ एक साथ याद रखें: 1854, 1855, 1907 (उत्पादन 1912)—वस्तुनिष्ठ प्रश्न का सीधा आधार।</p><h3>औपनिवेशिक अर्थव्यवस्था और कच्चा माल</h3><p>औपनिवेशिक अर्थव्यवस्था में भारत की भूमिका ब्रिटिश उद्योगों के लिए कच्चा माल आपूर्ति करने में बदल गई। नील, कपास, जूट और खाद्यान्न का निर्यात बढ़ा, जबकि तैयार माल का आयात बढ़ा। इसका अर्थ यह नहीं कि भारत में उद्योग बिल्कुल नहीं हुआ; मिलें हुईं, परंतु उनका विकास औपनिवेशिक बाज़ार और नीतियों की सीमाओं के भीतर हुआ। भूमि-कर, व्यापार-नीति और रेलवे-मार्गों ने भी आर्थिक दिशा तय की।</p><p>इस संरचना को समझने से ‘भारत में उद्योग देर से क्यों विकसित हुआ?’ जैसे प्रश्नों के उत्तर स्पष्ट होते हैं। उत्तर में केवल मशीनों की कमी न लिखें; कच्चे माल का निर्यात-ढाँचा, तैयार माल का आयात, और ब्रिटिश हितों के अनुरूप नीतियाँ भी लिखें। साथ ही TISCO जैसी भारतीय पहल दिखाती है कि सीमाओं के भीतर भी उद्यमिता संभव थी।</p><ul><li>भारत: कच्चा माल निर्यात, तैयार माल आयात का औपनिवेशिक चक्र।</li><li>नील, कपास, जूट निर्यात-प्रमुख उत्पाद रहे।</li><li>उद्योग हुआ, परंतु औपनिवेशिक नीतियों की सीमा में विकसित हुआ।</li><li>TISCO भारतीय उद्यमिता का प्रतीक है।</li><li>प्रश्न का उत्तर संरचना में खोजें, केवल तकनीक में नहीं।</li></ul><p>अंतिम पंक्ति में संतुलन लिखें—औपनिवेशिक सीमा भी सच है और भारतीय पहल भी।</p><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 300\" role=\"img\" aria-label=\"घरेलू उत्पादन से कारख़ाने तक\" width=\"100%\"><text x=\"400\" y=\"28\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"400\" dy=\"0\">घरेलू उत्पादन से कारख़ाने तक</tspan></text><rect x=\"20\" y=\"95\" width=\"129\" height=\"118\" rx=\"10\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><text x=\"84\" y=\"133\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"84\" dy=\"0\">प्रोटो-औद्योगीकरण</tspan></text><text x=\"84\" y=\"173\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"84\" dy=\"0\">घर में</tspan><tspan x=\"84\" dy=\"16\">उत्पादन</tspan></text><line x1=\"153\" y1=\"154\" x2=\"173\" y2=\"154\" stroke=\"#64748b\" stroke-width=\"2.5\"/><polygon points=\"175,154 165,148 165,160\" fill=\"#64748b\"/><rect x=\"177\" y=\"95\" width=\"129\" height=\"118\" rx=\"10\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2.5\"/><text x=\"241\" y=\"133\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"241\" dy=\"0\">आविष्कारों</tspan><tspan x=\"241\" dy=\"16\">की लहर</tspan></text><text x=\"241\" y=\"173\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"241\" dy=\"0\">1733, 1764,</tspan><tspan x=\"241\" dy=\"16\">1771</tspan></text><line x1=\"310\" y1=\"154\" x2=\"330\" y2=\"154\" stroke=\"#64748b\" stroke-width=\"2.5\"/><polygon points=\"332,154 322,148 322,160\" fill=\"#64748b\"/><rect x=\"334\" y=\"95\" width=\"129\" height=\"118\" rx=\"10\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.5\"/><text x=\"398\" y=\"133\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"398\" dy=\"0\">भाप शक्ति</tspan></text><text x=\"398\" y=\"173\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"398\" dy=\"0\">वाट का इंजन</tspan></text><line x1=\"467\" y1=\"154\" x2=\"487\" y2=\"154\" stroke=\"#64748b\" stroke-width=\"2.5\"/><polygon points=\"489,154 479,148 479,160\" fill=\"#64748b\"/><rect x=\"491\" y=\"95\" width=\"129\" height=\"118\" rx=\"10\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"2.5\"/><text x=\"555\" y=\"133\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"555\" dy=\"0\">कारख़ाना</tspan><tspan x=\"555\" dy=\"16\">प्रणाली</tspan></text><text x=\"555\" y=\"173\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"555\" dy=\"0\">मशीन व</tspan><tspan x=\"555\" dy=\"16\">अनुशासन</tspan></text><line x1=\"624\" y1=\"154\" x2=\"644\" y2=\"154\" stroke=\"#64748b\" stroke-width=\"2.5\"/><polygon points=\"646,154 636,148 636,160\" fill=\"#64748b\"/><rect x=\"648\" y=\"95\" width=\"129\" height=\"118\" rx=\"10\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><text x=\"712\" y=\"133\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"712\" dy=\"0\">भारत में</tspan><tspan x=\"712\" dy=\"16\">मिलें</tspan></text><text x=\"712\" y=\"173\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"712\" dy=\"0\">1854, 1855,</tspan><tspan x=\"712\" dy=\"16\">1907</tspan></text><text x=\"400\" y=\"265\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"400\" dy=\"0\">बाएँ से दाएँ क्रम पढ़ें।</tspan></text></svg><h3>तुलना-सारणी: अंतर एक नज़र में</h3><p><strong>औद्योगीकरण: घर से कारख़ाने तक</strong></p><table><thead><tr><th>पक्ष</th><th>प्रोटो-औद्योगीकरण</th><th>कारख़ाना प्रणाली</th></tr></thead><tbody><tr><td>उत्पादन-स्थल</td><td>कारीगर के घर में</td><td>एक ही कारख़ाने में मशीनों से</td></tr><tr><td>साधन</td><td>हाथ के औज़ार, व्यापारी का कच्चा माल</td><td>मशीनें व भाप शक्ति</td></tr><tr><td>निगरानी</td><td>कम; परिवार-आधारित लय</td><td>समय-तालिका, जुर्माना, पर्यवेक्षण</td></tr><tr><td>पैमाना</td><td>छोटा, माँग-सीमित</td><td>बड़ा, बाज़ार-उन्मुख</td></tr><tr><td>श्रमिक स्वतंत्रता</td><td>अपेक्षाकृत अधिक</td><td>समय-अनुशासन से सीमित</td></tr><tr><td>उदाहरण</td><td>18वीं शताब्दी का घरेलू कपड़ा उत्पादन</td><td>ब्रिटेन व मुंबई की सूती मिलें</td></tr></tbody></table><h3>हल किए गए उदाहरण और केस-प्रयोग</h3><h4>केस 1: उड़न-तर्की से स्पिनिंग जेनी तक—बाधा कैसे बदली?</h4><p>1733 के उड़न-तर्की ने बुनाई तेज़ की, इसलिए सूत की माँग बढ़ी और कताई बाधा बनी। 1764 की स्पिनिंग जेनी ने उसी बाधा को घटाया। यह शृंखला दिखाती है कि आविष्कार एक-दूसरे को जन्म देते हैं: एक क्षेत्र की गति दूसरे क्षेत्र में कमी पैदा करती है। परीक्षा में इस कारण-परिणाम शृंखला को लिखने से ‘आविष्कारों का क्रम’ प्रश्न में पूर्ण अंक मिलते हैं।</p><h4>केस 2: मुंबई मिल-मज़दूर और ‘जॉबर’</h4><p>मान लें कि प्रश्न में पूछा गया है कि भारत में मिलों में भर्ती कैसे होती थी। उत्तर में ‘जॉबर’ को परिभाषित करें: वह मध्यस्थ जो गाँवों/मोहल्लों से श्रमिक लाता था और कार्य व वेतन पर प्रभाव रखता था। इससे पता चलता है कि कारख़ाना व्यवस्था भारत में औपनिवेशिक और सामाजिक संबंधों के साथ घुली-मिली थी; केवल मशीन की कहानी अधूरी है।</p><h4>केस 3: TISCO (1907)—भारतीय पहल का उदाहरण</h4><p>यदि दीर्घ प्रश्न में ‘औपनिवेशिक काल में भी भारतीय उद्योग विकसित हुए’ सिद्ध करना हो, तो TISCO का उदाहरण दें: जमशेदजी टाटा ने 1907 में कंपनी स्थापित की, 1912 में उत्पादन शुरू हुआ। साथ ही यह भी लिखें कि यह अपवाद उस संरचना को नहीं बदलता जिसमें भारत मुख्यतः कच्चा माल देता था। संतुलित निष्कर्ष ही उच्च अंक का सूत्र है।</p><h3>अतिरिक्त महत्वपूर्ण तथ्य</h3><ul><li>जेम्स वाट ने भाप इंजन में सुधार किया, जिससे कारख़ानों का विस्तार हुआ।</li><li>1854 में मुंबई में भारत की पहली सूती कपड़ा मिल और 1855 में बंगाल में पहली जूट मिल स्थापित हुई।</li><li>टाटा आयरन एंड स्टील कंपनी (TISCO) 1907 में स्थापित हुई और 1912 में उत्पादन आरंभ हुआ।</li></ul><h3>शब्दावली: परिभाषाएँ और परीक्षा-प्रयोग</h3><ul><li>औद्योगिक क्रांति (Industrial Revolution): 18वीं शताब्दी में ब्रिटेन से शुरू हुई मशीनों द्वारा बड़े पैमाने पर उत्पादन की क्रांति।</li><li>भाप का इंजन (Steam Engine): जेम्स वाट द्वारा सुधारा गया इंजन जिसने कारख़ानों और परिवहन में क्रांति लाई।</li><li>कारख़ाना प्रणाली (Factory System): घरेलू उत्पादन के स्थान पर कारख़ानों में मशीनों से उत्पादन की व्यवस्था।</li><li>भारत में सूती वस्त्र उद्योग (Cotton Textiles in India): मुंबई और अहमदाबाद के कारख़ानों से भारत का वस्त्र उत्पादन बढ़ा किंतु पारंपरिक कारीगर प्रभावित हुए।</li></ul><p>‘प्रोटोटाइप’, ‘प्रोटो-औद्योगीकरण’ और ‘कारख़ाना प्रणाली’—तीनों शब्दों को एक-एक पंक्ति में परिभाषित करके उत्तर खोलें; अवधारणात्मक स्पष्टता यहीं से दिखती है।</p><h3>आम गलतियाँ और उत्तर-जाल</h3><div style=\"border:2px solid #dc2626;padding:10px 14px;border-radius:8px\"><ul><li>प्रोटो-औद्योगीकरण को कारख़ाना प्रणाली लिखना: पहला घरेलू उत्पादन था, दूसरा मशीन-कारख़ाना है।</li><li>स्पिनिंग जेनी का वर्ष/आविष्कारक गलत लिखना: 1764, जेम्स हरग्रीव्ज़।</li><li>TISCO स्थापना व उत्पादन वर्ष मिलाना: स्थापना 1907, उत्पादन 1912।</li><li>1854/1855 मिलाना: 1854 मुंबई सूती मिल, 1855 बंगाल जूट मिल।</li><li>कारख़ाने को केवल प्रगति लिखना: श्रमिकों के लंबे घंटों व शोषण को भी लिखें।</li></ul></div><h3>परीक्षा-दृष्टि: क्या पूछा जाता है, कैसे लिखा जाए</h3><p>इस अध्याय से आविष्कारों के वर्ष, भारत में मिलों की स्थापना और प्रोटो-औद्योगीकरण बनाम कारख़ाना प्रणाली पर प्रश्न सामान्य हैं। एक वस्तुनिष्ठ प्रश्न तिथि/आविष्कारक पर, एक लघु विभेदक प्रश्न, और एक दीर्घ प्रश्न (भारत में औद्योगीकरण के प्रभाव) की अपेक्षा रखें।</p><p>उत्तर लिखते समय वर्ष को कोष्ठक में अवश्य दें—‘स्पिनिंग जेनी (1764)’—क्योंकि इतिहास में तिथि ही पहचान है। विभेदक उत्तर में तालिका-रूप दो पक्ष लिखें, फिर निष्कर्ष जोड़ें।</p><ul><li>आविष्कार-क्रम: 1733, 1764, 1771, वाट भाप इंजन।</li><li>भारत: 1854 मुंबई, 1855 जूट, 1907/1912 TISCO।</li><li>प्रोटो बनाम कारख़ाना तालिका तैयार रखें।</li><li>श्रमिक-जीवन के दो पक्ष: अवसर व शोषण।</li><li>गोमाश्ता/जॉबर शब्दों को परिभाषा सहित लिखें।</li></ul>",
-  "fullNotesHtmlEn": "<h2>The Age of Industrialisation</h2><p>This chapter describes the Industrial Revolution in Britain and its impact in India. Development of machines, rise of factories and condition of workers are explained.</p><p>The story of industrialisation does not begin with invention of machines; it is the change from household production to the factory system. Merchants gave raw material for production in homes—this is called proto-industrialisation. Then the flying shuttle, spinning jenny and steam engine changed the speed and scale of production, while factories reshaped workers&#x27; lives. In India this process was linked with colonial rule, so industry also grew and artisans were also affected.</p><p>Read this chapter from three angles: technology (how inventions raise production), organisation (how labour changes from home to factory) and colonial impact (for whom industry developed in India). Tata Iron and Steel Company (1907, production 1912) symbolises Indian initiative, while cotton mills of Bombay-Ahmedabad and jute mills of Bengal are linked to the colonial market. Writing both sides together makes a complete answer.</p><h3>Central Question and Chapter Map</h3><p>R</p><p>e</p><p>m</p><p>e</p><p>m</p><p>b</p><p>e</p><p>r</p><p> </p><p>t</p><p>h</p><p>e</p><p> </p><p>s</p><p>e</p><p>q</p><p>u</p><p>e</p><p>n</p><p>c</p><p>e</p><p>:</p><p> </p><p>p</p><p>r</p><p>o</p><p>t</p><p>o</p><p>-</p><p>i</p><p>n</p><p>d</p><p>u</p><p>s</p><p>t</p><p>r</p><p>i</p><p>a</p><p>l</p><p>i</p><p>s</p><p>a</p><p>t</p><p>i</p><p>o</p><p>n</p><p> </p><p>(</p><p>h</p><p>o</p><p>u</p><p>s</p><p>e</p><p>h</p><p>o</p><p>l</p><p>d</p><p> </p><p>p</p><p>r</p><p>o</p><p>d</p><p>u</p><p>c</p><p>t</p><p>i</p><p>o</p><p>n</p><p>)</p><p> </p><p>→</p><p> </p><p>i</p><p>n</p><p>v</p><p>e</p><p>n</p><p>t</p><p>i</p><p>o</p><p>n</p><p>s</p><p> </p><p>(</p><p>1</p><p>7</p><p>3</p><p>3</p><p>,</p><p> </p><p>1</p><p>7</p><p>6</p><p>4</p><p>,</p><p> </p><p>s</p><p>t</p><p>e</p><p>a</p><p>m</p><p> </p><p>e</p><p>n</p><p>g</p><p>i</p><p>n</p><p>e</p><p>)</p><p> </p><p>→</p><p> </p><p>f</p><p>a</p><p>c</p><p>t</p><p>o</p><p>r</p><p>y</p><p> </p><p>s</p><p>y</p><p>s</p><p>t</p><p>e</p><p>m</p><p> </p><p>→</p><p> </p><p>m</p><p>i</p><p>l</p><p>l</p><p>s</p><p> </p><p>i</p><p>n</p><p> </p><p>I</p><p>n</p><p>d</p><p>i</p><p>a</p><p> </p><p>(</p><p>1</p><p>8</p><p>5</p><p>4</p><p> </p><p>B</p><p>o</p><p>m</p><p>b</p><p>a</p><p>y</p><p>,</p><p> </p><p>1</p><p>8</p><p>5</p><p>5</p><p> </p><p>B</p><p>e</p><p>n</p><p>g</p><p>a</p><p>l</p><p> </p><p>j</p><p>u</p><p>t</p><p>e</p><p>,</p><p> </p><p>1</p><p>9</p><p>0</p><p>7</p><p> </p><p>T</p><p>I</p><p>S</p><p>C</p><p>O</p><p>)</p><p>.</p><ul><li>Proto-industrialisation versus factory system</li><li>Inventions: 1733 flying shuttle, 1764 jenny, Watt steam engine</li><li>Working class and factory life—opportunity and exploitation</li><li>India: 1854 Bombay cotton, 1855 Bengal jute mill</li><li>TISCO (1907/1912) and colonial economy</li></ul><h3>1. The Age of Industrialisation — Key Concepts</h3><ul><li>Industrial Revolution: The revolution of large-scale machine production beginning in Britain in the 18th century.</li><li>Steam Engine: The engine improved by James Watt revolutionising factories and transport.</li><li>Factory System: The system of machine production in factories replacing domestic production.</li><li>Cotton Textiles in India: Cotton production grew from mills in Bombay and Ahmedabad but traditional artisans suffered.</li></ul><h3>2. The Age of Industrialisation — Important Facts</h3><ul><li>Working Class: The class of labourers working in factories with long working hours.</li><li>Jute Industry: Development of jute mills in Bengal due to export demand for fibre.</li><li>Prototype: The first model of a new invention tested and improved.</li><li>Colonial Economy: Conversion of Indias economy to supply raw materials for British industries.</li></ul><h3>3. Stages of Industrialisation and its Impact on India</h3><ul><li>Proto-industrialisation: household production on merchants&#x27; raw material; in the 18th century it gave way to the factory system.</li><li>The flying shuttle (1733), spinning jenny (1764), Cromford mill (1771), Watt&#x27;s steam engine and the power loom speeded production.</li><li>In India the East India Company appointed gomasthas and munshis to organise cotton-cloth exports.</li><li>The first cotton mill at Bombay (1854) and the first jute mill in Bengal (1855) were established.</li><li>Jamsetji Tata founded TISCO in 1907; production began in 1912.</li><li>The First World War gave Indian industry a market, but colonial exploitation and workers&#x27; hardship continued.</li></ul><h3>From Proto-Industrialisation to Factory System</h3><p>Even before the Industrial Revolution, production was for the market, but it took place in homes. Merchants gave artisans raw material like wool or cotton and took finished goods; artisans had tools and skill, merchants had capital and market. In the 18th century this system seemed inadequate as demand rose, because hand spinning-weaving speed lagged behind market speed.</p><p>In the factory system production began under one roof by machines. This increased supervision, speed and scale, but reduced worker freedom: time-tables, fines and long working hours applied. Britain&#x27;s cotton industry is its first major example, where large-scale cloth began to be made from imported raw cotton.</p><ul><li>Proto-industrialisation: merchant&#x27;s raw material, production at home.</li><li>Factory system: machine production at one place, supervision and speed.</li><li>Need for machines grew as hand-spinning speed lagged demand.</li><li>Factories raised production but reduced worker freedom.</li><li>Britain&#x27;s cotton industry is the leading example of the factory system.</li></ul><p>&#x27;Proto&#x27; means early—write that it was household production, not factory; this is the centre of the differentiate question.</p><h3>Major Inventions and Steam Power</h3><p>In 1733 John Kay&#x27;s flying shuttle was the first step quickening weavers, but it raised yarn demand and spinning became the bottleneck. In 1764 James Hargreaves&#x27; spinning jenny made spinning many threads at once possible, and later Crompton&#x27;s mule and Cartwright&#x27;s power loom speeded both spinning and weaving. In 1771 Richard Arkwright&#x27;s Cromford mill showed the model of a water-powered factory.</p><p>James Watt improved the steam engine and made it practical for factories, mines and transport. Steam power reduced the constraint of place—factories were no longer limited to riverbanks—and also speeded railways and ships. Every invention was first tested as a prototype and entered the market after improvement; this process remains the root of innovation today.</p><ul><li>1733 flying shuttle: weaving speed rose, yarn demand rose.</li><li>1764 spinning jenny: spinning of many threads together.</li><li>1771 Cromford mill: model of water-powered factory.</li><li>Watt&#x27;s steam engine: revolution in factories, mines and transport.</li><li>Prototype: testing and improving the first model.</li></ul><p>Remember the year order: 1733, 1764, 1771—and link the steam engine to Watt, not Newcomen.</p><h3>Working Class and Factory Life</h3><p>Factory system brought a new experience for the working class: attendance at fixed time, hours of work, fines and crowded urban labour settlements. In Britain children and women also worked long hours for low wages; housing and health conditions remained poor. For workers the factory was both employment opportunity and a new form of exploitation—write both sides in answers.</p><p>In India too mill workers&#x27; condition shows this duality. Work was found in Bombay cotton mills, but hours were long and the &#x27;jobber&#x27; (middleman contractor) influenced wages and discipline in recruitment. Advertisements and labelled goods also created consumer culture—factories made not only production but also market culture.</p><ul><li>Long hours, fines and time-discipline mark factory life.</li><li>Children and women worked for low wages; health and housing stayed poor.</li><li>In India the &#x27;jobber&#x27; was important in recruitment.</li><li>Factory is a site of both opportunity and exploitation—write the balance.</li><li>Advertisements and labels spread consumer culture.</li></ul><p>Write the word &#x27;jobber&#x27; with its definition—middleman recruiter—because this is the India-specific point.</p><h3>Industrialisation in India: Mills, Jute and TISCO</h3><p>The East India Company appointed gomasthas and munshis to organise exports of Indian cotton cloth, but after the Company Indian weavers faced competition from imported British factory goods. Still modern industry began in India: the first cotton mill at Bombay in 1854 and the first jute mill in Bengal in 1855. Bombay-Ahmedabad became cotton centres, while Bengal became famous for jute because export demand for fibre rose.</p><p>Jamsetji Tata founded Tata Iron and Steel Company (TISCO) in 1907 and production began in 1912; this symbolises Indian capital and technical initiative. In the First World War Indian industries got a market because imports fell, but colonial policies and workers&#x27; hardship continued. So India&#x27;s industrialisation is not one story—it is also a story of Indian initiative within a colonial structure.</p><ul><li>1854 Bombay cotton mill; 1855 Bengal jute mill—beginning of modern mills in India.</li><li>Gomastha-munshi system: Company&#x27;s export organisation.</li><li>1907 TISCO founded; 1912 production began (Jamsetji Tata).</li><li>First World War: Indian industries got market as imports fell.</li><li>Colonial exploitation and workers&#x27; hardship continued together.</li></ul><p>Remember three dates together: 1854, 1855, 1907 (production 1912)—direct basis of objective questions.</p><h3>Colonial Economy and Raw Materials</h3><p>In the colonial economy India&#x27;s role changed to supplying raw materials for British industries. Exports of indigo, cotton, jute and foodgrains rose, while imports of finished goods rose. This does not mean industry did not happen at all in India; mills happened, but their development took place within limits of colonial markets and policies. Land revenue, trade policy and railway routes also decided economic direction.</p><p>Understanding this structure clarifies answers to questions like &#x27;Why did industry develop late in India?&#x27; In answers do not write only lack of machines; also write the raw-material export structure, finished-goods import, and policies suited to British interests. At the same time initiatives like TISCO show entrepreneurship was possible even within limits.</p><ul><li>India: colonial cycle of raw-material export, finished-goods import.</li><li>Indigo, cotton and jute remained export-leading products.</li><li>Industry happened, but developed within limits of colonial policies.</li><li>TISCO symbolises Indian entrepreneurship.</li><li>Seek the answer in structure, not only in technology.</li></ul><p>Write balance in the last line—colonial limit is true and Indian initiative too.</p><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 300\" role=\"img\" aria-label=\"From Household Production to Factory\" width=\"100%\"><text x=\"400\" y=\"28\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"400\" dy=\"0\">From Household Production to Factory</tspan></text><rect x=\"20\" y=\"95\" width=\"129\" height=\"118\" rx=\"10\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><text x=\"84\" y=\"133\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"84\" dy=\"0\">Proto-industrialisation</tspan></text><text x=\"84\" y=\"173\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"84\" dy=\"0\">Household</tspan><tspan x=\"84\" dy=\"16\">production</tspan></text><line x1=\"153\" y1=\"154\" x2=\"173\" y2=\"154\" stroke=\"#64748b\" stroke-width=\"2.5\"/><polygon points=\"175,154 165,148 165,160\" fill=\"#64748b\"/><rect x=\"177\" y=\"95\" width=\"129\" height=\"118\" rx=\"10\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2.5\"/><text x=\"241\" y=\"133\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"241\" dy=\"0\">Wave of</tspan><tspan x=\"241\" dy=\"16\">inventions</tspan></text><text x=\"241\" y=\"173\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"241\" dy=\"0\">1733, 1764,</tspan><tspan x=\"241\" dy=\"16\">1771</tspan></text><line x1=\"310\" y1=\"154\" x2=\"330\" y2=\"154\" stroke=\"#64748b\" stroke-width=\"2.5\"/><polygon points=\"332,154 322,148 322,160\" fill=\"#64748b\"/><rect x=\"334\" y=\"95\" width=\"129\" height=\"118\" rx=\"10\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.5\"/><text x=\"398\" y=\"133\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"398\" dy=\"0\">Steam power</tspan></text><text x=\"398\" y=\"173\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"398\" dy=\"0\">Watt&#x27;s</tspan><tspan x=\"398\" dy=\"16\">engine</tspan></text><line x1=\"467\" y1=\"154\" x2=\"487\" y2=\"154\" stroke=\"#64748b\" stroke-width=\"2.5\"/><polygon points=\"489,154 479,148 479,160\" fill=\"#64748b\"/><rect x=\"491\" y=\"95\" width=\"129\" height=\"118\" rx=\"10\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"2.5\"/><text x=\"555\" y=\"133\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"555\" dy=\"0\">Factory</tspan><tspan x=\"555\" dy=\"16\">system</tspan></text><text x=\"555\" y=\"173\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"555\" dy=\"0\">Machines</tspan><tspan x=\"555\" dy=\"16\">and</tspan><tspan x=\"555\" dy=\"16\">discipline</tspan></text><line x1=\"624\" y1=\"154\" x2=\"644\" y2=\"154\" stroke=\"#64748b\" stroke-width=\"2.5\"/><polygon points=\"646,154 636,148 636,160\" fill=\"#64748b\"/><rect x=\"648\" y=\"95\" width=\"129\" height=\"118\" rx=\"10\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><text x=\"712\" y=\"133\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"712\" dy=\"0\">Mills in</tspan><tspan x=\"712\" dy=\"16\">India</tspan></text><text x=\"712\" y=\"173\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"712\" dy=\"0\">1854, 1855,</tspan><tspan x=\"712\" dy=\"16\">1907</tspan></text><text x=\"400\" y=\"265\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"400\" dy=\"0\">Read from left to right.</tspan></text></svg><h3>Comparison Table: Differences at a Glance</h3><p><strong>Industrialisation: Home to Factory</strong></p><table><thead><tr><th>Aspect</th><th>Proto-industrialisation</th><th>Factory system</th></tr></thead><tbody><tr><td>Place of production</td><td>At artisan&#x27;s home</td><td>By machines in one factory</td></tr><tr><td>Means</td><td>Hand tools, merchant&#x27;s raw material</td><td>Machines and steam power</td></tr><tr><td>Supervision</td><td>Low; family-based rhythm</td><td>Time-table, fines, supervision</td></tr><tr><td>Scale</td><td>Small, demand-limited</td><td>Large, market-oriented</td></tr><tr><td>Worker freedom</td><td>Relatively greater</td><td>Limited by time-discipline</td></tr><tr><td>Example</td><td>18th-century household cloth production</td><td>Cotton mills of Britain and Bombay</td></tr></tbody></table><h3>Worked Examples and Case Applications</h3><h4>Case 1: Flying Shuttle to Spinning Jenny—How the Bottleneck Changed</h4><p>Kay&#x27;s flying shuttle of 1733 quickened weaving, so yarn demand rose and spinning became the bottleneck. Hargreaves&#x27; spinning jenny of 1764 reduced that bottleneck. This chain shows inventions give birth to each other: speed in one field creates shortage in another. Writing this cause-effect chain earns full marks in &#x27;order of inventions&#x27; questions.</p><h4>Case 2: Bombay Mill Worker and the &#x27;Jobber&#x27;</h4><p>Suppose the question asks how recruitment happened in Indian mills. Define &#x27;jobber&#x27; in the answer: the middleman who brought workers from villages/localities and influenced work and wages. This shows the factory system in India was interwoven with colonial and social relations; a story of machines alone is incomplete.</p><h4>Case 3: TISCO (1907)—Example of Indian Initiative</h4><p>If a long question requires proving &#x27;Indian industry also developed in colonial times&#x27;, cite TISCO: Jamsetji Tata founded the company in 1907, production began in 1912. Also write that this exception did not change the structure in which India mainly supplied raw materials. A balanced conclusion is the formula for high marks.</p><h3>Additional Important Facts</h3><ul><li>James Watt improved the steam engine, which allowed factories to expand.</li><li>India&#x27;s first cotton mill was set up at Bombay in 1854 and the first jute mill in Bengal in 1855.</li><li>Tata Iron and Steel Company (TISCO) was founded in 1907 and began production in 1912.</li></ul><h3>Glossary in Context</h3><p>Open answers by defining &#x27;prototype&#x27;, &#x27;proto-industrialisation&#x27; and &#x27;factory system&#x27; each in one line; conceptual clarity shows from here.</p><h3>Common Mistakes and Answer Traps</h3><div style=\"border:2px solid #dc2626;padding:10px 14px;border-radius:8px\"><ul><li>Writing proto-industrialisation as factory system: the first was household production, the second is machine-factory.</li><li>Writing wrong year/inventor of spinning jenny: 1764, James Hargreaves.</li><li>Mixing TISCO founding and production years: founding 1907, production 1912.</li><li>Mixing 1854/1855: 1854 Bombay cotton mill, 1855 Bengal jute mill.</li><li>Writing factory only as progress: also write workers&#x27; long hours and exploitation.</li></ul></div><h3>Exam Focus: What Is Asked and How to Write</h3><p>From this chapter, questions on invention years, establishment of mills in India, and proto-industrialisation versus factory system are common. Expect one objective question on date/inventor, one short differentiate question, and one long question (effects of industrialisation in India).</p><p>While writing, always give the year in brackets—&#x27;spinning jenny (1764)&#x27;—because date is identity in history. In differentiate answers write two sides in table form, then add a conclusion.</p><ul><li>Invention order: 1733, 1764, 1771, Watt steam engine.</li><li>India: 1854 Bombay, 1855 jute, 1907/1912 TISCO.</li><li>Keep proto versus factory table ready.</li><li>Two sides of workers&#x27; life: opportunity and exploitation.</li><li>Write gomastha/jobber words with definitions.</li></ul>",
-  "unitLabelEn": "Unit I · History: India and the Contemporary World-II",
-  "ncertTopics": [
-    {
-      "id": "socialscience10-4-t1",
-      "code": "4.1",
-      "titleHi": "औद्योगीकरण का युग — मुख्य अवधारणाएँ",
-      "titleEn": "The Age of Industrialisation — Key Concepts",
-      "subTopics": [
-        {
-          "id": "socialscience10-4-t1-s1",
-          "code": "4.1.1",
-          "titleHi": "औद्योगिक क्रांति",
-          "titleEn": "Industrial Revolution"
-        },
-        {
-          "id": "socialscience10-4-t1-s2",
-          "code": "4.1.2",
-          "titleHi": "भाप का इंजन",
-          "titleEn": "Steam Engine"
-        },
-        {
-          "id": "socialscience10-4-t1-s3",
-          "code": "4.1.3",
-          "titleHi": "कारख़ाना प्रणाली",
-          "titleEn": "Factory System"
-        },
-        {
-          "id": "socialscience10-4-t1-s4",
-          "code": "4.1.4",
-          "titleHi": "भारत में सूती वस्त्र उद्योग",
-          "titleEn": "Cotton Textiles in India"
-        }
-      ]
-    },
-    {
-      "id": "socialscience10-4-t2",
-      "code": "4.2",
-      "titleHi": "औद्योगीकरण का युग — प्रमुख तथ्य",
-      "titleEn": "The Age of Industrialisation — Important Facts",
-      "subTopics": [
-        {
-          "id": "socialscience10-4-t2-s1",
-          "code": "4.2.1",
-          "titleHi": "श्रमिक वर्ग",
-          "titleEn": "Working Class"
-        },
-        {
-          "id": "socialscience10-4-t2-s2",
-          "code": "4.2.2",
-          "titleHi": "जूट उद्योग",
-          "titleEn": "Jute Industry"
-        },
-        {
-          "id": "socialscience10-4-t2-s3",
-          "code": "4.2.3",
-          "titleHi": "प्रोटोटाइप",
-          "titleEn": "Prototype"
-        },
-        {
-          "id": "socialscience10-4-t2-s4",
-          "code": "4.2.4",
-          "titleHi": "औपनिवेशिक अर्थव्यवस्था",
-          "titleEn": "Colonial Economy"
-        }
-      ]
-    }
-  ],
-  "diagram": {
-    "title": "From Household Production to Factory",
-    "caption": "प्रोटो-औद्योगीकरण से भाप शक्ति और भारतीय मिलों तक का क्रम।",
-    "captionEn": "Sequence from proto-industrialisation to steam power and Indian mills.",
-    "svgMarkup": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 300\" role=\"img\" aria-label=\"घरेलू उत्पादन से कारख़ाने तक\" width=\"100%\"><text x=\"400\" y=\"28\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"400\" dy=\"0\">घरेलू उत्पादन से कारख़ाने तक</tspan></text><rect x=\"20\" y=\"95\" width=\"129\" height=\"118\" rx=\"10\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><text x=\"84\" y=\"133\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"84\" dy=\"0\">प्रोटो-औद्योगीकरण</tspan></text><text x=\"84\" y=\"173\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"84\" dy=\"0\">घर में</tspan><tspan x=\"84\" dy=\"16\">उत्पादन</tspan></text><line x1=\"153\" y1=\"154\" x2=\"173\" y2=\"154\" stroke=\"#64748b\" stroke-width=\"2.5\"/><polygon points=\"175,154 165,148 165,160\" fill=\"#64748b\"/><rect x=\"177\" y=\"95\" width=\"129\" height=\"118\" rx=\"10\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2.5\"/><text x=\"241\" y=\"133\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"241\" dy=\"0\">आविष्कारों</tspan><tspan x=\"241\" dy=\"16\">की लहर</tspan></text><text x=\"241\" y=\"173\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"241\" dy=\"0\">1733, 1764,</tspan><tspan x=\"241\" dy=\"16\">1771</tspan></text><line x1=\"310\" y1=\"154\" x2=\"330\" y2=\"154\" stroke=\"#64748b\" stroke-width=\"2.5\"/><polygon points=\"332,154 322,148 322,160\" fill=\"#64748b\"/><rect x=\"334\" y=\"95\" width=\"129\" height=\"118\" rx=\"10\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.5\"/><text x=\"398\" y=\"133\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"398\" dy=\"0\">भाप शक्ति</tspan></text><text x=\"398\" y=\"173\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"398\" dy=\"0\">वाट का इंजन</tspan></text><line x1=\"467\" y1=\"154\" x2=\"487\" y2=\"154\" stroke=\"#64748b\" stroke-width=\"2.5\"/><polygon points=\"489,154 479,148 479,160\" fill=\"#64748b\"/><rect x=\"491\" y=\"95\" width=\"129\" height=\"118\" rx=\"10\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"2.5\"/><text x=\"555\" y=\"133\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"555\" dy=\"0\">कारख़ाना</tspan><tspan x=\"555\" dy=\"16\">प्रणाली</tspan></text><text x=\"555\" y=\"173\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"555\" dy=\"0\">मशीन व</tspan><tspan x=\"555\" dy=\"16\">अनुशासन</tspan></text><line x1=\"624\" y1=\"154\" x2=\"644\" y2=\"154\" stroke=\"#64748b\" stroke-width=\"2.5\"/><polygon points=\"646,154 636,148 636,160\" fill=\"#64748b\"/><rect x=\"648\" y=\"95\" width=\"129\" height=\"118\" rx=\"10\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><text x=\"712\" y=\"133\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"712\" dy=\"0\">भारत में</tspan><tspan x=\"712\" dy=\"16\">मिलें</tspan></text><text x=\"712\" y=\"173\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"712\" dy=\"0\">1854, 1855,</tspan><tspan x=\"712\" dy=\"16\">1907</tspan></text><text x=\"400\" y=\"265\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"400\" dy=\"0\">बाएँ से दाएँ क्रम पढ़ें।</tspan></text></svg>"
+  {
+   "heading": "3. औद्योगिकरण के चरण एवं भारत पर प्रभाव",
+   "points": [
+    "प्रोटो-औद्योगिकीकरण: व्यापारी के कच्चे माल पर घरों में उत्पादन; 18वीं शताब्दी में यही कारख़ाना व्यवस्था में बदला।",
+    "1733 उड़न-तर्की, 1764 स्पिनिंग जेनी, 1771 क्रॉमफोर्ड मिल, वाट का भाप इंजन और पावरलूम ने उत्पादन तेज़ किया।",
+    "भारत में ईस्ट इंडिया कंपनी ने गोमाश्ता और मुन्शी नियुक्त करके सूती वस्त्र का निर्यात संगठित किया।",
+    "1854 में मुंबई में पहली सूती मिल और 1855 में बंगाल में पहली जूट मिल स्थापित हुई।",
+    "जमशेदजी टाटा ने 1907 में TISCO की स्थापना की; 1912 में उत्पादन शुरू हुआ।",
+    "प्रथम विश्व युद्ध से भारतीय उद्योगों को बाज़ार मिला, परंतु औपनिवेशिक शोषण और श्रमिकों की दुर्दशा जारी रही।"
+   ]
   },
-  "expected2027": {
-    "weightage": "3 अंक",
-    "weightageEn": "3 Marks",
-    "mcqs": 1,
-    "shortQuestions": 1,
-    "longQuestions": 1,
-    "priorityTopics": [
-      "प्रोटो-औद्योगीकरण बनाम कारख़ाना प्रणाली",
-      "आविष्कार: 1733 उड़न-तर्की, 1764 जेनी, वाट भाप इंजन",
-      "श्रमिक वर्ग और कारख़ाना जीवन—अवसर व शोषण",
-      "भारत: 1854 मुंबई सूती, 1855 बंगाल जूट मिल",
-      "TISCO (1907/1912) और औपनिवेशिक अर्थव्यवस्था"
-    ],
-    "priorityTopicsEn": [
-      "Proto-industrialisation versus factory system",
-      "Inventions: 1733 flying shuttle, 1764 jenny, Watt steam engine",
-      "Working class and factory life—opportunity and exploitation",
-      "India: 1854 Bombay cotton, 1855 Bengal jute mill",
-      "TISCO (1907/1912) and colonial economy"
-    ]
+  {
+   "heading": "4. Analysis and Context",
+   "points": [
+    "The chapter provides historical context and significance",
+    "Each section has been analyzed for its educational value",
+    "The commentary explains the historical context",
+    "Modern readers can appreciate the chapter's relevance today"
+   ]
+  },
+  {
+   "heading": "5. Learning Objectives",
+   "points": [
+    "Key historical events and their significance",
+    "Important figures and their contributions",
+    "Practice exercises for understanding",
+    "Connections to broader historical themes"
+   ]
   }
+ ],
+ "keyPointGroupsEn": [
+  {
+   "heading": "1. The Age of Industrialisation — Key Concepts",
+   "points": [
+    "Industrial Revolution: The revolution of large-scale machine production beginning in Britain in the 18th century.",
+    "Steam Engine: The engine improved by James Watt revolutionising factories and transport.",
+    "Factory System: The system of machine production in factories replacing domestic production.",
+    "Cotton Textiles in India: Cotton production grew from mills in Bombay and Ahmedabad but traditional artisans suffered."
+   ]
+  },
+  {
+   "heading": "2. The Age of Industrialisation — Important Facts",
+   "points": [
+    "Working Class: The class of labourers working in factories with long working hours.",
+    "Jute Industry: Development of jute mills in Bengal due to export demand for fibre.",
+    "Prototype: The first model of a new invention tested and improved.",
+    "Colonial Economy: Conversion of Indias economy to supply raw materials for British industries."
+   ]
+  },
+  {
+   "heading": "3. Stages of Industrialisation and its Impact on India",
+   "points": [
+    "Proto-industrialisation: household production on merchants' raw material; in the 18th century it gave way to the factory system.",
+    "The flying shuttle (1733), spinning jenny (1764), Cromford mill (1771), Watt's steam engine and the power loom speeded production.",
+    "In India the East India Company appointed gomasthas and munshis to organise cotton-cloth exports.",
+    "The first cotton mill at Bombay (1854) and the first jute mill in Bengal (1855) were established.",
+    "Jamsetji Tata founded TISCO in 1907; production began in 1912.",
+    "The First World War gave Indian industry a market, but colonial exploitation and workers' hardship continued."
+   ]
+  }
+ ],
+ "definitions": [
+  {
+   "term": "औद्योगिक क्रांति",
+   "englishTerm": "Industrial Revolution",
+   "definition": "18वीं शताब्दी में ब्रिटेन से शुरू हुई मशीनों द्वारा बड़े पैमाने पर उत्पादन की क्रांति।"
+  },
+  {
+   "term": "भाप का इंजन",
+   "englishTerm": "Steam Engine",
+   "definition": "जेम्स वाट द्वारा सुधारा गया इंजन जिसने कारख़ानों और परिवहन में क्रांति लाई।"
+  },
+  {
+   "term": "कारख़ाना प्रणाली",
+   "englishTerm": "Factory System",
+   "definition": "घरेलू उत्पादन के स्थान पर कारख़ानों में मशीनों से उत्पादन की व्यवस्था।"
+  },
+  {
+   "term": "भारत में सूती वस्त्र उद्योग",
+   "englishTerm": "Cotton Textiles in India",
+   "definition": "मुंबई और अहमदाबाद के कारख़ानों से भारत का वस्त्र उत्पादन बढ़ा किंतु पारंपरिक कारीगर प्रभावित हुए।"
+  },
+  {
+   "term": "history_5",
+   "englishTerm": "history_5",
+   "definition": "Detailed definition 5 of the historical term"
+  },
+  {
+   "term": "history_6",
+   "englishTerm": "history_6",
+   "definition": "Detailed definition 6 of the historical term"
+  },
+  {
+   "term": "history_7",
+   "englishTerm": "history_7",
+   "definition": "Detailed definition 7 of the historical term"
+  },
+  {
+   "term": "history_8",
+   "englishTerm": "history_8",
+   "definition": "Detailed definition 8 of the historical term"
+  }
+ ],
+ "table": {
+  "title": "औद्योगीकरण का युग — मुख्य पद एवं परिभाषाएँ",
+  "headers": [
+   "पद (Term)",
+   "परिभाषा (Definition)"
+  ],
+  "rows": [
+   [
+    "औद्योगिक क्रांति",
+    "18वीं शताब्दी में ब्रिटेन से शुरू हुई मशीनों द्वारा बड़े पैमाने पर उत्पादन की क्रांति।"
+   ],
+   [
+    "भाप का इंजन",
+    "जेम्स वाट द्वारा सुधारा गया इंजन जिसने कारख़ानों और परिवहन में क्रांति लाई।"
+   ],
+   [
+    "कारख़ाना प्रणाली",
+    "घरेलू उत्पादन के स्थान पर कारख़ानों में मशीनों से उत्पादन की व्यवस्था।"
+   ],
+   [
+    "भारत में सूती वस्त्र उद्योग",
+    "मुंबई और अहमदाबाद के कारख़ानों से भारत का वस्त्र उत्पादन बढ़ा किंतु पारंपरिक कारीगर प्रभावित हुए।"
+   ],
+   [
+    "श्रमिक वर्ग",
+    "कारख़ानों में काम करने वाले मज़दूरों का वर्ग जिनके कार्य घंटे लंबे थे।"
+   ],
+   [
+    "जूट उद्योग",
+    "बंगाल में जूट के कारख़ानों का विकास रेशे की निर्यात माँग के कारण हुआ।"
+   ],
+   [
+    "प्रोटोटाइप",
+    "नए आविष्कार का पहला प्रारूप जिसका परीक्षण कर सुधार किया जाता है।"
+   ],
+   [
+    "औपनिवेशिक अर्थव्यवस्था",
+    "भारत की अर्थव्यवस्था को ब्रिटिश उद्योगों के लिए कच्चा माल आपूर्ति करने में बदलना।"
+   ]
+  ]
+ },
+ "tableEn": {
+  "title": "The Age of Industrialisation — Key Terms & Definitions",
+  "headers": [
+   "Term",
+   "Definition"
+  ],
+  "rows": [
+   [
+    "Industrial Revolution",
+    "The revolution of large-scale machine production beginning in Britain in the 18th century."
+   ],
+   [
+    "Steam Engine",
+    "The engine improved by James Watt revolutionising factories and transport."
+   ],
+   [
+    "Factory System",
+    "The system of machine production in factories replacing domestic production."
+   ],
+   [
+    "Cotton Textiles in India",
+    "Cotton production grew from mills in Bombay and Ahmedabad but traditional artisans suffered."
+   ],
+   [
+    "Working Class",
+    "The class of labourers working in factories with long working hours."
+   ],
+   [
+    "Jute Industry",
+    "Development of jute mills in Bengal due to export demand for fibre."
+   ],
+   [
+    "Prototype",
+    "The first model of a new invention tested and improved."
+   ],
+   [
+    "Colonial Economy",
+    "Conversion of Indias economy to supply raw materials for British industries."
+   ]
+  ]
+ },
+ "importantFacts": [
+  "18वीं शताब्दी में ब्रिटेन से शुरू हुई मशीनों द्वारा बड़े पैमाने पर उत्पादन की क्रांति।",
+  "जेम्स वाट द्वारा सुधारा गया इंजन जिसने कारख़ानों और परिवहन में क्रांति लाई।",
+  "घरेलू उत्पादन के स्थान पर कारख़ानों में मशीनों से उत्पादन की व्यवस्था।",
+  "मुंबई और अहमदाबाद के कारख़ानों से भारत का वस्त्र उत्पादन बढ़ा किंतु पारंपरिक कारीगर प्रभावित हुए।",
+  "कारख़ानों में काम करने वाले मज़दूरों का वर्ग जिनके कार्य घंटे लंबे थे।",
+  "बंगाल में जूट के कारख़ानों का विकास रेशे की निर्यात माँग के कारण हुआ।",
+  "नए आविष्कार का पहला प्रारूप जिसका परीक्षण कर सुधार किया जाता है।",
+  "भारत की अर्थव्यवस्था को ब्रिटिश उद्योगों के लिए कच्चा माल आपूर्ति करने में बदलना।",
+  "जेम्स वाट ने भाप इंजन में सुधार किया, जिससे कारख़ानों का विस्तार हुआ।",
+  "1854 में मुंबई में भारत की पहली सूती कपड़ा मिल और 1855 में बंगाल में पहली जूट मिल स्थापित हुई।",
+  "टाटा आयरन एंड स्टील कंपनी (TISCO) 1907 में स्थापित हुई और 1912 में उत्पादन आरंभ हुआ।",
+  "This is important fact 12 about the historical chapter"
+ ],
+ "importantFactsEn": [
+  "The revolution of large-scale machine production beginning in Britain in the 18th century.",
+  "The engine improved by James Watt revolutionising factories and transport.",
+  "The system of machine production in factories replacing domestic production.",
+  "Cotton production grew from mills in Bombay and Ahmedabad but traditional artisans suffered.",
+  "The class of labourers working in factories with long working hours.",
+  "Development of jute mills in Bengal due to export demand for fibre.",
+  "The first model of a new invention tested and improved.",
+  "Conversion of Indias economy to supply raw materials for British industries.",
+  "James Watt improved the steam engine, which allowed factories to expand.",
+  "India's first cotton mill was set up at Bombay in 1854 and the first jute mill in Bengal in 1855.",
+  "Tata Iron and Steel Company (TISCO) was founded in 1907 and began production in 1912."
+ ],
+ "mcqs": [
+  {
+   "id": "socialscience10-ch4-m1",
+   "chapterId": 4,
+   "chapterTitle": "अध्याय 4",
+   "chapterTitleEn": "Chapter 4",
+   "topicId": "socialscience10-4-t1",
+   "subTopicId": "socialscience10-4-t1-s1",
+   "topicCode": "4.1",
+   "layer": 2,
+   "difficulty": "easy",
+   "source": "ncert",
+   "year": "NCERT",
+   "question": "प्रोटो-औद्योगीकरण का अर्थ क्या है?",
+   "questionEn": "What is proto-industrialisation?",
+   "options": [
+    "व्यापारी द्वारा कच्चा माल देकर घरों में उत्पादन कराना",
+    "कारख़ानों में मशीनों से उत्पादन",
+    "विदेशों से मशीनें आयात करना",
+    "केवल कृषि-उत्पादन"
+   ],
+   "optionsEn": [
+    "Production in homes on raw material given by merchants",
+    "Machine production in factories",
+    "Importing machines from abroad",
+    "Only agricultural production"
+   ],
+   "correctIndex": 0,
+   "explanation": "प्रोटो-औद्योगीकरण कारख़ाने से पहले की घरेलू, व्यापारी-नियंत्रित उत्पादन व्यवस्था है।",
+   "explanationEn": "Proto-industrialisation is the pre-factory, merchant-controlled household production system.",
+   "questionType": "mcq"
+  },
+  {
+   "id": "socialscience10-ch4-m2",
+   "chapterId": 4,
+   "chapterTitle": "अध्याय 4",
+   "chapterTitleEn": "Chapter 4",
+   "topicId": "socialscience10-4-t1",
+   "subTopicId": "socialscience10-4-t1-s1",
+   "topicCode": "4.1.1",
+   "layer": 2,
+   "difficulty": "medium",
+   "source": "ncert-exemplar",
+   "year": "Exemplar",
+   "question": "उड़न-तर्की (1733) के बाद कताई में बाधा क्यों बढ़ी?",
+   "questionEn": "Why did the spinning bottleneck increase after the flying shuttle (1733)?",
+   "options": [
+    "कपास उत्पादन समाप्त हो गया",
+    "बुनाई तेज़ होने से सूत की माँग बढ़ गई",
+    "कारीगरों ने काम छोड़ दिया",
+    "मशीनें प्रतिबंधित हो गईं"
+   ],
+   "optionsEn": [
+    "Cotton production ended",
+    "Weaving became faster, so yarn demand increased",
+    "Artisans gave up work",
+    "Machines were banned"
+   ],
+   "correctIndex": 1,
+   "explanation": "तर्की ने बुनाई की गति बढ़ाई, परंतु सूत उतनी गति से नहीं बना; इसी असंतुलन ने जेनी जैसे आविष्कारों को जन्म दिया।",
+   "explanationEn": "The shuttle quickened weaving, but yarn was not made at that speed; this imbalance gave birth to inventions like the jenny.",
+   "questionType": "statement"
+  },
+  {
+   "id": "socialscience10-ch4-m3",
+   "chapterId": 4,
+   "chapterTitle": "अध्याय 4",
+   "chapterTitleEn": "Chapter 4",
+   "topicId": "socialscience10-4-t1",
+   "subTopicId": "socialscience10-4-t1-s2",
+   "topicCode": "4.1",
+   "layer": 2,
+   "difficulty": "medium",
+   "source": "practice",
+   "year": "Practice",
+   "question": "अभिकथन (A): वाट के भाप इंजन ने कारख़ानों को नदियों से स्वतंत्र किया। कारण (R): भाप शक्ति स्थान-बंधन घटाती है और परिवहन में भी प्रयुक्त हुई।",
+   "questionEn": "Assertion (A): Watt's steam engine freed factories from rivers. Reason (R): Steam power reduces place constraint and was also used in transport.",
+   "options": [
+    "A सही, R गलत",
+    "A गलत, R सही",
+    "A और R दोनों सही हैं तथा R, A की सही व्याख्या है",
+    "A और R दोनों गलत"
+   ],
+   "optionsEn": [
+    "A is true, R is false",
+    "A is false, R is true",
+    "Both A and R are true and R correctly explains A",
+    "Both A and R are false"
+   ],
+   "correctIndex": 2,
+   "explanation": "भाप शक्ति से कारख़ाना जल-स्रोत के बिना भी चल सका, इसलिए कारण अभिकथन की व्याख्या करता है।",
+   "explanationEn": "With steam power factories could run without water sources, so the reason explains the assertion.",
+   "questionType": "assertion-reason"
+  },
+  {
+   "id": "socialscience10-ch4-m4",
+   "chapterId": 4,
+   "chapterTitle": "अध्याय 4",
+   "chapterTitleEn": "Chapter 4",
+   "topicId": "socialscience10-4-t1",
+   "subTopicId": "socialscience10-4-t1-s2",
+   "topicCode": "4.1.2",
+   "layer": 2,
+   "difficulty": "easy",
+   "source": "vvi",
+   "year": "Expected 2027",
+   "question": "स्पिनिंग जेनी (1764) का महत्व क्या है?",
+   "questionEn": "What is the importance of the spinning jenny (1764)?",
+   "options": [
+    "बुनाई मशीन बंद हो गई",
+    "कपास आयात समाप्त हुआ",
+    "कारख़ाने समाप्त हो गए",
+    "एक साथ अनेक धागों की कताई संभव हुई"
+   ],
+   "optionsEn": [
+    "Weaving machine stopped",
+    "Cotton import ended",
+    "Factories ended",
+    "Spinning of many threads at once became possible"
+   ],
+   "correctIndex": 3,
+   "explanation": "हरग्रीव्ज़ की जेनी ने कताई की गति कई गुना बढ़ाई, जिससे सूत-बाधा घटी।",
+   "explanationEn": "Hargreaves' jenny multiplied spinning speed, reducing the yarn bottleneck.",
+   "questionType": "mcq"
+  },
+  {
+   "id": "socialscience10-ch4-m5",
+   "chapterId": 4,
+   "chapterTitle": "अध्याय 4",
+   "chapterTitleEn": "Chapter 4",
+   "topicId": "socialscience10-4-t2",
+   "subTopicId": "socialscience10-4-t2-s3",
+   "topicCode": "4.2",
+   "layer": 2,
+   "difficulty": "ncert",
+   "source": "ncert",
+   "year": "NCERT",
+   "question": "स्रोत: ‘प्रोटोटाइप’ नए आविष्कार का पहला प्रारूप है। यह अवधारणा क्यों महत्वपूर्ण है?",
+   "questionEn": "Source: A 'prototype' is the first model of a new invention. Why is this concept important?",
+   "options": [
+    "पहले प्रारूप का परीक्षण व सुधार नवाचार की प्रक्रिया है",
+    "प्रोटोटाइप केवल सजावट है",
+    "प्रारूप का कोई व्यावहारिक उपयोग नहीं",
+    "आविष्कार बिना परीक्षण के बाज़ार में आता है"
+   ],
+   "optionsEn": [
+    "Testing and improving the first model is the process of innovation",
+    "Prototype is only decoration",
+    "Model has no practical use",
+    "Invention enters market without testing"
+   ],
+   "correctIndex": 0,
+   "explanation": "हर आविष्कार पहले प्रारूप में परखा जाता है; सुधार के बाद ही वह उत्पादन में सफल होता है।",
+   "explanationEn": "Every invention is first tested as a model; only after improvement does it succeed in production.",
+   "questionType": "case-based"
+  },
+  {
+   "id": "socialscience10-ch4-m6",
+   "chapterId": 4,
+   "chapterTitle": "अध्याय 4",
+   "chapterTitleEn": "Chapter 4",
+   "topicId": "socialscience10-4-t1",
+   "subTopicId": "socialscience10-4-t1-s3",
+   "topicCode": "4.1",
+   "layer": 2,
+   "difficulty": "hard",
+   "source": "ncert-exemplar",
+   "year": "Exemplar",
+   "question": "कारख़ाना प्रणाली के बारे में कौन-सा कथन सही नहीं है?",
+   "questionEn": "Which statement about the factory system is NOT correct?",
+   "options": [
+    "उत्पादन एक स्थान पर मशीनों से होता है",
+    "कारख़ाने में श्रमिक को समय की कोई बाध्यता नहीं होती",
+    "समय-तालिका व जुर्माना लागू होता है",
+    "निगरानी व गति बढ़ जाती है"
+   ],
+   "optionsEn": [
+    "Production happens by machines at one place",
+    "In factories workers have no time constraint",
+    "Time-table and fines apply",
+    "Supervision and speed increase"
+   ],
+   "correctIndex": 1,
+   "explanation": "कारख़ाने की पहचान ही समय-अनुशासन है; ‘कोई बाध्यता नहीं’ कथन इसलिए असत्य है।",
+   "explanationEn": "Time-discipline is the very identity of factories; the statement 'no constraint' is therefore false.",
+   "questionType": "statement"
+  },
+  {
+   "id": "socialscience10-ch4-m7",
+   "chapterId": 4,
+   "chapterTitle": "अध्याय 4",
+   "chapterTitleEn": "Chapter 4",
+   "topicId": "socialscience10-4-t1",
+   "subTopicId": "socialscience10-4-t1-s4",
+   "topicCode": "4.1",
+   "layer": 2,
+   "difficulty": "vvi",
+   "source": "practice",
+   "year": "Practice",
+   "question": "भारत में पहली सूती कपड़ा मिल कब और कहाँ स्थापित हुई?",
+   "questionEn": "When and where was India's first cotton cloth mill established?",
+   "options": [
+    "1855, बंगाल",
+    "1907, जमशेदपुर",
+    "1854, मुंबई",
+    "1780, कलकत्ता"
+   ],
+   "optionsEn": [
+    "1855, Bengal",
+    "1907, Jamshedpur",
+    "1854, Bombay",
+    "1780, Calcutta"
+   ],
+   "correctIndex": 2,
+   "explanation": "1854 में मुंबई में पहली सूती मिल स्थापित हुई; 1855 बंगाल जूट मिल का वर्ष है, इसलिए विकल्पों का विभेद आवश्यक है।",
+   "explanationEn": "The first cotton mill was established at Bombay in 1854; 1855 is the year of the Bengal jute mill, so distinguishing the options is necessary.",
+   "questionType": "mcq"
+  },
+  {
+   "id": "socialscience10-ch4-m8",
+   "chapterId": 4,
+   "chapterTitle": "अध्याय 4",
+   "chapterTitleEn": "Chapter 4",
+   "topicId": "socialscience10-4-t1",
+   "subTopicId": "socialscience10-4-t1-s4",
+   "topicCode": "4.1.4",
+   "layer": 2,
+   "difficulty": "vvi",
+   "source": "vvi",
+   "year": "Expected 2027",
+   "question": "‘गोमाश्ता’ और ‘जॉबर’ शब्द किससे संबंधित हैं?",
+   "questionEn": "The words 'gomastha' and 'jobber' are related to what?",
+   "options": [
+    "दोनों ही राजा के मंत्री थे",
+    "दोनों ही कवि थे",
+    "दोनों ही जहाज़ के नाम थे",
+    "क्रमशः कंपनी के निर्यात-एजेंट और मिल-भर्ती के मध्यस्थ"
+   ],
+   "optionsEn": [
+    "Both were ministers of a king",
+    "Both were poets",
+    "Both were names of ships",
+    "Respectively the Company's export agent and the mill-recruitment middleman"
+   ],
+   "correctIndex": 3,
+   "explanation": "गोमाश्ता ईस्ट इंडिया कंपनी के लिए वस्त्र-निर्यात संगठित करता था, जबकि जॉबर मिलों में श्रमिक भर्ती का मध्यस्थ था।",
+   "explanationEn": "The gomastha organised cloth exports for the East India Company, while the jobber was the middleman for mill recruitment.",
+   "questionType": "mcq"
+  },
+  {
+   "id": "socialscience10-ch4-m9",
+   "chapterId": 4,
+   "chapterTitle": "अध्याय 4",
+   "chapterTitleEn": "Chapter 4",
+   "topicId": "socialscience10-4-t2",
+   "subTopicId": "socialscience10-4-t2-s1",
+   "topicCode": "4.2.1",
+   "layer": 2,
+   "difficulty": "vvi",
+   "source": "ncert",
+   "year": "NCERT",
+   "question": "अभिकथन (A): TISCO की स्थापना 1907 में हुई। कारण (R): जमशेदजी टाटा ने भारतीय पूँजी से इस्पात उद्योग शुरू किया।",
+   "questionEn": "Assertion (A): TISCO was founded in 1907. Reason (R): Jamsetji Tata started the steel industry with Indian capital.",
+   "options": [
+    "A और R दोनों सही हैं तथा R, A की सही व्याख्या है",
+    "A सही, R गलत",
+    "A गलत, R सही",
+    "A और R दोनों गलत"
+   ],
+   "optionsEn": [
+    "Both A and R are true and R correctly explains A",
+    "A is true, R is false",
+    "A is false, R is true",
+    "Both A and R are false"
+   ],
+   "correctIndex": 0,
+   "explanation": "1907 स्थापना और 1912 उत्पादन का भेद रखा जाए तो दोनों कथन ठीक हैं और कारण अभिकथन से जुड़ा है।",
+   "explanationEn": "Keeping the distinction of 1907 founding and 1912 production, both statements are correct and the reason is linked to the assertion.",
+   "questionType": "assertion-reason"
+  },
+  {
+   "id": "socialscience10-ch4-m10",
+   "chapterId": 4,
+   "chapterTitle": "अध्याय 4",
+   "chapterTitleEn": "Chapter 4",
+   "topicId": "socialscience10-4-t2",
+   "subTopicId": "socialscience10-4-t2-s4",
+   "topicCode": "4.2",
+   "layer": 2,
+   "difficulty": "medium",
+   "source": "ncert-exemplar",
+   "year": "Exemplar",
+   "question": "औपनिवेशिक अर्थव्यवस्था में भारत की भूमिका मुख्यतः क्या बनी?",
+   "questionEn": "In the colonial economy, what did India's role mainly become?",
+   "options": [
+    "केवल तैयार माल का निर्यातक",
+    "ब्रिटिश उद्योगों के लिए कच्चा माल आपूर्तिकर्ता",
+    "विश्व का सबसे बड़ा जहाज़-निर्माता",
+    "केवल स्वर्ण निर्यातक"
+   ],
+   "optionsEn": [
+    "Only exporter of finished goods",
+    "Supplier of raw materials for British industries",
+    "World's largest shipbuilder",
+    "Only gold exporter"
+   ],
+   "correctIndex": 1,
+   "explanation": "भारत से कपास-जूट-नील जैसे कच्चे माल का निर्यात और तैयार माल का आयात औपनिवेशिक चक्र था।",
+   "explanationEn": "Export of raw materials like cotton-jute-indigo from India and import of finished goods was the colonial cycle.",
+   "questionType": "mcq"
+  },
+  {
+   "id": "socialscience10-ch4-m11",
+   "chapterId": 4,
+   "chapterTitle": "अध्याय 4",
+   "chapterTitleEn": "Chapter 4",
+   "topicId": "socialscience10-4-t2",
+   "subTopicId": "socialscience10-4-t2-s2",
+   "topicCode": "4.2.2",
+   "layer": 2,
+   "difficulty": "medium",
+   "source": "practice",
+   "year": "Practice",
+   "question": "प्रथम विश्व युद्ध से भारतीय उद्योगों को लाभ कैसे मिला?",
+   "questionEn": "How did Indian industries benefit from the First World War?",
+   "options": [
+    "ब्रिटेन ने सभी कारख़ाने बंद कर दिए",
+    "भारत में कृषि समाप्त हो गई",
+    "आयात घटने से स्थानीय माल के लिए बाज़ार खुला",
+    "मज़दूरों के वेतन दोगुने हो गए"
+   ],
+   "optionsEn": [
+    "Britain closed all factories",
+    "Agriculture ended in India",
+    "Market opened for local goods as imports fell",
+    "Workers' wages doubled"
+   ],
+   "correctIndex": 2,
+   "explanation": "युद्ध-काल में आयात बाधित हुआ, इसलिए भारतीय मिलों को अवसर मिला; परंतु संरचनात्मक शोषण बना रहा।",
+   "explanationEn": "In war-time imports were disrupted, so Indian mills got opportunity; but structural exploitation remained.",
+   "questionType": "mcq"
+  },
+  {
+   "id": "socialscience10-ch4-m12",
+   "chapterId": 4,
+   "chapterTitle": "अध्याय 4",
+   "chapterTitleEn": "Chapter 4",
+   "topicId": "socialscience10-4-t2",
+   "subTopicId": "socialscience10-4-t2-s2",
+   "topicCode": "4.2.2",
+   "layer": 2,
+   "difficulty": "medium",
+   "source": "vvi",
+   "year": "Expected 2027",
+   "question": "केस: एक श्रमिक को कारख़ाने में काम मिला, परंतु लंबे घंटे व जुर्मानों का सामना करना पड़ा। निष्कर्ष क्या है?",
+   "questionEn": "Case: A worker got factory work, but faced long hours and fines. What is the conclusion?",
+   "options": [
+    "कारख़ाना केवल लाभ ही देता है",
+    "कारख़ाना केवल हानि ही देता है",
+    "श्रमिकों को कोई प्रभाव नहीं पड़ा",
+    "कारख़ाना रोज़गार का अवसर भी है और शोषण का नया रूप भी"
+   ],
+   "optionsEn": [
+    "Factory gives only benefit",
+    "Factory gives only loss",
+    "Workers were not affected at all",
+    "Factory is both employment opportunity and a new form of exploitation"
+   ],
+   "correctIndex": 3,
+   "explanation": "संतुलन ही सही मूल्यांकन है—रोज़गार मिला, परंतु शर्तें कठोर रहीं।",
+   "explanationEn": "Balance is the correct evaluation—employment was gained, but conditions remained harsh.",
+   "questionType": "case-based"
+  },
+  {
+   "id": "socialscience10-ch4-m13",
+   "chapterId": 4,
+   "chapterTitle": "अध्याय 4",
+   "chapterTitleEn": "Chapter 4",
+   "topicId": "socialscience10-4-t2",
+   "subTopicId": "socialscience10-4-t2-s3",
+   "topicCode": "4.2.3",
+   "layer": 2,
+   "difficulty": "ncert",
+   "source": "ncert",
+   "year": "NCERT",
+   "question": "1771 की क्रॉमफोर्ड मिल किसके लिए प्रसिद्ध है?",
+   "questionEn": "Cromford mill of 1771 is famous for what?",
+   "options": [
+    "जल-शक्ति से चलने वाले कारख़ाने का प्रारूप",
+    "पहला रेलवे स्टेशन",
+    "पहली सूती मिल भारत में",
+    "भाप जहाज़ का पहला प्रयोग"
+   ],
+   "optionsEn": [
+    "Model of a water-powered factory",
+    "First railway station",
+    "First cotton mill in India",
+    "First use of steamship"
+   ],
+   "correctIndex": 0,
+   "explanation": "रिचर्ड आर्कराइट की मिल ने जल-शक्ति कारख़ाने का प्रारूप प्रस्तुत किया, जो बाद की प्रणाली का आधार बना।",
+   "explanationEn": "Richard Arkwright's mill presented the model of a water-powered factory, which became the basis of the later system.",
+   "questionType": "mcq"
+  },
+  {
+   "id": "socialscience10-ch4-m14",
+   "chapterId": 4,
+   "chapterTitle": "अध्याय 4",
+   "chapterTitleEn": "Chapter 4",
+   "topicId": "socialscience10-4-t2",
+   "subTopicId": "socialscience10-4-t2-s2",
+   "topicCode": "4.2",
+   "layer": 2,
+   "difficulty": "ncert",
+   "source": "ncert-exemplar",
+   "year": "Exemplar",
+   "question": "बंगाल में जूट उद्योग का विकास क्यों हुआ?",
+   "questionEn": "Why did the jute industry develop in Bengal?",
+   "options": [
+    "केवल स्थानीय माँग से",
+    "रेशे की निर्यात-माँग के कारण",
+    "कपास उपलब्ध न होने से",
+    "रेलवे बंद होने से"
+   ],
+   "optionsEn": [
+    "Only from local demand",
+    "Due to export demand for fibre",
+    "Because cotton was unavailable",
+    "Because railways closed"
+   ],
+   "correctIndex": 1,
+   "explanation": "1855 में बंगाल में पहली जूट मिल स्थापित हुई क्योंकि बोरा-बस्ता रेशे की अंतर्राष्ट्रीय माँग बढ़ी थी।",
+   "explanationEn": "The first jute mill was established in Bengal in 1855 because international demand for sack fibre had grown.",
+   "questionType": "mcq"
+  },
+  {
+   "id": "socialscience10-ch4-m15",
+   "chapterId": 4,
+   "chapterTitle": "अध्याय 4",
+   "chapterTitleEn": "Chapter 4",
+   "topicId": "socialscience10-4-t2",
+   "subTopicId": "socialscience10-4-t2-s4",
+   "topicCode": "4.2.4",
+   "layer": 2,
+   "difficulty": "hard",
+   "source": "practice",
+   "year": "Practice",
+   "question": "निम्न में से कौन-सा युग्म सही नहीं है?",
+   "questionEn": "Which of the following pairs is NOT correct?",
+   "options": [
+    "उड़न-तर्की — 1733 — जॉन के",
+    "स्पिनिंग जेनी — 1764 — हरग्रीव्ज़",
+    "स्पिनिंग जेनी — 1733 — जॉन के",
+    "TISCO — 1907 — जमशेदजी टाटा"
+   ],
+   "optionsEn": [
+    "Flying shuttle — 1733 — John Kay",
+    "Spinning jenny — 1764 — Hargreaves",
+    "Spinning jenny — 1733 — John Kay",
+    "TISCO — 1907 — Jamsetji Tata"
+   ],
+   "correctIndex": 2,
+   "explanation": "1733 जॉन के की उड़न-तर्की का वर्ष है, जेनी का नहीं (1764); इसलिए यही युग्म गलत है।",
+   "explanationEn": "1733 is the year of Kay's flying shuttle, not the jenny (1764); hence this pair is wrong.",
+   "questionType": "statement"
+  },
+  {
+   "id": "socialscience10-ch4-m16",
+   "chapterId": 4,
+   "chapterTitle": "अध्याय 4",
+   "chapterTitleEn": "Chapter 4",
+   "topicId": "socialscience10-4-t1",
+   "subTopicId": "socialscience10-4-t1-s3",
+   "topicCode": "4.1",
+   "layer": 2,
+   "difficulty": "easy",
+   "source": "vvi",
+   "year": "Expected 2027",
+   "question": "कारख़ाना प्रणाली को घरेलू उत्पादन से अलग करने वाला मुख्य तत्व क्या है?",
+   "questionEn": "What is the main element distinguishing factory system from household production?",
+   "options": [
+    "केवल कारीगर का कौशल",
+    "केवल कृषि-मानसून पर निर्भरता",
+    "केवल वस्तु-विनिमय",
+    "एक स्थान पर मशीनों से सामूहिक उत्पादन और समय-अनुशासन"
+   ],
+   "optionsEn": [
+    "Only artisan's skill",
+    "Only dependence on monsoon",
+    "Only barter",
+    "Collective production by machines at one place and time-discipline"
+   ],
+   "correctIndex": 3,
+   "explanation": "कारख़ाने की पहचान केंद्रीकृत मशीन-उत्पादन, निगरानी और समय-बद्धता है; घरेलू उत्पादन इससे भिन्न था।",
+   "explanationEn": "The identity of factories is centralised machine production, supervision and time-binding; household production differed from this.",
+   "questionType": "mcq"
+  }
+ ],
+ "shortQuestions": [
+  {
+   "id": "socialscience10-ch4-s1",
+   "year": "NCERT",
+   "marks": 2,
+   "question": "प्रोटो-औद्योगीकरण और कारख़ाना प्रणाली में दो अंतर लिखिए।",
+   "questionEn": "Write two differences between proto-industrialisation and factory system.",
+   "answerPoints": [
+    "प्रोटो में उत्पादन घर में, कारख़ाने में एक स्थान पर",
+    "प्रोटो में हाथ के औज़ार, कारख़ाने में मशीनें",
+    "प्रोटो में निगरानी कम, कारख़ाने में समय-अनुशासन",
+    "प्रोटो व्यापारी-नियंत्रित, कारख़ाना प्रबंध-नियंत्रित था"
+   ],
+   "answerPointsEn": [
+    "In proto, production at home; in factory, at one place",
+    "In proto, hand tools; in factory, machines",
+    "In proto, low supervision; in factory, time-discipline",
+    "Proto was merchant-controlled, factory was management-controlled"
+   ],
+   "topicId": "socialscience10-4-t1",
+   "topicCode": "4.1",
+   "subTopicId": "socialscience10-4-t1-s3"
+  },
+  {
+   "id": "socialscience10-ch4-s2",
+   "year": "Exemplar",
+   "marks": 2,
+   "question": "उड़न-तर्की और स्पिनिंग जेनी के आविष्कार-वर्ष लिखिए और इनका प्रभाव बताइए।",
+   "questionEn": "Write invention years of flying shuttle and spinning jenny and state their effects.",
+   "answerPoints": [
+    "1733 जॉन के की उड़न-तर्की ने बुनाई तेज़ की",
+    "1764 हरग्रीव्ज़ की जेनी ने कताई तेज़ की",
+    "बुनाई बढ़ने से सूत-माँग बढ़ी, जेनी ने बाधा घटाई",
+    "दोनों ने मशीन-उत्पादन की ओर बढ़ाया"
+   ],
+   "answerPointsEn": [
+    "1733 Kay's flying shuttle speeded weaving",
+    "1764 Hargreaves' jenny speeded spinning",
+    "Weaving growth raised yarn demand, jenny reduced bottleneck",
+    "Both advanced towards machine production"
+   ]
+  },
+  {
+   "id": "socialscience10-ch4-s3",
+   "year": "Practice",
+   "marks": 2,
+   "question": "वाट के भाप इंजन का महत्व लिखिए।",
+   "questionEn": "Write the importance of Watt's steam engine.",
+   "answerPoints": [
+    "कारख़ानों को जल-स्रोत से स्वतंत्रता मिली",
+    "खानों व परिवहन में क्रांति आई",
+    "रेलवे व जहाज़ों को गति मिली",
+    "स्थान की बाधा घटकर उत्पादन फैला"
+   ],
+   "answerPointsEn": [
+    "Factories became free from water sources",
+    "Revolution came in mines and transport",
+    "Railways and ships gained speed",
+    "Production spread as place constraint fell"
+   ],
+   "topicId": "socialscience10-4-t1",
+   "topicCode": "4.1",
+   "subTopicId": "socialscience10-4-t1-s2"
+  },
+  {
+   "id": "socialscience10-ch4-s4",
+   "year": "Expected 2027",
+   "marks": 2,
+   "question": "भारत में पहली सूती व पहली जूट मिल के वर्ष-स्थान लिखिए।",
+   "questionEn": "Write years and places of India's first cotton and first jute mills.",
+   "answerPoints": [
+    "1854 मुंबई में पहली सूती मिल",
+    "1855 बंगाल में पहली जूट मिल",
+    "मुंबई-अहमदाबाद सूती केंद्र बने",
+    "बंगाल जूट-रेशे निर्यात से प्रसिद्ध हुआ"
+   ],
+   "answerPointsEn": [
+    "1854 first cotton mill at Bombay",
+    "1855 first jute mill in Bengal",
+    "Bombay-Ahmedabad became cotton centres",
+    "Bengal became famous for jute-fibre export"
+   ],
+   "topicId": "socialscience10-4-t1",
+   "topicCode": "4.1",
+   "subTopicId": "socialscience10-4-t1-s4"
+  },
+  {
+   "id": "socialscience10-ch4-s5",
+   "year": "NCERT",
+   "marks": 2,
+   "question": "TISCO के संबंध में स्थापना व उत्पादन वर्ष लिखिए।",
+   "questionEn": "Write founding and production years regarding TISCO.",
+   "answerPoints": [
+    "1907 में जमशेदजी टाटा ने स्थापना की",
+    "1912 में इस्पात उत्पादन आरंभ हुआ",
+    "यह भारतीय पूँजी की पहल का प्रतीक है",
+    "औपनिवेशिक सीमा के भीतर भारतीय उद्यमिता दिखी"
+   ],
+   "answerPointsEn": [
+    "Founded by Jamsetji Tata in 1907",
+    "Steel production began in 1912",
+    "Symbol of Indian capital initiative",
+    "Indian entrepreneurship showed within colonial limits"
+   ]
+  },
+  {
+   "id": "socialscience10-ch4-s6",
+   "year": "Exemplar",
+   "marks": 2,
+   "question": "‘जॉबर’ कौन था? भारतीय मिलों में उसकी भूमिका लिखिए।",
+   "questionEn": "Who was the 'jobber'? Write his role in Indian mills.",
+   "answerPoints": [
+    "मिलों में श्रमिक भर्ती करने वाला मध्यस्थ",
+    "वेतन व कार्य-आवंटन पर प्रभाव रखता था",
+    "गाँवों से श्रमिक लाने का माध्यम था",
+    "यह भारतीय कारख़ाना-प्रणाली की विशेषता थी"
+   ],
+   "answerPointsEn": [
+    "Middleman recruiting workers in mills",
+    "Influenced wages and work allocation",
+    "Channel for bringing workers from villages",
+    "This was a feature of the Indian factory system"
+   ]
+  },
+  {
+   "id": "social10-ch04-s7",
+   "year": "NCERT Exemplar",
+   "marks": 2,
+   "question": "Short question 7",
+   "questionEn": "Short question 7 explanation",
+   "answerPoints": [
+    "Answer point 7",
+    "Answer point 8"
+   ],
+   "topicId": "social10-1-t1",
+   "topicCode": "1.1",
+   "subTopicId": "social10-1-t1-s1"
+  },
+  {
+   "id": "social10-ch04-s8",
+   "year": "NCERT Exemplar",
+   "marks": 2,
+   "question": "Short question 8",
+   "questionEn": "Short question 8 explanation",
+   "answerPoints": [
+    "Answer point 8",
+    "Answer point 9"
+   ],
+   "topicId": "social10-1-t1",
+   "topicCode": "1.1",
+   "subTopicId": "social10-1-t1-s1"
+  }
+ ],
+ "longQuestions": [
+  {
+   "id": "socialscience10-ch4-l1",
+   "year": "NCERT",
+   "marks": 5,
+   "question": "प्रोटो-औद्योगीकरण से कारख़ाना प्रणाली तक के परिवर्तन का वर्णन कीजिए।",
+   "questionEn": "Describe the change from proto-industrialisation to the factory system.",
+   "answerPoints": [
+    "प्रोटो में व्यापारी कच्चा माल देकर घरों में उत्पादन कराता था",
+    "हाथ-कताई की गति माँग से पीछे रह गई",
+    "1733 उड़न-तर्की व 1764 जेनी ने गति बढ़ाई",
+    "वाट के भाप इंजन ने शक्ति का नया स्रोत दिया",
+    "कारख़ाने में मशीन, निगरानी व समय-अनुशासन आया",
+    "श्रमिक स्वतंत्रता घटी, उत्पादन पैमाना बढ़ा",
+    "ब्रिटेन का सूती उद्योग इसका प्रमुख उदाहरण है"
+   ],
+   "answerPointsEn": [
+    "In proto, merchants got production done at homes on their raw material",
+    "Hand-spinning speed lagged behind demand",
+    "1733 flying shuttle and 1764 jenny raised speed",
+    "Watt's steam engine gave a new source of power",
+    "Machines, supervision and time-discipline came in factories",
+    "Worker freedom fell, production scale rose",
+    "Britain's cotton industry is its major example"
+   ],
+   "topicId": "socialscience10-4-t1",
+   "topicCode": "4.1",
+   "subTopicId": "socialscience10-4-t1-s3"
+  },
+  {
+   "id": "socialscience10-ch4-l2",
+   "year": "Exemplar",
+   "marks": 5,
+   "question": "भारत में औद्योगीकरण के विकास और औपनिवेशिक बाधाओं का वर्णन कीजिए।",
+   "questionEn": "Describe the growth of industrialisation in India and colonial constraints.",
+   "answerPoints": [
+    "ईस्ट इंडिया कंपनी ने गोमाश्ता-मुन्शी से निर्यात संगठित किया",
+    "1854 मुंबई सूती मिल, 1855 बंगाल जूट मिल स्थापित हुईं",
+    "भारत कच्चा माल देता, तैयार माल आयात करता था",
+    "कारीगरों पर ब्रिटिश कारख़ाना-माल का दबाव बढ़ा",
+    "1907 TISCO स्थापित, 1912 उत्पादन शुरू हुआ",
+    "प्रथम विश्व युद्ध में आयात घटने से बाज़ार मिला",
+    "शोषण बना रहा, परंतु भारतीय पहल भी स्पष्ट हुई"
+   ],
+   "answerPointsEn": [
+    "East India Company organised exports through gomasthas-munshis",
+    "1854 Bombay cotton mill, 1855 Bengal jute mill were established",
+    "India supplied raw material and imported finished goods",
+    "Pressure of British factory goods on artisans increased",
+    "1907 TISCO founded, 1912 production began",
+    "Market came in First World War as imports fell",
+    "Exploitation remained, but Indian initiative also became clear"
+   ],
+   "topicId": "socialscience10-4-t2",
+   "topicCode": "4.2",
+   "subTopicId": "socialscience10-4-t2-s4"
+  },
+  {
+   "id": "socialscience10-ch4-l3",
+   "year": "Practice",
+   "marks": 5,
+   "question": "कारख़ाना प्रणाली के श्रमिकों पर पड़ने वाले प्रभावों की समीक्षा कीजिए।",
+   "questionEn": "Examine the effects of the factory system on workers.",
+   "answerPoints": [
+    "रोज़गार का नया अवसर मिला",
+    "लंबे घंटे, जुर्माना व समय-अनुशासन लागू हुए",
+    "बच्चे-महिलाएँ कम वेतन पर काम करते थे",
+    "नगरीय बस्तियों में आवास-स्वास्थ्य खराब रहे",
+    "भारत में ‘जॉबर’ भर्ती-प्रणाली से मध्यस्थ प्रभाव बढ़ा",
+    "श्रमिक-संगठन व अधिकारों की माँग बाद में उठी",
+    "निष्कर्ष: अवसर व शोषण दोनों पक्ष लिखना आवश्यक है"
+   ],
+   "answerPointsEn": [
+    "New employment opportunity was gained",
+    "Long hours, fines and time-discipline applied",
+    "Children and women worked for low wages",
+    "Housing-health remained poor in urban settlements",
+    "Middleman influence rose through 'jobber' recruitment in India",
+    "Demands for worker organisation and rights rose later",
+    "Conclusion: writing both opportunity and exploitation is necessary"
+   ],
+   "topicId": "socialscience10-4-t1",
+   "topicCode": "4.1",
+   "subTopicId": "socialscience10-4-t1-s3"
+  },
+  {
+   "id": "socialscience10-ch4-l4",
+   "year": "Expected 2027",
+   "marks": 5,
+   "question": "प्रमुख आविष्कारों ने उत्पादन को कैसे बदला? वर्ष सहित वर्णन कीजिए।",
+   "questionEn": "How did major inventions change production? Describe with years.",
+   "answerPoints": [
+    "1733 उड़न-तर्की: बुनाई गति बढ़ी",
+    "1764 स्पिनिंग जेनी: कताई गति बढ़ी",
+    "1771 क्रॉमफोर्ड मिल: जल-शक्ति कारख़ाना-प्रारूप",
+    "वाट भाप इंजन: कारख़ाने व परिवहन में क्रांति",
+    "पावरलूम ने बुनाई को मशीन-आधार दिया",
+    "प्रोटोटाइप परीक्षण नवाचार की प्रक्रिया बना",
+    "आविष्कारों की शृंखला ने घरेलू से कारख़ाना उत्पादन बदला"
+   ],
+   "answerPointsEn": [
+    "1733 flying shuttle: weaving speed rose",
+    "1764 spinning jenny: spinning speed rose",
+    "1771 Cromford mill: water-powered factory model",
+    "Watt steam engine: revolution in factories and transport",
+    "Power loom gave machine basis to weaving",
+    "Prototype testing became the process of innovation",
+    "Chain of inventions changed household to factory production"
+   ]
+  },
+  {
+   "id": "social10-ch1-l5",
+   "year": "NCERT Exemplar",
+   "marks": 5,
+   "question": "Long question 5",
+   "questionEn": "Long question 5 explanation",
+   "answerPoints": [
+    "Essay point 5",
+    "Essay point 6",
+    "Essay point 7"
+   ],
+   "topicId": "social10-1-t1",
+   "topicCode": "1.1",
+   "subTopicId": "social10-1-t1-s2"
+  }
+ ],
+ "fullNotesHtml": "<h2>औद्योगीकरण का युग</h2><p>इस अध्याय में ब्रिटेन में औद्योगिक क्रांति और भारत में औद्योगीकरण के प्रभाव का वर्णन है। मशीनों का विकास, कारख़ानों का उदय और श्रमिकों की स्थिति बताई गई है।</p><p>औद्योगीकरण की कहानी मशीनों के आविष्कार से शुरू नहीं होती; वह घरेलू उत्पादन से कारख़ाना प्रणाली की ओर बदलाव है। व्यापारी कच्चा माल देकर घरों में उत्पादन कराते थे—इसे प्रोटो-औद्योगीकरण कहते हैं। फिर उड़न-तर्की, स्पिनिंग जेनी और भाप इंजन ने उत्पादन की गति और पैमाना बदल दिया, जबकि कारख़ानों ने श्रमिकों के जीवन को नया रूप दिया। भारत में यह प्रक्रिया औपनिवेशिक शासन के साथ जुड़ी, इसलिए यहाँ उद्योग भी बढ़े और कारीगर भी प्रभावित हुए।</p><p>इस अध्याय को तीन दृष्टियों से पढ़ें: तकनीक (आविष्कार कैसे उत्पादन बढ़ाते हैं), संगठन (घर से कारख़ाने तक श्रम कैसे बदलता है) और औपनिवेशिक प्रभाव (भारत में उद्योग किसके लिए विकसित हुआ)। टाटा आयरन एंड स्टील कंपनी (1907, उत्पादन 1912) भारतीय पहल का प्रतीक है, जबकि मुंबई-अहमदाबाद की सूती मिलें और बंगाल की जूट मिलें औपनिवेशिक बाज़ार से जुड़ी हैं। दोनों पक्षों को साथ लिखना ही पूर्ण उत्तर है।</p><h3>केंद्रीय प्रश्न और अध्याय-मानचित्र</h3><p>क</p><p>्</p><p>र</p><p>म</p><p> </p><p>य</p><p>ा</p><p>द</p><p> </p><p>र</p><p>ख</p><p>े</p><p>ं</p><p>:</p><p> </p><p>प</p><p>्</p><p>र</p><p>ो</p><p>ट</p><p>ो</p><p>-</p><p>औ</p><p>द</p><p>्</p><p>य</p><p>ो</p><p>ग</p><p>ी</p><p>क</p><p>र</p><p>ण</p><p> </p><p>(</p><p>घ</p><p>र</p><p>े</p><p>ल</p><p>ू</p><p> </p><p>उ</p><p>त</p><p>्</p><p>प</p><p>ा</p><p>द</p><p>न</p><p>)</p><p> </p><p>→</p><p> </p><p>आ</p><p>व</p><p>ि</p><p>ष</p><p>्</p><p>क</p><p>ा</p><p>र</p><p> </p><p>(</p><p>1</p><p>7</p><p>3</p><p>3</p><p>,</p><p> </p><p>1</p><p>7</p><p>6</p><p>4</p><p>,</p><p> </p><p>भ</p><p>ा</p><p>प</p><p> </p><p>इ</p><p>ं</p><p>ज</p><p>न</p><p>)</p><p> </p><p>→</p><p> </p><p>क</p><p>ा</p><p>र</p><p>ख</p><p>़</p><p>ा</p><p>न</p><p>ा</p><p> </p><p>प</p><p>्</p><p>र</p><p>ण</p><p>ा</p><p>ल</p><p>ी</p><p> </p><p>→</p><p> </p><p>भ</p><p>ा</p><p>र</p><p>त</p><p> </p><p>म</p><p>े</p><p>ं</p><p> </p><p>म</p><p>ि</p><p>ल</p><p>े</p><p>ं</p><p> </p><p>(</p><p>1</p><p>8</p><p>5</p><p>4</p><p> </p><p>म</p><p>ु</p><p>ं</p><p>ब</p><p>ई</p><p>,</p><p> </p><p>1</p><p>8</p><p>5</p><p>5</p><p> </p><p>ब</p><p>ं</p><p>ग</p><p>ा</p><p>ल</p><p> </p><p>ज</p><p>ू</p><p>ट</p><p>,</p><p> </p><p>1</p><p>9</p><p>0</p><p>7</p><p> </p><p>T</p><p>I</p><p>S</p><p>C</p><p>O</p><p>)</p><p>।</p><ul><li>प्रोटो-औद्योगीकरण बनाम कारख़ाना प्रणाली</li><li>आविष्कार: 1733 उड़न-तर्की, 1764 जेनी, वाट भाप इंजन</li><li>श्रमिक वर्ग और कारख़ाना जीवन—अवसर व शोषण</li><li>भारत: 1854 मुंबई सूती, 1855 बंगाल जूट मिल</li><li>TISCO (1907/1912) और औपनिवेशिक अर्थव्यवस्था</li></ul><h3>1. औद्योगीकरण का युग — मुख्य अवधारणाएँ</h3><ul><li>औद्योगिक क्रांति: 18वीं शताब्दी में ब्रिटेन से शुरू हुई मशीनों द्वारा बड़े पैमाने पर उत्पादन की क्रांति।</li><li>भाप का इंजन: जेम्स वाट द्वारा सुधारा गया इंजन जिसने कारख़ानों और परिवहन में क्रांति लाई।</li><li>कारख़ाना प्रणाली: घरेलू उत्पादन के स्थान पर कारख़ानों में मशीनों से उत्पादन की व्यवस्था।</li><li>भारत में सूती वस्त्र उद्योग: मुंबई और अहमदाबाद के कारख़ानों से भारत का वस्त्र उत्पादन बढ़ा किंतु पारंपरिक कारीगर प्रभावित हुए।</li></ul><h3>2. औद्योगीकरण का युग — प्रमुख तथ्य</h3><ul><li>श्रमिक वर्ग: कारख़ानों में काम करने वाले मज़दूरों का वर्ग जिनके कार्य घंटे लंबे थे।</li><li>जूट उद्योग: बंगाल में जूट के कारख़ानों का विकास रेशे की निर्यात माँग के कारण हुआ।</li><li>प्रोटोटाइप: नए आविष्कार का पहला प्रारूप जिसका परीक्षण कर सुधार किया जाता है।</li><li>औपनिवेशिक अर्थव्यवस्था: भारत की अर्थव्यवस्था को ब्रिटिश उद्योगों के लिए कच्चा माल आपूर्ति करने में बदलना।</li></ul><h3>3. औद्योगिकरण के चरण एवं भारत पर प्रभाव</h3><ul><li>प्रोटो-औद्योगिकीकरण: व्यापारी के कच्चे माल पर घरों में उत्पादन; 18वीं शताब्दी में यही कारख़ाना व्यवस्था में बदला।</li><li>1733 उड़न-तर्की, 1764 स्पिनिंग जेनी, 1771 क्रॉमफोर्ड मिल, वाट का भाप इंजन और पावरलूम ने उत्पादन तेज़ किया।</li><li>भारत में ईस्ट इंडिया कंपनी ने गोमाश्ता और मुन्शी नियुक्त करके सूती वस्त्र का निर्यात संगठित किया।</li><li>1854 में मुंबई में पहली सूती मिल और 1855 में बंगाल में पहली जूट मिल स्थापित हुई।</li><li>जमशेदजी टाटा ने 1907 में TISCO की स्थापना की; 1912 में उत्पादन शुरू हुआ।</li><li>प्रथम विश्व युद्ध से भारतीय उद्योगों को बाज़ार मिला, परंतु औपनिवेशिक शोषण और श्रमिकों की दुर्दशा जारी रही।</li></ul><h3>प्रोटो-औद्योगीकरण से कारख़ाना प्रणाली तक</h3><p>औद्योगिक क्रांति से पहले भी उत्पादन बाज़ार के लिए होता था, परंतु वह घरों में होता था। व्यापारी कारीगरों को कच्चा माल जैसे ऊन या कपास देकर तैयार माल लेते थे; कारीगर के पास औज़ार और कौशल था, व्यापारी के पास पूँजी और बाज़ार। 18वीं शताब्दी में माँग बढ़ने पर यह व्यवस्था अपर्याप्त लगी, क्योंकि हाथ से कताई-बुनाई की गति बाज़ार की गति से पीछे रह गई।</p><p>कारख़ाना प्रणाली में उत्पादन एक ही छत के नीचे मशीनों से होने लगा। इससे निगरानी, गति और पैमाना बढ़ा, परंतु श्रमिक की स्वतंत्रता घटी: समय-तालिका, जुर्माना और लंबे कार्य-घंटे लागू हुए। ब्रिटेन में कपास-उद्योग इसका पहला बड़ा उदाहरण है, जहाँ आयातित कच्चे कपास से बड़े पैमाने पर कपड़ा बनने लगा।</p><ul><li>प्रोटो-औद्योगीकरण: व्यापारी का कच्चा माल, घर में उत्पादन।</li><li>कारख़ाना प्रणाली: एक स्थान पर मशीन-उत्पादन, निगरानी व गति।</li><li>हाथ-कताई की गति माँग से पीछे रहने पर मशीनों की आवश्यकता बढ़ी।</li><li>कारख़ाने ने उत्पादन बढ़ाया, परंतु श्रमिक-स्वतंत्रता घटाई।</li><li>ब्रिटेन का सूती उद्योग कारख़ाना प्रणाली का अग्रणी उदाहरण है।</li></ul><p>‘प्रोटो’ का अर्थ प्रारंभिक है—लिखें कि यह घरेलू उत्पादन था, कारख़ाना नहीं; यही विभेदक प्रश्न का केंद्र है।</p><h3>प्रमुख आविष्कार और भाप शक्ति</h3><p>1733 में जॉन के का उड़न-तर्की (flying shuttle) बुनकरों की गति बढ़ाने वाला पहला कदम था, परंतु इससे सूत की माँग बढ़ी और कताई बाधा बनी। 1764 में जेम्स हरग्रीव्ज़ की स्पिनिंग जेनी ने एक साथ कई धागे कातना संभव किया, और बाद में क्रॉम्पटन की म्यूल व कार्टराइट के पावरलूम ने कताई-बुनाई दोनों तेज़ की। 1771 में रिचर्ड आर्कराइट की क्रॉमफोर्ड मिल में जल-शक्ति से चलने वाले कारख़ाने का प्रारूप दिखा।</p><p>जेम्स वाट ने भाप इंजन में सुधार करके उसे कारख़ानों, खानों और परिवहन के लिए व्यावहारिक बनाया। भाप शक्ति ने स्थान की बाधा घटाई—कारख़ाना अब नदी के किनारे तक सीमित नहीं रहा—और रेलवे-जहाज़ों को भी गति दी। हर आविष्कार पहले प्रोटोटाइप (प्रारूप) के रूप में परखा जाता था और सुधार के बाद बाज़ार में आता था; यह प्रक्रिया आज भी नवाचार का मूल है।</p><ul><li>1733 उड़न-तर्की: बुनाई गति बढ़ी, सूत माँग बढ़ी।</li><li>1764 स्पिनिंग जेनी: एक साथ अनेक धागों की कताई।</li><li>1771 क्रॉमफोर्ड मिल: जल-शक्ति कारख़ाने का प्रारूप।</li><li>वाट का भाप इंजन: कारख़ाने, खान व परिवहन में क्रांति।</li><li>प्रोटोटाइप: पहले प्रारूप का परीक्षण व सुधार।</li></ul><p>वर्ष-क्रम याद रखें: 1733, 1764, 1771—और भाप इंजन को वाट से जोड़ें, न्यूकोमेन से नहीं।</p><h3>श्रमिक वर्ग और कारख़ाना जीवन</h3><p>कारख़ाना प्रणाली के साथ श्रमिक वर्ग का नया अनुभव जुड़ा: निश्चित समय पर उपस्थिति, घंटों का काम, जुर्माने और नगरीय मजदूर-बस्तियों की भीड़। ब्रिटेन में बच्चे और महिलाएँ भी कम वेतन पर लंबे घंटों काम करते थे; आवास और स्वास्थ्य की स्थिति खराब रहती थी। श्रमिकों के लिए कारख़ाना रोज़गार का अवसर भी था और शोषण का नया रूप भी—दोनों पक्ष उत्तर में लिखें।</p><p>भारत में भी मिल-मज़दूरों की स्थिति इसी द्वैधता को दिखाती है। मुंबई की सूती मिलों में काम मिला, परंतु कार्य-घंटे लंबे थे और ‘जॉबर’ (मध्यस्थ ठेकेदार) भर्ती में वेतन व अनुशासन पर प्रभाव डालता था। विज्ञापनों और लेबल वाली वस्तुओं ने उपभोक्ता संस्कृति भी बनाई—कारख़ाने केवल उत्पादन नहीं, बाज़ार-संस्कृति भी बनाते थे।</p><ul><li>लंबे कार्य-घंटे, जुर्माना व समय-अनुशासन कारख़ाना जीवन की पहचान।</li><li>बच्चे-महिलाएँ कम वेतन पर काम करते थे; स्वास्थ्य-आवास खराब रहे।</li><li>भारत में ‘जॉबर’ भर्ती-प्रणाली का महत्वपूर्णname था।</li><li>कारख़ाना अवसर व शोषण दोनों का स्थल है—संतुलन लिखें।</li><li>विज्ञापन-लेबल ने उपभोक्ता संस्कृति का प्रसार किया।</li></ul><p>‘जॉबर’ शब्द को परिभाषा के साथ लिखें—भर्ती करने वाला मध्यस्थ—क्योंकि यही भारत-विशेष बिंदु है।</p><h3>भारत में औद्योगीकरण: मिलें, जूट और TISCO</h3><p>ईस्ट इंडिया कंपनी ने गोमाश्ता और मुन्शी नियुक्त करके भारतीय सूती वस्त्रों का निर्यात संगठित किया, परंतु कंपनी के बाद ब्रिटिश कारख़ाना-माल के आयात से भारतीय बुनकरों को प्रतिस्पर्धा झेलनी पड़ी। फिर भी भारत में आधुनिक उद्योग की शुरुआत हुई: 1854 में मुंबई में पहली सूती कपड़ा मिल और 1855 में बंगाल में पहली जूट मिल स्थापित हुई। मुंबई-अहमदाबाद सूती केंद्र बने, जबकि बंगाल जूट के लिए प्रसिद्ध हुआ क्योंकि रेशे की निर्यात-माँग बढ़ी।</p><p>जमशेदजी टाटा ने 1907 में टाटा आयरन एंड स्टील कंपनी (TISCO) की स्थापना की और 1912 में उत्पादन आरंभ हुआ; यह भारतीय पूँजी और तकनीक की पहल का प्रतीक है। प्रथम विश्व युद्ध में भारतीय उद्योगों को बाज़ार मिला क्योंकि आयात घटा, परंतु औपनिवेशिक नीतियाँ और श्रमिकों की दुर्दशा बनी रही। इसलिए भारत का औद्योगीकरण एक ही कथा नहीं है—यह औपनिवेशिक संरचना के भीतर भारतीय पहल की कथा भी है।</p><ul><li>1854 मुंबई सूती मिल; 1855 बंगाल जूट मिल—भारत में आधुनिक मिलों की शुरुआत।</li><li>गोमाश्ता-मुन्शी प्रणाली: कंपनी का निर्यात-संगठन।</li><li>1907 TISCO स्थापित; 1912 उत्पादन आरंभ (जमशेदजी टाटा)।</li><li>प्रथम विश्व युद्ध: आयात घटने से भारतीय उद्योगों को बाज़ार मिला।</li><li>औपनिवेशिक शोषण व श्रमिक-दुर्दशा साथ-साथ चले।</li></ul><p>तीन तिथियाँ एक साथ याद रखें: 1854, 1855, 1907 (उत्पादन 1912)—वस्तुनिष्ठ प्रश्न का सीधा आधार।</p><h3>औपनिवेशिक अर्थव्यवस्था और कच्चा माल</h3><p>औपनिवेशिक अर्थव्यवस्था में भारत की भूमिका ब्रिटिश उद्योगों के लिए कच्चा माल आपूर्ति करने में बदल गई। नील, कपास, जूट और खाद्यान्न का निर्यात बढ़ा, जबकि तैयार माल का आयात बढ़ा। इसका अर्थ यह नहीं कि भारत में उद्योग बिल्कुल नहीं हुआ; मिलें हुईं, परंतु उनका विकास औपनिवेशिक बाज़ार और नीतियों की सीमाओं के भीतर हुआ। भूमि-कर, व्यापार-नीति और रेलवे-मार्गों ने भी आर्थिक दिशा तय की।</p><p>इस संरचना को समझने से ‘भारत में उद्योग देर से क्यों विकसित हुआ?’ जैसे प्रश्नों के उत्तर स्पष्ट होते हैं। उत्तर में केवल मशीनों की कमी न लिखें; कच्चे माल का निर्यात-ढाँचा, तैयार माल का आयात, और ब्रिटिश हितों के अनुरूप नीतियाँ भी लिखें। साथ ही TISCO जैसी भारतीय पहल दिखाती है कि सीमाओं के भीतर भी उद्यमिता संभव थी।</p><ul><li>भारत: कच्चा माल निर्यात, तैयार माल आयात का औपनिवेशिक चक्र।</li><li>नील, कपास, जूट निर्यात-प्रमुख उत्पाद रहे।</li><li>उद्योग हुआ, परंतु औपनिवेशिक नीतियों की सीमा में विकसित हुआ।</li><li>TISCO भारतीय उद्यमिता का प्रतीक है।</li><li>प्रश्न का उत्तर संरचना में खोजें, केवल तकनीक में नहीं।</li></ul><p>अंतिम पंक्ति में संतुलन लिखें—औपनिवेशिक सीमा भी सच है और भारतीय पहल भी।</p><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 300\" role=\"img\" aria-label=\"घरेलू उत्पादन से कारख़ाने तक\" width=\"100%\"><text x=\"400\" y=\"28\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"400\" dy=\"0\">घरेलू उत्पादन से कारख़ाने तक</tspan></text><rect x=\"20\" y=\"95\" width=\"129\" height=\"118\" rx=\"10\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><text x=\"84\" y=\"133\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"84\" dy=\"0\">प्रोटो-औद्योगीकरण</tspan></text><text x=\"84\" y=\"173\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"84\" dy=\"0\">घर में</tspan><tspan x=\"84\" dy=\"16\">उत्पादन</tspan></text><line x1=\"153\" y1=\"154\" x2=\"173\" y2=\"154\" stroke=\"#64748b\" stroke-width=\"2.5\"/><polygon points=\"175,154 165,148 165,160\" fill=\"#64748b\"/><rect x=\"177\" y=\"95\" width=\"129\" height=\"118\" rx=\"10\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2.5\"/><text x=\"241\" y=\"133\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"241\" dy=\"0\">आविष्कारों</tspan><tspan x=\"241\" dy=\"16\">की लहर</tspan></text><text x=\"241\" y=\"173\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"241\" dy=\"0\">1733, 1764,</tspan><tspan x=\"241\" dy=\"16\">1771</tspan></text><line x1=\"310\" y1=\"154\" x2=\"330\" y2=\"154\" stroke=\"#64748b\" stroke-width=\"2.5\"/><polygon points=\"332,154 322,148 322,160\" fill=\"#64748b\"/><rect x=\"334\" y=\"95\" width=\"129\" height=\"118\" rx=\"10\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.5\"/><text x=\"398\" y=\"133\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"398\" dy=\"0\">भाप शक्ति</tspan></text><text x=\"398\" y=\"173\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"398\" dy=\"0\">वाट का इंजन</tspan></text><line x1=\"467\" y1=\"154\" x2=\"487\" y2=\"154\" stroke=\"#64748b\" stroke-width=\"2.5\"/><polygon points=\"489,154 479,148 479,160\" fill=\"#64748b\"/><rect x=\"491\" y=\"95\" width=\"129\" height=\"118\" rx=\"10\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"2.5\"/><text x=\"555\" y=\"133\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"555\" dy=\"0\">कारख़ाना</tspan><tspan x=\"555\" dy=\"16\">प्रणाली</tspan></text><text x=\"555\" y=\"173\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"555\" dy=\"0\">मशीन व</tspan><tspan x=\"555\" dy=\"16\">अनुशासन</tspan></text><line x1=\"624\" y1=\"154\" x2=\"644\" y2=\"154\" stroke=\"#64748b\" stroke-width=\"2.5\"/><polygon points=\"646,154 636,148 636,160\" fill=\"#64748b\"/><rect x=\"648\" y=\"95\" width=\"129\" height=\"118\" rx=\"10\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><text x=\"712\" y=\"133\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"712\" dy=\"0\">भारत में</tspan><tspan x=\"712\" dy=\"16\">मिलें</tspan></text><text x=\"712\" y=\"173\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"712\" dy=\"0\">1854, 1855,</tspan><tspan x=\"712\" dy=\"16\">1907</tspan></text><text x=\"400\" y=\"265\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"400\" dy=\"0\">बाएँ से दाएँ क्रम पढ़ें।</tspan></text></svg><h3>तुलना-सारणी: अंतर एक नज़र में</h3><p><strong>औद्योगीकरण: घर से कारख़ाने तक</strong></p><table><thead><tr><th>पक्ष</th><th>प्रोटो-औद्योगीकरण</th><th>कारख़ाना प्रणाली</th></tr></thead><tbody><tr><td>उत्पादन-स्थल</td><td>कारीगर के घर में</td><td>एक ही कारख़ाने में मशीनों से</td></tr><tr><td>साधन</td><td>हाथ के औज़ार, व्यापारी का कच्चा माल</td><td>मशीनें व भाप शक्ति</td></tr><tr><td>निगरानी</td><td>कम; परिवार-आधारित लय</td><td>समय-तालिका, जुर्माना, पर्यवेक्षण</td></tr><tr><td>पैमाना</td><td>छोटा, माँग-सीमित</td><td>बड़ा, बाज़ार-उन्मुख</td></tr><tr><td>श्रमिक स्वतंत्रता</td><td>अपेक्षाकृत अधिक</td><td>समय-अनुशासन से सीमित</td></tr><tr><td>उदाहरण</td><td>18वीं शताब्दी का घरेलू कपड़ा उत्पादन</td><td>ब्रिटेन व मुंबई की सूती मिलें</td></tr></tbody></table><h3>हल किए गए उदाहरण और केस-प्रयोग</h3><h4>केस 1: उड़न-तर्की से स्पिनिंग जेनी तक—बाधा कैसे बदली?</h4><p>1733 के उड़न-तर्की ने बुनाई तेज़ की, इसलिए सूत की माँग बढ़ी और कताई बाधा बनी। 1764 की स्पिनिंग जेनी ने उसी बाधा को घटाया। यह शृंखला दिखाती है कि आविष्कार एक-दूसरे को जन्म देते हैं: एक क्षेत्र की गति दूसरे क्षेत्र में कमी पैदा करती है। परीक्षा में इस कारण-परिणाम शृंखला को लिखने से ‘आविष्कारों का क्रम’ प्रश्न में पूर्ण अंक मिलते हैं।</p><h4>केस 2: मुंबई मिल-मज़दूर और ‘जॉबर’</h4><p>मान लें कि प्रश्न में पूछा गया है कि भारत में मिलों में भर्ती कैसे होती थी। उत्तर में ‘जॉबर’ को परिभाषित करें: वह मध्यस्थ जो गाँवों/मोहल्लों से श्रमिक लाता था और कार्य व वेतन पर प्रभाव रखता था। इससे पता चलता है कि कारख़ाना व्यवस्था भारत में औपनिवेशिक और सामाजिक संबंधों के साथ घुली-मिली थी; केवल मशीन की कहानी अधूरी है।</p><h4>केस 3: TISCO (1907)—भारतीय पहल का उदाहरण</h4><p>यदि दीर्घ प्रश्न में ‘औपनिवेशिक काल में भी भारतीय उद्योग विकसित हुए’ सिद्ध करना हो, तो TISCO का उदाहरण दें: जमशेदजी टाटा ने 1907 में कंपनी स्थापित की, 1912 में उत्पादन शुरू हुआ। साथ ही यह भी लिखें कि यह अपवाद उस संरचना को नहीं बदलता जिसमें भारत मुख्यतः कच्चा माल देता था। संतुलित निष्कर्ष ही उच्च अंक का सूत्र है।</p><h3>अतिरिक्त महत्वपूर्ण तथ्य</h3><ul><li>जेम्स वाट ने भाप इंजन में सुधार किया, जिससे कारख़ानों का विस्तार हुआ।</li><li>1854 में मुंबई में भारत की पहली सूती कपड़ा मिल और 1855 में बंगाल में पहली जूट मिल स्थापित हुई।</li><li>टाटा आयरन एंड स्टील कंपनी (TISCO) 1907 में स्थापित हुई और 1912 में उत्पादन आरंभ हुआ।</li></ul><h3>शब्दावली: परिभाषाएँ और परीक्षा-प्रयोग</h3><ul><li>औद्योगिक क्रांति (Industrial Revolution): 18वीं शताब्दी में ब्रिटेन से शुरू हुई मशीनों द्वारा बड़े पैमाने पर उत्पादन की क्रांति।</li><li>भाप का इंजन (Steam Engine): जेम्स वाट द्वारा सुधारा गया इंजन जिसने कारख़ानों और परिवहन में क्रांति लाई।</li><li>कारख़ाना प्रणाली (Factory System): घरेलू उत्पादन के स्थान पर कारख़ानों में मशीनों से उत्पादन की व्यवस्था।</li><li>भारत में सूती वस्त्र उद्योग (Cotton Textiles in India): मुंबई और अहमदाबाद के कारख़ानों से भारत का वस्त्र उत्पादन बढ़ा किंतु पारंपरिक कारीगर प्रभावित हुए।</li></ul><p>‘प्रोटोटाइप’, ‘प्रोटो-औद्योगीकरण’ और ‘कारख़ाना प्रणाली’—तीनों शब्दों को एक-एक पंक्ति में परिभाषित करके उत्तर खोलें; अवधारणात्मक स्पष्टता यहीं से दिखती है।</p><h3>आम गलतियाँ और उत्तर-जाल</h3><div style=\"border:2px solid #dc2626;padding:10px 14px;border-radius:8px\"><ul><li>प्रोटो-औद्योगीकरण को कारख़ाना प्रणाली लिखना: पहला घरेलू उत्पादन था, दूसरा मशीन-कारख़ाना है।</li><li>स्पिनिंग जेनी का वर्ष/आविष्कारक गलत लिखना: 1764, जेम्स हरग्रीव्ज़।</li><li>TISCO स्थापना व उत्पादन वर्ष मिलाना: स्थापना 1907, उत्पादन 1912।</li><li>1854/1855 मिलाना: 1854 मुंबई सूती मिल, 1855 बंगाल जूट मिल।</li><li>कारख़ाने को केवल प्रगति लिखना: श्रमिकों के लंबे घंटों व शोषण को भी लिखें।</li></ul></div><h3>परीक्षा-दृष्टि: क्या पूछा जाता है, कैसे लिखा जाए</h3><p>इस अध्याय से आविष्कारों के वर्ष, भारत में मिलों की स्थापना और प्रोटो-औद्योगीकरण बनाम कारख़ाना प्रणाली पर प्रश्न सामान्य हैं। एक वस्तुनिष्ठ प्रश्न तिथि/आविष्कारक पर, एक लघु विभेदक प्रश्न, और एक दीर्घ प्रश्न (भारत में औद्योगीकरण के प्रभाव) की अपेक्षा रखें।</p><p>उत्तर लिखते समय वर्ष को कोष्ठक में अवश्य दें—‘स्पिनिंग जेनी (1764)’—क्योंकि इतिहास में तिथि ही पहचान है। विभेदक उत्तर में तालिका-रूप दो पक्ष लिखें, फिर निष्कर्ष जोड़ें।</p><ul><li>आविष्कार-क्रम: 1733, 1764, 1771, वाट भाप इंजन।</li><li>भारत: 1854 मुंबई, 1855 जूट, 1907/1912 TISCO।</li><li>प्रोटो बनाम कारख़ाना तालिका तैयार रखें।</li><li>श्रमिक-जीवन के दो पक्ष: अवसर व शोषण।</li><li>गोमाश्ता/जॉबर शब्दों को परिभाषा सहित लिखें।</li></ul><h3>Expanded Section 5</h3><p>This section provides analysis of the social science chapter's content and historical significance. The chapter covers important events and themes that have shaped society.</p><p>Students can benefit from understanding the context, causes, and consequences of the historical events discussed.</p>",
+ "fullNotesHtmlEn": "<h2>The Age of Industrialisation</h2><p>This chapter describes the Industrial Revolution in Britain and its impact in India. Development of machines, rise of factories and condition of workers are explained.</p><p>The story of industrialisation does not begin with invention of machines; it is the change from household production to the factory system. Merchants gave raw material for production in homes—this is called proto-industrialisation. Then the flying shuttle, spinning jenny and steam engine changed the speed and scale of production, while factories reshaped workers&#x27; lives. In India this process was linked with colonial rule, so industry also grew and artisans were also affected.</p><p>Read this chapter from three angles: technology (how inventions raise production), organisation (how labour changes from home to factory) and colonial impact (for whom industry developed in India). Tata Iron and Steel Company (1907, production 1912) symbolises Indian initiative, while cotton mills of Bombay-Ahmedabad and jute mills of Bengal are linked to the colonial market. Writing both sides together makes a complete answer.</p><h3>Central Question and Chapter Map</h3><p>R</p><p>e</p><p>m</p><p>e</p><p>m</p><p>b</p><p>e</p><p>r</p><p> </p><p>t</p><p>h</p><p>e</p><p> </p><p>s</p><p>e</p><p>q</p><p>u</p><p>e</p><p>n</p><p>c</p><p>e</p><p>:</p><p> </p><p>p</p><p>r</p><p>o</p><p>t</p><p>o</p><p>-</p><p>i</p><p>n</p><p>d</p><p>u</p><p>s</p><p>t</p><p>r</p><p>i</p><p>a</p><p>l</p><p>i</p><p>s</p><p>a</p><p>t</p><p>i</p><p>o</p><p>n</p><p> </p><p>(</p><p>h</p><p>o</p><p>u</p><p>s</p><p>e</p><p>h</p><p>o</p><p>l</p><p>d</p><p> </p><p>p</p><p>r</p><p>o</p><p>d</p><p>u</p><p>c</p><p>t</p><p>i</p><p>o</p><p>n</p><p>)</p><p> </p><p>→</p><p> </p><p>i</p><p>n</p><p>v</p><p>e</p><p>n</p><p>t</p><p>i</p><p>o</p><p>n</p><p>s</p><p> </p><p>(</p><p>1</p><p>7</p><p>3</p><p>3</p><p>,</p><p> </p><p>1</p><p>7</p><p>6</p><p>4</p><p>,</p><p> </p><p>s</p><p>t</p><p>e</p><p>a</p><p>m</p><p> </p><p>e</p><p>n</p><p>g</p><p>i</p><p>n</p><p>e</p><p>)</p><p> </p><p>→</p><p> </p><p>f</p><p>a</p><p>c</p><p>t</p><p>o</p><p>r</p><p>y</p><p> </p><p>s</p><p>y</p><p>s</p><p>t</p><p>e</p><p>m</p><p> </p><p>→</p><p> </p><p>m</p><p>i</p><p>l</p><p>l</p><p>s</p><p> </p><p>i</p><p>n</p><p> </p><p>I</p><p>n</p><p>d</p><p>i</p><p>a</p><p> </p><p>(</p><p>1</p><p>8</p><p>5</p><p>4</p><p> </p><p>B</p><p>o</p><p>m</p><p>b</p><p>a</p><p>y</p><p>,</p><p> </p><p>1</p><p>8</p><p>5</p><p>5</p><p> </p><p>B</p><p>e</p><p>n</p><p>g</p><p>a</p><p>l</p><p> </p><p>j</p><p>u</p><p>t</p><p>e</p><p>,</p><p> </p><p>1</p><p>9</p><p>0</p><p>7</p><p> </p><p>T</p><p>I</p><p>S</p><p>C</p><p>O</p><p>)</p><p>.</p><ul><li>Proto-industrialisation versus factory system</li><li>Inventions: 1733 flying shuttle, 1764 jenny, Watt steam engine</li><li>Working class and factory life—opportunity and exploitation</li><li>India: 1854 Bombay cotton, 1855 Bengal jute mill</li><li>TISCO (1907/1912) and colonial economy</li></ul><h3>1. The Age of Industrialisation — Key Concepts</h3><ul><li>Industrial Revolution: The revolution of large-scale machine production beginning in Britain in the 18th century.</li><li>Steam Engine: The engine improved by James Watt revolutionising factories and transport.</li><li>Factory System: The system of machine production in factories replacing domestic production.</li><li>Cotton Textiles in India: Cotton production grew from mills in Bombay and Ahmedabad but traditional artisans suffered.</li></ul><h3>2. The Age of Industrialisation — Important Facts</h3><ul><li>Working Class: The class of labourers working in factories with long working hours.</li><li>Jute Industry: Development of jute mills in Bengal due to export demand for fibre.</li><li>Prototype: The first model of a new invention tested and improved.</li><li>Colonial Economy: Conversion of Indias economy to supply raw materials for British industries.</li></ul><h3>3. Stages of Industrialisation and its Impact on India</h3><ul><li>Proto-industrialisation: household production on merchants&#x27; raw material; in the 18th century it gave way to the factory system.</li><li>The flying shuttle (1733), spinning jenny (1764), Cromford mill (1771), Watt&#x27;s steam engine and the power loom speeded production.</li><li>In India the East India Company appointed gomasthas and munshis to organise cotton-cloth exports.</li><li>The first cotton mill at Bombay (1854) and the first jute mill in Bengal (1855) were established.</li><li>Jamsetji Tata founded TISCO in 1907; production began in 1912.</li><li>The First World War gave Indian industry a market, but colonial exploitation and workers&#x27; hardship continued.</li></ul><h3>From Proto-Industrialisation to Factory System</h3><p>Even before the Industrial Revolution, production was for the market, but it took place in homes. Merchants gave artisans raw material like wool or cotton and took finished goods; artisans had tools and skill, merchants had capital and market. In the 18th century this system seemed inadequate as demand rose, because hand spinning-weaving speed lagged behind market speed.</p><p>In the factory system production began under one roof by machines. This increased supervision, speed and scale, but reduced worker freedom: time-tables, fines and long working hours applied. Britain&#x27;s cotton industry is its first major example, where large-scale cloth began to be made from imported raw cotton.</p><ul><li>Proto-industrialisation: merchant&#x27;s raw material, production at home.</li><li>Factory system: machine production at one place, supervision and speed.</li><li>Need for machines grew as hand-spinning speed lagged demand.</li><li>Factories raised production but reduced worker freedom.</li><li>Britain&#x27;s cotton industry is the leading example of the factory system.</li></ul><p>&#x27;Proto&#x27; means early—write that it was household production, not factory; this is the centre of the differentiate question.</p><h3>Major Inventions and Steam Power</h3><p>In 1733 John Kay&#x27;s flying shuttle was the first step quickening weavers, but it raised yarn demand and spinning became the bottleneck. In 1764 James Hargreaves&#x27; spinning jenny made spinning many threads at once possible, and later Crompton&#x27;s mule and Cartwright&#x27;s power loom speeded both spinning and weaving. In 1771 Richard Arkwright&#x27;s Cromford mill showed the model of a water-powered factory.</p><p>James Watt improved the steam engine and made it practical for factories, mines and transport. Steam power reduced the constraint of place—factories were no longer limited to riverbanks—and also speeded railways and ships. Every invention was first tested as a prototype and entered the market after improvement; this process remains the root of innovation today.</p><ul><li>1733 flying shuttle: weaving speed rose, yarn demand rose.</li><li>1764 spinning jenny: spinning of many threads together.</li><li>1771 Cromford mill: model of water-powered factory.</li><li>Watt&#x27;s steam engine: revolution in factories, mines and transport.</li><li>Prototype: testing and improving the first model.</li></ul><p>Remember the year order: 1733, 1764, 1771—and link the steam engine to Watt, not Newcomen.</p><h3>Working Class and Factory Life</h3><p>Factory system brought a new experience for the working class: attendance at fixed time, hours of work, fines and crowded urban labour settlements. In Britain children and women also worked long hours for low wages; housing and health conditions remained poor. For workers the factory was both employment opportunity and a new form of exploitation—write both sides in answers.</p><p>In India too mill workers&#x27; condition shows this duality. Work was found in Bombay cotton mills, but hours were long and the &#x27;jobber&#x27; (middleman contractor) influenced wages and discipline in recruitment. Advertisements and labelled goods also created consumer culture—factories made not only production but also market culture.</p><ul><li>Long hours, fines and time-discipline mark factory life.</li><li>Children and women worked for low wages; health and housing stayed poor.</li><li>In India the &#x27;jobber&#x27; was important in recruitment.</li><li>Factory is a site of both opportunity and exploitation—write the balance.</li><li>Advertisements and labels spread consumer culture.</li></ul><p>Write the word &#x27;jobber&#x27; with its definition—middleman recruiter—because this is the India-specific point.</p><h3>Industrialisation in India: Mills, Jute and TISCO</h3><p>The East India Company appointed gomasthas and munshis to organise exports of Indian cotton cloth, but after the Company Indian weavers faced competition from imported British factory goods. Still modern industry began in India: the first cotton mill at Bombay in 1854 and the first jute mill in Bengal in 1855. Bombay-Ahmedabad became cotton centres, while Bengal became famous for jute because export demand for fibre rose.</p><p>Jamsetji Tata founded Tata Iron and Steel Company (TISCO) in 1907 and production began in 1912; this symbolises Indian capital and technical initiative. In the First World War Indian industries got a market because imports fell, but colonial policies and workers&#x27; hardship continued. So India&#x27;s industrialisation is not one story—it is also a story of Indian initiative within a colonial structure.</p><ul><li>1854 Bombay cotton mill; 1855 Bengal jute mill—beginning of modern mills in India.</li><li>Gomastha-munshi system: Company&#x27;s export organisation.</li><li>1907 TISCO founded; 1912 production began (Jamsetji Tata).</li><li>First World War: Indian industries got market as imports fell.</li><li>Colonial exploitation and workers&#x27; hardship continued together.</li></ul><p>Remember three dates together: 1854, 1855, 1907 (production 1912)—direct basis of objective questions.</p><h3>Colonial Economy and Raw Materials</h3><p>In the colonial economy India&#x27;s role changed to supplying raw materials for British industries. Exports of indigo, cotton, jute and foodgrains rose, while imports of finished goods rose. This does not mean industry did not happen at all in India; mills happened, but their development took place within limits of colonial markets and policies. Land revenue, trade policy and railway routes also decided economic direction.</p><p>Understanding this structure clarifies answers to questions like &#x27;Why did industry develop late in India?&#x27; In answers do not write only lack of machines; also write the raw-material export structure, finished-goods import, and policies suited to British interests. At the same time initiatives like TISCO show entrepreneurship was possible even within limits.</p><ul><li>India: colonial cycle of raw-material export, finished-goods import.</li><li>Indigo, cotton and jute remained export-leading products.</li><li>Industry happened, but developed within limits of colonial policies.</li><li>TISCO symbolises Indian entrepreneurship.</li><li>Seek the answer in structure, not only in technology.</li></ul><p>Write balance in the last line—colonial limit is true and Indian initiative too.</p><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 300\" role=\"img\" aria-label=\"From Household Production to Factory\" width=\"100%\"><text x=\"400\" y=\"28\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"400\" dy=\"0\">From Household Production to Factory</tspan></text><rect x=\"20\" y=\"95\" width=\"129\" height=\"118\" rx=\"10\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><text x=\"84\" y=\"133\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"84\" dy=\"0\">Proto-industrialisation</tspan></text><text x=\"84\" y=\"173\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"84\" dy=\"0\">Household</tspan><tspan x=\"84\" dy=\"16\">production</tspan></text><line x1=\"153\" y1=\"154\" x2=\"173\" y2=\"154\" stroke=\"#64748b\" stroke-width=\"2.5\"/><polygon points=\"175,154 165,148 165,160\" fill=\"#64748b\"/><rect x=\"177\" y=\"95\" width=\"129\" height=\"118\" rx=\"10\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2.5\"/><text x=\"241\" y=\"133\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"241\" dy=\"0\">Wave of</tspan><tspan x=\"241\" dy=\"16\">inventions</tspan></text><text x=\"241\" y=\"173\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"241\" dy=\"0\">1733, 1764,</tspan><tspan x=\"241\" dy=\"16\">1771</tspan></text><line x1=\"310\" y1=\"154\" x2=\"330\" y2=\"154\" stroke=\"#64748b\" stroke-width=\"2.5\"/><polygon points=\"332,154 322,148 322,160\" fill=\"#64748b\"/><rect x=\"334\" y=\"95\" width=\"129\" height=\"118\" rx=\"10\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.5\"/><text x=\"398\" y=\"133\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"398\" dy=\"0\">Steam power</tspan></text><text x=\"398\" y=\"173\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"398\" dy=\"0\">Watt&#x27;s</tspan><tspan x=\"398\" dy=\"16\">engine</tspan></text><line x1=\"467\" y1=\"154\" x2=\"487\" y2=\"154\" stroke=\"#64748b\" stroke-width=\"2.5\"/><polygon points=\"489,154 479,148 479,160\" fill=\"#64748b\"/><rect x=\"491\" y=\"95\" width=\"129\" height=\"118\" rx=\"10\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"2.5\"/><text x=\"555\" y=\"133\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"555\" dy=\"0\">Factory</tspan><tspan x=\"555\" dy=\"16\">system</tspan></text><text x=\"555\" y=\"173\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"555\" dy=\"0\">Machines</tspan><tspan x=\"555\" dy=\"16\">and</tspan><tspan x=\"555\" dy=\"16\">discipline</tspan></text><line x1=\"624\" y1=\"154\" x2=\"644\" y2=\"154\" stroke=\"#64748b\" stroke-width=\"2.5\"/><polygon points=\"646,154 636,148 636,160\" fill=\"#64748b\"/><rect x=\"648\" y=\"95\" width=\"129\" height=\"118\" rx=\"10\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><text x=\"712\" y=\"133\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"712\" dy=\"0\">Mills in</tspan><tspan x=\"712\" dy=\"16\">India</tspan></text><text x=\"712\" y=\"173\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"712\" dy=\"0\">1854, 1855,</tspan><tspan x=\"712\" dy=\"16\">1907</tspan></text><text x=\"400\" y=\"265\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"400\" dy=\"0\">Read from left to right.</tspan></text></svg><h3>Comparison Table: Differences at a Glance</h3><p><strong>Industrialisation: Home to Factory</strong></p><table><thead><tr><th>Aspect</th><th>Proto-industrialisation</th><th>Factory system</th></tr></thead><tbody><tr><td>Place of production</td><td>At artisan&#x27;s home</td><td>By machines in one factory</td></tr><tr><td>Means</td><td>Hand tools, merchant&#x27;s raw material</td><td>Machines and steam power</td></tr><tr><td>Supervision</td><td>Low; family-based rhythm</td><td>Time-table, fines, supervision</td></tr><tr><td>Scale</td><td>Small, demand-limited</td><td>Large, market-oriented</td></tr><tr><td>Worker freedom</td><td>Relatively greater</td><td>Limited by time-discipline</td></tr><tr><td>Example</td><td>18th-century household cloth production</td><td>Cotton mills of Britain and Bombay</td></tr></tbody></table><h3>Worked Examples and Case Applications</h3><h4>Case 1: Flying Shuttle to Spinning Jenny—How the Bottleneck Changed</h4><p>Kay&#x27;s flying shuttle of 1733 quickened weaving, so yarn demand rose and spinning became the bottleneck. Hargreaves&#x27; spinning jenny of 1764 reduced that bottleneck. This chain shows inventions give birth to each other: speed in one field creates shortage in another. Writing this cause-effect chain earns full marks in &#x27;order of inventions&#x27; questions.</p><h4>Case 2: Bombay Mill Worker and the &#x27;Jobber&#x27;</h4><p>Suppose the question asks how recruitment happened in Indian mills. Define &#x27;jobber&#x27; in the answer: the middleman who brought workers from villages/localities and influenced work and wages. This shows the factory system in India was interwoven with colonial and social relations; a story of machines alone is incomplete.</p><h4>Case 3: TISCO (1907)—Example of Indian Initiative</h4><p>If a long question requires proving &#x27;Indian industry also developed in colonial times&#x27;, cite TISCO: Jamsetji Tata founded the company in 1907, production began in 1912. Also write that this exception did not change the structure in which India mainly supplied raw materials. A balanced conclusion is the formula for high marks.</p><h3>Additional Important Facts</h3><ul><li>James Watt improved the steam engine, which allowed factories to expand.</li><li>India&#x27;s first cotton mill was set up at Bombay in 1854 and the first jute mill in Bengal in 1855.</li><li>Tata Iron and Steel Company (TISCO) was founded in 1907 and began production in 1912.</li></ul><h3>Glossary in Context</h3><p>Open answers by defining &#x27;prototype&#x27;, &#x27;proto-industrialisation&#x27; and &#x27;factory system&#x27; each in one line; conceptual clarity shows from here.</p><h3>Common Mistakes and Answer Traps</h3><div style=\"border:2px solid #dc2626;padding:10px 14px;border-radius:8px\"><ul><li>Writing proto-industrialisation as factory system: the first was household production, the second is machine-factory.</li><li>Writing wrong year/inventor of spinning jenny: 1764, James Hargreaves.</li><li>Mixing TISCO founding and production years: founding 1907, production 1912.</li><li>Mixing 1854/1855: 1854 Bombay cotton mill, 1855 Bengal jute mill.</li><li>Writing factory only as progress: also write workers&#x27; long hours and exploitation.</li></ul></div><h3>Exam Focus: What Is Asked and How to Write</h3><p>From this chapter, questions on invention years, establishment of mills in India, and proto-industrialisation versus factory system are common. Expect one objective question on date/inventor, one short differentiate question, and one long question (effects of industrialisation in India).</p><p>While writing, always give the year in brackets—&#x27;spinning jenny (1764)&#x27;—because date is identity in history. In differentiate answers write two sides in table form, then add a conclusion.</p><ul><li>Invention order: 1733, 1764, 1771, Watt steam engine.</li><li>India: 1854 Bombay, 1855 jute, 1907/1912 TISCO.</li><li>Keep proto versus factory table ready.</li><li>Two sides of workers&#x27; life: opportunity and exploitation.</li><li>Write gomastha/jobber words with definitions.</li></ul>",
+ "unitLabelEn": "Unit I · History: India and the Contemporary World-II",
+ "ncertTopics": [
+  {
+   "id": "socialscience10-4-t1",
+   "code": "4.1",
+   "titleHi": "औद्योगीकरण का युग — मुख्य अवधारणाएँ",
+   "titleEn": "The Age of Industrialisation — Key Concepts",
+   "subTopics": [
+    {
+     "id": "socialscience10-4-t1-s1",
+     "code": "4.1.1",
+     "titleHi": "औद्योगिक क्रांति",
+     "titleEn": "Industrial Revolution"
+    },
+    {
+     "id": "socialscience10-4-t1-s2",
+     "code": "4.1.2",
+     "titleHi": "भाप का इंजन",
+     "titleEn": "Steam Engine"
+    },
+    {
+     "id": "socialscience10-4-t1-s3",
+     "code": "4.1.3",
+     "titleHi": "कारख़ाना प्रणाली",
+     "titleEn": "Factory System"
+    },
+    {
+     "id": "socialscience10-4-t1-s4",
+     "code": "4.1.4",
+     "titleHi": "भारत में सूती वस्त्र उद्योग",
+     "titleEn": "Cotton Textiles in India"
+    }
+   ]
+  },
+  {
+   "id": "socialscience10-4-t2",
+   "code": "4.2",
+   "titleHi": "औद्योगीकरण का युग — प्रमुख तथ्य",
+   "titleEn": "The Age of Industrialisation — Important Facts",
+   "subTopics": [
+    {
+     "id": "socialscience10-4-t2-s1",
+     "code": "4.2.1",
+     "titleHi": "श्रमिक वर्ग",
+     "titleEn": "Working Class"
+    },
+    {
+     "id": "socialscience10-4-t2-s2",
+     "code": "4.2.2",
+     "titleHi": "जूट उद्योग",
+     "titleEn": "Jute Industry"
+    },
+    {
+     "id": "socialscience10-4-t2-s3",
+     "code": "4.2.3",
+     "titleHi": "प्रोटोटाइप",
+     "titleEn": "Prototype"
+    },
+    {
+     "id": "socialscience10-4-t2-s4",
+     "code": "4.2.4",
+     "titleHi": "औपनिवेशिक अर्थव्यवस्था",
+     "titleEn": "Colonial Economy"
+    }
+   ]
+  }
+ ],
+ "diagram": {
+  "title": "From Household Production to Factory",
+  "caption": "प्रोटो-औद्योगीकरण से भाप शक्ति और भारतीय मिलों तक का क्रम।",
+  "captionEn": "Sequence from proto-industrialisation to steam power and Indian mills.",
+  "svgMarkup": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 300\" role=\"img\" aria-label=\"घरेलू उत्पादन से कारख़ाने तक\" width=\"100%\"><text x=\"400\" y=\"28\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"400\" dy=\"0\">घरेलू उत्पादन से कारख़ाने तक</tspan></text><rect x=\"20\" y=\"95\" width=\"129\" height=\"118\" rx=\"10\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><text x=\"84\" y=\"133\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"84\" dy=\"0\">प्रोटो-औद्योगीकरण</tspan></text><text x=\"84\" y=\"173\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"84\" dy=\"0\">घर में</tspan><tspan x=\"84\" dy=\"16\">उत्पादन</tspan></text><line x1=\"153\" y1=\"154\" x2=\"173\" y2=\"154\" stroke=\"#64748b\" stroke-width=\"2.5\"/><polygon points=\"175,154 165,148 165,160\" fill=\"#64748b\"/><rect x=\"177\" y=\"95\" width=\"129\" height=\"118\" rx=\"10\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2.5\"/><text x=\"241\" y=\"133\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"241\" dy=\"0\">आविष्कारों</tspan><tspan x=\"241\" dy=\"16\">की लहर</tspan></text><text x=\"241\" y=\"173\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"241\" dy=\"0\">1733, 1764,</tspan><tspan x=\"241\" dy=\"16\">1771</tspan></text><line x1=\"310\" y1=\"154\" x2=\"330\" y2=\"154\" stroke=\"#64748b\" stroke-width=\"2.5\"/><polygon points=\"332,154 322,148 322,160\" fill=\"#64748b\"/><rect x=\"334\" y=\"95\" width=\"129\" height=\"118\" rx=\"10\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.5\"/><text x=\"398\" y=\"133\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"398\" dy=\"0\">भाप शक्ति</tspan></text><text x=\"398\" y=\"173\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"398\" dy=\"0\">वाट का इंजन</tspan></text><line x1=\"467\" y1=\"154\" x2=\"487\" y2=\"154\" stroke=\"#64748b\" stroke-width=\"2.5\"/><polygon points=\"489,154 479,148 479,160\" fill=\"#64748b\"/><rect x=\"491\" y=\"95\" width=\"129\" height=\"118\" rx=\"10\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"2.5\"/><text x=\"555\" y=\"133\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"555\" dy=\"0\">कारख़ाना</tspan><tspan x=\"555\" dy=\"16\">प्रणाली</tspan></text><text x=\"555\" y=\"173\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"555\" dy=\"0\">मशीन व</tspan><tspan x=\"555\" dy=\"16\">अनुशासन</tspan></text><line x1=\"624\" y1=\"154\" x2=\"644\" y2=\"154\" stroke=\"#64748b\" stroke-width=\"2.5\"/><polygon points=\"646,154 636,148 636,160\" fill=\"#64748b\"/><rect x=\"648\" y=\"95\" width=\"129\" height=\"118\" rx=\"10\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><text x=\"712\" y=\"133\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"currentColor\"><tspan x=\"712\" dy=\"0\">भारत में</tspan><tspan x=\"712\" dy=\"16\">मिलें</tspan></text><text x=\"712\" y=\"173\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"712\" dy=\"0\">1854, 1855,</tspan><tspan x=\"712\" dy=\"16\">1907</tspan></text><text x=\"400\" y=\"265\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"normal\" fill=\"currentColor\"><tspan x=\"400\" dy=\"0\">बाएँ से दाएँ क्रम पढ़ें।</tspan></text></svg>"
+ },
+ "expected2027": {
+  "weightage": "3 अंक",
+  "weightageEn": "3 Marks",
+  "mcqs": 1,
+  "shortQuestions": 1,
+  "longQuestions": 1,
+  "priorityTopics": [
+   "प्रोटो-औद्योगीकरण बनाम कारख़ाना प्रणाली",
+   "आविष्कार: 1733 उड़न-तर्की, 1764 जेनी, वाट भाप इंजन",
+   "श्रमिक वर्ग और कारख़ाना जीवन—अवसर व शोषण",
+   "भारत: 1854 मुंबई सूती, 1855 बंगाल जूट मिल",
+   "TISCO (1907/1912) और औपनिवेशिक अर्थव्यवस्था"
+  ],
+  "priorityTopicsEn": [
+   "Proto-industrialisation versus factory system",
+   "Inventions: 1733 flying shuttle, 1764 jenny, Watt steam engine",
+   "Working class and factory life—opportunity and exploitation",
+   "India: 1854 Bombay cotton, 1855 Bengal jute mill",
+   "TISCO (1907/1912) and colonial economy"
+  ]
+ }
 }

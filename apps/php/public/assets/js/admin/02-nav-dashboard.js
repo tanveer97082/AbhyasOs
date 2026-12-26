@@ -8,6 +8,7 @@ function switchTab(tab) {
   document.querySelectorAll('[data-wp-nav]').forEach((b) => b.classList.toggle('is-active', b.dataset.wpNav === tab));
   document.querySelectorAll('[data-wp-panel]').forEach((p) => { p.hidden = p.dataset.wpPanel !== tab; });
   setMobileDrawer(false);
+  applyAdminLang();
 
   if (tab === 'dashboard') loadDashboard();
   else if (tab === 'chapters') syncSubjectAndChapters('cms', loadChapterCms);
@@ -108,14 +109,14 @@ function renderDashboard(ov) {
   const grid = document.getElementById('wpGlanceGrid');
   clear(grid);
   for (const [label, val] of [
-    ['Total Students', m.users ?? 0],
-    ['Active Teachers', m.activeTeachers ?? 0],
-    ['Indexed Chapters', m.indexedChapters ?? 0],
-    ['Today Quiz Attempts', m.todayQuizzes ?? 0],
-    ['Total Quiz Attempts', m.submittedQuizzes ?? 0],
-    ['Pending Reports', m.pendingReports ?? 0],
-    ['Active Teams', m.teams ?? 0],
-    ['Avg Accuracy', `${m.avgAccuracyPct ?? 0}%`],
+    [t('kpi_total_students'), m.users ?? 0],
+    [t('kpi_active_teachers'), m.activeTeachers ?? 0],
+    [t('kpi_indexed_chapters'), m.indexedChapters ?? 0],
+    [t('kpi_today_quizzes'), m.todayQuizzes ?? 0],
+    [t('kpi_total_quizzes'), m.submittedQuizzes ?? 0],
+    [t('kpi_pending_reports'), m.pendingReports ?? 0],
+    [t('kpi_active_teams'), m.teams ?? 0],
+    [t('kpi_avg_accuracy'), `${m.avgAccuracyPct ?? 0}%`],
   ]) {
     grid.appendChild(el('div', { class: 'wp-kpi' },
       el('span', { class: 'wp-kpi-label', text: label }),
@@ -144,7 +145,7 @@ function renderDashboard(ov) {
         el('span', { class: 'wp-item-title', text: r.message }),
         el('span', { class: 'wp-muted', text: `${r.target_type} · ${r.subject_id || 'general'}` })
       ),
-      el('span', { class: 'wp-badge wp-badge-warn', text: 'Pending' })
+      el('span', { class: 'wp-badge wp-badge-warn', text: t('reports_pending') })
     ));
   }
   if (!(ov.pendingReports || []).length) pr.appendChild(renderEmpty('All caught up', 'No pending question or mistake reports right now.'));
@@ -163,7 +164,7 @@ function renderDashboard(ov) {
             type: 'button',
             class: 'wp-btn wp-btn-sm',
             onclick: () => openTeamModal(t),
-          }, svgIcon('edit', 'wp-svg wp-svg-xs'), 'Edit'),
+          }, svgIcon('edit', 'wp-svg wp-svg-xs'), t('btn_edit')),
           el('button', {
             type: 'button',
             class: 'wp-btn wp-btn-sm wp-btn-danger',
@@ -179,7 +180,7 @@ function renderDashboard(ov) {
                 } catch (err) { toast(err.message, 'error'); }
               }
             ),
-          }, svgIcon('trash', 'wp-svg wp-svg-xs'), 'Delete')
+          }, svgIcon('trash', 'wp-svg wp-svg-xs'), t('btn_delete'))
         );
         tbody.appendChild(el('tr', {},
           el('td', {}, el('code', { class: 'wp-code', text: t.code })),
@@ -192,11 +193,11 @@ function renderDashboard(ov) {
       teamsBox.appendChild(el('div', { class: 'wp-table-wrap' },
         el('table', { class: 'wp-table' },
           el('thead', {}, el('tr', {},
-            el('th', { text: 'Code' }),
-            el('th', { text: 'Team Name' }),
-            el('th', { text: 'Track' }),
-            el('th', { class: 'wp-num-col', text: 'Members' }),
-            el('th', { text: 'Actions' })
+            el('th', { text: t('tbl_code') }),
+            el('th', { text: t('tbl_team_name') }),
+            el('th', { text: t('tbl_track') }),
+            el('th', { class: 'wp-num-col', text: t('tbl_members') }),
+            el('th', { text: t('users_table_actions') })
           )),
           tbody
         )
@@ -211,7 +212,7 @@ function openTeamModal(team = null) {
   if (!form || !title) return;
   form.reset();
   if (team && team.id) {
-    title.textContent = `Edit Team: ${team.code}`;
+    title.textContent = uiLang === 'hi' ? `टीम संपादित करें: ${team.code}` : `Edit Team: ${team.code}`;
     form.elements.id.value = String(team.id);
     form.elements.name.value = team.name || '';
     form.elements.classId.value = team.class_id || 'class12';
@@ -219,7 +220,7 @@ function openTeamModal(team = null) {
     form.elements.tier.value = team.tier || 'board';
     form.elements.maxMembers.value = String(team.max_members ?? 50);
   } else {
-    title.textContent = 'New Team / Batch';
+    title.textContent = t('teams_modal_title');
     form.elements.id.value = '0';
     form.elements.maxMembers.value = '50';
   }

@@ -191,30 +191,30 @@ $classOptions = [
           <div class="wp-gate-head">
             <span class="wp-gate-icon"><?= adminSvgIcon('shield') ?></span>
             <div>
-              <h2>First-Run Super Admin Setup</h2>
-              <p class="wp-muted">No Super Admin exists yet. Create the owner account to lock this setup form.</p>
+              <h2 data-i18n="auth_setup_title">First-Run Super Admin Setup</h2>
+              <p class="wp-muted" data-i18n="auth_setup_desc">No Super Admin exists yet. Create the owner account to lock this setup form.</p>
             </div>
           </div>
           <form id="wpSetupForm" class="wp-stack">
-            <label class="wp-field"><span>Full Name</span><input type="text" name="name" required maxlength="120" placeholder="Administrator" /></label>
-            <label class="wp-field"><span>Email Address</span><input type="email" name="email" required maxlength="190" placeholder="admin@abhyasos.in" /></label>
-            <label class="wp-field"><span>Password (min 10 characters)</span><input type="password" name="password" required minlength="10" autocomplete="new-password" /></label>
-            <label class="wp-field" id="wpSetupTokenWrap" hidden><span>Setup Token</span><input type="password" name="setupToken" /></label>
-            <button type="submit" class="wp-btn wp-btn-primary wp-btn-block">Claim Super Admin</button>
+            <label class="wp-field"><span data-i18n="auth_full_name">Full Name</span><input type="text" name="name" required maxlength="120" placeholder="Administrator" /></label>
+            <label class="wp-field"><span data-i18n="auth_email">Email Address</span><input type="email" name="email" required maxlength="190" placeholder="admin@abhyasos.in" /></label>
+            <label class="wp-field"><span data-i18n="auth_password">Password (min 10 characters)</span><input type="password" name="password" required minlength="10" autocomplete="new-password" /></label>
+            <label class="wp-field" id="wpSetupTokenWrap" hidden><span data-i18n="auth_setup_token">Setup Token</span><input type="password" name="setupToken" /></label>
+            <button type="submit" class="wp-btn wp-btn-primary wp-btn-block" data-i18n="auth_claim">Claim Super Admin</button>
           </form>
         </div>
         <div id="wpLoginWrap">
           <div class="wp-gate-head">
             <span class="wp-gate-icon"><?= adminSvgIcon('brand') ?></span>
             <div>
-              <h2>Sign in to AbhyasOS Admin</h2>
-              <p class="wp-muted">Use any authorized staff account to access content, exams, users, and settings.</p>
+              <h2 data-i18n="auth_signin_title">Sign in to AbhyasOS Admin</h2>
+              <p class="wp-muted" data-i18n="auth_signin_desc">Use any authorized staff account to access content, exams, users, and settings.</p>
             </div>
           </div>
           <form id="wpLoginForm" class="wp-stack">
-            <label class="wp-field"><span>Email Address</span><input type="email" name="email" required autocomplete="username" placeholder="you@abhyasos.in" /></label>
-            <label class="wp-field"><span>Password</span><input type="password" name="password" required autocomplete="current-password" placeholder="Enter your password" /></label>
-            <button type="submit" class="wp-btn wp-btn-primary wp-btn-block">Log In</button>
+            <label class="wp-field"><span data-i18n="auth_login_email">Email Address</span><input type="email" name="email" required autocomplete="username" placeholder="you@abhyasos.in" /></label>
+            <label class="wp-field"><span data-i18n="auth_login_password">Password</span><input type="password" name="password" required autocomplete="current-password" placeholder="Enter your password" /></label>
+            <button type="submit" class="wp-btn wp-btn-primary wp-btn-block" data-i18n="auth_login_btn">Log In</button>
           </form>
         </div>
       </section>
@@ -226,20 +226,20 @@ $classOptions = [
           <div class="wp-card wp-stack">
             <div class="wp-card-head">
               <div>
-                <h2>Quick Notice</h2>
-                <p class="wp-muted">Publish an official BSEB, NEET, or JEE update straight to student feeds.</p>
+                <h2 data-i18n="dashboard_quick_notice">Quick Notice</h2>
+                <p class="wp-muted" data-i18n="dashboard_quick_notice_desc">Publish an official BSEB, NEET, or JEE update straight to student feeds.</p>
               </div>
             </div>
             <form id="wpQuickNoticeForm" class="wp-stack">
-              <label class="wp-field"><span>Notice Title</span><input type="text" name="titleEn" required maxlength="300" placeholder="BSEB / NEET / JEE Update" /></label>
+              <label class="wp-field"><span data-i18n="dashboard_notice_title">Notice Title</span><input type="text" name="titleEn" required maxlength="300" placeholder="BSEB / NEET / JEE Update" /></label>
               <div class="wp-grid-2">
-                <label class="wp-field"><span>Category</span><input type="text" name="category" value="Official Update" /></label>
-                <label class="wp-field"><span>Circular No</span><input type="text" name="circularNo" placeholder="PR-420/2026" /></label>
+                <label class="wp-field"><span data-i18n="dashboard_category">Category</span><input type="text" name="category" value="Official Update" /></label>
+                <label class="wp-field"><span data-i18n="dashboard_circular_no">Circular No</span><input type="text" name="circularNo" placeholder="PR-420/2026" /></label>
               </div>
-              <label class="wp-field"><span>Official URL</span><input type="url" name="url" placeholder="https://biharboardonline.bihar.gov.in/" /></label>
-              <label class="wp-field"><span>Summary</span><textarea name="summaryEn" rows="3" placeholder="Concise notice summary..."></textarea></label>
+              <label class="wp-field"><span data-i18n="dashboard_official_url">Official URL</span><input type="url" name="url" placeholder="https://biharboardonline.bihar.gov.in/" /></label>
+              <label class="wp-field"><span data-i18n="dashboard_summary">Summary</span><textarea name="summaryEn" rows="3" placeholder="Concise notice summary..."></textarea></label>
               <div class="wp-row-end">
-                <button type="submit" class="wp-btn wp-btn-primary">
+                <button type="submit" class="wp-btn wp-btn-primary" data-i18n="dashboard_publish_notice">
                   <?= adminSvgIcon('feeds', 'wp-svg wp-svg-sm') ?>
                   <span>Publish Notice</span>
                 </button>
@@ -249,15 +249,15 @@ $classOptions = [
           <div class="wp-stack">
             <div class="wp-card wp-stack">
               <div class="wp-card-head">
-                <h2>Recent Activity</h2>
-                <button type="button" class="wp-btn wp-btn-ghost wp-btn-sm" data-quick-jump="tools">Audit Logs</button>
+                <h2 data-i18n="dashboard_recent_activity">Recent Activity</h2>
+                <button type="button" class="wp-btn wp-btn-ghost wp-btn-sm" data-quick-jump="tools" data-i18n="dashboard_audit_logs">Audit Logs</button>
               </div>
               <div id="wpRecentActivity" class="wp-feed-list"></div>
             </div>
             <div class="wp-card wp-stack">
               <div class="wp-card-head">
-                <h2>Pending Reports</h2>
-                <button type="button" class="wp-btn wp-btn-ghost wp-btn-sm" data-quick-jump="reports">Review All</button>
+                <h2 data-i18n="dashboard_pending_reports">Pending Reports</h2>
+                <button type="button" class="wp-btn wp-btn-ghost wp-btn-sm" data-quick-jump="reports" data-i18n="dashboard_review_all">Review All</button>
               </div>
               <div id="wpPendingReports" class="wp-feed-list"></div>
             </div>
@@ -270,7 +270,7 @@ $classOptions = [
         <div class="wp-card wp-selector-bar">
           <div class="wp-selector-grid">
             <label class="wp-field">
-              <span>Class</span>
+              <span data-i18n="cms_class">Class</span>
               <select id="cmsClass">
                 <?php foreach ($classOptions as $val => $lbl): ?>
                   <option value="<?= Http::esc($val) ?>"><?= Http::esc($lbl) ?></option>
@@ -278,7 +278,7 @@ $classOptions = [
               </select>
             </label>
             <label class="wp-field">
-              <span>Subject</span>
+              <span data-i18n="cms_subject">Subject</span>
               <select id="cmsSubject">
                 <option value="physics">Physics</option>
                 <option value="chemistry">Chemistry</option>
@@ -287,21 +287,21 @@ $classOptions = [
               </select>
             </label>
             <label class="wp-field">
-              <span>Find Chapter</span>
+              <span data-i18n="cms_find_chapter">Find Chapter</span>
               <div class="wp-input-icon">
                 <?= adminSvgIcon('search', 'wp-svg wp-svg-sm') ?>
                 <input type="search" id="cmsChapterSearch" placeholder="Search chapter name or #..." />
               </div>
             </label>
             <label class="wp-field">
-              <span>Chapter</span>
+              <span data-i18n="cms_chapter">Chapter</span>
               <select id="cmsChapterSelect"><option value="1">Chapter 1</option></select>
             </label>
           </div>
           <input type="hidden" id="cmsChapterId" value="1" />
           <div class="wp-selector-actions">
             <span id="cmsChapterMeta" class="wp-muted"></span>
-            <button type="button" id="cmsLoadBtn" class="wp-btn wp-btn-primary">
+            <button type="button" id="cmsLoadBtn" class="wp-btn wp-btn-primary" data-i18n="cms_load_chapter">
               <?= adminSvgIcon('refresh', 'wp-svg wp-svg-sm') ?>
               <span>Load Chapter</span>
             </button>
@@ -310,31 +310,31 @@ $classOptions = [
 
         <form id="cmsSaveForm" class="wp-card wp-stack">
           <div class="wp-editor-meta">
-            <label class="wp-field"><span>Title (English)</span><input type="text" name="titleEnglish" id="cmsTitleEn" placeholder="Electric Charges and Fields" /></label>
-            <label class="wp-field"><span>Title (Hindi)</span><input type="text" name="titleHindi" id="cmsTitleHi" placeholder="विद्युत आवेश तथा क्षेत्र" /></label>
+            <label class="wp-field"><span data-i18n="cms_title_en">Title (English)</span><input type="text" name="titleEnglish" id="cmsTitleEn" placeholder="Electric Charges and Fields" /></label>
+            <label class="wp-field"><span data-i18n="cms_title_hi">Title (Hindi)</span><input type="text" name="titleHindi" id="cmsTitleHi" placeholder="विद्युत आवेश तथा क्षेत्र" /></label>
             <label class="wp-field">
-              <span>Publish Status</span>
+              <span data-i18n="cms_publish_status">Publish Status</span>
               <select name="status" id="cmsStatus">
-                <option value="published">Published</option>
-                <option value="draft">Draft</option>
+                <option value="published" data-i18n="cms_status_published">Published</option>
+                <option value="draft" data-i18n="cms_status_draft">Draft</option>
               </select>
             </label>
           </div>
-          <label class="wp-field"><span>Chapter Overview</span><textarea name="overview" id="cmsOverview" rows="2" placeholder="Short summary shown at the top of the chapter notes..."></textarea></label>
+          <label class="wp-field"><span data-i18n="cms_overview">Chapter Overview</span><textarea name="overview" id="cmsOverview" rows="2" placeholder="Short summary shown at the top of the chapter notes..."></textarea></label>
 
           <div class="wp-editor-head">
             <div class="wp-seg" role="tablist" aria-label="Notes language">
-              <button type="button" class="wp-seg-btn is-active" data-cms-lang="hi" role="tab" aria-selected="true">Primary / Hindi HTML</button>
-              <button type="button" class="wp-seg-btn" data-cms-lang="en" role="tab" aria-selected="false">English HTML</button>
+              <button type="button" class="wp-seg-btn is-active" data-cms-lang="hi" role="tab" aria-selected="true" data-i18n="cms_lang_hi">Primary / Hindi HTML</button>
+              <button type="button" class="wp-seg-btn" data-cms-lang="en" role="tab" aria-selected="false" data-i18n="cms_lang_en">English HTML</button>
             </div>
             <div class="wp-seg" role="group" aria-label="Editor layout">
-              <button type="button" class="wp-seg-btn" data-cms-view="edit" title="Editor only">
+              <button type="button" class="wp-seg-btn" data-cms-view="edit" title="Editor only" data-i18n="cms_view_write">
                 <?= adminSvgIcon('edit', 'wp-svg wp-svg-xs') ?><span>Write</span>
               </button>
-              <button type="button" class="wp-seg-btn is-active" data-cms-view="split" title="Side-by-side preview">
+              <button type="button" class="wp-seg-btn is-active" data-cms-view="split" title="Side-by-side preview" data-i18n="cms_view_split">
                 <?= adminSvgIcon('split', 'wp-svg wp-svg-xs') ?><span>Split</span>
               </button>
-              <button type="button" class="wp-seg-btn" data-cms-view="preview" title="Preview only">
+              <button type="button" class="wp-seg-btn" data-cms-view="preview" title="Preview only" data-i18n="cms_view_preview">
                 <?= adminSvgIcon('eye', 'wp-svg wp-svg-xs') ?><span>Preview</span>
               </button>
             </div>
@@ -342,20 +342,20 @@ $classOptions = [
 
           <!-- Rich Formatting Toolbar -->
           <div class="wp-rte-toolbar" role="toolbar" aria-label="Formatting tools">
-            <button type="button" class="wp-rte-btn" data-rte="bold" title="Bold (Ctrl+B)"><?= adminSvgIcon('bold', 'wp-svg wp-svg-sm') ?><span>Bold</span></button>
-            <button type="button" class="wp-rte-btn" data-rte="italic" title="Italic (Ctrl+I)"><?= adminSvgIcon('italic', 'wp-svg wp-svg-sm') ?><span>Italic</span></button>
+            <button type="button" class="wp-rte-btn" data-rte="bold" title="Bold (Ctrl+B)" data-i18n="cms_rte_bold"><?= adminSvgIcon('bold', 'wp-svg wp-svg-sm') ?><span>Bold</span></button>
+            <button type="button" class="wp-rte-btn" data-rte="italic" title="Italic (Ctrl+I)" data-i18n="cms_rte_italic"><?= adminSvgIcon('italic', 'wp-svg wp-svg-sm') ?><span>Italic</span></button>
             <span class="wp-rte-sep" aria-hidden="true"></span>
-            <button type="button" class="wp-rte-btn" data-rte="h2" title="Heading 2"><span>H2</span></button>
-            <button type="button" class="wp-rte-btn" data-rte="h3" title="Heading 3"><span>H3</span></button>
+            <button type="button" class="wp-rte-btn" data-rte="h2" title="Heading 2" data-i18n="cms_rte_h2"><span>H2</span></button>
+            <button type="button" class="wp-rte-btn" data-rte="h3" title="Heading 3" data-i18n="cms_rte_h3"><span>H3</span></button>
             <span class="wp-rte-sep" aria-hidden="true"></span>
-            <button type="button" class="wp-rte-btn" data-rte="formula" title="Insert formula or code block"><?= adminSvgIcon('code', 'wp-svg wp-svg-sm') ?><span>Formula</span></button>
-            <button type="button" class="wp-rte-btn" data-rte="callout" title="Insert key-point callout box"><?= adminSvgIcon('callout', 'wp-svg wp-svg-sm') ?><span>Callout</span></button>
-            <button type="button" class="wp-rte-btn" data-rte="ul" title="Bullet list"><?= adminSvgIcon('list', 'wp-svg wp-svg-sm') ?><span>List</span></button>
-            <button type="button" class="wp-rte-btn" data-rte="table" title="Insert table"><?= adminSvgIcon('table', 'wp-svg wp-svg-sm') ?><span>Table</span></button>
-            <button type="button" class="wp-rte-btn" data-rte="link" title="Insert link"><?= adminSvgIcon('link', 'wp-svg wp-svg-sm') ?><span>Link</span></button>
-            <button type="button" class="wp-rte-btn" data-rte="image" title="Insert image or uploaded diagram"><?= adminSvgIcon('image', 'wp-svg wp-svg-sm') ?><span>Image</span></button>
+            <button type="button" class="wp-rte-btn" data-rte="formula" title="Insert formula or code block" data-i18n="cms_rte_formula"><?= adminSvgIcon('code', 'wp-svg wp-svg-sm') ?><span>Formula</span></button>
+            <button type="button" class="wp-rte-btn" data-rte="callout" title="Insert key-point callout box" data-i18n="cms_rte_callout"><?= adminSvgIcon('callout', 'wp-svg wp-svg-sm') ?><span>Callout</span></button>
+            <button type="button" class="wp-rte-btn" data-rte="ul" title="Bullet list" data-i18n="cms_rte_list"><?= adminSvgIcon('list', 'wp-svg wp-svg-sm') ?><span>List</span></button>
+            <button type="button" class="wp-rte-btn" data-rte="table" title="Insert table" data-i18n="cms_rte_table"><?= adminSvgIcon('table', 'wp-svg wp-svg-sm') ?><span>Table</span></button>
+            <button type="button" class="wp-rte-btn" data-rte="link" title="Insert link" data-i18n="cms_rte_link"><?= adminSvgIcon('link', 'wp-svg wp-svg-sm') ?><span>Link</span></button>
+            <button type="button" class="wp-rte-btn" data-rte="image" title="Insert image or uploaded diagram" data-i18n="cms_rte_image"><?= adminSvgIcon('image', 'wp-svg wp-svg-sm') ?><span>Image</span></button>
             <span class="wp-rte-sep" aria-hidden="true"></span>
-            <button type="button" id="cmsFormatHtmlBtn" class="wp-rte-btn" title="Format &amp; indent HTML"><?= adminSvgIcon('code', 'wp-svg wp-svg-sm') ?><span>Format HTML</span></button>
+            <button type="button" id="cmsFormatHtmlBtn" class="wp-rte-btn" title="Format &amp; indent HTML" data-i18n="cms_rte_format_html"><?= adminSvgIcon('code', 'wp-svg wp-svg-sm') ?><span>Format HTML</span></button>
           </div>
 
           <div id="cmsEditorSplit" class="wp-editor-split is-split">
@@ -386,7 +386,7 @@ $classOptions = [
           </div>
 
           <div class="wp-row-end wp-sticky-save">
-            <button type="submit" class="wp-btn wp-btn-primary">
+            <button type="submit" class="wp-btn wp-btn-primary" data-i18n="cms_save_notes">
               <?= adminSvgIcon('save', 'wp-svg wp-svg-sm') ?>
               <span>Save Chapter Notes</span>
             </button>
@@ -395,8 +395,8 @@ $classOptions = [
 
         <details class="wp-card wp-details" id="cmsTaxonomyDetails">
           <summary class="wp-details-sum">
-            <span>Topic Taxonomy Editor</span>
-            <span class="wp-muted">Visual topic cards &amp; JSON synced bidirectionally for Notes and MCQ filtering</span>
+            <span data-i18n="cms_taxonomy">Topic Taxonomy Editor</span>
+            <span class="wp-muted" data-i18n="cms_taxonomy_desc">Visual topic cards &amp; JSON synced bidirectionally for Notes and MCQ filtering</span>
           </summary>
           <div class="wp-stack wp-details-body">
             <div class="wp-row">
@@ -404,23 +404,23 @@ $classOptions = [
                 <span id="cmsTaxChapterBadge" class="wp-badge wp-badge-neutral">Chapter 1</span>
                 <span class="wp-muted">Edits sync live with JSON below</span>
               </div>
-              <button type="button" id="cmsAddTopicBtn" class="wp-btn wp-btn-sm">
+              <button type="button" id="cmsAddTopicBtn" class="wp-btn wp-btn-sm" data-i18n="cms_add_topic">
                 <?= adminSvgIcon('plus', 'wp-svg wp-svg-xs') ?><span>Add Topic</span>
               </button>
             </div>
             <div id="cmsTaxVisual" class="wp-stack"></div>
             <details class="wp-details wp-tax-raw-wrap">
               <summary class="wp-details-sum">
-                <span>Raw Taxonomy JSON</span>
-                <span class="wp-muted">Full subject taxonomy JSON</span>
+                <span data-i18n="cms_raw_taxonomy">Raw Taxonomy JSON</span>
+                <span class="wp-muted" data-i18n="cms_raw_taxonomy_desc">Full subject taxonomy JSON</span>
               </summary>
               <div class="wp-stack wp-details-body">
                 <textarea id="cmsTaxJson" rows="10" class="wp-code"></textarea>
               </div>
             </details>
             <div class="wp-row-end">
-              <button type="button" id="cmsFormatTaxBtn" class="wp-btn">Validate &amp; Format</button>
-              <button type="button" id="cmsSaveTaxBtn" class="wp-btn wp-btn-primary">Save Taxonomy</button>
+              <button type="button" id="cmsFormatTaxBtn" class="wp-btn" data-i18n="cms_validate_format">Validate &amp; Format</button>
+              <button type="button" id="cmsSaveTaxBtn" class="wp-btn wp-btn-primary" data-i18n="cms_save_taxonomy">Save Taxonomy</button>
             </div>
           </div>
         </details>
@@ -431,7 +431,7 @@ $classOptions = [
         <div class="wp-card wp-selector-bar">
           <div class="wp-selector-grid">
             <label class="wp-field">
-              <span>Class</span>
+              <span data-i18n="cms_class">Class</span>
               <select id="mcqClass">
                 <?php foreach ($classOptions as $val => $lbl): ?>
                   <option value="<?= Http::esc($val) ?>"><?= Http::esc($lbl) ?></option>
@@ -439,7 +439,7 @@ $classOptions = [
               </select>
             </label>
             <label class="wp-field">
-              <span>Subject</span>
+              <span data-i18n="cms_subject">Subject</span>
               <select id="mcqSubject">
                 <option value="physics">Physics</option>
                 <option value="chemistry">Chemistry</option>
@@ -448,14 +448,14 @@ $classOptions = [
               </select>
             </label>
             <label class="wp-field">
-              <span>Find Chapter</span>
+              <span data-i18n="cms_find_chapter">Find Chapter</span>
               <div class="wp-input-icon">
                 <?= adminSvgIcon('search', 'wp-svg wp-svg-sm') ?>
                 <input type="search" id="mcqChapterSearch" placeholder="Filter chapters..." />
               </div>
             </label>
             <label class="wp-field">
-              <span>Chapter</span>
+              <span data-i18n="cms_chapter">Chapter</span>
               <select id="mcqChapterSelect"><option value="1">Chapter 1</option></select>
             </label>
           </div>
@@ -466,27 +466,27 @@ $classOptions = [
               <input type="search" id="mcqSearchInput" placeholder="Search questions, options, or ID..." />
             </div>
             <div class="wp-seg" id="mcqTierFilter" role="group" aria-label="Filter by tier">
-              <button type="button" class="wp-seg-btn is-active" data-tier-filter="">All</button>
-              <button type="button" class="wp-seg-btn" data-tier-filter="foundation">Foundation</button>
-              <button type="button" class="wp-seg-btn" data-tier-filter="board">Board</button>
-              <button type="button" class="wp-seg-btn" data-tier-filter="neet">NEET</button>
-              <button type="button" class="wp-seg-btn" data-tier-filter="jee">JEE</button>
+              <button type="button" class="wp-seg-btn is-active" data-tier-filter="" data-i18n="mcq_tier_all">All</button>
+              <button type="button" class="wp-seg-btn" data-tier-filter="foundation" data-i18n="mcq_tier_foundation">Foundation</button>
+              <button type="button" class="wp-seg-btn" data-tier-filter="board" data-i18n="mcq_tier_board">Board</button>
+              <button type="button" class="wp-seg-btn" data-tier-filter="neet" data-i18n="mcq_tier_neet">NEET</button>
+              <button type="button" class="wp-seg-btn" data-tier-filter="jee" data-i18n="mcq_tier_jee">JEE</button>
             </div>
-            <button type="button" id="mcqLoadBtn" class="wp-btn">
+            <button type="button" id="mcqLoadBtn" class="wp-btn" data-i18n="mcq_load">
               <?= adminSvgIcon('refresh', 'wp-svg wp-svg-sm') ?><span>Load</span>
             </button>
-            <button type="button" id="mcqAddBtn" class="wp-btn">
+            <button type="button" id="mcqAddBtn" class="wp-btn" data-i18n="mcq_add">
               <?= adminSvgIcon('plus', 'wp-svg wp-svg-sm') ?><span>Add MCQ</span>
             </button>
-            <button type="button" id="mcqImportBtn" class="wp-btn">
+            <button type="button" id="mcqImportBtn" class="wp-btn" data-i18n="mcq_import">
               <?= adminSvgIcon('upload', 'wp-svg wp-svg-sm') ?><span>Import</span>
             </button>
-            <button type="button" id="mcqExportCsvBtn" class="wp-btn wp-btn-outline"><?= adminSvgIcon('download', 'wp-svg wp-svg-sm') ?><span>CSV</span></button>
-            <button type="button" id="mcqExportJsonBtn" class="wp-btn wp-btn-outline"><?= adminSvgIcon('download', 'wp-svg wp-svg-sm') ?><span>JSON</span></button>
-            <button type="button" id="mcqBulkSaveBtn" class="wp-btn wp-btn-primary">
+            <button type="button" id="mcqExportCsvBtn" class="wp-btn wp-btn-outline" data-i18n="mcq_csv"><?= adminSvgIcon('download', 'wp-svg wp-svg-sm') ?><span>CSV</span></button>
+            <button type="button" id="mcqExportJsonBtn" class="wp-btn wp-btn-outline" data-i18n="mcq_json"><?= adminSvgIcon('download', 'wp-svg wp-svg-sm') ?><span>JSON</span></button>
+            <button type="button" id="mcqBulkSaveBtn" class="wp-btn wp-btn-primary" data-i18n="mcq_save_tags">
               <?= adminSvgIcon('save', 'wp-svg wp-svg-sm') ?><span>Save Tags</span>
             </button>
-            <button type="button" id="mcqSaveAllBtn" class="wp-btn wp-btn-primary">
+            <button type="button" id="mcqSaveAllBtn" class="wp-btn wp-btn-primary" data-i18n="mcq_save_all">
               <?= adminSvgIcon('check-circle', 'wp-svg wp-svg-sm') ?><span>Save Full Chapter</span>
             </button>
           </div>
@@ -499,16 +499,16 @@ $classOptions = [
             <span id="mcqSelectedCount" class="wp-tabular">0 selected</span>
           </label>
           <div class="wp-toolbar">
-            <select id="mcqBulkTopicSel"><option value="">Apply topicId...</option></select>
+            <select id="mcqBulkTopicSel"><option value="" data-i18n="mcq_bulk_topic">Apply topicId...</option></select>
             <select id="mcqBulkTierSel">
-              <option value="">Apply tier...</option>
-              <option value="foundation">Foundation</option>
-              <option value="board">Board</option>
-              <option value="neet">NEET</option>
-              <option value="jee">JEE</option>
+              <option value="" data-i18n="mcq_bulk_tier">Apply tier...</option>
+              <option value="foundation" data-i18n="mcq_tier_foundation">Foundation</option>
+              <option value="board" data-i18n="mcq_tier_board">Board</option>
+              <option value="neet" data-i18n="mcq_tier_neet">NEET</option>
+              <option value="jee" data-i18n="mcq_tier_jee">JEE</option>
             </select>
-            <button type="button" id="mcqApplyBulkBtn" class="wp-btn wp-btn-sm">Apply to Selected</button>
-            <button type="button" id="mcqClearSelBtn" class="wp-btn wp-btn-ghost wp-btn-sm">Clear</button>
+            <button type="button" id="mcqApplyBulkBtn" class="wp-btn wp-btn-sm" data-i18n="mcq_bulk_apply">Apply to Selected</button>
+            <button type="button" id="mcqClearSelBtn" class="wp-btn wp-btn-ghost wp-btn-sm" data-i18n="mcq_bulk_clear">Clear</button>
           </div>
         </div>
 
@@ -522,34 +522,34 @@ $classOptions = [
           <div class="wp-card wp-stack">
             <div class="wp-card-head">
               <div>
-                <h2>Upload Media or Diagram</h2>
-                <p class="wp-muted">Allowed: PDF, PNG, JPG, JPEG, WEBP up to 5 MB.</p>
+                <h2 data-i18n="media_upload_title">Upload Media or Diagram</h2>
+                <p class="wp-muted" data-i18n="media_upload_desc">Allowed: PDF, PNG, JPG, JPEG, WEBP up to 5 MB.</p>
               </div>
             </div>
             <form id="mediaUploadForm" class="wp-stack">
               <label class="wp-dropzone" for="mediaFileInput">
                 <?= adminSvgIcon('upload') ?>
-                <strong>Choose a PDF or image file</strong>
-                <span id="mediaFileName" class="wp-muted">No file selected</span>
+                <strong data-i18n="media_choose_file">Choose a PDF or image file</strong>
+                <span id="mediaFileName" class="wp-muted" data-i18n="media_no_file">No file selected</span>
                 <input type="file" id="mediaFileInput" accept=".pdf,.png,.jpg,.jpeg,.webp" required />
               </label>
-              <button type="submit" class="wp-btn wp-btn-primary">Upload File</button>
+              <button type="submit" class="wp-btn wp-btn-primary" data-i18n="media_upload_btn">Upload File</button>
             </form>
             <div class="wp-divider"></div>
-            <h3>Uploaded Assets</h3>
+            <h3 data-i18n="media_uploaded_assets">Uploaded Assets</h3>
             <div id="mediaFilesList" class="wp-feed-list"></div>
           </div>
           <div class="wp-card wp-stack">
             <form id="ebookSaveForm" class="wp-stack">
               <div class="wp-card-head">
                 <div>
-                  <h2>Official Ebook Entry</h2>
-                  <p class="wp-muted">Add or update a textbook chapter link in official_ebooks.json.</p>
+                  <h2 data-i18n="media_ebook_title">Official Ebook Entry</h2>
+                  <p class="wp-muted" data-i18n="media_ebook_desc">Add or update a textbook chapter link in official_ebooks.json.</p>
                 </div>
               </div>
               <div class="wp-grid-2">
                 <label class="wp-field">
-                  <span>Subject</span>
+                  <span data-i18n="cms_subject">Subject</span>
                   <select name="subjectId" id="ebookSubjectSelect" required>
                     <option value="physics">physics</option>
                     <option value="chemistry">chemistry</option>
@@ -557,20 +557,20 @@ $classOptions = [
                     <option value="mathematics">mathematics</option>
                   </select>
                 </label>
-                <label class="wp-field"><span>Chapter #</span><input type="number" name="ch" value="1" min="1" required /></label>
+                <label class="wp-field"><span data-i18n="media_chapter_no">Chapter #</span><input type="number" name="ch" value="1" min="1" required /></label>
               </div>
               <div class="wp-grid-2">
-                <label class="wp-field"><span>Title (English)</span><input type="text" name="titleEn" required placeholder="Electric Charges and Fields" /></label>
-                <label class="wp-field"><span>Title (Hindi)</span><input type="text" name="titleHi" placeholder="विद्युत आवेश तथा क्षेत्र" /></label>
+                <label class="wp-field"><span data-i18n="cms_title_en">Title (English)</span><input type="text" name="titleEn" required placeholder="Electric Charges and Fields" /></label>
+                <label class="wp-field"><span data-i18n="cms_title_hi">Title (Hindi)</span><input type="text" name="titleHi" placeholder="विद्युत आवेश तथा क्षेत्र" /></label>
               </div>
-              <label class="wp-field"><span>English PDF URL</span><input type="text" name="urlEn" placeholder="https://ncert.nic.in/..." /></label>
-              <label class="wp-field"><span>Hindi PDF URL</span><input type="text" name="urlHi" placeholder="https://ncert.nic.in/..." /></label>
+              <label class="wp-field"><span data-i18n="media_url_en">English PDF URL</span><input type="text" name="urlEn" placeholder="https://ncert.nic.in/..." /></label>
+              <label class="wp-field"><span data-i18n="media_url_hi">Hindi PDF URL</span><input type="text" name="urlHi" placeholder="https://ncert.nic.in/..." /></label>
               <div class="wp-row-end">
-                <button type="submit" class="wp-btn wp-btn-primary">Save Ebook Entry</button>
+                <button type="submit" class="wp-btn wp-btn-primary" data-i18n="media_save_ebook">Save Ebook Entry</button>
               </div>
             </form>
             <div class="wp-divider"></div>
-            <h3>Official Ebook Chapters</h3>
+            <h3 data-i18n="media_ebook_chapters">Official Ebook Chapters</h3>
             <div id="ebooksList" class="wp-feed-list"></div>
           </div>
         </div>
@@ -581,15 +581,15 @@ $classOptions = [
         <div class="wp-card wp-stack">
           <div class="wp-card-head">
             <div>
-              <h2>Published Notices</h2>
-              <p class="wp-muted">Official announcements synced to bseb_2027_notices.json.</p>
+              <h2 data-i18n="feeds_title">Published Notices</h2>
+              <p class="wp-muted" data-i18n="feeds_desc">Official announcements synced to bseb_2027_notices.json.</p>
             </div>
             <div class="wp-toolbar">
               <div class="wp-input-icon wp-search-grow">
                 <?= adminSvgIcon('search', 'wp-svg wp-svg-sm') ?>
                 <input type="search" id="wpNoticeSearch" placeholder="Search notices by title, category, or circular..." />
               </div>
-              <button type="button" class="wp-btn wp-btn-primary" data-quick-jump="dashboard">
+              <button type="button" class="wp-btn wp-btn-primary" data-quick-jump="dashboard" data-i18n="feeds_new">
                 <?= adminSvgIcon('plus', 'wp-svg wp-svg-sm') ?><span>New Notice</span>
               </button>
             </div>
@@ -603,14 +603,14 @@ $classOptions = [
         <div class="wp-card wp-stack">
           <div class="wp-card-head">
             <div>
-              <h2>Active Teams &amp; Batches</h2>
-              <p class="wp-muted">Group test cohorts and invite codes across classes.</p>
+              <h2 data-i18n="teams_title">Active Teams &amp; Batches</h2>
+              <p class="wp-muted" data-i18n="teams_desc">Group test cohorts and invite codes across classes.</p>
             </div>
             <div class="wp-toolbar">
-              <button type="button" id="wpOpenCreateTeamBtn" class="wp-btn wp-btn-primary">
+              <button type="button" id="wpOpenCreateTeamBtn" class="wp-btn wp-btn-primary" data-i18n="teams_new">
                 <?= adminSvgIcon('plus', 'wp-svg wp-svg-sm') ?><span>New Team / Batch</span>
               </button>
-              <a href="/team" class="wp-btn">
+              <a href="/team" class="wp-btn" data-i18n="teams_hub">
                 <?= adminSvgIcon('external', 'wp-svg wp-svg-sm') ?><span>Team Hub</span>
               </a>
             </div>
@@ -628,14 +628,14 @@ $classOptions = [
               <input type="search" id="wpUserSearch" placeholder="Search users by name or email..." />
             </div>
             <div class="wp-seg" id="wpUserStatusSeg" role="group" aria-label="Filter by status">
-              <button type="button" class="wp-seg-btn is-active" data-user-status="">All</button>
-              <button type="button" class="wp-seg-btn" data-user-status="0">Active</button>
-              <button type="button" class="wp-seg-btn" data-user-status="1">Suspended</button>
+              <button type="button" class="wp-seg-btn is-active" data-user-status="" data-i18n="users_all_roles">All</button>
+              <button type="button" class="wp-seg-btn" data-user-status="0" data-i18n="users_status_active">Active</button>
+              <button type="button" class="wp-seg-btn" data-user-status="1" data-i18n="users_status_suspended">Suspended</button>
             </div>
-            <button type="button" id="wpUserFilterBtn" class="wp-btn">
+            <button type="button" id="wpUserFilterBtn" class="wp-btn" data-i18n="reports_refresh">
               <?= adminSvgIcon('refresh', 'wp-svg wp-svg-sm') ?><span>Refresh</span>
             </button>
-            <button type="button" id="wpOpenCreateUserBtn" class="wp-btn wp-btn-primary">
+            <button type="button" id="wpOpenCreateUserBtn" class="wp-btn wp-btn-primary" data-i18n="users_add_user">
               <?= adminSvgIcon('plus', 'wp-svg wp-svg-sm') ?><span>Add User</span>
             </button>
           </div>
@@ -647,10 +647,10 @@ $classOptions = [
         <div class="wp-card wp-stack">
           <div class="wp-card-head">
             <div>
-              <h2>Roles &amp; Capabilities Matrix</h2>
-              <p class="wp-muted">Manage built-in permissions and create or clone custom staff roles.</p>
+              <h2 data-i18n="users_matrix_title">Roles &amp; Capabilities Matrix</h2>
+              <p class="wp-muted" data-i18n="users_matrix_desc">Manage built-in permissions and create or clone custom staff roles.</p>
             </div>
-            <button type="button" id="wpOpenCreateRoleBtn" class="wp-btn wp-btn-primary">
+            <button type="button" id="wpOpenCreateRoleBtn" class="wp-btn wp-btn-primary" data-i18n="users_new_role">
               <?= adminSvgIcon('plus', 'wp-svg wp-svg-sm') ?><span>New Custom Role</span>
             </button>
           </div>
@@ -662,14 +662,14 @@ $classOptions = [
       <section class="wp-panel" data-wp-panel="reports" hidden>
         <div class="wp-card wp-selector-actions">
           <div class="wp-seg" id="wpReportFilterSeg" role="group" aria-label="Report status filter">
-            <button type="button" class="wp-seg-btn is-active" data-report-st="pending">Pending</button>
-            <button type="button" class="wp-seg-btn" data-report-st="">All</button>
-            <button type="button" class="wp-seg-btn" data-report-st="approved">Approved</button>
-            <button type="button" class="wp-seg-btn" data-report-st="resolved">Resolved</button>
-            <button type="button" class="wp-seg-btn" data-report-st="rejected">Rejected</button>
+            <button type="button" class="wp-seg-btn is-active" data-report-st="pending" data-i18n="reports_pending">Pending</button>
+            <button type="button" class="wp-seg-btn" data-report-st="" data-i18n="users_all_roles">All</button>
+            <button type="button" class="wp-seg-btn" data-report-st="approved" data-i18n="reports_approved">Approved</button>
+            <button type="button" class="wp-seg-btn" data-report-st="resolved" data-i18n="reports_resolved">Resolved</button>
+            <button type="button" class="wp-seg-btn" data-report-st="rejected" data-i18n="reports_rejected">Rejected</button>
           </div>
           <input type="hidden" id="wpReportFilter" value="pending" />
-          <button type="button" id="wpReportLoadBtn" class="wp-btn">
+          <button type="button" id="wpReportLoadBtn" class="wp-btn" data-i18n="reports_refresh">
             <?= adminSvgIcon('refresh', 'wp-svg wp-svg-sm') ?><span>Refresh</span>
           </button>
         </div>
@@ -681,62 +681,62 @@ $classOptions = [
         <form id="wpFlagsForm" class="wp-card wp-stack">
           <div class="wp-card-head">
             <div>
-              <h2>Appearance &amp; Feature Flags</h2>
-              <p class="wp-muted">Control banners, guest preview access, and default CBT exam parameters.</p>
+              <h2 data-i18n="appearance_title">Appearance &amp; Feature Flags</h2>
+              <p class="wp-muted" data-i18n="appearance_desc">Control banners, guest preview access, and default CBT exam parameters.</p>
             </div>
           </div>
           <div class="wp-switch-list">
             <label class="wp-switch-row">
               <div>
-                <strong>Maintenance Mode</strong>
-                <span class="wp-muted">Show a maintenance banner across learner pages</span>
+                <strong data-i18n="appearance_maintenance">Maintenance Mode</strong>
+                <span class="wp-muted" data-i18n="appearance_maintenance_desc">Show a maintenance banner across learner pages</span>
               </div>
               <input type="checkbox" class="wp-switch" name="maintenance_mode" />
             </label>
             <label class="wp-switch-row">
               <div>
-                <strong>Exam Countdown Banner</strong>
-                <span class="wp-muted">Display upcoming BSEB/NEET/JEE countdown on portal home</span>
+                <strong data-i18n="appearance_countdown">Exam Countdown Banner</strong>
+                <span class="wp-muted" data-i18n="appearance_countdown_desc">Display upcoming BSEB/NEET/JEE countdown on portal home</span>
               </div>
               <input type="checkbox" class="wp-switch" name="countdown_banner_enabled" />
             </label>
             <label class="wp-switch-row">
               <div>
-                <strong>Guest Notes &amp; Quiz Preview</strong>
-                <span class="wp-muted">Allow visitors to read notes and try quizzes before signing in</span>
+                <strong data-i18n="appearance_guest">Guest Notes &amp; Quiz Preview</strong>
+                <span class="wp-muted" data-i18n="appearance_guest_desc">Allow visitors to read notes and try quizzes before signing in</span>
               </div>
               <input type="checkbox" class="wp-switch" name="guest_access_enabled" />
             </label>
           </div>
           <div class="wp-grid-2">
-            <label class="wp-field"><span>Countdown Banner Text (English)</span><input type="text" name="countdown_banner_text" placeholder="BSEB 2027 Boards start in..." /></label>
-            <label class="wp-field"><span>Countdown Banner Text (Hindi)</span><input type="text" name="countdown_banner_text_hi" placeholder="BSEB 2027 बोर्ड परीक्षा शुरू होने में..." /></label>
+            <label class="wp-field"><span data-i18n="appearance_countdown_text_en">Countdown Banner Text (English)</span><input type="text" name="countdown_banner_text" placeholder="BSEB 2027 Boards start in..." /></label>
+            <label class="wp-field"><span data-i18n="appearance_countdown_text_hi">Countdown Banner Text (Hindi)</span><input type="text" name="countdown_banner_text_hi" placeholder="BSEB 2027 बोर्ड परीक्षा शुरू होने में..." /></label>
           </div>
           <div class="wp-grid-3">
-            <label class="wp-field"><span>Countdown Target Date</span><input type="date" name="countdown_target_date" /></label>
+            <label class="wp-field"><span data-i18n="appearance_countdown_date">Countdown Target Date</span><input type="date" name="countdown_target_date" /></label>
             <label class="wp-field">
-              <span>Default Theme</span>
+              <span data-i18n="appearance_theme">Default Theme</span>
               <select name="default_theme">
-                <option value="system">System</option>
-                <option value="light">Light</option>
-                <option value="dark">Dark</option>
+                <option value="system" data-i18n="theme_system">System</option>
+                <option value="light" data-i18n="theme_light">Light</option>
+                <option value="dark" data-i18n="theme_dark">Dark</option>
               </select>
             </label>
             <label class="wp-field">
-              <span>Default CBT Tier</span>
+              <span data-i18n="appearance_cbt_tier">Default CBT Tier</span>
               <select name="default_cbt_tier">
-                <option value="foundation">Foundation</option>
-                <option value="board">Board</option>
-                <option value="neet">NEET</option>
-                <option value="jee">JEE</option>
+                <option value="foundation" data-i18n="mcq_tier_foundation">Foundation</option>
+                <option value="board" data-i18n="mcq_tier_board">Board</option>
+                <option value="neet" data-i18n="mcq_tier_neet">NEET</option>
+                <option value="jee" data-i18n="mcq_tier_jee">JEE</option>
               </select>
             </label>
           </div>
           <div class="wp-grid-3">
-            <label class="wp-field"><span>Default CBT Question Count</span><input type="number" name="default_cbt_count" min="5" max="60" value="15" /></label>
+            <label class="wp-field"><span data-i18n="appearance_cbt_count">Default CBT Question Count</span><input type="number" name="default_cbt_count" min="5" max="60" value="15" /></label>
           </div>
           <div class="wp-row-end">
-            <button type="submit" class="wp-btn wp-btn-primary">
+            <button type="submit" class="wp-btn wp-btn-primary" data-i18n="appearance_save">
               <?= adminSvgIcon('save', 'wp-svg wp-svg-sm') ?><span>Save Feature Flags</span>
             </button>
           </div>
@@ -749,22 +749,22 @@ $classOptions = [
           <div class="wp-card wp-stack">
             <div class="wp-card-head">
               <div>
-                <h2>Database Backup &amp; Export</h2>
-                <p class="wp-muted">Exports users (without password hashes), roles, settings, teams, reports, and recent audit logs.</p>
+                <h2 data-i18n="tools_backup_title">Database Backup &amp; Export</h2>
+                <p class="wp-muted" data-i18n="tools_backup_desc">Exports users (without password hashes), roles, settings, teams, reports, and recent audit logs.</p>
               </div>
             </div>
             <div class="wp-row-start">
-              <button type="button" id="wpExportBtn" class="wp-btn wp-btn-primary">
+              <button type="button" id="wpExportBtn" class="wp-btn wp-btn-primary" data-i18n="tools_download_backup">
                 <?= adminSvgIcon('download', 'wp-svg wp-svg-sm') ?><span>Download Backup JSON</span>
               </button>
             </div>
             <div class="wp-divider"></div>
             <div class="wp-stack">
-              <h3>Restore / Import JSON</h3>
-              <p class="wp-muted">Restores settings, custom roles, teams, and report statuses from a valid backup JSON.</p>
+              <h3 data-i18n="tools_restore_title">Restore / Import JSON</h3>
+              <p class="wp-muted" data-i18n="tools_restore_desc">Restores settings, custom roles, teams, and report statuses from a valid backup JSON.</p>
               <div class="wp-row-start">
                 <input type="file" id="wpImportBackupFile" accept=".json,application/json" />
-                <button type="button" id="wpImportBackupBtn" class="wp-btn wp-btn-danger">
+                <button type="button" id="wpImportBackupBtn" class="wp-btn wp-btn-danger" data-i18n="tools_restore_btn">
                   <?= adminSvgIcon('upload', 'wp-svg wp-svg-sm') ?><span>Restore / Import JSON</span>
                 </button>
               </div>
@@ -773,8 +773,8 @@ $classOptions = [
           <div class="wp-card wp-stack">
             <div class="wp-card-head">
               <div>
-                <h2>Data Health Check</h2>
-                <p class="wp-muted">Runtime driver and required notes_data files.</p>
+                <h2 data-i18n="tools_health_title">Data Health Check</h2>
+                <p class="wp-muted" data-i18n="tools_health_desc">Runtime driver and required notes_data files.</p>
               </div>
             </div>
             <div id="wpHealthTable" class="wp-feed-list"></div>
@@ -783,8 +783,8 @@ $classOptions = [
         <div class="wp-card wp-stack">
           <div class="wp-card-head">
             <div>
-              <h2>Audit Logs</h2>
-              <p class="wp-muted">Chronological record of admin, CMS, and moderation actions.</p>
+              <h2 data-i18n="tools_audit_title">Audit Logs</h2>
+              <p class="wp-muted" data-i18n="tools_audit_desc">Chronological record of admin, CMS, and moderation actions.</p>
             </div>
           </div>
           <div id="wpAuditTable"></div>
@@ -796,25 +796,25 @@ $classOptions = [
         <form id="wpSettingsForm" class="wp-card wp-stack wp-form-narrow">
           <div class="wp-card-head">
             <div>
-              <h2>General Settings</h2>
-              <p class="wp-muted">Core branding, default language, and team invitation link configuration.</p>
+              <h2 data-i18n="settings_title">General Settings</h2>
+              <p class="wp-muted" data-i18n="settings_desc">Core branding, default language, and team invitation link configuration.</p>
             </div>
           </div>
-          <label class="wp-field"><span>Site Title</span><input type="text" name="site_title" placeholder="AbhyasOS" /></label>
-          <label class="wp-field"><span>Team Invite Base URL</span><input type="url" name="invite_base_url" placeholder="https://abhyasos.dpdns.org" /></label>
+          <label class="wp-field"><span data-i18n="settings_site_title">Site Title</span><input type="text" name="site_title" placeholder="AbhyasOS" /></label>
+          <label class="wp-field"><span data-i18n="settings_invite_url">Team Invite Base URL</span><input type="url" name="invite_base_url" placeholder="https://abhyasos.dpdns.org" /></label>
           <div class="wp-grid-2">
-            <label class="wp-field"><span>Site Logo URL</span><input type="text" name="site_logo" placeholder="/uploads/logo.png or https://..." /></label>
-            <label class="wp-field"><span>Site Favicon URL</span><input type="text" name="site_favicon" placeholder="/favicon.ico or https://..." /></label>
+            <label class="wp-field"><span data-i18n="settings_logo_url">Site Logo URL</span><input type="text" name="site_logo" placeholder="/uploads/logo.png or https://..." /></label>
+            <label class="wp-field"><span data-i18n="settings_favicon_url">Site Favicon URL</span><input type="text" name="site_favicon" placeholder="/favicon.ico or https://..." /></label>
           </div>
           <label class="wp-field">
-            <span>Default Language</span>
+            <span data-i18n="settings_default_lang">Default Language</span>
             <select name="default_language">
-              <option value="hi">Hindi (हिंदी)</option>
-              <option value="en">English</option>
+              <option value="hi" data-i18n="settings_hi">Hindi (हिंदी)</option>
+              <option value="en" data-i18n="settings_en">English</option>
             </select>
           </label>
           <div class="wp-row-end">
-            <button type="submit" class="wp-btn wp-btn-primary">
+            <button type="submit" class="wp-btn wp-btn-primary" data-i18n="settings_save">
               <?= adminSvgIcon('save', 'wp-svg wp-svg-sm') ?><span>Save Settings</span>
             </button>
           </div>
@@ -829,7 +829,7 @@ $classOptions = [
     <div class="wp-modal-card">
       <div class="wp-modal-head">
         <div>
-          <h2 id="wpUserModalTitle">Manage User</h2>
+          <h2 id="wpUserModalTitle" data-i18n="users_manage_user">Manage User</h2>
           <p id="wpUserModalSub" class="wp-muted"></p>
         </div>
         <button type="button" class="wp-modal-close" data-close-modal="wpUserModal" aria-label="Close modal"><?= adminSvgIcon('x') ?></button>
@@ -837,23 +837,23 @@ $classOptions = [
       <form id="wpUserModalForm" class="wp-stack">
         <input type="hidden" id="wpModalUserId" />
         <label class="wp-field">
-          <span>Assigned Role</span>
+          <span data-i18n="users_assigned_role">Assigned Role</span>
           <select id="wpModalUserRole"></select>
         </label>
         <label class="wp-switch-row">
           <div>
-            <strong>Suspend Account</strong>
-            <span class="wp-muted">Blocks sign-in and portal access until lifted</span>
+            <strong data-i18n="users_suspend_account">Suspend Account</strong>
+            <span class="wp-muted" data-i18n="users_suspend_desc">Blocks sign-in and portal access until lifted</span>
           </div>
           <input type="checkbox" class="wp-switch" id="wpModalUserBanned" />
         </label>
         <label class="wp-field" id="wpModalBanReasonWrap">
-          <span>Suspension Reason</span>
+          <span data-i18n="users_suspend_reason">Suspension Reason</span>
           <textarea id="wpModalBanReason" rows="2" maxlength="255" placeholder="Optional note shown in audit records..."></textarea>
         </label>
         <div class="wp-modal-foot">
-          <button type="button" class="wp-btn wp-btn-ghost" data-close-modal="wpUserModal">Cancel</button>
-          <button type="submit" class="wp-btn wp-btn-primary">Save Changes</button>
+          <button type="button" class="wp-btn wp-btn-ghost" data-close-modal="wpUserModal" data-i18n="users_cancel">Cancel</button>
+          <button type="submit" class="wp-btn wp-btn-primary" data-i18n="users_save_changes">Save Changes</button>
         </div>
       </form>
     </div>
@@ -865,7 +865,7 @@ $classOptions = [
     <div class="wp-modal-card wp-modal-sm">
       <div class="wp-modal-head">
         <div>
-          <h2 id="wpPwModalTitle">Reset User Password</h2>
+          <h2 id="wpPwModalTitle" data-i18n="users_reset_pw">Reset User Password</h2>
           <p id="wpPwModalSub" class="wp-muted"></p>
         </div>
         <button type="button" class="wp-modal-close" data-close-modal="wpPasswordModal" aria-label="Close modal"><?= adminSvgIcon('x') ?></button>
@@ -873,12 +873,12 @@ $classOptions = [
       <form id="wpPasswordForm" class="wp-stack">
         <input type="hidden" id="wpPwUserId" />
         <label class="wp-field">
-          <span>New Password (8–128 chars)</span>
+          <span data-i18n="users_new_pw">New Password (8–128 chars)</span>
           <input type="password" id="wpPwInput" required minlength="8" maxlength="128" autocomplete="new-password" placeholder="Enter temporary password" />
         </label>
         <div class="wp-modal-foot">
-          <button type="button" class="wp-btn wp-btn-ghost" data-close-modal="wpPasswordModal">Cancel</button>
-          <button type="submit" class="wp-btn wp-btn-primary">Update Password</button>
+          <button type="button" class="wp-btn wp-btn-ghost" data-close-modal="wpPasswordModal" data-i18n="users_cancel">Cancel</button>
+          <button type="submit" class="wp-btn wp-btn-primary" data-i18n="users_update_pw">Update Password</button>
         </div>
       </form>
     </div>
@@ -890,27 +890,27 @@ $classOptions = [
     <div class="wp-modal-card">
       <div class="wp-modal-head">
         <div>
-          <h2 id="wpRoleModalTitle">Create Custom Role</h2>
-          <p class="wp-muted">Configure granular capabilities or clone permissions from an existing role.</p>
+          <h2 id="wpRoleModalTitle" data-i18n="users_new_role">Create Custom Role</h2>
+          <p class="wp-muted" data-i18n="users_matrix_desc">Configure granular capabilities or clone permissions from an existing role.</p>
         </div>
         <button type="button" class="wp-modal-close" data-close-modal="wpRoleModal" aria-label="Close modal"><?= adminSvgIcon('x') ?></button>
       </div>
       <form id="wpRoleBuilderForm" class="wp-stack">
         <div class="wp-grid-2">
-          <label class="wp-field"><span>Role Key</span><input type="text" name="roleKey" required pattern="[a-z0-9_]{2,48}" placeholder="content_reviewer" /></label>
-          <label class="wp-field"><span>Display Name</span><input type="text" name="displayName" required maxlength="80" placeholder="Content Reviewer" /></label>
+          <label class="wp-field"><span data-i18n="users_role_key">Role Key</span><input type="text" name="roleKey" required pattern="[a-z0-9_]{2,48}" placeholder="content_reviewer" /></label>
+          <label class="wp-field"><span data-i18n="users_display_name">Display Name</span><input type="text" name="displayName" required maxlength="80" placeholder="Content Reviewer" /></label>
         </div>
         <label class="wp-field">
-          <span>Clone Capabilities From (optional)</span>
-          <select name="cloneFrom" id="wpCloneFrom"><option value="">Custom checkboxes below</option></select>
+          <span data-i18n="users_clone_from">Clone Capabilities From (optional)</span>
+          <select name="cloneFrom" id="wpCloneFrom"><option value="" data-i18n="users_clone_placeholder">Custom checkboxes below</option></select>
         </label>
         <div class="wp-field">
-          <span>Capabilities</span>
+          <span data-i18n="users_capabilities">Capabilities</span>
           <div id="wpCapCheckboxes" class="wp-cap-grid"></div>
         </div>
         <div class="wp-modal-foot">
-          <button type="button" class="wp-btn wp-btn-ghost" data-close-modal="wpRoleModal">Cancel</button>
-          <button type="submit" class="wp-btn wp-btn-primary">Save Role</button>
+          <button type="button" class="wp-btn wp-btn-ghost" data-close-modal="wpRoleModal" data-i18n="users_cancel">Cancel</button>
+          <button type="submit" class="wp-btn wp-btn-primary" data-i18n="users_save_changes">Save Role</button>
         </div>
       </form>
     </div>
@@ -922,21 +922,21 @@ $classOptions = [
     <div class="wp-modal-card">
       <div class="wp-modal-head">
         <div>
-          <h2 id="wpImgModalTitle">Insert Image or Diagram</h2>
-          <p class="wp-muted">Paste an image URL or choose from uploaded assets.</p>
+          <h2 id="wpImgModalTitle" data-i18n="image_modal_title">Insert Image or Diagram</h2>
+          <p class="wp-muted" data-i18n="image_modal_desc">Paste an image URL or choose from uploaded assets.</p>
         </div>
         <button type="button" class="wp-modal-close" data-close-modal="wpImageModal" aria-label="Close modal"><?= adminSvgIcon('x') ?></button>
       </div>
       <form id="wpImageForm" class="wp-stack">
-        <label class="wp-field"><span>Image URL</span><input type="text" id="wpImgUrl" required placeholder="/uploads/diagram_abc123.png or https://..." /></label>
-        <label class="wp-field"><span>Alt Text / Caption</span><input type="text" id="wpImgAlt" placeholder="Electric field lines around a dipole" /></label>
+        <label class="wp-field"><span data-i18n="image_url">Image URL</span><input type="text" id="wpImgUrl" required placeholder="/uploads/diagram_abc123.png or https://..." /></label>
+        <label class="wp-field"><span data-i18n="image_alt">Alt Text / Caption</span><input type="text" id="wpImgAlt" placeholder="Electric field lines around a dipole" /></label>
         <div class="wp-field">
-          <span>Pick from Uploaded Media</span>
+          <span data-i18n="image_pick">Pick from Uploaded Media</span>
           <div id="wpImgLibrary" class="wp-img-picker"></div>
         </div>
         <div class="wp-modal-foot">
-          <button type="button" class="wp-btn wp-btn-ghost" data-close-modal="wpImageModal">Cancel</button>
-          <button type="submit" class="wp-btn wp-btn-primary">Insert Image</button>
+          <button type="button" class="wp-btn wp-btn-ghost" data-close-modal="wpImageModal" data-i18n="users_cancel">Cancel</button>
+          <button type="submit" class="wp-btn wp-btn-primary" data-i18n="image_insert">Insert Image</button>
         </div>
       </form>
     </div>
@@ -948,31 +948,31 @@ $classOptions = [
     <div class="wp-modal-card">
       <div class="wp-modal-head">
         <div>
-          <h2 id="wpImportTitle">Import MCQs (CSV / JSON)</h2>
-          <p class="wp-muted">Upload a file or paste JSON array / CSV with headers: question, questionEn, optA..optD, optAEn..optDEn, correctIndex, explanation, explanationEn, topicId, tier.</p>
+          <h2 id="wpImportTitle" data-i18n="import_modal_title">Import MCQs (CSV / JSON)</h2>
+          <p class="wp-muted" data-i18n="import_modal_desc">Upload a file or paste JSON array / CSV with headers: question, questionEn, optA..optD, optAEn..optDEn, correctIndex, explanation, explanationEn, topicId, tier.</p>
         </div>
         <button type="button" class="wp-modal-close" data-close-modal="wpMcqImportModal" aria-label="Close modal"><?= adminSvgIcon('x') ?></button>
       </div>
       <form id="wpMcqImportForm" class="wp-stack">
         <label class="wp-field">
-          <span>Choose CSV or JSON file</span>
+          <span data-i18n="import_choose_file">Choose CSV or JSON file</span>
           <input type="file" id="wpImportFile" accept=".csv,.json,text/csv,application/json" />
         </label>
         <label class="wp-field">
-          <span>Or paste CSV / JSON content</span>
+          <span data-i18n="import_paste">Or paste CSV / JSON content</span>
           <textarea id="wpImportText" rows="7" class="wp-code" placeholder='[{"question":"...","questionEn":"...","options":["A","B","C","D"],"optionsEn":["A","B","C","D"],"correctIndex":0,"tier":"board"}]'></textarea>
         </label>
         <label class="wp-field">
-          <span>Import Mode</span>
+          <span data-i18n="import_mode">Import Mode</span>
           <select id="wpImportMode">
-            <option value="append">Append to existing chapter MCQs</option>
-            <option value="replace">Replace all chapter MCQs</option>
+            <option value="append" data-i18n="import_mode_append">Append to existing chapter MCQs</option>
+            <option value="replace" data-i18n="import_mode_replace">Replace all chapter MCQs</option>
           </select>
         </label>
         <p id="wpImportPreview" class="wp-muted"></p>
         <div class="wp-modal-foot">
-          <button type="button" class="wp-btn wp-btn-ghost" data-close-modal="wpMcqImportModal">Cancel</button>
-          <button type="submit" class="wp-btn wp-btn-primary">Import MCQs</button>
+          <button type="button" class="wp-btn wp-btn-ghost" data-close-modal="wpMcqImportModal" data-i18n="users_cancel">Cancel</button>
+          <button type="submit" class="wp-btn wp-btn-primary" data-i18n="import_btn">Import MCQs</button>
         </div>
       </form>
     </div>
@@ -984,23 +984,23 @@ $classOptions = [
     <div class="wp-modal-card">
       <div class="wp-modal-head">
         <div>
-          <h2 id="wpCreateUserTitle">Add New User</h2>
-          <p class="wp-muted">Create a student or staff account directly.</p>
+          <h2 id="wpCreateUserTitle" data-i18n="users_add_user">Add New User</h2>
+          <p class="wp-muted" data-i18n="users_add_user_desc">Create a student or staff account directly.</p>
         </div>
         <button type="button" class="wp-modal-close" data-close-modal="wpCreateUserModal" aria-label="Close modal"><?= adminSvgIcon('x') ?></button>
       </div>
       <form id="wpCreateUserForm" class="wp-stack">
         <div class="wp-grid-2">
-          <label class="wp-field"><span>Full Name</span><input type="text" name="name" required minlength="2" maxlength="120" placeholder="Student or Staff Name" /></label>
-          <label class="wp-field"><span>Email Address</span><input type="email" name="email" required maxlength="190" placeholder="user@abhyasos.in" /></label>
+          <label class="wp-field"><span data-i18n="users_full_name">Full Name</span><input type="text" name="name" required minlength="2" maxlength="120" placeholder="Student or Staff Name" /></label>
+          <label class="wp-field"><span data-i18n="users_email">Email Address</span><input type="email" name="email" required maxlength="190" placeholder="user@abhyasos.in" /></label>
         </div>
         <div class="wp-grid-2">
-          <label class="wp-field"><span>Password (8–128 chars)</span><input type="password" name="password" required minlength="8" maxlength="128" autocomplete="new-password" /></label>
-          <label class="wp-field"><span>Role</span><select name="role" id="wpCreateUserRole"></select></label>
+          <label class="wp-field"><span data-i18n="users_password">Password (8–128 chars)</span><input type="password" name="password" required minlength="8" maxlength="128" autocomplete="new-password" /></label>
+          <label class="wp-field"><span data-i18n="users_role">Role</span><select name="role" id="wpCreateUserRole"></select></label>
         </div>
         <div class="wp-grid-2">
           <label class="wp-field">
-            <span>Class</span>
+            <span data-i18n="users_class">Class</span>
             <select name="studentClass">
               <?php foreach ($classOptions as $val => $lbl): ?>
                 <option value="<?= Http::esc($val) ?>"><?= Http::esc($lbl) ?></option>
@@ -1008,18 +1008,18 @@ $classOptions = [
             </select>
           </label>
           <label class="wp-field">
-            <span>Board</span>
+            <span data-i18n="users_board">Board</span>
             <select name="board">
               <option value="bseb">BSEB</option>
               <option value="cbse">CBSE</option>
-              <option value="neet">NEET</option>
-              <option value="jee">JEE</option>
+              <option value="neet" data-i18n="mcq_tier_neet">NEET</option>
+              <option value="jee" data-i18n="mcq_tier_jee">JEE</option>
             </select>
           </label>
         </div>
         <div class="wp-modal-foot">
-          <button type="button" class="wp-btn wp-btn-ghost" data-close-modal="wpCreateUserModal">Cancel</button>
-          <button type="submit" class="wp-btn wp-btn-primary">Create User</button>
+          <button type="button" class="wp-btn wp-btn-ghost" data-close-modal="wpCreateUserModal" data-i18n="users_cancel">Cancel</button>
+          <button type="submit" class="wp-btn wp-btn-primary" data-i18n="users_create_user">Create User</button>
         </div>
       </form>
     </div>
@@ -1031,25 +1031,25 @@ $classOptions = [
     <div class="wp-modal-card">
       <div class="wp-modal-head">
         <div>
-          <h2 id="wpNoticeModalTitle">Edit Notice</h2>
-          <p class="wp-muted">Update official circular or notice details.</p>
+          <h2 id="wpNoticeModalTitle" data-i18n="users_edit_notice">Edit Notice</h2>
+          <p class="wp-muted" data-i18n="users_notice_desc">Update official circular or notice details.</p>
         </div>
         <button type="button" class="wp-modal-close" data-close-modal="wpNoticeModal" aria-label="Close modal"><?= adminSvgIcon('x') ?></button>
       </div>
       <form id="wpNoticeModalForm" class="wp-stack">
         <input type="hidden" name="id" />
-        <label class="wp-field"><span>Title (English)</span><input type="text" name="titleEn" required maxlength="300" /></label>
-        <label class="wp-field"><span>Title (Hindi)</span><input type="text" name="titleHi" maxlength="300" /></label>
+        <label class="wp-field"><span data-i18n="cms_title_en">Title (English)</span><input type="text" name="titleEn" required maxlength="300" /></label>
+        <label class="wp-field"><span data-i18n="cms_title_hi">Title (Hindi)</span><input type="text" name="titleHi" maxlength="300" /></label>
         <div class="wp-grid-3">
-          <label class="wp-field"><span>Category</span><input type="text" name="category" maxlength="80" /></label>
-          <label class="wp-field"><span>Circular No</span><input type="text" name="circularNo" maxlength="40" /></label>
-          <label class="wp-field"><span>Issued Date</span><input type="date" name="issuedDate" /></label>
+          <label class="wp-field"><span data-i18n="dashboard_category">Category</span><input type="text" name="category" maxlength="80" /></label>
+          <label class="wp-field"><span data-i18n="dashboard_circular_no">Circular No</span><input type="text" name="circularNo" maxlength="40" /></label>
+          <label class="wp-field"><span data-i18n="users_notice_issued">Issued Date</span><input type="date" name="issuedDate" /></label>
         </div>
-        <label class="wp-field"><span>Official URL</span><input type="url" name="url" placeholder="https://..." /></label>
-        <label class="wp-field"><span>Summary</span><textarea name="summaryEn" rows="3" maxlength="800"></textarea></label>
+        <label class="wp-field"><span data-i18n="dashboard_official_url">Official URL</span><input type="url" name="url" placeholder="https://..." /></label>
+        <label class="wp-field"><span data-i18n="dashboard_summary">Summary</span><textarea name="summaryEn" rows="3" maxlength="800"></textarea></label>
         <div class="wp-modal-foot">
-          <button type="button" class="wp-btn wp-btn-ghost" data-close-modal="wpNoticeModal">Cancel</button>
-          <button type="submit" class="wp-btn wp-btn-primary">Save Notice</button>
+          <button type="button" class="wp-btn wp-btn-ghost" data-close-modal="wpNoticeModal" data-i18n="users_cancel">Cancel</button>
+          <button type="submit" class="wp-btn wp-btn-primary" data-i18n="users_save_notice">Save Notice</button>
         </div>
       </form>
     </div>
@@ -1061,17 +1061,17 @@ $classOptions = [
     <div class="wp-modal-card">
       <div class="wp-modal-head">
         <div>
-          <h2 id="wpTeamModalTitle">New Team / Batch</h2>
-          <p class="wp-muted">Configure cohort track, tier, and capacity.</p>
+          <h2 id="wpTeamModalTitle" data-i18n="teams_modal_title">New Team / Batch</h2>
+          <p class="wp-muted" data-i18n="teams_modal_desc">Configure cohort track, tier, and capacity.</p>
         </div>
         <button type="button" class="wp-modal-close" data-close-modal="wpTeamModal" aria-label="Close modal"><?= adminSvgIcon('x') ?></button>
       </div>
       <form id="wpTeamModalForm" class="wp-stack">
         <input type="hidden" name="id" value="0" />
-        <label class="wp-field"><span>Team / Batch Name</span><input type="text" name="name" required minlength="2" maxlength="120" placeholder="Class 12 Physics Batch A" /></label>
+        <label class="wp-field"><span data-i18n="teams_modal_team_name">Team / Batch Name</span><input type="text" name="name" required minlength="2" maxlength="120" placeholder="Class 12 Physics Batch A" /></label>
         <div class="wp-grid-2">
           <label class="wp-field">
-            <span>Class</span>
+            <span data-i18n="users_class">Class</span>
             <select name="classId">
               <?php foreach ($classOptions as $val => $lbl): ?>
                 <option value="<?= Http::esc($val) ?>"><?= Http::esc($lbl) ?></option>
@@ -1079,7 +1079,7 @@ $classOptions = [
             </select>
           </label>
           <label class="wp-field">
-            <span>Subject</span>
+            <span data-i18n="cms_subject">Subject</span>
             <select name="subjectId">
               <option value="physics">Physics</option>
               <option value="chemistry">Chemistry</option>
@@ -1093,19 +1093,19 @@ $classOptions = [
         </div>
         <div class="wp-grid-2">
           <label class="wp-field">
-            <span>Tier</span>
+            <span data-i18n="teams_modal_tier">Tier</span>
             <select name="tier">
-              <option value="foundation">Foundation</option>
-              <option value="board" selected>Board</option>
-              <option value="neet">NEET</option>
-              <option value="jee">JEE</option>
+              <option value="foundation" data-i18n="mcq_tier_foundation">Foundation</option>
+              <option value="board" selected data-i18n="mcq_tier_board">Board</option>
+              <option value="neet" data-i18n="mcq_tier_neet">NEET</option>
+              <option value="jee" data-i18n="mcq_tier_jee">JEE</option>
             </select>
           </label>
-          <label class="wp-field"><span>Max Members</span><input type="number" name="maxMembers" min="2" max="500" value="50" required /></label>
+          <label class="wp-field"><span data-i18n="teams_modal_max_members">Max Members</span><input type="number" name="maxMembers" min="2" max="500" value="50" required /></label>
         </div>
         <div class="wp-modal-foot">
-          <button type="button" class="wp-btn wp-btn-ghost" data-close-modal="wpTeamModal">Cancel</button>
-          <button type="submit" class="wp-btn wp-btn-primary">Save Team</button>
+          <button type="button" class="wp-btn wp-btn-ghost" data-close-modal="wpTeamModal" data-i18n="users_cancel">Cancel</button>
+          <button type="submit" class="wp-btn wp-btn-primary" data-i18n="teams_save">Save Team</button>
         </div>
       </form>
     </div>
@@ -1116,13 +1116,13 @@ $classOptions = [
     <div class="wp-modal-backdrop" data-close-modal="wpConfirmModal"></div>
     <div class="wp-modal-card wp-modal-sm">
       <div class="wp-modal-head">
-        <h2 id="wpConfirmTitle">Confirm Action</h2>
+        <h2 id="wpConfirmTitle" data-i18n="teams_confirm_title">Confirm Action</h2>
         <button type="button" class="wp-modal-close" data-close-modal="wpConfirmModal" aria-label="Close modal"><?= adminSvgIcon('x') ?></button>
       </div>
       <p id="wpConfirmBody" class="wp-muted"></p>
       <div class="wp-modal-foot">
-        <button type="button" class="wp-btn wp-btn-ghost" data-close-modal="wpConfirmModal">Cancel</button>
-        <button type="button" id="wpConfirmOkBtn" class="wp-btn wp-btn-danger">Confirm</button>
+        <button type="button" class="wp-btn wp-btn-ghost" data-close-modal="wpConfirmModal" data-i18n="users_cancel">Cancel</button>
+        <button type="button" id="wpConfirmOkBtn" class="wp-btn wp-btn-danger" data-i18n="confirm_btn">Confirm</button>
       </div>
     </div>
   </div>

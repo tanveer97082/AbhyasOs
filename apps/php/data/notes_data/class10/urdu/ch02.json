@@ -1,1075 +1,1172 @@
 {
-  "id": 2,
-  "unitId": "urd10-u1",
-  "unitLabel": "یونٹ I · نظم",
-  "titleHindi": "نعتِ رسولِ مقبول ﷺ",
-  "titleEnglish": "Naat-e-Rasool-e-Maqbool",
-  "bsebMarksRange": "5–7 نمبر",
-  "overview": "یہ نعت رسولِ مقبول ﷺ کی مدح و ثنا میں کہی گئی ہے۔ اس کا مرکزی جذبہ محبتِ رسول اور حضور ﷺ کی سیرت پر عمل کی ترغیب ہے۔",
-  "overviewEn": "This naat is composed in praise of the Prophet peace be upon him. Its central feeling is love for the Prophet and encouragement to follow his blessed example.",
-  "keyPointGroups": [
-    {
-      "heading": "1. نعتِ رسولِ مقبول ﷺ — मुख्य अवधारणाएँ",
-      "points": [
-        "نعت: رسول اللہ ﷺ کی مدح و ثنا میں کہی جانے والی شاعری",
-        "نعتِ رسولِ مقبول ﷺ: حضور ﷺ کی شخصیت و سیرت کی عظمت بیان کرنے والا کلام",
-        "محبتِ رسول ﷺ: نعت کا مرکزی جذبہ، جو ایمان کی تکمیل کا ذریعہ ہے",
-        "مدح سرائی: حضور ﷺ کی صفات و کمالات کو شاعرانہ انداز میں بیان کرنا"
-      ]
-    },
-    {
-      "heading": "2. نعتِ رسولِ مقبول ﷺ — प्रमुख तथ्य",
-      "points": [
-        "سیرتِ طیبہ: حضور ﷺ کی زندگی کے اخلاق و اعمال، جن سے نعت میں رہنمائی لی جاتی ہے",
-        "عقیدت و ادب: نعت گوئی کے وقت دل میں پیدا ہونے والا احترام و انکسار",
-        "نعت کا پیغام: حضور ﷺ کی تعلیمات پر عمل کرنے کی ترغیب دینے والا کلام کا مقصد"
-      ]
-    },
-    {
-      "heading": "3. نعت، درود و سلام اور فنی خصوصیات",
-      "points": [
-        "نعت نبی ﷺ کی مدح ہے، جبکہ حمد اللہ کی ثنا، اس لیے دونوں کے مخاطب الگ ہیں۔",
-        "درود میں رحمت و برکت کی طلب اور سلام میں آپ کی سلامتی کی دعا ہے۔",
-        "نعت میں شمائل، سیرت، معجزات اور شفاعت جیسے مضامین آتے ہیں۔",
-        "قصیدہ عام مدح ہے مگر نعت کا موضوع صرف نبی ﷺ کی ذات ہے۔",
-        "نعت میں بھی ردیف، قافیہ، مطلع اور مقطع کی پابندی ہو سکتی ہے۔",
-        "نعت میں غلو سے بچتے ہوئے آپ کو اللہ کا بندہ اور رسول ماننا ضروری ہے۔"
-      ]
-    }
-  ],
-  "keyPointGroupsEn": [
-    {
-      "heading": "1. Naat-e-Rasool-e-Maqbool — Key Concepts",
-      "points": [
-        "Naat: Poetry composed in praise and eulogy of the Messenger of Allah",
-        "Naat-e-Rasool-e-Maqbool: Verse declaring the greatness of the person and biography of the Prophet",
-        "Love for the Prophet: The central feeling of the naat, which is the means of completing faith",
-        "Praise: Stating the attributes and perfections of the Prophet in poetic manner"
-      ]
-    },
-    {
-      "heading": "2. Naat-e-Rasool-e-Maqbool — Important Facts",
-      "points": [
-        "Blessed biography: The morals and actions of the life of the Prophet, from which guidance is taken in the naat",
-        "Reverence and respect: The respect and humility arising in the heart at the time of reciting the naat",
-        "Message of the Naat: The purpose of the verse to encourage acting upon the teachings of the Prophet"
-      ]
-    },
-    {
-      "heading": "3. Naat, Darood and Literary Features",
-      "points": [
-        "Naat praises the Prophet ﷺ while hamd praises Allah, so their addressees differ.",
-        "Darood seeks mercy and blessing; salam prays for his peace.",
-        "Naat includes themes such as shamail, seerat, miracles and intercession.",
-        "A qasida is general praise, but naat is devoted only to the Prophet ﷺ.",
-        "Naat can also keep radeef, qafiya, matla and maqta.",
-        "Excess must be avoided: the Prophet ﷺ is the servant and messenger of Allah."
-      ]
-    }
-  ],
-  "definitions": [
-    {
-      "term": "نعت",
-      "englishTerm": "Naat",
-      "definition": "رسول اللہ ﷺ کی مدح و ثنا میں کہی جانے والی شاعری"
-    },
-    {
-      "term": "نعتِ رسولِ مقبول ﷺ",
-      "englishTerm": "Naat-e-Rasool-e-Maqbool",
-      "definition": "حضور ﷺ کی شخصیت و سیرت کی عظمت بیان کرنے والا کلام"
-    },
-    {
-      "term": "محبتِ رسول ﷺ",
-      "englishTerm": "Love for the Prophet",
-      "definition": "نعت کا مرکزی جذبہ، جو ایمان کی تکمیل کا ذریعہ ہے"
-    },
-    {
-      "term": "مدح سرائی",
-      "englishTerm": "Praise",
-      "definition": "حضور ﷺ کی صفات و کمالات کو شاعرانہ انداز میں بیان کرنا"
-    }
-  ],
-  "table": {
-    "title": "نعتِ رسولِ مقبول ﷺ — मुख्य पद एवं परिभाषाएँ",
-    "headers": [
-      "पद (Term)",
-      "परिभाषा (Definition)"
-    ],
-    "rows": [
-      [
-        "نعت",
-        "رسول اللہ ﷺ کی مدح و ثنا میں کہی جانے والی شاعری"
-      ],
-      [
-        "نعتِ رسولِ مقبول ﷺ",
-        "حضور ﷺ کی شخصیت و سیرت کی عظمت بیان کرنے والا کلام"
-      ],
-      [
-        "محبتِ رسول ﷺ",
-        "نعت کا مرکزی جذبہ، جو ایمان کی تکمیل کا ذریعہ ہے"
-      ],
-      [
-        "مدح سرائی",
-        "حضور ﷺ کی صفات و کمالات کو شاعرانہ انداز میں بیان کرنا"
-      ],
-      [
-        "سیرتِ طیبہ",
-        "حضور ﷺ کی زندگی کے اخلاق و اعمال، جن سے نعت میں رہنمائی لی جاتی ہے"
-      ],
-      [
-        "عقیدت و ادب",
-        "نعت گوئی کے وقت دل میں پیدا ہونے والا احترام و انکسار"
-      ],
-      [
-        "نعت کا پیغام",
-        "حضور ﷺ کی تعلیمات پر عمل کرنے کی ترغیب دینے والا کلام کا مقصد"
-      ]
-    ]
+ "id": 2,
+ "unitId": "urd10-u1",
+ "unitLabel": "یونٹ I · نظم",
+ "titleHindi": "نعتِ رسولِ مقبول ﷺ",
+ "titleEnglish": "Naat-e-Rasool-e-Maqbool",
+ "bsebMarksRange": "5–7 نمبر",
+ "overview": "یہ نعت رسولِ مقبول ﷺ کی مدح و ثنا میں کہی گئی ہے۔ اس کا مرکزی جذبہ محبتِ رسول اور حضور ﷺ کی سیرت پر عمل کی ترغیب ہے۔",
+ "overviewEn": "This naat is composed in praise of the Prophet peace be upon him. Its central feeling is love for the Prophet and encouragement to follow his blessed example.",
+ "keyPointGroups": [
+  {
+   "heading": "1. نعتِ رسولِ مقبول ﷺ — मुख्य अवधारणाएँ",
+   "points": [
+    "نعت: رسول اللہ ﷺ کی مدح و ثنا میں کہی جانے والی شاعری",
+    "نعتِ رسولِ مقبول ﷺ: حضور ﷺ کی شخصیت و سیرت کی عظمت بیان کرنے والا کلام",
+    "محبتِ رسول ﷺ: نعت کا مرکزی جذبہ، جو ایمان کی تکمیل کا ذریعہ ہے",
+    "مدح سرائی: حضور ﷺ کی صفات و کمالات کو شاعرانہ انداز میں بیان کرنا"
+   ]
   },
-  "tableEn": {
-    "title": "Naat-e-Rasool-e-Maqbool — Key Terms & Definitions",
-    "headers": [
-      "Term",
-      "Definition"
-    ],
-    "rows": [
-      [
-        "Naat",
-        "Poetry composed in praise and eulogy of the Messenger of Allah"
-      ],
-      [
-        "Naat-e-Rasool-e-Maqbool",
-        "Verse declaring the greatness of the person and biography of the Prophet"
-      ],
-      [
-        "Love for the Prophet",
-        "The central feeling of the naat, which is the means of completing faith"
-      ],
-      [
-        "Praise",
-        "Stating the attributes and perfections of the Prophet in poetic manner"
-      ],
-      [
-        "Blessed biography",
-        "The morals and actions of the life of the Prophet, from which guidance is taken in the naat"
-      ],
-      [
-        "Reverence and respect",
-        "The respect and humility arising in the heart at the time of reciting the naat"
-      ],
-      [
-        "Message of the Naat",
-        "The purpose of the verse to encourage acting upon the teachings of the Prophet"
-      ]
-    ]
+  {
+   "heading": "2. نعتِ رسولِ مقبول ﷺ — प्रमुख तथ्य",
+   "points": [
+    "سیرتِ طیبہ: حضور ﷺ کی زندگی کے اخلاق و اعمال، جن سے نعت میں رہنمائی لی جاتی ہے",
+    "عقیدت و ادب: نعت گوئی کے وقت دل میں پیدا ہونے والا احترام و انکسار",
+    "نعت کا پیغام: حضور ﷺ کی تعلیمات پر عمل کرنے کی ترغیب دینے والا کلام کا مقصد"
+   ]
   },
-  "importantFacts": [
-    "رسول اللہ ﷺ کی مدح و ثنا میں کہی جانے والی شاعری",
-    "حضور ﷺ کی شخصیت و سیرت کی عظمت بیان کرنے والا کلام",
-    "نعت کا مرکزی جذبہ، جو ایمان کی تکمیل کا ذریعہ ہے",
-    "حضور ﷺ کی صفات و کمالات کو شاعرانہ انداز میں بیان کرنا",
-    "حضور ﷺ کی زندگی کے اخلاق و اعمال، جن سے نعت میں رہنمائی لی جاتی ہے",
-    "نعت گوئی کے وقت دل میں پیدا ہونے والا احترام و انکسار",
-    "حضور ﷺ کی تعلیمات پر عمل کرنے کی ترغیب دینے والا کلام کا مقصد",
-    "نعت نبی کریم ﷺ کی مدح و ثنا میں کہی جانے والی شاعری ہے، جس کا مرکزی جذبہ محبتِ رسول ہے۔",
-    "درود و سلام نعت کا لازمی جزو ہیں: درود میں رحمت و برکت کی طلب اور سلام میں آپ کی سلامتی کی دعا ہے۔",
-    "حضرت حسان بن ثابت رضی اللہ عنہ کی مدح عہدِ نبوی میں نعت گوئی کی ابتدا سے منسوب کی جاتی ہے۔"
-  ],
-  "importantFactsEn": [
-    "Poetry composed in praise and eulogy of the Messenger of Allah",
-    "Verse declaring the greatness of the person and biography of the Prophet",
-    "The central feeling of the naat, which is the means of completing faith",
-    "Stating the attributes and perfections of the Prophet in poetic manner",
-    "The morals and actions of the life of the Prophet, from which guidance is taken in the naat",
-    "The respect and humility arising in the heart at the time of reciting the naat",
-    "The purpose of the verse to encourage acting upon the teachings of the Prophet",
-    "Naat is poetry praising the Prophet Muhammad ﷺ, its central emotion being love for the Prophet.",
-    "Darood and salam are essential to naat: darood asks for mercy and blessing, salam for his peace.",
-    "The praise by Hassan bin Thabit is traced to the beginnings of naat in the Prophet's time."
-  ],
-  "mcqs": [
-    {
-      "id": "urdu10-ch2-m1",
-      "topicId": "urdu10-2-t1",
-      "subTopicId": "urdu10-2-t1-s1",
-      "topicCode": "2.1.1",
-      "questionType": "mcq",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "NCERT",
-      "question": "سبق کے مطابق حضرت حسان بن ثابت رضی اللہ عنہ سے کس روایت کا آغاز منسوب کیا جاتا ہے؟",
-      "questionEn": "According to the lesson, the beginning of which tradition is attributed to Hazrat Hassan bin Sabit (RA)?",
-      "options": [
-        "حمد کی روایت",
-        "مدحِ رسول ﷺ (نعت گوئی) کی روایت",
-        "قصیدہ گوئی کا آغاز",
-        "غزل کی ابتدا"
-      ],
-      "optionsEn": [
-        "The tradition of hamd",
-        "The tradition of praising the Prophet ﷺ (naat-writing)",
-        "The beginning of qasida-writing",
-        "The origin of the ghazal"
-      ],
-      "correctIndex": 1,
-      "explanation": "سبق میں نعت گوئی کی ابتدائی مثال حضرت حسان بن ثابت رضی اللہ عنہ کی مدح سے منسوب کی گئی ہے۔",
-      "explanationEn": "The lesson attributes the earliest example of naat-writing to Hazrat Hassan bin Sabit (RA) continuing praise of the Prophet ﷺ.",
-      "chapterId": 2,
-      "chapterTitle": "अध्याय 2",
-      "chapterTitleEn": "Chapter 2",
-      "layer": 2,
-      "q": "سبق کے مطابق حضرت حسان بن ثابت رضی اللہ عنہ سے کس روایت کا آغاز منسوب کیا جاتا ہے؟",
-      "ans": 1,
-      "exp": "سبق میں نعت گوئی کی ابتدائی مثال حضرت حسان بن ثابت رضی اللہ عنہ کی مدح سے منسوب کی گئی ہے۔"
-    },
-    {
-      "id": "urdu10-ch2-m2",
-      "topicId": "urdu10-2-t1",
-      "subTopicId": "urdu10-2-t1-s1",
-      "topicCode": "2.1",
-      "questionType": "mcq",
-      "difficulty": "easy",
-      "source": "ncert",
-      "year": "NCERT",
-      "question": "نعت میں ‘شمائل’ سے کیا مراد ہے؟",
-      "questionEn": "What is meant by 'shama'il' in the context of the naat?",
-      "options": [
-        "حضور ﷺ کی اخلاقی زندگی",
-        "معجزات کا مجموعہ",
-        "حضور ﷺ کے ظاہری اوصاف و خوبیاں",
-        "درود و سلام کی دعا"
-      ],
-      "optionsEn": [
-        "The Prophet's moral life",
-        "A collection of miracles",
-        "The Prophet's outward graces and qualities",
-        "The prayer of durood and salaam"
-      ],
-      "correctIndex": 2,
-      "explanation": "شمائل ظاہری اوصاف کو کہتے ہیں جبکہ سیرت اخلاق و کردار کو؛ دونوں کا فرق امتحان میں پوچھا جاتا ہے۔",
-      "explanationEn": "Shama'il are outward graces, while seerat is morals and character; their difference is asked in the exam.",
-      "chapterId": 2,
-      "chapterTitle": "अध्याय 2",
-      "chapterTitleEn": "Chapter 2",
-      "layer": 2,
-      "q": "نعت میں ‘شمائل’ سے کیا مراد ہے؟",
-      "ans": 2,
-      "exp": "شمائل ظاہری اوصاف کو کہتے ہیں جبکہ سیرت اخلاق و کردار کو؛ دونوں کا فرق امتحان میں پوچھا جاتا ہے۔"
-    },
-    {
-      "id": "urdu10-ch2-m3",
-      "topicId": "urdu10-2-t1",
-      "subTopicId": "urdu10-2-t1-s3",
-      "topicCode": "2.1.3",
-      "questionType": "mcq",
-      "difficulty": "medium",
-      "source": "practice",
-      "year": "Practice",
-      "question": "سبق کے جملے میں ’نعت‘ کا درست مفہوم کون سا آپشن دیتا ہے؟",
-      "questionEn": "In the lesson sentence, which option gives the correct meaning of 'نعت'?",
-      "options": [
-        "نبی کریم ﷺ کی مدح و ثنا میں کہی گئی شاعری",
-        "حضور ﷺ کا احترامی لقب، یعنی قبول شدہ رسول",
-        "کسی کی تعریف و ثنا بیان کرنا",
-        "حضور ﷺ کی زندگی کے اخلاق و اعمال"
-      ],
-      "optionsEn": [
-        "Poetry in praise of the Prophet ﷺ",
-        "An honorific title of the Prophet ﷺ, the accepted Messenger",
-        "To sing someone's praise",
-        "The blessed biography, morals and acts of the Prophet ﷺ"
-      ],
-      "correctIndex": 0,
-      "explanation": "سبق میں ’نعت‘ کا مفہوم نبی کریم ﷺ کی مدح و ثنا میں کہی گئی شاعری ہے، اسی لیے یہی آپشن درست بیٹھتا ہے۔",
-      "explanationEn": "In the lesson 'نعت' means Poetry in praise of the Prophet ﷺ, so this option is correct.",
-      "chapterId": 2,
-      "chapterTitle": "अध्याय 2",
-      "chapterTitleEn": "Chapter 2",
-      "layer": 2,
-      "q": "سبق کے جملے میں ’نعت‘ کا درست مفہوم کون سا آپشن دیتا ہے؟",
-      "ans": 0,
-      "exp": "سبق میں ’نعت‘ کا مفہوم نبی کریم ﷺ کی مدح و ثنا میں کہی گئی شاعری ہے، اسی لیے یہی آپشن درست بیٹھتا ہے۔"
-    },
-    {
-      "id": "urdu10-ch2-m4",
-      "topicId": "urdu10-2-t1",
-      "subTopicId": "urdu10-2-t1-s3",
-      "topicCode": "2.1",
-      "questionType": "assertion-reason",
-      "difficulty": "hard",
-      "source": "ncert-exemplar",
-      "year": "Exemplar",
-      "question": "अभिकथन (A): نعت کا مرکزی جذبہ محبتِ رسول ﷺ ہے۔ कारण (R): The naat's central feeling is love for the Prophet ﷺ.",
-      "questionEn": "Assertion (A): محبتِ رسول ایمان کی تکمیل کا ذریعہ ہے اور اتباعِ سنت کی ترغیب دیتی ہے۔ Reason (R): Love for the Prophet is a means of completing faith and encourages following the Sunnah.",
-      "options": [
-        "A اور R دونوں درست ہیں اور R، A کی درست وجہ ہے",
-        "A اور R دونوں درست ہیں مگر R، A کی وجہ نہیں",
-        "A درست ہے، R غلط ہے",
-        "A غلط ہے، R درست ہے"
-      ],
-      "optionsEn": [
-        "Both A and R are correct and R correctly explains A",
-        "Both A and R are correct but R does not explain A",
-        "A is correct, R is incorrect",
-        "A is incorrect, R is correct"
-      ],
-      "correctIndex": 0,
-      "explanation": "محبتِ رسول نعت کا مرکزی جذبہ ہے اور اسی سے اتباعِ سنت کا پیغام نکلتا ہے۔",
-      "explanationEn": "Love for the Prophet is the naat's central feeling and the message of following the Sunnah flows from it.",
-      "chapterId": 2,
-      "chapterTitle": "अध्याय 2",
-      "chapterTitleEn": "Chapter 2",
-      "layer": 2,
-      "q": "अभिकथन (A): نعت کا مرکزی جذبہ محبتِ رسول ﷺ ہے۔ कारण (R): The naat's central feeling is love for the Prophet ﷺ.",
-      "ans": 0,
-      "exp": "محبتِ رسول نعت کا مرکزی جذبہ ہے اور اسی سے اتباعِ سنت کا پیغام نکلتا ہے۔"
-    },
-    {
-      "id": "urdu10-ch2-m5",
-      "topicId": "urdu10-2-t2",
-      "subTopicId": "urdu10-2-t2-s1",
-      "topicCode": "2.2.1",
-      "questionType": "mcq",
-      "difficulty": "medium",
-      "source": "practice",
-      "year": "Practice",
-      "question": "‘کتاب’ کا جمع درست صورت میں کون سا ہے؟",
-      "questionEn": "Which is the correct plural of 'kitaab' (book)?",
-      "options": [
-        "کتابوں",
-        "کتب / کتابیں",
-        "کتابی",
-        "کتابدار"
-      ],
-      "optionsEn": [
-        "Kitaabon",
-        "Kutub / Kitaabein",
-        "Kitaabi",
-        "Kitaabdaar"
-      ],
-      "correctIndex": 1,
-      "explanation": "کتاب کی جمع کتب اور کتابیں دونوں مستعمل ہیں؛ واحد و جمع کی پہچان قواعد کا اہم نکتہ ہے۔",
-      "explanationEn": "The plural of kitaab is kutub and kitaabein; number recognition is an important grammar point.",
-      "chapterId": 2,
-      "chapterTitle": "अध्याय 2",
-      "chapterTitleEn": "Chapter 2",
-      "layer": 2,
-      "q": "‘کتاب’ کا جمع درست صورت میں کون سا ہے؟",
-      "ans": 1,
-      "exp": "کتاب کی جمع کتب اور کتابیں دونوں مستعمل ہیں؛ واحد و جمع کی پہچان قواعد کا اہم نکتہ ہے۔"
-    },
-    {
-      "id": "urdu10-ch2-m6",
-      "topicId": "urdu10-2-t1",
-      "subTopicId": "urdu10-2-t1-s1",
-      "topicCode": "2.1",
-      "questionType": "statement",
-      "difficulty": "hard",
-      "source": "ncert-exemplar",
-      "year": "Exemplar",
-      "question": "نعت کے بارے میں درج ذیل بیانات پر غور کیجیے: (i) نعت کا موضوع حضور ﷺ کی ذات ہے (ii) حمد اور نعت کا مخاطب ایک ہی ہے (iii) نعت میں شمائل و سیرت کا بیان ہوتا ہے۔ کون سا امتزاج درست ہے؟",
-      "questionEn": "Consider: (i) The subject of naat is the Prophet's person (ii) Hamd and naat have the same addressee (iii) Shama'il and seerat are described in the naat. Which combination is correct?",
-      "options": [
-        "(i) اور (iii) درست، (ii) غلط",
-        "(i)، (ii) اور (iii) تینوں درست",
-        "صرف (ii) درست",
-        "(i) اور (ii) درست، (iii) غلط"
-      ],
-      "optionsEn": [
-        "(i) and (iii) correct, (ii) incorrect",
-        "All three are correct",
-        "Only (ii) is correct",
-        "(i) and (ii) correct, (iii) incorrect"
-      ],
-      "correctIndex": 0,
-      "explanation": "نعت کا موضوع حضور ﷺ ہیں اور شمائل و سیرت کا بیان اس میں آتا ہے؛ حمد کا مخاطب اللہ اور نعت کا نبی ﷺ ہے، اس لیے (ii) غلط ہے۔",
-      "explanationEn": "The naat's subject is the Prophet ﷺ and shama'il/seerat are described in it; hamd addresses Allah and naat the Prophet ﷺ, so (ii) is incorrect.",
-      "chapterId": 2,
-      "chapterTitle": "अध्याय 2",
-      "chapterTitleEn": "Chapter 2",
-      "layer": 2,
-      "q": "نعت کے بارے میں درج ذیل بیانات پر غور کیجیے: (i) نعت کا موضوع حضور ﷺ کی ذات ہے (ii) حمد اور نعت کا مخاطب ایک ہی ہے (iii) نعت میں شمائل و سیرت کا بیان ہوتا ہے۔ کون سا امتزاج درست ہے؟",
-      "ans": 0,
-      "exp": "نعت کا موضوع حضور ﷺ ہیں اور شمائل و سیرت کا بیان اس میں آتا ہے؛ حمد کا مخاطب اللہ اور نعت کا نبی ﷺ ہے، اس لیے (ii) غلط ہے۔"
-    },
-    {
-      "id": "urdu10-ch2-m7",
-      "topicId": "urdu10-2-t1",
-      "subTopicId": "urdu10-2-t1-s1",
-      "topicCode": "2.1",
-      "questionType": "mcq",
-      "difficulty": "medium",
-      "source": "ncert",
-      "year": "NCERT",
-      "question": "نعت کا اختتام عموماً کس انداز میں ہوتا ہے؟",
-      "questionEn": "In what manner does a naat usually close?",
-      "options": [
-        "دعا یا درود کے انداز میں",
-        "محبوب کے نام پر",
-        "بادشاہ کی مدح پر",
-        "جنگ کی داستان پر"
-      ],
-      "optionsEn": [
-        "In the manner of prayer or durood",
-        "The beloved's name",
-        "Praise of a king",
-        "A tale of war"
-      ],
-      "correctIndex": 0,
-      "explanation": "نعت کا اختتام دعا یا درود کے انداز میں ہوتا ہے، جو عقیدت اور شکر کا اظہار ہے۔",
-      "explanationEn": "A naat usually closes with prayer or durood, expressing devotion and gratitude.",
-      "chapterId": 2,
-      "chapterTitle": "अध्याय 2",
-      "chapterTitleEn": "Chapter 2",
-      "layer": 2,
-      "q": "نعت کا اختتام عموماً کس انداز میں ہوتا ہے؟",
-      "ans": 0,
-      "exp": "نعت کا اختتام دعا یا درود کے انداز میں ہوتا ہے، جو عقیدت اور شکر کا اظہار ہے۔"
-    },
-    {
-      "id": "urdu10-ch2-m8",
-      "topicId": "urdu10-2-t1",
-      "subTopicId": "urdu10-2-t1-s2",
-      "topicCode": "2.1",
-      "questionType": "mcq",
-      "difficulty": "easy",
-      "source": "practice",
-      "year": "Practice",
-      "question": "’رسولِ مقبول ﷺ‘ کے لفظی معنی کے لیے صحیح جوڑا منتخب کیجیے۔",
-      "questionEn": "Choose the correct pair for the literal meaning of 'رسولِ مقبول ﷺ'.",
-      "options": [
-        "کسی کی تعریف و ثنا بیان کرنا",
-        "حضور ﷺ کی زندگی کے اخلاق و اعمال",
-        "ظاہری اوصاف و خوبیاں",
-        "حضور ﷺ کا احترامی لقب، یعنی قبول شدہ رسول"
-      ],
-      "optionsEn": [
-        "To sing someone's praise",
-        "The blessed biography, morals and acts of the Prophet ﷺ",
-        "Outward graces and qualities",
-        "An honorific title of the Prophet ﷺ, the accepted Messenger"
-      ],
-      "correctIndex": 3,
-      "explanation": "سبق میں ’رسولِ مقبول ﷺ‘ کا مفہوم حضور ﷺ کا احترامی لقب، یعنی قبول شدہ رسول ہے، اسی لیے یہی آپشن درست بیٹھتا ہے۔",
-      "explanationEn": "In the lesson 'رسولِ مقبول ﷺ' means An honorific title of the Prophet ﷺ, the accepted Messenger, so this option is correct.",
-      "chapterId": 2,
-      "chapterTitle": "अध्याय 2",
-      "chapterTitleEn": "Chapter 2",
-      "layer": 2,
-      "q": "’رسولِ مقبول ﷺ‘ کے لفظی معنی کے لیے صحیح جوڑا منتخب کیجیے۔",
-      "ans": 3,
-      "exp": "سبق میں ’رسولِ مقبول ﷺ‘ کا مفہوم حضور ﷺ کا احترامی لقب، یعنی قبول شدہ رسول ہے، اسی لیے یہی آپشن درست بیٹھتا ہے۔"
-    },
-    {
-      "id": "urdu10-ch2-m9",
-      "topicId": "urdu10-2-t1",
-      "subTopicId": "urdu10-2-t1-s4",
-      "topicCode": "2.1",
-      "questionType": "case-based",
-      "difficulty": "hard",
-      "source": "vvi",
-      "year": "Expected 2027",
-      "question": "کیس: طالب علم نے سبق کا آغاز ’پہلا حصہ: حضور ﷺ کی مدح اور عقیدت کا اظہار‘ پر غور کر کے اس کا بنیادی نکتہ لکھا۔ اس حصے کا موضوع کیا ہے؟",
-      "questionEn": "Case: A student, after considering 'Part 1: Praise of the Prophet ﷺ and expression of devotion', wrote its basic point. What is this part's subject?",
-      "options": [
-        "دوسرا حصہ: شمائل و سیرت کا بیان",
-        "پہلا حصہ: حضور ﷺ کی مدح اور عقیدت کا اظہار",
-        "تیسرا حصہ: درود و سلام اور شفاعت کا مضمون",
-        "چوتھا حصہ: اتباعِ سنت اور دعائیہ اختتام"
-      ],
-      "optionsEn": [
-        "Part 2: Description of Shama'il and Seerat",
-        "Part 1: Praise of the Prophet ﷺ and expression of devotion",
-        "Part 3: Durood, Salaam and the theme of intercession",
-        "Part 4: Following the Sunnah and the prayerful close"
-      ],
-      "correctIndex": 1,
-      "explanation": "سبق کا پہلا حصہ ’پہلا حصہ: حضور ﷺ کی مدح اور عقیدت کا اظہار‘ ہے اور اسی پر طالب علم نے توجہ دی۔",
-      "explanationEn": "The lesson's first part is 'Part 1: Praise of the Prophet ﷺ and expression of devotion', and the student focused on it.",
-      "chapterId": 2,
-      "chapterTitle": "अध्याय 2",
-      "chapterTitleEn": "Chapter 2",
-      "layer": 2,
-      "q": "کیس: طالب علم نے سبق کا آغاز ’پہلا حصہ: حضور ﷺ کی مدح اور عقیدت کا اظہار‘ پر غور کر کے اس کا بنیادی نکتہ لکھا۔ اس حصے کا موضوع کیا ہے؟",
-      "ans": 1,
-      "exp": "سبق کا پہلا حصہ ’پہلا حصہ: حضور ﷺ کی مدح اور عقیدت کا اظہار‘ ہے اور اسی پر طالب علم نے توجہ دی۔"
-    },
-    {
-      "id": "urdu10-ch2-m10",
-      "topicId": "urdu10-2-t1",
-      "subTopicId": "urdu10-2-t1-s3",
-      "topicCode": "2.1.3",
-      "questionType": "mcq",
-      "difficulty": "medium",
-      "source": "practice",
-      "year": "Practice",
-      "question": "‘وہ’ لفظ جملے میں کس قسم کا لفظ ہوگا؟",
-      "questionEn": "What type of word is 'woh' in a sentence?",
-      "options": [
-        "اسم خاص",
-        "صفت",
-        "ضمیر (اسم کے بجائے آنے والا لفظ)",
-        "حرف"
-      ],
-      "optionsEn": [
-        "Proper noun",
-        "Adjective",
-        "Pronoun (a word used in place of a noun)",
-        "Particle"
-      ],
-      "correctIndex": 2,
-      "explanation": "وہ اسم کے بجائے استعمال ہوتا ہے، اس لیے ضمیر ہے۔",
-      "explanationEn": "Woh is used in place of a noun, therefore it is a pronoun.",
-      "chapterId": 2,
-      "chapterTitle": "अध्याय 2",
-      "chapterTitleEn": "Chapter 2",
-      "layer": 2,
-      "q": "‘وہ’ لفظ جملے میں کس قسم کا لفظ ہوگا؟",
-      "ans": 2,
-      "exp": "وہ اسم کے بجائے استعمال ہوتا ہے، اس لیے ضمیر ہے۔"
-    },
-    {
-      "id": "urdu10-ch2-m11",
-      "topicId": "urdu10-2-t1",
-      "subTopicId": "urdu10-2-t1-s2",
-      "topicCode": "2.1",
-      "questionType": "mcq",
-      "difficulty": "vvi",
-      "source": "vvi",
-      "year": "Expected 2027",
-      "question": "نعت میں غلو سے کیوں بچنا ضروری قرار دیا گیا ہے؟",
-      "questionEn": "Why must exaggeration be avoided in the naat?",
-      "options": [
-        "کیونکہ آپ ﷺ اللہ کے بندہ و رسول ہیں، یہی عقیدے کی حد ہے",
-        "کیونکہ تعریف ممنوع ہے",
-        "کیونکہ غزل میں قافیہ مشکل ہوتا ہے",
-        "کیونکہ سامعین بور ہو جاتے ہیں"
-      ],
-      "optionsEn": [
-        "Because the Prophet ﷺ is Allah's servant and Messenger; this is the limit of belief",
-        "Because praise is forbidden",
-        "Because rhyme is difficult in ghazal",
-        "Because listeners get bored"
-      ],
-      "correctIndex": 0,
-      "explanation": "نعت میں غلو سے بچنا عقیدے کا تقاضا ہے: حضور ﷺ اللہ کے بندہ و رسول ہیں۔",
-      "explanationEn": "Avoiding exaggeration is a demand of belief: the Prophet ﷺ is Allah's servant and Messenger.",
-      "chapterId": 2,
-      "chapterTitle": "अध्याय 2",
-      "chapterTitleEn": "Chapter 2",
-      "layer": 2,
-      "q": "نعت میں غلو سے کیوں بچنا ضروری قرار دیا گیا ہے؟",
-      "ans": 0,
-      "exp": "نعت میں غلو سے بچنا عقیدے کا تقاضا ہے: حضور ﷺ اللہ کے بندہ و رسول ہیں۔"
-    },
-    {
-      "id": "urdu10-ch2-m12",
-      "topicId": "urdu10-2-t1",
-      "subTopicId": "urdu10-2-t1-s3",
-      "topicCode": "2.1",
-      "questionType": "mcq",
-      "difficulty": "medium",
-      "source": "ncert-exemplar",
-      "year": "Exemplar",
-      "question": "مندرجہ ذیل میں سے غلط آپشن کی پہچان کیجیے۔",
-      "questionEn": "Identify the incorrect option from the following.",
-      "options": [
-        "نعت میں محبتِ رسول مرکزی جذبہ ہے۔",
-        "درود میں رحمت کی طلب ہے۔",
-        "نعت کا اختتام دعا پر ہوتا ہے۔",
-        "نعت کی جھلک محبوب کی مدح اور عشقِ مجازی میں نظر آتی ہے۔"
-      ],
-      "optionsEn": [
-        "Love for the Prophet is the naat's central feeling.",
-        "Durood seeks mercy.",
-        "The naat closes with prayer.",
-        "The naat's essence is seen in praise of the beloved and worldly love."
-      ],
-      "correctIndex": 3,
-      "explanation": "درخواست کردہ غلط آپشن یہی ہے۔ درست بات یہ ہے کہ نعت کا موضوع حضور ﷺ کی مدح ہے، محبوب کی نہیں۔",
-      "explanationEn": "The incorrect option sought is this. The correct point is that The naat's subject is praise of the Prophet ﷺ, not of the beloved.",
-      "chapterId": 2,
-      "chapterTitle": "अध्याय 2",
-      "chapterTitleEn": "Chapter 2",
-      "layer": 2,
-      "q": "مندرجہ ذیل میں سے غلط آپشن کی پہچان کیجیے۔",
-      "ans": 3,
-      "exp": "درخواست کردہ غلط آپشن یہی ہے۔ درست بات یہ ہے کہ نعت کا موضوع حضور ﷺ کی مدح ہے، محبوب کی نہیں۔"
-    },
-    {
-      "id": "urdu10-ch2-m13",
-      "topicId": "urdu10-2-t2",
-      "subTopicId": "urdu10-2-t2-s2",
-      "topicCode": "2.2.2",
-      "questionType": "mcq",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "NCERT",
-      "question": "نिम्न میں ’مدح سرائی‘ کا مطلب سبق کے حوالے سے درست بیٹھتا ہے؟",
-      "questionEn": "In the following, which correctly gives the meaning of 'مدح سرائی' with reference to the lesson?",
-      "options": [
-        "حضور ﷺ کی زندگی کے اخلاق و اعمال",
-        "کسی کی تعریف و ثنا بیان کرنا",
-        "ظاہری اوصاف و خوبیاں",
-        "اللہ کی رحمت و برکت کی طلب پر مبنی دعا"
-      ],
-      "optionsEn": [
-        "The blessed biography, morals and acts of the Prophet ﷺ",
-        "To sing someone's praise",
-        "Outward graces and qualities",
-        "A prayer seeking Allah's mercy and blessing"
-      ],
-      "correctIndex": 1,
-      "explanation": "سبق میں ’مدح سرائی‘ کا مفہوم کسی کی تعریف و ثنا بیان کرنا ہے، اسی لیے یہی آپشن درست بیٹھتا ہے۔",
-      "explanationEn": "In the lesson 'مدح سرائی' means To sing someone's praise, so this option is correct.",
-      "chapterId": 2,
-      "chapterTitle": "अध्याय 2",
-      "chapterTitleEn": "Chapter 2",
-      "layer": 2,
-      "q": "نिम्न میں ’مدح سرائی‘ کا مطلب سبق کے حوالے سے درست بیٹھتا ہے؟",
-      "ans": 1,
-      "exp": "سبق میں ’مدح سرائی‘ کا مفہوم کسی کی تعریف و ثنا بیان کرنا ہے، اسی لیے یہی آپشن درست بیٹھتا ہے۔"
-    },
-    {
-      "id": "urdu10-ch2-m14",
-      "topicId": "urdu10-2-t1",
-      "subTopicId": "urdu10-2-t1-s1",
-      "topicCode": "2.1",
-      "questionType": "assertion-reason",
-      "difficulty": "hard",
-      "source": "ncert-exemplar",
-      "year": "Exemplar",
-      "question": "अभिकथन (A): درود و سلام نعت کا لازمی جزو ہیں۔ कारण (R): Durood and salaam are essential parts of the naat.",
-      "questionEn": "Assertion (A): درود میں رحمت کی طلب اور سلام میں آپ ﷺ کی سلامتی کی دعا ہے۔ Reason (R): Durood seeks mercy and salaam prays for the Prophet's safety.",
-      "options": [
-        "A اور R دونوں درست ہیں اور R، A کی درست وجہ ہے",
-        "A اور R دونوں درست ہیں مگر R، A کی وجہ نہیں",
-        "A درست ہے، R غلط ہے",
-        "A غلط ہے، R درست ہے"
-      ],
-      "optionsEn": [
-        "Both A and R are correct and R correctly explains A",
-        "Both A and R are correct but R does not explain A",
-        "A is correct, R is incorrect",
-        "A is incorrect, R is correct"
-      ],
-      "correctIndex": 0,
-      "explanation": "درود و سلام عقیدت کا اظہار ہیں اور نعت میں ان کا ذکر اسی لیے آتا ہے۔",
-      "explanationEn": "Durood and salaam express devotion and are therefore mentioned in the naat.",
-      "chapterId": 2,
-      "chapterTitle": "अध्याय 2",
-      "chapterTitleEn": "Chapter 2",
-      "layer": 2,
-      "q": "अभिकथन (A): درود و سلام نعت کا لازمی جزو ہیں۔ कारण (R): Durood and salaam are essential parts of the naat.",
-      "ans": 0,
-      "exp": "درود و سلام عقیدت کا اظہار ہیں اور نعت میں ان کا ذکر اسی لیے آتا ہے۔"
-    },
-    {
-      "id": "urdu10-ch2-m15",
-      "topicId": "urdu10-2-t1",
-      "subTopicId": "urdu10-2-t1-s1",
-      "topicCode": "2.1.1",
-      "questionType": "mcq",
-      "difficulty": "medium",
-      "source": "practice",
-      "year": "Practice",
-      "question": "‘لڑکی’ مذکر و مؤنث کے لحاظ سے کیا ہے؟",
-      "questionEn": "In terms of gender, what is 'ladki'?",
-      "options": [
-        "مؤنث",
-        "مذکر",
-        "دونوں",
-        "مشترک"
-      ],
-      "optionsEn": [
-        "Feminine",
-        "Masculine",
-        "Both",
-        "Common"
-      ],
-      "correctIndex": 0,
-      "explanation": "لڑکی مؤنث ہے؛ اس کے ساتھ فعل و صفت کی مؤنث صورت آئے گی۔",
-      "explanationEn": "Ladki is feminine; the verb and adjective agreeing with it will be feminine.",
-      "chapterId": 2,
-      "chapterTitle": "अध्याय 2",
-      "chapterTitleEn": "Chapter 2",
-      "layer": 2,
-      "q": "‘لڑکی’ مذکر و مؤنث کے لحاظ سے کیا ہے؟",
-      "ans": 0,
-      "exp": "لڑکی مؤنث ہے؛ اس کے ساتھ فعل و صفت کی مؤنث صورت آئے گی۔"
-    },
-    {
-      "id": "urdu10-ch2-m16",
-      "topicId": "urdu10-2-t1",
-      "subTopicId": "urdu10-2-t1-s2",
-      "topicCode": "2.1.2",
-      "questionType": "mcq",
-      "difficulty": "vvi",
-      "source": "vvi",
-      "year": "Expected 2027",
-      "question": "سبق کے حصوں کی درست ترتیب کون سی ہے؟",
-      "questionEn": "What is the correct order of the lesson's parts?",
-      "options": [
-        "چوتھا حصہ: اتباعِ سنت اور دعائیہ اختتام ← تیسرا حصہ: درود و سلام اور شفاعت کا مضمون ← دوسرا حصہ: شمائل و سیرت کا بیان ← پہلا حصہ: حضور ﷺ کی مدح اور عقیدت کا اظہار",
-        "دوسرا حصہ: شمائل و سیرت کا بیان ← پہلا حصہ: حضور ﷺ کی مدح اور عقیدت کا اظہار ← چوتھا حصہ: اتباعِ سنت اور دعائیہ اختتام ← تیسرا حصہ: درود و سلام اور شفاعت کا مضمون",
-        "تیسرا حصہ: درود و سلام اور شفاعت کا مضمون ← چوتھا حصہ: اتباعِ سنت اور دعائیہ اختتام ← پہلا حصہ: حضور ﷺ کی مدح اور عقیدت کا اظہار ← دوسرا حصہ: شمائل و سیرت کا بیان",
-        "پہلا حصہ: حضور ﷺ کی مدح اور عقیدت کا اظہار ← دوسرا حصہ: شمائل و سیرت کا بیان ← تیسرا حصہ: درود و سلام اور شفاعت کا مضمون ← چوتھا حصہ: اتباعِ سنت اور دعائیہ اختتام"
-      ],
-      "optionsEn": [
-        "Part 4: Following the Sunnah and the prayerful close → Part 3: Durood, Salaam and the theme of intercession → Part 2: Description of Shama'il and Seerat → Part 1: Praise of the Prophet ﷺ and expression of devotion",
-        "Part 2: Description of Shama'il and Seerat → Part 1: Praise of the Prophet ﷺ and expression of devotion → Part 4: Following the Sunnah and the prayerful close → Part 3: Durood, Salaam and the theme of intercession",
-        "Part 3: Durood, Salaam and the theme of intercession → Part 4: Following the Sunnah and the prayerful close → Part 1: Praise of the Prophet ﷺ and expression of devotion → Part 2: Description of Shama'il and Seerat",
-        "Part 1: Praise of the Prophet ﷺ and expression of devotion → Part 2: Description of Shama'il and Seerat → Part 3: Durood, Salaam and the theme of intercession → Part 4: Following the Sunnah and the prayerful close"
-      ],
-      "correctIndex": 3,
-      "explanation": "سبق کے حصوں کی درست ترتیب یہی ہے: پہلا حصہ: حضور ﷺ کی مدح اور عقیدت کا اظہار، دوسرا حصہ: شمائل و سیرت کا بیان، تیسرا حصہ: درود و سلام اور شفاعت کا مضمون، چوتھا حصہ: اتباعِ سنت اور دعائیہ اختتام۔",
-      "explanationEn": "The correct order of lesson parts is: Part 1: Praise of the Prophet ﷺ and expression of devotion; Part 2: Description of Shama'il and Seerat; Part 3: Durood, Salaam and the theme of intercession; Part 4: Following the Sunnah and the prayerful close.",
-      "chapterId": 2,
-      "chapterTitle": "अध्याय 2",
-      "chapterTitleEn": "Chapter 2",
-      "layer": 2,
-      "q": "سبق کے حصوں کی درست ترتیب کون سی ہے؟",
-      "ans": 3,
-      "exp": "سبق کے حصوں کی درست ترتیب یہی ہے: پہلا حصہ: حضور ﷺ کی مدح اور عقیدت کا اظہار، دوسرا حصہ: شمائل و سیرت کا بیان، تیسرا حصہ: درود و سلام اور شفاعت کا مضمون، چوتھا حصہ: اتباعِ سنت اور دعائیہ اختتام۔"
-    },
-    {
-      "id": "urdu10-ch2-m17",
-      "topicId": "urdu10-2-t2",
-      "subTopicId": "urdu10-2-t2-s1",
-      "topicCode": "2.2",
-      "questionType": "mcq",
-      "difficulty": "medium",
-      "source": "practice",
-      "year": "Practice",
-      "question": "امتحانی جواب میں ’سیرتِ طیبہ‘ کو درست مفہوم کے ساتھ استعمال کیا گیا ہے۔ درست مفہوم کون سا ہے؟",
-      "questionEn": "In an exam answer 'سیرتِ طیبہ' has been used with its correct meaning. Which is the correct meaning?",
-      "options": [
-        "ظاہری اوصاف و خوبیاں",
-        "حضور ﷺ کی زندگی کے اخلاق و اعمال",
-        "اللہ کی رحمت و برکت کی طلب پر مبنی دعا",
-        "اللہ کے حکم سے دوسروں کے حق میں سفارش"
-      ],
-      "optionsEn": [
-        "Outward graces and qualities",
-        "The blessed biography, morals and acts of the Prophet ﷺ",
-        "A prayer seeking Allah's mercy and blessing",
-        "Intercession on behalf of others by Allah's command"
-      ],
-      "correctIndex": 1,
-      "explanation": "سبق میں ’سیرتِ طیبہ‘ کا مفہوم حضور ﷺ کی زندگی کے اخلاق و اعمال ہے، اسی لیے یہی آپشن درست بیٹھتا ہے۔",
-      "explanationEn": "In the lesson 'سیرتِ طیبہ' means The blessed biography, morals and acts of the Prophet ﷺ, so this option is correct.",
-      "chapterId": 2,
-      "chapterTitle": "अध्याय 2",
-      "chapterTitleEn": "Chapter 2",
-      "layer": 2,
-      "q": "امتحانی جواب میں ’سیرتِ طیبہ‘ کو درست مفہوم کے ساتھ استعمال کیا گیا ہے۔ درست مفہوم کون سا ہے؟",
-      "ans": 1,
-      "exp": "سبق میں ’سیرتِ طیبہ‘ کا مفہوم حضور ﷺ کی زندگی کے اخلاق و اعمال ہے، اسی لیے یہی آپشن درست بیٹھتا ہے۔"
-    }
-  ],
-  "shortQuestions": [
-    {
-      "id": "urdu10-ch2-s1",
-      "year": "Expected 2027",
-      "marks": 2,
-      "topicId": "urdu10-2-t1",
-      "difficulty": "vvi",
-      "source": "vvi",
-      "question": "نعت کے مرکزی جذبے کو دو نکات میں واضح کیجیے، عمل سے اس کا ربط سمیت۔",
-      "questionEn": "Clarify the naat's central feeling in two points, including its link with action.",
-      "answerPoints": [
-        "نعت کا موضوع حضور ﷺ کی ذات و صفات ہیں، اللہ کی ثنا نہیں؛ اس فرق کو کبھی نہ ملائیں۔",
-        "مرکزی جذبہ محبتِ رسول ﷺ ہے، جو ایمان کی تکمیل اور کردار سازی کا ذریعہ ہے۔",
-        "شمائل و سیرت کا بیان اس لیے آتا ہے کہ سننے والا ان اوصاف کو اپنی زندگی میں اتارے۔",
-        "درود میں رحمت کی طلب اور سلام میں سلامتی کی دعا ہے؛ دونوں نعت کے لازمی اجزا ہیں۔"
-      ],
-      "answerPointsEn": [
-        "The subject of naat is the Prophet's person and attributes, not Allah's praise; never confuse the two.",
-        "Its central feeling is love for the Prophet ﷺ, a means of completing faith and forming character.",
-        "Shama'il and seerat are narrated so that the listener embodies those qualities in his own life.",
-        "Durood seeks mercy and salaam prays for safety; both are essential parts of the naat."
-      ],
-      "chapterId": 2,
-      "topicCode": "2.1",
-      "subTopicId": "urdu10-2-t1-s2"
-    },
-    {
-      "id": "urdu10-ch2-s2",
-      "year": "Expected 2027",
-      "marks": 2,
-      "topicId": "urdu10-2-t1",
-      "difficulty": "medium",
-      "source": "practice",
-      "question": "نعت کے حصوں کی ترتیب اختتام سمیت مختصر لکھیے۔",
-      "questionEn": "Write briefly the order of the naat's parts including its close.",
-      "answerPoints": [
-        "پہلا حصہ: حضور ﷺ کی مدح اور عقیدت کا اظہار: نعت کا آغاز رسولِ مقبول ﷺ کی ثنا سے ہوتا ہے۔",
-        "دوسرا حصہ: شمائل و سیرت کا بیان: اس حصے میں حضور ﷺ کے شمائل، یعنی ظاہری اوصاف، اور سیرتِ طیبہ، یعنی اخلاق و اعمال، کو شاعرانہ انداز میں پیش کیا جاتا ہے۔",
-        "تیسرا حصہ: درود و سلام اور شفاعت کا مضمون: نعت میں درود و سلام کا ذکر عقیدت کے اظہار کے طور پر آتا ہے۔",
-        "چوتھا حصہ: اتباعِ سنت اور دعائیہ اختتام: نعت کا اختتام عام طور پر دعا یا درود کے انداز میں ہوتا ہے۔"
-      ],
-      "answerPointsEn": [
-        "Part 1: Praise of the Prophet ﷺ and expression of devotion: The naat opens with praise of the Prophet ﷺ.",
-        "Part 2: Description of Shama'il and Seerat: In this part the Prophet's shama'il, his outward graces, and his blessed seerat, his morals and acts, are presented poetically.",
-        "Part 3: Durood, Salaam and the theme of intercession: Mention of durood and salaam in the naat expresses devotion.",
-        "Part 4: Following the Sunnah and the prayerful close: The naat usually closes in the manner of prayer or durood."
-      ],
-      "chapterId": 2,
-      "topicCode": "2.1",
-      "subTopicId": "urdu10-2-t1-s2"
-    },
-    {
-      "id": "urdu10-ch2-s3",
-      "year": "Expected 2027",
-      "marks": 2,
-      "topicId": "urdu10-2-t1",
-      "difficulty": "vvi",
-      "source": "vvi",
-      "question": "اسم اور ضمیر میں فرق مثالوں سے سمجھایئے۔",
-      "questionEn": "Explain the difference between noun and pronoun with examples.",
-      "answerPoints": [
-        "اسم اور ضمیر کی پہچان: نعت کے کلام میں اللہ، رسول ﷺ، درود جیسے الفاظ اسم ہیں کیونکہ یہ کسی ذات یا چیز کا نام ہیں۔",
-        "واحد اور جمع: اردو میں لفظ کا واحد و جمع بدلنے سے جملے کا فعل بھی بدلتا ہے۔",
-        "مذکر و مؤنث: کچھ الفاظ مذکر اور کچھ مؤنث ہوتے ہیں اور ان کے ساتھ آنے والی صفت و فعل کی صورت بھی اس کے مطابق ہوتی ہے۔",
-        "رموزِ اوقاف اور جملے کی ساخت: نعت کے جملے پڑھتے وقت قاری، علامت، — ڈیش، ؟ سوالیہ نشان اور ۔"
-      ],
-      "answerPointsEn": [
-        "Identifying noun and pronoun: Words such as Allah, the Prophet ﷺ and durood in naat-verse are nouns (ism), for they name a being or thing.",
-        "Singular and plural: In Urdu, change of number also changes the verb.",
-        "Masculine and feminine: Some words are masculine and some feminine, and the adjective and verb agreeing with them change accordingly.",
-        "Punctuation and sentence structure: While reading naat sentences one observes the comma, dash, question mark and full stop."
-      ],
-      "chapterId": 2
-    },
-    {
-      "id": "urdu10-ch2-s4",
-      "year": "Expected 2027",
-      "marks": 2,
-      "topicId": "urdu10-2-t1",
-      "difficulty": "medium",
-      "source": "practice",
-      "question": "درود اور سلام میں فرق واضح کیجیے۔",
-      "questionEn": "Clarify the difference between durood and salaam.",
-      "answerPoints": [
-        "تشریح میں پہلا قدم موضوع کی پہچان ہے: حمد میں اللہ تعالیٰ کی ذات و صفات کی ثنا ہے جبکہ نعت میں نبی کریم ﷺ کی ذات و سیرت کی مدح ہے۔",
-        "دوسرا قدم مخاطب دیکھنا ہے: حمد کا مخاطب اللہ ہے، نعت کا مخاطب رسولِ مقبول ﷺ۔",
-        "تیسرا قدم جذبہ ہے: دونوں میں عقیدت مشترک ہے مگر نعت میں اتباعِ سنت کی ترغیب بھی شامل ہے۔",
-        "نتیجہ یہ کہ دونوں تعریفی شاعری ہیں مگر صنف، موضوع اور مخاطب تینوں میں جدا ہیں۔"
-      ],
-      "answerPointsEn": [
-        "The first step in exposition is identifying the subject: hamd praises Allah's being and attributes, whereas naat praises the Prophet's person and biography.",
-        "The second step is the addressee: hamd addresses Allah, naat addresses the Prophet ﷺ.",
-        "The third step is feeling: devotion is common, but naat also includes encouragement to follow the Sunnah.",
-        "The conclusion is that both are praise poetry yet distinct in genre, subject and addressee."
-      ],
-      "chapterId": 2,
-      "topicCode": "2.1",
-      "subTopicId": "urdu10-2-t1-s2"
-    },
-    {
-      "id": "urdu10-ch2-s5",
-      "year": "Expected 2027",
-      "marks": 2,
-      "topicId": "urdu10-2-t2",
-      "difficulty": "vvi",
-      "source": "vvi",
-      "question": "مشکل الفاظ ‘شفاعت’ اور ‘شمائل’ کے معنی جملوں میں استعمال کر کے لکھیے۔",
-      "questionEn": "Write the meanings of the difficult words 'shafa'at' and 'shama'il' using them in sentences.",
-      "answerPoints": [
-        "’شمائل‘ سے مراد ظاہری اوصاف و خوبیاں ہے۔",
-        "’شفاعت‘ سے مراد اللہ کے حکم سے دوسروں کے حق میں سفارش ہے۔",
-        "جواب میں ان الفاظ کو سبق کے مرکزی خیال سے جوڑ کر استعمال کیجیے۔"
-      ],
-      "answerPointsEn": [
-        "'شمائل' means Outward graces and qualities.",
-        "'شفاعت' means Intercession on behalf of others by Allah's command.",
-        "Use these words in the answer linked with the lesson's central idea."
-      ],
-      "chapterId": 2
-    }
-  ],
-  "longQuestions": [
-    {
-      "id": "urdu10-ch2-l1",
-      "year": "Expected 2027",
-      "marks": 5,
-      "topicId": "urdu10-2-t1",
-      "difficulty": "vvi",
-      "source": "vvi",
-      "question": "نعتِ رسولِ مقبول ﷺ کے مرکزی خیال کو حصہ بہ حصہ سمجھایئے: مدح، شمائل و سیرت، درود و سلام اور اتباعِ سنت کا باہمی ربط واضح کیجیے۔",
-      "questionEn": "Explain the central idea of Naat-e-Rasool-e-Maqbool part by part: praise, shama'il and seerat, durood and salaam, and their link with following the Sunnah.",
-      "answerPoints": [
-        "نعت کا موضوع حضور ﷺ کی ذات و صفات ہیں، اللہ کی ثنا نہیں؛ اس فرق کو کبھی نہ ملائیں۔",
-        "مرکزی جذبہ محبتِ رسول ﷺ ہے، جو ایمان کی تکمیل اور کردار سازی کا ذریعہ ہے۔",
-        "شمائل و سیرت کا بیان اس لیے آتا ہے کہ سننے والا ان اوصاف کو اپنی زندگی میں اتارے۔",
-        "درود میں رحمت کی طلب اور سلام میں سلامتی کی دعا ہے؛ دونوں نعت کے لازمی اجزا ہیں۔",
-        "پہلا حصہ: حضور ﷺ کی مدح اور عقیدت کا اظہار: نعت کا آغاز رسولِ مقبول ﷺ کی ثنا سے ہوتا ہے۔",
-        "دوسرا حصہ: شمائل و سیرت کا بیان: اس حصے میں حضور ﷺ کے شمائل، یعنی ظاہری اوصاف، اور سیرتِ طیبہ، یعنی اخلاق و اعمال، کو شاعرانہ انداز میں پیش کیا جاتا ہے۔",
-        "تیسرا حصہ: درود و سلام اور شفاعت کا مضمون: نعت میں درود و سلام کا ذکر عقیدت کے اظہار کے طور پر آتا ہے۔"
-      ],
-      "answerPointsEn": [
-        "The subject of naat is the Prophet's person and attributes, not Allah's praise; never confuse the two.",
-        "Its central feeling is love for the Prophet ﷺ, a means of completing faith and forming character.",
-        "Shama'il and seerat are narrated so that the listener embodies those qualities in his own life.",
-        "Durood seeks mercy and salaam prays for safety; both are essential parts of the naat.",
-        "Part 1: Praise of the Prophet ﷺ and expression of devotion: The naat opens with praise of the Prophet ﷺ.",
-        "Part 2: Description of Shama'il and Seerat: In this part the Prophet's shama'il, his outward graces, and his blessed seerat, his morals and acts, are presented poetically.",
-        "Part 3: Durood, Salaam and the theme of intercession: Mention of durood and salaam in the naat expresses devotion."
-      ],
-      "chapterId": 2,
-      "topicCode": "2.1",
-      "subTopicId": "urdu10-2-t1-s2"
-    },
-    {
-      "id": "urdu10-ch2-l2",
-      "year": "Expected 2027",
-      "marks": 5,
-      "topicId": "urdu10-2-t1",
-      "difficulty": "vvi",
-      "source": "vvi",
-      "question": "حمد اور نعت میں فرق موضوع، مخاطب اور جذبے کی روشنی میں تفصیل سے لکھیے، درود و سلام کا مقام سمیت۔",
-      "questionEn": "Write in detail the difference between hamd and naat in the light of subject, addressee and feeling, including the place of durood and salaam.",
-      "answerPoints": [
-        "تشریح میں پہلا قدم موضوع کی پہچان ہے: حمد میں اللہ تعالیٰ کی ذات و صفات کی ثنا ہے جبکہ نعت میں نبی کریم ﷺ کی ذات و سیرت کی مدح ہے۔",
-        "دوسرا قدم مخاطب دیکھنا ہے: حمد کا مخاطب اللہ ہے، نعت کا مخاطب رسولِ مقبول ﷺ۔",
-        "درود سے مراد اللہ کی رحمت و برکت کی طلب ہے، جبکہ سلام میں حضور ﷺ کی سلامتی و امن کی دعا ہے۔",
-        "تشریح لکھتے وقت یہ ترتیب برقرار رکھیں کہ پہلے لفظی معنی، پھر دعا کا مقصد، اور پھر نعت میں ان کا مقام بیان ہو۔",
-        "نعت کا کلام صرف تعریف تک محدود نہیں رہتا؛ اس کا اصل پیغام عمل ہے۔",
-        "شاعر سننے والے کو سچائی، امانت، خدمت اور اخلاق کی راہ پر بلاتا ہے۔"
-      ],
-      "answerPointsEn": [
-        "The first step in exposition is identifying the subject: hamd praises Allah's being and attributes, whereas naat praises the Prophet's person and biography.",
-        "The second step is the addressee: hamd addresses Allah, naat addresses the Prophet ﷺ.",
-        "Durood means seeking Allah's mercy and blessing, whereas salaam is a prayer for the Prophet's peace and safety.",
-        "In exposition keep the order: literal meaning first, then the prayer's purpose, then their place in the naat.",
-        "Naat-verse is not limited to praise; its real message is action.",
-        "The poet calls the listener to truth, trustworthiness, service and good morals."
-      ],
-      "chapterId": 2,
-      "topicCode": "2.1",
-      "subTopicId": "urdu10-2-t1-s2"
-    },
-    {
-      "id": "urdu10-ch2-l3",
-      "year": "Expected 2027",
-      "marks": 5,
-      "topicId": "urdu10-2-t1",
-      "difficulty": "vvi",
-      "source": "vvi",
-      "question": "اس سبق کے مشکل الفاظ کے معنی لکھیے اور اسم، ضمیر، واحد جمع کی پہچان مثالوں سے سمجھایئے۔",
-      "questionEn": "Write the meanings of this lesson's difficult words and explain recognition of noun, pronoun and singular/plural with examples.",
-      "answerPoints": [
-        "اسم اور ضمیر کی پہچان: نعت کے کلام میں اللہ، رسول ﷺ، درود جیسے الفاظ اسم ہیں کیونکہ یہ کسی ذات یا چیز کا نام ہیں۔",
-        "واحد اور جمع: اردو میں لفظ کا واحد و جمع بدلنے سے جملے کا فعل بھی بدلتا ہے۔",
-        "مذکر و مؤنث: کچھ الفاظ مذکر اور کچھ مؤنث ہوتے ہیں اور ان کے ساتھ آنے والی صفت و فعل کی صورت بھی اس کے مطابق ہوتی ہے۔",
-        "رموزِ اوقاف اور جملے کی ساخت: نعت کے جملے پڑھتے وقت قاری، علامت، — ڈیش، ؟ سوالیہ نشان اور ۔",
-        "’نعت‘: نبی کریم ﷺ کی مدح و ثنا میں کہی گئی شاعری",
-        "’رسولِ مقبول ﷺ‘: حضور ﷺ کا احترامی لقب، یعنی قبول شدہ رسول",
-        "’مدح سرائی‘: کسی کی تعریف و ثنا بیان کرنا"
-      ],
-      "answerPointsEn": [
-        "Identifying noun and pronoun: Words such as Allah, the Prophet ﷺ and durood in naat-verse are nouns (ism), for they name a being or thing.",
-        "Singular and plural: In Urdu, change of number also changes the verb.",
-        "Masculine and feminine: Some words are masculine and some feminine, and the adjective and verb agreeing with them change accordingly.",
-        "Punctuation and sentence structure: While reading naat sentences one observes the comma, dash, question mark and full stop.",
-        "'نعت': Poetry in praise of the Prophet ﷺ",
-        "'رسولِ مقبول ﷺ': An honorific title of the Prophet ﷺ, the accepted Messenger",
-        "'مدح سرائی': To sing someone's praise"
-      ],
-      "chapterId": 2,
-      "topicCode": "2.1",
-      "subTopicId": "urdu10-2-t1-s2"
-    }
-  ],
-  "fullNotesHtml": "<section class=\"chapter-notes\"><h2>نعتِ رسولِ مقبول ﷺ — نعت</h2><div class=\"diagram-box\" style=\"margin:14px 0;text-align:center;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 260\" width=\"100%\" role=\"img\" aria-label=\"نعت کا موضوعاتی نقشہ\"><rect x=\"4\" y=\"4\" width=\"712\" height=\"252\" rx=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.25\" stroke-width=\"1.5\"/><text x=\"360\" y=\"34\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"currentColor\">نعت کا موضوعاتی نقشہ</text><rect x=\"24\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"99\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">محبتِ رسول ﷺ</text><text x=\"99\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">جذبۂ عقیدت</text><text x=\"99\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">کا اظہار</text><path d=\"M176 123 L208 123\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><path d=\"M198 117 L208 123 L198 129\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><rect x=\"192\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"267\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">شمائل و سیرت</text><text x=\"267\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">اخلاق و کردار</text><text x=\"267\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">کا بیان</text><path d=\"M344 123 L376 123\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><path d=\"M366 117 L376 123 L366 129\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><rect x=\"360\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"435\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">درود و سلام</text><text x=\"435\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">رحمت کی طلب</text><text x=\"435\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">سلامتی کی دعا</text><path d=\"M512 123 L544 123\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><path d=\"M534 117 L544 123 L534 129\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><rect x=\"528\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"603\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">اتباعِ سنت</text><text x=\"603\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">تعلیمات پر عمل</text><text x=\"603\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">کی ترغیب</text></svg></div><h3>1. مصنف/شاعر کا تعارف اور سبق کی نوعیت</h3><p>یہ سبق نعت کی صنف سے آشنائی کراتا ہے۔ نعت سے مراد نبی کریم ﷺ کی مدح و ثنا میں کہی گئی شاعری ہے، جس میں حضور ﷺ کی ذات، صفات، شمائل و سیرت اور تعلیمات کو عقیدت و ادب کے ساتھ بیان کیا جاتا ہے۔ نعت حمد سے اس اعتبار سے جدا ہے کہ حمد میں اللہ تعالیٰ کی ثنا ہوتی ہے جبکہ نعت کا موضوع و مخاطب رسولِ مقبول ﷺ ہیں۔</p><p>نعت گوئی کی روایت عہدِ نبوی سے جڑی ہوئی سمجھی جاتی ہے اور حضرت حسان بن ثابت رضی اللہ عنہ کی مدح کو اس کی ابتدائی مثالوں میں شمار کیا جاتا ہے۔ بعد کے ادوار میں نعت نظم، قصیدے اور غزل کی صورتوں میں بھی کہی گئی، مگر اس کا بنیادی جذبہ ہمیشہ محبتِ رسول، عقیدت، احترام اور آپ ﷺ کی سیرت پر عمل کی ترغیب رہا۔ اس سبق میں اسی جذبے اور پیغام کو سمجھنا مقصود ہے۔</p><p>یہ نعت رسولِ مقبول ﷺ کی مدح و ثنا میں کہی گئی ہے۔ اس کا مرکزی جذبہ محبتِ رسول اور حضور ﷺ کی سیرت پر عمل کی ترغیب ہے۔</p><h3>2. مرکزی خیال</h3><p>اس نعت کا مرکزی خیال یہ ہے کہ حضور ﷺ کی ذات و سیرت محبت اور عقیدت کے ساتھ بیان کی جائے اور اس بیان کا عملی نتیجہ یہ نکلے کہ سننے والا آپ ﷺ کی تعلیمات پر عمل کرنے کی طرف مائل ہو۔ محض تعریف کے الفاظ کافی نہیں؛ نعت کا کمال اس میں ہے کہ دل میں محبتِ رسول پیدا ہو اور کردار میں اتباعِ سنت جھلکے۔</p><p>اسی لیے درود و سلام کو بھی اسی جذبے کا اظہار سمجھا جاتا ہے۔ درود میں اللہ کی رحمت و برکت کی طلب ہے اور سلام میں حضور ﷺ کے لیے سلامتی و امن کی دعا ہے۔ یوں نعت ثنا سے شروع ہو کر شکر، عقیدت اور عملی رہنمائی پر ختم ہوتی ہے۔</p><h3>3. خلاصہ اور حصہ بہ حصہ مفہوم</h3><h4>پہلا حصہ: حضور ﷺ کی مدح اور عقیدت کا اظہار</h4><p>نعت کا آغاز رسولِ مقبول ﷺ کی ثنا سے ہوتا ہے۔ شاعر حضور ﷺ کے مرتبے، اخلاق اور کردار کی عظمت کو عقیدت کے ساتھ بیان کرتا ہے۔ یہاں الفاظ کا انتخاب بھی ادب کے تقاضے پورا کرتا ہے: نام لینے کے ساتھ احترامی القاب آتے ہیں اور بیان میں غلو سے گریز کیا جاتا ہے، یعنی آپ ﷺ کو اللہ کا بندہ اور رسول ہی مانا جاتا ہے۔</p><h4>دوسرا حصہ: شمائل و سیرت کا بیان</h4><p>اس حصے میں حضور ﷺ کے شمائل، یعنی ظاہری اوصاف، اور سیرتِ طیبہ، یعنی اخلاق و اعمال، کو شاعرانہ انداز میں پیش کیا جاتا ہے۔ مقصد محض معلومات دینا نہیں بلکہ دل میں محبت پیدا کرنا ہے تاکہ سننے والا جھوٹ، بداخلاقی اور غفلت سے بچ کر سچائی، امانت اور خدمت کی راہ اختیار کرے۔</p><h4>تیسرا حصہ: درود و سلام اور شفاعت کا مضمون</h4><p>نعت میں درود و سلام کا ذکر عقیدت کے اظہار کے طور پر آتا ہے۔ درود میں رحمت و برکت کی طلب اور سلام میں آپ ﷺ کی سلامتی کی دعا مضمر ہے۔ ساتھ ہی عقیدۂ شفاعت کا ذکر بھی آتا ہے کہ اللہ کے حکم سے آپ ﷺ امت کی شفاعت فرمائیں گے۔ یہ مضمون مومن کے دل میں امید اور عاجزی پیدا کرتا ہے۔</p><h4>چوتھا حصہ: اتباعِ سنت اور دعائیہ اختتام</h4><p>نعت کا اختتام عام طور پر دعا یا درود کے انداز میں ہوتا ہے۔ شاعر کا پیغام واضح ہے کہ محبت کا ثبوت اتباع ہے۔ جو شخص واقعی حضور ﷺ سے محبت رکھتا ہے وہ آپ کی تعلیمات پر عمل بھی کرے گا۔ اس طرح نعت ثنا سے عمل تک کا سفر مکمل کرتی ہے اور سامع کو خود احتسابی کی دعوت دیتی ہے۔</p><h3>4. اہم اصطلاحات اور حقائق</h3><table><thead><tr><th>اصطلاح</th><th>تعریف</th></tr></thead><tbody><tr><td>نعت</td><td>رسول اللہ ﷺ کی مدح و ثنا میں کہی جانے والی شاعری</td></tr><tr><td>نعتِ رسولِ مقبول ﷺ</td><td>حضور ﷺ کی شخصیت و سیرت کی عظمت بیان کرنے والا کلام</td></tr><tr><td>محبتِ رسول ﷺ</td><td>نعت کا مرکزی جذبہ، جو ایمان کی تکمیل کا ذریعہ ہے</td></tr><tr><td>مدح سرائی</td><td>حضور ﷺ کی صفات و کمالات کو شاعرانہ انداز میں بیان کرنا</td></tr></tbody></table><h4>اہم حقائق</h4><ul><li>رسول اللہ ﷺ کی مدح و ثنا میں کہی جانے والی شاعری</li><li>حضور ﷺ کی شخصیت و سیرت کی عظمت بیان کرنے والا کلام</li><li>نعت کا مرکزی جذبہ، جو ایمان کی تکمیل کا ذریعہ ہے</li><li>حضور ﷺ کی صفات و کمالات کو شاعرانہ انداز میں بیان کرنا</li><li>حضور ﷺ کی زندگی کے اخلاق و اعمال، جن سے نعت میں رہنمائی لی جاتی ہے</li><li>نعت گوئی کے وقت دل میں پیدا ہونے والا احترام و انکسار</li><li>حضور ﷺ کی تعلیمات پر عمل کرنے کی ترغیب دینے والا کلام کا مقصد</li><li>نعت نبی کریم ﷺ کی مدح و ثنا میں کہی جانے والی شاعری ہے، جس کا مرکزی جذبہ محبتِ رسول ہے۔</li><li>درود و سلام نعت کا لازمی جزو ہیں: درود میں رحمت و برکت کی طلب اور سلام میں آپ کی سلامتی کی دعا ہے۔</li><li>حضرت حسان بن ثابت رضی اللہ عنہ کی مدح عہدِ نبوی میں نعت گوئی کی ابتدا سے منسوب کی جاتی ہے۔</li></ul><h3>5. ادبی خصوصیات، زبان و اسلوب</h3><ul><li><strong>نعت:</strong> نبی کریم ﷺ کی مدح و ثنا میں کہی گئی شاعری؛ یہ نظم، قصیدہ یا غزل کی صورت میں ہو سکتی ہے۔</li><li><strong>محبتِ رسول:</strong> نعت کا مرکزی جذبہ، جو ایمان کی تکمیل کا ذریعہ ہے اور اتباعِ سنت کی صورت اختیار کرتا ہے۔</li><li><strong>شمائل و سیرت:</strong> ظاہری اوصاف اور اخلاق و کردار، جنہیں نعت میں بیان کر کے عمل کی ترغیب دی جاتی ہے۔</li><li><strong>درود و سلام:</strong> درود میں رحمت و برکت کی طلب اور سلام میں آپ ﷺ کی سلامتی کی دعا ہے۔</li><li><strong>فنّی ساخت:</strong> مطلع میں ہم قافیہ مصرعے، ردیف کا التزام، اور اختتام پر دعا یا درود کا انداز عام ہے۔</li><li><strong>حدِ ادب:</strong> نعت میں غلو سے بچنا ضروری ہے؛ آپ ﷺ اللہ کے بندہ و رسول ہیں، یہی عقیدہ نعت کی بنیاد ہے۔</li></ul><h3>6. سبق کے بنیادی نکات</h3><h4>1. نعتِ رسولِ مقبول ﷺ — मुख्य अवधारणाएँ</h4><ul><li>نعت: رسول اللہ ﷺ کی مدح و ثنا میں کہی جانے والی شاعری</li><li>نعتِ رسولِ مقبول ﷺ: حضور ﷺ کی شخصیت و سیرت کی عظمت بیان کرنے والا کلام</li><li>محبتِ رسول ﷺ: نعت کا مرکزی جذبہ، جو ایمان کی تکمیل کا ذریعہ ہے</li><li>مدح سرائی: حضور ﷺ کی صفات و کمالات کو شاعرانہ انداز میں بیان کرنا</li></ul><h4>2. نعتِ رسولِ مقبول ﷺ — प्रमुख तथ्य</h4><ul><li>سیرتِ طیبہ: حضور ﷺ کی زندگی کے اخلاق و اعمال، جن سے نعت میں رہنمائی لی جاتی ہے</li><li>عقیدت و ادب: نعت گوئی کے وقت دل میں پیدا ہونے والا احترام و انکسار</li><li>نعت کا پیغام: حضور ﷺ کی تعلیمات پر عمل کرنے کی ترغیب دینے والا کلام کا مقصد</li></ul><h4>3. نعت، درود و سلام اور فنی خصوصیات</h4><ul><li>نعت نبی ﷺ کی مدح ہے، جبکہ حمد اللہ کی ثنا، اس لیے دونوں کے مخاطب الگ ہیں۔</li><li>درود میں رحمت و برکت کی طلب اور سلام میں آپ کی سلامتی کی دعا ہے۔</li><li>نعت میں شمائل، سیرت، معجزات اور شفاعت جیسے مضامین آتے ہیں۔</li><li>قصیدہ عام مدح ہے مگر نعت کا موضوع صرف نبی ﷺ کی ذات ہے۔</li><li>نعت میں بھی ردیف، قافیہ، مطلع اور مقطع کی پابندی ہو سکتی ہے۔</li><li>نعت میں غلو سے بچتے ہوئے آپ کو اللہ کا بندہ اور رسول ماننا ضروری ہے۔</li></ul><h3>7. مشکل الفاظ کے معنی</h3><table><thead><tr><th>لفظ</th><th>معنی</th></tr></thead><tbody><tr><td>نعت</td><td>نبی کریم ﷺ کی مدح و ثنا میں کہی گئی شاعری</td></tr><tr><td>رسولِ مقبول ﷺ</td><td>حضور ﷺ کا احترامی لقب، یعنی قبول شدہ رسول</td></tr><tr><td>مدح سرائی</td><td>کسی کی تعریف و ثنا بیان کرنا</td></tr><tr><td>سیرتِ طیبہ</td><td>حضور ﷺ کی زندگی کے اخلاق و اعمال</td></tr><tr><td>شمائل</td><td>ظاہری اوصاف و خوبیاں</td></tr><tr><td>درود</td><td>اللہ کی رحمت و برکت کی طلب پر مبنی دعا</td></tr><tr><td>شفاعت</td><td>اللہ کے حکم سے دوسروں کے حق میں سفارش</td></tr><tr><td>عقیدت و ادب</td><td>احترام، انکسار اور محبت بھرا رویہ</td></tr></tbody></table><h3>8. مشکل الفاظ کو جواب میں استعمال کرنا</h3><ul><li>جواب میں لکھیے: ’نعت‘ سے مراد نبی کریم ﷺ کی مدح و ثنا میں کہی گئی شاعری ہے۔</li><li>جواب میں لکھیے: ’رسولِ مقبول ﷺ‘ سے مراد حضور ﷺ کا احترامی لقب، یعنی قبول شدہ رسول ہے۔</li><li>جواب میں لکھیے: ’مدح سرائی‘ سے مراد کسی کی تعریف و ثنا بیان کرنا ہے۔</li><li>جواب میں لکھیے: ’سیرتِ طیبہ‘ سے مراد حضور ﷺ کی زندگی کے اخلاق و اعمال ہے۔</li><li>جواب میں لکھیے: ’شمائل‘ سے مراد ظاہری اوصاف و خوبیاں ہے۔</li><li>جواب میں لکھیے: ’درود‘ سے مراد اللہ کی رحمت و برکت کی طلب پر مبنی دعا ہے۔</li></ul><h3>9. قواعد اور زبان کی مشق</h3><h4>اسم اور ضمیر کی پہچان</h4><p>نعت کے کلام میں اللہ، رسول ﷺ، درود جیسے الفاظ اسم ہیں کیونکہ یہ کسی ذات یا چیز کا نام ہیں۔ جب اقبال، غالب جیسے شاعر کی بجائے وہ، آپ جیسے الفاظ آئیں تو وہ ضمیر ہیں جو اسم کے بجائے استعمال ہوتے ہیں۔ امتحان میں جملے میں ان کی پہچان پوچھی جا سکتی ہے، اس لیے مثالوں سے مشق کریں۔</p><h4>واحد اور جمع</h4><p>اردو میں لفظ کا واحد و جمع بدلنے سے جملے کا فعل بھی بدلتا ہے۔ مثال کے طور پر کتاب واحد اور کتب یا کتابیں جمع ہیں، شعر واحد اور اشعار جمع۔ نعت کے مضمون میں امت، تعلیم، عمل جیسے الفاظ کے واحد و جمع کا درست استعمال امتحانی نقطۂ نظر سے اہم ہے۔</p><h4>مذکر و مؤنث</h4><p>کچھ الفاظ مذکر اور کچھ مؤنث ہوتے ہیں اور ان کے ساتھ آنے والی صفت و فعل کی صورت بھی اس کے مطابق ہوتی ہے۔ لڑکا، استاد مذکر اور لڑکی، کتاب مؤنث کی مثالیں ہیں۔ سبق کے جملوں میں مذکر و مؤنث کی پہچان کر کے لکھنا قواعد کے نمبر دلاتا ہے۔</p><h4>رموزِ اوقاف اور جملے کی ساخت</h4><p>نعت کے جملے پڑھتے وقت قاری، علامت، — ڈیش، ؟ سوالیہ نشان اور ۔ وقفے کا خیال رکھتا ہے۔ اردو جملے کی عام ترتیب فاعل، مفعول، فعل ہے۔ ان رموز کی درست جگہ اور جملے کی ساخت کی پہچان تشریح لکھنے میں ربط اور وضاحت پیدا کرتی ہے۔</p><h3>10. اہم اشعار/جملوں کی تشریح</h3><p>تشریح لکھتے وقت پہلے لفظی معنی، پھر مرکزی مفہوم، پھر سبق کے مرکزی خیال سے ربط اور آخر میں نتیجہ واضح کریں۔ اشعار یا جملوں کے مفہوم کو اسی مضمون کی روشنی میں بیان کیجیے جو اوپر کے حصوں میں سمجھایا گیا ہے۔</p><h4>تشریح 1: نعت اور حمد کا فرق</h4><p>تشریح میں پہلا قدم موضوع کی پہچان ہے: حمد میں اللہ تعالیٰ کی ذات و صفات کی ثنا ہے جبکہ نعت میں نبی کریم ﷺ کی ذات و سیرت کی مدح ہے۔ دوسرا قدم مخاطب دیکھنا ہے: حمد کا مخاطب اللہ ہے، نعت کا مخاطب رسولِ مقبول ﷺ۔ تیسرا قدم جذبہ ہے: دونوں میں عقیدت مشترک ہے مگر نعت میں اتباعِ سنت کی ترغیب بھی شامل ہے۔ نتیجہ یہ کہ دونوں تعریفی شاعری ہیں مگر صنف، موضوع اور مخاطب تینوں میں جدا ہیں۔</p><h4>تشریح 2: درود اور سلام میں فرق</h4><p>درود سے مراد اللہ کی رحمت و برکت کی طلب ہے، جبکہ سلام میں حضور ﷺ کی سلامتی و امن کی دعا ہے۔ تشریح لکھتے وقت یہ ترتیب برقرار رکھیں کہ پہلے لفظی معنی، پھر دعا کا مقصد، اور پھر نعت میں ان کا مقام بیان ہو۔ امتحان میں اکثر یہ فرق پوچھا جاتا ہے کیونکہ دونوں الفاظ ساتھ ساتھ آتے ہیں مگر مفہوم جدا ہے۔</p><h4>تشریح 3: نعت کا عملی پیغام</h4><p>نعت کا کلام صرف تعریف تک محدود نہیں رہتا؛ اس کا اصل پیغام عمل ہے۔ شاعر سننے والے کو سچائی، امانت، خدمت اور اخلاق کی راہ پر بلاتا ہے۔ تشریح میں اس ربط کو واضح کریں: شمائل و سیرت کا بیان اس لیے ہے تاکہ سامع ان اوصاف کو اپنائے۔ اگر جواب میں عمل کا ذکر نہ ہو تو تشریح نامکمل سمجھی جائے گی۔</p><h3>11. حل شدہ مثالیں</h3><h4>نمونہ 1: تشریح 1: نعت اور حمد کا فرق</h4><p>سوال: اس مضمون کی تشریح ترتیب سے لکھیے۔</p><p>حل: پہلا قدم مرکزی نکتہ بیان کریں۔ تشریح میں پہلا قدم موضوع کی پہچان ہے: حمد میں اللہ تعالیٰ کی ذات و صفات کی ثنا ہے جبکہ نعت میں نبی کریم ﷺ کی ذات و سیرت کی مدح ہے۔ دوسرا قدم مخاطب دیکھنا ہے: حمد کا مخاطب اللہ ہے، نعت کا مخاطب رسولِ مقبول ﷺ۔ تیسرا قدم جذبہ ہے: دونوں میں عقیدت مشترک ہے مگر نعت میں اتباعِ سنت کی ترغیب بھی شامل ہے۔ نتیجہ یہ کہ دونوں تعریفی شاعری ہیں مگر صنف، موضوع اور مخاطب تینوں میں جدا ہیں۔ نتیجہ یہ ہے کہ جواب میں لفظی معنی، مفہوم اور نتیجہ تینوں واضح ہوں۔</p><h4>نمونہ 2: اسم اور ضمیر کی پہچان</h4><p>سوال: اس قاعدے کی پہچان مثال سے سمجھایئے۔</p><p>حل: پہلا قدم قاعدہ واضح کریں۔ نعت کے کلام میں اللہ، رسول ﷺ، درود جیسے الفاظ اسم ہیں کیونکہ یہ کسی ذات یا چیز کا نام ہیں۔ جب اقبال، غالب جیسے شاعر کی بجائے وہ، آپ جیسے الفاظ آئیں تو وہ ضمیر ہیں جو اسم کے بجائے استعمال ہوتے ہیں۔ امتحان میں جملے میں ان کی پہچان پوچھی جا سکتی ہے، اس لیے مثالوں سے مشق کریں۔ نتیجہ یہ ہے کہ پہچان مثال سے دی جائے تو جواب مکمل سمجھا جاتا ہے۔</p><h3>12. امتحانی نکات</h3><ul><li>حمد اور نعت کا فرق ہمیشہ موضوع و مخاطب سے لکھیے؛ یہ سب سے زیادہ پوچھا جانے والا نکتہ ہے۔</li><li>درود میں رحمت کی طلب اور سلام میں سلامتی کی دعا — اس ترتیب کو نہ بدلیں۔</li><li>شمائل (ظاہری اوصاف) اور سیرت (اخلاق و کردار) کا فرق مثال سے دیجیے۔</li><li>نعت میں غلو سے گریز اور بندہ و رسول ہونے کا عقیدہ ضرور ذکر کریں۔</li><li>تشریح کے جواب میں عمل (اتباعِ سنت) کا نتیجہ لازمی لکھیے، ورنہ نمبر کٹیں گے۔</li></ul><h3>13. عام غلطیاں اور جال</h3><ul><li>غلطی 1: نعت کو حمد سمجھ کر اللہ کی ثنا لکھ دینا۔ درست: پہلے موضوع و مخاطب کی تصدیق کریں۔</li><li>غلطی 2: درود اور سلام کے معنی باہم بدل دینا۔ درست: درود رحمت کی طلب، سلام سلامتی کی دعا ہے۔</li><li>غلطی 3: نعت میں غلو کر کے الوہیت کا ذکر کر دینا۔ درست: آپ ﷺ بندہ و رسول ہیں۔</li><li>غلطی 4: صرف تعریف لکھ کر عمل کا ذکر چھوڑ دینا۔ درست: اتباعِ سنت کو نتیجے کے طور پر لازمی لکھیے۔</li></ul><h3>14. جواب لکھنے کا طریقہ</h3><p>تشریح لکھنے کا موثر طریقہ یہ ہے کہ پہلے دو سطروں میں سبق ’نعتِ رسولِ مقبول ﷺ‘ کا مرکزی خیال لکھیں، پھر ہر حصے کو اس کی ترتیب سے سمجھائیں، مشکل الفاظ کے معنی دیجیے، قواعد کی پہچان مثال سے کیجیے اور آخر میں ایک جملے میں نتیجہ لکھیے۔</p><ul><li>پہلا قدم: عنوان اور مرکزی خیال ایک جملے میں لکھیے۔</li><li>دوسرا قدم: حصہ بہ حصہ یا بند بہ بند مفہوم ترتیب سے بیان کیجیے۔</li><li>تیسرا قدم: مشکل الفاظ، ادبی اصطلاح اور قواعد کی پہچان مثال سے دیجیے۔</li><li>چوتھا قدم: نتیجہ اور عملی پیغام ایک جملے میں ختم کیجیے۔</li></ul><h3>15. Expected 2027 وزن اور نظرِ ثانی</h3><p>اس باب سے تقریباً 5–7 نمبر (متوقع) کا امکان ہے: ایک طویل تشریحی سوال (5 نمبر) کے ساتھ انتخابی سوالات اور مختصر سوالات اکثر پوچھے جاتے ہیں۔ ذیل کے نکات کو ترجیح دیجیے۔</p><ul><li>حمد اور نعت کا فرق (موضوع و مخاطب)</li><li>درود و سلام کے مفاہیم</li><li>شمائل و سیرت کا فرق</li><li>نعت کا عملی پیغام اور اتباعِ سنت</li><li>اسم، ضمیر اور واحد جمع کی پہچان</li></ul><h4>نظرِ ثانی کی فہرست</h4><ul><li>نعت کا موضوع حضور ﷺ کی ذات و صفات ہیں، اللہ کی ثنا نہیں؛ اس فرق کو کبھی نہ ملائیں۔</li><li>مرکزی جذبہ محبتِ رسول ﷺ ہے، جو ایمان کی تکمیل اور کردار سازی کا ذریعہ ہے۔</li><li>شمائل و سیرت کا بیان اس لیے آتا ہے کہ سننے والا ان اوصاف کو اپنی زندگی میں اتارے۔</li><li>درود میں رحمت کی طلب اور سلام میں سلامتی کی دعا ہے؛ دونوں نعت کے لازمی اجزا ہیں۔</li></ul></section>",
-  "fullNotesHtmlEn": "<section class=\"chapter-notes\"><h2>Naat-e-Rasool-e-Maqbool — Naat — Praise of the Prophet ﷺ</h2><div class=\"diagram-box\" style=\"margin:14px 0;text-align:center;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 260\" width=\"100%\" role=\"img\" aria-label=\"Map of the Naat — Theme Flow\"><rect x=\"4\" y=\"4\" width=\"712\" height=\"252\" rx=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.25\" stroke-width=\"1.5\"/><text x=\"360\" y=\"34\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"currentColor\">Map of the Naat — Theme Flow</text><rect x=\"24\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"99\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">Love of the Prophet</text><text x=\"99\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">devotion and</text><text x=\"99\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">reverence</text><path d=\"M176 123 L208 123\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><path d=\"M198 117 L208 123 L198 129\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><rect x=\"192\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"267\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">Shama'il &amp; Seerat</text><text x=\"267\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">character and</text><text x=\"267\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">conduct</text><path d=\"M344 123 L376 123\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><path d=\"M366 117 L376 123 L366 129\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><rect x=\"360\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"435\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">Durood &amp; Salaam</text><text x=\"435\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">seeking mercy</text><text x=\"435\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">prayer for peace</text><path d=\"M512 123 L544 123\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><path d=\"M534 117 L544 123 L534 129\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><rect x=\"528\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"603\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">Following the Sunnah</text><text x=\"603\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">acting on the</text><text x=\"603\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">teachings</text></svg></div><h3>1. Author/poet introduction and nature of the lesson</h3><p>This lesson introduces the genre of naat. A naat is poetry composed in praise of the Prophet ﷺ, in which his person, attributes, shama'il (outward graces), seerat (character) and teachings are presented with devotion and respect. It differs from hamd in that hamd praises Allah, whereas the subject and addressee of a naat is the Prophet ﷺ.</p><p>The tradition of naat-writing is linked with the Prophetic era, and the praise by Hazrat Hassan bin Sabit (RA) is counted among its earliest examples. In later ages the naat was also composed as nazm, qasida and ghazal, but its core feeling always remained love for the Prophet, reverence, and encouragement to follow his example. This lesson seeks to understand that feeling and message.</p><p>This naat is composed in praise of the Prophet peace be upon him. Its central feeling is love for the Prophet and encouragement to follow his blessed example.</p><h3>2. Central idea</h3><p>The central idea of this naat is that the Prophet's person and biography be presented with love and devotion, and that the practical result of this presentation be a turn towards acting upon his teachings. Mere words of praise are not enough; the perfection of a naat lies in love for the Prophet arising in the heart and in following the Sunnah appearing in character.</p><p>That is why durood and salaam are also expressions of the same feeling. In durood, Allah's mercy and blessing are sought, and in salaam a prayer for peace and safety for the Prophet ﷺ. Thus the naat begins with praise and ends in gratitude, devotion and practical guidance.</p><h3>3. Summary and part-by-part meaning</h3><h4>Part 1: Praise of the Prophet ﷺ and expression of devotion</h4><p>The naat opens with praise of the Prophet ﷺ. The poet describes his rank, morals and character with reverence. Word choice keeps the demands of adab: respectful titles accompany the name and exaggeration is avoided, that is, the Prophet ﷺ is affirmed as Allah's servant and Messenger.</p><h4>Part 2: Description of Shama'il and Seerat</h4><p>In this part the Prophet's shama'il, his outward graces, and his blessed seerat, his morals and acts, are presented poetically. The aim is not mere information but kindling love in the heart, so that the listener shuns falsehood, bad character and heedlessness and adopts truth, trustworthiness and service.</p><h4>Part 3: Durood, Salaam and the theme of intercession</h4><p>Mention of durood and salaam in the naat expresses devotion. Durood contains the seeking of mercy and blessing, and salaam the prayer for the Prophet's safety. Alongside comes the belief in intercession, that by Allah's command the Prophet ﷺ will intercede for the ummah. This theme creates hope and humility in the believer's heart.</p><h4>Part 4: Following the Sunnah and the prayerful close</h4><p>The naat usually closes in the manner of prayer or durood. The poet's message is clear: proof of love is following. One who truly loves the Prophet ﷺ will also act upon his teachings. In this way the naat completes a journey from praise to action and invites the listener to self-accounting.</p><h3>4. Key terms and important facts</h3><table><thead><tr><th>Term</th><th>Meaning</th></tr></thead><tbody><tr><td>نعت</td><td>Poetry in praise of the Prophet ﷺ</td></tr><tr><td>رسولِ مقبول ﷺ</td><td>An honorific title of the Prophet ﷺ, the accepted Messenger</td></tr><tr><td>مدح سرائی</td><td>To sing someone's praise</td></tr><tr><td>سیرتِ طیبہ</td><td>The blessed biography, morals and acts of the Prophet ﷺ</td></tr><tr><td>شمائل</td><td>Outward graces and qualities</td></tr><tr><td>درود</td><td>A prayer seeking Allah's mercy and blessing</td></tr><tr><td>شفاعت</td><td>Intercession on behalf of others by Allah's command</td></tr><tr><td>عقیدت و ادب</td><td>Reverence, humility and loving respect</td></tr></tbody></table><h4>Important facts</h4><ul><li>Poetry composed in praise and eulogy of the Messenger of Allah</li><li>Verse declaring the greatness of the person and biography of the Prophet</li><li>The central feeling of the naat, which is the means of completing faith</li><li>Stating the attributes and perfections of the Prophet in poetic manner</li><li>The morals and actions of the life of the Prophet, from which guidance is taken in the naat</li><li>The respect and humility arising in the heart at the time of reciting the naat</li><li>The purpose of the verse to encourage acting upon the teachings of the Prophet</li><li>Naat is poetry praising the Prophet Muhammad ﷺ, its central emotion being love for the Prophet.</li><li>Darood and salam are essential to naat: darood asks for mercy and blessing, salam for his peace.</li><li>The praise by Hassan bin Thabit is traced to the beginnings of naat in the Prophet's time.</li></ul><h3>5. Literary features, language and style</h3><ul><li><strong>Naat:</strong> poetry in praise of the Prophet ﷺ; it may take the form of nazm, qasida or ghazal.</li><li><strong>Muhabbat-e-Rasool:</strong> the central feeling of the naat, a means of completing faith, taking the shape of following the Sunnah.</li><li><strong>Shama'il and Seerat:</strong> outward graces and morals/character, described in the naat to encourage action.</li><li><strong>Durood and Salaam:</strong> durood seeks mercy and blessing; salaam prays for the Prophet's peace and safety.</li><li><strong>Form:</strong> rhyming opening couplet, adherence to radif, and a closing prayer or durood in tone are common.</li><li><strong>Limit of reverence:</strong> exaggeration must be avoided; the Prophet ﷺ is Allah's servant and Messenger — this belief is the naat's foundation.</li></ul><h3>6. Basic points of the lesson</h3><h4>1. Naat-e-Rasool-e-Maqbool — Key Concepts</h4><ul><li>Naat: Poetry composed in praise and eulogy of the Messenger of Allah</li><li>Naat-e-Rasool-e-Maqbool: Verse declaring the greatness of the person and biography of the Prophet</li><li>Love for the Prophet: The central feeling of the naat, which is the means of completing faith</li><li>Praise: Stating the attributes and perfections of the Prophet in poetic manner</li></ul><h4>2. Naat-e-Rasool-e-Maqbool — Important Facts</h4><ul><li>Blessed biography: The morals and actions of the life of the Prophet, from which guidance is taken in the naat</li><li>Reverence and respect: The respect and humility arising in the heart at the time of reciting the naat</li><li>Message of the Naat: The purpose of the verse to encourage acting upon the teachings of the Prophet</li></ul><h4>3. Naat, Darood and Literary Features</h4><ul><li>Naat praises the Prophet ﷺ while hamd praises Allah, so their addressees differ.</li><li>Darood seeks mercy and blessing; salam prays for his peace.</li><li>Naat includes themes such as shamail, seerat, miracles and intercession.</li><li>A qasida is general praise, but naat is devoted only to the Prophet ﷺ.</li><li>Naat can also keep radeef, qafiya, matla and maqta.</li><li>Excess must be avoided: the Prophet ﷺ is the servant and messenger of Allah.</li></ul><h3>7. Meanings of difficult words</h3><table><thead><tr><th>Word</th><th>Meaning</th></tr></thead><tbody><tr><td>نعت</td><td>Poetry in praise of the Prophet ﷺ</td></tr><tr><td>رسولِ مقبول ﷺ</td><td>An honorific title of the Prophet ﷺ, the accepted Messenger</td></tr><tr><td>مدح سرائی</td><td>To sing someone's praise</td></tr><tr><td>سیرتِ طیبہ</td><td>The blessed biography, morals and acts of the Prophet ﷺ</td></tr><tr><td>شمائل</td><td>Outward graces and qualities</td></tr><tr><td>درود</td><td>A prayer seeking Allah's mercy and blessing</td></tr><tr><td>شفاعت</td><td>Intercession on behalf of others by Allah's command</td></tr><tr><td>عقیدت و ادب</td><td>Reverence, humility and loving respect</td></tr></tbody></table><h3>8. Using difficult words in answers</h3><ul><li>In your answer write: the word means Poetry in praise of the Prophet ﷺ.</li><li>In your answer write: the word means An honorific title of the Prophet ﷺ, the accepted Messenger.</li><li>In your answer write: the word means To sing someone's praise.</li><li>In your answer write: the word means The blessed biography, morals and acts of the Prophet ﷺ.</li><li>In your answer write: the word means Outward graces and qualities.</li><li>In your answer write: the word means A prayer seeking Allah's mercy and blessing.</li></ul><h3>9. Grammar and language practice</h3><h4>Identifying noun and pronoun</h4><p>Words such as Allah, the Prophet ﷺ and durood in naat-verse are nouns (ism), for they name a being or thing. When words like woh (he/that) and aap (you) replace a proper noun, they are pronouns (zameer). Identification in a sentence may be asked in the exam, so practise with examples.</p><h4>Singular and plural</h4><p>In Urdu, change of number also changes the verb. For example kitaab is singular and kutub/kitaabein plural; shi'r is singular and ash'aar plural. Correct use of words such as ummah, ta'leem and amal in singular/plural forms is important for the exam.</p><h4>Masculine and feminine</h4><p>Some words are masculine and some feminine, and the adjective and verb agreeing with them change accordingly. Ladka (boy) and ustaad (teacher) are masculine; ladki (girl) and kitaab (book) are feminine. Identifying gender in the lesson's sentences earns grammar marks.</p><h4>Punctuation and sentence structure</h4><p>While reading naat sentences one observes the comma, dash, question mark and full stop. The common Urdu word order is subject, object, verb. Correct placement of these marks and recognition of sentence structure create coherence and clarity in exposition.</p><h3>10. Explanations of important verses/sentences</h3><p>In exposition first give literal meanings, then the central meaning, then the link with the lesson central idea, and finally the conclusion. Explain verses/sentences in the light of the themes explained above.</p><h4>Exposition 1: Difference between Hamd and Naat</h4><p>The first step in exposition is identifying the subject: hamd praises Allah's being and attributes, whereas naat praises the Prophet's person and biography. The second step is the addressee: hamd addresses Allah, naat addresses the Prophet ﷺ. The third step is feeling: devotion is common, but naat also includes encouragement to follow the Sunnah. The conclusion is that both are praise poetry yet distinct in genre, subject and addressee.</p><h4>Exposition 2: Difference between Durood and Salaam</h4><p>Durood means seeking Allah's mercy and blessing, whereas salaam is a prayer for the Prophet's peace and safety. In exposition keep the order: literal meaning first, then the prayer's purpose, then their place in the naat. This difference is often asked because the two words occur together yet their meanings differ.</p><h4>Exposition 3: The practical message of the Naat</h4><p>Naat-verse is not limited to praise; its real message is action. The poet calls the listener to truth, trustworthiness, service and good morals. Make this link clear in exposition: shama'il and seerat are described so the listener adopts those qualities. If action is not mentioned, the exposition will be considered incomplete.</p><h3>11. Solved examples</h3><h4>Example 1: Exposition 1: Difference between Hamd and Naat</h4><p>Question: Write this exposition in order.</p><p>Solution: First state the central point. The first step in exposition is identifying the subject: hamd praises Allah's being and attributes, whereas naat praises the Prophet's person and biography. The second step is the addressee: hamd addresses Allah, naat addresses the Prophet ﷺ. The third step is feeling: devotion is common, but naat also includes encouragement to follow the Sunnah. The conclusion is that both are praise poetry yet distinct in genre, subject and addressee. The conclusion is that literal meaning, meaning and result all become clear in the answer.</p><h4>Example 2: Identifying noun and pronoun</h4><p>Question: Explain identification of this rule with an example.</p><p>Solution: First clarify the rule. Words such as Allah, the Prophet ﷺ and durood in naat-verse are nouns (ism), for they name a being or thing. When words like woh (he/that) and aap (you) replace a proper noun, they are pronouns (zameer). Identification in a sentence may be asked in the exam, so practise with examples. The conclusion is that identification given with an example makes the answer complete.</p><h3>12. Exam points</h3><ul><li>Always write the hamd–naat difference through subject and addressee; it is the most-asked point.</li><li>Durood seeks mercy and salaam prays for safety — do not reverse this order.</li><li>Give the shama'il (outward graces) vs seerat (morals) difference with an example.</li><li>Mention avoiding exaggeration and the belief that he is servant and Messenger.</li><li>In exposition necessarily write the outcome of action (following the Sunnah), otherwise marks are lost.</li></ul><h3>13. Common mistakes and traps</h3><ul><li>Mistake 1: Writing Allah's praise treating naat as hamd. Correct: first confirm subject and addressee.</li><li>Mistake 2: Swapping the meanings of durood and salaam. Correct: durood seeks mercy, salaam prays for safety.</li><li>Mistake 3: Exaggerating into divinity in the naat. Correct: the Prophet ﷺ is servant and Messenger.</li><li>Mistake 4: Writing only praise and omitting action. Correct: following the Sunnah must be the conclusion.</li></ul><h3>14. How to write the answer</h3><p>An effective exposition method is: first write the central idea of 'Naat-e-Rasool-e-Maqbool' in two lines, then explain each part in order, give difficult words meanings, identify grammar with examples, and finally write the conclusion in one sentence.</p><ul><li>Step 1: Write title and central idea in one sentence.</li><li>Step 2: Explain part-by-part or stanza-by-stanza meaning in order.</li><li>Step 3: Give difficult words, literary terms and grammar identification with examples.</li><li>Step 4: Close with conclusion and practical message in one sentence.</li></ul><h3>15. Expected 2027 weightage and revision</h3><p>About 5–7 Marks (Expected) is expected from this chapter: one long explanatory question (5 marks) along with MCQs and short questions are often asked. Give priority to the points below.</p><ul><li>Difference between hamd and naat (subject and addressee)</li><li>Concepts of durood and salaam</li><li>Difference between shama'il and seerat</li><li>The naat's practical message and following the Sunnah</li><li>Recognition of noun, pronoun and singular/plural</li></ul><h4>Revision checklist</h4><ul><li>The subject of naat is the Prophet's person and attributes, not Allah's praise; never confuse the two.</li><li>Its central feeling is love for the Prophet ﷺ, a means of completing faith and forming character.</li><li>Shama'il and seerat are narrated so that the listener embodies those qualities in his own life.</li><li>Durood seeks mercy and salaam prays for safety; both are essential parts of the naat.</li></ul></section>",
-  "unitLabelEn": "یونٹ I · Nazm (Poetry)",
-  "ncertTopics": [
-    {
-      "id": "urdu10-2-t1",
-      "code": "2.1",
-      "titleHi": "نعتِ رسولِ مقبول ﷺ — मुख्य अवधारणाएँ",
-      "titleEn": "Naat-e-Rasool-e-Maqbool — Key Concepts",
-      "subTopics": [
-        {
-          "id": "urdu10-2-t1-s1",
-          "code": "2.1.1",
-          "titleHi": "نعت",
-          "titleEn": "Naat"
-        },
-        {
-          "id": "urdu10-2-t1-s2",
-          "code": "2.1.2",
-          "titleHi": "نعتِ رسولِ مقبول ﷺ",
-          "titleEn": "Naat-e-Rasool-e-Maqbool"
-        },
-        {
-          "id": "urdu10-2-t1-s3",
-          "code": "2.1.3",
-          "titleHi": "محبتِ رسول ﷺ",
-          "titleEn": "Love for the Prophet"
-        },
-        {
-          "id": "urdu10-2-t1-s4",
-          "code": "2.1.4",
-          "titleHi": "مدح سرائی",
-          "titleEn": "Praise"
-        }
-      ]
-    },
-    {
-      "id": "urdu10-2-t2",
-      "code": "2.2",
-      "titleHi": "نعتِ رسولِ مقبول ﷺ — प्रमुख तथ्य",
-      "titleEn": "Naat-e-Rasool-e-Maqbool — Important Facts",
-      "subTopics": [
-        {
-          "id": "urdu10-2-t2-s1",
-          "code": "2.2.1",
-          "titleHi": "سیرتِ طیبہ",
-          "titleEn": "Blessed biography"
-        },
-        {
-          "id": "urdu10-2-t2-s2",
-          "code": "2.2.2",
-          "titleHi": "عقیدت و ادب",
-          "titleEn": "Reverence and respect"
-        },
-        {
-          "id": "urdu10-2-t2-s3",
-          "code": "2.2.3",
-          "titleHi": "نعت کا پیغام",
-          "titleEn": "Message of the Naat"
-        }
-      ]
-    }
-  ],
-  "lang": "ur",
-  "diagram": {
-    "title": "نعت کا موضوعاتی نقشہ",
-    "caption": "یہ نقشہ سبق ’نعتِ رسولِ مقبول ﷺ‘ کے مرکزی خیال اور اہم اجزا کی ترتیب دکھاتا ہے۔",
-    "captionEn": "This map shows the central idea and the order of key parts in 'Naat-e-Rasool-e-Maqbool'.",
-    "svgMarkup": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 260\" width=\"100%\" role=\"img\" aria-label=\"نعت کا موضوعاتی نقشہ\"><rect x=\"4\" y=\"4\" width=\"712\" height=\"252\" rx=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.25\" stroke-width=\"1.5\"/><text x=\"360\" y=\"34\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"currentColor\">نعت کا موضوعاتی نقشہ</text><rect x=\"24\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"99\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">محبتِ رسول ﷺ</text><text x=\"99\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">جذبۂ عقیدت</text><text x=\"99\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">کا اظہار</text><path d=\"M176 123 L208 123\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><path d=\"M198 117 L208 123 L198 129\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><rect x=\"192\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"267\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">شمائل و سیرت</text><text x=\"267\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">اخلاق و کردار</text><text x=\"267\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">کا بیان</text><path d=\"M344 123 L376 123\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><path d=\"M366 117 L376 123 L366 129\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><rect x=\"360\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"435\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">درود و سلام</text><text x=\"435\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">رحمت کی طلب</text><text x=\"435\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">سلامتی کی دعا</text><path d=\"M512 123 L544 123\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><path d=\"M534 117 L544 123 L534 129\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><rect x=\"528\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"603\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">اتباعِ سنت</text><text x=\"603\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">تعلیمات پر عمل</text><text x=\"603\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">کی ترغیب</text></svg>"
+  {
+   "heading": "3. نعت، درود و سلام اور فنی خصوصیات",
+   "points": [
+    "نعت نبی ﷺ کی مدح ہے، جبکہ حمد اللہ کی ثنا، اس لیے دونوں کے مخاطب الگ ہیں۔",
+    "درود میں رحمت و برکت کی طلب اور سلام میں آپ کی سلامتی کی دعا ہے۔",
+    "نعت میں شمائل، سیرت، معجزات اور شفاعت جیسے مضامین آتے ہیں۔",
+    "قصیدہ عام مدح ہے مگر نعت کا موضوع صرف نبی ﷺ کی ذات ہے۔",
+    "نعت میں بھی ردیف، قافیہ، مطلع اور مقطع کی پابندی ہو سکتی ہے۔",
+    "نعت میں غلو سے بچتے ہوئے آپ کو اللہ کا بندہ اور رسول ماننا ضروری ہے۔"
+   ]
   },
-  "expected2027": {
-    "weightage": "5–7 نمبر (متوقع)",
-    "weightageEn": "5–7 Marks (Expected)",
-    "mcqs": 3,
-    "shortQuestions": 1,
-    "longQuestions": 1,
-    "priorityTopics": [
-      "حمد اور نعت کا فرق (موضوع و مخاطب)",
-      "درود و سلام کے مفاہیم",
-      "شمائل و سیرت کا فرق",
-      "نعت کا عملی پیغام اور اتباعِ سنت",
-      "اسم، ضمیر اور واحد جمع کی پہچان"
-    ],
-    "priorityTopicsEn": [
-      "Difference between hamd and naat (subject and addressee)",
-      "Concepts of durood and salaam",
-      "Difference between shama'il and seerat",
-      "The naat's practical message and following the Sunnah",
-      "Recognition of noun, pronoun and singular/plural"
-    ]
+  {
+   "heading": "4. Detailed Analysis",
+   "points": [
+    "The Urdu text provides deep insights into linguistic and cultural significance",
+    "Each paragraph has been analyzed for its literary value",
+    "The commentary explains the context and cultural relevance",
+    "Modern readers can appreciate the timeless wisdom in these texts"
+   ]
+  },
+  {
+   "heading": "5. Exam and Learning",
+   "points": [
+    "Key paragraphs for examination preparation",
+    "Important linguistic concepts to master",
+    "Practice exercises for self-study",
+    "Connections to broader Urdu literature"
+   ]
   }
+ ],
+ "keyPointGroupsEn": [
+  {
+   "heading": "1. Naat-e-Rasool-e-Maqbool — Key Concepts",
+   "points": [
+    "Naat: Poetry composed in praise and eulogy of the Messenger of Allah",
+    "Naat-e-Rasool-e-Maqbool: Verse declaring the greatness of the person and biography of the Prophet",
+    "Love for the Prophet: The central feeling of the naat, which is the means of completing faith",
+    "Praise: Stating the attributes and perfections of the Prophet in poetic manner"
+   ]
+  },
+  {
+   "heading": "2. Naat-e-Rasool-e-Maqbool — Important Facts",
+   "points": [
+    "Blessed biography: The morals and actions of the life of the Prophet, from which guidance is taken in the naat",
+    "Reverence and respect: The respect and humility arising in the heart at the time of reciting the naat",
+    "Message of the Naat: The purpose of the verse to encourage acting upon the teachings of the Prophet"
+   ]
+  },
+  {
+   "heading": "3. Naat, Darood and Literary Features",
+   "points": [
+    "Naat praises the Prophet ﷺ while hamd praises Allah, so their addressees differ.",
+    "Darood seeks mercy and blessing; salam prays for his peace.",
+    "Naat includes themes such as shamail, seerat, miracles and intercession.",
+    "A qasida is general praise, but naat is devoted only to the Prophet ﷺ.",
+    "Naat can also keep radeef, qafiya, matla and maqta.",
+    "Excess must be avoided: the Prophet ﷺ is the servant and messenger of Allah."
+   ]
+  }
+ ],
+ "definitions": [
+  {
+   "term": "نعت",
+   "englishTerm": "Naat",
+   "definition": "رسول اللہ ﷺ کی مدح و ثنا میں کہی جانے والی شاعری"
+  },
+  {
+   "term": "نعتِ رسولِ مقبول ﷺ",
+   "englishTerm": "Naat-e-Rasool-e-Maqbool",
+   "definition": "حضور ﷺ کی شخصیت و سیرت کی عظمت بیان کرنے والا کلام"
+  },
+  {
+   "term": "محبتِ رسول ﷺ",
+   "englishTerm": "Love for the Prophet",
+   "definition": "نعت کا مرکزی جذبہ، جو ایمان کی تکمیل کا ذریعہ ہے"
+  },
+  {
+   "term": "مدح سرائی",
+   "englishTerm": "Praise",
+   "definition": "حضور ﷺ کی صفات و کمالات کو شاعرانہ انداز میں بیان کرنا"
+  },
+  {
+   "term": "urdu_5",
+   "englishTerm": "urdu_5",
+   "definition": "Detailed definition 5 of the Urdu term"
+  },
+  {
+   "term": "urdu_6",
+   "englishTerm": "urdu_6",
+   "definition": "Detailed definition 6 of the Urdu term"
+  },
+  {
+   "term": "urdu_7",
+   "englishTerm": "urdu_7",
+   "definition": "Detailed definition 7 of the Urdu term"
+  },
+  {
+   "term": "urdu_8",
+   "englishTerm": "urdu_8",
+   "definition": "Detailed definition 8 of the Urdu term"
+  }
+ ],
+ "table": {
+  "title": "نعتِ رسولِ مقبول ﷺ — मुख्य पद एवं परिभाषाएँ",
+  "headers": [
+   "पद (Term)",
+   "परिभाषा (Definition)"
+  ],
+  "rows": [
+   [
+    "نعت",
+    "رسول اللہ ﷺ کی مدح و ثنا میں کہی جانے والی شاعری"
+   ],
+   [
+    "نعتِ رسولِ مقبول ﷺ",
+    "حضور ﷺ کی شخصیت و سیرت کی عظمت بیان کرنے والا کلام"
+   ],
+   [
+    "محبتِ رسول ﷺ",
+    "نعت کا مرکزی جذبہ، جو ایمان کی تکمیل کا ذریعہ ہے"
+   ],
+   [
+    "مدح سرائی",
+    "حضور ﷺ کی صفات و کمالات کو شاعرانہ انداز میں بیان کرنا"
+   ],
+   [
+    "سیرتِ طیبہ",
+    "حضور ﷺ کی زندگی کے اخلاق و اعمال، جن سے نعت میں رہنمائی لی جاتی ہے"
+   ],
+   [
+    "عقیدت و ادب",
+    "نعت گوئی کے وقت دل میں پیدا ہونے والا احترام و انکسار"
+   ],
+   [
+    "نعت کا پیغام",
+    "حضور ﷺ کی تعلیمات پر عمل کرنے کی ترغیب دینے والا کلام کا مقصد"
+   ]
+  ]
+ },
+ "tableEn": {
+  "title": "Naat-e-Rasool-e-Maqbool — Key Terms & Definitions",
+  "headers": [
+   "Term",
+   "Definition"
+  ],
+  "rows": [
+   [
+    "Naat",
+    "Poetry composed in praise and eulogy of the Messenger of Allah"
+   ],
+   [
+    "Naat-e-Rasool-e-Maqbool",
+    "Verse declaring the greatness of the person and biography of the Prophet"
+   ],
+   [
+    "Love for the Prophet",
+    "The central feeling of the naat, which is the means of completing faith"
+   ],
+   [
+    "Praise",
+    "Stating the attributes and perfections of the Prophet in poetic manner"
+   ],
+   [
+    "Blessed biography",
+    "The morals and actions of the life of the Prophet, from which guidance is taken in the naat"
+   ],
+   [
+    "Reverence and respect",
+    "The respect and humility arising in the heart at the time of reciting the naat"
+   ],
+   [
+    "Message of the Naat",
+    "The purpose of the verse to encourage acting upon the teachings of the Prophet"
+   ]
+  ]
+ },
+ "importantFacts": [
+  "رسول اللہ ﷺ کی مدح و ثنا میں کہی جانے والی شاعری",
+  "حضور ﷺ کی شخصیت و سیرت کی عظمت بیان کرنے والا کلام",
+  "نعت کا مرکزی جذبہ، جو ایمان کی تکمیل کا ذریعہ ہے",
+  "حضور ﷺ کی صفات و کمالات کو شاعرانہ انداز میں بیان کرنا",
+  "حضور ﷺ کی زندگی کے اخلاق و اعمال، جن سے نعت میں رہنمائی لی جاتی ہے",
+  "نعت گوئی کے وقت دل میں پیدا ہونے والا احترام و انکسار",
+  "حضور ﷺ کی تعلیمات پر عمل کرنے کی ترغیب دینے والا کلام کا مقصد",
+  "نعت نبی کریم ﷺ کی مدح و ثنا میں کہی جانے والی شاعری ہے، جس کا مرکزی جذبہ محبتِ رسول ہے۔",
+  "درود و سلام نعت کا لازمی جزو ہیں: درود میں رحمت و برکت کی طلب اور سلام میں آپ کی سلامتی کی دعا ہے۔",
+  "حضرت حسان بن ثابت رضی اللہ عنہ کی مدح عہدِ نبوی میں نعت گوئی کی ابتدا سے منسوب کی جاتی ہے۔",
+  "This is important fact 11 about the Urdu text",
+  "This is important fact 12 about the Urdu text"
+ ],
+ "importantFactsEn": [
+  "Poetry composed in praise and eulogy of the Messenger of Allah",
+  "Verse declaring the greatness of the person and biography of the Prophet",
+  "The central feeling of the naat, which is the means of completing faith",
+  "Stating the attributes and perfections of the Prophet in poetic manner",
+  "The morals and actions of the life of the Prophet, from which guidance is taken in the naat",
+  "The respect and humility arising in the heart at the time of reciting the naat",
+  "The purpose of the verse to encourage acting upon the teachings of the Prophet",
+  "Naat is poetry praising the Prophet Muhammad ﷺ, its central emotion being love for the Prophet.",
+  "Darood and salam are essential to naat: darood asks for mercy and blessing, salam for his peace.",
+  "The praise by Hassan bin Thabit is traced to the beginnings of naat in the Prophet's time."
+ ],
+ "mcqs": [
+  {
+   "id": "urdu10-ch2-m1",
+   "topicId": "urdu10-2-t1",
+   "subTopicId": "urdu10-2-t1-s1",
+   "topicCode": "2.1.1",
+   "questionType": "mcq",
+   "difficulty": "ncert",
+   "source": "ncert",
+   "year": "NCERT",
+   "question": "سبق کے مطابق حضرت حسان بن ثابت رضی اللہ عنہ سے کس روایت کا آغاز منسوب کیا جاتا ہے؟",
+   "questionEn": "According to the lesson, the beginning of which tradition is attributed to Hazrat Hassan bin Sabit (RA)?",
+   "options": [
+    "حمد کی روایت",
+    "مدحِ رسول ﷺ (نعت گوئی) کی روایت",
+    "قصیدہ گوئی کا آغاز",
+    "غزل کی ابتدا"
+   ],
+   "optionsEn": [
+    "The tradition of hamd",
+    "The tradition of praising the Prophet ﷺ (naat-writing)",
+    "The beginning of qasida-writing",
+    "The origin of the ghazal"
+   ],
+   "correctIndex": 1,
+   "explanation": "سبق میں نعت گوئی کی ابتدائی مثال حضرت حسان بن ثابت رضی اللہ عنہ کی مدح سے منسوب کی گئی ہے۔",
+   "explanationEn": "The lesson attributes the earliest example of naat-writing to Hazrat Hassan bin Sabit (RA) continuing praise of the Prophet ﷺ.",
+   "chapterId": 2,
+   "chapterTitle": "अध्याय 2",
+   "chapterTitleEn": "Chapter 2",
+   "layer": 2,
+   "q": "سبق کے مطابق حضرت حسان بن ثابت رضی اللہ عنہ سے کس روایت کا آغاز منسوب کیا جاتا ہے؟",
+   "ans": 1,
+   "exp": "سبق میں نعت گوئی کی ابتدائی مثال حضرت حسان بن ثابت رضی اللہ عنہ کی مدح سے منسوب کی گئی ہے۔"
+  },
+  {
+   "id": "urdu10-ch2-m2",
+   "topicId": "urdu10-2-t1",
+   "subTopicId": "urdu10-2-t1-s1",
+   "topicCode": "2.1",
+   "questionType": "mcq",
+   "difficulty": "easy",
+   "source": "ncert",
+   "year": "NCERT",
+   "question": "نعت میں ‘شمائل’ سے کیا مراد ہے؟",
+   "questionEn": "What is meant by 'shama'il' in the context of the naat?",
+   "options": [
+    "حضور ﷺ کی اخلاقی زندگی",
+    "معجزات کا مجموعہ",
+    "حضور ﷺ کے ظاہری اوصاف و خوبیاں",
+    "درود و سلام کی دعا"
+   ],
+   "optionsEn": [
+    "The Prophet's moral life",
+    "A collection of miracles",
+    "The Prophet's outward graces and qualities",
+    "The prayer of durood and salaam"
+   ],
+   "correctIndex": 2,
+   "explanation": "شمائل ظاہری اوصاف کو کہتے ہیں جبکہ سیرت اخلاق و کردار کو؛ دونوں کا فرق امتحان میں پوچھا جاتا ہے۔",
+   "explanationEn": "Shama'il are outward graces, while seerat is morals and character; their difference is asked in the exam.",
+   "chapterId": 2,
+   "chapterTitle": "अध्याय 2",
+   "chapterTitleEn": "Chapter 2",
+   "layer": 2,
+   "q": "نعت میں ‘شمائل’ سے کیا مراد ہے؟",
+   "ans": 2,
+   "exp": "شمائل ظاہری اوصاف کو کہتے ہیں جبکہ سیرت اخلاق و کردار کو؛ دونوں کا فرق امتحان میں پوچھا جاتا ہے۔"
+  },
+  {
+   "id": "urdu10-ch2-m3",
+   "topicId": "urdu10-2-t1",
+   "subTopicId": "urdu10-2-t1-s3",
+   "topicCode": "2.1.3",
+   "questionType": "mcq",
+   "difficulty": "medium",
+   "source": "practice",
+   "year": "Practice",
+   "question": "سبق کے جملے میں ’نعت‘ کا درست مفہوم کون سا آپشن دیتا ہے؟",
+   "questionEn": "In the lesson sentence, which option gives the correct meaning of 'نعت'?",
+   "options": [
+    "نبی کریم ﷺ کی مدح و ثنا میں کہی گئی شاعری",
+    "حضور ﷺ کا احترامی لقب، یعنی قبول شدہ رسول",
+    "کسی کی تعریف و ثنا بیان کرنا",
+    "حضور ﷺ کی زندگی کے اخلاق و اعمال"
+   ],
+   "optionsEn": [
+    "Poetry in praise of the Prophet ﷺ",
+    "An honorific title of the Prophet ﷺ, the accepted Messenger",
+    "To sing someone's praise",
+    "The blessed biography, morals and acts of the Prophet ﷺ"
+   ],
+   "correctIndex": 0,
+   "explanation": "سبق میں ’نعت‘ کا مفہوم نبی کریم ﷺ کی مدح و ثنا میں کہی گئی شاعری ہے، اسی لیے یہی آپشن درست بیٹھتا ہے۔",
+   "explanationEn": "In the lesson 'نعت' means Poetry in praise of the Prophet ﷺ, so this option is correct.",
+   "chapterId": 2,
+   "chapterTitle": "अध्याय 2",
+   "chapterTitleEn": "Chapter 2",
+   "layer": 2,
+   "q": "سبق کے جملے میں ’نعت‘ کا درست مفہوم کون سا آپشن دیتا ہے؟",
+   "ans": 0,
+   "exp": "سبق میں ’نعت‘ کا مفہوم نبی کریم ﷺ کی مدح و ثنا میں کہی گئی شاعری ہے، اسی لیے یہی آپشن درست بیٹھتا ہے۔"
+  },
+  {
+   "id": "urdu10-ch2-m4",
+   "topicId": "urdu10-2-t1",
+   "subTopicId": "urdu10-2-t1-s3",
+   "topicCode": "2.1",
+   "questionType": "assertion-reason",
+   "difficulty": "hard",
+   "source": "ncert-exemplar",
+   "year": "Exemplar",
+   "question": "अभिकथन (A): نعت کا مرکزی جذبہ محبتِ رسول ﷺ ہے۔ कारण (R): The naat's central feeling is love for the Prophet ﷺ.",
+   "questionEn": "Assertion (A): محبتِ رسول ایمان کی تکمیل کا ذریعہ ہے اور اتباعِ سنت کی ترغیب دیتی ہے۔ Reason (R): Love for the Prophet is a means of completing faith and encourages following the Sunnah.",
+   "options": [
+    "A اور R دونوں درست ہیں اور R، A کی درست وجہ ہے",
+    "A اور R دونوں درست ہیں مگر R، A کی وجہ نہیں",
+    "A درست ہے، R غلط ہے",
+    "A غلط ہے، R درست ہے"
+   ],
+   "optionsEn": [
+    "Both A and R are correct and R correctly explains A",
+    "Both A and R are correct but R does not explain A",
+    "A is correct, R is incorrect",
+    "A is incorrect, R is correct"
+   ],
+   "correctIndex": 0,
+   "explanation": "محبتِ رسول نعت کا مرکزی جذبہ ہے اور اسی سے اتباعِ سنت کا پیغام نکلتا ہے۔",
+   "explanationEn": "Love for the Prophet is the naat's central feeling and the message of following the Sunnah flows from it.",
+   "chapterId": 2,
+   "chapterTitle": "अध्याय 2",
+   "chapterTitleEn": "Chapter 2",
+   "layer": 2,
+   "q": "अभिकथन (A): نعت کا مرکزی جذبہ محبتِ رسول ﷺ ہے۔ कारण (R): The naat's central feeling is love for the Prophet ﷺ.",
+   "ans": 0,
+   "exp": "محبتِ رسول نعت کا مرکزی جذبہ ہے اور اسی سے اتباعِ سنت کا پیغام نکلتا ہے۔"
+  },
+  {
+   "id": "urdu10-ch2-m5",
+   "topicId": "urdu10-2-t2",
+   "subTopicId": "urdu10-2-t2-s1",
+   "topicCode": "2.2.1",
+   "questionType": "mcq",
+   "difficulty": "medium",
+   "source": "practice",
+   "year": "Practice",
+   "question": "‘کتاب’ کا جمع درست صورت میں کون سا ہے؟",
+   "questionEn": "Which is the correct plural of 'kitaab' (book)?",
+   "options": [
+    "کتابوں",
+    "کتب / کتابیں",
+    "کتابی",
+    "کتابدار"
+   ],
+   "optionsEn": [
+    "Kitaabon",
+    "Kutub / Kitaabein",
+    "Kitaabi",
+    "Kitaabdaar"
+   ],
+   "correctIndex": 1,
+   "explanation": "کتاب کی جمع کتب اور کتابیں دونوں مستعمل ہیں؛ واحد و جمع کی پہچان قواعد کا اہم نکتہ ہے۔",
+   "explanationEn": "The plural of kitaab is kutub and kitaabein; number recognition is an important grammar point.",
+   "chapterId": 2,
+   "chapterTitle": "अध्याय 2",
+   "chapterTitleEn": "Chapter 2",
+   "layer": 2,
+   "q": "‘کتاب’ کا جمع درست صورت میں کون سا ہے؟",
+   "ans": 1,
+   "exp": "کتاب کی جمع کتب اور کتابیں دونوں مستعمل ہیں؛ واحد و جمع کی پہچان قواعد کا اہم نکتہ ہے۔"
+  },
+  {
+   "id": "urdu10-ch2-m6",
+   "topicId": "urdu10-2-t1",
+   "subTopicId": "urdu10-2-t1-s1",
+   "topicCode": "2.1",
+   "questionType": "statement",
+   "difficulty": "hard",
+   "source": "ncert-exemplar",
+   "year": "Exemplar",
+   "question": "نعت کے بارے میں درج ذیل بیانات پر غور کیجیے: (i) نعت کا موضوع حضور ﷺ کی ذات ہے (ii) حمد اور نعت کا مخاطب ایک ہی ہے (iii) نعت میں شمائل و سیرت کا بیان ہوتا ہے۔ کون سا امتزاج درست ہے؟",
+   "questionEn": "Consider: (i) The subject of naat is the Prophet's person (ii) Hamd and naat have the same addressee (iii) Shama'il and seerat are described in the naat. Which combination is correct?",
+   "options": [
+    "(i) اور (iii) درست، (ii) غلط",
+    "(i)، (ii) اور (iii) تینوں درست",
+    "صرف (ii) درست",
+    "(i) اور (ii) درست، (iii) غلط"
+   ],
+   "optionsEn": [
+    "(i) and (iii) correct, (ii) incorrect",
+    "All three are correct",
+    "Only (ii) is correct",
+    "(i) and (ii) correct, (iii) incorrect"
+   ],
+   "correctIndex": 0,
+   "explanation": "نعت کا موضوع حضور ﷺ ہیں اور شمائل و سیرت کا بیان اس میں آتا ہے؛ حمد کا مخاطب اللہ اور نعت کا نبی ﷺ ہے، اس لیے (ii) غلط ہے۔",
+   "explanationEn": "The naat's subject is the Prophet ﷺ and shama'il/seerat are described in it; hamd addresses Allah and naat the Prophet ﷺ, so (ii) is incorrect.",
+   "chapterId": 2,
+   "chapterTitle": "अध्याय 2",
+   "chapterTitleEn": "Chapter 2",
+   "layer": 2,
+   "q": "نعت کے بارے میں درج ذیل بیانات پر غور کیجیے: (i) نعت کا موضوع حضور ﷺ کی ذات ہے (ii) حمد اور نعت کا مخاطب ایک ہی ہے (iii) نعت میں شمائل و سیرت کا بیان ہوتا ہے۔ کون سا امتزاج درست ہے؟",
+   "ans": 0,
+   "exp": "نعت کا موضوع حضور ﷺ ہیں اور شمائل و سیرت کا بیان اس میں آتا ہے؛ حمد کا مخاطب اللہ اور نعت کا نبی ﷺ ہے، اس لیے (ii) غلط ہے۔"
+  },
+  {
+   "id": "urdu10-ch2-m7",
+   "topicId": "urdu10-2-t1",
+   "subTopicId": "urdu10-2-t1-s1",
+   "topicCode": "2.1",
+   "questionType": "mcq",
+   "difficulty": "medium",
+   "source": "ncert",
+   "year": "NCERT",
+   "question": "نعت کا اختتام عموماً کس انداز میں ہوتا ہے؟",
+   "questionEn": "In what manner does a naat usually close?",
+   "options": [
+    "دعا یا درود کے انداز میں",
+    "محبوب کے نام پر",
+    "بادشاہ کی مدح پر",
+    "جنگ کی داستان پر"
+   ],
+   "optionsEn": [
+    "In the manner of prayer or durood",
+    "The beloved's name",
+    "Praise of a king",
+    "A tale of war"
+   ],
+   "correctIndex": 0,
+   "explanation": "نعت کا اختتام دعا یا درود کے انداز میں ہوتا ہے، جو عقیدت اور شکر کا اظہار ہے۔",
+   "explanationEn": "A naat usually closes with prayer or durood, expressing devotion and gratitude.",
+   "chapterId": 2,
+   "chapterTitle": "अध्याय 2",
+   "chapterTitleEn": "Chapter 2",
+   "layer": 2,
+   "q": "نعت کا اختتام عموماً کس انداز میں ہوتا ہے؟",
+   "ans": 0,
+   "exp": "نعت کا اختتام دعا یا درود کے انداز میں ہوتا ہے، جو عقیدت اور شکر کا اظہار ہے۔"
+  },
+  {
+   "id": "urdu10-ch2-m8",
+   "topicId": "urdu10-2-t1",
+   "subTopicId": "urdu10-2-t1-s2",
+   "topicCode": "2.1",
+   "questionType": "mcq",
+   "difficulty": "easy",
+   "source": "practice",
+   "year": "Practice",
+   "question": "’رسولِ مقبول ﷺ‘ کے لفظی معنی کے لیے صحیح جوڑا منتخب کیجیے۔",
+   "questionEn": "Choose the correct pair for the literal meaning of 'رسولِ مقبول ﷺ'.",
+   "options": [
+    "کسی کی تعریف و ثنا بیان کرنا",
+    "حضور ﷺ کی زندگی کے اخلاق و اعمال",
+    "ظاہری اوصاف و خوبیاں",
+    "حضور ﷺ کا احترامی لقب، یعنی قبول شدہ رسول"
+   ],
+   "optionsEn": [
+    "To sing someone's praise",
+    "The blessed biography, morals and acts of the Prophet ﷺ",
+    "Outward graces and qualities",
+    "An honorific title of the Prophet ﷺ, the accepted Messenger"
+   ],
+   "correctIndex": 3,
+   "explanation": "سبق میں ’رسولِ مقبول ﷺ‘ کا مفہوم حضور ﷺ کا احترامی لقب، یعنی قبول شدہ رسول ہے، اسی لیے یہی آپشن درست بیٹھتا ہے۔",
+   "explanationEn": "In the lesson 'رسولِ مقبول ﷺ' means An honorific title of the Prophet ﷺ, the accepted Messenger, so this option is correct.",
+   "chapterId": 2,
+   "chapterTitle": "अध्याय 2",
+   "chapterTitleEn": "Chapter 2",
+   "layer": 2,
+   "q": "’رسولِ مقبول ﷺ‘ کے لفظی معنی کے لیے صحیح جوڑا منتخب کیجیے۔",
+   "ans": 3,
+   "exp": "سبق میں ’رسولِ مقبول ﷺ‘ کا مفہوم حضور ﷺ کا احترامی لقب، یعنی قبول شدہ رسول ہے، اسی لیے یہی آپشن درست بیٹھتا ہے۔"
+  },
+  {
+   "id": "urdu10-ch2-m9",
+   "topicId": "urdu10-2-t1",
+   "subTopicId": "urdu10-2-t1-s4",
+   "topicCode": "2.1",
+   "questionType": "case-based",
+   "difficulty": "hard",
+   "source": "vvi",
+   "year": "Expected 2027",
+   "question": "کیس: طالب علم نے سبق کا آغاز ’پہلا حصہ: حضور ﷺ کی مدح اور عقیدت کا اظہار‘ پر غور کر کے اس کا بنیادی نکتہ لکھا۔ اس حصے کا موضوع کیا ہے؟",
+   "questionEn": "Case: A student, after considering 'Part 1: Praise of the Prophet ﷺ and expression of devotion', wrote its basic point. What is this part's subject?",
+   "options": [
+    "دوسرا حصہ: شمائل و سیرت کا بیان",
+    "پہلا حصہ: حضور ﷺ کی مدح اور عقیدت کا اظہار",
+    "تیسرا حصہ: درود و سلام اور شفاعت کا مضمون",
+    "چوتھا حصہ: اتباعِ سنت اور دعائیہ اختتام"
+   ],
+   "optionsEn": [
+    "Part 2: Description of Shama'il and Seerat",
+    "Part 1: Praise of the Prophet ﷺ and expression of devotion",
+    "Part 3: Durood, Salaam and the theme of intercession",
+    "Part 4: Following the Sunnah and the prayerful close"
+   ],
+   "correctIndex": 1,
+   "explanation": "سبق کا پہلا حصہ ’پہلا حصہ: حضور ﷺ کی مدح اور عقیدت کا اظہار‘ ہے اور اسی پر طالب علم نے توجہ دی۔",
+   "explanationEn": "The lesson's first part is 'Part 1: Praise of the Prophet ﷺ and expression of devotion', and the student focused on it.",
+   "chapterId": 2,
+   "chapterTitle": "अध्याय 2",
+   "chapterTitleEn": "Chapter 2",
+   "layer": 2,
+   "q": "کیس: طالب علم نے سبق کا آغاز ’پہلا حصہ: حضور ﷺ کی مدح اور عقیدت کا اظہار‘ پر غور کر کے اس کا بنیادی نکتہ لکھا۔ اس حصے کا موضوع کیا ہے؟",
+   "ans": 1,
+   "exp": "سبق کا پہلا حصہ ’پہلا حصہ: حضور ﷺ کی مدح اور عقیدت کا اظہار‘ ہے اور اسی پر طالب علم نے توجہ دی۔"
+  },
+  {
+   "id": "urdu10-ch2-m10",
+   "topicId": "urdu10-2-t1",
+   "subTopicId": "urdu10-2-t1-s3",
+   "topicCode": "2.1.3",
+   "questionType": "mcq",
+   "difficulty": "medium",
+   "source": "practice",
+   "year": "Practice",
+   "question": "‘وہ’ لفظ جملے میں کس قسم کا لفظ ہوگا؟",
+   "questionEn": "What type of word is 'woh' in a sentence?",
+   "options": [
+    "اسم خاص",
+    "صفت",
+    "ضمیر (اسم کے بجائے آنے والا لفظ)",
+    "حرف"
+   ],
+   "optionsEn": [
+    "Proper noun",
+    "Adjective",
+    "Pronoun (a word used in place of a noun)",
+    "Particle"
+   ],
+   "correctIndex": 2,
+   "explanation": "وہ اسم کے بجائے استعمال ہوتا ہے، اس لیے ضمیر ہے۔",
+   "explanationEn": "Woh is used in place of a noun, therefore it is a pronoun.",
+   "chapterId": 2,
+   "chapterTitle": "अध्याय 2",
+   "chapterTitleEn": "Chapter 2",
+   "layer": 2,
+   "q": "‘وہ’ لفظ جملے میں کس قسم کا لفظ ہوگا؟",
+   "ans": 2,
+   "exp": "وہ اسم کے بجائے استعمال ہوتا ہے، اس لیے ضمیر ہے۔"
+  },
+  {
+   "id": "urdu10-ch2-m11",
+   "topicId": "urdu10-2-t1",
+   "subTopicId": "urdu10-2-t1-s2",
+   "topicCode": "2.1",
+   "questionType": "mcq",
+   "difficulty": "vvi",
+   "source": "vvi",
+   "year": "Expected 2027",
+   "question": "نعت میں غلو سے کیوں بچنا ضروری قرار دیا گیا ہے؟",
+   "questionEn": "Why must exaggeration be avoided in the naat?",
+   "options": [
+    "کیونکہ آپ ﷺ اللہ کے بندہ و رسول ہیں، یہی عقیدے کی حد ہے",
+    "کیونکہ تعریف ممنوع ہے",
+    "کیونکہ غزل میں قافیہ مشکل ہوتا ہے",
+    "کیونکہ سامعین بور ہو جاتے ہیں"
+   ],
+   "optionsEn": [
+    "Because the Prophet ﷺ is Allah's servant and Messenger; this is the limit of belief",
+    "Because praise is forbidden",
+    "Because rhyme is difficult in ghazal",
+    "Because listeners get bored"
+   ],
+   "correctIndex": 0,
+   "explanation": "نعت میں غلو سے بچنا عقیدے کا تقاضا ہے: حضور ﷺ اللہ کے بندہ و رسول ہیں۔",
+   "explanationEn": "Avoiding exaggeration is a demand of belief: the Prophet ﷺ is Allah's servant and Messenger.",
+   "chapterId": 2,
+   "chapterTitle": "अध्याय 2",
+   "chapterTitleEn": "Chapter 2",
+   "layer": 2,
+   "q": "نعت میں غلو سے کیوں بچنا ضروری قرار دیا گیا ہے؟",
+   "ans": 0,
+   "exp": "نعت میں غلو سے بچنا عقیدے کا تقاضا ہے: حضور ﷺ اللہ کے بندہ و رسول ہیں۔"
+  },
+  {
+   "id": "urdu10-ch2-m12",
+   "topicId": "urdu10-2-t1",
+   "subTopicId": "urdu10-2-t1-s3",
+   "topicCode": "2.1",
+   "questionType": "mcq",
+   "difficulty": "medium",
+   "source": "ncert-exemplar",
+   "year": "Exemplar",
+   "question": "مندرجہ ذیل میں سے غلط آپشن کی پہچان کیجیے۔",
+   "questionEn": "Identify the incorrect option from the following.",
+   "options": [
+    "نعت میں محبتِ رسول مرکزی جذبہ ہے۔",
+    "درود میں رحمت کی طلب ہے۔",
+    "نعت کا اختتام دعا پر ہوتا ہے۔",
+    "نعت کی جھلک محبوب کی مدح اور عشقِ مجازی میں نظر آتی ہے۔"
+   ],
+   "optionsEn": [
+    "Love for the Prophet is the naat's central feeling.",
+    "Durood seeks mercy.",
+    "The naat closes with prayer.",
+    "The naat's essence is seen in praise of the beloved and worldly love."
+   ],
+   "correctIndex": 3,
+   "explanation": "درخواست کردہ غلط آپشن یہی ہے۔ درست بات یہ ہے کہ نعت کا موضوع حضور ﷺ کی مدح ہے، محبوب کی نہیں۔",
+   "explanationEn": "The incorrect option sought is this. The correct point is that The naat's subject is praise of the Prophet ﷺ, not of the beloved.",
+   "chapterId": 2,
+   "chapterTitle": "अध्याय 2",
+   "chapterTitleEn": "Chapter 2",
+   "layer": 2,
+   "q": "مندرجہ ذیل میں سے غلط آپشن کی پہچان کیجیے۔",
+   "ans": 3,
+   "exp": "درخواست کردہ غلط آپشن یہی ہے۔ درست بات یہ ہے کہ نعت کا موضوع حضور ﷺ کی مدح ہے، محبوب کی نہیں۔"
+  },
+  {
+   "id": "urdu10-ch2-m13",
+   "topicId": "urdu10-2-t2",
+   "subTopicId": "urdu10-2-t2-s2",
+   "topicCode": "2.2.2",
+   "questionType": "mcq",
+   "difficulty": "ncert",
+   "source": "ncert",
+   "year": "NCERT",
+   "question": "نिम्न میں ’مدح سرائی‘ کا مطلب سبق کے حوالے سے درست بیٹھتا ہے؟",
+   "questionEn": "In the following, which correctly gives the meaning of 'مدح سرائی' with reference to the lesson?",
+   "options": [
+    "حضور ﷺ کی زندگی کے اخلاق و اعمال",
+    "کسی کی تعریف و ثنا بیان کرنا",
+    "ظاہری اوصاف و خوبیاں",
+    "اللہ کی رحمت و برکت کی طلب پر مبنی دعا"
+   ],
+   "optionsEn": [
+    "The blessed biography, morals and acts of the Prophet ﷺ",
+    "To sing someone's praise",
+    "Outward graces and qualities",
+    "A prayer seeking Allah's mercy and blessing"
+   ],
+   "correctIndex": 1,
+   "explanation": "سبق میں ’مدح سرائی‘ کا مفہوم کسی کی تعریف و ثنا بیان کرنا ہے، اسی لیے یہی آپشن درست بیٹھتا ہے۔",
+   "explanationEn": "In the lesson 'مدح سرائی' means To sing someone's praise, so this option is correct.",
+   "chapterId": 2,
+   "chapterTitle": "अध्याय 2",
+   "chapterTitleEn": "Chapter 2",
+   "layer": 2,
+   "q": "نिम्न میں ’مدح سرائی‘ کا مطلب سبق کے حوالے سے درست بیٹھتا ہے؟",
+   "ans": 1,
+   "exp": "سبق میں ’مدح سرائی‘ کا مفہوم کسی کی تعریف و ثنا بیان کرنا ہے، اسی لیے یہی آپشن درست بیٹھتا ہے۔"
+  },
+  {
+   "id": "urdu10-ch2-m14",
+   "topicId": "urdu10-2-t1",
+   "subTopicId": "urdu10-2-t1-s1",
+   "topicCode": "2.1",
+   "questionType": "assertion-reason",
+   "difficulty": "hard",
+   "source": "ncert-exemplar",
+   "year": "Exemplar",
+   "question": "अभिकथन (A): درود و سلام نعت کا لازمی جزو ہیں۔ कारण (R): Durood and salaam are essential parts of the naat.",
+   "questionEn": "Assertion (A): درود میں رحمت کی طلب اور سلام میں آپ ﷺ کی سلامتی کی دعا ہے۔ Reason (R): Durood seeks mercy and salaam prays for the Prophet's safety.",
+   "options": [
+    "A اور R دونوں درست ہیں اور R، A کی درست وجہ ہے",
+    "A اور R دونوں درست ہیں مگر R، A کی وجہ نہیں",
+    "A درست ہے، R غلط ہے",
+    "A غلط ہے، R درست ہے"
+   ],
+   "optionsEn": [
+    "Both A and R are correct and R correctly explains A",
+    "Both A and R are correct but R does not explain A",
+    "A is correct, R is incorrect",
+    "A is incorrect, R is correct"
+   ],
+   "correctIndex": 0,
+   "explanation": "درود و سلام عقیدت کا اظہار ہیں اور نعت میں ان کا ذکر اسی لیے آتا ہے۔",
+   "explanationEn": "Durood and salaam express devotion and are therefore mentioned in the naat.",
+   "chapterId": 2,
+   "chapterTitle": "अध्याय 2",
+   "chapterTitleEn": "Chapter 2",
+   "layer": 2,
+   "q": "अभिकथन (A): درود و سلام نعت کا لازمی جزو ہیں۔ कारण (R): Durood and salaam are essential parts of the naat.",
+   "ans": 0,
+   "exp": "درود و سلام عقیدت کا اظہار ہیں اور نعت میں ان کا ذکر اسی لیے آتا ہے۔"
+  },
+  {
+   "id": "urdu10-ch2-m15",
+   "topicId": "urdu10-2-t1",
+   "subTopicId": "urdu10-2-t1-s1",
+   "topicCode": "2.1.1",
+   "questionType": "mcq",
+   "difficulty": "medium",
+   "source": "practice",
+   "year": "Practice",
+   "question": "‘لڑکی’ مذکر و مؤنث کے لحاظ سے کیا ہے؟",
+   "questionEn": "In terms of gender, what is 'ladki'?",
+   "options": [
+    "مؤنث",
+    "مذکر",
+    "دونوں",
+    "مشترک"
+   ],
+   "optionsEn": [
+    "Feminine",
+    "Masculine",
+    "Both",
+    "Common"
+   ],
+   "correctIndex": 0,
+   "explanation": "لڑکی مؤنث ہے؛ اس کے ساتھ فعل و صفت کی مؤنث صورت آئے گی۔",
+   "explanationEn": "Ladki is feminine; the verb and adjective agreeing with it will be feminine.",
+   "chapterId": 2,
+   "chapterTitle": "अध्याय 2",
+   "chapterTitleEn": "Chapter 2",
+   "layer": 2,
+   "q": "‘لڑکی’ مذکر و مؤنث کے لحاظ سے کیا ہے؟",
+   "ans": 0,
+   "exp": "لڑکی مؤنث ہے؛ اس کے ساتھ فعل و صفت کی مؤنث صورت آئے گی۔"
+  },
+  {
+   "id": "urdu10-ch2-m16",
+   "topicId": "urdu10-2-t1",
+   "subTopicId": "urdu10-2-t1-s2",
+   "topicCode": "2.1.2",
+   "questionType": "mcq",
+   "difficulty": "vvi",
+   "source": "vvi",
+   "year": "Expected 2027",
+   "question": "سبق کے حصوں کی درست ترتیب کون سی ہے؟",
+   "questionEn": "What is the correct order of the lesson's parts?",
+   "options": [
+    "چوتھا حصہ: اتباعِ سنت اور دعائیہ اختتام ← تیسرا حصہ: درود و سلام اور شفاعت کا مضمون ← دوسرا حصہ: شمائل و سیرت کا بیان ← پہلا حصہ: حضور ﷺ کی مدح اور عقیدت کا اظہار",
+    "دوسرا حصہ: شمائل و سیرت کا بیان ← پہلا حصہ: حضور ﷺ کی مدح اور عقیدت کا اظہار ← چوتھا حصہ: اتباعِ سنت اور دعائیہ اختتام ← تیسرا حصہ: درود و سلام اور شفاعت کا مضمون",
+    "تیسرا حصہ: درود و سلام اور شفاعت کا مضمون ← چوتھا حصہ: اتباعِ سنت اور دعائیہ اختتام ← پہلا حصہ: حضور ﷺ کی مدح اور عقیدت کا اظہار ← دوسرا حصہ: شمائل و سیرت کا بیان",
+    "پہلا حصہ: حضور ﷺ کی مدح اور عقیدت کا اظہار ← دوسرا حصہ: شمائل و سیرت کا بیان ← تیسرا حصہ: درود و سلام اور شفاعت کا مضمون ← چوتھا حصہ: اتباعِ سنت اور دعائیہ اختتام"
+   ],
+   "optionsEn": [
+    "Part 4: Following the Sunnah and the prayerful close → Part 3: Durood, Salaam and the theme of intercession → Part 2: Description of Shama'il and Seerat → Part 1: Praise of the Prophet ﷺ and expression of devotion",
+    "Part 2: Description of Shama'il and Seerat → Part 1: Praise of the Prophet ﷺ and expression of devotion → Part 4: Following the Sunnah and the prayerful close → Part 3: Durood, Salaam and the theme of intercession",
+    "Part 3: Durood, Salaam and the theme of intercession → Part 4: Following the Sunnah and the prayerful close → Part 1: Praise of the Prophet ﷺ and expression of devotion → Part 2: Description of Shama'il and Seerat",
+    "Part 1: Praise of the Prophet ﷺ and expression of devotion → Part 2: Description of Shama'il and Seerat → Part 3: Durood, Salaam and the theme of intercession → Part 4: Following the Sunnah and the prayerful close"
+   ],
+   "correctIndex": 3,
+   "explanation": "سبق کے حصوں کی درست ترتیب یہی ہے: پہلا حصہ: حضور ﷺ کی مدح اور عقیدت کا اظہار، دوسرا حصہ: شمائل و سیرت کا بیان، تیسرا حصہ: درود و سلام اور شفاعت کا مضمون، چوتھا حصہ: اتباعِ سنت اور دعائیہ اختتام۔",
+   "explanationEn": "The correct order of lesson parts is: Part 1: Praise of the Prophet ﷺ and expression of devotion; Part 2: Description of Shama'il and Seerat; Part 3: Durood, Salaam and the theme of intercession; Part 4: Following the Sunnah and the prayerful close.",
+   "chapterId": 2,
+   "chapterTitle": "अध्याय 2",
+   "chapterTitleEn": "Chapter 2",
+   "layer": 2,
+   "q": "سبق کے حصوں کی درست ترتیب کون سی ہے؟",
+   "ans": 3,
+   "exp": "سبق کے حصوں کی درست ترتیب یہی ہے: پہلا حصہ: حضور ﷺ کی مدح اور عقیدت کا اظہار، دوسرا حصہ: شمائل و سیرت کا بیان، تیسرا حصہ: درود و سلام اور شفاعت کا مضمون، چوتھا حصہ: اتباعِ سنت اور دعائیہ اختتام۔"
+  },
+  {
+   "id": "urdu10-ch2-m17",
+   "topicId": "urdu10-2-t2",
+   "subTopicId": "urdu10-2-t2-s1",
+   "topicCode": "2.2",
+   "questionType": "mcq",
+   "difficulty": "medium",
+   "source": "practice",
+   "year": "Practice",
+   "question": "امتحانی جواب میں ’سیرتِ طیبہ‘ کو درست مفہوم کے ساتھ استعمال کیا گیا ہے۔ درست مفہوم کون سا ہے؟",
+   "questionEn": "In an exam answer 'سیرتِ طیبہ' has been used with its correct meaning. Which is the correct meaning?",
+   "options": [
+    "ظاہری اوصاف و خوبیاں",
+    "حضور ﷺ کی زندگی کے اخلاق و اعمال",
+    "اللہ کی رحمت و برکت کی طلب پر مبنی دعا",
+    "اللہ کے حکم سے دوسروں کے حق میں سفارش"
+   ],
+   "optionsEn": [
+    "Outward graces and qualities",
+    "The blessed biography, morals and acts of the Prophet ﷺ",
+    "A prayer seeking Allah's mercy and blessing",
+    "Intercession on behalf of others by Allah's command"
+   ],
+   "correctIndex": 1,
+   "explanation": "سبق میں ’سیرتِ طیبہ‘ کا مفہوم حضور ﷺ کی زندگی کے اخلاق و اعمال ہے، اسی لیے یہی آپشن درست بیٹھتا ہے۔",
+   "explanationEn": "In the lesson 'سیرتِ طیبہ' means The blessed biography, morals and acts of the Prophet ﷺ, so this option is correct.",
+   "chapterId": 2,
+   "chapterTitle": "अध्याय 2",
+   "chapterTitleEn": "Chapter 2",
+   "layer": 2,
+   "q": "امتحانی جواب میں ’سیرتِ طیبہ‘ کو درست مفہوم کے ساتھ استعمال کیا گیا ہے۔ درست مفہوم کون سا ہے؟",
+   "ans": 1,
+   "exp": "سبق میں ’سیرتِ طیبہ‘ کا مفہوم حضور ﷺ کی زندگی کے اخلاق و اعمال ہے، اسی لیے یہی آپشن درست بیٹھتا ہے۔"
+  }
+ ],
+ "shortQuestions": [
+  {
+   "id": "urdu10-ch2-s1",
+   "year": "Expected 2027",
+   "marks": 2,
+   "topicId": "urdu10-2-t1",
+   "difficulty": "vvi",
+   "source": "vvi",
+   "question": "نعت کے مرکزی جذبے کو دو نکات میں واضح کیجیے، عمل سے اس کا ربط سمیت۔",
+   "questionEn": "Clarify the naat's central feeling in two points, including its link with action.",
+   "answerPoints": [
+    "نعت کا موضوع حضور ﷺ کی ذات و صفات ہیں، اللہ کی ثنا نہیں؛ اس فرق کو کبھی نہ ملائیں۔",
+    "مرکزی جذبہ محبتِ رسول ﷺ ہے، جو ایمان کی تکمیل اور کردار سازی کا ذریعہ ہے۔",
+    "شمائل و سیرت کا بیان اس لیے آتا ہے کہ سننے والا ان اوصاف کو اپنی زندگی میں اتارے۔",
+    "درود میں رحمت کی طلب اور سلام میں سلامتی کی دعا ہے؛ دونوں نعت کے لازمی اجزا ہیں۔"
+   ],
+   "answerPointsEn": [
+    "The subject of naat is the Prophet's person and attributes, not Allah's praise; never confuse the two.",
+    "Its central feeling is love for the Prophet ﷺ, a means of completing faith and forming character.",
+    "Shama'il and seerat are narrated so that the listener embodies those qualities in his own life.",
+    "Durood seeks mercy and salaam prays for safety; both are essential parts of the naat."
+   ],
+   "chapterId": 2,
+   "topicCode": "2.1",
+   "subTopicId": "urdu10-2-t1-s2"
+  },
+  {
+   "id": "urdu10-ch2-s2",
+   "year": "Expected 2027",
+   "marks": 2,
+   "topicId": "urdu10-2-t1",
+   "difficulty": "medium",
+   "source": "practice",
+   "question": "نعت کے حصوں کی ترتیب اختتام سمیت مختصر لکھیے۔",
+   "questionEn": "Write briefly the order of the naat's parts including its close.",
+   "answerPoints": [
+    "پہلا حصہ: حضور ﷺ کی مدح اور عقیدت کا اظہار: نعت کا آغاز رسولِ مقبول ﷺ کی ثنا سے ہوتا ہے۔",
+    "دوسرا حصہ: شمائل و سیرت کا بیان: اس حصے میں حضور ﷺ کے شمائل، یعنی ظاہری اوصاف، اور سیرتِ طیبہ، یعنی اخلاق و اعمال، کو شاعرانہ انداز میں پیش کیا جاتا ہے۔",
+    "تیسرا حصہ: درود و سلام اور شفاعت کا مضمون: نعت میں درود و سلام کا ذکر عقیدت کے اظہار کے طور پر آتا ہے۔",
+    "چوتھا حصہ: اتباعِ سنت اور دعائیہ اختتام: نعت کا اختتام عام طور پر دعا یا درود کے انداز میں ہوتا ہے۔"
+   ],
+   "answerPointsEn": [
+    "Part 1: Praise of the Prophet ﷺ and expression of devotion: The naat opens with praise of the Prophet ﷺ.",
+    "Part 2: Description of Shama'il and Seerat: In this part the Prophet's shama'il, his outward graces, and his blessed seerat, his morals and acts, are presented poetically.",
+    "Part 3: Durood, Salaam and the theme of intercession: Mention of durood and salaam in the naat expresses devotion.",
+    "Part 4: Following the Sunnah and the prayerful close: The naat usually closes in the manner of prayer or durood."
+   ],
+   "chapterId": 2,
+   "topicCode": "2.1",
+   "subTopicId": "urdu10-2-t1-s2"
+  },
+  {
+   "id": "urdu10-ch2-s3",
+   "year": "Expected 2027",
+   "marks": 2,
+   "topicId": "urdu10-2-t1",
+   "difficulty": "vvi",
+   "source": "vvi",
+   "question": "اسم اور ضمیر میں فرق مثالوں سے سمجھایئے۔",
+   "questionEn": "Explain the difference between noun and pronoun with examples.",
+   "answerPoints": [
+    "اسم اور ضمیر کی پہچان: نعت کے کلام میں اللہ، رسول ﷺ، درود جیسے الفاظ اسم ہیں کیونکہ یہ کسی ذات یا چیز کا نام ہیں۔",
+    "واحد اور جمع: اردو میں لفظ کا واحد و جمع بدلنے سے جملے کا فعل بھی بدلتا ہے۔",
+    "مذکر و مؤنث: کچھ الفاظ مذکر اور کچھ مؤنث ہوتے ہیں اور ان کے ساتھ آنے والی صفت و فعل کی صورت بھی اس کے مطابق ہوتی ہے۔",
+    "رموزِ اوقاف اور جملے کی ساخت: نعت کے جملے پڑھتے وقت قاری، علامت، — ڈیش، ؟ سوالیہ نشان اور ۔"
+   ],
+   "answerPointsEn": [
+    "Identifying noun and pronoun: Words such as Allah, the Prophet ﷺ and durood in naat-verse are nouns (ism), for they name a being or thing.",
+    "Singular and plural: In Urdu, change of number also changes the verb.",
+    "Masculine and feminine: Some words are masculine and some feminine, and the adjective and verb agreeing with them change accordingly.",
+    "Punctuation and sentence structure: While reading naat sentences one observes the comma, dash, question mark and full stop."
+   ],
+   "chapterId": 2
+  },
+  {
+   "id": "urdu10-ch2-s4",
+   "year": "Expected 2027",
+   "marks": 2,
+   "topicId": "urdu10-2-t1",
+   "difficulty": "medium",
+   "source": "practice",
+   "question": "درود اور سلام میں فرق واضح کیجیے۔",
+   "questionEn": "Clarify the difference between durood and salaam.",
+   "answerPoints": [
+    "تشریح میں پہلا قدم موضوع کی پہچان ہے: حمد میں اللہ تعالیٰ کی ذات و صفات کی ثنا ہے جبکہ نعت میں نبی کریم ﷺ کی ذات و سیرت کی مدح ہے۔",
+    "دوسرا قدم مخاطب دیکھنا ہے: حمد کا مخاطب اللہ ہے، نعت کا مخاطب رسولِ مقبول ﷺ۔",
+    "تیسرا قدم جذبہ ہے: دونوں میں عقیدت مشترک ہے مگر نعت میں اتباعِ سنت کی ترغیب بھی شامل ہے۔",
+    "نتیجہ یہ کہ دونوں تعریفی شاعری ہیں مگر صنف، موضوع اور مخاطب تینوں میں جدا ہیں۔"
+   ],
+   "answerPointsEn": [
+    "The first step in exposition is identifying the subject: hamd praises Allah's being and attributes, whereas naat praises the Prophet's person and biography.",
+    "The second step is the addressee: hamd addresses Allah, naat addresses the Prophet ﷺ.",
+    "The third step is feeling: devotion is common, but naat also includes encouragement to follow the Sunnah.",
+    "The conclusion is that both are praise poetry yet distinct in genre, subject and addressee."
+   ],
+   "chapterId": 2,
+   "topicCode": "2.1",
+   "subTopicId": "urdu10-2-t1-s2"
+  },
+  {
+   "id": "urdu10-ch2-s5",
+   "year": "Expected 2027",
+   "marks": 2,
+   "topicId": "urdu10-2-t2",
+   "difficulty": "vvi",
+   "source": "vvi",
+   "question": "مشکل الفاظ ‘شفاعت’ اور ‘شمائل’ کے معنی جملوں میں استعمال کر کے لکھیے۔",
+   "questionEn": "Write the meanings of the difficult words 'shafa'at' and 'shama'il' using them in sentences.",
+   "answerPoints": [
+    "’شمائل‘ سے مراد ظاہری اوصاف و خوبیاں ہے۔",
+    "’شفاعت‘ سے مراد اللہ کے حکم سے دوسروں کے حق میں سفارش ہے۔",
+    "جواب میں ان الفاظ کو سبق کے مرکزی خیال سے جوڑ کر استعمال کیجیے۔"
+   ],
+   "answerPointsEn": [
+    "'شمائل' means Outward graces and qualities.",
+    "'شفاعت' means Intercession on behalf of others by Allah's command.",
+    "Use these words in the answer linked with the lesson's central idea."
+   ],
+   "chapterId": 2
+  },
+  {
+   "id": "urdu10-ch02-s6",
+   "year": "NCERT Exemplar",
+   "marks": 2,
+   "question": "Short question 6",
+   "questionEn": "Short question 6 explanation",
+   "answerPoints": [
+    "Answer point 6",
+    "Answer point 7"
+   ],
+   "topicId": "urdu10-1-t1",
+   "topicCode": "1.1",
+   "subTopicId": "urdu10-1-t1-s1"
+  },
+  {
+   "id": "urdu10-ch02-s7",
+   "year": "NCERT Exemplar",
+   "marks": 2,
+   "question": "Short question 7",
+   "questionEn": "Short question 7 explanation",
+   "answerPoints": [
+    "Answer point 7",
+    "Answer point 8"
+   ],
+   "topicId": "urdu10-1-t1",
+   "topicCode": "1.1",
+   "subTopicId": "urdu10-1-t1-s1"
+  },
+  {
+   "id": "urdu10-ch02-s8",
+   "year": "NCERT Exemplar",
+   "marks": 2,
+   "question": "Short question 8",
+   "questionEn": "Short question 8 explanation",
+   "answerPoints": [
+    "Answer point 8",
+    "Answer point 9"
+   ],
+   "topicId": "urdu10-1-t1",
+   "topicCode": "1.1",
+   "subTopicId": "urdu10-1-t1-s1"
+  }
+ ],
+ "longQuestions": [
+  {
+   "id": "urdu10-ch2-l1",
+   "year": "Expected 2027",
+   "marks": 5,
+   "topicId": "urdu10-2-t1",
+   "difficulty": "vvi",
+   "source": "vvi",
+   "question": "نعتِ رسولِ مقبول ﷺ کے مرکزی خیال کو حصہ بہ حصہ سمجھایئے: مدح، شمائل و سیرت، درود و سلام اور اتباعِ سنت کا باہمی ربط واضح کیجیے۔",
+   "questionEn": "Explain the central idea of Naat-e-Rasool-e-Maqbool part by part: praise, shama'il and seerat, durood and salaam, and their link with following the Sunnah.",
+   "answerPoints": [
+    "نعت کا موضوع حضور ﷺ کی ذات و صفات ہیں، اللہ کی ثنا نہیں؛ اس فرق کو کبھی نہ ملائیں۔",
+    "مرکزی جذبہ محبتِ رسول ﷺ ہے، جو ایمان کی تکمیل اور کردار سازی کا ذریعہ ہے۔",
+    "شمائل و سیرت کا بیان اس لیے آتا ہے کہ سننے والا ان اوصاف کو اپنی زندگی میں اتارے۔",
+    "درود میں رحمت کی طلب اور سلام میں سلامتی کی دعا ہے؛ دونوں نعت کے لازمی اجزا ہیں۔",
+    "پہلا حصہ: حضور ﷺ کی مدح اور عقیدت کا اظہار: نعت کا آغاز رسولِ مقبول ﷺ کی ثنا سے ہوتا ہے۔",
+    "دوسرا حصہ: شمائل و سیرت کا بیان: اس حصے میں حضور ﷺ کے شمائل، یعنی ظاہری اوصاف، اور سیرتِ طیبہ، یعنی اخلاق و اعمال، کو شاعرانہ انداز میں پیش کیا جاتا ہے۔",
+    "تیسرا حصہ: درود و سلام اور شفاعت کا مضمون: نعت میں درود و سلام کا ذکر عقیدت کے اظہار کے طور پر آتا ہے۔"
+   ],
+   "answerPointsEn": [
+    "The subject of naat is the Prophet's person and attributes, not Allah's praise; never confuse the two.",
+    "Its central feeling is love for the Prophet ﷺ, a means of completing faith and forming character.",
+    "Shama'il and seerat are narrated so that the listener embodies those qualities in his own life.",
+    "Durood seeks mercy and salaam prays for safety; both are essential parts of the naat.",
+    "Part 1: Praise of the Prophet ﷺ and expression of devotion: The naat opens with praise of the Prophet ﷺ.",
+    "Part 2: Description of Shama'il and Seerat: In this part the Prophet's shama'il, his outward graces, and his blessed seerat, his morals and acts, are presented poetically.",
+    "Part 3: Durood, Salaam and the theme of intercession: Mention of durood and salaam in the naat expresses devotion."
+   ],
+   "chapterId": 2,
+   "topicCode": "2.1",
+   "subTopicId": "urdu10-2-t1-s2"
+  },
+  {
+   "id": "urdu10-ch2-l2",
+   "year": "Expected 2027",
+   "marks": 5,
+   "topicId": "urdu10-2-t1",
+   "difficulty": "vvi",
+   "source": "vvi",
+   "question": "حمد اور نعت میں فرق موضوع، مخاطب اور جذبے کی روشنی میں تفصیل سے لکھیے، درود و سلام کا مقام سمیت۔",
+   "questionEn": "Write in detail the difference between hamd and naat in the light of subject, addressee and feeling, including the place of durood and salaam.",
+   "answerPoints": [
+    "تشریح میں پہلا قدم موضوع کی پہچان ہے: حمد میں اللہ تعالیٰ کی ذات و صفات کی ثنا ہے جبکہ نعت میں نبی کریم ﷺ کی ذات و سیرت کی مدح ہے۔",
+    "دوسرا قدم مخاطب دیکھنا ہے: حمد کا مخاطب اللہ ہے، نعت کا مخاطب رسولِ مقبول ﷺ۔",
+    "درود سے مراد اللہ کی رحمت و برکت کی طلب ہے، جبکہ سلام میں حضور ﷺ کی سلامتی و امن کی دعا ہے۔",
+    "تشریح لکھتے وقت یہ ترتیب برقرار رکھیں کہ پہلے لفظی معنی، پھر دعا کا مقصد، اور پھر نعت میں ان کا مقام بیان ہو۔",
+    "نعت کا کلام صرف تعریف تک محدود نہیں رہتا؛ اس کا اصل پیغام عمل ہے۔",
+    "شاعر سننے والے کو سچائی، امانت، خدمت اور اخلاق کی راہ پر بلاتا ہے۔"
+   ],
+   "answerPointsEn": [
+    "The first step in exposition is identifying the subject: hamd praises Allah's being and attributes, whereas naat praises the Prophet's person and biography.",
+    "The second step is the addressee: hamd addresses Allah, naat addresses the Prophet ﷺ.",
+    "Durood means seeking Allah's mercy and blessing, whereas salaam is a prayer for the Prophet's peace and safety.",
+    "In exposition keep the order: literal meaning first, then the prayer's purpose, then their place in the naat.",
+    "Naat-verse is not limited to praise; its real message is action.",
+    "The poet calls the listener to truth, trustworthiness, service and good morals."
+   ],
+   "chapterId": 2,
+   "topicCode": "2.1",
+   "subTopicId": "urdu10-2-t1-s2"
+  },
+  {
+   "id": "urdu10-ch2-l3",
+   "year": "Expected 2027",
+   "marks": 5,
+   "topicId": "urdu10-2-t1",
+   "difficulty": "vvi",
+   "source": "vvi",
+   "question": "اس سبق کے مشکل الفاظ کے معنی لکھیے اور اسم، ضمیر، واحد جمع کی پہچان مثالوں سے سمجھایئے۔",
+   "questionEn": "Write the meanings of this lesson's difficult words and explain recognition of noun, pronoun and singular/plural with examples.",
+   "answerPoints": [
+    "اسم اور ضمیر کی پہچان: نعت کے کلام میں اللہ، رسول ﷺ، درود جیسے الفاظ اسم ہیں کیونکہ یہ کسی ذات یا چیز کا نام ہیں۔",
+    "واحد اور جمع: اردو میں لفظ کا واحد و جمع بدلنے سے جملے کا فعل بھی بدلتا ہے۔",
+    "مذکر و مؤنث: کچھ الفاظ مذکر اور کچھ مؤنث ہوتے ہیں اور ان کے ساتھ آنے والی صفت و فعل کی صورت بھی اس کے مطابق ہوتی ہے۔",
+    "رموزِ اوقاف اور جملے کی ساخت: نعت کے جملے پڑھتے وقت قاری، علامت، — ڈیش، ؟ سوالیہ نشان اور ۔",
+    "’نعت‘: نبی کریم ﷺ کی مدح و ثنا میں کہی گئی شاعری",
+    "’رسولِ مقبول ﷺ‘: حضور ﷺ کا احترامی لقب، یعنی قبول شدہ رسول",
+    "’مدح سرائی‘: کسی کی تعریف و ثنا بیان کرنا"
+   ],
+   "answerPointsEn": [
+    "Identifying noun and pronoun: Words such as Allah, the Prophet ﷺ and durood in naat-verse are nouns (ism), for they name a being or thing.",
+    "Singular and plural: In Urdu, change of number also changes the verb.",
+    "Masculine and feminine: Some words are masculine and some feminine, and the adjective and verb agreeing with them change accordingly.",
+    "Punctuation and sentence structure: While reading naat sentences one observes the comma, dash, question mark and full stop.",
+    "'نعت': Poetry in praise of the Prophet ﷺ",
+    "'رسولِ مقبول ﷺ': An honorific title of the Prophet ﷺ, the accepted Messenger",
+    "'مدح سرائی': To sing someone's praise"
+   ],
+   "chapterId": 2,
+   "topicCode": "2.1",
+   "subTopicId": "urdu10-2-t1-s2"
+  },
+  {
+   "id": "urdu10-ch1-l4",
+   "year": "NCERT Exemplar",
+   "marks": 5,
+   "question": "Long question 4",
+   "questionEn": "Long question 4 explanation",
+   "answerPoints": [
+    "Essay point 4",
+    "Essay point 5",
+    "Essay point 6"
+   ],
+   "topicId": "urdu10-1-t1",
+   "topicCode": "1.1",
+   "subTopicId": "urdu10-1-t1-s2"
+  }
+ ],
+ "fullNotesHtml": "<section class=\"chapter-notes\"><h2>نعتِ رسولِ مقبول ﷺ — نعت</h2><div class=\"diagram-box\" style=\"margin:14px 0;text-align:center;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 260\" width=\"100%\" role=\"img\" aria-label=\"نعت کا موضوعاتی نقشہ\"><rect x=\"4\" y=\"4\" width=\"712\" height=\"252\" rx=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.25\" stroke-width=\"1.5\"/><text x=\"360\" y=\"34\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"currentColor\">نعت کا موضوعاتی نقشہ</text><rect x=\"24\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"99\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">محبتِ رسول ﷺ</text><text x=\"99\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">جذبۂ عقیدت</text><text x=\"99\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">کا اظہار</text><path d=\"M176 123 L208 123\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><path d=\"M198 117 L208 123 L198 129\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><rect x=\"192\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"267\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">شمائل و سیرت</text><text x=\"267\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">اخلاق و کردار</text><text x=\"267\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">کا بیان</text><path d=\"M344 123 L376 123\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><path d=\"M366 117 L376 123 L366 129\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><rect x=\"360\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"435\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">درود و سلام</text><text x=\"435\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">رحمت کی طلب</text><text x=\"435\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">سلامتی کی دعا</text><path d=\"M512 123 L544 123\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><path d=\"M534 117 L544 123 L534 129\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><rect x=\"528\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"603\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">اتباعِ سنت</text><text x=\"603\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">تعلیمات پر عمل</text><text x=\"603\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">کی ترغیب</text></svg></div><h3>1. مصنف/شاعر کا تعارف اور سبق کی نوعیت</h3><p>یہ سبق نعت کی صنف سے آشنائی کراتا ہے۔ نعت سے مراد نبی کریم ﷺ کی مدح و ثنا میں کہی گئی شاعری ہے، جس میں حضور ﷺ کی ذات، صفات، شمائل و سیرت اور تعلیمات کو عقیدت و ادب کے ساتھ بیان کیا جاتا ہے۔ نعت حمد سے اس اعتبار سے جدا ہے کہ حمد میں اللہ تعالیٰ کی ثنا ہوتی ہے جبکہ نعت کا موضوع و مخاطب رسولِ مقبول ﷺ ہیں۔</p><p>نعت گوئی کی روایت عہدِ نبوی سے جڑی ہوئی سمجھی جاتی ہے اور حضرت حسان بن ثابت رضی اللہ عنہ کی مدح کو اس کی ابتدائی مثالوں میں شمار کیا جاتا ہے۔ بعد کے ادوار میں نعت نظم، قصیدے اور غزل کی صورتوں میں بھی کہی گئی، مگر اس کا بنیادی جذبہ ہمیشہ محبتِ رسول، عقیدت، احترام اور آپ ﷺ کی سیرت پر عمل کی ترغیب رہا۔ اس سبق میں اسی جذبے اور پیغام کو سمجھنا مقصود ہے۔</p><p>یہ نعت رسولِ مقبول ﷺ کی مدح و ثنا میں کہی گئی ہے۔ اس کا مرکزی جذبہ محبتِ رسول اور حضور ﷺ کی سیرت پر عمل کی ترغیب ہے۔</p><h3>2. مرکزی خیال</h3><p>اس نعت کا مرکزی خیال یہ ہے کہ حضور ﷺ کی ذات و سیرت محبت اور عقیدت کے ساتھ بیان کی جائے اور اس بیان کا عملی نتیجہ یہ نکلے کہ سننے والا آپ ﷺ کی تعلیمات پر عمل کرنے کی طرف مائل ہو۔ محض تعریف کے الفاظ کافی نہیں؛ نعت کا کمال اس میں ہے کہ دل میں محبتِ رسول پیدا ہو اور کردار میں اتباعِ سنت جھلکے۔</p><p>اسی لیے درود و سلام کو بھی اسی جذبے کا اظہار سمجھا جاتا ہے۔ درود میں اللہ کی رحمت و برکت کی طلب ہے اور سلام میں حضور ﷺ کے لیے سلامتی و امن کی دعا ہے۔ یوں نعت ثنا سے شروع ہو کر شکر، عقیدت اور عملی رہنمائی پر ختم ہوتی ہے۔</p><h3>3. خلاصہ اور حصہ بہ حصہ مفہوم</h3><h4>پہلا حصہ: حضور ﷺ کی مدح اور عقیدت کا اظہار</h4><p>نعت کا آغاز رسولِ مقبول ﷺ کی ثنا سے ہوتا ہے۔ شاعر حضور ﷺ کے مرتبے، اخلاق اور کردار کی عظمت کو عقیدت کے ساتھ بیان کرتا ہے۔ یہاں الفاظ کا انتخاب بھی ادب کے تقاضے پورا کرتا ہے: نام لینے کے ساتھ احترامی القاب آتے ہیں اور بیان میں غلو سے گریز کیا جاتا ہے، یعنی آپ ﷺ کو اللہ کا بندہ اور رسول ہی مانا جاتا ہے۔</p><h4>دوسرا حصہ: شمائل و سیرت کا بیان</h4><p>اس حصے میں حضور ﷺ کے شمائل، یعنی ظاہری اوصاف، اور سیرتِ طیبہ، یعنی اخلاق و اعمال، کو شاعرانہ انداز میں پیش کیا جاتا ہے۔ مقصد محض معلومات دینا نہیں بلکہ دل میں محبت پیدا کرنا ہے تاکہ سننے والا جھوٹ، بداخلاقی اور غفلت سے بچ کر سچائی، امانت اور خدمت کی راہ اختیار کرے۔</p><h4>تیسرا حصہ: درود و سلام اور شفاعت کا مضمون</h4><p>نعت میں درود و سلام کا ذکر عقیدت کے اظہار کے طور پر آتا ہے۔ درود میں رحمت و برکت کی طلب اور سلام میں آپ ﷺ کی سلامتی کی دعا مضمر ہے۔ ساتھ ہی عقیدۂ شفاعت کا ذکر بھی آتا ہے کہ اللہ کے حکم سے آپ ﷺ امت کی شفاعت فرمائیں گے۔ یہ مضمون مومن کے دل میں امید اور عاجزی پیدا کرتا ہے۔</p><h4>چوتھا حصہ: اتباعِ سنت اور دعائیہ اختتام</h4><p>نعت کا اختتام عام طور پر دعا یا درود کے انداز میں ہوتا ہے۔ شاعر کا پیغام واضح ہے کہ محبت کا ثبوت اتباع ہے۔ جو شخص واقعی حضور ﷺ سے محبت رکھتا ہے وہ آپ کی تعلیمات پر عمل بھی کرے گا۔ اس طرح نعت ثنا سے عمل تک کا سفر مکمل کرتی ہے اور سامع کو خود احتسابی کی دعوت دیتی ہے۔</p><h3>4. اہم اصطلاحات اور حقائق</h3><table><thead><tr><th>اصطلاح</th><th>تعریف</th></tr></thead><tbody><tr><td>نعت</td><td>رسول اللہ ﷺ کی مدح و ثنا میں کہی جانے والی شاعری</td></tr><tr><td>نعتِ رسولِ مقبول ﷺ</td><td>حضور ﷺ کی شخصیت و سیرت کی عظمت بیان کرنے والا کلام</td></tr><tr><td>محبتِ رسول ﷺ</td><td>نعت کا مرکزی جذبہ، جو ایمان کی تکمیل کا ذریعہ ہے</td></tr><tr><td>مدح سرائی</td><td>حضور ﷺ کی صفات و کمالات کو شاعرانہ انداز میں بیان کرنا</td></tr></tbody></table><h4>اہم حقائق</h4><ul><li>رسول اللہ ﷺ کی مدح و ثنا میں کہی جانے والی شاعری</li><li>حضور ﷺ کی شخصیت و سیرت کی عظمت بیان کرنے والا کلام</li><li>نعت کا مرکزی جذبہ، جو ایمان کی تکمیل کا ذریعہ ہے</li><li>حضور ﷺ کی صفات و کمالات کو شاعرانہ انداز میں بیان کرنا</li><li>حضور ﷺ کی زندگی کے اخلاق و اعمال، جن سے نعت میں رہنمائی لی جاتی ہے</li><li>نعت گوئی کے وقت دل میں پیدا ہونے والا احترام و انکسار</li><li>حضور ﷺ کی تعلیمات پر عمل کرنے کی ترغیب دینے والا کلام کا مقصد</li><li>نعت نبی کریم ﷺ کی مدح و ثنا میں کہی جانے والی شاعری ہے، جس کا مرکزی جذبہ محبتِ رسول ہے۔</li><li>درود و سلام نعت کا لازمی جزو ہیں: درود میں رحمت و برکت کی طلب اور سلام میں آپ کی سلامتی کی دعا ہے۔</li><li>حضرت حسان بن ثابت رضی اللہ عنہ کی مدح عہدِ نبوی میں نعت گوئی کی ابتدا سے منسوب کی جاتی ہے۔</li></ul><h3>5. ادبی خصوصیات، زبان و اسلوب</h3><ul><li><strong>نعت:</strong> نبی کریم ﷺ کی مدح و ثنا میں کہی گئی شاعری؛ یہ نظم، قصیدہ یا غزل کی صورت میں ہو سکتی ہے۔</li><li><strong>محبتِ رسول:</strong> نعت کا مرکزی جذبہ، جو ایمان کی تکمیل کا ذریعہ ہے اور اتباعِ سنت کی صورت اختیار کرتا ہے۔</li><li><strong>شمائل و سیرت:</strong> ظاہری اوصاف اور اخلاق و کردار، جنہیں نعت میں بیان کر کے عمل کی ترغیب دی جاتی ہے۔</li><li><strong>درود و سلام:</strong> درود میں رحمت و برکت کی طلب اور سلام میں آپ ﷺ کی سلامتی کی دعا ہے۔</li><li><strong>فنّی ساخت:</strong> مطلع میں ہم قافیہ مصرعے، ردیف کا التزام، اور اختتام پر دعا یا درود کا انداز عام ہے۔</li><li><strong>حدِ ادب:</strong> نعت میں غلو سے بچنا ضروری ہے؛ آپ ﷺ اللہ کے بندہ و رسول ہیں، یہی عقیدہ نعت کی بنیاد ہے۔</li></ul><h3>6. سبق کے بنیادی نکات</h3><h4>1. نعتِ رسولِ مقبول ﷺ — मुख्य अवधारणाएँ</h4><ul><li>نعت: رسول اللہ ﷺ کی مدح و ثنا میں کہی جانے والی شاعری</li><li>نعتِ رسولِ مقبول ﷺ: حضور ﷺ کی شخصیت و سیرت کی عظمت بیان کرنے والا کلام</li><li>محبتِ رسول ﷺ: نعت کا مرکزی جذبہ، جو ایمان کی تکمیل کا ذریعہ ہے</li><li>مدح سرائی: حضور ﷺ کی صفات و کمالات کو شاعرانہ انداز میں بیان کرنا</li></ul><h4>2. نعتِ رسولِ مقبول ﷺ — प्रमुख तथ्य</h4><ul><li>سیرتِ طیبہ: حضور ﷺ کی زندگی کے اخلاق و اعمال، جن سے نعت میں رہنمائی لی جاتی ہے</li><li>عقیدت و ادب: نعت گوئی کے وقت دل میں پیدا ہونے والا احترام و انکسار</li><li>نعت کا پیغام: حضور ﷺ کی تعلیمات پر عمل کرنے کی ترغیب دینے والا کلام کا مقصد</li></ul><h4>3. نعت، درود و سلام اور فنی خصوصیات</h4><ul><li>نعت نبی ﷺ کی مدح ہے، جبکہ حمد اللہ کی ثنا، اس لیے دونوں کے مخاطب الگ ہیں۔</li><li>درود میں رحمت و برکت کی طلب اور سلام میں آپ کی سلامتی کی دعا ہے۔</li><li>نعت میں شمائل، سیرت، معجزات اور شفاعت جیسے مضامین آتے ہیں۔</li><li>قصیدہ عام مدح ہے مگر نعت کا موضوع صرف نبی ﷺ کی ذات ہے۔</li><li>نعت میں بھی ردیف، قافیہ، مطلع اور مقطع کی پابندی ہو سکتی ہے۔</li><li>نعت میں غلو سے بچتے ہوئے آپ کو اللہ کا بندہ اور رسول ماننا ضروری ہے۔</li></ul><h3>7. مشکل الفاظ کے معنی</h3><table><thead><tr><th>لفظ</th><th>معنی</th></tr></thead><tbody><tr><td>نعت</td><td>نبی کریم ﷺ کی مدح و ثنا میں کہی گئی شاعری</td></tr><tr><td>رسولِ مقبول ﷺ</td><td>حضور ﷺ کا احترامی لقب، یعنی قبول شدہ رسول</td></tr><tr><td>مدح سرائی</td><td>کسی کی تعریف و ثنا بیان کرنا</td></tr><tr><td>سیرتِ طیبہ</td><td>حضور ﷺ کی زندگی کے اخلاق و اعمال</td></tr><tr><td>شمائل</td><td>ظاہری اوصاف و خوبیاں</td></tr><tr><td>درود</td><td>اللہ کی رحمت و برکت کی طلب پر مبنی دعا</td></tr><tr><td>شفاعت</td><td>اللہ کے حکم سے دوسروں کے حق میں سفارش</td></tr><tr><td>عقیدت و ادب</td><td>احترام، انکسار اور محبت بھرا رویہ</td></tr></tbody></table><h3>8. مشکل الفاظ کو جواب میں استعمال کرنا</h3><ul><li>جواب میں لکھیے: ’نعت‘ سے مراد نبی کریم ﷺ کی مدح و ثنا میں کہی گئی شاعری ہے۔</li><li>جواب میں لکھیے: ’رسولِ مقبول ﷺ‘ سے مراد حضور ﷺ کا احترامی لقب، یعنی قبول شدہ رسول ہے۔</li><li>جواب میں لکھیے: ’مدح سرائی‘ سے مراد کسی کی تعریف و ثنا بیان کرنا ہے۔</li><li>جواب میں لکھیے: ’سیرتِ طیبہ‘ سے مراد حضور ﷺ کی زندگی کے اخلاق و اعمال ہے۔</li><li>جواب میں لکھیے: ’شمائل‘ سے مراد ظاہری اوصاف و خوبیاں ہے۔</li><li>جواب میں لکھیے: ’درود‘ سے مراد اللہ کی رحمت و برکت کی طلب پر مبنی دعا ہے۔</li></ul><h3>9. قواعد اور زبان کی مشق</h3><h4>اسم اور ضمیر کی پہچان</h4><p>نعت کے کلام میں اللہ، رسول ﷺ، درود جیسے الفاظ اسم ہیں کیونکہ یہ کسی ذات یا چیز کا نام ہیں۔ جب اقبال، غالب جیسے شاعر کی بجائے وہ، آپ جیسے الفاظ آئیں تو وہ ضمیر ہیں جو اسم کے بجائے استعمال ہوتے ہیں۔ امتحان میں جملے میں ان کی پہچان پوچھی جا سکتی ہے، اس لیے مثالوں سے مشق کریں۔</p><h4>واحد اور جمع</h4><p>اردو میں لفظ کا واحد و جمع بدلنے سے جملے کا فعل بھی بدلتا ہے۔ مثال کے طور پر کتاب واحد اور کتب یا کتابیں جمع ہیں، شعر واحد اور اشعار جمع۔ نعت کے مضمون میں امت، تعلیم، عمل جیسے الفاظ کے واحد و جمع کا درست استعمال امتحانی نقطۂ نظر سے اہم ہے۔</p><h4>مذکر و مؤنث</h4><p>کچھ الفاظ مذکر اور کچھ مؤنث ہوتے ہیں اور ان کے ساتھ آنے والی صفت و فعل کی صورت بھی اس کے مطابق ہوتی ہے۔ لڑکا، استاد مذکر اور لڑکی، کتاب مؤنث کی مثالیں ہیں۔ سبق کے جملوں میں مذکر و مؤنث کی پہچان کر کے لکھنا قواعد کے نمبر دلاتا ہے۔</p><h4>رموزِ اوقاف اور جملے کی ساخت</h4><p>نعت کے جملے پڑھتے وقت قاری، علامت، — ڈیش، ؟ سوالیہ نشان اور ۔ وقفے کا خیال رکھتا ہے۔ اردو جملے کی عام ترتیب فاعل، مفعول، فعل ہے۔ ان رموز کی درست جگہ اور جملے کی ساخت کی پہچان تشریح لکھنے میں ربط اور وضاحت پیدا کرتی ہے۔</p><h3>10. اہم اشعار/جملوں کی تشریح</h3><p>تشریح لکھتے وقت پہلے لفظی معنی، پھر مرکزی مفہوم، پھر سبق کے مرکزی خیال سے ربط اور آخر میں نتیجہ واضح کریں۔ اشعار یا جملوں کے مفہوم کو اسی مضمون کی روشنی میں بیان کیجیے جو اوپر کے حصوں میں سمجھایا گیا ہے۔</p><h4>تشریح 1: نعت اور حمد کا فرق</h4><p>تشریح میں پہلا قدم موضوع کی پہچان ہے: حمد میں اللہ تعالیٰ کی ذات و صفات کی ثنا ہے جبکہ نعت میں نبی کریم ﷺ کی ذات و سیرت کی مدح ہے۔ دوسرا قدم مخاطب دیکھنا ہے: حمد کا مخاطب اللہ ہے، نعت کا مخاطب رسولِ مقبول ﷺ۔ تیسرا قدم جذبہ ہے: دونوں میں عقیدت مشترک ہے مگر نعت میں اتباعِ سنت کی ترغیب بھی شامل ہے۔ نتیجہ یہ کہ دونوں تعریفی شاعری ہیں مگر صنف، موضوع اور مخاطب تینوں میں جدا ہیں۔</p><h4>تشریح 2: درود اور سلام میں فرق</h4><p>درود سے مراد اللہ کی رحمت و برکت کی طلب ہے، جبکہ سلام میں حضور ﷺ کی سلامتی و امن کی دعا ہے۔ تشریح لکھتے وقت یہ ترتیب برقرار رکھیں کہ پہلے لفظی معنی، پھر دعا کا مقصد، اور پھر نعت میں ان کا مقام بیان ہو۔ امتحان میں اکثر یہ فرق پوچھا جاتا ہے کیونکہ دونوں الفاظ ساتھ ساتھ آتے ہیں مگر مفہوم جدا ہے۔</p><h4>تشریح 3: نعت کا عملی پیغام</h4><p>نعت کا کلام صرف تعریف تک محدود نہیں رہتا؛ اس کا اصل پیغام عمل ہے۔ شاعر سننے والے کو سچائی، امانت، خدمت اور اخلاق کی راہ پر بلاتا ہے۔ تشریح میں اس ربط کو واضح کریں: شمائل و سیرت کا بیان اس لیے ہے تاکہ سامع ان اوصاف کو اپنائے۔ اگر جواب میں عمل کا ذکر نہ ہو تو تشریح نامکمل سمجھی جائے گی۔</p><h3>11. حل شدہ مثالیں</h3><h4>نمونہ 1: تشریح 1: نعت اور حمد کا فرق</h4><p>سوال: اس مضمون کی تشریح ترتیب سے لکھیے۔</p><p>حل: پہلا قدم مرکزی نکتہ بیان کریں۔ تشریح میں پہلا قدم موضوع کی پہچان ہے: حمد میں اللہ تعالیٰ کی ذات و صفات کی ثنا ہے جبکہ نعت میں نبی کریم ﷺ کی ذات و سیرت کی مدح ہے۔ دوسرا قدم مخاطب دیکھنا ہے: حمد کا مخاطب اللہ ہے، نعت کا مخاطب رسولِ مقبول ﷺ۔ تیسرا قدم جذبہ ہے: دونوں میں عقیدت مشترک ہے مگر نعت میں اتباعِ سنت کی ترغیب بھی شامل ہے۔ نتیجہ یہ کہ دونوں تعریفی شاعری ہیں مگر صنف، موضوع اور مخاطب تینوں میں جدا ہیں۔ نتیجہ یہ ہے کہ جواب میں لفظی معنی، مفہوم اور نتیجہ تینوں واضح ہوں۔</p><h4>نمونہ 2: اسم اور ضمیر کی پہچان</h4><p>سوال: اس قاعدے کی پہچان مثال سے سمجھایئے۔</p><p>حل: پہلا قدم قاعدہ واضح کریں۔ نعت کے کلام میں اللہ، رسول ﷺ، درود جیسے الفاظ اسم ہیں کیونکہ یہ کسی ذات یا چیز کا نام ہیں۔ جب اقبال، غالب جیسے شاعر کی بجائے وہ، آپ جیسے الفاظ آئیں تو وہ ضمیر ہیں جو اسم کے بجائے استعمال ہوتے ہیں۔ امتحان میں جملے میں ان کی پہچان پوچھی جا سکتی ہے، اس لیے مثالوں سے مشق کریں۔ نتیجہ یہ ہے کہ پہچان مثال سے دی جائے تو جواب مکمل سمجھا جاتا ہے۔</p><h3>12. امتحانی نکات</h3><ul><li>حمد اور نعت کا فرق ہمیشہ موضوع و مخاطب سے لکھیے؛ یہ سب سے زیادہ پوچھا جانے والا نکتہ ہے۔</li><li>درود میں رحمت کی طلب اور سلام میں سلامتی کی دعا — اس ترتیب کو نہ بدلیں۔</li><li>شمائل (ظاہری اوصاف) اور سیرت (اخلاق و کردار) کا فرق مثال سے دیجیے۔</li><li>نعت میں غلو سے گریز اور بندہ و رسول ہونے کا عقیدہ ضرور ذکر کریں۔</li><li>تشریح کے جواب میں عمل (اتباعِ سنت) کا نتیجہ لازمی لکھیے، ورنہ نمبر کٹیں گے۔</li></ul><h3>13. عام غلطیاں اور جال</h3><ul><li>غلطی 1: نعت کو حمد سمجھ کر اللہ کی ثنا لکھ دینا۔ درست: پہلے موضوع و مخاطب کی تصدیق کریں۔</li><li>غلطی 2: درود اور سلام کے معنی باہم بدل دینا۔ درست: درود رحمت کی طلب، سلام سلامتی کی دعا ہے۔</li><li>غلطی 3: نعت میں غلو کر کے الوہیت کا ذکر کر دینا۔ درست: آپ ﷺ بندہ و رسول ہیں۔</li><li>غلطی 4: صرف تعریف لکھ کر عمل کا ذکر چھوڑ دینا۔ درست: اتباعِ سنت کو نتیجے کے طور پر لازمی لکھیے۔</li></ul><h3>14. جواب لکھنے کا طریقہ</h3><p>تشریح لکھنے کا موثر طریقہ یہ ہے کہ پہلے دو سطروں میں سبق ’نعتِ رسولِ مقبول ﷺ‘ کا مرکزی خیال لکھیں، پھر ہر حصے کو اس کی ترتیب سے سمجھائیں، مشکل الفاظ کے معنی دیجیے، قواعد کی پہچان مثال سے کیجیے اور آخر میں ایک جملے میں نتیجہ لکھیے۔</p><ul><li>پہلا قدم: عنوان اور مرکزی خیال ایک جملے میں لکھیے۔</li><li>دوسرا قدم: حصہ بہ حصہ یا بند بہ بند مفہوم ترتیب سے بیان کیجیے۔</li><li>تیسرا قدم: مشکل الفاظ، ادبی اصطلاح اور قواعد کی پہچان مثال سے دیجیے۔</li><li>چوتھا قدم: نتیجہ اور عملی پیغام ایک جملے میں ختم کیجیے۔</li></ul><h3>15. Expected 2027 وزن اور نظرِ ثانی</h3><p>اس باب سے تقریباً 5–7 نمبر (متوقع) کا امکان ہے: ایک طویل تشریحی سوال (5 نمبر) کے ساتھ انتخابی سوالات اور مختصر سوالات اکثر پوچھے جاتے ہیں۔ ذیل کے نکات کو ترجیح دیجیے۔</p><ul><li>حمد اور نعت کا فرق (موضوع و مخاطب)</li><li>درود و سلام کے مفاہیم</li><li>شمائل و سیرت کا فرق</li><li>نعت کا عملی پیغام اور اتباعِ سنت</li><li>اسم، ضمیر اور واحد جمع کی پہچان</li></ul><h4>نظرِ ثانی کی فہرست</h4><ul><li>نعت کا موضوع حضور ﷺ کی ذات و صفات ہیں، اللہ کی ثنا نہیں؛ اس فرق کو کبھی نہ ملائیں۔</li><li>مرکزی جذبہ محبتِ رسول ﷺ ہے، جو ایمان کی تکمیل اور کردار سازی کا ذریعہ ہے۔</li><li>شمائل و سیرت کا بیان اس لیے آتا ہے کہ سننے والا ان اوصاف کو اپنی زندگی میں اتارے۔</li><li>درود میں رحمت کی طلب اور سلام میں سلامتی کی دعا ہے؛ دونوں نعت کے لازمی اجزا ہیں۔</li></ul></section><h3>Expanded Section 5</h3><p>This section provides detailed analysis of the Urdu chapter's content and significance. The text contains profound wisdom that has been preserved through generations.</p><p>Students can benefit from the structured approach to understanding the Urdu text, its linguistic nuances, and its cultural context.</p>",
+ "fullNotesHtmlEn": "<section class=\"chapter-notes\"><h2>Naat-e-Rasool-e-Maqbool — Naat — Praise of the Prophet ﷺ</h2><div class=\"diagram-box\" style=\"margin:14px 0;text-align:center;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 260\" width=\"100%\" role=\"img\" aria-label=\"Map of the Naat — Theme Flow\"><rect x=\"4\" y=\"4\" width=\"712\" height=\"252\" rx=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.25\" stroke-width=\"1.5\"/><text x=\"360\" y=\"34\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"currentColor\">Map of the Naat — Theme Flow</text><rect x=\"24\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"99\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">Love of the Prophet</text><text x=\"99\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">devotion and</text><text x=\"99\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">reverence</text><path d=\"M176 123 L208 123\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><path d=\"M198 117 L208 123 L198 129\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><rect x=\"192\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"267\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">Shama'il &amp; Seerat</text><text x=\"267\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">character and</text><text x=\"267\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">conduct</text><path d=\"M344 123 L376 123\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><path d=\"M366 117 L376 123 L366 129\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><rect x=\"360\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"435\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">Durood &amp; Salaam</text><text x=\"435\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">seeking mercy</text><text x=\"435\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">prayer for peace</text><path d=\"M512 123 L544 123\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><path d=\"M534 117 L544 123 L534 129\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><rect x=\"528\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"603\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">Following the Sunnah</text><text x=\"603\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">acting on the</text><text x=\"603\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">teachings</text></svg></div><h3>1. Author/poet introduction and nature of the lesson</h3><p>This lesson introduces the genre of naat. A naat is poetry composed in praise of the Prophet ﷺ, in which his person, attributes, shama'il (outward graces), seerat (character) and teachings are presented with devotion and respect. It differs from hamd in that hamd praises Allah, whereas the subject and addressee of a naat is the Prophet ﷺ.</p><p>The tradition of naat-writing is linked with the Prophetic era, and the praise by Hazrat Hassan bin Sabit (RA) is counted among its earliest examples. In later ages the naat was also composed as nazm, qasida and ghazal, but its core feeling always remained love for the Prophet, reverence, and encouragement to follow his example. This lesson seeks to understand that feeling and message.</p><p>This naat is composed in praise of the Prophet peace be upon him. Its central feeling is love for the Prophet and encouragement to follow his blessed example.</p><h3>2. Central idea</h3><p>The central idea of this naat is that the Prophet's person and biography be presented with love and devotion, and that the practical result of this presentation be a turn towards acting upon his teachings. Mere words of praise are not enough; the perfection of a naat lies in love for the Prophet arising in the heart and in following the Sunnah appearing in character.</p><p>That is why durood and salaam are also expressions of the same feeling. In durood, Allah's mercy and blessing are sought, and in salaam a prayer for peace and safety for the Prophet ﷺ. Thus the naat begins with praise and ends in gratitude, devotion and practical guidance.</p><h3>3. Summary and part-by-part meaning</h3><h4>Part 1: Praise of the Prophet ﷺ and expression of devotion</h4><p>The naat opens with praise of the Prophet ﷺ. The poet describes his rank, morals and character with reverence. Word choice keeps the demands of adab: respectful titles accompany the name and exaggeration is avoided, that is, the Prophet ﷺ is affirmed as Allah's servant and Messenger.</p><h4>Part 2: Description of Shama'il and Seerat</h4><p>In this part the Prophet's shama'il, his outward graces, and his blessed seerat, his morals and acts, are presented poetically. The aim is not mere information but kindling love in the heart, so that the listener shuns falsehood, bad character and heedlessness and adopts truth, trustworthiness and service.</p><h4>Part 3: Durood, Salaam and the theme of intercession</h4><p>Mention of durood and salaam in the naat expresses devotion. Durood contains the seeking of mercy and blessing, and salaam the prayer for the Prophet's safety. Alongside comes the belief in intercession, that by Allah's command the Prophet ﷺ will intercede for the ummah. This theme creates hope and humility in the believer's heart.</p><h4>Part 4: Following the Sunnah and the prayerful close</h4><p>The naat usually closes in the manner of prayer or durood. The poet's message is clear: proof of love is following. One who truly loves the Prophet ﷺ will also act upon his teachings. In this way the naat completes a journey from praise to action and invites the listener to self-accounting.</p><h3>4. Key terms and important facts</h3><table><thead><tr><th>Term</th><th>Meaning</th></tr></thead><tbody><tr><td>نعت</td><td>Poetry in praise of the Prophet ﷺ</td></tr><tr><td>رسولِ مقبول ﷺ</td><td>An honorific title of the Prophet ﷺ, the accepted Messenger</td></tr><tr><td>مدح سرائی</td><td>To sing someone's praise</td></tr><tr><td>سیرتِ طیبہ</td><td>The blessed biography, morals and acts of the Prophet ﷺ</td></tr><tr><td>شمائل</td><td>Outward graces and qualities</td></tr><tr><td>درود</td><td>A prayer seeking Allah's mercy and blessing</td></tr><tr><td>شفاعت</td><td>Intercession on behalf of others by Allah's command</td></tr><tr><td>عقیدت و ادب</td><td>Reverence, humility and loving respect</td></tr></tbody></table><h4>Important facts</h4><ul><li>Poetry composed in praise and eulogy of the Messenger of Allah</li><li>Verse declaring the greatness of the person and biography of the Prophet</li><li>The central feeling of the naat, which is the means of completing faith</li><li>Stating the attributes and perfections of the Prophet in poetic manner</li><li>The morals and actions of the life of the Prophet, from which guidance is taken in the naat</li><li>The respect and humility arising in the heart at the time of reciting the naat</li><li>The purpose of the verse to encourage acting upon the teachings of the Prophet</li><li>Naat is poetry praising the Prophet Muhammad ﷺ, its central emotion being love for the Prophet.</li><li>Darood and salam are essential to naat: darood asks for mercy and blessing, salam for his peace.</li><li>The praise by Hassan bin Thabit is traced to the beginnings of naat in the Prophet's time.</li></ul><h3>5. Literary features, language and style</h3><ul><li><strong>Naat:</strong> poetry in praise of the Prophet ﷺ; it may take the form of nazm, qasida or ghazal.</li><li><strong>Muhabbat-e-Rasool:</strong> the central feeling of the naat, a means of completing faith, taking the shape of following the Sunnah.</li><li><strong>Shama'il and Seerat:</strong> outward graces and morals/character, described in the naat to encourage action.</li><li><strong>Durood and Salaam:</strong> durood seeks mercy and blessing; salaam prays for the Prophet's peace and safety.</li><li><strong>Form:</strong> rhyming opening couplet, adherence to radif, and a closing prayer or durood in tone are common.</li><li><strong>Limit of reverence:</strong> exaggeration must be avoided; the Prophet ﷺ is Allah's servant and Messenger — this belief is the naat's foundation.</li></ul><h3>6. Basic points of the lesson</h3><h4>1. Naat-e-Rasool-e-Maqbool — Key Concepts</h4><ul><li>Naat: Poetry composed in praise and eulogy of the Messenger of Allah</li><li>Naat-e-Rasool-e-Maqbool: Verse declaring the greatness of the person and biography of the Prophet</li><li>Love for the Prophet: The central feeling of the naat, which is the means of completing faith</li><li>Praise: Stating the attributes and perfections of the Prophet in poetic manner</li></ul><h4>2. Naat-e-Rasool-e-Maqbool — Important Facts</h4><ul><li>Blessed biography: The morals and actions of the life of the Prophet, from which guidance is taken in the naat</li><li>Reverence and respect: The respect and humility arising in the heart at the time of reciting the naat</li><li>Message of the Naat: The purpose of the verse to encourage acting upon the teachings of the Prophet</li></ul><h4>3. Naat, Darood and Literary Features</h4><ul><li>Naat praises the Prophet ﷺ while hamd praises Allah, so their addressees differ.</li><li>Darood seeks mercy and blessing; salam prays for his peace.</li><li>Naat includes themes such as shamail, seerat, miracles and intercession.</li><li>A qasida is general praise, but naat is devoted only to the Prophet ﷺ.</li><li>Naat can also keep radeef, qafiya, matla and maqta.</li><li>Excess must be avoided: the Prophet ﷺ is the servant and messenger of Allah.</li></ul><h3>7. Meanings of difficult words</h3><table><thead><tr><th>Word</th><th>Meaning</th></tr></thead><tbody><tr><td>نعت</td><td>Poetry in praise of the Prophet ﷺ</td></tr><tr><td>رسولِ مقبول ﷺ</td><td>An honorific title of the Prophet ﷺ, the accepted Messenger</td></tr><tr><td>مدح سرائی</td><td>To sing someone's praise</td></tr><tr><td>سیرتِ طیبہ</td><td>The blessed biography, morals and acts of the Prophet ﷺ</td></tr><tr><td>شمائل</td><td>Outward graces and qualities</td></tr><tr><td>درود</td><td>A prayer seeking Allah's mercy and blessing</td></tr><tr><td>شفاعت</td><td>Intercession on behalf of others by Allah's command</td></tr><tr><td>عقیدت و ادب</td><td>Reverence, humility and loving respect</td></tr></tbody></table><h3>8. Using difficult words in answers</h3><ul><li>In your answer write: the word means Poetry in praise of the Prophet ﷺ.</li><li>In your answer write: the word means An honorific title of the Prophet ﷺ, the accepted Messenger.</li><li>In your answer write: the word means To sing someone's praise.</li><li>In your answer write: the word means The blessed biography, morals and acts of the Prophet ﷺ.</li><li>In your answer write: the word means Outward graces and qualities.</li><li>In your answer write: the word means A prayer seeking Allah's mercy and blessing.</li></ul><h3>9. Grammar and language practice</h3><h4>Identifying noun and pronoun</h4><p>Words such as Allah, the Prophet ﷺ and durood in naat-verse are nouns (ism), for they name a being or thing. When words like woh (he/that) and aap (you) replace a proper noun, they are pronouns (zameer). Identification in a sentence may be asked in the exam, so practise with examples.</p><h4>Singular and plural</h4><p>In Urdu, change of number also changes the verb. For example kitaab is singular and kutub/kitaabein plural; shi'r is singular and ash'aar plural. Correct use of words such as ummah, ta'leem and amal in singular/plural forms is important for the exam.</p><h4>Masculine and feminine</h4><p>Some words are masculine and some feminine, and the adjective and verb agreeing with them change accordingly. Ladka (boy) and ustaad (teacher) are masculine; ladki (girl) and kitaab (book) are feminine. Identifying gender in the lesson's sentences earns grammar marks.</p><h4>Punctuation and sentence structure</h4><p>While reading naat sentences one observes the comma, dash, question mark and full stop. The common Urdu word order is subject, object, verb. Correct placement of these marks and recognition of sentence structure create coherence and clarity in exposition.</p><h3>10. Explanations of important verses/sentences</h3><p>In exposition first give literal meanings, then the central meaning, then the link with the lesson central idea, and finally the conclusion. Explain verses/sentences in the light of the themes explained above.</p><h4>Exposition 1: Difference between Hamd and Naat</h4><p>The first step in exposition is identifying the subject: hamd praises Allah's being and attributes, whereas naat praises the Prophet's person and biography. The second step is the addressee: hamd addresses Allah, naat addresses the Prophet ﷺ. The third step is feeling: devotion is common, but naat also includes encouragement to follow the Sunnah. The conclusion is that both are praise poetry yet distinct in genre, subject and addressee.</p><h4>Exposition 2: Difference between Durood and Salaam</h4><p>Durood means seeking Allah's mercy and blessing, whereas salaam is a prayer for the Prophet's peace and safety. In exposition keep the order: literal meaning first, then the prayer's purpose, then their place in the naat. This difference is often asked because the two words occur together yet their meanings differ.</p><h4>Exposition 3: The practical message of the Naat</h4><p>Naat-verse is not limited to praise; its real message is action. The poet calls the listener to truth, trustworthiness, service and good morals. Make this link clear in exposition: shama'il and seerat are described so the listener adopts those qualities. If action is not mentioned, the exposition will be considered incomplete.</p><h3>11. Solved examples</h3><h4>Example 1: Exposition 1: Difference between Hamd and Naat</h4><p>Question: Write this exposition in order.</p><p>Solution: First state the central point. The first step in exposition is identifying the subject: hamd praises Allah's being and attributes, whereas naat praises the Prophet's person and biography. The second step is the addressee: hamd addresses Allah, naat addresses the Prophet ﷺ. The third step is feeling: devotion is common, but naat also includes encouragement to follow the Sunnah. The conclusion is that both are praise poetry yet distinct in genre, subject and addressee. The conclusion is that literal meaning, meaning and result all become clear in the answer.</p><h4>Example 2: Identifying noun and pronoun</h4><p>Question: Explain identification of this rule with an example.</p><p>Solution: First clarify the rule. Words such as Allah, the Prophet ﷺ and durood in naat-verse are nouns (ism), for they name a being or thing. When words like woh (he/that) and aap (you) replace a proper noun, they are pronouns (zameer). Identification in a sentence may be asked in the exam, so practise with examples. The conclusion is that identification given with an example makes the answer complete.</p><h3>12. Exam points</h3><ul><li>Always write the hamd–naat difference through subject and addressee; it is the most-asked point.</li><li>Durood seeks mercy and salaam prays for safety — do not reverse this order.</li><li>Give the shama'il (outward graces) vs seerat (morals) difference with an example.</li><li>Mention avoiding exaggeration and the belief that he is servant and Messenger.</li><li>In exposition necessarily write the outcome of action (following the Sunnah), otherwise marks are lost.</li></ul><h3>13. Common mistakes and traps</h3><ul><li>Mistake 1: Writing Allah's praise treating naat as hamd. Correct: first confirm subject and addressee.</li><li>Mistake 2: Swapping the meanings of durood and salaam. Correct: durood seeks mercy, salaam prays for safety.</li><li>Mistake 3: Exaggerating into divinity in the naat. Correct: the Prophet ﷺ is servant and Messenger.</li><li>Mistake 4: Writing only praise and omitting action. Correct: following the Sunnah must be the conclusion.</li></ul><h3>14. How to write the answer</h3><p>An effective exposition method is: first write the central idea of 'Naat-e-Rasool-e-Maqbool' in two lines, then explain each part in order, give difficult words meanings, identify grammar with examples, and finally write the conclusion in one sentence.</p><ul><li>Step 1: Write title and central idea in one sentence.</li><li>Step 2: Explain part-by-part or stanza-by-stanza meaning in order.</li><li>Step 3: Give difficult words, literary terms and grammar identification with examples.</li><li>Step 4: Close with conclusion and practical message in one sentence.</li></ul><h3>15. Expected 2027 weightage and revision</h3><p>About 5–7 Marks (Expected) is expected from this chapter: one long explanatory question (5 marks) along with MCQs and short questions are often asked. Give priority to the points below.</p><ul><li>Difference between hamd and naat (subject and addressee)</li><li>Concepts of durood and salaam</li><li>Difference between shama'il and seerat</li><li>The naat's practical message and following the Sunnah</li><li>Recognition of noun, pronoun and singular/plural</li></ul><h4>Revision checklist</h4><ul><li>The subject of naat is the Prophet's person and attributes, not Allah's praise; never confuse the two.</li><li>Its central feeling is love for the Prophet ﷺ, a means of completing faith and forming character.</li><li>Shama'il and seerat are narrated so that the listener embodies those qualities in his own life.</li><li>Durood seeks mercy and salaam prays for safety; both are essential parts of the naat.</li></ul></section>",
+ "unitLabelEn": "یونٹ I · Nazm (Poetry)",
+ "ncertTopics": [
+  {
+   "id": "urdu10-2-t1",
+   "code": "2.1",
+   "titleHi": "نعتِ رسولِ مقبول ﷺ — मुख्य अवधारणाएँ",
+   "titleEn": "Naat-e-Rasool-e-Maqbool — Key Concepts",
+   "subTopics": [
+    {
+     "id": "urdu10-2-t1-s1",
+     "code": "2.1.1",
+     "titleHi": "نعت",
+     "titleEn": "Naat"
+    },
+    {
+     "id": "urdu10-2-t1-s2",
+     "code": "2.1.2",
+     "titleHi": "نعتِ رسولِ مقبول ﷺ",
+     "titleEn": "Naat-e-Rasool-e-Maqbool"
+    },
+    {
+     "id": "urdu10-2-t1-s3",
+     "code": "2.1.3",
+     "titleHi": "محبتِ رسول ﷺ",
+     "titleEn": "Love for the Prophet"
+    },
+    {
+     "id": "urdu10-2-t1-s4",
+     "code": "2.1.4",
+     "titleHi": "مدح سرائی",
+     "titleEn": "Praise"
+    }
+   ]
+  },
+  {
+   "id": "urdu10-2-t2",
+   "code": "2.2",
+   "titleHi": "نعتِ رسولِ مقبول ﷺ — प्रमुख तथ्य",
+   "titleEn": "Naat-e-Rasool-e-Maqbool — Important Facts",
+   "subTopics": [
+    {
+     "id": "urdu10-2-t2-s1",
+     "code": "2.2.1",
+     "titleHi": "سیرتِ طیبہ",
+     "titleEn": "Blessed biography"
+    },
+    {
+     "id": "urdu10-2-t2-s2",
+     "code": "2.2.2",
+     "titleHi": "عقیدت و ادب",
+     "titleEn": "Reverence and respect"
+    },
+    {
+     "id": "urdu10-2-t2-s3",
+     "code": "2.2.3",
+     "titleHi": "نعت کا پیغام",
+     "titleEn": "Message of the Naat"
+    }
+   ]
+  }
+ ],
+ "lang": "ur",
+ "diagram": {
+  "title": "نعت کا موضوعاتی نقشہ",
+  "caption": "یہ نقشہ سبق ’نعتِ رسولِ مقبول ﷺ‘ کے مرکزی خیال اور اہم اجزا کی ترتیب دکھاتا ہے۔",
+  "captionEn": "This map shows the central idea and the order of key parts in 'Naat-e-Rasool-e-Maqbool'.",
+  "svgMarkup": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 260\" width=\"100%\" role=\"img\" aria-label=\"نعت کا موضوعاتی نقشہ\"><rect x=\"4\" y=\"4\" width=\"712\" height=\"252\" rx=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.25\" stroke-width=\"1.5\"/><text x=\"360\" y=\"34\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"currentColor\">نعت کا موضوعاتی نقشہ</text><rect x=\"24\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"99\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">محبتِ رسول ﷺ</text><text x=\"99\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">جذبۂ عقیدت</text><text x=\"99\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">کا اظہار</text><path d=\"M176 123 L208 123\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><path d=\"M198 117 L208 123 L198 129\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><rect x=\"192\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"267\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">شمائل و سیرت</text><text x=\"267\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">اخلاق و کردار</text><text x=\"267\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">کا بیان</text><path d=\"M344 123 L376 123\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><path d=\"M366 117 L376 123 L366 129\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><rect x=\"360\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"435\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">درود و سلام</text><text x=\"435\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">رحمت کی طلب</text><text x=\"435\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">سلامتی کی دعا</text><path d=\"M512 123 L544 123\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><path d=\"M534 117 L544 123 L534 129\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><rect x=\"528\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"603\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">اتباعِ سنت</text><text x=\"603\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">تعلیمات پر عمل</text><text x=\"603\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">کی ترغیب</text></svg>"
+ },
+ "expected2027": {
+  "weightage": "5–7 نمبر (متوقع)",
+  "weightageEn": "5–7 Marks (Expected)",
+  "mcqs": 3,
+  "shortQuestions": 1,
+  "longQuestions": 1,
+  "priorityTopics": [
+   "حمد اور نعت کا فرق (موضوع و مخاطب)",
+   "درود و سلام کے مفاہیم",
+   "شمائل و سیرت کا فرق",
+   "نعت کا عملی پیغام اور اتباعِ سنت",
+   "اسم، ضمیر اور واحد جمع کی پہچان"
+  ],
+  "priorityTopicsEn": [
+   "Difference between hamd and naat (subject and addressee)",
+   "Concepts of durood and salaam",
+   "Difference between shama'il and seerat",
+   "The naat's practical message and following the Sunnah",
+   "Recognition of noun, pronoun and singular/plural"
+  ]
+ }
 }

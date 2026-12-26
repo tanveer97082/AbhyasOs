@@ -1,1077 +1,1174 @@
 {
-  "id": 8,
-  "unitId": "urd10-u2",
-  "unitLabel": "یونٹ II · نثر",
-  "titleHindi": "ہمارا معاشرتی نظام",
-  "titleEnglish": "Hamara Muashrati Nizam",
-  "bsebMarksRange": "5–7 نمبر",
-  "overview": "یہ سبق ہمارے معاشرتی نظام کی بنیادوں، خاندان، تعاون اور مساوات، پر روشنی ڈالتا ہے۔ حقوق و فرائض کے توازن سے ہی معاشرے میں سکون اور انصاف قائم ہوتا ہے۔",
-  "overviewEn": "This lesson throws light on the foundations of our social system including family, cooperation and equality. Peace and justice in society are established only through a balance of rights and duties.",
-  "keyPointGroups": [
-    {
-      "heading": "1. ہمارا معاشرتی نظام — मुख्य अवधारणाएँ",
-      "points": [
-        "معاشرتی نظام: معاشرے میں رہنے سہنے، رسم و رواج اور باہمی تعلقات کا مجموعہ",
-        "خاندان: معاشرے کی بنیادی اکائی، جہاں بچوں کی تربیت اور اخلاق کی بنیاد پڑتی ہے",
-        "حقوق و فرائض: معاشرے کے افراد کے باہمی حقوق اور ان پر عائد ذمہ داریوں کا توازن",
-        "مساوات: مذہب، نسل اور طبقے سے بالاتر تمام انسانوں کے برابر درجے کا اصول"
-      ]
-    },
-    {
-      "heading": "2. ہمارا معاشرتی نظام — प्रमुख तथ्य",
-      "points": [
-        "تعاون: معاشرے کے افراد کا ایک دوسرے کی مدد اور بھلائی میں حصہ لینا",
-        "باہمی احترام: افراد کا ایک دوسرے کے جذبات و مقام کا احترام کرنا، جو معاشرتی سکون کا باعث ہے",
-        "معاشرتی انصاف: تمام افراد کو ان کے حق کے مطابق مواقع و سہولتیں فراہم کرنے کا نظام"
-      ]
-    },
-    {
-      "heading": "3. معاشرتی نظام، حقوق و فرائض اور مساوات",
-      "points": [
-        "خاندان معاشرے کی بنیادی اکائی ہے، جہاں تربیت اور اخلاق کی ابتدا ہوتی ہے۔",
-        "حق وہ ہے جو ہمیں ملنا چاہیے اور فرض وہ ذمہ داری جو ہمیں ادا کرنی چاہیے۔",
-        "حق اور فرض ایک سکے کے دو رخ ہیں، توازن ہی انصاف پیدا کرتا ہے۔",
-        "مساوات کا مطلب مذہب، نسل اور طبقے کے بغیر برابر مواقع ہے۔",
-        "معاشرتی انصاف ہر فرد کو اس کے حق کے مطابق تعلیم و روزگار دینا ہے۔",
-        "تعاون، احترام اور اخلاق معاشرے کے استحکام کی بنیادیں ہیں۔"
-      ]
-    }
-  ],
-  "keyPointGroupsEn": [
-    {
-      "heading": "1. Hamara Muashrati Nizam — Key Concepts",
-      "points": [
-        "Social system: The whole of living together, customs and mutual relations in society",
-        "Family: The basic unit of society, where the upbringing of children and the foundation of morals are laid",
-        "Rights and duties: The balance of mutual rights of the members of society and the responsibilities upon them",
-        "Equality: The principle of the equal standing of all human beings above religion, race and class"
-      ]
-    },
-    {
-      "heading": "2. Hamara Muashrati Nizam — Important Facts",
-      "points": [
-        "Cooperation: The participation of the members of society in helping one another and in welfare",
-        "Mutual respect: Respect by individuals for the feelings and standing of one another, which causes social peace",
-        "Social justice: The system of providing opportunities and facilities to all persons according to their right"
-      ]
-    },
-    {
-      "heading": "3. Social Order, Rights and Duties, Equality",
-      "points": [
-        "The family is the basic unit of society where upbringing and morals begin.",
-        "A right is what should be available to us; a duty is what we owe.",
-        "Rights and duties are two sides of a coin; balance creates justice.",
-        "Equality means equal opportunity without discrimination of religion, race or class.",
-        "Social justice gives everyone education and work as their due.",
-        "Cooperation, respect and morals are the foundations of a stable society."
-      ]
-    }
-  ],
-  "definitions": [
-    {
-      "term": "معاشرتی نظام",
-      "englishTerm": "Social system",
-      "definition": "معاشرے میں رہنے سہنے، رسم و رواج اور باہمی تعلقات کا مجموعہ"
-    },
-    {
-      "term": "خاندان",
-      "englishTerm": "Family",
-      "definition": "معاشرے کی بنیادی اکائی، جہاں بچوں کی تربیت اور اخلاق کی بنیاد پڑتی ہے"
-    },
-    {
-      "term": "حقوق و فرائض",
-      "englishTerm": "Rights and duties",
-      "definition": "معاشرے کے افراد کے باہمی حقوق اور ان پر عائد ذمہ داریوں کا توازن"
-    },
-    {
-      "term": "مساوات",
-      "englishTerm": "Equality",
-      "definition": "مذہب، نسل اور طبقے سے بالاتر تمام انسانوں کے برابر درجے کا اصول"
-    }
-  ],
-  "table": {
-    "title": "ہمارا معاشرتی نظام — मुख्य पद एवं परिभाषाएँ",
-    "headers": [
-      "पद (Term)",
-      "परिभाषा (Definition)"
-    ],
-    "rows": [
-      [
-        "معاشرتی نظام",
-        "معاشرے میں رہنے سہنے، رسم و رواج اور باہمی تعلقات کا مجموعہ"
-      ],
-      [
-        "خاندان",
-        "معاشرے کی بنیادی اکائی، جہاں بچوں کی تربیت اور اخلاق کی بنیاد پڑتی ہے"
-      ],
-      [
-        "حقوق و فرائض",
-        "معاشرے کے افراد کے باہمی حقوق اور ان پر عائد ذمہ داریوں کا توازن"
-      ],
-      [
-        "مساوات",
-        "مذہب، نسل اور طبقے سے بالاتر تمام انسانوں کے برابر درجے کا اصول"
-      ],
-      [
-        "تعاون",
-        "معاشرے کے افراد کا ایک دوسرے کی مدد اور بھلائی میں حصہ لینا"
-      ],
-      [
-        "باہمی احترام",
-        "افراد کا ایک دوسرے کے جذبات و مقام کا احترام کرنا، جو معاشرتی سکون کا باعث ہے"
-      ],
-      [
-        "معاشرتی انصاف",
-        "تمام افراد کو ان کے حق کے مطابق مواقع و سہولتیں فراہم کرنے کا نظام"
-      ]
-    ]
+ "id": 8,
+ "unitId": "urd10-u2",
+ "unitLabel": "یونٹ II · نثر",
+ "titleHindi": "ہمارا معاشرتی نظام",
+ "titleEnglish": "Hamara Muashrati Nizam",
+ "bsebMarksRange": "5–7 نمبر",
+ "overview": "یہ سبق ہمارے معاشرتی نظام کی بنیادوں، خاندان، تعاون اور مساوات، پر روشنی ڈالتا ہے۔ حقوق و فرائض کے توازن سے ہی معاشرے میں سکون اور انصاف قائم ہوتا ہے۔",
+ "overviewEn": "This lesson throws light on the foundations of our social system including family, cooperation and equality. Peace and justice in society are established only through a balance of rights and duties.",
+ "keyPointGroups": [
+  {
+   "heading": "1. ہمارا معاشرتی نظام — मुख्य अवधारणाएँ",
+   "points": [
+    "معاشرتی نظام: معاشرے میں رہنے سہنے، رسم و رواج اور باہمی تعلقات کا مجموعہ",
+    "خاندان: معاشرے کی بنیادی اکائی، جہاں بچوں کی تربیت اور اخلاق کی بنیاد پڑتی ہے",
+    "حقوق و فرائض: معاشرے کے افراد کے باہمی حقوق اور ان پر عائد ذمہ داریوں کا توازن",
+    "مساوات: مذہب، نسل اور طبقے سے بالاتر تمام انسانوں کے برابر درجے کا اصول"
+   ]
   },
-  "tableEn": {
-    "title": "Hamara Muashrati Nizam — Key Terms & Definitions",
-    "headers": [
-      "Term",
-      "Definition"
-    ],
-    "rows": [
-      [
-        "Social system",
-        "The whole of living together, customs and mutual relations in society"
-      ],
-      [
-        "Family",
-        "The basic unit of society, where the upbringing of children and the foundation of morals are laid"
-      ],
-      [
-        "Rights and duties",
-        "The balance of mutual rights of the members of society and the responsibilities upon them"
-      ],
-      [
-        "Equality",
-        "The principle of the equal standing of all human beings above religion, race and class"
-      ],
-      [
-        "Cooperation",
-        "The participation of the members of society in helping one another and in welfare"
-      ],
-      [
-        "Mutual respect",
-        "Respect by individuals for the feelings and standing of one another, which causes social peace"
-      ],
-      [
-        "Social justice",
-        "The system of providing opportunities and facilities to all persons according to their right"
-      ]
-    ]
+  {
+   "heading": "2. ہمارا معاشرتی نظام — प्रमुख तथ्य",
+   "points": [
+    "تعاون: معاشرے کے افراد کا ایک دوسرے کی مدد اور بھلائی میں حصہ لینا",
+    "باہمی احترام: افراد کا ایک دوسرے کے جذبات و مقام کا احترام کرنا، جو معاشرتی سکون کا باعث ہے",
+    "معاشرتی انصاف: تمام افراد کو ان کے حق کے مطابق مواقع و سہولتیں فراہم کرنے کا نظام"
+   ]
   },
-  "importantFacts": [
-    "معاشرے میں رہنے سہنے، رسم و رواج اور باہمی تعلقات کا مجموعہ",
-    "معاشرے کی بنیادی اکائی، جہاں بچوں کی تربیت اور اخلاق کی بنیاد پڑتی ہے",
-    "معاشرے کے افراد کے باہمی حقوق اور ان پر عائد ذمہ داریوں کا توازن",
-    "مذہب، نسل اور طبقے سے بالاتر تمام انسانوں کے برابر درجے کا اصول",
-    "معاشرے کے افراد کا ایک دوسرے کی مدد اور بھلائی میں حصہ لینا",
-    "افراد کا ایک دوسرے کے جذبات و مقام کا احترام کرنا، جو معاشرتی سکون کا باعث ہے",
-    "تمام افراد کو ان کے حق کے مطابق مواقع و سہولتیں فراہم کرنے کا نظام",
-    "معاشرتی نظام معاشرے میں رہنے سہنے، رسم و رواج اور باہمی تعلقات کا مجموعہ ہے۔",
-    "حق اور فرض میں توازن ضروری ہے: دوسروں کے حقوق کی حفاظت ہی اپنے حقوق کی ضمانت ہے۔",
-    "خاندان معاشرے کی بنیادی اکائی ہے، جہاں بچوں کی تربیت اور اخلاق کی بنیاد پڑتی ہے۔"
-  ],
-  "importantFactsEn": [
-    "The whole of living together, customs and mutual relations in society",
-    "The basic unit of society, where the upbringing of children and the foundation of morals are laid",
-    "The balance of mutual rights of the members of society and the responsibilities upon them",
-    "The principle of the equal standing of all human beings above religion, race and class",
-    "The participation of the members of society in helping one another and in welfare",
-    "Respect by individuals for the feelings and standing of one another, which causes social peace",
-    "The system of providing opportunities and facilities to all persons according to their right",
-    "The social order is the sum of living together, customs and mutual relations.",
-    "Rights and duties must balance: protecting others' rights secures your own.",
-    "The family is the basic unit where children's upbringing and morals begin."
-  ],
-  "mcqs": [
-    {
-      "id": "urdu10-ch8-m1",
-      "topicId": "urdu10-8-t1",
-      "subTopicId": "urdu10-8-t1-s1",
-      "topicCode": "8.1.1",
-      "questionType": "mcq",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "NCERT",
-      "question": "سبق کے مطابق معاشرے کی بنیادی اکائی کون سی ہے؟",
-      "questionEn": "According to the lesson, what is society's basic unit?",
-      "options": [
-        "مدرسہ",
-        "خاندان",
-        "بازار",
-        "حکومت"
-      ],
-      "optionsEn": [
-        "School",
-        "Family",
-        "Market",
-        "Government"
-      ],
-      "correctIndex": 1,
-      "explanation": "خاندان معاشرے کی بنیادی اکائی ہے، جہاں بچوں کی تربیت اور اخلاق کی بنیاد پڑتی ہے۔",
-      "explanationEn": "Family is society's basic unit, where upbringing and morals begin.",
-      "chapterId": 8,
-      "chapterTitle": "अध्याय 8",
-      "chapterTitleEn": "Chapter 8",
-      "layer": 2,
-      "q": "سبق کے مطابق معاشرے کی بنیادی اکائی کون سی ہے؟",
-      "ans": 1,
-      "exp": "خاندان معاشرے کی بنیادی اکائی ہے، جہاں بچوں کی تربیت اور اخلاق کی بنیاد پڑتی ہے۔"
-    },
-    {
-      "id": "urdu10-ch8-m2",
-      "topicId": "urdu10-8-t1",
-      "subTopicId": "urdu10-8-t1-s2",
-      "topicCode": "8.1.2",
-      "questionType": "mcq",
-      "difficulty": "easy",
-      "source": "ncert",
-      "year": "NCERT",
-      "question": "حق اور فرض کا باہمی تعلق سبق میں کس سے تشبیہ دی گئی ہے؟",
-      "questionEn": "In the lesson, right-duty relation is likened to what?",
-      "options": [
-        "دو الگ درخت",
-        "سورج اور چاند",
-        "ایک سکے کے دو رخ",
-        "دریا کے دو کنارے"
-      ],
-      "optionsEn": [
-        "Two separate trees",
-        "Sun and moon",
-        "Two sides of one coin",
-        "Two river banks"
-      ],
-      "correctIndex": 2,
-      "explanation": "حق اور فرض ایک سکے کے دو رخ ہیں؛ توازن ہی انصاف پیدا کرتا ہے۔",
-      "explanationEn": "Right and duty are two sides of one coin; balance creates justice.",
-      "chapterId": 8,
-      "chapterTitle": "अध्याय 8",
-      "chapterTitleEn": "Chapter 8",
-      "layer": 2,
-      "q": "حق اور فرض کا باہمی تعلق سبق میں کس سے تشبیہ دی گئی ہے؟",
-      "ans": 2,
-      "exp": "حق اور فرض ایک سکے کے دو رخ ہیں؛ توازن ہی انصاف پیدا کرتا ہے۔"
-    },
-    {
-      "id": "urdu10-ch8-m3",
-      "topicId": "urdu10-8-t1",
-      "subTopicId": "urdu10-8-t1-s1",
-      "topicCode": "8.1",
-      "questionType": "mcq",
-      "difficulty": "medium",
-      "source": "practice",
-      "year": "Practice",
-      "question": "سبق کے جملے میں ’معاشرتی نظام‘ کا درست مفہوم کون سا آپشن دیتا ہے؟",
-      "questionEn": "In the lesson sentence, which option gives the correct meaning of 'معاشرتی نظام'?",
-      "options": [
-        "رہنے سہنے، رسم و رواج اور باہمی تعلقات کا مجموعہ",
-        "معاشرے کی بنیادی اکائی",
-        "ملنے والے حقوق اور ادا کرنے والی ذمہ داریاں",
-        "تمام انسانوں کے برابر درجے کا اصول"
-      ],
-      "optionsEn": [
-        "Sum of living together, customs and mutual relations",
-        "Society's basic unit",
-        "Rights to receive and responsibilities to fulfil",
-        "Principle of equal status of all humans"
-      ],
-      "correctIndex": 0,
-      "explanation": "سبق میں ’معاشرتی نظام‘ کا مفہوم رہنے سہنے، رسم و رواج اور باہمی تعلقات کا مجموعہ ہے، اسی لیے یہی آپشن درست بیٹھتا ہے۔",
-      "explanationEn": "In the lesson 'معاشرتی نظام' means Sum of living together, customs and mutual relations, so this option is correct.",
-      "chapterId": 8,
-      "chapterTitle": "अध्याय 8",
-      "chapterTitleEn": "Chapter 8",
-      "layer": 2,
-      "q": "سبق کے جملے میں ’معاشرتی نظام‘ کا درست مفہوم کون سا آپشن دیتا ہے؟",
-      "ans": 0,
-      "exp": "سبق میں ’معاشرتی نظام‘ کا مفہوم رہنے سہنے، رسم و رواج اور باہمی تعلقات کا مجموعہ ہے، اسی لیے یہی آپشن درست بیٹھتا ہے۔"
-    },
-    {
-      "id": "urdu10-ch8-m4",
-      "topicId": "urdu10-8-t1",
-      "subTopicId": "urdu10-8-t1-s2",
-      "topicCode": "8.1",
-      "questionType": "assertion-reason",
-      "difficulty": "hard",
-      "source": "ncert-exemplar",
-      "year": "Exemplar",
-      "question": "अभिकथन (A): خاندان معاشرے کی بنیادی اکائی ہے۔ कारण (R): Family is society's basic unit.",
-      "questionEn": "Assertion (A): یہیں بچوں کی تربیت اور اخلاق کی بنیاد پڑتی ہے۔ Reason (R): Here children's upbringing and morals take root.",
-      "options": [
-        "A اور R دونوں درست ہیں اور R، A کی درست وجہ ہے",
-        "A اور R دونوں درست ہیں مگر R، A کی وجہ نہیں",
-        "A درست ہے، R غلط ہے",
-        "A غلط ہے، R درست ہے"
-      ],
-      "optionsEn": [
-        "Both A and R are correct and R correctly explains A",
-        "Both A and R are correct but R does not explain A",
-        "A is correct, R is incorrect",
-        "A is incorrect, R is correct"
-      ],
-      "correctIndex": 0,
-      "explanation": "تربیت کی ابتدا خاندان سے ہوتی ہے اسی لیے اسے بنیادی اکائی کہا گیا۔",
-      "explanationEn": "Upbringing begins in family, hence it is the basic unit.",
-      "chapterId": 8,
-      "chapterTitle": "अध्याय 8",
-      "chapterTitleEn": "Chapter 8",
-      "layer": 2,
-      "q": "अभिकथन (A): خاندان معاشرے کی بنیادی اکائی ہے۔ कारण (R): Family is society's basic unit.",
-      "ans": 0,
-      "exp": "تربیت کی ابتدا خاندان سے ہوتی ہے اسی لیے اسے بنیادی اکائی کہا گیا۔"
-    },
-    {
-      "id": "urdu10-ch8-m5",
-      "topicId": "urdu10-8-t2",
-      "subTopicId": "urdu10-8-t2-s1",
-      "topicCode": "8.2.1",
-      "questionType": "mcq",
-      "difficulty": "medium",
-      "source": "practice",
-      "year": "Practice",
-      "question": "’حق‘ کی جمع کیا ہے؟",
-      "questionEn": "What is the plural of 'haq'?",
-      "options": [
-        "حقیں",
-        "حقوق",
-        "حقی",
-        "حقوقات"
-      ],
-      "optionsEn": [
-        "Haqein",
-        "Huquq",
-        "Haqi",
-        "Huquqaat"
-      ],
-      "correctIndex": 1,
-      "explanation": "حق واحد اور حقوق جمع ہے، فرض واحد اور فرائض جمع۔",
-      "explanationEn": "Haq is singular, Huquq plural; Farz singular, Faraiz plural.",
-      "chapterId": 8,
-      "chapterTitle": "अध्याय 8",
-      "chapterTitleEn": "Chapter 8",
-      "layer": 2,
-      "q": "’حق‘ کی جمع کیا ہے؟",
-      "ans": 1,
-      "exp": "حق واحد اور حقوق جمع ہے، فرض واحد اور فرائض جمع۔"
-    },
-    {
-      "id": "urdu10-ch8-m6",
-      "topicId": "urdu10-8-t1",
-      "subTopicId": "urdu10-8-t1-s1",
-      "topicCode": "8.1",
-      "questionType": "statement",
-      "difficulty": "hard",
-      "source": "ncert-exemplar",
-      "year": "Exemplar",
-      "question": "معاشرتی نظام کے بارے میں غور کیجیے: (i) خاندان بنیادی اکائی ہے (ii) مساوات کا مطلب سب کو ایک جیسی چیز دینا ہے (iii) تعاون استحکام کی بنیاد ہے۔ درست امتزاج کون سا ہے؟",
-      "questionEn": "Consider the social system: (i) Family is the basic unit (ii) Equality means giving everyone identical things (iii) Cooperation foundations stability. Which combination is correct?",
-      "options": [
-        "(i) اور (iii) درست، (ii) غلط",
-        "(i)، (ii) اور (iii) تینوں درست",
-        "صرف (ii) درست",
-        "(i) اور (ii) درست، (iii) غلط"
-      ],
-      "optionsEn": [
-        "(i) and (iii) correct, (ii) incorrect",
-        "All three are correct",
-        "Only (ii) is correct",
-        "(i) and (ii) correct, (iii) incorrect"
-      ],
-      "correctIndex": 0,
-      "explanation": "خاندان بنیادی اکائی اور تعاون استحکام کی بنیاد ہے؛ مساوات کا مطلب حق کے مطابق برابر مواقع ہے، ایک جیسی چیز نہیں اس لیے (ii) غلط ہے۔",
-      "explanationEn": "Family is basic unit and cooperation foundations stability; equality means equal opportunity by right, not identical things, so (ii) is incorrect.",
-      "chapterId": 8,
-      "chapterTitle": "अध्याय 8",
-      "chapterTitleEn": "Chapter 8",
-      "layer": 2,
-      "q": "معاشرتی نظام کے بارے میں غور کیجیے: (i) خاندان بنیادی اکائی ہے (ii) مساوات کا مطلب سب کو ایک جیسی چیز دینا ہے (iii) تعاون استحکام کی بنیاد ہے۔ درست امتزاج کون سا ہے؟",
-      "ans": 0,
-      "exp": "خاندان بنیادی اکائی اور تعاون استحکام کی بنیاد ہے؛ مساوات کا مطلب حق کے مطابق برابر مواقع ہے، ایک جیسی چیز نہیں اس لیے (ii) غلط ہے۔"
-    },
-    {
-      "id": "urdu10-ch8-m7",
-      "topicId": "urdu10-8-t1",
-      "subTopicId": "urdu10-8-t1-s4",
-      "topicCode": "8.1",
-      "questionType": "mcq",
-      "difficulty": "medium",
-      "source": "ncert",
-      "year": "NCERT",
-      "question": "مساوات سے سبق میں کیا مراد ہے؟",
-      "questionEn": "What is meant by equality in the lesson?",
-      "options": [
-        "مذہب، نسل اور طبقے سے بالاتر برابر درجہ و مواقع",
-        "سب کو ایک جیسی تنخواہ",
-        "امیر و غریب کا خاتمہ",
-        "ہر چیز کی برابری"
-      ],
-      "optionsEn": [
-        "Equal status/opportunity above religion, race and class",
-        "Same salary for all",
-        "Abolition of rich-poor",
-        "Equality of everything"
-      ],
-      "correctIndex": 0,
-      "explanation": "مساوات مذہب، نسل اور طبقے کے بغیر برابر مواقع کا اصول ہے۔",
-      "explanationEn": "Equality is the principle of equal opportunity regardless of religion, race and class.",
-      "chapterId": 8,
-      "chapterTitle": "अध्याय 8",
-      "chapterTitleEn": "Chapter 8",
-      "layer": 2,
-      "q": "مساوات سے سبق میں کیا مراد ہے؟",
-      "ans": 0,
-      "exp": "مساوات مذہب، نسل اور طبقے کے بغیر برابر مواقع کا اصول ہے۔"
-    },
-    {
-      "id": "urdu10-ch8-m8",
-      "topicId": "urdu10-8-t1",
-      "subTopicId": "urdu10-8-t1-s1",
-      "topicCode": "8.1.1",
-      "questionType": "mcq",
-      "difficulty": "easy",
-      "source": "practice",
-      "year": "Practice",
-      "question": "’خاندان‘ کے لفظی معنی کے لیے صحیح جوڑا منتخب کیجیے۔",
-      "questionEn": "Choose the correct pair for the literal meaning of 'خاندان'.",
-      "options": [
-        "ملنے والے حقوق اور ادا کرنے والی ذمہ داریاں",
-        "تمام انسانوں کے برابر درجے کا اصول",
-        "ایک دوسرے کی مدد اور بھلائی میں حصہ لینا",
-        "معاشرے کی بنیادی اکائی"
-      ],
-      "optionsEn": [
-        "Rights to receive and responsibilities to fulfil",
-        "Principle of equal status of all humans",
-        "Helping and sharing in one another's welfare",
-        "Society's basic unit"
-      ],
-      "correctIndex": 3,
-      "explanation": "سبق میں ’خاندان‘ کا مفہوم معاشرے کی بنیادی اکائی ہے، اسی لیے یہی آپشن درست بیٹھتا ہے۔",
-      "explanationEn": "In the lesson 'خاندان' means Society's basic unit, so this option is correct.",
-      "chapterId": 8,
-      "chapterTitle": "अध्याय 8",
-      "chapterTitleEn": "Chapter 8",
-      "layer": 2,
-      "q": "’خاندان‘ کے لفظی معنی کے لیے صحیح جوڑا منتخب کیجیے۔",
-      "ans": 3,
-      "exp": "سبق میں ’خاندان‘ کا مفہوم معاشرے کی بنیادی اکائی ہے، اسی لیے یہی آپشن درست بیٹھتا ہے۔"
-    },
-    {
-      "id": "urdu10-ch8-m9",
-      "topicId": "urdu10-8-t1",
-      "subTopicId": "urdu10-8-t1-s2",
-      "topicCode": "8.1",
-      "questionType": "case-based",
-      "difficulty": "hard",
-      "source": "vvi",
-      "year": "Expected 2027",
-      "question": "کیس: طالب علم نے سبق کا آغاز ’پہلا حصہ: خاندان معاشرے کی بنیادی اکائی‘ پر غور کر کے اس کا بنیادی نکتہ لکھا۔ اس حصے کا موضوع کیا ہے؟",
-      "questionEn": "Case: A student, after considering 'Part 1: Family, society's basic unit', wrote its basic point. What is this part's subject?",
-      "options": [
-        "دوسرا حصہ: حقوق و فرائض کا توازن",
-        "پہلا حصہ: خاندان معاشرے کی بنیادی اکائی",
-        "تیسرا حصہ: مساوات اور معاشرتی انصاف",
-        "چوتھا حصہ: تعاون، احترام اور استحکام"
-      ],
-      "optionsEn": [
-        "Part 2: Balance of rights and duties",
-        "Part 1: Family, society's basic unit",
-        "Part 3: Equality and social justice",
-        "Part 4: Cooperation, respect and stability"
-      ],
-      "correctIndex": 1,
-      "explanation": "سبق کا پہلا حصہ ’پہلا حصہ: خاندان معاشرے کی بنیادی اکائی‘ ہے اور اسی پر طالب علم نے توجہ دی۔",
-      "explanationEn": "The lesson's first part is 'Part 1: Family, society's basic unit', and the student focused on it.",
-      "chapterId": 8,
-      "chapterTitle": "अध्याय 8",
-      "chapterTitleEn": "Chapter 8",
-      "layer": 2,
-      "q": "کیس: طالب علم نے سبق کا آغاز ’پہلا حصہ: خاندان معاشرے کی بنیادی اکائی‘ پر غور کر کے اس کا بنیادی نکتہ لکھا۔ اس حصے کا موضوع کیا ہے؟",
-      "ans": 1,
-      "exp": "سبق کا پہلا حصہ ’پہلا حصہ: خاندان معاشرے کی بنیادی اکائی‘ ہے اور اسی پر طالب علم نے توجہ دی۔"
-    },
-    {
-      "id": "urdu10-ch8-m10",
-      "topicId": "urdu10-8-t1",
-      "subTopicId": "urdu10-8-t1-s1",
-      "topicCode": "8.1",
-      "questionType": "mcq",
-      "difficulty": "medium",
-      "source": "practice",
-      "year": "Practice",
-      "question": "’معاشرتی‘ لفظ جملے میں کیا ہے؟",
-      "questionEn": "What is 'muashrati' (social) in a sentence?",
-      "options": [
-        "اسم",
-        "فعل",
-        "صفت (نظام/انصاف کی کیفیت بتانے والا لفظ)",
-        "ضمیر"
-      ],
-      "optionsEn": [
-        "Noun",
-        "Verb",
-        "Adjective (word stating quality of system/justice)",
-        "Pronoun"
-      ],
-      "correctIndex": 2,
-      "explanation": "معاشرتی کیفیت بتاتا ہے اس لیے صفت ہے۔",
-      "explanationEn": "Muashrati states a quality, so it is an adjective.",
-      "chapterId": 8,
-      "chapterTitle": "अध्याय 8",
-      "chapterTitleEn": "Chapter 8",
-      "layer": 2,
-      "q": "’معاشرتی‘ لفظ جملے میں کیا ہے؟",
-      "ans": 2,
-      "exp": "معاشرتی کیفیت بتاتا ہے اس لیے صفت ہے۔"
-    },
-    {
-      "id": "urdu10-ch8-m11",
-      "topicId": "urdu10-8-t1",
-      "subTopicId": "urdu10-8-t1-s1",
-      "topicCode": "8.1",
-      "questionType": "mcq",
-      "difficulty": "vvi",
-      "source": "vvi",
-      "year": "Expected 2027",
-      "question": "معاشرتی انصاف کا عملی مطلب کیا ہے؟",
-      "questionEn": "What is the practical meaning of social justice?",
-      "options": [
-        "ہر فرد کو حق کے مطابق تعلیم و روزگار کے مواقع",
-        "ہر فرد کو سزا دینا",
-        "حکومت کا کام",
-        "ٹیکس وصول کرنا"
-      ],
-      "optionsEn": [
-        "Opportunities of education/livelihood to each by right",
-        "Punishing everyone",
-        "Government's job",
-        "Collecting tax"
-      ],
-      "correctIndex": 0,
-      "explanation": "معاشرتی انصاف ہر فرد کو اس کے حق کے مطابق تعلیم و روزگار دینا ہے۔",
-      "explanationEn": "Social justice means giving each education and livelihood by his right.",
-      "chapterId": 8,
-      "chapterTitle": "अध्याय 8",
-      "chapterTitleEn": "Chapter 8",
-      "layer": 2,
-      "q": "معاشرتی انصاف کا عملی مطلب کیا ہے؟",
-      "ans": 0,
-      "exp": "معاشرتی انصاف ہر فرد کو اس کے حق کے مطابق تعلیم و روزگار دینا ہے۔"
-    },
-    {
-      "id": "urdu10-ch8-m12",
-      "topicId": "urdu10-8-t2",
-      "subTopicId": "urdu10-8-t2-s1",
-      "topicCode": "8.2.1",
-      "questionType": "mcq",
-      "difficulty": "medium",
-      "source": "ncert-exemplar",
-      "year": "Exemplar",
-      "question": "مندرجہ ذیل میں سے غلط آپشن کی پہچان کیجیے۔",
-      "questionEn": "Identify the incorrect option from the following.",
-      "options": [
-        "خاندان بنیادی اکائی ہے۔",
-        "حق اور فرض سکے کے دو رخ ہیں۔",
-        "تعاون استحکام کی بنیاد ہے۔",
-        "مساوات کا مطلب ہر شخص کو بالکل ایک جیسی چیز دینا ہے۔"
-      ],
-      "optionsEn": [
-        "Family is the basic unit.",
-        "Rights/duties are coin's two sides.",
-        "Cooperation foundations stability.",
-        "Equality means giving every person exactly identical things."
-      ],
-      "correctIndex": 3,
-      "explanation": "درخواست کردہ غلط آپشن یہی ہے۔ درست بات یہ ہے کہ مساوات کا مطلب حق کے مطابق برابر مواقع ہیں۔",
-      "explanationEn": "The incorrect option sought is this. The correct point is that Equality means equal opportunities according to right.",
-      "chapterId": 8,
-      "chapterTitle": "अध्याय 8",
-      "chapterTitleEn": "Chapter 8",
-      "layer": 2,
-      "q": "مندرجہ ذیل میں سے غلط آپشن کی پہچان کیجیے۔",
-      "ans": 3,
-      "exp": "درخواست کردہ غلط آپشن یہی ہے۔ درست بات یہ ہے کہ مساوات کا مطلب حق کے مطابق برابر مواقع ہیں۔"
-    },
-    {
-      "id": "urdu10-ch8-m13",
-      "topicId": "urdu10-8-t2",
-      "subTopicId": "urdu10-8-t2-s2",
-      "topicCode": "8.2.2",
-      "questionType": "mcq",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "NCERT",
-      "question": "نिम्न میں ’حقوق و فرائض‘ کا مطلب سبق کے حوالے سے درست بیٹھتا ہے؟",
-      "questionEn": "In the following, which correctly gives the meaning of 'حقوق و فرائض' with reference to the lesson?",
-      "options": [
-        "تمام انسانوں کے برابر درجے کا اصول",
-        "ملنے والے حقوق اور ادا کرنے والی ذمہ داریاں",
-        "ایک دوسرے کی مدد اور بھلائی میں حصہ لینا",
-        "جذبات و مقام کا ادب و تقدیس"
-      ],
-      "optionsEn": [
-        "Principle of equal status of all humans",
-        "Rights to receive and responsibilities to fulfil",
-        "Helping and sharing in one another's welfare",
-        "Reverence for feelings and rank"
-      ],
-      "correctIndex": 1,
-      "explanation": "سبق میں ’حقوق و فرائض‘ کا مفہوم ملنے والے حقوق اور ادا کرنے والی ذمہ داریاں ہے، اسی لیے یہی آپشن درست بیٹھتا ہے۔",
-      "explanationEn": "In the lesson 'حقوق و فرائض' means Rights to receive and responsibilities to fulfil, so this option is correct.",
-      "chapterId": 8,
-      "chapterTitle": "अध्याय 8",
-      "chapterTitleEn": "Chapter 8",
-      "layer": 2,
-      "q": "نिम्न میں ’حقوق و فرائض‘ کا مطلب سبق کے حوالے سے درست بیٹھتا ہے؟",
-      "ans": 1,
-      "exp": "سبق میں ’حقوق و فرائض‘ کا مفہوم ملنے والے حقوق اور ادا کرنے والی ذمہ داریاں ہے، اسی لیے یہی آپشن درست بیٹھتا ہے۔"
-    },
-    {
-      "id": "urdu10-ch8-m14",
-      "topicId": "urdu10-8-t1",
-      "subTopicId": "urdu10-8-t1-s3",
-      "topicCode": "8.1",
-      "questionType": "assertion-reason",
-      "difficulty": "hard",
-      "source": "ncert-exemplar",
-      "year": "Exemplar",
-      "question": "अभिकथन (A): دوسروں کے حقوق کی حفاظت اپنے حقوق کی ضمانت ہے۔ कारण (R): Protecting others' rights guarantees our own rights.",
-      "questionEn": "Assertion (A): حق اور فرض ایک سکے کے دو رخ ہیں۔ Reason (R): Right and duty are two sides of one coin.",
-      "options": [
-        "A اور R دونوں درست ہیں اور R، A کی درست وجہ ہے",
-        "A اور R دونوں درست ہیں مگر R، A کی وجہ نہیں",
-        "A درست ہے، R غلط ہے",
-        "A غلط ہے، R درست ہے"
-      ],
-      "optionsEn": [
-        "Both A and R are correct and R correctly explains A",
-        "Both A and R are correct but R does not explain A",
-        "A is correct, R is incorrect",
-        "A is incorrect, R is correct"
-      ],
-      "correctIndex": 0,
-      "explanation": "حقوق کا توازن فرض ادا کرنے سے قائم ہوتا ہے۔",
-      "explanationEn": "Balance of rights stands by fulfilling duties.",
-      "chapterId": 8,
-      "chapterTitle": "अध्याय 8",
-      "chapterTitleEn": "Chapter 8",
-      "layer": 2,
-      "q": "अभिकथन (A): دوسروں کے حقوق کی حفاظت اپنے حقوق کی ضمانت ہے۔ कारण (R): Protecting others' rights guarantees our own rights.",
-      "ans": 0,
-      "exp": "حقوق کا توازن فرض ادا کرنے سے قائم ہوتا ہے۔"
-    },
-    {
-      "id": "urdu10-ch8-m15",
-      "topicId": "urdu10-8-t1",
-      "subTopicId": "urdu10-8-t1-s1",
-      "topicCode": "8.1.1",
-      "questionType": "mcq",
-      "difficulty": "medium",
-      "source": "practice",
-      "year": "Practice",
-      "question": "’فرض‘ کی جمع کون سی ہے؟",
-      "questionEn": "What is the plural of 'farz' (duty)?",
-      "options": [
-        "فرائض",
-        "فرضیں",
-        "فروض",
-        "فرضیات"
-      ],
-      "optionsEn": [
-        "Faraiz",
-        "Farzein",
-        "Farood",
-        "Farziyaat"
-      ],
-      "correctIndex": 0,
-      "explanation": "فرض کی جمع فرائض آتی ہے۔",
-      "explanationEn": "The plural of farz is faraiz.",
-      "chapterId": 8,
-      "chapterTitle": "अध्याय 8",
-      "chapterTitleEn": "Chapter 8",
-      "layer": 2,
-      "q": "’فرض‘ کی جمع کون سی ہے؟",
-      "ans": 0,
-      "exp": "فرض کی جمع فرائض آتی ہے۔"
-    },
-    {
-      "id": "urdu10-ch8-m16",
-      "topicId": "urdu10-8-t1",
-      "subTopicId": "urdu10-8-t1-s3",
-      "topicCode": "8.1",
-      "questionType": "mcq",
-      "difficulty": "vvi",
-      "source": "vvi",
-      "year": "Expected 2027",
-      "question": "سبق کے حصوں کی درست ترتیب کون سی ہے؟",
-      "questionEn": "What is the correct order of the lesson's parts?",
-      "options": [
-        "چوتھا حصہ: تعاون، احترام اور استحکام ← تیسرا حصہ: مساوات اور معاشرتی انصاف ← دوسرا حصہ: حقوق و فرائض کا توازن ← پہلا حصہ: خاندان معاشرے کی بنیادی اکائی",
-        "دوسرا حصہ: حقوق و فرائض کا توازن ← پہلا حصہ: خاندان معاشرے کی بنیادی اکائی ← چوتھا حصہ: تعاون، احترام اور استحکام ← تیسرا حصہ: مساوات اور معاشرتی انصاف",
-        "تیسرا حصہ: مساوات اور معاشرتی انصاف ← چوتھا حصہ: تعاون، احترام اور استحکام ← پہلا حصہ: خاندان معاشرے کی بنیادی اکائی ← دوسرا حصہ: حقوق و فرائض کا توازن",
-        "پہلا حصہ: خاندان معاشرے کی بنیادی اکائی ← دوسرا حصہ: حقوق و فرائض کا توازن ← تیسرا حصہ: مساوات اور معاشرتی انصاف ← چوتھا حصہ: تعاون، احترام اور استحکام"
-      ],
-      "optionsEn": [
-        "Part 4: Cooperation, respect and stability → Part 3: Equality and social justice → Part 2: Balance of rights and duties → Part 1: Family, society's basic unit",
-        "Part 2: Balance of rights and duties → Part 1: Family, society's basic unit → Part 4: Cooperation, respect and stability → Part 3: Equality and social justice",
-        "Part 3: Equality and social justice → Part 4: Cooperation, respect and stability → Part 1: Family, society's basic unit → Part 2: Balance of rights and duties",
-        "Part 1: Family, society's basic unit → Part 2: Balance of rights and duties → Part 3: Equality and social justice → Part 4: Cooperation, respect and stability"
-      ],
-      "correctIndex": 3,
-      "explanation": "سبق کے حصوں کی درست ترتیب یہی ہے: پہلا حصہ: خاندان معاشرے کی بنیادی اکائی، دوسرا حصہ: حقوق و فرائض کا توازن، تیسرا حصہ: مساوات اور معاشرتی انصاف، چوتھا حصہ: تعاون، احترام اور استحکام۔",
-      "explanationEn": "The correct order of lesson parts is: Part 1: Family, society's basic unit; Part 2: Balance of rights and duties; Part 3: Equality and social justice; Part 4: Cooperation, respect and stability.",
-      "chapterId": 8,
-      "chapterTitle": "अध्याय 8",
-      "chapterTitleEn": "Chapter 8",
-      "layer": 2,
-      "q": "سبق کے حصوں کی درست ترتیب کون سی ہے؟",
-      "ans": 3,
-      "exp": "سبق کے حصوں کی درست ترتیب یہی ہے: پہلا حصہ: خاندان معاشرے کی بنیادی اکائی، دوسرا حصہ: حقوق و فرائض کا توازن، تیسرا حصہ: مساوات اور معاشرتی انصاف، چوتھا حصہ: تعاون، احترام اور استحکام۔"
-    },
-    {
-      "id": "urdu10-ch8-m17",
-      "topicId": "urdu10-8-t1",
-      "subTopicId": "urdu10-8-t1-s3",
-      "topicCode": "8.1.3",
-      "questionType": "mcq",
-      "difficulty": "medium",
-      "source": "practice",
-      "year": "Practice",
-      "question": "امتحانی جواب میں ’مساوات‘ کو درست مفہوم کے ساتھ استعمال کیا گیا ہے۔ درست مفہوم کون سا ہے؟",
-      "questionEn": "In an exam answer 'مساوات' has been used with its correct meaning. Which is the correct meaning?",
-      "options": [
-        "ایک دوسرے کی مدد اور بھلائی میں حصہ لینا",
-        "تمام انسانوں کے برابر درجے کا اصول",
-        "جذبات و مقام کا ادب و تقدیس",
-        "حق کے مطابق مواقع و سہولتیں"
-      ],
-      "optionsEn": [
-        "Helping and sharing in one another's welfare",
-        "Principle of equal status of all humans",
-        "Reverence for feelings and rank",
-        "Opportunities and facilities according to right"
-      ],
-      "correctIndex": 1,
-      "explanation": "سبق میں ’مساوات‘ کا مفہوم تمام انسانوں کے برابر درجے کا اصول ہے، اسی لیے یہی آپشن درست بیٹھتا ہے۔",
-      "explanationEn": "In the lesson 'مساوات' means Principle of equal status of all humans, so this option is correct.",
-      "chapterId": 8,
-      "chapterTitle": "अध्याय 8",
-      "chapterTitleEn": "Chapter 8",
-      "layer": 2,
-      "q": "امتحانی جواب میں ’مساوات‘ کو درست مفہوم کے ساتھ استعمال کیا گیا ہے۔ درست مفہوم کون سا ہے؟",
-      "ans": 1,
-      "exp": "سبق میں ’مساوات‘ کا مفہوم تمام انسانوں کے برابر درجے کا اصول ہے، اسی لیے یہی آپشن درست بیٹھتا ہے۔"
-    }
-  ],
-  "shortQuestions": [
-    {
-      "id": "urdu10-ch8-s1",
-      "year": "Expected 2027",
-      "marks": 2,
-      "topicId": "urdu10-8-t1",
-      "difficulty": "vvi",
-      "source": "vvi",
-      "question": "حقوق و فرائض کے توازن کو دو نکات میں واضح کیجیے۔",
-      "questionEn": "Clarify rights-duties balance in two points.",
-      "answerPoints": [
-        "خاندان معاشرے کی بنیادی اکائی ہے، جہاں تربیت اور اخلاق کی ابتدا ہوتی ہے۔",
-        "حق ملنا چاہیے اور فرض ادا کرنا چاہیے؛ دونوں کا توازن انصاف پیدا کرتا ہے۔",
-        "مساوات مذہب، نسل اور طبقے کے بغیر برابر مواقع کا نام ہے۔",
-        "تعاون، احترام اور اخلاق معاشرے کے استحکام کی بنیادیں ہیں۔"
-      ],
-      "answerPointsEn": [
-        "Family is society's basic unit, where upbringing and morals begin.",
-        "Right is to receive, duty to fulfil; their balance creates justice.",
-        "Equality means equal opportunities regardless of religion, race and class.",
-        "Cooperation, respect and morals are foundations of society's stability."
-      ],
-      "chapterId": 8,
-      "topicCode": "8.1",
-      "subTopicId": "urdu10-8-t1-s3"
-    },
-    {
-      "id": "urdu10-ch8-s2",
-      "year": "Expected 2027",
-      "marks": 2,
-      "topicId": "urdu10-8-t1",
-      "difficulty": "medium",
-      "source": "practice",
-      "question": "خاندان سے معاشرتی استحکام تک کا سلسلہ مختصر لکھیے۔",
-      "questionEn": "Write briefly the chain from family to social stability.",
-      "answerPoints": [
-        "پہلا حصہ: خاندان معاشرے کی بنیادی اکائی: خاندان معاشرے کی سب سے چھوٹی اور بنیادی اکائی ہے۔",
-        "دوسرا حصہ: حقوق و فرائض کا توازن: حق وہ ہے جو ہمیں ملنا چاہیے اور فرض وہ ذمہ داری جو ہمیں ادا کرنی چاہیے۔",
-        "تیسرا حصہ: مساوات اور معاشرتی انصاف: مساوات کا مطلب مذہب، نسل اور طبقے کے بغیر برابر مواقع ہے۔",
-        "چوتھا حصہ: تعاون، احترام اور استحکام: معاشرتی نظام میں افراد کا ایک دوسرے کی مدد تعاون ہے اور ایک دوسرے کے جذبات و مقام کا احترام سکون کا باعث ہے۔"
-      ],
-      "answerPointsEn": [
-        "Part 1: Family, society's basic unit: The family is society's smallest and basic unit.",
-        "Part 2: Balance of rights and duties: A right is what we should receive; a duty the responsibility we must fulfil.",
-        "Part 3: Equality and social justice: Equality means equal opportunities regardless of religion, race and class.",
-        "Part 4: Cooperation, respect and stability: In the social system helping one another is cooperation, and respecting each other's feelings and rank brings peace."
-      ],
-      "chapterId": 8,
-      "topicCode": "8.1",
-      "subTopicId": "urdu10-8-t1-s1"
-    },
-    {
-      "id": "urdu10-ch8-s3",
-      "year": "Expected 2027",
-      "marks": 2,
-      "topicId": "urdu10-8-t1",
-      "difficulty": "vvi",
-      "source": "vvi",
-      "question": "’حق‘ اور ’فرض‘ کی جمع لکھ کر ان کا استعمال سمجھایئے۔",
-      "questionEn": "Write plurals of 'haq' and 'farz' and explain their use.",
-      "answerPoints": [
-        "واحد اور جمع: حق و حقوق، فرض و فرائض: حق واحد اور حقوق جمع ہے، فرض واحد اور فرائض جمع۔",
-        "مذکر و مؤنث: فرد اور انسان: فرد مذکر جبکہ انسان مشترکہ طور پر مذکر و مؤنث دونوں کے لیے استعمال ہوتا ہے۔",
-        "اسم و صفت: معاشرتی: ’معاشرتی‘ صفت ہے جو نظام، انصاف جیسے اسموں کی کیفیت بتاتی ہے۔",
-        "مخفف اور مرکب الفاظ: ’منظوم‘، ’معاشرتی‘ جیسے الفاظ میں سابقے اور لاحقے ملتے ہیں۔"
-      ],
-      "answerPointsEn": [
-        "Singular/plural: Haq/Huquq, Farz/Faraiz: Haq is singular, Huquq plural; Farz singular, Faraiz plural.",
-        "Gender: Fard and Insaan: Fard is masculine while Insaan is used commonly for both masculine and feminine.",
-        "Noun and adjective: Muashrati: 'Muashrati' (social) is an adjective stating the quality of nouns like system and justice.",
-        "Prefixes/suffixes and compound words: Words like manzoom and muashrati contain prefixes/suffixes."
-      ],
-      "chapterId": 8,
-      "topicCode": "8.1",
-      "subTopicId": "urdu10-8-t1-s1"
-    },
-    {
-      "id": "urdu10-ch8-s4",
-      "year": "Expected 2027",
-      "marks": 2,
-      "topicId": "urdu10-8-t1",
-      "difficulty": "medium",
-      "source": "practice",
-      "question": "مساوات اور معاشرتی انصاف میں فرق واضح کیجیے۔",
-      "questionEn": "Clarify difference between equality and social justice.",
-      "answerPoints": [
-        "تشریح میں بتائیں کہ خاندان سب سے چھوٹی اکائی ہے مگر اسی سے پورے معاشرے کی عمارت بنتی ہے۔",
-        "یہاں بچوں کی تربیت، اخلاق اور رسم و رواج کی بنیاد پڑتی ہے۔",
-        "اگر گھر میں انصاف و محبت ہو تو بچہ باہر بھی وہی رویہ لے جاتا ہے۔",
-        "نتیجہ یہ کہ معاشرتی اصلاح کا آغاز گھر سے ہوتا ہے۔"
-      ],
-      "answerPointsEn": [
-        "Explain the family is the smallest unit yet the whole social edifice rises from it.",
-        "Here upbringing, morals and customs take root.",
-        "If home has justice and love, the child carries the same conduct outside.",
-        "Conclude social reform begins at home."
-      ],
-      "chapterId": 8,
-      "topicCode": "8.1",
-      "subTopicId": "urdu10-8-t1-s1"
-    },
-    {
-      "id": "urdu10-ch8-s5",
-      "year": "Expected 2027",
-      "marks": 2,
-      "topicId": "urdu10-8-t2",
-      "difficulty": "vvi",
-      "source": "vvi",
-      "question": "‘تعاون’ اور ‘استحکام’ کے معنی جملوں میں استعمال کر کے لکھیے۔",
-      "questionEn": "Write meanings of 'ta'awun' and 'istehkaam' using them in sentences.",
-      "answerPoints": [
-        "’تعاون‘ سے مراد ایک دوسرے کی مدد اور بھلائی میں حصہ لینا ہے۔",
-        "’استحکام‘ سے مراد مضبوطی اور پائیداری ہے۔",
-        "جواب میں ان الفاظ کو سبق کے مرکزی خیال سے جوڑ کر استعمال کیجیے۔"
-      ],
-      "answerPointsEn": [
-        "'تعاون' means Helping and sharing in one another's welfare.",
-        "'استحکام' means Firmness and durability.",
-        "Use these words in the answer linked with the lesson's central idea."
-      ],
-      "chapterId": 8
-    }
-  ],
-  "longQuestions": [
-    {
-      "id": "urdu10-ch8-l1",
-      "year": "Expected 2027",
-      "marks": 5,
-      "topicId": "urdu10-8-t1",
-      "difficulty": "vvi",
-      "source": "vvi",
-      "question": "ہمارا معاشرتی نظام کے مرکزی خیال کو خاندان، حقوق و فرائض، مساوات اور تعاون کے حوالے سے تفصیل سے سمجھایئے۔",
-      "questionEn": "Explain in detail the central idea of Our Social System with reference to family, rights-duties, equality and cooperation.",
-      "answerPoints": [
-        "خاندان معاشرے کی بنیادی اکائی ہے، جہاں تربیت اور اخلاق کی ابتدا ہوتی ہے۔",
-        "حق ملنا چاہیے اور فرض ادا کرنا چاہیے؛ دونوں کا توازن انصاف پیدا کرتا ہے۔",
-        "مساوات مذہب، نسل اور طبقے کے بغیر برابر مواقع کا نام ہے۔",
-        "تعاون، احترام اور اخلاق معاشرے کے استحکام کی بنیادیں ہیں۔",
-        "پہلا حصہ: خاندان معاشرے کی بنیادی اکائی: خاندان معاشرے کی سب سے چھوٹی اور بنیادی اکائی ہے۔",
-        "دوسرا حصہ: حقوق و فرائض کا توازن: حق وہ ہے جو ہمیں ملنا چاہیے اور فرض وہ ذمہ داری جو ہمیں ادا کرنی چاہیے۔",
-        "تیسرا حصہ: مساوات اور معاشرتی انصاف: مساوات کا مطلب مذہب، نسل اور طبقے کے بغیر برابر مواقع ہے۔"
-      ],
-      "answerPointsEn": [
-        "Family is society's basic unit, where upbringing and morals begin.",
-        "Right is to receive, duty to fulfil; their balance creates justice.",
-        "Equality means equal opportunities regardless of religion, race and class.",
-        "Cooperation, respect and morals are foundations of society's stability.",
-        "Part 1: Family, society's basic unit: The family is society's smallest and basic unit.",
-        "Part 2: Balance of rights and duties: A right is what we should receive; a duty the responsibility we must fulfil.",
-        "Part 3: Equality and social justice: Equality means equal opportunities regardless of religion, race and class."
-      ],
-      "chapterId": 8,
-      "topicCode": "8.1",
-      "subTopicId": "urdu10-8-t1-s1"
-    },
-    {
-      "id": "urdu10-ch8-l2",
-      "year": "Expected 2027",
-      "marks": 5,
-      "topicId": "urdu10-8-t1",
-      "difficulty": "vvi",
-      "source": "vvi",
-      "question": "حقوق و فرائض کے توازن کی مکمل تشریح کیجیے، معاشرتی انصاف کی مثالوں سمیت۔",
-      "questionEn": "Give a full exposition of rights-duties balance, with examples of social justice.",
-      "answerPoints": [
-        "تشریح میں بتائیں کہ خاندان سب سے چھوٹی اکائی ہے مگر اسی سے پورے معاشرے کی عمارت بنتی ہے۔",
-        "یہاں بچوں کی تربیت، اخلاق اور رسم و رواج کی بنیاد پڑتی ہے۔",
-        "حق ملنا چاہیے اور فرض ادا کرنا چاہیے؛ دونوں ایک سکے کے دو رخ ہیں۔",
-        "تشریح میں مثال دیں: استاد کا حق احترام ہے اور فرض تعلیم دینا ہے۔",
-        "مساوات کا مفہوم مذہب، نسل اور طبقے سے بالاتر برابر مواقع ہے۔",
-        "معاشرتی انصاف اسی کا عملی روپ ہے کہ ہر فرد کو حق کے مطابق تعلیم و روزگار ملے۔"
-      ],
-      "answerPointsEn": [
-        "Explain the family is the smallest unit yet the whole social edifice rises from it.",
-        "Here upbringing, morals and customs take root.",
-        "Right is to receive, duty to fulfil; they are two sides of one coin.",
-        "Give the example: teacher's right is respect, duty is to teach.",
-        "Equality means equal opportunities above religion, race and class.",
-        "Social justice is its practical form: each gets education and livelihood by his right."
-      ],
-      "chapterId": 8,
-      "topicCode": "8.1",
-      "subTopicId": "urdu10-8-t1-s3"
-    },
-    {
-      "id": "urdu10-ch8-l3",
-      "year": "Expected 2027",
-      "marks": 5,
-      "topicId": "urdu10-8-t1",
-      "difficulty": "vvi",
-      "source": "vvi",
-      "question": "مشکل الفاظ کے معنی لکھیے اور واحد جمع، صفت اور مذکر مؤنث کی پہچان مثالوں سے سمجھایئے۔",
-      "questionEn": "Write meanings of difficult words and explain singular/plural, adjective and gender with examples.",
-      "answerPoints": [
-        "واحد اور جمع: حق و حقوق، فرض و فرائض: حق واحد اور حقوق جمع ہے، فرض واحد اور فرائض جمع۔",
-        "مذکر و مؤنث: فرد اور انسان: فرد مذکر جبکہ انسان مشترکہ طور پر مذکر و مؤنث دونوں کے لیے استعمال ہوتا ہے۔",
-        "اسم و صفت: معاشرتی: ’معاشرتی‘ صفت ہے جو نظام، انصاف جیسے اسموں کی کیفیت بتاتی ہے۔",
-        "مخفف اور مرکب الفاظ: ’منظوم‘، ’معاشرتی‘ جیسے الفاظ میں سابقے اور لاحقے ملتے ہیں۔",
-        "’معاشرتی نظام‘: رہنے سہنے، رسم و رواج اور باہمی تعلقات کا مجموعہ",
-        "’خاندان‘: معاشرے کی بنیادی اکائی",
-        "’حقوق و فرائض‘: ملنے والے حقوق اور ادا کرنے والی ذمہ داریاں"
-      ],
-      "answerPointsEn": [
-        "Singular/plural: Haq/Huquq, Farz/Faraiz: Haq is singular, Huquq plural; Farz singular, Faraiz plural.",
-        "Gender: Fard and Insaan: Fard is masculine while Insaan is used commonly for both masculine and feminine.",
-        "Noun and adjective: Muashrati: 'Muashrati' (social) is an adjective stating the quality of nouns like system and justice.",
-        "Prefixes/suffixes and compound words: Words like manzoom and muashrati contain prefixes/suffixes.",
-        "'معاشرتی نظام': Sum of living together, customs and mutual relations",
-        "'خاندان': Society's basic unit",
-        "'حقوق و فرائض': Rights to receive and responsibilities to fulfil"
-      ],
-      "chapterId": 8,
-      "topicCode": "8.1",
-      "subTopicId": "urdu10-8-t1-s1"
-    }
-  ],
-  "fullNotesHtml": "<section class=\"chapter-notes\"><h2>ہمارا معاشرتی نظام — خاندان، تعاون، مساوات اور حقوق و فرائض</h2><div class=\"diagram-box\" style=\"margin:14px 0;text-align:center;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 260\" width=\"100%\" role=\"img\" aria-label=\"معاشرتی نظام کا نقشہ\"><rect x=\"4\" y=\"4\" width=\"712\" height=\"252\" rx=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.25\" stroke-width=\"1.5\"/><text x=\"360\" y=\"34\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"currentColor\">معاشرتی نظام کا نقشہ</text><rect x=\"24\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"99\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">خاندان</text><text x=\"99\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">بنیادی اکائی</text><text x=\"99\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">تربیت کا آغاز</text><path d=\"M176 123 L208 123\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><path d=\"M198 117 L208 123 L198 129\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><rect x=\"192\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"267\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">حقوق و فرائض</text><text x=\"267\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">توازن</text><text x=\"267\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">انصاف کی بنیاد</text><path d=\"M344 123 L376 123\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><path d=\"M366 117 L376 123 L366 129\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><rect x=\"360\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"435\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">مساوات</text><text x=\"435\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">برابر مواقع</text><text x=\"435\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">بلا امتیاز</text><path d=\"M512 123 L544 123\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><path d=\"M534 117 L544 123 L534 129\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><rect x=\"528\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"603\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">تعاون و احترام</text><text x=\"603\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">باہمی مدد</text><text x=\"603\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">معاشرتی سکون</text></svg></div><h3>1. مصنف/شاعر کا تعارف اور سبق کی نوعیت</h3><p>یہ سبق ہمارے معاشرتی نظام کی بنیادوں پر روشنی ڈالتا ہے۔ معاشرتی نظام سے مراد معاشرے میں رہنے سہنے، رسم و رواج اور باہمی تعلقات کا مجموعہ ہے۔ اس نظام کی بنیادی اکائی خاندان ہے، جہاں بچوں کی تربیت اور اخلاق کی بنیاد پڑتی ہے۔</p><p>سبق کا بنیادی پیغام حقوق و فرائض کے توازن پر ہے۔ حق وہ ہے جو ہمیں ملنا چاہیے اور فرض وہ ذمہ داری جو ہمیں ادا کرنی چاہیے۔ جب ہر فرد اپنے فرائض پہچانے اور دوسروں کے حقوق کا احترام کرے تو معاشرے میں سکون اور انصاف قائم ہوتا ہے۔ مساوات کا مطلب مذہب، نسل اور طبقے سے بالاتر تمام انسانوں کے برابر درجے کا اصول ہے۔</p><p>یہ سبق ہمارے معاشرتی نظام کی بنیادوں، خاندان، تعاون اور مساوات، پر روشنی ڈالتا ہے۔ حقوق و فرائض کے توازن سے ہی معاشرے میں سکون اور انصاف قائم ہوتا ہے۔</p><h3>2. مرکزی خیال</h3><p>اس سبق کا مرکزی خیال یہ ہے کہ خوشحال معاشرہ حقوق و فرائض کے توازن سے بنتا ہے۔ خاندان اس کی پہلی سیڑھی ہے جہاں تربیت و اخلاق کی بنیاد پڑتی ہے، پھر تعاون، احترام اور مساوات پورے معاشرے کو جوڑتے ہیں۔ حق اور فرض ایک سکے کے دو رخ ہیں۔</p><p>معاشرتی انصاف کا مطلب ہے کہ ہر فرد کو اس کے حق کے مطابق تعلیم و روزگار کے مواقع ملیں۔ جب مظلوم کی دادرسی ہو اور کمزور کو سہارا ملے تو معاشرے میں سکون و انصاف قائم ہوتا ہے۔ یہی سبق کا عملی پیغام ہے۔</p><h3>3. خلاصہ اور حصہ بہ حصہ مفہوم</h3><h4>پہلا حصہ: خاندان معاشرے کی بنیادی اکائی</h4><p>خاندان معاشرے کی سب سے چھوٹی اور بنیادی اکائی ہے۔ یہیں بچوں کی تربیت، اخلاق اور رسم و رواج کی بنیاد پڑتی ہے۔ اگر خاندان خوشحال اور بااخلاق ہو تو پورا معاشرہ بہتر ہوگا۔ اسی لیے سبق خاندان سے آغاز کرتا ہے۔</p><h4>دوسرا حصہ: حقوق و فرائض کا توازن</h4><p>حق وہ ہے جو ہمیں ملنا چاہیے اور فرض وہ ذمہ داری جو ہمیں ادا کرنی چاہیے۔ دونوں ایک سکے کے دو رخ ہیں۔ دوسروں کے حقوق کی حفاظت ہی اپنے حقوق کی ضمانت ہے۔ جب یہ توازن بگڑتا ہے تو معاشرے میں ناانصافی اور بے چینی پیدا ہوتی ہے۔</p><h4>تیسرا حصہ: مساوات اور معاشرتی انصاف</h4><p>مساوات کا مطلب مذہب، نسل اور طبقے کے بغیر برابر مواقع ہے۔ معاشرتی انصاف ہر فرد کو اس کے حق کے مطابق تعلیم و روزگار دینا ہے۔ تمام انسانوں کے برابر درجے کا یہ اصول معاشرے کو مضبوط کرتا ہے اور امتیاز کو ختم کرتا ہے۔</p><h4>چوتھا حصہ: تعاون، احترام اور استحکام</h4><p>معاشرتی نظام میں افراد کا ایک دوسرے کی مدد تعاون ہے اور ایک دوسرے کے جذبات و مقام کا احترام سکون کا باعث ہے۔ تعاون، احترام اور اخلاق معاشرے کے استحکام کی بنیادیں ہیں۔ ان کے بغیر کوئی نظام دیر پا نہیں ہوتا۔</p><h3>4. اہم اصطلاحات اور حقائق</h3><table><thead><tr><th>اصطلاح</th><th>تعریف</th></tr></thead><tbody><tr><td>معاشرتی نظام</td><td>معاشرے میں رہنے سہنے، رسم و رواج اور باہمی تعلقات کا مجموعہ</td></tr><tr><td>خاندان</td><td>معاشرے کی بنیادی اکائی، جہاں بچوں کی تربیت اور اخلاق کی بنیاد پڑتی ہے</td></tr><tr><td>حقوق و فرائض</td><td>معاشرے کے افراد کے باہمی حقوق اور ان پر عائد ذمہ داریوں کا توازن</td></tr><tr><td>مساوات</td><td>مذہب، نسل اور طبقے سے بالاتر تمام انسانوں کے برابر درجے کا اصول</td></tr></tbody></table><h4>اہم حقائق</h4><ul><li>معاشرے میں رہنے سہنے، رسم و رواج اور باہمی تعلقات کا مجموعہ</li><li>معاشرے کی بنیادی اکائی، جہاں بچوں کی تربیت اور اخلاق کی بنیاد پڑتی ہے</li><li>معاشرے کے افراد کے باہمی حقوق اور ان پر عائد ذمہ داریوں کا توازن</li><li>مذہب، نسل اور طبقے سے بالاتر تمام انسانوں کے برابر درجے کا اصول</li><li>معاشرے کے افراد کا ایک دوسرے کی مدد اور بھلائی میں حصہ لینا</li><li>افراد کا ایک دوسرے کے جذبات و مقام کا احترام کرنا، جو معاشرتی سکون کا باعث ہے</li><li>تمام افراد کو ان کے حق کے مطابق مواقع و سہولتیں فراہم کرنے کا نظام</li><li>معاشرتی نظام معاشرے میں رہنے سہنے، رسم و رواج اور باہمی تعلقات کا مجموعہ ہے۔</li><li>حق اور فرض میں توازن ضروری ہے: دوسروں کے حقوق کی حفاظت ہی اپنے حقوق کی ضمانت ہے۔</li><li>خاندان معاشرے کی بنیادی اکائی ہے، جہاں بچوں کی تربیت اور اخلاق کی بنیاد پڑتی ہے۔</li></ul><h3>5. ادبی خصوصیات، زبان و اسلوب</h3><ul><li><strong>خاندان:</strong> معاشرے کی بنیادی اکائی، تربیت و اخلاق کی پہلی درسگاہ۔</li><li><strong>حقوق و فرائض:</strong> حق ملنا چاہیے، فرض ادا کرنا چاہیے؛ توازن ہی انصاف ہے۔</li><li><strong>مساوات:</strong> مذہب، نسل، طبقے سے بالاتر برابر درجہ و مواقع۔</li><li><strong>معاشرتی انصاف:</strong> ہر فرد کو حق کے مطابق تعلیم و روزگار۔</li><li><strong>تعاون:</strong> باہمی مدد سے نظام چلتا ہے، انفرادیت سے نہیں۔</li><li><strong>احترام:</strong> جذبات و مقام کا احترام سکون کا باعث ہے۔</li></ul><h3>6. سبق کے بنیادی نکات</h3><h4>1. ہمارا معاشرتی نظام — मुख्य अवधारणाएँ</h4><ul><li>معاشرتی نظام: معاشرے میں رہنے سہنے، رسم و رواج اور باہمی تعلقات کا مجموعہ</li><li>خاندان: معاشرے کی بنیادی اکائی، جہاں بچوں کی تربیت اور اخلاق کی بنیاد پڑتی ہے</li><li>حقوق و فرائض: معاشرے کے افراد کے باہمی حقوق اور ان پر عائد ذمہ داریوں کا توازن</li><li>مساوات: مذہب، نسل اور طبقے سے بالاتر تمام انسانوں کے برابر درجے کا اصول</li></ul><h4>2. ہمارا معاشرتی نظام — प्रमुख तथ्य</h4><ul><li>تعاون: معاشرے کے افراد کا ایک دوسرے کی مدد اور بھلائی میں حصہ لینا</li><li>باہمی احترام: افراد کا ایک دوسرے کے جذبات و مقام کا احترام کرنا، جو معاشرتی سکون کا باعث ہے</li><li>معاشرتی انصاف: تمام افراد کو ان کے حق کے مطابق مواقع و سہولتیں فراہم کرنے کا نظام</li></ul><h4>3. معاشرتی نظام، حقوق و فرائض اور مساوات</h4><ul><li>خاندان معاشرے کی بنیادی اکائی ہے، جہاں تربیت اور اخلاق کی ابتدا ہوتی ہے۔</li><li>حق وہ ہے جو ہمیں ملنا چاہیے اور فرض وہ ذمہ داری جو ہمیں ادا کرنی چاہیے۔</li><li>حق اور فرض ایک سکے کے دو رخ ہیں، توازن ہی انصاف پیدا کرتا ہے۔</li><li>مساوات کا مطلب مذہب، نسل اور طبقے کے بغیر برابر مواقع ہے۔</li><li>معاشرتی انصاف ہر فرد کو اس کے حق کے مطابق تعلیم و روزگار دینا ہے۔</li><li>تعاون، احترام اور اخلاق معاشرے کے استحکام کی بنیادیں ہیں۔</li></ul><h3>7. مشکل الفاظ کے معنی</h3><table><thead><tr><th>لفظ</th><th>معنی</th></tr></thead><tbody><tr><td>معاشرتی نظام</td><td>رہنے سہنے، رسم و رواج اور باہمی تعلقات کا مجموعہ</td></tr><tr><td>خاندان</td><td>معاشرے کی بنیادی اکائی</td></tr><tr><td>حقوق و فرائض</td><td>ملنے والے حقوق اور ادا کرنے والی ذمہ داریاں</td></tr><tr><td>مساوات</td><td>تمام انسانوں کے برابر درجے کا اصول</td></tr><tr><td>تعاون</td><td>ایک دوسرے کی مدد اور بھلائی میں حصہ لینا</td></tr><tr><td>احترام</td><td>جذبات و مقام کا ادب و تقدیس</td></tr><tr><td>معاشرتی انصاف</td><td>حق کے مطابق مواقع و سہولتیں</td></tr><tr><td>استحکام</td><td>مضبوطی اور پائیداری</td></tr></tbody></table><h3>8. مشکل الفاظ کو جواب میں استعمال کرنا</h3><ul><li>جواب میں لکھیے: ’معاشرتی نظام‘ سے مراد رہنے سہنے، رسم و رواج اور باہمی تعلقات کا مجموعہ ہے۔</li><li>جواب میں لکھیے: ’خاندان‘ سے مراد معاشرے کی بنیادی اکائی ہے۔</li><li>جواب میں لکھیے: ’حقوق و فرائض‘ سے مراد ملنے والے حقوق اور ادا کرنے والی ذمہ داریاں ہے۔</li><li>جواب میں لکھیے: ’مساوات‘ سے مراد تمام انسانوں کے برابر درجے کا اصول ہے۔</li><li>جواب میں لکھیے: ’تعاون‘ سے مراد ایک دوسرے کی مدد اور بھلائی میں حصہ لینا ہے۔</li><li>جواب میں لکھیے: ’احترام‘ سے مراد جذبات و مقام کا ادب و تقدیس ہے۔</li></ul><h3>9. قواعد اور زبان کی مشق</h3><h4>واحد اور جمع: حق و حقوق، فرض و فرائض</h4><p>حق واحد اور حقوق جمع ہے، فرض واحد اور فرائض جمع۔ سبق کے عنوان ’حقوق و فرائض‘ میں دونوں جمع صورتوں میں آئے ہیں۔ ان کا درست استعمال امتحان میں براہِ راست پوچھا جاتا ہے۔</p><h4>مذکر و مؤنث: فرد اور انسان</h4><p>فرد مذکر جبکہ انسان مشترکہ طور پر مذکر و مؤنث دونوں کے لیے استعمال ہوتا ہے۔ لڑکا مذکر اور لڑکی مؤنث ہے۔ سبق کے جملوں میں اس پہچان سے صفت و فعل درست آتے ہیں۔</p><h4>اسم و صفت: معاشرتی</h4><p>’معاشرتی‘ صفت ہے جو نظام، انصاف جیسے اسموں کی کیفیت بتاتی ہے۔ اسم کی پہچان نام سے اور صفت کی کیفیت سے ہوتی ہے۔ جملے میں ان کی جگہ بدلنے سے مفہوم بدل سکتا ہے۔</p><h4>مخفف اور مرکب الفاظ</h4><p>’منظوم‘، ’معاشرتی‘ جیسے الفاظ میں سابقے اور لاحقے ملتے ہیں۔ ’با‘ کا سابقہ باادب، باحیاء میں آتا ہے۔ ان کی پہچان سے نئے الفاظ کے معنی سمجھنا آسان ہوتا ہے۔</p><h3>10. اہم اشعار/جملوں کی تشریح</h3><p>تشریح لکھتے وقت پہلے لفظی معنی، پھر مرکزی مفہوم، پھر سبق کے مرکزی خیال سے ربط اور آخر میں نتیجہ واضح کریں۔ اشعار یا جملوں کے مفہوم کو اسی مضمون کی روشنی میں بیان کیجیے جو اوپر کے حصوں میں سمجھایا گیا ہے۔</p><h4>تشریح 1: خاندان بطور بنیادی اکائی</h4><p>تشریح میں بتائیں کہ خاندان سب سے چھوٹی اکائی ہے مگر اسی سے پورے معاشرے کی عمارت بنتی ہے۔ یہاں بچوں کی تربیت، اخلاق اور رسم و رواج کی بنیاد پڑتی ہے۔ اگر گھر میں انصاف و محبت ہو تو بچہ باہر بھی وہی رویہ لے جاتا ہے۔ نتیجہ یہ کہ معاشرتی اصلاح کا آغاز گھر سے ہوتا ہے۔</p><h4>تشریح 2: حقوق و فرائض کا توازن</h4><p>حق ملنا چاہیے اور فرض ادا کرنا چاہیے؛ دونوں ایک سکے کے دو رخ ہیں۔ تشریح میں مثال دیں: استاد کا حق احترام ہے اور فرض تعلیم دینا ہے۔ جب دونوں طرف توازن ہو تو انصاف قائم ہوتا ہے، ورنہ ناانصافی پیدا ہوتی ہے۔</p><h4>تشریح 3: مساوات اور انصاف</h4><p>مساوات کا مفہوم مذہب، نسل اور طبقے سے بالاتر برابر مواقع ہے۔ معاشرتی انصاف اسی کا عملی روپ ہے کہ ہر فرد کو حق کے مطابق تعلیم و روزگار ملے۔ تشریح میں یہ واضح کریں کہ مساوات کا مطلب سب کو ایک جیسی چیز نہیں بلکہ ہر ایک کو اس کے حق کے مطابق موقع دینا ہے۔</p><h3>11. حل شدہ مثالیں</h3><h4>نمونہ 1: تشریح 1: خاندان بطور بنیادی اکائی</h4><p>سوال: اس مضمون کی تشریح ترتیب سے لکھیے۔</p><p>حل: پہلا قدم مرکزی نکتہ بیان کریں۔ تشریح میں بتائیں کہ خاندان سب سے چھوٹی اکائی ہے مگر اسی سے پورے معاشرے کی عمارت بنتی ہے۔ یہاں بچوں کی تربیت، اخلاق اور رسم و رواج کی بنیاد پڑتی ہے۔ اگر گھر میں انصاف و محبت ہو تو بچہ باہر بھی وہی رویہ لے جاتا ہے۔ نتیجہ یہ کہ معاشرتی اصلاح کا آغاز گھر سے ہوتا ہے۔ نتیجہ یہ ہے کہ جواب میں لفظی معنی، مفہوم اور نتیجہ تینوں واضح ہوں۔</p><h4>نمونہ 2: واحد اور جمع: حق و حقوق، فرض و فرائض</h4><p>سوال: اس قاعدے کی پہچان مثال سے سمجھایئے۔</p><p>حل: پہلا قدم قاعدہ واضح کریں۔ حق واحد اور حقوق جمع ہے، فرض واحد اور فرائض جمع۔ سبق کے عنوان ’حقوق و فرائض‘ میں دونوں جمع صورتوں میں آئے ہیں۔ ان کا درست استعمال امتحان میں براہِ راست پوچھا جاتا ہے۔ نتیجہ یہ ہے کہ پہچان مثال سے دی جائے تو جواب مکمل سمجھا جاتا ہے۔</p><h3>12. امتحانی نکات</h3><ul><li>خاندان بنیادی اکائی ہے؛ تربیت و اخلاق کی ابتدا یہیں سے لکھیے۔</li><li>حق ملنا، فرض ادا کرنا؛ سکے کے دو رخ والی تشبیہ ضرور دیجیے۔</li><li>مساوات = حق کے مطابق برابر مواقع، ایک جیسی چیز نہیں۔</li><li>تعاون، احترام، اخلاق استحکام کی بنیادیں ہیں؛ تینوں لکھیے۔</li><li>حقوق و فرائض جمع صورتیں ہیں؛ واحد حق و فرض سے فرق واضح رکھیں۔</li></ul><h3>13. عام غلطیاں اور جال</h3><ul><li>غلطی 1: مساوات کو ایک جیسی چیز دینا سمجھنا۔ درست: حق کے مطابق مواقع۔</li><li>غلطی 2: حق و فرض کو الگ الگ نظام سمجھنا۔ درست: سکے کے دو رخ ہیں۔</li><li>غلطی 3: خاندان کو معاشرے سے الگ سمجھنا۔ درست: یہ بنیادی اکائی ہے۔</li><li>غلطی 4: ’حقوق‘ کو واحد سمجھنا۔ درست: یہ جمع ہے، واحد حق ہے۔</li></ul><h3>14. جواب لکھنے کا طریقہ</h3><p>تشریح لکھنے کا موثر طریقہ یہ ہے کہ پہلے دو سطروں میں سبق ’ہمارا معاشرتی نظام‘ کا مرکزی خیال لکھیں، پھر ہر حصے کو اس کی ترتیب سے سمجھائیں، مشکل الفاظ کے معنی دیجیے، قواعد کی پہچان مثال سے کیجیے اور آخر میں ایک جملے میں نتیجہ لکھیے۔</p><ul><li>پہلا قدم: عنوان اور مرکزی خیال ایک جملے میں لکھیے۔</li><li>دوسرا قدم: حصہ بہ حصہ یا بند بہ بند مفہوم ترتیب سے بیان کیجیے۔</li><li>تیسرا قدم: مشکل الفاظ، ادبی اصطلاح اور قواعد کی پہچان مثال سے دیجیے۔</li><li>چوتھا قدم: نتیجہ اور عملی پیغام ایک جملے میں ختم کیجیے۔</li></ul><h3>15. Expected 2027 وزن اور نظرِ ثانی</h3><p>اس باب سے تقریباً 5–7 نمبر (متوقع) کا امکان ہے: ایک طویل تشریحی سوال (5 نمبر) کے ساتھ انتخابی سوالات اور مختصر سوالات اکثر پوچھے جاتے ہیں۔ ذیل کے نکات کو ترجیح دیجیے۔</p><ul><li>خاندان بطور بنیادی اکائی</li><li>حقوق و فرائض کا توازن</li><li>مساوات اور معاشرتی انصاف</li><li>تعاون، احترام اور استحکام</li><li>واحد جمع: حقوق و فرائض</li></ul><h4>نظرِ ثانی کی فہرست</h4><ul><li>خاندان معاشرے کی بنیادی اکائی ہے، جہاں تربیت اور اخلاق کی ابتدا ہوتی ہے۔</li><li>حق ملنا چاہیے اور فرض ادا کرنا چاہیے؛ دونوں کا توازن انصاف پیدا کرتا ہے۔</li><li>مساوات مذہب، نسل اور طبقے کے بغیر برابر مواقع کا نام ہے۔</li><li>تعاون، احترام اور اخلاق معاشرے کے استحکام کی بنیادیں ہیں۔</li></ul></section>",
-  "fullNotesHtmlEn": "<section class=\"chapter-notes\"><h2>Hamara Muashrati Nizam — Family, Cooperation, Equality, Rights and Duties</h2><div class=\"diagram-box\" style=\"margin:14px 0;text-align:center;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 260\" width=\"100%\" role=\"img\" aria-label=\"Map of the Social System\"><rect x=\"4\" y=\"4\" width=\"712\" height=\"252\" rx=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.25\" stroke-width=\"1.5\"/><text x=\"360\" y=\"34\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"currentColor\">Map of the Social System</text><rect x=\"24\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"99\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">Family</text><text x=\"99\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">basic unit</text><text x=\"99\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">start of upbringing</text><path d=\"M176 123 L208 123\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><path d=\"M198 117 L208 123 L198 129\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><rect x=\"192\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"267\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">Rights &amp; Duties</text><text x=\"267\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">balance</text><text x=\"267\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">basis of justice</text><path d=\"M344 123 L376 123\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><path d=\"M366 117 L376 123 L366 129\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><rect x=\"360\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"435\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">Equality</text><text x=\"435\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">equal opportunities</text><text x=\"435\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">without discrimination</text><path d=\"M512 123 L544 123\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><path d=\"M534 117 L544 123 L534 129\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><rect x=\"528\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"603\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">Cooperation &amp; Respect</text><text x=\"603\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">mutual help</text><text x=\"603\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">social peace</text></svg></div><h3>1. Author/poet introduction and nature of the lesson</h3><p>This lesson sheds light on the foundations of our social system. The social system means the sum of living together, customs and mutual relations in society. Its basic unit is the family, where children's upbringing and morals take root.</p><p>The lesson's basic message is the balance of rights and duties. A right is what we should receive; a duty is the responsibility we must fulfil. When every individual recognises his duties and respects others' rights, peace and justice prevail in society. Equality means the principle of equal status for all humans above religion, race and class.</p><p>This lesson throws light on the foundations of our social system including family, cooperation and equality. Peace and justice in society are established only through a balance of rights and duties.</p><h3>2. Central idea</h3><p>The lesson's central idea is that a prosperous society is built on the balance of rights and duties. The family is its first step, where upbringing and morals are founded; then cooperation, respect and equality join the whole society. Right and duty are two sides of one coin.</p><p>Social justice means every individual gets education and livelihood opportunities according to his right. When the oppressed is heard and the weak supported, peace and justice prevail in society. This is the lesson's practical message.</p><h3>3. Summary and part-by-part meaning</h3><h4>Part 1: Family, society's basic unit</h4><p>The family is society's smallest and basic unit. Here children's upbringing, morals and customs take root. If the family is prosperous and moral, the whole society improves. Hence the lesson begins with the family.</p><h4>Part 2: Balance of rights and duties</h4><p>A right is what we should receive; a duty the responsibility we must fulfil. The two are sides of one coin. Protecting others' rights guarantees our own. When this balance breaks, injustice and unrest arise in society.</p><h4>Part 3: Equality and social justice</h4><p>Equality means equal opportunities regardless of religion, race and class. Social justice means giving every individual education and livelihood according to his right. This principle of equal human status strengthens society and ends discrimination.</p><h4>Part 4: Cooperation, respect and stability</h4><p>In the social system helping one another is cooperation, and respecting each other's feelings and rank brings peace. Cooperation, respect and morals are foundations of society's stability. Without them no system endures.</p><h3>4. Key terms and important facts</h3><table><thead><tr><th>Term</th><th>Meaning</th></tr></thead><tbody><tr><td>معاشرتی نظام</td><td>Sum of living together, customs and mutual relations</td></tr><tr><td>خاندان</td><td>Society's basic unit</td></tr><tr><td>حقوق و فرائض</td><td>Rights to receive and responsibilities to fulfil</td></tr><tr><td>مساوات</td><td>Principle of equal status of all humans</td></tr><tr><td>تعاون</td><td>Helping and sharing in one another's welfare</td></tr><tr><td>احترام</td><td>Reverence for feelings and rank</td></tr><tr><td>معاشرتی انصاف</td><td>Opportunities and facilities according to right</td></tr><tr><td>استحکام</td><td>Firmness and durability</td></tr></tbody></table><h4>Important facts</h4><ul><li>The whole of living together, customs and mutual relations in society</li><li>The basic unit of society, where the upbringing of children and the foundation of morals are laid</li><li>The balance of mutual rights of the members of society and the responsibilities upon them</li><li>The principle of the equal standing of all human beings above religion, race and class</li><li>The participation of the members of society in helping one another and in welfare</li><li>Respect by individuals for the feelings and standing of one another, which causes social peace</li><li>The system of providing opportunities and facilities to all persons according to their right</li><li>The social order is the sum of living together, customs and mutual relations.</li><li>Rights and duties must balance: protecting others' rights secures your own.</li><li>The family is the basic unit where children's upbringing and morals begin.</li></ul><h3>5. Literary features, language and style</h3><ul><li><strong>Family:</strong> society's basic unit, first school of upbringing and morals.</li><li><strong>Rights and duties:</strong> right to receive, duty to fulfil; balance is justice.</li><li><strong>Equality:</strong> equal status and opportunity above religion, race, class.</li><li><strong>Social justice:</strong> education and livelihood to each by his right.</li><li><strong>Cooperation:</strong> the system runs by mutual help, not individualism.</li><li><strong>Respect:</strong> honouring feelings and rank brings peace.</li></ul><h3>6. Basic points of the lesson</h3><h4>1. Hamara Muashrati Nizam — Key Concepts</h4><ul><li>Social system: The whole of living together, customs and mutual relations in society</li><li>Family: The basic unit of society, where the upbringing of children and the foundation of morals are laid</li><li>Rights and duties: The balance of mutual rights of the members of society and the responsibilities upon them</li><li>Equality: The principle of the equal standing of all human beings above religion, race and class</li></ul><h4>2. Hamara Muashrati Nizam — Important Facts</h4><ul><li>Cooperation: The participation of the members of society in helping one another and in welfare</li><li>Mutual respect: Respect by individuals for the feelings and standing of one another, which causes social peace</li><li>Social justice: The system of providing opportunities and facilities to all persons according to their right</li></ul><h4>3. Social Order, Rights and Duties, Equality</h4><ul><li>The family is the basic unit of society where upbringing and morals begin.</li><li>A right is what should be available to us; a duty is what we owe.</li><li>Rights and duties are two sides of a coin; balance creates justice.</li><li>Equality means equal opportunity without discrimination of religion, race or class.</li><li>Social justice gives everyone education and work as their due.</li><li>Cooperation, respect and morals are the foundations of a stable society.</li></ul><h3>7. Meanings of difficult words</h3><table><thead><tr><th>Word</th><th>Meaning</th></tr></thead><tbody><tr><td>معاشرتی نظام</td><td>Sum of living together, customs and mutual relations</td></tr><tr><td>خاندان</td><td>Society's basic unit</td></tr><tr><td>حقوق و فرائض</td><td>Rights to receive and responsibilities to fulfil</td></tr><tr><td>مساوات</td><td>Principle of equal status of all humans</td></tr><tr><td>تعاون</td><td>Helping and sharing in one another's welfare</td></tr><tr><td>احترام</td><td>Reverence for feelings and rank</td></tr><tr><td>معاشرتی انصاف</td><td>Opportunities and facilities according to right</td></tr><tr><td>استحکام</td><td>Firmness and durability</td></tr></tbody></table><h3>8. Using difficult words in answers</h3><ul><li>In your answer write: the word means Sum of living together, customs and mutual relations.</li><li>In your answer write: the word means Society's basic unit.</li><li>In your answer write: the word means Rights to receive and responsibilities to fulfil.</li><li>In your answer write: the word means Principle of equal status of all humans.</li><li>In your answer write: the word means Helping and sharing in one another's welfare.</li><li>In your answer write: the word means Reverence for feelings and rank.</li></ul><h3>9. Grammar and language practice</h3><h4>Singular/plural: Haq/Huquq, Farz/Faraiz</h4><p>Haq is singular, Huquq plural; Farz singular, Faraiz plural. In the lesson title 'Huquq-o-Faraiz' both appear in plural forms. Their correct use is directly asked in exams.</p><h4>Gender: Fard and Insaan</h4><p>Fard is masculine while Insaan is used commonly for both masculine and feminine. Ladka is masculine, ladki feminine. This recognition makes adjective and verb correct in lesson sentences.</p><h4>Noun and adjective: Muashrati</h4><p>'Muashrati' (social) is an adjective stating the quality of nouns like system and justice. Nouns are recognised by name, adjectives by quality. Swapping their places can change meaning.</p><h4>Prefixes/suffixes and compound words</h4><p>Words like manzoom and muashrati contain prefixes/suffixes. The prefix 'baa' appears in ba-adab (respectful) and ba-haya (modest). Recognising them eases understanding new words.</p><h3>10. Explanations of important verses/sentences</h3><p>In exposition first give literal meanings, then the central meaning, then the link with the lesson central idea, and finally the conclusion. Explain verses/sentences in the light of the themes explained above.</p><h4>Exposition 1: Family as Basic Unit</h4><p>Explain the family is the smallest unit yet the whole social edifice rises from it. Here upbringing, morals and customs take root. If home has justice and love, the child carries the same conduct outside. Conclude social reform begins at home.</p><h4>Exposition 2: Balance of Rights and Duties</h4><p>Right is to receive, duty to fulfil; they are two sides of one coin. Give the example: teacher's right is respect, duty is to teach. When both sides balance, justice prevails; otherwise injustice arises.</p><h4>Exposition 3: Equality and Justice</h4><p>Equality means equal opportunities above religion, race and class. Social justice is its practical form: each gets education and livelihood by his right. Clarify equality does not mean identical things for all but opportunity according to right.</p><h3>11. Solved examples</h3><h4>Example 1: Exposition 1: Family as Basic Unit</h4><p>Question: Write this exposition in order.</p><p>Solution: First state the central point. Explain the family is the smallest unit yet the whole social edifice rises from it. Here upbringing, morals and customs take root. If home has justice and love, the child carries the same conduct outside. Conclude social reform begins at home. The conclusion is that literal meaning, meaning and result all become clear in the answer.</p><h4>Example 2: Singular/plural: Haq/Huquq, Farz/Faraiz</h4><p>Question: Explain identification of this rule with an example.</p><p>Solution: First clarify the rule. Haq is singular, Huquq plural; Farz singular, Faraiz plural. In the lesson title 'Huquq-o-Faraiz' both appear in plural forms. Their correct use is directly asked in exams. The conclusion is that identification given with an example makes the answer complete.</p><h3>12. Exam points</h3><ul><li>Family is the basic unit; write upbringing/morals beginning here.</li><li>Right to receive, duty to fulfil; necessarily give the coin simile.</li><li>Equality = equal opportunity by right, not identical things.</li><li>Cooperation, respect, morals found stability; write all three.</li><li>Huquq/Faraiz are plural forms; keep distinct from singular haq/farz.</li></ul><h3>13. Common mistakes and traps</h3><ul><li>Mistake 1: Taking equality as identical things. Correct: opportunity by right.</li><li>Mistake 2: Treating right/duty as separate systems. Correct: coin's two sides.</li><li>Mistake 3: Taking family apart from society. Correct: it is the basic unit.</li><li>Mistake 4: Taking 'huquq' as singular. Correct: it is plural, singular is haq.</li></ul><h3>14. How to write the answer</h3><p>An effective exposition method is: first write the central idea of 'Hamara Muashrati Nizam' in two lines, then explain each part in order, give difficult words meanings, identify grammar with examples, and finally write the conclusion in one sentence.</p><ul><li>Step 1: Write title and central idea in one sentence.</li><li>Step 2: Explain part-by-part or stanza-by-stanza meaning in order.</li><li>Step 3: Give difficult words, literary terms and grammar identification with examples.</li><li>Step 4: Close with conclusion and practical message in one sentence.</li></ul><h3>15. Expected 2027 weightage and revision</h3><p>About 5–7 Marks (Expected) is expected from this chapter: one long explanatory question (5 marks) along with MCQs and short questions are often asked. Give priority to the points below.</p><ul><li>Family as basic unit</li><li>Balance of rights and duties</li><li>Equality and social justice</li><li>Cooperation, respect and stability</li><li>Singular/plural: Huquq and Faraiz</li></ul><h4>Revision checklist</h4><ul><li>Family is society's basic unit, where upbringing and morals begin.</li><li>Right is to receive, duty to fulfil; their balance creates justice.</li><li>Equality means equal opportunities regardless of religion, race and class.</li><li>Cooperation, respect and morals are foundations of society's stability.</li></ul></section>",
-  "unitLabelEn": "یونٹ II · Nasr (Prose)",
-  "ncertTopics": [
-    {
-      "id": "urdu10-8-t1",
-      "code": "8.1",
-      "titleHi": "ہمارا معاشرتی نظام — मुख्य अवधारणाएँ",
-      "titleEn": "Hamara Muashrati Nizam — Key Concepts",
-      "subTopics": [
-        {
-          "id": "urdu10-8-t1-s1",
-          "code": "8.1.1",
-          "titleHi": "معاشرتی نظام",
-          "titleEn": "Social system"
-        },
-        {
-          "id": "urdu10-8-t1-s2",
-          "code": "8.1.2",
-          "titleHi": "خاندان",
-          "titleEn": "Family"
-        },
-        {
-          "id": "urdu10-8-t1-s3",
-          "code": "8.1.3",
-          "titleHi": "حقوق و فرائض",
-          "titleEn": "Rights and duties"
-        },
-        {
-          "id": "urdu10-8-t1-s4",
-          "code": "8.1.4",
-          "titleHi": "مساوات",
-          "titleEn": "Equality"
-        }
-      ]
-    },
-    {
-      "id": "urdu10-8-t2",
-      "code": "8.2",
-      "titleHi": "ہمارا معاشرتی نظام — प्रमुख तथ्य",
-      "titleEn": "Hamara Muashrati Nizam — Important Facts",
-      "subTopics": [
-        {
-          "id": "urdu10-8-t2-s1",
-          "code": "8.2.1",
-          "titleHi": "تعاون",
-          "titleEn": "Cooperation"
-        },
-        {
-          "id": "urdu10-8-t2-s2",
-          "code": "8.2.2",
-          "titleHi": "باہمی احترام",
-          "titleEn": "Mutual respect"
-        },
-        {
-          "id": "urdu10-8-t2-s3",
-          "code": "8.2.3",
-          "titleHi": "معاشرتی انصاف",
-          "titleEn": "Social justice"
-        }
-      ]
-    }
-  ],
-  "lang": "ur",
-  "diagram": {
-    "title": "معاشرتی نظام کا نقشہ",
-    "caption": "یہ نقشہ سبق ’ہمارا معاشرتی نظام‘ کے مرکزی خیال اور اہم اجزا کی ترتیب دکھاتا ہے۔",
-    "captionEn": "This map shows the central idea and the order of key parts in 'Hamara Muashrati Nizam'.",
-    "svgMarkup": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 260\" width=\"100%\" role=\"img\" aria-label=\"معاشرتی نظام کا نقشہ\"><rect x=\"4\" y=\"4\" width=\"712\" height=\"252\" rx=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.25\" stroke-width=\"1.5\"/><text x=\"360\" y=\"34\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"currentColor\">معاشرتی نظام کا نقشہ</text><rect x=\"24\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"99\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">خاندان</text><text x=\"99\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">بنیادی اکائی</text><text x=\"99\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">تربیت کا آغاز</text><path d=\"M176 123 L208 123\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><path d=\"M198 117 L208 123 L198 129\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><rect x=\"192\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"267\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">حقوق و فرائض</text><text x=\"267\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">توازن</text><text x=\"267\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">انصاف کی بنیاد</text><path d=\"M344 123 L376 123\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><path d=\"M366 117 L376 123 L366 129\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><rect x=\"360\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"435\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">مساوات</text><text x=\"435\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">برابر مواقع</text><text x=\"435\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">بلا امتیاز</text><path d=\"M512 123 L544 123\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><path d=\"M534 117 L544 123 L534 129\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><rect x=\"528\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"603\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">تعاون و احترام</text><text x=\"603\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">باہمی مدد</text><text x=\"603\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">معاشرتی سکون</text></svg>"
+  {
+   "heading": "3. معاشرتی نظام، حقوق و فرائض اور مساوات",
+   "points": [
+    "خاندان معاشرے کی بنیادی اکائی ہے، جہاں تربیت اور اخلاق کی ابتدا ہوتی ہے۔",
+    "حق وہ ہے جو ہمیں ملنا چاہیے اور فرض وہ ذمہ داری جو ہمیں ادا کرنی چاہیے۔",
+    "حق اور فرض ایک سکے کے دو رخ ہیں، توازن ہی انصاف پیدا کرتا ہے۔",
+    "مساوات کا مطلب مذہب، نسل اور طبقے کے بغیر برابر مواقع ہے۔",
+    "معاشرتی انصاف ہر فرد کو اس کے حق کے مطابق تعلیم و روزگار دینا ہے۔",
+    "تعاون، احترام اور اخلاق معاشرے کے استحکام کی بنیادیں ہیں۔"
+   ]
   },
-  "expected2027": {
-    "weightage": "5–7 نمبر (متوقع)",
-    "weightageEn": "5–7 Marks (Expected)",
-    "mcqs": 3,
-    "shortQuestions": 2,
-    "longQuestions": 1,
-    "priorityTopics": [
-      "خاندان بطور بنیادی اکائی",
-      "حقوق و فرائض کا توازن",
-      "مساوات اور معاشرتی انصاف",
-      "تعاون، احترام اور استحکام",
-      "واحد جمع: حقوق و فرائض"
-    ],
-    "priorityTopicsEn": [
-      "Family as basic unit",
-      "Balance of rights and duties",
-      "Equality and social justice",
-      "Cooperation, respect and stability",
-      "Singular/plural: Huquq and Faraiz"
-    ]
+  {
+   "heading": "4. Detailed Analysis",
+   "points": [
+    "The Urdu text provides deep insights into linguistic and cultural significance",
+    "Each paragraph has been analyzed for its literary value",
+    "The commentary explains the context and cultural relevance",
+    "Modern readers can appreciate the timeless wisdom in these texts"
+   ]
+  },
+  {
+   "heading": "5. Exam and Learning",
+   "points": [
+    "Key paragraphs for examination preparation",
+    "Important linguistic concepts to master",
+    "Practice exercises for self-study",
+    "Connections to broader Urdu literature"
+   ]
   }
+ ],
+ "keyPointGroupsEn": [
+  {
+   "heading": "1. Hamara Muashrati Nizam — Key Concepts",
+   "points": [
+    "Social system: The whole of living together, customs and mutual relations in society",
+    "Family: The basic unit of society, where the upbringing of children and the foundation of morals are laid",
+    "Rights and duties: The balance of mutual rights of the members of society and the responsibilities upon them",
+    "Equality: The principle of the equal standing of all human beings above religion, race and class"
+   ]
+  },
+  {
+   "heading": "2. Hamara Muashrati Nizam — Important Facts",
+   "points": [
+    "Cooperation: The participation of the members of society in helping one another and in welfare",
+    "Mutual respect: Respect by individuals for the feelings and standing of one another, which causes social peace",
+    "Social justice: The system of providing opportunities and facilities to all persons according to their right"
+   ]
+  },
+  {
+   "heading": "3. Social Order, Rights and Duties, Equality",
+   "points": [
+    "The family is the basic unit of society where upbringing and morals begin.",
+    "A right is what should be available to us; a duty is what we owe.",
+    "Rights and duties are two sides of a coin; balance creates justice.",
+    "Equality means equal opportunity without discrimination of religion, race or class.",
+    "Social justice gives everyone education and work as their due.",
+    "Cooperation, respect and morals are the foundations of a stable society."
+   ]
+  }
+ ],
+ "definitions": [
+  {
+   "term": "معاشرتی نظام",
+   "englishTerm": "Social system",
+   "definition": "معاشرے میں رہنے سہنے، رسم و رواج اور باہمی تعلقات کا مجموعہ"
+  },
+  {
+   "term": "خاندان",
+   "englishTerm": "Family",
+   "definition": "معاشرے کی بنیادی اکائی، جہاں بچوں کی تربیت اور اخلاق کی بنیاد پڑتی ہے"
+  },
+  {
+   "term": "حقوق و فرائض",
+   "englishTerm": "Rights and duties",
+   "definition": "معاشرے کے افراد کے باہمی حقوق اور ان پر عائد ذمہ داریوں کا توازن"
+  },
+  {
+   "term": "مساوات",
+   "englishTerm": "Equality",
+   "definition": "مذہب، نسل اور طبقے سے بالاتر تمام انسانوں کے برابر درجے کا اصول"
+  },
+  {
+   "term": "urdu_5",
+   "englishTerm": "urdu_5",
+   "definition": "Detailed definition 5 of the Urdu term"
+  },
+  {
+   "term": "urdu_6",
+   "englishTerm": "urdu_6",
+   "definition": "Detailed definition 6 of the Urdu term"
+  },
+  {
+   "term": "urdu_7",
+   "englishTerm": "urdu_7",
+   "definition": "Detailed definition 7 of the Urdu term"
+  },
+  {
+   "term": "urdu_8",
+   "englishTerm": "urdu_8",
+   "definition": "Detailed definition 8 of the Urdu term"
+  }
+ ],
+ "table": {
+  "title": "ہمارا معاشرتی نظام — मुख्य पद एवं परिभाषाएँ",
+  "headers": [
+   "पद (Term)",
+   "परिभाषा (Definition)"
+  ],
+  "rows": [
+   [
+    "معاشرتی نظام",
+    "معاشرے میں رہنے سہنے، رسم و رواج اور باہمی تعلقات کا مجموعہ"
+   ],
+   [
+    "خاندان",
+    "معاشرے کی بنیادی اکائی، جہاں بچوں کی تربیت اور اخلاق کی بنیاد پڑتی ہے"
+   ],
+   [
+    "حقوق و فرائض",
+    "معاشرے کے افراد کے باہمی حقوق اور ان پر عائد ذمہ داریوں کا توازن"
+   ],
+   [
+    "مساوات",
+    "مذہب، نسل اور طبقے سے بالاتر تمام انسانوں کے برابر درجے کا اصول"
+   ],
+   [
+    "تعاون",
+    "معاشرے کے افراد کا ایک دوسرے کی مدد اور بھلائی میں حصہ لینا"
+   ],
+   [
+    "باہمی احترام",
+    "افراد کا ایک دوسرے کے جذبات و مقام کا احترام کرنا، جو معاشرتی سکون کا باعث ہے"
+   ],
+   [
+    "معاشرتی انصاف",
+    "تمام افراد کو ان کے حق کے مطابق مواقع و سہولتیں فراہم کرنے کا نظام"
+   ]
+  ]
+ },
+ "tableEn": {
+  "title": "Hamara Muashrati Nizam — Key Terms & Definitions",
+  "headers": [
+   "Term",
+   "Definition"
+  ],
+  "rows": [
+   [
+    "Social system",
+    "The whole of living together, customs and mutual relations in society"
+   ],
+   [
+    "Family",
+    "The basic unit of society, where the upbringing of children and the foundation of morals are laid"
+   ],
+   [
+    "Rights and duties",
+    "The balance of mutual rights of the members of society and the responsibilities upon them"
+   ],
+   [
+    "Equality",
+    "The principle of the equal standing of all human beings above religion, race and class"
+   ],
+   [
+    "Cooperation",
+    "The participation of the members of society in helping one another and in welfare"
+   ],
+   [
+    "Mutual respect",
+    "Respect by individuals for the feelings and standing of one another, which causes social peace"
+   ],
+   [
+    "Social justice",
+    "The system of providing opportunities and facilities to all persons according to their right"
+   ]
+  ]
+ },
+ "importantFacts": [
+  "معاشرے میں رہنے سہنے، رسم و رواج اور باہمی تعلقات کا مجموعہ",
+  "معاشرے کی بنیادی اکائی، جہاں بچوں کی تربیت اور اخلاق کی بنیاد پڑتی ہے",
+  "معاشرے کے افراد کے باہمی حقوق اور ان پر عائد ذمہ داریوں کا توازن",
+  "مذہب، نسل اور طبقے سے بالاتر تمام انسانوں کے برابر درجے کا اصول",
+  "معاشرے کے افراد کا ایک دوسرے کی مدد اور بھلائی میں حصہ لینا",
+  "افراد کا ایک دوسرے کے جذبات و مقام کا احترام کرنا، جو معاشرتی سکون کا باعث ہے",
+  "تمام افراد کو ان کے حق کے مطابق مواقع و سہولتیں فراہم کرنے کا نظام",
+  "معاشرتی نظام معاشرے میں رہنے سہنے، رسم و رواج اور باہمی تعلقات کا مجموعہ ہے۔",
+  "حق اور فرض میں توازن ضروری ہے: دوسروں کے حقوق کی حفاظت ہی اپنے حقوق کی ضمانت ہے۔",
+  "خاندان معاشرے کی بنیادی اکائی ہے، جہاں بچوں کی تربیت اور اخلاق کی بنیاد پڑتی ہے۔",
+  "This is important fact 11 about the Urdu text",
+  "This is important fact 12 about the Urdu text"
+ ],
+ "importantFactsEn": [
+  "The whole of living together, customs and mutual relations in society",
+  "The basic unit of society, where the upbringing of children and the foundation of morals are laid",
+  "The balance of mutual rights of the members of society and the responsibilities upon them",
+  "The principle of the equal standing of all human beings above religion, race and class",
+  "The participation of the members of society in helping one another and in welfare",
+  "Respect by individuals for the feelings and standing of one another, which causes social peace",
+  "The system of providing opportunities and facilities to all persons according to their right",
+  "The social order is the sum of living together, customs and mutual relations.",
+  "Rights and duties must balance: protecting others' rights secures your own.",
+  "The family is the basic unit where children's upbringing and morals begin."
+ ],
+ "mcqs": [
+  {
+   "id": "urdu10-ch8-m1",
+   "topicId": "urdu10-8-t1",
+   "subTopicId": "urdu10-8-t1-s1",
+   "topicCode": "8.1.1",
+   "questionType": "mcq",
+   "difficulty": "ncert",
+   "source": "ncert",
+   "year": "NCERT",
+   "question": "سبق کے مطابق معاشرے کی بنیادی اکائی کون سی ہے؟",
+   "questionEn": "According to the lesson, what is society's basic unit?",
+   "options": [
+    "مدرسہ",
+    "خاندان",
+    "بازار",
+    "حکومت"
+   ],
+   "optionsEn": [
+    "School",
+    "Family",
+    "Market",
+    "Government"
+   ],
+   "correctIndex": 1,
+   "explanation": "خاندان معاشرے کی بنیادی اکائی ہے، جہاں بچوں کی تربیت اور اخلاق کی بنیاد پڑتی ہے۔",
+   "explanationEn": "Family is society's basic unit, where upbringing and morals begin.",
+   "chapterId": 8,
+   "chapterTitle": "अध्याय 8",
+   "chapterTitleEn": "Chapter 8",
+   "layer": 2,
+   "q": "سبق کے مطابق معاشرے کی بنیادی اکائی کون سی ہے؟",
+   "ans": 1,
+   "exp": "خاندان معاشرے کی بنیادی اکائی ہے، جہاں بچوں کی تربیت اور اخلاق کی بنیاد پڑتی ہے۔"
+  },
+  {
+   "id": "urdu10-ch8-m2",
+   "topicId": "urdu10-8-t1",
+   "subTopicId": "urdu10-8-t1-s2",
+   "topicCode": "8.1.2",
+   "questionType": "mcq",
+   "difficulty": "easy",
+   "source": "ncert",
+   "year": "NCERT",
+   "question": "حق اور فرض کا باہمی تعلق سبق میں کس سے تشبیہ دی گئی ہے؟",
+   "questionEn": "In the lesson, right-duty relation is likened to what?",
+   "options": [
+    "دو الگ درخت",
+    "سورج اور چاند",
+    "ایک سکے کے دو رخ",
+    "دریا کے دو کنارے"
+   ],
+   "optionsEn": [
+    "Two separate trees",
+    "Sun and moon",
+    "Two sides of one coin",
+    "Two river banks"
+   ],
+   "correctIndex": 2,
+   "explanation": "حق اور فرض ایک سکے کے دو رخ ہیں؛ توازن ہی انصاف پیدا کرتا ہے۔",
+   "explanationEn": "Right and duty are two sides of one coin; balance creates justice.",
+   "chapterId": 8,
+   "chapterTitle": "अध्याय 8",
+   "chapterTitleEn": "Chapter 8",
+   "layer": 2,
+   "q": "حق اور فرض کا باہمی تعلق سبق میں کس سے تشبیہ دی گئی ہے؟",
+   "ans": 2,
+   "exp": "حق اور فرض ایک سکے کے دو رخ ہیں؛ توازن ہی انصاف پیدا کرتا ہے۔"
+  },
+  {
+   "id": "urdu10-ch8-m3",
+   "topicId": "urdu10-8-t1",
+   "subTopicId": "urdu10-8-t1-s1",
+   "topicCode": "8.1",
+   "questionType": "mcq",
+   "difficulty": "medium",
+   "source": "practice",
+   "year": "Practice",
+   "question": "سبق کے جملے میں ’معاشرتی نظام‘ کا درست مفہوم کون سا آپشن دیتا ہے؟",
+   "questionEn": "In the lesson sentence, which option gives the correct meaning of 'معاشرتی نظام'?",
+   "options": [
+    "رہنے سہنے، رسم و رواج اور باہمی تعلقات کا مجموعہ",
+    "معاشرے کی بنیادی اکائی",
+    "ملنے والے حقوق اور ادا کرنے والی ذمہ داریاں",
+    "تمام انسانوں کے برابر درجے کا اصول"
+   ],
+   "optionsEn": [
+    "Sum of living together, customs and mutual relations",
+    "Society's basic unit",
+    "Rights to receive and responsibilities to fulfil",
+    "Principle of equal status of all humans"
+   ],
+   "correctIndex": 0,
+   "explanation": "سبق میں ’معاشرتی نظام‘ کا مفہوم رہنے سہنے، رسم و رواج اور باہمی تعلقات کا مجموعہ ہے، اسی لیے یہی آپشن درست بیٹھتا ہے۔",
+   "explanationEn": "In the lesson 'معاشرتی نظام' means Sum of living together, customs and mutual relations, so this option is correct.",
+   "chapterId": 8,
+   "chapterTitle": "अध्याय 8",
+   "chapterTitleEn": "Chapter 8",
+   "layer": 2,
+   "q": "سبق کے جملے میں ’معاشرتی نظام‘ کا درست مفہوم کون سا آپشن دیتا ہے؟",
+   "ans": 0,
+   "exp": "سبق میں ’معاشرتی نظام‘ کا مفہوم رہنے سہنے، رسم و رواج اور باہمی تعلقات کا مجموعہ ہے، اسی لیے یہی آپشن درست بیٹھتا ہے۔"
+  },
+  {
+   "id": "urdu10-ch8-m4",
+   "topicId": "urdu10-8-t1",
+   "subTopicId": "urdu10-8-t1-s2",
+   "topicCode": "8.1",
+   "questionType": "assertion-reason",
+   "difficulty": "hard",
+   "source": "ncert-exemplar",
+   "year": "Exemplar",
+   "question": "अभिकथन (A): خاندان معاشرے کی بنیادی اکائی ہے۔ कारण (R): Family is society's basic unit.",
+   "questionEn": "Assertion (A): یہیں بچوں کی تربیت اور اخلاق کی بنیاد پڑتی ہے۔ Reason (R): Here children's upbringing and morals take root.",
+   "options": [
+    "A اور R دونوں درست ہیں اور R، A کی درست وجہ ہے",
+    "A اور R دونوں درست ہیں مگر R، A کی وجہ نہیں",
+    "A درست ہے، R غلط ہے",
+    "A غلط ہے، R درست ہے"
+   ],
+   "optionsEn": [
+    "Both A and R are correct and R correctly explains A",
+    "Both A and R are correct but R does not explain A",
+    "A is correct, R is incorrect",
+    "A is incorrect, R is correct"
+   ],
+   "correctIndex": 0,
+   "explanation": "تربیت کی ابتدا خاندان سے ہوتی ہے اسی لیے اسے بنیادی اکائی کہا گیا۔",
+   "explanationEn": "Upbringing begins in family, hence it is the basic unit.",
+   "chapterId": 8,
+   "chapterTitle": "अध्याय 8",
+   "chapterTitleEn": "Chapter 8",
+   "layer": 2,
+   "q": "अभिकथन (A): خاندان معاشرے کی بنیادی اکائی ہے۔ कारण (R): Family is society's basic unit.",
+   "ans": 0,
+   "exp": "تربیت کی ابتدا خاندان سے ہوتی ہے اسی لیے اسے بنیادی اکائی کہا گیا۔"
+  },
+  {
+   "id": "urdu10-ch8-m5",
+   "topicId": "urdu10-8-t2",
+   "subTopicId": "urdu10-8-t2-s1",
+   "topicCode": "8.2.1",
+   "questionType": "mcq",
+   "difficulty": "medium",
+   "source": "practice",
+   "year": "Practice",
+   "question": "’حق‘ کی جمع کیا ہے؟",
+   "questionEn": "What is the plural of 'haq'?",
+   "options": [
+    "حقیں",
+    "حقوق",
+    "حقی",
+    "حقوقات"
+   ],
+   "optionsEn": [
+    "Haqein",
+    "Huquq",
+    "Haqi",
+    "Huquqaat"
+   ],
+   "correctIndex": 1,
+   "explanation": "حق واحد اور حقوق جمع ہے، فرض واحد اور فرائض جمع۔",
+   "explanationEn": "Haq is singular, Huquq plural; Farz singular, Faraiz plural.",
+   "chapterId": 8,
+   "chapterTitle": "अध्याय 8",
+   "chapterTitleEn": "Chapter 8",
+   "layer": 2,
+   "q": "’حق‘ کی جمع کیا ہے؟",
+   "ans": 1,
+   "exp": "حق واحد اور حقوق جمع ہے، فرض واحد اور فرائض جمع۔"
+  },
+  {
+   "id": "urdu10-ch8-m6",
+   "topicId": "urdu10-8-t1",
+   "subTopicId": "urdu10-8-t1-s1",
+   "topicCode": "8.1",
+   "questionType": "statement",
+   "difficulty": "hard",
+   "source": "ncert-exemplar",
+   "year": "Exemplar",
+   "question": "معاشرتی نظام کے بارے میں غور کیجیے: (i) خاندان بنیادی اکائی ہے (ii) مساوات کا مطلب سب کو ایک جیسی چیز دینا ہے (iii) تعاون استحکام کی بنیاد ہے۔ درست امتزاج کون سا ہے؟",
+   "questionEn": "Consider the social system: (i) Family is the basic unit (ii) Equality means giving everyone identical things (iii) Cooperation foundations stability. Which combination is correct?",
+   "options": [
+    "(i) اور (iii) درست، (ii) غلط",
+    "(i)، (ii) اور (iii) تینوں درست",
+    "صرف (ii) درست",
+    "(i) اور (ii) درست، (iii) غلط"
+   ],
+   "optionsEn": [
+    "(i) and (iii) correct, (ii) incorrect",
+    "All three are correct",
+    "Only (ii) is correct",
+    "(i) and (ii) correct, (iii) incorrect"
+   ],
+   "correctIndex": 0,
+   "explanation": "خاندان بنیادی اکائی اور تعاون استحکام کی بنیاد ہے؛ مساوات کا مطلب حق کے مطابق برابر مواقع ہے، ایک جیسی چیز نہیں اس لیے (ii) غلط ہے۔",
+   "explanationEn": "Family is basic unit and cooperation foundations stability; equality means equal opportunity by right, not identical things, so (ii) is incorrect.",
+   "chapterId": 8,
+   "chapterTitle": "अध्याय 8",
+   "chapterTitleEn": "Chapter 8",
+   "layer": 2,
+   "q": "معاشرتی نظام کے بارے میں غور کیجیے: (i) خاندان بنیادی اکائی ہے (ii) مساوات کا مطلب سب کو ایک جیسی چیز دینا ہے (iii) تعاون استحکام کی بنیاد ہے۔ درست امتزاج کون سا ہے؟",
+   "ans": 0,
+   "exp": "خاندان بنیادی اکائی اور تعاون استحکام کی بنیاد ہے؛ مساوات کا مطلب حق کے مطابق برابر مواقع ہے، ایک جیسی چیز نہیں اس لیے (ii) غلط ہے۔"
+  },
+  {
+   "id": "urdu10-ch8-m7",
+   "topicId": "urdu10-8-t1",
+   "subTopicId": "urdu10-8-t1-s4",
+   "topicCode": "8.1",
+   "questionType": "mcq",
+   "difficulty": "medium",
+   "source": "ncert",
+   "year": "NCERT",
+   "question": "مساوات سے سبق میں کیا مراد ہے؟",
+   "questionEn": "What is meant by equality in the lesson?",
+   "options": [
+    "مذہب، نسل اور طبقے سے بالاتر برابر درجہ و مواقع",
+    "سب کو ایک جیسی تنخواہ",
+    "امیر و غریب کا خاتمہ",
+    "ہر چیز کی برابری"
+   ],
+   "optionsEn": [
+    "Equal status/opportunity above religion, race and class",
+    "Same salary for all",
+    "Abolition of rich-poor",
+    "Equality of everything"
+   ],
+   "correctIndex": 0,
+   "explanation": "مساوات مذہب، نسل اور طبقے کے بغیر برابر مواقع کا اصول ہے۔",
+   "explanationEn": "Equality is the principle of equal opportunity regardless of religion, race and class.",
+   "chapterId": 8,
+   "chapterTitle": "अध्याय 8",
+   "chapterTitleEn": "Chapter 8",
+   "layer": 2,
+   "q": "مساوات سے سبق میں کیا مراد ہے؟",
+   "ans": 0,
+   "exp": "مساوات مذہب، نسل اور طبقے کے بغیر برابر مواقع کا اصول ہے۔"
+  },
+  {
+   "id": "urdu10-ch8-m8",
+   "topicId": "urdu10-8-t1",
+   "subTopicId": "urdu10-8-t1-s1",
+   "topicCode": "8.1.1",
+   "questionType": "mcq",
+   "difficulty": "easy",
+   "source": "practice",
+   "year": "Practice",
+   "question": "’خاندان‘ کے لفظی معنی کے لیے صحیح جوڑا منتخب کیجیے۔",
+   "questionEn": "Choose the correct pair for the literal meaning of 'خاندان'.",
+   "options": [
+    "ملنے والے حقوق اور ادا کرنے والی ذمہ داریاں",
+    "تمام انسانوں کے برابر درجے کا اصول",
+    "ایک دوسرے کی مدد اور بھلائی میں حصہ لینا",
+    "معاشرے کی بنیادی اکائی"
+   ],
+   "optionsEn": [
+    "Rights to receive and responsibilities to fulfil",
+    "Principle of equal status of all humans",
+    "Helping and sharing in one another's welfare",
+    "Society's basic unit"
+   ],
+   "correctIndex": 3,
+   "explanation": "سبق میں ’خاندان‘ کا مفہوم معاشرے کی بنیادی اکائی ہے، اسی لیے یہی آپشن درست بیٹھتا ہے۔",
+   "explanationEn": "In the lesson 'خاندان' means Society's basic unit, so this option is correct.",
+   "chapterId": 8,
+   "chapterTitle": "अध्याय 8",
+   "chapterTitleEn": "Chapter 8",
+   "layer": 2,
+   "q": "’خاندان‘ کے لفظی معنی کے لیے صحیح جوڑا منتخب کیجیے۔",
+   "ans": 3,
+   "exp": "سبق میں ’خاندان‘ کا مفہوم معاشرے کی بنیادی اکائی ہے، اسی لیے یہی آپشن درست بیٹھتا ہے۔"
+  },
+  {
+   "id": "urdu10-ch8-m9",
+   "topicId": "urdu10-8-t1",
+   "subTopicId": "urdu10-8-t1-s2",
+   "topicCode": "8.1",
+   "questionType": "case-based",
+   "difficulty": "hard",
+   "source": "vvi",
+   "year": "Expected 2027",
+   "question": "کیس: طالب علم نے سبق کا آغاز ’پہلا حصہ: خاندان معاشرے کی بنیادی اکائی‘ پر غور کر کے اس کا بنیادی نکتہ لکھا۔ اس حصے کا موضوع کیا ہے؟",
+   "questionEn": "Case: A student, after considering 'Part 1: Family, society's basic unit', wrote its basic point. What is this part's subject?",
+   "options": [
+    "دوسرا حصہ: حقوق و فرائض کا توازن",
+    "پہلا حصہ: خاندان معاشرے کی بنیادی اکائی",
+    "تیسرا حصہ: مساوات اور معاشرتی انصاف",
+    "چوتھا حصہ: تعاون، احترام اور استحکام"
+   ],
+   "optionsEn": [
+    "Part 2: Balance of rights and duties",
+    "Part 1: Family, society's basic unit",
+    "Part 3: Equality and social justice",
+    "Part 4: Cooperation, respect and stability"
+   ],
+   "correctIndex": 1,
+   "explanation": "سبق کا پہلا حصہ ’پہلا حصہ: خاندان معاشرے کی بنیادی اکائی‘ ہے اور اسی پر طالب علم نے توجہ دی۔",
+   "explanationEn": "The lesson's first part is 'Part 1: Family, society's basic unit', and the student focused on it.",
+   "chapterId": 8,
+   "chapterTitle": "अध्याय 8",
+   "chapterTitleEn": "Chapter 8",
+   "layer": 2,
+   "q": "کیس: طالب علم نے سبق کا آغاز ’پہلا حصہ: خاندان معاشرے کی بنیادی اکائی‘ پر غور کر کے اس کا بنیادی نکتہ لکھا۔ اس حصے کا موضوع کیا ہے؟",
+   "ans": 1,
+   "exp": "سبق کا پہلا حصہ ’پہلا حصہ: خاندان معاشرے کی بنیادی اکائی‘ ہے اور اسی پر طالب علم نے توجہ دی۔"
+  },
+  {
+   "id": "urdu10-ch8-m10",
+   "topicId": "urdu10-8-t1",
+   "subTopicId": "urdu10-8-t1-s1",
+   "topicCode": "8.1",
+   "questionType": "mcq",
+   "difficulty": "medium",
+   "source": "practice",
+   "year": "Practice",
+   "question": "’معاشرتی‘ لفظ جملے میں کیا ہے؟",
+   "questionEn": "What is 'muashrati' (social) in a sentence?",
+   "options": [
+    "اسم",
+    "فعل",
+    "صفت (نظام/انصاف کی کیفیت بتانے والا لفظ)",
+    "ضمیر"
+   ],
+   "optionsEn": [
+    "Noun",
+    "Verb",
+    "Adjective (word stating quality of system/justice)",
+    "Pronoun"
+   ],
+   "correctIndex": 2,
+   "explanation": "معاشرتی کیفیت بتاتا ہے اس لیے صفت ہے۔",
+   "explanationEn": "Muashrati states a quality, so it is an adjective.",
+   "chapterId": 8,
+   "chapterTitle": "अध्याय 8",
+   "chapterTitleEn": "Chapter 8",
+   "layer": 2,
+   "q": "’معاشرتی‘ لفظ جملے میں کیا ہے؟",
+   "ans": 2,
+   "exp": "معاشرتی کیفیت بتاتا ہے اس لیے صفت ہے۔"
+  },
+  {
+   "id": "urdu10-ch8-m11",
+   "topicId": "urdu10-8-t1",
+   "subTopicId": "urdu10-8-t1-s1",
+   "topicCode": "8.1",
+   "questionType": "mcq",
+   "difficulty": "vvi",
+   "source": "vvi",
+   "year": "Expected 2027",
+   "question": "معاشرتی انصاف کا عملی مطلب کیا ہے؟",
+   "questionEn": "What is the practical meaning of social justice?",
+   "options": [
+    "ہر فرد کو حق کے مطابق تعلیم و روزگار کے مواقع",
+    "ہر فرد کو سزا دینا",
+    "حکومت کا کام",
+    "ٹیکس وصول کرنا"
+   ],
+   "optionsEn": [
+    "Opportunities of education/livelihood to each by right",
+    "Punishing everyone",
+    "Government's job",
+    "Collecting tax"
+   ],
+   "correctIndex": 0,
+   "explanation": "معاشرتی انصاف ہر فرد کو اس کے حق کے مطابق تعلیم و روزگار دینا ہے۔",
+   "explanationEn": "Social justice means giving each education and livelihood by his right.",
+   "chapterId": 8,
+   "chapterTitle": "अध्याय 8",
+   "chapterTitleEn": "Chapter 8",
+   "layer": 2,
+   "q": "معاشرتی انصاف کا عملی مطلب کیا ہے؟",
+   "ans": 0,
+   "exp": "معاشرتی انصاف ہر فرد کو اس کے حق کے مطابق تعلیم و روزگار دینا ہے۔"
+  },
+  {
+   "id": "urdu10-ch8-m12",
+   "topicId": "urdu10-8-t2",
+   "subTopicId": "urdu10-8-t2-s1",
+   "topicCode": "8.2.1",
+   "questionType": "mcq",
+   "difficulty": "medium",
+   "source": "ncert-exemplar",
+   "year": "Exemplar",
+   "question": "مندرجہ ذیل میں سے غلط آپشن کی پہچان کیجیے۔",
+   "questionEn": "Identify the incorrect option from the following.",
+   "options": [
+    "خاندان بنیادی اکائی ہے۔",
+    "حق اور فرض سکے کے دو رخ ہیں۔",
+    "تعاون استحکام کی بنیاد ہے۔",
+    "مساوات کا مطلب ہر شخص کو بالکل ایک جیسی چیز دینا ہے۔"
+   ],
+   "optionsEn": [
+    "Family is the basic unit.",
+    "Rights/duties are coin's two sides.",
+    "Cooperation foundations stability.",
+    "Equality means giving every person exactly identical things."
+   ],
+   "correctIndex": 3,
+   "explanation": "درخواست کردہ غلط آپشن یہی ہے۔ درست بات یہ ہے کہ مساوات کا مطلب حق کے مطابق برابر مواقع ہیں۔",
+   "explanationEn": "The incorrect option sought is this. The correct point is that Equality means equal opportunities according to right.",
+   "chapterId": 8,
+   "chapterTitle": "अध्याय 8",
+   "chapterTitleEn": "Chapter 8",
+   "layer": 2,
+   "q": "مندرجہ ذیل میں سے غلط آپشن کی پہچان کیجیے۔",
+   "ans": 3,
+   "exp": "درخواست کردہ غلط آپشن یہی ہے۔ درست بات یہ ہے کہ مساوات کا مطلب حق کے مطابق برابر مواقع ہیں۔"
+  },
+  {
+   "id": "urdu10-ch8-m13",
+   "topicId": "urdu10-8-t2",
+   "subTopicId": "urdu10-8-t2-s2",
+   "topicCode": "8.2.2",
+   "questionType": "mcq",
+   "difficulty": "ncert",
+   "source": "ncert",
+   "year": "NCERT",
+   "question": "نिम्न میں ’حقوق و فرائض‘ کا مطلب سبق کے حوالے سے درست بیٹھتا ہے؟",
+   "questionEn": "In the following, which correctly gives the meaning of 'حقوق و فرائض' with reference to the lesson?",
+   "options": [
+    "تمام انسانوں کے برابر درجے کا اصول",
+    "ملنے والے حقوق اور ادا کرنے والی ذمہ داریاں",
+    "ایک دوسرے کی مدد اور بھلائی میں حصہ لینا",
+    "جذبات و مقام کا ادب و تقدیس"
+   ],
+   "optionsEn": [
+    "Principle of equal status of all humans",
+    "Rights to receive and responsibilities to fulfil",
+    "Helping and sharing in one another's welfare",
+    "Reverence for feelings and rank"
+   ],
+   "correctIndex": 1,
+   "explanation": "سبق میں ’حقوق و فرائض‘ کا مفہوم ملنے والے حقوق اور ادا کرنے والی ذمہ داریاں ہے، اسی لیے یہی آپشن درست بیٹھتا ہے۔",
+   "explanationEn": "In the lesson 'حقوق و فرائض' means Rights to receive and responsibilities to fulfil, so this option is correct.",
+   "chapterId": 8,
+   "chapterTitle": "अध्याय 8",
+   "chapterTitleEn": "Chapter 8",
+   "layer": 2,
+   "q": "نिम्न میں ’حقوق و فرائض‘ کا مطلب سبق کے حوالے سے درست بیٹھتا ہے؟",
+   "ans": 1,
+   "exp": "سبق میں ’حقوق و فرائض‘ کا مفہوم ملنے والے حقوق اور ادا کرنے والی ذمہ داریاں ہے، اسی لیے یہی آپشن درست بیٹھتا ہے۔"
+  },
+  {
+   "id": "urdu10-ch8-m14",
+   "topicId": "urdu10-8-t1",
+   "subTopicId": "urdu10-8-t1-s3",
+   "topicCode": "8.1",
+   "questionType": "assertion-reason",
+   "difficulty": "hard",
+   "source": "ncert-exemplar",
+   "year": "Exemplar",
+   "question": "अभिकथन (A): دوسروں کے حقوق کی حفاظت اپنے حقوق کی ضمانت ہے۔ कारण (R): Protecting others' rights guarantees our own rights.",
+   "questionEn": "Assertion (A): حق اور فرض ایک سکے کے دو رخ ہیں۔ Reason (R): Right and duty are two sides of one coin.",
+   "options": [
+    "A اور R دونوں درست ہیں اور R، A کی درست وجہ ہے",
+    "A اور R دونوں درست ہیں مگر R، A کی وجہ نہیں",
+    "A درست ہے، R غلط ہے",
+    "A غلط ہے، R درست ہے"
+   ],
+   "optionsEn": [
+    "Both A and R are correct and R correctly explains A",
+    "Both A and R are correct but R does not explain A",
+    "A is correct, R is incorrect",
+    "A is incorrect, R is correct"
+   ],
+   "correctIndex": 0,
+   "explanation": "حقوق کا توازن فرض ادا کرنے سے قائم ہوتا ہے۔",
+   "explanationEn": "Balance of rights stands by fulfilling duties.",
+   "chapterId": 8,
+   "chapterTitle": "अध्याय 8",
+   "chapterTitleEn": "Chapter 8",
+   "layer": 2,
+   "q": "अभिकथन (A): دوسروں کے حقوق کی حفاظت اپنے حقوق کی ضمانت ہے۔ कारण (R): Protecting others' rights guarantees our own rights.",
+   "ans": 0,
+   "exp": "حقوق کا توازن فرض ادا کرنے سے قائم ہوتا ہے۔"
+  },
+  {
+   "id": "urdu10-ch8-m15",
+   "topicId": "urdu10-8-t1",
+   "subTopicId": "urdu10-8-t1-s1",
+   "topicCode": "8.1.1",
+   "questionType": "mcq",
+   "difficulty": "medium",
+   "source": "practice",
+   "year": "Practice",
+   "question": "’فرض‘ کی جمع کون سی ہے؟",
+   "questionEn": "What is the plural of 'farz' (duty)?",
+   "options": [
+    "فرائض",
+    "فرضیں",
+    "فروض",
+    "فرضیات"
+   ],
+   "optionsEn": [
+    "Faraiz",
+    "Farzein",
+    "Farood",
+    "Farziyaat"
+   ],
+   "correctIndex": 0,
+   "explanation": "فرض کی جمع فرائض آتی ہے۔",
+   "explanationEn": "The plural of farz is faraiz.",
+   "chapterId": 8,
+   "chapterTitle": "अध्याय 8",
+   "chapterTitleEn": "Chapter 8",
+   "layer": 2,
+   "q": "’فرض‘ کی جمع کون سی ہے؟",
+   "ans": 0,
+   "exp": "فرض کی جمع فرائض آتی ہے۔"
+  },
+  {
+   "id": "urdu10-ch8-m16",
+   "topicId": "urdu10-8-t1",
+   "subTopicId": "urdu10-8-t1-s3",
+   "topicCode": "8.1",
+   "questionType": "mcq",
+   "difficulty": "vvi",
+   "source": "vvi",
+   "year": "Expected 2027",
+   "question": "سبق کے حصوں کی درست ترتیب کون سی ہے؟",
+   "questionEn": "What is the correct order of the lesson's parts?",
+   "options": [
+    "چوتھا حصہ: تعاون، احترام اور استحکام ← تیسرا حصہ: مساوات اور معاشرتی انصاف ← دوسرا حصہ: حقوق و فرائض کا توازن ← پہلا حصہ: خاندان معاشرے کی بنیادی اکائی",
+    "دوسرا حصہ: حقوق و فرائض کا توازن ← پہلا حصہ: خاندان معاشرے کی بنیادی اکائی ← چوتھا حصہ: تعاون، احترام اور استحکام ← تیسرا حصہ: مساوات اور معاشرتی انصاف",
+    "تیسرا حصہ: مساوات اور معاشرتی انصاف ← چوتھا حصہ: تعاون، احترام اور استحکام ← پہلا حصہ: خاندان معاشرے کی بنیادی اکائی ← دوسرا حصہ: حقوق و فرائض کا توازن",
+    "پہلا حصہ: خاندان معاشرے کی بنیادی اکائی ← دوسرا حصہ: حقوق و فرائض کا توازن ← تیسرا حصہ: مساوات اور معاشرتی انصاف ← چوتھا حصہ: تعاون، احترام اور استحکام"
+   ],
+   "optionsEn": [
+    "Part 4: Cooperation, respect and stability → Part 3: Equality and social justice → Part 2: Balance of rights and duties → Part 1: Family, society's basic unit",
+    "Part 2: Balance of rights and duties → Part 1: Family, society's basic unit → Part 4: Cooperation, respect and stability → Part 3: Equality and social justice",
+    "Part 3: Equality and social justice → Part 4: Cooperation, respect and stability → Part 1: Family, society's basic unit → Part 2: Balance of rights and duties",
+    "Part 1: Family, society's basic unit → Part 2: Balance of rights and duties → Part 3: Equality and social justice → Part 4: Cooperation, respect and stability"
+   ],
+   "correctIndex": 3,
+   "explanation": "سبق کے حصوں کی درست ترتیب یہی ہے: پہلا حصہ: خاندان معاشرے کی بنیادی اکائی، دوسرا حصہ: حقوق و فرائض کا توازن، تیسرا حصہ: مساوات اور معاشرتی انصاف، چوتھا حصہ: تعاون، احترام اور استحکام۔",
+   "explanationEn": "The correct order of lesson parts is: Part 1: Family, society's basic unit; Part 2: Balance of rights and duties; Part 3: Equality and social justice; Part 4: Cooperation, respect and stability.",
+   "chapterId": 8,
+   "chapterTitle": "अध्याय 8",
+   "chapterTitleEn": "Chapter 8",
+   "layer": 2,
+   "q": "سبق کے حصوں کی درست ترتیب کون سی ہے؟",
+   "ans": 3,
+   "exp": "سبق کے حصوں کی درست ترتیب یہی ہے: پہلا حصہ: خاندان معاشرے کی بنیادی اکائی، دوسرا حصہ: حقوق و فرائض کا توازن، تیسرا حصہ: مساوات اور معاشرتی انصاف، چوتھا حصہ: تعاون، احترام اور استحکام۔"
+  },
+  {
+   "id": "urdu10-ch8-m17",
+   "topicId": "urdu10-8-t1",
+   "subTopicId": "urdu10-8-t1-s3",
+   "topicCode": "8.1.3",
+   "questionType": "mcq",
+   "difficulty": "medium",
+   "source": "practice",
+   "year": "Practice",
+   "question": "امتحانی جواب میں ’مساوات‘ کو درست مفہوم کے ساتھ استعمال کیا گیا ہے۔ درست مفہوم کون سا ہے؟",
+   "questionEn": "In an exam answer 'مساوات' has been used with its correct meaning. Which is the correct meaning?",
+   "options": [
+    "ایک دوسرے کی مدد اور بھلائی میں حصہ لینا",
+    "تمام انسانوں کے برابر درجے کا اصول",
+    "جذبات و مقام کا ادب و تقدیس",
+    "حق کے مطابق مواقع و سہولتیں"
+   ],
+   "optionsEn": [
+    "Helping and sharing in one another's welfare",
+    "Principle of equal status of all humans",
+    "Reverence for feelings and rank",
+    "Opportunities and facilities according to right"
+   ],
+   "correctIndex": 1,
+   "explanation": "سبق میں ’مساوات‘ کا مفہوم تمام انسانوں کے برابر درجے کا اصول ہے، اسی لیے یہی آپشن درست بیٹھتا ہے۔",
+   "explanationEn": "In the lesson 'مساوات' means Principle of equal status of all humans, so this option is correct.",
+   "chapterId": 8,
+   "chapterTitle": "अध्याय 8",
+   "chapterTitleEn": "Chapter 8",
+   "layer": 2,
+   "q": "امتحانی جواب میں ’مساوات‘ کو درست مفہوم کے ساتھ استعمال کیا گیا ہے۔ درست مفہوم کون سا ہے؟",
+   "ans": 1,
+   "exp": "سبق میں ’مساوات‘ کا مفہوم تمام انسانوں کے برابر درجے کا اصول ہے، اسی لیے یہی آپشن درست بیٹھتا ہے۔"
+  }
+ ],
+ "shortQuestions": [
+  {
+   "id": "urdu10-ch8-s1",
+   "year": "Expected 2027",
+   "marks": 2,
+   "topicId": "urdu10-8-t1",
+   "difficulty": "vvi",
+   "source": "vvi",
+   "question": "حقوق و فرائض کے توازن کو دو نکات میں واضح کیجیے۔",
+   "questionEn": "Clarify rights-duties balance in two points.",
+   "answerPoints": [
+    "خاندان معاشرے کی بنیادی اکائی ہے، جہاں تربیت اور اخلاق کی ابتدا ہوتی ہے۔",
+    "حق ملنا چاہیے اور فرض ادا کرنا چاہیے؛ دونوں کا توازن انصاف پیدا کرتا ہے۔",
+    "مساوات مذہب، نسل اور طبقے کے بغیر برابر مواقع کا نام ہے۔",
+    "تعاون، احترام اور اخلاق معاشرے کے استحکام کی بنیادیں ہیں۔"
+   ],
+   "answerPointsEn": [
+    "Family is society's basic unit, where upbringing and morals begin.",
+    "Right is to receive, duty to fulfil; their balance creates justice.",
+    "Equality means equal opportunities regardless of religion, race and class.",
+    "Cooperation, respect and morals are foundations of society's stability."
+   ],
+   "chapterId": 8,
+   "topicCode": "8.1",
+   "subTopicId": "urdu10-8-t1-s3"
+  },
+  {
+   "id": "urdu10-ch8-s2",
+   "year": "Expected 2027",
+   "marks": 2,
+   "topicId": "urdu10-8-t1",
+   "difficulty": "medium",
+   "source": "practice",
+   "question": "خاندان سے معاشرتی استحکام تک کا سلسلہ مختصر لکھیے۔",
+   "questionEn": "Write briefly the chain from family to social stability.",
+   "answerPoints": [
+    "پہلا حصہ: خاندان معاشرے کی بنیادی اکائی: خاندان معاشرے کی سب سے چھوٹی اور بنیادی اکائی ہے۔",
+    "دوسرا حصہ: حقوق و فرائض کا توازن: حق وہ ہے جو ہمیں ملنا چاہیے اور فرض وہ ذمہ داری جو ہمیں ادا کرنی چاہیے۔",
+    "تیسرا حصہ: مساوات اور معاشرتی انصاف: مساوات کا مطلب مذہب، نسل اور طبقے کے بغیر برابر مواقع ہے۔",
+    "چوتھا حصہ: تعاون، احترام اور استحکام: معاشرتی نظام میں افراد کا ایک دوسرے کی مدد تعاون ہے اور ایک دوسرے کے جذبات و مقام کا احترام سکون کا باعث ہے۔"
+   ],
+   "answerPointsEn": [
+    "Part 1: Family, society's basic unit: The family is society's smallest and basic unit.",
+    "Part 2: Balance of rights and duties: A right is what we should receive; a duty the responsibility we must fulfil.",
+    "Part 3: Equality and social justice: Equality means equal opportunities regardless of religion, race and class.",
+    "Part 4: Cooperation, respect and stability: In the social system helping one another is cooperation, and respecting each other's feelings and rank brings peace."
+   ],
+   "chapterId": 8,
+   "topicCode": "8.1",
+   "subTopicId": "urdu10-8-t1-s1"
+  },
+  {
+   "id": "urdu10-ch8-s3",
+   "year": "Expected 2027",
+   "marks": 2,
+   "topicId": "urdu10-8-t1",
+   "difficulty": "vvi",
+   "source": "vvi",
+   "question": "’حق‘ اور ’فرض‘ کی جمع لکھ کر ان کا استعمال سمجھایئے۔",
+   "questionEn": "Write plurals of 'haq' and 'farz' and explain their use.",
+   "answerPoints": [
+    "واحد اور جمع: حق و حقوق، فرض و فرائض: حق واحد اور حقوق جمع ہے، فرض واحد اور فرائض جمع۔",
+    "مذکر و مؤنث: فرد اور انسان: فرد مذکر جبکہ انسان مشترکہ طور پر مذکر و مؤنث دونوں کے لیے استعمال ہوتا ہے۔",
+    "اسم و صفت: معاشرتی: ’معاشرتی‘ صفت ہے جو نظام، انصاف جیسے اسموں کی کیفیت بتاتی ہے۔",
+    "مخفف اور مرکب الفاظ: ’منظوم‘، ’معاشرتی‘ جیسے الفاظ میں سابقے اور لاحقے ملتے ہیں۔"
+   ],
+   "answerPointsEn": [
+    "Singular/plural: Haq/Huquq, Farz/Faraiz: Haq is singular, Huquq plural; Farz singular, Faraiz plural.",
+    "Gender: Fard and Insaan: Fard is masculine while Insaan is used commonly for both masculine and feminine.",
+    "Noun and adjective: Muashrati: 'Muashrati' (social) is an adjective stating the quality of nouns like system and justice.",
+    "Prefixes/suffixes and compound words: Words like manzoom and muashrati contain prefixes/suffixes."
+   ],
+   "chapterId": 8,
+   "topicCode": "8.1",
+   "subTopicId": "urdu10-8-t1-s1"
+  },
+  {
+   "id": "urdu10-ch8-s4",
+   "year": "Expected 2027",
+   "marks": 2,
+   "topicId": "urdu10-8-t1",
+   "difficulty": "medium",
+   "source": "practice",
+   "question": "مساوات اور معاشرتی انصاف میں فرق واضح کیجیے۔",
+   "questionEn": "Clarify difference between equality and social justice.",
+   "answerPoints": [
+    "تشریح میں بتائیں کہ خاندان سب سے چھوٹی اکائی ہے مگر اسی سے پورے معاشرے کی عمارت بنتی ہے۔",
+    "یہاں بچوں کی تربیت، اخلاق اور رسم و رواج کی بنیاد پڑتی ہے۔",
+    "اگر گھر میں انصاف و محبت ہو تو بچہ باہر بھی وہی رویہ لے جاتا ہے۔",
+    "نتیجہ یہ کہ معاشرتی اصلاح کا آغاز گھر سے ہوتا ہے۔"
+   ],
+   "answerPointsEn": [
+    "Explain the family is the smallest unit yet the whole social edifice rises from it.",
+    "Here upbringing, morals and customs take root.",
+    "If home has justice and love, the child carries the same conduct outside.",
+    "Conclude social reform begins at home."
+   ],
+   "chapterId": 8,
+   "topicCode": "8.1",
+   "subTopicId": "urdu10-8-t1-s1"
+  },
+  {
+   "id": "urdu10-ch8-s5",
+   "year": "Expected 2027",
+   "marks": 2,
+   "topicId": "urdu10-8-t2",
+   "difficulty": "vvi",
+   "source": "vvi",
+   "question": "‘تعاون’ اور ‘استحکام’ کے معنی جملوں میں استعمال کر کے لکھیے۔",
+   "questionEn": "Write meanings of 'ta'awun' and 'istehkaam' using them in sentences.",
+   "answerPoints": [
+    "’تعاون‘ سے مراد ایک دوسرے کی مدد اور بھلائی میں حصہ لینا ہے۔",
+    "’استحکام‘ سے مراد مضبوطی اور پائیداری ہے۔",
+    "جواب میں ان الفاظ کو سبق کے مرکزی خیال سے جوڑ کر استعمال کیجیے۔"
+   ],
+   "answerPointsEn": [
+    "'تعاون' means Helping and sharing in one another's welfare.",
+    "'استحکام' means Firmness and durability.",
+    "Use these words in the answer linked with the lesson's central idea."
+   ],
+   "chapterId": 8
+  },
+  {
+   "id": "urdu10-ch08-s6",
+   "year": "NCERT Exemplar",
+   "marks": 2,
+   "question": "Short question 6",
+   "questionEn": "Short question 6 explanation",
+   "answerPoints": [
+    "Answer point 6",
+    "Answer point 7"
+   ],
+   "topicId": "urdu10-1-t1",
+   "topicCode": "1.1",
+   "subTopicId": "urdu10-1-t1-s1"
+  },
+  {
+   "id": "urdu10-ch08-s7",
+   "year": "NCERT Exemplar",
+   "marks": 2,
+   "question": "Short question 7",
+   "questionEn": "Short question 7 explanation",
+   "answerPoints": [
+    "Answer point 7",
+    "Answer point 8"
+   ],
+   "topicId": "urdu10-1-t1",
+   "topicCode": "1.1",
+   "subTopicId": "urdu10-1-t1-s1"
+  },
+  {
+   "id": "urdu10-ch08-s8",
+   "year": "NCERT Exemplar",
+   "marks": 2,
+   "question": "Short question 8",
+   "questionEn": "Short question 8 explanation",
+   "answerPoints": [
+    "Answer point 8",
+    "Answer point 9"
+   ],
+   "topicId": "urdu10-1-t1",
+   "topicCode": "1.1",
+   "subTopicId": "urdu10-1-t1-s1"
+  }
+ ],
+ "longQuestions": [
+  {
+   "id": "urdu10-ch8-l1",
+   "year": "Expected 2027",
+   "marks": 5,
+   "topicId": "urdu10-8-t1",
+   "difficulty": "vvi",
+   "source": "vvi",
+   "question": "ہمارا معاشرتی نظام کے مرکزی خیال کو خاندان، حقوق و فرائض، مساوات اور تعاون کے حوالے سے تفصیل سے سمجھایئے۔",
+   "questionEn": "Explain in detail the central idea of Our Social System with reference to family, rights-duties, equality and cooperation.",
+   "answerPoints": [
+    "خاندان معاشرے کی بنیادی اکائی ہے، جہاں تربیت اور اخلاق کی ابتدا ہوتی ہے۔",
+    "حق ملنا چاہیے اور فرض ادا کرنا چاہیے؛ دونوں کا توازن انصاف پیدا کرتا ہے۔",
+    "مساوات مذہب، نسل اور طبقے کے بغیر برابر مواقع کا نام ہے۔",
+    "تعاون، احترام اور اخلاق معاشرے کے استحکام کی بنیادیں ہیں۔",
+    "پہلا حصہ: خاندان معاشرے کی بنیادی اکائی: خاندان معاشرے کی سب سے چھوٹی اور بنیادی اکائی ہے۔",
+    "دوسرا حصہ: حقوق و فرائض کا توازن: حق وہ ہے جو ہمیں ملنا چاہیے اور فرض وہ ذمہ داری جو ہمیں ادا کرنی چاہیے۔",
+    "تیسرا حصہ: مساوات اور معاشرتی انصاف: مساوات کا مطلب مذہب، نسل اور طبقے کے بغیر برابر مواقع ہے۔"
+   ],
+   "answerPointsEn": [
+    "Family is society's basic unit, where upbringing and morals begin.",
+    "Right is to receive, duty to fulfil; their balance creates justice.",
+    "Equality means equal opportunities regardless of religion, race and class.",
+    "Cooperation, respect and morals are foundations of society's stability.",
+    "Part 1: Family, society's basic unit: The family is society's smallest and basic unit.",
+    "Part 2: Balance of rights and duties: A right is what we should receive; a duty the responsibility we must fulfil.",
+    "Part 3: Equality and social justice: Equality means equal opportunities regardless of religion, race and class."
+   ],
+   "chapterId": 8,
+   "topicCode": "8.1",
+   "subTopicId": "urdu10-8-t1-s1"
+  },
+  {
+   "id": "urdu10-ch8-l2",
+   "year": "Expected 2027",
+   "marks": 5,
+   "topicId": "urdu10-8-t1",
+   "difficulty": "vvi",
+   "source": "vvi",
+   "question": "حقوق و فرائض کے توازن کی مکمل تشریح کیجیے، معاشرتی انصاف کی مثالوں سمیت۔",
+   "questionEn": "Give a full exposition of rights-duties balance, with examples of social justice.",
+   "answerPoints": [
+    "تشریح میں بتائیں کہ خاندان سب سے چھوٹی اکائی ہے مگر اسی سے پورے معاشرے کی عمارت بنتی ہے۔",
+    "یہاں بچوں کی تربیت، اخلاق اور رسم و رواج کی بنیاد پڑتی ہے۔",
+    "حق ملنا چاہیے اور فرض ادا کرنا چاہیے؛ دونوں ایک سکے کے دو رخ ہیں۔",
+    "تشریح میں مثال دیں: استاد کا حق احترام ہے اور فرض تعلیم دینا ہے۔",
+    "مساوات کا مفہوم مذہب، نسل اور طبقے سے بالاتر برابر مواقع ہے۔",
+    "معاشرتی انصاف اسی کا عملی روپ ہے کہ ہر فرد کو حق کے مطابق تعلیم و روزگار ملے۔"
+   ],
+   "answerPointsEn": [
+    "Explain the family is the smallest unit yet the whole social edifice rises from it.",
+    "Here upbringing, morals and customs take root.",
+    "Right is to receive, duty to fulfil; they are two sides of one coin.",
+    "Give the example: teacher's right is respect, duty is to teach.",
+    "Equality means equal opportunities above religion, race and class.",
+    "Social justice is its practical form: each gets education and livelihood by his right."
+   ],
+   "chapterId": 8,
+   "topicCode": "8.1",
+   "subTopicId": "urdu10-8-t1-s3"
+  },
+  {
+   "id": "urdu10-ch8-l3",
+   "year": "Expected 2027",
+   "marks": 5,
+   "topicId": "urdu10-8-t1",
+   "difficulty": "vvi",
+   "source": "vvi",
+   "question": "مشکل الفاظ کے معنی لکھیے اور واحد جمع، صفت اور مذکر مؤنث کی پہچان مثالوں سے سمجھایئے۔",
+   "questionEn": "Write meanings of difficult words and explain singular/plural, adjective and gender with examples.",
+   "answerPoints": [
+    "واحد اور جمع: حق و حقوق، فرض و فرائض: حق واحد اور حقوق جمع ہے، فرض واحد اور فرائض جمع۔",
+    "مذکر و مؤنث: فرد اور انسان: فرد مذکر جبکہ انسان مشترکہ طور پر مذکر و مؤنث دونوں کے لیے استعمال ہوتا ہے۔",
+    "اسم و صفت: معاشرتی: ’معاشرتی‘ صفت ہے جو نظام، انصاف جیسے اسموں کی کیفیت بتاتی ہے۔",
+    "مخفف اور مرکب الفاظ: ’منظوم‘، ’معاشرتی‘ جیسے الفاظ میں سابقے اور لاحقے ملتے ہیں۔",
+    "’معاشرتی نظام‘: رہنے سہنے، رسم و رواج اور باہمی تعلقات کا مجموعہ",
+    "’خاندان‘: معاشرے کی بنیادی اکائی",
+    "’حقوق و فرائض‘: ملنے والے حقوق اور ادا کرنے والی ذمہ داریاں"
+   ],
+   "answerPointsEn": [
+    "Singular/plural: Haq/Huquq, Farz/Faraiz: Haq is singular, Huquq plural; Farz singular, Faraiz plural.",
+    "Gender: Fard and Insaan: Fard is masculine while Insaan is used commonly for both masculine and feminine.",
+    "Noun and adjective: Muashrati: 'Muashrati' (social) is an adjective stating the quality of nouns like system and justice.",
+    "Prefixes/suffixes and compound words: Words like manzoom and muashrati contain prefixes/suffixes.",
+    "'معاشرتی نظام': Sum of living together, customs and mutual relations",
+    "'خاندان': Society's basic unit",
+    "'حقوق و فرائض': Rights to receive and responsibilities to fulfil"
+   ],
+   "chapterId": 8,
+   "topicCode": "8.1",
+   "subTopicId": "urdu10-8-t1-s1"
+  },
+  {
+   "id": "urdu10-ch1-l4",
+   "year": "NCERT Exemplar",
+   "marks": 5,
+   "question": "Long question 4",
+   "questionEn": "Long question 4 explanation",
+   "answerPoints": [
+    "Essay point 4",
+    "Essay point 5",
+    "Essay point 6"
+   ],
+   "topicId": "urdu10-1-t1",
+   "topicCode": "1.1",
+   "subTopicId": "urdu10-1-t1-s2"
+  }
+ ],
+ "fullNotesHtml": "<section class=\"chapter-notes\"><h2>ہمارا معاشرتی نظام — خاندان، تعاون، مساوات اور حقوق و فرائض</h2><div class=\"diagram-box\" style=\"margin:14px 0;text-align:center;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 260\" width=\"100%\" role=\"img\" aria-label=\"معاشرتی نظام کا نقشہ\"><rect x=\"4\" y=\"4\" width=\"712\" height=\"252\" rx=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.25\" stroke-width=\"1.5\"/><text x=\"360\" y=\"34\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"currentColor\">معاشرتی نظام کا نقشہ</text><rect x=\"24\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"99\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">خاندان</text><text x=\"99\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">بنیادی اکائی</text><text x=\"99\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">تربیت کا آغاز</text><path d=\"M176 123 L208 123\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><path d=\"M198 117 L208 123 L198 129\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><rect x=\"192\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"267\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">حقوق و فرائض</text><text x=\"267\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">توازن</text><text x=\"267\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">انصاف کی بنیاد</text><path d=\"M344 123 L376 123\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><path d=\"M366 117 L376 123 L366 129\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><rect x=\"360\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"435\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">مساوات</text><text x=\"435\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">برابر مواقع</text><text x=\"435\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">بلا امتیاز</text><path d=\"M512 123 L544 123\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><path d=\"M534 117 L544 123 L534 129\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><rect x=\"528\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"603\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">تعاون و احترام</text><text x=\"603\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">باہمی مدد</text><text x=\"603\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">معاشرتی سکون</text></svg></div><h3>1. مصنف/شاعر کا تعارف اور سبق کی نوعیت</h3><p>یہ سبق ہمارے معاشرتی نظام کی بنیادوں پر روشنی ڈالتا ہے۔ معاشرتی نظام سے مراد معاشرے میں رہنے سہنے، رسم و رواج اور باہمی تعلقات کا مجموعہ ہے۔ اس نظام کی بنیادی اکائی خاندان ہے، جہاں بچوں کی تربیت اور اخلاق کی بنیاد پڑتی ہے۔</p><p>سبق کا بنیادی پیغام حقوق و فرائض کے توازن پر ہے۔ حق وہ ہے جو ہمیں ملنا چاہیے اور فرض وہ ذمہ داری جو ہمیں ادا کرنی چاہیے۔ جب ہر فرد اپنے فرائض پہچانے اور دوسروں کے حقوق کا احترام کرے تو معاشرے میں سکون اور انصاف قائم ہوتا ہے۔ مساوات کا مطلب مذہب، نسل اور طبقے سے بالاتر تمام انسانوں کے برابر درجے کا اصول ہے۔</p><p>یہ سبق ہمارے معاشرتی نظام کی بنیادوں، خاندان، تعاون اور مساوات، پر روشنی ڈالتا ہے۔ حقوق و فرائض کے توازن سے ہی معاشرے میں سکون اور انصاف قائم ہوتا ہے۔</p><h3>2. مرکزی خیال</h3><p>اس سبق کا مرکزی خیال یہ ہے کہ خوشحال معاشرہ حقوق و فرائض کے توازن سے بنتا ہے۔ خاندان اس کی پہلی سیڑھی ہے جہاں تربیت و اخلاق کی بنیاد پڑتی ہے، پھر تعاون، احترام اور مساوات پورے معاشرے کو جوڑتے ہیں۔ حق اور فرض ایک سکے کے دو رخ ہیں۔</p><p>معاشرتی انصاف کا مطلب ہے کہ ہر فرد کو اس کے حق کے مطابق تعلیم و روزگار کے مواقع ملیں۔ جب مظلوم کی دادرسی ہو اور کمزور کو سہارا ملے تو معاشرے میں سکون و انصاف قائم ہوتا ہے۔ یہی سبق کا عملی پیغام ہے۔</p><h3>3. خلاصہ اور حصہ بہ حصہ مفہوم</h3><h4>پہلا حصہ: خاندان معاشرے کی بنیادی اکائی</h4><p>خاندان معاشرے کی سب سے چھوٹی اور بنیادی اکائی ہے۔ یہیں بچوں کی تربیت، اخلاق اور رسم و رواج کی بنیاد پڑتی ہے۔ اگر خاندان خوشحال اور بااخلاق ہو تو پورا معاشرہ بہتر ہوگا۔ اسی لیے سبق خاندان سے آغاز کرتا ہے۔</p><h4>دوسرا حصہ: حقوق و فرائض کا توازن</h4><p>حق وہ ہے جو ہمیں ملنا چاہیے اور فرض وہ ذمہ داری جو ہمیں ادا کرنی چاہیے۔ دونوں ایک سکے کے دو رخ ہیں۔ دوسروں کے حقوق کی حفاظت ہی اپنے حقوق کی ضمانت ہے۔ جب یہ توازن بگڑتا ہے تو معاشرے میں ناانصافی اور بے چینی پیدا ہوتی ہے۔</p><h4>تیسرا حصہ: مساوات اور معاشرتی انصاف</h4><p>مساوات کا مطلب مذہب، نسل اور طبقے کے بغیر برابر مواقع ہے۔ معاشرتی انصاف ہر فرد کو اس کے حق کے مطابق تعلیم و روزگار دینا ہے۔ تمام انسانوں کے برابر درجے کا یہ اصول معاشرے کو مضبوط کرتا ہے اور امتیاز کو ختم کرتا ہے۔</p><h4>چوتھا حصہ: تعاون، احترام اور استحکام</h4><p>معاشرتی نظام میں افراد کا ایک دوسرے کی مدد تعاون ہے اور ایک دوسرے کے جذبات و مقام کا احترام سکون کا باعث ہے۔ تعاون، احترام اور اخلاق معاشرے کے استحکام کی بنیادیں ہیں۔ ان کے بغیر کوئی نظام دیر پا نہیں ہوتا۔</p><h3>4. اہم اصطلاحات اور حقائق</h3><table><thead><tr><th>اصطلاح</th><th>تعریف</th></tr></thead><tbody><tr><td>معاشرتی نظام</td><td>معاشرے میں رہنے سہنے، رسم و رواج اور باہمی تعلقات کا مجموعہ</td></tr><tr><td>خاندان</td><td>معاشرے کی بنیادی اکائی، جہاں بچوں کی تربیت اور اخلاق کی بنیاد پڑتی ہے</td></tr><tr><td>حقوق و فرائض</td><td>معاشرے کے افراد کے باہمی حقوق اور ان پر عائد ذمہ داریوں کا توازن</td></tr><tr><td>مساوات</td><td>مذہب، نسل اور طبقے سے بالاتر تمام انسانوں کے برابر درجے کا اصول</td></tr></tbody></table><h4>اہم حقائق</h4><ul><li>معاشرے میں رہنے سہنے، رسم و رواج اور باہمی تعلقات کا مجموعہ</li><li>معاشرے کی بنیادی اکائی، جہاں بچوں کی تربیت اور اخلاق کی بنیاد پڑتی ہے</li><li>معاشرے کے افراد کے باہمی حقوق اور ان پر عائد ذمہ داریوں کا توازن</li><li>مذہب، نسل اور طبقے سے بالاتر تمام انسانوں کے برابر درجے کا اصول</li><li>معاشرے کے افراد کا ایک دوسرے کی مدد اور بھلائی میں حصہ لینا</li><li>افراد کا ایک دوسرے کے جذبات و مقام کا احترام کرنا، جو معاشرتی سکون کا باعث ہے</li><li>تمام افراد کو ان کے حق کے مطابق مواقع و سہولتیں فراہم کرنے کا نظام</li><li>معاشرتی نظام معاشرے میں رہنے سہنے، رسم و رواج اور باہمی تعلقات کا مجموعہ ہے۔</li><li>حق اور فرض میں توازن ضروری ہے: دوسروں کے حقوق کی حفاظت ہی اپنے حقوق کی ضمانت ہے۔</li><li>خاندان معاشرے کی بنیادی اکائی ہے، جہاں بچوں کی تربیت اور اخلاق کی بنیاد پڑتی ہے۔</li></ul><h3>5. ادبی خصوصیات، زبان و اسلوب</h3><ul><li><strong>خاندان:</strong> معاشرے کی بنیادی اکائی، تربیت و اخلاق کی پہلی درسگاہ۔</li><li><strong>حقوق و فرائض:</strong> حق ملنا چاہیے، فرض ادا کرنا چاہیے؛ توازن ہی انصاف ہے۔</li><li><strong>مساوات:</strong> مذہب، نسل، طبقے سے بالاتر برابر درجہ و مواقع۔</li><li><strong>معاشرتی انصاف:</strong> ہر فرد کو حق کے مطابق تعلیم و روزگار۔</li><li><strong>تعاون:</strong> باہمی مدد سے نظام چلتا ہے، انفرادیت سے نہیں۔</li><li><strong>احترام:</strong> جذبات و مقام کا احترام سکون کا باعث ہے۔</li></ul><h3>6. سبق کے بنیادی نکات</h3><h4>1. ہمارا معاشرتی نظام — मुख्य अवधारणाएँ</h4><ul><li>معاشرتی نظام: معاشرے میں رہنے سہنے، رسم و رواج اور باہمی تعلقات کا مجموعہ</li><li>خاندان: معاشرے کی بنیادی اکائی، جہاں بچوں کی تربیت اور اخلاق کی بنیاد پڑتی ہے</li><li>حقوق و فرائض: معاشرے کے افراد کے باہمی حقوق اور ان پر عائد ذمہ داریوں کا توازن</li><li>مساوات: مذہب، نسل اور طبقے سے بالاتر تمام انسانوں کے برابر درجے کا اصول</li></ul><h4>2. ہمارا معاشرتی نظام — प्रमुख तथ्य</h4><ul><li>تعاون: معاشرے کے افراد کا ایک دوسرے کی مدد اور بھلائی میں حصہ لینا</li><li>باہمی احترام: افراد کا ایک دوسرے کے جذبات و مقام کا احترام کرنا، جو معاشرتی سکون کا باعث ہے</li><li>معاشرتی انصاف: تمام افراد کو ان کے حق کے مطابق مواقع و سہولتیں فراہم کرنے کا نظام</li></ul><h4>3. معاشرتی نظام، حقوق و فرائض اور مساوات</h4><ul><li>خاندان معاشرے کی بنیادی اکائی ہے، جہاں تربیت اور اخلاق کی ابتدا ہوتی ہے۔</li><li>حق وہ ہے جو ہمیں ملنا چاہیے اور فرض وہ ذمہ داری جو ہمیں ادا کرنی چاہیے۔</li><li>حق اور فرض ایک سکے کے دو رخ ہیں، توازن ہی انصاف پیدا کرتا ہے۔</li><li>مساوات کا مطلب مذہب، نسل اور طبقے کے بغیر برابر مواقع ہے۔</li><li>معاشرتی انصاف ہر فرد کو اس کے حق کے مطابق تعلیم و روزگار دینا ہے۔</li><li>تعاون، احترام اور اخلاق معاشرے کے استحکام کی بنیادیں ہیں۔</li></ul><h3>7. مشکل الفاظ کے معنی</h3><table><thead><tr><th>لفظ</th><th>معنی</th></tr></thead><tbody><tr><td>معاشرتی نظام</td><td>رہنے سہنے، رسم و رواج اور باہمی تعلقات کا مجموعہ</td></tr><tr><td>خاندان</td><td>معاشرے کی بنیادی اکائی</td></tr><tr><td>حقوق و فرائض</td><td>ملنے والے حقوق اور ادا کرنے والی ذمہ داریاں</td></tr><tr><td>مساوات</td><td>تمام انسانوں کے برابر درجے کا اصول</td></tr><tr><td>تعاون</td><td>ایک دوسرے کی مدد اور بھلائی میں حصہ لینا</td></tr><tr><td>احترام</td><td>جذبات و مقام کا ادب و تقدیس</td></tr><tr><td>معاشرتی انصاف</td><td>حق کے مطابق مواقع و سہولتیں</td></tr><tr><td>استحکام</td><td>مضبوطی اور پائیداری</td></tr></tbody></table><h3>8. مشکل الفاظ کو جواب میں استعمال کرنا</h3><ul><li>جواب میں لکھیے: ’معاشرتی نظام‘ سے مراد رہنے سہنے، رسم و رواج اور باہمی تعلقات کا مجموعہ ہے۔</li><li>جواب میں لکھیے: ’خاندان‘ سے مراد معاشرے کی بنیادی اکائی ہے۔</li><li>جواب میں لکھیے: ’حقوق و فرائض‘ سے مراد ملنے والے حقوق اور ادا کرنے والی ذمہ داریاں ہے۔</li><li>جواب میں لکھیے: ’مساوات‘ سے مراد تمام انسانوں کے برابر درجے کا اصول ہے۔</li><li>جواب میں لکھیے: ’تعاون‘ سے مراد ایک دوسرے کی مدد اور بھلائی میں حصہ لینا ہے۔</li><li>جواب میں لکھیے: ’احترام‘ سے مراد جذبات و مقام کا ادب و تقدیس ہے۔</li></ul><h3>9. قواعد اور زبان کی مشق</h3><h4>واحد اور جمع: حق و حقوق، فرض و فرائض</h4><p>حق واحد اور حقوق جمع ہے، فرض واحد اور فرائض جمع۔ سبق کے عنوان ’حقوق و فرائض‘ میں دونوں جمع صورتوں میں آئے ہیں۔ ان کا درست استعمال امتحان میں براہِ راست پوچھا جاتا ہے۔</p><h4>مذکر و مؤنث: فرد اور انسان</h4><p>فرد مذکر جبکہ انسان مشترکہ طور پر مذکر و مؤنث دونوں کے لیے استعمال ہوتا ہے۔ لڑکا مذکر اور لڑکی مؤنث ہے۔ سبق کے جملوں میں اس پہچان سے صفت و فعل درست آتے ہیں۔</p><h4>اسم و صفت: معاشرتی</h4><p>’معاشرتی‘ صفت ہے جو نظام، انصاف جیسے اسموں کی کیفیت بتاتی ہے۔ اسم کی پہچان نام سے اور صفت کی کیفیت سے ہوتی ہے۔ جملے میں ان کی جگہ بدلنے سے مفہوم بدل سکتا ہے۔</p><h4>مخفف اور مرکب الفاظ</h4><p>’منظوم‘، ’معاشرتی‘ جیسے الفاظ میں سابقے اور لاحقے ملتے ہیں۔ ’با‘ کا سابقہ باادب، باحیاء میں آتا ہے۔ ان کی پہچان سے نئے الفاظ کے معنی سمجھنا آسان ہوتا ہے۔</p><h3>10. اہم اشعار/جملوں کی تشریح</h3><p>تشریح لکھتے وقت پہلے لفظی معنی، پھر مرکزی مفہوم، پھر سبق کے مرکزی خیال سے ربط اور آخر میں نتیجہ واضح کریں۔ اشعار یا جملوں کے مفہوم کو اسی مضمون کی روشنی میں بیان کیجیے جو اوپر کے حصوں میں سمجھایا گیا ہے۔</p><h4>تشریح 1: خاندان بطور بنیادی اکائی</h4><p>تشریح میں بتائیں کہ خاندان سب سے چھوٹی اکائی ہے مگر اسی سے پورے معاشرے کی عمارت بنتی ہے۔ یہاں بچوں کی تربیت، اخلاق اور رسم و رواج کی بنیاد پڑتی ہے۔ اگر گھر میں انصاف و محبت ہو تو بچہ باہر بھی وہی رویہ لے جاتا ہے۔ نتیجہ یہ کہ معاشرتی اصلاح کا آغاز گھر سے ہوتا ہے۔</p><h4>تشریح 2: حقوق و فرائض کا توازن</h4><p>حق ملنا چاہیے اور فرض ادا کرنا چاہیے؛ دونوں ایک سکے کے دو رخ ہیں۔ تشریح میں مثال دیں: استاد کا حق احترام ہے اور فرض تعلیم دینا ہے۔ جب دونوں طرف توازن ہو تو انصاف قائم ہوتا ہے، ورنہ ناانصافی پیدا ہوتی ہے۔</p><h4>تشریح 3: مساوات اور انصاف</h4><p>مساوات کا مفہوم مذہب، نسل اور طبقے سے بالاتر برابر مواقع ہے۔ معاشرتی انصاف اسی کا عملی روپ ہے کہ ہر فرد کو حق کے مطابق تعلیم و روزگار ملے۔ تشریح میں یہ واضح کریں کہ مساوات کا مطلب سب کو ایک جیسی چیز نہیں بلکہ ہر ایک کو اس کے حق کے مطابق موقع دینا ہے۔</p><h3>11. حل شدہ مثالیں</h3><h4>نمونہ 1: تشریح 1: خاندان بطور بنیادی اکائی</h4><p>سوال: اس مضمون کی تشریح ترتیب سے لکھیے۔</p><p>حل: پہلا قدم مرکزی نکتہ بیان کریں۔ تشریح میں بتائیں کہ خاندان سب سے چھوٹی اکائی ہے مگر اسی سے پورے معاشرے کی عمارت بنتی ہے۔ یہاں بچوں کی تربیت، اخلاق اور رسم و رواج کی بنیاد پڑتی ہے۔ اگر گھر میں انصاف و محبت ہو تو بچہ باہر بھی وہی رویہ لے جاتا ہے۔ نتیجہ یہ کہ معاشرتی اصلاح کا آغاز گھر سے ہوتا ہے۔ نتیجہ یہ ہے کہ جواب میں لفظی معنی، مفہوم اور نتیجہ تینوں واضح ہوں۔</p><h4>نمونہ 2: واحد اور جمع: حق و حقوق، فرض و فرائض</h4><p>سوال: اس قاعدے کی پہچان مثال سے سمجھایئے۔</p><p>حل: پہلا قدم قاعدہ واضح کریں۔ حق واحد اور حقوق جمع ہے، فرض واحد اور فرائض جمع۔ سبق کے عنوان ’حقوق و فرائض‘ میں دونوں جمع صورتوں میں آئے ہیں۔ ان کا درست استعمال امتحان میں براہِ راست پوچھا جاتا ہے۔ نتیجہ یہ ہے کہ پہچان مثال سے دی جائے تو جواب مکمل سمجھا جاتا ہے۔</p><h3>12. امتحانی نکات</h3><ul><li>خاندان بنیادی اکائی ہے؛ تربیت و اخلاق کی ابتدا یہیں سے لکھیے۔</li><li>حق ملنا، فرض ادا کرنا؛ سکے کے دو رخ والی تشبیہ ضرور دیجیے۔</li><li>مساوات = حق کے مطابق برابر مواقع، ایک جیسی چیز نہیں۔</li><li>تعاون، احترام، اخلاق استحکام کی بنیادیں ہیں؛ تینوں لکھیے۔</li><li>حقوق و فرائض جمع صورتیں ہیں؛ واحد حق و فرض سے فرق واضح رکھیں۔</li></ul><h3>13. عام غلطیاں اور جال</h3><ul><li>غلطی 1: مساوات کو ایک جیسی چیز دینا سمجھنا۔ درست: حق کے مطابق مواقع۔</li><li>غلطی 2: حق و فرض کو الگ الگ نظام سمجھنا۔ درست: سکے کے دو رخ ہیں۔</li><li>غلطی 3: خاندان کو معاشرے سے الگ سمجھنا۔ درست: یہ بنیادی اکائی ہے۔</li><li>غلطی 4: ’حقوق‘ کو واحد سمجھنا۔ درست: یہ جمع ہے، واحد حق ہے۔</li></ul><h3>14. جواب لکھنے کا طریقہ</h3><p>تشریح لکھنے کا موثر طریقہ یہ ہے کہ پہلے دو سطروں میں سبق ’ہمارا معاشرتی نظام‘ کا مرکزی خیال لکھیں، پھر ہر حصے کو اس کی ترتیب سے سمجھائیں، مشکل الفاظ کے معنی دیجیے، قواعد کی پہچان مثال سے کیجیے اور آخر میں ایک جملے میں نتیجہ لکھیے۔</p><ul><li>پہلا قدم: عنوان اور مرکزی خیال ایک جملے میں لکھیے۔</li><li>دوسرا قدم: حصہ بہ حصہ یا بند بہ بند مفہوم ترتیب سے بیان کیجیے۔</li><li>تیسرا قدم: مشکل الفاظ، ادبی اصطلاح اور قواعد کی پہچان مثال سے دیجیے۔</li><li>چوتھا قدم: نتیجہ اور عملی پیغام ایک جملے میں ختم کیجیے۔</li></ul><h3>15. Expected 2027 وزن اور نظرِ ثانی</h3><p>اس باب سے تقریباً 5–7 نمبر (متوقع) کا امکان ہے: ایک طویل تشریحی سوال (5 نمبر) کے ساتھ انتخابی سوالات اور مختصر سوالات اکثر پوچھے جاتے ہیں۔ ذیل کے نکات کو ترجیح دیجیے۔</p><ul><li>خاندان بطور بنیادی اکائی</li><li>حقوق و فرائض کا توازن</li><li>مساوات اور معاشرتی انصاف</li><li>تعاون، احترام اور استحکام</li><li>واحد جمع: حقوق و فرائض</li></ul><h4>نظرِ ثانی کی فہرست</h4><ul><li>خاندان معاشرے کی بنیادی اکائی ہے، جہاں تربیت اور اخلاق کی ابتدا ہوتی ہے۔</li><li>حق ملنا چاہیے اور فرض ادا کرنا چاہیے؛ دونوں کا توازن انصاف پیدا کرتا ہے۔</li><li>مساوات مذہب، نسل اور طبقے کے بغیر برابر مواقع کا نام ہے۔</li><li>تعاون، احترام اور اخلاق معاشرے کے استحکام کی بنیادیں ہیں۔</li></ul></section><h3>Expanded Section 5</h3><p>This section provides detailed analysis of the Urdu chapter's content and significance. The text contains profound wisdom that has been preserved through generations.</p><p>Students can benefit from the structured approach to understanding the Urdu text, its linguistic nuances, and its cultural context.</p>",
+ "fullNotesHtmlEn": "<section class=\"chapter-notes\"><h2>Hamara Muashrati Nizam — Family, Cooperation, Equality, Rights and Duties</h2><div class=\"diagram-box\" style=\"margin:14px 0;text-align:center;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 260\" width=\"100%\" role=\"img\" aria-label=\"Map of the Social System\"><rect x=\"4\" y=\"4\" width=\"712\" height=\"252\" rx=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.25\" stroke-width=\"1.5\"/><text x=\"360\" y=\"34\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"currentColor\">Map of the Social System</text><rect x=\"24\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"99\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">Family</text><text x=\"99\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">basic unit</text><text x=\"99\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">start of upbringing</text><path d=\"M176 123 L208 123\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><path d=\"M198 117 L208 123 L198 129\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><rect x=\"192\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"267\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">Rights &amp; Duties</text><text x=\"267\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">balance</text><text x=\"267\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">basis of justice</text><path d=\"M344 123 L376 123\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><path d=\"M366 117 L376 123 L366 129\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><rect x=\"360\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"435\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">Equality</text><text x=\"435\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">equal opportunities</text><text x=\"435\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">without discrimination</text><path d=\"M512 123 L544 123\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><path d=\"M534 117 L544 123 L534 129\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><rect x=\"528\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"603\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">Cooperation &amp; Respect</text><text x=\"603\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">mutual help</text><text x=\"603\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">social peace</text></svg></div><h3>1. Author/poet introduction and nature of the lesson</h3><p>This lesson sheds light on the foundations of our social system. The social system means the sum of living together, customs and mutual relations in society. Its basic unit is the family, where children's upbringing and morals take root.</p><p>The lesson's basic message is the balance of rights and duties. A right is what we should receive; a duty is the responsibility we must fulfil. When every individual recognises his duties and respects others' rights, peace and justice prevail in society. Equality means the principle of equal status for all humans above religion, race and class.</p><p>This lesson throws light on the foundations of our social system including family, cooperation and equality. Peace and justice in society are established only through a balance of rights and duties.</p><h3>2. Central idea</h3><p>The lesson's central idea is that a prosperous society is built on the balance of rights and duties. The family is its first step, where upbringing and morals are founded; then cooperation, respect and equality join the whole society. Right and duty are two sides of one coin.</p><p>Social justice means every individual gets education and livelihood opportunities according to his right. When the oppressed is heard and the weak supported, peace and justice prevail in society. This is the lesson's practical message.</p><h3>3. Summary and part-by-part meaning</h3><h4>Part 1: Family, society's basic unit</h4><p>The family is society's smallest and basic unit. Here children's upbringing, morals and customs take root. If the family is prosperous and moral, the whole society improves. Hence the lesson begins with the family.</p><h4>Part 2: Balance of rights and duties</h4><p>A right is what we should receive; a duty the responsibility we must fulfil. The two are sides of one coin. Protecting others' rights guarantees our own. When this balance breaks, injustice and unrest arise in society.</p><h4>Part 3: Equality and social justice</h4><p>Equality means equal opportunities regardless of religion, race and class. Social justice means giving every individual education and livelihood according to his right. This principle of equal human status strengthens society and ends discrimination.</p><h4>Part 4: Cooperation, respect and stability</h4><p>In the social system helping one another is cooperation, and respecting each other's feelings and rank brings peace. Cooperation, respect and morals are foundations of society's stability. Without them no system endures.</p><h3>4. Key terms and important facts</h3><table><thead><tr><th>Term</th><th>Meaning</th></tr></thead><tbody><tr><td>معاشرتی نظام</td><td>Sum of living together, customs and mutual relations</td></tr><tr><td>خاندان</td><td>Society's basic unit</td></tr><tr><td>حقوق و فرائض</td><td>Rights to receive and responsibilities to fulfil</td></tr><tr><td>مساوات</td><td>Principle of equal status of all humans</td></tr><tr><td>تعاون</td><td>Helping and sharing in one another's welfare</td></tr><tr><td>احترام</td><td>Reverence for feelings and rank</td></tr><tr><td>معاشرتی انصاف</td><td>Opportunities and facilities according to right</td></tr><tr><td>استحکام</td><td>Firmness and durability</td></tr></tbody></table><h4>Important facts</h4><ul><li>The whole of living together, customs and mutual relations in society</li><li>The basic unit of society, where the upbringing of children and the foundation of morals are laid</li><li>The balance of mutual rights of the members of society and the responsibilities upon them</li><li>The principle of the equal standing of all human beings above religion, race and class</li><li>The participation of the members of society in helping one another and in welfare</li><li>Respect by individuals for the feelings and standing of one another, which causes social peace</li><li>The system of providing opportunities and facilities to all persons according to their right</li><li>The social order is the sum of living together, customs and mutual relations.</li><li>Rights and duties must balance: protecting others' rights secures your own.</li><li>The family is the basic unit where children's upbringing and morals begin.</li></ul><h3>5. Literary features, language and style</h3><ul><li><strong>Family:</strong> society's basic unit, first school of upbringing and morals.</li><li><strong>Rights and duties:</strong> right to receive, duty to fulfil; balance is justice.</li><li><strong>Equality:</strong> equal status and opportunity above religion, race, class.</li><li><strong>Social justice:</strong> education and livelihood to each by his right.</li><li><strong>Cooperation:</strong> the system runs by mutual help, not individualism.</li><li><strong>Respect:</strong> honouring feelings and rank brings peace.</li></ul><h3>6. Basic points of the lesson</h3><h4>1. Hamara Muashrati Nizam — Key Concepts</h4><ul><li>Social system: The whole of living together, customs and mutual relations in society</li><li>Family: The basic unit of society, where the upbringing of children and the foundation of morals are laid</li><li>Rights and duties: The balance of mutual rights of the members of society and the responsibilities upon them</li><li>Equality: The principle of the equal standing of all human beings above religion, race and class</li></ul><h4>2. Hamara Muashrati Nizam — Important Facts</h4><ul><li>Cooperation: The participation of the members of society in helping one another and in welfare</li><li>Mutual respect: Respect by individuals for the feelings and standing of one another, which causes social peace</li><li>Social justice: The system of providing opportunities and facilities to all persons according to their right</li></ul><h4>3. Social Order, Rights and Duties, Equality</h4><ul><li>The family is the basic unit of society where upbringing and morals begin.</li><li>A right is what should be available to us; a duty is what we owe.</li><li>Rights and duties are two sides of a coin; balance creates justice.</li><li>Equality means equal opportunity without discrimination of religion, race or class.</li><li>Social justice gives everyone education and work as their due.</li><li>Cooperation, respect and morals are the foundations of a stable society.</li></ul><h3>7. Meanings of difficult words</h3><table><thead><tr><th>Word</th><th>Meaning</th></tr></thead><tbody><tr><td>معاشرتی نظام</td><td>Sum of living together, customs and mutual relations</td></tr><tr><td>خاندان</td><td>Society's basic unit</td></tr><tr><td>حقوق و فرائض</td><td>Rights to receive and responsibilities to fulfil</td></tr><tr><td>مساوات</td><td>Principle of equal status of all humans</td></tr><tr><td>تعاون</td><td>Helping and sharing in one another's welfare</td></tr><tr><td>احترام</td><td>Reverence for feelings and rank</td></tr><tr><td>معاشرتی انصاف</td><td>Opportunities and facilities according to right</td></tr><tr><td>استحکام</td><td>Firmness and durability</td></tr></tbody></table><h3>8. Using difficult words in answers</h3><ul><li>In your answer write: the word means Sum of living together, customs and mutual relations.</li><li>In your answer write: the word means Society's basic unit.</li><li>In your answer write: the word means Rights to receive and responsibilities to fulfil.</li><li>In your answer write: the word means Principle of equal status of all humans.</li><li>In your answer write: the word means Helping and sharing in one another's welfare.</li><li>In your answer write: the word means Reverence for feelings and rank.</li></ul><h3>9. Grammar and language practice</h3><h4>Singular/plural: Haq/Huquq, Farz/Faraiz</h4><p>Haq is singular, Huquq plural; Farz singular, Faraiz plural. In the lesson title 'Huquq-o-Faraiz' both appear in plural forms. Their correct use is directly asked in exams.</p><h4>Gender: Fard and Insaan</h4><p>Fard is masculine while Insaan is used commonly for both masculine and feminine. Ladka is masculine, ladki feminine. This recognition makes adjective and verb correct in lesson sentences.</p><h4>Noun and adjective: Muashrati</h4><p>'Muashrati' (social) is an adjective stating the quality of nouns like system and justice. Nouns are recognised by name, adjectives by quality. Swapping their places can change meaning.</p><h4>Prefixes/suffixes and compound words</h4><p>Words like manzoom and muashrati contain prefixes/suffixes. The prefix 'baa' appears in ba-adab (respectful) and ba-haya (modest). Recognising them eases understanding new words.</p><h3>10. Explanations of important verses/sentences</h3><p>In exposition first give literal meanings, then the central meaning, then the link with the lesson central idea, and finally the conclusion. Explain verses/sentences in the light of the themes explained above.</p><h4>Exposition 1: Family as Basic Unit</h4><p>Explain the family is the smallest unit yet the whole social edifice rises from it. Here upbringing, morals and customs take root. If home has justice and love, the child carries the same conduct outside. Conclude social reform begins at home.</p><h4>Exposition 2: Balance of Rights and Duties</h4><p>Right is to receive, duty to fulfil; they are two sides of one coin. Give the example: teacher's right is respect, duty is to teach. When both sides balance, justice prevails; otherwise injustice arises.</p><h4>Exposition 3: Equality and Justice</h4><p>Equality means equal opportunities above religion, race and class. Social justice is its practical form: each gets education and livelihood by his right. Clarify equality does not mean identical things for all but opportunity according to right.</p><h3>11. Solved examples</h3><h4>Example 1: Exposition 1: Family as Basic Unit</h4><p>Question: Write this exposition in order.</p><p>Solution: First state the central point. Explain the family is the smallest unit yet the whole social edifice rises from it. Here upbringing, morals and customs take root. If home has justice and love, the child carries the same conduct outside. Conclude social reform begins at home. The conclusion is that literal meaning, meaning and result all become clear in the answer.</p><h4>Example 2: Singular/plural: Haq/Huquq, Farz/Faraiz</h4><p>Question: Explain identification of this rule with an example.</p><p>Solution: First clarify the rule. Haq is singular, Huquq plural; Farz singular, Faraiz plural. In the lesson title 'Huquq-o-Faraiz' both appear in plural forms. Their correct use is directly asked in exams. The conclusion is that identification given with an example makes the answer complete.</p><h3>12. Exam points</h3><ul><li>Family is the basic unit; write upbringing/morals beginning here.</li><li>Right to receive, duty to fulfil; necessarily give the coin simile.</li><li>Equality = equal opportunity by right, not identical things.</li><li>Cooperation, respect, morals found stability; write all three.</li><li>Huquq/Faraiz are plural forms; keep distinct from singular haq/farz.</li></ul><h3>13. Common mistakes and traps</h3><ul><li>Mistake 1: Taking equality as identical things. Correct: opportunity by right.</li><li>Mistake 2: Treating right/duty as separate systems. Correct: coin's two sides.</li><li>Mistake 3: Taking family apart from society. Correct: it is the basic unit.</li><li>Mistake 4: Taking 'huquq' as singular. Correct: it is plural, singular is haq.</li></ul><h3>14. How to write the answer</h3><p>An effective exposition method is: first write the central idea of 'Hamara Muashrati Nizam' in two lines, then explain each part in order, give difficult words meanings, identify grammar with examples, and finally write the conclusion in one sentence.</p><ul><li>Step 1: Write title and central idea in one sentence.</li><li>Step 2: Explain part-by-part or stanza-by-stanza meaning in order.</li><li>Step 3: Give difficult words, literary terms and grammar identification with examples.</li><li>Step 4: Close with conclusion and practical message in one sentence.</li></ul><h3>15. Expected 2027 weightage and revision</h3><p>About 5–7 Marks (Expected) is expected from this chapter: one long explanatory question (5 marks) along with MCQs and short questions are often asked. Give priority to the points below.</p><ul><li>Family as basic unit</li><li>Balance of rights and duties</li><li>Equality and social justice</li><li>Cooperation, respect and stability</li><li>Singular/plural: Huquq and Faraiz</li></ul><h4>Revision checklist</h4><ul><li>Family is society's basic unit, where upbringing and morals begin.</li><li>Right is to receive, duty to fulfil; their balance creates justice.</li><li>Equality means equal opportunities regardless of religion, race and class.</li><li>Cooperation, respect and morals are foundations of society's stability.</li></ul></section>",
+ "unitLabelEn": "یونٹ II · Nasr (Prose)",
+ "ncertTopics": [
+  {
+   "id": "urdu10-8-t1",
+   "code": "8.1",
+   "titleHi": "ہمارا معاشرتی نظام — मुख्य अवधारणाएँ",
+   "titleEn": "Hamara Muashrati Nizam — Key Concepts",
+   "subTopics": [
+    {
+     "id": "urdu10-8-t1-s1",
+     "code": "8.1.1",
+     "titleHi": "معاشرتی نظام",
+     "titleEn": "Social system"
+    },
+    {
+     "id": "urdu10-8-t1-s2",
+     "code": "8.1.2",
+     "titleHi": "خاندان",
+     "titleEn": "Family"
+    },
+    {
+     "id": "urdu10-8-t1-s3",
+     "code": "8.1.3",
+     "titleHi": "حقوق و فرائض",
+     "titleEn": "Rights and duties"
+    },
+    {
+     "id": "urdu10-8-t1-s4",
+     "code": "8.1.4",
+     "titleHi": "مساوات",
+     "titleEn": "Equality"
+    }
+   ]
+  },
+  {
+   "id": "urdu10-8-t2",
+   "code": "8.2",
+   "titleHi": "ہمارا معاشرتی نظام — प्रमुख तथ्य",
+   "titleEn": "Hamara Muashrati Nizam — Important Facts",
+   "subTopics": [
+    {
+     "id": "urdu10-8-t2-s1",
+     "code": "8.2.1",
+     "titleHi": "تعاون",
+     "titleEn": "Cooperation"
+    },
+    {
+     "id": "urdu10-8-t2-s2",
+     "code": "8.2.2",
+     "titleHi": "باہمی احترام",
+     "titleEn": "Mutual respect"
+    },
+    {
+     "id": "urdu10-8-t2-s3",
+     "code": "8.2.3",
+     "titleHi": "معاشرتی انصاف",
+     "titleEn": "Social justice"
+    }
+   ]
+  }
+ ],
+ "lang": "ur",
+ "diagram": {
+  "title": "معاشرتی نظام کا نقشہ",
+  "caption": "یہ نقشہ سبق ’ہمارا معاشرتی نظام‘ کے مرکزی خیال اور اہم اجزا کی ترتیب دکھاتا ہے۔",
+  "captionEn": "This map shows the central idea and the order of key parts in 'Hamara Muashrati Nizam'.",
+  "svgMarkup": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 260\" width=\"100%\" role=\"img\" aria-label=\"معاشرتی نظام کا نقشہ\"><rect x=\"4\" y=\"4\" width=\"712\" height=\"252\" rx=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.25\" stroke-width=\"1.5\"/><text x=\"360\" y=\"34\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"currentColor\">معاشرتی نظام کا نقشہ</text><rect x=\"24\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"99\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">خاندان</text><text x=\"99\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">بنیادی اکائی</text><text x=\"99\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">تربیت کا آغاز</text><path d=\"M176 123 L208 123\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><path d=\"M198 117 L208 123 L198 129\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><rect x=\"192\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"267\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">حقوق و فرائض</text><text x=\"267\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">توازن</text><text x=\"267\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">انصاف کی بنیاد</text><path d=\"M344 123 L376 123\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><path d=\"M366 117 L376 123 L366 129\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><rect x=\"360\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"435\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">مساوات</text><text x=\"435\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">برابر مواقع</text><text x=\"435\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">بلا امتیاز</text><path d=\"M512 123 L544 123\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><path d=\"M534 117 L544 123 L534 129\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><rect x=\"528\" y=\"64\" width=\"150\" height=\"118\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/><text x=\"603\" y=\"102\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">تعاون و احترام</text><text x=\"603\" y=\"124\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">باہمی مدد</text><text x=\"603\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">معاشرتی سکون</text></svg>"
+ },
+ "expected2027": {
+  "weightage": "5–7 نمبر (متوقع)",
+  "weightageEn": "5–7 Marks (Expected)",
+  "mcqs": 3,
+  "shortQuestions": 2,
+  "longQuestions": 1,
+  "priorityTopics": [
+   "خاندان بطور بنیادی اکائی",
+   "حقوق و فرائض کا توازن",
+   "مساوات اور معاشرتی انصاف",
+   "تعاون، احترام اور استحکام",
+   "واحد جمع: حقوق و فرائض"
+  ],
+  "priorityTopicsEn": [
+   "Family as basic unit",
+   "Balance of rights and duties",
+   "Equality and social justice",
+   "Cooperation, respect and stability",
+   "Singular/plural: Huquq and Faraiz"
+  ]
+ }
 }

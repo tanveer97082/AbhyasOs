@@ -442,29 +442,29 @@
     {
       "id": "math10-s1",
       "year": "BSEB 2014, 2019, 2024",
-      "question": "उस समांतर चतुर्भुज का क्षेत्रफल ज्ञात करें जिसकी संलग्न भुजाएँ \\vec{a} = 3î + ĵ + 4k̂ और \\vec{b} = î − ĵ + k̂ हैं।",
-      "questionEn": "Find the area of the parallelogram with adjacent sides \\vec{a} = 3î + ĵ + 4k̂ and \\vec{b} = î − ĵ + k̂.",
+      "question": "उस समांतर चतुर्भुज का क्षेत्रफल ज्ञात करें जिसकी संलग्न भुजाएँ \\(\\vec{a} = 3\\)î + ĵ + 4k̂ और \\(\\vec{b} =\\) î − ĵ + k̂ हैं।",
+      "questionEn": "Find the area of the parallelogram with adjacent sides \\(\\vec{a} = 3\\)î + ĵ + 4k̂ and \\(\\vec{b} =\\) î − ĵ + k̂.",
       "answerPoints": [
-        "\\vec{a} × \\vec{b} = |î  ĵ  k̂; 3  1  4; 1  −1  1| = 5î + ĵ − 4k̂।",
-        "क्षेत्रफल = |\\vec{a} × \\vec{b}| = √(25 + 1 + 16) = √42 वर्ग इकाई।"
+        "\\(\\vec{a}\\) × \\(\\vec{b} =\\) |î  ĵ  k̂; 3  1  4; 1  −1  1| = 5î + ĵ − 4k̂।",
+        "क्षेत्रफल = |\\(\\vec{a}\\) × \\(\\vec{b}\\)| = √(25 + 1 + 16) = √42 वर्ग इकाई।"
       ],
       "answerPointsEn": [
-        "\\vec{a} × \\vec{b} = |î  ĵ  k̂; 3  1  4; 1  −1  1| = 5î + ĵ − 4k̂.",
-        "Area = |\\vec{a} × \\vec{b}| = √(25 + 1 + 16) = √42 sq. units."
+        "\\(\\vec{a}\\) × \\(\\vec{b} =\\) |î  ĵ  k̂; 3  1  4; 1  −1  1| = 5î + ĵ − 4k̂.",
+        "Area = |\\(\\vec{a}\\) × \\(\\vec{b}\\)| = √(25 + 1 + 16) = √42 sq. units."
       ],
       "variants": []
     },
     {
       "id": "math10-s2",
       "year": "BSEB 2015, 2020, 2025",
-      "question": "यदि \\vec{a} + \\vec{b} + \\vec{c} = 0 तथा |\\vec{a}|=3, |\\vec{b}|=5, |\\vec{c}|=7 हों, तो \\vec{a} और \\vec{b} के बीच कोण ज्ञात करें।",
-      "questionEn": "If \\vec{a} + \\vec{b} + \\vec{c} = 0 and |\\vec{a}|=3, |\\vec{b}|=5, |\\vec{c}|=7, find the angle between \\vec{a} and \\vec{b}.",
+      "question": "यदि \\(\\vec{a} + \\vec{b} + \\vec{c} = 0\\) तथा |\\(\\vec{a}\\)|=3, |\\(\\vec{b}\\)|=5, |\\(\\vec{c}\\)|=7 हों, तो \\(\\vec{a}\\) और \\(\\vec{b}\\) के बीच कोण ज्ञात करें।",
+      "questionEn": "If \\(\\vec{a} + \\vec{b} + \\vec{c} = 0\\) and |\\(\\vec{a}\\)|=3, |\\(\\vec{b}\\)|=5, |\\(\\vec{c}\\)|=7, find the angle between \\(\\vec{a}\\) and \\(\\vec{b}\\).",
       "answerPoints": [
-        "\\vec{a} + \\vec{b} = −\\vec{c} ⇒ दोनों ओर वर्ग करने पर: |\\vec{a}|² + |\\vec{b}|² + 2|\\vec{a}||\\vec{b}| cos θ = |\\vec{c}|²।",
+        "\\(\\vec{a} + \\vec{b} =\\) −\\(\\vec{c}\\) ⇒ दोनों ओर वर्ग करने पर: |\\(\\vec{a}\\)|² + |\\(\\vec{b}\\)|² + 2|\\(\\vec{a}\\)||\\(\\vec{b}\\)| cos θ = |\\(\\vec{c}\\)|²।",
         "9 + 25 + 30 cos θ = 49 ⇒ 30 cos θ = 15 ⇒ cos θ = 1/2 ⇒ θ = 60° (π/3)।"
       ],
       "answerPointsEn": [
-        "\\vec{a} + \\vec{b} = −\\vec{c} ⇒ squaring: |\\vec{a}|² + |\\vec{b}|² + 2|\\vec{a}||\\vec{b}| cos θ = |\\vec{c}|².",
+        "\\(\\vec{a} + \\vec{b} =\\) −\\(\\vec{c}\\) ⇒ squaring: |\\(\\vec{a}\\)|² + |\\(\\vec{b}\\)|² + 2|\\(\\vec{a}\\)||\\(\\vec{b}\\)| cos θ = |\\(\\vec{c}\\)|².",
         "9 + 25 + 30 cos θ = 49 ⇒ cos θ = 1/2 ⇒ θ = 60° (π/3)."
       ],
       "variants": []
@@ -472,14 +472,14 @@
     {
       "id": "math10-s3",
       "year": "BSEB 2017, 2022",
-      "question": "सदिश \\vec{a} = 2î + 3ĵ + 2k̂ का सदिश \\vec{b} = î + 2ĵ + k̂ पर प्रक्षेप ज्ञात करें।",
-      "questionEn": "Find the projection of \\vec{a} = 2î + 3ĵ + 2k̂ on \\vec{b} = î + 2ĵ + k̂.",
+      "question": "सदिश \\(\\vec{a} = 2\\)î + 3ĵ + 2k̂ का सदिश \\(\\vec{b} =\\) î + 2ĵ + k̂ पर प्रक्षेप ज्ञात करें।",
+      "questionEn": "Find the projection of \\(\\vec{a} = 2\\)î + 3ĵ + 2k̂ on \\(\\vec{b} =\\) î + 2ĵ + k̂.",
       "answerPoints": [
-        "\\vec{a} · \\vec{b} = 2(1) + 3(2) + 2(1) = 10; |\\vec{b}| = √(1+4+1) = √6।",
+        "\\(\\vec{a} · \\vec{b} = 2(1) + 3(2) + 2(1) = 10\\); |\\(\\vec{b}\\)| = √(1+4+1) = √6।",
         "प्रक्षेप = 10/√6 = (5√6)/3।"
       ],
       "answerPointsEn": [
-        "\\vec{a} · \\vec{b} = 2 + 6 + 2 = 10; |\\vec{b}| = √6.",
+        "\\(\\vec{a} · \\vec{b} = 2 + 6 + 2 = 10\\); |\\(\\vec{b}\\)| = √6.",
         "Projection = 10/√6 = (5√6)/3."
       ],
       "variants": []
@@ -487,14 +487,14 @@
     {
       "id": "math10-su1",
       "year": "BSEB 2023",
-      "question": "सदिश \\vec{a} = î − 2ĵ + 2k̂ की दिशा में परिमाण 9 वाला सदिश ज्ञात करें।",
-      "questionEn": "Find a vector in the direction of \\vec{a} = î − 2ĵ + 2k̂ having magnitude 9.",
+      "question": "सदिश \\(\\vec{a} =\\) î − 2ĵ + 2k̂ की दिशा में परिमाण 9 वाला सदिश ज्ञात करें।",
+      "questionEn": "Find a vector in the direction of \\(\\vec{a} =\\) î − 2ĵ + 2k̂ having magnitude 9.",
       "answerPoints": [
-        "|\\vec{a}| = √(1 + 4 + 4) = 3 ⇒ â = (î − 2ĵ + 2k̂)/3।",
+        "|\\(\\vec{a}\\)| = √(1 + 4 + 4) = 3 ⇒ â = (î − 2ĵ + 2k̂)/3।",
         "अभीष्ट सदिश = 9â = 3î − 6ĵ + 6k̂।"
       ],
       "answerPointsEn": [
-        "|\\vec{a}| = √(1 + 4 + 4) = 3 ⇒ â = (î − 2ĵ + 2k̂)/3.",
+        "|\\(\\vec{a}\\)| = √(1 + 4 + 4) = 3 ⇒ â = (î − 2ĵ + 2k̂)/3.",
         "Required vector = 9â = 3î − 6ĵ + 6k̂."
       ],
       "variants": [],
@@ -538,22 +538,22 @@
     {
       "id": "math10-l1",
       "year": "BSEB 2014, 2018, 2022, 2025",
-      "question": "यदि \\vec{a} = 2î + 2ĵ + 3k̂, \\vec{b} = −î + 2ĵ + k̂ तथा \\vec{c} = 3î + ĵ इस प्रकार हैं कि \\vec{a} + λ\\vec{b} सदिश \\vec{c} पर लंब है, तो λ का मान ज्ञात करें। साथ ही \\vec{a} और \\vec{b} दोनों पर लंब मात्रक सदिश ज्ञात करें।",
-      "questionEn": "If \\vec{a} = 2î + 2ĵ + 3k̂, \\vec{b} = −î + 2ĵ + k̂ and \\vec{c} = 3î + ĵ such that \\vec{a} + λ\\vec{b} is perpendicular to \\vec{c}, find λ. Also find a unit vector perpendicular to both \\vec{a} and \\vec{b}.",
-      "answer": "भाग 1: \\vec{a} + λ\\vec{b} = (2 − λ)î + (2 + 2λ)ĵ + (3 + λ)k̂।\n(\\vec{a} + λ\\vec{b}) · \\vec{c} = 0 ⇒ 3(2 − λ) + 1(2 + 2λ) + 0 = 0 ⇒ 8 − λ = 0 ⇒ λ = 8।\nभाग 2: \\vec{a} × \\vec{b} = |î  ĵ  k̂; 2  2  3; −1  2  1| = −4î − 5ĵ + 6k̂।\n|\\vec{a} × \\vec{b}| = √(16 + 25 + 36) = √77 ⇒ मात्रक सदिश n̂ = ±(−4î − 5ĵ + 6k̂)/√77।",
-      "answerEn": "Part 1: \\vec{a} + λ\\vec{b} = (2 − λ)î + (2 + 2λ)ĵ + (3 + λ)k̂.\n(\\vec{a} + λ\\vec{b}) · \\vec{c} = 0 ⇒ 3(2 − λ) + (2 + 2λ) = 0 ⇒ λ = 8.\nPart 2: \\vec{a} × \\vec{b} = |î  ĵ  k̂; 2  2  3; −1  2  1| = −4î − 5ĵ + 6k̂.\n|\\vec{a} × \\vec{b}| = √77 ⇒ unit vector n̂ = ±(−4î − 5ĵ + 6k̂)/√77.",
+      "question": "यदि \\(\\vec{a} = 2\\)î + 2ĵ + 3k̂\\(, \\vec{b} =\\) −î + 2ĵ + k̂ तथा \\(\\vec{c} = 3\\)î + ĵ इस प्रकार हैं कि \\(\\vec{a} +\\) λ\\(\\vec{b}\\) सदिश \\(\\vec{c}\\) पर लंब है, तो λ का मान ज्ञात करें। साथ ही \\(\\vec{a}\\) और \\(\\vec{b}\\) दोनों पर लंब मात्रक सदिश ज्ञात करें।",
+      "questionEn": "If \\(\\vec{a} = 2\\)î + 2ĵ + 3k̂\\(, \\vec{b} =\\) −î + 2ĵ + k̂ and \\(\\vec{c} = 3\\)î + ĵ such that \\(\\vec{a} +\\) λ\\(\\vec{b}\\) is perpendicular to \\(\\vec{c}\\), find λ. Also find a unit vector perpendicular to both \\(\\vec{a}\\) and \\(\\vec{b}\\).",
+      "answer": "भाग \\(1: \\vec{a} +\\) λ\\(\\vec{b} = (2\\) − λ)î + (2 + 2λ)ĵ + (3 + λ)k̂।\n\\((\\vec{a} +\\) λ\\(\\vec{b}) · \\vec{c} = 0\\) ⇒ 3(2 − λ) + 1(2 + 2λ) + 0 = 0 ⇒ 8 − λ = 0 ⇒ λ = 8।\nभाग \\(2: \\vec{a}\\) × \\(\\vec{b} =\\) |î  ĵ  k̂; 2  2  3; −1  2  1| = −4î − 5ĵ + 6k̂।\n|\\(\\vec{a}\\) × \\(\\vec{b}\\)| = √(16 + 25 + 36) = √77 ⇒ मात्रक सदिश n̂ = ±(−4î − 5ĵ + 6k̂)/√77।",
+      "answerEn": "Part \\(1: \\vec{a} +\\) λ\\(\\vec{b} = (2\\) − λ)î + (2 + 2λ)ĵ + (3 + λ)k̂.\n\\((\\vec{a} +\\) λ\\(\\vec{b}) · \\vec{c} = 0\\) ⇒ 3(2 − λ) + (2 + 2λ) = 0 ⇒ λ = 8.\nPart \\(2: \\vec{a}\\) × \\(\\vec{b} =\\) |î  ĵ  k̂; 2  2  3; −1  2  1| = −4î − 5ĵ + 6k̂.\n|\\(\\vec{a}\\) × \\(\\vec{b}\\)| = √77 ⇒ unit vector n̂ = ±(−4î − 5ĵ + 6k̂)/√77.",
       "variants": [],
       "answerPoints": [
-        "भाग 1: \\vec{a} + λ\\vec{b} = (2 − λ)î + (2 + 2λ)ĵ + (3 + λ)k̂।",
-        "(\\vec{a} + λ\\vec{b}) · \\vec{c} = 0 ⇒ 3(2 − λ) + 1(2 + 2λ) + 0 = 0 ⇒ 8 − λ = 0 ⇒ λ = 8।",
-        "भाग 2: \\vec{a} × \\vec{b} = |î  ĵ  k̂; 2  2  3; −1  2  1| = −4î − 5ĵ + 6k̂।",
-        "|\\vec{a} × \\vec{b}| = √(16 + 25 + 36) = √77 ⇒ मात्रक सदिश n̂ = ±(−4î − 5ĵ + 6k̂)/√77।"
+        "भाग \\(1: \\vec{a} +\\) λ\\(\\vec{b} = (2\\) − λ)î + (2 + 2λ)ĵ + (3 + λ)k̂।",
+        "\\((\\vec{a} +\\) λ\\(\\vec{b}) · \\vec{c} = 0\\) ⇒ 3(2 − λ) + 1(2 + 2λ) + 0 = 0 ⇒ 8 − λ = 0 ⇒ λ = 8।",
+        "भाग \\(2: \\vec{a}\\) × \\(\\vec{b} =\\) |î  ĵ  k̂; 2  2  3; −1  2  1| = −4î − 5ĵ + 6k̂।",
+        "|\\(\\vec{a}\\) × \\(\\vec{b}\\)| = √(16 + 25 + 36) = √77 ⇒ मात्रक सदिश n̂ = ±(−4î − 5ĵ + 6k̂)/√77।"
       ],
       "answerPointsEn": [
-        "Part 1: \\vec{a} + λ\\vec{b} = (2 − λ)î + (2 + 2λ)ĵ + (3 + λ)k̂.",
-        "(\\vec{a} + λ\\vec{b}) · \\vec{c} = 0 ⇒ 3(2 − λ) + (2 + 2λ) = 0 ⇒ λ = 8.",
-        "Part 2: \\vec{a} × \\vec{b} = |î  ĵ  k̂; 2  2  3; −1  2  1| = −4î − 5ĵ + 6k̂.",
-        "|\\vec{a} × \\vec{b}| = √77 ⇒ unit vector n̂ = ±(−4î − 5ĵ + 6k̂)/√77."
+        "Part \\(1: \\vec{a} +\\) λ\\(\\vec{b} = (2\\) − λ)î + (2 + 2λ)ĵ + (3 + λ)k̂.",
+        "\\((\\vec{a} +\\) λ\\(\\vec{b}) · \\vec{c} = 0\\) ⇒ 3(2 − λ) + (2 + 2λ) = 0 ⇒ λ = 8.",
+        "Part \\(2: \\vec{a}\\) × \\(\\vec{b} =\\) |î  ĵ  k̂; 2  2  3; −1  2  1| = −4î − 5ĵ + 6k̂.",
+        "|\\(\\vec{a}\\) × \\(\\vec{b}\\)| = √77 ⇒ unit vector n̂ = ±(−4î − 5ĵ + 6k̂)/√77."
       ],
       "topicId": "mathematics-10-t5",
       "topicCode": "10.5",
@@ -562,24 +562,24 @@
     {
       "id": "math10-l2",
       "year": "BSEB 2016, 2021, 2024",
-      "question": "सिद्ध करें कि यदि |\\vec{a}| = |\\vec{b}| = |\\vec{c}| = 1 और \\vec{a} + \\vec{b} + \\vec{c} = 0, तो \\vec{a}·\\vec{b} + \\vec{b}·\\vec{c} + \\vec{c}·\\vec{a} = −3/2।",
-      "questionEn": "Prove that if |\\vec{a}| = |\\vec{b}| = |\\vec{c}| = 1 and \\vec{a} + \\vec{b} + \\vec{c} = 0, then \\vec{a}·\\vec{b} + \\vec{b}·\\vec{c} + \\vec{c}·\\vec{a} = −3/2.",
-      "answer": "दिया है \\vec{a} + \\vec{b} + \\vec{c} = 0। दोनों पक्षों का स्वयं के साथ अदिश गुणन करने पर:\n(\\vec{a} + \\vec{b} + \\vec{c}) · (\\vec{a} + \\vec{b} + \\vec{c}) = 0\n|\\vec{a}|² + |\\vec{b}|² + |\\vec{c}|² + 2(\\vec{a}·\\vec{b} + \\vec{b}·\\vec{c} + \\vec{c}·\\vec{a}) = 0\n1 + 1 + 1 + 2(\\vec{a}·\\vec{b} + \\vec{b}·\\vec{c} + \\vec{c}·\\vec{a}) = 0\nअतः \\vec{a}·\\vec{b} + \\vec{b}·\\vec{c} + \\vec{c}·\\vec{a} = −3/2। (इति सिद्धम्)",
-      "answerEn": "Given \\vec{a} + \\vec{b} + \\vec{c} = 0. Taking dot product with itself:\n(\\vec{a} + \\vec{b} + \\vec{c}) · (\\vec{a} + \\vec{b} + \\vec{c}) = 0\n|\\vec{a}|² + |\\vec{b}|² + |\\vec{c}|² + 2(\\vec{a}·\\vec{b} + \\vec{b}·\\vec{c} + \\vec{c}·\\vec{a}) = 0\n1 + 1 + 1 + 2(\\vec{a}·\\vec{b} + \\vec{b}·\\vec{c} + \\vec{c}·\\vec{a}) = 0\nHence \\vec{a}·\\vec{b} + \\vec{b}·\\vec{c} + \\vec{c}·\\vec{a} = −3/2. (Proved)",
+      "question": "सिद्ध करें कि यदि |\\(\\vec{a}\\)| = |\\(\\vec{b}\\)| = |\\(\\vec{c}\\)| = 1 और \\(\\vec{a} + \\vec{b} + \\vec{c} = 0\\), तो \\(\\vec{a}·\\vec{b} + \\vec{b}·\\vec{c} + \\vec{c}·\\vec{a} =\\) −3/2।",
+      "questionEn": "Prove that if |\\(\\vec{a}\\)| = |\\(\\vec{b}\\)| = |\\(\\vec{c}\\)| = 1 and \\(\\vec{a} + \\vec{b} + \\vec{c} = 0\\), then \\(\\vec{a}·\\vec{b} + \\vec{b}·\\vec{c} + \\vec{c}·\\vec{a} =\\) −3/2.",
+      "answer": "दिया है \\(\\vec{a} + \\vec{b} + \\vec{c} = 0\\)। दोनों पक्षों का स्वयं के साथ अदिश गुणन करने पर\\(:\n(\\vec{a} + \\vec{b} + \\vec{c}) · (\\vec{a} + \\vec{b} + \\vec{c}) = 0\\)\n|\\(\\vec{a}\\)|² + |\\(\\vec{b}\\)|² + |\\(\\vec{c}\\)|² \\(+ 2(\\vec{a}·\\vec{b} + \\vec{b}·\\vec{c} + \\vec{c}·\\vec{a}) = 0\n1 + 1 + 1 + 2(\\vec{a}·\\vec{b} + \\vec{b}·\\vec{c} + \\vec{c}·\\vec{a}) = 0\\)\nअतः \\(\\vec{a}·\\vec{b} + \\vec{b}·\\vec{c} + \\vec{c}·\\vec{a} =\\) −3/2। (इति सिद्धम्)",
+      "answerEn": "Given \\(\\vec{a} + \\vec{b} + \\vec{c} = 0\\). Taking dot product with itself\\(:\n(\\vec{a} + \\vec{b} + \\vec{c}) · (\\vec{a} + \\vec{b} + \\vec{c}) = 0\\)\n|\\(\\vec{a}\\)|² + |\\(\\vec{b}\\)|² + |\\(\\vec{c}\\)|² \\(+ 2(\\vec{a}·\\vec{b} + \\vec{b}·\\vec{c} + \\vec{c}·\\vec{a}) = 0\n1 + 1 + 1 + 2(\\vec{a}·\\vec{b} + \\vec{b}·\\vec{c} + \\vec{c}·\\vec{a}) = 0\\)\nHence \\(\\vec{a}·\\vec{b} + \\vec{b}·\\vec{c} + \\vec{c}·\\vec{a} =\\) −3/2. (Proved)",
       "variants": [],
       "answerPoints": [
-        "दिया है \\vec{a} + \\vec{b} + \\vec{c} = 0। दोनों पक्षों का स्वयं के साथ अदिश गुणन करने पर:",
-        "(\\vec{a} + \\vec{b} + \\vec{c}) · (\\vec{a} + \\vec{b} + \\vec{c}) = 0",
-        "|\\vec{a}|² + |\\vec{b}|² + |\\vec{c}|² + 2(\\vec{a}·\\vec{b} + \\vec{b}·\\vec{c} + \\vec{c}·\\vec{a}) = 0",
-        "1 + 1 + 1 + 2(\\vec{a}·\\vec{b} + \\vec{b}·\\vec{c} + \\vec{c}·\\vec{a}) = 0",
-        "अतः \\vec{a}·\\vec{b} + \\vec{b}·\\vec{c} + \\vec{c}·\\vec{a} = −3/2। (इति सिद्धम्)"
+        "दिया है \\(\\vec{a} + \\vec{b} + \\vec{c} = 0\\)। दोनों पक्षों का स्वयं के साथ अदिश गुणन करने पर:",
+        "\\((\\vec{a} + \\vec{b} + \\vec{c}) · (\\vec{a} + \\vec{b} + \\vec{c}) = 0\\)",
+        "|\\(\\vec{a}\\)|² + |\\(\\vec{b}\\)|² + |\\(\\vec{c}\\)|² \\(+ 2(\\vec{a}·\\vec{b} + \\vec{b}·\\vec{c} + \\vec{c}·\\vec{a}) = 0\\)",
+        "\\(1 + 1 + 1 + 2(\\vec{a}·\\vec{b} + \\vec{b}·\\vec{c} + \\vec{c}·\\vec{a}) = 0\\)",
+        "अतः \\(\\vec{a}·\\vec{b} + \\vec{b}·\\vec{c} + \\vec{c}·\\vec{a} =\\) −3/2। (इति सिद्धम्)"
       ],
       "answerPointsEn": [
-        "Given \\vec{a} + \\vec{b} + \\vec{c} = 0. Taking dot product with itself:",
-        "(\\vec{a} + \\vec{b} + \\vec{c}) · (\\vec{a} + \\vec{b} + \\vec{c}) = 0",
-        "|\\vec{a}|² + |\\vec{b}|² + |\\vec{c}|² + 2(\\vec{a}·\\vec{b} + \\vec{b}·\\vec{c} + \\vec{c}·\\vec{a}) = 0",
-        "1 + 1 + 1 + 2(\\vec{a}·\\vec{b} + \\vec{b}·\\vec{c} + \\vec{c}·\\vec{a}) = 0",
-        "Hence \\vec{a}·\\vec{b} + \\vec{b}·\\vec{c} + \\vec{c}·\\vec{a} = −3/2. (Proved)"
+        "Given \\(\\vec{a} + \\vec{b} + \\vec{c} = 0\\). Taking dot product with itself:",
+        "\\((\\vec{a} + \\vec{b} + \\vec{c}) · (\\vec{a} + \\vec{b} + \\vec{c}) = 0\\)",
+        "|\\(\\vec{a}\\)|² + |\\(\\vec{b}\\)|² + |\\(\\vec{c}\\)|² \\(+ 2(\\vec{a}·\\vec{b} + \\vec{b}·\\vec{c} + \\vec{c}·\\vec{a}) = 0\\)",
+        "\\(1 + 1 + 1 + 2(\\vec{a}·\\vec{b} + \\vec{b}·\\vec{c} + \\vec{c}·\\vec{a}) = 0\\)",
+        "Hence \\(\\vec{a}·\\vec{b} + \\vec{b}·\\vec{c} + \\vec{c}·\\vec{a} =\\) −3/2. (Proved)"
       ]
     },
     {
@@ -694,12 +694,12 @@
         "question": "शीर्षों A(1,1,1), B(1,2,3) व C(2,3,1) वाले त्रिभुज का क्षेत्रफल सदिश विधि से ज्ञात करें।",
         "questionEn": "Find the area of triangle with vertices A(1,1,1), B(1,2,3), C(2,3,1) by vectors.",
         "answerPoints": [
-          "\\vec{AB} = ĵ + 2k̂, \\vec{AC} = î + 2ĵ।",
-          "\\vec{AB} × \\vec{AC} = −4î + 2ĵ − k̂ ⇒ क्षेत्रफल = ½√(16+4+1) = √21/2 वर्ग इकाई।"
+          "\\(\\vec{AB} =\\) ĵ + 2k̂\\(, \\vec{AC} =\\) î + 2ĵ।",
+          "\\(\\vec{AB}\\) × \\(\\vec{AC} =\\) −4î + 2ĵ − k̂ ⇒ क्षेत्रफल = ½√(16+4+1) = √21/2 वर्ग इकाई।"
         ],
         "answerPointsEn": [
-          "\\vec{AB} = ĵ + 2k̂, \\vec{AC} = î + 2ĵ.",
-          "\\vec{AB} × \\vec{AC} = −4î + 2ĵ − k̂ ⇒ Area = ½√21 sq. units."
+          "\\(\\vec{AB} =\\) ĵ + 2k̂\\(, \\vec{AC} =\\) î + 2ĵ.",
+          "\\(\\vec{AB}\\) × \\(\\vec{AC} =\\) −4î + 2ĵ − k̂ ⇒ Area = ½√21 sq. units."
         ],
         "variants": [],
         "topicId": "mathematics-10-t5",
@@ -711,10 +711,10 @@
       {
         "id": "math10-el1",
         "year": "2027 Expected",
-        "question": "सदिशों \\vec{a} + \\vec{b} और \\vec{a} − \\vec{b} दोनों पर लंब मात्रक सदिश ज्ञात करें जहाँ \\vec{a} = 3î + 2ĵ + 2k̂, \\vec{b} = î + 2ĵ − 2k̂।",
-        "questionEn": "Find a unit vector perpendicular to each of \\vec{a} + \\vec{b} and \\vec{a} − \\vec{b} where \\vec{a} = 3î + 2ĵ + 2k̂, \\vec{b} = î + 2ĵ − 2k̂.",
-        "answer": "\\vec{u} = \\vec{a} + \\vec{b} = 4î + 4ĵ; \\vec{v} = \\vec{a} − \\vec{b} = 2î + 4k̂। \\vec{u} × \\vec{v} = 16î − 16ĵ − 8k̂। परिमाण = 24। n̂ = ±(2î − 2ĵ − k̂)/3।",
-        "answerEn": "\\vec{u} = \\vec{a} + \\vec{b} = 4î + 4ĵ; \\vec{v} = \\vec{a} − \\vec{b} = 2î + 4k̂. \\vec{u} × \\vec{v} = 16î − 16ĵ − 8k̂. Magnitude = 24. n̂ = ±(2î − 2ĵ − k̂)/3.",
+        "question": "सदिशों \\(\\vec{a} + \\vec{b}\\) और \\(\\vec{a}\\) − \\(\\vec{b}\\) दोनों पर लंब मात्रक सदिश ज्ञात करें जहाँ \\(\\vec{a} = 3\\)î + 2ĵ + 2k̂\\(, \\vec{b} =\\) î + 2ĵ − 2k̂।",
+        "questionEn": "Find a unit vector perpendicular to each of \\(\\vec{a} + \\vec{b}\\) and \\(\\vec{a}\\) − \\(\\vec{b}\\) where \\(\\vec{a} = 3\\)î + 2ĵ + 2k̂\\(, \\vec{b} =\\) î + 2ĵ − 2k̂.",
+        "answer": "\\(\\vec{u} = \\vec{a} + \\vec{b} = 4\\)î + 4ĵ; \\(\\vec{v} = \\vec{a}\\) − \\(\\vec{b} = 2\\)î + 4k̂। \\(\\vec{u}\\) × \\(\\vec{v} = 16\\)î − 16ĵ − 8k̂। परिमाण = 24। n̂ = ±(2î − 2ĵ − k̂)/3।",
+        "answerEn": "\\(\\vec{u} = \\vec{a} + \\vec{b} = 4\\)î + 4ĵ; \\(\\vec{v} = \\vec{a}\\) − \\(\\vec{b} = 2\\)î + 4k̂. \\(\\vec{u}\\) × \\(\\vec{v} = 16\\)î − 16ĵ − 8k̂. Magnitude = 24. n̂ = ±(2î − 2ĵ − k̂)/3.",
         "variants": [],
         "topicId": "mathematics-10-t5",
         "topicCode": "10.5",

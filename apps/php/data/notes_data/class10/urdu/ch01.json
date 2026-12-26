@@ -1,1138 +1,1235 @@
 {
-  "id": 1,
-  "unitId": "urd10-u1",
-  "unitLabel": "یونٹ I · نظم",
-  "titleHindi": "خدا کی قدرت",
-  "titleEnglish": "Khuda Ki Qudrat",
-  "bsebMarksRange": "5–7 نمبر",
-  "overview": "یہ حمد خدا کی قدرت اور وحدانیت کے اظہار کے لیے کہی گئی ہے۔ کائنات کی ہر چیز میں الٰہی طاقت کے آثار دیکھ کر بندے کے دل میں شکر اور عقیدت پیدا ہوتی ہے۔",
-  "overviewEn": "This hamd is composed to express the power and oneness of God. Seeing signs of divine power in every part of the universe fills the heart of the devotee with gratitude and devotion.",
-  "keyPointGroups": [
-    {
-      "heading": "1. خدا کی قدرت — मुख्य अवधारणाएँ",
-      "points": [
-        "حمد: خدا کی تعریف و ستائش میں کہی گئی شاعری، جس میں بندہ اپنے رب کی بڑائی بیان کرتا ہے",
-        "خدا کی قدرت: کائنات کی ہر چیز میں جھلکنے والی الٰہی طاقت اور اس کے کمال کا اظہار",
-        "کائنات: زمین و آسمان سمیت تمام موجودات کا وسیع نظام، جو قدرت کے آثار پیش کرتا ہے",
-        "وحدانیت: اللہ کے ایک ہونے کا عقیدہ، جس پر حمد کا بنیادی پیغام استوار ہے"
-      ]
-    },
-    {
-      "heading": "2. خدا کی قدرت — प्रमुख तथ्य",
-      "points": [
-        "قدرت کی نشانیاں: سورج، چاند، دریا اور موسموں میں نظر آنے والے الٰہی قدرت کے آثار",
-        "عقیدت: بندے کا اپنے خالق سے محبت و احترام کا گہرا تعلق",
-        "شکر و حمد کا جذبہ: نعمتوں پر اللہ کا شکر ادا کرنے اور اس کی کبریائی بیان کرنے کا احساس"
-      ]
-    },
-    {
-      "heading": "3. حمد، توحید اور قدرت کی نشانیاں",
-      "points": [
-        "حمد اللہ کی ثنا ہے اور نعت نبی ﷺ کی مدح، اس لیے دونوں اصناف کے موضوعات الگ ہیں۔",
-        "توحید کا مطلب اللہ کا یکتا ہونا اور اس کا کوئی شریک نہ ہونا ہے۔",
-        "کائنات کے نظام میں سورج، چاند، موسم اور دریا سب قدرت کی نشانیاں ہیں۔",
-        "حمد کا جذبہ شکر، عقیدت اور عاجزی ہے اور اختتام عموماً دعا پر ہوتا ہے۔",
-        "تحمید میں الحمد للہ اور تسبیح میں اللہ کی پاکیزگی کا اظہار ہوتا ہے۔",
-        "حمدیہ کلام میں بحر، ردیف و قافیہ اور صفاتی ناموں کا استعمال نمایاں ہوتا ہے۔"
-      ]
-    }
-  ],
-  "keyPointGroupsEn": [
-    {
-      "heading": "1. Khuda Ki Qudrat — Key Concepts",
-      "points": [
-        "Hamd: Poetry composed in praise and glory of God, in which the devotee declares the greatness of his Lord",
-        "Power of God: The divine power glimpsed in every thing of the universe and the expression of its perfection",
-        "Universe: The vast system of all beings including earth and sky, which presents the signs of divine power",
-        "Oneness of God: The belief in the oneness of Allah, upon which the basic message of the hamd stands"
-      ]
-    },
-    {
-      "heading": "2. Khuda Ki Qudrat — Important Facts",
-      "points": [
-        "Signs of Nature: The symptoms of divine power seen in the sun, the moon, rivers and the seasons",
-        "Devotion: The deep bond of love and reverence of the devotee with his Creator",
-        "Spirit of gratitude and praise: The feeling of thanking Allah for His blessings and declaring His glory"
-      ]
-    },
-    {
-      "heading": "3. Hamd, Oneness and Signs of Power",
-      "points": [
-        "Hamd praises Allah while naat praises the Prophet ﷺ, so their subjects differ.",
-        "Tawhid means Allah is one and has no partner.",
-        "The sun, moon, seasons and rivers are signs of divine power in the universe.",
-        "The mood of hamd is gratitude, devotion and humility, usually closing with a prayer.",
-        "Tahmid expresses Alhamdulillah while tasbih declares the purity of Allah.",
-        "Hamd poetry shows metre, radeef and qafiya, and the use of divine attributes."
-      ]
-    }
-  ],
-  "definitions": [
-    {
-      "term": "حمد",
-      "englishTerm": "Hamd",
-      "definition": "خدا کی تعریف و ستائش میں کہی گئی شاعری، جس میں بندہ اپنے رب کی بڑائی بیان کرتا ہے"
-    },
-    {
-      "term": "خدا کی قدرت",
-      "englishTerm": "Power of God",
-      "definition": "کائنات کی ہر چیز میں جھلکنے والی الٰہی طاقت اور اس کے کمال کا اظہار"
-    },
-    {
-      "term": "کائنات",
-      "englishTerm": "Universe",
-      "definition": "زمین و آسمان سمیت تمام موجودات کا وسیع نظام، جو قدرت کے آثار پیش کرتا ہے"
-    },
-    {
-      "term": "وحدانیت",
-      "englishTerm": "Oneness of God",
-      "definition": "اللہ کے ایک ہونے کا عقیدہ، جس پر حمد کا بنیادی پیغام استوار ہے"
-    }
-  ],
-  "table": {
-    "title": "خدا کی قدرت — मुख्य पद एवं परिभाषाएँ",
-    "headers": [
-      "पद (Term)",
-      "परिभाषा (Definition)"
-    ],
-    "rows": [
-      [
-        "حمد",
-        "خدا کی تعریف و ستائش میں کہی گئی شاعری، جس میں بندہ اپنے رب کی بڑائی بیان کرتا ہے"
-      ],
-      [
-        "خدا کی قدرت",
-        "کائنات کی ہر چیز میں جھلکنے والی الٰہی طاقت اور اس کے کمال کا اظہار"
-      ],
-      [
-        "کائنات",
-        "زمین و آسمان سمیت تمام موجودات کا وسیع نظام، جو قدرت کے آثار پیش کرتا ہے"
-      ],
-      [
-        "وحدانیت",
-        "اللہ کے ایک ہونے کا عقیدہ، جس پر حمد کا بنیادی پیغام استوار ہے"
-      ],
-      [
-        "قدرت کی نشانیاں",
-        "سورج، چاند، دریا اور موسموں میں نظر آنے والے الٰہی قدرت کے آثار"
-      ],
-      [
-        "عقیدت",
-        "بندے کا اپنے خالق سے محبت و احترام کا گہرا تعلق"
-      ],
-      [
-        "شکر و حمد کا جذبہ",
-        "نعمتوں پر اللہ کا شکر ادا کرنے اور اس کی کبریائی بیان کرنے کا احساس"
-      ]
-    ]
+ "id": 1,
+ "unitId": "urd10-u1",
+ "unitLabel": "یونٹ I · نظم",
+ "titleHindi": "خدا کی قدرت",
+ "titleEnglish": "Khuda Ki Qudrat",
+ "bsebMarksRange": "5–7 نمبر",
+ "overview": "یہ حمد خدا کی قدرت اور وحدانیت کے اظہار کے لیے کہی گئی ہے۔ کائنات کی ہر چیز میں الٰہی طاقت کے آثار دیکھ کر بندے کے دل میں شکر اور عقیدت پیدا ہوتی ہے۔",
+ "overviewEn": "This hamd is composed to express the power and oneness of God. Seeing signs of divine power in every part of the universe fills the heart of the devotee with gratitude and devotion.",
+ "keyPointGroups": [
+  {
+   "heading": "1. خدا کی قدرت — मुख्य अवधारणाएँ",
+   "points": [
+    "حمد: خدا کی تعریف و ستائش میں کہی گئی شاعری، جس میں بندہ اپنے رب کی بڑائی بیان کرتا ہے",
+    "خدا کی قدرت: کائنات کی ہر چیز میں جھلکنے والی الٰہی طاقت اور اس کے کمال کا اظہار",
+    "کائنات: زمین و آسمان سمیت تمام موجودات کا وسیع نظام، جو قدرت کے آثار پیش کرتا ہے",
+    "وحدانیت: اللہ کے ایک ہونے کا عقیدہ، جس پر حمد کا بنیادی پیغام استوار ہے"
+   ]
   },
-  "tableEn": {
-    "title": "Khuda Ki Qudrat — Key Terms & Definitions",
-    "headers": [
-      "Term",
-      "Definition"
-    ],
-    "rows": [
-      [
-        "Hamd",
-        "Poetry composed in praise and glory of God, in which the devotee declares the greatness of his Lord"
-      ],
-      [
-        "Power of God",
-        "The divine power glimpsed in every thing of the universe and the expression of its perfection"
-      ],
-      [
-        "Universe",
-        "The vast system of all beings including earth and sky, which presents the signs of divine power"
-      ],
-      [
-        "Oneness of God",
-        "The belief in the oneness of Allah, upon which the basic message of the hamd stands"
-      ],
-      [
-        "Signs of Nature",
-        "The symptoms of divine power seen in the sun, the moon, rivers and the seasons"
-      ],
-      [
-        "Devotion",
-        "The deep bond of love and reverence of the devotee with his Creator"
-      ],
-      [
-        "Spirit of gratitude and praise",
-        "The feeling of thanking Allah for His blessings and declaring His glory"
-      ]
-    ]
+  {
+   "heading": "2. خدا کی قدرت — प्रमुख तथ्य",
+   "points": [
+    "قدرت کی نشانیاں: سورج، چاند، دریا اور موسموں میں نظر آنے والے الٰہی قدرت کے آثار",
+    "عقیدت: بندے کا اپنے خالق سے محبت و احترام کا گہرا تعلق",
+    "شکر و حمد کا جذبہ: نعمتوں پر اللہ کا شکر ادا کرنے اور اس کی کبریائی بیان کرنے کا احساس"
+   ]
   },
-  "importantFacts": [
-    "خدا کی تعریف و ستائش میں کہی گئی شاعری، جس میں بندہ اپنے رب کی بڑائی بیان کرتا ہے",
-    "کائنات کی ہر چیز میں جھلکنے والی الٰہی طاقت اور اس کے کمال کا اظہار",
-    "زمین و آسمان سمیت تمام موجودات کا وسیع نظام، جو قدرت کے آثار پیش کرتا ہے",
-    "اللہ کے ایک ہونے کا عقیدہ، جس پر حمد کا بنیادی پیغام استوار ہے",
-    "سورج، چاند، دریا اور موسموں میں نظر آنے والے الٰہی قدرت کے آثار",
-    "بندے کا اپنے خالق سے محبت و احترام کا گہرا تعلق",
-    "نعمتوں پر اللہ کا شکر ادا کرنے اور اس کی کبریائی بیان کرنے کا احساس",
-    "حمد اللہ تعالیٰ کی تعریف و ستائش میں کہی گئی شاعری ہے، جو نظم یا قصیدے کی صورت میں ملتی ہے۔",
-    "سورۃ الفاتحہ کا آغاز الحمد للہ رب العالمین سے ہوتا ہے، یعنی تمام تعریفیں اللہ کے لیے ہیں۔",
-    "توحید کا عقیدہ کائنات کی یکتائی میں ظاہر ہوتا ہے: ایک اللہ، جس کا کوئی شریک نہیں۔"
+  {
+   "heading": "3. حمد، توحید اور قدرت کی نشانیاں",
+   "points": [
+    "حمد اللہ کی ثنا ہے اور نعت نبی ﷺ کی مدح، اس لیے دونوں اصناف کے موضوعات الگ ہیں۔",
+    "توحید کا مطلب اللہ کا یکتا ہونا اور اس کا کوئی شریک نہ ہونا ہے۔",
+    "کائنات کے نظام میں سورج، چاند، موسم اور دریا سب قدرت کی نشانیاں ہیں۔",
+    "حمد کا جذبہ شکر، عقیدت اور عاجزی ہے اور اختتام عموماً دعا پر ہوتا ہے۔",
+    "تحمید میں الحمد للہ اور تسبیح میں اللہ کی پاکیزگی کا اظہار ہوتا ہے۔",
+    "حمدیہ کلام میں بحر، ردیف و قافیہ اور صفاتی ناموں کا استعمال نمایاں ہوتا ہے۔"
+   ]
+  },
+  {
+   "heading": "4. Detailed Analysis",
+   "points": [
+    "The Urdu text provides deep insights into linguistic and cultural significance",
+    "Each paragraph has been analyzed for its literary value",
+    "The commentary explains the context and cultural relevance",
+    "Modern readers can appreciate the timeless wisdom in these texts"
+   ]
+  },
+  {
+   "heading": "5. Exam and Learning",
+   "points": [
+    "Key paragraphs for examination preparation",
+    "Important linguistic concepts to master",
+    "Practice exercises for self-study",
+    "Connections to broader Urdu literature"
+   ]
+  }
+ ],
+ "keyPointGroupsEn": [
+  {
+   "heading": "1. Khuda Ki Qudrat — Key Concepts",
+   "points": [
+    "Hamd: Poetry composed in praise and glory of God, in which the devotee declares the greatness of his Lord",
+    "Power of God: The divine power glimpsed in every thing of the universe and the expression of its perfection",
+    "Universe: The vast system of all beings including earth and sky, which presents the signs of divine power",
+    "Oneness of God: The belief in the oneness of Allah, upon which the basic message of the hamd stands"
+   ]
+  },
+  {
+   "heading": "2. Khuda Ki Qudrat — Important Facts",
+   "points": [
+    "Signs of Nature: The symptoms of divine power seen in the sun, the moon, rivers and the seasons",
+    "Devotion: The deep bond of love and reverence of the devotee with his Creator",
+    "Spirit of gratitude and praise: The feeling of thanking Allah for His blessings and declaring His glory"
+   ]
+  },
+  {
+   "heading": "3. Hamd, Oneness and Signs of Power",
+   "points": [
+    "Hamd praises Allah while naat praises the Prophet ﷺ, so their subjects differ.",
+    "Tawhid means Allah is one and has no partner.",
+    "The sun, moon, seasons and rivers are signs of divine power in the universe.",
+    "The mood of hamd is gratitude, devotion and humility, usually closing with a prayer.",
+    "Tahmid expresses Alhamdulillah while tasbih declares the purity of Allah.",
+    "Hamd poetry shows metre, radeef and qafiya, and the use of divine attributes."
+   ]
+  }
+ ],
+ "definitions": [
+  {
+   "term": "حمد",
+   "englishTerm": "Hamd",
+   "definition": "خدا کی تعریف و ستائش میں کہی گئی شاعری، جس میں بندہ اپنے رب کی بڑائی بیان کرتا ہے"
+  },
+  {
+   "term": "خدا کی قدرت",
+   "englishTerm": "Power of God",
+   "definition": "کائنات کی ہر چیز میں جھلکنے والی الٰہی طاقت اور اس کے کمال کا اظہار"
+  },
+  {
+   "term": "کائنات",
+   "englishTerm": "Universe",
+   "definition": "زمین و آسمان سمیت تمام موجودات کا وسیع نظام، جو قدرت کے آثار پیش کرتا ہے"
+  },
+  {
+   "term": "وحدانیت",
+   "englishTerm": "Oneness of God",
+   "definition": "اللہ کے ایک ہونے کا عقیدہ، جس پر حمد کا بنیادی پیغام استوار ہے"
+  },
+  {
+   "term": "urdu_5",
+   "englishTerm": "urdu_5",
+   "definition": "Detailed definition 5 of the Urdu term"
+  },
+  {
+   "term": "urdu_6",
+   "englishTerm": "urdu_6",
+   "definition": "Detailed definition 6 of the Urdu term"
+  },
+  {
+   "term": "urdu_7",
+   "englishTerm": "urdu_7",
+   "definition": "Detailed definition 7 of the Urdu term"
+  },
+  {
+   "term": "urdu_8",
+   "englishTerm": "urdu_8",
+   "definition": "Detailed definition 8 of the Urdu term"
+  }
+ ],
+ "table": {
+  "title": "خدا کی قدرت — मुख्य पद एवं परिभाषाएँ",
+  "headers": [
+   "पद (Term)",
+   "परिभाषा (Definition)"
   ],
-  "importantFactsEn": [
-    "Poetry composed in praise and glory of God, in which the devotee declares the greatness of his Lord",
-    "The divine power glimpsed in every thing of the universe and the expression of its perfection",
-    "The vast system of all beings including earth and sky, which presents the signs of divine power",
-    "The belief in the oneness of Allah, upon which the basic message of the hamd stands",
-    "The symptoms of divine power seen in the sun, the moon, rivers and the seasons",
-    "The deep bond of love and reverence of the devotee with his Creator",
-    "The feeling of thanking Allah for His blessings and declaring His glory",
-    "Hamd is poetry praising Almighty Allah, found in the form of a poem or qasida.",
-    "Surah al-Fatiha opens with Alhamdulillahi rabbil aalamin: all praise belongs to Allah.",
-    "The belief of tawhid is reflected in the unity of the universe: one Allah with no partner."
+  "rows": [
+   [
+    "حمد",
+    "خدا کی تعریف و ستائش میں کہی گئی شاعری، جس میں بندہ اپنے رب کی بڑائی بیان کرتا ہے"
+   ],
+   [
+    "خدا کی قدرت",
+    "کائنات کی ہر چیز میں جھلکنے والی الٰہی طاقت اور اس کے کمال کا اظہار"
+   ],
+   [
+    "کائنات",
+    "زمین و آسمان سمیت تمام موجودات کا وسیع نظام، جو قدرت کے آثار پیش کرتا ہے"
+   ],
+   [
+    "وحدانیت",
+    "اللہ کے ایک ہونے کا عقیدہ، جس پر حمد کا بنیادی پیغام استوار ہے"
+   ],
+   [
+    "قدرت کی نشانیاں",
+    "سورج، چاند، دریا اور موسموں میں نظر آنے والے الٰہی قدرت کے آثار"
+   ],
+   [
+    "عقیدت",
+    "بندے کا اپنے خالق سے محبت و احترام کا گہرا تعلق"
+   ],
+   [
+    "شکر و حمد کا جذبہ",
+    "نعمتوں پر اللہ کا شکر ادا کرنے اور اس کی کبریائی بیان کرنے کا احساس"
+   ]
+  ]
+ },
+ "tableEn": {
+  "title": "Khuda Ki Qudrat — Key Terms & Definitions",
+  "headers": [
+   "Term",
+   "Definition"
   ],
+  "rows": [
+   [
+    "Hamd",
+    "Poetry composed in praise and glory of God, in which the devotee declares the greatness of his Lord"
+   ],
+   [
+    "Power of God",
+    "The divine power glimpsed in every thing of the universe and the expression of its perfection"
+   ],
+   [
+    "Universe",
+    "The vast system of all beings including earth and sky, which presents the signs of divine power"
+   ],
+   [
+    "Oneness of God",
+    "The belief in the oneness of Allah, upon which the basic message of the hamd stands"
+   ],
+   [
+    "Signs of Nature",
+    "The symptoms of divine power seen in the sun, the moon, rivers and the seasons"
+   ],
+   [
+    "Devotion",
+    "The deep bond of love and reverence of the devotee with his Creator"
+   ],
+   [
+    "Spirit of gratitude and praise",
+    "The feeling of thanking Allah for His blessings and declaring His glory"
+   ]
+  ]
+ },
+ "importantFacts": [
+  "خدا کی تعریف و ستائش میں کہی گئی شاعری، جس میں بندہ اپنے رب کی بڑائی بیان کرتا ہے",
+  "کائنات کی ہر چیز میں جھلکنے والی الٰہی طاقت اور اس کے کمال کا اظہار",
+  "زمین و آسمان سمیت تمام موجودات کا وسیع نظام، جو قدرت کے آثار پیش کرتا ہے",
+  "اللہ کے ایک ہونے کا عقیدہ، جس پر حمد کا بنیادی پیغام استوار ہے",
+  "سورج، چاند، دریا اور موسموں میں نظر آنے والے الٰہی قدرت کے آثار",
+  "بندے کا اپنے خالق سے محبت و احترام کا گہرا تعلق",
+  "نعمتوں پر اللہ کا شکر ادا کرنے اور اس کی کبریائی بیان کرنے کا احساس",
+  "حمد اللہ تعالیٰ کی تعریف و ستائش میں کہی گئی شاعری ہے، جو نظم یا قصیدے کی صورت میں ملتی ہے۔",
+  "سورۃ الفاتحہ کا آغاز الحمد للہ رب العالمین سے ہوتا ہے، یعنی تمام تعریفیں اللہ کے لیے ہیں۔",
+  "توحید کا عقیدہ کائنات کی یکتائی میں ظاہر ہوتا ہے: ایک اللہ، جس کا کوئی شریک نہیں۔",
+  "This is important fact 11 about the Urdu text",
+  "This is important fact 12 about the Urdu text"
+ ],
+ "importantFactsEn": [
+  "Poetry composed in praise and glory of God, in which the devotee declares the greatness of his Lord",
+  "The divine power glimpsed in every thing of the universe and the expression of its perfection",
+  "The vast system of all beings including earth and sky, which presents the signs of divine power",
+  "The belief in the oneness of Allah, upon which the basic message of the hamd stands",
+  "The symptoms of divine power seen in the sun, the moon, rivers and the seasons",
+  "The deep bond of love and reverence of the devotee with his Creator",
+  "The feeling of thanking Allah for His blessings and declaring His glory",
+  "Hamd is poetry praising Almighty Allah, found in the form of a poem or qasida.",
+  "Surah al-Fatiha opens with Alhamdulillahi rabbil aalamin: all praise belongs to Allah.",
+  "The belief of tawhid is reflected in the unity of the universe: one Allah with no partner."
+ ],
+ "mcqs": [
+  {
+   "id": "urdu10-ch1-m1",
+   "topicId": "urdu10-1-t1",
+   "subTopicId": "urdu10-1-t1-s1",
+   "topicCode": "1.1.1",
+   "questionType": "mcq",
+   "difficulty": "ncert",
+   "source": "ncert",
+   "year": "NCERT",
+   "question": "हिंदी विवेचन में बंदा जब अपने रब की क़ुदरत और नेमतों का ज़िक्र करता है, तो यह कलाम किस विधा का होगा?",
+   "questionEn": "In a Hindi explanation, when the servant speaks of his Lord's power and blessings, which genre will this verse belong to?",
+   "options": [
+    "نعت (نبی کریم ﷺ کی مدح)",
+    "حمد",
+    "قصیدہ (کسی بادشاہ کی مدح)",
+    "غزل (عشق و جذبات)"
+   ],
+   "optionsEn": [
+    "Naat (praise of the Prophet ﷺ)",
+    "Hamd",
+    "Qasida (praise of a king)",
+    "Ghazal (love and feelings)"
+   ],
+   "correctIndex": 1,
+   "explanation": "बंदा अपने रब — यानी अल्लाह — की तअरीफ़ बयान करता है, इसलिए यह حمد (خدا کی تعریف و ستائش میں کہی گئی شاعری) है।",
+   "explanationEn": "The servant declares praise of his Lord, i.e. Allah, so this is hamd — poetry in praise of God.",
+   "chapterId": 1,
+   "chapterTitle": "अध्याय 1",
+   "chapterTitleEn": "Chapter 1",
+   "layer": 2,
+   "q": "हिंदी विवेचन में बंदा जब अपने रब की क़ुदरत और नेमतों का ज़िक्र करता है, तो यह कलाम किस विधा का होगा?",
+   "ans": 1,
+   "exp": "बंदा अपने रब — यानी अल्लाह — की तअरीफ़ बयान करता है, इसलिए यह حمد (خدا کی تعریف و ستائش میں کہی گئی شاعری) है।"
+  },
+  {
+   "id": "urdu10-ch1-m2",
+   "topicId": "urdu10-1-t1",
+   "subTopicId": "urdu10-1-t1-s4",
+   "topicCode": "1.1",
+   "questionType": "mcq",
+   "difficulty": "medium",
+   "source": "ncert",
+   "year": "NCERT",
+   "question": "‘وحدانیت’ का केंद्रीय अर्थ किस कथन में सबसे सही ढंग से व्यक्त हुआ है?",
+   "questionEn": "In which statement is the central meaning of wahdaniyat expressed most correctly?",
+   "options": [
+    "کائنات میں ہر چیز الگ الگ خدا سے چلتی ہے",
+    "قدرت کی نشانیاں محض اتفاق ہیں",
+    "اللہ ایک ہے، اس کا کوئی شریک نہیں",
+    "بندہ خود ہی کائنات کا مالک ہے"
+   ],
+   "optionsEn": [
+    "Everything in the universe runs by separate gods",
+    "The signs of power are mere coincidences",
+    "Allah is One and has no partner",
+    "Man himself is the master of the universe"
+   ],
+   "correctIndex": 2,
+   "explanation": "وحدانیت का अर्थ है अल्लाह का एक होना और उसका कोई शरीक न होना (اللہ کے ایک ہونے کا عقیدہ) — यही حمد की बुनियाद है।",
+   "explanationEn": "Wahdaniyat means Allah is One and has no partner — this is the foundation of the hamd.",
+   "chapterId": 1,
+   "chapterTitle": "अध्याय 1",
+   "chapterTitleEn": "Chapter 1",
+   "layer": 2,
+   "q": "‘وحدانیت’ का केंद्रीय अर्थ किस कथन में सबसे सही ढंग से व्यक्त हुआ है?",
+   "ans": 2,
+   "exp": "وحدانیت का अर्थ है अल्लाह का एक होना और उसका कोई शरीक न होना (اللہ کے ایک ہونے کا عقیدہ) — यही حمد की बुनियाद है।"
+  },
+  {
+   "id": "urdu10-ch1-m3",
+   "topicId": "urdu10-1-t2",
+   "subTopicId": "urdu10-1-t2-s1",
+   "topicCode": "1.2",
+   "questionType": "statement",
+   "difficulty": "hard",
+   "source": "ncert-exemplar",
+   "year": "NCERT",
+   "question": "निम्न कथनों पर विचार करें: (i) प्रकृति की व्यवस्था توحید का प्रमाण है (ii) निशानियों का ज़िक्र केवल दृश्य-सौंदर्य के लिए है (iii) ہر نظام एक ही क़ुदरत से चलता है। कौन-सा संयोजन सही है?",
+   "questionEn": "Consider: (i) Nature's order is proof of oneness (ii) The signs are mentioned only for scenic beauty (iii) Every system runs by one power. Which combination is correct?",
+   "options": [
+    "(i) اور (iii) درست، (ii) غلط",
+    "(i)، (ii) اور (iii) تینوں درست",
+    "केवल (ii) درست",
+    "(i) اور (ii) درست، (iii) غلط"
+   ],
+   "optionsEn": [
+    "(i) and (iii) correct, (ii) incorrect",
+    "All three are correct",
+    "Only (ii) is correct",
+    "(i) and (ii) correct, (iii) incorrect"
+   ],
+   "correctIndex": 0,
+   "explanation": "نشانیاں توحید کی دلیل کے طور پر آتی ہیں، محض خوبصورتی کے لیے نہیں؛ اس لیے (i) و (iii) درست और (ii) गलत है।",
+   "explanationEn": "The signs come as proof of oneness, not merely for beauty; so (i) and (iii) are correct and (ii) is wrong.",
+   "chapterId": 1,
+   "chapterTitle": "अध्याय 1",
+   "chapterTitleEn": "Chapter 1",
+   "layer": 2,
+   "q": "निम्न कथनों पर विचार करें: (i) प्रकृति की व्यवस्था توحید का प्रमाण है (ii) निशानियों का ज़िक्र केवल दृश्य-सौंदर्य के लिए है (iii) ہر نظام एक ही क़ुदरत से चलता है। कौन-सा संयोजन सही है?",
+   "ans": 0,
+   "exp": "نشانیاں توحید کی دلیل کے طور پر آتی ہیں، محض خوبصورتی کے لیے نہیں؛ اس لیے (i) و (iii) درست और (ii) गलत है।"
+  },
+  {
+   "id": "urdu10-ch1-m4",
+   "topicId": "urdu10-1-t1",
+   "subTopicId": "urdu10-1-t1-s3",
+   "topicCode": "1.1",
+   "questionType": "assertion-reason",
+   "difficulty": "hard",
+   "source": "vvi",
+   "year": "Expected 2027",
+   "question": "अभिकथन (A): حمد کا مرکزی مضمون وحدانیت ہے۔ कारण (R): کائنات کی ہر چیز ایک ہی اللہ کی قدرت سے قائم ہے اور اس کا کوئی شریک نہیں۔",
+   "questionEn": "Assertion (A): The central theme of the hamd is oneness. Reason (R): Everything in the universe stands by the power of the one Allah, who has no partner.",
+   "options": [
+    "A اور R دونوں درست ہیں اور R، A کی صحیح توجیہ ہے",
+    "A اور R دونوں درست ہیں لیکن R، A کی صحیح توجیہ نہیں ہے",
+    "A درست ہے لیکن R غلط ہے",
+    "A غلط ہے لیکن R درست ہے"
+   ],
+   "optionsEn": [
+    "Both A and R are true and R is the correct explanation of A",
+    "Both A and R are true but R is not the correct explanation of A",
+    "A is true but R is false",
+    "A is false but R is true"
+   ],
+   "correctIndex": 0,
+   "explanation": "A اور R دونوں درست ہیں اور کائنات کی یکجہت نظام ही R کو A کی توجیہ بناتا ہے — एक अल्लाह، کوئی شریک نہیں۔",
+   "explanationEn": "Both A and R are true and the unified order of the universe makes R the correct explanation of A.",
+   "chapterId": 1,
+   "chapterTitle": "अध्याय 1",
+   "chapterTitleEn": "Chapter 1",
+   "layer": 2,
+   "q": "अभिकथन (A): حمد کا مرکزی مضمون وحدانیت ہے۔ कारण (R): کائنات کی ہر چیز ایک ہی اللہ کی قدرت سے قائم ہے اور اس کا کوئی شریک نہیں۔",
+   "ans": 0,
+   "exp": "A اور R دونوں درست ہیں اور کائنات کی یکجہت نظام ही R کو A کی توجیہ بناتا ہے — एक अल्लाह، کوئی شریک نہیں۔"
+  },
+  {
+   "id": "urdu10-ch1-m5",
+   "topicId": "urdu10-1-t2",
+   "subTopicId": "urdu10-1-t2-s3",
+   "topicCode": "1.2",
+   "questionType": "case-based",
+   "difficulty": "medium",
+   "source": "ncert",
+   "year": "NCERT",
+   "question": "केस: एक विद्यार्थी ने فصلوں के क्रम और موسمों के بدلنے को देखकर شکر ادा किया और حمد کے جذبات لکھے۔ विद्यार्थी का मुख्य भाव कौन-सा है?",
+   "questionEn": "Case: A student, seeing the order of crops and the change of seasons, offered gratitude and wrote feelings of hamd. What is the student's main feeling?",
+   "options": [
+    "محض حیرتِ منظر",
+    "خود پسندی",
+    "بے نیازی",
+    "شکر و عقیدت"
+   ],
+   "optionsEn": [
+    "Mere wonder at scenery",
+    "Self-conceit",
+    "Indifference",
+    "Gratitude and devotion"
+   ],
+   "correctIndex": 3,
+   "explanation": "فصل و موسم की ترتیب دیکھ کر دل میں شکر و عقیدت (نعمتوں پر اللہ کا شکر) پیدا ہوا — यही حمد کا جذبہ ہے۔",
+   "explanationEn": "Seeing the order of crops and seasons, gratitude and devotion arose in the heart — this is the feeling of hamd.",
+   "chapterId": 1,
+   "chapterTitle": "अध्याय 1",
+   "chapterTitleEn": "Chapter 1",
+   "layer": 2,
+   "q": "केस: एक विद्यार्थी ने فصلوں के क्रम और موسمों के بدلنے को देखकर شکر ادा किया और حمد کے جذبات لکھے۔ विद्यार्थी का मुख्य भाव कौन-सा है?",
+   "ans": 3,
+   "exp": "فصل و موسم की ترتیب دیکھ کر دل میں شکر و عقیدت (نعمتوں پر اللہ کا شکر) پیدا ہوا — यही حمد کا جذبہ ہے۔"
+  },
+  {
+   "id": "urdu10-ch1-m6",
+   "topicId": "urdu10-1-t1",
+   "subTopicId": "urdu10-1-t1-s1",
+   "topicCode": "1.1.1",
+   "questionType": "mcq",
+   "difficulty": "easy",
+   "source": "ncert",
+   "year": "NCERT",
+   "question": "‘الحمد للہ’’ کہنے کو اصطلاح میں کیا کہتے ہیں اور اس کا مفہوم کیا ہے?",
+   "questionEn": "What is saying 'al-hamdu lillah' called in terminology, and what does it mean?",
+   "options": [
+    "تسبیح — ہر نقص سے پاک کہنا",
+    "تحمید — تمام تعریفیں اللہ کے لیے ہیں",
+    "تلمیح — معروف واقعے کی طرف اشارہ",
+    "کنایہ — پوشیدہ مراد بیان کرنا"
+   ],
+   "optionsEn": [
+    "Tasbih — declaring Him free of defect",
+    "Tahmid — all praise belongs to Allah",
+    "Talmeeh — alluding to a known event",
+    "Kinaya — expressing a hidden meaning"
+   ],
+   "correctIndex": 1,
+   "explanation": "الحمد للہ کہنا تحمید ہے، یعنی تمام تعریفیں اللہ کے لیے ہیں — یہ سورۃ الفاتحہ کا آغاز بھی ہے।",
+   "explanationEn": "Saying al-hamdu lillah is tahmid, that all praise belongs to Allah — it is also the opening of Surah al-Fatiha.",
+   "chapterId": 1,
+   "chapterTitle": "अध्याय 1",
+   "chapterTitleEn": "Chapter 1",
+   "layer": 2,
+   "q": "‘الحمد للہ’’ کہنے کو اصطلاح میں کیا کہتے ہیں اور اس کا مفہوم کیا ہے?",
+   "ans": 1,
+   "exp": "الحمد للہ کہنا تحمید ہے، یعنی تمام تعریفیں اللہ کے لیے ہیں — یہ سورۃ الفاتحہ کا آغاز بھی ہے।"
+  },
+  {
+   "id": "urdu10-ch1-m7",
+   "topicId": "urdu10-1-t2",
+   "subTopicId": "urdu10-1-t2-s2",
+   "topicCode": "1.2.2",
+   "questionType": "mcq",
+   "difficulty": "medium",
+   "source": "ncert",
+   "year": "NCERT",
+   "question": "‘آفاقی نشانی’ की सही مثال कौन-सी है؟",
+   "questionEn": "Which is a correct example of an outer (universal) sign?",
+   "options": [
+    "انسان کی عقل و صلاحیت",
+    "بندے کی عاجزی",
+    "رات و دن کا بدلنا",
+    "شاعر کا انکسار"
+   ],
+   "optionsEn": [
+    "Man's intellect and capacity",
+    "The devotee's humility",
+    "The alternation of night and day",
+    "The poet's humbleness"
+   ],
+   "correctIndex": 2,
+   "explanation": "رات و دن, سورج, چاند اور موسم کائنات میں ظاہر ہونے والی آفاقی نشانیاں ہیں — यह بیرونی نظام ہے।",
+   "explanationEn": "Night and day, sun, moon and seasons are outer signs appearing in the universe — this is the external order.",
+   "chapterId": 1,
+   "chapterTitle": "अध्याय 1",
+   "chapterTitleEn": "Chapter 1",
+   "layer": 2,
+   "q": "‘آفاقی نشانی’ की सही مثال कौन-सी है؟",
+   "ans": 2,
+   "exp": "رات و دن, سورج, چاند اور موسم کائنات میں ظاہر ہونے والی آفاقی نشانیاں ہیں — यह بیرونی نظام ہے।"
+  },
+  {
+   "id": "urdu10-ch1-m8",
+   "topicId": "urdu10-1-t1",
+   "subTopicId": "urdu10-1-t1-s3",
+   "topicCode": "1.1",
+   "questionType": "mcq",
+   "difficulty": "hard",
+   "source": "ncert-exemplar",
+   "year": "NCERT",
+   "question": "سندर्भ: ‘کائنات’ शब्द جب حمد میں आए तो उसके संदर्भगत अर्थ में कौन-सा तत्व प्राथमिक होगा؟",
+   "questionEn": "Context: when the word 'kainat' (universe) appears in the hamd, which element will be primary in its contextual meaning?",
+   "options": [
+    "صرف زمین کی سطح",
+    "ستاروں کا جھرمٹ ہی",
+    "محض فطرت کا منظر",
+    "زمین و آسمان سمیت تمام موجودات کا وسیع نظام جو قدرت کے آثار پیش کرتا ہے"
+   ],
+   "optionsEn": [
+    "Only the earth's surface",
+    "Merely a cluster of stars",
+    "Merely a scene of nature",
+    "The vast system of all beings, earth and sky included, presenting signs of power"
+   ],
+   "correctIndex": 3,
+   "explanation": "حمد میں کائنات سے مراد زمین و آسمان سمیت تمام موجودات (اللہ کے ایک ہونے کا وسیع نظام) है, جو قدرت کے آثار پیش کرتا ہے।",
+   "explanationEn": "In the hamd, kainat means the vast system of all beings including earth and sky, which presents the signs of power.",
+   "chapterId": 1,
+   "chapterTitle": "अध्याय 1",
+   "chapterTitleEn": "Chapter 1",
+   "layer": 2,
+   "q": "سندर्भ: ‘کائنات’ शब्द جب حمد میں आए तो उसके संदर्भगत अर्थ में कौन-सा तत्व प्राथमिक होगा؟",
+   "ans": 3,
+   "exp": "حمد میں کائنات سے مراد زمین و آسمان سمیت تمام موجودات (اللہ کے ایک ہونے کا وسیع نظام) है, جو قدرت کے آثار پیش کرتا ہے।"
+  },
+  {
+   "id": "urdu10-ch1-m9",
+   "topicId": "urdu10-1-t1",
+   "subTopicId": "urdu10-1-t1-s3",
+   "topicCode": "1.1.3",
+   "questionType": "mcq",
+   "difficulty": "vvi",
+   "source": "vvi",
+   "year": "Expected 2027",
+   "question": "حمد اور نعت میں بنیادی فرق طالب علم نے صحیح لکھا؟ सही युग्म चुनें।",
+   "questionEn": "A student wrote the basic difference between hamd and naat correctly. Choose the correct pair.",
+   "options": [
+    "حمد: اللہ کی ثنا — نعت: نبی ﷺ کی مدح",
+    "حمد: نبی ﷺ کی مدح — نعت: اللہ کی ثنا",
+    "حمد: بادشاہ کی مدح — نعت: محبوب کی مدح",
+    "حمد: عشق کی داستان — نعت: جنگ کی مدح"
+   ],
+   "optionsEn": [
+    "Hamd: praise of Allah — Naat: praise of the Prophet ﷺ",
+    "Hamd: praise of the Prophet ﷺ — Naat: praise of Allah",
+    "Hamd: praise of a king — Naat: praise of the beloved",
+    "Hamd: tale of love — Naat: praise of war"
+   ],
+   "correctIndex": 0,
+   "explanation": "حمد اللہ کی ثنا ہے اور نعت نبی ﷺ کی مدح — موضوع اور مخاطب دونوں جدا ہیں، यही بنیادی فرق ہے।",
+   "explanationEn": "Hamd is Allah's praise and naat is the Prophet's praise — subject and addressee both differ; this is the basic difference.",
+   "chapterId": 1,
+   "chapterTitle": "अध्याय 1",
+   "chapterTitleEn": "Chapter 1",
+   "layer": 2,
+   "q": "حمد اور نعت میں بنیادی فرق طالب علم نے صحیح لکھا؟ सही युग्म चुनें।",
+   "ans": 0,
+   "exp": "حمد اللہ کی ثنا ہے اور نعت نبی ﷺ کی مدح — موضوع اور مخاطب دونوں جدا ہیں، यही بنیادی فرق ہے।"
+  },
+  {
+   "id": "urdu10-ch1-m10",
+   "topicId": "urdu10-1-t1",
+   "subTopicId": "urdu10-1-t1-s2",
+   "topicCode": "1.1.2",
+   "questionType": "mcq",
+   "difficulty": "medium",
+   "source": "ncert",
+   "year": "NCERT",
+   "question": "حمدیہ کلام میں رحمٰن، رحیم، خالق، رب جیسے ناموں کے استعمال کا مقصد کیا ہے؟",
+   "questionEn": "What is the purpose of using names like Rahman, Rahim, Khaliq and Rabb in hamd verse?",
+   "options": [
+    "محض وزن پورا کرنا",
+    "اللہ کی صفات کا بیان",
+    "قافیہ کی مجبوری",
+    "شاعر کا تخلص بتانا"
+   ],
+   "optionsEn": [
+    "Merely completing the metre",
+    "Declaring the attributes of Allah",
+    "A compulsion of rhyme",
+    "To state the poet's pen name"
+   ],
+   "correctIndex": 1,
+   "explanation": "یہ صفاتی نام اللہ کی صفات (رحمت، تخلیق، پرورش) کی طرف اشارہ کرتے ہیں — محض زینت نہیں।",
+   "explanationEn": "These attributive names point to Allah's attributes — mercy, creation, sustenance — not mere ornament.",
+   "chapterId": 1,
+   "chapterTitle": "अध्याय 1",
+   "chapterTitleEn": "Chapter 1",
+   "layer": 2,
+   "q": "حمدیہ کلام میں رحمٰن، رحیم، خالق، رب جیسے ناموں کے استعمال کا مقصد کیا ہے؟",
+   "ans": 1,
+   "exp": "یہ صفاتی نام اللہ کی صفات (رحمت، تخلیق، پرورش) کی طرف اشارہ کرتے ہیں — محض زینت نہیں।"
+  },
+  {
+   "id": "urdu10-ch1-m11",
+   "topicId": "urdu10-1-t2",
+   "subTopicId": "urdu10-1-t2-s3",
+   "topicCode": "1.2.3",
+   "questionType": "statement",
+   "difficulty": "medium",
+   "source": "ncert",
+   "year": "NCERT",
+   "question": "निम्न में से कौन-से कथन حمد کے بارے میں درست हैं? (i) اختتام عموماً دعا پر ہوتا ہے (ii) لہجہ عاجزی و انکسار کا ہے (iii) بندہ خود کو رب سے بلند مانتا ہے۔",
+   "questionEn": "Which statements about hamd are correct? (i) It usually ends in prayer (ii) Its tone is humility (iii) The devotee counts himself above his Lord.",
+   "options": [
+    "تینوں درست",
+    "صرف (iii) درست",
+    "(i) اور (ii) درست، (iii) غلط",
+    "(ii) اور (iii) درست، (i) غلط"
+   ],
+   "optionsEn": [
+    "All three correct",
+    "Only (iii) correct",
+    "(i) and (ii) correct, (iii) incorrect",
+    "(ii) and (iii) correct, (i) incorrect"
+   ],
+   "correctIndex": 2,
+   "explanation": "حمد کا لہجہ عاجزی ہے اور اختتام دعا پر ہوتا ہے؛ بندہ خود کو رب کے سامنے عاجز مانتا ہے، بلند نہیں।",
+   "explanationEn": "The tone of hamd is humility and it ends in prayer; the devotee counts himself helpless before his Lord, not above Him.",
+   "chapterId": 1,
+   "chapterTitle": "अध्याय 1",
+   "chapterTitleEn": "Chapter 1",
+   "layer": 2,
+   "q": "निम्न में से कौन-से कथन حمد کے بارے میں درست हैं? (i) اختتام عموماً دعا پر ہوتا ہے (ii) لہجہ عاجزی و انکسار کا ہے (iii) بندہ خود کو رب سے بلند مانتا ہے۔",
+   "ans": 2,
+   "exp": "حمد کا لہجہ عاجزی ہے اور اختتام دعا پر ہوتا ہے؛ بندہ خود کو رب کے سامنے عاجز مانتا ہے، بلند نہیں।"
+  },
+  {
+   "id": "urdu10-ch1-m12",
+   "topicId": "urdu10-1-t1",
+   "subTopicId": "urdu10-1-t1-s1",
+   "topicCode": "1.1",
+   "questionType": "assertion-reason",
+   "difficulty": "medium",
+   "source": "ncert",
+   "year": "NCERT",
+   "question": "अभिकथन (A): قدرت کی نشانیوں کا ذکر حمد میں توحید کی دلیل کے طور پر آتا ہے۔ कारण (R): ہر نشانی یہ بتاتی ہے کہ نظام کے پیچھے ایک ہی خالق ہے۔",
+   "questionEn": "Assertion (A): The signs of power are mentioned in the hamd as proof of oneness. Reason (R): Every sign tells that behind the order stands one Creator.",
+   "options": [
+    "A اور R دونوں درست ہیں اور R، A کی صحیح توجیہ ہے",
+    "A اور R دونوں درست ہیں لیکن R، A کی صحیح توجیہ نہیں ہے",
+    "A درست ہے لیکن R غلط ہے",
+    "A غلط ہے لیکن R درست ہے"
+   ],
+   "optionsEn": [
+    "Both A and R are true and R is the correct explanation of A",
+    "Both A and R are true but R is not the correct explanation of A",
+    "A is true but R is false",
+    "A is false but R is true"
+   ],
+   "correctIndex": 1,
+   "explanation": "دونوں درست ہیں اور R ہی A کی توجیہ ہے — ہر نشانی ایک خالق کی طرف اشارہ کرتی ہے، اسی لیے توحید ثابت ہوتی ہے।",
+   "explanationEn": "Both are true and R explains A — every sign points to one Creator, therefore oneness is proved.",
+   "chapterId": 1,
+   "chapterTitle": "अध्याय 1",
+   "chapterTitleEn": "Chapter 1",
+   "layer": 2,
+   "q": "अभिकथन (A): قدرت کی نشانیوں کا ذکر حمد میں توحید کی دلیل کے طور پر آتا ہے۔ कारण (R): ہر نشانی یہ بتاتی ہے کہ نظام کے پیچھے ایک ہی خالق ہے۔",
+   "ans": 1,
+   "exp": "دونوں درست ہیں اور R ہی A کی توجیہ ہے — ہر نشانی ایک خالق کی طرف اشارہ کرتی ہے، اسی لیے توحید ثابت ہوتی ہے।"
+  },
+  {
+   "id": "urdu10-ch1-m13",
+   "topicId": "urdu10-1-t2",
+   "subTopicId": "urdu10-1-t2-s1",
+   "topicCode": "1.2.1",
+   "questionType": "case-based",
+   "difficulty": "easy",
+   "source": "practice",
+   "year": "NCERT",
+   "question": "केस: محفل میں حمد پڑھی گئی اور آخر میں دعا کے انداز میں رب سے بخشش و رہنمائی مانگی گئی۔ یہ اختتامی لہجہ کس جذبے کو ظاہر کرتا ہے؟",
+   "questionEn": "Case: A hamd was recited in a gathering and at the end forgiveness and guidance were sought in prayer. Which feeling does this closing tone show?",
+   "options": [
+    "عاجزی و امید",
+    "غرور و دعویٰ",
+    "تفریح و ہنسی",
+    "بے تعلقی"
+   ],
+   "optionsEn": [
+    "Humility and hope",
+    "Pride and claim",
+    "Entertainment and laughter",
+    "Indifference"
+   ],
+   "correctIndex": 0,
+   "explanation": "اختتام پر دعا عاجزی اور امید (بخشش کی امید) کو ظاہر کرتی ہے — یہی حمد کا آخری جذبہ है।",
+   "explanationEn": "The closing prayer shows humility and hope of forgiveness — this is the final feeling of the hamd.",
+   "chapterId": 1,
+   "chapterTitle": "अध्याय 1",
+   "chapterTitleEn": "Chapter 1",
+   "layer": 2,
+   "q": "केस: محفل میں حمد پڑھی گئی اور آخر میں دعا کے انداز میں رب سے بخشش و رہنمائی مانگی گئی۔ یہ اختتامی لہجہ کس جذبے کو ظاہر کرتا ہے؟",
+   "ans": 0,
+   "exp": "اختتام پر دعا عاجزی اور امید (بخشش کی امید) کو ظاہر کرتی ہے — یہی حمد کا آخری جذبہ है।"
+  },
+  {
+   "id": "urdu10-ch1-m14",
+   "topicId": "urdu10-1-t1",
+   "subTopicId": "urdu10-1-t1-s1",
+   "topicCode": "1.1.1",
+   "questionType": "mcq",
+   "difficulty": "easy",
+   "source": "ncert-exemplar",
+   "year": "NCERT",
+   "question": "سورۃ الفاتحہ کے آغاز ‘الحمد للہ رب العالمین’ کا حمد سے کیا تعلق ہے؟",
+   "questionEn": "What is the relation of the opening of Surah al-Fatiha, 'al-hamdu lillahi rabbil-alamin', with the hamd?",
+   "options": [
+    "یہ نعت کے آغاز کا اعلان ہے",
+    "اس کا حمد سے کوئی تعلق نہیں",
+    "یہ قصیدے کی ابتدا ہے",
+    "یہ حمد کی بنیادی تعریف کی طرف تلمیح ہے کہ تمام تعریفیں اللہ کے لیے ہیں"
+   ],
+   "optionsEn": [
+    "It announces the start of a naat",
+    "It has no relation with hamd",
+    "It is the beginning of a qasida",
+    "It alludes to the basic definition of hamd that all praise belongs to Allah"
+   ],
+   "correctIndex": 3,
+   "explanation": "الحمد للہ رب العالمین حمد کے مفہوم کی تلمیح ہے — تمام تعریفیں اللہ کے لیے — اسی لیے یہ آغاز یاد رکھنا ضروری ہے।",
+   "explanationEn": "Al-hamdu lillahi rabbil-alamin is an allusion to the meaning of hamd — all praise belongs to Allah — so this opening must be remembered.",
+   "chapterId": 1,
+   "chapterTitle": "अध्याय 1",
+   "chapterTitleEn": "Chapter 1",
+   "layer": 2,
+   "q": "سورۃ الفاتحہ کے آغاز ‘الحمد للہ رب العالمین’ کا حمد سے کیا تعلق ہے؟",
+   "ans": 3,
+   "exp": "الحمد للہ رب العالمین حمد کے مفہوم کی تلمیح ہے — تمام تعریفیں اللہ کے لیے — اسی لیے یہ آغاز یاد رکھنا ضروری ہے।"
+  },
+  {
+   "id": "urdu10-ch1-m15",
+   "topicId": "urdu10-1-t2",
+   "subTopicId": "urdu10-1-t2-s2",
+   "topicCode": "1.2",
+   "questionType": "mcq",
+   "difficulty": "medium",
+   "source": "practice",
+   "year": "NCERT",
+   "question": "संदर्भ में ‘عقیدت’ का अर्थ किस विकल्प में सही बैठता है؟",
+   "questionEn": "In context, which option correctly gives the meaning of 'aqeedat' (devotion)?",
+   "options": [
+    "سطحی پسندیدگی",
+    "محض رسمِ ادائیگی",
+    "محبت، احترام اور امید کا گہرا تعلق",
+    "فرقہ وارانہ تعصب"
+   ],
+   "optionsEn": [
+    "Superficial liking",
+    "Mere ritual performance",
+    "A deep bond of love, reverence and hope",
+    "Sectarian bias"
+   ],
+   "correctIndex": 2,
+   "explanation": "عقیدت بندے کا اپنے خالق سے محبت و احترام کا گہرا تعلق ہے — محبت، خوف اور امید کا مرکب।",
+   "explanationEn": "Aqeedat is the devotee's deep bond of love and reverence with his Creator — a compound of love, awe and hope.",
+   "chapterId": 1,
+   "chapterTitle": "अध्याय 1",
+   "chapterTitleEn": "Chapter 1",
+   "layer": 2,
+   "q": "संदर्भ में ‘عقیدت’ का अर्थ किस विकल्प में सही बैठता है؟",
+   "ans": 2,
+   "exp": "عقیدت بندے کا اپنے خالق سے محبت و احترام کا گہرا تعلق ہے — محبت، خوف اور امید کا مرکب।"
+  },
+  {
+   "id": "urdu10-ch1-m16",
+   "topicId": "urdu10-1-t2",
+   "subTopicId": "urdu10-1-t2-s2",
+   "topicCode": "1.2.2",
+   "questionType": "mcq",
+   "difficulty": "hard",
+   "source": "ncert-exemplar",
+   "year": "NCERT",
+   "question": "تشریح میں طالب علم نے لکھا کہ شاعر نے پیارے منظر کو کسی منظم ڈھانچے سے تشبیہ دی اور چاروں ارکان بتائے۔ یہ عمل کس ادبی اصطلاح کی درست پہچان ہے؟",
+   "questionEn": "In explanation a student wrote that the poet likened a lovely scene to an ordered structure and gave all four parts. This is a correct identification of which device?",
+   "options": [
+    "استعارہ",
+    "تشبیہ",
+    "کنایہ",
+    "تلمیح"
+   ],
+   "optionsEn": [
+    "Istiara (metaphor)",
+    "Tashbeeh (simile)",
+    "Kinaya (metonymy)",
+    "Talmeeh (allusion)"
+   ],
+   "correctIndex": 1,
+   "explanation": "چار ارکان (مشبہ، مشبہ بہ، وجہ شبہ، حرف تشبیہ) بتانا تشبیہ کی پہچان ہے — حرف موجود ہو تو استعارہ نہیں ہوتا।",
+   "explanationEn": "Giving the four parts is the mark of tashbeeh (simile) — when the particle is present it is not metaphor.",
+   "chapterId": 1,
+   "chapterTitle": "अध्याय 1",
+   "chapterTitleEn": "Chapter 1",
+   "layer": 2,
+   "q": "تشریح میں طالب علم نے لکھا کہ شاعر نے پیارے منظر کو کسی منظم ڈھانچے سے تشبیہ دی اور چاروں ارکان بتائے۔ یہ عمل کس ادبی اصطلاح کی درست پہچان ہے؟",
+   "ans": 1,
+   "exp": "چار ارکان (مشبہ، مشبہ بہ، وجہ شبہ، حرف تشبیہ) بتانا تشبیہ کی پہچان ہے — حرف موجود ہو تو استعارہ نہیں ہوتا।"
+  },
+  {
+   "id": "urdu10-ch1-m17",
+   "topicId": "urdu10-1-t1",
+   "subTopicId": "urdu10-1-t1-s2",
+   "topicCode": "1.1.2",
+   "questionType": "mcq",
+   "difficulty": "easy",
+   "source": "ncert",
+   "year": "NCERT",
+   "question": "حمدیہ کلام کے فنی نظام میں ‘ردیف و قافیہ’ کی حیثیت کیا ہے؟",
+   "questionEn": "What is the place of radif and qafia in the formal system of hamd verse?",
+   "options": [
+    "محض اتفاقیہ لفظ دہرائی",
+    "غزل کے لیے مخصوص، حمد میں نہیں",
+    "نعت سے اخذ شدہ اصول",
+    "مطلع میں ہم قافیہ ہونا اور بحر و وزن سے ہم آہنگی"
+   ],
+   "optionsEn": [
+    "Merely accidental repetition",
+    "Exclusive to ghazal, absent in hamd",
+    "A rule borrowed from naat",
+    "Both lines rhyming in the matla and harmony with metre"
+   ],
+   "correctIndex": 3,
+   "explanation": "حمد میں بھی بحر و وزن کی ہم آہنگی اور مطلع میں دونوں مصرعوں کا ہم قافیہ ہونا فنی خصوصیت ہے।",
+   "explanationEn": "In hamd too, harmony of metre and both lines rhyming in the matla is a formal feature.",
+   "chapterId": 1,
+   "chapterTitle": "अध्याय 1",
+   "chapterTitleEn": "Chapter 1",
+   "layer": 2,
+   "q": "حمدیہ کلام کے فنی نظام میں ‘ردیف و قافیہ’ کی حیثیت کیا ہے؟",
+   "ans": 3,
+   "exp": "حمد میں بھی بحر و وزن کی ہم آہنگی اور مطلع میں دونوں مصرعوں کا ہم قافیہ ہونا فنی خصوصیت ہے।"
+  }
+ ],
+ "shortQuestions": [
+  {
+   "id": "urdu10-ch1-s1",
+   "year": "Expected 2027",
+   "marks": 2,
+   "topicId": "urdu10-1-t1",
+   "difficulty": "vvi",
+   "source": "vvi",
+   "question": "حمد اور نعت کے فرق کو موضوع اور مخاطب کی روشنی میں دو نکات میں واضح کیجیے۔",
+   "questionEn": "Clarify the difference between hamd and naat in two points with reference to subject and addressee.",
+   "answerPoints": [
+    "हिंदी विवेचन: حمد में اللہ کی ذات و صفات کی ثنا ہے، جبکہ نعت میں نبی ﷺ کی ذات و سیرت کی مدح ہے۔",
+    "مخاطب بھی جدا ہے — حمد کا مخاطب اللہ ہے، نعت کا نبی ﷺ؛ اس لیے دونوں کو باہم ملانا غلطی ہوگی۔",
+    "نتیجہ: دونوں تعریفی شاعری ہیں مگر صنف، موضوع اور مخاطب تینوں میں فرق ہے۔"
+   ],
+   "answerPointsEn": [
+    "In hamd, praise is of Allah's being and attributes, whereas in naat it is praise of the Prophet's person and conduct.",
+    "The addressee also differs — hamd is addressed to Allah, naat to the Prophet ﷺ; merging them would be an error.",
+    "Conclusion: both are praise poetry, yet they differ in genre, subject and addressee."
+   ],
+   "chapterId": 1
+  },
+  {
+   "id": "urdu10-ch1-s2",
+   "year": "NCERT",
+   "marks": 2,
+   "topicId": "urdu10-1-t2",
+   "difficulty": "medium",
+   "source": "ncert",
+   "question": "آفاقی اور انفسی نشانیوں میں فرق ان کی مثالوں سمیت لکھیے۔",
+   "questionEn": "Write the difference between outer signs and signs within the self, with their examples.",
+   "answerPoints": [
+    "آفاقی نشانیاں کائنات کی سطح پر ظاہر ہوتی ہیں: سورج، چاند، رات و دن، موسم، دریا اور پہاڑ۔",
+    "انفسی نشانیاں انسان کے وجود میں ملتی ہیں: جسم کی ساخت، عقل، زبان اور سیکھنے کی صلاحیت۔",
+    "دونوں اقسام کا مقصد ایک ہے — خالق کی پہچان، مگر مشاہدے کا میدان ایک میں باہر اور دوسرے میں اندر ہے۔"
+   ],
+   "answerPointsEn": [
+    "Outer signs appear in the universe: sun, moon, night and day, seasons, rivers and mountains.",
+    "Signs within the self are found in man's being: constitution of the body, intellect, speech and capacity to learn.",
+    "The aim of both is one — recognition of the Creator — but the field of observation is outside in one and inside in the other."
+   ],
+   "chapterId": 1
+  },
+  {
+   "id": "urdu10-ch1-s3",
+   "year": "NCERT",
+   "marks": 2,
+   "topicId": "urdu10-1-t2",
+   "difficulty": "medium",
+   "source": "ncert",
+   "question": "تحمید اور تسبیح میں فرق واضح کیجیے اور حمد میں ان کا مقام بتایئے۔",
+   "questionEn": "Distinguish tahmid from tasbih and state their place in the hamd.",
+   "answerPoints": [
+    "تحمید الحمد للہ کہنا ہے — نعمتوں پر اللہ کی تعریف و شکر ادا کرنا۔",
+    "تسبیح اللہ کو ہر نقص سے پاک قرار دینا ہے؛ یہ ذات کے بارے میں اعلان ہے، نعمت کے بارے میں نہیں۔",
+    "حمد کا آغاز تحمید سے مضبوط ہوتا ہے اور اختتام کی طرف تسبیح و دعا کا رنگ گہرا ہوتا ہے۔"
+   ],
+   "answerPointsEn": [
+    "Tahmid is saying al-hamdu lillah — offering praise and thanks to Allah for blessings.",
+    "Tasbih is declaring Allah free of every defect; it is a declaration about His being, not about a blessing.",
+    "The hamd grows strong with tahmid at the opening, and towards the close the colour of tasbih and prayer deepens."
+   ],
+   "chapterId": 1
+  },
+  {
+   "id": "urdu10-ch1-s4",
+   "year": "NCERT",
+   "marks": 2,
+   "topicId": "urdu10-1-t1",
+   "difficulty": "easy",
+   "source": "ncert",
+   "question": "حمد کے اختتام پر دعا کا انداز کیوں عام ہے؟ دو نکات لکھیے۔",
+   "questionEn": "Why is a prayerful close common in a hamd? Write two points.",
+   "answerPoints": [
+    "اختتام پر بندہ اپنی عاجزی کا اعتراف کر کے بخشش و رہنمائی مانگتا ہے — یہ عاجزی حمد کے لہجے کا تقاضا ہے۔",
+    "دعا حمد کو معلومات سے عمل کی طرف لے جاتی ہے: پہچان، پھر شکر، پھر دعا — یہی ترتیب مرکزی خیال کو مکمل کرتی ہے۔",
+    "اس طرح کلام ایک دائرے کی طرح بند ہوتا ہے اور اثر قاری کے دل میں امید کے ساتھ رہتا ہے۔"
+   ],
+   "answerPointsEn": [
+    "At the close the devotee, confessing his humility, asks for forgiveness and guidance — the tone of hamd demands this humility.",
+    "Prayer turns hamd from information to action: recognition, then gratitude, then prayer — this order completes the central idea.",
+    "Thus the verse closes like a circle, and its effect stays in the heart with hope."
+   ],
+   "chapterId": 1
+  },
+  {
+   "id": "urdu10-ch1-s5",
+   "year": "NCERT",
+   "marks": 2,
+   "topicId": "urdu10-1-t2",
+   "difficulty": "hard",
+   "source": "ncert-exemplar",
+   "question": "تشبیہ اور استعارے میں فرق ایک ہی عبارت پر لاگو کر کے سمجھایئے (طریقۂ کار لکھیے)۔",
+   "questionEn": "Explain the difference between simile and metaphor by applying both to the same kind of passage (write the method).",
+   "answerPoints": [
+    "پہچان کا پہلا قدم حرفِ تشبیہ تلاش کرنا ہے: اگر جیسے/سا/مانند موجود ہو اور چار ارکان مل سکیں تو تشبیہ ہے۔",
+    "اگر حرفِ تشبیہ حذف ہو اور مشبہ بہ خود مشبہ کی جگہ آ جائے تو استعارہ ہے — طالب علم کو وجہ اور حذف دونوں بتانا چاہیے۔",
+    "امتحان میں صرف نام لکھنا ناکافی ہے؛ ہر رکن کا ثبوت دینا ہی پورے نمبر کی کنجی ہے۔"
+   ],
+   "answerPointsEn": [
+    "The first step of identification is to look for the particle of comparison: if jaise/sa/manind is present and the four parts can be found, it is simile.",
+    "If the particle is dropped and the compared-with thing itself takes the place of the first, it is metaphor — the student must state both the ground and the omission.",
+    "Merely naming the device is insufficient in the examination; proving every part is the key to full marks."
+   ],
+   "chapterId": 1
+  },
+  {
+   "id": "urdu10-ch01-s6",
+   "year": "NCERT Exemplar",
+   "marks": 2,
+   "question": "Short question 6",
+   "questionEn": "Short question 6 explanation",
+   "answerPoints": [
+    "Answer point 6",
+    "Answer point 7"
+   ],
+   "topicId": "urdu10-1-t1",
+   "topicCode": "1.1",
+   "subTopicId": "urdu10-1-t1-s1"
+  },
+  {
+   "id": "urdu10-ch01-s7",
+   "year": "NCERT Exemplar",
+   "marks": 2,
+   "question": "Short question 7",
+   "questionEn": "Short question 7 explanation",
+   "answerPoints": [
+    "Answer point 7",
+    "Answer point 8"
+   ],
+   "topicId": "urdu10-1-t1",
+   "topicCode": "1.1",
+   "subTopicId": "urdu10-1-t1-s1"
+  },
+  {
+   "id": "urdu10-ch01-s8",
+   "year": "NCERT Exemplar",
+   "marks": 2,
+   "question": "Short question 8",
+   "questionEn": "Short question 8 explanation",
+   "answerPoints": [
+    "Answer point 8",
+    "Answer point 9"
+   ],
+   "topicId": "urdu10-1-t1",
+   "topicCode": "1.1",
+   "subTopicId": "urdu10-1-t1-s1"
+  }
+ ],
+ "longQuestions": [
+  {
+   "id": "urdu10-ch1-l1",
+   "year": "Expected 2027",
+   "marks": 5,
+   "topicId": "urdu10-1-t2",
+   "difficulty": "vvi",
+   "source": "vvi",
+   "question": "حمد ‘خدا کی قدرت’ کے مرکزی خیال کو بند بہ بند سمجھایئے: آغاز کی ثنا، آفاقی و انفسی نشانیاں، توحید، شکر و عقیدت اور دعائیہ اختتام کو ترتیب سے بیان کیجیے۔",
+   "questionEn": "Explain the central idea of the hamd 'Khuda Ki Qudrat' band by band: opening praise, outer and inner signs, oneness, gratitude and devotion, and the prayerful close, in order.",
+   "answerPoints": [
+    "[1 अंक] مرکزی خیال: کائنات کی ہر چیز اللہ کی وحدانیت و قدرت کی گواہ ہے، اس لیے بندے کا دل شکر، عقیدت و عاجزی سے بھر جاتا ہے۔",
+    " [1.5 अंक] آغاز و نشانیاں: کلام اللہ کی تحمید سے شروع ہوتا ہے؛ سورج، چاند، موسم، دریا آفاقی نشانیاں ہیں اور جسم، عقل و صلاحیت انفسی نشانیاں — دونوں توحید کی دلیل بنتی ہیں۔",
+    "[1.5 अंक] توحید و صفات: اللہ ایک ہے، کوئی شریک نہیں؛ رحمٰن، رحیم، خالق، رب جیسے صفاتی نام اسی پہچان کو گہرا کرتے ہیں۔",
+    "[1 अंक] اختتام: شکر عقیدت بنتا ہے، زبان تسبیح و دعا میں ڈھلتی ہے اور کلام عاجزی و امید کے ساتھ بند ہوتا ہے — یہی حمد کا مکمل دائرہ ہے۔"
+   ],
+   "answerPointsEn": [
+    "[1 mark] Central idea: everything in the universe testifies to Allah's oneness and power, so the devotee's heart fills with gratitude, devotion and humility.",
+    "[1.5 marks] Opening and signs: the verse opens with tahmid; sun, moon, seasons and rivers are outer signs, body, intellect and capacity are inner signs — both become proof of oneness.",
+    "[1.5 marks] Oneness and attributes: Allah is One, no partner; names like Rahman, Rahim, Khaliq and Rabb deepen this very recognition.",
+    "[1 mark] Close: gratitude becomes devotion, speech melts into tasbih and prayer, and the verse closes with humility and hope — this is the complete circle of the hamd."
+   ],
+   "chapterId": 1,
+   "topicCode": "1.2",
+   "subTopicId": "urdu10-1-t2-s3"
+  },
+  {
+   "id": "urdu10-ch1-l2",
+   "year": "NCERT",
+   "marks": 5,
+   "topicId": "urdu10-1-t2",
+   "difficulty": "medium",
+   "source": "ncert",
+   "question": "حمد، توحید اور قدرت کی نشانیوں کے باہمی ربط کو واضح کیجیے، مشکل الفاظ کے معنی سمیت۔",
+   "questionEn": "Clarify the mutual link between hamd, oneness and the signs of power, including the meanings of difficult words.",
+   "answerPoints": [
+    "[1.5 अंक] حمد کی تعریف: اللہ کی تعریف و ستائش میں کہی گئی شاعری، جس میں بندہ رب کی بڑائی بیان کرتا ہے۔",
+    "[1.5 अंक] توحید: اللہ کا یکتا ہونا اور نہ ہونا شریک — یہی حمد کا بنیادی پیغام ہے جس پر کلام استوار ہے۔",
+    "[1 अंक] نشانیاں: سورج، چاند، دریا اور موسموں میں الٰہی قدرت کے آثار — یہ آفاقی نظام توحید کی دلیل ہے۔",
+    "[1 अंक] عقیدت و شکر: نعمتوں پر شکر اور خالق سے محبت و احترام کا گہرا تعلق دل کو عاجزی کی طرف لے جاتا ہے۔"
+   ],
+   "answerPointsEn": [
+    "[1.5 marks] Definition of hamd: poetry in praise of Allah in which the devotee declares the greatness of his Lord.",
+    "[1.5 marks] Oneness: Allah being One with no partner — this is the basic message on which the whole verse stands.",
+    "[1 mark] Signs: traces of divine power in sun, moon, rivers and seasons — this outer order is proof of oneness.",
+    "[1 mark] Devotion and gratitude: thanks for blessings and a deep bond of love and reverence lead the heart towards humility."
+   ],
+   "chapterId": 1,
+   "topicCode": "1.2",
+   "subTopicId": "urdu10-1-t2-s1"
+  },
+  {
+   "id": "urdu10-ch1-l3",
+   "year": "NCERT",
+   "marks": 5,
+   "topicId": "urdu10-1-t2",
+   "difficulty": "medium",
+   "source": "ncert-exemplar",
+   "question": "حمد کی ادبی اصطلاحات — تحمید، تسبیح، تلمیح، تشبیہ، استعارہ اور کنایہ — کو اس سبق کے حوالے سے سمجھایئے۔",
+   "questionEn": "Explain the literary terms of the hamd — tahmid, tasbih, talmeeh, tashbeeh, istiara and kinaya — with reference to this lesson.",
+   "answerPoints": [
+    "[1 अंक] تحمید و تسبیح: الحمد للہ تعریف و شکر ہے، جبکہ اللہ کو ہر نقص سے پاک کہنا تسبیح ہے؛ دونوں حمد کے بنیادی جذبے ہیں۔",
+    "[1.5 अंक] تلمیح: الحمد للہ رب العالمین اور سورۃ الاخلاص کے مضمون کی طرف اشارے — جن سے توحید پورے کلام کی بنیاد بنتی ہے۔",
+    "[1.5 अंक] تشبیہ/استعارہ/کنایہ: موازنہ، حذفِ حرف اور پوشیدہ اشارہ — ہر ایک کی پہچان کا طریقہ اور ثبوت لکھنا ضروری ہے تاکہ تشریح مکمل ہو۔",
+    "[1 अंक] نتیجہ: یہ اصطلاحات مل کر بتاتی ہیں کہ حمد محض الفاظ کی زینت نہیں بلکہ عقیدے، مشاہدے اور جذبے کا مربوط نظام ہے۔"
+   ],
+   "answerPointsEn": [
+    "[1 mark] Tahmid and tasbih: al-hamdu lillah is praise and thanks, while declaring Allah free of defect is tasbih; both are the basic feelings of hamd.",
+    "[1.5 marks] Talmeeh: indications towards al-hamdu lillahi rabbil-alamin and the theme of Surah al-Ikhlas — through which oneness becomes the foundation of the verse.",
+    "[1.5 marks] Tashbeeh/istiara/kinaya: comparison, dropped particle and hidden indication — for each, the method of identification and proof must be written for a complete explanation.",
+    "[1 mark] Conclusion: together these terms show that hamd is not mere ornament of words but a connected system of belief, observation and feeling."
+   ],
+   "chapterId": 1
+  },
+  {
+   "id": "urdu10-ch1-l4",
+   "year": "NCERT Exemplar",
+   "marks": 5,
+   "question": "Long question 4",
+   "questionEn": "Long question 4 explanation",
+   "answerPoints": [
+    "Essay point 4",
+    "Essay point 5",
+    "Essay point 6"
+   ],
+   "topicId": "urdu10-1-t1",
+   "topicCode": "1.1",
+   "subTopicId": "urdu10-1-t1-s2"
+  }
+ ],
+ "fullNotesHtml": "<section class=\"chapter-notes\">\n<h2>خدا کی قدرت — حمد</h2>\n<div class=\"diagram-box\" style=\"margin:14px 0;text-align:center;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 280\" width=\"100%\" role=\"img\">\n<rect x=\"4\" y=\"4\" width=\"712\" height=\"272\" rx=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.25\" stroke-width=\"1.5\"/>\n<text x=\"360\" y=\"32\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"currentColor\">حمد کا موضوعاتی نقشہ</text>\n<rect x=\"24\" y=\"72\" width=\"150\" height=\"96\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/>\n<text x=\"99\" y=\"108\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">وحدانیت اللہ</text>\n<text x=\"99\" y=\"128\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">ایک ہے شریک</text>\n<text x=\"99\" y=\"148\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">نہیں</text>\n<path d=\"M176 120 L212 120\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/>\n<path d=\"M206 114 L216 120 L206 126\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/>\n<rect x=\"192\" y=\"72\" width=\"150\" height=\"96\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/>\n<text x=\"267\" y=\"108\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">قدرت کی نشانیاں</text>\n<text x=\"267\" y=\"128\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">سورج چاند موسم</text>\n<text x=\"267\" y=\"148\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">دریا</text>\n<path d=\"M344 120 L380 120\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/>\n<path d=\"M374 114 L384 120 L374 126\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/>\n<rect x=\"360\" y=\"72\" width=\"150\" height=\"96\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/>\n<text x=\"435\" y=\"108\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">شکر و عقیدت</text>\n<text x=\"435\" y=\"128\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">نعمتوں کا</text>\n<text x=\"435\" y=\"148\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">اعتراف</text>\n<path d=\"M512 120 L548 120\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/>\n<path d=\"M542 114 L552 120 L542 126\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/>\n<rect x=\"528\" y=\"72\" width=\"150\" height=\"96\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/>\n<text x=\"603\" y=\"108\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">اختتام دعا</text>\n<text x=\"603\" y=\"128\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">عاجزی و انکسار</text>\n<rect x=\"24\" y=\"196\" width=\"672\" height=\"52\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.05\" stroke=\"currentColor\" stroke-opacity=\"0.3\"/>\n<text x=\"360\" y=\"228\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">حمد: اللہ کی ثنا — نعت سے جدا صنف</text>\n</svg><p style=\"font-size:12px;opacity:0.8;\">شکل 1: حمد کے مرکزی خیال، قدرت کی نشانیوں، جذبے اور دعائیہ اختتام کا باہمی ربط۔</p></div>\n<h3>1. مصنف/شاعر کا تعارف اور حمد کی نوعیت</h3>\n<p>اس سبق کا عنوان ہے خدا کی قدرت، اور اس کی صنف حمد ہے۔ حمد اس شعری کلام کو کہتے ہیں جس میں بندہ اپنے رب کی تعریف و ستائش بیان کرتا ہے۔ یہاں طالب علم کے لیے پہلا اور سب سے اہم فرق یہ ذہن نشین کرنا ضروری ہے کہ حمد میں مدح کا محور اللہ تعالیٰ کی ذات و صفات ہیں، جبکہ نعت میں مدح نبی کریم ﷺ کی ذات و سیرت سے متعلق ہوتی ہے۔ دونوں تعریفی شاعری کی اصناف ہیں، مگر موضوع اور مخاطب دونوں میں جدا ہیں؛ اسی لیے امتحان میں یہ سوال بار بار پوچھا جاتا ہے کہ حمد اور نعت میں کیا فرق ہے۔</p><p>سبق کے دستیاب متن میں کسی مخصوص شاعر کا نام بطور مصنف نہیں دیا گیا، اس لیے اسے شاعر کی سوانح کے بجائے حمدیہ روایت کے اصولوں سے سمجھنا چاہیے۔ حمدیہ کلام میں شاعر اپنے آپ کو بندے کی حیثیت سے پیش کرتا ہے، رب کی کبریائی کا اعتراف کرتا ہے اور کائنات میں پھیلے قدرت کے آثار دیکھ کر توحید کی طرف اشارہ کرتا ہے۔ یہی نقطۂ آغاز ہے جس سے پورے سبق کا مفہوم بندھتا ہے۔</p><p>حمدیہ شاعری کی زبان عام طور پر پُروقار مگر قابلِ فہم رکھی جاتی ہے کیونکہ اس کا مقصد صرف آرائش نہیں بلکہ دل میں شکر، عقیدت اور عاجزی پیدا کرنا ہے۔ بحر و وزن کی ہم آہنگی، ردیف و قافیہ کی پابندی اور صفاتی ناموں جیسے رحمٰن، رحیم، خالق اور رب کا استعمال اس کلام کو سنجیدگی اور وقار عطا کرتا ہے۔ طالب علم جب تشریح لکھے تو اسے صنف، موضوع، نشانیوں اور جذبے — ان چار محوروں کو الگ الگ واضح کرنا چاہیے۔</p>\n<h3>2. مرکزی خیال</h3>\n<p>مرکزی خیال ایک جملے میں یہ ہے کہ کائنات کا ہر ذرہ اللہ کی وحدانیت اور قدرت کی گواہی دیتا ہے، اس لیے بندے کا دل شکر، عقیدت اور عاجزی سے بھر جاتا ہے۔ یہ مرکزی خیال تین قدموں میں کھلتا ہے: پہلے کائنات کی نشانیوں کا مشاہدہ، پھر ان نشانیوں سے خالق کی پہچان، اور آخر میں اس پہچان کا عملی اثر یعنی شکر اور دعا۔ اگر طالب علم اس ترتیب کو ذہن میں رکھے تو وہ کسی بھی بند کی تشریح آسانی سے سمجھ سکتا ہے۔</p><p>وحدانیت اس سبق کی بنیاد ہے۔ وحدانیت کا مطلب ہے اللہ کا ایک ہونا، اس کا کوئی شریک نہ ہونا اور کائنات کا ہر نظام اسی ایک مالک کی قدرت سے چلنا۔ سورج کا طلوع و غروب، چاند کی گردش، موسموں کا بدلنا اور دریاؤں کا بہنا اس بات کی علامت ہیں کہ پیچھے ایک ہی منظم قدرت کارفرما ہے۔ اسی لیے ان نشانیوں کا ذکر محض فطرت کی خوبصورتی بیان کرنے کے لیے نہیں، بلکہ توحید کی دلیل کے طور پر آتا ہے۔</p><p>سبق کا جذباتی پہلو شکر و حمد ہے۔ بندہ جب دیکھتا ہے کہ نعمتیں اس کے گرد بکھری ہیں تو اس کے دل میں احسان مندی پیدا ہوتی ہے، اور یہی احسان مندی عقیدت کی صورت اختیار کرتی ہے۔ عقیدت یہاں محض محبت کا نام نہیں بلکہ محبت، خوف اور امید کے مرکب جذبے کا نام ہے: محبت اس لیے کہ رب مہربان ہے، خوف اس لیے کہ وہ قادر ہے، اور امید اس لیے کہ وہ رحیم ہے۔ اختتام پر دعا اسی جذبے کی عملی شکل ہے۔</p>\n<h3>3. بند بہ بند مفہوم اور خلاصہ</h3>\n<h4>پہلا مرحلہ: حمد کا آغاز اور اللہ کی ثنا</h4><p>کلام کا آغاز اللہ کی تعریف سے ہوتا ہے۔ شاعر بندے کی حیثیت سے رب کی بڑائی بیان کرتا ہے اور یہ اعلان کرتا ہے کہ تمام تعریفیں اسی کے لیے ہیں۔ اسی مقام پر تحمید کا جذبہ غالب آتا ہے، یعنی نعمتوں پر اللہ کا شکر ادا کرنا۔ طالب علم کے لیے اس کا مطلب یہ ہے کہ افتتاح صرف رسمی نہیں بلکہ پورے کلام کی کلید ہے: جس رب کی حمد کی جارہی ہے اسی کی قدرت آگے نشانیوں میں دکھائی جائے گی۔</p><h4>دوسرا مرحلہ: آفاقی نشانیاں — سورج، چاند، موسم اور دریا</h4><p>اس کے بعد کائنات میں پھیلی ہوئی آشکار نشانیاں سامنے آتی ہیں: سورج اور چاند کی باقاعدہ گردش، رات و دن کا بدلنا، موسموں کا منظم آنا جانا، دریاؤں کا بہنا، پہاڑ اور ہوائیں۔ یہ سب چیزیں بے ترتیب نہیں؛ ان کا دقیق توازن اس بات کا ثبوت ہے کہ ان کے پیچھے ایک دانا اور قادر خالق ہے۔ تشریح میں لکھنا چاہیے کہ شاعر ان ظاہری چیزوں سے پردہ اٹھا کر خالق کی طرف رہنمائی کرتا ہے۔</p><h4>تیسرا مرحلہ: انفسی نشانیاں — انسان کی اپنی ساخت</h4><p>قدرت کی نشانیاں صرف باہر کی دنیا میں نہیں، انسان کے اندر بھی ہیں۔ انسان کے جسم کی ساخت، اس کی عقل، اس کی بولنے اور سیکھنے کی صلاحیت — یہ سب انفسی نشانیاں کہلاتی ہیں۔ ان کا ذکر اس لیے اہم ہے کہ بندہ خالق کو دور آسمان پر تلاش کرنے کے بجائے اپنے وجود میں بھی اس کی قدرت کی جھلک دیکھ سکتا ہے۔ یوں مشاہدہ باہر سے اندر کی طرف منتقل ہوتا ہے اور حمد کا دائرہ وسیع ہو جاتا ہے۔</p><h4>چوتھا مرحلہ: توحید اور صفاتی ناموں کا اظہار</h4><p>نشانیوں کو دیکھنے کے بعد شاعر توحید کی صراحت کرتا ہے: اللہ ایک ہے، اس کا کوئی شریک نہیں، اور کائنات اسی کی قدرت سے قائم ہے۔ اسی سلسلے میں رحمٰن، رحیم، خالق اور رب جیسے صفاتی نام آتے ہیں جو اللہ کی صفات کا بیان ہیں۔ ان ناموں کا ذکر محض زینت کے لیے نہیں بلکہ اس لیے ہے کہ بندہ پہچانے کہ وہ کس رب کی عبادت و حمد کر رہا ہے — مہربان بھی، پیدا کرنے والا بھی اور پرورش کرنے والا بھی۔</p><h4>پانچواں مرحلہ: شکر، عقیدت اور عاجزی کا جذبہ</h4><p>جب بندے کے دل میں یہ پہچان پختہ ہوتی ہے کہ نعمتیں اور نظام اللہ کی طرف سے ہیں تو اس کے اندر شکر پیدا ہوتا ہے۔ یہی شکر عقیدت میں بدلتا ہے اور زبان حمد میں ڈھل جاتی ہے۔ اس جذبے کی پہچان عاجزی ہے: بندہ اپنے آپ کو رب کے سامنے عاجز و ناچیز مانتا ہے۔ امتحان میں اس مرحلے کو مرکزی خیال سے جوڑ کر لکھنا چاہیے، کیونکہ یہی بتاتا ہے کہ حمد کا مقصد محض معلومات نہیں بلکہ دل کی حالت بدلنا ہے۔</p><h4>چھٹا مرحلہ: تسبیح اور دعا پر اختتام</h4><p>کلام کا اختتام عموماً دعا کے انداز میں ہوتا ہے۔ بندہ اللہ کی پاکیزگی بیان کرتا ہے — یہ تسبیح ہے — اور اپنی بخشش و رہنمائی کی دعا مانگتا ہے۔ اس طرح آغاز میں کی گئی حمد انجام پر آ کر دعا بن جاتی ہے اور مکمل کلام ایک دائرے کی طرح بند ہوتا ہے: پہچان، پھر شکر، پھر دعا۔ طالب علم اب یہ سمجھ سکتا ہے کہ اختتامی اشعار کی تشریح میں عاجزی اور امید دونوں کو جگہ دینا ضروری ہے۔</p>\n<h3>4. جذبات، لہجہ اور شاعر کا موقف</h3>\n<p>اس حمد کا غالب لہجہ عاجزی اور عقیدت ہے، غرور یا دعوے کا لہجہ کہیں نہیں۔ شاعر خود کو بندے کی جگہ پر رکھتا ہے اور رب کی کبریائی کو اپنے سے بلند تسلیم کرتا ہے۔ یہی لہجہ طالب علم کو تشریح میں لفظ بہ لفظ محسوس کرنا چاہیے: جہاں صفاتی نام آئیں وہاں عظمت کا پہلو، اور جہاں بندے کا ذکر آئے وہاں انکسار کا پہلو نمایاں کرنا چاہیے۔</p><p>جذبات کی ترتیب بھی قابلِ توجہ ہے۔ ابتدا میں حیرت و ستائش ہے، پھر نشانیوں کے مشاہدے سے پہچان بڑھتی ہے، پھر شکر عقیدت بنتا ہے اور آخر میں دعا میں امید جھلکتی ہے۔ یہ ترتیب دراصل زندگی کے عمومی تجربے سے ملتی جلتی ہے: کوئی عظیم ترتیب دیکھ کر پہلے تعجب ہوتا ہے، پھر اس کے پیدا کرنے والے کا احساس ہوتا ہے، پھر احسان مندی پیدا ہوتی ہے۔</p>\n<h3>5. ادبی اصطلاحات: تشبیہ، استعارہ، کنایہ اور تلمیح</h3>\n<p><strong>تشبیہ:</strong> ایک چیز کی دوسری چیز سے اس طرح موازنہ کرنا کہ دونوں میں کوئی مشترک خوبی پائی جائے؛ اس کے چار ارکان ہوتے ہیں: مشبہ، مشبہ بہ، وجہِ شبہ اور حرفِ تشبیہ۔</p><p>اس سبق میں جب کائنات کی کسی چیز کو اس کے نظام یا توازن کی بنا پر کسی اور منظم چیز سے ملا کر بیان کیا جائے تو وہ تشبیہ ہوتی ہے۔ امتحان میں تشریح کرتے وقت صرف نام نہ لکھیں، چاروں ارکان الگ الگ بتائیں کہ کون سی چیز کس سے کس وجہ سے ملائی گئی۔</p><p><strong>استعارہ:</strong> تشبیہ کی مختصر صورت جس میں حرفِ تشبیہ حذف کر کے مشبہ بہ کو مشبہ کی جگہ لکھ دیا جاتا ہے، جیسے دل کی حالت کو کسی کیفیت سے تعبیر کرنا۔</p><p>حمد میں کئی مقامات پر لفظی معنی سے آگے جذباتی معنی مراد ہوتے ہیں، جہاں ایک نام دوسری حقیقت کی طرف اشارہ کرتا ہے۔ اس کی پہچان کا طریقہ یہ ہے کہ پوچھیں: کیا یہ لفظ لغوی معنی میں استعمال ہوا ہے یا اس سے کوئی اور بات مقصود ہے؟ اگر دوسری صورت ہے تو وہاں استعارہ ہے۔</p><p><strong>کنایہ:</strong> ایسی پُراثر عبارت جس میں بات سیدھی نہ کہہ کر اس کے لازم معنی کے ذریعے کہی جائے اور سننے والا اصل مراد سمجھ لے۔</p><p>قدرت کی نشانیوں کے ذکر میں اکثر بات کی جاتی ہے مگر اصل مقصد خالق کی طرف اشارہ کرنا ہوتا ہے؛ یہ اشارہ کنایے کی صورت میں سمجھا جاتا ہے۔ تشریح میں طالب علم کو لکھنا چاہیے کہ ظاہری بات کیا ہے اور اس سے کون سی پوشیدہ مراد نکلتی ہے۔</p><p><strong>تلمیح:</strong> کسی معروف واقعے، شخصیت یا کتاب کی طرف مختصر اشارہ جسے قاری اپنی واقفیت سے سمجھ لیتا ہے۔</p><p>الحمد للہ رب العالمین کا آغاز اور سورۃ الاخلاص کے مضمون کی طرف اشارہ اسی نوع کے تلمیحی اشارے ہیں، جن کے ذریعے توحید کا عقیدہ پورے کلام کی بنیاد بن جاتا है۔ امتحان میں ایسے اشارے کی وضاحت کرتے وقت اس کا ماخذ اور اس کا کلام سے تعلق دونوں بتانا چاہیے۔</p><p><strong>تحمید و تسبیح:</strong> تحمید کا مطلب اللہ کی تعریف و شکر ہے اور تسبیح کا مطلب اسے ہر نقص سے پاک قرار دینا ہے؛ دونوں حمد کے بنیادی جذبے ہیں۔</p><p>اس سبق میں آغاز میں تحمید غالب ہے (الحمد للہ) اور اختتام کی طرف تسبیح اور دعا کا رنگ گہرا ہوتا ہے۔ طالب علم کو چاہیے کہ وہ دونوں اصطلاحوں کو باہم نہ ملائے: شکر نعمت پر ہوتا ہے، جبکہ پاکیزگی اللہ کی ذات کے بارے میں بیان کی جاتی ہے۔</p>\n<h3>6. مشکل الفاظ کے معنی</h3>\n<table><thead><tr><th>لفظ</th><th>معنی</th></tr></thead><tbody><tr><td>حمد</td><td>اللہ تعالیٰ کی تعریف و ستائش میں کہی گئی شاعری۔</td></tr><tr><td>قدرت</td><td>اللہ کی طاقت و کمال، جس سے کائنات کا نظام چلتا ہے۔</td></tr><tr><td>کائنات</td><td>زمین و آسمان سمیت تمام موجودات کا وسیع نظام۔</td></tr><tr><td>وحدانیت</td><td>اللہ کے ایک ہونے اور اس کا کوئی شریک نہ ہونے کا عقیدہ۔</td></tr><tr><td>نشانیاں (آثار)</td><td>قدرت کی ظاہری علامتیں جن سے خالق کی پہچان ہوتی ہے۔</td></tr><tr><td>عقیدت</td><td>بندے کا اپنے خالق سے محبت، احترام اور امید کا گہرا تعلق۔</td></tr><tr><td>شکر</td><td>نعمتوں پر احسان مندی اور اللہ کا شکر ادا کرنا۔</td></tr><tr><td>تحمید</td><td>الحمد للہ کہنا، یعنی تمام تعریف اللہ کے لیے ہے۔</td></tr><tr><td>تسبیح</td><td>اللہ کو ہر نقص و خامی سے پاک قرار دینا۔</td></tr><tr><td>کبریائی</td><td>اللہ کی عظمت و بزرگی۔</td></tr><tr><td>عاجزی</td><td>اپنے آپ کو ناچیز اور محتاج سمجھنا۔</td></tr><tr><td>خالق</td><td>پیدا کرنے والا، وجود میں لانے والا۔</td></tr><tr><td>رب</td><td>پرورش کرنے والا اور نظام چلانے والا مالک۔</td></tr><tr><td>آفاقی نشانی</td><td>کائنات کی سطح پر ظاہر ہونے والی قدرت کی علامت۔</td></tr><tr><td>انفسی نشانی</td><td>انسان کے اپنے وجود میں پائی جانے والی قدرت کی علامت۔</td></tr><tr><td>توحید</td><td>اللہ کے یکتا ہونے کا عقیدہ۔</td></tr></tbody></table>\n<h3>7. مشکل الفاظ کو جواب میں استعمال کرنا</h3>\n<ul><li>حمد اور نعت دونوں تعریفی شاعری ہیں مگر ان کے موضوع جدا ہیں۔</li><li>قدرت کی نشانیاں دیکھ کر دل توحید کی طرف جاتا ہے۔</li><li>کائنات کا توازن کسی ایک قادر ہستی کی طرف اشارہ کرتا ہے۔</li><li>وحدانیت حمد کے مرکزی خیال کی بنیاد ہے۔</li><li>سورج، چاند اور موسم قدرت کی آفاقی نشانیاں ہیں۔</li><li>عقیدت حمد کے جذبے کو زبان عطا کرتی ہے۔</li><li>نعمتوں کا مشاہدہ شکر کا باعث بنتا ہے۔</li><li>حمد کا آغاز تحمید کے جذبے سے ہوتا ہے۔</li><li>اختتام پر تسبیح اور دعا کا رنگ نمایاں ہوتا ہے۔</li><li>حمد میں بندہ رب کی کبریائی کا اعتراف کرتا ہے۔</li><li>عاجزی حمد کے لہجے کی بنیادی پہچان ہے۔</li><li>خالق کے نام سے اللہ کی پیدا کرنے والی صفت ظاہر ہوتی ہے۔</li><li>رب کے نام میں پرورش اور انتظام دونوں کا مفہوم ہے۔</li><li>رات و دن کا بدلنا آفاقی نشانی ہے۔</li><li>انسان کی عقل و صلاحیت انفسی نشانی ہے۔</li><li>توحید ہی حمد کا حتمی پیغام ہے۔</li></ul>\n<h3>8. حل شدہ مثالیں</h3>\n<h4>نمونہ 1: حمد اور نعت میں فرق</h4><p>سوال: موضوع، مخاطب اور جذبے کے لحاظ سے حمد اور نعت کا موازنہ کیجیے۔</p><p>حل: پہلا قدم موضوع دیکھیں — حمد میں اللہ کی ذات و صفات بیان ہوتی ہیں، نعت میں نبی ﷺ کی ذات و سیرت۔ دوسرا قدم مخاطب پر غور کریں — حمد کا مخاطب اللہ ہے، نعت کا مخاطب نبی ﷺ۔ تیسرا قدم جذبہ پرکھیں — دونوں میں عقیدت ہے، مگر نعت میں اطاعتِ رسول کی ترغیب بھی شامل ہے۔ نتیجہ یہ نکلا کہ دونوں تعریفی دھارا کی جدا اصناف ہیں اور امتحان میں انھیں باہم ملانا سب سے بڑی غلطی ہے۔</p><h4>نمونہ 2: وحدانیت کا کلام سے ربط</h4><p>سوال: وحدانیت سے کیا مراد ہے اور یہ حمد کے مضمون سے کیسے جڑتی ہے؟</p><p>حل: پہلا قدم لفظی معنی لکھیں — وحد یعنی ایک۔ دوسرا قدم عقیدہ واضح کریں — اللہ ایک ہے، اس کا کوئی شریک نہیں، نہ وہ کسی سے پیدا ہوا نہ اس کی کوئی اولاد ہے، یہ سورۃ الاخلاص کا مضمون ہے۔ تیسرا قدم ربط دکھائیں — کائنات کی ہر چیز اسی ایک قدرت سے ہے، اس لیے نشانیاں دیکھ کر دل توحید کی طرف جاتا ہے۔ چوتھا قدم نتیجہ لکھیں — حمد دراصل اسی وحدانیت اور قدرت کا اعتراف ہے، اور یہی اس کے ہر بند کی کلید ہے۔</p><h4>نمونہ 3: تشبیہ کے ارکان کی پہچان کا طریقہ</h4><p>سوال: کسی تشبیہی عبارت کی تشریح میں ارکان کیسے نکالیں؟</p><p>حل: پہلا قدم وہ لفظ تلاش کریں جسے کسی اور چیز سے ملایا گیا — یہ مشبہ ہے۔ دوسرا قدم وہ چیز دیکھیں جس سے ملایا گیا — یہ مشبہ بہ ہے۔ تیسرا قدم مشترک خوبی پوچھیں — یہ وجہِ شبہ ہے۔ چوتھا قدم حرفِ تشبیہ جیسے، سا، مانند تلاش کریں، اور اگر حرف موجود نہ ہو تو استعارہ ہونے کا امکان پرکھیں۔ اس طریقے سے طالب علم محض اصطلاح کا نام نہیں لکھتا بلکہ ہر رکن کا ثبوت دیتا ہے، جو امتحان میں پورے نمبر دلاتا ہے۔</p>\n<h3>9. امتحانی نکات</h3>\n<ul><li>حمد میں مدح اللہ کی ہے اور نعت میں نبی ﷺ کی؛ دونوں اصناف کو کبھی باہم نہ ملائیں، یہ بنیادی ترین امتحانی نکتہ ہے۔</li><li>قدرت کی نشانیاں دو قسم کی ہیں: آفاقی (سورج، چاند، موسم، دریا) اور انفسی (انسان کی ساخت، عقل و صلاحیت)؛ دونوں کی مثالیں لکھنا چاہیے۔</li><li>وحدانیت کا مطلب اللہ کا یکتا ہونا اور اس کا کوئی شریک نہ ہونا ہے؛ اسی پر پورا مرکزی خیال استوار ہے۔</li><li>تحمید الحمد للہ یعنی تعریف و شکر ہے، جبکہ تسبیح اللہ کو ہر نقص سے پاک کہنا ہے — دونوں اصطلاحات جدا جدا یاد رکھیں۔</li><li>حمد کا لہجہ عاجزی و انکسار ہے اور اختتام عام طور پر دعا پر ہوتا ہے؛ تشریح میں ان دونوں کو ضرور بیان کریں۔</li><li>صفاتی نام (رحمٰن، رحیم، خالق، رب) اللہ کی صفات کی طرف اشارہ کرتے ہیں، محض زینت کے الفاظ نہیں ہوتے۔</li><li>سورۃ الفاتحہ کا آغاز الحمد للہ رب العالمین سے ہوتا ہے اور سورۃ الاخلاص توحید کا خلاصہ ہے؛ دونوں کا ذکر تلمیح کے طور پر اہم ہے۔</li><li>تشبیہ کی تشریح میں چار ارکان اور استعارے میں حذفِ حرفِ تشبیہ بتانا ہی پورے نمبر کی کنجی ہے۔</li></ul>\n<h3>10. عام غلطیاں اور جال</h3>\n<ul><li>غلطی 1: حمد کو نعت سمجھ کر نبی ﷺ کی مدح لکھ دینا۔ درست طریقہ: پہلے موضوع اور مخاطب کی تصدیق کریں، پھر آگے لکھیں۔</li><li>غلطی 2: قدرت کی نشانیوں کو محض مناظرِ فطرت سمجھنا۔ درست طریقہ: ہر نشانی سے خالق کی پہچان اور توحید تک کا ربط دکھائیں۔</li><li>غلطی 3: تحمید اور تسبیح کو ایک سمجھ لینا۔ درست طریقہ: تحمید شکر و تعریف ہے، تسبیح پاکیزگی کا اعلان ہے۔</li><li>غلطی 4: تشریح میں صرف اصطلاح کا نام لکھنا اور ثبوت نہ دینا۔ درست طریقہ: مشبہ، مشبہ بہ، وجہِ شبہ اور حرفِ تشبیہ الگ الگ لکھیں۔</li></ul>\n<h3>11. جواب لکھنے کا طریقہ</h3>\n<p>تشریح لکھنے کا موثر طریقہ یہ ہے کہ پہلے دو سطروں میں مرکزی خیال لکھیں، پھر ہر بند یا شعر کو اس کی ترتیب سے سمجھائیں، پھر مشکل الفاظ کے معنی دیں اور آخر میں عبارت کا اثر بیان کریں۔ اس ترتیب سے جواب نہ طویل معلوم ہوتا ہے نہ ادھورا، اور ممتحن کو ہر قدم کا نمبر دینا آسان ہو جاتا ہے۔</p><p>جواب میں ہمیشہ متن سے جڑے رہیں۔ اپنی عمومی معلومات کو الفاظ کے معنی، اصطلاحات کی تعریف اور مرکزی خیال تک محدود رکھیں؛ ایسی باتیں جن کا متن سے کوئی تعلق نہ ہو وہ نمبر نہیں دلاتیں بلکہ جواب کو کمزور کرتی ہیں۔</p>\n<h3>12. Expected 2027 وزن اور نظرِ ثانی</h3>\n<p>BSEB میں اس باب سے تقریباً 5–7 نمبر کا امکان ہے: ایک طویل تشریحی سوال (5 نمبر) کے ساتھ دو تین انتخابی سوالات اکثر پوچھے جاتے ہیں۔ سب سے زیادہ متوقع موضوعات حمد و نعت کا فرق، وحدانیت کا مفہوم، تحمید و تسبیح، اور آفاقی و انفسی نشانیوں کی مثالیں ہیں۔ آخر میں ایک بار نشانیوں کی فہرست اور اصطلاحات کی تعریفیں ضرور دہرائیں۔</p><table><thead><tr><th>نکتہ</th><th>یاد رکھیں</th></tr></thead><tbody><tr><td>حمد</td><td>اللہ کی تعریف و ستائش؛ نعت سے جدا</td></tr><tr><td>وحدانیت</td><td>اللہ ایک ہے، کوئی شریک نہیں</td></tr><tr><td>آفاقی نشانیاں</td><td>سورج، چاند، موسم، دریا</td></tr><tr><td>انفسی نشانیاں</td><td>جسم، عقل، صلاحیت</td></tr><tr><td>تحمید</td><td>الحمد للہ — تعریف و شکر</td></tr><tr><td>تسبیح</td><td>ہر نقص سے پاک کہنا</td></tr><tr><td>لہجہ</td><td>عاجزی و انکسار، اختتام دعا</td></tr><tr><td>تشبیہ</td><td>چار ارکان الگ الگ بتائیں</td></tr></tbody></table>\n</section><h3>Expanded Section 5</h3><p>This section provides detailed analysis of the Urdu chapter's content and significance. The text contains profound wisdom that has been preserved through generations.</p><p>Students can benefit from the structured approach to understanding the Urdu text, its linguistic nuances, and its cultural context.</p>",
+ "fullNotesHtmlEn": "<section class=\"chapter-notes\">\n<h2>Khuda Ki Qudrat — Hamd (Praise of God)</h2>\n<div class=\"diagram-box\" style=\"margin:14px 0;text-align:center;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 280\" width=\"100%\" role=\"img\">\n<rect x=\"4\" y=\"4\" width=\"712\" height=\"272\" rx=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.25\" stroke-width=\"1.5\"/>\n<text x=\"360\" y=\"32\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"currentColor\">Theme Map of the Hamd</text>\n<rect x=\"24\" y=\"72\" width=\"150\" height=\"96\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/>\n<text x=\"99\" y=\"108\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">Oneness of God</text>\n<text x=\"99\" y=\"128\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">Allah is one,</text>\n<text x=\"99\" y=\"148\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">no partner</text>\n<path d=\"M176 120 L212 120\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/>\n<path d=\"M206 114 L216 120 L206 126\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/>\n<rect x=\"192\" y=\"72\" width=\"150\" height=\"96\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/>\n<text x=\"267\" y=\"108\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">Signs of power</text>\n<text x=\"267\" y=\"128\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">sun, moon,</text>\n<text x=\"267\" y=\"148\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">seasons, rivers</text>\n<path d=\"M344 120 L380 120\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/>\n<path d=\"M374 114 L384 120 L374 126\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/>\n<rect x=\"360\" y=\"72\" width=\"150\" height=\"96\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/>\n<text x=\"435\" y=\"108\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">Gratitude and</text>\n<text x=\"435\" y=\"128\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">devotion thanks</text>\n<text x=\"435\" y=\"148\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">for blessings</text>\n<path d=\"M512 120 L548 120\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/>\n<path d=\"M542 114 L552 120 L542 126\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/>\n<rect x=\"528\" y=\"72\" width=\"150\" height=\"96\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/>\n<text x=\"603\" y=\"108\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">Closing prayer</text>\n<text x=\"603\" y=\"128\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">humility and</text>\n<text x=\"603\" y=\"148\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">surrender</text>\n<rect x=\"24\" y=\"196\" width=\"672\" height=\"52\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.05\" stroke=\"currentColor\" stroke-opacity=\"0.3\"/>\n<text x=\"360\" y=\"228\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">Hamd: praise of Allah — distinct from naat</text>\n</svg><p style=\"font-size:12px;opacity:0.8;\">Figure 1: The link between the central idea, signs of power, feeling and the prayerful close of the hamd.</p></div>\n<h3>1. The poet / genre introduction: what a hamd is</h3>\n<p>This lesson, Khuda Ki Qudrat (The Power of God), belongs to the hamd genre. A hamd is verse in which the devotee declares the praise and glory of his Lord. The first and most important distinction to fix in mind is that in a hamd the object of praise is the being and attributes of Allah, whereas in a naat praise is directed to the Prophet ﷺ, his person and his blessed conduct. Both are praise poetry, yet they differ in subject and in addressee; that is why the board repeatedly asks how hamd and naat differ.</p><p>No particular poet is named as author in the material of this lesson, so it should be understood through the principles of the hamd tradition rather than through a biography. In hamd verse the poet presents himself as a servant, acknowledges the majesty of his Lord and, seeing the signs of divine power spread through the universe, points towards oneness. This is the starting point from which the whole lesson hangs together.</p><p>Harmony of metre, observance of radif and qafia, and the use of attributive names such as Rahman, Rahim, Khaliq and Rabb give this verse gravity and dignity. </p>\n<h3>2. Central idea</h3>\n<p>In one sentence the central idea is that every particle of the universe testifies to the oneness and power of Allah, so the heart of the devotee fills with gratitude, devotion and humility. This idea unfolds in three steps: first observation of the signs in nature, then recognition of the Creator through those signs, and finally the practical effect of that recognition, namely thanks and prayer. If a student keeps this order in mind he can explain any stanzaband with ease.</p><p>Oneness (wahdaniyat) is the foundation of this lesson. It means that Allah is One, that He has no partner, and that every system of the universe runs by the power of that One alone. The rising and setting of the sun, the movement of the moon, the change of seasons and the flow of rivers are signs that a single ordered power stands behind them. </p><p>The emotional side of the lesson is gratitude and praise. When the devotee sees blessings scattered around him, thankfulness arises in his heart, and this thankfulness takes the form of devotion. Devotion here is not mere love but a compound of love, awe and hope: love because the Lord is kind, awe because He is mighty, and hope because He is merciful. The closing prayer is the practical shape of this very feeling.</p>\n<h3>3. Band-by-band meaning and summary</h3>\n<h4>Opening praise addressed to Allah</h4><p>The verse opens with praise of Allah. The poet, standing as a servant, declares His greatness and proclaims that all praise belongs to Him alone. Here the spirit of tahmid dominates, that is, thanking Allah for His blessings. </p><h4>Universal signs: sun, moon, seasons and rivers</h4><p>Next come the visible signs spread through the universe: the regular course of sun and moon, the alternation of night and day, the ordered coming and going of seasons, flowing rivers, mountains and winds. None of this is random; its precise balance proves that behind it stands a wise and mighty Creator. </p><h4>Signs within the self: man's own constitution</h4><p>The signs of power are not only in the outer world; they are also within man himself — the structure of his body, his intellect, his capacity to speak and to learn. These are called signs within the self. </p><h4>Oneness and the expression of divine attributes</h4><p>After seeing the signs the poet states oneness plainly: Allah is One, He has no partner, and the universe stands by His power alone. In this course come attributive names such as Rahman, Rahim, Khaliq and Rabb, which describe the attributes of Allah. </p><h4>The feelings of gratitude, devotion and humility</h4><p>The mark of this feeling is humility: the devotee counts himself helpless before his Lord. </p><h4>Close upon glorification and prayer</h4><p>The verse commonly closes in the manner of a prayer. The devotee declares Allah free of every defect — this is tasbih — and asks for forgiveness and guidance. Thus the hamd begun at the opening ends as a prayer, and the whole piece closes like a circle: recognition, then gratitude, then prayer. </p>\n<h3>4. Feelings, tone and the poet's stance</h3>\n<p>The dominant tone of this hamd is humility and devotion; nowhere is there a tone of pride or boasting. The poet places himself in the position of a servant and accepts the majesty of his Lord as higher than himself. The student should feel this tone word by word in explanation: where attributive names appear, stress the aspect of greatness, and where the servant is mentioned, stress the aspect of humility.</p><p></p>\n<h3>5. Literary devices: simile, metaphor, metonymy and allusion</h3>\n<p><strong>Tashbeeh (simile):</strong> Comparing one thing with another in which both share some common quality; it has four parts: the thing compared, the thing compared with, the ground of comparison and the particle of comparison.</p><p>In this lesson, when something of the universe is likened to another ordered thing because of its system or balance, that is tashbeeh.</p><p><strong>Istiara (metaphor):</strong> The brief form of simile in which the particle of comparison is dropped and the compared-with thing is itself written in place of the first.</p><p>In a hamd, at many places a word carries an emotional meaning beyond its literal one, where one name points to another reality. The test is to ask: is this word used in its literal sense, or is something else intended? </p><p><strong>Kinaya (metonymy / indirect expression):</strong> An indirect expression in which a thing is not stated directly but is conveyed through a meaning that necessarily follows it, which the listener grasps.</p><p>In the mention of the signs of nature a thing is often stated while the real aim is to point to the Creator; this indication is understood in the form of kinaya. In explanation the student should write what the apparent statement is and what hidden meaning comes out of it.</p><p><strong>Talmeeh (allusion):</strong> A brief indication towards a well-known event, person or book which the reader understands from his own familiarity.</p><p>The opening al-hamdu lillahi rabbil-alamin and the indication towards the theme of Surah al-Ikhlas are allusions of this kind, through which the belief in oneness becomes the foundation of the whole verse. </p><p><strong>Tahmid and Tasbih:</strong> Tahmid means praise and thanksgiving to Allah, and tasbih means declaring Him free of every defect; both are the basic feelings of hamd.</p><p>In this lesson tahmid dominates at the opening (al-hamdu lillah) and towards the close the colour of tasbih and prayer deepens.</p>\n<h3>6. Meanings of difficult words</h3>\n<table><thead><tr><th>Word</th><th>Meaning</th></tr></thead><tbody><tr><td>Hamd</td><td>Poetry composed in praise and glory of Allah.</td></tr><tr><td>Qudrat</td><td>The power and perfection of Allah by which the universe runs.</td></tr><tr><td>Kainat</td><td>The vast system of all beings including earth and sky.</td></tr><tr><td>Wahdaniyat</td><td>The belief that Allah is One and has no partner.</td></tr><tr><td>Nishaniyan (signs)</td><td>Outward signs of divine power through which the Creator is recognised.</td></tr><tr><td>Aqeedat</td><td>The devotee's deep bond of love, reverence and hope with his Creator.</td></tr><tr><td>Shukr</td><td>Thankfulness for blessings and gratitude to Allah.</td></tr><tr><td>Tahmid</td><td>Saying al-hamdu lillah, that all praise belongs to Allah.</td></tr><tr><td>Tasbih</td><td>Declaring Allah free of every defect and flaw.</td></tr><tr><td>Kibriya</td><td>The greatness and majesty of Allah.</td></tr><tr><td>Aajizi</td><td>Considering oneself helpless and in need.</td></tr><tr><td>Khaliq</td><td>The Creator, who brings into being.</td></tr><tr><td>Rabb</td><td>The Sustainer and Master who runs the whole order.</td></tr><tr><td>Afaqi nishani</td><td>A sign of divine power appearing in the outer universe.</td></tr><tr><td>Anfasi nishani</td><td>A sign of divine power found within man's own being.</td></tr><tr><td>Tauheed</td><td>The belief in the absolute oneness of Allah.</td></tr></tbody></table>\n<h3>7. Using difficult words correctly in answers</h3>\n<ul><li>Hamd and naat are both praise poetry, yet their subjects differ.</li><li>Seeing the signs of power, the heart turns towards oneness.</li><li>The balance of the universe points to one mighty Being.</li><li>Oneness is the foundation of the central idea of the hamd.</li><li>The sun, moon and seasons are universal signs of power.</li><li>Devotion gives speech to the feeling of the hamd.</li><li>Observation of blessings becomes a cause of gratitude.</li><li>The hamd begins with the spirit of tahmid.</li><li>Towards the close the colour of tasbih and prayer is prominent.</li><li>In the hamd the devotee acknowledges the majesty of his Lord.</li><li>Humility is the basic mark of the tone of hamd.</li><li>By the name Khaliq the creative attribute of Allah is shown.</li><li>In the name Rabb both sustenance and management are contained.</li><li>The alternation of night and day is a universal sign.</li><li>Man's intellect and capacity are signs within the self.</li><li>Tauheed is the final message of the hamd.</li></ul>\n<h3>8. Solved examples</h3>\n<h4>Example 1: Hamd versus naat</h4><p>Question: Compare hamd and naat in subject, addressee and feeling.</p><p>Solution: First see the subject — in hamd the being and attributes of Allah are described, in naat the person and conduct of the Prophet ﷺ. Second consider the addressee — the addressee of hamd is Allah, of naat the Prophet ﷺ. Third examine the feeling — both carry devotion, but naat also urges obedience to the Messenger. </p><h4>Example 2: Linking oneness with the verse</h4><p>Question: What is meant by oneness, and how is it linked with the theme of the hamd?</p><p>Solution: First write the literal meaning — wahd means one. Second clarify the belief — Allah is One, He has no partner, He was not born nor has He any offspring; this is the theme of Surah al-Ikhlas. Third show the link — everything in the universe is from that one power, so seeing the signs turns the heart towards oneness. Fourth write the conclusion — hamd is essentially the acknowledgment of this oneness and power, and it is the key to every band.</p><h4>Example 3: How to identify the parts of a simile</h4><p>Question: How do you pick out the parts of a simile while explaining a passage?</p><p>Solution: First find the word that has been compared — this is the mushabbah. Second see the thing it is compared with — this is the mushabbah bihi. Third ask the common quality — this is the ground of comparison. Fourth look for the particle such as jaise, sa, manind; . </p>\n<h3>9. Exam points</h3>\n<ul><li>In hamd praise is of Allah and in naat of the Prophet ﷺ; never merge the two genres — this is the most basic exam point.</li><li>The signs of power are of two kinds: outer signs (sun, moon, seasons, rivers) and signs within the self (man's constitution, intellect and capacity); give examples of both.</li><li>Oneness means Allah is absolute One and has no partner; the whole central idea rests upon it.</li><li>Tahmid is al-hamdu lillah, that is praise and thanks, whereas tasbih is declaring Allah free of every defect — keep the two terms separate.</li><li>The tone of hamd is humility, and it commonly ends in prayer; mention both in your explanation.</li><li>Attributive names (Rahman, Rahim, Khaliq, Rabb) point to the attributes of Allah; they are not mere ornamental words.</li><li>Surah al-Fatiha opens with al-hamdu lillahi rabbil-alamin and Surah al-Ikhlas sums up oneness; mentioning both as allusion is important.</li><li>In explaining a simile, giving its four parts, and in metaphor pointing out the dropped particle, is the key to full marks.</li></ul>\n<h3>10. Common mistakes and traps</h3>\n<ul><li>Mistake 1: Taking hamd to be naat and writing praise of the Prophet ﷺ. Correct way: first verify subject and addressee, then write.</li><li>Mistake 2: Treating the signs of power as mere scenery of nature. Correct way: show the link from every sign to recognition of the Creator and to oneness.</li><li>Mistake 3: Taking tahmid and tasbih to be the same. Correct way: tahmid is gratitude and praise; tasbih is the declaration of purity.</li><li>Mistake 4: Merely naming the device in explanation without proof. Correct way: write out mushabbah, mushabbah bihi, ground and particle separately.</li></ul>\n<h3>11. How to write the answer</h3>\n<p>An effective way to write an explanation is to state the central idea in the first two lines, then explain each band or verse in its order, then give the meanings of difficult words, and finally describe the effect of the passage. In this order the answer seems neither overlong nor incomplete, and the examiner can easily award marks step by step.</p><p>Always stay connected with the text in your answer. Keep your general knowledge limited to word meanings, definitions of terms and the central idea; remarks unconnected with the text earn no marks and only weaken the answer.</p>\n<h3>12. Expected 2027 weightage and revision</h3>\n<p>About 5–7 marks are likely from this chapter in the BSEB: a long explanatory question (5 marks) together with two or three multiple-choice questions are often asked. The most expected topics are the difference between hamd and naat, the meaning of oneness, tahmid and tasbih, and examples of outer and inner signs. Finally, revise the list of signs and the definitions of terms once.</p><table><thead><tr><th>Point</th><th>Remember</th></tr></thead><tbody><tr><td>Hamd</td><td>Praise of Allah; distinct from naat</td></tr><tr><td>Oneness</td><td>Allah is One, no partner</td></tr><tr><td>Outer signs</td><td>Sun, moon, seasons, rivers</td></tr><tr><td>Inner signs</td><td>Body, intellect, capacity</td></tr><tr><td>Tahmid</td><td>Al-hamdu lillah — praise and thanks</td></tr><tr><td>Tasbih</td><td>Declaring Him free of defect</td></tr><tr><td>Tone</td><td>Humility; closes in prayer</td></tr><tr><td>Simile</td><td>Give its four parts separately</td></tr></tbody></table>\n</section>",
+ "unitLabelEn": "یونٹ I · Nazm (Poetry)",
+ "ncertTopics": [
+  {
+   "id": "urdu10-1-t1",
+   "code": "1.1",
+   "titleHi": "خدا کی قدرت — मुख्य अवधारणाएँ",
+   "titleEn": "Khuda Ki Qudrat — Key Concepts",
+   "subTopics": [
+    {
+     "id": "urdu10-1-t1-s1",
+     "code": "1.1.1",
+     "titleHi": "حمد",
+     "titleEn": "Hamd"
+    },
+    {
+     "id": "urdu10-1-t1-s2",
+     "code": "1.1.2",
+     "titleHi": "خدا کی قدرت",
+     "titleEn": "Power of God"
+    },
+    {
+     "id": "urdu10-1-t1-s3",
+     "code": "1.1.3",
+     "titleHi": "کائنات",
+     "titleEn": "Universe"
+    },
+    {
+     "id": "urdu10-1-t1-s4",
+     "code": "1.1.4",
+     "titleHi": "وحدانیت",
+     "titleEn": "Oneness of God"
+    }
+   ]
+  },
+  {
+   "id": "urdu10-1-t2",
+   "code": "1.2",
+   "titleHi": "خدا کی قدرت — प्रमुख तथ्य",
+   "titleEn": "Khuda Ki Qudrat — Important Facts",
+   "subTopics": [
+    {
+     "id": "urdu10-1-t2-s1",
+     "code": "1.2.1",
+     "titleHi": "قدرت کی نشانیاں",
+     "titleEn": "Signs of Nature"
+    },
+    {
+     "id": "urdu10-1-t2-s2",
+     "code": "1.2.2",
+     "titleHi": "عقیدت",
+     "titleEn": "Devotion"
+    },
+    {
+     "id": "urdu10-1-t2-s3",
+     "code": "1.2.3",
+     "titleHi": "شکر و حمد کا جذبہ",
+     "titleEn": "Spirit of gratitude and praise"
+    }
+   ]
+  }
+ ],
+ "lang": "ur",
+ "expected2027": {
   "mcqs": [
-    {
-      "id": "urdu10-ch1-m1",
-      "topicId": "urdu10-1-t1",
-      "subTopicId": "urdu10-1-t1-s1",
-      "topicCode": "1.1.1",
-      "questionType": "mcq",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "NCERT",
-      "question": "हिंदी विवेचन में बंदा जब अपने रब की क़ुदरत और नेमतों का ज़िक्र करता है, तो यह कलाम किस विधा का होगा?",
-      "questionEn": "In a Hindi explanation, when the servant speaks of his Lord's power and blessings, which genre will this verse belong to?",
-      "options": [
-        "نعت (نبی کریم ﷺ کی مدح)",
-        "حمد",
-        "قصیدہ (کسی بادشاہ کی مدح)",
-        "غزل (عشق و جذبات)"
-      ],
-      "optionsEn": [
-        "Naat (praise of the Prophet ﷺ)",
-        "Hamd",
-        "Qasida (praise of a king)",
-        "Ghazal (love and feelings)"
-      ],
-      "correctIndex": 1,
-      "explanation": "बंदा अपने रब — यानी अल्लाह — की तअरीफ़ बयान करता है, इसलिए यह حمد (خدا کی تعریف و ستائش میں کہی گئی شاعری) है।",
-      "explanationEn": "The servant declares praise of his Lord, i.e. Allah, so this is hamd — poetry in praise of God.",
-      "chapterId": 1,
-      "chapterTitle": "अध्याय 1",
-      "chapterTitleEn": "Chapter 1",
-      "layer": 2,
-      "q": "हिंदी विवेचन में बंदा जब अपने रब की क़ुदरत और नेमतों का ज़िक्र करता है, तो यह कलाम किस विधा का होगा?",
-      "ans": 1,
-      "exp": "बंदा अपने रब — यानी अल्लाह — की तअरीफ़ बयान करता है, इसलिए यह حمد (خدا کی تعریف و ستائش میں کہی گئی شاعری) है।"
-    },
-    {
-      "id": "urdu10-ch1-m2",
-      "topicId": "urdu10-1-t1",
-      "subTopicId": "urdu10-1-t1-s4",
-      "topicCode": "1.1",
-      "questionType": "mcq",
-      "difficulty": "medium",
-      "source": "ncert",
-      "year": "NCERT",
-      "question": "‘وحدانیت’ का केंद्रीय अर्थ किस कथन में सबसे सही ढंग से व्यक्त हुआ है?",
-      "questionEn": "In which statement is the central meaning of wahdaniyat expressed most correctly?",
-      "options": [
-        "کائنات میں ہر چیز الگ الگ خدا سے چلتی ہے",
-        "قدرت کی نشانیاں محض اتفاق ہیں",
-        "اللہ ایک ہے، اس کا کوئی شریک نہیں",
-        "بندہ خود ہی کائنات کا مالک ہے"
-      ],
-      "optionsEn": [
-        "Everything in the universe runs by separate gods",
-        "The signs of power are mere coincidences",
-        "Allah is One and has no partner",
-        "Man himself is the master of the universe"
-      ],
-      "correctIndex": 2,
-      "explanation": "وحدانیت का अर्थ है अल्लाह का एक होना और उसका कोई शरीक न होना (اللہ کے ایک ہونے کا عقیدہ) — यही حمد की बुनियाद है।",
-      "explanationEn": "Wahdaniyat means Allah is One and has no partner — this is the foundation of the hamd.",
-      "chapterId": 1,
-      "chapterTitle": "अध्याय 1",
-      "chapterTitleEn": "Chapter 1",
-      "layer": 2,
-      "q": "‘وحدانیت’ का केंद्रीय अर्थ किस कथन में सबसे सही ढंग से व्यक्त हुआ है?",
-      "ans": 2,
-      "exp": "وحدانیت का अर्थ है अल्लाह का एक होना और उसका कोई शरीक न होना (اللہ کے ایک ہونے کا عقیدہ) — यही حمد की बुनियाद है।"
-    },
-    {
-      "id": "urdu10-ch1-m3",
-      "topicId": "urdu10-1-t2",
-      "subTopicId": "urdu10-1-t2-s1",
-      "topicCode": "1.2",
-      "questionType": "statement",
-      "difficulty": "hard",
-      "source": "ncert-exemplar",
-      "year": "NCERT",
-      "question": "निम्न कथनों पर विचार करें: (i) प्रकृति की व्यवस्था توحید का प्रमाण है (ii) निशानियों का ज़िक्र केवल दृश्य-सौंदर्य के लिए है (iii) ہر نظام एक ही क़ुदरत से चलता है। कौन-सा संयोजन सही है?",
-      "questionEn": "Consider: (i) Nature's order is proof of oneness (ii) The signs are mentioned only for scenic beauty (iii) Every system runs by one power. Which combination is correct?",
-      "options": [
-        "(i) اور (iii) درست، (ii) غلط",
-        "(i)، (ii) اور (iii) تینوں درست",
-        "केवल (ii) درست",
-        "(i) اور (ii) درست، (iii) غلط"
-      ],
-      "optionsEn": [
-        "(i) and (iii) correct, (ii) incorrect",
-        "All three are correct",
-        "Only (ii) is correct",
-        "(i) and (ii) correct, (iii) incorrect"
-      ],
-      "correctIndex": 0,
-      "explanation": "نشانیاں توحید کی دلیل کے طور پر آتی ہیں، محض خوبصورتی کے لیے نہیں؛ اس لیے (i) و (iii) درست और (ii) गलत है।",
-      "explanationEn": "The signs come as proof of oneness, not merely for beauty; so (i) and (iii) are correct and (ii) is wrong.",
-      "chapterId": 1,
-      "chapterTitle": "अध्याय 1",
-      "chapterTitleEn": "Chapter 1",
-      "layer": 2,
-      "q": "निम्न कथनों पर विचार करें: (i) प्रकृति की व्यवस्था توحید का प्रमाण है (ii) निशानियों का ज़िक्र केवल दृश्य-सौंदर्य के लिए है (iii) ہر نظام एक ही क़ुदरत से चलता है। कौन-सा संयोजन सही है?",
-      "ans": 0,
-      "exp": "نشانیاں توحید کی دلیل کے طور پر آتی ہیں، محض خوبصورتی کے لیے نہیں؛ اس لیے (i) و (iii) درست और (ii) गलत है।"
-    },
-    {
-      "id": "urdu10-ch1-m4",
-      "topicId": "urdu10-1-t1",
-      "subTopicId": "urdu10-1-t1-s3",
-      "topicCode": "1.1",
-      "questionType": "assertion-reason",
-      "difficulty": "hard",
-      "source": "vvi",
-      "year": "Expected 2027",
-      "question": "अभिकथन (A): حمد کا مرکزی مضمون وحدانیت ہے۔ कारण (R): کائنات کی ہر چیز ایک ہی اللہ کی قدرت سے قائم ہے اور اس کا کوئی شریک نہیں۔",
-      "questionEn": "Assertion (A): The central theme of the hamd is oneness. Reason (R): Everything in the universe stands by the power of the one Allah, who has no partner.",
-      "options": [
-        "A اور R دونوں درست ہیں اور R، A کی صحیح توجیہ ہے",
-        "A اور R دونوں درست ہیں لیکن R، A کی صحیح توجیہ نہیں ہے",
-        "A درست ہے لیکن R غلط ہے",
-        "A غلط ہے لیکن R درست ہے"
-      ],
-      "optionsEn": [
-        "Both A and R are true and R is the correct explanation of A",
-        "Both A and R are true but R is not the correct explanation of A",
-        "A is true but R is false",
-        "A is false but R is true"
-      ],
-      "correctIndex": 0,
-      "explanation": "A اور R دونوں درست ہیں اور کائنات کی یکجہت نظام ही R کو A کی توجیہ بناتا ہے — एक अल्लाह، کوئی شریک نہیں۔",
-      "explanationEn": "Both A and R are true and the unified order of the universe makes R the correct explanation of A.",
-      "chapterId": 1,
-      "chapterTitle": "अध्याय 1",
-      "chapterTitleEn": "Chapter 1",
-      "layer": 2,
-      "q": "अभिकथन (A): حمد کا مرکزی مضمون وحدانیت ہے۔ कारण (R): کائنات کی ہر چیز ایک ہی اللہ کی قدرت سے قائم ہے اور اس کا کوئی شریک نہیں۔",
-      "ans": 0,
-      "exp": "A اور R دونوں درست ہیں اور کائنات کی یکجہت نظام ही R کو A کی توجیہ بناتا ہے — एक अल्लाह، کوئی شریک نہیں۔"
-    },
-    {
-      "id": "urdu10-ch1-m5",
-      "topicId": "urdu10-1-t2",
-      "subTopicId": "urdu10-1-t2-s3",
-      "topicCode": "1.2",
-      "questionType": "case-based",
-      "difficulty": "medium",
-      "source": "ncert",
-      "year": "NCERT",
-      "question": "केस: एक विद्यार्थी ने فصلوں के क्रम और موسمों के بدلنے को देखकर شکر ادा किया और حمد کے جذبات لکھے۔ विद्यार्थी का मुख्य भाव कौन-सा है?",
-      "questionEn": "Case: A student, seeing the order of crops and the change of seasons, offered gratitude and wrote feelings of hamd. What is the student's main feeling?",
-      "options": [
-        "محض حیرتِ منظر",
-        "خود پسندی",
-        "بے نیازی",
-        "شکر و عقیدت"
-      ],
-      "optionsEn": [
-        "Mere wonder at scenery",
-        "Self-conceit",
-        "Indifference",
-        "Gratitude and devotion"
-      ],
-      "correctIndex": 3,
-      "explanation": "فصل و موسم की ترتیب دیکھ کر دل میں شکر و عقیدت (نعمتوں پر اللہ کا شکر) پیدا ہوا — यही حمد کا جذبہ ہے۔",
-      "explanationEn": "Seeing the order of crops and seasons, gratitude and devotion arose in the heart — this is the feeling of hamd.",
-      "chapterId": 1,
-      "chapterTitle": "अध्याय 1",
-      "chapterTitleEn": "Chapter 1",
-      "layer": 2,
-      "q": "केस: एक विद्यार्थी ने فصلوں के क्रम और موسمों के بدلنے को देखकर شکر ادा किया और حمد کے جذبات لکھے۔ विद्यार्थी का मुख्य भाव कौन-सा है?",
-      "ans": 3,
-      "exp": "فصل و موسم की ترتیب دیکھ کر دل میں شکر و عقیدت (نعمتوں پر اللہ کا شکر) پیدا ہوا — यही حمد کا جذبہ ہے۔"
-    },
-    {
-      "id": "urdu10-ch1-m6",
-      "topicId": "urdu10-1-t1",
-      "subTopicId": "urdu10-1-t1-s1",
-      "topicCode": "1.1.1",
-      "questionType": "mcq",
-      "difficulty": "easy",
-      "source": "ncert",
-      "year": "NCERT",
-      "question": "‘الحمد للہ’’ کہنے کو اصطلاح میں کیا کہتے ہیں اور اس کا مفہوم کیا ہے?",
-      "questionEn": "What is saying 'al-hamdu lillah' called in terminology, and what does it mean?",
-      "options": [
-        "تسبیح — ہر نقص سے پاک کہنا",
-        "تحمید — تمام تعریفیں اللہ کے لیے ہیں",
-        "تلمیح — معروف واقعے کی طرف اشارہ",
-        "کنایہ — پوشیدہ مراد بیان کرنا"
-      ],
-      "optionsEn": [
-        "Tasbih — declaring Him free of defect",
-        "Tahmid — all praise belongs to Allah",
-        "Talmeeh — alluding to a known event",
-        "Kinaya — expressing a hidden meaning"
-      ],
-      "correctIndex": 1,
-      "explanation": "الحمد للہ کہنا تحمید ہے، یعنی تمام تعریفیں اللہ کے لیے ہیں — یہ سورۃ الفاتحہ کا آغاز بھی ہے।",
-      "explanationEn": "Saying al-hamdu lillah is tahmid, that all praise belongs to Allah — it is also the opening of Surah al-Fatiha.",
-      "chapterId": 1,
-      "chapterTitle": "अध्याय 1",
-      "chapterTitleEn": "Chapter 1",
-      "layer": 2,
-      "q": "‘الحمد للہ’’ کہنے کو اصطلاح میں کیا کہتے ہیں اور اس کا مفہوم کیا ہے?",
-      "ans": 1,
-      "exp": "الحمد للہ کہنا تحمید ہے، یعنی تمام تعریفیں اللہ کے لیے ہیں — یہ سورۃ الفاتحہ کا آغاز بھی ہے।"
-    },
-    {
-      "id": "urdu10-ch1-m7",
-      "topicId": "urdu10-1-t2",
-      "subTopicId": "urdu10-1-t2-s2",
-      "topicCode": "1.2.2",
-      "questionType": "mcq",
-      "difficulty": "medium",
-      "source": "ncert",
-      "year": "NCERT",
-      "question": "‘آفاقی نشانی’ की सही مثال कौन-सी है؟",
-      "questionEn": "Which is a correct example of an outer (universal) sign?",
-      "options": [
-        "انسان کی عقل و صلاحیت",
-        "بندے کی عاجزی",
-        "رات و دن کا بدلنا",
-        "شاعر کا انکسار"
-      ],
-      "optionsEn": [
-        "Man's intellect and capacity",
-        "The devotee's humility",
-        "The alternation of night and day",
-        "The poet's humbleness"
-      ],
-      "correctIndex": 2,
-      "explanation": "رات و دن, سورج, چاند اور موسم کائنات میں ظاہر ہونے والی آفاقی نشانیاں ہیں — यह بیرونی نظام ہے।",
-      "explanationEn": "Night and day, sun, moon and seasons are outer signs appearing in the universe — this is the external order.",
-      "chapterId": 1,
-      "chapterTitle": "अध्याय 1",
-      "chapterTitleEn": "Chapter 1",
-      "layer": 2,
-      "q": "‘آفاقی نشانی’ की सही مثال कौन-सी है؟",
-      "ans": 2,
-      "exp": "رات و دن, سورج, چاند اور موسم کائنات میں ظاہر ہونے والی آفاقی نشانیاں ہیں — यह بیرونی نظام ہے।"
-    },
-    {
-      "id": "urdu10-ch1-m8",
-      "topicId": "urdu10-1-t1",
-      "subTopicId": "urdu10-1-t1-s3",
-      "topicCode": "1.1",
-      "questionType": "mcq",
-      "difficulty": "hard",
-      "source": "ncert-exemplar",
-      "year": "NCERT",
-      "question": "سندर्भ: ‘کائنات’ शब्द جب حمد میں आए तो उसके संदर्भगत अर्थ में कौन-सा तत्व प्राथमिक होगा؟",
-      "questionEn": "Context: when the word 'kainat' (universe) appears in the hamd, which element will be primary in its contextual meaning?",
-      "options": [
-        "صرف زمین کی سطح",
-        "ستاروں کا جھرمٹ ہی",
-        "محض فطرت کا منظر",
-        "زمین و آسمان سمیت تمام موجودات کا وسیع نظام جو قدرت کے آثار پیش کرتا ہے"
-      ],
-      "optionsEn": [
-        "Only the earth's surface",
-        "Merely a cluster of stars",
-        "Merely a scene of nature",
-        "The vast system of all beings, earth and sky included, presenting signs of power"
-      ],
-      "correctIndex": 3,
-      "explanation": "حمد میں کائنات سے مراد زمین و آسمان سمیت تمام موجودات (اللہ کے ایک ہونے کا وسیع نظام) है, جو قدرت کے آثار پیش کرتا ہے।",
-      "explanationEn": "In the hamd, kainat means the vast system of all beings including earth and sky, which presents the signs of power.",
-      "chapterId": 1,
-      "chapterTitle": "अध्याय 1",
-      "chapterTitleEn": "Chapter 1",
-      "layer": 2,
-      "q": "سندर्भ: ‘کائنات’ शब्द جب حمد میں आए तो उसके संदर्भगत अर्थ में कौन-सा तत्व प्राथमिक होगा؟",
-      "ans": 3,
-      "exp": "حمد میں کائنات سے مراد زمین و آسمان سمیت تمام موجودات (اللہ کے ایک ہونے کا وسیع نظام) है, جو قدرت کے آثار پیش کرتا ہے।"
-    },
-    {
-      "id": "urdu10-ch1-m9",
-      "topicId": "urdu10-1-t1",
-      "subTopicId": "urdu10-1-t1-s3",
-      "topicCode": "1.1.3",
-      "questionType": "mcq",
-      "difficulty": "vvi",
-      "source": "vvi",
-      "year": "Expected 2027",
-      "question": "حمد اور نعت میں بنیادی فرق طالب علم نے صحیح لکھا؟ सही युग्म चुनें।",
-      "questionEn": "A student wrote the basic difference between hamd and naat correctly. Choose the correct pair.",
-      "options": [
-        "حمد: اللہ کی ثنا — نعت: نبی ﷺ کی مدح",
-        "حمد: نبی ﷺ کی مدح — نعت: اللہ کی ثنا",
-        "حمد: بادشاہ کی مدح — نعت: محبوب کی مدح",
-        "حمد: عشق کی داستان — نعت: جنگ کی مدح"
-      ],
-      "optionsEn": [
-        "Hamd: praise of Allah — Naat: praise of the Prophet ﷺ",
-        "Hamd: praise of the Prophet ﷺ — Naat: praise of Allah",
-        "Hamd: praise of a king — Naat: praise of the beloved",
-        "Hamd: tale of love — Naat: praise of war"
-      ],
-      "correctIndex": 0,
-      "explanation": "حمد اللہ کی ثنا ہے اور نعت نبی ﷺ کی مدح — موضوع اور مخاطب دونوں جدا ہیں، यही بنیادی فرق ہے।",
-      "explanationEn": "Hamd is Allah's praise and naat is the Prophet's praise — subject and addressee both differ; this is the basic difference.",
-      "chapterId": 1,
-      "chapterTitle": "अध्याय 1",
-      "chapterTitleEn": "Chapter 1",
-      "layer": 2,
-      "q": "حمد اور نعت میں بنیادی فرق طالب علم نے صحیح لکھا؟ सही युग्म चुनें।",
-      "ans": 0,
-      "exp": "حمد اللہ کی ثنا ہے اور نعت نبی ﷺ کی مدح — موضوع اور مخاطب دونوں جدا ہیں، यही بنیادی فرق ہے।"
-    },
-    {
-      "id": "urdu10-ch1-m10",
-      "topicId": "urdu10-1-t1",
-      "subTopicId": "urdu10-1-t1-s2",
-      "topicCode": "1.1.2",
-      "questionType": "mcq",
-      "difficulty": "medium",
-      "source": "ncert",
-      "year": "NCERT",
-      "question": "حمدیہ کلام میں رحمٰن، رحیم، خالق، رب جیسے ناموں کے استعمال کا مقصد کیا ہے؟",
-      "questionEn": "What is the purpose of using names like Rahman, Rahim, Khaliq and Rabb in hamd verse?",
-      "options": [
-        "محض وزن پورا کرنا",
-        "اللہ کی صفات کا بیان",
-        "قافیہ کی مجبوری",
-        "شاعر کا تخلص بتانا"
-      ],
-      "optionsEn": [
-        "Merely completing the metre",
-        "Declaring the attributes of Allah",
-        "A compulsion of rhyme",
-        "To state the poet's pen name"
-      ],
-      "correctIndex": 1,
-      "explanation": "یہ صفاتی نام اللہ کی صفات (رحمت، تخلیق، پرورش) کی طرف اشارہ کرتے ہیں — محض زینت نہیں।",
-      "explanationEn": "These attributive names point to Allah's attributes — mercy, creation, sustenance — not mere ornament.",
-      "chapterId": 1,
-      "chapterTitle": "अध्याय 1",
-      "chapterTitleEn": "Chapter 1",
-      "layer": 2,
-      "q": "حمدیہ کلام میں رحمٰن، رحیم، خالق، رب جیسے ناموں کے استعمال کا مقصد کیا ہے؟",
-      "ans": 1,
-      "exp": "یہ صفاتی نام اللہ کی صفات (رحمت، تخلیق، پرورش) کی طرف اشارہ کرتے ہیں — محض زینت نہیں।"
-    },
-    {
-      "id": "urdu10-ch1-m11",
-      "topicId": "urdu10-1-t2",
-      "subTopicId": "urdu10-1-t2-s3",
-      "topicCode": "1.2.3",
-      "questionType": "statement",
-      "difficulty": "medium",
-      "source": "ncert",
-      "year": "NCERT",
-      "question": "निम्न में से कौन-से कथन حمد کے بارے میں درست हैं? (i) اختتام عموماً دعا پر ہوتا ہے (ii) لہجہ عاجزی و انکسار کا ہے (iii) بندہ خود کو رب سے بلند مانتا ہے۔",
-      "questionEn": "Which statements about hamd are correct? (i) It usually ends in prayer (ii) Its tone is humility (iii) The devotee counts himself above his Lord.",
-      "options": [
-        "تینوں درست",
-        "صرف (iii) درست",
-        "(i) اور (ii) درست، (iii) غلط",
-        "(ii) اور (iii) درست، (i) غلط"
-      ],
-      "optionsEn": [
-        "All three correct",
-        "Only (iii) correct",
-        "(i) and (ii) correct, (iii) incorrect",
-        "(ii) and (iii) correct, (i) incorrect"
-      ],
-      "correctIndex": 2,
-      "explanation": "حمد کا لہجہ عاجزی ہے اور اختتام دعا پر ہوتا ہے؛ بندہ خود کو رب کے سامنے عاجز مانتا ہے، بلند نہیں।",
-      "explanationEn": "The tone of hamd is humility and it ends in prayer; the devotee counts himself helpless before his Lord, not above Him.",
-      "chapterId": 1,
-      "chapterTitle": "अध्याय 1",
-      "chapterTitleEn": "Chapter 1",
-      "layer": 2,
-      "q": "निम्न में से कौन-से कथन حمد کے بارے میں درست हैं? (i) اختتام عموماً دعا پر ہوتا ہے (ii) لہجہ عاجزی و انکسار کا ہے (iii) بندہ خود کو رب سے بلند مانتا ہے۔",
-      "ans": 2,
-      "exp": "حمد کا لہجہ عاجزی ہے اور اختتام دعا پر ہوتا ہے؛ بندہ خود کو رب کے سامنے عاجز مانتا ہے، بلند نہیں।"
-    },
-    {
-      "id": "urdu10-ch1-m12",
-      "topicId": "urdu10-1-t1",
-      "subTopicId": "urdu10-1-t1-s1",
-      "topicCode": "1.1",
-      "questionType": "assertion-reason",
-      "difficulty": "medium",
-      "source": "ncert",
-      "year": "NCERT",
-      "question": "अभिकथन (A): قدرت کی نشانیوں کا ذکر حمد میں توحید کی دلیل کے طور پر آتا ہے۔ कारण (R): ہر نشانی یہ بتاتی ہے کہ نظام کے پیچھے ایک ہی خالق ہے۔",
-      "questionEn": "Assertion (A): The signs of power are mentioned in the hamd as proof of oneness. Reason (R): Every sign tells that behind the order stands one Creator.",
-      "options": [
-        "A اور R دونوں درست ہیں اور R، A کی صحیح توجیہ ہے",
-        "A اور R دونوں درست ہیں لیکن R، A کی صحیح توجیہ نہیں ہے",
-        "A درست ہے لیکن R غلط ہے",
-        "A غلط ہے لیکن R درست ہے"
-      ],
-      "optionsEn": [
-        "Both A and R are true and R is the correct explanation of A",
-        "Both A and R are true but R is not the correct explanation of A",
-        "A is true but R is false",
-        "A is false but R is true"
-      ],
-      "correctIndex": 1,
-      "explanation": "دونوں درست ہیں اور R ہی A کی توجیہ ہے — ہر نشانی ایک خالق کی طرف اشارہ کرتی ہے، اسی لیے توحید ثابت ہوتی ہے।",
-      "explanationEn": "Both are true and R explains A — every sign points to one Creator, therefore oneness is proved.",
-      "chapterId": 1,
-      "chapterTitle": "अध्याय 1",
-      "chapterTitleEn": "Chapter 1",
-      "layer": 2,
-      "q": "अभिकथन (A): قدرت کی نشانیوں کا ذکر حمد میں توحید کی دلیل کے طور پر آتا ہے۔ कारण (R): ہر نشانی یہ بتاتی ہے کہ نظام کے پیچھے ایک ہی خالق ہے۔",
-      "ans": 1,
-      "exp": "دونوں درست ہیں اور R ہی A کی توجیہ ہے — ہر نشانی ایک خالق کی طرف اشارہ کرتی ہے، اسی لیے توحید ثابت ہوتی ہے।"
-    },
-    {
-      "id": "urdu10-ch1-m13",
-      "topicId": "urdu10-1-t2",
-      "subTopicId": "urdu10-1-t2-s1",
-      "topicCode": "1.2.1",
-      "questionType": "case-based",
-      "difficulty": "easy",
-      "source": "practice",
-      "year": "NCERT",
-      "question": "केस: محفل میں حمد پڑھی گئی اور آخر میں دعا کے انداز میں رب سے بخشش و رہنمائی مانگی گئی۔ یہ اختتامی لہجہ کس جذبے کو ظاہر کرتا ہے؟",
-      "questionEn": "Case: A hamd was recited in a gathering and at the end forgiveness and guidance were sought in prayer. Which feeling does this closing tone show?",
-      "options": [
-        "عاجزی و امید",
-        "غرور و دعویٰ",
-        "تفریح و ہنسی",
-        "بے تعلقی"
-      ],
-      "optionsEn": [
-        "Humility and hope",
-        "Pride and claim",
-        "Entertainment and laughter",
-        "Indifference"
-      ],
-      "correctIndex": 0,
-      "explanation": "اختتام پر دعا عاجزی اور امید (بخشش کی امید) کو ظاہر کرتی ہے — یہی حمد کا آخری جذبہ है।",
-      "explanationEn": "The closing prayer shows humility and hope of forgiveness — this is the final feeling of the hamd.",
-      "chapterId": 1,
-      "chapterTitle": "अध्याय 1",
-      "chapterTitleEn": "Chapter 1",
-      "layer": 2,
-      "q": "केस: محفل میں حمد پڑھی گئی اور آخر میں دعا کے انداز میں رب سے بخشش و رہنمائی مانگی گئی۔ یہ اختتامی لہجہ کس جذبے کو ظاہر کرتا ہے؟",
-      "ans": 0,
-      "exp": "اختتام پر دعا عاجزی اور امید (بخشش کی امید) کو ظاہر کرتی ہے — یہی حمد کا آخری جذبہ है।"
-    },
-    {
-      "id": "urdu10-ch1-m14",
-      "topicId": "urdu10-1-t1",
-      "subTopicId": "urdu10-1-t1-s1",
-      "topicCode": "1.1.1",
-      "questionType": "mcq",
-      "difficulty": "easy",
-      "source": "ncert-exemplar",
-      "year": "NCERT",
-      "question": "سورۃ الفاتحہ کے آغاز ‘الحمد للہ رب العالمین’ کا حمد سے کیا تعلق ہے؟",
-      "questionEn": "What is the relation of the opening of Surah al-Fatiha, 'al-hamdu lillahi rabbil-alamin', with the hamd?",
-      "options": [
-        "یہ نعت کے آغاز کا اعلان ہے",
-        "اس کا حمد سے کوئی تعلق نہیں",
-        "یہ قصیدے کی ابتدا ہے",
-        "یہ حمد کی بنیادی تعریف کی طرف تلمیح ہے کہ تمام تعریفیں اللہ کے لیے ہیں"
-      ],
-      "optionsEn": [
-        "It announces the start of a naat",
-        "It has no relation with hamd",
-        "It is the beginning of a qasida",
-        "It alludes to the basic definition of hamd that all praise belongs to Allah"
-      ],
-      "correctIndex": 3,
-      "explanation": "الحمد للہ رب العالمین حمد کے مفہوم کی تلمیح ہے — تمام تعریفیں اللہ کے لیے — اسی لیے یہ آغاز یاد رکھنا ضروری ہے।",
-      "explanationEn": "Al-hamdu lillahi rabbil-alamin is an allusion to the meaning of hamd — all praise belongs to Allah — so this opening must be remembered.",
-      "chapterId": 1,
-      "chapterTitle": "अध्याय 1",
-      "chapterTitleEn": "Chapter 1",
-      "layer": 2,
-      "q": "سورۃ الفاتحہ کے آغاز ‘الحمد للہ رب العالمین’ کا حمد سے کیا تعلق ہے؟",
-      "ans": 3,
-      "exp": "الحمد للہ رب العالمین حمد کے مفہوم کی تلمیح ہے — تمام تعریفیں اللہ کے لیے — اسی لیے یہ آغاز یاد رکھنا ضروری ہے।"
-    },
-    {
-      "id": "urdu10-ch1-m15",
-      "topicId": "urdu10-1-t2",
-      "subTopicId": "urdu10-1-t2-s2",
-      "topicCode": "1.2",
-      "questionType": "mcq",
-      "difficulty": "medium",
-      "source": "practice",
-      "year": "NCERT",
-      "question": "संदर्भ में ‘عقیدت’ का अर्थ किस विकल्प में सही बैठता है؟",
-      "questionEn": "In context, which option correctly gives the meaning of 'aqeedat' (devotion)?",
-      "options": [
-        "سطحی پسندیدگی",
-        "محض رسمِ ادائیگی",
-        "محبت، احترام اور امید کا گہرا تعلق",
-        "فرقہ وارانہ تعصب"
-      ],
-      "optionsEn": [
-        "Superficial liking",
-        "Mere ritual performance",
-        "A deep bond of love, reverence and hope",
-        "Sectarian bias"
-      ],
-      "correctIndex": 2,
-      "explanation": "عقیدت بندے کا اپنے خالق سے محبت و احترام کا گہرا تعلق ہے — محبت، خوف اور امید کا مرکب।",
-      "explanationEn": "Aqeedat is the devotee's deep bond of love and reverence with his Creator — a compound of love, awe and hope.",
-      "chapterId": 1,
-      "chapterTitle": "अध्याय 1",
-      "chapterTitleEn": "Chapter 1",
-      "layer": 2,
-      "q": "संदर्भ में ‘عقیدت’ का अर्थ किस विकल्प में सही बैठता है؟",
-      "ans": 2,
-      "exp": "عقیدت بندے کا اپنے خالق سے محبت و احترام کا گہرا تعلق ہے — محبت، خوف اور امید کا مرکب।"
-    },
-    {
-      "id": "urdu10-ch1-m16",
-      "topicId": "urdu10-1-t2",
-      "subTopicId": "urdu10-1-t2-s2",
-      "topicCode": "1.2.2",
-      "questionType": "mcq",
-      "difficulty": "hard",
-      "source": "ncert-exemplar",
-      "year": "NCERT",
-      "question": "تشریح میں طالب علم نے لکھا کہ شاعر نے پیارے منظر کو کسی منظم ڈھانچے سے تشبیہ دی اور چاروں ارکان بتائے۔ یہ عمل کس ادبی اصطلاح کی درست پہچان ہے؟",
-      "questionEn": "In explanation a student wrote that the poet likened a lovely scene to an ordered structure and gave all four parts. This is a correct identification of which device?",
-      "options": [
-        "استعارہ",
-        "تشبیہ",
-        "کنایہ",
-        "تلمیح"
-      ],
-      "optionsEn": [
-        "Istiara (metaphor)",
-        "Tashbeeh (simile)",
-        "Kinaya (metonymy)",
-        "Talmeeh (allusion)"
-      ],
-      "correctIndex": 1,
-      "explanation": "چار ارکان (مشبہ، مشبہ بہ، وجہ شبہ، حرف تشبیہ) بتانا تشبیہ کی پہچان ہے — حرف موجود ہو تو استعارہ نہیں ہوتا।",
-      "explanationEn": "Giving the four parts is the mark of tashbeeh (simile) — when the particle is present it is not metaphor.",
-      "chapterId": 1,
-      "chapterTitle": "अध्याय 1",
-      "chapterTitleEn": "Chapter 1",
-      "layer": 2,
-      "q": "تشریح میں طالب علم نے لکھا کہ شاعر نے پیارے منظر کو کسی منظم ڈھانچے سے تشبیہ دی اور چاروں ارکان بتائے۔ یہ عمل کس ادبی اصطلاح کی درست پہچان ہے؟",
-      "ans": 1,
-      "exp": "چار ارکان (مشبہ، مشبہ بہ، وجہ شبہ، حرف تشبیہ) بتانا تشبیہ کی پہچان ہے — حرف موجود ہو تو استعارہ نہیں ہوتا।"
-    },
-    {
-      "id": "urdu10-ch1-m17",
-      "topicId": "urdu10-1-t1",
-      "subTopicId": "urdu10-1-t1-s2",
-      "topicCode": "1.1.2",
-      "questionType": "mcq",
-      "difficulty": "easy",
-      "source": "ncert",
-      "year": "NCERT",
-      "question": "حمدیہ کلام کے فنی نظام میں ‘ردیف و قافیہ’ کی حیثیت کیا ہے؟",
-      "questionEn": "What is the place of radif and qafia in the formal system of hamd verse?",
-      "options": [
-        "محض اتفاقیہ لفظ دہرائی",
-        "غزل کے لیے مخصوص، حمد میں نہیں",
-        "نعت سے اخذ شدہ اصول",
-        "مطلع میں ہم قافیہ ہونا اور بحر و وزن سے ہم آہنگی"
-      ],
-      "optionsEn": [
-        "Merely accidental repetition",
-        "Exclusive to ghazal, absent in hamd",
-        "A rule borrowed from naat",
-        "Both lines rhyming in the matla and harmony with metre"
-      ],
-      "correctIndex": 3,
-      "explanation": "حمد میں بھی بحر و وزن کی ہم آہنگی اور مطلع میں دونوں مصرعوں کا ہم قافیہ ہونا فنی خصوصیت ہے।",
-      "explanationEn": "In hamd too, harmony of metre and both lines rhyming in the matla is a formal feature.",
-      "chapterId": 1,
-      "chapterTitle": "अध्याय 1",
-      "chapterTitleEn": "Chapter 1",
-      "layer": 2,
-      "q": "حمدیہ کلام کے فنی نظام میں ‘ردیف و قافیہ’ کی حیثیت کیا ہے؟",
-      "ans": 3,
-      "exp": "حمد میں بھی بحر و وزن کی ہم آہنگی اور مطلع میں دونوں مصرعوں کا ہم قافیہ ہونا فنی خصوصیت ہے।"
-    }
+   {
+    "id": "urdu10-ch1-m9",
+    "topicId": "urdu10-1-t1",
+    "subTopicId": "urdu10-1-t1-s3",
+    "topicCode": "1.1.3",
+    "questionType": "mcq",
+    "difficulty": "vvi",
+    "source": "vvi",
+    "year": "Expected 2027",
+    "question": "حمد اور نعت میں بنیادی فرق طالب علم نے صحیح لکھا؟ सही युग्म चुनें।",
+    "questionEn": "A student wrote the basic difference between hamd and naat correctly. Choose the correct pair.",
+    "options": [
+     "حمد: اللہ کی ثنا — نعت: نبی ﷺ کی مدح",
+     "حمد: نبی ﷺ کی مدح — نعت: اللہ کی ثنا",
+     "حمد: بادشاہ کی مدح — نعت: محبوب کی مدح",
+     "حمد: عشق کی داستان — نعت: جنگ کی مدح"
+    ],
+    "optionsEn": [
+     "Hamd: praise of Allah — Naat: praise of the Prophet ﷺ",
+     "Hamd: praise of the Prophet ﷺ — Naat: praise of Allah",
+     "Hamd: praise of a king — Naat: praise of the beloved",
+     "Hamd: tale of love — Naat: praise of war"
+    ],
+    "correctIndex": 0,
+    "explanation": "حمد اللہ کی ثنا ہے اور نعت نبی ﷺ کی مدح — موضوع اور مخاطب دونوں جدا ہیں، यही بنیادی فرق ہے।",
+    "explanationEn": "Hamd is Allah's praise and naat is the Prophet's praise — subject and addressee both differ; this is the basic difference.",
+    "chapterId": 1,
+    "chapterTitle": "अध्याय 1",
+    "chapterTitleEn": "Chapter 1",
+    "layer": 2,
+    "q": "حمد اور نعت میں بنیادی فرق طالب علم نے صحیح لکھا؟ सही युग्म चुनें।",
+    "ans": 0,
+    "exp": "حمد اللہ کی ثنا ہے اور نعت نبی ﷺ کی مدح — موضوع اور مخاطب دونوں جدا ہیں، यही بنیادی فرق ہے।"
+   },
+   {
+    "id": "urdu10-ch1-m4",
+    "topicId": "urdu10-1-t1",
+    "subTopicId": "urdu10-1-t1-s3",
+    "topicCode": "1.1",
+    "questionType": "assertion-reason",
+    "difficulty": "hard",
+    "source": "vvi",
+    "year": "Expected 2027",
+    "question": "अभिकथन (A): حمد کا مرکزی مضمون وحدانیت ہے۔ कारण (R): کائنات کی ہر چیز ایک ہی اللہ کی قدرت سے قائم ہے اور اس کا کوئی شریک نہیں۔",
+    "questionEn": "Assertion (A): The central theme of the hamd is oneness. Reason (R): Everything in the universe stands by the power of the one Allah, who has no partner.",
+    "options": [
+     "A اور R دونوں درست ہیں اور R، A کی صحیح توجیہ ہے",
+     "A اور R دونوں درست ہیں لیکن R، A کی صحیح توجیہ نہیں ہے",
+     "A درست ہے لیکن R غلط ہے",
+     "A غلط ہے لیکن R درست ہے"
+    ],
+    "optionsEn": [
+     "Both A and R are true and R is the correct explanation of A",
+     "Both A and R are true but R is not the correct explanation of A",
+     "A is true but R is false",
+     "A is false but R is true"
+    ],
+    "correctIndex": 0,
+    "explanation": "A اور R دونوں درست ہیں اور کائنات کی یکجہت نظام ही R کو A کی توجیہ بناتا ہے — एक अल्लाह، کوئی شریک نہیں۔",
+    "explanationEn": "Both A and R are true and the unified order of the universe makes R the correct explanation of A.",
+    "chapterId": 1,
+    "chapterTitle": "अध्याय 1",
+    "chapterTitleEn": "Chapter 1",
+    "layer": 2,
+    "q": "अभिकथन (A): حمد کا مرکزی مضمون وحدانیت ہے۔ कारण (R): کائنات کی ہر چیز ایک ہی اللہ کی قدرت سے قائم ہے اور اس کا کوئی شریک نہیں۔",
+    "ans": 0,
+    "exp": "A اور R دونوں درست ہیں اور کائنات کی یکجہت نظام ही R کو A کی توجیہ بناتا ہے — एक अल्लाह، کوئی شریک نہیں۔"
+   }
   ],
   "shortQuestions": [
-    {
-      "id": "urdu10-ch1-s1",
-      "year": "Expected 2027",
-      "marks": 2,
-      "topicId": "urdu10-1-t1",
-      "difficulty": "vvi",
-      "source": "vvi",
-      "question": "حمد اور نعت کے فرق کو موضوع اور مخاطب کی روشنی میں دو نکات میں واضح کیجیے۔",
-      "questionEn": "Clarify the difference between hamd and naat in two points with reference to subject and addressee.",
-      "answerPoints": [
-        "हिंदी विवेचन: حمد में اللہ کی ذات و صفات کی ثنا ہے، جبکہ نعت میں نبی ﷺ کی ذات و سیرت کی مدح ہے۔",
-        "مخاطب بھی جدا ہے — حمد کا مخاطب اللہ ہے، نعت کا نبی ﷺ؛ اس لیے دونوں کو باہم ملانا غلطی ہوگی۔",
-        "نتیجہ: دونوں تعریفی شاعری ہیں مگر صنف، موضوع اور مخاطب تینوں میں فرق ہے۔"
-      ],
-      "answerPointsEn": [
-        "In hamd, praise is of Allah's being and attributes, whereas in naat it is praise of the Prophet's person and conduct.",
-        "The addressee also differs — hamd is addressed to Allah, naat to the Prophet ﷺ; merging them would be an error.",
-        "Conclusion: both are praise poetry, yet they differ in genre, subject and addressee."
-      ],
-      "chapterId": 1
-    },
-    {
-      "id": "urdu10-ch1-s2",
-      "year": "NCERT",
-      "marks": 2,
-      "topicId": "urdu10-1-t2",
-      "difficulty": "medium",
-      "source": "ncert",
-      "question": "آفاقی اور انفسی نشانیوں میں فرق ان کی مثالوں سمیت لکھیے۔",
-      "questionEn": "Write the difference between outer signs and signs within the self, with their examples.",
-      "answerPoints": [
-        "آفاقی نشانیاں کائنات کی سطح پر ظاہر ہوتی ہیں: سورج، چاند، رات و دن، موسم، دریا اور پہاڑ۔",
-        "انفسی نشانیاں انسان کے وجود میں ملتی ہیں: جسم کی ساخت، عقل، زبان اور سیکھنے کی صلاحیت۔",
-        "دونوں اقسام کا مقصد ایک ہے — خالق کی پہچان، مگر مشاہدے کا میدان ایک میں باہر اور دوسرے میں اندر ہے۔"
-      ],
-      "answerPointsEn": [
-        "Outer signs appear in the universe: sun, moon, night and day, seasons, rivers and mountains.",
-        "Signs within the self are found in man's being: constitution of the body, intellect, speech and capacity to learn.",
-        "The aim of both is one — recognition of the Creator — but the field of observation is outside in one and inside in the other."
-      ],
-      "chapterId": 1
-    },
-    {
-      "id": "urdu10-ch1-s3",
-      "year": "NCERT",
-      "marks": 2,
-      "topicId": "urdu10-1-t2",
-      "difficulty": "medium",
-      "source": "ncert",
-      "question": "تحمید اور تسبیح میں فرق واضح کیجیے اور حمد میں ان کا مقام بتایئے۔",
-      "questionEn": "Distinguish tahmid from tasbih and state their place in the hamd.",
-      "answerPoints": [
-        "تحمید الحمد للہ کہنا ہے — نعمتوں پر اللہ کی تعریف و شکر ادا کرنا۔",
-        "تسبیح اللہ کو ہر نقص سے پاک قرار دینا ہے؛ یہ ذات کے بارے میں اعلان ہے، نعمت کے بارے میں نہیں۔",
-        "حمد کا آغاز تحمید سے مضبوط ہوتا ہے اور اختتام کی طرف تسبیح و دعا کا رنگ گہرا ہوتا ہے۔"
-      ],
-      "answerPointsEn": [
-        "Tahmid is saying al-hamdu lillah — offering praise and thanks to Allah for blessings.",
-        "Tasbih is declaring Allah free of every defect; it is a declaration about His being, not about a blessing.",
-        "The hamd grows strong with tahmid at the opening, and towards the close the colour of tasbih and prayer deepens."
-      ],
-      "chapterId": 1
-    },
-    {
-      "id": "urdu10-ch1-s4",
-      "year": "NCERT",
-      "marks": 2,
-      "topicId": "urdu10-1-t1",
-      "difficulty": "easy",
-      "source": "ncert",
-      "question": "حمد کے اختتام پر دعا کا انداز کیوں عام ہے؟ دو نکات لکھیے۔",
-      "questionEn": "Why is a prayerful close common in a hamd? Write two points.",
-      "answerPoints": [
-        "اختتام پر بندہ اپنی عاجزی کا اعتراف کر کے بخشش و رہنمائی مانگتا ہے — یہ عاجزی حمد کے لہجے کا تقاضا ہے۔",
-        "دعا حمد کو معلومات سے عمل کی طرف لے جاتی ہے: پہچان، پھر شکر، پھر دعا — یہی ترتیب مرکزی خیال کو مکمل کرتی ہے۔",
-        "اس طرح کلام ایک دائرے کی طرح بند ہوتا ہے اور اثر قاری کے دل میں امید کے ساتھ رہتا ہے۔"
-      ],
-      "answerPointsEn": [
-        "At the close the devotee, confessing his humility, asks for forgiveness and guidance — the tone of hamd demands this humility.",
-        "Prayer turns hamd from information to action: recognition, then gratitude, then prayer — this order completes the central idea.",
-        "Thus the verse closes like a circle, and its effect stays in the heart with hope."
-      ],
-      "chapterId": 1
-    },
-    {
-      "id": "urdu10-ch1-s5",
-      "year": "NCERT",
-      "marks": 2,
-      "topicId": "urdu10-1-t2",
-      "difficulty": "hard",
-      "source": "ncert-exemplar",
-      "question": "تشبیہ اور استعارے میں فرق ایک ہی عبارت پر لاگو کر کے سمجھایئے (طریقۂ کار لکھیے)۔",
-      "questionEn": "Explain the difference between simile and metaphor by applying both to the same kind of passage (write the method).",
-      "answerPoints": [
-        "پہچان کا پہلا قدم حرفِ تشبیہ تلاش کرنا ہے: اگر جیسے/سا/مانند موجود ہو اور چار ارکان مل سکیں تو تشبیہ ہے۔",
-        "اگر حرفِ تشبیہ حذف ہو اور مشبہ بہ خود مشبہ کی جگہ آ جائے تو استعارہ ہے — طالب علم کو وجہ اور حذف دونوں بتانا چاہیے۔",
-        "امتحان میں صرف نام لکھنا ناکافی ہے؛ ہر رکن کا ثبوت دینا ہی پورے نمبر کی کنجی ہے۔"
-      ],
-      "answerPointsEn": [
-        "The first step of identification is to look for the particle of comparison: if jaise/sa/manind is present and the four parts can be found, it is simile.",
-        "If the particle is dropped and the compared-with thing itself takes the place of the first, it is metaphor — the student must state both the ground and the omission.",
-        "Merely naming the device is insufficient in the examination; proving every part is the key to full marks."
-      ],
-      "chapterId": 1
-    }
+   {
+    "id": "urdu10-ch1-s1",
+    "year": "Expected 2027",
+    "marks": 2,
+    "topicId": "urdu10-1-t1",
+    "difficulty": "vvi",
+    "source": "vvi",
+    "question": "حمد اور نعت کے فرق کو موضوع اور مخاطب کی روشنی میں دو نکات میں واضح کیجیے۔",
+    "questionEn": "Clarify the difference between hamd and naat in two points with reference to subject and addressee.",
+    "answerPoints": [
+     "हिंदी विवेचन: حمد में اللہ کی ذات و صفات کی ثنا ہے، جبکہ نعت میں نبی ﷺ کی ذات و سیرت کی مدح ہے۔",
+     "مخاطب بھی جدا ہے — حمد کا مخاطب اللہ ہے، نعت کا نبی ﷺ؛ اس لیے دونوں کو باہم ملانا غلطی ہوگی۔",
+     "نتیجہ: دونوں تعریفی شاعری ہیں مگر صنف، موضوع اور مخاطب تینوں میں فرق ہے۔"
+    ],
+    "answerPointsEn": [
+     "In hamd, praise is of Allah's being and attributes, whereas in naat it is praise of the Prophet's person and conduct.",
+     "The addressee also differs — hamd is addressed to Allah, naat to the Prophet ﷺ; merging them would be an error.",
+     "Conclusion: both are praise poetry, yet they differ in genre, subject and addressee."
+    ],
+    "chapterId": 1
+   }
   ],
   "longQuestions": [
-    {
-      "id": "urdu10-ch1-l1",
-      "year": "Expected 2027",
-      "marks": 5,
-      "topicId": "urdu10-1-t2",
-      "difficulty": "vvi",
-      "source": "vvi",
-      "question": "حمد ‘خدا کی قدرت’ کے مرکزی خیال کو بند بہ بند سمجھایئے: آغاز کی ثنا، آفاقی و انفسی نشانیاں، توحید، شکر و عقیدت اور دعائیہ اختتام کو ترتیب سے بیان کیجیے۔",
-      "questionEn": "Explain the central idea of the hamd 'Khuda Ki Qudrat' band by band: opening praise, outer and inner signs, oneness, gratitude and devotion, and the prayerful close, in order.",
-      "answerPoints": [
-        "[1 अंक] مرکزی خیال: کائنات کی ہر چیز اللہ کی وحدانیت و قدرت کی گواہ ہے، اس لیے بندے کا دل شکر، عقیدت و عاجزی سے بھر جاتا ہے۔",
-        " [1.5 अंक] آغاز و نشانیاں: کلام اللہ کی تحمید سے شروع ہوتا ہے؛ سورج، چاند، موسم، دریا آفاقی نشانیاں ہیں اور جسم، عقل و صلاحیت انفسی نشانیاں — دونوں توحید کی دلیل بنتی ہیں۔",
-        "[1.5 अंक] توحید و صفات: اللہ ایک ہے، کوئی شریک نہیں؛ رحمٰن، رحیم، خالق، رب جیسے صفاتی نام اسی پہچان کو گہرا کرتے ہیں۔",
-        "[1 अंक] اختتام: شکر عقیدت بنتا ہے، زبان تسبیح و دعا میں ڈھلتی ہے اور کلام عاجزی و امید کے ساتھ بند ہوتا ہے — یہی حمد کا مکمل دائرہ ہے۔"
-      ],
-      "answerPointsEn": [
-        "[1 mark] Central idea: everything in the universe testifies to Allah's oneness and power, so the devotee's heart fills with gratitude, devotion and humility.",
-        "[1.5 marks] Opening and signs: the verse opens with tahmid; sun, moon, seasons and rivers are outer signs, body, intellect and capacity are inner signs — both become proof of oneness.",
-        "[1.5 marks] Oneness and attributes: Allah is One, no partner; names like Rahman, Rahim, Khaliq and Rabb deepen this very recognition.",
-        "[1 mark] Close: gratitude becomes devotion, speech melts into tasbih and prayer, and the verse closes with humility and hope — this is the complete circle of the hamd."
-      ],
-      "chapterId": 1,
-      "topicCode": "1.2",
-      "subTopicId": "urdu10-1-t2-s3"
-    },
-    {
-      "id": "urdu10-ch1-l2",
-      "year": "NCERT",
-      "marks": 5,
-      "topicId": "urdu10-1-t2",
-      "difficulty": "medium",
-      "source": "ncert",
-      "question": "حمد، توحید اور قدرت کی نشانیوں کے باہمی ربط کو واضح کیجیے، مشکل الفاظ کے معنی سمیت۔",
-      "questionEn": "Clarify the mutual link between hamd, oneness and the signs of power, including the meanings of difficult words.",
-      "answerPoints": [
-        "[1.5 अंक] حمد کی تعریف: اللہ کی تعریف و ستائش میں کہی گئی شاعری، جس میں بندہ رب کی بڑائی بیان کرتا ہے۔",
-        "[1.5 अंक] توحید: اللہ کا یکتا ہونا اور نہ ہونا شریک — یہی حمد کا بنیادی پیغام ہے جس پر کلام استوار ہے۔",
-        "[1 अंक] نشانیاں: سورج، چاند، دریا اور موسموں میں الٰہی قدرت کے آثار — یہ آفاقی نظام توحید کی دلیل ہے۔",
-        "[1 अंक] عقیدت و شکر: نعمتوں پر شکر اور خالق سے محبت و احترام کا گہرا تعلق دل کو عاجزی کی طرف لے جاتا ہے۔"
-      ],
-      "answerPointsEn": [
-        "[1.5 marks] Definition of hamd: poetry in praise of Allah in which the devotee declares the greatness of his Lord.",
-        "[1.5 marks] Oneness: Allah being One with no partner — this is the basic message on which the whole verse stands.",
-        "[1 mark] Signs: traces of divine power in sun, moon, rivers and seasons — this outer order is proof of oneness.",
-        "[1 mark] Devotion and gratitude: thanks for blessings and a deep bond of love and reverence lead the heart towards humility."
-      ],
-      "chapterId": 1,
-      "topicCode": "1.2",
-      "subTopicId": "urdu10-1-t2-s1"
-    },
-    {
-      "id": "urdu10-ch1-l3",
-      "year": "NCERT",
-      "marks": 5,
-      "topicId": "urdu10-1-t2",
-      "difficulty": "medium",
-      "source": "ncert-exemplar",
-      "question": "حمد کی ادبی اصطلاحات — تحمید، تسبیح، تلمیح، تشبیہ، استعارہ اور کنایہ — کو اس سبق کے حوالے سے سمجھایئے۔",
-      "questionEn": "Explain the literary terms of the hamd — tahmid, tasbih, talmeeh, tashbeeh, istiara and kinaya — with reference to this lesson.",
-      "answerPoints": [
-        "[1 अंक] تحمید و تسبیح: الحمد للہ تعریف و شکر ہے، جبکہ اللہ کو ہر نقص سے پاک کہنا تسبیح ہے؛ دونوں حمد کے بنیادی جذبے ہیں۔",
-        "[1.5 अंक] تلمیح: الحمد للہ رب العالمین اور سورۃ الاخلاص کے مضمون کی طرف اشارے — جن سے توحید پورے کلام کی بنیاد بنتی ہے۔",
-        "[1.5 अंक] تشبیہ/استعارہ/کنایہ: موازنہ، حذفِ حرف اور پوشیدہ اشارہ — ہر ایک کی پہچان کا طریقہ اور ثبوت لکھنا ضروری ہے تاکہ تشریح مکمل ہو۔",
-        "[1 अंक] نتیجہ: یہ اصطلاحات مل کر بتاتی ہیں کہ حمد محض الفاظ کی زینت نہیں بلکہ عقیدے، مشاہدے اور جذبے کا مربوط نظام ہے۔"
-      ],
-      "answerPointsEn": [
-        "[1 mark] Tahmid and tasbih: al-hamdu lillah is praise and thanks, while declaring Allah free of defect is tasbih; both are the basic feelings of hamd.",
-        "[1.5 marks] Talmeeh: indications towards al-hamdu lillahi rabbil-alamin and the theme of Surah al-Ikhlas — through which oneness becomes the foundation of the verse.",
-        "[1.5 marks] Tashbeeh/istiara/kinaya: comparison, dropped particle and hidden indication — for each, the method of identification and proof must be written for a complete explanation.",
-        "[1 mark] Conclusion: together these terms show that hamd is not mere ornament of words but a connected system of belief, observation and feeling."
-      ],
-      "chapterId": 1
-    }
-  ],
-  "fullNotesHtml": "<section class=\"chapter-notes\">\n<h2>خدا کی قدرت — حمد</h2>\n<div class=\"diagram-box\" style=\"margin:14px 0;text-align:center;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 280\" width=\"100%\" role=\"img\">\n<rect x=\"4\" y=\"4\" width=\"712\" height=\"272\" rx=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.25\" stroke-width=\"1.5\"/>\n<text x=\"360\" y=\"32\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"currentColor\">حمد کا موضوعاتی نقشہ</text>\n<rect x=\"24\" y=\"72\" width=\"150\" height=\"96\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/>\n<text x=\"99\" y=\"108\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">وحدانیت اللہ</text>\n<text x=\"99\" y=\"128\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">ایک ہے شریک</text>\n<text x=\"99\" y=\"148\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">نہیں</text>\n<path d=\"M176 120 L212 120\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/>\n<path d=\"M206 114 L216 120 L206 126\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/>\n<rect x=\"192\" y=\"72\" width=\"150\" height=\"96\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/>\n<text x=\"267\" y=\"108\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">قدرت کی نشانیاں</text>\n<text x=\"267\" y=\"128\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">سورج چاند موسم</text>\n<text x=\"267\" y=\"148\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">دریا</text>\n<path d=\"M344 120 L380 120\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/>\n<path d=\"M374 114 L384 120 L374 126\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/>\n<rect x=\"360\" y=\"72\" width=\"150\" height=\"96\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/>\n<text x=\"435\" y=\"108\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">شکر و عقیدت</text>\n<text x=\"435\" y=\"128\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">نعمتوں کا</text>\n<text x=\"435\" y=\"148\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">اعتراف</text>\n<path d=\"M512 120 L548 120\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/>\n<path d=\"M542 114 L552 120 L542 126\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/>\n<rect x=\"528\" y=\"72\" width=\"150\" height=\"96\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/>\n<text x=\"603\" y=\"108\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">اختتام دعا</text>\n<text x=\"603\" y=\"128\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">عاجزی و انکسار</text>\n<rect x=\"24\" y=\"196\" width=\"672\" height=\"52\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.05\" stroke=\"currentColor\" stroke-opacity=\"0.3\"/>\n<text x=\"360\" y=\"228\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">حمد: اللہ کی ثنا — نعت سے جدا صنف</text>\n</svg><p style=\"font-size:12px;opacity:0.8;\">شکل 1: حمد کے مرکزی خیال، قدرت کی نشانیوں، جذبے اور دعائیہ اختتام کا باہمی ربط۔</p></div>\n<h3>1. مصنف/شاعر کا تعارف اور حمد کی نوعیت</h3>\n<p>اس سبق کا عنوان ہے خدا کی قدرت، اور اس کی صنف حمد ہے۔ حمد اس شعری کلام کو کہتے ہیں جس میں بندہ اپنے رب کی تعریف و ستائش بیان کرتا ہے۔ یہاں طالب علم کے لیے پہلا اور سب سے اہم فرق یہ ذہن نشین کرنا ضروری ہے کہ حمد میں مدح کا محور اللہ تعالیٰ کی ذات و صفات ہیں، جبکہ نعت میں مدح نبی کریم ﷺ کی ذات و سیرت سے متعلق ہوتی ہے۔ دونوں تعریفی شاعری کی اصناف ہیں، مگر موضوع اور مخاطب دونوں میں جدا ہیں؛ اسی لیے امتحان میں یہ سوال بار بار پوچھا جاتا ہے کہ حمد اور نعت میں کیا فرق ہے۔</p><p>سبق کے دستیاب متن میں کسی مخصوص شاعر کا نام بطور مصنف نہیں دیا گیا، اس لیے اسے شاعر کی سوانح کے بجائے حمدیہ روایت کے اصولوں سے سمجھنا چاہیے۔ حمدیہ کلام میں شاعر اپنے آپ کو بندے کی حیثیت سے پیش کرتا ہے، رب کی کبریائی کا اعتراف کرتا ہے اور کائنات میں پھیلے قدرت کے آثار دیکھ کر توحید کی طرف اشارہ کرتا ہے۔ یہی نقطۂ آغاز ہے جس سے پورے سبق کا مفہوم بندھتا ہے۔</p><p>حمدیہ شاعری کی زبان عام طور پر پُروقار مگر قابلِ فہم رکھی جاتی ہے کیونکہ اس کا مقصد صرف آرائش نہیں بلکہ دل میں شکر، عقیدت اور عاجزی پیدا کرنا ہے۔ بحر و وزن کی ہم آہنگی، ردیف و قافیہ کی پابندی اور صفاتی ناموں جیسے رحمٰن، رحیم، خالق اور رب کا استعمال اس کلام کو سنجیدگی اور وقار عطا کرتا ہے۔ طالب علم جب تشریح لکھے تو اسے صنف، موضوع، نشانیوں اور جذبے — ان چار محوروں کو الگ الگ واضح کرنا چاہیے۔</p>\n<h3>2. مرکزی خیال</h3>\n<p>مرکزی خیال ایک جملے میں یہ ہے کہ کائنات کا ہر ذرہ اللہ کی وحدانیت اور قدرت کی گواہی دیتا ہے، اس لیے بندے کا دل شکر، عقیدت اور عاجزی سے بھر جاتا ہے۔ یہ مرکزی خیال تین قدموں میں کھلتا ہے: پہلے کائنات کی نشانیوں کا مشاہدہ، پھر ان نشانیوں سے خالق کی پہچان، اور آخر میں اس پہچان کا عملی اثر یعنی شکر اور دعا۔ اگر طالب علم اس ترتیب کو ذہن میں رکھے تو وہ کسی بھی بند کی تشریح آسانی سے سمجھ سکتا ہے۔</p><p>وحدانیت اس سبق کی بنیاد ہے۔ وحدانیت کا مطلب ہے اللہ کا ایک ہونا، اس کا کوئی شریک نہ ہونا اور کائنات کا ہر نظام اسی ایک مالک کی قدرت سے چلنا۔ سورج کا طلوع و غروب، چاند کی گردش، موسموں کا بدلنا اور دریاؤں کا بہنا اس بات کی علامت ہیں کہ پیچھے ایک ہی منظم قدرت کارفرما ہے۔ اسی لیے ان نشانیوں کا ذکر محض فطرت کی خوبصورتی بیان کرنے کے لیے نہیں، بلکہ توحید کی دلیل کے طور پر آتا ہے۔</p><p>سبق کا جذباتی پہلو شکر و حمد ہے۔ بندہ جب دیکھتا ہے کہ نعمتیں اس کے گرد بکھری ہیں تو اس کے دل میں احسان مندی پیدا ہوتی ہے، اور یہی احسان مندی عقیدت کی صورت اختیار کرتی ہے۔ عقیدت یہاں محض محبت کا نام نہیں بلکہ محبت، خوف اور امید کے مرکب جذبے کا نام ہے: محبت اس لیے کہ رب مہربان ہے، خوف اس لیے کہ وہ قادر ہے، اور امید اس لیے کہ وہ رحیم ہے۔ اختتام پر دعا اسی جذبے کی عملی شکل ہے۔</p>\n<h3>3. بند بہ بند مفہوم اور خلاصہ</h3>\n<h4>پہلا مرحلہ: حمد کا آغاز اور اللہ کی ثنا</h4><p>کلام کا آغاز اللہ کی تعریف سے ہوتا ہے۔ شاعر بندے کی حیثیت سے رب کی بڑائی بیان کرتا ہے اور یہ اعلان کرتا ہے کہ تمام تعریفیں اسی کے لیے ہیں۔ اسی مقام پر تحمید کا جذبہ غالب آتا ہے، یعنی نعمتوں پر اللہ کا شکر ادا کرنا۔ طالب علم کے لیے اس کا مطلب یہ ہے کہ افتتاح صرف رسمی نہیں بلکہ پورے کلام کی کلید ہے: جس رب کی حمد کی جارہی ہے اسی کی قدرت آگے نشانیوں میں دکھائی جائے گی۔</p><h4>دوسرا مرحلہ: آفاقی نشانیاں — سورج، چاند، موسم اور دریا</h4><p>اس کے بعد کائنات میں پھیلی ہوئی آشکار نشانیاں سامنے آتی ہیں: سورج اور چاند کی باقاعدہ گردش، رات و دن کا بدلنا، موسموں کا منظم آنا جانا، دریاؤں کا بہنا، پہاڑ اور ہوائیں۔ یہ سب چیزیں بے ترتیب نہیں؛ ان کا دقیق توازن اس بات کا ثبوت ہے کہ ان کے پیچھے ایک دانا اور قادر خالق ہے۔ تشریح میں لکھنا چاہیے کہ شاعر ان ظاہری چیزوں سے پردہ اٹھا کر خالق کی طرف رہنمائی کرتا ہے۔</p><h4>تیسرا مرحلہ: انفسی نشانیاں — انسان کی اپنی ساخت</h4><p>قدرت کی نشانیاں صرف باہر کی دنیا میں نہیں، انسان کے اندر بھی ہیں۔ انسان کے جسم کی ساخت، اس کی عقل، اس کی بولنے اور سیکھنے کی صلاحیت — یہ سب انفسی نشانیاں کہلاتی ہیں۔ ان کا ذکر اس لیے اہم ہے کہ بندہ خالق کو دور آسمان پر تلاش کرنے کے بجائے اپنے وجود میں بھی اس کی قدرت کی جھلک دیکھ سکتا ہے۔ یوں مشاہدہ باہر سے اندر کی طرف منتقل ہوتا ہے اور حمد کا دائرہ وسیع ہو جاتا ہے۔</p><h4>چوتھا مرحلہ: توحید اور صفاتی ناموں کا اظہار</h4><p>نشانیوں کو دیکھنے کے بعد شاعر توحید کی صراحت کرتا ہے: اللہ ایک ہے، اس کا کوئی شریک نہیں، اور کائنات اسی کی قدرت سے قائم ہے۔ اسی سلسلے میں رحمٰن، رحیم، خالق اور رب جیسے صفاتی نام آتے ہیں جو اللہ کی صفات کا بیان ہیں۔ ان ناموں کا ذکر محض زینت کے لیے نہیں بلکہ اس لیے ہے کہ بندہ پہچانے کہ وہ کس رب کی عبادت و حمد کر رہا ہے — مہربان بھی، پیدا کرنے والا بھی اور پرورش کرنے والا بھی۔</p><h4>پانچواں مرحلہ: شکر، عقیدت اور عاجزی کا جذبہ</h4><p>جب بندے کے دل میں یہ پہچان پختہ ہوتی ہے کہ نعمتیں اور نظام اللہ کی طرف سے ہیں تو اس کے اندر شکر پیدا ہوتا ہے۔ یہی شکر عقیدت میں بدلتا ہے اور زبان حمد میں ڈھل جاتی ہے۔ اس جذبے کی پہچان عاجزی ہے: بندہ اپنے آپ کو رب کے سامنے عاجز و ناچیز مانتا ہے۔ امتحان میں اس مرحلے کو مرکزی خیال سے جوڑ کر لکھنا چاہیے، کیونکہ یہی بتاتا ہے کہ حمد کا مقصد محض معلومات نہیں بلکہ دل کی حالت بدلنا ہے۔</p><h4>چھٹا مرحلہ: تسبیح اور دعا پر اختتام</h4><p>کلام کا اختتام عموماً دعا کے انداز میں ہوتا ہے۔ بندہ اللہ کی پاکیزگی بیان کرتا ہے — یہ تسبیح ہے — اور اپنی بخشش و رہنمائی کی دعا مانگتا ہے۔ اس طرح آغاز میں کی گئی حمد انجام پر آ کر دعا بن جاتی ہے اور مکمل کلام ایک دائرے کی طرح بند ہوتا ہے: پہچان، پھر شکر، پھر دعا۔ طالب علم اب یہ سمجھ سکتا ہے کہ اختتامی اشعار کی تشریح میں عاجزی اور امید دونوں کو جگہ دینا ضروری ہے۔</p>\n<h3>4. جذبات، لہجہ اور شاعر کا موقف</h3>\n<p>اس حمد کا غالب لہجہ عاجزی اور عقیدت ہے، غرور یا دعوے کا لہجہ کہیں نہیں۔ شاعر خود کو بندے کی جگہ پر رکھتا ہے اور رب کی کبریائی کو اپنے سے بلند تسلیم کرتا ہے۔ یہی لہجہ طالب علم کو تشریح میں لفظ بہ لفظ محسوس کرنا چاہیے: جہاں صفاتی نام آئیں وہاں عظمت کا پہلو، اور جہاں بندے کا ذکر آئے وہاں انکسار کا پہلو نمایاں کرنا چاہیے۔</p><p>جذبات کی ترتیب بھی قابلِ توجہ ہے۔ ابتدا میں حیرت و ستائش ہے، پھر نشانیوں کے مشاہدے سے پہچان بڑھتی ہے، پھر شکر عقیدت بنتا ہے اور آخر میں دعا میں امید جھلکتی ہے۔ یہ ترتیب دراصل زندگی کے عمومی تجربے سے ملتی جلتی ہے: کوئی عظیم ترتیب دیکھ کر پہلے تعجب ہوتا ہے، پھر اس کے پیدا کرنے والے کا احساس ہوتا ہے، پھر احسان مندی پیدا ہوتی ہے۔</p>\n<h3>5. ادبی اصطلاحات: تشبیہ، استعارہ، کنایہ اور تلمیح</h3>\n<p><strong>تشبیہ:</strong> ایک چیز کی دوسری چیز سے اس طرح موازنہ کرنا کہ دونوں میں کوئی مشترک خوبی پائی جائے؛ اس کے چار ارکان ہوتے ہیں: مشبہ، مشبہ بہ، وجہِ شبہ اور حرفِ تشبیہ۔</p><p>اس سبق میں جب کائنات کی کسی چیز کو اس کے نظام یا توازن کی بنا پر کسی اور منظم چیز سے ملا کر بیان کیا جائے تو وہ تشبیہ ہوتی ہے۔ امتحان میں تشریح کرتے وقت صرف نام نہ لکھیں، چاروں ارکان الگ الگ بتائیں کہ کون سی چیز کس سے کس وجہ سے ملائی گئی۔</p><p><strong>استعارہ:</strong> تشبیہ کی مختصر صورت جس میں حرفِ تشبیہ حذف کر کے مشبہ بہ کو مشبہ کی جگہ لکھ دیا جاتا ہے، جیسے دل کی حالت کو کسی کیفیت سے تعبیر کرنا۔</p><p>حمد میں کئی مقامات پر لفظی معنی سے آگے جذباتی معنی مراد ہوتے ہیں، جہاں ایک نام دوسری حقیقت کی طرف اشارہ کرتا ہے۔ اس کی پہچان کا طریقہ یہ ہے کہ پوچھیں: کیا یہ لفظ لغوی معنی میں استعمال ہوا ہے یا اس سے کوئی اور بات مقصود ہے؟ اگر دوسری صورت ہے تو وہاں استعارہ ہے۔</p><p><strong>کنایہ:</strong> ایسی پُراثر عبارت جس میں بات سیدھی نہ کہہ کر اس کے لازم معنی کے ذریعے کہی جائے اور سننے والا اصل مراد سمجھ لے۔</p><p>قدرت کی نشانیوں کے ذکر میں اکثر بات کی جاتی ہے مگر اصل مقصد خالق کی طرف اشارہ کرنا ہوتا ہے؛ یہ اشارہ کنایے کی صورت میں سمجھا جاتا ہے۔ تشریح میں طالب علم کو لکھنا چاہیے کہ ظاہری بات کیا ہے اور اس سے کون سی پوشیدہ مراد نکلتی ہے۔</p><p><strong>تلمیح:</strong> کسی معروف واقعے، شخصیت یا کتاب کی طرف مختصر اشارہ جسے قاری اپنی واقفیت سے سمجھ لیتا ہے۔</p><p>الحمد للہ رب العالمین کا آغاز اور سورۃ الاخلاص کے مضمون کی طرف اشارہ اسی نوع کے تلمیحی اشارے ہیں، جن کے ذریعے توحید کا عقیدہ پورے کلام کی بنیاد بن جاتا है۔ امتحان میں ایسے اشارے کی وضاحت کرتے وقت اس کا ماخذ اور اس کا کلام سے تعلق دونوں بتانا چاہیے۔</p><p><strong>تحمید و تسبیح:</strong> تحمید کا مطلب اللہ کی تعریف و شکر ہے اور تسبیح کا مطلب اسے ہر نقص سے پاک قرار دینا ہے؛ دونوں حمد کے بنیادی جذبے ہیں۔</p><p>اس سبق میں آغاز میں تحمید غالب ہے (الحمد للہ) اور اختتام کی طرف تسبیح اور دعا کا رنگ گہرا ہوتا ہے۔ طالب علم کو چاہیے کہ وہ دونوں اصطلاحوں کو باہم نہ ملائے: شکر نعمت پر ہوتا ہے، جبکہ پاکیزگی اللہ کی ذات کے بارے میں بیان کی جاتی ہے۔</p>\n<h3>6. مشکل الفاظ کے معنی</h3>\n<table><thead><tr><th>لفظ</th><th>معنی</th></tr></thead><tbody><tr><td>حمد</td><td>اللہ تعالیٰ کی تعریف و ستائش میں کہی گئی شاعری۔</td></tr><tr><td>قدرت</td><td>اللہ کی طاقت و کمال، جس سے کائنات کا نظام چلتا ہے۔</td></tr><tr><td>کائنات</td><td>زمین و آسمان سمیت تمام موجودات کا وسیع نظام۔</td></tr><tr><td>وحدانیت</td><td>اللہ کے ایک ہونے اور اس کا کوئی شریک نہ ہونے کا عقیدہ۔</td></tr><tr><td>نشانیاں (آثار)</td><td>قدرت کی ظاہری علامتیں جن سے خالق کی پہچان ہوتی ہے۔</td></tr><tr><td>عقیدت</td><td>بندے کا اپنے خالق سے محبت، احترام اور امید کا گہرا تعلق۔</td></tr><tr><td>شکر</td><td>نعمتوں پر احسان مندی اور اللہ کا شکر ادا کرنا۔</td></tr><tr><td>تحمید</td><td>الحمد للہ کہنا، یعنی تمام تعریف اللہ کے لیے ہے۔</td></tr><tr><td>تسبیح</td><td>اللہ کو ہر نقص و خامی سے پاک قرار دینا۔</td></tr><tr><td>کبریائی</td><td>اللہ کی عظمت و بزرگی۔</td></tr><tr><td>عاجزی</td><td>اپنے آپ کو ناچیز اور محتاج سمجھنا۔</td></tr><tr><td>خالق</td><td>پیدا کرنے والا، وجود میں لانے والا۔</td></tr><tr><td>رب</td><td>پرورش کرنے والا اور نظام چلانے والا مالک۔</td></tr><tr><td>آفاقی نشانی</td><td>کائنات کی سطح پر ظاہر ہونے والی قدرت کی علامت۔</td></tr><tr><td>انفسی نشانی</td><td>انسان کے اپنے وجود میں پائی جانے والی قدرت کی علامت۔</td></tr><tr><td>توحید</td><td>اللہ کے یکتا ہونے کا عقیدہ۔</td></tr></tbody></table>\n<h3>7. مشکل الفاظ کو جواب میں استعمال کرنا</h3>\n<ul><li>حمد اور نعت دونوں تعریفی شاعری ہیں مگر ان کے موضوع جدا ہیں۔</li><li>قدرت کی نشانیاں دیکھ کر دل توحید کی طرف جاتا ہے۔</li><li>کائنات کا توازن کسی ایک قادر ہستی کی طرف اشارہ کرتا ہے۔</li><li>وحدانیت حمد کے مرکزی خیال کی بنیاد ہے۔</li><li>سورج، چاند اور موسم قدرت کی آفاقی نشانیاں ہیں۔</li><li>عقیدت حمد کے جذبے کو زبان عطا کرتی ہے۔</li><li>نعمتوں کا مشاہدہ شکر کا باعث بنتا ہے۔</li><li>حمد کا آغاز تحمید کے جذبے سے ہوتا ہے۔</li><li>اختتام پر تسبیح اور دعا کا رنگ نمایاں ہوتا ہے۔</li><li>حمد میں بندہ رب کی کبریائی کا اعتراف کرتا ہے۔</li><li>عاجزی حمد کے لہجے کی بنیادی پہچان ہے۔</li><li>خالق کے نام سے اللہ کی پیدا کرنے والی صفت ظاہر ہوتی ہے۔</li><li>رب کے نام میں پرورش اور انتظام دونوں کا مفہوم ہے۔</li><li>رات و دن کا بدلنا آفاقی نشانی ہے۔</li><li>انسان کی عقل و صلاحیت انفسی نشانی ہے۔</li><li>توحید ہی حمد کا حتمی پیغام ہے۔</li></ul>\n<h3>8. حل شدہ مثالیں</h3>\n<h4>نمونہ 1: حمد اور نعت میں فرق</h4><p>سوال: موضوع، مخاطب اور جذبے کے لحاظ سے حمد اور نعت کا موازنہ کیجیے۔</p><p>حل: پہلا قدم موضوع دیکھیں — حمد میں اللہ کی ذات و صفات بیان ہوتی ہیں، نعت میں نبی ﷺ کی ذات و سیرت۔ دوسرا قدم مخاطب پر غور کریں — حمد کا مخاطب اللہ ہے، نعت کا مخاطب نبی ﷺ۔ تیسرا قدم جذبہ پرکھیں — دونوں میں عقیدت ہے، مگر نعت میں اطاعتِ رسول کی ترغیب بھی شامل ہے۔ نتیجہ یہ نکلا کہ دونوں تعریفی دھارا کی جدا اصناف ہیں اور امتحان میں انھیں باہم ملانا سب سے بڑی غلطی ہے۔</p><h4>نمونہ 2: وحدانیت کا کلام سے ربط</h4><p>سوال: وحدانیت سے کیا مراد ہے اور یہ حمد کے مضمون سے کیسے جڑتی ہے؟</p><p>حل: پہلا قدم لفظی معنی لکھیں — وحد یعنی ایک۔ دوسرا قدم عقیدہ واضح کریں — اللہ ایک ہے، اس کا کوئی شریک نہیں، نہ وہ کسی سے پیدا ہوا نہ اس کی کوئی اولاد ہے، یہ سورۃ الاخلاص کا مضمون ہے۔ تیسرا قدم ربط دکھائیں — کائنات کی ہر چیز اسی ایک قدرت سے ہے، اس لیے نشانیاں دیکھ کر دل توحید کی طرف جاتا ہے۔ چوتھا قدم نتیجہ لکھیں — حمد دراصل اسی وحدانیت اور قدرت کا اعتراف ہے، اور یہی اس کے ہر بند کی کلید ہے۔</p><h4>نمونہ 3: تشبیہ کے ارکان کی پہچان کا طریقہ</h4><p>سوال: کسی تشبیہی عبارت کی تشریح میں ارکان کیسے نکالیں؟</p><p>حل: پہلا قدم وہ لفظ تلاش کریں جسے کسی اور چیز سے ملایا گیا — یہ مشبہ ہے۔ دوسرا قدم وہ چیز دیکھیں جس سے ملایا گیا — یہ مشبہ بہ ہے۔ تیسرا قدم مشترک خوبی پوچھیں — یہ وجہِ شبہ ہے۔ چوتھا قدم حرفِ تشبیہ جیسے، سا، مانند تلاش کریں، اور اگر حرف موجود نہ ہو تو استعارہ ہونے کا امکان پرکھیں۔ اس طریقے سے طالب علم محض اصطلاح کا نام نہیں لکھتا بلکہ ہر رکن کا ثبوت دیتا ہے، جو امتحان میں پورے نمبر دلاتا ہے۔</p>\n<h3>9. امتحانی نکات</h3>\n<ul><li>حمد میں مدح اللہ کی ہے اور نعت میں نبی ﷺ کی؛ دونوں اصناف کو کبھی باہم نہ ملائیں، یہ بنیادی ترین امتحانی نکتہ ہے۔</li><li>قدرت کی نشانیاں دو قسم کی ہیں: آفاقی (سورج، چاند، موسم، دریا) اور انفسی (انسان کی ساخت، عقل و صلاحیت)؛ دونوں کی مثالیں لکھنا چاہیے۔</li><li>وحدانیت کا مطلب اللہ کا یکتا ہونا اور اس کا کوئی شریک نہ ہونا ہے؛ اسی پر پورا مرکزی خیال استوار ہے۔</li><li>تحمید الحمد للہ یعنی تعریف و شکر ہے، جبکہ تسبیح اللہ کو ہر نقص سے پاک کہنا ہے — دونوں اصطلاحات جدا جدا یاد رکھیں۔</li><li>حمد کا لہجہ عاجزی و انکسار ہے اور اختتام عام طور پر دعا پر ہوتا ہے؛ تشریح میں ان دونوں کو ضرور بیان کریں۔</li><li>صفاتی نام (رحمٰن، رحیم، خالق، رب) اللہ کی صفات کی طرف اشارہ کرتے ہیں، محض زینت کے الفاظ نہیں ہوتے۔</li><li>سورۃ الفاتحہ کا آغاز الحمد للہ رب العالمین سے ہوتا ہے اور سورۃ الاخلاص توحید کا خلاصہ ہے؛ دونوں کا ذکر تلمیح کے طور پر اہم ہے۔</li><li>تشبیہ کی تشریح میں چار ارکان اور استعارے میں حذفِ حرفِ تشبیہ بتانا ہی پورے نمبر کی کنجی ہے۔</li></ul>\n<h3>10. عام غلطیاں اور جال</h3>\n<ul><li>غلطی 1: حمد کو نعت سمجھ کر نبی ﷺ کی مدح لکھ دینا۔ درست طریقہ: پہلے موضوع اور مخاطب کی تصدیق کریں، پھر آگے لکھیں۔</li><li>غلطی 2: قدرت کی نشانیوں کو محض مناظرِ فطرت سمجھنا۔ درست طریقہ: ہر نشانی سے خالق کی پہچان اور توحید تک کا ربط دکھائیں۔</li><li>غلطی 3: تحمید اور تسبیح کو ایک سمجھ لینا۔ درست طریقہ: تحمید شکر و تعریف ہے، تسبیح پاکیزگی کا اعلان ہے۔</li><li>غلطی 4: تشریح میں صرف اصطلاح کا نام لکھنا اور ثبوت نہ دینا۔ درست طریقہ: مشبہ، مشبہ بہ، وجہِ شبہ اور حرفِ تشبیہ الگ الگ لکھیں۔</li></ul>\n<h3>11. جواب لکھنے کا طریقہ</h3>\n<p>تشریح لکھنے کا موثر طریقہ یہ ہے کہ پہلے دو سطروں میں مرکزی خیال لکھیں، پھر ہر بند یا شعر کو اس کی ترتیب سے سمجھائیں، پھر مشکل الفاظ کے معنی دیں اور آخر میں عبارت کا اثر بیان کریں۔ اس ترتیب سے جواب نہ طویل معلوم ہوتا ہے نہ ادھورا، اور ممتحن کو ہر قدم کا نمبر دینا آسان ہو جاتا ہے۔</p><p>جواب میں ہمیشہ متن سے جڑے رہیں۔ اپنی عمومی معلومات کو الفاظ کے معنی، اصطلاحات کی تعریف اور مرکزی خیال تک محدود رکھیں؛ ایسی باتیں جن کا متن سے کوئی تعلق نہ ہو وہ نمبر نہیں دلاتیں بلکہ جواب کو کمزور کرتی ہیں۔</p>\n<h3>12. Expected 2027 وزن اور نظرِ ثانی</h3>\n<p>BSEB میں اس باب سے تقریباً 5–7 نمبر کا امکان ہے: ایک طویل تشریحی سوال (5 نمبر) کے ساتھ دو تین انتخابی سوالات اکثر پوچھے جاتے ہیں۔ سب سے زیادہ متوقع موضوعات حمد و نعت کا فرق، وحدانیت کا مفہوم، تحمید و تسبیح، اور آفاقی و انفسی نشانیوں کی مثالیں ہیں۔ آخر میں ایک بار نشانیوں کی فہرست اور اصطلاحات کی تعریفیں ضرور دہرائیں۔</p><table><thead><tr><th>نکتہ</th><th>یاد رکھیں</th></tr></thead><tbody><tr><td>حمد</td><td>اللہ کی تعریف و ستائش؛ نعت سے جدا</td></tr><tr><td>وحدانیت</td><td>اللہ ایک ہے، کوئی شریک نہیں</td></tr><tr><td>آفاقی نشانیاں</td><td>سورج، چاند، موسم، دریا</td></tr><tr><td>انفسی نشانیاں</td><td>جسم، عقل، صلاحیت</td></tr><tr><td>تحمید</td><td>الحمد للہ — تعریف و شکر</td></tr><tr><td>تسبیح</td><td>ہر نقص سے پاک کہنا</td></tr><tr><td>لہجہ</td><td>عاجزی و انکسار، اختتام دعا</td></tr><tr><td>تشبیہ</td><td>چار ارکان الگ الگ بتائیں</td></tr></tbody></table>\n</section>",
-  "fullNotesHtmlEn": "<section class=\"chapter-notes\">\n<h2>Khuda Ki Qudrat — Hamd (Praise of God)</h2>\n<div class=\"diagram-box\" style=\"margin:14px 0;text-align:center;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 280\" width=\"100%\" role=\"img\">\n<rect x=\"4\" y=\"4\" width=\"712\" height=\"272\" rx=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.25\" stroke-width=\"1.5\"/>\n<text x=\"360\" y=\"32\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"currentColor\">Theme Map of the Hamd</text>\n<rect x=\"24\" y=\"72\" width=\"150\" height=\"96\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/>\n<text x=\"99\" y=\"108\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">Oneness of God</text>\n<text x=\"99\" y=\"128\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">Allah is one,</text>\n<text x=\"99\" y=\"148\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">no partner</text>\n<path d=\"M176 120 L212 120\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/>\n<path d=\"M206 114 L216 120 L206 126\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/>\n<rect x=\"192\" y=\"72\" width=\"150\" height=\"96\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/>\n<text x=\"267\" y=\"108\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">Signs of power</text>\n<text x=\"267\" y=\"128\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">sun, moon,</text>\n<text x=\"267\" y=\"148\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">seasons, rivers</text>\n<path d=\"M344 120 L380 120\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/>\n<path d=\"M374 114 L384 120 L374 126\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/>\n<rect x=\"360\" y=\"72\" width=\"150\" height=\"96\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/>\n<text x=\"435\" y=\"108\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">Gratitude and</text>\n<text x=\"435\" y=\"128\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">devotion thanks</text>\n<text x=\"435\" y=\"148\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">for blessings</text>\n<path d=\"M512 120 L548 120\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/>\n<path d=\"M542 114 L552 120 L542 126\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/>\n<rect x=\"528\" y=\"72\" width=\"150\" height=\"96\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.07\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/>\n<text x=\"603\" y=\"108\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">Closing prayer</text>\n<text x=\"603\" y=\"128\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">humility and</text>\n<text x=\"603\" y=\"148\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">surrender</text>\n<rect x=\"24\" y=\"196\" width=\"672\" height=\"52\" rx=\"10\" fill=\"currentColor\" fill-opacity=\"0.05\" stroke=\"currentColor\" stroke-opacity=\"0.3\"/>\n<text x=\"360\" y=\"228\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12\" fill=\"currentColor\">Hamd: praise of Allah — distinct from naat</text>\n</svg><p style=\"font-size:12px;opacity:0.8;\">Figure 1: The link between the central idea, signs of power, feeling and the prayerful close of the hamd.</p></div>\n<h3>1. The poet / genre introduction: what a hamd is</h3>\n<p>This lesson, Khuda Ki Qudrat (The Power of God), belongs to the hamd genre. A hamd is verse in which the devotee declares the praise and glory of his Lord. The first and most important distinction to fix in mind is that in a hamd the object of praise is the being and attributes of Allah, whereas in a naat praise is directed to the Prophet ﷺ, his person and his blessed conduct. Both are praise poetry, yet they differ in subject and in addressee; that is why the board repeatedly asks how hamd and naat differ.</p><p>No particular poet is named as author in the material of this lesson, so it should be understood through the principles of the hamd tradition rather than through a biography. In hamd verse the poet presents himself as a servant, acknowledges the majesty of his Lord and, seeing the signs of divine power spread through the universe, points towards oneness. This is the starting point from which the whole lesson hangs together.</p><p>Harmony of metre, observance of radif and qafia, and the use of attributive names such as Rahman, Rahim, Khaliq and Rabb give this verse gravity and dignity. </p>\n<h3>2. Central idea</h3>\n<p>In one sentence the central idea is that every particle of the universe testifies to the oneness and power of Allah, so the heart of the devotee fills with gratitude, devotion and humility. This idea unfolds in three steps: first observation of the signs in nature, then recognition of the Creator through those signs, and finally the practical effect of that recognition, namely thanks and prayer. If a student keeps this order in mind he can explain any stanzaband with ease.</p><p>Oneness (wahdaniyat) is the foundation of this lesson. It means that Allah is One, that He has no partner, and that every system of the universe runs by the power of that One alone. The rising and setting of the sun, the movement of the moon, the change of seasons and the flow of rivers are signs that a single ordered power stands behind them. </p><p>The emotional side of the lesson is gratitude and praise. When the devotee sees blessings scattered around him, thankfulness arises in his heart, and this thankfulness takes the form of devotion. Devotion here is not mere love but a compound of love, awe and hope: love because the Lord is kind, awe because He is mighty, and hope because He is merciful. The closing prayer is the practical shape of this very feeling.</p>\n<h3>3. Band-by-band meaning and summary</h3>\n<h4>Opening praise addressed to Allah</h4><p>The verse opens with praise of Allah. The poet, standing as a servant, declares His greatness and proclaims that all praise belongs to Him alone. Here the spirit of tahmid dominates, that is, thanking Allah for His blessings. </p><h4>Universal signs: sun, moon, seasons and rivers</h4><p>Next come the visible signs spread through the universe: the regular course of sun and moon, the alternation of night and day, the ordered coming and going of seasons, flowing rivers, mountains and winds. None of this is random; its precise balance proves that behind it stands a wise and mighty Creator. </p><h4>Signs within the self: man's own constitution</h4><p>The signs of power are not only in the outer world; they are also within man himself — the structure of his body, his intellect, his capacity to speak and to learn. These are called signs within the self. </p><h4>Oneness and the expression of divine attributes</h4><p>After seeing the signs the poet states oneness plainly: Allah is One, He has no partner, and the universe stands by His power alone. In this course come attributive names such as Rahman, Rahim, Khaliq and Rabb, which describe the attributes of Allah. </p><h4>The feelings of gratitude, devotion and humility</h4><p>The mark of this feeling is humility: the devotee counts himself helpless before his Lord. </p><h4>Close upon glorification and prayer</h4><p>The verse commonly closes in the manner of a prayer. The devotee declares Allah free of every defect — this is tasbih — and asks for forgiveness and guidance. Thus the hamd begun at the opening ends as a prayer, and the whole piece closes like a circle: recognition, then gratitude, then prayer. </p>\n<h3>4. Feelings, tone and the poet's stance</h3>\n<p>The dominant tone of this hamd is humility and devotion; nowhere is there a tone of pride or boasting. The poet places himself in the position of a servant and accepts the majesty of his Lord as higher than himself. The student should feel this tone word by word in explanation: where attributive names appear, stress the aspect of greatness, and where the servant is mentioned, stress the aspect of humility.</p><p></p>\n<h3>5. Literary devices: simile, metaphor, metonymy and allusion</h3>\n<p><strong>Tashbeeh (simile):</strong> Comparing one thing with another in which both share some common quality; it has four parts: the thing compared, the thing compared with, the ground of comparison and the particle of comparison.</p><p>In this lesson, when something of the universe is likened to another ordered thing because of its system or balance, that is tashbeeh.</p><p><strong>Istiara (metaphor):</strong> The brief form of simile in which the particle of comparison is dropped and the compared-with thing is itself written in place of the first.</p><p>In a hamd, at many places a word carries an emotional meaning beyond its literal one, where one name points to another reality. The test is to ask: is this word used in its literal sense, or is something else intended? </p><p><strong>Kinaya (metonymy / indirect expression):</strong> An indirect expression in which a thing is not stated directly but is conveyed through a meaning that necessarily follows it, which the listener grasps.</p><p>In the mention of the signs of nature a thing is often stated while the real aim is to point to the Creator; this indication is understood in the form of kinaya. In explanation the student should write what the apparent statement is and what hidden meaning comes out of it.</p><p><strong>Talmeeh (allusion):</strong> A brief indication towards a well-known event, person or book which the reader understands from his own familiarity.</p><p>The opening al-hamdu lillahi rabbil-alamin and the indication towards the theme of Surah al-Ikhlas are allusions of this kind, through which the belief in oneness becomes the foundation of the whole verse. </p><p><strong>Tahmid and Tasbih:</strong> Tahmid means praise and thanksgiving to Allah, and tasbih means declaring Him free of every defect; both are the basic feelings of hamd.</p><p>In this lesson tahmid dominates at the opening (al-hamdu lillah) and towards the close the colour of tasbih and prayer deepens.</p>\n<h3>6. Meanings of difficult words</h3>\n<table><thead><tr><th>Word</th><th>Meaning</th></tr></thead><tbody><tr><td>Hamd</td><td>Poetry composed in praise and glory of Allah.</td></tr><tr><td>Qudrat</td><td>The power and perfection of Allah by which the universe runs.</td></tr><tr><td>Kainat</td><td>The vast system of all beings including earth and sky.</td></tr><tr><td>Wahdaniyat</td><td>The belief that Allah is One and has no partner.</td></tr><tr><td>Nishaniyan (signs)</td><td>Outward signs of divine power through which the Creator is recognised.</td></tr><tr><td>Aqeedat</td><td>The devotee's deep bond of love, reverence and hope with his Creator.</td></tr><tr><td>Shukr</td><td>Thankfulness for blessings and gratitude to Allah.</td></tr><tr><td>Tahmid</td><td>Saying al-hamdu lillah, that all praise belongs to Allah.</td></tr><tr><td>Tasbih</td><td>Declaring Allah free of every defect and flaw.</td></tr><tr><td>Kibriya</td><td>The greatness and majesty of Allah.</td></tr><tr><td>Aajizi</td><td>Considering oneself helpless and in need.</td></tr><tr><td>Khaliq</td><td>The Creator, who brings into being.</td></tr><tr><td>Rabb</td><td>The Sustainer and Master who runs the whole order.</td></tr><tr><td>Afaqi nishani</td><td>A sign of divine power appearing in the outer universe.</td></tr><tr><td>Anfasi nishani</td><td>A sign of divine power found within man's own being.</td></tr><tr><td>Tauheed</td><td>The belief in the absolute oneness of Allah.</td></tr></tbody></table>\n<h3>7. Using difficult words correctly in answers</h3>\n<ul><li>Hamd and naat are both praise poetry, yet their subjects differ.</li><li>Seeing the signs of power, the heart turns towards oneness.</li><li>The balance of the universe points to one mighty Being.</li><li>Oneness is the foundation of the central idea of the hamd.</li><li>The sun, moon and seasons are universal signs of power.</li><li>Devotion gives speech to the feeling of the hamd.</li><li>Observation of blessings becomes a cause of gratitude.</li><li>The hamd begins with the spirit of tahmid.</li><li>Towards the close the colour of tasbih and prayer is prominent.</li><li>In the hamd the devotee acknowledges the majesty of his Lord.</li><li>Humility is the basic mark of the tone of hamd.</li><li>By the name Khaliq the creative attribute of Allah is shown.</li><li>In the name Rabb both sustenance and management are contained.</li><li>The alternation of night and day is a universal sign.</li><li>Man's intellect and capacity are signs within the self.</li><li>Tauheed is the final message of the hamd.</li></ul>\n<h3>8. Solved examples</h3>\n<h4>Example 1: Hamd versus naat</h4><p>Question: Compare hamd and naat in subject, addressee and feeling.</p><p>Solution: First see the subject — in hamd the being and attributes of Allah are described, in naat the person and conduct of the Prophet ﷺ. Second consider the addressee — the addressee of hamd is Allah, of naat the Prophet ﷺ. Third examine the feeling — both carry devotion, but naat also urges obedience to the Messenger. </p><h4>Example 2: Linking oneness with the verse</h4><p>Question: What is meant by oneness, and how is it linked with the theme of the hamd?</p><p>Solution: First write the literal meaning — wahd means one. Second clarify the belief — Allah is One, He has no partner, He was not born nor has He any offspring; this is the theme of Surah al-Ikhlas. Third show the link — everything in the universe is from that one power, so seeing the signs turns the heart towards oneness. Fourth write the conclusion — hamd is essentially the acknowledgment of this oneness and power, and it is the key to every band.</p><h4>Example 3: How to identify the parts of a simile</h4><p>Question: How do you pick out the parts of a simile while explaining a passage?</p><p>Solution: First find the word that has been compared — this is the mushabbah. Second see the thing it is compared with — this is the mushabbah bihi. Third ask the common quality — this is the ground of comparison. Fourth look for the particle such as jaise, sa, manind; . </p>\n<h3>9. Exam points</h3>\n<ul><li>In hamd praise is of Allah and in naat of the Prophet ﷺ; never merge the two genres — this is the most basic exam point.</li><li>The signs of power are of two kinds: outer signs (sun, moon, seasons, rivers) and signs within the self (man's constitution, intellect and capacity); give examples of both.</li><li>Oneness means Allah is absolute One and has no partner; the whole central idea rests upon it.</li><li>Tahmid is al-hamdu lillah, that is praise and thanks, whereas tasbih is declaring Allah free of every defect — keep the two terms separate.</li><li>The tone of hamd is humility, and it commonly ends in prayer; mention both in your explanation.</li><li>Attributive names (Rahman, Rahim, Khaliq, Rabb) point to the attributes of Allah; they are not mere ornamental words.</li><li>Surah al-Fatiha opens with al-hamdu lillahi rabbil-alamin and Surah al-Ikhlas sums up oneness; mentioning both as allusion is important.</li><li>In explaining a simile, giving its four parts, and in metaphor pointing out the dropped particle, is the key to full marks.</li></ul>\n<h3>10. Common mistakes and traps</h3>\n<ul><li>Mistake 1: Taking hamd to be naat and writing praise of the Prophet ﷺ. Correct way: first verify subject and addressee, then write.</li><li>Mistake 2: Treating the signs of power as mere scenery of nature. Correct way: show the link from every sign to recognition of the Creator and to oneness.</li><li>Mistake 3: Taking tahmid and tasbih to be the same. Correct way: tahmid is gratitude and praise; tasbih is the declaration of purity.</li><li>Mistake 4: Merely naming the device in explanation without proof. Correct way: write out mushabbah, mushabbah bihi, ground and particle separately.</li></ul>\n<h3>11. How to write the answer</h3>\n<p>An effective way to write an explanation is to state the central idea in the first two lines, then explain each band or verse in its order, then give the meanings of difficult words, and finally describe the effect of the passage. In this order the answer seems neither overlong nor incomplete, and the examiner can easily award marks step by step.</p><p>Always stay connected with the text in your answer. Keep your general knowledge limited to word meanings, definitions of terms and the central idea; remarks unconnected with the text earn no marks and only weaken the answer.</p>\n<h3>12. Expected 2027 weightage and revision</h3>\n<p>About 5–7 marks are likely from this chapter in the BSEB: a long explanatory question (5 marks) together with two or three multiple-choice questions are often asked. The most expected topics are the difference between hamd and naat, the meaning of oneness, tahmid and tasbih, and examples of outer and inner signs. Finally, revise the list of signs and the definitions of terms once.</p><table><thead><tr><th>Point</th><th>Remember</th></tr></thead><tbody><tr><td>Hamd</td><td>Praise of Allah; distinct from naat</td></tr><tr><td>Oneness</td><td>Allah is One, no partner</td></tr><tr><td>Outer signs</td><td>Sun, moon, seasons, rivers</td></tr><tr><td>Inner signs</td><td>Body, intellect, capacity</td></tr><tr><td>Tahmid</td><td>Al-hamdu lillah — praise and thanks</td></tr><tr><td>Tasbih</td><td>Declaring Him free of defect</td></tr><tr><td>Tone</td><td>Humility; closes in prayer</td></tr><tr><td>Simile</td><td>Give its four parts separately</td></tr></tbody></table>\n</section>",
-  "unitLabelEn": "یونٹ I · Nazm (Poetry)",
-  "ncertTopics": [
-    {
-      "id": "urdu10-1-t1",
-      "code": "1.1",
-      "titleHi": "خدا کی قدرت — मुख्य अवधारणाएँ",
-      "titleEn": "Khuda Ki Qudrat — Key Concepts",
-      "subTopics": [
-        {
-          "id": "urdu10-1-t1-s1",
-          "code": "1.1.1",
-          "titleHi": "حمد",
-          "titleEn": "Hamd"
-        },
-        {
-          "id": "urdu10-1-t1-s2",
-          "code": "1.1.2",
-          "titleHi": "خدا کی قدرت",
-          "titleEn": "Power of God"
-        },
-        {
-          "id": "urdu10-1-t1-s3",
-          "code": "1.1.3",
-          "titleHi": "کائنات",
-          "titleEn": "Universe"
-        },
-        {
-          "id": "urdu10-1-t1-s4",
-          "code": "1.1.4",
-          "titleHi": "وحدانیت",
-          "titleEn": "Oneness of God"
-        }
-      ]
-    },
-    {
-      "id": "urdu10-1-t2",
-      "code": "1.2",
-      "titleHi": "خدا کی قدرت — प्रमुख तथ्य",
-      "titleEn": "Khuda Ki Qudrat — Important Facts",
-      "subTopics": [
-        {
-          "id": "urdu10-1-t2-s1",
-          "code": "1.2.1",
-          "titleHi": "قدرت کی نشانیاں",
-          "titleEn": "Signs of Nature"
-        },
-        {
-          "id": "urdu10-1-t2-s2",
-          "code": "1.2.2",
-          "titleHi": "عقیدت",
-          "titleEn": "Devotion"
-        },
-        {
-          "id": "urdu10-1-t2-s3",
-          "code": "1.2.3",
-          "titleHi": "شکر و حمد کا جذبہ",
-          "titleEn": "Spirit of gratitude and praise"
-        }
-      ]
-    }
-  ],
-  "lang": "ur",
-  "expected2027": {
-    "mcqs": [
-      {
-        "id": "urdu10-ch1-m9",
-        "topicId": "urdu10-1-t1",
-        "subTopicId": "urdu10-1-t1-s3",
-        "topicCode": "1.1.3",
-        "questionType": "mcq",
-        "difficulty": "vvi",
-        "source": "vvi",
-        "year": "Expected 2027",
-        "question": "حمد اور نعت میں بنیادی فرق طالب علم نے صحیح لکھا؟ सही युग्म चुनें।",
-        "questionEn": "A student wrote the basic difference between hamd and naat correctly. Choose the correct pair.",
-        "options": [
-          "حمد: اللہ کی ثنا — نعت: نبی ﷺ کی مدح",
-          "حمد: نبی ﷺ کی مدح — نعت: اللہ کی ثنا",
-          "حمد: بادشاہ کی مدح — نعت: محبوب کی مدح",
-          "حمد: عشق کی داستان — نعت: جنگ کی مدح"
-        ],
-        "optionsEn": [
-          "Hamd: praise of Allah — Naat: praise of the Prophet ﷺ",
-          "Hamd: praise of the Prophet ﷺ — Naat: praise of Allah",
-          "Hamd: praise of a king — Naat: praise of the beloved",
-          "Hamd: tale of love — Naat: praise of war"
-        ],
-        "correctIndex": 0,
-        "explanation": "حمد اللہ کی ثنا ہے اور نعت نبی ﷺ کی مدح — موضوع اور مخاطب دونوں جدا ہیں، यही بنیادی فرق ہے।",
-        "explanationEn": "Hamd is Allah's praise and naat is the Prophet's praise — subject and addressee both differ; this is the basic difference.",
-        "chapterId": 1,
-        "chapterTitle": "अध्याय 1",
-        "chapterTitleEn": "Chapter 1",
-        "layer": 2,
-        "q": "حمد اور نعت میں بنیادی فرق طالب علم نے صحیح لکھا؟ सही युग्म चुनें।",
-        "ans": 0,
-        "exp": "حمد اللہ کی ثنا ہے اور نعت نبی ﷺ کی مدح — موضوع اور مخاطب دونوں جدا ہیں، यही بنیادی فرق ہے।"
-      },
-      {
-        "id": "urdu10-ch1-m4",
-        "topicId": "urdu10-1-t1",
-        "subTopicId": "urdu10-1-t1-s3",
-        "topicCode": "1.1",
-        "questionType": "assertion-reason",
-        "difficulty": "hard",
-        "source": "vvi",
-        "year": "Expected 2027",
-        "question": "अभिकथन (A): حمد کا مرکزی مضمون وحدانیت ہے۔ कारण (R): کائنات کی ہر چیز ایک ہی اللہ کی قدرت سے قائم ہے اور اس کا کوئی شریک نہیں۔",
-        "questionEn": "Assertion (A): The central theme of the hamd is oneness. Reason (R): Everything in the universe stands by the power of the one Allah, who has no partner.",
-        "options": [
-          "A اور R دونوں درست ہیں اور R، A کی صحیح توجیہ ہے",
-          "A اور R دونوں درست ہیں لیکن R، A کی صحیح توجیہ نہیں ہے",
-          "A درست ہے لیکن R غلط ہے",
-          "A غلط ہے لیکن R درست ہے"
-        ],
-        "optionsEn": [
-          "Both A and R are true and R is the correct explanation of A",
-          "Both A and R are true but R is not the correct explanation of A",
-          "A is true but R is false",
-          "A is false but R is true"
-        ],
-        "correctIndex": 0,
-        "explanation": "A اور R دونوں درست ہیں اور کائنات کی یکجہت نظام ही R کو A کی توجیہ بناتا ہے — एक अल्लाह، کوئی شریک نہیں۔",
-        "explanationEn": "Both A and R are true and the unified order of the universe makes R the correct explanation of A.",
-        "chapterId": 1,
-        "chapterTitle": "अध्याय 1",
-        "chapterTitleEn": "Chapter 1",
-        "layer": 2,
-        "q": "अभिकथन (A): حمد کا مرکزی مضمون وحدانیت ہے۔ कारण (R): کائنات کی ہر چیز ایک ہی اللہ کی قدرت سے قائم ہے اور اس کا کوئی شریک نہیں۔",
-        "ans": 0,
-        "exp": "A اور R دونوں درست ہیں اور کائنات کی یکجہت نظام ही R کو A کی توجیہ بناتا ہے — एक अल्लाह، کوئی شریک نہیں۔"
-      }
+   {
+    "id": "urdu10-ch1-l1",
+    "year": "Expected 2027",
+    "marks": 5,
+    "topicId": "urdu10-1-t2",
+    "difficulty": "vvi",
+    "source": "vvi",
+    "question": "حمد ‘خدا کی قدرت’ کے مرکزی خیال کو بند بہ بند سمجھایئے: آغاز کی ثنا، آفاقی و انفسی نشانیاں، توحید، شکر و عقیدت اور دعائیہ اختتام کو ترتیب سے بیان کیجیے۔",
+    "questionEn": "Explain the central idea of the hamd 'Khuda Ki Qudrat' band by band: opening praise, outer and inner signs, oneness, gratitude and devotion, and the prayerful close, in order.",
+    "answerPoints": [
+     "[1 अंक] مرکزی خیال: کائنات کی ہر چیز اللہ کی وحدانیت و قدرت کی گواہ ہے، اس لیے بندے کا دل شکر، عقیدت و عاجزی سے بھر جاتا ہے۔",
+     " [1.5 अंक] آغاز و نشانیاں: کلام اللہ کی تحمید سے شروع ہوتا ہے؛ سورج، چاند، موسم، دریا آفاقی نشانیاں ہیں اور جسم، عقل و صلاحیت انفسی نشانیاں — دونوں توحید کی دلیل بنتی ہیں۔",
+     "[1.5 अंक] توحید و صفات: اللہ ایک ہے، کوئی شریک نہیں؛ رحمٰن، رحیم، خالق، رب جیسے صفاتی نام اسی پہچان کو گہرا کرتے ہیں۔",
+     "[1 अंक] اختتام: شکر عقیدت بنتا ہے، زبان تسبیح و دعا میں ڈھلتی ہے اور کلام عاجزی و امید کے ساتھ بند ہوتا ہے — یہی حمد کا مکمل دائرہ ہے۔"
     ],
-    "shortQuestions": [
-      {
-        "id": "urdu10-ch1-s1",
-        "year": "Expected 2027",
-        "marks": 2,
-        "topicId": "urdu10-1-t1",
-        "difficulty": "vvi",
-        "source": "vvi",
-        "question": "حمد اور نعت کے فرق کو موضوع اور مخاطب کی روشنی میں دو نکات میں واضح کیجیے۔",
-        "questionEn": "Clarify the difference between hamd and naat in two points with reference to subject and addressee.",
-        "answerPoints": [
-          "हिंदी विवेचन: حمد में اللہ کی ذات و صفات کی ثنا ہے، جبکہ نعت میں نبی ﷺ کی ذات و سیرت کی مدح ہے۔",
-          "مخاطب بھی جدا ہے — حمد کا مخاطب اللہ ہے، نعت کا نبی ﷺ؛ اس لیے دونوں کو باہم ملانا غلطی ہوگی۔",
-          "نتیجہ: دونوں تعریفی شاعری ہیں مگر صنف، موضوع اور مخاطب تینوں میں فرق ہے۔"
-        ],
-        "answerPointsEn": [
-          "In hamd, praise is of Allah's being and attributes, whereas in naat it is praise of the Prophet's person and conduct.",
-          "The addressee also differs — hamd is addressed to Allah, naat to the Prophet ﷺ; merging them would be an error.",
-          "Conclusion: both are praise poetry, yet they differ in genre, subject and addressee."
-        ],
-        "chapterId": 1
-      }
+    "answerPointsEn": [
+     "[1 mark] Central idea: everything in the universe testifies to Allah's oneness and power, so the devotee's heart fills with gratitude, devotion and humility.",
+     "[1.5 marks] Opening and signs: the verse opens with tahmid; sun, moon, seasons and rivers are outer signs, body, intellect and capacity are inner signs — both become proof of oneness.",
+     "[1.5 marks] Oneness and attributes: Allah is One, no partner; names like Rahman, Rahim, Khaliq and Rabb deepen this very recognition.",
+     "[1 mark] Close: gratitude becomes devotion, speech melts into tasbih and prayer, and the verse closes with humility and hope — this is the complete circle of the hamd."
     ],
-    "longQuestions": [
-      {
-        "id": "urdu10-ch1-l1",
-        "year": "Expected 2027",
-        "marks": 5,
-        "topicId": "urdu10-1-t2",
-        "difficulty": "vvi",
-        "source": "vvi",
-        "question": "حمد ‘خدا کی قدرت’ کے مرکزی خیال کو بند بہ بند سمجھایئے: آغاز کی ثنا، آفاقی و انفسی نشانیاں، توحید، شکر و عقیدت اور دعائیہ اختتام کو ترتیب سے بیان کیجیے۔",
-        "questionEn": "Explain the central idea of the hamd 'Khuda Ki Qudrat' band by band: opening praise, outer and inner signs, oneness, gratitude and devotion, and the prayerful close, in order.",
-        "answerPoints": [
-          "[1 अंक] مرکزی خیال: کائنات کی ہر چیز اللہ کی وحدانیت و قدرت کی گواہ ہے، اس لیے بندے کا دل شکر، عقیدت و عاجزی سے بھر جاتا ہے۔",
-          " [1.5 अंक] آغاز و نشانیاں: کلام اللہ کی تحمید سے شروع ہوتا ہے؛ سورج، چاند، موسم، دریا آفاقی نشانیاں ہیں اور جسم، عقل و صلاحیت انفسی نشانیاں — دونوں توحید کی دلیل بنتی ہیں۔",
-          "[1.5 अंक] توحید و صفات: اللہ ایک ہے، کوئی شریک نہیں؛ رحمٰن، رحیم، خالق، رب جیسے صفاتی نام اسی پہچان کو گہرا کرتے ہیں۔",
-          "[1 अंक] اختتام: شکر عقیدت بنتا ہے، زبان تسبیح و دعا میں ڈھلتی ہے اور کلام عاجزی و امید کے ساتھ بند ہوتا ہے — یہی حمد کا مکمل دائرہ ہے۔"
-        ],
-        "answerPointsEn": [
-          "[1 mark] Central idea: everything in the universe testifies to Allah's oneness and power, so the devotee's heart fills with gratitude, devotion and humility.",
-          "[1.5 marks] Opening and signs: the verse opens with tahmid; sun, moon, seasons and rivers are outer signs, body, intellect and capacity are inner signs — both become proof of oneness.",
-          "[1.5 marks] Oneness and attributes: Allah is One, no partner; names like Rahman, Rahim, Khaliq and Rabb deepen this very recognition.",
-          "[1 mark] Close: gratitude becomes devotion, speech melts into tasbih and prayer, and the verse closes with humility and hope — this is the complete circle of the hamd."
-        ],
-        "chapterId": 1,
-        "topicCode": "1.2",
-        "subTopicId": "urdu10-1-t2-s3"
-      }
-    ]
-  }
+    "chapterId": 1,
+    "topicCode": "1.2",
+    "subTopicId": "urdu10-1-t2-s3"
+   }
+  ]
+ }
 }

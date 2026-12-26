@@ -1,1031 +1,1113 @@
 {
-  "id": 8,
-  "unitId": "sst10-u2",
-  "unitLabel": "इकाई II · भूगोल: समकालीन भारत-II",
-  "titleHindi": "जल संसाधन",
-  "titleEnglish": "Water Resources",
-  "bsebMarksRange": "3–4 अंक",
-  "overview": "इस अध्याय में जल संसाधनों का वितरण, सिंचाई के साधन और जल संरक्षण की विधियों का वर्णन है। बाँधों के लाभ और हानियाँ भी समझाई गई हैं।",
-  "overviewEn": "This chapter describes distribution of water resources, means of irrigation and methods of water conservation. Benefits and drawbacks of dams are also explained.",
-  "keyPointGroups": [
-    {
-      "heading": "1. जल संसाधन — मुख्य अवधारणाएँ",
-      "points": [
-        "जल संसाधन: पीने, कृषि और उद्योग के लिए उपलब्ध जल के स्रोत।",
-        "बाँध: नदियों पर बनाए गए अवरोध जो जल संचित करके सिंचाई और विद्युत उत्पादन करते हैं।",
-        "नहर सिंचाई: बाँधों और नदियों से नहरों द्वारा खेतों तक जल पहुँचाने की सिंचाई विधि।",
-        "कुएँ और ट्यूबवेल: भूमिगत जल निकालने के परंपरागत और आधुनिक साधन।"
-      ]
-    },
-    {
-      "heading": "2. जल संसाधन — प्रमुख तथ्य",
-      "points": [
-        "जल संरक्षण: वर्षा जल संग्रहण और जल का विवेकपूर्ण प्रयोग करके जल बचाना।",
-        "बहुउद्देशीय परियोजनाएँ: सिंचाई, विद्युत, बाढ़ नियंत्रण और पेयजल जैसे अनेक उद्देश्यों वाली बाँध परियोजनाएँ।",
-        "भूमिगत जल स्तर: भूमि के नीचे जल से संतृप्त स्तर जिसकी गहराई वर्षा से प्रभावित होती है।",
-        "जल विवाद: साझा नदियों के जल बँटवारे पर राज्यों के बीच विवाद जैसे कावेरी विवाद।"
-      ]
-    },
-    {
-      "heading": "3. जल संसाधन प्रबंधन एवं बाँधों का मूल्यांकन",
-      "points": [
-        "जल के स्रोत: सतही जल (नदी, झील, नहर) और भूमिगत जल (एक्विफर, कुएँ, ट्यूबवेल)।",
-        "बाँध सिंचाई, विद्युत और बाढ़ नियंत्रण देते हैं, परंतु भूमि-वन डूबना और पुनर्वास की समस्याएँ भी लाते हैं।",
-        "सिंधु जल संधि (1960) भारत-पाकिस्तान जल सहयोग का उदाहरण है।",
-        "नर्मदा बचाओ आंदोलन (1985 से) के बाद बड़े बाँधों पर सामाजिक और पर्यावरणीय प्रश्न उठे।",
-        "वर्षा जल संग्रहण (टाँका, कुंड, बावड़ी) भूजल स्तर बढ़ाने का पारंपरिक उपाय है।",
-        "कावेरी जैसे जल विवाद राज्यों के बीच जल बँटवारे के प्रश्न दर्शाते हैं।"
-      ]
-    }
-  ],
-  "keyPointGroupsEn": [
-    {
-      "heading": "1. Water Resources — Key Concepts",
-      "points": [
-        "Water Resources: Sources of water available for drinking, farming and industry.",
-        "Dam: Barriers built on rivers storing water for irrigation and power generation.",
-        "Canal Irrigation: The irrigation method carrying water to fields through canals from dams and rivers.",
-        "Wells and Tubewells: Traditional and modern means of lifting groundwater."
-      ]
-    },
-    {
-      "heading": "2. Water Resources — Important Facts",
-      "points": [
-        "Water Conservation: Saving water by rainwater harvesting and judicious use.",
-        "Multipurpose Projects: Dam projects serving many purposes like irrigation, power, flood control and drinking water.",
-        "Groundwater Table: The saturated water level below ground whose depth is affected by rainfall.",
-        "Water Disputes: Disputes between states over sharing river waters like the Cauvery dispute."
-      ]
-    },
-    {
-      "heading": "3. Water Management and Assessing Dams",
-      "points": [
-        "Sources: surface water (rivers, lakes, canals) and groundwater (aquifers, wells, tube wells).",
-        "Dams give irrigation, power and flood control, but also bring submergence of land and forests and resettlement problems.",
-        "The Indus Waters Treaty (1960) is an example of India-Pakistan water cooperation.",
-        "After the Narmada Bachao Andolan (from 1985) social and environmental questions were raised about big dams.",
-        "Rainwater harvesting (tanka, kund, baoli) is a traditional way to raise groundwater levels.",
-        "Disputes such as Cauvery show the question of river-water sharing between states."
-      ]
-    }
-  ],
-  "definitions": [
-    {
-      "term": "जल संसाधन",
-      "englishTerm": "Water Resources",
-      "definition": "पीने, कृषि और उद्योग के लिए उपलब्ध जल के स्रोत।"
-    },
-    {
-      "term": "बाँध",
-      "englishTerm": "Dam",
-      "definition": "नदियों पर बनाए गए अवरोध जो जल संचित करके सिंचाई और विद्युत उत्पादन करते हैं।"
-    },
-    {
-      "term": "नहर सिंचाई",
-      "englishTerm": "Canal Irrigation",
-      "definition": "बाँधों और नदियों से नहरों द्वारा खेतों तक जल पहुँचाने की सिंचाई विधि।"
-    },
-    {
-      "term": "कुएँ और ट्यूबवेल",
-      "englishTerm": "Wells and Tubewells",
-      "definition": "भूमिगत जल निकालने के परंपरागत और आधुनिक साधन।"
-    }
-  ],
-  "table": {
-    "title": "जल संसाधन — मुख्य पद एवं परिभाषाएँ",
-    "headers": [
-      "पद (Term)",
-      "परिभाषा (Definition)"
-    ],
-    "rows": [
-      [
-        "जल संसाधन",
-        "पीने, कृषि और उद्योग के लिए उपलब्ध जल के स्रोत।"
-      ],
-      [
-        "बाँध",
-        "नदियों पर बनाए गए अवरोध जो जल संचित करके सिंचाई और विद्युत उत्पादन करते हैं।"
-      ],
-      [
-        "नहर सिंचाई",
-        "बाँधों और नदियों से नहरों द्वारा खेतों तक जल पहुँचाने की सिंचाई विधि।"
-      ],
-      [
-        "कुएँ और ट्यूबवेल",
-        "भूमिगत जल निकालने के परंपरागत और आधुनिक साधन।"
-      ],
-      [
-        "जल संरक्षण",
-        "वर्षा जल संग्रहण और जल का विवेकपूर्ण प्रयोग करके जल बचाना।"
-      ],
-      [
-        "बहुउद्देशीय परियोजनाएँ",
-        "सिंचाई, विद्युत, बाढ़ नियंत्रण और पेयजल जैसे अनेक उद्देश्यों वाली बाँध परियोजनाएँ।"
-      ],
-      [
-        "भूमिगत जल स्तर",
-        "भूमि के नीचे जल से संतृप्त स्तर जिसकी गहराई वर्षा से प्रभावित होती है।"
-      ],
-      [
-        "जल विवाद",
-        "साझा नदियों के जल बँटवारे पर राज्यों के बीच विवाद जैसे कावेरी विवाद।"
-      ]
-    ]
+ "id": 8,
+ "unitId": "sst10-u2",
+ "unitLabel": "इकाई II · भूगोल: समकालीन भारत-II",
+ "titleHindi": "जल संसाधन",
+ "titleEnglish": "Water Resources",
+ "bsebMarksRange": "3–4 अंक",
+ "overview": "इस अध्याय में जल संसाधनों का वितरण, सिंचाई के साधन और जल संरक्षण की विधियों का वर्णन है। बाँधों के लाभ और हानियाँ भी समझाई गई हैं।",
+ "overviewEn": "This chapter describes distribution of water resources, means of irrigation and methods of water conservation. Benefits and drawbacks of dams are also explained.",
+ "keyPointGroups": [
+  {
+   "heading": "1. जल संसाधन — मुख्य अवधारणाएँ",
+   "points": [
+    "जल संसाधन: पीने, कृषि और उद्योग के लिए उपलब्ध जल के स्रोत।",
+    "बाँध: नदियों पर बनाए गए अवरोध जो जल संचित करके सिंचाई और विद्युत उत्पादन करते हैं।",
+    "नहर सिंचाई: बाँधों और नदियों से नहरों द्वारा खेतों तक जल पहुँचाने की सिंचाई विधि।",
+    "कुएँ और ट्यूबवेल: भूमिगत जल निकालने के परंपरागत और आधुनिक साधन।"
+   ]
   },
-  "tableEn": {
-    "title": "Water Resources — Key Terms & Definitions",
-    "headers": [
-      "Term",
-      "Definition"
-    ],
-    "rows": [
-      [
-        "Water Resources",
-        "Sources of water available for drinking, farming and industry."
-      ],
-      [
-        "Dam",
-        "Barriers built on rivers storing water for irrigation and power generation."
-      ],
-      [
-        "Canal Irrigation",
-        "The irrigation method carrying water to fields through canals from dams and rivers."
-      ],
-      [
-        "Wells and Tubewells",
-        "Traditional and modern means of lifting groundwater."
-      ],
-      [
-        "Water Conservation",
-        "Saving water by rainwater harvesting and judicious use."
-      ],
-      [
-        "Multipurpose Projects",
-        "Dam projects serving many purposes like irrigation, power, flood control and drinking water."
-      ],
-      [
-        "Groundwater Table",
-        "The saturated water level below ground whose depth is affected by rainfall."
-      ],
-      [
-        "Water Disputes",
-        "Disputes between states over sharing river waters like the Cauvery dispute."
-      ]
-    ]
+  {
+   "heading": "2. जल संसाधन — प्रमुख तथ्य",
+   "points": [
+    "जल संरक्षण: वर्षा जल संग्रहण और जल का विवेकपूर्ण प्रयोग करके जल बचाना।",
+    "बहुउद्देशीय परियोजनाएँ: सिंचाई, विद्युत, बाढ़ नियंत्रण और पेयजल जैसे अनेक उद्देश्यों वाली बाँध परियोजनाएँ।",
+    "भूमिगत जल स्तर: भूमि के नीचे जल से संतृप्त स्तर जिसकी गहराई वर्षा से प्रभावित होती है।",
+    "जल विवाद: साझा नदियों के जल बँटवारे पर राज्यों के बीच विवाद जैसे कावेरी विवाद।"
+   ]
   },
-  "importantFacts": [
-    "पीने, कृषि और उद्योग के लिए उपलब्ध जल के स्रोत।",
-    "नदियों पर बनाए गए अवरोध जो जल संचित करके सिंचाई और विद्युत उत्पादन करते हैं।",
-    "बाँधों और नदियों से नहरों द्वारा खेतों तक जल पहुँचाने की सिंचाई विधि।",
-    "भूमिगत जल निकालने के परंपरागत और आधुनिक साधन।",
-    "वर्षा जल संग्रहण और जल का विवेकपूर्ण प्रयोग करके जल बचाना।",
-    "सिंचाई, विद्युत, बाढ़ नियंत्रण और पेयजल जैसे अनेक उद्देश्यों वाली बाँध परियोजनाएँ।",
-    "भूमि के नीचे जल से संतृप्त स्तर जिसकी गहराई वर्षा से प्रभावित होती है।",
-    "साझा नदियों के जल बँटवारे पर राज्यों के बीच विवाद जैसे कावेरी विवाद।",
-    "1960 की सिंधु जल संधि भारत और पाकिस्तान के बीच जल सहयोग का प्रमुख उदाहरण है।",
-    "भाखड़ा-नांगल परियोजना (1948 से आरंभ) सतलज नदी पर सिंचाई और विद्युत उत्पादन करती है।",
-    "नर्मदा बचाओ आंदोलन (1985 के बाद) ने बड़े बाँधों के कारण पुनर्वास और पर्यावरणीय मुद्दों को उजागर किया।"
-  ],
-  "importantFactsEn": [
-    "Sources of water available for drinking, farming and industry.",
-    "Barriers built on rivers storing water for irrigation and power generation.",
-    "The irrigation method carrying water to fields through canals from dams and rivers.",
-    "Traditional and modern means of lifting groundwater.",
-    "Saving water by rainwater harvesting and judicious use.",
-    "Dam projects serving many purposes like irrigation, power, flood control and drinking water.",
-    "The saturated water level below ground whose depth is affected by rainfall.",
-    "Disputes between states over sharing river waters like the Cauvery dispute.",
-    "The Indus Waters Treaty of 1960 is a key example of water cooperation between India and Pakistan.",
-    "The Bhakra-Nangal project (from 1948) provides irrigation and power on the Sutlej.",
-    "The Narmada Bachao Andolan (after 1985) highlighted resettlement and environmental issues linked to large dams."
-  ],
-  "mcqs": [
-    {
-      "id": "socialscience10-ch8-m1",
-      "chapterId": 8,
-      "chapterTitle": "अध्याय 8",
-      "chapterTitleEn": "Chapter 8",
-      "topicId": "socialscience10-8-t1",
-      "subTopicId": "socialscience10-8-t1-s1",
-      "topicCode": "8.1",
-      "layer": 2,
-      "difficulty": "easy",
-      "source": "ncert",
-      "year": "NCERT",
-      "questionType": "mcq",
-      "question": "पृथ्वी पर उपलब्ध कुल जल का लगभग कितना प्रतिशत भाग अलवणीय (मीठा) जल है?",
-      "questionEn": "Approximately what percentage of the total volume of world's water exists as freshwater?",
-      "options": [
-        "2.5 प्रतिशत",
-        "15 प्रतिशत",
-        "30 प्रतिशत",
-        "71 प्रतिशत"
-      ],
-      "optionsEn": [
-        "2.5 per cent",
-        "15 per cent",
-        "30 per cent",
-        "71 per cent"
-      ],
-      "correctIndex": 0,
-      "explanation": "विश्व के कुल जल का लगभग 96.5% महासागरों में खारे जल के रूप में है और केवल लगभग 2.5% ही अलवणीय (मीठा) जल है।",
-      "explanationEn": "Nearly 96.5% of total world water is saline in oceans, leaving only about 2.5% as freshwater."
-    },
-    {
-      "id": "socialscience10-ch8-m2",
-      "chapterId": 8,
-      "chapterTitle": "अध्याय 8",
-      "chapterTitleEn": "Chapter 8",
-      "topicId": "socialscience10-8-t1",
-      "subTopicId": "socialscience10-8-t1-s2",
-      "topicCode": "8.1",
-      "layer": 2,
-      "difficulty": "easy",
-      "source": "ncert",
-      "year": "NCERT",
-      "questionType": "mcq",
-      "question": "किसने बहुउद्देशीय बाँधों को गर्व से \"आधुनिक भारत के मंदिर\" कहा था?",
-      "questionEn": "Who proudly proclaimed multipurpose dams as the \"temples of modern India\"?",
-      "options": [
-        "महात्मा गांधी",
-        "जवाहरलाल नेहरू",
-        "सरदार पटेल",
-        "राजेंद्र प्रसाद"
-      ],
-      "optionsEn": [
-        "Mahatma Gandhi",
-        "Jawaharlal Nehru",
-        "Sardar Patel",
-        "Rajendra Prasad"
-      ],
-      "correctIndex": 1,
-      "explanation": "पंडित जवाहरलाल नेहरू ने बाँधों को कृषि, ग्राम अर्थव्यवस्था, औद्योगीकरण व नगरीय अर्थव्यवस्था के समन्वित विकास का प्रतीक मानते हुए \"आधुनिक भारत के मंदिर\" कहा था।",
-      "explanationEn": "Jawaharlal Nehru proudly proclaimed dams as the \"temples of modern India\" for integrating rural agriculture with industrial growth."
-    },
-    {
-      "id": "socialscience10-ch8-m3",
-      "chapterId": 8,
-      "chapterTitle": "अध्याय 8",
-      "chapterTitleEn": "Chapter 8",
-      "topicId": "socialscience10-8-t2",
-      "subTopicId": "socialscience10-8-t2-s2",
-      "topicCode": "8.2",
-      "layer": 2,
-      "difficulty": "easy",
-      "source": "ncert",
-      "year": "NCERT",
-      "questionType": "mcq",
-      "question": "हीराकुड बहुउद्देशीय परियोजना किस नदी बेसिन पर स्थित है?",
-      "questionEn": "On which river basin is the Hirakud multipurpose project located?",
-      "options": [
-        "सतलुज नदी",
-        "नर्मदा नदी",
-        "महानदी",
-        "कृष्णा नदी"
-      ],
-      "optionsEn": [
-        "Sutlej river",
-        "Narmada river",
-        "Mahanadi",
-        "Krishna river"
-      ],
-      "correctIndex": 2,
-      "explanation": "ओडिशा में महानदी बेसिन पर स्थित हीराकुड परियोजना जल संरक्षण और बाढ़ नियंत्रण का प्रमुख समन्वय करती है।",
-      "explanationEn": "The Hirakud project in the Mahanadi basin (Odisha) integrates conservation of water with flood control."
-    },
-    {
-      "id": "socialscience10-ch8-m4",
-      "chapterId": 8,
-      "chapterTitle": "अध्याय 8",
-      "chapterTitleEn": "Chapter 8",
-      "topicId": "socialscience10-8-t2",
-      "subTopicId": "socialscience10-8-t2-s1",
-      "topicCode": "8.2",
-      "layer": 2,
-      "difficulty": "vvi",
-      "source": "vvi",
-      "year": "Board Practice",
-      "questionType": "mcq",
-      "question": "भारत का पहला राज्य कौन-सा है जिसने पूरे राज्य में हर घर के लिए छत वर्षा जल संग्रहण ढाँचा बनाना अनिवार्य कर दिया है?",
-      "questionEn": "Which is the first state in India to make rooftop rainwater harvesting structures compulsory for all houses across the state?",
-      "options": [
-        "राजस्थान",
-        "कर्नाटक",
-        "मेघालय",
-        "तमिलनाडु"
-      ],
-      "optionsEn": [
-        "Rajasthan",
-        "Karnataka",
-        "Meghalaya",
-        "Tamil Nadu"
-      ],
-      "correctIndex": 3,
-      "explanation": "तमिलनाडु पहला भारतीय राज्य है जिसने पूरे राज्य में प्रत्येक घर में छत वर्षा जल संग्रहण अनिवार्य किया है और उल्लंघन पर दंड का प्रावधान है।",
-      "explanationEn": "Tamil Nadu is the first state in India to make rooftop rainwater harvesting compulsory for all houses statewide."
-    },
-    {
-      "id": "socialscience10-ch8-m5",
-      "chapterId": 8,
-      "chapterTitle": "अध्याय 8",
-      "chapterTitleEn": "Chapter 8",
-      "topicId": "socialscience10-8-t2",
-      "subTopicId": "socialscience10-8-t2-s1",
-      "topicCode": "8.2",
-      "layer": 2,
-      "difficulty": "easy",
-      "source": "ncert",
-      "year": "NCERT",
-      "questionType": "mcq",
-      "question": "बाँस ड्रिप सिंचाई प्रणाली (Bamboo Drip Irrigation) भारत के किस राज्य में प्रचलित 200 वर्ष पुरानी विधि है?",
-      "questionEn": "In which Indian state is the 200-year-old Bamboo Drip Irrigation system practised?",
-      "options": [
-        "मेघालय",
-        "राजस्थान",
-        "हिमाचल प्रदेश",
-        "बिहार"
-      ],
-      "optionsEn": [
-        "Meghalaya",
-        "Rajasthan",
-        "Himachal Pradesh",
-        "Bihar"
-      ],
-      "correctIndex": 0,
-      "explanation": "मेघालय में नदियों व झरनों के जल को बाँस से बने पाइपों द्वारा एकत्र करके पौधों तक पहुँचाने की 200 वर्ष पुरानी विधि प्रचलित है।",
-      "explanationEn": "In Meghalaya, a 200-year-old system of tapping stream and spring water using bamboo pipes is widely practised."
-    },
-    {
-      "id": "socialscience10-ch8-m6",
-      "chapterId": 8,
-      "chapterTitle": "अध्याय 8",
-      "chapterTitleEn": "Chapter 8",
-      "topicId": "socialscience10-8-t2",
-      "subTopicId": "socialscience10-8-t2-s1",
-      "topicCode": "8.2",
-      "layer": 2,
-      "difficulty": "medium",
-      "source": "ncert",
-      "year": "NCERT Exemplar",
-      "questionType": "mcq",
-      "question": "राजस्थान के बीकानेर, फलोदी और बाड़मेर क्षेत्रों में भूमिगत टैंकों (टांका) में संग्रहीत शुद्ध वर्षा जल को स्थानीय भाषा में क्या कहा जाता है?",
-      "questionEn": "What is the pure rainwater stored in underground Tankas in Bikaner, Phalodi and Barmer locally called?",
-      "options": [
-        "गुल पानी",
-        "पालर पानी",
-        "बांगर जल",
-        "खारी पानी"
-      ],
-      "optionsEn": [
-        "Gul water",
-        "Palar Pani",
-        "Bangar water",
-        "Saline water"
-      ],
-      "correctIndex": 1,
-      "explanation": "राजस्थान के इन भागों में वर्षा जल को \"पालर पानी\" कहा जाता है और इसे प्राकृतिक जल का शुद्धतम रूप माना जाता है।",
-      "explanationEn": "Rainwater in these parts of Rajasthan is commonly referred to as \"Palar Pani\", considered the purest form of natural water."
-    },
-    {
-      "id": "socialscience10-ch8-m7",
-      "chapterId": 8,
-      "chapterTitle": "अध्याय 8",
-      "chapterTitleEn": "Chapter 8",
-      "topicId": "socialscience10-8-t2",
-      "subTopicId": "socialscience10-8-t2-s4",
-      "topicCode": "8.2",
-      "layer": 2,
-      "difficulty": "medium",
-      "source": "ncert-exemplar",
-      "year": "NCERT Exemplar",
-      "questionType": "mcq",
-      "question": "‘नर्मदा बचाओ आंदोलन’ मुख्य रूप से किस बाँध के निर्माण से जुड़े पर्यावरणीय व विस्थापन मुद्दों के विरुद्ध शुरू हुआ था?",
-      "questionEn": "The \"Narmada Bachao Andolan\" was mainly launched against issues linked to which dam?",
-      "options": [
-        "भाखड़ा-नांगल बाँध",
-        "टिहरी बाँध",
-        "सरदार सरोवर बाँध",
-        "नागार्जुन सागर बाँध"
-      ],
-      "optionsEn": [
-        "Bhakra-Nangal Dam",
-        "Tehri Dam",
-        "Sardar Sarovar Dam",
-        "Nagarjuna Sagar Dam"
-      ],
-      "correctIndex": 2,
-      "explanation": "नर्मदा बचाओ आंदोलन गुजरात में नर्मदा नदी पर बनाए जा रहे सरदार सरोवर बाँध के विरुद्ध पर्यावरण व विस्थापन के मुद्दों पर चलाया गया।",
-      "explanationEn": "Narmada Bachao Andolan mobilised citizens against the Sardar Sarovar Dam being built across the Narmada river in Gujarat."
-    },
-    {
-      "id": "socialscience10-ch8-m8",
-      "chapterId": 8,
-      "chapterTitle": "अध्याय 8",
-      "chapterTitleEn": "Chapter 8",
-      "topicId": "socialscience10-8-t2",
-      "subTopicId": "socialscience10-8-t2-s1",
-      "topicCode": "8.2",
-      "layer": 2,
-      "difficulty": "medium",
-      "source": "practice",
-      "year": "Board Practice",
-      "questionType": "mcq",
-      "question": "पर्वतीय और पहाड़ी क्षेत्रों (पश्चिमी हिमालय) में कृषि सिंचाई के लिए नदी धारा मोड़कर बनाई गई वाहिकाओं को क्या कहा जाता है?",
-      "questionEn": "What are the diversion channels built in hill and mountainous regions (Western Himalayas) for agriculture called?",
-      "options": [
-        "टांका",
-        "खादीन",
-        "जोहड़",
-        "गुल अथवा कुल"
-      ],
-      "optionsEn": [
-        "Tankas",
-        "Khadins",
-        "Johads",
-        "Guls or Kuls"
-      ],
-      "correctIndex": 3,
-      "explanation": "पश्चिमी हिमालय में पहाड़ी क्षेत्रों के लोगों ने नदी की धारा का रास्ता बदलकर सिंचाई के लिए \"गुल\" अथवा \"कुल\" जैसी वाहिकाएँ बनाई हैं।",
-      "explanationEn": "In the hill and mountainous regions of the Western Himalayas, people built diversion channels called \"Guls\" or \"Kuls\"."
-    },
-    {
-      "id": "socialscience10-ch8-m9",
-      "chapterId": 8,
-      "chapterTitle": "अध्याय 8",
-      "chapterTitleEn": "Chapter 8",
-      "topicId": "socialscience10-8-t1",
-      "subTopicId": "socialscience10-8-t1-s2",
-      "topicCode": "8.1",
-      "layer": 2,
-      "difficulty": "medium",
-      "source": "practice",
-      "year": "Board Practice",
-      "questionType": "mcq",
-      "question": "14वीं शताब्दी में दिल्ली के सिरी फोर्ट क्षेत्र में जल सप्लाई के लिए इल्तुतमिश ने निम्नलिखित में से किस जलाशय का निर्माण करवाया था?",
-      "questionEn": "Which reservoir did Iltutmish construct in the 14th century for supplying water to the Siri Fort area in Delhi?",
-      "options": [
-        "हौज खास",
-        "भोपाल झील",
-        "सुदर्शन झील",
-        "पुष्कर झील"
-      ],
-      "optionsEn": [
-        "Hauz Khas",
-        "Bhopal Lake",
-        "Sudarshan Lake",
-        "Pushkar Lake"
-      ],
-      "correctIndex": 0,
-      "explanation": "14वीं शताब्दी में इल्तुतमिश ने दिल्ली में सिरी फोर्ट क्षेत्र में जल सप्लाई के लिए \"हौज खास\" का निर्माण करवाया था।",
-      "explanationEn": "In the 14th century, the tank in Hauz Khas, Delhi was constructed by Iltutmish for supplying water to the Siri Fort area."
-    },
-    {
-      "id": "socialscience10-ch8-m10",
-      "chapterId": 8,
-      "chapterTitle": "अध्याय 8",
-      "chapterTitleEn": "Chapter 8",
-      "topicId": "socialscience10-8-t2",
-      "subTopicId": "socialscience10-8-t2-s4",
-      "topicCode": "8.2",
-      "layer": 2,
-      "difficulty": "hard",
-      "source": "ncert-exemplar",
-      "year": "NCERT Exemplar",
-      "questionType": "statement",
-      "question": "निम्नलिखित में से कौन-सा वक्तव्य बहुउद्देशीय नदी परियोजनाओं के पक्ष में तर्क प्रस्तुत नहीं करता है?",
-      "questionEn": "Which of the following statements is NOT an argument in favour of multi-purpose river projects?",
-      "options": [
-        "बहुउद्देशीय परियोजनाएँ उन क्षेत्रों में जल लाती हैं जहाँ जल की कमी होती है",
-        "बहुउद्देशीय परियोजनाएँ जल बहाव को नियंत्रित करके बाढ़ पर काबू पाती हैं",
-        "बहुउद्देशीय परियोजनाओं से वृहद स्तर पर विस्थापन होता है और आजीविका खत्म होती है",
-        "बहुउद्देशीय परियोजनाएँ हमारे उद्योगों और घरों के लिए विद्युत पैदा करती हैं"
-      ],
-      "optionsEn": [
-        "Multi-purpose projects bring water to areas suffering from water scarcity",
-        "Multi-purpose projects regulate water flow to help control floods",
-        "Multi-purpose projects lead to large-scale displacements and loss of livelihood",
-        "Multi-purpose projects generate electricity for industries and homes"
-      ],
-      "correctIndex": 2,
-      "explanation": "वृहद स्तर पर विस्थापन और आजीविका की हानि बहुउद्देशीय परियोजनाओं के विरुद्ध एक मुख्य तर्क/दोष है, पक्ष में नहीं।",
-      "explanationEn": "Large-scale displacement and loss of livelihood is a major criticism against multi-purpose projects, not an argument in their favour."
-    },
-    {
-      "id": "socialscience10-ch8-m11",
-      "chapterId": 8,
-      "chapterTitle": "अध्याय 8",
-      "chapterTitleEn": "Chapter 8",
-      "topicId": "socialscience10-8-t1",
-      "subTopicId": "socialscience10-8-t1-s1",
-      "topicCode": "8.1",
-      "layer": 2,
-      "difficulty": "medium",
-      "source": "vvi",
-      "year": "Board Practice",
-      "questionType": "statement",
-      "question": "जल दुर्लभता के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. केवल कम वर्षा वाले क्षेत्रों में ही जल दुर्लभता होती है, भारी वर्षा वाले शहरों में कभी नहीं।\n2. औद्योगिक अपशिष्ट, कीटनाशक और रासायनिक उर्वरक जल को प्रदूषित कर गुणात्मक जल दुर्लभता उत्पन्न करते हैं।\nसही विकल्प चुनिए:",
-      "questionEn": "Consider the following statements regarding water scarcity:\n1. Water scarcity occurs only in low-rainfall regions and never in high-rainfall cities.\n2. Industrial effluents, pesticides and chemical fertilisers pollute water, causing qualitative water scarcity.\nChoose the correct option:",
-      "options": [
-        "केवल 1 सही है",
-        "केवल 2 सही है",
-        "1 और 2 दोनों सही हैं",
-        "दोनों गलत हैं"
-      ],
-      "optionsEn": [
-        "Only 1 is correct",
-        "Only 2 is correct",
-        "Both 1 and 2 are correct",
-        "Both are wrong"
-      ],
-      "correctIndex": 1,
-      "explanation": "शिलांग जैसे अधिक वर्षा वाले शहर और महानगर भी अति-शोषण व प्रदूषण के कारण जल संकट झेलते हैं। अतः केवल कथन 2 सही है।",
-      "explanationEn": "Even high-rainfall places like Shillong and densely populated cities face water shortage due to over-exploitation and pollution. Only statement 2 is correct."
-    },
-    {
-      "id": "socialscience10-ch8-m12",
-      "chapterId": 8,
-      "chapterTitle": "अध्याय 8",
-      "chapterTitleEn": "Chapter 8",
-      "topicId": "socialscience10-8-t2",
-      "subTopicId": "socialscience10-8-t2-s2",
-      "topicCode": "8.2",
-      "layer": 2,
-      "difficulty": "medium",
-      "source": "practice",
-      "year": "Board Practice",
-      "questionType": "statement",
-      "question": "निम्नलिखित बाँध-नदी युग्मों की जाँच कीजिए:\n1. भाखड़ा-नांगल परियोजना — सतलुज नदी\n2. सरदार सरोवर बाँध — नर्मदा नदी\n3. टिहरी बाँध — कावेरी नदी\nकौन-से युग्म सही सुमेलित हैं?",
-      "questionEn": "Examine the following dam-river pairs:\n1. Bhakra-Nangal Project — Sutlej river\n2. Sardar Sarovar Dam — Narmada river\n3. Tehri Dam — Cauvery river\nWhich pairs are correctly matched?",
-      "options": [
-        "केवल 1 और 2",
-        "केवल 2 और 3",
-        "केवल 1 और 3",
-        "1, 2 और 3 सभी"
-      ],
-      "optionsEn": [
-        "Only 1 and 2",
-        "Only 2 and 3",
-        "Only 1 and 3",
-        "All 1, 2 and 3"
-      ],
-      "correctIndex": 0,
-      "explanation": "भाखड़ा-नांगल सतलुज पर और सरदार सरोवर नर्मदा पर स्थित है, जबकि टिहरी बाँध उत्तराखंड में भागीरथी नदी पर है (कावेरी पर नहीं)।",
-      "explanationEn": "Bhakra-Nangal is on the Sutlej and Sardar Sarovar on the Narmada, whereas Tehri Dam is on the Bhagirathi river in Uttarakhand."
-    },
-    {
-      "id": "socialscience10-ch8-m13",
-      "chapterId": 8,
-      "chapterTitle": "अध्याय 8",
-      "chapterTitleEn": "Chapter 8",
-      "topicId": "socialscience10-8-t2",
-      "subTopicId": "socialscience10-8-t2-s3",
-      "topicCode": "8.2",
-      "layer": 2,
-      "difficulty": "hard",
-      "source": "vvi",
-      "year": "Board Practice",
-      "questionType": "assertion-reason",
-      "question": "अभिकथन (A): भारत के अनेक ग्रामीण क्षेत्रों में किसानों के पास अपने कुएँ और नलकूप होने के बावजूद दीर्घकालीन जल संकट बढ़ रहा है।\nकारण (R): कुओं व नलकूपों से अनियंत्रित सिंचाई के कारण भौम जल स्तर लगातार नीचे गिर रहा है और जल उपलब्धता प्रभावित हो रही है।\nसही विकल्प चुनिए:",
-      "questionEn": "Assertion (A): Despite many farmers having their own wells and tube-wells, long-term water scarcity is worsening.\nReason (R): Uncontrolled groundwater extraction for dry-season irrigation is steadily lowering water tables.\nChoose the correct option:",
-      "options": [
-        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है",
-        "A और R दोनों सत्य हैं किंतु R, A की व्याख्या नहीं है",
-        "A सत्य है किंतु R असत्य है",
-        "A असत्य है किंतु R सत्य है"
-      ],
-      "optionsEn": [
-        "Both A and R are true and R is the correct explanation of A",
-        "Both A and R are true but R is not the explanation of A",
-        "A is true but R is false",
-        "A is false but R is true"
-      ],
-      "correctIndex": 0,
-      "explanation": "अधिक अनाज उत्पादन के लिए निजी कुओं व नलकूपों द्वारा सिंचाई ने भू-जल स्तर को तेजी से गिराया है, जिससे जल उपलब्धता और खाद्य सुरक्षा दोनों संकट में पड़ते हैं।",
-      "explanationEn": "Intensive groundwater pumping through private wells and tube-wells lowers water tables, threatening water availability and food security."
-    },
-    {
-      "id": "socialscience10-ch8-m14",
-      "chapterId": 8,
-      "chapterTitle": "अध्याय 8",
-      "chapterTitleEn": "Chapter 8",
-      "topicId": "socialscience10-8-t2",
-      "subTopicId": "socialscience10-8-t2-s2",
-      "topicCode": "8.2",
-      "layer": 2,
-      "difficulty": "hard",
-      "source": "ncert-exemplar",
-      "year": "NCERT Exemplar",
-      "questionType": "assertion-reason",
-      "question": "अभिकथन (A): नदियों पर बड़े बाँध बनाने से नदी के जलीय जीवों का प्रजनन और जीवन प्रभावित होता है।\nकारण (R): बाँध नदियों को टुकड़ों में बाँट देते हैं और जलाशय में अत्यधिक तलछट जमा होने से नदी तल चट्टानी हो जाता है।\nसही विकल्प चुनिए:",
-      "questionEn": "Assertion (A): Building large dams across rivers adversely affects the breeding and survival of aquatic fauna.\nReason (R): Dams fragment rivers and cause excessive sedimentation in reservoirs, leaving riverbeds rockier.\nChoose the correct option:",
-      "options": [
-        "A और R दोनों सत्य हैं किंतु R, A की व्याख्या नहीं है",
-        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है",
-        "A सत्य है किंतु R असत्य है",
-        "A असत्य है किंतु R सत्य है"
-      ],
-      "optionsEn": [
-        "Both A and R are true but R is not the explanation of A",
-        "Both A and R are true and R is the correct explanation of A",
-        "A is true but R is false",
-        "A is false but R is true"
-      ],
-      "correctIndex": 1,
-      "explanation": "बाँध नदियों को खंडित कर जलीय जीवों के अंडे देने हेतु प्रवासन को रोकते हैं और तलछट रुकने से उनके आवासों में भोजन कम हो जाता है।",
-      "explanationEn": "Dams fragment rivers blocking spawning migration and trap sediments, creating poorer habitats for aquatic organisms."
-    },
-    {
-      "id": "socialscience10-ch8-m15",
-      "chapterId": 8,
-      "chapterTitle": "अध्याय 8",
-      "chapterTitleEn": "Chapter 8",
-      "topicId": "socialscience10-8-t2",
-      "subTopicId": "socialscience10-8-t2-s1",
-      "topicCode": "8.2",
-      "layer": 2,
-      "difficulty": "medium",
-      "source": "practice",
-      "year": "Board Practice",
-      "questionType": "case-based",
-      "question": "केस-आधारित प्रश्न: \"कर्नाटक के मैसूर जिले के गेंडाथूर गाँव में लगभग 200 घरों ने छत वर्षा जल संग्रहण प्रणाली लगाई है। 1,000 मिमी वर्षा और 80% संग्रहण दक्षता के साथ प्रति घर सालाना लगभग 50,000 लीटर जल एकत्र किया जाता है।\" इस गाँव ने जल प्रबंधन का कौन-सा मॉडल सिद्ध किया?",
-      "questionEn": "Case-based Question: \"In Gendathur village of Mysuru, Karnataka, nearly 200 households installed rooftop rainwater harvesting. With 1,000 mm annual rain and 80% efficiency, each home harvests about 50,000 litres annually.\" What does this case demonstrate?",
-      "options": [
-        "केवल बड़े बाँध ही ग्रामीण जल आवश्यकता पूरी कर सकते हैं",
-        "समुद्र के जल को शुद्ध करना एकमात्र उपाय है",
-        "विकेंद्रीकृत छत वर्षा जल संग्रहण ग्रामीण जल आत्मनिर्भरता का प्रभावी और पारिस्थितिक उपाय है",
-        "वर्षा जल केवल सिंचाई में उपयोगी है, पेयजल में नहीं"
-      ],
-      "optionsEn": [
-        "Only large dams can meet rural water requirements",
-        "Desalinating ocean water is the sole solution",
-        "Decentralised rooftop rainwater harvesting is an effective, eco-friendly model for rural water self-reliance",
-        "Rainwater is useful only for irrigation, not for domestic needs"
-      ],
-      "correctIndex": 2,
-      "explanation": "गेंडाथूर का उदाहरण सिद्ध करता है कि विकेंद्रीकृत छत वर्षा जल संग्रहण सामाजिक-आर्थिक और पारिस्थितिक रूप से अत्यंत व्यावहारिक विकल्प है।",
-      "explanationEn": "Gendathur demonstrates that decentralised rooftop rainwater harvesting is a viable socio-economic and ecological alternative."
-    },
-    {
-      "id": "socialscience10-ch8-m16",
-      "chapterId": 8,
-      "chapterTitle": "अध्याय 8",
-      "chapterTitleEn": "Chapter 8",
-      "topicId": "socialscience10-8-t2",
-      "subTopicId": "socialscience10-8-t2-s1",
-      "topicCode": "8.2",
-      "layer": 2,
-      "difficulty": "medium",
-      "source": "ncert-exemplar",
-      "year": "NCERT Exemplar",
-      "questionType": "case-based",
-      "question": "केस-आधारित प्रश्न: \"चेरापूँजी और मॉसिनराम, जहाँ विश्व की सर्वाधिक वर्षा होती है, से मात्र 55 किमी दूर स्थित एक पहाड़ी शहर के लगभग हर घर में छत वर्षा जल संग्रहण की व्यवस्था है क्योंकि वहाँ जल की भारी कमी रहती है।\" यह शहर कौन-सा है?",
-      "questionEn": "Case-based Question: \"Located barely 55 km from Cherrapunjee and Mawsynram—which receive the highest rainfall in the world—nearly every household in this hill city has rooftop rainwater harvesting due to acute water shortage.\" Identify the city.",
-      "options": [
-        "ईटानगर",
-        "गंगटोक",
-        "अगरतला",
-        "शिलांग"
-      ],
-      "optionsEn": [
-        "Itanagar",
-        "Gangtok",
-        "Agartala",
-        "Shillong"
-      ],
-      "correctIndex": 3,
-      "explanation": "मेघालय की राजधानी शिलांग चेरापूँजी व मॉसिनराम से मात्र 55 किमी दूर होने पर भी जल संकट से जूझती है, इसलिए यहाँ लगभग हर घर में छत वर्षा जल संग्रहण होता है।",
-      "explanationEn": "Shillong (capital of Meghalaya), just 55 km from Cherrapunjee and Mawsynram, faces acute water shortage and relies heavily on rooftop harvesting."
-    }
-  ],
-  "shortQuestions": [
-    {
-      "id": "socialscience10-ch8-s1",
-      "year": "NCERT",
-      "marks": 2,
-      "topicId": "socialscience10-8-t1",
-      "topicCode": "8.1",
-      "subTopicId": "socialscience10-8-t1-s1",
-      "question": "व्याख्या कीजिए कि जल किस प्रकार नवीकरण योग्य संसाधन है?",
-      "questionEn": "Explain how water becomes a renewable resource.",
-      "answer": "जल जलीय चक्र (Hydrological Cycle) में वाष्पीकरण, संघनन और वर्षण की प्रक्रिया से लगातार नवीनीकृत और पुनर्भरित होता रहता है, इसलिए यह एक नवीकरण योग्य संसाधन है।",
-      "answerEn": "Water is continually renewed and recharged through the hydrological cycle (evaporation, condensation and precipitation), making it a renewable resource.",
-      "answerPoints": [
-        "पृथ्वी पर उपलब्ध जल वाष्पीकरण, संघनन और वर्षा के सतत जलीय चक्र में गतिशील रहता है।",
-        "इसी प्राकृतिक चक्र के कारण मीठा जल नदियों, झीलों और भूमिगत जल स्रोतों में लगातार पुनर्भरित होता रहता है।"
-      ],
-      "answerPointsEn": [
-        "Water moves continuously through evaporation, condensation and precipitation in the hydrological cycle.",
-        "Through this natural cycle, freshwater sources like rivers, lakes and groundwater are continually recharged."
-      ]
-    },
-    {
-      "id": "socialscience10-ch8-s2",
-      "year": "NCERT",
-      "marks": 2,
-      "topicId": "socialscience10-8-t2",
-      "topicCode": "8.2",
-      "subTopicId": "socialscience10-8-t2-s2",
-      "question": "बहुउद्देशीय परियोजनाओं से होने वाले दो लाभ और दो हानियाँ लिखिए।",
-      "questionEn": "Write two advantages and two disadvantages of multipurpose river projects.",
-      "answer": "लाभ: सिंचाई सुविधा व जल विद्युत उत्पादन। हानियाँ: प्राकृतिक बहाव व तलछट का रुकना जिससे जलीय जीव प्रभावित होते हैं, तथा स्थानीय समुदायों का बड़े पैमाने पर विस्थापन।",
-      "answerEn": "Advantages: Irrigation and hydroelectricity generation. Disadvantages: Impeded natural river flow/sedimentation harming aquatic life, and large-scale displacement of local communities.",
-      "answerPoints": [
-        "लाभ: शुष्क मौसम में नहरों द्वारा सिंचाई तथा स्वच्छ जल विद्युत उत्पादन (साथ ही बाढ़ नियंत्रण व मत्स्य पालन)।",
-        "हानियाँ: नदियों के प्राकृतिक बहाव व तलछट प्रवाह में बाधा तथा स्थानीय ग्रामीण-आदिवासी लोगों का विस्थापन।"
-      ],
-      "answerPointsEn": [
-        "Advantages: Dry-season irrigation and clean hydroelectricity generation (plus flood control and fisheries).",
-        "Disadvantages: Blocked natural river flow/sediment harming aquatic fauna, and massive displacement of local people."
-      ]
-    },
-    {
-      "id": "socialscience10-ch8-s3",
-      "year": "NCERT Exemplar",
-      "marks": 2,
-      "topicId": "socialscience10-8-t2",
-      "topicCode": "8.2",
-      "subTopicId": "socialscience10-8-t2-s1",
-      "question": "‘टांका’ और ‘पालर पानी’ का क्या आशय है? यह प्रणाली कहाँ प्रचलित है?",
-      "questionEn": "What is meant by \"Tanka\" and \"Palar Pani\"? Where is this system practised?",
-      "answer": "राजस्थान के बीकानेर, फलोदी और बाड़मेर में घरों के नीचे छतों से जुड़े भूमिगत टैंक \"टांका\" कहलाते हैं, और इनमें संग्रहीत शुद्ध वर्षा जल को \"पालर पानी\" कहते हैं।",
-      "answerEn": "In Bikaner, Phalodi and Barmer (Rajasthan), underground rooftop-connected tanks are called \"Tankas\", and the pure rainwater stored in them is locally called \"Palar Pani\".",
-      "answerPoints": [
-        "टांका: राजस्थान के शुष्क व अर्ध-शुष्क घरों के आँगन में बने बड़े भूमिगत टैंक जो ढलवाँ छतों से पाइप से जुड़े होते हैं।",
-        "पालर पानी: इन टैंकों में संग्रहीत वर्षा जल जिसे प्राकृतिक जल का शुद्धतम रूप माना जाता है।"
-      ],
-      "answerPointsEn": [
-        "Tanka: Large underground courtyard tanks in Rajasthan connected via pipes to sloping roofs.",
-        "Palar Pani: Local term for the stored rainwater, considered the purest form of natural water."
-      ]
-    },
-    {
-      "id": "socialscience10-ch8-s4",
-      "year": "Board Practice",
-      "marks": 2,
-      "topicId": "socialscience10-8-t2",
-      "topicCode": "8.2",
-      "subTopicId": "socialscience10-8-t2-s1",
-      "question": "मेघालय की ‘बाँस ड्रिप सिंचाई प्रणाली’ की कार्यप्रणाली संक्षेप में समझाइए।",
-      "questionEn": "Briefly explain how Meghalaya's \"Bamboo Drip Irrigation\" system works.",
-      "answer": "मेघालय की 200 वर्ष पुरानी बाँस ड्रिप सिंचाई प्रणाली में बाँस के पाइपों की सहायता से पहाड़ी झरनों व नदियों के जल को गुरुत्वाकर्षण से सैकड़ों मीटर दूर पौधों की जड़ों तक बूँद-बूँद पहुँचाया जाता है।",
-      "answerEn": "In Meghalaya's 200-year-old bamboo drip irrigation system, bamboo pipes tap stream and spring water by gravity and deliver 20–80 drops per minute directly at plant roots.",
-      "answerPoints": [
-        "बाँस के पाइपों से करीब 18–20 लीटर प्रति मिनट पानी सैकड़ों मीटर तक ले जाया जाता है।",
-        "अंत में संकीर्ण बाँस नलियों से जल की मात्रा घटाकर पौधों के स्थान पर 20–80 बूँद प्रति मिनट कर दी जाती है।"
-      ],
-      "answerPointsEn": [
-        "Bamboo channels divert ~18–20 litres/min of hill stream water over hundreds of metres.",
-        "At the plant site, reduced bamboo sections regulate flow down to 20–80 drops per minute."
-      ]
-    },
-    {
-      "id": "socialscience10-ch8-s5",
-      "year": "Board Practice",
-      "marks": 2,
-      "topicId": "socialscience10-8-t1",
-      "topicCode": "8.1",
-      "subTopicId": "socialscience10-8-t1-s1",
-      "question": "पर्याप्त वर्षा होने के बावजूद शहरी क्षेत्रों में जल दुर्लभता क्यों उत्पन्न हो जाती है?",
-      "questionEn": "Why does water scarcity occur in urban areas despite adequate rainfall?",
-      "answer": "शहरों में घनी आबादी, अत्यधिक जीवन-शैली उपयोग, आवासीय कॉलोनियों के निजी भू-जल पंपों द्वारा अति-दोहन और घरेलू-औद्योगिक अपशिष्ट से जल प्रदूषण के कारण जल दुर्लभता उत्पन्न होती है।",
-      "answerEn": "Dense populations, higher domestic consumption, private groundwater pumping in urban colonies and pollution from sewage and industrial effluents create scarcity in cities despite good rainfall.",
-      "answerPoints": [
-        "शहरी आबादी व बहुमंजिला आवासीय समितियों में निजी भू-जल पंपिंग उपकरणों से भूमिगत जल का अति-शोषण।",
-        "कंक्रीट की सतह से वर्षा जल का भूमि में न रिस पाना तथा नदियों-झीलों का अपशिष्ट से प्रदूषित होना।"
-      ],
-      "answerPointsEn": [
-        "Over-exploitation of groundwater by dense urban populations and housing societies with private pumping devices.",
-        "Concrete surfaces preventing recharge, coupled with contamination of water bodies by sewage and industrial waste."
-      ]
-    },
-    {
-      "id": "socialscience10-ch8-s6",
-      "year": "NCERT",
-      "marks": 2,
-      "topicId": "socialscience10-8-t2",
-      "topicCode": "8.2",
-      "subTopicId": "socialscience10-8-t2-s4",
-      "question": "‘नर्मदा बचाओ आंदोलन’ पर एक संक्षिप्त टिप्पणी लिखिए।",
-      "questionEn": "Write a short note on the \"Narmada Bachao Andolan\".",
-      "answer": "नर्मदा बचाओ आंदोलन गुजरात में नर्मदा नदी पर सरदार सरोवर बाँध के विरोध में जनजातियों, किसानों व पर्यावरणविदों का आंदोलन है, जिसका मुख्य उद्देश्य विस्थापित लोगों को सरकार से पूर्ण पुनर्वास दिलाना रहा।",
-      "answerEn": "Narmada Bachao Andolan is a movement led by tribals, farmers and environmentalists against the Sardar Sarovar Dam in Gujarat, focusing strongly on full rehabilitation for displaced people.",
-      "answerPoints": [
-        "यह सरदार सरोवर बाँध के कारण वन जलमग्न होने और स्थानीय लोगों के विस्थापन के विरुद्ध प्रारंभ हुआ।",
-        "आंदोलन ने विस्थापित गरीब नागरिकों के लिए उचित मुआवजे व संपूर्ण पुनर्वास सुविधाओं की माँग की।"
-      ],
-      "answerPointsEn": [
-        "Mobilised against forest submergence and mass displacement caused by the Sardar Sarovar Dam on the Narmada river.",
-        "Refocused on ensuring complete rehabilitation and livelihood rights for displaced families."
-      ]
-    }
-  ],
-  "longQuestions": [
-    {
-      "id": "socialscience10-ch8-l1",
-      "year": "NCERT",
-      "marks": 5,
-      "topicId": "socialscience10-8-t1",
-      "topicCode": "8.1",
-      "subTopicId": "socialscience10-8-t1-s1",
-      "question": "भारत में जल दुर्लभता के प्रमुख मात्रात्मक और गुणात्मक कारणों की विस्तार से व्याख्या कीजिए।",
-      "questionEn": "Explain in detail the major quantitative and qualitative causes of water scarcity in India.",
-      "answer": "भारत में जल दुर्लभता केवल कम वर्षा का परिणाम नहीं है, बल्कि बढ़ती जनसंख्या, सिंचित कृषि हेतु भू-जल अति-शोषण, तीव्र औद्योगीकरण व शहरीकरण (मात्रात्मक कारण) तथा घरेलू, औद्योगिक व कृषि रसायनों द्वारा जल प्रदूषण (गुणात्मक कारण) इसके मुख्य कारक हैं।",
-      "answerEn": "Water scarcity in India is caused not merely by low rainfall, but by rising population, groundwater over-exploitation for irrigation, rapid industrialisation and urbanisation (quantitative), alongside severe contamination from domestic, industrial and agricultural pollutants (qualitative).",
-      "answerPoints": [
-        "जनसंख्या वृद्धि और असमान वितरण: अधिक जनसंख्या के लिए घरेलू उपयोग व खाद्यान्न उत्पादन हेतु जल की भारी माँग।",
-        "सिंचित कृषि का विस्तार: शुष्क मौसम में खेती के लिए किसानों द्वारा निजी कुओं व नलकूपों से भू-जल का अति-दोहन।",
-        "औद्योगीकरण का दबाव: उद्योगों द्वारा कच्चे माल की प्रोसेसिंग के साथ-साथ जल विद्युत ऊर्जा की बढ़ती माँग।",
-        "शहरीकरण: महानगरों व आवासीय कॉलोनियों में निजी पंपिंग उपकरणों से भू-जल का लगातार नीचे गिरता स्तर।",
-        "गुणात्मक जल दुर्लभता: पर्याप्त जल उपलब्ध होने पर भी सीवेज, औद्योगिक रसायन, कीटनाशक और उर्वरक पानी को विषैला बना देते हैं।",
-        "संरक्षण निष्कर्ष: बिना जल गुणवत्ता सुधारे और भू-जल पुनर्भरण किए केवल जल की मात्रा पर्याप्त नहीं हो सकती।"
-      ],
-      "answerPointsEn": [
-        "Population growth & unequal access: Higher demand for domestic needs and food production.",
-        "Groundwater over-exploitation: Private wells and tube-wells used for dry-season irrigation rapidly deplete water tables.",
-        "Industrial demand: Heavy water consumption by factories plus high demand for hydroelectric power.",
-        "Urbanisation: Dense cities and housing societies with private pumping devices exhaust local aquifers.",
-        "Qualitative scarcity: Domestic sewage, industrial effluents, pesticides and fertilisers contaminate rivers even in water-rich areas.",
-        "Conclusion: Integrated conservation and pollution control are vital alongside supply management."
-      ]
-    },
-    {
-      "id": "socialscience10-ch8-l2",
-      "year": "NCERT",
-      "marks": 5,
-      "topicId": "socialscience10-8-t2",
-      "topicCode": "8.2",
-      "subTopicId": "socialscience10-8-t2-s2",
-      "question": "आधुनिक भारत में बहुउद्देशीय परियोजनाओं को क्यों प्रारंभ किया गया? पिछले वर्षों में इनके विरुद्ध विरोध क्यों बढ़ा है?",
-      "questionEn": "Why were multipurpose river projects launched in modern India? Why have they come under great scrutiny and opposition in recent years?",
-      "answer": "आधुनिक भारत में सिंचाई, जल विद्युत, बाढ़ नियंत्रण, पेयजल व मत्स्य पालन जैसे लक्ष्यों हेतु बहुउद्देशीय बाँध बनाए गए (नेहरू ने इन्हें आधुनिक भारत के मंदिर कहा), किंतु नदी पारिस्थितिकी क्षति, तलछट जमाव, विस्थापन, मृदा लवणीकरण व बाढ़ जैसी समस्याओं के कारण विरोध बढ़ा है।",
-      "answerEn": "Multipurpose projects were launched to integrate irrigation, hydroelectricity, flood control, water supply and fisheries (termed \"temples of modern India\" by Nehru). However, opposition has grown due to ecological disruption, reservoir sedimentation, mass displacement, soil salinisation and triggered floods.",
-      "answerPoints": [
-        "प्रारंभ के उद्देश्य: सिंचाई, बिजली उत्पादन, घरेलू-औद्योगिक जलापूर्ति, बाढ़ नियंत्रण, नौचालन व मत्स्य पालन का समन्वय।",
-        "प्राकृतिक बहाव व तलछट पर असर: नदी तल का चट्टानी होना और जलीय जीवों के भोजन व प्रजनन प्रवासन में बाधा।",
-        "वनस्पति व मृदा जलमग्न: बाढ़ के मैदानों में जलाशय बनने से वनस्पति का सड़ना और पारिस्थितिक असंतुलन।",
-        "वृहद विस्थापन: स्थानीय ग्रामीणों व आदिवासियों की जमीन और आजीविका छिनना (नर्मदा बचाओ व टिहरी आंदोलन)।",
-        "फसल प्रारूप में बदलाव: सिंचाई से जल-गहन वाणिज्यिक फसलें बढ़ीं जिससे मृदा में लवणीकरण व अमीर-गरीब खाई बढ़ी।",
-        "बाढ़ व अंतर्राज्यीय विवाद: तलछट जमने से अचानक पानी छोड़ने पर बाढ़ (2006 महाराष्ट्र-गुजरात) और कृष्णा-गोदावरी जल विवाद।"
-      ],
-      "answerPointsEn": [
-        "Original goals: Integrating irrigation, hydel power, water supply, flood control, inland navigation and fish breeding.",
-        "River ecology damage: Blocked sediment flow makes riverbeds rockier and obstructs aquatic spawning migration.",
-        "Submergence: Floodplain reservoirs submerge natural vegetation and fertile soil, causing decomposition.",
-        "Mass displacement: Local communities lose land and livelihoods (sparking Narmada Bachao & Tehri movements).",
-        "Soil & social impact: Shift to water-intensive commercial crops caused soil salinisation and widened inequality.",
-        "Triggered floods & disputes: Sedimented reservoirs fail to hold peak floods and spark inter-state disputes like Krishna-Godavari."
-      ]
-    },
-    {
-      "id": "socialscience10-ch8-l3",
-      "year": "NCERT Exemplar",
-      "marks": 5,
-      "topicId": "socialscience10-8-t2",
-      "topicCode": "8.2",
-      "subTopicId": "socialscience10-8-t2-s1",
-      "question": "भारत के विभिन्न क्षेत्रों में प्रचलित पारंपरिक वर्षा जल संग्रहण प्रणालियों का सोदाहरण वर्णन कीजिए।",
-      "questionEn": "Describe the traditional rainwater harvesting methods practised in different regions of India with examples.",
-      "answer": "भारत के लोगों ने स्थानीय भौगोलिक व जलवायु परिस्थितियों के अनुसार वर्षा जल संग्रहण की विविध प्रणालियाँ विकसित की हैं—हिमालय में गुल/कुल, बंगाल में बाढ़ जल वाहिकाएँ, राजस्थान में खादीन-जोहड़ व टांका, तथा मेघालय में बाँस ड्रिप सिंचाई।",
-      "answerEn": "People in India developed diverse rainwater harvesting systems adapted to local ecology—Guls/Kuls in the Himalayas, inundation channels in Bengal, Khadins, Johads and Tankas in Rajasthan, and Bamboo drip irrigation in Meghalaya.",
-      "answerPoints": [
-        "गुल अथवा कुल (पश्चिमी हिमालय): पहाड़ी नदियों की धारा मोड़कर खेतों तक सिंचाई हेतु बनाई गई छोटी वाहिकाएँ।",
-        "बाढ़ जल वाहिकाएँ (पश्चिम बंगाल के मैदान): नदियों के बाढ़ जल को मोड़कर कृषि भूमि की सिंचाई करना।",
-        "खादीन व जोहड़ (राजस्थान): जैसलमेर में खादीन तथा अन्य भागों में जोहड़ द्वारा खेतों में वर्षा जल एकत्र कर मिट्टी को नम रखना।",
-        "टांका प्रणाली (बीकानेर, फलोदी, बाड़मेर): घरों के नीचे बने विशाल भूमिगत टैंक जो छत से पाइप द्वारा \"पालर पानी\" एकत्र करते हैं।",
-        "बाँस ड्रिप सिंचाई (मेघालय): 200 वर्ष पुरानी विधि जिसमें बाँस पाइपों से झरनों का पानी पौधों की जड़ों तक बूँद-बूँद पहुँचाया जाता है।",
-        "आधुनिक विस्तार: कर्नाटक का गेंडाथूर गाँव (~200 घर, ~50,000 लीटर/घर) और तमिलनाडु का अनिवार्य छत जल संग्रहण कानून।"
-      ],
-      "answerPointsEn": [
-        "Guls or Kuls (Western Himalayas): Diversion channels constructed on hill slopes for agriculture.",
-        "Inundation channels (Bengal floodplains): Channels built to divert floodwaters for irrigating agricultural fields.",
-        "Khadins & Johads (Rajasthan): Rain-fed field storage structures in Jaisalmer and arid areas to moisten soil.",
-        "Tankas (Bikaner, Phalodi, Barmer): Underground tanks connected to sloping rooftops storing pure rainwater (\"Palar Pani\").",
-        "Bamboo Drip Irrigation (Meghalaya): 200-year-old method tapping stream water via bamboo pipes to drip at plant roots.",
-        "Modern adaptation: Gendathur village in Karnataka (~50,000 L/house) and Tamil Nadu's mandatory rooftop harvesting law."
-      ]
-    },
-    {
-      "id": "socialscience10-ch8-l4",
-      "year": "Board Practice",
-      "marks": 5,
-      "topicId": "socialscience10-8-t2",
-      "topicCode": "8.2",
-      "subTopicId": "socialscience10-8-t2-s1",
-      "question": "आधुनिक भारत में छत वर्षा जल संग्रहण कैसे जल संकट का टिकाऊ समाधान बन सकता है? तमिलनाडु, शिलांग और गेंडाथूर के उदाहरणों से स्पष्ट कीजिए।",
-      "questionEn": "How can rooftop rainwater harvesting serve as a sustainable solution to water scarcity in modern India? Illustrate with Tamil Nadu, Shillong and Gendathur.",
-      "answer": "छत वर्षा जल संग्रहण कम लागत वाला, विकेंद्रीकृत और पर्यावरण-अनुकूल उपाय है जो पेयजल आपूर्ति व भू-जल पुनर्भरण दोनों करता है। गेंडाथूर (कर्नाटक), शिलांग (मेघालय) और तमिलनाडु का अनिवार्य कानून इसके सफल आधुनिक प्रमाण हैं।",
-      "answerEn": "Rooftop rainwater harvesting is a low-cost, decentralised and eco-friendly solution supporting both drinking water supply and aquifer recharge. Gendathur (Karnataka), Shillong (Meghalaya) and Tamil Nadu's mandatory law demonstrate its modern success.",
-      "answerPoints": [
-        "संचयन व पुनर्भरण: छत से पीवीसी पाइप द्वारा वर्षा जल को छानकर टैंक या सीधे परित्यक्त कुओं/हैंडपंप में भू-जल पुनर्भरण हेतु भेजा जाता है।",
-        "गेंडाथूर उदाहरण (कर्नाटक): ~200 घरों में 80% दक्षता के साथ प्रति घर सालाना ~50,000 लीटर (गाँव में 1 करोड़ लीटर) जल संग्रहण।",
-        "शिलांग उदाहरण (मेघालय): चेरापूँजी से 55 किमी दूर होने पर भी जल अभाव के कारण लगभग हर घर में छत वर्षा जल संग्रहण (15–25% घरेलू पूर्ति)।",
-        "तमिलनाडु का कानूनी मॉडल: पूरे राज्य में प्रत्येक घर के लिए छत जल संग्रहण ढाँचा अनिवार्य करने वाला पहला भारतीय राज्य।",
-        "शहरी लाभ: बरसात में सड़कों पर जलजमाव कम होता है और गर्मियों के लिए शुद्ध स्थानीय जल उपलब्ध रहता है।"
-      ],
-      "answerPointsEn": [
-        "Storage & recharge: Rooftop water collected via PVC pipes is filtered into underground tanks or channelled into wells/handpumps for groundwater recharge.",
-        "Gendathur case (Karnataka): ~200 homes collect ~50,000 litres/home annually at 80% efficiency (10 million litres/year for the village).",
-        "Shillong case (Meghalaya): Despite proximity to Cherrapunjee, acute scarcity prompted nearly every household to meet 15–25% of needs via rooftop harvesting.",
-        "Tamil Nadu law: First Indian state to make rooftop rainwater harvesting compulsory for all houses with penalties for defaulters.",
-        "Urban benefit: Reduces monsoon urban flooding while building local resilience for dry summer months."
-      ]
-    }
-  ],
-  "fullNotesHtml": "<h2>जल संसाधन (Water Resources)</h2><p>पृथ्वी का तीन-चौथाई धरातल जल से ढका हुआ है, किंतु इसमें प्रयोग में लाने योग्य अलवणीय (मीठे) जल का अनुपात बहुत कम है। कुल जल का लगभग 96.5 प्रतिशत भाग महासागरों में खारे जल के रूप में है और केवल लगभग 2.5 प्रतिशत ही अलवणीय जल है, जिसका भी लगभग 70 प्रतिशत हिस्सा अंटार्कटिका, ग्रीनलैंड और पर्वतीय क्षेत्रों में बर्फ की चादरों व हिमनदों के रूप में जमा है। शेष लगभग 30 प्रतिशत से भी कम जल भूमिगत जल के रूप में मिलता है। भारत विश्व की कुल वर्षा का लगभग 4 प्रतिशत हिस्सा प्राप्त करता है और प्रति व्यक्ति प्रतिवर्ष जल उपलब्धता के मामले में विश्व में 133वें स्थान पर है।</p><p>यद्यपि जलीय चक्र द्वारा जल लगातार नवीनीकृत और पुनर्भरित होता रहता है, फिर भी बढ़ती जनसंख्या, कृषि विस्तार, शहरीकरण, औद्योगीकरण और जल प्रदूषण के कारण अनेक क्षेत्रों में भीषण जल दुर्लभता उत्पन्न हो रही है। परीक्षा की दृष्टि से इस अध्याय में बहुउद्देशीय नदी परियोजनाओं के पक्ष-विपक्ष, नर्मदा बचाओ आंदोलन, प्रमुख बाँध-नदी युग्म तथा भारत की पारंपरिक वर्षा जल संग्रहण विधियों (टांका, खादीन, जोहड़, गुल/कुल, बाँस ड्रिप) से अनिवार्यतः प्रश्न पूछे जाते हैं।</p><h3>1. जल दुर्लभता (Water Scarcity) के मात्रात्मक व गुणात्मक कारण</h3><p>जल दुर्लभता केवल कम वर्षा वाले मरुस्थलीय क्षेत्रों (जैसे राजस्थान) तक सीमित नहीं है, बल्कि यह अधिक जनसंख्या, जल के अति-शोषण और विभिन्न सामाजिक समूहों में असमान वितरण के कारण भी उत्पन्न होती है। बढ़ती जनसंख्या के लिए अधिक अनाज उगाने हेतु शुष्क ऋतु में भी सिंचित कृषि का विस्तार किया गया है। आज अधिकांश किसानों के पास अपने कुएँ और नलकूप हैं जिनसे वे सिंचाई कर उत्पादन बढ़ाते हैं, लेकिन इससे भौम जल स्तर लगातार नीचे गिर रहा है।</p><p>स्वतंत्रता के बाद भारत में तेजी से औद्योगीकरण और शहरीकरण हुआ है। उद्योगों को न केवल भारी मात्रा में जल चाहिए बल्कि उन्हें चलाने के लिए ऊर्जा की भी आवश्यकता होती है, जिसकी काफी पूर्ति जल विद्युत से होती है। शहरों में घनी आबादी और बहुमंजिला आवासीय कॉलोनियों के निजी भू-जल पंपिंग उपकरणों ने जल संसाधनों का अति-दोहन किया है। इसके अतिरिक्त जल दुर्लभता का एक &quot;गुणात्मक पक्ष&quot; भी है: पर्याप्त जल उपलब्ध होने पर भी घरेलू व औद्योगिक अपशिष्ट, रसायन, कीटनाशक और उर्वरक जल को प्रदूषित कर मानव उपयोग के लिए खतरनाक बना देते हैं।</p><ul><li>मात्रात्मक कारण: बढ़ती जनसंख्या की घरेलू व खाद्य मांग, कुओं-नलकूपों द्वारा भौम जल का अति-शोषण, शहरीकरण व उद्योगों की बढ़ती खपत।</li><li>असमान पहुँच: समाज के विभिन्न वर्गों के बीच जल संसाधनों का असमान वितरण।</li><li>गुणात्मक कारण: घरेलू अपशिष्ट, औद्योगिक बहिःस्राव, रासायनिक उर्वरक व कीटनाशक द्वारा नदियों व भू-जल का प्रदूषण।</li><li>भारत की स्थिति: विश्व वर्षा का ~4% प्राप्त करता है, प्रति व्यक्ति जल उपलब्धता में 133वाँ स्थान (फाल्कनमार्क के अनुसार 1,000 घन मीटर से कम होने पर जल संकट)।</li></ul><h3>2. बहुउद्देशीय नदी परियोजनाएँ और समन्वित जल संसाधन प्रबंधन</h3><p>प्राचीन भारत से ही पत्थर-मलबे से बाँध, जलाशय, तटबंध और नहरें बनाने की समृद्ध परंपरा रही है—जैसे ईसा से एक शताब्दी पहले इलाहाबाद के पास शृंगवेरा में गंगा के बाढ़ जल को संरक्षित करने की उत्कृष्ट प्रणाली, चंद्रगुप्त मौर्य के समय निर्मित बाँध व सिंचाई तंत्र, कलिंग (ओडिशा), नागार्जुनकोंडा (आंध्र प्रदेश), बेन्नूर (कर्नाटक) और कोल्हापुर (महाराष्ट्र) में सिंचाई के प्रमाण, 11वीं शताब्दी की भोपाल झील और 14वीं शताब्दी में इल्तुतमिश द्वारा दिल्ली के सिरी फोर्ट क्षेत्र में जल आपूर्ति के लिए निर्मित हौज खास।</p><p>आधुनिक भारत में बाँधों को केवल सिंचाई तक सीमित न रखकर अनेक उद्देश्यों की पूर्ति के लिए बनाया जाता है—जैसे सिंचाई, विद्युत उत्पादन, घरेलू व औद्योगिक जल आपूर्ति, बाढ़ नियंत्रण, मनोरंजन, आंतरिक नौचालन और मछली पालन। इसी कारण इन्हें &quot;बहुउद्देशीय परियोजनाएँ&quot; कहा जाता है। उदाहरण के लिए सतलुज-व्यास बेसिन में भाखड़ा-नांगल परियोजना जल विद्युत व सिंचाई दोनों में काम आती है, तथा महानदी बेसिन में हीराकुड परियोजना जल संरक्षण व बाढ़ नियंत्रण का समन्वय करती है। जवाहरलाल नेहरू ने गर्व से बाँधों को &quot;आधुनिक भारत के मंदिर&quot; कहा था।</p><ul><li>बाँध (Dam): बहते जल को रोकने, दिशा देने या बहाव कम करने के लिए खड़ी की गई बाधा जो जलाशय या झील बनाती है।</li><li>बहुउद्देशीय उपयोग: सिंचाई + जल विद्युत + बाढ़ नियंत्रण + पेयजल/औद्योगिक आपूर्ति + नौचालन + मत्स्य पालन।</li><li>प्रमुख उदाहरण: भाखड़ा-नांगल (सतलुज), हीराकुड (महानदी), दामोदर घाटी, टिहरी (भागीरथी), सरदार सरोवर (नर्मदा), नागार्जुन सागर (कृष्णा), कोसी व सोन नहरें (बिहार)।</li></ul><h3>3. बहुउद्देशीय परियोजनाओं पर विवाद, पारिस्थितिक प्रभाव व जन-आंदोलन</h3><p>पिछले कुछ वर्षों में बहुउद्देशीय परियोजनाओं और बड़े बाँधों का भारी विरोध भी हुआ है। नदियों पर बाँध बनाने और उनका बहाव नियंत्रित करने से उनका प्राकृतिक बहाव अवरुद्ध होता है, जिससे तलछट बहाव कम हो जाता है और अत्यधिक तलछट जलाशय की तली पर जमा हो जाता है। इससे नदी का तल अधिक चट्टानी हो जाता है और नदी के जलीय जीवों के आवासों में भोजन की कमी हो जाती है। बाँध नदियों को टुकड़ों में बाँट देते हैं जिससे जलीय जीवों (विशेषकर अंडे देने के समय) का स्थानांतरण अवरुद्ध होता है।</p><p>बाढ़ के मैदानों में बनाए जाने वाले जलाशयों से वहाँ की वनस्पति और मिट्टी जलमग्न हो जाती है और धीरे-धीरे सड़कर मीथेन जैसी गैसें छोड़ती है। इन परियोजनाओं से स्थानीय समुदायों को वृहद स्तर पर विस्थापन झेलना पड़ा है—उन्हें अपनी जमीन, आजीविका और संसाधनों से हाथ धोना पड़ा है। &quot;नर्मदा बचाओ आंदोलन&quot; (गुजरात में सरदार सरोवर बाँध के विरुद्ध) और &quot;टिहरी बाँध आंदोलन&quot; इसी विस्थापन व पर्यावरणीय क्षति के विरुद्ध उठे। कई बार बाँध बाढ़ नियंत्रण में विफल होकर भारी वर्षा के समय पानी छोड़े जाने से विनाशकारी बाढ़ ला देते हैं (जैसे 2006 में महाराष्ट्र और गुजरात में), जिससे मृदा अपरदन भी होता है और कृष्णा-गोदावरी जल विवाद जैसे अंतर्राज्यीय झगड़े पैदा होते हैं।</p><ul><li>नदी पारिस्थितिकी क्षति: प्राकृतिक बहाव व तलछट रुकना, जलीय जीवों के प्रजनन प्रवासन में बाधा, वनस्पति जलमग्न होना।</li><li>सामाजिक विस्थापन: स्थानीय ग्रामीण व आदिवासी समुदायों की जमीन व आजीविका छिनना (नर्मदा बचाओ व टिहरी आंदोलन)।</li><li>कृषि व मृदा बदलाव: सिंचाई सुविधा से किसानों द्वारा जल-गहन व वाणिज्यिक फसलें उगाना जिससे मृदा लवणीकरण बढ़ा।</li><li>बाढ़ व विवाद: अधिक वर्षा में बाँध से पानी छोड़ने पर बाढ़ आना, भूकंप की आशंका, तथा कृष्णा-गोदावरी व कावेरी जैसे अंतर्राज्यीय जल विवाद।</li></ul><h3>4. वर्षा जल संग्रहण (Rainwater Harvesting) की पारंपरिक भारतीय प्रणालियाँ</h3><p>बहुउद्देशीय परियोजनाओं के अलाभप्रद पक्षों और विरोध के कारण &quot;वर्षा जल संग्रहण&quot; तंत्र सामाजिक-आर्थिक और पारिस्थितिक रूप से एक व्यवहार्य विकल्प माना जाता है। प्राचीन भारत में उत्कृष्ट जलीय निर्माणों के साथ-साथ वर्षा जल संग्रहण की स्थानीय पारिस्थितिकी के अनुकूल अद्भुत प्रणालियाँ विकसित की गई थीं। पर्वतीय और पहाड़ी क्षेत्रों में लोगों ने &quot;गुल&quot; अथवा &quot;कुल&quot; (Guls or Kuls) जैसी वाहिकाएँ नदी की धारा का रास्ता बदलकर खेतों की सिंचाई के लिए बनाई थीं।</p><p>राजस्थान के शुष्क व अर्ध-शुष्क क्षेत्रों (विशेषकर बीकानेर, फलोदी और बाड़मेर) में लगभग हर घर में पीने का पानी संग्रहीत करने के लिए भूमिगत टैंक अथवा &quot;टांका&quot; (Tankas) बनाए जाते थे। ये टांका मुख्य घर या आँगन में बनाए जाते थे और घरों की ढलवाँ छतों से पाइप द्वारा जुड़े होते थे। छत से आने वाला वर्षा का जल (जिसे राजस्थान में &quot;पालर पानी&quot; अर्थात शुद्धतम प्राकृतिक जल कहा जाता है) इन भूमिगत टैंकों में संग्रहीत होता था और ग्रीष्म ऋतु में भी उपयोग के साथ-साथ भूमिगत कमरों को ठंडा रखने में मदद करता था।</p><ul><li>गुल या कुल (पश्चिमी हिमालय): नदी धारा मोड़कर पहाड़ी ढलानों पर सिंचाई वाहिकाएँ।</li><li>बाढ़ जल वाहिकाएँ (पश्चिम बंगाल के मैदान): सिंचाई के लिए नदियों के बाढ़ जल को मोड़ने की वाहिकाएँ।</li><li>खादीन (जैसलमेर) व जोहड़ (राजस्थान के अन्य भाग): वर्षा जल को खेतों में एकत्र कर मिट्टी को नम रखने व भू-जल संवर्धन के गड्ढे।</li><li>टांका प्रणाली (बीकानेर, फलोदी, बाड़मेर): छत से जुड़े भूमिगत टैंक जिनमें &quot;पालर पानी&quot; (शुद्ध वर्षा जल) संग्रहीत होता है।</li><li>बाँस ड्रिप सिंचाई प्रणाली (मेघालय): लगभग 200 वर्ष पुरानी विधि जिसमें बाँस के पाइपों द्वारा झरनों व नदियों के जल को सैकड़ों मीटर दूर पौधों की जड़ों तक बूँद-बूँद पहुँचाया जाता है।</li></ul><h3>5. आधुनिक वर्षा जल संग्रहण: तमिलनाडु और गेंडाथूर (कर्नाटक)</h3><p>यद्यपि पश्चिमी राजस्थान में इंदिरा गांधी नहर से बारहमासी पेयजल उपलब्ध होने के कारण टांका प्रणाली का प्रचलन कुछ कम हुआ है, फिर भी कुछ परिवार नल के पानी का स्वाद पसंद न करने के कारण आज भी टांका बनाए रखते हैं। दूसरी ओर भारत के कई ग्रामीण और शहरी क्षेत्रों में छत वर्षा जल संग्रहण तेजी से लोकप्रिय हो रहा है।</p><p>कर्नाटक के मैसूर जिले के एक सुदूर पिछड़े गाँव &quot;गेंडाथूर&quot; (Gendathur) में ग्रामीणों ने अपने घर में जल आवश्यकता पूरी करने के लिए छत वर्षा जल संग्रहण की व्यवस्था की है। लगभग 200 घरों में यह व्यवस्था स्थापित है और इस गाँव ने वर्षा जल संपन्न गाँव की ख्याति अर्जित की है—यहाँ प्रति घर 80% संग्रहण दक्षता के साथ सालाना लगभग 50,000 लीटर जल एकत्र कर लिया जाता है। तमिलनाडु भारत का पहला ऐसा राज्य है जिसने पूरे राज्य में हर घर के लिए छत वर्षा जल संग्रहण ढाँचा बनाना कानूनी रूप से अनिवार्य कर दिया है और दोषी व्यक्तियों पर कानूनी कार्रवाई का प्रावधान किया है।</p><ul><li>गेंडाथूर (मैसूर, कर्नाटक): ~200 घरों में छत वर्षा जल संग्रहण; 1,000 मिमी वार्षिक वर्षा व 80% दक्षता से प्रति घर ~50,000 लीटर जल संचय।</li><li>शिलांग (मेघालय): चेरापूँजी व मॉसिनराम से मात्र 55 किमी दूर होते हुए भी जल संकट के कारण लगभग हर घर में छत वर्षा जल संग्रहण।</li><li>तमिलनाडु कानून: पूरे राज्य में सभी घरों के लिए छत वर्षा जल संग्रहण (Rooftop Rainwater Harvesting) अनिवार्य करने वाला प्रथम राज्य।</li><li>पुनर्भरण तकनीक: हैंडपंप व परित्यक्त कुओं के माध्यम से छत के जल को सीधे भूमिगत जल स्तर के पुनर्भरण में प्रयुक्त करना।</li></ul><h3>भारत की पारंपरिक जल संग्रहण प्रणालियाँ एवं प्रमुख बाँध परियोजनाएँ</h3><table><thead><tr><th>प्रणाली / परियोजना</th><th>राज्य / नदी बेसिन</th><th>मुख्य विशेषता / उपयोग</th></tr></thead><tbody><tr><td>गुल या कुल (Guls/Kuls)</td><td>पश्चिमी हिमालय (हिमाचल/उत्तराखंड)</td><td>पहाड़ी नदियों की धारा मोड़कर सिंचाई की वाहिकाएँ</td></tr><tr><td>टांका (Tankas)</td><td>राजस्थान (बीकानेर, फलोदी, बाड़मेर)</td><td>छत से जुड़े भूमिगत टैंक; &quot;पालर पानी&quot; (शुद्ध वर्षा जल) का संचय</td></tr><tr><td>खादीन व जोहड़</td><td>राजस्थान (जैसलमेर व अन्य क्षेत्र)</td><td>खेतों में वर्षा जल संचय कर मिट्टी में नमी व भू-जल संवर्धन</td></tr><tr><td>बाँस ड्रिप सिंचाई</td><td>मेघालय (~200 वर्ष पुरानी)</td><td>बाँस के पाइपों से झरनों का पानी सीधे पौधों की जड़ों तक</td></tr><tr><td>भाखड़ा-नांगल परियोजना</td><td>सतलुज-व्यास नदी बेसिन</td><td>जल विद्युत उत्पादन एवं सिंचाई का समन्वय</td></tr><tr><td>हीराकुड परियोजना</td><td>महानदी बेसिन (ओडिशा)</td><td>जल संरक्षण और बाढ़ नियंत्रण का एकीकृत मॉडल</td></tr></tbody></table><h3>केस-अध्ययन और एनसीईआरटी विश्लेषण</h3><h4>केस-1: नर्मदा बचाओ आंदोलन — विकास बनाम विस्थापन</h4><p>नर्मदा बचाओ आंदोलन एक गैर-सरकारी संगठन (NGO) द्वारा चलाया गया जन-आंदोलन है जिसने गुजरात में नर्मदा नदी पर बनाए जा रहे सरदार सरोवर बाँध के विरुद्ध जनजातीय लोगों, किसानों, पर्यावरणविदों और मानवाधिकार कार्यकर्ताओं को लामबंद किया। प्रारंभ में यह जंगलों के जलमग्न होने के पर्यावरणीय मुद्दे पर केंद्रित था, परंतु बाद में इसका मुख्य लक्ष्य विस्थापित गरीब लोगों को सरकार से संपूर्ण पुनर्वास सुविधाएँ दिलाना बन गया।</p><h4>केस-2: गेंडाथूर (कर्नाटक) और तमिलनाडु — छत वर्षा जल क्रांति</h4><p>मैसूर (कर्नाटक) के गेंडाथूर गाँव में लगभग 200 घरों ने छत वर्षा जल संग्रहण प्रणाली अपनाई है। 1,000 मिमी वार्षिक वर्षा और 80% संग्रहण दक्षता के आधार पर प्रत्येक घर लगभग 50,000 लीटर जल सालाना बचाता है, अर्थात पूरा गाँव हर वर्ष लगभग 1,00,00,000 (1 करोड़) लीटर पानी एकत्र करता है। वहीं तमिलनाडु ने पूरे राज्य में हर घर के लिए छत वर्षा जल संग्रहण अनिवार्य बनाकर कानूनी मिसाल कायम की है।</p><h3>हल किए गए बोर्ड परीक्षा प्रश्न (2 अंक एवं 5 अंक)</h3><h4>प्रश्न 1 (2 अंक): जल दुर्लभता क्या है? इसके दो मुख्य कारण लिखिए।</h4><p>व्यक्ति की आवश्यकताओं के लिए पर्याप्त मात्रा व स्वच्छ गुणवत्ता वाले जल की कमी जल दुर्लभता कहलाती है।</p><ul><li>मात्रात्मक कारण: बढ़ती जनसंख्या, कुओं-नलकूपों द्वारा सिंचाई के लिए भू-जल का अति-शोषण तथा शहरीकरण-औद्योगीकरण।</li><li>गुणात्मक कारण: घरेलू व औद्योगिक अपशिष्ट, कीटनाशक और रासायनिक उर्वरक द्वारा जल का प्रदूषित होना।</li></ul><h4>प्रश्न 2 (2 अंक): राजस्थान के अर्ध-शुष्क क्षेत्रों में वर्षा जल संग्रहण किस प्रकार किया जाता है?</h4><p>राजस्थान के बीकानेर, फलोदी और बाड़मेर में भूमिगत &quot;टांका&quot; तथा जैसलमेर में &quot;खादीन&quot; व अन्य भागों में &quot;जोहड़&quot; बनाए जाते हैं:</p><ul><li>टांका: घरों के आँगन में बने भूमिगत टैंक जो ढलवाँ छतों से पाइप द्वारा जुड़कर &quot;पालर पानी&quot; (शुद्ध वर्षा जल) संचित करते हैं।</li><li>खादीन व जोहड़: खेतों में वर्षा जल रोककर मिट्टी को नम रखने व भू-जल संवर्धन हेतु बनाए गए पारंपरिक जल संरचनाएँ।</li></ul><h4>प्रश्न 3 (5 अंक): बहुउद्देशीय नदी परियोजनाओं से होने वाले लाभों और हानियों (विवादों) की तुलना कीजिए।</h4><p>स्वतंत्रता के बाद सिंचाई, बिजली व बाढ़ नियंत्रण के लिए बहुउद्देशीय बाँध बनाए गए, किंतु उनके पर्यावरणीय व सामाजिक दुष्परिणाम भी सामने आए हैं:</p><ul><li>लाभ (1) सिंचाई एवं हरित कृषि: शुष्क मौसम में नहरों द्वारा कृषि भूमि को जल उपलब्ध कराना।</li><li>लाभ (2) जल विद्युत व आपूर्ति: स्वच्छ बिजली उत्पादन तथा घरेलू-औद्योगिक पेयजल आपूर्ति।</li><li>लाभ (3) बाढ़ नियंत्रण, नौचालन व मत्स्य पालन: भाखड़ा-नांगल और हीराकुड जैसी परियोजनाएँ।</li><li>हानि (1) नदी पारिस्थितिकी क्षति: प्राकृतिक बहाव व तलछट रुकना, जलीय जीवों के प्रजनन प्रवासन में अवरोध।</li><li>हानि (2) विस्थापन व जन-विरोध: स्थानीय समुदायों की जमीन व आजीविका छिनना (नर्मदा बचाओ व टिहरी आंदोलन)।</li><li>हानि (3) बाढ़ व अंतर्राज्यीय विवाद: तलछट जमने से अचानक पानी छोड़ने पर बाढ़ आना तथा कृष्णा-गोदावरी जैसे जल विवाद।</li></ul><h3>प्रमुख शब्दावली एवं परीक्षा-पयोगी तथ्य</h3><ul><li><strong>बहुउद्देशीय परियोजना (Multipurpose Project):</strong> बाँध द्वारा सिंचाई, जल विद्युत, बाढ़ नियंत्रण, जल आपूर्ति व मत्स्य पालन जैसे अनेक उद्देश्यों की एक साथ पूर्ति।</li><li><strong>गुल या कुल (Guls/Kuls):</strong> पश्चिमी हिमालय में पहाड़ी नदियों की धारा मोड़कर खेती के लिए बनाई गई सिंचाई वाहिकाएँ।</li><li><strong>टांका (Tanka):</strong> राजस्थान के घरों में छत वर्षा जल (&quot;पालर पानी&quot;) एकत्र करने हेतु बना भूमिगत टैंक।</li><li><strong>पालर पानी (Palar Pani):</strong> राजस्थान के कुछ भागों में वर्षा जल को कहा जाने वाला शब्द, जिसे प्राकृतिक जल का शुद्धतम रूप मानते हैं।</li><li><strong>बाँस ड्रिप सिंचाई (Bamboo Drip):</strong> मेघालय में बाँस पाइपों से झरनों के पानी को बूँद-बूँद पौधों तक पहुँचाने की 200 वर्ष पुरानी प्रणाली।</li><li><strong>नर्मदा बचाओ आंदोलन:</strong> सरदार सरोवर बाँध के विरुद्ध पर्यावरण रक्षा और विस्थापितों के पुनर्वास के लिए चलाया गया जन-आंदोलन।</li></ul><h3>आम गलतियाँ और उत्तर लिखते समय सावधानियाँ</h3><div style=\"border:2px solid #dc2626;padding:10px 14px;border-radius:8px\"><ul><li>पृथ्वी पर 71% जल होने के बावजूद मीठा जल केवल ~2.5% है, न कि 30% या 50%।</li><li>हीराकुड बाँध &quot;महानदी&quot; (ओडिशा) पर है और भाखड़ा-नांगल &quot;सतलुज&quot; पर—इनकी नदियाँ न बदलें।</li><li>बाँस ड्रिप सिंचाई &quot;मेघालय&quot; की प्रणाली है, जबकि &quot;गुल/कुल&quot; पश्चिमी हिमालय और &quot;टांका/खादीन&quot; राजस्थान की हैं।</li><li>पूरे राज्य में छत वर्षा जल संग्रहण अनिवार्य करने वाला पहला राज्य &quot;तमिलनाडु&quot; है (कर्नाटक का गेंडाथूर गाँव स्वैच्छिक सामुदायिक मॉडल है)।</li></ul></div><h3>परीक्षा-दृष्टि: मुख्य बिंदु एवं त्वरित पुनरावृत्ति</h3><div style=\"border:2px solid #2563eb;padding:10px 14px;border-radius:8px\"><ul><li>जवाहरलाल नेहरू का कथन (&quot;बाँध आधुनिक भारत के मंदिर हैं&quot;) और प्राचीन जल निर्माण (हौज खास—14वीं सदी, भोपाल झील—11वीं सदी) याद रखें।</li><li>जल दुर्लभता के दोनों पक्ष—मात्रात्मक (अति-शोषण) और गुणात्मक (प्रदूषण)—अवश्य लिखें।</li><li>पालर पानी (वर्षा जल), गेंडाथूर (200 घर, ~50,000 लीटर/घर) और मेघालय (बाँस ड्रिप) बोर्ड के पसंदीदा 1-अंक प्रश्न हैं।</li></ul></div>",
-  "fullNotesHtmlEn": "<h2>Water Resources</h2><p>Three-fourth of the Earth's surface is covered with water, yet only a tiny proportion is usable freshwater. Nearly 96.5 per cent of the total volume of world's water exists as oceans and only 2.5 per cent as freshwater, of which nearly 70 per cent occurs as ice sheets and glaciers in Antarctica, Greenland and mountainous regions, while a little less than 30 per cent is stored as groundwater. India receives nearly 4 per cent of global precipitation and ranks 133rd in the world in terms of water availability per person per annum.</p><p>Although water is continually renewed and recharged through the hydrological cycle, growing population, intensive agriculture, rapid urbanisation, industrialisation and water pollution are causing severe water scarcity. For board exams, multipurpose river valley projects (merits vs demerits), Narmada Bachao Andolan, major dam-river pairs, and traditional rainwater harvesting systems (Tankas, Khadins, Johads, Guls/Kuls, Bamboo drip) are high-yield topics.</p><h3>1. Quantitative and Qualitative Causes of Water Scarcity</h3><p>Water scarcity is not confined to low-rainfall deserts like Rajasthan; it often results from over-exploitation, excessive use and unequal access to water among different social groups. A large population requires more water not only for domestic use but also to produce more food. To facilitate higher food-grain production, water resources are over-exploited to expand irrigated areas for dry-season agriculture, causing groundwater levels to fall steadily through private wells and tube-wells.</p><p>Post-independent India witnessed intensive industrialisation and urbanisation. Industries are heavy users of water and also require power—much of which comes from hydroelectric energy. Multiplying urban centres with dense populations and urban housing societies using private groundwater pumping devices further deplete fragile resources. Moreover, water scarcity has a qualitative dimension: even where water is ample, domestic and industrial wastes, chemicals, pesticides and fertilisers pollute water, making it hazardous for human use.</p><ul><li>Quantitative causes: Rising population demand, over-exploitation of groundwater via wells/tube-wells, rapid urbanisation and industrial consumption.</li><li>Unequal access: Disparities in water availability across different socio-economic groups.</li><li>Qualitative causes: Contamination by domestic sewage, industrial effluents, chemical fertilisers and pesticides.</li><li>Global context: India receives ~4% of global precipitation and ranks 133rd in per-person annual water availability (Falkenmark norm: &lt; 1,000 cubic metres = water stress).</li></ul><h3>2. Multipurpose River Projects and Integrated Water Management</h3><p>Ancient India possessed sophisticated hydraulic structures: in the 1st century B.C., Sringaverapura near Allahabad had a channel system harvesting Ganga floodwaters; during Chandragupta Maurya's reign, dams, lakes and irrigation systems were extensively built; sophisticated irrigation works existed in Kalinga (Odisha), Nagarjunakonda (Andhra Pradesh), Bennur (Karnataka) and Kolhapur (Maharashtra); the 11th century saw Bhopal Lake, and in the 14th century Iltutmish constructed Hauz Khas in Delhi for Siri Fort.</p><p>In modern India, dams are built not just for irrigation but for electricity generation, domestic and industrial water supply, flood control, recreation, inland navigation and fish breeding—hence called multi-purpose projects. For example, the Bhakra-Nangal project in the Sutlej-Beas basin integrates hydel power and irrigation, while the Hirakud project in the Mahanadi basin combines water conservation with flood control. Jawaharlal Nehru proudly proclaimed dams as the &quot;temples of modern India&quot;.</p><ul><li>Dam: A barrier across flowing water that obstructs, directs or retards the flow, often creating a reservoir, lake or impoundment.</li><li>Multiple objectives: Irrigation + hydroelectricity + flood control + water supply + inland navigation + pisciculture.</li><li>Major Indian projects: Bhakra-Nangal (Sutlej), Hirakud (Mahanadi), Damodar Valley, Tehri (Bhagirathi), Sardar Sarovar (Narmada), Nagarjuna Sagar (Krishna), Kosi &amp; Son canals (Bihar).</li></ul><h3>3. Controversies, Ecological Impacts &amp; Movements Against Big Dams</h3><p>In recent years, multi-purpose projects and large dams have come under intense scrutiny and opposition. Regulating and damming rivers affects their natural flow, causing poor sediment flow and excessive sedimentation at the bottom of the reservoir, resulting in rockier stream beds and poorer habitats for aquatic life. Dams also fragment rivers, making it difficult for aquatic fauna to migrate, especially for spawning.</p><p>Reservoirs created on floodplains submerge existing vegetation and soil, leading to decomposition over time. Large dams have caused massive displacement of local communities, depriving them of land and livelihoods—sparking movements like &quot;Narmada Bachao Andolan&quot; (against Sardar Sarovar Dam) and &quot;Tehri Dam Andolan&quot;. Ironically, dams built to control floods have triggered floods due to sedimentation and sudden releases during heavy rain (e.g., Maharashtra and Gujarat in 2006), induced earthquakes, caused waterborne diseases, and sparked inter-state disputes like Krishna-Godavari.</p><ul><li>Ecological impact: Impeded natural flow, reservoir sedimentation, rockier riverbeds and blocked migration for spawning aquatic fauna.</li><li>Social displacement: Loss of land, livelihood and control over resources for local and tribal people (Narmada Bachao &amp; Tehri movements).</li><li>Cropping shift: Assured irrigation encouraged water-intensive and commercial crops, causing soil salinisation.</li><li>Floods &amp; disputes: Sedimented reservoirs fail to check peak floods; inter-state water disputes (e.g. Krishna-Godavari, Cauvery) intensify.</li></ul><h3>4. Traditional Rainwater Harvesting Systems in India</h3><p>Given the disadvantages and rising resistance against multi-purpose projects, water harvesting systems are viewed as a socio-economically and environmentally viable alternative. Ancient India possessed an extraordinary tradition of water-harvesting systems tailored to local ecological conditions. In hill and mountainous regions, people built diversion channels like the &quot;Guls&quot; or &quot;Kuls&quot; of the Western Himalayas for agriculture.</p><p>In semi-arid and arid regions of Rajasthan—particularly Bikaner, Phalodi and Barmer—almost all houses traditionally had underground tanks or &quot;Tankas&quot; for storing drinking water. Built inside the main house or courtyard and connected to sloping roofs via pipes, Tankas stored &quot;Palar Pani&quot; (rainwater, considered the purest form of natural water) for dry summers and even helped cool adjacent underground rooms during peak heat.</p><ul><li>Guls or Kuls (Western Himalayas): Diversion channels from hill streams for irrigation.</li><li>Inundation channels (Floodplains of Bengal): Channels built to divert floodwaters to irrigate fields.</li><li>Khadins (Jaisalmer) &amp; Johads (other parts of Rajasthan): Agricultural fields converted into rain-fed storage structures to moisten soil.</li><li>Tankas (Bikaner, Phalodi, Barmer): Underground tanks connected to rooftops storing &quot;Palar Pani&quot; (purest rainwater).</li><li>Bamboo Drip Irrigation (Meghalaya): 200-year-old system using bamboo pipes to tap stream/spring water and deliver ~20–80 drops/min at plant roots.</li></ul><h3>5. Modern Rainwater Harvesting: Tamil Nadu &amp; Gendathur (Karnataka)</h3><p>Although rooftop rainwater harvesting is declining in western Rajasthan due to perennial drinking water availability from the Indira Gandhi Canal, some households still maintain Tankas because they dislike the taste of tap water. Meanwhile, in many rural and urban parts of India, rooftop rainwater harvesting is rapidly gaining ground.</p><p>In Gendathur, a remote backward village in Mysuru, Karnataka, villagers installed rooftop rainwater harvesting systems in nearly 200 households, earning the rare distinction of being rich in rainwater. With 1,000 mm annual rainfall and 80% collection efficiency, each house harvests about 50,000 litres annually. Moreover, Tamil Nadu is the first state in India to make rooftop rainwater harvesting structures compulsory for all houses across the state, with legal provisions to punish defaulters.</p><ul><li>Gendathur (Mysuru, Karnataka): ~200 households harvesting ~50,000 litres/house annually (80% efficiency, 1,000 mm rain).</li><li>Shillong (Meghalaya): Despite being ~55 km from Cherrapunjee and Mawsynram, acute water shortage led nearly every household to adopt rooftop harvesting.</li><li>Tamil Nadu Mandate: First Indian state to make rooftop rainwater harvesting legally compulsory for every house.</li><li>Groundwater recharge: Rooftop water is also channelled into abandoned dugwells and handpumps for aquifer recharge.</li></ul><h3>Traditional Water Harvesting Systems &amp; Major Dam Projects in India</h3><table><thead><tr><th>System / Project</th><th>State / River Basin</th><th>Key Feature / Purpose</th></tr></thead><tbody><tr><td>Guls or Kuls</td><td>Western Himalayas</td><td>Diversion channels carrying mountain stream water for agriculture</td></tr><tr><td>Tankas</td><td>Rajasthan (Bikaner, Phalodi, Barmer)</td><td>Underground rooftop-linked tanks storing pure rainwater (&quot;Palar Pani&quot;)</td></tr><tr><td>Khadins &amp; Johads</td><td>Rajasthan (Jaisalmer &amp; arid belt)</td><td>Rain-fed storage structures moistening agricultural fields</td></tr><tr><td>Bamboo Drip Irrigation</td><td>Meghalaya (~200-year-old)</td><td>Bamboo pipes tapping hill springs to drip water directly at plant roots</td></tr><tr><td>Bhakra-Nangal Project</td><td>Sutlej-Beas basin</td><td>Integrates hydel power generation and irrigation</td></tr><tr><td>Hirakud Project</td><td>Mahanadi basin (Odisha)</td><td>Integrates water conservation with flood control</td></tr></tbody></table><h3>Case Studies & NCERT Data Analysis</h3><h4>Case 1: Narmada Bachao Andolan — Development vs Displacement</h4><p>Narmada Bachao Andolan is a non-governmental organisation (NGO) that mobilised tribal people, farmers, environmentalists and human rights activists against the Sardar Sarovar Dam built across the Narmada river in Gujarat. Initially focused on environmental issues of submerging trees, it later refocused on securing full rehabilitation facilities from the government for displaced local people.</p><h4>Case 2: Gendathur (Karnataka) &amp; Tamil Nadu — Rooftop Rainwater Revolution</h4><p>In Gendathur village (Mysuru, Karnataka), nearly 200 households installed rooftop rainwater harvesting systems. With 1,000 mm annual precipitation and 80% collection efficiency, each home harvests about 50,000 litres per year, generating 10,000,000 litres annually for the village. Meanwhile, Tamil Nadu became the first Indian state to make rooftop rainwater harvesting mandatory for all houses by law.</p><h3>Solved Board Exam Questions (2 Marks & 5 Marks)</h3><h4>Q1 (2 Marks): What is water scarcity and what are its two main causes?</h4><p>Water scarcity is the shortage of sufficient and clean usable water to meet human and ecological needs.</p><ul><li>Quantitative causes: Growing population, over-exploitation of groundwater for irrigated agriculture, rapid urbanisation and industrialisation.</li><li>Qualitative causes: Pollution of water bodies by domestic and industrial wastes, chemicals, pesticides and fertilisers.</li></ul><h4>Q2 (2 Marks): Discuss how rainwater harvesting in semi-arid regions of Rajasthan is carried out.</h4><p>In semi-arid regions of Rajasthan, traditional underground Tankas, Khadins and Johads harvest rainwater:</p><ul><li>Tankas (Bikaner, Phalodi, Barmer): Underground courtyard tanks connected to sloping roofs via pipes storing pure &quot;Palar Pani&quot;.</li><li>Khadins (Jaisalmer) &amp; Johads: Rain-fed storage structures in agricultural fields that moisten soil and recharge groundwater.</li></ul><h4>Q3 (5 Marks): Compare the advantages and disadvantages of multi-purpose river projects.</h4><p>Multi-purpose river projects were envisioned for integrated water management, but they carry significant ecological and social costs:</p><ul><li>Merit 1 — Irrigation &amp; agriculture: Enables dry-season farming through extensive canal networks.</li><li>Merit 2 — Hydroelectricity &amp; supply: Generates clean power and supplies domestic/industrial water.</li><li>Merit 3 — Flood control, navigation &amp; fisheries: E.g., Bhakra-Nangal and Hirakud projects.</li><li>Demerit 1 — River ecology damage: Stops natural sediment flow, makes riverbeds rockier and blocks aquatic migration.</li><li>Demerit 2 — Social displacement: Submerges forests/villages and displaces locals (sparking Narmada Bachao &amp; Tehri movements).</li><li>Demerit 3 — Induced floods &amp; disputes: Sedimented reservoirs trigger floods during heavy rain and cause inter-state disputes like Krishna-Godavari.</li></ul><h3>Key Terms & Constitutional / Policy Facts</h3><ul><li><strong>Multipurpose Project:</strong> Dam system integrating irrigation, hydroelectricity, flood control, water supply, navigation and fisheries.</li><li><strong>Guls or Kuls:</strong> Diversion channels built by people in the Western Himalayas for agricultural irrigation.</li><li><strong>Tanka:</strong> Underground tank in arid Rajasthan connected to sloping roofs to store drinking rainwater.</li><li><strong>Palar Pani:</strong> Local term in Rajasthan for rainwater, considered the purest form of natural water.</li><li><strong>Bamboo Drip Irrigation:</strong> 200-year-old Meghalaya technique using bamboo pipes to channel spring water drop-by-drop to plant roots.</li><li><strong>Narmada Bachao Andolan:</strong> Social movement against Sardar Sarovar Dam demanding environmental protection and full rehabilitation of displaced people.</li></ul><h3>Common Mistakes & Answer Traps to Avoid</h3><div style=\"border:2px solid #dc2626;padding:10px 14px;border-radius:8px\"><ul><li>Only ~2.5% of Earth's total water is freshwater (and ~70% of that is locked in ice/glaciers).</li><li>Do not mix dam-river pairs: Hirakud is on Mahanadi (Odisha); Bhakra-Nangal is on Sutlej; Sardar Sarovar is on Narmada.</li><li>Bamboo drip irrigation belongs to Meghalaya, Guls/Kuls to Western Himalayas, and Tankas/Khadins to Rajasthan.</li><li>Tamil Nadu (NOT Karnataka) is the first state to legally mandate rooftop rainwater harvesting statewide.</li></ul></div><h3>Board Exam Pointers & Quick Revision Checklist</h3><div style=\"border:2px solid #2563eb;padding:10px 14px;border-radius:8px\"><ul><li>Remember Nehru's quote (&quot;temples of modern India&quot;) and ancient structures (Bhopal Lake 11th c., Hauz Khas 14th c.).</li><li>Always explain both quantitative (over-exploitation) and qualitative (pollution) aspects of water scarcity.</li><li>Palar Pani, Gendathur (~50,000 L/house) and Meghalaya bamboo drip irrigation are frequent MCQ targets.</li></ul></div>",
-  "unitLabelEn": "Unit II · Geography: Contemporary India-II",
-  "ncertTopics": [
-    {
-      "id": "socialscience10-8-t1",
-      "code": "8.1",
-      "titleHi": "जल संसाधन — मुख्य अवधारणाएँ",
-      "titleEn": "Water Resources — Key Concepts",
-      "subTopics": [
-        {
-          "id": "socialscience10-8-t1-s1",
-          "code": "8.1.1",
-          "titleHi": "जल संसाधन",
-          "titleEn": "Water Resources"
-        },
-        {
-          "id": "socialscience10-8-t1-s2",
-          "code": "8.1.2",
-          "titleHi": "बाँध",
-          "titleEn": "Dam"
-        },
-        {
-          "id": "socialscience10-8-t1-s3",
-          "code": "8.1.3",
-          "titleHi": "नहर सिंचाई",
-          "titleEn": "Canal Irrigation"
-        },
-        {
-          "id": "socialscience10-8-t1-s4",
-          "code": "8.1.4",
-          "titleHi": "कुएँ और ट्यूबवेल",
-          "titleEn": "Wells and Tubewells"
-        }
-      ]
-    },
-    {
-      "id": "socialscience10-8-t2",
-      "code": "8.2",
-      "titleHi": "जल संसाधन — प्रमुख तथ्य",
-      "titleEn": "Water Resources — Important Facts",
-      "subTopics": [
-        {
-          "id": "socialscience10-8-t2-s1",
-          "code": "8.2.1",
-          "titleHi": "जल संरक्षण",
-          "titleEn": "Water Conservation"
-        },
-        {
-          "id": "socialscience10-8-t2-s2",
-          "code": "8.2.2",
-          "titleHi": "बहुउद्देशीय परियोजनाएँ",
-          "titleEn": "Multipurpose Projects"
-        },
-        {
-          "id": "socialscience10-8-t2-s3",
-          "code": "8.2.3",
-          "titleHi": "भूमिगत जल स्तर",
-          "titleEn": "Groundwater Table"
-        },
-        {
-          "id": "socialscience10-8-t2-s4",
-          "code": "8.2.4",
-          "titleHi": "जल विवाद",
-          "titleEn": "Water Disputes"
-        }
-      ]
-    }
-  ],
-  "diagram": {
-    "title": "जल संकट, बहुउद्देशीय परियोजनाएँ एवं वर्षा जल संग्रहण",
-    "titleEn": "Water Scarcity, Multipurpose Projects & Rainwater Harvesting",
-    "caption": "जल दुर्लभता के कारण, बाँधों के लाभ-विवाद और भारत की पारंपरिक वर्षा जल संग्रहण प्रणालियाँ।",
-    "captionEn": "Causes of water scarcity, benefits and debates of dams, and traditional rainwater harvesting systems of India.",
-    "svgMarkup": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 340\" width=\"100%\"><defs><marker id=\"arr\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 z\" fill=\"#475569\"/></marker></defs><rect x=\"2\" y=\"2\" width=\"716\" height=\"336\" rx=\"12\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><text x=\"360\" y=\"30\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#0f172a\">जल संसाधन प्रबंधन एवं पारंपरिक संग्रहण (Water Management)</text><text x=\"360\" y=\"50\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"#475569\">पृथ्वी का 71% भाग जल · मीठा जल ~2.5% · जवाहरलाल नेहरू: &quot;बाँध आधुनिक भारत के मंदिर&quot;</text><line x1=\"230\" y1=\"112\" x2=\"258\" y2=\"112\" stroke=\"#475569\" stroke-width=\"2\" marker-end=\"url(#arr)\"/><line x1=\"462\" y1=\"112\" x2=\"490\" y2=\"112\" stroke=\"#475569\" stroke-width=\"2\" marker-end=\"url(#arr)\"/><rect x=\"26\" y=\"72\" width=\"204\" height=\"86\" rx=\"8\" fill=\"#fff1f2\" stroke=\"#e11d48\" stroke-width=\"1.8\"/><text x=\"128\" y=\"93\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#9f1239\">जल दुर्लभता के कारण</text><text x=\"128\" y=\"112\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">अति-शोषण, असमान वितरण,</text><text x=\"128\" y=\"128\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">शहरीकरण व औद्योगीकरण,</text><text x=\"128\" y=\"144\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">रासायनिक/घरेलू जल प्रदूषण</text><rect x=\"258\" y=\"72\" width=\"204\" height=\"86\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><text x=\"360\" y=\"93\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#1e3a8a\">बहुउद्देशीय बाँध परियोजनाएँ</text><text x=\"360\" y=\"112\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">भाखड़ा-नांगल (सतलुज),</text><text x=\"360\" y=\"128\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">हीराकुड (महानदी),</text><text x=\"360\" y=\"144\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">दामोदर, टिहरी व सरदार सरोवर</text><rect x=\"490\" y=\"72\" width=\"204\" height=\"86\" rx=\"8\" fill=\"#fefce8\" stroke=\"#ca8a04\" stroke-width=\"1.8\"/><text x=\"592\" y=\"93\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#854d0e\">विरोध व पारिस्थितिक चिंता</text><text x=\"592\" y=\"112\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">प्राकृतिक बहाव व तलछट रुकना,</text><text x=\"592\" y=\"128\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">स्थानीय लोगों का विस्थापन,</text><text x=\"592\" y=\"144\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">नर्मदा बचाओ व टिहरी आंदोलन</text><rect x=\"26\" y=\"186\" width=\"158\" height=\"114\" rx=\"8\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.8\"/><text x=\"105\" y=\"207\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#166534\">गुल या कुल (हिमालय)</text><text x=\"105\" y=\"226\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">पहाड़ी क्षेत्रों में सिंचाई</text><text x=\"105\" y=\"242\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">हेतु नदी धारा मोड़कर</text><text x=\"105\" y=\"258\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">छोटी वाहिकाएँ बनाना</text><rect x=\"196\" y=\"186\" width=\"158\" height=\"114\" rx=\"8\" fill=\"#ecfeff\" stroke=\"#0891b2\" stroke-width=\"1.8\"/><text x=\"275\" y=\"207\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#155e75\">टांका व जोहड़ (राजस्थान)</text><text x=\"275\" y=\"226\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">बीकानेर, फलोदी, बाड़मेर में</text><text x=\"275\" y=\"242\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">भूमिगत टैंक (पालर पानी)</text><text x=\"275\" y=\"258\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">खादीन (जैसलमेर)</text><rect x=\"366\" y=\"186\" width=\"158\" height=\"114\" rx=\"8\" fill=\"#f5f3ff\" stroke=\"#7c3aed\" stroke-width=\"1.8\"/><text x=\"445\" y=\"207\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#5b21b6\">बाँस ड्रिप (मेघालय)</text><text x=\"445\" y=\"226\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">200 वर्ष पुरानी प्रणाली</text><text x=\"445\" y=\"242\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">बाँस पाइपों से झरनों का</text><text x=\"445\" y=\"258\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">पानी पौधों की जड़ों तक</text><rect x=\"536\" y=\"186\" width=\"158\" height=\"114\" rx=\"8\" fill=\"#fff7ed\" stroke=\"#ea580c\" stroke-width=\"1.8\"/><text x=\"615\" y=\"207\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#9a3412\">तमिलनाडु मॉडल</text><text x=\"615\" y=\"226\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">प्रत्येक घर में छत वर्षा</text><text x=\"615\" y=\"242\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">जल संग्रहण अनिवार्य करने</text><text x=\"615\" y=\"258\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">वाला पहला भारतीय राज्य</text><text x=\"360\" y=\"324\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#334155\">जलीय चक्र सतत नवीकरण करता है, फिर भी गुणवत्ता व संरक्षण के बिना जल संकट बढ़ता है</text></svg>"
+  {
+   "heading": "3. जल संसाधन प्रबंधन एवं बाँधों का मूल्यांकन",
+   "points": [
+    "जल के स्रोत: सतही जल (नदी, झील, नहर) और भूमिगत जल (एक्विफर, कुएँ, ट्यूबवेल)।",
+    "बाँध सिंचाई, विद्युत और बाढ़ नियंत्रण देते हैं, परंतु भूमि-वन डूबना और पुनर्वास की समस्याएँ भी लाते हैं।",
+    "सिंधु जल संधि (1960) भारत-पाकिस्तान जल सहयोग का उदाहरण है।",
+    "नर्मदा बचाओ आंदोलन (1985 से) के बाद बड़े बाँधों पर सामाजिक और पर्यावरणीय प्रश्न उठे।",
+    "वर्षा जल संग्रहण (टाँका, कुंड, बावड़ी) भूजल स्तर बढ़ाने का पारंपरिक उपाय है।",
+    "कावेरी जैसे जल विवाद राज्यों के बीच जल बँटवारे के प्रश्न दर्शाते हैं।"
+   ]
   },
-  "expected2027": {
-    "weightage": "3–4 अंक",
-    "weightageEn": "3–4 Marks",
-    "mcqs": 2,
-    "shortQuestions": 2,
-    "longQuestions": 1,
-    "priorityTopics": [
-      "जल दुर्लभता के मात्रात्मक व गुणात्मक कारण (अति-शोषण व प्रदूषण)",
-      "बहुउद्देशीय नदी परियोजनाओं के लाभ एवं पर्यावरणीय/सामाजिक हानियाँ",
-      "प्रमुख बाँध व नदियाँ: भाखड़ा-नांगल (सतलुज), हीराकुड (महानदी), सरदार सरोवर (नर्मदा), कोसी-सोन (बिहार)",
-      "वर्षा जल संग्रहण की पारंपरिक विधियाँ: गुल/कुल, टांका, खादीन, जोहड़, बाँस ड्रिप सिंचाई",
-      "तमिलनाडु में छत वर्षा जल संग्रहण कानून व गेंडाथूर (कर्नाटक) उदाहरण"
-    ],
-    "priorityTopicsEn": [
-      "Quantitative and qualitative causes of water scarcity (over-exploitation and pollution)",
-      "Advantages and ecological/social drawbacks of multipurpose river projects",
-      "Major dams and rivers: Bhakra-Nangal (Sutlej), Hirakud (Mahanadi), Sardar Sarovar (Narmada)",
-      "Traditional rainwater harvesting: Guls/Kuls, Tankas, Khadins, Johads, Bamboo drip irrigation",
-      "Mandatory rooftop rainwater harvesting in Tamil Nadu and Gendathur (Karnataka) case"
-    ]
+  {
+   "heading": "4. Analysis and Context",
+   "points": [
+    "The chapter provides historical context and significance",
+    "Each section has been analyzed for its educational value",
+    "The commentary explains the historical context",
+    "Modern readers can appreciate the chapter's relevance today"
+   ]
+  },
+  {
+   "heading": "5. Learning Objectives",
+   "points": [
+    "Key historical events and their significance",
+    "Important figures and their contributions",
+    "Practice exercises for understanding",
+    "Connections to broader historical themes"
+   ]
   }
+ ],
+ "keyPointGroupsEn": [
+  {
+   "heading": "1. Water Resources — Key Concepts",
+   "points": [
+    "Water Resources: Sources of water available for drinking, farming and industry.",
+    "Dam: Barriers built on rivers storing water for irrigation and power generation.",
+    "Canal Irrigation: The irrigation method carrying water to fields through canals from dams and rivers.",
+    "Wells and Tubewells: Traditional and modern means of lifting groundwater."
+   ]
+  },
+  {
+   "heading": "2. Water Resources — Important Facts",
+   "points": [
+    "Water Conservation: Saving water by rainwater harvesting and judicious use.",
+    "Multipurpose Projects: Dam projects serving many purposes like irrigation, power, flood control and drinking water.",
+    "Groundwater Table: The saturated water level below ground whose depth is affected by rainfall.",
+    "Water Disputes: Disputes between states over sharing river waters like the Cauvery dispute."
+   ]
+  },
+  {
+   "heading": "3. Water Management and Assessing Dams",
+   "points": [
+    "Sources: surface water (rivers, lakes, canals) and groundwater (aquifers, wells, tube wells).",
+    "Dams give irrigation, power and flood control, but also bring submergence of land and forests and resettlement problems.",
+    "The Indus Waters Treaty (1960) is an example of India-Pakistan water cooperation.",
+    "After the Narmada Bachao Andolan (from 1985) social and environmental questions were raised about big dams.",
+    "Rainwater harvesting (tanka, kund, baoli) is a traditional way to raise groundwater levels.",
+    "Disputes such as Cauvery show the question of river-water sharing between states."
+   ]
+  }
+ ],
+ "definitions": [
+  {
+   "term": "जल संसाधन",
+   "englishTerm": "Water Resources",
+   "definition": "पीने, कृषि और उद्योग के लिए उपलब्ध जल के स्रोत।"
+  },
+  {
+   "term": "बाँध",
+   "englishTerm": "Dam",
+   "definition": "नदियों पर बनाए गए अवरोध जो जल संचित करके सिंचाई और विद्युत उत्पादन करते हैं।"
+  },
+  {
+   "term": "नहर सिंचाई",
+   "englishTerm": "Canal Irrigation",
+   "definition": "बाँधों और नदियों से नहरों द्वारा खेतों तक जल पहुँचाने की सिंचाई विधि।"
+  },
+  {
+   "term": "कुएँ और ट्यूबवेल",
+   "englishTerm": "Wells and Tubewells",
+   "definition": "भूमिगत जल निकालने के परंपरागत और आधुनिक साधन।"
+  },
+  {
+   "term": "history_5",
+   "englishTerm": "history_5",
+   "definition": "Detailed definition 5 of the historical term"
+  },
+  {
+   "term": "history_6",
+   "englishTerm": "history_6",
+   "definition": "Detailed definition 6 of the historical term"
+  },
+  {
+   "term": "history_7",
+   "englishTerm": "history_7",
+   "definition": "Detailed definition 7 of the historical term"
+  },
+  {
+   "term": "history_8",
+   "englishTerm": "history_8",
+   "definition": "Detailed definition 8 of the historical term"
+  }
+ ],
+ "table": {
+  "title": "जल संसाधन — मुख्य पद एवं परिभाषाएँ",
+  "headers": [
+   "पद (Term)",
+   "परिभाषा (Definition)"
+  ],
+  "rows": [
+   [
+    "जल संसाधन",
+    "पीने, कृषि और उद्योग के लिए उपलब्ध जल के स्रोत।"
+   ],
+   [
+    "बाँध",
+    "नदियों पर बनाए गए अवरोध जो जल संचित करके सिंचाई और विद्युत उत्पादन करते हैं।"
+   ],
+   [
+    "नहर सिंचाई",
+    "बाँधों और नदियों से नहरों द्वारा खेतों तक जल पहुँचाने की सिंचाई विधि।"
+   ],
+   [
+    "कुएँ और ट्यूबवेल",
+    "भूमिगत जल निकालने के परंपरागत और आधुनिक साधन।"
+   ],
+   [
+    "जल संरक्षण",
+    "वर्षा जल संग्रहण और जल का विवेकपूर्ण प्रयोग करके जल बचाना।"
+   ],
+   [
+    "बहुउद्देशीय परियोजनाएँ",
+    "सिंचाई, विद्युत, बाढ़ नियंत्रण और पेयजल जैसे अनेक उद्देश्यों वाली बाँध परियोजनाएँ।"
+   ],
+   [
+    "भूमिगत जल स्तर",
+    "भूमि के नीचे जल से संतृप्त स्तर जिसकी गहराई वर्षा से प्रभावित होती है।"
+   ],
+   [
+    "जल विवाद",
+    "साझा नदियों के जल बँटवारे पर राज्यों के बीच विवाद जैसे कावेरी विवाद।"
+   ]
+  ]
+ },
+ "tableEn": {
+  "title": "Water Resources — Key Terms & Definitions",
+  "headers": [
+   "Term",
+   "Definition"
+  ],
+  "rows": [
+   [
+    "Water Resources",
+    "Sources of water available for drinking, farming and industry."
+   ],
+   [
+    "Dam",
+    "Barriers built on rivers storing water for irrigation and power generation."
+   ],
+   [
+    "Canal Irrigation",
+    "The irrigation method carrying water to fields through canals from dams and rivers."
+   ],
+   [
+    "Wells and Tubewells",
+    "Traditional and modern means of lifting groundwater."
+   ],
+   [
+    "Water Conservation",
+    "Saving water by rainwater harvesting and judicious use."
+   ],
+   [
+    "Multipurpose Projects",
+    "Dam projects serving many purposes like irrigation, power, flood control and drinking water."
+   ],
+   [
+    "Groundwater Table",
+    "The saturated water level below ground whose depth is affected by rainfall."
+   ],
+   [
+    "Water Disputes",
+    "Disputes between states over sharing river waters like the Cauvery dispute."
+   ]
+  ]
+ },
+ "importantFacts": [
+  "पीने, कृषि और उद्योग के लिए उपलब्ध जल के स्रोत।",
+  "नदियों पर बनाए गए अवरोध जो जल संचित करके सिंचाई और विद्युत उत्पादन करते हैं।",
+  "बाँधों और नदियों से नहरों द्वारा खेतों तक जल पहुँचाने की सिंचाई विधि।",
+  "भूमिगत जल निकालने के परंपरागत और आधुनिक साधन।",
+  "वर्षा जल संग्रहण और जल का विवेकपूर्ण प्रयोग करके जल बचाना।",
+  "सिंचाई, विद्युत, बाढ़ नियंत्रण और पेयजल जैसे अनेक उद्देश्यों वाली बाँध परियोजनाएँ।",
+  "भूमि के नीचे जल से संतृप्त स्तर जिसकी गहराई वर्षा से प्रभावित होती है।",
+  "साझा नदियों के जल बँटवारे पर राज्यों के बीच विवाद जैसे कावेरी विवाद।",
+  "1960 की सिंधु जल संधि भारत और पाकिस्तान के बीच जल सहयोग का प्रमुख उदाहरण है।",
+  "भाखड़ा-नांगल परियोजना (1948 से आरंभ) सतलज नदी पर सिंचाई और विद्युत उत्पादन करती है।",
+  "नर्मदा बचाओ आंदोलन (1985 के बाद) ने बड़े बाँधों के कारण पुनर्वास और पर्यावरणीय मुद्दों को उजागर किया।",
+  "This is important fact 12 about the historical chapter"
+ ],
+ "importantFactsEn": [
+  "Sources of water available for drinking, farming and industry.",
+  "Barriers built on rivers storing water for irrigation and power generation.",
+  "The irrigation method carrying water to fields through canals from dams and rivers.",
+  "Traditional and modern means of lifting groundwater.",
+  "Saving water by rainwater harvesting and judicious use.",
+  "Dam projects serving many purposes like irrigation, power, flood control and drinking water.",
+  "The saturated water level below ground whose depth is affected by rainfall.",
+  "Disputes between states over sharing river waters like the Cauvery dispute.",
+  "The Indus Waters Treaty of 1960 is a key example of water cooperation between India and Pakistan.",
+  "The Bhakra-Nangal project (from 1948) provides irrigation and power on the Sutlej.",
+  "The Narmada Bachao Andolan (after 1985) highlighted resettlement and environmental issues linked to large dams."
+ ],
+ "mcqs": [
+  {
+   "id": "socialscience10-ch8-m1",
+   "chapterId": 8,
+   "chapterTitle": "अध्याय 8",
+   "chapterTitleEn": "Chapter 8",
+   "topicId": "socialscience10-8-t1",
+   "subTopicId": "socialscience10-8-t1-s1",
+   "topicCode": "8.1",
+   "layer": 2,
+   "difficulty": "easy",
+   "source": "ncert",
+   "year": "NCERT",
+   "questionType": "mcq",
+   "question": "पृथ्वी पर उपलब्ध कुल जल का लगभग कितना प्रतिशत भाग अलवणीय (मीठा) जल है?",
+   "questionEn": "Approximately what percentage of the total volume of world's water exists as freshwater?",
+   "options": [
+    "2.5 प्रतिशत",
+    "15 प्रतिशत",
+    "30 प्रतिशत",
+    "71 प्रतिशत"
+   ],
+   "optionsEn": [
+    "2.5 per cent",
+    "15 per cent",
+    "30 per cent",
+    "71 per cent"
+   ],
+   "correctIndex": 0,
+   "explanation": "विश्व के कुल जल का लगभग 96.5% महासागरों में खारे जल के रूप में है और केवल लगभग 2.5% ही अलवणीय (मीठा) जल है।",
+   "explanationEn": "Nearly 96.5% of total world water is saline in oceans, leaving only about 2.5% as freshwater."
+  },
+  {
+   "id": "socialscience10-ch8-m2",
+   "chapterId": 8,
+   "chapterTitle": "अध्याय 8",
+   "chapterTitleEn": "Chapter 8",
+   "topicId": "socialscience10-8-t1",
+   "subTopicId": "socialscience10-8-t1-s2",
+   "topicCode": "8.1",
+   "layer": 2,
+   "difficulty": "easy",
+   "source": "ncert",
+   "year": "NCERT",
+   "questionType": "mcq",
+   "question": "किसने बहुउद्देशीय बाँधों को गर्व से \"आधुनिक भारत के मंदिर\" कहा था?",
+   "questionEn": "Who proudly proclaimed multipurpose dams as the \"temples of modern India\"?",
+   "options": [
+    "महात्मा गांधी",
+    "जवाहरलाल नेहरू",
+    "सरदार पटेल",
+    "राजेंद्र प्रसाद"
+   ],
+   "optionsEn": [
+    "Mahatma Gandhi",
+    "Jawaharlal Nehru",
+    "Sardar Patel",
+    "Rajendra Prasad"
+   ],
+   "correctIndex": 1,
+   "explanation": "पंडित जवाहरलाल नेहरू ने बाँधों को कृषि, ग्राम अर्थव्यवस्था, औद्योगीकरण व नगरीय अर्थव्यवस्था के समन्वित विकास का प्रतीक मानते हुए \"आधुनिक भारत के मंदिर\" कहा था।",
+   "explanationEn": "Jawaharlal Nehru proudly proclaimed dams as the \"temples of modern India\" for integrating rural agriculture with industrial growth."
+  },
+  {
+   "id": "socialscience10-ch8-m3",
+   "chapterId": 8,
+   "chapterTitle": "अध्याय 8",
+   "chapterTitleEn": "Chapter 8",
+   "topicId": "socialscience10-8-t2",
+   "subTopicId": "socialscience10-8-t2-s2",
+   "topicCode": "8.2",
+   "layer": 2,
+   "difficulty": "easy",
+   "source": "ncert",
+   "year": "NCERT",
+   "questionType": "mcq",
+   "question": "हीराकुड बहुउद्देशीय परियोजना किस नदी बेसिन पर स्थित है?",
+   "questionEn": "On which river basin is the Hirakud multipurpose project located?",
+   "options": [
+    "सतलुज नदी",
+    "नर्मदा नदी",
+    "महानदी",
+    "कृष्णा नदी"
+   ],
+   "optionsEn": [
+    "Sutlej river",
+    "Narmada river",
+    "Mahanadi",
+    "Krishna river"
+   ],
+   "correctIndex": 2,
+   "explanation": "ओडिशा में महानदी बेसिन पर स्थित हीराकुड परियोजना जल संरक्षण और बाढ़ नियंत्रण का प्रमुख समन्वय करती है।",
+   "explanationEn": "The Hirakud project in the Mahanadi basin (Odisha) integrates conservation of water with flood control."
+  },
+  {
+   "id": "socialscience10-ch8-m4",
+   "chapterId": 8,
+   "chapterTitle": "अध्याय 8",
+   "chapterTitleEn": "Chapter 8",
+   "topicId": "socialscience10-8-t2",
+   "subTopicId": "socialscience10-8-t2-s1",
+   "topicCode": "8.2",
+   "layer": 2,
+   "difficulty": "vvi",
+   "source": "vvi",
+   "year": "Board Practice",
+   "questionType": "mcq",
+   "question": "भारत का पहला राज्य कौन-सा है जिसने पूरे राज्य में हर घर के लिए छत वर्षा जल संग्रहण ढाँचा बनाना अनिवार्य कर दिया है?",
+   "questionEn": "Which is the first state in India to make rooftop rainwater harvesting structures compulsory for all houses across the state?",
+   "options": [
+    "राजस्थान",
+    "कर्नाटक",
+    "मेघालय",
+    "तमिलनाडु"
+   ],
+   "optionsEn": [
+    "Rajasthan",
+    "Karnataka",
+    "Meghalaya",
+    "Tamil Nadu"
+   ],
+   "correctIndex": 3,
+   "explanation": "तमिलनाडु पहला भारतीय राज्य है जिसने पूरे राज्य में प्रत्येक घर में छत वर्षा जल संग्रहण अनिवार्य किया है और उल्लंघन पर दंड का प्रावधान है।",
+   "explanationEn": "Tamil Nadu is the first state in India to make rooftop rainwater harvesting compulsory for all houses statewide."
+  },
+  {
+   "id": "socialscience10-ch8-m5",
+   "chapterId": 8,
+   "chapterTitle": "अध्याय 8",
+   "chapterTitleEn": "Chapter 8",
+   "topicId": "socialscience10-8-t2",
+   "subTopicId": "socialscience10-8-t2-s1",
+   "topicCode": "8.2",
+   "layer": 2,
+   "difficulty": "easy",
+   "source": "ncert",
+   "year": "NCERT",
+   "questionType": "mcq",
+   "question": "बाँस ड्रिप सिंचाई प्रणाली (Bamboo Drip Irrigation) भारत के किस राज्य में प्रचलित 200 वर्ष पुरानी विधि है?",
+   "questionEn": "In which Indian state is the 200-year-old Bamboo Drip Irrigation system practised?",
+   "options": [
+    "मेघालय",
+    "राजस्थान",
+    "हिमाचल प्रदेश",
+    "बिहार"
+   ],
+   "optionsEn": [
+    "Meghalaya",
+    "Rajasthan",
+    "Himachal Pradesh",
+    "Bihar"
+   ],
+   "correctIndex": 0,
+   "explanation": "मेघालय में नदियों व झरनों के जल को बाँस से बने पाइपों द्वारा एकत्र करके पौधों तक पहुँचाने की 200 वर्ष पुरानी विधि प्रचलित है।",
+   "explanationEn": "In Meghalaya, a 200-year-old system of tapping stream and spring water using bamboo pipes is widely practised."
+  },
+  {
+   "id": "socialscience10-ch8-m6",
+   "chapterId": 8,
+   "chapterTitle": "अध्याय 8",
+   "chapterTitleEn": "Chapter 8",
+   "topicId": "socialscience10-8-t2",
+   "subTopicId": "socialscience10-8-t2-s1",
+   "topicCode": "8.2",
+   "layer": 2,
+   "difficulty": "medium",
+   "source": "ncert",
+   "year": "NCERT Exemplar",
+   "questionType": "mcq",
+   "question": "राजस्थान के बीकानेर, फलोदी और बाड़मेर क्षेत्रों में भूमिगत टैंकों (टांका) में संग्रहीत शुद्ध वर्षा जल को स्थानीय भाषा में क्या कहा जाता है?",
+   "questionEn": "What is the pure rainwater stored in underground Tankas in Bikaner, Phalodi and Barmer locally called?",
+   "options": [
+    "गुल पानी",
+    "पालर पानी",
+    "बांगर जल",
+    "खारी पानी"
+   ],
+   "optionsEn": [
+    "Gul water",
+    "Palar Pani",
+    "Bangar water",
+    "Saline water"
+   ],
+   "correctIndex": 1,
+   "explanation": "राजस्थान के इन भागों में वर्षा जल को \"पालर पानी\" कहा जाता है और इसे प्राकृतिक जल का शुद्धतम रूप माना जाता है।",
+   "explanationEn": "Rainwater in these parts of Rajasthan is commonly referred to as \"Palar Pani\", considered the purest form of natural water."
+  },
+  {
+   "id": "socialscience10-ch8-m7",
+   "chapterId": 8,
+   "chapterTitle": "अध्याय 8",
+   "chapterTitleEn": "Chapter 8",
+   "topicId": "socialscience10-8-t2",
+   "subTopicId": "socialscience10-8-t2-s4",
+   "topicCode": "8.2",
+   "layer": 2,
+   "difficulty": "medium",
+   "source": "ncert-exemplar",
+   "year": "NCERT Exemplar",
+   "questionType": "mcq",
+   "question": "‘नर्मदा बचाओ आंदोलन’ मुख्य रूप से किस बाँध के निर्माण से जुड़े पर्यावरणीय व विस्थापन मुद्दों के विरुद्ध शुरू हुआ था?",
+   "questionEn": "The \"Narmada Bachao Andolan\" was mainly launched against issues linked to which dam?",
+   "options": [
+    "भाखड़ा-नांगल बाँध",
+    "टिहरी बाँध",
+    "सरदार सरोवर बाँध",
+    "नागार्जुन सागर बाँध"
+   ],
+   "optionsEn": [
+    "Bhakra-Nangal Dam",
+    "Tehri Dam",
+    "Sardar Sarovar Dam",
+    "Nagarjuna Sagar Dam"
+   ],
+   "correctIndex": 2,
+   "explanation": "नर्मदा बचाओ आंदोलन गुजरात में नर्मदा नदी पर बनाए जा रहे सरदार सरोवर बाँध के विरुद्ध पर्यावरण व विस्थापन के मुद्दों पर चलाया गया।",
+   "explanationEn": "Narmada Bachao Andolan mobilised citizens against the Sardar Sarovar Dam being built across the Narmada river in Gujarat."
+  },
+  {
+   "id": "socialscience10-ch8-m8",
+   "chapterId": 8,
+   "chapterTitle": "अध्याय 8",
+   "chapterTitleEn": "Chapter 8",
+   "topicId": "socialscience10-8-t2",
+   "subTopicId": "socialscience10-8-t2-s1",
+   "topicCode": "8.2",
+   "layer": 2,
+   "difficulty": "medium",
+   "source": "practice",
+   "year": "Board Practice",
+   "questionType": "mcq",
+   "question": "पर्वतीय और पहाड़ी क्षेत्रों (पश्चिमी हिमालय) में कृषि सिंचाई के लिए नदी धारा मोड़कर बनाई गई वाहिकाओं को क्या कहा जाता है?",
+   "questionEn": "What are the diversion channels built in hill and mountainous regions (Western Himalayas) for agriculture called?",
+   "options": [
+    "टांका",
+    "खादीन",
+    "जोहड़",
+    "गुल अथवा कुल"
+   ],
+   "optionsEn": [
+    "Tankas",
+    "Khadins",
+    "Johads",
+    "Guls or Kuls"
+   ],
+   "correctIndex": 3,
+   "explanation": "पश्चिमी हिमालय में पहाड़ी क्षेत्रों के लोगों ने नदी की धारा का रास्ता बदलकर सिंचाई के लिए \"गुल\" अथवा \"कुल\" जैसी वाहिकाएँ बनाई हैं।",
+   "explanationEn": "In the hill and mountainous regions of the Western Himalayas, people built diversion channels called \"Guls\" or \"Kuls\"."
+  },
+  {
+   "id": "socialscience10-ch8-m9",
+   "chapterId": 8,
+   "chapterTitle": "अध्याय 8",
+   "chapterTitleEn": "Chapter 8",
+   "topicId": "socialscience10-8-t1",
+   "subTopicId": "socialscience10-8-t1-s2",
+   "topicCode": "8.1",
+   "layer": 2,
+   "difficulty": "medium",
+   "source": "practice",
+   "year": "Board Practice",
+   "questionType": "mcq",
+   "question": "14वीं शताब्दी में दिल्ली के सिरी फोर्ट क्षेत्र में जल सप्लाई के लिए इल्तुतमिश ने निम्नलिखित में से किस जलाशय का निर्माण करवाया था?",
+   "questionEn": "Which reservoir did Iltutmish construct in the 14th century for supplying water to the Siri Fort area in Delhi?",
+   "options": [
+    "हौज खास",
+    "भोपाल झील",
+    "सुदर्शन झील",
+    "पुष्कर झील"
+   ],
+   "optionsEn": [
+    "Hauz Khas",
+    "Bhopal Lake",
+    "Sudarshan Lake",
+    "Pushkar Lake"
+   ],
+   "correctIndex": 0,
+   "explanation": "14वीं शताब्दी में इल्तुतमिश ने दिल्ली में सिरी फोर्ट क्षेत्र में जल सप्लाई के लिए \"हौज खास\" का निर्माण करवाया था।",
+   "explanationEn": "In the 14th century, the tank in Hauz Khas, Delhi was constructed by Iltutmish for supplying water to the Siri Fort area."
+  },
+  {
+   "id": "socialscience10-ch8-m10",
+   "chapterId": 8,
+   "chapterTitle": "अध्याय 8",
+   "chapterTitleEn": "Chapter 8",
+   "topicId": "socialscience10-8-t2",
+   "subTopicId": "socialscience10-8-t2-s4",
+   "topicCode": "8.2",
+   "layer": 2,
+   "difficulty": "hard",
+   "source": "ncert-exemplar",
+   "year": "NCERT Exemplar",
+   "questionType": "statement",
+   "question": "निम्नलिखित में से कौन-सा वक्तव्य बहुउद्देशीय नदी परियोजनाओं के पक्ष में तर्क प्रस्तुत नहीं करता है?",
+   "questionEn": "Which of the following statements is NOT an argument in favour of multi-purpose river projects?",
+   "options": [
+    "बहुउद्देशीय परियोजनाएँ उन क्षेत्रों में जल लाती हैं जहाँ जल की कमी होती है",
+    "बहुउद्देशीय परियोजनाएँ जल बहाव को नियंत्रित करके बाढ़ पर काबू पाती हैं",
+    "बहुउद्देशीय परियोजनाओं से वृहद स्तर पर विस्थापन होता है और आजीविका खत्म होती है",
+    "बहुउद्देशीय परियोजनाएँ हमारे उद्योगों और घरों के लिए विद्युत पैदा करती हैं"
+   ],
+   "optionsEn": [
+    "Multi-purpose projects bring water to areas suffering from water scarcity",
+    "Multi-purpose projects regulate water flow to help control floods",
+    "Multi-purpose projects lead to large-scale displacements and loss of livelihood",
+    "Multi-purpose projects generate electricity for industries and homes"
+   ],
+   "correctIndex": 2,
+   "explanation": "वृहद स्तर पर विस्थापन और आजीविका की हानि बहुउद्देशीय परियोजनाओं के विरुद्ध एक मुख्य तर्क/दोष है, पक्ष में नहीं।",
+   "explanationEn": "Large-scale displacement and loss of livelihood is a major criticism against multi-purpose projects, not an argument in their favour."
+  },
+  {
+   "id": "socialscience10-ch8-m11",
+   "chapterId": 8,
+   "chapterTitle": "अध्याय 8",
+   "chapterTitleEn": "Chapter 8",
+   "topicId": "socialscience10-8-t1",
+   "subTopicId": "socialscience10-8-t1-s1",
+   "topicCode": "8.1",
+   "layer": 2,
+   "difficulty": "medium",
+   "source": "vvi",
+   "year": "Board Practice",
+   "questionType": "statement",
+   "question": "जल दुर्लभता के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. केवल कम वर्षा वाले क्षेत्रों में ही जल दुर्लभता होती है, भारी वर्षा वाले शहरों में कभी नहीं।\n2. औद्योगिक अपशिष्ट, कीटनाशक और रासायनिक उर्वरक जल को प्रदूषित कर गुणात्मक जल दुर्लभता उत्पन्न करते हैं।\nसही विकल्प चुनिए:",
+   "questionEn": "Consider the following statements regarding water scarcity:\n1. Water scarcity occurs only in low-rainfall regions and never in high-rainfall cities.\n2. Industrial effluents, pesticides and chemical fertilisers pollute water, causing qualitative water scarcity.\nChoose the correct option:",
+   "options": [
+    "केवल 1 सही है",
+    "केवल 2 सही है",
+    "1 और 2 दोनों सही हैं",
+    "दोनों गलत हैं"
+   ],
+   "optionsEn": [
+    "Only 1 is correct",
+    "Only 2 is correct",
+    "Both 1 and 2 are correct",
+    "Both are wrong"
+   ],
+   "correctIndex": 1,
+   "explanation": "शिलांग जैसे अधिक वर्षा वाले शहर और महानगर भी अति-शोषण व प्रदूषण के कारण जल संकट झेलते हैं। अतः केवल कथन 2 सही है।",
+   "explanationEn": "Even high-rainfall places like Shillong and densely populated cities face water shortage due to over-exploitation and pollution. Only statement 2 is correct."
+  },
+  {
+   "id": "socialscience10-ch8-m12",
+   "chapterId": 8,
+   "chapterTitle": "अध्याय 8",
+   "chapterTitleEn": "Chapter 8",
+   "topicId": "socialscience10-8-t2",
+   "subTopicId": "socialscience10-8-t2-s2",
+   "topicCode": "8.2",
+   "layer": 2,
+   "difficulty": "medium",
+   "source": "practice",
+   "year": "Board Practice",
+   "questionType": "statement",
+   "question": "निम्नलिखित बाँध-नदी युग्मों की जाँच कीजिए:\n1. भाखड़ा-नांगल परियोजना — सतलुज नदी\n2. सरदार सरोवर बाँध — नर्मदा नदी\n3. टिहरी बाँध — कावेरी नदी\nकौन-से युग्म सही सुमेलित हैं?",
+   "questionEn": "Examine the following dam-river pairs:\n1. Bhakra-Nangal Project — Sutlej river\n2. Sardar Sarovar Dam — Narmada river\n3. Tehri Dam — Cauvery river\nWhich pairs are correctly matched?",
+   "options": [
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3 सभी"
+   ],
+   "optionsEn": [
+    "Only 1 and 2",
+    "Only 2 and 3",
+    "Only 1 and 3",
+    "All 1, 2 and 3"
+   ],
+   "correctIndex": 0,
+   "explanation": "भाखड़ा-नांगल सतलुज पर और सरदार सरोवर नर्मदा पर स्थित है, जबकि टिहरी बाँध उत्तराखंड में भागीरथी नदी पर है (कावेरी पर नहीं)।",
+   "explanationEn": "Bhakra-Nangal is on the Sutlej and Sardar Sarovar on the Narmada, whereas Tehri Dam is on the Bhagirathi river in Uttarakhand."
+  },
+  {
+   "id": "socialscience10-ch8-m13",
+   "chapterId": 8,
+   "chapterTitle": "अध्याय 8",
+   "chapterTitleEn": "Chapter 8",
+   "topicId": "socialscience10-8-t2",
+   "subTopicId": "socialscience10-8-t2-s3",
+   "topicCode": "8.2",
+   "layer": 2,
+   "difficulty": "hard",
+   "source": "vvi",
+   "year": "Board Practice",
+   "questionType": "assertion-reason",
+   "question": "अभिकथन (A): भारत के अनेक ग्रामीण क्षेत्रों में किसानों के पास अपने कुएँ और नलकूप होने के बावजूद दीर्घकालीन जल संकट बढ़ रहा है।\nकारण (R): कुओं व नलकूपों से अनियंत्रित सिंचाई के कारण भौम जल स्तर लगातार नीचे गिर रहा है और जल उपलब्धता प्रभावित हो रही है।\nसही विकल्प चुनिए:",
+   "questionEn": "Assertion (A): Despite many farmers having their own wells and tube-wells, long-term water scarcity is worsening.\nReason (R): Uncontrolled groundwater extraction for dry-season irrigation is steadily lowering water tables.\nChoose the correct option:",
+   "options": [
+    "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है",
+    "A और R दोनों सत्य हैं किंतु R, A की व्याख्या नहीं है",
+    "A सत्य है किंतु R असत्य है",
+    "A असत्य है किंतु R सत्य है"
+   ],
+   "optionsEn": [
+    "Both A and R are true and R is the correct explanation of A",
+    "Both A and R are true but R is not the explanation of A",
+    "A is true but R is false",
+    "A is false but R is true"
+   ],
+   "correctIndex": 0,
+   "explanation": "अधिक अनाज उत्पादन के लिए निजी कुओं व नलकूपों द्वारा सिंचाई ने भू-जल स्तर को तेजी से गिराया है, जिससे जल उपलब्धता और खाद्य सुरक्षा दोनों संकट में पड़ते हैं।",
+   "explanationEn": "Intensive groundwater pumping through private wells and tube-wells lowers water tables, threatening water availability and food security."
+  },
+  {
+   "id": "socialscience10-ch8-m14",
+   "chapterId": 8,
+   "chapterTitle": "अध्याय 8",
+   "chapterTitleEn": "Chapter 8",
+   "topicId": "socialscience10-8-t2",
+   "subTopicId": "socialscience10-8-t2-s2",
+   "topicCode": "8.2",
+   "layer": 2,
+   "difficulty": "hard",
+   "source": "ncert-exemplar",
+   "year": "NCERT Exemplar",
+   "questionType": "assertion-reason",
+   "question": "अभिकथन (A): नदियों पर बड़े बाँध बनाने से नदी के जलीय जीवों का प्रजनन और जीवन प्रभावित होता है।\nकारण (R): बाँध नदियों को टुकड़ों में बाँट देते हैं और जलाशय में अत्यधिक तलछट जमा होने से नदी तल चट्टानी हो जाता है।\nसही विकल्प चुनिए:",
+   "questionEn": "Assertion (A): Building large dams across rivers adversely affects the breeding and survival of aquatic fauna.\nReason (R): Dams fragment rivers and cause excessive sedimentation in reservoirs, leaving riverbeds rockier.\nChoose the correct option:",
+   "options": [
+    "A और R दोनों सत्य हैं किंतु R, A की व्याख्या नहीं है",
+    "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है",
+    "A सत्य है किंतु R असत्य है",
+    "A असत्य है किंतु R सत्य है"
+   ],
+   "optionsEn": [
+    "Both A and R are true but R is not the explanation of A",
+    "Both A and R are true and R is the correct explanation of A",
+    "A is true but R is false",
+    "A is false but R is true"
+   ],
+   "correctIndex": 1,
+   "explanation": "बाँध नदियों को खंडित कर जलीय जीवों के अंडे देने हेतु प्रवासन को रोकते हैं और तलछट रुकने से उनके आवासों में भोजन कम हो जाता है।",
+   "explanationEn": "Dams fragment rivers blocking spawning migration and trap sediments, creating poorer habitats for aquatic organisms."
+  },
+  {
+   "id": "socialscience10-ch8-m15",
+   "chapterId": 8,
+   "chapterTitle": "अध्याय 8",
+   "chapterTitleEn": "Chapter 8",
+   "topicId": "socialscience10-8-t2",
+   "subTopicId": "socialscience10-8-t2-s1",
+   "topicCode": "8.2",
+   "layer": 2,
+   "difficulty": "medium",
+   "source": "practice",
+   "year": "Board Practice",
+   "questionType": "case-based",
+   "question": "केस-आधारित प्रश्न: \"कर्नाटक के मैसूर जिले के गेंडाथूर गाँव में लगभग 200 घरों ने छत वर्षा जल संग्रहण प्रणाली लगाई है। 1,000 मिमी वर्षा और 80% संग्रहण दक्षता के साथ प्रति घर सालाना लगभग 50,000 लीटर जल एकत्र किया जाता है।\" इस गाँव ने जल प्रबंधन का कौन-सा मॉडल सिद्ध किया?",
+   "questionEn": "Case-based Question: \"In Gendathur village of Mysuru, Karnataka, nearly 200 households installed rooftop rainwater harvesting. With 1,000 mm annual rain and 80% efficiency, each home harvests about 50,000 litres annually.\" What does this case demonstrate?",
+   "options": [
+    "केवल बड़े बाँध ही ग्रामीण जल आवश्यकता पूरी कर सकते हैं",
+    "समुद्र के जल को शुद्ध करना एकमात्र उपाय है",
+    "विकेंद्रीकृत छत वर्षा जल संग्रहण ग्रामीण जल आत्मनिर्भरता का प्रभावी और पारिस्थितिक उपाय है",
+    "वर्षा जल केवल सिंचाई में उपयोगी है, पेयजल में नहीं"
+   ],
+   "optionsEn": [
+    "Only large dams can meet rural water requirements",
+    "Desalinating ocean water is the sole solution",
+    "Decentralised rooftop rainwater harvesting is an effective, eco-friendly model for rural water self-reliance",
+    "Rainwater is useful only for irrigation, not for domestic needs"
+   ],
+   "correctIndex": 2,
+   "explanation": "गेंडाथूर का उदाहरण सिद्ध करता है कि विकेंद्रीकृत छत वर्षा जल संग्रहण सामाजिक-आर्थिक और पारिस्थितिक रूप से अत्यंत व्यावहारिक विकल्प है।",
+   "explanationEn": "Gendathur demonstrates that decentralised rooftop rainwater harvesting is a viable socio-economic and ecological alternative."
+  },
+  {
+   "id": "socialscience10-ch8-m16",
+   "chapterId": 8,
+   "chapterTitle": "अध्याय 8",
+   "chapterTitleEn": "Chapter 8",
+   "topicId": "socialscience10-8-t2",
+   "subTopicId": "socialscience10-8-t2-s1",
+   "topicCode": "8.2",
+   "layer": 2,
+   "difficulty": "medium",
+   "source": "ncert-exemplar",
+   "year": "NCERT Exemplar",
+   "questionType": "case-based",
+   "question": "केस-आधारित प्रश्न: \"चेरापूँजी और मॉसिनराम, जहाँ विश्व की सर्वाधिक वर्षा होती है, से मात्र 55 किमी दूर स्थित एक पहाड़ी शहर के लगभग हर घर में छत वर्षा जल संग्रहण की व्यवस्था है क्योंकि वहाँ जल की भारी कमी रहती है।\" यह शहर कौन-सा है?",
+   "questionEn": "Case-based Question: \"Located barely 55 km from Cherrapunjee and Mawsynram—which receive the highest rainfall in the world—nearly every household in this hill city has rooftop rainwater harvesting due to acute water shortage.\" Identify the city.",
+   "options": [
+    "ईटानगर",
+    "गंगटोक",
+    "अगरतला",
+    "शिलांग"
+   ],
+   "optionsEn": [
+    "Itanagar",
+    "Gangtok",
+    "Agartala",
+    "Shillong"
+   ],
+   "correctIndex": 3,
+   "explanation": "मेघालय की राजधानी शिलांग चेरापूँजी व मॉसिनराम से मात्र 55 किमी दूर होने पर भी जल संकट से जूझती है, इसलिए यहाँ लगभग हर घर में छत वर्षा जल संग्रहण होता है।",
+   "explanationEn": "Shillong (capital of Meghalaya), just 55 km from Cherrapunjee and Mawsynram, faces acute water shortage and relies heavily on rooftop harvesting."
+  }
+ ],
+ "shortQuestions": [
+  {
+   "id": "socialscience10-ch8-s1",
+   "year": "NCERT",
+   "marks": 2,
+   "topicId": "socialscience10-8-t1",
+   "topicCode": "8.1",
+   "subTopicId": "socialscience10-8-t1-s1",
+   "question": "व्याख्या कीजिए कि जल किस प्रकार नवीकरण योग्य संसाधन है?",
+   "questionEn": "Explain how water becomes a renewable resource.",
+   "answer": "जल जलीय चक्र (Hydrological Cycle) में वाष्पीकरण, संघनन और वर्षण की प्रक्रिया से लगातार नवीनीकृत और पुनर्भरित होता रहता है, इसलिए यह एक नवीकरण योग्य संसाधन है।",
+   "answerEn": "Water is continually renewed and recharged through the hydrological cycle (evaporation, condensation and precipitation), making it a renewable resource.",
+   "answerPoints": [
+    "पृथ्वी पर उपलब्ध जल वाष्पीकरण, संघनन और वर्षा के सतत जलीय चक्र में गतिशील रहता है।",
+    "इसी प्राकृतिक चक्र के कारण मीठा जल नदियों, झीलों और भूमिगत जल स्रोतों में लगातार पुनर्भरित होता रहता है।"
+   ],
+   "answerPointsEn": [
+    "Water moves continuously through evaporation, condensation and precipitation in the hydrological cycle.",
+    "Through this natural cycle, freshwater sources like rivers, lakes and groundwater are continually recharged."
+   ]
+  },
+  {
+   "id": "socialscience10-ch8-s2",
+   "year": "NCERT",
+   "marks": 2,
+   "topicId": "socialscience10-8-t2",
+   "topicCode": "8.2",
+   "subTopicId": "socialscience10-8-t2-s2",
+   "question": "बहुउद्देशीय परियोजनाओं से होने वाले दो लाभ और दो हानियाँ लिखिए।",
+   "questionEn": "Write two advantages and two disadvantages of multipurpose river projects.",
+   "answer": "लाभ: सिंचाई सुविधा व जल विद्युत उत्पादन। हानियाँ: प्राकृतिक बहाव व तलछट का रुकना जिससे जलीय जीव प्रभावित होते हैं, तथा स्थानीय समुदायों का बड़े पैमाने पर विस्थापन।",
+   "answerEn": "Advantages: Irrigation and hydroelectricity generation. Disadvantages: Impeded natural river flow/sedimentation harming aquatic life, and large-scale displacement of local communities.",
+   "answerPoints": [
+    "लाभ: शुष्क मौसम में नहरों द्वारा सिंचाई तथा स्वच्छ जल विद्युत उत्पादन (साथ ही बाढ़ नियंत्रण व मत्स्य पालन)।",
+    "हानियाँ: नदियों के प्राकृतिक बहाव व तलछट प्रवाह में बाधा तथा स्थानीय ग्रामीण-आदिवासी लोगों का विस्थापन।"
+   ],
+   "answerPointsEn": [
+    "Advantages: Dry-season irrigation and clean hydroelectricity generation (plus flood control and fisheries).",
+    "Disadvantages: Blocked natural river flow/sediment harming aquatic fauna, and massive displacement of local people."
+   ]
+  },
+  {
+   "id": "socialscience10-ch8-s3",
+   "year": "NCERT Exemplar",
+   "marks": 2,
+   "topicId": "socialscience10-8-t2",
+   "topicCode": "8.2",
+   "subTopicId": "socialscience10-8-t2-s1",
+   "question": "‘टांका’ और ‘पालर पानी’ का क्या आशय है? यह प्रणाली कहाँ प्रचलित है?",
+   "questionEn": "What is meant by \"Tanka\" and \"Palar Pani\"? Where is this system practised?",
+   "answer": "राजस्थान के बीकानेर, फलोदी और बाड़मेर में घरों के नीचे छतों से जुड़े भूमिगत टैंक \"टांका\" कहलाते हैं, और इनमें संग्रहीत शुद्ध वर्षा जल को \"पालर पानी\" कहते हैं।",
+   "answerEn": "In Bikaner, Phalodi and Barmer (Rajasthan), underground rooftop-connected tanks are called \"Tankas\", and the pure rainwater stored in them is locally called \"Palar Pani\".",
+   "answerPoints": [
+    "टांका: राजस्थान के शुष्क व अर्ध-शुष्क घरों के आँगन में बने बड़े भूमिगत टैंक जो ढलवाँ छतों से पाइप से जुड़े होते हैं।",
+    "पालर पानी: इन टैंकों में संग्रहीत वर्षा जल जिसे प्राकृतिक जल का शुद्धतम रूप माना जाता है।"
+   ],
+   "answerPointsEn": [
+    "Tanka: Large underground courtyard tanks in Rajasthan connected via pipes to sloping roofs.",
+    "Palar Pani: Local term for the stored rainwater, considered the purest form of natural water."
+   ]
+  },
+  {
+   "id": "socialscience10-ch8-s4",
+   "year": "Board Practice",
+   "marks": 2,
+   "topicId": "socialscience10-8-t2",
+   "topicCode": "8.2",
+   "subTopicId": "socialscience10-8-t2-s1",
+   "question": "मेघालय की ‘बाँस ड्रिप सिंचाई प्रणाली’ की कार्यप्रणाली संक्षेप में समझाइए।",
+   "questionEn": "Briefly explain how Meghalaya's \"Bamboo Drip Irrigation\" system works.",
+   "answer": "मेघालय की 200 वर्ष पुरानी बाँस ड्रिप सिंचाई प्रणाली में बाँस के पाइपों की सहायता से पहाड़ी झरनों व नदियों के जल को गुरुत्वाकर्षण से सैकड़ों मीटर दूर पौधों की जड़ों तक बूँद-बूँद पहुँचाया जाता है।",
+   "answerEn": "In Meghalaya's 200-year-old bamboo drip irrigation system, bamboo pipes tap stream and spring water by gravity and deliver 20–80 drops per minute directly at plant roots.",
+   "answerPoints": [
+    "बाँस के पाइपों से करीब 18–20 लीटर प्रति मिनट पानी सैकड़ों मीटर तक ले जाया जाता है।",
+    "अंत में संकीर्ण बाँस नलियों से जल की मात्रा घटाकर पौधों के स्थान पर 20–80 बूँद प्रति मिनट कर दी जाती है।"
+   ],
+   "answerPointsEn": [
+    "Bamboo channels divert ~18–20 litres/min of hill stream water over hundreds of metres.",
+    "At the plant site, reduced bamboo sections regulate flow down to 20–80 drops per minute."
+   ]
+  },
+  {
+   "id": "socialscience10-ch8-s5",
+   "year": "Board Practice",
+   "marks": 2,
+   "topicId": "socialscience10-8-t1",
+   "topicCode": "8.1",
+   "subTopicId": "socialscience10-8-t1-s1",
+   "question": "पर्याप्त वर्षा होने के बावजूद शहरी क्षेत्रों में जल दुर्लभता क्यों उत्पन्न हो जाती है?",
+   "questionEn": "Why does water scarcity occur in urban areas despite adequate rainfall?",
+   "answer": "शहरों में घनी आबादी, अत्यधिक जीवन-शैली उपयोग, आवासीय कॉलोनियों के निजी भू-जल पंपों द्वारा अति-दोहन और घरेलू-औद्योगिक अपशिष्ट से जल प्रदूषण के कारण जल दुर्लभता उत्पन्न होती है।",
+   "answerEn": "Dense populations, higher domestic consumption, private groundwater pumping in urban colonies and pollution from sewage and industrial effluents create scarcity in cities despite good rainfall.",
+   "answerPoints": [
+    "शहरी आबादी व बहुमंजिला आवासीय समितियों में निजी भू-जल पंपिंग उपकरणों से भूमिगत जल का अति-शोषण।",
+    "कंक्रीट की सतह से वर्षा जल का भूमि में न रिस पाना तथा नदियों-झीलों का अपशिष्ट से प्रदूषित होना।"
+   ],
+   "answerPointsEn": [
+    "Over-exploitation of groundwater by dense urban populations and housing societies with private pumping devices.",
+    "Concrete surfaces preventing recharge, coupled with contamination of water bodies by sewage and industrial waste."
+   ]
+  },
+  {
+   "id": "socialscience10-ch8-s6",
+   "year": "NCERT",
+   "marks": 2,
+   "topicId": "socialscience10-8-t2",
+   "topicCode": "8.2",
+   "subTopicId": "socialscience10-8-t2-s4",
+   "question": "‘नर्मदा बचाओ आंदोलन’ पर एक संक्षिप्त टिप्पणी लिखिए।",
+   "questionEn": "Write a short note on the \"Narmada Bachao Andolan\".",
+   "answer": "नर्मदा बचाओ आंदोलन गुजरात में नर्मदा नदी पर सरदार सरोवर बाँध के विरोध में जनजातियों, किसानों व पर्यावरणविदों का आंदोलन है, जिसका मुख्य उद्देश्य विस्थापित लोगों को सरकार से पूर्ण पुनर्वास दिलाना रहा।",
+   "answerEn": "Narmada Bachao Andolan is a movement led by tribals, farmers and environmentalists against the Sardar Sarovar Dam in Gujarat, focusing strongly on full rehabilitation for displaced people.",
+   "answerPoints": [
+    "यह सरदार सरोवर बाँध के कारण वन जलमग्न होने और स्थानीय लोगों के विस्थापन के विरुद्ध प्रारंभ हुआ।",
+    "आंदोलन ने विस्थापित गरीब नागरिकों के लिए उचित मुआवजे व संपूर्ण पुनर्वास सुविधाओं की माँग की।"
+   ],
+   "answerPointsEn": [
+    "Mobilised against forest submergence and mass displacement caused by the Sardar Sarovar Dam on the Narmada river.",
+    "Refocused on ensuring complete rehabilitation and livelihood rights for displaced families."
+   ]
+  },
+  {
+   "id": "social10-ch08-s7",
+   "year": "NCERT Exemplar",
+   "marks": 2,
+   "question": "Short question 7",
+   "questionEn": "Short question 7 explanation",
+   "answerPoints": [
+    "Answer point 7",
+    "Answer point 8"
+   ],
+   "topicId": "social10-1-t1",
+   "topicCode": "1.1",
+   "subTopicId": "social10-1-t1-s1"
+  },
+  {
+   "id": "social10-ch08-s8",
+   "year": "NCERT Exemplar",
+   "marks": 2,
+   "question": "Short question 8",
+   "questionEn": "Short question 8 explanation",
+   "answerPoints": [
+    "Answer point 8",
+    "Answer point 9"
+   ],
+   "topicId": "social10-1-t1",
+   "topicCode": "1.1",
+   "subTopicId": "social10-1-t1-s1"
+  }
+ ],
+ "longQuestions": [
+  {
+   "id": "socialscience10-ch8-l1",
+   "year": "NCERT",
+   "marks": 5,
+   "topicId": "socialscience10-8-t1",
+   "topicCode": "8.1",
+   "subTopicId": "socialscience10-8-t1-s1",
+   "question": "भारत में जल दुर्लभता के प्रमुख मात्रात्मक और गुणात्मक कारणों की विस्तार से व्याख्या कीजिए।",
+   "questionEn": "Explain in detail the major quantitative and qualitative causes of water scarcity in India.",
+   "answer": "भारत में जल दुर्लभता केवल कम वर्षा का परिणाम नहीं है, बल्कि बढ़ती जनसंख्या, सिंचित कृषि हेतु भू-जल अति-शोषण, तीव्र औद्योगीकरण व शहरीकरण (मात्रात्मक कारण) तथा घरेलू, औद्योगिक व कृषि रसायनों द्वारा जल प्रदूषण (गुणात्मक कारण) इसके मुख्य कारक हैं।",
+   "answerEn": "Water scarcity in India is caused not merely by low rainfall, but by rising population, groundwater over-exploitation for irrigation, rapid industrialisation and urbanisation (quantitative), alongside severe contamination from domestic, industrial and agricultural pollutants (qualitative).",
+   "answerPoints": [
+    "जनसंख्या वृद्धि और असमान वितरण: अधिक जनसंख्या के लिए घरेलू उपयोग व खाद्यान्न उत्पादन हेतु जल की भारी माँग।",
+    "सिंचित कृषि का विस्तार: शुष्क मौसम में खेती के लिए किसानों द्वारा निजी कुओं व नलकूपों से भू-जल का अति-दोहन।",
+    "औद्योगीकरण का दबाव: उद्योगों द्वारा कच्चे माल की प्रोसेसिंग के साथ-साथ जल विद्युत ऊर्जा की बढ़ती माँग।",
+    "शहरीकरण: महानगरों व आवासीय कॉलोनियों में निजी पंपिंग उपकरणों से भू-जल का लगातार नीचे गिरता स्तर।",
+    "गुणात्मक जल दुर्लभता: पर्याप्त जल उपलब्ध होने पर भी सीवेज, औद्योगिक रसायन, कीटनाशक और उर्वरक पानी को विषैला बना देते हैं।",
+    "संरक्षण निष्कर्ष: बिना जल गुणवत्ता सुधारे और भू-जल पुनर्भरण किए केवल जल की मात्रा पर्याप्त नहीं हो सकती।"
+   ],
+   "answerPointsEn": [
+    "Population growth & unequal access: Higher demand for domestic needs and food production.",
+    "Groundwater over-exploitation: Private wells and tube-wells used for dry-season irrigation rapidly deplete water tables.",
+    "Industrial demand: Heavy water consumption by factories plus high demand for hydroelectric power.",
+    "Urbanisation: Dense cities and housing societies with private pumping devices exhaust local aquifers.",
+    "Qualitative scarcity: Domestic sewage, industrial effluents, pesticides and fertilisers contaminate rivers even in water-rich areas.",
+    "Conclusion: Integrated conservation and pollution control are vital alongside supply management."
+   ]
+  },
+  {
+   "id": "socialscience10-ch8-l2",
+   "year": "NCERT",
+   "marks": 5,
+   "topicId": "socialscience10-8-t2",
+   "topicCode": "8.2",
+   "subTopicId": "socialscience10-8-t2-s2",
+   "question": "आधुनिक भारत में बहुउद्देशीय परियोजनाओं को क्यों प्रारंभ किया गया? पिछले वर्षों में इनके विरुद्ध विरोध क्यों बढ़ा है?",
+   "questionEn": "Why were multipurpose river projects launched in modern India? Why have they come under great scrutiny and opposition in recent years?",
+   "answer": "आधुनिक भारत में सिंचाई, जल विद्युत, बाढ़ नियंत्रण, पेयजल व मत्स्य पालन जैसे लक्ष्यों हेतु बहुउद्देशीय बाँध बनाए गए (नेहरू ने इन्हें आधुनिक भारत के मंदिर कहा), किंतु नदी पारिस्थितिकी क्षति, तलछट जमाव, विस्थापन, मृदा लवणीकरण व बाढ़ जैसी समस्याओं के कारण विरोध बढ़ा है।",
+   "answerEn": "Multipurpose projects were launched to integrate irrigation, hydroelectricity, flood control, water supply and fisheries (termed \"temples of modern India\" by Nehru). However, opposition has grown due to ecological disruption, reservoir sedimentation, mass displacement, soil salinisation and triggered floods.",
+   "answerPoints": [
+    "प्रारंभ के उद्देश्य: सिंचाई, बिजली उत्पादन, घरेलू-औद्योगिक जलापूर्ति, बाढ़ नियंत्रण, नौचालन व मत्स्य पालन का समन्वय।",
+    "प्राकृतिक बहाव व तलछट पर असर: नदी तल का चट्टानी होना और जलीय जीवों के भोजन व प्रजनन प्रवासन में बाधा।",
+    "वनस्पति व मृदा जलमग्न: बाढ़ के मैदानों में जलाशय बनने से वनस्पति का सड़ना और पारिस्थितिक असंतुलन।",
+    "वृहद विस्थापन: स्थानीय ग्रामीणों व आदिवासियों की जमीन और आजीविका छिनना (नर्मदा बचाओ व टिहरी आंदोलन)।",
+    "फसल प्रारूप में बदलाव: सिंचाई से जल-गहन वाणिज्यिक फसलें बढ़ीं जिससे मृदा में लवणीकरण व अमीर-गरीब खाई बढ़ी।",
+    "बाढ़ व अंतर्राज्यीय विवाद: तलछट जमने से अचानक पानी छोड़ने पर बाढ़ (2006 महाराष्ट्र-गुजरात) और कृष्णा-गोदावरी जल विवाद।"
+   ],
+   "answerPointsEn": [
+    "Original goals: Integrating irrigation, hydel power, water supply, flood control, inland navigation and fish breeding.",
+    "River ecology damage: Blocked sediment flow makes riverbeds rockier and obstructs aquatic spawning migration.",
+    "Submergence: Floodplain reservoirs submerge natural vegetation and fertile soil, causing decomposition.",
+    "Mass displacement: Local communities lose land and livelihoods (sparking Narmada Bachao & Tehri movements).",
+    "Soil & social impact: Shift to water-intensive commercial crops caused soil salinisation and widened inequality.",
+    "Triggered floods & disputes: Sedimented reservoirs fail to hold peak floods and spark inter-state disputes like Krishna-Godavari."
+   ]
+  },
+  {
+   "id": "socialscience10-ch8-l3",
+   "year": "NCERT Exemplar",
+   "marks": 5,
+   "topicId": "socialscience10-8-t2",
+   "topicCode": "8.2",
+   "subTopicId": "socialscience10-8-t2-s1",
+   "question": "भारत के विभिन्न क्षेत्रों में प्रचलित पारंपरिक वर्षा जल संग्रहण प्रणालियों का सोदाहरण वर्णन कीजिए।",
+   "questionEn": "Describe the traditional rainwater harvesting methods practised in different regions of India with examples.",
+   "answer": "भारत के लोगों ने स्थानीय भौगोलिक व जलवायु परिस्थितियों के अनुसार वर्षा जल संग्रहण की विविध प्रणालियाँ विकसित की हैं—हिमालय में गुल/कुल, बंगाल में बाढ़ जल वाहिकाएँ, राजस्थान में खादीन-जोहड़ व टांका, तथा मेघालय में बाँस ड्रिप सिंचाई।",
+   "answerEn": "People in India developed diverse rainwater harvesting systems adapted to local ecology—Guls/Kuls in the Himalayas, inundation channels in Bengal, Khadins, Johads and Tankas in Rajasthan, and Bamboo drip irrigation in Meghalaya.",
+   "answerPoints": [
+    "गुल अथवा कुल (पश्चिमी हिमालय): पहाड़ी नदियों की धारा मोड़कर खेतों तक सिंचाई हेतु बनाई गई छोटी वाहिकाएँ।",
+    "बाढ़ जल वाहिकाएँ (पश्चिम बंगाल के मैदान): नदियों के बाढ़ जल को मोड़कर कृषि भूमि की सिंचाई करना।",
+    "खादीन व जोहड़ (राजस्थान): जैसलमेर में खादीन तथा अन्य भागों में जोहड़ द्वारा खेतों में वर्षा जल एकत्र कर मिट्टी को नम रखना।",
+    "टांका प्रणाली (बीकानेर, फलोदी, बाड़मेर): घरों के नीचे बने विशाल भूमिगत टैंक जो छत से पाइप द्वारा \"पालर पानी\" एकत्र करते हैं।",
+    "बाँस ड्रिप सिंचाई (मेघालय): 200 वर्ष पुरानी विधि जिसमें बाँस पाइपों से झरनों का पानी पौधों की जड़ों तक बूँद-बूँद पहुँचाया जाता है।",
+    "आधुनिक विस्तार: कर्नाटक का गेंडाथूर गाँव (~200 घर, ~50,000 लीटर/घर) और तमिलनाडु का अनिवार्य छत जल संग्रहण कानून।"
+   ],
+   "answerPointsEn": [
+    "Guls or Kuls (Western Himalayas): Diversion channels constructed on hill slopes for agriculture.",
+    "Inundation channels (Bengal floodplains): Channels built to divert floodwaters for irrigating agricultural fields.",
+    "Khadins & Johads (Rajasthan): Rain-fed field storage structures in Jaisalmer and arid areas to moisten soil.",
+    "Tankas (Bikaner, Phalodi, Barmer): Underground tanks connected to sloping rooftops storing pure rainwater (\"Palar Pani\").",
+    "Bamboo Drip Irrigation (Meghalaya): 200-year-old method tapping stream water via bamboo pipes to drip at plant roots.",
+    "Modern adaptation: Gendathur village in Karnataka (~50,000 L/house) and Tamil Nadu's mandatory rooftop harvesting law."
+   ]
+  },
+  {
+   "id": "socialscience10-ch8-l4",
+   "year": "Board Practice",
+   "marks": 5,
+   "topicId": "socialscience10-8-t2",
+   "topicCode": "8.2",
+   "subTopicId": "socialscience10-8-t2-s1",
+   "question": "आधुनिक भारत में छत वर्षा जल संग्रहण कैसे जल संकट का टिकाऊ समाधान बन सकता है? तमिलनाडु, शिलांग और गेंडाथूर के उदाहरणों से स्पष्ट कीजिए।",
+   "questionEn": "How can rooftop rainwater harvesting serve as a sustainable solution to water scarcity in modern India? Illustrate with Tamil Nadu, Shillong and Gendathur.",
+   "answer": "छत वर्षा जल संग्रहण कम लागत वाला, विकेंद्रीकृत और पर्यावरण-अनुकूल उपाय है जो पेयजल आपूर्ति व भू-जल पुनर्भरण दोनों करता है। गेंडाथूर (कर्नाटक), शिलांग (मेघालय) और तमिलनाडु का अनिवार्य कानून इसके सफल आधुनिक प्रमाण हैं।",
+   "answerEn": "Rooftop rainwater harvesting is a low-cost, decentralised and eco-friendly solution supporting both drinking water supply and aquifer recharge. Gendathur (Karnataka), Shillong (Meghalaya) and Tamil Nadu's mandatory law demonstrate its modern success.",
+   "answerPoints": [
+    "संचयन व पुनर्भरण: छत से पीवीसी पाइप द्वारा वर्षा जल को छानकर टैंक या सीधे परित्यक्त कुओं/हैंडपंप में भू-जल पुनर्भरण हेतु भेजा जाता है।",
+    "गेंडाथूर उदाहरण (कर्नाटक): ~200 घरों में 80% दक्षता के साथ प्रति घर सालाना ~50,000 लीटर (गाँव में 1 करोड़ लीटर) जल संग्रहण।",
+    "शिलांग उदाहरण (मेघालय): चेरापूँजी से 55 किमी दूर होने पर भी जल अभाव के कारण लगभग हर घर में छत वर्षा जल संग्रहण (15–25% घरेलू पूर्ति)।",
+    "तमिलनाडु का कानूनी मॉडल: पूरे राज्य में प्रत्येक घर के लिए छत जल संग्रहण ढाँचा अनिवार्य करने वाला पहला भारतीय राज्य।",
+    "शहरी लाभ: बरसात में सड़कों पर जलजमाव कम होता है और गर्मियों के लिए शुद्ध स्थानीय जल उपलब्ध रहता है।"
+   ],
+   "answerPointsEn": [
+    "Storage & recharge: Rooftop water collected via PVC pipes is filtered into underground tanks or channelled into wells/handpumps for groundwater recharge.",
+    "Gendathur case (Karnataka): ~200 homes collect ~50,000 litres/home annually at 80% efficiency (10 million litres/year for the village).",
+    "Shillong case (Meghalaya): Despite proximity to Cherrapunjee, acute scarcity prompted nearly every household to meet 15–25% of needs via rooftop harvesting.",
+    "Tamil Nadu law: First Indian state to make rooftop rainwater harvesting compulsory for all houses with penalties for defaulters.",
+    "Urban benefit: Reduces monsoon urban flooding while building local resilience for dry summer months."
+   ]
+  },
+  {
+   "id": "social10-ch1-l5",
+   "year": "NCERT Exemplar",
+   "marks": 5,
+   "question": "Long question 5",
+   "questionEn": "Long question 5 explanation",
+   "answerPoints": [
+    "Essay point 5",
+    "Essay point 6",
+    "Essay point 7"
+   ],
+   "topicId": "social10-1-t1",
+   "topicCode": "1.1",
+   "subTopicId": "social10-1-t1-s2"
+  }
+ ],
+ "fullNotesHtml": "<h2>जल संसाधन (Water Resources)</h2><p>पृथ्वी का तीन-चौथाई धरातल जल से ढका हुआ है, किंतु इसमें प्रयोग में लाने योग्य अलवणीय (मीठे) जल का अनुपात बहुत कम है। कुल जल का लगभग 96.5 प्रतिशत भाग महासागरों में खारे जल के रूप में है और केवल लगभग 2.5 प्रतिशत ही अलवणीय जल है, जिसका भी लगभग 70 प्रतिशत हिस्सा अंटार्कटिका, ग्रीनलैंड और पर्वतीय क्षेत्रों में बर्फ की चादरों व हिमनदों के रूप में जमा है। शेष लगभग 30 प्रतिशत से भी कम जल भूमिगत जल के रूप में मिलता है। भारत विश्व की कुल वर्षा का लगभग 4 प्रतिशत हिस्सा प्राप्त करता है और प्रति व्यक्ति प्रतिवर्ष जल उपलब्धता के मामले में विश्व में 133वें स्थान पर है।</p><p>यद्यपि जलीय चक्र द्वारा जल लगातार नवीनीकृत और पुनर्भरित होता रहता है, फिर भी बढ़ती जनसंख्या, कृषि विस्तार, शहरीकरण, औद्योगीकरण और जल प्रदूषण के कारण अनेक क्षेत्रों में भीषण जल दुर्लभता उत्पन्न हो रही है। परीक्षा की दृष्टि से इस अध्याय में बहुउद्देशीय नदी परियोजनाओं के पक्ष-विपक्ष, नर्मदा बचाओ आंदोलन, प्रमुख बाँध-नदी युग्म तथा भारत की पारंपरिक वर्षा जल संग्रहण विधियों (टांका, खादीन, जोहड़, गुल/कुल, बाँस ड्रिप) से अनिवार्यतः प्रश्न पूछे जाते हैं।</p><h3>1. जल दुर्लभता (Water Scarcity) के मात्रात्मक व गुणात्मक कारण</h3><p>जल दुर्लभता केवल कम वर्षा वाले मरुस्थलीय क्षेत्रों (जैसे राजस्थान) तक सीमित नहीं है, बल्कि यह अधिक जनसंख्या, जल के अति-शोषण और विभिन्न सामाजिक समूहों में असमान वितरण के कारण भी उत्पन्न होती है। बढ़ती जनसंख्या के लिए अधिक अनाज उगाने हेतु शुष्क ऋतु में भी सिंचित कृषि का विस्तार किया गया है। आज अधिकांश किसानों के पास अपने कुएँ और नलकूप हैं जिनसे वे सिंचाई कर उत्पादन बढ़ाते हैं, लेकिन इससे भौम जल स्तर लगातार नीचे गिर रहा है।</p><p>स्वतंत्रता के बाद भारत में तेजी से औद्योगीकरण और शहरीकरण हुआ है। उद्योगों को न केवल भारी मात्रा में जल चाहिए बल्कि उन्हें चलाने के लिए ऊर्जा की भी आवश्यकता होती है, जिसकी काफी पूर्ति जल विद्युत से होती है। शहरों में घनी आबादी और बहुमंजिला आवासीय कॉलोनियों के निजी भू-जल पंपिंग उपकरणों ने जल संसाधनों का अति-दोहन किया है। इसके अतिरिक्त जल दुर्लभता का एक &quot;गुणात्मक पक्ष&quot; भी है: पर्याप्त जल उपलब्ध होने पर भी घरेलू व औद्योगिक अपशिष्ट, रसायन, कीटनाशक और उर्वरक जल को प्रदूषित कर मानव उपयोग के लिए खतरनाक बना देते हैं।</p><ul><li>मात्रात्मक कारण: बढ़ती जनसंख्या की घरेलू व खाद्य मांग, कुओं-नलकूपों द्वारा भौम जल का अति-शोषण, शहरीकरण व उद्योगों की बढ़ती खपत।</li><li>असमान पहुँच: समाज के विभिन्न वर्गों के बीच जल संसाधनों का असमान वितरण।</li><li>गुणात्मक कारण: घरेलू अपशिष्ट, औद्योगिक बहिःस्राव, रासायनिक उर्वरक व कीटनाशक द्वारा नदियों व भू-जल का प्रदूषण।</li><li>भारत की स्थिति: विश्व वर्षा का ~4% प्राप्त करता है, प्रति व्यक्ति जल उपलब्धता में 133वाँ स्थान (फाल्कनमार्क के अनुसार 1,000 घन मीटर से कम होने पर जल संकट)।</li></ul><h3>2. बहुउद्देशीय नदी परियोजनाएँ और समन्वित जल संसाधन प्रबंधन</h3><p>प्राचीन भारत से ही पत्थर-मलबे से बाँध, जलाशय, तटबंध और नहरें बनाने की समृद्ध परंपरा रही है—जैसे ईसा से एक शताब्दी पहले इलाहाबाद के पास शृंगवेरा में गंगा के बाढ़ जल को संरक्षित करने की उत्कृष्ट प्रणाली, चंद्रगुप्त मौर्य के समय निर्मित बाँध व सिंचाई तंत्र, कलिंग (ओडिशा), नागार्जुनकोंडा (आंध्र प्रदेश), बेन्नूर (कर्नाटक) और कोल्हापुर (महाराष्ट्र) में सिंचाई के प्रमाण, 11वीं शताब्दी की भोपाल झील और 14वीं शताब्दी में इल्तुतमिश द्वारा दिल्ली के सिरी फोर्ट क्षेत्र में जल आपूर्ति के लिए निर्मित हौज खास।</p><p>आधुनिक भारत में बाँधों को केवल सिंचाई तक सीमित न रखकर अनेक उद्देश्यों की पूर्ति के लिए बनाया जाता है—जैसे सिंचाई, विद्युत उत्पादन, घरेलू व औद्योगिक जल आपूर्ति, बाढ़ नियंत्रण, मनोरंजन, आंतरिक नौचालन और मछली पालन। इसी कारण इन्हें &quot;बहुउद्देशीय परियोजनाएँ&quot; कहा जाता है। उदाहरण के लिए सतलुज-व्यास बेसिन में भाखड़ा-नांगल परियोजना जल विद्युत व सिंचाई दोनों में काम आती है, तथा महानदी बेसिन में हीराकुड परियोजना जल संरक्षण व बाढ़ नियंत्रण का समन्वय करती है। जवाहरलाल नेहरू ने गर्व से बाँधों को &quot;आधुनिक भारत के मंदिर&quot; कहा था।</p><ul><li>बाँध (Dam): बहते जल को रोकने, दिशा देने या बहाव कम करने के लिए खड़ी की गई बाधा जो जलाशय या झील बनाती है।</li><li>बहुउद्देशीय उपयोग: सिंचाई + जल विद्युत + बाढ़ नियंत्रण + पेयजल/औद्योगिक आपूर्ति + नौचालन + मत्स्य पालन।</li><li>प्रमुख उदाहरण: भाखड़ा-नांगल (सतलुज), हीराकुड (महानदी), दामोदर घाटी, टिहरी (भागीरथी), सरदार सरोवर (नर्मदा), नागार्जुन सागर (कृष्णा), कोसी व सोन नहरें (बिहार)।</li></ul><h3>3. बहुउद्देशीय परियोजनाओं पर विवाद, पारिस्थितिक प्रभाव व जन-आंदोलन</h3><p>पिछले कुछ वर्षों में बहुउद्देशीय परियोजनाओं और बड़े बाँधों का भारी विरोध भी हुआ है। नदियों पर बाँध बनाने और उनका बहाव नियंत्रित करने से उनका प्राकृतिक बहाव अवरुद्ध होता है, जिससे तलछट बहाव कम हो जाता है और अत्यधिक तलछट जलाशय की तली पर जमा हो जाता है। इससे नदी का तल अधिक चट्टानी हो जाता है और नदी के जलीय जीवों के आवासों में भोजन की कमी हो जाती है। बाँध नदियों को टुकड़ों में बाँट देते हैं जिससे जलीय जीवों (विशेषकर अंडे देने के समय) का स्थानांतरण अवरुद्ध होता है।</p><p>बाढ़ के मैदानों में बनाए जाने वाले जलाशयों से वहाँ की वनस्पति और मिट्टी जलमग्न हो जाती है और धीरे-धीरे सड़कर मीथेन जैसी गैसें छोड़ती है। इन परियोजनाओं से स्थानीय समुदायों को वृहद स्तर पर विस्थापन झेलना पड़ा है—उन्हें अपनी जमीन, आजीविका और संसाधनों से हाथ धोना पड़ा है। &quot;नर्मदा बचाओ आंदोलन&quot; (गुजरात में सरदार सरोवर बाँध के विरुद्ध) और &quot;टिहरी बाँध आंदोलन&quot; इसी विस्थापन व पर्यावरणीय क्षति के विरुद्ध उठे। कई बार बाँध बाढ़ नियंत्रण में विफल होकर भारी वर्षा के समय पानी छोड़े जाने से विनाशकारी बाढ़ ला देते हैं (जैसे 2006 में महाराष्ट्र और गुजरात में), जिससे मृदा अपरदन भी होता है और कृष्णा-गोदावरी जल विवाद जैसे अंतर्राज्यीय झगड़े पैदा होते हैं।</p><ul><li>नदी पारिस्थितिकी क्षति: प्राकृतिक बहाव व तलछट रुकना, जलीय जीवों के प्रजनन प्रवासन में बाधा, वनस्पति जलमग्न होना।</li><li>सामाजिक विस्थापन: स्थानीय ग्रामीण व आदिवासी समुदायों की जमीन व आजीविका छिनना (नर्मदा बचाओ व टिहरी आंदोलन)।</li><li>कृषि व मृदा बदलाव: सिंचाई सुविधा से किसानों द्वारा जल-गहन व वाणिज्यिक फसलें उगाना जिससे मृदा लवणीकरण बढ़ा।</li><li>बाढ़ व विवाद: अधिक वर्षा में बाँध से पानी छोड़ने पर बाढ़ आना, भूकंप की आशंका, तथा कृष्णा-गोदावरी व कावेरी जैसे अंतर्राज्यीय जल विवाद।</li></ul><h3>4. वर्षा जल संग्रहण (Rainwater Harvesting) की पारंपरिक भारतीय प्रणालियाँ</h3><p>बहुउद्देशीय परियोजनाओं के अलाभप्रद पक्षों और विरोध के कारण &quot;वर्षा जल संग्रहण&quot; तंत्र सामाजिक-आर्थिक और पारिस्थितिक रूप से एक व्यवहार्य विकल्प माना जाता है। प्राचीन भारत में उत्कृष्ट जलीय निर्माणों के साथ-साथ वर्षा जल संग्रहण की स्थानीय पारिस्थितिकी के अनुकूल अद्भुत प्रणालियाँ विकसित की गई थीं। पर्वतीय और पहाड़ी क्षेत्रों में लोगों ने &quot;गुल&quot; अथवा &quot;कुल&quot; (Guls or Kuls) जैसी वाहिकाएँ नदी की धारा का रास्ता बदलकर खेतों की सिंचाई के लिए बनाई थीं।</p><p>राजस्थान के शुष्क व अर्ध-शुष्क क्षेत्रों (विशेषकर बीकानेर, फलोदी और बाड़मेर) में लगभग हर घर में पीने का पानी संग्रहीत करने के लिए भूमिगत टैंक अथवा &quot;टांका&quot; (Tankas) बनाए जाते थे। ये टांका मुख्य घर या आँगन में बनाए जाते थे और घरों की ढलवाँ छतों से पाइप द्वारा जुड़े होते थे। छत से आने वाला वर्षा का जल (जिसे राजस्थान में &quot;पालर पानी&quot; अर्थात शुद्धतम प्राकृतिक जल कहा जाता है) इन भूमिगत टैंकों में संग्रहीत होता था और ग्रीष्म ऋतु में भी उपयोग के साथ-साथ भूमिगत कमरों को ठंडा रखने में मदद करता था।</p><ul><li>गुल या कुल (पश्चिमी हिमालय): नदी धारा मोड़कर पहाड़ी ढलानों पर सिंचाई वाहिकाएँ।</li><li>बाढ़ जल वाहिकाएँ (पश्चिम बंगाल के मैदान): सिंचाई के लिए नदियों के बाढ़ जल को मोड़ने की वाहिकाएँ।</li><li>खादीन (जैसलमेर) व जोहड़ (राजस्थान के अन्य भाग): वर्षा जल को खेतों में एकत्र कर मिट्टी को नम रखने व भू-जल संवर्धन के गड्ढे।</li><li>टांका प्रणाली (बीकानेर, फलोदी, बाड़मेर): छत से जुड़े भूमिगत टैंक जिनमें &quot;पालर पानी&quot; (शुद्ध वर्षा जल) संग्रहीत होता है।</li><li>बाँस ड्रिप सिंचाई प्रणाली (मेघालय): लगभग 200 वर्ष पुरानी विधि जिसमें बाँस के पाइपों द्वारा झरनों व नदियों के जल को सैकड़ों मीटर दूर पौधों की जड़ों तक बूँद-बूँद पहुँचाया जाता है।</li></ul><h3>5. आधुनिक वर्षा जल संग्रहण: तमिलनाडु और गेंडाथूर (कर्नाटक)</h3><p>यद्यपि पश्चिमी राजस्थान में इंदिरा गांधी नहर से बारहमासी पेयजल उपलब्ध होने के कारण टांका प्रणाली का प्रचलन कुछ कम हुआ है, फिर भी कुछ परिवार नल के पानी का स्वाद पसंद न करने के कारण आज भी टांका बनाए रखते हैं। दूसरी ओर भारत के कई ग्रामीण और शहरी क्षेत्रों में छत वर्षा जल संग्रहण तेजी से लोकप्रिय हो रहा है।</p><p>कर्नाटक के मैसूर जिले के एक सुदूर पिछड़े गाँव &quot;गेंडाथूर&quot; (Gendathur) में ग्रामीणों ने अपने घर में जल आवश्यकता पूरी करने के लिए छत वर्षा जल संग्रहण की व्यवस्था की है। लगभग 200 घरों में यह व्यवस्था स्थापित है और इस गाँव ने वर्षा जल संपन्न गाँव की ख्याति अर्जित की है—यहाँ प्रति घर 80% संग्रहण दक्षता के साथ सालाना लगभग 50,000 लीटर जल एकत्र कर लिया जाता है। तमिलनाडु भारत का पहला ऐसा राज्य है जिसने पूरे राज्य में हर घर के लिए छत वर्षा जल संग्रहण ढाँचा बनाना कानूनी रूप से अनिवार्य कर दिया है और दोषी व्यक्तियों पर कानूनी कार्रवाई का प्रावधान किया है।</p><ul><li>गेंडाथूर (मैसूर, कर्नाटक): ~200 घरों में छत वर्षा जल संग्रहण; 1,000 मिमी वार्षिक वर्षा व 80% दक्षता से प्रति घर ~50,000 लीटर जल संचय।</li><li>शिलांग (मेघालय): चेरापूँजी व मॉसिनराम से मात्र 55 किमी दूर होते हुए भी जल संकट के कारण लगभग हर घर में छत वर्षा जल संग्रहण।</li><li>तमिलनाडु कानून: पूरे राज्य में सभी घरों के लिए छत वर्षा जल संग्रहण (Rooftop Rainwater Harvesting) अनिवार्य करने वाला प्रथम राज्य।</li><li>पुनर्भरण तकनीक: हैंडपंप व परित्यक्त कुओं के माध्यम से छत के जल को सीधे भूमिगत जल स्तर के पुनर्भरण में प्रयुक्त करना।</li></ul><h3>भारत की पारंपरिक जल संग्रहण प्रणालियाँ एवं प्रमुख बाँध परियोजनाएँ</h3><table><thead><tr><th>प्रणाली / परियोजना</th><th>राज्य / नदी बेसिन</th><th>मुख्य विशेषता / उपयोग</th></tr></thead><tbody><tr><td>गुल या कुल (Guls/Kuls)</td><td>पश्चिमी हिमालय (हिमाचल/उत्तराखंड)</td><td>पहाड़ी नदियों की धारा मोड़कर सिंचाई की वाहिकाएँ</td></tr><tr><td>टांका (Tankas)</td><td>राजस्थान (बीकानेर, फलोदी, बाड़मेर)</td><td>छत से जुड़े भूमिगत टैंक; &quot;पालर पानी&quot; (शुद्ध वर्षा जल) का संचय</td></tr><tr><td>खादीन व जोहड़</td><td>राजस्थान (जैसलमेर व अन्य क्षेत्र)</td><td>खेतों में वर्षा जल संचय कर मिट्टी में नमी व भू-जल संवर्धन</td></tr><tr><td>बाँस ड्रिप सिंचाई</td><td>मेघालय (~200 वर्ष पुरानी)</td><td>बाँस के पाइपों से झरनों का पानी सीधे पौधों की जड़ों तक</td></tr><tr><td>भाखड़ा-नांगल परियोजना</td><td>सतलुज-व्यास नदी बेसिन</td><td>जल विद्युत उत्पादन एवं सिंचाई का समन्वय</td></tr><tr><td>हीराकुड परियोजना</td><td>महानदी बेसिन (ओडिशा)</td><td>जल संरक्षण और बाढ़ नियंत्रण का एकीकृत मॉडल</td></tr></tbody></table><h3>केस-अध्ययन और एनसीईआरटी विश्लेषण</h3><h4>केस-1: नर्मदा बचाओ आंदोलन — विकास बनाम विस्थापन</h4><p>नर्मदा बचाओ आंदोलन एक गैर-सरकारी संगठन (NGO) द्वारा चलाया गया जन-आंदोलन है जिसने गुजरात में नर्मदा नदी पर बनाए जा रहे सरदार सरोवर बाँध के विरुद्ध जनजातीय लोगों, किसानों, पर्यावरणविदों और मानवाधिकार कार्यकर्ताओं को लामबंद किया। प्रारंभ में यह जंगलों के जलमग्न होने के पर्यावरणीय मुद्दे पर केंद्रित था, परंतु बाद में इसका मुख्य लक्ष्य विस्थापित गरीब लोगों को सरकार से संपूर्ण पुनर्वास सुविधाएँ दिलाना बन गया।</p><h4>केस-2: गेंडाथूर (कर्नाटक) और तमिलनाडु — छत वर्षा जल क्रांति</h4><p>मैसूर (कर्नाटक) के गेंडाथूर गाँव में लगभग 200 घरों ने छत वर्षा जल संग्रहण प्रणाली अपनाई है। 1,000 मिमी वार्षिक वर्षा और 80% संग्रहण दक्षता के आधार पर प्रत्येक घर लगभग 50,000 लीटर जल सालाना बचाता है, अर्थात पूरा गाँव हर वर्ष लगभग 1,00,00,000 (1 करोड़) लीटर पानी एकत्र करता है। वहीं तमिलनाडु ने पूरे राज्य में हर घर के लिए छत वर्षा जल संग्रहण अनिवार्य बनाकर कानूनी मिसाल कायम की है।</p><h3>हल किए गए बोर्ड परीक्षा प्रश्न (2 अंक एवं 5 अंक)</h3><h4>प्रश्न 1 (2 अंक): जल दुर्लभता क्या है? इसके दो मुख्य कारण लिखिए।</h4><p>व्यक्ति की आवश्यकताओं के लिए पर्याप्त मात्रा व स्वच्छ गुणवत्ता वाले जल की कमी जल दुर्लभता कहलाती है।</p><ul><li>मात्रात्मक कारण: बढ़ती जनसंख्या, कुओं-नलकूपों द्वारा सिंचाई के लिए भू-जल का अति-शोषण तथा शहरीकरण-औद्योगीकरण।</li><li>गुणात्मक कारण: घरेलू व औद्योगिक अपशिष्ट, कीटनाशक और रासायनिक उर्वरक द्वारा जल का प्रदूषित होना।</li></ul><h4>प्रश्न 2 (2 अंक): राजस्थान के अर्ध-शुष्क क्षेत्रों में वर्षा जल संग्रहण किस प्रकार किया जाता है?</h4><p>राजस्थान के बीकानेर, फलोदी और बाड़मेर में भूमिगत &quot;टांका&quot; तथा जैसलमेर में &quot;खादीन&quot; व अन्य भागों में &quot;जोहड़&quot; बनाए जाते हैं:</p><ul><li>टांका: घरों के आँगन में बने भूमिगत टैंक जो ढलवाँ छतों से पाइप द्वारा जुड़कर &quot;पालर पानी&quot; (शुद्ध वर्षा जल) संचित करते हैं।</li><li>खादीन व जोहड़: खेतों में वर्षा जल रोककर मिट्टी को नम रखने व भू-जल संवर्धन हेतु बनाए गए पारंपरिक जल संरचनाएँ।</li></ul><h4>प्रश्न 3 (5 अंक): बहुउद्देशीय नदी परियोजनाओं से होने वाले लाभों और हानियों (विवादों) की तुलना कीजिए।</h4><p>स्वतंत्रता के बाद सिंचाई, बिजली व बाढ़ नियंत्रण के लिए बहुउद्देशीय बाँध बनाए गए, किंतु उनके पर्यावरणीय व सामाजिक दुष्परिणाम भी सामने आए हैं:</p><ul><li>लाभ (1) सिंचाई एवं हरित कृषि: शुष्क मौसम में नहरों द्वारा कृषि भूमि को जल उपलब्ध कराना।</li><li>लाभ (2) जल विद्युत व आपूर्ति: स्वच्छ बिजली उत्पादन तथा घरेलू-औद्योगिक पेयजल आपूर्ति।</li><li>लाभ (3) बाढ़ नियंत्रण, नौचालन व मत्स्य पालन: भाखड़ा-नांगल और हीराकुड जैसी परियोजनाएँ।</li><li>हानि (1) नदी पारिस्थितिकी क्षति: प्राकृतिक बहाव व तलछट रुकना, जलीय जीवों के प्रजनन प्रवासन में अवरोध।</li><li>हानि (2) विस्थापन व जन-विरोध: स्थानीय समुदायों की जमीन व आजीविका छिनना (नर्मदा बचाओ व टिहरी आंदोलन)।</li><li>हानि (3) बाढ़ व अंतर्राज्यीय विवाद: तलछट जमने से अचानक पानी छोड़ने पर बाढ़ आना तथा कृष्णा-गोदावरी जैसे जल विवाद।</li></ul><h3>प्रमुख शब्दावली एवं परीक्षा-पयोगी तथ्य</h3><ul><li><strong>बहुउद्देशीय परियोजना (Multipurpose Project):</strong> बाँध द्वारा सिंचाई, जल विद्युत, बाढ़ नियंत्रण, जल आपूर्ति व मत्स्य पालन जैसे अनेक उद्देश्यों की एक साथ पूर्ति।</li><li><strong>गुल या कुल (Guls/Kuls):</strong> पश्चिमी हिमालय में पहाड़ी नदियों की धारा मोड़कर खेती के लिए बनाई गई सिंचाई वाहिकाएँ।</li><li><strong>टांका (Tanka):</strong> राजस्थान के घरों में छत वर्षा जल (&quot;पालर पानी&quot;) एकत्र करने हेतु बना भूमिगत टैंक।</li><li><strong>पालर पानी (Palar Pani):</strong> राजस्थान के कुछ भागों में वर्षा जल को कहा जाने वाला शब्द, जिसे प्राकृतिक जल का शुद्धतम रूप मानते हैं।</li><li><strong>बाँस ड्रिप सिंचाई (Bamboo Drip):</strong> मेघालय में बाँस पाइपों से झरनों के पानी को बूँद-बूँद पौधों तक पहुँचाने की 200 वर्ष पुरानी प्रणाली।</li><li><strong>नर्मदा बचाओ आंदोलन:</strong> सरदार सरोवर बाँध के विरुद्ध पर्यावरण रक्षा और विस्थापितों के पुनर्वास के लिए चलाया गया जन-आंदोलन।</li></ul><h3>आम गलतियाँ और उत्तर लिखते समय सावधानियाँ</h3><div style=\"border:2px solid #dc2626;padding:10px 14px;border-radius:8px\"><ul><li>पृथ्वी पर 71% जल होने के बावजूद मीठा जल केवल ~2.5% है, न कि 30% या 50%।</li><li>हीराकुड बाँध &quot;महानदी&quot; (ओडिशा) पर है और भाखड़ा-नांगल &quot;सतलुज&quot; पर—इनकी नदियाँ न बदलें।</li><li>बाँस ड्रिप सिंचाई &quot;मेघालय&quot; की प्रणाली है, जबकि &quot;गुल/कुल&quot; पश्चिमी हिमालय और &quot;टांका/खादीन&quot; राजस्थान की हैं।</li><li>पूरे राज्य में छत वर्षा जल संग्रहण अनिवार्य करने वाला पहला राज्य &quot;तमिलनाडु&quot; है (कर्नाटक का गेंडाथूर गाँव स्वैच्छिक सामुदायिक मॉडल है)।</li></ul></div><h3>परीक्षा-दृष्टि: मुख्य बिंदु एवं त्वरित पुनरावृत्ति</h3><div style=\"border:2px solid #2563eb;padding:10px 14px;border-radius:8px\"><ul><li>जवाहरलाल नेहरू का कथन (&quot;बाँध आधुनिक भारत के मंदिर हैं&quot;) और प्राचीन जल निर्माण (हौज खास—14वीं सदी, भोपाल झील—11वीं सदी) याद रखें।</li><li>जल दुर्लभता के दोनों पक्ष—मात्रात्मक (अति-शोषण) और गुणात्मक (प्रदूषण)—अवश्य लिखें।</li><li>पालर पानी (वर्षा जल), गेंडाथूर (200 घर, ~50,000 लीटर/घर) और मेघालय (बाँस ड्रिप) बोर्ड के पसंदीदा 1-अंक प्रश्न हैं।</li></ul></div><h3>Expanded Section 5</h3><p>This section provides analysis of the social science chapter's content and historical significance. The chapter covers important events and themes that have shaped society.</p><p>Students can benefit from understanding the context, causes, and consequences of the historical events discussed.</p>",
+ "fullNotesHtmlEn": "<h2>Water Resources</h2><p>Three-fourth of the Earth's surface is covered with water, yet only a tiny proportion is usable freshwater. Nearly 96.5 per cent of the total volume of world's water exists as oceans and only 2.5 per cent as freshwater, of which nearly 70 per cent occurs as ice sheets and glaciers in Antarctica, Greenland and mountainous regions, while a little less than 30 per cent is stored as groundwater. India receives nearly 4 per cent of global precipitation and ranks 133rd in the world in terms of water availability per person per annum.</p><p>Although water is continually renewed and recharged through the hydrological cycle, growing population, intensive agriculture, rapid urbanisation, industrialisation and water pollution are causing severe water scarcity. For board exams, multipurpose river valley projects (merits vs demerits), Narmada Bachao Andolan, major dam-river pairs, and traditional rainwater harvesting systems (Tankas, Khadins, Johads, Guls/Kuls, Bamboo drip) are high-yield topics.</p><h3>1. Quantitative and Qualitative Causes of Water Scarcity</h3><p>Water scarcity is not confined to low-rainfall deserts like Rajasthan; it often results from over-exploitation, excessive use and unequal access to water among different social groups. A large population requires more water not only for domestic use but also to produce more food. To facilitate higher food-grain production, water resources are over-exploited to expand irrigated areas for dry-season agriculture, causing groundwater levels to fall steadily through private wells and tube-wells.</p><p>Post-independent India witnessed intensive industrialisation and urbanisation. Industries are heavy users of water and also require power—much of which comes from hydroelectric energy. Multiplying urban centres with dense populations and urban housing societies using private groundwater pumping devices further deplete fragile resources. Moreover, water scarcity has a qualitative dimension: even where water is ample, domestic and industrial wastes, chemicals, pesticides and fertilisers pollute water, making it hazardous for human use.</p><ul><li>Quantitative causes: Rising population demand, over-exploitation of groundwater via wells/tube-wells, rapid urbanisation and industrial consumption.</li><li>Unequal access: Disparities in water availability across different socio-economic groups.</li><li>Qualitative causes: Contamination by domestic sewage, industrial effluents, chemical fertilisers and pesticides.</li><li>Global context: India receives ~4% of global precipitation and ranks 133rd in per-person annual water availability (Falkenmark norm: &lt; 1,000 cubic metres = water stress).</li></ul><h3>2. Multipurpose River Projects and Integrated Water Management</h3><p>Ancient India possessed sophisticated hydraulic structures: in the 1st century B.C., Sringaverapura near Allahabad had a channel system harvesting Ganga floodwaters; during Chandragupta Maurya's reign, dams, lakes and irrigation systems were extensively built; sophisticated irrigation works existed in Kalinga (Odisha), Nagarjunakonda (Andhra Pradesh), Bennur (Karnataka) and Kolhapur (Maharashtra); the 11th century saw Bhopal Lake, and in the 14th century Iltutmish constructed Hauz Khas in Delhi for Siri Fort.</p><p>In modern India, dams are built not just for irrigation but for electricity generation, domestic and industrial water supply, flood control, recreation, inland navigation and fish breeding—hence called multi-purpose projects. For example, the Bhakra-Nangal project in the Sutlej-Beas basin integrates hydel power and irrigation, while the Hirakud project in the Mahanadi basin combines water conservation with flood control. Jawaharlal Nehru proudly proclaimed dams as the &quot;temples of modern India&quot;.</p><ul><li>Dam: A barrier across flowing water that obstructs, directs or retards the flow, often creating a reservoir, lake or impoundment.</li><li>Multiple objectives: Irrigation + hydroelectricity + flood control + water supply + inland navigation + pisciculture.</li><li>Major Indian projects: Bhakra-Nangal (Sutlej), Hirakud (Mahanadi), Damodar Valley, Tehri (Bhagirathi), Sardar Sarovar (Narmada), Nagarjuna Sagar (Krishna), Kosi &amp; Son canals (Bihar).</li></ul><h3>3. Controversies, Ecological Impacts &amp; Movements Against Big Dams</h3><p>In recent years, multi-purpose projects and large dams have come under intense scrutiny and opposition. Regulating and damming rivers affects their natural flow, causing poor sediment flow and excessive sedimentation at the bottom of the reservoir, resulting in rockier stream beds and poorer habitats for aquatic life. Dams also fragment rivers, making it difficult for aquatic fauna to migrate, especially for spawning.</p><p>Reservoirs created on floodplains submerge existing vegetation and soil, leading to decomposition over time. Large dams have caused massive displacement of local communities, depriving them of land and livelihoods—sparking movements like &quot;Narmada Bachao Andolan&quot; (against Sardar Sarovar Dam) and &quot;Tehri Dam Andolan&quot;. Ironically, dams built to control floods have triggered floods due to sedimentation and sudden releases during heavy rain (e.g., Maharashtra and Gujarat in 2006), induced earthquakes, caused waterborne diseases, and sparked inter-state disputes like Krishna-Godavari.</p><ul><li>Ecological impact: Impeded natural flow, reservoir sedimentation, rockier riverbeds and blocked migration for spawning aquatic fauna.</li><li>Social displacement: Loss of land, livelihood and control over resources for local and tribal people (Narmada Bachao &amp; Tehri movements).</li><li>Cropping shift: Assured irrigation encouraged water-intensive and commercial crops, causing soil salinisation.</li><li>Floods &amp; disputes: Sedimented reservoirs fail to check peak floods; inter-state water disputes (e.g. Krishna-Godavari, Cauvery) intensify.</li></ul><h3>4. Traditional Rainwater Harvesting Systems in India</h3><p>Given the disadvantages and rising resistance against multi-purpose projects, water harvesting systems are viewed as a socio-economically and environmentally viable alternative. Ancient India possessed an extraordinary tradition of water-harvesting systems tailored to local ecological conditions. In hill and mountainous regions, people built diversion channels like the &quot;Guls&quot; or &quot;Kuls&quot; of the Western Himalayas for agriculture.</p><p>In semi-arid and arid regions of Rajasthan—particularly Bikaner, Phalodi and Barmer—almost all houses traditionally had underground tanks or &quot;Tankas&quot; for storing drinking water. Built inside the main house or courtyard and connected to sloping roofs via pipes, Tankas stored &quot;Palar Pani&quot; (rainwater, considered the purest form of natural water) for dry summers and even helped cool adjacent underground rooms during peak heat.</p><ul><li>Guls or Kuls (Western Himalayas): Diversion channels from hill streams for irrigation.</li><li>Inundation channels (Floodplains of Bengal): Channels built to divert floodwaters to irrigate fields.</li><li>Khadins (Jaisalmer) &amp; Johads (other parts of Rajasthan): Agricultural fields converted into rain-fed storage structures to moisten soil.</li><li>Tankas (Bikaner, Phalodi, Barmer): Underground tanks connected to rooftops storing &quot;Palar Pani&quot; (purest rainwater).</li><li>Bamboo Drip Irrigation (Meghalaya): 200-year-old system using bamboo pipes to tap stream/spring water and deliver ~20–80 drops/min at plant roots.</li></ul><h3>5. Modern Rainwater Harvesting: Tamil Nadu &amp; Gendathur (Karnataka)</h3><p>Although rooftop rainwater harvesting is declining in western Rajasthan due to perennial drinking water availability from the Indira Gandhi Canal, some households still maintain Tankas because they dislike the taste of tap water. Meanwhile, in many rural and urban parts of India, rooftop rainwater harvesting is rapidly gaining ground.</p><p>In Gendathur, a remote backward village in Mysuru, Karnataka, villagers installed rooftop rainwater harvesting systems in nearly 200 households, earning the rare distinction of being rich in rainwater. With 1,000 mm annual rainfall and 80% collection efficiency, each house harvests about 50,000 litres annually. Moreover, Tamil Nadu is the first state in India to make rooftop rainwater harvesting structures compulsory for all houses across the state, with legal provisions to punish defaulters.</p><ul><li>Gendathur (Mysuru, Karnataka): ~200 households harvesting ~50,000 litres/house annually (80% efficiency, 1,000 mm rain).</li><li>Shillong (Meghalaya): Despite being ~55 km from Cherrapunjee and Mawsynram, acute water shortage led nearly every household to adopt rooftop harvesting.</li><li>Tamil Nadu Mandate: First Indian state to make rooftop rainwater harvesting legally compulsory for every house.</li><li>Groundwater recharge: Rooftop water is also channelled into abandoned dugwells and handpumps for aquifer recharge.</li></ul><h3>Traditional Water Harvesting Systems &amp; Major Dam Projects in India</h3><table><thead><tr><th>System / Project</th><th>State / River Basin</th><th>Key Feature / Purpose</th></tr></thead><tbody><tr><td>Guls or Kuls</td><td>Western Himalayas</td><td>Diversion channels carrying mountain stream water for agriculture</td></tr><tr><td>Tankas</td><td>Rajasthan (Bikaner, Phalodi, Barmer)</td><td>Underground rooftop-linked tanks storing pure rainwater (&quot;Palar Pani&quot;)</td></tr><tr><td>Khadins &amp; Johads</td><td>Rajasthan (Jaisalmer &amp; arid belt)</td><td>Rain-fed storage structures moistening agricultural fields</td></tr><tr><td>Bamboo Drip Irrigation</td><td>Meghalaya (~200-year-old)</td><td>Bamboo pipes tapping hill springs to drip water directly at plant roots</td></tr><tr><td>Bhakra-Nangal Project</td><td>Sutlej-Beas basin</td><td>Integrates hydel power generation and irrigation</td></tr><tr><td>Hirakud Project</td><td>Mahanadi basin (Odisha)</td><td>Integrates water conservation with flood control</td></tr></tbody></table><h3>Case Studies & NCERT Data Analysis</h3><h4>Case 1: Narmada Bachao Andolan — Development vs Displacement</h4><p>Narmada Bachao Andolan is a non-governmental organisation (NGO) that mobilised tribal people, farmers, environmentalists and human rights activists against the Sardar Sarovar Dam built across the Narmada river in Gujarat. Initially focused on environmental issues of submerging trees, it later refocused on securing full rehabilitation facilities from the government for displaced local people.</p><h4>Case 2: Gendathur (Karnataka) &amp; Tamil Nadu — Rooftop Rainwater Revolution</h4><p>In Gendathur village (Mysuru, Karnataka), nearly 200 households installed rooftop rainwater harvesting systems. With 1,000 mm annual precipitation and 80% collection efficiency, each home harvests about 50,000 litres per year, generating 10,000,000 litres annually for the village. Meanwhile, Tamil Nadu became the first Indian state to make rooftop rainwater harvesting mandatory for all houses by law.</p><h3>Solved Board Exam Questions (2 Marks & 5 Marks)</h3><h4>Q1 (2 Marks): What is water scarcity and what are its two main causes?</h4><p>Water scarcity is the shortage of sufficient and clean usable water to meet human and ecological needs.</p><ul><li>Quantitative causes: Growing population, over-exploitation of groundwater for irrigated agriculture, rapid urbanisation and industrialisation.</li><li>Qualitative causes: Pollution of water bodies by domestic and industrial wastes, chemicals, pesticides and fertilisers.</li></ul><h4>Q2 (2 Marks): Discuss how rainwater harvesting in semi-arid regions of Rajasthan is carried out.</h4><p>In semi-arid regions of Rajasthan, traditional underground Tankas, Khadins and Johads harvest rainwater:</p><ul><li>Tankas (Bikaner, Phalodi, Barmer): Underground courtyard tanks connected to sloping roofs via pipes storing pure &quot;Palar Pani&quot;.</li><li>Khadins (Jaisalmer) &amp; Johads: Rain-fed storage structures in agricultural fields that moisten soil and recharge groundwater.</li></ul><h4>Q3 (5 Marks): Compare the advantages and disadvantages of multi-purpose river projects.</h4><p>Multi-purpose river projects were envisioned for integrated water management, but they carry significant ecological and social costs:</p><ul><li>Merit 1 — Irrigation &amp; agriculture: Enables dry-season farming through extensive canal networks.</li><li>Merit 2 — Hydroelectricity &amp; supply: Generates clean power and supplies domestic/industrial water.</li><li>Merit 3 — Flood control, navigation &amp; fisheries: E.g., Bhakra-Nangal and Hirakud projects.</li><li>Demerit 1 — River ecology damage: Stops natural sediment flow, makes riverbeds rockier and blocks aquatic migration.</li><li>Demerit 2 — Social displacement: Submerges forests/villages and displaces locals (sparking Narmada Bachao &amp; Tehri movements).</li><li>Demerit 3 — Induced floods &amp; disputes: Sedimented reservoirs trigger floods during heavy rain and cause inter-state disputes like Krishna-Godavari.</li></ul><h3>Key Terms & Constitutional / Policy Facts</h3><ul><li><strong>Multipurpose Project:</strong> Dam system integrating irrigation, hydroelectricity, flood control, water supply, navigation and fisheries.</li><li><strong>Guls or Kuls:</strong> Diversion channels built by people in the Western Himalayas for agricultural irrigation.</li><li><strong>Tanka:</strong> Underground tank in arid Rajasthan connected to sloping roofs to store drinking rainwater.</li><li><strong>Palar Pani:</strong> Local term in Rajasthan for rainwater, considered the purest form of natural water.</li><li><strong>Bamboo Drip Irrigation:</strong> 200-year-old Meghalaya technique using bamboo pipes to channel spring water drop-by-drop to plant roots.</li><li><strong>Narmada Bachao Andolan:</strong> Social movement against Sardar Sarovar Dam demanding environmental protection and full rehabilitation of displaced people.</li></ul><h3>Common Mistakes & Answer Traps to Avoid</h3><div style=\"border:2px solid #dc2626;padding:10px 14px;border-radius:8px\"><ul><li>Only ~2.5% of Earth's total water is freshwater (and ~70% of that is locked in ice/glaciers).</li><li>Do not mix dam-river pairs: Hirakud is on Mahanadi (Odisha); Bhakra-Nangal is on Sutlej; Sardar Sarovar is on Narmada.</li><li>Bamboo drip irrigation belongs to Meghalaya, Guls/Kuls to Western Himalayas, and Tankas/Khadins to Rajasthan.</li><li>Tamil Nadu (NOT Karnataka) is the first state to legally mandate rooftop rainwater harvesting statewide.</li></ul></div><h3>Board Exam Pointers & Quick Revision Checklist</h3><div style=\"border:2px solid #2563eb;padding:10px 14px;border-radius:8px\"><ul><li>Remember Nehru's quote (&quot;temples of modern India&quot;) and ancient structures (Bhopal Lake 11th c., Hauz Khas 14th c.).</li><li>Always explain both quantitative (over-exploitation) and qualitative (pollution) aspects of water scarcity.</li><li>Palar Pani, Gendathur (~50,000 L/house) and Meghalaya bamboo drip irrigation are frequent MCQ targets.</li></ul></div>",
+ "unitLabelEn": "Unit II · Geography: Contemporary India-II",
+ "ncertTopics": [
+  {
+   "id": "socialscience10-8-t1",
+   "code": "8.1",
+   "titleHi": "जल संसाधन — मुख्य अवधारणाएँ",
+   "titleEn": "Water Resources — Key Concepts",
+   "subTopics": [
+    {
+     "id": "socialscience10-8-t1-s1",
+     "code": "8.1.1",
+     "titleHi": "जल संसाधन",
+     "titleEn": "Water Resources"
+    },
+    {
+     "id": "socialscience10-8-t1-s2",
+     "code": "8.1.2",
+     "titleHi": "बाँध",
+     "titleEn": "Dam"
+    },
+    {
+     "id": "socialscience10-8-t1-s3",
+     "code": "8.1.3",
+     "titleHi": "नहर सिंचाई",
+     "titleEn": "Canal Irrigation"
+    },
+    {
+     "id": "socialscience10-8-t1-s4",
+     "code": "8.1.4",
+     "titleHi": "कुएँ और ट्यूबवेल",
+     "titleEn": "Wells and Tubewells"
+    }
+   ]
+  },
+  {
+   "id": "socialscience10-8-t2",
+   "code": "8.2",
+   "titleHi": "जल संसाधन — प्रमुख तथ्य",
+   "titleEn": "Water Resources — Important Facts",
+   "subTopics": [
+    {
+     "id": "socialscience10-8-t2-s1",
+     "code": "8.2.1",
+     "titleHi": "जल संरक्षण",
+     "titleEn": "Water Conservation"
+    },
+    {
+     "id": "socialscience10-8-t2-s2",
+     "code": "8.2.2",
+     "titleHi": "बहुउद्देशीय परियोजनाएँ",
+     "titleEn": "Multipurpose Projects"
+    },
+    {
+     "id": "socialscience10-8-t2-s3",
+     "code": "8.2.3",
+     "titleHi": "भूमिगत जल स्तर",
+     "titleEn": "Groundwater Table"
+    },
+    {
+     "id": "socialscience10-8-t2-s4",
+     "code": "8.2.4",
+     "titleHi": "जल विवाद",
+     "titleEn": "Water Disputes"
+    }
+   ]
+  }
+ ],
+ "diagram": {
+  "title": "जल संकट, बहुउद्देशीय परियोजनाएँ एवं वर्षा जल संग्रहण",
+  "titleEn": "Water Scarcity, Multipurpose Projects & Rainwater Harvesting",
+  "caption": "जल दुर्लभता के कारण, बाँधों के लाभ-विवाद और भारत की पारंपरिक वर्षा जल संग्रहण प्रणालियाँ।",
+  "captionEn": "Causes of water scarcity, benefits and debates of dams, and traditional rainwater harvesting systems of India.",
+  "svgMarkup": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 340\" width=\"100%\"><defs><marker id=\"arr\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 z\" fill=\"#475569\"/></marker></defs><rect x=\"2\" y=\"2\" width=\"716\" height=\"336\" rx=\"12\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><text x=\"360\" y=\"30\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#0f172a\">जल संसाधन प्रबंधन एवं पारंपरिक संग्रहण (Water Management)</text><text x=\"360\" y=\"50\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"#475569\">पृथ्वी का 71% भाग जल · मीठा जल ~2.5% · जवाहरलाल नेहरू: &quot;बाँध आधुनिक भारत के मंदिर&quot;</text><line x1=\"230\" y1=\"112\" x2=\"258\" y2=\"112\" stroke=\"#475569\" stroke-width=\"2\" marker-end=\"url(#arr)\"/><line x1=\"462\" y1=\"112\" x2=\"490\" y2=\"112\" stroke=\"#475569\" stroke-width=\"2\" marker-end=\"url(#arr)\"/><rect x=\"26\" y=\"72\" width=\"204\" height=\"86\" rx=\"8\" fill=\"#fff1f2\" stroke=\"#e11d48\" stroke-width=\"1.8\"/><text x=\"128\" y=\"93\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#9f1239\">जल दुर्लभता के कारण</text><text x=\"128\" y=\"112\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">अति-शोषण, असमान वितरण,</text><text x=\"128\" y=\"128\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">शहरीकरण व औद्योगीकरण,</text><text x=\"128\" y=\"144\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">रासायनिक/घरेलू जल प्रदूषण</text><rect x=\"258\" y=\"72\" width=\"204\" height=\"86\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><text x=\"360\" y=\"93\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#1e3a8a\">बहुउद्देशीय बाँध परियोजनाएँ</text><text x=\"360\" y=\"112\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">भाखड़ा-नांगल (सतलुज),</text><text x=\"360\" y=\"128\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">हीराकुड (महानदी),</text><text x=\"360\" y=\"144\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">दामोदर, टिहरी व सरदार सरोवर</text><rect x=\"490\" y=\"72\" width=\"204\" height=\"86\" rx=\"8\" fill=\"#fefce8\" stroke=\"#ca8a04\" stroke-width=\"1.8\"/><text x=\"592\" y=\"93\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#854d0e\">विरोध व पारिस्थितिक चिंता</text><text x=\"592\" y=\"112\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">प्राकृतिक बहाव व तलछट रुकना,</text><text x=\"592\" y=\"128\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">स्थानीय लोगों का विस्थापन,</text><text x=\"592\" y=\"144\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">नर्मदा बचाओ व टिहरी आंदोलन</text><rect x=\"26\" y=\"186\" width=\"158\" height=\"114\" rx=\"8\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.8\"/><text x=\"105\" y=\"207\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#166534\">गुल या कुल (हिमालय)</text><text x=\"105\" y=\"226\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">पहाड़ी क्षेत्रों में सिंचाई</text><text x=\"105\" y=\"242\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">हेतु नदी धारा मोड़कर</text><text x=\"105\" y=\"258\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">छोटी वाहिकाएँ बनाना</text><rect x=\"196\" y=\"186\" width=\"158\" height=\"114\" rx=\"8\" fill=\"#ecfeff\" stroke=\"#0891b2\" stroke-width=\"1.8\"/><text x=\"275\" y=\"207\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#155e75\">टांका व जोहड़ (राजस्थान)</text><text x=\"275\" y=\"226\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">बीकानेर, फलोदी, बाड़मेर में</text><text x=\"275\" y=\"242\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">भूमिगत टैंक (पालर पानी)</text><text x=\"275\" y=\"258\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">खादीन (जैसलमेर)</text><rect x=\"366\" y=\"186\" width=\"158\" height=\"114\" rx=\"8\" fill=\"#f5f3ff\" stroke=\"#7c3aed\" stroke-width=\"1.8\"/><text x=\"445\" y=\"207\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#5b21b6\">बाँस ड्रिप (मेघालय)</text><text x=\"445\" y=\"226\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">200 वर्ष पुरानी प्रणाली</text><text x=\"445\" y=\"242\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">बाँस पाइपों से झरनों का</text><text x=\"445\" y=\"258\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">पानी पौधों की जड़ों तक</text><rect x=\"536\" y=\"186\" width=\"158\" height=\"114\" rx=\"8\" fill=\"#fff7ed\" stroke=\"#ea580c\" stroke-width=\"1.8\"/><text x=\"615\" y=\"207\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#9a3412\">तमिलनाडु मॉडल</text><text x=\"615\" y=\"226\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">प्रत्येक घर में छत वर्षा</text><text x=\"615\" y=\"242\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">जल संग्रहण अनिवार्य करने</text><text x=\"615\" y=\"258\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">वाला पहला भारतीय राज्य</text><text x=\"360\" y=\"324\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#334155\">जलीय चक्र सतत नवीकरण करता है, फिर भी गुणवत्ता व संरक्षण के बिना जल संकट बढ़ता है</text></svg>"
+ },
+ "expected2027": {
+  "weightage": "3–4 अंक",
+  "weightageEn": "3–4 Marks",
+  "mcqs": 2,
+  "shortQuestions": 2,
+  "longQuestions": 1,
+  "priorityTopics": [
+   "जल दुर्लभता के मात्रात्मक व गुणात्मक कारण (अति-शोषण व प्रदूषण)",
+   "बहुउद्देशीय नदी परियोजनाओं के लाभ एवं पर्यावरणीय/सामाजिक हानियाँ",
+   "प्रमुख बाँध व नदियाँ: भाखड़ा-नांगल (सतलुज), हीराकुड (महानदी), सरदार सरोवर (नर्मदा), कोसी-सोन (बिहार)",
+   "वर्षा जल संग्रहण की पारंपरिक विधियाँ: गुल/कुल, टांका, खादीन, जोहड़, बाँस ड्रिप सिंचाई",
+   "तमिलनाडु में छत वर्षा जल संग्रहण कानून व गेंडाथूर (कर्नाटक) उदाहरण"
+  ],
+  "priorityTopicsEn": [
+   "Quantitative and qualitative causes of water scarcity (over-exploitation and pollution)",
+   "Advantages and ecological/social drawbacks of multipurpose river projects",
+   "Major dams and rivers: Bhakra-Nangal (Sutlej), Hirakud (Mahanadi), Sardar Sarovar (Narmada)",
+   "Traditional rainwater harvesting: Guls/Kuls, Tankas, Khadins, Johads, Bamboo drip irrigation",
+   "Mandatory rooftop rainwater harvesting in Tamil Nadu and Gendathur (Karnataka) case"
+  ]
+ }
 }

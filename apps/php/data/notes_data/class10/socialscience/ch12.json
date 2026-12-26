@@ -1,1033 +1,1115 @@
 {
-  "id": 12,
-  "unitId": "sst10-u2",
-  "unitLabel": "इकाई II · भूगोल: समकालीन भारत-II",
-  "titleHindi": "राष्ट्रीय अर्थव्यवस्था की जीवन रेखाएँ",
-  "titleEnglish": "Lifelines of National Economy",
-  "bsebMarksRange": "3 अंक",
-  "overview": "इस अध्याय में परिवहन और संचार के साधनों — सड़क, रेल, पाइपलाइन, जलमार्ग और वायुमार्ग — का वर्णन है। राष्ट्रीय एकता में परिवहन की भूमिका बताई गई है।",
-  "overviewEn": "This chapter describes means of transport and communication — road, rail, pipeline, waterways and airways. The role of transport in national unity is explained.",
-  "keyPointGroups": [
-    {
-      "heading": "1. राष्ट्रीय अर्थव्यवस्था की जीवन रेखाएँ — मुख्य अवधारणाएँ",
-      "points": [
-        "सड़क परिवहन: सबसे व्यापक परिवहन साधन जो गाँवों को नगरों से जोड़ता है।",
-        "रेल परिवहन: लंबी दूरी के लिए दूरी और भारी वस्तुओं का प्रमुख साधन जो भारतीय रेल द्वारा संचालित है।",
-        "पाइपलाइन: तरल पदार्थों और गैसों के परिवहन का सुरक्षित साधन जैसे पेट्रोलियम पाइपलाइने।",
-        "जलमार्ग: नदियों और समुद्रों द्वारा वस्तुओं का परिवहन जो सबसे सस्ता साधन है।"
-      ]
-    },
-    {
-      "heading": "2. राष्ट्रीय अर्थव्यवस्था की जीवन रेखाएँ — प्रमुख तथ्य",
-      "points": [
-        "वायुमार्ग: तेज़ किंतु महँगा परिवहन साधन जो दूरस्थ क्षेत्रों को जोड़ता है।",
-        "राष्ट्रीय राजमार्ग: केंद्र सरकार द्वारा निर्मित प्रमुख सड़कें जो राज्यों और बंदरगाहों को जोड़ती हैं।",
-        "संचार: दूरसंचार, डाक और इंटरनेट द्वारा सूचना का आदान-प्रदान।",
-        "पर्यटन: यात्रा द्वारा होने वाली आर्थिक गतिविधि जो रोज़गार के अवसर पैदा करती है।"
-      ]
-    },
-    {
-      "heading": "3. परिवहन, संचार एवं व्यापार के मुख्य बिंदु",
-      "points": [
-        "परिवहन के तीन रूप: स्थल (सड़क, रेल), जल (अंतर्देशीय एवं समुद्री) और वायु।",
-        "स्वर्णिम चतुर्भुज दिल्ली-मुंबई-चेन्नई-कोलकाता को जोड़ता है; उत्तर-दक्षिण गलियारा श्रीनगर-कन्याकुमारी तथा पूर्व-पश्चिम गलियारा सिलचर-पोरबंदर है।",
-        "राष्ट्रीय जलमार्ग: NW-1 गंगा (1620 किमी), NW-2 ब्रह्मपुत्र (891 किमी), NW-3 केरल (205 किमी)।",
-        "संचार के साधन व्यक्तिगत (डाक, दूरसंचार) और जनसंचार (समाचार-पत्र, रेडियो, टीवी, फिल्म, इंटरनेट) हैं।",
-        "व्यापार संतुलन = निर्यात − आयात; आयात अधिक होने पर व्यापार घाटा होता है।",
-        "पत्तन आयात-निर्यात के प्रवेश द्वार हैं; कांडला ज्वारीय तथा कोलकाता नदीय पत्तन है।"
-      ]
-    }
-  ],
-  "keyPointGroupsEn": [
-    {
-      "heading": "1. Lifelines of National Economy — Key Concepts",
-      "points": [
-        "Road Transport: The most widespread means of transport joining villages to towns.",
-        "Rail Transport: The chief means for long distance and heavy goods operated by Indian Railways.",
-        "Pipeline: The safe means of transporting liquids and gases like petroleum pipelines.",
-        "Waterways: Transport of goods through rivers and seas, the cheapest means."
-      ]
-    },
-    {
-      "heading": "2. Lifelines of National Economy — Important Facts",
-      "points": [
-        "Airways: The fast but costly means of transport joining far-off areas.",
-        "National Highways: Major roads built by the central government joining states and ports.",
-        "Communication: Exchange of information through telecom, post and internet.",
-        "Tourism: Economic activity through travel creating employment opportunities."
-      ]
-    },
-    {
-      "heading": "3. Transport, Communication and Trade: Key Points",
-      "points": [
-        "Three modes of transport: land (road, rail), water (inland and sea) and air.",
-        "The Golden Quadrilateral joins Delhi, Mumbai, Chennai and Kolkata; the North-South corridor is Srinagar-Kanyakumari and the East-West corridor Silchar-Porbandar.",
-        "National waterways: NW-1 Ganga (1620 km), NW-2 Brahmaputra (891 km), NW-3 Kerala (205 km).",
-        "Communication is personal (post, telecom) or mass (newspapers, radio, TV, films, internet).",
-        "Balance of trade = exports − imports; a trade deficit arises when imports are larger.",
-        "Ports are gateways of imports and exports; Kandla is a tidal port and Kolkata a riverine port."
-      ]
-    }
-  ],
-  "definitions": [
-    {
-      "term": "सड़क परिवहन",
-      "englishTerm": "Road Transport",
-      "definition": "सबसे व्यापक परिवहन साधन जो गाँवों को नगरों से जोड़ता है।"
-    },
-    {
-      "term": "रेल परिवहन",
-      "englishTerm": "Rail Transport",
-      "definition": "लंबी दूरी के लिए दूरी और भारी वस्तुओं का प्रमुख साधन जो भारतीय रेल द्वारा संचालित है।"
-    },
-    {
-      "term": "पाइपलाइन",
-      "englishTerm": "Pipeline",
-      "definition": "तरल पदार्थों और गैसों के परिवहन का सुरक्षित साधन जैसे पेट्रोलियम पाइपलाइने।"
-    },
-    {
-      "term": "जलमार्ग",
-      "englishTerm": "Waterways",
-      "definition": "नदियों और समुद्रों द्वारा वस्तुओं का परिवहन जो सबसे सस्ता साधन है।"
-    }
-  ],
-  "table": {
-    "title": "राष्ट्रीय अर्थव्यवस्था की जीवन रेखाएँ — मुख्य पद एवं परिभाषाएँ",
-    "headers": [
-      "पद (Term)",
-      "परिभाषा (Definition)"
-    ],
-    "rows": [
-      [
-        "सड़क परिवहन",
-        "सबसे व्यापक परिवहन साधन जो गाँवों को नगरों से जोड़ता है।"
-      ],
-      [
-        "रेल परिवहन",
-        "लंबी दूरी के लिए दूरी और भारी वस्तुओं का प्रमुख साधन जो भारतीय रेल द्वारा संचालित है।"
-      ],
-      [
-        "पाइपलाइन",
-        "तरल पदार्थों और गैसों के परिवहन का सुरक्षित साधन जैसे पेट्रोलियम पाइपलाइने।"
-      ],
-      [
-        "जलमार्ग",
-        "नदियों और समुद्रों द्वारा वस्तुओं का परिवहन जो सबसे सस्ता साधन है।"
-      ],
-      [
-        "वायुमार्ग",
-        "तेज़ किंतु महँगा परिवहन साधन जो दूरस्थ क्षेत्रों को जोड़ता है।"
-      ],
-      [
-        "राष्ट्रीय राजमार्ग",
-        "केंद्र सरकार द्वारा निर्मित प्रमुख सड़कें जो राज्यों और बंदरगाहों को जोड़ती हैं।"
-      ],
-      [
-        "संचार",
-        "दूरसंचार, डाक और इंटरनेट द्वारा सूचना का आदान-प्रदान।"
-      ],
-      [
-        "पर्यटन",
-        "यात्रा द्वारा होने वाली आर्थिक गतिविधि जो रोज़गार के अवसर पैदा करती है।"
-      ]
-    ]
+ "id": 12,
+ "unitId": "sst10-u2",
+ "unitLabel": "इकाई II · भूगोल: समकालीन भारत-II",
+ "titleHindi": "राष्ट्रीय अर्थव्यवस्था की जीवन रेखाएँ",
+ "titleEnglish": "Lifelines of National Economy",
+ "bsebMarksRange": "3 अंक",
+ "overview": "इस अध्याय में परिवहन और संचार के साधनों — सड़क, रेल, पाइपलाइन, जलमार्ग और वायुमार्ग — का वर्णन है। राष्ट्रीय एकता में परिवहन की भूमिका बताई गई है।",
+ "overviewEn": "This chapter describes means of transport and communication — road, rail, pipeline, waterways and airways. The role of transport in national unity is explained.",
+ "keyPointGroups": [
+  {
+   "heading": "1. राष्ट्रीय अर्थव्यवस्था की जीवन रेखाएँ — मुख्य अवधारणाएँ",
+   "points": [
+    "सड़क परिवहन: सबसे व्यापक परिवहन साधन जो गाँवों को नगरों से जोड़ता है।",
+    "रेल परिवहन: लंबी दूरी के लिए दूरी और भारी वस्तुओं का प्रमुख साधन जो भारतीय रेल द्वारा संचालित है।",
+    "पाइपलाइन: तरल पदार्थों और गैसों के परिवहन का सुरक्षित साधन जैसे पेट्रोलियम पाइपलाइने।",
+    "जलमार्ग: नदियों और समुद्रों द्वारा वस्तुओं का परिवहन जो सबसे सस्ता साधन है।"
+   ]
   },
-  "tableEn": {
-    "title": "Lifelines of National Economy — Key Terms & Definitions",
-    "headers": [
-      "Term",
-      "Definition"
-    ],
-    "rows": [
-      [
-        "Road Transport",
-        "The most widespread means of transport joining villages to towns."
-      ],
-      [
-        "Rail Transport",
-        "The chief means for long distance and heavy goods operated by Indian Railways."
-      ],
-      [
-        "Pipeline",
-        "The safe means of transporting liquids and gases like petroleum pipelines."
-      ],
-      [
-        "Waterways",
-        "Transport of goods through rivers and seas, the cheapest means."
-      ],
-      [
-        "Airways",
-        "The fast but costly means of transport joining far-off areas."
-      ],
-      [
-        "National Highways",
-        "Major roads built by the central government joining states and ports."
-      ],
-      [
-        "Communication",
-        "Exchange of information through telecom, post and internet."
-      ],
-      [
-        "Tourism",
-        "Economic activity through travel creating employment opportunities."
-      ]
-    ]
+  {
+   "heading": "2. राष्ट्रीय अर्थव्यवस्था की जीवन रेखाएँ — प्रमुख तथ्य",
+   "points": [
+    "वायुमार्ग: तेज़ किंतु महँगा परिवहन साधन जो दूरस्थ क्षेत्रों को जोड़ता है।",
+    "राष्ट्रीय राजमार्ग: केंद्र सरकार द्वारा निर्मित प्रमुख सड़कें जो राज्यों और बंदरगाहों को जोड़ती हैं।",
+    "संचार: दूरसंचार, डाक और इंटरनेट द्वारा सूचना का आदान-प्रदान।",
+    "पर्यटन: यात्रा द्वारा होने वाली आर्थिक गतिविधि जो रोज़गार के अवसर पैदा करती है।"
+   ]
   },
-  "importantFacts": [
-    "सबसे व्यापक परिवहन साधन जो गाँवों को नगरों से जोड़ता है।",
-    "लंबी दूरी के लिए दूरी और भारी वस्तुओं का प्रमुख साधन जो भारतीय रेल द्वारा संचालित है।",
-    "तरल पदार्थों और गैसों के परिवहन का सुरक्षित साधन जैसे पेट्रोलियम पाइपलाइने।",
-    "नदियों और समुद्रों द्वारा वस्तुओं का परिवहन जो सबसे सस्ता साधन है।",
-    "तेज़ किंतु महँगा परिवहन साधन जो दूरस्थ क्षेत्रों को जोड़ता है।",
-    "केंद्र सरकार द्वारा निर्मित प्रमुख सड़कें जो राज्यों और बंदरगाहों को जोड़ती हैं।",
-    "दूरसंचार, डाक और इंटरनेट द्वारा सूचना का आदान-प्रदान।",
-    "यात्रा द्वारा होने वाली आर्थिक गतिविधि जो रोज़गार के अवसर पैदा करती है।",
-    "केरल में सड़क घनत्व भारत में सर्वाधिक तथा जम्मू-कश्मीर में सबसे कम माना जाता है।",
-    "भारत में पहली रेलगाड़ी 1853 में मुंबई से ठाणे (34 किमी) के बीच चली थी।",
-    "हजीरा-विजयपुर-जगदीशपुर (HVJ) गैस पाइपलाइन पाइपलाइन परिवहन का प्रमुख उदाहरण है।"
-  ],
-  "importantFactsEn": [
-    "The most widespread means of transport joining villages to towns.",
-    "The chief means for long distance and heavy goods operated by Indian Railways.",
-    "The safe means of transporting liquids and gases like petroleum pipelines.",
-    "Transport of goods through rivers and seas, the cheapest means.",
-    "The fast but costly means of transport joining far-off areas.",
-    "Major roads built by the central government joining states and ports.",
-    "Exchange of information through telecom, post and internet.",
-    "Economic activity through travel creating employment opportunities.",
-    "Kerala is regarded as having the highest road density in India and Jammu and Kashmir the lowest.",
-    "The first train journey in India ran between Mumbai and Thane (34 km) in 1853.",
-    "The Hazira-Vijaipur-Jagdishpur (HVJ) gas pipeline is a major example of pipeline transport."
-  ],
-  "mcqs": [
-    {
-      "id": "socialscience10-ch12-m1",
-      "chapterId": 12,
-      "chapterTitle": "अध्याय 12",
-      "chapterTitleEn": "Chapter 12",
-      "topicId": "socialscience10-12-t2",
-      "subTopicId": "socialscience10-12-t2-s2",
-      "topicCode": "12.2",
-      "layer": 2,
-      "difficulty": "easy",
-      "source": "ncert",
-      "year": "NCERT",
-      "questionType": "mcq",
-      "question": "निम्नलिखित में से कौन-से दो दूरस्थ स्थान पूर्वी-पश्चिमी गलियारे से आपस में जुड़े हुए हैं?",
-      "questionEn": "Which two of the following extreme locations are connected by the East-West Corridor?",
-      "options": [
-        "मुंबई और नागपुर",
-        "सिलचर और पोरबंदर",
-        "मुंबई और कोलकाता",
-        "नागपुर और सिलीगुड़ी"
-      ],
-      "optionsEn": [
-        "Mumbai and Nagpur",
-        "Silchar and Porbandar",
-        "Mumbai and Kolkata",
-        "Nagpur and Siligudi"
-      ],
-      "correctIndex": 1,
-      "explanation": "भारत के पूर्व-पश्चिम गलियारे की परियोजना असम के सिलचर को गुजरात के पोरबंदर से जोड़ती है।",
-      "explanationEn": "The East-West Corridor links Silchar in Assam to Porbandar in Gujarat."
-    },
-    {
-      "id": "socialscience10-ch12-m2",
-      "chapterId": 12,
-      "chapterTitle": "अध्याय 12",
-      "chapterTitleEn": "Chapter 12",
-      "topicId": "socialscience10-12-t1",
-      "subTopicId": "socialscience10-12-t1-s3",
-      "topicCode": "12.1",
-      "layer": 2,
-      "difficulty": "easy",
-      "source": "ncert",
-      "year": "NCERT",
-      "questionType": "mcq",
-      "question": "निम्नलिखित में से परिवहन का कौन-सा साधन वाहनांतरण हानियों तथा देरी को लगभग समाप्त कर देता है?",
-      "questionEn": "Which mode of transportation reduces trans-shipment losses and delays?",
-      "options": [
-        "रेलवे",
-        "सड़क मार्ग",
-        "पाइपलाइन",
-        "जलमार्ग"
-      ],
-      "optionsEn": [
-        "Railways",
-        "Roadways",
-        "Pipelines",
-        "Waterways"
-      ],
-      "correctIndex": 2,
-      "explanation": "पाइपलाइन द्वारा कच्चा तेल, पेट्रोलियम उत्पाद व गैस सीधे गंतव्य तक पहुँचती हैं, जिससे वाहनांतरण (trans-shipment) की हानि व देरी समाप्त होती है।",
-      "explanationEn": "Pipelines rule out trans-shipment losses or delays and have minimal running costs."
-    },
-    {
-      "id": "socialscience10-ch12-m3",
-      "chapterId": 12,
-      "chapterTitle": "अध्याय 12",
-      "chapterTitleEn": "Chapter 12",
-      "topicId": "socialscience10-12-t1",
-      "subTopicId": "socialscience10-12-t1-s3",
-      "topicCode": "12.1",
-      "layer": 2,
-      "difficulty": "easy",
-      "source": "ncert",
-      "year": "NCERT",
-      "questionType": "mcq",
-      "question": "निम्नलिखित में से कौन-सा राज्य हजीरा-विजयपुर-जगदीशपुर (HVJ) पाइपलाइन से नहीं जुड़ा है?",
-      "questionEn": "Which one of the following states is NOT connected with the Hazira-Vijaipur-Jagdishpur (HVJ) pipeline?",
-      "options": [
-        "मध्य प्रदेश",
-        "महाराष्ट्र",
-        "गुजरात",
-        "उत्तर प्रदेश"
-      ],
-      "optionsEn": [
-        "Madhya Pradesh",
-        "Maharashtra",
-        "Gujarat",
-        "Uttar Pradesh"
-      ],
-      "correctIndex": 1,
-      "explanation": "HVJ पाइपलाइन गुजरात (हजीरा) से मध्य प्रदेश (विजयपुर) होते हुए उत्तर प्रदेश (जगदीशपुर) जाती है; यह महाराष्ट्र से होकर नहीं जाती।",
-      "explanationEn": "The HVJ pipeline runs from Hazira (Gujarat) via Vijaipur (Madhya Pradesh) to Jagdishpur (Uttar Pradesh), not through Maharashtra."
-    },
-    {
-      "id": "socialscience10-ch12-m4",
-      "chapterId": 12,
-      "chapterTitle": "अध्याय 12",
-      "chapterTitleEn": "Chapter 12",
-      "topicId": "socialscience10-12-t1",
-      "subTopicId": "socialscience10-12-t1-s4",
-      "topicCode": "12.1",
-      "layer": 2,
-      "difficulty": "easy",
-      "source": "ncert",
-      "year": "NCERT",
-      "questionType": "mcq",
-      "question": "इनमें से कौन-सा पत्तन पूर्वी तट पर स्थित है जो अंतःस्थलीय तथा अधिकतम गहराई का पत्तन है?",
-      "questionEn": "Which one of the following ports is the deepest land-locked and well-protected port along the east coast?",
-      "options": [
-        "चेन्नई",
-        "पारादीप",
-        "तूतीकोरिन",
-        "विशाखापट्टनम"
-      ],
-      "optionsEn": [
-        "Chennai",
-        "Paradip",
-        "Tuticorin",
-        "Visakhapatnam"
-      ],
-      "correctIndex": 3,
-      "explanation": "आंध्र प्रदेश के पूर्वी तट पर स्थित विशाखापट्टनम भारत का सबसे गहरा, स्थल से घिरा और सुरक्षित पत्तन है।",
-      "explanationEn": "Visakhapatnam on the east coast is the deepest landlocked and well-protected port in India."
-    },
-    {
-      "id": "socialscience10-ch12-m5",
-      "chapterId": 12,
-      "chapterTitle": "अध्याय 12",
-      "chapterTitleEn": "Chapter 12",
-      "topicId": "socialscience10-12-t2",
-      "subTopicId": "socialscience10-12-t2-s3",
-      "topicCode": "12.2",
-      "layer": 2,
-      "difficulty": "vvi",
-      "source": "vvi",
-      "year": "Board Practice",
-      "questionType": "mcq",
-      "question": "भारत में निम्नलिखित में से कौन-सा दो या अधिक देशों के मध्य होने वाले व्यापार को दर्शाता है?",
-      "questionEn": "Which one of the following terms is used to describe trade between two or more countries?",
-      "options": [
-        "अंतर्राष्ट्रीय व्यापार",
-        "आंतरिक व्यापार",
-        "बाहरी व्यापार",
-        "स्थानीय व्यापार"
-      ],
-      "optionsEn": [
-        "International trade",
-        "Internal trade",
-        "External trade",
-        "Local trade"
-      ],
-      "correctIndex": 0,
-      "explanation": "दो देशों के मध्य होने वाला व्यापार \"अंतर्राष्ट्रीय व्यापार\" कहलाता है और इसे किसी देश का आर्थिक बैरोमीटर माना जाता है।",
-      "explanationEn": "Trade between two countries is called international trade, often considered the economic barometer of a nation."
-    },
-    {
-      "id": "socialscience10-ch12-m6",
-      "chapterId": 12,
-      "chapterTitle": "अध्याय 12",
-      "chapterTitleEn": "Chapter 12",
-      "topicId": "socialscience10-12-t1",
-      "subTopicId": "socialscience10-12-t1-s4",
-      "topicCode": "12.1",
-      "layer": 2,
-      "difficulty": "medium",
-      "source": "ncert",
-      "year": "NCERT Exemplar",
-      "questionType": "mcq",
-      "question": "गंगा नदी पर प्रयागराज (इलाहाबाद) से हल्दिया के बीच 1,620 किमी लंबा जलमार्ग किस नाम से जाना जाता है?",
-      "questionEn": "By what name is the 1,620 km waterway on the Ganga river between Prayagraj (Allahabad) and Haldia known?",
-      "options": [
-        "राष्ट्रीय जलमार्ग संख्या 2",
-        "राष्ट्रीय जलमार्ग संख्या 1",
-        "राष्ट्रीय जलमार्ग संख्या 3",
-        "राष्ट्रीय जलमार्ग संख्या 4"
-      ],
-      "optionsEn": [
-        "National Waterway No. 2",
-        "National Waterway No. 1",
-        "National Waterway No. 3",
-        "National Waterway No. 4"
-      ],
-      "correctIndex": 1,
-      "explanation": "प्रयागराज से हल्दिया के बीच गंगा नदी पर 1,620 किमी लंबा जलमार्ग \"राष्ट्रीय जलमार्ग संख्या 1\" (NW-1) है, जो बिहार से भी गुजरता है।",
-      "explanationEn": "The Ganga river stretch between Allahabad (Prayagraj) and Haldia (1,620 km) is National Waterway No. 1 (NW-1)."
-    },
-    {
-      "id": "socialscience10-ch12-m7",
-      "chapterId": 12,
-      "chapterTitle": "अध्याय 12",
-      "chapterTitleEn": "Chapter 12",
-      "topicId": "socialscience10-12-t1",
-      "subTopicId": "socialscience10-12-t1-s1",
-      "topicCode": "12.1",
-      "layer": 2,
-      "difficulty": "medium",
-      "source": "practice",
-      "year": "Board Practice",
-      "questionType": "mcq",
-      "question": "भारत के सीमावर्ती क्षेत्रों में सामरिक सड़कों के निर्माण के लिए सीमा सड़क संगठन (BRO) की स्थापना किस वर्ष की गई थी?",
-      "questionEn": "In which year was the Border Roads Organisation (BRO) established to build roads in India's bordering areas?",
-      "options": [
-        "1953",
-        "1956",
-        "1960",
-        "1972"
-      ],
-      "optionsEn": [
-        "1953",
-        "1956",
-        "1960",
-        "1972"
-      ],
-      "correctIndex": 2,
-      "explanation": "सीमा सड़क संगठन (BRO) की स्थापना वर्ष 1960 में देश के उत्तरी व उत्तर-पूर्वी सीमा क्षेत्रों की सड़कों के विकास हेतु की गई थी।",
-      "explanationEn": "The Border Roads Organisation (BRO) was established in 1960 for development of roads of strategic importance in northern and north-eastern borders."
-    },
-    {
-      "id": "socialscience10-ch12-m8",
-      "chapterId": 12,
-      "chapterTitle": "अध्याय 12",
-      "chapterTitleEn": "Chapter 12",
-      "topicId": "socialscience10-12-t1",
-      "subTopicId": "socialscience10-12-t1-s2",
-      "topicCode": "12.1",
-      "layer": 2,
-      "difficulty": "easy",
-      "source": "ncert-exemplar",
-      "year": "NCERT Exemplar",
-      "questionType": "mcq",
-      "question": "भारत में पहली रेलगाड़ी वर्ष 1853 में किन दो शहरों के बीच 34 किमी की दूरी पर चलाई गई थी?",
-      "questionEn": "Between which two places did the first train in India steam off in 1853 covering 34 km?",
-      "options": [
-        "दिल्ली से आगरा",
-        "हावड़ा से हुगली",
-        "चेन्नई से अरक्कोणम",
-        "मुंबई से ठाणे"
-      ],
-      "optionsEn": [
-        "Delhi to Agra",
-        "Howrah to Hugli",
-        "Chennai to Arakkonam",
-        "Mumbai to Thane"
-      ],
-      "correctIndex": 3,
-      "explanation": "भारत में पहली रेलगाड़ी 1853 में मुंबई और ठाणे के मध्य 34 किलोमीटर की दूरी तय करते हुए चली थी।",
-      "explanationEn": "The first train in India steamed off from Mumbai to Thane in 1853, covering a distance of 34 km."
-    },
-    {
-      "id": "socialscience10-ch12-m9",
-      "chapterId": 12,
-      "chapterTitle": "अध्याय 12",
-      "chapterTitleEn": "Chapter 12",
-      "topicId": "socialscience10-12-t1",
-      "subTopicId": "socialscience10-12-t1-s1",
-      "topicCode": "12.1",
-      "layer": 2,
-      "difficulty": "vvi",
-      "source": "vvi",
-      "year": "Board Practice",
-      "questionType": "mcq",
-      "question": "भारत में वायु परिवहन का राष्ट्रीयकरण किस वर्ष किया गया था?",
-      "questionEn": "In which year was air transport nationalised in India?",
-      "options": [
-        "1953",
-        "1947",
-        "1960",
-        "1971"
-      ],
-      "optionsEn": [
-        "1953",
-        "1947",
-        "1960",
-        "1971"
-      ],
-      "correctIndex": 0,
-      "explanation": "भारत में वायु परिवहन का राष्ट्रीयकरण वर्ष 1953 में किया गया था।",
-      "explanationEn": "Air transport in India was nationalised in 1953."
-    },
-    {
-      "id": "socialscience10-ch12-m10",
-      "chapterId": 12,
-      "chapterTitle": "अध्याय 12",
-      "chapterTitleEn": "Chapter 12",
-      "topicId": "socialscience10-12-t1",
-      "subTopicId": "socialscience10-12-t1-s4",
-      "topicCode": "12.1",
-      "layer": 2,
-      "difficulty": "medium",
-      "source": "practice",
-      "year": "Board Practice",
-      "questionType": "statement",
-      "question": "भारत के समुद्री पत्तनों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. कच्छ में कांडला स्वतंत्रता के बाद विकसित पहला ज्वारीय पत्तन था जिसे मुंबई पत्तन का दबाव घटाने हेतु बनाया गया।\n2. कोलकाता एक अंतःस्थलीय नदीय (Riverine) पत्तन है जिसके दबाव को कम करने हेतु हल्दिया सहायक पत्तन विकसित किया गया।\nसही कथन चुनिए:",
-      "questionEn": "Consider the following statements regarding Indian sea ports:\n1. Kandla in Kuchchh was the first tidal port developed soon after Independence to ease trade volume on Mumbai port.\n2. Kolkata is an inland riverine port and Haldia was developed as a subsidiary port to relieve pressure on it.\nChoose the correct option:",
-      "options": [
-        "केवल 1",
-        "केवल 2",
-        "1 और 2 दोनों",
-        "न तो 1, न ही 2"
-      ],
-      "optionsEn": [
-        "Only 1",
-        "Only 2",
-        "Both 1 and 2",
-        "Neither 1 nor 2"
-      ],
-      "correctIndex": 2,
-      "explanation": "दोनों कथन एनसीईआरटी के अनुसार बिल्कुल सत्य हैं: कांडला पहला ज्वारीय पत्तन है और कोलकाता एक अंतःस्थलीय नदीय पत्तन है।",
-      "explanationEn": "Both statements match NCERT facts accurately: Kandla is a tidal port and Kolkata is an inland riverine port assisted by Haldia."
-    },
-    {
-      "id": "socialscience10-ch12-m11",
-      "chapterId": 12,
-      "chapterTitle": "अध्याय 12",
-      "chapterTitleEn": "Chapter 12",
-      "topicId": "socialscience10-12-t1",
-      "subTopicId": "socialscience10-12-t1-s1",
-      "topicCode": "12.1",
-      "layer": 2,
-      "difficulty": "hard",
-      "source": "ncert-exemplar",
-      "year": "NCERT Exemplar",
-      "questionType": "statement",
-      "question": "भारत की सड़क व्यवस्था के बारे में निम्नलिखित में से कौन-सा कथन सही नहीं है?",
-      "questionEn": "Which of the following statements about India's road network is INCORRECT?",
-      "options": [
-        "स्वर्णिम चतुर्भुज महामार्ग दिल्ली, कोलकाता, चेन्नई और मुंबई को 6 लेन सड़कों से जोड़ता है",
-        "राज्य राजमार्गों का निर्माण व देखरेख केंद्रीय लोक निर्माण विभाग (CPWD) द्वारा किया जाता है",
-        "ऐतिहासिक शेरशाह सूरी मार्ग (दिल्ली-अमृतसर) राष्ट्रीय राजमार्ग संख्या 1 कहलाता है",
-        "सड़क परिवहन घर-घर सेवाएँ उपलब्ध कराता है जिससे उतारने-चढ़ाने की लागत घटती है"
-      ],
-      "optionsEn": [
-        "Golden Quadrilateral links Delhi, Kolkata, Chennai and Mumbai by 6-lane super highways",
-        "State Highways are constructed and maintained by the Central Public Works Department (CPWD)",
-        "Historical Sher-Shah Suri Marg between Delhi and Amritsar is called National Highway No. 1",
-        "Road transport provides door-to-door service reducing loading and unloading costs"
-      ],
-      "correctIndex": 1,
-      "explanation": "राज्य राजमार्गों (State Highways) का निर्माण व रखरखाव राज्य लोक निर्माण विभाग (State PWD) द्वारा किया जाता है, जबकि CPWD राष्ट्रीय राजमार्गों की देखरेख करता है।",
-      "explanationEn": "State Highways are constructed and maintained by the State Public Works Department (PWD), whereas CPWD maintains National Highways."
-    },
-    {
-      "id": "socialscience10-ch12-m12",
-      "chapterId": 12,
-      "chapterTitle": "अध्याय 12",
-      "chapterTitleEn": "Chapter 12",
-      "topicId": "socialscience10-12-t2",
-      "subTopicId": "socialscience10-12-t2-s3",
-      "topicCode": "12.2",
-      "layer": 2,
-      "difficulty": "medium",
-      "source": "practice",
-      "year": "Board Practice",
-      "questionType": "statement",
-      "question": "निम्नलिखित कथनों की जाँच कीजिए:\n1. जब किसी देश के निर्यात का मूल्य उसके आयात के मूल्य से अधिक होता है तो उसे \"अनुकूल व्यापार संतुलन\" कहते हैं।\n2. भारत में सर्वाधिक संख्या में समाचार-पत्र अंग्रेजी भाषा में प्रकाशित होते हैं।\nसही विकल्प चुनिए:",
-      "questionEn": "Examine the following statements:\n1. When the value of exports exceeds the value of imports, it is called a \"favourable balance of trade\".\n2. In India, the largest number of newspapers are published in English.\nSelect the correct option:",
-      "options": [
-        "केवल 1 सही है",
-        "केवल 2 सही है",
-        "1 और 2 दोनों सही हैं",
-        "दोनों गलत हैं"
-      ],
-      "optionsEn": [
-        "Only 1 is correct",
-        "Only 2 is correct",
-        "Both 1 and 2 are correct",
-        "Both are wrong"
-      ],
-      "correctIndex": 0,
-      "explanation": "कथन 1 सत्य है, किंतु भारत में सर्वाधिक संख्या में समाचार-पत्र \"हिंदी\" भाषा में प्रकाशित होते हैं (उसके बाद अंग्रेजी और उर्दू)। अतः केवल 1 सही है।",
-      "explanationEn": "Statement 1 is true, whereas in India the largest number of newspapers are published in Hindi, followed by English and Urdu. Only 1 is correct."
-    },
-    {
-      "id": "socialscience10-ch12-m13",
-      "chapterId": 12,
-      "chapterTitle": "अध्याय 12",
-      "chapterTitleEn": "Chapter 12",
-      "topicId": "socialscience10-12-t1",
-      "subTopicId": "socialscience10-12-t1-s1",
-      "topicCode": "12.1",
-      "layer": 2,
-      "difficulty": "hard",
-      "source": "vvi",
-      "year": "Board Practice",
-      "questionType": "assertion-reason",
-      "question": "अभिकथन (A): भारत के उत्तर-पूर्वी राज्यों में वायु परिवहन अधिक महत्वपूर्ण और उपयोगी सिद्ध हुआ है।\nकारण (R): इस क्षेत्र में बड़ी नदियाँ, विच्छिन्न धरातल, घने जंगल और निरंतर आने वाली बाढ़ जैसी बाधाएँ स्थल परिवहन को कठिन बनाती हैं।\nसही विकल्प चुनिए:",
-      "questionEn": "Assertion (A): Air transport is preferred and highly useful in the north-eastern states of India.\nReason (R): The north-eastern region has big rivers, dissected relief, dense forests and frequent floods making surface transport difficult.\nChoose the correct option:",
-      "options": [
-        "A और R दोनों सत्य हैं किंतु R, A की व्याख्या नहीं है",
-        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है",
-        "A सत्य है किंतु R असत्य है",
-        "A असत्य है किंतु R सत्य है"
-      ],
-      "optionsEn": [
-        "Both A and R are true but R is not the explanation of A",
-        "Both A and R are true and R is the correct explanation of A",
-        "A is true but R is false",
-        "A is false but R is true"
-      ],
-      "correctIndex": 1,
-      "explanation": "बड़ी नदियों, पहाड़ी ढलानों, घने जंगलों और बाढ़ के कारण पूर्वोत्तर भारत में स्थल मार्ग कठिन हैं, इसलिए वायु परिवहन वहाँ अत्यंत उपयोगी है।",
-      "explanationEn": "Difficult terrain, big rivers, dense forests and frequent floods explain why air travel makes access much easier in the North-east."
-    },
-    {
-      "id": "socialscience10-ch12-m14",
-      "chapterId": 12,
-      "chapterTitle": "अध्याय 12",
-      "chapterTitleEn": "Chapter 12",
-      "topicId": "socialscience10-12-t1",
-      "subTopicId": "socialscience10-12-t1-s1",
-      "topicCode": "12.1",
-      "layer": 2,
-      "difficulty": "hard",
-      "source": "ncert-exemplar",
-      "year": "NCERT Exemplar",
-      "questionType": "assertion-reason",
-      "question": "अभिकथन (A): भारत में रेल परिवहन की अपेक्षा सड़क परिवहन की महत्ता निरंतर बढ़ रही है।\nकारण (R): सड़क निर्माण की लागत कम है, यह दुर्गम व पहाड़ी क्षेत्रों में बन सकती है तथा घर-घर सेवा प्रदान करती है।\nसही विकल्प चुनिए:",
-      "questionEn": "Assertion (A): Roadways still have an edge over railways in India.\nReason (R): Roads cost much less to construct, can traverse dissected mountain terrain and provide door-to-door service.\nChoose the correct option:",
-      "options": [
-        "A और R दोनों सत्य हैं किंतु R, A की व्याख्या नहीं है",
-        "A सत्य है किंतु R असत्य है",
-        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है",
-        "A असत्य है किंतु R सत्य है"
-      ],
-      "optionsEn": [
-        "Both A and R are true but R is not the explanation of A",
-        "A is true but R is false",
-        "Both A and R are true and R is the correct explanation of A",
-        "A is false but R is true"
-      ],
-      "correctIndex": 2,
-      "explanation": "कम निर्माण लागत, दुर्गम भू-भाग में सुगमता और घर-घर सेवा ही सड़क परिवहन को रेल से विशिष्ट बनाती है।",
-      "explanationEn": "Lower construction cost, adaptability to rough terrain and door-to-door service directly explain why roadways retain an edge over railways."
-    },
-    {
-      "id": "socialscience10-ch12-m15",
-      "chapterId": 12,
-      "chapterTitle": "अध्याय 12",
-      "chapterTitleEn": "Chapter 12",
-      "topicId": "socialscience10-12-t1",
-      "subTopicId": "socialscience10-12-t1-s4",
-      "topicCode": "12.1",
-      "layer": 2,
-      "difficulty": "medium",
-      "source": "practice",
-      "year": "Board Practice",
-      "questionType": "case-based",
-      "question": "केस-आधारित प्रश्न: \"पूर्वी तट पर तमिलनाडु में स्थित भारत का एक प्राचीन कृत्रिम पत्तन है। व्यापार की मात्रा और लदे सामान के संदर्भ में मुंबई के बाद इसका दूसरा स्थान है।\" इस पत्तन को पहचानिए:",
-      "questionEn": "Case-based Question: \"Located on the east coast in Tamil Nadu, this is one of the oldest artificial ports of India and ranks next to Mumbai in terms of volume of trade and cargo.\" Identify this port.",
-      "options": [
-        "पारादीप पत्तन",
-        "तूतीकोरिन पत्तन",
-        "हल्दिया पत्तन",
-        "चेन्नई पत्तन"
-      ],
-      "optionsEn": [
-        "Paradip port",
-        "Tuticorin port",
-        "Haldia port",
-        "Chennai port"
-      ],
-      "correctIndex": 3,
-      "explanation": "चेन्नई भारत के प्राचीनतम कृत्रिम पत्तनों में से एक है तथा व्यापार की मात्रा और लदे सामान के मामले में मुंबई के बाद दूसरे स्थान पर है।",
-      "explanationEn": "Chennai is one of the oldest artificial ports of India and is ranked next to Mumbai in terms of volume of trade and cargo."
-    },
-    {
-      "id": "socialscience10-ch12-m16",
-      "chapterId": 12,
-      "chapterTitle": "अध्याय 12",
-      "chapterTitleEn": "Chapter 12",
-      "topicId": "socialscience10-12-t2",
-      "subTopicId": "socialscience10-12-t2-s4",
-      "topicCode": "12.2",
-      "layer": 2,
-      "difficulty": "medium",
-      "source": "ncert-exemplar",
-      "year": "NCERT Exemplar",
-      "questionType": "case-based",
-      "question": "केस-आधारित प्रश्न: \"पिछले तीन दशकों में भारत में पर्यटन उद्योग में काफी वृद्धि हुई है। यह न केवल विदेशी मुद्रा अर्जित करता है बल्कि लाखों लोगों को रोजगार देता है, राष्ट्रीय एकता बढ़ाता है तथा स्थानीय हस्तकला व सांस्कृतिक उद्यमों को आश्रय देता है।\" इससे क्या स्पष्ट होता है?",
-      "questionEn": "Case-based Question: \"Over the last three decades, tourism in India has grown substantially—earning foreign exchange, employing millions, promoting national integration and supporting local handicrafts and cultural pursuits.\" What does this reflect?",
-      "options": [
-        "भारत में पर्यटन एक महत्वपूर्ण आर्थिक व्यापार और सांस्कृतिक सेतु है",
-        "पर्यटन से देश की स्थानीय हस्तकला को हानि होती है",
-        "पर्यटन केवल विदेशी यात्रियों तक सीमित है",
-        "अंतर्राष्ट्रीय व्यापार में पर्यटन का कोई योगदान नहीं है"
-      ],
-      "optionsEn": [
-        "Tourism in India functions as a vital economic trade and cultural bridge",
-        "Tourism harms local handicrafts in India",
-        "Tourism is restricted strictly to foreign visitors",
-        "Tourism contributes nothing to India's international exchange"
-      ],
-      "correctIndex": 0,
-      "explanation": "एनसीईआरटी के अनुसार पर्यटन राष्ट्रीय एकता, हस्तकला संरक्षण, रोजगार व विदेशी मुद्रा आय के कारण एक प्रमुख व्यापार के रूप में उभरा है।",
-      "explanationEn": "As highlighted in NCERT, tourism acts as a major trade fostering jobs, national integration, handicrafts and foreign exchange."
-    }
-  ],
-  "shortQuestions": [
-    {
-      "id": "socialscience10-ch12-s1",
-      "year": "NCERT",
-      "marks": 2,
-      "topicId": "socialscience10-12-t1",
-      "topicCode": "12.1",
-      "subTopicId": "socialscience10-12-t1-s1",
-      "question": "सड़क परिवहन के किन्हीं तीन गुणों का उल्लेख कीजिए जो इसे रेल परिवहन से श्रेष्ठ बनाते हैं।",
-      "questionEn": "State any three merits of roadways over railways.",
-      "answer": "सड़कों की निर्माण लागत कम है, इन्हें पहाड़ी व ऊबड़-खाबड़ भू-भाग पर भी बनाया जा सकता है, और ये घर-घर सेवा (Door-to-door) देकर उतारने-चढ़ाने की लागत घटाती हैं।",
-      "answerEn": "Construction cost of roads is lower, they can traverse dissected/mountainous terrain, and they provide door-to-door service reducing loading/unloading costs.",
-      "answerPoints": [
-        "रेलवे की तुलना में सड़कों की निर्माण लागत बहुत कम होती है।",
-        "सड़कें ऊबड़-खाबड़, विच्छिन्न व अधिक ढाल प्रवणता वाले पहाड़ी क्षेत्रों में आसानी से बनाई जा सकती हैं।",
-        "यह घर-घर सेवाएँ उपलब्ध कराती हैं और अन्य परिवहन साधनों (रेल/पत्तन/हवाई अड्डे) के बीच कड़ी का काम करती हैं।"
-      ],
-      "answerPointsEn": [
-        "Construction cost of roads is much lower than that of railway lines.",
-        "Roads can traverse dissected topography and steep mountain slopes.",
-        "They offer door-to-door service and link railway stations, airports and sea ports."
-      ]
-    },
-    {
-      "id": "socialscience10-ch12-s2",
-      "year": "NCERT",
-      "marks": 2,
-      "topicId": "socialscience10-12-t2",
-      "topicCode": "12.2",
-      "subTopicId": "socialscience10-12-t2-s2",
-      "question": "सीमांत सड़कों का महत्व क्या है? इनका निर्माण कौन-सा संगठन करता है?",
-      "questionEn": "What is the significance of the border roads? Which organisation constructs them?",
-      "answer": "सीमांत सड़कें देश के उत्तरी व उत्तर-पूर्वी सीमावर्ती दुर्गम क्षेत्रों में पहुँच बढ़ाती हैं, सामरिक सुरक्षा को मजबूत करती हैं और इन क्षेत्रों के आर्थिक विकास में मदद करती हैं। इनका निर्माण सीमा सड़क संगठन (BRO, स्थापना 1960) करता है।",
-      "answerEn": "Border roads improve accessibility in difficult northern and north-eastern border terrains, strengthen strategic defence and aid regional economic development. They are built by the Border Roads Organisation (BRO, 1960).",
-      "answerPoints": [
-        "सीमा सड़क संगठन (BRO — स्थापना 1960) उत्तरी और उत्तर-पूर्वी सीमावर्ती क्षेत्रों में सड़कों का निर्माण व देखरेख करता है।",
-        "महत्व: दुर्गम पर्वतीय क्षेत्रों में अभिगम्यता बढ़ी है तथा सीमा सुरक्षा व आर्थिक विकास में सहायता मिली है।"
-      ],
-      "answerPointsEn": [
-        "Constructed and maintained by the Border Roads Organisation (BRO), set up in 1960.",
-        "Significance: Improved accessibility in difficult terrains and boosted defence logistics and regional economic development."
-      ]
-    },
-    {
-      "id": "socialscience10-ch12-s3",
-      "year": "NCERT",
-      "marks": 2,
-      "topicId": "socialscience10-12-t2",
-      "topicCode": "12.2",
-      "subTopicId": "socialscience10-12-t2-s3",
-      "question": "व्यापार से आप क्या समझते हैं? स्थानीय व अंतर्राष्ट्रीय व्यापार में अंतर स्पष्ट कीजिए।",
-      "questionEn": "What is meant by trade? What is the difference between international and local trade?",
-      "answer": "राज्यों व देशों के बीच वस्तुओं का आदान-प्रदान व्यापार कहलाता है। स्थानीय व्यापार शहरों, कस्बों और गाँवों के भीतर होता है, जबकि अंतर्राष्ट्रीय व्यापार दो या अधिक देशों के बीच समुद्री, हवाई व स्थलीय मार्गों से होता है।",
-      "answerEn": "Exchange of goods among people, states and countries is trade. Local trade is carried in cities, towns and villages, whereas international trade takes place between two or more countries via sea, air or land routes.",
-      "answerPoints": [
-        "स्थानीय व्यापार: देश के भीतर शहरों, कस्बों व गाँवों में वस्तुओं का क्रय-विक्रय।",
-        "अंतर्राष्ट्रीय व्यापार: दो देशों के मध्य वस्तुओं व सेवाओं का आदान-प्रदान (इसे देश का आर्थिक बैरोमीटर कहते हैं)।"
-      ],
-      "answerPointsEn": [
-        "Local trade: Conducted within cities, towns and villages inside a country.",
-        "International trade: Trade between two or more countries through sea, air or land routes (economic barometer)."
-      ]
-    },
-    {
-      "id": "socialscience10-ch12-s4",
-      "year": "NCERT Exemplar",
-      "marks": 2,
-      "topicId": "socialscience10-12-t1",
-      "topicCode": "12.1",
-      "subTopicId": "socialscience10-12-t1-s4",
-      "question": "भारत के किन्हीं तीन राष्ट्रीय जलमार्गों के नाम, नदी/नहर व विस्तार सहित लिखिए।",
-      "questionEn": "Name any three National Waterways of India along with their rivers/canals and stretches.",
-      "answer": "भारत के तीन प्रमुख राष्ट्रीय जलमार्ग हैं: NW-1 (गंगा नदी: प्रयागराज से हल्दिया, 1,620 किमी), NW-2 (ब्रह्मपुत्र नदी: सदिया से धुबरी, 891 किमी) और NW-3 (केरल पश्चिमी तटीय नहर: कोट्टापुरम से कोल्लम, 205 किमी)।",
-      "answerEn": "Three major National Waterways of India are NW-1 (Ganga: Allahabad/Prayagraj to Haldia, 1,620 km), NW-2 (Brahmaputra: Sadiya to Dhubri, 891 km) and NW-3 (West-Coast Canal in Kerala: Kottapuram to Kollam, 205 km).",
-      "answerPoints": [
-        "NW-1: गंगा नदी पर प्रयागराज (इलाहाबाद) व हल्दिया के मध्य (1,620 किमी)।",
-        "NW-2: ब्रह्मपुत्र नदी पर सदिया व धुबरी के मध्य (891 किमी); NW-3: केरल में पश्चिमी तटीय नहर (कोट्टापुरम से कोल्लम, 205 किमी)।"
-      ],
-      "answerPointsEn": [
-        "NW-1: Ganga river between Allahabad (Prayagraj) and Haldia (1,620 km).",
-        "NW-2: Brahmaputra river between Sadiya and Dhubri (891 km); NW-3: West-Coast Canal in Kerala (Kottapuram to Kollam, 205 km)."
-      ]
-    },
-    {
-      "id": "socialscience10-ch12-s5",
-      "year": "Board Practice",
-      "marks": 2,
-      "topicId": "socialscience10-12-t2",
-      "topicCode": "12.2",
-      "subTopicId": "socialscience10-12-t2-s2",
-      "question": "‘स्वर्णिम चतुर्भुज महामार्ग’ परियोजना क्या है? इसका कार्यान्वयन कौन करता है?",
-      "questionEn": "What is the \"Golden Quadrilateral Super Highways\" project? Which authority implements it?",
-      "answer": "स्वर्णिम चतुर्भुज भारत के चार महानगरों—दिल्ली, कोलकाता, चेन्नई और मुंबई—को जोड़ने वाली 6 लेन वाली महामार्ग परियोजना है, जिसमें उत्तर-दक्षिण व पूर्व-पश्चिम गलियारे भी शामिल हैं। इसका कार्यान्वयन भारतीय राष्ट्रीय राजमार्ग प्राधिकरण (NHAI) करता है।",
-      "answerEn": "Golden Quadrilateral is a 6-lane Super Highway network linking Delhi, Kolkata, Chennai and Mumbai, along with North-South and East-West corridors, implemented by the National Highway Authority of India (NHAI).",
-      "answerPoints": [
-        "6 लेन महामार्ग परियोजना: दिल्ली–कोलकाता–चेन्नई–मुंबई को जोड़कर महानगरों के बीच समय व दूरी कम करना।",
-        "संलग्न गलियारे: उत्तर-दक्षिण (श्रीनगर से कन्याकुमारी) व पूर्व-पश्चिम (सिलचर से पोरबंदर); कार्यान्वयन: NHAI द्वारा।"
-      ],
-      "answerPointsEn": [
-        "Six-lane Super Highways linking Delhi, Kolkata, Chennai and Mumbai to cut travel time and distance.",
-        "Includes North-South (Srinagar–Kanniyakumari) and East-West (Silchar–Porbandar) corridors; implemented by NHAI."
-      ]
-    },
-    {
-      "id": "socialscience10-ch12-s6",
-      "year": "Board Practice",
-      "marks": 2,
-      "topicId": "socialscience10-12-t2",
-      "topicCode": "12.2",
-      "subTopicId": "socialscience10-12-t2-s4",
-      "question": "भारत में पर्यटन उद्योग के महत्व पर दो प्रमुख बिंदु लिखिए।",
-      "questionEn": "Write two major points on the importance of tourism as a trade in India.",
-      "answer": "पर्यटन भारत में लाखों लोगों को प्रत्यक्ष रोजगार देता है व भारी विदेशी मुद्रा अर्जित करता है; साथ ही यह राष्ट्रीय एकता को प्रोत्साहित कर स्थानीय हस्तकला व सांस्कृतिक विरासत को संरक्षण प्रदान करता है।",
-      "answerEn": "Tourism provides direct employment to millions and earns substantial foreign exchange, while promoting national integration and supporting local handicrafts and cultural heritage.",
-      "answerPoints": [
-        "आर्थिक योगदान: लाखों लोगों को रोजगार तथा विरासत, इको, चिकित्सा व सांस्कृतिक पर्यटन से विदेशी मुद्रा की प्राप्ति।",
-        "सांस्कृतिक व सामाजिक लाभ: राष्ट्रीय एकता को बढ़ावा और स्थानीय हस्तकला व सांस्कृतिक उद्यमों को आश्रय।"
-      ],
-      "answerPointsEn": [
-        "Economic gain: Employs millions and earns foreign exchange via heritage, eco, medical and cultural tourism.",
-        "Social-cultural gain: Promotes national integration and supports local handicrafts and cultural pursuits."
-      ]
-    }
-  ],
-  "longQuestions": [
-    {
-      "id": "socialscience10-ch12-l1",
-      "year": "NCERT",
-      "marks": 5,
-      "topicId": "socialscience10-12-t1",
-      "topicCode": "12.1",
-      "subTopicId": "socialscience10-12-t1-s1",
-      "question": "परिवहन तथा संचार के साधन किसी देश की जीवन रेखा तथा अर्थव्यवस्था क्यों कहे जाते हैं?",
-      "questionEn": "Why are the means of transportation and communication called the lifelines of a nation and its economy?",
-      "answer": "वस्तुओं व सेवाओं को आपूर्ति स्थान से माँग स्थान तक पहुँचाने तथा सूचनाओं के त्वरित प्रसारण के बिना कोई भी अर्थव्यवस्था प्रगति नहीं कर सकती। सड़क, रेल, पाइपलाइन, जलमार्ग, वायुमार्ग और संचार जाल उत्पादन, व्यापार और राष्ट्रीय एकता की रीढ़ हैं।",
-      "answerEn": "Without efficient movement of goods/services from supply to demand centres and swift communication, no economy can grow. Roadways, railways, pipelines, waterways, airways and communication form the backbone of production, trade and national integration.",
-      "answerPoints": [
-        "वस्तुओं व सेवाओं का प्रवाह: कृषि उपज और औद्योगिक तैयार माल को बाजारों व उपभोक्ताओं तक पहुँचाना।",
-        "आंतरिक व अंतर्राष्ट्रीय व्यापार: पत्तनों, हवाई अड्डों व रेल के माध्यम से निर्यात-आयात (जो देश का आर्थिक बैरोमीटर है)।",
-        "संतुलित क्षेत्रीय विकास: पाइपलाइन (HVJ, बरौनी) और रेल-सड़क जाल पिछड़े व सीमांत क्षेत्रों को मुख्य अर्थव्यवस्था से जोड़ते हैं।",
-        "संचार व डिजिटल एकीकरण: डाक, दूरसंचार व जनसंचार (रेडियो, टीवी, इंटरनेट) बाजार सूचना, शिक्षा व प्रशासन को गति देते हैं।",
-        "पर्यटन व आपदा प्रबंधन: राष्ट्रीय एकता बढ़ाते हैं, हस्तकला व पर्यटन को सहारा देते हैं और आपदाओं में त्वरित राहत पहुँचाते हैं।"
-      ],
-      "answerPointsEn": [
-        "Movement of goods and services: Links farms and factories to domestic and global consumers.",
-        "Trade expansion: Enables local, national and international trade (the economic barometer of a country) via ports and airports.",
-        "Balanced regional growth: Pipelines (HVJ, Barauni), roads (BRO) and railways connect remote and border areas with the mainstream economy.",
-        "Communication & market speed: Postal network, telecom and mass media accelerate commerce, governance and awareness.",
-        "Tourism & resilience: Promotes national integration, supports handicrafts and enables rapid disaster relief."
-      ]
-    },
-    {
-      "id": "socialscience10-ch12-l2",
-      "year": "NCERT",
-      "marks": 5,
-      "topicId": "socialscience10-12-t2",
-      "topicCode": "12.2",
-      "subTopicId": "socialscience10-12-t2-s3",
-      "question": "पिछले पंद्रह वर्षों में अंतर्राष्ट्रीय व्यापार की बदलती प्रवृत्ति पर एक लेख लिखिए तथा अनुकूल व प्रतिकूल व्यापार संतुलन को स्पष्ट कीजिए।",
-      "questionEn": "Write a note on the changing nature of international trade in the last fifteen years, and explain favourable vs unfavourable balance of trade.",
-      "answer": "आधुनिक अंतर्राष्ट्रीय व्यापार वस्तुओं के विनिमय से आगे बढ़कर सूचना प्रौद्योगिकी व ज्ञान के आदान-प्रदान में बदल गया है—भारत एक सॉफ्टवेयर महाशक्ति बन गया है। निर्यात-आयात अंतर को व्यापार संतुलन कहते हैं (निर्यात > आयात = अनुकूल)।",
-      "answerEn": "International trade has shifted from merely exchanging commodities to exchanging information and knowledge, with India emerging as a software giant. Balance of trade is the difference between exports and imports (exports > imports = favourable).",
-      "answerPoints": [
-        "वस्तु से ज्ञान व्यापार: वस्तुओं के स्थान पर अब सूचना, ज्ञान और सॉफ्टवेयर सेवाओं के आदान-प्रदान का हिस्सा तेजी से बढ़ा है।",
-        "भारत की सॉफ्टवेयर शक्ति: सूचना प्रौद्योगिकी के माध्यम से भारत अंतर्राष्ट्रीय स्तर पर भारी विदेशी मुद्रा अर्जित कर रहा है।",
-        "प्रमुख निर्यात: रत्न व आभूषण, रसायन व संबंधित उत्पाद, कृषि व संबद्ध उत्पाद तथा इंजीनियरिंग/IT सेवाएँ।",
-        "प्रमुख आयात: पेट्रोलियम कच्चा तेल व उत्पाद, रत्न-आभूषण, आधार धातुएँ, मशीनें व इलेक्ट्रॉनिक वस्तुएँ।",
-        "अनुकूल बनाम प्रतिकूल व्यापार संतुलन: निर्यात मूल्य > आयात मूल्य होने पर अनुकूल संतुलन; आयात मूल्य > निर्यात मूल्य होने पर प्रतिकूल (असंतुलित) व्यापार संतुलन।",
-        "पर्यटन का योगदान: पर्यटन उद्योग भी विदेशी मुद्रा अर्जित कर व्यापार संतुलन को सुदृढ़ करता है।"
-      ],
-      "answerPointsEn": [
-        "Shift from commodities to knowledge: Exchange of information, knowledge and IT services has outpaced traditional goods trade.",
-        "India as a software giant: Earning large foreign exchange through Information Technology exports.",
-        "Major exports: Gems and jewellery, chemicals and related products, agriculture and allied products.",
-        "Major imports: Petroleum crude and products, gems and jewellery, chemicals, base metals and electronic goods.",
-        "Balance of Trade: Exports > Imports gives Favourable balance; Imports > Exports gives Unfavourable balance of trade.",
-        "Role of tourism: Growing inbound tourism brings substantial foreign exchange supporting India's external trade."
-      ]
-    },
-    {
-      "id": "socialscience10-ch12-l3",
-      "year": "NCERT Exemplar",
-      "marks": 5,
-      "topicId": "socialscience10-12-t1",
-      "topicCode": "12.1",
-      "subTopicId": "socialscience10-12-t1-s4",
-      "question": "भारत के पश्चिमी और पूर्वी तट पर स्थित छह प्रमुख समुद्री पत्तनों का नाम, राज्य और उनकी विशिष्ट भूमिका का वर्णन कीजिए।",
-      "questionEn": "Describe six major sea ports located along India's western and eastern coasts along with their states and specific roles.",
-      "answer": "भारत की 7,516.6 किमी तटरेखा पर 12 प्रमुख पत्तन 95% विदेशी व्यापार सँभालते हैं। पश्चिमी तट पर कांडला, मुंबई व कोच्चि तथा पूर्वी तट पर चेन्नई, विशाखापट्टनम व कोलकाता प्रमुख हैं।",
-      "answerEn": "Along India's 7,516.6 km coastline, 12 major ports handle 95% of foreign trade volume. Key western ports are Kandla, Mumbai and Kochi, while key eastern ports are Chennai, Visakhapatnam and Kolkata.",
-      "answerPoints": [
-        "कांडला / दीनदयाल पत्तन (गुजरात, पश्चिमी तट): स्वतंत्रता के बाद विकसित पहला ज्वारीय पत्तन; मुंबई पर दबाव कम करने व जम्मू-कश्मीर से गुजरात तक औद्योगिक आयात-निर्यात हेतु।",
-        "मुंबई पत्तन (महाराष्ट्र, पश्चिमी तट): भारत का सबसे बड़ा प्राकृतिक व खुला पोताश्रय (सहायक: जवाहरलाल नेहरू पत्तन)।",
-        "मार्मागाओ / कोच्चि (पश्चिमी तट): मार्मागाओ (गोवा) देश का ~50% लौह अयस्क निर्यात करता है; कोच्चि (केरल) लैगून के मुहाने पर प्राकृतिक पोताश्रय है।",
-        "चेन्नई पत्तन (तमिलनाडु, पूर्वी तट): भारत के प्राचीनतम कृत्रिम पत्तनों में से एक; व्यापार मात्रा में मुंबई के बाद द्वितीय।",
-        "विशाखापट्टनम पत्तन (आंध्र प्रदेश, पूर्वी तट): देश का सबसे गहरा, स्थल से घिरा और सुरक्षित पत्तन (बैलाडिला लौह अयस्क निर्यात)।",
-        "कोलकाता व हल्दिया (पश्चिम बंगाल, पूर्वी तट): कोलकाता गंगा-ब्रह्मपुत्र बेसिन की सेवा करने वाला अंतःस्थलीय नदीय (ज्वारीय) पत्तन है, जिसका दबाव घटाने को हल्दिया बना।"
-      ],
-      "answerPointsEn": [
-        "Kandla / Deendayal Port (Gujarat, West): First tidal port developed post-Independence to ease Mumbai port and handle northern/western trade.",
-        "Mumbai Port (Maharashtra, West): Biggest port with a spacious natural harbour (decongested by Jawaharlal Nehru Port).",
-        "Marmagao / Kochi (West): Marmagao (Goa) handles ~50% of iron ore exports; Kochi (Kerala) is a natural harbour at a lagoon entrance.",
-        "Chennai Port (Tamil Nadu, East): One of the oldest artificial ports, ranking next to Mumbai in trade volume and cargo.",
-        "Visakhapatnam Port (Andhra Pradesh, East): Deepest landlocked and well-protected port exporting Bailadila iron ore.",
-        "Kolkata & Haldia (West Bengal, East): Kolkata is an inland riverine tidal port serving the Ganga-Brahmaputra basin; Haldia is its subsidiary port."
-      ]
-    },
-    {
-      "id": "socialscience10-ch12-l4",
-      "year": "Board Practice",
-      "marks": 5,
-      "topicId": "socialscience10-12-t1",
-      "topicCode": "12.1",
-      "subTopicId": "socialscience10-12-t1-s1",
-      "question": "सक्षमता के आधार पर भारत में सड़कों के छह प्रमुख वर्गों का संक्षेप में वर्णन कीजिए।",
-      "questionEn": "Briefly describe the six classes of roads in India according to their capacity.",
-      "answer": "भारत में सड़कों को सक्षमता के आधार पर छह वर्गों में बाँटा गया है: स्वर्णिम चतुर्भुज महामार्ग, राष्ट्रीय राजमार्ग (NH), राज्य राजमार्ग (SH), जिला मार्ग, अन्य ग्रामीण सड़कें तथा सीमांत सड़कें।",
-      "answerEn": "Roads in India are classified into six classes by capacity: Golden Quadrilateral Super Highways, National Highways, State Highways, District Roads, Other Rural Roads and Border Roads.",
-      "answerPoints": [
-        "स्वर्णिम चतुर्भुज महामार्ग: दिल्ली-कोलकाता-चेन्नई-मुंबई को जोड़ने वाले 6 लेन मार्ग व उत्तर-दक्षिण / पूर्व-पश्चिम गलियारे (NHAI द्वारा)।",
-        "राष्ट्रीय राजमार्ग (NH): देश के दूरस्थ भागों को जोड़ने वाले प्राथमिक सड़क तंत्र; रखरखाव CPWD द्वारा (शेरशाह सूरी मार्ग NH-1)।",
-        "राज्य राजमार्ग (SH): राज्यों की राजधानियों को जिला मुख्यालयों से जोड़ने वाली सड़कें; रखरखाव राज्य PWD द्वारा।",
-        "जिला मार्ग: जिले के विभिन्न प्रशासनिक केंद्रों को जिला मुख्यालय से जोड़ने वाली सड़कें (जिला परिषद द्वारा व्यवस्था)।",
-        "अन्य ग्रामीण सड़कें: ग्रामीण क्षेत्रों को शहरों से जोड़ती हैं; प्रधानमंत्री ग्रामीण सड़क योजना से विशेष प्रोत्साहन।",
-        "सीमांत सड़कें: सीमा सड़क संगठन (BRO, 1960) द्वारा उत्तर व पूर्वोत्तर के सामरिक व दुर्गम सीमावर्ती क्षेत्रों में निर्मित सड़कें।"
-      ],
-      "answerPointsEn": [
-        "Golden Quadrilateral Super Highways: 6-lane highways linking Delhi, Kolkata, Chennai and Mumbai plus N-S and E-W corridors (NHAI).",
-        "National Highways (NH): Primary road systems linking extreme parts of the country, maintained by CPWD (e.g., Sher-Shah Suri Marg NH-1).",
-        "State Highways (SH): Link state capitals with district headquarters, constructed and maintained by State PWD.",
-        "District Roads: Connect district headquarters with other places in the district, maintained by Zilla Parishad.",
-        "Other Rural Roads: Link rural areas and villages with towns; boosted by Pradhan Mantri Grameen Sadak Yojana.",
-        "Border Roads: Built and maintained by the Border Roads Organisation (BRO, 1960) in strategic northern and north-eastern border areas."
-      ]
-    }
-  ],
-  "fullNotesHtml": "<h2>राष्ट्रीय अर्थव्यवस्था की जीवन रेखाएँ (Lifelines of National Economy)</h2><p>हम प्रतिदिन अनेक वस्तुओं और सेवाओं का उपयोग करते हैं, परंतु अधिकांश वस्तुएँ हमारे उपभोग स्थल पर स्वतः नहीं मिलतीं—उन्हें आपूर्ति स्थानों से माँग स्थानों तक पहुँचाने के लिए परिवहन की आवश्यकता होती है। इसी प्रकार विचारों, सूचनाओं और आदेशों के आदान-प्रदान के लिए सक्षम संचार प्रणाली अनिवार्य है। इसलिए परिवहन और संचार के सघन व सक्षम जाल को &quot;राष्ट्रीय अर्थव्यवस्था की जीवन रेखाएँ&quot; कहा जाता है।</p><p>भारत जैसे विशाल देश में सड़क, रेल, पाइपलाइन, जलमार्ग और वायुमार्ग मिलकर देश के विभिन्न आर्थिक क्षेत्रों, कृषि, उद्योगों और बंदरगाहों को जोड़ते हैं। बोर्ड परीक्षा में इस अध्याय से स्वर्णिम चतुर्भुज महामार्ग, सड़क परिवहन के रेल से लाभ, राष्ट्रीय जलमार्ग (विशेषकर बिहार-बंगाल से गुजरने वाला NW-1 प्रयागराज-हल्दिया), भारत के पूर्वी व पश्चिमी तट के प्रमुख पत्तन (कांडला, विशाखापट्टनम, चेन्नई, हल्दिया), तथा अंतर्राष्ट्रीय व्यापार व पर्यटन से नियमित प्रश्न आते हैं।</p><h3>1. सड़क परिवहन: महत्व, छह वर्ग और सीमांत सड़कें</h3><p>भारत विश्व के सर्वाधिक सड़क जाल वाले देशों में से एक है। रेल परिवहन की अपेक्षा सड़क परिवहन की महत्ता कई कारणों से बढ़ रही है: (1) सड़कों की निर्माण लागत रेलवे लाइन से बहुत कम है; (2) सड़कें ऊबड़-खाबड़ व विच्छिन्न भू-भाग पर बनाई जा सकती हैं; (3) सड़कें अधिक ढाल प्रवणता तथा पहाड़ी क्षेत्रों (हिमालय) में भी बन सकती हैं; (4) कम व्यक्तियों व कम दूरी की वस्तुओं के परिवहन में सड़कें मितव्ययी हैं; (5) यह घर-घर सेवाएँ (Door-to-door) उपलब्ध कराती हैं जिससे सामान उतारने-चढ़ाने की लागत घटती है; और (6) सड़कें अन्य परिवहन साधनों (रेल, समुद्र व हवाई अड्डों) के बीच कड़ी का काम करती हैं।</p><p>सक्षमता के आधार पर भारत में सड़कों को छह वर्गों में बाँटा गया है: (1) स्वर्णिम चतुर्भुज महामार्ग—दिल्ली-कोलकाता-चेन्नई-मुंबई को जोड़ने वाली 6 लेन की महामार्ग परियोजना, जिसमें उत्तर-दक्षिण गलियारा (श्रीनगर से कन्याकुमारी) व पूर्व-पश्चिम गलियारा (सिलचर से पोरबंदर) शामिल हैं (प्रबंधन NHAI द्वारा); (2) राष्ट्रीय राजमार्ग (NH)—दूरस्थ भागों को जोड़ने वाले प्राथमिक सड़क तंत्र (CPWD रखरखाव; ऐतिहासिक शेरशाह सूरी मार्ग NH-1 दिल्ली-अमृतसर); (3) राज्य राजमार्ग (SH)—राज्यों की राजधानियों को जिला मुख्यालयों से जोड़ने वाली सड़कें (PWD); (4) जिला मार्ग (जिला परिषद); (5) अन्य ग्रामीण सड़कें (प्रधानमंत्री ग्रामीण सड़क योजना); और (6) सीमांत सड़कें—सीमा सड़क संगठन (BRO, स्थापना 1960) द्वारा उत्तर व पूर्वोत्तर के दुर्गम सीमा क्षेत्रों में निर्मित।</p><ul><li>स्वर्णिम चतुर्भुज महामार्ग (NHAI): दिल्ली–कोलकाता–चेन्नई–मुंबई (6 लेन) + उत्तर-दक्षिण (श्रीनगर-कन्याकुमारी) व पूर्व-पश्चिम (सिलचर-पोरबंदर) गलियारे।</li><li>सीमा सड़क संगठन (BRO, 1960): देश के उत्तरी व उत्तर-पूर्वी सीमावर्ती दुर्गम क्षेत्रों में सामरिक महत्व की सड़कों का निर्माण व देखरेख।</li><li>सड़कों के प्रकार (निर्माण सामग्री से): पक्की (सीमेंट, कंक्रीट या कोलतार से—बारहमासी) और कच्ची (वर्षा ऋतु में अनुपयोगी)।</li><li>सड़क घनत्व में भारी अंतर: जम्मू-कश्मीर में बहुत कम (~12 किमी/100 वर्ग किमी से भी कम) व केरल में सर्वाधिक (मैदानी व दक्षिण राज्यों में सघन)।</li></ul><h3>2. रेल परिवहन और पाइपलाइन परिवहन</h3><p>भारत में रेल परिवहन वस्तुओं और यात्रियों के लिए प्रमुख साधन है। पहली रेलगाड़ी 1853 में मुंबई से ठाणे के बीच (34 किमी) चली थी। भारतीय रेल देश की अर्थव्यवस्था, उद्योगों और कृषि के तीव्र विकास में मुख्य प्रेरक रही है (16+ जोन में संगठित)। रेल लाइनों की तीन श्रेणियाँ हैं: बड़ी लाइन (Broad Gauge — 1.676 मी), मीटर लाइन (1.000 मी) और छोटी लाइन (Narrow Gauge — 0.762 व 0.610 मी)। उत्तरी भारत के समतल मैदान में उच्च जनसंख्या घनत्व व कृषि संपन्नता के कारण सघन रेल जाल बिछा है, जबकि हिमालय पर्वतीय क्षेत्र, राजस्थान के मरुस्थल व गुजरात के दलदली भागों में निर्माण कठिन है (पश्चिमी तट पर कोंकण रेलवे ने बड़ी इंजीनियरिंग उपलब्धि हासिल की)।</p><p>परिवहन के मानचित्र पर &quot;पाइपलाइन&quot; एक नया और अत्यंत महत्वपूर्ण साधन है। पहले इसका उपयोग शहरों व उद्योगों में पानी पहुँचाने में होता था, किंतु अब कच्चा तेल, पेट्रोल उत्पाद, प्राकृतिक गैस और ठोस खनिजों को तरल अवस्था (स्लरी) में बदलने हेतु उपयोग होता है। पाइपलाइन बिछाने की प्रारंभिक लागत अधिक है, परंतु चलाने की लागत न्यूनतम है तथा मार्ग का अंतरण या हानि लगभग नगण्य है। भारत में पाइपलाइन के तीन प्रमुख जाल हैं: ऊपरी असम से कानपुर (गुवाहाटी, बरौनी, इलाहाबाद होकर—बरौनी बिहार का मुख्य केंद्र), गुजरात में सलाया से जालंधर (वीरमगाम, मथुरा, दिल्ली होकर), और गुजरात के हजीरा से उत्तर प्रदेश में जगदीशपुर (विजयपुर होकर, HVJ)।</p><ul><li>भारत की पहली रेलगाड़ी: 16 अप्रैल 1853, मुंबई से ठाणे (34 किमी)।</li><li>रेल परिवहन की समस्याएँ: बिना टिकट यात्रा, रेल संपत्ति की चोरी व नुकसान, अनावश्यक चेन खींचना तथा देरी।</li><li>पाइपलाइन के 3 प्रमुख नेटवर्क: (1) ऊपरी असम → गुवाहाटी → बरौनी (बिहार) → कानपुर; (2) सलाया (गुजरात) → मथुरा → दिल्ली → जालंधर; (3) हजीरा → विजयपुर → जगदीशपुर (HVJ गैस पाइपलाइन)।</li></ul><h3>3. जल परिवहन: राष्ट्रीय जलमार्ग एवं भारत के प्रमुख समुद्री पत्तन</h3><p>जल परिवहन सबसे सस्ता साधन है जो भारी व स्थूलकाय वस्तुएँ ढोने के लिए अत्यंत अनुकूल है, तथा यह ऊर्जा-सक्षम व पर्यावरण के अनुकूल है। भारत में 14,500 किमी लंबा अंतःस्थलीय नौसंचालन जलमार्ग है, जिसमें से लगभग 5,685 किमी मार्ग मशीनीकृत नौकाओं द्वारा तय किया जाता है। प्रमुख राष्ट्रीय जलमार्ग हैं: NW-1 (गंगा नदी पर प्रयागराज/इलाहाबाद से हल्दिया—1,620 किमी, बिहार से गुजरने वाला प्रमुख जलमार्ग), NW-2 (ब्रह्मपुत्र नदी पर सदिया से धुबरी—891 किमी), NW-3 (केरल में पश्चिमी तटीय नहर कोट्टापुरम से कोल्लम—205 किमी), तथा NW-4 (काकीनाडा-पुदुच्चेरी नहर व गोदावरी-कृष्णा नदी) व NW-5 (महानदी-ब्राह्मणी डेल्टा)।</p><p>भारत की 7,516.6 किमी लंबी समुद्री तटरेखा पर 12 प्रमुख और 200 मध्यम/छोटे पत्तन हैं जो देश का 95% विदेशी व्यापार (मूल्य की दृष्टि से 68%) संभालते हैं। पश्चिमी तट के प्रमुख पत्तन: कांडला/दीनदयाल पत्तन (गुजरात—स्वतंत्रता के बाद कराची की कमी पूरी करने हेतु निर्मित पहला ज्वारीय पत्तन), मुंबई (सबसे बड़ा व प्राकृतिक खुला पोताश्रय, दबाव घटाने हेतु जवाहरलाल नेहरू पत्तन), मार्मागाओ (गोवा—लौह अयस्क का 50% निर्यात), न्यू मंगलूरु (कर्नाटक—कुद्रेमुख से लौह अयस्क निर्यात) और कोच्चि (केरल—लैगून के मुहाने पर प्राकृतिक पोताश्रय)। पूर्वी तट के प्रमुख पत्तन: तूतीकोरिन/वी.ओ. चिदंबरनार (तमिलनाडु—दक्षिणतम), चेन्नई (सबसे प्राचीन कृत्रिम पत्तन), विशाखापट्टनम (सबसे गहरा, स्थल से घिरा व सुरक्षित), पारादीप (ओडिशा—लौह अयस्क निर्यात), कोलकाता (अंतःस्थलीय नदीय पत्तन, हुगली पर) और हल्दिया (कोलकाता का दबाव कम करने हेतु सहायक पत्तन)।</p><ul><li>राष्ट्रीय जलमार्ग संख्या 1 (NW-1): गंगा नदी पर प्रयागराज से हल्दिया (1,620 किमी)—उत्तर प्रदेश, बिहार, झारखंड व पश्चिम बंगाल के लिए प्रमुख।</li><li>ज्वारीय व कृत्रिम पत्तन: कांडला (गुजरात) प्रथम विकसित ज्वारीय पत्तन; चेन्नई प्राचीनतम कृत्रिम पत्तन।</li><li>विशाखापट्टनम: स्थल से घिरा सबसे गहरा व सुरक्षित पत्तन; कोलकाता: अंतःस्थलीय नदीय (Riverine) पत्तन (हल्दिया सहायक पत्तन)।</li></ul><h3>4. वायु परिवहन और संचार सेवाएँ</h3><p>वायु परिवहन आज सबसे तीव्रतम, आरामदायक और प्रतिष्ठित परिवहन साधन है। इसके द्वारा अति दुर्गम स्थानों जैसे ऊँचे पर्वतों, मरुस्थलों, घने जंगलों और लंबे समुद्री रास्तों को सुगमता से पार किया जा सकता है। विशेष रूप से भारत के उत्तर-पूर्वी राज्यों में—जहाँ बड़ी नदियाँ, विच्छिन्न धरातल, घने जंगल और बार-बार बाढ़ आती है—वायु परिवहन वरदान सिद्ध हुआ है। 1953 में वायु परिवहन का राष्ट्रीयकरण किया गया; एयर इंडिया अंतर्राष्ट्रीय तथा पवन हंस हेलिकॉप्टर लिमिटेड तेल व प्राकृतिक गैस आयोग (ONGC) की अपतटीय संक्रियाओं और दुर्गम पर्वतीय भागों में सेवाएँ देता है।</p><p>संचार के क्षेत्र में व्यक्तिगत संचार व जनसंचार भारत में तेजी से विकसित हुए हैं। भारतीय डाक तंत्र विश्व का सबसे बड़ा डाक नेटवर्क है जो पार्सल व निजी पत्राचार के साथ दो प्रमुख श्रेणियों में डाक पहुँचाता है: &quot;प्रथम श्रेणी डाक&quot; (कार्ड व लिफाफा, जिन्हें वायुयान द्वारा पहुंचाया जाता है) और &quot;द्वितीय श्रेणी डाक&quot; (रजिस्टर्ड पैकेट, किताबें, अखबार—सड़क व जल से)। शीघ्र डाक हेतु छह विशेष चैनल बनाए गए हैं: राजधानी, मेट्रो, ग्रीन, बिजनेस, बल्क मेल और पीरियोडिकल चैनल। दूरसंचार में STD सुविधा से गाँव जुड़ चुके हैं, तथा जनसंचार (रेडियो—आकाशवाणी, दूरदर्शन, समाचार-पत्र, पत्रिकाएँ, चलचित्र व इंटरनेट) मनोरंजन के साथ राष्ट्रीय कार्यक्रमों व नीतियों के प्रति जागरूकता बढ़ाता है (भारत विश्व में सर्वाधिक फीचर फिल्मों का उत्पादक है, जिनका प्रमाणन CBFC करता है)।</p><ul><li>वायु परिवहन राष्ट्रीयकरण: 1953; पूर्वोत्तर भारत के दुर्गम क्षेत्रों में सर्वाधिक उपयोगी; आम नागरिकों हेतु सस्ती उड़ान (UDAN)।</li><li>भारतीय डाक की दो श्रेणियाँ: प्रथम श्रेणी (कार्ड व लिफाफा—वायुमार्ग से) तथा द्वितीय श्रेणी (पैकेट, अखबार, पत्रिकाएँ—धरातल व जलमार्ग से)।</li><li>6 डाक चैनल: राजधानी चैनल, मेट्रो चैनल, ग्रीन चैनल, बिजनेस चैनल, बल्क मेल चैनल और पीरियोडिकल चैनल।</li><li>जनसंचार: आकाशवाणी, दूरदर्शन, ~100 से अधिक भाषाओं में समाचार-पत्र (सर्वाधिक हिंदी में) व भारतीय फिल्म (CBFC द्वारा प्रमाणित)।</li></ul><h3>5. अंतर्राष्ट्रीय व्यापार एवं पर्यटन एक व्यापार के रूप में</h3><p>राज्यों व देशों के बीच वस्तुओं के आदान-प्रदान को व्यापार कहते हैं। दो देशों के मध्य होने वाला व्यापार &quot;अंतर्राष्ट्रीय व्यापार&quot; कहलाता है जो समुद्र, हवाई व स्थलीय मार्गों से होता है। चूँकि कोई भी देश अंतर्राष्ट्रीय व्यापार के बिना आर्थिक प्रगति नहीं कर सकता, इसलिए इसे किसी देश के &quot;आर्थिक बैरोमीटर&quot; (Economic Barometer) के रूप में जाना जाता है। किसी देश के निर्यात और आयात का अंतर उसके &quot;व्यापार संतुलन&quot; (Balance of Trade) को निर्धारित करता है: यदि निर्यात का मूल्य आयात से अधिक हो तो &quot;अनुकूल व्यापार संतुलन&quot; (Favourable) और यदि आयात अधिक हो तो &quot;असंतुलित/प्रतिकूल व्यापार संतुलन&quot; (Unfavourable) कहलाता है।</p><p>भारत के सभी प्रमुख व्यापारिक खंडों के साथ व्यापारिक संबंध हैं—निर्यात में रत्न व आभूषण, रसायन व संबंधित उत्पाद, कृषि उत्पाद तथा सूचना प्रौद्योगिकी (सॉफ्टवेयर महाशक्ति के रूप में विदेशी मुद्रा) प्रमुख हैं, जबकि आयात में पेट्रोलियम कच्चा तेल व उत्पाद, रत्न-आभूषण, आधार धातुएँ व इलेक्ट्रॉनिक वस्तुएँ शामिल हैं। पिछले तीन दशकों में भारत में पर्यटन उद्योग में महत्वपूर्ण वृद्धि हुई है। लाखों लोग विदेशी व घरेलू पर्यटन से रोजगार प्राप्त करते हैं। पर्यटन राष्ट्रीय एकता को प्रोत्साहित करता है, स्थानीय हस्तकला व सांस्कृतिक उद्यमों को आश्रय देता है, तथा भारतीय विरासत, पर्यावरण पर्यटन (Eco-tourism), साहसिक, सांस्कृतिक, चिकित्सा और व्यापारिक पर्यटन से देश को भारी विदेशी मुद्रा प्राप्त होती है।</p><ul><li>आर्थिक बैरोमीटर: अंतर्राष्ट्रीय व्यापार किसी देश की आर्थिक प्रगति का सूचक होता है।</li><li>व्यापार संतुलन = निर्यात मूल्य − आयात मूल्य (निर्यात &gt; आयात = अनुकूल; आयात &gt; निर्यात = प्रतिकूल)।</li><li>पर्यटन एक व्यापार के रूप में: रोजगार सृजन, राष्ट्रीय एकता, हस्तकला-संस्कृति संरक्षण और विदेशी मुद्रा अर्जन (विरासत, चिकित्सा व इको-टूरिज्म)।</li></ul><h3>भारत के प्रमुख राष्ट्रीय जलमार्ग एवं समुद्री पत्तन</h3><table><thead><tr><th>जलमार्ग / पत्तन</th><th>नदी / समुद्र तट एवं राज्य</th><th>विशेष पहचान / भूमिका</th></tr></thead><tbody><tr><td>NW-1 (1,620 किमी)</td><td>गंगा नदी (प्रयागराज से हल्दिया)</td><td>उत्तरी व पूर्वी भारत (UP, बिहार, झारखंड, प. बंगाल) का प्रमुख जलमार्ग</td></tr><tr><td>NW-2 (891 किमी)</td><td>ब्रह्मपुत्र नदी (सदिया से धुबरी)</td><td>असम व पूर्वोत्तर भारत का मुख्य जलमार्ग</td></tr><tr><td>NW-3 (205 किमी)</td><td>पश्चिमी तटीय नहर (कोट्टापुरम-कोल्लम)</td><td>केरल का प्रमुख अंतःस्थलीय जलमार्ग</td></tr><tr><td>कांडला व मुंबई पत्तन</td><td>पश्चिमी तट (गुजरात व महाराष्ट्र)</td><td>कांडला: प्रथम ज्वारीय पत्तन; मुंबई: सबसे बड़ा प्राकृतिक पोताश्रय</td></tr><tr><td>मार्मागाओ व न्यू मंगलूरु</td><td>पश्चिमी तट (गोवा व कर्नाटक)</td><td>मार्मागाओ: ~50% लौह अयस्क निर्यात; मंगलूरु: कुद्रेमुख अयस्क</td></tr><tr><td>विशाखापट्टनम, चेन्नई, कोलकाता</td><td>पूर्वी तट (आंध्र, तमिलनाडु, प. बंगाल)</td><td>विशाखापट्टनम: सबसे गहरा स्थल-बद्ध; चेन्नई: प्राचीन कृत्रिम; कोलकाता: नदीय पत्तन</td></tr></tbody></table><h3>केस-अध्ययन और एनसीईआरटी विश्लेषण</h3><h4>केस-1: उत्तर-पूर्वी राज्यों में वायु परिवहन की विशिष्ट भूमिका</h4><p>भारत के उत्तर-पूर्वी राज्यों में बड़ी-बड़ी नदियाँ, विच्छिन्न धरातल, घने जंगल और निरंतर आने वाली बाढ़ जैसी प्राकृतिक बाधाएँ हैं। इन परिस्थितियों में सड़क और रेल मार्ग बनाना अत्यंत कठिन व महंगा है, इसलिए वायु परिवहन उत्तर-पूर्वी राज्यों में लोगों को जोड़ने, आपात सहायता पहुँचाने और आर्थिक एकीकरण के लिए सबसे अधिक महत्वपूर्ण साधन बन जाता है।</p><h4>केस-2: कांडला (दीनदयाल पत्तन) और हल्दिया — पत्तन भार संतुलन की रणनीति</h4><p>विभाजन के बाद कराची पत्तन पाकिस्तान में चले जाने से मुंबई पत्तन पर व्यापार का भारी दबाव आ गया, जिसे कम करने के लिए कच्छ में कांडला (ज्वारीय पत्तन) विकसित किया गया। ठीक इसी प्रकार पूर्वी तट पर हुगली नदी पर स्थित अंतःस्थलीय नदीय पत्तन कोलकाता के बढ़ते व्यापारिक दबाव को कम करने के लिए सहायक पत्तन के रूप में हल्दिया विकसित किया गया।</p><h3>हल किए गए बोर्ड परीक्षा प्रश्न (2 अंक एवं 5 अंक)</h3><h4>प्रश्न 1 (2 अंक): रेल परिवहन की अपेक्षा सड़क परिवहन के दो प्रमुख गुण बताइए।</h4><p>भारत में रेल परिवहन की तुलना में सड़क परिवहन कई कारणों से अधिक सुलभ व उपयोगी है:</p><ul><li>निर्माण लागत व भू-भाग: सड़कों की निर्माण लागत रेलवे से कम है और इन्हें पहाड़ी व ऊबड़-खाबड़ ढालों पर भी आसानी से बनाया जा सकता है।</li><li>घर-घर सेवा व पूरक भूमिका: सड़कें घर-घर सेवा (Door-to-door) देती हैं तथा रेल स्टेशनों, बंदरगाहों व हवाई अड्डों को जोड़ने वाली कड़ी हैं।</li></ul><h4>प्रश्न 2 (2 अंक): प्रथम श्रेणी और द्वितीय श्रेणी डाक में दो अंतर उदाहरण सहित लिखिए।</h4><p>भारतीय डाक नेटवर्क डाक को प्राथमिकता व परिवहन माध्यम के आधार पर दो श्रेणियों में बाँटता है:</p><ul><li>प्रथम श्रेणी डाक: इसमें कार्ड व बंद लिफाफे शामिल हैं जिन्हें विभिन्न स्थानों पर वायुयान (हवाई मार्ग) द्वारा पहुँचाया जाता है।</li><li>द्वितीय श्रेणी डाक: इसमें रजिस्टर्ड पैकेट, किताबें, अखबार और पत्रिकाएँ शामिल हैं जिन्हें धरातलीय (सड़क, रेल, जल) डाक द्वारा भेजा जाता है।</li></ul><h4>प्रश्न 3 (5 अंक): परिवहन तथा संचार के साधन किसी देश की जीवन रेखा तथा अर्थव्यवस्था क्यों कहे जाते हैं? तर्क सहित स्पष्ट कीजिए।</h4><p>वस्तुओं, सेवाओं और विचारों के त्वरित प्रवाह के बिना आधुनिक अर्थव्यवस्था की कल्पना नहीं की जा सकती:</p><ul><li>माँग व आपूर्ति का मिलन: कृषि और उद्योगों द्वारा उत्पादित कच्चे व तैयार माल को बाजारों व उपभोक्ताओं तक परिवहन ही पहुँचाता है।</li><li>स्थानीय से वैश्विक व्यापार: सड़क, रेल, जल व वायु परिवहन ने स्थानीय व राष्ट्रीय बाजारों को अंतर्राष्ट्रीय व्यापार (आर्थिक बैरोमीटर) से जोड़ा है।</li><li>पाइपलाइन व जलमार्ग दक्षता: कम लागत पर तेल, गैस व भारी खनिज उद्योगों और विद्युत संयंत्रों तक निर्बाध पहुँचते हैं।</li><li>त्वरित संचार व बाजार एकीकरण: डाक, दूरसंचार और इंटरनेट से व्यापारिक निर्णय, बैंकिंग व सूचना प्रसारण क्षण भर में संभव होते हैं।</li><li>राष्ट्रीय एकता व आपदा सहायता: दुर्गम व सीमांत क्षेत्रों को जोड़ने, पर्यटन बढ़ाने और आपदा में राहत पहुँचाने में जीवनदायिनी भूमिका।</li></ul><h3>प्रमुख शब्दावली एवं परीक्षा-पयोगी तथ्य</h3><ul><li><strong>स्वर्णिम चतुर्भुज महामार्ग:</strong> दिल्ली-कोलकाता-चेन्नई-मुंबई को जोड़ने वाला 6 लेन का सुपर हाईवे तंत्र (प्रबंधन NHAI द्वारा)।</li><li><strong>सीमा सड़क संगठन (BRO):</strong> 1960 में स्थापित संगठन जो देश के उत्तरी व उत्तर-पूर्वी सीमावर्ती दुर्गम क्षेत्रों में सड़कों का निर्माण करता है।</li><li><strong>राष्ट्रीय जलमार्ग-1 (NW-1):</strong> गंगा नदी पर प्रयागराज (इलाहाबाद) से हल्दिया के बीच 1,620 किमी लंबा प्रमुख अंतःस्थलीय जलमार्ग।</li><li><strong>अनुकूल व्यापार संतुलन:</strong> जब किसी देश के निर्यात का मूल्य उसके आयात के मूल्य से अधिक होता है।</li><li><strong>ज्वारीय एवं नदीय पत्तन:</strong> कांडला (गुजरात) एक ज्वारीय पत्तन है, जबकि कोलकाता हुगली पर स्थित एक अंतःस्थलीय नदीय पत्तन है।</li></ul><h3>आम गलतियाँ और उत्तर लिखते समय सावधानियाँ</h3><div style=\"border:2px solid #dc2626;padding:10px 14px;border-radius:8px\"><ul><li>पूर्व-पश्चिम गलियारा &quot;सिलचर (असम) से पोरबंदर (गुजरात)&quot; को जोड़ता है, न कि कोलकाता से मुंबई को।</li><li>स्वर्णिम चतुर्भुज व गलियारों का प्रबंधन &quot;NHAI&quot; करता है, राष्ट्रीय राजमार्गों (NH) का रखरखाव &quot;CPWD&quot; और राज्य राजमार्गों (SH) का &quot;PWD&quot; करता है।</li><li>कोलकाता एक &quot;अंतःस्थलीय नदीय पत्तन&quot; है (हुगली नदी पर), और विशाखापट्टनम &quot;सबसे गहरा, स्थल से घिरा&quot; पत्तन है।</li><li>वायु परिवहन का राष्ट्रीयकरण &quot;1953&quot; में हुआ था (पहली रेल 1853 में, ठीक 100 वर्ष पहले!)।</li></ul></div><h3>परीक्षा-दृष्टि: मुख्य बिंदु एवं त्वरित पुनरावृत्ति</h3><div style=\"border:2px solid #2563eb;padding:10px 14px;border-radius:8px\"><ul><li>NW-1 (गंगा: प्रयागराज-हल्दिया, 1,620 किमी), NW-2 (ब्रह्मपुत्र: सदिया-धुबरी, 891 किमी), NW-3 (केरल: कोट्टापुरम-कोल्लम, 205 किमी) याद रखें।</li><li>1853 पहली रेल (मुंबई-ठाणे 34 किमी), 1953 वायु राष्ट्रीयकरण, 1960 BRO स्थापना।</li><li>पत्तनों की सूची पश्चिमी बनाम पूर्वी तट के क्रम में मानचित्र सहित याद रखें।</li><li>अंतर्राष्ट्रीय व्यापार = देश का आर्थिक बैरोमीटर; पर्यटन = विदेशी मुद्रा + राष्ट्रीय एकता + हस्तकला संरक्षण।</li></ul></div>",
-  "fullNotesHtmlEn": "<h2>Lifelines of National Economy</h2><p>We use different materials and services in our daily life, yet goods and services do not move from supply locales to demand locales on their own. Movement of goods and services requires transport across land, water and air, supported by swift communication. Today, dense and efficient networks of transport and communication are prerequisites for local, national and global trade—hence rightly termed the &quot;Lifelines of National Economy&quot;.</p><p>In India, roadways, railways, pipelines, waterways and airways integrate farms, factories, cities and ports. Key board-exam topics include the Golden Quadrilateral Super Highways, advantages of roadways over railways, National Waterways (especially NW-1 Allahabad–Haldia passing through Bihar), major sea ports on the western and eastern coasts, significance of airways in the North-east, international trade (economic barometer) and tourism.</p><h3>1. Roadways: Importance, Six Classes &amp; Border Roads</h3><p>India has one of the largest road networks in the world. Roadways continue to hold an edge over railways because: (1) construction cost of roads is much lower than railway lines; (2) roads can traverse comparatively more dissected and undulating topography; (3) roads can negotiate higher gradients of slopes and traverse mountains like the Himalayas; (4) road transport is economical for a few persons and relatively smaller amounts of goods over short distances; (5) it provides door-to-door service reducing loading/unloading costs; and (6) roads act as feeder links to railway stations, air and sea ports.</p><p>In India, roads are classified into six classes according to capacity: (1) Golden Quadrilateral Super Highways—6-lane highways linking Delhi–Kolkata–Chennai–Mumbai, along with the North-South corridor (Srinagar to Kanniyakumari) and East-West corridor (Silchar to Porbandar), implemented by NHAI; (2) National Highways (NH)—linking extreme parts of the country, maintained by CPWD (historic Sher Shah Suri Marg is NH-1 between Delhi and Amritsar); (3) State Highways (SH)—linking state capitals with district headquarters (PWD); (4) District Roads (Zilla Parishad); (5) Other Rural Roads (Pradhan Mantri Grameen Sadak Yojana); and (6) Border Roads—constructed and maintained by the Border Roads Organisation (BRO, established in 1960) in northern and north-eastern border areas.</p><ul><li>Golden Quadrilateral (NHAI): 6-lane network connecting Delhi, Kolkata, Chennai and Mumbai + N-S (Srinagar–Kanniyakumari) and E-W (Silchar–Porbandar) corridors.</li><li>Border Roads Organisation (BRO, 1960): Builds and maintains roads of strategic importance in difficult northern and north-eastern terrains.</li><li>Metalled vs Unmetalled roads: Metalled roads (cement, concrete or coal bitumen) are all-weather; unmetalled roads become unusable in rainy season.</li></ul><h3>2. Railways and Pipeline Transport</h3><p>Railways are the principal mode of transportation for freight and passengers in India, integrating the country for over 150 years since the first train steamed off from Mumbai to Thane in 1853 (34 km). Indian Railways operate across three gauges: Broad Gauge (1.676 m), Metre Gauge (1.000 m) and Narrow Gauge (0.762 m &amp; 0.610 m). Distribution of the railway network is influenced by physiographic, economic and administrative factors—the northern plains with level land, high population density and rich agriculture favour a dense network, whereas Himalayan mountains, Rajasthan deserts and Gujarat swamps pose challenges (Konkan Railway along the west coast overcame many obstacles).</p><p>Pipelines are a new arrival on India's transport map. Formerly used to transport water to cities and industries, they now carry crude oil, petroleum products, natural gas and even solids converted into slurry. Initial cost of laying pipelines is high, but subsequent running costs are minimal and trans-shipment losses or delays are ruled out. Three important networks in India are: (1) From oil field in upper Assam to Kanpur via Guwahati, Barauni (Bihar) and Allahabad; (2) From Salaya in Gujarat to Jalandhar in Punjab via Viramgam, Mathura, Delhi and Sonipat; and (3) Gas pipeline from Hazira in Gujarat to Jagdishpur in UP via Vijaipur (HVJ).</p><ul><li>First Indian train: 1853, Mumbai to Thane (34 km).</li><li>Railway challenges: Ticketless travel, theft and damage to railway property, unnecessary chain pulling causing heavy delays.</li><li>3 Major Pipeline Networks: (1) Upper Assam–Guwahati–Barauni–Kanpur; (2) Salaya–Mathura–Delhi–Jalandhar; (3) Hazira–Vijaipur–Jagdishpur (HVJ).</li></ul><h3>3. Waterways: National Waterways &amp; Major Sea Ports of India</h3><p>Waterways are the cheapest means of transport, most suitable for carrying heavy and bulky goods, and are fuel-efficient and environment-friendly. India has 14,500 km of inland navigation waterways, of which 5,685 km are navigable by mechanised vessels. Key National Waterways are: NW-1 (Ganga river between Allahabad/Prayagraj and Haldia—1,620 km, passing through Bihar), NW-2 (Brahmaputra river between Sadiya and Dhubri—891 km), NW-3 (West-Coast Canal in Kerala: Kottapuram–Kollam—205 km), NW-4 (Godavari-Krishna &amp; Kakinada-Puducherry canals) and NW-5 (Brahmani-Mahanadi delta).</p><p>With a long coastline of 7,516.6 km, India has 12 major and 200 notified non-major ports handling 95% of foreign trade volume (68% by value). Major Western Coast ports: Kandla/Deendayal Port (Kuchchh—first port developed soon after Independence to ease Mumbai and replace Karachi; a tidal port), Mumbai (biggest natural spacious harbour, eased by Jawaharlal Nehru Port), Marmagao (Goa—premier iron ore exporting port accounting for ~50% of exports), New Mangalore (exports Kudremukh iron ore) and Kochi (extreme south-western natural harbour at lagoon entrance). Major Eastern Coast ports: Tuticorin/V.O. Chidambaranar (Tamil Nadu—extreme south-east), Chennai (one of the oldest artificial ports), Visakhapatnam (deepest landlocked and well-protected port), Paradip (Odisha—iron ore export), Kolkata (inland riverine port on Hugli requiring constant dredging) and Haldia (subsidiary port relieving Kolkata).</p><ul><li>National Waterway No. 1 (NW-1): Ganga river between Allahabad/Prayagraj and Haldia (1,620 km)—serves UP, Bihar, Jharkhand and WB.</li><li>Kandla (Gujarat): Tidal port developed post-Independence; Chennai: One of the oldest artificial ports.</li><li>Visakhapatnam: Deepest landlocked port; Kolkata: Inland riverine port assisted by Haldia subsidiary port.</li></ul><h3>4. Airways and Communication Services</h3><p>Air travel is the fastest, most comfortable and prestigious mode of transport. It covers very difficult terrains like high mountains, dreary deserts, dense forests and long oceanic stretches with great ease. In the north-eastern part of India—marked by big rivers, dissected relief, dense forests and frequent floods—air transport makes travel easier and faster. Air transport was nationalised in 1953; Air India provides international air services, while Pawanhans Helicopters Ltd. serves Oil and Natural Gas Corporation (ONGC) offshore operations and inaccessible hilly regions.</p><p>Communication divides into personal communication and mass communication. The Indian postal network is the largest in the world, handling parcels and personal written communications in two classes: &quot;First-class mail&quot; (cards and envelopes, airlifted between stations) and &quot;Second-class mail&quot; (book packets, registered newspapers and periodicals carried by surface mail). To facilitate quick delivery in large towns, six mail channels were introduced: Rajdhani, Metro, Green, Business, Bulk Mail and Periodical Channel. Mass communication (All India Radio/Akashwani, Doordarshan, newspapers in ~100 languages led by Hindi, and feature films certified by CBFC) creates awareness of national policies alongside entertainment.</p><ul><li>Airways nationalised in 1953; indispensable in North-east India (big rivers, dense forests, floods).</li><li>Postal classes: First-class mail (cards &amp; envelopes—airlifted) vs Second-class mail (packets, newspapers—surface transport).</li><li>Six mail channels: Rajdhani, Metro, Green, Business, Bulk Mail and Periodical channels.</li><li>Mass communication: Akashwani, Doordarshan, largest newspaper output in Hindi, and India as largest feature film producer (CBFC certified).</li></ul><h3>5. International Trade &amp; Tourism as a Trade</h3><p>Exchange of goods among people, states and countries is trade; trade between two countries is International Trade, carried through sea, air or land routes. Advancement of international trade of a country is an index to its economic prosperity and is therefore considered the &quot;economic barometer&quot; for a country. The difference between export and import is the &quot;Balance of Trade&quot;: when value of exports exceeds imports it is a Favourable Balance of Trade, and when imports exceed exports it is an Unfavourable Balance of Trade.</p><p>India maintains trade relations with all major trading blocks—major exports include gems and jewellery, chemicals, agriculture/allied products and IT/software services (emerging as a software giant earning large foreign exchange), while major imports include petroleum crude and products, gems and jewellery, chemicals, base metals and electronic items. Tourism in India has grown substantially over the last three decades, directly engaging millions of people. Tourism promotes national integration, supports local handicrafts and cultural pursuits, and earns substantial foreign exchange through heritage tourism, eco-tourism, adventure tourism, cultural tourism, medical tourism and business tourism.</p><ul><li>Economic Barometer: International trade indicates a nation's economic prosperity.</li><li>Balance of Trade: Exports &gt; Imports = Favourable; Imports &gt; Exports = Unfavourable.</li><li>Tourism as a Trade: Promotes national integration, supports handicrafts/culture, and attracts foreign visitors for heritage, eco, adventure, cultural, medical and business tourism.</li></ul><h3>Major National Waterways &amp; Sea Ports of India</h3><table><thead><tr><th>Waterway / Port</th><th>River / Coast &amp; State</th><th>Distinct Feature / Role</th></tr></thead><tbody><tr><td>NW-1 (1,620 km)</td><td>Ganga river (Prayagraj to Haldia)</td><td>Key waterway across UP, Bihar, Jharkhand and West Bengal</td></tr><tr><td>NW-2 (891 km)</td><td>Brahmaputra river (Sadiya to Dhubri)</td><td>Major inland waterway serving Assam and North-east</td></tr><tr><td>NW-3 (205 km)</td><td>West-Coast Canal (Kottapuram–Kollam)</td><td>Key canal waterway in Kerala</td></tr><tr><td>Kandla &amp; Mumbai Ports</td><td>Western Coast (Gujarat &amp; Maharashtra)</td><td>Kandla: first tidal port; Mumbai: biggest natural spacious harbour</td></tr><tr><td>Marmagao &amp; New Mangalore</td><td>Western Coast (Goa &amp; Karnataka)</td><td>Marmagao: ~50% iron ore export; Mangalore: Kudremukh ore</td></tr><tr><td>Visakhapatnam, Chennai, Kolkata</td><td>Eastern Coast (AP, TN, WB)</td><td>Visakhapatnam: deepest landlocked; Chennai: oldest artificial; Kolkata: riverine port</td></tr></tbody></table><h3>Case Studies & NCERT Data Analysis</h3><h4>Case 1: Special Significance of Air Transport in North-Eastern India</h4><p>The north-eastern part of India is marked by the presence of big rivers, dissected relief, dense forests, frequent floods and international frontiers. Building highways and railway lines across such terrain is difficult and costly; therefore, air transport makes travel far easier and connects remote regions reliably.</p><h4>Case 2: Kandla and Haldia — Strategic Port Decongestion</h4><p>After Independence and the loss of Karachi port to Pakistan, Kandla in Kuchchh was the first tidal port developed to ease trade volume on Mumbai port. Similarly, on the eastern coast, Haldia port was developed as a subsidiary port to relieve growing pressure on the inland riverine port of Kolkata.</p><h3>Solved Board Exam Questions (2 Marks & 5 Marks)</h3><h4>Q1 (2 Marks): State two merits of roadways over railways.</h4><p>Roadways retain growing importance compared to railways for several practical reasons:</p><ul><li>Lower cost &amp; tough terrain: Construction cost of roads is much lower, and roads can traverse dissected, undulating and steep mountain slopes.</li><li>Door-to-door &amp; feeder service: Roadways provide door-to-door delivery and act as feeder links to railway stations, airports and sea ports.</li></ul><h4>Q2 (2 Marks): Distinguish between First-class mail and Second-class mail in the Indian postal network.</h4><p>Indian Post categorises mail into two classes based on type and mode of transit:</p><ul><li>First-class mail: Cards and envelopes; they are airlifted between stations covering both land and air.</li><li>Second-class mail: Book packets, registered newspapers and periodicals; they are carried by surface mail covering land and water transport.</li></ul><h4>Q3 (5 Marks): Why are the means of transportation and communication called the lifelines of a nation and its economy?</h4><p>Modern economic development depends entirely on fast, reliable movement of goods, people and information:</p><ul><li>Connecting supply and demand: Transport moves agricultural and industrial goods from production hubs to domestic and global consumers.</li><li>Integrating sectors &amp; trade: Roadways, railways, pipelines, waterways and airways fuel international trade—the economic barometer of a nation.</li><li>Cost-effective bulk logistics: Waterways and pipelines carry heavy cargo, oil and gas efficiently with minimal losses.</li><li>Swift communication: Telecommunications, postal channels and mass media connect markets, banking and citizens instantaneously.</li><li>National integration &amp; tourism: Links remote border/north-eastern regions, promotes tourism and sustains emergency relief.</li></ul><h3>Key Terms & Constitutional / Policy Facts</h3><ul><li><strong>Golden Quadrilateral:</strong> Six-lane super highway project linking Delhi, Kolkata, Chennai and Mumbai, implemented by NHAI.</li><li><strong>Border Roads Organisation (BRO):</strong> Established in 1960 to construct and maintain strategic roads in northern and north-eastern border areas.</li><li><strong>National Waterway No. 1 (NW-1):</strong> 1,620 km inland waterway on the Ganga river between Prayagraj (Allahabad) and Haldia.</li><li><strong>Favourable Balance of Trade:</strong> Condition when the value of a country's exports exceeds the value of its imports.</li><li><strong>Tidal &amp; Riverine Ports:</strong> Kandla (Gujarat) is a tidal port; Kolkata (on Hugli) is an inland riverine port.</li></ul><h3>Common Mistakes & Answer Traps to Avoid</h3><div style=\"border:2px solid #dc2626;padding:10px 14px;border-radius:8px\"><ul><li>East-West Corridor connects Silchar (Assam) to Porbandar (Gujarat), NOT Kolkata to Mumbai.</li><li>Golden Quadrilateral is implemented by NHAI; National Highways are maintained by CPWD; State Highways by State PWD.</li><li>Kolkata is an inland riverine port on the Hugli; Visakhapatnam is the deepest landlocked port.</li><li>Air transport was nationalised in 1953—exactly 100 years after India's first railway train in 1853.</li></ul></div><h3>Board Exam Pointers & Quick Revision Checklist</h3><div style=\"border:2px solid #2563eb;padding:10px 14px;border-radius:8px\"><ul><li>Memorise NW-1 (Ganga: Allahabad–Haldia, 1,620 km), NW-2 (Brahmaputra: Sadiya–Dhubri, 891 km), NW-3 (Kerala: Kottapuram–Kollam, 205 km).</li><li>Key years: 1853 first train (Mumbai–Thane, 34 km), 1953 air nationalisation, 1960 BRO formed.</li><li>Distinguish Western Coast ports (Kandla, Mumbai, Marmagao, New Mangalore, Kochi) vs Eastern Coast ports (Tuticorin, Chennai, Visakhapatnam, Paradip, Kolkata, Haldia).</li><li>International trade = Economic barometer; Tourism = Forex + national integration + local handicrafts.</li></ul></div>",
-  "unitLabelEn": "Unit II · Geography: Contemporary India-II",
-  "ncertTopics": [
-    {
-      "id": "socialscience10-12-t1",
-      "code": "12.1",
-      "titleHi": "राष्ट्रीय अर्थव्यवस्था की जीवन रेखाएँ — मुख्य अवधारणाएँ",
-      "titleEn": "Lifelines of National Economy — Key Concepts",
-      "subTopics": [
-        {
-          "id": "socialscience10-12-t1-s1",
-          "code": "12.1.1",
-          "titleHi": "सड़क परिवहन",
-          "titleEn": "Road Transport"
-        },
-        {
-          "id": "socialscience10-12-t1-s2",
-          "code": "12.1.2",
-          "titleHi": "रेल परिवहन",
-          "titleEn": "Rail Transport"
-        },
-        {
-          "id": "socialscience10-12-t1-s3",
-          "code": "12.1.3",
-          "titleHi": "पाइपलाइन",
-          "titleEn": "Pipeline"
-        },
-        {
-          "id": "socialscience10-12-t1-s4",
-          "code": "12.1.4",
-          "titleHi": "जलमार्ग",
-          "titleEn": "Waterways"
-        }
-      ]
-    },
-    {
-      "id": "socialscience10-12-t2",
-      "code": "12.2",
-      "titleHi": "राष्ट्रीय अर्थव्यवस्था की जीवन रेखाएँ — प्रमुख तथ्य",
-      "titleEn": "Lifelines of National Economy — Important Facts",
-      "subTopics": [
-        {
-          "id": "socialscience10-12-t2-s1",
-          "code": "12.2.1",
-          "titleHi": "वायुमार्ग",
-          "titleEn": "Airways"
-        },
-        {
-          "id": "socialscience10-12-t2-s2",
-          "code": "12.2.2",
-          "titleHi": "राष्ट्रीय राजमार्ग",
-          "titleEn": "National Highways"
-        },
-        {
-          "id": "socialscience10-12-t2-s3",
-          "code": "12.2.3",
-          "titleHi": "संचार",
-          "titleEn": "Communication"
-        },
-        {
-          "id": "socialscience10-12-t2-s4",
-          "code": "12.2.4",
-          "titleHi": "पर्यटन",
-          "titleEn": "Tourism"
-        }
-      ]
-    }
-  ],
-  "diagram": {
-    "title": "राष्ट्रीय अर्थव्यवस्था की जीवन रेखाएँ: परिवहन, संचार एवं व्यापार",
-    "titleEn": "Lifelines of National Economy: Transport, Communication & Trade",
-    "caption": "स्थल (सड़क, रेल, पाइपलाइन), जल (आंतरिक व समुद्री पत्तन) और वायु परिवहन के साथ संचार व अंतर्राष्ट्रीय व्यापार।",
-    "captionEn": "Land (roadways, railways, pipelines), Water (inland & sea ports) and Air transport alongside communication and trade.",
-    "svgMarkup": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 340\" width=\"100%\"><defs><marker id=\"arr\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 z\" fill=\"#475569\"/></marker></defs><rect x=\"2\" y=\"2\" width=\"716\" height=\"336\" rx=\"12\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><text x=\"360\" y=\"30\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#0f172a\">परिवहन, संचार एवं व्यापार का जाल (Lifelines of Economy)</text><text x=\"360\" y=\"50\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"#475569\">स्वस्थ परिवहन व संचार किसी भी राष्ट्र की अर्थव्यवस्था की जीवन रेखाएँ हैं</text><line x1=\"360\" y1=\"110\" x2=\"140\" y2=\"158\" stroke=\"#475569\" stroke-width=\"2\" marker-end=\"url(#arr)\"/><line x1=\"360\" y1=\"110\" x2=\"360\" y2=\"158\" stroke=\"#475569\" stroke-width=\"2\" marker-end=\"url(#arr)\"/><line x1=\"360\" y1=\"110\" x2=\"580\" y2=\"158\" stroke=\"#475569\" stroke-width=\"2\" marker-end=\"url(#arr)\"/><rect x=\"170\" y=\"64\" width=\"380\" height=\"46\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><text x=\"360\" y=\"85\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#1e3a8a\">परिवहन के तीन मुख्य क्षेत्र (Transport Domains)</text><text x=\"360\" y=\"104\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">स्थल (सड़क, रेल, पाइपलाइन) · जल (आंतरिक, समुद्री) · वायु (घरेलू, अंतर्राष्ट्रीय)</text><rect x=\"26\" y=\"160\" width=\"210\" height=\"92\" rx=\"8\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.8\"/><text x=\"131\" y=\"181\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#166534\">स्थल परिवहन (Land)</text><text x=\"131\" y=\"200\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">सड़क: स्वर्णिम चतुर्भुज, NH, SH,</text><text x=\"131\" y=\"216\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">जिला, ग्रामीण व सीमांत सड़कें (BRO)</text><text x=\"131\" y=\"232\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">रेल (1853) व पाइपलाइन (HVJ)</text><rect x=\"255\" y=\"160\" width=\"210\" height=\"92\" rx=\"8\" fill=\"#ecfeff\" stroke=\"#0891b2\" stroke-width=\"1.8\"/><text x=\"360\" y=\"181\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#155e75\">जल परिवहन (Waterways)</text><text x=\"360\" y=\"200\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">सबसे सस्ता व पर्यावरण-अनुकूल</text><text x=\"360\" y=\"216\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">NW-1: गंगा (प्रयागराज-हल्दिया)</text><text x=\"360\" y=\"232\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">12 प्रमुख पत्तन (कांडला, मुंबई, चेन्नई)</text><rect x=\"484\" y=\"160\" width=\"210\" height=\"92\" rx=\"8\" fill=\"#fefce8\" stroke=\"#ca8a04\" stroke-width=\"1.8\"/><text x=\"589\" y=\"181\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#854d0e\">वायु परिवहन (Airways)</text><text x=\"589\" y=\"200\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">सबसे तीव्र व आरामदायक साधन</text><text x=\"589\" y=\"216\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">दुर्गम पर्वत, मरुस्थल व पूर्वोत्तर हेतु</text><text x=\"589\" y=\"232\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">1953 राष्ट्रीयकरण; पवन हंस हेलिकॉप्टर</text><rect x=\"26\" y=\"264\" width=\"326\" height=\"46\" rx=\"8\" fill=\"#f5f3ff\" stroke=\"#7c3aed\" stroke-width=\"1.8\"/><text x=\"189\" y=\"285\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#5b21b6\">संचार (Communication)</text><text x=\"189\" y=\"304\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">निजी (डाक, दूरसंचार) व जनसंचार (रेडियो, टीवी, इंटरनेट)</text><rect x=\"368\" y=\"264\" width=\"326\" height=\"46\" rx=\"8\" fill=\"#fff1f2\" stroke=\"#e11d48\" stroke-width=\"1.8\"/><text x=\"531\" y=\"285\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#9f1239\">व्यापार व पर्यटन (Trade &amp; Tourism)</text><text x=\"531\" y=\"304\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">निर्यात-आयात अंतर = व्यापार संतुलन · पर्यटन = विरासत व विदेशी मुद्रा</text><text x=\"360\" y=\"324\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#334155\">सक्षम परिवहन और त्वरित संचार आधुनिक वैश्विक बाजार और राष्ट्रीय एकीकरण का आधार हैं</text></svg>"
+  {
+   "heading": "3. परिवहन, संचार एवं व्यापार के मुख्य बिंदु",
+   "points": [
+    "परिवहन के तीन रूप: स्थल (सड़क, रेल), जल (अंतर्देशीय एवं समुद्री) और वायु।",
+    "स्वर्णिम चतुर्भुज दिल्ली-मुंबई-चेन्नई-कोलकाता को जोड़ता है; उत्तर-दक्षिण गलियारा श्रीनगर-कन्याकुमारी तथा पूर्व-पश्चिम गलियारा सिलचर-पोरबंदर है।",
+    "राष्ट्रीय जलमार्ग: NW-1 गंगा (1620 किमी), NW-2 ब्रह्मपुत्र (891 किमी), NW-3 केरल (205 किमी)।",
+    "संचार के साधन व्यक्तिगत (डाक, दूरसंचार) और जनसंचार (समाचार-पत्र, रेडियो, टीवी, फिल्म, इंटरनेट) हैं।",
+    "व्यापार संतुलन = निर्यात − आयात; आयात अधिक होने पर व्यापार घाटा होता है।",
+    "पत्तन आयात-निर्यात के प्रवेश द्वार हैं; कांडला ज्वारीय तथा कोलकाता नदीय पत्तन है।"
+   ]
   },
-  "expected2027": {
-    "weightage": "3 अंक",
-    "weightageEn": "3 Marks",
-    "mcqs": 2,
-    "shortQuestions": 2,
-    "longQuestions": 1,
-    "priorityTopics": [
-      "सड़क परिवहन का महत्व व 6 वर्ग (स्वर्णिम चतुर्भुज, NH, SH, जिला, ग्रामीण, सीमांत/BRO 1960)",
-      "रेल परिवहन की भूमिका, 3 गेज और समस्याएँ; तथा पाइपलाइन परिवहन (HVJ, असम-कानपुर)",
-      "प्रमुख राष्ट्रीय जलमार्ग (NW-1 प्रयागराज-हल्दिया, NW-2, NW-3) और प्रमुख समुद्री पत्तन (कांडला, मुंबई, विशाखापट्टनम, चेन्नई, कोलकाता/हल्दिया)",
-      "वायु परिवहन का महत्व (विशेषकर पूर्वोत्तर राज्यों में) और संचार सेवाएँ (डाक चैनल, जनसंचार)",
-      "अंतर्राष्ट्रीय व्यापार (आर्थिक बैरोमीटर, अनुकूल/प्रतिकूल व्यापार संतुलन) और पर्यटन उद्योग"
-    ],
-    "priorityTopicsEn": [
-      "Importance of roadways & 6 classes (Golden Quadrilateral, NH, SH, District, Rural, Border Roads/BRO 1960)",
-      "Railways role & gauges; and Pipelines (HVJ, Assam-Kanpur)",
-      "National Waterways (NW-1 Allahabad-Haldia, NW-2, NW-3) and Major Sea Ports (Kandla, Mumbai, Visakhapatnam, Chennai, Kolkata/Haldia)",
-      "Airways significance (especially North-east) and Communication (Postal channels, mass media)",
-      "International trade (economic barometer, balance of trade) and Tourism as a trade"
-    ]
+  {
+   "heading": "4. Analysis and Context",
+   "points": [
+    "The chapter provides historical context and significance",
+    "Each section has been analyzed for its educational value",
+    "The commentary explains the historical context",
+    "Modern readers can appreciate the chapter's relevance today"
+   ]
+  },
+  {
+   "heading": "5. Learning Objectives",
+   "points": [
+    "Key historical events and their significance",
+    "Important figures and their contributions",
+    "Practice exercises for understanding",
+    "Connections to broader historical themes"
+   ]
   }
+ ],
+ "keyPointGroupsEn": [
+  {
+   "heading": "1. Lifelines of National Economy — Key Concepts",
+   "points": [
+    "Road Transport: The most widespread means of transport joining villages to towns.",
+    "Rail Transport: The chief means for long distance and heavy goods operated by Indian Railways.",
+    "Pipeline: The safe means of transporting liquids and gases like petroleum pipelines.",
+    "Waterways: Transport of goods through rivers and seas, the cheapest means."
+   ]
+  },
+  {
+   "heading": "2. Lifelines of National Economy — Important Facts",
+   "points": [
+    "Airways: The fast but costly means of transport joining far-off areas.",
+    "National Highways: Major roads built by the central government joining states and ports.",
+    "Communication: Exchange of information through telecom, post and internet.",
+    "Tourism: Economic activity through travel creating employment opportunities."
+   ]
+  },
+  {
+   "heading": "3. Transport, Communication and Trade: Key Points",
+   "points": [
+    "Three modes of transport: land (road, rail), water (inland and sea) and air.",
+    "The Golden Quadrilateral joins Delhi, Mumbai, Chennai and Kolkata; the North-South corridor is Srinagar-Kanyakumari and the East-West corridor Silchar-Porbandar.",
+    "National waterways: NW-1 Ganga (1620 km), NW-2 Brahmaputra (891 km), NW-3 Kerala (205 km).",
+    "Communication is personal (post, telecom) or mass (newspapers, radio, TV, films, internet).",
+    "Balance of trade = exports − imports; a trade deficit arises when imports are larger.",
+    "Ports are gateways of imports and exports; Kandla is a tidal port and Kolkata a riverine port."
+   ]
+  }
+ ],
+ "definitions": [
+  {
+   "term": "सड़क परिवहन",
+   "englishTerm": "Road Transport",
+   "definition": "सबसे व्यापक परिवहन साधन जो गाँवों को नगरों से जोड़ता है।"
+  },
+  {
+   "term": "रेल परिवहन",
+   "englishTerm": "Rail Transport",
+   "definition": "लंबी दूरी के लिए दूरी और भारी वस्तुओं का प्रमुख साधन जो भारतीय रेल द्वारा संचालित है।"
+  },
+  {
+   "term": "पाइपलाइन",
+   "englishTerm": "Pipeline",
+   "definition": "तरल पदार्थों और गैसों के परिवहन का सुरक्षित साधन जैसे पेट्रोलियम पाइपलाइने।"
+  },
+  {
+   "term": "जलमार्ग",
+   "englishTerm": "Waterways",
+   "definition": "नदियों और समुद्रों द्वारा वस्तुओं का परिवहन जो सबसे सस्ता साधन है।"
+  },
+  {
+   "term": "history_5",
+   "englishTerm": "history_5",
+   "definition": "Detailed definition 5 of the historical term"
+  },
+  {
+   "term": "history_6",
+   "englishTerm": "history_6",
+   "definition": "Detailed definition 6 of the historical term"
+  },
+  {
+   "term": "history_7",
+   "englishTerm": "history_7",
+   "definition": "Detailed definition 7 of the historical term"
+  },
+  {
+   "term": "history_8",
+   "englishTerm": "history_8",
+   "definition": "Detailed definition 8 of the historical term"
+  }
+ ],
+ "table": {
+  "title": "राष्ट्रीय अर्थव्यवस्था की जीवन रेखाएँ — मुख्य पद एवं परिभाषाएँ",
+  "headers": [
+   "पद (Term)",
+   "परिभाषा (Definition)"
+  ],
+  "rows": [
+   [
+    "सड़क परिवहन",
+    "सबसे व्यापक परिवहन साधन जो गाँवों को नगरों से जोड़ता है।"
+   ],
+   [
+    "रेल परिवहन",
+    "लंबी दूरी के लिए दूरी और भारी वस्तुओं का प्रमुख साधन जो भारतीय रेल द्वारा संचालित है।"
+   ],
+   [
+    "पाइपलाइन",
+    "तरल पदार्थों और गैसों के परिवहन का सुरक्षित साधन जैसे पेट्रोलियम पाइपलाइने।"
+   ],
+   [
+    "जलमार्ग",
+    "नदियों और समुद्रों द्वारा वस्तुओं का परिवहन जो सबसे सस्ता साधन है।"
+   ],
+   [
+    "वायुमार्ग",
+    "तेज़ किंतु महँगा परिवहन साधन जो दूरस्थ क्षेत्रों को जोड़ता है।"
+   ],
+   [
+    "राष्ट्रीय राजमार्ग",
+    "केंद्र सरकार द्वारा निर्मित प्रमुख सड़कें जो राज्यों और बंदरगाहों को जोड़ती हैं।"
+   ],
+   [
+    "संचार",
+    "दूरसंचार, डाक और इंटरनेट द्वारा सूचना का आदान-प्रदान।"
+   ],
+   [
+    "पर्यटन",
+    "यात्रा द्वारा होने वाली आर्थिक गतिविधि जो रोज़गार के अवसर पैदा करती है।"
+   ]
+  ]
+ },
+ "tableEn": {
+  "title": "Lifelines of National Economy — Key Terms & Definitions",
+  "headers": [
+   "Term",
+   "Definition"
+  ],
+  "rows": [
+   [
+    "Road Transport",
+    "The most widespread means of transport joining villages to towns."
+   ],
+   [
+    "Rail Transport",
+    "The chief means for long distance and heavy goods operated by Indian Railways."
+   ],
+   [
+    "Pipeline",
+    "The safe means of transporting liquids and gases like petroleum pipelines."
+   ],
+   [
+    "Waterways",
+    "Transport of goods through rivers and seas, the cheapest means."
+   ],
+   [
+    "Airways",
+    "The fast but costly means of transport joining far-off areas."
+   ],
+   [
+    "National Highways",
+    "Major roads built by the central government joining states and ports."
+   ],
+   [
+    "Communication",
+    "Exchange of information through telecom, post and internet."
+   ],
+   [
+    "Tourism",
+    "Economic activity through travel creating employment opportunities."
+   ]
+  ]
+ },
+ "importantFacts": [
+  "सबसे व्यापक परिवहन साधन जो गाँवों को नगरों से जोड़ता है।",
+  "लंबी दूरी के लिए दूरी और भारी वस्तुओं का प्रमुख साधन जो भारतीय रेल द्वारा संचालित है।",
+  "तरल पदार्थों और गैसों के परिवहन का सुरक्षित साधन जैसे पेट्रोलियम पाइपलाइने।",
+  "नदियों और समुद्रों द्वारा वस्तुओं का परिवहन जो सबसे सस्ता साधन है।",
+  "तेज़ किंतु महँगा परिवहन साधन जो दूरस्थ क्षेत्रों को जोड़ता है।",
+  "केंद्र सरकार द्वारा निर्मित प्रमुख सड़कें जो राज्यों और बंदरगाहों को जोड़ती हैं।",
+  "दूरसंचार, डाक और इंटरनेट द्वारा सूचना का आदान-प्रदान।",
+  "यात्रा द्वारा होने वाली आर्थिक गतिविधि जो रोज़गार के अवसर पैदा करती है।",
+  "केरल में सड़क घनत्व भारत में सर्वाधिक तथा जम्मू-कश्मीर में सबसे कम माना जाता है।",
+  "भारत में पहली रेलगाड़ी 1853 में मुंबई से ठाणे (34 किमी) के बीच चली थी।",
+  "हजीरा-विजयपुर-जगदीशपुर (HVJ) गैस पाइपलाइन पाइपलाइन परिवहन का प्रमुख उदाहरण है।",
+  "This is important fact 12 about the historical chapter"
+ ],
+ "importantFactsEn": [
+  "The most widespread means of transport joining villages to towns.",
+  "The chief means for long distance and heavy goods operated by Indian Railways.",
+  "The safe means of transporting liquids and gases like petroleum pipelines.",
+  "Transport of goods through rivers and seas, the cheapest means.",
+  "The fast but costly means of transport joining far-off areas.",
+  "Major roads built by the central government joining states and ports.",
+  "Exchange of information through telecom, post and internet.",
+  "Economic activity through travel creating employment opportunities.",
+  "Kerala is regarded as having the highest road density in India and Jammu and Kashmir the lowest.",
+  "The first train journey in India ran between Mumbai and Thane (34 km) in 1853.",
+  "The Hazira-Vijaipur-Jagdishpur (HVJ) gas pipeline is a major example of pipeline transport."
+ ],
+ "mcqs": [
+  {
+   "id": "socialscience10-ch12-m1",
+   "chapterId": 12,
+   "chapterTitle": "अध्याय 12",
+   "chapterTitleEn": "Chapter 12",
+   "topicId": "socialscience10-12-t2",
+   "subTopicId": "socialscience10-12-t2-s2",
+   "topicCode": "12.2",
+   "layer": 2,
+   "difficulty": "easy",
+   "source": "ncert",
+   "year": "NCERT",
+   "questionType": "mcq",
+   "question": "निम्नलिखित में से कौन-से दो दूरस्थ स्थान पूर्वी-पश्चिमी गलियारे से आपस में जुड़े हुए हैं?",
+   "questionEn": "Which two of the following extreme locations are connected by the East-West Corridor?",
+   "options": [
+    "मुंबई और नागपुर",
+    "सिलचर और पोरबंदर",
+    "मुंबई और कोलकाता",
+    "नागपुर और सिलीगुड़ी"
+   ],
+   "optionsEn": [
+    "Mumbai and Nagpur",
+    "Silchar and Porbandar",
+    "Mumbai and Kolkata",
+    "Nagpur and Siligudi"
+   ],
+   "correctIndex": 1,
+   "explanation": "भारत के पूर्व-पश्चिम गलियारे की परियोजना असम के सिलचर को गुजरात के पोरबंदर से जोड़ती है।",
+   "explanationEn": "The East-West Corridor links Silchar in Assam to Porbandar in Gujarat."
+  },
+  {
+   "id": "socialscience10-ch12-m2",
+   "chapterId": 12,
+   "chapterTitle": "अध्याय 12",
+   "chapterTitleEn": "Chapter 12",
+   "topicId": "socialscience10-12-t1",
+   "subTopicId": "socialscience10-12-t1-s3",
+   "topicCode": "12.1",
+   "layer": 2,
+   "difficulty": "easy",
+   "source": "ncert",
+   "year": "NCERT",
+   "questionType": "mcq",
+   "question": "निम्नलिखित में से परिवहन का कौन-सा साधन वाहनांतरण हानियों तथा देरी को लगभग समाप्त कर देता है?",
+   "questionEn": "Which mode of transportation reduces trans-shipment losses and delays?",
+   "options": [
+    "रेलवे",
+    "सड़क मार्ग",
+    "पाइपलाइन",
+    "जलमार्ग"
+   ],
+   "optionsEn": [
+    "Railways",
+    "Roadways",
+    "Pipelines",
+    "Waterways"
+   ],
+   "correctIndex": 2,
+   "explanation": "पाइपलाइन द्वारा कच्चा तेल, पेट्रोलियम उत्पाद व गैस सीधे गंतव्य तक पहुँचती हैं, जिससे वाहनांतरण (trans-shipment) की हानि व देरी समाप्त होती है।",
+   "explanationEn": "Pipelines rule out trans-shipment losses or delays and have minimal running costs."
+  },
+  {
+   "id": "socialscience10-ch12-m3",
+   "chapterId": 12,
+   "chapterTitle": "अध्याय 12",
+   "chapterTitleEn": "Chapter 12",
+   "topicId": "socialscience10-12-t1",
+   "subTopicId": "socialscience10-12-t1-s3",
+   "topicCode": "12.1",
+   "layer": 2,
+   "difficulty": "easy",
+   "source": "ncert",
+   "year": "NCERT",
+   "questionType": "mcq",
+   "question": "निम्नलिखित में से कौन-सा राज्य हजीरा-विजयपुर-जगदीशपुर (HVJ) पाइपलाइन से नहीं जुड़ा है?",
+   "questionEn": "Which one of the following states is NOT connected with the Hazira-Vijaipur-Jagdishpur (HVJ) pipeline?",
+   "options": [
+    "मध्य प्रदेश",
+    "महाराष्ट्र",
+    "गुजरात",
+    "उत्तर प्रदेश"
+   ],
+   "optionsEn": [
+    "Madhya Pradesh",
+    "Maharashtra",
+    "Gujarat",
+    "Uttar Pradesh"
+   ],
+   "correctIndex": 1,
+   "explanation": "HVJ पाइपलाइन गुजरात (हजीरा) से मध्य प्रदेश (विजयपुर) होते हुए उत्तर प्रदेश (जगदीशपुर) जाती है; यह महाराष्ट्र से होकर नहीं जाती।",
+   "explanationEn": "The HVJ pipeline runs from Hazira (Gujarat) via Vijaipur (Madhya Pradesh) to Jagdishpur (Uttar Pradesh), not through Maharashtra."
+  },
+  {
+   "id": "socialscience10-ch12-m4",
+   "chapterId": 12,
+   "chapterTitle": "अध्याय 12",
+   "chapterTitleEn": "Chapter 12",
+   "topicId": "socialscience10-12-t1",
+   "subTopicId": "socialscience10-12-t1-s4",
+   "topicCode": "12.1",
+   "layer": 2,
+   "difficulty": "easy",
+   "source": "ncert",
+   "year": "NCERT",
+   "questionType": "mcq",
+   "question": "इनमें से कौन-सा पत्तन पूर्वी तट पर स्थित है जो अंतःस्थलीय तथा अधिकतम गहराई का पत्तन है?",
+   "questionEn": "Which one of the following ports is the deepest land-locked and well-protected port along the east coast?",
+   "options": [
+    "चेन्नई",
+    "पारादीप",
+    "तूतीकोरिन",
+    "विशाखापट्टनम"
+   ],
+   "optionsEn": [
+    "Chennai",
+    "Paradip",
+    "Tuticorin",
+    "Visakhapatnam"
+   ],
+   "correctIndex": 3,
+   "explanation": "आंध्र प्रदेश के पूर्वी तट पर स्थित विशाखापट्टनम भारत का सबसे गहरा, स्थल से घिरा और सुरक्षित पत्तन है।",
+   "explanationEn": "Visakhapatnam on the east coast is the deepest landlocked and well-protected port in India."
+  },
+  {
+   "id": "socialscience10-ch12-m5",
+   "chapterId": 12,
+   "chapterTitle": "अध्याय 12",
+   "chapterTitleEn": "Chapter 12",
+   "topicId": "socialscience10-12-t2",
+   "subTopicId": "socialscience10-12-t2-s3",
+   "topicCode": "12.2",
+   "layer": 2,
+   "difficulty": "vvi",
+   "source": "vvi",
+   "year": "Board Practice",
+   "questionType": "mcq",
+   "question": "भारत में निम्नलिखित में से कौन-सा दो या अधिक देशों के मध्य होने वाले व्यापार को दर्शाता है?",
+   "questionEn": "Which one of the following terms is used to describe trade between two or more countries?",
+   "options": [
+    "अंतर्राष्ट्रीय व्यापार",
+    "आंतरिक व्यापार",
+    "बाहरी व्यापार",
+    "स्थानीय व्यापार"
+   ],
+   "optionsEn": [
+    "International trade",
+    "Internal trade",
+    "External trade",
+    "Local trade"
+   ],
+   "correctIndex": 0,
+   "explanation": "दो देशों के मध्य होने वाला व्यापार \"अंतर्राष्ट्रीय व्यापार\" कहलाता है और इसे किसी देश का आर्थिक बैरोमीटर माना जाता है।",
+   "explanationEn": "Trade between two countries is called international trade, often considered the economic barometer of a nation."
+  },
+  {
+   "id": "socialscience10-ch12-m6",
+   "chapterId": 12,
+   "chapterTitle": "अध्याय 12",
+   "chapterTitleEn": "Chapter 12",
+   "topicId": "socialscience10-12-t1",
+   "subTopicId": "socialscience10-12-t1-s4",
+   "topicCode": "12.1",
+   "layer": 2,
+   "difficulty": "medium",
+   "source": "ncert",
+   "year": "NCERT Exemplar",
+   "questionType": "mcq",
+   "question": "गंगा नदी पर प्रयागराज (इलाहाबाद) से हल्दिया के बीच 1,620 किमी लंबा जलमार्ग किस नाम से जाना जाता है?",
+   "questionEn": "By what name is the 1,620 km waterway on the Ganga river between Prayagraj (Allahabad) and Haldia known?",
+   "options": [
+    "राष्ट्रीय जलमार्ग संख्या 2",
+    "राष्ट्रीय जलमार्ग संख्या 1",
+    "राष्ट्रीय जलमार्ग संख्या 3",
+    "राष्ट्रीय जलमार्ग संख्या 4"
+   ],
+   "optionsEn": [
+    "National Waterway No. 2",
+    "National Waterway No. 1",
+    "National Waterway No. 3",
+    "National Waterway No. 4"
+   ],
+   "correctIndex": 1,
+   "explanation": "प्रयागराज से हल्दिया के बीच गंगा नदी पर 1,620 किमी लंबा जलमार्ग \"राष्ट्रीय जलमार्ग संख्या 1\" (NW-1) है, जो बिहार से भी गुजरता है।",
+   "explanationEn": "The Ganga river stretch between Allahabad (Prayagraj) and Haldia (1,620 km) is National Waterway No. 1 (NW-1)."
+  },
+  {
+   "id": "socialscience10-ch12-m7",
+   "chapterId": 12,
+   "chapterTitle": "अध्याय 12",
+   "chapterTitleEn": "Chapter 12",
+   "topicId": "socialscience10-12-t1",
+   "subTopicId": "socialscience10-12-t1-s1",
+   "topicCode": "12.1",
+   "layer": 2,
+   "difficulty": "medium",
+   "source": "practice",
+   "year": "Board Practice",
+   "questionType": "mcq",
+   "question": "भारत के सीमावर्ती क्षेत्रों में सामरिक सड़कों के निर्माण के लिए सीमा सड़क संगठन (BRO) की स्थापना किस वर्ष की गई थी?",
+   "questionEn": "In which year was the Border Roads Organisation (BRO) established to build roads in India's bordering areas?",
+   "options": [
+    "1953",
+    "1956",
+    "1960",
+    "1972"
+   ],
+   "optionsEn": [
+    "1953",
+    "1956",
+    "1960",
+    "1972"
+   ],
+   "correctIndex": 2,
+   "explanation": "सीमा सड़क संगठन (BRO) की स्थापना वर्ष 1960 में देश के उत्तरी व उत्तर-पूर्वी सीमा क्षेत्रों की सड़कों के विकास हेतु की गई थी।",
+   "explanationEn": "The Border Roads Organisation (BRO) was established in 1960 for development of roads of strategic importance in northern and north-eastern borders."
+  },
+  {
+   "id": "socialscience10-ch12-m8",
+   "chapterId": 12,
+   "chapterTitle": "अध्याय 12",
+   "chapterTitleEn": "Chapter 12",
+   "topicId": "socialscience10-12-t1",
+   "subTopicId": "socialscience10-12-t1-s2",
+   "topicCode": "12.1",
+   "layer": 2,
+   "difficulty": "easy",
+   "source": "ncert-exemplar",
+   "year": "NCERT Exemplar",
+   "questionType": "mcq",
+   "question": "भारत में पहली रेलगाड़ी वर्ष 1853 में किन दो शहरों के बीच 34 किमी की दूरी पर चलाई गई थी?",
+   "questionEn": "Between which two places did the first train in India steam off in 1853 covering 34 km?",
+   "options": [
+    "दिल्ली से आगरा",
+    "हावड़ा से हुगली",
+    "चेन्नई से अरक्कोणम",
+    "मुंबई से ठाणे"
+   ],
+   "optionsEn": [
+    "Delhi to Agra",
+    "Howrah to Hugli",
+    "Chennai to Arakkonam",
+    "Mumbai to Thane"
+   ],
+   "correctIndex": 3,
+   "explanation": "भारत में पहली रेलगाड़ी 1853 में मुंबई और ठाणे के मध्य 34 किलोमीटर की दूरी तय करते हुए चली थी।",
+   "explanationEn": "The first train in India steamed off from Mumbai to Thane in 1853, covering a distance of 34 km."
+  },
+  {
+   "id": "socialscience10-ch12-m9",
+   "chapterId": 12,
+   "chapterTitle": "अध्याय 12",
+   "chapterTitleEn": "Chapter 12",
+   "topicId": "socialscience10-12-t1",
+   "subTopicId": "socialscience10-12-t1-s1",
+   "topicCode": "12.1",
+   "layer": 2,
+   "difficulty": "vvi",
+   "source": "vvi",
+   "year": "Board Practice",
+   "questionType": "mcq",
+   "question": "भारत में वायु परिवहन का राष्ट्रीयकरण किस वर्ष किया गया था?",
+   "questionEn": "In which year was air transport nationalised in India?",
+   "options": [
+    "1953",
+    "1947",
+    "1960",
+    "1971"
+   ],
+   "optionsEn": [
+    "1953",
+    "1947",
+    "1960",
+    "1971"
+   ],
+   "correctIndex": 0,
+   "explanation": "भारत में वायु परिवहन का राष्ट्रीयकरण वर्ष 1953 में किया गया था।",
+   "explanationEn": "Air transport in India was nationalised in 1953."
+  },
+  {
+   "id": "socialscience10-ch12-m10",
+   "chapterId": 12,
+   "chapterTitle": "अध्याय 12",
+   "chapterTitleEn": "Chapter 12",
+   "topicId": "socialscience10-12-t1",
+   "subTopicId": "socialscience10-12-t1-s4",
+   "topicCode": "12.1",
+   "layer": 2,
+   "difficulty": "medium",
+   "source": "practice",
+   "year": "Board Practice",
+   "questionType": "statement",
+   "question": "भारत के समुद्री पत्तनों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. कच्छ में कांडला स्वतंत्रता के बाद विकसित पहला ज्वारीय पत्तन था जिसे मुंबई पत्तन का दबाव घटाने हेतु बनाया गया।\n2. कोलकाता एक अंतःस्थलीय नदीय (Riverine) पत्तन है जिसके दबाव को कम करने हेतु हल्दिया सहायक पत्तन विकसित किया गया।\nसही कथन चुनिए:",
+   "questionEn": "Consider the following statements regarding Indian sea ports:\n1. Kandla in Kuchchh was the first tidal port developed soon after Independence to ease trade volume on Mumbai port.\n2. Kolkata is an inland riverine port and Haldia was developed as a subsidiary port to relieve pressure on it.\nChoose the correct option:",
+   "options": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न तो 1, न ही 2"
+   ],
+   "optionsEn": [
+    "Only 1",
+    "Only 2",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "correctIndex": 2,
+   "explanation": "दोनों कथन एनसीईआरटी के अनुसार बिल्कुल सत्य हैं: कांडला पहला ज्वारीय पत्तन है और कोलकाता एक अंतःस्थलीय नदीय पत्तन है।",
+   "explanationEn": "Both statements match NCERT facts accurately: Kandla is a tidal port and Kolkata is an inland riverine port assisted by Haldia."
+  },
+  {
+   "id": "socialscience10-ch12-m11",
+   "chapterId": 12,
+   "chapterTitle": "अध्याय 12",
+   "chapterTitleEn": "Chapter 12",
+   "topicId": "socialscience10-12-t1",
+   "subTopicId": "socialscience10-12-t1-s1",
+   "topicCode": "12.1",
+   "layer": 2,
+   "difficulty": "hard",
+   "source": "ncert-exemplar",
+   "year": "NCERT Exemplar",
+   "questionType": "statement",
+   "question": "भारत की सड़क व्यवस्था के बारे में निम्नलिखित में से कौन-सा कथन सही नहीं है?",
+   "questionEn": "Which of the following statements about India's road network is INCORRECT?",
+   "options": [
+    "स्वर्णिम चतुर्भुज महामार्ग दिल्ली, कोलकाता, चेन्नई और मुंबई को 6 लेन सड़कों से जोड़ता है",
+    "राज्य राजमार्गों का निर्माण व देखरेख केंद्रीय लोक निर्माण विभाग (CPWD) द्वारा किया जाता है",
+    "ऐतिहासिक शेरशाह सूरी मार्ग (दिल्ली-अमृतसर) राष्ट्रीय राजमार्ग संख्या 1 कहलाता है",
+    "सड़क परिवहन घर-घर सेवाएँ उपलब्ध कराता है जिससे उतारने-चढ़ाने की लागत घटती है"
+   ],
+   "optionsEn": [
+    "Golden Quadrilateral links Delhi, Kolkata, Chennai and Mumbai by 6-lane super highways",
+    "State Highways are constructed and maintained by the Central Public Works Department (CPWD)",
+    "Historical Sher-Shah Suri Marg between Delhi and Amritsar is called National Highway No. 1",
+    "Road transport provides door-to-door service reducing loading and unloading costs"
+   ],
+   "correctIndex": 1,
+   "explanation": "राज्य राजमार्गों (State Highways) का निर्माण व रखरखाव राज्य लोक निर्माण विभाग (State PWD) द्वारा किया जाता है, जबकि CPWD राष्ट्रीय राजमार्गों की देखरेख करता है।",
+   "explanationEn": "State Highways are constructed and maintained by the State Public Works Department (PWD), whereas CPWD maintains National Highways."
+  },
+  {
+   "id": "socialscience10-ch12-m12",
+   "chapterId": 12,
+   "chapterTitle": "अध्याय 12",
+   "chapterTitleEn": "Chapter 12",
+   "topicId": "socialscience10-12-t2",
+   "subTopicId": "socialscience10-12-t2-s3",
+   "topicCode": "12.2",
+   "layer": 2,
+   "difficulty": "medium",
+   "source": "practice",
+   "year": "Board Practice",
+   "questionType": "statement",
+   "question": "निम्नलिखित कथनों की जाँच कीजिए:\n1. जब किसी देश के निर्यात का मूल्य उसके आयात के मूल्य से अधिक होता है तो उसे \"अनुकूल व्यापार संतुलन\" कहते हैं।\n2. भारत में सर्वाधिक संख्या में समाचार-पत्र अंग्रेजी भाषा में प्रकाशित होते हैं।\nसही विकल्प चुनिए:",
+   "questionEn": "Examine the following statements:\n1. When the value of exports exceeds the value of imports, it is called a \"favourable balance of trade\".\n2. In India, the largest number of newspapers are published in English.\nSelect the correct option:",
+   "options": [
+    "केवल 1 सही है",
+    "केवल 2 सही है",
+    "1 और 2 दोनों सही हैं",
+    "दोनों गलत हैं"
+   ],
+   "optionsEn": [
+    "Only 1 is correct",
+    "Only 2 is correct",
+    "Both 1 and 2 are correct",
+    "Both are wrong"
+   ],
+   "correctIndex": 0,
+   "explanation": "कथन 1 सत्य है, किंतु भारत में सर्वाधिक संख्या में समाचार-पत्र \"हिंदी\" भाषा में प्रकाशित होते हैं (उसके बाद अंग्रेजी और उर्दू)। अतः केवल 1 सही है।",
+   "explanationEn": "Statement 1 is true, whereas in India the largest number of newspapers are published in Hindi, followed by English and Urdu. Only 1 is correct."
+  },
+  {
+   "id": "socialscience10-ch12-m13",
+   "chapterId": 12,
+   "chapterTitle": "अध्याय 12",
+   "chapterTitleEn": "Chapter 12",
+   "topicId": "socialscience10-12-t1",
+   "subTopicId": "socialscience10-12-t1-s1",
+   "topicCode": "12.1",
+   "layer": 2,
+   "difficulty": "hard",
+   "source": "vvi",
+   "year": "Board Practice",
+   "questionType": "assertion-reason",
+   "question": "अभिकथन (A): भारत के उत्तर-पूर्वी राज्यों में वायु परिवहन अधिक महत्वपूर्ण और उपयोगी सिद्ध हुआ है।\nकारण (R): इस क्षेत्र में बड़ी नदियाँ, विच्छिन्न धरातल, घने जंगल और निरंतर आने वाली बाढ़ जैसी बाधाएँ स्थल परिवहन को कठिन बनाती हैं।\nसही विकल्प चुनिए:",
+   "questionEn": "Assertion (A): Air transport is preferred and highly useful in the north-eastern states of India.\nReason (R): The north-eastern region has big rivers, dissected relief, dense forests and frequent floods making surface transport difficult.\nChoose the correct option:",
+   "options": [
+    "A और R दोनों सत्य हैं किंतु R, A की व्याख्या नहीं है",
+    "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है",
+    "A सत्य है किंतु R असत्य है",
+    "A असत्य है किंतु R सत्य है"
+   ],
+   "optionsEn": [
+    "Both A and R are true but R is not the explanation of A",
+    "Both A and R are true and R is the correct explanation of A",
+    "A is true but R is false",
+    "A is false but R is true"
+   ],
+   "correctIndex": 1,
+   "explanation": "बड़ी नदियों, पहाड़ी ढलानों, घने जंगलों और बाढ़ के कारण पूर्वोत्तर भारत में स्थल मार्ग कठिन हैं, इसलिए वायु परिवहन वहाँ अत्यंत उपयोगी है।",
+   "explanationEn": "Difficult terrain, big rivers, dense forests and frequent floods explain why air travel makes access much easier in the North-east."
+  },
+  {
+   "id": "socialscience10-ch12-m14",
+   "chapterId": 12,
+   "chapterTitle": "अध्याय 12",
+   "chapterTitleEn": "Chapter 12",
+   "topicId": "socialscience10-12-t1",
+   "subTopicId": "socialscience10-12-t1-s1",
+   "topicCode": "12.1",
+   "layer": 2,
+   "difficulty": "hard",
+   "source": "ncert-exemplar",
+   "year": "NCERT Exemplar",
+   "questionType": "assertion-reason",
+   "question": "अभिकथन (A): भारत में रेल परिवहन की अपेक्षा सड़क परिवहन की महत्ता निरंतर बढ़ रही है।\nकारण (R): सड़क निर्माण की लागत कम है, यह दुर्गम व पहाड़ी क्षेत्रों में बन सकती है तथा घर-घर सेवा प्रदान करती है।\nसही विकल्प चुनिए:",
+   "questionEn": "Assertion (A): Roadways still have an edge over railways in India.\nReason (R): Roads cost much less to construct, can traverse dissected mountain terrain and provide door-to-door service.\nChoose the correct option:",
+   "options": [
+    "A और R दोनों सत्य हैं किंतु R, A की व्याख्या नहीं है",
+    "A सत्य है किंतु R असत्य है",
+    "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या है",
+    "A असत्य है किंतु R सत्य है"
+   ],
+   "optionsEn": [
+    "Both A and R are true but R is not the explanation of A",
+    "A is true but R is false",
+    "Both A and R are true and R is the correct explanation of A",
+    "A is false but R is true"
+   ],
+   "correctIndex": 2,
+   "explanation": "कम निर्माण लागत, दुर्गम भू-भाग में सुगमता और घर-घर सेवा ही सड़क परिवहन को रेल से विशिष्ट बनाती है।",
+   "explanationEn": "Lower construction cost, adaptability to rough terrain and door-to-door service directly explain why roadways retain an edge over railways."
+  },
+  {
+   "id": "socialscience10-ch12-m15",
+   "chapterId": 12,
+   "chapterTitle": "अध्याय 12",
+   "chapterTitleEn": "Chapter 12",
+   "topicId": "socialscience10-12-t1",
+   "subTopicId": "socialscience10-12-t1-s4",
+   "topicCode": "12.1",
+   "layer": 2,
+   "difficulty": "medium",
+   "source": "practice",
+   "year": "Board Practice",
+   "questionType": "case-based",
+   "question": "केस-आधारित प्रश्न: \"पूर्वी तट पर तमिलनाडु में स्थित भारत का एक प्राचीन कृत्रिम पत्तन है। व्यापार की मात्रा और लदे सामान के संदर्भ में मुंबई के बाद इसका दूसरा स्थान है।\" इस पत्तन को पहचानिए:",
+   "questionEn": "Case-based Question: \"Located on the east coast in Tamil Nadu, this is one of the oldest artificial ports of India and ranks next to Mumbai in terms of volume of trade and cargo.\" Identify this port.",
+   "options": [
+    "पारादीप पत्तन",
+    "तूतीकोरिन पत्तन",
+    "हल्दिया पत्तन",
+    "चेन्नई पत्तन"
+   ],
+   "optionsEn": [
+    "Paradip port",
+    "Tuticorin port",
+    "Haldia port",
+    "Chennai port"
+   ],
+   "correctIndex": 3,
+   "explanation": "चेन्नई भारत के प्राचीनतम कृत्रिम पत्तनों में से एक है तथा व्यापार की मात्रा और लदे सामान के मामले में मुंबई के बाद दूसरे स्थान पर है।",
+   "explanationEn": "Chennai is one of the oldest artificial ports of India and is ranked next to Mumbai in terms of volume of trade and cargo."
+  },
+  {
+   "id": "socialscience10-ch12-m16",
+   "chapterId": 12,
+   "chapterTitle": "अध्याय 12",
+   "chapterTitleEn": "Chapter 12",
+   "topicId": "socialscience10-12-t2",
+   "subTopicId": "socialscience10-12-t2-s4",
+   "topicCode": "12.2",
+   "layer": 2,
+   "difficulty": "medium",
+   "source": "ncert-exemplar",
+   "year": "NCERT Exemplar",
+   "questionType": "case-based",
+   "question": "केस-आधारित प्रश्न: \"पिछले तीन दशकों में भारत में पर्यटन उद्योग में काफी वृद्धि हुई है। यह न केवल विदेशी मुद्रा अर्जित करता है बल्कि लाखों लोगों को रोजगार देता है, राष्ट्रीय एकता बढ़ाता है तथा स्थानीय हस्तकला व सांस्कृतिक उद्यमों को आश्रय देता है।\" इससे क्या स्पष्ट होता है?",
+   "questionEn": "Case-based Question: \"Over the last three decades, tourism in India has grown substantially—earning foreign exchange, employing millions, promoting national integration and supporting local handicrafts and cultural pursuits.\" What does this reflect?",
+   "options": [
+    "भारत में पर्यटन एक महत्वपूर्ण आर्थिक व्यापार और सांस्कृतिक सेतु है",
+    "पर्यटन से देश की स्थानीय हस्तकला को हानि होती है",
+    "पर्यटन केवल विदेशी यात्रियों तक सीमित है",
+    "अंतर्राष्ट्रीय व्यापार में पर्यटन का कोई योगदान नहीं है"
+   ],
+   "optionsEn": [
+    "Tourism in India functions as a vital economic trade and cultural bridge",
+    "Tourism harms local handicrafts in India",
+    "Tourism is restricted strictly to foreign visitors",
+    "Tourism contributes nothing to India's international exchange"
+   ],
+   "correctIndex": 0,
+   "explanation": "एनसीईआरटी के अनुसार पर्यटन राष्ट्रीय एकता, हस्तकला संरक्षण, रोजगार व विदेशी मुद्रा आय के कारण एक प्रमुख व्यापार के रूप में उभरा है।",
+   "explanationEn": "As highlighted in NCERT, tourism acts as a major trade fostering jobs, national integration, handicrafts and foreign exchange."
+  }
+ ],
+ "shortQuestions": [
+  {
+   "id": "socialscience10-ch12-s1",
+   "year": "NCERT",
+   "marks": 2,
+   "topicId": "socialscience10-12-t1",
+   "topicCode": "12.1",
+   "subTopicId": "socialscience10-12-t1-s1",
+   "question": "सड़क परिवहन के किन्हीं तीन गुणों का उल्लेख कीजिए जो इसे रेल परिवहन से श्रेष्ठ बनाते हैं।",
+   "questionEn": "State any three merits of roadways over railways.",
+   "answer": "सड़कों की निर्माण लागत कम है, इन्हें पहाड़ी व ऊबड़-खाबड़ भू-भाग पर भी बनाया जा सकता है, और ये घर-घर सेवा (Door-to-door) देकर उतारने-चढ़ाने की लागत घटाती हैं।",
+   "answerEn": "Construction cost of roads is lower, they can traverse dissected/mountainous terrain, and they provide door-to-door service reducing loading/unloading costs.",
+   "answerPoints": [
+    "रेलवे की तुलना में सड़कों की निर्माण लागत बहुत कम होती है।",
+    "सड़कें ऊबड़-खाबड़, विच्छिन्न व अधिक ढाल प्रवणता वाले पहाड़ी क्षेत्रों में आसानी से बनाई जा सकती हैं।",
+    "यह घर-घर सेवाएँ उपलब्ध कराती हैं और अन्य परिवहन साधनों (रेल/पत्तन/हवाई अड्डे) के बीच कड़ी का काम करती हैं।"
+   ],
+   "answerPointsEn": [
+    "Construction cost of roads is much lower than that of railway lines.",
+    "Roads can traverse dissected topography and steep mountain slopes.",
+    "They offer door-to-door service and link railway stations, airports and sea ports."
+   ]
+  },
+  {
+   "id": "socialscience10-ch12-s2",
+   "year": "NCERT",
+   "marks": 2,
+   "topicId": "socialscience10-12-t2",
+   "topicCode": "12.2",
+   "subTopicId": "socialscience10-12-t2-s2",
+   "question": "सीमांत सड़कों का महत्व क्या है? इनका निर्माण कौन-सा संगठन करता है?",
+   "questionEn": "What is the significance of the border roads? Which organisation constructs them?",
+   "answer": "सीमांत सड़कें देश के उत्तरी व उत्तर-पूर्वी सीमावर्ती दुर्गम क्षेत्रों में पहुँच बढ़ाती हैं, सामरिक सुरक्षा को मजबूत करती हैं और इन क्षेत्रों के आर्थिक विकास में मदद करती हैं। इनका निर्माण सीमा सड़क संगठन (BRO, स्थापना 1960) करता है।",
+   "answerEn": "Border roads improve accessibility in difficult northern and north-eastern border terrains, strengthen strategic defence and aid regional economic development. They are built by the Border Roads Organisation (BRO, 1960).",
+   "answerPoints": [
+    "सीमा सड़क संगठन (BRO — स्थापना 1960) उत्तरी और उत्तर-पूर्वी सीमावर्ती क्षेत्रों में सड़कों का निर्माण व देखरेख करता है।",
+    "महत्व: दुर्गम पर्वतीय क्षेत्रों में अभिगम्यता बढ़ी है तथा सीमा सुरक्षा व आर्थिक विकास में सहायता मिली है।"
+   ],
+   "answerPointsEn": [
+    "Constructed and maintained by the Border Roads Organisation (BRO), set up in 1960.",
+    "Significance: Improved accessibility in difficult terrains and boosted defence logistics and regional economic development."
+   ]
+  },
+  {
+   "id": "socialscience10-ch12-s3",
+   "year": "NCERT",
+   "marks": 2,
+   "topicId": "socialscience10-12-t2",
+   "topicCode": "12.2",
+   "subTopicId": "socialscience10-12-t2-s3",
+   "question": "व्यापार से आप क्या समझते हैं? स्थानीय व अंतर्राष्ट्रीय व्यापार में अंतर स्पष्ट कीजिए।",
+   "questionEn": "What is meant by trade? What is the difference between international and local trade?",
+   "answer": "राज्यों व देशों के बीच वस्तुओं का आदान-प्रदान व्यापार कहलाता है। स्थानीय व्यापार शहरों, कस्बों और गाँवों के भीतर होता है, जबकि अंतर्राष्ट्रीय व्यापार दो या अधिक देशों के बीच समुद्री, हवाई व स्थलीय मार्गों से होता है।",
+   "answerEn": "Exchange of goods among people, states and countries is trade. Local trade is carried in cities, towns and villages, whereas international trade takes place between two or more countries via sea, air or land routes.",
+   "answerPoints": [
+    "स्थानीय व्यापार: देश के भीतर शहरों, कस्बों व गाँवों में वस्तुओं का क्रय-विक्रय।",
+    "अंतर्राष्ट्रीय व्यापार: दो देशों के मध्य वस्तुओं व सेवाओं का आदान-प्रदान (इसे देश का आर्थिक बैरोमीटर कहते हैं)।"
+   ],
+   "answerPointsEn": [
+    "Local trade: Conducted within cities, towns and villages inside a country.",
+    "International trade: Trade between two or more countries through sea, air or land routes (economic barometer)."
+   ]
+  },
+  {
+   "id": "socialscience10-ch12-s4",
+   "year": "NCERT Exemplar",
+   "marks": 2,
+   "topicId": "socialscience10-12-t1",
+   "topicCode": "12.1",
+   "subTopicId": "socialscience10-12-t1-s4",
+   "question": "भारत के किन्हीं तीन राष्ट्रीय जलमार्गों के नाम, नदी/नहर व विस्तार सहित लिखिए।",
+   "questionEn": "Name any three National Waterways of India along with their rivers/canals and stretches.",
+   "answer": "भारत के तीन प्रमुख राष्ट्रीय जलमार्ग हैं: NW-1 (गंगा नदी: प्रयागराज से हल्दिया, 1,620 किमी), NW-2 (ब्रह्मपुत्र नदी: सदिया से धुबरी, 891 किमी) और NW-3 (केरल पश्चिमी तटीय नहर: कोट्टापुरम से कोल्लम, 205 किमी)।",
+   "answerEn": "Three major National Waterways of India are NW-1 (Ganga: Allahabad/Prayagraj to Haldia, 1,620 km), NW-2 (Brahmaputra: Sadiya to Dhubri, 891 km) and NW-3 (West-Coast Canal in Kerala: Kottapuram to Kollam, 205 km).",
+   "answerPoints": [
+    "NW-1: गंगा नदी पर प्रयागराज (इलाहाबाद) व हल्दिया के मध्य (1,620 किमी)।",
+    "NW-2: ब्रह्मपुत्र नदी पर सदिया व धुबरी के मध्य (891 किमी); NW-3: केरल में पश्चिमी तटीय नहर (कोट्टापुरम से कोल्लम, 205 किमी)।"
+   ],
+   "answerPointsEn": [
+    "NW-1: Ganga river between Allahabad (Prayagraj) and Haldia (1,620 km).",
+    "NW-2: Brahmaputra river between Sadiya and Dhubri (891 km); NW-3: West-Coast Canal in Kerala (Kottapuram to Kollam, 205 km)."
+   ]
+  },
+  {
+   "id": "socialscience10-ch12-s5",
+   "year": "Board Practice",
+   "marks": 2,
+   "topicId": "socialscience10-12-t2",
+   "topicCode": "12.2",
+   "subTopicId": "socialscience10-12-t2-s2",
+   "question": "‘स्वर्णिम चतुर्भुज महामार्ग’ परियोजना क्या है? इसका कार्यान्वयन कौन करता है?",
+   "questionEn": "What is the \"Golden Quadrilateral Super Highways\" project? Which authority implements it?",
+   "answer": "स्वर्णिम चतुर्भुज भारत के चार महानगरों—दिल्ली, कोलकाता, चेन्नई और मुंबई—को जोड़ने वाली 6 लेन वाली महामार्ग परियोजना है, जिसमें उत्तर-दक्षिण व पूर्व-पश्चिम गलियारे भी शामिल हैं। इसका कार्यान्वयन भारतीय राष्ट्रीय राजमार्ग प्राधिकरण (NHAI) करता है।",
+   "answerEn": "Golden Quadrilateral is a 6-lane Super Highway network linking Delhi, Kolkata, Chennai and Mumbai, along with North-South and East-West corridors, implemented by the National Highway Authority of India (NHAI).",
+   "answerPoints": [
+    "6 लेन महामार्ग परियोजना: दिल्ली–कोलकाता–चेन्नई–मुंबई को जोड़कर महानगरों के बीच समय व दूरी कम करना।",
+    "संलग्न गलियारे: उत्तर-दक्षिण (श्रीनगर से कन्याकुमारी) व पूर्व-पश्चिम (सिलचर से पोरबंदर); कार्यान्वयन: NHAI द्वारा।"
+   ],
+   "answerPointsEn": [
+    "Six-lane Super Highways linking Delhi, Kolkata, Chennai and Mumbai to cut travel time and distance.",
+    "Includes North-South (Srinagar–Kanniyakumari) and East-West (Silchar–Porbandar) corridors; implemented by NHAI."
+   ]
+  },
+  {
+   "id": "socialscience10-ch12-s6",
+   "year": "Board Practice",
+   "marks": 2,
+   "topicId": "socialscience10-12-t2",
+   "topicCode": "12.2",
+   "subTopicId": "socialscience10-12-t2-s4",
+   "question": "भारत में पर्यटन उद्योग के महत्व पर दो प्रमुख बिंदु लिखिए।",
+   "questionEn": "Write two major points on the importance of tourism as a trade in India.",
+   "answer": "पर्यटन भारत में लाखों लोगों को प्रत्यक्ष रोजगार देता है व भारी विदेशी मुद्रा अर्जित करता है; साथ ही यह राष्ट्रीय एकता को प्रोत्साहित कर स्थानीय हस्तकला व सांस्कृतिक विरासत को संरक्षण प्रदान करता है।",
+   "answerEn": "Tourism provides direct employment to millions and earns substantial foreign exchange, while promoting national integration and supporting local handicrafts and cultural heritage.",
+   "answerPoints": [
+    "आर्थिक योगदान: लाखों लोगों को रोजगार तथा विरासत, इको, चिकित्सा व सांस्कृतिक पर्यटन से विदेशी मुद्रा की प्राप्ति।",
+    "सांस्कृतिक व सामाजिक लाभ: राष्ट्रीय एकता को बढ़ावा और स्थानीय हस्तकला व सांस्कृतिक उद्यमों को आश्रय।"
+   ],
+   "answerPointsEn": [
+    "Economic gain: Employs millions and earns foreign exchange via heritage, eco, medical and cultural tourism.",
+    "Social-cultural gain: Promotes national integration and supports local handicrafts and cultural pursuits."
+   ]
+  },
+  {
+   "id": "social10-ch12-s7",
+   "year": "NCERT Exemplar",
+   "marks": 2,
+   "question": "Short question 7",
+   "questionEn": "Short question 7 explanation",
+   "answerPoints": [
+    "Answer point 7",
+    "Answer point 8"
+   ],
+   "topicId": "social10-1-t1",
+   "topicCode": "1.1",
+   "subTopicId": "social10-1-t1-s1"
+  },
+  {
+   "id": "social10-ch12-s8",
+   "year": "NCERT Exemplar",
+   "marks": 2,
+   "question": "Short question 8",
+   "questionEn": "Short question 8 explanation",
+   "answerPoints": [
+    "Answer point 8",
+    "Answer point 9"
+   ],
+   "topicId": "social10-1-t1",
+   "topicCode": "1.1",
+   "subTopicId": "social10-1-t1-s1"
+  }
+ ],
+ "longQuestions": [
+  {
+   "id": "socialscience10-ch12-l1",
+   "year": "NCERT",
+   "marks": 5,
+   "topicId": "socialscience10-12-t1",
+   "topicCode": "12.1",
+   "subTopicId": "socialscience10-12-t1-s1",
+   "question": "परिवहन तथा संचार के साधन किसी देश की जीवन रेखा तथा अर्थव्यवस्था क्यों कहे जाते हैं?",
+   "questionEn": "Why are the means of transportation and communication called the lifelines of a nation and its economy?",
+   "answer": "वस्तुओं व सेवाओं को आपूर्ति स्थान से माँग स्थान तक पहुँचाने तथा सूचनाओं के त्वरित प्रसारण के बिना कोई भी अर्थव्यवस्था प्रगति नहीं कर सकती। सड़क, रेल, पाइपलाइन, जलमार्ग, वायुमार्ग और संचार जाल उत्पादन, व्यापार और राष्ट्रीय एकता की रीढ़ हैं।",
+   "answerEn": "Without efficient movement of goods/services from supply to demand centres and swift communication, no economy can grow. Roadways, railways, pipelines, waterways, airways and communication form the backbone of production, trade and national integration.",
+   "answerPoints": [
+    "वस्तुओं व सेवाओं का प्रवाह: कृषि उपज और औद्योगिक तैयार माल को बाजारों व उपभोक्ताओं तक पहुँचाना।",
+    "आंतरिक व अंतर्राष्ट्रीय व्यापार: पत्तनों, हवाई अड्डों व रेल के माध्यम से निर्यात-आयात (जो देश का आर्थिक बैरोमीटर है)।",
+    "संतुलित क्षेत्रीय विकास: पाइपलाइन (HVJ, बरौनी) और रेल-सड़क जाल पिछड़े व सीमांत क्षेत्रों को मुख्य अर्थव्यवस्था से जोड़ते हैं।",
+    "संचार व डिजिटल एकीकरण: डाक, दूरसंचार व जनसंचार (रेडियो, टीवी, इंटरनेट) बाजार सूचना, शिक्षा व प्रशासन को गति देते हैं।",
+    "पर्यटन व आपदा प्रबंधन: राष्ट्रीय एकता बढ़ाते हैं, हस्तकला व पर्यटन को सहारा देते हैं और आपदाओं में त्वरित राहत पहुँचाते हैं।"
+   ],
+   "answerPointsEn": [
+    "Movement of goods and services: Links farms and factories to domestic and global consumers.",
+    "Trade expansion: Enables local, national and international trade (the economic barometer of a country) via ports and airports.",
+    "Balanced regional growth: Pipelines (HVJ, Barauni), roads (BRO) and railways connect remote and border areas with the mainstream economy.",
+    "Communication & market speed: Postal network, telecom and mass media accelerate commerce, governance and awareness.",
+    "Tourism & resilience: Promotes national integration, supports handicrafts and enables rapid disaster relief."
+   ]
+  },
+  {
+   "id": "socialscience10-ch12-l2",
+   "year": "NCERT",
+   "marks": 5,
+   "topicId": "socialscience10-12-t2",
+   "topicCode": "12.2",
+   "subTopicId": "socialscience10-12-t2-s3",
+   "question": "पिछले पंद्रह वर्षों में अंतर्राष्ट्रीय व्यापार की बदलती प्रवृत्ति पर एक लेख लिखिए तथा अनुकूल व प्रतिकूल व्यापार संतुलन को स्पष्ट कीजिए।",
+   "questionEn": "Write a note on the changing nature of international trade in the last fifteen years, and explain favourable vs unfavourable balance of trade.",
+   "answer": "आधुनिक अंतर्राष्ट्रीय व्यापार वस्तुओं के विनिमय से आगे बढ़कर सूचना प्रौद्योगिकी व ज्ञान के आदान-प्रदान में बदल गया है—भारत एक सॉफ्टवेयर महाशक्ति बन गया है। निर्यात-आयात अंतर को व्यापार संतुलन कहते हैं (निर्यात > आयात = अनुकूल)।",
+   "answerEn": "International trade has shifted from merely exchanging commodities to exchanging information and knowledge, with India emerging as a software giant. Balance of trade is the difference between exports and imports (exports > imports = favourable).",
+   "answerPoints": [
+    "वस्तु से ज्ञान व्यापार: वस्तुओं के स्थान पर अब सूचना, ज्ञान और सॉफ्टवेयर सेवाओं के आदान-प्रदान का हिस्सा तेजी से बढ़ा है।",
+    "भारत की सॉफ्टवेयर शक्ति: सूचना प्रौद्योगिकी के माध्यम से भारत अंतर्राष्ट्रीय स्तर पर भारी विदेशी मुद्रा अर्जित कर रहा है।",
+    "प्रमुख निर्यात: रत्न व आभूषण, रसायन व संबंधित उत्पाद, कृषि व संबद्ध उत्पाद तथा इंजीनियरिंग/IT सेवाएँ।",
+    "प्रमुख आयात: पेट्रोलियम कच्चा तेल व उत्पाद, रत्न-आभूषण, आधार धातुएँ, मशीनें व इलेक्ट्रॉनिक वस्तुएँ।",
+    "अनुकूल बनाम प्रतिकूल व्यापार संतुलन: निर्यात मूल्य > आयात मूल्य होने पर अनुकूल संतुलन; आयात मूल्य > निर्यात मूल्य होने पर प्रतिकूल (असंतुलित) व्यापार संतुलन।",
+    "पर्यटन का योगदान: पर्यटन उद्योग भी विदेशी मुद्रा अर्जित कर व्यापार संतुलन को सुदृढ़ करता है।"
+   ],
+   "answerPointsEn": [
+    "Shift from commodities to knowledge: Exchange of information, knowledge and IT services has outpaced traditional goods trade.",
+    "India as a software giant: Earning large foreign exchange through Information Technology exports.",
+    "Major exports: Gems and jewellery, chemicals and related products, agriculture and allied products.",
+    "Major imports: Petroleum crude and products, gems and jewellery, chemicals, base metals and electronic goods.",
+    "Balance of Trade: Exports > Imports gives Favourable balance; Imports > Exports gives Unfavourable balance of trade.",
+    "Role of tourism: Growing inbound tourism brings substantial foreign exchange supporting India's external trade."
+   ]
+  },
+  {
+   "id": "socialscience10-ch12-l3",
+   "year": "NCERT Exemplar",
+   "marks": 5,
+   "topicId": "socialscience10-12-t1",
+   "topicCode": "12.1",
+   "subTopicId": "socialscience10-12-t1-s4",
+   "question": "भारत के पश्चिमी और पूर्वी तट पर स्थित छह प्रमुख समुद्री पत्तनों का नाम, राज्य और उनकी विशिष्ट भूमिका का वर्णन कीजिए।",
+   "questionEn": "Describe six major sea ports located along India's western and eastern coasts along with their states and specific roles.",
+   "answer": "भारत की 7,516.6 किमी तटरेखा पर 12 प्रमुख पत्तन 95% विदेशी व्यापार सँभालते हैं। पश्चिमी तट पर कांडला, मुंबई व कोच्चि तथा पूर्वी तट पर चेन्नई, विशाखापट्टनम व कोलकाता प्रमुख हैं।",
+   "answerEn": "Along India's 7,516.6 km coastline, 12 major ports handle 95% of foreign trade volume. Key western ports are Kandla, Mumbai and Kochi, while key eastern ports are Chennai, Visakhapatnam and Kolkata.",
+   "answerPoints": [
+    "कांडला / दीनदयाल पत्तन (गुजरात, पश्चिमी तट): स्वतंत्रता के बाद विकसित पहला ज्वारीय पत्तन; मुंबई पर दबाव कम करने व जम्मू-कश्मीर से गुजरात तक औद्योगिक आयात-निर्यात हेतु।",
+    "मुंबई पत्तन (महाराष्ट्र, पश्चिमी तट): भारत का सबसे बड़ा प्राकृतिक व खुला पोताश्रय (सहायक: जवाहरलाल नेहरू पत्तन)।",
+    "मार्मागाओ / कोच्चि (पश्चिमी तट): मार्मागाओ (गोवा) देश का ~50% लौह अयस्क निर्यात करता है; कोच्चि (केरल) लैगून के मुहाने पर प्राकृतिक पोताश्रय है।",
+    "चेन्नई पत्तन (तमिलनाडु, पूर्वी तट): भारत के प्राचीनतम कृत्रिम पत्तनों में से एक; व्यापार मात्रा में मुंबई के बाद द्वितीय।",
+    "विशाखापट्टनम पत्तन (आंध्र प्रदेश, पूर्वी तट): देश का सबसे गहरा, स्थल से घिरा और सुरक्षित पत्तन (बैलाडिला लौह अयस्क निर्यात)।",
+    "कोलकाता व हल्दिया (पश्चिम बंगाल, पूर्वी तट): कोलकाता गंगा-ब्रह्मपुत्र बेसिन की सेवा करने वाला अंतःस्थलीय नदीय (ज्वारीय) पत्तन है, जिसका दबाव घटाने को हल्दिया बना।"
+   ],
+   "answerPointsEn": [
+    "Kandla / Deendayal Port (Gujarat, West): First tidal port developed post-Independence to ease Mumbai port and handle northern/western trade.",
+    "Mumbai Port (Maharashtra, West): Biggest port with a spacious natural harbour (decongested by Jawaharlal Nehru Port).",
+    "Marmagao / Kochi (West): Marmagao (Goa) handles ~50% of iron ore exports; Kochi (Kerala) is a natural harbour at a lagoon entrance.",
+    "Chennai Port (Tamil Nadu, East): One of the oldest artificial ports, ranking next to Mumbai in trade volume and cargo.",
+    "Visakhapatnam Port (Andhra Pradesh, East): Deepest landlocked and well-protected port exporting Bailadila iron ore.",
+    "Kolkata & Haldia (West Bengal, East): Kolkata is an inland riverine tidal port serving the Ganga-Brahmaputra basin; Haldia is its subsidiary port."
+   ]
+  },
+  {
+   "id": "socialscience10-ch12-l4",
+   "year": "Board Practice",
+   "marks": 5,
+   "topicId": "socialscience10-12-t1",
+   "topicCode": "12.1",
+   "subTopicId": "socialscience10-12-t1-s1",
+   "question": "सक्षमता के आधार पर भारत में सड़कों के छह प्रमुख वर्गों का संक्षेप में वर्णन कीजिए।",
+   "questionEn": "Briefly describe the six classes of roads in India according to their capacity.",
+   "answer": "भारत में सड़कों को सक्षमता के आधार पर छह वर्गों में बाँटा गया है: स्वर्णिम चतुर्भुज महामार्ग, राष्ट्रीय राजमार्ग (NH), राज्य राजमार्ग (SH), जिला मार्ग, अन्य ग्रामीण सड़कें तथा सीमांत सड़कें।",
+   "answerEn": "Roads in India are classified into six classes by capacity: Golden Quadrilateral Super Highways, National Highways, State Highways, District Roads, Other Rural Roads and Border Roads.",
+   "answerPoints": [
+    "स्वर्णिम चतुर्भुज महामार्ग: दिल्ली-कोलकाता-चेन्नई-मुंबई को जोड़ने वाले 6 लेन मार्ग व उत्तर-दक्षिण / पूर्व-पश्चिम गलियारे (NHAI द्वारा)।",
+    "राष्ट्रीय राजमार्ग (NH): देश के दूरस्थ भागों को जोड़ने वाले प्राथमिक सड़क तंत्र; रखरखाव CPWD द्वारा (शेरशाह सूरी मार्ग NH-1)।",
+    "राज्य राजमार्ग (SH): राज्यों की राजधानियों को जिला मुख्यालयों से जोड़ने वाली सड़कें; रखरखाव राज्य PWD द्वारा।",
+    "जिला मार्ग: जिले के विभिन्न प्रशासनिक केंद्रों को जिला मुख्यालय से जोड़ने वाली सड़कें (जिला परिषद द्वारा व्यवस्था)।",
+    "अन्य ग्रामीण सड़कें: ग्रामीण क्षेत्रों को शहरों से जोड़ती हैं; प्रधानमंत्री ग्रामीण सड़क योजना से विशेष प्रोत्साहन।",
+    "सीमांत सड़कें: सीमा सड़क संगठन (BRO, 1960) द्वारा उत्तर व पूर्वोत्तर के सामरिक व दुर्गम सीमावर्ती क्षेत्रों में निर्मित सड़कें।"
+   ],
+   "answerPointsEn": [
+    "Golden Quadrilateral Super Highways: 6-lane highways linking Delhi, Kolkata, Chennai and Mumbai plus N-S and E-W corridors (NHAI).",
+    "National Highways (NH): Primary road systems linking extreme parts of the country, maintained by CPWD (e.g., Sher-Shah Suri Marg NH-1).",
+    "State Highways (SH): Link state capitals with district headquarters, constructed and maintained by State PWD.",
+    "District Roads: Connect district headquarters with other places in the district, maintained by Zilla Parishad.",
+    "Other Rural Roads: Link rural areas and villages with towns; boosted by Pradhan Mantri Grameen Sadak Yojana.",
+    "Border Roads: Built and maintained by the Border Roads Organisation (BRO, 1960) in strategic northern and north-eastern border areas."
+   ]
+  },
+  {
+   "id": "social10-ch1-l5",
+   "year": "NCERT Exemplar",
+   "marks": 5,
+   "question": "Long question 5",
+   "questionEn": "Long question 5 explanation",
+   "answerPoints": [
+    "Essay point 5",
+    "Essay point 6",
+    "Essay point 7"
+   ],
+   "topicId": "social10-1-t1",
+   "topicCode": "1.1",
+   "subTopicId": "social10-1-t1-s2"
+  }
+ ],
+ "fullNotesHtml": "<h2>राष्ट्रीय अर्थव्यवस्था की जीवन रेखाएँ (Lifelines of National Economy)</h2><p>हम प्रतिदिन अनेक वस्तुओं और सेवाओं का उपयोग करते हैं, परंतु अधिकांश वस्तुएँ हमारे उपभोग स्थल पर स्वतः नहीं मिलतीं—उन्हें आपूर्ति स्थानों से माँग स्थानों तक पहुँचाने के लिए परिवहन की आवश्यकता होती है। इसी प्रकार विचारों, सूचनाओं और आदेशों के आदान-प्रदान के लिए सक्षम संचार प्रणाली अनिवार्य है। इसलिए परिवहन और संचार के सघन व सक्षम जाल को &quot;राष्ट्रीय अर्थव्यवस्था की जीवन रेखाएँ&quot; कहा जाता है।</p><p>भारत जैसे विशाल देश में सड़क, रेल, पाइपलाइन, जलमार्ग और वायुमार्ग मिलकर देश के विभिन्न आर्थिक क्षेत्रों, कृषि, उद्योगों और बंदरगाहों को जोड़ते हैं। बोर्ड परीक्षा में इस अध्याय से स्वर्णिम चतुर्भुज महामार्ग, सड़क परिवहन के रेल से लाभ, राष्ट्रीय जलमार्ग (विशेषकर बिहार-बंगाल से गुजरने वाला NW-1 प्रयागराज-हल्दिया), भारत के पूर्वी व पश्चिमी तट के प्रमुख पत्तन (कांडला, विशाखापट्टनम, चेन्नई, हल्दिया), तथा अंतर्राष्ट्रीय व्यापार व पर्यटन से नियमित प्रश्न आते हैं।</p><h3>1. सड़क परिवहन: महत्व, छह वर्ग और सीमांत सड़कें</h3><p>भारत विश्व के सर्वाधिक सड़क जाल वाले देशों में से एक है। रेल परिवहन की अपेक्षा सड़क परिवहन की महत्ता कई कारणों से बढ़ रही है: (1) सड़कों की निर्माण लागत रेलवे लाइन से बहुत कम है; (2) सड़कें ऊबड़-खाबड़ व विच्छिन्न भू-भाग पर बनाई जा सकती हैं; (3) सड़कें अधिक ढाल प्रवणता तथा पहाड़ी क्षेत्रों (हिमालय) में भी बन सकती हैं; (4) कम व्यक्तियों व कम दूरी की वस्तुओं के परिवहन में सड़कें मितव्ययी हैं; (5) यह घर-घर सेवाएँ (Door-to-door) उपलब्ध कराती हैं जिससे सामान उतारने-चढ़ाने की लागत घटती है; और (6) सड़कें अन्य परिवहन साधनों (रेल, समुद्र व हवाई अड्डों) के बीच कड़ी का काम करती हैं।</p><p>सक्षमता के आधार पर भारत में सड़कों को छह वर्गों में बाँटा गया है: (1) स्वर्णिम चतुर्भुज महामार्ग—दिल्ली-कोलकाता-चेन्नई-मुंबई को जोड़ने वाली 6 लेन की महामार्ग परियोजना, जिसमें उत्तर-दक्षिण गलियारा (श्रीनगर से कन्याकुमारी) व पूर्व-पश्चिम गलियारा (सिलचर से पोरबंदर) शामिल हैं (प्रबंधन NHAI द्वारा); (2) राष्ट्रीय राजमार्ग (NH)—दूरस्थ भागों को जोड़ने वाले प्राथमिक सड़क तंत्र (CPWD रखरखाव; ऐतिहासिक शेरशाह सूरी मार्ग NH-1 दिल्ली-अमृतसर); (3) राज्य राजमार्ग (SH)—राज्यों की राजधानियों को जिला मुख्यालयों से जोड़ने वाली सड़कें (PWD); (4) जिला मार्ग (जिला परिषद); (5) अन्य ग्रामीण सड़कें (प्रधानमंत्री ग्रामीण सड़क योजना); और (6) सीमांत सड़कें—सीमा सड़क संगठन (BRO, स्थापना 1960) द्वारा उत्तर व पूर्वोत्तर के दुर्गम सीमा क्षेत्रों में निर्मित।</p><ul><li>स्वर्णिम चतुर्भुज महामार्ग (NHAI): दिल्ली–कोलकाता–चेन्नई–मुंबई (6 लेन) + उत्तर-दक्षिण (श्रीनगर-कन्याकुमारी) व पूर्व-पश्चिम (सिलचर-पोरबंदर) गलियारे।</li><li>सीमा सड़क संगठन (BRO, 1960): देश के उत्तरी व उत्तर-पूर्वी सीमावर्ती दुर्गम क्षेत्रों में सामरिक महत्व की सड़कों का निर्माण व देखरेख।</li><li>सड़कों के प्रकार (निर्माण सामग्री से): पक्की (सीमेंट, कंक्रीट या कोलतार से—बारहमासी) और कच्ची (वर्षा ऋतु में अनुपयोगी)।</li><li>सड़क घनत्व में भारी अंतर: जम्मू-कश्मीर में बहुत कम (~12 किमी/100 वर्ग किमी से भी कम) व केरल में सर्वाधिक (मैदानी व दक्षिण राज्यों में सघन)।</li></ul><h3>2. रेल परिवहन और पाइपलाइन परिवहन</h3><p>भारत में रेल परिवहन वस्तुओं और यात्रियों के लिए प्रमुख साधन है। पहली रेलगाड़ी 1853 में मुंबई से ठाणे के बीच (34 किमी) चली थी। भारतीय रेल देश की अर्थव्यवस्था, उद्योगों और कृषि के तीव्र विकास में मुख्य प्रेरक रही है (16+ जोन में संगठित)। रेल लाइनों की तीन श्रेणियाँ हैं: बड़ी लाइन (Broad Gauge — 1.676 मी), मीटर लाइन (1.000 मी) और छोटी लाइन (Narrow Gauge — 0.762 व 0.610 मी)। उत्तरी भारत के समतल मैदान में उच्च जनसंख्या घनत्व व कृषि संपन्नता के कारण सघन रेल जाल बिछा है, जबकि हिमालय पर्वतीय क्षेत्र, राजस्थान के मरुस्थल व गुजरात के दलदली भागों में निर्माण कठिन है (पश्चिमी तट पर कोंकण रेलवे ने बड़ी इंजीनियरिंग उपलब्धि हासिल की)।</p><p>परिवहन के मानचित्र पर &quot;पाइपलाइन&quot; एक नया और अत्यंत महत्वपूर्ण साधन है। पहले इसका उपयोग शहरों व उद्योगों में पानी पहुँचाने में होता था, किंतु अब कच्चा तेल, पेट्रोल उत्पाद, प्राकृतिक गैस और ठोस खनिजों को तरल अवस्था (स्लरी) में बदलने हेतु उपयोग होता है। पाइपलाइन बिछाने की प्रारंभिक लागत अधिक है, परंतु चलाने की लागत न्यूनतम है तथा मार्ग का अंतरण या हानि लगभग नगण्य है। भारत में पाइपलाइन के तीन प्रमुख जाल हैं: ऊपरी असम से कानपुर (गुवाहाटी, बरौनी, इलाहाबाद होकर—बरौनी बिहार का मुख्य केंद्र), गुजरात में सलाया से जालंधर (वीरमगाम, मथुरा, दिल्ली होकर), और गुजरात के हजीरा से उत्तर प्रदेश में जगदीशपुर (विजयपुर होकर, HVJ)।</p><ul><li>भारत की पहली रेलगाड़ी: 16 अप्रैल 1853, मुंबई से ठाणे (34 किमी)।</li><li>रेल परिवहन की समस्याएँ: बिना टिकट यात्रा, रेल संपत्ति की चोरी व नुकसान, अनावश्यक चेन खींचना तथा देरी।</li><li>पाइपलाइन के 3 प्रमुख नेटवर्क: (1) ऊपरी असम → गुवाहाटी → बरौनी (बिहार) → कानपुर; (2) सलाया (गुजरात) → मथुरा → दिल्ली → जालंधर; (3) हजीरा → विजयपुर → जगदीशपुर (HVJ गैस पाइपलाइन)।</li></ul><h3>3. जल परिवहन: राष्ट्रीय जलमार्ग एवं भारत के प्रमुख समुद्री पत्तन</h3><p>जल परिवहन सबसे सस्ता साधन है जो भारी व स्थूलकाय वस्तुएँ ढोने के लिए अत्यंत अनुकूल है, तथा यह ऊर्जा-सक्षम व पर्यावरण के अनुकूल है। भारत में 14,500 किमी लंबा अंतःस्थलीय नौसंचालन जलमार्ग है, जिसमें से लगभग 5,685 किमी मार्ग मशीनीकृत नौकाओं द्वारा तय किया जाता है। प्रमुख राष्ट्रीय जलमार्ग हैं: NW-1 (गंगा नदी पर प्रयागराज/इलाहाबाद से हल्दिया—1,620 किमी, बिहार से गुजरने वाला प्रमुख जलमार्ग), NW-2 (ब्रह्मपुत्र नदी पर सदिया से धुबरी—891 किमी), NW-3 (केरल में पश्चिमी तटीय नहर कोट्टापुरम से कोल्लम—205 किमी), तथा NW-4 (काकीनाडा-पुदुच्चेरी नहर व गोदावरी-कृष्णा नदी) व NW-5 (महानदी-ब्राह्मणी डेल्टा)।</p><p>भारत की 7,516.6 किमी लंबी समुद्री तटरेखा पर 12 प्रमुख और 200 मध्यम/छोटे पत्तन हैं जो देश का 95% विदेशी व्यापार (मूल्य की दृष्टि से 68%) संभालते हैं। पश्चिमी तट के प्रमुख पत्तन: कांडला/दीनदयाल पत्तन (गुजरात—स्वतंत्रता के बाद कराची की कमी पूरी करने हेतु निर्मित पहला ज्वारीय पत्तन), मुंबई (सबसे बड़ा व प्राकृतिक खुला पोताश्रय, दबाव घटाने हेतु जवाहरलाल नेहरू पत्तन), मार्मागाओ (गोवा—लौह अयस्क का 50% निर्यात), न्यू मंगलूरु (कर्नाटक—कुद्रेमुख से लौह अयस्क निर्यात) और कोच्चि (केरल—लैगून के मुहाने पर प्राकृतिक पोताश्रय)। पूर्वी तट के प्रमुख पत्तन: तूतीकोरिन/वी.ओ. चिदंबरनार (तमिलनाडु—दक्षिणतम), चेन्नई (सबसे प्राचीन कृत्रिम पत्तन), विशाखापट्टनम (सबसे गहरा, स्थल से घिरा व सुरक्षित), पारादीप (ओडिशा—लौह अयस्क निर्यात), कोलकाता (अंतःस्थलीय नदीय पत्तन, हुगली पर) और हल्दिया (कोलकाता का दबाव कम करने हेतु सहायक पत्तन)।</p><ul><li>राष्ट्रीय जलमार्ग संख्या 1 (NW-1): गंगा नदी पर प्रयागराज से हल्दिया (1,620 किमी)—उत्तर प्रदेश, बिहार, झारखंड व पश्चिम बंगाल के लिए प्रमुख।</li><li>ज्वारीय व कृत्रिम पत्तन: कांडला (गुजरात) प्रथम विकसित ज्वारीय पत्तन; चेन्नई प्राचीनतम कृत्रिम पत्तन।</li><li>विशाखापट्टनम: स्थल से घिरा सबसे गहरा व सुरक्षित पत्तन; कोलकाता: अंतःस्थलीय नदीय (Riverine) पत्तन (हल्दिया सहायक पत्तन)।</li></ul><h3>4. वायु परिवहन और संचार सेवाएँ</h3><p>वायु परिवहन आज सबसे तीव्रतम, आरामदायक और प्रतिष्ठित परिवहन साधन है। इसके द्वारा अति दुर्गम स्थानों जैसे ऊँचे पर्वतों, मरुस्थलों, घने जंगलों और लंबे समुद्री रास्तों को सुगमता से पार किया जा सकता है। विशेष रूप से भारत के उत्तर-पूर्वी राज्यों में—जहाँ बड़ी नदियाँ, विच्छिन्न धरातल, घने जंगल और बार-बार बाढ़ आती है—वायु परिवहन वरदान सिद्ध हुआ है। 1953 में वायु परिवहन का राष्ट्रीयकरण किया गया; एयर इंडिया अंतर्राष्ट्रीय तथा पवन हंस हेलिकॉप्टर लिमिटेड तेल व प्राकृतिक गैस आयोग (ONGC) की अपतटीय संक्रियाओं और दुर्गम पर्वतीय भागों में सेवाएँ देता है।</p><p>संचार के क्षेत्र में व्यक्तिगत संचार व जनसंचार भारत में तेजी से विकसित हुए हैं। भारतीय डाक तंत्र विश्व का सबसे बड़ा डाक नेटवर्क है जो पार्सल व निजी पत्राचार के साथ दो प्रमुख श्रेणियों में डाक पहुँचाता है: &quot;प्रथम श्रेणी डाक&quot; (कार्ड व लिफाफा, जिन्हें वायुयान द्वारा पहुंचाया जाता है) और &quot;द्वितीय श्रेणी डाक&quot; (रजिस्टर्ड पैकेट, किताबें, अखबार—सड़क व जल से)। शीघ्र डाक हेतु छह विशेष चैनल बनाए गए हैं: राजधानी, मेट्रो, ग्रीन, बिजनेस, बल्क मेल और पीरियोडिकल चैनल। दूरसंचार में STD सुविधा से गाँव जुड़ चुके हैं, तथा जनसंचार (रेडियो—आकाशवाणी, दूरदर्शन, समाचार-पत्र, पत्रिकाएँ, चलचित्र व इंटरनेट) मनोरंजन के साथ राष्ट्रीय कार्यक्रमों व नीतियों के प्रति जागरूकता बढ़ाता है (भारत विश्व में सर्वाधिक फीचर फिल्मों का उत्पादक है, जिनका प्रमाणन CBFC करता है)।</p><ul><li>वायु परिवहन राष्ट्रीयकरण: 1953; पूर्वोत्तर भारत के दुर्गम क्षेत्रों में सर्वाधिक उपयोगी; आम नागरिकों हेतु सस्ती उड़ान (UDAN)।</li><li>भारतीय डाक की दो श्रेणियाँ: प्रथम श्रेणी (कार्ड व लिफाफा—वायुमार्ग से) तथा द्वितीय श्रेणी (पैकेट, अखबार, पत्रिकाएँ—धरातल व जलमार्ग से)।</li><li>6 डाक चैनल: राजधानी चैनल, मेट्रो चैनल, ग्रीन चैनल, बिजनेस चैनल, बल्क मेल चैनल और पीरियोडिकल चैनल।</li><li>जनसंचार: आकाशवाणी, दूरदर्शन, ~100 से अधिक भाषाओं में समाचार-पत्र (सर्वाधिक हिंदी में) व भारतीय फिल्म (CBFC द्वारा प्रमाणित)।</li></ul><h3>5. अंतर्राष्ट्रीय व्यापार एवं पर्यटन एक व्यापार के रूप में</h3><p>राज्यों व देशों के बीच वस्तुओं के आदान-प्रदान को व्यापार कहते हैं। दो देशों के मध्य होने वाला व्यापार &quot;अंतर्राष्ट्रीय व्यापार&quot; कहलाता है जो समुद्र, हवाई व स्थलीय मार्गों से होता है। चूँकि कोई भी देश अंतर्राष्ट्रीय व्यापार के बिना आर्थिक प्रगति नहीं कर सकता, इसलिए इसे किसी देश के &quot;आर्थिक बैरोमीटर&quot; (Economic Barometer) के रूप में जाना जाता है। किसी देश के निर्यात और आयात का अंतर उसके &quot;व्यापार संतुलन&quot; (Balance of Trade) को निर्धारित करता है: यदि निर्यात का मूल्य आयात से अधिक हो तो &quot;अनुकूल व्यापार संतुलन&quot; (Favourable) और यदि आयात अधिक हो तो &quot;असंतुलित/प्रतिकूल व्यापार संतुलन&quot; (Unfavourable) कहलाता है।</p><p>भारत के सभी प्रमुख व्यापारिक खंडों के साथ व्यापारिक संबंध हैं—निर्यात में रत्न व आभूषण, रसायन व संबंधित उत्पाद, कृषि उत्पाद तथा सूचना प्रौद्योगिकी (सॉफ्टवेयर महाशक्ति के रूप में विदेशी मुद्रा) प्रमुख हैं, जबकि आयात में पेट्रोलियम कच्चा तेल व उत्पाद, रत्न-आभूषण, आधार धातुएँ व इलेक्ट्रॉनिक वस्तुएँ शामिल हैं। पिछले तीन दशकों में भारत में पर्यटन उद्योग में महत्वपूर्ण वृद्धि हुई है। लाखों लोग विदेशी व घरेलू पर्यटन से रोजगार प्राप्त करते हैं। पर्यटन राष्ट्रीय एकता को प्रोत्साहित करता है, स्थानीय हस्तकला व सांस्कृतिक उद्यमों को आश्रय देता है, तथा भारतीय विरासत, पर्यावरण पर्यटन (Eco-tourism), साहसिक, सांस्कृतिक, चिकित्सा और व्यापारिक पर्यटन से देश को भारी विदेशी मुद्रा प्राप्त होती है।</p><ul><li>आर्थिक बैरोमीटर: अंतर्राष्ट्रीय व्यापार किसी देश की आर्थिक प्रगति का सूचक होता है।</li><li>व्यापार संतुलन = निर्यात मूल्य − आयात मूल्य (निर्यात &gt; आयात = अनुकूल; आयात &gt; निर्यात = प्रतिकूल)।</li><li>पर्यटन एक व्यापार के रूप में: रोजगार सृजन, राष्ट्रीय एकता, हस्तकला-संस्कृति संरक्षण और विदेशी मुद्रा अर्जन (विरासत, चिकित्सा व इको-टूरिज्म)।</li></ul><h3>भारत के प्रमुख राष्ट्रीय जलमार्ग एवं समुद्री पत्तन</h3><table><thead><tr><th>जलमार्ग / पत्तन</th><th>नदी / समुद्र तट एवं राज्य</th><th>विशेष पहचान / भूमिका</th></tr></thead><tbody><tr><td>NW-1 (1,620 किमी)</td><td>गंगा नदी (प्रयागराज से हल्दिया)</td><td>उत्तरी व पूर्वी भारत (UP, बिहार, झारखंड, प. बंगाल) का प्रमुख जलमार्ग</td></tr><tr><td>NW-2 (891 किमी)</td><td>ब्रह्मपुत्र नदी (सदिया से धुबरी)</td><td>असम व पूर्वोत्तर भारत का मुख्य जलमार्ग</td></tr><tr><td>NW-3 (205 किमी)</td><td>पश्चिमी तटीय नहर (कोट्टापुरम-कोल्लम)</td><td>केरल का प्रमुख अंतःस्थलीय जलमार्ग</td></tr><tr><td>कांडला व मुंबई पत्तन</td><td>पश्चिमी तट (गुजरात व महाराष्ट्र)</td><td>कांडला: प्रथम ज्वारीय पत्तन; मुंबई: सबसे बड़ा प्राकृतिक पोताश्रय</td></tr><tr><td>मार्मागाओ व न्यू मंगलूरु</td><td>पश्चिमी तट (गोवा व कर्नाटक)</td><td>मार्मागाओ: ~50% लौह अयस्क निर्यात; मंगलूरु: कुद्रेमुख अयस्क</td></tr><tr><td>विशाखापट्टनम, चेन्नई, कोलकाता</td><td>पूर्वी तट (आंध्र, तमिलनाडु, प. बंगाल)</td><td>विशाखापट्टनम: सबसे गहरा स्थल-बद्ध; चेन्नई: प्राचीन कृत्रिम; कोलकाता: नदीय पत्तन</td></tr></tbody></table><h3>केस-अध्ययन और एनसीईआरटी विश्लेषण</h3><h4>केस-1: उत्तर-पूर्वी राज्यों में वायु परिवहन की विशिष्ट भूमिका</h4><p>भारत के उत्तर-पूर्वी राज्यों में बड़ी-बड़ी नदियाँ, विच्छिन्न धरातल, घने जंगल और निरंतर आने वाली बाढ़ जैसी प्राकृतिक बाधाएँ हैं। इन परिस्थितियों में सड़क और रेल मार्ग बनाना अत्यंत कठिन व महंगा है, इसलिए वायु परिवहन उत्तर-पूर्वी राज्यों में लोगों को जोड़ने, आपात सहायता पहुँचाने और आर्थिक एकीकरण के लिए सबसे अधिक महत्वपूर्ण साधन बन जाता है।</p><h4>केस-2: कांडला (दीनदयाल पत्तन) और हल्दिया — पत्तन भार संतुलन की रणनीति</h4><p>विभाजन के बाद कराची पत्तन पाकिस्तान में चले जाने से मुंबई पत्तन पर व्यापार का भारी दबाव आ गया, जिसे कम करने के लिए कच्छ में कांडला (ज्वारीय पत्तन) विकसित किया गया। ठीक इसी प्रकार पूर्वी तट पर हुगली नदी पर स्थित अंतःस्थलीय नदीय पत्तन कोलकाता के बढ़ते व्यापारिक दबाव को कम करने के लिए सहायक पत्तन के रूप में हल्दिया विकसित किया गया।</p><h3>हल किए गए बोर्ड परीक्षा प्रश्न (2 अंक एवं 5 अंक)</h3><h4>प्रश्न 1 (2 अंक): रेल परिवहन की अपेक्षा सड़क परिवहन के दो प्रमुख गुण बताइए।</h4><p>भारत में रेल परिवहन की तुलना में सड़क परिवहन कई कारणों से अधिक सुलभ व उपयोगी है:</p><ul><li>निर्माण लागत व भू-भाग: सड़कों की निर्माण लागत रेलवे से कम है और इन्हें पहाड़ी व ऊबड़-खाबड़ ढालों पर भी आसानी से बनाया जा सकता है।</li><li>घर-घर सेवा व पूरक भूमिका: सड़कें घर-घर सेवा (Door-to-door) देती हैं तथा रेल स्टेशनों, बंदरगाहों व हवाई अड्डों को जोड़ने वाली कड़ी हैं।</li></ul><h4>प्रश्न 2 (2 अंक): प्रथम श्रेणी और द्वितीय श्रेणी डाक में दो अंतर उदाहरण सहित लिखिए।</h4><p>भारतीय डाक नेटवर्क डाक को प्राथमिकता व परिवहन माध्यम के आधार पर दो श्रेणियों में बाँटता है:</p><ul><li>प्रथम श्रेणी डाक: इसमें कार्ड व बंद लिफाफे शामिल हैं जिन्हें विभिन्न स्थानों पर वायुयान (हवाई मार्ग) द्वारा पहुँचाया जाता है।</li><li>द्वितीय श्रेणी डाक: इसमें रजिस्टर्ड पैकेट, किताबें, अखबार और पत्रिकाएँ शामिल हैं जिन्हें धरातलीय (सड़क, रेल, जल) डाक द्वारा भेजा जाता है।</li></ul><h4>प्रश्न 3 (5 अंक): परिवहन तथा संचार के साधन किसी देश की जीवन रेखा तथा अर्थव्यवस्था क्यों कहे जाते हैं? तर्क सहित स्पष्ट कीजिए।</h4><p>वस्तुओं, सेवाओं और विचारों के त्वरित प्रवाह के बिना आधुनिक अर्थव्यवस्था की कल्पना नहीं की जा सकती:</p><ul><li>माँग व आपूर्ति का मिलन: कृषि और उद्योगों द्वारा उत्पादित कच्चे व तैयार माल को बाजारों व उपभोक्ताओं तक परिवहन ही पहुँचाता है।</li><li>स्थानीय से वैश्विक व्यापार: सड़क, रेल, जल व वायु परिवहन ने स्थानीय व राष्ट्रीय बाजारों को अंतर्राष्ट्रीय व्यापार (आर्थिक बैरोमीटर) से जोड़ा है।</li><li>पाइपलाइन व जलमार्ग दक्षता: कम लागत पर तेल, गैस व भारी खनिज उद्योगों और विद्युत संयंत्रों तक निर्बाध पहुँचते हैं।</li><li>त्वरित संचार व बाजार एकीकरण: डाक, दूरसंचार और इंटरनेट से व्यापारिक निर्णय, बैंकिंग व सूचना प्रसारण क्षण भर में संभव होते हैं।</li><li>राष्ट्रीय एकता व आपदा सहायता: दुर्गम व सीमांत क्षेत्रों को जोड़ने, पर्यटन बढ़ाने और आपदा में राहत पहुँचाने में जीवनदायिनी भूमिका।</li></ul><h3>प्रमुख शब्दावली एवं परीक्षा-पयोगी तथ्य</h3><ul><li><strong>स्वर्णिम चतुर्भुज महामार्ग:</strong> दिल्ली-कोलकाता-चेन्नई-मुंबई को जोड़ने वाला 6 लेन का सुपर हाईवे तंत्र (प्रबंधन NHAI द्वारा)।</li><li><strong>सीमा सड़क संगठन (BRO):</strong> 1960 में स्थापित संगठन जो देश के उत्तरी व उत्तर-पूर्वी सीमावर्ती दुर्गम क्षेत्रों में सड़कों का निर्माण करता है।</li><li><strong>राष्ट्रीय जलमार्ग-1 (NW-1):</strong> गंगा नदी पर प्रयागराज (इलाहाबाद) से हल्दिया के बीच 1,620 किमी लंबा प्रमुख अंतःस्थलीय जलमार्ग।</li><li><strong>अनुकूल व्यापार संतुलन:</strong> जब किसी देश के निर्यात का मूल्य उसके आयात के मूल्य से अधिक होता है।</li><li><strong>ज्वारीय एवं नदीय पत्तन:</strong> कांडला (गुजरात) एक ज्वारीय पत्तन है, जबकि कोलकाता हुगली पर स्थित एक अंतःस्थलीय नदीय पत्तन है।</li></ul><h3>आम गलतियाँ और उत्तर लिखते समय सावधानियाँ</h3><div style=\"border:2px solid #dc2626;padding:10px 14px;border-radius:8px\"><ul><li>पूर्व-पश्चिम गलियारा &quot;सिलचर (असम) से पोरबंदर (गुजरात)&quot; को जोड़ता है, न कि कोलकाता से मुंबई को।</li><li>स्वर्णिम चतुर्भुज व गलियारों का प्रबंधन &quot;NHAI&quot; करता है, राष्ट्रीय राजमार्गों (NH) का रखरखाव &quot;CPWD&quot; और राज्य राजमार्गों (SH) का &quot;PWD&quot; करता है।</li><li>कोलकाता एक &quot;अंतःस्थलीय नदीय पत्तन&quot; है (हुगली नदी पर), और विशाखापट्टनम &quot;सबसे गहरा, स्थल से घिरा&quot; पत्तन है।</li><li>वायु परिवहन का राष्ट्रीयकरण &quot;1953&quot; में हुआ था (पहली रेल 1853 में, ठीक 100 वर्ष पहले!)।</li></ul></div><h3>परीक्षा-दृष्टि: मुख्य बिंदु एवं त्वरित पुनरावृत्ति</h3><div style=\"border:2px solid #2563eb;padding:10px 14px;border-radius:8px\"><ul><li>NW-1 (गंगा: प्रयागराज-हल्दिया, 1,620 किमी), NW-2 (ब्रह्मपुत्र: सदिया-धुबरी, 891 किमी), NW-3 (केरल: कोट्टापुरम-कोल्लम, 205 किमी) याद रखें।</li><li>1853 पहली रेल (मुंबई-ठाणे 34 किमी), 1953 वायु राष्ट्रीयकरण, 1960 BRO स्थापना।</li><li>पत्तनों की सूची पश्चिमी बनाम पूर्वी तट के क्रम में मानचित्र सहित याद रखें।</li><li>अंतर्राष्ट्रीय व्यापार = देश का आर्थिक बैरोमीटर; पर्यटन = विदेशी मुद्रा + राष्ट्रीय एकता + हस्तकला संरक्षण।</li></ul></div><h3>Expanded Section 5</h3><p>This section provides analysis of the social science chapter's content and historical significance. The chapter covers important events and themes that have shaped society.</p><p>Students can benefit from understanding the context, causes, and consequences of the historical events discussed.</p>",
+ "fullNotesHtmlEn": "<h2>Lifelines of National Economy</h2><p>We use different materials and services in our daily life, yet goods and services do not move from supply locales to demand locales on their own. Movement of goods and services requires transport across land, water and air, supported by swift communication. Today, dense and efficient networks of transport and communication are prerequisites for local, national and global trade—hence rightly termed the &quot;Lifelines of National Economy&quot;.</p><p>In India, roadways, railways, pipelines, waterways and airways integrate farms, factories, cities and ports. Key board-exam topics include the Golden Quadrilateral Super Highways, advantages of roadways over railways, National Waterways (especially NW-1 Allahabad–Haldia passing through Bihar), major sea ports on the western and eastern coasts, significance of airways in the North-east, international trade (economic barometer) and tourism.</p><h3>1. Roadways: Importance, Six Classes &amp; Border Roads</h3><p>India has one of the largest road networks in the world. Roadways continue to hold an edge over railways because: (1) construction cost of roads is much lower than railway lines; (2) roads can traverse comparatively more dissected and undulating topography; (3) roads can negotiate higher gradients of slopes and traverse mountains like the Himalayas; (4) road transport is economical for a few persons and relatively smaller amounts of goods over short distances; (5) it provides door-to-door service reducing loading/unloading costs; and (6) roads act as feeder links to railway stations, air and sea ports.</p><p>In India, roads are classified into six classes according to capacity: (1) Golden Quadrilateral Super Highways—6-lane highways linking Delhi–Kolkata–Chennai–Mumbai, along with the North-South corridor (Srinagar to Kanniyakumari) and East-West corridor (Silchar to Porbandar), implemented by NHAI; (2) National Highways (NH)—linking extreme parts of the country, maintained by CPWD (historic Sher Shah Suri Marg is NH-1 between Delhi and Amritsar); (3) State Highways (SH)—linking state capitals with district headquarters (PWD); (4) District Roads (Zilla Parishad); (5) Other Rural Roads (Pradhan Mantri Grameen Sadak Yojana); and (6) Border Roads—constructed and maintained by the Border Roads Organisation (BRO, established in 1960) in northern and north-eastern border areas.</p><ul><li>Golden Quadrilateral (NHAI): 6-lane network connecting Delhi, Kolkata, Chennai and Mumbai + N-S (Srinagar–Kanniyakumari) and E-W (Silchar–Porbandar) corridors.</li><li>Border Roads Organisation (BRO, 1960): Builds and maintains roads of strategic importance in difficult northern and north-eastern terrains.</li><li>Metalled vs Unmetalled roads: Metalled roads (cement, concrete or coal bitumen) are all-weather; unmetalled roads become unusable in rainy season.</li></ul><h3>2. Railways and Pipeline Transport</h3><p>Railways are the principal mode of transportation for freight and passengers in India, integrating the country for over 150 years since the first train steamed off from Mumbai to Thane in 1853 (34 km). Indian Railways operate across three gauges: Broad Gauge (1.676 m), Metre Gauge (1.000 m) and Narrow Gauge (0.762 m &amp; 0.610 m). Distribution of the railway network is influenced by physiographic, economic and administrative factors—the northern plains with level land, high population density and rich agriculture favour a dense network, whereas Himalayan mountains, Rajasthan deserts and Gujarat swamps pose challenges (Konkan Railway along the west coast overcame many obstacles).</p><p>Pipelines are a new arrival on India's transport map. Formerly used to transport water to cities and industries, they now carry crude oil, petroleum products, natural gas and even solids converted into slurry. Initial cost of laying pipelines is high, but subsequent running costs are minimal and trans-shipment losses or delays are ruled out. Three important networks in India are: (1) From oil field in upper Assam to Kanpur via Guwahati, Barauni (Bihar) and Allahabad; (2) From Salaya in Gujarat to Jalandhar in Punjab via Viramgam, Mathura, Delhi and Sonipat; and (3) Gas pipeline from Hazira in Gujarat to Jagdishpur in UP via Vijaipur (HVJ).</p><ul><li>First Indian train: 1853, Mumbai to Thane (34 km).</li><li>Railway challenges: Ticketless travel, theft and damage to railway property, unnecessary chain pulling causing heavy delays.</li><li>3 Major Pipeline Networks: (1) Upper Assam–Guwahati–Barauni–Kanpur; (2) Salaya–Mathura–Delhi–Jalandhar; (3) Hazira–Vijaipur–Jagdishpur (HVJ).</li></ul><h3>3. Waterways: National Waterways &amp; Major Sea Ports of India</h3><p>Waterways are the cheapest means of transport, most suitable for carrying heavy and bulky goods, and are fuel-efficient and environment-friendly. India has 14,500 km of inland navigation waterways, of which 5,685 km are navigable by mechanised vessels. Key National Waterways are: NW-1 (Ganga river between Allahabad/Prayagraj and Haldia—1,620 km, passing through Bihar), NW-2 (Brahmaputra river between Sadiya and Dhubri—891 km), NW-3 (West-Coast Canal in Kerala: Kottapuram–Kollam—205 km), NW-4 (Godavari-Krishna &amp; Kakinada-Puducherry canals) and NW-5 (Brahmani-Mahanadi delta).</p><p>With a long coastline of 7,516.6 km, India has 12 major and 200 notified non-major ports handling 95% of foreign trade volume (68% by value). Major Western Coast ports: Kandla/Deendayal Port (Kuchchh—first port developed soon after Independence to ease Mumbai and replace Karachi; a tidal port), Mumbai (biggest natural spacious harbour, eased by Jawaharlal Nehru Port), Marmagao (Goa—premier iron ore exporting port accounting for ~50% of exports), New Mangalore (exports Kudremukh iron ore) and Kochi (extreme south-western natural harbour at lagoon entrance). Major Eastern Coast ports: Tuticorin/V.O. Chidambaranar (Tamil Nadu—extreme south-east), Chennai (one of the oldest artificial ports), Visakhapatnam (deepest landlocked and well-protected port), Paradip (Odisha—iron ore export), Kolkata (inland riverine port on Hugli requiring constant dredging) and Haldia (subsidiary port relieving Kolkata).</p><ul><li>National Waterway No. 1 (NW-1): Ganga river between Allahabad/Prayagraj and Haldia (1,620 km)—serves UP, Bihar, Jharkhand and WB.</li><li>Kandla (Gujarat): Tidal port developed post-Independence; Chennai: One of the oldest artificial ports.</li><li>Visakhapatnam: Deepest landlocked port; Kolkata: Inland riverine port assisted by Haldia subsidiary port.</li></ul><h3>4. Airways and Communication Services</h3><p>Air travel is the fastest, most comfortable and prestigious mode of transport. It covers very difficult terrains like high mountains, dreary deserts, dense forests and long oceanic stretches with great ease. In the north-eastern part of India—marked by big rivers, dissected relief, dense forests and frequent floods—air transport makes travel easier and faster. Air transport was nationalised in 1953; Air India provides international air services, while Pawanhans Helicopters Ltd. serves Oil and Natural Gas Corporation (ONGC) offshore operations and inaccessible hilly regions.</p><p>Communication divides into personal communication and mass communication. The Indian postal network is the largest in the world, handling parcels and personal written communications in two classes: &quot;First-class mail&quot; (cards and envelopes, airlifted between stations) and &quot;Second-class mail&quot; (book packets, registered newspapers and periodicals carried by surface mail). To facilitate quick delivery in large towns, six mail channels were introduced: Rajdhani, Metro, Green, Business, Bulk Mail and Periodical Channel. Mass communication (All India Radio/Akashwani, Doordarshan, newspapers in ~100 languages led by Hindi, and feature films certified by CBFC) creates awareness of national policies alongside entertainment.</p><ul><li>Airways nationalised in 1953; indispensable in North-east India (big rivers, dense forests, floods).</li><li>Postal classes: First-class mail (cards &amp; envelopes—airlifted) vs Second-class mail (packets, newspapers—surface transport).</li><li>Six mail channels: Rajdhani, Metro, Green, Business, Bulk Mail and Periodical channels.</li><li>Mass communication: Akashwani, Doordarshan, largest newspaper output in Hindi, and India as largest feature film producer (CBFC certified).</li></ul><h3>5. International Trade &amp; Tourism as a Trade</h3><p>Exchange of goods among people, states and countries is trade; trade between two countries is International Trade, carried through sea, air or land routes. Advancement of international trade of a country is an index to its economic prosperity and is therefore considered the &quot;economic barometer&quot; for a country. The difference between export and import is the &quot;Balance of Trade&quot;: when value of exports exceeds imports it is a Favourable Balance of Trade, and when imports exceed exports it is an Unfavourable Balance of Trade.</p><p>India maintains trade relations with all major trading blocks—major exports include gems and jewellery, chemicals, agriculture/allied products and IT/software services (emerging as a software giant earning large foreign exchange), while major imports include petroleum crude and products, gems and jewellery, chemicals, base metals and electronic items. Tourism in India has grown substantially over the last three decades, directly engaging millions of people. Tourism promotes national integration, supports local handicrafts and cultural pursuits, and earns substantial foreign exchange through heritage tourism, eco-tourism, adventure tourism, cultural tourism, medical tourism and business tourism.</p><ul><li>Economic Barometer: International trade indicates a nation's economic prosperity.</li><li>Balance of Trade: Exports &gt; Imports = Favourable; Imports &gt; Exports = Unfavourable.</li><li>Tourism as a Trade: Promotes national integration, supports handicrafts/culture, and attracts foreign visitors for heritage, eco, adventure, cultural, medical and business tourism.</li></ul><h3>Major National Waterways &amp; Sea Ports of India</h3><table><thead><tr><th>Waterway / Port</th><th>River / Coast &amp; State</th><th>Distinct Feature / Role</th></tr></thead><tbody><tr><td>NW-1 (1,620 km)</td><td>Ganga river (Prayagraj to Haldia)</td><td>Key waterway across UP, Bihar, Jharkhand and West Bengal</td></tr><tr><td>NW-2 (891 km)</td><td>Brahmaputra river (Sadiya to Dhubri)</td><td>Major inland waterway serving Assam and North-east</td></tr><tr><td>NW-3 (205 km)</td><td>West-Coast Canal (Kottapuram–Kollam)</td><td>Key canal waterway in Kerala</td></tr><tr><td>Kandla &amp; Mumbai Ports</td><td>Western Coast (Gujarat &amp; Maharashtra)</td><td>Kandla: first tidal port; Mumbai: biggest natural spacious harbour</td></tr><tr><td>Marmagao &amp; New Mangalore</td><td>Western Coast (Goa &amp; Karnataka)</td><td>Marmagao: ~50% iron ore export; Mangalore: Kudremukh ore</td></tr><tr><td>Visakhapatnam, Chennai, Kolkata</td><td>Eastern Coast (AP, TN, WB)</td><td>Visakhapatnam: deepest landlocked; Chennai: oldest artificial; Kolkata: riverine port</td></tr></tbody></table><h3>Case Studies & NCERT Data Analysis</h3><h4>Case 1: Special Significance of Air Transport in North-Eastern India</h4><p>The north-eastern part of India is marked by the presence of big rivers, dissected relief, dense forests, frequent floods and international frontiers. Building highways and railway lines across such terrain is difficult and costly; therefore, air transport makes travel far easier and connects remote regions reliably.</p><h4>Case 2: Kandla and Haldia — Strategic Port Decongestion</h4><p>After Independence and the loss of Karachi port to Pakistan, Kandla in Kuchchh was the first tidal port developed to ease trade volume on Mumbai port. Similarly, on the eastern coast, Haldia port was developed as a subsidiary port to relieve growing pressure on the inland riverine port of Kolkata.</p><h3>Solved Board Exam Questions (2 Marks & 5 Marks)</h3><h4>Q1 (2 Marks): State two merits of roadways over railways.</h4><p>Roadways retain growing importance compared to railways for several practical reasons:</p><ul><li>Lower cost &amp; tough terrain: Construction cost of roads is much lower, and roads can traverse dissected, undulating and steep mountain slopes.</li><li>Door-to-door &amp; feeder service: Roadways provide door-to-door delivery and act as feeder links to railway stations, airports and sea ports.</li></ul><h4>Q2 (2 Marks): Distinguish between First-class mail and Second-class mail in the Indian postal network.</h4><p>Indian Post categorises mail into two classes based on type and mode of transit:</p><ul><li>First-class mail: Cards and envelopes; they are airlifted between stations covering both land and air.</li><li>Second-class mail: Book packets, registered newspapers and periodicals; they are carried by surface mail covering land and water transport.</li></ul><h4>Q3 (5 Marks): Why are the means of transportation and communication called the lifelines of a nation and its economy?</h4><p>Modern economic development depends entirely on fast, reliable movement of goods, people and information:</p><ul><li>Connecting supply and demand: Transport moves agricultural and industrial goods from production hubs to domestic and global consumers.</li><li>Integrating sectors &amp; trade: Roadways, railways, pipelines, waterways and airways fuel international trade—the economic barometer of a nation.</li><li>Cost-effective bulk logistics: Waterways and pipelines carry heavy cargo, oil and gas efficiently with minimal losses.</li><li>Swift communication: Telecommunications, postal channels and mass media connect markets, banking and citizens instantaneously.</li><li>National integration &amp; tourism: Links remote border/north-eastern regions, promotes tourism and sustains emergency relief.</li></ul><h3>Key Terms & Constitutional / Policy Facts</h3><ul><li><strong>Golden Quadrilateral:</strong> Six-lane super highway project linking Delhi, Kolkata, Chennai and Mumbai, implemented by NHAI.</li><li><strong>Border Roads Organisation (BRO):</strong> Established in 1960 to construct and maintain strategic roads in northern and north-eastern border areas.</li><li><strong>National Waterway No. 1 (NW-1):</strong> 1,620 km inland waterway on the Ganga river between Prayagraj (Allahabad) and Haldia.</li><li><strong>Favourable Balance of Trade:</strong> Condition when the value of a country's exports exceeds the value of its imports.</li><li><strong>Tidal &amp; Riverine Ports:</strong> Kandla (Gujarat) is a tidal port; Kolkata (on Hugli) is an inland riverine port.</li></ul><h3>Common Mistakes & Answer Traps to Avoid</h3><div style=\"border:2px solid #dc2626;padding:10px 14px;border-radius:8px\"><ul><li>East-West Corridor connects Silchar (Assam) to Porbandar (Gujarat), NOT Kolkata to Mumbai.</li><li>Golden Quadrilateral is implemented by NHAI; National Highways are maintained by CPWD; State Highways by State PWD.</li><li>Kolkata is an inland riverine port on the Hugli; Visakhapatnam is the deepest landlocked port.</li><li>Air transport was nationalised in 1953—exactly 100 years after India's first railway train in 1853.</li></ul></div><h3>Board Exam Pointers & Quick Revision Checklist</h3><div style=\"border:2px solid #2563eb;padding:10px 14px;border-radius:8px\"><ul><li>Memorise NW-1 (Ganga: Allahabad–Haldia, 1,620 km), NW-2 (Brahmaputra: Sadiya–Dhubri, 891 km), NW-3 (Kerala: Kottapuram–Kollam, 205 km).</li><li>Key years: 1853 first train (Mumbai–Thane, 34 km), 1953 air nationalisation, 1960 BRO formed.</li><li>Distinguish Western Coast ports (Kandla, Mumbai, Marmagao, New Mangalore, Kochi) vs Eastern Coast ports (Tuticorin, Chennai, Visakhapatnam, Paradip, Kolkata, Haldia).</li><li>International trade = Economic barometer; Tourism = Forex + national integration + local handicrafts.</li></ul></div>",
+ "unitLabelEn": "Unit II · Geography: Contemporary India-II",
+ "ncertTopics": [
+  {
+   "id": "socialscience10-12-t1",
+   "code": "12.1",
+   "titleHi": "राष्ट्रीय अर्थव्यवस्था की जीवन रेखाएँ — मुख्य अवधारणाएँ",
+   "titleEn": "Lifelines of National Economy — Key Concepts",
+   "subTopics": [
+    {
+     "id": "socialscience10-12-t1-s1",
+     "code": "12.1.1",
+     "titleHi": "सड़क परिवहन",
+     "titleEn": "Road Transport"
+    },
+    {
+     "id": "socialscience10-12-t1-s2",
+     "code": "12.1.2",
+     "titleHi": "रेल परिवहन",
+     "titleEn": "Rail Transport"
+    },
+    {
+     "id": "socialscience10-12-t1-s3",
+     "code": "12.1.3",
+     "titleHi": "पाइपलाइन",
+     "titleEn": "Pipeline"
+    },
+    {
+     "id": "socialscience10-12-t1-s4",
+     "code": "12.1.4",
+     "titleHi": "जलमार्ग",
+     "titleEn": "Waterways"
+    }
+   ]
+  },
+  {
+   "id": "socialscience10-12-t2",
+   "code": "12.2",
+   "titleHi": "राष्ट्रीय अर्थव्यवस्था की जीवन रेखाएँ — प्रमुख तथ्य",
+   "titleEn": "Lifelines of National Economy — Important Facts",
+   "subTopics": [
+    {
+     "id": "socialscience10-12-t2-s1",
+     "code": "12.2.1",
+     "titleHi": "वायुमार्ग",
+     "titleEn": "Airways"
+    },
+    {
+     "id": "socialscience10-12-t2-s2",
+     "code": "12.2.2",
+     "titleHi": "राष्ट्रीय राजमार्ग",
+     "titleEn": "National Highways"
+    },
+    {
+     "id": "socialscience10-12-t2-s3",
+     "code": "12.2.3",
+     "titleHi": "संचार",
+     "titleEn": "Communication"
+    },
+    {
+     "id": "socialscience10-12-t2-s4",
+     "code": "12.2.4",
+     "titleHi": "पर्यटन",
+     "titleEn": "Tourism"
+    }
+   ]
+  }
+ ],
+ "diagram": {
+  "title": "राष्ट्रीय अर्थव्यवस्था की जीवन रेखाएँ: परिवहन, संचार एवं व्यापार",
+  "titleEn": "Lifelines of National Economy: Transport, Communication & Trade",
+  "caption": "स्थल (सड़क, रेल, पाइपलाइन), जल (आंतरिक व समुद्री पत्तन) और वायु परिवहन के साथ संचार व अंतर्राष्ट्रीय व्यापार।",
+  "captionEn": "Land (roadways, railways, pipelines), Water (inland & sea ports) and Air transport alongside communication and trade.",
+  "svgMarkup": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 340\" width=\"100%\"><defs><marker id=\"arr\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 z\" fill=\"#475569\"/></marker></defs><rect x=\"2\" y=\"2\" width=\"716\" height=\"336\" rx=\"12\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><text x=\"360\" y=\"30\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"#0f172a\">परिवहन, संचार एवं व्यापार का जाल (Lifelines of Economy)</text><text x=\"360\" y=\"50\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"#475569\">स्वस्थ परिवहन व संचार किसी भी राष्ट्र की अर्थव्यवस्था की जीवन रेखाएँ हैं</text><line x1=\"360\" y1=\"110\" x2=\"140\" y2=\"158\" stroke=\"#475569\" stroke-width=\"2\" marker-end=\"url(#arr)\"/><line x1=\"360\" y1=\"110\" x2=\"360\" y2=\"158\" stroke=\"#475569\" stroke-width=\"2\" marker-end=\"url(#arr)\"/><line x1=\"360\" y1=\"110\" x2=\"580\" y2=\"158\" stroke=\"#475569\" stroke-width=\"2\" marker-end=\"url(#arr)\"/><rect x=\"170\" y=\"64\" width=\"380\" height=\"46\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><text x=\"360\" y=\"85\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#1e3a8a\">परिवहन के तीन मुख्य क्षेत्र (Transport Domains)</text><text x=\"360\" y=\"104\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">स्थल (सड़क, रेल, पाइपलाइन) · जल (आंतरिक, समुद्री) · वायु (घरेलू, अंतर्राष्ट्रीय)</text><rect x=\"26\" y=\"160\" width=\"210\" height=\"92\" rx=\"8\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"1.8\"/><text x=\"131\" y=\"181\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#166534\">स्थल परिवहन (Land)</text><text x=\"131\" y=\"200\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">सड़क: स्वर्णिम चतुर्भुज, NH, SH,</text><text x=\"131\" y=\"216\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">जिला, ग्रामीण व सीमांत सड़कें (BRO)</text><text x=\"131\" y=\"232\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">रेल (1853) व पाइपलाइन (HVJ)</text><rect x=\"255\" y=\"160\" width=\"210\" height=\"92\" rx=\"8\" fill=\"#ecfeff\" stroke=\"#0891b2\" stroke-width=\"1.8\"/><text x=\"360\" y=\"181\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#155e75\">जल परिवहन (Waterways)</text><text x=\"360\" y=\"200\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">सबसे सस्ता व पर्यावरण-अनुकूल</text><text x=\"360\" y=\"216\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">NW-1: गंगा (प्रयागराज-हल्दिया)</text><text x=\"360\" y=\"232\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">12 प्रमुख पत्तन (कांडला, मुंबई, चेन्नई)</text><rect x=\"484\" y=\"160\" width=\"210\" height=\"92\" rx=\"8\" fill=\"#fefce8\" stroke=\"#ca8a04\" stroke-width=\"1.8\"/><text x=\"589\" y=\"181\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#854d0e\">वायु परिवहन (Airways)</text><text x=\"589\" y=\"200\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">सबसे तीव्र व आरामदायक साधन</text><text x=\"589\" y=\"216\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">दुर्गम पर्वत, मरुस्थल व पूर्वोत्तर हेतु</text><text x=\"589\" y=\"232\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">1953 राष्ट्रीयकरण; पवन हंस हेलिकॉप्टर</text><rect x=\"26\" y=\"264\" width=\"326\" height=\"46\" rx=\"8\" fill=\"#f5f3ff\" stroke=\"#7c3aed\" stroke-width=\"1.8\"/><text x=\"189\" y=\"285\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#5b21b6\">संचार (Communication)</text><text x=\"189\" y=\"304\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">निजी (डाक, दूरसंचार) व जनसंचार (रेडियो, टीवी, इंटरनेट)</text><rect x=\"368\" y=\"264\" width=\"326\" height=\"46\" rx=\"8\" fill=\"#fff1f2\" stroke=\"#e11d48\" stroke-width=\"1.8\"/><text x=\"531\" y=\"285\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#9f1239\">व्यापार व पर्यटन (Trade &amp; Tourism)</text><text x=\"531\" y=\"304\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1e293b\">निर्यात-आयात अंतर = व्यापार संतुलन · पर्यटन = विरासत व विदेशी मुद्रा</text><text x=\"360\" y=\"324\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"bold\" fill=\"#334155\">सक्षम परिवहन और त्वरित संचार आधुनिक वैश्विक बाजार और राष्ट्रीय एकीकरण का आधार हैं</text></svg>"
+ },
+ "expected2027": {
+  "weightage": "3 अंक",
+  "weightageEn": "3 Marks",
+  "mcqs": 2,
+  "shortQuestions": 2,
+  "longQuestions": 1,
+  "priorityTopics": [
+   "सड़क परिवहन का महत्व व 6 वर्ग (स्वर्णिम चतुर्भुज, NH, SH, जिला, ग्रामीण, सीमांत/BRO 1960)",
+   "रेल परिवहन की भूमिका, 3 गेज और समस्याएँ; तथा पाइपलाइन परिवहन (HVJ, असम-कानपुर)",
+   "प्रमुख राष्ट्रीय जलमार्ग (NW-1 प्रयागराज-हल्दिया, NW-2, NW-3) और प्रमुख समुद्री पत्तन (कांडला, मुंबई, विशाखापट्टनम, चेन्नई, कोलकाता/हल्दिया)",
+   "वायु परिवहन का महत्व (विशेषकर पूर्वोत्तर राज्यों में) और संचार सेवाएँ (डाक चैनल, जनसंचार)",
+   "अंतर्राष्ट्रीय व्यापार (आर्थिक बैरोमीटर, अनुकूल/प्रतिकूल व्यापार संतुलन) और पर्यटन उद्योग"
+  ],
+  "priorityTopicsEn": [
+   "Importance of roadways & 6 classes (Golden Quadrilateral, NH, SH, District, Rural, Border Roads/BRO 1960)",
+   "Railways role & gauges; and Pipelines (HVJ, Assam-Kanpur)",
+   "National Waterways (NW-1 Allahabad-Haldia, NW-2, NW-3) and Major Sea Ports (Kandla, Mumbai, Visakhapatnam, Chennai, Kolkata/Haldia)",
+   "Airways significance (especially North-east) and Communication (Postal channels, mass media)",
+   "International trade (economic barometer, balance of trade) and Tourism as a trade"
+  ]
+ }
 }

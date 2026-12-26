@@ -146,7 +146,7 @@ function checkAndroidAndWebCode() {
   }
 
   // Check offline asset font external dependencies in Android HTML/Kotlin
-  const printMgr = readText('apps/android/app/src/main/java/com/bseb/revisionnotes/PrintOptimizerManager.kt');
+  const printMgr = readText('apps/android/app/src/main/java/com.abhyasos.prep/PrintOptimizerManager.kt');
   if (printMgr && /fonts\.googleapis\.com/.test(printMgr)) {
     failures.push('PrintOptimizerManager.kt must use bundled local asset fonts instead of fonts.googleapis.com');
   }

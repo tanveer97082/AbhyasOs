@@ -1,4 +1,4 @@
-package com.bseb.revisionnotes
+package com.abhyasos.prep
 
 import android.content.Intent
 import android.content.SharedPreferences
@@ -416,7 +416,7 @@ private fun SettingsActivity.showFocusShieldPinDialog() {
 private fun SettingsActivity.isUninstallProtectionActiveLocal(): Boolean = false
 
 private fun SettingsActivity.uninstallGuardEncryptedPrefs(): SharedPreferences? =
-    com.bseb.revisionnotes.EncryptedAuthPrefs.openEncryptedPrefsSafely(this, "abhyasos_uninstall_guard")
+    com.abhyasos.prep.EncryptedAuthPrefs.openEncryptedPrefsSafely(this, "abhyasos_uninstall_guard")
 
 private fun uninstallSha256Hex(text: String): String {
     val digest = MessageDigest.getInstance("SHA-256").digest(text.toByteArray(Charsets.UTF_8))

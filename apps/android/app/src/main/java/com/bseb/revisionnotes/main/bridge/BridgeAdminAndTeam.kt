@@ -1,4 +1,4 @@
-package com.bseb.revisionnotes
+package com.abhyasos.prep
 
 import androidx.lifecycle.lifecycleScope
 import com.google.firebase.firestore.FirebaseFirestore

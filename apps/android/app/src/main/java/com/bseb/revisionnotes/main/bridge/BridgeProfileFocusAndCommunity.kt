@@ -1,4 +1,4 @@
-package com.bseb.revisionnotes
+package com.abhyasos.prep
 
 import android.appwidget.AppWidgetManager
 import android.content.ComponentName
@@ -675,7 +675,7 @@ internal fun MainActivity.bridgeUnlinkProvider(providerId: String?) {
 internal fun MainActivity.bridgeSyncCloudVault(localPayloadJson: String?) {
     val host = this
     lifecycleScope.launch {
-        val result = com.bseb.revisionnotes.CloudVaultSyncManager.syncProgress(host, localPayloadJson.orEmpty())
+        val result = com.abhyasos.prep.CloudVaultSyncManager.syncProgress(host, localPayloadJson.orEmpty())
         result.onSuccess { mergedJson ->
             if (!host.isFinishing && !host.isDestroyed) {
                 host.broadcastJsEvent(

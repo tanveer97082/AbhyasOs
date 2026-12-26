@@ -1,4 +1,4 @@
-package com.bseb.revisionnotes
+package com.abhyasos.prep
 
 import android.annotation.SuppressLint
 import android.app.Dialog
@@ -29,11 +29,11 @@ import androidx.activity.result.contract.ActivityResultContracts
 import androidx.appcompat.app.AppCompatActivity
 import androidx.lifecycle.lifecycleScope
 import androidx.webkit.WebViewAssetLoader
-import com.bseb.revisionnotes.BuildConfig
-import com.bseb.revisionnotes.databinding.ActivityMainBinding
-import com.bseb.revisionnotes.databinding.DialogPrintStudioBinding
-import com.bseb.revisionnotes.theme.NativeThemePalette
-import com.bseb.revisionnotes.theme.NativeThemePaletteResolver
+import com.abhyasos.prep.BuildConfig
+import com.abhyasos.prep.databinding.ActivityMainBinding
+import com.abhyasos.prep.databinding.DialogPrintStudioBinding
+import com.abhyasos.prep.theme.NativeThemePalette
+import com.abhyasos.prep.theme.NativeThemePaletteResolver
 import com.google.android.material.bottomsheet.BottomSheetDialog
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job
@@ -1236,7 +1236,7 @@ class MainActivity : AppCompatActivity() {
         @JavascriptInterface
         fun getQuestionOverridesJson(): String {
             if (!isTrustedBridgeWebViewSync(hostWebView)) return "{}"
-            return com.bseb.revisionnotes.AdminPanelManager.getLocalQuestionOverridesJson(this@MainActivity)
+            return com.abhyasos.prep.AdminPanelManager.getLocalQuestionOverridesJson(this@MainActivity)
         }
 
         @JavascriptInterface
@@ -2009,8 +2009,8 @@ class MainActivity : AppCompatActivity() {
 
 
     companion object {
-        const val ACTION_TRIGGER_TUTOR_OCR = "com.bseb.revisionnotes.action.TRIGGER_TUTOR_OCR"
-        const val ACTION_SELECT_SCREEN_AREA = "com.bseb.revisionnotes.action.SELECT_SCREEN_AREA"
+        const val ACTION_TRIGGER_TUTOR_OCR = "com.abhyasos.prep.action.TRIGGER_TUTOR_OCR"
+        const val ACTION_SELECT_SCREEN_AREA = "com.abhyasos.prep.action.SELECT_SCREEN_AREA"
         private const val KEY_RENDERER_RECOVERY_ATTEMPTS = "renderer_recovery_attempts"
         internal const val MAX_DIAGRAM_IMAGE_BYTES = 8 * 1024 * 1024
     }

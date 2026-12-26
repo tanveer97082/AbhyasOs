@@ -1,4 +1,4 @@
-package com.bseb.revisionnotes
+package com.abhyasos.prep
 
 import android.app.PendingIntent
 import android.appwidget.AppWidgetManager

@@ -1,4 +1,4 @@
-package com.bseb.revisionnotes
+package com.abhyasos.prep
 
 import android.app.AppOpsManager
 import android.app.NotificationManager
@@ -30,7 +30,7 @@ object DigitalWellbeingAnalyzer {
 
     private val STUDY_EXACT = setOf(
         "com.abhyasos.prep",
-        "com.bseb.revisionnotes",
+        "com.abhyasos.prep",
         "com.google.android.calculator",
         "com.android.calculator2",
         "org.wikipedia",

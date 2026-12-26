@@ -29,7 +29,7 @@
     </queries>
 
     <application
-        android:name="com.bseb.revisionnotes.BsebNotesApplication"
+        android:name="com.abhyasos.prep.BsebNotesApplication"
         android:allowBackup="false"
         android:enableOnBackInvokedCallback="true"
         android:icon="@mipmap/ic_launcher"
@@ -41,7 +41,7 @@
         android:usesCleartextTraffic="false">
 
         <activity
-            android:name="com.bseb.revisionnotes.MainActivity"
+            android:name="com.abhyasos.prep.MainActivity"
             android:exported="true"
             android:launchMode="singleTop"
             android:configChanges="orientation|screenSize|keyboardHidden|uiMode">
@@ -66,19 +66,19 @@
         </activity>
 
         <activity
-            android:name="com.bseb.revisionnotes.SettingsActivity"
+            android:name="com.abhyasos.prep.SettingsActivity"
             android:exported="false"
-            android:parentActivityName="com.bseb.revisionnotes.MainActivity"
+            android:parentActivityName="com.abhyasos.prep.MainActivity"
             android:configChanges="orientation|screenSize|keyboardHidden|uiMode" />
 
         <activity
-            android:name="com.bseb.revisionnotes.CrashReportActivity"
+            android:name="com.abhyasos.prep.CrashReportActivity"
             android:exported="false"
             android:process=":crash_report"
             android:theme="@style/Theme.BSEBNotesStudio" />
 
         <service
-            android:name="com.bseb.revisionnotes.FloatingAiTutorService"
+            android:name="com.abhyasos.prep.FloatingAiTutorService"
             android:foregroundServiceType="specialUse"
             android:exported="false">
             <property
@@ -87,7 +87,7 @@
         </service>
 
         <service
-            android:name="com.bseb.revisionnotes.FocusShieldTileService"
+            android:name="com.abhyasos.prep.FocusShieldTileService"
             android:exported="true"
             android:icon="@drawable/ic_focus_shield_tile"
             android:label="@string/focus_shield_tile_label"
@@ -98,7 +98,7 @@
         </service>
 
         <receiver
-            android:name="com.bseb.revisionnotes.ExamCountdownWidgetProvider"
+            android:name="com.abhyasos.prep.ExamCountdownWidgetProvider"
             android:exported="true"
             android:label="@string/widget_exam_countdown_label">
             <intent-filter>

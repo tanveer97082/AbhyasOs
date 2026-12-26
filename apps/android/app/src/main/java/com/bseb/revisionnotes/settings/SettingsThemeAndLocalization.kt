@@ -1,9 +1,9 @@
-package com.bseb.revisionnotes
+package com.abhyasos.prep
 
 import android.annotation.SuppressLint
 import android.content.res.ColorStateList
 import android.graphics.Color
-import com.bseb.revisionnotes.theme.NativeThemePaletteResolver
+import com.abhyasos.prep.theme.NativeThemePaletteResolver
 import com.google.android.material.button.MaterialButton
 
 @SuppressLint("SetTextI18n")

@@ -1,8 +1,8 @@
-package com.bseb.revisionnotes
+package com.abhyasos.prep
 
 import android.content.Context
 import android.util.Log
-import com.bseb.revisionnotes.BuildConfig
+import com.abhyasos.prep.BuildConfig
 import java.io.ByteArrayOutputStream
 import java.io.OutputStream
 import java.io.OutputStreamWriter

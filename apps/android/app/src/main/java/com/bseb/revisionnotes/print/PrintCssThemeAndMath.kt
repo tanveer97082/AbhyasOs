@@ -1,4 +1,4 @@
-package com.bseb.revisionnotes.print
+package com.abhyasos.prep.print
 
 internal object PrintCssThemeAndMath {
 

@@ -1,12 +1,12 @@
-package com.bseb.revisionnotes
+package com.abhyasos.prep
 
 import java.util.Locale
 import kotlin.math.ceil
 import kotlin.math.max
 import kotlin.math.roundToInt
-import com.bseb.revisionnotes.print.PrintCssBuilder
-import com.bseb.revisionnotes.print.PrintMathSanitizer
-import com.bseb.revisionnotes.print.PrintScriptBuilder
+import com.abhyasos.prep.print.PrintCssBuilder
+import com.abhyasos.prep.print.PrintMathSanitizer
+import com.abhyasos.prep.print.PrintScriptBuilder
 
 /**
  * Manages Print Optimizer presets, readability labels, live cost/page estimation,

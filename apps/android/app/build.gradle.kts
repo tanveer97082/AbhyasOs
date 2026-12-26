@@ -61,7 +61,7 @@ val releaseKeyPassword = configuredSigningValue(
 )
 
 android {
-    namespace = "com.bseb.revisionnotes"
+    namespace = "com.abhyasos.prep"
     compileSdk = 35
 
     val githubRunNumber = (System.getenv("ANDROID_BUILD_NUMBER") ?: System.getenv("GITHUB_RUN_NUMBER"))

@@ -1,4 +1,4 @@
-package com.bseb.revisionnotes
+package com.abhyasos.prep
 
 import android.content.res.ColorStateList
 import android.graphics.Color

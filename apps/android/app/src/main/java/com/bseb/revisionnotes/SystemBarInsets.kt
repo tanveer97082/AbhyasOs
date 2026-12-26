@@ -1,4 +1,4 @@
-package com.bseb.revisionnotes
+package com.abhyasos.prep
 
 import android.graphics.Color
 import android.os.Build
@@ -12,7 +12,7 @@ import androidx.core.view.ViewCompat
 import androidx.core.view.WindowCompat
 import androidx.core.view.WindowInsetsCompat
 import androidx.core.view.WindowInsetsControllerCompat
-import com.bseb.revisionnotes.theme.NativeThemePaletteResolver
+import com.abhyasos.prep.theme.NativeThemePaletteResolver
 
 /**
  * Snapshot of current system bar, display cutout, and IME insets in pixels.

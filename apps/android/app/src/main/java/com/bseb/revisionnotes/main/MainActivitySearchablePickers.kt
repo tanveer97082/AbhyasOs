@@ -1,4 +1,4 @@
-package com.bseb.revisionnotes
+package com.abhyasos.prep
 
 import android.content.res.ColorStateList
 import android.graphics.Color
@@ -13,7 +13,7 @@ import android.widget.CheckBox
 import android.widget.LinearLayout
 import android.widget.TextView
 import android.widget.Toast
-import com.bseb.revisionnotes.databinding.DialogSearchablePickerBinding
+import com.abhyasos.prep.databinding.DialogSearchablePickerBinding
 import com.google.android.material.bottomsheet.BottomSheetDialog
 import com.google.android.material.button.MaterialButton
 import kotlin.math.roundToInt

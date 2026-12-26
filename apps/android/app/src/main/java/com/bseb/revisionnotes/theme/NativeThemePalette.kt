@@ -1,8 +1,8 @@
-package com.bseb.revisionnotes.theme
+package com.abhyasos.prep.theme
 
 import android.content.Context
 import android.graphics.Color
-import com.bseb.revisionnotes.AppPreferences
+import com.abhyasos.prep.AppPreferences
 
 /**
  * Single source of truth for native Android theme palettes across MainActivity,

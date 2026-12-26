@@ -1,4 +1,4 @@
-package com.bseb.revisionnotes
+package com.abhyasos.prep
 
 import android.content.ClipData
 import android.content.ClipboardManager
@@ -9,7 +9,7 @@ import android.util.Log
 import android.webkit.WebStorage
 import android.widget.Toast
 import androidx.appcompat.app.AppCompatActivity
-import com.bseb.revisionnotes.databinding.ActivityCrashReportBinding
+import com.abhyasos.prep.databinding.ActivityCrashReportBinding
 
 class CrashReportActivity : AppCompatActivity() {
     private lateinit var binding: ActivityCrashReportBinding

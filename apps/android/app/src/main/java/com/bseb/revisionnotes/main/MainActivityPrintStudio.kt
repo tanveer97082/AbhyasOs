@@ -1,4 +1,4 @@
-package com.bseb.revisionnotes
+package com.abhyasos.prep
 
 import android.content.res.ColorStateList
 import java.io.ByteArrayOutputStream
@@ -9,7 +9,7 @@ import android.view.View
 import android.widget.SeekBar
 import android.widget.Toast
 import androidx.lifecycle.lifecycleScope
-import com.bseb.revisionnotes.databinding.DialogPrintStudioBinding
+import com.abhyasos.prep.databinding.DialogPrintStudioBinding
 import com.google.android.material.bottomsheet.BottomSheetDialog
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch

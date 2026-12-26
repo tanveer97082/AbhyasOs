@@ -1,4 +1,4 @@
-package com.bseb.revisionnotes
+package com.abhyasos.prep
 
 import android.Manifest
 import android.annotation.SuppressLint
@@ -1159,12 +1159,12 @@ class FloatingAiTutorService : Service() {
     companion object {
         private const val TAG = "FloatingAiTutorService"
         private const val NOTIFICATION_ID = 4211
-        const val ACTION_START = "com.bseb.revisionnotes.action.FLOATING_AI_START"
-        const val ACTION_STOP = "com.bseb.revisionnotes.action.FLOATING_AI_STOP"
-        const val ACTION_OPEN_WITH_TEXT = "com.bseb.revisionnotes.action.FLOATING_AI_OPEN_TEXT"
-        const val ACTION_PUSH_OCR_TEXT = "com.bseb.revisionnotes.action.FLOATING_AI_PUSH_OCR"
-        const val ACTION_REFRESH_THEME = "com.bseb.revisionnotes.action.FLOATING_AI_REFRESH_THEME"
-        const val ACTION_OVERLAY_STATE_CHANGED = "com.bseb.revisionnotes.action.FLOATING_AI_STATE_CHANGED"
+        const val ACTION_START = "com.abhyasos.prep.action.FLOATING_AI_START"
+        const val ACTION_STOP = "com.abhyasos.prep.action.FLOATING_AI_STOP"
+        const val ACTION_OPEN_WITH_TEXT = "com.abhyasos.prep.action.FLOATING_AI_OPEN_TEXT"
+        const val ACTION_PUSH_OCR_TEXT = "com.abhyasos.prep.action.FLOATING_AI_PUSH_OCR"
+        const val ACTION_REFRESH_THEME = "com.abhyasos.prep.action.FLOATING_AI_REFRESH_THEME"
+        const val ACTION_OVERLAY_STATE_CHANGED = "com.abhyasos.prep.action.FLOATING_AI_STATE_CHANGED"
         const val EXTRA_TEXT = "extra_tutor_text"
         const val EXTRA_OVERLAY_ACTIVE = "extra_overlay_active"
         const val EXTRA_STATE_REASON = "extra_state_reason"

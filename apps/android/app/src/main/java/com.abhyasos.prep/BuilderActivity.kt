@@ -2,13 +2,20 @@ package com.abhyasos.prep
 
 import android.os.Bundle
 import android.graphics.Color
+import android.graphics.Typeface
+import android.graphics.drawable.GradientDrawable
+import android.net.Uri
+import android.view.Gravity
 import android.view.View
 import android.view.ViewGroup
 import android.widget.Button
+import android.widget.GridLayout
+import android.widget.ImageView
 import android.widget.LinearLayout
 import android.widget.TextView
 import android.widget.Toast
 import androidx.appcompat.app.AppCompatActivity
+import androidx.cardview.widget.CardView
 import com.google.android.material.bottomsheet.BottomSheetDialog
 import com.abhyasos.prep.AdminPanelManager
 import androidx.lifecycle.lifecycleScope
@@ -232,7 +239,7 @@ class BuilderActivity : AppCompatActivity() {
 
         container.setOnClickListener { selectBlock(index) }
         if (selectedIndex == index) {
-            container.setBackgroundColor(0xFFE3F2FD) // light blue selection highlight
+            container.setBackgroundColor(0xFFE3F2FD.toInt()) // light blue selection highlight
         } else {
             container.setBackgroundColor(Color.TRANSPARENT)
         }
@@ -392,18 +399,18 @@ class BuilderActivity : AppCompatActivity() {
             if (trimmed.isBlank()) return@forEach
             val sep = trimmed.indexOf(' ')
             val icon = if (sep > 0) trimmed.substring(0, sep) else "\u25aa"
-            val text = if (sep > 0) trimmed.substring(sep + 1) else trimmed
+            val itemText = if (sep > 0) trimmed.substring(sep + 1) else trimmed
             val row = LinearLayout(this).apply {
                 orientation = LinearLayout.HORIZONTAL
                 layoutParams = LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT)
             }
             val ic = TextView(this).apply {
-                text = icon
+                this.text = icon
                 textSize = 17f
                 layoutParams = LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT)
             }
             val tv = TextView(this).apply {
-                text = text
+                this.text = itemText
                 textSize = 14f
                 setTextColor(Color.BLACK)
                 layoutParams = LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f)
@@ -419,7 +426,7 @@ class BuilderActivity : AppCompatActivity() {
     private fun noticeView(b: BuilderBlock): LinearLayout {
         val wrap = LinearLayout(this).apply {
             orientation = LinearLayout.HORIZONTAL
-            padding = 10
+            setPadding(10, 10, 10, 10)
             gravity = Gravity.CENTER_VERTICAL
             layoutParams = LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT)
         }
@@ -439,12 +446,12 @@ class BuilderActivity : AppCompatActivity() {
             text = kind.substring(0, 1).uppercase() + kind.substring(1)
             textSize = 11f
             setTypeface(null, Typeface.BOLD)
-            setTextColor(fg.first)
+            setTextColor(fg)
         }
         val msg = TextView(this).apply {
             text = b.props["message"] ?: ""
             textSize = 14f
-            setTextColor(fg.first)
+            setTextColor(fg)
         }
         msg.layoutParams = LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f).apply { leftMargin = 8 }
         wrap.addView(badge)
@@ -603,7 +610,7 @@ class BuilderActivity : AppCompatActivity() {
             item.addView(label)
             item.addView(controls)
             item.setOnClickListener { selectBlock(i) }
-            if (selectedIndex == i) item.setBackgroundColor(0xFFE3F2FD)
+            if (selectedIndex == i) item.setBackgroundColor(0xFFE3F2FD.toInt())
             outlineList.addView(item)
         }
     }

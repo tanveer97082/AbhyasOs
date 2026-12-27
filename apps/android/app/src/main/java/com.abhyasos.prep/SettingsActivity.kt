@@ -9,6 +9,7 @@ import android.widget.Toast
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.appcompat.app.AppCompatActivity
 import androidx.lifecycle.lifecycleScope
+import com.google.android.material.dialog.MaterialAlertDialogBuilder
 import com.abhyasos.prep.databinding.ActivitySettingsBinding
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
@@ -196,7 +197,7 @@ class SettingsActivity : AppCompatActivity() {
                 }
                 if (sections.isEmpty()) {
                     Toast.makeText(this@SettingsActivity, "No restorable sections found in the backup.", Toast.LENGTH_LONG).show()
-                    return@lifecycleScope
+                    return@launch
                 }
                 MaterialAlertDialogBuilder(this@SettingsActivity)
                     .setTitle("📥 Confirm Server Restore?")

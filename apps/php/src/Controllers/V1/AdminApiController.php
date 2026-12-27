@@ -57,6 +57,7 @@ final class AdminApiController
             $resource === 'reports' => $this->reports(),
             $resource === 'theme' => $this->theme(),
             $resource === 'builder' => $method === 'GET' ? $this->builder() : $this->builder_save(),
+            $resource === 'builder/schema' => $method === 'GET' ? $this->builderSchema() : Http::error('Method not allowed. Use GET.', 405),
             default => Http::error('API endpoint not found.', 404),
         };
     }
@@ -514,9 +515,21 @@ final class AdminApiController
     }
 
     /**
+     * GET /api/v1/builder/schema — return the versioned builder layout schema
+     * descriptor so clients can validate locally (server remains authoritative).
+     */
+    public function builderSchema(): never
+    {
+        RoleMiddleware::requireCan('settings.read');
+        Http::cachedJson(['ok' => true, 'schema' => BuilderSchema::descriptor()], 300);
+    }
+
+    /**
      * POST|PUT /api/v1/builder — persist page builder layout JSON to site_settings.
      * Body: { layout: array, version?: string, page?: string }
-     * Minimal (no schema validation — schema validation is sub-phase 5.3).
+     * Sub-phase 5.3: validates the layout against BuilderSchema before persisting.
+     * On invalid → 422 with {ok:false, error, details:[{path, message}]}.
+     * On valid → sanitize, save, record builder.layout_save audit entry.
      */
     public function builder_save(): never
     {
@@ -527,14 +540,37 @@ final class AdminApiController
         if (!is_array($layout)) {
             Http::error('Invalid or missing "layout" array in request body.', 422);
         }
-        $version = is_string($body['version'] ?? null) && $body['version'] !== '' ? $body['version'] : '1.0.0';
+        $version = is_string($body['version'] ?? null) && $body['version'] !== '' ? $body['version'] : BuilderSchema::CURRENT_VERSION;
         $page = is_string($body['page'] ?? null) && $body['page'] !== '' ? $body['page'] : 'home';
-        $payload = ['version' => $version, 'page' => $page, 'widgets' => array_values($layout)];
+
+        // Normalize version/page into the layout before validation/migration.
+        $layout['version'] = $version;
+        $layout['page'] = $page;
+
+        // Migration: upgrade older supported versions to the current schema.
+        $migration = BuilderSchema::migrate($layout);
+        if ($migration['migrated'] === false && $version !== BuilderSchema::CURRENT_VERSION) {
+            // Unsupported / non-migratable version → 422.
+            Http::error('Unsupported builder layout version: ' . self::esc((string) $version) . '. Supported: ' . implode(', ', BuilderSchema::SUPPORTED_VERSIONS) . '.', 422, [
+                ['path' => 'version', 'message' => 'Unsupported builder layout version: ' . self::esc((string) $version) . '. Supported: ' . implode(', ', BuilderSchema::SUPPORTED_VERSIONS) . '.'],
+            ]);
+        }
+        $layout = $migration['layout'];
+
+        // Server-side validation against the schema.
+        $validation = BuilderSchema::validate($layout);
+        if (!$validation['valid']) {
+            Http::error('Invalid builder layout.', 422, array_values($validation['details']));
+        }
+
+        // Safe sanitization: clean HTML/URL props defensively before persistence.
+        $layout = BuilderSchema::sanitize($layout);
+
+        $payload = ['version' => $layout['version'], 'page' => $layout['page'], 'widgets' => array_values($layout['widgets'] ?? [])];
         $json = json_encode($payload, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_INVALID_UTF8_SUBSTITUTE);
         if ($json === false) {
             Http::error('Failed to serialize layout.', 500);
         }
-        $driver = Database::driver();
         $stmt = $pdo->prepare('UPDATE site_settings SET setting_value = :v, updated_at = datetime(\'now\') WHERE setting_key = :k');
         $stmt->execute([':k' => 'builder_layout', ':v' => $json]);
         if ($stmt->rowCount() === 0) {
@@ -545,20 +581,33 @@ final class AdminApiController
             $stmt->execute([':k' => 'builder_layout', ':v' => $json]);
         }
 
-        AuditLogger::record($actor, 'builder.layout_save', 'settings', 'builder_layout', [
-            'version' => $version,
-            'page' => $page,
-            'widgets' => count($layout),
-        ], null, 'page builder layout saved');
+        $auditDetails = [
+            'version' => $payload['version'],
+            'page' => $payload['page'],
+            'widgets' => count($payload['widgets']),
+        ];
+        if ($migration['migrated'] === true && $migration['migrationNotes'] !== []) {
+            $auditDetails['migrated'] = true;
+            $auditDetails['migrationNotes'] = $migration['migrationNotes'];
+        }
+
+        AuditLogger::record($actor, 'builder.layout_save', 'settings', 'builder_layout', $auditDetails, null, 'page builder layout saved');
 
         Http::json([
             'ok' => true,
             'builder' => [
-                'version' => $version,
+                'version' => $payload['version'],
                 'source' => 'settings',
                 'layout' => $payload,
+                'migrated' => $migration['migrated'],
+                'migrationNotes' => $migration['migrationNotes'],
             ],
         ]);
+    }
+
+    private static function esc(string $s): string
+    {
+        return htmlspecialchars($s, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');
     }
 
     /**

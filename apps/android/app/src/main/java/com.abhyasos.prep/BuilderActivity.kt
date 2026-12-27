@@ -193,8 +193,8 @@ class BuilderActivity : AppCompatActivity() {
         findViewById<TextView>(R.id.builderCanvasEmpty).visibility = View.GONE
         for (i in blocks.indices) {
             val b = blocks[i]
-            val card = buildBlockCard(i, b)
-            canvas.addView(card)
+            val view = buildBlockView(i, b)
+            canvas.addView(view)
         }
     }
 
@@ -425,15 +425,15 @@ class BuilderActivity : AppCompatActivity() {
         }
         val kind = b.props["type"] ?: "info"
         val (bg, fg, border) = when (kind) {
-            "warn" -> Pair(Color.parseColor("#fff9c4"), Pair(Color.parseColor("#8d6e00"), Color.parseColor("#ffe082")))
-            "danger" -> Pair(Color.parseColor("#ffcdd2"), Pair(Color.parseColor("#b71c1c"), Color.parseColor("#ef9a9a")))
-            "success" -> Pair(Color.parseColor("#c8e6c9"), Pair(Color.parseColor("#1b5e20"), Color.parseColor("#a5d6a7")))
-            else -> Pair(Color.parseColor("#bbdefb"), Pair(Color.parseColor("#0d47a1"), Color.parseColor("#90caf9")))
+            "warn" -> Triple(Color.parseColor("#fff9c4"), Color.parseColor("#8d6e00"), Color.parseColor("#ffe082"))
+            "danger" -> Triple(Color.parseColor("#ffcdd2"), Color.parseColor("#b71c1c"), Color.parseColor("#ef9a9a"))
+            "success" -> Triple(Color.parseColor("#c8e6c9"), Color.parseColor("#1b5e20"), Color.parseColor("#a5d6a7"))
+            else -> Triple(Color.parseColor("#bbdefb"), Color.parseColor("#0d47a1"), Color.parseColor("#90caf9"))
         }
         wrap.background = GradientDrawable().apply {
             setColor(bg)
             setCornerRadius(8f)
-            setStroke(1, border.second)
+            setStroke(1, border)
         }
         val badge = TextView(this).apply {
             text = kind.substring(0, 1).uppercase() + kind.substring(1)

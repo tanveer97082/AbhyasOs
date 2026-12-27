@@ -348,6 +348,16 @@ for (const mode of ['dashboard', 'revision', 'tests', 'notices', 'notices-sync-f
       if (!lastCall || lastCall[0] !== 'admin' || lastCall[1] !== false) {
         fail(`Expected syncRoleChrome('admin', false), got ${JSON.stringify(lastCall)}`);
       }
+
+      // Audit invariant (3.4): rendered admin output must not leak plaintext
+      // passwords, tokens, or secrets — audit summaries must stay redacted.
+      const renderedHtml = appEl.innerHTML;
+      const secretPatterns = [/password\s*[:=]\s*['"][^'"]{4,}['"]/i, /token\s*[:=]\s*['"][A-Za-z0-9\-_.]{20,}['"]/i, /sk-[A-Za-z0-9]{20,}/];
+      for (const pat of secretPatterns) {
+        if (pat.test(renderedHtml)) {
+          fail('Admin dashboard rendered HTML contains a plaintext secret/token pattern (audit redaction invariant violated)');
+        }
+      }
     }
     if (runtimeErrors.length > 0) {
       fail(`Post-boot callbacks logged runtime errors:\n  ${runtimeErrors.join('\n  ')}`);

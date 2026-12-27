@@ -3,216 +3,185 @@ declare(strict_types=1);
 
 namespace App\Support;
 
-use App\Support\ContentStatus;
+use App\Support\Http;
 use App\Support\NotesRepository;
-use App\Middleware\RoleMiddleware;
-use App\Config\Env;
 
 final class Revisions
 {
-    /** Maximum number of revisions to keep per chapter (capped). */
-    public const MAX_REVISIONS = 5;
-
-    /** @var NotesRepository */
-    private static $notes;
-
     /**
-     * Set the NotesRepository instance (injectable for testing; otherwise uses default).
-     */
-    public static function setNotesRepository(?NotesRepository $repo): void
-    {
-        self::$notes = $repo ?? new NotesRepository();
-    }
-
-    /**
-     * Record a revision by saving the chapter's state before the current change.
-     * The revision is stored inside the chapter JSON under a "revisions" array,
-     * capped at MAX_REVISIONS entries (oldest dropped first).
+     * Record a revision of the chapter state.
      *
-     * @param string $chapterRelativePath  relative path as used by NotesRepository (e.g. "class12/physics/ch1.json")
-     * @param array  $chapterBefore        chapter data BEFORE the save (the current on-disk state)
-     * @param array  $chapterAfter         chapter data AFTER the save (the new state)
-     * @param string $actorId              actor user ID who triggered the save
-     * @param string $changeSummary        optional summary of changes (max 100 chars)
-     * @return array                       the recorded revision entry:
-     *                                     [ 'revisionId'=>..., 'savedAt'=>..., 'by'=>...,
-     *                                       'versionFrom'=>..., 'versionTo'=>...,
-     *                                       'changeSummary'=>..., 'chapterTitle'=>... ]
-     * @throws \RuntimeException if the chapter JSON cannot be read or written
+     * Stores a revision entry at the end of a `revisions` array inside the chapter JSON
+     * (capped at 5 total revisions). Each entry includes a snapshot of the chapter content
+     * at the time of saving, along with version transition metadata.
+     *
+     * @return array{revisionId: string, savedAt: string, by: string, versionFrom: int, versionTo: int, changeSummary: string, chapterId: int, chapterTitle: string, chapter: array}
      */
     public static function recordRevision(string $chapterRelativePath, array $chapterBefore, array $chapterAfter, string $actorId, string $changeSummary = ''): array
     {
-        $notes = self::$notes ?? new NotesRepository();
-        $chapter = $notes->readSafeJson($chapterRelativePath);
-        if ($chapter === null || !is_array($chapter)) {
-            throw new \RuntimeException("Cannot read chapter at {$chapterRelativePath} for revision recording.");
-        }
+        // Get current revisions from the chapter JSON
+        $currentRevisions = self::getRevisions($chapterRelativePath);
 
-        // Compute version numbers
-        $versionBefore = isset($chapter['version']) && is_numeric($chapter['version'])
-            ? (int) $chapter['version']
+        // Compute versionFrom (version before this save) and versionTo (version after this save)
+        $versionFrom = isset($chapterBefore['version']) && is_numeric($chapterBefore['version'])
+            ? (int) $chapterBefore['version']
             : 0;
-        $versionAfter = isset($chapterAfter['version']) && is_numeric($chapterAfter['version'])
+        $versionTo = isset($chapterAfter['version']) && is_numeric($chapterAfter['version'])
             ? (int) $chapterAfter['version']
             : 0;
 
-        // Build the revision record
+        // Generate a unique revision ID
         $revisionId = Http::uuidV4();
-        $savedAt = gmdate('Y-m-d\TH:i:s\Z');
 
-        $revision = [
+        // Build the revision entry with a chapter content snapshot for restore capability
+        $newRevision = [
             'revisionId' => $revisionId,
-            'savedAt' => $savedAt,
+            'savedAt' => gmdate('Y-m-d\TH:i:s\Z'),
             'by' => $actorId,
-            'versionFrom' => $versionBefore,
-            'versionTo' => $versionAfter,
-            'changeSummary' => trim($changeSummary),
-            'chapterTitle' => (string) ($chapter['titleEnglish'] ?? ($chapter['titleHindi'] ?? 'Chapter')),
+            'versionFrom' => $versionFrom,
+            'versionTo' => $versionTo,
+            'changeSummary' => $changeSummary,
+            'chapterId' => isset($chapterAfter['chapterId']) ? (int) $chapterAfter['chapterId'] : 0,
+            'chapterTitle' => isset($chapterAfter['titleEnglish']) ? $chapterAfter['titleEnglish'] : '',
+            // Store a snapshot of the chapter content at this revision for restore capability
+            'chapterContent' => $chapterAfter,
         ];
 
-        // Ensure there's a "revisions" array in the chapter
-        if (!isset($chapter['revisions']) || !is_array($chapter['revisions'])) {
-            $chapter['revisions'] = [];
+        // Add the new revision to the front (most recent first), cap at 5
+        $revisions = array_merge([$newRevision], $currentRevisions);
+        if (count($revisions) > 5) {
+            $revisions = array_slice($revisions, 0, 5);
         }
 
-        // Add the new revision
-        $chapter['revisions'][] = $revision;
+        // Create a copy of the after chapter data with the revisions array added
+        $chapterWithRevisions = array_merge($chapterAfter, ['revisions' => $revisions]);
 
-        // Cap at MAX_REVISIONS: drop oldest (first) if over limit
-        if (count($chapter['revisions']) > self::MAX_REVISIONS) {
-            array_shift($chapter['revisions']); // remove oldest
-        }
+        // Write the chapter JSON back to disk with the revisions array
+        $repo = new NotesRepository();
+        $repo->writeSafeJson($chapterRelativePath, $chapterWithRevisions);
 
-        // Preserve the new chapter content's version/timestamps
-        if (isset($chapterAfter['version'])) {
-            $chapter['version'] = $chapterAfter['version'];
-        }
-        $chapter['updatedAt'] = gmdate('Y-m-d\TH:i:s\Z');
-        $chapter['editedBy'] = (int) ($actorId ?? 0);
-
-        // Write the updated chapter (with revisions array) back to disk
-        if (!self::$notes->writeSafeJson($chapterRelativePath, $chapter)) {
-            throw new \RuntimeException("Failed to write chapter with revisions to {$chapterRelativePath}.");
-        }
-
-        return $revision;
+        // Return the revision record alongside the updated chapter content
+        return [
+            'revisionId' => $revisionId,
+            'savedAt' => $newRevision['savedAt'],
+            'by' => $actorId,
+            'versionFrom' => $versionFrom,
+            'versionTo' => $versionTo,
+            'changeSummary' => $changeSummary,
+            'chapterId' => $newRevision['chapterId'],
+            'chapterTitle' => $newRevision['chapterTitle'],
+            'chapter' => $chapterWithRevisions,
+        ];
     }
 
     /**
-     * Get all revisions for a chapter.
+     * Read the `revisions` array from the chapter JSON.
      *
-     * @param string $chapterRelativePath  relative path as used by NotesRepository
-     * @return array                       array of revision entries (empty if none). Each entry has at least:
-                                       revisionId, savedAt, by, versionFrom, versionTo, changeSummary, chapterTitle
+     * @return array{revisionId: string, savedAt: string, by: string, versionFrom: int, versionTo: int, changeSummary: string, chapterId: int, chapterTitle: string, chapterContent: array}[]
      */
     public static function getRevisions(string $chapterRelativePath): array
     {
-        $notes = self::$notes ?? new NotesRepository();
-        $chapter = $notes->readSafeJson($chapterRelativePath);
-        if ($chapter === null || !is_array($chapter) || !isset($chapter['revisions']) || !is_array($chapter['revisions'])) {
-            return [];
+        $repo = new NotesRepository();
+        $chapter = $repo->readSafeJson($chapterRelativePath);
+        if (is_array($chapter) && isset($chapter['revisions']) && is_array($chapter['revisions'])) {
+            return array_values($chapter['revisions']);
         }
-        // Return a clean copy (remove internal keys if any, keep the essential ones)
-        return array_map(function (array $rev): array {
-            return [
-                'revisionId' => $rev['revisionId'] ?? '',
-                'savedAt' => $rev['savedAt'] ?? '',
-                'by' => $rev['by'] ?? '',
-                'versionFrom' => $rev['versionFrom'] ?? 0,
-                'versionTo' => $rev['versionTo'] ?? 0,
-                'changeSummary' => $rev['changeSummary'] ?? '',
-                'chapterTitle' => $rev['chapterTitle'] ?? 'Chapter',
-            ];
-        }, $chapter['revisions']);
+        return [];
     }
 
     /**
      * Restore a chapter from a previous revision.
-     * Returns the chapter content as it was at that revision.
      *
-     * @param string $chapterRelativePath  relative path as used by NotesRepository
-     * @param string $revisionId           the revisionId to restore from
-     * @return array|null                  the chapter content from that revision, or null if not found
+     * Finds the revision with the given revisionId in the chapter's revisions array,
+     * and returns the chapter content from that revision.
+     *
+     * @return array{revisionId: string, savedAt: string, by: string, versionFrom: int, versionTo: int, changeSummary: string, chapterId: int, chapterTitle: string, chapter: array}|null
      */
     public static function restoreFromRevision(string $chapterRelativePath, string $revisionId): ?array
     {
-        $notes = self::$notes ?? new NotesRepository();
-        $chapter = $notes->readSafeJson($chapterRelativePath);
-        if ($chapter === null || !is_array($chapter) || !isset($chapter['revisions']) || !is_array($chapter['revisions'])) {
-            return null;
-        }
+        $revisions = self::getRevisions($chapterRelativePath);
 
-        // Find the matching revision
-        foreach ($chapter['revisions'] as $rev) {
-            if ($rev['revisionId'] === $revisionId) {
-                // Return a copy of the chapter content as it was at that revision
-                // We'll return the essential fields; the caller can merge as needed
-                $restored = [
-                    'id' => (int) ($rev['chapterTitle'] ?? 1),
-                    'version' => (int) ($rev['versionFrom'] ?? 1),
-                    'updatedAt' => $rev['savedAt'],
-                    'editedBy' => (int) ($rev['by'] ?? 0),
-                    'publishStatus' => 'published', // default restored status
-                    'revisionId' => $rev['revisionId'],
-                ];
-                // Also include any other fields that were in the revision summary if needed
-                return $restored;
+        // Find the revision with the given revisionId
+        foreach ($revisions as $revision) {
+            if ($revision['revisionId'] === $revisionId) {
+                // Return the chapter content snapshot from that revision
+                $chapterContent = $revision['chapterContent'] ?? null;
+                if (is_array($chapterContent)) {
+                    // Return a minimal useful chapter structure with key fields
+                    return [
+                        'revisionId' => $revision['revisionId'],
+                        'savedAt' => $revision['savedAt'],
+                        'by' => $revision['by'],
+                        'versionFrom' => $revision['versionFrom'],
+                        'versionTo' => $revision['versionTo'],
+                        'changeSummary' => $revision['changeSummary'],
+                        'chapterId' => $revision['chapterId'],
+                        'chapterTitle' => $revision['chapterTitle'],
+                        // Return the chapter content as it was at that revision
+                        'chapter' => $chapterContent,
+                    ];
+                }
+                return null;
             }
         }
 
-        return null; // revisionId not found
+        return null;
     }
 
     /**
-     * Check whether saving a chapter would conflict with an existing revision.
-     * If the chapter's current version on disk is newer than the revision being referenced,
-     * then a conflict exists.
+     * Check for conflict when attempting to restore or save a chapter.
      *
-     * @param string $chapterRelativePath  relative path as used by NotesRepository
-     * @param int    $revisionIdProvided   the revisionId the client is referencing (as int or string)
-     * @return array                       [ 'hasConflict'=>bool, 'currentVersion'=>int, 'currentChapter'=>array|null ]
+     * Reads the current chapter version from disk and compares it with the provided
+     * revisionId. If the chapter's current version on disk is newer than the revision's
+     * version, returns conflict information indicating the client must re-fetch and merge.
+     *
+     * @return array{'hasConflict': bool, 'currentVersion': int, 'currentChapter': array}|null
+     *               Returns null if the revisionId is not found or chapter has no version.
      */
-    public static function checkConflict(string $chapterRelativePath, $revisionIdProvided): array
+    public static function checkConflict(string $chapterRelativePath, string $revisionIdProvided): ?array
     {
-        $notes = self::$notes ?? new NotesRepository();
-        $chapter = $notes->readSafeJson($chapterRelativePath);
-        if ($chapter === null || !is_array($chapter)) {
-            return [ 'hasConflict' => true, 'currentVersion' => 0, 'currentChapter' => null ];
+        // Read the current chapter version from disk
+        $repo = new NotesRepository();
+        $chapter = $repo->readSafeJson($chapterRelativePath);
+
+        if ($chapter === null) {
+            return null;
         }
 
         $currentVersion = isset($chapter['version']) && is_numeric($chapter['version'])
             ? (int) $chapter['version']
             : 0;
 
-        // Parse the revisionId provided - it could be a string UUID or numeric
-        $providedId = (string) $revisionIdProvided;
-        // We need to find the version associated with this revisionId in the revisions array
-        $revisionVersion = 0;
-        if (isset($chapter['revisions']) && is_array($chapter['revisions'])) {
-            foreach ($chapter['revisions'] as $rev) {
-                if ($rev['revisionId'] === $providedId) {
-                    $revisionVersion = (int) ($rev['versionTo'] ?? $rev['versionFrom'] ?? 0);
-                    break;
-                }
+        // Get the revisions to find the one with the provided revisionId
+        $revisions = self::getRevisions($chapterRelativePath);
+
+        $targetRevision = null;
+        foreach ($revisions as $revision) {
+            if ($revision['revisionId'] === (string) $revisionIdProvided) {
+                $targetRevision = $revision;
+                break;
             }
         }
 
-        $hasConflict = $currentVersion > $revisionVersion;
+        if ($targetRevision === null) {
+            // Revision not found - cannot compare versions
+            return null;
+        }
 
-        // Return current chapter data (without the full JSON blob to keep response light)
-        $currentChapter = null;
-        if (!$hasConflict) {
-            $currentChapter = [
-                'chapterId' => (int) ($chapter['chapterId'] ?? 0),
-                'version' => $currentVersion,
-                'publishStatus' => $chapter['publishStatus'] ?? 'published',
+        $revisionVersionFrom = isset($targetRevision['versionFrom']) && is_numeric($targetRevision['versionFrom'])
+            ? (int) $targetRevision['versionFrom']
+            : 0;
+
+        // If the chapter's current version on disk is newer than the revision's versionFrom,
+        // the chapter has been modified since that revision was saved -> conflict
+        if ($currentVersion > $revisionVersionFrom) {
+            return [
+                'hasConflict' => true,
+                'currentVersion' => $currentVersion,
+                'currentChapter' => $chapter,
             ];
         }
 
-        return [
-            'hasConflict' => $hasConflict,
-            'currentVersion' => $currentVersion,
-            'currentChapter' => $currentChapter,
-        ];
+        return [ 'hasConflict' => false ];
     }
 }

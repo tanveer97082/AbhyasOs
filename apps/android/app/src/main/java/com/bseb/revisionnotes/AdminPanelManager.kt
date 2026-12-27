@@ -650,6 +650,75 @@ object AdminPanelManager {
         }
     }
 
+    /**
+     * Export a full server backup (database, settings, notes/content, media metadata, layout, theme)
+     * from the PHP admin tools endpoint. Returns the backup JSON text.
+     */
+    suspend fun exportBackup(context: Context): Result<String> = withContext(Dispatchers.IO) {
+        try {
+            val (_, token) = AdminPanelFirestoreHelpers.requireAdminToken(context)
+            val conn = (URL("$PHP_BASE_URL/api/admin/tools/export").openConnection() as HttpURLConnection).apply {
+                requestMethod = "GET"
+                setRequestProperty("Authorization", "Bearer $token")
+                connectTimeout = 30000
+                readTimeout = 60000
+            }
+            try {
+                val code = conn.responseCode
+                if (code !in 200..299) {
+                    val err = readErrorBody(conn).take(500)
+                    throw IllegalStateException("PHP export backup failed ($code): $err")
+                }
+                Result.success(readBody(conn.inputStream))
+            } finally {
+                conn.disconnect()
+            }
+        } catch (ex: Exception) {
+            Log.e(TAG, "exportBackup failed", ex)
+            Result.failure(ex)
+        }
+    }
+
+    /**
+     * Import / restore a server backup. `backupJson` is the full backup JSON text; `sections`
+     * optionally selects which sections to restore (null = all declared sections).
+     */
+    suspend fun importBackup(
+        context: Context,
+        backupJson: String,
+        sections: List<String>? = null
+    ): Result<String> = withContext(Dispatchers.IO) {
+        try {
+            val (_, token) = AdminPanelFirestoreHelpers.requireAdminToken(context)
+            val body = org.json.JSONObject().apply {
+                put("backup", org.json.JSONObject(backupJson))
+                if (sections != null) put("sections", org.json.JSONArray(sections))
+            }
+            val conn = (URL("$PHP_BASE_URL/api/admin/tools/import").openConnection() as HttpURLConnection).apply {
+                requestMethod = "POST"
+                setRequestProperty("Authorization", "Bearer $token")
+                setRequestProperty("Content-Type", "application/json; charset=UTF-8")
+                connectTimeout = 30000
+                readTimeout = 120000
+                doOutput = true
+            }
+            try {
+                OutputStreamWriter(conn.outputStream, Charsets.UTF_8).use { it.write(body.toString()) }
+                val code = conn.responseCode
+                val text = readBody(if (code in 200..299) conn.inputStream else conn.errorStream)
+                if (code !in 200..299) {
+                    throw IllegalStateException("PHP import backup failed ($code): ${text.take(500)}")
+                }
+                Result.success(text)
+            } finally {
+                conn.disconnect()
+            }
+        } catch (ex: Exception) {
+            Log.e(TAG, "importBackup failed", ex)
+            Result.failure(ex)
+        }
+    }
+
     private fun readBody(stream: InputStream?): String {
         if (stream == null) return ""
         return BufferedReader(InputStreamReader(stream, Charsets.UTF_8)).use { it.readText() }
@@ -907,4 +976,61 @@ object AdminPanelManager {
 
     suspend fun rejectDeletionRequest(context: Context, targetUid: String): Result<Unit> =
         AdminPanelFirestoreHelpers.rejectDeletionRequest(context, targetUid)
+
+    // ---- Page Builder (PHP /api/v1/builder) ----
+    // Mirrors the web admin builder contract: GET/POST /api/v1/builder on the PHP host.
+    suspend fun fetchBuilderLayout(context: Context): Result<String> = withContext(Dispatchers.IO) {
+        try {
+            val (adminUid, token) = AdminPanelFirestoreHelpers.requireAdminToken(context)
+            val conn = (URL("${PHP_BASE_URL}/api/v1/builder").openConnection() as HttpURLConnection).apply {
+                requestMethod = "GET"
+                setRequestProperty("Authorization", "Bearer $token")
+                connectTimeout = 15000
+                readTimeout = 15000
+            }
+            try {
+                val code = conn.responseCode
+                if (code !in 200..299) {
+                    val err = readErrorBody(conn).take(500)
+                    throw IllegalStateException("PHP builder fetch failed ($code): $err")
+                }
+                Result.success(readBody(conn.inputStream))
+            } finally {
+                conn.disconnect()
+            }
+        } catch (ex: Exception) {
+            Log.e(TAG, "fetchBuilderLayout failed", ex)
+            Result.failure(ex)
+        }
+    }
+
+    suspend fun saveBuilderLayout(context: Context, payloadJson: String): Result<String> = withContext(Dispatchers.IO) {
+        try {
+            val (adminUid, token) = AdminPanelFirestoreHelpers.requireAdminToken(context)
+            // Reject non-object payloads before sending.
+            JSONObject(payloadJson)
+            val conn = (URL("${PHP_BASE_URL}/api/v1/builder").openConnection() as HttpURLConnection).apply {
+                requestMethod = "POST"
+                setRequestProperty("Authorization", "Bearer $token")
+                setRequestProperty("Content-Type", "application/json; charset=UTF-8")
+                connectTimeout = 15000
+                readTimeout = 20000
+                doOutput = true
+            }
+            try {
+                OutputStreamWriter(conn.outputStream, Charsets.UTF_8).use { it.write(payloadJson) }
+                val code = conn.responseCode
+                if (code !in 200..299) {
+                    val err = readErrorBody(conn).take(500)
+                    throw IllegalStateException("PHP builder save failed ($code): $err")
+                }
+                Result.success(readBody(conn.inputStream))
+            } finally {
+                conn.disconnect()
+            }
+        } catch (ex: Exception) {
+            Log.e(TAG, "saveBuilderLayout failed", ex)
+            Result.failure(ex)
+        }
+    }
 }

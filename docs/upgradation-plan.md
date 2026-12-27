@@ -28,7 +28,7 @@
   - [x] **3.1 Capability audit:** Existing role/capability implementation ko route, API, and UI level par verify karein; gaps ke liye shared `can(...)` rules enforce karein.
   - [x] **3.2 Request protection:** PHP forms/API ke liye CSRF; Android/API requests ke liye verified ID tokens; all mutations ke liye server-side authorization and input validation enforce karein.
   - [x] **3.3 Upload and output safety:** File MIME/size checks, safe filenames, URL validation, output escaping, HTML sanitization, and abuse limits standardize karein.
-  - [ ] **3.4 Audit trail:** Role changes, content edits, publishes, media deletes, settings, moderation, and restore actions ke actor/action/target/time/request ID and safe before/after summary log karein.
+  - [x] **3.4 Audit trail:** Role changes, content edits, publishes, media deletes, settings, moderation, and restore actions ke actor/action/target/time/request ID and safe before/after summary log karein.
   - [ ] **3.5 Admin isolation:** Non-admin users ko admin routes/actions se server-side deny karein; client-side hidden buttons ko security control na maanein.
 
 - [ ] **Phase 4 — API, Search & Performance**

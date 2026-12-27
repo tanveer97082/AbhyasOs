@@ -193,7 +193,7 @@ final class AdminController
 
         $upd = $pdo->prepare('UPDATE users SET role = :role WHERE id = :id');
         $upd->execute([':role' => $newRole, ':id' => $userId]);
-        AuditLogger::record($actor, 'user.role_change', 'user', (string) $userId, ['email' => $target['email'], 'from' => $oldRole, 'to' => $newRole]);
+        AuditLogger::record($actor, 'user.role_change', 'user', (string) $userId, ['from' => $oldRole, 'to' => $newRole], $oldRole, $newRole);
 
         Http::json(['ok' => true, 'userId' => $userId, 'role' => $newRole]);
     }
@@ -222,7 +222,7 @@ final class AdminController
             $stmt->execute([':id' => $userId]);
         }
 
-        AuditLogger::record($actor, $banned ? 'user.ban' : 'user.unban', 'user', (string) $userId, ['reason' => $reason]);
+        AuditLogger::record($actor, $banned ? 'user.ban' : 'user.unban', 'user', (string) $userId, ['reason' => $reason], $banned ? 'unbanned' : 'banned', $banned ? 'banned' : 'unbanned');
         Http::json(['ok' => true, 'userId' => $userId, 'banned' => $banned]);
     }
 
@@ -890,7 +890,7 @@ final class AdminController
             ? 'UPDATE content_reports SET status = :st, reviewed_by = :uid, resolution_note = :note, resolved_at = NOW() WHERE id = :id'
             : "UPDATE content_reports SET status = :st, reviewed_by = :uid, resolution_note = :note, resolved_at = datetime('now') WHERE id = :id";
         Database::pdo()->prepare($sql)->execute([':st' => $st, ':uid' => (int) $actor['id'], ':note' => $note, ':id' => $id]);
-        AuditLogger::record($actor, 'report.resolve', 'report', (string) $id, ['status' => $st]);
+        AuditLogger::record($actor, 'report.resolve', 'report', (string) $id, ['status' => $st], null, $st);
         Http::json(['ok' => true, 'reportId' => $id, 'status' => $st]);
     }
 

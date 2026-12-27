@@ -101,7 +101,7 @@ final class RolesAndSettingsController
             ':c' => $capsJson,
         ]);
 
-        AuditLogger::record($actor, 'role.save', 'role', $roleKey, ['capabilities' => $caps, 'cloneFrom' => $cloneFrom]);
+        AuditLogger::record($actor, 'role.save', 'role', $roleKey, ['capabilities' => $caps, 'cloneFrom' => $cloneFrom], null, json_encode($caps));
         Http::json(['ok' => true, 'roleKey' => $roleKey, 'capabilities' => $caps]);
     }
 
@@ -190,7 +190,7 @@ final class RolesAndSettingsController
             $saved[$k] = $val;
         }
 
-        AuditLogger::record($actor, 'settings.update', 'settings', 'site', $saved);
+        AuditLogger::record($actor, 'settings.update', 'settings', 'site', $saved, null, json_encode($saved));
         Http::json(['ok' => true, 'saved' => $saved]);
     }
 

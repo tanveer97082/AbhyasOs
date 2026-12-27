@@ -39,7 +39,7 @@ for (const file of jsFiles) {
   const out = join(jsDistDir, file);
   const targetFlag = file === 'legacy-banner.js'
     ? '--target=es5'
-    : '--target=es2018,chrome67,ios12,firefox68';
+    : '--target=es2018';
   execFileSync(esbuildBin, [src, targetFlag, '--minify', `--outfile=${out}`], { stdio: 'inherit' });
   const inSz = statSync(src).size;
   const outSz = statSync(out).size;

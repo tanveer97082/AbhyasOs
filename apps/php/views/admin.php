@@ -805,7 +805,7 @@ $classOptions = [
             <div class="wp-card-head">
               <div>
                 <h2 data-i18n="tools_backup_title">Database Backup &amp; Export</h2>
-                <p class="wp-muted" data-i18n="tools_backup_desc">Exports users (without password hashes), roles, settings, teams, reports, and recent audit logs.</p>
+                <p class="wp-muted" data-i18n="tools_backup_desc">Full backup of database (users without password hashes, roles, settings, teams, reports, audit logs), notes/content files, media metadata, page builder layout, and theme config.</p>
               </div>
             </div>
             <div class="wp-row-start">
@@ -816,7 +816,7 @@ $classOptions = [
             <div class="wp-divider"></div>
             <div class="wp-stack">
               <h3 data-i18n="tools_restore_title">Restore / Import JSON</h3>
-              <p class="wp-muted" data-i18n="tools_restore_desc">Restores settings, custom roles, teams, and report statuses from a valid backup JSON.</p>
+              <p class="wp-muted" data-i18n="tools_restore_desc">Restore settings, custom roles, teams, report statuses, layout, theme, notes/content, and media metadata from a verified backup JSON. Select which sections to restore.</p>
               <div class="wp-row-start">
                 <input type="file" id="wpImportBackupFile" accept=".json,application/json" />
                 <button type="button" id="wpImportBackupBtn" class="wp-btn wp-btn-danger" data-i18n="tools_restore_btn">

@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Page Builder screen (sub-phase 5.1 — builder foundation). -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/surface_light_alt"
+    android:orientation="vertical">
+
+    <!-- Top app bar -->
+    <LinearLayout
+        android:id="@+id/builderAppBar"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:background="@color/brand_topbar"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="12dp"
+        android:paddingEnd="8dp">
+
+        <TextView
+            android:id="@+id/builderTitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/builder_title"
+            android:textColor="@color/pure_white"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/builderBtnUndo"
+                style="?attr/borderlessButtonStyle"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:minWidth="48dp"
+                android:text="@string/builder_undo"
+                android:textColor="@color/pure_white" />
+
+            <Button
+                android:id="@+id/builderBtnRedo"
+                style="?attr/borderlessButtonStyle"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:minWidth="48dp"
+                android:text="@string/builder_redo"
+                android:textColor="@color/pure_white" />
+
+            <Button
+                android:id="@+id/builderBtnPreview"
+                style="?attr/borderlessButtonStyle"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:minWidth="48dp"
+                android:text="@string/builder_preview_desktop"
+                android:textColor="@color/pure_white" />
+
+            <Button
+                android:id="@+id/builderBtnSave"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:minWidth="48dp"
+                android:backgroundTint="@color/accent_emerald"
+                android:text="@string/builder_save"
+                android:textColor="@color/pure_white" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Body: palette | canvas | outline -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <!-- Widget palette -->
+            <LinearLayout
+                android:id="@+id/builderPalette"
+                android:layout_width="240dp"
+                android:layout_height="match_parent"
+                android:background="@color/surface_light"
+                android:orientation="vertical"
+                android:padding="8dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/builder_widgets"
+                    android:textColor="@color/text_secondary_light"
+                    android:textSize="14sp"
+                    android:textStyle="bold" />
+
+                <LinearLayout
+                    android:id="@+id/builderPaletteChips"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:paddingTop="6dp" />
+            </LinearLayout>
+
+            <View
+                android:layout_width="1dp"
+                android:layout_height="match_parent"
+                android:background="@color/border_light" />
+
+            <!-- Canvas -->
+            <LinearLayout
+                android:id="@+id/builderCanvasWrap"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="@color/surface_light"
+                android:gravity="top|center_horizontal"
+                android:orientation="vertical"
+                android:padding="12dp">
+
+                <TextView
+                    android:id="@+id/builderCanvasEmpty"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:layout_marginTop="16dp"
+                    android:text="@string/builder_canvas_empty"
+                    android:textColor="@color/text_secondary_light"
+                    android:textSize="14sp" />
+
+                <LinearLayout
+                    android:id="@+id/builderCanvas"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:paddingTop="8dp" />
+            </LinearLayout>
+
+            <View
+                android:layout_width="1dp"
+                android:layout_height="match_parent"
+                android:background="@color/border_light" />
+
+            <!-- Outline / layers -->
+            <LinearLayout
+                android:id="@+id/builderOutline"
+                android:layout_width="260dp"
+                android:layout_height="match_parent"
+                android:background="@color/surface_light"
+                android:orientation="vertical"
+                android:padding="8dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/builder_outline"
+                    android:textColor="@color/text_secondary_light"
+                    android:textSize="14sp"
+                    android:textStyle="bold" />
+
+                <LinearLayout
+                    android:id="@+id/builderOutlineList"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:paddingTop="6dp" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>

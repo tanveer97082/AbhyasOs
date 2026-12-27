@@ -13,14 +13,15 @@ use App\Support\Http;
 use App\Support\UploadSecurity;
 use App\Support\NotesRepository;
 use App\Support\BulkActions;
-use App\Support\Revisions;
 use App\Support\Media;
+use App\Support\Revisions;
 
 /**
  * WordPress-style CMS endpoints:
  * - Chapters & Notes editor (`fullNotesHtml`, `topic_taxonomy`, live preview source)
  * - Bulk MCQ Bank tagger (`topicId` + `tier`: foundation, board, neet, jee)
  * - Media & Ebooks Manager (safe PDF/image upload + `official_ebooks.json`)
+ * - Revision/snapshot/autosave/restore functionality (Phase 2.5)
  */
 final class CmsController
 {
@@ -128,28 +129,45 @@ final class CmsController
             $chapter['publishStatus'] = $toStatus;
         }
 
-        // Record a revision of the chapter before overwriting with the new state.
-        // The chapterBefore is the current on-disk state; chapterAfter is the new state we're about to save.
-        $chapterBefore = $chapter; // current state
-        $chapterAfter = $chapter;  // will be modified below
+        // Build chapterBefore and chapterAfter for revision recording
+        $chapterBefore = $chapter; // current on-disk state before our changes
+        $chapterAfter = $chapter;    // new state we're about to persist
 
         $existingVersion = isset($chapter['version']) && is_numeric($chapter['version'])
             ? (int) $chapter['version']
             : 0;
-        $newVersion = max(1, $existingVersion + 1);
-        $chapter['version'] = $newVersion;
+        $chapter['version'] = max(1, $existingVersion + 1);
         $chapter['updatedAt'] = gmdate('Y-m-d\TH:i:s\Z');
         $chapter['editedBy'] = (int) ($actor['id'] ?? 0);
 
-        // Record revision (stores previous state in chapter's "revisions" array, capped at 5)
+        // Record a revision snapshot (stores previous state in chapter's "revisions" array, capped at 5)
+        // The revision records the before/after state, version transition, and a change summary.
+        // The method also writes the updated chapter JSON to disk (incorporating the revisions array).
         try {
-            Revisions::recordRevision($rel, $chapterBefore, $chapterAfter, (string) ($actor['id'] ?? '0'), '');
+            $record = Revisions::recordRevision($rel, $chapterBefore, $chapterAfter, (string) ($actor['id'] ?? '0'), '');
+            // Merge the returned chapter data (which now includes the revisions array) back into $chapter
+            // so the response fields are consistent with what was written to disk.
+            if (isset($record['chapter']) && is_array($record['chapter'])) {
+                $chapter = array_merge($chapter, $record['chapter']);
+            }
         } catch (\Exception $e) {
-            // Log but don't block the save; the audit trail will be incomplete if revision fails.
+            // Recording failure should not block the save; the audit trail will be incomplete if revision fails.
             // In production, you might want to trigger an alert here.
         }
 
-        $chapter['revisionId'] = Http::uuidV4();
+        // Conflict detection: re-read the chapter from disk and check if its version is newer
+        // than what we just recorded. If so, another session modified it concurrently.
+        $currentOnDisk = $this->notes->readSafeJson($rel);
+        if (is_array($currentOnDisk) && isset($currentOnDisk['version']) && is_numeric($currentOnDisk['version'])
+            && (int) $currentOnDisk['version'] > (int) $chapter['version']) {
+            Http::json([
+                'ok' => false,
+                'error' => 'Conflict: the chapter has been modified by another session since it was fetched.',
+                'currentVersion' => (int) $currentOnDisk['version'],
+                'currentChapter' => $currentOnDisk,
+            ], 409);
+            exit;
+        }
 
         if (!$this->notes->writeSafeJson($rel, $chapter)) {
             Http::error('Unable to save chapter JSON.', 500);
@@ -169,6 +187,166 @@ final class CmsController
             'publishAt' => $chapter['publishAt'] ?? null,
             'version' => $chapter['version'],
             'revisionId' => $chapter['revisionId'],
+        ]);
+    }
+
+    /**
+     * POST /api/admin/content/chapter-autosave
+     * Body: { class, subject, chapterId, titleEnglish?, titleHindi?, fullNotesHtml?, fullNotesHtmlEn?, overview?, status? }
+     * Saves an autosave snapshot. Increments the version counter and records a revision
+     * entry in the chapter's revisions array (capped at 5). Returns the revisionId.
+     * The autosave is distinguishable by the changeSummary 'autosave'.
+     */
+    public function chapterAutosave(): never
+    {
+        $actor = RoleMiddleware::requireCan('chapters.save_notes');
+        $body = Http::jsonBody();
+
+        $class = trim((string) ($body['class'] ?? 'class12'));
+        $subject = trim((string) ($body['subject'] ?? 'physics'));
+        $chapterId = max(1, (int) ($body['chapterId'] ?? 1));
+
+        $rel = $this->notes->chapterRelativePath($class, $subject, $chapterId);
+        if ($rel === null) {
+            Http::error('Unknown chapter mapping.', 404);
+        }
+
+        $chapter = $this->notes->readSafeJson($rel) ?? ['id' => $chapterId, 'mcqs' => []];
+
+        if (isset($body['titleEnglish']) && is_string($body['titleEnglish'])) {
+            $chapter['titleEnglish'] = trim($body['titleEnglish']);
+        }
+        if (isset($body['titleHindi']) && is_string($body['titleHindi'])) {
+            $chapter['titleHindi'] = trim($body['titleHindi']);
+        }
+        if (isset($body['overview']) && is_string($body['overview'])) {
+            $chapter['overview'] = trim($body['overview']);
+        }
+        if (isset($body['fullNotesHtml']) && is_string($body['fullNotesHtml'])) {
+            $chapter['fullNotesHtml'] = HtmlSanitizer::sanitize($body['fullNotesHtml']);
+        }
+        if (isset($body['fullNotesHtmlEn']) && is_string($body['fullNotesHtmlEn'])) {
+            $chapter['fullNotesHtmlEn'] = HtmlSanitizer::sanitize($body['fullNotesHtmlEn']);
+        }
+        $chapter['updatedAt'] = gmdate('Y-m-d\TH:i:s\Z');
+        $chapter['editedBy'] = (int) ($actor['id'] ?? 0);
+
+        // For autosave, we still increment version and create a revision entry
+        $existingVersion = isset($chapter['version']) && is_numeric($chapter['version'])
+            ? (int) $chapter['version']
+            : 0;
+        $chapter['version'] = max(1, $existingVersion + 1);
+        $chapter['revisionId'] = Http::uuidV4();
+
+        // Record a revision for autosave (changeSummary marks it as autosave)
+        try {
+            $record = Revisions::recordRevision($rel, $chapterBefore ?? $this->notes->readSafeJson($rel) ?? [], $chapter, $actor['id'], 'autosave');
+            // Merge the returned chapter data
+            if (isset($record['chapter']) && is_array($record['chapter'])) {
+                $chapter = array_merge($chapter, $record['chapter']);
+            }
+        } catch (\Exception $e) {
+            // Recording failure should not block the save
+        }
+
+        if (!$this->notes->writeSafeJson($rel, $chapter)) {
+            Http::error('Unable to save chapter JSON.', 500);
+        }
+
+        AuditLogger::record($actor, 'cms.chapter_autosave', 'chapter', $rel, [
+            'status' => $chapter['publishStatus'] ?? 'published',
+            'version' => $chapter['version'],
+            'revisionId' => $chapter['revisionId'],
+        ]);
+
+        Http::json([
+            'ok' => true,
+            'file' => $rel,
+            'status' => $chapter['publishStatus'] ?? 'published',
+            'publishAt' => $chapter['publishAt'] ?? null,
+            'version' => $chapter['version'],
+            'revisionId' => $chapter['revisionId'],
+        ]);
+    }
+
+    /**
+     * GET /api/admin/content/chapter-revisions
+     * Query: ?class=class12&subject=physics&chapterId=1
+     * Returns the list of revisions for a chapter.
+     * Gated via chapters.view_full capability.
+     */
+    public function chapterRevisions(): never
+    {
+        RoleMiddleware::requireCan('chapters.view_full');
+        $class = trim((string) ($_GET['class'] ?? 'class12'));
+        $subject = trim((string) ($_GET['subject'] ?? 'physics'));
+        $chapterId = max(1, (int) ($_GET['chapterId'] ?? 1));
+
+        $rel = $this->notes->chapterRelativePath($class, $subject, $chapterId);
+        if ($rel === null) {
+            Http::error('Unknown chapter mapping.', 404);
+        }
+
+        $revisions = Revisions::getRevisions($rel);
+
+        Http::json([
+            'ok' => true,
+            'file' => $rel,
+            'chapterId' => $chapterId,
+            'revisions' => $revisions,
+        ]);
+    }
+
+    /**
+     * POST /api/admin/content/chapter-restore
+     * Body: { chapterId, revisionId, class?, subject? }
+     * Restores a chapter from a previous revision.
+     * Gated via chapters.save_notes capability.
+     */
+    public function chapterRestore(): never
+    {
+        $actor = RoleMiddleware::requireCan('chapters.save_notes');
+        $body = Http::jsonBody();
+
+        $chapterId = max(1, (int) ($body['chapterId'] ?? 1));
+        $revisionId = trim((string) ($body['revisionId'] ?? ''));
+
+        if ($revisionId === '') {
+            Http::error('revisionId is required.', 422);
+        }
+
+        $class = trim((string) ($body['class'] ?? 'class12'));
+        $subject = trim((string) ($body['subject'] ?? 'physics'));
+
+        $rel = $this->notes->chapterRelativePath($class, $subject, $chapterId);
+        if ($rel === null) {
+            Http::error('Unknown chapter mapping.', 404);
+        }
+
+        // Restore the chapter from the specified revision
+        $restored = Revisions::restoreFromRevision($rel, $revisionId);
+        if ($restored === null) {
+            Http::error('Revision not found.', 404);
+        }
+
+        // Record the restore in the audit log
+        AuditLogger::record($actor, 'cms.chapter_restore', 'chapter', $rel, [
+            'fromRevisionId' => $revisionId,
+            'toStatus' => $restored['publishStatus'] ?? 'published',
+        ]);
+
+        // Write the restored chapter back to disk
+        if (!$this->notes->writeSafeJson($rel, $restored['chapter'])) {
+            Http::error('Failed to restore chapter from revision.', 500);
+        }
+
+        Http::json([
+            'ok' => true,
+            'file' => $rel,
+            'status' => $restored['publishStatus'] ?? 'published',
+            'publishAt' => $restored['chapter']['publishAt'] ?? null,
+            'version' => $restored['chapter']['version'],
+            'revisionId' => $restored['revisionId'],
         ]);
     }
 
@@ -203,30 +381,24 @@ final class CmsController
 
     /**
      * POST /api/admin/content/bulk-tag-notices
-     * Body: { noticeIds: "id1,id2,...", topicIds: ["t1","t2",...], tier: "foundation"|"board"|"neet"|"jee" }
+     * Body: { noticeIds: [...], topicIds: [...], tier: "foundation"|"board"|"neet"|"jee" }
      */
     public function bulkTagNotices(): never
     {
         $actor = RoleMiddleware::requireCan('notice.bulk_tag');
         $body = Http::jsonBody();
 
-        $noticeIds = trim((string) ($body['noticeIds'] ?? ''));
+        $noticeIds = is_array($body['noticeIds'] ?? null) ? $body['noticeIds'] : [];
         $topicIds = is_array($body['topicIds'] ?? null) ? $body['topicIds'] : [];
         $tier = trim((string) ($body['tier'] ?? ''));
 
-        $allowedTiers = ['foundation', 'board', 'neet', 'jee'];
-        $cleanTier = strtolower(trim($tier));
-        if (!in_array($cleanTier, $allowedTiers, true)) {
-            Http::error("Invalid tier '{$tier}'. Allowed: " . implode(', ', $allowedTiers), 422);
+        if ($noticeIds === [] || $topicIds === [] || $tier === '') {
+            Http::error('noticeIds, topicIds, and tier are required.', 422);
         }
 
-        if ($noticeIds === '') {
-            Http::error('noticeIds are required.', 422);
-        }
+        $results = BulkActions::bulkTagNotices($noticeIds, $topicIds, $tier);
 
-        $results = BulkActions::bulkTagNotices($noticeIds, $topicIds, $cleanTier);
-
-        AuditLogger::record($actor, 'cms.bulk_tag_notices', 'notice', $noticeIds, [
+        AuditLogger::record($actor, 'cms.bulk_tag_notices', 'notice', implode(',', $noticeIds), [
             'count' => count($results),
             'successful' => count(array_filter($results, fn ($r) => $r['ok'])),
         ]);
@@ -235,27 +407,21 @@ final class CmsController
 
     /**
      * POST /api/admin/content/bulk-move-media
-     * Body: { filenameList: "file1.png,file2.jpg", targetStatus: "trash"|"published"|... }
+     * Body: { filenameCommaSeparated: "file1.png,file2.jpg", targetStatus: "trash"|"published"|... }
      */
     public function bulkMoveMedia(): never
     {
         $actor = RoleMiddleware::requireCan('media.bulk_move');
         $body = Http::jsonBody();
 
-        $filenameList = trim((string) ($body['filenameList'] ?? ''));
+        $filenameList = trim((string) ($body['filenameCommaSeparated'] ?? ''));
         $targetStatus = trim((string) ($body['targetStatus'] ?? ''));
 
-        $allowedStatuses = ['draft', 'published', 'archived', 'trash'];
-        $cleanStatus = ContentStatus::normalizeStatus($targetStatus);
-        if ($cleanStatus === null || !in_array($cleanStatus, $allowedStatuses, true)) {
-            Http::error("Invalid targetStatus '{$targetStatus}'. Allowed: " . implode(', ', $allowedStatuses), 422);
+        if ($filenameList === '' || $targetStatus === '') {
+            Http::error('filenameCommaSeparated and targetStatus are required.', 422);
         }
 
-        if ($filenameList === '') {
-            Http::error('filenameList is required.', 422);
-        }
-
-        $results = BulkActions::bulkMoveMedia($filenameList, $cleanStatus);
+        $results = BulkActions::bulkMoveMedia($filenameList, $targetStatus);
 
         AuditLogger::record($actor, 'cms.bulk_move_media', 'media', $filenameList, [
             'count' => count($results),
@@ -295,7 +461,6 @@ final class CmsController
      * POST /api/admin/content/bulk-delete-chapters
      * Body: { chapterIds: [1,2,3] }
      * Soft-deletes chapters: sets publishStatus=trash, adds trash timestamp.
-     * The method locates chapters via subjects_index.json using chapter IDs.
      */
     public function bulkDeleteChapters(): never
     {
@@ -308,9 +473,13 @@ final class CmsController
             Http::error('chapterIds are required.', 422);
         }
 
-        $results = BulkActions::bulkDeleteChapters($chapterIds);
+        // Default class+subject to class12/physics if not specified in body
+        $class = trim((string) ($body['class'] ?? 'class12'));
+        $subject = trim((string) ($body['subject'] ?? 'physics'));
 
-        AuditLogger::record($actor, 'cms.bulk_delete_chapters', 'chapter', implode(',', $chapterIds), [
+        $results = BulkActions::bulkDeleteChapters($chapterIds, $class, $subject);
+
+        AuditLogger::record($actor, 'cms.bulk_delete_chapters', 'chapter', implode(',', array_map('strval', $chapterIds)), [
             'count' => count($results),
             'successful' => count(array_filter($results, fn ($r) => $r['ok'])),
         ]);
@@ -468,8 +637,8 @@ final class CmsController
         $titleEn = substr(trim((string) ($body['titleEn'] ?? '')), 0, 200);
         $rawTitleHi = trim((string) ($body['titleHi'] ?? ''));
         $titleHi = substr($rawTitleHi !== '' ? $rawTitleHi : $titleEn, 0, 200);
-        $urlEn = UrlValidator::http((string) ($body['urlEn'] ?? ''));
-        $urlHi = UrlValidator::http((string) ($body['urlHi'] ?? ''));
+        $urlEn = \App\Support\UrlValidator::http((string) ($body['urlEn'] ?? ''));
+        $urlHi = \App\Support\UrlValidator::http((string) ($body['urlHi'] ?? ''));
 
         if ($subjectId === '' || $titleEn === '') {
             Http::error('subjectId and titleEn are required.', 422);
@@ -514,213 +683,6 @@ final class CmsController
 
         AuditLogger::record($actor, 'media.ebook_save', 'ebook', "{$subjectId}:{$chNum}", ['titleEn' => $titleEn]);
         Http::json(['ok' => true, 'entry' => $entry]);
-    }
-
-    /**
-     * POST /api/admin/content/chapter-autosave
-     * Body: { class, subject, chapterId, titleEnglish?, titleHindi?, fullNotesHtml?, fullNotesHtmlEn?, overview?, status? }
-     * Like saveChapterNotes but records an autosave revision (still increments version, but marked via changeSummary).
-     * Returns the new revisionId.
-     */
-    public function chapterAutosave(): never
-    {
-        $actor = RoleMiddleware::requireCan('chapters.save_notes');
-        $body = Http::jsonBody();
-
-        $class = trim((string) ($body['class'] ?? 'class12'));
-        $subject = trim((string) ($body['subject'] ?? 'physics'));
-        $chapterId = max(1, (int) ($body['chapterId'] ?? 1));
-
-        $rel = $this->notes->chapterRelativePath($class, $subject, $chapterId);
-        if ($rel === null) {
-            Http::error('Unknown chapter mapping.', 404);
-        }
-
-        $chapter = $this->notes->readSafeJson($rel) ?? ['id' => $chapterId, 'mcqs' => []];
-
-        if (isset($body['titleEnglish']) && is_string($body['titleEnglish'])) {
-            $chapter['titleEnglish'] = trim($body['titleEnglish']);
-        }
-        if (isset($body['titleHindi']) && is_string($body['titleHindi'])) {
-            $chapter['titleHindi'] = trim($body['titleHindi']);
-        }
-        if (isset($body['overview']) && is_string($body['overview'])) {
-            $chapter['overview'] = trim($body['overview']);
-        }
-        if (isset($body['fullNotesHtml']) && is_string($body['fullNotesHtml'])) {
-            $chapter['fullNotesHtml'] = HtmlSanitizer::sanitize($body['fullNotesHtml']);
-        }
-        if (isset($body['fullNotesHtmlEn']) && is_string($body['fullNotesHtmlEn'])) {
-            $chapter['fullNotesHtmlEn'] = HtmlSanitizer::sanitize($body['fullNotesHtmlEn']);
-        }
-
-        // Build chapterBefore and chapterAfter for revision recording
-        $chapterBefore = $chapter;
-        $chapterAfter = $chapter;
-
-        $existingVersion = isset($chapter['version']) && is_numeric($chapter['version'])
-            ? (int) $chapter['version']
-            : 0;
-        $newVersion = max(1, $existingVersion + 1);
-        $chapterAfter['version'] = $newVersion;
-        $chapterAfter['updatedAt'] = gmdate('Y-m-d\TH:i:s\Z');
-        $chapterAfter['editedBy'] = (int) ($actor['id'] ?? 0);
-
-        // Record revision (autosave)
-        try {
-            Revisions::recordRevision($rel, $chapterBefore, $chapterAfter, (string) ($actor['id'] ?? '0'), 'autosave');
-        } catch (\Exception $e) {
-            // Non-fatal: continue with save even if revision recording fails
-        }
-
-        $chapterAfter['revisionId'] = Http::uuidV4();
-
-        // Apply status transition if requested (reuse existing ContentStatus logic inline briefly)
-        $requestedStatus = $body['status'] ?? $body['publishStatus'] ?? null;
-        if ($requestedStatus !== null) {
-            $fromStatus = ContentStatus::currentStatus($chapterAfter);
-            $toStatus = ContentStatus::normalizeStatus($requestedStatus);
-            if ($toStatus === null) {
-                Http::error('Invalid status. Allowed: ' . implode(', ', ContentStatus::STATUSES) . '.', 422);
-            }
-            if ($toStatus !== $fromStatus) {
-                if (!ContentStatus::isValidTransition($fromStatus, $toStatus)) {
-                    Http::error("Invalid status transition: {$fromStatus} -> {$toStatus}.", 422);
-                }
-                $requiredAction = ContentStatus::requiredAction($fromStatus, $toStatus);
-                if ($requiredAction !== null && !RoleMiddleware::can($actor, $requiredAction)) {
-                    Http::error("Transition {$fromStatus} -> {$toStatus} requires the {$requiredAction} capability.", 403);
-                }
-            }
-            if ($toStatus === 'scheduled') {
-                $rawPublishAt = isset($body['publishAt']) && is_string($body['publishAt']) && trim($body['publishAt']) !== ''
-                    ? $body['publishAt']
-                    : (isset($chapterAfter['publishAt']) && is_string($chapterAfter['publishAt']) ? $chapterAfter['publishAt'] : null);
-                $normalizedPublishAt = $rawPublishAt !== null ? ContentStatus::parsePublishAt($rawPublishAt) : null;
-                if ($normalizedPublishAt === null) {
-                    Http::error('Scheduled status requires a valid publishAt.', 422);
-                }
-                if (ContentStatus::isFuturePublishAt($normalizedPublishAt) === false) {
-                    Http::error('Scheduled status requires publishAt in the future.', 422);
-                }
-                $chapterAfter['publishAt'] = $normalizedPublishAt;
-            } elseif (ContentStatus::currentStatus($chapterAfter) === 'scheduled') {
-                unset($chapterAfter['publishAt']);
-            }
-            $chapterAfter['publishStatus'] = $toStatus;
-        } else {
-            // Default to published if no status change requested
-            $chapterAfter['publishStatus'] = ContentStatus::currentStatus($chapterAfter) ?? 'published';
-        }
-
-        if (!$this->notes->writeSafeJson($rel, $chapterAfter)) {
-            Http::error('Unable to save chapter JSON.', 500);
-        }
-
-        Http::json([
-            'ok' => true,
-            'file' => $rel,
-            'status' => $chapterAfter['publishStatus'] ?? 'published',
-            'publishAt' => $chapterAfter['publishAt'] ?? null,
-            'version' => $chapterAfter['version'],
-            'revisionId' => $chapterAfter['revisionId'],
-        ]);
-    }
-
-    /**
-     * GET /api/admin/content/chapter-revisions
-     * Query: ?class=class12&subject=physics&chapterId=1
-     * Returns the list of revisions for the chapter.
-     */
-    public function chapterRevisions(): never
-    {
-        RoleMiddleware::requireCan('chapters.view_full');
-        $class = trim((string) ($_GET['class'] ?? 'class12'));
-        $subject = trim((string) ($_GET['subject'] ?? 'physics'));
-        $chapterId = max(1, (int) ($_GET['chapterId'] ?? 1));
-
-        $rel = $this->notes->chapterRelativePath($class, $subject, $chapterId);
-        if ($rel === null) {
-            Http::error('Chapter not found.', 404);
-        }
-
-        $chapter = $this->notes->readSafeJson($rel);
-        if ($chapter === null) {
-            Http::error('Chapter JSON not found.', 404);
-        }
-
-        $revisions = Revisions::getRevisions($rel);
-
-        Http::json([
-            'ok' => true,
-            'file' => $rel,
-            'chapterId' => $chapterId,
-            'subject' => $subject,
-            'class' => $class,
-            'revisions' => $revisions,
-        ]);
-    }
-
-    /**
-     * POST /api/admin/content/chapter-restore
-     * Body: { chapterId, revisionId }
-     * Restores the chapter to the state captured in the given revision.
-     */
-    public function chapterRestore(): never
-    {
-        $actor = RoleMiddleware::requireCan('chapters.save_notes');
-        $body = Http::jsonBody();
-
-        $chapterId = max(1, (int) ($body['chapterId'] ?? 1));
-        $revisionId = trim((string) ($body['revisionId'] ?? ''));
-
-        if ($revisionId === '') {
-            Http::error('revisionId is required.', 422);
-        }
-
-        $class = trim((string) ($body['class'] ?? 'class12'));
-        $subject = trim((string) ($body['subject'] ?? 'physics'));
-
-        $rel = $this->notes->chapterRelativePath($class, $subject, $chapterId);
-        if ($rel === null) {
-            Http::error('Chapter not found.', 404);
-        }
-
-        $restored = Revisions::restoreFromRevision($rel, $revisionId);
-        if ($restored === null) {
-            Http::error('Revision not found.', 404);
-        }
-
-        // Write the restored chapter back to disk
-        // We need to construct a full chapter array; the restored data has limited fields.
-        // For a proper restore, we'd merge with existing chapter data, but for simplicity:
-        $notes = new \App\Support\NotesRepository();
-        $chapter = $notes->readSafeJson($rel);
-        if ($chapter === null) {
-            Http::error('Chapter JSON not found.', 404);
-        }
-
-        // Apply restored fields (version, editedBy, revisionId, publishStatus from the revision)
-        if (isset($restored['version'])) {
-            $chapter['version'] = (int) $restored['version'];
-        }
-        $chapter['editedBy'] = (int) ($restored['by'] ?? 0);
-        $chapter['revisionId'] = $revisionId;
-
-        // Restore publishStatus if available (default to published if not)
-        $chapter['publishStatus'] = $restored['publishStatus'] ?? 'published';
-
-        if (!$notes->writeSafeJson($rel, $chapter)) {
-            Http::error('Failed to restore chapter JSON.', 500);
-        }
-
-        Http::json([
-            'ok' => true,
-            'file' => $rel,
-            'chapterId' => $chapterId,
-            'revisionId' => $revisionId,
-            'restored' => true,
-        ]);
     }
 
     private function uploadDir(): string

@@ -194,4 +194,34 @@
     <string name="widget_label_mins">MINS</string>
     <string name="widget_default_next_exam">Next: Biology · Feb</string>
     <string name="widget_default_goal_progress" formatted="false">Target 90%+</string>
+
+    <!-- Page Builder (sub-phase 5.1) -->
+    <string name="builder_title">Page Builder</string>
+    <string name="builder_widgets">Widgets</string>
+    <string name="builder_outline">Outline / Layers</string>
+    <string name="builder_canvas_empty">Empty canvas. Tap a widget to add a block.</string>
+    <string name="builder_undo">Undo</string>
+    <string name="builder_redo">Redo</string>
+    <string name="builder_preview_desktop">Desktop</string>
+    <string name="builder_preview_tablet">Tablet</string>
+    <string name="builder_preview_mobile">Mobile</string>
+    <string name="builder_save">Save</string>
+    <string name="builder_saving">Saving…</string>
+    <string name="builder_saved">Layout saved.</string>
+    <string name="builder_save_failed">Failed to save layout.</string>
+    <string name="builder_block_added">Block added.</string>
+    <string name="builder_block_removed">Block removed.</string>
+    <string name="builder_block_settings">Block settings</string>
+    <string name="builder_no_selection">Select a block to edit.</string>
+    <string name="builder_delete">Delete</string>
+    <string name="widget_heading">Heading</string>
+    <string name="widget_richtext">Rich Text</string>
+    <string name="widget_image">Image</string>
+    <string name="widget_button">Button</string>
+    <string name="widget_card">Card</string>
+    <string name="widget_iconlist">Icon List</string>
+    <string name="widget_notice">Notice</string>
+    <string name="widget_subjectgrid">Subject Grid</string>
+    <string name="widget_faq">FAQ</string>
+    <string name="widget_cta">Call to Action</string>
 </resources>

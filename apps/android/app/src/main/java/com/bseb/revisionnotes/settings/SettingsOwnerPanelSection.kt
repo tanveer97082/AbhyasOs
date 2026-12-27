@@ -385,6 +385,46 @@ internal fun SettingsActivity.showMasterOwnerControlPanel() {
         }
     }
 
+    // 5. 💾 Server Backup & Restore (web admin tools / /api/admin/tools/export|import)
+    addSectionTitle("5. 💾 Server Backup & Restore")
+    val btnExportServerBackup = MaterialButton(this).apply {
+        text = "📤 Export Server Backup"
+        isAllCaps = false
+        setOnClickListener { view ->
+            val btn = view as MaterialButton
+            btn.isEnabled = false
+            Toast.makeText(hostActivity, "Exporting backup…", Toast.LENGTH_SHORT).show()
+            lifecycleScope.launch {
+                try {
+                    val res = AdminPanelManager.exportBackup(hostActivity)
+                    Toast.makeText(
+                        hostActivity,
+                        if (res.isSuccess) "✓ Server backup exported (${res.getOrNull()?.length ?: 0} bytes)" else "Export failed: ${res.exceptionOrNull()?.message}",
+                        Toast.LENGTH_LONG
+                    ).show()
+                } finally {
+                    btn.isEnabled = true
+                }
+            }
+        }
+    }
+    val btnImportServerBackup = MaterialButton(this).apply {
+        text = "📥 Import Server Backup"
+        isAllCaps = false
+        setOnClickListener {
+            MaterialAlertDialogBuilder(this)
+                .setTitle("📥 Import Server Backup?")
+                .setMessage("Choose a backup JSON file. Settings, roles, teams, reports, layout, theme, and notes/content will be restored on the server.")
+                .setNegativeButton("Cancel", null)
+                .setPositiveButton("Choose File") { _, _ ->
+                    hostActivity.backupServerRestoreLauncher.launch(arrayOf("application/json", "text/json", "text/plain"))
+                }
+                .show()
+        }
+    }
+    root.addView(btnExportServerBackup)
+    root.addView(btnImportServerBackup)
+
     MaterialAlertDialogBuilder(this)
         .setTitle("👑 Master Owner Control Panel")
         .setView(scroll)

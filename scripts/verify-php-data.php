@@ -422,6 +422,96 @@ if (str_contains($rolesSrc, 'UrlValidator::sanitize') && str_contains($rolesSrc,
 }
 
 // ------------------------------------------------------------------
+// 7. Audit trail invariants (Phase 3.4)
+//    Verifies admin_audit_logs schema, AuditLogger before/after params,
+//    and sensitive-key redaction.
+// ------------------------------------------------------------------
+
+// admin_audit_logs table must exist with all required columns.
+$auditSchemaFile = "$phpRoot/database/schema.sqlite.sql";
+if (is_file($auditSchemaFile)) {
+    $schemaSql = file_get_contents($auditSchemaFile);
+    $requiredAuditCols = ['actor_user_id', 'actor_role', 'action', 'target_type', 'target_id', 'details_json', 'ip_hash', 'request_id', 'created_at'];
+    foreach ($requiredAuditCols as $col) {
+        if (str_contains($schemaSql, $col)) {
+            ok("admin_audit_logs schema has column '$col'");
+        } else {
+            miss("admin_audit_logs schema missing column '$col'");
+        }
+    }
+    if (str_contains($schemaSql, 'idx_audit_request')) {
+        ok("admin_audit_logs schema indexes request_id");
+    } else {
+        miss("admin_audit_logs schema should index request_id");
+    }
+} else {
+    miss("schema.sqlite.sql missing");
+}
+
+// Database.php must migrate request_id for existing SQLite DBs.
+$dbFile = "$phpRoot/src/Config/Database.php";
+if (is_file($dbFile)) {
+    $dbSrc = file_get_contents($dbFile);
+    if (str_contains($dbSrc, "ALTER TABLE admin_audit_logs ADD COLUMN request_id")) {
+        ok("Database.php migrates request_id onto existing admin_audit_logs tables");
+    } else {
+        miss("Database.php must migrate request_id column onto existing admin_audit_logs tables");
+    }
+}
+
+// AuditLogger must accept before/after/requestId and redact sensitive keys.
+$auditLoggerFile = "$phpRoot/src/Support/AuditLogger.php";
+if (is_file($auditLoggerFile)) {
+    $alSrc = file_get_contents($auditLoggerFile);
+    if (str_contains($alSrc, '?string $before = null') && str_contains($alSrc, '?string $after = null') && str_contains($alSrc, '?string $requestId = null')) {
+        ok("AuditLogger::record accepts before/after/requestId parameters");
+    } else {
+        miss("AuditLogger::record must accept before/after/requestId parameters");
+    }
+    if (str_contains($alSrc, 'SENSITIVE_KEYS') && str_contains($alSrc, 'function redactArray') && str_contains($alSrc, '[REDACTED]')) {
+        ok("AuditLogger implements sensitive-key redaction");
+    } else {
+        miss("AuditLogger must implement SENSITIVE_KEYS + redactArray + [REDACTED]");
+    }
+    if (str_contains($alSrc, 'request_id')) {
+        ok("AuditLogger INSERT includes request_id column");
+    } else {
+        miss("AuditLogger INSERT must include request_id column");
+    }
+} else {
+    miss("AuditLogger.php missing");
+}
+
+// Every admin mutation controller must import AuditLogger.
+foreach ([
+    'AdminController.php',
+    'CmsController.php',
+    'RolesAndSettingsController.php',
+    'V1/AdminApiController.php',
+] as $ctrlRel) {
+    $ctrlPath = "$phpRoot/src/Controllers/$ctrlRel";
+    if (is_file($ctrlPath)) {
+        $src = file_get_contents($ctrlPath);
+        if (str_contains($src, 'use App\\Support\\AuditLogger;')) {
+            ok("$ctrlRel imports AuditLogger");
+        } else {
+            miss("$ctrlRel must import AuditLogger (centralized audit service)");
+        }
+    }
+}
+
+// V1 AdminApiController builder_save must audit (it writes site_settings).
+$v1File = "$phpRoot/src/Controllers/V1/AdminApiController.php";
+if (is_file($v1File)) {
+    $v1Src = file_get_contents($v1File);
+    if (str_contains($v1Src, 'builder.layout_save')) {
+        ok("V1 AdminApiController::builder_save records builder.layout_save audit entry");
+    } else {
+        miss("V1 AdminApiController::builder_save must record builder.layout_save audit entry");
+    }
+}
+
+// ------------------------------------------------------------------
 // Summary
 // ------------------------------------------------------------------
 echo "\n=== Summary ===\n";

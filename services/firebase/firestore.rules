@@ -541,7 +541,7 @@ service cloud.firestore {
         isValidTopperShowcase(incoming()) &&
         incoming().uid == existing().uid &&
         incoming().updatedAt == request.time &&
-        (!('createdAt' in existing()) || incoming().createdAt == existing().createdAt) &&
+        incoming().get('createdAt', null) == existing().get('createdAt', null) &&
         (
           isAdmin() ||
           (
@@ -601,7 +601,7 @@ service cloud.firestore {
         isValidDistrictRoster(incoming()) &&
         incoming().uid == existing().uid &&
         incoming().updatedAt == request.time &&
-        (!('createdAt' in existing()) || incoming().createdAt == existing().createdAt) &&
+        incoming().get('createdAt', null) == existing().get('createdAt', null) &&
         (
           (
             isAdmin() &&
@@ -645,7 +645,7 @@ service cloud.firestore {
         isAdmin() &&
         isValidCommunityConfig(incoming()) &&
         incoming().updatedAt == request.time &&
-        (!('createdAt' in existing()) || incoming().createdAt == existing().createdAt);
+        incoming().get('createdAt', null) == existing().get('createdAt', null);
 
       allow delete: if isVerified() &&
         isValidId(configId) &&

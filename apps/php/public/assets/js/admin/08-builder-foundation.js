@@ -547,7 +547,7 @@
         input = el('select');
         for (var o = 0; o < field.options.length; o++) {
           var opt = field.options[o];
-          input.appendChild(el('option', { value: opt, text: t(opt === 'left' ? 'align_left' : opt === 'center' ? 'align_center' : opt === 'right' ? 'align_right' : opt)), selected: opt === String(val) });
+          input.appendChild(el('option', { value: opt, text: t(opt === 'left' ? 'align_left' : opt === 'center' ? 'align_center' : opt === 'right' ? 'align_right' : opt), selected: opt === String(val) }));
         }
         input.addEventListener('change', makePropsUpdater(block.id, field.key));
       } else {

@@ -92,7 +92,10 @@ jobs:
           sudo nginx -t && sudo systemctl reload nginx
           EOF
 
-      - name: Verify live health check
+      - name: Verify live health check (origin)
+        env:
+          OCI_HOST: ${{ secrets.OCI_HOST }}
+          OCI_USER: ${{ secrets.OCI_USER }}
         run: |
-          curl -fsS https://abhyasos.dpdns.org/api/health
-          echo ""
+          ssh -i ~/.ssh/oci_key -o StrictHostKeyChecking=yes -o ConnectTimeout=15 \
+            "${OCI_USER}@${OCI_HOST}" 'curl -fsS -H "Host: abhyasos.dpdns.org" http://127.0.0.1/api/health && echo ""'

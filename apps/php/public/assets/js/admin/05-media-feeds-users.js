@@ -14,17 +14,18 @@ function renderEbooksList() {
   }
   const form = document.getElementById('ebookSaveForm');
   for (const ch of chapters) {
-    box.appendChild(el('div', { class: 'wp-item' },
-      el('div', { class: 'wp-item-main' },
-        el('span', { class: 'wp-item-title', text: `Ch ${ch.ch}: ${ch.titleEn || ''}` }),
-        el('span', { class: 'wp-muted', text: ch.titleHi || '' })
+    box.appendChild(el('div', { class: 'wp-item wp-ebook-card' },
+      el('div', { class: 'wp-ebook-main' },
+        el('span', { class: 'wp-ebook-chip', text: `Ch ${ch.ch || 1}` }),
+        el('span', { class: 'wp-item-title', title: ch.titleEn || '', text: ch.titleEn || '' }),
+        ch.titleHi ? el('span', { class: 'wp-muted wp-ebook-hi', text: ch.titleHi }) : null
       ),
-      el('div', { class: 'wp-toolbar' },
-        ch.urlEn ? el('span', { class: 'wp-badge wp-badge-ok', text: t('media_en_pdf') }) : null,
-        ch.urlHi ? el('span', { class: 'wp-badge wp-badge-ok', text: t('media_hi_pdf') }) : null,
+      el('div', { class: 'wp-ebook-actions' },
+        ch.urlEn ? el('span', { class: 'wp-badge wp-badge-ok wp-ebook-pill', text: t('media_en_pdf') }) : null,
+        ch.urlHi ? el('span', { class: 'wp-badge wp-badge-ok wp-ebook-pill', text: t('media_hi_pdf') }) : null,
         el('button', {
           type: 'button',
-          class: 'wp-btn wp-btn-sm',
+          class: 'wp-btn wp-btn-sm wp-ebook-pill',
           onclick: () => {
             if (!form) return;
             form.elements.subjectId.value = subjId;
@@ -41,29 +42,101 @@ function renderEbooksList() {
   }
 }
 
+function formatMediaSize(bytes) {
+  const n = Number(bytes || 0);
+  if (n >= 1024 * 1024) return `${(n / (1024 * 1024)).toFixed(1)} MB`;
+  if (n >= 1024) return `${Math.round(n / 1024)} KB`;
+  return `${n} B`;
+}
+
+function renderMediaFiles() {
+  const list = document.getElementById('mediaFilesList');
+  const pag = document.getElementById('mediaPagination');
+  const summary = document.getElementById('mediaAssetsSummary');
+  if (!list) return;
+  clear(list);
+
+  const q = (document.getElementById('mediaFileSearch')?.value || '').trim().toLowerCase();
+  const folderFilter = document.getElementById('mediaFolderFilter')?.value || '';
+  const filtered = loadedMediaFiles.filter((f) => {
+    if (folderFilter && (f.folder || '(root)') !== folderFilter) return false;
+    if (q && !String(f.name || '').toLowerCase().includes(q) && !String(f.ext || '').toLowerCase().includes(q)) {
+      return false;
+    }
+    return true;
+  });
+
+  if (summary) {
+    const sizeText = formatMediaSize(mediaTotalBytes);
+    summary.textContent = filtered.length === loadedMediaFiles.length
+      ? `${t('media_uploaded_assets')}: ${loadedMediaFiles.length} · ${sizeText}`
+      : `${filtered.length} / ${loadedMediaFiles.length} · ${sizeText}`;
+  }
+
+  if (!loadedMediaFiles.length) {
+    list.appendChild(renderEmpty('No uploaded files yet', 'Upload a PDF or diagram above to reuse it across chapters.'));
+    clear(pag);
+    return;
+  }
+  if (!filtered.length) {
+    list.appendChild(renderEmpty(t('media_no_match'), 'Try a different filename or folder filter.'));
+    clear(pag);
+    return;
+  }
+
+  const totalPages = Math.max(1, Math.ceil(filtered.length / MEDIA_PER_PAGE));
+  if (mediaPage > totalPages) mediaPage = totalPages;
+  const slice = filtered.slice((mediaPage - 1) * MEDIA_PER_PAGE, mediaPage * MEDIA_PER_PAGE);
+
+  for (const f of slice) {
+    const folderLabel = f.folder || '(root)';
+    list.appendChild(el('div', { class: 'wp-item wp-media-card' },
+      svgIcon('file', 'wp-svg wp-svg-sm'),
+      el('div', { class: 'wp-item-main' },
+        el('span', { class: 'wp-item-title', title: f.name, text: f.name }),
+        el('span', { class: 'wp-muted wp-tabular wp-media-meta', text: `${folderLabel} · ${formatMediaSize(f.sizeBytes)} · ${f.modifiedAt || ''}` })
+      ),
+      el('a', { class: 'wp-btn wp-btn-sm wp-media-open', href: f.url, target: '_blank', rel: 'noopener noreferrer' },
+        svgIcon('external', 'wp-svg wp-svg-xs'), t('btn_open')
+      )
+    ));
+  }
+  renderPagination(pag, mediaPage, filtered.length, MEDIA_PER_PAGE, (p) => {
+    mediaPage = p;
+    renderMediaFiles();
+  });
+}
+
 async function loadMedia() {
   const list = document.getElementById('mediaFilesList');
+  const pag = document.getElementById('mediaPagination');
   const ebooksBox = document.getElementById('ebooksList');
   renderSkeletonRows(list, 3);
+  clear(pag);
   if (ebooksBox) renderSkeletonRows(ebooksBox, 3);
   try {
     const data = await api('/api/admin/media/list');
-    clear(list);
-    for (const f of (data.files || [])) {
-      list.appendChild(el('div', { class: 'wp-item' },
-        el('div', { class: 'wp-toolbar' },
-          svgIcon('file', 'wp-svg wp-svg-sm'),
-          el('div', { class: 'wp-item-main' },
-            el('span', { class: 'wp-item-title', text: f.name }),
-            el('span', { class: 'wp-muted wp-tabular', text: `${Math.round(f.sizeBytes / 1024)} KB · ${f.modifiedAt || ''}` })
-          )
-        ),
-        el('a', { class: 'wp-btn wp-btn-sm', href: f.url, target: '_blank', rel: 'noopener noreferrer' },
-          svgIcon('external', 'wp-svg wp-svg-xs'), t('btn_open')
-        )
-      ));
+    loadedMediaFiles = Array.isArray(data.files) ? data.files : [];
+    mediaTotalBytes = Number(data.totalBytes || loadedMediaFiles.reduce((acc, f) => acc + Number(f.sizeBytes || 0), 0));
+    mediaPage = 1;
+
+    const folderSel = document.getElementById('mediaFolderFilter');
+    if (folderSel) {
+      const prev = folderSel.value;
+      const counts = new Map();
+      for (const f of loadedMediaFiles) {
+        const key = f.folder || '(root)';
+        counts.set(key, (counts.get(key) || 0) + 1);
+      }
+      clear(folderSel);
+      folderSel.appendChild(el('option', { value: '', text: `${t('media_all_folders')} (${loadedMediaFiles.length})` }));
+      for (const [folder, cnt] of Array.from(counts.entries()).sort((a, b) => a[0].localeCompare(b[0]))) {
+        const opt = el('option', { value: folder, text: `${folder} (${cnt})` });
+        if (folder === prev) opt.selected = true;
+        folderSel.appendChild(opt);
+      }
     }
-    if (!(data.files || []).length) list.appendChild(renderEmpty('No uploaded files yet', 'Upload a PDF or diagram above to reuse it across chapters.'));
+    renderMediaFiles();
 
     ebooksCache = data.ebooks || { subjects: {}, subjectIndex: [] };
     const sel = document.getElementById('ebookSubjectSelect');
@@ -303,13 +376,13 @@ async function loadRoles() {
       }
       const capsText = (r.capabilities || []).length ? r.capabilities.join(' · ') : t('users_no_admin_access');
       tbody.appendChild(el('tr', {},
-        el('td', {},
+        el('td', { 'data-label': t('users_table_role') },
           el('div', { class: 'wp-user-name', text: r.display_name }),
           el('code', { class: 'wp-code wp-muted', text: r.role_key })
         ),
-        el('td', {}, el('span', { class: r.is_system ? 'wp-badge wp-badge-neutral' : 'wp-badge', text: r.is_system ? t('users_type_system') : t('users_type_custom') })),
-        el('td', { class: 'wp-muted', text: capsText }),
-        el('td', {}, actions)
+        el('td', { 'data-label': t('users_table_type') }, el('span', { class: r.is_system ? 'wp-badge wp-badge-neutral' : 'wp-badge', text: r.is_system ? t('users_type_system') : t('users_type_custom') })),
+        el('td', { 'data-label': t('users_table_caps'), class: 'wp-muted' }, { text: capsText }),
+        el('td', { 'data-label': t('users_table_actions') }, actions)
       ));
     }
     matrix.appendChild(el('div', { class: 'wp-table-wrap' },
@@ -406,17 +479,17 @@ function renderUsersPage() {
     }
 
     tbody.appendChild(el('tr', {},
-      el('td', {}, el('div', { class: 'wp-user-cell' },
+      el('td', { 'data-label': t('users_table_user') }, el('div', { class: 'wp-user-cell' },
         el('span', { class: 'wp-avatar', text: initials }),
         el('div', {},
           el('div', { class: 'wp-user-name', text: u.name }),
           el('div', { class: 'wp-user-sub', text: [u.student_class, u.board].filter(Boolean).join(' · ') || t('users_portal_user') })
         )
       )),
-      el('td', { text: u.email }),
-      el('td', {}, el('span', { class: u.is_banned ? 'wp-badge wp-badge-danger' : 'wp-badge wp-badge-ok', text: u.is_banned ? t('users_status_suspended') : t('users_status_active') })),
-      el('td', {}, el('span', { class: 'wp-badge wp-badge-neutral', text: u.role })),
-      el('td', {}, acts)
+      el('td', { 'data-label': t('users_table_email'), text: u.email }),
+      el('td', { 'data-label': t('users_table_status') }, el('span', { class: u.is_banned ? 'wp-badge wp-badge-danger' : 'wp-badge wp-badge-ok', text: u.is_banned ? t('users_status_suspended') : t('users_status_active') })),
+      el('td', { 'data-label': t('users_table_role') }, el('span', { class: 'wp-badge wp-badge-neutral', text: u.role })),
+      el('td', { 'data-label': t('users_table_actions') }, acts)
     ));
   }
 
@@ -477,6 +550,27 @@ function bindMediaAndUsersEvents() {
       toast('Media uploaded.', 'ok');
       loadMedia();
     } catch (err) { toast(err.message, 'error'); }
+  });
+  document.getElementById('mediaFileSearch')?.addEventListener('input', () => {
+    const input = document.getElementById('mediaFileSearch');
+    const clear = document.getElementById('mediaFileSearchClear');
+    if (clear) clear.hidden = !input?.value;
+    mediaPage = 1;
+    renderMediaFiles();
+  });
+  document.getElementById('mediaFileSearchClear')?.addEventListener('click', () => {
+    const input = document.getElementById('mediaFileSearch');
+    const clear = document.getElementById('mediaFileSearchClear');
+    if (!input) return;
+    input.value = '';
+    if (clear) clear.hidden = true;
+    mediaPage = 1;
+    renderMediaFiles();
+    input.focus();
+  });
+  document.getElementById('mediaFolderFilter')?.addEventListener('change', () => {
+    mediaPage = 1;
+    renderMediaFiles();
   });
   document.getElementById('ebookSubjectSelect')?.addEventListener('change', renderEbooksList);
   document.getElementById('ebookSaveForm')?.addEventListener('submit', async (e) => {

@@ -536,18 +536,35 @@ $classOptions = [
               <button type="submit" class="wp-btn wp-btn-primary" data-i18n="media_upload_btn">Upload File</button>
             </form>
             <div class="wp-divider"></div>
-            <h3 data-i18n="media_uploaded_assets">Uploaded Assets</h3>
+            <div class="wp-card-head">
+              <h3 data-i18n="media_uploaded_assets">Uploaded Assets</h3>
+              <span id="mediaAssetsSummary" class="wp-badge wp-badge-neutral wp-tabular"></span>
+            </div>
+            <div class="wp-toolbar wp-media-toolbar">
+              <div class="wp-input-icon wp-search-grow wp-input-clearable">
+                <?= adminSvgIcon('search', 'wp-svg wp-svg-sm') ?>
+                <input type="search" id="mediaFileSearch" placeholder="Search files, folders, or extensions..." data-i18n-placeholder="media_search_placeholder" />
+                <button type="button" id="mediaFileSearchClear" class="wp-input-clear" aria-label="Clear search" hidden><?= adminSvgIcon('x', 'wp-svg wp-svg-xs') ?></button>
+              </div>
+              <select id="mediaFolderFilter" aria-label="Filter folder">
+                <option value="">All folders</option>
+              </select>
+            </div>
             <div id="mediaFilesList" class="wp-feed-list"></div>
+            <div id="mediaPagination" class="wp-pagination"></div>
           </div>
           <div class="wp-card wp-stack">
-            <form id="ebookSaveForm" class="wp-stack">
-              <div class="wp-card-head">
+            <details class="wp-details" id="ebookFormDetails" open>
+              <summary class="wp-details-sum">
                 <div>
                   <h2 data-i18n="media_ebook_title">Official Ebook Entry</h2>
                   <p class="wp-muted" data-i18n="media_ebook_desc">Add or update a textbook chapter link in official_ebooks.json.</p>
                 </div>
-              </div>
-              <div class="wp-grid-2">
+                <span class="wp-summary-toggle" aria-hidden="true"><?= adminSvgIcon('chevron-down', 'wp-svg wp-svg-xs') ?></span>
+              </summary>
+              <div class="wp-details-body">
+                <form id="ebookSaveForm" class="wp-stack">
+                  <div class="wp-grid-2">
                 <label class="wp-field">
                   <span data-i18n="cms_subject">Subject</span>
                   <select name="subjectId" id="ebookSubjectSelect" required>

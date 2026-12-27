@@ -744,6 +744,47 @@ table.wp-table { width: 100%; border-collapse: collapse; font-size: 13px; backgr
 }
 .wp-toast-close:hover { color: #fff; }
 
+/* Toast type modifiers */
+.wp-toast--success { background: #14532d; border-color: #166534; color: #dcfce7; }
+.wp-toast--error { background: #7f1d1d; border-color: #991b1b; color: #fecaca; }
+.wp-toast--warn { background: #7a3e0e; border-color: #b45309; color: #fde68a; }
+.wp-toast--loading { background: #1e3a5f; border-color: #2271b1; color: #dbeafe; }
+
+.wp-toast--success .wp-svg { color: #86efac; }
+.wp-toast--error .wp-svg, .wp-toast--warn .wp-svg { color: #fca5a5; }
+.wp-toast--loading .wp-svg { color: #93c5fd; }
+
+.wp-spinner {
+  display: inline-block; width: 16px; height: 16px; border-radius: 50%;
+  border: 2px solid rgba(255, 255, 255, 0.35); border-top-color: currentColor;
+  animation: wp-spin 0.8s linear infinite; flex-shrink: 0; margin-right: 8px;
+}
+@keyframes wp-spin { to { transform: rotate(360deg); } }
+
+/* Retry button inside toasts */
+.wp-toast-retry {
+  margin-left: auto;
+  border: 1px solid rgba(255, 255, 255, 0.45); color: #fff; background: rgba(255, 255, 255, 0.10);
+  border-radius: var(--wp-radius-sm); padding: 2px 8px; font-size: 12px; font-weight: 600; cursor: pointer;
+}
+.wp-toast-retry:hover { background: rgba(255, 255, 255, 0.22); }
+
+/* Button busy/loading state */
+.wp-btn[aria-busy="true"], .wp-btn--busy {
+  pointer-events: none; opacity: 0.85;
+}
+.wp-btn[aria-busy="true"]:hover { background: inherit; border-color: inherit; color: inherit; }
+
+/* Inline field error */
+.wp-field-error {
+  display: block; margin-top: 4px; font-size: 12px; font-weight: 600; color: var(--wp-danger);
+}
+.wp-field input[aria-invalid="true"],
+.wp-field select[aria-invalid="true"],
+.wp-field textarea[aria-invalid="true"] {
+  border-color: var(--wp-danger);
+}
+
 /* Modals */
 .wp-modal {
   position: fixed; inset: 0; z-index: 250;
@@ -801,6 +842,190 @@ table.wp-table { width: 100%; border-collapse: collapse; font-size: 13px; backgr
   .wp-sidebar.is-collapsed .wp-menu-group { display: block; }
   .wp-sidebar.is-collapsed .wp-menu-item { justify-content: flex-start; padding: 9px 12px; }
   .wp-icon-btn, .wp-bar-btn, .wp-btn { min-height: 40px; }
+}
+
+/* ===== Media & Ebooks: mobile optimisations (max-width: 768px) =====
+   Keeps form names, handlers, CSRF (session-bound via api()) and markup intact. */
+@media (max-width: 768px) {
+  /* 1. Compact upload dropzone + filename state */
+  #mediaUploadForm .wp-dropzone {
+    padding: 15px 12px;
+    gap: 4px;
+  }
+  #mediaUploadForm .wp-dropzone strong {
+    font-size: 14px;
+    line-height: 1.35;
+  }
+  #mediaFileName {
+    font-size: 12.5px;
+    font-weight: 600;
+    color: var(--wp-text);
+    word-break: break-word;
+    overflow-wrap: break-word;
+    max-width: 100%;
+    text-align: center;
+  }
+  #mediaUploadForm { gap: 8px; }
+  #mediaUploadForm .wp-divider { margin: 6px 0; }
+
+  /* 3. Search + folder filter: stacked by default, 60/40 side-by-side on wider phones */
+  .wp-media-toolbar { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+  .wp-media-toolbar .wp-input-icon { flex: 1 1 100%; min-width: 0; }
+  .wp-media-toolbar select { flex: 1 1 100%; min-width: 0; width: 100%; }
+  @media (min-width: 480px) {
+    .wp-media-toolbar .wp-input-icon { flex: 1 1 58%; }
+    .wp-media-toolbar select { flex: 0 0 38%; max-width: 38%; width: auto; }
+  }
+  .wp-input-clearable input { padding-right: 36px; }
+  .wp-media-toolbar input,
+  .wp-media-toolbar select {
+    font-size: 16px;
+    min-height: 44px;
+  }
+  .wp-input-clear {
+    position: absolute; right: 8px; top: 50%; transform: translateY(-50%);
+    width: 28px; height: 28px; min-height: 28px;
+    background: transparent; border: none; border-radius: 50%;
+    color: var(--wp-muted); cursor: pointer; display: flex; align-items: center; justify-content: center;
+    line-height: 1;
+  }
+  .wp-input-clear:hover { background: #f1f5f9; color: var(--wp-text); }
+  .wp-input-clear .wp-svg { width: 16px; height: 16px; }
+
+  /* 2. Compact asset cards: name on top, meta on second line, Open button to the right */
+  .wp-panel[data-wp-panel="media"] .wp-media-card { padding: 8px 10px; gap: 10px; }
+  .wp-panel[data-wp-panel="media"] .wp-item-title {
+    display: block;
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  .wp-panel[data-wp-panel="media"] .wp-media-meta { font-size: 12px; }
+  .wp-panel[data-wp-panel="media"] .wp-media-open { margin-left: auto; }
+
+  /* 4. Pagination: single-line, centered, compact (media panel only) */
+  .wp-panel[data-wp-panel="media"] .wp-pagination {
+    display: flex; align-items: center; justify-content: center; gap: 6px;
+    flex-wrap: nowrap; overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    padding: 2px 0; font-size: 12px;
+  }
+  .wp-panel[data-wp-panel="media"] .wp-pagination .wp-tabular { white-space: nowrap; }
+  .wp-panel[data-wp-panel="media"] .wp-page-btn {
+    min-width: 28px; height: 28px; min-height: 28px; padding: 0 6px; font-size: 12px;
+  }
+
+  /* 5. Ebook form: full-width inputs, >=44px height, 16px font (iOS auto-zoom guard) */
+  #ebookSaveForm input,
+  #ebookSaveForm select {
+    font-size: 16px;
+    min-height: 44px;
+  }
+
+  /* Collapsible ebook form: rotate chevron when open */
+  #ebookFormDetails .wp-summary-toggle { transition: transform 200ms var(--wp-ease); }
+  #ebookFormDetails[open] .wp-summary-toggle { transform: rotate(180deg); }
+
+  /* 5. Compact ebook chapter cards with inline action pills at bottom right */
+  .wp-panel[data-wp-panel="media"] .wp-ebook-card {
+    flex-direction: column; gap: 8px; padding: 8px 10px; align-items: flex-start;
+  }
+  .wp-panel[data-wp-panel="media"] .wp-ebook-card .wp-item-main {
+    width: 100%; min-width: 0; flex: 1; display: flex; flex-direction: column; gap: 3px;
+  }
+  .wp-panel[data-wp-panel="media"] .wp-ebook-chip {
+    font-size: 11.5px; font-weight: 700; color: var(--wp-primary);
+    border: 1px solid var(--wp-primary); border-radius: 6px;
+    padding: 1px 8px; width: fit-content;
+  }
+  .wp-panel[data-wp-panel="media"] .wp-ebook-actions {
+    display: flex; align-items: center; gap: 6px; flex-shrink: 0;
+    margin-left: auto; width: fit-content;
+  }
+  .wp-panel[data-wp-panel="media"] .wp-ebook-actions .wp-badge {
+    font-size: 11.5px; padding: 2px 8px;
+  }
+  .wp-panel[data-wp-panel="media"] .wp-ebook-actions .wp-btn-sm {
+    min-height: 30px; padding: 0 8px; font-size: 12px;
+  }
+}
+
+/* ===== Mobile compact views (max-width: 600px) =====
+   Stacks all panels vertically, prevents horizontal overflow,
+   converts table-based lists to compact card/stack views, and
+   makes inputs/buttons touch-friendly (>=44px, 16px font so iOS
+   does not auto-zoom on focus). Form names, handlers and CSRF
+   (session-bound via api()) are left intact. */
+@media (max-width: 600px) {
+  html, body { overflow-x: hidden; }
+  .wp-main { padding: 12px 10px 40px; }
+  .wp-topbar { padding: 0 10px; }
+  .wp-topbar-left, .wp-topbar-right { gap: 8px; }
+  .wp-brand { font-size: 14px; }
+  .wp-page-head { margin-bottom: 14px; }
+  .wp-page-head h1 { font-size: 20px; }
+  .wp-kpi-grid { grid-template-columns: 1fr; }
+  .wp-card { padding: 14px; }
+  .wp-card-head { flex-direction: column; align-items: flex-start; gap: 8px; }
+  .wp-card-head > * { width: 100%; }
+  .wp-selector-grid { grid-template-columns: 1fr; }
+  .wp-selector-actions { flex-direction: column; align-items: stretch; gap: 8px; }
+  .wp-selector-actions .wp-btn { width: 100%; }
+  .wp-seg { width: 100%; justify-content: center; }
+  .wp-seg-btn { flex: 1; min-height: 44px; font-size: 14px; text-align: center; }
+  .wp-grid-2, .wp-grid-3, .wp-mcq-options, .wp-editor-meta { grid-template-columns: 1fr; }
+  .wp-editor-split.is-split { grid-template-columns: 1fr; }
+  .wp-code-wrap, .wp-editor-area, .wp-preview, .wp-katex-preview { height: 300px; }
+  .wp-mcq-options { grid-template-columns: 1fr; }
+  .wp-opt-row input[type="text"] { min-height: 44px !important; font-size: 16px !important; }
+
+  /* Touch-friendly form inputs (iOS auto-zoom guard) */
+  input[type="text"], input[type="email"], input[type="password"],
+  input[type="url"], input[type="number"], input[type="search"],
+  input[type="date"], select, textarea {
+    font-size: 16px !important;
+    min-height: 44px !important;
+  }
+  textarea { min-height: 88px !important; }
+
+  /* Touch-friendly buttons */
+  .wp-btn { min-height: 44px !important; font-size: 14px !important; padding: 0 12px !important; }
+  .wp-btn-sm { min-height: 40px !important; font-size: 13px !important; padding: 0 10px !important; }
+  .wp-btn-block { width: 100%; }
+  .wp-btn-bar, .wp-row-end, .wp-row-start { flex-direction: column; align-items: stretch; gap: 8px; }
+  .wp-btn-bar .wp-btn, .wp-row-end .wp-btn, .wp-row-start .wp-btn { width: 100%; }
+
+  /* Table lists -> stacked compact cards */
+  .wp-table-wrap { border: none; overflow: visible; }
+  table.wp-table { display: block; width: 100%; border: none; }
+  table.wp-table thead { display: none; }
+  table.wp-table tbody { display: block; }
+  table.wp-table tr { display: block; margin: 0 0 10px; border: 1px solid var(--wp-border); border-radius: var(--wp-radius-sm); overflow: hidden; background: var(--wp-surface-sub); }
+  table.wp-table td { display: block; padding: 10px 12px; border-bottom: 1px solid var(--wp-border); font-size: 13px; line-height: 1.4; }
+  table.wp-table td:last-child { border-bottom: none; }
+  table.wp-table td::before {
+    content: attr(data-label);
+    display: block; font-size: 11px; font-weight: 700; color: var(--wp-muted);
+    margin-bottom: 3px; text-transform: uppercase; letter-spacing: 0.03em; opacity: 0.85;
+  }
+  table.wp-table td .wp-toolbar { display: flex; justify-content: space-between; gap: 6px; margin-top: 6px; flex-wrap: wrap; }
+  table.wp-table td .wp-btn { min-height: 40px !important; font-size: 13px !important; padding: 0 10px !important; width: auto !important; }
+  table.wp-table td .wp-btn-danger { width: auto !important; }
+  .wp-user-cell { min-width: 0; }
+
+  /* Modals full-width on phones */
+  .wp-modal { padding: 10px; }
+  .wp-modal-card { max-height: calc(100vh - 20px); padding: 16px 18px; }
+  .wp-modal-foot { flex-direction: column-reverse; gap: 8px; }
+  .wp-modal-foot .wp-btn { width: 100%; }
+
+  /* Dropdown list anchored inside topbar on phones */
+  .wp-dropdown-list { left: 10px; right: 10px; min-width: auto; width: auto; }
+
+  /* Sidebar drawer stays usable on phones (is-open handled at 900px) */
+  .wp-sidebar { width: var(--wp-sidebar-w) !important; }
+  .wp-menu-item { white-space: normal; }
 }
 
 @media (prefers-reduced-motion: reduce) {

@@ -189,6 +189,9 @@ const ADMIN_I18N = {
     media_no_file: 'No file selected',
     media_upload_btn: 'Upload File',
     media_uploaded_assets: 'Uploaded Assets',
+    media_all_folders: 'All folders',
+    media_no_match: 'No matching files',
+    media_search_placeholder: 'Search files, folders, or extensions...',
     media_ebook_title: 'Official Ebook Entry',
     media_ebook_desc: 'Add or update a textbook chapter link in official_ebooks.json.',
     media_chapter_no: 'Chapter #',
@@ -353,6 +356,8 @@ const ADMIN_I18N = {
     auth_login_email: 'Email Address',
     auth_login_password: 'Password',
     auth_login_btn: 'Log In',
+    saving: 'Saving…',
+    field_required: 'This field is required.',
   },
   hi: {
     groups: { Overview: 'अवलोकन', Content: 'सामग्री', Community: 'समुदाय', System: 'सिस्टम' },
@@ -487,6 +492,9 @@ const ADMIN_I18N = {
     media_no_file: 'कोई फ़ाइल नहीं चुनी गई',
     media_upload_btn: 'फ़ाइल अपलोड करें',
     media_uploaded_assets: 'अपलोड की गई संपत्तियां',
+    media_all_folders: 'सभी फ़ोल्डर',
+    media_no_match: 'कोई मिलान वाली फ़ाइल नहीं',
+    media_search_placeholder: 'फ़ाइलें, फ़ोल्डर या एक्सटेंशन खोजें',
     media_ebook_title: 'आधिकारिक ईबुक प्रविष्टि',
     media_ebook_desc: 'आधिकारिक_ईबुक्स.जेसन में पाठ्यपुस्तक अध्याय लिंक जोड़ें या अपडेट करें।',
     media_chapter_no: 'अध्याय #',
@@ -651,6 +659,8 @@ const ADMIN_I18N = {
     auth_login_email: 'ईमेल पता',
     auth_login_password: 'पासवर्ड',
     auth_login_btn: 'लॉग इन करें',
+    saving: 'सहेजा जा रहा है…',
+    field_required: 'यह फ़ील्ड अनिवार्य है।',
   },
 };
 
@@ -678,6 +688,10 @@ let cmsChapterObj = null;
 let cmsTaxSubjectKey = 'physics';
 let previewTimer = null;
 let ebooksCache = { subjects: {}, subjectIndex: [] };
+let loadedMediaFiles = [];
+let mediaTotalBytes = 0;
+let mediaPage = 1;
+const MEDIA_PER_PAGE = 50;
 let loadedNotices = [];
 let loadedTeams = [];
 
@@ -742,20 +756,37 @@ function clear(node) {
   while (node.firstChild) node.removeChild(node.firstChild);
 }
 
-// ---- Toast Notifications ----
-function toast(msg, type = 'info') {
+// ---- Toast Notifications (success/error/loading/warn; optional retry; auto-dismiss) ----
+function showToast(message, type = 'info', { retry, dismissMs } = {}) {
   const sr = document.getElementById('wpStatus');
-  if (sr) sr.textContent = msg;
-
+  if (sr) sr.textContent = message;
   const region = document.getElementById('wpToastRegion');
   if (!region) return;
-  const iconName = type === 'ok' ? 'check' : type === 'error' ? 'alert' : 'alert';
+  const normalized = type === 'ok' ? 'success' : type;
+  const iconName = normalized === 'success' ? 'check' : 'alert';
+  const typeClass = {
+    success: 'wp-toast--success',
+    error: 'wp-toast--error',
+    loading: 'wp-toast--loading',
+    warn: 'wp-toast--warn',
+    info: '',
+  }[normalized] || '';
   const closeBtn = el('button', { type: 'button', class: 'wp-toast-close', 'aria-label': 'Dismiss' }, svgIcon('x', 'wp-svg wp-svg-sm'));
-  const card = el(
-    'div',
-    { class: `wp-toast${type === 'ok' ? ' is-ok' : type === 'error' ? ' is-error' : ''}`, role: 'status' },
+  let retryBtn = null;
+  if (retry && typeof retry === 'function') {
+    retryBtn = el('button', {
+      type: 'button',
+      class: 'wp-toast-retry',
+      text: t('btn_retry'),
+      onclick: (ev) => { ev.stopPropagation(); try { retry(); } catch { /* ignore */ } },
+    });
+  }
+  const spinner = normalized === 'loading' ? el('span', { class: 'wp-spinner', 'aria-hidden': 'true' }) : null;
+  const card = el('div', { class: `wp-toast ${typeClass}`.trim(), role: 'status', 'aria-live': 'polite' },
+    spinner,
     svgIcon(iconName, 'wp-svg wp-svg-sm'),
-    el('div', { class: 'wp-toast-msg', text: msg }),
+    el('div', { class: 'wp-toast-msg', text: message }),
+    retryBtn,
     closeBtn
   );
   const remove = () => {
@@ -765,11 +796,74 @@ function toast(msg, type = 'info') {
   closeBtn.addEventListener('click', remove);
   region.appendChild(card);
   requestAnimationFrame(() => card.classList.add('is-open'));
-  setTimeout(remove, type === 'error' ? 6800 : 4200);
+  if (normalized !== 'loading') {
+    setTimeout(remove, dismissMs ?? (normalized === 'error' ? 6800 : 4200));
+  }
+  return { remove };
+}
+
+function toast(msg, type = 'info') {
+  showToast(msg, type);
 }
 
 function setStatus(msg, type = '') {
   toast(msg, type || 'info');
+}
+
+// ---- Button busy / loading state ----
+function setBtnBusy(btn, busy) {
+  if (!btn) return;
+  if (busy) {
+    btn.setAttribute('aria-busy', 'true');
+    btn.disabled = true;
+    if (btn.dataset.wpBtnHtml === undefined) btn.dataset.wpBtnHtml = btn.innerHTML;
+    btn.innerHTML = '';
+    btn.appendChild(el('span', { class: 'wp-spinner', 'aria-hidden': 'true' }));
+    btn.appendChild(el('span', { text: t('saving') }));
+  } else {
+    btn.removeAttribute('aria-busy');
+    btn.disabled = false;
+    if (btn.dataset.wpBtnHtml !== undefined) {
+      btn.innerHTML = btn.dataset.wpBtnHtml;
+      delete btn.dataset.wpBtnHtml;
+    }
+  }
+}
+
+// ---- Inline field validation ----
+function clearFieldError(field) {
+  if (!field) return;
+  field.removeAttribute('aria-invalid');
+  const wrap = field.closest('.wp-field');
+  if (wrap) {
+    const err = wrap.querySelector('.wp-field-error');
+    if (err) err.remove();
+  }
+}
+
+function showFieldError(field, message) {
+  if (!field) return;
+  field.setAttribute('aria-invalid', 'true');
+  const wrap = field.closest('.wp-field');
+  if (!wrap) return;
+  clearFieldError(field);
+  wrap.appendChild(el('span', { class: 'wp-field-error', text: message, role: 'alert' }));
+}
+
+function validateForm(form) {
+  if (!form) return true;
+  let valid = true;
+  for (const field of form.elements) {
+    if (!(field instanceof HTMLInputElement || field instanceof HTMLSelectElement || field instanceof HTMLTextAreaElement)) continue;
+    if (field.disabled || field.hidden) continue;
+    if (field.hasAttribute('required') && !String(field.value || '').trim()) {
+      showFieldError(field, t('field_required'));
+      valid = false;
+    } else {
+      clearFieldError(field);
+    }
+  }
+  return valid;
 }
 
 // ---- Skeletons & Empty States ----

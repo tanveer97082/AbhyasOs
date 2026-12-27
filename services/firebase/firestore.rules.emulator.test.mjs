@@ -328,6 +328,18 @@ const payload = { is_active: true, title: 'Live', createdAt: serverTimestamp(), 
   await check('super_admin can update another user role', setDoc(doc(dbSup, 'users', 'studentA'), { ...snap.data(), role: 'topper', updatedAt: serverTimestamp() }), true);
 }
 
+// Restore clean user seed + empty config docs before subsequent suites
+await testEnv.clearFirestore();
+await testEnv.withSecurityRulesDisabled(async (ctx) => {
+  const db = ctx.firestore();
+  await setDoc(doc(db, 'users', 'studentA'), userPayload('studentA', 'a@example.com', 'student'));
+  await setDoc(doc(db, 'users', 'studentB'), userPayload('studentB', 'b@example.com', 'student', { district: 'Gaya' }));
+  await setDoc(doc(db, 'users', 'topper1'), userPayload('topper1', 'topper@example.com', 'topper', { topperStats: { avgScore: 95, streakDays: 40, badgeUnlocked: true } }));
+  await setDoc(doc(db, 'users', 'topper2'), userPayload('topper2', 'topper2@example.com', 'topper'));
+  await setDoc(doc(db, 'users', 'mentor1'), userPayload('mentor1', 'mentor@example.com', 'mentor'));
+  await setDoc(doc(db, 'users', 'admin1'), userPayload('admin1', 'admin@example.com', 'admin'));
+});
+
 // ---------- default deny ----------
 console.log('default deny:');
 {

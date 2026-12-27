@@ -63,16 +63,19 @@ jobs:
           SSH_CMD="ssh -i ~/.ssh/oci_key -o StrictHostKeyChecking=yes -o ConnectTimeout=15"
           REMOTE="${OCI_USER}@${OCI_HOST}:/var/www/abhyasos"
 
-          rsync -avz --delete -e "$SSH_CMD" \
+          rsync -avz --no-perms --no-owner --no-group --delete -e "$SSH_CMD" \
             apps/php/src/ "${REMOTE}/src/"
 
-          rsync -avz --delete -e "$SSH_CMD" \
+          rsync -avz --no-perms --no-owner --no-group --delete -e "$SSH_CMD" \
             apps/php/views/ "${REMOTE}/views/"
 
-          rsync -avz --delete -e "$SSH_CMD" \
+          rsync -avz --no-perms --no-owner --no-group --delete -e "$SSH_CMD" \
             apps/php/public/assets/ "${REMOTE}/public/assets/"
 
-          rsync -avz --delete -e "$SSH_CMD" \
+          ssh -i ~/.ssh/oci_key -o StrictHostKeyChecking=yes -o ConnectTimeout=15 \
+            "${OCI_USER}@${OCI_HOST}" "sudo mkdir -p /var/www/abhyasos/bin && sudo chown -R ${OCI_USER}:www-data /var/www/abhyasos/bin"
+
+          rsync -avz --no-perms --no-owner --no-group --delete -e "$SSH_CMD" \
             apps/php/bin/ "${REMOTE}/bin/"
 
           scp -i ~/.ssh/oci_key -o StrictHostKeyChecking=yes -o ConnectTimeout=15 \

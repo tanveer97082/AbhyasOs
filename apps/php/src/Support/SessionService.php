@@ -71,8 +71,7 @@ final class SessionService
             $_SESSION['uid'] = (int) ($user['id'] ?? 0);
             $_SESSION['role'] = (string) ($user['role'] ?? 'student');
             $_SESSION['issued_at'] = time();
-            $_SESSION['csrf'] = bin2hex(random_bytes(32));
-            return (string) $_SESSION['csrf'];
+            return self::rotateCsrfToken();
         }
         return '';
     }
@@ -91,13 +90,72 @@ final class SessionService
             return '';
         }
         if (empty($_SESSION['csrf']) || !is_string($_SESSION['csrf'])) {
-            $_SESSION['csrf'] = bin2hex(random_bytes(32));
+            return self::rotateCsrfToken();
         }
         return $_SESSION['csrf'];
     }
 
     /**
+     * Rotates the per-session CSRF token (CSPRNG, 256 bits). Called on login,
+     * session regeneration, and any privilege/session-boundary change.
+     */
+    public static function rotateCsrfToken(): string
+    {
+        if (!self::startIfPresent() && session_status() !== PHP_SESSION_ACTIVE) {
+            return '';
+        }
+        $_SESSION['csrf'] = bin2hex(random_bytes(32));
+        return $_SESSION['csrf'];
+    }
+
+    /**
+     * Same-origin check for state-changing requests, using Origin when sent and
+     * Referer otherwise. Compares scheme, host, and effective port against Host
+     * + HTTPS detection so CORS-allowlisted sibling origins cannot bypass CSRF.
+     */
+    public static function verifyOriginForMutation(): bool
+    {
+        $method = strtoupper($_SERVER['REQUEST_METHOD'] ?? 'GET');
+        if (in_array($method, ['GET', 'HEAD', 'OPTIONS'], true)) {
+            return true;
+        }
+
+        $host = strtolower(trim((string) ($_SERVER['HTTP_HOST'] ?? '')));
+        if ($host === '' || preg_match('/^[a-zA-Z0-9.\-:]+$/', $host) !== 1) {
+            return false;
+        }
+        $expectedScheme = self::isHttps() ? 'https' : 'http';
+        $expectedHost = explode(':', $host)[0];
+        $expectedPort = str_contains($host, ':') ? (int) explode(':', $host, 2)[1] : ($expectedScheme === 'https' ? 443 : 80);
+        if ($expectedPort <= 0) {
+            $expectedPort = $expectedScheme === 'https' ? 443 : 80;
+        }
+
+        $origin = Http::header('Origin');
+        $referer = Http::header('Referer');
+        $candidate = $origin !== '' ? $origin : $referer;
+        if ($candidate === '') {
+            // Non-browser clients may omit both; the CSRF token remains mandatory.
+            return true;
+        }
+
+        $parts = parse_url($candidate);
+        if (!is_array($parts)) {
+            return false;
+        }
+        $scheme = strtolower((string) ($parts['scheme'] ?? ''));
+        $candidateHost = strtolower((string) ($parts['host'] ?? ''));
+        $port = isset($parts['port']) ? (int) $parts['port'] : ($scheme === 'https' ? 443 : 80);
+
+        return $scheme === $expectedScheme
+            && $candidateHost === $expectedHost
+            && $port === $expectedPort;
+    }
+
+    /**
      * Validates CSRF on cookie-authenticated state-changing requests.
+     * A per-session token in X-CSRF-Token is always required (constant-time
+     * comparison); the X-Requested-With fallback is intentionally removed.
      */
     public static function verifyCsrfForMutation(): bool
     {
@@ -105,34 +163,15 @@ final class SessionService
         if (in_array($method, ['GET', 'HEAD', 'OPTIONS'], true)) {
             return true;
         }
-
-        // Verify Origin matches Host when Origin header is present
-        $origin = Http::header('Origin');
-        $host = strtolower(Http::header('Host'));
-        if ($origin !== '' && $host !== '') {
-            $originHost = strtolower((string) parse_url($origin, PHP_URL_HOST));
-            $originPort = parse_url($origin, PHP_URL_PORT);
-            $expectedHost = explode(':', $host)[0];
-            if ($originHost !== '' && $originHost !== $expectedHost) {
-                return false;
-            }
-            if ($originPort !== null && str_contains($host, ':')) {
-                $expectedPort = (int) explode(':', $host)[1];
-                if ($expectedPort > 0 && $originPort !== $expectedPort) {
-                    return false;
-                }
-            }
+        if (!self::verifyOriginForMutation()) {
+            return false;
         }
 
-        // Check per-session CSRF token header
-        $sessionToken = (string) ($_SESSION['csrf'] ?? '');
+        $sessionToken = self::csrfToken();
         $provided = Http::header('X-CSRF-Token');
-        if ($sessionToken !== '' && $provided !== '' && hash_equals($sessionToken, $provided)) {
-            return true;
-        }
-
-        // Require explicit custom header fallback only if same-origin check passed
-        return strcasecmp(Http::header('X-Requested-With'), 'XMLHttpRequest') === 0 && $origin !== '';
+        return $sessionToken !== ''
+            && $provided !== ''
+            && hash_equals($sessionToken, $provided);
     }
 
     public static function clear(): void

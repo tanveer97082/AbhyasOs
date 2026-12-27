@@ -1,8 +1,8 @@
 #!/usr/bin/env node
 /**
  * audit-content-quality.mjs — read-only content quality gate (Phase 0).
- * Default dir mirrors publish-r2.mjs: $PUBLISH_SOURCE_DIR else
- * apps/web/public/notes_data. Per top-level group + totals + plan §1
+ * Default dir uses $NOTES_DATA_DIR else apps/php/data/notes_data.
+ * Per top-level group + totals + plan §1
  * rollups: chapter counts, avg fullNotesHtml(/En) chars, missing HTML/En,
  * diagram (no <svg in HTML and no diagram.svgMarkup), missing
  * expected2027; MCQ/SQ/LQ counts + template ratios; missing canonical
@@ -57,8 +57,8 @@ if (process.argv.includes('--help') || process.argv.includes('-h')) {
 const failOnRegression = process.argv.includes('--fail-on-regression');
 const DIR = path.resolve(
   argValue('--dir') ||
-    process.env.PUBLISH_SOURCE_DIR ||
-    path.join(ROOT, 'apps', 'web', 'public', 'notes_data')
+    process.env.NOTES_DATA_DIR ||
+    path.join(ROOT, 'apps', 'php', 'data', 'notes_data')
 );
 const OUT = path.resolve(
   argValue('--out') ||

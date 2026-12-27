@@ -329,7 +329,7 @@ object FirebaseCommunityStore {
                     )
                 }.getOrDefault(false)
                 var topperOk = false
-                if (role == "topper" || role == "admin" || role == "owner") {
+                if (role == "topper" || role == "admin" || role == "super_admin" || role == "owner") {
                     topperOk = runCatching {
                         restCommitDoc(
                             "topper_showcase/${gu.uid}",

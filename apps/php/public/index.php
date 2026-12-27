@@ -39,11 +39,13 @@ use App\Controllers\QuizController;
 use App\Controllers\RevisionController;
 use App\Controllers\RolesAndSettingsController;
 use App\Controllers\TeamController;
+use App\Controllers\V1\AdminApiController;
 use App\Middleware\AuthMiddleware;
 use App\Middleware\CorsMiddleware;
 use App\Middleware\RateLimitMiddleware;
 use App\Middleware\RoleMiddleware;
 use App\Support\Http;
+use App\Support\SessionService;
 
 Env::load(dirname(__DIR__) . '/.env');
 
@@ -67,12 +69,56 @@ if ($path === '//') {
     $path = '/';
 }
 
+// Versioned API Routing — /api/v1/* (stable contracts alongside legacy /api/*)
+if ($path === '/api/v1' || str_starts_with($path, '/api/v1/')) {
+    CorsMiddleware::handle();
+    RateLimitMiddleware::check('api_global');
+
+    $isMaintenanceBypass = $path === '/api/v1'
+        || str_starts_with($path, '/api/v1/auth/');
+    if (!$isMaintenanceBypass) {
+        try {
+            $mStmt = Database::pdo()->prepare('SELECT setting_value FROM site_settings WHERE setting_key = :k LIMIT 1');
+            $mStmt->execute([':k' => 'maintenance_mode']);
+            if ((string) $mStmt->fetchColumn() === '1') {
+                Http::error('Site is under maintenance. Please check back shortly.', 503);
+            }
+        } catch (\Throwable) {
+            // site_settings table may not exist yet on fresh install
+        }
+    }
+
+    (new AdminApiController())->dispatch($path, $method);
+}
+
 // API Routing
 if ($path === '/api' || str_starts_with($path, '/api/')) {
     CorsMiddleware::handle();
     RateLimitMiddleware::check('api_global');
 
+    // Reject method-override attempts up front: the router only trusts REQUEST_METHOD.
+    if (
+        Http::header('X-HTTP-Method-Override') !== ''
+        || (isset($_POST['_method']) && is_string($_POST['_method']) && trim($_POST['_method']) !== '')
+    ) {
+        Http::error('HTTP method override is not permitted.', 405);
+    }
+
+    // Global request protection for state-changing API calls:
+    //  - Origin/Referer must stay same-origin whenever provided (including bearer calls).
+    //  - Any request carrying a PHP session cookie must present the session-bound CSRF token,
+    //    even on routes whose controllers do not call AuthMiddleware (e.g. logout, quiz).
+    if (!in_array($method, ['GET', 'HEAD', 'OPTIONS'], true)) {
+        if (!SessionService::verifyOriginForMutation()) {
+            Http::error('Invalid CSRF token or cross-origin request blocked.', 403);
+        }
+        if (SessionService::userId() > 0 && !SessionService::verifyCsrfForMutation()) {
+            Http::error('Invalid CSRF token or cross-origin request blocked.', 403);
+        }
+    }
+
     $isMaintenanceBypass = $path === '/api/health'
+        || $path === '/api/content/health'
         || str_starts_with($path, '/api/auth/')
         || str_starts_with($path, '/api/admin/');
     if (!$isMaintenanceBypass) {
@@ -94,6 +140,10 @@ if ($path === '/api' || str_starts_with($path, '/api/')) {
         $method === 'GET' && $path === '/api/subjects' => (new NotesController())->subjects(),
         $method === 'GET' && $path === '/api/taxonomy' => (new NotesController())->taxonomy(),
         $method === 'GET' && $path === '/api/chapter' => (new NotesController())->chapter(),
+
+        // Direct content files (app/web fetch notes JSON straight from PHP)
+        $method === 'GET' && $path === '/api/content/health' => Http::json(['ok' => true, 'service' => 'abhyasos-php-content']),
+        $method === 'GET' && preg_match('#^/api/content/(.+)$#', $path, $m) === 1 => (new NotesController())->contentFile(rawurldecode($m[1])),
 
         // Auth
         $method === 'POST' && $path === '/api/auth/register' => (new AuthController())->register(),
@@ -189,6 +239,37 @@ if ($path === '/api' || str_starts_with($path, '/api/')) {
 
         default => Http::error('API endpoint not found.', 404),
     };
+}
+
+// Safe serving of uploaded media (/uploads/*): realpath-confined to public/uploads,
+// served as downloadable attachment with nosniff so browsers never treat uploads
+// as executable/html content.
+if ($path === '/uploads' || str_starts_with($path, '/uploads/')) {
+    $uploadDir = realpath(dirname(__DIR__) . '/public/uploads');
+    $requested = ltrim((string) $path, '/');
+    $target = realpath($uploadDir . DIRECTORY_SEPARATOR . $requested);
+    if (
+        $uploadDir === false || $target === false
+        || !is_file($target)
+        || !str_starts_with($target, $uploadDir . DIRECTORY_SEPARATOR)
+    ) {
+        http_response_code(404);
+        header('Content-Type: text/plain; charset=utf-8');
+        echo 'Not found.';
+        exit;
+    }
+    $finfo = finfo_open(FILEINFO_MIME_TYPE);
+    $mime = $finfo !== false ? (string) finfo_file($finfo, $target) : 'application/octet-stream';
+    if ($finfo !== false) {
+        finfo_close($finfo);
+    }
+    header('X-Content-Type-Options: nosniff');
+    header('Content-Type: ' . $mime);
+    header('Content-Disposition: attachment; filename="' . rawurlencode(basename($target)) . '"');
+    header('Cache-Control: public, max-age=31536000, immutable');
+    header('Content-Length: ' . (string) filesize($target));
+    readfile($target);
+    exit;
 }
 
 // Modular PHP Page Routing

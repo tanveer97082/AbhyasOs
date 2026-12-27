@@ -164,11 +164,13 @@ CREATE TABLE IF NOT EXISTS admin_audit_logs (
   target_id       TEXT NOT NULL,
   details_json    TEXT NULL,
   ip_hash         TEXT NOT NULL,
+  request_id      TEXT NULL,
   created_at      TEXT NOT NULL DEFAULT (datetime('now')),
   FOREIGN KEY (actor_user_id) REFERENCES users(id) ON DELETE CASCADE
 );
 CREATE INDEX IF NOT EXISTS idx_audit_actor ON admin_audit_logs(actor_user_id, created_at);
 CREATE INDEX IF NOT EXISTS idx_audit_action ON admin_audit_logs(action, created_at);
+CREATE INDEX IF NOT EXISTS idx_audit_request ON admin_audit_logs(request_id);
 
 CREATE TABLE IF NOT EXISTS content_reports (
   id              INTEGER PRIMARY KEY AUTOINCREMENT,

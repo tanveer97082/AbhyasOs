@@ -106,10 +106,9 @@ function checkGradleAndCi() {
 
 function checkAndroidAndWebCode() {
   const androidFiles = walkSourceFiles('apps/android/app/src/main/java', ['.kt', '.java']);
-  const webFiles = walkSourceFiles('src', ['.ts', '.tsx', '.js', '.mjs']);
   const portalRel = 'apps/android/app/src/main/assets/exam_portal.html';
   const portalAssetFiles = walkSourceFiles('apps/android/app/src/main/assets/portal', ['.js', '.css', '.html']);
-  const allCodeFiles = [...androidFiles, ...webFiles, ...portalAssetFiles];
+  const allCodeFiles = [...androidFiles, ...portalAssetFiles];
   if (fs.existsSync(path.join(ROOT, portalRel))) {
     allCodeFiles.push(portalRel);
   }
@@ -209,10 +208,144 @@ function checkTrackedSecrets() {
   }
 }
 
-checkManifestAndXml();
+function checkPhpUploadAndOutputSafety() {
+  const phpFiles = {
+    'apps/php/src/Controllers/CmsController.php': null,
+    'apps/php/src/Controllers/AdminController.php': null,
+    'apps/php/src/Controllers/RolesAndSettingsController.php': null,
+    'apps/php/src/Support/UrlValidator.php': null,
+    'apps/php/src/Support/UploadSecurity.php': null,
+    'apps/php/public/index.php': null,
+  };
+  const contents = {};
+  for (const rel of Object.keys(phpFiles)) {
+    const full = path.join(ROOT, rel);
+    if (!fs.existsSync(full)) {
+      failures.push(`Missing PHP safety file: ${rel}`);
+      continue;
+    }
+    contents[rel] = fs.readFileSync(full, 'utf8');
+  }
+
+  if (contents['apps/php/src/Support/UrlValidator.php']) {
+    const c = contents['apps/php/src/Support/UrlValidator.php'];
+    for (const bad of ['javascript:', 'data:', 'vbscript:', '//evil.com', 'ftp://']) {
+      if (!c.includes('BLOCKED_SCHEMES') || !c.includes("'javascript'")) {
+        failures.push('UrlValidator.php must define BLOCKED_SCHEMES including javascript');
+      }
+      break;
+    }
+    if (!/sanitize\(/.test(c)) {
+      failures.push('UrlValidator.php must export a sanitize() method');
+    }
+  }
+
+  if (contents['apps/php/src/Support/UploadSecurity.php']) {
+    const c = contents['apps/php/src/Support/UploadSecurity.php'];
+    if (!/finfo_open\(FILEINFO_MIME_TYPE\)/.test(c)) {
+      failures.push('UploadSecurity.php must use content-based MIME detection (finfo)');
+    }
+    if (!/realpath/.test(c)) {
+      failures.push('UploadSecurity.php must confine paths via realpath');
+    }
+    if (!/move_uploaded_file|\$_FILES/.test(c)) {
+      // UploadSecurity validates; controller handles move_uploaded_file. Check for confinement instead.
+    }
+    if (!/enforceDirectoryLimits|maxFiles|maxBytesTotal/.test(c)) {
+      failures.push('UploadSecurity.php must enforce directory file/byte limits');
+    }
+  }
+
+  // CmsController uploadMedia: uses Media::uploadFiles (hardened) + RateLimitMiddleware.
+  if (contents['apps/php/src/Controllers/CmsController.php']) {
+    const c = contents['apps/php/src/Controllers/CmsController.php'];
+    if (!c.includes("RateLimitMiddleware::check('media_upload'")) {
+      failures.push('CmsController::uploadMedia must enforce upload rate limit');
+    }
+    if (!c.includes('Media::uploadFiles')) {
+      failures.push('CmsController::uploadMedia must use Media::uploadFiles');
+    }
+    if (c.includes('function safeUrl')) {
+      failures.push('CmsController must not keep inline safeUrl (use UrlValidator)');
+    }
+    if (!c.includes('UrlValidator::http')) {
+      failures.push('CmsController::saveEbook must use UrlValidator::http');
+    }
+  }
+
+  // AdminController feed URLs: use UrlValidator::http, not inline parse_url scheme check.
+  if (contents['apps/php/src/Controllers/AdminController.php']) {
+    const c = contents['apps/php/src/Controllers/AdminController.php'];
+    if (!c.includes('UrlValidator::http')) {
+      failures.push('AdminController feed URLs must use UrlValidator::http');
+    }
+    if (/parse_url\(\$urlRaw, PHP_URL_SCHEME\)/.test(c)) {
+      failures.push('AdminController must not validate feed URLs with inline parse_url');
+    }
+  }
+
+  // RolesAndSettingsController: URL-validate site_logo/site_favicon/invite_base_url.
+  if (contents['apps/php/src/Controllers/RolesAndSettingsController.php']) {
+    const c = contents['apps/php/src/Controllers/RolesAndSettingsController.php'];
+    if (!c.includes('UrlValidator::sanitize')) {
+      failures.push('RolesAndSettingsController must use UrlValidator::sanitize for site_logo/site_favicon');
+    }
+    if (!c.includes("UrlValidator::http(\$v)") && !c.includes("UrlValidator::http($v)")) {
+      failures.push('RolesAndSettingsController must use UrlValidator::http for invite_base_url');
+    }
+  }
+
+  // index.php: serve /uploads/* with nosniff + Content-Disposition attachment.
+  if (contents['apps/php/public/index.php']) {
+    const c = contents['apps/php/public/index.php'];
+    if (!c.includes("/uploads/")) {
+      failures.push('index.php must route /uploads/* requests');
+    }
+    if (!c.includes('X-Content-Type-Options: nosniff')) {
+      failures.push('index.php /uploads/* must set X-Content-Type-Options: nosniff');
+    }
+    if (!c.includes('Content-Disposition: attachment')) {
+      failures.push('index.php /uploads/* must set Content-Disposition: attachment');
+    }
+    if (!c.includes('str_starts_with($target, $uploadDir')) {
+      failures.push('index.php /uploads/* must confine file paths via realpath');
+    }
+  }
+
+  // Admin JS: URL patterns must reject javascript:/data: protocols.
+  const adminJsRel = 'apps/php/public/assets/js/admin/03-chapters-cms.js';
+  const adminJsFull = path.join(ROOT, adminJsRel);
+  if (fs.existsSync(adminJsFull)) {
+    const c = fs.readFileSync(adminJsFull, 'utf8');
+    if (!c.includes('https?:\\/\\/') && !c.includes('https?://')) {
+      failures.push(`${adminJsRel}: image URL allowlist must reject javascript:/data: protocols`);
+    }
+    if (!c.includes('/uploads/')) {
+      failures.push(`${adminJsRel}: image URL allowlist must include /uploads/ same-origin path`);
+    }
+    // innerHTML should not be used with unsanitized API data; sanitizer should be used.
+    const innerHtmlUses = c.match(/innerHTML\s*=/g);
+    if (innerHtmlUses && innerHtmlUses.length > 2) {
+      warnings.push(`${adminJsRel}: ${innerHtmlUses.length} innerHTML assignments; ensure all use sanitized content`);
+    }
+  }
+
+  // HtmlSanitizer PHP allowlist consistency.
+  if (contents['apps/php/src/Support/HtmlSanitizer.php']) {
+    const c = contents['apps/php/src/Support/HtmlSanitizer.php'];
+    if (!c.includes("'script' => true") || !c.includes("'iframe' => true")) {
+      failures.push('HtmlSanitizer.php must DROP script/iframe tags');
+    }
+    if (!c.includes('#^(?:https?://|/uploads/)#i')) {
+      failures.push('HtmlSanitizer.php SAFE_URL_PATTERN must only allow http(s):// or /uploads/');
+    }
+  }
+}
 checkGradleAndCi();
 checkAndroidAndWebCode();
 checkTrackedSecrets();
+checkPhpUploadAndOutputSafety();
+checkManifestAndXml();
 
 if (warnings.length > 0) {
   console.warn('[security-check] WARNINGS:');

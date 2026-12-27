@@ -1,4 +1,4 @@
-/* Ordered modular stylesheet manifest for apps/portal/portal.css (preserves exact cascade order) */
+/* Prebuilt AbhyasOS portal stylesheet (bundled with Android assets). */
 @layer base, components, state, a11y;
 
 /* ==================== AbhyasOS UNIFIED LOGO-MATCHED THEME SYSTEM ==================== */

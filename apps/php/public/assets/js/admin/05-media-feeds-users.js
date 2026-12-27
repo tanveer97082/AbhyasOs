@@ -103,6 +103,7 @@ function renderMediaFiles() {
   }
   renderPagination(pag, mediaPage, filtered.length, MEDIA_PER_PAGE, (p) => {
     mediaPage = p;
+    saveMediaListState();
     renderMediaFiles();
   });
 }
@@ -114,11 +115,26 @@ async function loadMedia() {
   renderSkeletonRows(list, 3);
   clear(pag);
   if (ebooksBox) renderSkeletonRows(ebooksBox, 3);
+
+  // Restore persisted media list state (search, folder filter, page).
+  const mediaRestored = listRestorePending['media'] || ListState.load('media');
+  const mediaSearchEl = document.getElementById('mediaFileSearch');
+  const mediaFolderEl = document.getElementById('mediaFolderFilter');
+  if (mediaRestored) {
+    mediaPage = Number(mediaRestored.page) || 1;
+    if (mediaSearchEl) mediaSearchEl.value = String(mediaRestored.search || '');
+    if (mediaFolderEl) mediaFolderEl.value = String(mediaRestored.folder || '');
+  } else {
+    mediaPage = 1;
+    if (mediaSearchEl) mediaSearchEl.value = '';
+    if (mediaFolderEl) mediaFolderEl.value = '';
+  }
+  delete listRestorePending['media'];
+
   try {
     const data = await api('/api/admin/media/list');
     loadedMediaFiles = Array.isArray(data.files) ? data.files : [];
     mediaTotalBytes = Number(data.totalBytes || loadedMediaFiles.reduce((acc, f) => acc + Number(f.sizeBytes || 0), 0));
-    mediaPage = 1;
 
     const folderSel = document.getElementById('mediaFolderFilter');
     if (folderSel) {
@@ -169,6 +185,14 @@ async function loadMedia() {
     }
     toast(err.message, 'error');
   }
+}
+
+function saveMediaListState() {
+  ListState.save('media', {
+    search: document.getElementById('mediaFileSearch')?.value || '',
+    folder: document.getElementById('mediaFolderFilter')?.value || '',
+    page: mediaPage,
+  });
 }
 
 // ---- 5. Feeds ----
@@ -291,6 +315,7 @@ function renderRoleFilterPills() {
       userRoleFilter = val;
       userPage = 1;
       renderRoleFilterPills();
+      saveUsersListState();
       loadUsers();
     },
   });
@@ -305,6 +330,12 @@ async function loadRoles() {
     const data = await api('/api/admin/roles');
     allRoles = data.roles || [];
     allCapabilities = data.allCapabilities || [];
+    // Restore persisted role filter so pills reflect the saved selection.
+    const usersRestored = listRestorePending['users'] || ListState.load('users');
+    if (usersRestored) {
+      userRoleFilter = String(usersRestored.role || '');
+    }
+    delete listRestorePending['users'];
     renderRoleFilterPills();
 
     const cloneSel = document.getElementById('wpCloneFrom');
@@ -348,7 +379,7 @@ async function loadRoles() {
     const tbody = el('tbody');
     for (const r of allRoles) {
       const actions = el('div', { class: 'wp-toolbar' });
-      if (currentUser?.role === 'super_admin') {
+      if (can('users.role_change')) {
         actions.appendChild(el('button', {
           type: 'button',
           class: 'wp-btn wp-btn-sm',
@@ -456,7 +487,7 @@ function renderUsersPage() {
         onclick: () => openUserEditModal(u),
       }, svgIcon('edit', 'wp-svg wp-svg-xs'), t('btn_manage')));
     }
-    if (currentCaps.includes('manage_users')) {
+    if (can('users.reset_password')) {
       acts.appendChild(el('button', {
         type: 'button', class: 'wp-btn wp-btn-sm',
         title: 'Reset password',
@@ -507,12 +538,30 @@ function renderUsersPage() {
   ));
   renderPagination(pag, userPage, allUsersLoaded.length, USERS_PER_PAGE, (p) => {
     userPage = p;
+    saveUsersListState();
     renderUsersPage();
   });
 }
 
 async function loadUsers() {
-  const q = document.getElementById('wpUserSearch').value.trim();
+  const userSearchEl = document.getElementById('wpUserSearch');
+
+  // Restore persisted users list state (search, role/status filter, page).
+  const usersRestored = listRestorePending['users'] || ListState.load('users');
+  if (usersRestored) {
+    userRoleFilter = String(usersRestored.role || '');
+    userStatusFilter = String(usersRestored.status !== undefined ? usersRestored.status : '');
+    userPage = Number(usersRestored.page) || 1;
+    if (userSearchEl) userSearchEl.value = String(usersRestored.search || '');
+  } else {
+    userRoleFilter = '';
+    userStatusFilter = '';
+    userPage = 1;
+    if (userSearchEl) userSearchEl.value = '';
+  }
+  delete listRestorePending['users'];
+
+  const q = userSearchEl ? userSearchEl.value.trim() : '';
   const qs = new URLSearchParams();
   if (q) qs.set('q', q);
   if (userRoleFilter) qs.set('role', userRoleFilter);
@@ -522,13 +571,21 @@ async function loadUsers() {
   try {
     const data = await api(`/api/admin/users?${qs.toString()}`);
     allUsersLoaded = data.users || [];
-    userPage = 1;
     renderUsersPage();
   } catch (err) {
     clear(box);
     box.appendChild(renderErrorEmpty('यूज़र्स लोड नहीं हुए', err.message, loadUsers));
     toast(err.message, 'error');
   }
+}
+
+function saveUsersListState() {
+  ListState.save('users', {
+    search: document.getElementById('wpUserSearch')?.value || '',
+    role: userRoleFilter,
+    status: userStatusFilter,
+    page: userPage,
+  });
 }
 
 function bindMediaAndUsersEvents() {
@@ -556,6 +613,7 @@ function bindMediaAndUsersEvents() {
     const clear = document.getElementById('mediaFileSearchClear');
     if (clear) clear.hidden = !input?.value;
     mediaPage = 1;
+    saveMediaListState();
     renderMediaFiles();
   });
   document.getElementById('mediaFileSearchClear')?.addEventListener('click', () => {
@@ -565,11 +623,13 @@ function bindMediaAndUsersEvents() {
     input.value = '';
     if (clear) clear.hidden = true;
     mediaPage = 1;
+    saveMediaListState();
     renderMediaFiles();
     input.focus();
   });
   document.getElementById('mediaFolderFilter')?.addEventListener('change', () => {
     mediaPage = 1;
+    saveMediaListState();
     renderMediaFiles();
   });
   document.getElementById('ebookSubjectSelect')?.addEventListener('change', renderEbooksList);
@@ -599,7 +659,10 @@ function bindMediaAndUsersEvents() {
   });
 
   // Feeds Search & Edit Modal
-  document.getElementById('wpNoticeSearch')?.addEventListener('input', renderNoticesList);
+  document.getElementById('wpNoticeSearch')?.addEventListener('input', () => {
+    ListState.save('feeds', { search: document.getElementById('wpNoticeSearch')?.value || '' });
+    renderNoticesList();
+  });
   document.getElementById('wpNoticeModalForm')?.addEventListener('submit', async (e) => {
     e.preventDefault();
     const fd = new FormData(e.target);
@@ -661,12 +724,16 @@ function bindMediaAndUsersEvents() {
   document.getElementById('wpUserFilterBtn')?.addEventListener('click', loadUsers);
   document.getElementById('wpUserSearch')?.addEventListener('input', () => {
     clearTimeout(userSearchTimer);
-    userSearchTimer = setTimeout(loadUsers, 260);
+    userSearchTimer = setTimeout(() => {
+      saveUsersListState();
+      loadUsers();
+    }, 260);
   });
   document.querySelectorAll('#wpUserStatusSeg [data-user-status]').forEach((btn) => {
     btn.addEventListener('click', () => {
       userStatusFilter = btn.dataset.userStatus;
       document.querySelectorAll('#wpUserStatusSeg [data-user-status]').forEach((b) => b.classList.toggle('is-active', b === btn));
+      saveUsersListState();
       loadUsers();
     });
   });

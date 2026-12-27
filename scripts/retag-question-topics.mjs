@@ -86,7 +86,7 @@ if (process.argv.includes('--help') || process.argv.includes('-h')) {
 }
 
 const dryRun = process.argv.includes('--dry-run');
-const DIR = path.resolve(argValue('--dir') || process.env.PUBLISH_SOURCE_DIR || '');
+const DIR = path.resolve(argValue('--dir') || process.env.NOTES_DATA_DIR || '');
 if (!DIR || !fs.existsSync(DIR)) fail('--dir <notes_data-root> is required and must exist.');
 const REPORT = argValue('--report') ? path.resolve(argValue('--report')) : '';
 

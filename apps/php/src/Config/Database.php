@@ -120,6 +120,13 @@ final class Database
             $pdo->exec('ALTER TABLE users ADD COLUMN reset_expires TEXT NULL');
         }
 
+        // Seamless upgrade for pre-existing SQLite DBs missing request_id on `admin_audit_logs`
+        $auditCols = $pdo->query('PRAGMA table_info(admin_audit_logs)')->fetchAll();
+        $auditColNames = array_column($auditCols, 'name');
+        if (!in_array('request_id', $auditColNames, true)) {
+            $pdo->exec('ALTER TABLE admin_audit_logs ADD COLUMN request_id TEXT NULL');
+        }
+
         // Ensure user_profiles table exists (idempotent)
         $profileExists = (int) $pdo->query(
             "SELECT COUNT(*) FROM sqlite_master WHERE type = 'table' AND name = 'user_profiles'"

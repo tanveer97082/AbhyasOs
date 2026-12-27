@@ -136,6 +136,7 @@ function bindReportsSettingsToolsEvents() {
     btn.addEventListener('click', () => {
       document.getElementById('wpReportFilter').value = btn.dataset.reportSt;
       document.querySelectorAll('#wpReportFilterSeg [data-report-st]').forEach((b) => b.classList.toggle('is-active', b === btn));
+      ListState.save('reports', { status: btn.dataset.reportSt });
       loadReports();
     });
   });
@@ -213,23 +214,116 @@ function bindReportsSettingsToolsEvents() {
       toast(`Invalid JSON file: ${err.message}`, 'error');
       return;
     }
-    if (!parsed || typeof parsed !== 'object' || !parsed.tables || typeof parsed.tables !== 'object') {
-      toast('Invalid backup JSON: missing "tables" object.', 'error');
+    if (!parsed || typeof parsed !== 'object' || Array.isArray(parsed)) {
+      toast('Invalid backup JSON file.', 'error');
       return;
     }
-    askConfirm(
-      'Restore from Backup JSON?',
-      'This will import settings, custom roles, teams, and report statuses from the selected file.',
-      'Restore Backup',
-      async () => {
-        try {
-          const res = await api('/api/admin/tools/import', { method: 'POST', body: { tables: parsed.tables } });
-          if (fileInput) fileInput.value = '';
-          const imp = res.imported || {};
-          toast(`Restored: ${imp.site_settings ?? 0} settings, ${imp.role_permissions ?? 0} roles, ${imp.teams ?? 0} teams, ${imp.content_reports ?? 0} reports.`, 'ok');
-          loadTools();
-        } catch (err) { toast(err.message, 'error'); }
-      }
-    );
+    let sections = [];
+    let isLegacy = false;
+    if (parsed.manifest && Array.isArray(parsed.manifest.sections)) {
+      sections = parsed.manifest.sections.filter(s =>
+        ['database', 'settings', 'notes_content', 'media', 'layouts', 'theme'].includes(s)
+      );
+    } else if (parsed.tables && typeof parsed.tables === 'object' && !Array.isArray(parsed.tables)) {
+      isLegacy = true;
+      sections = Object.keys(parsed.tables).filter(t =>
+        ['users', 'role_permissions', 'site_settings', 'teams', 'content_reports', 'admin_audit_logs'].includes(t)
+      );
+    }
+    if (sections.length === 0) {
+      toast('Invalid backup JSON: no restorable sections found.', 'error');
+      return;
+    }
+    const selected = new Set(sections);
+    const ok = await showBackupPreviewDialog(parsed, isLegacy, sections, selected);
+    if (!ok) return;
+    const sel = Array.from(selected);
+    try {
+      const res = isLegacy
+        ? await api('/api/admin/tools/import', { method: 'POST', body: { tables: parsed.tables } })
+        : await api('/api/admin/tools/import', { method: 'POST', body: { backup: parsed, sections: sel } });
+      if (fileInput) fileInput.value = '';
+      const imp = res.imported || {};
+      const parts = Object.entries(imp).filter(([, v]) => v).map(([k, v]) => `${k}: ${v}`);
+      toast(`Restored${parts.length ? ' — ' + parts.join(', ') : ''}.`, 'ok');
+      loadTools();
+    } catch (err) { toast(err.message, 'error'); }
   });
+
+  // ----- Backup preview / selective restore dialog -----
+  const BACKUP_SECTION_LABELS = {
+    database: t('tools_section_database'),
+    settings: t('tools_section_settings'),
+    layouts: t('tools_section_layouts'),
+    theme: t('tools_section_theme'),
+    notes_content: t('tools_section_notes_content'),
+    media: t('tools_section_media'),
+  };
+
+  function backupSectionCount(parsed, sec) {
+    if (sec === 'database') {
+      const db = parsed.database || {};
+      const per = Object.entries(db).map(([t, r]) => `${t}: ${Array.isArray(r) ? r.length : 0}`).join(', ');
+      const total = Object.values(db).reduce((s, r) => s + (Array.isArray(r) ? r.length : 0), 0);
+      return `${total} rows${per ? ' (' + per + ')' : ''}`;
+    }
+    if (sec === 'settings') return `${Object.keys(parsed.settings || {}).length} settings`;
+    if (sec === 'layouts') return '1 layout';
+    if (sec === 'theme') return `${Object.keys(parsed.theme || {}).length} theme keys`;
+    if (sec === 'notes_content') return `${Object.keys(parsed.notes_content || {}).length} files`;
+    if (sec === 'media') return `${(parsed.media || []).length} files`;
+    return '';
+  }
+
+  function showBackupPreviewDialog(parsed, isLegacy, sections, selectedSet) {
+    const host = document.createElement('div');
+    host.innerHTML = `
+      <div class="wp-modal" id="wpBackupPreviewModal" role="dialog" aria-modal="true" aria-label="${t('tools_preview_title')}">
+        <div class="wp-modal-backdrop" data-close-modal="wpBackupPreviewModal"></div>
+        <div class="wp-modal-card">
+          <div class="wp-modal-head">
+            <h2>${t('tools_preview_title')}</h2>
+            <button type="button" class="wp-modal-close" data-close-modal="wpBackupPreviewModal">${adminSvgIcon('x')}</button>
+          </div>
+          <div class="wp-stack" style="max-height:340px;overflow:auto;border:1px solid var(--wp-border,#e5e7ea);border-radius:8px;padding:10px;">
+            ${sections.map(sec => {
+              const checked = selectedSet.has(sec) ? 'checked' : '';
+              return `<label class="wp-check" style="display:flex;align-items:center;gap:10px;padding:6px 4px;">
+                <input type="checkbox" data-section="${escHtml(sec)}" ${checked} />
+                <span style="flex:1;"><strong>${escHtml(BACKUP_SECTION_LABELS[sec] || sec)}</strong><br/><span class="wp-muted" style="font-size:12.5px;">${escHtml(backupSectionCount(parsed, sec))}</span></span>
+              </label>`;
+            }).join('')}
+            ${isLegacy ? '<p class="wp-muted" style="font-size:12.5px;">Legacy backup: all available tables will be restored.</p>' : ''}
+          </div>
+          <div class="wp-modal-foot">
+            <button type="button" class="wp-btn wp-btn-ghost" data-close-modal="wpBackupPreviewModal">${t('users_cancel')}</button>
+            <button type="button" class="wp-btn wp-btn-danger" id="wpBackupPreviewConfirm">${t('tools_preview_confirm')}</button>
+          </div>
+        </div>
+      </div>`;
+    document.body.appendChild(host);
+    const modal = host.firstElementChild;
+    const close = () => {
+      modal.remove();
+    };
+    return new Promise((resolve) => {
+      const apply = () => {
+        modal.querySelectorAll('input[data-section]').forEach((cb) => {
+          if (cb.checked) selectedSet.add(cb.dataset.section);
+          else selectedSet.delete(cb.dataset.section);
+        });
+        close();
+        resolve(true);
+      };
+      const cancel = () => { close(); resolve(false); };
+      modal.querySelectorAll('[data-close-modal="wpBackupPreviewModal"]').forEach((b) => { b.addEventListener('click', cancel); });
+      document.getElementById('wpBackupPreviewConfirm')?.addEventListener('click', apply);
+    });
+  }
+
+  function escHtml(str) {
+    const d = document.createElement('div');
+    d.textContent = str;
+    return d.innerHTML;
+  }
 }

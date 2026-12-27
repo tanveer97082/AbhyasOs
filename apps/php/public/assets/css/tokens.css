@@ -1,5 +1,5 @@
 /* ==================== AbhyasOS UNIFIED DESIGN TOKENS & 7-THEME SYSTEM ==================== */
-/* Single Source of Truth shared with apps/web/public/theme-palette.css & 10-study-layout.css */
+/* Single Source of Truth design tokens for the PHP portal. */
 
 :root {
   --radius-card: 16px;

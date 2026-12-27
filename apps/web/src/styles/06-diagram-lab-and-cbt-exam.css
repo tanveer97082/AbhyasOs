@@ -1,6 +1,0 @@
-/* Ordered modular stylesheet manifest for 06-diagram-lab-and-cbt-exam.css (preserves exact cascade order) */
-@import './06-diagram-lab-and-cbt-exam/01-diagram-lab-and-revision-feedback.css';
-@import './06-diagram-lab-and-cbt-exam/02-tests-screen-profile-and-ltr.css';
-@import './06-diagram-lab-and-cbt-exam/03-swipe-flashcards-and-match-pairs.css';
-@import './06-diagram-lab-and-cbt-exam/04-cbt-exam-shell-and-inputs.css';
-@import './06-diagram-lab-and-cbt-exam/05-cbt-palette-submit-and-analytics.css' layer(components);

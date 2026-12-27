@@ -68,7 +68,8 @@ service cloud.firestore {
 
     function isAdmin() {
       return isBootstrapAdmin() ||
-        (isVerified() && callerUserExists() && callerUserDoc().role == 'admin');
+        (isVerified() && callerUserExists() &&
+          callerUserDoc().role in ['admin', 'super_admin', 'owner']);
     }
 
     function isMentorUser() {

@@ -72,7 +72,7 @@ internal object AdminPanelFirestoreHelpers {
         if (liveRole.isNotBlank()) {
             GoogleSignInManager.setCachedUserRole(context, uid, liveRole)
         }
-        val confirmedAdmin = (liveRole == "admin" || liveRole == "owner") ||
+        val confirmedAdmin = (liveRole == "admin" || liveRole == "super_admin" || liveRole == "owner") ||
             (liveRole.isBlank() && isAllowlisted && GoogleSignInManager.isAdmin(context))
         if (!confirmedAdmin) {
             throw SecurityException("Admin access denied.")

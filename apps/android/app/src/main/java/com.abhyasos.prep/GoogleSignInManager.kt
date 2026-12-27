@@ -80,7 +80,12 @@ object GoogleSignInManager {
 
     private const val PREF_GOOGLE_PHONE = "google_auth_phone"
     private const val ROLE_SYNC_TTL_MS = 60_000L
-    private val STANDARD_ROLES = setOf("owner", "admin", "tutor", "mentor", "tester", "topper", "student")
+    /**
+     * Canonical user roles shared across Android, the web portal, and the PHP website.
+     * `super_admin` is the top-level role (matches PHP `role_permissions`). `owner` is kept
+     * as a legacy alias in sanitizeUserRole() so existing cached/Firestore roles keep working.
+     */
+    private val STANDARD_ROLES = setOf("super_admin", "admin", "tutor", "mentor", "tester", "topper", "student")
 
     @Volatile
     private var lastRoleSyncUid: String = ""
@@ -94,6 +99,7 @@ object GoogleSignInManager {
     fun sanitizeUserRole(rawRole: String?): String {
         val clean = rawRole?.trim()?.lowercase().orEmpty()
         return when {
+            clean == "owner" -> "super_admin" // legacy alias: Android's owner == PHP's super_admin
             clean in STANDARD_ROLES -> clean
             clean.startsWith("custom:") && clean.length in 8..48 -> clean
             else -> "student"
@@ -140,7 +146,7 @@ object GoogleSignInManager {
         val verified = isIdTokenEmailVerified(storedToken)
         val isAllowlistedAdmin = verified && email.isNotBlank() && adminEmails().contains(email)
         return when {
-            verified && cached == "owner" -> "owner"
+            verified && cached == "super_admin" -> "super_admin"
             isAllowlistedAdmin -> "admin"
             cached == "admin" && !verified -> "student"
             cached.isNotBlank() -> cached
@@ -281,7 +287,7 @@ object GoogleSignInManager {
         val email = tokenEmail.ifBlank { user.email.trim().lowercase() }
         if (email.isNotBlank() && adminEmails().contains(email)) return true
         val cachedRole = getCachedUserRole(context, user.uid)
-        return cachedRole == "admin" || cachedRole == "owner"
+        return cachedRole == "admin" || cachedRole == "super_admin"
     }
 
     suspend fun signInWithEmailPassword(

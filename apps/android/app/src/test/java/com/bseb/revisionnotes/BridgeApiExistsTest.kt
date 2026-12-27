@@ -14,8 +14,8 @@ import java.lang.reflect.Method
  * JVM + Robolectric smoke test: verifies the WebView JavascriptInterface
  * bridge methods exposed by MainActivity exist and are callable.
  *
- * The sync-and-manifest parity script (scripts/sync-and-manifest.mjs, BRIDGE AUDIT)
- * counts 176 bridge methods across all inner classes. This test guards against
+ * The prebuilt portal asset exposes these bridge APIs to Android WebView.
+ * This test guards against
  * accidental removal of a bridge method that the portal JS depends on.
  */
 @RunWith(RobolectricTestRunner::class)

@@ -1,0 +1,98 @@
+name: Deploy PHP to Oracle Cloud
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'apps/php/**'
+      - 'scripts/build-php-assets.mjs'
+      - '.github/workflows/deploy-oracle-php.yml'
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-oracle-php
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  deploy:
+    name: Build, Lint & Sync to Oracle Server 1
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up PHP 8.3
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.3'
+          extensions: pdo_mysql, mbstring, json
+
+      - name: Set up Node.js 24
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+
+      - name: Lint PHP files
+        run: find apps/php -name '*.php' -print0 | xargs -0 -n1 php -l
+
+      - name: Build PHP assets
+        run: |
+          npm ci --no-audit --no-fund
+          npm run build:php
+
+      - name: Configure SSH
+        env:
+          OCI_SSH_KEY: ${{ secrets.OCI_SSH_KEY }}
+          OCI_HOST: ${{ secrets.OCI_HOST }}
+        run: |
+          mkdir -p ~/.ssh
+          printf '%s\n' "$OCI_SSH_KEY" > ~/.ssh/oci_key
+          chmod 600 ~/.ssh/oci_key
+          ssh-keyscan -H "$OCI_HOST" >> ~/.ssh/known_hosts
+
+      - name: Sync apps/php to Oracle Server 1 (preserve .env, uploads, data, db, nginx)
+        env:
+          OCI_HOST: ${{ secrets.OCI_HOST }}
+          OCI_USER: ${{ secrets.OCI_USER }}
+        run: |
+          SSH_CMD="ssh -i ~/.ssh/oci_key -o StrictHostKeyChecking=yes -o ConnectTimeout=15"
+          REMOTE="${OCI_USER}@${OCI_HOST}:/var/www/abhyasos"
+
+          rsync -avz --delete -e "$SSH_CMD" \
+            apps/php/src/ "${REMOTE}/src/"
+
+          rsync -avz --delete -e "$SSH_CMD" \
+            apps/php/views/ "${REMOTE}/views/"
+
+          rsync -avz --delete -e "$SSH_CMD" \
+            apps/php/public/assets/ "${REMOTE}/public/assets/"
+
+          scp -i ~/.ssh/oci_key -o StrictHostKeyChecking=yes -o ConnectTimeout=15 \
+            apps/php/public/index.php "${REMOTE}/public/index.php"
+
+      - name: Fix permissions & reload PHP-FPM
+        env:
+          OCI_HOST: ${{ secrets.OCI_HOST }}
+          OCI_USER: ${{ secrets.OCI_USER }}
+        run: |
+          ssh -i ~/.ssh/oci_key -o StrictHostKeyChecking=yes -o ConnectTimeout=15 \
+            "${OCI_USER}@${OCI_HOST}" 'bash -s' <<'EOF'
+          set -euo pipefail
+          cd /var/www/abhyasos
+          sudo find src views public/assets -type d -exec chmod 755 {} +
+          sudo find src views public/assets -type f -exec chmod 644 {} +
+          sudo chmod 644 public/index.php
+          sudo chgrp -R www-data src views public/assets public/index.php
+          sudo systemctl reload php8.3-fpm
+          sudo nginx -t && sudo systemctl reload nginx
+          EOF
+
+      - name: Verify live health check
+        run: |
+          curl -fsS https://abhyasos.dpdns.org/api/health
+          echo ""

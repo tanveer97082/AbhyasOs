@@ -226,7 +226,7 @@ internal fun MainActivity.applyMediumLocalizationToChrome() {
         val studentChrome = isStudentChromeVisible()
         val roleLabelPrefix = if (!studentChrome) {
             when (GoogleSignInManager.getResolvedUserRole(this).trim().lowercase(Locale.US)) {
-                "owner" -> "👑 Owner"
+                "super_admin" -> "👑 Owner"
                 "admin" -> "🛡️ Admin"
                 "tutor" -> "👨‍🏫 Tutor"
                 "mentor" -> "🧭 Mentor"

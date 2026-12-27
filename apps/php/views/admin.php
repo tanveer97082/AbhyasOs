@@ -2,6 +2,7 @@
 declare(strict_types=1);
 
 use App\Support\Http;
+use App\Support\SessionService;
 
 /** @var string $pageTitle */
 
@@ -42,7 +43,10 @@ function adminSvgIcon(string $name, string $class = 'wp-svg'): string
         'callout' => '<circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/>',
         'eye' => '<path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/>',
         'split' => '<rect x="3" y="3" width="18" height="18" rx="2"/><line x1="12" y1="3" x2="12" y2="21"/>',
+        'layout' => '<rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/>',
         'edit' => '<path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/>',
+        'undo' => '<path d="M21 12a9 9 0 0 0-9-9 9 9 0 0 0-6 2.1"/><path d="M3 12h18"/><polyline points="21 12 15 18 21 24"/>',
+        'redo' => '<path d="M3 12a9 9 0 0 1 9-9 9 9 0 0 1 6 2.1"/><path d="M21 12H3"/><polyline points="3 12 9 18 3 24"/>',
         'check-circle' => '<path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/>',
     ];
     $d = $paths[$name] ?? $paths['dashboard'];
@@ -61,6 +65,7 @@ $menuItems = [
     ['id' => 'appearance', 'label' => 'Appearance & Flags', 'group' => 'System'],
     ['id' => 'tools', 'label' => 'Tools & Backup', 'group' => 'System'],
     ['id' => 'settings', 'label' => 'Settings', 'group' => 'System'],
+    ['id' => 'builder', 'label' => 'Page Builder', 'group' => 'System'],
 ];
 
 $classOptions = [
@@ -82,6 +87,7 @@ $classOptions = [
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title><?= Http::esc($pageTitle) ?></title>
+  <meta name="csrf-token" content="<?= Http::esc(SessionService::csrfToken()) ?>" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -100,7 +106,7 @@ $classOptions = [
         <span class="wp-brand-text">AbhyasOS</span>
       </a>
       <div class="wp-dropdown" id="wpNewMenu" hidden>
-        <button type="button" id="wpNewBtn" class="wp-bar-btn" aria-haspopup="true" aria-expanded="false">
+        <button type="button" id="wpNewBtn" class="wp-bar-btn" aria-haspopup="true" aria-expanded="false" title="Quick actions">
           <?= adminSvgIcon('plus', 'wp-svg wp-svg-sm') ?>
           <span id="wpNewBtnLabel">New</span>
           <?= adminSvgIcon('chevron-down', 'wp-svg wp-svg-xs') ?>
@@ -126,6 +132,9 @@ $classOptions = [
       </div>
     </div>
     <div class="wp-topbar-right">
+      <button type="button" id="wpCmdPaletteToggle" class="wp-bar-btn" aria-label="Command palette (Ctrl+K / Cmd+K)" title="Command palette (Ctrl+K / Cmd+K)">
+        <?= adminSvgIcon('search', 'wp-svg wp-svg-sm') ?>
+      </button>
       <button type="button" id="wpLangToggle" class="wp-bar-btn" title="Switch interface language">EN / हिं</button>
       <span id="wpHealthBadge" class="wp-bar-meta wp-hide-mobile">
         <?= adminSvgIcon('check-circle', 'wp-svg wp-svg-sm') ?>
@@ -223,43 +232,58 @@ $classOptions = [
       <section class="wp-panel" data-wp-panel="dashboard" hidden>
         <div id="wpGlanceGrid" class="wp-kpi-grid"></div>
         <div class="wp-grid-2">
-          <div class="wp-card wp-stack">
-            <div class="wp-card-head">
-              <div>
-                <h2 data-i18n="dashboard_quick_notice">Quick Notice</h2>
-                <p class="wp-muted" data-i18n="dashboard_quick_notice_desc">Publish an official BSEB, NEET, or JEE update straight to student feeds.</p>
-              </div>
-            </div>
-            <form id="wpQuickNoticeForm" class="wp-stack">
-              <label class="wp-field"><span data-i18n="dashboard_notice_title">Notice Title</span><input type="text" name="titleEn" required maxlength="300" placeholder="BSEB / NEET / JEE Update" /></label>
-              <div class="wp-grid-2">
-                <label class="wp-field"><span data-i18n="dashboard_category">Category</span><input type="text" name="category" value="Official Update" /></label>
-                <label class="wp-field"><span data-i18n="dashboard_circular_no">Circular No</span><input type="text" name="circularNo" placeholder="PR-420/2026" /></label>
-              </div>
-              <label class="wp-field"><span data-i18n="dashboard_official_url">Official URL</span><input type="url" name="url" placeholder="https://biharboardonline.bihar.gov.in/" /></label>
-              <label class="wp-field"><span data-i18n="dashboard_summary">Summary</span><textarea name="summaryEn" rows="3" placeholder="Concise notice summary..."></textarea></label>
-              <div class="wp-row-end">
-                <button type="submit" class="wp-btn wp-btn-primary" data-i18n="dashboard_publish_notice">
-                  <?= adminSvgIcon('feeds', 'wp-svg wp-svg-sm') ?>
-                  <span>Publish Notice</span>
-                </button>
-              </div>
-            </form>
-          </div>
-          <div class="wp-stack">
-            <div class="wp-card wp-stack">
+          <!-- Reorderable dashboard panels container (persisted in sessionStorage per admin) -->
+          <div id="wpDashboardPanels" class="wp-stack" data-wp-dashboard-panels>
+            <div class="wp-card wp-stack wp-dash-panel" data-wp-dash-panel="quick-notice">
               <div class="wp-card-head">
-                <h2 data-i18n="dashboard_recent_activity">Recent Activity</h2>
-                <button type="button" class="wp-btn wp-btn-ghost wp-btn-sm" data-quick-jump="tools" data-i18n="dashboard_audit_logs">Audit Logs</button>
+                <div>
+                  <h2 data-i18n="dashboard_quick_notice">Quick Notice</h2>
+                  <p class="wp-muted" data-i18n="dashboard_quick_notice_desc">Publish an official BSEB, NEET, or JEE update straight to student feeds.</p>
+                </div>
+                <span class="wp-badge wp-badge-neutral wp-dash-order-badge" title="Panel order">1</span>
+              </div>
+              <form id="wpQuickNoticeForm" class="wp-stack">
+                <label class="wp-field"><span data-i18n="dashboard_notice_title">Notice Title</span><input type="text" name="titleEn" required maxlength="300" placeholder="BSEB / NEET / JEE Update" /></label>
+                <div class="wp-grid-2">
+                  <label class="wp-field"><span data-i18n="dashboard_category">Category</span><input type="text" name="category" value="Official Update" /></label>
+                  <label class="wp-field"><span data-i18n="dashboard_circular_no">Circular No</span><input type="text" name="circularNo" placeholder="PR-420/2026" /></label>
+                </div>
+                <label class="wp-field"><span data-i18n="dashboard_official_url">Official URL</span><input type="url" name="url" placeholder="https://biharboardonline.bihar.gov.in/" /></label>
+                <label class="wp-field"><span data-i18n="dashboard_summary">Summary</span><textarea name="summaryEn" rows="3" placeholder="Concise notice summary..."></textarea></label>
+                <div class="wp-row-end">
+                  <button type="submit" class="wp-btn wp-btn-primary" data-i18n="dashboard_publish_notice" title="Publish notice (Ctrl+S / Cmd+S)">
+                    <?= adminSvgIcon('feeds', 'wp-svg wp-svg-sm') ?>
+                    <span>Publish Notice</span>
+                  </button>
+                </div>
+              </form>
+            </div>
+            <div class="wp-card wp-stack wp-dash-panel" data-wp-dash-panel="recent-activity">
+              <div class="wp-card-head">
+                <div>
+                  <h2 data-i18n="dashboard_recent_activity">Recent Activity</h2>
+                  <p class="wp-muted" data-i18n="dashboard_recent_activity_desc">Admin, CMS, and moderation actions.</p>
+                </div>
+                <span class="wp-badge wp-badge-neutral wp-dash-order-badge" title="Panel order">2</span>
               </div>
               <div id="wpRecentActivity" class="wp-feed-list"></div>
+              <div class="wp-row-end">
+                <button type="button" class="wp-btn wp-btn-ghost wp-btn-sm" data-quick-jump="tools" data-i18n="dashboard_audit_logs">Audit Logs</button>
+              </div>
             </div>
-            <div class="wp-card wp-stack">
+            <div class="wp-card wp-stack wp-dash-panel" data-wp-dash-panel="pending-reports">
               <div class="wp-card-head">
-                <h2 data-i18n="dashboard_pending_reports">Pending Reports</h2>
-                <button type="button" class="wp-btn wp-btn-ghost wp-btn-sm" data-quick-jump="reports" data-i18n="dashboard_review_all">Review All</button>
+                <div>
+                  <h2 data-i18n="dashboard_pending_reports">Pending Reports</h2>
+                  <p class="wp-muted" data-i18n="dashboard_pending_reports_desc">Flagged questions &amp; mistakes awaiting moderation.</p>
+                </div>
+                <span class="wp-badge wp-badge-warn wp-dash-pending-count" id="wpPendingCount" title="Pending reports">0</span>
+                <span class="wp-badge wp-badge-neutral wp-dash-order-badge" title="Panel order">3</span>
               </div>
               <div id="wpPendingReports" class="wp-feed-list"></div>
+              <div class="wp-row-end">
+                <button type="button" class="wp-btn wp-btn-ghost wp-btn-sm" data-quick-jump="reports" data-i18n="dashboard_review_all">Review All</button>
+              </div>
             </div>
           </div>
         </div>
@@ -315,9 +339,18 @@ $classOptions = [
             <label class="wp-field">
               <span data-i18n="cms_publish_status">Publish Status</span>
               <select name="status" id="cmsStatus">
-                <option value="published" data-i18n="cms_status_published">Published</option>
                 <option value="draft" data-i18n="cms_status_draft">Draft</option>
+                <option value="in-review" data-i18n="cms_status_in_review">In Review</option>
+                <option value="approved" data-i18n="cms_status_approved">Approved</option>
+                <option value="published" data-i18n="cms_status_published">Published</option>
+                <option value="scheduled" data-i18n="cms_status_scheduled">Scheduled</option>
+                <option value="archived" data-i18n="cms_status_archived">Archived</option>
+                <option value="trash" data-i18n="cms_status_trash">Trash</option>
               </select>
+            </label>
+            <label class="wp-field" id="cmsPublishAtField" style="display:none;">
+              <span data-i18n="cms_publish_at">Publish At</span>
+              <input type="datetime-local" name="publishAt" id="cmsPublishAt" />
             </label>
           </div>
           <label class="wp-field"><span data-i18n="cms_overview">Chapter Overview</span><textarea name="overview" id="cmsOverview" rows="2" placeholder="Short summary shown at the top of the chapter notes..."></textarea></label>
@@ -386,7 +419,7 @@ $classOptions = [
           </div>
 
           <div class="wp-row-end wp-sticky-save">
-            <button type="submit" class="wp-btn wp-btn-primary" data-i18n="cms_save_notes">
+            <button type="submit" class="wp-btn wp-btn-primary" data-i18n="cms_save_notes" title="Save chapter notes (Ctrl+S / Cmd+S)">
               <?= adminSvgIcon('save', 'wp-svg wp-svg-sm') ?>
               <span>Save Chapter Notes</span>
             </button>
@@ -486,7 +519,7 @@ $classOptions = [
             <button type="button" id="mcqBulkSaveBtn" class="wp-btn wp-btn-primary" data-i18n="mcq_save_tags">
               <?= adminSvgIcon('save', 'wp-svg wp-svg-sm') ?><span>Save Tags</span>
             </button>
-            <button type="button" id="mcqSaveAllBtn" class="wp-btn wp-btn-primary" data-i18n="mcq_save_all">
+            <button type="button" id="mcqSaveAllBtn" class="wp-btn wp-btn-primary" data-i18n="mcq_save_all" title="Save full chapter (Ctrl+S / Cmd+S)">
               <?= adminSvgIcon('check-circle', 'wp-svg wp-svg-sm') ?><span>Save Full Chapter</span>
             </button>
           </div>
@@ -531,9 +564,9 @@ $classOptions = [
                 <?= adminSvgIcon('upload') ?>
                 <strong data-i18n="media_choose_file">Choose a PDF or image file</strong>
                 <span id="mediaFileName" class="wp-muted" data-i18n="media_no_file">No file selected</span>
-                <input type="file" id="mediaFileInput" accept=".pdf,.png,.jpg,.jpeg,.webp" required />
+                <input type="file" id="mediaFileInput" accept=".pdf,.png,.jpg,.jpeg,.webp" multiple required />
               </label>
-              <button type="submit" class="wp-btn wp-btn-primary" data-i18n="media_upload_btn">Upload File</button>
+              <div id="mediaFilePreview" class="wp-media-preview"></div>
             </form>
             <div class="wp-divider"></div>
             <div class="wp-card-head">
@@ -753,11 +786,16 @@ $classOptions = [
             <label class="wp-field"><span data-i18n="appearance_cbt_count">Default CBT Question Count</span><input type="number" name="default_cbt_count" min="5" max="60" value="15" /></label>
           </div>
           <div class="wp-row-end">
-            <button type="submit" class="wp-btn wp-btn-primary" data-i18n="appearance_save">
+            <button type="submit" class="wp-btn wp-btn-primary" data-i18n="appearance_save" title="Save feature flags (Ctrl+S / Cmd+S)">
               <?= adminSvgIcon('save', 'wp-svg wp-svg-sm') ?><span>Save Feature Flags</span>
             </button>
           </div>
         </form>
+      </section>
+
+      <!-- 11. Page Builder (sub-phase 5.1 — builder foundation) -->
+      <section class="wp-panel" data-wp-panel="builder" hidden>
+        <div class="wp-builder-shell" id="wpBuilderRoot"></div>
       </section>
 
       <!-- 10. Tools & Backup -->
@@ -831,13 +869,31 @@ $classOptions = [
             </select>
           </label>
           <div class="wp-row-end">
-            <button type="submit" class="wp-btn wp-btn-primary" data-i18n="settings_save">
+            <button type="submit" class="wp-btn wp-btn-primary" data-i18n="settings_save" title="Save settings (Ctrl+S / Cmd+S)">
               <?= adminSvgIcon('save', 'wp-svg wp-svg-sm') ?><span>Save Settings</span>
             </button>
           </div>
         </form>
       </section>
     </main>
+  </div>
+
+  <!-- Command Palette (sub-phase 4.2) -->
+  <div id="wpCmdPalette" class="wp-cmd-palette" hidden role="dialog" aria-modal="true" aria-labelledby="wpCmdPaletteTitle" aria-describedby="wpCmdPaletteDesc">
+    <div class="wp-cmd-palette-backdrop" data-close-cmd-palette></div>
+    <div class="wp-cmd-palette-card">
+      <div class="wp-cmd-palette-head">
+        <h2 id="wpCmdPaletteTitle" data-i18n="cmd_palette_title">Command Palette</h2>
+        <p id="wpCmdPaletteDesc" class="wp-muted" data-i18n="cmd_palette_desc">Quick jump to chapters, users, settings, notices, and admin tasks</p>
+        <button type="button" class="wp-cmd-palette-close" data-close-cmd-palette aria-label="Close command palette"><?= adminSvgIcon('x') ?></button>
+      </div>
+      <div class="wp-cmd-palette-search" role="search" aria-label="Search admin sections">
+        <?= adminSvgIcon('search', 'wp-svg wp-svg-sm') ?>
+        <input type="search" id="wpCmdPaletteInput" autocomplete="off" spellcheck="false" placeholder="Jump to chapters, users, settings…" />
+      </div>
+      <p id="wpCmdPaletteEmpty" class="wp-cmd-palette-empty" hidden data-i18n="cmd_palette_empty">No matching admin sections</p>
+      <ul id="wpCmdPaletteResults" class="wp-cmd-palette-results" role="listbox" aria-label="Jump targets"></ul>
+    </div>
   </div>
 
   <!-- Modal: Edit User Role & Suspension -->

@@ -1,0 +1,594 @@
+<?php
+declare(strict_types=1);
+
+namespace App\Controllers\V1;
+
+use App\Config\Database;
+use App\Config\Env;
+use App\Middleware\AuthMiddleware;
+use App\Middleware\RoleMiddleware;
+use App\Support\AuditLogger;
+use App\Support\Catalog;
+use App\Support\Http;
+use App\Support\NotesRepository;
+
+/**
+ * Versioned API v1 — stable read contracts.
+ *
+ * Defines `/api/v1/*` contracts for notes, MCQs, notices, media, users/roles,
+ * reports, builder, and theme — with auth scopes, pagination, filtering, and
+ * consistent errors. Legacy `/api/*` routes remain untouched.
+ */
+final class AdminApiController
+{
+    public const VERSION = 'v1';
+    private const DEFAULT_LIMIT = 20;
+    private const MAX_LIMIT = 100;
+
+    private const ALLOWED_TIERS = ['foundation', 'board', 'neet', 'jee'];
+    private const LAYER_TO_TIER = [1 => 'foundation', 2 => 'board', 3 => 'neet', 4 => 'jee'];
+    private const EXT_TO_MIME = [
+        'pdf' => 'application/pdf',
+        'png' => 'image/png',
+        'jpg' => 'image/jpeg',
+        'jpeg' => 'image/jpeg',
+        'webp' => 'image/webp',
+    ];
+
+    /**
+     * Route a `/api/v1/*` request to the matching contract handler.
+     */
+    public function dispatch(string $path, string $method): never
+    {
+        $resource = trim(str_replace('/api/v1', '', $path), '/');
+        $isBuilderWrite = $resource === 'builder' && in_array($method, ['POST', 'PUT'], true);
+        if ($method !== 'GET' && !$isBuilderWrite) {
+            Http::error('Method not allowed. Use GET.', 405);
+        }
+
+        match (true) {
+            $resource === '' => $this->index(),
+            $resource === 'notes' => $this->notes(),
+            $resource === 'mcqs' => $this->mcqs(),
+            $resource === 'notices' => $this->notices(),
+            $resource === 'media' => $this->media(),
+            $resource === 'users' => $this->users(),
+            $resource === 'reports' => $this->reports(),
+            $resource === 'theme' => $this->theme(),
+            $resource === 'builder' => $method === 'GET' ? $this->builder() : $this->builder_save(),
+            default => Http::error('API endpoint not found.', 404),
+        };
+    }
+
+    /**
+     * GET /api/v1 — discovery root: lists available v1 resources and their contracts.
+     */
+    public function index(): never
+    {
+        Http::json([
+            'ok' => true,
+            'version' => self::VERSION,
+            'basePath' => '/api/v1',
+            'auth' => 'Session cookie or Bearer JWT (Authorization: Bearer <token>).',
+            'errors' => '{ ok: false, error: string, details?: array }. Validation 422, auth 401/403, not found 404.',
+            'pagination' => '{ page, limit, total, totalPages }',
+            'resources' => [
+                ['path' => '/api/v1/notes', 'method' => 'GET', 'auth' => 'requireUser', 'filters' => ['subject', 'class', 'status', 'q'], 'description' => 'List notes/chapters with pagination, filtering, and search.'],
+                ['path' => '/api/v1/mcqs', 'method' => 'GET', 'auth' => 'requireUser', 'filters' => ['tier', 'topic', 'difficulty', 'q'], 'description' => 'List MCQs with pagination, filtering, and search.'],
+                ['path' => '/api/v1/notices', 'method' => 'GET', 'auth' => 'requireUser', 'filters' => [], 'description' => 'List official notices with pagination.'],
+                ['path' => '/api/v1/media', 'method' => 'GET', 'auth' => 'requireUser', 'filters' => ['folder', 'mime'], 'description' => 'List uploaded media files with pagination, filtering.'],
+                ['path' => '/api/v1/users', 'method' => 'GET', 'auth' => 'requireCan(users.list) — manage_users', 'filters' => ['role', 'status', 'q'], 'description' => 'List users (admin only) with pagination, filtering.'],
+                ['path' => '/api/v1/reports', 'method' => 'GET', 'auth' => 'requireCan(reports.list) — moderate_reports', 'filters' => ['status', 'q'], 'description' => 'List moderation reports (admin only) with pagination.'],
+                ['path' => '/api/v1/theme', 'method' => 'GET', 'auth' => 'requireCan(settings.read) — manage_options', 'filters' => [], 'description' => 'Get theme settings.'],
+                ['path' => '/api/v1/builder', 'method' => 'GET', 'auth' => 'requireCan(settings.read) — manage_options', 'filters' => [], 'description' => 'Get page builder layout/schema.'],
+                ['path' => '/api/v1/builder', 'method' => 'POST|PUT', 'auth' => 'requireCan(settings.read) — manage_options', 'body' => '{ layout, version?, page? }', 'description' => 'Save page builder layout JSON to site_settings (builder_layout key).'],
+            ],
+        ]);
+    }
+
+    /**
+     * GET /api/v1/notes — list notes/chapters.
+     * Query: ?subject, ?class, ?status, ?q, ?page, ?limit
+     */
+    public function notes(): never
+    {
+        AuthMiddleware::requireUser();
+        $notes = new NotesRepository();
+        $subject = strtolower(trim((string) ($_GET['subject'] ?? '')));
+        $class = strtolower(trim((string) ($_GET['class'] ?? '')));
+        $status = strtolower(trim((string) ($_GET['status'] ?? '')));
+        $q = strtolower(trim((string) ($_GET['q'] ?? '')));
+
+        if ($status !== '' && !in_array($status, ['draft', 'published', 'scheduled', 'archived'], true)) {
+            Http::error('Invalid status filter. Use draft, published, scheduled, or archived.', 422);
+        }
+
+        $items = [];
+        foreach ($notes->subjectsIndex() as $row) {
+            if (!is_array($row)) {
+                continue;
+            }
+            $subjectId = (string) ($row['i'] ?? '');
+            if ($subjectId === '') {
+                continue;
+            }
+            $resolvedClass = Catalog::classForSubject($subjectId);
+            if ($class !== '' && $resolvedClass !== $class) {
+                continue;
+            }
+            if ($subject !== '' && !str_contains($subjectId, $subject)) {
+                continue;
+            }
+
+            foreach ($row['c'] ?? [] as $ch) {
+                if (!is_array($ch)) {
+                    continue;
+                }
+                $titleEn = (string) ($ch['e'] ?? '');
+                $titleHi = (string) ($ch['h'] ?? '');
+                if ($q !== '' && !str_contains(strtolower($titleEn . ' ' . $titleHi), $q)) {
+                    continue;
+                }
+                $file = (string) ($ch['f'] ?? '');
+                $publishStatus = null;
+                $mcqCount = null;
+                if ($status !== '' && $file !== '') {
+                    $chapter = $notes->readSafeJson($file);
+                    if (is_array($chapter)) {
+                        $publishStatus = (string) ($chapter['publishStatus'] ?? 'published');
+                        $mcqCount = is_array($chapter['mcqs'] ?? null) ? count($chapter['mcqs']) : 0;
+                    }
+                }
+                if ($status !== '' && $publishStatus !== $status) {
+                    continue;
+                }
+                $items[] = [
+                    'noteId' => (string) ($ch['i'] ?? ''),
+                    'subjectId' => $subjectId,
+                    'class' => $resolvedClass,
+                    'titleEn' => $titleEn,
+                    'titleHi' => $titleHi,
+                    'file' => $file,
+                    'publishStatus' => $publishStatus,
+                    'mcqCount' => $mcqCount,
+                ];
+            }
+        }
+
+        usort($items, static fn (array $a, array $b): int => strcmp((string) $a['titleEn'], (string) $b['titleEn']));
+        [$page, $limit] = $this->pageLimit();
+        $paginated = $this->paginate($items, $page, $limit);
+        Http::json(['ok' => true] + $paginated);
+    }
+
+    /**
+     * GET /api/v1/mcqs — list MCQs.
+     * Query: ?tier, ?topic, ?difficulty, ?q, ?page, ?limit
+     */
+    public function mcqs(): never
+    {
+        AuthMiddleware::requireUser();
+        $notes = new NotesRepository();
+        $tier = strtolower(trim((string) ($_GET['tier'] ?? '')));
+        $topic = strtolower(trim((string) ($_GET['topic'] ?? '')));
+        $difficulty = strtolower(trim((string) ($_GET['difficulty'] ?? '')));
+        $q = strtolower(trim((string) ($_GET['q'] ?? '')));
+
+        if ($tier !== '' && !in_array($tier, self::ALLOWED_TIERS, true)) {
+            Http::error('Invalid tier filter. Use foundation, board, neet, or jee.', 422);
+        }
+
+        $items = [];
+        foreach ($notes->subjectsIndex() as $row) {
+            if (!is_array($row)) {
+                continue;
+            }
+            $subjectId = (string) ($row['i'] ?? '');
+            foreach ($row['c'] ?? [] as $ch) {
+                if (!is_array($ch)) {
+                    continue;
+                }
+                $file = (string) ($ch['f'] ?? '');
+                if ($file === '') {
+                    continue;
+                }
+                $chapter = $notes->readSafeJson($file);
+                if (!is_array($chapter) || !is_array($chapter['mcqs'] ?? null)) {
+                    continue;
+                }
+                $chapterId = (int) ($ch['i'] ?? $chapter['id'] ?? 0);
+                foreach ($chapter['mcqs'] as $m) {
+                    if (!is_array($m)) {
+                        continue;
+                    }
+                    $mLayer = (int) ($m['layer'] ?? 0);
+                    $mTier = self::LAYER_TO_TIER[$mLayer] ?? '';
+                    if ($tier !== '' && $mTier !== $tier) {
+                        continue;
+                    }
+                    $mTopic = strtolower((string) ($m['topicId'] ?? ''));
+                    if ($topic !== '' && !str_contains($mTopic, $topic)) {
+                        continue;
+                    }
+                    $mDifficulty = strtolower((string) ($m['difficulty'] ?? ''));
+                    if ($difficulty !== '' && $mDifficulty !== $difficulty) {
+                        continue;
+                    }
+                    $haystack = strtolower((string) ($m['questionEn'] ?? $m['question'] ?? ''));
+                    if ($q !== '' && !str_contains($haystack, $q)) {
+                        continue;
+                    }
+                    $options = is_array($m['optionsEn'] ?? null)
+                        ? $m['optionsEn']
+                        : (is_array($m['options'] ?? null) ? $m['options'] : []);
+                    $items[] = [
+                        'mcqId' => (string) ($m['id'] ?? ''),
+                        'chapterId' => $chapterId,
+                        'subjectId' => $subjectId,
+                        'class' => Catalog::classForSubject($subjectId),
+                        'tier' => $mTier,
+                        'difficulty' => $mDifficulty,
+                        'topicId' => (string) ($m['topicId'] ?? ''),
+                        'question' => (string) ($m['questionEn'] ?? $m['question'] ?? ''),
+                        'options' => array_values($options),
+                    ];
+                }
+            }
+        }
+
+        [$page, $limit] = $this->pageLimit();
+        $paginated = $this->paginate($items, $page, $limit);
+        Http::json(['ok' => true] + $paginated);
+    }
+
+    /**
+     * GET /api/v1/notices — list official notices.
+     * Query: ?page, ?limit
+     */
+    public function notices(): never
+    {
+        AuthMiddleware::requireUser();
+        $notes = new NotesRepository();
+        $data = $notes->readSafeJson('bseb_2027_notices.json');
+        $items = is_array($data) ? $data : [];
+
+        $normalized = [];
+        foreach ($items as $n) {
+            if (!is_array($n)) {
+                continue;
+            }
+            $normalized[] = [
+                'id' => (string) ($n['id'] ?? ''),
+                'issuedDate' => (string) ($n['issuedDate'] ?? ''),
+                'category' => (string) ($n['category'] ?? ''),
+                'circularNo' => (string) ($n['circularNo'] ?? ''),
+                'titleEn' => (string) ($n['titleEn'] ?? ''),
+                'titleHi' => (string) ($n['titleHi'] ?? ''),
+                'summaryEn' => (string) ($n['summaryEn'] ?? ''),
+                'url' => (string) ($n['url'] ?? ''),
+                'pdfUrl' => (string) ($n['pdfUrl'] ?? ''),
+            ];
+        }
+
+        [$page, $limit] = $this->pageLimit();
+        $paginated = $this->paginate($normalized, $page, $limit);
+        Http::json(['ok' => true] + $paginated);
+    }
+
+    /**
+     * GET /api/v1/media — list uploaded media files.
+     * Query: ?folder, ?mime, ?page, ?limit
+     */
+    public function media(): never
+    {
+        AuthMiddleware::requireUser();
+        $folder = strtolower(trim((string) ($_GET['folder'] ?? '')));
+        $mime = strtolower(trim((string) ($_GET['mime'] ?? '')));
+
+        $uploadDir = Env::baseDir() . '/public/uploads';
+        $items = [];
+        if (is_dir($uploadDir)) {
+            foreach (scandir($uploadDir) ?: [] as $name) {
+                if ($name === '.' || $name === '..' || str_starts_with($name, '.')) {
+                    continue;
+                }
+                $full = $uploadDir . DIRECTORY_SEPARATOR . $name;
+                if (!is_file($full)) {
+                    continue;
+                }
+                if ($folder !== '' && !str_starts_with(strtolower($name), $folder)) {
+                    continue;
+                }
+                if ($mime !== '') {
+                    $ext = strtolower(pathinfo($name, PATHINFO_EXTENSION));
+                    $resolvedMime = self::EXT_TO_MIME[$ext] ?? '';
+                    if ($resolvedMime !== $mime && $ext !== $mime) {
+                        continue;
+                    }
+                }
+                $items[] = [
+                    'name' => $name,
+                    'url' => '/uploads/' . rawurlencode($name),
+                    'sizeBytes' => filesize($full) ?: 0,
+                    'mime' => mime_content_type($full) ?: (self::EXT_TO_MIME[strtolower(pathinfo($name, PATHINFO_EXTENSION))] ?? 'application/octet-stream'),
+                    'modifiedAt' => date('Y-m-d H:i', filemtime($full) ?: time()),
+                ];
+            }
+        }
+
+        usort($items, static fn (array $a, array $b): int => strcmp((string) $b['modifiedAt'], (string) $a['modifiedAt']));
+        [$page, $limit] = $this->pageLimit();
+        $paginated = $this->paginate($items, $page, $limit);
+        Http::json(['ok' => true] + $paginated);
+    }
+
+    /**
+     * GET /api/v1/users — list users (admin only).
+     * Query: ?role, ?status (active|banned), ?q, ?page, ?limit
+     */
+    public function users(): never
+    {
+        RoleMiddleware::requireCan('users.list');
+        $pdo = Database::pdo();
+        $q = strtolower(trim((string) ($_GET['q'] ?? '')));
+        $role = strtolower(trim((string) ($_GET['role'] ?? '')));
+        $status = strtolower(trim((string) ($_GET['status'] ?? '')));
+
+        $where = [];
+        $params = [];
+        if ($q !== '') {
+            $where[] = '(LOWER(name) LIKE :q OR LOWER(email) LIKE :q)';
+            $params[':q'] = '%' . $q . '%';
+        }
+        if ($role !== '' && preg_match('/^[a-z0-9_]{2,48}$/', $role) === 1) {
+            $where[] = 'role = :role';
+            $params[':role'] = $role;
+        }
+        if ($status === 'banned') {
+            $where[] = 'is_banned = 1';
+        } elseif ($status === 'active') {
+            $where[] = 'is_banned = 0';
+        } elseif ($status !== '') {
+            Http::error('Invalid status filter. Use active or banned.', 422);
+        }
+
+        $fragment = $where !== [] ? ' WHERE ' . implode(' AND ', $where) : '';
+        $countStmt = $pdo->prepare('SELECT COUNT(*) FROM users' . $fragment);
+        $countStmt->execute($params);
+        $total = (int) $countStmt->fetchColumn();
+
+        [$page, $limit] = $this->pageLimit();
+        $params[':limit'] = $limit;
+        $params[':offset'] = ($page - 1) * $limit;
+        $sql = 'SELECT id, name, email, role, is_banned, ban_reason, student_class, board, medium, created_at
+                FROM users' . $fragment . ' ORDER BY created_at DESC LIMIT :limit OFFSET :offset';
+        $stmt = $pdo->prepare($sql);
+        $stmt->execute($params);
+        $rows = $stmt->fetchAll();
+        foreach ($rows as &$u) {
+            $u['role'] = RoleMiddleware::normalizeRole((string) ($u['role'] ?? 'student'));
+            $u['is_banned'] = (int) ($u['is_banned'] ?? 0) === 1;
+        }
+        unset($u);
+
+        Http::json([
+            'ok' => true,
+            'items' => $rows,
+            'meta' => $this->meta($page, $limit, $total),
+        ]);
+    }
+
+    /**
+     * GET /api/v1/reports — list moderation reports (admin only).
+     * Query: ?status, ?q, ?page, ?limit
+     */
+    public function reports(): never
+    {
+        RoleMiddleware::requireCan('reports.list');
+        $pdo = Database::pdo();
+        $status = strtolower(trim((string) ($_GET['status'] ?? '')));
+        $q = strtolower(trim((string) ($_GET['q'] ?? '')));
+
+        $where = [];
+        $params = [];
+        if ($status !== '' && in_array($status, ['pending', 'approved', 'rejected', 'resolved'], true)) {
+            $where[] = 'r.status = :st';
+            $params[':st'] = $status;
+        } elseif ($status !== '') {
+            Http::error('Invalid status filter. Use pending, approved, rejected, or resolved.', 422);
+        }
+        if ($q !== '') {
+            $where[] = '(LOWER(r.message) LIKE :q OR LOWER(r.item_ref) LIKE :q)';
+            $params[':q'] = '%' . $q . '%';
+        }
+
+        $fragment = $where !== [] ? ' WHERE ' . implode(' AND ', $where) : '';
+        $countStmt = $pdo->prepare('SELECT COUNT(*) FROM content_reports r' . $fragment);
+        $countStmt->execute($params);
+        $total = (int) $countStmt->fetchColumn();
+
+        [$page, $limit] = $this->pageLimit();
+        $params[':limit'] = $limit;
+        $params[':offset'] = ($page - 1) * $limit;
+        $sql = 'SELECT r.id, r.target_type, r.subject_id, r.chapter_id, r.item_ref, r.reason, r.message, r.status, r.resolution_note, r.created_at, u.name AS reporter_name
+                FROM content_reports r LEFT JOIN users u ON u.id = r.reporter_id' . $fragment . ' ORDER BY r.created_at DESC LIMIT :limit OFFSET :offset';
+        $stmt = $pdo->prepare($sql);
+        $stmt->execute($params);
+        $rows = $stmt->fetchAll();
+
+        Http::json([
+            'ok' => true,
+            'items' => $rows,
+            'meta' => $this->meta($page, $limit, $total),
+        ]);
+    }
+
+    /**
+     * GET /api/v1/theme — get theme settings (staff only).
+     */
+    public function theme(): never
+    {
+        RoleMiddleware::requireCan('settings.read');
+        $pdo = Database::pdo();
+        $rows = $pdo->query('SELECT setting_key, setting_value FROM site_settings')->fetchAll();
+        $map = [];
+        foreach ($rows as $r) {
+            $map[(string) $r['setting_key']] = (string) $r['setting_value'];
+        }
+        $themeKeys = ['default_theme', 'site_logo', 'site_favicon', 'site_title', 'default_language'];
+        $theme = [];
+        foreach ($themeKeys as $k) {
+            if (isset($map[$k])) {
+                $theme[$k] = $map[$k];
+            }
+        }
+        if ($theme === []) {
+            $theme = ['default_theme' => 'light', 'site_title' => 'AbhyasOS', 'default_language' => 'hi'];
+        }
+
+        Http::json([
+            'ok' => true,
+            'theme' => $theme,
+            'settings' => $map,
+        ]);
+    }
+
+    /**
+     * GET /api/v1/builder — get page builder layout/schema (staff only).
+     */
+    public function builder(): never
+    {
+        RoleMiddleware::requireCan('settings.read');
+        $pdo = Database::pdo();
+        $rows = $pdo->query('SELECT setting_key, setting_value FROM site_settings')->fetchAll();
+        $map = [];
+        foreach ($rows as $r) {
+            $map[(string) $r['setting_key']] = (string) $r['setting_value'];
+        }
+
+        $layout = null;
+        if (isset($map['builder_layout'])) {
+            $decoded = json_decode($map['builder_layout'], true);
+            $layout = is_array($decoded) ? $decoded : null;
+        }
+        if ($layout === null) {
+            $layout = [
+                'version' => '1.0.0',
+                'page' => 'home',
+                'widgets' => [
+                    ['type' => 'heading', 'props' => ['text' => 'AbhyasOS', 'level' => 1]],
+                    ['type' => 'notice', 'props' => ['message' => 'Welcome to AbhyasOS Admin']],
+                ],
+            ];
+        }
+
+        Http::json([
+            'ok' => true,
+            'builder' => [
+                'version' => '1.0.0',
+                'source' => isset($map['builder_layout']) ? 'settings' : 'default',
+                'layout' => $layout,
+            ],
+        ]);
+    }
+
+    /**
+     * POST|PUT /api/v1/builder — persist page builder layout JSON to site_settings.
+     * Body: { layout: array, version?: string, page?: string }
+     * Minimal (no schema validation — schema validation is sub-phase 5.3).
+     */
+    public function builder_save(): never
+    {
+        $actor = RoleMiddleware::requireCan('settings.read');
+        $pdo = Database::pdo();
+        $body = Http::jsonBody();
+        $layout = $body['layout'] ?? null;
+        if (!is_array($layout)) {
+            Http::error('Invalid or missing "layout" array in request body.', 422);
+        }
+        $version = is_string($body['version'] ?? null) && $body['version'] !== '' ? $body['version'] : '1.0.0';
+        $page = is_string($body['page'] ?? null) && $body['page'] !== '' ? $body['page'] : 'home';
+        $payload = ['version' => $version, 'page' => $page, 'widgets' => array_values($layout)];
+        $json = json_encode($payload, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_INVALID_UTF8_SUBSTITUTE);
+        if ($json === false) {
+            Http::error('Failed to serialize layout.', 500);
+        }
+        $driver = Database::driver();
+        $stmt = $pdo->prepare('UPDATE site_settings SET setting_value = :v, updated_at = datetime(\'now\') WHERE setting_key = :k');
+        $stmt->execute([':k' => 'builder_layout', ':v' => $json]);
+        if ($stmt->rowCount() === 0) {
+            $sql = $driver === 'mysql'
+                ? 'INSERT INTO site_settings (setting_key, setting_value) VALUES (:k, :v)'
+                : 'INSERT OR IGNORE INTO site_settings (setting_key, setting_value) VALUES (:k, :v)';
+            $stmt = $pdo->prepare($sql);
+            $stmt->execute([':k' => 'builder_layout', ':v' => $json]);
+        }
+
+        AuditLogger::record($actor, 'builder.layout_save', 'settings', 'builder_layout', [
+            'version' => $version,
+            'page' => $page,
+            'widgets' => count($layout),
+        ], null, 'page builder layout saved');
+
+        Http::json([
+            'ok' => true,
+            'builder' => [
+                'version' => $version,
+                'source' => 'settings',
+                'layout' => $payload,
+            ],
+        ]);
+    }
+
+    /**
+     * @return array{0: int, 1: int}
+     */
+    private function pageLimit(): array
+    {
+        $page = (int) ($_GET['page'] ?? 1);
+        $limit = (int) ($_GET['limit'] ?? self::DEFAULT_LIMIT);
+        if ($page < 1) {
+            $page = 1;
+        }
+        if ($limit < 1) {
+            $limit = self::DEFAULT_LIMIT;
+        }
+        if ($limit > self::MAX_LIMIT) {
+            $limit = self::MAX_LIMIT;
+        }
+        return [$page, $limit];
+    }
+
+    /**
+     * @param array<int, mixed> $items
+     * @return array{items: array<int, mixed>, meta: array{page: int, limit: int, total: int, totalPages: int}}
+     */
+    private function paginate(array $items, int $page, int $limit): array
+    {
+        $total = count($items);
+        $totalPages = (int) ceil($total / max(1, $limit));
+        if ($totalPages === 0) {
+            $totalPages = 1;
+        }
+        if ($page > $totalPages) {
+            $page = $totalPages;
+        }
+        $offset = ($page - 1) * $limit;
+        return [
+            'items' => array_values(array_slice($items, $offset, $limit, true)),
+            'meta' => $this->meta($page, $limit, $total),
+        ];
+    }
+
+    /**
+     * @return array{page: int, limit: int, total: int, totalPages: int}
+     */
+    private function meta(int $page, int $limit, int $total): array
+    {
+        $totalPages = (int) ceil($total / max(1, $limit));
+        if ($totalPages === 0) {
+            $totalPages = 1;
+        }
+        return ['page' => $page, 'limit' => $limit, 'total' => $total, 'totalPages' => $totalPages];
+    }
+}

@@ -28,6 +28,9 @@ class SettingsActivity : AppCompatActivity() {
     internal var latestRelease: GitHubReleaseInfo? = null
     internal var pendingInstallApkFile: File? = null
     internal var isUpdatingToggleUi: Boolean = false
+    // Retains the native admin (Master Owner) control panel scroll position so
+    // reopening the panel after rotation/back navigation restores the last scroll.
+    internal var adminPanelScrollY: Int = 0
 
     internal val subjectCatalog = listOf(
         Triple("biology", "जीव विज्ञान (Biology)", "Biology (जीव विज्ञान)"),

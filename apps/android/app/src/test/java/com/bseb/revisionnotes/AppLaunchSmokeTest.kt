@@ -60,8 +60,9 @@ class AppLaunchSmokeTest {
             assertTrue("${summary.id} must have units", summary.units.isNotEmpty())
             assertTrue("${summary.id} must have chapterSummaries", summary.chapterSummaries.isNotEmpty())
         }
-        // Post-seed-shrink: chapter bodies ship via Offline Library packs /
-        // live Worker, not APK assets — loading must not crash when absent.
+        // Post-seed-shrink: chapter bodies are fetched live from the PHP
+        // server by the portal, not shipped in APK assets — native loading
+        // must not crash when a body is absent locally.
         val first = subjects.first()
         val loaded = repo.getSubjectFull(first.id, setOf(first.chapterSummaries.first().id))
         assertTrue("getSubjectFull must not crash post-shrink", loaded.chapters.size <= 1)

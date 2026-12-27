@@ -12,11 +12,9 @@
  *    a. difficulty: trim + lowercase values in the canonical set
  *       {easy, medium, hard, vvi, ncert} (Easy->easy, Medium->medium,
  *       Hard->hard). Unknown values (e.g. "normal") left untouched + reported.
- *       Consumer check (apps/web): DifficultyMode='board'|'ncert'|'vvi' and
- *       classifyMcqLayer() lowercases difficulty/source before matching, and
- *       the only exact-match UI filter compares against lowercase
- *       'ncert'/'vvi'/'pyq'/'expected2027' — lowercase canonical is the
- *       jointly supported case (class-notes banks already lowercase).
+ *       Consumer contract: difficulty/source are matched in lowercase; the
+ *       exact-match UI filter compares against lowercase
+ *       'ncert'/'vvi'/'pyq'/'expected2027' (class-notes banks already lowercase).
  *    b. source: ONLY obvious case/whitespace/punctuation variants of the same
  *       label are merged (explicit map below: "NCERT Exemplar" ->
  *       "ncert-exemplar"); other labels are retained verbatim (provenance
@@ -30,8 +28,7 @@
  *    d. model_papers longQuestions only: answerPoints <- answer,
  *       answerPointsEn <- answerEn when canonical absent/empty. String
  *       values are wrapped in a one-element array because the canonical
- *       type is string[] (packages/shared/types/appTypes.ts SubjectiveItem)
- *       and app consumers call .map/.join on it. Legacy keys kept.
+ *       type is string[] and app consumers call .map/.join on it. Legacy keys kept.
  *  - english, hindi, urdu, physics (root legacy migration, additive copy):
  *    e. MCQ: explanation <- exp, explanationEn <- expEn when present and
  *       canonical absent/empty. SQ/LQ: answerPoints <- a|answer,
@@ -39,7 +36,7 @@
  *       Legacy keys kept. No other fields touched in these groups.
  *
  * Idempotent: a second non-dry run makes 0 changes.
- * Usage: node scripts/normalize-content-schema.mjs --dir <notes-publish>
+ * Usage: node scripts/normalize-content-schema.mjs --dir <notes_data-root>
  *          [--dry-run] [--report <path>]
  * Default mode without --dry-run APPLIES changes in place. --dry-run prints
  * counts and writes nothing (report file still written if --report given;
@@ -65,12 +62,12 @@ function fail(msg) {
   process.exit(1);
 }
 if (process.argv.includes('--help') || process.argv.includes('-h')) {
-  console.log('Usage: node scripts/normalize-content-schema.mjs --dir <notes-publish> [--dry-run] [--report <path>]');
+  console.log('Usage: node scripts/normalize-content-schema.mjs --dir <notes_data-root> [--dry-run] [--report <path>]');
   process.exit(0);
 }
 const dryRun = process.argv.includes('--dry-run');
-const DIR = path.resolve(argValue('--dir') || process.env.PUBLISH_SOURCE_DIR || '');
-if (!DIR || !fs.existsSync(DIR)) fail(`--dir <notes-publish> required and must exist (got "${argValue('--dir') || DIR}")`);
+const DIR = path.resolve(argValue('--dir') || process.env.NOTES_DATA_DIR || '');
+if (!DIR || !fs.existsSync(DIR)) fail(`--dir <notes_data-root> required and must exist (got "${argValue('--dir') || DIR}")`);
 const REPORT = argValue('--report') ? path.resolve(argValue('--report')) : '';
 
 function isPresent(v) {

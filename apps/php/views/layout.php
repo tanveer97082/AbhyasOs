@@ -3,6 +3,7 @@ declare(strict_types=1);
 
 use App\Support\Catalog;
 use App\Support\Http;
+use App\Support\SessionService;
 
 /** @var string $activePage */
 /** @var string $pageTitle */
@@ -158,7 +159,7 @@ $siteLogoUrl = trim((string) ($siteSettings['site_logo'] ?? ''));
   <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js" defer></script>
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
   <meta name="apple-mobile-web-app-title" content="AbhyasOS" />
-  <meta name="csrf-token" content="" />
+  <meta name="csrf-token" content="<?= Http::esc(SessionService::csrfToken()) ?>" />
 </head>
 <body data-page="<?= Http::esc($activePage) ?>" data-guest-access="<?= ($guestAccessEnabled ?? true) ? '1' : '0' ?>">
   <header class="topbar">

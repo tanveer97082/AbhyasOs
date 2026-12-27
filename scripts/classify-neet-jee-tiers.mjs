@@ -3,7 +3,7 @@
  * classify-neet-jee-tiers.mjs — Phase 5 structural deduplication & quality tiering.
  *
  * Reads all 12 `neet_jee_bank/*.json` files under `--dir <notes_data-root>`
- * (default `$PUBLISH_SOURCE_DIR` or `$TMPDIR/notes-publish`), computes a
+ * (default `$NOTES_DATA_DIR` or `apps/php/data/notes_data`), computes a
  * deterministic `stemClusterId` from the normalized 120-char primary stem
  * prefix (Hindi/English) + per-file cluster size, and assigns an additive
  * `qualityTier` ("high_yield" | "core" | "drill") without deleting any
@@ -14,7 +14,6 @@
  */
 import crypto from 'node:crypto';
 import fs from 'node:fs';
-import os from 'node:os';
 import path from 'node:path';
 
 function argValue(name) {
@@ -25,8 +24,8 @@ function argValue(name) {
 const dryRun = process.argv.includes('--dry-run');
 const baseDir = path.resolve(
   argValue('--dir') ||
-    process.env.PUBLISH_SOURCE_DIR ||
-    path.join(process.env.TMPDIR || os.tmpdir(), 'notes-publish'),
+    process.env.NOTES_DATA_DIR ||
+    path.join(process.cwd(), 'apps', 'php', 'data', 'notes_data'),
 );
 const bankDir = path.join(baseDir, 'neet_jee_bank');
 

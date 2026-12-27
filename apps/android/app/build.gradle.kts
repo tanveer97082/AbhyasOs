@@ -202,7 +202,7 @@ android {
     }
 
     // Core-only notes_data (~1.3 MB) ships inside the APK for instant offline launch;
-    // full class bundles download on demand via ClassBundleManager (R2 / Worker API).
+    // full chapter files are fetched on open directly from the PHP server (no in-app packs).
     testOptions {
         unitTests {
             isIncludeAndroidResources = true

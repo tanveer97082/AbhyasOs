@@ -20,6 +20,7 @@ function switchTab(tab) {
   else if (tab === 'reports') loadReports();
   else if (tab === 'appearance' || tab === 'settings') loadSettings();
   else if (tab === 'tools') loadTools();
+  else if (tab === 'builder') initBuilder();
 }
 
 function applyAuthUi(overview = null) {
@@ -44,6 +45,7 @@ function applyAuthUi(overview = null) {
 
   allowedTabs = overview.permissions || ['dashboard'];
   currentCaps = overview.capabilities || [];
+  currentCan = overview.can && typeof overview.can === 'object' ? overview.can : {};
   gate.hidden = true;
   authLabel.textContent = dict.logOut;
   roleBadge.hidden = false;
@@ -108,18 +110,15 @@ function renderDashboard(ov) {
   const m = ov.metrics || {};
   const grid = document.getElementById('wpGlanceGrid');
   clear(grid);
-  for (const [label, val] of [
-    [t('kpi_total_students'), m.users ?? 0],
-    [t('kpi_active_teachers'), m.activeTeachers ?? 0],
-    [t('kpi_indexed_chapters'), m.indexedChapters ?? 0],
-    [t('kpi_today_quizzes'), m.todayQuizzes ?? 0],
-    [t('kpi_total_quizzes'), m.submittedQuizzes ?? 0],
-    [t('kpi_pending_reports'), m.pendingReports ?? 0],
-    [t('kpi_active_teams'), m.teams ?? 0],
-    [t('kpi_avg_accuracy'), `${m.avgAccuracyPct ?? 0}%`],
-  ]) {
+
+  // Role-based KPI strip: show only cards the current admin has capability for.
+  const visibleKpis = DASHBOARD_KPIS.filter((k) => k.cap === null || currentCaps.includes(k.cap));
+  for (const kpi of visibleKpis) {
+    let val = m[kpi.key];
+    if (kpi.pct) val = `${Number(val ?? 0)}%`;
+    else if (val == null) val = 0;
     grid.appendChild(el('div', { class: 'wp-kpi' },
-      el('span', { class: 'wp-kpi-label', text: label }),
+      el('span', { class: 'wp-kpi-label', text: t(kpi.labelKey) }),
       el('strong', { class: 'wp-kpi-val', text: String(val) })
     ));
   }
@@ -150,9 +149,24 @@ function renderDashboard(ov) {
   }
   if (!(ov.pendingReports || []).length) pr.appendChild(renderEmpty('All caught up', 'No pending question or mistake reports right now.'));
 
+  // Pending count badge on the Pending Reports panel (consistent across panels).
+  const pendingBadge = document.getElementById('wpPendingCount');
+  if (pendingBadge) pendingBadge.textContent = String(m.pendingReports ?? 0);
+
+  // Role-based panel visibility + persisted reorder of the existing panel nodes.
+  const panelsBox = document.getElementById('wpDashboardPanels');
+  if (panelsBox) {
+    document.querySelectorAll('[data-wp-dash-panel]').forEach((panel) => {
+      const cfg = DASHBOARD_PANELS.find((p) => p.id === panel.dataset.wpDashPanel);
+      const hidden = cfg && cfg.cap !== null && !currentCaps.includes(cfg.cap);
+      panel.hidden = hidden;
+    });
+    applyDashboardPanelOrder();
+  }
+
   loadedTeams = ov.teams || [];
   const teamsBox = document.getElementById('wpTeamsTable');
-  if (teamsBox) {
+  if (teamsBox && currentCaps.includes('manage_teams')) {
     clear(teamsBox);
     if (!loadedTeams.length) {
       teamsBox.appendChild(renderEmpty('No active teams yet', 'Create a team or batch above to share an invite code with students.'));
@@ -183,11 +197,11 @@ function renderDashboard(ov) {
           }, svgIcon('trash', 'wp-svg wp-svg-xs'), t('btn_delete'))
         );
         tbody.appendChild(el('tr', {},
-          el('td', {}, el('code', { class: 'wp-code', text: t.code })),
-          el('td', { text: t.name }),
-          el('td', { text: `${t.class_id} · ${t.subject_id} · ${t.tier || 'board'}` }),
-          el('td', { class: 'wp-num-col', text: `${t.member_count ?? 0}/${t.max_members ?? 50}` }),
-          el('td', {}, acts)
+          el('td', { 'data-label': t('tbl_code') }, el('code', { class: 'wp-code', text: t.code })),
+          el('td', { 'data-label': t('tbl_team_name') }, { text: t.name }),
+          el('td', { 'data-label': t('tbl_track') }, { text: `${t.class_id} · ${t.subject_id} · ${t.tier || 'board'}` }),
+          el('td', { 'data-label': t('tbl_members'), class: 'wp-num-col', text: `${t.member_count ?? 0}/${t.max_members ?? 50}` }),
+          el('td', { 'data-label': t('users_table_actions') }, acts)
         ));
       }
       teamsBox.appendChild(el('div', { class: 'wp-table-wrap' },
@@ -203,7 +217,38 @@ function renderDashboard(ov) {
         )
       ));
     }
+  } else if (teamsBox) {
+    teamsBox.hidden = true;
   }
+}
+
+function applyDashboardPanelOrder() {
+  const panelsBox = document.getElementById('wpDashboardPanels');
+  if (!panelsBox) return;
+  const order = loadDashboardPanelOrder();
+  const panelById = new Map();
+  document.querySelectorAll('[data-wp-dash-panel]').forEach((c) => { panelById.set(c.dataset.wpDashPanel, c); });
+  const frag = document.createDocumentFragment();
+  for (const pid of order) {
+    const c = panelById.get(pid);
+    if (c) frag.appendChild(c);
+  }
+  // Append any not in saved order at the end.
+  document.querySelectorAll('[data-wp-dash-panel]').forEach((c) => {
+    if (!order.includes(c.dataset.wpDashPanel)) frag.appendChild(c);
+  });
+  panelsBox.appendChild(frag);
+  updateOrderBadges();
+}
+
+function updateOrderBadges() {
+  let n = 0;
+  document.querySelectorAll('[data-wp-dash-panel]').forEach((c) => {
+    if (c.hidden) return;
+    n++;
+    const b = c.querySelector('.wp-dash-order-badge');
+    if (b) b.textContent = String(n);
+  });
 }
 
 function openTeamModal(team = null) {

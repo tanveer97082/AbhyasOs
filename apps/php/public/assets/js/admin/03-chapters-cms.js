@@ -771,4 +771,269 @@ function bindCmsEvents() {
       toast('Taxonomy saved.', 'ok');
     } catch (err) { toast(err.message, 'error'); }
   });
+
+  // ---- Bulk chapter action UI ----
+  function $(sel, parent = document) { return parent.querySelector(sel); }
+
+  function el(tag, attrs = {}, ...children) {
+    const e = document.createElement(tag);
+    if (attrs.class) e.className = attrs.class;
+    if (attrs.type) e.type = attrs.type;
+    if (attrs.id) e.id = attrs.id;
+    if (attrs.dataset) {
+      Object.keys(attrs.dataset).forEach((k) => { e.dataset[k] = attrs.dataset[k]; });
+    }
+    for (const child of children) {
+      const node = typeof child === 'string' ? document.createTextNode(child) : child;
+      e.appendChild(node);
+    }
+    return e;
+  }
+
+  function t(key) {
+    const dict = ADMIN_I18N[uiLang] || ADMIN_I18N.en;
+    return dict[key] ?? dict.en[key] ?? key;
+  }
+
+  function showToast(message, type = 'ok') {
+    const region = $('#('wpToastRegion')');
+    if (!region) return;
+    const typeClass = type === 'error' ? 'wp-btn-danger' : 'wp-btn-primary';
+    const icon = type === 'error' ? 'svgIcon("x")' : 'svgIcon("check-circle")';
+    const toast = el('div', { class: 'wp-toast', 'role': 'alert', 'aria-live': 'polite' },
+      el('span', { class: 'wp-toast-icon' }, icon),
+      el('span', { class: 'wp-toast-message' }, message)
+    );
+    region.appendChild(toast);
+    setTimeout(() => toast.remove(), 5000);
+  }
+
+  function svgIcon(name) {
+    const paths = {
+      'check-circle': '<path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/>',
+      x: '<line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>',
+    };
+    return (paths[name] || name);
+  }
+
+  async function bulkToggleChaptersStatus(e) {
+    e.preventDefault();
+    const btn = e.currentTarget;
+    const newStatus = btn.dataset.status; // draft|published|archived
+    const chapterSelect = $('#cmsChapterSelect');
+    const chapterIdInput = $('#cmsChapterId');
+    const selectedIds = [];
+
+    document.querySelectorAll('.chapter-bulk-check:checked').forEach((cb) => {
+      selectedIds.push(Number(cb.dataset.chapterId));
+    });
+
+    if (selectedIds.length === 0) {
+      showToast('Select at least one chapter.', 'error');
+      return;
+    }
+
+    try {
+      const data = await api('/api/admin/content/bulk-update-chapters', {
+        method: 'POST',
+        body: {
+          class: $('#cmsClass').value,
+          subject: $('#cmsSubject').value,
+          chapterIds: selectedIds,
+          updates: { status: newStatus },
+        },
+      });
+      const okCount = data.results.filter(r => r.ok).length;
+      const failCount = data.results.filter(r => !r.ok).length;
+      const msg = okCount > 0 ? `Updated ${okCount} chapter${okCount !== 1 ? 's' : ''}` : '';
+      if (failCount > 0) {
+        showToast(`${failCount} chapter${failCount !== 1 ? 's' } failed.`, 'error');
+      }
+      if (msg) showToast(msg, 'ok');
+      loadChapterCms();
+    } catch (err) {
+      showToast(err.message, 'error');
+    }
+  }
+
+  async function bulkTagMCQsChapter() {
+    const chapterId = Number($('#cmsChapterId').value || $('#cmsChapterSelect').value || 1);
+    const topicId = $('#mcqBulkTopicSel')?.value || '';
+    const tier = $('#mcqBulkTierSel')?.value || '';
+
+    if (!topicId && !tier) {
+      showToast('Select a topicId or tier to apply.', 'error');
+      return;
+    }
+
+    const selectedIds = [];
+    document.querySelectorAll('.chapter-bulk-check:checked').forEach((cb) => {
+      selectedIds.push(Number(cb.dataset.chapterId));
+    });
+
+    if (selectedIds.length === 0) {
+      showToast('Select at least one chapter.', 'error');
+      return;
+    }
+
+    if (selectedIds.length > 1) {
+      showToast('MCQ bulk tagging supports one chapter at a time.', 'error');
+      return;
+    }
+
+    try {
+      const data = await api('/api/admin/content/bulk-tag-mcqs', {
+        method: 'POST',
+        body: {
+          class: $('#cmsClass').value,
+          subject: $('#cmsSubject').value,
+          chapterId: chapterId,
+          tags: [{ topicId, tier }],
+        },
+      });
+      showToast(` tagged ${data.updatedCount} MCQs.`, 'ok');
+      loadChapterCms();
+    } catch (err) {
+      showToast(err.message, 'error');
+    }
+  }
+
+  function bindBulkChapterEvents() {
+    // Bulk status toggle button
+    const bulkStatusBtn = $('#bulkStatusToggle');
+    if (bulkStatusBtn) {
+      bulkStatusBtn.addEventListener('click', bulkToggleChaptersStatus);
+    }
+
+    // Bulk MCQ tagger button
+    const bulkMCQBtn = $('#bulkTagMCQs');
+    if (bulkMCQBtn) {
+      bulkMCQBtn.addEventListener('click', bulkTagMCQsChapter);
+    }
+
+    // Select all checkbox
+    const selectAll = $('#mcqSelectPage');
+    if (selectAll) {
+      selectAll.addEventListener('change', (e) => {
+        document.querySelectorAll('.chapter-bulk-check').forEach((cb) => {
+          cb.checked = e.target.checked;
+        });
+        const count = document.querySelectorAll('.chapter-bulk-check:checked').length;
+        $('#mqSelectedCount').textContent = `${count} selected`;
+        $('#mcqBulkBar').hidden = count === 0;
+      });
+    }
+  }
+
+  // Add bulk action UI to the chapter editor panel
+  function addBulkChapterUI() {
+    const selectorBar = $('#cmsSelectorBar');
+    if (!selectorBar) return;
+
+    // Checkbox container
+    const checkboxWrap = el('div', { class: 'wp-checkbox-wrap' });
+    const selectAllInput = el('input', { type: 'checkbox', id: 'mcqSelectPage' });
+    const selectAllSpan = el('span', { class: 'wp-tabular', id: 'mqSelectedCount' }, '0 selected');
+    checkboxWrap.appendChild(selectAllInput);
+    checkboxWrap.appendChild(selectAllSpan);
+    selectorBar.appendChild(checkboxWrap);
+
+    // Bulk action bar
+    const bulkBar = el('div', { id: 'mcqBulkBar', class: 'wp-card wp-bulk-bar' });
+    bulkBar.hidden = true;
+
+    const bulkLabel = el('label', { class: 'wp-check' });
+    const bulkInput = el('input', { type: 'checkbox' });
+    const bulkSpan = el('span', { class: 'wp-tabular' }, '0 selected');
+    bulkLabel.appendChild(bulkInput);
+    bulkLabel.appendChild(bulkSpan);
+    bulkBar.appendChild(bulkLabel);
+
+    const topicSel = el('select', { id: 'mcqBulkTopicSel' });
+    const tierSel = el('select', { id: 'mcqBulkTierSel' });
+    ['foundation', 'board', 'neet', 'jee'].forEach(tierVal => {
+      const opt = el('option', { value: tierVal }, t(`mcq_tier_${tierVal}`));
+      tierSel.appendChild(opt);
+    });
+
+    const applyBtn = el('button', {
+      type: 'button',
+      class: 'wp-btn wp-btn-sm',
+      'data-i18n': 'mcq_bulk_apply',
+    }, t('mcq_bulk_apply'));
+    applyBtn.addEventListener('click', bulkTagMCQsChapter);
+
+    const clearBtn = el('button', {
+      type: 'button',
+      class: 'wp-btn wp-btn-ghost wp-btn-sm',
+      'data-i18n': 'mcq_bulk_clear',
+    }, t('mcq_bulk_clear'));
+    clearBtn.addEventListener('click', () => {
+      document.querySelectorAll('.chapter-bulk-check').forEach((cb) => { cb.checked = false; });
+      $('#mqSelectedCount').textContent = '0 selected';
+      $('#mcqBulkBar').hidden = true;
+    });
+
+    bulkBar.appendChild(topicSel);
+    bulkBar.appendChild(tierSel);
+    bulkBar.appendChild(applyBtn);
+    bulkBar.appendChild(clearBtn);
+    selectorBar.appendChild(bulkBar);
+
+    // Status toggle buttons
+    const statuses = ['draft', 'published', 'archived'];
+    const toggleWrap = el('div', { class: 'wp-toolbar' });
+    statuses.forEach(status => {
+      const btn = el('button', {
+        type: 'button',
+        class: 'wp-btn wp-btn-sm',
+        'data-status': status,
+        'data-i18n': `cms_status_${status}`,
+      }, t(`cms_status_${status}`));
+      btn.addEventListener('click', bulkToggleChaptersStatus);
+      toggleWrap.appendChild(btn);
+    });
+    selectorBar.appendChild(toggleWrap);
+
+    bindBulkChapterEvents();
+  }
+
+  // Inject CSS for bulk action styles
+  function injectBulkStyles() {
+    const style = document.createElement('style');
+    style.textContent = `
+      .wp-toast {
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        background: #1f2937;
+        color: #d1d5db;
+        padding: 10px 16px;
+        border-radius: 6px;
+        font-size: 13px;
+        min-width: 200px;
+        z-index: 1000;
+        box-shadow: 0 4px 12px rgba(0,0,0,.3);
+      }
+      .wp-toast .wp-toast-icon {
+        margin-right: 8px;
+        font-size: 14px;
+      }
+      .wp-bulk-bar .wp-toolbar {
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 8px;
+      }
+      .chapter-bulk-check {
+        margin-right: 4px;
+      }
+    `;
+    document.head.appendChild(style);
+  }
+
+  // Initialize when the chapter editor panel is active
+  if ($('[data-wp-panel="chapters"]').offsetParent !== null) {
+    injectBulkStyles();
+    addBulkChapterUI();
+  }
 }

@@ -10,20 +10,67 @@ use App\Config\Env;
  */
 final class Http
 {
+    public const DEFAULT_MAX_JSON_BYTES = 2097152; // 2 MiB
+
     /**
+     * Reads and decodes a size-bounded JSON request body.
+     *
      * @return array<string, mixed>
      */
-    public static function jsonBody(): array
+    public static function jsonBody(int $maxBytes = self::DEFAULT_MAX_JSON_BYTES): array
     {
-        $raw = file_get_contents('php://input');
+        $declared = isset($_SERVER['CONTENT_LENGTH']) && is_numeric($_SERVER['CONTENT_LENGTH'])
+            ? (int) $_SERVER['CONTENT_LENGTH']
+            : 0;
+        if ($declared > $maxBytes) {
+            self::error('Request body exceeds the allowed size limit.', 413);
+        }
+        $raw = file_get_contents('php://input', false, null, 0, $maxBytes + 1);
         if ($raw === false || trim($raw) === '') {
             return [];
         }
+        if (strlen($raw) > $maxBytes) {
+            self::error('Request body exceeds the allowed size limit.', 413);
+        }
         $decoded = json_decode($raw, true);
-        if (!is_array($decoded)) {
+        if (!is_array($decoded) || (array_is_list($decoded) && $decoded !== [])) {
             self::error('Invalid JSON request body.', 400);
         }
         return $decoded;
+    }
+
+    /**
+     * Strict integer extraction from a JSON body (rejects arrays/objects/booleans).
+     *
+     * @param array<string, mixed> $body
+     */
+    public static function bodyInt(array $body, string $key, int $default = 0): int
+    {
+        $value = $body[$key] ?? null;
+        if (is_int($value)) {
+            return $value;
+        }
+        if (is_string($value) && preg_match('/^-?\d{1,18}$/', trim($value)) === 1) {
+            return (int) trim($value);
+        }
+        return $default;
+    }
+
+    /**
+     * Strict scalar string extraction from a JSON body (rejects arrays/objects).
+     *
+     * @param array<string, mixed> $body
+     */
+    public static function bodyString(array $body, string $key, string $default = ''): string
+    {
+        $value = $body[$key] ?? null;
+        if (is_string($value)) {
+            return $value;
+        }
+        if (is_int($value) || is_float($value)) {
+            return (string) $value;
+        }
+        return $default;
     }
 
     public static function header(string $name): string

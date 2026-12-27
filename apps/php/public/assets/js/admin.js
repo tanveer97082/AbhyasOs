@@ -15,6 +15,7 @@ const SECTION_TITLES = {
   appearance: 'Appearance & Flags',
   tools: 'Tools & Backup',
   settings: 'Settings',
+  builder: 'Page Builder',
 };
 
 const CAP_DESC = {
@@ -44,6 +45,10 @@ const ICONS = {
   save: '<path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"/><polyline points="17 21 17 13 7 13 7 21"/><polyline points="7 3 7 8 15 8"/>',
   external: '<path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/>',
   file: '<path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/>',
+  arrowUp: '<polyline points="18 15 12 9 6 15"/>',
+  arrowDown: '<polyline points="6 9 12 15 18 9"/>',
+  undo: '<path d="M21 12a9 9 0 0 0-9-9 9 9 0 0 0-6 2.1"/><path d="M3 12h18"/><polyline points="21 12 15 18 21 24"/>',
+  redo: '<path d="M3 12a9 9 0 0 1 9-9 9 9 0 0 1 6 2.1"/><path d="M21 12H3"/><polyline points="3 12 9 18 3 24"/>',
 };
 
 const SECTION_TITLES_HI = {
@@ -58,6 +63,7 @@ const SECTION_TITLES_HI = {
   appearance: 'फ़ीचर फ्लैग्स',
   tools: 'टूल्स और बैकअप',
   settings: 'सेटिंग्स',
+  builder: 'पेज बिल्डर',
 };
 
 const ADMIN_I18N = {
@@ -68,6 +74,9 @@ const ADMIN_I18N = {
     quick_mcqs: 'Tag MCQ Bank',
     quick_feeds: 'Publish Notice',
     quick_teams: 'New Team Test',
+    cmd_palette_title: 'Command Palette',
+    cmd_palette_desc: 'Quick jump to chapters, users, settings, notices, and admin tasks',
+    cmd_palette_empty: 'No matching admin sections',
     ready: 'Ready',
     signIn: 'Sign In',
     logOut: 'Log Out',
@@ -100,6 +109,9 @@ const ADMIN_I18N = {
     tax_topic_code: 'Topic Code',
     tax_remove: 'Remove',
     tax_add_subtopic: '+ Subtopic',
+    tax_move_up: 'Move up',
+    tax_move_down: 'Move down',
+    tax_order_updated: 'Topic order updated.',
     cms_no_chapters: 'No matching chapters',
     cms_chars: 'chars',
     pg_prev: 'Prev',
@@ -113,6 +125,16 @@ const ADMIN_I18N = {
     kpi_pending_reports: 'Pending Reports',
     kpi_active_teams: 'Active Teams',
     kpi_avg_accuracy: 'Avg Accuracy',
+    kpi_notices: 'Total Notices',
+    // Dashboard panel labels
+    dashboard_panel_quick_notice: 'Quick Notice',
+    dashboard_panel_recent_activity: 'Recent Activity',
+    dashboard_panel_recent_activity_desc: 'Admin, CMS, and moderation actions.',
+    dashboard_panel_pending_reports: 'Pending Reports',
+    dashboard_panel_pending_reports_desc: 'Flagged questions & mistakes awaiting moderation.',
+    dashboard_order_label: 'Panel order',
+    dashboard_reorder_title: 'Reorder panel',
+    dashboard_order_updated: 'Panel order saved.',
     // Dashboard
     dashboard_quick_notice: 'Quick Notice',
     dashboard_quick_notice_desc: 'Publish an official BSEB, NEET, or JEE update straight to student feeds.',
@@ -137,6 +159,12 @@ const ADMIN_I18N = {
     cms_publish_status: 'Publish Status',
     cms_status_published: 'Published',
     cms_status_draft: 'Draft',
+    cms_status_in_review: 'In Review',
+    cms_status_approved: 'Approved',
+    cms_status_scheduled: 'Scheduled',
+    cms_status_archived: 'Archived',
+    cms_status_trash: 'Trash',
+    cms_publish_at: 'Publish At',
     cms_overview: 'Chapter Overview',
     cms_lang_hi: 'Primary / Hindi HTML',
     cms_lang_en: 'English HTML',
@@ -320,11 +348,19 @@ const ADMIN_I18N = {
     appearance_save: 'Save Feature Flags',
     // Tools & Backup
     tools_backup_title: 'Database Backup & Export',
-    tools_backup_desc: 'Exports users (without password hashes), roles, settings, teams, reports, and recent audit logs.',
+    tools_backup_desc: 'Full backup of database (users without password hashes, roles, settings, teams, reports, audit logs), notes/content files, media metadata, page builder layout, and theme config.',
     tools_download_backup: 'Download Backup JSON',
     tools_restore_title: 'Restore / Import JSON',
-    tools_restore_desc: 'Restores settings, custom roles, teams, and report statuses from a valid backup JSON.',
+    tools_restore_desc: 'Restore settings, custom roles, teams, report statuses, layout, theme, notes/content, and media metadata from a verified backup JSON. Select which sections to restore.',
     tools_restore_btn: 'Restore / Import JSON',
+    tools_preview_title: 'Backup restore preview',
+    tools_preview_confirm: 'Confirm restore',
+    tools_section_database: 'Database (users, roles, teams, reports, audit logs)',
+    tools_section_settings: 'Settings (feature flags & branding)',
+    tools_section_layouts: 'Page builder layout',
+    tools_section_theme: 'Theme config',
+    tools_section_notes_content: 'Notes & content files',
+    tools_section_media: 'Media metadata (binaries not restorable)',
     tools_health_title: 'Data Health Check',
     tools_health_desc: 'Runtime driver and required notes_data files.',
     tools_audit_title: 'Audit Logs',
@@ -348,6 +384,70 @@ const ADMIN_I18N = {
     settings_hi: 'Hindi (हिंदी)',
     settings_en: 'English',
     settings_save: 'Save Settings',
+    // Page Builder (sub-phase 5.1)
+    builder_title: 'Page Builder',
+    builder_desc: 'Compose pages from widgets — drag blocks onto the canvas, arrange them, and save.',
+    builder_widgets: 'Widgets',
+    builder_outline: 'Outline / Layers',
+    builder_canvas_empty: 'Empty canvas. Add a widget from the palette to begin composing.',
+    builder_block_settings: 'Block settings',
+    builder_no_selection: 'Select a block on the canvas to edit its properties.',
+    builder_undo: 'Undo (Ctrl+Z)',
+    builder_redo: 'Redo (Ctrl+Y)',
+    builder_preview_desktop: 'Desktop',
+    builder_preview_tablet: 'Tablet',
+    builder_preview_mobile: 'Mobile',
+    builder_save: 'Save Layout',
+    builder_publish: 'Publish',
+    builder_saving: 'Saving layout…',
+    builder_saved: 'Layout saved.',
+    builder_save_failed: 'Failed to save layout.',
+    builder_published: 'Layout published.',
+    builder_publish_failed: 'Failed to publish layout.',
+    builder_delete: 'Delete block',
+    builder_delete_confirm: 'Delete this block?',
+    builder_undone: 'Undone.',
+    builder_redone: 'Redone.',
+    builder_block_added: 'Block added.',
+    builder_block_removed: 'Block removed.',
+    // Widget types (palette labels)
+    widget_heading: 'Heading',
+    widget_richtext: 'Rich Text',
+    widget_image: 'Image',
+    widget_button: 'Button',
+    widget_card: 'Card',
+    widget_iconlist: 'Icon List',
+    widget_notice: 'Notice / Banner',
+    widget_subjectgrid: 'Subject / Exam Grid',
+    widget_faq: 'FAQ',
+    widget_cta: 'Call to Action',
+    // Block property labels
+    prop_text: 'Text',
+    prop_title: 'Title',
+    prop_body: 'Body',
+    prop_level: 'Level',
+    prop_align: 'Align',
+    prop_url: 'Link URL',
+    prop_alt: 'Alt Text',
+    prop_width: 'Width',
+    prop_variant: 'Variant',
+    prop_kind: 'Notice type',
+    prop_message: 'Message',
+    prop_question: 'Question',
+    prop_answer: 'Answer',
+    prop_button_text: 'Button text',
+    prop_class: 'Class',
+    prop_subject: 'Subject',
+    prop_items: 'Items (comma-separated)',
+    align_left: 'Left',
+    align_center: 'Center',
+    align_right: 'Right',
+    variant_primary: 'Primary',
+    variant_outline: 'Outline',
+    variant_ghost: 'Ghost',
+    notice_info: 'Info',
+    notice_warn: 'Warning',
+    notice_danger: 'Danger',
     // Auth Gate
     auth_setup_title: 'First-Run Super Admin Setup',
     auth_setup_desc: 'No Super Admin exists yet. Create the owner account to lock this setup form.',
@@ -371,6 +471,9 @@ const ADMIN_I18N = {
     quick_mcqs: 'MCQ बैंक टैग करें',
     quick_feeds: 'सूचना प्रकाशित करें',
     quick_teams: 'नया टीम टेस्ट',
+    cmd_palette_title: 'कमांड पैलेट',
+    cmd_palette_desc: 'अध्याय, उपयोगकर्ता, सेटिंग्स, सूचनाएं और प्रशासनिक कार्यों पर तेज़ी से जाएं',
+    cmd_palette_empty: 'कोई मेल खाता प्रशासनिक अनुभाग नहीं',
     ready: 'तैयार',
     signIn: 'साइन इन',
     logOut: 'लॉग आउट',
@@ -403,6 +506,9 @@ const ADMIN_I18N = {
     tax_topic_code: 'विषय कोड',
     tax_remove: 'हटाएं',
     tax_add_subtopic: '+ उप-विषय',
+    tax_move_up: 'ऊपर ले जाएं',
+    tax_move_down: 'नीचे ले जाएं',
+    tax_order_updated: 'विषय क्रम अपडेट किया गया.',
     cms_no_chapters: 'कोई मेल खाता अध्याय नहीं',
     cms_chars: 'वर्ण',
     pg_prev: 'पिछला',
@@ -416,6 +522,16 @@ const ADMIN_I18N = {
     kpi_pending_reports: 'लंबित रिपोर्टें',
     kpi_active_teams: 'सक्रिय टीमें',
     kpi_avg_accuracy: 'औसत सटीकता',
+    kpi_notices: 'कुल सूचनाएं',
+    // Dashboard panel labels
+    dashboard_panel_quick_notice: 'त्वरित सूचना',
+    dashboard_panel_recent_activity: 'हाल की गतिविधि',
+    dashboard_panel_recent_activity_desc: 'एडमिन, सीएमएस और मॉडरेशन क्रियाएं।',
+    dashboard_panel_pending_reports: 'लंबित रिपोर्टें',
+    dashboard_panel_pending_reports_desc: 'मॉडरेशन की प्रतीक्षा में झंडाबद्ध प्रश्न और गलतियां।',
+    dashboard_order_label: 'पैनल क्रम',
+    dashboard_reorder_title: 'पैनल पुन: क्रमित करें',
+    dashboard_order_updated: 'पैनल क्रम सहेजा गया।',
     // Dashboard
     dashboard_quick_notice: 'त्वरित सूचना',
     dashboard_quick_notice_desc: 'आधिकारिक बीएसईबी, नीट, या जेईई अपडेट सीधे छात्र फीड्स पर प्रकाशित करें।',
@@ -440,6 +556,12 @@ const ADMIN_I18N = {
     cms_publish_status: 'प्रकाशन स्थिति',
     cms_status_published: 'प्रकाशित',
     cms_status_draft: 'ड्राफ़्ट',
+    cms_status_in_review: 'समीक्षा में',
+    cms_status_approved: 'स्वीकृत',
+    cms_status_scheduled: 'निर्धारित',
+    cms_status_archived: 'संग्रहीत',
+    cms_status_trash: 'कचरा',
+    cms_publish_at: 'प्रकाशन समय',
     cms_overview: 'अध्याय अवलोकन',
     cms_lang_hi: 'प्राथमिक / हिन्दी एचटीएमएल',
     cms_lang_en: 'अंग्रेज़ी एचटीएमएल',
@@ -623,11 +745,19 @@ const ADMIN_I18N = {
     appearance_save: 'फीचर फ़्लैग सहेजें',
     // Tools & Backup
     tools_backup_title: 'डेटाबेस बैकअप और निर्यात',
-    tools_backup_desc: 'उपयोगकर्ता (पासवर्ड हैश के बिना), भूमिकाएँ, सेटिंग्स, टीमें, रिपोर्टें और हाल के ऑडिट लॉग निर्यात करता है।',
+    tools_backup_desc: 'पूरा बैकअप: डेटाबेस (उपयोगकर्ता बिना पासवर्ड हैश, भूमिकाएँ, सेटिंग्स, टीमें, रिपोर्ट, ऑडिट लॉग), नोट्स/सामग्री फ़ाइलें, मीडिया मेटाडेटा, पेज बिल्डर लेआउट और थीम कॉन्फ़िग।',
     tools_download_backup: 'बैकअप जेसन डाउनलोड करें',
     tools_restore_title: 'बहाल करें / जेसन आयात करें',
-    tools_restore_desc: 'एक वैध बैकअप जेसन से सेटिंग्स, कस्टम भूमिकाएँ, टीमें और रिपोर्ट स्थितियाँ बहाल करता है।',
+    tools_restore_desc: 'सत्यापित बैकअप जेसन से सेटिंग्स, कस्टम भूमिकाएँ, टीमें, रिपोर्ट स्थितियाँ, लेआउट, थीम, नोट्स/सामग्री और मीडिया मेटाडेटा बहाल करें। बहाल करने वाले अनुभाग चुनें।',
     tools_restore_btn: 'बहाल करें / जेसन आयात करें',
+    tools_preview_title: 'बैकअप बहाली पूर्वावलोकन',
+    tools_preview_confirm: 'बहाली की पुष्टि करें',
+    tools_section_database: 'डेटाबेस (उपयोगकर्ता, भूमिकाएँ, टीमें, रिपोर्ट, ऑडिट लॉग)',
+    tools_section_settings: 'सेटिंग्स (फीचर फ़्लैग और ब्रांडिंग)',
+    tools_section_layouts: 'पेज बिल्डर लेआउट',
+    tools_section_theme: 'थीम कॉन्फ़िग',
+    tools_section_notes_content: 'नोट्स और सामग्री फ़ाइलें',
+    tools_section_media: 'मीडिया मेटाडेटा (बाइनरी बहाल नहीं किए जा सकते)',
     tools_health_title: 'डेटा स्वास्थ्य जांच',
     tools_health_desc: 'रनटाइम ड्राइवर और आवश्यक नोट्स_डेटा फ़ाइलें।',
     tools_audit_title: 'ऑडिट लॉग',
@@ -651,6 +781,70 @@ const ADMIN_I18N = {
     settings_hi: 'हिन्दी (हिन्दी)',
     settings_en: 'अंग्रेज़ी',
     settings_save: 'सेटिंग्स सहेजें',
+    // Page Builder (sub-phase 5.1)
+    builder_title: 'पेज बिल्डर',
+    builder_desc: 'विजेट्स से पेज बनाएं — ब्लॉक्स को कैनवस पर खींचें, व्यवस्थित करें और सहेजें।',
+    builder_widgets: 'विजेट',
+    builder_outline: 'रूपरेखा / परतें',
+    builder_canvas_empty: 'खाली कैनवस. रचना शुरू करने के लिए पैलेट से एक विजेट जोड़ें।',
+    builder_block_settings: 'ब्लॉक सेटिंग्स',
+    builder_no_selection: 'गुण संपादित करने के लिए कैनवस पर कोई ब्लॉक चुनें।',
+    builder_undo: 'पूर्ववत करें (Ctrl+Z)',
+    builder_redo: 'फिर से करें (Ctrl+Y)',
+    builder_preview_desktop: 'डेस्कटॉप',
+    builder_preview_tablet: 'टैबलेट',
+    builder_preview_mobile: 'मोबाइल',
+    builder_save: 'लेआउट सहेजें',
+    builder_publish: 'प्रकाशित करें',
+    builder_saving: 'लेआउट सहेजा जा रहा है…',
+    builder_saved: 'लेआउट सहेजा गया।',
+    builder_save_failed: 'लेआउट सहेजने में विफल।',
+    builder_published: 'लेआउट प्रकाशित किया गया।',
+    builder_publish_failed: 'प्रकाशित करने में विफल।',
+    builder_delete: 'ब्लॉक हटाएं',
+    builder_delete_confirm: 'इस ब्लॉक को हटाएं?',
+    builder_undone: 'पूर्ववत किया गया।',
+    builder_redone: 'फिर से किया गया।',
+    builder_block_added: 'ब्लॉक जोड़ा गया।',
+    builder_block_removed: 'ब्लॉक हटाया गया।',
+    // Widget types (palette labels)
+    widget_heading: 'शीर्षक',
+    widget_richtext: 'रिच टेक्स्ट',
+    widget_image: 'छवि',
+    widget_button: 'बटन',
+    widget_card: 'कार्ड',
+    widget_iconlist: 'आइकन सूची',
+    widget_notice: 'सूचना / बैनर',
+    widget_subjectgrid: 'विषय / परीक्षा ग्रिड',
+    widget_faq: 'एफएक्यू',
+    widget_cta: 'कार्रवाई का आह्वान',
+    // Block property labels
+    prop_text: 'पाठ',
+    prop_title: 'शीर्षक',
+    prop_body: 'मुख्य भाग',
+    prop_level: 'स्तर',
+    prop_align: 'संरेखण',
+    prop_url: 'लिंक यूआरएल',
+    prop_alt: 'वैकल्पिक पाठ',
+    prop_width: 'चौड़ाई',
+    prop_variant: 'प्रकार',
+    prop_kind: 'सूचना प्रकार',
+    prop_message: 'संदेश',
+    prop_question: 'प्रश्न',
+    prop_answer: 'उत्तर',
+    prop_button_text: 'बटन पाठ',
+    prop_class: 'कक्षा',
+    prop_subject: 'विषय',
+    prop_items: 'आइटम (अल्पविराम से अलग करें)',
+    align_left: 'बायां',
+    align_center: 'केंद्र',
+    align_right: 'दायां',
+    variant_primary: 'प्राथमिक',
+    variant_outline: 'आउटलाइन',
+    variant_ghost: 'भूतिया',
+    notice_info: 'जानकारी',
+    notice_warn: 'चेतावनी',
+    notice_danger: 'खतरा',
     // Auth Gate
     auth_setup_title: 'प्रथम-रन सुपर एडमिन सेटअप',
     auth_setup_desc: 'अभी तक कोई सुपर एडमिन मौजूद नहीं है। इस सेटअप फॉर्म को लॉक करने के लिए मालिक खाता बनाएं।',
@@ -671,10 +865,11 @@ const ADMIN_I18N = {
 
 // In-memory state (login persists via HttpOnly PHP session cookie; zero tokens in web storage)
 let authToken = null;
-let csrfToken = null;
+let csrfToken = document.querySelector('meta[name="csrf-token"]')?.getAttribute('content') || null;
 let currentUser = null;
 let allowedTabs = [];
 let currentCaps = [];
+let currentCan = {};
 let allRoles = [];
 let allCapabilities = [];
 let activeTab = 'dashboard';
@@ -682,6 +877,62 @@ let uiLang = 'en';
 try { uiLang = localStorage.getItem('abhyas_lang') === 'hi' ? 'hi' : 'en'; } catch { /* ignore */ }
 
 function t(key) { const d = ADMIN_I18N[uiLang] || ADMIN_I18N.en; return d[key] ?? ADMIN_I18N.en[key] ?? key; }
+
+// Client-side mirror of the server `can(...)` action rules exposed via
+// /api/admin/overview (`overview.can`). UI hide/show for individual actions
+// should derive from this same set, never from a client-guessed role.
+function can(action) {
+  return !!currentCan[action];
+}
+
+// ---- Dashboard panel & KPI role config (sub-phase 1.5) ----
+// Canonical dashboard panel ids. Default order here; admins may override via sessionStorage.
+const DASHBOARD_PANELS = [
+  { id: 'quick-notice', labelKey: 'dashboard_panel_quick_notice', cap: 'manage_options' },
+  { id: 'recent-activity', labelKey: 'dashboard_panel_recent_activity', cap: null },   // visible to all staff
+  { id: 'pending-reports', labelKey: 'dashboard_panel_pending_reports', cap: 'moderate_reports' },
+];
+
+// Canonical KPI strip cards. cap: capability required to show the card (null = always show).
+const DASHBOARD_KPIS = [
+  { key: 'users', labelKey: 'kpi_total_students', cap: 'manage_users' },
+  { key: 'notices', labelKey: 'kpi_notices', cap: 'publish_chapters' },
+  { key: 'activeTeachers', labelKey: 'kpi_active_teachers', cap: 'manage_users' },
+  { key: 'indexedChapters', labelKey: 'kpi_indexed_chapters', cap: 'edit_chapters' },
+  { key: 'pendingReports', labelKey: 'kpi_pending_reports', cap: 'moderate_reports' },
+  { key: 'teams', labelKey: 'kpi_active_teams', cap: 'manage_teams' },
+  { key: 'todayQuizzes', labelKey: 'kpi_today_quizzes', cap: 'view_analytics' },
+  { key: 'avgAccuracyPct', labelKey: 'kpi_avg_accuracy', cap: 'view_analytics', pct: true },
+];
+
+const DASHBOARD_ORDER_KEY = 'admin:dashboard:panelOrder';
+
+function loadDashboardPanelOrder() {
+  try {
+    const raw = sessionStorage.getItem(DASHBOARD_ORDER_KEY);
+    const ids = raw ? JSON.parse(raw) : null;
+    if (Array.isArray(ids) && ids.length) {
+      const known = new Set(DASHBOARD_PANELS.map((p) => p.id));
+      const filtered = ids.filter((id) => known.has(id));
+      // Append any known panels missing from the saved order (end, default relative order).
+      for (const p of DASHBOARD_PANELS) {
+        if (!filtered.includes(p.id)) filtered.push(p.id);
+      }
+      return filtered;
+    }
+  } catch {
+    /* ignore storage errors */
+  }
+  return DASHBOARD_PANELS.map((p) => p.id);
+}
+
+function persistDashboardPanelOrder(ids) {
+  try {
+    sessionStorage.setItem(DASHBOARD_ORDER_KEY, JSON.stringify(ids));
+  } catch {
+    /* ignore storage errors */
+  }
+}
 
 // Catalog state for cascading Class -> Subject -> Chapter selectors
 const subjectsCache = {};
@@ -717,6 +968,64 @@ let userStatusFilter = '';
 let userPage = 1;
 const USERS_PER_PAGE = 12;
 let userSearchTimer = null;
+
+// ---- Persistent List State (sessionStorage) ----
+// Preserves search, filters, sorting, and pagination per panel across refresh
+// and back navigation. Keyed by panel id, e.g. admin:list:users.
+const LIST_STATE_PREFIX = 'admin:list:';
+
+const ListState = {
+  key(panelId) {
+    return LIST_STATE_PREFIX + panelId;
+  },
+  save(panelId, patch) {
+    try {
+      const existing = this.load(panelId) || {};
+      const merged = { ...existing, ...patch, updatedAt: Date.now() };
+      sessionStorage.setItem(this.key(panelId), JSON.stringify(merged));
+    } catch {
+      /* ignore storage errors */
+    }
+  },
+  load(panelId) {
+    try {
+      const raw = sessionStorage.getItem(this.key(panelId));
+      return raw ? JSON.parse(raw) : null;
+    } catch {
+      return null;
+    }
+  },
+  clear(panelId) {
+    try {
+      sessionStorage.removeItem(this.key(panelId));
+    } catch {
+      /* ignore */
+    }
+  },
+  clearAll() {
+    try {
+      for (let i = 0; i < sessionStorage.length; i++) {
+        const k = sessionStorage.key(i);
+        if (k && String(k).startsWith(LIST_STATE_PREFIX)) {
+          sessionStorage.removeItem(k);
+        }
+      }
+    } catch {
+      /* ignore */
+    }
+  },
+};
+
+// Pending restored list state applied before a panel's load function runs.
+// Keyed by panel id; holds { search, filter, tier, page, ... }.
+const listRestorePending = {};
+
+function restoreListState(panelId) {
+  const saved = ListState.load(panelId);
+  if (!saved) return null;
+  listRestorePending[panelId] = saved;
+  return saved;
+}
 
 // Modal state
 let confirmCallback = null;
@@ -1170,6 +1479,7 @@ function switchTab(tab) {
   else if (tab === 'reports') loadReports();
   else if (tab === 'appearance' || tab === 'settings') loadSettings();
   else if (tab === 'tools') loadTools();
+  else if (tab === 'builder') initBuilder();
 }
 
 function applyAuthUi(overview = null) {
@@ -1194,6 +1504,7 @@ function applyAuthUi(overview = null) {
 
   allowedTabs = overview.permissions || ['dashboard'];
   currentCaps = overview.capabilities || [];
+  currentCan = overview.can && typeof overview.can === 'object' ? overview.can : {};
   gate.hidden = true;
   authLabel.textContent = dict.logOut;
   roleBadge.hidden = false;
@@ -1258,18 +1569,15 @@ function renderDashboard(ov) {
   const m = ov.metrics || {};
   const grid = document.getElementById('wpGlanceGrid');
   clear(grid);
-  for (const [label, val] of [
-    [t('kpi_total_students'), m.users ?? 0],
-    [t('kpi_active_teachers'), m.activeTeachers ?? 0],
-    [t('kpi_indexed_chapters'), m.indexedChapters ?? 0],
-    [t('kpi_today_quizzes'), m.todayQuizzes ?? 0],
-    [t('kpi_total_quizzes'), m.submittedQuizzes ?? 0],
-    [t('kpi_pending_reports'), m.pendingReports ?? 0],
-    [t('kpi_active_teams'), m.teams ?? 0],
-    [t('kpi_avg_accuracy'), `${m.avgAccuracyPct ?? 0}%`],
-  ]) {
+
+  // Role-based KPI strip: show only cards the current admin has capability for.
+  const visibleKpis = DASHBOARD_KPIS.filter((k) => k.cap === null || currentCaps.includes(k.cap));
+  for (const kpi of visibleKpis) {
+    let val = m[kpi.key];
+    if (kpi.pct) val = `${Number(val ?? 0)}%`;
+    else if (val == null) val = 0;
     grid.appendChild(el('div', { class: 'wp-kpi' },
-      el('span', { class: 'wp-kpi-label', text: label }),
+      el('span', { class: 'wp-kpi-label', text: t(kpi.labelKey) }),
       el('strong', { class: 'wp-kpi-val', text: String(val) })
     ));
   }
@@ -1300,9 +1608,24 @@ function renderDashboard(ov) {
   }
   if (!(ov.pendingReports || []).length) pr.appendChild(renderEmpty('All caught up', 'No pending question or mistake reports right now.'));
 
+  // Pending count badge on the Pending Reports panel (consistent across panels).
+  const pendingBadge = document.getElementById('wpPendingCount');
+  if (pendingBadge) pendingBadge.textContent = String(m.pendingReports ?? 0);
+
+  // Role-based panel visibility + persisted reorder of the existing panel nodes.
+  const panelsBox = document.getElementById('wpDashboardPanels');
+  if (panelsBox) {
+    document.querySelectorAll('[data-wp-dash-panel]').forEach((panel) => {
+      const cfg = DASHBOARD_PANELS.find((p) => p.id === panel.dataset.wpDashPanel);
+      const hidden = cfg && cfg.cap !== null && !currentCaps.includes(cfg.cap);
+      panel.hidden = hidden;
+    });
+    applyDashboardPanelOrder();
+  }
+
   loadedTeams = ov.teams || [];
   const teamsBox = document.getElementById('wpTeamsTable');
-  if (teamsBox) {
+  if (teamsBox && currentCaps.includes('manage_teams')) {
     clear(teamsBox);
     if (!loadedTeams.length) {
       teamsBox.appendChild(renderEmpty('No active teams yet', 'Create a team or batch above to share an invite code with students.'));
@@ -1353,7 +1676,38 @@ function renderDashboard(ov) {
         )
       ));
     }
+  } else if (teamsBox) {
+    teamsBox.hidden = true;
   }
+}
+
+function applyDashboardPanelOrder() {
+  const panelsBox = document.getElementById('wpDashboardPanels');
+  if (!panelsBox) return;
+  const order = loadDashboardPanelOrder();
+  const panelById = new Map();
+  document.querySelectorAll('[data-wp-dash-panel]').forEach((c) => { panelById.set(c.dataset.wpDashPanel, c); });
+  const frag = document.createDocumentFragment();
+  for (const pid of order) {
+    const c = panelById.get(pid);
+    if (c) frag.appendChild(c);
+  }
+  // Append any not in saved order at the end.
+  document.querySelectorAll('[data-wp-dash-panel]').forEach((c) => {
+    if (!order.includes(c.dataset.wpDashPanel)) frag.appendChild(c);
+  });
+  panelsBox.appendChild(frag);
+  updateOrderBadges();
+}
+
+function updateOrderBadges() {
+  let n = 0;
+  document.querySelectorAll('[data-wp-dash-panel]').forEach((c) => {
+    if (c.hidden) return;
+    n++;
+    const b = c.querySelector('.wp-dash-order-badge');
+    if (b) b.textContent = String(n);
+  });
 }
 
 function openTeamModal(team = null) {
@@ -2187,6 +2541,271 @@ function bindCmsEvents() {
       toast('Taxonomy saved.', 'ok');
     } catch (err) { toast(err.message, 'error'); }
   });
+
+  // ---- Bulk chapter action UI ----
+  function $(sel, parent = document) { return parent.querySelector(sel); }
+
+  function el(tag, attrs = {}, ...children) {
+    const e = document.createElement(tag);
+    if (attrs.class) e.className = attrs.class;
+    if (attrs.type) e.type = attrs.type;
+    if (attrs.id) e.id = attrs.id;
+    if (attrs.dataset) {
+      Object.keys(attrs.dataset).forEach((k) => { e.dataset[k] = attrs.dataset[k]; });
+    }
+    for (const child of children) {
+      const node = typeof child === 'string' ? document.createTextNode(child) : child;
+      e.appendChild(node);
+    }
+    return e;
+  }
+
+  function t(key) {
+    const dict = ADMIN_I18N[uiLang] || ADMIN_I18N.en;
+    return dict[key] ?? dict.en[key] ?? key;
+  }
+
+  function showToast(message, type = 'ok') {
+    const region = $('#('wpToastRegion')');
+    if (!region) return;
+    const typeClass = type === 'error' ? 'wp-btn-danger' : 'wp-btn-primary';
+    const icon = type === 'error' ? 'svgIcon("x")' : 'svgIcon("check-circle")';
+    const toast = el('div', { class: 'wp-toast', 'role': 'alert', 'aria-live': 'polite' },
+      el('span', { class: 'wp-toast-icon' }, icon),
+      el('span', { class: 'wp-toast-message' }, message)
+    );
+    region.appendChild(toast);
+    setTimeout(() => toast.remove(), 5000);
+  }
+
+  function svgIcon(name) {
+    const paths = {
+      'check-circle': '<path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/>',
+      x: '<line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>',
+    };
+    return (paths[name] || name);
+  }
+
+  async function bulkToggleChaptersStatus(e) {
+    e.preventDefault();
+    const btn = e.currentTarget;
+    const newStatus = btn.dataset.status; // draft|published|archived
+    const chapterSelect = $('#cmsChapterSelect');
+    const chapterIdInput = $('#cmsChapterId');
+    const selectedIds = [];
+
+    document.querySelectorAll('.chapter-bulk-check:checked').forEach((cb) => {
+      selectedIds.push(Number(cb.dataset.chapterId));
+    });
+
+    if (selectedIds.length === 0) {
+      showToast('Select at least one chapter.', 'error');
+      return;
+    }
+
+    try {
+      const data = await api('/api/admin/content/bulk-update-chapters', {
+        method: 'POST',
+        body: {
+          class: $('#cmsClass').value,
+          subject: $('#cmsSubject').value,
+          chapterIds: selectedIds,
+          updates: { status: newStatus },
+        },
+      });
+      const okCount = data.results.filter(r => r.ok).length;
+      const failCount = data.results.filter(r => !r.ok).length;
+      const msg = okCount > 0 ? `Updated ${okCount} chapter${okCount !== 1 ? 's' : ''}` : '';
+      if (failCount > 0) {
+        showToast(`${failCount} chapter${failCount !== 1 ? 's' } failed.`, 'error');
+      }
+      if (msg) showToast(msg, 'ok');
+      loadChapterCms();
+    } catch (err) {
+      showToast(err.message, 'error');
+    }
+  }
+
+  async function bulkTagMCQsChapter() {
+    const chapterId = Number($('#cmsChapterId').value || $('#cmsChapterSelect').value || 1);
+    const topicId = $('#mcqBulkTopicSel')?.value || '';
+    const tier = $('#mcqBulkTierSel')?.value || '';
+
+    if (!topicId && !tier) {
+      showToast('Select a topicId or tier to apply.', 'error');
+      return;
+    }
+
+    const selectedIds = [];
+    document.querySelectorAll('.chapter-bulk-check:checked').forEach((cb) => {
+      selectedIds.push(Number(cb.dataset.chapterId));
+    });
+
+    if (selectedIds.length === 0) {
+      showToast('Select at least one chapter.', 'error');
+      return;
+    }
+
+    if (selectedIds.length > 1) {
+      showToast('MCQ bulk tagging supports one chapter at a time.', 'error');
+      return;
+    }
+
+    try {
+      const data = await api('/api/admin/content/bulk-tag-mcqs', {
+        method: 'POST',
+        body: {
+          class: $('#cmsClass').value,
+          subject: $('#cmsSubject').value,
+          chapterId: chapterId,
+          tags: [{ topicId, tier }],
+        },
+      });
+      showToast(` tagged ${data.updatedCount} MCQs.`, 'ok');
+      loadChapterCms();
+    } catch (err) {
+      showToast(err.message, 'error');
+    }
+  }
+
+  function bindBulkChapterEvents() {
+    // Bulk status toggle button
+    const bulkStatusBtn = $('#bulkStatusToggle');
+    if (bulkStatusBtn) {
+      bulkStatusBtn.addEventListener('click', bulkToggleChaptersStatus);
+    }
+
+    // Bulk MCQ tagger button
+    const bulkMCQBtn = $('#bulkTagMCQs');
+    if (bulkMCQBtn) {
+      bulkMCQBtn.addEventListener('click', bulkTagMCQsChapter);
+    }
+
+    // Select all checkbox
+    const selectAll = $('#mcqSelectPage');
+    if (selectAll) {
+      selectAll.addEventListener('change', (e) => {
+        document.querySelectorAll('.chapter-bulk-check').forEach((cb) => {
+          cb.checked = e.target.checked;
+        });
+        const count = document.querySelectorAll('.chapter-bulk-check:checked').length;
+        $('#mqSelectedCount').textContent = `${count} selected`;
+        $('#mcqBulkBar').hidden = count === 0;
+      });
+    }
+  }
+
+  // Add bulk action UI to the chapter editor panel
+  function addBulkChapterUI() {
+    const selectorBar = $('#cmsSelectorBar');
+    if (!selectorBar) return;
+
+    // Checkbox container
+    const checkboxWrap = el('div', { class: 'wp-checkbox-wrap' });
+    const selectAllInput = el('input', { type: 'checkbox', id: 'mcqSelectPage' });
+    const selectAllSpan = el('span', { class: 'wp-tabular', id: 'mqSelectedCount' }, '0 selected');
+    checkboxWrap.appendChild(selectAllInput);
+    checkboxWrap.appendChild(selectAllSpan);
+    selectorBar.appendChild(checkboxWrap);
+
+    // Bulk action bar
+    const bulkBar = el('div', { id: 'mcqBulkBar', class: 'wp-card wp-bulk-bar' });
+    bulkBar.hidden = true;
+
+    const bulkLabel = el('label', { class: 'wp-check' });
+    const bulkInput = el('input', { type: 'checkbox' });
+    const bulkSpan = el('span', { class: 'wp-tabular' }, '0 selected');
+    bulkLabel.appendChild(bulkInput);
+    bulkLabel.appendChild(bulkSpan);
+    bulkBar.appendChild(bulkLabel);
+
+    const topicSel = el('select', { id: 'mcqBulkTopicSel' });
+    const tierSel = el('select', { id: 'mcqBulkTierSel' });
+    ['foundation', 'board', 'neet', 'jee'].forEach(tierVal => {
+      const opt = el('option', { value: tierVal }, t(`mcq_tier_${tierVal}`));
+      tierSel.appendChild(opt);
+    });
+
+    const applyBtn = el('button', {
+      type: 'button',
+      class: 'wp-btn wp-btn-sm',
+      'data-i18n': 'mcq_bulk_apply',
+    }, t('mcq_bulk_apply'));
+    applyBtn.addEventListener('click', bulkTagMCQsChapter);
+
+    const clearBtn = el('button', {
+      type: 'button',
+      class: 'wp-btn wp-btn-ghost wp-btn-sm',
+      'data-i18n': 'mcq_bulk_clear',
+    }, t('mcq_bulk_clear'));
+    clearBtn.addEventListener('click', () => {
+      document.querySelectorAll('.chapter-bulk-check').forEach((cb) => { cb.checked = false; });
+      $('#mqSelectedCount').textContent = '0 selected';
+      $('#mcqBulkBar').hidden = true;
+    });
+
+    bulkBar.appendChild(topicSel);
+    bulkBar.appendChild(tierSel);
+    bulkBar.appendChild(applyBtn);
+    bulkBar.appendChild(clearBtn);
+    selectorBar.appendChild(bulkBar);
+
+    // Status toggle buttons
+    const statuses = ['draft', 'published', 'archived'];
+    const toggleWrap = el('div', { class: 'wp-toolbar' });
+    statuses.forEach(status => {
+      const btn = el('button', {
+        type: 'button',
+        class: 'wp-btn wp-btn-sm',
+        'data-status': status,
+        'data-i18n': `cms_status_${status}`,
+      }, t(`cms_status_${status}`));
+      btn.addEventListener('click', bulkToggleChaptersStatus);
+      toggleWrap.appendChild(btn);
+    });
+    selectorBar.appendChild(toggleWrap);
+
+    bindBulkChapterEvents();
+  }
+
+  // Inject CSS for bulk action styles
+  function injectBulkStyles() {
+    const style = document.createElement('style');
+    style.textContent = `
+      .wp-toast {
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        background: #1f2937;
+        color: #d1d5db;
+        padding: 10px 16px;
+        border-radius: 6px;
+        font-size: 13px;
+        min-width: 200px;
+        z-index: 1000;
+        box-shadow: 0 4px 12px rgba(0,0,0,.3);
+      }
+      .wp-toast .wp-toast-icon {
+        margin-right: 8px;
+        font-size: 14px;
+      }
+      .wp-bulk-bar .wp-toolbar {
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 8px;
+      }
+      .chapter-bulk-check {
+        margin-right: 4px;
+      }
+    `;
+    document.head.appendChild(style);
+  }
+
+  // Initialize when the chapter editor panel is active
+  if ($('[data-wp-panel="chapters"]').offsetParent !== null) {
+    injectBulkStyles();
+    addBulkChapterUI();
+  }
 }
 
 // === admin/04-mcq-editor.js ===
@@ -2429,6 +3048,7 @@ function renderMcqCards() {
     const saveBtn = el('button', {
       type: 'button',
       class: 'wp-btn wp-btn-sm wp-btn-primary',
+      title: 'Save MCQ (Ctrl+S / Cmd+S)',
       onclick: async () => {
         saveBtn.disabled = true;
         try {
@@ -2463,6 +3083,7 @@ function renderMcqCards() {
 
   renderPagination(pag, mcqPage, list.length, MCQ_PER_PAGE, (p) => {
     mcqPage = p;
+    saveMcqListState();
     renderMcqCards();
     document.getElementById('mcqCardsBox')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
   });
@@ -2477,7 +3098,26 @@ async function loadMcqs() {
   const box = document.getElementById('mcqCardsBox');
   renderSkeletonCards(box, 3);
   mcqSelectedIds.clear();
-  mcqPage = 1;
+
+  // Restore persisted list state (search, tier filter, page) before loading.
+  const restored = listRestorePending['mcqs'] || ListState.load('mcqs');
+  if (restored) {
+    mcqSearchQuery = String(restored.search || '');
+    mcqTierFilter = String(restored.tier || '');
+    mcqPage = Number(restored.page) || 1;
+    const searchEl = document.getElementById('mcqSearchInput');
+    if (searchEl) searchEl.value = mcqSearchQuery;
+    document.querySelectorAll('#mcqTierFilter [data-tier-filter]').forEach((b) => {
+      b.classList.toggle('is-active', b.dataset.tierFilter === mcqTierFilter);
+    });
+  } else {
+    mcqSearchQuery = '';
+    mcqTierFilter = '';
+    mcqPage = 1;
+    const searchEl = document.getElementById('mcqSearchInput');
+    if (searchEl) searchEl.value = '';
+  }
+  delete listRestorePending['mcqs'];
 
   try {
     const [data, tax] = await Promise.all([
@@ -2500,6 +3140,14 @@ async function loadMcqs() {
     box.appendChild(renderErrorEmpty('MCQ लोड नहीं हुए', err.message, loadMcqs));
     toast(err.message, 'error');
   }
+}
+
+function saveMcqListState() {
+  ListState.save('mcqs', {
+    search: mcqSearchQuery,
+    tier: mcqTierFilter,
+    page: mcqPage,
+  });
 }
 
 // MCQ Add, Delete, CSV/JSON Export & Import Helpers
@@ -2596,6 +3244,7 @@ function bindMcqEvents() {
   document.getElementById('mcqSearchInput')?.addEventListener('input', (e) => {
     mcqSearchQuery = e.target.value;
     mcqPage = 1;
+    saveMcqListState();
     renderMcqCards();
   });
   document.querySelectorAll('#mcqTierFilter [data-tier-filter]').forEach((btn) => {
@@ -2603,6 +3252,7 @@ function bindMcqEvents() {
       mcqTierFilter = btn.dataset.tierFilter;
       mcqPage = 1;
       document.querySelectorAll('#mcqTierFilter [data-tier-filter]').forEach((b) => b.classList.toggle('is-active', b === btn));
+      saveMcqListState();
       renderMcqCards();
     });
   });
@@ -2861,6 +3511,7 @@ function renderMediaFiles() {
   }
   renderPagination(pag, mediaPage, filtered.length, MEDIA_PER_PAGE, (p) => {
     mediaPage = p;
+    saveMediaListState();
     renderMediaFiles();
   });
 }
@@ -2872,11 +3523,26 @@ async function loadMedia() {
   renderSkeletonRows(list, 3);
   clear(pag);
   if (ebooksBox) renderSkeletonRows(ebooksBox, 3);
+
+  // Restore persisted media list state (search, folder filter, page).
+  const mediaRestored = listRestorePending['media'] || ListState.load('media');
+  const mediaSearchEl = document.getElementById('mediaFileSearch');
+  const mediaFolderEl = document.getElementById('mediaFolderFilter');
+  if (mediaRestored) {
+    mediaPage = Number(mediaRestored.page) || 1;
+    if (mediaSearchEl) mediaSearchEl.value = String(mediaRestored.search || '');
+    if (mediaFolderEl) mediaFolderEl.value = String(mediaRestored.folder || '');
+  } else {
+    mediaPage = 1;
+    if (mediaSearchEl) mediaSearchEl.value = '';
+    if (mediaFolderEl) mediaFolderEl.value = '';
+  }
+  delete listRestorePending['media'];
+
   try {
     const data = await api('/api/admin/media/list');
     loadedMediaFiles = Array.isArray(data.files) ? data.files : [];
     mediaTotalBytes = Number(data.totalBytes || loadedMediaFiles.reduce((acc, f) => acc + Number(f.sizeBytes || 0), 0));
-    mediaPage = 1;
 
     const folderSel = document.getElementById('mediaFolderFilter');
     if (folderSel) {
@@ -2927,6 +3593,14 @@ async function loadMedia() {
     }
     toast(err.message, 'error');
   }
+}
+
+function saveMediaListState() {
+  ListState.save('media', {
+    search: document.getElementById('mediaFileSearch')?.value || '',
+    folder: document.getElementById('mediaFolderFilter')?.value || '',
+    page: mediaPage,
+  });
 }
 
 // ---- 5. Feeds ----
@@ -3049,6 +3723,7 @@ function renderRoleFilterPills() {
       userRoleFilter = val;
       userPage = 1;
       renderRoleFilterPills();
+      saveUsersListState();
       loadUsers();
     },
   });
@@ -3063,6 +3738,12 @@ async function loadRoles() {
     const data = await api('/api/admin/roles');
     allRoles = data.roles || [];
     allCapabilities = data.allCapabilities || [];
+    // Restore persisted role filter so pills reflect the saved selection.
+    const usersRestored = listRestorePending['users'] || ListState.load('users');
+    if (usersRestored) {
+      userRoleFilter = String(usersRestored.role || '');
+    }
+    delete listRestorePending['users'];
     renderRoleFilterPills();
 
     const cloneSel = document.getElementById('wpCloneFrom');
@@ -3106,7 +3787,7 @@ async function loadRoles() {
     const tbody = el('tbody');
     for (const r of allRoles) {
       const actions = el('div', { class: 'wp-toolbar' });
-      if (currentUser?.role === 'super_admin') {
+      if (can('users.role_change')) {
         actions.appendChild(el('button', {
           type: 'button',
           class: 'wp-btn wp-btn-sm',
@@ -3214,7 +3895,7 @@ function renderUsersPage() {
         onclick: () => openUserEditModal(u),
       }, svgIcon('edit', 'wp-svg wp-svg-xs'), t('btn_manage')));
     }
-    if (currentCaps.includes('manage_users')) {
+    if (can('users.reset_password')) {
       acts.appendChild(el('button', {
         type: 'button', class: 'wp-btn wp-btn-sm',
         title: 'Reset password',
@@ -3265,12 +3946,30 @@ function renderUsersPage() {
   ));
   renderPagination(pag, userPage, allUsersLoaded.length, USERS_PER_PAGE, (p) => {
     userPage = p;
+    saveUsersListState();
     renderUsersPage();
   });
 }
 
 async function loadUsers() {
-  const q = document.getElementById('wpUserSearch').value.trim();
+  const userSearchEl = document.getElementById('wpUserSearch');
+
+  // Restore persisted users list state (search, role/status filter, page).
+  const usersRestored = listRestorePending['users'] || ListState.load('users');
+  if (usersRestored) {
+    userRoleFilter = String(usersRestored.role || '');
+    userStatusFilter = String(usersRestored.status !== undefined ? usersRestored.status : '');
+    userPage = Number(usersRestored.page) || 1;
+    if (userSearchEl) userSearchEl.value = String(usersRestored.search || '');
+  } else {
+    userRoleFilter = '';
+    userStatusFilter = '';
+    userPage = 1;
+    if (userSearchEl) userSearchEl.value = '';
+  }
+  delete listRestorePending['users'];
+
+  const q = userSearchEl ? userSearchEl.value.trim() : '';
   const qs = new URLSearchParams();
   if (q) qs.set('q', q);
   if (userRoleFilter) qs.set('role', userRoleFilter);
@@ -3280,13 +3979,21 @@ async function loadUsers() {
   try {
     const data = await api(`/api/admin/users?${qs.toString()}`);
     allUsersLoaded = data.users || [];
-    userPage = 1;
     renderUsersPage();
   } catch (err) {
     clear(box);
     box.appendChild(renderErrorEmpty('यूज़र्स लोड नहीं हुए', err.message, loadUsers));
     toast(err.message, 'error');
   }
+}
+
+function saveUsersListState() {
+  ListState.save('users', {
+    search: document.getElementById('wpUserSearch')?.value || '',
+    role: userRoleFilter,
+    status: userStatusFilter,
+    page: userPage,
+  });
 }
 
 function bindMediaAndUsersEvents() {
@@ -3314,6 +4021,7 @@ function bindMediaAndUsersEvents() {
     const clear = document.getElementById('mediaFileSearchClear');
     if (clear) clear.hidden = !input?.value;
     mediaPage = 1;
+    saveMediaListState();
     renderMediaFiles();
   });
   document.getElementById('mediaFileSearchClear')?.addEventListener('click', () => {
@@ -3323,11 +4031,13 @@ function bindMediaAndUsersEvents() {
     input.value = '';
     if (clear) clear.hidden = true;
     mediaPage = 1;
+    saveMediaListState();
     renderMediaFiles();
     input.focus();
   });
   document.getElementById('mediaFolderFilter')?.addEventListener('change', () => {
     mediaPage = 1;
+    saveMediaListState();
     renderMediaFiles();
   });
   document.getElementById('ebookSubjectSelect')?.addEventListener('change', renderEbooksList);
@@ -3357,7 +4067,10 @@ function bindMediaAndUsersEvents() {
   });
 
   // Feeds Search & Edit Modal
-  document.getElementById('wpNoticeSearch')?.addEventListener('input', renderNoticesList);
+  document.getElementById('wpNoticeSearch')?.addEventListener('input', () => {
+    ListState.save('feeds', { search: document.getElementById('wpNoticeSearch')?.value || '' });
+    renderNoticesList();
+  });
   document.getElementById('wpNoticeModalForm')?.addEventListener('submit', async (e) => {
     e.preventDefault();
     const fd = new FormData(e.target);
@@ -3419,12 +4132,16 @@ function bindMediaAndUsersEvents() {
   document.getElementById('wpUserFilterBtn')?.addEventListener('click', loadUsers);
   document.getElementById('wpUserSearch')?.addEventListener('input', () => {
     clearTimeout(userSearchTimer);
-    userSearchTimer = setTimeout(loadUsers, 260);
+    userSearchTimer = setTimeout(() => {
+      saveUsersListState();
+      loadUsers();
+    }, 260);
   });
   document.querySelectorAll('#wpUserStatusSeg [data-user-status]').forEach((btn) => {
     btn.addEventListener('click', () => {
       userStatusFilter = btn.dataset.userStatus;
       document.querySelectorAll('#wpUserStatusSeg [data-user-status]').forEach((b) => b.classList.toggle('is-active', b === btn));
+      saveUsersListState();
       loadUsers();
     });
   });
@@ -3599,10 +4316,10 @@ async function loadAuditLogs() {
       const tbody = el('tbody');
       for (const l of logs.logs) {
         tbody.appendChild(el('tr', {},
-          el('td', { 'data-label': t('tools_audit_when'), class: 'wp-tabular wp-muted', text: l.created_at || '' }),
-          el('td', { 'data-label': t('tools_audit_actor') }, el('span', { text: l.actor_name || String(l.actor_user_id) }), el('span', { class: 'wp-muted', text: ` · ${l.actor_role}` })),
-          el('td', { 'data-label': t('tools_audit_action') }, el('code', { class: 'wp-code', text: l.action })),
-          el('td', { 'data-label': t('tools_audit_target'), class: 'wp-muted', text: `${l.target_type}:${l.target_id}` })
+          el('td', { class: 'wp-tabular wp-muted', text: l.created_at || '' }),
+          el('td', {}, el('span', { text: l.actor_name || String(l.actor_user_id) }), el('span', { class: 'wp-muted', text: ` · ${l.actor_role}` })),
+          el('td', {}, el('code', { class: 'wp-code', text: l.action })),
+          el('td', { class: 'wp-muted', text: `${l.target_type}:${l.target_id}` })
         ));
       }
       ab.appendChild(el('div', { class: 'wp-table-wrap' },
@@ -3629,6 +4346,7 @@ function bindReportsSettingsToolsEvents() {
     btn.addEventListener('click', () => {
       document.getElementById('wpReportFilter').value = btn.dataset.reportSt;
       document.querySelectorAll('#wpReportFilterSeg [data-report-st]').forEach((b) => b.classList.toggle('is-active', b === btn));
+      ListState.save('reports', { status: btn.dataset.reportSt });
       loadReports();
     });
   });
@@ -3706,25 +4424,118 @@ function bindReportsSettingsToolsEvents() {
       toast(`Invalid JSON file: ${err.message}`, 'error');
       return;
     }
-    if (!parsed || typeof parsed !== 'object' || !parsed.tables || typeof parsed.tables !== 'object') {
-      toast('Invalid backup JSON: missing "tables" object.', 'error');
+    if (!parsed || typeof parsed !== 'object' || Array.isArray(parsed)) {
+      toast('Invalid backup JSON file.', 'error');
       return;
     }
-    askConfirm(
-      'Restore from Backup JSON?',
-      'This will import settings, custom roles, teams, and report statuses from the selected file.',
-      'Restore Backup',
-      async () => {
-        try {
-          const res = await api('/api/admin/tools/import', { method: 'POST', body: { tables: parsed.tables } });
-          if (fileInput) fileInput.value = '';
-          const imp = res.imported || {};
-          toast(`Restored: ${imp.site_settings ?? 0} settings, ${imp.role_permissions ?? 0} roles, ${imp.teams ?? 0} teams, ${imp.content_reports ?? 0} reports.`, 'ok');
-          loadTools();
-        } catch (err) { toast(err.message, 'error'); }
-      }
-    );
+    let sections = [];
+    let isLegacy = false;
+    if (parsed.manifest && Array.isArray(parsed.manifest.sections)) {
+      sections = parsed.manifest.sections.filter(s =>
+        ['database', 'settings', 'notes_content', 'media', 'layouts', 'theme'].includes(s)
+      );
+    } else if (parsed.tables && typeof parsed.tables === 'object' && !Array.isArray(parsed.tables)) {
+      isLegacy = true;
+      sections = Object.keys(parsed.tables).filter(t =>
+        ['users', 'role_permissions', 'site_settings', 'teams', 'content_reports', 'admin_audit_logs'].includes(t)
+      );
+    }
+    if (sections.length === 0) {
+      toast('Invalid backup JSON: no restorable sections found.', 'error');
+      return;
+    }
+    const selected = new Set(sections);
+    const ok = await showBackupPreviewDialog(parsed, isLegacy, sections, selected);
+    if (!ok) return;
+    const sel = Array.from(selected);
+    try {
+      const res = isLegacy
+        ? await api('/api/admin/tools/import', { method: 'POST', body: { tables: parsed.tables } })
+        : await api('/api/admin/tools/import', { method: 'POST', body: { backup: parsed, sections: sel } });
+      if (fileInput) fileInput.value = '';
+      const imp = res.imported || {};
+      const parts = Object.entries(imp).filter(([, v]) => v).map(([k, v]) => `${k}: ${v}`);
+      toast(`Restored${parts.length ? ' — ' + parts.join(', ') : ''}.`, 'ok');
+      loadTools();
+    } catch (err) { toast(err.message, 'error'); }
   });
+
+  // ----- Backup preview / selective restore dialog -----
+  const BACKUP_SECTION_LABELS = {
+    database: t('tools_section_database'),
+    settings: t('tools_section_settings'),
+    layouts: t('tools_section_layouts'),
+    theme: t('tools_section_theme'),
+    notes_content: t('tools_section_notes_content'),
+    media: t('tools_section_media'),
+  };
+
+  function backupSectionCount(parsed, sec) {
+    if (sec === 'database') {
+      const db = parsed.database || {};
+      const per = Object.entries(db).map(([t, r]) => `${t}: ${Array.isArray(r) ? r.length : 0}`).join(', ');
+      const total = Object.values(db).reduce((s, r) => s + (Array.isArray(r) ? r.length : 0), 0);
+      return `${total} rows${per ? ' (' + per + ')' : ''}`;
+    }
+    if (sec === 'settings') return `${Object.keys(parsed.settings || {}).length} settings`;
+    if (sec === 'layouts') return '1 layout';
+    if (sec === 'theme') return `${Object.keys(parsed.theme || {}).length} theme keys`;
+    if (sec === 'notes_content') return `${Object.keys(parsed.notes_content || {}).length} files`;
+    if (sec === 'media') return `${(parsed.media || []).length} files`;
+    return '';
+  }
+
+  function showBackupPreviewDialog(parsed, isLegacy, sections, selectedSet) {
+    const host = document.createElement('div');
+    host.innerHTML = `
+      <div class="wp-modal" id="wpBackupPreviewModal" role="dialog" aria-modal="true" aria-label="${t('tools_preview_title')}">
+        <div class="wp-modal-backdrop" data-close-modal="wpBackupPreviewModal"></div>
+        <div class="wp-modal-card">
+          <div class="wp-modal-head">
+            <h2>${t('tools_preview_title')}</h2>
+            <button type="button" class="wp-modal-close" data-close-modal="wpBackupPreviewModal">${adminSvgIcon('x')}</button>
+          </div>
+          <div class="wp-stack" style="max-height:340px;overflow:auto;border:1px solid var(--wp-border,#e5e7ea);border-radius:8px;padding:10px;">
+            ${sections.map(sec => {
+              const checked = selectedSet.has(sec) ? 'checked' : '';
+              return `<label class="wp-check" style="display:flex;align-items:center;gap:10px;padding:6px 4px;">
+                <input type="checkbox" data-section="${escHtml(sec)}" ${checked} />
+                <span style="flex:1;"><strong>${escHtml(BACKUP_SECTION_LABELS[sec] || sec)}</strong><br/><span class="wp-muted" style="font-size:12.5px;">${escHtml(backupSectionCount(parsed, sec))}</span></span>
+              </label>`;
+            }).join('')}
+            ${isLegacy ? '<p class="wp-muted" style="font-size:12.5px;">Legacy backup: all available tables will be restored.</p>' : ''}
+          </div>
+          <div class="wp-modal-foot">
+            <button type="button" class="wp-btn wp-btn-ghost" data-close-modal="wpBackupPreviewModal">${t('users_cancel')}</button>
+            <button type="button" class="wp-btn wp-btn-danger" id="wpBackupPreviewConfirm">${t('tools_preview_confirm')}</button>
+          </div>
+        </div>
+      </div>`;
+    document.body.appendChild(host);
+    const modal = host.firstElementChild;
+    const close = () => {
+      modal.remove();
+    };
+    return new Promise((resolve) => {
+      const apply = () => {
+        modal.querySelectorAll('input[data-section]').forEach((cb) => {
+          if (cb.checked) selectedSet.add(cb.dataset.section);
+          else selectedSet.delete(cb.dataset.section);
+        });
+        close();
+        resolve(true);
+      };
+      const cancel = () => { close(); resolve(false); };
+      modal.querySelectorAll('[data-close-modal="wpBackupPreviewModal"]').forEach((b) => { b.addEventListener('click', cancel); });
+      document.getElementById('wpBackupPreviewConfirm')?.addEventListener('click', apply);
+    });
+  }
+
+  function escHtml(str) {
+    const d = document.createElement('div');
+    d.textContent = str;
+    return d.innerHTML;
+  }
 }
 
 // === admin/07-events-boot.js ===
@@ -3762,6 +4573,41 @@ document.addEventListener('keydown', (e) => {
     setMobileDrawer(false);
   }
 });
+
+// ---- Global keyboard shortcuts (Ctrl / Cmd) ----
+// Ctrl+K: open command palette (quick jump)   Ctrl+S: save visible panel's form
+// Ctrl+N: New action                          Esc: close modals/dropdowns/sidebar (above)
+// Shortcuts only fire when no input/textarea/select is focused, so typing
+// in fields is never hijacked and browser shortcuts are preserved there.
+document.addEventListener('keydown', (e) => {
+  if (!(e.ctrlKey || e.metaKey)) return;
+  const active = document.activeElement;
+  if (active && (active.isContentEditable || active.tagName === 'INPUT' || active.tagName === 'TEXTAREA' || active.tagName === 'SELECT')) return;
+  const key = e.key;
+  if (key === 'k' || key === 'K') {
+    e.preventDefault();
+    const palette = window.wpCmdPalette;
+    if (palette && typeof palette.toggle === 'function') palette.toggle();
+    return;
+  }
+  if (key === 's' || key === 'S') {
+    e.preventDefault();
+    const panel = document.querySelector(`[data-wp-panel="${activeTab}"]:not([hidden])`);
+    const form = panel ? panel.querySelector('form') : null;
+    if (form) {
+      const submit = form.querySelector('button[type="submit"], input[type="submit"]');
+      if (submit) submit.click();
+      else if (typeof form.requestSubmit === 'function') form.requestSubmit();
+    }
+    return;
+  }
+  if (key === 'n' || key === 'N') {
+    e.preventDefault();
+    const btn = document.getElementById('wpNewBtn');
+    if (btn) { btn.click(); btn.focus(); }
+    return;
+  }
+});
 document.querySelectorAll('[data-close-modal]').forEach((btn) => {
   btn.addEventListener('click', () => closeModal(btn.dataset.closeModal));
 });
@@ -3788,6 +4634,7 @@ document.getElementById('wpAuthBtn')?.addEventListener('click', async (e) => {
     try { await api('/api/auth/logout', { method: 'POST' }); } catch { /* ignore */ }
     authToken = null; csrfToken = null; currentUser = null;
     try { localStorage.removeItem('abhyas_token'); } catch { /* ignore */ }
+    ListState.clearAll();
     applyAuthUi(null);
     toast('Signed out.', 'info');
     location.replace('/dashboard');
@@ -3815,6 +4662,78 @@ document.querySelectorAll('[data-preview-mode]').forEach((btn) => {
     updateCmsPreview(true);
   });
 });
+
+// ---- Dashboard panel reorder (sub-phase 1.5) ----
+// Drag a panel by its order badge to reorder; order is persisted in sessionStorage per admin.
+let dragSrcPanel = null;
+function bindDashboardReorder() {
+  document.querySelectorAll('[data-wp-dash-panel]').forEach((panel) => {
+    const handle = panel.querySelector('.wp-dash-order-badge');
+    if (!handle) return;
+    handle.setAttribute('draggable', 'true');
+    handle.setAttribute('role', 'button');
+    handle.setAttribute('aria-label', t('dashboard_reorder_title') || 'Reorder panel');
+    handle.setAttribute('aria-keyshortcuts', 'Enter');
+    handle.addEventListener('keydown', (e) => {
+      if (e.key !== 'Enter' && e.key !== ' ') return;
+      e.preventDefault();
+      movePanel(panel, e.key === ' ' ? 1 : -1);
+    });
+    handle.addEventListener('click', (e) => {
+      if (e.target !== handle && !handle.contains(e.target)) return;
+      // Click badge again to move panel one step down (cycle to top).
+      movePanel(panel, 1);
+    });
+    handle.addEventListener('dragstart', (e) => {
+      dragSrcPanel = panel;
+      panel.classList.add('is-dragging');
+      e.dataTransfer.effectAllowed = 'move';
+      e.dataTransfer.setData('text/plain', panel.dataset.wpDashPanel);
+    });
+    handle.addEventListener('dragend', () => {
+      panel.classList.remove('is-dragging');
+      dragSrcPanel = null;
+    });
+  });
+  document.querySelectorAll('[data-wp-dash-panel]').forEach((panel) => {
+    panel.addEventListener('dragover', (e) => {
+      if (!dragSrcPanel || panel === dragSrcPanel) return;
+      e.preventDefault();
+      e.dataTransfer.dropEffect = 'move';
+      const rect = panel.getBoundingClientRect();
+      const midY = rect.top + rect.height / 2;
+      if (e.clientY < midY) panel.parentElement.insertBefore(dragSrcPanel, panel);
+      else panel.parentElement.insertBefore(dragSrcPanel, panel.nextSibling);
+    });
+    panel.addEventListener('drop', (e) => {
+      e.preventDefault();
+      saveDashboardPanelOrder();
+    });
+  });
+}
+
+function movePanel(panel, delta) {
+  const parent = panel.parentElement;
+  if (!parent) return;
+  const panels = Array.from(parent.querySelectorAll('[data-wp-dash-panel]:not([hidden])'));
+  const idx = panels.indexOf(panel);
+  if (idx === -1) return;
+  const target = Math.min(Math.max(idx + delta, 0), panels.length - 1);
+  if (target === idx) return;
+  const moving = panels[idx];
+  const ref = panels[target];
+  parent.insertBefore(moving, target > idx ? ref.nextSibling : ref);
+  saveDashboardPanelOrder();
+}
+
+function saveDashboardPanelOrder() {
+  const order = [];
+  document.querySelectorAll('[data-wp-dash-panel]:not([hidden])').forEach((panel) => {
+    order.push(panel.dataset.wpDashPanel);
+  });
+  persistDashboardPanelOrder(order);
+  toast(t('dashboard_order_updated') || 'Panel order saved.', 'info');
+}
 
 // Auth forms
 document.getElementById('wpLoginForm')?.addEventListener('submit', async (e) => {
@@ -3852,12 +4771,1002 @@ document.getElementById('wpQuickNoticeForm')?.addEventListener('submit', async (
   } catch (err) { toast(err.message, 'error'); }
 });
 
+// Restore the active panel's list state when the admin page is shown again
+// (browser back/forward or returning from another tab).
+window.addEventListener('pageshow', () => {
+  if (!currentUser || !allowedTabs.includes(activeTab)) return;
+  // Re-apply persisted state for the currently visible panel so back
+  // navigation restores the last search/filters/page.
+  if (activeTab === 'mcqs') { listRestorePending['mcqs'] = ListState.load('mcqs') || null; loadMcqs(); }
+  else if (activeTab === 'media') { listRestorePending['media'] = ListState.load('media') || null; loadMedia(); }
+  else if (activeTab === 'users') { listRestorePending['users'] = ListState.load('users') || null; loadUsers(); loadRoles(); }
+  else if (activeTab === 'reports') { listRestorePending['reports'] = ListState.load('reports') || null; loadReports(); }
+}, { passive: true });
+
 bindCmsEvents();
 bindMcqEvents();
 bindMediaAndUsersEvents();
 bindTeamsEvents();
 bindReportsSettingsToolsEvents();
+bindDashboardReorder();
 
 applyAdminLang();
 boot();
+
+// === admin/08-builder-foundation.js ===
+// ---- Page Builder foundation (sub-phase 5.1) ----
+// Visual page builder: canvas, widget palette, outline/layers, settings,
+// command-pattern undo/redo, autosave (localStorage + server), preview toggles.
+// Real widget rendering is a stub here; widget implementations arrive in 5.2.
+
+(function () {
+  'use strict';
+
+  const BUILDER_STORAGE_KEY = 'abhyas:builder:layout';
+  const BUILDER_VERSION = '1.0.0';
+  const AUTOSAVE_SERVER_MS = 30000; // periodic push to /api/v1/builder
+  const AUTOSAVE_DEBOUNCE_MS = 1500; // debounced localStorage write
+
+  // ---- Widget type registry (stub rendering; real widgets in 5.2) ----
+  // Each type: id, labelKey, defaultProps, settings (field descriptors), render(props) -> HTML string.
+  var WIDGET_TYPES = [
+    {
+      id: 'heading',
+      labelKey: 'widget_heading',
+      defaultProps: { text: 'New Heading', level: 2, align: 'center' },
+      settings: [
+        { key: 'text', labelKey: 'prop_text', type: 'text' },
+        { key: 'level', labelKey: 'prop_level', type: 'select', options: ['1', '2', '3', '4', '5', '6'] },
+        { key: 'align', labelKey: 'prop_align', type: 'select', options: ['left', 'center', 'right'] },
+      ],
+      render: function (props) {
+        var lvl = props.level && String(props.level).match(/^[1-6]$/) ? String(props.level) : '2';
+        var align = props.align === 'left' || props.align === 'right' ? props.align : 'center';
+        var el = document.createElement('h' + lvl);
+        el.className = 'wp-builder-stub wp-builder-stub-heading';
+        el.style.textAlign = align;
+        el.textContent = String(props.text || '');
+        el.setAttribute('data-bw-type', 'heading');
+        el.setAttribute('contenteditable', 'true');
+        el.setAttribute('aria-label', t('builder_block_settings') + ' — heading');
+        return el;
+      },
+    },
+    {
+      id: 'richtext',
+      labelKey: 'widget_richtext',
+      defaultProps: { body: 'Write something here...' },
+      settings: [{ key: 'body', labelKey: 'prop_body', type: 'textarea' }],
+      render: function (props) {
+        var el = document.createElement('div');
+        el.className = 'wp-builder-stub wp-builder-stub-richtext wp-card';
+        el.style.padding = '12px 16px';
+        el.innerHTML = '<p>' + String(props.body || '').replace(/\n/g, '</p><p>') + '</p>';
+        el.setAttribute('data-bw-type', 'richtext');
+        el.setAttribute('contenteditable', 'true');
+        el.setAttribute('aria-label', t('builder_block_settings') + ' — rich text');
+        return el;
+      },
+    },
+    {
+      id: 'image',
+      labelKey: 'widget_image',
+      defaultProps: { url: '', alt: 'Image', width: 'auto' },
+      settings: [
+        { key: 'url', labelKey: 'prop_url', type: 'text' },
+        { key: 'alt', labelKey: 'prop_alt', type: 'text' },
+        { key: 'width', labelKey: 'prop_width', type: 'select', options: ['auto', '50%', '100%'] },
+      ],
+      render: function (props) {
+        var wrap = document.createElement('div');
+        wrap.className = 'wp-builder-stub wp-builder-stub-image';
+        wrap.style.textAlign = 'center';
+        var img = document.createElement('img');
+        img.src = String(props.url || '');
+        img.alt = String(props.alt || 'Image');
+        img.style.maxWidth = String(props.width === 'auto' ? '160px' : props.width);
+        img.style.height = 'auto';
+        img.style.border = '1px solid var(--wp-border)';
+        img.style.borderRadius = 'var(--wp-radius-sm)';
+        img.style.display = 'inline-block';
+        if (!props.url) {
+          img.style.display = 'none';
+          var ph = document.createElement('div');
+          ph.className = 'wp-builder-stub-placeholder';
+          ph.textContent = t('widget_image');
+          ph.style.padding = '24px';
+          ph.style.color = 'var(--wp-muted)';
+          ph.style.border = '2px dashed var(--wp-border)';
+          ph.style.borderRadius = 'var(--wp-radius-sm)';
+          ph.style.display = 'inline-block';
+          wrap.appendChild(ph);
+        } else {
+          wrap.appendChild(img);
+        }
+        wrap.setAttribute('data-bw-type', 'image');
+        wrap.setAttribute('aria-label', t('builder_block_settings') + ' — image');
+        return wrap;
+      },
+    },
+    {
+      id: 'button',
+      labelKey: 'widget_button',
+      defaultProps: { text: 'Click me', url: '#', variant: 'primary' },
+      settings: [
+        { key: 'text', labelKey: 'prop_button_text', type: 'text' },
+        { key: 'url', labelKey: 'prop_url', type: 'text' },
+        { key: 'variant', labelKey: 'prop_variant', type: 'select', options: ['primary', 'outline', 'ghost'] },
+      ],
+      render: function (props) {
+        var btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'wp-btn' + (props.variant === 'primary' ? ' wp-btn-primary' : props.variant === 'outline' ? ' wp-btn-outline' : ' wp-btn-ghost');
+        btn.textContent = String(props.text || 'Button');
+        btn.onclick = function (e) { e.preventDefault(); };
+        btn.setAttribute('data-bw-type', 'button');
+        btn.setAttribute('aria-label', t('builder_block_settings') + ' — button');
+        return btn;
+      },
+    },
+    {
+      id: 'card',
+      labelKey: 'widget_card',
+      defaultProps: { title: 'Card title', body: 'Card body text goes here.' },
+      settings: [
+        { key: 'title', labelKey: 'prop_title', type: 'text' },
+        { key: 'body', labelKey: 'prop_body', type: 'textarea' },
+      ],
+      render: function (props) {
+        var el = document.createElement('div');
+        el.className = 'wp-builder-stub wp-builder-stub-card wp-card';
+        el.innerHTML = '<h4 style="margin:0 0 8px;font-size:15px;">' + escapeHtml(String(props.title || '')) + '</h4><p style="margin:0;color:var(--wp-text-secondary);">' + escapeHtml(String(props.body || '')) + '</p>';
+        el.setAttribute('data-bw-type', 'card');
+        el.setAttribute('aria-label', t('builder_block_settings') + ' — card');
+        return el;
+      },
+    },
+    {
+      id: 'iconlist',
+      labelKey: 'widget_iconlist',
+      defaultProps: { items: 'Item one,Item two,Item three' },
+      settings: [{ key: 'items', labelKey: 'prop_items', type: 'textarea' }],
+      render: function (props) {
+        var items = String(props.items || '').split(',').map(function (s) { return s.trim(); }).filter(Boolean);
+        var el = document.createElement('ul');
+        el.className = 'wp-builder-stub wp-builder-stub-iconlist';
+        el.style.paddingLeft = '20px';
+        el.style.margin = '0';
+        items.forEach(function (it) {
+          var li = document.createElement('li');
+          li.textContent = it;
+          li.style.marginBottom = '6px';
+          el.appendChild(li);
+        });
+        if (!items.length) {
+          var li = document.createElement('li');
+          li.textContent = '(no items)';
+          li.style.color = 'var(--wp-muted)';
+          el.appendChild(li);
+        }
+        el.setAttribute('data-bw-type', 'iconlist');
+        el.setAttribute('aria-label', t('builder_block_settings') + ' — icon list');
+        return el;
+      },
+    },
+    {
+      id: 'notice',
+      labelKey: 'widget_notice',
+      defaultProps: { kind: 'info', message: 'This is a notice banner.' },
+      settings: [
+        { key: 'kind', labelKey: 'prop_kind', type: 'select', options: ['info', 'warn', 'danger'] },
+        { key: 'message', labelKey: 'prop_message', type: 'textarea' },
+      ],
+      render: function (props) {
+        var kind = props.kind === 'warn' || props.kind === 'danger' ? props.kind : 'info';
+        var badge = { info: 'wp-badge-neutral', warn: 'wp-badge-warn', danger: 'wp-badge-danger' }[kind];
+        var el = document.createElement('div');
+        el.className = 'wp-builder-stub wp-builder-stub-notice wp-item';
+        el.innerHTML = '<span class="wp-badge ' + badge + '">' + escapeHtml(kind.charAt(0).toUpperCase() + kind.slice(1)) + '</span><span class="wp-item-main wp-item-title" style="margin-left:8px;">' + escapeHtml(String(props.message || '')) + '</span>';
+        el.setAttribute('data-bw-type', 'notice');
+        el.setAttribute('aria-label', t('builder_block_settings') + ' — notice');
+        return el;
+      },
+    },
+    {
+      id: 'subjectgrid',
+      labelKey: 'widget_subjectgrid',
+      defaultProps: { subject: 'Physics', class: 'class12' },
+      settings: [
+        { key: 'subject', labelKey: 'prop_subject', type: 'text' },
+        { key: 'class', labelKey: 'prop_class', type: 'text' },
+      ],
+      render: function (props) {
+        var el = document.createElement('div');
+        el.className = 'wp-builder-stub wp-builder-stub-subjectgrid wp-card';
+        el.style.textAlign = 'center';
+        el.innerHTML = '<div style="font-weight:700;color:var(--wp-primary);margin-bottom:6px;">' + escapeHtml(String(props.subject || 'Subject')) + '</div><div style="font-size:12.5px;color:var(--wp-muted);">' + escapeHtml(String(props.class || 'Class')) + '</div>';
+        el.setAttribute('data-bw-type', 'subjectgrid');
+        el.setAttribute('aria-label', t('builder_block_settings') + ' — subject grid');
+        return el;
+      },
+    },
+    {
+      id: 'faq',
+      labelKey: 'widget_faq',
+      defaultProps: { question: 'Frequently asked question?', answer: 'The answer goes here.' },
+      settings: [
+        { key: 'question', labelKey: 'prop_question', type: 'text' },
+        { key: 'answer', labelKey: 'prop_answer', type: 'textarea' },
+      ],
+      render: function (props) {
+        var el = document.createElement('div');
+        el.className = 'wp-builder-stub wp-builder-stub-faq wp-card';
+        el.innerHTML = '<div style="font-weight:600;margin-bottom:4px;">Q. ' + escapeHtml(String(props.question || '')) + '</div><div style="color:var(--wp-text-secondary);">A. ' + escapeHtml(String(props.answer || '')) + '</div>';
+        el.setAttribute('data-bw-type', 'faq');
+        el.setAttribute('aria-label', t('builder_block_settings') + ' — faq');
+        return el;
+      },
+    },
+    {
+      id: 'cta',
+      labelKey: 'widget_cta',
+      defaultProps: { title: 'Get started', body: 'Join thousands of students preparing for BSEB, NEET & JEE.', btnText: 'Enroll now', btnUrl: '#' },
+      settings: [
+        { key: 'title', labelKey: 'prop_title', type: 'text' },
+        { key: 'body', labelKey: 'prop_body', type: 'textarea' },
+        { key: 'btnText', labelKey: 'prop_button_text', type: 'text' },
+        { key: 'btnUrl', labelKey: 'prop_url', type: 'text' },
+      ],
+      render: function (props) {
+        var el = document.createElement('div');
+        el.className = 'wp-builder-stub wp-builder-stub-cta wp-card';
+        el.style.textAlign = 'center';
+        el.style.background = 'var(--wp-primary-soft)';
+        el.style.border = '1px solid var(--wp-primary-ring)';
+        el.innerHTML = '<h3 style="margin:0 0 8px;font-size:17px;color:var(--wp-text);">' + escapeHtml(String(props.title || '')) + '</h3><p style="margin:0 0 12px;color:var(--wp-text-secondary);font-size:13.5px;">' + escapeHtml(String(props.body || '')) + '</p><a href="' + escapeHtml(String(props.btnUrl || '#')) + '" class="wp-btn wp-btn-primary wp-btn-sm" style="display:inline-block;" target="_blank" rel="noopener">' + escapeHtml(String(props.btnText || 'Action')) + '</a>';
+        el.setAttribute('data-bw-type', 'cta');
+        el.setAttribute('aria-label', t('builder_block_settings') + ' — call to action');
+        return el;
+      },
+    },
+  ];
+
+  function widgetTypeById(id) {
+    for (var i = 0; i < WIDGET_TYPES.length; i++) {
+      if (WIDGET_TYPES[i].id === id) return WIDGET_TYPES[i];
+    }
+    return null;
+  }
+
+  // ---- State ----
+  var builderState = {
+    version: BUILDER_VERSION,
+    page: 'home',
+    widgets: [],
+    selectedId: null,
+    previewSize: 'desktop',
+    dirty: false,
+    undoStack: [],
+    redoStack: [],
+    saveTimer: null,
+    serverTimer: null,
+    isBuilt: false,
+    isMounted: false,
+  };
+
+  // ---- DOM refs ----
+  var refs = {};
+
+  // ---- Helpers ----
+  function newBlockId() {
+    return 'bw_' + Date.now().toString(36) + '_' + Math.floor(Math.random() * 1000).toString(36);
+  }
+
+  function cloneLayout() {
+    return JSON.parse(JSON.stringify({ version: builderState.version, page: builderState.page, widgets: builderState.widgets }));
+  }
+
+  function setDirty(dirty) {
+    builderState.dirty = !!dirty;
+    var btn = refs.saveBtn;
+    if (btn) {
+      if (builderState.dirty) btn.classList.add('is-dirty');
+      else btn.classList.remove('is-dirty');
+    }
+    scheduleAutosave();
+  }
+
+  function scheduleAutosave() {
+    if (builderState.saveTimer) clearTimeout(builderState.saveTimer);
+    builderState.saveTimer = setTimeout(function () {
+      persistLocal();
+    }, AUTOSAVE_DEBOUNCE_MS);
+  }
+
+  function persistLocal() {
+    try {
+      localStorage.setItem(BUILDER_STORAGE_KEY, JSON.stringify(cloneLayout()));
+    } catch { /* ignore storage errors */ }
+    showToast(t('builder_saved'), 'ok', { dismissMs: 1500 });
+    setDirty(false);
+  }
+
+  // ---- Command pattern (undo/redo) ----
+  function pushCommand(undoFn, redoFn, label) {
+    builderState.undoStack.push({ undo: undoFn, redo: redoFn, label: label });
+    builderState.redoStack = [];
+    if (builderState.undoStack.length > 50) builderState.undoStack.shift();
+    updateUndoRedoButtons();
+    setDirty(true);
+  }
+
+  function undo() {
+    var cmd = builderState.undoStack.pop();
+    if (!cmd) { showToast(t('builder_undone'), 'info'); return; }
+    cmd.undo();
+    builderState.redoStack.push(cmd);
+    updateUndoRedoButtons();
+    setDirty(true);
+    showToast(t('builder_undone'), 'ok', { dismissMs: 1500 });
+  }
+
+  function redo() {
+    var cmd = builderState.redoStack.pop();
+    if (!cmd) { showToast(t('builder_redone'), 'info'); return; }
+    cmd.redo();
+    builderState.undoStack.push(cmd);
+    updateUndoRedoButtons();
+    setDirty(true);
+    showToast(t('builder_redone'), 'ok', { dismissMs: 1500 });
+  }
+
+  function updateUndoRedoButtons() {
+    if (refs.undoBtn) refs.undoBtn.disabled = builderState.undoStack.length === 0;
+    if (refs.redoBtn) refs.redoBtn.disabled = builderState.redoStack.length === 0;
+  }
+
+  // ---- Layout mutations (with command wrapping) ----
+  function addWidget(typeId) {
+    var wtype = widgetTypeById(typeId);
+    if (!wtype) return;
+    var block = { id: newBlockId(), type: typeId, props: JSON.parse(JSON.stringify(wtype.defaultProps)) };
+    var index = builderState.selectedId ? indexOfBlock(builderState.selectedId) + 1 : builderState.widgets.length;
+    if (index < 0) index = builderState.widgets.length;
+    var prev = cloneLayout();
+    builderState.widgets.splice(index, 0, block);
+    selectBlock(block.id);
+    pushCommand(
+      function () { builderState.widgets = prev.widgets; selectBlock(null); renderAll(); },
+      function () { builderState.widgets = JSON.parse(JSON.stringify(prev.widgets)).widgets; selectBlock(block.id); renderAll(); },
+      t('builder_block_added')
+    );
+    renderAll();
+    showToast(t('builder_block_added'), 'ok', { dismissMs: 1500 });
+  }
+
+  function indexOfBlock(id) {
+    for (var i = 0; i < builderState.widgets.length; i++) {
+      if (builderState.widgets[i].id === id) return i;
+    }
+    return -1;
+  }
+
+  function selectBlock(id) {
+    builderState.selectedId = id;
+    renderCanvas();
+    renderOutline();
+    renderSettings();
+  }
+
+  function getSelectedBlock() {
+    if (!builderState.selectedId) return null;
+    var idx = indexOfBlock(builderState.selectedId);
+    return idx === -1 ? null : builderState.widgets[idx];
+  }
+
+  function updateSelectedProps(patch) {
+    var idx = indexOfBlock(builderState.selectedId);
+    if (idx === -1) return;
+    var prev = cloneLayout();
+    var props = builderState.widgets[idx].props;
+    for (var k in patch) {
+      if (patch.hasOwnProperty(k)) props[k] = patch[k];
+    }
+    pushCommand(
+      function () { builderState.widgets = prev.widgets; renderAll(); },
+      function () { builderState.widgets = JSON.parse(JSON.stringify(prev.widgets)).widgets; renderAll(); },
+      'Update block'
+    );
+    renderAll();
+  }
+
+  function deleteBlock(id) {
+    var idx = indexOfBlock(id);
+    if (idx === -1) return;
+    var prev = cloneLayout();
+    var removed = builderState.widgets[idx];
+    builderState.widgets.splice(idx, 1);
+    if (builderState.selectedId === id) builderState.selectedId = null;
+    pushCommand(
+      function () {
+        builderState.widgets = prev.widgets;
+        if (removed) selectBlock(removed.id);
+        renderAll();
+      },
+      function () {
+        builderState.widgets = JSON.parse(JSON.stringify(prev.widgets)).widgets;
+        builderState.widgets.splice(idx, 0, JSON.parse(JSON.stringify(removed)));
+        if (builderState.selectedId === id) builderState.selectedId = null;
+        renderAll();
+      },
+      t('builder_block_removed')
+    );
+    renderAll();
+    showToast(t('builder_block_removed'), 'ok', { dismissMs: 1500 });
+  }
+
+  function moveBlock(fromIndex, toIndex) {
+    if (fromIndex < 0 || toIndex < 0 || fromIndex === toIndex) return;
+    if (toIndex >= builderState.widgets.length) toIndex = builderState.widgets.length - 1;
+    var prev = cloneLayout();
+    var block = builderState.widgets[fromIndex];
+    builderState.widgets.splice(fromIndex, 1);
+    builderState.widgets.splice(toIndex, 0, block);
+    pushCommand(
+      function () { builderState.widgets = prev.widgets; renderAll(); },
+      function () { builderState.widgets = JSON.parse(JSON.stringify(prev.widgets)).widgets; renderAll(); },
+      'Reorder block'
+    );
+    renderAll();
+  }
+
+  // ---- Rendering ----
+  function escapeHtml(s) {
+    return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  }
+
+  function renderAll() {
+    renderCanvas();
+    renderOutline();
+    renderSettings();
+  }
+
+  function renderCanvas() {
+    var canvas = refs.canvas;
+    if (!canvas) return;
+    clearChildren(canvas);
+    canvas.setAttribute('data-bw-preview', builderState.previewSize);
+    if (builderState.widgets.length === 0) {
+      canvas.appendChild(el('div', { class: 'wp-builder-canvas-empty' }, t('builder_canvas_empty')));
+      return;
+    }
+    var frag = document.createDocumentFragment();
+    for (var i = 0; i < builderState.widgets.length; i++) {
+      var block = builderState.widgets[i];
+      var wtype = widgetTypeById(block.type);
+      var node = wtype ? wtype.render(block.props) : el('div', { text: 'Unknown widget: ' + block.type });
+      node.setAttribute('data-bw-id', block.id);
+      node.classList.add('wp-builder-block');
+      if (builderState.selectedId === block.id) node.classList.add('is-selected');
+      node.setAttribute('aria-selected', builderState.selectedId === block.id ? 'true' : 'false');
+      node.setAttribute('role', 'button');
+      node.setAttribute('tabindex', '0');
+      node.setAttribute('aria-label', 'Block ' + (i + 1) + ': ' + (wtype ? t(wtype.labelKey) : block.type));
+      var handle = el('div', { class: 'wp-builder-block-handle', 'aria-hidden': 'true' },
+        el('span', { class: 'wp-builder-handle-dots', 'aria-hidden': 'true' }, '\u00B7\u00B7\u00B7')
+      );
+      // selection click
+      (function (bid) {
+        node.addEventListener('click', function (e) {
+          if (e.target.closest && e.target.closest('[contenteditable="true"]')) return;
+          selectBlock(bid);
+        });
+        node.addEventListener('keydown', function (e) {
+          if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); selectBlock(bid); }
+          if (e.key === 'Delete') { askConfirm(t('builder_delete'), t('builder_delete_confirm'), t('btn_delete'), function () { deleteBlock(bid); }); }
+        });
+      })(block.id);
+      node.appendChild(handle);
+      frag.appendChild(node);
+    }
+    canvas.appendChild(frag);
+  }
+
+  function renderOutline() {
+    var box = refs.outline;
+    if (!box) return;
+    clearChildren(box);
+    if (builderState.widgets.length === 0) {
+      box.appendChild(el('div', { class: 'wp-builder-outline-empty' }, t('builder_canvas_empty')));
+      return;
+    }
+    var frag = document.createDocumentFragment();
+    for (var i = 0; i < builderState.widgets.length; i++) {
+      var block = builderState.widgets[i];
+      var wtype = widgetTypeById(block.type);
+      var label = wtype ? t(wtype.labelKey) : block.type;
+      var item = el('div', { class: 'wp-builder-outline-item' + (builderState.selectedId === block.id ? ' is-selected' : '') },
+        el('span', { class: 'wp-builder-outline-handle' }, '\u22EF\u22EF\u22EF'),
+        el('span', { class: 'wp-builder-outline-label', text: label }),
+        el('div', { class: 'wp-builder-outline-actions' },
+          el('button', { type: 'button', class: 'wp-btn wp-btn-sm wp-btn-ghost', 'aria-label': 'Move up', onclick: (function (idx) { return function () { moveBlock(idx, idx - 1); }; })(i) },
+            svgIcon('arrowUp', 'wp-svg wp-svg-xs')
+          ),
+          el('button', { type: 'button', class: 'wp-btn wp-btn-sm wp-btn-ghost', 'aria-label': 'Move down', onclick: (function (idx) { return function () { moveBlock(idx, idx + 1); }; })(i) },
+            svgIcon('arrowDown', 'wp-svg wp-svg-xs')
+          ),
+          el('button', { type: 'button', class: 'wp-btn wp-btn-sm wp-btn-ghost wp-btn-danger', 'aria-label': t('builder_delete'), onclick: (function (bid) { return function () { askConfirm(t('builder_delete'), t('builder_delete_confirm'), t('btn_delete'), function () { deleteBlock(bid); }); }; })(block.id) },
+            svgIcon('trash', 'wp-svg wp-svg-xs')
+          )
+        )
+      );
+      (function (bid) {
+        item.addEventListener('click', function (e) {
+          if (e.target.tagName === 'BUTTON') return;
+          selectBlock(bid);
+        });
+      })(block.id);
+      frag.appendChild(item);
+    }
+    box.appendChild(frag);
+  }
+
+  function renderSettings() {
+    var box = refs.settings;
+    if (!box) return;
+    clearChildren(box);
+    var block = getSelectedBlock();
+    box.appendChild(el('h3', { text: t('builder_block_settings') }));
+    if (!block) {
+      box.appendChild(el('p', { class: 'wp-muted', text: t('builder_no_selection') }));
+      return;
+    }
+    var wtype = widgetTypeById(block.type);
+    var typeName = wtype ? t(wtype.labelKey) : block.type;
+    box.appendChild(el('span', { class: 'wp-muted', text: typeName }));
+    if (!wtype || !wtype.settings || !wtype.settings.length) {
+      box.appendChild(el('p', { class: 'wp-muted', text: 'No editable properties.' }));
+      return;
+    }
+    var form = el('form', { class: 'wp-stack' });
+    for (var s = 0; s < wtype.settings.length; s++) {
+      var field = wtype.settings[s];
+      var val = block.props[field.key] !== undefined ? block.props[field.key] : '';
+      var labelEl = el('label', { class: 'wp-field' });
+      labelEl.appendChild(el('span', { text: t(field.labelKey || field.key) }));
+      var input = null;
+      if (field.type === 'textarea') {
+        input = el('textarea', { rows: 2, text: val });
+        input.addEventListener('change', makePropsUpdater(block.id, field.key));
+        input.addEventListener('blur', makePropsUpdater(block.id, field.key));
+      } else if (field.type === 'select') {
+        input = el('select');
+        for (var o = 0; o < field.options.length; o++) {
+          var opt = field.options[o];
+          input.appendChild(el('option', { value: opt, text: t(opt === 'left' ? 'align_left' : opt === 'center' ? 'align_center' : opt === 'right' ? 'align_right' : opt)), selected: opt === String(val) });
+        }
+        input.addEventListener('change', makePropsUpdater(block.id, field.key));
+      } else {
+        input = el('input', { type: 'text', value: val });
+        input.addEventListener('change', makePropsUpdater(block.id, field.key));
+        input.addEventListener('blur', makePropsUpdater(block.id, field.key));
+      }
+      labelEl.appendChild(input);
+      form.appendChild(labelEl);
+    }
+    box.appendChild(form);
+  }
+
+  function makePropsUpdater(blockId, key) {
+    return function (e) {
+      var val = e.target.value;
+      // coalesce across listeners: apply immediately on blur/change
+      var idx = indexOfBlock(blockId);
+      if (idx === -1) return;
+      var patch = {}; patch[key] = val;
+      updateSelectedProps(patch);
+    };
+  }
+
+  // ---- Persistence (server) ----
+  function saveToServer(opts) {
+    opts = opts || {};
+    var btn = refs.saveBtn;
+    var isPublish = opts.publish === true;
+    var actionBtn = isPublish ? refs.publishBtn : btn;
+    if (actionBtn) setBtnBusy(actionBtn, true);
+    api('/api/v1/builder', {
+      method: 'POST',
+      body: {
+        version: builderState.version,
+        page: builderState.page,
+        layout: builderState.widgets,
+      },
+    }).then(function (data) {
+      if (actionBtn) setBtnBusy(actionBtn, false);
+      setDirty(false);
+      showToast(isPublish ? t('builder_published') : t('builder_saved'), 'ok');
+      if (opts.onSuccess) opts.onSuccess();
+    }).catch(function (err) {
+      if (actionBtn) setBtnBusy(actionBtn, false);
+      showToast(isPublish ? t('builder_publish_failed') : t('builder_save_failed'), 'error');
+    });
+  }
+
+  function startServerAutosave() {
+    if (builderState.serverTimer) clearInterval(builderState.serverTimer);
+    builderState.serverTimer = setInterval(function () {
+      if (!builderState.dirty) return;
+      saveToServer({ publish: false });
+    }, AUTOSAVE_SERVER_MS);
+  }
+
+  // ---- Load / restore ----
+  function loadLayout() {
+    var layout = null;
+    try {
+      var raw = localStorage.getItem(BUILDER_STORAGE_KEY);
+      if (raw) layout = JSON.parse(raw);
+    } catch { layout = null; }
+    if (layout && Array.isArray(layout.widgets)) {
+      builderState.version = layout.version || BUILDER_VERSION;
+      builderState.page = layout.page || 'home';
+      builderState.widgets = layout.widgets.map(function (w) { return { id: w.id || newBlockId(), type: w.type || 'richtext', props: w.props || {} }; });
+      builderState.selectedId = builderState.widgets.length ? builderState.widgets[0].id : null;
+      return true;
+    }
+    return false;
+  }
+
+  function fetchServerLayout() {
+    api('/api/v1/builder').then(function (data) {
+      var b = data && data.builder ? data.builder : {};
+      var layout = b.layout || null;
+      if (layout && Array.isArray(layout.widgets)) {
+        // Only take server layout if localStorage is empty (server wins on first load).
+        var hasLocal = false;
+        try { hasLocal = localStorage.getItem(BUILDER_STORAGE_KEY) !== null; } catch { hasLocal = false; }
+        if (!hasLocal) {
+          builderState.version = layout.version || BUILDER_VERSION;
+          builderState.page = layout.page || 'home';
+          builderState.widgets = layout.widgets.map(function (w) { return { id: w.id || newBlockId(), type: w.type || 'richtext', props: w.props || {} }; });
+          builderState.selectedId = builderState.widgets.length ? builderState.widgets[0].id : null;
+        }
+      }
+      renderAll();
+    }).catch(function () {
+      // Server unavailable — fall back to localStorage/default already loaded.
+      renderAll();
+    });
+  }
+
+  // ---- UI construction ----
+  function clearChildren(node) {
+    if (!node) return;
+    while (node.firstChild) node.removeChild(node.firstChild);
+  }
+
+  function buildUI() {
+    var root = document.getElementById('wpBuilderRoot');
+    if (!root) return;
+    clearChildren(root);
+
+    var shell = el('div', { class: 'wp-builder' });
+
+    // Header
+    var header = el('div', { class: 'wp-builder-header wp-card wp-stack' });
+    var headTop = el('div', { class: 'wp-row' });
+    var headLeft = el('div', { class: 'wp-toolbar' });
+    headLeft.appendChild(el('h2', { text: t('builder_title') }));
+    headLeft.appendChild(el('span', { class: 'wp-muted', text: t('builder_desc') }));
+    headTop.appendChild(headLeft);
+
+    var headRight = el('div', { class: 'wp-toolbar' });
+    // Preview seg
+    var previewSeg = el('div', { class: 'wp-seg', role: 'group', 'aria-label': 'Preview size' });
+    ['desktop', 'tablet', 'mobile'].forEach(function (size) {
+      var btn = el('button', { type: 'button', class: 'wp-seg-btn' + (builderState.previewSize === size ? ' is-active' : ''), 'data-bw-preview': size, text: t(size === 'desktop' ? 'builder_preview_desktop' : size === 'tablet' ? 'builder_preview_tablet' : 'builder_preview_mobile') });
+      btn.addEventListener('click', function (sz) { return function () { setPreviewSize(sz); }; }(size));
+      previewSeg.appendChild(btn);
+    });
+    headRight.appendChild(previewSeg);
+
+    // Undo/redo
+    refs.undoBtn = el('button', { type: 'button', class: 'wp-btn wp-btn-sm', 'data-bw-undo': '1', disabled: true, title: t('builder_undo') }, svgIcon('undo', 'wp-svg wp-svg-sm'), el('span', { text: t('builder_undo') }));
+    refs.undoBtn.addEventListener('click', undo);
+    refs.redoBtn = el('button', { type: 'button', class: 'wp-btn wp-btn-sm', 'data-bw-redo': '1', disabled: true, title: t('builder_redo') }, svgIcon('redo', 'wp-svg wp-svg-sm'), el('span', { text: t('builder_redo') }));
+    refs.redoBtn.addEventListener('click', redo);
+    headRight.appendChild(refs.undoBtn);
+    headRight.appendChild(refs.redoBtn);
+
+    // Save / Publish
+    refs.saveBtn = el('button', { type: 'button', class: 'wp-btn wp-btn-primary', 'data-bw-save': '1', text: t('builder_save') });
+    refs.saveBtn.addEventListener('click', function () { saveToServer({ publish: false }); });
+    refs.publishBtn = el('button', { type: 'button', class: 'wp-btn', 'data-bw-publish': '1', text: t('builder_publish') });
+    refs.publishBtn.addEventListener('click', function () { saveToServer({ publish: true }); });
+    headRight.appendChild(refs.saveBtn);
+    headRight.appendChild(refs.publishBtn);
+
+    headTop.appendChild(headRight);
+    header.appendChild(headTop);
+    shell.appendChild(header);
+
+    // Body: palette | canvas | sidebar
+    var body = el('div', { class: 'wp-builder-body' });
+
+    // Palette
+    var palette = el('aside', { class: 'wp-builder-palette wp-card wp-stack' });
+    palette.appendChild(el('h3', { text: t('builder_widgets') }));
+    var paletteList = el('div', { class: 'wp-builder-palette-list' });
+    for (var w = 0; w < WIDGET_TYPES.length; w++) {
+      var wt = WIDGET_TYPES[w];
+      var item = el('button', { type: 'button', class: 'wp-builder-palette-item wp-btn wp-btn-ghost wp-btn-block', 'data-bw-add': wt.id, title: t(wt.labelKey) },
+        el('span', { class: 'wp-builder-palette-item-label', text: t(wt.labelKey) }),
+        el('span', { class: 'wp-builder-palette-item-add', text: '+' })
+      );
+      item.addEventListener('click', (function (tid) { return function () { addWidget(tid); }; })(wt.id));
+      paletteList.appendChild(item);
+    }
+    palette.appendChild(paletteList);
+    body.appendChild(palette);
+
+    // Canvas
+    var canvasWrap = el('section', { class: 'wp-builder-canvas-wrap wp-card' });
+    var canvasToolbar = el('div', { class: 'wp-builder-canvas-toolbar wp-toolbar' });
+    canvasToolbar.appendChild(el('span', { class: 'wp-muted', text: 'Canvas' }));
+    canvasWrap.appendChild(canvasToolbar);
+    refs.canvas = el('div', { class: 'wp-builder-canvas', id: 'wpBuilderCanvas' });
+    canvasWrap.appendChild(refs.canvas);
+    body.appendChild(canvasWrap);
+
+    // Sidebar: outline + settings
+    var sidebar = el('aside', { class: 'wp-builder-sidebar wp-stack' });
+    // Outline
+    var outlineCard = el('div', { class: 'wp-card wp-stack' });
+    outlineCard.appendChild(el('h3', { text: t('builder_outline') }));
+    refs.outline = el('div', { class: 'wp-builder-outline', id: 'wpBuilderOutline' });
+    outlineCard.appendChild(refs.outline);
+    sidebar.appendChild(outlineCard);
+    // Settings
+    var settingsCard = el('div', { class: 'wp-card wp-stack' });
+    refs.settings = el('div', { class: 'wp-builder-settings', id: 'wpBuilderSettings' });
+    settingsCard.appendChild(refs.settings);
+    sidebar.appendChild(settingsCard);
+    body.appendChild(sidebar);
+
+    shell.appendChild(body);
+    root.appendChild(shell);
+
+    refs.isBuilt = true;
+  }
+
+  function setPreviewSize(size) {
+    builderState.previewSize = size;
+    document.querySelectorAll('[data-bw-preview]').forEach(function (b) {
+      b.classList.toggle('is-active', b.dataset.bwPreview === size);
+    });
+    if (refs.canvas) refs.canvas.setAttribute('data-bw-preview', size);
+  }
+
+  function mountKeyboard() {
+    document.addEventListener('keydown', function (e) {
+      if (!(e.ctrlKey || e.metaKey)) return;
+      var active = document.activeElement;
+      if (active && (active.isContentEditable || active.tagName === 'INPUT' || active.tagName === 'TEXTAREA' || active.tagName === 'SELECT')) return;
+      if (e.key === 'z' || e.key === 'Z') { e.preventDefault(); undo(); return; }
+      if (e.key === 'y' || e.key === 'Y') { e.preventDefault(); redo(); return; }
+    });
+  }
+
+  // ---- Public entry ----
+  window.initBuilder = function () {
+    if (builderState.isMounted) return;
+    buildUI();
+    mountKeyboard();
+    var restored = loadLayout();
+    renderAll();
+    if (!restored) fetchServerLayout();
+    startServerAutosave();
+    builderState.isMounted = true;
+    showToast(t('builder_title') + ' loaded.', 'ok', { dismissMs: 1500 });
+  };
+
+})();
+
+// === admin/08-command-palette.js ===
+// ---- Command Palette (sub-phase 4.2) ----
+// Ctrl+K / Cmd+K quick jump to admin panels (chapters, users, settings, notices,
+// teams, media, reports, appearance, tools, dashboard). Selecting a target reuses
+// the existing sidebar navigation (switchTab), so palette jumps equal sidebar clicks.
+
+const CMD_PALETTE_TARGETS = [
+  { id: 'dashboard', icon: 'dashboard', hint: 'Admin home' },
+  { id: 'chapters', icon: 'chapters', hint: 'Content · Notes' },
+  { id: 'users', icon: 'users', hint: 'Community · Roles' },
+  { id: 'settings', icon: 'settings', hint: 'System' },
+  { id: 'feeds', icon: 'feeds', hint: 'Content · Notices' },
+  { id: 'mcqs', icon: 'mcqs', hint: 'Content · Question bank' },
+  { id: 'media', icon: 'media', hint: 'Content · Ebooks' },
+  { id: 'teams', icon: 'teams', hint: 'Community · Batches' },
+  { id: 'reports', icon: 'reports', hint: 'Community · Moderation' },
+  { id: 'appearance', icon: 'appearance', hint: 'System · Flags' },
+  { id: 'tools', icon: 'tools', hint: 'System · Backup' },
+];
+
+let cmdPaletteIsOpen = false;
+let cmdPaletteLastFocus = null;
+let cmdPaletteIndex = -1;
+let cmdPaletteItems = [];
+
+function cmdPaletteLabel(target) {
+  const titles = uiLang === 'hi' ? SECTION_TITLES_HI : SECTION_TITLES;
+  return titles[target.id] || target.label || target.id;
+}
+
+function cmdPaletteVisibleTargets() {
+  return CMD_PALETTE_TARGETS.filter((t) => allowedTabs.includes(t.id));
+}
+
+function cmdPaletteHighlightParts(label, q) {
+  const lower = String(label).toLowerCase();
+  const i = q.length > 0 ? lower.indexOf(q) : -1;
+  if (i < 0) return [el('span', { text: String(label) })];
+  const parts = [];
+  if (i > 0) parts.push(el('span', { text: String(label).slice(0, i) }));
+  parts.push(el('em', { text: String(label).slice(i, i + q.length) }));
+  if (i + q.length < String(label).length) parts.push(el('span', { text: String(label).slice(i + q.length) }));
+  return parts;
+}
+
+function setCmdPaletteHighlight(index) {
+  cmdPaletteItems.forEach((item, i) => {
+    const active = i === index;
+    item.classList.toggle('is-active', active);
+    item.setAttribute('aria-selected', active ? 'true' : 'false');
+    if (active) item.scrollIntoView({ block: 'nearest' });
+  });
+  cmdPaletteIndex = index;
+}
+
+function renderCmdPalette(query) {
+  const q = String(query || '').trim().toLowerCase();
+  const list = document.getElementById('wpCmdPaletteResults');
+  const empty = document.getElementById('wpCmdPaletteEmpty');
+  if (!list) return;
+  clear(list);
+  const matches = cmdPaletteVisibleTargets().filter((t) => q === '' || cmdPaletteLabel(t).toLowerCase().includes(q));
+  // Targets whose label starts with the query float to the top.
+  matches.sort((a, b) => {
+    const la = cmdPaletteLabel(a).toLowerCase();
+    const lb = cmdPaletteLabel(b).toLowerCase();
+    const sa = la.startsWith(q);
+    const sb = lb.startsWith(q);
+    if (sa && !sb) return -1;
+    if (!sa && sb) return 1;
+    return 0;
+  });
+  cmdPaletteItems = [];
+  for (const t of matches) {
+    const item = el('li', {
+      role: 'option',
+      'aria-selected': 'false',
+      tabindex: '-1',
+      class: 'wp-cmd-palette-item',
+      'data-target': t.id,
+    },
+      el('span', { class: 'wp-cmd-palette-icon' }, svgIcon(t.icon, 'wp-svg wp-svg-sm')),
+      el('span', { class: 'wp-cmd-palette-label' }, ...cmdPaletteHighlightParts(cmdPaletteLabel(t), q)),
+      el('span', { class: 'wp-cmd-palette-hint', text: t.hint })
+    );
+    item.addEventListener('click', () => cmdPaletteSelect(t));
+    list.appendChild(item);
+    cmdPaletteItems.push(item);
+  }
+  const hasMatches = matches.length > 0;
+  list.hidden = !hasMatches && q.length > 0;
+  empty.hidden = hasMatches || q.length === 0;
+  setCmdPaletteHighlight(hasMatches ? 0 : -1);
+}
+
+function cmdPaletteSelect(target) {
+  if (!target || !allowedTabs.includes(target.id)) return;
+  cmdPaletteClose();
+  switchTab(target.id);
+  setStatus('Jumped to ' + cmdPaletteLabel(target), 'ok');
+}
+
+function cmdPaletteOpen() {
+  if (cmdPaletteIsOpen) return;
+  const palette = document.getElementById('wpCmdPalette');
+  const input = document.getElementById('wpCmdPaletteInput');
+  if (!palette || !input) return;
+  // Close the "New" quick actions dropdown if open.
+  const newList = document.getElementById('wpNewList');
+  const newBtn = document.getElementById('wpNewBtn');
+  if (newList && !newList.hidden) {
+    newList.hidden = true;
+    if (newBtn) newBtn.setAttribute('aria-expanded', 'false');
+  }
+  cmdPaletteLastFocus = document.activeElement;
+  palette.hidden = false;
+  cmdPaletteIsOpen = true;
+  cmdPaletteIndex = -1;
+  cmdPaletteItems = [];
+  input.value = '';
+  renderCmdPalette('');
+  setTimeout(function () { input.focus(); }, 20);
+}
+
+function cmdPaletteClose() {
+  if (!cmdPaletteOpen) return;
+  const palette = document.getElementById('wpCmdPalette');
+  if (palette) palette.hidden = true;
+  cmdPaletteIsOpen = false;
+  cmdPaletteIndex = -1;
+  cmdPaletteItems = [];
+  if (cmdPaletteLastFocus && typeof cmdPaletteLastFocus.focus === 'function') {
+    setTimeout(function () { cmdPaletteLastFocus.focus(); }, 20);
+    cmdPaletteLastFocus = null;
+  }
+}
+
+function cmdPaletteToggle() {
+  if (cmdPaletteIsOpen) cmdPaletteClose(); else cmdPaletteOpen();
+}
+
+document.addEventListener('keydown', function (e) {
+  if (!cmdPaletteIsOpen) return;
+  if (e.key === 'Escape') {
+    e.preventDefault();
+    cmdPaletteClose();
+    return;
+  }
+  if (e.key === 'Tab') {
+    e.preventDefault();
+    const palette = document.getElementById('wpCmdPalette');
+    var focusables = Array.from(palette.querySelectorAll('input, button'));
+    var cur = focusables.indexOf(document.activeElement);
+    var dir = e.shiftKey ? -1 : 1;
+    var next = focusables[(cur + dir + focusables.length) % focusables.length];
+    if (next) next.focus();
+    return;
+  }
+  if (e.key === 'ArrowDown') {
+    e.preventDefault();
+    if (cmdPaletteItems.length === 0) return;
+    setCmdPaletteHighlight((cmdPaletteIndex + 1) % cmdPaletteItems.length);
+    return;
+  }
+  if (e.key === 'ArrowUp') {
+    e.preventDefault();
+    if (cmdPaletteItems.length === 0) return;
+    setCmdPaletteHighlight(cmdPaletteIndex - 1 < 0 ? cmdPaletteItems.length - 1 : cmdPaletteIndex - 1);
+    return;
+  }
+  if (e.key === 'Enter') {
+    e.preventDefault();
+    if (cmdPaletteIndex >= 0) {
+      var item = cmdPaletteItems[cmdPaletteIndex];
+      cmdPaletteSelect({ id: item.getAttribute('data-target') });
+    }
+    return;
+  }
+});
+
+document.getElementById('wpCmdPaletteToggle')?.addEventListener('click', function () {
+  cmdPaletteToggle();
+});
+document.getElementById('wpCmdPaletteInput')?.addEventListener('input', function (e) {
+  renderCmdPalette(e.target.value);
+});
+document.querySelectorAll('[data-close-cmd-palette]').forEach(function (btn) {
+  btn.addEventListener('click', cmdPaletteClose);
+});
+
+window.wpCmdPalette = {
+  open: cmdPaletteOpen,
+  close: cmdPaletteClose,
+  toggle: cmdPaletteToggle,
+  isOpen: function () { return cmdPaletteIsOpen; },
+};
 })();

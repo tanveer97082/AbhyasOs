@@ -4,47 +4,24 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite apps/web --port=3000 --host=0.0.0.0",
-    "build": "node scripts/build-portal.mjs && node scripts/sync-and-manifest.mjs && vite build apps/web && node scripts/sync-and-manifest.mjs --check",
-    "build:web": "vite build apps/web",
-    "build:portal": "node scripts/build-portal.mjs",
+    "build": "node scripts/build-php-assets.mjs",
     "build:php": "node scripts/build-php-assets.mjs",
-    "sync:android": "node scripts/sync-and-manifest.mjs",
     "sync:jee": "node scripts/fetch-jee-official.mjs",
     "sync:neet": "node scripts/fetch-neet-official.mjs",
     "add:chem-num": "node scripts/add-chemistry-numericals.mjs",
     "generate:class10": "node scripts/generate-class10.mjs",
     "security:check": "node scripts/security-check.mjs",
     "test:portal": "node scripts/test-portal-boot.mjs",
-    "test:prefetch": "node scripts/test-content-prefetch.mjs",
-    "test:entitlements": "node scripts/test-feature-entitlements.mjs",
-    "test:exam-scoring": "node scripts/test-exam-scoring.mjs",
-    "test:e2e": "playwright test",
     "verify": "node scripts/verify-local.mjs",
-    "verify:content": "node scripts/verify-content-index.mjs",
     "verify:php": "php scripts/verify-php-data.php",
     "test": "node services/firebase/firestore.rules.emulator.test.mjs",
-    "deploy:rules": "firebase deploy --only firestore:rules",
-    "build:all": "npm run build",
-    "lint": "tsc --noEmit",
-    "lint:eslint": "eslint apps packages",
-    "preview": "vite preview apps/web --port=3000 --host=0.0.0.0",
-    "cf:dev": "npx wrangler dev --config services/content-api/wrangler.toml",
-    "cf:deploy": "npx wrangler deploy --config services/content-api/wrangler.toml",
-    "cf:tail": "npx wrangler tail --config services/content-api/wrangler.toml"
+    "deploy:rules": "firebase deploy --only firestore:rules"
   },
   "devDependencies": {
-    "@firebase/eslint-plugin-security-rules": "^0.0.2",
     "@firebase/rules-unit-testing": "^6.0.0",
-    "@playwright/test": "^1.66.0",
-    "@typescript-eslint/parser": "^8.75.0",
-    "eslint": "^10.16.0",
-    "typescript": "^5.7.2",
-    "vite": "^6.2.0"
+    "esbuild": "^0.25.12"
   },
   "dependencies": {
-    "@types/d3": "^7.4.3",
-    "d3": "^7.9.2",
     "firebase": "^13.5.0"
   }
 }

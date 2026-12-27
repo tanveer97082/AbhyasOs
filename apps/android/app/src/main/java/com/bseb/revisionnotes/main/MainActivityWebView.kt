@@ -40,9 +40,9 @@ private fun isSafeInlineImageDataUrl(rawUrl: String): Boolean {
 }
 
 // P0-2: the portal's edge-content fetch (portalFetchEdgeJson) must be able
-// to reach the Worker/R2 content endpoints, but nothing else remote may
+// to reach the PHP /api/content endpoints, but nothing else remote may
 // load inside the WebView. Narrow allowlist: https subresource (non
-// main-frame) requests to abhyasos.dpdns.org /api/content/* or /r2/* only.
+// main-frame) requests to abhyasos.dpdns.org /api/content/* only.
 // Returning null lets the request proceed; everything else gets the
 // empty 200 stub below. Main-frame navigations stay governed by
 // handleSafeWebViewOverride (external Intent), never in-page loads.
@@ -52,7 +52,7 @@ private fun isAllowedEdgeContentUrl(rawUrl: String): Boolean {
     if (!parsed.scheme.equals("https", ignoreCase = true)) return false
     if (!parsed.host.equals("abhyasos.dpdns.org", ignoreCase = true)) return false
     val path = parsed.path ?: return false
-    return path == "/api/content" || path.startsWith("/api/content/") || path.startsWith("/r2/")
+    return path == "/api/content" || path.startsWith("/api/content/")
 }
 
 internal fun MainActivity.isAllowedLocalWebViewUrl(rawUrl: String): Boolean {

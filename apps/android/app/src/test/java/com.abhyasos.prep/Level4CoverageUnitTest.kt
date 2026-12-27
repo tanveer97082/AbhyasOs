@@ -15,75 +15,14 @@ import java.security.MessageDigest
 
 /**
  * Pure-JVM unit tests (no Robolectric or Android emulator required) covering
- * bundle integrity & path safety, Print Studio topic-recall strict filtering parity,
+ * Print Studio topic-recall strict filtering parity,
  * preference migration & Keystore recovery, GitHub updater SemVer/APK verification,
  * and Offline AI Tutor model/output safety.
  */
 class Level4CoverageUnitTest {
 
     // -------------------------------------------------------------------------
-    // 1. ClassBundleManager: SHA-256 verification & path-traversal rejection
-    // -------------------------------------------------------------------------
-
-    @Test
-    fun classBundleSha256VerifiesValidFileAndRejectsCorruption() {
-        val tempDir = Files.createTempDirectory("bundle_sha_test").toFile()
-        try {
-            val file = File(tempDir, "physics_ch01.json")
-            val payload = """{"chapter":1,"title":"Electric Charges"}""".toByteArray(Charsets.UTF_8)
-            file.writeBytes(payload)
-
-            val expectedSha = MessageDigest.getInstance("SHA-256")
-                .digest(payload)
-                .joinToString("") { "%02x".format(it) }
-
-            assertEquals(expectedSha, ClassBundleManager.computeFileSha256(file))
-            assertTrue(ClassBundleManager.verifyFileSha256(file, expectedSha))
-            assertTrue(ClassBundleManager.verifyFileSha256(file, expectedSha.uppercase()))
-
-            // Corrupt 1 byte -> hash must be rejected
-            file.writeBytes(payload.copyOf().also { it[0] = '{'.code.toByte().plus(1).toByte() })
-            assertFalse(ClassBundleManager.verifyFileSha256(file, expectedSha))
-
-            // Missing file or malformed short hash -> rejected
-            assertFalse(ClassBundleManager.verifyFileSha256(File(tempDir, "missing.json"), expectedSha))
-            assertFalse(ClassBundleManager.verifyFileSha256(file, "deadbeef"))
-        } finally {
-            tempDir.deleteRecursively()
-        }
-    }
-
-    @Test
-    fun classBundleSafeResolveRejectsTraversalBackslashAbsoluteAndNonJson() {
-        val tempDir = Files.createTempDirectory("bundle_path_test").toFile()
-        try {
-            val valid = ClassBundleManager.safeResolveFile(tempDir, "physics/ch01.json")
-            assertNotNull(valid)
-            assertTrue(valid!!.path.startsWith(tempDir.canonicalPath + File.separator))
-
-            val rejectedPaths = listOf(
-                "",
-                "   ",
-                "../secret.json",
-                "physics/../../etc/passwd.json",
-                "/etc/passwd.json",
-                "physics\\ch01.json",
-                "physics/ch01.txt",
-                "physics/ch01.json.exe",
-                "physics/sub?query=1.json",
-                "physics/%2e%2e/ch01.json"
-            )
-            for (bad in rejectedPaths) {
-                assertFalse("Should reject unsafe relative path: $bad", ClassBundleManager.isSafeRelativePath(bad))
-                assertNull("safeResolveFile must return null for: $bad", ClassBundleManager.safeResolveFile(tempDir, bad))
-            }
-        } finally {
-            tempDir.deleteRecursively()
-        }
-    }
-
-    // -------------------------------------------------------------------------
-    // 2. PrintScriptBuilder: topic-recall stopwords & strict filtering parity
+    // 1. PrintScriptBuilder: topic-recall stopwords & strict filtering parity
     // -------------------------------------------------------------------------
 
     @Test
@@ -167,7 +106,7 @@ class Level4CoverageUnitTest {
     }
 
     // -------------------------------------------------------------------------
-    // 3. AppPreferences migration & EncryptedAuthPrefs Keystore fallback
+    // 2. AppPreferences migration & EncryptedAuthPrefs Keystore fallback
     // -------------------------------------------------------------------------
 
     @Test
@@ -234,7 +173,7 @@ class Level4CoverageUnitTest {
     }
 
     // -------------------------------------------------------------------------
-    // 4. GitHubUpdater: SemVer tag comparison, asset selection & APK checks
+    // 3. GitHubUpdater: SemVer tag comparison, asset selection & APK checks
     // -------------------------------------------------------------------------
 
     @Test
@@ -297,7 +236,7 @@ class Level4CoverageUnitTest {
     }
 
     // -------------------------------------------------------------------------
-    // 5. OfflineAiTutorEngine: missing/corrupt model safety & output sanitization
+    // 4. OfflineAiTutorEngine: missing/corrupt model safety & output sanitization
     // -------------------------------------------------------------------------
 
     @Test

@@ -6,9 +6,13 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import org.json.JSONArray
 import org.json.JSONObject
+import java.io.BufferedReader
+import java.io.InputStream
+import java.io.InputStreamReader
 import java.io.OutputStreamWriter
 import java.net.HttpURLConnection
 import java.net.URL
+import java.net.URLEncoder
 import java.util.Locale
 
 /**
@@ -30,6 +34,11 @@ object AdminPanelManager {
         "firebase_rules_meta",
         "feature_controls"
     )
+
+    // PHP CMS host (same single config source as the portal edge-content fetch
+    // in MainActivityWebView.isAllowedEdgeContentUrl: abhyasos.dpdns.org).
+    private const val PHP_BASE_URL = "https://abhyasos.dpdns.org"
+    private val SAFE_CLASS_SUBJECT_REGEX = Regex("^[a-zA-Z0-9_-]{1,64}$")
 
     fun getLocalQuestionOverridesJson(context: Context): String {
         return AppPreferences.prefs(context).getString(PREF_QUESTION_OVERRIDES, "{}").orEmpty().ifBlank { "{}" }
@@ -119,6 +128,10 @@ object AdminPanelManager {
                 put("updateRouter", updateRouter ?: JSONObject.NULL)
                 put("auditLogs", JSONArray(auditLogs))
                 put("deletionRequests", JSONArray(deletionRequests))
+                put("usersCount", users.size)
+                put("crashReportsCount", crashes.size)
+                put("auditLogsCount", auditLogs.size)
+                put("pendingRequestsCount", deletionRequests.size)
                 put("fetchedAt", System.currentTimeMillis())
             }.toString()
             Result.success(out)
@@ -513,6 +526,137 @@ object AdminPanelManager {
             Log.e(TAG, "saveQuestionOverride failed", ex)
             Result.failure(ex)
         }
+    }
+
+    suspend fun fetchChapterNotes(
+        context: Context,
+        classId: String,
+        subjectId: String,
+        chapterId: Int
+    ): Result<String> = withContext(Dispatchers.IO) {
+        try {
+            val (adminUid, token) = AdminPanelFirestoreHelpers.requireAdminToken(context)
+            val cleanClass = classId.trim().lowercase(Locale.US)
+            val cleanSubject = subjectId.trim().lowercase(Locale.US)
+            val cleanChapterId = chapterId.coerceIn(1, 200)
+            if (!SAFE_CLASS_SUBJECT_REGEX.matches(cleanClass) || !SAFE_CLASS_SUBJECT_REGEX.matches(cleanSubject)) {
+                throw IllegalArgumentException("Invalid class or subject.")
+            }
+            val query = "class=${URLEncoder.encode(cleanClass, "UTF-8")}" +
+                "&subject=${URLEncoder.encode(cleanSubject, "UTF-8")}" +
+                "&chapterId=$cleanChapterId"
+            val conn = (URL("$PHP_BASE_URL/api/admin/content/chapter-full?$query").openConnection() as HttpURLConnection).apply {
+                requestMethod = "GET"
+                setRequestProperty("Authorization", "Bearer $token")
+                connectTimeout = 15000
+                readTimeout = 15000
+            }
+            try {
+                val code = conn.responseCode
+                if (code !in 200..299) {
+                    val err = readErrorBody(conn).take(500)
+                    throw IllegalStateException("PHP chapter-full failed ($code): $err")
+                }
+                val text = readBody(conn.inputStream)
+                val root = JSONObject(text)
+                val chapter = root.optJSONObject("chapter") ?: JSONObject()
+                val out = JSONObject().apply {
+                    put("ok", true)
+                    put("op", "fetch")
+                    put("file", root.optString("file", ""))
+                    put("class", cleanClass)
+                    put("subject", cleanSubject)
+                    put("chapterId", chapter.optInt("id", cleanChapterId))
+                    put("titleEnglish", chapter.optString("titleEnglish", ""))
+                    put("titleHindi", chapter.optString("titleHindi", ""))
+                    put("overview", chapter.optString("overview", ""))
+                    put("fullNotesHtml", chapter.optString("fullNotesHtml", ""))
+                    put("fullNotesHtmlEn", chapter.optString("fullNotesHtmlEn", ""))
+                    put("status", chapter.optString("publishStatus", chapter.optString("status", "published")))
+                    put("version", chapter.optInt("version", 0))
+                    put("revisionId", chapter.optString("revisionId", ""))
+                    put("updatedAt", chapter.optString("updatedAt", ""))
+                }
+                Result.success(out.toString())
+            } finally {
+                conn.disconnect()
+            }
+        } catch (ex: Exception) {
+            Log.e(TAG, "fetchChapterNotes failed", ex)
+            Result.failure(ex)
+        }
+    }
+
+    suspend fun saveChapterNotes(context: Context, payloadJson: String): Result<String> = withContext(Dispatchers.IO) {
+        try {
+            val (adminUid, token) = AdminPanelFirestoreHelpers.requireAdminToken(context)
+            val data = JSONObject(payloadJson)
+            val cleanClass = data.optString("class", "class12").trim().lowercase(Locale.US)
+            val cleanSubject = data.optString("subject", "physics").trim().lowercase(Locale.US)
+            val cleanChapterId = data.optInt("chapterId", 1).coerceIn(1, 200)
+            if (!SAFE_CLASS_SUBJECT_REGEX.matches(cleanClass) || !SAFE_CLASS_SUBJECT_REGEX.matches(cleanSubject)) {
+                throw IllegalArgumentException("Invalid class or subject.")
+            }
+            val cleanStatus = data.optString("status", "published").trim().lowercase(Locale.US)
+            if (cleanStatus !in setOf("draft", "published")) {
+                throw IllegalArgumentException("Invalid status: $cleanStatus")
+            }
+            val body = JSONObject().apply {
+                put("class", cleanClass)
+                put("subject", cleanSubject)
+                put("chapterId", cleanChapterId)
+                put("titleEnglish", data.optString("titleEnglish", "").take(500))
+                put("titleHindi", data.optString("titleHindi", "").take(500))
+                put("overview", data.optString("overview", "").take(5000))
+                put("fullNotesHtml", data.optString("fullNotesHtml", ""))
+                put("fullNotesHtmlEn", data.optString("fullNotesHtmlEn", ""))
+                put("status", cleanStatus)
+            }
+            val conn = (URL("$PHP_BASE_URL/api/admin/content/chapter-notes").openConnection() as HttpURLConnection).apply {
+                requestMethod = "POST"
+                setRequestProperty("Authorization", "Bearer $token")
+                setRequestProperty("Content-Type", "application/json; charset=UTF-8")
+                connectTimeout = 15000
+                readTimeout = 20000
+                doOutput = true
+            }
+            try {
+                OutputStreamWriter(conn.outputStream, Charsets.UTF_8).use { it.write(body.toString()) }
+                val code = conn.responseCode
+                if (code !in 200..299) {
+                    val err = readErrorBody(conn).take(500)
+                    throw IllegalStateException("PHP chapter-notes save failed ($code): $err")
+                }
+                val text = readBody(conn.inputStream)
+                val root = runCatching { JSONObject(text) }.getOrDefault(JSONObject())
+                val out = JSONObject().apply {
+                    put("ok", true)
+                    put("op", "save")
+                    put("file", root.optString("file", ""))
+                    put("class", cleanClass)
+                    put("subject", cleanSubject)
+                    put("chapterId", cleanChapterId)
+                    put("status", root.optString("status", cleanStatus))
+                    put("version", root.optInt("version", 0))
+                    put("revisionId", root.optString("revisionId", ""))
+                }
+                Result.success(out.toString())
+            } finally {
+                conn.disconnect()
+            }
+        } catch (ex: Exception) {
+            Log.e(TAG, "saveChapterNotes failed", ex)
+            Result.failure(ex)
+        }
+    }
+
+    private fun readBody(stream: InputStream?): String {
+        if (stream == null) return ""
+        return BufferedReader(InputStreamReader(stream, Charsets.UTF_8)).use { it.readText() }
+    }
+
+    private fun readErrorBody(conn: HttpURLConnection): String {
+        return runCatching { readBody(conn.errorStream) }.getOrDefault("")
     }
 
     suspend fun listCollection(

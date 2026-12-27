@@ -7352,7 +7352,6 @@
     const clean = relPath.replace(/^\.\//, "").replace(/^\/+/, "");
     const fullRel = clean.startsWith("notes_data/") ? clean : `notes_data/${clean}`;
     let workerBase = "https://abhyasos.dpdns.org/api/content";
-    let r2Base = "https://abhyasos.dpdns.org/r2";
     let enabled = true;
     let ttlMs = 168 * 3600 * 1e3;
     try {
@@ -7362,8 +7361,6 @@
         if (parsed.enabled === false || parsed.enableEdgeCache === false) enabled = false;
         const w = String(parsed.workerApiUrl || parsed.workerApiBaseUrl || "").trim().replace(/\/+$/, "");
         if (/^https:\/\//i.test(w)) workerBase = w;
-        const r2 = String(parsed.r2PublicUrl || parsed.r2PublicBaseUrl || "").trim().replace(/\/+$/, "");
-        if (/^https:\/\//i.test(r2)) r2Base = r2;
         if (parsed.cacheTtlHours) {
           ttlMs = Math.max(1, Math.min(720, Number(parsed.cacheTtlHours))) * 3600 * 1e3;
         }
@@ -7373,7 +7370,6 @@
     const urls = [];
     if (enabled) {
       if (workerBase) urls.push(`${workerBase}/${fullRel}`);
-      if (r2Base) urls.push(`${r2Base}/${fullRel}`);
     }
     urls.push(`./${fullRel}`);
     for (const url of urls) {
@@ -11958,6 +11954,14 @@ Disallow: /notes_data/practice_bank/</pre>
       portalAdminQSearch: "",
       portalAdminQPage: 0,
       portalAdminEditQ: null,
+      portalAdminNotesClass: "class12",
+      portalAdminNotesSubject: "physics",
+      portalAdminNotesChapterId: 1,
+      portalAdminNotesLang: "hi",
+      portalAdminNotesView: "split",
+      portalAdminNotesBusy: false,
+      portalAdminNotesStatus: "",
+      portalAdminNotesChapter: null,
       portalFeatureControls,
       portalAdminFeatureScopeId: "class_6",
       portalAdminFeatureStatus: "",
@@ -17347,6 +17351,43 @@ ${found}` : found;
       }
       if (MODE === "dashboard") fn.renderDashboard();
     };
+    window.onNativeAdminChapterNotesResult = function(callbackId, payloadJson) {
+      state.portalAdminNotesBusy = false;
+      try {
+        const parsed = JSON.parse(String(payloadJson || "{}"));
+        if (parsed && parsed.ok === false) {
+          const msg = parsed.cancelled ? fn.t("Save cancelled.", "सेव रद्द किया गया।") : (parsed.detail || parsed.error || fn.t("Chapter notes sync failed.", "अध्याय नोट्स सिंक विफल।"));
+          state.portalAdminNotesStatus = "❌ " + String(msg);
+        } else if (parsed && parsed.op === "fetch") {
+          state.portalAdminNotesChapter = {
+            titleEnglish: String(parsed.titleEnglish || ""),
+            titleHindi: String(parsed.titleHindi || ""),
+            overview: String(parsed.overview || ""),
+            fullNotesHtml: String(parsed.fullNotesHtml || ""),
+            fullNotesHtmlEn: String(parsed.fullNotesHtmlEn || ""),
+            status: parsed.status,
+            version: Number(parsed.version || 0),
+            revisionId: String(parsed.revisionId || ""),
+            updatedAt: String(parsed.updatedAt || ""),
+            publishAt: parsed.publishAt || null
+          };
+          state.portalAdminNotesStatus = "✓ " + fn.t("Loaded", "लोड हो गया") + " · v" + String(state.portalAdminNotesChapter.version || 0) + (parsed.file ? " · " + String(parsed.file) : "");
+        } else if (parsed && parsed.op === "save") {
+          const draft = state.portalAdminNotesChapter && typeof state.portalAdminNotesChapter === "object" ? state.portalAdminNotesChapter : {};
+          if (parsed.version != null) draft.version = Number(parsed.version || 0);
+          if (parsed.revisionId) draft.revisionId = String(parsed.revisionId);
+          if (parsed.status) draft.status = parsed.status;
+          if (parsed.publishAt !== undefined) draft.publishAt = parsed.publishAt;
+          state.portalAdminNotesChapter = draft;
+          state.portalAdminNotesStatus = "✓ " + fn.t("Chapter notes saved", "अध्याय नोट्स सेव हो गए") + " · v" + String(draft.version || 0);
+        } else {
+          state.portalAdminNotesStatus = "❌ " + fn.t("Unexpected chapter notes reply.", "अध्याय नोट्स का अप्रत्याशित जवाब।");
+        }
+      } catch (_e) {
+        state.portalAdminNotesStatus = "❌ " + fn.t("Chapter notes reply parse error.", "अध्याय नोट्स जवाब पार्स त्रुटि।");
+      }
+      if (MODE === "dashboard") fn.renderDashboard();
+    };
     window.onNativeDeletionRequestResult = function(payloadJson) {
       state.portalDeletionRequestBusy = false;
       try {
@@ -17434,9 +17475,6 @@ ${found}` : found;
         try {
           window.AndroidBridge.syncCloudVault(collectPortalCloudPayload());
         } catch (_e) {
-        }
-        if (state.portalGoogleAuth && state.portalGoogleAuth.uid) {
-          fn.schedulePortalContentPrefetch(state.portalGoogleAuth.uid);
         }
       }, immediate ? 150 : 3500);
     }
@@ -18971,6 +19009,67 @@ ${found}` : found;
         }).join("") || `<div style="padding:12px;text-align:center;color:var(--muted);font-size:12px;">${fn.t("No questions found.", "कोई प्रश्न नहीं मिला।")}</div>`}
         </div>
       `;
+      } else if (state.portalAdminTab === "notes") {
+        const inputSm = "width:100%;padding:7px 9px;border-radius:8px;border:1px solid var(--border);background:var(--bg);color:var(--ink);font:inherit;font-size:12px;";
+        const escHtmlSrc = function(v) {
+          return String(v || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+        };
+        const notesDraft = state.portalAdminNotesChapter && typeof state.portalAdminNotesChapter === "object" ? state.portalAdminNotesChapter : {};
+        const notesLang = state.portalAdminNotesLang === "en" ? "en" : "hi";
+        const notesView = ["edit", "split", "preview"].indexOf(state.portalAdminNotesView) >= 0 ? state.portalAdminNotesView : "split";
+        const showTa = notesView !== "preview";
+        const showPv = notesView !== "edit";
+        const notesMeta = notesDraft.version ? " · v" + String(notesDraft.version) + (notesDraft.revisionId ? " · " + String(notesDraft.revisionId).slice(0, 8) : "") : "";
+        tabBody = `
+        <div style="display:flex;gap:6px;margin-bottom:6px;">
+          <select id="adminNotesClass" style="${inputSm}flex:1;">
+            ${["class6", "class7", "class8", "class9", "class10", "class11", "class12"].map(function(cl) {
+          return `<option value="${fn.esc(cl)}" ${state.portalAdminNotesClass === cl ? "selected" : ""}>${fn.esc(cl)}</option>`;
+        }).join("")}
+          </select>
+          <input type="text" id="adminNotesSubject" value="${fn.esc(state.portalAdminNotesSubject || "physics")}" placeholder="physics / physics10 / biology" style="${inputSm}flex:1;" />
+          <input type="number" id="adminNotesChapterId" value="${fn.esc(String(state.portalAdminNotesChapterId || 1))}" min="1" max="200" placeholder="Ch" style="${inputSm}width:64px;" />
+          <button type="button" class="btn btn-primary btn-sm" id="btnAdminNotesLoad" ${state.portalAdminNotesBusy ? "disabled" : ""}>${state.portalAdminNotesBusy ? "⏳" : "⬇"} ${fn.t("Load", "लोड")}</button>
+        </div>
+        <div style="font-size:11px;color:var(--muted);margin-bottom:6px;">${fn.esc(state.portalAdminNotesStatus || "")}${fn.esc(notesMeta)}</div>
+        <input type="text" id="adminNotesTitleEn" value="${fn.esc(notesDraft.titleEnglish || "")}" placeholder="${fn.t("Title (English)", "शीर्षक (English)")}" style="${inputSm}margin-bottom:6px;" />
+        <input type="text" id="adminNotesTitleHi" value="${fn.esc(notesDraft.titleHindi || "")}" placeholder="${fn.t("शीर्षक (Hindi)", "शीर्षक (Hindi)")}" style="${inputSm}margin-bottom:6px;" />
+        <textarea id="adminNotesOverview" rows="2" placeholder="${fn.t("Overview", "परिचय")}" style="${inputSm}margin-bottom:6px;resize:vertical;">${escHtmlSrc(notesDraft.overview || "")}</textarea>
+        <div style="display:flex;gap:6px;align-items:center;margin-bottom:6px;flex-wrap:wrap;">
+          <select id="adminNotesStatusSel" style="${inputSm}width:130px;">
+            <option value="draft" ${notesDraft.status === "draft" ? "selected" : ""}>${fn.t("Draft", "ड्राफ्ट")}</option>
+            <option value="in-review" ${notesDraft.status === "in-review" ? "selected" : ""}>${fn.t("In-Review", "समीक्षा")}</option>
+            <option value="approved" ${notesDraft.status === "approved" ? "selected" : ""}>${fn.t("Approved", "स्वीकृत")}</option>
+            <option value="published" ${notesDraft.status === "published" ? "selected" : ""}>${fn.t("Published", "प्रकाशित")}</option>
+            <option value="scheduled" ${notesDraft.status === "scheduled" ? "selected" : ""}>${fn.t("Scheduled", "शेड्यूल किया गया")}</option>
+            <option value="archived" ${notesDraft.status === "archived" ? "selected" : ""}>${fn.t("Archived", "आर्काइव किया गया")}</option>
+            <option value="trash" ${notesDraft.status === "trash" ? "selected" : ""}>${fn.t("Trash", "कूड़ा दान")}</option>
+          </select>
+          ${notesDraft.status === "scheduled" ? `
+            <input type="datetime-local" id="adminNotesPublishAt" style="${inputSm}width:160px;" value="${fn.esc(String(state.portalAdminNotesPublishAt || ""))}" placeholder="Publish At" />
+          ` : ``}
+          <button type="button" class="btn btn-sm ${notesLang === "hi" ? "btn-primary" : ""}" data-admin-notes-lang="hi">हिंदी HTML</button>
+          <button type="button" class="btn btn-sm ${notesLang === "en" ? "btn-primary" : ""}" data-admin-notes-lang="en">English HTML</button>
+          <button type="button" class="btn btn-sm ${notesView === "edit" ? "btn-primary" : ""}" data-admin-notes-view="edit">${fn.t("Edit", "एडिट")}</button>
+          <button type="button" class="btn btn-sm ${notesView === "split" ? "btn-primary" : ""}" data-admin-notes-view="split">${fn.t("Split", "स्प्लिट")}</button>
+          <button type="button" class="btn btn-sm ${notesView === "preview" ? "btn-primary" : ""}" data-admin-notes-view="preview">${fn.t("Preview", "प्रीव्यू")}</button>
+        </div>
+        <div style="display:flex;gap:4px;flex-wrap:wrap;margin-bottom:6px;">
+          <button type="button" class="btn btn-sm" data-admin-notes-fmt="strong"><b>B</b></button>
+          <button type="button" class="btn btn-sm" data-admin-notes-fmt="em"><i>I</i></button>
+          <button type="button" class="btn btn-sm" data-admin-notes-fmt="h2">H2</button>
+          <button type="button" class="btn btn-sm" data-admin-notes-fmt="h3">H3</button>
+          <button type="button" class="btn btn-sm" data-admin-notes-fmt="p">¶</button>
+          <button type="button" class="btn btn-sm" data-admin-notes-fmt="ul">• List</button>
+          <button type="button" class="btn btn-sm" data-admin-notes-fmt="ol">1. List</button>
+          <button type="button" class="btn btn-sm" data-admin-notes-fmt="li">LI</button>
+          <button type="button" class="btn btn-sm" data-admin-notes-fmt="br">BR</button>
+        </div>
+        <textarea id="adminNotesHtmlHi" rows="12" spellcheck="false" placeholder="${fn.t("Hindi full-notes HTML (&lt;section class=&quot;chapter-notes&quot;&gt;…)", "हिंदी HTML")}" style="${inputSm}margin-bottom:6px;resize:vertical;font-family:monospace;font-size:11px;${notesLang === "hi" && showTa ? "" : "display:none;"}}">${escHtmlSrc(notesDraft.fullNotesHtml || "")}</textarea>
+        <textarea id="adminNotesHtmlEn" rows="12" spellcheck="false" placeholder="${fn.t("English full-notes HTML", "English HTML")}" style="${inputSm}margin-bottom:6px;resize:vertical;font-family:monospace;font-size:11px;${notesLang === "en" && showTa ? "" : "display:none;"}}">${escHtmlSrc(notesDraft.fullNotesHtmlEn || "")}</textarea>
+        <div id="adminNotesPreview" style="padding:10px;border-radius:10px;border:1px solid var(--border);background:var(--bg);color:var(--ink);font-size:12.5px;line-height:1.55;max-height:340px;overflow-y:auto;margin-bottom:8px;${showPv ? "" : "display:none;"}"></div>
+        <button type="button" class="btn btn-primary btn-sm" id="btnAdminNotesSave" style="width:100%;" ${state.portalAdminNotesBusy ? "disabled" : ""}>💾 ${fn.t("Save Chapter Notes", "अध्याय नोट्स सेव करें")}</button>
+      `;
       } else if (state.portalAdminTab === "features") {
         const inputSm = "width:100%;padding:7px 9px;border-radius:8px;border:1px solid var(--border);background:var(--bg);color:var(--ink);font:inherit;font-size:12px;";
         const curScopes = state.portalFeatureControls && state.portalFeatureControls.scopes || {};
@@ -19436,6 +19535,7 @@ ${found}` : found;
           <div class="admin-tabs-strip">
             <button type="button" class="btn btn-sm ${state.portalAdminTab === "users" ? "btn-primary" : ""}" id="btnAdminTab_users">👥 ${fn.t("Users", "यूज़र्स")} (${users.length})</button>
             <button type="button" class="btn btn-sm ${state.portalAdminTab === "questions" ? "btn-primary" : ""}" id="btnAdminTab_questions">📚 ${fn.t("Questions", "प्रश्न")}</button>
+            <button type="button" class="btn btn-sm ${state.portalAdminTab === "notes" ? "btn-primary" : ""}" id="btnAdminTab_notes">📝 ${fn.t("Chapter Notes", "अध्याय नोट्स")}</button>
             <button type="button" class="btn btn-sm ${state.portalAdminTab === "features" ? "btn-primary" : ""}" id="btnAdminTab_features">🎛️ ${fn.t("Features", "फ़ीचर्स")}</button>
             <button type="button" class="btn btn-sm ${state.portalAdminTab === "leaderboard" ? "btn-primary" : ""}" id="btnAdminTab_leaderboard">🏆 ${fn.t("Leaderboard", "लीडरबोर्ड")}</button>
             <button type="button" class="btn btn-sm ${state.portalAdminTab === "tests" ? "btn-primary" : ""}" id="btnAdminTab_tests">🔴 ${fn.t("Live", "लाइव")}</button>
@@ -19861,7 +19961,6 @@ ${found}` : found;
       };
       const btnPortalGoogleSignOut = document.getElementById("btnPortalGoogleSignOut");
       if (btnPortalGoogleSignOut) btnPortalGoogleSignOut.onclick = function() {
-        fn.cancelPortalContentPrefetch();
         clearPortalUserLocalDataOnSignOut();
         if (window.AndroidBridge && window.AndroidBridge.requestGoogleSignOut) window.AndroidBridge.requestGoogleSignOut();
       };
@@ -20158,7 +20257,7 @@ ${found}` : found;
           if (MODE === "dashboard") fn.renderDashboard();
         };
       });
-      ["users", "questions", "features", "leaderboard", "tests", "studio", "roles", "auth", "updates", "uninstall", "crashes", "audit", "deletions"].forEach(function(tabId) {
+      ["users", "questions", "notes", "features", "leaderboard", "tests", "studio", "roles", "auth", "updates", "uninstall", "crashes", "audit", "deletions"].forEach(function(tabId) {
         const tabBtn = document.getElementById("btnAdminTab_" + tabId);
         if (tabBtn) tabBtn.onclick = function() {
           state.portalAdminTab = tabId;
@@ -20795,6 +20894,136 @@ ${found}` : found;
           }));
           state.portalAdminEditQ = null;
         }
+      };
+      const syncAdminNotesDraftFromDom = function() {
+        const draft = state.portalAdminNotesChapter && typeof state.portalAdminNotesChapter === "object" ? state.portalAdminNotesChapter : {};
+        const titleEnEl = document.getElementById("adminNotesTitleEn");
+        const titleHiEl = document.getElementById("adminNotesTitleHi");
+        const overviewEl = document.getElementById("adminNotesOverview");
+        const statusEl = document.getElementById("adminNotesStatusSel");
+        const publishAtEl = document.getElementById("adminNotesPublishAt");
+        const htmlHiEl = document.getElementById("adminNotesHtmlHi");
+        const htmlEnEl = document.getElementById("adminNotesHtmlEn");
+        if (titleEnEl) draft.titleEnglish = String(titleEnEl.value || "");
+        if (titleHiEl) draft.titleHindi = String(titleHiEl.value || "");
+        if (overviewEl) draft.overview = String(overviewEl.value || "");
+        if (statusEl) draft.status = String(statusEl.value || "published");
+        if (publishAtEl) draft.publishAt = String(publishAtEl.value || "");
+        if (htmlHiEl) draft.fullNotesHtml = String(htmlHiEl.value || "");
+        if (htmlEnEl) draft.fullNotesHtmlEn = String(htmlEnEl.value || "");
+        state.portalAdminNotesChapter = draft;
+        return draft;
+      };
+      const refreshAdminNotesPreview = function() {
+        const previewEl = document.getElementById("adminNotesPreview");
+        if (!previewEl) return;
+        const activeId = state.portalAdminNotesLang === "en" ? "adminNotesHtmlEn" : "adminNotesHtmlHi";
+        const activeEl = document.getElementById(activeId);
+        previewEl.innerHTML = activeEl ? String(activeEl.value || "") : "";
+      };
+      const adminNotesTitleEls = [document.getElementById("adminNotesTitleEn"), document.getElementById("adminNotesTitleHi"), document.getElementById("adminNotesOverview"), document.getElementById("adminNotesHtmlHi"), document.getElementById("adminNotesHtmlEn")];
+      adminNotesTitleEls.forEach(function(el) {
+        if (el) el.oninput = function() {
+          syncAdminNotesDraftFromDom();
+          refreshAdminNotesPreview();
+        };
+      });
+      refreshAdminNotesPreview();
+      document.querySelectorAll("[data-admin-notes-lang]").forEach(function(btn) {
+        btn.onclick = function() {
+          syncAdminNotesDraftFromDom();
+          state.portalAdminNotesLang = String(btn.getAttribute("data-admin-notes-lang") || "hi") === "en" ? "en" : "hi";
+          if (MODE === "dashboard") fn.renderDashboard();
+        };
+      });
+      document.querySelectorAll("[data-admin-notes-view]").forEach(function(btn) {
+        btn.onclick = function() {
+          syncAdminNotesDraftFromDom();
+          const v = String(btn.getAttribute("data-admin-notes-view") || "split");
+          state.portalAdminNotesView = ["edit", "split", "preview"].indexOf(v) >= 0 ? v : "split";
+          if (MODE === "dashboard") fn.renderDashboard();
+        };
+      });
+      document.querySelectorAll("[data-admin-notes-fmt]").forEach(function(btn) {
+        btn.onclick = function() {
+          const fmt = String(btn.getAttribute("data-admin-notes-fmt") || "");
+          const activeId = state.portalAdminNotesLang === "en" ? "adminNotesHtmlEn" : "adminNotesHtmlHi";
+          const ta = document.getElementById(activeId);
+          if (!ta) return;
+          const start = typeof ta.selectionStart === "number" ? ta.selectionStart : ta.value.length;
+          const end = typeof ta.selectionEnd === "number" ? ta.selectionEnd : ta.value.length;
+          const sel = String(ta.value.slice(start, end) || "");
+          let insert = sel;
+          let caretAfter = start + sel.length;
+          if (fmt === "strong") insert = "<strong>" + sel + "</strong>";
+          else if (fmt === "em") insert = "<em>" + sel + "</em>";
+          else if (fmt === "h2") insert = "<h2>" + sel + "</h2>";
+          else if (fmt === "h3") insert = "<h3>" + sel + "</h3>";
+          else if (fmt === "p") insert = "<p>" + sel + "</p>";
+          else if (fmt === "ul") insert = "<ul><li>" + sel + "</li></ul>";
+          else if (fmt === "ol") insert = "<ol><li>" + sel + "</li></ol>";
+          else if (fmt === "li") insert = "<li>" + sel + "</li>";
+          else if (fmt === "br") insert = "<br>";
+          else return;
+          caretAfter = start + insert.length;
+          ta.value = String(ta.value.slice(0, start) || "") + insert + String(ta.value.slice(end) || "");
+          syncAdminNotesDraftFromDom();
+          refreshAdminNotesPreview();
+          try {
+            ta.focus();
+            ta.setSelectionRange(caretAfter, caretAfter);
+          } catch (_e) {
+          }
+        };
+      });
+      const btnAdminNotesLoad = document.getElementById("btnAdminNotesLoad");
+      if (btnAdminNotesLoad) btnAdminNotesLoad.onclick = function() {
+        syncAdminNotesDraftFromDom();
+        const cls = String(document.getElementById("adminNotesClass") && document.getElementById("adminNotesClass").value || "class12");
+        const subj = String(document.getElementById("adminNotesSubject") && document.getElementById("adminNotesSubject").value || "physics").toLowerCase();
+        const chId = Math.max(1, Math.min(200, Number(document.getElementById("adminNotesChapterId") && document.getElementById("adminNotesChapterId").value || 1) || 1));
+        state.portalAdminNotesClass = cls;
+        state.portalAdminNotesSubject = subj;
+        state.portalAdminNotesChapterId = chId;
+        if (!window.AndroidBridge || typeof window.AndroidBridge.adminFetchChapterNotes !== "function") {
+          state.portalAdminNotesStatus = "❌ " + fn.t("Chapter notes bridge unavailable.", "नोट्स ब्रिज उपलब्ध नहीं है।");
+          if (MODE === "dashboard") fn.renderDashboard();
+          return;
+        }
+        state.portalAdminNotesBusy = true;
+        state.portalAdminNotesStatus = "⏳ " + fn.t("Loading chapter...", "अध्याय लोड हो रहा है...");
+        if (MODE === "dashboard") fn.renderDashboard();
+        window.AndroidBridge.adminFetchChapterNotes(cls, subj, chId, "admin_chapter_notes");
+      };
+      const btnAdminNotesSave = document.getElementById("btnAdminNotesSave");
+      if (btnAdminNotesSave) btnAdminNotesSave.onclick = function() {
+        const draft = syncAdminNotesDraftFromDom();
+        const cls = String(document.getElementById("adminNotesClass") && document.getElementById("adminNotesClass").value || "class12");
+        const subj = String(document.getElementById("adminNotesSubject") && document.getElementById("adminNotesSubject").value || "physics").toLowerCase();
+        const chId = Math.max(1, Math.min(200, Number(document.getElementById("adminNotesChapterId") && document.getElementById("adminNotesChapterId").value || 1) || 1));
+        state.portalAdminNotesClass = cls;
+        state.portalAdminNotesSubject = subj;
+        state.portalAdminNotesChapterId = chId;
+        if (!window.AndroidBridge || typeof window.AndroidBridge.adminSaveChapterNotes !== "function") {
+          state.portalAdminNotesStatus = "❌ " + fn.t("Chapter notes bridge unavailable.", "नोट्स ब्रिज उपलब्ध नहीं है।");
+          if (MODE === "dashboard") fn.renderDashboard();
+          return;
+        }
+        state.portalAdminNotesBusy = true;
+        state.portalAdminNotesStatus = "⏳ " + fn.t("Saving chapter notes...", "अध्याय नोट्स सेव हो रहे हैं...");
+        if (MODE === "dashboard") fn.renderDashboard();
+        window.AndroidBridge.adminSaveChapterNotes(JSON.stringify({
+          class: cls,
+          subject: subj,
+          chapterId: chId,
+          titleEnglish: String(draft.titleEnglish || ""),
+          titleHindi: String(draft.titleHindi || ""),
+          overview: String(draft.overview || ""),
+          fullNotesHtml: String(draft.fullNotesHtml || ""),
+          fullNotesHtmlEn: String(draft.fullNotesHtmlEn || ""),
+          status: draft.status,
+          publishAt: draft.publishAt
+        }), "admin_chapter_notes");
       };
       const btnAdminLaunchLive = document.getElementById("btnAdminLaunchLive");
       if (btnAdminLaunchLive) btnAdminLaunchLive.onclick = function() {
@@ -21654,11 +21883,6 @@ ${found}` : found;
     }
     function openSheetPicker(target) {
       fn.closeAllPortalModals();
-      if (target === "bundleLibrary") {
-        state.sheetPicker = { target: "bundleLibrary", mode: "bundleLibrary", title: fn.t("Offline Library", "ऑफ़लाइन लाइब्रेरी") };
-        fn.renderActivePortalMode();
-        return;
-      }
       const subs = fn.loadSubjectsIndex();
       const subOpts = subs.map((s) => ({
         value: s.id,
@@ -21846,21 +22070,6 @@ ${found}` : found;
     }
     function renderBottomSheetHtml() {
       if (!state.sheetPicker) return "";
-      if (state.sheetPicker.mode === "bundleLibrary") {
-        return fn.renderPortalBottomSheetShellHtml(
-          state.sheetPicker.title,
-          `<div id="bundleLibBody" style="display:flex;flex-direction:column;flex:1;min-height:0;">
-          <div id="bundleLibProgress" style="display:none;margin:4px 0 10px;">
-            <div style="height:8px;border-radius:999px;background:var(--border,#334155);overflow:hidden;"><div id="bundleLibBar" style="height:100%;width:0%;background:var(--brand,#f59e0b);transition:width .2s;"></div></div>
-            <div style="display:flex;justify-content:space-between;align-items:center;margin-top:6px;">
-              <span id="bundleLibProgressText" style="font-size:12px;color:var(--muted);"></span>
-              <button type="button" class="btn btn-sm" id="btnBundleCancel">${fn.t("Cancel", "रद्द करें")}</button>
-            </div>
-          </div>
-          <div id="bundleLibList" class="bs-list" style="min-height:0;">${fn.renderPortalEmptyStateHtml(fn.t("Loading library…", "लाइब्रेरी लोड हो रही है…"))}</div>
-        </div>`
-        );
-      }
       if (state.sheetPicker.mode === "hierarchy" && (state.sheetPicker.target === "qrHierarchy" || state.sheetPicker.target === "testsHierarchy")) {
         const targetSubId = state.sheetPicker.subjectId || (state.sheetPicker.target === "testsHierarchy" ? state.testHubSubjectId : state.qrSubjectId);
         const sub = fn.subjectSummaryById(targetSubId) || fn.loadSubjectsIndex()[0];
@@ -22029,7 +22238,6 @@ ${found}` : found;
       const btnClose = document.getElementById("btnCloseBs");
       if (btnClose) btnClose.onclick = closeBs;
       fn.bindPortalBackdropClose("bsBackdrop", closeBs);
-      if (state.sheetPicker && state.sheetPicker.mode === "bundleLibrary") fn.portalInitBundleLibrary();
       const inp = document.getElementById("bsSearchInput");
       if (inp && state.sheetPicker) {
         _sharedBindImeSafeSearchInput(inp, function(val) {
@@ -23177,117 +23385,13 @@ ${found}` : found;
   function createContentBundlesAndNotices(ctx) {
     const { shared, state, fn } = ctx;
     const {
-      buildContentPrefetchPlan: _sharedBuildContentPrefetchPlan,
       renderBoardNoticeItemHtml: _sharedRenderBoardNoticeItemHtml,
       renderNoticeFeedCardHtml: _sharedRenderNoticeFeedCardHtml,
       renderNoticesFilterChipsHtml: _sharedRenderNoticesFilterChipsHtml
     } = shared;
-    let portalPrefetchAbort = null;
-    let portalPrefetchUid = null;
-    function cancelPortalContentPrefetch() {
-      if (portalPrefetchAbort) {
-        try {
-          portalPrefetchAbort.abort();
-        } catch (_e) {
-        }
-        portalPrefetchAbort = null;
-      }
-      portalPrefetchUid = null;
-    }
-    function schedulePortalContentPrefetch(uid) {
-      const cleanUid = String(uid || "").trim();
-      if (!cleanUid) return;
-      if (typeof window === "undefined" || !window.AndroidBridge) return;
-      if (typeof navigator !== "undefined" && navigator.onLine === false) return;
-      const markerKey = "abhyasos.contentPrefetch.v1." + cleanUid;
-      try {
-        const raw = localStorage.getItem(markerKey);
-        if (raw) {
-          const parsed = JSON.parse(raw);
-          if (parsed && parsed.v === 1 && parsed.completed) return;
-        }
-      } catch (_e) {
-      }
-      if (portalPrefetchUid === cleanUid && portalPrefetchAbort) return;
-      cancelPortalContentPrefetch();
-      const ctrl = typeof AbortController !== "undefined" ? new AbortController() : null;
-      portalPrefetchAbort = ctrl;
-      portalPrefetchUid = cleanUid;
-      setTimeout(async function() {
-        try {
-          if (ctrl && ctrl.signal.aborted || !state.portalGoogleAuth || !state.portalGoogleAuth.signedIn || state.portalGoogleAuth.uid !== cleanUid) return;
-          const subjectsIdx = Array.isArray(state.rawSubjectsIndex) && state.rawSubjectsIndex.length ? state.rawSubjectsIndex : await portalFetchEdgeJson("notes_data/subjects_index.json", ctrl ? ctrl.signal : void 0) || [];
-          if (!Array.isArray(subjectsIdx) || !subjectsIdx.length) return;
-          const modelPapersIdx = await portalFetchEdgeJson("notes_data/model_papers/index.json", ctrl ? ctrl.signal : void 0) || [];
-          const enabledIds = state.enabledSubjectsSet ? Array.from(state.enabledSubjectsSet) : [];
-          const plan = _sharedBuildContentPrefetchPlan({
-            subjectsIndex: subjectsIdx,
-            enabledSubjectIds: enabledIds.length ? enabledIds : null,
-            modelPapersIndex: Array.isArray(modelPapersIdx) ? modelPapersIdx : []
-          });
-          if (!plan.totalFiles) return;
-          const cache = typeof caches !== "undefined" ? await caches.open("abhyasos-edge-content-v1").catch(function() {
-            return null;
-          }) : null;
-          let completed = 0;
-          let failed = 0;
-          let cursor = 0;
-          const workers = [];
-          const workerCount = Math.min(3, plan.files.length);
-          for (let w = 0; w < workerCount; w++) {
-            workers.push((async function() {
-              while (!(ctrl && ctrl.signal.aborted) && state.portalGoogleAuth && state.portalGoogleAuth.uid === cleanUid) {
-                const idx = cursor++;
-                if (idx >= plan.files.length) return;
-                const f = plan.files[idx];
-                try {
-                  let hit = null;
-                  if (cache) {
-                    hit = await cache.match(portalEdgeCdnConfig().workerBase + "/notes_data/" + f).catch(function() {
-                      return null;
-                    });
-                  }
-                  if (!hit) {
-                    const res = await portalFetchEdgeJson("notes_data/" + f, ctrl ? ctrl.signal : void 0);
-                    if (!res) {
-                      failed++;
-                      continue;
-                    }
-                  }
-                  completed++;
-                } catch (_e) {
-                  if (ctrl && ctrl.signal.aborted) return;
-                  failed++;
-                }
-              }
-            })());
-          }
-          await Promise.all(workers);
-          if (ctrl && ctrl.signal.aborted || !state.portalGoogleAuth || state.portalGoogleAuth.uid !== cleanUid) return;
-          if (failed === 0 && completed === plan.totalFiles) {
-            try {
-              localStorage.setItem(markerKey, JSON.stringify({
-                v: 1,
-                completed: true,
-                completedAt: (/* @__PURE__ */ new Date()).toISOString(),
-                totalFiles: plan.totalFiles
-              }));
-            } catch (_e) {
-            }
-          }
-        } catch (_e) {
-        } finally {
-          if (portalPrefetchAbort === ctrl) {
-            portalPrefetchAbort = null;
-            portalPrefetchUid = null;
-          }
-        }
-      }, 1500);
-    }
     function portalEdgeCdnConfig() {
       let workerBase = "https://abhyasos.dpdns.org/api/content";
-      let r2Base = "https://abhyasos.dpdns.org/r2";
-      let enabled = true;
+        let enabled = true;
       let ttlMs = 168 * 3600 * 1e3;
       try {
         const rawCfg = localStorage.getItem("abhyasos_content_cdn_v1") || localStorage.getItem("abhyasos.contentCdnConfig.v1");
@@ -23296,43 +23400,25 @@ ${found}` : found;
           if (parsed && (parsed.enabled === false || parsed.enableEdgeCache === false)) enabled = false;
           const w = String(parsed?.workerApiUrl || parsed?.workerApiBaseUrl || "").trim().replace(/\/+$/, "");
           if (/^https:\/\//i.test(w)) workerBase = w;
-          const r2 = String(parsed?.r2PublicUrl || parsed?.r2PublicBaseUrl || "").trim().replace(/\/+$/, "");
-          if (/^https:\/\//i.test(r2)) r2Base = r2;
           if (parsed && parsed.cacheTtlHours) {
             ttlMs = Math.max(1, Math.min(720, Number(parsed.cacheTtlHours))) * 3600 * 1e3;
           }
         }
       } catch (e) {
       }
-      return { workerBase, r2Base, enabled, ttlMs };
+      return { workerBase, enabled, ttlMs };
     }
     async function portalFetchEdgeJson(relPath, externalSignal) {
       const fullRel = String(relPath || "").replace(/^\.\//, "").replace(/^\/+/, "");
       const cfg = portalEdgeCdnConfig();
       const workerBase = cfg.workerBase;
-      const r2Base = cfg.r2Base;
       const enabled = cfg.enabled;
       const ttlMs = cfg.ttlMs;
       const urls = [];
       if (enabled) {
         if (workerBase) urls.push(workerBase + "/" + fullRel);
-        if (r2Base) urls.push(r2Base + "/" + fullRel);
       }
       urls.push("./" + fullRel);
-      try {
-        const bridge = typeof window !== "undefined" ? window.AndroidBridge || window.NativeBridge : null;
-        const bundleId = portalBundleIdForPath(fullRel);
-        if (bundleId && bridge && typeof bridge.readClassBundleText === "function") {
-          const txt = bridge.readClassBundleText(bundleId, fullRel);
-          if (txt) {
-            try {
-              return JSON.parse(txt);
-            } catch (e) {
-            }
-          }
-        }
-      } catch (e) {
-      }
       for (let i = 0; i < urls.length; i++) {
         const url = urls[i];
         try {
@@ -23385,487 +23471,6 @@ ${found}` : found;
         }
       }
       return null;
-    }
-    const PORTAL_BUNDLE_RECORD_KEY = "abhyasos_class_bundles_v1";
-    const PORTAL_BUNDLE_CATALOG_KEY = "abhyasos_bundle_catalog_v1";
-    let portalBundleCatalogMem = null;
-    let portalBundleDownloadState = null;
-    function portalBundlesLoadRecord() {
-      try {
-        const raw = localStorage.getItem(PORTAL_BUNDLE_RECORD_KEY);
-        const parsed = raw ? JSON.parse(raw) : null;
-        return parsed && typeof parsed === "object" ? parsed : {};
-      } catch (e) {
-        return {};
-      }
-    }
-    function portalBundlesSaveRecord(rec) {
-      try {
-        localStorage.setItem(PORTAL_BUNDLE_RECORD_KEY, JSON.stringify(rec || {}));
-      } catch (e) {
-      }
-    }
-    async function portalBundleSha256Hex(arrayBuffer) {
-      try {
-        if (typeof crypto === "undefined" || !crypto.subtle || !crypto.subtle.digest) return null;
-        const digest = await crypto.subtle.digest("SHA-256", arrayBuffer);
-        return Array.from(new Uint8Array(digest)).map(function(b) {
-          return b.toString(16).padStart(2, "0");
-        }).join("");
-      } catch (e) {
-        return null;
-      }
-    }
-    function portalBundleIdForPath(relPath) {
-      const rel = String(relPath || "").replace(/^\.\//, "").replace(/^\/+/, "");
-      if (!rel.startsWith("notes_data/")) return null;
-      const rest = rel.slice("notes_data/".length);
-      const seg = rest.split("/")[0];
-      const coreFiles = ["subjects_index.json", "topic_taxonomy.json", "jee_official_feed.json", "neet_official_feed.json", "bseb_2027_notices.json", "official_ebooks.json"];
-      if (coreFiles.indexOf(rest) >= 0) return "core";
-      if (seg === "class12" || seg === "biology" || seg === "chemistry" || seg === "physics" || seg === "mathematics" || seg === "english" || seg === "hindi" || seg === "urdu" || rest === "subject_physics.json") return "class12";
-      if (seg === "practice_bank") return "practice-bank";
-      if (seg === "model_papers") return "model-papers";
-      if (seg === "neet_jee_bank") return "neet-jee-bank";
-      const known = ["class6", "class7", "class8", "class9", "class10", "class11", "class12cbse"];
-      if (known.indexOf(seg) >= 0) return seg;
-      return null;
-    }
-    async function portalFetchBundleCatalog() {
-      if (portalBundleCatalogMem) return portalBundleCatalogMem;
-      const cfg = portalEdgeCdnConfig();
-      const bases = [];
-      if (cfg.enabled && cfg.workerBase) bases.push(cfg.workerBase);
-      if (cfg.enabled && cfg.r2Base) bases.push(cfg.r2Base);
-      for (let i = 0; i < bases.length; i++) {
-        try {
-          const ctrl = typeof AbortController !== "undefined" ? new AbortController() : null;
-          const timer = ctrl ? setTimeout(function() {
-            ctrl.abort();
-          }, 1e4) : null;
-          let res;
-          try {
-            res = await fetch(bases[i] + "/bundles/index.json", ctrl ? { signal: ctrl.signal, cache: "no-store" } : { cache: "no-store" });
-          } finally {
-            if (timer) clearTimeout(timer);
-          }
-          if (!res.ok) continue;
-          const data = await res.json();
-          if (data && Array.isArray(data.bundles)) {
-            portalBundleCatalogMem = data;
-            try {
-              localStorage.setItem(PORTAL_BUNDLE_CATALOG_KEY, JSON.stringify(data));
-            } catch (e) {
-            }
-            return data;
-          }
-        } catch (e) {
-        }
-      }
-      try {
-        const cached = await portalFetchEdgeJson("bundles/index.json");
-        if (cached && Array.isArray(cached.bundles)) {
-          portalBundleCatalogMem = cached;
-          return cached;
-        }
-      } catch (e) {
-      }
-      try {
-        const raw = localStorage.getItem(PORTAL_BUNDLE_CATALOG_KEY);
-        const parsed = raw ? JSON.parse(raw) : null;
-        if (parsed && Array.isArray(parsed.bundles)) {
-          portalBundleCatalogMem = parsed;
-          return parsed;
-        }
-      } catch (e) {
-      }
-      return null;
-    }
-    function portalBundleStatusOf(bundle, entry) {
-      const total = (bundle.files || []).length;
-      if (!entry || !entry.hashes || !Object.keys(entry.hashes).length) return { state: "none", matched: 0, total, changedFiles: 0, changedBytes: 0 };
-      let matched = 0;
-      let changedFiles = 0;
-      let changedBytes = 0;
-      (bundle.files || []).forEach(function(f) {
-        if (entry.hashes[f.path] === f.sha256) matched++;
-        else {
-          changedFiles++;
-          changedBytes += f.bytes || 0;
-        }
-      });
-      if (changedFiles === 0) return { state: "current", matched, total, changedFiles: 0, changedBytes: 0 };
-      if (!entry.version || !entry.downloadedAt) return { state: "partial", matched, total, changedFiles, changedBytes };
-      return { state: "update", matched, total, changedFiles, changedBytes };
-    }
-    async function portalDownloadClassBundleViaCache(bundleId, catalog, onProgress) {
-      if (portalBundleDownloadState) return { ok: false, failed: 0, cancelled: false, busy: true };
-      const cat = catalog || portalBundleCatalogMem || await portalFetchBundleCatalog();
-      const bundle = cat && (cat.bundles || []).find(function(b) {
-        return b.id === bundleId;
-      });
-      if (!bundle) return { ok: false, failed: 0, cancelled: false, error: "bundle_not_found" };
-      const cfg = portalEdgeCdnConfig();
-      if (!cfg.enabled || !cfg.workerBase) return { ok: false, failed: 0, cancelled: false, error: "edge_disabled" };
-      const cache = typeof caches !== "undefined" ? await caches.open("abhyasos-edge-content-v1").catch(function() {
-        return null;
-      }) : null;
-      const recAll = portalBundlesLoadRecord();
-      const entry = recAll[bundleId] || { version: null, downloadedAt: 0, fileCount: 0, totalBytes: 0, hashes: {} };
-      if (!entry.hashes || typeof entry.hashes !== "object") entry.hashes = {};
-      const dlState = { bundleId, cancelled: false };
-      portalBundleDownloadState = dlState;
-      let done = 0;
-      let failed = 0;
-      let bytesDone = 0;
-      const total = (bundle.files || []).length;
-      const totalBytes = bundle.totalBytes || 0;
-      try {
-        for (let i = 0; i < (bundle.files || []).length; i++) {
-          if (dlState.cancelled) break;
-          const file = bundle.files[i];
-          const rel = file.path;
-          let skip = entry.hashes[rel] === file.sha256;
-          if (skip && cache) {
-            const hit = await cache.match(cfg.workerBase + "/" + rel).catch(function() {
-              return null;
-            });
-            if (!hit) skip = false;
-          }
-          if (!skip) {
-            let buf = null;
-            const bases = [cfg.workerBase, cfg.r2Base].filter(Boolean);
-            for (let bi = 0; bi < bases.length && !buf; bi++) {
-              try {
-                const ctrl = typeof AbortController !== "undefined" ? new AbortController() : null;
-                const timer = ctrl ? setTimeout(function() {
-                  ctrl.abort();
-                }, 3e4) : null;
-                let res;
-                try {
-                  res = await fetch(bases[bi] + "/" + rel, ctrl ? { signal: ctrl.signal } : void 0);
-                } finally {
-                  if (timer) clearTimeout(timer);
-                }
-                if (!res.ok) continue;
-                buf = await res.arrayBuffer();
-              } catch (e) {
-                buf = null;
-              }
-            }
-            if (!buf) {
-              failed++;
-            } else {
-              const sha = await portalBundleSha256Hex(buf);
-              if (sha && file.sha256 && sha !== file.sha256) {
-                failed++;
-              } else {
-                try {
-                  const data = JSON.parse(new TextDecoder("utf-8").decode(buf));
-                  if (cache) {
-                    const cachedResp = new Response(JSON.stringify(data), {
-                      headers: { "Content-Type": "application/json; charset=utf-8", "X-Abhyas-Cached-At": String(Date.now()) }
-                    });
-                    await cache.put(cfg.workerBase + "/" + rel, cachedResp).catch(function() {
-                    });
-                  }
-                  entry.hashes[rel] = file.sha256 || sha || "";
-                } catch (e) {
-                  failed++;
-                }
-              }
-            }
-            recAll[bundleId] = entry;
-            portalBundlesSaveRecord(recAll);
-          }
-          done++;
-          bytesDone += file.bytes || 0;
-          if (onProgress) {
-            try {
-              onProgress({ done, total, bytesDone, totalBytes, path: rel, failed, cancelled: dlState.cancelled });
-            } catch (e) {
-            }
-          }
-        }
-      } finally {
-        portalBundleDownloadState = null;
-      }
-      const cancelled = dlState.cancelled;
-      if (!cancelled && failed === 0 && done >= total) {
-        entry.version = cat.version || null;
-        entry.downloadedAt = Date.now();
-        entry.fileCount = bundle.fileCount || total;
-        entry.totalBytes = totalBytes;
-      }
-      recAll[bundleId] = entry;
-      portalBundlesSaveRecord(recAll);
-      return { ok: failed === 0 && !cancelled, failed, cancelled, done, total };
-    }
-    async function portalDownloadClassBundle(bundleId, catalog, onProgress, allowMetered) {
-      const cat = catalog || portalBundleCatalogMem || await portalFetchBundleCatalog();
-      const bundle = cat && (cat.bundles || []).find(function(b) {
-        return b.id === bundleId;
-      });
-      if (!bundle) return { ok: false, failed: 0, cancelled: false, error: "bundle_not_found" };
-      const cfg = portalEdgeCdnConfig();
-      const bridge = typeof window !== "undefined" ? window.AndroidBridge || window.NativeBridge : null;
-      if (bridge && typeof bridge.downloadClassBundle === "function" && cfg.enabled && cfg.workerBase) {
-        return await portalDownloadClassBundleViaBridge(bridge, bundle, cat, cfg, onProgress, !!allowMetered);
-      }
-      return portalDownloadClassBundleViaCache(bundleId, cat, onProgress);
-    }
-    function portalDownloadClassBundleViaBridge(bridge, bundle, catalog, cfg, onProgress, allowMetered) {
-      return new Promise(function(resolve) {
-        let settled = false;
-        const finish = function(result) {
-          if (settled) return;
-          settled = true;
-          try {
-            window.onNativeBundleProgress = null;
-          } catch (e) {
-          }
-          try {
-            window.onNativeBundleDone = null;
-          } catch (e) {
-          }
-          resolve(result);
-        };
-        window.onNativeBundleProgress = function(payloadJson) {
-          try {
-            const p = JSON.parse(payloadJson);
-            if (onProgress) onProgress({ done: p.done, total: p.total, bytesDone: p.bytesDone, totalBytes: bundle.totalBytes, path: p.path, failed: p.failed, cancelled: false });
-          } catch (e) {
-          }
-        };
-        window.onNativeBundleDone = function(payloadJson) {
-          let result = { ok: false, failed: 0, cancelled: false, done: 0, total: bundle.fileCount || 0 };
-          try {
-            const parsed = JSON.parse(payloadJson);
-            if (parsed && typeof parsed === "object") result = parsed;
-          } catch (e) {
-          }
-          try {
-            const recRaw = typeof bridge.classBundleRecordJson === "function" ? bridge.classBundleRecordJson(bundle.id) : "";
-            const nativeRec = recRaw ? JSON.parse(recRaw) : null;
-            if (nativeRec && nativeRec.hashes) {
-              const recAll = portalBundlesLoadRecord();
-              const entry = recAll[bundle.id] || { version: null, downloadedAt: 0, fileCount: 0, totalBytes: 0, hashes: {} };
-              entry.hashes = Object.assign({}, entry.hashes || {}, nativeRec.hashes);
-              if (result.ok) {
-                entry.version = nativeRec.version || catalog.version || null;
-                entry.downloadedAt = nativeRec.downloadedAt || Date.now();
-                entry.fileCount = bundle.fileCount;
-                entry.totalBytes = bundle.totalBytes;
-              }
-              recAll[bundle.id] = entry;
-              portalBundlesSaveRecord(recAll);
-            }
-          } catch (e) {
-          }
-          finish({
-            ok: !!result.ok,
-            failed: result.failed || 0,
-            cancelled: !!result.cancelled,
-            done: result.done || 0,
-            total: result.total || bundle.fileCount || 0,
-            errorCode: result.errorCode || "",
-            error: result.error || ""
-          });
-        };
-        try {
-          if (bridge.downloadClassBundle.length >= 5) {
-            bridge.downloadClassBundle(bundle.id, cfg.workerBase, String(catalog.version || ""), JSON.stringify(bundle.files || []), !!allowMetered);
-          } else {
-            bridge.downloadClassBundle(bundle.id, cfg.workerBase, String(catalog.version || ""), JSON.stringify(bundle.files || []));
-          }
-        } catch (e) {
-          finish({ ok: false, failed: 1, cancelled: false, done: 0, total: bundle.fileCount || 0 });
-        }
-      });
-    }
-    function portalCancelBundleDownload() {
-      if (portalBundleDownloadState) portalBundleDownloadState.cancelled = true;
-      try {
-        const bridge = typeof window !== "undefined" ? window.AndroidBridge || window.NativeBridge : null;
-        if (bridge && typeof bridge.cancelClassBundleDownload === "function") bridge.cancelClassBundleDownload();
-      } catch (e) {
-      }
-    }
-    async function portalDeleteClassBundle(bundleId, catalog) {
-      try {
-        const bridge = typeof window !== "undefined" ? window.AndroidBridge || window.NativeBridge : null;
-        if (bridge && typeof bridge.deleteClassBundle === "function") bridge.deleteClassBundle(bundleId);
-      } catch (e) {
-      }
-      const cfg = portalEdgeCdnConfig();
-      const recAll = portalBundlesLoadRecord();
-      const entry = recAll[bundleId];
-      const paths = /* @__PURE__ */ new Set();
-      if (entry && entry.hashes) Object.keys(entry.hashes).forEach(function(p) {
-        paths.add(p);
-      });
-      const cat = catalog || portalBundleCatalogMem;
-      const bundle = cat && (cat.bundles || []).find(function(b) {
-        return b.id === bundleId;
-      });
-      if (bundle) (bundle.files || []).forEach(function(f) {
-        paths.add(f.path);
-      });
-      const cache = typeof caches !== "undefined" ? await caches.open("abhyasos-edge-content-v1").catch(function() {
-        return null;
-      }) : null;
-      if (cache) {
-        for (const rel of paths) {
-          if (cfg.workerBase) await cache.delete(cfg.workerBase + "/" + rel).catch(function() {
-          });
-          if (cfg.r2Base) await cache.delete(cfg.r2Base + "/" + rel).catch(function() {
-          });
-        }
-      }
-      delete recAll[bundleId];
-      portalBundlesSaveRecord(recAll);
-      return true;
-    }
-    function portalBundleFormatMb(bytes) {
-      const mb = Number(bytes || 0) / (1024 * 1024);
-      return (mb >= 10 ? mb.toFixed(0) : mb.toFixed(1)) + " MB";
-    }
-    function portalRenderBundleRows(catalog) {
-      const listEl = document.getElementById("bundleLibList");
-      if (!listEl || !catalog) return;
-      const recAll = portalBundlesLoadRecord();
-      const html = (catalog.bundles || []).map(function(bundle) {
-        const isCore = bundle.id === "core";
-        const st = isCore ? { state: "current", matched: bundle.fileCount || 0, total: bundle.fileCount || 0, changedFiles: 0 } : portalBundleStatusOf(bundle, recAll[bundle.id]);
-        let badge = "";
-        let action = "";
-        if (isCore) {
-          badge = `<span style="color:#22c55e;font-weight:700;">✓ ${fn.t("Bundled in app", "ऐप में शामिल है")}</span>`;
-        } else if (st.state === "current") {
-          badge = `<span style="color:#22c55e;font-weight:700;">✓ ${fn.t("Downloaded", "डाउनलोड है")}</span>`;
-        } else if (st.state === "update") {
-          badge = `<span style="color:var(--brand,#f59e0b);font-weight:700;">${fn.t("Update available", "अपडेट उपलब्ध")} (${st.changedFiles})</span>`;
-          action = `<button type="button" class="btn btn-primary btn-sm" data-bundle-dl="${fn.esc(bundle.id)}">${fn.t("Update", "अपडेट करें")}</button>`;
-        } else if (st.state === "partial") {
-          badge = `<span style="color:var(--brand,#f59e0b);font-weight:700;">${fn.t("Download incomplete", "डाउनलोड अधूरा है")} (${st.matched}/${st.total})</span>`;
-          action = `<button type="button" class="btn btn-primary btn-sm" data-bundle-dl="${fn.esc(bundle.id)}">${fn.t("Resume download", "डाउनलोड जारी रखें")}</button>`;
-        } else {
-          badge = `<span style="color:var(--muted);">${fn.t("Not downloaded", "डाउनलोड नहीं है")}</span>`;
-          action = `<button type="button" class="btn btn-primary btn-sm" data-bundle-dl="${fn.esc(bundle.id)}">${fn.t("Download", "डाउनलोड करें")}</button>`;
-        }
-        const del = !isCore && st.state !== "none" ? ` <button type="button" class="btn btn-sm" data-bundle-del="${fn.esc(bundle.id)}">${fn.t("Delete", "हटाएं")}</button>` : "";
-        const title = bundle.titleHi && bundle.title ? `${fn.esc(bundle.title)} · ${fn.esc(bundle.titleHi)}` : fn.esc(bundle.title || bundle.id);
-        return `<div style="border:1px solid var(--border,#334155);border-radius:10px;padding:10px 12px;margin-bottom:8px;">
-        <div style="display:flex;justify-content:space-between;gap:8px;align-items:flex-start;">
-          <div style="min-width:0;">
-            <div style="font-weight:800;">${title}</div>
-            <div style="font-size:12px;color:var(--muted);margin-top:2px;">${bundle.fileCount} ${fn.t("files", "फाइलें")} • ${portalBundleFormatMb(bundle.totalBytes)}${bundle.kind === "addon" ? " • " + fn.t("Add-on pack", "ऐड-ऑन पैक") : ""}</div>
-            <div style="font-size:12px;margin-top:2px;">${badge}</div>
-          </div>
-          <div style="flex-shrink:0;display:flex;gap:6px;">${action}${del}</div>
-        </div>
-      </div>`;
-      }).join("");
-      listEl.innerHTML = html || fn.renderPortalEmptyStateHtml(fn.t("No bundles available.", "कोई पैक उपलब्ध नहीं है।"));
-      portalBindBundleRowButtons(catalog);
-    }
-    function portalBindBundleRowButtons(catalog) {
-      document.querySelectorAll("[data-bundle-dl]").forEach(function(btn) {
-        btn.onclick = async function() {
-          const bundleId = this.getAttribute("data-bundle-dl");
-          const bundle = (catalog.bundles || []).find(function(b) {
-            return b.id === bundleId;
-          });
-          if (!bundle) return;
-          const bridge = typeof window !== "undefined" ? window.AndroidBridge || window.NativeBridge : null;
-          const isMetered = Boolean(bridge && typeof bridge.isNetworkMetered === "function" && bridge.isNetworkMetered());
-          const isLargeBundle = (bundle.totalBytes || 0) >= 25 * 1024 * 1024;
-          if ((isLargeBundle || isMetered && (bundle.totalBytes || 0) > 10 * 1024 * 1024) && this.getAttribute("data-confirm") !== "1") {
-            this.setAttribute("data-confirm", "1");
-            this.textContent = isMetered ? `${fn.t("Mobile data: tap again for Wi-Fi bypass", "मोबाइल डेटा: डाउनलोड हेतु फिर टैप करें")} (${portalBundleFormatMb(bundle.totalBytes)})` : `${fn.t("Tap again to download", "फिर टैप करें — डाउनलोड होगा")} (${portalBundleFormatMb(bundle.totalBytes)})`;
-            const self = this;
-            setTimeout(function() {
-              self.removeAttribute("data-confirm");
-            }, 6e3);
-            return;
-          }
-          const allowMetered = this.getAttribute("data-confirm") === "1" || !isMetered;
-          const progBox = document.getElementById("bundleLibProgress");
-          const bar = document.getElementById("bundleLibBar");
-          const txt = document.getElementById("bundleLibProgressText");
-          const cancelBtn = document.getElementById("btnBundleCancel");
-          document.querySelectorAll("[data-bundle-dl],[data-bundle-del]").forEach(function(b) {
-            b.disabled = true;
-          });
-          if (progBox) progBox.style.display = "";
-          if (bar) bar.style.width = "0%";
-          if (txt) txt.textContent = "";
-          if (cancelBtn) cancelBtn.onclick = function() {
-            portalCancelBundleDownload();
-          };
-          const result = await portalDownloadClassBundle(bundleId, catalog, function(p) {
-            if (bar) bar.style.width = (p.total ? Math.round(p.done / p.total * 100) : 0) + "%";
-            if (txt) txt.textContent = `${p.done}/${p.total} • ${portalBundleFormatMb(p.bytesDone)} / ${portalBundleFormatMb(p.totalBytes)}`;
-          }, allowMetered);
-          if (txt) {
-            txt.textContent = result.cancelled ? fn.t("Download cancelled.", "डाउनलोड रद्द हुआ।") : result.ok ? fn.t("Download complete.", "डाउनलोड पूरा हुआ।") : result.error ? String(result.error) : `${fn.t("Download incomplete", "डाउनलोड अधूरा है")} (${result.failed} ${fn.t("failed", "फेल")})`;
-          }
-          portalRenderBundleRows(catalog);
-        };
-      });
-      document.querySelectorAll("[data-bundle-del]").forEach(function(btn) {
-        btn.onclick = async function() {
-          if (this.getAttribute("data-confirm") !== "1") {
-            this.setAttribute("data-confirm", "1");
-            const orig = this.textContent;
-            this.textContent = fn.t("Tap again to delete", "फिर टैप करें — हटेगा");
-            const self = this;
-            setTimeout(function() {
-              self.removeAttribute("data-confirm");
-              self.textContent = orig;
-            }, 4e3);
-            return;
-          }
-          await portalDeleteClassBundle(this.getAttribute("data-bundle-del"), catalog);
-          portalRenderBundleRows(catalog);
-        };
-      });
-    }
-    async function portalInitBundleLibrary() {
-      const listEl = document.getElementById("bundleLibList");
-      if (!listEl) return;
-      const catalog = await portalFetchBundleCatalog();
-      if (!catalog || !Array.isArray(catalog.bundles)) {
-        listEl.innerHTML = fn.renderPortalEmptyStateHtml(fn.t("Library could not be loaded. Check internet and try again.", "लाइब्रेरी लोड नहीं हुई। इंटरनेट चेक करके फिर कोशिश करें।"), true) + `<div style="text-align:center;margin-top:8px;"><button type="button" class="btn btn-primary btn-sm" id="btnBundleRetry">${fn.t("Retry", "फिर कोशिश करें")}</button></div>`;
-        const retry = document.getElementById("btnBundleRetry");
-        if (retry) retry.onclick = function() {
-          portalInitBundleLibrary();
-        };
-        return;
-      }
-      try {
-        const bridge = typeof window !== "undefined" ? window.AndroidBridge || window.NativeBridge : null;
-        if (bridge && typeof bridge.classBundleRecordJson === "function") {
-          const recAll = portalBundlesLoadRecord();
-          let changed = false;
-          (catalog.bundles || []).forEach(function(bundle) {
-            const raw = bridge.classBundleRecordJson(bundle.id);
-            if (!raw) return;
-            const nr = JSON.parse(raw);
-            if (nr && nr.hashes && Object.keys(nr.hashes).length) {
-              const cur = recAll[bundle.id];
-              const mergedHashes = Object.assign({}, cur && cur.hashes || {}, nr.hashes);
-              if (!cur || JSON.stringify(cur.hashes || {}) !== JSON.stringify(mergedHashes)) {
-                recAll[bundle.id] = { version: nr.version || cur && cur.version || null, downloadedAt: nr.downloadedAt || cur && cur.downloadedAt || 0, fileCount: bundle.fileCount, totalBytes: bundle.totalBytes, hashes: mergedHashes };
-                changed = true;
-              }
-            }
-          });
-          if (changed) portalBundlesSaveRecord(recAll);
-        }
-      } catch (e) {
-      }
-      portalRenderBundleRows(catalog);
     }
     async function portalFetchOfficialFeed(kind) {
       const file = kind === "NEET" ? "neet_official_feed.json" : "jee_official_feed.json";
@@ -24142,25 +23747,8 @@ ${found}` : found;
       fillPortalNoticesList();
     }
     const api = {
-      cancelPortalContentPrefetch,
-      schedulePortalContentPrefetch,
       portalEdgeCdnConfig,
       portalFetchEdgeJson,
-      portalBundlesLoadRecord,
-      portalBundlesSaveRecord,
-      portalBundleSha256Hex,
-      portalBundleIdForPath,
-      portalFetchBundleCatalog,
-      portalBundleStatusOf,
-      portalDownloadClassBundleViaCache,
-      portalDownloadClassBundle,
-      portalDownloadClassBundleViaBridge,
-      portalCancelBundleDownload,
-      portalDeleteClassBundle,
-      portalBundleFormatMb,
-      portalRenderBundleRows,
-      portalBindBundleRowButtons,
-      portalInitBundleLibrary,
       portalFetchOfficialFeed,
       portalTeamBridgeCall,
       portalTeamDocUpsert,
@@ -26822,7 +26410,6 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
       }
       let html = '<div class="dash-ambient-canvas">';
       html += fn.renderPortalRoleFrontPageHtml();
-      html += `<div style="margin:10px 16px 0;"><button type="button" data-open-sheet="bundleLibrary" class="btn btn-primary btn-sm" style="width:100%;">📥 ${fn.t("Offline Library", "ऑफ़लाइन लाइब्रेरी")} — ${fn.t("Download class packs for offline study", "ऑफ़लाइन पढ़ाई के लिए क्लास पैक डाउनलोड करें")}</button></div>`;
       if (!portalStudentFacing) {
         html += "</div>";
         html += fn.renderPortalAdminModalHtml();

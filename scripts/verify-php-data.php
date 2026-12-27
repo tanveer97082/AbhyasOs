@@ -9,9 +9,9 @@ declare(strict_types=1);
  * (model papers), plus practice_bank / neet_jee_bank presence.
  *
  * Usage:
- *   php scripts/verify-php-data.php [--notes-data-dir <path>] [--verify-sha256 <bundles/index.json>]
+ *   php scripts/verify-php-data.php [--notes-data-dir <path>]
  *
- * Exit code: 0 if everything expected is present; 1 if anything is missing or fails verification.
+ * Exit code: 0 if everything expected is present; 1 if anything is missing.
  */
 
 $root = __DIR__ . '/..';
@@ -19,7 +19,6 @@ $phpRoot = "$root/apps/php";
 
 $notesDataDir = null;
 $cliNotesDataDir = false;
-$verifySha256 = null;
 
 $args = $_SERVER['argv'] ?? [];
 array_shift($args); // drop script name
@@ -30,12 +29,8 @@ for ($i = 0; $i < count($args); $i++) {
         $cliNotesDataDir = true;
         continue;
     }
-    if ($a === '--verify-sha256' && isset($args[$i + 1])) {
-        $verifySha256 = $args[++$i];
-        continue;
-    }
     if ($a === '-h' || $a === '--help') {
-        echo "Usage: php scripts/verify-php-data.php [--notes-data-dir <path>] [--verify-sha256 <bundles/index.json>]\n";
+        echo "Usage: php scripts/verify-php-data.php [--notes-data-dir <path>]\n";
         echo "Reports present vs missing chapters, question banks, and model papers.\n";
         exit(0);
     }
@@ -161,42 +156,7 @@ if ($missing !== []) {
 }
 
 // ------------------------------------------------------------------
-// 2. SHA-256 verification against bundles/index.json (optional)
-// ------------------------------------------------------------------
-if ($verifySha256 !== null && is_file($verifySha256)) {
-    $bundleIndex = json_decode(file_get_contents($verifySha256), true);
-    $bundles = $bundleIndex['bundles'] ?? [];
-    $shaChecked = 0;
-    $shaFailed = 0;
-    foreach ($bundles as $bundle) {
-        foreach ($bundle['files'] ?? [] as $file) {
-            $path = $file['path'] ?? '';
-            $sha = $file['sha256'] ?? '';
-            if ($path === '' || $sha === '') {
-                continue;
-            }
-            $relPath = preg_replace('#^notes_data/#', '', ltrim($path, '/')) ?? ltrim($path, '/');
-            $fullPath = rtrim($notesDataDir, '/') . '/' . $relPath;
-            if (!is_file($fullPath)) {
-                continue; // reported missing above
-            }
-            $shaChecked++;
-            $actual = hash_file('sha256', $fullPath);
-            if ($actual !== $sha) {
-                $shaFailed++;
-                miss("SHA-256 mismatch: $path");
-            }
-        }
-    }
-    if ($shaFailed === 0) {
-        ok("SHA-256 verified for $shaChecked file(s) from bundles/index.json");
-    }
-} elseif ($verifySha256 !== null) {
-    note("bundles/index.json not found at $verifySha256; skipping SHA-256 verification.");
-}
-
-// ------------------------------------------------------------------
-// 3. Question banks
+// 2. Question banks
 // ------------------------------------------------------------------
 foreach (['practice_bank', 'neet_jee_bank'] as $bank) {
     $bankDir = "$notesDataDir/$bank";
@@ -284,6 +244,181 @@ if ($mpMissing !== []) {
     }
 } elseif ($mpExpected > 0) {
     ok("all $mpExpected indexed model papers present");
+}
+
+// ------------------------------------------------------------------
+// 5. RBAC `can(...)` capability-rule validity (Phase 3.1)
+//    Validates the action->capability rule table without needing a DB.
+// ------------------------------------------------------------------
+require_once "$phpRoot/src/Middleware/RoleMiddleware.php";
+use App\Middleware\RoleMiddleware;
+
+$allCaps = RoleMiddleware::ALL_CAPABILITIES;
+$allCapsSet = array_flip($allCaps);
+$actionRules = RoleMiddleware::ACTION_RULES;
+
+// Every default role's capabilities must be a subset of ALL_CAPABILITIES.
+foreach (RoleMiddleware::defaultRoles() as $role => $meta) {
+    foreach ($meta['capabilities'] as $cap) {
+        if (!isset($allCapsSet[$cap])) {
+            miss("default role '$role' references unknown capability '$cap'");
+        }
+    }
+}
+ok("all default-role capabilities are in ALL_CAPABILITIES (" . count($allCaps) . " caps)");
+
+// Every ACTION_RULES 'any' entry must reference a known capability.
+$ruleCapRefs = [];
+foreach ($actionRules as $action => $rule) {
+    if (isset($rule['any']) && is_array($rule['any'])) {
+        foreach ($rule['any'] as $cap) {
+            $ruleCapRefs[] = $cap;
+            if (!isset($allCapsSet[$cap])) {
+                miss("ACTION_RULES action '$action' references unknown capability '$cap'");
+            }
+        }
+    }
+}
+ok("all ACTION_RULES capability references are valid (" . count($actionRules) . " actions, " . count($ruleCapRefs) . " cap refs)");
+
+// Legacy role normalization must map to canonical roles (never silently keep legacy keys).
+$legacyExpect = [
+    'owner' => 'super_admin', 'content_editor' => 'topper', 'subject_expert' => 'topper',
+    'teacher' => 'mentor', 'moderator' => 'mentor', 'support' => 'tutor',
+];
+foreach ($legacyExpect as $raw => $expected) {
+    $got = RoleMiddleware::normalizeRole($raw);
+    if ($got !== $expected) {
+        miss("normalizeRole('$raw') = '$got', expected '$expected'");
+    }
+}
+ok("legacy role normalization maps to canonical roles");
+
+// ACTION_RULES must cover every /api/admin/* mutation controller method.
+$expectedAdminActions = [
+    'users.list','users.create','users.create_staff','users.role_change','users.ban',
+    'users.reset_progress','users.reset_password',
+    'chapters.list','chapters.view_full','chapters.update','chapters.tag_mcq',
+    'chapters.save_notes','chapters.publish','chapters.save_taxonomy','mcqs.bulk_tag',
+    'media.list','media.upload','media.save_ebook',
+    'feeds.update','feeds.item_update','feeds.item_delete',
+    'teams.list','teams.save','teams.delete',
+    'reports.list','reports.resolve','audit.logs',
+    'roles.list','roles.save','roles.delete',
+    'settings.read','settings.save',
+    'tools.health','tools.export','tools.import',
+    'dashboard.view',
+];
+foreach ($expectedAdminActions as $action) {
+    if (!isset($actionRules[$action])) {
+        miss("ACTION_RULES missing admin action '$action'");
+    }
+}
+ok("ACTION_RULES covers all expected admin actions (" . count($expectedAdminActions) . ")");
+
+// Super-admin-only actions must not also grant via 'any'.
+$superAdminActions = ['users.role_change','users.ban','roles.save','roles.delete','tools.export','tools.import'];
+foreach ($superAdminActions as $action) {
+    $rule = $actionRules[$action] ?? null;
+    if ($rule === null || empty($rule['super_admin']) || !empty($rule['any'])) {
+        miss("ACTION_RULES action '$action' is not strictly super_admin-only");
+    }
+}
+ok("super_admin-only actions are strictly gated");
+
+// ------------------------------------------------------------------
+// 6. Upload & output safety invariants (Phase 3.3)
+// ------------------------------------------------------------------
+require_once "$phpRoot/src/Support/UrlValidator.php";
+require_once "$phpRoot/src/Support/UploadSecurity.php";
+use App\Support\UrlValidator;
+use App\Support\UploadSecurity;
+
+// UrlValidator must exist and reject dangerous schemes.
+$urlValidatorFile = "$phpRoot/src/Support/UrlValidator.php";
+if (is_file($urlValidatorFile)) {
+    ok("UrlValidator.php exists");
+    // Reject javascript:, data:, vbscript:, protocol-relative.
+    foreach (['javascript:alert(1)', 'data:text/html,<script>', 'vbscript:msgbox(1)', '//evil.com/x', 'ftp://evil.com/x'] as $bad) {
+        if (UrlValidator::sanitize($bad) === '') {
+            ok("UrlValidator rejects '$bad'");
+        } else {
+            miss("UrlValidator must reject '$bad'");
+        }
+    }
+    // Accept http(s).
+    foreach (['https://ncert.nic.in/book.pdf', 'http://example.com/'] as $good) {
+        if (UrlValidator::sanitize($good) !== '') {
+            ok("UrlValidator accepts '$good'");
+        } else {
+            miss("UrlValidator must accept '$good'");
+        }
+    }
+    // Allow /uploads/ only when allowUploads=true.
+    if (UrlValidator::sanitize('/uploads/logo.png', [], true) === '/uploads/logo.png') {
+        ok("UrlValidator allows /uploads/ when allowUploads");
+    } else {
+        miss("UrlValidator should allow /uploads/ with allowUploads=true");
+    }
+    if (UrlValidator::sanitize('/uploads/logo.png', [], false, false) === '') {
+        ok("UrlValidator rejects /uploads/ without allowUploads");
+    } else {
+        miss("UrlValidator should reject /uploads/ without allowUploads");
+    }
+} else {
+    miss("UrlValidator.php missing");
+}
+
+// UploadSecurity must exist.
+$uploadSecurityFile = "$phpRoot/src/Support/UploadSecurity.php";
+if (is_file($uploadSecurityFile)) {
+    ok("UploadSecurity.php exists");
+    $us = new UploadSecurity(['uploadDir' => sys_get_temp_dir(), 'maxBytes' => 1024]);
+    if (property_exists($us, 'config') === false) {
+        // just confirm instantiation works
+    }
+    ok("UploadSecurity instantiates");
+} else {
+    miss("UploadSecurity.php missing");
+}
+
+// CmsController must use UploadSecurity for uploads.
+$cmsSrc = file_get_contents("$phpRoot/src/Controllers/CmsController.php");
+if (str_contains($cmsSrc, 'UploadSecurity') && str_contains($cmsSrc, 'RateLimitMiddleware::check(\'media_upload\'')) {
+    ok("CmsController::uploadMedia uses UploadSecurity + rate limit");
+} else {
+    miss("CmsController::uploadMedia must use UploadSecurity and RateLimitMiddleware");
+}
+
+// CmsController::saveEbook must use UrlValidator (not inline safeUrl).
+if (str_contains($cmsSrc, 'UrlValidator::http') && !str_contains($cmsSrc, 'function safeUrl')) {
+    ok("CmsController::saveEbook uses UrlValidator::http");
+} else {
+    miss("CmsController::saveEbook must use UrlValidator::http");
+}
+
+// index.php must serve /uploads/* with nosniff + Content-Disposition.
+$indexSrc = file_get_contents("$phpRoot/public/index.php");
+if (str_contains($indexSrc, 'str_starts_with($path, \'/uploads/\'') && str_contains($indexSrc, 'X-Content-Type-Options: nosniff') && str_contains($indexSrc, 'Content-Disposition: attachment')) {
+    ok("index.php serves /uploads/* with nosniff + attachment");
+} else {
+    miss("index.php must serve /uploads/* with nosniff + Content-Disposition attachment");
+}
+
+// AdminController must use UrlValidator for feed URLs.
+$adminSrc = file_get_contents("$phpRoot/src/Controllers/AdminController.php");
+if (str_contains($adminSrc, 'UrlValidator::http') && !str_contains($adminSrc, 'parse_url($urlRaw, PHP_URL_SCHEME)')) {
+    ok("AdminController feed URLs use UrlValidator::http");
+} else {
+    miss("AdminController feed URLs must use UrlValidator::http");
+}
+
+// RolesAndSettingsController must URL-validate site_logo/site_favicon/invite_base_url.
+$rolesSrc = file_get_contents("$phpRoot/src/Controllers/RolesAndSettingsController.php");
+if (str_contains($rolesSrc, 'UrlValidator::sanitize') && str_contains($rolesSrc, 'UrlValidator::http') && str_contains($rolesSrc, 'invite_base_url')) {
+    ok("RolesAndSettingsController URL-validates site_logo/site_favicon/invite_base_url");
+} else {
+    miss("RolesAndSettingsController must URL-validate site_logo/site_favicon/invite_base_url");
 }
 
 // ------------------------------------------------------------------

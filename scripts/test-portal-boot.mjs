@@ -14,7 +14,7 @@ function fail(msg) {
 }
 
 if (!fs.existsSync(PORTAL_JS_PATH)) {
-  fail(`Missing compiled portal bundle: ${PORTAL_JS_PATH}. Run npm run build first.`);
+  fail(`Missing compiled portal bundle: ${PORTAL_JS_PATH}.`);
 }
 if (!fs.existsSync(SUBJECTS_INDEX_PATH)) {
   fail(`Missing subjects_index.json: ${SUBJECTS_INDEX_PATH}`);

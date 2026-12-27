@@ -237,6 +237,7 @@ function renderMcqCards() {
     const saveBtn = el('button', {
       type: 'button',
       class: 'wp-btn wp-btn-sm wp-btn-primary',
+      title: 'Save MCQ (Ctrl+S / Cmd+S)',
       onclick: async () => {
         saveBtn.disabled = true;
         try {
@@ -271,6 +272,7 @@ function renderMcqCards() {
 
   renderPagination(pag, mcqPage, list.length, MCQ_PER_PAGE, (p) => {
     mcqPage = p;
+    saveMcqListState();
     renderMcqCards();
     document.getElementById('mcqCardsBox')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
   });
@@ -285,7 +287,26 @@ async function loadMcqs() {
   const box = document.getElementById('mcqCardsBox');
   renderSkeletonCards(box, 3);
   mcqSelectedIds.clear();
-  mcqPage = 1;
+
+  // Restore persisted list state (search, tier filter, page) before loading.
+  const restored = listRestorePending['mcqs'] || ListState.load('mcqs');
+  if (restored) {
+    mcqSearchQuery = String(restored.search || '');
+    mcqTierFilter = String(restored.tier || '');
+    mcqPage = Number(restored.page) || 1;
+    const searchEl = document.getElementById('mcqSearchInput');
+    if (searchEl) searchEl.value = mcqSearchQuery;
+    document.querySelectorAll('#mcqTierFilter [data-tier-filter]').forEach((b) => {
+      b.classList.toggle('is-active', b.dataset.tierFilter === mcqTierFilter);
+    });
+  } else {
+    mcqSearchQuery = '';
+    mcqTierFilter = '';
+    mcqPage = 1;
+    const searchEl = document.getElementById('mcqSearchInput');
+    if (searchEl) searchEl.value = '';
+  }
+  delete listRestorePending['mcqs'];
 
   try {
     const [data, tax] = await Promise.all([
@@ -308,6 +329,14 @@ async function loadMcqs() {
     box.appendChild(renderErrorEmpty('MCQ लोड नहीं हुए', err.message, loadMcqs));
     toast(err.message, 'error');
   }
+}
+
+function saveMcqListState() {
+  ListState.save('mcqs', {
+    search: mcqSearchQuery,
+    tier: mcqTierFilter,
+    page: mcqPage,
+  });
 }
 
 // MCQ Add, Delete, CSV/JSON Export & Import Helpers
@@ -404,6 +433,7 @@ function bindMcqEvents() {
   document.getElementById('mcqSearchInput')?.addEventListener('input', (e) => {
     mcqSearchQuery = e.target.value;
     mcqPage = 1;
+    saveMcqListState();
     renderMcqCards();
   });
   document.querySelectorAll('#mcqTierFilter [data-tier-filter]').forEach((btn) => {
@@ -411,6 +441,7 @@ function bindMcqEvents() {
       mcqTierFilter = btn.dataset.tierFilter;
       mcqPage = 1;
       document.querySelectorAll('#mcqTierFilter [data-tier-filter]').forEach((b) => b.classList.toggle('is-active', b === btn));
+      saveMcqListState();
       renderMcqCards();
     });
   });

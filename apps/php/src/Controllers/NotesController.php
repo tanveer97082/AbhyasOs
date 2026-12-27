@@ -178,6 +178,36 @@ final class NotesController
     }
 
     /**
+     * GET /api/content/<relpath> — raw notes_data JSON file served directly by
+     * the PHP server (single source: NOTES_DATA_DIR). Accepts paths with or
+     * without the `notes_data/` prefix. JSON files only, realpath-confined.
+     */
+    public function contentFile(string $relPath): never
+    {
+        $rel = ltrim(str_replace('\\', '/', $relPath), '/');
+        if (str_starts_with($rel, 'notes_data/')) {
+            $rel = substr($rel, strlen('notes_data/'));
+        }
+        if ($rel === '' || !str_ends_with(strtolower($rel), '.json')) {
+            Http::error('Content file not found.', 404);
+        }
+
+        $path = $this->notes->resolveSafeFilePath($rel);
+        if ($path === null) {
+            Http::error('Content file not found.', 404);
+        }
+
+        Http::cachedFileJson($path, static function () use ($path): array {
+            $raw = @file_get_contents($path);
+            $decoded = $raw !== false ? json_decode($raw, true) : null;
+            if (!is_array($decoded)) {
+                Http::error('Content file is not valid JSON.', 500);
+            }
+            return $decoded;
+        }, 3600, 'content:' . $rel);
+    }
+
+    /**
      * @param array<string, mixed> $chapters
      * @return array<string, mixed>
      */

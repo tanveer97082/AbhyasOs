@@ -6,20 +6,18 @@ on:
       - main
     paths:
       - 'apps/php/**'
-      - 'services/content-api/**'
       - 'scripts/build-php-assets.mjs'
-      - 'scripts/test-whatsapp-worker.mjs'
-      - 'scripts/test-content-prefetch.mjs'
+      - 'scripts/verify-local.mjs'
+      - 'scripts/test-portal-boot.mjs'
       - '.github/workflows/php-ci.yml'
   pull_request:
     branches:
       - main
     paths:
       - 'apps/php/**'
-      - 'services/content-api/**'
       - 'scripts/build-php-assets.mjs'
-      - 'scripts/test-whatsapp-worker.mjs'
-      - 'scripts/test-content-prefetch.mjs'
+      - 'scripts/verify-local.mjs'
+      - 'scripts/test-portal-boot.mjs'
       - '.github/workflows/php-ci.yml'
   workflow_dispatch:
 
@@ -99,26 +97,3 @@ jobs:
             fi
           done
 
-  content_api_checks:
-    name: Content API Typecheck & Worker Smoke Tests
-    runs-on: ubuntu-latest
-
-    steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-
-      - name: Set up Node.js 24
-        uses: actions/setup-node@v4
-        with:
-          node-version: '24'
-
-      - name: Install Node dependencies
-        run: npm ci --no-audit --no-fund
-
-      - name: Typecheck services/content-api
-        run: npx tsc -p services/content-api/tsconfig.json --noEmit
-
-      - name: Run Worker & content prefetch tests
-        run: |
-          node scripts/test-whatsapp-worker.mjs
-          node scripts/test-content-prefetch.mjs

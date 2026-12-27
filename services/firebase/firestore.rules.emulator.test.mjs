@@ -2,8 +2,8 @@
 /**
  * SEC-22 — Real execution tests for firestore.rules against the Firestore emulator.
  *
- * Unlike firestore.rules.test.ts (static regex smoke audit), these tests load the
- * actual rules file into the emulator via @firebase/rules-unit-testing and issue
+ * These tests load the actual rules file into the emulator via
+ * @firebase/rules-unit-testing and issue
  * real allow/deny requests covering the "Dirty Dozen" payloads in security_spec.md
  * plus SEC-15 (showcase PII) and SEC-18 (createdAt) cases.
  *
@@ -300,6 +300,32 @@ await testEnv.withSecurityRulesDisabled(async (ctx) => {
   await check('admin reads crash report', getDoc(doc(admin1.firestore(), 'crash_reports', 'report1')), true);
   const snap = await getDoc(doc(admin1.firestore(), 'crash_reports', 'report1'));
   await check('admin resolves crash report preserving createdAt', setDoc(doc(admin1.firestore(), 'crash_reports', 'report1'), { ...snap.data(), status: 'resolved', updatedAt: serverTimestamp() }), true);
+}
+
+// ---------- isAdmin role semantics (super_admin / owner) ----------
+// Android requireAdminToken() treats admin / super_admin / owner as admin.
+// Firestore isAdmin() must match so super_admin / owner staff can perform
+// admin-only writes and are not wrongly denied.
+console.log('isAdmin role semantics:');
+await testEnv.clearFirestore();
+await testEnv.withSecurityRulesDisabled(async (ctx) => {
+  const db = ctx.firestore();
+  await setDoc(doc(db, 'users', 'super1'), userPayload('super1', 'super@example.com', 'super_admin'));
+  await setDoc(doc(db, 'users', 'owner1'), userPayload('owner1', 'owner@example.com', 'owner'));
+  await setDoc(doc(db, 'users', 'studentA'), userPayload('studentA', 'a@example.com', 'student'));
+});
+const superAdminCtx = testEnv.authenticatedContext('super1', { email: 'super@example.com', email_verified: true });
+const ownerCtx = testEnv.authenticatedContext('owner1', { email: 'owner@example.com', email_verified: true });
+const payload = { is_active: true, title: 'Live', createdAt: serverTimestamp(), updatedAt: serverTimestamp() };
+{
+  const dbSup = superAdminCtx.firestore();
+  const dbOwn = ownerCtx.firestore();
+  const dbStu = studentA.firestore();
+  await check('super_admin can write community_config (admin action)', setDoc(doc(dbSup, 'community_config', 'active_live_event'), { ...payload, createdAt: TS0 }), true);
+  await check('owner can write community_config (admin action)', setDoc(doc(dbOwn, 'community_config', 'active_live_event'), { ...payload, createdAt: TS0 }), true);
+  await check('student cannot write community_config', setDoc(doc(dbStu, 'community_config', 'active_live_event'), { ...payload, createdAt: TS0 }), false);
+  const snap = await getDoc(doc(dbSup, 'users', 'studentA'));
+  await check('super_admin can update another user role', setDoc(doc(dbSup, 'users', 'studentA'), { ...snap.data(), role: 'topper', updatedAt: serverTimestamp() }), true);
 }
 
 // ---------- default deny ----------

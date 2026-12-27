@@ -11,7 +11,7 @@
  *
  * Usage: node scripts/generate-pcm-alltypes.mjs [--reset]
  *   --reset  remove previously generated '-at-' questions before regenerating
- * Writes both apps/web/public/notes_data/practice_bank/<id>.json and the Android copy.
+ * Writes both apps/php/data/notes_data/practice_bank/<id>.json and the Android copy.
  *
  * NEET/JEE-only mode (questions live ONLY inside NEET/JEE sections):
  *   node scripts/generate-pcm-alltypes.mjs --neet-jee [--target-subject=3000]
@@ -25,7 +25,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const ROOT = process.cwd();
-const PUBLIC_DIR = path.join(ROOT, 'apps', 'web', 'public', 'notes_data');
+const PHP_DIR = path.join(ROOT, 'apps', 'php', 'data', 'notes_data');
 const ANDROID_DIR = path.join(ROOT, 'apps', 'android', 'app', 'src', 'main', 'assets', 'notes_data');
 const TARGET_PER_CHAPTER = 105;
 const RESET = process.argv.includes('--reset');
@@ -52,7 +52,7 @@ const NEETJEE_SUBJECTS = [
 
 function stripGeneratedFromBoardBanks() {
   for (const sid of PCMB_SUBJECTS) {
-    for (const dir of [PUBLIC_DIR, ANDROID_DIR]) {
+    for (const dir of [PHP_DIR, ANDROID_DIR]) {
       const p = path.join(dir, 'practice_bank', `${sid}.json`);
       try {
         const bank = loadJson(p);
@@ -705,7 +705,7 @@ function legacyLevel(m, exam) {
 }
 
 function main() {
-  const index = loadJson(path.join(PUBLIC_DIR, 'subjects_index.json'));
+  const index = loadJson(path.join(PHP_DIR, 'subjects_index.json'));
   const subs = Array.isArray(index) ? index : index.subjects || [];
   const byId = new Map(subs.map((s) => [s.i || s.id, s]));
 
@@ -721,10 +721,10 @@ function main() {
   for (const { subjectId, outStem, exam } of entries) {
     const sub = byId.get(subjectId);
     if (!sub) { console.log(`SKIP ${subjectId} (not in index)`); continue; }
-    const srcBankPath = path.join(PUBLIC_DIR, 'practice_bank', `${subjectId}.json`);
+    const srcBankPath = path.join(PHP_DIR, 'practice_bank', `${subjectId}.json`);
     const outPaths = NEETJEE_MODE
-      ? [path.join(PUBLIC_DIR, 'neet_jee_bank', `${outStem}.json`), path.join(ANDROID_DIR, 'neet_jee_bank', `${outStem}.json`)]
-      : [path.join(PUBLIC_DIR, 'practice_bank', `${subjectId}.json`), path.join(ANDROID_DIR, 'practice_bank', `${subjectId}.json`)];
+      ? [path.join(PHP_DIR, 'neet_jee_bank', `${outStem}.json`), path.join(ANDROID_DIR, 'neet_jee_bank', `${outStem}.json`)]
+      : [path.join(PHP_DIR, 'practice_bank', `${subjectId}.json`), path.join(ANDROID_DIR, 'practice_bank', `${subjectId}.json`)];
     let bank;
     try { bank = loadJson(srcBankPath); } catch { bank = { subjectId, totalMcqs: 0, mcqs: [] }; }
     // In NEET/JEE mode the base is always the original authored bank (no '-at-' leftovers).
@@ -750,7 +750,7 @@ function main() {
     for (const ch of sub.c || []) {
       const file = ch.f;
       let chapter = null;
-      try { chapter = loadJson(path.join(PUBLIC_DIR, file)); } catch { chapter = null; }
+      try { chapter = loadJson(path.join(PHP_DIR, file)); } catch { chapter = null; }
       if (!chapter) continue;
       const { facts, sentenceFacts } = extractFacts(chapter);
       chapterDataList.push({ meta: ch, chapter, facts, sentenceFacts });

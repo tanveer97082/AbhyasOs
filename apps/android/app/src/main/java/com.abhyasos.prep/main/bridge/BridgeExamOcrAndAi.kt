@@ -151,10 +151,10 @@ internal fun MainActivity.bridgeFetchOfficialBsebNoticesAsync(callbackId: String
 
 internal fun MainActivity.bridgeApplyOtaUpdate() {
     val host = this
-    // B5b: GitHub OTA removed — report up-to-date via Offline Library bundles.
+    // B5b: GitHub OTA removed — content is fetched directly from the PHP server.
     val payload = JSONObject().apply {
         put("status", "UP_TO_DATE")
-        put("message", "Content updates now arrive via Offline Library class bundles.")
+        put("message", "Content is fetched directly from the PHP server on open.")
         put("bundleVersion", AppPreferences.getOtaBundleVersion(host).ifBlank { "Bundled" })
         put("updatedFileCount", 0)
     }.toString()
@@ -162,46 +162,6 @@ internal fun MainActivity.bridgeApplyOtaUpdate() {
         if (!host.isFinishing && !host.isDestroyed) {
             broadcastJsEvent("if (window.onNativeOtaResult) window.onNativeOtaResult(${JSONObject.quote(payload)});")
             dispatchNativeBridgeEvent("OTA_UPDATE_RESULT", payload)
-        }
-    }
-}
-
-internal fun MainActivity.bridgeDownloadClassBundle(
-    bundleId: String?,
-    baseUrl: String?,
-    catalogVersion: String?,
-    filesJson: String?,
-    allowMetered: Boolean = false
-) {
-    val host = this
-    val safeBundleId = bundleId.orEmpty().trim()
-    if (safeBundleId.isBlank()) return
-    lifecycleScope.launch(Dispatchers.IO) {
-        val result = ClassBundleManager.downloadBundle(
-            context = host,
-            bundleId = safeBundleId,
-            baseUrl = baseUrl.orEmpty().trim(),
-            catalogVersion = catalogVersion.orEmpty().trim(),
-            filesJson = filesJson.orEmpty(),
-            allowMetered = allowMetered
-        ) { done, total, bytesDone, failed, path ->
-            val payload = JSONObject().apply {
-                put("done", done)
-                put("total", total)
-                put("bytesDone", bytesDone)
-                put("failed", failed)
-                put("path", path)
-            }.toString()
-            host.runOnUiThread {
-                if (!host.isFinishing && !host.isDestroyed) {
-                    broadcastJsEvent("if (window.onNativeBundleProgress) window.onNativeBundleProgress(${JSONObject.quote(payload)});")
-                }
-            }
-        }
-        val payload = result.toString()
-        withContext(Dispatchers.Main) {
-            if (isFinishing || isDestroyed) return@withContext
-            broadcastJsEvent("if (window.onNativeBundleDone) window.onNativeBundleDone(${JSONObject.quote(payload)});")
         }
     }
 }

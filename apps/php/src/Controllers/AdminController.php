@@ -9,8 +9,10 @@ use App\Middleware\RateLimitMiddleware;
 use App\Middleware\RoleMiddleware;
 use App\Support\AuditLogger;
 use App\Support\Catalog;
+use App\Support\ContentStatus;
 use App\Support\Http;
 use App\Support\NotesRepository;
+use App\Support\UrlValidator;
 
 /**
  * Core Admin Controller (WordPress-style dashboard metrics, user & helpdesk ops, feeds, reports, audit logs).
@@ -32,11 +34,11 @@ final class AdminController
 
     public function overview(): never
     {
-        $actor = RoleMiddleware::requireStaff();
+        $actor = RoleMiddleware::requireCan('dashboard.view');
         $pdo = Database::pdo();
 
         $totalUsers = (int) $pdo->query('SELECT COUNT(*) FROM users')->fetchColumn();
-        $activeTeachers = (int) $pdo->query("SELECT COUNT(*) FROM users WHERE role = 'teacher' AND is_banned = 0")->fetchColumn();
+        $activeTeachers = (int) $pdo->query("SELECT COUNT(*) FROM users WHERE role = 'mentor' AND is_banned = 0")->fetchColumn();
         $bannedUsers = (int) $pdo->query('SELECT COUNT(*) FROM users WHERE is_banned = 1')->fetchColumn();
         $totalAttempts = (int) $pdo->query("SELECT COUNT(*) FROM quiz_attempts WHERE status = 'submitted'")->fetchColumn();
         $todaySql = Database::driver() === 'mysql'
@@ -65,6 +67,14 @@ final class AdminController
             }
         }
 
+        $noticesCount = 0;
+        try {
+            $notices = $this->notes->readSafeJson('bseb_2027_notices.json');
+            $noticesCount = is_array($notices) ? count($notices) : 0;
+        } catch (\Throwable) {
+            $noticesCount = 0;
+        }
+
         $teams = $pdo->query(
             'SELECT t.id, t.code, t.name, t.class_id, t.subject_id, t.tier, t.max_members, t.created_at,
                     (SELECT COUNT(*) FROM team_members tm WHERE tm.team_id = t.id) AS member_count
@@ -86,6 +96,7 @@ final class AdminController
             'role' => $actor['role'],
             'capabilities' => RoleMiddleware::capabilitiesFor((string) $actor['role']),
             'permissions' => RoleMiddleware::permissionsFor((string) $actor['role']),
+            'can' => RoleMiddleware::canMapFor((string) $actor['role']),
             'metrics' => [
                 'users' => $totalUsers,
                 'activeTeachers' => $activeTeachers,
@@ -98,17 +109,18 @@ final class AdminController
                 'avgAccuracyPct' => round($avgAccuracy, 1),
                 'indexedSubjects' => count($subjects),
                 'indexedChapters' => $chapterCount,
+                'notices' => $noticesCount,
                 'dbDriver' => Database::driver(),
             ],
-            'teams' => $teams,
-            'recentActivity' => $recentActivity,
-            'pendingReports' => $pendingReports,
+            'teams' => RoleMiddleware::can($actor, 'teams.list') ? $teams : [],
+            'recentActivity' => RoleMiddleware::can($actor, 'audit.logs') ? $recentActivity : [],
+            'pendingReports' => RoleMiddleware::can($actor, 'reports.list') ? $pendingReports : [],
         ]);
     }
 
     public function users(): never
     {
-        RoleMiddleware::requireCapability('manage_users');
+        RoleMiddleware::requireCan('users.list');
         $q = trim((string) ($_GET['q'] ?? ''));
         $role = strtolower(trim((string) ($_GET['role'] ?? '')));
         $banned = trim((string) ($_GET['banned'] ?? ''));
@@ -149,11 +161,11 @@ final class AdminController
 
     public function updateUserRole(): never
     {
-        $actor = RoleMiddleware::requireSuperAdmin();
+        $actor = RoleMiddleware::requireCan('users.role_change');
         $body = Http::jsonBody();
 
-        $userId = (int) ($body['userId'] ?? 0);
-        $newRole = RoleMiddleware::normalizeRole((string) ($body['role'] ?? ''));
+        $userId = Http::bodyInt($body, 'userId');
+        $newRole = RoleMiddleware::normalizeRole(Http::bodyString($body, 'role'));
         $allRoles = RoleMiddleware::loadRoles();
 
         if ($userId <= 0 || !isset($allRoles[$newRole])) {
@@ -188,11 +200,11 @@ final class AdminController
 
     public function toggleUserBan(): never
     {
-        $actor = RoleMiddleware::requireSuperAdmin();
+        $actor = RoleMiddleware::requireCan('users.ban');
         $body = Http::jsonBody();
-        $userId = (int) ($body['userId'] ?? 0);
+        $userId = Http::bodyInt($body, 'userId');
         $banned = !empty($body['banned']);
-        $reason = substr(trim((string) ($body['reason'] ?? '')), 0, 255);
+        $reason = substr(trim(Http::bodyString($body, 'reason')), 0, 255);
 
         if ($userId <= 0 || $userId === (int) $actor['id']) {
             Http::error('Valid target userId required (cannot suspend yourself).', 422);
@@ -219,9 +231,9 @@ final class AdminController
      */
     public function resetUserProgress(): never
     {
-        $actor = RoleMiddleware::requireCapability('manage_users');
+        $actor = RoleMiddleware::requireCan('users.reset_progress');
         $body = Http::jsonBody();
-        $userId = (int) ($body['userId'] ?? 0);
+        $userId = Http::bodyInt($body, 'userId');
         if ($userId <= 0) {
             Http::error('Valid userId required.', 422);
         }
@@ -237,10 +249,10 @@ final class AdminController
      */
     public function resetUserPassword(): never
     {
-        $actor = RoleMiddleware::requireCapability('manage_users');
+        $actor = RoleMiddleware::requireCan('users.reset_password');
         $body = Http::jsonBody();
-        $userId = (int) ($body['userId'] ?? 0);
-        $newPassword = (string) ($body['newPassword'] ?? '');
+        $userId = Http::bodyInt($body, 'userId');
+        $newPassword = Http::bodyString($body, 'newPassword');
         if ($userId <= 0 || strlen($newPassword) < 8 || strlen($newPassword) > 128) {
             Http::error('Provide userId and a new password (8-128 chars).', 422);
         }
@@ -256,15 +268,15 @@ final class AdminController
      */
     public function createUser(): never
     {
-        $actor = RoleMiddleware::requireCapability('manage_users');
+        $actor = RoleMiddleware::requireCan('users.create');
         $body = Http::jsonBody();
 
-        $name = trim((string) ($body['name'] ?? ''));
-        $email = strtolower(trim((string) ($body['email'] ?? '')));
-        $password = (string) ($body['password'] ?? '');
-        $role = RoleMiddleware::normalizeRole((string) ($body['role'] ?? 'student'));
-        $studentClass = strtolower(trim((string) ($body['studentClass'] ?? $body['class'] ?? 'class12')));
-        $board = strtolower(trim((string) ($body['board'] ?? 'bseb')));
+        $name = trim(Http::bodyString($body, 'name'));
+        $email = strtolower(trim(Http::bodyString($body, 'email')));
+        $password = Http::bodyString($body, 'password');
+        $role = RoleMiddleware::normalizeRole(Http::bodyString($body, 'role', 'student'));
+        $studentClass = strtolower(trim(Http::bodyString($body, 'studentClass', Http::bodyString($body, 'class', 'class12'))));
+        $board = strtolower(trim(Http::bodyString($body, 'board', 'bseb')));
         $medium = strtolower(trim((string) ($body['medium'] ?? 'hi'))) === 'en' ? 'en' : 'hi';
 
         if (mb_strlen($name) < 2 || mb_strlen($name) > 120) {
@@ -281,7 +293,7 @@ final class AdminController
         if (!isset($allRoles[$role])) {
             Http::error('Unknown role selected.', 422);
         }
-        if ($role !== 'student' && $actor['role'] !== 'super_admin') {
+        if ($role !== 'student' && !RoleMiddleware::can($actor, 'users.create_staff')) {
             Http::error('Only Super Admin can create staff accounts.', 403);
         }
         if (!Catalog::isValid($studentClass)) {
@@ -332,9 +344,16 @@ final class AdminController
 
     public function listChapters(): never
     {
-        RoleMiddleware::requireAnyCapability(['edit_chapters', 'publish_chapters', 'manage_mcqs']);
+        RoleMiddleware::requireCan('chapters.list');
         $class = trim((string) ($_GET['class'] ?? ''));
         $subject = trim((string) ($_GET['subject'] ?? ''));
+        $statusFilter = null;
+        if (isset($_GET['status']) && trim((string) $_GET['status']) !== '') {
+            $statusFilter = ContentStatus::normalizeStatus($_GET['status']);
+            if ($statusFilter === null) {
+                Http::error('Invalid status filter. Allowed: ' . implode(', ', ContentStatus::STATUSES) . '.', 422);
+            }
+        }
 
         $rows = [];
         if ($subject !== '') {
@@ -347,6 +366,10 @@ final class AdminController
                     }
                     $rel = (string) ($ch['f'] ?? '');
                     $loaded = $this->notes->readSafeJson($rel);
+                    $publishStatus = ContentStatus::currentStatus(is_array($loaded) ? $loaded : []);
+                    if ($statusFilter !== null && $publishStatus !== $statusFilter) {
+                        continue;
+                    }
                     $rows[] = [
                         'subjectId' => $resolved,
                         'chapterId' => (int) ($ch['i'] ?? 0),
@@ -355,7 +378,8 @@ final class AdminController
                         'file' => $rel,
                         'presentOnDisk' => $loaded !== null,
                         'mcqCount' => is_array($loaded['mcqs'] ?? null) ? count($loaded['mcqs']) : 0,
-                        'publishStatus' => (string) ($loaded['publishStatus'] ?? 'published'),
+                        'publishStatus' => $publishStatus,
+                        'publishAt' => is_array($loaded) && isset($loaded['publishAt']) && is_string($loaded['publishAt']) ? $loaded['publishAt'] : null,
                     ];
                 }
             }
@@ -373,12 +397,12 @@ final class AdminController
 
     public function updateChapter(): never
     {
-        $actor = RoleMiddleware::requireAnyCapability(['edit_chapters', 'manage_mcqs']);
-        $body = Http::jsonBody();
+        $body = Http::jsonBody(4 * 1024 * 1024);
+        $actor = RoleMiddleware::requireCan(!empty($body['mcqId']) ? 'chapters.tag_mcq' : 'chapters.update');
         $relPath = $this->notes->chapterRelativePath(
-            trim((string) ($body['class'] ?? 'class12')),
-            trim((string) ($body['subject'] ?? 'physics')),
-            (int) ($body['chapterId'] ?? 0)
+            trim(Http::bodyString($body, 'class', 'class12')),
+            trim(Http::bodyString($body, 'subject', 'physics')),
+            Http::bodyInt($body, 'chapterId')
         );
         if ($relPath === null) {
             Http::error('Unknown chapter mapping.', 404);
@@ -389,9 +413,12 @@ final class AdminController
             if ($chapter === null || !is_array($chapter['mcqs'] ?? null)) {
                 Http::error('Chapter JSON not present on disk.', 404);
             }
-            $mcqId = trim($body['mcqId']);
-            $topicId = substr(trim((string) ($body['topicId'] ?? '')), 0, 120);
-            $tier = strtolower(trim((string) ($body['tier'] ?? '')));
+            $mcqId = substr(trim($body['mcqId']), 0, 120);
+            if ($mcqId === '') {
+                Http::error('Invalid mcqId.', 422);
+            }
+            $topicId = substr(trim(Http::bodyString($body, 'topicId')), 0, 120);
+            $tier = strtolower(trim(Http::bodyString($body, 'tier')));
             $layerMap = ['foundation' => 1, 'board' => 2, 'neet' => 3, 'jee' => 4];
             $levelMap = ['foundation' => 'L1', 'board' => 'L2', 'neet' => 'L3', 'jee' => 'L4'];
 
@@ -421,17 +448,66 @@ final class AdminController
 
         if (is_array($body['chapter'] ?? null)) {
             $payload = $body['chapter'];
-            $payload['id'] = (int) ($body['chapterId'] ?? 1);
+            if (strlen((string) json_encode($payload)) > 4 * 1024 * 1024) {
+                Http::error('Chapter payload exceeds the allowed size limit.', 413);
+            }
+            $existingChapter = $this->notes->readSafeJson($relPath) ?? [];
+            $fromStatus = ContentStatus::currentStatus($existingChapter);
+            $toStatus = $fromStatus;
+            $requestedStatus = $payload['publishStatus'] ?? $payload['status'] ?? $body['status'] ?? null;
+            if ($requestedStatus !== null) {
+                $toStatus = ContentStatus::normalizeStatus($requestedStatus);
+                if ($toStatus === null) {
+                    Http::error('Invalid status. Allowed: ' . implode(', ', ContentStatus::STATUSES) . '.', 422);
+                }
+                if ($toStatus !== $fromStatus) {
+                    if (!ContentStatus::isValidTransition($fromStatus, $toStatus)) {
+                        Http::error("Invalid status transition: {$fromStatus} -> {$toStatus}.", 422);
+                    }
+                    $requiredAction = ContentStatus::requiredAction($fromStatus, $toStatus);
+                    if ($requiredAction !== null && !RoleMiddleware::can($actor, $requiredAction)) {
+                        Http::error("Transition {$fromStatus} -> {$toStatus} requires the {$requiredAction} capability.", 403);
+                    }
+                }
+                $rawPublishAtInput = $payload['publishAt'] ?? $body['publishAt'] ?? null;
+                if ($toStatus === 'scheduled') {
+                    $rawPublishAt = is_string($rawPublishAtInput) && trim($rawPublishAtInput) !== ''
+                        ? $rawPublishAtInput
+                        : (isset($existingChapter['publishAt']) && is_string($existingChapter['publishAt']) ? $existingChapter['publishAt'] : null);
+                    $normalizedPublishAt = $rawPublishAt !== null ? ContentStatus::parsePublishAt($rawPublishAt) : null;
+                    if ($normalizedPublishAt === null) {
+                        Http::error('Scheduled status requires a valid publishAt.', 422);
+                    }
+                    if (($toStatus !== $fromStatus || $rawPublishAtInput !== null) && !ContentStatus::isFuturePublishAt($normalizedPublishAt)) {
+                        Http::error('Scheduled status requires publishAt in the future.', 422);
+                    }
+                    $payload['publishAt'] = $normalizedPublishAt;
+                } elseif ($fromStatus === 'scheduled') {
+                    unset($payload['publishAt']);
+                }
+                $payload['publishStatus'] = $toStatus;
+                unset($payload['status']);
+            } elseif (isset($existingChapter['publishStatus'])) {
+                $payload['publishStatus'] = $existingChapter['publishStatus'];
+                if (isset($existingChapter['publishAt']) && !isset($payload['publishAt'])) {
+                    $payload['publishAt'] = $existingChapter['publishAt'];
+                }
+            }
+            $payload['id'] = Http::bodyInt($body, 'chapterId', 1);
             $this->notes->writeSafeJson($relPath, $payload);
-            AuditLogger::record($actor, 'content.chapter_write', 'chapter', $relPath, []);
-            Http::json(['ok' => true, 'file' => $relPath]);
+            AuditLogger::record($actor, 'content.chapter_write', 'chapter', $relPath, [
+                'status' => $payload['publishStatus'] ?? $fromStatus,
+                'fromStatus' => $fromStatus,
+                'toStatus' => $toStatus,
+            ]);
+            Http::json(['ok' => true, 'file' => $relPath, 'status' => $payload['publishStatus'] ?? $fromStatus, 'publishAt' => $payload['publishAt'] ?? null]);
         }
         Http::error('Provide mcqId or chapter JSON.', 422);
     }
 
     public function updateFeed(): never
     {
-        $actor = RoleMiddleware::requireAnyCapability(['edit_chapters', 'publish_chapters', 'manage_options']);
+        $actor = RoleMiddleware::requireCan('feeds.update');
         $body = Http::jsonBody();
         $type = strtolower(trim((string) ($body['type'] ?? 'notices')));
         if (!isset(self::ALLOWED_FEED_FILES[$type])) {
@@ -447,7 +523,22 @@ final class AdminController
                 Http::error('Notice title is required.', 422);
             }
             $urlRaw = trim((string) ($item['url'] ?? ''));
-            $safeUrl = in_array(strtolower((string) parse_url($urlRaw, PHP_URL_SCHEME)), ['http', 'https'], true) ? substr($urlRaw, 0, 500) : '';
+            $safeUrl = UrlValidator::http($urlRaw);
+            $noticeStatus = ContentStatus::normalizeStatus($item['status'] ?? $body['status'] ?? 'published');
+            if ($noticeStatus === null) {
+                Http::error('Invalid status. Allowed: ' . implode(', ', ContentStatus::STATUSES) . '.', 422);
+            }
+            $noticePublishAt = null;
+            $rawNoticePublishAt = $item['publishAt'] ?? $body['publishAt'] ?? null;
+            if (is_string($rawNoticePublishAt) && trim($rawNoticePublishAt) !== '') {
+                $noticePublishAt = ContentStatus::parsePublishAt($rawNoticePublishAt);
+                if ($noticePublishAt === null) {
+                    Http::error('Invalid publishAt.', 422);
+                }
+            }
+            if ($noticeStatus === 'scheduled' && !ContentStatus::isFuturePublishAt($noticePublishAt)) {
+                Http::error('Scheduled status requires publishAt in the future.', 422);
+            }
             $notice = [
                 'id' => 'notice-' . time(),
                 'issuedDate' => date('Y-m-d'),
@@ -458,7 +549,11 @@ final class AdminController
                 'summaryEn' => substr(trim((string) ($item['summaryEn'] ?? '')), 0, 800),
                 'url' => $safeUrl,
                 'pdfUrl' => $safeUrl,
+                'status' => $noticeStatus,
             ];
+            if ($noticePublishAt !== null) {
+                $notice['publishAt'] = $noticePublishAt;
+            }
             array_unshift($existing, $notice);
             $this->notes->writeSafeJson($file, $existing);
             AuditLogger::record($actor, 'feed.notice_add', 'feed', $file, ['id' => $notice['id']]);
@@ -466,6 +561,9 @@ final class AdminController
         }
 
         if (is_array($body['data'] ?? null)) {
+            if (strlen((string) json_encode($body['data'])) > 4 * 1024 * 1024) {
+                Http::error('Feed payload exceeds the allowed size limit.', 413);
+            }
             $this->notes->writeSafeJson($file, $body['data']);
             AuditLogger::record($actor, 'feed.replace', 'feed', $file, []);
             Http::json(['ok' => true, 'file' => $file]);
@@ -478,7 +576,7 @@ final class AdminController
      */
     public function updateFeedItem(): never
     {
-        $actor = RoleMiddleware::requireAnyCapability(['edit_chapters', 'publish_chapters', 'manage_options']);
+        $actor = RoleMiddleware::requireCan('feeds.item_update');
         $body = Http::jsonBody();
         $type = strtolower(trim((string) ($body['type'] ?? 'notices')));
         if ($type !== 'notices') {
@@ -494,12 +592,62 @@ final class AdminController
 
         $existing = $this->notes->readSafeJson($file) ?? [];
         $urlRaw = trim((string) ($item['url'] ?? ''));
-        $safeUrl = in_array(strtolower((string) parse_url($urlRaw, PHP_URL_SCHEME)), ['http', 'https'], true) ? substr($urlRaw, 0, 500) : '';
+        $safeUrl = UrlValidator::http($urlRaw);
 
+        $noticeFromStatus = null;
+        $noticeToStatus = null;
+        $noticePublishAt = null;
         $found = false;
         foreach ($existing as &$row) {
             if (!is_array($row) || (string) ($row['id'] ?? '') !== $id) {
                 continue;
+            }
+            $noticeFromStatus = ContentStatus::currentStatus($row);
+            $noticeToStatus = $noticeFromStatus;
+            $requestedNoticeStatus = $item['status'] ?? $item['publishStatus'] ?? null;
+            $rawItemPublishAt = $item['publishAt'] ?? null;
+            if ($requestedNoticeStatus !== null) {
+                $noticeToStatus = ContentStatus::normalizeStatus($requestedNoticeStatus);
+                if ($noticeToStatus === null) {
+                    Http::error('Invalid status. Allowed: ' . implode(', ', ContentStatus::STATUSES) . '.', 422);
+                }
+                if ($noticeToStatus !== $noticeFromStatus) {
+                    if (!ContentStatus::isValidTransition($noticeFromStatus, $noticeToStatus)) {
+                        Http::error("Invalid status transition: {$noticeFromStatus} -> {$noticeToStatus}.", 422);
+                    }
+                    $requiredAction = ContentStatus::requiredAction($noticeFromStatus, $noticeToStatus);
+                    if ($requiredAction !== null && !RoleMiddleware::can($actor, $requiredAction)) {
+                        Http::error("Transition {$noticeFromStatus} -> {$noticeToStatus} requires the {$requiredAction} capability.", 403);
+                    }
+                }
+                if ($noticeToStatus === 'scheduled') {
+                    $rawPublishAt = is_string($rawItemPublishAt) && trim($rawItemPublishAt) !== ''
+                        ? $rawItemPublishAt
+                        : (isset($row['publishAt']) && is_string($row['publishAt']) ? $row['publishAt'] : null);
+                    $normalizedPublishAt = $rawPublishAt !== null ? ContentStatus::parsePublishAt($rawPublishAt) : null;
+                    if ($normalizedPublishAt === null) {
+                        Http::error('Scheduled status requires a valid publishAt.', 422);
+                    }
+                    if (($noticeToStatus !== $noticeFromStatus || $rawItemPublishAt !== null) && !ContentStatus::isFuturePublishAt($normalizedPublishAt)) {
+                        Http::error('Scheduled status requires publishAt in the future.', 422);
+                    }
+                    $row['publishAt'] = $normalizedPublishAt;
+                } elseif ($noticeFromStatus === 'scheduled') {
+                    unset($row['publishAt']);
+                } elseif (is_string($rawItemPublishAt) && trim($rawItemPublishAt) !== '') {
+                    $parsedPublishAt = ContentStatus::parsePublishAt($rawItemPublishAt);
+                    if ($parsedPublishAt === null) {
+                        Http::error('Invalid publishAt.', 422);
+                    }
+                    $row['publishAt'] = $parsedPublishAt;
+                }
+                $row['status'] = $noticeToStatus;
+            } elseif (is_string($rawItemPublishAt) && trim($rawItemPublishAt) !== '') {
+                $parsedPublishAt = ContentStatus::parsePublishAt($rawItemPublishAt);
+                if ($parsedPublishAt === null) {
+                    Http::error('Invalid publishAt.', 422);
+                }
+                $row['publishAt'] = $parsedPublishAt;
             }
             $row['category'] = substr(trim((string) ($item['category'] ?? ($row['category'] ?? 'Official Update'))), 0, 80);
             $row['circularNo'] = substr(trim((string) ($item['circularNo'] ?? '')), 0, 40);
@@ -512,6 +660,7 @@ final class AdminController
             }
             $row['url'] = $safeUrl;
             $row['pdfUrl'] = $safeUrl;
+            $noticePublishAt = isset($row['publishAt']) && is_string($row['publishAt']) ? $row['publishAt'] : null;
             $found = true;
             break;
         }
@@ -523,8 +672,11 @@ final class AdminController
         if (!$this->notes->writeSafeJson($file, $existing)) {
             Http::error('Failed to update notice.', 500);
         }
-        AuditLogger::record($actor, 'feed.notice_update', 'feed', $id, []);
-        Http::json(['ok' => true, 'id' => $id]);
+        AuditLogger::record($actor, 'feed.notice_update', 'feed', $id, [
+            'fromStatus' => $noticeFromStatus,
+            'toStatus' => $noticeToStatus,
+        ]);
+        Http::json(['ok' => true, 'id' => $id, 'status' => $noticeToStatus, 'publishAt' => $noticePublishAt]);
     }
 
     /**
@@ -532,30 +684,37 @@ final class AdminController
      */
     public function deleteFeedItem(): never
     {
-        $actor = RoleMiddleware::requireAnyCapability(['edit_chapters', 'publish_chapters', 'manage_options']);
+        $actor = RoleMiddleware::requireCan('feeds.item_delete');
         $body = Http::jsonBody();
         $type = strtolower(trim((string) ($body['type'] ?? 'notices')));
         if ($type !== 'notices') {
             Http::error('Only notices items can be deleted individually.', 422);
         }
-        $id = trim((string) ($body['id'] ?? ''));
+        $id = substr(trim(Http::bodyString($body, 'id')), 0, 160);
         if ($id === '') {
             Http::error('Notice id is required.', 422);
         }
         $file = self::ALLOWED_FEED_FILES[$type];
         $existing = $this->notes->readSafeJson($file) ?? [];
-        $filtered = array_values(array_filter(
-            $existing,
-            static fn (mixed $row): bool => !is_array($row) || (string) ($row['id'] ?? '') !== $id
-        ));
-        if (count($filtered) === count($existing)) {
-            Http::error('Notice item not found.', 404);
+        $softDeleted = false;
+        foreach ($existing as &$row) {
+            if (is_array($row) && (string) ($row['id'] ?? '') === $id && !in_array((string) ($row['status'] ?? ''), ['trash'], true)) {
+                $row['status'] = 'trash';
+                $row['deletedAt'] = gmdate('Y-m-d\TH:i:s\Z');
+                $row['deletedBy'] = (int) ($actor['id'] ?? 0);
+                $softDeleted = true;
+                break;
+            }
         }
-        if (!$this->notes->writeSafeJson($file, $filtered)) {
+        unset($row);
+        if (!$softDeleted) {
+            Http::error('Notice item not found or already trashed.', 404);
+        }
+        if (!$this->notes->writeSafeJson($file, $existing)) {
             Http::error('Failed to delete notice.', 500);
         }
-        AuditLogger::record($actor, 'feed.notice_delete', 'feed', $id, []);
-        Http::json(['ok' => true, 'id' => $id]);
+        AuditLogger::record($actor, 'feed.notice_delete', 'feed', $id, ['soft_delete' => true]);
+        Http::json(['ok' => true, 'id' => $id, 'status' => 'trash']);
     }
 
     /**
@@ -563,15 +722,15 @@ final class AdminController
      */
     public function saveTeam(): never
     {
-        $actor = RoleMiddleware::requireCapability('manage_teams');
+        $actor = RoleMiddleware::requireCan('teams.save');
         $body = Http::jsonBody();
 
-        $id = max(0, (int) ($body['id'] ?? 0));
-        $name = trim((string) ($body['name'] ?? ''));
-        $classId = strtolower(substr(trim((string) ($body['classId'] ?? 'class12')), 0, 24));
-        $subjectId = strtolower(substr(trim((string) ($body['subjectId'] ?? 'physics')), 0, 64));
-        $tier = strtolower(trim((string) ($body['tier'] ?? 'board')));
-        $maxMembers = max(2, min(500, (int) ($body['maxMembers'] ?? 50)));
+        $id = max(0, Http::bodyInt($body, 'id'));
+        $name = trim(Http::bodyString($body, 'name'));
+        $classId = strtolower(substr(trim(Http::bodyString($body, 'classId', 'class12')), 0, 24));
+        $subjectId = strtolower(substr(trim(Http::bodyString($body, 'subjectId', 'physics')), 0, 64));
+        $tier = strtolower(trim(Http::bodyString($body, 'tier', 'board')));
+        $maxMembers = max(2, min(500, Http::bodyInt($body, 'maxMembers', 50)));
 
         if (mb_strlen($name) < 2 || mb_strlen($name) > 120) {
             Http::error('Team name must be 2-120 characters.', 422);
@@ -655,9 +814,9 @@ final class AdminController
      */
     public function deleteTeam(): never
     {
-        $actor = RoleMiddleware::requireCapability('manage_teams');
+        $actor = RoleMiddleware::requireCan('teams.delete');
         $body = Http::jsonBody();
-        $id = max(0, (int) ($body['id'] ?? $body['teamId'] ?? 0));
+        $id = max(0, Http::bodyInt($body, 'id', Http::bodyInt($body, 'teamId')));
         if ($id <= 0) {
             Http::error('Valid team id required.', 422);
         }
@@ -676,8 +835,9 @@ final class AdminController
         RateLimitMiddleware::check('report_submit', 20);
         $user = AuthMiddleware::requireUser();
         $body = Http::jsonBody();
-        $targetType = in_array($body['targetType'] ?? '', ['mcq', 'chapter', 'team', 'other'], true) ? (string) $body['targetType'] : 'mcq';
-        $message = substr(trim((string) ($body['message'] ?? '')), 0, 1000);
+        $rawTargetType = Http::bodyString($body, 'targetType');
+        $targetType = in_array($rawTargetType, ['mcq', 'chapter', 'team', 'other'], true) ? $rawTargetType : 'mcq';
+        $message = substr(trim(Http::bodyString($body, 'message')), 0, 1000);
         if (mb_strlen($message) < 5) {
             Http::error('Please describe the issue (at least 5 characters).', 422);
         }
@@ -688,10 +848,10 @@ final class AdminController
         )->execute([
             ':rid' => (int) $user['id'],
             ':tt' => $targetType,
-            ':sid' => substr(trim((string) ($body['subjectId'] ?? '')), 0, 64),
-            ':chid' => max(0, (int) ($body['chapterId'] ?? 0)),
-            ':iref' => substr(trim((string) ($body['itemRef'] ?? '')), 0, 160),
-            ':reason' => substr(trim((string) ($body['reason'] ?? 'mistake')), 0, 80),
+            ':sid' => substr(trim(Http::bodyString($body, 'subjectId')), 0, 64),
+            ':chid' => max(0, Http::bodyInt($body, 'chapterId')),
+            ':iref' => substr(trim(Http::bodyString($body, 'itemRef')), 0, 160),
+            ':reason' => substr(trim(Http::bodyString($body, 'reason', 'mistake')), 0, 80),
             ':msg' => $message,
         ]);
         Http::json(['ok' => true, 'reportId' => (int) $pdo->lastInsertId()], 201);
@@ -699,7 +859,7 @@ final class AdminController
 
     public function reports(): never
     {
-        RoleMiddleware::requireCapability('moderate_reports');
+        RoleMiddleware::requireCan('reports.list');
         $status = strtolower(trim((string) ($_GET['status'] ?? '')));
         $sql = 'SELECT r.id, r.target_type, r.subject_id, r.chapter_id, r.item_ref, r.reason, r.message, r.status, r.resolution_note, r.created_at,
                        u.name AS reporter_name
@@ -718,7 +878,7 @@ final class AdminController
 
     public function resolveReport(): never
     {
-        $actor = RoleMiddleware::requireCapability('moderate_reports');
+        $actor = RoleMiddleware::requireCan('reports.resolve');
         $body = Http::jsonBody();
         $id = (int) ($body['reportId'] ?? 0);
         $st = strtolower(trim((string) ($body['status'] ?? 'resolved')));
@@ -736,7 +896,7 @@ final class AdminController
 
     public function auditLogs(): never
     {
-        RoleMiddleware::requireAnyCapability(['manage_options', 'manage_users']);
+        RoleMiddleware::requireCan('audit.logs');
         $logs = Database::pdo()->query(
             'SELECT l.id, l.actor_user_id, l.actor_role, l.action, l.target_type, l.target_id, l.details_json, l.created_at,
                     u.name AS actor_name

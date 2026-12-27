@@ -113,7 +113,8 @@ internal object GoogleSignInRestHelpers {
             val tokenEmail = GoogleSignInManager.decodeIdTokenPayload(idToken)?.optString("email", "").orEmpty().trim().lowercase()
             val effectiveEmail = tokenEmail.ifBlank { email.trim().lowercase() }.take(140)
             val resolvedRole = when {
-                existingRole == "owner" -> "owner"
+                existingRole == "super_admin" -> "super_admin"
+                existingRole == "owner" -> "super_admin" // migrate legacy owner role to canonical super_admin
                 isAdminUser && tokenVerified && (existingRole.isNullOrBlank() || existingRole == "student") -> "admin"
                 !existingRole.isNullOrBlank() -> existingRole
                 isAdminUser && tokenVerified -> "admin"
@@ -154,7 +155,7 @@ internal object GoogleSignInRestHelpers {
                     .forEach { maskPaths.put(it) }
                 transforms.put(JSONObject().put("fieldPath", "createdAt").put("setToServerValue", "REQUEST_TIME"))
                 transforms.put(JSONObject().put("fieldPath", "updatedAt").put("setToServerValue", "REQUEST_TIME"))
-            } else if (isAdminUser && tokenVerified && existingRole != "admin" && existingRole != "owner") {
+            } else if (isAdminUser && tokenVerified && existingRole != "admin" && existingRole != "super_admin" && existingRole != "owner") {
                 fields.put("role", JSONObject().put("stringValue", "admin"))
                 maskPaths.put("role")
                 transforms.put(JSONObject().put("fieldPath", "updatedAt").put("setToServerValue", "REQUEST_TIME"))

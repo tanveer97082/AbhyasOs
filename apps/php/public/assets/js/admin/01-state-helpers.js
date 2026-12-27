@@ -10,6 +10,7 @@ const SECTION_TITLES = {
   appearance: 'Appearance & Flags',
   tools: 'Tools & Backup',
   settings: 'Settings',
+  builder: 'Page Builder',
 };
 
 const CAP_DESC = {
@@ -39,6 +40,10 @@ const ICONS = {
   save: '<path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"/><polyline points="17 21 17 13 7 13 7 21"/><polyline points="7 3 7 8 15 8"/>',
   external: '<path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/>',
   file: '<path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/>',
+  arrowUp: '<polyline points="18 15 12 9 6 15"/>',
+  arrowDown: '<polyline points="6 9 12 15 18 9"/>',
+  undo: '<path d="M21 12a9 9 0 0 0-9-9 9 9 0 0 0-6 2.1"/><path d="M3 12h18"/><polyline points="21 12 15 18 21 24"/>',
+  redo: '<path d="M3 12a9 9 0 0 1 9-9 9 9 0 0 1 6 2.1"/><path d="M21 12H3"/><polyline points="3 12 9 18 3 24"/>',
 };
 
 const SECTION_TITLES_HI = {
@@ -53,6 +58,7 @@ const SECTION_TITLES_HI = {
   appearance: 'फ़ीचर फ्लैग्स',
   tools: 'टूल्स और बैकअप',
   settings: 'सेटिंग्स',
+  builder: 'पेज बिल्डर',
 };
 
 const ADMIN_I18N = {
@@ -63,6 +69,9 @@ const ADMIN_I18N = {
     quick_mcqs: 'Tag MCQ Bank',
     quick_feeds: 'Publish Notice',
     quick_teams: 'New Team Test',
+    cmd_palette_title: 'Command Palette',
+    cmd_palette_desc: 'Quick jump to chapters, users, settings, notices, and admin tasks',
+    cmd_palette_empty: 'No matching admin sections',
     ready: 'Ready',
     signIn: 'Sign In',
     logOut: 'Log Out',
@@ -95,6 +104,9 @@ const ADMIN_I18N = {
     tax_topic_code: 'Topic Code',
     tax_remove: 'Remove',
     tax_add_subtopic: '+ Subtopic',
+    tax_move_up: 'Move up',
+    tax_move_down: 'Move down',
+    tax_order_updated: 'Topic order updated.',
     cms_no_chapters: 'No matching chapters',
     cms_chars: 'chars',
     pg_prev: 'Prev',
@@ -108,6 +120,16 @@ const ADMIN_I18N = {
     kpi_pending_reports: 'Pending Reports',
     kpi_active_teams: 'Active Teams',
     kpi_avg_accuracy: 'Avg Accuracy',
+    kpi_notices: 'Total Notices',
+    // Dashboard panel labels
+    dashboard_panel_quick_notice: 'Quick Notice',
+    dashboard_panel_recent_activity: 'Recent Activity',
+    dashboard_panel_recent_activity_desc: 'Admin, CMS, and moderation actions.',
+    dashboard_panel_pending_reports: 'Pending Reports',
+    dashboard_panel_pending_reports_desc: 'Flagged questions & mistakes awaiting moderation.',
+    dashboard_order_label: 'Panel order',
+    dashboard_reorder_title: 'Reorder panel',
+    dashboard_order_updated: 'Panel order saved.',
     // Dashboard
     dashboard_quick_notice: 'Quick Notice',
     dashboard_quick_notice_desc: 'Publish an official BSEB, NEET, or JEE update straight to student feeds.',
@@ -132,6 +154,12 @@ const ADMIN_I18N = {
     cms_publish_status: 'Publish Status',
     cms_status_published: 'Published',
     cms_status_draft: 'Draft',
+    cms_status_in_review: 'In Review',
+    cms_status_approved: 'Approved',
+    cms_status_scheduled: 'Scheduled',
+    cms_status_archived: 'Archived',
+    cms_status_trash: 'Trash',
+    cms_publish_at: 'Publish At',
     cms_overview: 'Chapter Overview',
     cms_lang_hi: 'Primary / Hindi HTML',
     cms_lang_en: 'English HTML',
@@ -315,11 +343,19 @@ const ADMIN_I18N = {
     appearance_save: 'Save Feature Flags',
     // Tools & Backup
     tools_backup_title: 'Database Backup & Export',
-    tools_backup_desc: 'Exports users (without password hashes), roles, settings, teams, reports, and recent audit logs.',
+    tools_backup_desc: 'Full backup of database (users without password hashes, roles, settings, teams, reports, audit logs), notes/content files, media metadata, page builder layout, and theme config.',
     tools_download_backup: 'Download Backup JSON',
     tools_restore_title: 'Restore / Import JSON',
-    tools_restore_desc: 'Restores settings, custom roles, teams, and report statuses from a valid backup JSON.',
+    tools_restore_desc: 'Restore settings, custom roles, teams, report statuses, layout, theme, notes/content, and media metadata from a verified backup JSON. Select which sections to restore.',
     tools_restore_btn: 'Restore / Import JSON',
+    tools_preview_title: 'Backup restore preview',
+    tools_preview_confirm: 'Confirm restore',
+    tools_section_database: 'Database (users, roles, teams, reports, audit logs)',
+    tools_section_settings: 'Settings (feature flags & branding)',
+    tools_section_layouts: 'Page builder layout',
+    tools_section_theme: 'Theme config',
+    tools_section_notes_content: 'Notes & content files',
+    tools_section_media: 'Media metadata (binaries not restorable)',
     tools_health_title: 'Data Health Check',
     tools_health_desc: 'Runtime driver and required notes_data files.',
     tools_audit_title: 'Audit Logs',
@@ -343,6 +379,70 @@ const ADMIN_I18N = {
     settings_hi: 'Hindi (हिंदी)',
     settings_en: 'English',
     settings_save: 'Save Settings',
+    // Page Builder (sub-phase 5.1)
+    builder_title: 'Page Builder',
+    builder_desc: 'Compose pages from widgets — drag blocks onto the canvas, arrange them, and save.',
+    builder_widgets: 'Widgets',
+    builder_outline: 'Outline / Layers',
+    builder_canvas_empty: 'Empty canvas. Add a widget from the palette to begin composing.',
+    builder_block_settings: 'Block settings',
+    builder_no_selection: 'Select a block on the canvas to edit its properties.',
+    builder_undo: 'Undo (Ctrl+Z)',
+    builder_redo: 'Redo (Ctrl+Y)',
+    builder_preview_desktop: 'Desktop',
+    builder_preview_tablet: 'Tablet',
+    builder_preview_mobile: 'Mobile',
+    builder_save: 'Save Layout',
+    builder_publish: 'Publish',
+    builder_saving: 'Saving layout…',
+    builder_saved: 'Layout saved.',
+    builder_save_failed: 'Failed to save layout.',
+    builder_published: 'Layout published.',
+    builder_publish_failed: 'Failed to publish layout.',
+    builder_delete: 'Delete block',
+    builder_delete_confirm: 'Delete this block?',
+    builder_undone: 'Undone.',
+    builder_redone: 'Redone.',
+    builder_block_added: 'Block added.',
+    builder_block_removed: 'Block removed.',
+    // Widget types (palette labels)
+    widget_heading: 'Heading',
+    widget_richtext: 'Rich Text',
+    widget_image: 'Image',
+    widget_button: 'Button',
+    widget_card: 'Card',
+    widget_iconlist: 'Icon List',
+    widget_notice: 'Notice / Banner',
+    widget_subjectgrid: 'Subject / Exam Grid',
+    widget_faq: 'FAQ',
+    widget_cta: 'Call to Action',
+    // Block property labels
+    prop_text: 'Text',
+    prop_title: 'Title',
+    prop_body: 'Body',
+    prop_level: 'Level',
+    prop_align: 'Align',
+    prop_url: 'Link URL',
+    prop_alt: 'Alt Text',
+    prop_width: 'Width',
+    prop_variant: 'Variant',
+    prop_kind: 'Notice type',
+    prop_message: 'Message',
+    prop_question: 'Question',
+    prop_answer: 'Answer',
+    prop_button_text: 'Button text',
+    prop_class: 'Class',
+    prop_subject: 'Subject',
+    prop_items: 'Items (comma-separated)',
+    align_left: 'Left',
+    align_center: 'Center',
+    align_right: 'Right',
+    variant_primary: 'Primary',
+    variant_outline: 'Outline',
+    variant_ghost: 'Ghost',
+    notice_info: 'Info',
+    notice_warn: 'Warning',
+    notice_danger: 'Danger',
     // Auth Gate
     auth_setup_title: 'First-Run Super Admin Setup',
     auth_setup_desc: 'No Super Admin exists yet. Create the owner account to lock this setup form.',
@@ -366,6 +466,9 @@ const ADMIN_I18N = {
     quick_mcqs: 'MCQ बैंक टैग करें',
     quick_feeds: 'सूचना प्रकाशित करें',
     quick_teams: 'नया टीम टेस्ट',
+    cmd_palette_title: 'कमांड पैलेट',
+    cmd_palette_desc: 'अध्याय, उपयोगकर्ता, सेटिंग्स, सूचनाएं और प्रशासनिक कार्यों पर तेज़ी से जाएं',
+    cmd_palette_empty: 'कोई मेल खाता प्रशासनिक अनुभाग नहीं',
     ready: 'तैयार',
     signIn: 'साइन इन',
     logOut: 'लॉग आउट',
@@ -398,6 +501,9 @@ const ADMIN_I18N = {
     tax_topic_code: 'विषय कोड',
     tax_remove: 'हटाएं',
     tax_add_subtopic: '+ उप-विषय',
+    tax_move_up: 'ऊपर ले जाएं',
+    tax_move_down: 'नीचे ले जाएं',
+    tax_order_updated: 'विषय क्रम अपडेट किया गया.',
     cms_no_chapters: 'कोई मेल खाता अध्याय नहीं',
     cms_chars: 'वर्ण',
     pg_prev: 'पिछला',
@@ -411,6 +517,16 @@ const ADMIN_I18N = {
     kpi_pending_reports: 'लंबित रिपोर्टें',
     kpi_active_teams: 'सक्रिय टीमें',
     kpi_avg_accuracy: 'औसत सटीकता',
+    kpi_notices: 'कुल सूचनाएं',
+    // Dashboard panel labels
+    dashboard_panel_quick_notice: 'त्वरित सूचना',
+    dashboard_panel_recent_activity: 'हाल की गतिविधि',
+    dashboard_panel_recent_activity_desc: 'एडमिन, सीएमएस और मॉडरेशन क्रियाएं।',
+    dashboard_panel_pending_reports: 'लंबित रिपोर्टें',
+    dashboard_panel_pending_reports_desc: 'मॉडरेशन की प्रतीक्षा में झंडाबद्ध प्रश्न और गलतियां।',
+    dashboard_order_label: 'पैनल क्रम',
+    dashboard_reorder_title: 'पैनल पुन: क्रमित करें',
+    dashboard_order_updated: 'पैनल क्रम सहेजा गया।',
     // Dashboard
     dashboard_quick_notice: 'त्वरित सूचना',
     dashboard_quick_notice_desc: 'आधिकारिक बीएसईबी, नीट, या जेईई अपडेट सीधे छात्र फीड्स पर प्रकाशित करें।',
@@ -435,6 +551,12 @@ const ADMIN_I18N = {
     cms_publish_status: 'प्रकाशन स्थिति',
     cms_status_published: 'प्रकाशित',
     cms_status_draft: 'ड्राफ़्ट',
+    cms_status_in_review: 'समीक्षा में',
+    cms_status_approved: 'स्वीकृत',
+    cms_status_scheduled: 'निर्धारित',
+    cms_status_archived: 'संग्रहीत',
+    cms_status_trash: 'कचरा',
+    cms_publish_at: 'प्रकाशन समय',
     cms_overview: 'अध्याय अवलोकन',
     cms_lang_hi: 'प्राथमिक / हिन्दी एचटीएमएल',
     cms_lang_en: 'अंग्रेज़ी एचटीएमएल',
@@ -618,11 +740,19 @@ const ADMIN_I18N = {
     appearance_save: 'फीचर फ़्लैग सहेजें',
     // Tools & Backup
     tools_backup_title: 'डेटाबेस बैकअप और निर्यात',
-    tools_backup_desc: 'उपयोगकर्ता (पासवर्ड हैश के बिना), भूमिकाएँ, सेटिंग्स, टीमें, रिपोर्टें और हाल के ऑडिट लॉग निर्यात करता है।',
+    tools_backup_desc: 'पूरा बैकअप: डेटाबेस (उपयोगकर्ता बिना पासवर्ड हैश, भूमिकाएँ, सेटिंग्स, टीमें, रिपोर्ट, ऑडिट लॉग), नोट्स/सामग्री फ़ाइलें, मीडिया मेटाडेटा, पेज बिल्डर लेआउट और थीम कॉन्फ़िग।',
     tools_download_backup: 'बैकअप जेसन डाउनलोड करें',
     tools_restore_title: 'बहाल करें / जेसन आयात करें',
-    tools_restore_desc: 'एक वैध बैकअप जेसन से सेटिंग्स, कस्टम भूमिकाएँ, टीमें और रिपोर्ट स्थितियाँ बहाल करता है।',
+    tools_restore_desc: 'सत्यापित बैकअप जेसन से सेटिंग्स, कस्टम भूमिकाएँ, टीमें, रिपोर्ट स्थितियाँ, लेआउट, थीम, नोट्स/सामग्री और मीडिया मेटाडेटा बहाल करें। बहाल करने वाले अनुभाग चुनें।',
     tools_restore_btn: 'बहाल करें / जेसन आयात करें',
+    tools_preview_title: 'बैकअप बहाली पूर्वावलोकन',
+    tools_preview_confirm: 'बहाली की पुष्टि करें',
+    tools_section_database: 'डेटाबेस (उपयोगकर्ता, भूमिकाएँ, टीमें, रिपोर्ट, ऑडिट लॉग)',
+    tools_section_settings: 'सेटिंग्स (फीचर फ़्लैग और ब्रांडिंग)',
+    tools_section_layouts: 'पेज बिल्डर लेआउट',
+    tools_section_theme: 'थीम कॉन्फ़िग',
+    tools_section_notes_content: 'नोट्स और सामग्री फ़ाइलें',
+    tools_section_media: 'मीडिया मेटाडेटा (बाइनरी बहाल नहीं किए जा सकते)',
     tools_health_title: 'डेटा स्वास्थ्य जांच',
     tools_health_desc: 'रनटाइम ड्राइवर और आवश्यक नोट्स_डेटा फ़ाइलें।',
     tools_audit_title: 'ऑडिट लॉग',
@@ -646,6 +776,70 @@ const ADMIN_I18N = {
     settings_hi: 'हिन्दी (हिन्दी)',
     settings_en: 'अंग्रेज़ी',
     settings_save: 'सेटिंग्स सहेजें',
+    // Page Builder (sub-phase 5.1)
+    builder_title: 'पेज बिल्डर',
+    builder_desc: 'विजेट्स से पेज बनाएं — ब्लॉक्स को कैनवस पर खींचें, व्यवस्थित करें और सहेजें।',
+    builder_widgets: 'विजेट',
+    builder_outline: 'रूपरेखा / परतें',
+    builder_canvas_empty: 'खाली कैनवस. रचना शुरू करने के लिए पैलेट से एक विजेट जोड़ें।',
+    builder_block_settings: 'ब्लॉक सेटिंग्स',
+    builder_no_selection: 'गुण संपादित करने के लिए कैनवस पर कोई ब्लॉक चुनें।',
+    builder_undo: 'पूर्ववत करें (Ctrl+Z)',
+    builder_redo: 'फिर से करें (Ctrl+Y)',
+    builder_preview_desktop: 'डेस्कटॉप',
+    builder_preview_tablet: 'टैबलेट',
+    builder_preview_mobile: 'मोबाइल',
+    builder_save: 'लेआउट सहेजें',
+    builder_publish: 'प्रकाशित करें',
+    builder_saving: 'लेआउट सहेजा जा रहा है…',
+    builder_saved: 'लेआउट सहेजा गया।',
+    builder_save_failed: 'लेआउट सहेजने में विफल।',
+    builder_published: 'लेआउट प्रकाशित किया गया।',
+    builder_publish_failed: 'प्रकाशित करने में विफल।',
+    builder_delete: 'ब्लॉक हटाएं',
+    builder_delete_confirm: 'इस ब्लॉक को हटाएं?',
+    builder_undone: 'पूर्ववत किया गया।',
+    builder_redone: 'फिर से किया गया।',
+    builder_block_added: 'ब्लॉक जोड़ा गया।',
+    builder_block_removed: 'ब्लॉक हटाया गया।',
+    // Widget types (palette labels)
+    widget_heading: 'शीर्षक',
+    widget_richtext: 'रिच टेक्स्ट',
+    widget_image: 'छवि',
+    widget_button: 'बटन',
+    widget_card: 'कार्ड',
+    widget_iconlist: 'आइकन सूची',
+    widget_notice: 'सूचना / बैनर',
+    widget_subjectgrid: 'विषय / परीक्षा ग्रिड',
+    widget_faq: 'एफएक्यू',
+    widget_cta: 'कार्रवाई का आह्वान',
+    // Block property labels
+    prop_text: 'पाठ',
+    prop_title: 'शीर्षक',
+    prop_body: 'मुख्य भाग',
+    prop_level: 'स्तर',
+    prop_align: 'संरेखण',
+    prop_url: 'लिंक यूआरएल',
+    prop_alt: 'वैकल्पिक पाठ',
+    prop_width: 'चौड़ाई',
+    prop_variant: 'प्रकार',
+    prop_kind: 'सूचना प्रकार',
+    prop_message: 'संदेश',
+    prop_question: 'प्रश्न',
+    prop_answer: 'उत्तर',
+    prop_button_text: 'बटन पाठ',
+    prop_class: 'कक्षा',
+    prop_subject: 'विषय',
+    prop_items: 'आइटम (अल्पविराम से अलग करें)',
+    align_left: 'बायां',
+    align_center: 'केंद्र',
+    align_right: 'दायां',
+    variant_primary: 'प्राथमिक',
+    variant_outline: 'आउटलाइन',
+    variant_ghost: 'भूतिया',
+    notice_info: 'जानकारी',
+    notice_warn: 'चेतावनी',
+    notice_danger: 'खतरा',
     // Auth Gate
     auth_setup_title: 'प्रथम-रन सुपर एडमिन सेटअप',
     auth_setup_desc: 'अभी तक कोई सुपर एडमिन मौजूद नहीं है। इस सेटअप फॉर्म को लॉक करने के लिए मालिक खाता बनाएं।',
@@ -666,10 +860,11 @@ const ADMIN_I18N = {
 
 // In-memory state (login persists via HttpOnly PHP session cookie; zero tokens in web storage)
 let authToken = null;
-let csrfToken = null;
+let csrfToken = document.querySelector('meta[name="csrf-token"]')?.getAttribute('content') || null;
 let currentUser = null;
 let allowedTabs = [];
 let currentCaps = [];
+let currentCan = {};
 let allRoles = [];
 let allCapabilities = [];
 let activeTab = 'dashboard';
@@ -677,6 +872,62 @@ let uiLang = 'en';
 try { uiLang = localStorage.getItem('abhyas_lang') === 'hi' ? 'hi' : 'en'; } catch { /* ignore */ }
 
 function t(key) { const d = ADMIN_I18N[uiLang] || ADMIN_I18N.en; return d[key] ?? ADMIN_I18N.en[key] ?? key; }
+
+// Client-side mirror of the server `can(...)` action rules exposed via
+// /api/admin/overview (`overview.can`). UI hide/show for individual actions
+// should derive from this same set, never from a client-guessed role.
+function can(action) {
+  return !!currentCan[action];
+}
+
+// ---- Dashboard panel & KPI role config (sub-phase 1.5) ----
+// Canonical dashboard panel ids. Default order here; admins may override via sessionStorage.
+const DASHBOARD_PANELS = [
+  { id: 'quick-notice', labelKey: 'dashboard_panel_quick_notice', cap: 'manage_options' },
+  { id: 'recent-activity', labelKey: 'dashboard_panel_recent_activity', cap: null },   // visible to all staff
+  { id: 'pending-reports', labelKey: 'dashboard_panel_pending_reports', cap: 'moderate_reports' },
+];
+
+// Canonical KPI strip cards. cap: capability required to show the card (null = always show).
+const DASHBOARD_KPIS = [
+  { key: 'users', labelKey: 'kpi_total_students', cap: 'manage_users' },
+  { key: 'notices', labelKey: 'kpi_notices', cap: 'publish_chapters' },
+  { key: 'activeTeachers', labelKey: 'kpi_active_teachers', cap: 'manage_users' },
+  { key: 'indexedChapters', labelKey: 'kpi_indexed_chapters', cap: 'edit_chapters' },
+  { key: 'pendingReports', labelKey: 'kpi_pending_reports', cap: 'moderate_reports' },
+  { key: 'teams', labelKey: 'kpi_active_teams', cap: 'manage_teams' },
+  { key: 'todayQuizzes', labelKey: 'kpi_today_quizzes', cap: 'view_analytics' },
+  { key: 'avgAccuracyPct', labelKey: 'kpi_avg_accuracy', cap: 'view_analytics', pct: true },
+];
+
+const DASHBOARD_ORDER_KEY = 'admin:dashboard:panelOrder';
+
+function loadDashboardPanelOrder() {
+  try {
+    const raw = sessionStorage.getItem(DASHBOARD_ORDER_KEY);
+    const ids = raw ? JSON.parse(raw) : null;
+    if (Array.isArray(ids) && ids.length) {
+      const known = new Set(DASHBOARD_PANELS.map((p) => p.id));
+      const filtered = ids.filter((id) => known.has(id));
+      // Append any known panels missing from the saved order (end, default relative order).
+      for (const p of DASHBOARD_PANELS) {
+        if (!filtered.includes(p.id)) filtered.push(p.id);
+      }
+      return filtered;
+    }
+  } catch {
+    /* ignore storage errors */
+  }
+  return DASHBOARD_PANELS.map((p) => p.id);
+}
+
+function persistDashboardPanelOrder(ids) {
+  try {
+    sessionStorage.setItem(DASHBOARD_ORDER_KEY, JSON.stringify(ids));
+  } catch {
+    /* ignore storage errors */
+  }
+}
 
 // Catalog state for cascading Class -> Subject -> Chapter selectors
 const subjectsCache = {};
@@ -712,6 +963,64 @@ let userStatusFilter = '';
 let userPage = 1;
 const USERS_PER_PAGE = 12;
 let userSearchTimer = null;
+
+// ---- Persistent List State (sessionStorage) ----
+// Preserves search, filters, sorting, and pagination per panel across refresh
+// and back navigation. Keyed by panel id, e.g. admin:list:users.
+const LIST_STATE_PREFIX = 'admin:list:';
+
+const ListState = {
+  key(panelId) {
+    return LIST_STATE_PREFIX + panelId;
+  },
+  save(panelId, patch) {
+    try {
+      const existing = this.load(panelId) || {};
+      const merged = { ...existing, ...patch, updatedAt: Date.now() };
+      sessionStorage.setItem(this.key(panelId), JSON.stringify(merged));
+    } catch {
+      /* ignore storage errors */
+    }
+  },
+  load(panelId) {
+    try {
+      const raw = sessionStorage.getItem(this.key(panelId));
+      return raw ? JSON.parse(raw) : null;
+    } catch {
+      return null;
+    }
+  },
+  clear(panelId) {
+    try {
+      sessionStorage.removeItem(this.key(panelId));
+    } catch {
+      /* ignore */
+    }
+  },
+  clearAll() {
+    try {
+      for (let i = 0; i < sessionStorage.length; i++) {
+        const k = sessionStorage.key(i);
+        if (k && String(k).startsWith(LIST_STATE_PREFIX)) {
+          sessionStorage.removeItem(k);
+        }
+      }
+    } catch {
+      /* ignore */
+    }
+  },
+};
+
+// Pending restored list state applied before a panel's load function runs.
+// Keyed by panel id; holds { search, filter, tier, page, ... }.
+const listRestorePending = {};
+
+function restoreListState(panelId) {
+  const saved = ListState.load(panelId);
+  if (!saved) return null;
+  listRestorePending[panelId] = saved;
+  return saved;
+}
 
 // Modal state
 let confirmCallback = null;

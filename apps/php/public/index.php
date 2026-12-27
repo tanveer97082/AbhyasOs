@@ -27,6 +27,7 @@ require_once dirname(__DIR__) . '/autoload.php';
 use App\Config\Database;
 use App\Config\Env;
 use App\Controllers\AdminController;
+use App\Controllers\AiController;
 use App\Controllers\AnalyticsController;
 use App\Controllers\AuthController;
 use App\Controllers\CmsController;
@@ -68,6 +69,18 @@ $path = '/' . trim((string) ($rawPath ?: '/'), '/');
 if ($path === '//') {
     $path = '/';
 }
+
+// PERFORMANCE TARGETS (sub-phase 4.4 — Caching and list performance):
+//   - Dashboard KPI endpoint  (GET /api/admin/overview): < 300 ms p95, short-TTL
+//     file cache (90 s) + ETag/304, so repeated COUNT-query scans are cached.
+//   - Search endpoints: < 200 ms p95.
+//   - List endpoints (GET /api/v1/notes, /mcqs, /media, /users, /reports): < 300 ms p95,
+//     with API-side pagination (?page, ?limit) and server-side filtering
+//     (?q, ?status, ?role, ?subject). limit/offset is applied at the query level
+//     for DB-backed lists (users, reports) and server-side for file-backed lists.
+//   - Read-heavy /api/v1/notices, /theme, /builder and legacy /api/subjects,
+//     /api/taxonomy: ETag + Cache-Control (max-age + stale-while-revalidate) so
+//     repeated dataset scans are cached; 304 responses avoid re-sending the body.
 
 // Versioned API Routing — /api/v1/* (stable contracts alongside legacy /api/*)
 if ($path === '/api/v1' || str_starts_with($path, '/api/v1/')) {
@@ -216,6 +229,9 @@ if ($path === '/api' || str_starts_with($path, '/api/')) {
         $method === 'GET' && $path === '/api/admin/reports' => (new AdminController())->reports(),
         $method === 'POST' && $path === '/api/admin/reports/resolve' => (new AdminController())->resolveReport(),
         $method === 'GET' && $path === '/api/admin/audit-logs' => (new AdminController())->auditLogs(),
+        $method === 'GET' && $path === '/api/admin/ai/settings' => (new AiController())->getSettings(),
+        $method === 'POST' && $path === '/api/admin/ai/settings' => (new AiController())->saveSettings(),
+        $method === 'POST' && $path === '/api/admin/ai/run' => (new AiController())->runTask(),
 
         // wp-admin CMS, Bulk MCQ Tagger, Taxonomy & Media/Ebooks
         $method === 'GET' && $path === '/api/admin/content/chapter-full' => (new CmsController())->getChapterFull(),

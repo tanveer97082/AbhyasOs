@@ -7,6 +7,7 @@ use App\Support\Http;
 /** @var array<int, array<string, mixed>> $subjects */
 $subjectCount = count($subjects);
 ?>
+<link rel="stylesheet" href="<?= Http::esc(assetUrl('/assets/css/01-base-rtl-and-dashboard-mobile.css')) ?>" media="screen">
 <section class="hero">
   <div>
     <p class="eyebrow">AbhyasOS · Oracle Cloud PHP Portal</p>
@@ -17,7 +18,7 @@ $subjectCount = count($subjects);
     </p>
     <div class="actions no-print">
       <a class="btn btn-primary" href="/notes">Open Notes Reader</a>
-      <a class="btn" href="/cbt">Start CBT Exam</a>
+      <a class="btn btn-primary" href="/cbt">Start CBT Exam</a>
       <a class="btn btn-ghost" href="/team">Join Team Hub</a>
     </div>
   </div>
@@ -44,7 +45,20 @@ $subjectCount = count($subjects);
 <section class="section">
   <div class="section-head">
     <h2>Browse Subjects</h2>
-    <select id="dashClassFilter" class="select-sm" aria-label="Filter by class">
+    <!-- Mobile: horizontally scrollable pill strip; hidden select kept for JS -->
+    <div class="class-selector-pills-mobile" id="dashClassFilterPills" aria-label="Filter by class" role="grid">
+      <?php foreach (Catalog::all() as $cls): ?>
+        <div class="class-selector-pill <?= $cls['id'] === 'class12' ? 'active' : '' ?>" 
+             data-value="<?= Http::esc($cls['id']) ?>" 
+             role="button"
+             tabindex="0"
+             aria-label="<?= Http::esc($cls['label']) ?>">
+          <?= Http::esc($cls['label']) ?>
+        </div>
+      <?php endforeach; ?>
+    </div>
+    <!-- Hidden select kept for JS change listeners -->
+    <select id="dashClassFilter" class="select-sm" aria-label="Filter by class" style="display:none;">
       <?php foreach (Catalog::all() as $cls): ?>
         <option value="<?= Http::esc($cls['id']) ?>"<?= $cls['id'] === 'class12' ? ' selected' : '' ?>>
           <?= Http::esc($cls['label']) ?>
@@ -52,7 +66,40 @@ $subjectCount = count($subjects);
       <?php endforeach; ?>
     </select>
   </div>
-  <div id="dashSubjectsGrid" class="subject-grid">
+
+  <script type="text/javascript">
+    // Handle pill clicks for mobile class selector
+    document.addEventListener('DOMContentLoaded', function() {
+      const pills = document.querySelectorAll('#dashClassFilterPills .class-selector-pill');
+      const hiddenSelect = document.getElementById('dashClassFilter');
+
+      if (pills.length > 0 && hiddenSelect) {
+        pills.forEach(pill => {
+          pill.addEventListener('click', function() {
+            const value = this.getAttribute('data-value');
+            if (hiddenSelect.querySelector(`option[value="${value}"]`)) {
+              hiddenSelect.value = value;
+              hiddenSelect.dispatchEvent(new Event('change', { bubbles: true }));
+            }
+          });
+
+          pill.addEventListener('keydown', function(e) {
+            if (e.key === 'Enter' || e.key === ' ') {
+              e.preventDefault();
+              this.click();
+            }
+          });
+        });
+
+        if (hiddenSelect.value === '') {
+          const firstPill = pills[0];
+          if (firstPill) {
+            firstPill.click();
+          }
+        }
+      }
+    });
+  </script>
     <div class="card empty-state" data-i18n="loadingSubjects">Loading subjects…</div>
   </div>
 </section>

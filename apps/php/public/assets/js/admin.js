@@ -2566,7 +2566,7 @@ function bindCmsEvents() {
   }
 
   function showToast(message, type = 'ok') {
-    const region = $('#('wpToastRegion')');
+    const region = document.getElementById('wpToastRegion');
     if (!region) return;
     const typeClass = type === 'error' ? 'wp-btn-danger' : 'wp-btn-primary';
     const icon = type === 'error' ? 'svgIcon("x")' : 'svgIcon("check-circle")';
@@ -2617,7 +2617,7 @@ function bindCmsEvents() {
       const failCount = data.results.filter(r => !r.ok).length;
       const msg = okCount > 0 ? `Updated ${okCount} chapter${okCount !== 1 ? 's' : ''}` : '';
       if (failCount > 0) {
-        showToast(`${failCount} chapter${failCount !== 1 ? 's' } failed.`, 'error');
+        showToast(`${failCount} chapter${failCount !== 1 ? 's' : ''} failed.`, 'error');
       }
       if (msg) showToast(msg, 'ok');
       loadChapterCms();
@@ -5343,7 +5343,7 @@ boot();
         input = el('select');
         for (var o = 0; o < field.options.length; o++) {
           var opt = field.options[o];
-          input.appendChild(el('option', { value: opt, text: t(opt === 'left' ? 'align_left' : opt === 'center' ? 'align_center' : opt === 'right' ? 'align_right' : opt)), selected: opt === String(val) });
+          input.appendChild(el('option', { value: opt, text: t(opt === 'left' ? 'align_left' : opt === 'center' ? 'align_center' : opt === 'right' ? 'align_right' : opt), selected: opt === String(val) }));
         }
         input.addEventListener('change', makePropsUpdater(block.id, field.key));
       } else {

@@ -617,8 +617,8 @@ object AdminPanelManager {
             if (!SAFE_CLASS_SUBJECT_REGEX.matches(cleanClass) || !SAFE_CLASS_SUBJECT_REGEX.matches(cleanSubject)) {
                 throw IllegalArgumentException("Invalid class or subject.")
             }
-            val query = "class=${URLEncoder.encode(cleanClass, \"UTF-8\")}" +
-                "&subject=${URLEncoder.encode(cleanSubject, \"UTF-8\")}" +
+            val query = "class=${URLEncoder.encode(cleanClass, "UTF-8")}" +
+                "&subject=${URLEncoder.encode(cleanSubject, "UTF-8")}" +
                 "&chapterId=$cleanChapterId"
             val conn = (URL("$PHP_BASE_URL/api/admin/content/chapter-full?$query").openConnection() as HttpURLConnection).apply {
                 requestMethod = "GET"

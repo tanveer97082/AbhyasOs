@@ -796,7 +796,7 @@ function bindCmsEvents() {
   }
 
   function showToast(message, type = 'ok') {
-    const region = $('#('wpToastRegion')');
+    const region = document.getElementById('wpToastRegion');
     if (!region) return;
     const typeClass = type === 'error' ? 'wp-btn-danger' : 'wp-btn-primary';
     const icon = type === 'error' ? 'svgIcon("x")' : 'svgIcon("check-circle")';
@@ -847,7 +847,7 @@ function bindCmsEvents() {
       const failCount = data.results.filter(r => !r.ok).length;
       const msg = okCount > 0 ? `Updated ${okCount} chapter${okCount !== 1 ? 's' : ''}` : '';
       if (failCount > 0) {
-        showToast(`${failCount} chapter${failCount !== 1 ? 's' } failed.`, 'error');
+        showToast(`${failCount} chapter${failCount !== 1 ? 's' : ''} failed.`, 'error');
       }
       if (msg) showToast(msg, 'ok');
       loadChapterCms();

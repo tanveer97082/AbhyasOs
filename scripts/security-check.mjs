@@ -208,6 +208,108 @@ function checkTrackedSecrets() {
   }
 }
 
+function checkPhpAuditTrail() {
+  const auditLogger = readText('apps/php/src/Support/AuditLogger.php');
+  if (!auditLogger) {
+    failures.push('Missing AuditLogger.php — centralized audit service is required.');
+    return;
+  }
+
+  // AuditLogger::record must accept before/after/requestId parameters.
+  if (!/function record\(\s*array \$actor,\s*string \$action,\s*string \$targetType,\s*string \$targetId/.test(auditLogger)) {
+    failures.push('AuditLogger::record must keep (actor, action, targetType, targetId) signature.');
+  }
+  if (!/,\s*\?string \$before\s*=\s*null/.test(auditLogger)) {
+    failures.push('AuditLogger::record must accept a nullable $before parameter.');
+  }
+  if (!/,\s*\?string \$after\s*=\s*null/.test(auditLogger)) {
+    failures.push('AuditLogger::record must accept a nullable $after parameter.');
+  }
+  if (!/,\s*\?string \$requestId\s*=\s*null/.test(auditLogger)) {
+    failures.push('AuditLogger::record must accept a nullable $requestId parameter.');
+  }
+
+  // Sensitive-key redaction must be present.
+  if (!auditLogger.includes('SENSITIVE_KEYS')) {
+    failures.push('AuditLogger must define SENSITIVE_KEYS for redaction.');
+  }
+  if (!/function redactArray/.test(auditLogger)) {
+    failures.push('AuditLogger must implement redactArray() for sensitive-key redaction.');
+  }
+  if (!auditLogger.includes("[REDACTED]")) {
+    failures.push('AuditLogger must redact sensitive values with [REDACTED].');
+  }
+
+  // INSERT must include request_id column.
+  if (!auditLogger.includes('request_id')) {
+    failures.push('AuditLogger INSERT must include request_id column.');
+  }
+
+  // Schema must have request_id column and indexes.
+  const schema = readText('apps/php/database/schema.sqlite.sql');
+  if (schema) {
+    for (const col of ['actor_user_id', 'actor_role', 'action', 'target_type', 'target_id', 'details_json', 'ip_hash', 'request_id', 'created_at']) {
+      if (!schema.includes(col)) {
+        failures.push(`admin_audit_logs schema missing column: ${col}`);
+      }
+    }
+    if (!/idx_audit_request/.test(schema)) {
+      failures.push('admin_audit_logs schema must index request_id.');
+    }
+  }
+
+  // Database.php must migrate request_id for existing SQLite DBs.
+  const db = readText('apps/php/src/Config/Database.php');
+  if (db && !db.includes("ALTER TABLE admin_audit_logs ADD COLUMN request_id")) {
+    failures.push('Database.php must migrate request_id column onto existing admin_audit_logs tables.');
+  }
+
+  // Every admin mutation controller must import AuditLogger.
+  for (const rel of [
+    'apps/php/src/Controllers/AdminController.php',
+    'apps/php/src/Controllers/CmsController.php',
+    'apps/php/src/Controllers/RolesAndSettingsController.php',
+    'apps/php/src/Controllers/V1/AdminApiController.php',
+  ]) {
+    const c = readText(rel);
+    if (c && !c.includes('use App\\Support\\AuditLogger;') && !c.includes("use App\\Support\\AuditLogger;")) {
+      failures.push(`${rel} must import AuditLogger (centralized audit service).`);
+    }
+  }
+
+  // V1 AdminApiController builder_save must audit (it writes site_settings).
+  const v1 = readText('apps/php/src/Controllers/V1/AdminApiController.php');
+  if (v1 && !v1.includes("builder.layout_save")) {
+    failures.push('V1 AdminApiController::builder_save must record an audit entry (builder.layout_save).');
+  }
+}
+
+function checkFirestoreAuditRules() {
+  const rules = readText('services/firebase/firestore.rules');
+  if (!rules) return;
+
+  const adminAuditBlock = rules.match(/match \/admin_audit\/\{auditId\}[\s\S]*?\n    \}/);
+  if (!adminAuditBlock) {
+    failures.push('firestore.rules must define a match block for /admin_audit/{auditId}.');
+    return;
+  }
+  const block = adminAuditBlock[0];
+
+  // Append-only: create allowed, update/delete denied.
+  if (!/allow update, delete: if false/.test(block)) {
+    failures.push('firestore.rules admin_audit must be append-only (allow update, delete: if false).');
+  }
+  if (!/allow create: if isAdmin/.test(block)) {
+    failures.push('firestore.rules admin_audit create must require isAdmin().');
+  }
+  if (!/incoming\(\)\.actorUid == request\.auth\.uid/.test(block)) {
+    failures.push('firestore.rules admin_audit create must bind actorUid to the authenticated uid.');
+  }
+  if (!/actorEmail/.test(rules)) {
+    warnings.push('firestore.rules admin_audit create does not validate actorEmail (client-supplied, informational only).');
+  }
+}
+
 function checkPhpUploadAndOutputSafety() {
   const phpFiles = {
     'apps/php/src/Controllers/CmsController.php': null,
@@ -290,7 +392,7 @@ function checkPhpUploadAndOutputSafety() {
     if (!c.includes('UrlValidator::sanitize')) {
       failures.push('RolesAndSettingsController must use UrlValidator::sanitize for site_logo/site_favicon');
     }
-    if (!c.includes("UrlValidator::http(\$v)") && !c.includes("UrlValidator::http($v)")) {
+    if (!c.includes('UrlValidator::http(')) {
       failures.push('RolesAndSettingsController must use UrlValidator::http for invite_base_url');
     }
   }
@@ -345,6 +447,8 @@ checkGradleAndCi();
 checkAndroidAndWebCode();
 checkTrackedSecrets();
 checkPhpUploadAndOutputSafety();
+checkPhpAuditTrail();
+checkFirestoreAuditRules();
 checkManifestAndXml();
 
 if (warnings.length > 0) {

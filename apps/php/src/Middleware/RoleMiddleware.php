@@ -220,7 +220,7 @@ final class RoleMiddleware
         if ($caps === []) {
             return [];
         }
-        $tabs = ['dashboard'];
+        $tabs = ['dashboard', 'ai'];
         if (in_array('edit_chapters', $caps, true) || in_array('publish_chapters', $caps, true)) {
             $tabs[] = 'chapters';
             $tabs[] = 'media';

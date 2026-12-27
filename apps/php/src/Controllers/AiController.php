@@ -207,6 +207,111 @@ final class AiController
     }
 
     /**
+     * POST /api/admin/ai/cron-run (super_admin only)
+     */
+    public function triggerCron(): never
+    {
+        $actor = RoleMiddleware::requireSuperAdmin();
+        $script = dirname(__DIR__, 2) . '/bin/cron-sync-exams.php';
+        if (!is_file($script)) {
+            Http::error('Cron sync script not found on server.', 404);
+        }
+
+        $phpBin = defined('PHP_BINARY') && PHP_BINARY !== '' ? PHP_BINARY : 'php';
+        // Avoid calling php-fpm as CLI binary when running under FPM
+        if (str_contains(basename($phpBin), 'fpm')) {
+            $phpBin = 'php';
+        }
+
+        $cmd = escapeshellarg($phpBin) . ' ' . escapeshellarg($script) . ' 2>&1';
+        $outputLines = [];
+        $exitCode = 1;
+        exec($cmd, $outputLines, $exitCode);
+
+        $feedPath = dirname(__DIR__, 2) . '/public/uploads/latest_notifications.json';
+        $count = 0;
+        if (is_file($feedPath)) {
+            $feed = json_decode((string) file_get_contents($feedPath), true);
+            $count = is_array($feed['items'] ?? null) ? count($feed['items']) : 0;
+        }
+
+        AuditLogger::record($actor, 'ai.cron_run', 'cron', 'exams', [
+            'exit_code' => $exitCode,
+            'feed_count' => $count,
+        ], null, 'manual trigger');
+
+        Http::json([
+            'ok' => $exitCode === 0,
+            'exit_code' => $exitCode,
+            'feed_count' => $count,
+            'log' => implode("\n", $outputLines),
+        ], $exitCode === 0 ? 200 : 500);
+    }
+
+    /**
+     * POST /api/admin/ai/publish-notice (super_admin only)
+     * Body: { title, summary?, url?, target_exam?, category?, priority? }
+     */
+    public function publishPopupNotice(): never
+    {
+        $actor = RoleMiddleware::requireSuperAdmin();
+        $body = Http::readJson();
+
+        $title = substr(trim((string) ($body['title'] ?? '')), 0, 220);
+        if ($title === '') {
+            Http::error('Notice title is required.', 422);
+        }
+        $summary = substr(trim((string) ($body['summary'] ?? '')), 0, 400);
+        $rawUrl = trim((string) ($body['url'] ?? ''));
+        $url = $rawUrl !== '' ? UrlValidator::http($rawUrl) : 'https://abhyasos.dpdns.org/feeds';
+        if ($rawUrl !== '' && $url === '') {
+            Http::error('Invalid notice URL.', 422);
+        }
+        $targetExam = strtolower(trim((string) ($body['target_exam'] ?? 'all')));
+        $category = strtolower(trim((string) ($body['category'] ?? 'exam_notice')));
+        $priority = ($body['priority'] ?? 'normal') === 'high' ? 'high' : 'normal';
+
+        $feedPath = dirname(__DIR__, 2) . '/public/uploads/latest_notifications.json';
+        $items = [];
+        if (is_file($feedPath)) {
+            $decoded = json_decode((string) file_get_contents($feedPath), true);
+            if (is_array($decoded['items'] ?? null)) {
+                $items = $decoded['items'];
+            }
+        }
+
+        $nowIso = gmdate('c');
+        $newItem = [
+            'id' => substr(hash('sha256', $title . '|' . $nowIso), 0, 16),
+            'title' => $title,
+            'summary' => $summary,
+            'url' => $url,
+            'source' => 'AbhyasOS Admin',
+            'source_id' => 'admin-ai',
+            'target_exam' => $targetExam ?: 'all',
+            'category' => $category ?: 'exam_notice',
+            'priority' => $priority,
+            'created_at' => $nowIso,
+        ];
+
+        $merged = array_slice(array_merge([$newItem], $items), 0, 30);
+        @mkdir(dirname($feedPath), 0755, true);
+        file_put_contents($feedPath, json_encode([
+            'updated_at' => $nowIso,
+            'count' => count($merged),
+            'items' => $merged,
+        ], JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE));
+
+        AuditLogger::record($actor, 'ai.publish_notice', 'notice', $newItem['id'], $newItem, null, $title);
+
+        Http::json([
+            'ok' => true,
+            'item' => $newItem,
+            'count' => count($merged),
+        ]);
+    }
+
+    /**
      * @return array{0: ?string, 1: ?string}
      */
     private function callOpenAiCompatible(string $baseUrl, string $apiKey, string $model, string $system, string $prompt): array

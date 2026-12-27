@@ -347,6 +347,99 @@ async function registerServiceWorker() {
   } catch { /* ignore */ }
 }
 
+function matchExamTarget(clsId, targetExam) {
+  const t = String(targetExam || 'all').toLowerCase();
+  if (!t || t === 'all') return true;
+  const c = String(clsId || 'class12').toLowerCase();
+  if (c.includes('neet')) return ['neet', 'competitive', 'iiser_iat'].includes(t);
+  if (c.includes('jee')) return ['jee', 'competitive', 'iiser_iat'].includes(t);
+  if (c.includes('cbse')) return ['cbse', 'jee', 'neet', 'competitive'].includes(t);
+  if (c === 'class11' || c === 'class12') return ['bseb', 'jee', 'neet', 'competitive', 'iiser_iat'].includes(t);
+  if (/class(6|7|8|9|10)/.test(c)) return ['under10_entrance', 'bseb', 'cbse'].includes(t);
+  return true;
+}
+
+function showExamPopupBanner(item) {
+  const region = document.getElementById('appToastRegion');
+  if (!region || !item || region.querySelector('[data-exam-popup="1"]')) return;
+
+  const isHi = medium === 'hi';
+  const card = el('div', {
+    class: 'toast toast-update',
+    role: 'status',
+    'data-exam-popup': '1',
+  });
+  const textWrap = el('div', { class: 'toast-update-msg' });
+  const badge = el('strong', {
+    text: `${item.badge || 'Exam Alert'}${item.source ? ` • ${item.source}` : ''}: `,
+  });
+  const headline = el('span', { text: String(item.title || '').slice(0, 120) });
+  textWrap.appendChild(badge);
+  textWrap.appendChild(headline);
+
+  const actions = el('div', { class: 'toast-update-actions' });
+  if (item.url && /^https?:\/\//i.test(item.url)) {
+    const viewLink = el('a', {
+      href: item.url,
+      target: '_blank',
+      rel: 'noopener noreferrer',
+      class: 'btn btn-sm btn-primary toast-update-btn',
+      text: isHi ? 'खोलें' : 'View',
+    });
+    actions.appendChild(viewLink);
+  }
+  const dismissBtn = el('button', {
+    type: 'button',
+    class: 'btn btn-sm btn-ghost toast-update-dismiss',
+    'aria-label': isHi ? 'बंद करें' : 'Dismiss',
+    text: '×',
+  });
+
+  const markSeen = () => {
+    try {
+      const seen = JSON.parse(localStorage.getItem('abhyasos_seen_popup_ids') || '[]');
+      if (Array.isArray(seen) && item.id && !seen.includes(item.id)) {
+        seen.unshift(item.id);
+        localStorage.setItem('abhyasos_seen_popup_ids', JSON.stringify(seen.slice(0, 50)));
+      }
+    } catch { /* ignore */ }
+  };
+
+  dismissBtn.addEventListener('click', () => {
+    markSeen();
+    card.classList.remove('is-open');
+    setTimeout(() => card.remove(), 200);
+  });
+
+  actions.appendChild(dismissBtn);
+  card.appendChild(textWrap);
+  card.appendChild(actions);
+  region.appendChild(card);
+  requestAnimationFrame(() => card.classList.add('is-open'));
+}
+
+async function checkTargetedExamPopup() {
+  try {
+    const res = await fetch('/uploads/latest_notifications.json', { cache: 'no-cache' });
+    if (!res.ok) return;
+    const data = await res.json();
+    const items = Array.isArray(data?.items) ? data.items : [];
+    if (!items.length) return;
+
+    let seen = [];
+    try {
+      const parsed = JSON.parse(localStorage.getItem('abhyasos_seen_popup_ids') || '[]');
+      if (Array.isArray(parsed)) seen = parsed;
+    } catch { /* ignore */ }
+
+    const activeCls = (typeof currentClass !== 'undefined' && currentClass) || localStorage.getItem('abhyasos_class') || 'class12';
+    const match = items.find((it) => it && it.id && !seen.includes(it.id) && matchExamTarget(activeCls, it.target_exam));
+    if (match) {
+      showExamPopupBanner(match);
+    }
+  } catch { /* ignore offline or absent feed */ }
+}
+
 // Boot: restore persistent HttpOnly PHP session cookie automatically across page refreshes
 async function bootApp() {
   initChrome();
@@ -357,6 +450,7 @@ async function bootApp() {
   initCookieBanner();
   ensureUrduFontLoaded();
   registerServiceWorker();
+  setTimeout(checkTargetedExamPopup, 1500);
 
   const page = document.body.dataset.page;
   if (page === 'dashboard') initDashboard();

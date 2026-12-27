@@ -1205,3 +1205,63 @@ table.wp-table { width: 100%; border-collapse: collapse; font-size: 13px; backgr
   .wp-builder-header .wp-seg-btn { flex: 1; text-align: center; font-size: 13px; }
   .wp-builder-header .wp-btn { width: 100%; }
 }
+
+/* ===== Page Builder widgets (sub-phase 5.2 — first-party widgets) ===== */
+.wp-widget { display: block; color: var(--wp-text); }
+.wp-widget a { color: var(--wp-primary); text-decoration: underline; }
+
+/* Selection outline (spec: .wp-block--selected) */
+.wp-block--selected { border-color: var(--wp-primary) !important; background: #fbfdff !important; box-shadow: 0 0 0 3px var(--wp-primary-ring) !important; }
+
+/* --- heading --- */
+.wp-widget-heading { margin: 0 0 8px; line-height: 1.35; }
+.wp-widget-heading[contenteditable="true"] { outline: none; }
+.wp-widget-heading[contenteditable="true"]:focus { box-shadow: 0 0 0 2px var(--wp-primary); border-radius: var(--wp-radius-sm); }
+
+/* --- rich text --- */
+.wp-widget-richtext { line-height: 1.55; }
+.wp-widget-richtext p { margin: 0 0 8px; }
+.wp-widget-richtext:empty::before { content: attr(data-placeholder); color: var(--wp-muted); }
+
+/* --- image --- */
+.wp-widget-image img { display: inline-block; }
+.wp-widget-image-caption { font-size: 12.5px; color: var(--wp-text-secondary); margin-top: 6px; }
+
+/* --- button --- */
+.wp-widget-button { width: auto; cursor: pointer; }
+
+/* --- card --- */
+.wp-widget-card { overflow: hidden; }
+.wp-widget-card img { display: block; }
+
+/* --- icon list --- */
+.wp-widget-iconlist li { margin-bottom: 6px; }
+
+/* --- notice / banner --- */
+.wp-widget-notice { display: flex; align-items: flex-start; gap: 8px; padding: 10px 12px; border-radius: var(--wp-radius-sm); font-size: 13.5px; line-height: 1.45; border: 1px solid transparent; }
+.wp-widget-notice .wp-notice-message { color: var(--wp-text); flex: 1; min-width: 0; }
+.wp-notice--info { background: var(--wp-info-bg, #e7f5ff); border-color: var(--wp-info-border, #bfe3ff); color: var(--wp-info-text, #0c4a6e); }
+.wp-notice--warn { background: var(--wp-warn-bg, #fffbeb); border-color: var(--wp-warn-border, #fde3a8); color: var(--wp-warn-text, #7c3a12); }
+.wp-notice--danger { background: var(--wp-danger-bg, #fee2e2); border-color: var(--wp-danger-border, #fecaca); color: var(--wp-danger-text, #7f1d1d); }
+.wp-notice--success { background: var(--wp-success-bg, #ecfdf5); border-color: var(--wp-success-border, #a7f3d0); color: var(--wp-success-text, #065f46); }
+.wp-badge-success { background: var(--wp-success, #10b981); color: #fff; }
+
+/* --- subject / exam grid --- */
+.wp-widget-subjectgrid { display: grid; gap: 10px; }
+.wp-widget-subject-chip { border: 1px solid var(--wp-border); border-radius: var(--wp-radius-sm); background: var(--wp-surface); padding: 10px 8px; text-align: center; font-size: 13px; color: var(--wp-text); }
+
+/* --- FAQ accordion --- */
+.wp-widget-faq { display: flex; flex-direction: column; gap: 6px; }
+.wp-widget-faq-item { border: 1px solid var(--wp-border); border-radius: var(--wp-radius-sm); background: var(--wp-surface); overflow: hidden; }
+.wp-widget-faq-q { font-weight: 600; padding: 8px 10px; color: var(--wp-text); cursor: pointer; }
+.wp-widget-faq-q:hover { background: var(--wp-surface-sub); }
+.wp-widget-faq-a { padding: 0 10px 10px; color: var(--wp-text-secondary); font-size: 13.5px; }
+
+/* --- call to action --- */
+.wp-widget-cta { overflow: hidden; }
+
+/* Builder widget canvas: mobile stack */
+@media (max-width: 600px) {
+  .wp-widget-subjectgrid { grid-template-columns: 1fr !important; }
+  .wp-widget-notice { font-size: 13px; padding: 8px 10px; }
+}

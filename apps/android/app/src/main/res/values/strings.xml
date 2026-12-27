@@ -224,4 +224,21 @@
     <string name="widget_subjectgrid">Subject Grid</string>
     <string name="widget_faq">FAQ</string>
     <string name="widget_cta">Call to Action</string>
+    <string name="prop_text">Text</string>
+    <string name="prop_title">Title</string>
+    <string name="prop_body">Body</string>
+    <string name="prop_level">Level</string>
+    <string name="prop_align">Align</string>
+    <string name="prop_url">Link URL</string>
+    <string name="prop_alt">Alt Text</string>
+    <string name="prop_width">Width</string>
+    <string name="prop_variant">Variant</string>
+    <string name="prop_kind">Notice type</string>
+    <string name="prop_message">Message</string>
+    <string name="prop_question">Question</string>
+    <string name="prop_answer">Answer</string>
+    <string name="prop_button_text">Button text</string>
+    <string name="prop_class">Class</string>
+    <string name="prop_subject">Subject</string>
+    <string name="prop_items">Items</string>
 </resources>

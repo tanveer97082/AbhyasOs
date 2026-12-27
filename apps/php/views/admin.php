@@ -20,6 +20,7 @@ function adminSvgIcon(string $name, string $class = 'wp-svg'): string
         'appearance' => '<circle cx="12" cy="12" r="3"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="M4.93 4.93l1.41 1.41"/><path d="M17.66 17.66l1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="M6.34 17.66l-1.41 1.41"/><path d="M19.07 4.93l-1.41 1.41"/>',
         'tools' => '<path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>',
         'settings' => '<line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="1" y1="14" x2="7" y2="14"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="17" y1="16" x2="23" y2="16"/>',
+        'ai' => '<path d="M12 2a4 4 0 0 1 4 4v2h2a4 4 0 0 1 0 8h-2v2a4 4 0 0 1-8 0v-2H6a4 4 0 0 1 0-8h2V6a4 4 0 0 1 4-4z"/><circle cx="9.5" cy="11.5" r="1"/><circle cx="14.5" cy="11.5" r="1"/>',
         'menu' => '<line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/>',
         'plus' => '<line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/>',
         'external' => '<path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/>',
@@ -65,6 +66,7 @@ $menuItems = [
     ['id' => 'appearance', 'label' => 'Appearance & Flags', 'group' => 'System'],
     ['id' => 'tools', 'label' => 'Tools & Backup', 'group' => 'System'],
     ['id' => 'settings', 'label' => 'Settings', 'group' => 'System'],
+    ['id' => 'ai', 'label' => 'AI Console', 'group' => 'System'],
     ['id' => 'builder', 'label' => 'Page Builder', 'group' => 'System'],
 ];
 
@@ -874,6 +876,141 @@ $classOptions = [
             </button>
           </div>
         </form>
+      </section>
+
+      <!-- 12. AI Console (OpenCode BYO / Super Admin Global + Exam Cron Control) -->
+      <section class="wp-panel" data-wp-panel="ai" hidden>
+        <div class="wp-grid-2">
+          <form id="wpAiSettingsForm" class="wp-card wp-stack">
+            <div class="wp-card-head">
+              <div>
+                <h2>AI &amp; Model Configuration</h2>
+                <p class="wp-muted">Configure an OpenAI-compatible endpoint (OpenCode / OpenRouter / custom) and switch models anytime. Keys stay masked on server.</p>
+              </div>
+            </div>
+            <div class="wp-seg" id="wpAiScopeSeg" role="tablist" aria-label="AI settings scope">
+              <button type="button" class="wp-seg-btn is-active" data-ai-scope="personal">My Personal Key</button>
+              <button type="button" class="wp-seg-btn" id="wpAiGlobalScopeBtn" data-ai-scope="global" hidden>Global &amp; Cron (Super Admin)</button>
+            </div>
+            <label class="wp-field">
+              <span>OpenAI-Compatible Base URL</span>
+              <input type="url" id="wpAiBaseUrl" name="base_url" placeholder="https://openrouter.ai/api/v1" />
+            </label>
+            <div class="wp-grid-2">
+              <label class="wp-field">
+                <span>Free Model Preset</span>
+                <select id="wpAiModelPreset">
+                  <option value="">-- Pick preset or enter custom --</option>
+                </select>
+              </label>
+              <label class="wp-field">
+                <span>Active Model ID</span>
+                <input type="text" id="wpAiModelInput" name="model" placeholder="deepseek/deepseek-r1:free" maxlength="140" />
+              </label>
+            </div>
+            <label class="wp-field">
+              <span>API Key <small id="wpAiKeyStatus" class="wp-muted">(Not set)</small></span>
+              <input type="password" id="wpAiApiKey" name="api_key" placeholder="sk-... (leave blank to keep existing key)" autocomplete="new-password" />
+            </label>
+            <div id="wpAiGlobalOnlyFields" class="wp-stack" hidden>
+              <label class="wp-field">
+                <span>Optional Gemini API Key Fallback <small id="wpAiGeminiStatus" class="wp-muted">(Not set)</small></span>
+                <input type="password" id="wpAiGeminiKey" name="gemini_api_key" placeholder="AIza... (optional for cron &amp; news summaries)" autocomplete="new-password" />
+              </label>
+              <label class="wp-row-start" style="gap:8px; cursor:pointer;">
+                <input type="checkbox" id="wpAiAutoPublish" name="auto_publish" />
+                <span>Auto-format &amp; publish cron exam notices with AI</span>
+              </label>
+            </div>
+            <div class="wp-row-end" style="gap:8px;">
+              <button type="button" id="wpAiCronBtn" class="wp-btn wp-btn-ghost" hidden>
+                <?= adminSvgIcon('refresh', 'wp-svg wp-svg-sm') ?><span>Run Exam Cron Now</span>
+              </button>
+              <button type="submit" class="wp-btn wp-btn-primary">
+                <?= adminSvgIcon('save', 'wp-svg wp-svg-sm') ?><span>Save AI Settings</span>
+              </button>
+            </div>
+          </form>
+
+          <div class="wp-card wp-stack">
+            <div class="wp-card-head">
+              <div>
+                <h2>AI Runner &amp; News Publisher</h2>
+                <p class="wp-muted">Run tasks with your selected model, summarize exam notices, or push popup alerts directly to students.</p>
+              </div>
+            </div>
+            <div class="wp-row-start" style="flex-wrap:wrap; gap:6px;">
+              <button type="button" class="wp-btn wp-btn-ghost wp-btn-sm" data-ai-preset="Format recent BSEB, CBSE, JEE, NEET, IISER, Navodaya and Sainik School notices into crisp 1-line headlines + Hinglish student summaries.">Format Notices</button>
+              <button type="button" class="wp-btn wp-btn-ghost wp-btn-sm" data-ai-preset="Create 3 important board-level Physics MCQs with 4 options and short explanations in Hindi &amp; English.">Draft MCQs</button>
+              <button type="button" class="wp-btn wp-btn-ghost wp-btn-sm" data-ai-preset="Write a concise registration reminder popup alert (Title + 1-line summary) for NEET &amp; JEE aspirants.">Registration Alert</button>
+            </div>
+            <form id="wpAiRunForm" class="wp-stack">
+              <label class="wp-field">
+                <span>Prompt / Task</span>
+                <textarea id="wpAiPrompt" rows="4" required placeholder="Ask AI to format notices, draft study cards, summarize updates, etc..."></textarea>
+              </label>
+              <div class="wp-row-end">
+                <button type="submit" id="wpAiRunBtn" class="wp-btn wp-btn-primary">Run AI</button>
+              </div>
+            </form>
+            <label class="wp-field">
+              <span>Output <small id="wpAiProviderLabel" class="wp-muted"></small></span>
+              <textarea id="wpAiOutput" rows="5" readonly placeholder="AI response will appear here..."></textarea>
+            </label>
+            <div id="wpAiPublishWrap" class="wp-stack" hidden>
+              <div class="wp-divider"></div>
+              <h3>Publish Direct Popup Notice (Super Admin)</h3>
+              <form id="wpAiPublishNoticeForm" class="wp-stack">
+                <label class="wp-field">
+                  <span>Headline (max 140 chars)</span>
+                  <input type="text" id="wpAiNoticeTitle" maxlength="140" required placeholder="JEE Main 2027 Registration Open — Apply Before Deadline" />
+                </label>
+                <label class="wp-field">
+                  <span>1-Line Summary</span>
+                  <input type="text" id="wpAiNoticeSummary" maxlength="260" placeholder="NTA has opened JEE Main online forms. Tap to view official circular." />
+                </label>
+                <div class="wp-grid-3">
+                  <label class="wp-field">
+                    <span>Target Exam</span>
+                    <select id="wpAiNoticeTarget">
+                      <option value="all">All Students</option>
+                      <option value="bseb">BSEB (Board)</option>
+                      <option value="cbse">CBSE (Board)</option>
+                      <option value="jee">JEE</option>
+                      <option value="neet">NEET</option>
+                      <option value="iiser_iat">IISER IAT</option>
+                      <option value="competitive">All Competitive</option>
+                      <option value="under10_entrance">JNVST / Sainik / U10</option>
+                    </select>
+                  </label>
+                  <label class="wp-field">
+                    <span>Category</span>
+                    <select id="wpAiNoticeCat">
+                      <option value="registration">Registration</option>
+                      <option value="admit_card">Admit Card</option>
+                      <option value="result">Result</option>
+                      <option value="exam_notice">Exam Notice</option>
+                    </select>
+                  </label>
+                  <label class="wp-field">
+                    <span>Priority</span>
+                    <select id="wpAiNoticePriority">
+                      <option value="high">High (Popup Alert)</option>
+                      <option value="normal">Normal</option>
+                    </select>
+                  </label>
+                </div>
+                <label class="wp-field">
+                  <span>Official URL</span>
+                  <input type="url" id="wpAiNoticeUrl" placeholder="https://abhyasos.dpdns.org/feeds" />
+                </label>
+                <div class="wp-row-end">
+                  <button type="submit" class="wp-btn wp-btn-primary">Publish Popup Notification</button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
       </section>
     </main>
   </div>

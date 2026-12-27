@@ -10,6 +10,7 @@ const SECTION_TITLES = {
   appearance: 'Appearance & Flags',
   tools: 'Tools & Backup',
   settings: 'Settings',
+  ai: 'AI Console',
   builder: 'Page Builder',
 };
 
@@ -58,6 +59,7 @@ const SECTION_TITLES_HI = {
   appearance: 'फ़ीचर फ्लैग्स',
   tools: 'टूल्स और बैकअप',
   settings: 'सेटिंग्स',
+  ai: 'AI कंसोल',
   builder: 'पेज बिल्डर',
 };
 
@@ -434,6 +436,9 @@ const ADMIN_I18N = {
     prop_class: 'Class',
     prop_subject: 'Subject',
     prop_items: 'Items (comma-separated)',
+    prop_caption: 'Caption',
+    prop_footer: 'Footer',
+    prop_cols: 'Columns',
     align_left: 'Left',
     align_center: 'Center',
     align_right: 'Right',
@@ -443,6 +448,7 @@ const ADMIN_I18N = {
     notice_info: 'Info',
     notice_warn: 'Warning',
     notice_danger: 'Danger',
+    notice_success: 'Success',
     // Auth Gate
     auth_setup_title: 'First-Run Super Admin Setup',
     auth_setup_desc: 'No Super Admin exists yet. Create the owner account to lock this setup form.',
@@ -831,6 +837,9 @@ const ADMIN_I18N = {
     prop_class: 'कक्षा',
     prop_subject: 'विषय',
     prop_items: 'आइटम (अल्पविराम से अलग करें)',
+    prop_caption: 'कैप्शन',
+    prop_footer: 'फुटर',
+    prop_cols: 'कॉलम',
     align_left: 'बायां',
     align_center: 'केंद्र',
     align_right: 'दायां',
@@ -840,6 +849,7 @@ const ADMIN_I18N = {
     notice_info: 'जानकारी',
     notice_warn: 'चेतावनी',
     notice_danger: 'खतरा',
+    notice_success: 'सफलता',
     // Auth Gate
     auth_setup_title: 'प्रथम-रन सुपर एडमिन सेटअप',
     auth_setup_desc: 'अभी तक कोई सुपर एडमिन मौजूद नहीं है। इस सेटअप फॉर्म को लॉक करने के लिए मालिक खाता बनाएं।',

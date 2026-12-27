@@ -22,6 +22,9 @@ if (PHP_SAPI !== 'cli') {
 
 $dryRun = in_array('--dry-run', $argv ?? [], true);
 $rootDir = dirname(__DIR__);
+if (is_file($rootDir . '/autoload.php')) {
+    require_once $rootDir . '/autoload.php';
+}
 $statePath = $rootDir . '/data/cron_seen_notices.json';
 $feedPath = $rootDir . '/public/uploads/latest_notifications.json';
 
@@ -230,6 +233,142 @@ foreach ($sources as $src) {
 if (empty($newItems)) {
     echo "[{$nowIso}] DONE: No new notices.\n";
     exit(0);
+}
+
+/**
+ * Optional AI polish: if global AI config has an API key (OpenAI-compatible or Gemini)
+ * and auto_publish is enabled, ask AI to format short, crisp headlines + 1-line summaries.
+ */
+$aiCfg = null;
+if (class_exists(\App\Config\Database::class)) {
+    try {
+        $pdo = \App\Config\Database::pdo();
+        $stmt = $pdo->prepare('SELECT setting_value FROM site_settings WHERE setting_key = :k LIMIT 1');
+        $stmt->execute([':k' => 'ai_global_config']);
+        $rawAi = $stmt->fetchColumn();
+        $dec = is_string($rawAi) ? json_decode($rawAi, true) : null;
+        if (is_array($dec)) {
+            $aiCfg = $dec;
+        }
+    } catch (\Throwable $e) {
+        // Safe fallback to rule-based formatting
+    }
+}
+
+$categoryLabels = [
+    'registration' => 'Registration',
+    'admit_card'   => 'Admit Card',
+    'result'       => 'Result',
+    'exam_notice'  => 'Exam Notice',
+];
+
+foreach ($newItems as &$ni) {
+    $ni['badge'] = $categoryLabels[$ni['category']] ?? 'Exam Notice';
+    $ni['priority'] = in_array($ni['category'], ['registration', 'admit_card', 'result'], true) ? 'high' : 'normal';
+    $ni['summary'] = $ni['source'] . ' — ' . ($categoryLabels[$ni['category']] ?? 'Official Update');
+}
+unset($ni);
+
+if (
+    !$dryRun
+    && is_array($aiCfg)
+    && !empty($aiCfg['auto_publish'])
+    && (
+        (!empty($aiCfg['base_url']) && !empty($aiCfg['api_key']) && !empty($aiCfg['model']))
+        || !empty($aiCfg['gemini_api_key'])
+    )
+) {
+    $batchPrompt = "Rewrite each exam notice into a crisp <=90-char headline and a helpful 1-line student summary (English/Hinglish). Respond ONLY with a valid JSON array of objects [{\"id\":\"...\",\"title\":\"...\",\"summary\":\"...\",\"priority\":\"high|normal\"}]:\n"
+        . json_encode(array_map(fn($x) => [
+            'id' => $x['id'],
+            'source' => $x['source'],
+            'category' => $x['category'],
+            'raw_title' => $x['title'],
+        ], $newItems), JSON_UNESCAPED_UNICODE);
+
+    $aiText = null;
+    if (!empty($aiCfg['base_url']) && !empty($aiCfg['api_key']) && !empty($aiCfg['model'])) {
+        $ep = rtrim((string) $aiCfg['base_url'], '/');
+        if (!str_ends_with($ep, '/chat/completions')) {
+            $ep .= '/chat/completions';
+        }
+        $ch = curl_init($ep);
+        if ($ch !== false) {
+            curl_setopt_array($ch, [
+                CURLOPT_POST => true,
+                CURLOPT_POSTFIELDS => json_encode([
+                    'model' => $aiCfg['model'],
+                    'messages' => [
+                        ['role' => 'system', 'content' => 'Return valid JSON only. No markdown fences.'],
+                        ['role' => 'user', 'content' => $batchPrompt],
+                    ],
+                    'temperature' => 0.2,
+                ]),
+                CURLOPT_RETURNTRANSFER => true,
+                CURLOPT_TIMEOUT => 30,
+                CURLOPT_HTTPHEADER => [
+                    'Content-Type: application/json',
+                    'Authorization: Bearer ' . $aiCfg['api_key'],
+                ],
+            ]);
+            $res = curl_exec($ch);
+            $code = (int) curl_getinfo($ch, CURLINFO_HTTP_CODE);
+            curl_close($ch);
+            if (is_string($res) && $code >= 200 && $code < 300) {
+                $d = json_decode($res, true);
+                $aiText = $d['choices'][0]['message']['content'] ?? null;
+            }
+        }
+    }
+
+    if (!is_string($aiText) && !empty($aiCfg['gemini_api_key'])) {
+        $ep = 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=' . rawurlencode((string) $aiCfg['gemini_api_key']);
+        $ch = curl_init($ep);
+        if ($ch !== false) {
+            curl_setopt_array($ch, [
+                CURLOPT_POST => true,
+                CURLOPT_POSTFIELDS => json_encode(['contents' => [['parts' => [['text' => $batchPrompt]]]]]),
+                CURLOPT_RETURNTRANSFER => true,
+                CURLOPT_TIMEOUT => 30,
+                CURLOPT_HTTPHEADER => ['Content-Type: application/json'],
+            ]);
+            $res = curl_exec($ch);
+            $code = (int) curl_getinfo($ch, CURLINFO_HTTP_CODE);
+            curl_close($ch);
+            if (is_string($res) && $code >= 200 && $code < 300) {
+                $d = json_decode($res, true);
+                $aiText = $d['candidates'][0]['content']['parts'][0]['text'] ?? null;
+            }
+        }
+    }
+
+    if (is_string($aiText) && trim($aiText) !== '') {
+        $cleanJson = preg_replace('/^```(?:json)?\s*|\s*```$/m', '', trim($aiText));
+        $parsed = json_decode((string) $cleanJson, true);
+        if (is_array($parsed)) {
+            $byId = [];
+            foreach ($parsed as $row) {
+                if (is_array($row) && !empty($row['id'])) {
+                    $byId[(string) $row['id']] = $row;
+                }
+            }
+            foreach ($newItems as &$ni) {
+                if (isset($byId[$ni['id']])) {
+                    if (!empty($byId[$ni['id']]['title'])) {
+                        $ni['title'] = substr(trim((string) $byId[$ni['id']]['title']), 0, 140);
+                    }
+                    if (!empty($byId[$ni['id']]['summary'])) {
+                        $ni['summary'] = substr(trim((string) $byId[$ni['id']]['summary']), 0, 260);
+                    }
+                    if (in_array($byId[$ni['id']]['priority'] ?? '', ['high', 'normal'], true)) {
+                        $ni['priority'] = $byId[$ni['id']]['priority'];
+                    }
+                }
+            }
+            unset($ni);
+            echo "[{$nowIso}] AI: Formatted " . count($byId) . " notice(s) cleanly.\n";
+        }
+    }
 }
 
 $merged = array_slice(array_merge($newItems, $feed), 0, 30);

@@ -343,6 +343,51 @@ internal fun MainActivity.fetchOrFallbackBsebNoticesJson(): String {
     val cacheFile = File(filesDir, "bseb_notices_cache.json")
     val combined = JSONArray()
 
+    // 0. Live Oracle PHP Cron Popup Notifications (abhyasos.dpdns.org)
+    runCatching {
+        val phpFeedUrl = "https://abhyasos.dpdns.org/uploads/latest_notifications.json"
+        val conn = openHttpsWithAllowlistRedirects(
+            startUrl = phpFeedUrl,
+            connectTimeoutMs = 4500,
+            readTimeoutMs = 4500,
+            isAllowed = { candidate ->
+                runCatching {
+                    val u = URL(candidate)
+                    u.protocol.equals("https", ignoreCase = true) &&
+                        u.host.lowercase(Locale.US) in setOf("abhyasos.dpdns.org", "www.abhyasos.dpdns.org")
+                }.getOrDefault(false)
+            }
+        )
+        try {
+            if (conn.responseCode in 200..299) {
+                val raw = readBoundedUtf8Text(conn, 256_000)
+                val items = JSONObject(raw).optJSONArray("items") ?: JSONArray()
+                for (i in 0 until items.length()) {
+                    val src = items.optJSONObject(i) ?: continue
+                    val title = src.optString("title", "").trim()
+                    val url = src.optString("url", "").trim()
+                    if (title.isBlank() || !url.startsWith("https://")) continue
+                    combined.put(JSONObject().apply {
+                        put("id", "php-${src.optString("id", i.toString())}")
+                        put("scope", src.optString("target_exam", "competitive"))
+                        put("trackIds", JSONArray().apply { put(src.optString("target_exam", "competitive")) })
+                        put("titleEn", title)
+                        put("titleHi", title)
+                        put("summaryEn", src.optString("summary", src.optString("source", "Official Notice")))
+                        put("summaryHi", src.optString("summary", src.optString("source", "Official Notice")))
+                        put("category", src.optString("badge", "Exam Notice"))
+                        put("officialSource", src.optString("source", "abhyasos.dpdns.org"))
+                        put("issuedDate", src.optString("created_at", "").take(10))
+                        put("url", url)
+                        put("priority", src.optString("priority", "normal"))
+                    })
+                }
+            }
+        } finally {
+            conn.disconnect()
+        }
+    }
+
     // 1. Live verified BSEB 2027 official repository feed (CORS-free native HTTPS)
     val remoteFeedUrl =
         "https://raw.githubusercontent.com/tanveer97082/AbhyasOs/main/public/notes_data/bseb_2027_notices.json"

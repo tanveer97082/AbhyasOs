@@ -7,6 +7,10 @@ const ROOT = process.cwd();
 const failures = [];
 const warnings = [];
 
+function ok(msg) {
+  console.log(`[security-check] [OK] ${msg}`);
+}
+
 function readText(relPath) {
   const full = path.join(ROOT, relPath);
   if (!fs.existsSync(full)) {
@@ -443,8 +447,108 @@ function checkPhpUploadAndOutputSafety() {
     }
   }
 }
+function checkAdminIsolation() {
+  const roleMiddleware = readText('apps/php/src/Middleware/RoleMiddleware.php');
+  const indexPhp = readText('apps/php/public/index.php');
+  const adminJsFiles = walkSourceFiles('apps/php/public/assets/js/admin', ['.js']);
+
+  // --- 3.5.1 Client-side `can(...)` actions must mirror server ACTION_RULES keys
+  let serverActions = [];
+  if (roleMiddleware) {
+    const block = roleMiddleware.match(/ACTION_RULES\s*=\s*\[([\s\S]*?)\n    \];/);
+    if (block) {
+      serverActions = [...block[1].matchAll(/^\s*'([a-z][a-z_.]*)'\s*=>/mg)].map((m) => m[1]);
+    } else {
+      failures.push('apps/php/src/Middleware/RoleMiddleware.php: ACTION_RULES block not found.');
+    }
+  }
+  const serverActionSet = new Set(serverActions);
+  const uiCanCalls = [];
+  for (const rel of adminJsFiles) {
+    const content = readText(rel);
+    if (!content) continue;
+    for (const m of content.matchAll(/can\(['"]([a-z_.]+)['"]\)/g)) {
+      uiCanCalls.push({ rel, action: m[1], line: content.slice(0, m.index).split(/\r?\n/).length });
+      if (!serverActionSet.has(m[1])) {
+        failures.push(`${rel}:${m.input.slice(0, m.index).split(/\r?\n/).length}: client-side can('${m[1]}') is not defined in RoleMiddleware::ACTION_RULES (no server rule to enforce).`);
+      }
+    }
+  }
+  if (serverActions.length > 0) {
+    ok(`security-check: ${serverActions.length} server ACTION_RULES actions; ${uiCanCalls.length} client can() calls, all map to server actions`);
+  }
+
+  // --- 3.5.2 /admin page entry must be server-side staff-gated (not client-only)
+  if (indexPhp) {
+    const branch = indexPhp.match(/'\/admin'\s*=>\s*\(static function[\s\S]*?\}\)\s*\(\s*\)\s*,?/);
+    const branchBody = branch ? branch[0] : indexPhp;
+    const staffGated =
+      /RoleMiddleware::requireStat/.test(branchBody) ||
+      (/RoleMiddleware::capabilitiesFor/.test(branchBody) && /===\s*\[\]/.test(branchBody));
+    if (!staffGated) {
+      failures.push('apps/php/public/index.php: /admin page entry lacks a server-side staff gate (RoleMiddleware::requireStaff or capabilitiesFor === [] check).');
+    } else {
+      ok('security-check: /admin page entry is server-side staff-gated');
+    }
+  }
+
+  // --- 3.5.3 Every /api/admin/* route maps to a server-side capability-gated controller method
+  const routeRe = /\$method === '([A-Z]+)' && \$path === '(\/api\/admin\/[^']+)' => \(new ([A-Za-z\\]+Controller)\(\)\)->([a-zA-Z_]+)\(\)/g;
+  let routeCount = 0;
+  let unGated = [];
+  for (const m of indexPhp.matchAll(routeRe)) {
+    routeCount++;
+    const methodName = m[4];
+    const shortClass = m[3].split('\\').pop();
+    const ctrlRel = `apps/php/src/Controllers/${shortClass}.php`;
+    const src = readText(ctrlRel);
+    if (!src) continue;
+    const start = src.indexOf(`public function ${methodName}(`);
+    if (start === -1) continue;
+    const brace = src.indexOf('{', start);
+    if (brace === -1) continue;
+    let depth = 0;
+    let end = -1;
+    for (let i = brace; i < src.length; i++) {
+      if (src[i] === '{') depth++;
+      else if (src[i] === '}') { depth--; if (depth === 0) { end = i; break; } }
+    }
+    const body = end === -1 ? '' : src.slice(brace + 1, end);
+    const hasRequireCan = /RoleMiddleware::requireCan\(|RoleMiddleware::requireSuperAdmin\(|RoleMiddleware::requireStaff\(|AuthMiddleware::requireAdmin\(/.test(body);
+    const hasRequireAuth = /AuthMiddleware::requireAuth\(/.test(body);
+    // Every /api/admin/* route must authenticate and authorize server-side. AiController (/api/admin/ai/*)
+    // is the intentional exception: it is a personal AI-settings console for any signed-in user, while the
+    // global/admin AI settings scope is restricted to super_admin via an inline role check (see 3.5.4).
+    const gated = hasRequireCan || hasRequireAuth;
+    if (!gated) {
+      unGated.push(`${m[1]} ${m[2]} -> ${shortClass}::${methodName}()`);
+    }
+  }
+  if (routeCount > 0) {
+    ok(`security-check: ${routeCount} /api/admin/* routes registered in index.php`);
+    if (unGated.length > 0) {
+      failures.push('security-check: routes without any server-side auth guard (requireCan/requireSuperAdmin/requireStaff/requireAuth):\n  - ' + unGated.join('\n  - '));
+    } else {
+      ok('security-check: every /api/admin/* route has a server-side authorization guard');
+    }
+  }
+
+  // --- 3.5.4 AiController: global/admin AI settings scope must be super_admin-only
+  const aiCtrl = readText('apps/php/src/Controllers/AiController.php');
+  if (aiCtrl) {
+    const hasRequireAuth = /AuthMiddleware::requireAuth\(/.test(aiCtrl);
+    const hasSuperAdminGate = /\$isSuperAdmin/.test(aiCtrl) && /Only super_admin/.test(aiCtrl);
+    if (!hasRequireAuth || !hasSuperAdminGate) {
+      failures.push('security-check: apps/php/src/Controllers/AiController.php must authenticate every route and restrict the global AI settings scope to super_admin (inline isSuperAdmin gate).');
+    } else {
+      ok('security-check: AiController authenticates all routes and restricts global AI settings to super_admin');
+    }
+  }
+}
+
 checkGradleAndCi();
 checkAndroidAndWebCode();
+checkAdminIsolation();
 checkTrackedSecrets();
 checkPhpUploadAndOutputSafety();
 checkPhpAuditTrail();

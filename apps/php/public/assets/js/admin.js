@@ -15,6 +15,7 @@ const SECTION_TITLES = {
   appearance: 'Appearance & Flags',
   tools: 'Tools & Backup',
   settings: 'Settings',
+  ai: 'AI Console',
   builder: 'Page Builder',
 };
 
@@ -63,6 +64,7 @@ const SECTION_TITLES_HI = {
   appearance: 'फ़ीचर फ्लैग्स',
   tools: 'टूल्स और बैकअप',
   settings: 'सेटिंग्स',
+  ai: 'AI कंसोल',
   builder: 'पेज बिल्डर',
 };
 
@@ -439,6 +441,9 @@ const ADMIN_I18N = {
     prop_class: 'Class',
     prop_subject: 'Subject',
     prop_items: 'Items (comma-separated)',
+    prop_caption: 'Caption',
+    prop_footer: 'Footer',
+    prop_cols: 'Columns',
     align_left: 'Left',
     align_center: 'Center',
     align_right: 'Right',
@@ -448,6 +453,7 @@ const ADMIN_I18N = {
     notice_info: 'Info',
     notice_warn: 'Warning',
     notice_danger: 'Danger',
+    notice_success: 'Success',
     // Auth Gate
     auth_setup_title: 'First-Run Super Admin Setup',
     auth_setup_desc: 'No Super Admin exists yet. Create the owner account to lock this setup form.',
@@ -836,6 +842,9 @@ const ADMIN_I18N = {
     prop_class: 'कक्षा',
     prop_subject: 'विषय',
     prop_items: 'आइटम (अल्पविराम से अलग करें)',
+    prop_caption: 'कैप्शन',
+    prop_footer: 'फुटर',
+    prop_cols: 'कॉलम',
     align_left: 'बायां',
     align_center: 'केंद्र',
     align_right: 'दायां',
@@ -845,6 +854,7 @@ const ADMIN_I18N = {
     notice_info: 'जानकारी',
     notice_warn: 'चेतावनी',
     notice_danger: 'खतरा',
+    notice_success: 'सफलता',
     // Auth Gate
     auth_setup_title: 'प्रथम-रन सुपर एडमिन सेटअप',
     auth_setup_desc: 'अभी तक कोई सुपर एडमिन मौजूद नहीं है। इस सेटअप फॉर्म को लॉक करने के लिए मालिक खाता बनाएं।',
@@ -1478,6 +1488,7 @@ function switchTab(tab) {
   else if (tab === 'users') { loadRoles(); loadUsers(); }
   else if (tab === 'reports') loadReports();
   else if (tab === 'appearance' || tab === 'settings') loadSettings();
+  else if (tab === 'ai' && typeof loadAiConsole === 'function') loadAiConsole();
   else if (tab === 'tools') loadTools();
   else if (tab === 'builder') initBuilder();
 }
@@ -4807,26 +4818,27 @@ boot();
   const AUTOSAVE_SERVER_MS = 30000; // periodic push to /api/v1/builder
   const AUTOSAVE_DEBOUNCE_MS = 1500; // debounced localStorage write
 
-  // ---- Widget type registry (stub rendering; real widgets in 5.2) ----
-  // Each type: id, labelKey, defaultProps, settings (field descriptors), render(props) -> HTML string.
+  // ---- Widget type registry (real widget renderers — sub-phase 5.2) ----
+  // Each type: id, labelKey, defaultProps, settings (field descriptors), render(props) -> HTMLElement.
   var WIDGET_TYPES = [
     {
       id: 'heading',
       labelKey: 'widget_heading',
-      defaultProps: { text: 'New Heading', level: 2, align: 'center' },
+      defaultProps: { text: 'New Heading', level: '2', align: 'center' },
       settings: [
         { key: 'text', labelKey: 'prop_text', type: 'text' },
-        { key: 'level', labelKey: 'prop_level', type: 'select', options: ['1', '2', '3', '4', '5', '6'] },
+        { key: 'level', labelKey: 'prop_level', type: 'select', options: ['1', '2', '3', '4'] },
         { key: 'align', labelKey: 'prop_align', type: 'select', options: ['left', 'center', 'right'] },
       ],
       render: function (props) {
-        var lvl = props.level && String(props.level).match(/^[1-6]$/) ? String(props.level) : '2';
+        var lvl = String(props.level || '2'); if (!/^[1-4]$/.test(lvl)) lvl = '2';
         var align = props.align === 'left' || props.align === 'right' ? props.align : 'center';
         var el = document.createElement('h' + lvl);
-        el.className = 'wp-builder-stub wp-builder-stub-heading';
+        el.className = 'wp-widget-heading wp-widget';
         el.style.textAlign = align;
         el.textContent = String(props.text || '');
-        el.setAttribute('data-bw-type', 'heading');
+        el.setAttribute('data-widget-type', 'heading');
+        el.setAttribute('data-bw-prop', 'text');
         el.setAttribute('contenteditable', 'true');
         el.setAttribute('aria-label', t('builder_block_settings') + ' — heading');
         return el;
@@ -4835,55 +4847,68 @@ boot();
     {
       id: 'richtext',
       labelKey: 'widget_richtext',
-      defaultProps: { body: 'Write something here...' },
-      settings: [{ key: 'body', labelKey: 'prop_body', type: 'textarea' }],
+      defaultProps: { html: '<p>Write something here...</p>' },
+      settings: [{ key: 'html', labelKey: 'prop_body', type: 'textarea' }],
       render: function (props) {
-        var el = document.createElement('div');
-        el.className = 'wp-builder-stub wp-builder-stub-richtext wp-card';
-        el.style.padding = '12px 16px';
-        el.innerHTML = '<p>' + String(props.body || '').replace(/\n/g, '</p><p>') + '</p>';
-        el.setAttribute('data-bw-type', 'richtext');
-        el.setAttribute('contenteditable', 'true');
-        el.setAttribute('aria-label', t('builder_block_settings') + ' — rich text');
-        return el;
+        var wrap = document.createElement('div');
+        wrap.className = 'wp-widget-richtext wp-widget wp-card';
+        wrap.style.padding = '12px 16px';
+        var root = document.createElement('div');
+        try { root.appendChild(sanitizeHtmlToFragment(String(props.html || ''))); } catch { root.textContent = String(props.html || ''); }
+        wrap.appendChild(root);
+        wrap.setAttribute('data-widget-type', 'richtext');
+        wrap.setAttribute('data-bw-prop', 'html');
+        wrap.setAttribute('contenteditable', 'true');
+        wrap.setAttribute('aria-label', t('builder_block_settings') + ' — rich text');
+        return wrap;
       },
     },
     {
       id: 'image',
       labelKey: 'widget_image',
-      defaultProps: { url: '', alt: 'Image', width: 'auto' },
+      defaultProps: { src: '', alt: 'Image', width: 'auto', caption: '' },
       settings: [
-        { key: 'url', labelKey: 'prop_url', type: 'text' },
+        { key: 'src', labelKey: 'prop_url', type: 'text' },
         { key: 'alt', labelKey: 'prop_alt', type: 'text' },
         { key: 'width', labelKey: 'prop_width', type: 'select', options: ['auto', '50%', '100%'] },
+        { key: 'caption', labelKey: 'prop_caption', type: 'text' },
       ],
       render: function (props) {
         var wrap = document.createElement('div');
-        wrap.className = 'wp-builder-stub wp-builder-stub-image';
+        wrap.className = 'wp-widget-image wp-widget';
         wrap.style.textAlign = 'center';
         var img = document.createElement('img');
-        img.src = String(props.url || '');
         img.alt = String(props.alt || 'Image');
         img.style.maxWidth = String(props.width === 'auto' ? '160px' : props.width);
         img.style.height = 'auto';
         img.style.border = '1px solid var(--wp-border)';
         img.style.borderRadius = 'var(--wp-radius-sm)';
         img.style.display = 'inline-block';
-        if (!props.url) {
+        if (String(props.src || '').trim()) {
+          img.src = String(props.src || '');
+          wrap.appendChild(img);
+        } else {
           img.style.display = 'none';
           var ph = document.createElement('div');
           ph.className = 'wp-builder-stub-placeholder';
           ph.textContent = t('widget_image');
-          ph.style.padding = '24px';
+          ph.style.padding = '24px 16px';
           ph.style.color = 'var(--wp-muted)';
           ph.style.border = '2px dashed var(--wp-border)';
           ph.style.borderRadius = 'var(--wp-radius-sm)';
           ph.style.display = 'inline-block';
           wrap.appendChild(ph);
-        } else {
-          wrap.appendChild(img);
         }
-        wrap.setAttribute('data-bw-type', 'image');
+        if (String(props.caption || '').trim()) {
+          var cap = document.createElement('div');
+          cap.className = 'wp-widget-image-caption';
+          cap.textContent = String(props.caption);
+          cap.style.fontSize = '12.5px';
+          cap.style.color = 'var(--wp-text-secondary)';
+          cap.style.marginTop = '6px';
+          wrap.appendChild(cap);
+        }
+        wrap.setAttribute('data-widget-type', 'image');
         wrap.setAttribute('aria-label', t('builder_block_settings') + ' — image');
         return wrap;
       },
@@ -4900,10 +4925,13 @@ boot();
       render: function (props) {
         var btn = document.createElement('button');
         btn.type = 'button';
-        btn.className = 'wp-btn' + (props.variant === 'primary' ? ' wp-btn-primary' : props.variant === 'outline' ? ' wp-btn-outline' : ' wp-btn-ghost');
+        btn.className = 'wp-widget-button wp-widget wp-btn' +
+          (props.variant === 'primary' ? ' wp-btn-primary' : props.variant === 'outline' ? ' wp-btn-outline' : ' wp-btn-ghost');
         btn.textContent = String(props.text || 'Button');
         btn.onclick = function (e) { e.preventDefault(); };
-        btn.setAttribute('data-bw-type', 'button');
+        btn.setAttribute('data-widget-type', 'button');
+        btn.setAttribute('data-bw-prop', 'text');
+        btn.setAttribute('contenteditable', 'true');
         btn.setAttribute('aria-label', t('builder_block_settings') + ' — button');
         return btn;
       },
@@ -4911,16 +4939,33 @@ boot();
     {
       id: 'card',
       labelKey: 'widget_card',
-      defaultProps: { title: 'Card title', body: 'Card body text goes here.' },
+      defaultProps: { title: 'Card title', body: 'Card body text goes here.', image: '', footer: '' },
       settings: [
         { key: 'title', labelKey: 'prop_title', type: 'text' },
         { key: 'body', labelKey: 'prop_body', type: 'textarea' },
+        { key: 'image', labelKey: 'prop_url', type: 'text' },
+        { key: 'footer', labelKey: 'prop_footer', type: 'text' },
       ],
       render: function (props) {
         var el = document.createElement('div');
-        el.className = 'wp-builder-stub wp-builder-stub-card wp-card';
-        el.innerHTML = '<h4 style="margin:0 0 8px;font-size:15px;">' + escapeHtml(String(props.title || '')) + '</h4><p style="margin:0;color:var(--wp-text-secondary);">' + escapeHtml(String(props.body || '')) + '</p>';
-        el.setAttribute('data-bw-type', 'card');
+        el.className = 'wp-widget-card wp-widget wp-card';
+        var html = '';
+        if (String(props.image || '').trim()) {
+          html += '<img src="' + escapeHtml(String(props.image)) + '" alt="" style="width:100%;height:120px;object-fit:cover;border-bottom:1px solid var(--wp-border);border-radius:var(--wp-radius-sm) var(--wp-radius-sm) 0 0;display:block;">';
+        }
+        html += '<div style="padding:10px 12px;">';
+        if (String(props.title || '').trim()) {
+          html += '<h4 style="margin:0 0 6px;font-size:15px;color:var(--wp-text);">' + escapeHtml(String(props.title)) + '</h4>';
+        }
+        if (String(props.body || '').trim()) {
+          html += '<p style="margin:0 0 8px;color:var(--wp-text-secondary);font-size:13.5px;">' + escapeHtml(String(props.body)) + '</p>';
+        }
+        if (String(props.footer || '').trim()) {
+          html += '<div style="margin:0;font-size:12px;color:var(--wp-muted);">' + escapeHtml(String(props.footer)) + '</div>';
+        }
+        html += '</div>';
+        el.innerHTML = html;
+        el.setAttribute('data-widget-type', 'card');
         el.setAttribute('aria-label', t('builder_block_settings') + ' — card');
         return el;
       },
@@ -4928,27 +4973,37 @@ boot();
     {
       id: 'iconlist',
       labelKey: 'widget_iconlist',
-      defaultProps: { items: 'Item one,Item two,Item three' },
+      defaultProps: { items: '\ud83d\udcda Item one\n\ud83d\udcdd Item two\n\ud83d\udcdd Item three' },
       settings: [{ key: 'items', labelKey: 'prop_items', type: 'textarea' }],
       render: function (props) {
-        var items = String(props.items || '').split(',').map(function (s) { return s.trim(); }).filter(Boolean);
+        var lines = String(props.items || '').split(/\n/).map(function (s) { return s.trim(); }).filter(Boolean);
         var el = document.createElement('ul');
-        el.className = 'wp-builder-stub wp-builder-stub-iconlist';
-        el.style.paddingLeft = '20px';
+        el.className = 'wp-widget-iconlist wp-widget';
+        el.style.paddingLeft = '24px';
         el.style.margin = '0';
-        items.forEach(function (it) {
+        lines.forEach(function (line) {
+          var parts = line.split(/[\s\u25aa\u2022\-]+/, 2);
+          var icon = parts[0] || '\u25aa';
+          var text = parts[1] || line;
           var li = document.createElement('li');
-          li.textContent = it;
+          li.style.display = 'flex';
+          li.style.alignItems = 'center';
           li.style.marginBottom = '6px';
+          var ico = document.createElement('span');
+          ico.textContent = icon;
+          ico.style.marginRight = '8px';
+          ico.style.fontSize = '16px';
+          li.appendChild(ico);
+          li.appendChild(document.createTextNode(text));
           el.appendChild(li);
         });
-        if (!items.length) {
+        if (!lines.length) {
           var li = document.createElement('li');
           li.textContent = '(no items)';
           li.style.color = 'var(--wp-muted)';
           el.appendChild(li);
         }
-        el.setAttribute('data-bw-type', 'iconlist');
+        el.setAttribute('data-widget-type', 'iconlist');
         el.setAttribute('aria-label', t('builder_block_settings') + ' — icon list');
         return el;
       },
@@ -4956,18 +5011,24 @@ boot();
     {
       id: 'notice',
       labelKey: 'widget_notice',
-      defaultProps: { kind: 'info', message: 'This is a notice banner.' },
+      defaultProps: { type: 'info', message: 'This is a notice banner.' },
       settings: [
-        { key: 'kind', labelKey: 'prop_kind', type: 'select', options: ['info', 'warn', 'danger'] },
+        { key: 'type', labelKey: 'prop_kind', type: 'select', options: [
+          { value: 'info', labelKey: 'notice_info' },
+          { value: 'warn', labelKey: 'notice_warn' },
+          { value: 'danger', labelKey: 'notice_danger' },
+          { value: 'success', labelKey: 'notice_success' },
+        ]},
         { key: 'message', labelKey: 'prop_message', type: 'textarea' },
       ],
       render: function (props) {
-        var kind = props.kind === 'warn' || props.kind === 'danger' ? props.kind : 'info';
-        var badge = { info: 'wp-badge-neutral', warn: 'wp-badge-warn', danger: 'wp-badge-danger' }[kind];
+        var kind = props.type === 'warn' || props.type === 'danger' || props.type === 'success' ? props.type : 'info';
+        var badgeClass = { info: 'wp-badge-neutral', warn: 'wp-badge-warn', danger: 'wp-badge-danger', success: 'wp-badge-success' }[kind];
+        var kindLabel = { info: 'Info', warn: 'Warning', danger: 'Danger', success: 'Success' }[kind];
         var el = document.createElement('div');
-        el.className = 'wp-builder-stub wp-builder-stub-notice wp-item';
-        el.innerHTML = '<span class="wp-badge ' + badge + '">' + escapeHtml(kind.charAt(0).toUpperCase() + kind.slice(1)) + '</span><span class="wp-item-main wp-item-title" style="margin-left:8px;">' + escapeHtml(String(props.message || '')) + '</span>';
-        el.setAttribute('data-bw-type', 'notice');
+        el.className = 'wp-widget-notice wp-widget wp-notice wp-notice--' + kind;
+        el.innerHTML = '<span class="wp-badge ' + badgeClass + '">' + escapeHtml(kindLabel) + '</span><span class="wp-notice-message">' + escapeHtml(String(props.message || '')) + '</span>';
+        el.setAttribute('data-widget-type', 'notice');
         el.setAttribute('aria-label', t('builder_block_settings') + ' — notice');
         return el;
       },
@@ -4975,56 +5036,117 @@ boot();
     {
       id: 'subjectgrid',
       labelKey: 'widget_subjectgrid',
-      defaultProps: { subject: 'Physics', class: 'class12' },
+      defaultProps: { subjects: 'Physics,Chemistry,Maths,Biology', cols: '3' },
       settings: [
-        { key: 'subject', labelKey: 'prop_subject', type: 'text' },
-        { key: 'class', labelKey: 'prop_class', type: 'text' },
+        { key: 'subjects', labelKey: 'prop_subject', type: 'textarea' },
+        { key: 'cols', labelKey: 'prop_cols', type: 'select', options: ['1', '2', '3', '4'] },
       ],
       render: function (props) {
-        var el = document.createElement('div');
-        el.className = 'wp-builder-stub wp-builder-stub-subjectgrid wp-card';
-        el.style.textAlign = 'center';
-        el.innerHTML = '<div style="font-weight:700;color:var(--wp-primary);margin-bottom:6px;">' + escapeHtml(String(props.subject || 'Subject')) + '</div><div style="font-size:12.5px;color:var(--wp-muted);">' + escapeHtml(String(props.class || 'Class')) + '</div>';
-        el.setAttribute('data-bw-type', 'subjectgrid');
-        el.setAttribute('aria-label', t('builder_block_settings') + ' — subject grid');
-        return el;
+        var subjects = String(props.subjects || '').split(/[,;\n]/).map(function (s) { return s.trim(); }).filter(Boolean);
+        var cols = String(props.cols || '3'); if (!/^[1-4]$/.test(cols)) cols = '3';
+        var wrap = document.createElement('div');
+        wrap.className = 'wp-widget-subjectgrid wp-widget';
+        wrap.style.display = 'grid';
+        wrap.style.gridTemplateColumns = 'repeat(' + cols + ', minmax(0, 1fr))';
+        wrap.style.gap = '10px';
+        if (!subjects.length) {
+          subjects = ['Subject'];
+        }
+        subjects.forEach(function (subj) {
+          var chip = document.createElement('div');
+          chip.className = 'wp-widget-subject-chip';
+          chip.style.border = '1px solid var(--wp-border)';
+          chip.style.borderRadius = 'var(--wp-radius-sm)';
+          chip.style.background = 'var(--wp-surface)';
+          chip.style.padding = '10px 8px';
+          chip.style.textAlign = 'center';
+          chip.style.fontSize = '13px';
+          chip.style.color = 'var(--wp-text)';
+          chip.textContent = escapeHtml(subj);
+          wrap.appendChild(chip);
+        });
+        wrap.setAttribute('data-widget-type', 'subjectgrid');
+        wrap.setAttribute('aria-label', t('builder_block_settings') + ' — subject grid');
+        return wrap;
       },
     },
     {
       id: 'faq',
       labelKey: 'widget_faq',
-      defaultProps: { question: 'Frequently asked question?', answer: 'The answer goes here.' },
-      settings: [
-        { key: 'question', labelKey: 'prop_question', type: 'text' },
-        { key: 'answer', labelKey: 'prop_answer', type: 'textarea' },
-      ],
+      defaultProps: { questions: 'What is the refund policy?::You can cancel within 7 days of purchase.\nHow do I reset my password?::Use the Forgot Password link on the sign-in screen.' },
+      settings: [{ key: 'questions', labelKey: 'prop_question', type: 'textarea' }],
       render: function (props) {
-        var el = document.createElement('div');
-        el.className = 'wp-builder-stub wp-builder-stub-faq wp-card';
-        el.innerHTML = '<div style="font-weight:600;margin-bottom:4px;">Q. ' + escapeHtml(String(props.question || '')) + '</div><div style="color:var(--wp-text-secondary);">A. ' + escapeHtml(String(props.answer || '')) + '</div>';
-        el.setAttribute('data-bw-type', 'faq');
-        el.setAttribute('aria-label', t('builder_block_settings') + ' — faq');
-        return el;
+        var raw = String(props.questions || '');
+        var pairs = raw.split(/\n/).map(function (line) {
+          line = line.trim();
+          if (!line) return null;
+          var sep = line.indexOf('::');
+          if (sep === -1) return { q: line, a: '' };
+          return { q: line.slice(0, sep).trim(), a: line.slice(sep + 2).trim() };
+        }).filter(Boolean);
+        var wrap = document.createElement('div');
+        wrap.className = 'wp-widget-faq wp-widget';
+        pairs.forEach(function (pair) {
+          var item = document.createElement('div');
+          item.className = 'wp-widget-faq-item';
+          item.style.border = '1px solid var(--wp-border)';
+          item.style.borderRadius = 'var(--wp-radius-sm)';
+          item.style.marginBottom = '8px';
+          item.style.background = 'var(--wp-surface)';
+          var q = document.createElement('div');
+          q.className = 'wp-widget-faq-q';
+          q.style.fontWeight = '600';
+          q.style.padding = '8px 10px';
+          q.style.color = 'var(--wp-text)';
+          q.textContent = 'Q. ' + escapeHtml(pair.q);
+          q.style.cursor = 'pointer';
+          var a = document.createElement('div');
+          a.className = 'wp-widget-faq-a';
+          a.style.padding = '0 10px 10px';
+          a.style.color = 'var(--wp-text-secondary)';
+          a.style.fontSize = '13.5px';
+          a.textContent = 'A. ' + escapeHtml(pair.a);
+          a.style.display = 'none';
+          q.addEventListener('click', function () {
+            var shown = a.style.display === 'block';
+            a.style.display = shown ? 'none' : 'block';
+          });
+          item.appendChild(q);
+          item.appendChild(a);
+          wrap.appendChild(item);
+        });
+        if (!pairs.length) {
+          var empty = document.createElement('div');
+          empty.textContent = '(no FAQ items)';
+          empty.style.color = 'var(--wp-muted)';
+          empty.style.padding = '10px';
+          wrap.appendChild(empty);
+        }
+        wrap.setAttribute('data-widget-type', 'faq');
+        wrap.setAttribute('aria-label', t('builder_block_settings') + ' — faq');
+        return wrap;
       },
     },
     {
       id: 'cta',
       labelKey: 'widget_cta',
-      defaultProps: { title: 'Get started', body: 'Join thousands of students preparing for BSEB, NEET & JEE.', btnText: 'Enroll now', btnUrl: '#' },
+      defaultProps: { title: 'Get started', body: 'Join thousands of students preparing for BSEB, NEET & JEE.', buttonText: 'Enroll now', buttonUrl: '#' },
       settings: [
         { key: 'title', labelKey: 'prop_title', type: 'text' },
         { key: 'body', labelKey: 'prop_body', type: 'textarea' },
-        { key: 'btnText', labelKey: 'prop_button_text', type: 'text' },
-        { key: 'btnUrl', labelKey: 'prop_url', type: 'text' },
+        { key: 'buttonText', labelKey: 'prop_button_text', type: 'text' },
+        { key: 'buttonUrl', labelKey: 'prop_url', type: 'text' },
       ],
       render: function (props) {
         var el = document.createElement('div');
-        el.className = 'wp-builder-stub wp-builder-stub-cta wp-card';
+        el.className = 'wp-widget-cta wp-widget wp-card';
         el.style.textAlign = 'center';
         el.style.background = 'var(--wp-primary-soft)';
         el.style.border = '1px solid var(--wp-primary-ring)';
-        el.innerHTML = '<h3 style="margin:0 0 8px;font-size:17px;color:var(--wp-text);">' + escapeHtml(String(props.title || '')) + '</h3><p style="margin:0 0 12px;color:var(--wp-text-secondary);font-size:13.5px;">' + escapeHtml(String(props.body || '')) + '</p><a href="' + escapeHtml(String(props.btnUrl || '#')) + '" class="wp-btn wp-btn-primary wp-btn-sm" style="display:inline-block;" target="_blank" rel="noopener">' + escapeHtml(String(props.btnText || 'Action')) + '</a>';
-        el.setAttribute('data-bw-type', 'cta');
+        el.style.borderRadius = 'var(--wp-radius-sm)';
+        el.style.padding = '16px 14px';
+        el.innerHTML = '<h3 style="margin:0 0 8px;font-size:17px;color:var(--wp-text);">' + escapeHtml(String(props.title || '')) + '</h3><p style="margin:0 0 12px;color:var(--wp-text-secondary);font-size:13.5px;">' + escapeHtml(String(props.body || '')) + '</p><a href="' + escapeHtml(String(props.buttonUrl || '#')) + '" class="wp-btn wp-btn-primary wp-btn-sm" style="display:inline-block;" target="_blank" rel="noopener">' + escapeHtml(String(props.buttonText || 'Action')) + '</a>';
+        el.setAttribute('data-widget-type', 'cta');
         el.setAttribute('aria-label', t('builder_block_settings') + ' — call to action');
         return el;
       },
@@ -5164,8 +5286,8 @@ boot();
     return idx === -1 ? null : builderState.widgets[idx];
   }
 
-  function updateSelectedProps(patch) {
-    var idx = indexOfBlock(builderState.selectedId);
+  function updateBlockProps(blockId, patch) {
+    var idx = indexOfBlock(blockId);
     if (idx === -1) return;
     var prev = cloneLayout();
     var props = builderState.widgets[idx].props;
@@ -5178,6 +5300,10 @@ boot();
       'Update block'
     );
     renderAll();
+  }
+
+  function updateSelectedProps(patch) {
+    if (builderState.selectedId) updateBlockProps(builderState.selectedId, patch);
   }
 
   function deleteBlock(id) {
@@ -5246,8 +5372,23 @@ boot();
       var wtype = widgetTypeById(block.type);
       var node = wtype ? wtype.render(block.props) : el('div', { text: 'Unknown widget: ' + block.type });
       node.setAttribute('data-bw-id', block.id);
+      node.setAttribute('data-block-id', block.id);
+      node.setAttribute('data-widget-type', block.type);
       node.classList.add('wp-builder-block');
-      if (builderState.selectedId === block.id) node.classList.add('is-selected');
+      if (builderState.selectedId === block.id) {
+        node.classList.add('is-selected');
+        node.classList.add('wp-block--selected');
+      }
+      // inline property editing: any element with data-bw-prop syncs back on blur
+      node.querySelectorAll('[data-bw-prop]').forEach(function (editable) {
+        (function (bid, key) {
+          editable.addEventListener('blur', function () {
+            var patch = {}; patch[key] = editable.textContent;
+            updateBlockProps(bid, patch);
+            selectBlock(bid);
+          });
+        })(block.id, editable.getAttribute('data-bw-prop'));
+      });
       node.setAttribute('aria-selected', builderState.selectedId === block.id ? 'true' : 'false');
       node.setAttribute('role', 'button');
       node.setAttribute('tabindex', '0');
@@ -5342,8 +5483,12 @@ boot();
       } else if (field.type === 'select') {
         input = el('select');
         for (var o = 0; o < field.options.length; o++) {
-          var opt = field.options[o];
-          input.appendChild(el('option', { value: opt, text: t(opt === 'left' ? 'align_left' : opt === 'center' ? 'align_center' : opt === 'right' ? 'align_right' : opt), selected: opt === String(val) }));
+          var optRaw = field.options[o];
+          var optVal = typeof optRaw === 'string' ? optRaw : optRaw.value;
+          var optKey = typeof optRaw === 'string'
+            ? (optRaw === 'left' ? 'align_left' : optRaw === 'center' ? 'align_center' : optRaw === 'right' ? 'align_right' : optRaw)
+            : (optRaw.labelKey || String(optVal));
+          input.appendChild(el('option', { value: optVal, text: t(optKey), selected: optVal === String(val) }));
         }
         input.addEventListener('change', makePropsUpdater(block.id, field.key));
       } else {
@@ -5769,4 +5914,220 @@ window.wpCmdPalette = {
   toggle: cmdPaletteToggle,
   isOpen: function () { return cmdPaletteIsOpen; },
 };
+
+// === admin/09-ai-console.js ===
+// ---- AI Console (Personal BYO Key + Super Admin Global & Exam Cron) ----
+let aiState = {
+  isSuperAdmin: false,
+  scope: 'personal',
+  presets: [],
+  personal: {},
+  global: {},
+  wired: false,
+};
+
+function renderAiScopeForm() {
+  const cfg = aiState.scope === 'global' ? (aiState.global || {}) : (aiState.personal || {});
+  const baseUrlEl = document.getElementById('wpAiBaseUrl');
+  const modelEl = document.getElementById('wpAiModelInput');
+  const presetEl = document.getElementById('wpAiModelPreset');
+  const keyEl = document.getElementById('wpAiApiKey');
+  const keyStatusEl = document.getElementById('wpAiKeyStatus');
+  const globalOnlyEl = document.getElementById('wpAiGlobalOnlyFields');
+  const geminiEl = document.getElementById('wpAiGeminiKey');
+  const geminiStatusEl = document.getElementById('wpAiGeminiStatus');
+  const autoPubEl = document.getElementById('wpAiAutoPublish');
+
+  if (baseUrlEl) baseUrlEl.value = cfg.base_url || '';
+  if (modelEl) modelEl.value = cfg.model || '';
+  if (presetEl) presetEl.value = aiState.presets.some((p) => p.id === cfg.model) ? cfg.model : '';
+  if (keyEl) keyEl.value = '';
+  if (keyStatusEl) {
+    keyStatusEl.textContent = cfg.has_key
+      ? `(Configured: ${cfg.key_mask || '••••'})`
+      : '(Not set)';
+  }
+  if (globalOnlyEl) globalOnlyEl.hidden = aiState.scope !== 'global';
+  if (geminiEl) geminiEl.value = '';
+  if (geminiStatusEl) {
+    geminiStatusEl.textContent = cfg.has_gemini_key
+      ? `(Configured: ${cfg.gemini_key_mask || '••••'})`
+      : '(Not set)';
+  }
+  if (autoPubEl) autoPubEl.checked = Boolean(cfg.auto_publish);
+
+  document.querySelectorAll('#wpAiScopeSeg [data-ai-scope]').forEach((btn) => {
+    btn.classList.toggle('is-active', btn.dataset.aiScope === aiState.scope);
+  });
+}
+
+function wireAiConsoleEvents() {
+  if (aiState.wired) return;
+  aiState.wired = true;
+
+  document.querySelectorAll('#wpAiScopeSeg [data-ai-scope]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const target = btn.dataset.aiScope;
+      if (target === 'global' && !aiState.isSuperAdmin) return;
+      aiState.scope = target;
+      renderAiScopeForm();
+    });
+  });
+
+  const presetEl = document.getElementById('wpAiModelPreset');
+  const modelEl = document.getElementById('wpAiModelInput');
+  if (presetEl && modelEl) {
+    presetEl.addEventListener('change', () => {
+      if (presetEl.value) modelEl.value = presetEl.value;
+    });
+  }
+
+  document.querySelectorAll('[data-ai-preset]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const pEl = document.getElementById('wpAiPrompt');
+      if (pEl) pEl.value = btn.dataset.aiPreset || '';
+    });
+  });
+
+  const settingsForm = document.getElementById('wpAiSettingsForm');
+  if (settingsForm) {
+    settingsForm.addEventListener('submit', async (ev) => {
+      ev.preventDefault();
+      try {
+        const payload = {
+          scope: aiState.scope,
+          base_url: document.getElementById('wpAiBaseUrl')?.value.trim() || '',
+          model: document.getElementById('wpAiModelInput')?.value.trim() || '',
+          api_key: document.getElementById('wpAiApiKey')?.value.trim() || '',
+        };
+        if (aiState.scope === 'global') {
+          payload.gemini_api_key = document.getElementById('wpAiGeminiKey')?.value.trim() || '';
+          payload.auto_publish = Boolean(document.getElementById('wpAiAutoPublish')?.checked);
+        }
+        const res = await api('/api/admin/ai/settings', {
+          method: 'POST',
+          body: JSON.stringify(payload),
+        });
+        if (aiState.scope === 'global') aiState.global = res.settings || {};
+        else aiState.personal = res.settings || {};
+        renderAiScopeForm();
+        toast('AI settings saved.', 'ok');
+      } catch (err) {
+        toast(err.message || 'Failed to save AI settings', 'error');
+      }
+    });
+  }
+
+  const cronBtn = document.getElementById('wpAiCronBtn');
+  if (cronBtn) {
+    cronBtn.addEventListener('click', async () => {
+      cronBtn.disabled = true;
+      try {
+        const res = await api('/api/admin/ai/cron-run', { method: 'POST', body: '{}' });
+        const outEl = document.getElementById('wpAiOutput');
+        const provEl = document.getElementById('wpAiProviderLabel');
+        if (provEl) provEl.textContent = `(Exam Cron — ${res.feed_count || 0} live notices)`;
+        if (outEl) outEl.value = res.log || 'Cron finished.';
+        toast(`Exam cron completed (${res.feed_count || 0} live notices)`, 'ok');
+      } catch (err) {
+        toast(err.message || 'Exam cron failed', 'error');
+      } finally {
+        cronBtn.disabled = false;
+      }
+    });
+  }
+
+  const runForm = document.getElementById('wpAiRunForm');
+  if (runForm) {
+    runForm.addEventListener('submit', async (ev) => {
+      ev.preventDefault();
+      const prompt = document.getElementById('wpAiPrompt')?.value.trim() || '';
+      if (!prompt) return;
+      const runBtn = document.getElementById('wpAiRunBtn');
+      const outEl = document.getElementById('wpAiOutput');
+      const provEl = document.getElementById('wpAiProviderLabel');
+      if (runBtn) runBtn.disabled = true;
+      if (outEl) outEl.value = 'Running...';
+      try {
+        const res = await api('/api/admin/ai/run', {
+          method: 'POST',
+          body: JSON.stringify({
+            prompt,
+            scope: aiState.scope,
+            model: document.getElementById('wpAiModelInput')?.value.trim() || '',
+          }),
+        });
+        if (provEl) provEl.textContent = `(${res.provider || res.scope})`;
+        if (outEl) outEl.value = res.output || '';
+        const titleEl = document.getElementById('wpAiNoticeTitle');
+        const sumEl = document.getElementById('wpAiNoticeSummary');
+        if (titleEl && !titleEl.value && res.output) {
+          const lines = res.output.split('\n').map((s) => s.trim()).filter(Boolean);
+          if (lines[0]) titleEl.value = lines[0].slice(0, 140);
+          if (lines[1] && sumEl && !sumEl.value) sumEl.value = lines[1].slice(0, 260);
+        }
+        toast('AI response ready.', 'ok');
+      } catch (err) {
+        if (outEl) outEl.value = err.message || 'AI run failed.';
+        toast(err.message || 'AI run failed', 'error');
+      } finally {
+        if (runBtn) runBtn.disabled = false;
+      }
+    });
+  }
+
+  const pubForm = document.getElementById('wpAiPublishNoticeForm');
+  if (pubForm) {
+    pubForm.addEventListener('submit', async (ev) => {
+      ev.preventDefault();
+      try {
+        const res = await api('/api/admin/ai/publish-notice', {
+          method: 'POST',
+          body: JSON.stringify({
+            title: document.getElementById('wpAiNoticeTitle')?.value.trim() || '',
+            summary: document.getElementById('wpAiNoticeSummary')?.value.trim() || '',
+            target_exam: document.getElementById('wpAiNoticeTarget')?.value || 'all',
+            category: document.getElementById('wpAiNoticeCat')?.value || 'exam_notice',
+            priority: document.getElementById('wpAiNoticePriority')?.value || 'high',
+            url: document.getElementById('wpAiNoticeUrl')?.value.trim() || '',
+          }),
+        });
+        pubForm.reset();
+        toast(`Popup notification published (${res.count || 0} active)`, 'ok');
+      } catch (err) {
+        toast(err.message || 'Failed to publish notice', 'error');
+      }
+    });
+  }
+}
+
+async function loadAiConsole() {
+  wireAiConsoleEvents();
+  try {
+    const res = await api('/api/admin/ai/settings');
+    aiState.isSuperAdmin = Boolean(res.is_super_admin);
+    aiState.presets = Array.isArray(res.presets) ? res.presets : [];
+    aiState.personal = res.personal || {};
+    aiState.global = res.global || {};
+    if (aiState.isSuperAdmin && !aiState.personal.has_key) {
+      aiState.scope = 'global';
+    }
+
+    const globalBtn = document.getElementById('wpAiGlobalScopeBtn');
+    const cronBtn = document.getElementById('wpAiCronBtn');
+    const pubWrap = document.getElementById('wpAiPublishWrap');
+    if (globalBtn) globalBtn.hidden = !aiState.isSuperAdmin;
+    if (cronBtn) cronBtn.hidden = !aiState.isSuperAdmin;
+    if (pubWrap) pubWrap.hidden = !aiState.isSuperAdmin;
+
+    const presetEl = document.getElementById('wpAiModelPreset');
+    if (presetEl) {
+      presetEl.innerHTML = '<option value="">-- Pick preset or enter custom --</option>'
+        + aiState.presets.map((p) => `<option value="${esc(p.id)}">${esc(p.label)}</option>`).join('');
+    }
+    renderAiScopeForm();
+  } catch (err) {
+    toast(err.message || 'Unable to load AI settings', 'error');
+  }
+}
 })();

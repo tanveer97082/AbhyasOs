@@ -232,6 +232,8 @@ if ($path === '/api' || str_starts_with($path, '/api/')) {
         $method === 'GET' && $path === '/api/admin/ai/settings' => (new AiController())->getSettings(),
         $method === 'POST' && $path === '/api/admin/ai/settings' => (new AiController())->saveSettings(),
         $method === 'POST' && $path === '/api/admin/ai/run' => (new AiController())->runTask(),
+        $method === 'POST' && $path === '/api/admin/ai/cron-run' => (new AiController())->triggerCron(),
+        $method === 'POST' && $path === '/api/admin/ai/publish-notice' => (new AiController())->publishPopupNotice(),
 
         // wp-admin CMS, Bulk MCQ Tagger, Taxonomy & Media/Ebooks
         $method === 'GET' && $path === '/api/admin/content/chapter-full' => (new CmsController())->getChapterFull(),

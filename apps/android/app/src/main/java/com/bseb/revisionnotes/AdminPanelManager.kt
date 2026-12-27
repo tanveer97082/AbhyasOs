@@ -23,6 +23,11 @@ import java.util.Locale
 object AdminPanelManager {
 
     private const val TAG = "AdminPanel"
+    // Sub-phase 4.4: in-memory TTL cache for dashboard data so repeated fetches
+    // within the window reuse the last result and avoid repeated Firestore reads.
+    private const val DASHBOARD_CACHE_TTL_MS = 60_000L
+    private data class DashboardCache(val data: String, val fetchedAtMs: Long)
+    private var dashboardCache: DashboardCache? = null
     private const val PREF_QUESTION_OVERRIDES = "admin_question_overrides_v1"
     private const val PREF_AUTH_SETTINGS = "app_config_auth_settings_v1"
     private val SAFE_COLLECTION_REGEX = Regex("^[a-zA-Z0-9_-]{1,64}$")
@@ -58,6 +63,13 @@ object AdminPanelManager {
     private val SAFE_UID_REGEX = Regex("^[a-zA-Z0-9_-]{1,128}$")
 
     suspend fun fetchDashboardData(context: Context): Result<String> = withContext(Dispatchers.IO) {
+        // Sub-phase 4.4: reuse the in-memory dashboard cache within the TTL
+        // window to avoid repeated Firestore reads on every open.
+        val now = System.currentTimeMillis()
+        dashboardCache?.takeIf { now - it.fetchedAtMs < DASHBOARD_CACHE_TTL_MS }?.let {
+            return@withContext Result.success(it.data)
+        }
+
         try {
             val (adminUid, token) = AdminPanelFirestoreHelpers.requireAdminToken(context)
             val users = AdminPanelFirestoreHelpers.fetchCollection("${baseUrl()}/users", token, 50)
@@ -134,7 +146,9 @@ object AdminPanelManager {
                 put("pendingRequestsCount", deletionRequests.size)
                 put("fetchedAt", System.currentTimeMillis())
             }.toString()
-            Result.success(out)
+            val result = Result.success(out)
+            dashboardCache = DashboardCache(out, System.currentTimeMillis())
+            result
         } catch (ex: Exception) {
             Log.e(TAG, "fetchDashboardData failed", ex)
             Result.failure(ex)

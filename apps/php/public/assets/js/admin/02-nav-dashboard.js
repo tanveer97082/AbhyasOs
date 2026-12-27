@@ -19,6 +19,7 @@ function switchTab(tab) {
   else if (tab === 'users') { loadRoles(); loadUsers(); }
   else if (tab === 'reports') loadReports();
   else if (tab === 'appearance' || tab === 'settings') loadSettings();
+  else if (tab === 'ai' && typeof loadAiConsole === 'function') loadAiConsole();
   else if (tab === 'tools') loadTools();
   else if (tab === 'builder') initBuilder();
 }

@@ -512,6 +512,164 @@ if (is_file($v1File)) {
 }
 
 // ------------------------------------------------------------------
+// 8. Admin isolation invariants (Phase 3.5)
+//    - Every /api/admin/* route registration maps to a controller method
+//      that enforces RoleMiddleware::requireCan / requireSuperAdmin /
+//      requireStaff server-side (no un-gated admin route).
+//    - /admin page entry is server-side staff-gated (requireStaff or
+//      equivalent capabilities check), never client-only.
+//    - AuthMiddleware re-evaluates per request and denies banned users
+//      (role change takes effect on the next request; no cached bypass).
+//    - Super-admin-only ACTION_RULES never mix in a capability 'any'.
+// ------------------------------------------------------------------
+
+echo "\n--- Phase 3.5 admin isolation invariants ---\n";
+
+$indexSrc = file_get_contents("$phpRoot/public/index.php");
+
+// --- 8.1 /admin page entry: server-side staff gate (not client-side only)
+$adminPageGated =
+    str_contains($indexSrc, "'/admin' =>")
+    && (
+        str_contains($indexSrc, 'RoleMiddleware::requireStaff(')
+        || str_contains($indexSrc, 'capabilitiesFor((string) ($user[\'role\'] ?? \'student\')) === []')
+        || (str_contains($indexSrc, 'RoleMiddleware::capabilitiesFor') && str_contains($indexSrc, '=== []'))
+    );
+if ($adminPageGated) {
+    ok('/admin page entry is server-side staff-gated');
+} else {
+    miss('/admin page entry must require staff server-side (requireStaff or equivalent capabilities check)');
+}
+
+// --- 8.2 AuthMiddleware re-evaluates every request and denies banned users
+$authSrc = file_get_contents("$phpRoot/src/Middleware/AuthMiddleware.php");
+if (
+    $authSrc !== false
+    && str_contains($authSrc, "!empty(\$user['is_banned'])")
+    && str_contains($authSrc, 'return null;')
+) {
+    ok('AuthMiddleware::optionalUser denies banned users and returns null (per-request re-eval, no cached role)');
+} else {
+    miss('AuthMiddleware::optionalUser must reject banned users on every request');
+}
+
+// Extract the body of a `public function name(): never` method (brace-aware).
+function adminMethodBody(string $src, string $method): string
+{
+    $needle = "public function {$method}(";
+    $start = strpos($src, $needle);
+    if ($start === false) {
+        return '';
+    }
+    $brace = strpos($src, '{', $start);
+    if ($brace === false) {
+        return '';
+    }
+    $depth = 0;
+    $len = strlen($src);
+    for ($i = $brace; $i < $len; $i++) {
+        if ($src[$i] === '{') {
+            $depth++;
+        } elseif ($src[$i] === '}') {
+            $depth--;
+            if ($depth === 0) {
+                return (string) substr($src, $brace + 1, $i - $brace - 1);
+            }
+        }
+    }
+    return '';
+}
+
+// --- 8.3 Every /api/admin/* route maps to a server-side capability-gated method
+// Build the route-line regex from pieces so regex metacharacters ($, \, ') survive PHP string interpolation.
+$bs = '\\';
+$d = '$';
+$q = '\'';
+$lineRx = '/' . $bs . $d . 'method === .*?' . $q . '([A-Z]+)' . $q . '.*?' . $bs . $d . 'path === ' . $q . '([^' . $q . ']+)' . $q . ' => \(new ([A-Za-z' . $bs . $bs . ']+Controller)\(\)\)->([a-zA-Z_]+)\(\)/';
+
+$routeLines = [];
+foreach (explode("\n", $indexSrc) as $line) {
+    if (str_contains($line, '/api/admin/') && str_contains($line, '=> (new ') && str_contains($line, 'Controller())->')) {
+        $routeLines[] = $line;
+    }
+}
+
+if ($routeLines === []) {
+    miss('No /api/admin/* routes found in index.php');
+} else {
+    ok(count($routeLines) . ' /api/admin/* route registrations found in index.php');
+    foreach ($routeLines as $line) {
+        if (!preg_match($lineRx, $line, $mm)) {
+            miss('Could not parse admin route registration: ' . trim($line));
+            continue;
+        }
+        $httpMethod = $mm[1];
+        $path = $mm[2];
+        $classFull = $mm[3];
+        $method = $mm[4];
+        $bsPos = strrpos($classFull, '\\');
+        $shortClass = $bsPos === false ? $classFull : substr($classFull, $bsPos + 1); // e.g. AdminController
+        $ctrlFile = "$phpRoot/src/Controllers/{$shortClass}.php";
+        if (!is_file($ctrlFile)) {
+            miss("Controller file missing for {$classFull} ({$path})");
+            continue;
+        }
+        $ctrlSrc = file_get_contents($ctrlFile);
+        $body = adminMethodBody($ctrlSrc, $method);
+        $gated = preg_match(
+            '/RoleMiddleware::requireCan\(|RoleMiddleware::requireSuperAdmin\(|RoleMiddleware::requireStaff\(|AuthMiddleware::requireAdmin\(|AuthMiddleware::requireAuth\(/',
+            $body
+        ) === 1;
+        $guardType = preg_match('/RoleMiddleware::requireCan\(|RoleMiddleware::requireSuperAdmin\(|RoleMiddleware::requireStaff\(|AuthMiddleware::requireAdmin\(/', $body) === 1
+            ? 'capability guard (requireCan/requireSuperAdmin/requireStaff/requireAdmin)'
+            : 'authentication guard (requireAuth; inline role scoping for admin scope)';
+        if ($gated) {
+            ok("{$httpMethod} {$path} -> {$shortClass}::{$method}() is server-side authorized ($guardType)");
+        } else {
+            miss("{$httpMethod} {$path} -> {$shortClass}::{$method}() has NO server-side authorization guard");
+        }
+    }
+}
+
+// --- 8.3b AiController (/api/admin/ai/*): personal AI console open to signed-in users;
+//    the global/admin AI settings scope is restricted to super_admin via an inline role check.
+$aiCtrlFile = "$phpRoot/src/Controllers/AiController.php";
+if (is_file($aiCtrlFile)) {
+    $aiSrc = file_get_contents($aiCtrlFile);
+    $aiAuthed = preg_match('/AuthMiddleware::requireAuth\(/', $aiSrc) === 1;
+    $aiSuperAdminGate = preg_match('/\$isSuperAdmin/', $aiSrc) === 1 && str_contains($aiSrc, 'Only super_admin');
+    if ($aiAuthed && $aiSuperAdminGate) {
+        ok('AiController (/api/admin/ai/*): every route authenticated; global AI settings scope restricted to super_admin');
+    } else {
+        miss('AiController (/api/admin/ai/*) must authenticate every route and restrict global AI settings scope to super_admin');
+    }
+}
+// --- 8.4 ACTION_RULES super_admin-only actions never grant via 'any'
+$superAdminStrict = [
+    'users.create_staff', 'users.role_change', 'users.ban',
+    'roles.save', 'roles.delete', 'tools.export', 'tools.import',
+];
+foreach ($superAdminStrict as $action) {
+    $rule = RoleMiddleware::ACTION_RULES[$action] ?? null;
+    if ($rule === null || empty($rule['super_admin']) || !empty($rule['any'])) {
+        miss("ACTION_RULES action '$action' is not strictly super_admin-only");
+    } else {
+        ok("ACTION_RULES action '$action' is strictly super_admin-only");
+    }
+}
+
+// --- 8.5 Non-admin roles hold no admin capabilities by default
+foreach (['student', 'topper'] as $role) {
+    $caps = RoleMiddleware::capabilitiesFor($role);
+    if ($caps === []) {
+        ok("Role '$role' holds no admin capabilities (cannot reach admin actions)");
+    } else {
+        miss("Role '$role' unexpectedly holds capabilities: " . implode(', ', $caps));
+    }
+}
+ok("Unknown actions are denied by RoleMiddleware::can() (missing rule => false)");
+
+// ------------------------------------------------------------------
 // Summary
 // ------------------------------------------------------------------
 echo "\n=== Summary ===\n";

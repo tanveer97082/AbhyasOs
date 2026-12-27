@@ -4,6 +4,7 @@ declare(strict_types=1);
 namespace App\Controllers;
 
 use App\Config\Database;
+use App\Config\Env;
 use App\Middleware\AuthMiddleware;
 use App\Middleware\RateLimitMiddleware;
 use App\Middleware\RoleMiddleware;
@@ -27,6 +28,11 @@ final class AdminController
         'ebooks' => 'official_ebooks.json',
     ];
 
+    // Sub-phase 4.4: dashboard KPI endpoint runs COUNT queries on every load;
+    // cache it briefly (90 s, within the 60-120 s target) so repeated loads
+    // skip the DB scans. (< 300 ms p95 target for dashboard.)
+    private const OVERVIEW_CACHE_TTL_SECONDS = 90;
+
     public function __construct(
         private readonly NotesRepository $notes = new NotesRepository()
     ) {
@@ -35,6 +41,15 @@ final class AdminController
     public function overview(): never
     {
         $actor = RoleMiddleware::requireCan('dashboard.view');
+        $role = preg_replace('/[^a-z0-9_-]/i', '', (string) ($actor['role'] ?? 'staff'));
+
+        // Sub-phase 4.4: short-TTL file cache so repeated dashboard loads skip
+        // the COUNT queries (dashboard KPI target < 300 ms p95).
+        $cached = $this->readOverviewCache($role);
+        if ($cached !== null) {
+            Http::cachedJson($cached, self::OVERVIEW_CACHE_TTL_SECONDS);
+        }
+
         $pdo = Database::pdo();
 
         $totalUsers = (int) $pdo->query('SELECT COUNT(*) FROM users')->fetchColumn();
@@ -91,7 +106,7 @@ final class AdminController
              FROM content_reports WHERE status = 'pending' ORDER BY created_at DESC LIMIT 6"
         )->fetchAll();
 
-        Http::json([
+        $payload = [
             'ok' => true,
             'role' => $actor['role'],
             'capabilities' => RoleMiddleware::capabilitiesFor((string) $actor['role']),
@@ -115,7 +130,61 @@ final class AdminController
             'teams' => RoleMiddleware::can($actor, 'teams.list') ? $teams : [],
             'recentActivity' => RoleMiddleware::can($actor, 'audit.logs') ? $recentActivity : [],
             'pendingReports' => RoleMiddleware::can($actor, 'reports.list') ? $pendingReports : [],
-        ]);
+        ];
+        $this->writeOverviewCache($role, $payload);
+        Http::cachedJson($payload, self::OVERVIEW_CACHE_TTL_SECONDS);
+    }
+
+    /**
+     * Reads the short-TTL dashboard overview cache for a role.
+     * Returns the cached payload array, or null when missing / stale / unwritable.
+     */
+    private function readOverviewCache(string $role): ?array
+    {
+        $path = $this->overviewCachePath($role);
+        if ($path === '' || !is_file($path)) {
+            return null;
+        }
+        $raw = @file_get_contents($path);
+        if ($raw === false) {
+            return null;
+        }
+        $decoded = json_decode($raw, true);
+        if (!is_array($decoded) || !isset($decoded['fetchedAt']) || !is_numeric($decoded['fetchedAt'])) {
+            return null;
+        }
+        $ageMs = (int) time() * 1000 - (int) $decoded['fetchedAt'];
+        if ($ageMs > self::OVERVIEW_CACHE_TTL_SECONDS * 1000) {
+            return null;
+        }
+        $data = $decoded['data'] ?? null;
+        return is_array($data) ? $data : null;
+    }
+
+    private function writeOverviewCache(string $role, array $payload): void
+    {
+        $path = $this->overviewCachePath($role);
+        if ($path === '') {
+            return;
+        }
+        $dir = dirname($path);
+        if (!is_dir($dir) && !@mkdir($dir, 0777, true)) {
+            return;
+        }
+        $record = ['data' => $payload, 'fetchedAt' => (int) time() * 1000];
+        $json = json_encode($record, JSON_UNESCAPED_UNICODE);
+        if ($json !== false) {
+            @file_put_contents($path, $json);
+        }
+    }
+
+    private function overviewCachePath(string $role): string
+    {
+        $dir = Env::baseDir() . '/data/cache';
+        if (!is_dir($dir) && !@mkdir($dir, 0777, true) && !is_dir($dir)) {
+            return '';
+        }
+        return $dir . '/admin_overview_' . $role . '.json';
     }
 
     public function users(): never

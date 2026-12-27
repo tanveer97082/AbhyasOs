@@ -72,6 +72,9 @@ jobs:
           rsync -avz --delete -e "$SSH_CMD" \
             apps/php/public/assets/ "${REMOTE}/public/assets/"
 
+          rsync -avz --delete -e "$SSH_CMD" \
+            apps/php/bin/ "${REMOTE}/bin/"
+
           scp -i ~/.ssh/oci_key -o StrictHostKeyChecking=yes -o ConnectTimeout=15 \
             apps/php/public/index.php "${REMOTE}/public/index.php"
 
@@ -84,10 +87,11 @@ jobs:
             "${OCI_USER}@${OCI_HOST}" 'bash -s' <<'EOF'
           set -euo pipefail
           cd /var/www/abhyasos
-          sudo find src views public/assets -type d -exec chmod 755 {} +
+          sudo find src views public/assets bin -type d -exec chmod 755 {} +
           sudo find src views public/assets -type f -exec chmod 644 {} +
+          sudo find bin -type f -exec chmod 755 {} +
           sudo chmod 644 public/index.php
-          sudo chgrp -R www-data src views public/assets public/index.php
+          sudo chgrp -R www-data src views public/assets public/index.php bin
           sudo systemctl reload php8.3-fpm
           sudo nginx -t && sudo systemctl reload nginx
           EOF

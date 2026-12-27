@@ -8,6 +8,7 @@ use App\Config\Env;
 use App\Middleware\AuthMiddleware;
 use App\Middleware\RoleMiddleware;
 use App\Support\AuditLogger;
+use App\Support\BuilderSchema;
 use App\Support\Catalog;
 use App\Support\Http;
 use App\Support\NotesRepository;
@@ -249,30 +250,48 @@ final class AdminApiController
     {
         AuthMiddleware::requireUser();
         $notes = new NotesRepository();
-        $data = $notes->readSafeJson('bseb_2027_notices.json');
-        $items = is_array($data) ? $data : [];
-
-        $normalized = [];
-        foreach ($items as $n) {
-            if (!is_array($n)) {
-                continue;
-            }
-            $normalized[] = [
-                'id' => (string) ($n['id'] ?? ''),
-                'issuedDate' => (string) ($n['issuedDate'] ?? ''),
-                'category' => (string) ($n['category'] ?? ''),
-                'circularNo' => (string) ($n['circularNo'] ?? ''),
-                'titleEn' => (string) ($n['titleEn'] ?? ''),
-                'titleHi' => (string) ($n['titleHi'] ?? ''),
-                'summaryEn' => (string) ($n['summaryEn'] ?? ''),
-                'url' => (string) ($n['url'] ?? ''),
-                'pdfUrl' => (string) ($n['pdfUrl'] ?? ''),
-            ];
-        }
-
         [$page, $limit] = $this->pageLimit();
-        $paginated = $this->paginate($normalized, $page, $limit);
-        Http::json(['ok' => true] + $paginated);
+
+        // Sub-phase 4.4: file-backed ETag/If-None-Match (304) cache — notices
+        // change rarely, so a 304 avoids re-reading and re-paginating the file.
+        // max-age 1 h + stale-while-revalidate is set by cachedFileJson.
+        $filePath = $notes->resolveSafeFilePath('bseb_2027_notices.json') ?? '';
+        $queryKey = "notices:{$page}:{$limit}";
+        Http::cachedFileJson($filePath, function () use ($notes, $page, $limit): array {
+            $data = $notes->readSafeJson('bseb_2027_notices.json');
+            $items = is_array($data) ? $data : [];
+
+            $normalized = [];
+            foreach ($items as $n) {
+                if (!is_array($n)) {
+                    continue;
+                }
+                $normalized[] = [
+                    'id' => (string) ($n['id'] ?? ''),
+                    'issuedDate' => (string) ($n['issuedDate'] ?? ''),
+                    'category' => (string) ($n['category'] ?? ''),
+                    'circularNo' => (string) ($n['circularNo'] ?? ''),
+                    'titleEn' => (string) ($n['titleEn'] ?? ''),
+                    'titleHi' => (string) ($n['titleHi'] ?? ''),
+                    'summaryEn' => (string) ($n['summaryEn'] ?? ''),
+                    'url' => (string) ($n['url'] ?? ''),
+                    'pdfUrl' => (string) ($n['pdfUrl'] ?? ''),
+                ];
+            }
+
+            $total = count($normalized);
+            $totalPages = (int) ceil($total / max(1, $limit));
+            if ($totalPages === 0) {
+                $totalPages = 1;
+            }
+            if ($page > $totalPages) {
+                $page = $totalPages;
+            }
+            $offset = ($page - 1) * $limit;
+            $paginated = array_values(array_slice($normalized, $offset, $limit, true));
+
+            return ['ok' => true, 'items' => $paginated, 'meta' => $this->meta($page, $limit, $total)];
+        }, 3600, $queryKey);
     }
 
     /**
@@ -446,11 +465,12 @@ final class AdminApiController
             $theme = ['default_theme' => 'light', 'site_title' => 'AbhyasOS', 'default_language' => 'hi'];
         }
 
-        Http::json([
+        // Sub-phase 4.4: ETag + Cache-Control for relatively static theme settings (< 300 ms p95).
+        Http::cachedJson([
             'ok' => true,
             'theme' => $theme,
             'settings' => $map,
-        ]);
+        ], 300);
     }
 
     /**
@@ -482,14 +502,15 @@ final class AdminApiController
             ];
         }
 
-        Http::json([
+        // Sub-phase 4.4: ETag + Cache-Control for relatively static builder layout (< 300 ms p95).
+        Http::cachedJson([
             'ok' => true,
             'builder' => [
                 'version' => '1.0.0',
                 'source' => isset($map['builder_layout']) ? 'settings' : 'default',
                 'layout' => $layout,
             ],
-        ]);
+        ], 300);
     }
 
     /**

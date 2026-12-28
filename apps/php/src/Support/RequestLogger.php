@@ -85,6 +85,16 @@ final class RequestLogger
     }
 
     /**
+     * Get the matched route for the current request.
+     *
+     * @return string|null
+     */
+    public static function route(): ?string
+    {
+        return self::$route;
+    }
+
+    /**
      * Set the matched route for the current request.
      */
     public static function setRoute(string $route): void

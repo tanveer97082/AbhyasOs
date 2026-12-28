@@ -281,4 +281,36 @@ final class Database
             }
         }
     }
+
+    /**
+     * Phase 10.2 — Hash a query so it can be logged without exposing raw SQL
+     * (which may contain PII/parameters). Returns sha256 of the query.
+     *
+     * @param string $query Raw SQL (parameters may be bound; hash only the text).
+     * @return string sha256 hex digest
+     */
+    public static function hashQuery(string $query): string
+    {
+        return hash('sha256', $query);
+    }
+
+    /**
+     * Phase 10.2 — Report a slow query via the structured request logger.
+     * Only the query hash is logged, never raw SQL.
+     *
+     * @param string $queryHash sha256 of the normalized query
+     * @param float $latencyMs Query latency in milliseconds
+     * @param string|null $route Current route (from RequestLogger)
+     * @param string|null $requestId Current request ID (from RequestLogger)
+     */
+    public static function logSlowQuery(string $queryHash, float $latencyMs, ?string $route = null, ?string $requestId = null): void
+    {
+        if ($route !== null && RequestLogger::route() !== $route) {
+            RequestLogger::setRoute($route);
+        }
+        if ($requestId !== null) {
+            RequestLogger::setRequestId($requestId);
+        }
+        \App\Support\RequestLogger::logSlowQuery($queryHash, $latencyMs);
+    }
 }

@@ -6,12 +6,9 @@
 
 **AbhyasOS** (`com.abhyasos.prep`) is an offline-first study, practice, and exam-preparation platform for **Class 6–12 Boards (BSEB, CBSE & State Boards), Humanities, Under-10th National Competitions (JNVST, Sainik School, RMS CET, NMMS, Olympiads), and NEET / JEE**.
 
-The monorepo contains **three deployables** sharing one content catalog:
-- **Web App (`apps/web/`):** Vite + TypeScript SPA on Cloudflare Pages (`https://abhyasos.dpdns.org`)
-- **Android App (`apps/android/` + `apps/portal/`):** Native Kotlin/Java app (`minSdk 24`, `targetSdk 35`) with WebView study portal, on-device OCR/AI Tutor, Focus Mode sync & offline Class Bundle downloads
-- **PHP Portal & API (`apps/php/`):** Zero-dependency PSR-4 PHP 8.2/8.3+ SSR portal & REST API for Oracle Cloud Free Tier
-
-> **Master Plan, Roadmap & Architecture Reference:** See [docs/MASTER-PLAN.md](docs/MASTER-PLAN.md) (living plan — completed items are deleted directly from the plan as implemented).
+The monorepo contains **two deployables** sharing one content catalog:
+- **Android App (`apps/android/`):** Native Kotlin/Java app (`minSdk 24`, `targetSdk 35`) with bundled WebView study portal, on-device OCR/AI Tutor, Focus Mode sync and offline study
+- **PHP Portal & API (`apps/php/`):** Zero-dependency PSR-4 PHP 8.2/8.3+ SSR portal & REST API on Oracle Cloud Free Tier (`https://abhyasos.dpdns.org`)
 
 ## Screenshots
 
@@ -24,13 +21,13 @@ The monorepo contains **three deployables** sharing one content catalog:
 </p>
 
 Full-size 1080×1920 PNGs live in [`docs/store-screenshots/`](docs/store-screenshots/).  
-**Privacy Policy:** [apps/web/public/privacy-policy.html](apps/web/public/privacy-policy.html) · **Incident SOP:** [docs/MASTER-PLAN.md](docs/MASTER-PLAN.md#63-incident--breach-response-sop-72-hour) · **Contact:** `admin.abhyasos@gmail.com`
+**Privacy Policy:** [apps/php/public/privacy-policy.html](apps/php/public/privacy-policy.html) · **Contact:** `admin.abhyasos@gmail.com`
 
 ## Content & Subjects
 
 - **79 subjects / 1,110 chapters** across Class 6–12 (Science, Maths, Social Science, Sanskrit, Hindi, English, Urdu RTL, and Class 11–12 Humanities) + `practice_bank`, `model_papers` (116 sets), and `neet_jee_bank` (12 exam-level banks).
-- **Canonical storage:** Cloudflare R2 bucket `abhyasos-content` served via `services/content-api/` (`/api/content/*` & `/r2/*`) and indexed in `bundles/index.json` (**12 disjoint class/addon bundles**, `v2026.12.25-3`, per-file SHA-256).
-- **APK/Web seed-shrink:** `apps/web/public/notes_data/` and `apps/android/app/src/main/assets/notes_data/` keep core-only index files (~1.3 MB); full class bundles download on demand via `ClassBundleManager` on Android.
+- **Canonical storage:** PHP `NOTES_DATA_DIR` (`apps/php/data/notes_data/`), served by the PHP server at `https://abhyasos.dpdns.org/api/content/<path>`.
+- **APK seed-shrink:** `apps/android/app/src/main/assets/notes_data/` keeps core-only index files; full chapters and banks are fetched from `/api/content/` on demand.
 
 ## Key Features
 
@@ -39,45 +36,31 @@ Full-size 1080×1920 PNGs live in [`docs/store-screenshots/`](docs/store-screens
 - **6-Mode Quick Revision & Diagram Lab:** Spaced flashcards, due-today mistake book, weak-topic drills, rapid sprints, match pairs, true/false, and SVG diagram quizzes.
 - **Live CBT Engine, OMR Mode & Team Tests:** Fullscreen timed mocks (`+4/-1` & BSEB 50% choice caps), Question Reports, and online/offline Team Test rooms (`exam_rooms`).
 - **On-Device AI Tutor, OCR & Focus Sync:** Optional MediaPipe small AI model, ML Kit (Latin + Devanagari) + Tesseract (Urdu) OCR, offline TTS, Digital Wellbeing Focus panel, quick tile, and home-screen countdown widget.
-- **Lazy Firebase & Encrypted Vault:** Deferred Auth/Firestore/App Check chunks on web, AES-GCM Keystore-backed credentials on Android, Zero-PII leaderboard, and admin feature controls.
+- **Lazy Firebase & Encrypted Vault:** AES-GCM Keystore-backed credentials on Android, Zero-PII leaderboard, and admin feature controls.
 
 ## Repository Layout
 
 ```text
 ├── apps/
-│   ├── web/                # Vite + TypeScript SPA (modular src/main.ts + src/ui/ + src/services/)
-│   ├── portal/             # Shared WebView portal source compiled into Android assets
-│   ├── android/            # Native Kotlin/Java Android app (com.bseb.revisionnotes / com.abhyasos.prep)
+│   ├── android/            # Native Kotlin/Java Android app (com.abhyasos.prep)
 │   └── php/                # Zero-dependency PHP 8.2/8.3+ SSR portal & REST API
-├── packages/
-│   ├── shared/             # Shared TypeScript modules compiled into web & portal
-│   └── content-client/     # Worker/R2 fetch & edge cache client
-├── services/
-│   ├── content-api/        # Cloudflare Worker R2 API + WhatsApp OTP
-│   └── firebase/           # firestore.rules, firebase.json & emulator tests
-├── bundles/index.json      # Canonical SHA-256 catalog for 12 R2 class/addon bundles
-├── scripts/                # Build, sync, audit, retag, R2 publish, PHP build & verify scripts
-├── tests/                  # Playwright E2E specs & fixtures
-├── docs/MASTER-PLAN.md     # Living Master Plan + architecture/security/syllabus reference
-└── .github/workflows/      # APK CI, secret scan (gitleaks) & daily JEE/NEET feed sync
+├── scripts/                # Content maintenance, PHP build/verify & security checks
+├── services/firebase/      # firestore.rules, firebase.json & emulator tests
+└── .github/workflows/      # APK CI, PHP CI, secret scan & daily JEE/NEET feed sync
 ```
 
 ## Common Commands
 
 ```bash
 npm install
-npm run dev              # Start web dev server (Vite :3000)
-npm run build            # Build portal + sync core assets + Vite web build + parity check
-npm run lint             # TypeScript type check (tsc --noEmit)
-npm run lint:eslint      # ESLint across apps/ and packages/
-npm run verify           # Run all local gates (TS, ESLint, build, parity, security, PHP JS/data)
-npm run verify:content   # Verify bundles/index.json SHA-256 (pass -- --live for R2 check)
+npm run build            # Build/minify PHP portal JS & CSS with esbuild (alias: build:php)
+npm run verify           # Local gates: portal boot, security check, Kotlin hygiene, PHP JS syntax/data
 npm run verify:php       # Verify apps/php/data/notes_data/ completeness (1,110 chapters + 116 papers)
-npm run build:php        # Minify apps/php/public/assets/{js,css} with esbuild
 npm run security:check   # Manifest, FileProvider, R8/signing, CI & code security checks
-npm run test:e2e         # Playwright E2E (CI / Chromium)
-npm run cf:dev           # Local Cloudflare Worker dev (services/content-api/)
-npm run cf:deploy        # Deploy Cloudflare Worker
+npm run test:portal      # Headless portal boot & callback smoke test
+npm run sync:jee         # Refresh official JEE feed (Android asset)
+npm run sync:neet        # Refresh official NEET feed (Android asset)
+npm test                 # Firestore security rules emulator tests
 ```
 
 ## Build the Android App
@@ -110,7 +93,8 @@ openssl rand -hex 32   # paste into JWT_SECRET=
 - **SQLite** (default): auto-creates tables via `database/schema.sqlite.sql`. **MySQL 8.0+**: set `DB_DRIVER=mysql` and load `database/schema.sql`.
 - **Sync notes data & verify:**
   ```bash
-  cd /var/www/abhyasos && bash deploy/setup-notes-data.sh --from-r2
+  # Optional: copy a local notes_data tree into apps/php/data/notes_data/
+  bash apps/php/deploy/setup-notes-data.sh --from-local /path/to/notes_data
   # From repo root:
   npm run build:php && npm run verify:php
   ```
@@ -118,36 +102,17 @@ openssl rand -hex 32   # paste into JWT_SECRET=
 - **First-Run Admin:** Visit `/admin` once to claim the first admin account (set `ADMIN_SETUP_TOKEN` in `.env` if desired); locks automatically after setup.
 - **Key Endpoints:** `GET /api/health`, `/api/subjects`, `/api/taxonomy`, `/api/chapter`, `/api/feeds/app-release`, `POST /api/auth/register|login`, `GET /api/auth/me`, `/api/progress`, `POST /api/progress/sync`, `/api/quiz/generate|generate-from-paper|submit`, `/api/team/create|join`, `GET /api/team/{code}`, `/api/admin/overview`.
 
-## Cloudflare Worker Content API (`services/content-api/`)
+## PHP Content API
 
-Single Worker + single R2 bucket (`abhyasos-content`) serving all roles:
-- `GET /api/content/health` — Public health JSON (`whatsappConfigured: true|false`)
-- `GET /api/content/<key>` — Public read for notes JSON & `bundles/index.json` (accepts `biology/ch01.json` or `notes_data/biology/ch01.json`)
-- `GET /r2/<key>` — Public read for PDFs / ebooks
-- `PUT /api/content/publish?path=<key>` — **Admin only** (RS256 Firebase ID token + `ADMIN_EMAILS` or Firestore `role == "admin"`, fail-closed)
-- `POST /api/content/otp/whatsapp` — WhatsApp OTP delivery (uses `META_WHATSAPP_TOKEN` + `META_WHATSAPP_PHONE_ID` secrets)
-
-```bash
-cd services/content-api
-npx wrangler login
-npx wrangler r2 bucket create abhyasos-content   # one-time
-npx wrangler secret put META_WHATSAPP_TOKEN
-npx wrangler secret put META_WHATSAPP_PHONE_ID
-npx wrangler deploy
-npx wrangler tail                                # live logs
-```
-
-Bulk content publish from repo root:
-```bash
-PUBLISH_SOURCE_DIR="$TMPDIR/notes-publish" node scripts/publish-r2.mjs --full
-npm run verify:content -- --live
-```
-Keep the R2 bucket private (no `r2.dev` public URL) so admin guards stay enforced through the Worker. Never store Meta tokens or service-account keys in Firestore or client code.
+The PHP server serves study JSON directly from `NOTES_DATA_DIR`:
+- `GET /api/content/health` — Public health JSON (`{ "ok": true, "service": "abhyasos-php-content" }`)
+- `GET /api/content/<path>` — Public read for `notes_data` JSON files (accepts `class10/biology/ch02.json` or `notes_data/class10/biology/ch02.json`; JSON only, realpath-confined)
 
 ## GitHub Actions Releases & Secrets
 
-Pushing to `main` or triggering **Build AbhyasOS Android APK** runs `.github/workflows/build-apk.yml` (security/parity checks, Gradle lint & tests, signed release APK, and GitHub Release `AbhyasOS-v<VERSION_NAME>-android-universal-release.apk`).
+Pushing to `main` or triggering **Build AbhyasOS Android APK** runs `.github/workflows/build-apk.yml` (security/quality checks, Firestore emulator tests, Gradle lint & tests, signed release APK, and GitHub Release `AbhyasOS-v<VERSION_NAME>-android-universal-release.apk`).
 
 Required repository secrets:
 - `ANDROID_KEYSTORE_BASE64`, `ANDROID_KEYSTORE_PASSWORD`, `ANDROID_KEY_ALIAS`, `ANDROID_KEY_PASSWORD`
-- Worker secrets (via `wrangler secret put` in `services/content-api/`): `META_WHATSAPP_TOKEN`, `META_WHATSAPP_PHONE_ID`
+- Firebase/Android build config: `VITE_FIREBASE_API_KEY`, `VITE_FIREBASE_AUTH_DOMAIN`, `VITE_FIREBASE_PROJECT_ID`, `VITE_FIREBASE_STORAGE_BUCKET`, `VITE_FIREBASE_MESSAGING_SENDER_ID`, `VITE_FIREBASE_APP_ID`, `VITE_GOOGLE_OAUTH_CLIENT_ID`, `VITE_ADMIN_EMAIL`
+- Daily feed sync requires only the default `GITHUB_TOKEN` (no external API keys)

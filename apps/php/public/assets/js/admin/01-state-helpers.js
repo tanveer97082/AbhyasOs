@@ -2,6 +2,7 @@ const SECTION_TITLES = {
   dashboard: 'Dashboard',
   chapters: 'Chapters & Notes',
   mcqs: 'MCQ Bank & Tagger',
+  'mcq-qa-report': 'MCQ QA Report',
   media: 'Media & Ebooks',
   feeds: 'Feeds & Notices',
   teams: 'Teams & Batches',
@@ -10,6 +11,13 @@ const SECTION_TITLES = {
   appearance: 'Appearance & Flags',
   tools: 'Tools & Backup',
   settings: 'Settings',
+  ai: 'AI Console',
+  builder: 'Page Builder',
+  'theme-layout': 'Header, Footer & Nav',
+  'theme-presets': 'Presets',
+  'theme-css': 'Custom CSS',
+  'bilingual-report': 'Bilingual Completeness',
+  'import-provenance': 'Safe Import & Provenance',
 };
 
 const CAP_DESC = {
@@ -21,6 +29,11 @@ const CAP_DESC = {
   moderate_reports: 'Review and resolve flagged questions & mistakes',
   manage_teams: 'Manage group batches and team test cohorts',
   view_analytics: 'Access system metrics and health diagnostics',
+  'chapters.review_assign': 'Assign a reviewer to a chapter',
+  'chapters.review_approve': 'Approve or reject a chapter in review',
+  'chapters.review_publish': 'Publish an approved chapter',
+  'chapters.schedule_publish': 'Schedule or unpublish a chapter',
+  'content.bilingual': 'View bilingual completeness / missing-field report',
 };
 
 const TIER_LIST = ['foundation', 'board', 'neet', 'jee'];
@@ -39,12 +52,20 @@ const ICONS = {
   save: '<path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"/><polyline points="17 21 17 13 7 13 7 21"/><polyline points="7 3 7 8 15 8"/>',
   external: '<path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/>',
   file: '<path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/>',
+  arrowUp: '<polyline points="18 15 12 9 6 15"/>',
+  arrowDown: '<polyline points="6 9 12 15 18 9"/>',
+  undo: '<path d="M21 12a9 9 0 0 0-9-9 9 9 0 0 0-6 2.1"/><path d="M3 12h18"/><polyline points="21 12 15 18 21 24"/>',
+  redo: '<path d="M3 12a9 9 0 0 1 9-9 9 9 0 0 1 6 2.1"/><path d="M21 12H3"/><polyline points="3 12 9 18 3 24"/>',
+  refresh: '<polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/>',
+  eye: '<path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/>',
+  'check-circle': '<path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/>',
 };
 
 const SECTION_TITLES_HI = {
   dashboard: 'डैशबोर्ड',
   chapters: 'अध्याय और नोट्स',
   mcqs: 'MCQ बैंक और टैगर',
+  'mcq-qa-report': 'MCQ QA रिपोर्ट',
   media: 'मीडिया और ईबुक',
   feeds: 'फ़ीड्स और सूचनाएँ',
   teams: 'टीम्स और बैच',
@@ -53,6 +74,65 @@ const SECTION_TITLES_HI = {
   appearance: 'फ़ीचर फ्लैग्स',
   tools: 'टूल्स और बैकअप',
   settings: 'सेटिंग्स',
+  ai: 'AI कंसोल',
+  builder: 'पेज बिल्डर',
+  'theme-css': 'कस्टम CSS',
+  'bilingual-report': 'द्विभाषिक पूर्णता',
+  'import-provenance': 'सुरक्षित आयात और उत्पत्ति',
+  search: 'Search',
+  search_en: 'Search',
+  search_hi: 'खोज',
+  search_placeholder: 'Search chapters, MCQs, notices & users',
+  search_filter_all: 'All',
+  search_filter_chapters: 'Chapters',
+  search_filter_mcqs: 'MCQs',
+  search_filter_notices: 'Notices',
+  search_filter_users: 'Users',
+  search_type_admin: 'Admin',
+  search_type_learner: 'Learner',
+  search_no_results: 'No results found',
+  search_relevance: 'Relevance',
+  search_chapter: 'Chapter',
+  search_mcq: 'MCQ',
+  search_notice: 'Notice',
+  search_user: 'User',
+};
+
+const SECTION_TITLES_UR = {
+  dashboard: 'ڈیش بورڈ',
+  chapters: 'باب اور نوٹس',
+  mcqs: 'MCQ بینک اور ٹیگر',
+  'mcq-qa-report': 'MCQ QA رپورٹ',
+  media: 'میڈیا اور ای بکس',
+  feeds: 'فیدز اور نوٹس',
+  teams: 'ٹیمز اور بیچ',
+  users: 'صارفین اور کردار',
+  reports: 'رپورٹ اور معقولسازی',
+  appearance: 'خصوصیات اور فلیگ',
+  tools: 'ٹولز اور بیک اپ',
+  settings: 'سيٹنگز',
+  ai: 'AI کنسول',
+  builder: 'صفحہ بلڈر',
+  'theme-css': 'کسٹم سی ایس ایس',
+  'bilingual-report': 'دو لسانیت کی mukammal',
+  'import-provenance': 'محفوظ درآمد اور اصل',
+  search: 'تلاش',
+  search_en: 'تلاش',
+  search_hi: 'تلاش',
+  search_placeholder: 'باب، MCQs، نوٹس اور صارفین تلاش کریں',
+  search_filter_all: 'سب',
+  search_filter_chapters: 'باب',
+  search_filter_mcqs: 'MCQs',
+  search_filter_notices: 'نوٹس',
+  search_filter_users: 'صارفین',
+  search_type_admin: 'اڈمین',
+  search_type_learner: 'سیکھنے والا',
+  search_no_results: 'کوئی نتیجہ نہیں ملا',
+  search_relevance: 'اہمیت',
+  search_chapter: 'باب',
+  search_mcq: 'MCQ',
+  search_notice: 'نوٹس',
+  search_user: 'صارف',
 };
 
 const ADMIN_I18N = {
@@ -63,6 +143,9 @@ const ADMIN_I18N = {
     quick_mcqs: 'Tag MCQ Bank',
     quick_feeds: 'Publish Notice',
     quick_teams: 'New Team Test',
+    cmd_palette_title: 'Command Palette',
+    cmd_palette_desc: 'Quick jump to chapters, users, settings, notices, and admin tasks',
+    cmd_palette_empty: 'No matching admin sections',
     ready: 'Ready',
     signIn: 'Sign In',
     logOut: 'Log Out',
@@ -95,6 +178,9 @@ const ADMIN_I18N = {
     tax_topic_code: 'Topic Code',
     tax_remove: 'Remove',
     tax_add_subtopic: '+ Subtopic',
+    tax_move_up: 'Move up',
+    tax_move_down: 'Move down',
+    tax_order_updated: 'Topic order updated.',
     cms_no_chapters: 'No matching chapters',
     cms_chars: 'chars',
     pg_prev: 'Prev',
@@ -108,6 +194,16 @@ const ADMIN_I18N = {
     kpi_pending_reports: 'Pending Reports',
     kpi_active_teams: 'Active Teams',
     kpi_avg_accuracy: 'Avg Accuracy',
+    kpi_notices: 'Total Notices',
+    // Dashboard panel labels
+    dashboard_panel_quick_notice: 'Quick Notice',
+    dashboard_panel_recent_activity: 'Recent Activity',
+    dashboard_panel_recent_activity_desc: 'Admin, CMS, and moderation actions.',
+    dashboard_panel_pending_reports: 'Pending Reports',
+    dashboard_panel_pending_reports_desc: 'Flagged questions & mistakes awaiting moderation.',
+    dashboard_order_label: 'Panel order',
+    dashboard_reorder_title: 'Reorder panel',
+    dashboard_order_updated: 'Panel order saved.',
     // Dashboard
     dashboard_quick_notice: 'Quick Notice',
     dashboard_quick_notice_desc: 'Publish an official BSEB, NEET, or JEE update straight to student feeds.',
@@ -132,6 +228,41 @@ const ADMIN_I18N = {
     cms_publish_status: 'Publish Status',
     cms_status_published: 'Published',
     cms_status_draft: 'Draft',
+    cms_status_in_review: 'In Review',
+    cms_status_approved: 'Approved',
+    cms_status_scheduled: 'Scheduled',
+    cms_status_archived: 'Archived',
+    cms_status_trash: 'Trash',
+    cms_publish_at: 'Publish At',
+    cms_review_title: 'Review Workflow',
+    cms_review_assign: 'Assign Reviewer',
+    cms_reviewer_id: 'Reviewer ID',
+    cms_reviewer_name: 'Reviewer Name',
+    cms_review_comment: 'Review Comment',
+    cms_review_change_summary: 'Change Summary',
+    cms_action_assign_reviewer: 'Assign Reviewer',
+    cms_action_add_comment: 'Add Comment',
+    cms_action_transition: 'Change Status',
+    cms_action_schedule_publish: 'Schedule Publish',
+    cms_action_unpublish: 'Unpublish',
+    cms_review_saved: 'Review action saved',
+    cms_review_error: 'Review action failed',
+    mcq_qa_title: 'MCQ QA Report',
+    mcq_qa_desc: 'Answer key, explanation, difficulty, topic mapping, and duplicate detection',
+    mcq_qa_run: 'Run QA Report',
+    mcq_qa_approve: 'Approve',
+    mcq_qa_reject: 'Reject',
+    mcq_qa_flag: 'Flag',
+    mcq_qa_missing_answer_key: 'Missing answer key',
+    mcq_qa_missing_explanation: 'Missing explanation',
+    mcq_qa_missing_difficulty: 'Missing difficulty',
+    mcq_qa_missing_topic: 'Missing topic mapping',
+    mcq_qa_duplicate: 'Duplicate question',
+    mcq_qa_fully_passed: 'Fully QA passed',
+    mcq_qa_comment: 'QA Comment',
+    mcq_qa_change_summary: 'Change Summary',
+    mcq_qa_saved: 'QA action saved',
+    mcq_qa_error: 'QA action failed',
     cms_overview: 'Chapter Overview',
     cms_lang_hi: 'Primary / Hindi HTML',
     cms_lang_en: 'English HTML',
@@ -150,6 +281,17 @@ const ADMIN_I18N = {
     cms_rte_image: 'Image',
     cms_rte_format_html: 'Format HTML',
     cms_save_notes: 'Save Chapter Notes',
+    // Review workflow (sub-phase 7.2) — additional keys not already defined above
+    cms_btn_submit_review: 'Submit for Review',
+    cms_btn_approve: 'Approve',
+    cms_btn_publish: 'Publish',
+    cms_review_assigned_to: 'Assigned to',
+    cms_reviewed_at: 'Reviewed at',
+    cms_review_no_reviewer: 'No reviewer assigned',
+    cms_schedule_publish_at: 'Schedule publish at',
+    cms_clear_schedule: 'Clear schedule',
+    cms_review_confirm_unpublish: 'Unpublish this chapter? It will revert to draft.',
+    cms_review_confirm_reject: 'Reject this chapter back to draft?',
     cms_taxonomy: 'Topic Taxonomy Editor',
     cms_taxonomy_desc: 'Visual topic cards & JSON synced bidirectionally for Notes and MCQ filtering',
     cms_add_topic: 'Add Topic',
@@ -189,6 +331,9 @@ const ADMIN_I18N = {
     media_no_file: 'No file selected',
     media_upload_btn: 'Upload File',
     media_uploaded_assets: 'Uploaded Assets',
+    media_all_folders: 'All folders',
+    media_no_match: 'No matching files',
+    media_search_placeholder: 'Search files, folders, or extensions...',
     media_ebook_title: 'Official Ebook Entry',
     media_ebook_desc: 'Add or update a textbook chapter link in official_ebooks.json.',
     media_chapter_no: 'Chapter #',
@@ -281,19 +426,122 @@ const ADMIN_I18N = {
     import_modal_title: 'Import MCQs (CSV / JSON)',
     import_modal_desc: 'Upload a file or paste JSON array / CSV with headers: question, questionEn, optA..optD, optAEn..optDEn, correctIndex, explanation, explanationEn, topicId, tier.',
     import_choose_file: 'Choose CSV or JSON file',
-    import_paste: 'Or paste CSV / JSON content',
     import_mode: 'Import Mode',
     import_mode_append: 'Append to existing chapter MCQs',
     import_mode_replace: 'Replace all chapter MCQs',
     import_btn: 'Import MCQs',
+    // Safe Import & Provenance (sub-phase 7.5)
+    import_title: 'Safe Import & Provenance',
+    import_desc: 'Dry-run validation, row errors, duplicate handling, rollback snapshots, and source/citation provenance.',
+    import_dryrun_title: 'Dry-Run / Import',
+    import_dryrun_desc: 'Validate rows without writing, then import with rollback snapshot.',
+    import_source: 'Source',
+    import_source_csv: 'CSV',
+    import_source_json: 'JSON',
+    import_target: 'Target',
+    import_target_chapters: 'Chapters',
+    import_target_mcqs: 'MCQs',
+    import_target_notices: 'Notices',
+    import_class: 'Class',
+    import_subject: 'Subject',
+    import_chapter: 'Chapter #',
+    import_citation: 'Source / Citation',
+    import_syllabus: 'Syllabus Version',
+    import_last_verified: 'Last Verified (YYYY-MM-DD)',
+    import_dup_strategy: 'Duplicate Handling',
+    import_dup_skip: 'Skip duplicates',
+    import_dup_replace: 'Replace duplicates',
+    import_file: 'Choose CSV/JSON file',
+    import_btn_dryrun: 'Dry-Run',
+    import_btn_import: 'Import',
+    import_results_title: 'Dry-Run Results',
+    import_results_desc: 'Per-row status: ok / skipped (duplicate) / error with messages.',
+    import_btn_rollback: 'Rollback Last Import',
+    import_provenance_title: 'Provenance / Import History',
+    import_provenance_desc: 'Source, citation, syllabus version, last-verified date, and import actor per batch.',
+    import_prov_all: 'All targets',
     // Reports
     reports_pending: 'Pending',
     reports_all: 'All',
     reports_approved: 'Approved',
+    reports_submit_title: 'Report Content or Question',
+    reports_submit_desc: 'Help us improve by reporting issues with chapters, MCQs, or other content.',
+    reports_submit_btn: 'Submit Report',
+    reports_cancel_btn: 'Cancel',
+    reports_my_title: 'My Reports',
+    reports_my_desc: 'View the status of reports you have submitted.',
     reports_resolved: 'Resolved',
     reports_rejected: 'Rejected',
     reports_refresh: 'Refresh',
     reports_no_reports: 'No reports found',
+    // Content Quality Checks (sub-phase 7.1)
+    content_checks_title: 'Content Quality Checks',
+    content_checks_desc: 'Automated validation of chapter JSONs: schema, required fields, media URLs, duplicate IDs, translations, and unsafe markup.',
+    content_checks_run: 'Run Checks',
+    content_checks_refresh: 'Refresh',
+    content_checks_file: 'File',
+    content_checks_class: 'Class',
+    content_checks_subject: 'Subject',
+    content_checks_chapter: 'Chapter',
+    content_checks_status: 'Status',
+    content_checks_passed: 'Passed',
+    content_checks_failed: 'Failed',
+    content_checks_issues: 'Issues',
+    content_checks_no_issues: 'No issues',
+    content_checks_empty: 'No chapters found',
+    content_checks_empty_desc: 'No chapter JSONs match the selected filters. Try a different subject, class, or severity.',
+    content_checks_severity_all: 'All',
+    content_checks_severity_error: 'Errors',
+    content_checks_severity_warning: 'Warnings',
+    content_checks_summary_total: 'Total chapters',
+    content_checks_summary_checked: 'Checked',
+    content_checks_summary_passed: 'Passed',
+    content_checks_summary_failed: 'Failed',
+    content_checks_summary_errors: 'Errors',
+    content_checks_summary_warnings: 'Warnings',
+    content_checks_check_json: 'JSON valid',
+    content_checks_check_required: 'Required fields',
+    content_checks_check_media: 'Media URLs',
+    content_checks_check_dup_ids: 'Duplicate IDs',
+    content_checks_check_translations: 'Translations',
+    content_checks_check_markup: 'Safe markup',
+    content_checks_code_json_invalid: 'Invalid JSON',
+    content_checks_code_missing_required_field: 'Missing required field',
+    content_checks_code_broken_media_url: 'Missing media file',
+    content_checks_code_duplicate_chapter_id: 'Duplicate chapter ID',
+    content_checks_code_duplicate_mcq_id: 'Duplicate MCQ ID',
+    content_checks_code_empty_translation_en: 'Missing English translation',
+    content_checks_code_empty_translation_hi: 'Missing Hindi translation',
+    content_checks_code_unsupported_markup: 'Unsafe markup',
+    content_checks_audit_ran: 'Content quality checks ran.',
+    // Bilingual completeness (sub-phase 7.3)
+    bilingual_title: 'Bilingual Completeness',
+    bilingual_desc: 'EN/HI/UR completion status per chapter, missing-field report, and per-language preview.',
+    bilingual_file: 'File',
+    bilingual_class: 'Class',
+    bilingual_subject: 'Subject',
+    bilingual_chapter: 'Chapter',
+    bilingual_title_en: 'Title (EN)',
+    bilingual_title_hi: 'Title (HI/UR)',
+    bilingual_notes_hi: 'Notes (HI/UR)',
+    bilingual_notes_en: 'Notes (EN)',
+    bilingual_overview: 'Overview',
+    bilingual_missing: 'Missing fields',
+    bilingual_complete_en: 'EN complete',
+    bilingual_complete_hi: 'HI/UR complete',
+    bilingual_completion: 'Completion',
+    bilingual_fully_bilingual: 'Fully bilingual',
+    bilingual_partially: 'Partially bilingual',
+    bilingual_en_only: 'EN only',
+    bilingual_hi_only: 'HI only',
+    bilingual_missing_both: 'Missing both',
+    bilingual_missing_report: 'Missing-field report',
+    bilingual_missing_report_desc: 'Chapters with one or more missing bilingual fields.',
+    bilingual_filter_missing: 'Incomplete only',
+    bilingual_rtl_preview: 'Urdu RTL preview',
+    bilingual_rtl_preview_desc: 'Urdu text renders right-to-left (Kalam WOFF2 font). Toggle shows a placeholder preview — UI only, no PHP change.',
+    bilingual_rtl_preview_on: 'RTL preview on',
+    bilingual_rtl_preview_off: 'RTL preview off',
     // Appearance & Feature Flags
     appearance_title: 'Appearance & Feature Flags',
     appearance_desc: 'Control banners, guest preview access, and default CBT exam parameters.',
@@ -310,13 +558,90 @@ const ADMIN_I18N = {
     appearance_cbt_tier: 'Default CBT Tier',
     appearance_cbt_count: 'Default CBT Question Count',
     appearance_save: 'Save Feature Flags',
+    // Design Tokens (Phase 6.1)
+    theme_tokens_title: 'Design Tokens',
+    theme_tokens_desc: 'Named, versioned design tokens for colors, typography, spacing, radius, shadows, and layout. Stored in site_settings and consumable as CSS custom properties (--tt-*).',
+    theme_tokens_server_authoritative: 'The server remains authoritative: values are validated and sanitized before persistence.',
+    theme_tokens_not_saved_yet: 'No tokens stored yet — bundled defaults are shown. Save to persist your changes.',
+    theme_tokens_token: 'Token',
+    theme_tokens_type: 'Type',
+    theme_tokens_value: 'Value',
+    theme_tokens_default: 'Default',
+    theme_tokens_reset_one: 'Reset to default',
+    theme_tokens_reset_all: 'Reset All to Defaults',
+    theme_tokens_save: 'Save Draft',
+    theme_tokens_save_hint: 'Edits are saved as an unpublished draft. Publish to make them live.',
+    theme_tokens_save_no_cap: 'You need the settings.save capability (manage_options) to edit tokens.',
+    theme_tokens_invalid: 'Please fix the highlighted errors before saving.',
+    theme_tokens_saved: 'Draft saved.',
+    theme_tokens_inherit: 'Inherit default',
+    theme_tokens_reset_confirm: 'Reset all tokens to bundled defaults? Changes are not persisted until you save.',
+    theme_tokens_source_stored: 'Stored in settings',
+    theme_tokens_source_defaults: 'Bundled defaults',
+    // Design Tokens live preview (Phase 6.2)
+    theme_preview_title: 'Live preview',
+    theme_preview_desc: 'Draft edits apply to this preview only. The published theme stays unchanged until you publish.',
+    theme_preview_size: 'Preview size',
+    theme_preview_desktop: 'Desktop',
+    theme_preview_tablet: 'Tablet',
+    theme_preview_mobile: 'Mobile',
+    theme_preview_source_draft: 'Draft (unpublished)',
+    theme_preview_status_published: 'Published',
+    theme_preview_status_dirty: 'Draft',
+    theme_preview_dirty: 'Unpublished changes — preview only. Publish to make them live.',
+    theme_preview_publish: 'Publish',
+    theme_preview_reset_draft: 'Reset draft',
+    theme_preview_discard: 'Discard',
+    theme_preview_refresh: 'Refresh tokens',
+    theme_preview_beforeunload: 'You have unpublished theme changes. Leaving this page will discard them.',
+    // Custom CSS (sub-phase 6.6 — safe customization)
+    theme_css_title: 'Custom CSS',
+    theme_css_desc: 'Optional CSS overrides for the theme. Restricted, size-limited (10 KB), sanitized, previewable and revisioned — no source/theme file editing.',
+    theme_css_server_authoritative: 'The server validates and sanitizes every save: @import, javascript:/data: URLs, expression(), -moz-binding and behavior: are rejected; !important is stripped; selectors are limited to standard CSS syntax.',
+    theme_css_input: 'Custom CSS',
+    theme_css_hint: 'Target preview elements such as .tp-card, .tp-h1 or .tp-btn--primary.',
+    theme_css_save: 'Save draft',
+    theme_css_preview: 'Preview',
+    theme_css_reset: 'Reset',
+    theme_css_publish: 'Publish',
+    theme_css_saved: 'Custom CSS draft saved.',
+    theme_css_reset_done: 'Custom CSS cleared.',
+    theme_css_published: 'Custom CSS published.',
+    theme_css_preview_applied: 'Custom CSS applied to preview.',
+    theme_css_reset_confirm: 'Clear the custom CSS? This saves an empty draft; the published CSS stays until you publish.',
+    theme_css_publish_confirm: 'Publish the custom CSS draft? The previously published CSS is kept as a revision.',
+    theme_css_invalid: 'Please fix the CSS errors before saving.',
+    theme_css_source_draft: 'Draft (unpublished)',
+    theme_css_source_published: 'Published',
+    theme_css_source_none: 'No custom CSS',
+    theme_css_preview_title: 'Preview',
+    theme_css_preview_desc: 'Custom CSS applies to this preview only — selectors are scoped to the preview root. Publish to make it live.',
+    theme_css_preview_hint: 'Tip: selectors like body or :root have no effect in the scoped preview; target .tp-* preview elements instead.',
+    theme_css_dirty: 'Unpublished custom CSS changes.',
+    theme_css_save_hint: 'Saves are drafts until published. The published theme is unchanged until you publish.',
+    theme_css_save_no_cap: 'You need the settings.save capability (manage_options) to edit custom CSS.',
+    theme_css_beforeunload: 'You have unpublished custom CSS changes. Leaving this page will discard them.',
+    theme_published: 'Theme published.',
+    theme_publish_failed: 'Failed to publish theme.',
+    theme_draft_reset: 'Draft reset.',
+    theme_discard_title: 'Discard edits?',
+    theme_discard_body: 'Unpublished edits will be reverted to the last published tokens. Continue?',
+    theme_discarded: 'Edits discarded.',
     // Tools & Backup
     tools_backup_title: 'Database Backup & Export',
-    tools_backup_desc: 'Exports users (without password hashes), roles, settings, teams, reports, and recent audit logs.',
+    tools_backup_desc: 'Full backup of database (users without password hashes, roles, settings, teams, reports, audit logs), notes/content files, media metadata, page builder layout, and theme config.',
     tools_download_backup: 'Download Backup JSON',
     tools_restore_title: 'Restore / Import JSON',
-    tools_restore_desc: 'Restores settings, custom roles, teams, and report statuses from a valid backup JSON.',
+    tools_restore_desc: 'Restore settings, custom roles, teams, report statuses, layout, theme, notes/content, and media metadata from a verified backup JSON. Select which sections to restore.',
     tools_restore_btn: 'Restore / Import JSON',
+    tools_preview_title: 'Backup restore preview',
+    tools_preview_confirm: 'Confirm restore',
+    tools_section_database: 'Database (users, roles, teams, reports, audit logs)',
+    tools_section_settings: 'Settings (feature flags & branding)',
+    tools_section_layouts: 'Page builder layout',
+    tools_section_theme: 'Theme config',
+    tools_section_notes_content: 'Notes & content files',
+    tools_section_media: 'Media metadata (binaries not restorable)',
     tools_health_title: 'Data Health Check',
     tools_health_desc: 'Runtime driver and required notes_data files.',
     tools_audit_title: 'Audit Logs',
@@ -340,6 +665,125 @@ const ADMIN_I18N = {
     settings_hi: 'Hindi (हिंदी)',
     settings_en: 'English',
     settings_save: 'Save Settings',
+    // Page Builder (sub-phase 5.1)
+    builder_title: 'Page Builder',
+    builder_desc: 'Compose pages from widgets — drag blocks onto the canvas, arrange them, and save.',
+    builder_widgets: 'Widgets',
+    builder_outline: 'Outline / Layers',
+    builder_canvas_empty: 'Empty canvas. Add a widget from the palette to begin composing.',
+    builder_block_settings: 'Block settings',
+    builder_no_selection: 'Select a block on the canvas to edit its properties.',
+    builder_undo: 'Undo (Ctrl+Z)',
+    builder_redo: 'Redo (Ctrl+Y)',
+    builder_preview_desktop: 'Desktop',
+    builder_preview_tablet: 'Tablet',
+    builder_preview_mobile: 'Mobile',
+    builder_save: 'Save Layout',
+    builder_publish: 'Publish',
+    builder_saving: 'Saving layout…',
+    builder_saved: 'Layout saved.',
+    builder_save_failed: 'Failed to save layout.',
+    builder_published: 'Layout published.',
+    builder_publish_failed: 'Failed to publish layout.',
+    builder_delete: 'Delete block',
+    builder_delete_confirm: 'Delete this block?',
+    builder_undone: 'Undone.',
+    builder_redone: 'Redone.',
+    builder_block_added: 'Block added.',
+    builder_block_removed: 'Block removed.',
+    // Widget types (palette labels)
+    widget_heading: 'Heading',
+    widget_richtext: 'Rich Text',
+    widget_image: 'Image',
+    widget_button: 'Button',
+    widget_card: 'Card',
+    widget_iconlist: 'Icon List',
+    widget_notice: 'Notice / Banner',
+    widget_subjectgrid: 'Subject / Exam Grid',
+    widget_faq: 'FAQ',
+    widget_cta: 'Call to Action',
+    // Block property labels
+    prop_text: 'Text',
+    prop_title: 'Title',
+    prop_body: 'Body',
+    prop_level: 'Level',
+    prop_align: 'Align',
+    prop_url: 'Link URL',
+    prop_alt: 'Alt Text',
+    prop_width: 'Width',
+    prop_loading: 'Loading',
+    loading_lazy: 'Lazy',
+    loading_eager: 'Eager',
+    // Page Builder (sub-phase 5.4 — draft, preview, publish)
+    builder_status_draft: 'Draft',
+    builder_status_published: 'Published',
+    builder_status_scheduled: 'Scheduled',
+    builder_preview: 'Preview',
+    builder_preview_title: 'Preview — {page}',
+    builder_revisions: 'Revision History',
+    builder_revision_none: 'No revisions yet.',
+    builder_restore: 'Restore this revision',
+    builder_restore_confirm: 'Restore this revision? It will become a new draft.',
+    builder_publish_confirm_title: 'Publish layout?',
+    builder_publish_confirm_body: 'Publishing makes this layout live on the site. Continue?',
+    builder_publishing: 'Publishing…',
+    builder_conflict_title: 'Layout changed',
+    builder_conflict_body: 'Another session modified this layout. Reload to resolve, or overwrite anyway.',
+    builder_overwrite: 'Overwrite anyway',
+    builder_reload: 'Reload layout',
+    builder_last_saved: 'Last saved',
+    // Templates (sub-phase 5.5)
+    builder_template_name: 'Template name',
+    builder_template_category: 'Category',
+    builder_template_description: 'Description',
+    builder_template_save: 'Save as template',
+    builder_template_apply: 'Apply template',
+    builder_template_delete: 'Delete template',
+    builder_template_list: 'Template Library',
+    builder_template_no_templates: 'No templates yet.',
+    builder_template_apply_confirm: 'Apply this template? It will replace the current layout.',
+    builder_template_creating: 'Creating template…',
+    builder_template_saved: 'Template saved.',
+    builder_template_deleted: 'Template deleted.',
+    builder_template_import: 'Import template',
+    builder_template_export: 'Export template',
+    // Consistent rendering (sub-phase 5.6)
+    builder_render: 'Render',
+    builder_render_fallback: 'Fallback render',
+    builder_render_consistent: 'Consistent rendering',
+    builder_unsuported_widget: 'Unsupported widget',
+    builder_fallback_div: 'Fallback div',
+    // Builder quality (sub-phase 5.7)
+    builder_contrast_check: 'Contrast check',
+    builder_reduced_motion: 'Reduced motion',
+    builder_accessible_heading: 'Accessible heading',
+    builder_keyboard_nav: 'Keyboard navigation',
+    builder_contrast_passed: 'Contrast passed',
+    builder_contrast_failed: 'Contrast failed',
+    builder_reduced_on: 'Reduced motion enabled',
+    builder_reduced_off: 'Reduced motion disabled',
+    prop_variant: 'Variant',
+    prop_kind: 'Notice type',
+    prop_message: 'Message',
+    prop_question: 'Question',
+    prop_answer: 'Answer',
+    prop_button_text: 'Button text',
+    prop_class: 'Class',
+    prop_subject: 'Subject',
+    prop_items: 'Items (comma-separated)',
+    prop_caption: 'Caption',
+    prop_footer: 'Footer',
+    prop_cols: 'Columns',
+    align_left: 'Left',
+    align_center: 'Center',
+    align_right: 'Right',
+    variant_primary: 'Primary',
+    variant_outline: 'Outline',
+    variant_ghost: 'Ghost',
+    notice_info: 'Info',
+    notice_warn: 'Warning',
+    notice_danger: 'Danger',
+    notice_success: 'Success',
     // Auth Gate
     auth_setup_title: 'First-Run Super Admin Setup',
     auth_setup_desc: 'No Super Admin exists yet. Create the owner account to lock this setup form.',
@@ -353,6 +797,11 @@ const ADMIN_I18N = {
     auth_login_email: 'Email Address',
     auth_login_password: 'Password',
     auth_login_btn: 'Log In',
+    saving: 'Saving…',
+    field_required: 'This field is required.',
+    offline_indicator: 'Offline — ऑफ़लाइन मोड',
+    slow_network: 'Slow network — धीमा नेटवर्क',
+    online_indicator: 'Online — ऑनलाइन',
   },
   hi: {
     groups: { Overview: 'अवलोकन', Content: 'सामग्री', Community: 'समुदाय', System: 'सिस्टम' },
@@ -361,6 +810,9 @@ const ADMIN_I18N = {
     quick_mcqs: 'MCQ बैंक टैग करें',
     quick_feeds: 'सूचना प्रकाशित करें',
     quick_teams: 'नया टीम टेस्ट',
+    cmd_palette_title: 'कमांड पैलेट',
+    cmd_palette_desc: 'अध्याय, उपयोगकर्ता, सेटिंग्स, सूचनाएं और प्रशासनिक कार्यों पर तेज़ी से जाएं',
+    cmd_palette_empty: 'कोई मेल खाता प्रशासनिक अनुभाग नहीं',
     ready: 'तैयार',
     signIn: 'साइन इन',
     logOut: 'लॉग आउट',
@@ -393,6 +845,9 @@ const ADMIN_I18N = {
     tax_topic_code: 'विषय कोड',
     tax_remove: 'हटाएं',
     tax_add_subtopic: '+ उप-विषय',
+    tax_move_up: 'ऊपर ले जाएं',
+    tax_move_down: 'नीचे ले जाएं',
+    tax_order_updated: 'विषय क्रम अपडेट किया गया.',
     cms_no_chapters: 'कोई मेल खाता अध्याय नहीं',
     cms_chars: 'वर्ण',
     pg_prev: 'पिछला',
@@ -406,6 +861,16 @@ const ADMIN_I18N = {
     kpi_pending_reports: 'लंबित रिपोर्टें',
     kpi_active_teams: 'सक्रिय टीमें',
     kpi_avg_accuracy: 'औसत सटीकता',
+    kpi_notices: 'कुल सूचनाएं',
+    // Dashboard panel labels
+    dashboard_panel_quick_notice: 'त्वरित सूचना',
+    dashboard_panel_recent_activity: 'हाल की गतिविधि',
+    dashboard_panel_recent_activity_desc: 'एडमिन, सीएमएस और मॉडरेशन क्रियाएं।',
+    dashboard_panel_pending_reports: 'लंबित रिपोर्टें',
+    dashboard_panel_pending_reports_desc: 'मॉडरेशन की प्रतीक्षा में झंडाबद्ध प्रश्न और गलतियां।',
+    dashboard_order_label: 'पैनल क्रम',
+    dashboard_reorder_title: 'पैनल पुन: क्रमित करें',
+    dashboard_order_updated: 'पैनल क्रम सहेजा गया।',
     // Dashboard
     dashboard_quick_notice: 'त्वरित सूचना',
     dashboard_quick_notice_desc: 'आधिकारिक बीएसईबी, नीट, या जेईई अपडेट सीधे छात्र फीड्स पर प्रकाशित करें।',
@@ -430,6 +895,41 @@ const ADMIN_I18N = {
     cms_publish_status: 'प्रकाशन स्थिति',
     cms_status_published: 'प्रकाशित',
     cms_status_draft: 'ड्राफ़्ट',
+    cms_status_in_review: 'समीक्षा में',
+    cms_status_approved: 'स्वीकृत',
+    cms_status_scheduled: 'निर्धारित',
+    cms_status_archived: 'संग्रहीत',
+    cms_status_trash: 'कचरा',
+    cms_publish_at: 'प्रकाशन समय',
+    cms_review_title: 'समीक्षा वर्कफ़्लो',
+    cms_review_assign: 'समीक्षक नियुक्त करें',
+    cms_reviewer_id: 'समीक्षक आईडी',
+    cms_reviewer_name: 'समीक्षक नाम',
+    cms_review_comment: 'समीक्षा टिप्पणी',
+    cms_review_change_summary: 'परिवर्तन सारांश',
+    cms_action_assign_reviewer: 'समीक्षक नियुक्त करें',
+    cms_action_add_comment: 'टिप्पणी जोड़ें',
+    cms_action_transition: 'स्थिति बदलें',
+    cms_action_schedule_publish: 'प्रकाशन निर्धारित करें',
+    cms_action_unpublish: 'प्रकाशन रद्द करें',
+    cms_review_saved: 'समीक्षा कार्रवाई सहेजी गई',
+    cms_review_error: 'समीक्षा कार्रवाई विफल रही',
+    mcq_qa_title: 'MCQ QA रिपोर्ट',
+    mcq_qa_desc: 'उत्तर कुंजी, व्याख्या, कठिनाई, विषय मैपिंग और डुप्लिकेट पहचान',
+    mcq_qa_run: 'QA रिपोर्ट चलाएं',
+    mcq_qa_approve: 'स्वीकृत करें',
+    mcq_qa_reject: 'अस्वीकार करें',
+    mcq_qa_flag: 'झंडा करें',
+    mcq_qa_missing_answer_key: 'उत्तर कुंजी गायब',
+    mcq_qa_missing_explanation: 'व्याख्या गायब',
+    mcq_qa_missing_difficulty: 'कठिनाई गायब',
+    mcq_qa_missing_topic: 'विषय मैपिंग गायब',
+    mcq_qa_duplicate: 'डुप्लिकेट प्रश्न',
+    mcq_qa_fully_passed: 'पूर्ण रूप से QA पास',
+    mcq_qa_comment: 'QA टिप्पणी',
+    mcq_qa_change_summary: 'परिवर्तन सारांश',
+    mcq_qa_saved: 'QA कार्रवाई सहेजी गई',
+    mcq_qa_error: 'QA कार्रवाई विफल रही',
     cms_overview: 'अध्याय अवलोकन',
     cms_lang_hi: 'प्राथमिक / हिन्दी एचटीएमएल',
     cms_lang_en: 'अंग्रेज़ी एचटीएमएल',
@@ -448,6 +948,17 @@ const ADMIN_I18N = {
     cms_rte_image: 'छवि',
     cms_rte_format_html: 'एचटीएमएल प्रारूपित करें',
     cms_save_notes: 'अध्याय नोट्स सहेजें',
+    // Review workflow (उप-चरण 7.2) — अतिरिक्त कुंजी जो ऊपर पहले से परिभाषित नहीं हैं
+    cms_btn_submit_review: 'समीक्षा के लिए जमा करें',
+    cms_btn_approve: 'स्वीकृत करें',
+    cms_btn_publish: 'प्रकाशित करें',
+    cms_review_assigned_to: 'सौंपा गया',
+    cms_reviewed_at: 'समीक्षा समय',
+    cms_review_no_reviewer: 'कोई समीक्षक नियुक्त नहीं',
+    cms_schedule_publish_at: 'निर्धारित समय पर प्रकाशित करें',
+    cms_clear_schedule: 'निर्धारण साफ़ करें',
+    cms_review_confirm_unpublish: 'इस अध्याय को अनप्रकाशित करें? यह ड्राफ़्ट पर वापस आ जाएगा।',
+    cms_review_confirm_reject: 'इस अध्याय को ड्राफ़्ट पर वापस भेजें?',
     cms_taxonomy: 'विषय टैक्सोनॉमी संपादक',
     cms_taxonomy_desc: 'विषय कार्ड और जेसन नोट्स और एमसीक्यू फ़िल्टरिंग के लिए द्वि-दिशात्मक सिंक',
     cms_add_topic: 'विषय जोड़ें',
@@ -487,6 +998,9 @@ const ADMIN_I18N = {
     media_no_file: 'कोई फ़ाइल नहीं चुनी गई',
     media_upload_btn: 'फ़ाइल अपलोड करें',
     media_uploaded_assets: 'अपलोड की गई संपत्तियां',
+    media_all_folders: 'सभी फ़ोल्डर',
+    media_no_match: 'कोई मिलान वाली फ़ाइल नहीं',
+    media_search_placeholder: 'फ़ाइलें, फ़ोल्डर या एक्सटेंशन खोजें',
     media_ebook_title: 'आधिकारिक ईबुक प्रविष्टि',
     media_ebook_desc: 'आधिकारिक_ईबुक्स.जेसन में पाठ्यपुस्तक अध्याय लिंक जोड़ें या अपडेट करें।',
     media_chapter_no: 'अध्याय #',
@@ -562,6 +1076,24 @@ const ADMIN_I18N = {
     users_notice_url: 'आधिकारिक URL',
     users_notice_summary: 'सारांश',
     users_save_notice: 'सूचना सहेजें',
+
+    search: 'खोज',
+    search_en: 'खोज',
+    search_hi: 'खोज',
+    search_placeholder: 'अध्याय, MCQ, सूचनाएं और उपयोगकर्ताओं की खोज',
+    search_filter_all: 'सभी',
+    search_filter_chapters: 'अध्याय',
+    search_filter_mcqs: 'एमसीक्यू',
+    search_filter_notices: 'सूचनाएं',
+    search_filter_users: 'उपयोगकर्ता',
+    search_type_admin: 'एडमिन',
+    search_type_learner: 'शिक्षार्थी',
+    search_no_results: 'कोई परिणाम नहीं मिले',
+    search_relevance: 'प्रासंगिकता',
+    search_chapter: 'अध्याय',
+    search_mcq: 'एमसीक्यू',
+    search_notice: 'सूचना',
+    search_user: 'उपयोगकर्ता',
     teams_modal_title: 'नई टीम / बैच',
     teams_modal_desc: 'समूह ट्रैक, स्तर और क्षमता कॉन्फ़िगर करें।',
     teams_modal_team_name: 'टीम / बैच नाम',
@@ -584,14 +1116,118 @@ const ADMIN_I18N = {
     import_mode_append: 'मौजूदा अध्याय एमसीक्यू में जोड़ें',
     import_mode_replace: 'सभी अध्याय एमसीक्यू बदलें',
     import_btn: 'एमसीक्यू आयात करें',
+    // Safe Import & Provenance (उप-चरण 7.5)
+    import_title: 'सुरक्षित आयात और उत्पत्ति',
+    import_desc: 'लिखे बिना सत्यापन, पंक्ति त्रुटियां, डुप्लिकेट हैंडलिंग, रोलबैक स्नैपशॉट, और स्रोत/उद्धरण उत्पत्ति।',
+    import_dryrun_title: 'सूखा-रन / आयात',
+    import_dryrun_desc: 'लिखे बिना पंक्तियों को सत्यापित करें, फिर रोलबैक स्नैपशॉट के साथ आयात करें।',
+    import_source: 'स्रोत',
+    import_source_csv: 'सीएसवी',
+    import_source_json: 'जेसन',
+    import_target: 'लक्ष्य',
+    import_target_chapters: 'अध्याय',
+    import_target_mcqs: 'एमसीक्यू',
+    import_target_notices: 'सूचनाएं',
+    import_class: 'कक्षा',
+    import_subject: 'विषय',
+    import_chapter: 'अध्याय #',
+    import_citation: 'स्रोत / उद्धरण',
+    import_syllabus: 'पाठ्यक्रम संस्करण',
+    import_last_verified: 'अंतिम सत्यापित (YYYY-MM-DD)',
+    import_dup_strategy: 'डुप्लिकेट हैंडलिंग',
+    import_dup_skip: 'डुप्लिकेट छोड़ें',
+    import_dup_replace: 'डुप्लिकेट बदलें',
+    import_file: 'सीएसवी/जेसन फ़ाइल चुनें',
+    import_btn_dryrun: 'सूखा-रन',
+    import_btn_import: 'आयात करें',
+    import_results_title: 'सूखा-रन परिणाम',
+    import_results_desc: 'प्रति-पंक्ति स्थिति: ठीक / छोड़ा गया (डुप्लिकेट) / त्रुटि संदेशों के साथ।',
+    import_btn_rollback: 'पिछला आयात रोलबैक करें',
+    import_provenance_title: 'उत्पत्ति / आयात इतिहास',
+    import_provenance_desc: 'प्रति बैच स्रोत, उद्धरण, पाठ्यक्रम संस्करण, अंतिम सत्यापित तिथि, और आयात करने वाला अभिनेता।',
+    import_prov_all: 'सभी लक्ष्य',
     // Reports
     reports_pending: 'लंबित',
     reports_all: 'सभी',
     reports_approved: 'स्वीकृत',
+    reports_submit_title: 'रिपोर्ट सामग्री या प्रश्न',
+    reports_submit_desc: 'अध्याय, एमसीक्यू या अन्य सामग्री में मुद्दों की रिपोर्ट करके हमारी मदद करें।',
+    reports_submit_btn: 'रिपोर्ट सबमिट करें',
+    reports_cancel_btn: 'रद्द करें',
+    reports_my_title: 'मेरी रिपोर्टें',
+    reports_my_desc: 'आपने जमा की गई रिपोर्टों की स्थिति देखें।',
     reports_resolved: 'हल किया गया',
     reports_rejected: 'अस्वीकृत',
     reports_refresh: 'ताज़ा करें',
     reports_no_reports: 'कोई रिपोर्ट नहीं मिली',
+    // Content Quality Checks (उप-चरण 7.1)
+    content_checks_title: 'सामग्री गुणवत्ता जाँच',
+    content_checks_desc: 'अध्याय जेसनों का स्वचालित सत्यापन: स्कीमा, अनिवार्य फ़ील्ड, मीडिया यूआरएल, डुप्लीकेट आईडी, अनुवाद और असुरक्षित मार्कअप।',
+    content_checks_run: 'जाँच चलाएं',
+    content_checks_refresh: 'ताज़ा करें',
+    content_checks_file: 'फ़ाइल',
+    content_checks_class: 'कक्षा',
+    content_checks_subject: 'विषय',
+    content_checks_chapter: 'अध्याय',
+    content_checks_status: 'स्थिति',
+    content_checks_passed: 'पास हुआ',
+    content_checks_failed: 'विफल',
+    content_checks_issues: 'समस्याएं',
+    content_checks_no_issues: 'कोई समस्या नहीं',
+    content_checks_empty: 'कोई अध्याय नहीं मिला',
+    content_checks_empty_desc: 'चयनित फ़िल्टर से कोई भी अध्याय जेसन मेल नहीं खाता। कोई अन्य विषय, कक्षा या गंभीरता आज़माएं।',
+    content_checks_severity_all: 'सभी',
+    content_checks_severity_error: 'त्रुटियां',
+    content_checks_severity_warning: 'चेतावनियां',
+    content_checks_summary_total: 'कुल अध्याय',
+    content_checks_summary_checked: 'जाँचे गए',
+    content_checks_summary_passed: 'पास हुए',
+    content_checks_summary_failed: 'विफल',
+    content_checks_summary_errors: 'त्रुटियां',
+    content_checks_summary_warnings: 'चेतावनियां',
+    content_checks_check_json: 'जेसन वैध',
+    content_checks_check_required: 'अनिवार्य फ़ील्ड',
+    content_checks_check_media: 'मीडिया यूआरएल',
+    content_checks_check_dup_ids: 'डुप्लीकेट आईडी',
+    content_checks_check_translations: 'अनुवाद',
+    content_checks_check_markup: 'सुरक्षित मार्कअप',
+    content_checks_code_json_invalid: 'अमान्य जेसन',
+    content_checks_code_missing_required_field: 'अनिवार्य फ़ील्ड गायब',
+    content_checks_code_broken_media_url: 'मीडिया फ़ाइल गायब',
+    content_checks_code_duplicate_chapter_id: 'डुप्लीकेट अध्याय आईडी',
+    content_checks_code_duplicate_mcq_id: 'डुप्लीकेट एमसीक्यू आईडी',
+    content_checks_code_empty_translation_en: 'अंग्रेज़ी अनुवाद गायब',
+    content_checks_code_empty_translation_hi: 'हिन्दी अनुवाद गायब',
+    content_checks_code_unsupported_markup: 'असुरक्षित मार्कअप',
+    content_checks_audit_ran: 'सामग्री गुणवत्ता जाँच चलाई गई।',
+    // Bilingual completeness (उप-चरण 7.3)
+    bilingual_title: 'द्विभाषिक पूर्णता',
+    bilingual_desc: 'प्रत्येक अध्याय के लिए EN/HI/UR पूर्णता स्थिति, गायब-फ़ील्ड रिपोर्ट और प्रति-भाषा पूर्वावलोकन।',
+    bilingual_file: 'फ़ाइल',
+    bilingual_class: 'कक्षा',
+    bilingual_subject: 'विषय',
+    bilingual_chapter: 'अध्याय',
+    bilingual_title_en: 'शीर्षक (अंग्रेज़ी)',
+    bilingual_title_hi: 'शीर्षक (हिन्दी/उर्दू)',
+    bilingual_notes_hi: 'नोट्स (हिन्दी/उर्दू)',
+    bilingual_notes_en: 'नोट्स (अंग्रेज़ी)',
+    bilingual_overview: 'अवलोकन',
+    bilingual_missing: 'गायब फ़ील्ड',
+    bilingual_complete_en: 'EN पूर्ण',
+    bilingual_complete_hi: 'HI/UR पूर्ण',
+    bilingual_completion: 'पूर्णता',
+    bilingual_fully_bilingual: 'पूरी तरह द्विभाषिक',
+    bilingual_partially: 'आंशिक रूप से द्विभाषिक',
+    bilingual_en_only: 'केवल EN',
+    bilingual_hi_only: 'केवल HI',
+    bilingual_missing_both: 'दोनों गायब',
+    bilingual_missing_report: 'गायब-फ़ील्ड रिपोर्ट',
+    bilingual_missing_report_desc: 'एक या अधिक द्विभाषिक फ़ील्ड गायब वाले अध्याय।',
+    bilingual_filter_missing: 'केवल अपूर्ण',
+    bilingual_rtl_preview: 'उर्दू RTL पूर्वावलोकन',
+    bilingual_rtl_preview_desc: 'उर्दू पाठ दाएँ से बाएँ रेंडर होता है (Kalam WOFF2 फ़ॉन्ट). टॉगल प्लेसहोल्डर पूर्वावलोकन दिखाता है — केवल UI, कोई PHP परिवर्तन नहीं.',
+    bilingual_rtl_preview_on: 'RTL पूर्वावलोकन चालू',
+    bilingual_rtl_preview_off: 'RTL पूर्वावलोकन बंद',
     // Appearance & Feature Flags
     appearance_title: 'स्वरूप और फीचर फ़्लैग',
     appearance_desc: 'बैनर, अतिथि पूर्वावलोकन एक्सेस और डिफ़ॉल्ट सीबीटी परीक्षा पैरामीटर नियंत्रित करें।',
@@ -608,13 +1244,90 @@ const ADMIN_I18N = {
     appearance_cbt_tier: 'डिफ़ॉल्ट सीबीटी स्तर',
     appearance_cbt_count: 'डिफ़ॉल्ट सीबीटी प्रश्न संख्या',
     appearance_save: 'फीचर फ़्लैग सहेजें',
+    // Design Tokens (Phase 6.1)
+    theme_tokens_title: 'डिज़ाइन टोकन',
+    theme_tokens_desc: 'नामित, संस्करणबद्ध डिज़ाइन टोकन रंग, टाइपोग्राफी, स्पेसिंग, त्रिज्या, छाया और लेआउट के लिए. site_settings में संग्रहीत और CSS कस्टम गुण (--tt-*) के रूप में उपभोग्य.',
+    theme_tokens_server_authoritative: 'सर्वर प्राधिकारी रहता है: मान सहेजने से पहले मान्य और साफ़ किए जाते हैं.',
+    theme_tokens_not_saved_yet: 'अभी तक कोई टोकन संग्रहीत नहीं — बंडल डिफ़ॉल्ट दिखाए गए हैं. परिवर्तन सहेजने के लिए सेव करें.',
+    theme_tokens_token: 'टोकन',
+    theme_tokens_type: 'प्रकार',
+    theme_tokens_value: 'मूल्य',
+    theme_tokens_default: 'डिफ़ॉल्ट',
+    theme_tokens_reset_one: 'डिफ़ॉल्ट पर रीसेट करें',
+    theme_tokens_reset_all: 'सभी को डिफ़ॉल्ट पर रीसेट करें',
+    theme_tokens_save: 'ड्राफ़्ट सहेजें',
+    theme_tokens_save_hint: 'संपादन एक अनप्रकाशित ड्राफ़्ट के रूप में सहेजे जाते हैं. लाइव करने के लिए प्रकाशित करें.',
+    theme_tokens_save_no_cap: 'टोकन संपादित करने के लिए settings.save क्षमता (manage_options) की आवश्यकता है.',
+    theme_tokens_invalid: 'सहेजने से पहले हाइलाइट त्रुटियों को ठीक करें.',
+    theme_tokens_saved: 'ड्राफ़्ट सहेजा गया.',
+    theme_tokens_inherit: 'डिफ़ॉल्ट प्राप्त करें',
+    theme_tokens_reset_confirm: 'सभी टोकन को बंडल डिफ़ॉल्ट पर रीसेट करें? परिवर्तन सहेजने तक संग्रहीत नहीं किए जाते.',
+    theme_tokens_source_stored: 'सेटिंग्स में संग्रहीत',
+    theme_tokens_source_defaults: 'बंडल डिफ़ॉल्ट',
+    // Design Tokens live preview (Phase 6.2)
+    theme_preview_title: 'लाइव पूर्वावलोकन',
+    theme_preview_desc: 'ड्राफ़्ट संपादन केवल इस पूर्वावलोकन पर लागू होते हैं. प्रकाशित थीम तब तक अपरिवर्तित रहती है जब तक आप प्रकाशित नहीं करते.',
+    theme_preview_size: 'पूर्वावलोकन आकार',
+    theme_preview_desktop: 'डेस्कटॉप',
+    theme_preview_tablet: 'टैबलेट',
+    theme_preview_mobile: 'मोबाइल',
+    theme_preview_source_draft: 'ड्राफ़्ट (अप्रकाशित)',
+    theme_preview_status_published: 'प्रकाशित',
+    theme_preview_status_dirty: 'ड्राफ़्ट',
+    theme_preview_dirty: 'अप्रकाशित परिवर्तन — केवल पूर्वावलोकन. लाइव करने के लिए प्रकाशित करें.',
+    theme_preview_publish: 'प्रकाशित करें',
+    theme_preview_reset_draft: 'ड्राफ़्ट रीसेट करें',
+    theme_preview_discard: 'त्यागें',
+    theme_preview_refresh: 'टोकन रीफ़्रेश करें',
+    theme_preview_beforeunload: 'आपके पास अप्रकाशित थीम परिवर्तन हैं. इस पृष्ठ को छोड़ने पर वे त्याग दिए जाएंगे.',
+    // कस्टम CSS (उप-चरण 6.6 — सुरक्षित अनुकूलन)
+    theme_css_title: 'कस्टम CSS',
+    theme_css_desc: 'थीम के लिए वैकल्पिक CSS ओवरराइड. प्रतिबंधित, आकार-सीमित (10 KB), साफ़ किए गए, पूर्वावलोकनीय और संस्करण-संग्रहीत — सोर्स/थीम फ़ाइल संपादन नहीं.',
+    theme_css_server_authoritative: 'सर्वर हर सहेजने पर मान्य और साफ़ करता है: @import, javascript:/data: URL, expression(), -moz-binding और behavior: अस्वीकार्य हैं; !important हटा दिया जाता है; सेलेक्टर केवल मानक CSS वाक्यविन्यास तक सीमित हैं.',
+    theme_css_input: 'कस्टम CSS',
+    theme_css_hint: 'पूर्वावलोकन तत्वों जैसे .tp-card, .tp-h1 या .tp-btn--primary को लक्षित करें.',
+    theme_css_save: 'ड्राफ़्ट सहेजें',
+    theme_css_preview: 'पूर्वावलोकन',
+    theme_css_reset: 'रीसेट',
+    theme_css_publish: 'प्रकाशित करें',
+    theme_css_saved: 'कस्टम CSS ड्राफ़्ट सहेजा गया.',
+    theme_css_reset_done: 'कस्टम CSS मिटा दी गई.',
+    theme_css_published: 'कस्टम CSS प्रकाशित.',
+    theme_css_preview_applied: 'कस्टम CSS पूर्वावलोकन पर लागू.',
+    theme_css_reset_confirm: 'कस्टम CSS मिटाएँ? यह एक खाली ड्राफ़्ट सहेजता है; प्रकाशित CSS प्रकाशित करने तक बनी रहती है.',
+    theme_css_publish_confirm: 'कस्टम CSS ड्राफ़्ट प्रकाशित करें? पिछली प्रकाशित CSS संस्करण के रूप में सुरक्षित रहेगी.',
+    theme_css_invalid: 'सहेजने से पहले CSS त्रुटियों को ठीक करें.',
+    theme_css_source_draft: 'ड्राफ़्ट (अप्रकाशित)',
+    theme_css_source_published: 'प्रकाशित',
+    theme_css_source_none: 'कोई कस्टम CSS नहीं',
+    theme_css_preview_title: 'पूर्वावलोकन',
+    theme_css_preview_desc: 'कस्टम CSS केवल इस पूर्वावलोकन पर लागू होता है — सेलेक्टर पूर्वावलोकन रूट तक सीमित हैं. लाइव करने के लिए प्रकाशित करें.',
+    theme_css_preview_hint: 'सुझाव: body या :root जैसे सेलेक्टर सीमित पूर्वावलोकन में प्रभावी नहीं; इसके बजाय .tp-* पूर्वावलोकन तत्वों को लक्षित करें.',
+    theme_css_dirty: 'अप्रकाशित कस्टम CSS परिवर्तन.',
+    theme_css_save_hint: 'सहेजने पर ड्राफ़्ट बनता है. प्रकाशित करने तक प्रकाशित थीम अपरिवर्तित रहती है.',
+    theme_css_save_no_cap: 'कस्टम CSS संपादित करने के लिए settings.save क्षमता (manage_options) आवश्यक है.',
+    theme_css_beforeunload: 'आपके पास अप्रकाशित कस्टम CSS परिवर्तन हैं. इस पृष्ठ को छोड़ने पर वे त्याग दिए जाएंगे.',
+    theme_published: 'थीम प्रकाशित की गई.',
+    theme_publish_failed: 'थीम प्रकाशित करने में विफल.',
+    theme_draft_reset: 'ड्राफ़्ट रीसेट किया गया.',
+    theme_discard_title: 'संपादन त्यागें?',
+    theme_discard_body: 'अप्रकाशित संपादन अंतिम प्रकाशित टोकन पर वापस आ जाएंगे. जारी रखें?',
+    theme_discarded: 'संपादन त्याग दिए गए.',
     // Tools & Backup
     tools_backup_title: 'डेटाबेस बैकअप और निर्यात',
-    tools_backup_desc: 'उपयोगकर्ता (पासवर्ड हैश के बिना), भूमिकाएँ, सेटिंग्स, टीमें, रिपोर्टें और हाल के ऑडिट लॉग निर्यात करता है।',
+    tools_backup_desc: 'पूरा बैकअप: डेटाबेस (उपयोगकर्ता बिना पासवर्ड हैश, भूमिकाएँ, सेटिंग्स, टीमें, रिपोर्ट, ऑडिट लॉग), नोट्स/सामग्री फ़ाइलें, मीडिया मेटाडेटा, पेज बिल्डर लेआउट और थीम कॉन्फ़िग।',
     tools_download_backup: 'बैकअप जेसन डाउनलोड करें',
     tools_restore_title: 'बहाल करें / जेसन आयात करें',
-    tools_restore_desc: 'एक वैध बैकअप जेसन से सेटिंग्स, कस्टम भूमिकाएँ, टीमें और रिपोर्ट स्थितियाँ बहाल करता है।',
+    tools_restore_desc: 'सत्यापित बैकअप जेसन से सेटिंग्स, कस्टम भूमिकाएँ, टीमें, रिपोर्ट स्थितियाँ, लेआउट, थीम, नोट्स/सामग्री और मीडिया मेटाडेटा बहाल करें। बहाल करने वाले अनुभाग चुनें।',
     tools_restore_btn: 'बहाल करें / जेसन आयात करें',
+    tools_preview_title: 'बैकअप बहाली पूर्वावलोकन',
+    tools_preview_confirm: 'बहाली की पुष्टि करें',
+    tools_section_database: 'डेटाबेस (उपयोगकर्ता, भूमिकाएँ, टीमें, रिपोर्ट, ऑडिट लॉग)',
+    tools_section_settings: 'सेटिंग्स (फीचर फ़्लैग और ब्रांडिंग)',
+    tools_section_layouts: 'पेज बिल्डर लेआउट',
+    tools_section_theme: 'थीम कॉन्फ़िग',
+    tools_section_notes_content: 'नोट्स और सामग्री फ़ाइलें',
+    tools_section_media: 'मीडिया मेटाडेटा (बाइनरी बहाल नहीं किए जा सकते)',
     tools_health_title: 'डेटा स्वास्थ्य जांच',
     tools_health_desc: 'रनटाइम ड्राइवर और आवश्यक नोट्स_डेटा फ़ाइलें।',
     tools_audit_title: 'ऑडिट लॉग',
@@ -638,6 +1351,125 @@ const ADMIN_I18N = {
     settings_hi: 'हिन्दी (हिन्दी)',
     settings_en: 'अंग्रेज़ी',
     settings_save: 'सेटिंग्स सहेजें',
+    // Page Builder (sub-phase 5.1)
+    builder_title: 'पेज बिल्डर',
+    builder_desc: 'विजेट्स से पेज बनाएं — ब्लॉक्स को कैनवस पर खींचें, व्यवस्थित करें और सहेजें।',
+    builder_widgets: 'विजेट',
+    builder_outline: 'रूपरेखा / परतें',
+    builder_canvas_empty: 'खाली कैनवस. रचना शुरू करने के लिए पैलेट से एक विजेट जोड़ें।',
+    builder_block_settings: 'ब्लॉक सेटिंग्स',
+    builder_no_selection: 'गुण संपादित करने के लिए कैनवस पर कोई ब्लॉक चुनें।',
+    builder_undo: 'पूर्ववत करें (Ctrl+Z)',
+    builder_redo: 'फिर से करें (Ctrl+Y)',
+    builder_preview_desktop: 'डेस्कटॉप',
+    builder_preview_tablet: 'टैबलेट',
+    builder_preview_mobile: 'मोबाइल',
+    builder_save: 'लेआउट सहेजें',
+    builder_publish: 'प्रकाशित करें',
+    builder_saving: 'लेआउट सहेजा जा रहा है…',
+    builder_saved: 'लेआउट सहेजा गया।',
+    builder_save_failed: 'लेआउट सहेजने में विफल।',
+    builder_published: 'लेआउट प्रकाशित किया गया।',
+    builder_publish_failed: 'प्रकाशित करने में विफल।',
+    builder_delete: 'ब्लॉक हटाएं',
+    builder_delete_confirm: 'इस ब्लॉक को हटाएं?',
+    builder_undone: 'पूर्ववत किया गया।',
+    builder_redone: 'फिर से किया गया।',
+    builder_block_added: 'ब्लॉक जोड़ा गया।',
+    builder_block_removed: 'ब्लॉक हटाया गया।',
+    // Widget types (palette labels)
+    widget_heading: 'शीर्षक',
+    widget_richtext: 'रिच टेक्स्ट',
+    widget_image: 'छवि',
+    widget_button: 'बटन',
+    widget_card: 'कार्ड',
+    widget_iconlist: 'आइकन सूची',
+    widget_notice: 'सूचना / बैनर',
+    widget_subjectgrid: 'विषय / परीक्षा ग्रिड',
+    widget_faq: 'एफएक्यू',
+    widget_cta: 'कार्रवाई का आह्वान',
+    // Block property labels
+    prop_text: 'पाठ',
+    prop_title: 'शीर्षक',
+    prop_body: 'मुख्य भाग',
+    prop_level: 'स्तर',
+    prop_align: 'संरेखण',
+    prop_url: 'लिंक यूआरएल',
+    prop_alt: 'वैकल्पिक पाठ',
+    prop_width: 'चौड़ाई',
+    prop_loading: 'लोडिंग',
+    loading_lazy: 'लेजी',
+    loading_eager: 'तुरंत',
+    // Page Builder (sub-phase 5.4 — ड्राफ़्ट, पूर्वावलोकन, प्रकाशित करें)
+    builder_status_draft: 'ड्राफ़्ट',
+    builder_status_published: 'प्रकाशित',
+    builder_status_scheduled: 'अनुसूचित',
+    builder_preview: 'पूर्वावलोकन',
+    builder_preview_title: 'पूर्वावलोकन — {page}',
+    builder_revisions: 'संशोधन इतिहास',
+    builder_revision_none: 'अभी तक कोई संशोधन नहीं।',
+    builder_restore: 'इस संशोधन को बहाल करें',
+    builder_restore_confirm: 'इस संशोधन को बहाल करें? यह एक नया ड्राफ़्ट बनेगा।',
+    builder_publish_confirm_title: 'लेआउट प्रकाशित करें?',
+    builder_publish_confirm_body: 'प्रकाशित करने पर यह लेआउट साइट पर लाइव हो जाएगा। जारी रखें?',
+    builder_publishing: 'प्रकाशित किया जा रहा है…',
+    builder_conflict_title: 'लेआउट बदल गया',
+    builder_conflict_body: 'एक अन्य सत्र ने इस लेआउट को संशोधित किया है। समाधान करने के लिए पुनः लोड करें, या फिर भी ओवरराइट करें।',
+    builder_overwrite: 'फिर भी ओवरराइट करें',
+    builder_reload: 'लेआउट पुनः लोड करें',
+    builder_last_saved: 'अंतिम सहेजा गया',
+    // Templates (sub-phase 5.5)
+    builder_template_name: 'टेम्पलेट नाम',
+    builder_template_category: 'श्रेणी',
+    builder_template_description: 'विवरण',
+    builder_template_save: 'टेम्पलेट के रूप में सहेजें',
+    builder_template_apply: 'टेम्पलेट लागू करें',
+    builder_template_delete: 'टेम्पलेट हटाएं',
+    builder_template_list: 'टेम्पलेट लाइब्रेरी',
+    builder_template_no_templates: 'नहीं टेम्पलेट अभी तक।',
+    builder_template_apply_confirm: 'इस टेम्पलेट को लागू करें? यह वर्तमान लेआउट को बदल देगा।',
+    builder_template_creating: 'टेम्पलेट बनाया जा रहा है…',
+    builder_template_saved: 'टेम्पलेट सहेजा गया।',
+    builder_template_deleted: 'टेम्पलेट हटाया गया।',
+    builder_template_import: 'टेम्पलेट आयात करें',
+    builder_template_export: 'टेम्पलेट निर्यात करें',
+    // Consistent rendering (sub-phase 5.6)
+    builder_render: 'रेंडर करें',
+    builder_render_fallback: 'फॉलबैक प्रदर्शन',
+    builder_render_consistent: 'संगत रेंडरिंग',
+    builder_unsuported_widget: 'असमर्थ विजेट',
+    builder_fallback_div: 'फ़ॉलबैक DIV',
+    // Builder quality (sub-phase 5.7)
+    builder_contrast_check: 'कंट्रास्ट जाँच',
+    builder_reduced_motion: 'कम गति',
+    builder_accessible_heading: 'पहुंच योग्य शीर्षक',
+    builder_keyboard_nav: 'कीबोर्ड नेविगेशन',
+    builder_contrast_passed: 'कंट्रास्ट पास',
+    builder_contrast_failed: 'कंट्रास्ट विफल',
+    builder_reduced_on: 'कम गति सक्षम',
+    builder_reduced_off: 'कम गति अक्षम',
+    prop_variant: 'प्रकार',
+    prop_kind: 'सूचना प्रकार',
+    prop_message: 'संदेश',
+    prop_question: 'प्रश्न',
+    prop_answer: 'उत्तर',
+    prop_button_text: 'बटन पाठ',
+    prop_class: 'कक्षा',
+    prop_subject: 'विषय',
+    prop_items: 'आइटम (अल्पविराम से अलग करें)',
+    prop_caption: 'कैप्शन',
+    prop_footer: 'फुटर',
+    prop_cols: 'कॉलम',
+    align_left: 'बायां',
+    align_center: 'केंद्र',
+    align_right: 'दायां',
+    variant_primary: 'प्राथमिक',
+    variant_outline: 'आउटलाइन',
+    variant_ghost: 'भूतिया',
+    notice_info: 'जानकारी',
+    notice_warn: 'चेतावनी',
+    notice_danger: 'खतरा',
+    notice_success: 'सफलता',
     // Auth Gate
     auth_setup_title: 'प्रथम-रन सुपर एडमिन सेटअप',
     auth_setup_desc: 'अभी तक कोई सुपर एडमिन मौजूद नहीं है। इस सेटअप फॉर्म को लॉक करने के लिए मालिक खाता बनाएं।',
@@ -651,22 +1483,516 @@ const ADMIN_I18N = {
     auth_login_email: 'ईमेल पता',
     auth_login_password: 'पासवर्ड',
     auth_login_btn: 'लॉग इन करें',
+    saving: 'सहेजा जा रहा है…',
+    field_required: 'यह फ़ील्ड अनिवार्य है।',
+    offline_indicator: 'ऑफलाइन — ऑफ़लाइन मोड',
+    slow_network: 'धीमा नेटवर्क · Slow network',
+    online_indicator: 'ऑनलाइन · Online',
+  },
+  ur: {
+    groups: { Overview: 'جائزہ', Content: 'مواد', Community: 'bonsai', System: 'نظام' },
+    newBtn: 'نیا',
+    quick_chapters: 'باب کے نوٹس ترمیم کریں',
+    quick_mcqs: 'MCQ بینک ٹیگ کریں',
+    quick_feeds: 'نوٹس شائع کریں',
+    quick_teams: 'نیا ٹیم ٹیسٹ',
+    cmd_palette_title: 'کمانڈ پیلیٹ',
+    cmd_palette_desc: 'باب، صارفین، سیٹنگز، نوٹس اور اڈمین کاموں تک جلد رسائی',
+    cmd_palette_empty: 'کوئی مطابق اڈمن سیکشن نہیں ملا',
+    ready: 'تیار',
+    signIn: 'سائن ان',
+    logOut: 'لاگ آؤٹ',
+    visitPortal: 'پورٹل دیکھیں',
+    breadcrumbPrefix: 'اڈمین /',
+    users_status_active: 'فعال',
+    users_status_suspended: 'م BandsStopped',
+    confirm_btn: 'تصدیق کریں',
+    theme_system: 'نظام',
+    theme_light: 'روشن',
+    theme_dark: 'تاریک',
+    tbl_code: 'کوڈ',
+    tbl_team_name: 'ٹیم کا نام',
+    tbl_track: 'ٹریک',
+    tbl_members: 'رُکن',
+    btn_edit: 'ترمیم کریں',
+    btn_delete: 'حذف کریں',
+    btn_open: 'کھولیں',
+    btn_manage: 'منagements کریں',
+    btn_password: 'پاسворд',
+    btn_reset: 'riešt',
+    btn_retry: 'دوبارہ کوشش کریں',
+    users_table_user: 'صارف',
+    users_table_email: 'ای میل',
+    users_table_status: 'حالت',
+    users_portal_user: 'پورٹل صارف',
+    mcq_options_hi: 'آپشنز (ہندی)',
+    mcq_options_en: 'آپشنز (انگریزی)',
+    tax_topic_id: 'موضوع آئی ڈی',
+    tax_topic_code: 'موضوع کوڈ',
+    tax_remove: 'حذف کریں',
+    tax_add_subtopic: '+ ذیلی موضوع',
+    tax_move_up: 'اوپر لے جائیں',
+    tax_move_down: 'نیچے لے جائیں',
+    tax_order_updated: 'موضوع کی ترتیب اپ ڈیٹ ہو گئی۔',
+    cms_no_chapters: 'کوئی مطابق باب نہیں ملا',
+    cms_chars: 'حروف',
+    pg_prev: 'پچھلا',
+    pg_next: 'اگلا',
+    // KPI labels
+    kpi_total_students: 'کل طلباء',
+    kpi_active_teachers: 'فعال اساتذہ',
+    kpi_indexed_chapters: 'فہرست شدہ باب',
+    kpi_today_quizzes: 'آج کے کوئز',
+    kpi_total_quizzes: 'کل کوئز',
+    kpi_pending_reports: 'معلق رپورٹس',
+    kpi_active_teams: 'فعال ٹیمیں',
+    kpi_avg_accuracy: 'اوسط accurracy',
+    kpi_notices: 'کل نوٹس',
+    // Dashboard
+    dashboard_quick_notice: 'فوری نوٹس',
+    dashboard_notice_title: 'نوٹس کا عنوان',
+    dashboard_category: 'زمرہ',
+    dashboard_circular_no: 'سرکلر نمبر',
+    dashboard_official_url: 'सरकारी URL',
+    dashboard_summary: 'خلاصہ',
+    dashboard_publish_notice: 'نوٹس شائع کریں',
+    dashboard_recent_activity: ' حالیہ سرگرمی',
+    dashboard_audit_logs: 'آڈٹ لاگز',
+    dashboard_pending_reports: 'معلق رپورٹس',
+    dashboard_review_all: 'سب کا جائزہ لیں',
+    // Chapters & Notes CMS
+    cms_class: 'クラス',
+    cms_subject: 'موضوع',
+    cms_find_chapter: 'باب تلاش کریں',
+    cms_chapter: 'باب',
+    cms_load_chapter: 'باب لوڈ کریں',
+    cms_title_en: 'عنوان (انگریزی)',
+    cms_title_hi: 'عنوان (ہندی)',
+    cms_publish_status: 'شائع کرنے کی حالت',
+    cms_status_published: 'شائع شدہ',
+    cms_status_draft: 'دستخط',
+    cms_status_in_review: 'جائزے میں',
+    cms_status_approved: 'مسترد',
+    cms_status_scheduled: 'محدد شدہ',
+    cms_status_archived: 'محفوظ شدہ',
+    cms_status_trash: 'کچرہ دênes',
+    cms_publish_at: 'شائع کرنے کا وقت',
+    cms_review_title: 'جائزہ ورک فلو',
+    cms_review_assign: 'ریویور مقرر کریں',
+    cms_reviewer_id: 'ریویور آئی ڈی',
+    cms_reviewer_name: 'ریویور کا نام',
+    cms_review_comment: 'جائزہ تبصرہ',
+    cms_review_change_summary: 'تغییر کا خلاصہ',
+    cms_action_assign_reviewer: 'ریویور مقرر کریں',
+    cms_action_add_comment: 'تبصرہ شامل کریں',
+    cms_action_transition: 'حالت تبدیل کریں',
+    cms_action_schedule_publish: 'شائع کرنے کا Program کریں',
+    cms_action_unpublish: 'شائع کرنا منسوخ کریں',
+    cms_review_saved: 'جائزہ کا عمل محفوظ ہو گیا',
+    cms_review_error: 'جائزہ کا عمل ناکام رہا',
+    mcq_qa_title: 'MCQ QA رپورٹ',
+    mcq_qa_desc: 'جواب کی کunci، وضاحت، دشواری، موضوع Mapping، اور ڈופلیکشن discover',
+    mcq_qa_run: 'QA رپورٹ چلائیں',
+    mcq_qa_approve: 'مسترد کریں',
+    mcq_qa_reject: 'مسترد کریں',
+    mcq_qa_flag: 'flah لگوائیں',
+    mcq_qa_missing_answer_key: 'جواب کی کunci غائب',
+    mcq_qa_missing_explanation: 'وضاحت غائب',
+    mcq_qa_missing_difficulty: 'دشواری غائب',
+    mcq_qa_missing_topic: 'موضوع mapping غائب',
+    mcq_qa_duplicate: 'ڈوپلیکٹ سوال',
+    mcq_qa_fully_passed: 'مکمل QA پاس',
+    mcq_qa_comment: 'QA تبصرہ',
+    mcq_qa_change_summary: 'تغییر کا خلاصہ',
+    mcq_qa_saved: 'QA عمل محفوظ ہو گیا',
+    mcq_qa_error: 'QA عمل ناکام رہا',
+    cms_overview: 'باب کا جائزہ',
+    cms_lang_hi: 'ابتدائی / ہندی HTML',
+    cms_lang_en: 'انگریزی HTML',
+    cms_view_write: 'لکھیں',
+    cms_view_split: 'تقسیم',
+    cms_view_preview: 'پیش نظارہ',
+    cms_rte_bold: 'ibold',
+    cms_rte_italic: 'ایطالک',
+    cms_rte_h2: 'سر heading 2',
+    cms_rte_h3: 'سر heading 3',
+    cms_rte_formula: 'فارمولا',
+    cms_rte_callout: 'callout',
+    cms_rte_list: 'bullt list',
+    cms_rte_table: 'table',
+    cms_rte_link: 'link',
+    cms_rte_image: ' tasveer',
+    cms_rte_format_html: 'HTML فارمیٹ کریں',
+    cms_save_notes: 'باب کے نوٹس محفوظ کریں',
+    // MCQ Bank
+    mcq_load: 'لوڈ کریں',
+    mcq_add: 'ایم سی کیو شامل کریں',
+    mcq_import: 'درآمد کریں',
+    mcq_csv: 'سی ایس وی',
+    mcq_json: 'جی سین',
+    mcq_save_tags: 'ٹاگز محفوظ کریں',
+    mcq_save_all: 'مکمل باب محفوظ کریں',
+    mcq_tier_all: 'سب',
+    mcq_tier_foundation: 'فاؤنڈیشن',
+    mcq_tier_board: 'borad',
+    mcq_tier_neet: 'نیٹ',
+    mcq_tier_jee: 'جی ای ای',
+    mcq_bulk_topic: 'موضوع آئی ڈی لاگو کریں...',
+    mcq_bulk_tier: 'ٹئیر لاگو کریں...',
+    mcq_bulk_apply: 'منتخب پر لاگو کریں',
+    mcq_bulk_clear: ' صاف کریں',
+    mcq_question_hi: 'سوال (ہندی)',
+    mcq_question_en: 'سوال (انگریزی)',
+    mcq_options_bilingual: 'دولیSani آپشنز اے–ڈی (درست جواب کے لیے ریڈیو منتخب کریں — ہندی اور انگریزی میں سنک)',
+    mcq_explanation_hi: 'وضاحت (ہندی)',
+    mcq_explanation_en: 'وضاحت (انگریزی)',
+    mcq_topic: 'موضوع (topicId)',
+    mcq_delete: 'ایم سی کیو حذف کریں',
+    mcq_save: 'ایم سی کیو محفوظ کریں',
+    // Media & Ebooks
+    media_upload_title: 'میڈیا یا ڈایاگرام اپ لوڈ کریں',
+    media_upload_desc: 'اجازت شدہ: پی ڈی ایف، پی این جی، جے پی جی، وی بی پی 5 ایم بی تک۔',
+    media_choose_file: 'پی ڈی ایف یا تصویر فائل منتخب کریں',
+    media_no_file: 'کوئی فائل منتخب نہیں',
+    media_upload_btn: 'فائل اپ لوڈ کریں',
+    media_uploaded_assets: 'اپ لوڈ شدہ اثاثے',
+    media_all_folders: 'سب فولڈرز',
+    media_no_match: 'کوئی مطابق فائل نہیں',
+    media_search_placeholder: 'فائلوں، فولڈرز یا добавات تلاش کریں...',
+    media_ebook_title: 'سرکاری ای بک داخلہ',
+    media_ebook_desc: 'officia_ebooks.جي سى ان میں درسی کتاب کے باب لنک شامل یا اپ ڈیٹ کریں۔',
+    media_chapter_no: 'باب #',
+    media_title_en: 'عنوان (انگریزی)',
+    media_title_hi: 'عنوان (ہندی)',
+    media_url_en: 'انگریزی پی ڈی ایف URL',
+    media_url_hi: 'ہندی پی ڈی ایف URL',
+    media_save_ebook: 'ای بک داخلہ محفوظ کریں',
+    media_ebook_chapters: 'سرکاری ای بک باب',
+    media_en_pdf: 'ایئی پی ڈی ایف',
+    media_hi_pdf: 'اچ آئی پی ڈی ایف',
+    media_edit: 'ترمیم کریں',
+    // Feeds & Notices
+    feeds_title: 'شائع شدہ نوٹس',
+    feeds_desc: 'bsb_2027_notices.جي سى ان سے سنك شدہ سرکاری اعلانات۔',
+    feeds_new: 'نیا نوٹس',
+    feeds_edit: 'ترمیم کریں',
+    feeds_delete: 'حذف کریں',
+    feeds_source: 'ذریعہ',
+    // Teams & Batches
+    teams_title: 'فعال ٹیمیں اور بیچ',
+    teams_desc: 'کلاسوں کے unfor groep ٹیسٹ کورتس اور امовеٹ کوڈز۔',
+    teams_new: 'نیا ٹیم / بیچ',
+    teams_hub: 'ٹیم ہب',
+    teams_team_name: 'ٹیم / بیچ کا نام',
+    teams_max_members: "زیادہ سے زیادہ رُکُن",
+    teams_save: 'ٹیم محفوظ کریں',
+    // Users & Roles
+    users_all_roles: 'سب کردار',
+    users_matrix_title: 'کردار اور صلاحیت میٹرکس',
+    users_matrix_desc: 'بیلٹ-ان اجازت نامے منmanage کریں اور کسٹم سٹاف کردار بنائیں یا کلون کریں۔',
+    users_new_role: 'نیا کسٹم کردار',
+    users_role_key: 'کردار کی',
+    users_display_name: 'مظہر ناں',
+    users_clone_from: 'صلاحیتیں کلون کریں (اختیاری)',
+    users_capabilities: 'صلاحیتیں',
+    users_clone_placeholder: 'نیچے کسٹم चیک باکس',
+    users_clone_label: 'کلون کریں:',
+    users_table_role: 'کردار',
+    users_table_type: 'قسم',
+    users_table_caps: 'صلاحیتیں',
+    users_table_actions: "Actions",
+    users_type_system: 'نظام',
+    users_type_custom: 'کسٹم',
+    users_no_admin_access: 'کوئی اڈمن رسائی نہیں',
+    users_manage_user: 'صارف کو منmanage کریں',
+    users_assigned_role: 'مقرر کردار',
+    users_suspend_account: 'اكاونٹ معطل کریں',
+    users_suspend_desc: '.splice tak sign-in اور پورٹل رسائی روک دیتا ہے',
+    users_suspend_reason: 'معطل کرنے کی وجہ',
+    users_cancel: 'منسوخ کریں',
+    users_save_changes: "تبدیلیاں محفوظ کریں",
+    users_reset_pw: 'صارف کا پاسворд ری سیٹ کریں',
+    users_new_pw: 'نیا پاسворд (8–128 حروف)',
+    users_update_pw: 'پاسворد اپ ڈیٹ کریں',
+    users_add_user: 'نیا صارف شامل کریں',
+    users_add_user_desc: 'مباشر طالب یا سٹاف اکاونٹ بنائیں۔',
+    users_full_name: 'مکمل نام',
+    users_email: 'ای میل پتہ',
+    users_password: 'پاسворд (8–128 حروف)',
+    users_role: 'کردار',
+    users_class: 'کلاس',
+    users_board: 'بورڈ',
+    users_create_user: 'صارف بنائیں',
+    users_student: 'طالب',
+    users_edit_notice: 'نوٹس ترمیم کریں',
+    users_notice_desc: 'سرکاری سرکلر یا نوٹس تفصیلات اپ ڈیٹ کریں۔',
+    users_notice_title_en: 'عنوان (انگریزی)',
+    users_notice_title_hi: 'عنوان (ہندی)',
+    users_notice_category: 'زمرہ',
+    users_notice_circular: 'سرکلر نمبر',
+    users_notice_issued: ' جاری تاریخ',
+    users_notice_url: 'सरकारी URL',
+    users_notice_summary: 'خلاصہ',
+    users_save_notice: 'نوٹس محفوظ کریں',
+    teams_modal_title: 'نیا ٹیم / بیچ',
+    teams_modal_desc: 'گروہ ٹریک، ٹئیر اور گنجائش ترتیب دیں۔',
+    teams_modal_team_name: 'ٹیم / بیچ کا نام',
+    teams_modal_class: 'کلاس',
+    teams_modal_subject: 'موضوع',
+    teams_modal_tier: 'ٹئیر',
+    teams_modal_max_members: "زیادہ سے زیادہ رُکُن",
+    teams_confirm_title: "عمل کی تصدیق کریں",
+    image_modal_title: 'تصویر یا ڈایاگرام داخل کریں',
+    image_modal_desc: 'تصویر URL پیسٹ کریں یا اپ لوڈ شدہ اثاثوں میں سے منتخب کریں۔',
+    image_url: 'تصویر URL',
+    image_alt: 'بdalillik matn / کاپشن',
+    image_pick: 'اپ لوڈ شدہ اثاثوں میں سے منتخب کریں',
+    image_insert: 'تصویر داخل کریں',
+    import_modal_title: 'ایم سی کیو درآمد کریں (سی ایس وی / جی سین)',
+    import_modal_desc: 'فائل اپ لوڈ کریں یا جی سى اے / سی ایس وی پیسٹ کریں جس کے ہیڈر ہوں: سوال، سوالانگرزی، آپشن اے..اے ڈی، آپشن اے انگریزی..اے ڈی انگریزی، درست индеکس، وضاحت، وضاحت انگریزی، موضوع آئی ڈی، ٹئیر۔',
+    import_choose_file: 'سی ایس وی یا جی سین فائل منتخب کریں',
+    import_mode: 'درآمد 모ڈ',
+    import_mode_append: 'موجودہ باب کے ایم سی کیو میں شامل کریں',
+    import_mode_replace: 'تمام باب کے ایم سی کیو تبدیل کریں',
+    import_btn: 'ایم سی کیو درآمد کریں',
+    // Reports
+    reports_pending: 'معلق',
+    reports_all: 'سب',
+    reports_approved: 'مسترد',
+    reports_resolved: 'حل شدہ',
+    reports_rejected: 'مسترد',
+    reports_refresh: 'تبデ nieuwe کریں',
+    reports_no_reports: 'کوئی رپورٹ نہیں ملی',
+    // Settings
+    settings_title: 'عام سیٹنگز',
+    settings_desc: 'بنیادی برانڈنگ، ڈیفالٹ زبان، اور ٹیم دعوت لنک ترتیب۔',
+    settings_site_title: 'سائٹ عنوان',
+    settings_invite_url: 'ٹیم دعوت بنیادی URL',
+    settings_logo_url: 'سائٹ لوگو URL',
+    settings_favicon_url: 'سائٹ فاوکن URL',
+    settings_default_lang: 'ڈیفالٹ زبان',
+    settings_hi: 'ہندی (ہندی)',
+    settings_en: 'انگریزی',
+    settings_save: 'سیٹنگز محفوظ کریں',
+    // Auth Gate
+    auth_setup_title: 'پہلا رن سپر اڈمن سیٹ اپ',
+    auth_setup_desc: 'ابھی تک کوئی سپر اڈمن موجود نہیں ہے۔ اس سیٹ اپ فارم کو لاک کرنے کے لیے مالिक اکاونٹ بنائیں۔',
+    auth_full_name: 'مکمل نام',
+    auth_email: 'ای میل پتہ',
+    auth_password: 'پاسворд (کم از کم 10 حروف)',
+    auth_setup_token: 'سیٹ اپ ٹوکن',
+    auth_claim: 'سپر اڈمن کا دعویٰ کریں',
+    auth_signin_title: 'اَبھی س우스OS اڈمن میں سائن ان کریں',
+    auth_signin_desc: 'مواد، امتحانات، صارفین اور سیٹنگز تک رسائی کے لیے qualquer مجاز سٹاف اکاونٹ استعمال کریں۔',
+    auth_login_email: 'ای میل پتہ',
+    auth_login_password: 'پاسворд',
+    auth_login_btn: 'لاگ ان کریں',
+    saving: 'محفوظ ہو رہا ہے…',
+    field_required: 'یہフィールド لازمی ہے۔',
+    offline_indicator: 'آفلائن — آفلائن موڈ',
+    slow_network: 'سستا نیٹ ورک · Slow network',
+    online_indicator: 'آن لائن · Online',
   },
 };
 
 // In-memory state (login persists via HttpOnly PHP session cookie; zero tokens in web storage)
 let authToken = null;
-let csrfToken = null;
+let csrfToken = document.querySelector('meta[name="csrf-token"]')?.getAttribute('content') || null;
 let currentUser = null;
 let allowedTabs = [];
 let currentCaps = [];
+let currentCan = {};
 let allRoles = [];
 let allCapabilities = [];
 let activeTab = 'dashboard';
 let uiLang = 'en';
-try { uiLang = localStorage.getItem('abhyas_lang') === 'hi' ? 'hi' : 'en'; } catch { /* ignore */ }
+try {
+  const stored = localStorage.getItem('abhyas_lang');
+  uiLang = (stored === 'hi' || stored === 'ur') ? stored : 'en';
+} catch { /* ignore */ }
 
-function t(key) { const d = ADMIN_I18N[uiLang] || ADMIN_I18N.en; return d[key] ?? ADMIN_I18N.en[key] ?? key; }
+// ---- Missing-string reporting (Phase 8.3) ----
+// Tracks keys that had no translation in the current language nor in English fallback.
+const _missingI18nKeys = new Set();
+function registerMissingI18nKey(key) { _missingI18nKeys.add(key); }
+function getMissingI18nKeys() { return [..._missingI18nKeys].sort(); }
+function reportMissingI18nStrings() {
+  const missing = getMissingI18nKeys();
+  if (missing.length) {
+    console.warn('[Admin i18n] Missing translations for keys:', missing.join(', '));
+    try { toast('Missing translations: ' + missing.length + ' keys (see console)', 'warn'); } catch { /* ignore */ }
+  }
+  return missing;
+}
+
+// ---- Network state (slow / offline / online) ----
+// Tracks connectivity so the UI can show slow/offline indicators and serve
+// cached responses when the network is unavailable.
+let networkState = 'online'; // 'online' | 'slow' | 'offline' | 'error'
+let connectionInfo = null;   // { effectiveType, rtt, downlink, saveData }
+const SLOW_RTT_MS = 400;            // effectiveType/RTT above this => slow
+const RETRY_MAX_ATTEMPTS = 3;
+const RETRY_BASE_MS = 800;
+const OFFLINE_CACHE_PREFIX = 'abhyas:offline:get:';
+const OFFLINE_TTL_MS = 7 * 24 * 60 * 60 * 1000; // 7 days — matches content disk TTL
+
+function readConnectionInfo() {
+  const c = navigator.connection || navigator.mozConnection || navigator.webkitConnection;
+  if (!c) return null;
+  return {
+    effectiveType: String(c.effectiveType || ''),
+    rtt: Number(c.rtt || 0),
+    downlink: Number(c.downlink || 0),
+    saveData: !!c.saveData,
+  };
+}
+
+function classifyNetworkState() {
+  if (typeof navigator === 'undefined' || !navigator.onLine) return 'offline';
+  const ci = readConnectionInfo();
+  connectionInfo = ci;
+  if (ci) {
+    if (
+      ci.saveData
+      || ci.effectiveType === 'slow-2g'
+      || ci.effectiveType === '2g'
+      || (ci.rtt && ci.rtt > SLOW_RTT_MS)
+    ) {
+      return 'slow';
+    }
+  }
+  return 'online';
+}
+
+function showNetworkIndicator() {
+  const state = classifyNetworkState();
+  networkState = state;
+  const dict = ADMIN_I18N[uiLang] || ADMIN_I18N.en;
+  if (state === 'offline') {
+    toast(dict.offline_indicator || 'Offline — ऑफ़लाइन मोड', 'warn');
+  } else if (state === 'slow') {
+    toast(dict.slow_network || 'धीमा नेटवर्क · Slow network', 'warn');
+  }
+  return state;
+}
+
+function isSlowNetwork() {
+  return networkState === 'slow' || networkState === 'offline';
+}
+
+function registerNetworkListeners() {
+  if (typeof window === 'undefined' || !window.addEventListener) return;
+  let lastState = null;
+  const refresh = () => {
+    const s = classifyNetworkState();
+    if (s !== lastState) {
+      lastState = s;
+      showNetworkIndicator();
+    }
+  };
+  window.addEventListener('online', refresh, { passive: true });
+  window.addEventListener('offline', refresh, { passive: true });
+  // Re-check periodically so effectiveType / saveData changes are picked up.
+  setInterval(refresh, 30000);
+}
+
+// ---- Offline GET cache (localStorage, bounded by TTL) ----
+// Lets recently-read admin content (chapter notes, taxonomy, lists) open
+// offline. The `api()` wrapper writes successful GET responses here and reads
+// them back when the network is down or a request fails.
+function offlineCacheKey(path) {
+  return OFFLINE_CACHE_PREFIX + encodeURIComponent(path);
+}
+
+function cacheGetResponse(path, data) {
+  try {
+    const entry = { data, storedAt: Date.now() };
+    localStorage.setItem(offlineCacheKey(path), JSON.stringify(entry));
+  } catch { /* ignore storage errors / quota */ }
+}
+
+function getCachedGetResponse(path) {
+  try {
+    const raw = localStorage.getItem(offlineCacheKey(path));
+    if (!raw) return null;
+    const entry = JSON.parse(raw);
+    if (!entry || entry.data === undefined || typeof entry.storedAt !== 'number') return null;
+    if (Date.now() - entry.storedAt > OFFLINE_TTL_MS) {
+      localStorage.removeItem(offlineCacheKey(path));
+      return null;
+    }
+    return entry.data;
+  } catch {
+    return null;
+  }
+}
+
+function clearOfflineCache() {
+  try {
+    for (let i = 0; i < localStorage.length; i++) {
+      const k = localStorage.key(i);
+      if (k && String(k).startsWith(OFFLINE_CACHE_PREFIX)) localStorage.removeItem(k);
+    }
+  } catch { /* ignore */ }
+}
+
+function t(key) { const d = ADMIN_I18N[uiLang] || ADMIN_I18N.en; const v = d[key] ?? ADMIN_I18N.en[key] ?? key; if (v === key && !(ADMIN_I18N.en[key] ?? null)) registerMissingI18nKey(key); return v; }
+
+// Client-side mirror of the server `can(...)` action rules exposed via
+// /api/admin/overview (`overview.can`). UI hide/show for individual actions
+// should derive from this same set, never from a client-guessed role.
+function can(action) {
+  return !!currentCan[action];
+}
+
+// ---- Dashboard panel & KPI role config (sub-phase 1.5) ----
+// Canonical dashboard panel ids. Default order here; admins may override via sessionStorage.
+const DASHBOARD_PANELS = [
+  { id: 'quick-notice', labelKey: 'dashboard_panel_quick_notice', cap: 'manage_options' },
+  { id: 'recent-activity', labelKey: 'dashboard_panel_recent_activity', cap: null },   // visible to all staff
+  { id: 'pending-reports', labelKey: 'dashboard_panel_pending_reports', cap: 'moderate_reports' },
+];
+
+// Canonical KPI strip cards. cap: capability required to show the card (null = always show).
+const DASHBOARD_KPIS = [
+  { key: 'users', labelKey: 'kpi_total_students', cap: 'manage_users' },
+  { key: 'notices', labelKey: 'kpi_notices', cap: 'publish_chapters' },
+  { key: 'activeTeachers', labelKey: 'kpi_active_teachers', cap: 'manage_users' },
+  { key: 'indexedChapters', labelKey: 'kpi_indexed_chapters', cap: 'edit_chapters' },
+  { key: 'pendingReports', labelKey: 'kpi_pending_reports', cap: 'moderate_reports' },
+  { key: 'teams', labelKey: 'kpi_active_teams', cap: 'manage_teams' },
+  { key: 'todayQuizzes', labelKey: 'kpi_today_quizzes', cap: 'view_analytics' },
+  { key: 'avgAccuracyPct', labelKey: 'kpi_avg_accuracy', cap: 'view_analytics', pct: true },
+];
+
+const DASHBOARD_ORDER_KEY = 'admin:dashboard:panelOrder';
+
+function loadDashboardPanelOrder() {
+  try {
+    const raw = sessionStorage.getItem(DASHBOARD_ORDER_KEY);
+    const ids = raw ? JSON.parse(raw) : null;
+    if (Array.isArray(ids) && ids.length) {
+      const known = new Set(DASHBOARD_PANELS.map((p) => p.id));
+      const filtered = ids.filter((id) => known.has(id));
+      // Append any known panels missing from the saved order (end, default relative order).
+      for (const p of DASHBOARD_PANELS) {
+        if (!filtered.includes(p.id)) filtered.push(p.id);
+      }
+      return filtered;
+    }
+  } catch {
+    /* ignore storage errors */
+  }
+  return DASHBOARD_PANELS.map((p) => p.id);
+}
+
+function persistDashboardPanelOrder(ids) {
+  try {
+    sessionStorage.setItem(DASHBOARD_ORDER_KEY, JSON.stringify(ids));
+  } catch {
+    /* ignore storage errors */
+  }
+}
 
 // Catalog state for cascading Class -> Subject -> Chapter selectors
 const subjectsCache = {};
@@ -678,6 +2004,10 @@ let cmsChapterObj = null;
 let cmsTaxSubjectKey = 'physics';
 let previewTimer = null;
 let ebooksCache = { subjects: {}, subjectIndex: [] };
+let loadedMediaFiles = [];
+let mediaTotalBytes = 0;
+let mediaPage = 1;
+const MEDIA_PER_PAGE = 50;
 let loadedNotices = [];
 let loadedTeams = [];
 
@@ -699,9 +2029,69 @@ let userPage = 1;
 const USERS_PER_PAGE = 12;
 let userSearchTimer = null;
 
+// ---- Persistent List State (sessionStorage) ----
+// Preserves search, filters, sorting, and pagination per panel across refresh
+// and back navigation. Keyed by panel id, e.g. admin:list:users.
+const LIST_STATE_PREFIX = 'admin:list:';
+
+const ListState = {
+  key(panelId) {
+    return LIST_STATE_PREFIX + panelId;
+  },
+  save(panelId, patch) {
+    try {
+      const existing = this.load(panelId) || {};
+      const merged = { ...existing, ...patch, updatedAt: Date.now() };
+      sessionStorage.setItem(this.key(panelId), JSON.stringify(merged));
+    } catch {
+      /* ignore storage errors */
+    }
+  },
+  load(panelId) {
+    try {
+      const raw = sessionStorage.getItem(this.key(panelId));
+      return raw ? JSON.parse(raw) : null;
+    } catch {
+      return null;
+    }
+  },
+  clear(panelId) {
+    try {
+      sessionStorage.removeItem(this.key(panelId));
+    } catch {
+      /* ignore */
+    }
+  },
+  clearAll() {
+    try {
+      for (let i = 0; i < sessionStorage.length; i++) {
+        const k = sessionStorage.key(i);
+        if (k && String(k).startsWith(LIST_STATE_PREFIX)) {
+          sessionStorage.removeItem(k);
+        }
+      }
+    } catch {
+      /* ignore */
+    }
+  },
+};
+
+// Pending restored list state applied before a panel's load function runs.
+// Keyed by panel id; holds { search, filter, tier, page, ... }.
+const listRestorePending = {};
+
+function restoreListState(panelId) {
+  const saved = ListState.load(panelId);
+  if (!saved) return null;
+  listRestorePending[panelId] = saved;
+  return saved;
+}
+
 // Modal state
 let confirmCallback = null;
 let lastFocusedEl = null;
+let modalTrapHandler = null;
+let fieldErrorUid = 0;
 
 // ---- Safe DOM Helpers ----
 function el(tag, attrs = {}, ...children) {
@@ -742,20 +2132,37 @@ function clear(node) {
   while (node.firstChild) node.removeChild(node.firstChild);
 }
 
-// ---- Toast Notifications ----
-function toast(msg, type = 'info') {
+// ---- Toast Notifications (success/error/loading/warn; optional retry; auto-dismiss) ----
+function showToast(message, type = 'info', { retry, dismissMs } = {}) {
   const sr = document.getElementById('wpStatus');
-  if (sr) sr.textContent = msg;
-
+  if (sr) sr.textContent = message;
   const region = document.getElementById('wpToastRegion');
   if (!region) return;
-  const iconName = type === 'ok' ? 'check' : type === 'error' ? 'alert' : 'alert';
+  const normalized = type === 'ok' ? 'success' : type;
+  const iconName = normalized === 'success' ? 'check' : 'alert';
+  const typeClass = {
+    success: 'wp-toast--success',
+    error: 'wp-toast--error',
+    loading: 'wp-toast--loading',
+    warn: 'wp-toast--warn',
+    info: '',
+  }[normalized] || '';
   const closeBtn = el('button', { type: 'button', class: 'wp-toast-close', 'aria-label': 'Dismiss' }, svgIcon('x', 'wp-svg wp-svg-sm'));
-  const card = el(
-    'div',
-    { class: `wp-toast${type === 'ok' ? ' is-ok' : type === 'error' ? ' is-error' : ''}`, role: 'status' },
+  let retryBtn = null;
+  if (retry && typeof retry === 'function') {
+    retryBtn = el('button', {
+      type: 'button',
+      class: 'wp-toast-retry',
+      text: t('btn_retry'),
+      onclick: (ev) => { ev.stopPropagation(); try { retry(); } catch { /* ignore */ } },
+    });
+  }
+  const spinner = normalized === 'loading' ? el('span', { class: 'wp-spinner', 'aria-hidden': 'true' }) : null;
+  const card = el('div', { class: `wp-toast ${typeClass}`.trim(), role: 'status', 'aria-live': 'polite' },
+    spinner,
     svgIcon(iconName, 'wp-svg wp-svg-sm'),
-    el('div', { class: 'wp-toast-msg', text: msg }),
+    el('div', { class: 'wp-toast-msg', text: message }),
+    retryBtn,
     closeBtn
   );
   const remove = () => {
@@ -765,11 +2172,89 @@ function toast(msg, type = 'info') {
   closeBtn.addEventListener('click', remove);
   region.appendChild(card);
   requestAnimationFrame(() => card.classList.add('is-open'));
-  setTimeout(remove, type === 'error' ? 6800 : 4200);
+  if (normalized !== 'loading') {
+    setTimeout(remove, dismissMs ?? (normalized === 'error' ? 6800 : 4200));
+  }
+  return { remove };
+}
+
+function toast(msg, type = 'info') {
+  showToast(msg, type);
 }
 
 function setStatus(msg, type = '') {
   toast(msg, type || 'info');
+}
+
+// ---- Button busy / loading state ----
+function setBtnBusy(btn, busy) {
+  if (!btn) return;
+  if (busy) {
+    btn.setAttribute('aria-busy', 'true');
+    btn.disabled = true;
+    if (btn.dataset.wpBtnHtml === undefined) btn.dataset.wpBtnHtml = btn.innerHTML;
+    btn.innerHTML = '';
+    btn.appendChild(el('span', { class: 'wp-spinner', 'aria-hidden': 'true' }));
+    btn.appendChild(el('span', { text: t('saving') }));
+  } else {
+    btn.removeAttribute('aria-busy');
+    btn.disabled = false;
+    if (btn.dataset.wpBtnHtml !== undefined) {
+      btn.innerHTML = btn.dataset.wpBtnHtml;
+      delete btn.dataset.wpBtnHtml;
+    }
+  }
+}
+
+// ---- Inline field validation ----
+function clearFieldError(field) {
+  if (!field) return;
+  field.removeAttribute('aria-invalid');
+  const described = field.getAttribute('aria-describedby');
+  if (described) {
+    field.removeAttribute('aria-describedby');
+    const err = document.getElementById(described);
+    if (err) err.remove();
+  }
+  const wrap = field.closest('.wp-field');
+  if (wrap) {
+    const err = wrap.querySelector('.wp-field-error');
+    if (err) err.remove();
+  }
+}
+
+function showFieldError(field, message) {
+  if (!field) return;
+  field.setAttribute('aria-invalid', 'true');
+  const wrap = field.closest('.wp-field');
+  if (!wrap) return;
+  clearFieldError(field);
+  const errId = 'wp-field-error-' + String(++fieldErrorUid);
+  const err = el('span', { id: errId, class: 'wp-field-error', text: message, role: 'alert', 'aria-live': 'assertive' });
+  field.setAttribute('aria-describedby', errId);
+  wrap.appendChild(err);
+}
+
+function validateForm(form) {
+  if (!form) return true;
+  let valid = true;
+  let firstInvalid = null;
+  for (const field of form.elements) {
+    if (!(field instanceof HTMLInputElement || field instanceof HTMLSelectElement || field instanceof HTMLTextAreaElement)) continue;
+    if (field.disabled || field.hidden) continue;
+    if (field.hasAttribute('required') && !String(field.value || '').trim()) {
+      showFieldError(field, t('field_required'));
+      valid = false;
+      if (!firstInvalid) firstInvalid = field;
+    } else {
+      clearFieldError(field);
+    }
+  }
+  if (!valid && firstInvalid) {
+    firstInvalid.focus({ preventScroll: false });
+    firstInvalid.scrollIntoView({ block: 'center', behavior: 'instant' });
+  }
+  return valid;
 }
 
 // ---- Skeletons & Empty States ----
@@ -840,6 +2325,22 @@ function openModal(id) {
   if (!modal) return;
   lastFocusedEl = document.activeElement;
   modal.hidden = false;
+  // Focus trap: keep Tab cycling inside the modal while it is open.
+  const focusables = modal.querySelectorAll('button, [href], input, select, textarea, [tabindex]:not([tabindex="-1"])');
+  if (focusables.length) {
+    const first = focusables[0];
+    const last = focusables[focusables.length - 1];
+    modalTrapHandler = (e) => {
+      if (e.key !== 'Tab') return;
+      if (e.shiftKey) {
+        if (document.activeElement === first || document.activeElement === modal) { e.preventDefault(); last.focus(); }
+      } else if (document.activeElement === last) {
+        e.preventDefault();
+        first.focus();
+      }
+    };
+    modal.addEventListener('keydown', modalTrapHandler, true);
+  }
   const firstInput = modal.querySelector('input:not([type="hidden"]), select, textarea, button:not(.wp-modal-close)');
   if (firstInput) setTimeout(() => firstInput.focus(), 20);
 }
@@ -847,6 +2348,10 @@ function openModal(id) {
 function closeModal(id) {
   const modal = document.getElementById(id);
   if (!modal) return;
+  if (modalTrapHandler) {
+    modal.removeEventListener('keydown', modalTrapHandler, true);
+    modalTrapHandler = null;
+  }
   modal.hidden = true;
   if (lastFocusedEl && typeof lastFocusedEl.focus === 'function') {
     lastFocusedEl.focus();
@@ -890,40 +2395,91 @@ async function api(path, opts = {}) {
   if (csrfToken && !['GET', 'HEAD', 'OPTIONS'].includes(method)) {
     headers['X-CSRF-Token'] = csrfToken;
   }
-  const controller = new AbortController();
+  const isIdempotent = method === 'GET' || method === 'HEAD';
   const timeoutMs = Number(opts.timeoutMs) > 0 ? Number(opts.timeoutMs) : 15000;
-  const timer = setTimeout(() => controller.abort(), timeoutMs);
-  let res;
+  const skipCache = opts.skipCache === true;
+  const startMs = Date.now();
+  let lastErr = null;
+
+  // Offline: serve cached GET response if available (unless cache bypassed).
+  if (isIdempotent && !navigator.onLine && !skipCache) {
+    const cached = getCachedGetResponse(path);
+    if (cached !== null) {
+      toast('ऑफलाइन कैश से लोड हो रहा है · Loading from offline cache', 'info');
+      return cached;
+    }
+    throw new Error('ऑफलाइन हैं और कैश भी उपलब्ध नहीं है · Offline and no cached data available.');
+  }
+
+  const runAttempt = async (attemptNo) => {
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), timeoutMs);
+    try {
+      const res = await fetch(path, {
+        method,
+        credentials: 'same-origin',
+        headers,
+        signal: controller.signal,
+        body: opts.body ? (opts.body instanceof FormData ? opts.body : JSON.stringify(opts.body)) : undefined,
+      });
+      const rtt = Date.now() - startMs;
+      if (rtt > SLOW_RTT_MS && networkState === 'online') {
+        networkState = 'slow';
+        const dict = ADMIN_I18N[uiLang] || ADMIN_I18N.en;
+        toast(dict.slow_network || 'धीमा नेटवर्क · Slow network', 'warn');
+      }
+      const data = await res.json().catch(() => ({ ok: false, error: 'Invalid JSON response.' }));
+      if (data && typeof data.csrfToken === 'string' && data.csrfToken) {
+        csrfToken = data.csrfToken;
+      }
+      if (!res.ok || (data && data.ok === false)) {
+        throw new Error((data && data.error) || `HTTP ${res.status}`);
+      }
+      // Cache successful idempotent GET responses for offline use.
+      if (isIdempotent && res.ok && !(opts.body instanceof FormData)) {
+        cacheGetResponse(path, data);
+      }
+      return data;
+    } catch (err) {
+      lastErr = err;
+      // Retry idempotent GETs on timeout / network failure with backoff.
+      if (
+        isIdempotent
+        && attemptNo < RETRY_MAX_ATTEMPTS
+        && (err.name === 'AbortError' || /Failed to fetch/.test(err.message) || !navigator.onLine)
+      ) {
+        const backoff = RETRY_BASE_MS * Math.pow(2, attemptNo - 1);
+        await new Promise((r) => setTimeout(r, backoff));
+        return runAttempt(attemptNo + 1);
+      }
+      throw err;
+    } finally {
+      clearTimeout(timer);
+    }
+  };
+
   try {
-    res = await fetch(path, {
-      method,
-      credentials: 'same-origin',
-      headers,
-      signal: controller.signal,
-      body: opts.body ? (opts.body instanceof FormData ? opts.body : JSON.stringify(opts.body)) : undefined,
-    });
+    return await runAttempt(1);
   } catch (err) {
-    if (err && err.name === 'AbortError') {
-      throw new Error('Request timed out after 15 seconds. Please try again.');
+    // Last resort: offline GET cache.
+    if (isIdempotent && !skipCache) {
+      const cached = getCachedGetResponse(path);
+      if (cached !== null) {
+        toast('नेटवर्क त्रुटि — कैश किया गया डेटा दिखाया जा रहा है · Network error — showing cached data', 'warn');
+        return cached;
+      }
     }
     throw err;
-  } finally {
-    clearTimeout(timer);
   }
-  const data = await res.json().catch(() => ({ ok: false, error: 'Invalid JSON response.' }));
-  if (data && typeof data.csrfToken === 'string' && data.csrfToken) {
-    csrfToken = data.csrfToken;
-  }
-  if (!res.ok || (data && data.ok === false)) {
-    throw new Error((data && data.error) || `HTTP ${res.status}`);
-  }
-  return data;
 }
 
 function applyAdminLang() {
   const dict = ADMIN_I18N[uiLang] || ADMIN_I18N.en;
-  const titles = uiLang === 'hi' ? SECTION_TITLES_HI : SECTION_TITLES;
-  document.getElementById('wpLangToggle').textContent = uiLang === 'hi' ? 'हिं → EN' : 'EN → हिं';
+  const titles = uiLang === 'hi' ? SECTION_TITLES_HI : (uiLang === 'ur' ? SECTION_TITLES_UR : SECTION_TITLES);
+  // Set document direction and language for RTL (Urdu) / LTR (English/Hindi)
+  document.documentElement.dir = uiLang === 'ur' ? 'rtl' : 'ltr';
+  document.documentElement.lang = uiLang === 'ur' ? 'ur' : (uiLang === 'hi' ? 'hi' : 'en');
+  document.getElementById('wpLangToggle').textContent = uiLang === 'hi' ? 'हिं → EN' : (uiLang === 'ur' ? 'اردو → EN' : 'EN → हिं');
   document.getElementById('wpSectionTitle').textContent = titles[activeTab] || activeTab;
   document.getElementById('wpBreadcrumbLeaf').textContent = titles[activeTab] || activeTab;
 
@@ -1047,3 +2603,8 @@ function updateChaptersForSubject(prefix) {
   renderChapterOptions(chSel, chapters, searchEl?.value || '', '1');
   if (chHidden) chHidden.value = chSel?.value || '1';
 }
+
+// Initialize network state (online/slow/offline) and start listening for
+// connectivity changes so the admin UI can show slow/offline indicators.
+classifyNetworkState();
+registerNetworkListeners();

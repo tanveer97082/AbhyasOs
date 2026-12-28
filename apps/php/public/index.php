@@ -27,6 +27,7 @@ require_once dirname(__DIR__) . '/autoload.php';
 use App\Config\Database;
 use App\Config\Env;
 use App\Controllers\AdminController;
+use App\Controllers\AiController;
 use App\Controllers\AnalyticsController;
 use App\Controllers\AuthController;
 use App\Controllers\CmsController;
@@ -39,11 +40,13 @@ use App\Controllers\QuizController;
 use App\Controllers\RevisionController;
 use App\Controllers\RolesAndSettingsController;
 use App\Controllers\TeamController;
+use App\Controllers\V1\AdminApiController;
 use App\Middleware\AuthMiddleware;
 use App\Middleware\CorsMiddleware;
 use App\Middleware\RateLimitMiddleware;
 use App\Middleware\RoleMiddleware;
 use App\Support\Http;
+use App\Support\SessionService;
 
 Env::load(dirname(__DIR__) . '/.env');
 
@@ -67,12 +70,68 @@ if ($path === '//') {
     $path = '/';
 }
 
+// PERFORMANCE TARGETS (sub-phase 4.4 — Caching and list performance):
+//   - Dashboard KPI endpoint  (GET /api/admin/overview): < 300 ms p95, short-TTL
+//     file cache (90 s) + ETag/304, so repeated COUNT-query scans are cached.
+//   - Search endpoints: < 200 ms p95.
+//   - List endpoints (GET /api/v1/notes, /mcqs, /media, /users, /reports): < 300 ms p95,
+//     with API-side pagination (?page, ?limit) and server-side filtering
+//     (?q, ?status, ?role, ?subject). limit/offset is applied at the query level
+//     for DB-backed lists (users, reports) and server-side for file-backed lists.
+//   - Read-heavy /api/v1/notices, /theme, /builder and legacy /api/subjects,
+//     /api/taxonomy: ETag + Cache-Control (max-age + stale-while-revalidate) so
+//     repeated dataset scans are cached; 304 responses avoid re-sending the body.
+
+// Versioned API Routing — /api/v1/* (stable contracts alongside legacy /api/*)
+if ($path === '/api/v1' || str_starts_with($path, '/api/v1/')) {
+    CorsMiddleware::handle();
+    RateLimitMiddleware::check('api_global');
+
+    $isMaintenanceBypass = $path === '/api/v1'
+        || str_starts_with($path, '/api/v1/auth/');
+    if (!$isMaintenanceBypass) {
+        try {
+            $mStmt = Database::pdo()->prepare('SELECT setting_value FROM site_settings WHERE setting_key = :k LIMIT 1');
+            $mStmt->execute([':k' => 'maintenance_mode']);
+            if ((string) $mStmt->fetchColumn() === '1') {
+                Http::error('Site is under maintenance. Please check back shortly.', 503);
+            }
+        } catch (\Throwable) {
+            // site_settings table may not exist yet on fresh install
+        }
+    }
+
+    (new AdminApiController())->dispatch($path, $method);
+}
+
 // API Routing
 if ($path === '/api' || str_starts_with($path, '/api/')) {
     CorsMiddleware::handle();
     RateLimitMiddleware::check('api_global');
 
+    // Reject method-override attempts up front: the router only trusts REQUEST_METHOD.
+    if (
+        Http::header('X-HTTP-Method-Override') !== ''
+        || (isset($_POST['_method']) && is_string($_POST['_method']) && trim($_POST['_method']) !== '')
+    ) {
+        Http::error('HTTP method override is not permitted.', 405);
+    }
+
+    // Global request protection for state-changing API calls:
+    //  - Origin/Referer must stay same-origin whenever provided (including bearer calls).
+    //  - Any request carrying a PHP session cookie must present the session-bound CSRF token,
+    //    even on routes whose controllers do not call AuthMiddleware (e.g. logout, quiz).
+    if (!in_array($method, ['GET', 'HEAD', 'OPTIONS'], true)) {
+        if (!SessionService::verifyOriginForMutation()) {
+            Http::error('Invalid CSRF token or cross-origin request blocked.', 403);
+        }
+        if (SessionService::userId() > 0 && !SessionService::verifyCsrfForMutation()) {
+            Http::error('Invalid CSRF token or cross-origin request blocked.', 403);
+        }
+    }
+
     $isMaintenanceBypass = $path === '/api/health'
+        || $path === '/api/content/health'
         || str_starts_with($path, '/api/auth/')
         || str_starts_with($path, '/api/admin/');
     if (!$isMaintenanceBypass) {
@@ -94,6 +153,10 @@ if ($path === '/api' || str_starts_with($path, '/api/')) {
         $method === 'GET' && $path === '/api/subjects' => (new NotesController())->subjects(),
         $method === 'GET' && $path === '/api/taxonomy' => (new NotesController())->taxonomy(),
         $method === 'GET' && $path === '/api/chapter' => (new NotesController())->chapter(),
+
+        // Direct content files (app/web fetch notes JSON straight from PHP)
+        $method === 'GET' && $path === '/api/content/health' => Http::json(['ok' => true, 'service' => 'abhyasos-php-content']),
+        $method === 'GET' && preg_match('#^/api/content/(.+)$#', $path, $m) === 1 => (new NotesController())->contentFile(rawurldecode($m[1])),
 
         // Auth
         $method === 'POST' && $path === '/api/auth/register' => (new AuthController())->register(),
@@ -147,6 +210,9 @@ if ($path === '/api' || str_starts_with($path, '/api/')) {
 
         // Moderation Reports (user submission)
         $method === 'POST' && $path === '/api/reports/submit' => (new AdminController())->submitReport(),
+        $method === 'GET' && $path === '/api/reports/mine' => (new AdminController())->myReports(),
+        // User's own reports - reporter can check status
+        $method === 'GET' && $path === '/api/reports/my' => (new AdminController())->myReports(),
 
         // Admin Core, Helpdesk & Reports (capability-enforced)
         $method === 'GET' && $path === '/api/admin/overview' => (new AdminController())->overview(),
@@ -166,6 +232,11 @@ if ($path === '/api' || str_starts_with($path, '/api/')) {
         $method === 'GET' && $path === '/api/admin/reports' => (new AdminController())->reports(),
         $method === 'POST' && $path === '/api/admin/reports/resolve' => (new AdminController())->resolveReport(),
         $method === 'GET' && $path === '/api/admin/audit-logs' => (new AdminController())->auditLogs(),
+        $method === 'GET' && $path === '/api/admin/ai/settings' => (new AiController())->getSettings(),
+        $method === 'POST' && $path === '/api/admin/ai/settings' => (new AiController())->saveSettings(),
+        $method === 'POST' && $path === '/api/admin/ai/run' => (new AiController())->runTask(),
+        $method === 'POST' && $path === '/api/admin/ai/cron-run' => (new AiController())->triggerCron(),
+        $method === 'POST' && $path === '/api/admin/ai/publish-notice' => (new AiController())->publishPopupNotice(),
 
         // wp-admin CMS, Bulk MCQ Tagger, Taxonomy & Media/Ebooks
         $method === 'GET' && $path === '/api/admin/content/chapter-full' => (new CmsController())->getChapterFull(),
@@ -186,9 +257,58 @@ if ($path === '/api' || str_starts_with($path, '/api/')) {
         $method === 'GET' && $path === '/api/admin/tools/health' => (new RolesAndSettingsController())->healthCheck(),
         $method === 'GET' && $path === '/api/admin/tools/export' => (new RolesAndSettingsController())->exportBackup(),
         $method === 'POST' && $path === '/api/admin/tools/import' => (new RolesAndSettingsController())->importBackup(),
+        // CMS chapter revisions / autosave / restore (sub-phase 5.4 — draft, preview, publish)
+        $method === 'POST' && $path === '/api/admin/content/chapter-autosave' => (new CmsController())->chapterAutosave(),
+        $method === 'GET' && $path === '/api/admin/content/chapter-revisions' => (new CmsController())->chapterRevisions(),
+        $method === 'POST' && $path === '/api/admin/content/chapter-restore' => (new CmsController())->chapterRestore(),
+        $method === 'GET' && $path === '/api/admin/content/checks' => (new AdminController())->contentChecks(),
+        // Phase 7.3 — Bilingual completeness / missing-field report (EN/HI/UR)
+        $method === 'GET' && $path === '/api/admin/content/bilingual-report' => (new AdminController())->contentBilingualReport(),
+        // Phase 7.2 — Review workflow (draft → in-review → approved → published, reviewers, comments, scheduling)
+        $method === 'POST' && $path === '/api/admin/content/chapter-review' => (new CmsController())->chapterReview(),
+        // Phase 7.4 — Question bank QA (answer key, explanation, difficulty, topic mapping, duplicates, approve/reject)
+        $method === 'GET' && $path === '/api/admin/content/mcqs/qa-report' => (new AdminController())->contentMcqQaReport(),
+        $method === 'POST' && $path === '/api/admin/content/mcqs/qa-action' => (new AdminController())->contentMcqQaAction(),
+        // Phase 7.5 — Safe imports & provenance (dry-run, import, rollback, provenance)
+        $method === 'POST' && $path === '/api/admin/content/import-dry-run' => (new AdminController())->contentImportDryRun(),
+        $method === 'POST' && $path === '/api/admin/content/import' => (new AdminController())->contentImport(),
+        $method === 'POST' && $path === '/api/admin/content/import-rollback' => (new AdminController())->contentImportRollback(),
+        $method === 'GET' && $path === '/api/admin/content/provenance' => (new AdminController())->contentProvenance(),
+        $method === 'GET' && $path === '/api/search' => (new AdminController())->contentSearch(),
 
         default => Http::error('API endpoint not found.', 404),
     };
+}
+
+// Safe serving of uploaded media (/uploads/*): realpath-confined to public/uploads,
+// served as downloadable attachment with nosniff so browsers never treat uploads
+// as executable/html content.
+if ($path === '/uploads' || str_starts_with($path, '/uploads/')) {
+    $uploadDir = realpath(dirname(__DIR__) . '/public/uploads');
+    $requested = ltrim((string) $path, '/');
+    $target = realpath($uploadDir . DIRECTORY_SEPARATOR . $requested);
+    if (
+        $uploadDir === false || $target === false
+        || !is_file($target)
+        || !str_starts_with($target, $uploadDir . DIRECTORY_SEPARATOR)
+    ) {
+        http_response_code(404);
+        header('Content-Type: text/plain; charset=utf-8');
+        echo 'Not found.';
+        exit;
+    }
+    $finfo = finfo_open(FILEINFO_MIME_TYPE);
+    $mime = $finfo !== false ? (string) finfo_file($finfo, $target) : 'application/octet-stream';
+    if ($finfo !== false) {
+        finfo_close($finfo);
+    }
+    header('X-Content-Type-Options: nosniff');
+    header('Content-Type: ' . $mime);
+    header('Content-Disposition: attachment; filename="' . rawurlencode(basename($target)) . '"');
+    header('Cache-Control: public, max-age=31536000, immutable');
+    header('Content-Length: ' . (string) filesize($target));
+    readfile($target);
+    exit;
 }
 
 // Modular PHP Page Routing

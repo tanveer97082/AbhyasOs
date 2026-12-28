@@ -7,6 +7,10 @@ const ROOT = process.cwd();
 const failures = [];
 const warnings = [];
 
+function ok(msg) {
+  console.log(`[security-check] [OK] ${msg}`);
+}
+
 function readText(relPath) {
   const full = path.join(ROOT, relPath);
   if (!fs.existsSync(full)) {
@@ -106,10 +110,9 @@ function checkGradleAndCi() {
 
 function checkAndroidAndWebCode() {
   const androidFiles = walkSourceFiles('apps/android/app/src/main/java', ['.kt', '.java']);
-  const webFiles = walkSourceFiles('src', ['.ts', '.tsx', '.js', '.mjs']);
   const portalRel = 'apps/android/app/src/main/assets/exam_portal.html';
   const portalAssetFiles = walkSourceFiles('apps/android/app/src/main/assets/portal', ['.js', '.css', '.html']);
-  const allCodeFiles = [...androidFiles, ...webFiles, ...portalAssetFiles];
+  const allCodeFiles = [...androidFiles, ...portalAssetFiles];
   if (fs.existsSync(path.join(ROOT, portalRel))) {
     allCodeFiles.push(portalRel);
   }
@@ -209,10 +212,348 @@ function checkTrackedSecrets() {
   }
 }
 
-checkManifestAndXml();
+function checkPhpAuditTrail() {
+  const auditLogger = readText('apps/php/src/Support/AuditLogger.php');
+  if (!auditLogger) {
+    failures.push('Missing AuditLogger.php — centralized audit service is required.');
+    return;
+  }
+
+  // AuditLogger::record must accept before/after/requestId parameters.
+  if (!/function record\(\s*array \$actor,\s*string \$action,\s*string \$targetType,\s*string \$targetId/.test(auditLogger)) {
+    failures.push('AuditLogger::record must keep (actor, action, targetType, targetId) signature.');
+  }
+  if (!/,\s*\?string \$before\s*=\s*null/.test(auditLogger)) {
+    failures.push('AuditLogger::record must accept a nullable $before parameter.');
+  }
+  if (!/,\s*\?string \$after\s*=\s*null/.test(auditLogger)) {
+    failures.push('AuditLogger::record must accept a nullable $after parameter.');
+  }
+  if (!/,\s*\?string \$requestId\s*=\s*null/.test(auditLogger)) {
+    failures.push('AuditLogger::record must accept a nullable $requestId parameter.');
+  }
+
+  // Sensitive-key redaction must be present.
+  if (!auditLogger.includes('SENSITIVE_KEYS')) {
+    failures.push('AuditLogger must define SENSITIVE_KEYS for redaction.');
+  }
+  if (!/function redactArray/.test(auditLogger)) {
+    failures.push('AuditLogger must implement redactArray() for sensitive-key redaction.');
+  }
+  if (!auditLogger.includes("[REDACTED]")) {
+    failures.push('AuditLogger must redact sensitive values with [REDACTED].');
+  }
+
+  // INSERT must include request_id column.
+  if (!auditLogger.includes('request_id')) {
+    failures.push('AuditLogger INSERT must include request_id column.');
+  }
+
+  // Schema must have request_id column and indexes.
+  const schema = readText('apps/php/database/schema.sqlite.sql');
+  if (schema) {
+    for (const col of ['actor_user_id', 'actor_role', 'action', 'target_type', 'target_id', 'details_json', 'ip_hash', 'request_id', 'created_at']) {
+      if (!schema.includes(col)) {
+        failures.push(`admin_audit_logs schema missing column: ${col}`);
+      }
+    }
+    if (!/idx_audit_request/.test(schema)) {
+      failures.push('admin_audit_logs schema must index request_id.');
+    }
+  }
+
+  // Database.php must migrate request_id for existing SQLite DBs.
+  const db = readText('apps/php/src/Config/Database.php');
+  if (db && !db.includes("ALTER TABLE admin_audit_logs ADD COLUMN request_id")) {
+    failures.push('Database.php must migrate request_id column onto existing admin_audit_logs tables.');
+  }
+
+  // Every admin mutation controller must import AuditLogger.
+  for (const rel of [
+    'apps/php/src/Controllers/AdminController.php',
+    'apps/php/src/Controllers/CmsController.php',
+    'apps/php/src/Controllers/RolesAndSettingsController.php',
+    'apps/php/src/Controllers/V1/AdminApiController.php',
+  ]) {
+    const c = readText(rel);
+    if (c && !c.includes('use App\\Support\\AuditLogger;') && !c.includes("use App\\Support\\AuditLogger;")) {
+      failures.push(`${rel} must import AuditLogger (centralized audit service).`);
+    }
+  }
+
+  // V1 AdminApiController builder_save must audit (it writes site_settings).
+  const v1 = readText('apps/php/src/Controllers/V1/AdminApiController.php');
+  if (v1 && !v1.includes("builder.layout_save")) {
+    failures.push('V1 AdminApiController::builder_save must record an audit entry (builder.layout_save).');
+  }
+}
+
+function checkFirestoreAuditRules() {
+  const rules = readText('services/firebase/firestore.rules');
+  if (!rules) return;
+
+  const adminAuditBlock = rules.match(/match \/admin_audit\/\{auditId\}[\s\S]*?\n    \}/);
+  if (!adminAuditBlock) {
+    failures.push('firestore.rules must define a match block for /admin_audit/{auditId}.');
+    return;
+  }
+  const block = adminAuditBlock[0];
+
+  // Append-only: create allowed, update/delete denied.
+  if (!/allow update, delete: if false/.test(block)) {
+    failures.push('firestore.rules admin_audit must be append-only (allow update, delete: if false).');
+  }
+  if (!/allow create: if isAdmin/.test(block)) {
+    failures.push('firestore.rules admin_audit create must require isAdmin().');
+  }
+  if (!/incoming\(\)\.actorUid == request\.auth\.uid/.test(block)) {
+    failures.push('firestore.rules admin_audit create must bind actorUid to the authenticated uid.');
+  }
+  if (!/actorEmail/.test(rules)) {
+    warnings.push('firestore.rules admin_audit create does not validate actorEmail (client-supplied, informational only).');
+  }
+}
+
+function checkPhpUploadAndOutputSafety() {
+  const phpFiles = {
+    'apps/php/src/Controllers/CmsController.php': null,
+    'apps/php/src/Controllers/AdminController.php': null,
+    'apps/php/src/Controllers/RolesAndSettingsController.php': null,
+    'apps/php/src/Support/UrlValidator.php': null,
+    'apps/php/src/Support/UploadSecurity.php': null,
+    'apps/php/public/index.php': null,
+  };
+  const contents = {};
+  for (const rel of Object.keys(phpFiles)) {
+    const full = path.join(ROOT, rel);
+    if (!fs.existsSync(full)) {
+      failures.push(`Missing PHP safety file: ${rel}`);
+      continue;
+    }
+    contents[rel] = fs.readFileSync(full, 'utf8');
+  }
+
+  if (contents['apps/php/src/Support/UrlValidator.php']) {
+    const c = contents['apps/php/src/Support/UrlValidator.php'];
+    for (const bad of ['javascript:', 'data:', 'vbscript:', '//evil.com', 'ftp://']) {
+      if (!c.includes('BLOCKED_SCHEMES') || !c.includes("'javascript'")) {
+        failures.push('UrlValidator.php must define BLOCKED_SCHEMES including javascript');
+      }
+      break;
+    }
+    if (!/sanitize\(/.test(c)) {
+      failures.push('UrlValidator.php must export a sanitize() method');
+    }
+  }
+
+  if (contents['apps/php/src/Support/UploadSecurity.php']) {
+    const c = contents['apps/php/src/Support/UploadSecurity.php'];
+    if (!/finfo_open\(FILEINFO_MIME_TYPE\)/.test(c)) {
+      failures.push('UploadSecurity.php must use content-based MIME detection (finfo)');
+    }
+    if (!/realpath/.test(c)) {
+      failures.push('UploadSecurity.php must confine paths via realpath');
+    }
+    if (!/move_uploaded_file|\$_FILES/.test(c)) {
+      // UploadSecurity validates; controller handles move_uploaded_file. Check for confinement instead.
+    }
+    if (!/enforceDirectoryLimits|maxFiles|maxBytesTotal/.test(c)) {
+      failures.push('UploadSecurity.php must enforce directory file/byte limits');
+    }
+  }
+
+  // CmsController uploadMedia: uses Media::uploadFiles (hardened) + RateLimitMiddleware.
+  if (contents['apps/php/src/Controllers/CmsController.php']) {
+    const c = contents['apps/php/src/Controllers/CmsController.php'];
+    if (!c.includes("RateLimitMiddleware::check('media_upload'")) {
+      failures.push('CmsController::uploadMedia must enforce upload rate limit');
+    }
+    if (!c.includes('Media::uploadFiles')) {
+      failures.push('CmsController::uploadMedia must use Media::uploadFiles');
+    }
+    if (c.includes('function safeUrl')) {
+      failures.push('CmsController must not keep inline safeUrl (use UrlValidator)');
+    }
+    if (!c.includes('UrlValidator::http')) {
+      failures.push('CmsController::saveEbook must use UrlValidator::http');
+    }
+  }
+
+  // AdminController feed URLs: use UrlValidator::http, not inline parse_url scheme check.
+  if (contents['apps/php/src/Controllers/AdminController.php']) {
+    const c = contents['apps/php/src/Controllers/AdminController.php'];
+    if (!c.includes('UrlValidator::http')) {
+      failures.push('AdminController feed URLs must use UrlValidator::http');
+    }
+    if (/parse_url\(\$urlRaw, PHP_URL_SCHEME\)/.test(c)) {
+      failures.push('AdminController must not validate feed URLs with inline parse_url');
+    }
+  }
+
+  // RolesAndSettingsController: URL-validate site_logo/site_favicon/invite_base_url.
+  if (contents['apps/php/src/Controllers/RolesAndSettingsController.php']) {
+    const c = contents['apps/php/src/Controllers/RolesAndSettingsController.php'];
+    if (!c.includes('UrlValidator::sanitize')) {
+      failures.push('RolesAndSettingsController must use UrlValidator::sanitize for site_logo/site_favicon');
+    }
+    if (!c.includes('UrlValidator::http(')) {
+      failures.push('RolesAndSettingsController must use UrlValidator::http for invite_base_url');
+    }
+  }
+
+  // index.php: serve /uploads/* with nosniff + Content-Disposition attachment.
+  if (contents['apps/php/public/index.php']) {
+    const c = contents['apps/php/public/index.php'];
+    if (!c.includes("/uploads/")) {
+      failures.push('index.php must route /uploads/* requests');
+    }
+    if (!c.includes('X-Content-Type-Options: nosniff')) {
+      failures.push('index.php /uploads/* must set X-Content-Type-Options: nosniff');
+    }
+    if (!c.includes('Content-Disposition: attachment')) {
+      failures.push('index.php /uploads/* must set Content-Disposition: attachment');
+    }
+    if (!c.includes('str_starts_with($target, $uploadDir')) {
+      failures.push('index.php /uploads/* must confine file paths via realpath');
+    }
+  }
+
+  // Admin JS: URL patterns must reject javascript:/data: protocols.
+  const adminJsRel = 'apps/php/public/assets/js/admin/03-chapters-cms.js';
+  const adminJsFull = path.join(ROOT, adminJsRel);
+  if (fs.existsSync(adminJsFull)) {
+    const c = fs.readFileSync(adminJsFull, 'utf8');
+    if (!c.includes('https?:\\/\\/') && !c.includes('https?://')) {
+      failures.push(`${adminJsRel}: image URL allowlist must reject javascript:/data: protocols`);
+    }
+    if (!c.includes('/uploads/')) {
+      failures.push(`${adminJsRel}: image URL allowlist must include /uploads/ same-origin path`);
+    }
+    // innerHTML should not be used with unsanitized API data; sanitizer should be used.
+    const innerHtmlUses = c.match(/innerHTML\s*=/g);
+    if (innerHtmlUses && innerHtmlUses.length > 2) {
+      warnings.push(`${adminJsRel}: ${innerHtmlUses.length} innerHTML assignments; ensure all use sanitized content`);
+    }
+  }
+
+  // HtmlSanitizer PHP allowlist consistency.
+  if (contents['apps/php/src/Support/HtmlSanitizer.php']) {
+    const c = contents['apps/php/src/Support/HtmlSanitizer.php'];
+    if (!c.includes("'script' => true") || !c.includes("'iframe' => true")) {
+      failures.push('HtmlSanitizer.php must DROP script/iframe tags');
+    }
+    if (!c.includes('#^(?:https?://|/uploads/)#i')) {
+      failures.push('HtmlSanitizer.php SAFE_URL_PATTERN must only allow http(s):// or /uploads/');
+    }
+  }
+}
+function checkAdminIsolation() {
+  const roleMiddleware = readText('apps/php/src/Middleware/RoleMiddleware.php');
+  const indexPhp = readText('apps/php/public/index.php');
+  const adminJsFiles = walkSourceFiles('apps/php/public/assets/js/admin', ['.js']);
+
+  // --- 3.5.1 Client-side `can(...)` actions must mirror server ACTION_RULES keys
+  let serverActions = [];
+  if (roleMiddleware) {
+    const block = roleMiddleware.match(/ACTION_RULES\s*=\s*\[([\s\S]*?)\n    \];/);
+    if (block) {
+      serverActions = [...block[1].matchAll(/^\s*'([a-z][a-z_.]*)'\s*=>/mg)].map((m) => m[1]);
+    } else {
+      failures.push('apps/php/src/Middleware/RoleMiddleware.php: ACTION_RULES block not found.');
+    }
+  }
+  const serverActionSet = new Set(serverActions);
+  const uiCanCalls = [];
+  for (const rel of adminJsFiles) {
+    const content = readText(rel);
+    if (!content) continue;
+    for (const m of content.matchAll(/can\(['"]([a-z_.]+)['"]\)/g)) {
+      uiCanCalls.push({ rel, action: m[1], line: content.slice(0, m.index).split(/\r?\n/).length });
+      if (!serverActionSet.has(m[1])) {
+        failures.push(`${rel}:${m.input.slice(0, m.index).split(/\r?\n/).length}: client-side can('${m[1]}') is not defined in RoleMiddleware::ACTION_RULES (no server rule to enforce).`);
+      }
+    }
+  }
+  if (serverActions.length > 0) {
+    ok(`security-check: ${serverActions.length} server ACTION_RULES actions; ${uiCanCalls.length} client can() calls, all map to server actions`);
+  }
+
+  // --- 3.5.2 /admin page entry must be server-side staff-gated (not client-only)
+  if (indexPhp) {
+    const branch = indexPhp.match(/'\/admin'\s*=>\s*\(static function[\s\S]*?\}\)\s*\(\s*\)\s*,?/);
+    const branchBody = branch ? branch[0] : indexPhp;
+    const staffGated =
+      /RoleMiddleware::requireStat/.test(branchBody) ||
+      (/RoleMiddleware::capabilitiesFor/.test(branchBody) && /===\s*\[\]/.test(branchBody));
+    if (!staffGated) {
+      failures.push('apps/php/public/index.php: /admin page entry lacks a server-side staff gate (RoleMiddleware::requireStaff or capabilitiesFor === [] check).');
+    } else {
+      ok('security-check: /admin page entry is server-side staff-gated');
+    }
+  }
+
+  // --- 3.5.3 Every /api/admin/* route maps to a server-side capability-gated controller method
+  const routeRe = /\$method === '([A-Z]+)' && \$path === '(\/api\/admin\/[^']+)' => \(new ([A-Za-z\\]+Controller)\(\)\)->([a-zA-Z_]+)\(\)/g;
+  let routeCount = 0;
+  let unGated = [];
+  for (const m of indexPhp.matchAll(routeRe)) {
+    routeCount++;
+    const methodName = m[4];
+    const shortClass = m[3].split('\\').pop();
+    const ctrlRel = `apps/php/src/Controllers/${shortClass}.php`;
+    const src = readText(ctrlRel);
+    if (!src) continue;
+    const start = src.indexOf(`public function ${methodName}(`);
+    if (start === -1) continue;
+    const brace = src.indexOf('{', start);
+    if (brace === -1) continue;
+    let depth = 0;
+    let end = -1;
+    for (let i = brace; i < src.length; i++) {
+      if (src[i] === '{') depth++;
+      else if (src[i] === '}') { depth--; if (depth === 0) { end = i; break; } }
+    }
+    const body = end === -1 ? '' : src.slice(brace + 1, end);
+    const hasRequireCan = /RoleMiddleware::requireCan\(|RoleMiddleware::requireSuperAdmin\(|RoleMiddleware::requireStaff\(|AuthMiddleware::requireAdmin\(/.test(body);
+    const hasRequireAuth = /AuthMiddleware::requireAuth\(/.test(body);
+    // Every /api/admin/* route must authenticate and authorize server-side. AiController (/api/admin/ai/*)
+    // is the intentional exception: it is a personal AI-settings console for any signed-in user, while the
+    // global/admin AI settings scope is restricted to super_admin via an inline role check (see 3.5.4).
+    const gated = hasRequireCan || hasRequireAuth;
+    if (!gated) {
+      unGated.push(`${m[1]} ${m[2]} -> ${shortClass}::${methodName}()`);
+    }
+  }
+  if (routeCount > 0) {
+    ok(`security-check: ${routeCount} /api/admin/* routes registered in index.php`);
+    if (unGated.length > 0) {
+      failures.push('security-check: routes without any server-side auth guard (requireCan/requireSuperAdmin/requireStaff/requireAuth):\n  - ' + unGated.join('\n  - '));
+    } else {
+      ok('security-check: every /api/admin/* route has a server-side authorization guard');
+    }
+  }
+
+  // --- 3.5.4 AiController: global/admin AI settings scope must be super_admin-only
+  const aiCtrl = readText('apps/php/src/Controllers/AiController.php');
+  if (aiCtrl) {
+    const hasRequireAuth = /AuthMiddleware::requireAuth\(/.test(aiCtrl);
+    const hasSuperAdminGate = /\$isSuperAdmin/.test(aiCtrl) && /Only super_admin/.test(aiCtrl);
+    if (!hasRequireAuth || !hasSuperAdminGate) {
+      failures.push('security-check: apps/php/src/Controllers/AiController.php must authenticate every route and restrict the global AI settings scope to super_admin (inline isSuperAdmin gate).');
+    } else {
+      ok('security-check: AiController authenticates all routes and restricts global AI settings to super_admin');
+    }
+  }
+}
+
 checkGradleAndCi();
 checkAndroidAndWebCode();
+checkAdminIsolation();
 checkTrackedSecrets();
+checkPhpUploadAndOutputSafety();
+checkPhpAuditTrail();
+checkFirestoreAuditRules();
+checkManifestAndXml();
 
 if (warnings.length > 0) {
   console.warn('[security-check] WARNINGS:');

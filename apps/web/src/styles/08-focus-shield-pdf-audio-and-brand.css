@@ -1,6 +1,0 @@
-/* Ordered modular stylesheet manifest for 08-focus-shield-pdf-audio-and-brand.css (preserves exact cascade order) */
-@import './08-focus-shield-pdf-audio-and-brand/01-auth-gate-hero-and-card.css' layer(components);
-@import './08-focus-shield-pdf-audio-and-brand/02-auth-gate-sections-footer-and-pickers.css';
-@import './08-focus-shield-pdf-audio-and-brand/03-inapp-pdf-reader-and-crash-reporter.css';
-@import './08-focus-shield-pdf-audio-and-brand/04-bookmarks-checklist-omr-and-podcast.css';
-@import './08-focus-shield-pdf-audio-and-brand/05-streak-freeze-brand-and-live-history.css';

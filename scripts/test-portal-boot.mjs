@@ -14,7 +14,7 @@ function fail(msg) {
 }
 
 if (!fs.existsSync(PORTAL_JS_PATH)) {
-  fail(`Missing compiled portal bundle: ${PORTAL_JS_PATH}. Run npm run build first.`);
+  fail(`Missing compiled portal bundle: ${PORTAL_JS_PATH}.`);
 }
 if (!fs.existsSync(SUBJECTS_INDEX_PATH)) {
   fail(`Missing subjects_index.json: ${SUBJECTS_INDEX_PATH}`);
@@ -347,6 +347,16 @@ for (const mode of ['dashboard', 'revision', 'tests', 'notices', 'notices-sync-f
       const lastCall = roleChromeCalls[roleChromeCalls.length - 1];
       if (!lastCall || lastCall[0] !== 'admin' || lastCall[1] !== false) {
         fail(`Expected syncRoleChrome('admin', false), got ${JSON.stringify(lastCall)}`);
+      }
+
+      // Audit invariant (3.4): rendered admin output must not leak plaintext
+      // passwords, tokens, or secrets — audit summaries must stay redacted.
+      const renderedHtml = appEl.innerHTML;
+      const secretPatterns = [/password\s*[:=]\s*['"][^'"]{4,}['"]/i, /token\s*[:=]\s*['"][A-Za-z0-9\-_.]{20,}['"]/i, /sk-[A-Za-z0-9]{20,}/];
+      for (const pat of secretPatterns) {
+        if (pat.test(renderedHtml)) {
+          fail('Admin dashboard rendered HTML contains a plaintext secret/token pattern (audit redaction invariant violated)');
+        }
       }
     }
     if (runtimeErrors.length > 0) {

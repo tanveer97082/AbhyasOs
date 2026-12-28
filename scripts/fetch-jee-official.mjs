@@ -7,7 +7,6 @@
  *  - JEE (Advanced) archive: https://jeeadv.ac.in/archive.html (2007-2026 papers)
  *
  * Output (merged, never wipes good data on a failed source):
- *  - apps/web/public/notes_data/jee_official_feed.json
  *  - apps/android/app/src/main/assets/notes_data/jee_official_feed.json
  *
  * Run manually:  node scripts/fetch-jee-official.mjs
@@ -17,7 +16,6 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const ROOT = process.cwd();
-const OUT_PUBLIC = path.join(ROOT, 'apps', 'web', 'public', 'notes_data', 'jee_official_feed.json');
 const OUT_ANDROID = path.join(ROOT, 'apps', 'android', 'app', 'src', 'main', 'assets', 'notes_data', 'jee_official_feed.json');
 
 const UA = 'Mozilla/5.0 (X11; Linux x86_64) AbhyasOS-JEE-Sync/1.0';
@@ -83,7 +81,7 @@ function dedupeByUrl(items) {
 }
 
 function loadExisting() {
-  for (const p of [OUT_PUBLIC, OUT_ANDROID]) {
+  for (const p of [OUT_ANDROID]) {
     try {
       if (fs.existsSync(p)) return JSON.parse(fs.readFileSync(p, 'utf8'));
     } catch {
@@ -231,7 +229,7 @@ async function main() {
     sources,
   };
 
-  for (const out of [OUT_PUBLIC, OUT_ANDROID]) {
+  for (const out of [OUT_ANDROID]) {
     fs.mkdirSync(path.dirname(out), { recursive: true });
     fs.writeFileSync(out, JSON.stringify(feed, null, 2) + '\n', 'utf8');
     console.log(`[jee-sync] wrote ${path.relative(ROOT, out)}`);

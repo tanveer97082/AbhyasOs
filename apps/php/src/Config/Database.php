@@ -120,6 +120,37 @@ final class Database
             $pdo->exec('ALTER TABLE users ADD COLUMN reset_expires TEXT NULL');
         }
 
+        // Seamless upgrade for pre-existing SQLite DBs missing request_id on `admin_audit_logs`
+        $auditCols = $pdo->query('PRAGMA table_info(admin_audit_logs)')->fetchAll();
+        $auditColNames = array_column($auditCols, 'name');
+        if (!in_array('request_id', $auditColNames, true)) {
+            $pdo->exec('ALTER TABLE admin_audit_logs ADD COLUMN request_id TEXT NULL');
+        }
+
+        // Phase 7.5: Ensure imports table exists (idempotent upgrade for pre-existing DBs)
+        $importsExists = (int) $pdo->query(
+            "SELECT COUNT(*) FROM sqlite_master WHERE type = 'table' AND name = 'imports'"
+        )->fetchColumn();
+        if ((int) $importsExists === 0) {
+            $pdo->exec('CREATE TABLE IF NOT EXISTS imports (
+              id              INTEGER PRIMARY KEY AUTOINCREMENT,
+              target          TEXT NOT NULL CHECK (target IN (\'chapters\', \'mcqs\', \'notices\')),
+              source          TEXT NOT NULL CHECK (source IN (\'csv\', \'json\')),
+              citation        TEXT NULL,
+              syllabus_version TEXT NULL,
+              last_verified   TEXT NULL,
+              imported_at     TEXT NOT NULL DEFAULT (datetime(\'now\')),
+              imported_by     INTEGER NOT NULL,
+              snapshot_id     TEXT NOT NULL,
+              row_count       INTEGER NOT NULL DEFAULT 0,
+              error_count     INTEGER NOT NULL DEFAULT 0,
+              details_json    TEXT NULL,
+              FOREIGN KEY (imported_by) REFERENCES users(id) ON DELETE SET NULL
+            )');
+            $pdo->exec('CREATE INDEX IF NOT EXISTS idx_imports_target ON imports(target, imported_at)');
+            $pdo->exec('CREATE INDEX IF NOT EXISTS idx_imports_snapshot ON imports(snapshot_id)');
+        }
+
         // Ensure user_profiles table exists (idempotent)
         $profileExists = (int) $pdo->query(
             "SELECT COUNT(*) FROM sqlite_master WHERE type = 'table' AND name = 'user_profiles'"

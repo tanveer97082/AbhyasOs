@@ -1,6 +1,6 @@
 // Persistent login uses HttpOnly PHP session cookies + CSRF header (no tokens stored in web storage).
 let authToken = null;
-let csrfToken = null;
+let csrfToken = document.querySelector('meta[name="csrf-token"]')?.getAttribute('content') || null;
 let currentUser = null;
 let medium = 'en';
 try { medium = localStorage.getItem('abhyas_lang') === 'hi' ? 'hi' : 'en'; } catch { /* ignore */ }

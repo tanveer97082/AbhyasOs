@@ -131,15 +131,15 @@ internal fun MainActivity.tryCompleteEmailLinkIntent(intent: Intent?) {
 internal fun MainActivity.loadInitialStudyDataAsync(launchIntent: Intent?) {
     lifecycleScope.launch {
         try {
-            // B5b: bundled core index check only — content packs come from
-            // Offline Library (app-data bundles) or live Worker fetch.
+            // B5b: bundled core index check only — full content files are
+            // fetched on open directly from the PHP server by the portal.
             val hasBundledIndex = try {
                 assets.open("notes_data/subjects_index.json").use { true }
             } catch (_: Exception) {
                 false
             }
             if (!hasBundledIndex) {
-                showActionError("Study materials not bundled in this build — open Dashboard → Offline Library to download your class pack.")
+                showActionError("Study materials not bundled in this build — connect to the internet; notes load directly from the server.")
             }
             val summaries = withContext(Dispatchers.IO) {
                 repository.getSubjectSummaries()

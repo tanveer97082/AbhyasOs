@@ -1,6 +1,0 @@
-/* Ordered modular stylesheet manifest for 07-cbt-themes-history-and-firebase.css (preserves exact cascade order) */
-@import './07-cbt-themes-history-and-firebase/01-scoped-cbt-paper-themes.css';
-@import './07-cbt-themes-history-and-firebase/02-precheck-and-lock-shield.css';
-@import './07-cbt-themes-history-and-firebase/03-test-history-and-analytics.css' layer(components);
-@import './07-cbt-themes-history-and-firebase/04-leaderboard-and-live-mega-test.css';
-@import './07-cbt-themes-history-and-firebase/05-firebase-cloud-architecture-ui.css' layer(components);

@@ -231,7 +231,7 @@ internal fun SettingsActivity.setupGitHubUpdaterCard() {
     binding.cardUpdates.tvOtaBundleVersion.visibility = android.view.View.GONE
     binding.cardUpdates.tvOtaLastSynced.visibility = android.view.View.GONE
     binding.cardUpdates.btnCheckOtaUpdates.visibility = android.view.View.GONE
-    binding.cardUpdates.tvUpdateStatusBadge.text = "OFFLINE READY"
+    binding.cardUpdates.tvUpdateStatusBadge.text = "LIVE"
 
     // Hidden 7-tap debug/crash trigger intentionally removed; user crash reports route to Admin Vault.
     binding.cardBackupStorage.btnViewCrashLog.visibility = View.GONE
@@ -273,7 +273,7 @@ internal fun SettingsActivity.refreshGoogleAuthUi() {
         val role = GoogleSignInManager.getResolvedUserRole(this)
         val isAdmin = GoogleSignInManager.isAdmin(this)
         val rolePrefix = when {
-            role == "owner" -> "👑 Owner"
+            role == "super_admin" || role == "owner" -> "👑 Owner"
             isAdmin -> "👑 Admin"
             role != "student" -> role.replaceFirstChar { it.uppercase() }
             else -> "Google"
@@ -484,11 +484,11 @@ internal fun SettingsActivity.shareInstalledApk() {
 
 @SuppressLint("SetTextI18n")
 internal fun SettingsActivity.runManualOtaCheck() {
-    // B5b: GitHub OTA sync removed. Content updates = Offline Library class packs.
+    // B5b: GitHub OTA sync removed. Content updates arrive live from the PHP server.
     binding.cardUpdates.tvOtaStatus.visibility = View.VISIBLE
-    binding.cardUpdates.tvOtaStatus.text = "Content updates now arrive via Offline Library class bundles (Dashboard → Offline Library)."
-    binding.cardUpdates.tvUpdateStatusBadge.text = "OFFLINE READY"
-    Toast.makeText(this, "Open Dashboard → Offline Library to download class packs.", Toast.LENGTH_LONG).show()
+    binding.cardUpdates.tvOtaStatus.text = "Content updates arrive live from the PHP server on open."
+    binding.cardUpdates.tvUpdateStatusBadge.text = "LIVE"
+    Toast.makeText(this, "Notes load directly from the server — connect to the internet.", Toast.LENGTH_LONG).show()
 }
 
 

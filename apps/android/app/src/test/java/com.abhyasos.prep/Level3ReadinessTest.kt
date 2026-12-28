@@ -46,10 +46,10 @@ class Level3ReadinessTest {
 
     @Test
     fun allActivitiesEnableEdgeToEdgeBeforeSetContentViewWithCutoutInsets() {
-        val mainActivity = readAppFile("src/main/java/com/bseb/revisionnotes/MainActivity.kt")
-        val settingsActivity = readAppFile("src/main/java/com/bseb/revisionnotes/SettingsActivity.kt")
-        val crashReportActivity = readAppFile("src/main/java/com/bseb/revisionnotes/CrashReportActivity.kt")
-        val systemBarInsets = readAppFile("src/main/java/com/bseb/revisionnotes/SystemBarInsets.kt")
+        val mainActivity = readAppFile("src/main/java/com.abhyasos.prep/MainActivity.kt")
+        val settingsActivity = readAppFile("src/main/java/com.abhyasos.prep/SettingsActivity.kt")
+        val crashReportActivity = readAppFile("src/main/java/com.abhyasos.prep/CrashReportActivity.kt")
+        val systemBarInsets = readAppFile("src/main/java/com.abhyasos.prep/SystemBarInsets.kt")
 
         listOf(
             "MainActivity" to mainActivity,
@@ -90,7 +90,7 @@ class Level3ReadinessTest {
 
     @Test
     fun mainActivityBackHandlerManagesPredictiveBackEnabledStateAndDialogs() {
-        val chrome = readAppFile("src/main/java/com/bseb/revisionnotes/main/MainActivityThemeAndChrome.kt")
+        val chrome = readAppFile("src/main/java/com.abhyasos.prep/main/MainActivityThemeAndChrome.kt")
         assertTrue(
             "MainActivityThemeAndChrome must expose shouldInterceptBackPress()",
             chrome.contains("fun MainActivity.shouldInterceptBackPress()")
@@ -113,7 +113,7 @@ class Level3ReadinessTest {
 
     @Test
     fun floatingAiTutorServiceHardensPermissionsFgsStartAndTimeout() {
-        val serviceSrc = readAppFile("src/main/java/com/bseb/revisionnotes/FloatingAiTutorService.kt")
+        val serviceSrc = readAppFile("src/main/java/com.abhyasos.prep/FloatingAiTutorService.kt")
         assertTrue(
             "FloatingAiTutorService must check POST_NOTIFICATIONS permission",
             serviceSrc.contains("Manifest.permission.POST_NOTIFICATIONS")

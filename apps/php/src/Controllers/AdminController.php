@@ -4,13 +4,16 @@ declare(strict_types=1);
 namespace App\Controllers;
 
 use App\Config\Database;
+use App\Config\Env;
 use App\Middleware\AuthMiddleware;
 use App\Middleware\RateLimitMiddleware;
 use App\Middleware\RoleMiddleware;
 use App\Support\AuditLogger;
 use App\Support\Catalog;
+use App\Support\ContentStatus;
 use App\Support\Http;
 use App\Support\NotesRepository;
+use App\Support\UrlValidator;
 
 /**
  * Core Admin Controller (WordPress-style dashboard metrics, user & helpdesk ops, feeds, reports, audit logs).
@@ -25,6 +28,11 @@ final class AdminController
         'ebooks' => 'official_ebooks.json',
     ];
 
+    // Sub-phase 4.4: dashboard KPI endpoint runs COUNT queries on every load;
+    // cache it briefly (90 s, within the 60-120 s target) so repeated loads
+    // skip the DB scans. (< 300 ms p95 target for dashboard.)
+    private const OVERVIEW_CACHE_TTL_SECONDS = 90;
+
     public function __construct(
         private readonly NotesRepository $notes = new NotesRepository()
     ) {
@@ -32,11 +40,20 @@ final class AdminController
 
     public function overview(): never
     {
-        $actor = RoleMiddleware::requireStaff();
+        $actor = RoleMiddleware::requireCan('dashboard.view');
+        $role = preg_replace('/[^a-z0-9_-]/i', '', (string) ($actor['role'] ?? 'staff'));
+
+        // Sub-phase 4.4: short-TTL file cache so repeated dashboard loads skip
+        // the COUNT queries (dashboard KPI target < 300 ms p95).
+        $cached = $this->readOverviewCache($role);
+        if ($cached !== null) {
+            Http::cachedJson($cached, self::OVERVIEW_CACHE_TTL_SECONDS);
+        }
+
         $pdo = Database::pdo();
 
         $totalUsers = (int) $pdo->query('SELECT COUNT(*) FROM users')->fetchColumn();
-        $activeTeachers = (int) $pdo->query("SELECT COUNT(*) FROM users WHERE role = 'teacher' AND is_banned = 0")->fetchColumn();
+        $activeTeachers = (int) $pdo->query("SELECT COUNT(*) FROM users WHERE role = 'mentor' AND is_banned = 0")->fetchColumn();
         $bannedUsers = (int) $pdo->query('SELECT COUNT(*) FROM users WHERE is_banned = 1')->fetchColumn();
         $totalAttempts = (int) $pdo->query("SELECT COUNT(*) FROM quiz_attempts WHERE status = 'submitted'")->fetchColumn();
         $todaySql = Database::driver() === 'mysql'
@@ -65,6 +82,14 @@ final class AdminController
             }
         }
 
+        $noticesCount = 0;
+        try {
+            $notices = $this->notes->readSafeJson('bseb_2027_notices.json');
+            $noticesCount = is_array($notices) ? count($notices) : 0;
+        } catch (\Throwable) {
+            $noticesCount = 0;
+        }
+
         $teams = $pdo->query(
             'SELECT t.id, t.code, t.name, t.class_id, t.subject_id, t.tier, t.max_members, t.created_at,
                     (SELECT COUNT(*) FROM team_members tm WHERE tm.team_id = t.id) AS member_count
@@ -81,11 +106,12 @@ final class AdminController
              FROM content_reports WHERE status = 'pending' ORDER BY created_at DESC LIMIT 6"
         )->fetchAll();
 
-        Http::json([
+        $payload = [
             'ok' => true,
             'role' => $actor['role'],
             'capabilities' => RoleMiddleware::capabilitiesFor((string) $actor['role']),
             'permissions' => RoleMiddleware::permissionsFor((string) $actor['role']),
+            'can' => RoleMiddleware::canMapFor((string) $actor['role']),
             'metrics' => [
                 'users' => $totalUsers,
                 'activeTeachers' => $activeTeachers,
@@ -98,17 +124,72 @@ final class AdminController
                 'avgAccuracyPct' => round($avgAccuracy, 1),
                 'indexedSubjects' => count($subjects),
                 'indexedChapters' => $chapterCount,
+                'notices' => $noticesCount,
                 'dbDriver' => Database::driver(),
             ],
-            'teams' => $teams,
-            'recentActivity' => $recentActivity,
-            'pendingReports' => $pendingReports,
-        ]);
+            'teams' => RoleMiddleware::can($actor, 'teams.list') ? $teams : [],
+            'recentActivity' => RoleMiddleware::can($actor, 'audit.logs') ? $recentActivity : [],
+            'pendingReports' => RoleMiddleware::can($actor, 'reports.list') ? $pendingReports : [],
+        ];
+        $this->writeOverviewCache($role, $payload);
+        Http::cachedJson($payload, self::OVERVIEW_CACHE_TTL_SECONDS);
+    }
+
+    /**
+     * Reads the short-TTL dashboard overview cache for a role.
+     * Returns the cached payload array, or null when missing / stale / unwritable.
+     */
+    private function readOverviewCache(string $role): ?array
+    {
+        $path = $this->overviewCachePath($role);
+        if ($path === '' || !is_file($path)) {
+            return null;
+        }
+        $raw = @file_get_contents($path);
+        if ($raw === false) {
+            return null;
+        }
+        $decoded = json_decode($raw, true);
+        if (!is_array($decoded) || !isset($decoded['fetchedAt']) || !is_numeric($decoded['fetchedAt'])) {
+            return null;
+        }
+        $ageMs = (int) time() * 1000 - (int) $decoded['fetchedAt'];
+        if ($ageMs > self::OVERVIEW_CACHE_TTL_SECONDS * 1000) {
+            return null;
+        }
+        $data = $decoded['data'] ?? null;
+        return is_array($data) ? $data : null;
+    }
+
+    private function writeOverviewCache(string $role, array $payload): void
+    {
+        $path = $this->overviewCachePath($role);
+        if ($path === '') {
+            return;
+        }
+        $dir = dirname($path);
+        if (!is_dir($dir) && !@mkdir($dir, 0777, true)) {
+            return;
+        }
+        $record = ['data' => $payload, 'fetchedAt' => (int) time() * 1000];
+        $json = json_encode($record, JSON_UNESCAPED_UNICODE);
+        if ($json !== false) {
+            @file_put_contents($path, $json);
+        }
+    }
+
+    private function overviewCachePath(string $role): string
+    {
+        $dir = Env::baseDir() . '/data/cache';
+        if (!is_dir($dir) && !@mkdir($dir, 0777, true) && !is_dir($dir)) {
+            return '';
+        }
+        return $dir . '/admin_overview_' . $role . '.json';
     }
 
     public function users(): never
     {
-        RoleMiddleware::requireCapability('manage_users');
+        RoleMiddleware::requireCan('users.list');
         $q = trim((string) ($_GET['q'] ?? ''));
         $role = strtolower(trim((string) ($_GET['role'] ?? '')));
         $banned = trim((string) ($_GET['banned'] ?? ''));
@@ -149,11 +230,11 @@ final class AdminController
 
     public function updateUserRole(): never
     {
-        $actor = RoleMiddleware::requireSuperAdmin();
+        $actor = RoleMiddleware::requireCan('users.role_change');
         $body = Http::jsonBody();
 
-        $userId = (int) ($body['userId'] ?? 0);
-        $newRole = RoleMiddleware::normalizeRole((string) ($body['role'] ?? ''));
+        $userId = Http::bodyInt($body, 'userId');
+        $newRole = RoleMiddleware::normalizeRole(Http::bodyString($body, 'role'));
         $allRoles = RoleMiddleware::loadRoles();
 
         if ($userId <= 0 || !isset($allRoles[$newRole])) {
@@ -181,18 +262,18 @@ final class AdminController
 
         $upd = $pdo->prepare('UPDATE users SET role = :role WHERE id = :id');
         $upd->execute([':role' => $newRole, ':id' => $userId]);
-        AuditLogger::record($actor, 'user.role_change', 'user', (string) $userId, ['email' => $target['email'], 'from' => $oldRole, 'to' => $newRole]);
+        AuditLogger::record($actor, 'user.role_change', 'user', (string) $userId, ['from' => $oldRole, 'to' => $newRole], $oldRole, $newRole);
 
         Http::json(['ok' => true, 'userId' => $userId, 'role' => $newRole]);
     }
 
     public function toggleUserBan(): never
     {
-        $actor = RoleMiddleware::requireSuperAdmin();
+        $actor = RoleMiddleware::requireCan('users.ban');
         $body = Http::jsonBody();
-        $userId = (int) ($body['userId'] ?? 0);
+        $userId = Http::bodyInt($body, 'userId');
         $banned = !empty($body['banned']);
-        $reason = substr(trim((string) ($body['reason'] ?? '')), 0, 255);
+        $reason = substr(trim(Http::bodyString($body, 'reason')), 0, 255);
 
         if ($userId <= 0 || $userId === (int) $actor['id']) {
             Http::error('Valid target userId required (cannot suspend yourself).', 422);
@@ -210,7 +291,7 @@ final class AdminController
             $stmt->execute([':id' => $userId]);
         }
 
-        AuditLogger::record($actor, $banned ? 'user.ban' : 'user.unban', 'user', (string) $userId, ['reason' => $reason]);
+        AuditLogger::record($actor, $banned ? 'user.ban' : 'user.unban', 'user', (string) $userId, ['reason' => $reason], $banned ? 'unbanned' : 'banned', $banned ? 'banned' : 'unbanned');
         Http::json(['ok' => true, 'userId' => $userId, 'banned' => $banned]);
     }
 
@@ -219,9 +300,9 @@ final class AdminController
      */
     public function resetUserProgress(): never
     {
-        $actor = RoleMiddleware::requireCapability('manage_users');
+        $actor = RoleMiddleware::requireCan('users.reset_progress');
         $body = Http::jsonBody();
-        $userId = (int) ($body['userId'] ?? 0);
+        $userId = Http::bodyInt($body, 'userId');
         if ($userId <= 0) {
             Http::error('Valid userId required.', 422);
         }
@@ -237,10 +318,10 @@ final class AdminController
      */
     public function resetUserPassword(): never
     {
-        $actor = RoleMiddleware::requireCapability('manage_users');
+        $actor = RoleMiddleware::requireCan('users.reset_password');
         $body = Http::jsonBody();
-        $userId = (int) ($body['userId'] ?? 0);
-        $newPassword = (string) ($body['newPassword'] ?? '');
+        $userId = Http::bodyInt($body, 'userId');
+        $newPassword = Http::bodyString($body, 'newPassword');
         if ($userId <= 0 || strlen($newPassword) < 8 || strlen($newPassword) > 128) {
             Http::error('Provide userId and a new password (8-128 chars).', 422);
         }
@@ -256,15 +337,15 @@ final class AdminController
      */
     public function createUser(): never
     {
-        $actor = RoleMiddleware::requireCapability('manage_users');
+        $actor = RoleMiddleware::requireCan('users.create');
         $body = Http::jsonBody();
 
-        $name = trim((string) ($body['name'] ?? ''));
-        $email = strtolower(trim((string) ($body['email'] ?? '')));
-        $password = (string) ($body['password'] ?? '');
-        $role = RoleMiddleware::normalizeRole((string) ($body['role'] ?? 'student'));
-        $studentClass = strtolower(trim((string) ($body['studentClass'] ?? $body['class'] ?? 'class12')));
-        $board = strtolower(trim((string) ($body['board'] ?? 'bseb')));
+        $name = trim(Http::bodyString($body, 'name'));
+        $email = strtolower(trim(Http::bodyString($body, 'email')));
+        $password = Http::bodyString($body, 'password');
+        $role = RoleMiddleware::normalizeRole(Http::bodyString($body, 'role', 'student'));
+        $studentClass = strtolower(trim(Http::bodyString($body, 'studentClass', Http::bodyString($body, 'class', 'class12'))));
+        $board = strtolower(trim(Http::bodyString($body, 'board', 'bseb')));
         $medium = strtolower(trim((string) ($body['medium'] ?? 'hi'))) === 'en' ? 'en' : 'hi';
 
         if (mb_strlen($name) < 2 || mb_strlen($name) > 120) {
@@ -281,7 +362,7 @@ final class AdminController
         if (!isset($allRoles[$role])) {
             Http::error('Unknown role selected.', 422);
         }
-        if ($role !== 'student' && $actor['role'] !== 'super_admin') {
+        if ($role !== 'student' && !RoleMiddleware::can($actor, 'users.create_staff')) {
             Http::error('Only Super Admin can create staff accounts.', 403);
         }
         if (!Catalog::isValid($studentClass)) {
@@ -332,9 +413,16 @@ final class AdminController
 
     public function listChapters(): never
     {
-        RoleMiddleware::requireAnyCapability(['edit_chapters', 'publish_chapters', 'manage_mcqs']);
+        RoleMiddleware::requireCan('chapters.list');
         $class = trim((string) ($_GET['class'] ?? ''));
         $subject = trim((string) ($_GET['subject'] ?? ''));
+        $statusFilter = null;
+        if (isset($_GET['status']) && trim((string) $_GET['status']) !== '') {
+            $statusFilter = ContentStatus::normalizeStatus($_GET['status']);
+            if ($statusFilter === null) {
+                Http::error('Invalid status filter. Allowed: ' . implode(', ', ContentStatus::STATUSES) . '.', 422);
+            }
+        }
 
         $rows = [];
         if ($subject !== '') {
@@ -347,6 +435,10 @@ final class AdminController
                     }
                     $rel = (string) ($ch['f'] ?? '');
                     $loaded = $this->notes->readSafeJson($rel);
+                    $publishStatus = ContentStatus::currentStatus(is_array($loaded) ? $loaded : []);
+                    if ($statusFilter !== null && $publishStatus !== $statusFilter) {
+                        continue;
+                    }
                     $rows[] = [
                         'subjectId' => $resolved,
                         'chapterId' => (int) ($ch['i'] ?? 0),
@@ -355,7 +447,8 @@ final class AdminController
                         'file' => $rel,
                         'presentOnDisk' => $loaded !== null,
                         'mcqCount' => is_array($loaded['mcqs'] ?? null) ? count($loaded['mcqs']) : 0,
-                        'publishStatus' => (string) ($loaded['publishStatus'] ?? 'published'),
+                        'publishStatus' => $publishStatus,
+                        'publishAt' => is_array($loaded) && isset($loaded['publishAt']) && is_string($loaded['publishAt']) ? $loaded['publishAt'] : null,
                     ];
                 }
             }
@@ -371,14 +464,500 @@ final class AdminController
         Http::json(['ok' => true, 'count' => count($rows), 'items' => $rows]);
     }
 
+    /**
+     * GET /api/admin/content/checks?subject=&class=&severity=&page=&limit=
+     *
+     * Runs automated content-quality checks over every chapter JSON in
+     * `notes_data` and returns a structured report.
+     *
+     * Checks: JSON validity/schema, required fields (titleEnglish, titleHindi,
+     * fullNotesHtml or overview), broken/missing media URLs (src/href scanned
+     * against /uploads/ and known media), duplicate chapter IDs, duplicate MCQ
+     * IDs within a chapter, empty/missing EN↔HI translations, and unsupported
+     * markup (<script>, on* handlers, javascript:/data: URLs).
+     *
+     * Gated by `content.checks` (held by edit_chapters / publish_chapters /
+     * manage_mcqs holders). Read-only; records an audit entry.
+     */
+    public function contentChecks(): never
+    {
+        $actor = RoleMiddleware::requireCan('content.checks');
+
+        $subjectFilter = strtolower(trim((string) ($_GET['subject'] ?? '')));
+        $classFilter = strtolower(trim((string) ($_GET['class'] ?? '')));
+        $severityFilter = strtolower(trim((string) ($_GET['severity'] ?? '')));
+        if ($severityFilter !== '' && !in_array($severityFilter, ['error', 'warning', 'all'], true)) {
+            Http::error('Invalid severity filter. Use error, warning, or all.', 422);
+        }
+        [$page, $limit] = $this->checksPageLimit();
+
+        $uploadDir = realpath(dirname(__DIR__, 2) . '/public/uploads');
+        $mediaFiles = [];
+        if ($uploadDir !== false && is_dir($uploadDir)) {
+            foreach (scandir($uploadDir) ?: [] as $name) {
+                if ($name === '.' || $name === '..' || str_starts_with($name, '.')) {
+                    continue;
+                }
+                $full = $uploadDir . DIRECTORY_SEPARATOR . $name;
+                if (is_file($full)) {
+                    $mediaFiles[] = $name;
+                }
+            }
+        }
+
+        $subjects = $this->notes->subjectsIndex();
+
+        // First pass: collect chapter metadata only (never hold chapter JSON in
+        // memory — there are 1000+ chapter files, so each file is loaded and
+        // released one at a time in the check pass below).
+        $entries = [];
+        foreach ($subjects as $subjectEntry) {
+            if (!is_array($subjectEntry) || !isset($subjectEntry['c']) || !is_array($subjectEntry['c'])) {
+                continue;
+            }
+            $subjectId = (string) ($subjectEntry['i'] ?? '');
+            if ($subjectId === '') {
+                continue;
+            }
+            $resolvedClass = Catalog::classForSubject($subjectId);
+            if ($classFilter !== '' && $resolvedClass !== $classFilter) {
+                continue;
+            }
+            if ($subjectFilter !== '' && !str_contains(strtolower($subjectId), $subjectFilter)
+                && !str_contains(strtolower((string) ($subjectEntry['e'] ?? '')), $subjectFilter)
+                && !str_contains(strtolower((string) ($subjectEntry['h'] ?? '')), $subjectFilter)) {
+                continue;
+            }
+            foreach ($subjectEntry['c'] as $ch) {
+                if (!is_array($ch)) {
+                    continue;
+                }
+                $rel = ltrim(str_replace('\\', '/', (string) ($ch['f'] ?? '')), '/');
+                if ($rel === '' || !str_ends_with(strtolower($rel), '.json')) {
+                    continue;
+                }
+                $chapterId = (int) ($ch['i'] ?? 0);
+                $entries[] = [
+                    'file' => $rel,
+                    'class' => $resolvedClass,
+                    'subject' => $subjectId,
+                    'subjectEn' => (string) ($subjectEntry['e'] ?? ''),
+                    'subjectHi' => (string) ($subjectEntry['h'] ?? ''),
+                    'chapterId' => $chapterId,
+                    'titleEn' => (string) ($ch['e'] ?? ''),
+                    'titleHi' => (string) ($ch['h'] ?? ''),
+                ];
+            }
+        }
+        unset($subjects);
+
+        // Duplicate chapter ID detection across all index entries.
+        $idCounts = [];
+        foreach ($entries as $e) {
+            $cid = $e['chapterId'];
+            if ($cid > 0) {
+                $idCounts[$cid] = ($idCounts[$cid] ?? 0) + 1;
+            }
+        }
+
+        // Full scans (no subject/class filter) serve 1000+ chapter files, so the
+        // unfiltered report is cached with a file-mtime signature (Phase 4.4
+        // "cache repeated dataset scans"); filtered scans hit only the subset.
+        $useFullScanCache = $subjectFilter === '' && $classFilter === '';
+        $cached = $useFullScanCache ? $this->checksReadCache($entries) : null;
+
+        if ($cached !== null) {
+            $summary = $cached['summary'];
+            $items = $cached['items'];
+        } else {
+            $items = [];
+            $totalErrors = 0;
+            $totalWarnings = 0;
+            $passed = 0;
+            $failed = 0;
+            $checked = 0;
+
+            foreach ($entries as $e) {
+                $checked++;
+                // Load this chapter JSON alone; release it before the next file.
+                $chapter = $this->notes->readSafeJson($e['file']);
+                $jsonValid = is_array($chapter);
+                $issues = $this->checksCheckChapter($e, $jsonValid, $chapter, $idCounts, $mediaFiles, $uploadDir);
+                unset($chapter);
+
+                $chapterErrors = 0;
+                foreach ($issues as $issue) {
+                    if ($issue['severity'] === 'error') {
+                        $chapterErrors++;
+                        $totalErrors++;
+                    } else {
+                        $totalWarnings++;
+                    }
+                }
+                if ($chapterErrors > 0) {
+                    $failed++;
+                } else {
+                    $passed++;
+                }
+
+                $items[] = [
+                    'file' => $e['file'],
+                    'class' => $e['class'],
+                    'subject' => $e['subject'],
+                    'subjectEn' => $e['subjectEn'],
+                    'subjectHi' => $e['subjectHi'],
+                    'chapterId' => $e['chapterId'],
+                    'titleEn' => $e['titleEn'],
+                    'titleHi' => $e['titleHi'],
+                    'jsonValid' => $jsonValid,
+                    'checks' => $this->checksSummarize($issues),
+                    'issues' => array_values($issues),
+                ];
+            }
+            unset($entries, $idCounts);
+
+            $summary = [
+                'totalChapters' => count($items),
+                'checked' => $checked,
+                'passed' => $passed,
+                'failed' => $failed,
+                'errors' => $totalErrors,
+                'warnings' => $totalWarnings,
+            ];
+            if ($useFullScanCache) {
+                $this->checksWriteCache($items, $summary);
+            }
+        }
+
+        // Severity filter: keep items that have at least one issue matching the
+        // filter (applied after the scan/cache so the summary stays complete).
+        if ($severityFilter !== '' && $severityFilter !== 'all') {
+            $items = array_values(array_filter($items, static function (array $it) use ($severityFilter): bool {
+                foreach ($it['issues'] ?? [] as $issue) {
+                    if (is_array($issue) && ($issue['severity'] ?? '') === $severityFilter) {
+                        return true;
+                    }
+                }
+                return false;
+            }));
+        }
+
+        usort($items, static fn (array $a, array $b): int => strcmp((string) $a['file'], (string) $b['file']));
+
+        [$paginated, $meta] = $this->paginateItems($items, $page, $limit);
+
+        AuditLogger::record($actor, 'content.checks_run', 'content', 'checks', [
+            'subject' => $subjectFilter,
+            'class' => $classFilter,
+            'severity' => $severityFilter,
+            'totalChapters' => (int) ($summary['totalChapters'] ?? count($items)),
+            'checked' => (int) ($summary['checked'] ?? count($items)),
+            'passed' => (int) ($summary['passed'] ?? 0),
+            'failed' => (int) ($summary['failed'] ?? 0),
+            'errors' => (int) ($summary['errors'] ?? 0),
+            'warnings' => (int) ($summary['warnings'] ?? 0),
+        ]);
+
+        Http::json([
+            'ok' => true,
+            'summary' => $summary,
+            'items' => $paginated,
+            'meta' => $meta,
+            'filters' => [
+                'subject' => $subjectFilter,
+                'class' => $classFilter,
+                'severity' => $severityFilter,
+            ],
+        ]);
+    }
+
+    /**
+     * Run every content check against one chapter entry. The chapter JSON is
+     * passed in already loaded (null when invalid/missing) so callers can
+     * process files one at a time.
+     *
+     * @return array<int, array{code: string, severity: string, field: string, message: string}>
+     */
+    private function checksCheckChapter(array $e, bool $jsonValid, ?array $chapter, array $idCounts, array $mediaFiles, ?string $uploadDir): array
+    {
+        $issues = [];
+
+        // 1. JSON validity.
+        if (!$jsonValid || $chapter === null) {
+            $issues[] = ['code' => 'json_invalid', 'severity' => 'error', 'field' => 'file', 'message' => 'Chapter JSON is invalid or could not be parsed.'];
+            return $issues;
+        }
+
+        // 2. Required fields: titleEnglish, titleHindi, fullNotesHtml or overview.
+        $titleEn = (string) ($chapter['titleEnglish'] ?? '');
+        $titleHi = (string) ($chapter['titleHindi'] ?? '');
+        $fullNotesHtml = (string) ($chapter['fullNotesHtml'] ?? '');
+        $fullNotesHtmlEn = (string) ($chapter['fullNotesHtmlEn'] ?? '');
+        $overview = (string) ($chapter['overview'] ?? '');
+
+        if ($titleEn === '') {
+            $issues[] = ['code' => 'missing_required_field', 'severity' => 'warning', 'field' => 'titleEnglish', 'message' => 'Required field "titleEnglish" is missing or empty.'];
+        }
+        if ($titleHi === '') {
+            $issues[] = ['code' => 'missing_required_field', 'severity' => 'warning', 'field' => 'titleHindi', 'message' => 'Required field "titleHindi" is missing or empty.'];
+        }
+        if ($fullNotesHtml === '' && $overview === '' && $fullNotesHtmlEn === '') {
+            $issues[] = ['code' => 'missing_required_field', 'severity' => 'warning', 'field' => 'fullNotesHtml/overview', 'message' => 'At least one of fullNotesHtml, fullNotesHtmlEn, or overview is required.'];
+        }
+
+        // 3. Broken / missing media URLs from src/href attributes.
+        $htmlFields = [
+            'fullNotesHtml' => $fullNotesHtml,
+            'fullNotesHtmlEn' => $fullNotesHtmlEn,
+            'overview' => $overview,
+        ];
+        foreach ($htmlFields as $fieldName => $html) {
+            if ($html === '') {
+                continue;
+            }
+            $this->checksScanHtml($html, $fieldName, $mediaFiles, $uploadDir, $issues);
+        }
+
+        // 4. Duplicate chapter ID across all chapters.
+        $cid = $e['chapterId'];
+        if ($cid > 0 && isset($idCounts[$cid]) && $idCounts[$cid] > 1) {
+            $issues[] = ['code' => 'duplicate_chapter_id', 'severity' => 'error', 'field' => 'id', 'message' => "Chapter id {$cid} is used by " . $idCounts[$cid] . " chapter(s)."];
+        }
+
+        // 5. Duplicate MCQ IDs within this chapter.
+        $mcqIdCounts = [];
+        $mcqs = is_array($chapter['mcqs'] ?? null) ? $chapter['mcqs'] : [];
+        foreach ($mcqs as $mcq) {
+            if (!is_array($mcq)) {
+                continue;
+            }
+            $mid = (string) ($mcq['id'] ?? '');
+            if ($mid === '') {
+                continue;
+            }
+            $mcqIdCounts[$mid] = ($mcqIdCounts[$mid] ?? 0) + 1;
+        }
+        foreach ($mcqs as $mcq) {
+            if (!is_array($mcq)) {
+                continue;
+            }
+            $mid = (string) ($mcq['id'] ?? '');
+            if ($mid !== '' && isset($mcqIdCounts[$mid]) && $mcqIdCounts[$mid] > 1) {
+                $issues[] = ['code' => 'duplicate_mcq_id', 'severity' => 'warning', 'field' => 'mcqs[].id', 'message' => "MCQ id {$mid} appears more than once in this chapter."];
+                break; // one issue per chapter is enough
+            }
+        }
+
+        // 6. Empty / missing EN<->HI translations.
+        if ($titleEn !== '' && $titleHi === '') {
+            $issues[] = ['code' => 'empty_translation_hi', 'severity' => 'warning', 'field' => 'titleHindi', 'message' => 'Hindi translation is missing while English title is present.'];
+        }
+        if ($titleHi !== '' && $titleEn === '') {
+            $issues[] = ['code' => 'empty_translation_en', 'severity' => 'warning', 'field' => 'titleEnglish', 'message' => 'English translation is missing while Hindi title is present.'];
+        }
+        if ($fullNotesHtml !== '' && $fullNotesHtmlEn === '' && $overview === '') {
+            $issues[] = ['code' => 'empty_translation_en', 'severity' => 'warning', 'field' => 'fullNotesHtmlEn', 'message' => 'English notes HTML is missing while Hindi notes are present.'];
+        }
+        if ($fullNotesHtmlEn !== '' && $fullNotesHtml === '' && $overview === '') {
+            $issues[] = ['code' => 'empty_translation_hi', 'severity' => 'warning', 'field' => 'fullNotesHtml', 'message' => 'Hindi notes HTML is missing while English notes are present.'];
+        }
+
+        return $issues;
+    }
+
+    /**
+     * Scan one HTML field for src/href URLs and unsafe markup, appending issues.
+     */
+    private function checksScanHtml(string $html, string $fieldName, array $mediaFiles, ?string $uploadDir, array &$issues): void
+    {
+        // Unsupported markup: <script> and inline on* event handlers.
+        if (preg_match('/<\s*script\b/i', $html) === 1 || preg_match('/<\s*\/\s*script\s*>/i', $html) === 1) {
+            $issues[] = ['code' => 'unsupported_markup', 'severity' => 'error', 'field' => $fieldName, 'message' => 'HTML contains a <script> element, which is stripped by the sanitizer.'];
+        }
+        if (preg_match('/\bon[A-Za-z]+\s*=/i', $html) === 1) {
+            $issues[] = ['code' => 'unsupported_markup', 'severity' => 'error', 'field' => $fieldName, 'message' => 'HTML contains inline event handlers (on*), which are stripped by the sanitizer.'];
+        }
+        if (preg_match('/\b(vbscript|javascript|data):/i', $html) === 1) {
+            $issues[] = ['code' => 'unsupported_markup', 'severity' => 'error', 'field' => $fieldName, 'message' => 'HTML contains javascript:, data: or vbscript: URLs, which are unsafe and stripped.'];
+        }
+
+        // Broken / missing media URLs: scan src and href attributes.
+        $attrCount = preg_match_all('/(?:src|href)\s*=\s*(?:"([^"]*)"|\'([^\']*)\'|([^\s>]+))/i', $html, $matches, PREG_SET_ORDER);
+        if (is_int($attrCount) && $attrCount > 0) {
+            foreach ($matches as $m) {
+                $url = $m[1] !== null ? $m[1] : ($m[2] !== null ? $m[2] : ($m[3] ?? ''));
+                $url = trim($url);
+                if ($url === '' || $url === '#') {
+                    continue;
+                }
+                $lower = strtolower($url);
+                if (str_starts_with($lower, 'javascript:') || str_starts_with($lower, 'data:')
+                    || str_starts_with($lower, 'vbscript:') || str_starts_with($url, '//')) {
+                    // Already flagged as unsupported markup above when present; avoid double noise here.
+                    continue;
+                }
+                if (str_starts_with($lower, '/uploads/')) {
+                    $basename = basename($url);
+                    $known = in_array($basename, $mediaFiles, true);
+                    $exists = $uploadDir !== false && is_file($uploadDir . DIRECTORY_SEPARATOR . $basename);
+                    if (!$known && !$exists) {
+                        $issues[] = ['code' => 'broken_media_url', 'severity' => 'warning', 'field' => $fieldName, 'message' => "Media URL {$url} references a file that is not present in public/uploads."];
+                    }
+                }
+            }
+        }
+    }
+
+    /**
+     * Collapse per-check issues into a checks summary map.
+     */
+    private function checksSummarize(array $issues): array
+    {
+        $summary = [
+            'jsonValid' => true,
+            'requiredFields' => true,
+            'linksMedia' => true,
+            'duplicateIds' => true,
+            'translations' => true,
+            'markup' => true,
+        ];
+        foreach ($issues as $issue) {
+            switch ($issue['code']) {
+                case 'json_invalid':
+                    $summary['jsonValid'] = false;
+                    break;
+                case 'missing_required_field':
+                    $summary['requiredFields'] = false;
+                    break;
+                case 'broken_media_url':
+                    $summary['linksMedia'] = false;
+                    break;
+                case 'duplicate_chapter_id':
+                    $summary['duplicateIds'] = false;
+                    break;
+                case 'duplicate_mcq_id':
+                    $summary['duplicateIds'] = false;
+                    break;
+                case 'empty_translation_en':
+                case 'empty_translation_hi':
+                    $summary['translations'] = false;
+                    break;
+                case 'unsupported_markup':
+                    $summary['markup'] = false;
+                    break;
+            }
+        }
+        return $summary;
+    }
+
+    private function checksPageLimit(): array
+    {
+        $page = (int) ($_GET['page'] ?? 1);
+        $limit = (int) ($_GET['limit'] ?? 50);
+        if ($page < 1) {
+            $page = 1;
+        }
+        if ($limit < 1) {
+            $limit = 50;
+        }
+        if ($limit > 200) {
+            $limit = 200;
+        }
+        return [$page, $limit];
+    }
+
+    /**
+     * @param array<int, array> $items
+     * @return array{0: array<int, array>, 1: array{page: int, limit: int, total: int, totalPages: int}}
+     */
+    private function paginateItems(array $items, int $page, int $limit): array
+    {
+        $total = count($items);
+        $totalPages = (int) ceil($total / max(1, $limit));
+        if ($totalPages === 0) {
+            $totalPages = 1;
+        }
+        if ($page > $totalPages) {
+            $page = $totalPages;
+        }
+        $offset = ($page - 1) * $limit;
+        return [
+            array_values(array_slice($items, $offset, $limit, true)),
+            ['page' => $page, 'limit' => $limit, 'total' => $total, 'totalPages' => $totalPages],
+        ];
+    }
+
+    /**
+     * @param array<int, array<string, mixed>> $entries
+     * @return array{summary: array<string, int>, items: array<int, array<string, mixed>>}|null
+     */
+    private function checksReadCache(array $entries): ?array
+    {
+        $cacheFile = dirname(__DIR__, 2) . '/data/cache/content_checks.json';
+        if (!is_file($cacheFile)) {
+            return null;
+        }
+        $raw = @file_get_contents($cacheFile);
+        if (!is_string($raw) || $raw === '') {
+            return null;
+        }
+        $decoded = json_decode($raw, true);
+        if (!is_array($decoded) || !is_array($decoded['summary'] ?? null) || !is_array($decoded['items'] ?? null)) {
+            return null;
+        }
+        $sig = $this->checksSignature($entries);
+        if (!hash_equals((string) ($decoded['signature'] ?? ''), $sig)) {
+            return null;
+        }
+        return ['summary' => $decoded['summary'], 'items' => $decoded['items']];
+    }
+
+    /**
+     * @param array<int, array<string, mixed>> $items
+     * @param array<string, int> $summary
+     */
+    private function checksWriteCache(array $items, array $summary): void
+    {
+        $cacheFile = dirname(__DIR__, 2) . '/data/cache/content_checks.json';
+        $dir = dirname($cacheFile);
+        if (!is_dir($dir) && !@mkdir($dir, 0755, true) && !is_dir($dir)) {
+            return;
+        }
+        $entries = array_map(static fn (array $it): array => ['file' => (string) ($it['file'] ?? '')], $items);
+        $payload = json_encode([
+            'signature' => $this->checksSignature($entries),
+            'generated_at' => gmdate('c'),
+            'summary' => $summary,
+            'items' => $items,
+        ], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_INVALID_UTF8_SUBSTITUTE);
+        if (is_string($payload)) {
+            @file_put_contents($cacheFile, $payload);
+        }
+    }
+
+    /**
+     * @param array<int, array<string, mixed>> $entries
+     */
+    private function checksSignature(array $entries): string
+    {
+        $parts = [(string) count($entries)];
+        foreach ($entries as $e) {
+            $rel = (string) ($e['file'] ?? '');
+            $full = $this->notes->resolveSafeFilePath($rel);
+            $mtime = $full !== null ? @filemtime($full) : false;
+            $parts[] = $rel . ':' . ($mtime !== false ? (string) $mtime : '0');
+        }
+        return hash('sha256', implode('|', $parts));
+    }
+
     public function updateChapter(): never
     {
-        $actor = RoleMiddleware::requireAnyCapability(['edit_chapters', 'manage_mcqs']);
-        $body = Http::jsonBody();
+        $body = Http::jsonBody(4 * 1024 * 1024);
+        $actor = RoleMiddleware::requireCan(!empty($body['mcqId']) ? 'chapters.tag_mcq' : 'chapters.update');
         $relPath = $this->notes->chapterRelativePath(
-            trim((string) ($body['class'] ?? 'class12')),
-            trim((string) ($body['subject'] ?? 'physics')),
-            (int) ($body['chapterId'] ?? 0)
+            trim(Http::bodyString($body, 'class', 'class12')),
+            trim(Http::bodyString($body, 'subject', 'physics')),
+            Http::bodyInt($body, 'chapterId')
         );
         if ($relPath === null) {
             Http::error('Unknown chapter mapping.', 404);
@@ -389,9 +968,12 @@ final class AdminController
             if ($chapter === null || !is_array($chapter['mcqs'] ?? null)) {
                 Http::error('Chapter JSON not present on disk.', 404);
             }
-            $mcqId = trim($body['mcqId']);
-            $topicId = substr(trim((string) ($body['topicId'] ?? '')), 0, 120);
-            $tier = strtolower(trim((string) ($body['tier'] ?? '')));
+            $mcqId = substr(trim($body['mcqId']), 0, 120);
+            if ($mcqId === '') {
+                Http::error('Invalid mcqId.', 422);
+            }
+            $topicId = substr(trim(Http::bodyString($body, 'topicId')), 0, 120);
+            $tier = strtolower(trim(Http::bodyString($body, 'tier')));
             $layerMap = ['foundation' => 1, 'board' => 2, 'neet' => 3, 'jee' => 4];
             $levelMap = ['foundation' => 'L1', 'board' => 'L2', 'neet' => 'L3', 'jee' => 'L4'];
 
@@ -421,17 +1003,66 @@ final class AdminController
 
         if (is_array($body['chapter'] ?? null)) {
             $payload = $body['chapter'];
-            $payload['id'] = (int) ($body['chapterId'] ?? 1);
+            if (strlen((string) json_encode($payload)) > 4 * 1024 * 1024) {
+                Http::error('Chapter payload exceeds the allowed size limit.', 413);
+            }
+            $existingChapter = $this->notes->readSafeJson($relPath) ?? [];
+            $fromStatus = ContentStatus::currentStatus($existingChapter);
+            $toStatus = $fromStatus;
+            $requestedStatus = $payload['publishStatus'] ?? $payload['status'] ?? $body['status'] ?? null;
+            if ($requestedStatus !== null) {
+                $toStatus = ContentStatus::normalizeStatus($requestedStatus);
+                if ($toStatus === null) {
+                    Http::error('Invalid status. Allowed: ' . implode(', ', ContentStatus::STATUSES) . '.', 422);
+                }
+                if ($toStatus !== $fromStatus) {
+                    if (!ContentStatus::isValidTransition($fromStatus, $toStatus)) {
+                        Http::error("Invalid status transition: {$fromStatus} -> {$toStatus}.", 422);
+                    }
+                    $requiredAction = ContentStatus::requiredAction($fromStatus, $toStatus);
+                    if ($requiredAction !== null && !RoleMiddleware::can($actor, $requiredAction)) {
+                        Http::error("Transition {$fromStatus} -> {$toStatus} requires the {$requiredAction} capability.", 403);
+                    }
+                }
+                $rawPublishAtInput = $payload['publishAt'] ?? $body['publishAt'] ?? null;
+                if ($toStatus === 'scheduled') {
+                    $rawPublishAt = is_string($rawPublishAtInput) && trim($rawPublishAtInput) !== ''
+                        ? $rawPublishAtInput
+                        : (isset($existingChapter['publishAt']) && is_string($existingChapter['publishAt']) ? $existingChapter['publishAt'] : null);
+                    $normalizedPublishAt = $rawPublishAt !== null ? ContentStatus::parsePublishAt($rawPublishAt) : null;
+                    if ($normalizedPublishAt === null) {
+                        Http::error('Scheduled status requires a valid publishAt.', 422);
+                    }
+                    if (($toStatus !== $fromStatus || $rawPublishAtInput !== null) && !ContentStatus::isFuturePublishAt($normalizedPublishAt)) {
+                        Http::error('Scheduled status requires publishAt in the future.', 422);
+                    }
+                    $payload['publishAt'] = $normalizedPublishAt;
+                } elseif ($fromStatus === 'scheduled') {
+                    unset($payload['publishAt']);
+                }
+                $payload['publishStatus'] = $toStatus;
+                unset($payload['status']);
+            } elseif (isset($existingChapter['publishStatus'])) {
+                $payload['publishStatus'] = $existingChapter['publishStatus'];
+                if (isset($existingChapter['publishAt']) && !isset($payload['publishAt'])) {
+                    $payload['publishAt'] = $existingChapter['publishAt'];
+                }
+            }
+            $payload['id'] = Http::bodyInt($body, 'chapterId', 1);
             $this->notes->writeSafeJson($relPath, $payload);
-            AuditLogger::record($actor, 'content.chapter_write', 'chapter', $relPath, []);
-            Http::json(['ok' => true, 'file' => $relPath]);
+            AuditLogger::record($actor, 'content.chapter_write', 'chapter', $relPath, [
+                'status' => $payload['publishStatus'] ?? $fromStatus,
+                'fromStatus' => $fromStatus,
+                'toStatus' => $toStatus,
+            ]);
+            Http::json(['ok' => true, 'file' => $relPath, 'status' => $payload['publishStatus'] ?? $fromStatus, 'publishAt' => $payload['publishAt'] ?? null]);
         }
         Http::error('Provide mcqId or chapter JSON.', 422);
     }
 
     public function updateFeed(): never
     {
-        $actor = RoleMiddleware::requireAnyCapability(['edit_chapters', 'publish_chapters', 'manage_options']);
+        $actor = RoleMiddleware::requireCan('feeds.update');
         $body = Http::jsonBody();
         $type = strtolower(trim((string) ($body['type'] ?? 'notices')));
         if (!isset(self::ALLOWED_FEED_FILES[$type])) {
@@ -447,7 +1078,22 @@ final class AdminController
                 Http::error('Notice title is required.', 422);
             }
             $urlRaw = trim((string) ($item['url'] ?? ''));
-            $safeUrl = in_array(strtolower((string) parse_url($urlRaw, PHP_URL_SCHEME)), ['http', 'https'], true) ? substr($urlRaw, 0, 500) : '';
+            $safeUrl = UrlValidator::http($urlRaw);
+            $noticeStatus = ContentStatus::normalizeStatus($item['status'] ?? $body['status'] ?? 'published');
+            if ($noticeStatus === null) {
+                Http::error('Invalid status. Allowed: ' . implode(', ', ContentStatus::STATUSES) . '.', 422);
+            }
+            $noticePublishAt = null;
+            $rawNoticePublishAt = $item['publishAt'] ?? $body['publishAt'] ?? null;
+            if (is_string($rawNoticePublishAt) && trim($rawNoticePublishAt) !== '') {
+                $noticePublishAt = ContentStatus::parsePublishAt($rawNoticePublishAt);
+                if ($noticePublishAt === null) {
+                    Http::error('Invalid publishAt.', 422);
+                }
+            }
+            if ($noticeStatus === 'scheduled' && !ContentStatus::isFuturePublishAt($noticePublishAt)) {
+                Http::error('Scheduled status requires publishAt in the future.', 422);
+            }
             $notice = [
                 'id' => 'notice-' . time(),
                 'issuedDate' => date('Y-m-d'),
@@ -458,7 +1104,11 @@ final class AdminController
                 'summaryEn' => substr(trim((string) ($item['summaryEn'] ?? '')), 0, 800),
                 'url' => $safeUrl,
                 'pdfUrl' => $safeUrl,
+                'status' => $noticeStatus,
             ];
+            if ($noticePublishAt !== null) {
+                $notice['publishAt'] = $noticePublishAt;
+            }
             array_unshift($existing, $notice);
             $this->notes->writeSafeJson($file, $existing);
             AuditLogger::record($actor, 'feed.notice_add', 'feed', $file, ['id' => $notice['id']]);
@@ -466,6 +1116,9 @@ final class AdminController
         }
 
         if (is_array($body['data'] ?? null)) {
+            if (strlen((string) json_encode($body['data'])) > 4 * 1024 * 1024) {
+                Http::error('Feed payload exceeds the allowed size limit.', 413);
+            }
             $this->notes->writeSafeJson($file, $body['data']);
             AuditLogger::record($actor, 'feed.replace', 'feed', $file, []);
             Http::json(['ok' => true, 'file' => $file]);
@@ -478,7 +1131,7 @@ final class AdminController
      */
     public function updateFeedItem(): never
     {
-        $actor = RoleMiddleware::requireAnyCapability(['edit_chapters', 'publish_chapters', 'manage_options']);
+        $actor = RoleMiddleware::requireCan('feeds.item_update');
         $body = Http::jsonBody();
         $type = strtolower(trim((string) ($body['type'] ?? 'notices')));
         if ($type !== 'notices') {
@@ -494,12 +1147,62 @@ final class AdminController
 
         $existing = $this->notes->readSafeJson($file) ?? [];
         $urlRaw = trim((string) ($item['url'] ?? ''));
-        $safeUrl = in_array(strtolower((string) parse_url($urlRaw, PHP_URL_SCHEME)), ['http', 'https'], true) ? substr($urlRaw, 0, 500) : '';
+        $safeUrl = UrlValidator::http($urlRaw);
 
+        $noticeFromStatus = null;
+        $noticeToStatus = null;
+        $noticePublishAt = null;
         $found = false;
         foreach ($existing as &$row) {
             if (!is_array($row) || (string) ($row['id'] ?? '') !== $id) {
                 continue;
+            }
+            $noticeFromStatus = ContentStatus::currentStatus($row);
+            $noticeToStatus = $noticeFromStatus;
+            $requestedNoticeStatus = $item['status'] ?? $item['publishStatus'] ?? null;
+            $rawItemPublishAt = $item['publishAt'] ?? null;
+            if ($requestedNoticeStatus !== null) {
+                $noticeToStatus = ContentStatus::normalizeStatus($requestedNoticeStatus);
+                if ($noticeToStatus === null) {
+                    Http::error('Invalid status. Allowed: ' . implode(', ', ContentStatus::STATUSES) . '.', 422);
+                }
+                if ($noticeToStatus !== $noticeFromStatus) {
+                    if (!ContentStatus::isValidTransition($noticeFromStatus, $noticeToStatus)) {
+                        Http::error("Invalid status transition: {$noticeFromStatus} -> {$noticeToStatus}.", 422);
+                    }
+                    $requiredAction = ContentStatus::requiredAction($noticeFromStatus, $noticeToStatus);
+                    if ($requiredAction !== null && !RoleMiddleware::can($actor, $requiredAction)) {
+                        Http::error("Transition {$noticeFromStatus} -> {$noticeToStatus} requires the {$requiredAction} capability.", 403);
+                    }
+                }
+                if ($noticeToStatus === 'scheduled') {
+                    $rawPublishAt = is_string($rawItemPublishAt) && trim($rawItemPublishAt) !== ''
+                        ? $rawItemPublishAt
+                        : (isset($row['publishAt']) && is_string($row['publishAt']) ? $row['publishAt'] : null);
+                    $normalizedPublishAt = $rawPublishAt !== null ? ContentStatus::parsePublishAt($rawPublishAt) : null;
+                    if ($normalizedPublishAt === null) {
+                        Http::error('Scheduled status requires a valid publishAt.', 422);
+                    }
+                    if (($noticeToStatus !== $noticeFromStatus || $rawItemPublishAt !== null) && !ContentStatus::isFuturePublishAt($normalizedPublishAt)) {
+                        Http::error('Scheduled status requires publishAt in the future.', 422);
+                    }
+                    $row['publishAt'] = $normalizedPublishAt;
+                } elseif ($noticeFromStatus === 'scheduled') {
+                    unset($row['publishAt']);
+                } elseif (is_string($rawItemPublishAt) && trim($rawItemPublishAt) !== '') {
+                    $parsedPublishAt = ContentStatus::parsePublishAt($rawItemPublishAt);
+                    if ($parsedPublishAt === null) {
+                        Http::error('Invalid publishAt.', 422);
+                    }
+                    $row['publishAt'] = $parsedPublishAt;
+                }
+                $row['status'] = $noticeToStatus;
+            } elseif (is_string($rawItemPublishAt) && trim($rawItemPublishAt) !== '') {
+                $parsedPublishAt = ContentStatus::parsePublishAt($rawItemPublishAt);
+                if ($parsedPublishAt === null) {
+                    Http::error('Invalid publishAt.', 422);
+                }
+                $row['publishAt'] = $parsedPublishAt;
             }
             $row['category'] = substr(trim((string) ($item['category'] ?? ($row['category'] ?? 'Official Update'))), 0, 80);
             $row['circularNo'] = substr(trim((string) ($item['circularNo'] ?? '')), 0, 40);
@@ -512,6 +1215,7 @@ final class AdminController
             }
             $row['url'] = $safeUrl;
             $row['pdfUrl'] = $safeUrl;
+            $noticePublishAt = isset($row['publishAt']) && is_string($row['publishAt']) ? $row['publishAt'] : null;
             $found = true;
             break;
         }
@@ -523,8 +1227,11 @@ final class AdminController
         if (!$this->notes->writeSafeJson($file, $existing)) {
             Http::error('Failed to update notice.', 500);
         }
-        AuditLogger::record($actor, 'feed.notice_update', 'feed', $id, []);
-        Http::json(['ok' => true, 'id' => $id]);
+        AuditLogger::record($actor, 'feed.notice_update', 'feed', $id, [
+            'fromStatus' => $noticeFromStatus,
+            'toStatus' => $noticeToStatus,
+        ]);
+        Http::json(['ok' => true, 'id' => $id, 'status' => $noticeToStatus, 'publishAt' => $noticePublishAt]);
     }
 
     /**
@@ -532,30 +1239,37 @@ final class AdminController
      */
     public function deleteFeedItem(): never
     {
-        $actor = RoleMiddleware::requireAnyCapability(['edit_chapters', 'publish_chapters', 'manage_options']);
+        $actor = RoleMiddleware::requireCan('feeds.item_delete');
         $body = Http::jsonBody();
         $type = strtolower(trim((string) ($body['type'] ?? 'notices')));
         if ($type !== 'notices') {
             Http::error('Only notices items can be deleted individually.', 422);
         }
-        $id = trim((string) ($body['id'] ?? ''));
+        $id = substr(trim(Http::bodyString($body, 'id')), 0, 160);
         if ($id === '') {
             Http::error('Notice id is required.', 422);
         }
         $file = self::ALLOWED_FEED_FILES[$type];
         $existing = $this->notes->readSafeJson($file) ?? [];
-        $filtered = array_values(array_filter(
-            $existing,
-            static fn (mixed $row): bool => !is_array($row) || (string) ($row['id'] ?? '') !== $id
-        ));
-        if (count($filtered) === count($existing)) {
-            Http::error('Notice item not found.', 404);
+        $softDeleted = false;
+        foreach ($existing as &$row) {
+            if (is_array($row) && (string) ($row['id'] ?? '') === $id && !in_array((string) ($row['status'] ?? ''), ['trash'], true)) {
+                $row['status'] = 'trash';
+                $row['deletedAt'] = gmdate('Y-m-d\TH:i:s\Z');
+                $row['deletedBy'] = (int) ($actor['id'] ?? 0);
+                $softDeleted = true;
+                break;
+            }
         }
-        if (!$this->notes->writeSafeJson($file, $filtered)) {
+        unset($row);
+        if (!$softDeleted) {
+            Http::error('Notice item not found or already trashed.', 404);
+        }
+        if (!$this->notes->writeSafeJson($file, $existing)) {
             Http::error('Failed to delete notice.', 500);
         }
-        AuditLogger::record($actor, 'feed.notice_delete', 'feed', $id, []);
-        Http::json(['ok' => true, 'id' => $id]);
+        AuditLogger::record($actor, 'feed.notice_delete', 'feed', $id, ['soft_delete' => true]);
+        Http::json(['ok' => true, 'id' => $id, 'status' => 'trash']);
     }
 
     /**
@@ -563,15 +1277,15 @@ final class AdminController
      */
     public function saveTeam(): never
     {
-        $actor = RoleMiddleware::requireCapability('manage_teams');
+        $actor = RoleMiddleware::requireCan('teams.save');
         $body = Http::jsonBody();
 
-        $id = max(0, (int) ($body['id'] ?? 0));
-        $name = trim((string) ($body['name'] ?? ''));
-        $classId = strtolower(substr(trim((string) ($body['classId'] ?? 'class12')), 0, 24));
-        $subjectId = strtolower(substr(trim((string) ($body['subjectId'] ?? 'physics')), 0, 64));
-        $tier = strtolower(trim((string) ($body['tier'] ?? 'board')));
-        $maxMembers = max(2, min(500, (int) ($body['maxMembers'] ?? 50)));
+        $id = max(0, Http::bodyInt($body, 'id'));
+        $name = trim(Http::bodyString($body, 'name'));
+        $classId = strtolower(substr(trim(Http::bodyString($body, 'classId', 'class12')), 0, 24));
+        $subjectId = strtolower(substr(trim(Http::bodyString($body, 'subjectId', 'physics')), 0, 64));
+        $tier = strtolower(trim(Http::bodyString($body, 'tier', 'board')));
+        $maxMembers = max(2, min(500, Http::bodyInt($body, 'maxMembers', 50)));
 
         if (mb_strlen($name) < 2 || mb_strlen($name) > 120) {
             Http::error('Team name must be 2-120 characters.', 422);
@@ -655,9 +1369,9 @@ final class AdminController
      */
     public function deleteTeam(): never
     {
-        $actor = RoleMiddleware::requireCapability('manage_teams');
+        $actor = RoleMiddleware::requireCan('teams.delete');
         $body = Http::jsonBody();
-        $id = max(0, (int) ($body['id'] ?? $body['teamId'] ?? 0));
+        $id = max(0, Http::bodyInt($body, 'id', Http::bodyInt($body, 'teamId')));
         if ($id <= 0) {
             Http::error('Valid team id required.', 422);
         }
@@ -676,30 +1390,109 @@ final class AdminController
         RateLimitMiddleware::check('report_submit', 20);
         $user = AuthMiddleware::requireUser();
         $body = Http::jsonBody();
-        $targetType = in_array($body['targetType'] ?? '', ['mcq', 'chapter', 'team', 'other'], true) ? (string) $body['targetType'] : 'mcq';
-        $message = substr(trim((string) ($body['message'] ?? '')), 0, 1000);
+        $rawTargetType = Http::bodyString($body, 'targetType');
+        $targetType = in_array($rawTargetType, ['mcq', 'chapter', 'team', 'other'], true) ? $rawTargetType : 'mcq';
+        $message = substr(trim(Http::bodyString($body, 'message')), 0, 1000);
         if (mb_strlen($message) < 5) {
             Http::error('Please describe the issue (at least 5 characters).', 422);
         }
+        $subjectId = substr(trim(Http::bodyString($body, 'subjectId')), 0, 64);
+        $chapterId = max(0, Http::bodyInt($body, 'chapterId'));
+        $itemRef = substr(trim(Http::bodyString($body, 'itemRef')), 0, 160);
+        $reason = substr(trim(Http::bodyString($body, 'reason', 'mistake')), 0, 80);
+
+        // Deduplication: same user + same target + same item within 24h → return existing report
         $pdo = Database::pdo();
-        $pdo->prepare(
-            'INSERT INTO content_reports (reporter_id, target_type, subject_id, chapter_id, item_ref, reason, message)
-             VALUES (:rid, :tt, :sid, :chid, :iref, :reason, :msg)'
-        )->execute([
+        $dupSql = 'SELECT id, status FROM content_reports
+                   WHERE reporter_id = :rid AND target_type = :tt AND subject_id = :sid
+                     AND chapter_id = :chid AND item_ref = :iref
+                     AND created_at >= datetime(\'now\', \'-1 day\')
+                   ORDER BY created_at DESC LIMIT 1';
+        $dup = $pdo->prepare($dupSql)->execute([
             ':rid' => (int) $user['id'],
             ':tt' => $targetType,
-            ':sid' => substr(trim((string) ($body['subjectId'] ?? '')), 0, 64),
-            ':chid' => max(0, (int) ($body['chapterId'] ?? 0)),
-            ':iref' => substr(trim((string) ($body['itemRef'] ?? '')), 0, 160),
-            ':reason' => substr(trim((string) ($body['reason'] ?? 'mistake')), 0, 80),
-            ':msg' => $message,
-        ]);
-        Http::json(['ok' => true, 'reportId' => (int) $pdo->lastInsertId()], 201);
+            ':sid' => $subjectId,
+            ':chid' => $chapterId,
+            ':iref' => $itemRef,
+        ])->fetch();
+        $deepLink = self::reportDeepLink($targetType, $subjectId, $chapterId, $itemRef);
+        if ($dup) {
+            Http::json([
+                'ok' => true,
+                'duplicate' => true,
+                'reportId' => (int) $dup['id'],
+                'status' => $dup['status'],
+                'message' => 'You already reported this item. It is being reviewed.',
+                'deepLink' => $deepLink,
+            ], 200);
+        } else {
+            $pdo->prepare(
+                'INSERT INTO content_reports (reporter_id, target_type, subject_id, chapter_id, item_ref, reason, message)
+                 VALUES (:rid, :tt, :sid, :chid, :iref, :reason, :msg)'
+            )->execute([
+                ':rid' => (int) $user['id'],
+                ':tt' => $targetType,
+                ':sid' => $subjectId,
+                ':chid' => $chapterId,
+                ':iref' => $itemRef,
+                ':reason' => $reason,
+                ':msg' => $message,
+            ]);
+            $reportId = (int) $pdo->lastInsertId();
+            AuditLogger::record($user, 'report.submit', 'report', (string) $reportId, [
+                'target_type' => $targetType, 'subject_id' => $subjectId, 'chapter_id' => $chapterId,
+            ]);
+            Http::json([
+                'ok' => true,
+                'duplicate' => false,
+                'reportId' => $reportId,
+                'status' => 'pending',
+                'message' => 'Report submitted. Thank you for helping us improve.',
+                'deepLink' => $deepLink,
+            ], 201);
+        }
+    }
+
+    /**
+     * Build a deep link to the reported content so moderators can jump straight to it.
+     */
+    private static function reportDeepLink(string $targetType, string $subjectId, int $chapterId, string $itemRef): string
+    {
+        $base = (string) (Env::get('APP_URL', '') ?? '');
+        $base = rtrim($base, '/');
+        switch ($targetType) {
+            case 'mcq':
+                return $base . '/mcq/' . rawurlencode($itemRef) . '?class=' . rawurlencode($subjectId) . '&chapter=' . $chapterId;
+            case 'chapter':
+                return $base . '/notes?class=' . rawurlencode($subjectId) . '&chapter=' . $chapterId;
+            case 'team':
+                return $base . '/team/' . rawurlencode($itemRef);
+            default:
+                return $base . '/notes?class=' . rawurlencode($subjectId) . '&chapter=' . $chapterId;
+        }
+    }
+
+    public function myReports(): never
+    {
+        $user = AuthMiddleware::requireUser();
+        $status = strtolower(trim((string) ($_GET['status'] ?? '')));
+        $sql = 'SELECT r.id, r.target_type, r.subject_id, r.chapter_id, r.item_ref, r.reason, r.message, r.status, r.resolution_note, r.created_at
+                FROM content_reports r WHERE r.reporter_id = :rid';
+        $params = [':rid' => (int) $user['id']];
+        if ($status !== '' && in_array($status, ['pending', 'approved', 'rejected', 'resolved'], true)) {
+            $sql .= ' AND r.status = :st';
+            $params[':st'] = $status;
+        }
+        $sql .= ' ORDER BY r.created_at DESC';
+        $stmt = Database::pdo()->prepare($sql);
+        $stmt->execute($params);
+        $rows = $stmt->fetchAll();
+        Http::json(['ok' => true, 'count' => count($rows), 'reports' => $rows]);
     }
 
     public function reports(): never
     {
-        RoleMiddleware::requireCapability('moderate_reports');
+        RoleMiddleware::requireCan('reports.list');
         $status = strtolower(trim((string) ($_GET['status'] ?? '')));
         $sql = 'SELECT r.id, r.target_type, r.subject_id, r.chapter_id, r.item_ref, r.reason, r.message, r.status, r.resolution_note, r.created_at,
                        u.name AS reporter_name
@@ -718,7 +1511,7 @@ final class AdminController
 
     public function resolveReport(): never
     {
-        $actor = RoleMiddleware::requireCapability('moderate_reports');
+        $actor = RoleMiddleware::requireCan('reports.resolve');
         $body = Http::jsonBody();
         $id = (int) ($body['reportId'] ?? 0);
         $st = strtolower(trim((string) ($body['status'] ?? 'resolved')));
@@ -730,13 +1523,13 @@ final class AdminController
             ? 'UPDATE content_reports SET status = :st, reviewed_by = :uid, resolution_note = :note, resolved_at = NOW() WHERE id = :id'
             : "UPDATE content_reports SET status = :st, reviewed_by = :uid, resolution_note = :note, resolved_at = datetime('now') WHERE id = :id";
         Database::pdo()->prepare($sql)->execute([':st' => $st, ':uid' => (int) $actor['id'], ':note' => $note, ':id' => $id]);
-        AuditLogger::record($actor, 'report.resolve', 'report', (string) $id, ['status' => $st]);
+        AuditLogger::record($actor, 'report.resolve', 'report', (string) $id, ['status' => $st], null, $st);
         Http::json(['ok' => true, 'reportId' => $id, 'status' => $st]);
     }
 
     public function auditLogs(): never
     {
-        RoleMiddleware::requireAnyCapability(['manage_options', 'manage_users']);
+        RoleMiddleware::requireCan('audit.logs');
         $logs = Database::pdo()->query(
             'SELECT l.id, l.actor_user_id, l.actor_role, l.action, l.target_type, l.target_id, l.details_json, l.created_at,
                     u.name AS actor_name
@@ -745,4 +1538,253 @@ final class AdminController
         )->fetchAll();
         Http::json(['ok' => true, 'count' => count($logs), 'logs' => $logs]);
     }
+
+    /**
+     * Compare two search items by relevance score desc, then titleEn alphabetically.
+     * Used by usort in the search() method since static fn is not supported.
+     */
+    private static function compareSearchRelevance(array $a, array $b): int
+    {
+        $sc = ($b['replicativityScore'] ?? 0) <=> ($a['relevanceScore'] ?? 0);
+        if ($sc === 0) {
+            $sc = strcmp((string) ($a['titleEn'] ?? ''), (string) ($b['titleEn'] ?? ''));
+        }
+        return $sc;
+    }
+
+    /**
+     * GET /api/search — query: ?q, ?class, ?subject, ?type:admin|learner, ?page, ?limit
+     *
+     * Admin search: returns chapters|mcqs|notices|users with title text, relevance scoring
+     * Learner search: returns the same but UI-targeted (filtered for learner visibility)
+     * Supports typo tolerance (simple contains fallback)
+     * Query syntax: ?q=term — matches titleEnglish/titleHindi/question/overview against ? with fuzziness
+     * Filters: ?class, ?subject, ?type narrows results
+     * Returns: {ok:true, items:[{id, titleEn, titleHi, type, relevanceScore}], meta:{page,limit,total,totalPages}}
+     *
+     * Gated by `search.perform` capability.
+     */
+    public function search(): never
+    {
+        RoleMiddleware::requireCan('search.perform');
+
+        $q = trim((string) ($_GET['q'] ?? ''));
+        $class = trim((string) ($_GET['class'] ?? ''));
+        $subject = trim((string) ($_GET['subject'] ?? ''));
+        $type = strtolower(trim((string) ($_GET['type'] ?? ''))); // admin|learner
+        [$page, $limit] = $this->checksPageLimit();
+
+        // Build the full item pool from chapters, mcqs, notices, and users
+        $items = []; // array of ['id', 'titleEn', 'titleHi', 'type', 'relevanceScore', ...raw fields]
+
+        // --- Chapters ---
+        $chapterQ = '';
+        $chapterP = [];
+        if ($subject !== '') {
+            $resolved = $this->notes->resolveSubjectId($class !== '' ? $class : 'class12', $subject);
+            $chapterQ = 'subject_id = :sid';
+            $chapterP[':sid'] = $resolved;
+        }
+        $chapterSql = 'SELECT id, titleEnglish, titleHindi, overview, mcqs FROM chapters';
+        if ($chapterQ !== '') {
+            $chapterSql .= ' WHERE ' . $chapterQ;
+        }
+        $chapterSql .= ' ORDER BY titleEnglish LIMIT 500';
+        $chapterStmt = Database::pdo()->prepare($chapterSql);
+        $chapterStmt->execute($chapterP);
+        $chapterRows = $chapterStmt->fetchAll();
+        foreach ($chapterRows as $ch) {
+            $score = 0;
+            $searchFields = [
+                'titleEnglish' => (string) ($ch['titleEnglish'] ?? ''),
+                'titleHindi' => (string) ($ch['titleHindi'] ?? ''),
+                'overview' => (string) ($ch['overview'] ?? ''),
+            ];
+            // Also include question text from MCQs if available
+            $mcqScore = 0;
+            if (is_array($ch['mcqs']) && count($ch['mcqs']) > 0) {
+                foreach ($ch['mcqs'] as $mcq) {
+                    if (is_array($mcq)) {
+                        $qText = strtolower(trim((string) ($mcq['questionEn'] ?? $mcq['question'] ?? '')));
+                        // Score against question text too
+                        if (str_starts_with($qText, strtolower($q)) || str_contains($qText, strtolower($q))) {
+                            $mcqScore = max($mcqScore, 1);
+                        }
+                        if (strtolower($qText) === strtolower($q)) {
+                            $mcqScore = max($mcqScore, 2);
+                        }
+                    }
+                }
+            }
+            foreach ($searchFields as $field => $fieldValue) {
+                $lower = strtolower($fieldValue);
+                if ($q !== '' && str_starts_with($lower, strtolower($q))) {
+                    $score = max($score, 2);
+                }
+                if ($q !== '' && str_contains($lower, strtolower($q))) {
+                    $score = max($score, 1);
+                }
+            }
+            // Also check against question text from searchFields (overview acts as question proxy)
+            if ($mcqScore > 0) {
+                $score = max($score, $mcqScore);
+            }
+            if ($q !== '' && $score > 0) {
+                $items[] = [
+                    'id' => (int) $ch['id'],
+                    'titleEn' => $searchFields['titleEnglish'],
+                    'titleHi' => $searchFields['titleHindi'],
+                    'type' => 'chapter',
+                    'relevanceScore' => $score,
+                    'overview' => $searchFields['overview'],
+                ];
+            }
+        }
+
+        // --- MCQs ---
+        $mcqQ = '';
+        $mcqP = [];
+        if ($subject !== '') {
+            $resolved = $this->notes->resolveSubjectId($class !== '' ? $class : 'class12', $subject);
+            $mcqQ = 'subject_id = :sid';
+            $mcqP[':sid'] = $resolved;
+        }
+        $mcqSql = 'SELECT id, questionEn, question, chapter_id FROM mcqs';
+        if ($mcqQ !== '') {
+            $mcqSql .= ' WHERE ' . $mcqQ;
+        }
+        $mcqSql .= ' LIMIT 500';
+        $mcqStmt = Database::pdo()->prepare($mcqSql);
+        $mcqStmt->execute($mcqP);
+        $mcqRows = $mcqStmt->fetchAll();
+        foreach ($mcqRows as $mcq) {
+            $score = 0;
+            $searchFields = [
+                'question' => strtolower(trim((string) ($mcq['questionEn'] ?? $mcq['question'] ?? ''))),
+                'overview' => '',
+            ];
+            foreach ($searchFields as $field => $fieldValue) {
+                $lower = strtolower($fieldValue);
+                if ($q !== '' && str_starts_with($lower, strtolower($q))) {
+                    $score = max($score, 2);
+                }
+                if ($q !== '' && str_contains($lower, strtolower($q))) {
+                    $score = max($score, 1);
+                }
+            }
+            if ($q !== '' && $score > 0) {
+                $items[] = [
+                    'id' => (int) $mcq['id'],
+                    'titleEn' => (string) ($mcq['questionEn'] ?? $mcq['question'] ?? ''),
+                    'titleHi' => '',
+                    'type' => 'mcq',
+                    'relevanceScore' => $score,
+                    'overview' => '',
+                ];
+            }
+        }
+
+        // --- Notices ---
+        $noticeQ = '';
+        $noticeP = [];
+        if ($subject !== '') {
+            $noticeQ = 'subject_id = :sid';
+            $noticeP[':sid'] = $this->notes->resolveSubjectId($class !== '' ? $class : 'class12', $subject);
+        }
+        $noticeSql = 'SELECT id, title, overview FROM notices';
+        if ($noticeQ !== '') {
+            $noticeSql .= ' WHERE ' . $noticeQ;
+        }
+        $noticeSql .= ' LIMIT 500';
+        $noticeStmt = Database::pdo()->prepare($noticeSql);
+        $noticeStmt->execute($noticeP);
+        $noticeRows = $noticeStmt->fetchAll();
+        foreach ($noticeRows as $notice) {
+            $score = 0;
+            $searchFields = [
+                'title' => strtolower(trim((string) ($notice['title'] ?? ''))),
+                'overview' => strtolower(trim((string) ($notice['overview'] ?? ''))),
+            ];
+            foreach ($searchFields as $field => $fieldValue) {
+                if ($q !== '' && str_starts_with($fieldValue, strtolower($q))) {
+                    $score = max($score, 2);
+                }
+                if ($q !== '' && str_contains($fieldValue, strtolower($q))) {
+                    $score = max($score, 1);
+                }
+            }
+            if ($q !== '' && $score > 0) {
+                $items[] = [
+                    'id' => (int) $notice['id'],
+                    'titleEn' => (string) ($notice['title'] ?? ''),
+                    'titleHi' => '',
+                    'type' => 'notice',
+                    'relevanceScore' => $score,
+                    'overview' => (string) ($notice['overview'] ?? ''),
+                ];
+            }
+        }
+
+        // --- Users (admin-only) ---
+        $userQ = '';
+        $userP = [];
+        if ($type !== 'learner' && $type !== '') {
+            // Only include users in admin search
+            $userQ = '1'; // always include, but filtered by query below
+            $userP = [];
+        }
+        $userSql = 'SELECT id, name, email FROM users';
+        if ($q !== '' && $type !== 'learner') {
+            $userQ = '(name LIKE :q OR email LIKE :q)';
+            $userP[':q'] = '%' . $q . '%';
+        }
+        $userSql .= ' LIMIT 100';
+        if ($q !== '' && $type !== 'learner') {
+            $userStmt = Database::pdo()->prepare($userSql . ' WHERE ' . $userQ);
+            $userStmt->execute($userP);
+        } else {
+            $userStmt = Database::pdo()->prepare($userSql);
+            $userStmt->execute();
+        }
+        $userRows = $userStmt->fetchAll();
+        foreach ($userRows as $user) {
+            $score = 0;
+            $name = (string) ($user['name'] ?? '');
+            $email = (string) ($user['email'] ?? '');
+            if ($q !== '' && ($type !== 'learner')) {
+                if (str_starts_with(strtolower($name), strtolower($q)) || str_contains(strtolower($name), strtolower($q)) || str_starts_with(strtolower($email), strtolower($q)) || str_contains(strtolower($email), strtolower($q))) {
+                    $score = 2;
+                }
+            }
+            if ($q !== '' && $score > 0) {
+                $items[] = [
+                    'id' => (int) $user['id'],
+                    'titleEn' => $name,
+                    'titleHi' => '',
+                    'type' => 'user',
+                    'relevanceScore' => $score,
+                    'overview' => $email,
+                ];
+            }
+        }
+
+        // --- Sort: relevanceScore desc, then titleEn alphabetically ---
+        usort($items, [self::class, 'compareSearchRelevance']);
+
+        // --- Pagination ---
+        $total = count($items);
+        $totalPages = (int) ceil($total / max(1, $limit));
+        if ($totalPages === 0) {
+            $totalPages = 1;
+        }
+        if ($page > $totalPages) {
+            $page = $totalPages;
+        }
+        $offset = ($page - 1) * $limit;
+        $paginated = array_slice($items, $offset, $limit, true);
+
+        Http::json(['ok' => true, 'items' => $paginated, 'meta' => ['page' => $page, 'limit' => $limit, 'total' => $total, 'totalPages' => $totalPages]]);
+    }
+
+    // ---- Import helpers ----
 }

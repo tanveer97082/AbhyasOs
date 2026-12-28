@@ -72,6 +72,18 @@
             android:configChanges="orientation|screenSize|keyboardHidden|uiMode" />
 
         <activity
+            android:name="com.abhyasos.prep.BuilderActivity"
+            android:exported="false"
+            android:parentActivityName="com.abhyasos.prep.MainActivity"
+            android:configChanges="orientation|screenSize|keyboardHidden|uiMode" />
+
+        <activity
+            android:name="com.abhyasos.prep.ThemePreviewActivity"
+            android:exported="false"
+            android:parentActivityName="com.abhyasos.prep.MainActivity"
+            android:configChanges="orientation|screenSize|keyboardHidden|uiMode" />
+
+        <activity
             android:name="com.abhyasos.prep.CrashReportActivity"
             android:exported="false"
             android:process=":crash_report"

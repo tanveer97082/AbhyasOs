@@ -21,16 +21,20 @@ final class AuthMiddleware
     {
         $userId = 0;
         $viaCookie = false;
+        $viaBearer = false;
 
         $authHeader = Http::header('Authorization');
         if ($authHeader !== '' && preg_match('/^Bearer\s+(.+)$/i', $authHeader, $matches)) {
             $claims = TokenService::verify(trim($matches[1]));
-            if ($claims !== null && isset($claims['sub'])) {
+            if ($claims !== null && isset($claims['sub']) && is_numeric($claims['sub'])) {
                 $userId = (int) $claims['sub'];
+                $viaBearer = $userId > 0;
             }
         }
 
-        if ($userId <= 0) {
+        // Bearer JWT is an explicit credential (not ambiently attached by browsers),
+        // so it does not require CSRF. Falling back to the session cookie always does.
+        if (!$viaBearer) {
             $sessionUid = SessionService::userId();
             if ($sessionUid > 0) {
                 $userId = $sessionUid;
@@ -77,6 +81,16 @@ final class AuthMiddleware
             Http::error('Authentication required or account suspended.', 401);
         }
         return $user;
+    }
+
+    /**
+     * Alias of requireUser() for authenticated user routes.
+     *
+     * @return array<string, mixed>
+     */
+    public static function requireAuth(): array
+    {
+        return self::requireUser();
     }
 
     /**

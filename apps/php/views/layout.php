@@ -3,6 +3,9 @@ declare(strict_types=1);
 
 use App\Support\Catalog;
 use App\Support\Http;
+use App\Support\SessionService;
+use App\Support\ThemeCss;
+use App\Support\ThemeTokens;
 
 /** @var string $activePage */
 /** @var string $pageTitle */
@@ -147,18 +150,86 @@ $siteLogoUrl = trim((string) ($siteSettings['site_logo'] ?? ''));
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="<?= Http::esc(assetUrl('/assets/css/tokens.css')) ?>" />
   <link rel="stylesheet" href="<?= Http::esc(assetUrl('/assets/css/app.css')) ?>" />
+  <?php
+  // Phase 6.7 — cross-platform theme application (portal output).
+  //
+  // The published design tokens (site_settings.theme_tokens) are emitted here
+  // as :root --tt-* custom properties, and the published custom CSS
+  // (site_settings.theme_custom_css, via ThemeCss::getPublishedCss()) as a
+  // <style> overlay after the bundled base styles. These are the exact same
+  // sources the admin theme editors publish to, the builder preview fetches
+  // (GET /api/v1/theme/tokens|css?published=1) and the Android app reads
+  // (AdminPanelManager.fetchThemeTokens/fetchThemeCss), so the web portal,
+  // builder preview and Android preview all render the same published theme.
+  //
+  // Fallback contract (Phase 6.7 deliverable 4):
+  //   - theme_tokens missing/empty/invalid → ThemeTokens::defaults() supplies
+  //     the bundled light (or dark) defaults, so --tt-* variables always exist.
+  //   - theme_custom_css missing/empty (or DB unavailable) → no overlay is
+  //     emitted and the bundled tokens.css/app.css apply unchanged.
+  //
+  // The custom CSS is embedded verbatim rather than htmlspecialchars(): HTML
+  // entities are not decoded inside <style>, so escaping would corrupt quoted
+  // values (content: "…", [attr="…"]). This is safe because the server-side
+  // sanitizer (ThemeCss::sanitizeCss) forbids "<" and control characters in
+  // selectors and values, and getPublishedCss() defensively strips any
+  // "</style>" sequence — the CSS cannot break out of the style element.
+  //
+  // Scope: this layout renders learner-facing pages only (dashboard, notes,
+  // CBT, …). The admin console (views/admin.php) is rendered by its own
+  // template and deliberately does NOT get this overlay — admins preview the
+  // theme inside the admin panels instead.
+  $themeTokensRaw = trim((string) ($siteSettings['theme_tokens'] ?? ''));
+  $themeTokensDecoded = $themeTokensRaw !== '' ? json_decode($themeTokensRaw, true) : null;
+  $themeTokensOut = is_array($themeTokensDecoded)
+      ? ThemeTokens::sanitize($themeTokensDecoded)
+      : ThemeTokens::defaults($defaultTheme === 'dark' ? 'dark' : 'light');
+  echo ThemeTokens::emitCssVars($themeTokensOut);
+  $publishedCustomCss = ThemeCss::getPublishedCss();
+  if ($publishedCustomCss !== '') {
+      echo '<style id="abhyasos-theme-custom-css">' . $publishedCustomCss . '</style>' . "\n";
+  }
+  ?>
   <link rel="manifest" href="/manifest.webmanifest" />
   <link rel="icon" href="<?= Http::esc($faviconHref) ?>" />
   <link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png" />
   <meta name="theme-color" content="#10B981" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
 
-  <!-- Firebase SDK (for Google Sign-In on PHP portal) -->
+  <?php
+  $appletConfig = [];
+  $appletConfigPath = dirname(__DIR__, 3) . '/firebase-applet-config.json';
+  if (is_file($appletConfigPath)) {
+      $parsed = json_decode((string) file_get_contents($appletConfigPath), true);
+      if (is_array($parsed)) {
+          $appletConfig = $parsed;
+      }
+  }
+  $firebaseApiKey = \App\Config\Env::get('FIREBASE_API_KEY', '');
+  if ($firebaseApiKey === '' && is_string($appletConfig['apiKey'] ?? null)) {
+      $firebaseApiKey = $appletConfig['apiKey'];
+  }
+  $firebaseAuthDomain = \App\Config\Env::get('FIREBASE_AUTH_DOMAIN', '');
+  if ($firebaseAuthDomain === '') {
+      $firebaseAuthDomain = is_string($appletConfig['authDomain'] ?? null) && $appletConfig['authDomain'] !== ''
+          ? $appletConfig['authDomain']
+          : 'gen-lang-client-03527469-7aaf8.firebaseapp.com';
+  }
+  $googleClientId = \App\Config\Env::get('GOOGLE_CLIENT_ID', '');
+  if ($googleClientId === '' && is_string($appletConfig['oAuthClientId'] ?? null)) {
+      $googleClientId = $appletConfig['oAuthClientId'];
+  }
+  $googleOneTapEnabled = \App\Config\Env::get('GOOGLE_ONE_TAP_ENABLED', '1') !== '0' && $googleClientId !== '';
+  ?>
+  <!-- Firebase SDK & Google One Tap (for Google Sign-In on PHP portal) -->
   <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js" defer></script>
   <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js" defer></script>
+  <?php if ($googleOneTapEnabled): ?>
+    <script src="https://accounts.google.com/gsi/client" async defer></script>
+  <?php endif; ?>
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
   <meta name="apple-mobile-web-app-title" content="AbhyasOS" />
-  <meta name="csrf-token" content="" />
+  <meta name="csrf-token" content="<?= Http::esc(SessionService::csrfToken()) ?>" />
 </head>
 <body data-page="<?= Http::esc($activePage) ?>" data-guest-access="<?= ($guestAccessEnabled ?? true) ? '1' : '0' ?>">
   <header class="topbar">
@@ -347,19 +418,9 @@ $siteLogoUrl = trim((string) ($siteSettings['site_logo'] ?? ''));
 
   <!-- Auth Modal (Persistent HttpOnly PHP session cookie + CSRF token) -->
   <?php
-  $firebaseApiKey = \App\Config\Env::get('FIREBASE_API_KEY', '');
-  if ($firebaseApiKey === '') {
-      $appletConfigPath = dirname(__DIR__, 3) . '/firebase-applet-config.json';
-      if (is_file($appletConfigPath)) {
-          $parsed = json_decode((string) file_get_contents($appletConfigPath), true);
-          if (is_array($parsed) && is_string($parsed['apiKey'] ?? null)) {
-              $firebaseApiKey = $parsed['apiKey'];
-          }
-      }
-  }
   $firebaseConfig = [
       'apiKey' => $firebaseApiKey,
-      'authDomain' => 'gen-lang-client-03527469-7aaf8.firebaseapp.com',
+      'authDomain' => $firebaseAuthDomain,
       'projectId' => 'gen-lang-client-03527469-7aaf8',
       'storageBucket' => 'gen-lang-client-03527469-7aaf8.firebasestorage.app',
       'messagingSenderId' => '376865469746',
@@ -367,7 +428,7 @@ $siteLogoUrl = trim((string) ($siteSettings['site_logo'] ?? ''));
       'measurementId' => 'G-E3SP0XCFZZ',
   ];
   ?>
-  <div id="authModal" class="modal" hidden data-firebase-config="<?= Http::esc(json_encode($firebaseConfig, JSON_UNESCAPED_SLASHES)) ?>">
+  <div id="authModal" class="modal" hidden data-firebase-config="<?= Http::esc(json_encode($firebaseConfig, JSON_UNESCAPED_SLASHES)) ?>" data-google-client-id="<?= Http::esc($googleClientId) ?>" data-google-one-tap="<?= $googleOneTapEnabled ? '1' : '0' ?>">
     <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="authModalTitle">
       <div class="modal-head">
         <h2 id="authModalTitle" data-i18n="authTitleLogin">Sign in to AbhyasOS</h2>

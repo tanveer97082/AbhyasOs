@@ -1,5 +1,0 @@
-/* Ordered modular stylesheet manifest for 05-mobile-responsive-and-reader.css (preserves exact cascade order) */
-@import './05-mobile-responsive-and-reader/01-mobile-audit-and-pdf-builder.css';
-@import './05-mobile-responsive-and-reader/02-unit-accordions-and-chapter-cards.css';
-@import './05-mobile-responsive-and-reader/03-touch-guards-math-and-reader-header.css';
-@import './05-mobile-responsive-and-reader/04-mobile-reading-recall-gate-and-inline-mcq.css' layer(components);

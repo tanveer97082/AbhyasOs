@@ -109,8 +109,8 @@ internal fun MainActivity.launchReadyApkInstall(apkFile: File) {
 internal fun MainActivity.runUnifiedStartupUpdateCheck() {
     val hostActivity = this
     lifecycleScope.launch {
-        // B5b: GitHub OTA gone — content comes from Offline Library packs / live Worker.
-        var otaSummary = "✓ Content via Offline Library packs & live server"
+        // B5b: GitHub OTA gone — content is fetched live from the PHP server.
+        var otaSummary = "✓ Content fetched live from the PHP server"
 
         if (!GitHubUpdater.shouldRunStartupCheck(hostActivity)) return@launch
         try {
@@ -158,7 +158,7 @@ internal fun MainActivity.showUnifiedUpdatePopup(release: GitHubReleaseInfo, ota
             dialog.dismiss()
         }
         .setNegativeButton("Content Updates") { _, _ ->
-            Toast.makeText(hostActivity, "Open Dashboard → Offline Library to download class packs.", Toast.LENGTH_LONG).show()
+            Toast.makeText(hostActivity, "Notes load directly from the server — connect to the internet.", Toast.LENGTH_LONG).show()
         }
         .setPositiveButton("Download APK") { _, _ ->
             startBackgroundApkDownload(release)

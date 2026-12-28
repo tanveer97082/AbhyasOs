@@ -32,6 +32,41 @@ document.addEventListener('keydown', (e) => {
     setMobileDrawer(false);
   }
 });
+
+// ---- Global keyboard shortcuts (Ctrl / Cmd) ----
+// Ctrl+K: open command palette (quick jump)   Ctrl+S: save visible panel's form
+// Ctrl+N: New action                          Esc: close modals/dropdowns/sidebar (above)
+// Shortcuts only fire when no input/textarea/select is focused, so typing
+// in fields is never hijacked and browser shortcuts are preserved there.
+document.addEventListener('keydown', (e) => {
+  if (!(e.ctrlKey || e.metaKey)) return;
+  const active = document.activeElement;
+  if (active && (active.isContentEditable || active.tagName === 'INPUT' || active.tagName === 'TEXTAREA' || active.tagName === 'SELECT')) return;
+  const key = e.key;
+  if (key === 'k' || key === 'K') {
+    e.preventDefault();
+    const palette = window.wpCmdPalette;
+    if (palette && typeof palette.toggle === 'function') palette.toggle();
+    return;
+  }
+  if (key === 's' || key === 'S') {
+    e.preventDefault();
+    const panel = document.querySelector(`[data-wp-panel="${activeTab}"]:not([hidden])`);
+    const form = panel ? panel.querySelector('form') : null;
+    if (form) {
+      const submit = form.querySelector('button[type="submit"], input[type="submit"]');
+      if (submit) submit.click();
+      else if (typeof form.requestSubmit === 'function') form.requestSubmit();
+    }
+    return;
+  }
+  if (key === 'n' || key === 'N') {
+    e.preventDefault();
+    const btn = document.getElementById('wpNewBtn');
+    if (btn) { btn.click(); btn.focus(); }
+    return;
+  }
+});
 document.querySelectorAll('[data-close-modal]').forEach((btn) => {
   btn.addEventListener('click', () => closeModal(btn.dataset.closeModal));
 });
@@ -58,6 +93,7 @@ document.getElementById('wpAuthBtn')?.addEventListener('click', async (e) => {
     try { await api('/api/auth/logout', { method: 'POST' }); } catch { /* ignore */ }
     authToken = null; csrfToken = null; currentUser = null;
     try { localStorage.removeItem('abhyas_token'); } catch { /* ignore */ }
+    ListState.clearAll();
     applyAuthUi(null);
     toast('Signed out.', 'info');
     location.replace('/dashboard');
@@ -72,11 +108,14 @@ document.getElementById('wpAuthBtn')?.addEventListener('click', async (e) => {
   }
 });
 document.getElementById('wpLangToggle')?.addEventListener('click', () => {
-  uiLang = uiLang === 'en' ? 'hi' : 'en';
+  if (uiLang === 'en') uiLang = 'hi';
+  else if (uiLang === 'hi') uiLang = 'ur';
+  else uiLang = 'en';
   try { localStorage.setItem('abhyas_lang', uiLang); } catch { /* ignore */ }
   applyAdminLang();
   if (allowedTabs.length) switchTab(activeTab);
-  toast(uiLang === 'hi' ? 'भाषा बदली गई: हिंदी' : 'Language switched: English', 'info');
+  const msg = uiLang === 'hi' ? 'भाषा बदली गई: हिंदी' : (uiLang === 'ur' ? 'زبان تبدیل ہوئی: اردو' : 'Language switched: English');
+  toast(msg, 'info');
 });
 document.querySelectorAll('[data-preview-mode]').forEach((btn) => {
   btn.addEventListener('click', () => {
@@ -85,6 +124,78 @@ document.querySelectorAll('[data-preview-mode]').forEach((btn) => {
     updateCmsPreview(true);
   });
 });
+
+// ---- Dashboard panel reorder (sub-phase 1.5) ----
+// Drag a panel by its order badge to reorder; order is persisted in sessionStorage per admin.
+let dragSrcPanel = null;
+function bindDashboardReorder() {
+  document.querySelectorAll('[data-wp-dash-panel]').forEach((panel) => {
+    const handle = panel.querySelector('.wp-dash-order-badge');
+    if (!handle) return;
+    handle.setAttribute('draggable', 'true');
+    handle.setAttribute('role', 'button');
+    handle.setAttribute('aria-label', t('dashboard_reorder_title') || 'Reorder panel');
+    handle.setAttribute('aria-keyshortcuts', 'Enter');
+    handle.addEventListener('keydown', (e) => {
+      if (e.key !== 'Enter' && e.key !== ' ') return;
+      e.preventDefault();
+      movePanel(panel, e.key === ' ' ? 1 : -1);
+    });
+    handle.addEventListener('click', (e) => {
+      if (e.target !== handle && !handle.contains(e.target)) return;
+      // Click badge again to move panel one step down (cycle to top).
+      movePanel(panel, 1);
+    });
+    handle.addEventListener('dragstart', (e) => {
+      dragSrcPanel = panel;
+      panel.classList.add('is-dragging');
+      e.dataTransfer.effectAllowed = 'move';
+      e.dataTransfer.setData('text/plain', panel.dataset.wpDashPanel);
+    });
+    handle.addEventListener('dragend', () => {
+      panel.classList.remove('is-dragging');
+      dragSrcPanel = null;
+    });
+  });
+  document.querySelectorAll('[data-wp-dash-panel]').forEach((panel) => {
+    panel.addEventListener('dragover', (e) => {
+      if (!dragSrcPanel || panel === dragSrcPanel) return;
+      e.preventDefault();
+      e.dataTransfer.dropEffect = 'move';
+      const rect = panel.getBoundingClientRect();
+      const midY = rect.top + rect.height / 2;
+      if (e.clientY < midY) panel.parentElement.insertBefore(dragSrcPanel, panel);
+      else panel.parentElement.insertBefore(dragSrcPanel, panel.nextSibling);
+    });
+    panel.addEventListener('drop', (e) => {
+      e.preventDefault();
+      saveDashboardPanelOrder();
+    });
+  });
+}
+
+function movePanel(panel, delta) {
+  const parent = panel.parentElement;
+  if (!parent) return;
+  const panels = Array.from(parent.querySelectorAll('[data-wp-dash-panel]:not([hidden])'));
+  const idx = panels.indexOf(panel);
+  if (idx === -1) return;
+  const target = Math.min(Math.max(idx + delta, 0), panels.length - 1);
+  if (target === idx) return;
+  const moving = panels[idx];
+  const ref = panels[target];
+  parent.insertBefore(moving, target > idx ? ref.nextSibling : ref);
+  saveDashboardPanelOrder();
+}
+
+function saveDashboardPanelOrder() {
+  const order = [];
+  document.querySelectorAll('[data-wp-dash-panel]:not([hidden])').forEach((panel) => {
+    order.push(panel.dataset.wpDashPanel);
+  });
+  persistDashboardPanelOrder(order);
+  toast(t('dashboard_order_updated') || 'Panel order saved.', 'info');
+}
 
 // Auth forms
 document.getElementById('wpLoginForm')?.addEventListener('submit', async (e) => {
@@ -122,11 +233,25 @@ document.getElementById('wpQuickNoticeForm')?.addEventListener('submit', async (
   } catch (err) { toast(err.message, 'error'); }
 });
 
+// Restore the active panel's list state when the admin page is shown again
+// (browser back/forward or returning from another tab).
+window.addEventListener('pageshow', () => {
+  if (!currentUser || !allowedTabs.includes(activeTab)) return;
+  // Re-apply persisted state for the currently visible panel so back
+  // navigation restores the last search/filters/page.
+  if (activeTab === 'mcqs') { listRestorePending['mcqs'] = ListState.load('mcqs') || null; loadMcqs(); }
+  else if (activeTab === 'media') { listRestorePending['media'] = ListState.load('media') || null; loadMedia(); }
+  else if (activeTab === 'users') { listRestorePending['users'] = ListState.load('users') || null; loadUsers(); loadRoles(); }
+  else if (activeTab === 'reports') { listRestorePending['reports'] = ListState.load('reports') || null; loadReports(); }
+}, { passive: true });
+
 bindCmsEvents();
 bindMcqEvents();
 bindMediaAndUsersEvents();
 bindTeamsEvents();
 bindReportsSettingsToolsEvents();
+bindImportProvenanceEvents();
+bindDashboardReorder();
 
 applyAdminLang();
 boot();

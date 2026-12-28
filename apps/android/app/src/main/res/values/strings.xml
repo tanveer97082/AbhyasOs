@@ -169,6 +169,11 @@
     <string name="settings_reading_heading">Reading &amp; Exam Experience</string>
     <string name="switch_keep_screen_awake">Keep Screen Awake While Reading or Testing</string>
     <string name="switch_haptic_feedback">Haptic Feedback on MCQ Selection</string>
+    <string name="settings_notifications_label">Notifications</string>
+    <string name="switch_notifications_enabled">Enable Study Reminders</string>
+    <string name="btn_quiet_hours_start">Quiet From</string>
+    <string name="btn_quiet_hours_end">Quiet To</string>
+    <string name="settings_quiet_hours_desc">No reminders during your do-not-disturb window.</string>
     <string name="settings_study_heading">Study Medium &amp; Active Subjects</string>
     <string name="settings_student_name_label">Student Profile Name (Top Header)</string>
     <string name="btn_edit_student_name_default">Student ✎</string>
@@ -194,4 +199,82 @@
     <string name="widget_label_mins">MINS</string>
     <string name="widget_default_next_exam">Next: Biology · Feb</string>
     <string name="widget_default_goal_progress" formatted="false">Target 90%+</string>
+
+    <!-- Page Builder (sub-phase 5.1) -->
+    <string name="builder_title">Page Builder</string>
+    <string name="builder_widgets">Widgets</string>
+    <string name="builder_outline">Outline / Layers</string>
+    <string name="builder_canvas_empty">Empty canvas. Tap a widget to add a block.</string>
+    <string name="builder_undo">Undo</string>
+    <string name="builder_redo">Redo</string>
+    <string name="builder_preview_desktop">Desktop</string>
+    <string name="builder_preview_tablet">Tablet</string>
+    <string name="builder_preview_mobile">Mobile</string>
+    <string name="builder_save">Save</string>
+    <string name="builder_saving">Saving…</string>
+    <string name="builder_saved">Layout saved.</string>
+    <string name="builder_save_failed">Failed to save layout.</string>
+    <string name="builder_block_added">Block added.</string>
+    <string name="builder_block_removed">Block removed.</string>
+    <string name="builder_block_settings">Block settings</string>
+    <string name="builder_no_selection">Select a block to edit.</string>
+    <string name="builder_delete">Delete</string>
+    <string name="widget_heading">Heading</string>
+    <string name="widget_richtext">Rich Text</string>
+    <string name="widget_image">Image</string>
+    <string name="widget_button">Button</string>
+    <string name="widget_card">Card</string>
+    <string name="widget_iconlist">Icon List</string>
+    <string name="widget_notice">Notice</string>
+    <string name="widget_subjectgrid">Subject Grid</string>
+    <string name="widget_faq">FAQ</string>
+    <string name="widget_cta">Call to Action</string>
+    <string name="prop_text">Text</string>
+    <string name="prop_title">Title</string>
+    <string name="prop_body">Body</string>
+    <string name="prop_level">Level</string>
+    <string name="prop_align">Align</string>
+    <string name="prop_url">Link URL</string>
+    <string name="prop_alt">Alt Text</string>
+    <string name="prop_width">Width</string>
+    <string name="prop_variant">Variant</string>
+    <string name="prop_kind">Notice type</string>
+    <string name="prop_message">Message</string>
+    <string name="prop_question">Question</string>
+    <string name="prop_answer">Answer</string>
+    <string name="prop_button_text">Button text</string>
+    <string name="prop_class">Class</string>
+    <string name="prop_subject">Subject</string>
+    <string name="prop_items">Items</string>
+
+    <!-- Theme preview (Phase 6.2) -->
+    <string name="theme_preview_title">Theme Preview</string>
+    <string name="theme_preview_desc">Draft edits apply to preview only. Publish to make them live.</string>
+    <string name="theme_preview_size">Device size</string>
+    <string name="theme_preview_phone">Phone</string>
+    <string name="theme_preview_tablet">Tablet</string>
+    <string name="theme_preview_desktop">Desktop</string>
+    <string name="theme_preview_refresh">Refresh</string>
+    <string name="theme_preview_publish">Publish</string>
+    <string name="theme_preview_reset_draft">Reset draft</string>
+    <string name="theme_preview_discard">Discard</string>
+    <string name="theme_preview_publish_confirm_title">Publish theme?</string>
+    <string name="theme_preview_publish_confirm_body">Promote the draft to the published theme? This replaces the published tokens.</string>
+    <string name="theme_preview_source_draft">Draft (unpublished)</string>
+    <string name="theme_preview_status_draft">Draft</string>
+    <string name="theme_preview_status_published">Published</string>
+    <string name="theme_preview_dirty">Unpublished draft — preview shows draft tokens.</string>
+    <string name="theme_preview_dirty_title">Unpublished theme changes</string>
+    <string name="theme_preview_dirty_body">You have an unpublished draft. Leave anyway?</string>
+    <string name="theme_published">Theme published.</string>
+    <string name="theme_publish_failed">Publish failed.</string>
+    <string name="theme_draft_reset">Draft reset.</string>
+    <string name="theme_discarded">Edits discarded.</string>
+    <string name="theme_fetch_failed">Failed to load tokens — showing defaults.</string>
+
+    <!-- Custom CSS (Phase 6.6 — read-only on Android; edited in web admin) -->
+    <string name="theme_css_readonly_title">Custom CSS</string>
+    <string name="theme_css_readonly_empty">No custom CSS stored.</string>
+    <string name="theme_css_readonly_size">%1$d bytes</string>
+    <string name="theme_css_readonly_note">Read-only — edit custom CSS in the web admin (Custom CSS panel).</string>
 </resources>

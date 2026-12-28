@@ -6,10 +6,6 @@ import android.view.View
 import android.webkit.WebView
 import android.widget.FrameLayout
 import androidx.test.core.app.ApplicationProvider
-import com.abhyasos.prep.main.ensureDashboardWebView
-import com.abhyasos.prep.main.ensureNotesWebView
-import com.abhyasos.prep.main.ensureRevisionWebView
-import com.abhyasos.prep.main.ensureTestsWebView
 import com.abhyasos.prep.print.PrintMathSanitizer
 import com.abhyasos.prep.theme.NativeThemePaletteResolver
 import com.google.android.material.bottomnavigation.BottomNavigationView
@@ -18,6 +14,7 @@ import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNotEquals
 import org.junit.Assert.assertTrue
 import org.junit.Test
+import org.json.JSONObject
 import org.junit.runner.RunWith
 import org.robolectric.Robolectric
 import org.robolectric.RobolectricTestRunner
@@ -99,91 +96,60 @@ class XmlAndGlitchRegressionTest {
         controller.pause().stop().destroy()
     }
 
-    private fun bundleIdForTestPath(assetPath: String): String? {
-        // Mirrors NotesRepository.bundleIdForPath (bundle catalog grouping).
-        val rel = assetPath.removePrefix("notes_data/")
-        if (rel == assetPath) return null
-        val seg = rel.substringBefore('/')
-        val coreFiles = setOf(
-            "subjects_index.json", "topic_taxonomy.json", "jee_official_feed.json",
-            "neet_official_feed.json", "bseb_2027_notices.json", "official_ebooks.json"
-        )
-        if (rel in coreFiles) return "core"
-        if (seg == "class12" || seg == "biology" || seg == "chemistry" || seg == "physics" ||
-            seg == "mathematics" || seg == "english" || seg == "hindi" || seg == "urdu" ||
-            rel == "subject_physics.json"
-        ) return "class12"
-        return when (seg) {
-            "practice_bank" -> "practice-bank"
-            "model_papers" -> "model-papers"
-            "neet_jee_bank" -> "neet-jee-bank"
-            "class6", "class7", "class8", "class9", "class10", "class11", "class12cbse" -> seg
-            else -> null
-        }
-    }
-
     @Test
     fun all164ChaptersSanitizeWithoutEscapedTagsOrUnbalancedHtml() {
-        // Post-seed-shrink: chapter bodies ship via Offline Library packs /
-        // live Worker, not APK assets. Seed app-data bundle dirs from the
-        // committed test fixtures (first-2 chapters per subject, extracted
-        // from pre-shrink git history) so the real parse+sanitize pipeline
-        // is exercised end-to-end.
+        // Direct-fetch mode: chapter bodies are no longer shipped in APK
+        // assets or downloaded packs (they load live from the PHP server),
+        // so this regression reads the committed fixture JSONs directly and
+        // runs the same sanitize pipeline over every chapter body.
         val fixturesRoot = listOf(
             File("../tests/fixtures/notes_data"),
             File("tests/fixtures/notes_data"),
             File("../../tests/fixtures/notes_data"),
-            File("../../../tests/fixtures/notes_data")
+            File("../../../tests/fixtures/notes_data"),
+            File("apps/php/data/notes_data"),
+            File("../php/data/notes_data"),
+            File("../../apps/php/data/notes_data"),
+            File("../../../apps/php/data/notes_data")
         ).firstOrNull { it.isDirectory }
-        assertTrue("tests/fixtures/notes_data must exist for sanitizer regression", fixturesRoot != null)
-        val bundlesRoot = File(context.filesDir, "class_bundles")
-        fixturesRoot!!.walkTopDown().filter { it.isFile && it.extension == "json" }.forEach { src ->
-            val rel = src.relativeTo(fixturesRoot!!).path.replace('\\', '/')
-            val assetPath = "notes_data/$rel"
-            val bundleId = bundleIdForTestPath(assetPath)
-            if (bundleId != null) {
-                val dest = File(File(bundlesRoot, bundleId), assetPath)
-                dest.parentFile?.mkdirs()
-                src.copyTo(dest, overwrite = true)
-            }
-        }
-        val repo = NotesRepository(context)
-        val summaries = repo.getSubjectSummaries()
+        assertTrue("notes_data fixtures must exist for sanitizer regression", fixturesRoot != null)
+        val chapterFiles = fixturesRoot!!.walkTopDown().filter { src ->
+            src.isFile && src.extension == "json" &&
+                src.parentFile?.name != "practice_bank" &&
+                Regex("ch\\d+\\.json").matches(src.name)
+        }.sortedBy { it.path }
         var totalChaptersChecked = 0
-
-        summaries.forEach { summary ->
-            val full = repo.getSubjectFull(summary.id)
-            assertEquals(
-                "Loaded chapters count must match seeded fixtures for ${summary.id}",
-                minOf(2, summary.chapterSummaries.size),
-                full.chapters.size
+        chapterFiles.forEach { src ->
+            val rel = src.relativeTo(fixturesRoot!!).path.replace('\\', '/')
+            val chapter = JSONObject(src.readText(Charsets.UTF_8))
+            val html = chapter.optString("fullNotesHtml")
+            if (html.isBlank()) return@forEach
+            totalChaptersChecked++
+            val sanitizedHtml = PrintMathSanitizer.sanitizeMathHtml(html)
+            assertFalse(
+                "$rel leaked escaped <sup>",
+                sanitizedHtml.contains("&lt;sup&gt;", ignoreCase = true)
             )
-            full.chapters.forEach { ch ->
-                totalChaptersChecked++
-                val sanitizedHtml = PrintMathSanitizer.sanitizeMathHtml(ch.fullNotesHtml)
+            assertFalse(
+                "$rel leaked escaped math-vec",
+                sanitizedHtml.contains("&lt;span class=&quot;math-vec", ignoreCase = true)
+            )
+            val mcqs = chapter.optJSONArray("mcqs")
+            if (mcqs != null && mcqs.length() > 0) {
+                val qHtml = PrintMathSanitizer.escapeHtml(mcqs.optJSONObject(0).optString("question"))
                 assertFalse(
-                    "${summary.id} Ch${ch.id} leaked escaped <sup>",
-                    sanitizedHtml.contains("&lt;sup&gt;", ignoreCase = true)
+                    "$rel MCQ1 leaked escaped <sup>",
+                    qHtml.contains("&lt;sup&gt;", ignoreCase = true)
                 )
                 assertFalse(
-                    "${summary.id} Ch${ch.id} leaked escaped math-vec",
-                    sanitizedHtml.contains("&lt;span class=&quot;math-vec", ignoreCase = true)
+                    "$rel MCQ1 leaked escaped math-vec",
+                    qHtml.contains("&lt;span class=&quot;math-vec", ignoreCase = true)
                 )
-                if (ch.mcqs.isNotEmpty()) {
-                    val qHtml = PrintMathSanitizer.escapeHtml(ch.mcqs.first().question)
-                    assertFalse(
-                        "${summary.id} Ch${ch.id} MCQ1 leaked escaped <sup>",
-                        qHtml.contains("&lt;sup&gt;", ignoreCase = true)
-                    )
-                    assertFalse(
-                        "${summary.id} Ch${ch.id} MCQ1 leaked escaped math-vec",
-                        qHtml.contains("&lt;span class=&quot;math-vec", ignoreCase = true)
-                    )
-                }
             }
         }
         assertTrue("Expected at least 140 chapters verified, checked $totalChaptersChecked", totalChaptersChecked >= 140)
     }
+
 
     @Test
     fun roleChromeHidesStudentBarsInAdminModeAndRestoresInStudentView() {

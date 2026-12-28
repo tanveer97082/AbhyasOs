@@ -9,11 +9,14 @@ import android.widget.Toast
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.appcompat.app.AppCompatActivity
 import androidx.lifecycle.lifecycleScope
+import com.google.android.material.dialog.MaterialAlertDialogBuilder
 import com.abhyasos.prep.databinding.ActivitySettingsBinding
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
+import java.io.ByteArrayOutputStream
 import java.io.File
+import org.json.JSONObject
 
 /**
  * Compact, Multi-Theme Settings screen for AbhyasOS:
@@ -28,6 +31,9 @@ class SettingsActivity : AppCompatActivity() {
     internal var latestRelease: GitHubReleaseInfo? = null
     internal var pendingInstallApkFile: File? = null
     internal var isUpdatingToggleUi: Boolean = false
+    // Retains the native admin (Master Owner) control panel scroll position so
+    // reopening the panel after rotation/back navigation restores the last scroll.
+    internal var adminPanelScrollY: Int = 0
 
     internal val subjectCatalog = listOf(
         Triple("biology", "जीव विज्ञान (Biology)", "Biology (जीव विज्ञान)"),
@@ -142,6 +148,83 @@ class SettingsActivity : AppCompatActivity() {
         }
     }
 
+    internal val backupServerRestoreLauncher = registerForActivityResult(
+        ActivityResultContracts.OpenDocument()
+    ) { uri ->
+        if (uri != null) lifecycleScope.launch {
+            try {
+                val raw = withContext(Dispatchers.IO) {
+                    contentResolver.openInputStream(uri)?.use { input ->
+                        val maxBytes = 5 * 1024 * 1024
+                        val out = ByteArrayOutputStream()
+                        val buf = ByteArray(8192)
+                        var total = 0
+                        while (true) {
+                            val read = input.read(buf)
+                            if (read == -1) break
+                            require(total <= maxBytes) { "Backup file exceeds 5 MB limit." }
+                            out.write(buf, 0, read)
+                            total += read
+                        }
+                        out.toString(Charsets.UTF_8.name())
+                    } ?: throw IllegalStateException("Could not read the selected backup.")
+                }
+                val parsed = JSONObject(raw)
+                val sections = mutableListOf<String>()
+                val preview = mutableListOf<String>()
+                val manifest = parsed.optJSONObject("manifest")
+                val sectionsArr = manifest?.optJSONArray("sections")
+                if (sectionsArr != null) {
+                    for (i in 0 until sectionsArr.length()) {
+                        val s = sectionsArr.optString(i)
+                        if (listOf("database", "settings", "notes_content", "media", "layouts", "theme").contains(s)) {
+                            sections.add(s)
+                            preview.add("$s: ${serverBackupSectionCount(parsed, s)} item(s)")
+                        }
+                    }
+                } else {
+                    val tables = parsed.optJSONObject("tables")
+                    if (tables != null) {
+                        val keys = tables.keys()
+                        while (keys.hasNext()) {
+                            val k = keys.next()
+                            if (listOf("users", "role_permissions", "site_settings", "teams", "content_reports", "admin_audit_logs").contains(k)) {
+                                sections.add("database.$k")
+                                preview.add("$k: ${tables.optJSONArray(k)?.length() ?: 0} row(s)")
+                            }
+                        }
+                    }
+                }
+                if (sections.isEmpty()) {
+                    Toast.makeText(this@SettingsActivity, "No restorable sections found in the backup.", Toast.LENGTH_LONG).show()
+                    return@launch
+                }
+                MaterialAlertDialogBuilder(this@SettingsActivity)
+                    .setTitle("📥 Confirm Server Restore?")
+                    .setMessage("This will restore the server backup sections:\n${sections.joinToString(prefix = "\n• ")}\n\n${preview.joinToString("\n")}")
+                    .setNegativeButton("Cancel", null)
+                    .setPositiveButton("Restore") { _, _ ->
+                        lifecycleScope.launch {
+                            try {
+                                val res = AdminPanelManager.importBackup(this@SettingsActivity, raw, sections)
+                                Toast.makeText(
+                                    this@SettingsActivity,
+                                    if (res.isSuccess) "✓ Server backup restored." else "Restore failed: ${res.exceptionOrNull()?.message}",
+                                    Toast.LENGTH_LONG
+                                ).show()
+                            } catch (ex: Exception) {
+                                Toast.makeText(this@SettingsActivity, "Restore failed: ${ex.message ?: "unknown error"}", Toast.LENGTH_LONG).show()
+                            }
+                        }
+                    }
+                    .show()
+            } catch (ex: Exception) {
+                Log.e("SettingsActivity", "Could not restore server backup", ex)
+                Toast.makeText(this@SettingsActivity, "Backup is invalid or could not be restored.", Toast.LENGTH_LONG).show()
+            }
+        }
+    }
+
     override fun onCreate(savedInstanceState: Bundle?) {
         AppPreferences.applyNightMode(AppPreferences.getThemeMode(this))
         super.onCreate(savedInstanceState)
@@ -195,6 +278,26 @@ class SettingsActivity : AppCompatActivity() {
             Log.e("SettingsActivity", "$action failed", ex)
             Toast.makeText(this, "$action could not be completed. Please try again.", Toast.LENGTH_LONG).show()
         }
+    }
+
+    /**
+     * Counts the items in a server backup section, used for the restore preview.
+     */
+    private fun serverBackupSectionCount(parsed: JSONObject, section: String): Int = when (section) {
+        "database" -> {
+            val db = parsed.optJSONObject("database") ?: JSONObject()
+            var total = 0
+            val keys = db.keys()
+            while (keys.hasNext()) {
+                total += (db.optJSONArray(keys.next())?.length() ?: 0)
+            }
+            total
+        }
+        "settings", "theme" -> parsed.optJSONObject(section)?.length() ?: 0
+        "layouts" -> 1
+        "notes_content" -> parsed.optJSONObject("notes_content")?.length() ?: 0
+        "media" -> parsed.optJSONArray("media")?.length() ?: 0
+        else -> 0
     }
 
 }

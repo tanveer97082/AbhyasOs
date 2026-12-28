@@ -165,7 +165,6 @@ class MainActivity : AppCompatActivity() {
     internal val webViewAssetLoader: WebViewAssetLoader by lazy {
         WebViewAssetLoader.Builder()
             .addPathHandler("/assets/", WebViewAssetLoader.AssetsPathHandler(this))
-            .addPathHandler("/${APP_ASSETS_HOST}/", WebViewAssetLoader.NetworkPathHandler(APP_ASSETS_HOST))
             .build()
     }
 
@@ -1703,52 +1702,6 @@ class MainActivity : AppCompatActivity() {
         }
 
         @JavascriptInterface
-        fun isNetworkMetered(): Boolean {
-            if (!isTrustedBridgeWebViewSync(hostWebView)) return false
-            return ClassBundleManager.isActiveNetworkMetered(this@MainActivity)
-        }
-
-        @JavascriptInterface
-        fun downloadClassBundle(bundleId: String?, baseUrl: String?, catalogVersion: String?, filesJson: String?) {
-            downloadClassBundle(bundleId, baseUrl, catalogVersion, filesJson, false)
-        }
-
-        @JavascriptInterface
-        fun downloadClassBundle(
-            bundleId: String?,
-            baseUrl: String?,
-            catalogVersion: String?,
-            filesJson: String?,
-            allowMetered: Boolean
-        ) {
-            if (!isTrustedBridgeWebViewSync(hostWebView, requiredTabId = R.id.nav_dashboard)) return
-            bridgeDownloadClassBundle(bundleId, baseUrl, catalogVersion, filesJson, allowMetered)
-        }
-
-        @JavascriptInterface
-        fun cancelClassBundleDownload() {
-            ClassBundleManager.cancelDownload()
-        }
-
-        @JavascriptInterface
-        fun readClassBundleText(bundleId: String?, relPath: String?): String {
-            if (!isTrustedBridgeWebViewSync(hostWebView)) return ""
-            return ClassBundleManager.readBundleText(this@MainActivity, bundleId.orEmpty(), relPath.orEmpty()) ?: ""
-        }
-
-        @JavascriptInterface
-        fun deleteClassBundle(bundleId: String?): Boolean {
-            if (!isTrustedBridgeWebViewSync(hostWebView, requiredTabId = R.id.nav_dashboard)) return false
-            return ClassBundleManager.deleteBundle(this@MainActivity, bundleId.orEmpty())
-        }
-
-        @JavascriptInterface
-        fun classBundleRecordJson(bundleId: String?): String {
-            if (!isTrustedBridgeWebViewSync(hostWebView)) return ""
-            return ClassBundleManager.recordJson(this@MainActivity, bundleId.orEmpty())
-        }
-
-        @JavascriptInterface
         fun setStudentName(name: String?) {
             if (!isTrustedBridgeWebViewSync(hostWebView, requiredTabId = R.id.nav_dashboard)) return
             AppPreferences.setStudentName(this@MainActivity, name?.trim().orEmpty().take(36))
@@ -2003,6 +1956,53 @@ class MainActivity : AppCompatActivity() {
             runOnUiThread {
                 if (!isTrustedBridgeWebView(hostWebView, requiredTabId = R.id.nav_dashboard)) return@runOnUiThread
                 bridgeAdminFetchCustomRoles(callbackId)
+            }
+        }
+
+        @JavascriptInterface
+        fun adminFetchChapterNotes(classId: String?, subjectId: String?, chapterId: Int, callbackId: String?) {
+            runOnUiThread {
+                if (!isTrustedBridgeWebView(hostWebView, requiredTabId = R.id.nav_dashboard)) return@runOnUiThread
+                bridgeAdminFetchChapterNotes(classId, subjectId, chapterId, callbackId)
+            }
+        }
+
+        @JavascriptInterface
+        fun adminSaveChapterNotes(payloadJson: String?, callbackId: String?) {
+            val safeCb = callbackId.orEmpty().trim().take(64).ifBlank { "admin_chapter_notes" }
+            runVerifiedAdminAction(
+                confirmTitle = "Save Chapter Notes",
+                confirmMessage = "Publish these chapter notes to the PHP server?",
+                positiveLabel = "Save",
+                onCancelled = {
+                    val cancelledJson = JSONObject()
+                        .put("ok", false)
+                        .put("op", "save")
+                        .put("cancelled", true)
+                        .put("error", "Action cancelled or denied.")
+                        .toString()
+                    broadcastJsEvent(
+                        "if (window.onNativeAdminChapterNotesResult) window.onNativeAdminChapterNotesResult(${JSONObject.quote(safeCb)}, ${JSONObject.quote(cancelledJson)});"
+                    )
+                }
+            ) {
+                bridgeAdminSaveChapterNotes(payloadJson, callbackId)
+            }
+        }
+
+        @JavascriptInterface
+        fun adminFetchContentStatus(classId: String?, subjectId: String?, chapterId: Int, callbackId: String?) {
+            runOnUiThread {
+                if (!isTrustedBridgeWebView(hostWebView, requiredTabId = R.id.nav_dashboard)) return@runOnUiThread
+                bridgeAdminFetchContentStatus(classId, subjectId, chapterId, callbackId)
+            }
+        }
+
+        @JavascriptInterface
+        fun adminUpdateContentStatus(classId: String?, subjectId: String?, chapterId: Int, newStatus: String?, publishAt: String?, callbackId: String?) {
+            runOnUiThread {
+                if (!isTrustedBridgeWebView(hostWebView, requiredTabId = R.id.nav_dashboard)) return@runOnUiThread
+                bridgeAdminUpdateContentStatus(classId, subjectId, chapterId, newStatus, publishAt, callbackId)
             }
         }
     }

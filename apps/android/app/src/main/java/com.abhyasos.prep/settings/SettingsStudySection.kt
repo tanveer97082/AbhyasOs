@@ -1,9 +1,11 @@
 package com.abhyasos.prep
 
+import android.app.TimePickerDialog
 import android.text.InputType
 import android.widget.EditText
 import android.widget.Toast
 import com.google.android.material.dialog.MaterialAlertDialogBuilder
+import java.util.Calendar
 
 internal fun SettingsActivity.setupStudyPreferencesCard() {
     binding.cardStudyPrefs.btnEditStudentName.setOnClickListener {
@@ -175,6 +177,53 @@ internal fun SettingsActivity.setupReadingPreferences() {
     binding.cardReadingPrefs.switchHapticFeedback.isChecked = AppPreferences.isHapticFeedbackEnabled(this)
     binding.cardReadingPrefs.switchHapticFeedback.setOnCheckedChangeListener { _, checked ->
         AppPreferences.setHapticFeedbackEnabled(this, checked)
+    }
+
+    // ---- Notification controls (Phase 8.4) ----
+    val notifSwitch = binding.cardReadingPrefs.switchNotificationsEnabled
+    notifSwitch.isChecked = AppPreferences.isNotificationsEnabled(this)
+    notifSwitch.setOnCheckedChangeListener { _, checked ->
+        AppPreferences.setNotificationsEnabled(this, checked)
+        val isEn = AppPreferences.getStudyMedium(this) == StudyMedium.ENGLISH
+        Toast.makeText(
+            this,
+            if (checked) (if (isEn) "Notifications enabled" else "सूचनाएँ चालू की गईं")
+            else (if (isEn) "Notifications disabled" else "सूचनाएँ बंद कर दी गईं"),
+            Toast.LENGTH_SHORT
+        ).show()
+    }
+
+    fun showTimePicker(btn: android.widget.Button, initial: String, onSet: (String) -> Unit) {
+        val calendar = Calendar.getInstance()
+        var hour = calendar.get(Calendar.HOUR_OF_DAY)
+        var minute = 0
+        if (initial.contains(":")) {
+            val parts = initial.split(":")
+            hour = parts[0].toIntOrNull() ?: hour
+            minute = parts[1].toIntOrNull() ?: minute
+        }
+        TimePickerDialog(this, { _, selectedHour, selectedMinute ->
+            val time = String.format("%02d:%02d", selectedHour, selectedMinute)
+            btn.text = time
+            onSet(time)
+        }, hour, minute, true).show()
+    }
+
+    binding.cardReadingPrefs.btnQuietHoursStart.text = AppPreferences.getNotificationQuietStart(this).takeIf { it.isNotEmpty() } ?: binding.cardReadingPrefs.btnQuietHoursStart.text
+    binding.cardReadingPrefs.btnQuietHoursEnd.text = AppPreferences.getNotificationQuietEnd(this).takeIf { it.isNotEmpty() } ?: binding.cardReadingPrefs.btnQuietHoursEnd.text
+    binding.cardReadingPrefs.btnQuietHoursStart.setOnClickListener {
+        runUiSafely("Quiet hours start") {
+            showTimePicker(binding.cardReadingPrefs.btnQuietHoursStart, AppPreferences.getNotificationQuietStart(this)) { t ->
+                AppPreferences.setNotificationQuietStart(this, t)
+            }
+        }
+    }
+    binding.cardReadingPrefs.btnQuietHoursEnd.setOnClickListener {
+        runUiSafely("Quiet hours end") {
+            showTimePicker(binding.cardReadingPrefs.btnQuietHoursEnd, AppPreferences.getNotificationQuietEnd(this)) { t ->
+                AppPreferences.setNotificationQuietEnd(this, t)
+            }
+        }
     }
 }
 

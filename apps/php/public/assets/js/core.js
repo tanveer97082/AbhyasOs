@@ -4,13 +4,16 @@
 // === core/01-state-i18n.js ===
 // Persistent login uses HttpOnly PHP session cookies + CSRF header (no tokens stored in web storage).
 let authToken = null;
-let csrfToken = null;
+let csrfToken = document.querySelector('meta[name="csrf-token"]')?.getAttribute('content') || null;
 let currentUser = null;
 let medium = 'en';
 try { medium = localStorage.getItem('abhyas_lang') === 'hi' ? 'hi' : 'en'; } catch { /* ignore */ }
 
 const VALID_THEMES = ['light', 'dark', 'sepia', 'editorial', 'midnight', 'cyber', 'eye-shield'];
 const DARK_THEMES = new Set(['dark', 'midnight', 'cyber', 'eye-shield']);
+const TEXT_SCALE_KEY = 'abhyas_text_scale';
+const TEXT_SCALES = ['0.90', '1.00', '1.125', '1.25'];
+const NOTIFICATIONS_KEY = 'abhyas_notifications';
 const THEME_META_COLORS = {
   light: '#10B981',
   dark: '#09090b',
@@ -59,7 +62,7 @@ const I18N = {
     heroTitle: 'Focused Study, Topic-Scoped Practice & Timed CBT Mocks',
     heroLead: 'Browse bilingual Class 6–12 BSEB & CBSE notes, practice only the MCQs tied to your current topic and exam tier, and run shared team mock tests with server-side scoring.',
     heroNotes: 'Open Notes Reader', heroCbt: 'Start CBT Exam', heroTeam: 'Join Team Hub',
-    browseSubjects: 'Browse Subjects', quickRevision: 'Quick Revision', recentCbt: 'Recent CBT Attempts',
+    browseSubjects: 'Browse Subjects', quickRevision: 'Quick Revision', recentCbt: 'Recent CBT Attempts', continueLearning: 'Continue Learning', continueEmpty: 'No recent chapter. Start reading from Notes.', resumeChapter: 'Resume Chapter',
     notesTitle: 'Notes Reader & Scoped Practice', cbtTitle: 'CBT Exam Studio',
     fcTitle: 'Formula Pocket & Flashcards', revTitle: 'Mistake Book & Revision Hub',
     anaTitle: 'Test History & Analytics', feedsTitle: 'Official Notices, Feeds & Ebooks',
@@ -132,7 +135,7 @@ const I18N = {
     heroTitle: 'केंद्रित अध्ययन, टॉपिक-आधारित अभ्यास और CBT मॉक टेस्ट',
     heroLead: 'कक्षा 6–12 BSEB व CBSE के हिंदी/अंग्रेज़ी नोट्स पढ़ें, केवल चुने हुए टॉपिक और परीक्षा स्तर के प्रश्न हल करें, और सर्वर-आधारित स्कोरिंग के साथ टीम टेस्ट दें।',
     heroNotes: 'नोट्स रीडर खोलें', heroCbt: 'CBT टेस्ट शुरू करें', heroTeam: 'टीम हब से जुड़ें',
-    browseSubjects: 'विषय देखें', quickRevision: 'त्वरित रिवीज़न', recentCbt: 'हाल के CBT प्रयास',
+    browseSubjects: 'विषय देखें', quickRevision: 'त्वरित रिवीज़न', recentCbt: 'हाल के CBT प्रयास', continueLearning: 'सीखना जारी रखें', continueEmpty: 'अभी तक कोई अध्याय नहीं पढ़ा गया। नोट्स से पढ़ना शुरू करें।', resumeChapter: 'अध्याय फिर से शुरू करें',
     notesTitle: 'नोट्स रीडर और टॉपिक अभ्यास', cbtTitle: 'CBT परीक्षा स्टूडियो',
     fcTitle: 'फ़ॉर्मूला पॉकेट और फ़्लैशकार्ड', revTitle: 'मिस्टेक बुक और रिवीज़न हब',
     anaTitle: 'टेस्ट इतिहास और एनालिटिक्स', feedsTitle: 'आधिकारिक सूचनाएँ और ईबुक',
@@ -531,6 +534,17 @@ function applyTheme(theme, silent = false) {
   }
 }
 
+function applyTextScale(scale) {
+  try {
+    const s = String(scale || '1');
+    if (!TEXT_SCALES.includes(s)) s = '1.00';
+    document.documentElement.style.setProperty('--abhyas-text-scale', s);
+    localStorage.setItem(TEXT_SCALE_KEY, s);
+    const sel = document.getElementById('settingsTextScale');
+    if (sel) sel.value = s;
+  } catch { /* ignore */ }
+}
+
 function applyGlobalLang() {
   document.documentElement.lang = medium;
   const lbl = document.getElementById('globalLangLabel');
@@ -794,6 +808,101 @@ function getFirebaseAuth() {
   return window.firebase.auth();
 }
 
+async function completeFirebaseLogin(payload) {
+  setStatus('authStatus', tr('googleVerifying'));
+  const res = await api('/api/auth/firebase-login', {
+    method: 'POST',
+    body: payload,
+  });
+  authToken = res.token || null;
+  currentUser = res.user || null;
+  if (currentUser?.student_class && typeof applyClassSelection === 'function') {
+    applyClassSelection(currentUser.student_class);
+  }
+  updateSessionUi();
+  closeAuthModal();
+  try { window.google?.accounts?.id?.cancel(); } catch { /* ignore */ }
+  toast(tr('googleSuccess'), 'ok');
+  window.dispatchEvent(new CustomEvent('abhyas:auth', { detail: { user: currentUser } }));
+  if (document.body.dataset.page === 'dashboard' && typeof initDashboard === 'function') {
+    initDashboard();
+  }
+  return res;
+}
+
+async function handleFirebaseRedirectResult() {
+  const fbAuth = getFirebaseAuth();
+  if (!fbAuth || typeof fbAuth.getRedirectResult !== 'function') return false;
+  try {
+    const result = await fbAuth.getRedirectResult();
+    if (result?.user) {
+      const idToken = await result.user.getIdToken();
+      if (idToken) {
+        await completeFirebaseLogin({ idToken });
+        return true;
+      }
+    }
+  } catch (err) {
+    if (err?.message) toast(err.message, 'error');
+  }
+  return false;
+}
+
+let googleOneTapInitialized = false;
+function initGoogleOneTap() {
+  if (googleOneTapInitialized || currentUser) return;
+  const modal = document.getElementById('authModal');
+  const enabled = modal?.dataset.googleOneTap === '1';
+  const clientId = String(modal?.dataset.googleClientId || '').trim();
+  if (!enabled || !clientId) return;
+
+  let attempts = 0;
+  const tryBoot = () => {
+    if (currentUser || googleOneTapInitialized) return;
+    const gsi = window.google?.accounts?.id;
+    if (!gsi) {
+      attempts += 1;
+      if (attempts < 25) setTimeout(tryBoot, 200);
+      return;
+    }
+    googleOneTapInitialized = true;
+    try {
+      gsi.initialize({
+        client_id: clientId,
+        auto_select: false,
+        cancel_on_tap_outside: true,
+        context: 'signin',
+        use_fedcm_for_prompt: true,
+        callback: async (response) => {
+          const googleIdToken = String(response?.credential || '').trim();
+          if (!googleIdToken || currentUser) return;
+          try {
+            const fbAuth = getFirebaseAuth();
+            if (fbAuth && window.firebase?.auth?.GoogleAuthProvider?.credential) {
+              try {
+                const cred = window.firebase.auth.GoogleAuthProvider.credential(googleIdToken);
+                const fbRes = await fbAuth.signInWithCredential(cred);
+                const idToken = await fbRes.user.getIdToken();
+                await completeFirebaseLogin({ idToken, googleIdToken });
+                return;
+              } catch {
+                // Fall back to direct backend token verification below
+              }
+            }
+            await completeFirebaseLogin({ googleIdToken });
+          } catch (err) {
+            toast(err?.message || tr('googleError'), 'error');
+          }
+        },
+      });
+      gsi.prompt();
+    } catch {
+      googleOneTapInitialized = false;
+    }
+  };
+  tryBoot();
+}
+
 function openAuthModal() {
   const modal = document.getElementById('authModal');
   if (!modal || !modal.hidden) return;
@@ -995,26 +1104,28 @@ function initChrome() {
       const provider = new window.firebase.auth.GoogleAuthProvider();
       provider.addScope('email');
       provider.addScope('profile');
+      provider.setCustomParameters({ prompt: 'select_account' });
       const result = await fbAuth.signInWithPopup(provider);
       const idToken = await result.user.getIdToken();
-      setStatus('authStatus', tr('googleVerifying'));
-      const res = await api('/api/auth/firebase-login', {
-        method: 'POST',
-        body: { idToken },
-      });
-      authToken = res.token || null;
-      currentUser = res.user || null;
-      if (currentUser?.student_class && typeof applyClassSelection === 'function') {
-        applyClassSelection(currentUser.student_class);
-      }
-      updateSessionUi();
-      closeAuthModal();
-      toast(tr('googleSuccess'), 'ok');
-      window.dispatchEvent(new CustomEvent('abhyas:auth', { detail: { user: currentUser } }));
-      if (document.body.dataset.page === 'dashboard' && typeof initDashboard === 'function') {
-        initDashboard();
-      }
+      await completeFirebaseLogin({ idToken });
     } catch (err) {
+      const code = err?.code || '';
+      if (
+        code === 'auth/popup-blocked'
+        || code === 'auth/operation-not-supported-in-this-environment'
+        || code === 'auth/cancelled-popup-request'
+      ) {
+        try {
+          const provider = new window.firebase.auth.GoogleAuthProvider();
+          provider.addScope('email');
+          provider.addScope('profile');
+          await fbAuth.signInWithRedirect(provider);
+          return;
+        } catch (redirErr) {
+          setStatus('authStatus', redirErr?.message || tr('googleError'), 'error');
+          return;
+        }
+      }
       setStatus('authStatus', err?.message || tr('googleError'), 'error');
     } finally {
       if (googleBtn) googleBtn.disabled = false;
@@ -1464,6 +1575,7 @@ async function initDashboard() {
   loadSubjects();
   loadExamCountdown();
   hydrateApkCards();
+  initContinueLearning();
 
   if (!authToken && !currentUser) {
     if (historyBox) historyBox.textContent = tr('dashHistoryGuest');
@@ -1509,6 +1621,37 @@ async function initDashboard() {
   } catch (_err) {
     if (historyBox) historyBox.textContent = tr('dashHistoryError');
   }
+}
+
+// ---------------- Continue Learning (Phase 8.4) ----------------
+// Resumes the last chapter the learner read, stored in localStorage (guest or signed-in).
+function initContinueLearning() {
+  const section = document.getElementById('dashContinueSection');
+  const empty = document.getElementById('dashContinueEmpty');
+  const content = document.getElementById('dashContinueContent');
+  const meta = document.getElementById('dashContinueMeta');
+  const btn = document.getElementById('dashContinueBtn');
+  if (!section || !empty || !content || !meta || !btn) return;
+  let pos = null;
+  try {
+    const raw = localStorage.getItem('abhyas_continue');
+    pos = raw ? JSON.parse(raw) : null;
+    if (pos && (!pos.chapterId && pos.chapterId !== 0)) pos = null;
+  } catch { pos = null; }
+  if (!pos) {
+    section.hidden = true;
+    return;
+  }
+  const isHi = medium === 'hi';
+  const clsLabel = pos.classId || pos.class || '';
+  const subjLabel = pos.subjectId || '';
+  const chLabel = pos.chapterTitle || `Chapter ${pos.chapterId}`;
+  const langTag = pos.lang === 'hi' ? ' · हिंदी' : '';
+  meta.textContent = `${clsLabel} · ${subjLabel} · ${chLabel}${langTag}`;
+  btn.href = `/notes?class=${encodeURIComponent(pos.classId || pos.class || 'class12')}&subject=${encodeURIComponent(pos.subjectId || '')}&chapter=${encodeURIComponent(String(pos.chapterId || '1'))}`;
+  empty.hidden = true;
+  content.hidden = false;
+  section.hidden = false;
 }
 
 // === core/05-team-settings.js ===
@@ -1803,6 +1946,70 @@ function initSettings() {
     settingsThemeSel.value = currentTheme;
     settingsThemeSel.addEventListener('change', (e) => {
       applyTheme(e.target.value);
+    });
+  }
+
+  // ---- Text size (Phase 8.4) ----
+  const settingsTextScale = document.getElementById('settingsTextScale');
+  if (settingsTextScale) {
+    try {
+      const savedScale = localStorage.getItem(TEXT_SCALE_KEY) || '1.00';
+      applyTextScale(savedScale);
+    } catch { /* ignore */ }
+    settingsTextScale.addEventListener('change', (e) => {
+      applyTextScale(e.target.value);
+      const isHi = medium === 'hi';
+      toast(isHi ? 'टेक्स्ट साइज़ लागू किया गया।' : 'Text size applied.', 'info');
+    });
+  }
+
+  // ---- Notification preferences (Phase 8.4) ----
+  const notifyReminders = document.getElementById('notifyReminders');
+  const notifyRemindersValue = document.getElementById('notifyRemindersValue');
+  const notifyQuietStart = document.getElementById('notifyQuietStart');
+  const notifyQuietEnd = document.getElementById('notifyQuietEnd');
+  function readNotifications() {
+    try {
+      const raw = localStorage.getItem(NOTIFICATIONS_KEY);
+      if (raw) {
+        const n = JSON.parse(raw);
+        if (typeof n === 'object' && n !== null) return n;
+      }
+    } catch { /* ignore */ }
+    return { enabled: false, quietStart: '', quietEnd: '' };
+  }
+  function writeNotifications(n) {
+    try { localStorage.setItem(NOTIFICATIONS_KEY, JSON.stringify(n)); } catch { /* ignore */ }
+  }
+  function applyNotificationsUI(n) {
+    if (!notifyReminders) return;
+    notifyReminders.checked = !!n.enabled;
+    notifyRemindersValue.textContent = n.enabled ? (medium === 'hi' ? 'चालू' : 'On') : (medium === 'hi' ? 'बंद' : 'Off');
+    notifyRemindersValue.className = 'badge' + (n.enabled ? ' is-ok' : '');
+    if (notifyQuietStart) notifyQuietStart.value = n.quietStart || '';
+    if (notifyQuietEnd) notifyQuietEnd.value = n.quietEnd || '';
+  }
+  if (notifyReminders || notifyQuietStart || notifyQuietEnd) {
+    applyNotificationsUI(readNotifications());
+  }
+  if (notifyReminders) {
+    notifyReminders.addEventListener('change', (e) => {
+      const n = readNotifications();
+      n.enabled = e.target.checked;
+      writeNotifications(n);
+      applyNotificationsUI(n);
+      const isHi = medium === 'hi';
+      toast(n.enabled ? isHi ? 'रिमाइंडर चालू किए गए।' : 'Reminders turned on.' : isHi ? 'रिमाइंडर बंद किए गए।' : 'Reminders turned off.', 'info');
+    });
+  }
+  if (notifyQuietStart) {
+    notifyQuietStart.addEventListener('change', (e) => {
+      const n = readNotifications(); n.quietStart = e.target.value; writeNotifications(n);
+    });
+  }
+  if (notifyQuietEnd) {
+    notifyQuietEnd.addEventListener('change', (e) => {
+      const n = readNotifications(); n.quietEnd = e.target.value; writeNotifications(n);
     });
   }
 
@@ -2358,6 +2565,99 @@ async function registerServiceWorker() {
   } catch { /* ignore */ }
 }
 
+function matchExamTarget(clsId, targetExam) {
+  const t = String(targetExam || 'all').toLowerCase();
+  if (!t || t === 'all') return true;
+  const c = String(clsId || 'class12').toLowerCase();
+  if (c.includes('neet')) return ['neet', 'competitive', 'iiser_iat'].includes(t);
+  if (c.includes('jee')) return ['jee', 'competitive', 'iiser_iat'].includes(t);
+  if (c.includes('cbse')) return ['cbse', 'jee', 'neet', 'competitive'].includes(t);
+  if (c === 'class11' || c === 'class12') return ['bseb', 'jee', 'neet', 'competitive', 'iiser_iat'].includes(t);
+  if (/class(6|7|8|9|10)/.test(c)) return ['under10_entrance', 'bseb', 'cbse'].includes(t);
+  return true;
+}
+
+function showExamPopupBanner(item) {
+  const region = document.getElementById('appToastRegion');
+  if (!region || !item || region.querySelector('[data-exam-popup="1"]')) return;
+
+  const isHi = medium === 'hi';
+  const card = el('div', {
+    class: 'toast toast-update',
+    role: 'status',
+    'data-exam-popup': '1',
+  });
+  const textWrap = el('div', { class: 'toast-update-msg' });
+  const badge = el('strong', {
+    text: `${item.badge || 'Exam Alert'}${item.source ? ` • ${item.source}` : ''}: `,
+  });
+  const headline = el('span', { text: String(item.title || '').slice(0, 120) });
+  textWrap.appendChild(badge);
+  textWrap.appendChild(headline);
+
+  const actions = el('div', { class: 'toast-update-actions' });
+  if (item.url && /^https?:\/\//i.test(item.url)) {
+    const viewLink = el('a', {
+      href: item.url,
+      target: '_blank',
+      rel: 'noopener noreferrer',
+      class: 'btn btn-sm btn-primary toast-update-btn',
+      text: isHi ? 'खोलें' : 'View',
+    });
+    actions.appendChild(viewLink);
+  }
+  const dismissBtn = el('button', {
+    type: 'button',
+    class: 'btn btn-sm btn-ghost toast-update-dismiss',
+    'aria-label': isHi ? 'बंद करें' : 'Dismiss',
+    text: '×',
+  });
+
+  const markSeen = () => {
+    try {
+      const seen = JSON.parse(localStorage.getItem('abhyasos_seen_popup_ids') || '[]');
+      if (Array.isArray(seen) && item.id && !seen.includes(item.id)) {
+        seen.unshift(item.id);
+        localStorage.setItem('abhyasos_seen_popup_ids', JSON.stringify(seen.slice(0, 50)));
+      }
+    } catch { /* ignore */ }
+  };
+
+  dismissBtn.addEventListener('click', () => {
+    markSeen();
+    card.classList.remove('is-open');
+    setTimeout(() => card.remove(), 200);
+  });
+
+  actions.appendChild(dismissBtn);
+  card.appendChild(textWrap);
+  card.appendChild(actions);
+  region.appendChild(card);
+  requestAnimationFrame(() => card.classList.add('is-open'));
+}
+
+async function checkTargetedExamPopup() {
+  try {
+    const res = await fetch('/uploads/latest_notifications.json', { cache: 'no-cache' });
+    if (!res.ok) return;
+    const data = await res.json();
+    const items = Array.isArray(data?.items) ? data.items : [];
+    if (!items.length) return;
+
+    let seen = [];
+    try {
+      const parsed = JSON.parse(localStorage.getItem('abhyasos_seen_popup_ids') || '[]');
+      if (Array.isArray(parsed)) seen = parsed;
+    } catch { /* ignore */ }
+
+    const activeCls = (typeof currentClass !== 'undefined' && currentClass) || localStorage.getItem('abhyasos_class') || 'class12';
+    const match = items.find((it) => it && it.id && !seen.includes(it.id) && matchExamTarget(activeCls, it.target_exam));
+    if (match) {
+      showExamPopupBanner(match);
+    }
+  } catch { /* ignore offline or absent feed */ }
+}
+
 // Boot: restore persistent HttpOnly PHP session cookie automatically across page refreshes
 async function bootApp() {
   initChrome();
@@ -2368,6 +2668,7 @@ async function bootApp() {
   initCookieBanner();
   ensureUrduFontLoaded();
   registerServiceWorker();
+  setTimeout(checkTargetedExamPopup, 1500);
 
   const page = document.body.dataset.page;
   if (page === 'dashboard') initDashboard();
@@ -2390,6 +2691,12 @@ async function bootApp() {
     }
   } catch {
     // Guest session is expected when not logged in
+  }
+  if (!currentUser && typeof handleFirebaseRedirectResult === 'function') {
+    await handleFirebaseRedirectResult();
+  }
+  if (!currentUser && typeof initGoogleOneTap === 'function') {
+    initGoogleOneTap();
   }
   enforceGuestGate();
 }

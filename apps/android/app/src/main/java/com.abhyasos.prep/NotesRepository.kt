@@ -167,36 +167,9 @@ class NotesRepository(appOrActivityContext: Context) {
     private fun readCachedAsset(key: String, assetPath: String): String =
         assetCache.get(key) ?: readAsset(assetPath).also { assetCache.put(key, it) }
 
-    private fun bundleIdForPath(assetPath: String): String? {
-        // Mirrors portal JS portalBundleIdForPath (bundle catalog grouping).
-        val rel = assetPath.removePrefix("notes_data/")
-        if (rel == assetPath) return null
-        val seg = rel.substringBefore('/')
-        val coreFiles = setOf(
-            "subjects_index.json", "topic_taxonomy.json", "jee_official_feed.json",
-            "neet_official_feed.json", "bseb_2027_notices.json", "official_ebooks.json"
-        )
-        if (rel in coreFiles) return "core"
-        if (seg == "class12" || seg == "biology" || seg == "chemistry" || seg == "physics" ||
-            seg == "mathematics" || seg == "english" || seg == "hindi" || seg == "urdu" ||
-            rel == "subject_physics.json"
-        ) return "class12"
-        return when (seg) {
-            "practice_bank" -> "practice-bank"
-            "model_papers" -> "model-papers"
-            "neet_jee_bank" -> "neet-jee-bank"
-            "class6", "class7", "class8", "class9", "class10", "class11", "class12cbse" -> seg
-            else -> null
-        }
-    }
-
     private fun readAsset(assetPath: String): String {
-        // B5b seed-shrink: downloaded class packs in app-data take precedence;
-        // bundled assets are now core-only plus whatever shipped in this APK.
-        val bundleId = bundleIdForPath(assetPath)
-        if (bundleId != null) {
-            ClassBundleManager.readBundleText(context, bundleId, assetPath)?.let { return it }
-        }
+        // Direct-fetch mode: APK ships core-only assets; full chapter files
+        // are fetched on open by the portal from the PHP server.
         context.assets.open(assetPath).use { stream ->
             java.io.BufferedReader(java.io.InputStreamReader(stream, Charsets.UTF_8)).use { reader ->
                 return reader.readText()

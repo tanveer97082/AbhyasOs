@@ -80,6 +80,16 @@ use App\Support\Http;
         </select>
       </label>
       <label class="field">
+        <span>Text Size</span>
+        <div class="tier-seg-rail" role="group" aria-label="Text size">
+          <button type="button" class="tier-seg-btn" data-scale="0.90" title="90%">90%</button>
+          <button type="button" class="tier-seg-btn" data-scale="1.00" title="100%">100%</button>
+          <button type="button" class="tier-seg-btn" data-scale="1.125" title="112%">112%</button>
+          <button type="button" class="tier-seg-btn" data-scale="1.25" title="125%">125%</button>
+        </div>
+        <p class="muted" style="font-size:12px; margin:4px 0 0;">Scales reading text across the portal.</p>
+      </label>
+      <label class="field">
         <span>Phone</span>
         <input type="tel" name="phone" maxlength="30" placeholder="+91 ..." />
       </label>
@@ -125,6 +135,30 @@ use App\Support\Http;
     </div>
     <p id="profileMsg" class="muted" style="font-size:12.5px; margin:8px 0 0;"></p>
   </form>
+
+  <!-- Notification Preferences (Phase 8.4) -->
+  <section class="section" style="margin-top:26px;">
+    <div class="section-head"><h2>Notification Preferences</h2></div>
+    <div class="card stack">
+      <div class="field" style="display:flex; align-items:center; gap:10px; margin-bottom:10px;">
+        <input type="checkbox" id="notifyReminders" name="notifyReminders" class="checkbox" />
+        <label for="notifyReminders" style="flex:1; font-weight:600;">Study Reminders</label>
+        <span id="notifyRemindersValue" class="badge" style="font-size:11px;">Off</span>
+      </div>
+      <p class="muted" style="font-size:12.5px; margin:0 0 10px;">Opt-in reminders to keep up with your daily study goal.</p>
+      <div class="grid-2" style="margin-top:8px;">
+        <label class="field">
+          <span>Quiet Hours From</span>
+          <input type="time" name="notifyQuietStart" id="notifyQuietStart" />
+        </label>
+        <label class="field">
+          <span>Quiet Hours To</span>
+          <input type="time" name="notifyQuietEnd" id="notifyQuietEnd" />
+        </label>
+      </div>
+      <p class="muted" style="font-size:12px; margin:6px 0 0;">No reminders during your do-not-disturb window.</p>
+    </div>
+  </section>
 
   <!-- Password reset (self-service) -->
   <section class="section" style="margin-top:26px;">

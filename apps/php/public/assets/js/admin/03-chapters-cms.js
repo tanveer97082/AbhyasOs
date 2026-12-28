@@ -436,7 +436,7 @@ async function openImageInsertModal() {
           }
         },
       },
-        el('img', { src: f.url, alt: f.name, loading: 'lazy' }),
+        el('img', { src: f.url, alt: f.name, loading: 'lazy', decoding: 'async' }),
         el('span', { text: f.name.slice(0, 18) })
       ));
     }
@@ -611,12 +611,38 @@ async function loadChapterCms() {
     document.getElementById('cmsOverview').value = cmsChapterObj.overview || '';
     document.getElementById('cmsHtml').value = cmsChapterObj.fullNotesHtml || '';
     document.getElementById('cmsHtmlEn').value = cmsChapterObj.fullNotesHtmlEn || '';
-    document.getElementById('cmsStatus').value = cmsChapterObj.publishStatus === 'draft' ? 'draft' : 'published';
+    document.getElementById('cmsStatus').value = cmsChapterObj.publishStatus || 'draft';
+    // Show/hide the scheduled-publish field based on status
+    const pubField = document.getElementById('cmsPublishAtField');
+    if (pubField) pubField.hidden = cmsChapterObj.publishStatus !== 'scheduled';
+    if (cmsChapterObj.publishAt) {
+      const pubIn = document.getElementById('cmsPublishAt');
+      if (pubIn) pubIn.value = cmsChapterObj.publishAt.replace('T', ' ').replace(/\Z$/, '');
+    }
+    // Display reviewer info
+    const revInfo = document.getElementById('cmsReviewerInfo');
+    const hasReviewer = cmsChapterObj.reviewerId || cmsChapterObj.reviewerName;
+    if (revInfo) {
+      if (hasReviewer) {
+        const assignedAt = cmsChapterObj.reviewerAssignedAt ? ' (' + cmsChapterObj.reviewerAssignedAt + ')' : '';
+        revInfo.textContent = t('cms_review_assigned_to') + ': ' + (cmsChapterObj.reviewerName || cmsChapterObj.reviewerId) + assignedAt;
+        revInfo.hidden = false;
+      } else {
+        revInfo.textContent = t('cms_review_no_reviewer');
+        revInfo.hidden = false;
+      }
+    }
+    // Show/hide the review section based on whether the chapter is in the review flow
+    updateReviewUI();
     if (meta) meta.textContent = `${data.file} · ${(cmsChapterObj.mcqs || []).length} MCQs`;
+    document.getElementById('cmsReviewerId').value = cmsChapterObj.reviewerId || '';
+    document.getElementById('cmsReviewerName').value = cmsChapterObj.reviewerName || '';
+    document.getElementById('cmsReviewComment').value = cmsChapterObj.reviewComment || '';
+    toggleReviewSection(['in-review', 'approved', 'scheduled'].includes(cmsChapterObj.publishStatus));
     syncCodeGutter();
     updateCmsPreview(true);
 
-    const tax = await api(`/api/admin/content/taxonomy?class=${encodeURIComponent(cls)}&subject=${encodeURIComponent(subj)}`);
+    const tax = await api(`/api/admin/content/taxonomy?class=${encodeURIComponent(cls)}&subject=${encodeURIComponent(subj)}`).catch(() => ({ topics: {} }));
     cmsTaxSubjectKey = tax.subject || baseSubjectKey(subj);
     writeTaxJson(tax.topics || {});
     renderTaxonomyVisual();
@@ -625,6 +651,75 @@ async function loadChapterCms() {
     if (meta) meta.textContent = '';
     toast(err.message, 'error');
   }
+}
+
+// ---- Phase 7.2: Review Workflow UI ----
+let cmsReviewSectionVisible = false;
+
+function toggleReviewSection(show) {
+  const section = document.getElementById('cmsReviewSection');
+  if (!section) return;
+  cmsReviewSectionVisible = show !== undefined ? show : !cmsReviewSectionVisible;
+  section.style.display = cmsReviewSectionVisible ? '' : 'none';
+}
+
+async function chapterReview(action, payload = {}) {
+  const chId = Number(document.getElementById('cmsChapterId').value || document.getElementById('cmsChapterSelect').value || 1);
+  const body = {
+    class: document.getElementById('cmsClass').value,
+    subject: document.getElementById('cmsSubject').value,
+    chapterId: chId,
+    action,
+    ...payload,
+  };
+  const data = await api('/api/admin/content/chapter-review', { method: 'POST', body });
+  toast(data.message || t('cms_review_saved'), 'ok');
+  loadChapterCms();
+  return data;
+}
+
+function bindReviewWorkflowEvents() {
+  const statusSel = document.getElementById('cmsStatus');
+  if (statusSel) {
+    statusSel.addEventListener('change', () => {
+      const val = statusSel.value;
+      toggleReviewSection(val === 'in-review' || val === 'approved' || val === 'scheduled');
+    });
+  }
+
+  document.getElementById('cmsBtnAssignReviewer')?.addEventListener('click', async () => {
+    try {
+      await chapterReview('assign_reviewer', {
+        reviewerId: document.getElementById('cmsReviewerId').value.trim(),
+        reviewerName: document.getElementById('cmsReviewerName').value.trim(),
+      });
+    } catch (err) { toast(err.message || t('cms_review_error'), 'error'); }
+  });
+
+  document.getElementById('cmsBtnAddComment')?.addEventListener('click', async () => {
+    try {
+      await chapterReview('add_comment', {
+        comment: document.getElementById('cmsReviewComment').value.trim(),
+        reviewerId: document.getElementById('cmsReviewerId').value.trim(),
+      });
+    } catch (err) { toast(err.message || t('cms_review_error'), 'error'); }
+  });
+
+  document.getElementById('cmsBtnSchedulePublish')?.addEventListener('click', async () => {
+    try {
+      await chapterReview('schedule_publish', {
+        publishAt: document.getElementById('cmsPublishAt').value,
+      });
+    } catch (err) { toast(err.message || t('cms_review_error'), 'error'); }
+  });
+
+  document.getElementById('cmsBtnUnpublish')?.addEventListener('click', async () => {
+    const target = prompt(t('cms_action_unpublish') + ' (draft / archived)');
+    if (!target || !['draft', 'archived'].includes(target)) return;
+    try {
+      await chapterReview('unpublish', { status: target });
+    } catch (err) { toast(err.message || t('cms_review_error'), 'error'); }
+  });
 }
 
 function bindCmsTextareaHelpers(ta) {
@@ -645,6 +740,71 @@ function bindCmsTextareaHelpers(ta) {
       updateCmsPreview(false);
     }
   });
+}
+
+/**
+ * Show/hide the review workflow section and the scheduled-publish field based on
+ * the chapter's current status and the user's capabilities.
+ */
+function updateReviewUI() {
+  const status = document.getElementById('cmsStatus')?.value || 'published';
+  const reviewSection = document.getElementById('cmsReviewSection');
+  const pubField = document.getElementById('cmsPublishAtField');
+
+  // Show review section when the chapter is in the editorial flow (not draft/published)
+  const inReviewFlow = ['in-review', 'approved', 'scheduled', 'archived'].includes(status);
+  if (reviewSection) {
+    reviewSection.hidden = !inReviewFlow;
+  }
+
+  // Show publishAt field only when scheduled
+  if (pubField) {
+    pubField.hidden = status !== 'scheduled';
+  }
+
+  // Show/hide review action buttons based on capabilities
+  const btnAssign = document.getElementById('cmsBtnAssignReviewer');
+  const btnComment = document.getElementById('cmsBtnAddComment');
+  const btnSchedule = document.getElementById('cmsBtnSchedulePublish');
+  const btnUnpublish = document.getElementById('cmsBtnUnpublish');
+  const canAssign = can('chapters.review_assign');
+  const canApprove = can('chapters.review_approve');
+  const canSchedule = can('chapters.schedule_publish');
+  const canUnpublish = can('chapters.unpublish');
+  if (btnAssign) btnAssign.hidden = !canAssign;
+  if (btnComment) btnComment.hidden = !canApprove;
+  if (btnSchedule) btnSchedule.hidden = !canSchedule;
+  if (btnUnpublish) btnUnpublish.hidden = !canUnpublish;
+
+  // Disable status options the user cannot transition to
+  const statusSelect = document.getElementById('cmsStatus');
+  if (statusSelect) {
+    for (const opt of statusSelect.options) {
+      const to = opt.value;
+      if (to === status) { opt.disabled = false; continue; }
+      if (!ContentStatusIsValidTransitionJS(status, to)) {
+        opt.disabled = true;
+      } else {
+        opt.disabled = false;
+      }
+    }
+  }
+}
+
+/**
+ * Client-side mirror of ContentStatus::isValidTransition for UI enablement.
+ */
+function ContentStatusIsValidTransitionJS(from, to) {
+  const transitions = {
+    draft: ['in-review', 'trash'],
+    'in-review': ['draft', 'approved', 'trash'],
+    approved: ['published', 'scheduled', 'trash'],
+    scheduled: ['published', 'draft', 'trash'],
+    published: ['archived', 'trash'],
+    archived: ['published', 'trash'],
+    trash: ['draft'],
+  };
+  return transitions[from] && transitions[from].includes(to);
 }
 
 function bindCmsEvents() {
@@ -718,22 +878,89 @@ function bindCmsEvents() {
   document.getElementById('cmsSaveForm')?.addEventListener('submit', async (e) => {
     e.preventDefault();
     try {
+      const body = {
+        class: document.getElementById('cmsClass').value,
+        subject: document.getElementById('cmsSubject').value,
+        chapterId: Number(document.getElementById('cmsChapterSelect').value || document.getElementById('cmsChapterId').value || 1),
+        titleEnglish: document.getElementById('cmsTitleEn').value,
+        titleHindi: document.getElementById('cmsTitleHi').value,
+        overview: document.getElementById('cmsOverview').value,
+        fullNotesHtml: document.getElementById('cmsHtml').value,
+        fullNotesHtmlEn: document.getElementById('cmsHtmlEn').value,
+        status: document.getElementById('cmsStatus').value,
+      };
+      const changeSummary = document.getElementById('cmsChangeSummary')?.value?.trim();
+      if (changeSummary) body.changeSummary = changeSummary;
+      const reviewComment = document.getElementById('cmsReviewComment')?.value?.trim();
+      if (reviewComment) body.reviewComment = reviewComment;
+      const reviewerId = document.getElementById('cmsReviewerId')?.value?.trim();
+      if (reviewerId) body.reviewerId = reviewerId;
+      const reviewerName = document.getElementById('cmsReviewerName')?.value?.trim();
+      if (reviewerName) body.reviewerName = reviewerName;
       await api('/api/admin/content/chapter-notes', {
         method: 'POST',
-        body: {
-          class: document.getElementById('cmsClass').value,
-          subject: document.getElementById('cmsSubject').value,
-          chapterId: Number(document.getElementById('cmsChapterSelect').value || document.getElementById('cmsChapterId').value || 1),
-          titleEnglish: document.getElementById('cmsTitleEn').value,
-          titleHindi: document.getElementById('cmsTitleHi').value,
-          overview: document.getElementById('cmsOverview').value,
-          fullNotesHtml: document.getElementById('cmsHtml').value,
-          fullNotesHtmlEn: document.getElementById('cmsHtmlEn').value,
-          status: document.getElementById('cmsStatus').value,
-        },
+        body,
       });
       toast('Chapter notes saved.', 'ok');
     } catch (err) { toast(err.message, 'error'); }
+  });
+
+  // ---- Review workflow action buttons ----
+  async function reviewAction(action, extraBody = {}) {
+    const cls = document.getElementById('cmsClass').value;
+    const subj = document.getElementById('cmsSubject').value;
+    const chId = Number(document.getElementById('cmsChapterSelect').value || document.getElementById('cmsChapterId').value || 1);
+    try {
+      await api('/api/admin/content/chapter-review', {
+        method: 'POST',
+        body: { class: cls, subject: subj, chapterId: chId, action, ...extraBody },
+      });
+      toast('Review action completed.', 'ok');
+      loadChapterCms();
+    } catch (err) { toast(err.message, 'error'); }
+  }
+
+  document.getElementById('cmsBtnAssignReviewer')?.addEventListener('click', () => {
+    const reviewerId = document.getElementById('cmsReviewerId')?.value?.trim();
+    const reviewerName = document.getElementById('cmsReviewerName')?.value?.trim();
+    if (!reviewerId || !reviewerName) {
+      toast('Please enter both Reviewer ID and Reviewer Name.', 'error');
+      return;
+    }
+    reviewAction('assign_reviewer', { reviewerId, reviewerName });
+  });
+
+  document.getElementById('cmsBtnAddComment')?.addEventListener('click', () => {
+    const comment = document.getElementById('cmsReviewComment')?.value?.trim();
+    const reviewerId = document.getElementById('cmsReviewerId')?.value?.trim();
+    if (!comment || !reviewerId) {
+      toast('Please enter a comment and Reviewer ID.', 'error');
+      return;
+    }
+    reviewAction('add_comment', { comment, reviewerId });
+  });
+
+  document.getElementById('cmsBtnSchedulePublish')?.addEventListener('click', () => {
+    const publishAt = document.getElementById('cmsPublishAt')?.value?.trim();
+    if (!publishAt) {
+      toast('Please select a publish date/time.', 'error');
+      return;
+    }
+    reviewAction('schedule_publish', { publishAt });
+  });
+
+  document.getElementById('cmsBtnUnpublish')?.addEventListener('click', () => {
+    const target = prompt(t('cms_review_confirm_unpublish') + '\n\nEnter "draft" or "archived" to confirm:', 'draft');
+    if (target === 'draft' || target === 'archived') {
+      reviewAction('unpublish', { status: target });
+    } else if (target !== null) {
+      toast('Invalid target. Use "draft" or "archived".', 'error');
+    }
+  });
+
+  // Re-evaluate review UI when the status dropdown changes
+  document.getElementById('cmsStatus')?.addEventListener('change', () => {
+    updateReviewUI();
   });
 
   document.getElementById('cmsAddTopicBtn')?.addEventListener('click', () => {
@@ -771,4 +998,270 @@ function bindCmsEvents() {
       toast('Taxonomy saved.', 'ok');
     } catch (err) { toast(err.message, 'error'); }
   });
+
+  // ---- Bulk chapter action UI ----
+  function $(sel, parent = document) { return parent.querySelector(sel); }
+
+  function el(tag, attrs = {}, ...children) {
+    const e = document.createElement(tag);
+    if (attrs.class) e.className = attrs.class;
+    if (attrs.type) e.type = attrs.type;
+    if (attrs.id) e.id = attrs.id;
+    if (attrs.dataset) {
+      Object.keys(attrs.dataset).forEach((k) => { e.dataset[k] = attrs.dataset[k]; });
+    }
+    for (const child of children) {
+      const node = typeof child === 'string' ? document.createTextNode(child) : child;
+      e.appendChild(node);
+    }
+    return e;
+  }
+
+  function t(key) {
+    const dict = ADMIN_I18N[uiLang] || ADMIN_I18N.en;
+    return dict[key] ?? dict.en[key] ?? key;
+  }
+
+  function showToast(message, type = 'ok') {
+    const region = document.getElementById('wpToastRegion');
+    if (!region) return;
+    const typeClass = type === 'error' ? 'wp-btn-danger' : 'wp-btn-primary';
+    const icon = type === 'error' ? 'svgIcon("x")' : 'svgIcon("check-circle")';
+    const toast = el('div', { class: 'wp-toast', 'role': 'alert', 'aria-live': 'polite' },
+      el('span', { class: 'wp-toast-icon' }, icon),
+      el('span', { class: 'wp-toast-message' }, message)
+    );
+    region.appendChild(toast);
+    setTimeout(() => toast.remove(), 5000);
+  }
+
+  function svgIcon(name) {
+    const paths = {
+      'check-circle': '<path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/>',
+      x: '<line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>',
+    };
+    return (paths[name] || name);
+  }
+
+  async function bulkToggleChaptersStatus(e) {
+    e.preventDefault();
+    const btn = e.currentTarget;
+    const newStatus = btn.dataset.status; // draft|published|archived
+    const chapterSelect = $('#cmsChapterSelect');
+    const chapterIdInput = $('#cmsChapterId');
+    const selectedIds = [];
+
+    document.querySelectorAll('.chapter-bulk-check:checked').forEach((cb) => {
+      selectedIds.push(Number(cb.dataset.chapterId));
+    });
+
+    if (selectedIds.length === 0) {
+      showToast('Select at least one chapter.', 'error');
+      return;
+    }
+
+    try {
+      const data = await api('/api/admin/content/bulk-update-chapters', {
+        method: 'POST',
+        body: {
+          class: $('#cmsClass').value,
+          subject: $('#cmsSubject').value,
+          chapterIds: selectedIds,
+          updates: { status: newStatus },
+        },
+      });
+      const okCount = data.results.filter(r => r.ok).length;
+      const failCount = data.results.filter(r => !r.ok).length;
+      const msg = okCount > 0 ? `Updated ${okCount} chapter${okCount !== 1 ? 's' : ''}` : '';
+      if (failCount > 0) {
+        showToast(`${failCount} chapter${failCount !== 1 ? 's' : ''} failed.`, 'error');
+      }
+      if (msg) showToast(msg, 'ok');
+      loadChapterCms();
+    } catch (err) {
+      showToast(err.message, 'error');
+    }
+  }
+
+  async function bulkTagMCQsChapter() {
+    const chapterId = Number($('#cmsChapterId').value || $('#cmsChapterSelect').value || 1);
+    const topicId = $('#mcqBulkTopicSel')?.value || '';
+    const tier = $('#mcqBulkTierSel')?.value || '';
+
+    if (!topicId && !tier) {
+      showToast('Select a topicId or tier to apply.', 'error');
+      return;
+    }
+
+    const selectedIds = [];
+    document.querySelectorAll('.chapter-bulk-check:checked').forEach((cb) => {
+      selectedIds.push(Number(cb.dataset.chapterId));
+    });
+
+    if (selectedIds.length === 0) {
+      showToast('Select at least one chapter.', 'error');
+      return;
+    }
+
+    if (selectedIds.length > 1) {
+      showToast('MCQ bulk tagging supports one chapter at a time.', 'error');
+      return;
+    }
+
+    try {
+      const data = await api('/api/admin/content/bulk-tag-mcqs', {
+        method: 'POST',
+        body: {
+          class: $('#cmsClass').value,
+          subject: $('#cmsSubject').value,
+          chapterId: chapterId,
+          tags: [{ topicId, tier }],
+        },
+      });
+      showToast(` tagged ${data.updatedCount} MCQs.`, 'ok');
+      loadChapterCms();
+    } catch (err) {
+      showToast(err.message, 'error');
+    }
+  }
+
+  function bindBulkChapterEvents() {
+    // Bulk status toggle button
+    const bulkStatusBtn = $('#bulkStatusToggle');
+    if (bulkStatusBtn) {
+      bulkStatusBtn.addEventListener('click', bulkToggleChaptersStatus);
+    }
+
+    // Bulk MCQ tagger button
+    const bulkMCQBtn = $('#bulkTagMCQs');
+    if (bulkMCQBtn) {
+      bulkMCQBtn.addEventListener('click', bulkTagMCQsChapter);
+    }
+
+    // Select all checkbox
+    const selectAll = $('#mcqSelectPage');
+    if (selectAll) {
+      selectAll.addEventListener('change', (e) => {
+        document.querySelectorAll('.chapter-bulk-check').forEach((cb) => {
+          cb.checked = e.target.checked;
+        });
+        const count = document.querySelectorAll('.chapter-bulk-check:checked').length;
+        $('#mqSelectedCount').textContent = `${count} selected`;
+        $('#mcqBulkBar').hidden = count === 0;
+      });
+    }
+  }
+
+  // Add bulk action UI to the chapter editor panel
+  function addBulkChapterUI() {
+    const selectorBar = $('#cmsSelectorBar');
+    if (!selectorBar) return;
+
+    // Checkbox container
+    const checkboxWrap = el('div', { class: 'wp-checkbox-wrap' });
+    const selectAllInput = el('input', { type: 'checkbox', id: 'mcqSelectPage' });
+    const selectAllSpan = el('span', { class: 'wp-tabular', id: 'mqSelectedCount' }, '0 selected');
+    checkboxWrap.appendChild(selectAllInput);
+    checkboxWrap.appendChild(selectAllSpan);
+    selectorBar.appendChild(checkboxWrap);
+
+    // Bulk action bar
+    const bulkBar = el('div', { id: 'mcqBulkBar', class: 'wp-card wp-bulk-bar' });
+    bulkBar.hidden = true;
+
+    const bulkLabel = el('label', { class: 'wp-check' });
+    const bulkInput = el('input', { type: 'checkbox' });
+    const bulkSpan = el('span', { class: 'wp-tabular' }, '0 selected');
+    bulkLabel.appendChild(bulkInput);
+    bulkLabel.appendChild(bulkSpan);
+    bulkBar.appendChild(bulkLabel);
+
+    const topicSel = el('select', { id: 'mcqBulkTopicSel' });
+    const tierSel = el('select', { id: 'mcqBulkTierSel' });
+    ['foundation', 'board', 'neet', 'jee'].forEach(tierVal => {
+      const opt = el('option', { value: tierVal }, t(`mcq_tier_${tierVal}`));
+      tierSel.appendChild(opt);
+    });
+
+    const applyBtn = el('button', {
+      type: 'button',
+      class: 'wp-btn wp-btn-sm',
+      'data-i18n': 'mcq_bulk_apply',
+    }, t('mcq_bulk_apply'));
+    applyBtn.addEventListener('click', bulkTagMCQsChapter);
+
+    const clearBtn = el('button', {
+      type: 'button',
+      class: 'wp-btn wp-btn-ghost wp-btn-sm',
+      'data-i18n': 'mcq_bulk_clear',
+    }, t('mcq_bulk_clear'));
+    clearBtn.addEventListener('click', () => {
+      document.querySelectorAll('.chapter-bulk-check').forEach((cb) => { cb.checked = false; });
+      $('#mqSelectedCount').textContent = '0 selected';
+      $('#mcqBulkBar').hidden = true;
+    });
+
+    bulkBar.appendChild(topicSel);
+    bulkBar.appendChild(tierSel);
+    bulkBar.appendChild(applyBtn);
+    bulkBar.appendChild(clearBtn);
+    selectorBar.appendChild(bulkBar);
+
+    // Status toggle buttons
+    const statuses = ['draft', 'published', 'archived'];
+    const toggleWrap = el('div', { class: 'wp-toolbar' });
+    statuses.forEach(status => {
+      const btn = el('button', {
+        type: 'button',
+        class: 'wp-btn wp-btn-sm',
+        'data-status': status,
+        'data-i18n': `cms_status_${status}`,
+      }, t(`cms_status_${status}`));
+      btn.addEventListener('click', bulkToggleChaptersStatus);
+      toggleWrap.appendChild(btn);
+    });
+    selectorBar.appendChild(toggleWrap);
+
+    bindBulkChapterEvents();
+  }
+
+  // Initialize when the chapter editor panel is active
+  if ($('[data-wp-panel="chapters"]').offsetParent !== null) {
+    injectBulkStyles();
+    addBulkChapterUI();
+    bindReviewWorkflowEvents();
+  }
 }
+
+  // Inject CSS for bulk action styles
+  function injectBulkStyles() {
+    const style = document.createElement('style');
+    style.textContent = `
+      .wp-toast {
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        background: #1f2937;
+        color: #d1d5db;
+        padding: 10px 16px;
+        border-radius: 6px;
+        font-size: 13px;
+        min-width: 200px;
+        z-index: 1000;
+        box-shadow: 0 4px 12px rgba(0,0,0,.3);
+      }
+      .wp-toast .wp-toast-icon {
+        margin-right: 8px;
+        font-size: 14px;
+      }
+      .wp-bulk-bar .wp-toolbar {
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 8px;
+      }
+      .chapter-bulk-check {
+        margin-right: 4px;
+      }
+    `;
+    document.head.appendChild(style);
+  }

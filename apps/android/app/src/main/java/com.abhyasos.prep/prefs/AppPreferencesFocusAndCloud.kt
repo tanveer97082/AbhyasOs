@@ -314,3 +314,28 @@ fun AppPreferences.clearPendingNativeCrashJson(context: Context) {
         .remove(KEY_PENDING_NATIVE_CRASH_JSON)
         .apply()
 }
+
+// ---- Notification controls (Phase 8.4) ----
+fun AppPreferences.isNotificationsEnabled(context: Context): Boolean {
+    return prefs(context).getBoolean(KEY_NOTIFICATIONS_ENABLED, false)
+}
+
+fun AppPreferences.setNotificationsEnabled(context: Context, enabled: Boolean) {
+    prefs(context).edit().putBoolean(KEY_NOTIFICATIONS_ENABLED, enabled).apply()
+}
+
+fun AppPreferences.getNotificationQuietStart(context: Context): String {
+    return prefs(context).getString(KEY_NOTIFICATION_QUIET_START, "")?.trim().orEmpty()
+}
+
+fun AppPreferences.setNotificationQuietStart(context: Context, time: String) {
+    prefs(context).edit().putString(KEY_NOTIFICATION_QUIET_START, time.trim().take(8)).apply()
+}
+
+fun AppPreferences.getNotificationQuietEnd(context: Context): String {
+    return prefs(context).getString(KEY_NOTIFICATION_QUIET_END, "")?.trim().orEmpty()
+}
+
+fun AppPreferences.setNotificationQuietEnd(context: Context, time: String) {
+    prefs(context).edit().putString(KEY_NOTIFICATION_QUIET_END, time.trim().take(8)).apply()
+}

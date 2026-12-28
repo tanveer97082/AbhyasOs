@@ -1,5 +1,5 @@
 /* ==================== AbhyasOS UNIFIED DESIGN TOKENS & 7-THEME SYSTEM ==================== */
-/* Single Source of Truth shared with apps/web/public/theme-palette.css & 10-study-layout.css */
+/* Single Source of Truth design tokens for the PHP portal. */
 
 :root {
   --radius-card: 16px;
@@ -7,6 +7,12 @@
   --radius-control: 10px;
   --touch-target: 48px;
   --study-max-width: 960px;
+  --abhyas-text-scale: 1;
+}
+/* Text-size scaling (Phase 8.4): applied via JS as --abhyas-text-scale (0.9/1/1.125/1.25).
+   Root font-size scales rem-based text; px-based components keep their size. */
+html {
+  font-size: calc(16px * var(--abhyas-text-scale));
 }
 
 /* 1. Studio Light (Default) */

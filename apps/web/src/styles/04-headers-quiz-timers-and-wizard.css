@@ -1,6 +1,0 @@
-/* Ordered modular stylesheet manifest for 04-headers-quiz-timers-and-wizard.css (preserves exact cascade order) */
-@import './04-headers-quiz-timers-and-wizard/01-subheader-rubric-and-audio-sheet.css' layer(components);
-@import './04-headers-quiz-timers-and-wizard/02-chapter-quiz-and-timers.css';
-@import './04-headers-quiz-timers-and-wizard/03-nav-drawer-target-and-wizard.css' layer(components);
-@import './04-headers-quiz-timers-and-wizard/04-dashboard-analytics-and-visuals.css';
-@import './04-headers-quiz-timers-and-wizard/05-today-target-glass-and-onboarding.css';

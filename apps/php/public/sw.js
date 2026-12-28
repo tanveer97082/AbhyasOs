@@ -365,6 +365,7 @@
 
     const url = new URL(event.request.url);
     if (url.origin !== self.location.origin) return;
+    if (url.pathname.startsWith('/__/')) return;
 
     // 1. API routing
     if (url.pathname === '/api' || url.pathname.startsWith('/api/')) {

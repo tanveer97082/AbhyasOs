@@ -259,44 +259,25 @@ final class AuthController
         RateLimitMiddleware::check('auth_firebase_login', Env::int('RATE_LIMIT_AUTH_MAX', 15));
         $body = Http::jsonBody();
         $idToken = trim((string) ($body['idToken'] ?? ''));
+        $googleIdToken = trim((string) ($body['googleIdToken'] ?? ''));
 
-        if ($idToken === '') {
-            Http::error('Firebase ID token is required.', 422);
+        if ($idToken === '' && $googleIdToken === '') {
+            Http::error('Firebase or Google ID token is required.', 422);
         }
 
-        $apiKey = Env::get('FIREBASE_API_KEY', '');
-        if ($apiKey === '') {
-            Http::error('Firebase API key not configured on server.', 500);
+        $identity = null;
+        if ($idToken !== '') {
+            $identity = $this->verifyFirebaseToken($idToken);
+        }
+        if ($identity === null && $googleIdToken !== '') {
+            $identity = $this->verifyGoogleOneTapToken($googleIdToken);
+        }
+        if ($identity === null) {
+            Http::error('Unable to verify Google/Firebase ID token.', 401);
         }
 
-        // Verify Firebase ID token via Google Identity Toolkit REST API
-        $verifyUrl = 'https://identitytoolkit.googleapis.com/v1/accounts:lookup?key=' . $apiKey;
-        $ch = curl_init();
-        curl_setopt($ch, CURLOPT_URL, $verifyUrl);
-        curl_setopt($ch, CURLOPT_POST, true);
-        curl_setopt($ch, CURLOPT_POSTFIELDS, json_encode(['idToken' => $idToken]));
-        curl_setopt($ch, CURLOPT_RETURNTRANSFER, true);
-        curl_setopt($ch, CURLOPT_HTTPHEADER, ['Content-Type: application/json']);
-        curl_setopt($ch, CURLOPT_TIMEOUT, 15);
-        $response = curl_exec($ch);
-        $httpCode = (int) curl_getinfo($ch, CURLINFO_HTTP_CODE);
-
-        if ($httpCode !== 200 || $response === false) {
-            Http::error('Unable to verify Firebase ID token.', 401);
-        }
-
-        $data = json_decode($response, true);
-        if (!is_array($data) || empty($data['users'])) {
-            Http::error('Invalid Firebase ID token.', 401);
-        }
-
-        $firebaseUser = $data['users'][0];
-        $email = strtolower(trim((string) ($firebaseUser['email'] ?? '')));
-        $rawName = trim((string) ($firebaseUser['displayName'] ?? ''));
-        $name = mb_substr($rawName !== '' ? $rawName : ($email !== '' ? $email : 'Firebase User'), 0, 120);
-        if ($email === '' || filter_var($email, FILTER_VALIDATE_EMAIL) === false || empty($firebaseUser['emailVerified'])) {
-            Http::error('Firebase account has no verified email.', 401);
-        }
+        $email = $identity['email'];
+        $name = $identity['name'];
 
         $pdo = Database::pdo();
         $stmt = $pdo->prepare(
@@ -378,5 +359,114 @@ final class AuthController
             'needsSetup' => $adminCount === 0,
             'requiresSetupToken' => Env::get('ADMIN_SETUP_TOKEN', '') !== '',
         ]);
+    }
+
+    /**
+     * @return array{email: string, name: string}|null
+     */
+    private function verifyFirebaseToken(string $idToken): ?array
+    {
+        $apiKey = Env::get('FIREBASE_API_KEY', '');
+        if ($apiKey === '') {
+            return null;
+        }
+        $verifyUrl = 'https://identitytoolkit.googleapis.com/v1/accounts:lookup?key=' . rawurlencode($apiKey);
+        $ch = curl_init();
+        if ($ch === false) {
+            return null;
+        }
+        curl_setopt_array($ch, [
+            CURLOPT_URL => $verifyUrl,
+            CURLOPT_POST => true,
+            CURLOPT_POSTFIELDS => json_encode(['idToken' => $idToken]),
+            CURLOPT_RETURNTRANSFER => true,
+            CURLOPT_HTTPHEADER => ['Content-Type: application/json'],
+            CURLOPT_TIMEOUT => 15,
+            CURLOPT_CONNECTTIMEOUT => 8,
+        ]);
+        $response = curl_exec($ch);
+        $httpCode = (int) curl_getinfo($ch, CURLINFO_HTTP_CODE);
+        curl_close($ch);
+
+        if ($httpCode !== 200 || !is_string($response)) {
+            return null;
+        }
+        $data = json_decode($response, true);
+        if (!is_array($data) || empty($data['users'][0])) {
+            return null;
+        }
+        $firebaseUser = $data['users'][0];
+        $email = strtolower(trim((string) ($firebaseUser['email'] ?? '')));
+        $rawName = trim((string) ($firebaseUser['displayName'] ?? ''));
+        $name = mb_substr($rawName !== '' ? $rawName : ($email !== '' ? $email : 'Firebase User'), 0, 120);
+        if ($email === '' || filter_var($email, FILTER_VALIDATE_EMAIL) === false || empty($firebaseUser['emailVerified'])) {
+            return null;
+        }
+        return ['email' => $email, 'name' => $name];
+    }
+
+    /**
+     * Verifies a raw Google One Tap (GSI) ID token against Google's tokeninfo endpoint
+     * and checks audience against GOOGLE_CLIENT_ID (or firebase-applet-config.json oAuthClientId).
+     *
+     * @return array{email: string, name: string}|null
+     */
+    private function verifyGoogleOneTapToken(string $googleIdToken): ?array
+    {
+        $clientId = Env::get('GOOGLE_CLIENT_ID', '');
+        if ($clientId === '') {
+            $appletPath = dirname(__DIR__, 3) . '/firebase-applet-config.json';
+            if (is_file($appletPath)) {
+                $parsed = json_decode((string) file_get_contents($appletPath), true);
+                if (is_array($parsed) && is_string($parsed['oAuthClientId'] ?? null)) {
+                    $clientId = trim($parsed['oAuthClientId']);
+                }
+            }
+        }
+        if ($clientId === '') {
+            return null;
+        }
+
+        $verifyUrl = 'https://oauth2.googleapis.com/tokeninfo?id_token=' . rawurlencode($googleIdToken);
+        $ch = curl_init();
+        if ($ch === false) {
+            return null;
+        }
+        curl_setopt_array($ch, [
+            CURLOPT_URL => $verifyUrl,
+            CURLOPT_RETURNTRANSFER => true,
+            CURLOPT_TIMEOUT => 12,
+            CURLOPT_CONNECTTIMEOUT => 8,
+        ]);
+        $response = curl_exec($ch);
+        $httpCode = (int) curl_getinfo($ch, CURLINFO_HTTP_CODE);
+        curl_close($ch);
+
+        if ($httpCode !== 200 || !is_string($response)) {
+            return null;
+        }
+        $info = json_decode($response, true);
+        if (!is_array($info)) {
+            return null;
+        }
+        $aud = trim((string) ($info['aud'] ?? ''));
+        $iss = trim((string) ($info['iss'] ?? ''));
+        $exp = (int) ($info['exp'] ?? 0);
+        $verified = filter_var($info['email_verified'] ?? false, FILTER_VALIDATE_BOOLEAN);
+        $email = strtolower(trim((string) ($info['email'] ?? '')));
+
+        if ($aud === '' || !hash_equals($clientId, $aud)) {
+            return null;
+        }
+        if (!in_array($iss, ['accounts.google.com', 'https://accounts.google.com'], true)) {
+            return null;
+        }
+        if ($exp <= time() || !$verified || $email === '' || filter_var($email, FILTER_VALIDATE_EMAIL) === false) {
+            return null;
+        }
+
+        $rawName = trim((string) ($info['name'] ?? ''));
+        $name = mb_substr($rawName !== '' ? $rawName : $email, 0, 120);
+        return ['email' => $email, 'name' => $name];
     }
 }

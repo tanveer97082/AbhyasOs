@@ -173,7 +173,7 @@ final class Catalog
     }
 
     /**
-     * Preset student avatar badges matching apps/web/src/ui/studentAvatars.ts.
+     * Preset student avatar badges for the PHP portal.
      *
      * @return array<int, array{id: string, labelEn: string, labelHi: string, bgA: string, bgB: string, fg: string, glyph: string}>
      */

@@ -267,6 +267,40 @@
     <string name="theme_discarded">ترمیمات مسترد کر دی گئیں۔</string>
     <string name="theme_fetch_failed">ٹوکنز لوڈ کرنے میں ناکام — ڈیفالٹ دکھائے جا رہے ہیں۔</string>
 
+    <!-- DB Backup Status -->
+    <string name="backup_status_heading">ڈی بی بیک اپ اسٹیٹس</string>
+    <string name="backup_status_never">کبھی بیک اپ نہیں ہوا</string>
+    <string name="backup_status_ok">بیک اپ ٹھیک ہے</string>
+    <string name="backup_status_failed">بیک اپ ناکام ہوا</string>
+    <string name="backup_status_running">بیک اپ چل رہا ہے</string>
+    <string name="backup_btn_trigger">🗄️ ڈی بی بیک اپ شروع کریں</string>
+    <string name="backup_btn_refresh">🔄 ریفریش</string>
+    <string name="backup_toast_triggered">ڈی بی بیک اپ شروع ہو گیا ہے</string>
+    <string name="backup_toast_failed">ڈی بی بیک اپ ناکام ہوا</string>
+
+    <!-- Notifications & Quiet Hours -->
+    <string name="settings_notifications_label">اطلاعات</string>
+    <string name="switch_notifications_enabled">مطالعہ یاد دہانیاں فعال کریں</string>
+    <string name="btn_quiet_hours_start">خاموشی شروع</string>
+    <string name="btn_quiet_hours_end">خاموشی اختتام</string>
+    <string name="settings_quiet_hours_desc">آپ کے ڈو ناٹ ڈسٹرب وقت کے دوران کوئی یاد دہانی نہیں۔</string>
+
+    <!-- Page Builder Templates -->
+    <string name="builder_template_save">ٹیمپلیٹ کے طور پر محفوظ کریں</string>
+    <string name="builder_template_apply">ٹیمپلیٹ لاگو کریں</string>
+    <string name="builder_template_delete">ٹیمپلیٹ حذف کریں</string>
+    <string name="builder_template_name">ٹیمپلیٹ کا نام</string>
+    <string name="builder_template_category">زمرہ</string>
+    <string name="builder_template_description">تفصیل</string>
+    <string name="builder_template_list">ٹیمپلیٹ لائبریری</string>
+    <string name="builder_template_no_templates">ابھی کوئی ٹیمپلیٹ نہیں ہے۔</string>
+    <string name="builder_template_apply_confirm">کیا یہ ٹیمپلیٹ لاگو کریں؟ یہ موجودہ لے آؤٹ کو بدل دے گا۔</string>
+    <string name="builder_template_creating">ٹیمپلیٹ بنایا جا رہا ہے…</string>
+    <string name="builder_template_saved">ٹیمپلیٹ محفوظ ہو گیا۔</string>
+    <string name="builder_template_deleted">ٹیمپلیٹ حذف ہو گیا۔</string>
+    <string name="builder_template_import">ٹیمپلیٹ درآمد کریں</string>
+    <string name="builder_template_export">ٹیمپلیٹ برآمد کریں</string>
+
     <!-- Custom CSS (Phase 6.6 — read-only on Android; edited in web admin) -->
     <string name="theme_css_readonly_title">کسٹم CSS</string>
     <string name="theme_css_readonly_empty">کوئی کسٹم CSS محفوظ نہیں ہے۔</string>

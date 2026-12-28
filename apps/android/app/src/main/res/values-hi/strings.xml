@@ -279,6 +279,29 @@
     <string name="theme_discarded">संपादन त्याग दिए गए।</string>
     <string name="theme_fetch_failed">टोकन लोड करने में विफल — डिफ़ॉल्ट दिखाए जा रहे हैं।</string>
 
+    <!-- Notifications & Quiet Hours -->
+    <string name="settings_notifications_label">सूचनाएँ</string>
+    <string name="switch_notifications_enabled">अध्ययन अनुस्मारक सक्षम करें</string>
+    <string name="btn_quiet_hours_start">शांत समय प्रारंभ</string>
+    <string name="btn_quiet_hours_end">शांत समय समाप्ति</string>
+    <string name="settings_quiet_hours_desc">आपकी डू-नॉट-डिस्टर्ब अवधि के दौरान कोई अनुस्मारक नहीं।</string>
+
+    <!-- Page Builder Templates -->
+    <string name="builder_template_save">टेम्पलेट के रूप में सहेजें</string>
+    <string name="builder_template_apply">टेम्पलेट लागू करें</string>
+    <string name="builder_template_delete">टेम्पलेट हटाएँ</string>
+    <string name="builder_template_name">टेम्पलेट नाम</string>
+    <string name="builder_template_category">श्रेणी</string>
+    <string name="builder_template_description">विवरण</string>
+    <string name="builder_template_list">टेम्पलेट लाइब्रेरी</string>
+    <string name="builder_template_no_templates">अभी कोई टेम्पलेट नहीं है।</string>
+    <string name="builder_template_apply_confirm">क्या यह टेम्पलेट लागू करें? यह वर्तमान लेआउट को बदल देगा।</string>
+    <string name="builder_template_creating">टेम्पलेट बनाया जा रहा है…</string>
+    <string name="builder_template_saved">टेम्पलेट सहेजा गया।</string>
+    <string name="builder_template_deleted">टेम्पलेट हटाया गया।</string>
+    <string name="builder_template_import">टेम्पलेट आयात करें</string>
+    <string name="builder_template_export">टेम्पलेट निर्यात करें</string>
+
     <!-- Custom CSS (Phase 6.6 — read-only on Android; edited in web admin) -->
     <string name="theme_css_readonly_title">कस्टम सीएसएस</string>
     <string name="theme_css_readonly_empty">कोई कस्टम सीएसएस संग्रहीत नहीं है।</string>

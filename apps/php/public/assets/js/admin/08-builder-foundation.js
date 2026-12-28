@@ -744,6 +744,122 @@
     }, AUTOSAVE_SERVER_MS);
   }
 
+  // ---- Sub-phase 5.5 — Templates ----
+  function showTemplateSaveDialog() {
+    var nameInput = el('input', { type: 'text', placeholder: t('builder_template_name') });
+    var catInput = el('input', { type: 'text', placeholder: t('builder_template_category') });
+    var wrap = el('div', { class: 'wp-stack' }, nameInput, catInput);
+    askConfirm(t('builder_template_save'), '', t('builder_template_save'), function () {
+      var name = nameInput.value.trim();
+      var category = catInput.value.trim() || 'untitled';
+      if (!name) { showToast('Template name required', 'error'); return; }
+      var payload = {
+        name: name,
+        category: category,
+        layout: builderState.widgets,
+      };
+      api('/api/v1/builder/template/save', {
+        method: 'POST',
+        body: payload,
+      }).then(function () {
+        showToast(t('builder_template_saved'), 'ok');
+      }).catch(function (err) {
+        showToast(err.message || t('builder_save_failed'), 'error');
+      });
+    });
+    // Replace confirm modal body with custom inputs
+    var modalBody = document.getElementById('wpConfirmBody');
+    if (modalBody) {
+      modalBody.innerHTML = '';
+      modalBody.appendChild(wrap);
+      nameInput.focus();
+    }
+  }
+
+  function showTemplateApplyDialog() {
+    api('/api/v1/builder/templates', { method: 'GET' }).then(function (data) {
+      var templates = Array.isArray(data && data.templates) ? data.templates : [];
+      if (templates.length === 0) {
+        showToast(t('builder_template_no_templates'), 'info');
+        return;
+      }
+      var items = templates.map(function (t) {
+        return t.name + ' [' + t.category + ']';
+      });
+      // Simple list dialog via confirm with first template for now (can be enhanced)
+      var tmpl = templates[0];
+      askConfirm(t('builder_template_apply_confirm'), '', t('builder_template_apply'), function () {
+        applyTemplateFromServer(tmpl.templateId);
+      });
+    }).catch(function () {
+      showToast(t('builder_save_failed'), 'error');
+    });
+  }
+
+  function showTemplateDeleteDialog() {
+    api('/api/v1/builder/templates', { method: 'GET' }).then(function (data) {
+      var templates = Array.isArray(data && data.templates) ? data.templates : [];
+      if (templates.length === 0) {
+        showToast(t('builder_template_no_templates'), 'info');
+        return;
+      }
+      var tmpl = templates[0];
+      askConfirm('Delete template?', '', t('builder_template_delete'), function () {
+        api('/api/v1/builder/template/delete', {
+          method: 'POST',
+          body: { templateId: tmpl.templateId },
+        }).then(function () {
+          showToast(t('builder_template_deleted'), 'ok');
+        }).catch(function () {
+          showToast(t('builder_save_failed'), 'error');
+        });
+      });
+    }).catch(function () {
+      showToast(t('builder_save_failed'), 'error');
+    });
+  }
+
+  function applyTemplateFromServer(templateId) {
+    showToast(t('builder_template_creating'), 'info');
+    api('/api/v1/builder/templates', { method: 'GET' }).then(function (data) {
+      var templates = Array.isArray(data && data.templates) ? data.templates : [];
+      var target = null;
+      for (var i = 0; i < templates.length; i++) {
+        if (templates[i].templateId === templateId) { target = templates[i]; break; }
+      }
+      if (!target || !target.layout) { showToast('Template has no layout', 'error'); return; }
+      var layout = target.layout;
+      var widgets = Array.isArray(layout.widgets) ? layout.widgets : [];
+      builderState.widgets = widgets.map(function (w) {
+        return { id: w.id || newBlockId(), type: w.type || 'richtext', props: w.props || {} };
+      });
+      builderState.selectedId = builderState.widgets.length ? builderState.widgets[0].id : null;
+      builderState.dirty = true;
+      renderAll();
+      setDirty(true);
+      showToast(t('builder_template_saved'), 'ok');
+    }).catch(function () {
+      showToast(t('builder_save_failed'), 'error');
+    });
+  }
+
+  // ---- Sub-phase 5.6 — Consistent rendering (server layout fetch) ----
+  function fetchLayoutFromServer() {
+    api('/api/v1/builder').then(function (data) {
+      var b = data && data.builder ? data.builder : {};
+      var layout = b.layout || null;
+      if (layout && Array.isArray(layout.widgets)) {
+        builderState.widgets = layout.widgets.map(function (w) {
+          return { id: w.id || newBlockId(), type: w.type || 'richtext', props: w.props || {} };
+        });
+        builderState.selectedId = builderState.widgets.length ? builderState.widgets[0].id : null;
+        renderAll();
+      }
+    }).catch(function () {
+      // Server unavailable — keep local canvas
+    });
+  }
+
   // ---- Load / restore ----
   function loadLayout() {
     var layout = null;
@@ -777,9 +893,11 @@
         }
       }
       renderAll();
+      fetchLayoutFromServer();
     }).catch(function () {
       // Server unavailable — fall back to localStorage/default already loaded.
       renderAll();
+      fetchLayoutFromServer();
     });
   }
 
@@ -827,8 +945,17 @@
     refs.saveBtn.addEventListener('click', function () { saveToServer({ publish: false }); });
     refs.publishBtn = el('button', { type: 'button', class: 'wp-btn', 'data-bw-publish': '1', text: t('builder_publish') });
     refs.publishBtn.addEventListener('click', function () { saveToServer({ publish: true }); });
+    refs.templateSaveBtn = el('button', { type: 'button', class: 'wp-btn wp-btn-ghost', 'data-bw-template-save': '1', text: t('builder_template_save') });
+    refs.templateSaveBtn.addEventListener('click', showTemplateSaveDialog);
+    refs.templateApplyBtn = el('button', { type: 'button', class: 'wp-btn wp-btn-ghost', 'data-bw-template-apply': '1', text: t('builder_template_apply') });
+    refs.templateApplyBtn.addEventListener('click', showTemplateApplyDialog);
+    refs.templateDeleteBtn = el('button', { type: 'button', class: 'wp-btn wp-btn-ghost', 'data-bw-template-delete': '1', text: t('builder_template_delete') });
+    refs.templateDeleteBtn.addEventListener('click', showTemplateDeleteDialog);
     headRight.appendChild(refs.saveBtn);
     headRight.appendChild(refs.publishBtn);
+    headRight.appendChild(refs.templateSaveBtn);
+    headRight.appendChild(refs.templateApplyBtn);
+    headRight.appendChild(refs.templateDeleteBtn);
 
     headTop.appendChild(headRight);
     header.appendChild(headTop);

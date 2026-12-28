@@ -86,6 +86,7 @@ class BuilderActivity : AppCompatActivity() {
         findViewById<Button>(R.id.builderBtnTemplateDelete).setOnClickListener { showTemplateDeleteDialog() }
 
         refreshPreview()
+        fetchLayoutFromServer()
     }
 
     // ---- Block model ----

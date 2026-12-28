@@ -671,13 +671,6 @@ const ADMIN_I18N = {
     settings_hi: 'Hindi (हिंदी)',
     settings_en: 'English',
     settings_save: 'Save Settings',
-    // Email settings
-    email_title: 'Email Settings',
-    email_desc: 'Configure outbound email for password reset and contact messages using PHP mail() (no external provider needed).',
-    email_from: 'From Address',
-    email_from_name: 'From Name',
-    email_admin: 'Admin Notify Address',
-    email_subject_prefix: 'Subject Prefix',
     // Security (Phase 9.1 — Staff account protection)
     security_mfa_title: 'MFA / Second Factor',
     security_mfa_desc: 'Enable TOTP-based two-factor login for your staff account.',
@@ -1380,13 +1373,6 @@ const ADMIN_I18N = {
     settings_hi: 'हिन्दी (हिन्दी)',
     settings_en: 'अंग्रेज़ी',
     settings_save: 'सेटिंग्स सहेजें',
-    // Email settings
-    email_title: 'ईमेल सेटिंग्स',
-    email_desc: 'पासवर्ड रीसेट और संपर्क संदेशों के लिए आउटबाउंड ईमेल कॉन्फ़िगर करें PHP mail() का उपयोग करके (कोई बाहरी प्रदाता आवश्यक नहीं)।',
-    email_from: 'प्रेषक पता',
-    email_from_name: 'प्रेषक नाम',
-    email_admin: 'एडमिन सूचना पता',
-    email_subject_prefix: 'विषय उपसर्ग',
     // Security (Phase 9.1 — Staff account protection)
     security_mfa_title: 'MFA / द्वितीयक कारक',
     security_mfa_desc: 'अपने स्टाफ खाते के लिए TOTP-आधारित दो-कारक लॉगिन सक्षम करें।',
@@ -1826,13 +1812,6 @@ const ADMIN_I18N = {
     settings_hi: 'ہندی (ہندی)',
     settings_en: 'انگریزی',
     settings_save: 'سیٹنگز محفوظ کریں',
-    // Email settings
-    email_title: 'ای میل سیٹنگز',
-    email_desc: 'پس ورڈ ریسیٹ اور رابطہ پیغامات کے لیے آؤٹ باؤنڈ ای میل幕 PHP mail() کے ذریعے سیٹ کریں (کسی بیرونی فراہم کنندہ کی ضرورت نہیں).',
-    email_from: ' فرستہ پتہ',
-    email_from_name: ' فرستہ نام',
-    email_admin: 'ایڈمن اطلاع پتہ',
-    email_subject_prefix: 'موضوع урсу',
     // Security (Phase 9.1 — Staff account protection)
     security_mfa_title: 'MFA / دوسرا عنصر',
     security_mfa_desc: 'اپنے سٹاف اکاؤنٹ کے لیے TOTP مبنی دو-عنصر لاگ ان فعال کریں۔',
@@ -6012,6 +5991,10 @@ async function loadSettings() {
       if (sf.elements.site_logo) sf.elements.site_logo.value = s.site_logo || '';
       if (sf.elements.site_favicon) sf.elements.site_favicon.value = s.site_favicon || '';
       if (sf.elements.default_language) sf.elements.default_language.value = s.default_language || 'hi';
+      if (sf.elements['EMAIL_FROM']) sf.elements['EMAIL_FROM'].value = s.EMAIL_FROM || '';
+      if (sf.elements['EMAIL_FROM_NAME']) sf.elements['EMAIL_FROM_NAME'].value = s.EMAIL_FROM_NAME || 'AbhyasOS';
+      if (sf.elements['EMAIL_ADMIN_NOTIFY']) sf.elements['EMAIL_ADMIN_NOTIFY'].value = s.EMAIL_ADMIN_NOTIFY || '';
+      if (sf.elements['EMAIL_SUBJECT_PREFIX']) sf.elements['EMAIL_SUBJECT_PREFIX'].value = s.EMAIL_SUBJECT_PREFIX || '[AbhyasOS]';
     }
   } catch (err) { toast(err.message, 'error'); }
 }
@@ -6704,6 +6687,10 @@ document.getElementById('wpReportModalForm')?.addEventListener('submit', async (
             site_logo: f.elements.site_logo?.value || '',
             site_favicon: f.elements.site_favicon?.value || '',
             default_language: f.elements.default_language?.value || 'hi',
+            'EMAIL_FROM': f.elements['EMAIL_FROM']?.value || '',
+            'EMAIL_FROM_NAME': f.elements['EMAIL_FROM_NAME']?.value || 'AbhyasOS',
+            'EMAIL_ADMIN_NOTIFY': f.elements['EMAIL_ADMIN_NOTIFY']?.value || '',
+            'EMAIL_SUBJECT_PREFIX': f.elements['EMAIL_SUBJECT_PREFIX']?.value || '[AbhyasOS]',
           },
         },
       });
@@ -8164,6 +8151,122 @@ function statCard(label, value, kind) {
     }, AUTOSAVE_SERVER_MS);
   }
 
+  // ---- Sub-phase 5.5 — Templates ----
+  function showTemplateSaveDialog() {
+    var nameInput = el('input', { type: 'text', placeholder: t('builder_template_name') });
+    var catInput = el('input', { type: 'text', placeholder: t('builder_template_category') });
+    var wrap = el('div', { class: 'wp-stack' }, nameInput, catInput);
+    askConfirm(t('builder_template_save'), '', t('builder_template_save'), function () {
+      var name = nameInput.value.trim();
+      var category = catInput.value.trim() || 'untitled';
+      if (!name) { showToast('Template name required', 'error'); return; }
+      var payload = {
+        name: name,
+        category: category,
+        layout: builderState.widgets,
+      };
+      api('/api/v1/builder/template/save', {
+        method: 'POST',
+        body: payload,
+      }).then(function () {
+        showToast(t('builder_template_saved'), 'ok');
+      }).catch(function (err) {
+        showToast(err.message || t('builder_save_failed'), 'error');
+      });
+    });
+    // Replace confirm modal body with custom inputs
+    var modalBody = document.getElementById('wpConfirmBody');
+    if (modalBody) {
+      modalBody.innerHTML = '';
+      modalBody.appendChild(wrap);
+      nameInput.focus();
+    }
+  }
+
+  function showTemplateApplyDialog() {
+    api('/api/v1/builder/templates', { method: 'GET' }).then(function (data) {
+      var templates = Array.isArray(data && data.templates) ? data.templates : [];
+      if (templates.length === 0) {
+        showToast(t('builder_template_no_templates'), 'info');
+        return;
+      }
+      var items = templates.map(function (t) {
+        return t.name + ' [' + t.category + ']';
+      });
+      // Simple list dialog via confirm with first template for now (can be enhanced)
+      var tmpl = templates[0];
+      askConfirm(t('builder_template_apply_confirm'), '', t('builder_template_apply'), function () {
+        applyTemplateFromServer(tmpl.templateId);
+      });
+    }).catch(function () {
+      showToast(t('builder_save_failed'), 'error');
+    });
+  }
+
+  function showTemplateDeleteDialog() {
+    api('/api/v1/builder/templates', { method: 'GET' }).then(function (data) {
+      var templates = Array.isArray(data && data.templates) ? data.templates : [];
+      if (templates.length === 0) {
+        showToast(t('builder_template_no_templates'), 'info');
+        return;
+      }
+      var tmpl = templates[0];
+      askConfirm('Delete template?', '', t('builder_template_delete'), function () {
+        api('/api/v1/builder/template/delete', {
+          method: 'POST',
+          body: { templateId: tmpl.templateId },
+        }).then(function () {
+          showToast(t('builder_template_deleted'), 'ok');
+        }).catch(function () {
+          showToast(t('builder_save_failed'), 'error');
+        });
+      });
+    }).catch(function () {
+      showToast(t('builder_save_failed'), 'error');
+    });
+  }
+
+  function applyTemplateFromServer(templateId) {
+    showToast(t('builder_template_creating'), 'info');
+    api('/api/v1/builder/templates', { method: 'GET' }).then(function (data) {
+      var templates = Array.isArray(data && data.templates) ? data.templates : [];
+      var target = null;
+      for (var i = 0; i < templates.length; i++) {
+        if (templates[i].templateId === templateId) { target = templates[i]; break; }
+      }
+      if (!target || !target.layout) { showToast('Template has no layout', 'error'); return; }
+      var layout = target.layout;
+      var widgets = Array.isArray(layout.widgets) ? layout.widgets : [];
+      builderState.widgets = widgets.map(function (w) {
+        return { id: w.id || newBlockId(), type: w.type || 'richtext', props: w.props || {} };
+      });
+      builderState.selectedId = builderState.widgets.length ? builderState.widgets[0].id : null;
+      builderState.dirty = true;
+      renderAll();
+      setDirty(true);
+      showToast(t('builder_template_saved'), 'ok');
+    }).catch(function () {
+      showToast(t('builder_save_failed'), 'error');
+    });
+  }
+
+  // ---- Sub-phase 5.6 — Consistent rendering (server layout fetch) ----
+  function fetchLayoutFromServer() {
+    api('/api/v1/builder').then(function (data) {
+      var b = data && data.builder ? data.builder : {};
+      var layout = b.layout || null;
+      if (layout && Array.isArray(layout.widgets)) {
+        builderState.widgets = layout.widgets.map(function (w) {
+          return { id: w.id || newBlockId(), type: w.type || 'richtext', props: w.props || {} };
+        });
+        builderState.selectedId = builderState.widgets.length ? builderState.widgets[0].id : null;
+        renderAll();
+      }
+    }).catch(function () {
+      // Server unavailable — keep local canvas
+    });
+  }
+
   // ---- Load / restore ----
   function loadLayout() {
     var layout = null;
@@ -8197,9 +8300,11 @@ function statCard(label, value, kind) {
         }
       }
       renderAll();
+      fetchLayoutFromServer();
     }).catch(function () {
       // Server unavailable — fall back to localStorage/default already loaded.
       renderAll();
+      fetchLayoutFromServer();
     });
   }
 
@@ -8247,8 +8352,17 @@ function statCard(label, value, kind) {
     refs.saveBtn.addEventListener('click', function () { saveToServer({ publish: false }); });
     refs.publishBtn = el('button', { type: 'button', class: 'wp-btn', 'data-bw-publish': '1', text: t('builder_publish') });
     refs.publishBtn.addEventListener('click', function () { saveToServer({ publish: true }); });
+    refs.templateSaveBtn = el('button', { type: 'button', class: 'wp-btn wp-btn-ghost', 'data-bw-template-save': '1', text: t('builder_template_save') });
+    refs.templateSaveBtn.addEventListener('click', showTemplateSaveDialog);
+    refs.templateApplyBtn = el('button', { type: 'button', class: 'wp-btn wp-btn-ghost', 'data-bw-template-apply': '1', text: t('builder_template_apply') });
+    refs.templateApplyBtn.addEventListener('click', showTemplateApplyDialog);
+    refs.templateDeleteBtn = el('button', { type: 'button', class: 'wp-btn wp-btn-ghost', 'data-bw-template-delete': '1', text: t('builder_template_delete') });
+    refs.templateDeleteBtn.addEventListener('click', showTemplateDeleteDialog);
     headRight.appendChild(refs.saveBtn);
     headRight.appendChild(refs.publishBtn);
+    headRight.appendChild(refs.templateSaveBtn);
+    headRight.appendChild(refs.templateApplyBtn);
+    headRight.appendChild(refs.templateDeleteBtn);
 
     headTop.appendChild(headRight);
     header.appendChild(headTop);

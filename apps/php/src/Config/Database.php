@@ -127,6 +127,39 @@ final class Database
             $pdo->exec('ALTER TABLE admin_audit_logs ADD COLUMN request_id TEXT NULL');
         }
 
+        // Phase 0 (Shared Foundation) — additive only, preserves all existing rows:
+        //  - users.firebase_uid: last VERIFIED Firebase UID seen at login (observability
+        //    only; never identity proof — authority is account_links).
+        //  - admin_audit_logs.actor_type/source: shared audit envelope columns (0.5).
+        //  - account_links: explicit verified php_user <-> firebase_uid links (0.4).
+        if (!in_array('firebase_uid', $colNames, true)) {
+            $pdo->exec('ALTER TABLE users ADD COLUMN firebase_uid TEXT NULL');
+        }
+        $pdo->exec('CREATE INDEX IF NOT EXISTS idx_users_firebase_uid ON users(firebase_uid)');
+        if (!in_array('actor_type', $auditColNames, true)) {
+            $pdo->exec("ALTER TABLE admin_audit_logs ADD COLUMN actor_type TEXT NOT NULL DEFAULT 'php_user'");
+        }
+        if (!in_array('source', $auditColNames, true)) {
+            $pdo->exec("ALTER TABLE admin_audit_logs ADD COLUMN source TEXT NOT NULL DEFAULT 'php'");
+        }
+        $linkExists = (int) $pdo->query(
+            "SELECT COUNT(*) FROM sqlite_master WHERE type = 'table' AND name = 'account_links'"
+        )->fetchColumn();
+        if ((int) $linkExists === 0) {
+            $pdo->exec('CREATE TABLE IF NOT EXISTS account_links (
+              id             INTEGER PRIMARY KEY AUTOINCREMENT,
+              php_user_id    INTEGER NOT NULL UNIQUE,
+              firebase_uid   TEXT NOT NULL UNIQUE,
+              email_at_link  TEXT NOT NULL DEFAULT \'\',
+              status         TEXT NOT NULL DEFAULT \'verified\' CHECK (status IN (\'verified\', \'revoked\')),
+              created_at     TEXT NOT NULL DEFAULT (datetime(\'now\')),
+              verified_at    TEXT NOT NULL DEFAULT (datetime(\'now\')),
+              FOREIGN KEY (php_user_id) REFERENCES users(id) ON DELETE CASCADE
+            )');
+            $pdo->exec('CREATE INDEX IF NOT EXISTS idx_account_links_uid ON account_links(firebase_uid, status)');
+            $pdo->exec('CREATE INDEX IF NOT EXISTS idx_account_links_user ON account_links(php_user_id, status)');
+        }
+
         // Phase 7.5: Ensure imports table exists (idempotent upgrade for pre-existing DBs)
         $importsExists = (int) $pdo->query(
             "SELECT COUNT(*) FROM sqlite_master WHERE type = 'table' AND name = 'imports'"

@@ -498,6 +498,18 @@ final class AuthController
             $medium = (string) ($row['medium'] ?? 'hi');
         }
 
+        // Phase 0: remember the last verified Firebase UID on this PHP account.
+        // Observational only — shared-API authority requires a verified account_links row.
+        $firebaseUid = trim((string) ($identity['uid'] ?? ''));
+        if ($firebaseUid !== '') {
+            try {
+                $pdo->prepare('UPDATE users SET firebase_uid = :fuid WHERE id = :id')
+                    ->execute([':fuid' => $firebaseUid, ':id' => $userId]);
+            } catch (\Throwable) {
+                // Column lands with the Phase-0 migration; login must not fail without it.
+            }
+        }
+
         $user = [
             'id' => $userId,
             'name' => $name,
@@ -522,6 +534,8 @@ final class AuthController
             'token' => $token,
             'csrfToken' => $csrf,
             'user' => $user,
+            'actorType' => 'php_user:' . $userId,
+            'firebaseUid' => $firebaseUid !== '' ? $firebaseUid : null,
             'permissions' => RoleMiddleware::permissionsFor($role),
             'capabilities' => RoleMiddleware::capabilitiesFor($role),
         ], 200);
@@ -540,7 +554,7 @@ final class AuthController
     }
 
     /**
-     * @return array{email: string, name: string}|null
+     * @return array{email: string, name: string, uid: string}|null
      */
     private function verifyFirebaseToken(string $idToken): ?array
     {
@@ -580,7 +594,10 @@ final class AuthController
         if ($email === '' || filter_var($email, FILTER_VALIDATE_EMAIL) === false || empty($firebaseUser['emailVerified'])) {
             return null;
         }
-        return ['email' => $email, 'name' => $name];
+        // Phase 0: carry the verified Firebase UID. It is recorded on the user row
+        // for observability only — it never by itself creates an account link or
+        // grants shared-API capabilities (that requires account_links, see SharedAuth).
+        return ['email' => $email, 'name' => $name, 'uid' => trim((string) ($firebaseUser['localId'] ?? ''))];
     }
 
     /**

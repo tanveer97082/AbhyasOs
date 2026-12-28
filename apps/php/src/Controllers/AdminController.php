@@ -1431,13 +1431,15 @@ final class AdminController
                      AND chapter_id = :chid AND item_ref = :iref
                      AND created_at >= datetime(\'now\', \'-1 day\')
                    ORDER BY created_at DESC LIMIT 1';
-        $dup = $pdo->prepare($dupSql)->execute([
+        $dupStmt = $pdo->prepare($dupSql);
+        $dupStmt->execute([
             ':rid' => (int) $user['id'],
             ':tt' => $targetType,
             ':sid' => $subjectId,
             ':chid' => $chapterId,
             ':iref' => $itemRef,
-        ])->fetch();
+        ]);
+        $dup = $dupStmt->fetch();
         $deepLink = self::reportDeepLink($targetType, $subjectId, $chapterId, $itemRef);
         if ($dup) {
             Http::json([

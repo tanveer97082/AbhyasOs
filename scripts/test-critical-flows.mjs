@@ -163,8 +163,16 @@ async function main() {
     fs.writeFileSync(NOTICES_BAK, noticesBak);
   }
 
+  // Writable session save path so PHP sessions (and the re-auth window) persist
+  // across requests. The default save_path is not writable in this environment,
+  // which would otherwise break high-impact actions that require re-auth.
+  const SESSION_DIR = path.join(PHP_DIR, 'data', 'sessions');
+  fs.mkdirSync(SESSION_DIR, { recursive: true });
+
   // ---- Boot PHP built-in server ----
   phpServer = spawn('php', [
+    '-d', 'memory_limit=512M',
+    '-d', `session.save_path=${SESSION_DIR}`,
     '-S', `127.0.0.1:${PHP_PORT}`,
     '-t', PUBLIC_DIR,
     'index.php',
@@ -587,6 +595,8 @@ async function main() {
     for (const ext of ['-wal', '-shm']) {
       if (fs.existsSync(TEST_DB + ext)) fs.rmSync(TEST_DB + ext, { force: true });
     }
+    // Clean up the session store used by the test server.
+    if (fs.existsSync(SESSION_DIR)) fs.rmSync(SESSION_DIR, { recursive: true, force: true });
   }
 }
 

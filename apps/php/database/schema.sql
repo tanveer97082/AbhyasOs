@@ -17,10 +17,26 @@ CREATE TABLE IF NOT EXISTS users (
   medium          ENUM('hi', 'en') NOT NULL DEFAULT 'hi',
   reset_token     VARCHAR(255) NULL,
   reset_expires   DATETIME NULL,
+  firebase_uid    VARCHAR(128) NULL,
   created_at      DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
   updated_at      DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
   INDEX idx_users_role (role),
-  INDEX idx_users_banned (is_banned)
+  INDEX idx_users_banned (is_banned),
+  INDEX idx_users_firebase_uid (firebase_uid)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- Phase 0: explicit verified PHP <-> Firebase account links (never inferred from email)
+CREATE TABLE IF NOT EXISTS account_links (
+  id             BIGINT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+  php_user_id    BIGINT UNSIGNED NOT NULL UNIQUE,
+  firebase_uid   VARCHAR(128) NOT NULL UNIQUE,
+  email_at_link  VARCHAR(190) NOT NULL DEFAULT '',
+  status         ENUM('verified', 'revoked') NOT NULL DEFAULT 'verified',
+  created_at     DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  verified_at    DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  INDEX idx_account_links_uid (firebase_uid, status),
+  INDEX idx_account_links_user (php_user_id, status),
+  CONSTRAINT fk_account_links_user FOREIGN KEY (php_user_id) REFERENCES users(id) ON DELETE CASCADE
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 CREATE TABLE IF NOT EXISTS user_progress (
@@ -162,6 +178,8 @@ CREATE TABLE IF NOT EXISTS admin_audit_logs (
   id              BIGINT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
   actor_user_id   BIGINT UNSIGNED NOT NULL,
   actor_role      VARCHAR(32) NOT NULL,
+  actor_type      VARCHAR(32) NOT NULL DEFAULT 'php_user',
+  source          VARCHAR(32) NOT NULL DEFAULT 'php',
   action          VARCHAR(80) NOT NULL,
   target_type     VARCHAR(48) NOT NULL,
   target_id       VARCHAR(160) NOT NULL,

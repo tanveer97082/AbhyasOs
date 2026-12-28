@@ -1,11 +1,296 @@
 {
     "id": 1,
-    "titleEnglish": "Chapter 1",
-    "version": 3,
+    "titleEnglish": "t",
+    "version": 5,
     "publishStatus": "published",
-    "fullNotesHtml": "<p>More notes</p>",
+    "fullNotesHtml": "<p>x</p>",
     "overview": "More overview",
     "revisions": [
+        {
+            "revisionId": "a6f9625d-496c-4bf4-985b-c6af4a3c5788",
+            "savedAt": "2026-12-28T14:11:32Z",
+            "by": "1",
+            "versionFrom": 4,
+            "versionTo": 5,
+            "changeSummary": "autosave",
+            "chapterId": 0,
+            "chapterTitle": "t",
+            "chapterContent": {
+                "id": 1,
+                "titleEnglish": "t",
+                "version": 5,
+                "publishStatus": "published",
+                "fullNotesHtml": "<p>x</p>",
+                "overview": "More overview",
+                "revisions": [
+                    {
+                        "revisionId": "e6abd59c-e008-4a68-87fd-fab479a5350d",
+                        "savedAt": "2026-12-28T14:11:18Z",
+                        "by": "1",
+                        "versionFrom": 3,
+                        "versionTo": 4,
+                        "changeSummary": "autosave",
+                        "chapterId": 0,
+                        "chapterTitle": "Critical-flow autosave test",
+                        "chapterContent": {
+                            "id": 1,
+                            "titleEnglish": "Critical-flow autosave test",
+                            "version": 4,
+                            "publishStatus": "published",
+                            "fullNotesHtml": "<p>Autosaved content from Phase 11.1.</p>",
+                            "overview": "More overview",
+                            "revisions": [
+                                {
+                                    "revisionId": "62b5eb8f-7786-424f-bf02-d3d0823f647c",
+                                    "savedAt": "2026-12-27T23:14:19Z",
+                                    "by": "user1",
+                                    "versionFrom": 2,
+                                    "versionTo": 3,
+                                    "changeSummary": "Second save",
+                                    "chapterId": 0,
+                                    "chapterTitle": "Chapter 1",
+                                    "chapterContent": {
+                                        "id": 1,
+                                        "titleEnglish": "Chapter 1",
+                                        "version": 3,
+                                        "publishStatus": "published",
+                                        "fullNotesHtml": "<p>More notes</p>",
+                                        "overview": "More overview"
+                                    }
+                                },
+                                {
+                                    "revisionId": "8336a1cf-693f-493a-bd52-d2178cfaccea",
+                                    "savedAt": "2026-12-27T23:14:19Z",
+                                    "by": "user1",
+                                    "versionFrom": 1,
+                                    "versionTo": 2,
+                                    "changeSummary": "Initial save",
+                                    "chapterId": 0,
+                                    "chapterTitle": "Chapter 1",
+                                    "chapterContent": {
+                                        "id": 1,
+                                        "titleEnglish": "Chapter 1",
+                                        "version": 2,
+                                        "publishStatus": "published",
+                                        "fullNotesHtml": "<p>Test notes</p>",
+                                        "overview": "Test overview"
+                                    }
+                                },
+                                {
+                                    "revisionId": "292acabf-2ba6-4cbc-9161-4306eeacf2d7",
+                                    "savedAt": "2026-12-27T23:13:21Z",
+                                    "by": "user1",
+                                    "versionFrom": 2,
+                                    "versionTo": 3,
+                                    "changeSummary": "Second save",
+                                    "chapterId": 0,
+                                    "chapterTitle": "Chapter 1",
+                                    "chapterContent": {
+                                        "id": 1,
+                                        "titleEnglish": "Chapter 1",
+                                        "version": 3,
+                                        "publishStatus": "published",
+                                        "fullNotesHtml": "<p>More notes</p>",
+                                        "overview": "More overview"
+                                    }
+                                },
+                                {
+                                    "revisionId": "88a1d745-f8df-4b04-a80d-5a5a0090cba2",
+                                    "savedAt": "2026-12-27T23:13:21Z",
+                                    "by": "user1",
+                                    "versionFrom": 1,
+                                    "versionTo": 2,
+                                    "changeSummary": "Initial save",
+                                    "chapterId": 0,
+                                    "chapterTitle": "Chapter 1",
+                                    "chapterContent": {
+                                        "id": 1,
+                                        "titleEnglish": "Chapter 1",
+                                        "version": 2,
+                                        "publishStatus": "published",
+                                        "fullNotesHtml": "<p>Test notes</p>",
+                                        "overview": "Test overview"
+                                    }
+                                }
+                            ],
+                            "updatedAt": "2026-12-28T14:11:18Z",
+                            "editedBy": 1,
+                            "revisionId": "67570045-4d3b-49cf-8f3b-1dea17e83df6"
+                        }
+                    },
+                    {
+                        "revisionId": "62b5eb8f-7786-424f-bf02-d3d0823f647c",
+                        "savedAt": "2026-12-27T23:14:19Z",
+                        "by": "user1",
+                        "versionFrom": 2,
+                        "versionTo": 3,
+                        "changeSummary": "Second save",
+                        "chapterId": 0,
+                        "chapterTitle": "Chapter 1",
+                        "chapterContent": {
+                            "id": 1,
+                            "titleEnglish": "Chapter 1",
+                            "version": 3,
+                            "publishStatus": "published",
+                            "fullNotesHtml": "<p>More notes</p>",
+                            "overview": "More overview"
+                        }
+                    },
+                    {
+                        "revisionId": "8336a1cf-693f-493a-bd52-d2178cfaccea",
+                        "savedAt": "2026-12-27T23:14:19Z",
+                        "by": "user1",
+                        "versionFrom": 1,
+                        "versionTo": 2,
+                        "changeSummary": "Initial save",
+                        "chapterId": 0,
+                        "chapterTitle": "Chapter 1",
+                        "chapterContent": {
+                            "id": 1,
+                            "titleEnglish": "Chapter 1",
+                            "version": 2,
+                            "publishStatus": "published",
+                            "fullNotesHtml": "<p>Test notes</p>",
+                            "overview": "Test overview"
+                        }
+                    },
+                    {
+                        "revisionId": "292acabf-2ba6-4cbc-9161-4306eeacf2d7",
+                        "savedAt": "2026-12-27T23:13:21Z",
+                        "by": "user1",
+                        "versionFrom": 2,
+                        "versionTo": 3,
+                        "changeSummary": "Second save",
+                        "chapterId": 0,
+                        "chapterTitle": "Chapter 1",
+                        "chapterContent": {
+                            "id": 1,
+                            "titleEnglish": "Chapter 1",
+                            "version": 3,
+                            "publishStatus": "published",
+                            "fullNotesHtml": "<p>More notes</p>",
+                            "overview": "More overview"
+                        }
+                    },
+                    {
+                        "revisionId": "88a1d745-f8df-4b04-a80d-5a5a0090cba2",
+                        "savedAt": "2026-12-27T23:13:21Z",
+                        "by": "user1",
+                        "versionFrom": 1,
+                        "versionTo": 2,
+                        "changeSummary": "Initial save",
+                        "chapterId": 0,
+                        "chapterTitle": "Chapter 1",
+                        "chapterContent": {
+                            "id": 1,
+                            "titleEnglish": "Chapter 1",
+                            "version": 2,
+                            "publishStatus": "published",
+                            "fullNotesHtml": "<p>Test notes</p>",
+                            "overview": "Test overview"
+                        }
+                    }
+                ],
+                "updatedAt": "2026-12-28T14:11:32Z",
+                "editedBy": 1,
+                "revisionId": "cf9a231a-e5e0-4328-83e2-05887aa16661"
+            }
+        },
+        {
+            "revisionId": "e6abd59c-e008-4a68-87fd-fab479a5350d",
+            "savedAt": "2026-12-28T14:11:18Z",
+            "by": "1",
+            "versionFrom": 3,
+            "versionTo": 4,
+            "changeSummary": "autosave",
+            "chapterId": 0,
+            "chapterTitle": "Critical-flow autosave test",
+            "chapterContent": {
+                "id": 1,
+                "titleEnglish": "Critical-flow autosave test",
+                "version": 4,
+                "publishStatus": "published",
+                "fullNotesHtml": "<p>Autosaved content from Phase 11.1.</p>",
+                "overview": "More overview",
+                "revisions": [
+                    {
+                        "revisionId": "62b5eb8f-7786-424f-bf02-d3d0823f647c",
+                        "savedAt": "2026-12-27T23:14:19Z",
+                        "by": "user1",
+                        "versionFrom": 2,
+                        "versionTo": 3,
+                        "changeSummary": "Second save",
+                        "chapterId": 0,
+                        "chapterTitle": "Chapter 1",
+                        "chapterContent": {
+                            "id": 1,
+                            "titleEnglish": "Chapter 1",
+                            "version": 3,
+                            "publishStatus": "published",
+                            "fullNotesHtml": "<p>More notes</p>",
+                            "overview": "More overview"
+                        }
+                    },
+                    {
+                        "revisionId": "8336a1cf-693f-493a-bd52-d2178cfaccea",
+                        "savedAt": "2026-12-27T23:14:19Z",
+                        "by": "user1",
+                        "versionFrom": 1,
+                        "versionTo": 2,
+                        "changeSummary": "Initial save",
+                        "chapterId": 0,
+                        "chapterTitle": "Chapter 1",
+                        "chapterContent": {
+                            "id": 1,
+                            "titleEnglish": "Chapter 1",
+                            "version": 2,
+                            "publishStatus": "published",
+                            "fullNotesHtml": "<p>Test notes</p>",
+                            "overview": "Test overview"
+                        }
+                    },
+                    {
+                        "revisionId": "292acabf-2ba6-4cbc-9161-4306eeacf2d7",
+                        "savedAt": "2026-12-27T23:13:21Z",
+                        "by": "user1",
+                        "versionFrom": 2,
+                        "versionTo": 3,
+                        "changeSummary": "Second save",
+                        "chapterId": 0,
+                        "chapterTitle": "Chapter 1",
+                        "chapterContent": {
+                            "id": 1,
+                            "titleEnglish": "Chapter 1",
+                            "version": 3,
+                            "publishStatus": "published",
+                            "fullNotesHtml": "<p>More notes</p>",
+                            "overview": "More overview"
+                        }
+                    },
+                    {
+                        "revisionId": "88a1d745-f8df-4b04-a80d-5a5a0090cba2",
+                        "savedAt": "2026-12-27T23:13:21Z",
+                        "by": "user1",
+                        "versionFrom": 1,
+                        "versionTo": 2,
+                        "changeSummary": "Initial save",
+                        "chapterId": 0,
+                        "chapterTitle": "Chapter 1",
+                        "chapterContent": {
+                            "id": 1,
+                            "titleEnglish": "Chapter 1",
+                            "version": 2,
+                            "publishStatus": "published",
+                            "fullNotesHtml": "<p>Test notes</p>",
+                            "overview": "Test overview"
+                        }
+                    }
+                ],
+                "updatedAt": "2026-12-28T14:11:18Z",
+                "editedBy": 1,
+                "revisionId": "67570045-4d3b-49cf-8f3b-1dea17e83df6"
+            }
+        },
         {
             "revisionId": "62b5eb8f-7786-424f-bf02-d3d0823f647c",
             "savedAt": "2026-12-27T23:14:19Z",
@@ -59,24 +344,9 @@
                 "fullNotesHtml": "<p>More notes</p>",
                 "overview": "More overview"
             }
-        },
-        {
-            "revisionId": "88a1d745-f8df-4b04-a80d-5a5a0090cba2",
-            "savedAt": "2026-12-27T23:13:21Z",
-            "by": "user1",
-            "versionFrom": 1,
-            "versionTo": 2,
-            "changeSummary": "Initial save",
-            "chapterId": 0,
-            "chapterTitle": "Chapter 1",
-            "chapterContent": {
-                "id": 1,
-                "titleEnglish": "Chapter 1",
-                "version": 2,
-                "publishStatus": "published",
-                "fullNotesHtml": "<p>Test notes</p>",
-                "overview": "Test overview"
-            }
         }
-    ]
+    ],
+    "updatedAt": "2026-12-28T14:11:32Z",
+    "editedBy": 1,
+    "revisionId": "cf9a231a-e5e0-4328-83e2-05887aa16661"
 }

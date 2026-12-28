@@ -14,9 +14,11 @@ CREATE TABLE IF NOT EXISTS users (
   medium          TEXT NOT NULL DEFAULT 'hi' CHECK (medium IN ('hi', 'en')),
   reset_token     TEXT NULL,
   reset_expires   TEXT NULL,
+  firebase_uid    TEXT NULL,
   created_at      TEXT NOT NULL DEFAULT (datetime('now')),
   updated_at      TEXT NOT NULL DEFAULT (datetime('now'))
 );
+CREATE INDEX IF NOT EXISTS idx_users_firebase_uid ON users(firebase_uid);
 CREATE INDEX IF NOT EXISTS idx_users_role ON users(role);
 CREATE INDEX IF NOT EXISTS idx_users_banned ON users(is_banned);
 

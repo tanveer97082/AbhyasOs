@@ -2285,7 +2285,8 @@ object AdminPanelManager {
         }
     }
 
-$anchor
+    /** Phase 6.2/6.6: POST /api/v1/theme/tokens/publish — publish theme tokens (and pending CSS draft). */
+    suspend fun publishThemeTokens(context: Context): Result<Unit> = withContext(Dispatchers.IO) {
         try {
             val (_, token) = AdminPanelFirestoreHelpers.requireAdminToken(context)
             phpV1Request(token, "/api/v1/theme/tokens/publish", "POST", "{}")

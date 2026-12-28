@@ -240,7 +240,7 @@ final class CmsController
 
         // Record a revision for autosave (changeSummary marks it as autosave)
         try {
-            $record = Revisions::recordRevision($rel, $chapterBefore ?? $this->notes->readSafeJson($rel) ?? [], $chapter, $actor['id'], 'autosave');
+            $record = Revisions::recordRevision($rel, $chapterBefore ?? $this->notes->readSafeJson($rel) ?? [], $chapter, (string) ($actor['id'] ?? '0'), 'autosave');
             // Merge the returned chapter data
             if (isset($record['chapter']) && is_array($record['chapter'])) {
                 $chapter = array_merge($chapter, $record['chapter']);

@@ -17,6 +17,7 @@ import java.text.SimpleDateFormat
 import java.util.Date
 import java.util.Locale
 import java.util.TimeZone
+import java.util.UUID
 
 /**
  * Low-level Firestore REST wire helpers, field codecs, audit logging, and GDPR deletion
@@ -208,6 +209,15 @@ internal object AdminPanelFirestoreHelpers {
                 .put("before", before.take(160))
                 .put("after", after.take(160))
                 .put("timestampIso", nowIso)
+                // Phase 0.5 shared audit envelope (AdminContract::auditEventSchema):
+                // Firestore admin_audit stays the Android-native store, but every event
+                // now carries the same fields the PHP/shared API emits, so both stores
+                // describe ONE event format (typed actor, source, correlation id).
+                .put("schemaVersion", "1")
+                .put("source", "android")
+                .put("actorType", "firebase_uid")
+                .put("actorId", "firebase_uid:$adminUid")
+                .put("requestId", UUID.randomUUID().toString())
             val body = JSONObject().put("fields", encodeFields(data).put("timestamp", JSONObject().put("timestampValue", nowIso))).toString()
             val conn = (URL("${baseUrl()}/admin_audit").openConnection() as HttpURLConnection).apply {
                 requestMethod = "POST"

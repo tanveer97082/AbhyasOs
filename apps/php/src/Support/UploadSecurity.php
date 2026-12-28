@@ -103,8 +103,9 @@ final class UploadSecurity
         // Content-based MIME detection (never trust $_FILES['type']).
         $finfo = finfo_open(FILEINFO_MIME_TYPE);
         $mime = $finfo !== false ? (string) finfo_file($finfo, $tmpName) : '';
+        // finfo_close() is deprecated since PHP 8.5 (resources free automatically).
         if ($finfo !== false) {
-            finfo_close($finfo);
+            @finfo_close($finfo);
         }
         if ($mime === '' || !isset(self::CONTENT_MIMES[$mime])) {
             throw new \ValueError('File content does not match an allowed PDF/image type.');

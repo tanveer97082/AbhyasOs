@@ -2594,6 +2594,7 @@ internal fun SettingsActivity.openIncidentDialog(
     hostActivity: Context,
     btnLoadIncidents: android.widget.Button
 ) {
+    val dp = hostActivity.resources.displayMetrics.density
     val etIncTitle = EditText(hostActivity).apply {
         hint = "Incident title (required)"
         setText(prefill?.title)
@@ -2601,19 +2602,19 @@ internal fun SettingsActivity.openIncidentDialog(
         setMinHeight(((48.0f * dp).toInt()).coerceAtLeast(16))
     }
     val spIncSeverity = android.widget.Spinner(hostActivity).apply {
-        adapter = android.widget.ArrayAdapter(hostActivity, android.R.layout.simple_spinner_dropdown_item,
+        adapter = android.widget.ArrayAdapter<String>(hostActivity, android.R.layout.simple_spinner_dropdown_item,
             arrayOf("low", "medium", "high", "critical"))
         contentDescription = "Severity"
         prefill?.severity?.let { sev ->
-            setSelection(listOf("low", "medium", "high", "critical").indexOf(sev).coerceAtLeast(0))
+            setSelection(arrayOf("low", "medium", "high", "critical").indexOf(sev).coerceAtLeast(0))
         }
     }
     val spIncStatus = android.widget.Spinner(hostActivity).apply {
-        adapter = android.widget.ArrayAdapter(hostActivity, android.R.layout.simple_spinner_dropdown_item,
+        adapter = android.widget.ArrayAdapter<String>(hostActivity, android.R.layout.simple_spinner_dropdown_item,
             arrayOf("open", "investigating", "resolved", "closed"))
         contentDescription = "Status"
         prefill?.status?.let { st ->
-            setSelection(listOf("open", "investigating", "resolved", "closed").indexOf(st).coerceAtLeast(0))
+            setSelection(arrayOf("open", "investigating", "resolved", "closed").indexOf(st).coerceAtLeast(0))
         }
     }
     val etIncDesc = EditText(hostActivity).apply {
@@ -2646,7 +2647,7 @@ internal fun SettingsActivity.openIncidentDialog(
                 return@setPositiveButton
             }
             promptReauthAndRun("save incident $title") {
-                lifecycleScope.launch {
+                hostActivity.lifecycleScope.launch {
                     val res = AdminPanelManager.saveSecurityIncident(
                         hostActivity,
                         title = title,

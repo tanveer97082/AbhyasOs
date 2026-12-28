@@ -106,9 +106,13 @@ class XmlAndGlitchRegressionTest {
             File("../tests/fixtures/notes_data"),
             File("tests/fixtures/notes_data"),
             File("../../tests/fixtures/notes_data"),
-            File("../../../tests/fixtures/notes_data")
+            File("../../../tests/fixtures/notes_data"),
+            File("apps/php/data/notes_data"),
+            File("../php/data/notes_data"),
+            File("../../apps/php/data/notes_data"),
+            File("../../../apps/php/data/notes_data")
         ).firstOrNull { it.isDirectory }
-        assertTrue("tests/fixtures/notes_data must exist for sanitizer regression", fixturesRoot != null)
+        assertTrue("notes_data fixtures must exist for sanitizer regression", fixturesRoot != null)
         val chapterFiles = fixturesRoot!!.walkTopDown().filter { src ->
             src.isFile && src.extension == "json" &&
                 src.parentFile?.name != "practice_bank" &&

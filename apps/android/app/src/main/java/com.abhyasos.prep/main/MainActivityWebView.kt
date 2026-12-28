@@ -683,6 +683,7 @@ internal fun MainActivity.loadDashboardPortal() {
 
 internal fun MainActivity.loadRevisionPortal() {
     if (revisionPortalLoaded || revisionPortalLoadJob?.isActive == true || isFinishing || isDestroyed) return
+    val wv = ensureRevisionWebView() ?: return
     binding.revisionLoadingIndicator.visibility = View.VISIBLE
     revisionPortalLoadJob = lifecycleScope.launch {
         try {
@@ -690,7 +691,6 @@ internal fun MainActivity.loadRevisionPortal() {
                 repository.getSubjectsIndexRawJson()
             }
             if (isFinishing || isDestroyed) return@launch
-            val wv = ensureRevisionWebView() ?: return@launch
             revisionPortalLoaded = true
             val url = examPortalAssetUrl("revision")
             recordTrustedWebViewUrl(wv, url)
@@ -709,6 +709,7 @@ internal fun MainActivity.loadRevisionPortal() {
 
 internal fun MainActivity.loadTestsPortal() {
     if (testsPortalLoaded || testsPortalLoadJob?.isActive == true || isFinishing || isDestroyed) return
+    val wv = ensureTestsWebView() ?: return
     binding.testsLoadingIndicator.visibility = View.VISIBLE
     testsPortalLoadJob = lifecycleScope.launch {
         try {
@@ -716,7 +717,6 @@ internal fun MainActivity.loadTestsPortal() {
                 repository.getSubjectsIndexRawJson()
             }
             if (isFinishing || isDestroyed) return@launch
-            val wv = ensureTestsWebView() ?: return@launch
             testsPortalLoaded = true
             val url = examPortalAssetUrl("tests")
             recordTrustedWebViewUrl(wv, url)

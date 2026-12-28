@@ -89,7 +89,7 @@ class AppLaunchSmokeTest {
 
         val bottomNav = activity.findViewById<BottomNavigationView>(R.id.bottomNav)
         assertNotNull("BottomNavigationView must be present on launch", bottomNav)
-        assertEquals(4, bottomNav.menu.size())
+        assertEquals(5, bottomNav.menu.size())
 
         // Lazy WebView creation: only default dashboard tab WebView boots on cold launch.
         assertNotNull("dashboardWebView must boot lazily at startup", activity.dashboardWebView)
@@ -110,6 +110,9 @@ class AppLaunchSmokeTest {
         bottomNav.selectedItemId = R.id.nav_tests
         assertTrue("Back callback must be enabled on Tests tab", activity.backPressedCallback?.isEnabled == true)
         assertNotNull("testsWebView boots lazily when tests tab is visited", activity.testsWebView)
+        bottomNav.selectedItemId = R.id.nav_community
+        assertTrue("Back callback must be enabled on Community tab", activity.backPressedCallback?.isEnabled == true)
+        assertNotNull("dashboardWebView hosts the Community tab", activity.dashboardWebView)
         bottomNav.selectedItemId = R.id.nav_dashboard
         assertFalse("Back callback must disable again upon returning to Dashboard root", activity.backPressedCallback?.isEnabled == true)
         assertFalse(activity.isFinishing)

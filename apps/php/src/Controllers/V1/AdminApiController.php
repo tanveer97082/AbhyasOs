@@ -12,6 +12,7 @@ use App\Support\AuditLogger;
 use App\Support\SharedAuth;
 use App\Support\BuilderSchema;
 use App\Support\Catalog;
+use App\Support\ContentStatus;
 use App\Support\Http;
 use App\Support\JobRunner;
 use App\Support\NotesRepository;
@@ -19,6 +20,9 @@ use App\Support\ThemeCss;
 use App\Support\ThemePresets;
 use App\Support\ThemeTokens;
 use App\Support\IdempotencyHelper;
+use DateTime;
+use DateTimeInterface;
+use DateTimeZone;
 use InvalidArgumentException;
 use PDO;
 
@@ -53,8 +57,10 @@ final class AdminApiController
         $resource = trim(str_replace('/api/v1', '', $path), '/');
         $writeResources = [
             'builder',
+            'builder/restore',
             'builder/template/save',
             'builder/template/delete',
+            'deploy/rollback',
             'theme/tokens',
             'theme/tokens/publish',
             'theme/tokens/reset-draft',
@@ -66,6 +72,16 @@ final class AdminApiController
             'theme/presets/reset-draft',
             'theme/css',
             'theme/css/publish',
+            'theme/css/restore-revision',
+            'theme/layout',
+            'theme/layout/header/publish',
+            'theme/layout/footer/publish',
+            'theme/layout/navigation/publish',
+            'theme/layout/cta/publish',
+            'theme/layout/header/reset-draft',
+            'theme/layout/footer/reset-draft',
+            'theme/layout/navigation/reset-draft',
+            'theme/layout/cta/reset-draft',
             'admin/account-links',
         ];
         $isAllowedWrite = in_array($resource, $writeResources, true) && in_array($method, ['POST', 'PUT'], true);
@@ -78,6 +94,8 @@ final class AdminApiController
             $resource === 'health' => $this->health(),
             $resource === 'jobs' => $this->jobs(),
             $resource === 'deploy/version' => $this->deployVersion(),
+            $resource === 'deploy/preflight' => $method === 'GET' ? $this->deployPreflight() : Http::error('Method not allowed. Use GET.', 405),
+            $resource === 'deploy/rollback' => $method === 'POST' ? $this->deployRollback() : Http::error('Method not allowed. Use POST.', 405),
             $resource === 'backup/trigger' => $method === 'POST' ? $this->backupTrigger() : Http::error('Method not allowed. Use POST.', 405),
             $resource === 'backup/status' => $method === 'GET' ? $this->backupStatus() : Http::error('Method not allowed. Use GET.', 405),
             $resource === 'backup' => match (true) {
@@ -102,6 +120,13 @@ final class AdminApiController
             $resource === 'theme/css' => $method === 'GET' ? $this->themeCss() : $this->themeCssSave(),
             $resource === 'theme/css/publish' => $this->themeCssPublish(),
             $resource === 'theme/css/schema' => $this->themeCssSchema(),
+            $resource === 'theme/css/revisions' => $method === 'GET' ? $this->themeCssRevisions() : Http::error('Method not allowed. Use GET.', 405),
+            $resource === 'theme/css/restore-revision' => in_array($method, ['POST', 'PUT'], true) ? $this->themeCssRestoreRevision() : Http::error('Method not allowed. Use POST or PUT.', 405),
+            $resource === 'theme/layout/schema' => $this->themeLayoutSchema(),
+            $resource === 'theme/layout' => $method === 'GET' ? $this->themeLayout() : $this->themeLayoutSave(),
+            preg_match('#^theme/layout/(header|footer|navigation|cta)/(publish|reset-draft)$#', $resource, $lm) === 1 => $lm[2] === 'publish'
+                ? $this->themeLayoutPublish($lm[1])
+                : $this->themeLayoutResetDraft($lm[1]),
             $resource === 'builder' => $method === 'GET' ? $this->builder() : $this->builder_save(),
             $resource === 'builder/schema' => $method === 'GET' ? $this->builderSchema() : Http::error('Method not allowed. Use GET.', 405),
             $resource === 'builder/preview' => $method === 'GET' ? $this->builderPreview() : Http::error('Method not allowed. Use GET.', 405),
@@ -180,7 +205,7 @@ final class AdminApiController
                 ['path' => '/api/v1/reports', 'method' => 'GET', 'auth' => 'requireCan(reports.list) — moderate_reports', 'filters' => ['status', 'q'], 'description' => 'List moderation reports (admin only) with pagination.'],
                 ['path' => '/api/v1/theme', 'method' => 'GET', 'auth' => 'requireCan(settings.read) — manage_options', 'filters' => [], 'description' => 'Get theme settings.'],
                 ['path' => '/api/v1/builder', 'method' => 'GET', 'auth' => 'requireCan(settings.read) — manage_options', 'filters' => [], 'description' => 'Get page builder layout/schema.'],
-                ['path' => '/api/v1/builder', 'method' => 'POST|PUT', 'auth' => 'requireCan(settings.read) — manage_options', 'body' => '{ layout, version?, page? }', 'description' => 'Save page builder layout JSON to site_settings (builder_layout key).'],
+                ['path' => '/api/v1/builder', 'method' => 'POST|PUT', 'auth' => 'requireCan(settings.save) — manage_options', 'body' => '{ layout, version?, page?, draft?, expectedVersion? }', 'description' => 'Save page builder layout JSON to site_settings (builder_layout or builder_layout_draft key) with revision history.'],
                 // Preset endpoints (Phase 6.4)
                 ['path' => '/api/v1/theme/presets', 'method' => 'GET', 'auth' => 'requireCan(settings.read) — manage_options', 'filters' => [], 'description' => 'List all presets (light/draft+published)'],
                 ['path' => '/api/v1/theme/presets/schema', 'method' => 'GET', 'auth' => 'requireCan(settings.read) — manage_options', 'filters' => [], 'description' => 'Get the presets schema (version, types, allowed token groups)'],
@@ -459,11 +484,7 @@ final class AdminApiController
      */
     public function jobs(): never
     {
-        AuthMiddleware::requireUser();
-        $user = AuthMiddleware::optionalUser();
-        if ($user === null || !in_array((string) ($user['role'] ?? ''), ['admin', 'staff'], true)) {
-            Http::error('Admin access required.', 403);
-        }
+        RoleMiddleware::requireStaff();
 
         $jobs = JobRunner::allJobsStatus();
         Http::json([
@@ -483,11 +504,7 @@ final class AdminApiController
         if (!$this->isFeatureFlagEnabled('ff_backup_endpoint')) {
             Http::error('Endpoint not available.', 404);
         }
-        AuthMiddleware::requireUser();
-        $user = AuthMiddleware::optionalUser();
-        if ($user === null || !in_array((string) ($user['role'] ?? ''), ['admin', 'staff'], true)) {
-            Http::error('Admin access required.', 403);
-        }
+        RoleMiddleware::requireCan('settings.read');
 
         $statusFile = dirname(__DIR__, 3) . '/database/backup_status.json';
         $status = [
@@ -523,11 +540,7 @@ final class AdminApiController
         if (!$this->isFeatureFlagEnabled('ff_backup_endpoint')) {
             Http::error('Endpoint not available.', 404);
         }
-        AuthMiddleware::requireUser();
-        $user = AuthMiddleware::optionalUser();
-        if ($user === null || !in_array((string) ($user['role'] ?? ''), ['admin', 'staff'], true)) {
-            Http::error('Admin access required.', 403);
-        }
+        RoleMiddleware::requireCan('settings.save');
 
         $rootDir = dirname(__DIR__, 3);
         $script = $rootDir . '/deploy/backup-db.sh';
@@ -554,16 +567,14 @@ final class AdminApiController
             Http::json([
                 'ok' => false,
                 'error' => 'Backup script failed (exit ' . $exitCode . ').',
-                'output' => implode("
-", $output),
+                'output' => implode("\n", $output),
             ], 500);
         }
 
         Http::json([
             'ok' => true,
             'message' => 'Backup triggered successfully.',
-            'output' => implode("
-", $output),
+            'output' => implode("\n", $output),
         ]);
     }
     private function check(string $name, callable $fn): array
@@ -716,8 +727,8 @@ final class AdminApiController
         $status = strtolower(trim((string) ($_GET['status'] ?? '')));
         $q = strtolower(trim((string) ($_GET['q'] ?? '')));
 
-        if ($status !== '' && !in_array($status, ['draft', 'published', 'scheduled', 'archived'], true)) {
-            Http::error('Invalid status filter. Use draft, published, scheduled, or archived.', 422);
+        if ($status !== '' && !in_array($status, ContentStatus::STATUSES, true)) {
+            Http::error('Invalid status filter. Use ' . implode(', ', ContentStatus::STATUSES) . '.', 422);
         }
 
         $items = [];
@@ -1148,13 +1159,17 @@ final class AdminApiController
      */
     public function builder_save(): never
     {
-        $actor = RoleMiddleware::requireCan('settings.read');
+        $actor = RoleMiddleware::requireCan('settings.save');
         $pdo = Database::pdo();
         $body = Http::jsonBody();
         $layout = $body['layout'] ?? null;
         if (!is_array($layout)) {
             Http::error('Invalid or missing "layout" array in request body.', 422);
         }
+        $isDraft = !empty($body['draft']);
+        $targetKey = $isDraft ? 'builder_layout_draft' : 'builder_layout';
+        $expectedVersion = $body['expectedVersion'] ?? null;
+
         $version = is_string($body['version'] ?? null) && $body['version'] !== '' ? $body['version'] : BuilderSchema::CURRENT_VERSION;
         $page = is_string($body['page'] ?? null) && $body['page'] !== '' ? $body['page'] : 'home';
 
@@ -1178,33 +1193,111 @@ final class AdminApiController
             Http::error('Invalid builder layout.', 422, array_values($validation['details']));
         }
 
+        // Load existing layout for optimistic concurrency check & revision snapshotting.
+        $existingMap = $this->readSiteSettingsMap($pdo, [$targetKey, 'builder_layout', 'builder_layout_revisions']);
+        $existingRaw = $existingMap[$targetKey] ?? ($isDraft ? ($existingMap['builder_layout'] ?? '') : '');
+        $existing = $existingRaw !== '' ? json_decode($existingRaw, true) : null;
+        if (!is_array($existing)) {
+            $existing = null;
+        }
+
+        if ($expectedVersion !== null && $expectedVersion !== '' && $existing !== null) {
+            $want = (string) $expectedVersion;
+            $curLayoutVer = (string) ($existing['layoutVersion'] ?? '');
+            $curRevId = (string) ($existing['revisionId'] ?? '');
+            $curSchemaVer = (string) ($existing['version'] ?? '');
+            if ($want !== $curLayoutVer && $want !== $curRevId && $want !== $curSchemaVer) {
+                Http::error('Builder layout version conflict. Please reload and try again.', 409, [
+                    ['path' => 'expectedVersion', 'message' => 'Current layout version does not match expectedVersion.'],
+                ]);
+            }
+        }
+
         // Safe sanitization: clean HTML/URL props defensively before persistence.
         $layout = BuilderSchema::sanitize($layout);
 
-        $payload = ['version' => $layout['version'], 'page' => $layout['page'], 'widgets' => array_values($layout['widgets'] ?? [])];
+        $now = gmdate('Y-m-d\TH:i:s\Z');
+        $revisionId = Http::uuidV4();
+        $nextLayoutVersion = ($existing !== null && isset($existing['layoutVersion']) && is_numeric($existing['layoutVersion']))
+            ? ((int) $existing['layoutVersion']) + 1
+            : 1;
+
+        $payload = [
+            'version' => $layout['version'],
+            'page' => $layout['page'],
+            'widgets' => array_values($layout['widgets'] ?? []),
+            'status' => $isDraft ? 'draft' : 'published',
+            'layoutVersion' => $nextLayoutVersion,
+            'revisionId' => $revisionId,
+            'updatedAt' => $now,
+            'editedBy' => (int) ($actor['id'] ?? 0),
+        ];
         $json = json_encode($payload, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_INVALID_UTF8_SUBSTITUTE);
         if ($json === false) {
             Http::error('Failed to serialize layout.', 500);
         }
-        $this->upsertSiteSetting($pdo, 'builder_layout', $json);
+
+        // Record revision snapshot in builder_layout_revisions (max 20, newest first).
+        $revisions = [];
+        if (isset($existingMap['builder_layout_revisions'])) {
+            $decodedRevs = json_decode($existingMap['builder_layout_revisions'], true);
+            if (is_array($decodedRevs)) {
+                $revisions = array_values($decodedRevs);
+            }
+        }
+        if ($existing !== null && $revisions === []) {
+            array_unshift($revisions, [
+                'revisionId' => (string) ($existing['revisionId'] ?? Http::uuidV4()),
+                'status' => (string) ($existing['status'] ?? 'published'),
+                'layoutVersion' => (int) ($existing['layoutVersion'] ?? 0),
+                'savedAt' => (string) ($existing['updatedAt'] ?? $now),
+                'editedBy' => (int) ($existing['editedBy'] ?? 0),
+                'layout' => $existing,
+            ]);
+        }
+        array_unshift($revisions, [
+            'revisionId' => $revisionId,
+            'status' => $payload['status'],
+            'layoutVersion' => $nextLayoutVersion,
+            'savedAt' => $now,
+            'editedBy' => (int) ($actor['id'] ?? 0),
+            'layout' => $payload,
+        ]);
+        if (count($revisions) > 20) {
+            $revisions = array_slice($revisions, 0, 20);
+        }
+        $revisionsJson = json_encode($revisions, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_INVALID_UTF8_SUBSTITUTE);
+
+        $this->upsertSiteSetting($pdo, $targetKey, $json);
+        if ($revisionsJson !== false) {
+            $this->upsertSiteSetting($pdo, 'builder_layout_revisions', $revisionsJson);
+        }
 
         $auditDetails = [
             'version' => $payload['version'],
             'page' => $payload['page'],
             'widgets' => count($payload['widgets']),
+            'status' => $payload['status'],
+            'layoutVersion' => $nextLayoutVersion,
+            'revisionId' => $revisionId,
+            'draft' => $isDraft,
         ];
         if ($migration['migrated'] === true && $migration['migrationNotes'] !== []) {
             $auditDetails['migrated'] = true;
             $auditDetails['migrationNotes'] = $migration['migrationNotes'];
         }
 
-        AuditLogger::record($actor, 'builder.layout_save', 'settings', 'builder_layout', $auditDetails, null, 'page builder layout saved');
+        AuditLogger::record($actor, 'builder.layout_save', 'settings', $targetKey, $auditDetails, null, $isDraft ? 'page builder draft saved' : 'page builder layout saved');
 
         Http::json([
             'ok' => true,
             'builder' => [
                 'version' => $payload['version'],
-                'source' => 'settings',
+                'layoutVersion' => $nextLayoutVersion,
+                'revisionId' => $revisionId,
+                'status' => $payload['status'],
+                'updatedAt' => $now,
+                'source' => $isDraft ? 'draft' : 'settings',
                 'layout' => $payload,
                 'migrated' => $migration['migrated'],
                 'migrationNotes' => $migration['migrationNotes'],
@@ -1214,22 +1307,17 @@ final class AdminApiController
 
     /**
      * GET /api/v1/builder/preview — get authenticated preview of builder layout.
-     * Returns current layout for preview rendering (no cache so always fresh).
+     * Prefers builder_layout_draft when present, falling back to builder_layout.
      */
     public function builderPreview(): never
     {
         RoleMiddleware::requireCan('settings.read');
         $pdo = Database::pdo();
-        $rows = $pdo->query('SELECT setting_key, setting_value FROM site_settings WHERE setting_key = \'builder_layout\' LIMIT 1')->fetchAll();
-        $layout = null;
-        foreach ($rows as $r) {
-            $decoded = json_decode((string) $r['setting_value'], true);
-            if (is_array($decoded)) {
-                $layout = $decoded;
-                break;
-            }
-        }
-        if ($layout === null) {
+        $map = $this->readSiteSettingsMap($pdo, ['builder_layout_draft', 'builder_layout']);
+        $source = isset($map['builder_layout_draft']) ? 'draft' : 'published';
+        $raw = $map['builder_layout_draft'] ?? ($map['builder_layout'] ?? '');
+        $layout = $raw !== '' ? json_decode($raw, true) : null;
+        if (!is_array($layout)) {
             $layout = [
                 'version' => '1.0.0',
                 'page' => 'home',
@@ -1238,11 +1326,13 @@ final class AdminApiController
                     ['type' => 'notice', 'props' => ['message' => 'Welcome to AbhyasOS Admin']],
                 ],
             ];
+            $source = 'default';
         }
         Http::json([
             'ok' => true,
             'preview' => [
-                'status' => 'draft',
+                'status' => $layout['status'] ?? $source,
+                'layoutVersion' => $layout['layoutVersion'] ?? null,
                 'updatedAt' => $layout['updatedAt'] ?? null,
                 'revisionId' => $layout['revisionId'] ?? null,
                 'layout' => $layout,
@@ -1274,7 +1364,7 @@ final class AdminApiController
      */
     public function builderRestore(): never
     {
-        $actor = RoleMiddleware::requireCan('settings.read');
+        $actor = RoleMiddleware::requireCan('settings.save');
         $body = Http::jsonBody();
         $revisionId = trim((string) ($body['revisionId'] ?? ''));
         if ($revisionId === '') {
@@ -1353,7 +1443,7 @@ final class AdminApiController
      */
     public function builderTemplateSave(): never
     {
-        $actor = RoleMiddleware::requireCan('settings.read');
+        $actor = RoleMiddleware::requireCan('settings.save');
         $pdo = Database::pdo();
         $body = Http::jsonBody();
         $name = trim((string) ($body['name'] ?? ''));
@@ -1434,7 +1524,7 @@ final class AdminApiController
      */
     public function builderTemplateDelete(): never
     {
-        $actor = RoleMiddleware::requireCan('settings.read');
+        $actor = RoleMiddleware::requireCan('settings.save');
         $body = Http::jsonBody();
         $templateId = trim((string) ($body['templateId'] ?? ''));
         if ($templateId === '') {
@@ -1511,7 +1601,7 @@ final class AdminApiController
             $w = $widgets[$i] ?? [];
             if (!is_array($w)) {
                 $html .= '<div class="wp-widget wp-widget--fallback wp-widget--error" style="padding:12px;color:#b91c1c;">'
-                    . '<strong>Unsupported widget type</strong>: ' . (isset($w['type']) ? $w['type'] : 'null') . '</div>';
+                    . '<strong>Unsupported widget type</strong>: null</div>';
                 continue;
             }
             $type = $w['type'] ?? '';
@@ -1543,7 +1633,7 @@ final class AdminApiController
                 return '<h' . $lvl . ' style="text-align:' . $align . ';margin:0;">' . $esc($props['text'] ?? '') . '</h' . $lvl . '>';
 
             case 'richtext':
-                return '<div>' . ($props['body'] ?? '') . '</div>';
+                return '<div>' . BuilderSchema::sanitizeHtml((string) ($props['body'] ?? '')) . '</div>';
 
             case 'button':
                 $text = $props['text'] ?? 'Button';
@@ -1572,19 +1662,18 @@ final class AdminApiController
                     . '</div>';
 
             case 'subjectgrid':
-                $subjects = $props['subjects'] ?? '';
-                $cols = isset($props['cols']) ? $props['cols'] : '3';
-                $subjs = array_filter(array_map('trim', explode('[,;\\n]', $subjects)));
+                $subjects = (string) ($props['subjects'] ?? '');
+                $subjs = array_filter(array_map('trim', preg_split('/[,;\r\n]+/', $subjects) ?: []));
                 if (! $subjs) $subjs = ['Subject'];
-                $items = array_map(function ($s) {
+                $items = array_map(function ($s) use ($esc) {
                     return '<span style="border:1px solid #d1d5db;border-radius:6px;padding:6px 8px;background:#f9fafb;display:inline-block;margin:2px 4px;">' . $esc($s) . '</span>';
                 }, $subjs);
                 return '<div style="display:flex;flex-wrap:wrap;gap:6px;">' . implode('', $items) . '</div>';
 
             case 'faq':
-                $questions = $props['questions'] ?? '';
+                $questions = (string) ($props['questions'] ?? '');
                 $pairs = [];
-                foreach (explode("\\n", $questions) as $line) {
+                foreach (explode("\n", $questions) as $line) {
                     $line = trim($line);
                     if (! $line) continue;
                     $sep = strpos($line, '::');
@@ -1615,21 +1704,25 @@ final class AdminApiController
                     . '</div>';
 
             case 'image':
-                $src = $props['src'] ?? '';
-                $alt = $props['alt'] ?? 'Image';
-                if ($src) {
-                    return '<div style="text-align:center;"><img src="' . $esc($src) . '" alt="' . $esc($alt) . '" style="max-width:160px;height:auto;border:1px solid #d1d5db;border-radius:6px;"></div>';
+                $src = BuilderSchema::safeUrl((string) ($props['src'] ?? $props['url'] ?? ''));
+                $alt = (string) ($props['alt'] ?? 'Image');
+                $wAttr = isset($props['width']) && is_numeric($props['width']) && (int) $props['width'] > 0
+                    ? (int) $props['width'] : 160;
+                $hAttr = isset($props['height']) && is_numeric($props['height']) && (int) $props['height'] > 0
+                    ? (int) $props['height'] : 120;
+                if ($src !== '') {
+                    return '<div style="text-align:center;"><img src="' . $esc($src) . '" alt="' . $esc($alt) . '" width="' . $wAttr . '" height="' . $hAttr . '" loading="lazy" decoding="async" style="max-width:160px;height:auto;border:1px solid #d1d5db;border-radius:6px;"></div>';
                 }
                 return '<div style="text-align:center;padding:24px 16px;border:2px dashed #d1d5db;border-radius:6px;color:#6b7280;">Image</div>';
 
             case 'iconlist':
-                $items = $props['items'] ?? '';
-                $lines = array_filter(array_map('trim', explode("\\n", $items)));
+                $items = (string) ($props['items'] ?? '');
+                $lines = array_filter(array_map('trim', explode("\n", $items)));
                 if (! $lines) $lines = ['Item 1', 'Item 2', 'Item 3'];
                 $outs = [];
                 foreach ($lines as $line) {
                     $parts = explode(' ', $line, 2);
-                    $icon = $parts[0] ?? '\\u25aa';
+                    $icon = $parts[0] ?? "\u{25aa}";
                     $text = $parts[1] ?? $line;
                     $outs[] = '<span style="margin-right:8px;font-size:16px;">' . $esc($icon) . '</span>'
                         . '<span style="font-size:14px;">' . $esc($text) . '</span>';
@@ -2543,6 +2636,62 @@ final class AdminApiController
     }
 
     /**
+     * GET /api/v1/theme/css/revisions — list saved custom CSS revisions.
+     */
+    public function themeCssRevisions(): never
+    {
+        RoleMiddleware::requireCan('settings.read');
+        $revisions = ThemeCss::getRevisions();
+        Http::json(['ok' => true, 'revisions' => $revisions]);
+    }
+
+    /**
+     * POST|PUT /api/v1/theme/css/restore-revision — restore a custom CSS revision as draft.
+     * Body: { index }
+     */
+    public function themeCssRestoreRevision(): never
+    {
+        $actor = RoleMiddleware::requireCan('settings.save');
+        $pdo = Database::pdo();
+        $body = Http::jsonBody();
+        $index = $body['index'] ?? null;
+        if (!is_numeric($index)) {
+            Http::error('Revision index is required and must be a number.', 422, [
+                ['path' => 'index', 'message' => 'Revision index is required and must be a number.'],
+            ]);
+        }
+        $idx = (int) $index;
+        $revisions = ThemeCss::getRevisions();
+        if ($idx < 0 || $idx >= count($revisions)) {
+            Http::error('Custom CSS revision not found.', 404, [
+                ['path' => 'index', 'message' => 'Revision index out of range.'],
+            ]);
+        }
+
+        $rawCss = ThemeCss::restoreRevision($idx);
+        try {
+            $clean = ThemeCss::sanitizeCss($rawCss);
+        } catch (InvalidArgumentException $e) {
+            Http::error('Revision CSS failed validation.', 422, [
+                ['path' => 'css', 'code' => 'unsafe', 'message' => $e->getMessage()],
+            ]);
+        }
+
+        $this->upsertSiteSetting($pdo, ThemeCss::getCssDraftStorageKey(), $clean);
+        AuditLogger::record($actor, 'theme.css_restore_revision', 'settings', ThemeCss::getCssDraftStorageKey(), [
+            'index' => $idx,
+            'sizeBytes' => strlen($clean),
+        ], null, 'custom CSS revision restored: index ' . $idx);
+
+        Http::json([
+            'ok' => true,
+            'css' => $clean,
+            'source' => 'draft',
+            'sizeBytes' => strlen($clean),
+        ]);
+    }
+
+    /**
      * Upserts a site_settings row across MySQL (NOW()) and SQLite (datetime('now')).
      */
     private function upsertSiteSetting(PDO $pdo, string $key, string $value): void
@@ -2604,4 +2753,318 @@ final class AdminApiController
         }
         return $flat;
     }
+
+    
+    /**
+     * POST /api/v1/deploy/rollback - Rollback to a previous deploy version.
+     * Body: { targetVersion?, reason? }
+     * Returns { ok, previousVersion, targetVersion, reason }
+     */
+    public function deployRollback(): never
+    {
+        $actor = RoleMiddleware::requireCan('deploy.rollback');
+        $body = Http::jsonBody();
+        $targetVersion = trim((string) ($body['targetVersion'] ?? ''));
+        $reason = trim((string) ($body['reason'] ?? 'Manual rollback'));
+
+        $pdo = Database::pdo();
+        // Read current deploy version and history using prepared statements.
+        $map = $this->readSiteSettingsMap($pdo, ['deploy_version', 'deploy_version_history']);
+        $currentVersion = $map['deploy_version'] ?? '';
+        $historyDecoded = isset($map['deploy_version_history'])
+            ? json_decode($map['deploy_version_history'], true)
+            : [];
+        $history = is_array($historyDecoded) ? array_values($historyDecoded) : [];
+        $previousVersion = '';
+
+        // If a target version is specified, validate it exists in history.
+        if ($targetVersion !== '') {
+            $found = false;
+            foreach ($history as $entry) {
+                $ver = is_array($entry) ? (string) ($entry['version'] ?? '') : '';
+                if ($ver === $targetVersion) {
+                    $found = true;
+                    break;
+                }
+            }
+            if (!$found) {
+                Http::error('Target version ' . $targetVersion . ' not found in deployment history.', 404);
+            }
+            $previousVersion = $targetVersion;
+        } else {
+            // Find the entry just before the current version.
+            $currentIdx = -1;
+            foreach ($history as $idx => $entry) {
+                $ver = is_array($entry) ? (string) ($entry['version'] ?? '') : '';
+                if ($ver === $currentVersion) {
+                    $currentIdx = $idx;
+                    break;
+                }
+            }
+            if ($currentIdx > 0 && $currentIdx < count($history)) {
+                $prevEntry = $history[$currentIdx - 1];
+                $previousVersion = is_array($prevEntry) ? (string) ($prevEntry['version'] ?? '') : '';
+            }
+            if ($previousVersion === '') {
+                Http::error('No previous deployment version available for rollback.', 404);
+            }
+        }
+
+        // Update deploy version to the previous version.
+        $this->upsertSiteSetting($pdo, 'deploy_version', $previousVersion);
+
+        // Record the rollback in audit log.
+        AuditLogger::record($actor, 'deploy.rollback', 'deploy', 'deploy_version', [
+            'previousVersion' => $previousVersion,
+            'currentVersion' => $currentVersion,
+            'targetVersion' => $targetVersion,
+            'reason' => $reason,
+        ], null, 'rollback executed');
+
+        Http::json([
+            'ok' => true,
+            'previousVersion' => $previousVersion,
+            'targetVersion' => $targetVersion,
+            'reason' => $reason,
+        ]);
+    }
+
+
+
+    /**
+     * GET /api/v1/deploy/preflight — Migration preflight check.
+     * Validates that the target schema migration is safe to run.
+     * Returns { ok, safe, warnings, currentVersion, targetVersion }
+     */
+    public function deployPreflight(): never
+    {
+        RoleMiddleware::requireCan('settings.read');
+        $pdo = Database::pdo();
+        $safe = true;
+        $warnings = [];
+
+        // Fetch deploy version, builder layout, and migration notes in one prepared query.
+        $map = $this->readSiteSettingsMap($pdo, ['deploy_version', 'builder_layout', 'migration_notes']);
+        $currentVersion = $map['deploy_version'] ?? '1.0.0';
+
+        // Check builder_layout exists and has version field.
+        $layout = $map['builder_layout'] ?? null;
+        if ($layout !== null) {
+            $layoutData = json_decode($layout, true);
+            if (!is_array($layoutData) || !isset($layoutData['version'])) {
+                $warnings[] = 'builder_layout missing version field';
+                $safe = false;
+            }
+        }
+
+        // Check site_settings table is accessible.
+        try {
+            $stmt = $pdo->prepare('SELECT COUNT(*) FROM site_settings');
+            $stmt->execute();
+            $stmt->fetchColumn();
+        } catch (\Throwable) {
+            $safe = false;
+            $warnings[] = 'site_settings table not accessible';
+        }
+
+        // Check for pending migration notes.
+        $pendingNotes = [];
+        if (isset($map['migration_notes'])) {
+            $decodedNotes = json_decode($map['migration_notes'], true);
+            $pendingNotes = is_array($decodedNotes) ? $decodedNotes : [];
+        }
+
+        Http::json([
+            'ok' => $safe,
+            'currentVersion' => $currentVersion,
+            'targetVersion' => $map['deploy_version'] ?? null,
+            'safe' => $safe,
+            'warnings' => $warnings,
+            'pendingMigrationNotes' => $pendingNotes,
+        ]);
+    }
+
+    /**
+     * Default layout settings extracted from ThemeTokens descriptor for header/footer/navigation/cta.
+     * @return array<string, mixed>
+     */
+    private function defaultThemeLayoutGroups(): array
+    {
+        $desc = ThemeTokens::descriptor();
+        $out = [];
+        foreach (['header', 'footer', 'navigation', 'cta'] as $gKey) {
+            $groupObj = [];
+            foreach ($desc['groups'] ?? [] as $g) {
+                if (($g['key'] ?? '') !== $gKey) {
+                    continue;
+                }
+                foreach ($g['tokens'] ?? [] as $tok) {
+                    $groupObj[(string) $tok['key']] = $tok['default'];
+                }
+            }
+            $out[$gKey] = $groupObj;
+        }
+        return $out;
+    }
+
+    /**
+     * @return array{published: array<string, mixed>, draft: array<string, mixed>|null, setting: array<string, mixed>, source: string, draftPerGroup: array<string, bool>}
+     */
+    private function readThemeLayoutState(PDO $pdo): array
+    {
+        $defaults = ['version' => ThemeTokens::CURRENT_VERSION, 'groups' => $this->defaultThemeLayoutGroups()];
+        $map = $this->readSiteSettingsMap($pdo, ['theme_layout', 'theme_layout_draft']);
+        $pubDecoded = isset($map['theme_layout']) ? json_decode($map['theme_layout'], true) : null;
+        $hasPublished = is_array($pubDecoded) && is_array($pubDecoded['groups'] ?? null);
+        $published = $hasPublished
+            ? ['version' => (string) ($pubDecoded['version'] ?? ThemeTokens::CURRENT_VERSION), 'groups' => array_replace_recursive($defaults['groups'], $pubDecoded['groups'])]
+            : $defaults;
+
+        $draftDecoded = isset($map['theme_layout_draft']) ? json_decode($map['theme_layout_draft'], true) : null;
+        $draft = is_array($draftDecoded) && is_array($draftDecoded['groups'] ?? null)
+            ? ['version' => (string) ($draftDecoded['version'] ?? ThemeTokens::CURRENT_VERSION), 'groups' => array_replace_recursive($published['groups'], $draftDecoded['groups'])]
+            : null;
+
+        $draftPerGroup = ['header' => false, 'footer' => false, 'navigation' => false, 'cta' => false];
+        if ($draft !== null) {
+            foreach (array_keys($draftPerGroup) as $gk) {
+                $draftPerGroup[$gk] = ($draft['groups'][$gk] ?? null) !== ($published['groups'][$gk] ?? null);
+            }
+        }
+
+        return [
+            'published' => $published,
+            'draft' => $draft,
+            'setting' => $draft ?? $published,
+            'source' => $draft !== null ? 'draft' : ($hasPublished ? 'settings' : 'defaults'),
+            'draftPerGroup' => $draftPerGroup,
+        ];
+    }
+
+    public function themeLayoutSchema(): never
+    {
+        RoleMiddleware::requireCan('settings.read');
+        $desc = ThemeTokens::descriptor();
+        $schema = [];
+        foreach (['header', 'footer', 'navigation', 'cta'] as $gKey) {
+            $fields = [];
+            foreach ($desc['groups'] ?? [] as $g) {
+                if (($g['key'] ?? '') !== $gKey) {
+                    continue;
+                }
+                foreach ($g['tokens'] ?? [] as $tok) {
+                    $fields[(string) $tok['key']] = [
+                        'type' => $tok['type'],
+                        'default' => $tok['default'],
+                        'constraints' => $tok['constraints'] ?? [],
+                    ];
+                }
+            }
+            $schema[$gKey] = $fields;
+        }
+        Http::json(['ok' => true, 'version' => ThemeTokens::CURRENT_VERSION, 'schema' => $schema]);
+    }
+
+    public function themeLayout(): never
+    {
+        RoleMiddleware::requireCan('settings.read');
+        $state = $this->readThemeLayoutState(Database::pdo());
+        Http::json([
+            'ok' => true,
+            'setting' => $state['setting'],
+            'published' => $state['published'],
+            'source' => $state['source'],
+            'draftPerGroup' => $state['draftPerGroup'],
+        ]);
+    }
+
+    public function themeLayoutSave(): never
+    {
+        $actor = RoleMiddleware::requireCan('settings.save');
+        $body = Http::jsonBody();
+        $groups = is_array($body['groups'] ?? null) ? $body['groups'] : null;
+        if ($groups === null) {
+            Http::error('groups object is required.', 422, [['path' => 'groups', 'message' => 'groups must be an object.']]);
+        }
+        $allowed = ['header', 'footer', 'navigation', 'cta'];
+        $filtered = array_intersect_key($groups, array_flip($allowed));
+        $candidate = ['version' => (string) ($body['version'] ?? ThemeTokens::CURRENT_VERSION), 'groups' => $filtered];
+        $check = ThemeTokens::validate($candidate);
+        if (!$check['valid']) {
+            Http::error('Invalid theme layout settings.', 422, $check['details']);
+        }
+        $clean = ThemeTokens::sanitize($candidate);
+        $pdo = Database::pdo();
+        $state = $this->readThemeLayoutState($pdo);
+        $mergedGroups = $state['setting']['groups'];
+        foreach ($allowed as $gk) {
+            if (array_key_exists($gk, $filtered) && isset($clean['groups'][$gk])) {
+                $mergedGroups[$gk] = $clean['groups'][$gk];
+            }
+        }
+        $draftPayload = ['version' => ThemeTokens::CURRENT_VERSION, 'groups' => $mergedGroups];
+        $this->upsertSiteSetting($pdo, 'theme_layout_draft', (string) json_encode($draftPayload, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES));
+        AuditLogger::record($actor, 'theme.layout_draft_save', 'theme', 'theme_layout_draft', ['groups' => array_keys($filtered)], null, 'layout draft saved');
+        $next = $this->readThemeLayoutState($pdo);
+        Http::json(['ok' => true, 'setting' => $next['setting'], 'published' => $next['published'], 'source' => $next['source'], 'draftPerGroup' => $next['draftPerGroup']]);
+    }
+
+    public function themeLayoutPublish(string $group): never
+    {
+        $actor = RoleMiddleware::requireCan('settings.save');
+        $pdo = Database::pdo();
+        $state = $this->readThemeLayoutState($pdo);
+        if ($state['draft'] === null) {
+            Http::error('No layout draft to publish.', 409);
+        }
+        $pubGroups = $state['published']['groups'];
+        $pubGroups[$group] = $state['draft']['groups'][$group] ?? $pubGroups[$group];
+        $pubPayload = ['version' => ThemeTokens::CURRENT_VERSION, 'groups' => $pubGroups];
+        $this->upsertSiteSetting($pdo, 'theme_layout', (string) json_encode($pubPayload, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES));
+        $remainingDraft = $state['draft'];
+        $hasDiff = false;
+        foreach (['header', 'footer', 'navigation', 'cta'] as $gk) {
+            if (($remainingDraft['groups'][$gk] ?? null) !== ($pubGroups[$gk] ?? null)) {
+                $hasDiff = true;
+                break;
+            }
+        }
+        if ($hasDiff) {
+            $this->upsertSiteSetting($pdo, 'theme_layout_draft', (string) json_encode($remainingDraft, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES));
+        } else {
+            $del = $pdo->prepare('DELETE FROM site_settings WHERE setting_key = :k');
+            $del->execute([':k' => 'theme_layout_draft']);
+        }
+        AuditLogger::record($actor, 'theme.layout_publish', 'theme', "theme_layout.{$group}", ['group' => $group], null, 'layout group published');
+        $next = $this->readThemeLayoutState($pdo);
+        Http::json(['ok' => true, 'published' => true, 'setting' => $next['setting'], 'source' => $next['source'], 'draftPerGroup' => $next['draftPerGroup']]);
+    }
+
+    public function themeLayoutResetDraft(string $group): never
+    {
+        $actor = RoleMiddleware::requireCan('settings.save');
+        $pdo = Database::pdo();
+        $state = $this->readThemeLayoutState($pdo);
+        if ($state['draft'] !== null) {
+            $nextDraft = $state['draft'];
+            $nextDraft['groups'][$group] = $state['published']['groups'][$group] ?? [];
+            $hasDiff = false;
+            foreach (['header', 'footer', 'navigation', 'cta'] as $gk) {
+                if (($nextDraft['groups'][$gk] ?? null) !== ($state['published']['groups'][$gk] ?? null)) {
+                    $hasDiff = true;
+                    break;
+                }
+            }
+            if ($hasDiff) {
+                $this->upsertSiteSetting($pdo, 'theme_layout_draft', (string) json_encode($nextDraft, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES));
+            } else {
+                $del = $pdo->prepare('DELETE FROM site_settings WHERE setting_key = :k');
+                $del->execute([':k' => 'theme_layout_draft']);
+            }
+        }
+        AuditLogger::record($actor, 'theme.layout_reset_draft', 'theme', "theme_layout.{$group}", ['group' => $group], null, 'layout group draft reset');
+        $next = $this->readThemeLayoutState($pdo);
+        Http::json(['ok' => true, 'setting' => $next['setting'], 'published' => $next['published'], 'source' => $next['source'], 'draftPerGroup' => $next['draftPerGroup']]);
+    }
+
 }

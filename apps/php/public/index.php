@@ -29,19 +29,23 @@ use App\Controllers\AiController;
 use App\Controllers\AnalyticsController;
 use App\Controllers\AuthController;
 use App\Controllers\CmsController;
+use App\Controllers\CommunityController;
 use App\Controllers\FeedsController;
+use App\Controllers\HomeworkController;
 use App\Controllers\NotesController;
 use App\Controllers\PageController;
 use App\Controllers\ProgressController;
 use App\Controllers\ProfileController;
 use App\Controllers\QuizController;
+use App\Controllers\ReferralController;
 use App\Controllers\RevisionController;
 use App\Controllers\RolesAndSettingsController;
 use App\Controllers\StaffProtectionController;
 use App\Controllers\AccessReviewController;
 use App\Controllers\EmailController;
-use App\Controllers\FirebaseNotification;
+use App\Controllers\FirebaseController;
 use App\Controllers\TeamController;
+use App\Controllers\TimetableController;
 use App\Controllers\PrivacyController;
 use App\Controllers\SecuritySettingsController;
 use App\Controllers\V1\AdminApiController;
@@ -111,7 +115,27 @@ if ($path === '/api/v1' || str_starts_with($path, '/api/v1/')) {
     RequestIdMiddleware::resolve();
     RequestLogger::setRoute($path);
 
+    // Reject method-override attempts up front: the router only trusts REQUEST_METHOD.
+    if (
+        Http::header('X-HTTP-Method-Override') !== ''
+        || (isset($_POST['_method']) && is_string($_POST['_method']) && trim($_POST['_method']) !== '')
+    ) {
+        Http::error('HTTP method override is not permitted.', 405);
+    }
+
+    // Same-origin and session-CSRF protection for state-changing /api/v1/* calls.
+    if (!in_array($method, ['GET', 'HEAD', 'OPTIONS'], true)) {
+        if (!SessionService::verifyOriginForMutation()) {
+            Http::error('Invalid CSRF token or cross-origin request blocked.', 403);
+        }
+        if (SessionService::userId() > 0 && !SessionService::verifyCsrfForMutation()) {
+            Http::error('Invalid CSRF token or cross-origin request blocked.', 403);
+        }
+    }
+
     $isMaintenanceBypass = $path === '/api/v1'
+        || $path === '/api/v1/health'
+        || $path === '/api/v1/deploy/version'
         || str_starts_with($path, '/api/v1/auth/');
     if (!$isMaintenanceBypass) {
         try {
@@ -123,6 +147,23 @@ if ($path === '/api/v1' || str_starts_with($path, '/api/v1/')) {
         } catch (\Throwable) {
             // site_settings table may not exist yet on fresh install
         }
+    }
+
+    // Community chat v1 routes (handled before AdminApiController::dispatch, which exits).
+    if ($path === '/api/v1/community' || str_starts_with($path, '/api/v1/community/') || $path === '/api/v1/uploads') {
+        $m = [];
+        match (true) {
+            $method === 'POST' && preg_match('#^/api/v1/community/messages/([0-9]+)/reply$#', $path, $m) === 1 => (new CommunityController())->postReply((int) $m[1]),
+            $method === 'POST' && preg_match('#^/api/v1/community/messages/([0-9]+)/report$#', $path, $m) === 1 => (new CommunityController())->reportMessage((int) $m[1]),
+            $method === 'DELETE' && preg_match('#^/api/v1/community/messages/([0-9]+)$#', $path, $m) === 1 => (new CommunityController())->deleteMessage((int) $m[1]),
+            $method === 'PATCH' && preg_match('#^/api/v1/community/groups/([0-9]+)$#', $path, $m) === 1 => (new CommunityController())->updateGroup((int) $m[1]),
+            $method === 'GET' && $path === '/api/v1/community/groups' => (new CommunityController())->listGroups(),
+            $method === 'POST' && $path === '/api/v1/community/groups' => (new CommunityController())->createGroup(),
+            $method === 'GET' && $path === '/api/v1/community/messages' => (new CommunityController())->listMessages(),
+            $method === 'POST' && $path === '/api/v1/community/messages' => (new CommunityController())->postMessage(),
+            $method === 'POST' && $path === '/api/v1/uploads' => (new CommunityController())->uploadImage(),
+            default => Http::error('API endpoint not found.', 404),
+        };
     }
 
     (new AdminApiController())->dispatch($path, $method);
@@ -204,6 +245,26 @@ if ($path === '/api' || str_starts_with($path, '/api/')) {
         $method === 'POST' && $path === '/api/auth/password-reset' => (new ProfileController())->passwordReset(),
 
         // Email (zero-dependency PHP mail())
+        // Referral system
+        $method === 'GET' && $path === '/api/referral/code' => (new ReferralController())->code(),
+        $method === 'GET' && $path === '/api/referral/status' => (new ReferralController())->status(),
+        $method === 'POST' && $path === '/api/referral/validate' => (new ReferralController())->validate(),
+        $method === 'GET' && $path === '/api/admin/referrals' => (new ReferralController())->adminList(),
+
+        // Homework System
+        $method === 'POST' && $path === '/api/homework/assign' => (new HomeworkController())->assign(),
+        $method === 'GET' && $path === '/api/homework/list' => (new HomeworkController())->list(),
+        $method === 'POST' && $path === '/api/homework/submit' => (new HomeworkController())->submit(),
+        $method === 'GET' && preg_match('#^/api/homework/status/([0-9]+)$#', $path, $m) === 1 => (new HomeworkController())->status($m[1]),
+        $method === 'POST' && $path === '/api/homework/grade' => (new HomeworkController())->grade(),
+        $method === 'GET' && $path === '/api/homework/my-submissions' => (new HomeworkController())->mySubmissions(),
+
+        // Timetable / Class Schedule
+        $method === 'POST' && $path === '/api/timetable/create' => (new TimetableController())->create(),
+        $method === 'GET' && $path === '/api/timetable/list' => (new TimetableController())->list(),
+        $method === 'GET' && $path === '/api/timetable/my-schedule' => (new TimetableController())->mySchedule(),
+        $method === 'DELETE' && preg_match('#^/api/timetable/delete/([0-9]+)$#', $path, $m) === 1 => (new TimetableController())->delete($m[1]),
+
         $method === 'GET' && $path === '/api/email/status' => (new EmailController())->status(),
         $method === 'POST' && $path === '/api/email/send' => (new EmailController())->send(),
         $method === 'POST' && $path === '/api/email/contact' => (new EmailController())->contact(),
@@ -310,6 +371,10 @@ if ($path === '/api' || str_starts_with($path, '/api/')) {
         $method === 'GET' && $path === '/api/admin/content/chapter-full' => (new CmsController())->getChapterFull(),
         $method === 'POST' && $path === '/api/admin/content/chapter-notes' => (new CmsController())->saveChapterNotes(),
         $method === 'POST' && $path === '/api/admin/content/mcqs/bulk-tag' => (new CmsController())->bulkTagMcqs(),
+        $method === 'POST' && $path === '/api/admin/content/bulk-tag-notices' => (new CmsController())->bulkTagNotices(),
+        $method === 'POST' && $path === '/api/admin/content/bulk-move-media' => (new CmsController())->bulkMoveMedia(),
+        $method === 'POST' && $path === '/api/admin/content/bulk-update-chapters' => (new CmsController())->bulkUpdateChapters(),
+        $method === 'POST' && $path === '/api/admin/content/bulk-delete-chapters' => (new CmsController())->bulkDeleteChapters(),
         $method === 'GET' && $path === '/api/admin/content/taxonomy' => (new CmsController())->getTaxonomy(),
         $method === 'POST' && $path === '/api/admin/content/taxonomy' => (new CmsController())->saveTaxonomy(),
         $method === 'GET' && $path === '/api/admin/media/list' => (new CmsController())->listMedia(),
@@ -374,8 +439,10 @@ if ($path === '/api' || str_starts_with($path, '/api/')) {
 // as executable/html content.
 if ($path === '/uploads' || str_starts_with($path, '/uploads/')) {
     $uploadDir = realpath(dirname(__DIR__) . '/public/uploads');
-    $requested = ltrim((string) $path, '/');
-    $target = realpath($uploadDir . DIRECTORY_SEPARATOR . $requested);
+    $requested = ltrim(substr((string) $path, strlen('/uploads')), '/');
+    $target = $uploadDir !== false && $requested !== ''
+        ? realpath($uploadDir . DIRECTORY_SEPARATOR . $requested)
+        : false;
     if (
         $uploadDir === false || $target === false
         || !is_file($target)
@@ -391,9 +458,14 @@ if ($path === '/uploads' || str_starts_with($path, '/uploads/')) {
     if ($finfo !== false) {
         finfo_close($finfo);
     }
+    $safeInlineMimes = ['image/jpeg', 'image/png', 'image/webp', 'image/gif'];
     header('X-Content-Type-Options: nosniff');
     header('Content-Type: ' . $mime);
-    header('Content-Disposition: attachment; filename="' . rawurlencode(basename($target)) . '"');
+    if (in_array(strtolower($mime), $safeInlineMimes, true)) {
+        header('Content-Disposition: inline; filename="' . rawurlencode(basename($target)) . '"');
+    } else {
+        header('Content-Disposition: attachment; filename="' . rawurlencode(basename($target)) . '"');
+    }
     header('Cache-Control: public, max-age=31536000, immutable');
     header('Content-Length: ' . (string) filesize($target));
     readfile($target);
@@ -408,6 +480,7 @@ if (isset($_GET['team']) && $_GET['team'] !== '' && $path === '/') {
 
 match ($path) {
     '/', '/dashboard' => $pages->render('dashboard'),
+    '/community' => $pages->render('community'),
     '/notes' => $pages->render('notes'),
     '/flashcards' => $pages->render('flashcards'),
     '/revision' => $pages->render('revision'),

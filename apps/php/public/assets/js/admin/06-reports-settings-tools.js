@@ -30,6 +30,7 @@ async function submitReport() {
 // (rest of the file, keeping original loadReports function)
 
 // Refresh reports list after submit
+const loadReports = refreshReports;
 async function refreshReports() {
   const st = document.getElementById('wpReportFilter')?.value;
   const box = document.getElementById('wpReportsBox');
@@ -646,7 +647,11 @@ async function loadContentMcqQaReport() {
 async function doMcqQaAction(classId, subjectId, chapterId, mcqId, action) {
   let comment = '';
   if (action === 'reject' || action === 'flag') {
-    comment = prompt(t('mcq_qa_comment'), '');
+    comment = await askPrompt(`MCQ QA: ${action}`, t('mcq_qa_comment'), {
+      placeholder: 'Reason / reviewer note',
+      maxLength: 500,
+      okLabel: action === 'reject' ? 'Reject' : 'Flag',
+    });
     if (comment === null) return;
     if (String(comment).trim() === '') { toast('A comment is required for ' + action + '.', 'error'); return; }
   }
@@ -812,43 +817,52 @@ document.getElementById('wpReportModalForm')?.addEventListener('submit', async (
 
   // FCM Send Button
   document.getElementById('wpFcmSendBtn')?.addEventListener('click', async () => {
-    const title = document.getElementById('fcm_title')?.value.trim() || '';
-    const body = document.getElementById('fcm_body')?.value.trim() || '';
-    const token = document.getElementById('fcm_token')?.value.trim() || '';
-    const sendToTopic = document.querySelector('input[name="fcm_send_to_topic"]')?.checked || false;
-    const topic = (document.getElementById('fcm_topic')?.value.trim() || '').trim();
+    const form = document.getElementById('wpSettingsForm');
+    const statusEl = document.getElementById('wpFcmStatus');
+    const title = (document.getElementById('fcm_title')?.value || form?.elements['fcm_title']?.value || '').trim();
+    const body = (document.getElementById('fcm_body')?.value || form?.elements['fcm_body']?.value || '').trim();
+    const token = (document.getElementById('fcm_token')?.value || form?.elements['fcm_token']?.value || '').trim();
+    const sendToTopic = Boolean(form?.elements['fcm_send_to_topic']?.checked || document.querySelector('input[name="fcm_send_to_topic"]')?.checked);
+    const topic = (document.getElementById('fcm_topic')?.value || form?.elements['fcm_topic']?.value || '').trim();
+    const setFcmStatus = (msg, isWarn = false) => {
+      if (!statusEl) return;
+      statusEl.textContent = msg;
+      statusEl.style.color = isWarn ? 'var(--wp-danger, #b91c1c)' : 'var(--wp-ok, #059669)';
+    };
 
     if (title === '' || body === '') {
-      toast('Title and body are required.', 'error');
+      const msg = 'Title and body are required.';
+      setFcmStatus(msg, true);
+      toast(msg, 'error');
       return;
     }
-    if (sendToTopic && topic === '') {
-      toast('Topic is required when sending to topic.', 'error');
+    if (sendToTopic) {
+      if (topic === '') {
+        const msg = 'Topic is required when sending to a topic.';
+        setFcmStatus(msg, true);
+        toast(msg, 'error');
+        return;
+      }
+    } else if (token === '') {
+      const msg = 'FCM device token is required.';
+      setFcmStatus(msg, true);
+      toast(msg, 'error');
       return;
     }
 
     try {
-      let payload = { title, body };
-      if (sendToTopic) {
-        payload.topic = topic;
-      } else {
-        payload.token = token;
-      }
-
-      const res = await api('/api/fcm/send', {
+      const payload = sendToTopic ? { title, body, topic } : { title, body, token };
+      const data = await api('/api/fcm/send', {
         method: 'POST',
         body: payload,
       });
-
-      if (res.ok) {
-        const data = await res.json();
-        toast(data.message || 'Notification sent.', 'ok');
-      } else {
-        const err = await res.json();
-        toast(err.error || 'Failed to send notification.', 'error');
-      }
+      const msg = data.message || 'Notification sent.';
+      setFcmStatus(msg, false);
+      toast(msg, 'ok');
     } catch (err) {
-      toast(err.message, 'error');
+      const msg = err.message || 'Failed to send notification.';
+      setFcmStatus(msg, true);
+      toast(msg, 'error');
     }
   });
 
@@ -948,7 +962,7 @@ document.getElementById('wpReportModalForm')?.addEventListener('submit', async (
         <div class="wp-modal-card">
           <div class="wp-modal-head">
             <h2>${t('tools_preview_title')}</h2>
-            <button type="button" class="wp-modal-close" data-close-modal="wpBackupPreviewModal">${adminSvgIcon('x')}</button>
+            <button type="button" class="wp-modal-close" data-close-modal="wpBackupPreviewModal">${svgIcon('x').outerHTML}</button>
           </div>
           <div class="wp-stack" style="max-height:340px;overflow:auto;border:1px solid var(--wp-border,#e5e7ea);border-radius:8px;padding:10px;">
             ${sections.map(sec => {

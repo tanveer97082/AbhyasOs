@@ -306,6 +306,22 @@ function renderThemeCss() {
     el('p', { class: 'wp-muted' }, t('theme_css_preview_hint'))
   ));
 
+  themeCssRoot.appendChild(el('div', { class: 'wp-card wp-stack' },
+    el('div', { class: 'wp-card-head' },
+      el('div', null,
+        el('h3', { text: 'Custom CSS Revisions' }),
+        el('p', { class: 'wp-muted', text: 'Restore a previous custom CSS snapshot as draft.' })
+      ),
+      el('button', {
+        type: 'button', class: 'wp-btn wp-btn-sm wp-btn-outline', id: 'wpThemeCssRevisionsRefreshBtn',
+        onclick: loadAndRenderThemeCssRevisions,
+      }, svgIcon('refresh', 'wp-svg wp-svg-xs'), 'Load Revisions')
+    ),
+    el('div', { class: 'wp-feed-list', id: 'wpThemeCssRevisionsList' },
+      el('p', { class: 'wp-muted', text: 'Click "Load Revisions" to view saved CSS snapshots.' })
+    )
+  ));
+
   themeCssPreviewRoot = document.getElementById('wpThemeCssPreviewRoot');
   themeCssApplyTokenVars();
   // Re-apply any CSS that is already saved/published so the preview is live.
@@ -487,4 +503,66 @@ function onThemeCssBeforeUnload(e) {
   e.preventDefault();
   e.returnValue = '';
   return t('theme_css_beforeunload');
+}
+
+async function loadAndRenderThemeCssRevisions() {
+  var list = document.getElementById('wpThemeCssRevisionsList');
+  if (!list) return;
+  clear(list);
+  list.appendChild(el('p', { class: 'wp-muted', text: 'Loading revisions...' }));
+  try {
+    var data = await api('/api/v1/theme/css/revisions');
+    var revisions = data && Array.isArray(data.revisions) ? data.revisions : [];
+    clear(list);
+    if (!revisions.length) {
+      list.appendChild(el('p', { class: 'wp-muted', text: 'No custom CSS revisions saved yet.' }));
+      return;
+    }
+    var canSave = typeof can === 'function' && can('settings.save');
+    revisions.forEach(function (rev, idx) {
+      var ts = rev && (rev.timestamp || rev.savedAt || rev.createdAt) ? String(rev.timestamp || rev.savedAt || rev.createdAt).slice(0, 19) : 'Revision #' + (idx + 1);
+      var bytes = rev && typeof rev.css === 'string' ? themeCssFormatBytes(themeCssByteLength(rev.css)) : '';
+      list.appendChild(el('div', { class: 'wp-item' },
+        el('div', { class: 'wp-item-main' },
+          el('span', { class: 'wp-item-title', text: 'Revision #' + (idx + 1) }),
+          el('span', { class: 'wp-muted wp-tabular', text: ts + (bytes ? ' · ' + bytes : '') })
+        ),
+        el('button', {
+          type: 'button',
+          class: 'wp-btn wp-btn-sm wp-btn-outline',
+          disabled: !canSave,
+          text: 'Restore',
+          onclick: function () { restoreThemeCssRevision(idx); },
+        })
+      ));
+    });
+  } catch (err) {
+    clear(list);
+    list.appendChild(el('p', { class: 'wp-muted', text: (err && err.message) || 'Failed to load CSS revisions.' }));
+    toast((err && err.message) || 'Failed to load CSS revisions.', 'error');
+  }
+}
+
+function restoreThemeCssRevision(index) {
+  askConfirm('Restore CSS revision?', 'Restore this custom CSS snapshot into your draft?', 'Restore', async function () {
+    try {
+      var data = await api('/api/v1/theme/css/restore-revision', { method: 'POST', body: { index: index } });
+      themeCssSaved = data && typeof data.css === 'string' ? data.css : '';
+      themeCssValue = themeCssSaved;
+      themeCssSource = 'draft';
+      var input = document.getElementById('wpThemeCssInput');
+      if (input) input.value = themeCssValue;
+      var badge = document.getElementById('wpThemeCssSourceBadge');
+      if (badge) {
+        badge.textContent = t('theme_css_source_draft');
+        badge.className = 'wp-badge wp-badge-warn';
+      }
+      themeCssInjectPreview(themeCssSaved);
+      updateThemeCssSize();
+      syncThemeCssDirty();
+      toast('Custom CSS revision restored to draft.', 'ok');
+    } catch (err) {
+      toast((err && err.message) || 'Failed to restore CSS revision.', 'error');
+    }
+  });
 }

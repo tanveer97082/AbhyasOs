@@ -16,4 +16,8 @@
         android:id="@+id/nav_tests"
         android:icon="@drawable/ic_tab_tests"
         android:title="@string/nav_tests" />
+    <item
+        android:id="@+id/nav_community"
+        android:icon="@drawable/ic_tab_community"
+        android:title="@string/nav_community" />
 </menu>

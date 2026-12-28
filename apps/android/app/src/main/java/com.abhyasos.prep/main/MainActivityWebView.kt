@@ -55,6 +55,27 @@ private fun isAllowedEdgeContentUrl(rawUrl: String): Boolean {
     return path == "/api/content" || path.startsWith("/api/content/")
 }
 
+private fun isAllowedCommunitySubresourceUrl(rawUrl: String): Boolean {
+    val decoded = runCatching { Uri.decode(rawUrl) }.getOrDefault(rawUrl)
+    if (rawUrl.contains("..") || rawUrl.contains("\\") || rawUrl.contains("\u0000") ||
+        decoded.contains("..") || decoded.contains("\\") || decoded.contains("\u0000")
+    ) {
+        return false
+    }
+    val parsed = runCatching { Uri.parse(rawUrl) }.getOrNull() ?: return false
+    if (!parsed.scheme.equals("https", ignoreCase = true)) return false
+    if (!parsed.host.equals("abhyasos.dpdns.org", ignoreCase = true)) return false
+    if (parsed.port != -1 || !parsed.userInfo.isNullOrEmpty()) return false
+    val path = parsed.path ?: return false
+    if (path.contains("..") || path.contains("\\")) return false
+    return path.startsWith("/assets/") ||
+        path == "/api/auth/me" ||
+        path.startsWith("/api/v1/community/") ||
+        path == "/api/v1/uploads" ||
+        path.startsWith("/uploads/") ||
+        path == "/favicon.svg"
+}
+
 internal fun MainActivity.isAllowedLocalWebViewUrl(rawUrl: String): Boolean {
     if (rawUrl == "about:blank") return true
     val decoded = runCatching { Uri.decode(rawUrl) }.getOrDefault(rawUrl)
@@ -65,11 +86,17 @@ internal fun MainActivity.isAllowedLocalWebViewUrl(rawUrl: String): Boolean {
     }
     val parsed = runCatching { Uri.parse(rawUrl) }.getOrNull() ?: return false
     if (!parsed.scheme.equals("https", ignoreCase = true)) return false
-    if (!parsed.host.equals(APP_ASSETS_HOST, ignoreCase = true)) return false
     if (parsed.port != -1 || !parsed.userInfo.isNullOrEmpty()) return false
     val uriPath = parsed.path ?: return false
     if (uriPath.contains("..") || uriPath.contains("\\")) return false
-    return uriPath == "/assets/" || uriPath.startsWith("/assets/")
+    if (parsed.host.equals(APP_ASSETS_HOST, ignoreCase = true)) {
+        return uriPath == "/assets/" || uriPath.startsWith("/assets/")
+    }
+    // Only allow the first-party Community page on the backend host (never /uploads/* or arbitrary paths).
+    if (parsed.host.equals("abhyasos.dpdns.org", ignoreCase = true)) {
+        return uriPath == "/community" || uriPath == "/community/"
+    }
+    return false
 }
 
 
@@ -207,15 +234,22 @@ private fun MainActivity.setupCommonWebView(
 }
 
 
-private fun MainActivity.shouldInterceptSafeWebViewRequest(request: WebResourceRequest?): WebResourceResponse? {
+private fun MainActivity.shouldInterceptSafeWebViewRequest(
+    view: WebView?,
+    request: WebResourceRequest?
+): WebResourceResponse? {
     val uri = request?.url ?: return null
     val rawUrl = uri.toString().trim()
     if (rawUrl.isEmpty() || rawUrl == "about:blank") {
         return null
     }
     if (isAllowedLocalWebViewUrl(rawUrl)) {
-        return webViewAssetLoader.shouldInterceptRequest(uri)
-            ?: WebResourceResponse("text/plain", "utf-8", ByteArrayInputStream(ByteArray(0)))
+        return if (uri.host.equals(APP_ASSETS_HOST, ignoreCase = true)) {
+            webViewAssetLoader.shouldInterceptRequest(uri)
+                ?: WebResourceResponse("text/plain", "utf-8", ByteArrayInputStream(ByteArray(0)))
+        } else {
+            null
+        }
     }
     if (uri.host.equals(APP_ASSETS_HOST, ignoreCase = true)) {
         return WebResourceResponse("text/plain", "utf-8", ByteArrayInputStream(ByteArray(0)))
@@ -224,6 +258,14 @@ private fun MainActivity.shouldInterceptSafeWebViewRequest(request: WebResourceR
         return null
     }
     if (request.isForMainFrame != true && isAllowedEdgeContentUrl(rawUrl)) {
+        return null
+    }
+    if (request.isForMainFrame != true &&
+        view != null &&
+        view === dashboardWebView &&
+        activeTabId == R.id.nav_community &&
+        isAllowedCommunitySubresourceUrl(rawUrl)
+    ) {
         return null
     }
     return WebResourceResponse("text/plain", "utf-8", ByteArrayInputStream(ByteArray(0)))
@@ -281,7 +323,7 @@ internal fun MainActivity.ensureDashboardWebView(): WebView? {
             handleSafeWebViewOverride(request)
 
         override fun shouldInterceptRequest(view: WebView?, request: WebResourceRequest?): WebResourceResponse? =
-            shouldInterceptSafeWebViewRequest(request)
+            shouldInterceptSafeWebViewRequest(view, request)
 
         override fun onPageStarted(view: WebView?, url: String?, favicon: Bitmap?) {
             super.onPageStarted(view, url, favicon)
@@ -359,7 +401,7 @@ internal fun MainActivity.ensureNotesWebView(): WebView? {
             handleSafeWebViewOverride(request)
 
         override fun shouldInterceptRequest(view: WebView?, request: WebResourceRequest?): WebResourceResponse? =
-            shouldInterceptSafeWebViewRequest(request)
+            shouldInterceptSafeWebViewRequest(view, request)
 
         override fun onPageStarted(view: WebView?, url: String?, favicon: Bitmap?) {
             super.onPageStarted(view, url, favicon)
@@ -426,7 +468,7 @@ internal fun MainActivity.ensureRevisionWebView(): WebView? {
             handleSafeWebViewOverride(request)
 
         override fun shouldInterceptRequest(view: WebView?, request: WebResourceRequest?): WebResourceResponse? =
-            shouldInterceptSafeWebViewRequest(request)
+            shouldInterceptSafeWebViewRequest(view, request)
 
         override fun onPageStarted(view: WebView?, url: String?, favicon: Bitmap?) {
             super.onPageStarted(view, url, favicon)
@@ -500,7 +542,7 @@ internal fun MainActivity.ensureTestsWebView(): WebView? {
             handleSafeWebViewOverride(request)
 
         override fun shouldInterceptRequest(view: WebView?, request: WebResourceRequest?): WebResourceResponse? =
-            shouldInterceptSafeWebViewRequest(request)
+            shouldInterceptSafeWebViewRequest(view, request)
 
         override fun onPageStarted(view: WebView?, url: String?, favicon: Bitmap?) {
             super.onPageStarted(view, url, favicon)
@@ -574,7 +616,7 @@ internal fun MainActivity.releaseWebView(wv: WebView?) {
 
 
 internal fun MainActivity.releaseInactiveTabWebViews(keepActiveTab: Boolean = true) {
-    if (!keepActiveTab || activeTabId != R.id.nav_dashboard) {
+    if (!keepActiveTab || (activeTabId != R.id.nav_dashboard && activeTabId != R.id.nav_community)) {
         dashboardWebView?.let { wv ->
             releaseWebView(wv)
             dashboardWebView = null
@@ -832,8 +874,12 @@ internal fun MainActivity.shouldInterceptOfflinePrintAsset(request: WebResourceR
     val rawUrl = uri.toString().trim()
     if (rawUrl.isEmpty() || rawUrl == "about:blank") return null
     if (isAllowedLocalWebViewUrl(rawUrl)) {
-        return webViewAssetLoader.shouldInterceptRequest(uri)
-            ?: WebResourceResponse("text/plain", "utf-8", ByteArrayInputStream(ByteArray(0)))
+        return if (uri.host.equals(APP_ASSETS_HOST, ignoreCase = true)) {
+            webViewAssetLoader.shouldInterceptRequest(uri)
+                ?: WebResourceResponse("text/plain", "utf-8", ByteArrayInputStream(ByteArray(0)))
+        } else {
+            null
+        }
     }
     if (isSafeInlineImageDataUrl(rawUrl)) {
         return null

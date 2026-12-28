@@ -18,11 +18,15 @@ CREATE TABLE IF NOT EXISTS users (
   reset_token     VARCHAR(255) NULL,
   reset_expires   DATETIME NULL,
   firebase_uid    VARCHAR(128) NULL,
+  referral_code   VARCHAR(32) NULL UNIQUE,
+  referred_by     BIGINT UNSIGNED NULL,
   created_at      DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
   updated_at      DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
   INDEX idx_users_role (role),
   INDEX idx_users_banned (is_banned),
-  INDEX idx_users_firebase_uid (firebase_uid)
+  INDEX idx_users_firebase_uid (firebase_uid),
+  INDEX idx_users_referred_by (referred_by),
+  CONSTRAINT fk_users_referred_by FOREIGN KEY (referred_by) REFERENCES users(id) ON DELETE SET NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 -- Phase 0: explicit verified PHP <-> Firebase account links (never inferred from email)
@@ -462,6 +466,43 @@ CREATE TABLE IF NOT EXISTS user_profiles (
   CONSTRAINT fk_profiles_user FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
+-- Community chat: class-wise groups + anonymous messages
+CREATE TABLE IF NOT EXISTS community_groups (
+  id              BIGINT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+  code            VARCHAR(12) NULL UNIQUE,
+  class_id        VARCHAR(24) NOT NULL DEFAULT 'class12',
+  subject_id      VARCHAR(64) NOT NULL DEFAULT 'physics',
+  tier            VARCHAR(24) NOT NULL DEFAULT 'board',
+  name            VARCHAR(120) NOT NULL,
+  description     VARCHAR(255) NULL,
+  owner_user_id   BIGINT UNSIGNED NULL,
+  is_active       TINYINT(1) NOT NULL DEFAULT 1,
+  is_locked       TINYINT(1) NOT NULL DEFAULT 0,
+  max_members     SMALLINT UNSIGNED NOT NULL DEFAULT 50,
+  created_at      DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  INDEX idx_groups_class (class_id, subject_id, is_active),
+  INDEX idx_groups_active (is_active)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS community_messages (
+  id              BIGINT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+  group_id        BIGINT UNSIGNED NOT NULL,
+  user_id         BIGINT UNSIGNED NOT NULL,
+  parent_message_id BIGINT UNSIGNED NULL,
+  content         TEXT NOT NULL,
+  image_url       VARCHAR(255) NULL,     -- URL in /uploads/ or R2
+  is_deleted      TINYINT(1) NOT NULL DEFAULT 0,
+  report_count    INT UNSIGNED NOT NULL DEFAULT 0,
+  created_at      DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  updated_at      DATETIME NULL ON UPDATE CURRENT_TIMESTAMP,
+  INDEX idx_msgs_group (group_id, parent_message_id, is_deleted),
+  INDEX idx_msgs_user (user_id, created_at),
+  INDEX idx_msgs_parent (parent_message_id),
+  CONSTRAINT fk_msgs_group FOREIGN KEY (group_id) REFERENCES community_groups(id) ON DELETE CASCADE,
+  CONSTRAINT fk_msgs_user FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE,
+  CONSTRAINT fk_msgs_parent FOREIGN KEY (parent_message_id) REFERENCES community_messages(id) ON DELETE SET NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
 -- Phase 10.3 — Job visibility and alerts: track cron/backup/publish job runs
 CREATE TABLE IF NOT EXISTS job_runs (
   id              BIGINT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
@@ -474,5 +515,71 @@ CREATE TABLE IF NOT EXISTS job_runs (
   created_at      DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
   INDEX idx_job_runs_name (job_name, created_at),
   INDEX idx_job_runs_status (status)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- Homework System (HomeworkController)
+CREATE TABLE IF NOT EXISTS homework (
+  id              BIGINT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+  title           VARCHAR(255) NOT NULL,
+  description     TEXT NULL,
+  class_id        VARCHAR(24) NOT NULL,
+  subject_id      VARCHAR(64) NOT NULL,
+  due_date        VARCHAR(40) NOT NULL,
+  max_marks       INT UNSIGNED NOT NULL DEFAULT 100,
+  created_by      BIGINT UNSIGNED NULL,
+  created_at      DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  INDEX idx_homework_class (class_id, due_date),
+  CONSTRAINT fk_homework_creator FOREIGN KEY (created_by) REFERENCES users(id) ON DELETE SET NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS homework_submissions (
+  id              BIGINT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+  homework_id     BIGINT UNSIGNED NOT NULL,
+  student_id      BIGINT UNSIGNED NOT NULL,
+  submission_text TEXT NULL,
+  file_url        VARCHAR(500) NULL,
+  status          ENUM('submitted', 'graded', 'returned') NOT NULL DEFAULT 'submitted',
+  marks_obtained  INT UNSIGNED NULL,
+  feedback        TEXT NULL,
+  submitted_at    DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  graded_at       DATETIME NULL,
+  INDEX idx_submissions_student (student_id),
+  INDEX idx_submissions_homework (homework_id),
+  CONSTRAINT fk_submissions_homework FOREIGN KEY (homework_id) REFERENCES homework(id) ON DELETE CASCADE,
+  CONSTRAINT fk_submissions_student FOREIGN KEY (student_id) REFERENCES users(id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- Timetable / Class Schedule System (TimetableController)
+CREATE TABLE IF NOT EXISTS timetable (
+  id              BIGINT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+  class_id        VARCHAR(24) NOT NULL,
+  day_of_week     ENUM('Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday') NOT NULL,
+  period_number   TINYINT UNSIGNED NOT NULL,
+  subject_id      VARCHAR(64) NOT NULL,
+  teacher_id      BIGINT UNSIGNED NULL,
+  start_time      VARCHAR(16) NOT NULL,
+  end_time        VARCHAR(16) NOT NULL,
+  room_number     VARCHAR(40) NULL,
+  created_at      DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  UNIQUE KEY uq_timetable_slot (class_id, day_of_week, period_number),
+  INDEX idx_timetable_class_day (class_id, day_of_week),
+  CONSTRAINT fk_timetable_teacher FOREIGN KEY (teacher_id) REFERENCES users(id) ON DELETE SET NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- Class Schedule (optional separate table for exam schedules / special events)
+CREATE TABLE IF NOT EXISTS class_schedule (
+  id              BIGINT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+  class_id        VARCHAR(24) NOT NULL,
+  title           VARCHAR(255) NOT NULL,
+  description     TEXT NULL,
+  start_date      VARCHAR(40) NOT NULL,
+  end_date        VARCHAR(40) NOT NULL,
+  start_time      VARCHAR(16) NULL,
+  end_time        VARCHAR(16) NULL,
+  event_type      ENUM('class', 'exam', 'event', 'holiday') NOT NULL DEFAULT 'class',
+  created_by      BIGINT UNSIGNED NULL,
+  created_at      DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  INDEX idx_class_schedule_class (class_id, start_date),
+  CONSTRAINT fk_class_schedule_creator FOREIGN KEY (created_by) REFERENCES users(id) ON DELETE SET NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 

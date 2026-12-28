@@ -205,7 +205,7 @@ final class RolesAndSettingsController
                 $val = UrlValidator::http($val);
             } elseif (in_array($k, ['EMAIL_FROM', 'EMAIL_ADMIN_NOTIFY'], true)) {
                 if ($val !== '' && filter_var($val, FILTER_VALIDATE_EMAIL) === false) {
-                    Http::error('$k must be a valid email address.', 422);
+                    Http::error("{$k} must be a valid email address.", 422);
                 }
             }
 
@@ -951,7 +951,7 @@ final class RolesAndSettingsController
                 $val = UrlValidator::http($val);
             } elseif (in_array($k, ['EMAIL_FROM', 'EMAIL_ADMIN_NOTIFY'], true)) {
                 if ($val !== '' && filter_var($val, FILTER_VALIDATE_EMAIL) === false) {
-                    Http::error('$k must be a valid email address.', 422);
+                    Http::error("{$k} must be a valid email address.", 422);
                 }
             }
             $stmt->execute([':k' => $k, ':v' => $val, ':uid' => (int) $actor['id']]);
@@ -1011,7 +1011,7 @@ final class RolesAndSettingsController
                 $val = UrlValidator::http($val);
             } elseif (in_array($k, ['EMAIL_FROM', 'EMAIL_ADMIN_NOTIFY'], true)) {
                 if ($val !== '' && filter_var($val, FILTER_VALIDATE_EMAIL) === false) {
-                    Http::error('$k must be a valid email address.', 422);
+                    Http::error("{$k} must be a valid email address.", 422);
                 }
             }
             $stmt->execute([':k' => $k, ':v' => $val, ':uid' => (int) $actor['id']]);

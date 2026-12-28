@@ -704,18 +704,30 @@ final class BuilderSchema
             [$tagName, $isClosing, $attrs] = $parsed;
             $lowerName = strtolower($tagName);
 
-            if (in_array($lowerName, self::DROP_SUBTREE_ELEMENTS, true) && !$isClosing) {
-                // Drop dangerous element and its subtree content.
-                $skip = '</' . $lowerName . '>';
-                $end = stripos($html, $skip, $i);
-                if ($end !== false) {
-                    $i = $end + strlen($skip);
+            if (in_array($lowerName, self::DROP_SUBTREE_ELEMENTS, true)) {
+                if (!$isClosing) {
+                    // Drop dangerous element and its subtree content.
+                    $skip = '</' . $lowerName . '>';
+                    $end = stripos($html, $skip, $i);
+                    if ($end !== false) {
+                        $i = $end + strlen($skip);
+                    } else {
+                        $i = $len;
+                    }
                 }
                 continue;
             }
 
             if (!isset(self::ALLOWED_ELEMENTS[$lowerName])) {
                 // Disallowed element: drop the tag, keep its inner content.
+                continue;
+            }
+
+            if ($isClosing) {
+                // Preserve valid closing slash for non-void allowed elements.
+                if (!in_array($lowerName, ['br', 'img'], true)) {
+                    $result .= '</' . $lowerName . '>';
+                }
                 continue;
             }
 
@@ -764,7 +776,7 @@ final class BuilderSchema
             $clean = rtrim(trim($attrString), '/');
             preg_match_all('/([A-Za-z][A-Za-z0-9:\-]*)(?:\s*=\s*(?:"([^"]*)"|\'([^\']*)\'|([^\s>]+)))?/', $clean, $attrMatches, PREG_SET_ORDER);
             foreach ($attrMatches as $am) {
-                $value = $am[2] !== null ? $am[2] : ($am[3] !== null ? $am[3] : ($am[4] !== null ? $am[4] : ''));
+                $value = ($am[2] ?? '') !== '' ? $am[2] : (($am[3] ?? '') !== '' ? $am[3] : ($am[4] ?? ''));
                 $attrs[strtolower($am[1])] = $value;
             }
         }

@@ -76,17 +76,20 @@ final class RoleMiddleware
         'chapters.review_approve'=> ['any' => ['publish_chapters']],
         'chapters.schedule_publish'=> ['any' => ['publish_chapters']],
         'chapters.unpublish'     => ['any' => ['edit_chapters', 'publish_chapters']],
+        'chapters.bulk_update'   => ['any' => ['edit_chapters', 'publish_chapters']],
+        'chapters.bulk_delete'   => ['any' => ['publish_chapters']],
         'content.bilingual'      => ['any' => ['edit_chapters', 'publish_chapters', 'manage_mcqs']],
-        'content.checks'         => ['any' => ['edit_chapters', 'publish_chapters', 'manage_mcqs']],
         'mcqs.bulk_tag'          => ['any' => ['manage_mcqs']],
         'mcqs.qa_report'         => ['any' => ['manage_mcqs', 'edit_chapters', 'publish_chapters']],
         'mcqs.qa_review'         => ['any' => ['publish_chapters', 'manage_mcqs']],
-        'content.import'         => ['any' => ['publish_chapters', 'manage_mcqs', 'edit_chapters']],
+        'content.import'         => ['any' => ['edit_chapters', 'publish_chapters', 'manage_mcqs']],
         'content.import_rollback'=> ['any' => ['publish_chapters']],
-        'content.provenance'     => ['any' => ['manage_mcqs', 'edit_chapters', 'publish_chapters']],
-        'search.perform'         => ['any' => ['edit_chapters', 'publish_chapters', 'manage_mcqs', 'manage_users']],
+        'content.provenance'     => ['any' => ['edit_chapters', 'publish_chapters', 'manage_mcqs']],
+        'search.perform'         => ['any' => ['manage_options', 'edit_chapters', 'publish_chapters', 'manage_mcqs']],
+        'notice.bulk_tag'        => ['any' => ['edit_chapters', 'publish_chapters', 'manage_options']],
         'media.list'             => ['any' => ['edit_chapters', 'publish_chapters']],
         'media.upload'           => ['any' => ['edit_chapters', 'publish_chapters']],
+        'media.bulk_move'        => ['any' => ['edit_chapters', 'publish_chapters']],
         'media.save_ebook'       => ['any' => ['edit_chapters', 'publish_chapters']],
         'feeds.update'           => ['any' => ['edit_chapters', 'publish_chapters', 'manage_options']],
         'feeds.item_update'      => ['any' => ['edit_chapters', 'publish_chapters', 'manage_options']],
@@ -105,10 +108,7 @@ final class RoleMiddleware
         'tools.health'           => ['any' => ['manage_options', 'view_analytics']],
         'tools.export'           => ['super_admin' => true],
         'tools.import'           => ['super_admin' => true],
-        'content.import'         => ['any' => ['edit_chapters', 'publish_chapters', 'manage_mcqs']],
-        'content.import_rollback'=> ['any' => ['publish_chapters', 'manage_options']],
-        'content.provenance'     => ['any' => ['edit_chapters', 'publish_chapters', 'manage_mcqs', 'view_analytics']],
-        'search.perform'         => ['any' => ['manage_options', 'edit_chapters', 'publish_chapters', 'manage_mcqs']],
+        'deploy.rollback'        => ['super_admin' => true],
         // Phase 9.2 — Access reviews
         'access.presets'         => ['any' => ['manage_options', 'manage_users']],
         // Phase 9.3 — Privacy operations
@@ -296,6 +296,11 @@ final class RoleMiddleware
         }
         if (in_array('manage_options', $caps, true)) {
             $tabs[] = 'appearance';
+            $tabs[] = 'builder';
+            $tabs[] = 'theme-tokens';
+            $tabs[] = 'theme-layout';
+            $tabs[] = 'theme-presets';
+            $tabs[] = 'theme-css';
             $tabs[] = 'tools';
             $tabs[] = 'settings';
             $tabs[] = 'security';
@@ -500,8 +505,8 @@ final class RoleMiddleware
         return [
             'read_only_auditor' => [
                 'display_name' => 'Read-Only Auditor',
-                'description' => 'Can view dashboards, audit logs, and reports; cannot modify anything.',
-                'capabilities' => ['view_analytics', 'audit.logs', 'search.perform'],
+                'description' => 'Can view analytics, content provenance, and search; cannot modify anything.',
+                'capabilities' => ['view_analytics', 'content.provenance', 'search.perform'],
             ],
             'helpdesk' => [
                 'display_name' => 'Helpdesk / Tutor',

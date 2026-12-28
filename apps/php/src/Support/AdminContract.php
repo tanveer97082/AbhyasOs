@@ -17,7 +17,7 @@ use App\Middleware\RoleMiddleware;
  *    is exactly one validator per domain, never a second copy;
  *  - revision/versioning rules for editable resources (0.5).
  *
- * Decisions locked here (see docs/admin-phase0-contract.md):
+ * Decisions locked here:
  *  - No storage migration: existing stores stay in place. New Phase-0 state is
  *    additive only (`users.firebase_uid`, `account_links`, audit
  *    `actor_type`/`source` columns) and preserves every existing row.

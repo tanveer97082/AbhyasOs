@@ -6,9 +6,10 @@ namespace App\Controllers;
 use App\Config\Database;
 use App\Config\Env;
 use App\Middleware\AuthMiddleware;
+use App\Middleware\RateLimitMiddleware;
+use App\Middleware\RoleMiddleware;
 use App\Support\FirebaseNotification;
 use App\Support\Http;
-use App\Support\RateLimitMiddleware as RateLimit;
 
 /**
  * Firebase Cloud Messaging controller for admin panel notifications.
@@ -22,25 +23,30 @@ final class FirebaseController
 {
     public function send(): never
     {
-        AuthMiddleware::requireUser();
+        RoleMiddleware::requireCan('settings.save');
         RateLimitMiddleware::check('fcm_send', 20);
         $body = Http::jsonBody();
 
         $token = trim((string) ($body['token'] ?? ''));
+        $topic = trim((string) ($body['topic'] ?? ''));
         $title = trim((string) ($body['title'] ?? ''));
         $bodyMsg = trim((string) ($body['body'] ?? ''));
 
-        if ($token === '') {
-            Http::error('FCM token is required.', 422);
-        }
         if ($title === '') {
             Http::error('Title is required.', 422);
         }
         if ($bodyMsg === '') {
             Http::error('Body is required.', 422);
         }
+        if ($token === '' && $topic === '') {
+            Http::error('Either an FCM device token or a topic is required.', 422);
+        }
 
-        $result = FirebaseNotification::sendToToken($token, $title, $bodyMsg);
+        if ($topic !== '' && $token === '') {
+            $result = FirebaseNotification::sendToTopic($topic, $title, $bodyMsg);
+        } else {
+            $result = FirebaseNotification::sendToToken($token, $title, $bodyMsg);
+        }
 
         if ($result['ok'] === false) {
             Http::error($result['error'] ?? 'Failed to send FCM notification.', 502);

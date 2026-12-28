@@ -2,7 +2,6 @@ package com.abhyasos.prep
 
 import android.annotation.SuppressLint
 import android.app.AlertDialog
-import android.content.Context
 import android.text.InputType
 import android.util.TypedValue
 import android.view.View
@@ -1499,7 +1498,7 @@ internal fun SettingsActivity.showMasterOwnerControlPanel() {
     root.addView(btnCreateDsar)
     btnCreateDsar.setOnClickListener {
         val spType = android.widget.Spinner(this).apply {
-            adapter = android.widget.ArrayAdapter<String>(this, android.R.layout.simple_spinner_dropdown_item,
+            adapter = android.widget.ArrayAdapter<String>(hostActivity, android.R.layout.simple_spinner_dropdown_item,
                 listOf("export", "correction", "deletion", "restrict"))
             contentDescription = "Request type"
         }
@@ -2243,6 +2242,25 @@ internal fun SettingsActivity.showMasterOwnerControlPanel() {
             }
             .show()
     }
+
+    // 14. 🎨 Visual Page Builder & Theme Preview (owner-only launchers)
+    addSectionTitle("14. 🎨 Visual Builder & Theme Preview")
+    val btnOpenBuilder = MaterialButton(this).apply {
+        text = "🧱 Visual Page Builder"
+        isAllCaps = false
+        setOnClickListener {
+            startActivity(android.content.Intent(hostActivity, BuilderActivity::class.java))
+        }
+    }
+    val btnOpenThemePreview = MaterialButton(this).apply {
+        text = "🎨 Theme Preview"
+        isAllCaps = false
+        setOnClickListener {
+            startActivity(android.content.Intent(hostActivity, ThemePreviewActivity::class.java))
+        }
+    }
+    root.addView(btnOpenBuilder)
+    root.addView(btnOpenThemePreview)
 
     MaterialAlertDialogBuilder(this)
         .setTitle("👑 Master Owner Control Panel")

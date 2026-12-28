@@ -216,7 +216,11 @@ document.getElementById('wpLoginForm')?.addEventListener('submit', async (e) => 
  * then complete the login.
  */
 async function promptMfaVerify(challenge, user) {
-  const code = prompt(`Two-factor authentication required for ${user.email || user.name}.\nEnter the 6-digit TOTP code from your authenticator app.`);
+  const code = await askPrompt(
+    'Two-Factor Authentication',
+    `Two-factor authentication required for ${user.email || user.name}. Enter the 6-digit TOTP code from your authenticator app.`,
+    { inputMode: 'numeric', maxLength: 6, placeholder: '123456', okLabel: 'Verify' }
+  );
   if (code == null) return; // user cancelled
   if (!/^\d{6}$/.test(String(code).trim())) { toast('Please enter a valid 6-digit code.', 'error'); return await promptMfaVerify(challenge, user); }
   try {

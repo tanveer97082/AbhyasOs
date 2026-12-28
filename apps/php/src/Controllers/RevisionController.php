@@ -322,8 +322,10 @@ final class RevisionController
         }
 
         // 3. Important facts / formula lines
-        $factsHi = is_array($chapter['importantFacts'] ?? null) ? $chapter['importantFacts'] : [];
         $factsEn = is_array($chapter['importantFactsEn'] ?? null) ? $chapter['importantFactsEn'] : [];
+        $factsHi = (is_array($chapter['importantFacts'] ?? null) && $chapter['importantFacts'] !== [])
+            ? $chapter['importantFacts']
+            : $factsEn;
         foreach ($factsHi as $idx => $fact) {
             if (!is_string($fact) || trim($fact) === '') {
                 continue;
@@ -344,8 +346,10 @@ final class RevisionController
         }
 
         // 4. Concise key points (first 2 points per group, capped to keep decks focused)
-        $groupsHi = is_array($chapter['keyPointGroups'] ?? null) ? $chapter['keyPointGroups'] : [];
         $groupsEn = is_array($chapter['keyPointGroupsEn'] ?? null) ? $chapter['keyPointGroupsEn'] : [];
+        $groupsHi = (is_array($chapter['keyPointGroups'] ?? null) && $chapter['keyPointGroups'] !== [])
+            ? $chapter['keyPointGroups']
+            : $groupsEn;
         $pCount = 0;
         foreach ($groupsHi as $gi => $group) {
             if (!is_array($group) || !is_array($group['points'] ?? null) || $pCount >= 16) {

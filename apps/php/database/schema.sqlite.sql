@@ -15,10 +15,15 @@ CREATE TABLE IF NOT EXISTS users (
   reset_token     TEXT NULL,
   reset_expires   TEXT NULL,
   firebase_uid    TEXT NULL,
+  referral_code   TEXT NULL,
+  referred_by     INTEGER NULL,
   created_at      TEXT NOT NULL DEFAULT (datetime('now')),
-  updated_at      TEXT NOT NULL DEFAULT (datetime('now'))
+  updated_at      TEXT NOT NULL DEFAULT (datetime('now')),
+  FOREIGN KEY (referred_by) REFERENCES users(id) ON DELETE SET NULL
 );
 CREATE INDEX IF NOT EXISTS idx_users_firebase_uid ON users(firebase_uid);
+CREATE UNIQUE INDEX IF NOT EXISTS idx_users_referral_code ON users(referral_code);
+CREATE INDEX IF NOT EXISTS idx_users_referred_by ON users(referred_by);
 CREATE INDEX IF NOT EXISTS idx_users_role ON users(role);
 CREATE INDEX IF NOT EXISTS idx_users_banned ON users(is_banned);
 
@@ -512,6 +517,42 @@ CREATE TABLE IF NOT EXISTS user_profiles (
   FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE
 );
 
+-- Community chat: class-wise groups + anonymous messages
+CREATE TABLE IF NOT EXISTS community_groups (
+  id              INTEGER PRIMARY KEY AUTOINCREMENT,
+  code            TEXT NULL UNIQUE,
+  class_id        TEXT NOT NULL DEFAULT 'class12',
+  subject_id      TEXT NOT NULL DEFAULT 'physics',
+  tier            TEXT NOT NULL DEFAULT 'board',
+  name            TEXT NOT NULL,
+  description     TEXT NULL,
+  owner_user_id   INTEGER NULL,
+  is_active       INTEGER NOT NULL DEFAULT 1,
+  is_locked       INTEGER NOT NULL DEFAULT 0,
+  max_members     INTEGER NOT NULL DEFAULT 50,
+  created_at      TEXT NOT NULL DEFAULT (datetime('now'))
+);
+CREATE INDEX IF NOT EXISTS idx_groups_class ON community_groups(class_id, subject_id, is_active);
+CREATE INDEX IF NOT EXISTS idx_groups_active ON community_groups(is_active);
+
+CREATE TABLE IF NOT EXISTS community_messages (
+  id              INTEGER PRIMARY KEY AUTOINCREMENT,
+  group_id        INTEGER NOT NULL,
+  user_id         INTEGER NOT NULL,
+  parent_message_id INTEGER NULL,
+  content         TEXT NOT NULL,
+  image_url       TEXT NULL,
+  is_deleted      INTEGER NOT NULL DEFAULT 0,
+  report_count    INTEGER NOT NULL DEFAULT 0,
+  created_at      TEXT NOT NULL DEFAULT (datetime('now')),
+  updated_at      TEXT NULL,
+  FOREIGN KEY (group_id) REFERENCES community_groups(id) ON DELETE CASCADE,
+  FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE,
+  FOREIGN KEY (parent_message_id) REFERENCES community_messages(id) ON DELETE SET NULL
+);
+CREATE INDEX IF NOT EXISTS idx_msgs_group ON community_messages(group_id, parent_message_id, is_deleted);
+CREATE INDEX IF NOT EXISTS idx_msgs_parent ON community_messages(parent_message_id);
+
 -- Phase 10.3 — Job visibility and alerts: track cron/backup/publish job runs
 CREATE TABLE IF NOT EXISTS job_runs (
   id              INTEGER PRIMARY KEY AUTOINCREMENT,
@@ -525,4 +566,71 @@ CREATE TABLE IF NOT EXISTS job_runs (
 );
 CREATE INDEX IF NOT EXISTS idx_job_runs_name ON job_runs(job_name, created_at);
 CREATE INDEX IF NOT EXISTS idx_job_runs_status ON job_runs(status);
+
+
+-- Homework System (HomeworkController)
+CREATE TABLE IF NOT EXISTS homework (
+  id              INTEGER PRIMARY KEY AUTOINCREMENT,
+  title           TEXT NOT NULL,
+  description     TEXT NULL,
+  class_id        TEXT NOT NULL,
+  subject_id      TEXT NOT NULL,
+  due_date        TEXT NOT NULL,
+  max_marks       INTEGER NOT NULL DEFAULT 100,
+  created_by      INTEGER NULL,
+  created_at      TEXT NOT NULL DEFAULT (datetime('now')),
+  FOREIGN KEY (created_by) REFERENCES users(id) ON DELETE SET NULL
+);
+CREATE INDEX IF NOT EXISTS idx_homework_class ON homework(class_id, due_date);
+
+CREATE TABLE IF NOT EXISTS homework_submissions (
+  id              INTEGER PRIMARY KEY AUTOINCREMENT,
+  homework_id     INTEGER NOT NULL,
+  student_id      INTEGER NOT NULL,
+  submission_text TEXT NULL,
+  file_url        TEXT NULL,
+  status          TEXT NOT NULL DEFAULT 'submitted' CHECK (status IN ('submitted', 'graded', 'returned')),
+  marks_obtained  INTEGER NULL,
+  feedback        TEXT NULL,
+  submitted_at    TEXT NOT NULL DEFAULT (datetime('now')),
+  graded_at       TEXT NULL,
+  FOREIGN KEY (homework_id) REFERENCES homework(id) ON DELETE CASCADE,
+  FOREIGN KEY (student_id) REFERENCES users(id) ON DELETE CASCADE
+);
+CREATE INDEX IF NOT EXISTS idx_submissions_student ON homework_submissions(student_id);
+CREATE INDEX IF NOT EXISTS idx_submissions_homework ON homework_submissions(homework_id);
+
+-- Timetable / Class Schedule System (TimetableController)
+CREATE TABLE IF NOT EXISTS timetable (
+  id            INTEGER PRIMARY KEY AUTOINCREMENT,
+  class_id      TEXT NOT NULL,
+  day_of_week   TEXT NOT NULL CHECK (day_of_week IN ('Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday')),
+  period_number INTEGER NOT NULL CHECK (period_number BETWEEN 1 AND 10),
+  subject_id    TEXT NOT NULL,
+  teacher_id    INTEGER NULL,
+  start_time    TEXT NOT NULL,
+  end_time      TEXT NOT NULL,
+  room_number   TEXT NULL,
+  created_at    TEXT NOT NULL DEFAULT (datetime('now')),
+  UNIQUE(class_id, day_of_week, period_number),
+  FOREIGN KEY (teacher_id) REFERENCES users(id) ON DELETE SET NULL
+);
+CREATE INDEX IF NOT EXISTS idx_timetable_class_day ON timetable(class_id, day_of_week);
+
+-- Class Schedule (optional separate table for exam schedules / special events)
+CREATE TABLE IF NOT EXISTS class_schedule (
+  id            INTEGER PRIMARY KEY AUTOINCREMENT,
+  class_id      TEXT NOT NULL,
+  title         TEXT NOT NULL,
+  description   TEXT NULL,
+  start_date    TEXT NOT NULL,
+  end_date      TEXT NOT NULL,
+  start_time    TEXT NULL,
+  end_time      TEXT NULL,
+  event_type    TEXT NOT NULL DEFAULT 'class' CHECK (event_type IN ('class', 'exam', 'event', 'holiday')),
+  created_by    INTEGER NULL,
+  created_at    TEXT NOT NULL DEFAULT (datetime('now')),
+  FOREIGN KEY (created_by) REFERENCES users(id) ON DELETE SET NULL
+);
+CREATE INDEX IF NOT EXISTS idx_class_schedule_class ON class_schedule(class_id, start_date);
 

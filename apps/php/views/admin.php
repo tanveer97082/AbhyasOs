@@ -75,6 +75,8 @@ $menuItems = [
     ['id' => 'security', 'label' => 'Security', 'group' => 'System'],
     ['id' => 'ai', 'label' => 'AI Console', 'group' => 'System'],
     ['id' => 'builder', 'label' => 'Page Builder', 'group' => 'System'],
+    ['id' => 'theme-tokens', 'label' => 'Design Tokens', 'group' => 'System'],
+    ['id' => 'theme-layout', 'label' => 'Header, Footer & Nav', 'group' => 'System'],
     ['id' => 'theme-presets', 'label' => 'Presets', 'group' => 'System'],
     ['id' => 'theme-css', 'label' => 'Custom CSS', 'group' => 'System'],
 ];
@@ -517,6 +519,12 @@ $classOptions = [
           </div>
 
           <div class="wp-row-end wp-sticky-save">
+            <button type="button" id="cmsAutosaveBtn" class="wp-btn wp-btn-ghost wp-btn-sm" title="Autosave chapter draft">
+              <?= adminSvgIcon('save', 'wp-svg wp-svg-sm') ?><span>Autosave Draft</span>
+            </button>
+            <button type="button" id="cmsRevisionsBtn" class="wp-btn wp-btn-ghost wp-btn-sm" title="View & restore chapter revisions">
+              <?= adminSvgIcon('refresh', 'wp-svg wp-svg-sm') ?><span>Revisions</span>
+            </button>
             <button type="submit" class="wp-btn wp-btn-primary" data-i18n="cms_save_notes" title="Save chapter notes (Ctrl+S / Cmd+S)">
               <?= adminSvgIcon('save', 'wp-svg wp-svg-sm') ?>
               <span>Save Chapter Notes</span>
@@ -533,6 +541,13 @@ $classOptions = [
             <button type="button" id="cmsBtnUnpublish" class="wp-btn wp-btn-ghost wp-btn-sm" data-i18n="cms_action_unpublish" title="Unpublish this chapter">
               <span>Unpublish</span>
             </button>
+          </div>
+          <div id="cmsRevisionsPanel" class="wp-card wp-stack" style="margin-top:8px;" hidden>
+            <div class="wp-row">
+              <strong>Chapter Revisions</strong>
+              <button type="button" id="cmsRevisionsCloseBtn" class="wp-btn wp-btn-ghost wp-btn-sm">Close</button>
+            </div>
+            <div id="cmsRevisionsList" class="wp-feed-list"></div>
           </div>
         </form>
 
@@ -709,14 +724,29 @@ $classOptions = [
                 <?= adminSvgIcon('upload') ?>
                 <strong data-i18n="media_choose_file">Choose a PDF or image file</strong>
                 <span id="mediaFileName" class="wp-muted" data-i18n="media_no_file">No file selected</span>
-                <input type="file" id="mediaFileInput" accept=".pdf,.png,.jpg,.jpeg,.webp" multiple required />
+                <input type="file" id="mediaFileInput" name="media[]" accept=".pdf,.png,.jpg,.jpeg,.webp" multiple required />
               </label>
               <div id="mediaFilePreview" class="wp-media-preview"></div>
+              <div id="mediaUploadProgressWrap" hidden>
+                <progress id="mediaUploadProgress" value="0" max="100" style="width:100%;height:8px;"></progress>
+                <span id="mediaUploadProgressText" class="wp-muted wp-tabular" style="font-size:12px;">0%</span>
+              </div>
+              <div class="wp-row-end">
+                <button type="submit" id="mediaUploadSubmitBtn" class="wp-btn wp-btn-primary wp-btn-sm">
+                  <?= adminSvgIcon('upload', 'wp-svg wp-svg-xs') ?><span>Upload Files</span>
+                </button>
+              </div>
             </form>
             <div class="wp-divider"></div>
             <div class="wp-card-head">
               <h3 data-i18n="media_uploaded_assets">Uploaded Assets</h3>
-              <span id="mediaAssetsSummary" class="wp-badge wp-badge-neutral wp-tabular"></span>
+              <div class="wp-toolbar">
+                <span id="mediaAssetsSummary" class="wp-badge wp-badge-neutral wp-tabular"></span>
+                <div class="wp-seg" id="mediaViewToggle" role="group" aria-label="Media view mode">
+                  <button type="button" class="wp-seg-btn is-active" data-media-view="list">List</button>
+                  <button type="button" class="wp-seg-btn" data-media-view="grid">Grid</button>
+                </div>
+              </div>
             </div>
             <div class="wp-toolbar wp-media-toolbar">
               <div class="wp-input-icon wp-search-grow wp-input-clearable">
@@ -727,6 +757,16 @@ $classOptions = [
               <select id="mediaFolderFilter" aria-label="Filter folder">
                 <option value="">All folders</option>
               </select>
+            </div>
+            <div id="mediaBulkBar" class="wp-toolbar" hidden>
+              <span id="mediaSelectedCount" class="wp-muted wp-tabular">0 selected</span>
+              <select id="mediaBulkStatusSel" aria-label="Target status">
+                <option value="published">published</option>
+                <option value="archived">archived</option>
+                <option value="trash">trash</option>
+              </select>
+              <button type="button" id="mediaBulkMoveBtn" class="wp-btn wp-btn-sm">Move Selected</button>
+              <button type="button" id="mediaBulkClearBtn" class="wp-btn wp-btn-ghost wp-btn-sm">Clear</button>
             </div>
             <div id="mediaFilesList" class="wp-feed-list"></div>
             <div id="mediaPagination" class="wp-pagination"></div>
@@ -767,6 +807,8 @@ $classOptions = [
             <div class="wp-divider"></div>
             <h3 data-i18n="media_ebook_chapters">Official Ebook Chapters</h3>
             <div id="ebooksList" class="wp-feed-list"></div>
+              </div>
+            </details>
           </div>
         </div>
       </section>
@@ -788,6 +830,18 @@ $classOptions = [
                 <?= adminSvgIcon('plus', 'wp-svg wp-svg-sm') ?><span>New Notice</span>
               </button>
             </div>
+          </div>
+          <div id="noticeBulkBar" class="wp-toolbar" hidden>
+            <span id="noticeSelectedCount" class="wp-muted wp-tabular">0 selected</span>
+            <input type="text" id="noticeBulkTopics" placeholder="topicIds (comma-separated)" style="max-width:210px;" />
+            <select id="noticeBulkTier" aria-label="Notice tier">
+              <option value="foundation">Foundation</option>
+              <option value="board" selected>Board</option>
+              <option value="neet">NEET</option>
+              <option value="jee">JEE</option>
+            </select>
+            <button type="button" id="noticeBulkTagBtn" class="wp-btn wp-btn-sm">Bulk Tag</button>
+            <button type="button" id="noticeBulkClearBtn" class="wp-btn wp-btn-ghost wp-btn-sm">Clear</button>
           </div>
           <div id="wpNoticesList" class="wp-feed-list"></div>
         </div>
@@ -851,6 +905,7 @@ $classOptions = [
           </div>
           <div id="wpRolesMatrix"></div>
         </div>
+      </section>
 
       <!-- 9.2 Access Reviews -->
       <section class="wp-panel" data-wp-panel="access-reviews" hidden>
@@ -945,11 +1000,12 @@ $classOptions = [
           <div id="wpSearchNoResults" class="wp-muted" hidden data-i18n="search_no_results"></div>
         </div>
       </section>
-      </section>
 
       <!-- 8. Reports & Moderation -->
       <section class="wp-panel" data-wp-panel="reports" hidden>
         <div class="wp-card wp-selector-actions">
+          <div class="wp-seg" id="wpReportFilterSeg" role="group" aria-label="Filter reports">
+            <button type="button" class="wp-seg-btn is-active" data-report-st="pending" data-i18n="reports_pending">Pending</button>
             <button type="button" class="wp-seg-btn" data-report-st="" data-i18n="users_all_roles">All</button>
             <button type="button" class="wp-seg-btn" data-report-st="approved" data-i18n="reports_approved">Approved</button>
             <button type="button" class="wp-seg-btn" data-report-st="resolved" data-i18n="reports_resolved">Resolved</button>
@@ -1092,8 +1148,12 @@ $classOptions = [
                 <button type="button" id="wpProvLoadBtn" class="wp-btn wp-btn-sm" data-i18n="reports_refresh">
                   <?= adminSvgIcon('refresh', 'wp-svg wp-svg-sm') ?><span>Refresh</span>
                 </button>
+                <button type="button" id="wpProvChecksBtn" class="wp-btn wp-btn-sm wp-btn-primary">
+                  <?= adminSvgIcon('check-circle', 'wp-svg wp-svg-sm') ?><span>Run Content Checks</span>
+                </button>
               </div>
             </div>
+            <div id="wpProvChecksBox" class="wp-stack" hidden></div>
             <div id="wpProvBox" class="wp-stack"></div>
           </div>
         </div>
@@ -1169,6 +1229,17 @@ $classOptions = [
       <!-- 11. Page Builder (sub-phase 5.1 — builder foundation) -->
       <section class="wp-panel" data-wp-panel="builder" hidden>
         <div class="wp-builder-shell" id="wpBuilderRoot"></div>
+      </section>
+
+      <!-- Design Tokens & Live Preview (sub-phase 6.1 / 6.2) -->
+      <section class="wp-panel" data-wp-panel="theme-tokens" hidden>
+        <div id="wpThemeTokensRoot" class="wp-theme-tokens"></div>
+        <div id="wpThemePreview" class="wp-theme-preview"></div>
+      </section>
+
+      <!-- Header, Footer & Navigation (sub-phase 6.3) -->
+      <section class="wp-panel" data-wp-panel="theme-layout" hidden>
+        <div id="wpThemeLayoutRoot" class="wp-theme-layout"></div>
       </section>
 
       <section class="wp-panel" data-wp-panel="theme-presets" hidden>
@@ -1270,11 +1341,11 @@ $classOptions = [
               <p class="wp-muted" data-i18n="fcm_desc">Send push notifications to registered users (requires FCM server key in .env).</p>
             </div>
           </div>
-          <label class="wp-field"><span data-i18n="fcm_title">Title</span><input type="text" name="fcm_title" placeholder="New update available" /></label>
-          <label class="wp-field"><span data-i18n="fcm_body">Body</span><input type="text" name="fcm_body" placeholder="Check out the new features!" /></label>
-          <label class="wp-field"><span data-i18n="fcm_token">Device Token</span><input type="text" name="fcm_token" placeholder="FCM registration token" /></label>
+          <label class="wp-field"><span data-i18n="fcm_title">Title</span><input type="text" id="fcm_title" name="fcm_title" placeholder="New update available" /></label>
+          <label class="wp-field"><span data-i18n="fcm_body">Body</span><input type="text" id="fcm_body" name="fcm_body" placeholder="Check out the new features!" /></label>
+          <label class="wp-field"><span data-i18n="fcm_token">Device Token</span><input type="text" id="fcm_token" name="fcm_token" placeholder="FCM registration token" /></label>
           <div class="wp-grid-2">
-            <label class="wp-field"><span data-i18n="fcm_topic">Topic</span><input type="text" name="fcm_topic" placeholder="e.g. news, alerts, general" /></label>
+            <label class="wp-field"><span data-i18n="fcm_topic">Topic</span><input type="text" id="fcm_topic" name="fcm_topic" placeholder="e.g. news, alerts, general" /></label>
             <label class="wp-field wp-field-switch"><span data-i18n="fcm_send_to_topic">Send to Topic</span>
               <input type="checkbox" name="fcm_send_to_topic" class="wp-switch-input" />
               <span class="wp-switch-slider"></span></label>
@@ -1296,7 +1367,6 @@ $classOptions = [
             <span class="wp-switch-slider"></span>
           </label>
           <small class="muted" style="font-size:11px; margin-top:10px;">AdSense approval required from Google.</small>
-          </div>
 
           <!-- SEO -->
           <div class="wp-card-head">
@@ -1309,7 +1379,6 @@ $classOptions = [
           <label class="wp-field"><span data-i18n="seo_description">Site Description</span><input type="text" name="seo_description" placeholder="Bilingual Study & Exam Prep Platform" /></label>
           <label class="wp-field"><span data-i18n="seo_keywords">Keywords</span><input type="text" name="seo_keywords" placeholder="education, study, notes, cbse, bseb, neet, jee" /></label>
           <label class="wp-field"><span data-i18n="seo_author">Author</span><input type="text" name="seo_author" placeholder="AbhyasOS" /></label>
-          </div>
 
           <!-- Google Analytics -->
           <div class="wp-card-head">
@@ -1324,8 +1393,11 @@ $classOptions = [
             <input type="checkbox" name="ga_enabled" class="wp-switch-input" />
             <span class="wp-switch-slider"></span>
           </label>
+          <div class="wp-row-end">
+            <button type="submit" class="wp-btn wp-btn-primary">
+              <?= adminSvgIcon('save', 'wp-svg wp-svg-sm') ?><span>Save Settings</span>
+            </button>
           </div>
-
         </form>
       </section>
 

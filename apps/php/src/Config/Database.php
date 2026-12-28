@@ -136,6 +136,14 @@ final class Database
             $pdo->exec('ALTER TABLE users ADD COLUMN firebase_uid TEXT NULL');
         }
         $pdo->exec('CREATE INDEX IF NOT EXISTS idx_users_firebase_uid ON users(firebase_uid)');
+        if (!in_array('referral_code', $colNames, true)) {
+            $pdo->exec('ALTER TABLE users ADD COLUMN referral_code TEXT NULL');
+        }
+        $pdo->exec('CREATE UNIQUE INDEX IF NOT EXISTS idx_users_referral_code ON users(referral_code)');
+        if (!in_array('referred_by', $colNames, true)) {
+            $pdo->exec('ALTER TABLE users ADD COLUMN referred_by INTEGER NULL');
+        }
+        $pdo->exec('CREATE INDEX IF NOT EXISTS idx_users_referred_by ON users(referred_by)');
         if (!in_array('actor_type', $auditColNames, true)) {
             $pdo->exec("ALTER TABLE admin_audit_logs ADD COLUMN actor_type TEXT NOT NULL DEFAULT 'php_user'");
         }
@@ -285,6 +293,67 @@ final class Database
               FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE
             )');
         }
+
+        // Ensure homework / timetable tables exist (idempotent upgrade for pre-existing DBs)
+        $pdo->exec("CREATE TABLE IF NOT EXISTS homework (
+          id              INTEGER PRIMARY KEY AUTOINCREMENT,
+          title           TEXT NOT NULL,
+          description     TEXT NULL,
+          class_id        TEXT NOT NULL,
+          subject_id      TEXT NOT NULL,
+          due_date        TEXT NOT NULL,
+          max_marks       INTEGER NOT NULL DEFAULT 100,
+          created_by      INTEGER NULL,
+          created_at      TEXT NOT NULL DEFAULT (datetime('now')),
+          FOREIGN KEY (created_by) REFERENCES users(id) ON DELETE SET NULL
+        )");
+        $pdo->exec('CREATE INDEX IF NOT EXISTS idx_homework_class ON homework(class_id, due_date)');
+        $pdo->exec("CREATE TABLE IF NOT EXISTS homework_submissions (
+          id              INTEGER PRIMARY KEY AUTOINCREMENT,
+          homework_id     INTEGER NOT NULL,
+          student_id      INTEGER NOT NULL,
+          submission_text TEXT NULL,
+          file_url        TEXT NULL,
+          status          TEXT NOT NULL DEFAULT 'submitted' CHECK (status IN ('submitted', 'graded', 'returned')),
+          marks_obtained  INTEGER NULL,
+          feedback        TEXT NULL,
+          submitted_at    TEXT NOT NULL DEFAULT (datetime('now')),
+          graded_at       TEXT NULL,
+          FOREIGN KEY (homework_id) REFERENCES homework(id) ON DELETE CASCADE,
+          FOREIGN KEY (student_id) REFERENCES users(id) ON DELETE CASCADE
+        )");
+        $pdo->exec('CREATE INDEX IF NOT EXISTS idx_submissions_student ON homework_submissions(student_id)');
+        $pdo->exec('CREATE INDEX IF NOT EXISTS idx_submissions_homework ON homework_submissions(homework_id)');
+        $pdo->exec("CREATE TABLE IF NOT EXISTS timetable (
+          id            INTEGER PRIMARY KEY AUTOINCREMENT,
+          class_id      TEXT NOT NULL,
+          day_of_week   TEXT NOT NULL CHECK (day_of_week IN ('Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday')),
+          period_number INTEGER NOT NULL CHECK (period_number BETWEEN 1 AND 10),
+          subject_id    TEXT NOT NULL,
+          teacher_id    INTEGER NULL,
+          start_time    TEXT NOT NULL,
+          end_time      TEXT NOT NULL,
+          room_number   TEXT NULL,
+          created_at    TEXT NOT NULL DEFAULT (datetime('now')),
+          UNIQUE(class_id, day_of_week, period_number),
+          FOREIGN KEY (teacher_id) REFERENCES users(id) ON DELETE SET NULL
+        )");
+        $pdo->exec('CREATE INDEX IF NOT EXISTS idx_timetable_class_day ON timetable(class_id, day_of_week)');
+        $pdo->exec("CREATE TABLE IF NOT EXISTS class_schedule (
+          id            INTEGER PRIMARY KEY AUTOINCREMENT,
+          class_id      TEXT NOT NULL,
+          title         TEXT NOT NULL,
+          description   TEXT NULL,
+          start_date    TEXT NOT NULL,
+          end_date      TEXT NOT NULL,
+          start_time    TEXT NULL,
+          end_time      TEXT NULL,
+          event_type    TEXT NOT NULL DEFAULT 'class' CHECK (event_type IN ('class', 'exam', 'event', 'holiday')),
+          created_by    INTEGER NULL,
+          created_at    TEXT NOT NULL DEFAULT (datetime('now')),
+          FOREIGN KEY (created_by) REFERENCES users(id) ON DELETE SET NULL
+        )");
+        $pdo->exec('CREATE INDEX IF NOT EXISTS idx_class_schedule_class ON class_schedule(class_id, start_date)');
 
         self::seedDefaults($pdo, $driver);
     }

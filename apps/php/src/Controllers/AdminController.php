@@ -1570,7 +1570,7 @@ final class AdminController
      */
     private static function compareSearchRelevance(array $a, array $b): int
     {
-        $sc = ($b['replicativityScore'] ?? 0) <=> ($a['relevanceScore'] ?? 0);
+        $sc = ($b['relevanceScore'] ?? 0) <=> ($a['relevanceScore'] ?? 0);
         if ($sc === 0) {
             $sc = strcmp((string) ($a['titleEn'] ?? ''), (string) ($b['titleEn'] ?? ''));
         }
@@ -1578,237 +1578,317 @@ final class AdminController
     }
 
     /**
-     * GET /api/search — query: ?q, ?class, ?subject, ?type:admin|learner, ?page, ?limit
+     * GET /api/search — JSON-dataset search across subjects, chapters, topics/headings,
+     * official notices, and ebooks with typo tolerance, filters, snippet extraction, and pagination.
      *
-     * Admin search: returns chapters|mcqs|notices|users with title text, relevance scoring
-     * Learner search: returns the same but UI-targeted (filtered for learner visibility)
-     * Supports typo tolerance (simple contains fallback)
-     * Query syntax: ?q=term — matches titleEnglish/titleHindi/question/overview against ? with fuzziness
-     * Filters: ?class, ?subject, ?type narrows results
-     * Returns: {ok:true, items:[{id, titleEn, titleHi, type, relevanceScore}], meta:{page,limit,total,totalPages}}
-     *
+     * Query: ?q, ?class, ?subject, ?type (all|subject|chapter|topic|notice|ebook|admin|learner), ?page, ?limit
      * Gated by `search.perform` capability.
      */
-    public function search(): never
+    public function contentSearch(): never
     {
         RoleMiddleware::requireCan('search.perform');
 
-        $q = trim((string) ($_GET['q'] ?? ''));
-        $class = trim((string) ($_GET['class'] ?? ''));
-        $subject = trim((string) ($_GET['subject'] ?? ''));
-        $type = strtolower(trim((string) ($_GET['type'] ?? ''))); // admin|learner
+        $rawQuery = trim((string) ($_GET['q'] ?? ''));
+        $classFilter = strtolower(trim((string) ($_GET['class'] ?? '')));
+        $subjectFilter = strtolower(trim((string) ($_GET['subject'] ?? '')));
+        $typeFilter = strtolower(trim((string) ($_GET['type'] ?? 'all')));
         [$page, $limit] = $this->checksPageLimit();
 
-        // Build the full item pool from chapters, mcqs, notices, and users
-        $items = []; // array of ['id', 'titleEn', 'titleHi', 'type', 'relevanceScore', ...raw fields]
+        $allowedTypes = ['', 'all', 'admin', 'learner', 'subject', 'chapter', 'topic', 'notice', 'ebook'];
+        if (!in_array($typeFilter, $allowedTypes, true)) {
+            $typeFilter = 'all';
+        }
+        $wantType = in_array($typeFilter, ['', 'all', 'admin', 'learner'], true) ? '' : $typeFilter;
 
-        // --- Chapters ---
-        $chapterQ = '';
-        $chapterP = [];
-        if ($subject !== '') {
-            $resolved = $this->notes->resolveSubjectId($class !== '' ? $class : 'class12', $subject);
-            $chapterQ = 'subject_id = :sid';
-            $chapterP[':sid'] = $resolved;
-        }
-        $chapterSql = 'SELECT id, titleEnglish, titleHindi, overview, mcqs FROM chapters';
-        if ($chapterQ !== '') {
-            $chapterSql .= ' WHERE ' . $chapterQ;
-        }
-        $chapterSql .= ' ORDER BY titleEnglish LIMIT 500';
-        $chapterStmt = Database::pdo()->prepare($chapterSql);
-        $chapterStmt->execute($chapterP);
-        $chapterRows = $chapterStmt->fetchAll();
-        foreach ($chapterRows as $ch) {
-            $score = 0;
-            $searchFields = [
-                'titleEnglish' => (string) ($ch['titleEnglish'] ?? ''),
-                'titleHindi' => (string) ($ch['titleHindi'] ?? ''),
-                'overview' => (string) ($ch['overview'] ?? ''),
-            ];
-            // Also include question text from MCQs if available
-            $mcqScore = 0;
-            if (is_array($ch['mcqs']) && count($ch['mcqs']) > 0) {
-                foreach ($ch['mcqs'] as $mcq) {
-                    if (is_array($mcq)) {
-                        $qText = strtolower(trim((string) ($mcq['questionEn'] ?? $mcq['question'] ?? '')));
-                        // Score against question text too
-                        if (str_starts_with($qText, strtolower($q)) || str_contains($qText, strtolower($q))) {
-                            $mcqScore = max($mcqScore, 1);
+        $normalizedQuery = self::normalizeSearchText($rawQuery);
+        $tokens = $normalizedQuery !== ''
+            ? array_values(array_filter(explode(' ', $normalizedQuery), static fn (string $tok): bool => $tok !== ''))
+            : [];
+
+        $scoreText = static function (string $haystack) use ($normalizedQuery, $tokens): int {
+            if ($normalizedQuery === '') {
+                return 1;
+            }
+            $normHay = self::normalizeSearchText($haystack);
+            if ($normHay === '') {
+                return 0;
+            }
+            if ($normHay === $normalizedQuery) {
+                return 100;
+            }
+            if (str_starts_with($normHay, $normalizedQuery)) {
+                return 80;
+            }
+            if (str_contains($normHay, $normalizedQuery)) {
+                return 60;
+            }
+            $words = array_values(array_filter(explode(' ', $normHay), static fn (string $w): bool => $w !== ''));
+            $matchedScore = 0;
+            $matchedTokens = 0;
+            foreach ($tokens as $tok) {
+                $best = 0;
+                $tokLen = strlen($tok);
+                foreach ($words as $w) {
+                    if ($w === $tok) {
+                        $best = max($best, 20);
+                        break;
+                    }
+                    if (str_starts_with($w, $tok)) {
+                        $best = max($best, 14);
+                    } elseif ($tokLen >= 3 && str_contains($w, $tok)) {
+                        $best = max($best, 10);
+                    } elseif ($tokLen >= 4 && strlen($w) >= 4) {
+                        $maxDist = $tokLen >= 7 ? 2 : 1;
+                        if (abs(strlen($w) - $tokLen) <= $maxDist && levenshtein($tok, $w) <= $maxDist) {
+                            $best = max($best, 7);
                         }
-                        if (strtolower($qText) === strtolower($q)) {
-                            $mcqScore = max($mcqScore, 2);
+                    }
+                }
+                if ($best > 0) {
+                    $matchedTokens++;
+                    $matchedScore += $best;
+                }
+            }
+            return $matchedTokens === count($tokens) ? $matchedScore : ($matchedTokens > 0 ? (int) floor($matchedScore * 0.5) : 0);
+        };
+
+        $makeSnippet = static function (string $text, string $query): string {
+            $clean = trim(preg_replace('/\s+/', ' ', strip_tags($text)) ?? '');
+            if ($clean === '') {
+                return '';
+            }
+            if ($query === '' || mb_strlen($clean, 'UTF-8') <= 160) {
+                return mb_substr($clean, 0, 160, 'UTF-8');
+            }
+            $pos = mb_stripos($clean, $query, 0, 'UTF-8');
+            if ($pos === false) {
+                return mb_substr($clean, 0, 160, 'UTF-8') . '…';
+            }
+            $start = max(0, $pos - 50);
+            $prefix = $start > 0 ? '…' : '';
+            $excerpt = mb_substr($clean, $start, 160, 'UTF-8');
+            $suffix = ($start + 160) < mb_strlen($clean, 'UTF-8') ? '…' : '';
+            return $prefix . $excerpt . $suffix;
+        };
+
+        $items = [];
+        $subjects = $this->notes->subjectsIndex();
+        $subjectClassMap = [];
+
+        // 1. Subjects & Chapters from subjects_index.json
+        foreach ($subjects as $subj) {
+            if (!is_array($subj)) {
+                continue;
+            }
+            $subjectId = (string) ($subj['i'] ?? '');
+            if ($subjectId === '') {
+                continue;
+            }
+            $resolvedClass = Catalog::classForSubject($subjectId);
+            $subjectClassMap[strtolower($subjectId)] = $resolvedClass;
+            if ($classFilter !== '' && strtolower($resolvedClass) !== $classFilter) {
+                continue;
+            }
+            if ($subjectFilter !== '' && !str_contains(strtolower($subjectId), $subjectFilter)) {
+                continue;
+            }
+
+            $subjEn = (string) ($subj['e'] ?? '');
+            $subjHi = (string) ($subj['h'] ?? '');
+            $subjSub = (string) ($subj['t'] ?? '');
+
+            if ($wantType === '' || $wantType === 'subject') {
+                $sc = max($scoreText($subjEn), $scoreText($subjHi), $scoreText($subjectId));
+                if ($sc > 0) {
+                    $items[] = [
+                        'id' => $subjectId,
+                        'type' => 'subject',
+                        'class' => $resolvedClass,
+                        'subjectId' => $subjectId,
+                        'titleEn' => $subjEn !== '' ? $subjEn : $subjectId,
+                        'titleHi' => $subjHi,
+                        'snippet' => $makeSnippet($subjSub, $rawQuery),
+                        'relevanceScore' => $sc,
+                    ];
+                }
+            }
+
+            if ($wantType === '' || $wantType === 'chapter') {
+                foreach ($subj['c'] ?? [] as $ch) {
+                    if (!is_array($ch)) {
+                        continue;
+                    }
+                    $chId = (int) ($ch['i'] ?? 0);
+                    $chEn = (string) ($ch['e'] ?? '');
+                    $chHi = (string) ($ch['h'] ?? '');
+                    $chLabel = (string) ($ch['l'] ?? '');
+                    $sc = max($scoreText($chEn), $scoreText($chHi), $scoreText($chLabel));
+                    if ($sc > 0) {
+                        $items[] = [
+                            'id' => "{$subjectId}:ch{$chId}",
+                            'chapterId' => $chId,
+                            'type' => 'chapter',
+                            'class' => $resolvedClass,
+                            'subjectId' => $subjectId,
+                            'titleEn' => $chEn,
+                            'titleHi' => $chHi,
+                            'snippet' => $makeSnippet($chLabel . ($chEn !== '' ? ' · ' . $chEn : ''), $rawQuery),
+                            'file' => (string) ($ch['f'] ?? ''),
+                            'relevanceScore' => $sc,
+                        ];
+                    }
+                }
+            }
+        }
+
+        // 2. Topics & sub-topic headings from topic_taxonomy.json
+        if ($wantType === '' || $wantType === 'topic') {
+            $taxonomy = $this->notes->topicTaxonomy();
+            foreach ($taxonomy as $taxSubjId => $chaptersMap) {
+                if (!is_array($chaptersMap)) {
+                    continue;
+                }
+                $sid = (string) $taxSubjId;
+                $resolvedClass = $subjectClassMap[strtolower($sid)] ?? Catalog::classForSubject($sid);
+                if ($classFilter !== '' && strtolower($resolvedClass) !== $classFilter) {
+                    continue;
+                }
+                if ($subjectFilter !== '' && !str_contains(strtolower($sid), $subjectFilter)) {
+                    continue;
+                }
+                foreach ($chaptersMap as $chId => $topics) {
+                    if (!is_array($topics)) {
+                        continue;
+                    }
+                    foreach ($topics as $topic) {
+                        if (!is_array($topic)) {
+                            continue;
+                        }
+                        $tEn = (string) ($topic['titleEn'] ?? '');
+                        $tHi = (string) ($topic['titleHi'] ?? '');
+                        $tId = (string) ($topic['id'] ?? '');
+                        $subTitles = [];
+                        foreach ($topic['subTopics'] ?? [] as $sub) {
+                            if (is_array($sub)) {
+                                $subTitles[] = trim((string) ($sub['titleEn'] ?? '') . ' ' . (string) ($sub['titleHi'] ?? ''));
+                            }
+                        }
+                        $subBlob = implode(' · ', array_filter($subTitles));
+                        $sc = max($scoreText($tEn), $scoreText($tHi), $subBlob !== '' ? (int) floor($scoreText($subBlob) * 0.85) : 0);
+                        if ($sc > 0) {
+                            $items[] = [
+                                'id' => $tId !== '' ? $tId : "{$sid}:{$chId}",
+                                'type' => 'topic',
+                                'class' => $resolvedClass,
+                                'subjectId' => $sid,
+                                'chapterId' => (int) $chId,
+                                'titleEn' => $tEn,
+                                'titleHi' => $tHi,
+                                'snippet' => $makeSnippet($subBlob !== '' ? $subBlob : $tEn, $rawQuery),
+                                'relevanceScore' => $sc,
+                            ];
                         }
                     }
                 }
             }
-            foreach ($searchFields as $field => $fieldValue) {
-                $lower = strtolower($fieldValue);
-                if ($q !== '' && str_starts_with($lower, strtolower($q))) {
-                    $score = max($score, 2);
+        }
+
+        // 3. Official notices from bseb_2027_notices.json
+        if ($wantType === '' || $wantType === 'notice') {
+            $notices = $this->notes->readSafeJson('bseb_2027_notices.json');
+            if (is_array($notices)) {
+                foreach ($notices as $notice) {
+                    if (!is_array($notice)) {
+                        continue;
+                    }
+                    $nClasses = is_array($notice['classes'] ?? null) ? array_map('strtolower', array_map('strval', $notice['classes'])) : [];
+                    if ($classFilter !== '' && $nClasses !== [] && !in_array($classFilter, $nClasses, true) && !in_array('all', $nClasses, true)) {
+                        continue;
+                    }
+                    $nTitleEn = (string) ($notice['titleEn'] ?? '');
+                    $nTitleHi = (string) ($notice['titleHi'] ?? '');
+                    $nSumEn = (string) ($notice['summaryEn'] ?? '');
+                    $nSumHi = (string) ($notice['summaryHi'] ?? '');
+                    $sc = max($scoreText($nTitleEn), $scoreText($nTitleHi), (int) floor($scoreText($nSumEn . ' ' . $nSumHi) * 0.85));
+                    if ($sc > 0) {
+                        $items[] = [
+                            'id' => (string) ($notice['id'] ?? ''),
+                            'type' => 'notice',
+                            'titleEn' => $nTitleEn,
+                            'titleHi' => $nTitleHi,
+                            'snippet' => $makeSnippet($nSumEn !== '' ? $nSumEn : $nSumHi, $rawQuery),
+                            'url' => (string) ($notice['url'] ?? $notice['pdfUrl'] ?? ''),
+                            'issuedDate' => (string) ($notice['issuedDate'] ?? ''),
+                            'relevanceScore' => $sc,
+                        ];
+                    }
                 }
-                if ($q !== '' && str_contains($lower, strtolower($q))) {
-                    $score = max($score, 1);
-                }
-            }
-            // Also check against question text from searchFields (overview acts as question proxy)
-            if ($mcqScore > 0) {
-                $score = max($score, $mcqScore);
-            }
-            if ($q !== '' && $score > 0) {
-                $items[] = [
-                    'id' => (int) $ch['id'],
-                    'titleEn' => $searchFields['titleEnglish'],
-                    'titleHi' => $searchFields['titleHindi'],
-                    'type' => 'chapter',
-                    'relevanceScore' => $score,
-                    'overview' => $searchFields['overview'],
-                ];
             }
         }
 
-        // --- MCQs ---
-        $mcqQ = '';
-        $mcqP = [];
-        if ($subject !== '') {
-            $resolved = $this->notes->resolveSubjectId($class !== '' ? $class : 'class12', $subject);
-            $mcqQ = 'subject_id = :sid';
-            $mcqP[':sid'] = $resolved;
-        }
-        $mcqSql = 'SELECT id, questionEn, question, chapter_id FROM mcqs';
-        if ($mcqQ !== '') {
-            $mcqSql .= ' WHERE ' . $mcqQ;
-        }
-        $mcqSql .= ' LIMIT 500';
-        $mcqStmt = Database::pdo()->prepare($mcqSql);
-        $mcqStmt->execute($mcqP);
-        $mcqRows = $mcqStmt->fetchAll();
-        foreach ($mcqRows as $mcq) {
-            $score = 0;
-            $searchFields = [
-                'question' => strtolower(trim((string) ($mcq['questionEn'] ?? $mcq['question'] ?? ''))),
-                'overview' => '',
-            ];
-            foreach ($searchFields as $field => $fieldValue) {
-                $lower = strtolower($fieldValue);
-                if ($q !== '' && str_starts_with($lower, strtolower($q))) {
-                    $score = max($score, 2);
+        // 4. Official ebooks from official_ebooks.json
+        if ($wantType === '' || $wantType === 'ebook') {
+            $ebooks = $this->notes->readSafeJson('official_ebooks.json');
+            $ebookSubjects = is_array($ebooks['subjects'] ?? null) ? $ebooks['subjects'] : [];
+            foreach ($ebookSubjects as $ebSubjId => $ebMeta) {
+                if (!is_array($ebMeta)) {
+                    continue;
                 }
-                if ($q !== '' && str_contains($lower, strtolower($q))) {
-                    $score = max($score, 1);
+                $sid = (string) $ebSubjId;
+                $resolvedClass = $subjectClassMap[strtolower($sid)] ?? Catalog::classForSubject($sid);
+                if ($classFilter !== '' && strtolower($resolvedClass) !== $classFilter) {
+                    continue;
                 }
-            }
-            if ($q !== '' && $score > 0) {
-                $items[] = [
-                    'id' => (int) $mcq['id'],
-                    'titleEn' => (string) ($mcq['questionEn'] ?? $mcq['question'] ?? ''),
-                    'titleHi' => '',
-                    'type' => 'mcq',
-                    'relevanceScore' => $score,
-                    'overview' => '',
-                ];
+                if ($subjectFilter !== '' && !str_contains(strtolower($sid), $subjectFilter)) {
+                    continue;
+                }
+                $bookEn = (string) ($ebMeta['bookTitleEn'] ?? '');
+                $bookHi = (string) ($ebMeta['bookTitleHi'] ?? '');
+                foreach ($ebMeta['chapters'] ?? [] as $ec) {
+                    if (!is_array($ec)) {
+                        continue;
+                    }
+                    $cEn = (string) ($ec['titleEn'] ?? '');
+                    $cHi = (string) ($ec['titleHi'] ?? '');
+                    $sc = max($scoreText($cEn), $scoreText($cHi), (int) floor($scoreText($bookEn . ' ' . $bookHi) * 0.6));
+                    if ($sc > 0) {
+                        $items[] = [
+                            'id' => "{$sid}:ebook:" . (int) ($ec['ch'] ?? 0),
+                            'type' => 'ebook',
+                            'class' => $resolvedClass,
+                            'subjectId' => $sid,
+                            'chapterId' => (int) ($ec['ch'] ?? 0),
+                            'titleEn' => $cEn !== '' ? $cEn : $bookEn,
+                            'titleHi' => $cHi !== '' ? $cHi : $bookHi,
+                            'snippet' => $makeSnippet($bookEn !== '' ? $bookEn : $bookHi, $rawQuery),
+                            'url' => (string) ($ec['urlEn'] ?? $ec['urlHi'] ?? ''),
+                            'relevanceScore' => $sc,
+                        ];
+                    }
+                }
             }
         }
 
-        // --- Notices ---
-        $noticeQ = '';
-        $noticeP = [];
-        if ($subject !== '') {
-            $noticeQ = 'subject_id = :sid';
-            $noticeP[':sid'] = $this->notes->resolveSubjectId($class !== '' ? $class : 'class12', $subject);
-        }
-        $noticeSql = 'SELECT id, title, overview FROM notices';
-        if ($noticeQ !== '') {
-            $noticeSql .= ' WHERE ' . $noticeQ;
-        }
-        $noticeSql .= ' LIMIT 500';
-        $noticeStmt = Database::pdo()->prepare($noticeSql);
-        $noticeStmt->execute($noticeP);
-        $noticeRows = $noticeStmt->fetchAll();
-        foreach ($noticeRows as $notice) {
-            $score = 0;
-            $searchFields = [
-                'title' => strtolower(trim((string) ($notice['title'] ?? ''))),
-                'overview' => strtolower(trim((string) ($notice['overview'] ?? ''))),
-            ];
-            foreach ($searchFields as $field => $fieldValue) {
-                if ($q !== '' && str_starts_with($fieldValue, strtolower($q))) {
-                    $score = max($score, 2);
-                }
-                if ($q !== '' && str_contains($fieldValue, strtolower($q))) {
-                    $score = max($score, 1);
-                }
-            }
-            if ($q !== '' && $score > 0) {
-                $items[] = [
-                    'id' => (int) $notice['id'],
-                    'titleEn' => (string) ($notice['title'] ?? ''),
-                    'titleHi' => '',
-                    'type' => 'notice',
-                    'relevanceScore' => $score,
-                    'overview' => (string) ($notice['overview'] ?? ''),
-                ];
-            }
-        }
-
-        // --- Users (admin-only) ---
-        $userQ = '';
-        $userP = [];
-        if ($type !== 'learner' && $type !== '') {
-            // Only include users in admin search
-            $userQ = '1'; // always include, but filtered by query below
-            $userP = [];
-        }
-        $userSql = 'SELECT id, name, email FROM users';
-        if ($q !== '' && $type !== 'learner') {
-            $userQ = '(name LIKE :q OR email LIKE :q)';
-            $userP[':q'] = '%' . $q . '%';
-        }
-        $userSql .= ' LIMIT 100';
-        if ($q !== '' && $type !== 'learner') {
-            $userStmt = Database::pdo()->prepare($userSql . ' WHERE ' . $userQ);
-            $userStmt->execute($userP);
-        } else {
-            $userStmt = Database::pdo()->prepare($userSql);
-            $userStmt->execute();
-        }
-        $userRows = $userStmt->fetchAll();
-        foreach ($userRows as $user) {
-            $score = 0;
-            $name = (string) ($user['name'] ?? '');
-            $email = (string) ($user['email'] ?? '');
-            if ($q !== '' && ($type !== 'learner')) {
-                if (str_starts_with(strtolower($name), strtolower($q)) || str_contains(strtolower($name), strtolower($q)) || str_starts_with(strtolower($email), strtolower($q)) || str_contains(strtolower($email), strtolower($q))) {
-                    $score = 2;
-                }
-            }
-            if ($q !== '' && $score > 0) {
-                $items[] = [
-                    'id' => (int) $user['id'],
-                    'titleEn' => $name,
-                    'titleHi' => '',
-                    'type' => 'user',
-                    'relevanceScore' => $score,
-                    'overview' => $email,
-                ];
-            }
-        }
-
-        // --- Sort: relevanceScore desc, then titleEn alphabetically ---
         usort($items, [self::class, 'compareSearchRelevance']);
+        $paginated = $this->paginateItems($items, $page, $limit);
+        Http::json([
+            'ok' => true,
+            'query' => $rawQuery,
+            'items' => $paginated['items'],
+            'meta' => $paginated['meta'],
+        ]);
+    }
 
-        // --- Pagination ---
-        $total = count($items);
-        $totalPages = (int) ceil($total / max(1, $limit));
-        if ($totalPages === 0) {
-            $totalPages = 1;
-        }
-        if ($page > $totalPages) {
-            $page = $totalPages;
-        }
-        $offset = ($page - 1) * $limit;
-        $paginated = array_slice($items, $offset, $limit, true);
+    public function search(): never
+    {
+        $this->contentSearch();
+    }
 
-        Http::json(['ok' => true, 'items' => $paginated, 'meta' => ['page' => $page, 'limit' => $limit, 'total' => $total, 'totalPages' => $totalPages]]);
+    private static function normalizeSearchText(string $text): string
+    {
+        $lower = function_exists('mb_strtolower') ? mb_strtolower($text, 'UTF-8') : strtolower($text);
+        $clean = preg_replace('/[^\p{L}\p{N}\s]+/u', ' ', $lower) ?? $lower;
+        return trim((string) (preg_replace('/\s+/u', ' ', $clean) ?? $clean));
     }
 
     // ==================== Phase 7.3 — Bilingual completeness ====================
@@ -2196,16 +2276,20 @@ final class AdminController
 
     /**
      * POST /api/admin/content/import
-     * Import CSV/JSON import with rollback snapshot support.
+     * Import CSV/JSON import with real rollback snapshot stored outside public/.
      */
     public function contentImport(): never
     {
         $actor = RoleMiddleware::requireCan('content.import');
         $body = Http::jsonBody();
-        $json = $body['json'] ?? null;
+        $json = $body['json'] ?? $body['data'] ?? null;
         $mode = strtolower(trim((string) ($body['mode'] ?? 'append')));
         $class = trim((string) ($body['class'] ?? 'class12'));
         $subject = strtolower(trim((string) ($body['subject'] ?? '')));
+        $citation = substr(trim((string) ($body['citation'] ?? '')), 0, 255);
+        $syllabusVersion = substr(trim((string) ($body['syllabusVersion'] ?? '')), 0, 80);
+        $lastVerified = substr(trim((string) ($body['lastVerified'] ?? '')), 0, 40);
+        $target = strtolower(trim((string) ($body['target'] ?? 'mcqs')));
 
         if (!is_string($json) || $json === '') Http::error('Invalid or missing "json" body.', 422);
         if (!in_array($mode, ['append', 'replace'], true)) Http::error('Invalid mode. Use append or replace.', 422);
@@ -2213,20 +2297,14 @@ final class AdminController
         $rows = json_decode($json, true);
         if (!is_array($rows)) Http::error('JSON must be an array of objects.', 422);
 
-        // Create rollback snapshot before importing
-        $snapshot = [
-            'class' => $class,
-            'subject' => $subject,
-            'mode' => $mode,
-            'importedAt' => gmdate('Y-m-d\TH:i:s\Z'),
-            'importedBy' => (int) ($actor['id'] ?? 0),
-            'rowCount' => count($rows),
-        ];
-
+        $snapshotId = 'import_' . gmdate('Ymd_His') . '_' . bin2hex(random_bytes(3));
         $subjects = $this->notes->subjectsIndex();
+        $snapshotChapters = [];
         $importedCount = 0;
         $errors = [];
 
+        // Capture full original chapter JSON snapshots before writing anything.
+        $targets = [];
         foreach ($subjects as $subjectEntry) {
             if (!is_array($subjectEntry) || !isset($subjectEntry['c']) || !is_array($subjectEntry['c'])) continue;
             $subjectId = (string) ($subjectEntry['i'] ?? '');
@@ -2241,35 +2319,99 @@ final class AdminController
                 $chapterId = (int) ($ch['i'] ?? 0);
                 $chapter = $this->notes->readSafeJson($rel);
                 if (!is_array($chapter)) continue;
-
-                $mcqs = is_array($chapter['mcqs'] ?? null) ? $chapter['mcqs'] : [];
-                foreach ($rows as $row) {
-                    $question = trim((string) ($row['question'] ?? $row['questionEn'] ?? ''));
-                    if ($question === '') continue;
-                    $mcqs[] = [
-                        'id' => $row['id'] ?? 'import_' . uniqid(),
-                        'questionEn' => $question,
-                        'question' => $row['questionHi'] ?? $question,
-                        'optionsEn' => $row['optionsEn'] ?? $row['options'] ?? [],
-                        'options' => $row['optionsHi'] ?? $row['optionsEn'] ?? $row['options'] ?? [],
-                        'correctIndex' => (int) ($row['correctIndex'] ?? 0),
-                        'explanation' => $row['explanationEn'] ?? $row['explanation'] ?? '',
-                        'explanationEn' => $row['explanationEn'] ?? $row['explanation'] ?? '',
-                        'topicId' => $row['topicId'] ?? '',
-                        'difficulty' => $row['difficulty'] ?? 'board',
-                        'importedAt' => gmdate('Y-m-d\TH:i:s\Z'),
-                        'importedBy' => (int) ($actor['id'] ?? 0),
-                    ];
-                    $importedCount++;
-                }
-                $chapter['mcqs'] = $mcqs;
-                $chapter['updatedAt'] = gmdate('Y-m-d\TH:i:s\Z');
-                $chapter['editedBy'] = (int) ($actor['id'] ?? 0);
-                if (!$this->notes->writeSafeJson($rel, $chapter)) {
-                    $errors[] = "Failed to write chapter {$chapterId}. Import may be partial.";
-                    break 2;
-                }
+                $snapshotChapters[] = [
+                    'path' => $rel,
+                    'chapterId' => $chapterId,
+                    'data' => $chapter,
+                ];
+                $targets[] = ['path' => $rel, 'chapterId' => $chapterId, 'chapter' => $chapter];
             }
+        }
+
+        // Persist rollback snapshot outside public/ before mutating any chapter file.
+        $snapshotDir = $this->importSnapshotDir();
+        $snapshotPayload = [
+            'snapshotId' => $snapshotId,
+            'target' => $target,
+            'class' => $class,
+            'subject' => $subject,
+            'mode' => $mode,
+            'importedAt' => gmdate('Y-m-d\TH:i:s\Z'),
+            'importedBy' => (int) ($actor['id'] ?? 0),
+            'rowCount' => count($rows),
+            'chapters' => $snapshotChapters,
+        ];
+        $snapshotJson = json_encode($snapshotPayload, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
+        if ($snapshotJson === false || @file_put_contents($snapshotDir . DIRECTORY_SEPARATOR . $snapshotId . '.json', $snapshotJson, LOCK_EX) === false) {
+            Http::error('Failed to persist rollback snapshot before import.', 500);
+        }
+
+        foreach ($targets as $t) {
+            $rel = $t['path'];
+            $chapterId = $t['chapterId'];
+            $chapter = $t['chapter'];
+
+            $mcqs = ($mode === 'replace') ? [] : (is_array($chapter['mcqs'] ?? null) ? $chapter['mcqs'] : []);
+            foreach ($rows as $row) {
+                if (!is_array($row)) continue;
+                $question = trim((string) ($row['question'] ?? $row['questionEn'] ?? ''));
+                if ($question === '') continue;
+                $mcqs[] = [
+                    'id' => $row['id'] ?? 'import_' . uniqid(),
+                    'questionEn' => $question,
+                    'question' => $row['questionHi'] ?? $question,
+                    'optionsEn' => $row['optionsEn'] ?? $row['options'] ?? [],
+                    'options' => $row['optionsHi'] ?? $row['optionsEn'] ?? $row['options'] ?? [],
+                    'correctIndex' => (int) ($row['correctIndex'] ?? 0),
+                    'explanation' => $row['explanationEn'] ?? $row['explanation'] ?? '',
+                    'explanationEn' => $row['explanationEn'] ?? $row['explanation'] ?? '',
+                    'topicId' => $row['topicId'] ?? '',
+                    'difficulty' => $row['difficulty'] ?? 'board',
+                    'importedAt' => gmdate('Y-m-d\TH:i:s\Z'),
+                    'importedBy' => (int) ($actor['id'] ?? 0),
+                ];
+                $importedCount++;
+            }
+            $chapter['mcqs'] = $mcqs;
+            $chapter['updatedAt'] = gmdate('Y-m-d\TH:i:s\Z');
+            $chapter['editedBy'] = (int) ($actor['id'] ?? 0);
+            if (!$this->notes->writeSafeJson($rel, $chapter)) {
+                $errors[] = "Failed to write chapter {$chapterId}. Import may be partial.";
+                break;
+            }
+        }
+
+        $provenanceRecord = [
+            'snapshotId' => $snapshotId,
+            'target' => $target,
+            'source' => strtolower(trim((string) ($body['source'] ?? 'json'))),
+            'citation' => $citation,
+            'syllabusVersion' => $syllabusVersion,
+            'lastVerified' => $lastVerified,
+            'importedAt' => gmdate('Y-m-d\TH:i:s\Z'),
+            'importedBy' => (int) ($actor['id'] ?? 0),
+            'importedByName' => (string) ($actor['name'] ?? ''),
+            'rowCount' => $importedCount,
+            'errorCount' => count($errors),
+            'mode' => $mode,
+            'class' => $class,
+            'subject' => $subject,
+        ];
+        try {
+            $pdo = Database::pdo();
+            $provKey = 'import_provenance_' . $snapshotId;
+            $provJson = json_encode($provenanceRecord, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES) ?: '{}';
+            $nowExpr = Database::driver() === 'mysql' ? 'NOW()' : "datetime('now')";
+            $uStmt = $pdo->prepare("UPDATE site_settings SET setting_value = :v, updated_at = {$nowExpr} WHERE setting_key = :k");
+            $uStmt->execute([':k' => $provKey, ':v' => $provJson]);
+            if ($uStmt->rowCount() === 0) {
+                $iSql = Database::driver() === 'mysql'
+                    ? 'INSERT INTO site_settings (setting_key, setting_value) VALUES (:k, :v)'
+                    : 'INSERT OR IGNORE INTO site_settings (setting_key, setting_value) VALUES (:k, :v)';
+                $pdo->prepare($iSql)->execute([':k' => $provKey, ':v' => $provJson]);
+            }
+        } catch (\Throwable) {
+            // Non-fatal: audit log and snapshot file still record the batch.
         }
 
         $summary = [
@@ -2278,20 +2420,25 @@ final class AdminController
             'mode' => $mode,
             'class' => $class,
             'subject' => $subject,
-            'snapshotId' => 'import_' . gmdate('Ymd_His'),
+            'snapshotId' => $snapshotId,
+            'snapshotChapters' => count($snapshotChapters),
         ];
 
-        AuditLogger::record($actor, 'content.import', 'content', 'import', [
+        AuditLogger::record($actor, 'content.import', 'content', $snapshotId, [
             'importedRows' => $importedCount,
             'totalRows' => count($rows),
             'mode' => $mode,
             'class' => $class,
             'subject' => $subject,
-            'snapshotId' => $summary['snapshotId'],
+            'snapshotId' => $snapshotId,
+            'snapshotChapters' => count($snapshotChapters),
         ]);
 
         Http::json([
             'ok' => true,
+            'snapshotId' => $snapshotId,
+            'importedCount' => $importedCount,
+            'errorCount' => count($errors),
             'summary' => $summary,
             'errors' => array_values($errors),
         ]);
@@ -2299,7 +2446,7 @@ final class AdminController
 
     /**
      * POST /api/admin/content/import-rollback
-     * Rollback the last import using its snapshot.
+     * Restores previous chapter JSON files from the stored rollback snapshot.
      */
     public function contentImportRollback(): never
     {
@@ -2307,21 +2454,54 @@ final class AdminController
         $body = Http::jsonBody();
         $snapshotId = trim((string) ($body['snapshotId'] ?? ''));
 
-        if ($snapshotId === '') Http::error('snapshotId is required.', 422);
+        if ($snapshotId === '' || preg_match('/^import_[A-Za-z0-9_\-]+$/', $snapshotId) !== 1) {
+            Http::error('A valid snapshotId is required.', 422);
+        }
 
-        // In a full implementation, we'd look up the snapshot by ID.
-        // For now, rollback is best-effort: the import snapshot metadata
-        // is recorded in the audit log, and the admin can manually revert
-        // using the recorded timestamp and actor.
-        AuditLogger::record($actor, 'content.import_rollback', 'content', 'import_rollback', [
+        $snapshotPath = $this->importSnapshotDir() . DIRECTORY_SEPARATOR . $snapshotId . '.json';
+        if (!is_file($snapshotPath) || !is_readable($snapshotPath)) {
+            Http::error('Rollback snapshot not found.', 404);
+        }
+
+        $snapshot = json_decode((string) file_get_contents($snapshotPath), true);
+        if (!is_array($snapshot) || !is_array($snapshot['chapters'] ?? null)) {
+            Http::error('Rollback snapshot is corrupt or incomplete.', 500);
+        }
+
+        $restoredCount = 0;
+        $errors = [];
+        foreach ($snapshot['chapters'] as $entry) {
+            if (!is_array($entry) || empty($entry['path']) || !is_array($entry['data'] ?? null)) {
+                $errors[] = 'Skipped malformed snapshot entry.';
+                continue;
+            }
+            $rel = (string) $entry['path'];
+            if (!$this->notes->writeSafeJson($rel, $entry['data'])) {
+                $errors[] = "Failed to restore chapter {$rel}.";
+                continue;
+            }
+            $restoredCount++;
+        }
+
+        AuditLogger::record($actor, 'content.import_rollback', 'content', $snapshotId, [
             'snapshotId' => $snapshotId,
+            'restoredChapters' => $restoredCount,
+            'errorCount' => count($errors),
         ]);
+
+        if ($errors === []) {
+            @unlink($snapshotPath);
+        }
 
         Http::json([
-            'ok' => true,
+            'ok' => $errors === [],
             'snapshotId' => $snapshotId,
-            'message' => 'Rollback recorded in audit log. Manual reversion may be required for full rollback.',
-        ]);
+            'restoredChapters' => $restoredCount,
+            'errors' => $errors,
+            'message' => $errors === []
+                ? "Rollback complete. Restored {$restoredCount} chapter file(s)."
+                : "Rollback completed with errors. Restored {$restoredCount} chapter file(s).",
+        ], $errors === [] ? 200 : 500);
     }
 
     /**
@@ -2331,19 +2511,46 @@ final class AdminController
      */
     public function contentProvenance(): never
     {
-        $actor = RoleMiddleware::requireCan('content.provenance');
+        RoleMiddleware::requireCan('content.provenance');
+        $targetFilter = strtolower(trim((string) ($_GET['target'] ?? '')));
         $pdo = Database::pdo();
-        $rows = $pdo->query('SELECT setting_key, setting_value FROM site_settings WHERE setting_key LIKE "import_provenance_%"')->fetchAll();
+        $stmt = $pdo->prepare('SELECT setting_key, setting_value FROM site_settings WHERE setting_key LIKE :prefix');
+        $stmt->execute([':prefix' => 'import_provenance_%']);
+        $rows = $stmt->fetchAll();
         $provenance = [];
         foreach ($rows as $r) {
             $decoded = json_decode((string) $r['setting_value'], true);
-            if (is_array($decoded)) $provenance[] = $decoded;
+            if (!is_array($decoded)) {
+                continue;
+            }
+            if ($targetFilter !== '' && $targetFilter !== 'all' && strtolower((string) ($decoded['target'] ?? '')) !== $targetFilter) {
+                continue;
+            }
+            $provenance[] = $decoded;
         }
         usort($provenance, static fn (array $a, array $b): int => strcmp((string) ($b['importedAt'] ?? ''), (string) ($a['importedAt'] ?? '')));
+        $list = array_values($provenance);
 
         Http::json([
             'ok' => true,
-            'provenance' => array_values($provenance),
+            'provenance' => $list,
+            'items' => $list,
         ]);
+    }
+
+    private function importSnapshotDir(): string
+    {
+        $dir = Env::resolvePath('database/import_snapshots');
+        if (!is_dir($dir)) {
+            @mkdir($dir, 0750, true);
+        }
+        if (is_dir($dir) && is_writable($dir)) {
+            return $dir;
+        }
+        $fallback = $this->notes->cacheDir() . DIRECTORY_SEPARATOR . 'import_snapshots';
+        if (!is_dir($fallback)) {
+            @mkdir($fallback, 0750, true);
+        }
+        return $fallback;
     }
 }

@@ -63,6 +63,7 @@ function initThemePreview() {
   container.appendChild(el('p', { class: 'wp-muted wp-theme-dirty-hint', id: 'wpThemePreviewDirtyHint', hidden: !themePreviewDirty }, t('theme_preview_dirty')));
 
   themePreviewShell = document.getElementById('wpThemePreviewRoot');
+  window.themePreviewShell = themePreviewShell;
   themePreviewFrame = document.getElementById('wpThemePreviewFrame');
 
   // Live edit → preview: delegate input/change events from the token table.

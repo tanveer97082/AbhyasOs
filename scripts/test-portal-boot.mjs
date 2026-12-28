@@ -388,15 +388,21 @@ console.log('[test-portal-boot] ALL PORTAL BOOT & CALLBACK SMOKE TESTS PASSED');
 // /api/v1 endpoints. Runs as a preflight before deploy.
 // ============================================================================
 
+import os from 'node:os';
 import { spawn } from 'node:child_process';
 
 const PHP_PORT = 8123;
 const PHP_BASE = `http://127.0.0.1:${PHP_PORT}`;
+// Assert exact contract on a fresh isolated DB: public endpoints return 200/ok:true,
+// feature-flagged v1 endpoints fail closed (404/ok:false) when flags default off,
+// and authenticated v1 endpoints reject anonymous requests (401/ok:false).
 const SMOKE_ENDPOINTS = [
-  { path: '/api/v1/health', expectOk: true },
-  { path: '/api/v1/jobs', expectOk: true },
-  { path: '/api/v1/backup', expectOk: true },
-  { path: '/api/v1/notes', expectOk: true },
+  { path: '/api/health', expectedStatus: 200, expectedOk: true },
+  { path: '/api/v1/deploy/version', expectedStatus: 200, expectedOk: true },
+  { path: '/api/v1/health', expectedStatus: 404, expectedOk: false },
+  { path: '/api/v1/backup', expectedStatus: 404, expectedOk: false },
+  { path: '/api/v1/jobs', expectedStatus: 401, expectedOk: false },
+  { path: '/api/v1/notes', expectedStatus: 401, expectedOk: false },
 ];
 
 async function httpGet(url) {
@@ -406,16 +412,25 @@ async function httpGet(url) {
 }
 
 async function runPhpSmokeChecks() {
-  // Boot the PHP front controller via the built-in CLI web server.
+  // Boot the PHP front controller against an isolated temp SQLite DB so defaults
+  // are deterministic and the repository DB is not dirtied.
   const publicDir = path.join(ROOT, 'apps', 'php', 'public');
+  const tmpDb = path.join(os.tmpdir(), `abhyasos-smoke-${process.pid}.sqlite`);
   const phpServer = spawn('php', ['-S', `127.0.0.1:${PHP_PORT}`, '-t', publicDir, 'index.php'], {
     cwd: publicDir,
     stdio: ['ignore', 'pipe', 'pipe'],
-    env: { ...process.env, APP_ENV: 'testing', DB_DRIVER: 'sqlite' },
+    env: { ...process.env, APP_ENV: 'testing', DB_DRIVER: 'sqlite', DB_SQLITE_PATH: tmpDb },
   });
 
   let phpStderr = '';
   phpServer.stderr.on('data', (d) => { phpStderr += d.toString(); });
+
+  const cleanup = () => {
+    try { phpServer.kill(); } catch { /* ignore */ }
+    for (const suffix of ['', '-wal', '-shm']) {
+      try { fs.rmSync(tmpDb + suffix, { force: true }); } catch { /* ignore */ }
+    }
+  };
 
   // Wait for the server to accept connections.
   let serverReady = false;
@@ -433,34 +448,42 @@ async function runPhpSmokeChecks() {
   }
 
   if (!serverReady) {
-    phpServer.kill();
+    cleanup();
     fail(`PHP CLI server did not become ready on port ${PHP_PORT}: ${phpStderr.slice(-500)}`);
   }
 
   let allPassed = true;
-  for (const ep of SMOKE_ENDPOINTS) {
-    try {
-      const res = await httpGet(`${PHP_BASE}${ep.path}`);
-      let parsed;
+  try {
+    for (const ep of SMOKE_ENDPOINTS) {
       try {
-        parsed = JSON.parse(res.body);
-      } catch {
-        parsed = null;
-      }
+        const res = await httpGet(`${PHP_BASE}${ep.path}`);
+        let parsed;
+        try {
+          parsed = JSON.parse(res.body);
+        } catch {
+          parsed = null;
+        }
 
-      const ok = res.status === 200 && parsed !== null && parsed.ok !== false;
-      console.log(`[test-portal-boot] PHP smoke ${ep.path} -> ${res.status} ${ok ? 'PASS' : 'FAIL'}`);
-      if (!ok) {
+        const ok =
+          res.status === ep.expectedStatus
+          && parsed !== null
+          && (ep.expectedOk ? parsed.ok === true : parsed.ok === false);
+        console.log(
+          `[test-portal-boot] PHP smoke ${ep.path} -> ${res.status} (expected ${ep.expectedStatus}) ${ok ? 'PASS' : 'FAIL'}`,
+        );
+        if (!ok) {
+          allPassed = false;
+          console.error(`  body: ${res.body.slice(0, 300)}`);
+        }
+      } catch (err) {
         allPassed = false;
-        console.error(`  body: ${res.body.slice(0, 300)}`);
+        console.error(`[test-portal-boot] PHP smoke ${ep.path} -> ERROR: ${err.message}`);
       }
-    } catch (err) {
-      allPassed = false;
-      console.error(`[test-portal-boot] PHP smoke ${ep.path} -> ERROR: ${err.message}`);
     }
+  } finally {
+    cleanup();
   }
 
-  phpServer.kill();
   if (!allPassed) {
     fail('PHP staging smoke checks failed — see failures above.');
   }

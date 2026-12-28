@@ -68,6 +68,7 @@ function portalSvg(string $name, string $class = 'ui-svg'): string
         'flashcards' => '<rect x="2" y="6" width="16" height="12" rx="2"/><path d="M6 2h14a2 2 0 0 1 2 2v12"/>',
         'revision' => '<polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/>',
         'cbt' => '<path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/>',
+        'community' => '<path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>',
         'analytics' => '<line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/>',
         'feeds' => '<path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/>',
         'team' => '<path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>',
@@ -98,6 +99,7 @@ $navItems = [
     ['id' => 'flashcards', 'href' => '/flashcards', 'label' => 'Flashcards'],
     ['id' => 'revision', 'href' => '/revision', 'label' => 'Revision'],
     ['id' => 'cbt', 'href' => '/cbt', 'label' => 'CBT'],
+    ['id' => 'community', 'href' => '/community', 'label' => 'Community'],
     ['id' => 'analytics', 'href' => '/analytics', 'label' => 'Analytics'],
     ['id' => 'feeds', 'href' => '/feeds', 'label' => 'Feeds'],
     ['id' => 'team', 'href' => '/team', 'label' => 'Team'],
@@ -117,6 +119,7 @@ $drawerPortalItems = [
     ['id' => 'syllabus', 'href' => '/syllabus', 'label' => 'Syllabus & Calendar'],
     ['id' => 'leaderboard', 'href' => '/leaderboard', 'label' => 'Leaderboard'],
     ['id' => 'feeds', 'href' => '/feeds', 'label' => 'Official Feeds'],
+    ['id' => 'community', 'href' => '/community', 'label' => 'Community Chat'],
     ['id' => 'team', 'href' => '/team', 'label' => 'Team Hub'],
     ['id' => 'print', 'href' => '/print', 'label' => 'Print Studio'],
     ['id' => 'settings', 'href' => '/settings', 'label' => 'Settings & Profile'],
@@ -185,6 +188,43 @@ $siteLogoUrl = trim((string) ($siteSettings['site_logo'] ?? ''));
       ? ThemeTokens::sanitize($themeTokensDecoded)
       : ThemeTokens::defaults($defaultTheme === 'dark' ? 'dark' : 'light');
   echo ThemeTokens::emitCssVars($themeTokensOut);
+  if (is_array($themeTokensDecoded)) {
+      $escapedDefaultTheme = Http::esc($defaultTheme);
+      echo '<style id="abhyasos-theme-token-map">'
+          . 'html[data-theme="' . $escapedDefaultTheme . '"] {'
+          . ' --bg: var(--tt-color-bg, #f8fafc);'
+          . ' --bg-app: var(--tt-color-bg, #f8fafc);'
+          . ' --surface: var(--tt-color-surface, #ffffff);'
+          . ' --card: var(--tt-color-surface, #ffffff);'
+          . ' --bg-card: var(--tt-color-surface, #ffffff);'
+          . ' --elev: var(--tt-color-surface-subtle, #f1f5f9);'
+          . ' --surface-subtle: var(--tt-color-surface-subtle, #f1f5f9);'
+          . ' --bg-elevated: var(--tt-color-surface-subtle, #f1f5f9);'
+          . ' --ink: var(--tt-color-ink, #0f172a);'
+          . ' --text-primary: var(--tt-color-ink, #0f172a);'
+          . ' --ink-2: var(--tt-color-ink-2, #334155);'
+          . ' --muted: var(--tt-color-muted, #475569);'
+          . ' --text-secondary: var(--tt-color-muted, #475569);'
+          . ' --border: var(--tt-color-border, #e2e8f0);'
+          . ' --border-subtle: var(--tt-color-border, #e2e8f0);'
+          . ' --border-strong: var(--tt-color-border-strong, #cbd5e1);'
+          . ' --brand: var(--tt-color-brand, #059669);'
+          . ' --accent-primary: var(--tt-color-brand, #059669);'
+          . ' --brand-hover: var(--tt-color-brand-hover, #047857);'
+          . ' --brand-dark: var(--tt-color-brand-hover, #047857);'
+          . ' --ok: var(--tt-color-ok, #059669);'
+          . ' --ok-soft: var(--tt-color-ok-soft, #ecfdf5);'
+          . ' --ok-ink: var(--tt-color-ok-ink, #047857);'
+          . ' --warn: var(--tt-color-warn, #b45309);'
+          . ' --warn-soft: var(--tt-color-warn-soft, #fef3c7);'
+          . ' --warn-ink: var(--tt-color-warn-ink, #b45309);'
+          . ' --danger: var(--tt-color-danger, #b91c1c);'
+          . ' --danger-soft: var(--tt-color-danger-soft, #fee2e2);'
+          . ' --danger-ink: var(--tt-color-danger-ink, #be123c);'
+          . ' --ring: var(--tt-color-ring, rgba(5, 150, 105, 0.24));'
+          . ' }'
+          . '</style>' . "\n";
+  }
   $publishedCustomCss = ThemeCss::getPublishedCss();
   if ($publishedCustomCss !== '') {
       echo '<style id="abhyasos-theme-custom-css">' . $publishedCustomCss . '</style>' . "\n";

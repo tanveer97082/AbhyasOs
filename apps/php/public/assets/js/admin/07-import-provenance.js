@@ -12,7 +12,7 @@ async function loadImportProvenance() {
     if (target !== '') params.set('target', target);
     const data = await api(`/api/admin/content/provenance?${params.toString()}`);
     clear(box);
-    const items = data.items || [];
+    const items = data.provenance || data.items || [];
     if (items.length === 0) {
       box.appendChild(renderEmpty(t('import_provenance_empty') || 'No import batches yet', 'Imported batches will appear here with source, citation, and provenance details.'));
       return;
@@ -227,11 +227,63 @@ async function doImportRollback() {
   }
 }
 
+async function runImportPanelContentChecks() {
+  const box = document.getElementById('wpProvChecksBox');
+  const btn = document.getElementById('wpProvChecksBtn');
+  if (!box) return;
+  box.hidden = false;
+  clear(box);
+  renderSkeletonCards(box, 2);
+  setBtnBusy(btn, true);
+  try {
+    const classId = document.getElementById('wpImportClass')?.value || '';
+    const subject = document.getElementById('wpImportSubject')?.value || '';
+    const params = new URLSearchParams();
+    if (classId.trim()) params.set('class', classId.trim());
+    if (subject.trim()) params.set('subject', subject.trim());
+    params.set('limit', '50');
+    const data = await api(`/api/admin/content/checks?${params.toString()}`);
+    clear(box);
+    const s = data.summary || {};
+    box.appendChild(el('div', { class: 'wp-grid-4 wp-stack' },
+      statCard('Total', s.totalChapters ?? 0, 'neutral'),
+      statCard('Passed', s.passed ?? 0, 'ok'),
+      statCard('Failed', s.failed ?? 0, (s.failed || 0) > 0 ? 'danger' : 'ok'),
+      statCard('Errors', s.errors ?? 0, (s.errors || 0) > 0 ? 'danger' : 'ok')
+    ));
+    const items = Array.isArray(data.items) ? data.items : [];
+    const flagged = items.filter((it) => Array.isArray(it.issues) && it.issues.length > 0);
+    if (!flagged.length) {
+      box.appendChild(el('p', { class: 'wp-muted', text: 'All checked chapters passed with no issues.' }));
+    } else {
+      const list = el('div', { class: 'wp-feed-list' });
+      for (const it of flagged.slice(0, 20)) {
+        const msg = (it.issues || []).map((iss) => `[${iss.severity}] ${iss.message || iss.code}`).join(' · ');
+        list.appendChild(el('div', { class: 'wp-item' },
+          el('div', { class: 'wp-item-main' },
+            el('span', { class: 'wp-item-title', text: `${it.class || ''} / ${it.subject || ''} · Ch ${it.chapterId ?? ''}` }),
+            el('span', { class: 'wp-muted', text: msg })
+          )
+        ));
+      }
+      box.appendChild(list);
+    }
+    toast('Content checks completed.', 'ok');
+  } catch (err) {
+    clear(box);
+    box.appendChild(renderErrorEmpty('Content Checks', err.message, runImportPanelContentChecks));
+    toast(err.message || 'Content checks failed.', 'error');
+  } finally {
+    setBtnBusy(btn, false);
+  }
+}
+
 function bindImportProvenanceEvents() {
   document.getElementById('wpImportDryRunBtn')?.addEventListener('click', doImportDryRun);
   document.getElementById('wpImportBtn')?.addEventListener('click', doImport);
   document.getElementById('wpImportRollbackBtn')?.addEventListener('click', doImportRollback);
   document.getElementById('wpProvLoadBtn')?.addEventListener('click', () => loadImportProvenance());
+  document.getElementById('wpProvChecksBtn')?.addEventListener('click', runImportPanelContentChecks);
   document.getElementById('wpProvTargetFilter')?.addEventListener('change', () => loadImportProvenance());
   document.getElementById('wpImportFile')?.addEventListener('change', async (e) => {
     const file = e.target.files?.[0];

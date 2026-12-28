@@ -303,6 +303,17 @@ internal fun MainActivity.handleMainOnResume() {
                         dashboardWebView?.evaluateJavascript("if (window.refreshDashboard) window.refreshDashboard();", null)
                     }
                 }
+                R.id.nav_community -> {
+                    if (dashboardWebView == null) {
+                        ensureDashboardWebView()?.let { wv ->
+                            val communityUrl = "${AdminPanelManager.PHP_BASE_URL}/community"
+                            dashboardPortalLoaded = false
+                            dashboardWebViewReady = false
+                            recordTrustedWebViewUrl(wv, communityUrl)
+                            wv.loadUrl(communityUrl)
+                        }
+                    }
+                }
                 R.id.nav_revision -> if (revisionWebView == null) loadRevisionPortal()
                 R.id.nav_tests -> if (testsWebView == null) loadTestsPortal()
                 R.id.nav_notes -> {

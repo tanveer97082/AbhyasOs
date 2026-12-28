@@ -2,12 +2,17 @@ package com.abhyasos.prep
 
 import android.appwidget.AppWidgetManager
 import android.content.ComponentName
+import android.content.Context
 import android.content.Intent
 import android.graphics.Color
 import androidx.lifecycle.lifecycleScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
 import org.json.JSONObject
+import java.net.HttpURLConnection
+import java.net.URL
+import java.net.URLEncoder
 import java.util.Locale
 
 internal fun MainActivity.bridgeSyncAppTheme(themeId: String?, statusBarHex: String?, isLightTheme: Boolean): String {
@@ -682,6 +687,119 @@ internal fun MainActivity.bridgeSyncCloudVault(localPayloadJson: String?) {
                     "if (window.onNativeCloudVaultSynced) window.onNativeCloudVaultSynced(${JSONObject.quote(mergedJson)});"
                 )
             }
+        }
+    }
+}
+
+internal fun MainActivity.bridgeFetchCommunityGroups(callbackId: String?) {
+    val safeCb = callbackId.orEmpty().trim().take(64).ifBlank { "groups_main" }
+    lifecycleScope.launch(Dispatchers.IO) {
+        val res = fetchPhpJson("/api/v1/community/groups").toString()
+        broadcastJsEvent(
+            "if (window.onNativeCommunityGroupsResult) window.onNativeCommunityGroupsResult(${JSONObject.quote(safeCb)}, ${JSONObject.quote(res)});"
+        )
+    }
+}
+
+internal fun MainActivity.bridgeFetchCommunityMessages(
+    callbackId: String?,
+    groupId: Int?,
+    parentId: Int?,
+    scope: String?,
+    district: String?
+) {
+    val safeCb = callbackId.orEmpty().trim().take(64).ifBlank { "community_msgs" }
+    val safeGroup = (groupId ?: 0).takeIf { it > 0 }?.toString() ?: "0"
+    val safeParent = (parentId ?: 0).takeIf { it > 0 }?.toString()
+    val safeScope = scope.orEmpty().trim().lowercase(Locale.US).ifBlank { "all" }
+    val safeDist = district.orEmpty().trim().take(48)
+    lifecycleScope.launch(Dispatchers.IO) {
+        val parentQuery = if (safeParent != null) "&parent=$safeParent" else ""
+        val scopeQuery = URLEncoder.encode(safeScope, "UTF-8")
+        val distQuery = if (safeDist.isNotBlank()) "&district=${URLEncoder.encode(safeDist, "UTF-8")}" else ""
+        val url = "/api/v1/community/messages?group=$safeGroup$parentQuery&scope=$scopeQuery$distQuery&limit=50"
+        val res = fetchPhpJson(url).toString()
+        broadcastJsEvent(
+            "if (window.onNativeCommunityMessagesResult) window.onNativeCommunityMessagesResult(${JSONObject.quote(safeCb)}, ${JSONObject.quote(res)});"
+        )
+    }
+}
+
+internal fun MainActivity.bridgeSendCommunityMessage(
+    callbackId: String?,
+    groupId: Int?,
+    content: String?,
+    parentMessageId: Int?,
+    imagePath: String?
+) {
+    val host = this
+    val safeCb = callbackId.orEmpty().trim().take(64).ifBlank { "msg_sent" }
+    val gid = (groupId ?: 0).coerceAtLeast(0)
+    val contentTrim = content.orEmpty().trim().take(2000)
+    val pId = (parentMessageId ?: 0).takeIf { it > 0 }
+    val img = imagePath.orEmpty().trim().takeIf { it.isNotEmpty() }
+    lifecycleScope.launch(Dispatchers.IO) {
+        val body = JSONObject().apply {
+            put("groupId", gid)
+            put("content", contentTrim)
+            if (pId != null) put("parentMessageId", pId)
+            if (img != null) put("imageUrl", img)
+        }
+        val url = if (pId != null) "/api/v1/community/messages/$pId/reply" else "/api/v1/community/messages"
+        val res = fetchPhpJsonPost(url, body, host).toString()
+        broadcastJsEvent(
+            "if (window.onNativeCommunityMessageSent) window.onNativeCommunityMessageSent(${JSONObject.quote(safeCb)}, ${JSONObject.quote(res)});"
+        )
+    }
+}
+
+/** Helper: GET a PHP JSON endpoint and return the parsed JSONObject. */
+private suspend fun fetchPhpJson(url: String): JSONObject {
+    return withContext(Dispatchers.IO) {
+        var conn: HttpURLConnection? = null
+        try {
+            conn = (URL(AdminPanelManager.PHP_BASE_URL + url).openConnection() as HttpURLConnection).apply {
+                requestMethod = "GET"
+                connectTimeout = 8_000
+                readTimeout = 8_000
+            }
+            if (conn.responseCode !in 200..299) throw RuntimeException("HTTP ${conn.responseCode}")
+            conn.inputStream.bufferedReader(Charsets.UTF_8).use { it.readText() }.let { JSONObject(it) }
+        } catch (e: Exception) {
+            JSONObject().put("ok", false).put("error", (e.message ?: "unknown error").take(200))
+        } finally {
+            conn?.disconnect()
+        }
+    }
+}
+
+/** Helper: POST a JSON body to a PHP endpoint and return the parsed JSONObject. */
+private suspend fun fetchPhpJsonPost(
+    url: String,
+    body: JSONObject,
+    context: Context
+): JSONObject {
+    return withContext(Dispatchers.IO) {
+        var conn: HttpURLConnection? = null
+        try {
+            conn = (URL(AdminPanelManager.PHP_BASE_URL + url).openConnection() as HttpURLConnection).apply {
+                requestMethod = "POST"
+                connectTimeout = 8_000
+                readTimeout = 8_000
+                doOutput = true
+                setRequestProperty("Content-Type", "application/json; charset=utf-8")
+            }
+            // Attach auth token if user is signed in
+            GoogleSignInManager.ensureFreshIdToken(context)?.let { token ->
+                if (token.isNotBlank()) conn.setRequestProperty("Authorization", "Bearer $token")
+            }
+            conn.outputStream.bufferedWriter(Charsets.UTF_8).use { it.write(body.toString()) }
+            if (conn.responseCode !in 200..299) throw RuntimeException("HTTP ${conn.responseCode}")
+            conn.inputStream.bufferedReader(Charsets.UTF_8).use { it.readText() }.let { JSONObject(it) }
+        } catch (e: Exception) {
+            JSONObject().put("ok", false).put("error", (e.message ?: "unknown error").take(200))
+        } finally {
+            conn?.disconnect()
         }
     }
 }

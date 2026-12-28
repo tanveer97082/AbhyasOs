@@ -678,47 +678,119 @@ async function chapterReview(action, payload = {}) {
   return data;
 }
 
-function bindReviewWorkflowEvents() {
-  const statusSel = document.getElementById('cmsStatus');
-  if (statusSel) {
-    statusSel.addEventListener('change', () => {
-      const val = statusSel.value;
-      toggleReviewSection(val === 'in-review' || val === 'approved' || val === 'scheduled');
-    });
+function openUnpublishModal(onSelect) {
+  const sel = el('select', { class: 'wp-select', 'aria-label': 'Target status' },
+    el('option', { value: 'draft', text: t('cms_status_draft') || 'Draft' }),
+    el('option', { value: 'archived', text: t('cms_status_archived') || 'Archived' })
+  );
+  const bodyWrap = el('div', { class: 'wp-stack' },
+    el('p', { class: 'wp-muted', text: 'Choose the status to move this chapter to:' }),
+    sel
+  );
+  askConfirm(t('cms_action_unpublish') || 'Unpublish', '', t('cms_action_unpublish') || 'Unpublish', () => {
+    const target = sel.value;
+    if (target === 'draft' || target === 'archived') onSelect(target);
+  });
+  const confirmBody = document.getElementById('wpConfirmBody');
+  if (confirmBody) {
+    clear(confirmBody);
+    confirmBody.appendChild(bodyWrap);
+    sel.focus();
   }
+}
 
-  document.getElementById('cmsBtnAssignReviewer')?.addEventListener('click', async () => {
-    try {
-      await chapterReview('assign_reviewer', {
-        reviewerId: document.getElementById('cmsReviewerId').value.trim(),
-        reviewerName: document.getElementById('cmsReviewerName').value.trim(),
-      });
-    } catch (err) { toast(err.message || t('cms_review_error'), 'error'); }
-  });
+async function autosaveChapterDraft() {
+  const cls = document.getElementById('cmsClass').value;
+  const subj = document.getElementById('cmsSubject').value;
+  const chId = Number(document.getElementById('cmsChapterSelect').value || document.getElementById('cmsChapterId').value || 1);
+  const btn = document.getElementById('cmsAutosaveBtn');
+  setBtnBusy(btn, true);
+  try {
+    const data = await api('/api/admin/content/chapter-autosave', {
+      method: 'POST',
+      body: {
+        class: cls,
+        subject: subj,
+        chapterId: chId,
+        titleEnglish: document.getElementById('cmsTitleEn').value,
+        titleHindi: document.getElementById('cmsTitleHi').value,
+        overview: document.getElementById('cmsOverview').value,
+        fullNotesHtml: document.getElementById('cmsHtml').value,
+        fullNotesHtmlEn: document.getElementById('cmsHtmlEn').value,
+      },
+    });
+    toast(`Autosaved draft (v${data.version || '?'}).`, 'ok');
+  } catch (err) {
+    toast(err.message || 'Autosave failed.', 'error');
+  } finally {
+    setBtnBusy(btn, false);
+  }
+}
 
-  document.getElementById('cmsBtnAddComment')?.addEventListener('click', async () => {
-    try {
-      await chapterReview('add_comment', {
-        comment: document.getElementById('cmsReviewComment').value.trim(),
-        reviewerId: document.getElementById('cmsReviewerId').value.trim(),
-      });
-    } catch (err) { toast(err.message || t('cms_review_error'), 'error'); }
-  });
+async function loadChapterRevisions() {
+  const panel = document.getElementById('cmsRevisionsPanel');
+  const list = document.getElementById('cmsRevisionsList');
+  if (!panel || !list) return;
+  panel.hidden = false;
+  clear(list);
+  list.appendChild(el('p', { class: 'wp-muted', text: 'Loading revisions...' }));
+  const cls = document.getElementById('cmsClass').value;
+  const subj = document.getElementById('cmsSubject').value;
+  const chId = Number(document.getElementById('cmsChapterSelect').value || document.getElementById('cmsChapterId').value || 1);
+  try {
+    const data = await api(`/api/admin/content/chapter-revisions?class=${encodeURIComponent(cls)}&subject=${encodeURIComponent(subj)}&chapterId=${chId}`);
+    const revs = Array.isArray(data.revisions) ? data.revisions : [];
+    clear(list);
+    if (!revs.length) {
+      list.appendChild(el('p', { class: 'wp-muted', text: 'No revisions recorded for this chapter yet.' }));
+      return;
+    }
+    for (const r of revs) {
+      const revId = String(r.revisionId || r.id || '');
+      const label = `${r.changeSummary || r.status || 'revision'} · v${r.version ?? '?'}`;
+      const meta = [r.savedAt || r.createdAt || r.timestamp || '', r.editedBy ? `by ${r.editedBy}` : ''].filter(Boolean).join(' · ');
+      list.appendChild(el('div', { class: 'wp-item' },
+        el('div', { class: 'wp-item-main' },
+          el('span', { class: 'wp-item-title', text: label }),
+          el('span', { class: 'wp-muted wp-tabular', text: `${meta}${revId ? ` · ${revId.slice(0, 8)}` : ''}` })
+        ),
+        revId ? el('button', {
+          type: 'button',
+          class: 'wp-btn wp-btn-sm wp-btn-outline',
+          text: 'Restore',
+          onclick: () => askConfirm(
+            'Restore revision?',
+            `Restore this chapter to revision ${revId.slice(0, 8)}?`,
+            'Restore',
+            async () => {
+              try {
+                await api('/api/admin/content/chapter-restore', {
+                  method: 'POST',
+                  body: { class: cls, subject: subj, chapterId: chId, revisionId: revId },
+                });
+                toast('Chapter restored from revision.', 'ok');
+                panel.hidden = true;
+                loadChapterCms();
+              } catch (err) { toast(err.message || 'Restore failed.', 'error'); }
+            }
+          ),
+        }) : null
+      ));
+    }
+  } catch (err) {
+    clear(list);
+    list.appendChild(el('p', { class: 'wp-muted', text: err.message || 'Could not load revisions.' }));
+    toast(err.message || 'Could not load revisions.', 'error');
+  }
+}
 
-  document.getElementById('cmsBtnSchedulePublish')?.addEventListener('click', async () => {
-    try {
-      await chapterReview('schedule_publish', {
-        publishAt: document.getElementById('cmsPublishAt').value,
-      });
-    } catch (err) { toast(err.message || t('cms_review_error'), 'error'); }
-  });
-
-  document.getElementById('cmsBtnUnpublish')?.addEventListener('click', async () => {
-    const target = prompt(t('cms_action_unpublish') + ' (draft / archived)');
-    if (!target || !['draft', 'archived'].includes(target)) return;
-    try {
-      await chapterReview('unpublish', { status: target });
-    } catch (err) { toast(err.message || t('cms_review_error'), 'error'); }
+function bindReviewWorkflowEvents() {
+  document.getElementById('cmsBtnUnpublish')?.addEventListener('click', () => {
+    openUnpublishModal(async (target) => {
+      try {
+        await chapterReview('unpublish', { status: target });
+      } catch (err) { toast(err.message || t('cms_review_error'), 'error'); }
+    });
   });
 }
 
@@ -950,12 +1022,16 @@ function bindCmsEvents() {
   });
 
   document.getElementById('cmsBtnUnpublish')?.addEventListener('click', () => {
-    const target = prompt(t('cms_review_confirm_unpublish') + '\n\nEnter "draft" or "archived" to confirm:', 'draft');
-    if (target === 'draft' || target === 'archived') {
+    openUnpublishModal((target) => {
       reviewAction('unpublish', { status: target });
-    } else if (target !== null) {
-      toast('Invalid target. Use "draft" or "archived".', 'error');
-    }
+    });
+  });
+
+  document.getElementById('cmsAutosaveBtn')?.addEventListener('click', autosaveChapterDraft);
+  document.getElementById('cmsRevisionsBtn')?.addEventListener('click', loadChapterRevisions);
+  document.getElementById('cmsRevisionsCloseBtn')?.addEventListener('click', () => {
+    const p = document.getElementById('cmsRevisionsPanel');
+    if (p) p.hidden = true;
   });
 
   // Re-evaluate review UI when the status dropdown changes
@@ -999,269 +1075,68 @@ function bindCmsEvents() {
     } catch (err) { toast(err.message, 'error'); }
   });
 
-  // ---- Bulk chapter action UI ----
-  function $(sel, parent = document) { return parent.querySelector(sel); }
+  // ---- Bulk chapter action UI (all 7 canonical statuses) ----
+  const CANONICAL_CHAPTER_STATUSES = ['draft', 'in-review', 'approved', 'published', 'scheduled', 'archived', 'trash'];
 
-  function el(tag, attrs = {}, ...children) {
-    const e = document.createElement(tag);
-    if (attrs.class) e.className = attrs.class;
-    if (attrs.type) e.type = attrs.type;
-    if (attrs.id) e.id = attrs.id;
-    if (attrs.dataset) {
-      Object.keys(attrs.dataset).forEach((k) => { e.dataset[k] = attrs.dataset[k]; });
-    }
-    for (const child of children) {
-      const node = typeof child === 'string' ? document.createTextNode(child) : child;
-      e.appendChild(node);
-    }
-    return e;
-  }
-
-  function t(key) {
-    const dict = ADMIN_I18N[uiLang] || ADMIN_I18N.en;
-    return dict[key] ?? dict.en[key] ?? key;
-  }
-
-  function showToast(message, type = 'ok') {
-    const region = document.getElementById('wpToastRegion');
-    if (!region) return;
-    const typeClass = type === 'error' ? 'wp-btn-danger' : 'wp-btn-primary';
-    const icon = type === 'error' ? 'svgIcon("x")' : 'svgIcon("check-circle")';
-    const toast = el('div', { class: 'wp-toast', 'role': 'alert', 'aria-live': 'polite' },
-      el('span', { class: 'wp-toast-icon' }, icon),
-      el('span', { class: 'wp-toast-message' }, message)
-    );
-    region.appendChild(toast);
-    setTimeout(() => toast.remove(), 5000);
-  }
-
-  function svgIcon(name) {
-    const paths = {
-      'check-circle': '<path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/>',
-      x: '<line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>',
-    };
-    return (paths[name] || name);
-  }
-
-  async function bulkToggleChaptersStatus(e) {
-    e.preventDefault();
-    const btn = e.currentTarget;
-    const newStatus = btn.dataset.status; // draft|published|archived
-    const chapterSelect = $('#cmsChapterSelect');
-    const chapterIdInput = $('#cmsChapterId');
-    const selectedIds = [];
-
-    document.querySelectorAll('.chapter-bulk-check:checked').forEach((cb) => {
-      selectedIds.push(Number(cb.dataset.chapterId));
-    });
-
-    if (selectedIds.length === 0) {
-      showToast('Select at least one chapter.', 'error');
-      return;
-    }
-
-    try {
-      const data = await api('/api/admin/content/bulk-update-chapters', {
-        method: 'POST',
-        body: {
-          class: $('#cmsClass').value,
-          subject: $('#cmsSubject').value,
-          chapterIds: selectedIds,
-          updates: { status: newStatus },
-        },
-      });
-      const okCount = data.results.filter(r => r.ok).length;
-      const failCount = data.results.filter(r => !r.ok).length;
-      const msg = okCount > 0 ? `Updated ${okCount} chapter${okCount !== 1 ? 's' : ''}` : '';
-      if (failCount > 0) {
-        showToast(`${failCount} chapter${failCount !== 1 ? 's' : ''} failed.`, 'error');
-      }
-      if (msg) showToast(msg, 'ok');
-      loadChapterCms();
-    } catch (err) {
-      showToast(err.message, 'error');
-    }
-  }
-
-  async function bulkTagMCQsChapter() {
-    const chapterId = Number($('#cmsChapterId').value || $('#cmsChapterSelect').value || 1);
-    const topicId = $('#mcqBulkTopicSel')?.value || '';
-    const tier = $('#mcqBulkTierSel')?.value || '';
-
-    if (!topicId && !tier) {
-      showToast('Select a topicId or tier to apply.', 'error');
-      return;
-    }
-
-    const selectedIds = [];
-    document.querySelectorAll('.chapter-bulk-check:checked').forEach((cb) => {
-      selectedIds.push(Number(cb.dataset.chapterId));
-    });
-
-    if (selectedIds.length === 0) {
-      showToast('Select at least one chapter.', 'error');
-      return;
-    }
-
-    if (selectedIds.length > 1) {
-      showToast('MCQ bulk tagging supports one chapter at a time.', 'error');
-      return;
-    }
-
-    try {
-      const data = await api('/api/admin/content/bulk-tag-mcqs', {
-        method: 'POST',
-        body: {
-          class: $('#cmsClass').value,
-          subject: $('#cmsSubject').value,
-          chapterId: chapterId,
-          tags: [{ topicId, tier }],
-        },
-      });
-      showToast(` tagged ${data.updatedCount} MCQs.`, 'ok');
-      loadChapterCms();
-    } catch (err) {
-      showToast(err.message, 'error');
-    }
-  }
-
-  function bindBulkChapterEvents() {
-    // Bulk status toggle button
-    const bulkStatusBtn = $('#bulkStatusToggle');
-    if (bulkStatusBtn) {
-      bulkStatusBtn.addEventListener('click', bulkToggleChaptersStatus);
-    }
-
-    // Bulk MCQ tagger button
-    const bulkMCQBtn = $('#bulkTagMCQs');
-    if (bulkMCQBtn) {
-      bulkMCQBtn.addEventListener('click', bulkTagMCQsChapter);
-    }
-
-    // Select all checkbox
-    const selectAll = $('#mcqSelectPage');
-    if (selectAll) {
-      selectAll.addEventListener('change', (e) => {
-        document.querySelectorAll('.chapter-bulk-check').forEach((cb) => {
-          cb.checked = e.target.checked;
-        });
-        const count = document.querySelectorAll('.chapter-bulk-check:checked').length;
-        $('#mqSelectedCount').textContent = `${count} selected`;
-        $('#mcqBulkBar').hidden = count === 0;
-      });
-    }
-  }
-
-  // Add bulk action UI to the chapter editor panel
   function addBulkChapterUI() {
-    const selectorBar = $('#cmsSelectorBar');
-    if (!selectorBar) return;
+    const selectorBar = document.querySelector('[data-wp-panel="chapters"] .wp-selector-bar');
+    if (!selectorBar || document.getElementById('cmsBulkChapterBar')) return;
 
-    // Checkbox container
-    const checkboxWrap = el('div', { class: 'wp-checkbox-wrap' });
-    const selectAllInput = el('input', { type: 'checkbox', id: 'mcqSelectPage' });
-    const selectAllSpan = el('span', { class: 'wp-tabular', id: 'mqSelectedCount' }, '0 selected');
-    checkboxWrap.appendChild(selectAllInput);
-    checkboxWrap.appendChild(selectAllSpan);
-    selectorBar.appendChild(checkboxWrap);
-
-    // Bulk action bar
-    const bulkBar = el('div', { id: 'mcqBulkBar', class: 'wp-card wp-bulk-bar' });
-    bulkBar.hidden = true;
-
-    const bulkLabel = el('label', { class: 'wp-check' });
-    const bulkInput = el('input', { type: 'checkbox' });
-    const bulkSpan = el('span', { class: 'wp-tabular' }, '0 selected');
-    bulkLabel.appendChild(bulkInput);
-    bulkLabel.appendChild(bulkSpan);
-    bulkBar.appendChild(bulkLabel);
-
-    const topicSel = el('select', { id: 'mcqBulkTopicSel' });
-    const tierSel = el('select', { id: 'mcqBulkTierSel' });
-    ['foundation', 'board', 'neet', 'jee'].forEach(tierVal => {
-      const opt = el('option', { value: tierVal }, t(`mcq_tier_${tierVal}`));
-      tierSel.appendChild(opt);
+    const idsInput = el('input', {
+      type: 'text',
+      id: 'cmsBulkChapterIds',
+      placeholder: 'Chapter #s (e.g. 1,2,3) or blank for current',
+      style: 'max-width:240px;',
     });
-
+    const statusSel = el('select', { id: 'cmsBulkStatusSel', 'aria-label': 'Bulk chapter status' });
+    for (const st of CANONICAL_CHAPTER_STATUSES) {
+      statusSel.appendChild(el('option', { value: st, text: t(`cms_status_${st}`) || st }));
+    }
     const applyBtn = el('button', {
       type: 'button',
       class: 'wp-btn wp-btn-sm',
-      'data-i18n': 'mcq_bulk_apply',
-    }, t('mcq_bulk_apply'));
-    applyBtn.addEventListener('click', bulkTagMCQsChapter);
-
-    const clearBtn = el('button', {
-      type: 'button',
-      class: 'wp-btn wp-btn-ghost wp-btn-sm',
-      'data-i18n': 'mcq_bulk_clear',
-    }, t('mcq_bulk_clear'));
-    clearBtn.addEventListener('click', () => {
-      document.querySelectorAll('.chapter-bulk-check').forEach((cb) => { cb.checked = false; });
-      $('#mqSelectedCount').textContent = '0 selected';
-      $('#mcqBulkBar').hidden = true;
+      text: 'Bulk Set Status',
+      onclick: async () => {
+        const raw = idsInput.value.trim();
+        const fallbackId = Number(document.getElementById('cmsChapterSelect')?.value || document.getElementById('cmsChapterId')?.value || 1);
+        const chapterIds = raw
+          ? raw.split(',').map((s) => Number(s.trim())).filter((n) => Number.isInteger(n) && n > 0)
+          : [fallbackId];
+        if (!chapterIds.length) {
+          toast('Enter at least one valid chapter number.', 'error');
+          return;
+        }
+        const status = statusSel.value;
+        try {
+          const data = await api('/api/admin/content/bulk-update-chapters', {
+            method: 'POST',
+            body: {
+              class: document.getElementById('cmsClass').value,
+              subject: document.getElementById('cmsSubject').value,
+              chapterIds,
+              updates: { status },
+            },
+          });
+          const results = Array.isArray(data.results) ? data.results : [];
+          const okCount = results.filter((r) => r.ok).length;
+          const failCount = results.length - okCount;
+          if (okCount > 0) toast(`Updated ${okCount} chapter${okCount === 1 ? '' : 's'} to ${status}.`, 'ok');
+          if (failCount > 0) toast(`${failCount} chapter${failCount === 1 ? '' : 's'} failed.`, 'error');
+          loadChapterCms();
+        } catch (err) {
+          toast(err.message || 'Bulk chapter update failed.', 'error');
+        }
+      },
     });
 
-    bulkBar.appendChild(topicSel);
-    bulkBar.appendChild(tierSel);
-    bulkBar.appendChild(applyBtn);
-    bulkBar.appendChild(clearBtn);
+    const bulkBar = el('div', { id: 'cmsBulkChapterBar', class: 'wp-toolbar', style: 'margin-top:8px;flex-wrap:wrap;gap:8px;' },
+      el('span', { class: 'wp-muted', text: 'Bulk Chapters:' }),
+      idsInput,
+      statusSel,
+      applyBtn
+    );
     selectorBar.appendChild(bulkBar);
-
-    // Status toggle buttons
-    const statuses = ['draft', 'published', 'archived'];
-    const toggleWrap = el('div', { class: 'wp-toolbar' });
-    statuses.forEach(status => {
-      const btn = el('button', {
-        type: 'button',
-        class: 'wp-btn wp-btn-sm',
-        'data-status': status,
-        'data-i18n': `cms_status_${status}`,
-      }, t(`cms_status_${status}`));
-      btn.addEventListener('click', bulkToggleChaptersStatus);
-      toggleWrap.appendChild(btn);
-    });
-    selectorBar.appendChild(toggleWrap);
-
-    bindBulkChapterEvents();
   }
 
-  // Initialize when the chapter editor panel is active
-  if ($('[data-wp-panel="chapters"]').offsetParent !== null) {
-    injectBulkStyles();
-    addBulkChapterUI();
-    bindReviewWorkflowEvents();
-  }
+  addBulkChapterUI();
 }
-
-  // Inject CSS for bulk action styles
-  function injectBulkStyles() {
-    const style = document.createElement('style');
-    style.textContent = `
-      .wp-toast {
-        position: fixed;
-        bottom: 20px;
-        right: 20px;
-        background: #1f2937;
-        color: #d1d5db;
-        padding: 10px 16px;
-        border-radius: 6px;
-        font-size: 13px;
-        min-width: 200px;
-        z-index: 1000;
-        box-shadow: 0 4px 12px rgba(0,0,0,.3);
-      }
-      .wp-toast .wp-toast-icon {
-        margin-right: 8px;
-        font-size: 14px;
-      }
-      .wp-bulk-bar .wp-toolbar {
-        align-items: center;
-        flex-wrap: wrap;
-        gap: 8px;
-      }
-      .chapter-bulk-check {
-        margin-right: 4px;
-      }
-    `;
-    document.head.appendChild(style);
-  }

@@ -49,12 +49,45 @@ function formatMediaSize(bytes) {
   return `${n} B`;
 }
 
+let mediaViewMode = 'list';
+const selectedMediaNames = new Set();
+const selectedNoticeIds = new Set();
+
+function safeMediaUrl(url) {
+  const s = String(url || '').trim();
+  return /^(https?:\/\/|\/uploads\/)/i.test(s) && !s.includes('..') ? s : '';
+}
+
+function copyMediaUrl(url) {
+  const full = url.startsWith('/') ? `${window.location.origin}${url}` : url;
+  if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+    navigator.clipboard.writeText(full).then(() => toast('URL copied.', 'ok')).catch(() => toast('Could not copy URL.', 'error'));
+  } else {
+    toast(full, 'info');
+  }
+}
+
+function updateMediaBulkBar() {
+  const bar = document.getElementById('mediaBulkBar');
+  const cnt = document.getElementById('mediaSelectedCount');
+  if (cnt) cnt.textContent = `${selectedMediaNames.size} selected`;
+  if (bar) bar.hidden = selectedMediaNames.size === 0;
+}
+
+function updateNoticeBulkBar() {
+  const bar = document.getElementById('noticeBulkBar');
+  const cnt = document.getElementById('noticeSelectedCount');
+  if (cnt) cnt.textContent = `${selectedNoticeIds.size} selected`;
+  if (bar) bar.hidden = selectedNoticeIds.size === 0;
+}
+
 function renderMediaFiles() {
   const list = document.getElementById('mediaFilesList');
   const pag = document.getElementById('mediaPagination');
   const summary = document.getElementById('mediaAssetsSummary');
   if (!list) return;
   clear(list);
+  list.className = mediaViewMode === 'grid' ? 'wp-media-grid' : 'wp-feed-list';
 
   const q = (document.getElementById('mediaFileSearch')?.value || '').trim().toLowerCase();
   const folderFilter = document.getElementById('mediaFolderFilter')?.value || '';
@@ -90,17 +123,43 @@ function renderMediaFiles() {
 
   for (const f of slice) {
     const folderLabel = f.folder || '(root)';
-    list.appendChild(el('div', { class: 'wp-item wp-media-card' },
-      svgIcon('file', 'wp-svg wp-svg-sm'),
+    const safeUrl = safeMediaUrl(f.url);
+    const isImg = /\.(png|jpe?g|webp|gif)$/i.test(String(f.name || '')) && safeUrl !== '';
+    const cb = el('input', {
+      type: 'checkbox',
+      'aria-label': `Select ${f.name}`,
+      onchange: (e) => {
+        if (e.target.checked) selectedMediaNames.add(f.name);
+        else selectedMediaNames.delete(f.name);
+        updateMediaBulkBar();
+      },
+    });
+    cb.checked = selectedMediaNames.has(f.name);
+    const thumb = isImg
+      ? el('img', { class: 'wp-media-thumb', src: safeUrl, alt: f.name || '', loading: 'lazy', decoding: 'async' })
+      : svgIcon('file', 'wp-svg wp-svg-sm');
+    const acts = el('div', { class: 'wp-toolbar' },
+      safeUrl ? el('button', {
+        type: 'button',
+        class: 'wp-btn wp-btn-sm wp-btn-ghost',
+        text: 'Copy URL',
+        onclick: () => copyMediaUrl(safeUrl),
+      }) : null,
+      safeUrl ? el('a', { class: 'wp-btn wp-btn-sm wp-media-open', href: safeUrl, target: '_blank', rel: 'noopener noreferrer' },
+        svgIcon('external', 'wp-svg wp-svg-xs'), t('btn_open')
+      ) : null
+    );
+    list.appendChild(el('div', { class: mediaViewMode === 'grid' ? 'wp-media-card-grid' : 'wp-item wp-media-card' },
+      cb,
+      thumb,
       el('div', { class: 'wp-item-main' },
         el('span', { class: 'wp-item-title', title: f.name, text: f.name }),
         el('span', { class: 'wp-muted wp-tabular wp-media-meta', text: `${folderLabel} · ${formatMediaSize(f.sizeBytes)} · ${f.modifiedAt || ''}` })
       ),
-      el('a', { class: 'wp-btn wp-btn-sm wp-media-open', href: f.url, target: '_blank', rel: 'noopener noreferrer' },
-        svgIcon('external', 'wp-svg wp-svg-xs'), t('btn_open')
-      )
+      acts
     ));
   }
+  updateMediaBulkBar();
   renderPagination(pag, mediaPage, filtered.length, MEDIA_PER_PAGE, (p) => {
     mediaPage = p;
     saveMediaListState();
@@ -224,6 +283,17 @@ function renderNoticesList() {
       || String(n.circularNo || '').toLowerCase().includes(q);
   });
   for (const n of filtered) {
+    const nId = String(n.id || '');
+    const cb = nId ? el('input', {
+      type: 'checkbox',
+      'aria-label': `Select notice ${n.titleEn || nId}`,
+      onchange: (e) => {
+        if (e.target.checked) selectedNoticeIds.add(nId);
+        else selectedNoticeIds.delete(nId);
+        updateNoticeBulkBar();
+      },
+    }) : null;
+    if (cb) cb.checked = selectedNoticeIds.has(nId);
     const acts = el('div', { class: 'wp-toolbar' },
       el('button', {
         type: 'button',
@@ -251,6 +321,7 @@ function renderNoticesList() {
       ) : null
     );
     box.appendChild(el('div', { class: 'wp-item' },
+      cb,
       el('div', { class: 'wp-item-main' },
         el('span', { class: 'wp-item-title', text: n.titleEn || n.titleHi || '' }),
         el('span', { class: 'wp-muted', text: `${n.issuedDate || ''} · ${n.category || ''} · ${n.circularNo || ''}` })
@@ -258,6 +329,7 @@ function renderNoticesList() {
       acts
     ));
   }
+  updateNoticeBulkBar();
   if (!filtered.length) {
     box.appendChild(renderEmpty(
       loadedNotices.length ? 'No matching notices' : 'No notices published',
@@ -591,22 +663,117 @@ function saveUsersListState() {
 function bindMediaAndUsersEvents() {
   // Media & Ebooks
   document.getElementById('mediaFileInput')?.addEventListener('change', (e) => {
-    const f = e.target.files?.[0];
-    document.getElementById('mediaFileName').textContent = f ? `${f.name} (${Math.round(f.size / 1024)} KB)` : t('media_no_file');
+    const files = Array.from(e.target.files || []);
+    const label = files.length === 0
+      ? t('media_no_file')
+      : files.length === 1
+        ? `${files[0].name} (${Math.round(files[0].size / 1024)} KB)`
+        : `${files.length} files selected (${Math.round(files.reduce((s, f) => s + f.size, 0) / 1024)} KB)`;
+    document.getElementById('mediaFileName').textContent = label;
   });
-  document.getElementById('mediaUploadForm')?.addEventListener('submit', async (e) => {
+  document.getElementById('mediaUploadForm')?.addEventListener('submit', (e) => {
     e.preventDefault();
-    const f = document.getElementById('mediaFileInput').files[0];
-    if (!f) return;
+    const files = Array.from(document.getElementById('mediaFileInput').files || []);
+    if (!files.length) return;
     const fd = new FormData();
-    fd.append('file', f);
+    files.forEach((f) => fd.append('media[]', f));
+    const wrap = document.getElementById('mediaUploadProgressWrap');
+    const bar = document.getElementById('mediaUploadProgress');
+    const txt = document.getElementById('mediaUploadProgressText');
+    const submitBtn = document.getElementById('mediaUploadSubmitBtn');
+    if (wrap) wrap.hidden = false;
+    if (bar) bar.value = 0;
+    if (txt) txt.textContent = '0%';
+    setBtnBusy(submitBtn, true);
+
+    const xhr = new XMLHttpRequest();
+    xhr.open('POST', '/api/admin/media/upload', true);
+    xhr.withCredentials = true;
+    xhr.setRequestHeader('X-Requested-With', 'XMLHttpRequest');
+    if (authToken) xhr.setRequestHeader('Authorization', `Bearer ${authToken}`);
+    if (csrfToken) xhr.setRequestHeader('X-CSRF-Token', csrfToken);
+    xhr.upload.onprogress = (ev) => {
+      if (!ev.lengthComputable) return;
+      const pct = Math.min(100, Math.round((ev.loaded / ev.total) * 100));
+      if (bar) bar.value = pct;
+      if (txt) txt.textContent = `${pct}%`;
+    };
+    xhr.onload = () => {
+      setBtnBusy(submitBtn, false);
+      let data = {};
+      try { data = JSON.parse(xhr.responseText || '{}'); } catch { data = {}; }
+      if (xhr.status >= 200 && xhr.status < 300 && data.ok !== false) {
+        if (bar) bar.value = 100;
+        if (txt) txt.textContent = '100%';
+        e.target.reset();
+        document.getElementById('mediaFileName').textContent = t('media_no_file');
+        toast(`Uploaded ${files.length} file${files.length === 1 ? '' : 's'}.`, 'ok');
+        loadMedia();
+        setTimeout(() => { if (wrap) wrap.hidden = true; }, 800);
+      } else {
+        if (wrap) wrap.hidden = true;
+        toast(data.error || `Upload failed (${xhr.status}).`, 'error');
+      }
+    };
+    xhr.onerror = () => {
+      setBtnBusy(submitBtn, false);
+      if (wrap) wrap.hidden = true;
+      toast('Network error uploading media.', 'error');
+    };
+    xhr.send(fd);
+  });
+  document.querySelectorAll('#mediaViewToggle [data-media-view]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      mediaViewMode = btn.dataset.mediaView === 'grid' ? 'grid' : 'list';
+      document.querySelectorAll('#mediaViewToggle [data-media-view]').forEach((b) => b.classList.toggle('is-active', b === btn));
+      renderMediaFiles();
+    });
+  });
+  document.getElementById('mediaBulkClearBtn')?.addEventListener('click', () => {
+    selectedMediaNames.clear();
+    updateMediaBulkBar();
+    renderMediaFiles();
+  });
+  document.getElementById('mediaBulkMoveBtn')?.addEventListener('click', async () => {
+    if (!selectedMediaNames.size) return;
+    const targetStatus = document.getElementById('mediaBulkStatusSel')?.value || 'published';
     try {
-      await api('/api/admin/media/upload', { method: 'POST', body: fd });
-      e.target.reset();
-      document.getElementById('mediaFileName').textContent = t('media_no_file');
-      toast('Media uploaded.', 'ok');
+      const data = await api('/api/admin/content/bulk-move-media', {
+        method: 'POST',
+        body: { filenameCommaSeparated: Array.from(selectedMediaNames).join(','), targetStatus },
+      });
+      const results = Array.isArray(data.results) ? data.results : [];
+      const okCount = results.filter((r) => r.ok).length;
+      toast(`Moved ${okCount} file${okCount === 1 ? '' : 's'} to ${targetStatus}.`, 'ok');
+      selectedMediaNames.clear();
+      updateMediaBulkBar();
       loadMedia();
-    } catch (err) { toast(err.message, 'error'); }
+    } catch (err) { toast(err.message || 'Bulk move failed.', 'error'); }
+  });
+  document.getElementById('noticeBulkClearBtn')?.addEventListener('click', () => {
+    selectedNoticeIds.clear();
+    updateNoticeBulkBar();
+    renderNoticesList();
+  });
+  document.getElementById('noticeBulkTagBtn')?.addEventListener('click', async () => {
+    if (!selectedNoticeIds.size) return;
+    const topicIds = String(document.getElementById('noticeBulkTopics')?.value || '')
+      .split(',').map((s) => s.trim()).filter(Boolean);
+    const tier = document.getElementById('noticeBulkTier')?.value || 'board';
+    if (!topicIds.length) {
+      toast('Enter at least one topicId to bulk tag.', 'error');
+      return;
+    }
+    try {
+      await api('/api/admin/content/bulk-tag-notices', {
+        method: 'POST',
+        body: { noticeIds: Array.from(selectedNoticeIds), topicIds, tier },
+      });
+      toast(`Tagged ${selectedNoticeIds.size} notice${selectedNoticeIds.size === 1 ? '' : 's'}.`, 'ok');
+      selectedNoticeIds.clear();
+      updateNoticeBulkBar();
+      loadFeeds();
+    } catch (err) { toast(err.message || 'Bulk tag failed.', 'error'); }
   });
   document.getElementById('mediaFileSearch')?.addEventListener('input', () => {
     const input = document.getElementById('mediaFileSearch');
@@ -850,37 +1017,45 @@ async function fetchSearchResults(q, type = 'all', subject = '') {
   }
 }
 
+/** Escape HTML entities safely for template rendering. */
+function escapeSearchHtml(str) {
+  const d = document.createElement('div');
+  d.textContent = str == null ? '' : String(str);
+  return d.innerHTML;
+}
+
 /** Render a single search result item. */
 function renderSearchResult(item) {
-  const typeClass = {
-    chapter: 'wp-chip',
-    mcq: 'wp-chip wp-chip-secondary',
-    notice: 'wp-chip wp-chip-info',
-    user: 'wp-chip wp-chip-warning',
-  }[item.type] || 'wp-chip';
-
+  const safeType = escapeSearchHtml(item.type || '');
+  const safeId = escapeSearchHtml(item.id || '');
   const actions = [];
   if (item.type === 'chapter') {
-    actions.push(`<button class="wp-btn wp-btn-sm wp-btn-outline wp-icon-btn" data-chapter-id="${item.id}" data-i18n="btn_open" title="Open chapter"></button>`);
+    actions.push(`<button class="wp-btn wp-btn-sm wp-btn-outline wp-icon-btn" data-chapter-id="${safeId}" data-i18n="btn_open" title="Open chapter"></button>`);
   } else if (item.type === 'mcq') {
-    actions.push(`<button class="wp-btn wp-btn-sm wp-btn-outline wp-icon-btn" data-mcq-id="${item.id}" data-i18n="mcq_view" title="View MCQ"></button>`);
+    actions.push(`<button class="wp-btn wp-btn-sm wp-btn-outline wp-icon-btn" data-mcq-id="${safeId}" data-i18n="mcq_view" title="View MCQ"></button>`);
   } else if (item.type === 'notice') {
-    actions.push(`<button class="wp-btn wp-btn-sm wp-btn-outline wp-icon-btn" data-notice-id="${item.id}" data-i18n="btn_open" title="View notice"></button>`);
+    actions.push(`<button class="wp-btn wp-btn-sm wp-btn-outline wp-icon-btn" data-notice-id="${safeId}" data-i18n="btn_open" title="View notice"></button>`);
   } else if (item.type === 'user') {
     actions.push(`<span class="wp-muted"></span>`);
   }
 
+  const iconHtml = svgIcon(item.type, 'wp-svg wp-svg-sm').outerHTML;
+  const label = escapeSearchHtml(t(`search_${item.type}`));
+  const primaryTitle = escapeSearchHtml(item.titleEn || item.titleHi || '');
+  const secondaryTitle = escapeSearchHtml(item.titleHi || item.titleEn || '');
+  const score = escapeSearchHtml(item.relevanceScore ?? '');
+
   return `
-    <div class="wp-feed-item" data-item-id="${item.id}" data-item-type="${item.type}">
+    <div class="wp-feed-item" data-item-id="${safeId}" data-item-type="${safeType}">
       <div class="wp-feed-left">
-        <span class="wp-feed-icon">${adminSvgIcon(item.type, 'wp-svg wp-svg-sm')}</span>
-        <span class="wp-feed-label" data-i18n="${item.type}_chapter}">${t('search_${item.type}')}:</span>
+        <span class="wp-feed-icon">${iconHtml}</span>
+        <span class="wp-feed-label">${label}:</span>
       </div>
       <div class="wp-feed-right">
-        <strong>${escapeHtml(item.titleEn || item.titleHi || '')}</strong>
-        <span class="wp-muted">${item.titleHi || item.titleEn || ''}</span>
+        <strong>${primaryTitle}</strong>
+        <span class="wp-muted">${secondaryTitle}</span>
       </div>
-      <span class="wp-feed-relevance">${item.relevanceScore}</span>
+      <span class="wp-feed-relevance">${score}</span>
       <div class="wp-feed-actions">${actions.join('')}</div>
     </div>
   `;

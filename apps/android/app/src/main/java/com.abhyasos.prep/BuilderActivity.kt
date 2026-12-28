@@ -44,6 +44,7 @@ class BuilderActivity : AppCompatActivity() {
     private var blocks: MutableList<BuilderBlock> = mutableListOf()
     private var selectedIndex: Int = -1
     private var previewSize: String = "desktop"
+    private var isDirty: Boolean = false
     private val undoStack: MutableList<Pair<() -> Unit, () -> Unit>> = mutableListOf()
     private val redoStack: MutableList<Pair<() -> Unit, () -> Unit>> = mutableListOf()
 
@@ -118,6 +119,7 @@ class BuilderActivity : AppCompatActivity() {
         )
         blocks.add(index, block)
         selectedIndex = index
+        isDirty = true
         rebuildUi()
         toast(getString(R.string.builder_block_added))
     }
@@ -137,6 +139,7 @@ class BuilderActivity : AppCompatActivity() {
             undo = { blocks.add(index, removed); if (wasSelected) selectedIndex = index; rebuildUi() },
             redo = { blocks.removeAt(index); if (wasSelected) selectedIndex = -1; rebuildUi() }
         )
+        isDirty = true
         rebuildUi()
         toast(getString(R.string.builder_block_removed))
     }
@@ -148,6 +151,7 @@ class BuilderActivity : AppCompatActivity() {
         if (selectedIndex == from) selectedIndex = to
         else if (selectedIndex > from && selectedIndex <= to) selectedIndex--
         else if (selectedIndex < from && selectedIndex >= to) selectedIndex++
+        isDirty = true
         rebuildUi()
     }
 
@@ -159,6 +163,7 @@ class BuilderActivity : AppCompatActivity() {
             undo = { blocks[index].props[key] = old; rebuildUi() },
             redo = { blocks[index].props[key] = value; rebuildUi() }
         )
+        isDirty = true
         rebuildUi()
     }
 
@@ -680,6 +685,10 @@ class BuilderActivity : AppCompatActivity() {
                     // Server unavailable — silently keep local canvas
                     return@withContext
                 }
+                if (isDirty || undoStack.isNotEmpty()) {
+                    // Preserve unsaved local edits made before initial fetch completed
+                    return@withContext
+                }
                 val json = res.getOrNull() ?: "{}"
                 try {
                     val root = JSONObject(json)
@@ -836,6 +845,7 @@ class BuilderActivity : AppCompatActivity() {
             withContext(Dispatchers.Main) {
                 btn.isEnabled = true
                 if (res.isSuccess) {
+                    isDirty = false
                     toast(getString(R.string.builder_saved))
                 } else {
                     toast(getString(R.string.builder_save_failed))
@@ -1029,6 +1039,7 @@ class BuilderActivity : AppCompatActivity() {
                         blocks.add(BuilderBlock(w.optString("id", ""), w.optString("type", "richtext"), props))
                     }
                     selectedIndex = if (blocks.isNotEmpty()) 0 else -1
+                    isDirty = true
                     rebuildUi()
                     toast(getString(R.string.builder_template_saved))
                 } catch (e: Exception) {

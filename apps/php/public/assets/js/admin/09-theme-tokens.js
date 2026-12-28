@@ -610,60 +610,57 @@ async function loadThemeTokenRevisions() {
 }
 
 function renderThemeTokenRevisionsSection(revisions) {
+  if (!themeTokenRoot) return;
+  var existing = themeTokenRoot.querySelector('.wp-theme-revisions');
+  if (existing) existing.remove();
+  var listEl = el('div', { class: 'wp-feed-list' });
+  if (!revisions || revisions.length === 0) {
+    listEl.appendChild(el('p', { class: 'wp-muted', text: 'No saved revisions yet.' }));
+  } else {
+    revisions.forEach(function (rev, idx) {
+      var date = rev && rev.timestamp ? String(rev.timestamp).substring(0, 19) : 'Saved revision';
+      var actor = rev && rev.actor ? String(rev.actor).substring(0, 12) : 'admin';
+      listEl.appendChild(el('div', { class: 'wp-item' },
+        el('div', { class: 'wp-item-main' },
+          el('span', { class: 'wp-item-title', text: 'Revision #' + (idx + 1) }),
+          el('span', { class: 'wp-muted wp-tabular', text: date + ' · ' + actor })
+        ),
+        el('button', {
+          type: 'button',
+          class: 'wp-btn wp-btn-sm wp-btn-outline',
+          text: 'Restore',
+          onclick: function () { restoreThemeTokenRevision(idx); }
+        })
+      ));
+    });
+  }
   var revSection = el('div', { class: 'wp-card wp-stack wp-theme-revisions' },
     el('div', { class: 'wp-card-head' },
       el('div', null,
-        el('h3', null, t('theme_revisions_title')),
-        el('p', { class: 'wp-muted' }, t('theme_revisions_desc'))
+        el('h3', { text: 'Token Revisions' }),
+        el('p', { class: 'wp-muted', text: 'Restore a previous theme token snapshot as draft.' })
       )
     ),
-    el('div', { class: 'wp-revisions-list' },
-      revisions.length === 0
-        ? el('p', { class: 'wp-muted' }, t('theme_revisions_none'))
-        : null
-    ),
-    el('div', { class: 'wp-revision-actions' },
-      revisions.length > 0
-        ? (function () {
-            var buttons = [];
-            revisions.forEach(function (rev, idx) {
-              var date = rev.timestamp ? rev.timestamp.substring(0, 16) : 'unknown date';
-              var actor = rev.actor ? rev.actor.substring(0, 8) : 'admin';
-              buttons.push(el('button', {
-                type: 'button',
-                class: 'wp-btn wp-btn-sm wp-btn-ghost wp-revision-btn',
-                'data-index': idx,
-                title: t('theme_revisions_restore', { date: date, actor: actor }),
-                onclick: (function (i) { return function () { restoreThemeTokenRevision(i); }; })(idx)
-              },
-                el('svg', { class: 'wp-svg wp-svg-xs', width: '1em', height: '1em', viewBox: '0 0 24 24' },
-                  el('path', { fill: 'currentColor', d: 'M19 13h-6v6h-2v-6H5c-1.1 0-2 .9-2 2v6h6v-4h2v4h4v-6h2zM7 3v2h10V3H7zM7 9v2h10V9H7zM7 15v2h10v-2H7z'})
-                )
-              ));
-            });
-            el('div', { class: 'wp-toolbar' }, buttons);
-          })()
-        : null
-    )
+    listEl
   );
   themeTokenRoot.appendChild(revSection);
 }
 
 function restoreThemeTokenRevision(index) {
-  if (confirm(t('theme_revisions_restore_confirm'))) {
+  askConfirm('Restore revision?', 'Restore this theme token snapshot into your draft?', 'Restore', function () {
     api('/api/v1/theme/tokens/restore-revision', { method: 'POST', body: { index: index } })
       .then(function (response) {
         if (response && response.ok) {
           themeTokensValues = response.tokens;
           themeTokensSource = 'draft';
-          toast(t('theme_revisions_restored'), 'ok');
+          toast('Theme token revision restored to draft.', 'ok');
           renderThemeTokens();
         } else {
-          toast(response && response.message ? response.message : t('theme_revisions_restore_failed'), 'error');
+          toast((response && response.message) || 'Failed to restore revision.', 'error');
         }
       })
       .catch(function (err) {
-        toast(err && err.message ? err.message : t('theme_revisions_restore_failed'), 'error');
+        toast((err && err.message) || 'Failed to restore revision.', 'error');
       });
-  }
+  });
 }

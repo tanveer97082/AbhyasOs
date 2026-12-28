@@ -171,11 +171,32 @@ async function main() {
     fs.writeFileSync(NOTICES_BAK, noticesBak);
   }
 
-  // Writable session save path so PHP sessions (and the re-auth window) persist
-  // across requests. The default save_path is not writable in this environment,
-  // which would otherwise break high-impact actions that require re-auth.
-  const SESSION_DIR = path.join(PHP_DIR, 'data', 'sessions');
+  // Use an isolated session directory so real apps/php/data/sessions is never deleted.
+  const SESSION_DIR = path.join(PHP_DIR, 'database', 'test-critical-flows.sessions');
+  fs.rmSync(SESSION_DIR, { recursive: true, force: true });
   fs.mkdirSync(SESSION_DIR, { recursive: true });
+
+  const restoreBackups = () => {
+    try {
+      if (chapterBak !== null && fs.existsSync(CHAPTER_BAK)) {
+        fs.writeFileSync(CHAPTER_FILE, chapterBak);
+        fs.rmSync(CHAPTER_BAK, { force: true });
+      }
+      if (noticesBak !== null && fs.existsSync(NOTICES_BAK)) {
+        fs.writeFileSync(NOTICES_FILE, noticesBak);
+        fs.rmSync(NOTICES_BAK, { force: true });
+      }
+    } catch {
+      // best-effort restore on signal exit
+    }
+  };
+  const onSignal = () => {
+    try { phpServer?.kill(); } catch { /* ignore */ }
+    restoreBackups();
+    process.exit(130);
+  };
+  process.once('SIGINT', onSignal);
+  process.once('SIGTERM', onSignal);
 
   // ---- Boot PHP built-in server ----
   phpServer = spawn('php', [

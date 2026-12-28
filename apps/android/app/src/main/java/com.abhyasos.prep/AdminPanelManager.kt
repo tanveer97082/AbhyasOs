@@ -72,7 +72,7 @@ object AdminPanelManager {
 
     // PHP CMS host (same single config source as the portal edge-content fetch
     // in MainActivityWebView.isAllowedEdgeContentUrl: abhyasos.dpdns.org).
-    private const val PHP_BASE_URL = "https://abhyasos.dpdns.org"
+    internal const val PHP_BASE_URL = "https://abhyasos.dpdns.org"
     private val SAFE_CLASS_SUBJECT_REGEX = Regex("^[a-zA-Z0-9_-]{1,64}$")
 
     fun getLocalQuestionOverridesJson(context: Context): String {
@@ -477,7 +477,8 @@ object AdminPanelManager {
                 fields,
                 listOf("id", "title", "subject_id", "pattern", "duration_minutes", "is_active", "updatedAt")
             )
-            FirebaseCommunityStore.publishLiveMegaTest(context, fields)
+            // Keep local cache in sync without issuing a second Firestore overwrite that drops fields.
+            AppPreferences.saveCachedLiveEventJson(context.applicationContext, fields.toString())
             Result.success(Unit)
         } catch (ex: Exception) {
             Log.e(TAG, "publishLiveTest failed", ex)
@@ -495,7 +496,7 @@ object AdminPanelManager {
                 fields,
                 listOf("is_active", "updatedAt")
             )
-            FirebaseCommunityStore.closeActiveLiveMegaTest(context)
+            AppPreferences.saveCachedLiveEventJson(context.applicationContext, "{}")
             Result.success(Unit)
         } catch (ex: Exception) {
             Log.e(TAG, "endLiveTest failed", ex)
@@ -525,7 +526,10 @@ object AdminPanelManager {
                 fields,
                 listOf("id", "title", "message", "is_active", "updatedAt")
             )
-            FirebaseCommunityStore.publishBroadcastNotice(context, cleanTitle, cleanMsg, active)
+            AppPreferences.saveCachedBroadcastNoticeJson(
+                context.applicationContext,
+                if (active) fields.toString() else "{}"
+            )
             Result.success(Unit)
         } catch (ex: Exception) {
             Log.e(TAG, "publishBroadcastNotice failed", ex)
@@ -598,13 +602,15 @@ object AdminPanelManager {
                     connectTimeout = 15000
                     readTimeout = 15000
                 }
-                conn.use {
-                    val code = it.responseCode
+                try {
+                    val code = conn.responseCode
                     if (code !in 200..299) {
-                        val err = readErrorBody(it).take(500)
+                        val err = readErrorBody(conn).take(500)
                         throw IllegalStateException("PHP chapter-full failed ($code): $err")
                     }
-                    readBody(it.inputStream)
+                    readBody(conn.inputStream)
+                } finally {
+                    conn.disconnect()
                 }
             }
             val root = JSONObject(text)
@@ -660,13 +666,15 @@ object AdminPanelManager {
                     connectTimeout = 15000
                     readTimeout = 15000
                 }
-                conn.use {
-                    val code = it.responseCode
+                try {
+                    val code = conn.responseCode
                     if (code !in 200..299) {
-                        val err = readErrorBody(it).take(500)
+                        val err = readErrorBody(conn).take(500)
                         throw IllegalStateException("PHP chapter-full failed ($code): $err")
                     }
-                    readBody(it.inputStream)
+                    readBody(conn.inputStream)
+                } finally {
+                    conn.disconnect()
                 }
             }
             val root = JSONObject(text)
@@ -728,9 +736,9 @@ object AdminPanelManager {
         try {
             val (_, token) = AdminPanelFirestoreHelpers.requireAdminToken(context)
             val params = mutableListOf<String>()
-            if (subject.isNotBlank()) params.add("subject=${URLEncoder.encode(subject.trim(), "UTF-8")}")
-            if (classId.isNotBlank()) params.add("class=${URLEncoder.encode(classId.trim(), "UTF-8")}")
-            if (severity.isNotBlank() && severity != "all") params.add("severity=${URLEncoder.encode(severity.trim(), "UTF-8")}")
+            if (!subject.isNullOrBlank()) params.add("subject=${URLEncoder.encode(subject.trim(), "UTF-8")}")
+            if (!classId.isNullOrBlank()) params.add("class=${URLEncoder.encode(classId.trim(), "UTF-8")}")
+            if (!severity.isNullOrBlank() && severity != "all") params.add("severity=${URLEncoder.encode(severity.trim(), "UTF-8")}")
             params.add("page=$page")
             params.add("limit=$limit")
             val query = params.joinToString("&")
@@ -772,9 +780,9 @@ object AdminPanelManager {
         try {
             val (_, token) = AdminPanelFirestoreHelpers.requireAdminToken(context)
             val params = mutableListOf<String>()
-            if (subject.isNotBlank()) params.add("subject=${URLEncoder.encode(subject.trim(), "UTF-8")}")
-            if (classId.isNotBlank()) params.add("class=${URLEncoder.encode(classId.trim(), "UTF-8")}")
-            if (status?.isNotBlank() == true && status != "all") params.add("status=${URLEncoder.encode(status?.trim() ?: "", "UTF-8")}")
+            if (!subject.isNullOrBlank()) params.add("subject=${URLEncoder.encode(subject.trim(), "UTF-8")}")
+            if (!classId.isNullOrBlank()) params.add("class=${URLEncoder.encode(classId.trim(), "UTF-8")}")
+            if (!status.isNullOrBlank() && status != "all") params.add("status=${URLEncoder.encode(status.trim(), "UTF-8")}")
             if (missingOnly) params.add("missing=1")
             params.add("page=$page")
             params.add("limit=$limit")
@@ -2965,7 +2973,7 @@ object AdminPanelManager {
             val review = AccessReview(
                 id = reviewObj?.optInt("id", reviewId) ?: reviewId,
                 title = reviewObj?.optString("title", "") ?: "",
-                scope = reviewObj?.optString("scope", "all_staff"),
+                scope = reviewObj?.optString("scope", "all_staff") ?: "all_staff",
                 startedBy = 0,
                 startedByName = null,
                 startedAt = null,
@@ -3245,7 +3253,7 @@ object AdminPanelManager {
             }
             val body = JSONObject().apply {
                 put("status", cleanStatus)
-                if (note.isNotBlank()) put("note", note.trim())
+                if (!note.isNullOrBlank()) put("note", note.trim())
             }
             val res = phpPostJson(context, "/api/admin/privacy/requests/$requestId/resolve", body)
             res.map { Unit }
@@ -3524,13 +3532,13 @@ object AdminPanelManager {
                     list.add(SecurityIncident(
                         id = o.optString("id").takeIf { it.isNotBlank() },
                         title = o.optString("title", ""),
-                        severity = o.optString("severity")?.takeIf { it.isNotBlank() },
-                        status = o.optString("status")?.takeIf { it.isNotBlank() },
-                        description = o.optString("description")?.takeIf { it.isNotBlank() },
-                        resolutionNote = o.optString("resolution_note", o.optString("resolutionNote"))?.takeIf { it.isNotBlank() },
-                        reportedAt = o.optString("reported_at")?.takeIf { it.isNotBlank() },
-                        resolvedAt = o.optString("resolved_at")?.takeIf { it.isNotBlank() },
-                        reportedBy = o.optString("reported_by")?.takeIf { it.isNotBlank() },
+                        severity = o.optString("severity").takeIf { it.isNotBlank() },
+                        status = o.optString("status").takeIf { it.isNotBlank() },
+                        description = o.optString("description").takeIf { it.isNotBlank() },
+                        resolutionNote = o.optString("resolution_note", o.optString("resolutionNote")).takeIf { it.isNotBlank() },
+                        reportedAt = o.optString("reported_at").takeIf { it.isNotBlank() },
+                        resolvedAt = o.optString("resolved_at").takeIf { it.isNotBlank() },
+                        reportedBy = o.optString("reported_by").takeIf { it.isNotBlank() },
                     ))
                 }
             }

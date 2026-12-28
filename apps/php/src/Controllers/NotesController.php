@@ -188,7 +188,21 @@ final class NotesController
         if (str_starts_with($rel, 'notes_data/')) {
             $rel = substr($rel, strlen('notes_data/'));
         }
-        if ($rel === '' || !str_ends_with(strtolower($rel), '.json')) {
+        $segments = $rel !== '' ? explode('/', $rel) : [];
+        $hasDisallowedSegment = false;
+        foreach ($segments as $seg) {
+            if ($seg === '' || str_starts_with($seg, '.') || str_starts_with($seg, '_')) {
+                $hasDisallowedSegment = true;
+                break;
+            }
+        }
+        if (
+            $rel === '' ||
+            $hasDisallowedSegment ||
+            str_contains($rel, '..') ||
+            str_contains($rel, "\0") ||
+            !str_ends_with(strtolower($rel), '.json')
+        ) {
             Http::error('Content file not found.', 404);
         }
 
@@ -196,6 +210,11 @@ final class NotesController
         if ($path === null) {
             Http::error('Content file not found.', 404);
         }
+
+        // Public read-only JSON endpoint (no credentials) so WebView appassets origin can fetch directly.
+        header('Access-Control-Allow-Origin: *');
+        header('Access-Control-Allow-Methods: GET, HEAD, OPTIONS');
+        header('Access-Control-Allow-Headers: If-None-Match');
 
         Http::cachedFileJson($path, static function () use ($path): array {
             $raw = @file_get_contents($path);

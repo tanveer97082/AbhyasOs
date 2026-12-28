@@ -582,10 +582,8 @@ function adminMethodBody(string $src, string $method): string
 
 // --- 8.3 Every /api/admin/* route maps to a server-side capability-gated method
 // Build the route-line regex from pieces so regex metacharacters ($, \, ') survive PHP string interpolation.
-$bs = '\\';
-$d = '$';
-$q = '\'';
-$lineRx = '/' . $bs . $d . 'method === .*?' . $q . '([A-Z]+)' . $q . '.*?' . $bs . $d . 'path === ' . $q . '([^' . $q . ']+)' . $q . ' => \(new ([A-Za-z' . $bs . $bs . ']+Controller)\(\)\)->([a-zA-Z_]+)\(\)/';
+$exactRx = '/\$method === .*?\'([A-Z]+)\'.*?\$path === \'([^\']+)\' => \(new ([A-Za-z\\\\]+Controller)\(\)\)->([a-zA-Z_]+)\([^)]*\)/';
+$regexRx = '/\$method === .*?\'([A-Z]+)\'.*?preg_match\(\s*\'([^\']+)\'\s*,\s*\$path(?:\s*,\s*\$[a-zA-Z_]+)?\s*\)\s*===\s*1\s*=>\s*\(new ([A-Za-z\\\\]+Controller)\(\)\)->([a-zA-Z_]+)\([^)]*\)/';
 
 $routeLines = [];
 foreach (explode("\n", $indexSrc) as $line) {
@@ -599,14 +597,25 @@ if ($routeLines === []) {
 } else {
     ok(count($routeLines) . ' /api/admin/* route registrations found in index.php');
     foreach ($routeLines as $line) {
-        if (!preg_match($lineRx, $line, $mm)) {
+        $isRegexRoute = false;
+        if (preg_match($exactRx, $line, $mm)) {
+            $path = $mm[2];
+        } elseif (preg_match($regexRx, $line, $mm)) {
+            $isRegexRoute = true;
+            $rawPattern = $mm[2];
+            $delim = $rawPattern[0] ?? '';
+            $inner = ($delim !== '' && strlen($rawPattern) >= 2 && str_ends_with($rawPattern, $delim))
+                ? substr($rawPattern, 1, -1)
+                : $rawPattern;
+            $path = rtrim(ltrim($inner, '^'), '$');
+        } else {
             miss('Could not parse admin route registration: ' . trim($line));
             continue;
         }
         $httpMethod = $mm[1];
-        $path = $mm[2];
         $classFull = $mm[3];
         $method = $mm[4];
+        $routeLabel = $isRegexRoute ? "{$httpMethod} {$path} (regex)" : "{$httpMethod} {$path}";
         $bsPos = strrpos($classFull, '\\');
         $shortClass = $bsPos === false ? $classFull : substr($classFull, $bsPos + 1); // e.g. AdminController
         $ctrlFile = "$phpRoot/src/Controllers/{$shortClass}.php";
@@ -624,9 +633,9 @@ if ($routeLines === []) {
             ? 'capability guard (requireCan/requireSuperAdmin/requireStaff/requireAdmin)'
             : 'authentication guard (requireAuth; inline role scoping for admin scope)';
         if ($gated) {
-            ok("{$httpMethod} {$path} -> {$shortClass}::{$method}() is server-side authorized ($guardType)");
+            ok("{$routeLabel} -> {$shortClass}::{$method}() is server-side authorized ($guardType)");
         } else {
-            miss("{$httpMethod} {$path} -> {$shortClass}::{$method}() has NO server-side authorization guard");
+            miss("{$routeLabel} -> {$shortClass}::{$method}() has NO server-side authorization guard");
         }
     }
 }

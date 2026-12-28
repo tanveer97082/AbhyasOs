@@ -184,9 +184,9 @@ for (const file of files) {
   const text = fs.readFileSync(file, 'utf8');
   const lines = text.split(/\r?\n/);
 
-  const hasPackage = lines.some((l) => /^package\s+com\.(bseb\.revisionnotes|abhyasos\.prep)(\.[a-zA-Z0-9_]+)*\s*$/.test(l.trim()));
+  const hasPackage = lines.some((l) => /^package\s+com\.abhyasos\.prep(\.[a-zA-Z0-9_]+)*\s*$/.test(l.trim()));
   if (!hasPackage) {
-    failures.push(`${rel}: missing valid 'package com.bseb.revisionnotes...' header`);
+    failures.push(`${rel}: missing valid 'package com.abhyasos.prep...' header`);
   }
 
   const bodyLines = [];

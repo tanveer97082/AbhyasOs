@@ -1,10 +1,9 @@
 #!/usr/bin/env node
 /**
- * review-docs.mjs — Phase 11.5 docs review helper.
+ * review-docs.mjs — Operational & interface docs review helper.
  *
- * Checks that all Phase 11.5 deliverables exist and that the 11.5 checkbox
- * in docs/upgradation-plan.md is marked [x]. Run with:
- *   npm run docs:review
+ * Checks that all deliverable docs exist. Run with:
+ *   pnpm run docs:review
  */
 
 import { readFileSync } from 'node:fs';
@@ -30,18 +29,9 @@ for (const doc of DOCS) {
   }
 }
 
-const plan = readFileSync(`${ROOT}/docs/upgradation-plan.md`, 'utf8');
-const m = plan.match(/- \[(x| )\] \*\*11\.5 Extension boundaries and help/);
-if (m && m[1] === 'x') {
-  console.log('✓ docs/upgradation-plan.md — 11.5 marked [x]');
-} else {
-  console.error('✗ docs/upgradation-plan.md — 11.5 NOT marked [x] (edit the checkbox)');
-  ok = false;
-}
-
 console.log(
   ok
-    ? '\nAll Phase 11.5 deliverables present and 11.5 marked complete.'
+    ? `\nAll ${DOCS.length} deliverable docs present.`
     : '\nReview FAILED — fix the items above.',
 );
 process.exit(ok ? 0 : 1);

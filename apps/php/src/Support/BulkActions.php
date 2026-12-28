@@ -3,7 +3,9 @@ declare(strict_types=1);
 
 namespace App\Support;
 
+use App\Config\Env;
 use App\Middleware\RoleMiddleware;
+use App\Support\AuditLogger;
 use App\Support\ContentStatus;
 use App\Support\NotesRepository;
 use App\Support\Http;
@@ -362,12 +364,12 @@ final class BulkActions
 						continue;
 					}
 					// Gate by capability
-					$requiredAction = ContentStatus::requiredCapability($fromStatus, $toStatus);
+					$requiredAction = ContentStatus::requiredAction($fromStatus, $toStatus);
 					if ($requiredAction !== null && !RoleMiddleware::can($actor, $requiredAction)) {
 						$results[] = [
 							'chapterId' => $chapterId,
 							'ok' => false,
-							'error' => "Transition {$fromStatus} -> {$toStatus} requires the {$requiredAction} capability.",
+							'error' => "Transition {$fromStatus} -> {$toStatus} requires action {$requiredAction}.",
 						];
 						continue;
 					}
@@ -420,36 +422,47 @@ final class BulkActions
 	 * alongside chapterIds, or the method will attempt lookup from
 	 * subjects_index.json using chapter IDs alone.
 	 */
-	public static function bulkDeleteChapters(array $chapterIds): array
+	public static function bulkDeleteChapters(array $chapterIds, string $class = '', string $subject = ''): array
 	{
 		// We need class and subject to locate chapters.
-		// Since the signature is just (array $chapterIds), we'll attempt
-		// lookup from subjects_index.json. For best results, the caller
-		// should provide class+subject context via the PHP endpoint.
+		// If class+subject are provided, resolve directly via chapterRelativePath;
+		// otherwise fall back to scanning subjects_index.json.
 		$actor = RoleMiddleware::requireCan('chapters.bulk_delete');
 		$repo = new NotesRepository();
 
-		// Read subjects index to find chapter mappings
-		$subjectsIndex = $repo->subjectsIndex();
-		$chapterIdSet = array_flip(array_map('intval', $chapterIds));
-
 		// Build a map of chapterId -> [relPath, class, subject]
 		$chapterMap = [];
-		foreach ($subjectsIndex as $subjectEntry) {
-			if (!is_array($subjectEntry) || !isset($subjectEntry['c'])) {
-				continue;
+		if ($class !== '' && $subject !== '') {
+			foreach ($chapterIds as $chapterId) {
+				$cid = (int) $chapterId;
+				$rel = $repo->chapterRelativePath($class, $subject, $cid);
+				if ($rel !== null) {
+					$chapterMap[$cid] = [
+						'rel' => $rel,
+						'subject' => $subject,
+						'class' => $class,
+					];
+				}
 			}
-			foreach ($subjectEntry['c'] as $ch) {
-				if (!is_array($ch)) {
+		} else {
+			$subjectsIndex = $repo->subjectsIndex();
+			$chapterIdSet = array_flip(array_map('intval', $chapterIds));
+			foreach ($subjectsIndex as $subjectEntry) {
+				if (!is_array($subjectEntry) || !isset($subjectEntry['c'])) {
 					continue;
 				}
-				$cid = (int) ($ch['i'] ?? 0);
-				if (isset($chapterIdSet[$cid]) && isset($ch['f']) && is_string($ch['f'])) {
-					$chapterMap[$cid] = [
-						'rel' => $ch['f'],
-						'subject' => $subjectEntry['i'] ?? 'unknown',
-						'class' => $subjectEntry['cls'] ?? 'class12',
-					];
+				foreach ($subjectEntry['c'] as $ch) {
+					if (!is_array($ch)) {
+						continue;
+					}
+					$cid = (int) ($ch['i'] ?? 0);
+					if (isset($chapterIdSet[$cid]) && isset($ch['f']) && is_string($ch['f'])) {
+						$chapterMap[$cid] = [
+							'rel' => $ch['f'],
+							'subject' => $subjectEntry['i'] ?? 'unknown',
+							'class' => $subjectEntry['cls'] ?? 'class12',
+						];
+					}
 				}
 			}
 		}

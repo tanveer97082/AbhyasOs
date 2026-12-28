@@ -5,14 +5,28 @@ import android.util.LruCache
 import org.json.JSONArray
 import org.json.JSONObject
 import java.io.BufferedReader
+import java.io.ByteArrayOutputStream
+import java.io.File
 import java.io.InputStreamReader
+import java.net.HttpURLConnection
+import java.net.URL
 
 /**
- * 100% Offline-first native Kotlin repository loading all 7 Bihar Board Class 12 subjects
- * (Biology, Physics, Chemistry, Mathematics, Hindi, English, Urdu) plus Official BSEB
- * 2018-2026 Model Papers from verified OTA bundle overrides or bundled Android assets.
+ * Offline-first native Kotlin repository loading core indexes from bundled APK assets
+ * and non-bundled chapter/bank JSONs from memory cache -> 7-day disk cache ->
+ * HTTPS GET /api/content/<relPath> -> stale disk cache -> APK asset fallback.
  */
 class NotesRepository(appOrActivityContext: Context) {
+
+    companion object {
+        private const val CONTENT_CACHE_DIR = "content_cache"
+        private const val CONTENT_CACHE_TTL_MS = 7L * 24 * 60 * 60 * 1000L
+        private const val CONNECT_TIMEOUT_MS = 10_000
+        private const val READ_TIMEOUT_MS = 15_000
+        private const val MAX_CONTENT_BYTES = 10L * 1024 * 1024L
+        private val SAFE_CONTENT_PATH_REGEX = Regex("^[A-Za-z0-9_/-]+\\.json$")
+        private val SAFE_SLUG_REGEX = Regex("^[a-z0-9_-]+$")
+    }
 
     private val context: Context = appOrActivityContext.applicationContext
     // 12 MB bounded cache sized in KB so large chapter JSONs cannot OOM the heap.
@@ -31,24 +45,27 @@ class NotesRepository(appOrActivityContext: Context) {
     }
 
     @Synchronized
+    fun clearDiskContentCache() {
+        runCatching { File(context.cacheDir, CONTENT_CACHE_DIR).deleteRecursively() }
+    }
+
+    @Synchronized
     fun getSubjectsIndexRawJson(): String {
         rawSubjectsIndexJson?.let { return it }
-        val text = readAsset("notes_data/subjects_index.json")
+        val text = readBundledAsset("notes_data/subjects_index.json")
         rawSubjectsIndexJson = text
         return text
     }
 
-    @Synchronized
     fun getModelPapersRawJson(subjectId: String? = null): String {
-        if (subjectId == null) return readAsset("notes_data/model_papers/index.json")
-        require(subjectId.matches(Regex("[a-z0-9_-]+"))) { "Invalid subject ID" }
-        return readCachedAsset("model:$subjectId", "notes_data/model_papers/$subjectId.json")
+        if (subjectId == null) return readBundledAsset("notes_data/model_papers/index.json")
+        require(SAFE_SLUG_REGEX.matches(subjectId)) { "Invalid subject ID" }
+        return readContentJson("model:$subjectId", "model_papers/$subjectId.json")
     }
 
-    @Synchronized
     fun getModelPaperRawJson(paperId: String): String {
-        require(paperId.matches(Regex("[a-z0-9_-]+"))) { "Invalid model paper ID" }
-        val index = JSONArray(readAsset("notes_data/model_papers/index.json"))
+        require(SAFE_SLUG_REGEX.matches(paperId)) { "Invalid model paper ID" }
+        val index = JSONArray(readBundledAsset("notes_data/model_papers/index.json"))
         var subjectId: String? = null
         for (i in 0 until index.length()) {
             val paper = index.optJSONObject(i) ?: continue
@@ -66,15 +83,18 @@ class NotesRepository(appOrActivityContext: Context) {
         throw IllegalStateException("Model paper is missing from its subject bank")
     }
 
-    @Synchronized
     fun getPracticeBankRawJson(subjectId: String): String {
-        require(subjectId.matches(Regex("[a-z0-9_-]+"))) { "Invalid subject ID" }
-        return readCachedAsset("practice:$subjectId", "notes_data/practice_bank/$subjectId.json")
+        require(SAFE_SLUG_REGEX.matches(subjectId)) { "Invalid subject ID" }
+        return readContentJson("practice:$subjectId", "practice_bank/$subjectId.json")
     }
 
-    @Synchronized
+    fun getNeetJeeBankRawJson(packId: String): String {
+        require(SAFE_SLUG_REGEX.matches(packId)) { "Invalid pack ID" }
+        return readContentJson("neetjee:$packId", "neet_jee_bank/$packId.json")
+    }
+
     fun getSubjectRawJson(subjectId: String, chapterIds: Set<Int>? = null): String {
-        require(subjectId.matches(Regex("[a-z0-9_-]+"))) { "Invalid subject ID" }
+        require(SAFE_SLUG_REGEX.matches(subjectId)) { "Invalid subject ID" }
         val summary = getSubjectSummaries().firstOrNull { it.id == subjectId }
             ?: throw IllegalArgumentException("Unknown subject")
         val result = subjectMetadataJson(summary)
@@ -115,9 +135,8 @@ class NotesRepository(appOrActivityContext: Context) {
         return result
     }
 
-    @Synchronized
     fun getSubjectFull(subjectId: String, chapterIds: Set<Int>? = null): SubjectFullModel {
-        require(subjectId.matches(Regex("[a-z0-9_-]+"))) { "Invalid subject ID" }
+        require(SAFE_SLUG_REGEX.matches(subjectId)) { "Invalid subject ID" }
         val summary = getSubjectSummaries().firstOrNull { it.id == subjectId }
             ?: throw IllegalArgumentException("Unknown subject")
         val requestedIds = chapterIds ?: summary.chapterSummaries.map { it.id }.toSet()
@@ -159,19 +178,138 @@ class NotesRepository(appOrActivityContext: Context) {
     }
 
     private fun readChapterJson(subjectId: String, chapter: ChapterSummaryModel): String {
-        val path = chapter.filePath.takeIf { it.matches(Regex("[a-z0-9_/-]+\\.json")) }
+        val path = chapter.filePath.takeIf { isSafeContentRelPath(it) }
             ?: "$subjectId/ch${chapter.id.toString().padStart(2, '0')}.json"
-        return readCachedAsset("chapter:$subjectId:${chapter.id}", "notes_data/$path")
+        return readContentJson("chapter:$subjectId:${chapter.id}", path)
     }
 
-    private fun readCachedAsset(key: String, assetPath: String): String =
-        assetCache.get(key) ?: readAsset(assetPath).also { assetCache.put(key, it) }
+    private fun isSafeContentRelPath(relPath: String): Boolean {
+        if (relPath.isEmpty() || relPath.length > 180) return false
+        if (relPath.startsWith("/") || relPath.contains("..") || relPath.contains("\\") || relPath.contains("\u0000") || relPath.contains("//")) {
+            return false
+        }
+        if (!SAFE_CONTENT_PATH_REGEX.matches(relPath)) return false
+        val segments = relPath.split("/")
+        return segments.all { seg -> seg.isNotEmpty() && !seg.startsWith(".") && !seg.startsWith("_") }
+    }
 
-    private fun readAsset(assetPath: String): String {
-        // Direct-fetch mode: APK ships core-only assets; full chapter files
-        // are fetched on open by the portal from the PHP server.
+    private fun readContentJson(cacheKey: String, safeRelPath: String): String {
+        require(isSafeContentRelPath(safeRelPath)) { "Invalid content path" }
+        assetCache.get(cacheKey)?.let { return it }
+
+        val diskFile = diskCacheFileFor(safeRelPath)
+        diskFile?.let { readDiskCache(it, CONTENT_CACHE_TTL_MS) }?.let { cached ->
+            assetCache.put(cacheKey, cached)
+            return cached
+        }
+
+        fetchRemoteContentJson(safeRelPath)?.let { fetched ->
+            diskFile?.let { writeDiskCacheAtomic(it, fetched) }
+            assetCache.put(cacheKey, fetched)
+            return fetched
+        }
+
+        diskFile?.let { readDiskCache(it, 0L) }?.let { stale ->
+            assetCache.put(cacheKey, stale)
+            return stale
+        }
+
+        return readBundledAsset("notes_data/$safeRelPath").also { assetCache.put(cacheKey, it) }
+    }
+
+    private fun diskCacheFileFor(safeRelPath: String): File? = runCatching {
+        val root = File(context.cacheDir, CONTENT_CACHE_DIR)
+        val target = File(root, safeRelPath)
+        val rootCanon = root.canonicalPath
+        val targetCanon = target.canonicalPath
+        if (targetCanon.startsWith(rootCanon + File.separator)) target else null
+    }.getOrNull()
+
+    private fun readDiskCache(file: File, maxAgeMs: Long): String? {
+        if (!file.isFile || !file.canRead()) return null
+        if (maxAgeMs > 0L && (System.currentTimeMillis() - file.lastModified()) > maxAgeMs) return null
+        val len = file.length()
+        if (len <= 0L || len > MAX_CONTENT_BYTES) return null
+        return runCatching {
+            val text = file.readText(Charsets.UTF_8)
+            if (isValidJsonPayload(text)) {
+                text
+            } else {
+                file.delete()
+                null
+            }
+        }.getOrNull()
+    }
+
+    private fun writeDiskCacheAtomic(target: File, jsonText: String) {
+        val parent = target.parentFile ?: return
+        val tmp = File(parent, "${target.name}.tmp.${System.nanoTime()}")
+        try {
+            if (!parent.exists() && !parent.mkdirs()) return
+            tmp.writeText(jsonText, Charsets.UTF_8)
+            if (!tmp.renameTo(target)) {
+                if (target.exists()) target.delete()
+                if (!tmp.renameTo(target)) {
+                    tmp.delete()
+                }
+            }
+        } catch (_: Exception) {
+            tmp.delete()
+        }
+    }
+
+    private fun isValidJsonPayload(raw: String): Boolean {
+        var idx = 0
+        while (idx < raw.length && raw[idx].isWhitespace()) idx++
+        if (idx >= raw.length) return false
+        val first = raw[idx]
+        if (first != '{' && first != '[') return false
+        return try {
+            if (first == '{') JSONObject(raw) else JSONArray(raw)
+            true
+        } catch (_: Exception) {
+            false
+        }
+    }
+
+    private fun fetchRemoteContentJson(safeRelPath: String): String? {
+        val urlStr = "${AdminPanelManager.PHP_BASE_URL}/api/content/$safeRelPath"
+        if (!urlStr.startsWith("https://", ignoreCase = true)) return null
+        val conn = runCatching {
+            URL(urlStr).openConnection() as? HttpURLConnection
+        }.getOrNull() ?: return null
+        return try {
+            conn.requestMethod = "GET"
+            conn.instanceFollowRedirects = false
+            conn.connectTimeout = CONNECT_TIMEOUT_MS
+            conn.readTimeout = READ_TIMEOUT_MS
+            conn.setRequestProperty("Accept", "application/json")
+            if (conn.responseCode !in 200..299) return null
+            if (conn.contentLengthLong > MAX_CONTENT_BYTES) return null
+            val out = ByteArrayOutputStream()
+            conn.inputStream.use { input ->
+                val buf = ByteArray(8192)
+                var total = 0L
+                while (true) {
+                    val read = input.read(buf)
+                    if (read == -1) break
+                    total += read
+                    if (total > MAX_CONTENT_BYTES) return null
+                    out.write(buf, 0, read)
+                }
+            }
+            val body = out.toString(Charsets.UTF_8.name())
+            if (isValidJsonPayload(body)) body else null
+        } catch (_: Exception) {
+            null
+        } finally {
+            conn.disconnect()
+        }
+    }
+
+    private fun readBundledAsset(assetPath: String): String {
         context.assets.open(assetPath).use { stream ->
-            java.io.BufferedReader(java.io.InputStreamReader(stream, Charsets.UTF_8)).use { reader ->
+            BufferedReader(InputStreamReader(stream, Charsets.UTF_8)).use { reader ->
                 return reader.readText()
             }
         }

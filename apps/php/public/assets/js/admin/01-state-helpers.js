@@ -14,11 +14,13 @@ const SECTION_TITLES = {
   security: 'Security',
   ai: 'AI Console',
   builder: 'Page Builder',
+  'theme-tokens': 'Design Tokens',
   'theme-layout': 'Header, Footer & Nav',
   'theme-presets': 'Presets',
   'theme-css': 'Custom CSS',
   'bilingual-report': 'Bilingual Completeness',
   'import-provenance': 'Safe Import & Provenance',
+  'access-reviews': 'Access Reviews',
 };
 
 const CAP_DESC = {
@@ -77,9 +79,13 @@ const SECTION_TITLES_HI = {
   settings: 'सेटिंग्स',
   ai: 'AI कंसोल',
   builder: 'पेज बिल्डर',
+  'theme-tokens': 'डिज़ाइन टोकन',
+  'theme-layout': 'हेडर, फ़ुटर और नेव',
+  'theme-presets': 'प्रीसेट',
   'theme-css': 'कस्टम CSS',
   'bilingual-report': 'द्विभाषिक पूर्णता',
   'import-provenance': 'सुरक्षित आयात और उत्पत्ति',
+  'access-reviews': 'एक्सेस समीक्षा',
   search: 'Search',
   search_en: 'Search',
   search_hi: 'खोज',
@@ -114,9 +120,13 @@ const SECTION_TITLES_UR = {
   settings: 'سيٹنگز',
   ai: 'AI کنسول',
   builder: 'صفحہ بلڈر',
+  'theme-tokens': 'ڈیزائن ٹوکنز',
+  'theme-layout': 'ہیڈر، فوٹر اور نیویگیشن',
+  'theme-presets': 'پری سیٹس',
   'theme-css': 'کسٹم سی ایس ایس',
-  'bilingual-report': 'دو لسانیت کی mukammal',
+  'bilingual-report': 'دو لسانیت کی تکمیل',
   'import-provenance': 'محفوظ درآمد اور اصل',
+  'access-reviews': 'رسائی کا جائزہ',
   search: 'تلاش',
   search_en: 'تلاش',
   search_hi: 'تلاش',
@@ -1523,7 +1533,7 @@ const ADMIN_I18N = {
     online_indicator: 'ऑनलाइन · Online',
   },
   ur: {
-    groups: { Overview: 'جائزہ', Content: 'مواد', Community: 'bonsai', System: 'نظام' },
+    groups: { Overview: 'جائزہ', Content: 'مواد', Community: 'کمیونٹی', System: 'نظام' },
     newBtn: 'نیا',
     quick_chapters: 'باب کے نوٹس ترمیم کریں',
     quick_mcqs: 'MCQ بینک ٹیگ کریں',
@@ -1538,7 +1548,7 @@ const ADMIN_I18N = {
     visitPortal: 'پورٹل دیکھیں',
     breadcrumbPrefix: 'اڈمین /',
     users_status_active: 'فعال',
-    users_status_suspended: 'م BandsStopped',
+    users_status_suspended: 'معطل',
     confirm_btn: 'تصدیق کریں',
     theme_system: 'نظام',
     theme_light: 'روشن',
@@ -1550,9 +1560,9 @@ const ADMIN_I18N = {
     btn_edit: 'ترمیم کریں',
     btn_delete: 'حذف کریں',
     btn_open: 'کھولیں',
-    btn_manage: 'منagements کریں',
-    btn_password: 'پاسворд',
-    btn_reset: 'riešt',
+    btn_manage: 'انتظام کریں',
+    btn_password: 'پاسورڈ',
+    btn_reset: 'ری سیٹ',
     btn_retry: 'دوبارہ کوشش کریں',
     users_table_user: 'صارف',
     users_table_email: 'ای میل',
@@ -1603,12 +1613,12 @@ const ADMIN_I18N = {
     cms_title_hi: 'عنوان (ہندی)',
     cms_publish_status: 'شائع کرنے کی حالت',
     cms_status_published: 'شائع شدہ',
-    cms_status_draft: 'دستخط',
+    cms_status_draft: 'مسودہ',
     cms_status_in_review: 'جائزے میں',
-    cms_status_approved: 'مسترد',
+    cms_status_approved: 'منظور شدہ',
     cms_status_scheduled: 'محدد شدہ',
     cms_status_archived: 'محفوظ شدہ',
-    cms_status_trash: 'کچرہ دênes',
+    cms_status_trash: 'ردی کی ٹوکری',
     cms_publish_at: 'شائع کرنے کا وقت',
     cms_review_title: 'جائزہ ورک فلو',
     cms_review_assign: 'ریویور مقرر کریں',
@@ -1619,20 +1629,20 @@ const ADMIN_I18N = {
     cms_action_assign_reviewer: 'ریویور مقرر کریں',
     cms_action_add_comment: 'تبصرہ شامل کریں',
     cms_action_transition: 'حالت تبدیل کریں',
-    cms_action_schedule_publish: 'شائع کرنے کا Program کریں',
+    cms_action_schedule_publish: 'اشاعت کا شیڈول کریں',
     cms_action_unpublish: 'شائع کرنا منسوخ کریں',
     cms_review_saved: 'جائزہ کا عمل محفوظ ہو گیا',
     cms_review_error: 'جائزہ کا عمل ناکام رہا',
     mcq_qa_title: 'MCQ QA رپورٹ',
-    mcq_qa_desc: 'جواب کی کunci، وضاحت، دشواری، موضوع Mapping، اور ڈופلیکشن discover',
+    mcq_qa_desc: 'جواب کی کنجی، وضاحت، دشواری، موضوع میپنگ، اور ڈوپلیکیٹ کی جانچ',
     mcq_qa_run: 'QA رپورٹ چلائیں',
-    mcq_qa_approve: 'مسترد کریں',
+    mcq_qa_approve: 'منظور کریں',
     mcq_qa_reject: 'مسترد کریں',
-    mcq_qa_flag: 'flah لگوائیں',
-    mcq_qa_missing_answer_key: 'جواب کی کunci غائب',
+    mcq_qa_flag: 'نشان زد کریں',
+    mcq_qa_missing_answer_key: 'جواب کی کنجی غائب',
     mcq_qa_missing_explanation: 'وضاحت غائب',
     mcq_qa_missing_difficulty: 'دشواری غائب',
-    mcq_qa_missing_topic: 'موضوع mapping غائب',
+    mcq_qa_missing_topic: 'موضوع میپنگ غائب',
     mcq_qa_duplicate: 'ڈوپلیکٹ سوال',
     mcq_qa_fully_passed: 'مکمل QA پاس',
     mcq_qa_comment: 'QA تبصرہ',
@@ -1645,9 +1655,9 @@ const ADMIN_I18N = {
     cms_view_write: 'لکھیں',
     cms_view_split: 'تقسیم',
     cms_view_preview: 'پیش نظارہ',
-    cms_rte_bold: 'ibold',
-    cms_rte_italic: 'ایطالک',
-    cms_rte_h2: 'سر heading 2',
+    cms_rte_bold: 'موٹا',
+    cms_rte_italic: 'ترچھا',
+    cms_rte_h2: 'سرخی 2',
     cms_rte_h3: 'سر heading 3',
     cms_rte_formula: 'فارمولا',
     cms_rte_callout: 'callout',
@@ -2415,6 +2425,78 @@ function askConfirm(title, message, okLabel, onConfirm) {
   okBtn.textContent = okLabel || t('confirm_btn');
   confirmCallback = onConfirm;
   openModal('wpConfirmModal');
+}
+
+function askPrompt(title, message, opts = {}) {
+  return new Promise((resolve) => {
+    let modal = document.getElementById('wpPromptModal');
+    if (!modal) {
+      modal = el('div', {
+        id: 'wpPromptModal',
+        class: 'wp-modal',
+        hidden: true,
+        role: 'dialog',
+        'aria-modal': 'true',
+        'aria-labelledby': 'wpPromptTitle',
+      },
+        el('div', { class: 'wp-modal-backdrop', onclick: () => finish(null) }),
+        el('form', { id: 'wpPromptForm', class: 'wp-modal-card wp-stack' },
+          el('div', { class: 'wp-modal-head' },
+            el('h2', { id: 'wpPromptTitle' }),
+            el('button', { type: 'button', class: 'wp-modal-close', 'aria-label': 'Close modal', onclick: () => finish(null) }, svgIcon('x'))
+          ),
+          el('p', { id: 'wpPromptBody', class: 'wp-muted' }),
+          el('input', { id: 'wpPromptInput', type: 'text', class: 'wp-input', autocomplete: 'off' }),
+          el('div', { class: 'wp-row-end' },
+            el('button', { type: 'button', id: 'wpPromptCancelBtn', class: 'wp-btn wp-btn-ghost', text: t('users_cancel') || 'Cancel', onclick: () => finish(null) }),
+            el('button', { type: 'submit', id: 'wpPromptOkBtn', class: 'wp-btn wp-btn-primary', text: t('confirm_btn') || 'Submit' })
+          )
+        )
+      );
+      document.body.appendChild(modal);
+    }
+
+    const titleEl = document.getElementById('wpPromptTitle');
+    const bodyEl = document.getElementById('wpPromptBody');
+    const inputEl = document.getElementById('wpPromptInput');
+    const okBtn = document.getElementById('wpPromptOkBtn');
+    const formEl = document.getElementById('wpPromptForm');
+
+    titleEl.textContent = title || 'Input Required';
+    bodyEl.textContent = message || '';
+    inputEl.type = opts.type || 'text';
+    inputEl.value = opts.defaultValue != null ? String(opts.defaultValue) : '';
+    inputEl.placeholder = opts.placeholder || '';
+    inputEl.inputMode = opts.inputMode || 'text';
+    if (opts.maxLength) inputEl.maxLength = Number(opts.maxLength);
+    else inputEl.removeAttribute('maxlength');
+    okBtn.textContent = opts.okLabel || t('confirm_btn') || 'Submit';
+
+    let done = false;
+    function onKey(e) {
+      if (e.key === 'Escape') {
+        e.preventDefault();
+        finish(null);
+      }
+    }
+    function onSubmit(e) {
+      e.preventDefault();
+      finish(inputEl.value);
+    }
+    function finish(val) {
+      if (done) return;
+      done = true;
+      formEl.removeEventListener('submit', onSubmit);
+      modal.removeEventListener('keydown', onKey);
+      closeModal('wpPromptModal');
+      resolve(val);
+    }
+
+    formEl.addEventListener('submit', onSubmit);
+    modal.addEventListener('keydown', onKey);
+    openModal('wpPromptModal');
+    setTimeout(() => { inputEl.focus(); inputEl.select(); }, 30);
+  });
 }
 
 // ---- Mobile Drawer Helpers ----

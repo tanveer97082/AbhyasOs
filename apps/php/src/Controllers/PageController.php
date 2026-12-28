@@ -19,7 +19,7 @@ final class PageController
     public function render(string $page): never
     {
         Http::securityHeaders(true);
-        $allowed = ['dashboard', 'notes', 'flashcards', 'revision', 'cbt', 'analytics', 'feeds', 'team', 'settings', 'leaderboard', 'syllabus', 'print', 'admin'];
+        $allowed = ['dashboard', 'community', 'notes', 'flashcards', 'revision', 'cbt', 'analytics', 'feeds', 'team', 'settings', 'leaderboard', 'syllabus', 'print', 'admin'];
         $activePage = in_array($page, $allowed, true) ? $page : 'dashboard';
 
         $siteSettings = $this->loadSiteSettings();
@@ -41,6 +41,7 @@ final class PageController
         $teamCode = strtoupper(preg_replace('/[^A-Z0-9]/', '', strtoupper((string) ($_GET['team'] ?? ''))) ?? '');
 
         $pageTitle = match ($activePage) {
+            'community' => 'Community Chat — ' . $siteTitle,
             'notes' => 'Notes Reader — ' . $siteTitle,
             'flashcards' => 'Flashcards & Formula Pocket — ' . $siteTitle,
             'revision' => 'Quick Revision & Mistake Book — ' . $siteTitle,

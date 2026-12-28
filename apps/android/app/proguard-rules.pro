@@ -25,22 +25,22 @@
 -dontwarn com.google.mlkit.**
 
 # Minimal keeps for core app components (replace blanket keeps with entry-point keeps)
--keepclassmembers,includedescriptorclasses class com.bseb.revisionnotes.OfflineAiTutorEngine {
+-keepclassmembers,includedescriptorclasses class com.abhyasos.prep.OfflineAiTutorEngine {
     public *;
 }
--keepclassmembers,includedescriptorclasses class com.bseb.revisionnotes.MlKitOcrHelper {
+-keepclassmembers,includedescriptorclasses class com.abhyasos.prep.MlKitOcrHelper {
     public *;
 }
--keepclassmembers,includedescriptorclasses class com.bseb.revisionnotes.UrduOcrHelper {
+-keepclassmembers,includedescriptorclasses class com.abhyasos.prep.UrduOcrHelper {
     public *;
 }
--keepclassmembers,includedescriptorclasses class com.bseb.revisionnotes.PdfExportHelper {
+-keepclassmembers,includedescriptorclasses class com.abhyasos.prep.PdfExportHelper {
     public *;
 }
--keepclassmembers,includedescriptorclasses class com.bseb.revisionnotes.FloatingAiTutorService {
+-keepclassmembers,includedescriptorclasses class com.abhyasos.prep.FloatingAiTutorService {
     public *;
 }
--keepclassmembers,includedescriptorclasses class com.bseb.revisionnotes.FirebaseCommunityStore {
+-keepclassmembers,includedescriptorclasses class com.abhyasos.prep.FirebaseCommunityStore {
     public *;
 }
 

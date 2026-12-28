@@ -219,7 +219,10 @@
         updateBadge();
         applyTypeFilter();
         renderPocket();
-        setStatus('fcStatus', `Loaded ${allCards.length} cards from ${data.chapterTitle}.`, 'ok');
+        const chLabel = (ctx().getLang ? ctx().getLang() : 'en') === 'hi'
+          ? (data.chapterTitleHi || data.chapterTitle)
+          : (data.chapterTitle || data.chapterTitleHi);
+        setStatus('fcStatus', `Loaded ${allCards.length} cards from ${chLabel}.`, 'ok');
       } catch (err) {
         if (err && err.name === 'AbortError') return;
         stage.hidden = true;
@@ -424,7 +427,7 @@
         if (topics.length === 0) {
           const chRes = await api(`/api/chapter?class=${encodeURIComponent(cls)}&subject=${encodeURIComponent(subjId)}&id=1`, { signal }).catch(() => null);
           if (signal.aborted) return;
-          const ncertTopics = Array.isArray(chRes?.ncertTopics) ? chRes.ncertTopics : [];
+          const ncertTopics = Array.isArray(chRes?.chapter?.ncertTopics) ? chRes.chapter.ncertTopics : [];
           for (const t of ncertTopics) {
             if (!t || !t.id) continue;
             topics.push({
@@ -631,6 +634,7 @@
           body: {
             kind: 'pin',
             action: 'add',
+            class: getActiveClassTrack(),
             topicId: String(fd.get('topicId') || '').trim(),
             subjectId: String(fd.get('subjectId') || 'physics'),
             title: String(fd.get('title') || '').trim(),

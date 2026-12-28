@@ -26,6 +26,7 @@ function switchTab(tab) {
   else if (tab === 'security') loadSecurity();
   else if (tab === 'mcq-qa-report') loadContentMcqQaReport();
   else if (tab === 'builder') initBuilder();
+  else if (tab === 'theme-tokens' && typeof initThemeTokens === 'function') initThemeTokens();
   else if (tab === 'theme-layout' && typeof initThemeLayout === 'function') initThemeLayout();
   else if (tab === 'theme-presets' && typeof window.initPresets === 'function') window.initPresets();
   else if (tab === 'theme-css' && typeof initThemeCss === 'function') initThemeCss();

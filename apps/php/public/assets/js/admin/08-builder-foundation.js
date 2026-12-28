@@ -260,7 +260,7 @@
           chip.style.textAlign = 'center';
           chip.style.fontSize = '13px';
           chip.style.color = 'var(--wp-text)';
-          chip.textContent = escapeHtml(subj);
+          chip.textContent = subj;
           wrap.appendChild(chip);
         });
         wrap.setAttribute('data-widget-type', 'subjectgrid');
@@ -296,14 +296,14 @@
           q.style.fontWeight = '600';
           q.style.padding = '8px 10px';
           q.style.color = 'var(--wp-text)';
-          q.textContent = 'Q. ' + escapeHtml(pair.q);
+          q.textContent = 'Q. ' + pair.q;
           q.style.cursor = 'pointer';
           var a = document.createElement('div');
           a.className = 'wp-widget-faq-a';
           a.style.padding = '0 10px 10px';
           a.style.color = 'var(--wp-text-secondary)';
           a.style.fontSize = '13.5px';
-          a.textContent = 'A. ' + escapeHtml(pair.a);
+          a.textContent = 'A. ' + pair.a;
           a.style.display = 'none';
           q.addEventListener('click', function () {
             var shown = a.style.display === 'block';
@@ -366,6 +366,7 @@
     selectedId: null,
     previewSize: 'desktop',
     dirty: false,
+    expectedVersion: '',
     undoStack: [],
     redoStack: [],
     saveTimer: null,
@@ -457,7 +458,7 @@
     selectBlock(block.id);
     pushCommand(
       function () { builderState.widgets = prev.widgets; selectBlock(null); renderAll(); },
-      function () { builderState.widgets = JSON.parse(JSON.stringify(prev.widgets)).widgets; selectBlock(block.id); renderAll(); },
+      function () { builderState.widgets = JSON.parse(JSON.stringify(prev.widgets)); builderState.widgets.splice(index, 0, JSON.parse(JSON.stringify(block))); selectBlock(block.id); renderAll(); },
       t('builder_block_added')
     );
     renderAll();
@@ -492,9 +493,10 @@
     for (var k in patch) {
       if (patch.hasOwnProperty(k)) props[k] = patch[k];
     }
+    var nextWidgets = JSON.parse(JSON.stringify(builderState.widgets));
     pushCommand(
       function () { builderState.widgets = prev.widgets; renderAll(); },
-      function () { builderState.widgets = JSON.parse(JSON.stringify(prev.widgets)).widgets; renderAll(); },
+      function () { builderState.widgets = JSON.parse(JSON.stringify(nextWidgets)); renderAll(); },
       'Update block'
     );
     renderAll();
@@ -518,8 +520,8 @@
         renderAll();
       },
       function () {
-        builderState.widgets = JSON.parse(JSON.stringify(prev.widgets)).widgets;
-        builderState.widgets.splice(idx, 0, JSON.parse(JSON.stringify(removed)));
+        builderState.widgets = JSON.parse(JSON.stringify(prev.widgets));
+        builderState.widgets.splice(idx, 1);
         if (builderState.selectedId === id) builderState.selectedId = null;
         renderAll();
       },
@@ -536,9 +538,10 @@
     var block = builderState.widgets[fromIndex];
     builderState.widgets.splice(fromIndex, 1);
     builderState.widgets.splice(toIndex, 0, block);
+    var nextWidgets = JSON.parse(JSON.stringify(builderState.widgets));
     pushCommand(
       function () { builderState.widgets = prev.widgets; renderAll(); },
-      function () { builderState.widgets = JSON.parse(JSON.stringify(prev.widgets)).widgets; renderAll(); },
+      function () { builderState.widgets = JSON.parse(JSON.stringify(nextWidgets)); renderAll(); },
       'Reorder block'
     );
     renderAll();
@@ -718,21 +721,87 @@
     var isPublish = opts.publish === true;
     var actionBtn = isPublish ? refs.publishBtn : btn;
     if (actionBtn) setBtnBusy(actionBtn, true);
-    api('/api/v1/builder', {
-      method: 'POST',
-      body: {
+    var body = {
+      version: builderState.version,
+      page: builderState.page,
+      draft: !isPublish,
+      layout: {
         version: builderState.version,
         page: builderState.page,
-        layout: builderState.widgets,
+        widgets: builderState.widgets,
       },
+    };
+    if (builderState.expectedVersion) {
+      body.expectedVersion = builderState.expectedVersion;
+    }
+    api('/api/v1/builder', {
+      method: 'POST',
+      body: body,
     }).then(function (data) {
       if (actionBtn) setBtnBusy(actionBtn, false);
+      var b = data && data.builder ? data.builder : {};
+      if (b.layoutVersion !== undefined && b.layoutVersion !== null) {
+        builderState.expectedVersion = String(b.layoutVersion);
+      } else if (b.revisionId) {
+        builderState.expectedVersion = String(b.revisionId);
+      }
       setDirty(false);
       showToast(isPublish ? t('builder_published') : t('builder_saved'), 'ok');
-      if (opts.onSuccess) opts.onSuccess();
+      if (opts.onSuccess) opts.onSuccess(data);
     }).catch(function (err) {
       if (actionBtn) setBtnBusy(actionBtn, false);
-      showToast(isPublish ? t('builder_publish_failed') : t('builder_save_failed'), 'error');
+      showToast((err && err.message) || (isPublish ? t('builder_publish_failed') : t('builder_save_failed')), 'error');
+    });
+  }
+
+  function showRevisionsDialog() {
+    api('/api/v1/builder/revisions', { method: 'GET' }).then(function (data) {
+      var revisions = Array.isArray(data && data.revisions) ? data.revisions : [];
+      if (revisions.length === 0) {
+        showToast(t('builder_revision_none') || 'No revisions yet.', 'info');
+        return;
+      }
+      var sel = el('select', { class: 'wp-select', 'aria-label': 'Select builder revision' });
+      revisions.forEach(function (rev) {
+        var label = (rev.status || 'saved') + ' · v' + (rev.layoutVersion ?? '?') + ' · ' + String(rev.savedAt || '').slice(0, 19);
+        sel.appendChild(el('option', { value: String(rev.revisionId || ''), text: label }));
+      });
+      var wrap = el('div', { class: 'wp-stack' },
+        el('p', { class: 'wp-muted', text: 'Select a revision snapshot to restore into the builder:' }),
+        sel
+      );
+      askConfirm(t('builder_revisions') || 'Revision History', '', 'Restore', function () {
+        var revId = sel.value;
+        if (!revId) return;
+        api('/api/v1/builder/restore', {
+          method: 'POST',
+          body: { revisionId: revId },
+        }).then(function (res) {
+          var b = res && res.builder ? res.builder : {};
+          var layout = b.layout || null;
+          if (layout && Array.isArray(layout.widgets)) {
+            builderState.widgets = layout.widgets.map(function (w) {
+              return { id: w.id || newBlockId(), type: w.type || 'richtext', props: w.props || {} };
+            });
+            builderState.selectedId = builderState.widgets.length ? builderState.widgets[0].id : null;
+          }
+          if (b.revisionId) builderState.expectedVersion = String(b.revisionId);
+          setDirty(false);
+          persistLocal();
+          renderAll();
+          showToast('Builder restored from revision.', 'ok');
+        }).catch(function (err) {
+          showToast((err && err.message) || t('builder_save_failed'), 'error');
+        });
+      });
+      var modalBody = document.getElementById('wpConfirmBody');
+      if (modalBody) {
+        clearChildren(modalBody);
+        modalBody.appendChild(wrap);
+        sel.focus();
+      }
+    }).catch(function (err) {
+      showToast((err && err.message) || 'Failed to load revisions.', 'error');
     });
   }
 
@@ -783,14 +852,26 @@
         showToast(t('builder_template_no_templates'), 'info');
         return;
       }
-      var items = templates.map(function (t) {
-        return t.name + ' [' + t.category + ']';
+      var sel = el('select', { class: 'wp-select', 'aria-label': 'Select template to apply' });
+      templates.forEach(function (tmpl) {
+        sel.appendChild(el('option', {
+          value: String(tmpl.templateId || ''),
+          text: String(tmpl.name || tmpl.templateId) + ' [' + String(tmpl.category || 'general') + ']',
+        }));
       });
-      // Simple list dialog via confirm with first template for now (can be enhanced)
-      var tmpl = templates[0];
+      var wrap = el('div', { class: 'wp-stack' },
+        el('p', { class: 'wp-muted', text: 'Choose a template to apply to the canvas:' }),
+        sel
+      );
       askConfirm(t('builder_template_apply_confirm'), '', t('builder_template_apply'), function () {
-        applyTemplateFromServer(tmpl.templateId);
+        if (sel.value) applyTemplateFromServer(sel.value);
       });
+      var modalBody = document.getElementById('wpConfirmBody');
+      if (modalBody) {
+        clearChildren(modalBody);
+        modalBody.appendChild(wrap);
+        sel.focus();
+      }
     }).catch(function () {
       showToast(t('builder_save_failed'), 'error');
     });
@@ -803,17 +884,34 @@
         showToast(t('builder_template_no_templates'), 'info');
         return;
       }
-      var tmpl = templates[0];
+      var sel = el('select', { class: 'wp-select', 'aria-label': 'Select template to delete' });
+      templates.forEach(function (tmpl) {
+        sel.appendChild(el('option', {
+          value: String(tmpl.templateId || ''),
+          text: String(tmpl.name || tmpl.templateId) + ' [' + String(tmpl.category || 'general') + ']',
+        }));
+      });
+      var wrap = el('div', { class: 'wp-stack' },
+        el('p', { class: 'wp-muted', text: 'Choose a template to permanently delete:' }),
+        sel
+      );
       askConfirm('Delete template?', '', t('builder_template_delete'), function () {
+        if (!sel.value) return;
         api('/api/v1/builder/template/delete', {
           method: 'POST',
-          body: { templateId: tmpl.templateId },
+          body: { templateId: sel.value },
         }).then(function () {
           showToast(t('builder_template_deleted'), 'ok');
         }).catch(function () {
           showToast(t('builder_save_failed'), 'error');
         });
       });
+      var modalBody = document.getElementById('wpConfirmBody');
+      if (modalBody) {
+        clearChildren(modalBody);
+        modalBody.appendChild(wrap);
+        sel.focus();
+      }
     }).catch(function () {
       showToast(t('builder_save_failed'), 'error');
     });
@@ -845,10 +943,23 @@
 
   // ---- Sub-phase 5.6 — Consistent rendering (server layout fetch) ----
   function fetchLayoutFromServer() {
+    var hasLocal = false;
+    try { hasLocal = localStorage.getItem(BUILDER_STORAGE_KEY) !== null; } catch { hasLocal = false; }
+    if (builderState.dirty || hasLocal) {
+      return;
+    }
     api('/api/v1/builder').then(function (data) {
       var b = data && data.builder ? data.builder : {};
       var layout = b.layout || null;
+      if (builderState.dirty) return;
       if (layout && Array.isArray(layout.widgets)) {
+        builderState.version = layout.version || BUILDER_VERSION;
+        builderState.page = layout.page || 'home';
+        if (layout.layoutVersion !== undefined && layout.layoutVersion !== null) {
+          builderState.expectedVersion = String(layout.layoutVersion);
+        } else if (layout.revisionId) {
+          builderState.expectedVersion = String(layout.revisionId);
+        }
         builderState.widgets = layout.widgets.map(function (w) {
           return { id: w.id || newBlockId(), type: w.type || 'richtext', props: w.props || {} };
         });
@@ -882,10 +993,15 @@
       var b = data && data.builder ? data.builder : {};
       var layout = b.layout || null;
       if (layout && Array.isArray(layout.widgets)) {
-        // Only take server layout if localStorage is empty (server wins on first load).
+        if (layout.layoutVersion !== undefined && layout.layoutVersion !== null) {
+          builderState.expectedVersion = String(layout.layoutVersion);
+        } else if (layout.revisionId) {
+          builderState.expectedVersion = String(layout.revisionId);
+        }
+        // Only take server layout if localStorage is empty and canvas is not dirty.
         var hasLocal = false;
         try { hasLocal = localStorage.getItem(BUILDER_STORAGE_KEY) !== null; } catch { hasLocal = false; }
-        if (!hasLocal) {
+        if (!hasLocal && !builderState.dirty) {
           builderState.version = layout.version || BUILDER_VERSION;
           builderState.page = layout.page || 'home';
           builderState.widgets = layout.widgets.map(function (w) { return { id: w.id || newBlockId(), type: w.type || 'richtext', props: w.props || {} }; });
@@ -893,11 +1009,9 @@
         }
       }
       renderAll();
-      fetchLayoutFromServer();
     }).catch(function () {
       // Server unavailable — fall back to localStorage/default already loaded.
       renderAll();
-      fetchLayoutFromServer();
     });
   }
 
@@ -940,11 +1054,13 @@
     headRight.appendChild(refs.undoBtn);
     headRight.appendChild(refs.redoBtn);
 
-    // Save / Publish
-    refs.saveBtn = el('button', { type: 'button', class: 'wp-btn wp-btn-primary', 'data-bw-save': '1', text: t('builder_save') });
+    // Save / Publish / Revisions
+    refs.saveBtn = el('button', { type: 'button', class: 'wp-btn wp-btn-primary', 'data-bw-save': '1', text: 'Save Draft' });
     refs.saveBtn.addEventListener('click', function () { saveToServer({ publish: false }); });
     refs.publishBtn = el('button', { type: 'button', class: 'wp-btn', 'data-bw-publish': '1', text: t('builder_publish') });
     refs.publishBtn.addEventListener('click', function () { saveToServer({ publish: true }); });
+    refs.revisionsBtn = el('button', { type: 'button', class: 'wp-btn wp-btn-ghost', 'data-bw-revisions': '1', text: t('builder_revisions') || 'Revisions' });
+    refs.revisionsBtn.addEventListener('click', showRevisionsDialog);
     refs.templateSaveBtn = el('button', { type: 'button', class: 'wp-btn wp-btn-ghost', 'data-bw-template-save': '1', text: t('builder_template_save') });
     refs.templateSaveBtn.addEventListener('click', showTemplateSaveDialog);
     refs.templateApplyBtn = el('button', { type: 'button', class: 'wp-btn wp-btn-ghost', 'data-bw-template-apply': '1', text: t('builder_template_apply') });
@@ -953,6 +1069,7 @@
     refs.templateDeleteBtn.addEventListener('click', showTemplateDeleteDialog);
     headRight.appendChild(refs.saveBtn);
     headRight.appendChild(refs.publishBtn);
+    headRight.appendChild(refs.revisionsBtn);
     headRight.appendChild(refs.templateSaveBtn);
     headRight.appendChild(refs.templateApplyBtn);
     headRight.appendChild(refs.templateDeleteBtn);

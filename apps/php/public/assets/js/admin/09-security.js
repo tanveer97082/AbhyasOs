@@ -92,14 +92,20 @@ async function loadSecurity() {
     }
   }
 
-  revokeOthersBtn?.addEventListener('click', async () => {
-    if (!confirm('Revoke all other active sessions for your account? You will stay signed in on this device.')) return;
-    revokeOthersBtn.disabled = true;
-    try {
-      await api('/api/admin/staff/sessions/revoke', { method: 'POST', body: { revokeAllOthers: true } });
-      toast('All other sessions revoked.', 'ok');
-      renderSessions();
-    } catch (err) { toast(err.message, 'error'); } finally { revokeOthersBtn.disabled = false; }
+  revokeOthersBtn?.addEventListener('click', () => {
+    askConfirm(
+      'Revoke Other Sessions',
+      'Revoke all other active sessions for your account? You will stay signed in on this device.',
+      'Revoke',
+      async () => {
+        revokeOthersBtn.disabled = true;
+        try {
+          await api('/api/admin/staff/sessions/revoke', { method: 'POST', body: { revokeAllOthers: true } });
+          toast('All other sessions revoked.', 'ok');
+          renderSessions();
+        } catch (err) { toast(err.message, 'error'); } finally { revokeOthersBtn.disabled = false; }
+      }
+    );
   });
 
   renderSessions();

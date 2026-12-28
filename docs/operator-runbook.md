@@ -24,7 +24,7 @@
 ### Preflight
 1. Run `npm run test:critical-flows`, `test:contracts`, `test:cross-platform` against staging.
 2. Confirm `php -l` passes on all changed PHP files.
-3. Confirm the 11.5 checkbox is `[x]` in `docs/upgradation-plan.md` (this phase complete).
+3. Run `pnpm run docs:review` to confirm all operational and interface docs are present.
 4. Check maintenance mode flag (`site_settings.maintenance_mode`) is not set, or schedule a maintenance window.
 5. Review release notes (`docs/release-notes-template.md`) for migration steps and deprecations.
 

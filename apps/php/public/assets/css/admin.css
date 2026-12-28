@@ -1338,6 +1338,11 @@ input[type="color"].wp-token-input { width: 34px; height: 38px; padding: 0; bord
 .wp-theme-css-size { font-size: 12px; font-weight: 700; color: var(--wp-muted, #64748b); white-space: nowrap; }
 .wp-theme-css-size.is-over, #wpThemeCssSizeMirror.is-over { color: var(--wp-danger); }
 .wp-theme-css-preview { border: 1px solid var(--wp-border-strong, #e2e8f0); border-radius: var(--wp-radius-lg, 14px); overflow: hidden; background: #ffffff; }
+.wp-media-thumb { width: 42px; height: 42px; object-fit: cover; border-radius: 6px; border: 1px solid var(--wp-border); flex-shrink: 0; background: var(--wp-surface-sub); }
+.wp-media-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 10px; }
+.wp-media-card-grid { display: flex; flex-direction: column; gap: 6px; padding: 10px; border: 1px solid var(--wp-border); border-radius: var(--wp-radius, 8px); background: var(--wp-surface); }
+.wp-media-card-grid .wp-media-thumb { width: 100%; height: 110px; }
+.wp-media-card-grid .wp-toolbar { flex-wrap: wrap; gap: 4px; }
 .wp-theme-css-preview .tp-page { min-height: 340px; }
 
 /* Preview page shell (renders with --tt-* vars applied on .tp-page) */

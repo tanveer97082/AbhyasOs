@@ -8,12 +8,23 @@ const CMD_PALETTE_TARGETS = [
   { id: 'chapters', icon: 'chapters', hint: 'Content · Notes' },
   { id: 'search', icon: 'search', hint: 'Search all content' },
   { id: 'users', icon: 'users', hint: 'Community · Roles' },
+  { id: 'access-reviews', icon: 'shield', hint: 'Community · Grants' },
   { id: 'settings', icon: 'settings', hint: 'System' },
+  { id: 'security', icon: 'shield', hint: 'System · MFA & sessions' },
+  { id: 'ai', icon: 'ai', hint: 'System · AI Console' },
+  { id: 'builder', icon: 'layout', hint: 'System · Page Builder' },
+  { id: 'theme-tokens', icon: 'appearance', hint: 'System · Design Tokens' },
+  { id: 'theme-layout', icon: 'layout', hint: 'System · Header & Nav' },
+  { id: 'theme-presets', icon: 'appearance', hint: 'System · Theme Presets' },
+  { id: 'theme-css', icon: 'code', hint: 'System · Custom CSS' },
   { id: 'feeds', icon: 'feeds', hint: 'Content · Notices' },
   { id: 'mcqs', icon: 'mcqs', hint: 'Content · Question bank' },
+  { id: 'mcq-qa-report', icon: 'mcq-qa-report', hint: 'Content · QA Report' },
   { id: 'media', icon: 'media', hint: 'Content · Ebooks' },
   { id: 'teams', icon: 'teams', hint: 'Community · Batches' },
   { id: 'reports', icon: 'reports', hint: 'Community · Moderation' },
+  { id: 'bilingual-report', icon: 'bilingual-report', hint: 'Community · Bilingual' },
+  { id: 'import-provenance', icon: 'upload', hint: 'Community · Import' },
   { id: 'appearance', icon: 'appearance', hint: 'System · Flags' },
   { id: 'tools', icon: 'tools', hint: 'System · Backup' },
 ];
@@ -123,7 +134,7 @@ function cmdPaletteOpen() {
 }
 
 function cmdPaletteClose() {
-  if (!cmdPaletteOpen) return;
+  if (!cmdPaletteIsOpen) return;
   const palette = document.getElementById('wpCmdPalette');
   if (palette) palette.hidden = true;
   cmdPaletteIsOpen = false;

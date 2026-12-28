@@ -4,6 +4,7 @@ import android.content.Intent
 import android.content.res.ColorStateList
 import android.graphics.Color
 import android.graphics.drawable.GradientDrawable
+import android.net.Uri
 import android.util.Log
 import android.view.HapticFeedbackConstants
 import android.view.View
@@ -430,7 +431,7 @@ internal fun MainActivity.setupBottomNavigation() {
  * Returns the active WebView whose in-page navigation history should participate in back navigation.
  */
 internal fun MainActivity.activeTabWebViewForBack(): WebView? = when (activeTabId) {
-    R.id.nav_dashboard -> dashboardWebView
+    R.id.nav_dashboard, R.id.nav_community -> dashboardWebView
     R.id.nav_revision -> revisionWebView
     R.id.nav_notes -> if (notesMode == NotesMode.A4_NOTES && notesLevel == NotesLevel.READER) notesWebView else null
     else -> null
@@ -546,7 +547,7 @@ internal fun MainActivity.setupBackHandler() {
 internal fun MainActivity.switchTab(tabId: Int) {
     runOnUiThread {
         if (isFinishing || isDestroyed) return@runOnUiThread
-        if (tabId !in setOf(R.id.nav_dashboard, R.id.nav_notes, R.id.nav_revision, R.id.nav_tests)) return@runOnUiThread
+        if (tabId !in setOf(R.id.nav_dashboard, R.id.nav_notes, R.id.nav_revision, R.id.nav_tests, R.id.nav_community)) return@runOnUiThread
         isDirectExamFromDashboard = false
     if (isFullScreenReading && tabId != R.id.nav_notes) {
         toggleFullScreenReadingMode(false)
@@ -555,7 +556,9 @@ internal fun MainActivity.switchTab(tabId: Int) {
     updateTopBarVisibility()
     updateKeepScreenAwake()
     updateBackCallbackState()
-    binding.dashboardWebViewContainer.visibility = if (tabId == R.id.nav_dashboard) View.VISIBLE else View.GONE
+    // Show dashboard WebView for both Dashboard and Community tabs; hide for others.
+    binding.dashboardWebViewContainer.visibility =
+        if (tabId == R.id.nav_dashboard || tabId == R.id.nav_community) View.VISIBLE else View.GONE
     binding.notesTabContainer.visibility = if (tabId == R.id.nav_notes) View.VISIBLE else View.GONE
     binding.revisionTabContainer.visibility = if (tabId == R.id.nav_revision) View.VISIBLE else View.GONE
     binding.testsTabContainer.visibility = if (tabId == R.id.nav_tests) View.VISIBLE else View.GONE
@@ -571,9 +574,33 @@ internal fun MainActivity.switchTab(tabId: Int) {
 
     when (tabId) {
         R.id.nav_dashboard -> {
-            loadDashboardPortal()
-            if (dashboardWebViewReady) {
-                dashboardWebView?.evaluateJavascript("if (window.refreshDashboard) window.refreshDashboard();", null)
+            val currentUri = dashboardWebView?.url?.let { runCatching { Uri.parse(it) }.getOrNull() }
+            val onDashboardAsset = currentUri?.host.equals(APP_ASSETS_HOST, ignoreCase = true)
+            if (dashboardWebView != null && !onDashboardAsset) {
+                dashboardPortalLoaded = false
+                dashboardWebViewReady = false
+                loadDashboardPortal()
+            } else {
+                loadDashboardPortal()
+                if (dashboardWebViewReady) {
+                    dashboardWebView?.evaluateJavascript("if (window.refreshDashboard) window.refreshDashboard();", null)
+                }
+            }
+        }
+        R.id.nav_community -> {
+            ensureDashboardWebView()?.let { wv ->
+                val communityUrl = "${AdminPanelManager.PHP_BASE_URL}/community"
+                val currentUri = wv.url?.let { runCatching { Uri.parse(it) }.getOrNull() }
+                val onCommunity = currentUri?.host.equals("abhyasos.dpdns.org", ignoreCase = true) &&
+                    (currentUri?.path == "/community" || currentUri?.path == "/community/")
+                if (!onCommunity) {
+                    dashboardPortalLoaded = false
+                    dashboardWebViewReady = false
+                    recordTrustedWebViewUrl(wv, communityUrl)
+                    wv.loadUrl(communityUrl)
+                } else if (dashboardWebViewReady) {
+                    wv.evaluateJavascript("if (window.communityPageLoaded) window.communityPageLoaded();", null)
+                }
             }
         }
         R.id.nav_notes -> {

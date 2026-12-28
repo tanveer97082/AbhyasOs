@@ -183,7 +183,7 @@
         </FrameLayout>
     </FrameLayout>
 
-    <!-- Clean 4-Tab Bottom Navigation Bar -->
+    <!-- Clean 5-Tab Bottom Navigation Bar -->
     <com.google.android.material.bottomnavigation.BottomNavigationView
         android:id="@+id/bottomNav"
         android:layout_width="match_parent"

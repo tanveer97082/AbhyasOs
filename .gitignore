@@ -1,6 +1,7 @@
 # Gradle & Android build outputs
 android/.gradle/
 android/build/
+apps/android/.gradle/
 apps/android/app/build/
 android/local.properties
 android/keystore.properties
@@ -40,6 +41,8 @@ apps/php/database/*.sqlite-shm
 apps/php/database/.jwt_secret
 apps/php/database/cache/
 apps/php/database/backups/
+apps/php/data/cache/
+apps/php/data/sessions/
 apps/php/public/uploads/*
 !apps/php/public/uploads/.gitkeep
 

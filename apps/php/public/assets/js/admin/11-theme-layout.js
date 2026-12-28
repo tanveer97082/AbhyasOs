@@ -101,6 +101,7 @@ function renderThemeLayout() {
   
   clear(root);
   
+  var canSave = typeof can === 'function' && can('settings.save');
   // Determine which group is being edited (from URL hash or default to header)
   const hashGroup = window.location.hash.replace('#', '') || 'header';
   const allowedGroups = ['header', 'footer', 'navigation', 'cta'];
@@ -151,50 +152,57 @@ function renderThemeLayout() {
           'data-group': 'header',
           onclick: function() { switchLayoutGroup('header'); },
           'data-active': (group === 'header') ? 'true' : 'false'
-        }, 'Header', el('svg', { class: 'wp-svg wp-svg-xs' }, '<line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>')),
+        }, 'Header'),
         el('button', {
           type: 'button',
           class: 'wp-btn wp-btn-sm wp-btn-outline',
           'data-group': 'footer',
           onclick: function() { switchLayoutGroup('footer'); },
           'data-active': (group === 'footer') ? 'true' : 'false'
-        }, 'Footer', el('svg', { class: 'wp-svg wp-svg-xs' }, '<line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>')),
+        }, 'Footer'),
         el('button', {
           type: 'button',
           class: 'wp-btn wp-btn-sm wp-btn-outline',
           'data-group': 'navigation',
           onclick: function() { switchLayoutGroup('navigation'); },
           'data-active': (group === 'navigation') ? 'true' : 'false'
-        }, 'Navigation', el('svg', { class: 'wp-svg wp-svg-xs' }, '<line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>')),
+        }, 'Navigation'),
         el('button', {
           type: 'button',
           class: 'wp-btn wp-btn-sm wp-btn-outline',
           'data-group': 'cta',
           onclick: function() { switchLayoutGroup('cta'); },
           'data-active': (group === 'cta') ? 'true' : 'false'
-        }, 'CTA', el('svg', { class: 'wp-svg wp-svg-xs' }, '<line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18/>')),
+        }, 'CTA'),
+        el('button', {
+          type: 'button',
+          class: 'wp-btn wp-btn-sm wp-btn-primary',
+          id: 'wpThemeLayoutSaveBtn',
+          disabled: !canSave,
+          onclick: saveThemeLayout
+        }, t('theme_layout_save') || 'Save Draft'),
         // Global publish/reset/draft buttons
         el('button', {
           type: 'button',
           class: 'wp-btn wp-btn-sm wp-btn-outline',
           'data-action': 'publish-selected',
-          disabled: themeLayoutSource !== 'draft',
+          disabled: !canSave || themeLayoutSource !== 'draft',
           onclick: publishLayoutGroup
-        }, t('theme_preview_publish'), el('svg', { class: 'wp-svg wp-svg-sm' }, '<polyline points="20 6 9 17 4 12"/>')),
+        }, t('theme_preview_publish')),
         el('button', {
           type: 'button',
           class: 'wp-btn wp-btn-sm wp-btn-outline',
           'data-action': 'reset-draft-selected',
-          disabled: !themeLayoutDraftPerGroup[group],
+          disabled: !canSave || !themeLayoutDraftPerGroup[group],
           onclick: resetLayoutGroupDraft
-        }, t('theme_preview_reset_draft'), el('svg', { class: 'wp-svg wp-svg-sm' }, '<polyline points="20 6 9 17 4 12"/>')),
+        }, t('theme_preview_reset_draft')),
         el('button', {
           type: 'button',
           class: 'wp-btn wp-btn-sm wp-btn-outline',
           'data-action': 'discard-selected',
-          disabled: !themeLayoutDraftPerGroup[group],
+          disabled: !canSave || !themeLayoutDraftPerGroup[group],
           onclick: discardLayoutGroup
-        }, t('theme_preview_discard'), el('svg', { class: 'wp-svg wp-svg-sm' }, '<x>')),
+        }, t('theme_preview_discard')),
       ),
       el('div', { class: 'wp-toolbar' },
         el('span', { class: 'wp-badge ' + sourceClass, text: sourceLabel }),
@@ -207,7 +215,7 @@ function renderThemeLayout() {
   ));
   
   // Initialize color pickers, URL inputs, etc.
-  initThemeLayoutInputs(group);
+  if (typeof initThemeLayoutInputs === 'function') initThemeLayoutInputs(group);
   syncThemeLayoutDirty();
 }
 
@@ -231,19 +239,19 @@ function buildThemeLayoutForm(group) {
     var errMsg = themeLayoutErrors[errPath];
     
     if (field.type === 'url') {
-      fields.push(buildUrlInput(key, value, errMsg, errPath));
+      fields.push(buildUrlInput(group, key, value, errMsg, errPath));
     } else if (field.type === 'string') {
-      fields.push(buildStringInput(key, value, errMsg, errPath, field.max));
+      fields.push(buildStringInput(group, key, value, errMsg, errPath, field.max));
     } else if (field.type === 'boolean') {
-      fields.push(buildToggleInput(key, value, errMsg, errPath));
+      fields.push(buildToggleInput(group, key, value, errMsg, errPath));
     } else if (field.type === 'length') {
-      fields.push(buildLengthInput(key, value, errMsg, errPath, field.constraints));
+      fields.push(buildLengthInput(group, key, value, errMsg, errPath, field.constraints));
     } else if (field.type === 'color') {
-      fields.push(buildColorInput(key, value, errMsg, errPath));
+      fields.push(buildColorInput(group, key, value, errMsg, errPath));
     } else if (field.type === 'array') {
-      fields.push(buildArrayInput(key, value, errMsg, errPath, field.itemSchema));
+      fields.push(buildArrayInput(group, key, value, errMsg, errPath, field.itemSchema));
     } else if (field.type === 'enum') {
-      fields.push(buildEnumInput(key, value, errMsg, errPath, field.enum));
+      fields.push(buildEnumInput(group, key, value, errMsg, errPath, field.enum));
     }
   }
   
@@ -260,21 +268,21 @@ function buildThemeLayoutForm(group) {
       var cerrMsg = themeLayoutErrors[cerrPath];
       
       if (cfield.type === 'string') {
-        ctaFields.push(buildStringInput(ckey, cvalue, cerrMsg, ccerrPath, cfield.max));
+        ctaFields.push(buildStringInput('navigation-cta', ckey, cvalue, cerrMsg, cerrPath, cfield.max));
       } else if (cfield.type === 'enum') {
-        ctaFields.push(buildEnumInput(ckey, cvalue, cerrMsg, ccerrPath, cfield.enum));
+        ctaFields.push(buildEnumInput('navigation-cta', ckey, cvalue, cerrMsg, cerrPath, cfield.enum));
       }
     }
     fields.push(el('div', { class: 'wp-field' },
-      el('label', { text: ctaSpec.label }),
+      el('label', { text: 'CTA' }),
       el('div', { class: 'wp-field-value' }, ctaFields)
     ));
   }
   
-  return fields;
+  return el('div', { class: 'wp-stack', id: 'wpThemeLayoutForm' }, ...fields);
 }
 
-function buildUrlInput(key, value, errMsg, errPath) {
+function buildUrlInput(group, key, value, errMsg, errPath) {
   var input = el('input', {
     class: 'wp-token-input',
     id: 'wp-layout-' + group + '-' + key,
@@ -294,7 +302,7 @@ function buildUrlInput(key, value, errMsg, errPath) {
   return input;
 }
 
-function buildStringInput(key, value, errMsg, errPath, maxLength) {
+function buildStringInput(group, key, value, errMsg, errPath, maxLength) {
   var input = el('input', {
     class: 'wp-token-input',
     id: 'wp-layout-' + group + '-' + key,
@@ -315,7 +323,7 @@ function buildStringInput(key, value, errMsg, errPath, maxLength) {
   return input;
 }
 
-function buildToggleInput(key, value, errMsg, errPath) {
+function buildToggleInput(group, key, value, errMsg, errPath) {
   var input = el('input', {
     class: 'wp-switch',
     id: 'wp-layout-' + group + '-' + key,
@@ -341,7 +349,7 @@ function buildToggleInput(key, value, errMsg, errPath) {
   return wrap;
 }
 
-function buildLengthInput(key, value, errMsg, errPath, constraints) {
+function buildLengthInput(group, key, value, errMsg, errPath, constraints) {
   var min = constraints && constraints.min !== undefined ? constraints.min : 0;
   var max = constraints && constraints.max !== undefined ? constraints.max : 1000;
   var unit = constraints && constraints.unit ? constraints.unit : 'px';
@@ -379,7 +387,7 @@ function buildLengthInput(key, value, errMsg, errPath, constraints) {
   return wrap;
 }
 
-function buildColorInput(key, value, errMsg, errPath) {
+function buildColorInput(group, key, value, errMsg, errPath) {
   var input = el('input', {
     class: 'wp-token-input',
     id: 'wp-layout-' + group + '-' + key,
@@ -402,38 +410,9 @@ function buildColorInput(key, value, errMsg, errPath) {
   return wrap;
 }
 
-function buildArrayInput(key, value, errMsg, errPath, itemSchema) {
-  var items = value || [];
+function buildArrayInput(group, key, value, errMsg, errPath, itemSchema) {
+  var items = Array.isArray(value) ? value : [];
   var rows = [];
-  
-  // Add row template
-  var addRow = function() {
-    var row = [];
-    for (var sk in itemSchema) {
-      if (!Object.prototype.hasOwnProperty.call(itemSchema, sk)) continue;
-      var ischema = itemSchema[sk];
-      var input = el('input', {
-        class: 'wp-token-input',
-        'data-group': group + '-item-' + key + '-' + sk,
-        'data-key': sk,
-        'data-type': ischema.type || 'string',
-        value: (ischema.type === 'url' ? '' : (ischa.type === 'string' ? '' : ''))
-      });
-      row.push(el('div', { class: 'wp-field' },
-        el('span', { class: 'wp-field-label', text: sk }),
-        input
-      ));
-    }
-    var removeBtn = el('button', {
-      type: 'button',
-      class: 'wp-btn wp-btn-danger wp-btn-xs',
-      onclick: function() { removeItem(key, rowIndex); },
-      title: 'Remove row'
-    }, '×');
-    rows.push(el('div', { class: 'wp-row' }, row.push(removeBtn)));
-  };
-  
-  // Simplified: just show existing rows as inputs
   for (var i = 0; i < items.length; i++) {
     var item = items[i] || {};
     var rowInputs = [];
@@ -449,16 +428,15 @@ function buildArrayInput(key, value, errMsg, errPath, itemSchema) {
         value: val
       }));
     }
-    rows.push(el('div', { class: 'wp-row' }, rowInputs));
+    rows.push(el('div', { class: 'wp-row' }, ...rowInputs));
   }
-  
-  return el('div', null,
-    el('p', { class: 'wp-muted' }, t('theme_layout_links_label')),
+  return el('div', { class: 'wp-stack' },
+    el('p', { class: 'wp-muted', text: t('theme_layout_links_label') || 'Links' }),
     ...rows
   );
 }
 
-function buildEnumInput(key, value, errMsg, errPath, enumValues) {
+function buildEnumInput(group, key, value, errMsg, errPath, enumValues) {
   var select = el('select', {
     'data-group': group,
     'data-key': key,
@@ -560,9 +538,7 @@ async function saveThemeLayout() {
   if (btn) setBtnBusy(btn, true);
   clearErrors();
   
-  // Collect values from form
-  var formGroups = document.querySelectorAll('#wpThemeLayoutRoot .wp-card');
-  // Simple collection: just re-read from the values object
+  // Simple collection: read directly from form inputs
   var values = collectThemeLayoutValues();
   
   // Validate
@@ -605,10 +581,53 @@ async function saveThemeLayout() {
 }
 
 function collectThemeLayoutValues() {
-  var groups = {};
-  // Read from the DOM - simplified: just use the current themeLayoutValues
-  // In a full implementation, would read from inputs
-  return { version: themeLayoutValues.version || '1.0.0', groups: themeLayoutValues.groups };
+  var next = themeValuesClone(themeLayoutValues && typeof themeLayoutValues === 'object' ? themeLayoutValues : { version: '1.0.0', groups: {} });
+  if (!next.groups || typeof next.groups !== 'object') next.groups = {};
+  var form = document.getElementById('wpThemeLayoutForm');
+  if (!form) return { version: next.version || '1.0.0', groups: next.groups };
+
+  var inputs = form.querySelectorAll('[data-group][data-key]');
+  for (var i = 0; i < inputs.length; i++) {
+    var input = inputs[i];
+    var group = input.getAttribute('data-group');
+    var key = input.getAttribute('data-key');
+    var type = input.getAttribute('data-type') || 'string';
+    if (!group || !key) continue;
+
+    if (group === 'navigation-cta') {
+      if (!next.groups.navigation || typeof next.groups.navigation !== 'object') next.groups.navigation = {};
+      if (!next.groups.navigation.cta || typeof next.groups.navigation.cta !== 'object') next.groups.navigation.cta = {};
+      next.groups.navigation.cta[key] = input.value;
+      continue;
+    }
+
+    var itemMatch = group.match(/^([a-z]+)-item-([a-zA-Z0-9_]+)-([a-zA-Z0-9_]+)$/);
+    if (itemMatch) {
+      var arrGroup = itemMatch[1];
+      var arrKey = itemMatch[2];
+      if (!next.groups[arrGroup] || typeof next.groups[arrGroup] !== 'object') next.groups[arrGroup] = {};
+      if (!Array.isArray(next.groups[arrGroup][arrKey])) next.groups[arrGroup][arrKey] = [];
+      var row = input.closest('.wp-row');
+      var rows = row && row.parentNode ? Array.prototype.slice.call(row.parentNode.querySelectorAll('.wp-row')) : [];
+      var rowIdx = rows.indexOf(row);
+      if (rowIdx >= 0) {
+        if (!next.groups[arrGroup][arrKey][rowIdx] || typeof next.groups[arrGroup][arrKey][rowIdx] !== 'object') {
+          next.groups[arrGroup][arrKey][rowIdx] = {};
+        }
+        next.groups[arrGroup][arrKey][rowIdx][key] = type === 'boolean' ? (input.checked ? true : false) : input.value;
+      }
+      continue;
+    }
+
+    if (!next.groups[group] || typeof next.groups[group] !== 'object') next.groups[group] = {};
+    if (type === 'boolean') {
+      next.groups[group][key] = input.checked ? 1 : 0;
+    } else {
+      next.groups[group][key] = input.value;
+    }
+  }
+
+  return { version: next.version || '1.0.0', groups: next.groups };
 }
 
 function validateLayoutValues(values) {
@@ -713,41 +732,44 @@ function showLayoutError(path, message) {
   wrap.appendChild(el('span', { class: 'wp-field-error', role: 'alert', text: message }));
 }
 
-async function publishLayoutGroup() {
-  if (!confirm(t('theme_preview_publish'))) return;
-  var btn = document.querySelector('[data-action="publish-selected"]');
-  if (btn) setBtnBusy(btn, true);
-  try {
-    await api('/api/v1/theme/layout/' + window.location.hash.replace('#', '') + '/publish', { method: 'POST' });
-    toast(t('theme_published'), 'ok');
-    await loadThemeLayoutValues();
-    renderThemeLayout();
-    applyThemeLayoutPreview(themeLayoutValues);
-    syncThemeLayoutDirty();
-  } catch (err) {
-    toast(err && err.message ? err.message : t('theme_publish_failed'), 'error');
-  } finally {
-    if (btn) setBtnBusy(btn, false);
-  }
+function publishLayoutGroup() {
+  var group = window.location.hash.replace('#', '') || 'header';
+  askConfirm(t('theme_preview_publish'), 'Publish draft changes for "' + group + '" layout?', t('theme_preview_publish'), async function () {
+    var btn = document.querySelector('[data-action="publish-selected"]');
+    if (btn) setBtnBusy(btn, true);
+    try {
+      await api('/api/v1/theme/layout/' + encodeURIComponent(group) + '/publish', { method: 'POST' });
+      toast(t('theme_published'), 'ok');
+      await loadThemeLayoutValues();
+      renderThemeLayout();
+      applyThemeLayoutPreview(themeLayoutValues);
+      syncThemeLayoutDirty();
+    } catch (err) {
+      toast(err && err.message ? err.message : t('theme_publish_failed'), 'error');
+    } finally {
+      if (btn) setBtnBusy(btn, false);
+    }
+  });
 }
 
-async function resetLayoutGroupDraft() {
+function resetLayoutGroupDraft() {
   var group = window.location.hash.replace('#', '') || 'header';
-  if (!confirm(t('theme_draft_reset'))) return;
-  var btn = document.querySelector('[data-action="reset-draft-selected"]');
-  if (btn) setBtnBusy(btn, true);
-  try {
-    await api('/api/v1/theme/layout/' + group + '/reset-draft', { method: 'POST' });
-    toast(t('theme_draft_reset'), 'ok');
-    await loadThemeLayoutValues();
-    renderThemeLayout();
-    applyThemeLayoutPreview(themeLayoutValues);
-    syncThemeLayoutDirty();
-  } catch (err) {
-    toast(err && err.message ? err.message : 'Failed to reset draft.', 'error');
-  } finally {
-    if (btn) setBtnBusy(btn, false);
-  }
+  askConfirm(t('theme_draft_reset'), 'Reset unpublished draft changes for "' + group + '"?', t('theme_preview_reset_draft'), async function () {
+    var btn = document.querySelector('[data-action="reset-draft-selected"]');
+    if (btn) setBtnBusy(btn, true);
+    try {
+      await api('/api/v1/theme/layout/' + encodeURIComponent(group) + '/reset-draft', { method: 'POST' });
+      toast(t('theme_draft_reset'), 'ok');
+      await loadThemeLayoutValues();
+      renderThemeLayout();
+      applyThemeLayoutPreview(themeLayoutValues);
+      syncThemeLayoutDirty();
+    } catch (err) {
+      toast(err && err.message ? err.message : 'Failed to reset draft.', 'error');
+    } finally {
+      if (btn) setBtnBusy(btn, false);
+    }
+  });
 }
 
 function discardLayoutGroup() {
@@ -760,25 +782,18 @@ function discardLayoutGroup() {
   });
 }
 
-// Register input events for live preview
-document.addEventListener('DOMContentLoaded', function() {
-  var form = document.getElementById('wpThemeLayoutForm');
-  if (form) {
-    form.addEventListener('input', function(e) {
-      var input = e.target;
-      var group = input.getAttribute('data-group');
-      var key = input.getAttribute('data-key');
-      if (group && key) {
-        var g = (themeLayoutValues.groups || {})[group];
-        if (g) {
-          g[key] = input.value;
-          applyThemeLayoutPreview(themeLayoutValues);
-          syncThemeLayoutDirty();
-        }
-      }
-    });
-  }
-});
+// Delegated live-preview input/change binding (works even after dynamic re-renders)
+function onThemeLayoutInputEvent(e) {
+  var root = document.getElementById('wpThemeLayoutRoot');
+  if (!root || !root.contains(e.target)) return;
+  var input = e.target;
+  if (!input.getAttribute('data-group') || !input.getAttribute('data-key')) return;
+  themeLayoutValues = collectThemeLayoutValues();
+  applyThemeLayoutPreview(themeLayoutValues);
+  syncThemeLayoutDirty();
+}
+document.addEventListener('input', onThemeLayoutInputEvent);
+document.addEventListener('change', onThemeLayoutInputEvent);
 
 // i18n strings (will be provided by the PHP locale system)
 t('theme_layout_title', 'Header, Footer & Navigation');

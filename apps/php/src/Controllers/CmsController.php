@@ -78,6 +78,7 @@ final class CmsController
         }
 
         $chapter = $this->notes->readSafeJson($rel) ?? ['id' => $chapterId, 'mcqs' => []];
+        $chapterBefore = $chapter;
 
         if (isset($body['titleEnglish']) && is_string($body['titleEnglish'])) {
             $chapter['titleEnglish'] = trim($body['titleEnglish']);
@@ -212,6 +213,7 @@ final class CmsController
         }
 
         $chapter = $this->notes->readSafeJson($rel) ?? ['id' => $chapterId, 'mcqs' => []];
+        $chapterBefore = $chapter;
 
         if (isset($body['titleEnglish']) && is_string($body['titleEnglish'])) {
             $chapter['titleEnglish'] = trim($body['titleEnglish']);
@@ -383,6 +385,7 @@ final class CmsController
         }
 
         $chapter = $this->notes->readSafeJson($rel) ?? ['id' => $chapterId, 'mcqs' => []];
+        $chapterBefore = $chapter;
         $fromStatus = ContentStatus::currentStatus($chapter);
 
         switch ($action) {
@@ -602,7 +605,10 @@ final class CmsController
         $actor = RoleMiddleware::requireCan('notice.bulk_tag');
         $body = Http::jsonBody();
 
-        $noticeIds = is_array($body['noticeIds'] ?? null) ? $body['noticeIds'] : [];
+        $rawNoticeIds = $body['noticeIds'] ?? [];
+        $noticeIds = is_array($rawNoticeIds)
+            ? array_values(array_filter(array_map('trim', array_map('strval', $rawNoticeIds)), static fn (string $id): bool => $id !== ''))
+            : array_values(array_filter(array_map('trim', explode(',', (string) $rawNoticeIds)), static fn (string $id): bool => $id !== ''));
         $topicIds = is_array($body['topicIds'] ?? null) ? $body['topicIds'] : [];
         $tier = trim((string) ($body['tier'] ?? ''));
 
@@ -610,11 +616,15 @@ final class CmsController
             Http::error('noticeIds, topicIds, and tier are required.', 422);
         }
 
-        $results = BulkActions::bulkTagNotices($noticeIds, $topicIds, $tier);
+        $results = BulkActions::bulkTagNotices(implode(',', $noticeIds), $topicIds, $tier);
+
+        if (isset($results['ok']) && $results['ok'] === false) {
+            Http::error((string) ($results['error'] ?? 'Failed to bulk tag notices.'), 422);
+        }
 
         AuditLogger::record($actor, 'cms.bulk_tag_notices', 'notice', implode(',', $noticeIds), [
             'count' => count($results),
-            'successful' => count(array_filter($results, fn ($r) => $r['ok'])),
+            'successful' => count(array_filter($results, fn ($r) => is_array($r) && !empty($r['ok']))),
         ]);
         Http::json(['ok' => true, 'results' => $results]);
     }

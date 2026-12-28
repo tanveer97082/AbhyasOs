@@ -1208,6 +1208,36 @@ class MainActivity : AppCompatActivity() {
         }
 
         @JavascriptInterface
+        fun fetchCommunityGroups(callbackId: String?) {
+            if (!isTrustedBridgeWebViewSync(hostWebView)) return
+            bridgeFetchCommunityGroups(callbackId)
+        }
+
+        @JavascriptInterface
+        fun fetchCommunityMessages(
+            callbackId: String?,
+            groupId: Int,
+            parentId: Int,
+            scope: String?,
+            district: String?
+        ) {
+            if (!isTrustedBridgeWebViewSync(hostWebView)) return
+            bridgeFetchCommunityMessages(callbackId, groupId, parentId, scope, district)
+        }
+
+        @JavascriptInterface
+        fun sendCommunityMessage(
+            callbackId: String?,
+            groupId: Int,
+            content: String?,
+            parentMessageId: Int,
+            imagePath: String?
+        ) {
+            if (!isTrustedBridgeWebViewSync(hostWebView)) return
+            bridgeSendCommunityMessage(callbackId, groupId, content, parentMessageId, imagePath)
+        }
+
+        @JavascriptInterface
         fun getGoogleAuthStateJson(): String {
             if (!isTrustedBridgeWebViewSync(hostWebView)) return "{\"configured\":false,\"signedIn\":false}"
             return bridgeGetGoogleAuthState()

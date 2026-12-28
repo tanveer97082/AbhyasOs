@@ -7,7 +7,6 @@ use App\Support\Http;
 /** @var array<int, array<string, mixed>> $subjects */
 $subjectCount = count($subjects);
 ?>
-<link rel="stylesheet" href="<?= Http::esc(assetUrl('/assets/css/01-base-rtl-and-dashboard-mobile.css')) ?>" media="screen">
 <section class="hero">
   <div>
     <p class="eyebrow">AbhyasOS · Oracle Cloud PHP Portal</p>
@@ -91,11 +90,15 @@ $subjectCount = count($subjects);
       const hiddenSelect = document.getElementById('dashClassFilter');
 
       if (pills.length > 0 && hiddenSelect) {
+        const syncActivePill = (val) => {
+          pills.forEach(p => p.classList.toggle('active', p.getAttribute('data-value') === val));
+        };
         pills.forEach(pill => {
           pill.addEventListener('click', function() {
             const value = this.getAttribute('data-value');
             if (hiddenSelect.querySelector(`option[value="${value}"]`)) {
               hiddenSelect.value = value;
+              syncActivePill(value);
               hiddenSelect.dispatchEvent(new Event('change', { bubbles: true }));
             }
           });
@@ -107,6 +110,7 @@ $subjectCount = count($subjects);
             }
           });
         });
+        hiddenSelect.addEventListener('change', () => syncActivePill(hiddenSelect.value));
 
         if (hiddenSelect.value === '') {
           const firstPill = pills[0];

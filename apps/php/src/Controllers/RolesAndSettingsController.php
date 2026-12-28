@@ -37,6 +37,16 @@ final class RolesAndSettingsController
         'EMAIL_FROM_NAME',
         'EMAIL_ADMIN_NOTIFY',
         'EMAIL_SUBJECT_PREFIX',
+        'ADSSENSE_CLIENT_ID',
+        'ADSSENSE_ENABLED',
+        'SEO_TITLE',
+        'SEO_DESCRIPTION',
+        'SEO_KEYWORDS',
+        'SEO_AUTHOR',
+        'GA_MEASUREMENT_ID',
+        'GOOGLE_CLIENT_ID',
+        'GOOGLE_CLIENT_SECRET',
+        'GOOGLE_OAUTH_REDIRECT_URI',
     ];
 
     /**

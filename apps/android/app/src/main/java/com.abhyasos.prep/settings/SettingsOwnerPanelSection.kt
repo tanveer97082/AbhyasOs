@@ -2592,7 +2592,7 @@ internal fun SettingsActivity.navigateToAdminSection(key: String) {
 
 internal fun SettingsActivity.openIncidentDialog(
     prefill: AdminPanelManager.SecurityIncident?,
-    hostActivity: Context,
+    hostActivity: SettingsActivity,
     btnLoadIncidents: android.widget.Button
 ) {
     val dp = hostActivity.resources.displayMetrics.density

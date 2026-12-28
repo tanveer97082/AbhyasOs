@@ -2791,7 +2791,8 @@ object AdminPanelManager {
     /** List least-privilege role presets (GET /api/admin/access/presets). */
     suspend fun fetchAccessPresets(context: Context): Result<List<AccessPreset>> = withContext(Dispatchers.IO) {
         try {
-            val text = phpGetJson(context, "/api/admin/access/presets")
+            val res = phpGetJson(context, "/api/admin/access/presets")
+            val text = res.getOrNull() ?: "{}"
             val json = JSONObject(text)
             val arr = json.optJSONArray("presets")
             val list = mutableListOf<AccessPreset>()
@@ -2841,7 +2842,8 @@ object AdminPanelManager {
     /** List staff users with role grants & temporary expiry (GET /api/admin/access/grants). */
     suspend fun fetchAccessGrants(context: Context): Result<List<AccessGrant>> = withContext(Dispatchers.IO) {
         try {
-            val text = phpGetJson(context, "/api/admin/access/grants")
+            val res = phpGetJson(context, "/api/admin/access/grants")
+            val text = res.getOrNull() ?: "{}"
             val json = JSONObject(text)
             val arr = json.optJSONArray("grants")
             val list = mutableListOf<AccessGrant>()
@@ -2899,7 +2901,8 @@ object AdminPanelManager {
     /** List access review cycles (GET /api/admin/access/reviews). */
     suspend fun fetchAccessReviews(context: Context): Result<List<AccessReview>> = withContext(Dispatchers.IO) {
         try {
-            val text = phpGetJson(context, "/api/admin/access/reviews")
+            val res = phpGetJson(context, "/api/admin/access/reviews")
+            val text = res.getOrNull() ?: "{}"
             val json = JSONObject(text)
             val arr = json.optJSONArray("reviews")
             val list = mutableListOf<AccessReview>()
@@ -2955,7 +2958,8 @@ object AdminPanelManager {
         reviewId: Int,
     ): Result<Pair<AccessReview, List<AccessReviewDecision>>> = withContext(Dispatchers.IO) {
         try {
-            val text = phpGetJson(context, "/api/admin/access/reviews/$reviewId/decisions")
+            val res = phpGetJson(context, "/api/admin/access/reviews/$reviewId/decisions")
+            val text = res.getOrNull() ?: "{}"
             val json = JSONObject(text)
             val reviewObj = json.optJSONObject("review")
             val review = AccessReview(
@@ -3095,7 +3099,8 @@ object AdminPanelManager {
     /** List data inventory entries (GET /api/admin/privacy/inventory). */
     suspend fun fetchPrivacyInventory(context: Context): Result<List<PrivacyInventoryEntry>> = withContext(Dispatchers.IO) {
         try {
-            val text = phpGetJson(context, "/api/admin/privacy/inventory")
+            val res = phpGetJson(context, "/api/admin/privacy/inventory")
+            val text = res.getOrNull() ?: "{}"
             val json = JSONObject(text)
             val arr = json.optJSONArray("inventory") ?: (if (json.has("entries")) json.optJSONArray("entries") else null)
             val list = mutableListOf<PrivacyInventoryEntry>()
@@ -3157,7 +3162,8 @@ object AdminPanelManager {
     /** List DSAR requests (GET /api/admin/privacy/requests). */
     suspend fun fetchPrivacyRequests(context: Context): Result<List<PrivacyRequest>> = withContext(Dispatchers.IO) {
         try {
-            val text = phpGetJson(context, "/api/admin/privacy/requests")
+            val res = phpGetJson(context, "/api/admin/privacy/requests")
+            val text = res.getOrNull() ?: "{}"
             val json = JSONObject(text)
             val arr = json.optJSONArray("requests") ?: (if (json.has("entries")) json.optJSONArray("entries") else null)
             val list = mutableListOf<PrivacyRequest>()
@@ -3252,7 +3258,8 @@ object AdminPanelManager {
     /** Current user's consent / preferences (GET /api/admin/privacy/consent). */
     suspend fun fetchPrivacyConsent(context: Context): Result<PrivacyConsent> = withContext(Dispatchers.IO) {
         try {
-            val text = phpGetJson(context, "/api/admin/privacy/consent")
+            val res = phpGetJson(context, "/api/admin/privacy/consent")
+            val text = res.getOrNull() ?: "{}"
             val json = JSONObject(text)
             val c = json.optJSONObject("consent") ?: json
             Result.success(PrivacyConsent(
@@ -3294,7 +3301,8 @@ object AdminPanelManager {
     /** Sensitive-data access audit log (GET /api/admin/privacy/access-audit). */
     suspend fun fetchPrivacyAccessAudit(context: Context): Result<List<PrivacyAccessAuditEntry>> = withContext(Dispatchers.IO) {
         try {
-            val text = phpGetJson(context, "/api/admin/privacy/access-audit")
+            val res = phpGetJson(context, "/api/admin/privacy/access-audit")
+            val text = res.getOrNull() ?: "{}"
             val json = JSONObject(text)
             val arr = json.optJSONArray("audit") ?: (if (json.has("entries")) json.optJSONArray("entries") else null)
             val list = mutableListOf<PrivacyAccessAuditEntry>()
@@ -3381,7 +3389,8 @@ object AdminPanelManager {
     /** Secret rotation registry — list registered secrets (GET /api/admin/security/secrets). */
     suspend fun fetchSecuritySecrets(context: Context): Result<List<SecuritySecret>> = withContext(Dispatchers.IO) {
         try {
-            val text = phpGetJson(context, "/api/admin/security/secrets")
+            val res = phpGetJson(context, "/api/admin/security/secrets")
+            val text = res.getOrNull() ?: "{}"
             val json = JSONObject(text)
             val arr = json.optJSONArray("secrets") ?: (if (json.has("entries")) json.optJSONArray("entries") else null)
             val list = mutableListOf<SecuritySecret>()
@@ -3444,7 +3453,8 @@ object AdminPanelManager {
     /** Security headers / cookie settings — list (GET /api/admin/security/headers). */
     suspend fun fetchSecurityHeaders(context: Context): Result<List<SecurityHeader>> = withContext(Dispatchers.IO) {
         try {
-            val text = phpGetJson(context, "/api/admin/security/headers")
+            val res = phpGetJson(context, "/api/admin/security/headers")
+            val text = res.getOrNull() ?: "{}"
             val json = JSONObject(text)
             val arr = json.optJSONArray("headers") ?: (if (json.has("entries")) json.optJSONArray("entries") else null)
             val list = mutableListOf<SecurityHeader>()
@@ -3503,7 +3513,8 @@ object AdminPanelManager {
     /** Incident records — list (GET /api/admin/security/incidents). */
     suspend fun fetchSecurityIncidents(context: Context): Result<List<SecurityIncident>> = withContext(Dispatchers.IO) {
         try {
-            val text = phpGetJson(context, "/api/admin/security/incidents")
+            val res = phpGetJson(context, "/api/admin/security/incidents")
+            val text = res.getOrNull() ?: "{}"
             val json = JSONObject(text)
             val arr = json.optJSONArray("incidents") ?: (if (json.has("entries")) json.optJSONArray("entries") else null)
             val list = mutableListOf<SecurityIncident>()
@@ -3610,7 +3621,8 @@ object AdminPanelManager {
     /** Audit retention policies — list (GET /api/admin/security/audit-retention). */
     suspend fun fetchAuditRetention(context: Context): Result<List<AuditRetentionPolicy>> = withContext(Dispatchers.IO) {
         try {
-            val text = phpGetJson(context, "/api/admin/security/audit-retention")
+            val res = phpGetJson(context, "/api/admin/security/audit-retention")
+            val text = res.getOrNull() ?: "{}"
             val json = JSONObject(text)
             val arr = json.optJSONArray("policies") ?: (if (json.has("entries")) json.optJSONArray("entries") else null)
             val list = mutableListOf<AuditRetentionPolicy>()

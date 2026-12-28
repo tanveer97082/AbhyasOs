@@ -18,7 +18,9 @@
     "verify": "node scripts/verify-local.mjs",
     "verify:php": "php scripts/verify-php-data.php",
     "test": "node services/firebase/firestore.rules.emulator.test.mjs",
-    "deploy:rules": "firebase deploy --only firestore:rules"
+    "deploy:rules": "firebase deploy --only firestore:rules",
+    "api:validate-openapi": "node scripts/validate-openapi.mjs",
+    "docs:review": "node scripts/review-docs.mjs"
   },
   "devDependencies": {
     "@firebase/rules-unit-testing": "^6.0.0",

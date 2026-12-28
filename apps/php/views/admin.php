@@ -1311,6 +1311,21 @@ $classOptions = [
           <label class="wp-field"><span data-i18n="seo_author">Author</span><input type="text" name="seo_author" placeholder="AbhyasOS" /></label>
           </div>
 
+          <!-- Google Analytics -->
+          <div class="wp-card-head">
+            <div>
+              <h2 data-i18n="ga_measurement_id">Google Analytics</h2>
+              <p class="wp-muted" data-i18n="ga_desc">Track visitor behavior with Google Analytics 4.</p>
+            </div>
+          </div>
+          <label class="wp-field"><span data-i18n="ga_measurement_id">GA Measurement ID</span><input type="text" name="ga_measurement_id" placeholder="G-XXXXXXXXXX" /></label>
+          <label class="wp-field wp-field-switch">
+            <span data-i18n="ga_enabled">Enable Analytics</span>
+            <input type="checkbox" name="ga_enabled" class="wp-switch-input" />
+            <span class="wp-switch-slider"></span>
+          </label>
+          </div>
+
         </form>
       </section>
 

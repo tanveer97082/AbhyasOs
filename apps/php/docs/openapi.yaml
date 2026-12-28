@@ -1,0 +1,1267 @@
+openapi: 3.0.3
+info:
+  title: AbhyasOS Admin & Learner API
+  version: 1.0.0
+  description: |
+    AbhyasOS PHP backend API contracts (sub-phase 11.4 — API & integration governance).
+
+    Two base paths are supported:
+    - `/api` — legacy (pre-v1) routes, session + CSRF protected, kept for backward compatibility.
+    - `/api/v1` — stable, versioned contracts alongside legacy `/api/*`.
+
+    Authentication:
+    - Bearer token: `Authorization: Bearer <session-or-jwt-token>` (PHP session or Firebase ID token verified server-side).
+    - Session + CSRF: state-changing calls carrying a PHP session cookie must present `X-CSRF-Token` bound to the session (verified in `SessionService::verifyCsrfForMutation()`).
+    - `X-Request-Id` is echoed back on every response for correlation (Phase 10.2).
+    - `X-RateLimit-*` headers returned on rate-limited buckets.
+
+  contact:
+    name: AbhyasOS Admin
+    url: https://abhyasos.example.in
+
+servers:
+  - url: https://abhyasos.example.in/api
+    description: Legacy /api base path
+  - url: https://abhyasos.example.in/api/v1
+    description: Versioned /api/v1 base path
+
+tags:
+  - name: auth
+    description: Registration, login, logout, MFA, profile, password reset
+  - name: admin-users
+    description: Admin user management (create, role, ban, reset progress/password)
+  - name: admin-overview
+    description: Admin dashboard overview
+  - name: content
+    description: Chapter autosave, revisions, restore, CMS chapter-notes, taxonomy
+  - name: media
+    description: Media list, upload, ebook
+  - name: reports
+    description: Report submission, my reports, admin reports, resolve
+  - name: backup
+    description: Backup export / import dry-run
+  - name: settings
+    description: Admin settings get / save, AI settings
+  - name: notices-feeds
+    description: Public notices/feeds and admin feed updates
+  - name: health
+    description: Health checks
+
+paths:
+  #############################
+  # Health
+  #############################
+  /health:
+    get:
+      summary: Health check
+      tags: [health]
+      security: []
+      responses:
+        '200':
+          description: Service healthy
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HealthResponse'
+
+  /content/health:
+    get:
+      summary: Content service health
+      tags: [health]
+      security: []
+      responses:
+        '200':
+          description: Content service healthy
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HealthResponse'
+
+  #############################
+  # Auth
+  #############################
+  /auth/register:
+    post:
+      summary: Register a new user
+      tags: [auth]
+      security: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/AuthRegisterRequest'
+      responses:
+        '201':
+          description: Registered
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/OkResponse'
+        '400':
+          description: Invalid body
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ErrorResponse'
+        '409':
+          description: User already exists
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ErrorResponse'
+
+  /auth/login:
+    post:
+      summary: Login (session + Bearer token)
+      tags: [auth]
+      security: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/AuthLoginRequest'
+      responses:
+        '200':
+          description: Authenticated
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/OkResponse'
+        '401':
+          description: Invalid credentials
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ErrorResponse'
+
+  /auth/logout:
+    post:
+      summary: Logout
+      tags: [auth]
+      security:
+        - bearerAuth: []
+        - sessionCsrf: []
+      responses:
+        '200':
+          description: Logged out
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/OkResponse'
+
+  /auth/me:
+    get:
+      summary: Current authenticated user
+      tags: [auth]
+      security:
+        - bearerAuth: []
+        - sessionCsrf: []
+      responses:
+        '200':
+          description: User profile
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/MeResponse'
+
+  /auth/password-reset-request:
+    post:
+      summary: Request password reset
+      tags: [auth]
+      security: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/PasswordResetRequestRequest'
+      responses:
+        '200':
+          description: Reset requested
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/OkResponse'
+
+  /auth/password-reset:
+    post:
+      summary: Complete password reset
+      tags: [auth]
+      security: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/PasswordResetRequest'
+      responses:
+        '200':
+          description: Password reset
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/OkResponse'
+
+  /profile:
+    get:
+      summary: Get own profile
+      tags: [auth]
+      security:
+        - bearerAuth: []
+        - sessionCsrf: []
+      responses:
+        '200':
+          description: Profile
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ProfileResponse'
+
+    put:
+      summary: Update own profile
+      tags: [auth]
+      security:
+        - bearerAuth: []
+        - sessionCsrf: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/ProfileUpdateRequest'
+      responses:
+        '200':
+          description: Profile updated
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/OkResponse'
+
+  #############################
+  # Admin — overview & users
+  #############################
+  /admin/overview:
+    get:
+      summary: Admin dashboard overview (KPI counts)
+      tags: [admin-overview]
+      security:
+        - bearerAuth: []
+        - sessionCsrf: []
+      parameters:
+        - $ref: '#/components/parameters/PageQuery'
+        - $ref: '#/components/parameters/LimitQuery'
+      responses:
+        '200':
+          description: Overview KPIs
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/AdminOverviewResponse'
+        '403':
+          description: Forbidden (non-staff)
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ErrorResponse'
+
+  /admin/users:
+    get:
+      summary: List users (pagination + filters)
+      tags: [admin-users]
+      security:
+        - bearerAuth: []
+        - sessionCsrf: []
+      parameters:
+        - $ref: '#/components/parameters/PageQuery'
+        - $ref: '#/components/parameters/LimitQuery'
+        - name: q
+          in: query
+          schema:
+            type: string
+          description: Search query
+        - name: role
+          in: query
+          schema:
+            type: string
+          description: Filter by role
+      responses:
+        '200':
+          description: Paginated user list
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/PaginatedUserList'
+        '403':
+          description: Forbidden
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ErrorResponse'
+
+    post:
+      summary: Create a user
+      tags: [admin-users]
+      security:
+        - bearerAuth: []
+        - sessionCsrf: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/CreateUserRequest'
+      responses:
+        '201':
+          description: User created
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/OkResponse'
+        '403':
+          description: Forbidden
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ErrorResponse'
+
+  /admin/users/role:
+    post:
+      summary: Update a user's role
+      tags: [admin-users]
+      security:
+        - bearerAuth: []
+        - sessionCsrf: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/UpdateUserRoleRequest'
+      responses:
+        '200':
+          description: Role updated
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/OkResponse'
+
+  /admin/users/ban:
+    post:
+      summary: Ban / unban a user
+      tags: [admin-users]
+      security:
+        - bearerAuth: []
+        - sessionCsrf: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/ToggleUserBanRequest'
+      responses:
+        '200':
+          description: Ban toggled
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/OkResponse'
+
+  /admin/users/reset-progress:
+    post:
+      summary: Reset a user's progress
+      tags: [admin-users]
+      security:
+        - bearerAuth: []
+        - sessionCsrf: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/ResetUserProgressRequest'
+      responses:
+        '200':
+          description: Progress reset
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/OkResponse'
+
+  /admin/users/reset-password:
+    post:
+      summary: Reset a user's password
+      tags: [admin-users]
+      security:
+        - bearerAuth: []
+        - sessionCsrf: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/ResetUserPasswordRequest'
+      responses:
+        '200':
+          description: Password reset
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/OkResponse'
+
+  #############################
+  # Content — chapter autosave / revisions / restore
+  #############################
+  /admin/content/chapter-autosave:
+    post:
+      summary: Autosave a chapter draft (creates a revision)
+      tags: [content]
+      security:
+        - bearerAuth: []
+        - sessionCsrf: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/ChapterAutosaveRequest'
+      responses:
+        '200':
+          description: Autosaved + revision recorded
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ChapterAutosaveResponse'
+        '403':
+          description: Forbidden
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ErrorResponse'
+
+  /admin/content/chapter-revisions:
+    get:
+      summary: List revisions for a chapter
+      tags: [content]
+      security:
+        - bearerAuth: []
+        - sessionCsrf: []
+      parameters:
+        - name: class
+          in: query
+          required: true
+          schema:
+            type: string
+            example: class12
+        - name: subject
+          in: query
+          required: true
+          schema:
+            type: string
+            example: physics
+        - name: chapterId
+          in: query
+          required: true
+          schema:
+            type: integer
+            example: 1
+      responses:
+        '200':
+          description: Revision list
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ChapterRevisionsResponse'
+
+  /admin/content/chapter-restore:
+    post:
+      summary: Restore a chapter from a revision
+      tags: [content]
+      security:
+        - bearerAuth: []
+        - sessionCsrf: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/ChapterRestoreRequest'
+      responses:
+        '200':
+          description: Restored
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/OkResponse'
+
+  #############################
+  # Media
+  #############################
+  /admin/media/list:
+    get:
+      summary: List uploaded media
+      tags: [media]
+      security:
+        - bearerAuth: []
+        - sessionCsrf: []
+      parameters:
+        - $ref: '#/components/parameters/PageQuery'
+        - $ref: '#/components/parameters/LimitQuery'
+      responses:
+        '200':
+          description: Media list
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/PaginatedMediaList'
+
+  /admin/media/upload:
+    post:
+      summary: Upload media file (multipart/form-data)
+      tags: [media]
+      security:
+        - bearerAuth: []
+        - sessionCsrf: []
+      requestBody:
+        required: true
+        content:
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/MediaUploadRequest'
+      responses:
+        '201':
+          description: Media uploaded
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/OkResponse'
+        '413':
+          description: File too large
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ErrorResponse'
+
+  /admin/media/ebook:
+    post:
+      summary: Save ebook metadata
+      tags: [media]
+      security:
+        - bearerAuth: []
+        - sessionCsrf: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/EbookSaveRequest'
+      responses:
+        '200':
+          description: Ebook saved
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/OkResponse'
+
+  #############################
+  # Reports
+  #############################
+  /reports/submit:
+    post:
+      summary: Submit a content report (idempotent via Idempotency-Key, 24h dedup)
+      tags: [reports]
+      security:
+        - bearerAuth: []
+        - sessionCsrf: []
+      parameters:
+        - $ref: '#/components/parameters/IdempotencyKeyHeader'
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/ReportSubmitRequest'
+      responses:
+        '200':
+          description: Duplicate report returned (24h dedup)
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ReportSubmitResponse'
+        '201':
+          description: Report created
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ReportSubmitResponse'
+        '422':
+          description: Validation error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ErrorResponse'
+
+  /reports/mine:
+    get:
+      summary: List my own reports
+      tags: [reports]
+      security:
+        - bearerAuth: []
+        - sessionCsrf: []
+      parameters:
+        - name: status
+          in: query
+          schema:
+            type: string
+            enum: [pending, approved, rejected, resolved]
+      responses:
+        '200':
+          description: My reports
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/MyReportsResponse'
+
+  /admin/reports:
+    get:
+      summary: List all reports (admin)
+      tags: [reports]
+      security:
+        - bearerAuth: []
+        - sessionCsrf: []
+      parameters:
+        - $ref: '#/components/parameters/PageQuery'
+        - $ref: '#/components/parameters/LimitQuery'
+        - name: status
+          in: query
+          schema:
+            type: string
+            enum: [pending, approved, rejected, resolved]
+      responses:
+        '200':
+          description: Admin reports list
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/AdminReportsResponse'
+
+  /admin/reports/resolve:
+    post:
+      summary: Resolve / approve / reject a report (admin)
+      tags: [reports]
+      security:
+        - bearerAuth: []
+        - sessionCsrf: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/ResolveReportRequest'
+      responses:
+        '200':
+          description: Report resolved
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/OkResponse'
+
+  #############################
+  # Backup
+  #############################
+  /admin/tools/export:
+    get:
+      summary: Export backup
+      tags: [backup]
+      security:
+        - bearerAuth: []
+        - sessionCsrf: []
+      responses:
+        '200':
+          description: Backup exported
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/OkResponse'
+
+  /admin/tools/import:
+    post:
+      summary: Import backup (dry-run supported)
+      tags: [backup]
+      security:
+        - bearerAuth: []
+        - sessionCsrf: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/ImportBackupRequest'
+      responses:
+        '200':
+          description: Import processed
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/OkResponse'
+
+  #############################
+  # Settings
+  #############################
+  /admin/settings:
+    get:
+      summary: Get admin settings
+      tags: [settings]
+      security:
+        - bearerAuth: []
+        - sessionCsrf: []
+      responses:
+        '200':
+          description: Settings
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/OkResponse'
+
+    post:
+      summary: Save admin settings
+      tags: [settings]
+      security:
+        - bearerAuth: []
+        - sessionCsrf: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/SaveSettingsRequest'
+      responses:
+        '200':
+          description: Settings saved
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/OkResponse'
+
+  /admin/ai/settings:
+    get:
+      summary: Get AI settings
+      tags: [settings]
+      security:
+        - bearerAuth: []
+        - sessionCsrf: []
+      responses:
+        '200':
+          description: AI settings
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/OkResponse'
+
+    post:
+      summary: Save AI settings
+      tags: [settings]
+      security:
+        - bearerAuth: []
+        - sessionCsrf: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/SaveSettingsRequest'
+      responses:
+        '200':
+          description: AI settings saved
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/OkResponse'
+
+  #############################
+  # Notices / feeds
+  #############################
+  /feeds/official:
+    get:
+      summary: Public official notices feed
+      tags: [notices-feeds]
+      security: []
+      responses:
+        '200':
+          description: Notices feed
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/OkResponse'
+
+  /admin/feeds/update:
+    post:
+      summary: Admin update feed item
+      tags: [notices-feeds]
+      security:
+        - bearerAuth: []
+        - sessionCsrf: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/OkResponse'
+      responses:
+        '200':
+          description: Feed updated
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/OkResponse'
+
+#############################
+# Components
+#############################
+components:
+  securitySchemes:
+    bearerAuth:
+      type: http
+      scheme: bearer
+      bearerFormat: JWT
+      description: |
+        Bearer token — PHP session token or Firebase ID token verified server-side.
+        Send `Authorization: Bearer <token>`. Echoed `X-Request-Id` on responses.
+    sessionCsrf:
+      type: apiKey
+      in: cookie
+      name: PHPSESSID
+      description: |
+        Session + CSRF. State-changing calls carrying a PHP session cookie must also
+        present `X-CSRF-Token` bound to the session
+        (`SessionService::verifyCsrfForMutation()`). Origin/Referer same-origin check
+        applies to mutations (`verifyOriginForMutation()`).
+
+  parameters:
+    PageQuery:
+      name: page
+      in: query
+      required: false
+      schema:
+        type: integer
+        minimum: 1
+        default: 1
+      description: Page number (1-based).
+    LimitQuery:
+      name: limit
+      in: query
+      required: false
+      schema:
+        type: integer
+        minimum: 1
+        maximum: 100
+        default: 20
+      description: Page size (max 100).
+    IdempotencyKeyHeader:
+      name: Idempotency-Key
+      in: header
+      required: false
+      schema:
+        type: string
+        maxLength: 128
+      description: |
+        Client-generated idempotency key for state-changing requests. Reusing the same
+        key for the same state-changing endpoint returns the prior result instead of
+        re-executing (see docs/api-idempotency.md). Reports already enforce 24h
+        dedup (same user + same target within 24h → return existing report).
+
+  schemas:
+    HealthResponse:
+      type: object
+      required: [ok, service]
+      properties:
+        ok:
+          type: boolean
+          example: true
+        service:
+          type: string
+          example: abhyasos-php
+        php:
+          type: string
+          example: 8.5.13
+
+    ErrorResponse:
+      type: object
+      required: [ok, error]
+      properties:
+        ok:
+          type: boolean
+          example: false
+        error:
+          type: string
+          example: Invalid CSRF token or cross-origin request blocked.
+        details:
+          type: object
+          description: Optional extra validation details.
+
+    OkResponse:
+      type: object
+      required: [ok]
+      properties:
+        ok:
+          type: boolean
+          example: true
+
+    AuthRegisterRequest:
+      type: object
+      required: [name, email, password]
+      properties:
+        name:
+          type: string
+          maxLength: 120
+        email:
+          type: string
+          format: email
+        password:
+          type: string
+          minLength: 8
+          maxLength: 128
+
+    AuthLoginRequest:
+      type: object
+      required: [email, password]
+      properties:
+        email:
+          type: string
+          format: email
+        password:
+          type: string
+
+    MeResponse:
+      type: object
+      required: [ok, id, name, email, role]
+      properties:
+        ok:
+          type: boolean
+        id:
+          type: integer
+        name:
+          type: string
+        email:
+          type: string
+        role:
+          type: string
+
+    PasswordResetRequestRequest:
+      type: object
+      required: [email]
+      properties:
+        email:
+          type: string
+          format: email
+
+    PasswordResetRequest:
+      type: object
+      required: [token, password]
+      properties:
+        token:
+          type: string
+        password:
+          type: string
+          minLength: 8
+
+    ProfileResponse:
+      type: object
+      required: [ok]
+      properties:
+        ok:
+          type: boolean
+        name:
+          type: string
+        email:
+          type: string
+        role:
+          type: string
+
+    ProfileUpdateRequest:
+      type: object
+      properties:
+        name:
+          type: string
+          maxLength: 120
+
+    CreateUserRequest:
+      type: object
+      required: [name, email, role]
+      properties:
+        name:
+          type: string
+          maxLength: 120
+        email:
+          type: string
+          format: email
+        role:
+          type: string
+          example: student
+
+    UpdateUserRoleRequest:
+      type: object
+      required: [userId, role]
+      properties:
+        userId:
+          type: integer
+        role:
+          type: string
+
+    ToggleUserBanRequest:
+      type: object
+      required: [userId, banned]
+      properties:
+        userId:
+          type: integer
+        banned:
+          type: boolean
+
+    ResetUserProgressRequest:
+      type: object
+      required: [userId]
+      properties:
+        userId:
+          type: integer
+
+    ResetUserPasswordRequest:
+      type: object
+      required: [userId, password]
+      properties:
+        userId:
+          type: integer
+        password:
+          type: string
+          minLength: 8
+
+    ChapterAutosaveRequest:
+      type: object
+      required: [class, subject, chapterId]
+      properties:
+        class:
+          type: string
+          example: class12
+        subject:
+          type: string
+          example: physics
+        chapterId:
+          type: integer
+          example: 1
+        titleEnglish:
+          type: string
+        titleHindi:
+          type: string
+        overview:
+          type: string
+        fullNotesHtml:
+          type: string
+        fullNotesHtmlEn:
+          type: string
+        status:
+          type: string
+          enum: [draft, in-review, approved, published, scheduled, archived, trash]
+
+    ChapterAutosaveResponse:
+      type: object
+      required: [ok, file, version, revisionId]
+      properties:
+        ok:
+          type: boolean
+        file:
+          type: string
+        status:
+          type: string
+        publishAt:
+          type: string
+          format: date-time
+        version:
+          type: integer
+        revisionId:
+          type: string
+          format: uuid
+
+    ChapterRevisionsResponse:
+      type: object
+      required: [ok, file, chapterId, revisions]
+      properties:
+        ok:
+          type: boolean
+        file:
+          type: string
+        chapterId:
+          type: integer
+        revisions:
+          type: array
+          items:
+            type: object
+
+    ChapterRestoreRequest:
+      type: object
+      required: [chapterId, revisionId]
+      properties:
+        chapterId:
+          type: integer
+        revisionId:
+          type: string
+          format: uuid
+        class:
+          type: string
+        subject:
+          type: string
+
+    MediaUploadRequest:
+      type: object
+      required: [file]
+      properties:
+        file:
+          type: string
+          format: binary
+        folder:
+          type: string
+
+    EbookSaveRequest:
+      type: object
+      required: [title, fileUrl]
+      properties:
+        title:
+          type: string
+        fileUrl:
+          type: string
+          format: uri
+
+    ReportSubmitRequest:
+      type: object
+      required: [targetType, message]
+      properties:
+        targetType:
+          type: string
+          enum: [mcq, chapter, team, other]
+          default: mcq
+        subjectId:
+          type: string
+          maxLength: 64
+        chapterId:
+          type: integer
+          minimum: 0
+        itemRef:
+          type: string
+          maxLength: 160
+        reason:
+          type: string
+          maxLength: 80
+          default: mistake
+        message:
+          type: string
+          minLength: 5
+          maxLength: 1000
+
+    ReportSubmitResponse:
+      type: object
+      required: [ok, duplicate, reportId, status, message]
+      properties:
+        ok:
+          type: boolean
+        duplicate:
+          type: boolean
+          description: true when a same-user/same-target report already exists within 24h.
+        reportId:
+          type: integer
+        status:
+          type: string
+        message:
+          type: string
+        deepLink:
+          type: string
+
+    MyReportsResponse:
+      type: object
+      required: [ok, count, reports]
+      properties:
+        ok:
+          type: boolean
+        count:
+          type: integer
+        reports:
+          type: array
+          items:
+            type: object
+
+    AdminReportsResponse:
+      type: object
+      required: [ok, count, reports]
+      properties:
+        ok:
+          type: boolean
+        count:
+          type: integer
+        reports:
+          type: array
+          items:
+            type: object
+
+    ResolveReportRequest:
+      type: object
+      required: [reportId, status]
+      properties:
+        reportId:
+          type: integer
+        status:
+          type: string
+          enum: [approved, rejected, resolved]
+        note:
+          type: string
+          maxLength: 500
+
+    ImportBackupRequest:
+      type: object
+      properties:
+        dryRun:
+          type: boolean
+          default: false
+
+    SaveSettingsRequest:
+      type: object
+      additionalProperties: true
+
+    PaginatedUserList:
+      type: object
+      required: [ok, count, users]
+      properties:
+        ok:
+          type: boolean
+        count:
+          type: integer
+        users:
+          type: array
+          items:
+            type: object
+        page:
+          type: integer
+        limit:
+          type: integer
+
+    PaginatedMediaList:
+      type: object
+      required: [ok, count, media]
+      properties:
+        ok:
+          type: boolean
+        count:
+          type: integer
+        media:
+          type: array
+          items:
+            type: object
+        page:
+          type: integer
+        limit:
+          type: integer
+
+    AdminOverviewResponse:
+      type: object
+      required: [ok]
+      properties:
+        ok:
+          type: boolean
+        # KPI counts (role-dependent)

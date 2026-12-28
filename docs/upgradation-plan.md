@@ -87,5 +87,5 @@
   - [x] **11.1 Critical-flow coverage:** Login/permissions, content publish/restore, media upload, notices, moderation, backups, builder, and theme flows ke automated checks add karein.
   - [x] **11.2 Contract and compatibility tests:** PHP, Android, web, API, and content schemas ke contract tests with old-schema migration fixtures add karein.
   - [x] **11.3 Cross-platform QA:** PHP browser and Android device/emulator coverage for roles, same data, Hindi/Urdu RTL, dark/light themes, and API error/retry cases include karein.
-  - [ ] **11.4 API and integration governance:** OpenAPI docs, deprecation policy, idempotency, signed webhooks, retries, and replay protection define karein.
-  - [ ] **11.5 Extension boundaries and help:** Versioned widget/validator/module interfaces, reviewed allowlists, in-context help, release notes, and operator runbooks maintain karein.
+  - [x] **11.4 API and integration governance:** OpenAPI docs, deprecation policy, idempotency, signed webhooks, retries, and replay protection define karein.
+  - [x] **11.5 Extension boundaries and help:** Versioned widget/validator/module interfaces, reviewed allowlists, in-context help, release notes, and operator runbooks maintain karein.

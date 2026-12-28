@@ -16,7 +16,7 @@ use App\Config\Database;
 final class AuditLogger
 {
     /** Keys whose values must never be stored in plaintext in the audit trail. */
-    private const SENSITIVE_KEYS = [
+    public const SENSITIVE_KEYS = [
         'password', 'passwd', 'pwd', 'secret', 'token', 'apikey', 'api_key',
         'access_token', 'refresh_token', 'private_key', 'secret_key',
         'session', 'cookie', 'authorization', 'cvv', 'credit_card', 'creditcard',
@@ -91,7 +91,7 @@ final class AuditLogger
         return $result;
     }
 
-    private static function redactString(string $value): string
+    public static function redactString(string $value): string
     {
         $len = strlen($value);
         if ($len === 0) {

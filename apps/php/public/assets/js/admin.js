@@ -5922,7 +5922,7 @@ async function submitReport() {
 // (rest of the file, keeping original loadReports function)
 
 // Refresh reports list after submit
-function refreshReports() {
+async function refreshReports() {
   const st = document.getElementById('wpReportFilter')?.value;
   const box = document.getElementById('wpReportsBox');
   if (!box) return;
@@ -5943,51 +5943,6 @@ function refreshReports() {
               await api('/api/admin/reports/resolve', { method: 'POST', body: { reportId: r.id, status: ns } });
               toast(`Report #${r.id} marked ${ns}.`, 'ok');
               refreshReports();
-            } catch (err) { toast(err.message, 'error'); }
-          },
-        }));
-      }
-      box.appendChild(el('div', { class: 'wp-card wp-stack' },
-        el('div', { class: 'wp-row' },
-          el('div', { class: 'wp-toolbar' },
-            el('span', { class: badgeClass, text: ({ pending: t('reports_pending'), approved: t('reports_approved'), resolved: t('reports_resolved'), rejected: t('reports_rejected') })[r.status] || r.status.charAt(0).toUpperCase() + r.status.slice(1) }),
-            el('span', { class: 'wp-muted', text: `${r.target_type} · ${r.subject_id || 'general'}${r.reporter_name ? ` · by ${r.reporter_name}` : ''}` })
-          ),
-          el('span', { class: 'wp-muted wp-tabular', text: r.created_at || '' })
-        ),
-        el('p', { text: r.message, class: 'wp-item-title' }),
-        r.status === 'pending' ? btns : null
-      ));
-    }
-    if (!(data.reports || []).length) box.appendChild(renderEmpty('No reports found', 'Switch status filters to view past moderation items.'));
-  } catch (err) {
-    clear(box);
-    box.appendChild(renderErrorEmpty('रिपोर्टें लोड नहीं हुईं', err.message, loadReports));
-    toast(err.message, 'error');
-  }
-}
-
-// ---- 8. Settings & Flags ----
-// (rest of the file)
-  const st = document.getElementById('wpReportFilter').value;
-  const box = document.getElementById('wpReportsBox');
-  renderSkeletonCards(box, 2);
-  try {
-    const data = await api(`/api/admin/reports${st ? `?status=${encodeURIComponent(st)}` : ''}`);
-    clear(box);
-    for (const r of (data.reports || [])) {
-      const badgeClass = r.status === 'pending' ? 'wp-badge wp-badge-warn' : r.status === 'rejected' ? 'wp-badge wp-badge-danger' : 'wp-badge wp-badge-ok';
-      const btns = el('div', { class: 'wp-toolbar' });
-      for (const ns of ['approved', 'resolved', 'rejected']) {
-        btns.appendChild(el('button', {
-          type: 'button',
-          class: `wp-btn wp-btn-sm${ns === 'resolved' ? ' wp-btn-primary' : ns === 'rejected' ? ' wp-btn-danger' : ''}`,
-          text: ns.charAt(0).toUpperCase() + ns.slice(1),
-          onclick: async () => {
-            try {
-              await api('/api/admin/reports/resolve', { method: 'POST', body: { reportId: r.id, status: ns } });
-              toast(`Report #${r.id} marked ${ns}.`, 'ok');
-              loadReports();
             } catch (err) { toast(err.message, 'error'); }
           },
         }));
@@ -6637,7 +6592,7 @@ function bindReportsSettingsToolsEvents() {
   });
   document.getElementById('wpReportLoadBtn')?.addEventListener('click', loadReports);
 
-function loadMyReports(status = 'all') {
+async function loadMyReports(status = 'all') {
   const box = document.getElementById('wpMyReportsBox');
   if (!box) return;
   renderSkeletonCards(box, 2);

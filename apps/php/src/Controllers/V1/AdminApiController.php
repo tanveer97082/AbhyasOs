@@ -50,6 +50,7 @@ final class AdminApiController
             'theme/tokens',
             'theme/tokens/publish',
             'theme/tokens/reset-draft',
+            'theme/tokens/restore-revision',
             'theme/presets',
             'theme/presets/publish',
             'theme/presets/import',
@@ -74,6 +75,8 @@ final class AdminApiController
             $resource === 'theme/tokens/draft' => $this->themeTokensDraft(),
             $resource === 'theme/tokens/publish' => $this->themeTokensPublish(),
             $resource === 'theme/tokens/reset-draft' => $this->themeTokensResetDraft(),
+            $resource === 'theme/tokens/revisions' => $this->themeTokenRevisions(),
+            $resource === 'theme/tokens/restore-revision' => $this->themeTokenRestoreRevision(),
             $resource === 'builder' => $method === 'GET' ? $this->builder() : $this->builder_save(),
             $resource === 'builder/schema' => $method === 'GET' ? $this->builderSchema() : Http::error('Method not allowed. Use GET.', 405),
             $resource === 'theme/presets' => match (true) {
@@ -130,6 +133,10 @@ final class AdminApiController
                 ['path' => '/api/v1/theme/presets/publish', 'method' => 'POST|PUT', 'auth' => 'requireCan(settings.save) — manage_options', 'body' => '{ presetId }', 'description' => 'Promote the preset\'s tokens to the published theme (theme_tokens) and clear its draft.'],
                 ['path' => '/api/v1/theme/presets/import', 'method' => 'POST|PUT', 'auth' => 'requireCan(settings.save) — manage_options', 'body' => '{ json }', 'description' => 'Import a preset from a JSON blob (validated/sanitized/migrated)'],
                 ['path' => '/api/v1/theme/presets/export', 'method' => 'GET|POST|PUT', 'auth' => 'requireCan(settings.read) — manage_options', 'description' => 'Export a preset JSON for download.'],
+                // Theme token revisions (Phase 6.5)
+                ['path' => '/api/v1/theme/tokens/revisions', 'method' => 'GET', 'auth' => 'requireCan(settings.read) — manage_options', 'filters' => [], 'description' => 'List all saved theme token revisions'],
+                ['path' => '/api/v1/theme/tokens/restore-revision', 'method' => 'POST|PUT', 'auth' => 'requireCan(settings.save) — manage_options', 'body' => '{ index }', 'description' => 'Restore a theme token revision by index; sets as new draft'],
+                ['path' => '/api/v1/theme/tokens/publish', 'method' => 'POST|PUT', 'auth' => 'requireCan(settings.save) — manage_options', 'body' => '{ }', 'description' => 'Publish theme tokens; creates a revision before overwriting'],
             ],
         ]);
     }
@@ -802,7 +809,7 @@ final class AdminApiController
                 ['path' => 'version', 'message' => 'Unsupported preset version: ' . self::esc((string) $sanitized['version']) . '. Supported: ' . implode(', ', ThemePresets::SUPPORTED_VERSIONS) . '.'],
             ]);
         }
-        $preset = $migration['layout'];
+        $preset = $migration['preset'] ?? $sanitized;
 
         $json = json_encode($preset, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_INVALID_UTF8_SUBSTITUTE);
         if ($json === false) {
@@ -983,7 +990,7 @@ final class AdminApiController
                 ['path' => 'version', 'message' => 'Unsupported preset version: ' . self::esc((string) $sanitized['version']) . '. Supported: ' . implode(', ', ThemePresets::SUPPORTED_VERSIONS) . '.'],
             ]);
         }
-        $preset = $migration['layout'];
+        $preset = $migration['preset'] ?? $sanitized;
 
         $jsonOut = json_encode($preset, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_INVALID_UTF8_SUBSTITUTE);
         if ($jsonOut === false) {
@@ -1183,12 +1190,30 @@ final class AdminApiController
     }
 
     /**
-     * POST|PUT /api/v1/theme/tokens/publish
+     * POST|PUT /api/v1/theme/tokens/publish — publish theme tokens.
+     * Creates a revision before overwriting theme_tokens, then publishes.
+     * Body empty; audit theme.presets_publish.
      */
     public function themeTokensPublish(): never
     {
         $actor = RoleMiddleware::requireCan('settings.save');
         $pdo = Database::pdo();
+
+        // Step 1: Create a revision before overwriting theme_tokens
+        $map = $this->readSiteSettingsMap($pdo, ['theme_tokens']);
+        $currentTokens = [];
+        if (isset($map['theme_tokens'])) {
+            $stored = json_decode($map['theme_tokens'], true);
+            if (is_array($stored)) {
+                $currentTokens = $stored;
+            }
+        }
+        // Create revision from current tokens
+        if (!empty($currentTokens)) {
+            ThemeTokens::createRevision($currentTokens);
+        }
+
+        // Step 2: Continue with normal publish flow
         $map = $this->readSiteSettingsMap($pdo, ['theme_tokens_draft', 'theme_tokens']);
         $raw = $map['theme_tokens_draft'] ?? $map['theme_tokens'] ?? '';
         if ($raw !== '') {
@@ -1202,7 +1227,12 @@ final class AdminApiController
             }
         }
         $pdo->prepare('DELETE FROM site_settings WHERE setting_key = :k')->execute([':k' => 'theme_tokens_draft']);
-        AuditLogger::record($actor, 'theme.tokens_publish', 'settings', 'theme_tokens', [], null, 'published');
+        // Audit the publish action (now includes revision creation)
+        $auditDetails = [];
+        if (!empty($currentTokens)) {
+            $auditDetails['revisionCreated'] = true;
+        }
+        AuditLogger::record($actor, 'theme.presets_publish', 'settings', 'theme_tokens', $auditDetails, null, 'published with revision');
         Http::json(['ok' => true, 'published' => true]);
     }
 
@@ -1216,6 +1246,56 @@ final class AdminApiController
         $pdo->prepare('DELETE FROM site_settings WHERE setting_key = :k')->execute([':k' => 'theme_tokens_draft']);
         AuditLogger::record($actor, 'theme.tokens_reset_draft', 'settings', 'theme_tokens_draft', [], null, 'draft reset');
         Http::json(['ok' => true, 'reset' => true]);
+    }
+
+    /**
+     * GET /api/v1/theme/tokens/revisions — listing saved theme token revisions.
+     * settings.read; returns {ok, revisions: [...]}}.
+     */
+    public function themeTokenRevisions(): never
+    {
+        RoleMiddleware::requireCan('settings.read');
+        $pdo = Database::pdo();
+        $revisions = ThemeTokens::getRevisions();
+        Http::json(['ok' => true, 'revisions' => $revisions]);
+    }
+
+    /**
+     * POST|PUT /api/v1/theme/tokens/restore-revision — restore a theme token revision.
+     * settings.save; body { index }; restores tokens from revision index → set as new draft;
+     * audit theme.tokens_restore_revision; returns {ok, tokens}.
+     */
+    public function themeTokenRestoreRevision(): never
+    {
+        $actor = RoleMiddleware::requireCan('settings.save');
+        $pdo = Database::pdo();
+        $body = Http::jsonBody();
+        $index = $body['index'] ?? null;
+        if (!is_numeric($index)) {
+            Http::error('Revision index is required and must be a number.', 422, [
+                ['path' => 'index', 'message' => 'Revision index is required and must be a number.'],
+            ]);
+        }
+
+        // Get the revision tokens
+        $tokens = ThemeTokens::restoreRevision((int) $index);
+
+        // Set as draft (write to theme_tokens_draft)
+        $json = json_encode($tokens, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_INVALID_UTF8_SUBSTITUTE);
+        if ($json === false) {
+            Http::error('Failed to serialize tokens.', 500);
+        }
+        $this->upsertSiteSetting($pdo, 'theme_tokens_draft', $json);
+
+        // Audit the restore action
+        $auditDetails = [
+            'index' => (int) $index,
+            'version' => $tokens['version'] ?? '1.0.0',
+            'groups' => count($tokens['groups'] ?? []),
+        ];
+        AuditLogger::record($actor, 'theme.tokens_restore_revision', 'settings', 'theme_tokens_draft', $auditDetails, null, 'theme token revision restored: index ' . (int) $index);
+
+        Http::json(['ok' => true, 'tokens' => $tokens]);
     }
 
     /**

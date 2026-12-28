@@ -21,6 +21,9 @@ final class ThemePresets
     /** Current preset schema version. */
     public const CURRENT_VERSION = '1.0.0';
 
+    /** Supported preset schema versions. */
+    public const SUPPORTED_VERSIONS = [self::CURRENT_VERSION];
+
     /** Preset types that are pre-installed and immediately usable. */
     public const PRESET_TYPE_LIGHT = 'light';
     public const PRESET_TYPE_DARK = 'dark';
@@ -245,6 +248,99 @@ final class ThemePresets
         }
 
         return ['preset' => $preset, 'migrated' => true, 'migrationNotes' => $notes];
+    }
+
+    /**
+     * Built-in shipped presets for Corporate, Educational, and Minimal styles.
+     *
+     * @return array<int, array<string, mixed>>
+     */
+    public static function defaultPresets(): array
+    {
+        $lightBase = ThemeTokens::defaults('light');
+        $darkBase = ThemeTokens::defaults('dark');
+        $defs = [
+            [
+                'id' => self::PRESET_EDUCATIONAL_LIGHT,
+                'name' => 'Educational Light (Default)',
+                'group' => self::PRESET_TYPE_LIGHT,
+                'type' => self::PRESET_TYPE_LIGHT,
+                'isLight' => true,
+                'brand' => '#059669',
+                'brandHover' => '#047857',
+                'bg' => '#f8fafc',
+            ],
+            [
+                'id' => self::PRESET_EDUCATIONAL_DARK,
+                'name' => 'Educational Dark',
+                'group' => self::PRESET_TYPE_DARK,
+                'type' => self::PRESET_TYPE_DARK,
+                'isLight' => false,
+                'brand' => '#10b981',
+                'brandHover' => '#059669',
+                'bg' => '#0f172a',
+            ],
+            [
+                'id' => self::PRESET_CORPORATE_LIGHT,
+                'name' => 'Corporate Light',
+                'group' => self::PRESET_TYPE_LIGHT,
+                'type' => self::PRESET_TYPE_LIGHT,
+                'isLight' => true,
+                'brand' => '#2563eb',
+                'brandHover' => '#1d4ed8',
+                'bg' => '#f8fafc',
+            ],
+            [
+                'id' => self::PRESET_CORPORATE_DARK,
+                'name' => 'Corporate Dark',
+                'group' => self::PRESET_TYPE_DARK,
+                'type' => self::PRESET_TYPE_DARK,
+                'isLight' => false,
+                'brand' => '#3b82f6',
+                'brandHover' => '#2563eb',
+                'bg' => '#0b1120',
+            ],
+            [
+                'id' => self::PRESET_MINIMAL_LIGHT,
+                'name' => 'Minimal Light',
+                'group' => self::PRESET_TYPE_LIGHT,
+                'type' => self::PRESET_TYPE_LIGHT,
+                'isLight' => true,
+                'brand' => '#111827',
+                'brandHover' => '#374151',
+                'bg' => '#ffffff',
+            ],
+            [
+                'id' => self::PRESET_MINIMAL_DARK,
+                'name' => 'Minimal Dark',
+                'group' => self::PRESET_TYPE_DARK,
+                'type' => self::PRESET_TYPE_DARK,
+                'isLight' => false,
+                'brand' => '#e5e7eb',
+                'brandHover' => '#d1d5db',
+                'bg' => '#09090b',
+            ],
+        ];
+
+        $out = [];
+        foreach ($defs as $d) {
+            $snapshot = $d['isLight'] ? $lightBase : $darkBase;
+            $snapshot['groups']['color']['brand'] = $d['brand'];
+            $snapshot['groups']['color']['brand-hover'] = $d['brandHover'];
+            $snapshot['groups']['color']['bg'] = $d['bg'];
+            $out[] = [
+                'id' => $d['id'],
+                'name' => $d['name'],
+                'group' => $d['group'],
+                'type' => $d['type'],
+                'version' => self::CURRENT_VERSION,
+                'isLight' => $d['isLight'],
+                'tokensSnapshot' => $snapshot,
+                'createdAt' => '2026-01-01T00:00:00Z',
+                'modifiedAt' => '2026-01-01T00:00:00Z',
+            ];
+        }
+        return $out;
     }
 
     public static function esc(string $s): string

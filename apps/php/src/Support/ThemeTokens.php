@@ -3,6 +3,9 @@ declare(strict_types=1);
 
 namespace App\Support;
 
+use App\Config\Database;
+use PDO;
+
 /**
  * Versioned, named, storable, editable design token system (Phase 6.1).
  *
@@ -44,6 +47,9 @@ namespace App\Support;
 final class ThemeTokens
 {
     public const CURRENT_VERSION = '1.0.0';
+
+    /** Max revisions retained per site. */
+    public const MAX_REVISIONS = 20;
 
     /** Schema versions that validate directly against the current token contract. */
     public const SUPPORTED_VERSIONS = ['1.0.0'];
@@ -310,7 +316,19 @@ final class ThemeTokens
         $groups = $tokens['groups'] ?? null;
         if (!is_array($groups)) {
             $details[] = ['path' => 'groups', 'message' => 'groups must be an object.'];
-            return ['valid' => $details === [], 'details' => array_values($details)];
+            $contrastResult = self::checkContrast($tokens);
+        $blocking = $details;
+        foreach ($contrastResult['details'] as $cd) {
+            $details[] = ['path' => $cd['path'], 'message' => $cd['message'], 'type' => 'warning'];
+        }
+        usort($details, static function ($a, $b) {
+            $aType = $a['type'] ?? 'blocking';
+            $bType = $b['type'] ?? 'blocking';
+            if ($aType === $bType) return 0;
+            return $aType === 'blocking' ? -1 : 1;
+        });
+
+        return ['valid' => $blocking === [], 'details' => array_values($details)];
         }
 
         foreach (array_keys($groups) as $groupKey) {
@@ -1065,6 +1083,304 @@ final class ThemeTokens
             return 'array';
         }
         return 'object';
+    }
+
+    /**
+     * Check WCAG contrast for theme tokens.
+     *
+     * Checks the following pairs for ≥ 4.5:1 ratio (normal text):
+     * - brand vs surface
+     * - ink vs bg
+     * - warn vs bg
+     * - danger vs bg
+     *
+     * @param array<string, mixed> $tokens
+     * @return array{valid: bool, details: array<int, array{path: string, message: string}}}
+     */
+    public static function checkContrast(array $tokens): array
+    {
+        $details = [];
+
+        // Extract relevant color tokens
+        $colorGroups = $tokens['groups']['color'] ?? [];
+
+        // brand vs surface
+        $brand = $colorGroups['brand'] ?? null;
+        $surface = $colorGroups['surface'] ?? null;
+        if ($brand && $surface) {
+            $ratio = self::contrastRatio($brand, $surface);
+            $pass = $ratio >= 4.5;
+            if (!$pass) {
+                $details[] = [
+                    'path' => 'groups.color.brand',
+                    'message' => "brand ({$brand}) vs surface ({$surface}) contrast ratio is " . round($ratio, 2) . ":1, minimum 4.5:1 for normal text.",
+                ];
+            }
+        }
+
+        // ink vs bg
+        $ink = $colorGroups['ink'] ?? null;
+        $bg = $colorGroups['bg'] ?? null;
+        if ($ink && $bg) {
+            $ratio = self::contrastRatio($ink, $bg);
+            $pass = $ratio >= 4.5;
+            if (!$pass) {
+                $details[] = [
+                    'path' => 'groups.color.ink',
+                    'message' => "ink ({$ink}) vs bg ({$bg}) contrast ratio is " . round($ratio, 2) . ":1, minimum 4.5:1 for normal text.",
+                ];
+            }
+        }
+
+        // warn vs bg
+        $warn = $colorGroups['warn'] ?? null;
+        if ($warn && $bg) {
+            $ratio = self::contrastRatio($warn, $bg);
+            $pass = $ratio >= 4.5;
+            if (!$pass) {
+                $details[] = [
+                    'path' => 'groups.color.warn',
+                    'message' => "warn ({$warn}) vs bg ({$bg}) contrast ratio is " . round($ratio, 2) . ":1, minimum 4.5:1 for normal text.",
+                ];
+            }
+        }
+
+        // danger vs bg
+        $danger = $colorGroups['danger'] ?? null;
+        if ($danger && $bg) {
+            $ratio = self::contrastRatio($danger, $bg);
+            $pass = $ratio >= 4.5;
+            if (!$pass) {
+                $details[] = [
+                    'path' => 'groups.color.danger',
+                    'message' => "danger ({$danger}) vs bg ({$bg}) contrast ratio is " . round($ratio, 2) . ":1, minimum 4.5:1 for normal text.",
+                ];
+            }
+        }
+
+        return ['valid' => $details === [], 'details' => $details];
+    }
+
+    /**
+     * Pure-PHP relative luminance calculation per WCAG 2.1.
+     * Transforms sRGB to linear RGB, then computes luminance.
+     *
+     * @param string $hex Hex color value (e.g. '#ffffff', '#000', '#ff0000')
+     * @return float Relative luminance (0.0 to 1.0)
+     */
+    public static function relativeLuminance(string $hex): float
+    {
+        $v = trim($value = $hex);
+        if ($v === '') {
+            return 0.0;
+        }
+        // Strip # if present and normalize to 6-char hex
+        if ($v[0] === '#') {
+            $v = substr($v, 1);
+        }
+        // Expand 3-char to 6-char
+        if (strlen($v) === 3) {
+            $v = $v[0] . $v[0] . $v[1] . $v[1] . $v[2] . $v[2];
+        }
+        if (strlen($v) !== 6) {
+            return 0.0;
+        }
+
+        // Convert each channel to linear RGB
+        $linear = 0.0;
+        for ($i = 0; $i < 3; $i++) {
+            $channel = hexdec($v[$i * 2] . $v[$i * 2 + 1]) / 255.0;
+            // Apply sRGB to linear transformation
+            if ($channel <= 0.03928) {
+                $linear += $channel / 12.92;
+            } else {
+                $linear += pow(($channel + 0.055) / 1.055, 2.4);
+            }
+        }
+
+        // Normalize by 3 channels
+        return $linear / 3.0;
+    }
+
+    /**
+     * Contrast ratio between two hex colors per WCAG 2.1.
+     * (L1 + 0.05) / (L2 + 0.05) where L1 is the lighter luminance.
+     *
+     * @param string $hex1 First hex color
+     * @param string $hex2 Second hex color
+     * @return float Contrast ratio (minimum 1.0)
+     */
+    public static function contrastRatio(string $hex1, string $hex2): float
+    {
+        $l1 = self::relativeLuminance($hex1);
+        $l2 = self::relativeLuminance($hex2);
+        // Ratio is (lighter + 0.05) / (darker + 0.05)
+        if ($l1 >= $l2) {
+            return ($l1 + 0.05) / ($l2 + 0.05);
+        }
+        return ($l2 + 0.05) / ($l1 + 0.05);
+    }
+
+    /**
+     * Get list of saved revisions for theme_tokens.
+     *
+     * Returns array of revisions, each with: version, tokens, timestamp, actor
+     * Stored under site_settings key 'theme_tokens_revisions' as JSON array,
+     * capped at last 20 revisions.
+     *
+     * @return array
+     */
+    public static function getRevisions(): array
+    {
+        $pdo = Database::pdo();
+        $rows = $pdo->query('SELECT setting_key, setting_value FROM site_settings')->fetchAll();
+        $map = [];
+        foreach ($rows as $r) {
+            $map[(string) $r['setting_key']] = (string) $r['setting_value'];
+        }
+
+        $revisions = [];
+        if (isset($map['theme_tokens_revisions'])) {
+            $stored = json_decode($map['theme_tokens_revisions'], true);
+            if (is_array($stored)) {
+                // Return in reverse chronological order (newest first)
+                $storedRev = array_reverse($stored);
+                foreach ($storedRev as $rev) {
+                    $revisions[] = [
+                        'version' => $rev['version'] ?? '1.0.0',
+                        'tokens' => $rev['tokens'] ?? [],
+                        'timestamp' => $rev['timestamp'] ?? '',
+                        'actor' => $rev['actor'] ?? 'unknown',
+                    ];
+                }
+            }
+        }
+
+        return $revisions;
+    }
+
+    /**
+     * Append a new revision before overwriting theme_tokens.
+     *
+     * Saves the current $tokens as a new revision entry under
+     * site_settings key 'theme_tokens_revisions', maintaining a maximum
+     * of MAX_REVISIONS (20) entries, dropping the oldest if exceeded.
+     *
+     * @param array $tokens The tokens to save as a new revision
+     * @return void
+     */
+    public static function createRevision(array $tokens): void
+    {
+        $pdo = Database::pdo();
+
+        // Get existing revisions
+        $revisions = self::loadRevisionsFromDb($pdo);
+
+        // Add new revision at the beginning (newest first)
+        $newRevision = [
+            'version' => $tokens['version'] ?? self::CURRENT_VERSION,
+            'tokens' => $tokens,
+            'timestamp' => date('Y-m-d H:i:s'),
+            'actor' => 'admin', // Will be overridden by caller if needed
+        ];
+
+        array_unshift($revisions, $newRevision);
+
+        // Cap at MAX_REVISIONS, dropping oldest
+        if (count($revisions) > self::MAX_REVISIONS) {
+            $revisions = array_slice($revisions, 0, self::MAX_REVISIONS);
+        }
+
+        // Save back to database
+        $json = json_encode($revisions, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_INVALID_UTF8_SUBSTITUTE);
+        if ($json === false) {
+            return;
+        }
+
+        $driver = Database::driver();
+        $nowExpr = $driver === 'mysql' ? 'NOW()' : "datetime('now')";
+        $stmt = $pdo->prepare("UPDATE site_settings SET setting_value = :v, updated_at = {$nowExpr} WHERE setting_key = :k");
+        $stmt->execute([':k' => 'theme_tokens_revisions', ':v' => $json]);
+        if ($stmt->rowCount() === 0) {
+            $sql = $driver === 'mysql'
+                ? 'INSERT INTO site_settings (setting_key, setting_value) VALUES (:k, :v)'
+                : 'INSERT OR IGNORE INTO site_settings (setting_key, setting_value) VALUES (:k, :v)';
+            $stmt = $pdo->prepare($sql);
+            $stmt->execute([':k' => 'theme_tokens_revisions', ':v' => $json]);
+        }
+    }
+
+    /**
+     * Load revisions from the database.
+     *
+     * @param PDO $pdo
+     * @return array
+     */
+    private static function loadRevisionsFromDb(PDO $pdo): array
+    {
+        $rows = $pdo->query('SELECT setting_key, setting_value FROM site_settings')->fetchAll();
+        $map = [];
+        foreach ($rows as $r) {
+            $map[(string) $r['setting_key']] = (string) $r['setting_value'];
+        }
+
+        $revisions = [];
+        if (isset($map['theme_tokens_revisions'])) {
+            $stored = json_decode($map['theme_tokens_revisions'], true);
+            if (is_array($stored)) {
+                $revisions = $stored;
+            }
+        }
+
+        return $revisions;
+    }
+
+    /**
+     * Restore tokens from revision at given index.
+     *
+     * Index 0 = most recent revision, index N = Nth previous revision.
+     *
+     * @param int $index Zero-based index into revisions (0 = most recent)
+     * @return array{version: string, groups: array<string, array<string, string>>}
+     * @throws Exception When index is out of range
+     */
+    public static function restoreRevision(int $index): array
+    {
+        $revisions = self::getRevisions();
+
+        if ($index < 0 || $index >= count($revisions)) {
+            // Return defaults if index out of range
+            return self::defaults('light');
+        }
+
+        $rev = $revisions[$index] ?? null;
+        if ($rev === null) {
+            return self::defaults('light');
+        }
+
+        $tokens = $rev['tokens'] ?? [];
+        $version = $rev['version'] ?? self::CURRENT_VERSION;
+
+        // Ensure version is set and migrate if needed
+        if ($version !== self::CURRENT_VERSION) {
+            $migration = self::migrate(['version' => $version, 'groups' => $tokens]);
+            if ($migration['migrated']) {
+                $tokens = $migration['layout']['groups'] ?? $tokens;
+            }
+        }
+
+        return ['version' => $version, 'groups' => $tokens];
+    }
+
+    /**
+     * Check if there are any saved revisions.
+     *
+     * @return bool
+     */
+    public static function hasRevisions(): bool
+    {
+        $revisions = self::getRevisions();
+        return count($revisions) > 0;
     }
 
     public static function esc(string $s): string

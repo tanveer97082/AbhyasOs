@@ -644,31 +644,23 @@ final class AdminController
 
         usort($items, static fn (array $a, array $b): int => strcmp((string) $a['file'], (string) $b['file']));
 
-        usort($items, static fn (array $a, array $b): int => strcmp((string) $a['file'], (string) $b['file']));
-
         [$paginated, $meta] = $this->paginateItems($items, $page, $limit);
 
         AuditLogger::record($actor, 'content.checks_run', 'content', 'checks', [
             'subject' => $subjectFilter,
             'class' => $classFilter,
             'severity' => $severityFilter,
-            'totalChapters' => $checked,
-            'passed' => $passed,
-            'failed' => $failed,
-            'errors' => $totalErrors,
-            'warnings' => $totalWarnings,
+            'totalChapters' => (int) ($summary['totalChapters'] ?? count($items)),
+            'checked' => (int) ($summary['checked'] ?? count($items)),
+            'passed' => (int) ($summary['passed'] ?? 0),
+            'failed' => (int) ($summary['failed'] ?? 0),
+            'errors' => (int) ($summary['errors'] ?? 0),
+            'warnings' => (int) ($summary['warnings'] ?? 0),
         ]);
 
         Http::json([
             'ok' => true,
-            'summary' => [
-                'totalChapters' => count($entries),
-                'checked' => $checked,
-                'passed' => $passed,
-                'failed' => $failed,
-                'errors' => $totalErrors,
-                'warnings' => $totalWarnings,
-            ],
+            'summary' => $summary,
             'items' => $paginated,
             'meta' => $meta,
             'filters' => [
@@ -790,7 +782,8 @@ final class AdminController
         }
 
         // Broken / missing media URLs: scan src and href attributes.
-        if (preg_match_all('/(?:src|href)\s*=\s*(?:"([^"]*)"|\'([^\']*)\'|([^\s>]+))/i', $html, $matches, PREG_SET_ORDER) === 1) {
+        $attrCount = preg_match_all('/(?:src|href)\s*=\s*(?:"([^"]*)"|\'([^\']*)\'|([^\s>]+))/i', $html, $matches, PREG_SET_ORDER);
+        if (is_int($attrCount) && $attrCount > 0) {
             foreach ($matches as $m) {
                 $url = $m[1] !== null ? $m[1] : ($m[2] !== null ? $m[2] : ($m[3] ?? ''));
                 $url = trim($url);
@@ -892,6 +885,69 @@ final class AdminController
             array_values(array_slice($items, $offset, $limit, true)),
             ['page' => $page, 'limit' => $limit, 'total' => $total, 'totalPages' => $totalPages],
         ];
+    }
+
+    /**
+     * @param array<int, array<string, mixed>> $entries
+     * @return array{summary: array<string, int>, items: array<int, array<string, mixed>>}|null
+     */
+    private function checksReadCache(array $entries): ?array
+    {
+        $cacheFile = dirname(__DIR__, 2) . '/data/cache/content_checks.json';
+        if (!is_file($cacheFile)) {
+            return null;
+        }
+        $raw = @file_get_contents($cacheFile);
+        if (!is_string($raw) || $raw === '') {
+            return null;
+        }
+        $decoded = json_decode($raw, true);
+        if (!is_array($decoded) || !is_array($decoded['summary'] ?? null) || !is_array($decoded['items'] ?? null)) {
+            return null;
+        }
+        $sig = $this->checksSignature($entries);
+        if (!hash_equals((string) ($decoded['signature'] ?? ''), $sig)) {
+            return null;
+        }
+        return ['summary' => $decoded['summary'], 'items' => $decoded['items']];
+    }
+
+    /**
+     * @param array<int, array<string, mixed>> $items
+     * @param array<string, int> $summary
+     */
+    private function checksWriteCache(array $items, array $summary): void
+    {
+        $cacheFile = dirname(__DIR__, 2) . '/data/cache/content_checks.json';
+        $dir = dirname($cacheFile);
+        if (!is_dir($dir) && !@mkdir($dir, 0755, true) && !is_dir($dir)) {
+            return;
+        }
+        $entries = array_map(static fn (array $it): array => ['file' => (string) ($it['file'] ?? '')], $items);
+        $payload = json_encode([
+            'signature' => $this->checksSignature($entries),
+            'generated_at' => gmdate('c'),
+            'summary' => $summary,
+            'items' => $items,
+        ], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_INVALID_UTF8_SUBSTITUTE);
+        if (is_string($payload)) {
+            @file_put_contents($cacheFile, $payload);
+        }
+    }
+
+    /**
+     * @param array<int, array<string, mixed>> $entries
+     */
+    private function checksSignature(array $entries): string
+    {
+        $parts = [(string) count($entries)];
+        foreach ($entries as $e) {
+            $rel = (string) ($e['file'] ?? '');
+            $full = $this->notes->resolveSafeFilePath($rel);
+            $mtime = $full !== null ? @filemtime($full) : false;
+            $parts[] = $rel . ':' . ($mtime !== false ? (string) $mtime : '0');
+        }
+        return hash('sha256', implode('|', $parts));
     }
 
     public function updateChapter(): never

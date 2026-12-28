@@ -60,7 +60,7 @@ class ThemePreviewActivity : AppCompatActivity() {
         super.onCreate(savedInstanceState)
 
         val root = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
-        val scroll = ScrollView(this).apply { fillViewport = true }
+        val scroll = ScrollView(this).apply { isFillViewport = true }
         root.addView(scroll)
         val content = LinearLayout(this).apply {
             orientation = LinearLayout.VERTICAL
@@ -441,6 +441,7 @@ class ThemePreviewActivity : AppCompatActivity() {
     }
 
     private fun dp(dps: Float): Float = dps * resources.displayMetrics.density
+    private fun dp(dps: Int): Float = dp(dps.toFloat())
 
     // ---- Publish / reset-draft / discard ----
 

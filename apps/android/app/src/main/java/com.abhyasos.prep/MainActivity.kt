@@ -165,7 +165,6 @@ class MainActivity : AppCompatActivity() {
     internal val webViewAssetLoader: WebViewAssetLoader by lazy {
         WebViewAssetLoader.Builder()
             .addPathHandler("/assets/", WebViewAssetLoader.AssetsPathHandler(this))
-            .addPathHandler("/${APP_ASSETS_HOST}/", WebViewAssetLoader.NetworkPathHandler(APP_ASSETS_HOST))
             .build()
     }
 

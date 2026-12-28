@@ -1121,4 +1121,32 @@ object AdminPanelManager {
 
     suspend fun rejectDeletionRequest(context: Context, targetUid: String): Result<Unit> =
         AdminPanelFirestoreHelpers.rejectDeletionRequest(context, targetUid)
+
+    suspend fun saveBuilderLayout(context: Context, payloadJson: String): Result<String> = withContext(Dispatchers.IO) {
+        try {
+            val (_, token) = AdminPanelFirestoreHelpers.requireAdminToken(context)
+            val conn = (URL("$PHP_BASE_URL/api/v1/builder").openConnection() as HttpURLConnection).apply {
+                requestMethod = "POST"
+                doOutput = true
+                setRequestProperty("Authorization", "Bearer $token")
+                setRequestProperty("Content-Type", "application/json; charset=UTF-8")
+                connectTimeout = 15000
+                readTimeout = 15000
+            }
+            try {
+                conn.outputStream.use { it.write(payloadJson.toByteArray(Charsets.UTF_8)) }
+                val code = conn.responseCode
+                if (code !in 200..299) {
+                    val err = readErrorBody(conn).take(500)
+                    throw IllegalStateException("PHP builder save failed ($code): $err")
+                }
+                Result.success(readBody(conn.inputStream))
+            } finally {
+                conn.disconnect()
+            }
+        } catch (ex: Exception) {
+            Log.e(TAG, "saveBuilderLayout failed", ex)
+            Result.failure(ex)
+        }
+    }
 }

@@ -187,7 +187,7 @@ internal fun SettingsActivity.showMasterOwnerControlPanel() {
         isAllCaps = false
         setOnClickListener { view ->
             val btn = view as MaterialButton
-            MaterialAlertDialogBuilder(this)
+            MaterialAlertDialogBuilder(hostActivity)
                 .setTitle("⏹ End Live Mega Test?")
                 .setMessage("This will stop the currently active live mega test for all students.")
                 .setNegativeButton("Cancel", null)
@@ -304,7 +304,7 @@ internal fun SettingsActivity.showMasterOwnerControlPanel() {
         isAllCaps = false
         setOnClickListener { view ->
             val btn = view as MaterialButton
-            MaterialAlertDialogBuilder(this)
+            MaterialAlertDialogBuilder(hostActivity)
                 .setTitle("✕ Clear Broadcast Banner?")
                 .setMessage("This removes the active announcement from all dashboards.")
                 .setNegativeButton("Cancel", null)
@@ -354,7 +354,7 @@ internal fun SettingsActivity.showMasterOwnerControlPanel() {
             setTypeface(null, android.graphics.Typeface.BOLD)
             gravity = android.view.Gravity.CENTER
             setPadding((6 * dp).toInt(), (10 * dp).toInt(), (6 * dp).toInt(), (10 * dp).toInt())
-            setBackgroundColor(0xFFEEF2F5)
+            setBackgroundColor(0xFFEEF2F5.toInt())
             layoutParams = android.widget.LinearLayout.LayoutParams(0, android.widget.LinearLayout.LayoutParams.WRAP_CONTENT, 1f)
         }
     }
@@ -412,7 +412,7 @@ internal fun SettingsActivity.showMasterOwnerControlPanel() {
         text = "📥 Import Server Backup"
         isAllCaps = false
         setOnClickListener {
-            MaterialAlertDialogBuilder(this)
+            MaterialAlertDialogBuilder(hostActivity)
                 .setTitle("📥 Import Server Backup?")
                 .setMessage("Choose a backup JSON file. Settings, roles, teams, reports, layout, theme, and notes/content will be restored on the server.")
                 .setNegativeButton("Cancel", null)
@@ -683,7 +683,7 @@ internal fun SettingsActivity.showAdminSectionSearchDialog() {
             val q = (s ?: "").toString().trim().lowercase()
             filtered = sections.filter {
                 it.key.lowercase().contains(q) || it.label.lowercase().contains(q) || it.detail.lowercase().contains(q)
-            }
+            }.toMutableList()
             adapter.clear()
             filtered.map { it.label }.forEach { adapter.add(it) }
             if (filtered.isNotEmpty()) list.setSelection(0)
@@ -691,18 +691,18 @@ internal fun SettingsActivity.showAdminSectionSearchDialog() {
         override fun afterTextChanged(s: android.text.Editable?) {}
     })
 
-    list.onItemClickListener = { _, _, position, _ ->
-        val sel = filtered[position]
-        dialog.dismiss()
-        navigateToAdminSection(sel.key)
-        Toast.makeText(hostActivity, "Jumped to ${sel.label}", Toast.LENGTH_SHORT).show()
-    }
-
     val dialog = MaterialAlertDialogBuilder(this)
         .setTitle("🔍 Admin Search")
         .setView(root)
         .setNegativeButton("Close", null)
         .create()
+
+    list.setOnItemClickListener { _, _, position, _ ->
+        val sel = filtered[position]
+        dialog.dismiss()
+        navigateToAdminSection(sel.key)
+        Toast.makeText(hostActivity, "Jumped to ${sel.label}", Toast.LENGTH_SHORT).show()
+    }
 
     dialog.setOnShowListener { input.requestFocus() }
     dialog.show()

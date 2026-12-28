@@ -3,6 +3,7 @@ package com.abhyasos.prep
 import androidx.lifecycle.lifecycleScope
 import com.google.firebase.firestore.FirebaseFirestore
 import com.google.firebase.firestore.SetOptions
+import java.util.Locale
 import kotlinx.coroutines.launch
 import org.json.JSONArray
 import org.json.JSONObject
@@ -398,13 +399,30 @@ internal fun MainActivity.bridgeAdminFetchContentStatus(classId: String?, subjec
     val safeCb = callbackId.orEmpty().trim().take(64).ifBlank { "admin_content_status" }
     lifecycleScope.launch {
         val result = AdminPanelManager.fetchContentStatus(host, safeClass, safeSubject, safeChapterId)
-        val payload = result.getOrElse {
-            JSONObject()
-                .put("ok", false)
-                .put("error", AdminPanelManager.formatFirestoreErrorForUi(it, "Content status load fail hua"))
-                .put("detail", it.message ?: "Content status load fail hua")
-                .toString()
-        }
+        val payload: String = result.fold(
+            onSuccess = { st ->
+                JSONObject()
+                    .put("ok", true)
+                    .put("status", st.status)
+                    .put("publishAt", st.publishAt ?: JSONObject.NULL)
+                    .put("class", st.classId)
+                    .put("subject", st.subjectId)
+                    .put("chapterId", st.chapterId)
+                    .put("titleEnglish", st.titleEnglish)
+                    .put("titleHindi", st.titleHindi)
+                    .put("overview", st.overview)
+                    .put("version", st.version)
+                    .put("updatedAt", st.updatedAt)
+                    .toString()
+            },
+            onFailure = {
+                JSONObject()
+                    .put("ok", false)
+                    .put("error", AdminPanelManager.formatFirestoreErrorForUi(it, "Content status load fail hua"))
+                    .put("detail", it.message ?: "Content status load fail hua")
+                    .toString()
+            }
+        )
         if (!host.isFinishing && !host.isDestroyed) {
             host.broadcastJsEvent(
                 "if (window.onNativeAdminContentStatusResult) window.onNativeAdminContentStatusResult(${JSONObject.quote(safeCb)}, ${JSONObject.quote(payload)});"
@@ -436,13 +454,21 @@ internal fun MainActivity.bridgeAdminUpdateContentStatus(
             newStatus = safeNewStatus,
             publishAt = publishAt?.trim()
         )
-        val resJson = result.getOrElse {
-            JSONObject()
-                .put("ok", false)
-                .put("error", AdminPanelManager.formatFirestoreErrorForUi(it, "Content status update fail hua"))
-                .put("detail", it.message ?: "Content status update fail hua")
-                .toString()
-        }
+        val resJson: String = result.fold(
+            onSuccess = {
+                JSONObject()
+                    .put("ok", true)
+                    .put("status", safeNewStatus)
+                    .toString()
+            },
+            onFailure = {
+                JSONObject()
+                    .put("ok", false)
+                    .put("error", AdminPanelManager.formatFirestoreErrorForUi(it, "Content status update fail hua"))
+                    .put("detail", it.message ?: "Content status update fail hua")
+                    .toString()
+            }
+        )
         if (!host.isFinishing && !host.isDestroyed) {
             host.broadcastJsEvent(
                 "if (window.onNativeAdminContentStatusUpdateResult) window.onNativeAdminContentStatusUpdateResult(${JSONObject.quote(safeCb)}, ${JSONObject.quote(resJson)});"

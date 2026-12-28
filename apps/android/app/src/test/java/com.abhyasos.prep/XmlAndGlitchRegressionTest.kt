@@ -6,10 +6,6 @@ import android.view.View
 import android.webkit.WebView
 import android.widget.FrameLayout
 import androidx.test.core.app.ApplicationProvider
-import com.abhyasos.prep.main.ensureDashboardWebView
-import com.abhyasos.prep.main.ensureNotesWebView
-import com.abhyasos.prep.main.ensureRevisionWebView
-import com.abhyasos.prep.main.ensureTestsWebView
 import com.abhyasos.prep.print.PrintMathSanitizer
 import com.abhyasos.prep.theme.NativeThemePaletteResolver
 import com.google.android.material.bottomnavigation.BottomNavigationView

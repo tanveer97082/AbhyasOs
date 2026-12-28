@@ -59,6 +59,7 @@ final class RoleMiddleware
         'chapters.transition_edit' => ['any' => ['edit_chapters', 'publish_chapters']],
         'chapters.transition_publish' => ['any' => ['publish_chapters']],
         'chapters.save_taxonomy' => ['any' => ['edit_chapters']],
+        'content.checks'         => ['any' => ['edit_chapters', 'publish_chapters', 'manage_mcqs']],
         'mcqs.bulk_tag'          => ['any' => ['manage_mcqs']],
         'media.list'             => ['any' => ['edit_chapters', 'publish_chapters']],
         'media.upload'           => ['any' => ['edit_chapters', 'publish_chapters']],

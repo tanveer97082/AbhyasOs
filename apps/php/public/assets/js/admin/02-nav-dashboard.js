@@ -22,6 +22,8 @@ function switchTab(tab) {
   else if (tab === 'ai' && typeof loadAiConsole === 'function') loadAiConsole();
   else if (tab === 'tools') loadTools();
   else if (tab === 'builder') initBuilder();
+  else if (tab === 'theme-layout' && typeof initThemeLayout === 'function') initThemeLayout();
+  else if (tab === 'theme-presets' && typeof window.initPresets === 'function') window.initPresets();
 }
 
 function applyAuthUi(overview = null) {

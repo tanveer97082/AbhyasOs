@@ -18,18 +18,18 @@
   - [ ] **1.5 Dashboard usability:** Admin dashboard cards and quick actions ko role ke hisaab se customize/reorder karein; important counts and pending work ko dono panels par consistent rakhein.
 
 - [ ] **Phase 2 — Content & Media Workflow**
-  - [x] **2.1 Rich content editor:** Chapters/notes ke liye bilingual editor, formatting toolbar, formula/table/image support, split preview, and safe HTML sanitization dein. Android par touch editor and preview dein.
-  - [x] **2.2 Content statuses:** Chapters, notes, and notices mein draft, in-review, approved, published, scheduled, archived, and trash states with clear transitions support karein.
-  - [x] **2.3 Media library:** Grid/list view, thumbnails, multi-file upload, progress, folder filters, instant search, metadata, and copy URL add karein. Android par camera/file picker and upload progress support karein.
-  - [x] **2.4 Bulk actions:** Chapters, MCQs, media, notices, and users par permission-checked bulk status, tag/class assignment, and delete/restore operations dein.
-  - [x] **2.5 Revisions and recovery:** Autosave drafts, content snapshots, revision compare/restore, soft delete, and clear conflict handling add karein.
+  - [ ] **2.1 Rich content editor:** Chapters/notes ke liye bilingual editor, formatting toolbar, formula/table/image support, split preview, and safe HTML sanitization dein. Android par touch editor and preview dein.
+  - [ ] **2.2 Content statuses:** Chapters, notes, and notices mein draft, in-review, approved, published, scheduled, archived, and trash states with clear transitions support karein.
+  - [ ] **2.3 Media library:** Grid/list view, thumbnails, multi-file upload, progress, folder filters, instant search, metadata, and copy URL add karein. Android par camera/file picker and upload progress support karein.
+  - [ ] **2.4 Bulk actions:** Chapters, MCQs, media, notices, and users par permission-checked bulk status, tag/class assignment, and delete/restore operations dein.
+  - [ ] **2.5 Revisions and recovery:** Autosave drafts, content snapshots, revision compare/restore, soft delete, and clear conflict handling add karein.
 
 - [ ] **Phase 3 — RBAC, Security & Audit Hardening**
-  - [x] **3.1 Capability audit:** Existing role/capability implementation ko route, API, and UI level par verify karein; gaps ke liye shared `can(...)` rules enforce karein.
-  - [x] **3.2 Request protection:** PHP forms/API ke liye CSRF; Android/API requests ke liye verified ID tokens; all mutations ke liye server-side authorization and input validation enforce karein.
-  - [x] **3.3 Upload and output safety:** File MIME/size checks, safe filenames, URL validation, output escaping, HTML sanitization, and abuse limits standardize karein.
-  - [x] **3.4 Audit trail:** Role changes, content edits, publishes, media deletes, settings, moderation, and restore actions ke actor/action/target/time/request ID and safe before/after summary log karein.
-  - [x] **3.5 Admin isolation:** Non-admin users ko admin routes/actions se server-side deny karein; client-side hidden buttons ko security control na maanein.
+  - [ ] **3.1 Capability audit:** Existing role/capability implementation ko route, API, and UI level par verify karein; gaps ke liye shared `can(...)` rules enforce karein.
+  - [ ] **3.2 Request protection:** PHP forms/API ke liye CSRF; Android/API requests ke liye verified ID tokens; all mutations ke liye server-side authorization and input validation enforce karein.
+  - [ ] **3.3 Upload and output safety:** File MIME/size checks, safe filenames, URL validation, output escaping, HTML sanitization, and abuse limits standardize karein.
+  - [ ] **3.4 Audit trail:** Role changes, content edits, publishes, media deletes, settings, moderation, and restore actions ke actor/action/target/time/request ID and safe before/after summary log karein.
+  - [ ] **3.5 Admin isolation:** Non-admin users ko admin routes/actions se server-side deny karein; client-side hidden buttons ko security control na maanein.
 
 - [ ] **Phase 4 — API, Search & Performance**
   - [ ] **4.1 Versioned APIs:** Notes, MCQs, notices, media, users/roles, reports, builder, and theme ke stable `/api/v1/` contracts define karein with auth scopes, pagination, filtering, and consistent errors.

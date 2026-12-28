@@ -254,6 +254,11 @@ if ($path === '/api' || str_starts_with($path, '/api/')) {
         $method === 'GET' && $path === '/api/admin/tools/health' => (new RolesAndSettingsController())->healthCheck(),
         $method === 'GET' && $path === '/api/admin/tools/export' => (new RolesAndSettingsController())->exportBackup(),
         $method === 'POST' && $path === '/api/admin/tools/import' => (new RolesAndSettingsController())->importBackup(),
+        // CMS chapter revisions / autosave / restore (sub-phase 5.4 — draft, preview, publish)
+        $method === 'POST' && $path === '/api/admin/content/chapter-autosave' => (new CmsController())->chapterAutosave(),
+        $method === 'GET' && $path === '/api/admin/content/chapter-revisions' => (new CmsController())->chapterRevisions(),
+        $method === 'POST' && $path === '/api/admin/content/chapter-restore' => (new CmsController())->chapterRestore(),
+        $method === 'GET' && $path === '/api/admin/content/checks' => (new AdminController())->contentChecks(),
 
         default => Http::error('API endpoint not found.', 404),
     };

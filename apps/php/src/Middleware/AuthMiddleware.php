@@ -84,6 +84,16 @@ final class AuthMiddleware
     }
 
     /**
+     * Alias of requireUser() for authenticated user routes.
+     *
+     * @return array<string, mixed>
+     */
+    public static function requireAuth(): array
+    {
+        return self::requireUser();
+    }
+
+    /**
      * @return array<string, mixed>
      */
     public static function requireAdmin(): array

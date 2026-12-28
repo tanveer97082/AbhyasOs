@@ -68,6 +68,7 @@ $menuItems = [
     ['id' => 'settings', 'label' => 'Settings', 'group' => 'System'],
     ['id' => 'ai', 'label' => 'AI Console', 'group' => 'System'],
     ['id' => 'builder', 'label' => 'Page Builder', 'group' => 'System'],
+    ['id' => 'theme-presets', 'label' => 'Presets', 'group' => 'System'],
 ];
 
 $classOptions = [
@@ -798,6 +799,10 @@ $classOptions = [
       <!-- 11. Page Builder (sub-phase 5.1 — builder foundation) -->
       <section class="wp-panel" data-wp-panel="builder" hidden>
         <div class="wp-builder-shell" id="wpBuilderRoot"></div>
+      </section>
+
+      <section class="wp-panel" data-wp-panel="theme-presets" hidden>
+        <div id="wpThemePresetsRoot" class="wp-theme-presets"></div>
       </section>
 
       <!-- 10. Tools & Backup -->

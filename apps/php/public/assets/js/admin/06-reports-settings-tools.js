@@ -126,8 +126,123 @@ async function loadAuditLogs() {
   }
 }
 
+// ---- 7.1 Content Quality Checks ----
+let checksPage = 1;
+const CHECKS_PER_PAGE = 50;
+
+const CHECKS_CLASS_LABELS = {
+  class6: 'Class 6', class7: 'Class 7', class8: 'Class 8', class9: 'Class 9', class10: 'Class 10',
+  class11: 'Class 11 (BSEB)', class11cbse: 'Class 11 (CBSE)', class12: 'Class 12 (BSEB)',
+  class12cbse: 'Class 12 (CBSE)', neet_jee: 'NEET / JEE'
+};
+
+async function loadContentChecks() {
+  const box = document.getElementById('wpContentChecksBox');
+  const subjEl = document.getElementById('wpChecksSubject');
+  const clsEl = document.getElementById('wpChecksClass');
+  if (!box) return;
+  renderSkeletonCards(box, 3);
+  try {
+    const params = new URLSearchParams();
+    const subject = (subjEl && subjEl.value) ? String(subjEl.value).trim() : '';
+    const cls = (clsEl && clsEl.value) ? String(clsEl.value).trim() : '';
+    const sevBtn = document.querySelector('#wpChecksSeveritySeg .is-active');
+    const sev = sevBtn ? String(sevBtn.dataset.checksSev || 'all') : 'all';
+    if (subject !== '') params.set('subject', subject);
+    if (cls !== '') params.set('class', cls);
+    if (sev !== '' && sev !== 'all') params.set('severity', sev);
+    params.set('page', String(checksPage));
+    params.set('limit', String(CHECKS_PER_PAGE));
+    const data = await api(`/api/admin/content/checks?${params.toString()}`);
+    clear(box);
+    const summary = data.summary || {};
+    checksPage = (data.meta && data.meta.page) || 1;
+
+    // Summary strip.
+    const strip = el('div', { class: 'wp-grid-4 wp-stack' },
+      statCard(t('content_checks_summary_total'), summary.totalChapters ?? 0, 'neutral'),
+      statCard(t('content_checks_summary_checked'), summary.checked ?? 0, 'neutral'),
+      statCard(t('content_checks_summary_passed'), summary.passed ?? 0, 'ok'),
+      statCard(t('content_checks_summary_failed'), summary.failed ?? 0, summary.failed > 0 ? 'danger' : 'ok')
+    );
+    box.appendChild(strip);
+    const strip2 = el('div', { class: 'wp-grid-4 wp-stack' },
+      statCard(t('content_checks_summary_errors'), summary.errors ?? 0, summary.errors > 0 ? 'danger' : 'ok'),
+      statCard(t('content_checks_summary_warnings'), summary.warnings ?? 0, summary.warnings > 0 ? 'warn' : 'ok')
+    );
+    box.appendChild(strip2);
+
+    const items = data.items || [];
+    if (items.length === 0) {
+      box.appendChild(renderEmpty(t('content_checks_empty'), t('content_checks_empty_desc')));
+    } else {
+      const tableWrap = el('div', { class: 'wp-table-wrap' });
+      const table = el('table', { class: 'wp-table' });
+      table.appendChild(el('thead', {}, el('tr', {},
+        el('th', { text: t('content_checks_file') }),
+        el('th', { text: t('content_checks_class') }),
+        el('th', { text: t('content_checks_subject') }),
+        el('th', { text: t('content_checks_chapter') }),
+        el('th', { text: t('content_checks_status') }),
+        el('th', { text: t('content_checks_issues') })
+      )));
+      const tbody = el('tbody');
+      for (const it of items) {
+        const hasError = (it.issues || []).some((i) => i.severity === 'error');
+        tbody.appendChild(el('tr', {},
+          el('td', { class: 'wp-tabular wp-code', text: it.file || '' }),
+          el('td', { class: 'wp-tabular', text: it.class || '' }),
+          el('td', { class: 'wp-tabular', text: `${it.subject || ''}${it.subjectEn ? ' · ' + it.subjectEn : ''}` }),
+          el('td', { class: 'wp-tabular', text: it.titleEn || `Ch ${it.chapterId}` }),
+          el('td', {}, el('span', { class: `wp-badge ${hasError ? 'wp-badge-danger' : 'wp-badge-ok'}`, text: hasError ? t('content_checks_failed') : t('content_checks_passed') })),
+          el('td', {}, renderIssueList(it.issues || []))
+        ));
+      }
+      table.appendChild(tbody);
+      tableWrap.appendChild(table);
+      box.appendChild(tableWrap);
+      const pg = el('div', { class: 'wp-stack' });
+      renderPagination(pg, checksPage, data.meta ? data.meta.total : 0, CHECKS_PER_PAGE, (p) => { checksPage = p; loadContentChecks(); });
+      box.appendChild(pg);
+    }
+  } catch (err) {
+    clear(box);
+    box.appendChild(renderErrorEmpty(t('content_checks_empty'), err.message, loadContentChecks));
+    toast(err.message, 'error');
+  }
+}
+
+function statCard(label, value, kind) {
+  const kindClass = {
+    ok: 'wp-badge wp-badge-ok',
+    warn: 'wp-badge wp-badge-warn',
+    danger: 'wp-badge wp-badge-danger',
+    neutral: 'wp-badge wp-badge-neutral',
+  }[kind] || 'wp-badge wp-badge-ok';
+  return el('div', { class: 'wp-card wp-stack' },
+    el('span', { class: 'wp-muted wp-tabular', text: label }),
+    el('strong', { class: 'wp-kpi-val', text: String(value) }),
+    el('span', { class: kindClass, text: kind === 'neutral' ? '' : String(value) })
+  );
+}
+
+function renderIssueList(issues) {
+  if (!issues || issues.length === 0) {
+    return el('span', { class: 'wp-badge wp-badge-ok', text: t('content_checks_no_issues') });
+  }
+  const wrap = el('div', { class: 'wp-stack' });
+  for (const it of issues) {
+    const cls = it.severity === 'error' ? 'wp-badge wp-badge-danger' : 'wp-badge wp-badge-warn';
+    wrap.appendChild(el('div', { class: 'wp-item', style: 'padding:2px 4px;' },
+      el('span', { class: cls, text: it.code }),
+      el('span', { class: 'wp-muted wp-tabular', text: it.message })
+    ));
+  }
+  return wrap;
+}
+
 async function loadTools() {
-  await Promise.allSettled([loadToolHealth(), loadAuditLogs()]);
+  await Promise.allSettled([loadToolHealth(), loadAuditLogs(), loadContentChecks()]);
 }
 
 function bindReportsSettingsToolsEvents() {
@@ -320,6 +435,22 @@ function bindReportsSettingsToolsEvents() {
       document.getElementById('wpBackupPreviewConfirm')?.addEventListener('click', apply);
     });
   }
+
+  // Content Quality Checks (sub-phase 7.1)
+  document.getElementById('wpChecksRunBtn')?.addEventListener('click', () => {
+    checksPage = 1;
+    loadContentChecks();
+  });
+  document.querySelectorAll('#wpChecksSeveritySeg [data-checks-sev]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('#wpChecksSeveritySeg [data-checks-sev]').forEach((b) => b.classList.toggle('is-active', b === btn));
+      ListState.save('content_checks', { severity: btn.dataset.checksSev });
+      checksPage = 1;
+      loadContentChecks();
+    });
+  });
+  document.getElementById('wpChecksSubject')?.addEventListener('change', () => { checksPage = 1; loadContentChecks(); });
+  document.getElementById('wpChecksClass')?.addEventListener('change', () => { checksPage = 1; loadContentChecks(); });
 
   function escHtml(str) {
     const d = document.createElement('div');

@@ -794,6 +794,101 @@ function getFirebaseAuth() {
   return window.firebase.auth();
 }
 
+async function completeFirebaseLogin(payload) {
+  setStatus('authStatus', tr('googleVerifying'));
+  const res = await api('/api/auth/firebase-login', {
+    method: 'POST',
+    body: payload,
+  });
+  authToken = res.token || null;
+  currentUser = res.user || null;
+  if (currentUser?.student_class && typeof applyClassSelection === 'function') {
+    applyClassSelection(currentUser.student_class);
+  }
+  updateSessionUi();
+  closeAuthModal();
+  try { window.google?.accounts?.id?.cancel(); } catch { /* ignore */ }
+  toast(tr('googleSuccess'), 'ok');
+  window.dispatchEvent(new CustomEvent('abhyas:auth', { detail: { user: currentUser } }));
+  if (document.body.dataset.page === 'dashboard' && typeof initDashboard === 'function') {
+    initDashboard();
+  }
+  return res;
+}
+
+async function handleFirebaseRedirectResult() {
+  const fbAuth = getFirebaseAuth();
+  if (!fbAuth || typeof fbAuth.getRedirectResult !== 'function') return false;
+  try {
+    const result = await fbAuth.getRedirectResult();
+    if (result?.user) {
+      const idToken = await result.user.getIdToken();
+      if (idToken) {
+        await completeFirebaseLogin({ idToken });
+        return true;
+      }
+    }
+  } catch (err) {
+    if (err?.message) toast(err.message, 'error');
+  }
+  return false;
+}
+
+let googleOneTapInitialized = false;
+function initGoogleOneTap() {
+  if (googleOneTapInitialized || currentUser) return;
+  const modal = document.getElementById('authModal');
+  const enabled = modal?.dataset.googleOneTap === '1';
+  const clientId = String(modal?.dataset.googleClientId || '').trim();
+  if (!enabled || !clientId) return;
+
+  let attempts = 0;
+  const tryBoot = () => {
+    if (currentUser || googleOneTapInitialized) return;
+    const gsi = window.google?.accounts?.id;
+    if (!gsi) {
+      attempts += 1;
+      if (attempts < 25) setTimeout(tryBoot, 200);
+      return;
+    }
+    googleOneTapInitialized = true;
+    try {
+      gsi.initialize({
+        client_id: clientId,
+        auto_select: false,
+        cancel_on_tap_outside: true,
+        context: 'signin',
+        use_fedcm_for_prompt: true,
+        callback: async (response) => {
+          const googleIdToken = String(response?.credential || '').trim();
+          if (!googleIdToken || currentUser) return;
+          try {
+            const fbAuth = getFirebaseAuth();
+            if (fbAuth && window.firebase?.auth?.GoogleAuthProvider?.credential) {
+              try {
+                const cred = window.firebase.auth.GoogleAuthProvider.credential(googleIdToken);
+                const fbRes = await fbAuth.signInWithCredential(cred);
+                const idToken = await fbRes.user.getIdToken();
+                await completeFirebaseLogin({ idToken, googleIdToken });
+                return;
+              } catch {
+                // Fall back to direct backend token verification below
+              }
+            }
+            await completeFirebaseLogin({ googleIdToken });
+          } catch (err) {
+            toast(err?.message || tr('googleError'), 'error');
+          }
+        },
+      });
+      gsi.prompt();
+    } catch {
+      googleOneTapInitialized = false;
+    }
+  };
+  tryBoot();
+}
+
 function openAuthModal() {
   const modal = document.getElementById('authModal');
   if (!modal || !modal.hidden) return;
@@ -995,26 +1090,28 @@ function initChrome() {
       const provider = new window.firebase.auth.GoogleAuthProvider();
       provider.addScope('email');
       provider.addScope('profile');
+      provider.setCustomParameters({ prompt: 'select_account' });
       const result = await fbAuth.signInWithPopup(provider);
       const idToken = await result.user.getIdToken();
-      setStatus('authStatus', tr('googleVerifying'));
-      const res = await api('/api/auth/firebase-login', {
-        method: 'POST',
-        body: { idToken },
-      });
-      authToken = res.token || null;
-      currentUser = res.user || null;
-      if (currentUser?.student_class && typeof applyClassSelection === 'function') {
-        applyClassSelection(currentUser.student_class);
-      }
-      updateSessionUi();
-      closeAuthModal();
-      toast(tr('googleSuccess'), 'ok');
-      window.dispatchEvent(new CustomEvent('abhyas:auth', { detail: { user: currentUser } }));
-      if (document.body.dataset.page === 'dashboard' && typeof initDashboard === 'function') {
-        initDashboard();
-      }
+      await completeFirebaseLogin({ idToken });
     } catch (err) {
+      const code = err?.code || '';
+      if (
+        code === 'auth/popup-blocked'
+        || code === 'auth/operation-not-supported-in-this-environment'
+        || code === 'auth/cancelled-popup-request'
+      ) {
+        try {
+          const provider = new window.firebase.auth.GoogleAuthProvider();
+          provider.addScope('email');
+          provider.addScope('profile');
+          await fbAuth.signInWithRedirect(provider);
+          return;
+        } catch (redirErr) {
+          setStatus('authStatus', redirErr?.message || tr('googleError'), 'error');
+          return;
+        }
+      }
       setStatus('authStatus', err?.message || tr('googleError'), 'error');
     } finally {
       if (googleBtn) googleBtn.disabled = false;
@@ -2484,6 +2581,12 @@ async function bootApp() {
     }
   } catch {
     // Guest session is expected when not logged in
+  }
+  if (!currentUser && typeof handleFirebaseRedirectResult === 'function') {
+    await handleFirebaseRedirectResult();
+  }
+  if (!currentUser && typeof initGoogleOneTap === 'function') {
+    initGoogleOneTap();
   }
   enforceGuestGate();
 }

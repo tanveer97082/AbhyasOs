@@ -464,6 +464,436 @@ final class AdminController
         Http::json(['ok' => true, 'count' => count($rows), 'items' => $rows]);
     }
 
+    /**
+     * GET /api/admin/content/checks?subject=&class=&severity=&page=&limit=
+     *
+     * Runs automated content-quality checks over every chapter JSON in
+     * `notes_data` and returns a structured report.
+     *
+     * Checks: JSON validity/schema, required fields (titleEnglish, titleHindi,
+     * fullNotesHtml or overview), broken/missing media URLs (src/href scanned
+     * against /uploads/ and known media), duplicate chapter IDs, duplicate MCQ
+     * IDs within a chapter, empty/missing EN↔HI translations, and unsupported
+     * markup (<script>, on* handlers, javascript:/data: URLs).
+     *
+     * Gated by `content.checks` (held by edit_chapters / publish_chapters /
+     * manage_mcqs holders). Read-only; records an audit entry.
+     */
+    public function contentChecks(): never
+    {
+        $actor = RoleMiddleware::requireCan('content.checks');
+
+        $subjectFilter = strtolower(trim((string) ($_GET['subject'] ?? '')));
+        $classFilter = strtolower(trim((string) ($_GET['class'] ?? '')));
+        $severityFilter = strtolower(trim((string) ($_GET['severity'] ?? '')));
+        if ($severityFilter !== '' && !in_array($severityFilter, ['error', 'warning', 'all'], true)) {
+            Http::error('Invalid severity filter. Use error, warning, or all.', 422);
+        }
+        [$page, $limit] = $this->checksPageLimit();
+
+        $uploadDir = realpath(dirname(__DIR__, 2) . '/public/uploads');
+        $mediaFiles = [];
+        if ($uploadDir !== false && is_dir($uploadDir)) {
+            foreach (scandir($uploadDir) ?: [] as $name) {
+                if ($name === '.' || $name === '..' || str_starts_with($name, '.')) {
+                    continue;
+                }
+                $full = $uploadDir . DIRECTORY_SEPARATOR . $name;
+                if (is_file($full)) {
+                    $mediaFiles[] = $name;
+                }
+            }
+        }
+
+        $subjects = $this->notes->subjectsIndex();
+
+        // First pass: collect chapter metadata only (never hold chapter JSON in
+        // memory — there are 1000+ chapter files, so each file is loaded and
+        // released one at a time in the check pass below).
+        $entries = [];
+        foreach ($subjects as $subjectEntry) {
+            if (!is_array($subjectEntry) || !isset($subjectEntry['c']) || !is_array($subjectEntry['c'])) {
+                continue;
+            }
+            $subjectId = (string) ($subjectEntry['i'] ?? '');
+            if ($subjectId === '') {
+                continue;
+            }
+            $resolvedClass = Catalog::classForSubject($subjectId);
+            if ($classFilter !== '' && $resolvedClass !== $classFilter) {
+                continue;
+            }
+            if ($subjectFilter !== '' && !str_contains(strtolower($subjectId), $subjectFilter)
+                && !str_contains(strtolower((string) ($subjectEntry['e'] ?? '')), $subjectFilter)
+                && !str_contains(strtolower((string) ($subjectEntry['h'] ?? '')), $subjectFilter)) {
+                continue;
+            }
+            foreach ($subjectEntry['c'] as $ch) {
+                if (!is_array($ch)) {
+                    continue;
+                }
+                $rel = ltrim(str_replace('\\', '/', (string) ($ch['f'] ?? '')), '/');
+                if ($rel === '' || !str_ends_with(strtolower($rel), '.json')) {
+                    continue;
+                }
+                $chapterId = (int) ($ch['i'] ?? 0);
+                $entries[] = [
+                    'file' => $rel,
+                    'class' => $resolvedClass,
+                    'subject' => $subjectId,
+                    'subjectEn' => (string) ($subjectEntry['e'] ?? ''),
+                    'subjectHi' => (string) ($subjectEntry['h'] ?? ''),
+                    'chapterId' => $chapterId,
+                    'titleEn' => (string) ($ch['e'] ?? ''),
+                    'titleHi' => (string) ($ch['h'] ?? ''),
+                ];
+            }
+        }
+        unset($subjects);
+
+        // Duplicate chapter ID detection across all index entries.
+        $idCounts = [];
+        foreach ($entries as $e) {
+            $cid = $e['chapterId'];
+            if ($cid > 0) {
+                $idCounts[$cid] = ($idCounts[$cid] ?? 0) + 1;
+            }
+        }
+
+        // Full scans (no subject/class filter) serve 1000+ chapter files, so the
+        // unfiltered report is cached with a file-mtime signature (Phase 4.4
+        // "cache repeated dataset scans"); filtered scans hit only the subset.
+        $useFullScanCache = $subjectFilter === '' && $classFilter === '';
+        $cached = $useFullScanCache ? $this->checksReadCache($entries) : null;
+
+        if ($cached !== null) {
+            $summary = $cached['summary'];
+            $items = $cached['items'];
+        } else {
+            $items = [];
+            $totalErrors = 0;
+            $totalWarnings = 0;
+            $passed = 0;
+            $failed = 0;
+            $checked = 0;
+
+            foreach ($entries as $e) {
+                $checked++;
+                // Load this chapter JSON alone; release it before the next file.
+                $chapter = $this->notes->readSafeJson($e['file']);
+                $jsonValid = is_array($chapter);
+                $issues = $this->checksCheckChapter($e, $jsonValid, $chapter, $idCounts, $mediaFiles, $uploadDir);
+                unset($chapter);
+
+                $chapterErrors = 0;
+                foreach ($issues as $issue) {
+                    if ($issue['severity'] === 'error') {
+                        $chapterErrors++;
+                        $totalErrors++;
+                    } else {
+                        $totalWarnings++;
+                    }
+                }
+                if ($chapterErrors > 0) {
+                    $failed++;
+                } else {
+                    $passed++;
+                }
+
+                $items[] = [
+                    'file' => $e['file'],
+                    'class' => $e['class'],
+                    'subject' => $e['subject'],
+                    'subjectEn' => $e['subjectEn'],
+                    'subjectHi' => $e['subjectHi'],
+                    'chapterId' => $e['chapterId'],
+                    'titleEn' => $e['titleEn'],
+                    'titleHi' => $e['titleHi'],
+                    'jsonValid' => $jsonValid,
+                    'checks' => $this->checksSummarize($issues),
+                    'issues' => array_values($issues),
+                ];
+            }
+            unset($entries, $idCounts);
+
+            $summary = [
+                'totalChapters' => count($items),
+                'checked' => $checked,
+                'passed' => $passed,
+                'failed' => $failed,
+                'errors' => $totalErrors,
+                'warnings' => $totalWarnings,
+            ];
+            if ($useFullScanCache) {
+                $this->checksWriteCache($items, $summary);
+            }
+        }
+
+        // Severity filter: keep items that have at least one issue matching the
+        // filter (applied after the scan/cache so the summary stays complete).
+        if ($severityFilter !== '' && $severityFilter !== 'all') {
+            $items = array_values(array_filter($items, static function (array $it) use ($severityFilter): bool {
+                foreach ($it['issues'] ?? [] as $issue) {
+                    if (is_array($issue) && ($issue['severity'] ?? '') === $severityFilter) {
+                        return true;
+                    }
+                }
+                return false;
+            }));
+        }
+
+        usort($items, static fn (array $a, array $b): int => strcmp((string) $a['file'], (string) $b['file']));
+
+        usort($items, static fn (array $a, array $b): int => strcmp((string) $a['file'], (string) $b['file']));
+
+        [$paginated, $meta] = $this->paginateItems($items, $page, $limit);
+
+        AuditLogger::record($actor, 'content.checks_run', 'content', 'checks', [
+            'subject' => $subjectFilter,
+            'class' => $classFilter,
+            'severity' => $severityFilter,
+            'totalChapters' => $checked,
+            'passed' => $passed,
+            'failed' => $failed,
+            'errors' => $totalErrors,
+            'warnings' => $totalWarnings,
+        ]);
+
+        Http::json([
+            'ok' => true,
+            'summary' => [
+                'totalChapters' => count($entries),
+                'checked' => $checked,
+                'passed' => $passed,
+                'failed' => $failed,
+                'errors' => $totalErrors,
+                'warnings' => $totalWarnings,
+            ],
+            'items' => $paginated,
+            'meta' => $meta,
+            'filters' => [
+                'subject' => $subjectFilter,
+                'class' => $classFilter,
+                'severity' => $severityFilter,
+            ],
+        ]);
+    }
+
+    /**
+     * Run every content check against one chapter entry. The chapter JSON is
+     * passed in already loaded (null when invalid/missing) so callers can
+     * process files one at a time.
+     *
+     * @return array<int, array{code: string, severity: string, field: string, message: string}>
+     */
+    private function checksCheckChapter(array $e, bool $jsonValid, ?array $chapter, array $idCounts, array $mediaFiles, ?string $uploadDir): array
+    {
+        $issues = [];
+
+        // 1. JSON validity.
+        if (!$jsonValid || $chapter === null) {
+            $issues[] = ['code' => 'json_invalid', 'severity' => 'error', 'field' => 'file', 'message' => 'Chapter JSON is invalid or could not be parsed.'];
+            return $issues;
+        }
+
+        // 2. Required fields: titleEnglish, titleHindi, fullNotesHtml or overview.
+        $titleEn = (string) ($chapter['titleEnglish'] ?? '');
+        $titleHi = (string) ($chapter['titleHindi'] ?? '');
+        $fullNotesHtml = (string) ($chapter['fullNotesHtml'] ?? '');
+        $fullNotesHtmlEn = (string) ($chapter['fullNotesHtmlEn'] ?? '');
+        $overview = (string) ($chapter['overview'] ?? '');
+
+        if ($titleEn === '') {
+            $issues[] = ['code' => 'missing_required_field', 'severity' => 'warning', 'field' => 'titleEnglish', 'message' => 'Required field "titleEnglish" is missing or empty.'];
+        }
+        if ($titleHi === '') {
+            $issues[] = ['code' => 'missing_required_field', 'severity' => 'warning', 'field' => 'titleHindi', 'message' => 'Required field "titleHindi" is missing or empty.'];
+        }
+        if ($fullNotesHtml === '' && $overview === '' && $fullNotesHtmlEn === '') {
+            $issues[] = ['code' => 'missing_required_field', 'severity' => 'warning', 'field' => 'fullNotesHtml/overview', 'message' => 'At least one of fullNotesHtml, fullNotesHtmlEn, or overview is required.'];
+        }
+
+        // 3. Broken / missing media URLs from src/href attributes.
+        $htmlFields = [
+            'fullNotesHtml' => $fullNotesHtml,
+            'fullNotesHtmlEn' => $fullNotesHtmlEn,
+            'overview' => $overview,
+        ];
+        foreach ($htmlFields as $fieldName => $html) {
+            if ($html === '') {
+                continue;
+            }
+            $this->checksScanHtml($html, $fieldName, $mediaFiles, $uploadDir, $issues);
+        }
+
+        // 4. Duplicate chapter ID across all chapters.
+        $cid = $e['chapterId'];
+        if ($cid > 0 && isset($idCounts[$cid]) && $idCounts[$cid] > 1) {
+            $issues[] = ['code' => 'duplicate_chapter_id', 'severity' => 'error', 'field' => 'id', 'message' => "Chapter id {$cid} is used by " . $idCounts[$cid] . " chapter(s)."];
+        }
+
+        // 5. Duplicate MCQ IDs within this chapter.
+        $mcqIdCounts = [];
+        $mcqs = is_array($chapter['mcqs'] ?? null) ? $chapter['mcqs'] : [];
+        foreach ($mcqs as $mcq) {
+            if (!is_array($mcq)) {
+                continue;
+            }
+            $mid = (string) ($mcq['id'] ?? '');
+            if ($mid === '') {
+                continue;
+            }
+            $mcqIdCounts[$mid] = ($mcqIdCounts[$mid] ?? 0) + 1;
+        }
+        foreach ($mcqs as $mcq) {
+            if (!is_array($mcq)) {
+                continue;
+            }
+            $mid = (string) ($mcq['id'] ?? '');
+            if ($mid !== '' && isset($mcqIdCounts[$mid]) && $mcqIdCounts[$mid] > 1) {
+                $issues[] = ['code' => 'duplicate_mcq_id', 'severity' => 'warning', 'field' => 'mcqs[].id', 'message' => "MCQ id {$mid} appears more than once in this chapter."];
+                break; // one issue per chapter is enough
+            }
+        }
+
+        // 6. Empty / missing EN<->HI translations.
+        if ($titleEn !== '' && $titleHi === '') {
+            $issues[] = ['code' => 'empty_translation_hi', 'severity' => 'warning', 'field' => 'titleHindi', 'message' => 'Hindi translation is missing while English title is present.'];
+        }
+        if ($titleHi !== '' && $titleEn === '') {
+            $issues[] = ['code' => 'empty_translation_en', 'severity' => 'warning', 'field' => 'titleEnglish', 'message' => 'English translation is missing while Hindi title is present.'];
+        }
+        if ($fullNotesHtml !== '' && $fullNotesHtmlEn === '' && $overview === '') {
+            $issues[] = ['code' => 'empty_translation_en', 'severity' => 'warning', 'field' => 'fullNotesHtmlEn', 'message' => 'English notes HTML is missing while Hindi notes are present.'];
+        }
+        if ($fullNotesHtmlEn !== '' && $fullNotesHtml === '' && $overview === '') {
+            $issues[] = ['code' => 'empty_translation_hi', 'severity' => 'warning', 'field' => 'fullNotesHtml', 'message' => 'Hindi notes HTML is missing while English notes are present.'];
+        }
+
+        return $issues;
+    }
+
+    /**
+     * Scan one HTML field for src/href URLs and unsafe markup, appending issues.
+     */
+    private function checksScanHtml(string $html, string $fieldName, array $mediaFiles, ?string $uploadDir, array &$issues): void
+    {
+        // Unsupported markup: <script> and inline on* event handlers.
+        if (preg_match('/<\s*script\b/i', $html) === 1 || preg_match('/<\s*\/\s*script\s*>/i', $html) === 1) {
+            $issues[] = ['code' => 'unsupported_markup', 'severity' => 'error', 'field' => $fieldName, 'message' => 'HTML contains a <script> element, which is stripped by the sanitizer.'];
+        }
+        if (preg_match('/\bon[A-Za-z]+\s*=/i', $html) === 1) {
+            $issues[] = ['code' => 'unsupported_markup', 'severity' => 'error', 'field' => $fieldName, 'message' => 'HTML contains inline event handlers (on*), which are stripped by the sanitizer.'];
+        }
+        if (preg_match('/\b(vbscript|javascript|data):/i', $html) === 1) {
+            $issues[] = ['code' => 'unsupported_markup', 'severity' => 'error', 'field' => $fieldName, 'message' => 'HTML contains javascript:, data: or vbscript: URLs, which are unsafe and stripped.'];
+        }
+
+        // Broken / missing media URLs: scan src and href attributes.
+        if (preg_match_all('/(?:src|href)\s*=\s*(?:"([^"]*)"|\'([^\']*)\'|([^\s>]+))/i', $html, $matches, PREG_SET_ORDER) === 1) {
+            foreach ($matches as $m) {
+                $url = $m[1] !== null ? $m[1] : ($m[2] !== null ? $m[2] : ($m[3] ?? ''));
+                $url = trim($url);
+                if ($url === '' || $url === '#') {
+                    continue;
+                }
+                $lower = strtolower($url);
+                if (str_starts_with($lower, 'javascript:') || str_starts_with($lower, 'data:')
+                    || str_starts_with($lower, 'vbscript:') || str_starts_with($url, '//')) {
+                    // Already flagged as unsupported markup above when present; avoid double noise here.
+                    continue;
+                }
+                if (str_starts_with($lower, '/uploads/')) {
+                    $basename = basename($url);
+                    $known = in_array($basename, $mediaFiles, true);
+                    $exists = $uploadDir !== false && is_file($uploadDir . DIRECTORY_SEPARATOR . $basename);
+                    if (!$known && !$exists) {
+                        $issues[] = ['code' => 'broken_media_url', 'severity' => 'warning', 'field' => $fieldName, 'message' => "Media URL {$url} references a file that is not present in public/uploads."];
+                    }
+                }
+            }
+        }
+    }
+
+    /**
+     * Collapse per-check issues into a checks summary map.
+     */
+    private function checksSummarize(array $issues): array
+    {
+        $summary = [
+            'jsonValid' => true,
+            'requiredFields' => true,
+            'linksMedia' => true,
+            'duplicateIds' => true,
+            'translations' => true,
+            'markup' => true,
+        ];
+        foreach ($issues as $issue) {
+            switch ($issue['code']) {
+                case 'json_invalid':
+                    $summary['jsonValid'] = false;
+                    break;
+                case 'missing_required_field':
+                    $summary['requiredFields'] = false;
+                    break;
+                case 'broken_media_url':
+                    $summary['linksMedia'] = false;
+                    break;
+                case 'duplicate_chapter_id':
+                    $summary['duplicateIds'] = false;
+                    break;
+                case 'duplicate_mcq_id':
+                    $summary['duplicateIds'] = false;
+                    break;
+                case 'empty_translation_en':
+                case 'empty_translation_hi':
+                    $summary['translations'] = false;
+                    break;
+                case 'unsupported_markup':
+                    $summary['markup'] = false;
+                    break;
+            }
+        }
+        return $summary;
+    }
+
+    private function checksPageLimit(): array
+    {
+        $page = (int) ($_GET['page'] ?? 1);
+        $limit = (int) ($_GET['limit'] ?? 50);
+        if ($page < 1) {
+            $page = 1;
+        }
+        if ($limit < 1) {
+            $limit = 50;
+        }
+        if ($limit > 200) {
+            $limit = 200;
+        }
+        return [$page, $limit];
+    }
+
+    /**
+     * @param array<int, array> $items
+     * @return array{0: array<int, array>, 1: array{page: int, limit: int, total: int, totalPages: int}}
+     */
+    private function paginateItems(array $items, int $page, int $limit): array
+    {
+        $total = count($items);
+        $totalPages = (int) ceil($total / max(1, $limit));
+        if ($totalPages === 0) {
+            $totalPages = 1;
+        }
+        if ($page > $totalPages) {
+            $page = $totalPages;
+        }
+        $offset = ($page - 1) * $limit;
+        return [
+            array_values(array_slice($items, $offset, $limit, true)),
+            ['page' => $page, 'limit' => $limit, 'total' => $total, 'totalPages' => $totalPages],
+        ];
+    }
+
     public function updateChapter(): never
     {
         $body = Http::jsonBody(4 * 1024 * 1024);

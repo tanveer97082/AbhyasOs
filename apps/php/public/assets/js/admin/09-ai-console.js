@@ -88,7 +88,7 @@ function wireAiConsoleEvents() {
         }
         const res = await api('/api/admin/ai/settings', {
           method: 'POST',
-          body: JSON.stringify(payload),
+          body: payload,
         });
         if (aiState.scope === 'global') aiState.global = res.settings || {};
         else aiState.personal = res.settings || {};
@@ -105,7 +105,7 @@ function wireAiConsoleEvents() {
     cronBtn.addEventListener('click', async () => {
       cronBtn.disabled = true;
       try {
-        const res = await api('/api/admin/ai/cron-run', { method: 'POST', body: '{}' });
+        const res = await api('/api/admin/ai/cron-run', { method: 'POST', body: {} });
         const outEl = document.getElementById('wpAiOutput');
         const provEl = document.getElementById('wpAiProviderLabel');
         if (provEl) provEl.textContent = `(Exam Cron — ${res.feed_count || 0} live notices)`;
@@ -133,11 +133,11 @@ function wireAiConsoleEvents() {
       try {
         const res = await api('/api/admin/ai/run', {
           method: 'POST',
-          body: JSON.stringify({
+          body: {
             prompt,
             scope: aiState.scope,
             model: document.getElementById('wpAiModelInput')?.value.trim() || '',
-          }),
+          },
         });
         if (provEl) provEl.textContent = `(${res.provider || res.scope})`;
         if (outEl) outEl.value = res.output || '';
@@ -165,14 +165,14 @@ function wireAiConsoleEvents() {
       try {
         const res = await api('/api/admin/ai/publish-notice', {
           method: 'POST',
-          body: JSON.stringify({
+          body: {
             title: document.getElementById('wpAiNoticeTitle')?.value.trim() || '',
             summary: document.getElementById('wpAiNoticeSummary')?.value.trim() || '',
             target_exam: document.getElementById('wpAiNoticeTarget')?.value || 'all',
             category: document.getElementById('wpAiNoticeCat')?.value || 'exam_notice',
             priority: document.getElementById('wpAiNoticePriority')?.value || 'high',
             url: document.getElementById('wpAiNoticeUrl')?.value.trim() || '',
-          }),
+          },
         });
         pubForm.reset();
         toast(`Popup notification published (${res.count || 0} active)`, 'ok');

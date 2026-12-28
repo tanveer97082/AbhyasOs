@@ -64,6 +64,10 @@
         { key: 'src', labelKey: 'prop_url', type: 'text' },
         { key: 'alt', labelKey: 'prop_alt', type: 'text' },
         { key: 'width', labelKey: 'prop_width', type: 'select', options: ['auto', '50%', '100%'] },
+        { key: 'loading', labelKey: 'prop_loading', type: 'select', options: [
+          { value: 'lazy', labelKey: 'loading_lazy' },
+          { value: 'eager', labelKey: 'loading_eager' },
+        ]},
         { key: 'caption', labelKey: 'prop_caption', type: 'text' },
       ],
       render: function (props) {
@@ -77,6 +81,7 @@
         img.style.border = '1px solid var(--wp-border)';
         img.style.borderRadius = 'var(--wp-radius-sm)';
         img.style.display = 'inline-block';
+        img.loading = props.loading === 'lazy' ? 'lazy' : '';
         if (String(props.src || '').trim()) {
           img.src = String(props.src || '');
           wrap.appendChild(img);

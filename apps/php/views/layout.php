@@ -154,9 +154,37 @@ $siteLogoUrl = trim((string) ($siteSettings['site_logo'] ?? ''));
   <meta name="theme-color" content="#10B981" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
 
-  <!-- Firebase SDK (for Google Sign-In on PHP portal) -->
+  <?php
+  $appletConfig = [];
+  $appletConfigPath = dirname(__DIR__, 3) . '/firebase-applet-config.json';
+  if (is_file($appletConfigPath)) {
+      $parsed = json_decode((string) file_get_contents($appletConfigPath), true);
+      if (is_array($parsed)) {
+          $appletConfig = $parsed;
+      }
+  }
+  $firebaseApiKey = \App\Config\Env::get('FIREBASE_API_KEY', '');
+  if ($firebaseApiKey === '' && is_string($appletConfig['apiKey'] ?? null)) {
+      $firebaseApiKey = $appletConfig['apiKey'];
+  }
+  $firebaseAuthDomain = \App\Config\Env::get('FIREBASE_AUTH_DOMAIN', '');
+  if ($firebaseAuthDomain === '') {
+      $firebaseAuthDomain = is_string($appletConfig['authDomain'] ?? null) && $appletConfig['authDomain'] !== ''
+          ? $appletConfig['authDomain']
+          : 'gen-lang-client-03527469-7aaf8.firebaseapp.com';
+  }
+  $googleClientId = \App\Config\Env::get('GOOGLE_CLIENT_ID', '');
+  if ($googleClientId === '' && is_string($appletConfig['oAuthClientId'] ?? null)) {
+      $googleClientId = $appletConfig['oAuthClientId'];
+  }
+  $googleOneTapEnabled = \App\Config\Env::get('GOOGLE_ONE_TAP_ENABLED', '1') !== '0' && $googleClientId !== '';
+  ?>
+  <!-- Firebase SDK & Google One Tap (for Google Sign-In on PHP portal) -->
   <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js" defer></script>
   <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js" defer></script>
+  <?php if ($googleOneTapEnabled): ?>
+    <script src="https://accounts.google.com/gsi/client" async defer></script>
+  <?php endif; ?>
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
   <meta name="apple-mobile-web-app-title" content="AbhyasOS" />
   <meta name="csrf-token" content="<?= Http::esc(SessionService::csrfToken()) ?>" />
@@ -348,19 +376,9 @@ $siteLogoUrl = trim((string) ($siteSettings['site_logo'] ?? ''));
 
   <!-- Auth Modal (Persistent HttpOnly PHP session cookie + CSRF token) -->
   <?php
-  $firebaseApiKey = \App\Config\Env::get('FIREBASE_API_KEY', '');
-  if ($firebaseApiKey === '') {
-      $appletConfigPath = dirname(__DIR__, 3) . '/firebase-applet-config.json';
-      if (is_file($appletConfigPath)) {
-          $parsed = json_decode((string) file_get_contents($appletConfigPath), true);
-          if (is_array($parsed) && is_string($parsed['apiKey'] ?? null)) {
-              $firebaseApiKey = $parsed['apiKey'];
-          }
-      }
-  }
   $firebaseConfig = [
       'apiKey' => $firebaseApiKey,
-      'authDomain' => 'gen-lang-client-03527469-7aaf8.firebaseapp.com',
+      'authDomain' => $firebaseAuthDomain,
       'projectId' => 'gen-lang-client-03527469-7aaf8',
       'storageBucket' => 'gen-lang-client-03527469-7aaf8.firebasestorage.app',
       'messagingSenderId' => '376865469746',
@@ -368,7 +386,7 @@ $siteLogoUrl = trim((string) ($siteSettings['site_logo'] ?? ''));
       'measurementId' => 'G-E3SP0XCFZZ',
   ];
   ?>
-  <div id="authModal" class="modal" hidden data-firebase-config="<?= Http::esc(json_encode($firebaseConfig, JSON_UNESCAPED_SLASHES)) ?>">
+  <div id="authModal" class="modal" hidden data-firebase-config="<?= Http::esc(json_encode($firebaseConfig, JSON_UNESCAPED_SLASHES)) ?>" data-google-client-id="<?= Http::esc($googleClientId) ?>" data-google-one-tap="<?= $googleOneTapEnabled ? '1' : '0' ?>">
     <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="authModalTitle">
       <div class="modal-head">
         <h2 id="authModalTitle" data-i18n="authTitleLogin">Sign in to AbhyasOS</h2>

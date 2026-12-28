@@ -474,6 +474,12 @@ async function bootApp() {
   } catch {
     // Guest session is expected when not logged in
   }
+  if (!currentUser && typeof handleFirebaseRedirectResult === 'function') {
+    await handleFirebaseRedirectResult();
+  }
+  if (!currentUser && typeof initGoogleOneTap === 'function') {
+    initGoogleOneTap();
+  }
   enforceGuestGate();
 }
 

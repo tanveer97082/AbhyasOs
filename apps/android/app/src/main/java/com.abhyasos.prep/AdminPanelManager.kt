@@ -1149,4 +1149,99 @@ object AdminPanelManager {
             Result.failure(ex)
         }
     }
+
+    data class ThemeTokenEntry(val group: String, val key: String, val value: String)
+    data class ThemeTokens(val tokens: List<ThemeTokenEntry>)
+
+    private fun phpV1Request(token: String, path: String, method: String = "GET", jsonBody: String? = null): String {
+        val conn = (URL("$PHP_BASE_URL$path").openConnection() as HttpURLConnection).apply {
+            requestMethod = method
+            setRequestProperty("Authorization", "Bearer $token")
+            setRequestProperty("Content-Type", "application/json; charset=UTF-8")
+            connectTimeout = 15000
+            readTimeout = 15000
+            if (jsonBody != null) {
+                doOutput = true
+            }
+        }
+        return try {
+            if (jsonBody != null) {
+                conn.outputStream.use { it.write(jsonBody.toByteArray(Charsets.UTF_8)) }
+            }
+            val code = conn.responseCode
+            if (code !in 200..299) {
+                val err = readErrorBody(conn).take(500)
+                throw IllegalStateException("PHP v1 request failed ($code): $err")
+            }
+            readBody(conn.inputStream)
+        } finally {
+            conn.disconnect()
+        }
+    }
+
+    suspend fun fetchThemeTokens(context: Context): Result<ThemeTokens> = withContext(Dispatchers.IO) {
+        try {
+            val (_, token) = AdminPanelFirestoreHelpers.requireAdminToken(context)
+            val raw = phpV1Request(token, "/api/v1/theme/tokens")
+            val json = JSONObject(raw)
+            val list = mutableListOf<ThemeTokenEntry>()
+            val arr = json.optJSONArray("tokens")
+            if (arr != null) {
+                for (i in 0 until arr.length()) {
+                    val o = arr.optJSONObject(i) ?: continue
+                    list.add(ThemeTokenEntry(o.optString("group"), o.optString("key"), o.optString("value")))
+                }
+            } else {
+                val groups = json.optJSONObject("groups")
+                if (groups != null) {
+                    val gKeys = groups.keys()
+                    while (gKeys.hasNext()) {
+                        val g = gKeys.next()
+                        val obj = groups.optJSONObject(g) ?: continue
+                        val tKeys = obj.keys()
+                        while (tKeys.hasNext()) {
+                            val k = tKeys.next()
+                            list.add(ThemeTokenEntry(g, k, obj.optString(k)))
+                        }
+                    }
+                }
+            }
+            Result.success(ThemeTokens(list))
+        } catch (ex: Exception) {
+            Log.e(TAG, "fetchThemeTokens failed", ex)
+            Result.failure(ex)
+        }
+    }
+
+    suspend fun fetchThemeTokensDraft(context: Context): Result<String> = withContext(Dispatchers.IO) {
+        try {
+            val (_, token) = AdminPanelFirestoreHelpers.requireAdminToken(context)
+            Result.success(phpV1Request(token, "/api/v1/theme/tokens/draft"))
+        } catch (ex: Exception) {
+            Log.e(TAG, "fetchThemeTokensDraft failed", ex)
+            Result.failure(ex)
+        }
+    }
+
+    suspend fun publishThemeTokens(context: Context): Result<Unit> = withContext(Dispatchers.IO) {
+        try {
+            val (_, token) = AdminPanelFirestoreHelpers.requireAdminToken(context)
+            phpV1Request(token, "/api/v1/theme/tokens/publish", "POST", "{}")
+            Result.success(Unit)
+        } catch (ex: Exception) {
+            Log.e(TAG, "publishThemeTokens failed", ex)
+            Result.failure(ex)
+        }
+    }
+
+    suspend fun resetThemeTokensDraft(context: Context): Result<Unit> = withContext(Dispatchers.IO) {
+        try {
+            val (_, token) = AdminPanelFirestoreHelpers.requireAdminToken(context)
+            phpV1Request(token, "/api/v1/theme/tokens/reset-draft", "POST", "{}")
+            Result.success(Unit)
+        } catch (ex: Exception) {
+            Log.e(TAG, "resetThemeTokensDraft failed", ex)
+            Result.failure(ex)
+        }
+    }
 }

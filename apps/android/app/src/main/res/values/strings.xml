@@ -241,4 +241,29 @@
     <string name="prop_class">Class</string>
     <string name="prop_subject">Subject</string>
     <string name="prop_items">Items</string>
+
+    <!-- Theme preview (Phase 6.2) -->
+    <string name="theme_preview_title">Theme Preview</string>
+    <string name="theme_preview_desc">Draft edits apply to preview only. Publish to make them live.</string>
+    <string name="theme_preview_size">Device size</string>
+    <string name="theme_preview_phone">Phone</string>
+    <string name="theme_preview_tablet">Tablet</string>
+    <string name="theme_preview_desktop">Desktop</string>
+    <string name="theme_preview_refresh">Refresh</string>
+    <string name="theme_preview_publish">Publish</string>
+    <string name="theme_preview_reset_draft">Reset draft</string>
+    <string name="theme_preview_discard">Discard</string>
+    <string name="theme_preview_publish_confirm_title">Publish theme?</string>
+    <string name="theme_preview_publish_confirm_body">Promote the draft to the published theme? This replaces the published tokens.</string>
+    <string name="theme_preview_source_draft">Draft (unpublished)</string>
+    <string name="theme_preview_status_draft">Draft</string>
+    <string name="theme_preview_status_published">Published</string>
+    <string name="theme_preview_dirty">Unpublished draft — preview shows draft tokens.</string>
+    <string name="theme_preview_dirty_title">Unpublished theme changes</string>
+    <string name="theme_preview_dirty_body">You have an unpublished draft. Leave anyway?</string>
+    <string name="theme_published">Theme published.</string>
+    <string name="theme_publish_failed">Publish failed.</string>
+    <string name="theme_draft_reset">Draft reset.</string>
+    <string name="theme_discarded">Edits discarded.</string>
+    <string name="theme_fetch_failed">Failed to load tokens — showing defaults.</string>
 </resources>

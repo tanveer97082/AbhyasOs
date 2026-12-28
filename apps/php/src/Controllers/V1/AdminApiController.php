@@ -12,6 +12,9 @@ use App\Support\BuilderSchema;
 use App\Support\Catalog;
 use App\Support\Http;
 use App\Support\NotesRepository;
+use App\Support\ThemePresets;
+use App\Support\ThemeTokens;
+use PDO;
 
 /**
  * Versioned API v1 — stable read contracts.
@@ -42,9 +45,19 @@ final class AdminApiController
     public function dispatch(string $path, string $method): never
     {
         $resource = trim(str_replace('/api/v1', '', $path), '/');
-        $isBuilderWrite = $resource === 'builder' && in_array($method, ['POST', 'PUT'], true);
-        if ($method !== 'GET' && !$isBuilderWrite) {
-            Http::error('Method not allowed. Use GET.', 405);
+        $writeResources = [
+            'builder',
+            'theme/tokens',
+            'theme/tokens/publish',
+            'theme/tokens/reset-draft',
+            'theme/presets',
+            'theme/presets/publish',
+            'theme/presets/import',
+            'theme/presets/export',
+        ];
+        $isAllowedWrite = in_array($resource, $writeResources, true) && in_array($method, ['POST', 'PUT'], true);
+        if ($method !== 'GET' && !$isAllowedWrite) {
+            Http::error('Method not allowed.', 405);
         }
 
         match (true) {
@@ -56,8 +69,34 @@ final class AdminApiController
             $resource === 'users' => $this->users(),
             $resource === 'reports' => $this->reports(),
             $resource === 'theme' => $this->theme(),
+            $resource === 'theme/tokens' => $method === 'GET' ? $this->themeTokens() : $this->themeTokensSave(),
+            $resource === 'theme/tokens/schema' => $this->themeTokensSchema(),
+            $resource === 'theme/tokens/draft' => $this->themeTokensDraft(),
+            $resource === 'theme/tokens/publish' => $this->themeTokensPublish(),
+            $resource === 'theme/tokens/reset-draft' => $this->themeTokensResetDraft(),
             $resource === 'builder' => $method === 'GET' ? $this->builder() : $this->builder_save(),
             $resource === 'builder/schema' => $method === 'GET' ? $this->builderSchema() : Http::error('Method not allowed. Use GET.', 405),
+            $resource === 'theme/presets' => match (true) {
+                $method === 'GET' => $this->themePresets(),
+                in_array($method, ['POST', 'PUT'], true) => $this->themePresetsSave(),
+                default => Http::error('Method not allowed. Use GET, POST or PUT.', 405),
+            },
+            $resource === 'theme/presets/schema' => match (true) {
+                $method === 'GET' => $this->themePresetsSchema(),
+                default => Http::error('Method not allowed. Use GET.', 405),
+            },
+            $resource === 'theme/presets/publish' => match (true) {
+                in_array($method, ['POST', 'PUT'], true) => $this->themePresetsPublish(),
+                default => Http::error('Method not allowed. Use POST or PUT.', 405),
+            },
+            $resource === 'theme/presets/import' => match (true) {
+                in_array($method, ['POST', 'PUT'], true) => $this->themePresetsImport(),
+                default => Http::error('Method not allowed. Use POST or PUT.', 405),
+            },
+            $resource === 'theme/presets/export' => match (true) {
+                $method === 'GET' || $method === 'POST' || $method === 'PUT' => $this->themePresetsExport(),
+                default => Http::error('Method not allowed. Use GET, POST or PUT.', 405),
+            },
             default => Http::error('API endpoint not found.', 404),
         };
     }
@@ -84,6 +123,13 @@ final class AdminApiController
                 ['path' => '/api/v1/theme', 'method' => 'GET', 'auth' => 'requireCan(settings.read) — manage_options', 'filters' => [], 'description' => 'Get theme settings.'],
                 ['path' => '/api/v1/builder', 'method' => 'GET', 'auth' => 'requireCan(settings.read) — manage_options', 'filters' => [], 'description' => 'Get page builder layout/schema.'],
                 ['path' => '/api/v1/builder', 'method' => 'POST|PUT', 'auth' => 'requireCan(settings.read) — manage_options', 'body' => '{ layout, version?, page? }', 'description' => 'Save page builder layout JSON to site_settings (builder_layout key).'],
+                // Preset endpoints (Phase 6.4)
+                ['path' => '/api/v1/theme/presets', 'method' => 'GET', 'auth' => 'requireCan(settings.read) — manage_options', 'filters' => [], 'description' => 'List all presets (light/draft+published)'],
+                ['path' => '/api/v1/theme/presets/schema', 'method' => 'GET', 'auth' => 'requireCan(settings.read) — manage_options', 'filters' => [], 'description' => 'Get the presets schema (version, types, allowed token groups)'],
+                ['path' => '/api/v1/theme/presets', 'method' => 'POST|PUT', 'auth' => 'requireCan(settings.save) — manage_options', 'body' => '{ preset: {id, name, group, version, isLight, tokensSnapshot} }', 'description' => 'Save or update a preset'],
+                ['path' => '/api/v1/theme/presets/publish', 'method' => 'POST|PUT', 'auth' => 'requireCan(settings.save) — manage_options', 'body' => '{ presetId }', 'description' => 'Promote the preset\'s tokens to the published theme (theme_tokens) and clear its draft.'],
+                ['path' => '/api/v1/theme/presets/import', 'method' => 'POST|PUT', 'auth' => 'requireCan(settings.save) — manage_options', 'body' => '{ json }', 'description' => 'Import a preset from a JSON blob (validated/sanitized/migrated)'],
+                ['path' => '/api/v1/theme/presets/export', 'method' => 'GET|POST|PUT', 'auth' => 'requireCan(settings.read) — manage_options', 'description' => 'Export a preset JSON for download.'],
             ],
         ]);
     }
@@ -571,15 +617,7 @@ final class AdminApiController
         if ($json === false) {
             Http::error('Failed to serialize layout.', 500);
         }
-        $stmt = $pdo->prepare('UPDATE site_settings SET setting_value = :v, updated_at = datetime(\'now\') WHERE setting_key = :k');
-        $stmt->execute([':k' => 'builder_layout', ':v' => $json]);
-        if ($stmt->rowCount() === 0) {
-            $sql = $driver === 'mysql'
-                ? 'INSERT INTO site_settings (setting_key, setting_value) VALUES (:k, :v)'
-                : 'INSERT OR IGNORE INTO site_settings (setting_key, setting_value) VALUES (:k, :v)';
-            $stmt = $pdo->prepare($sql);
-            $stmt->execute([':k' => 'builder_layout', ':v' => $json]);
-        }
+        $this->upsertSiteSetting($pdo, 'builder_layout', $json);
 
         $auditDetails = [
             'version' => $payload['version'],
@@ -660,5 +698,586 @@ final class AdminApiController
             $totalPages = 1;
         }
         return ['page' => $page, 'limit' => $limit, 'total' => $total, 'totalPages' => $totalPages];
+    }
+
+    /**
+     * GET /api/v1/theme/presets — get all presets (both light/draft+published).
+     * settings.read; returns {ok, presets: array}.
+     */
+    public function themePresets(): never
+    {
+        RoleMiddleware::requireCan('settings.read');
+        $pdo = Database::pdo();
+        $rows = $pdo->query('SELECT setting_key, setting_value FROM site_settings')->fetchAll();
+        $map = [];
+        foreach ($rows as $r) {
+            $map[(string) $r['setting_key']] = (string) $r['setting_value'];
+        }
+
+        $presets = [];
+
+        // Load presets from site_settings JSON blob
+        if (isset($map['theme_presets'])) {
+            $stored = json_decode($map['theme_presets'], true);
+            if (is_array($stored)) {
+                foreach ($stored as $p) {
+                    $presets[] = [
+                        'id' => $p['id'] ?? '',
+                        'name' => $p['name'] ?? '',
+                        'group' => $p['group'] ?? 'light',
+                        'version' => $p['version'] ?? ThemePresets::CURRENT_VERSION,
+                        'isLight' => $p['isLight'] ?? true,
+                        'tokensSnapshot' => $p['tokensSnapshot'] ?? [],
+                        'createdAt' => $p['createdAt'] ?? '',
+                        'modifiedAt' => $p['modifiedAt'] ?? '',
+                    ];
+                }
+            }
+        }
+
+        // Also include bundled default presets
+        foreach (ThemePresets::defaultPresets() as $default) {
+            $already = false;
+            foreach ($presets as $p) {
+                if ($p['id'] === $default['id'] && $p['group'] === $default['group']) {
+                    $already = true;
+                    break;
+                }
+            }
+            if (!$already) {
+                $presets[] = [
+                    'id' => $default['id'],
+                    'name' => $default['name'],
+                    'group' => $default['group'],
+                    'version' => $default['version'],
+                    'isLight' => $default['isLight'],
+                    'tokensSnapshot' => $default['tokensSnapshot'],
+                    'createdAt' => $default['createdAt'],
+                    'modifiedAt' => $default['modifiedAt'],
+                ];
+            }
+        }
+
+        Http::json(['ok' => true, 'presets' => $presets]);
+    }
+
+    /**
+     * GET /api/v1/theme/presets/schema — return presets descriptor.
+     * Returns version, supported preset groups, preset types + their allowed token groups.
+     */
+    public function themePresetsSchema(): never
+    {
+        RoleMiddleware::requireCan('settings.read');
+        Http::json(['ok' => true, 'schema' => ThemePresets::descriptor()]);
+    }
+
+    /**
+     * POST|PUT /api/v1/theme/presets — save a preset.
+     * Body: { preset: {...} }; validate/sanitize/migrate; persist; audit theme.presets_save.
+     * Returns {ok, preset}.
+     */
+    public function themePresetsSave(): never
+    {
+        $actor = RoleMiddleware::requireCan('settings.save');
+        $pdo = Database::pdo();
+        $body = Http::jsonBody();
+        $preset = $body['preset'] ?? null;
+        if (!is_array($preset)) {
+            Http::error('Invalid or missing "preset" object in request body.', 422);
+        }
+
+        // Validate
+        $validation = ThemePresets::validate($preset);
+        if (!$validation['valid']) {
+            Http::error('Invalid preset.', 422, array_values($validation['details']));
+        }
+
+        // Sanitize
+        $sanitized = ThemePresets::sanitize($preset);
+
+        // Migrate
+        $migration = ThemePresets::migrate($sanitized);
+        if ($migration['migrated'] === false && $sanitized['version'] !== ThemePresets::CURRENT_VERSION) {
+            Http::error('Unsupported preset version: ' . self::esc((string) $sanitized['version']) . '. Supported: ' . implode(', ', ThemePresets::SUPPORTED_VERSIONS) . '.', 422, [
+                ['path' => 'version', 'message' => 'Unsupported preset version: ' . self::esc((string) $sanitized['version']) . '. Supported: ' . implode(', ', ThemePresets::SUPPORTED_VERSIONS) . '.'],
+            ]);
+        }
+        $preset = $migration['layout'];
+
+        $json = json_encode($preset, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_INVALID_UTF8_SUBSTITUTE);
+        if ($json === false) {
+            Http::error('Failed to serialize preset.', 500);
+        }
+
+        // Persist to site_settings as a JSON blob (theme_presets key)
+        $this->upsertSiteSetting($pdo, 'theme_presets', $json);
+
+        $auditDetails = [
+            'id' => $preset['id'] ?? '',
+            'name' => $preset['name'] ?? '',
+            'version' => $preset['version'],
+            'groups' => count($preset['tokensSnapshot'] ?? []),
+        ];
+        if ($migration['migrated'] === true && $migration['migrationNotes'] !== []) {
+            $auditDetails['migrated'] = true;
+            $auditDetails['migrationNotes'] = $migration['migrationNotes'];
+        }
+        AuditLogger::record($actor, 'theme.presets_save', 'settings', 'theme_presets', $auditDetails, null, 'preset saved: ' . self::esc($preset['id'] ?? 'unknown'));
+
+        Http::json([
+            'ok' => true,
+            'preset' => $preset,
+            'migrated' => $migration['migrated'],
+            'migrationNotes' => $migration['migrationNotes'],
+        ]);
+    }
+
+    /**
+     * POST|PUT /api/v1/theme/presets/publish — publish a preset's tokens.
+     * Body: { presetId }; that preset's tokens → published theme_tokens (for light/dark as appropriate),
+     * clear presets draft, audit theme.presets_publish; 409 if preset not found or has no tokens.
+     */
+    public function themePresetsPublish(): never
+    {
+        $actor = RoleMiddleware::requireCan('settings.save');
+        $pdo = Database::pdo();
+        $body = Http::jsonBody();
+        $presetId = $body['presetId'] ?? null;
+        if (!is_string($presetId) || $presetId === '') {
+            Http::error('Preset id is required.', 422, [
+                ['path' => 'presetId', 'message' => 'Preset id is required.'],
+            ]);
+        }
+
+        // Load all settings to find the preset
+        $rows = $pdo->query('SELECT setting_key, setting_value FROM site_settings')->fetchAll();
+        $map = [];
+        foreach ($rows as $r) {
+            $map[(string) $r['setting_key']] = (string) $r['setting_value'];
+        }
+
+        // Check if preset exists in stored presets
+        $preset = null;
+        if (isset($map['theme_presets'])) {
+            $stored = json_decode($map['theme_presets'], true);
+            if (is_array($stored)) {
+                foreach ($stored as $p) {
+                    if ($p['id'] === $presetId) {
+                        $preset = $p;
+                        break;
+                    }
+                }
+            }
+        }
+
+        // If not found in stored, check bundled defaults
+        if ($preset === null) {
+            foreach (ThemePresets::defaultPresets() as $default) {
+                if ($default['id'] === $presetId) {
+                    $preset = $default;
+                    break;
+                }
+            }
+        }
+
+        if ($preset === null) {
+            Http::error('Preset not found.', 409, [
+                ['path' => 'presetId', 'message' => 'Preset not found.'],
+            ]);
+        }
+
+        // Check that tokensSnapshot is present and non-empty
+        $tokensSnapshot = $preset['tokensSnapshot'] ?? [];
+        if (!is_array($tokensSnapshot) || $tokensSnapshot === []) {
+            Http::error('Preset has no tokens.', 409, [
+                ['path' => 'presetId', 'message' => 'Preset has no tokens to publish.'],
+            ]);
+        }
+
+        // Determine light/dark based on the preset's group
+        $isLight = $preset['isLight'] ?? true;
+
+        // Merge preset tokens with appropriate defaults
+        $baseTokens = ThemeTokens::defaults($isLight ? 'light' : 'dark');
+        $merged = $baseTokens;
+        $mergedGroups = is_array($merged['groups'] ?? null) ? $merged['groups'] : [];
+        $presetTokens = is_array($tokensSnapshot['groups'] ?? null) ? $tokensSnapshot['groups'] : [];
+        foreach ($presetTokens as $groupKey => $groupValues) {
+            if (!is_array($groupValues)) continue;
+            foreach ($groupValues as $tokenKey => $value) {
+                $mergedGroups[$groupKey][$tokenKey] = $value;
+            }
+        }
+        $merged['groups'] = $mergedGroups;
+
+        // Validate merged tokens
+        $validation = ThemeTokens::validate($merged);
+        if (!$validation['valid']) {
+            Http::error('Invalid design tokens from preset.', 422, array_values($validation['details']));
+        }
+
+        // Sanitize merged tokens
+        $merged = ThemeTokens::sanitize($merged);
+
+        $json = json_encode($merged, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_INVALID_UTF8_SUBSTITUTE);
+        if ($json === false) {
+            Http::error('Failed to serialize tokens.', 500);
+        }
+
+        // Write to theme_tokens (published)
+        $this->upsertSiteSetting($pdo, 'theme_tokens', $json);
+
+        // Clear any existing draft
+        $pdo->prepare('DELETE FROM site_settings WHERE setting_key = :k')->execute([':k' => 'theme_tokens_draft']);
+
+        $auditDetails = [
+            'presetId' => $presetId,
+            'isLight' => $isLight,
+            'version' => $merged['version'],
+            'groups' => count($merged['groups'] ?? []),
+        ];
+        AuditLogger::record($actor, 'theme.presets_publish', 'settings', 'theme_tokens', $auditDetails, null, 'preset published: ' . self::esc($presetId));
+
+        Http::json([
+            'ok' => true,
+            'presetId' => $presetId,
+            'published' => true,
+        ]);
+    }
+
+    /**
+     * POST|PUT /api/v1/theme/presets/import — import a preset from JSON.
+     * Body: { json } (preset JSON, possibly from another install); validate/sanitize/migrate; persist; audit theme.presets_import; return {ok, preset}.
+     */
+    public function themePresetsImport(): never
+    {
+        $actor = RoleMiddleware::requireCan('settings.save');
+        $pdo = Database::pdo();
+        $body = Http::jsonBody();
+        $json = $body['json'] ?? null;
+        if (!is_string($json)) {
+            Http::error('Invalid or missing "json" body.', 422);
+        }
+
+        // Decode the JSON
+        $preset = json_decode($json, true);
+        if (!is_array($preset)) {
+            Http::error('Invalid preset JSON.', 422, [
+                ['path' => 'json', 'message' => 'Preset JSON is not a valid object.'],
+            ]);
+        }
+
+        // Validate against schema
+        $validation = ThemePresets::validate($preset);
+        if (!$validation['valid']) {
+            Http::error('Invalid preset.', 422, array_values($validation['details']));
+        }
+
+        // Sanitize
+        $sanitized = ThemePresets::sanitize($preset);
+
+        // Migrate
+        $migration = ThemePresets::migrate($sanitized);
+        if ($migration['migrated'] === false && $sanitized['version'] !== ThemePresets::CURRENT_VERSION) {
+            Http::error('Unsupported preset version: ' . self::esc((string) $sanitized['version']) . '. Supported: ' . implode(', ', ThemePresets::SUPPORTED_VERSIONS) . '.', 422, [
+                ['path' => 'version', 'message' => 'Unsupported preset version: ' . self::esc((string) $sanitized['version']) . '. Supported: ' . implode(', ', ThemePresets::SUPPORTED_VERSIONS) . '.'],
+            ]);
+        }
+        $preset = $migration['layout'];
+
+        $jsonOut = json_encode($preset, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_INVALID_UTF8_SUBSTITUTE);
+        if ($jsonOut === false) {
+            Http::error('Failed to serialize preset.', 500);
+        }
+
+        // Persist: add or update in the theme_presets blob
+        $rows = $pdo->query('SELECT setting_key, setting_value FROM site_settings')->fetchAll();
+        $map = [];
+        foreach ($rows as $r) {
+            $map[(string) $r['setting_key']] = (string) $r['setting_value'];
+        }
+
+        $existing = [];
+        if (isset($map['theme_presets'])) {
+            $existing = json_decode($map['theme_presets'], true);
+            if (!is_array($existing)) {
+                $existing = [];
+            }
+        }
+
+        // Replace or add the preset (by id)
+        $found = false;
+        foreach ($existing as $idx => $p) {
+            if ($p['id'] === $preset['id']) {
+                $existing[$idx] = $preset;
+                $found = true;
+                break;
+            }
+        }
+        if (!$found) {
+            $existing[] = $preset;
+        }
+
+        $newBlob = json_encode($existing, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_INVALID_UTF8_SUBSTITUTE);
+        if ($newBlob === false) {
+            Http::error('Failed to serialize presets blob.', 500);
+        }
+
+        $this->upsertSiteSetting($pdo, 'theme_presets', $newBlob);
+
+        $auditDetails = [
+            'importedId' => $preset['id'] ?? '',
+            'source' => 'import',
+            'version' => $preset['version'],
+        ];
+        AuditLogger::record($actor, 'theme.presets_import', 'settings', 'theme_presets', $auditDetails, null, 'preset imported: ' . self::esc($preset['id'] ?? 'unknown'));
+
+        Http::json([
+            'ok' => true,
+            'preset' => $preset,
+        ]);
+    }
+
+    /**
+     * POST|PUT /api/v1/theme/presets/export — export a preset JSON for download.
+     * Body: { presetId }; returns the preset JSON; audit theme.presets_export.
+     */
+    public function themePresetsExport(): never
+    {
+        $actor = RoleMiddleware::requireCan('settings.read');
+        $pdo = Database::pdo();
+        $body = Http::jsonBody();
+        $presetId = $body['presetId'] ?? null;
+        if (!is_string($presetId) || $presetId === '') {
+            Http::error('Preset id is required.', 422, [
+                ['path' => 'presetId', 'message' => 'Preset id is required.'],
+            ]);
+        }
+
+        // Load all settings to find the preset
+        $rows = $pdo->query('SELECT setting_key, setting_value FROM site_settings')->fetchAll();
+        $map = [];
+        foreach ($rows as $r) {
+            $map[(string) $r['setting_key']] = (string) $r['setting_value'];
+        }
+
+        // Check if preset exists in stored presets
+        $preset = null;
+        if (isset($map['theme_presets'])) {
+            $stored = json_decode($map['theme_presets'], true);
+            if (is_array($stored)) {
+                foreach ($stored as $p) {
+                    if ($p['id'] === $presetId) {
+                        $preset = $p;
+                        break;
+                    }
+                }
+            }
+        }
+
+        // If not found in stored, check bundled defaults
+        if ($preset === null) {
+            foreach (ThemePresets::defaultPresets() as $default) {
+                if ($default['id'] === $presetId) {
+                    $preset = $default;
+                    break;
+                }
+            }
+        }
+
+        if ($preset === null) {
+            Http::error('Preset not found.', 404, [
+                ['path' => 'presetId', 'message' => 'Preset not found.'],
+            ]);
+        }
+
+        $json = json_encode($preset, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_INVALID_UTF8_SUBSTITUTE);
+        if ($json === false) {
+            Http::error('Failed to serialize preset.', 500);
+        }
+
+        // Set headers for file download
+        header('Content-Type: application/json');
+        header('Content-Disposition: attachment; filename="preset-' . $presetId . '.json"');
+        header('Cache-Control: max-age=0, must-revalidate');
+        header('Content-Length: ' . strlen($json));
+
+        echo $json;
+        exit;
+    }
+
+    /**
+     * GET /api/v1/theme/tokens/schema
+     */
+    public function themeTokensSchema(): never
+    {
+        RoleMiddleware::requireCan('settings.read');
+        Http::json(['ok' => true, 'schema' => ThemeTokens::descriptor()]);
+    }
+
+    /**
+     * GET /api/v1/theme/tokens — returns draft if present else published else defaults.
+     */
+    public function themeTokens(): never
+    {
+        RoleMiddleware::requireCan('settings.read');
+        $pdo = Database::pdo();
+        $map = $this->readSiteSettingsMap($pdo, ['theme_tokens_draft', 'theme_tokens']);
+        $hasDraft = isset($map['theme_tokens_draft']);
+        $source = $hasDraft ? 'draft' : (isset($map['theme_tokens']) ? 'published' : 'defaults');
+        $raw = $hasDraft ? $map['theme_tokens_draft'] : ($map['theme_tokens'] ?? '');
+        $decoded = $raw !== '' ? json_decode($raw, true) : null;
+        $tokens = is_array($decoded) ? ThemeTokens::sanitize($decoded) : ThemeTokens::defaults('light');
+
+        Http::json([
+            'ok' => true,
+            'source' => $source,
+            'version' => $tokens['version'] ?? ThemeTokens::CURRENT_VERSION,
+            'groups' => $tokens['groups'] ?? [],
+            'tokens' => $this->flattenTokens($tokens),
+        ]);
+    }
+
+    /**
+     * GET /api/v1/theme/tokens/draft
+     */
+    public function themeTokensDraft(): never
+    {
+        RoleMiddleware::requireCan('settings.read');
+        $pdo = Database::pdo();
+        $map = $this->readSiteSettingsMap($pdo, ['theme_tokens_draft']);
+        Http::json([
+            'ok' => true,
+            'source' => isset($map['theme_tokens_draft']) ? 'draft' : 'published',
+        ]);
+    }
+
+    /**
+     * POST|PUT /api/v1/theme/tokens — validates and saves draft tokens.
+     */
+    public function themeTokensSave(): never
+    {
+        $actor = RoleMiddleware::requireCan('settings.save');
+        $pdo = Database::pdo();
+        $body = Http::jsonBody();
+        $validation = ThemeTokens::validate($body);
+        if (!$validation['valid']) {
+            Http::error('Invalid design tokens.', 422, array_values($validation['details']));
+        }
+        $clean = ThemeTokens::sanitize($body);
+        $json = json_encode($clean, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_INVALID_UTF8_SUBSTITUTE);
+        if ($json === false) {
+            Http::error('Failed to serialize tokens.', 500);
+        }
+        $this->upsertSiteSetting($pdo, 'theme_tokens_draft', $json);
+        AuditLogger::record($actor, 'theme.tokens_save', 'settings', 'theme_tokens_draft', [
+            'version' => $clean['version'] ?? ThemeTokens::CURRENT_VERSION,
+        ], null, 'draft saved');
+
+        Http::json([
+            'ok' => true,
+            'source' => 'draft',
+            'version' => $clean['version'] ?? ThemeTokens::CURRENT_VERSION,
+            'groups' => $clean['groups'] ?? [],
+        ]);
+    }
+
+    /**
+     * POST|PUT /api/v1/theme/tokens/publish
+     */
+    public function themeTokensPublish(): never
+    {
+        $actor = RoleMiddleware::requireCan('settings.save');
+        $pdo = Database::pdo();
+        $map = $this->readSiteSettingsMap($pdo, ['theme_tokens_draft', 'theme_tokens']);
+        $raw = $map['theme_tokens_draft'] ?? $map['theme_tokens'] ?? '';
+        if ($raw !== '') {
+            $decoded = json_decode($raw, true);
+            if (is_array($decoded)) {
+                $clean = ThemeTokens::sanitize($decoded);
+                $json = json_encode($clean, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_INVALID_UTF8_SUBSTITUTE);
+                if ($json !== false) {
+                    $this->upsertSiteSetting($pdo, 'theme_tokens', $json);
+                }
+            }
+        }
+        $pdo->prepare('DELETE FROM site_settings WHERE setting_key = :k')->execute([':k' => 'theme_tokens_draft']);
+        AuditLogger::record($actor, 'theme.tokens_publish', 'settings', 'theme_tokens', [], null, 'published');
+        Http::json(['ok' => true, 'published' => true]);
+    }
+
+    /**
+     * POST|PUT /api/v1/theme/tokens/reset-draft
+     */
+    public function themeTokensResetDraft(): never
+    {
+        $actor = RoleMiddleware::requireCan('settings.save');
+        $pdo = Database::pdo();
+        $pdo->prepare('DELETE FROM site_settings WHERE setting_key = :k')->execute([':k' => 'theme_tokens_draft']);
+        AuditLogger::record($actor, 'theme.tokens_reset_draft', 'settings', 'theme_tokens_draft', [], null, 'draft reset');
+        Http::json(['ok' => true, 'reset' => true]);
+    }
+
+    /**
+     * Upserts a site_settings row across MySQL (NOW()) and SQLite (datetime('now')).
+     */
+    private function upsertSiteSetting(PDO $pdo, string $key, string $value): void
+    {
+        $driver = Database::driver();
+        $nowExpr = $driver === 'mysql' ? 'NOW()' : "datetime('now')";
+        $stmt = $pdo->prepare("UPDATE site_settings SET setting_value = :v, updated_at = {$nowExpr} WHERE setting_key = :k");
+        $stmt->execute([':k' => $key, ':v' => $value]);
+        if ($stmt->rowCount() === 0) {
+            $sql = $driver === 'mysql'
+                ? 'INSERT INTO site_settings (setting_key, setting_value) VALUES (:k, :v)'
+                : 'INSERT OR IGNORE INTO site_settings (setting_key, setting_value) VALUES (:k, :v)';
+            $ins = $pdo->prepare($sql);
+            $ins->execute([':k' => $key, ':v' => $value]);
+        }
+    }
+
+    /**
+     * @param array<int, string> $keys
+     * @return array<string, string>
+     */
+    private function readSiteSettingsMap(PDO $pdo, array $keys): array
+    {
+        if ($keys === []) {
+            return [];
+        }
+        $placeholders = implode(', ', array_fill(0, count($keys), '?'));
+        $stmt = $pdo->prepare("SELECT setting_key, setting_value FROM site_settings WHERE setting_key IN ({$placeholders})");
+        $stmt->execute($keys);
+        $out = [];
+        foreach ($stmt->fetchAll() as $row) {
+            $k = (string) ($row['setting_key'] ?? '');
+            if ($k !== '') {
+                $out[$k] = (string) ($row['setting_value'] ?? '');
+            }
+        }
+        return $out;
+    }
+
+    /**
+     * @param array<string, mixed> $tokens
+     * @return array<int, array{group: string, key: string, value: string}>
+     */
+    private function flattenTokens(array $tokens): array
+    {
+        $flat = [];
+        $groups = is_array($tokens['groups'] ?? null) ? $tokens['groups'] : [];
+        foreach ($groups as $groupKey => $groupVals) {
+            if (!is_array($groupVals)) {
+                continue;
+            }
+            foreach ($groupVals as $k => $v) {
+                $flat[] = [
+                    'group' => (string) $groupKey,
+                    'key' => (string) $k,
+                    'value' => (string) $v,
+                ];
+            }
+        }
+        return $flat;
     }
 }

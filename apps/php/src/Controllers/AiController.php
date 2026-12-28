@@ -4,10 +4,10 @@ declare(strict_types=1);
 namespace App\Controllers;
 
 use App\Config\Database;
+use App\Config\Env;
 use App\Middleware\AuthMiddleware;
 use App\Middleware\RoleMiddleware;
 use App\Support\AuditLogger;
-use App\Support\Env;
 use App\Support\Http;
 use App\Support\UrlValidator;
 use PDO;
@@ -66,7 +66,7 @@ final class AiController
     {
         $user = AuthMiddleware::requireAuth();
         $isSuperAdmin = ($user['role'] ?? '') === 'super_admin';
-        $body = Http::readJson();
+        $body = Http::jsonBody();
         $scope = strtolower(trim((string) ($body['scope'] ?? 'personal')));
 
         if ($scope === 'global' && !$isSuperAdmin) {
@@ -141,7 +141,7 @@ final class AiController
     {
         $user = AuthMiddleware::requireAuth();
         $isSuperAdmin = ($user['role'] ?? '') === 'super_admin';
-        $body = Http::readJson();
+        $body = Http::jsonBody();
 
         $prompt = trim((string) ($body['prompt'] ?? ''));
         if ($prompt === '') {
@@ -255,7 +255,7 @@ final class AiController
     public function publishPopupNotice(): never
     {
         $actor = RoleMiddleware::requireSuperAdmin();
-        $body = Http::readJson();
+        $body = Http::jsonBody();
 
         $title = substr(trim((string) ($body['title'] ?? '')), 0, 220);
         if ($title === '') {

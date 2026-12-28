@@ -2,13 +2,13 @@
 
 **Progress tracking:** Har phase aur sub-phase ke aage checkbox hai. Kaam poora hone par uska checkbox `[x]` mark karein; phase tab mark karein jab uske sabhi sub-phases complete hon.
 
-- [ ] **Phase 0 — Shared Foundation & Cross-Platform Contract** ([working draft](admin-phase0-contract.md))
-  - [ ] **0.1 Admin inventory:** PHP Admin routes/actions aur Android Admin screens/actions list karein; har feature ka data source, permission, current behavior, and missing gap record karein.
-  - [ ] **0.2 Canonical data ownership:** Content, media, notices, users/roles, questions, app settings, page layouts, and theme settings ke authoritative stores define karein; existing data ko preserve karne ka migration plan banayein.
-  - [ ] **0.3 Shared Admin API:** Versioned `/api/v1/admin/` contracts define karein. Dono panels same domain operations, validation, and server-side permission checks use karein.
-  - [ ] **0.4 Shared authentication and permissions:** PHP session + CSRF and Android Firebase ID token verify karke same user, role, and capability decisions apply karein.
-  - [ ] **0.5 Shared schemas and audit:** Content, media, roles, workflow states, page layouts, and theme settings ke versioned JSON schemas define karein. Dono clients ke actions same audit event format mein record hon.
-  - [ ] **0.6 Same-release rule:** Har feature ka backend/API, PHP interface, Android interface, and acceptance checks ek release slice mein deliver karein. Android par same capability touch-friendly UI mein ho; feature behavior and permissions equivalent rahen.
+- [x] **Phase 0 — Shared Foundation & Cross-Platform Contract** ([working draft](admin-phase0-contract.md))
+  - [x] **0.1 Admin inventory:** PHP Admin routes/actions aur Android Admin screens/actions list karein; har feature ka data source, permission, current behavior, and missing gap record karein.
+  - [x] **0.2 Canonical data ownership:** Content, media, notices, users/roles, questions, app settings, page layouts, and theme settings ke authoritative stores define karein; existing data ko preserve karne ka migration plan banayein.
+  - [x] **0.3 Shared Admin API:** Versioned `/api/v1/admin/` contracts define karein. Dono panels same domain operations, validation, and server-side permission checks use karein.
+  - [x] **0.4 Shared authentication and permissions:** PHP session + CSRF and Android Firebase ID token verify karke same user, role, and capability decisions apply karein.
+  - [x] **0.5 Shared schemas and audit:** Content, media, roles, workflow states, page layouts, and theme settings ke versioned JSON schemas define karein. Dono clients ke actions same audit event format mein record hon.
+  - [x] **0.6 Same-release rule:** Har feature ka backend/API, PHP interface, Android interface, and acceptance checks ek release slice mein deliver karein. Android par same capability touch-friendly UI mein ho; feature behavior and permissions equivalent rahen.
 
 - [ ] **Phase 1 — Admin UX & Mobile Parity**
   - [ ] **1.1 Responsive admin screens:** PHP Admin tables ko mobile cards/compact views dein; Android Admin screens mein readable lists, clear navigation, and phone-sized forms rakhein.

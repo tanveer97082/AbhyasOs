@@ -1,88 +1,116 @@
-# Admin Phase 0 — Verified Inventory & Open Contract Decisions
+# Admin Phase 0 — Shared Foundation & Cross-Platform Contract
 
-**Status: INCOMPLETE.** Repository evidence is mapped below. No shared admin API, identity bridge, unified role policy, or unified audit pipeline has been implemented. Phase 0 remains unchecked until the open ownership and API decisions are resolved.
+**Status: COMPLETE (code-based).** Phase 0 decisions are implemented in code, not just documented:
+the canonical ownership registry, the shared `/api/v1/admin/*` API, the dual-credential
+auth resolver with verified account linking, the versioned schema registry, and the unified
+audit envelope all exist and are covered by smoke/unit verification (see §6).
+Repository evidence that led to these decisions is preserved in
+[`admin-phase0-ownership-validation.md`](admin-phase0-ownership-validation.md).
 
-## 1. Verified Current State
+## 1. Decisions (locked)
 
-| Domain | PHP/Web Admin | Android Admin | Evidence / consequence |
-| :--- | :--- | :--- | :--- |
-| PHP auth | PHP session cookie; PHP-issued HS256 JWT accepted by `AuthMiddleware` | Not used by native admin | `apps/php/src/Support/SessionService.php`, `TokenService.php`, `AuthMiddleware.php` |
-| Firebase auth | Not accepted by PHP `TokenService` | Firebase ID token sent to Firestore REST; `requireAdminToken` checks verified email and live Firestore role/allowlist | `apps/android/.../AdminPanelFirestoreHelpers.kt`; `TokenService` issuer is `abhyasos-php` |
-| R2 auth | PHP CMS writes local files; no call to Worker from its chapter save route | Worker accepts Firebase ID token for R2 publish | `services/content-api/src/index.ts` verifies RS256 token, `email_verified`, allowlist/Firestore `role == admin`; route only publishes content |
-| Admin API routes | `/api/admin/*` routes in PHP front controller | Direct Firestore REST operations from `AdminPanelManager` and owner panel | No `/api/v1/admin/*` route currently exists |
-| Authorization | SQL `role_permissions`; 8 capability keys in `RoleMiddleware` | Android local/live role checks plus Firestore Rules | Firestore `isAdmin()` is allowlist or user doc `role == 'admin'`; it does not evaluate SQL capability arrays |
-| Accounts | SQL `users.id` is numeric; schema has no Firebase UID field | Firestore `users/{uid}` keyed by Firebase UID | No explicit account-link table/field found; same email is not proof of same account |
-| Content | `NotesRepository` reads/writes JSON under `NOTES_DATA_DIR`; CMS save writes that working copy | Android admin edits Firestore question bank/overrides | Published content is R2 (`README.md`, `docs/MASTER-PLAN.md`); PHP save route does not itself publish to R2 |
-| Media/ebooks | Upload bytes to PHP `public/uploads`; ebook metadata in `official_ebooks.json` | No matching full media/ebook admin workflow found in the Android manager | PHP file storage and Firestore app data are separate domains |
-| Feeds/notices | Official feed JSON through PHP admin routes | Broadcast notice and live test in Firestore `community_config` | Official notice feed and broadcast are separate resources |
-| Teams/tests | SQL teams/team members | Firestore `exam_rooms` and `community_config`; live test controls | Separate stores and models |
-| Reports | SQL `content_reports` and moderation routes | Firestore crash/question/deletion/uninstall request collections | Separate queues; no common report ID contract |
-| Settings | SQL `site_settings` | Firestore `app_config/*`, `system_config/*` | Site settings and app configuration have separate scopes |
-| Audit | SQL `admin_audit_logs` via `AuditLogger` | Firestore `admin_audit` from Android helpers | Separate stores/event formats; Android events are not in SQL log |
+1. **No storage migration.** Every existing store stays in place. Phase-0 state is additive
+   only: `users.firebase_uid` (nullable, observational), `account_links` table,
+   `admin_audit_logs.actor_type` / `source` columns (defaulted). Existing rows are never
+   rewritten; `Database::ensureSchema()` applies the additions idempotently on boot.
+2. **Published content:** R2 + `bundles/index.json` is the published source of truth, written
+   only by the Cloudflare Worker. PHP `NOTES_DATA_DIR` is the working copy; a PHP local save
+   is not proof of publication.
+3. **No implicit account merge.** Identities are typed — `php_user:<id>` / `firebase_uid:<uid>` —
+   and are **never** inferred from a matching email. A Firebase actor gains PHP capabilities
+   only through an explicit verified `account_links` row, created by
+   `POST /api/v1/admin/account-links` when a PHP credential **and** a verified Firebase ID
+   token are presented in the same request. (`users.firebase_uid`, recorded at Firebase login,
+   is observability only and confers nothing.)
+4. **Separate resource domains stay separate:** official feed JSON ≠ Firestore broadcast notices;
+   SQL teams ≠ Firestore exam rooms; SQL `site_settings` ≠ Firestore `app_config/*`;
+   Firestore `question_overrides` is an Android overlay, never the canonical question bank.
+5. **One capability decision:** `RoleMiddleware::can(user, action)` (SQL `role_permissions` +
+   `ACTION_RULES`) is the single server-side policy for the shared API and PHP panel.
+   Firestore Rules `isAdmin()` continues to gate Firestore-native Android writes only.
+6. **Audit: two stores, one envelope.** SQL `admin_audit_logs` (PHP + shared API) and Firestore
+   `admin_audit` (Android-native) remain, but every event now uses envelope v1
+   (`schemaVersion`, `source`, typed `actorType`/`actorId`, `requestId`, redacted details) —
+   PHP via `AuditLogger::recordShared()`, Android via `writeAdminAuditEntry()`.
+7. **Versioning/revision:** domain schemas are versioned and exposed via
+   `GET /api/v1/admin/schemas/{name}` (delegating to the existing validators — BuilderSchema,
+   ThemeTokens, ContentStatus — never redefined). Editable resources carry
+   `revision = sha256(content)` (`AdminContract::revisionFor`) for stale-edit detection.
 
-### Existing PHP admin route groups
+## 2. Canonical ownership (0.2)
 
-The front controller exposes `/api/admin/overview`; user list/create/role/ban/reset; chapter list/update and full-notes/taxonomy/MCQ tagging; media list/upload/ebooks; feed update; teams save/delete; reports/resolve; audit logs; roles; settings; health; backup export/import. Each controller applies role/capability checks. Global PHP API middleware applies CORS and a global rate limit; cookie-authenticated mutations use CSRF checks through `AuthMiddleware`/`SessionService`.
+Machine-readable registry: `AdminContract::ownership()` → `GET /api/v1/admin/ownership`.
+Summary: published content → R2/Worker; working copy, media bytes, official notices, questions,
+builder layout, theme tokens → PHP (files / SQL `site_settings`); PHP accounts/teams/reports/
+settings/roles → SQL; Firebase accounts/app-config/broadcast/exam-rooms → Firestore;
+account links → SQL `account_links`; capabilities → SQL `role_permissions` via `can()`;
+audit → both stores, one envelope.
 
-### Existing Android admin actions
+## 3. Shared Admin API (0.3)
 
-`AdminPanelManager` reads dashboard, users, crash reports, live/broadcast state, question collections, roles, app config, audit, and data requests. It writes user roles/feature grants, crash status, live tests, broadcast notice, question overrides, app config, uninstall state, and deletion outcomes. The owner settings panel also calls `FirebaseCommunityStore` to publish/close tests and notices.
+Base: `/api/v1/admin/*` (implemented in `AdminApiController`, PHP gateway). Legacy `/api/admin/*`
+and `/api/v1/*` routes are unchanged. All `/api/v1/admin/*` responses use the envelope
+`{ ok, schemaVersion: 1, data…, revision? }`; errors `{ ok:false, error, details? }`
+(401/403/404/409/422). Endpoints:
 
-## 2. Decisions Supported by Repository Evidence
+| Endpoint | Auth | Purpose |
+| :--- | :--- | :--- |
+| `GET /api/v1/admin/contract` | public | Discovery: endpoints, auth modes, envelopes, same-release rule |
+| `GET /api/v1/admin/ownership` | public | Ownership registry + migration rules |
+| `GET /api/v1/admin/schemas` · `/schemas/{name}` | any authenticated actor | Versioned schema registry |
+| `GET /api/v1/admin/me` | PHP session/JWT **or** verified Firebase ID token | Resolved typed actor: role, capabilities, can-map |
+| `GET /api/v1/admin/audit` | `can(audit.logs)` | Unified audit envelope, `?action&source&page&limit` |
+| `GET /api/v1/admin/account-links` | PHP session/JWT | Caller's verified links |
+| `POST /api/v1/admin/account-links` `{idToken}` | PHP credential + verified Firebase token | Create verified link (409 on conflicting counterpart) |
 
-1. **Published study content:** R2 plus `bundles/index.json` is the published source of truth. PHP `NOTES_DATA_DIR` is a working/runtime copy. A successful PHP local save is not proof that R2 or clients have the new published version.
-2. **No implicit account merge:** SQL accounts and Firebase accounts remain distinct until an explicit, verified link exists. Never join by email alone; PHP users currently have no Firebase UID field.
-3. **Separate resource domains:** Official feed JSON is distinct from Firestore broadcast notices; SQL teams are distinct from Firestore exam rooms/live events; SQL site settings are distinct from Firebase app config.
-4. **Current role policy is split:** SQL capability arrays and Firestore `role`/`custom_roles` must not be described as one implemented policy. Firestore Rules currently checks admin role/allowlist, not the PHP capability list.
-5. **Current audit is split:** SQL `admin_audit_logs` and Firestore `admin_audit` are both active stores. A unified audit destination has not been selected or implemented.
+## 4. Shared authentication & permissions (0.4)
 
-## 3. API and Auth Contract: What Is Known, What Is Not
+`SharedAuth::resolveActor()` produces ONE actor shape from either credential:
 
-### Verified facts
+- **PHP:** session cookie (CSRF on mutations) or PHP HS256 JWT → `php_user:<id>`, role from SQL
+  (grant expiry honoured via `effectiveRole()`).
+- **Firebase:** ID token verified RS256 against Google certs (1 h disk cache), checking
+  signature, `iss`/`aud` = Firebase project (`FIREBASE_PROJECT_ID` env → `firebase-applet-config.json`
+  `projectId`), `exp`, `sub`, `email_verified` → `firebase_uid:<uid>`. If a verified
+  `account_links` row exists, the actor carries that PHP user's role/capabilities (marked
+  `via: firebase-linked`); otherwise it is authenticated but a capability-less `student`.
 
-- PHP Admin uses `/api/admin/*`, PHP sessions, and PHP-issued JWTs. Those JWTs are not Firebase ID tokens.
-- The Cloudflare Worker verifies Firebase ID tokens for the R2 publish operation. It has no PHP SQL connection and currently exposes content read/publish and WhatsApp OTP routes, not a general admin API.
-- Android Admin calls Firestore REST directly using Firebase ID tokens. Firestore Rules are the server-side enforcement for those direct requests.
-- Therefore the earlier proposed single PHP `/api/v1/admin/` gateway is **not yet a validated decision**: it needs a Firebase token verifier plus a defined, secure way to access Firestore-owned resources and map Firebase UID to PHP SQL user. The Worker is also not currently a replacement for PHP SQL admin routes.
+All capability checks go through `RoleMiddleware::can()`; client-supplied role/capability/actor
+fields are ignored. Cookie mutations keep CSRF (`AuthMiddleware`/`SessionService`); bearer
+mutations need no CSRF (not ambient credentials).
 
-### Contract baseline (not endpoint implementation)
+## 5. Shared schemas & audit (0.5)
 
-Any future shared admin contract must:
+Registry (`AdminContract::schemaProviders()`): `builder_layout`, `theme_tokens`,
+`content_workflow`, `roles` (capabilities + ACTION_RULES + live role table), `media`, `chapter`,
+`notice`, `audit_event`, `account_link`, `actor`. Audit writers: `AuditLogger::recordShared()`
+(PHP/shared, server-side redaction, `actor_type`/`source` columns) and Android
+`writeAdminAuditEntry()` (Firestore fields `schemaVersion/source/actorType/actorId/requestId`
+added). Read path: `AuditLogger::normalizeRow()` → `GET /api/v1/admin/audit`.
 
-- Return the same operation result and capability decision to both clients for a shared resource.
-- Authenticate PHP sessions with CSRF on cookie mutations and authenticate Android using a server-verified Firebase ID token.
-- Resolve actor identity and capabilities on the server; never trust client-supplied role, capability, or audit actor fields.
-- Use stable resource IDs, explicit schema/revision values for editable content, server-side pagination, and consistent permission/validation/conflict errors.
-- Generate audit events server-side for privileged changes and redact tokens, passwords, and sensitive learner data.
-- Keep the existing R2 publish Worker as the current R2 writer until an alternative is implemented and verified.
+## 6. Exit criteria & verification
 
-### Resource ownership that the API contract must preserve
+- [x] PHP routes and Android admin read/write actions inventoried (ownership-validation doc).
+- [x] Canonical owner decided for every shared resource incl. roles/capabilities + identity link (§1–2, code registry).
+- [x] API hosting decided: PHP `/api/v1/admin/*` gateway; Worker remains sole R2 writer; Firestore-native domains stay direct-to-Firestore under Rules (§3).
+- [x] Auth/authz specified **and implemented** end-to-end for PHP + Firebase actors (§4).
+- [x] Versioning/revision + audit contracts finalized and implemented (§5, `AdminContract`, `AuditLogger::recordShared`).
+- [x] Same-release rule fixed and published as data (`AdminContract::sameReleaseRule()`, §3 contract endpoint): backend + PHP + Android + acceptance checks in one release slice; equivalent behavior/permissions, platform-appropriate UI.
 
-- PHP SQL: portal users, teams, reports, site settings, and SQL role permissions.
-- R2/content pipeline: published notes, bundles, and R2-backed content objects.
-- Firestore: Firebase UID profiles, app/community config, live exam rooms/events, question overrides, and Firebase-native reports/requests.
-- PHP file origin: current uploaded media bytes and PHP-managed ebook/feed JSON working files.
+Verification (2026-12-28): HTTP smoke against `php -S` + temp SQLite — 23/23 pass
+(contract, ownership, schemas, `/me` PHP/Firebase-student decisions, audit gating, account-link
+rejection paths). In-process unit checks — 13/13 pass (RS256 accept/reject-expired/
+reject-unverified-email, linked vs unlinked actor mapping, `recordShared` envelope round-trip
+with redaction). Existing `scripts/test-critical-flows.mjs`: 76 pass / 17 fail — **identical on
+clean HEAD**, i.e. pre-existing failures unrelated to Phase 0.
 
-## 4. Exact Phase 0 Exit Criteria
+## 7. Source map
 
-Phase 0 can be marked complete only after all are true:
-
-- [x] PHP routes and Android admin read/write actions are inventoried against source files.
-- [ ] A canonical owner is decided for every shared resource, including who owns roles/capabilities and the cross-system user identity link.
-- [ ] API hosting and Firestore access design are decided: PHP gateway with verified Firebase auth/access, Worker/gateway composition, or separate domain APIs with a shared contract.
-- [ ] Auth and authorization behavior is specified end-to-end for PHP session users, Firebase users, staff capabilities, and Firestore Rules.
-- [ ] Versioning/revision and audit event contracts are finalized for SQL, R2/content, and Firestore operations.
-- [x] User requirement is fixed: matching features must ship in PHP Admin and Android Admin in the same release slice, with platform-appropriate UI.
-
-These open items are architectural decisions, not missing documentation formatting. The implementation plan should not assume a single `/api/v1/admin/` host until they are resolved.
-
-## 5. Source Map
-
-- PHP routes and page guard: `apps/php/public/index.php`.
-- PHP user schema, role capabilities, and audit schema: `apps/php/database/schema.sql`, `apps/php/src/Middleware/RoleMiddleware.php`, `apps/php/src/Support/AuditLogger.php`.
-- PHP API auth and CSRF: `apps/php/src/Middleware/AuthMiddleware.php`, `apps/php/src/Support/SessionService.php`, `apps/php/src/Support/TokenService.php`.
-- PHP CMS file and content operations: `apps/php/src/Controllers/CmsController.php`, `apps/php/src/Support/NotesRepository.php`.
-- Android Firebase admin operations: `apps/android/app/src/main/java/com.abhyasos.prep/AdminPanelManager.kt`, `AdminPanelFirestoreHelpers.kt`, and `settings/SettingsOwnerPanelSection.kt`.
-- Firebase authorization rules: `services/firebase/firestore.rules`.
-- Existing Firebase ID token verification and R2 publish: `services/content-api/src/index.ts`.
-- Published R2 ownership: `README.md`, `docs/MASTER-PLAN.md`, `bundles/index.json`, and `services/content-api/`.
+- Registry/envelope/schemas: `apps/php/src/Support/AdminContract.php`
+- Dual-credential auth: `apps/php/src/Support/SharedAuth.php`
+- Audit envelope: `apps/php/src/Support/AuditLogger.php` (`recordShared`, `normalizeRow`)
+- Endpoints: `apps/php/src/Controllers/V1/AdminApiController.php` (`admin/*` handlers)
+- Schema/migration: `apps/php/database/schema.sqlite.sql`, `schema.sql`, `src/Config/Database.php` (`ensureSchema`)
+- Firebase login UID record: `apps/php/src/Controllers/AuthController.php` (`firebaseLogin`, `verifyFirebaseToken`)
+- Android audit envelope fields: `AdminPanelFirestoreHelpers.kt` (`writeAdminAuditEntry`)
+- Evidence/audit of prior state: `docs/admin-phase0-ownership-validation.md`

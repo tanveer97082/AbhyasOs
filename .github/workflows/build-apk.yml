@@ -176,7 +176,9 @@ jobs:
           export KEY_ALIAS="$ANDROID_KEY_ALIAS"
           export KEY_PASSWORD="$ANDROID_KEY_PASSWORD"
 
-          ./gradlew testDebugUnitTest lintRelease assembleRelease bundleRelease --no-daemon --stacktrace
+          ./gradlew testDebugUnitTest lintRelease assembleRelease --no-daemon --stacktrace
+          rm -rf app/build/intermediates/shrunk_resources_proto_format
+          ./gradlew bundleRelease -PdisableAbiSplits=true --no-daemon --stacktrace
 
           shopt -s nullglob
           # Per-ABI split APKs (arm64-v8a, armeabi-v7a) + universal APK fallback, plus Play Store AAB.

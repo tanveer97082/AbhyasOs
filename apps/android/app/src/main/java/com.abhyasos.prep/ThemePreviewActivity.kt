@@ -34,6 +34,22 @@ import org.json.JSONObject
  *   * tracks a dirty flag and confirms on navigate away when a draft is
  *     unpublished.
  *
+ * Cross-platform consistency (Phase 6.7): the tokens rendered here come from
+ * the same published source every other surface uses — the web portal emits
+ * site_settings.theme_tokens as :root --tt-* variables and the published
+ * theme_custom_css as a <style> overlay (views/layout.php), the builder
+ * preview fetches both via GET /api/v1/theme/tokens|css?published=1, and this
+ * screen fetches the same theme via AdminPanelManager (same API, same
+ * fallbacks: missing tokens → bundled light defaults server-side, missing CSS
+ * → empty string). applyTokensToPreview() maps those tokens onto native views
+ * with the same token groups the --tt-* contract uses (color, radius,
+ * spacing and typography), so phone, tablet and desktop previews match the web preview
+ * shell. Raw custom CSS cannot be applied to native Android views, so it is
+ * displayed read-only here (6.6 scope) and applied on the web surfaces (portal
+ * pages + builder preview) instead. Android-side theme *editing* remains
+ * deferred: admins publish/reset token drafts from this screen, but the full
+ * token and CSS editing UX lives in the web admin only.
+ *
  * HAND-REVIEWED: no Kotlin compiler in this environment. Not yet wired into
  * app navigation; launch via Intent when an admin entry point exists (6.3+).
  */
@@ -53,6 +69,10 @@ class ThemePreviewActivity : AppCompatActivity() {
     private var draftSource: String = "published"
     private var isDirty: Boolean = false
     private var isBusy: Boolean = false
+
+    // Phase 6.6: read-only custom CSS display (edited in the web admin).
+    private lateinit var customCssBox: LinearLayout
+    private var customCss: String = ""
 
     private val DEVICE_WIDTH_DP = mapOf("phone" to 375f, "tablet" to 768f, "desktop" to 1024f)
 
@@ -154,6 +174,15 @@ class ThemePreviewActivity : AppCompatActivity() {
         previewContainer.addView(previewFrame)
         content.addView(previewContainer)
 
+        // ---- Custom CSS (read-only, Phase 6.6) ----
+        customCssBox = LinearLayout(this).apply {
+            orientation = LinearLayout.VERTICAL
+            layoutParams = LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT).apply {
+                topMargin = dp(12).toInt()
+            }
+        }
+        content.addView(customCssBox)
+
         // ---- Action bar ----
         val actions = LinearLayout(this).apply {
             orientation = LinearLayout.HORIZONTAL
@@ -204,6 +233,9 @@ class ThemePreviewActivity : AppCompatActivity() {
             val draft = withContext(Dispatchers.IO) {
                 AdminPanelManager.fetchThemeTokensDraft(this@ThemePreviewActivity)
             }
+            val css = withContext(Dispatchers.IO) {
+                AdminPanelManager.fetchThemeCss(this@ThemePreviewActivity)
+            }
             withContext(Dispatchers.Main) {
                 setBusy(false)
                 tokens = emptyMap()
@@ -216,10 +248,67 @@ class ThemePreviewActivity : AppCompatActivity() {
                     draftSource = extractDraftSource(draft.getOrNull() ?: "")
                     if (draftSource == "draft") isDirty = true
                 }
+                // Phase 6.6: custom CSS is read-only here; failures are silent
+                // (the card simply shows the empty state).
+                customCss = css.getOrNull() ?: ""
                 applyTokensToPreview()
+                renderCustomCssCard()
                 updateStatusUI()
             }
         }
+    }
+
+    /**
+     * Phase 6.6: render the custom CSS read-only card. Editing custom CSS is
+     * done in the web admin (Custom CSS panel); Android only displays it.
+     */
+    private fun renderCustomCssCard() {
+        if (!::customCssBox.isInitialized) return
+        customCssBox.removeAllViews()
+
+        val card = LinearLayout(this).apply {
+            orientation = LinearLayout.VERTICAL
+            layoutParams = LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT)
+        }
+        val cardBg = GradientDrawable().apply {
+            setColor(Color.WHITE)
+            setStroke(1, Color.parseColor("#cbd5e1"))
+            setCornerRadius(12f)
+        }
+        card.background = cardBg
+        card.setPadding(dp(12).toInt(), dp(10).toInt(), dp(12).toInt(), dp(10).toInt())
+
+        card.addView(TextView(this).apply {
+            text = getString(R.string.theme_css_readonly_title)
+            textSize = 14f
+            setTypeface(Typeface.DEFAULT_BOLD)
+            setTextColor(Color.BLACK)
+        })
+
+        card.addView(TextView(this).apply {
+            text = if (customCss.isEmpty()) {
+                getString(R.string.theme_css_readonly_empty)
+            } else {
+                customCss + "\n\n" + getString(R.string.theme_css_readonly_size, customCss.toByteArray(Charsets.UTF_8).size)
+            }
+            textSize = 12f
+            setTextColor(Color.parseColor("#475569"))
+            setTypeface(Typeface.MONOSPACE)
+            layoutParams = LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT).apply {
+                topMargin = dp(6).toInt()
+            }
+        })
+
+        card.addView(TextView(this).apply {
+            text = getString(R.string.theme_css_readonly_note)
+            textSize = 11f
+            setTextColor(Color.parseColor("#64748b"))
+            layoutParams = LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT).apply {
+                topMargin = dp(6).toInt()
+            }
+        })
+
+        customCssBox.addView(card)
     }
 
     private fun parseTokenMap(tt: AdminPanelManager.ThemeTokens): Map<String, String> {

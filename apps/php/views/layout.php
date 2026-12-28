@@ -4,6 +4,8 @@ declare(strict_types=1);
 use App\Support\Catalog;
 use App\Support\Http;
 use App\Support\SessionService;
+use App\Support\ThemeCss;
+use App\Support\ThemeTokens;
 
 /** @var string $activePage */
 /** @var string $pageTitle */
@@ -148,6 +150,46 @@ $siteLogoUrl = trim((string) ($siteSettings['site_logo'] ?? ''));
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="<?= Http::esc(assetUrl('/assets/css/tokens.css')) ?>" />
   <link rel="stylesheet" href="<?= Http::esc(assetUrl('/assets/css/app.css')) ?>" />
+  <?php
+  // Phase 6.7 — cross-platform theme application (portal output).
+  //
+  // The published design tokens (site_settings.theme_tokens) are emitted here
+  // as :root --tt-* custom properties, and the published custom CSS
+  // (site_settings.theme_custom_css, via ThemeCss::getPublishedCss()) as a
+  // <style> overlay after the bundled base styles. These are the exact same
+  // sources the admin theme editors publish to, the builder preview fetches
+  // (GET /api/v1/theme/tokens|css?published=1) and the Android app reads
+  // (AdminPanelManager.fetchThemeTokens/fetchThemeCss), so the web portal,
+  // builder preview and Android preview all render the same published theme.
+  //
+  // Fallback contract (Phase 6.7 deliverable 4):
+  //   - theme_tokens missing/empty/invalid → ThemeTokens::defaults() supplies
+  //     the bundled light (or dark) defaults, so --tt-* variables always exist.
+  //   - theme_custom_css missing/empty (or DB unavailable) → no overlay is
+  //     emitted and the bundled tokens.css/app.css apply unchanged.
+  //
+  // The custom CSS is embedded verbatim rather than htmlspecialchars(): HTML
+  // entities are not decoded inside <style>, so escaping would corrupt quoted
+  // values (content: "…", [attr="…"]). This is safe because the server-side
+  // sanitizer (ThemeCss::sanitizeCss) forbids "<" and control characters in
+  // selectors and values, and getPublishedCss() defensively strips any
+  // "</style>" sequence — the CSS cannot break out of the style element.
+  //
+  // Scope: this layout renders learner-facing pages only (dashboard, notes,
+  // CBT, …). The admin console (views/admin.php) is rendered by its own
+  // template and deliberately does NOT get this overlay — admins preview the
+  // theme inside the admin panels instead.
+  $themeTokensRaw = trim((string) ($siteSettings['theme_tokens'] ?? ''));
+  $themeTokensDecoded = $themeTokensRaw !== '' ? json_decode($themeTokensRaw, true) : null;
+  $themeTokensOut = is_array($themeTokensDecoded)
+      ? ThemeTokens::sanitize($themeTokensDecoded)
+      : ThemeTokens::defaults($defaultTheme === 'dark' ? 'dark' : 'light');
+  echo ThemeTokens::emitCssVars($themeTokensOut);
+  $publishedCustomCss = ThemeCss::getPublishedCss();
+  if ($publishedCustomCss !== '') {
+      echo '<style id="abhyasos-theme-custom-css">' . $publishedCustomCss . '</style>' . "\n";
+  }
+  ?>
   <link rel="manifest" href="/manifest.webmanifest" />
   <link rel="icon" href="<?= Http::esc($faviconHref) ?>" />
   <link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png" />

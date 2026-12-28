@@ -7,6 +7,7 @@ const SECTION_TITLES = {
   dashboard: 'Dashboard',
   chapters: 'Chapters & Notes',
   mcqs: 'MCQ Bank & Tagger',
+  'mcq-qa-report': 'MCQ QA Report',
   media: 'Media & Ebooks',
   feeds: 'Feeds & Notices',
   teams: 'Teams & Batches',
@@ -19,6 +20,9 @@ const SECTION_TITLES = {
   builder: 'Page Builder',
   'theme-layout': 'Header, Footer & Nav',
   'theme-presets': 'Presets',
+  'theme-css': 'Custom CSS',
+  'bilingual-report': 'Bilingual Completeness',
+  'import-provenance': 'Safe Import & Provenance',
 };
 
 const CAP_DESC = {
@@ -30,6 +34,11 @@ const CAP_DESC = {
   moderate_reports: 'Review and resolve flagged questions & mistakes',
   manage_teams: 'Manage group batches and team test cohorts',
   view_analytics: 'Access system metrics and health diagnostics',
+  'chapters.review_assign': 'Assign a reviewer to a chapter',
+  'chapters.review_approve': 'Approve or reject a chapter in review',
+  'chapters.review_publish': 'Publish an approved chapter',
+  'chapters.schedule_publish': 'Schedule or unpublish a chapter',
+  'content.bilingual': 'View bilingual completeness / missing-field report',
 };
 
 const TIER_LIST = ['foundation', 'board', 'neet', 'jee'];
@@ -52,12 +61,16 @@ const ICONS = {
   arrowDown: '<polyline points="6 9 12 15 18 9"/>',
   undo: '<path d="M21 12a9 9 0 0 0-9-9 9 9 0 0 0-6 2.1"/><path d="M3 12h18"/><polyline points="21 12 15 18 21 24"/>',
   redo: '<path d="M3 12a9 9 0 0 1 9-9 9 9 0 0 1 6 2.1"/><path d="M21 12H3"/><polyline points="3 12 9 18 3 24"/>',
+  refresh: '<polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/>',
+  eye: '<path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/>',
+  'check-circle': '<path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/>',
 };
 
 const SECTION_TITLES_HI = {
   dashboard: 'डैशबोर्ड',
   chapters: 'अध्याय और नोट्स',
   mcqs: 'MCQ बैंक और टैगर',
+  'mcq-qa-report': 'MCQ QA रिपोर्ट',
   media: 'मीडिया और ईबुक',
   feeds: 'फ़ीड्स और सूचनाएँ',
   teams: 'टीम्स और बैच',
@@ -68,6 +81,63 @@ const SECTION_TITLES_HI = {
   settings: 'सेटिंग्स',
   ai: 'AI कंसोल',
   builder: 'पेज बिल्डर',
+  'theme-css': 'कस्टम CSS',
+  'bilingual-report': 'द्विभाषिक पूर्णता',
+  'import-provenance': 'सुरक्षित आयात और उत्पत्ति',
+  search: 'Search',
+  search_en: 'Search',
+  search_hi: 'खोज',
+  search_placeholder: 'Search chapters, MCQs, notices & users',
+  search_filter_all: 'All',
+  search_filter_chapters: 'Chapters',
+  search_filter_mcqs: 'MCQs',
+  search_filter_notices: 'Notices',
+  search_filter_users: 'Users',
+  search_type_admin: 'Admin',
+  search_type_learner: 'Learner',
+  search_no_results: 'No results found',
+  search_relevance: 'Relevance',
+  search_chapter: 'Chapter',
+  search_mcq: 'MCQ',
+  search_notice: 'Notice',
+  search_user: 'User',
+};
+
+const SECTION_TITLES_UR = {
+  dashboard: 'ڈیش بورڈ',
+  chapters: 'باب اور نوٹس',
+  mcqs: 'MCQ بینک اور ٹیگر',
+  'mcq-qa-report': 'MCQ QA رپورٹ',
+  media: 'میڈیا اور ای بکس',
+  feeds: 'فیدز اور نوٹس',
+  teams: 'ٹیمز اور بیچ',
+  users: 'صارفین اور کردار',
+  reports: 'رپورٹ اور معقولسازی',
+  appearance: 'خصوصیات اور فلیگ',
+  tools: 'ٹولز اور بیک اپ',
+  settings: 'سيٹنگز',
+  ai: 'AI کنسول',
+  builder: 'صفحہ بلڈر',
+  'theme-css': 'کسٹم سی ایس ایس',
+  'bilingual-report': 'دو لسانیت کی mukammal',
+  'import-provenance': 'محفوظ درآمد اور اصل',
+  search: 'تلاش',
+  search_en: 'تلاش',
+  search_hi: 'تلاش',
+  search_placeholder: 'باب، MCQs، نوٹس اور صارفین تلاش کریں',
+  search_filter_all: 'سب',
+  search_filter_chapters: 'باب',
+  search_filter_mcqs: 'MCQs',
+  search_filter_notices: 'نوٹس',
+  search_filter_users: 'صارفین',
+  search_type_admin: 'اڈمین',
+  search_type_learner: 'سیکھنے والا',
+  search_no_results: 'کوئی نتیجہ نہیں ملا',
+  search_relevance: 'اہمیت',
+  search_chapter: 'باب',
+  search_mcq: 'MCQ',
+  search_notice: 'نوٹس',
+  search_user: 'صارف',
 };
 
 const ADMIN_I18N = {
@@ -169,6 +239,35 @@ const ADMIN_I18N = {
     cms_status_archived: 'Archived',
     cms_status_trash: 'Trash',
     cms_publish_at: 'Publish At',
+    cms_review_title: 'Review Workflow',
+    cms_review_assign: 'Assign Reviewer',
+    cms_reviewer_id: 'Reviewer ID',
+    cms_reviewer_name: 'Reviewer Name',
+    cms_review_comment: 'Review Comment',
+    cms_review_change_summary: 'Change Summary',
+    cms_action_assign_reviewer: 'Assign Reviewer',
+    cms_action_add_comment: 'Add Comment',
+    cms_action_transition: 'Change Status',
+    cms_action_schedule_publish: 'Schedule Publish',
+    cms_action_unpublish: 'Unpublish',
+    cms_review_saved: 'Review action saved',
+    cms_review_error: 'Review action failed',
+    mcq_qa_title: 'MCQ QA Report',
+    mcq_qa_desc: 'Answer key, explanation, difficulty, topic mapping, and duplicate detection',
+    mcq_qa_run: 'Run QA Report',
+    mcq_qa_approve: 'Approve',
+    mcq_qa_reject: 'Reject',
+    mcq_qa_flag: 'Flag',
+    mcq_qa_missing_answer_key: 'Missing answer key',
+    mcq_qa_missing_explanation: 'Missing explanation',
+    mcq_qa_missing_difficulty: 'Missing difficulty',
+    mcq_qa_missing_topic: 'Missing topic mapping',
+    mcq_qa_duplicate: 'Duplicate question',
+    mcq_qa_fully_passed: 'Fully QA passed',
+    mcq_qa_comment: 'QA Comment',
+    mcq_qa_change_summary: 'Change Summary',
+    mcq_qa_saved: 'QA action saved',
+    mcq_qa_error: 'QA action failed',
     cms_overview: 'Chapter Overview',
     cms_lang_hi: 'Primary / Hindi HTML',
     cms_lang_en: 'English HTML',
@@ -187,6 +286,17 @@ const ADMIN_I18N = {
     cms_rte_image: 'Image',
     cms_rte_format_html: 'Format HTML',
     cms_save_notes: 'Save Chapter Notes',
+    // Review workflow (sub-phase 7.2) — additional keys not already defined above
+    cms_btn_submit_review: 'Submit for Review',
+    cms_btn_approve: 'Approve',
+    cms_btn_publish: 'Publish',
+    cms_review_assigned_to: 'Assigned to',
+    cms_reviewed_at: 'Reviewed at',
+    cms_review_no_reviewer: 'No reviewer assigned',
+    cms_schedule_publish_at: 'Schedule publish at',
+    cms_clear_schedule: 'Clear schedule',
+    cms_review_confirm_unpublish: 'Unpublish this chapter? It will revert to draft.',
+    cms_review_confirm_reject: 'Reject this chapter back to draft?',
     cms_taxonomy: 'Topic Taxonomy Editor',
     cms_taxonomy_desc: 'Visual topic cards & JSON synced bidirectionally for Notes and MCQ filtering',
     cms_add_topic: 'Add Topic',
@@ -321,11 +431,40 @@ const ADMIN_I18N = {
     import_modal_title: 'Import MCQs (CSV / JSON)',
     import_modal_desc: 'Upload a file or paste JSON array / CSV with headers: question, questionEn, optA..optD, optAEn..optDEn, correctIndex, explanation, explanationEn, topicId, tier.',
     import_choose_file: 'Choose CSV or JSON file',
-    import_paste: 'Or paste CSV / JSON content',
     import_mode: 'Import Mode',
     import_mode_append: 'Append to existing chapter MCQs',
     import_mode_replace: 'Replace all chapter MCQs',
     import_btn: 'Import MCQs',
+    // Safe Import & Provenance (sub-phase 7.5)
+    import_title: 'Safe Import & Provenance',
+    import_desc: 'Dry-run validation, row errors, duplicate handling, rollback snapshots, and source/citation provenance.',
+    import_dryrun_title: 'Dry-Run / Import',
+    import_dryrun_desc: 'Validate rows without writing, then import with rollback snapshot.',
+    import_source: 'Source',
+    import_source_csv: 'CSV',
+    import_source_json: 'JSON',
+    import_target: 'Target',
+    import_target_chapters: 'Chapters',
+    import_target_mcqs: 'MCQs',
+    import_target_notices: 'Notices',
+    import_class: 'Class',
+    import_subject: 'Subject',
+    import_chapter: 'Chapter #',
+    import_citation: 'Source / Citation',
+    import_syllabus: 'Syllabus Version',
+    import_last_verified: 'Last Verified (YYYY-MM-DD)',
+    import_dup_strategy: 'Duplicate Handling',
+    import_dup_skip: 'Skip duplicates',
+    import_dup_replace: 'Replace duplicates',
+    import_file: 'Choose CSV/JSON file',
+    import_btn_dryrun: 'Dry-Run',
+    import_btn_import: 'Import',
+    import_results_title: 'Dry-Run Results',
+    import_results_desc: 'Per-row status: ok / skipped (duplicate) / error with messages.',
+    import_btn_rollback: 'Rollback Last Import',
+    import_provenance_title: 'Provenance / Import History',
+    import_provenance_desc: 'Source, citation, syllabus version, last-verified date, and import actor per batch.',
+    import_prov_all: 'All targets',
     // Reports
     reports_pending: 'Pending',
     reports_all: 'All',
@@ -374,6 +513,34 @@ const ADMIN_I18N = {
     content_checks_code_empty_translation_hi: 'Missing Hindi translation',
     content_checks_code_unsupported_markup: 'Unsafe markup',
     content_checks_audit_ran: 'Content quality checks ran.',
+    // Bilingual completeness (sub-phase 7.3)
+    bilingual_title: 'Bilingual Completeness',
+    bilingual_desc: 'EN/HI/UR completion status per chapter, missing-field report, and per-language preview.',
+    bilingual_file: 'File',
+    bilingual_class: 'Class',
+    bilingual_subject: 'Subject',
+    bilingual_chapter: 'Chapter',
+    bilingual_title_en: 'Title (EN)',
+    bilingual_title_hi: 'Title (HI/UR)',
+    bilingual_notes_hi: 'Notes (HI/UR)',
+    bilingual_notes_en: 'Notes (EN)',
+    bilingual_overview: 'Overview',
+    bilingual_missing: 'Missing fields',
+    bilingual_complete_en: 'EN complete',
+    bilingual_complete_hi: 'HI/UR complete',
+    bilingual_completion: 'Completion',
+    bilingual_fully_bilingual: 'Fully bilingual',
+    bilingual_partially: 'Partially bilingual',
+    bilingual_en_only: 'EN only',
+    bilingual_hi_only: 'HI only',
+    bilingual_missing_both: 'Missing both',
+    bilingual_missing_report: 'Missing-field report',
+    bilingual_missing_report_desc: 'Chapters with one or more missing bilingual fields.',
+    bilingual_filter_missing: 'Incomplete only',
+    bilingual_rtl_preview: 'Urdu RTL preview',
+    bilingual_rtl_preview_desc: 'Urdu text renders right-to-left (Kalam WOFF2 font). Toggle shows a placeholder preview — UI only, no PHP change.',
+    bilingual_rtl_preview_on: 'RTL preview on',
+    bilingual_rtl_preview_off: 'RTL preview off',
     // Appearance & Feature Flags
     appearance_title: 'Appearance & Feature Flags',
     appearance_desc: 'Control banners, guest preview access, and default CBT exam parameters.',
@@ -426,6 +593,33 @@ const ADMIN_I18N = {
     theme_preview_discard: 'Discard',
     theme_preview_refresh: 'Refresh tokens',
     theme_preview_beforeunload: 'You have unpublished theme changes. Leaving this page will discard them.',
+    // Custom CSS (sub-phase 6.6 — safe customization)
+    theme_css_title: 'Custom CSS',
+    theme_css_desc: 'Optional CSS overrides for the theme. Restricted, size-limited (10 KB), sanitized, previewable and revisioned — no source/theme file editing.',
+    theme_css_server_authoritative: 'The server validates and sanitizes every save: @import, javascript:/data: URLs, expression(), -moz-binding and behavior: are rejected; !important is stripped; selectors are limited to standard CSS syntax.',
+    theme_css_input: 'Custom CSS',
+    theme_css_hint: 'Target preview elements such as .tp-card, .tp-h1 or .tp-btn--primary.',
+    theme_css_save: 'Save draft',
+    theme_css_preview: 'Preview',
+    theme_css_reset: 'Reset',
+    theme_css_publish: 'Publish',
+    theme_css_saved: 'Custom CSS draft saved.',
+    theme_css_reset_done: 'Custom CSS cleared.',
+    theme_css_published: 'Custom CSS published.',
+    theme_css_preview_applied: 'Custom CSS applied to preview.',
+    theme_css_reset_confirm: 'Clear the custom CSS? This saves an empty draft; the published CSS stays until you publish.',
+    theme_css_publish_confirm: 'Publish the custom CSS draft? The previously published CSS is kept as a revision.',
+    theme_css_invalid: 'Please fix the CSS errors before saving.',
+    theme_css_source_draft: 'Draft (unpublished)',
+    theme_css_source_published: 'Published',
+    theme_css_source_none: 'No custom CSS',
+    theme_css_preview_title: 'Preview',
+    theme_css_preview_desc: 'Custom CSS applies to this preview only — selectors are scoped to the preview root. Publish to make it live.',
+    theme_css_preview_hint: 'Tip: selectors like body or :root have no effect in the scoped preview; target .tp-* preview elements instead.',
+    theme_css_dirty: 'Unpublished custom CSS changes.',
+    theme_css_save_hint: 'Saves are drafts until published. The published theme is unchanged until you publish.',
+    theme_css_save_no_cap: 'You need the settings.save capability (manage_options) to edit custom CSS.',
+    theme_css_beforeunload: 'You have unpublished custom CSS changes. Leaving this page will discard them.',
     theme_published: 'Theme published.',
     theme_publish_failed: 'Failed to publish theme.',
     theme_draft_reset: 'Draft reset.',
@@ -604,6 +798,9 @@ const ADMIN_I18N = {
     auth_login_btn: 'Log In',
     saving: 'Saving…',
     field_required: 'This field is required.',
+    offline_indicator: 'Offline — ऑफ़लाइन मोड',
+    slow_network: 'Slow network — धीमा नेटवर्क',
+    online_indicator: 'Online — ऑनलाइन',
   },
   hi: {
     groups: { Overview: 'अवलोकन', Content: 'सामग्री', Community: 'समुदाय', System: 'सिस्टम' },
@@ -703,6 +900,35 @@ const ADMIN_I18N = {
     cms_status_archived: 'संग्रहीत',
     cms_status_trash: 'कचरा',
     cms_publish_at: 'प्रकाशन समय',
+    cms_review_title: 'समीक्षा वर्कफ़्लो',
+    cms_review_assign: 'समीक्षक नियुक्त करें',
+    cms_reviewer_id: 'समीक्षक आईडी',
+    cms_reviewer_name: 'समीक्षक नाम',
+    cms_review_comment: 'समीक्षा टिप्पणी',
+    cms_review_change_summary: 'परिवर्तन सारांश',
+    cms_action_assign_reviewer: 'समीक्षक नियुक्त करें',
+    cms_action_add_comment: 'टिप्पणी जोड़ें',
+    cms_action_transition: 'स्थिति बदलें',
+    cms_action_schedule_publish: 'प्रकाशन निर्धारित करें',
+    cms_action_unpublish: 'प्रकाशन रद्द करें',
+    cms_review_saved: 'समीक्षा कार्रवाई सहेजी गई',
+    cms_review_error: 'समीक्षा कार्रवाई विफल रही',
+    mcq_qa_title: 'MCQ QA रिपोर्ट',
+    mcq_qa_desc: 'उत्तर कुंजी, व्याख्या, कठिनाई, विषय मैपिंग और डुप्लिकेट पहचान',
+    mcq_qa_run: 'QA रिपोर्ट चलाएं',
+    mcq_qa_approve: 'स्वीकृत करें',
+    mcq_qa_reject: 'अस्वीकार करें',
+    mcq_qa_flag: 'झंडा करें',
+    mcq_qa_missing_answer_key: 'उत्तर कुंजी गायब',
+    mcq_qa_missing_explanation: 'व्याख्या गायब',
+    mcq_qa_missing_difficulty: 'कठिनाई गायब',
+    mcq_qa_missing_topic: 'विषय मैपिंग गायब',
+    mcq_qa_duplicate: 'डुप्लिकेट प्रश्न',
+    mcq_qa_fully_passed: 'पूर्ण रूप से QA पास',
+    mcq_qa_comment: 'QA टिप्पणी',
+    mcq_qa_change_summary: 'परिवर्तन सारांश',
+    mcq_qa_saved: 'QA कार्रवाई सहेजी गई',
+    mcq_qa_error: 'QA कार्रवाई विफल रही',
     cms_overview: 'अध्याय अवलोकन',
     cms_lang_hi: 'प्राथमिक / हिन्दी एचटीएमएल',
     cms_lang_en: 'अंग्रेज़ी एचटीएमएल',
@@ -721,6 +947,17 @@ const ADMIN_I18N = {
     cms_rte_image: 'छवि',
     cms_rte_format_html: 'एचटीएमएल प्रारूपित करें',
     cms_save_notes: 'अध्याय नोट्स सहेजें',
+    // Review workflow (उप-चरण 7.2) — अतिरिक्त कुंजी जो ऊपर पहले से परिभाषित नहीं हैं
+    cms_btn_submit_review: 'समीक्षा के लिए जमा करें',
+    cms_btn_approve: 'स्वीकृत करें',
+    cms_btn_publish: 'प्रकाशित करें',
+    cms_review_assigned_to: 'सौंपा गया',
+    cms_reviewed_at: 'समीक्षा समय',
+    cms_review_no_reviewer: 'कोई समीक्षक नियुक्त नहीं',
+    cms_schedule_publish_at: 'निर्धारित समय पर प्रकाशित करें',
+    cms_clear_schedule: 'निर्धारण साफ़ करें',
+    cms_review_confirm_unpublish: 'इस अध्याय को अनप्रकाशित करें? यह ड्राफ़्ट पर वापस आ जाएगा।',
+    cms_review_confirm_reject: 'इस अध्याय को ड्राफ़्ट पर वापस भेजें?',
     cms_taxonomy: 'विषय टैक्सोनॉमी संपादक',
     cms_taxonomy_desc: 'विषय कार्ड और जेसन नोट्स और एमसीक्यू फ़िल्टरिंग के लिए द्वि-दिशात्मक सिंक',
     cms_add_topic: 'विषय जोड़ें',
@@ -838,6 +1075,24 @@ const ADMIN_I18N = {
     users_notice_url: 'आधिकारिक URL',
     users_notice_summary: 'सारांश',
     users_save_notice: 'सूचना सहेजें',
+
+    search: 'खोज',
+    search_en: 'खोज',
+    search_hi: 'खोज',
+    search_placeholder: 'अध्याय, MCQ, सूचनाएं और उपयोगकर्ताओं की खोज',
+    search_filter_all: 'सभी',
+    search_filter_chapters: 'अध्याय',
+    search_filter_mcqs: 'एमसीक्यू',
+    search_filter_notices: 'सूचनाएं',
+    search_filter_users: 'उपयोगकर्ता',
+    search_type_admin: 'एडमिन',
+    search_type_learner: 'शिक्षार्थी',
+    search_no_results: 'कोई परिणाम नहीं मिले',
+    search_relevance: 'प्रासंगिकता',
+    search_chapter: 'अध्याय',
+    search_mcq: 'एमसीक्यू',
+    search_notice: 'सूचना',
+    search_user: 'उपयोगकर्ता',
     teams_modal_title: 'नई टीम / बैच',
     teams_modal_desc: 'समूह ट्रैक, स्तर और क्षमता कॉन्फ़िगर करें।',
     teams_modal_team_name: 'टीम / बैच नाम',
@@ -860,6 +1115,36 @@ const ADMIN_I18N = {
     import_mode_append: 'मौजूदा अध्याय एमसीक्यू में जोड़ें',
     import_mode_replace: 'सभी अध्याय एमसीक्यू बदलें',
     import_btn: 'एमसीक्यू आयात करें',
+    // Safe Import & Provenance (उप-चरण 7.5)
+    import_title: 'सुरक्षित आयात और उत्पत्ति',
+    import_desc: 'लिखे बिना सत्यापन, पंक्ति त्रुटियां, डुप्लिकेट हैंडलिंग, रोलबैक स्नैपशॉट, और स्रोत/उद्धरण उत्पत्ति।',
+    import_dryrun_title: 'सूखा-रन / आयात',
+    import_dryrun_desc: 'लिखे बिना पंक्तियों को सत्यापित करें, फिर रोलबैक स्नैपशॉट के साथ आयात करें।',
+    import_source: 'स्रोत',
+    import_source_csv: 'सीएसवी',
+    import_source_json: 'जेसन',
+    import_target: 'लक्ष्य',
+    import_target_chapters: 'अध्याय',
+    import_target_mcqs: 'एमसीक्यू',
+    import_target_notices: 'सूचनाएं',
+    import_class: 'कक्षा',
+    import_subject: 'विषय',
+    import_chapter: 'अध्याय #',
+    import_citation: 'स्रोत / उद्धरण',
+    import_syllabus: 'पाठ्यक्रम संस्करण',
+    import_last_verified: 'अंतिम सत्यापित (YYYY-MM-DD)',
+    import_dup_strategy: 'डुप्लिकेट हैंडलिंग',
+    import_dup_skip: 'डुप्लिकेट छोड़ें',
+    import_dup_replace: 'डुप्लिकेट बदलें',
+    import_file: 'सीएसवी/जेसन फ़ाइल चुनें',
+    import_btn_dryrun: 'सूखा-रन',
+    import_btn_import: 'आयात करें',
+    import_results_title: 'सूखा-रन परिणाम',
+    import_results_desc: 'प्रति-पंक्ति स्थिति: ठीक / छोड़ा गया (डुप्लिकेट) / त्रुटि संदेशों के साथ।',
+    import_btn_rollback: 'पिछला आयात रोलबैक करें',
+    import_provenance_title: 'उत्पत्ति / आयात इतिहास',
+    import_provenance_desc: 'प्रति बैच स्रोत, उद्धरण, पाठ्यक्रम संस्करण, अंतिम सत्यापित तिथि, और आयात करने वाला अभिनेता।',
+    import_prov_all: 'सभी लक्ष्य',
     // Reports
     reports_pending: 'लंबित',
     reports_all: 'सभी',
@@ -908,6 +1193,34 @@ const ADMIN_I18N = {
     content_checks_code_empty_translation_hi: 'हिन्दी अनुवाद गायब',
     content_checks_code_unsupported_markup: 'असुरक्षित मार्कअप',
     content_checks_audit_ran: 'सामग्री गुणवत्ता जाँच चलाई गई।',
+    // Bilingual completeness (उप-चरण 7.3)
+    bilingual_title: 'द्विभाषिक पूर्णता',
+    bilingual_desc: 'प्रत्येक अध्याय के लिए EN/HI/UR पूर्णता स्थिति, गायब-फ़ील्ड रिपोर्ट और प्रति-भाषा पूर्वावलोकन।',
+    bilingual_file: 'फ़ाइल',
+    bilingual_class: 'कक्षा',
+    bilingual_subject: 'विषय',
+    bilingual_chapter: 'अध्याय',
+    bilingual_title_en: 'शीर्षक (अंग्रेज़ी)',
+    bilingual_title_hi: 'शीर्षक (हिन्दी/उर्दू)',
+    bilingual_notes_hi: 'नोट्स (हिन्दी/उर्दू)',
+    bilingual_notes_en: 'नोट्स (अंग्रेज़ी)',
+    bilingual_overview: 'अवलोकन',
+    bilingual_missing: 'गायब फ़ील्ड',
+    bilingual_complete_en: 'EN पूर्ण',
+    bilingual_complete_hi: 'HI/UR पूर्ण',
+    bilingual_completion: 'पूर्णता',
+    bilingual_fully_bilingual: 'पूरी तरह द्विभाषिक',
+    bilingual_partially: 'आंशिक रूप से द्विभाषिक',
+    bilingual_en_only: 'केवल EN',
+    bilingual_hi_only: 'केवल HI',
+    bilingual_missing_both: 'दोनों गायब',
+    bilingual_missing_report: 'गायब-फ़ील्ड रिपोर्ट',
+    bilingual_missing_report_desc: 'एक या अधिक द्विभाषिक फ़ील्ड गायब वाले अध्याय।',
+    bilingual_filter_missing: 'केवल अपूर्ण',
+    bilingual_rtl_preview: 'उर्दू RTL पूर्वावलोकन',
+    bilingual_rtl_preview_desc: 'उर्दू पाठ दाएँ से बाएँ रेंडर होता है (Kalam WOFF2 फ़ॉन्ट). टॉगल प्लेसहोल्डर पूर्वावलोकन दिखाता है — केवल UI, कोई PHP परिवर्तन नहीं.',
+    bilingual_rtl_preview_on: 'RTL पूर्वावलोकन चालू',
+    bilingual_rtl_preview_off: 'RTL पूर्वावलोकन बंद',
     // Appearance & Feature Flags
     appearance_title: 'स्वरूप और फीचर फ़्लैग',
     appearance_desc: 'बैनर, अतिथि पूर्वावलोकन एक्सेस और डिफ़ॉल्ट सीबीटी परीक्षा पैरामीटर नियंत्रित करें।',
@@ -960,6 +1273,33 @@ const ADMIN_I18N = {
     theme_preview_discard: 'त्यागें',
     theme_preview_refresh: 'टोकन रीफ़्रेश करें',
     theme_preview_beforeunload: 'आपके पास अप्रकाशित थीम परिवर्तन हैं. इस पृष्ठ को छोड़ने पर वे त्याग दिए जाएंगे.',
+    // कस्टम CSS (उप-चरण 6.6 — सुरक्षित अनुकूलन)
+    theme_css_title: 'कस्टम CSS',
+    theme_css_desc: 'थीम के लिए वैकल्पिक CSS ओवरराइड. प्रतिबंधित, आकार-सीमित (10 KB), साफ़ किए गए, पूर्वावलोकनीय और संस्करण-संग्रहीत — सोर्स/थीम फ़ाइल संपादन नहीं.',
+    theme_css_server_authoritative: 'सर्वर हर सहेजने पर मान्य और साफ़ करता है: @import, javascript:/data: URL, expression(), -moz-binding और behavior: अस्वीकार्य हैं; !important हटा दिया जाता है; सेलेक्टर केवल मानक CSS वाक्यविन्यास तक सीमित हैं.',
+    theme_css_input: 'कस्टम CSS',
+    theme_css_hint: 'पूर्वावलोकन तत्वों जैसे .tp-card, .tp-h1 या .tp-btn--primary को लक्षित करें.',
+    theme_css_save: 'ड्राफ़्ट सहेजें',
+    theme_css_preview: 'पूर्वावलोकन',
+    theme_css_reset: 'रीसेट',
+    theme_css_publish: 'प्रकाशित करें',
+    theme_css_saved: 'कस्टम CSS ड्राफ़्ट सहेजा गया.',
+    theme_css_reset_done: 'कस्टम CSS मिटा दी गई.',
+    theme_css_published: 'कस्टम CSS प्रकाशित.',
+    theme_css_preview_applied: 'कस्टम CSS पूर्वावलोकन पर लागू.',
+    theme_css_reset_confirm: 'कस्टम CSS मिटाएँ? यह एक खाली ड्राफ़्ट सहेजता है; प्रकाशित CSS प्रकाशित करने तक बनी रहती है.',
+    theme_css_publish_confirm: 'कस्टम CSS ड्राफ़्ट प्रकाशित करें? पिछली प्रकाशित CSS संस्करण के रूप में सुरक्षित रहेगी.',
+    theme_css_invalid: 'सहेजने से पहले CSS त्रुटियों को ठीक करें.',
+    theme_css_source_draft: 'ड्राफ़्ट (अप्रकाशित)',
+    theme_css_source_published: 'प्रकाशित',
+    theme_css_source_none: 'कोई कस्टम CSS नहीं',
+    theme_css_preview_title: 'पूर्वावलोकन',
+    theme_css_preview_desc: 'कस्टम CSS केवल इस पूर्वावलोकन पर लागू होता है — सेलेक्टर पूर्वावलोकन रूट तक सीमित हैं. लाइव करने के लिए प्रकाशित करें.',
+    theme_css_preview_hint: 'सुझाव: body या :root जैसे सेलेक्टर सीमित पूर्वावलोकन में प्रभावी नहीं; इसके बजाय .tp-* पूर्वावलोकन तत्वों को लक्षित करें.',
+    theme_css_dirty: 'अप्रकाशित कस्टम CSS परिवर्तन.',
+    theme_css_save_hint: 'सहेजने पर ड्राफ़्ट बनता है. प्रकाशित करने तक प्रकाशित थीम अपरिवर्तित रहती है.',
+    theme_css_save_no_cap: 'कस्टम CSS संपादित करने के लिए settings.save क्षमता (manage_options) आवश्यक है.',
+    theme_css_beforeunload: 'आपके पास अप्रकाशित कस्टम CSS परिवर्तन हैं. इस पृष्ठ को छोड़ने पर वे त्याग दिए जाएंगे.',
     theme_published: 'थीम प्रकाशित की गई.',
     theme_publish_failed: 'थीम प्रकाशित करने में विफल.',
     theme_draft_reset: 'ड्राफ़्ट रीसेट किया गया.',
@@ -1138,6 +1478,313 @@ const ADMIN_I18N = {
     auth_login_btn: 'लॉग इन करें',
     saving: 'सहेजा जा रहा है…',
     field_required: 'यह फ़ील्ड अनिवार्य है।',
+    offline_indicator: 'ऑफलाइन — ऑफ़लाइन मोड',
+    slow_network: 'धीमा नेटवर्क · Slow network',
+    online_indicator: 'ऑनलाइन · Online',
+  },
+  ur: {
+    groups: { Overview: 'جائزہ', Content: 'مواد', Community: 'bonsai', System: 'نظام' },
+    newBtn: 'نیا',
+    quick_chapters: 'باب کے نوٹس ترمیم کریں',
+    quick_mcqs: 'MCQ بینک ٹیگ کریں',
+    quick_feeds: 'نوٹس شائع کریں',
+    quick_teams: 'نیا ٹیم ٹیسٹ',
+    cmd_palette_title: 'کمانڈ پیلیٹ',
+    cmd_palette_desc: 'باب، صارفین، سیٹنگز، نوٹس اور اڈمین کاموں تک جلد رسائی',
+    cmd_palette_empty: 'کوئی مطابق اڈمن سیکشن نہیں ملا',
+    ready: 'تیار',
+    signIn: 'سائن ان',
+    logOut: 'لاگ آؤٹ',
+    visitPortal: 'پورٹل دیکھیں',
+    breadcrumbPrefix: 'اڈمین /',
+    users_status_active: 'فعال',
+    users_status_suspended: 'م BandsStopped',
+    confirm_btn: 'تصدیق کریں',
+    theme_system: 'نظام',
+    theme_light: 'روشن',
+    theme_dark: 'تاریک',
+    tbl_code: 'کوڈ',
+    tbl_team_name: 'ٹیم کا نام',
+    tbl_track: 'ٹریک',
+    tbl_members: 'رُکن',
+    btn_edit: 'ترمیم کریں',
+    btn_delete: 'حذف کریں',
+    btn_open: 'کھولیں',
+    btn_manage: 'منagements کریں',
+    btn_password: 'پاسворд',
+    btn_reset: 'riešt',
+    btn_retry: 'دوبارہ کوشش کریں',
+    users_table_user: 'صارف',
+    users_table_email: 'ای میل',
+    users_table_status: 'حالت',
+    users_portal_user: 'پورٹل صارف',
+    mcq_options_hi: 'آپشنز (ہندی)',
+    mcq_options_en: 'آپشنز (انگریزی)',
+    tax_topic_id: 'موضوع آئی ڈی',
+    tax_topic_code: 'موضوع کوڈ',
+    tax_remove: 'حذف کریں',
+    tax_add_subtopic: '+ ذیلی موضوع',
+    tax_move_up: 'اوپر لے جائیں',
+    tax_move_down: 'نیچے لے جائیں',
+    tax_order_updated: 'موضوع کی ترتیب اپ ڈیٹ ہو گئی۔',
+    cms_no_chapters: 'کوئی مطابق باب نہیں ملا',
+    cms_chars: 'حروف',
+    pg_prev: 'پچھلا',
+    pg_next: 'اگلا',
+    // KPI labels
+    kpi_total_students: 'کل طلباء',
+    kpi_active_teachers: 'فعال اساتذہ',
+    kpi_indexed_chapters: 'فہرست شدہ باب',
+    kpi_today_quizzes: 'آج کے کوئز',
+    kpi_total_quizzes: 'کل کوئز',
+    kpi_pending_reports: 'معلق رپورٹس',
+    kpi_active_teams: 'فعال ٹیمیں',
+    kpi_avg_accuracy: 'اوسط accurracy',
+    kpi_notices: 'کل نوٹس',
+    // Dashboard
+    dashboard_quick_notice: 'فوری نوٹس',
+    dashboard_notice_title: 'نوٹس کا عنوان',
+    dashboard_category: 'زمرہ',
+    dashboard_circular_no: 'سرکلر نمبر',
+    dashboard_official_url: 'सरकारी URL',
+    dashboard_summary: 'خلاصہ',
+    dashboard_publish_notice: 'نوٹس شائع کریں',
+    dashboard_recent_activity: ' حالیہ سرگرمی',
+    dashboard_audit_logs: 'آڈٹ لاگز',
+    dashboard_pending_reports: 'معلق رپورٹس',
+    dashboard_review_all: 'سب کا جائزہ لیں',
+    // Chapters & Notes CMS
+    cms_class: 'クラス',
+    cms_subject: 'موضوع',
+    cms_find_chapter: 'باب تلاش کریں',
+    cms_chapter: 'باب',
+    cms_load_chapter: 'باب لوڈ کریں',
+    cms_title_en: 'عنوان (انگریزی)',
+    cms_title_hi: 'عنوان (ہندی)',
+    cms_publish_status: 'شائع کرنے کی حالت',
+    cms_status_published: 'شائع شدہ',
+    cms_status_draft: 'دستخط',
+    cms_status_in_review: 'جائزے میں',
+    cms_status_approved: 'مسترد',
+    cms_status_scheduled: 'محدد شدہ',
+    cms_status_archived: 'محفوظ شدہ',
+    cms_status_trash: 'کچرہ دênes',
+    cms_publish_at: 'شائع کرنے کا وقت',
+    cms_review_title: 'جائزہ ورک فلو',
+    cms_review_assign: 'ریویور مقرر کریں',
+    cms_reviewer_id: 'ریویور آئی ڈی',
+    cms_reviewer_name: 'ریویور کا نام',
+    cms_review_comment: 'جائزہ تبصرہ',
+    cms_review_change_summary: 'تغییر کا خلاصہ',
+    cms_action_assign_reviewer: 'ریویور مقرر کریں',
+    cms_action_add_comment: 'تبصرہ شامل کریں',
+    cms_action_transition: 'حالت تبدیل کریں',
+    cms_action_schedule_publish: 'شائع کرنے کا Program کریں',
+    cms_action_unpublish: 'شائع کرنا منسوخ کریں',
+    cms_review_saved: 'جائزہ کا عمل محفوظ ہو گیا',
+    cms_review_error: 'جائزہ کا عمل ناکام رہا',
+    mcq_qa_title: 'MCQ QA رپورٹ',
+    mcq_qa_desc: 'جواب کی کunci، وضاحت، دشواری، موضوع Mapping، اور ڈופلیکشن discover',
+    mcq_qa_run: 'QA رپورٹ چلائیں',
+    mcq_qa_approve: 'مسترد کریں',
+    mcq_qa_reject: 'مسترد کریں',
+    mcq_qa_flag: 'flah لگوائیں',
+    mcq_qa_missing_answer_key: 'جواب کی کunci غائب',
+    mcq_qa_missing_explanation: 'وضاحت غائب',
+    mcq_qa_missing_difficulty: 'دشواری غائب',
+    mcq_qa_missing_topic: 'موضوع mapping غائب',
+    mcq_qa_duplicate: 'ڈوپلیکٹ سوال',
+    mcq_qa_fully_passed: 'مکمل QA پاس',
+    mcq_qa_comment: 'QA تبصرہ',
+    mcq_qa_change_summary: 'تغییر کا خلاصہ',
+    mcq_qa_saved: 'QA عمل محفوظ ہو گیا',
+    mcq_qa_error: 'QA عمل ناکام رہا',
+    cms_overview: 'باب کا جائزہ',
+    cms_lang_hi: 'ابتدائی / ہندی HTML',
+    cms_lang_en: 'انگریزی HTML',
+    cms_view_write: 'لکھیں',
+    cms_view_split: 'تقسیم',
+    cms_view_preview: 'پیش نظارہ',
+    cms_rte_bold: 'ibold',
+    cms_rte_italic: 'ایطالک',
+    cms_rte_h2: 'سر heading 2',
+    cms_rte_h3: 'سر heading 3',
+    cms_rte_formula: 'فارمولا',
+    cms_rte_callout: 'callout',
+    cms_rte_list: 'bullt list',
+    cms_rte_table: 'table',
+    cms_rte_link: 'link',
+    cms_rte_image: ' tasveer',
+    cms_rte_format_html: 'HTML فارمیٹ کریں',
+    cms_save_notes: 'باب کے نوٹس محفوظ کریں',
+    // MCQ Bank
+    mcq_load: 'لوڈ کریں',
+    mcq_add: 'ایم سی کیو شامل کریں',
+    mcq_import: 'درآمد کریں',
+    mcq_csv: 'سی ایس وی',
+    mcq_json: 'جی سین',
+    mcq_save_tags: 'ٹاگز محفوظ کریں',
+    mcq_save_all: 'مکمل باب محفوظ کریں',
+    mcq_tier_all: 'سب',
+    mcq_tier_foundation: 'فاؤنڈیشن',
+    mcq_tier_board: 'borad',
+    mcq_tier_neet: 'نیٹ',
+    mcq_tier_jee: 'جی ای ای',
+    mcq_bulk_topic: 'موضوع آئی ڈی لاگو کریں...',
+    mcq_bulk_tier: 'ٹئیر لاگو کریں...',
+    mcq_bulk_apply: 'منتخب پر لاگو کریں',
+    mcq_bulk_clear: ' صاف کریں',
+    mcq_question_hi: 'سوال (ہندی)',
+    mcq_question_en: 'سوال (انگریزی)',
+    mcq_options_bilingual: 'دولیSani آپشنز اے–ڈی (درست جواب کے لیے ریڈیو منتخب کریں — ہندی اور انگریزی میں سنک)',
+    mcq_explanation_hi: 'وضاحت (ہندی)',
+    mcq_explanation_en: 'وضاحت (انگریزی)',
+    mcq_topic: 'موضوع (topicId)',
+    mcq_delete: 'ایم سی کیو حذف کریں',
+    mcq_save: 'ایم سی کیو محفوظ کریں',
+    // Media & Ebooks
+    media_upload_title: 'میڈیا یا ڈایاگرام اپ لوڈ کریں',
+    media_upload_desc: 'اجازت شدہ: پی ڈی ایف، پی این جی، جے پی جی، وی بی پی 5 ایم بی تک۔',
+    media_choose_file: 'پی ڈی ایف یا تصویر فائل منتخب کریں',
+    media_no_file: 'کوئی فائل منتخب نہیں',
+    media_upload_btn: 'فائل اپ لوڈ کریں',
+    media_uploaded_assets: 'اپ لوڈ شدہ اثاثے',
+    media_all_folders: 'سب فولڈرز',
+    media_no_match: 'کوئی مطابق فائل نہیں',
+    media_search_placeholder: 'فائلوں، فولڈرز یا добавات تلاش کریں...',
+    media_ebook_title: 'سرکاری ای بک داخلہ',
+    media_ebook_desc: 'officia_ebooks.جي سى ان میں درسی کتاب کے باب لنک شامل یا اپ ڈیٹ کریں۔',
+    media_chapter_no: 'باب #',
+    media_title_en: 'عنوان (انگریزی)',
+    media_title_hi: 'عنوان (ہندی)',
+    media_url_en: 'انگریزی پی ڈی ایف URL',
+    media_url_hi: 'ہندی پی ڈی ایف URL',
+    media_save_ebook: 'ای بک داخلہ محفوظ کریں',
+    media_ebook_chapters: 'سرکاری ای بک باب',
+    media_en_pdf: 'ایئی پی ڈی ایف',
+    media_hi_pdf: 'اچ آئی پی ڈی ایف',
+    media_edit: 'ترمیم کریں',
+    // Feeds & Notices
+    feeds_title: 'شائع شدہ نوٹس',
+    feeds_desc: 'bsb_2027_notices.جي سى ان سے سنك شدہ سرکاری اعلانات۔',
+    feeds_new: 'نیا نوٹس',
+    feeds_edit: 'ترمیم کریں',
+    feeds_delete: 'حذف کریں',
+    feeds_source: 'ذریعہ',
+    // Teams & Batches
+    teams_title: 'فعال ٹیمیں اور بیچ',
+    teams_desc: 'کلاسوں کے unfor groep ٹیسٹ کورتس اور امовеٹ کوڈز۔',
+    teams_new: 'نیا ٹیم / بیچ',
+    teams_hub: 'ٹیم ہب',
+    teams_team_name: 'ٹیم / بیچ کا نام',
+    teams_max_members: "زیادہ سے زیادہ رُکُن",
+    teams_save: 'ٹیم محفوظ کریں',
+    // Users & Roles
+    users_all_roles: 'سب کردار',
+    users_matrix_title: 'کردار اور صلاحیت میٹرکس',
+    users_matrix_desc: 'بیلٹ-ان اجازت نامے منmanage کریں اور کسٹم سٹاف کردار بنائیں یا کلون کریں۔',
+    users_new_role: 'نیا کسٹم کردار',
+    users_role_key: 'کردار کی',
+    users_display_name: 'مظہر ناں',
+    users_clone_from: 'صلاحیتیں کلون کریں (اختیاری)',
+    users_capabilities: 'صلاحیتیں',
+    users_clone_placeholder: 'نیچے کسٹم चیک باکس',
+    users_clone_label: 'کلون کریں:',
+    users_table_role: 'کردار',
+    users_table_type: 'قسم',
+    users_table_caps: 'صلاحیتیں',
+    users_table_actions: "Actions",
+    users_type_system: 'نظام',
+    users_type_custom: 'کسٹم',
+    users_no_admin_access: 'کوئی اڈمن رسائی نہیں',
+    users_manage_user: 'صارف کو منmanage کریں',
+    users_assigned_role: 'مقرر کردار',
+    users_suspend_account: 'اكاونٹ معطل کریں',
+    users_suspend_desc: '.splice tak sign-in اور پورٹل رسائی روک دیتا ہے',
+    users_suspend_reason: 'معطل کرنے کی وجہ',
+    users_cancel: 'منسوخ کریں',
+    users_save_changes: "تبدیلیاں محفوظ کریں",
+    users_reset_pw: 'صارف کا پاسворд ری سیٹ کریں',
+    users_new_pw: 'نیا پاسворд (8–128 حروف)',
+    users_update_pw: 'پاسворد اپ ڈیٹ کریں',
+    users_add_user: 'نیا صارف شامل کریں',
+    users_add_user_desc: 'مباشر طالب یا سٹاف اکاونٹ بنائیں۔',
+    users_full_name: 'مکمل نام',
+    users_email: 'ای میل پتہ',
+    users_password: 'پاسворд (8–128 حروف)',
+    users_role: 'کردار',
+    users_class: 'کلاس',
+    users_board: 'بورڈ',
+    users_create_user: 'صارف بنائیں',
+    users_student: 'طالب',
+    users_edit_notice: 'نوٹس ترمیم کریں',
+    users_notice_desc: 'سرکاری سرکلر یا نوٹس تفصیلات اپ ڈیٹ کریں۔',
+    users_notice_title_en: 'عنوان (انگریزی)',
+    users_notice_title_hi: 'عنوان (ہندی)',
+    users_notice_category: 'زمرہ',
+    users_notice_circular: 'سرکلر نمبر',
+    users_notice_issued: ' جاری تاریخ',
+    users_notice_url: 'सरकारी URL',
+    users_notice_summary: 'خلاصہ',
+    users_save_notice: 'نوٹس محفوظ کریں',
+    teams_modal_title: 'نیا ٹیم / بیچ',
+    teams_modal_desc: 'گروہ ٹریک، ٹئیر اور گنجائش ترتیب دیں۔',
+    teams_modal_team_name: 'ٹیم / بیچ کا نام',
+    teams_modal_class: 'کلاس',
+    teams_modal_subject: 'موضوع',
+    teams_modal_tier: 'ٹئیر',
+    teams_modal_max_members: "زیادہ سے زیادہ رُکُن",
+    teams_confirm_title: "عمل کی تصدیق کریں",
+    image_modal_title: 'تصویر یا ڈایاگرام داخل کریں',
+    image_modal_desc: 'تصویر URL پیسٹ کریں یا اپ لوڈ شدہ اثاثوں میں سے منتخب کریں۔',
+    image_url: 'تصویر URL',
+    image_alt: 'بdalillik matn / کاپشن',
+    image_pick: 'اپ لوڈ شدہ اثاثوں میں سے منتخب کریں',
+    image_insert: 'تصویر داخل کریں',
+    import_modal_title: 'ایم سی کیو درآمد کریں (سی ایس وی / جی سین)',
+    import_modal_desc: 'فائل اپ لوڈ کریں یا جی سى اے / سی ایس وی پیسٹ کریں جس کے ہیڈر ہوں: سوال، سوالانگرزی، آپشن اے..اے ڈی، آپشن اے انگریزی..اے ڈی انگریزی، درست индеکس، وضاحت، وضاحت انگریزی، موضوع آئی ڈی، ٹئیر۔',
+    import_choose_file: 'سی ایس وی یا جی سین فائل منتخب کریں',
+    import_mode: 'درآمد 모ڈ',
+    import_mode_append: 'موجودہ باب کے ایم سی کیو میں شامل کریں',
+    import_mode_replace: 'تمام باب کے ایم سی کیو تبدیل کریں',
+    import_btn: 'ایم سی کیو درآمد کریں',
+    // Reports
+    reports_pending: 'معلق',
+    reports_all: 'سب',
+    reports_approved: 'مسترد',
+    reports_resolved: 'حل شدہ',
+    reports_rejected: 'مسترد',
+    reports_refresh: 'تبデ nieuwe کریں',
+    reports_no_reports: 'کوئی رپورٹ نہیں ملی',
+    // Settings
+    settings_title: 'عام سیٹنگز',
+    settings_desc: 'بنیادی برانڈنگ، ڈیفالٹ زبان، اور ٹیم دعوت لنک ترتیب۔',
+    settings_site_title: 'سائٹ عنوان',
+    settings_invite_url: 'ٹیم دعوت بنیادی URL',
+    settings_logo_url: 'سائٹ لوگو URL',
+    settings_favicon_url: 'سائٹ فاوکن URL',
+    settings_default_lang: 'ڈیفالٹ زبان',
+    settings_hi: 'ہندی (ہندی)',
+    settings_en: 'انگریزی',
+    settings_save: 'سیٹنگز محفوظ کریں',
+    // Auth Gate
+    auth_setup_title: 'پہلا رن سپر اڈمن سیٹ اپ',
+    auth_setup_desc: 'ابھی تک کوئی سپر اڈمن موجود نہیں ہے۔ اس سیٹ اپ فارم کو لاک کرنے کے لیے مالिक اکاونٹ بنائیں۔',
+    auth_full_name: 'مکمل نام',
+    auth_email: 'ای میل پتہ',
+    auth_password: 'پاسворд (کم از کم 10 حروف)',
+    auth_setup_token: 'سیٹ اپ ٹوکن',
+    auth_claim: 'سپر اڈمن کا دعویٰ کریں',
+    auth_signin_title: 'اَبھی س우스OS اڈمن میں سائن ان کریں',
+    auth_signin_desc: 'مواد، امتحانات، صارفین اور سیٹنگز تک رسائی کے لیے qualquer مجاز سٹاف اکاونٹ استعمال کریں۔',
+    auth_login_email: 'ای میل پتہ',
+    auth_login_password: 'پاسворд',
+    auth_login_btn: 'لاگ ان کریں',
+    saving: 'محفوظ ہو رہا ہے…',
+    field_required: 'یہフィールド لازمی ہے۔',
+    offline_indicator: 'آفلائن — آفلائن موڈ',
+    slow_network: 'سستا نیٹ ورک · Slow network',
+    online_indicator: 'آن لائن · Online',
   },
 };
 
@@ -1152,9 +1799,137 @@ let allRoles = [];
 let allCapabilities = [];
 let activeTab = 'dashboard';
 let uiLang = 'en';
-try { uiLang = localStorage.getItem('abhyas_lang') === 'hi' ? 'hi' : 'en'; } catch { /* ignore */ }
+try {
+  const stored = localStorage.getItem('abhyas_lang');
+  uiLang = (stored === 'hi' || stored === 'ur') ? stored : 'en';
+} catch { /* ignore */ }
 
-function t(key) { const d = ADMIN_I18N[uiLang] || ADMIN_I18N.en; return d[key] ?? ADMIN_I18N.en[key] ?? key; }
+// ---- Missing-string reporting (Phase 8.3) ----
+// Tracks keys that had no translation in the current language nor in English fallback.
+const _missingI18nKeys = new Set();
+function registerMissingI18nKey(key) { _missingI18nKeys.add(key); }
+function getMissingI18nKeys() { return [..._missingI18nKeys].sort(); }
+function reportMissingI18nStrings() {
+  const missing = getMissingI18nKeys();
+  if (missing.length) {
+    console.warn('[Admin i18n] Missing translations for keys:', missing.join(', '));
+    try { toast('Missing translations: ' + missing.length + ' keys (see console)', 'warn'); } catch { /* ignore */ }
+  }
+  return missing;
+}
+
+// ---- Network state (slow / offline / online) ----
+// Tracks connectivity so the UI can show slow/offline indicators and serve
+// cached responses when the network is unavailable.
+let networkState = 'online'; // 'online' | 'slow' | 'offline' | 'error'
+let connectionInfo = null;   // { effectiveType, rtt, downlink, saveData }
+const SLOW_RTT_MS = 400;            // effectiveType/RTT above this => slow
+const RETRY_MAX_ATTEMPTS = 3;
+const RETRY_BASE_MS = 800;
+const OFFLINE_CACHE_PREFIX = 'abhyas:offline:get:';
+const OFFLINE_TTL_MS = 7 * 24 * 60 * 60 * 1000; // 7 days — matches content disk TTL
+
+function readConnectionInfo() {
+  const c = navigator.connection || navigator.mozConnection || navigator.webkitConnection;
+  if (!c) return null;
+  return {
+    effectiveType: String(c.effectiveType || ''),
+    rtt: Number(c.rtt || 0),
+    downlink: Number(c.downlink || 0),
+    saveData: !!c.saveData,
+  };
+}
+
+function classifyNetworkState() {
+  if (typeof navigator === 'undefined' || !navigator.onLine) return 'offline';
+  const ci = readConnectionInfo();
+  connectionInfo = ci;
+  if (ci) {
+    if (
+      ci.saveData
+      || ci.effectiveType === 'slow-2g'
+      || ci.effectiveType === '2g'
+      || (ci.rtt && ci.rtt > SLOW_RTT_MS)
+    ) {
+      return 'slow';
+    }
+  }
+  return 'online';
+}
+
+function showNetworkIndicator() {
+  const state = classifyNetworkState();
+  networkState = state;
+  const dict = ADMIN_I18N[uiLang] || ADMIN_I18N.en;
+  if (state === 'offline') {
+    toast(dict.offline_indicator || 'Offline — ऑफ़लाइन मोड', 'warn');
+  } else if (state === 'slow') {
+    toast(dict.slow_network || 'धीमा नेटवर्क · Slow network', 'warn');
+  }
+  return state;
+}
+
+function isSlowNetwork() {
+  return networkState === 'slow' || networkState === 'offline';
+}
+
+function registerNetworkListeners() {
+  if (typeof window === 'undefined' || !window.addEventListener) return;
+  let lastState = null;
+  const refresh = () => {
+    const s = classifyNetworkState();
+    if (s !== lastState) {
+      lastState = s;
+      showNetworkIndicator();
+    }
+  };
+  window.addEventListener('online', refresh, { passive: true });
+  window.addEventListener('offline', refresh, { passive: true });
+  // Re-check periodically so effectiveType / saveData changes are picked up.
+  setInterval(refresh, 30000);
+}
+
+// ---- Offline GET cache (localStorage, bounded by TTL) ----
+// Lets recently-read admin content (chapter notes, taxonomy, lists) open
+// offline. The `api()` wrapper writes successful GET responses here and reads
+// them back when the network is down or a request fails.
+function offlineCacheKey(path) {
+  return OFFLINE_CACHE_PREFIX + encodeURIComponent(path);
+}
+
+function cacheGetResponse(path, data) {
+  try {
+    const entry = { data, storedAt: Date.now() };
+    localStorage.setItem(offlineCacheKey(path), JSON.stringify(entry));
+  } catch { /* ignore storage errors / quota */ }
+}
+
+function getCachedGetResponse(path) {
+  try {
+    const raw = localStorage.getItem(offlineCacheKey(path));
+    if (!raw) return null;
+    const entry = JSON.parse(raw);
+    if (!entry || entry.data === undefined || typeof entry.storedAt !== 'number') return null;
+    if (Date.now() - entry.storedAt > OFFLINE_TTL_MS) {
+      localStorage.removeItem(offlineCacheKey(path));
+      return null;
+    }
+    return entry.data;
+  } catch {
+    return null;
+  }
+}
+
+function clearOfflineCache() {
+  try {
+    for (let i = 0; i < localStorage.length; i++) {
+      const k = localStorage.key(i);
+      if (k && String(k).startsWith(OFFLINE_CACHE_PREFIX)) localStorage.removeItem(k);
+    }
+  } catch { /* ignore */ }
+}
+
+function t(key) { const d = ADMIN_I18N[uiLang] || ADMIN_I18N.en; const v = d[key] ?? ADMIN_I18N.en[key] ?? key; if (v === key && !(ADMIN_I18N.en[key] ?? null)) registerMissingI18nKey(key); return v; }
 
 // Client-side mirror of the server `can(...)` action rules exposed via
 // /api/admin/overview (`overview.can`). UI hide/show for individual actions
@@ -1308,6 +2083,8 @@ function restoreListState(panelId) {
 // Modal state
 let confirmCallback = null;
 let lastFocusedEl = null;
+let modalTrapHandler = null;
+let fieldErrorUid = 0;
 
 // ---- Safe DOM Helpers ----
 function el(tag, attrs = {}, ...children) {
@@ -1426,6 +2203,12 @@ function setBtnBusy(btn, busy) {
 function clearFieldError(field) {
   if (!field) return;
   field.removeAttribute('aria-invalid');
+  const described = field.getAttribute('aria-describedby');
+  if (described) {
+    field.removeAttribute('aria-describedby');
+    const err = document.getElementById(described);
+    if (err) err.remove();
+  }
   const wrap = field.closest('.wp-field');
   if (wrap) {
     const err = wrap.querySelector('.wp-field-error');
@@ -1439,21 +2222,30 @@ function showFieldError(field, message) {
   const wrap = field.closest('.wp-field');
   if (!wrap) return;
   clearFieldError(field);
-  wrap.appendChild(el('span', { class: 'wp-field-error', text: message, role: 'alert' }));
+  const errId = 'wp-field-error-' + String(++fieldErrorUid);
+  const err = el('span', { id: errId, class: 'wp-field-error', text: message, role: 'alert', 'aria-live': 'assertive' });
+  field.setAttribute('aria-describedby', errId);
+  wrap.appendChild(err);
 }
 
 function validateForm(form) {
   if (!form) return true;
   let valid = true;
+  let firstInvalid = null;
   for (const field of form.elements) {
     if (!(field instanceof HTMLInputElement || field instanceof HTMLSelectElement || field instanceof HTMLTextAreaElement)) continue;
     if (field.disabled || field.hidden) continue;
     if (field.hasAttribute('required') && !String(field.value || '').trim()) {
       showFieldError(field, t('field_required'));
       valid = false;
+      if (!firstInvalid) firstInvalid = field;
     } else {
       clearFieldError(field);
     }
+  }
+  if (!valid && firstInvalid) {
+    firstInvalid.focus({ preventScroll: false });
+    firstInvalid.scrollIntoView({ block: 'center', behavior: 'instant' });
   }
   return valid;
 }
@@ -1526,6 +2318,22 @@ function openModal(id) {
   if (!modal) return;
   lastFocusedEl = document.activeElement;
   modal.hidden = false;
+  // Focus trap: keep Tab cycling inside the modal while it is open.
+  const focusables = modal.querySelectorAll('button, [href], input, select, textarea, [tabindex]:not([tabindex="-1"])');
+  if (focusables.length) {
+    const first = focusables[0];
+    const last = focusables[focusables.length - 1];
+    modalTrapHandler = (e) => {
+      if (e.key !== 'Tab') return;
+      if (e.shiftKey) {
+        if (document.activeElement === first || document.activeElement === modal) { e.preventDefault(); last.focus(); }
+      } else if (document.activeElement === last) {
+        e.preventDefault();
+        first.focus();
+      }
+    };
+    modal.addEventListener('keydown', modalTrapHandler, true);
+  }
   const firstInput = modal.querySelector('input:not([type="hidden"]), select, textarea, button:not(.wp-modal-close)');
   if (firstInput) setTimeout(() => firstInput.focus(), 20);
 }
@@ -1533,6 +2341,10 @@ function openModal(id) {
 function closeModal(id) {
   const modal = document.getElementById(id);
   if (!modal) return;
+  if (modalTrapHandler) {
+    modal.removeEventListener('keydown', modalTrapHandler, true);
+    modalTrapHandler = null;
+  }
   modal.hidden = true;
   if (lastFocusedEl && typeof lastFocusedEl.focus === 'function') {
     lastFocusedEl.focus();
@@ -1576,40 +2388,91 @@ async function api(path, opts = {}) {
   if (csrfToken && !['GET', 'HEAD', 'OPTIONS'].includes(method)) {
     headers['X-CSRF-Token'] = csrfToken;
   }
-  const controller = new AbortController();
+  const isIdempotent = method === 'GET' || method === 'HEAD';
   const timeoutMs = Number(opts.timeoutMs) > 0 ? Number(opts.timeoutMs) : 15000;
-  const timer = setTimeout(() => controller.abort(), timeoutMs);
-  let res;
+  const skipCache = opts.skipCache === true;
+  const startMs = Date.now();
+  let lastErr = null;
+
+  // Offline: serve cached GET response if available (unless cache bypassed).
+  if (isIdempotent && !navigator.onLine && !skipCache) {
+    const cached = getCachedGetResponse(path);
+    if (cached !== null) {
+      toast('ऑफलाइन कैश से लोड हो रहा है · Loading from offline cache', 'info');
+      return cached;
+    }
+    throw new Error('ऑफलाइन हैं और कैश भी उपलब्ध नहीं है · Offline and no cached data available.');
+  }
+
+  const runAttempt = async (attemptNo) => {
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), timeoutMs);
+    try {
+      const res = await fetch(path, {
+        method,
+        credentials: 'same-origin',
+        headers,
+        signal: controller.signal,
+        body: opts.body ? (opts.body instanceof FormData ? opts.body : JSON.stringify(opts.body)) : undefined,
+      });
+      const rtt = Date.now() - startMs;
+      if (rtt > SLOW_RTT_MS && networkState === 'online') {
+        networkState = 'slow';
+        const dict = ADMIN_I18N[uiLang] || ADMIN_I18N.en;
+        toast(dict.slow_network || 'धीमा नेटवर्क · Slow network', 'warn');
+      }
+      const data = await res.json().catch(() => ({ ok: false, error: 'Invalid JSON response.' }));
+      if (data && typeof data.csrfToken === 'string' && data.csrfToken) {
+        csrfToken = data.csrfToken;
+      }
+      if (!res.ok || (data && data.ok === false)) {
+        throw new Error((data && data.error) || `HTTP ${res.status}`);
+      }
+      // Cache successful idempotent GET responses for offline use.
+      if (isIdempotent && res.ok && !(opts.body instanceof FormData)) {
+        cacheGetResponse(path, data);
+      }
+      return data;
+    } catch (err) {
+      lastErr = err;
+      // Retry idempotent GETs on timeout / network failure with backoff.
+      if (
+        isIdempotent
+        && attemptNo < RETRY_MAX_ATTEMPTS
+        && (err.name === 'AbortError' || /Failed to fetch/.test(err.message) || !navigator.onLine)
+      ) {
+        const backoff = RETRY_BASE_MS * Math.pow(2, attemptNo - 1);
+        await new Promise((r) => setTimeout(r, backoff));
+        return runAttempt(attemptNo + 1);
+      }
+      throw err;
+    } finally {
+      clearTimeout(timer);
+    }
+  };
+
   try {
-    res = await fetch(path, {
-      method,
-      credentials: 'same-origin',
-      headers,
-      signal: controller.signal,
-      body: opts.body ? (opts.body instanceof FormData ? opts.body : JSON.stringify(opts.body)) : undefined,
-    });
+    return await runAttempt(1);
   } catch (err) {
-    if (err && err.name === 'AbortError') {
-      throw new Error('Request timed out after 15 seconds. Please try again.');
+    // Last resort: offline GET cache.
+    if (isIdempotent && !skipCache) {
+      const cached = getCachedGetResponse(path);
+      if (cached !== null) {
+        toast('नेटवर्क त्रुटि — कैश किया गया डेटा दिखाया जा रहा है · Network error — showing cached data', 'warn');
+        return cached;
+      }
     }
     throw err;
-  } finally {
-    clearTimeout(timer);
   }
-  const data = await res.json().catch(() => ({ ok: false, error: 'Invalid JSON response.' }));
-  if (data && typeof data.csrfToken === 'string' && data.csrfToken) {
-    csrfToken = data.csrfToken;
-  }
-  if (!res.ok || (data && data.ok === false)) {
-    throw new Error((data && data.error) || `HTTP ${res.status}`);
-  }
-  return data;
 }
 
 function applyAdminLang() {
   const dict = ADMIN_I18N[uiLang] || ADMIN_I18N.en;
-  const titles = uiLang === 'hi' ? SECTION_TITLES_HI : SECTION_TITLES;
-  document.getElementById('wpLangToggle').textContent = uiLang === 'hi' ? 'हिं → EN' : 'EN → हिं';
+  const titles = uiLang === 'hi' ? SECTION_TITLES_HI : (uiLang === 'ur' ? SECTION_TITLES_UR : SECTION_TITLES);
+  // Set document direction and language for RTL (Urdu) / LTR (English/Hindi)
+  document.documentElement.dir = uiLang === 'ur' ? 'rtl' : 'ltr';
+  document.documentElement.lang = uiLang === 'ur' ? 'ur' : (uiLang === 'hi' ? 'hi' : 'en');
+  document.getElementById('wpLangToggle').textContent = uiLang === 'hi' ? 'हिं → EN' : (uiLang === 'ur' ? 'اردو → EN' : 'EN → हिं');
   document.getElementById('wpSectionTitle').textContent = titles[activeTab] || activeTab;
   document.getElementById('wpBreadcrumbLeaf').textContent = titles[activeTab] || activeTab;
 
@@ -1734,12 +2597,17 @@ function updateChaptersForSubject(prefix) {
   if (chHidden) chHidden.value = chSel?.value || '1';
 }
 
+// Initialize network state (online/slow/offline) and start listening for
+// connectivity changes so the admin UI can show slow/offline indicators.
+classifyNetworkState();
+registerNetworkListeners();
+
 // === admin/02-nav-dashboard.js ===
 // ---- Navigation ----
 function switchTab(tab) {
   if (!allowedTabs.includes(tab)) return;
   activeTab = tab;
-  const titles = uiLang === 'hi' ? SECTION_TITLES_HI : SECTION_TITLES;
+  const titles = uiLang === 'hi' ? SECTION_TITLES_HI : (uiLang === 'ur' ? SECTION_TITLES_UR : SECTION_TITLES);
   document.getElementById('wpSectionTitle').textContent = titles[tab] || tab;
   document.getElementById('wpBreadcrumbLeaf').textContent = titles[tab] || tab;
   document.querySelectorAll('[data-wp-nav]').forEach((b) => b.classList.toggle('is-active', b.dataset.wpNav === tab));
@@ -1758,9 +2626,13 @@ function switchTab(tab) {
   else if (tab === 'appearance' || tab === 'settings') loadSettings();
   else if (tab === 'ai' && typeof loadAiConsole === 'function') loadAiConsole();
   else if (tab === 'tools') loadTools();
+  else if (tab === 'bilingual-report') loadContentBilingualReport();
+  else if (tab === 'import-provenance') loadImportProvenance();
+  else if (tab === 'mcq-qa-report') loadContentMcqQaReport();
   else if (tab === 'builder') initBuilder();
   else if (tab === 'theme-layout' && typeof initThemeLayout === 'function') initThemeLayout();
   else if (tab === 'theme-presets' && typeof window.initPresets === 'function') window.initPresets();
+  else if (tab === 'theme-css' && typeof initThemeCss === 'function') initThemeCss();
 }
 
 function applyAuthUi(overview = null) {
@@ -1804,6 +2676,10 @@ function applyAuthUi(overview = null) {
 }
 
 async function boot() {
+  // Show the current network state (online / slow / offline) up front so the
+  // admin is never left on a blank screen while the first requests settle.
+  showNetworkIndicator();
+
   try {
     const setup = await api('/api/auth/admin-status');
     document.getElementById('wpSetupWrap').hidden = !setup.needsSetup;
@@ -1945,13 +2821,14 @@ function renderDashboard(ov) {
         ));
       }
       teamsBox.appendChild(el('div', { class: 'wp-table-wrap' },
-        el('table', { class: 'wp-table' },
+        el('table', { class: 'wp-table', 'aria-label': t('teams_title') },
+          el('caption', { class: 'wp-sr-only', text: t('teams_title') }),
           el('thead', {}, el('tr', {},
-            el('th', { text: t('tbl_code') }),
-            el('th', { text: t('tbl_team_name') }),
-            el('th', { text: t('tbl_track') }),
-            el('th', { class: 'wp-num-col', text: t('tbl_members') }),
-            el('th', { text: t('users_table_actions') })
+            el('th', { scope: 'col', text: t('tbl_code') }),
+            el('th', { scope: 'col', text: t('tbl_team_name') }),
+            el('th', { scope: 'col', text: t('tbl_track') }),
+            el('th', { scope: 'col', class: 'wp-num-col', text: t('tbl_members') }),
+            el('th', { scope: 'col', text: t('users_table_actions') })
           )),
           tbody
         )
@@ -2487,7 +3364,7 @@ async function openImageInsertModal() {
           }
         },
       },
-        el('img', { src: f.url, alt: f.name, loading: 'lazy' }),
+        el('img', { src: f.url, alt: f.name, loading: 'lazy', decoding: 'async' }),
         el('span', { text: f.name.slice(0, 18) })
       ));
     }
@@ -2662,12 +3539,38 @@ async function loadChapterCms() {
     document.getElementById('cmsOverview').value = cmsChapterObj.overview || '';
     document.getElementById('cmsHtml').value = cmsChapterObj.fullNotesHtml || '';
     document.getElementById('cmsHtmlEn').value = cmsChapterObj.fullNotesHtmlEn || '';
-    document.getElementById('cmsStatus').value = cmsChapterObj.publishStatus === 'draft' ? 'draft' : 'published';
+    document.getElementById('cmsStatus').value = cmsChapterObj.publishStatus || 'draft';
+    // Show/hide the scheduled-publish field based on status
+    const pubField = document.getElementById('cmsPublishAtField');
+    if (pubField) pubField.hidden = cmsChapterObj.publishStatus !== 'scheduled';
+    if (cmsChapterObj.publishAt) {
+      const pubIn = document.getElementById('cmsPublishAt');
+      if (pubIn) pubIn.value = cmsChapterObj.publishAt.replace('T', ' ').replace(/\Z$/, '');
+    }
+    // Display reviewer info
+    const revInfo = document.getElementById('cmsReviewerInfo');
+    const hasReviewer = cmsChapterObj.reviewerId || cmsChapterObj.reviewerName;
+    if (revInfo) {
+      if (hasReviewer) {
+        const assignedAt = cmsChapterObj.reviewerAssignedAt ? ' (' + cmsChapterObj.reviewerAssignedAt + ')' : '';
+        revInfo.textContent = t('cms_review_assigned_to') + ': ' + (cmsChapterObj.reviewerName || cmsChapterObj.reviewerId) + assignedAt;
+        revInfo.hidden = false;
+      } else {
+        revInfo.textContent = t('cms_review_no_reviewer');
+        revInfo.hidden = false;
+      }
+    }
+    // Show/hide the review section based on whether the chapter is in the review flow
+    updateReviewUI();
     if (meta) meta.textContent = `${data.file} · ${(cmsChapterObj.mcqs || []).length} MCQs`;
+    document.getElementById('cmsReviewerId').value = cmsChapterObj.reviewerId || '';
+    document.getElementById('cmsReviewerName').value = cmsChapterObj.reviewerName || '';
+    document.getElementById('cmsReviewComment').value = cmsChapterObj.reviewComment || '';
+    toggleReviewSection(['in-review', 'approved', 'scheduled'].includes(cmsChapterObj.publishStatus));
     syncCodeGutter();
     updateCmsPreview(true);
 
-    const tax = await api(`/api/admin/content/taxonomy?class=${encodeURIComponent(cls)}&subject=${encodeURIComponent(subj)}`);
+    const tax = await api(`/api/admin/content/taxonomy?class=${encodeURIComponent(cls)}&subject=${encodeURIComponent(subj)}`).catch(() => ({ topics: {} }));
     cmsTaxSubjectKey = tax.subject || baseSubjectKey(subj);
     writeTaxJson(tax.topics || {});
     renderTaxonomyVisual();
@@ -2676,6 +3579,75 @@ async function loadChapterCms() {
     if (meta) meta.textContent = '';
     toast(err.message, 'error');
   }
+}
+
+// ---- Phase 7.2: Review Workflow UI ----
+let cmsReviewSectionVisible = false;
+
+function toggleReviewSection(show) {
+  const section = document.getElementById('cmsReviewSection');
+  if (!section) return;
+  cmsReviewSectionVisible = show !== undefined ? show : !cmsReviewSectionVisible;
+  section.style.display = cmsReviewSectionVisible ? '' : 'none';
+}
+
+async function chapterReview(action, payload = {}) {
+  const chId = Number(document.getElementById('cmsChapterId').value || document.getElementById('cmsChapterSelect').value || 1);
+  const body = {
+    class: document.getElementById('cmsClass').value,
+    subject: document.getElementById('cmsSubject').value,
+    chapterId: chId,
+    action,
+    ...payload,
+  };
+  const data = await api('/api/admin/content/chapter-review', { method: 'POST', body });
+  toast(data.message || t('cms_review_saved'), 'ok');
+  loadChapterCms();
+  return data;
+}
+
+function bindReviewWorkflowEvents() {
+  const statusSel = document.getElementById('cmsStatus');
+  if (statusSel) {
+    statusSel.addEventListener('change', () => {
+      const val = statusSel.value;
+      toggleReviewSection(val === 'in-review' || val === 'approved' || val === 'scheduled');
+    });
+  }
+
+  document.getElementById('cmsBtnAssignReviewer')?.addEventListener('click', async () => {
+    try {
+      await chapterReview('assign_reviewer', {
+        reviewerId: document.getElementById('cmsReviewerId').value.trim(),
+        reviewerName: document.getElementById('cmsReviewerName').value.trim(),
+      });
+    } catch (err) { toast(err.message || t('cms_review_error'), 'error'); }
+  });
+
+  document.getElementById('cmsBtnAddComment')?.addEventListener('click', async () => {
+    try {
+      await chapterReview('add_comment', {
+        comment: document.getElementById('cmsReviewComment').value.trim(),
+        reviewerId: document.getElementById('cmsReviewerId').value.trim(),
+      });
+    } catch (err) { toast(err.message || t('cms_review_error'), 'error'); }
+  });
+
+  document.getElementById('cmsBtnSchedulePublish')?.addEventListener('click', async () => {
+    try {
+      await chapterReview('schedule_publish', {
+        publishAt: document.getElementById('cmsPublishAt').value,
+      });
+    } catch (err) { toast(err.message || t('cms_review_error'), 'error'); }
+  });
+
+  document.getElementById('cmsBtnUnpublish')?.addEventListener('click', async () => {
+    const target = prompt(t('cms_action_unpublish') + ' (draft / archived)');
+    if (!target || !['draft', 'archived'].includes(target)) return;
+    try {
+      await chapterReview('unpublish', { status: target });
+    } catch (err) { toast(err.message || t('cms_review_error'), 'error'); }
+  });
 }
 
 function bindCmsTextareaHelpers(ta) {
@@ -2696,6 +3668,71 @@ function bindCmsTextareaHelpers(ta) {
       updateCmsPreview(false);
     }
   });
+}
+
+/**
+ * Show/hide the review workflow section and the scheduled-publish field based on
+ * the chapter's current status and the user's capabilities.
+ */
+function updateReviewUI() {
+  const status = document.getElementById('cmsStatus')?.value || 'published';
+  const reviewSection = document.getElementById('cmsReviewSection');
+  const pubField = document.getElementById('cmsPublishAtField');
+
+  // Show review section when the chapter is in the editorial flow (not draft/published)
+  const inReviewFlow = ['in-review', 'approved', 'scheduled', 'archived'].includes(status);
+  if (reviewSection) {
+    reviewSection.hidden = !inReviewFlow;
+  }
+
+  // Show publishAt field only when scheduled
+  if (pubField) {
+    pubField.hidden = status !== 'scheduled';
+  }
+
+  // Show/hide review action buttons based on capabilities
+  const btnAssign = document.getElementById('cmsBtnAssignReviewer');
+  const btnComment = document.getElementById('cmsBtnAddComment');
+  const btnSchedule = document.getElementById('cmsBtnSchedulePublish');
+  const btnUnpublish = document.getElementById('cmsBtnUnpublish');
+  const canAssign = can('chapters.review_assign');
+  const canApprove = can('chapters.review_approve');
+  const canSchedule = can('chapters.schedule_publish');
+  const canUnpublish = can('chapters.unpublish');
+  if (btnAssign) btnAssign.hidden = !canAssign;
+  if (btnComment) btnComment.hidden = !canApprove;
+  if (btnSchedule) btnSchedule.hidden = !canSchedule;
+  if (btnUnpublish) btnUnpublish.hidden = !canUnpublish;
+
+  // Disable status options the user cannot transition to
+  const statusSelect = document.getElementById('cmsStatus');
+  if (statusSelect) {
+    for (const opt of statusSelect.options) {
+      const to = opt.value;
+      if (to === status) { opt.disabled = false; continue; }
+      if (!ContentStatusIsValidTransitionJS(status, to)) {
+        opt.disabled = true;
+      } else {
+        opt.disabled = false;
+      }
+    }
+  }
+}
+
+/**
+ * Client-side mirror of ContentStatus::isValidTransition for UI enablement.
+ */
+function ContentStatusIsValidTransitionJS(from, to) {
+  const transitions = {
+    draft: ['in-review', 'trash'],
+    'in-review': ['draft', 'approved', 'trash'],
+    approved: ['published', 'scheduled', 'trash'],
+    scheduled: ['published', 'draft', 'trash'],
+    published: ['archived', 'trash'],
+    archived: ['published', 'trash'],
+    trash: ['draft'],
+  };
+  return transitions[from] && transitions[from].includes(to);
 }
 
 function bindCmsEvents() {
@@ -2769,22 +3806,89 @@ function bindCmsEvents() {
   document.getElementById('cmsSaveForm')?.addEventListener('submit', async (e) => {
     e.preventDefault();
     try {
+      const body = {
+        class: document.getElementById('cmsClass').value,
+        subject: document.getElementById('cmsSubject').value,
+        chapterId: Number(document.getElementById('cmsChapterSelect').value || document.getElementById('cmsChapterId').value || 1),
+        titleEnglish: document.getElementById('cmsTitleEn').value,
+        titleHindi: document.getElementById('cmsTitleHi').value,
+        overview: document.getElementById('cmsOverview').value,
+        fullNotesHtml: document.getElementById('cmsHtml').value,
+        fullNotesHtmlEn: document.getElementById('cmsHtmlEn').value,
+        status: document.getElementById('cmsStatus').value,
+      };
+      const changeSummary = document.getElementById('cmsChangeSummary')?.value?.trim();
+      if (changeSummary) body.changeSummary = changeSummary;
+      const reviewComment = document.getElementById('cmsReviewComment')?.value?.trim();
+      if (reviewComment) body.reviewComment = reviewComment;
+      const reviewerId = document.getElementById('cmsReviewerId')?.value?.trim();
+      if (reviewerId) body.reviewerId = reviewerId;
+      const reviewerName = document.getElementById('cmsReviewerName')?.value?.trim();
+      if (reviewerName) body.reviewerName = reviewerName;
       await api('/api/admin/content/chapter-notes', {
         method: 'POST',
-        body: {
-          class: document.getElementById('cmsClass').value,
-          subject: document.getElementById('cmsSubject').value,
-          chapterId: Number(document.getElementById('cmsChapterSelect').value || document.getElementById('cmsChapterId').value || 1),
-          titleEnglish: document.getElementById('cmsTitleEn').value,
-          titleHindi: document.getElementById('cmsTitleHi').value,
-          overview: document.getElementById('cmsOverview').value,
-          fullNotesHtml: document.getElementById('cmsHtml').value,
-          fullNotesHtmlEn: document.getElementById('cmsHtmlEn').value,
-          status: document.getElementById('cmsStatus').value,
-        },
+        body,
       });
       toast('Chapter notes saved.', 'ok');
     } catch (err) { toast(err.message, 'error'); }
+  });
+
+  // ---- Review workflow action buttons ----
+  async function reviewAction(action, extraBody = {}) {
+    const cls = document.getElementById('cmsClass').value;
+    const subj = document.getElementById('cmsSubject').value;
+    const chId = Number(document.getElementById('cmsChapterSelect').value || document.getElementById('cmsChapterId').value || 1);
+    try {
+      await api('/api/admin/content/chapter-review', {
+        method: 'POST',
+        body: { class: cls, subject: subj, chapterId: chId, action, ...extraBody },
+      });
+      toast('Review action completed.', 'ok');
+      loadChapterCms();
+    } catch (err) { toast(err.message, 'error'); }
+  }
+
+  document.getElementById('cmsBtnAssignReviewer')?.addEventListener('click', () => {
+    const reviewerId = document.getElementById('cmsReviewerId')?.value?.trim();
+    const reviewerName = document.getElementById('cmsReviewerName')?.value?.trim();
+    if (!reviewerId || !reviewerName) {
+      toast('Please enter both Reviewer ID and Reviewer Name.', 'error');
+      return;
+    }
+    reviewAction('assign_reviewer', { reviewerId, reviewerName });
+  });
+
+  document.getElementById('cmsBtnAddComment')?.addEventListener('click', () => {
+    const comment = document.getElementById('cmsReviewComment')?.value?.trim();
+    const reviewerId = document.getElementById('cmsReviewerId')?.value?.trim();
+    if (!comment || !reviewerId) {
+      toast('Please enter a comment and Reviewer ID.', 'error');
+      return;
+    }
+    reviewAction('add_comment', { comment, reviewerId });
+  });
+
+  document.getElementById('cmsBtnSchedulePublish')?.addEventListener('click', () => {
+    const publishAt = document.getElementById('cmsPublishAt')?.value?.trim();
+    if (!publishAt) {
+      toast('Please select a publish date/time.', 'error');
+      return;
+    }
+    reviewAction('schedule_publish', { publishAt });
+  });
+
+  document.getElementById('cmsBtnUnpublish')?.addEventListener('click', () => {
+    const target = prompt(t('cms_review_confirm_unpublish') + '\n\nEnter "draft" or "archived" to confirm:', 'draft');
+    if (target === 'draft' || target === 'archived') {
+      reviewAction('unpublish', { status: target });
+    } else if (target !== null) {
+      toast('Invalid target. Use "draft" or "archived".', 'error');
+    }
+  });
+
+  // Re-evaluate review UI when the status dropdown changes
+  document.getElementById('cmsStatus')?.addEventListener('change', () => {
+    updateReviewUI();
   });
 
   document.getElementById('cmsAddTopicBtn')?.addEventListener('click', () => {
@@ -3049,6 +4153,14 @@ function bindCmsEvents() {
     bindBulkChapterEvents();
   }
 
+  // Initialize when the chapter editor panel is active
+  if ($('[data-wp-panel="chapters"]').offsetParent !== null) {
+    injectBulkStyles();
+    addBulkChapterUI();
+    bindReviewWorkflowEvents();
+  }
+}
+
   // Inject CSS for bulk action styles
   function injectBulkStyles() {
     const style = document.createElement('style');
@@ -3081,13 +4193,6 @@ function bindCmsEvents() {
     `;
     document.head.appendChild(style);
   }
-
-  // Initialize when the chapter editor panel is active
-  if ($('[data-wp-panel="chapters"]').offsetParent !== null) {
-    injectBulkStyles();
-    addBulkChapterUI();
-  }
-}
 
 // === admin/04-mcq-editor.js ===
 // ---- 3. Visual MCQ Card Editor ----
@@ -4488,6 +5593,240 @@ function bindMediaAndUsersEvents() {
   });
 }
 
+/* ---- 7.6 Better Search Panel ----
+ * Search panel handles: query input, filter chips (type/subject),
+ * results table with relevance score, and per-result actions.
+ * Ctrl+K already opens the command palette; selecting "Search"
+ * focuses this panel instead of switching tabs.
+ */
+
+/** Perform a search via the PHP /api/search endpoint. */
+async function wpSearch(q, type = 'all', subject = '') {
+  const params = new URLSearchParams();
+  params.set('q', q.trim());
+  if (type && type !== 'all') params.set('type', type);
+  if (subject) params.set('subject', subject);
+  if (type !== 'learner') params.set('class', document.getElementById('wpSearchClassInput')?.value || '');
+  const query = params.toString();
+  const token = await maybeGetAdminToken();
+  const url = `/api/search?${query}`;
+  const conn = (await fetch(url, {
+    method: 'GET',
+    headers: { Authorization: `Bearer ${token}` },
+    credentials: 'same-origin',
+  })).ok ? url : null;
+  // We'll use a simpler approach: fetch directly
+}
+
+/** Fetch search results from the PHP backend. */
+async function fetchSearchResults(q, type = 'all', subject = '') {
+  const form = document.getElementById('wpSearchForm') || {};
+  const classVal = document.getElementById('wpSearchClassInput')?.value || '';
+  const url = `/api/search?q=${encodeURIComponent(q.trim())}${
+    type && type !== 'all' ? `&type=${type}` : ''
+  }${
+    subject ? `&subject=${encodeURIComponent(subject)}` : ''
+  }${
+    type !== 'learner' && classVal ? `&class=${encodeURIComponent(classVal)}` : ''
+  }`;
+  try {
+    const res = await fetch(url, {
+      method: 'GET',
+      headers: { 'X-Requested-With': 'XMLHttpRequest' },
+      credentials: 'same-origin',
+    });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    const data = await res.json();
+    return data.ok ? data.items : [];
+  } catch (err) {
+    console.error('Search failed:', err);
+    return [];
+  }
+}
+
+/** Render a single search result item. */
+function renderSearchResult(item) {
+  const typeClass = {
+    chapter: 'wp-chip',
+    mcq: 'wp-chip wp-chip-secondary',
+    notice: 'wp-chip wp-chip-info',
+    user: 'wp-chip wp-chip-warning',
+  }[item.type] || 'wp-chip';
+
+  const actions = [];
+  if (item.type === 'chapter') {
+    actions.push(`<button class="wp-btn wp-btn-sm wp-btn-outline wp-icon-btn" data-chapter-id="${item.id}" data-i18n="btn_open" title="Open chapter"></button>`);
+  } else if (item.type === 'mcq') {
+    actions.push(`<button class="wp-btn wp-btn-sm wp-btn-outline wp-icon-btn" data-mcq-id="${item.id}" data-i18n="mcq_view" title="View MCQ"></button>`);
+  } else if (item.type === 'notice') {
+    actions.push(`<button class="wp-btn wp-btn-sm wp-btn-outline wp-icon-btn" data-notice-id="${item.id}" data-i18n="btn_open" title="View notice"></button>`);
+  } else if (item.type === 'user') {
+    actions.push(`<span class="wp-muted"></span>`);
+  }
+
+  return `
+    <div class="wp-feed-item" data-item-id="${item.id}" data-item-type="${item.type}">
+      <div class="wp-feed-left">
+        <span class="wp-feed-icon">${adminSvgIcon(item.type, 'wp-svg wp-svg-sm')}</span>
+        <span class="wp-feed-label" data-i18n="${item.type}_chapter}">${t('search_${item.type}')}:</span>
+      </div>
+      <div class="wp-feed-right">
+        <strong>${escapeHtml(item.titleEn || item.titleHi || '')}</strong>
+        <span class="wp-muted">${item.titleHi || item.titleEn || ''}</span>
+      </div>
+      <span class="wp-feed-relevance">${item.relevanceScore}</span>
+      <div class="wp-feed-actions">${actions.join('')}</div>
+    </div>
+  `;
+}
+
+/** Update the subject filter chips based on available subjects. */
+function updateSubjectChips(subjects) {
+  const seg = document.getElementById('wpSearchSubjectSeg');
+  if (!seg) return;
+  clear(seg);
+  if (!subjects || !subjects.length) {
+    seg.hidden = true;
+    return;
+  }
+  seg.hidden = false;
+  subjects.forEach((subj) => {
+    const btn = el('button', {
+      type: 'button',
+      class: 'wp-seg-btn',
+      'data-subject': subj.i || subj.subjectId || '',
+      text: subj.e ? `${subj.e} (${subj.h || ''})` : subj.h || subj.i || '',
+    });
+    btn.addEventListener('click', () => {
+      document.getElementById('wpSearchSubjectInput').value = btn.dataset.subject;
+      wpSearchInput.focus();
+    });
+    seg.appendChild(btn);
+  });
+}
+
+/** Initialize the search panel event listeners. */
+function initSearchPanel() {
+  const searchInput = document.getElementById('wpSearchInput');
+  const filterSeg = document.getElementById('wpSearchFilterSeg');
+  const subjectSeg = document.getElementById('wpSearchSubjectSeg');
+  const resultsBox = document.getElementById('wpSearchResults');
+  const noResults = document.getElementById('wpSearchNoResults');
+  const searchForm = document.getElementById('wpSearchForm') || {};
+
+  if (!searchInput) return;
+
+  // Subject filter dynamic loading
+  searchInput.addEventListener('input', async (e) => {
+    const q = e.target.value.trim();
+    const type = filterSeg.querySelector('.is-active')?.dataset.searchType || 'all';
+
+    if (q === '') {
+      resultsBox.innerHTML = '';
+      resultsBox.hidden = true;
+      noResults.hidden = true;
+      return;
+    }
+
+    // Show loading state
+    resultsBox.innerHTML = `<div class="wp-muted">Searching...</div>`;
+    resultsBox.hidden = false;
+    noResults.hidden = true;
+
+    try {
+      const items = await fetchSearchResults(q, type);
+      if (!items.length) {
+        resultsBox.innerHTML = '';
+        noResults.hidden = false;
+        resultsBox.hidden = true;
+        return;
+      }
+      resultsBox.innerHTML = items.map(renderSearchResult).join('');
+      resultsBox.hidden = false;
+      noResults.hidden = true;
+    } catch (err) {
+      console.error('Search error:', err);
+      resultsBox.innerHTML = '<div class="wp-muted">Search failed. Try again.</div>';
+    }
+  });
+
+  // Filter chip clicks
+  if (filterSeg) {
+    filterSeg.addEventListener('click', (e) => {
+      const btn = e.target.closest('.wp-seg-btn');
+      if (!btn || !btn.dataset.searchType) return;
+      const wasActive = btn.classList.contains('is-active');
+      // Toggle off if same button clicked twice (or always switch to first)
+      document.querySelectorAll('.wp-seg-btn', filterSeg).forEach((b) => b.classList.remove('is-active'));
+      if (!wasActive) btn.classList.add('is-active');
+      // Reset results and search with new filter
+      searchInput.value = '';
+      resultsBox.innerHTML = '';
+      resultsBox.hidden = true;
+      noResults.hidden = true;
+    });
+  }
+
+  // Subject chip clicks
+  if (subjectSeg) {
+    subjectSeg.addEventListener('click', (e) => {
+      const btn = e.target.closest('[data-subject]');
+      if (!btn) return;
+      const subjId = btn.dataset.subject;
+      document.getElementById('wpSearchSubjectInput').value = subjId;
+      searchInput.focus();
+    });
+  }
+
+  // Keyboard navigation within results
+  resultsBox.addEventListener('keydown', (e) => {
+    const items = resultsBox.querySelectorAll('.wp-feed-item');
+    if (!items.length) return;
+    let focused = -1;
+    items.forEach((it, i) => {
+      if (it.matches(':focus')) focused = i;
+    });
+    if (e.key === 'ArrowDown') {
+      e.preventDefault();
+      focused = (focused + 1) % items.length;
+      items[focused].focus();
+    }
+    if (e.key === 'ArrowUp') {
+      e.preventDefault();
+      focused = (focused - 1 + items.length) % items.length;
+      items[focused].focus();
+    }
+    if (e.key === 'Enter') {
+      e.preventDefault();
+      if (focused >= 0) {
+        const item = items[focused];
+        const action = item.dataset.action;
+        if (action === 'open') window.location.href = `/chapter/${item.dataset.chapterId}`;
+        if (action === 'mcq') window.location.href = `/mcq/${item.dataset.mcqId}`;
+      }
+    }
+  });
+}
+
+// Initialize when the search panel is visible
+document.addEventListener('DOMContentLoaded', () => {
+  // Inject search CSS
+  const style = document.createElement('style');
+  style.textContent = `
+    .wp-search-toolbar { align-items: center; flex-wrap: wrap; gap: 8px; }
+    .wp-search-grow { flex: 1; min-width: 200px; }
+    .wp-feed-item { display: flex; align-items: center; padding: 6px 8px; border-bottom: 1px solid #e2e8f0; }
+    .wp-feed-item:hover { background: #f8fafc; }
+    .wp-feed-relevance { color: #64748b; font-size: 12px; margin-left: 8px; }
+    .wp-feed-actions { margin-left: auto; display: flex; gap: 4px; }
+    .wp-feed-actions button { opacity: 0; transition: opacity .15s; }
+    .wp-feed-item:hover .wp-feed-actions button { opacity: 1; }
+  `;
+  document.head.appendChild(style);
+
+  initSearchPanel();
+});
+
 // === admin/06-reports-settings-tools.js ===
 // ---- 7. Reports ----
 async function loadReports() {
@@ -4604,8 +5943,9 @@ async function loadAuditLogs() {
         ));
       }
       ab.appendChild(el('div', { class: 'wp-table-wrap' },
-        el('table', { class: 'wp-table' },
-          el('thead', {}, el('tr', {}, el('th', { text: t('tools_audit_when') }), el('th', { text: t('tools_audit_actor') }), el('th', { text: t('tools_audit_action') }), el('th', { text: t('tools_audit_target') }))),
+        el('table', { class: 'wp-table', 'aria-label': t('tools_audit_title') },
+          el('caption', { class: 'wp-sr-only', text: t('tools_audit_title') }),
+          el('thead', {}, el('tr', {}, el('th', { scope: 'col', text: t('tools_audit_when') }), el('th', { scope: 'col', text: t('tools_audit_actor') }), el('th', { scope: 'col', text: t('tools_audit_action') }), el('th', { scope: 'col', text: t('tools_audit_target') }))),
           tbody
         )
       ));
@@ -4668,14 +6008,15 @@ async function loadContentChecks() {
       box.appendChild(renderEmpty(t('content_checks_empty'), t('content_checks_empty_desc')));
     } else {
       const tableWrap = el('div', { class: 'wp-table-wrap' });
-      const table = el('table', { class: 'wp-table' });
+      const table = el('table', { class: 'wp-table', 'aria-label': t('content_checks_title') });
+      table.appendChild(el('caption', { class: 'wp-sr-only', text: t('content_checks_title') }));
       table.appendChild(el('thead', {}, el('tr', {},
-        el('th', { text: t('content_checks_file') }),
-        el('th', { text: t('content_checks_class') }),
-        el('th', { text: t('content_checks_subject') }),
-        el('th', { text: t('content_checks_chapter') }),
-        el('th', { text: t('content_checks_status') }),
-        el('th', { text: t('content_checks_issues') })
+        el('th', { scope: 'col', text: t('content_checks_file') }),
+        el('th', { scope: 'col', text: t('content_checks_class') }),
+        el('th', { scope: 'col', text: t('content_checks_subject') }),
+        el('th', { scope: 'col', text: t('content_checks_chapter') }),
+        el('th', { scope: 'col', text: t('content_checks_status') }),
+        el('th', { scope: 'col', text: t('content_checks_issues') })
       )));
       const tbody = el('tbody');
       for (const it of items) {
@@ -4699,6 +6040,415 @@ async function loadContentChecks() {
   } catch (err) {
     clear(box);
     box.appendChild(renderErrorEmpty(t('content_checks_empty'), err.message, loadContentChecks));
+    toast(err.message, 'error');
+  }
+}
+
+// ---- 7.2 Bilingual Completeness / Missing-Field Report (sub-phase 7.3) ----
+let bilingualPage = 1;
+const BILINGUAL_PER_PAGE = 50;
+
+const BILINGUAL_STATUS_LABELS = {
+  fullyBilingual: t('bilingual_fully_bilingual'),
+  partiallyBilingual: t('bilingual_partially'),
+  enOnly: t('bilingual_en_only'),
+  hiOnly: t('bilingual_hi_only'),
+  missingBoth: t('bilingual_missing_both'),
+};
+
+function bilingualBadge(pct, kind) {
+  const cls = pct === 100 ? 'wp-badge-ok' : pct > 0 ? 'wp-badge-warn' : 'wp-badge-danger';
+  return el('span', { class: `wp-badge ${cls}`, text: `${pct}%` });
+}
+
+function bilingualClassBadge(kind) {
+  const cls = {
+    fullyBilingual: 'wp-badge-ok',
+    partiallyBilingual: 'wp-badge-warn',
+    enOnly: 'wp-badge-warn',
+    hiOnly: 'wp-badge-warn',
+    missingBoth: 'wp-badge-danger',
+  }[kind] || 'wp-badge-neutral';
+  return el('span', { class: `wp-badge ${cls}`, text: BILINGUAL_STATUS_LABELS[kind] || kind });
+}
+
+function bilingualKind(enPct, hiPct) {
+  if (enPct === 100 && hiPct === 100) return 'fullyBilingual';
+  if (enPct === 0 && hiPct === 0) return 'missingBoth';
+  if (enPct === 100 && hiPct === 0) return 'enOnly';
+  if (hiPct === 100 && enPct === 0) return 'hiOnly';
+  return 'partiallyBilingual';
+}
+
+async function loadContentBilingualReport() {
+  const box = document.getElementById('wpBilingualBox');
+  const subjEl = document.getElementById('wpBilingualSubject');
+  const clsEl = document.getElementById('wpBilingualClass');
+  const missingOnly = document.getElementById('wpBilingualMissingOnly')?.checked === true;
+  const statusBtn = document.querySelector('#wpBilingualStatusSeg .is-active');
+  const status = statusBtn ? String(statusBtn.dataset.bilingualSt || '') : '';
+  if (!box) return;
+  renderSkeletonCards(box, 3);
+  try {
+    const params = new URLSearchParams();
+    if (subjEl && subjEl.value) params.set('subject', String(subjEl.value).trim());
+    if (clsEl && clsEl.value) params.set('class', String(clsEl.value).trim());
+    if (status !== '' && status !== 'all') params.set('status', status);
+    if (missingOnly) params.set('missing', '1');
+    params.set('page', String(bilingualPage));
+    params.set('limit', String(BILINGUAL_PER_PAGE));
+    const data = await api(`/api/admin/content/bilingual-report?${params.toString()}`);
+    clear(box);
+    const summary = data.summary || {};
+    bilingualPage = (data.meta && data.meta.page) || 1;
+
+    // Summary strip.
+    const strip = el('div', { class: 'wp-grid-4 wp-stack' },
+      statCard(t('bilingual_title'), summary.totalChapters ?? 0, 'neutral'),
+      statCard(t('bilingual_fully_bilingual'), summary.fullyBilingual ?? 0, summary.fullyBilingual > 0 ? 'ok' : 'neutral'),
+      statCard(t('bilingual_partially'), summary.partiallyBilingual ?? 0, summary.partiallyBilingual > 0 ? 'warn' : 'neutral'),
+      statCard(t('bilingual_missing_both'), summary.missingBoth ?? 0, summary.missingBoth > 0 ? 'danger' : 'ok')
+    );
+    box.appendChild(strip);
+    const strip2 = el('div', { class: 'wp-grid-4 wp-stack' },
+      statCard(t('bilingual_en_only'), summary.enOnly ?? 0, 'neutral'),
+      statCard(t('bilingual_hi_only'), summary.hiOnly ?? 0, 'neutral'),
+      statCard(t('content_checks_summary_errors'), 0, 'neutral'),
+      statCard(t('content_checks_summary_warnings'), 0, 'neutral')
+    );
+    box.appendChild(strip2);
+
+    // Filter bar.
+    const filterBar = el('div', { class: 'wp-toolbar wp-stack', style: 'gap:8px; align-items:flex-start;' });
+    const subjInput = el('input', {
+      type: 'text', placeholder: t('bilingual_subject'), value: subjEl ? subjEl.value : '',
+      style: 'min-width:140px;',
+    });
+    const clsInput = el('input', {
+      type: 'text', placeholder: t('bilingual_class'), value: clsEl ? clsEl.value : '',
+      style: 'min-width:120px;',
+    });
+    const statusSeg = el('div', { class: 'wp-seg', role: 'group', 'aria-label': 'Status filter' });
+    const statuses = [
+      { label: t('content_checks_severity_all'), value: 'all' },
+      { label: 'Draft', value: 'draft' },
+      { label: 'Published', value: 'published' },
+      { label: 'In Review', value: 'in-review' },
+      { label: 'Approved', value: 'approved' },
+      { label: 'Archived', value: 'archived' },
+    ];
+    for (const s of statuses) {
+      const btn = el('button', {
+        type: 'button',
+        class: `wp-seg-btn${status === s.value ? ' is-active' : ''}`,
+        'data-bilingual-st': s.value,
+        text: s.label,
+      });
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('#wpBilingualStatusSeg [data-bilingual-st]').forEach((b) => b.classList.toggle('is-active', b === btn));
+        bilingualPage = 1;
+        loadContentBilingualReport();
+      });
+      statusSeg.appendChild(btn);
+    }
+    const missingChk = el('input', { type: 'checkbox', checked: missingOnly });
+    missingChk.addEventListener('change', () => { bilingualPage = 1; loadContentBilingualReport(); });
+    filterBar.appendChild(el('span', { class: 'wp-muted', text: t('bilingual_subject') + ':' }), subjInput);
+    filterBar.appendChild(el('span', { class: 'wp-muted', text: t('bilingual_class') + ':' }), clsInput);
+    filterBar.appendChild(statusSeg);
+    filterBar.appendChild(el('label', { class: 'wp-check', style: 'display:flex;align-items:center;gap:6px;margin:0;' },
+      missingChk, el('span', { text: t('bilingual_filter_missing') })));
+    const runBtn = el('button', { type: 'button', class: 'wp-btn wp-btn-sm wp-btn-primary', text: t('content_checks_run'), onclick: () => { bilingualPage = 1; loadContentBilingualReport(); } });
+    filterBar.appendChild(runBtn);
+    subjInput.addEventListener('change', () => { bilingualPage = 1; loadContentBilingualReport(); });
+    clsInput.addEventListener('change', () => { bilingualPage = 1; loadContentBilingualReport(); });
+    box.appendChild(filterBar);
+
+    // RTL preview toggle (UI-only, no PHP).
+    const rtlWrap = el('div', { class: 'wp-item', style: 'margin-top:8px;' });
+    const rtlBtn = el('button', {
+      type: 'button',
+      class: 'wp-btn wp-btn-ghost wp-btn-sm',
+      text: t('bilingual_rtl_preview_off'),
+      title: t('bilingual_rtl_preview_desc'),
+      'aria-pressed': 'false',
+    });
+    let rtlOn = false;
+    rtlBtn.addEventListener('click', () => {
+      rtlOn = !rtlOn;
+      rtlBtn.setAttribute('aria-pressed', String(rtlOn));
+      rtlBtn.textContent = rtlOn ? t('bilingual_rtl_preview_on') : t('bilingual_rtl_preview_off');
+      document.querySelectorAll('.wp-bilingual-rtl').forEach((n) => {
+        n.style.direction = rtlOn ? 'rtl' : 'ltr';
+      });
+    });
+    rtlWrap.appendChild(rtlBtn);
+    rtlWrap.appendChild(el('span', { class: 'wp-muted wp-tabular', text: t('bilingual_rtl_preview_desc') }));
+    box.appendChild(rtlWrap);
+
+    const items = data.items || [];
+    const missingReport = data.missingReport || [];
+    if (items.length === 0) {
+      box.appendChild(renderEmpty(t('content_checks_empty'), t('content_checks_empty_desc')));
+    } else {
+      // Chapter table with EN/HI completion badges.
+      const tableWrap = el('div', { class: 'wp-table-wrap' });
+      const table = el('table', { class: 'wp-table' });
+      table.appendChild(el('thead', {}, el('tr', {},
+        el('th', { text: t('bilingual_file') }),
+        el('th', { text: t('bilingual_class') }),
+        el('th', { text: t('bilingual_subject') }),
+        el('th', { text: t('bilingual_chapter') }),
+        el('th', { text: t('bilingual_title_en') }),
+        el('th', { text: t('bilingual_title_hi') }),
+        el('th', { text: t('bilingual_notes_hi') }),
+        el('th', { text: t('bilingual_notes_en') }),
+        el('th', { text: t('bilingual_overview') }),
+        el('th', { text: t('bilingual_completion') + ' EN' }),
+        el('th', { text: t('bilingual_completion') + ' HI' }),
+        el('th', { text: t('bilingual_missing') })
+      )));
+      const tbody = el('tbody');
+      for (const it of items) {
+        const kind = bilingualKind(it.completionEnPct ?? 0, it.completionHiPct ?? 0);
+        const missingHtml = (it.missingFields || []).map((f) => el('span', { class: 'wp-badge wp-badge-warn', style: 'font-size:11px;', text: f }));
+        const row = el('tr', { class: 'wp-bilingual-rtl' },
+          el('td', { class: 'wp-tabular wp-code', text: it.file || '' }),
+          el('td', { class: 'wp-tabular', text: it.class || '' }),
+          el('td', { class: 'wp-tabular', text: `${it.subject || ''}${it.subjectEn ? ' · ' + it.subjectEn : ''}` }),
+          el('td', { class: 'wp-tabular', text: it.titleEn || `Ch ${it.chapterId}` }),
+          el('td', {}, el('span', { class: it.titleEnglishPresent ? 'wp-badge wp-badge-ok' : 'wp-badge wp-badge-danger', text: it.titleEnglishPresent ? t('bilingual_complete_en') : '—' })),
+          el('td', {}, el('span', { class: it.titleHindiPresent ? 'wp-badge wp-badge-ok' : 'wp-badge wp-badge-danger', text: it.titleHindiPresent ? t('bilingual_complete_hi') : '—' })),
+          el('td', {}, el('span', { class: it.fullNotesHtmlPresent ? 'wp-badge wp-badge-ok' : 'wp-badge wp-badge-danger', text: it.fullNotesHtmlPresent ? t('bilingual_complete_hi') : '—' })),
+          el('td', {}, el('span', { class: it.fullNotesHtmlEnPresent ? 'wp-badge wp-badge-ok' : 'wp-badge wp-badge-danger', text: it.fullNotesHtmlEnPresent ? t('bilingual_complete_en') : '—' })),
+          el('td', {}, el('span', { class: it.overviewPresent ? 'wp-badge wp-badge-ok' : 'wp-badge wp-badge-danger', text: it.overviewPresent ? t('bilingual_complete_hi') : '—' })),
+          el('td', { class: 'wp-tabular', style: 'text-align:center;' }, bilingualBadge(it.completionEnPct ?? 0, 'en')),
+          el('td', { class: 'wp-tabular', style: 'text-align:center;' }, bilingualBadge(it.completionHiPct ?? 0, 'hi')),
+          el('td', {}, missingHtml.length ? missingHtml : el('span', { class: 'wp-badge wp-badge-ok', text: t('content_checks_no_issues') }))
+        );
+        // Add kind badge to first cell.
+        row.children[0].appendChild(el('span', { class: 'wp-badge wp-badge-sm', style: 'margin-left:6px;float:none;display:inline-block;' }, bilingualClassBadge(kind)));
+        tbody.appendChild(row);
+      }
+      table.appendChild(tbody);
+      tableWrap.appendChild(table);
+      box.appendChild(tableWrap);
+      const pg = el('div', { class: 'wp-stack' });
+      renderPagination(pg, bilingualPage, data.meta ? data.meta.total : 0, BILINGUAL_PER_PAGE, (p) => { bilingualPage = p; loadContentBilingualReport(); });
+      box.appendChild(pg);
+    }
+
+    // Missing-field report section.
+    if (missingReport.length > 0) {
+      box.appendChild(el('h3', { text: t('bilingual_missing_report') }));
+      box.appendChild(el('p', { class: 'wp-muted', text: t('bilingual_missing_report_desc') }));
+      const mWrap = el('div', { class: 'wp-table-wrap' });
+      const mTable = el('table', { class: 'wp-table' });
+      mTable.appendChild(el('thead', {}, el('tr', {},
+        el('th', { text: t('bilingual_file') }),
+        el('th', { text: t('bilingual_class') }),
+        el('th', { text: t('bilingual_subject') }),
+        el('th', { text: t('bilingual_chapter') }),
+        el('th', { text: t('bilingual_missing') })
+      )));
+      const mtbody = el('tbody');
+      for (const it of missingReport) {
+        mtbody.appendChild(el('tr', {},
+          el('td', { class: 'wp-tabular wp-code', text: it.file || '' }),
+          el('td', { class: 'wp-tabular', text: it.class || '' }),
+          el('td', { class: 'wp-tabular', text: `${it.subject || ''}${it.subjectEn ? ' · ' + it.subjectEn : ''}` }),
+          el('td', { class: 'wp-tabular', text: String(it.chapterId || '') }),
+          el('td', {}, (it.missingFields || []).map((f) => el('span', { class: 'wp-badge wp-badge-warn', style: 'font-size:11px;', text: f })))
+        ));
+      }
+      mTable.appendChild(mtbody);
+      mWrap.appendChild(mTable);
+      box.appendChild(mWrap);
+    }
+  } catch (err) {
+    clear(box);
+    box.appendChild(renderErrorEmpty(t('bilingual_title'), err.message, loadContentBilingualReport));
+    toast(err.message, 'error');
+  }
+}
+
+// ---- 7.4 MCQ QA Report ----
+let mcqQaPage = 1;
+const MCQ_QA_PER_PAGE = 50;
+
+const QA_ISSUE_LABELS = {
+  missing_answer_key: 'Missing answer key',
+  missing_explanation: 'Missing explanation',
+  missing_difficulty: 'Missing difficulty',
+  missing_topic: 'Missing topic mapping',
+  duplicate_question: 'Duplicate question',
+};
+
+function qaIssueBadge(issueCode) {
+  return el('span', { class: 'wp-badge wp-badge-warn', style: 'font-size:11px;margin:2px 4px 2px 0;', text: QA_ISSUE_LABELS[issueCode] || issueCode });
+}
+
+function qaPassBadge() {
+  return el('span', { class: 'wp-badge wp-badge-ok', text: t('mcq_qa_fully_passed') });
+}
+
+async function loadContentMcqQaReport() {
+  const box = document.getElementById('wpQaBox');
+  const subjEl = document.getElementById('wpQaSubject');
+  const clsEl = document.getElementById('wpQaClass');
+  const issueBtn = document.querySelector('#wpQaIssueSeg .is-active');
+  const qaIssue = issueBtn ? String(issueBtn.dataset.qaIssue || '') : '';
+  if (!box) return;
+  renderSkeletonCards(box, 3);
+  try {
+    const params = new URLSearchParams();
+    if (subjEl && subjEl.value) params.set('subject', String(subjEl.value).trim());
+    if (clsEl && clsEl.value) params.set('class', String(clsEl.value).trim());
+    if (qaIssue !== '' && qaIssue !== 'all') params.set('qaIssue', qaIssue);
+    params.set('page', String(mcqQaPage));
+    params.set('limit', String(MCQ_QA_PER_PAGE));
+    const data = await api(`/api/admin/content/mcqs/qa-report?${params.toString()}`);
+    clear(box);
+    const summary = data.summary || {};
+    mcqQaPage = (data.meta && data.meta.page) || 1;
+
+    // Summary strip.
+    const strip = el('div', { class: 'wp-grid-4 wp-stack' },
+      statCard(t('content_checks_summary_total'), summary.totalMcqs ?? 0, 'neutral'),
+      statCard(t('mcq_qa_missing_answer_key'), summary.missingAnswerKey ?? 0, summary.missingAnswerKey > 0 ? 'danger' : 'ok'),
+      statCard(t('mcq_qa_missing_explanation'), summary.missingExplanation ?? 0, summary.missingExplanation > 0 ? 'danger' : 'ok'),
+      statCard(t('mcq_qa_missing_difficulty'), summary.missingDifficulty ?? 0, summary.missingDifficulty > 0 ? 'danger' : 'ok')
+    );
+    box.appendChild(strip);
+    const strip2 = el('div', { class: 'wp-grid-4 wp-stack' },
+      statCard(t('mcq_qa_missing_topic'), summary.missingTopic ?? 0, summary.missingTopic > 0 ? 'danger' : 'ok'),
+      statCard(t('mcq_qa_duplicate'), summary.duplicates ?? 0, summary.duplicates > 0 ? 'warn' : 'ok'),
+      statCard(t('mcq_qa_fully_passed'), summary.fullyQaPassed ?? 0, summary.fullyQaPassed > 0 ? 'ok' : 'neutral')
+    );
+    box.appendChild(strip2);
+
+    // Filter bar.
+    const filterBar = el('div', { class: 'wp-toolbar wp-stack', style: 'gap:8px; align-items:flex-start;' });
+    const subjInput = el('input', {
+      type: 'text', placeholder: 'Filter by subject (e.g. physics)', value: subjEl ? subjEl.value : '', style: 'min-width:170px;',
+    });
+    const clsInput = el('input', {
+      type: 'text', placeholder: 'Filter by class (e.g. class12)', value: clsEl ? clsEl.value : '', style: 'min-width:130px;',
+    });
+    const issueSeg = el('div', { class: 'wp-seg', role: 'group', 'aria-label': 'QA issue filter' });
+    const issues = [
+      { label: t('content_checks_severity_all'), value: '' },
+      { label: t('mcq_qa_missing_answer_key'), value: 'missing_answer_key' },
+      { label: t('mcq_qa_missing_explanation'), value: 'missing_explanation' },
+      { label: t('mcq_qa_missing_difficulty'), value: 'missing_difficulty' },
+      { label: t('mcq_qa_missing_topic'), value: 'missing_topic' },
+      { label: t('mcq_qa_duplicate'), value: 'duplicate_question' },
+    ];
+    for (const iss of issues) {
+      const btn = el('button', {
+        type: 'button',
+        class: `wp-seg-btn${qaIssue === iss.value ? ' is-active' : ''}`,
+        'data-qa-issue': iss.value,
+        text: iss.label,
+      });
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('#wpQaIssueSeg [data-qa-issue]').forEach((b) => b.classList.toggle('is-active', b === btn));
+        mcqQaPage = 1;
+        loadContentMcqQaReport();
+      });
+      issueSeg.appendChild(btn);
+    }
+    const runBtn = el('button', { type: 'button', class: 'wp-btn wp-btn-sm wp-btn-primary', text: t('mcq_qa_run'), onclick: () => { mcqQaPage = 1; loadContentMcqQaReport(); } });
+    filterBar.appendChild(el('span', { class: 'wp-muted', text: 'Subject:' }), subjInput);
+    filterBar.appendChild(el('span', { class: 'wp-muted', text: 'Class:' }), clsInput);
+    filterBar.appendChild(issueSeg);
+    filterBar.appendChild(runBtn);
+    subjInput.addEventListener('change', () => { mcqQaPage = 1; loadContentMcqQaReport(); });
+    clsInput.addEventListener('change', () => { mcqQaPage = 1; loadContentMcqQaReport(); });
+    box.appendChild(filterBar);
+
+    const items = data.items || [];
+    if (items.length === 0) {
+      box.appendChild(renderEmpty('No MCQs found', 'No chapter MCQs match the selected filters. Try a different subject, class, or QA issue.'));
+    } else {
+      const tableWrap = el('div', { class: 'wp-table-wrap' });
+      const table = el('table', { class: 'wp-table' });
+      table.appendChild(el('thead', {}, el('tr', {},
+        el('th', { text: 'MCQ ID' }),
+        el('th', { text: 'Chapter' }),
+        el('th', { text: 'Subject / Class' }),
+        el('th', { text: 'Question (EN)' }),
+        el('th', { text: 'QA Checks' }),
+        el('th', { text: 'Tier / Difficulty' }),
+        el('th', { text: 'Actions' })
+      )));
+      const tbody = el('tbody');
+      for (const it of items) {
+        const hasIssues = (it.issues || []).length > 0;
+        const issueCells = (it.issues || []).map((code) => qaIssueBadge(code));
+        const actions = el('div', { class: 'wp-toolbar', style: 'gap:4px;' });
+        actions.appendChild(el('button', {
+          type: 'button',
+          class: 'wp-btn wp-btn-sm wp-btn-outline',
+          'aria-label': `Approve ${it.mcqId}`,
+          title: t('mcq_qa_approve'),
+          onclick: () => doMcqQaAction(it.class, it.subjectId, it.chapterId, it.mcqId, 'approve'),
+        }, svgIcon('check', 'wp-svg wp-svg-xs'), t('mcq_qa_approve')));
+        actions.appendChild(el('button', {
+          type: 'button',
+          class: 'wp-btn wp-btn-sm wp-btn-outline',
+          'aria-label': `Reject ${it.mcqId}`,
+          title: t('mcq_qa_reject'),
+          onclick: () => doMcqQaAction(it.class, it.subjectId, it.chapterId, it.mcqId, 'reject'),
+        }, svgIcon('x', 'wp-svg wp-svg-xs'), t('mcq_qa_reject')));
+        actions.appendChild(el('button', {
+          type: 'button',
+          class: 'wp-btn wp-btn-sm wp-btn-outline',
+          'aria-label': `Flag ${it.mcqId}`,
+          title: t('mcq_qa_flag'),
+          onclick: () => doMcqQaAction(it.class, it.subjectId, it.chapterId, it.mcqId, 'flag'),
+        }, svgIcon('alert', 'wp-svg wp-svg-xs'), t('mcq_qa_flag')));
+        const row = el('tr', { class: hasIssues ? 'wp-row-warn' : '' },
+          el('td', { class: 'wp-tabular wp-code', text: it.mcqId || '' }),
+          el('td', { class: 'wp-tabular', text: `${it.chapterTitleEn || `Ch ${it.chapterId}`}` }),
+          el('td', { class: 'wp-tabular', text: `${it.subjectId || ''} / ${it.class || ''}` }),
+          el('td', {}, el('span', { class: 'wp-tabular', title: it.questionEn || '' }, it.questionEn || '')),
+          el('td', {}, issueCells.length ? issueCells : qaPassBadge()),
+          el('td', { class: 'wp-tabular', style: 'text-align:center;' }, `${it.tier || '—'} · ${it.difficulty || '—'}`),
+          el('td', {}, actions)
+        );
+        tbody.appendChild(row);
+      }
+      table.appendChild(tbody);
+      tableWrap.appendChild(table);
+      box.appendChild(tableWrap);
+      const pg = el('div', { class: 'wp-stack' });
+      renderPagination(pg, mcqQaPage, data.meta ? data.meta.total : 0, MCQ_QA_PER_PAGE, (p) => { mcqQaPage = p; loadContentMcqQaReport(); });
+      box.appendChild(pg);
+    }
+  } catch (err) {
+    clear(box);
+    box.appendChild(renderErrorEmpty(t('mcq_qa_title'), err.message, loadContentMcqQaReport));
+    toast(err.message, 'error');
+  }
+}
+
+async function doMcqQaAction(classId, subjectId, chapterId, mcqId, action) {
+  let comment = '';
+  if (action === 'reject' || action === 'flag') {
+    comment = prompt(t('mcq_qa_comment'), '');
+    if (comment === null) return;
+    if (String(comment).trim() === '') { toast('A comment is required for ' + action + '.', 'error'); return; }
+  }
+  const changeSummary = `MCQ QA: ${action}`;
+  try {
+    await api('/api/admin/content/mcqs/qa-action', {
+      method: 'POST',
+      body: { class: classId, subject: subjectId, chapterId: Number(chapterId), mcqId, action, comment, changeSummary },
+    });
+    toast(`MCQ ${mcqId} ${action}d.`, 'ok');
+    loadContentMcqQaReport();
+  } catch (err) {
     toast(err.message, 'error');
   }
 }
@@ -4943,6 +6693,18 @@ function bindReportsSettingsToolsEvents() {
   document.getElementById('wpChecksSubject')?.addEventListener('change', () => { checksPage = 1; loadContentChecks(); });
   document.getElementById('wpChecksClass')?.addEventListener('change', () => { checksPage = 1; loadContentChecks(); });
 
+  // MCQ QA Report (sub-phase 7.4)
+  document.getElementById('wpQaRunBtn')?.addEventListener('click', () => { mcqQaPage = 1; loadContentMcqQaReport(); });
+  document.querySelectorAll('#wpQaIssueSeg [data-qa-issue]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('#wpQaIssueSeg [data-qa-issue]').forEach((b) => b.classList.toggle('is-active', b === btn));
+      mcqQaPage = 1;
+      loadContentMcqQaReport();
+    });
+  });
+  document.getElementById('wpQaSubject')?.addEventListener('change', () => { mcqQaPage = 1; loadContentMcqQaReport(); });
+  document.getElementById('wpQaClass')?.addEventListener('change', () => { mcqQaPage = 1; loadContentMcqQaReport(); });
+
   function escHtml(str) {
     const d = document.createElement('div');
     d.textContent = str;
@@ -5061,11 +6823,14 @@ document.getElementById('wpAuthBtn')?.addEventListener('click', async (e) => {
   }
 });
 document.getElementById('wpLangToggle')?.addEventListener('click', () => {
-  uiLang = uiLang === 'en' ? 'hi' : 'en';
+  if (uiLang === 'en') uiLang = 'hi';
+  else if (uiLang === 'hi') uiLang = 'ur';
+  else uiLang = 'en';
   try { localStorage.setItem('abhyas_lang', uiLang); } catch { /* ignore */ }
   applyAdminLang();
   if (allowedTabs.length) switchTab(activeTab);
-  toast(uiLang === 'hi' ? 'भाषा बदली गई: हिंदी' : 'Language switched: English', 'info');
+  const msg = uiLang === 'hi' ? 'भाषा बदली गई: हिंदी' : (uiLang === 'ur' ? 'زبان تبدیل ہوئی: اردو' : 'Language switched: English');
+  toast(msg, 'info');
 });
 document.querySelectorAll('[data-preview-mode]').forEach((btn) => {
   btn.addEventListener('click', () => {
@@ -5200,10 +6965,271 @@ bindMcqEvents();
 bindMediaAndUsersEvents();
 bindTeamsEvents();
 bindReportsSettingsToolsEvents();
+bindImportProvenanceEvents();
 bindDashboardReorder();
 
 applyAdminLang();
 boot();
+
+// === admin/07-import-provenance.js ===
+// ---- Safe Import & Provenance (sub-phase 7.5) ----
+let importLastSnapshotId = null;
+let importLastTarget = null;
+
+async function loadImportProvenance() {
+  const box = document.getElementById('wpProvBox');
+  if (!box) return;
+  renderSkeletonCards(box, 3);
+  const target = document.getElementById('wpProvTargetFilter')?.value || '';
+  try {
+    const params = new URLSearchParams();
+    if (target !== '') params.set('target', target);
+    const data = await api(`/api/admin/content/provenance?${params.toString()}`);
+    clear(box);
+    const items = data.items || [];
+    if (items.length === 0) {
+      box.appendChild(renderEmpty(t('import_provenance_empty') || 'No import batches yet', 'Imported batches will appear here with source, citation, and provenance details.'));
+      return;
+    }
+    const tableWrap = el('div', { class: 'wp-table-wrap' });
+    const table = el('table', { class: 'wp-table' });
+    table.appendChild(el('thead', {}, el('tr', {},
+      el('th', { text: t('import_prov_when') || 'Imported At' }),
+      el('th', { text: t('import_prov_target') || 'Target' }),
+      el('th', { text: t('import_prov_source') || 'Source' }),
+      el('th', { text: t('import_prov_by') || 'Imported By' }),
+      el('th', { text: t('import_prov_citation') || 'Citation' }),
+      el('th', { text: t('import_prov_syllabus') || 'Syllabus Version' }),
+      el('th', { text: t('import_prov_verified') || 'Last Verified' }),
+      el('th', { text: t('import_prov_rows') || 'Rows' }),
+      el('th', { text: t('import_prov_errors') || 'Errors' }),
+      el('th', { text: t('import_prov_snapshot') || 'Snapshot ID' })
+    )));
+    const tbody = el('tbody');
+    for (const it of items) {
+      tbody.appendChild(el('tr', {},
+        el('td', { class: 'wp-tabular wp-muted', text: it.importedAt || '' }),
+        el('td', { class: 'wp-tabular wp-code', text: it.target || '' }),
+        el('td', { class: 'wp-tabular', text: it.source || '' }),
+        el('td', { class: 'wp-tabular', text: it.importedByName || String(it.importedBy || '') }),
+        el('td', {}, el('span', { class: 'wp-tabular', title: it.citation || '' }, it.citation || '—')),
+        el('td', { class: 'wp-tabular', text: it.syllabusVersion || '—' }),
+        el('td', { class: 'wp-tabular', text: it.lastVerified || '—' }),
+        el('td', { class: 'wp-tabular wp-num-col', text: String(it.rowCount ?? 0) }),
+        el('td', { class: 'wp-tabular wp-num-col', text: String(it.errorCount ?? 0) }),
+        el('td', { class: 'wp-tabular wp-code', text: it.snapshotId || '—' })
+      ));
+    }
+    table.appendChild(tbody);
+    tableWrap.appendChild(table);
+    box.appendChild(tableWrap);
+  } catch (err) {
+    clear(box);
+    box.appendChild(renderErrorEmpty(t('import_provenance_title') || 'Provenance', err.message, loadImportProvenance));
+    toast(err.message, 'error');
+  }
+}
+
+async function doImportDryRun() {
+  const source = document.getElementById('wpImportSource')?.value || 'csv';
+  const target = document.getElementById('wpImportTarget')?.value || 'chapters';
+  const classId = document.getElementById('wpImportClass')?.value || 'class12';
+  const subject = document.getElementById('wpImportSubject')?.value || 'physics';
+  const chapter = document.getElementById('wpImportChapter')?.value || '1';
+  const dup = document.getElementById('wpImportDupStrategy')?.value || 'skip';
+  const citation = document.getElementById('wpImportCitation')?.value || '';
+  const syllabus = document.getElementById('wpImportSyllabus')?.value || '';
+  const lastVerified = document.getElementById('wpImportLastVerified')?.value || '';
+  const fileInput = document.getElementById('wpImportFile');
+  const textArea = document.getElementById('wpImportText');
+  const resultsBox = document.getElementById('wpImportResultsBox');
+  const summaryBox = document.getElementById('wpImportSummary');
+
+  let dataPayload = null;
+  if (fileInput?.files?.[0]) {
+    try {
+      dataPayload = await fileInput.files[0].text();
+    } catch (err) { toast('Failed to read file: ' + err.message, 'error'); return; }
+  } else if (textArea?.value && textArea.value.trim() !== '') {
+    dataPayload = textArea.value;
+  } else {
+    toast(t('import_no_data') || 'Please choose a file or paste content.', 'error');
+    return;
+  }
+
+  clear(resultsBox);
+  clear(summaryBox);
+  resultsBox.appendChild(renderSkeletonCards(resultsBox, 2));
+
+  try {
+    const data = await api('/api/admin/content/import-dry-run', {
+      method: 'POST',
+      body: { source, target, class: classId, subject, chapterId: Number(chapter), duplicateStrategy: dup, citation, syllabusVersion: syllabus, lastVerified, data: dataPayload, dryRun: 1 },
+    });
+    clear(resultsBox);
+    clear(summaryBox);
+
+    // Summary strip.
+    summaryBox.appendChild(el('div', { class: 'wp-grid-4 wp-stack' },
+      statCard(t('import_summary_rows') || 'Rows', data.rowCount ?? 0, 'neutral'),
+      statCard(t('import_summary_would_affect') || 'Would Affect', data.wouldAffect ?? 0, data.wouldAffect > 0 ? 'ok' : 'neutral'),
+      statCard(t('import_summary_duplicates') || 'Duplicates', data.duplicateCount ?? 0, data.duplicateCount > 0 ? 'warn' : 'ok'),
+      statCard(t('import_summary_errors') || 'Errors', data.errorCount ?? 0, data.errorCount > 0 ? 'danger' : 'ok')
+    ));
+    summaryBox.appendChild(el('div', { class: 'wp-grid-4 wp-stack' },
+      statCard(t('import_summary_skipped') || 'Skipped', data.skippedCount ?? 0, data.skippedCount > 0 ? 'warn' : 'ok')
+    ));
+
+    const rows = data.rows || [];
+    if (rows.length === 0) {
+      resultsBox.appendChild(renderEmpty(t('import_no_rows') || 'No rows found', 'No importable rows were detected in the provided data.'));
+    } else {
+      const tableWrap = el('div', { class: 'wp-table-wrap' });
+      const table = el('table', { class: 'wp-table' });
+      table.appendChild(el('thead', {}, el('tr', {},
+        el('th', { text: t('import_col_row') || 'Row' }),
+        el('th', { text: t('import_col_status') || 'Status' }),
+        el('th', { text: t('import_col_id') || 'ID' }),
+        el('th', { text: t('import_col_errors') || 'Errors' })
+      )));
+      const tbody = el('tbody');
+      for (const r of rows) {
+        const statusCls = r.status === 'ok' ? 'wp-badge-ok' : (r.status === 'skipped' ? 'wp-badge-warn' : 'wp-badge-danger');
+        const errHtml = (r.errors || []).map((e) => el('span', { class: 'wp-badge wp-badge-warn', style: 'font-size:11px; display:block; margin:2px 0;' }, e));
+        tbody.appendChild(el('tr', {},
+          el('td', { class: 'wp-tabular wp-num-col', text: String(r.row ?? '') }),
+          el('td', {}, el('span', { class: `wp-badge ${statusCls}`, text: r.status || '' })),
+          el('td', { class: 'wp-tabular wp-code', text: r.id || '' }),
+          el('td', {}, errHtml.length ? errHtml : el('span', { class: 'wp-badge wp-badge-ok', text: t('content_checks_no_issues') || '—' }))
+        ));
+      }
+      table.appendChild(tbody);
+      tableWrap.appendChild(table);
+      resultsBox.appendChild(tableWrap);
+    }
+
+    // Remember last dry-run for import/rollback
+    importLastTarget = target;
+    const lastRow = rows.filter((r) => r.status === 'ok').pop();
+    importLastSnapshotId = null;
+
+    document.getElementById('wpImportRollbackBtn')?.setAttribute('hidden', '');
+    toast(t('import_dryrun_done') || 'Dry-run complete.', 'ok');
+  } catch (err) {
+    clear(resultsBox);
+    resultsBox.appendChild(renderErrorEmpty(t('import_dryrun_title') || 'Dry-Run', err.message, doImportDryRun));
+    toast(err.message, 'error');
+  }
+}
+
+async function doImport() {
+  const source = document.getElementById('wpImportSource')?.value || 'csv';
+  const target = document.getElementById('wpImportTarget')?.value || 'chapters';
+  const classId = document.getElementById('wpImportClass')?.value || 'class12';
+  const subject = document.getElementById('wpImportSubject')?.value || 'physics';
+  const chapter = document.getElementById('wpImportChapter')?.value || '1';
+  const dup = document.getElementById('wpImportDupStrategy')?.value || 'skip';
+  const citation = document.getElementById('wpImportCitation')?.value || '';
+  const syllabus = document.getElementById('wpImportSyllabus')?.value || '';
+  const lastVerified = document.getElementById('wpImportLastVerified')?.value || '';
+  const fileInput = document.getElementById('wpImportFile');
+  const textArea = document.getElementById('wpImportText');
+
+  let dataPayload = null;
+  if (fileInput?.files?.[0]) {
+    try { dataPayload = await fileInput.files[0].text(); }
+    catch (err) { toast('Failed to read file: ' + err.message, 'error'); return; }
+  } else if (textArea?.value && textArea.value.trim() !== '') {
+    dataPayload = textArea.value;
+  } else {
+    toast(t('import_no_data') || 'Please choose a file or paste content.', 'error');
+    return;
+  }
+
+  const confirmed = await askConfirm(
+    t('import_confirm_title') || 'Confirm Import?',
+    t('import_confirm_body') || 'This will write imported rows to the target. A rollback snapshot is recorded first.',
+    t('import_btn_import') || 'Import',
+    null
+  );
+  if (!confirmed) return;
+
+  try {
+    const data = await api('/api/admin/content/import', {
+      method: 'POST',
+      body: { source, target, class: classId, subject, chapterId: Number(chapter), duplicateStrategy: dup, citation, syllabusVersion: syllabus, lastVerified, data: dataPayload },
+    });
+    importLastSnapshotId = data.snapshotId || null;
+    importLastTarget = target;
+    document.getElementById('wpImportRollbackBtn')?.removeAttribute('hidden');
+    toast(`Imported ${data.importedCount ?? 0} rows (skipped: ${data.skippedCount ?? 0}, errors: ${data.errorCount ?? 0}).`, 'ok');
+    const fi = document.getElementById('wpImportFile');
+    if (fi) fi.value = '';
+    const ta = document.getElementById('wpImportText');
+    if (ta) ta.value = '';
+    loadImportProvenance();
+  } catch (err) {
+    toast(err.message, 'error');
+  }
+}
+
+async function doImportRollback() {
+  const target = importLastTarget || (document.getElementById('wpImportTarget')?.value || 'chapters');
+  const snapshotId = importLastSnapshotId || '';
+  if (snapshotId === '') {
+    toast(t('import_no_snapshot') || 'No rollback snapshot available.', 'error');
+    return;
+  }
+  const confirmed = await askConfirm(
+    t('import_rollback_title') || 'Confirm Rollback?',
+    t('import_rollback_body') || 'This will restore the target to its state before the last import. This cannot be undone.',
+    t('import_btn_rollback') || 'Rollback',
+    null
+  );
+  if (!confirmed) return;
+  try {
+    const data = await api('/api/admin/content/import-rollback', {
+      method: 'POST',
+      body: { snapshotId, target },
+    });
+    toast(data.ok ? t('import_rollback_done') || 'Rollback complete.' : t('import_rollback_failed') || 'Rollback completed with errors.', data.ok ? 'ok' : 'error');
+    importLastSnapshotId = null;
+    document.getElementById('wpImportRollbackBtn')?.setAttribute('hidden', '');
+    loadImportProvenance();
+  } catch (err) {
+    toast(err.message, 'error');
+  }
+}
+
+function bindImportProvenanceEvents() {
+  document.getElementById('wpImportDryRunBtn')?.addEventListener('click', doImportDryRun);
+  document.getElementById('wpImportBtn')?.addEventListener('click', doImport);
+  document.getElementById('wpImportRollbackBtn')?.addEventListener('click', doImportRollback);
+  document.getElementById('wpProvLoadBtn')?.addEventListener('click', () => loadImportProvenance());
+  document.getElementById('wpProvTargetFilter')?.addEventListener('change', () => loadImportProvenance());
+  document.getElementById('wpImportFile')?.addEventListener('change', async (e) => {
+    const file = e.target.files?.[0];
+    if (!file) return;
+    const prev = document.getElementById('wpImportPreview');
+    if (prev) prev.textContent = `Selected: ${file.name} (${Math.round(file.size / 1024)} KB)`;
+  });
+}
+
+// ---- small local helpers used by this module ----
+function renderSkeletonCards(box, count) {
+  clear(box);
+  for (let i = 0; i < count; i++) {
+    box.appendChild(el('div', { class: 'wp-skel wp-skel-card' }));
+  }
+}
+function statCard(label, value, kind) {
+  const kindClass = { ok: 'wp-badge wp-badge-ok', warn: 'wp-badge wp-badge-warn', danger: 'wp-badge wp-badge-danger', neutral: 'wp-badge wp-badge-neutral' }[kind] || 'wp-badge wp-badge-ok';
+  return el('div', { class: 'wp-card wp-stack' },
+    el('span', { class: 'wp-muted wp-tabular', text: label }),
+    el('strong', { class: 'wp-kpi-val', text: String(value) }),
+    el('span', { class: kindClass, text: kind === 'neutral' ? '' : String(value) })
+  );
+}
 
 // === admin/08-builder-foundation.js ===
 // ---- Page Builder foundation (sub-phase 5.1) ----
@@ -6109,6 +8135,83 @@ boot();
     });
   }
 
+  // ---- Published theme consistency (Phase 6.7) ----
+  // The builder canvas previews the same published theme the portal emits in
+  // views/layout.php: published design tokens (site_settings.theme_tokens) as
+  // --tt-* custom properties scoped to the canvas, and the published custom
+  // CSS (site_settings.theme_custom_css) scoped to the canvas as well, so the
+  // admin chrome is never touched. Both come from the published source only
+  // (?published=1) — drafts stay in the theme panels. Fallbacks match the
+  // portal: no stored tokens → bundled defaults; no published CSS → no
+  // overlay. The theme publish flows call refreshBuilderPublishedTheme() so
+  // the canvas stays in sync after a publish.
+
+  var BUILDER_THEME_VARS_STYLE_ID = 'wp-builder-theme-vars';
+  var BUILDER_THEME_CSS_STYLE_ID = 'wp-builder-published-theme';
+
+  function builderTokensToVarsCss(groups) {
+    var css = '';
+    for (var gkey in groups) {
+      if (!Object.prototype.hasOwnProperty.call(groups, gkey)) continue;
+      var group = groups[gkey];
+      if (!group || typeof group !== 'object') continue;
+      for (var tkey in group) {
+        if (!Object.prototype.hasOwnProperty.call(group, tkey)) continue;
+        css += '--tt-' + gkey + '-' + tkey + ': ' + String(group[tkey] || '') + '; ';
+      }
+    }
+    return '#wpBuilderCanvas { ' + css + '}';
+  }
+
+  function injectBuilderThemeStyle(styleId, cssText) {
+    var canvas = refs.canvas;
+    if (!canvas) return;
+    // Styles live on the canvas wrapper, not the canvas itself: renderCanvas()
+    // clears the canvas children on every re-render. Scoping is by the
+    // #wpBuilderCanvas id selector, so placement does not matter.
+    var host = canvas.parentNode || canvas;
+    var existing = host.querySelector('#' + styleId);
+    if (existing) existing.remove();
+    if (!cssText) return;
+    var style = document.createElement('style');
+    style.id = styleId;
+    style.textContent = cssText;
+    host.appendChild(style);
+  }
+
+  function applyPublishedThemeToCanvas() {
+    var canvas = refs.canvas;
+    if (!canvas) return;
+
+    // Published tokens → --tt-* custom properties scoped to the canvas.
+    api('/api/v1/theme/tokens?published=1').then(function (data) {
+      var groups = data && data.groups ? data.groups : {};
+      injectBuilderThemeStyle(BUILDER_THEME_VARS_STYLE_ID, builderTokensToVarsCss(groups));
+    }).catch(function () {
+      // Tokens unavailable — canvas falls back to the bundled defaults.
+    });
+
+    // Published custom CSS → scoped to the canvas (same scoper as the theme
+    // CSS preview in 14-theme-css.js). Without the scoper we skip injection
+    // rather than apply unscoped CSS to the whole admin.
+    api('/api/v1/theme/css?published=1').then(function (data) {
+      var css = data && typeof data.css === 'string' ? String(data.css).trim() : '';
+      if (css === '') {
+        injectBuilderThemeStyle(BUILDER_THEME_CSS_STYLE_ID, '');
+        return;
+      }
+      if (typeof themeCssScopeForPreview !== 'function' || typeof themeCssStripComments !== 'function') return;
+      var scoped = themeCssScopeForPreview(themeCssStripComments(css), '#wpBuilderCanvas');
+      injectBuilderThemeStyle(BUILDER_THEME_CSS_STYLE_ID, scoped);
+    }).catch(function () {
+      // Custom CSS unavailable — no overlay (bundled defaults apply).
+    });
+  }
+
+  // Exposed so the theme publish flows (10-theme-preview.js, 12-theme-presets.js,
+  // 14-theme-css.js) can refresh the canvas after a successful publish.
+  window.refreshBuilderPublishedTheme = applyPublishedThemeToCanvas;
+
   // ---- Public entry ----
   window.initBuilder = function () {
     if (builderState.isMounted) return;
@@ -6118,6 +8221,7 @@ boot();
     renderAll();
     if (!restored) fetchServerLayout();
     startServerAutosave();
+    applyPublishedThemeToCanvas();
     builderState.isMounted = true;
     showToast(t('builder_title') + ' loaded.', 'ok', { dismissMs: 1500 });
   };
@@ -6133,6 +8237,7 @@ boot();
 const CMD_PALETTE_TARGETS = [
   { id: 'dashboard', icon: 'dashboard', hint: 'Admin home' },
   { id: 'chapters', icon: 'chapters', hint: 'Content · Notes' },
+  { id: 'search', icon: 'search', hint: 'Search all content' },
   { id: 'users', icon: 'users', hint: 'Community · Roles' },
   { id: 'settings', icon: 'settings', hint: 'System' },
   { id: 'feeds', icon: 'feeds', hint: 'Content · Notices' },
@@ -6695,6 +8800,26 @@ function renderThemeTokens() {
   );
   themeTokenRoot.appendChild(header);
 
+  // Theme Revisions section
+  var revisions = [];
+  if (themeTokensSource === 'settings' && typeof api === 'function') {
+    // Only load revisions when viewing stored tokens
+    loadThemeTokenRevisions().then(r => {
+      revisions = r;
+      renderThemeTokenRevisionsSection(revisions);
+    }).catch(() => {
+      // revisions unavailable, skip section
+    });
+  } else if (themeTokensSource === 'settings') {
+    // Load immediately if we already have the source
+    loadThemeTokenRevisions().then(r => {
+      revisions = r;
+      renderThemeTokenRevisionsSection(revisions);
+    }).catch(() => {
+      // revisions unavailable, skip section
+    });
+  }
+
   if (themeTokensSource !== 'settings' && themeTokensSource !== 'draft') {
     themeTokenRoot.appendChild(el('div', { class: 'wp-card wp-stack' },
       el('p', { class: 'wp-muted' }, t('theme_tokens_not_saved_yet'))
@@ -7119,6 +9244,75 @@ async function saveThemeTokens() {
   }
 }
 
+async function loadThemeTokenRevisions() {
+  try {
+    var data = await api('/api/v1/theme/tokens/revisions');
+    return data && data.revisions ? data.revisions : [];
+  } catch (err) {
+    console.error('Failed to load theme token revisions:', err);
+    return [];
+  }
+}
+
+function renderThemeTokenRevisionsSection(revisions) {
+  var revSection = el('div', { class: 'wp-card wp-stack wp-theme-revisions' },
+    el('div', { class: 'wp-card-head' },
+      el('div', null,
+        el('h3', null, t('theme_revisions_title')),
+        el('p', { class: 'wp-muted' }, t('theme_revisions_desc'))
+      )
+    ),
+    el('div', { class: 'wp-revisions-list' },
+      revisions.length === 0
+        ? el('p', { class: 'wp-muted' }, t('theme_revisions_none'))
+        : null
+    ),
+    el('div', { class: 'wp-revision-actions' },
+      revisions.length > 0
+        ? (function () {
+            var buttons = [];
+            revisions.forEach(function (rev, idx) {
+              var date = rev.timestamp ? rev.timestamp.substring(0, 16) : 'unknown date';
+              var actor = rev.actor ? rev.actor.substring(0, 8) : 'admin';
+              buttons.push(el('button', {
+                type: 'button',
+                class: 'wp-btn wp-btn-sm wp-btn-ghost wp-revision-btn',
+                'data-index': idx,
+                title: t('theme_revisions_restore', { date: date, actor: actor }),
+                onclick: (function (i) { return function () { restoreThemeTokenRevision(i); }; })(idx)
+              },
+                el('svg', { class: 'wp-svg wp-svg-xs', width: '1em', height: '1em', viewBox: '0 0 24 24' },
+                  el('path', { fill: 'currentColor', d: 'M19 13h-6v6h-2v-6H5c-1.1 0-2 .9-2 2v6h6v-4h2v4h4v-6h2zM7 3v2h10V3H7zM7 9v2h10V9H7zM7 15v2h10v-2H7z'})
+                )
+              ));
+            });
+            el('div', { class: 'wp-toolbar' }, buttons);
+          })()
+        : null
+    )
+  );
+  themeTokenRoot.appendChild(revSection);
+}
+
+function restoreThemeTokenRevision(index) {
+  if (confirm(t('theme_revisions_restore_confirm'))) {
+    api('/api/v1/theme/tokens/restore-revision', { method: 'POST', body: { index: index } })
+      .then(function (response) {
+        if (response && response.ok) {
+          themeTokensValues = response.tokens;
+          themeTokensSource = 'draft';
+          toast(t('theme_revisions_restored'), 'ok');
+          renderThemeTokens();
+        } else {
+          toast(response && response.message ? response.message : t('theme_revisions_restore_failed'), 'error');
+        }
+      })
+      .catch(function (err) {
+        toast(err && err.message ? err.message : t('theme_revisions_restore_failed'), 'error');
+      });
+  }
+}
+
 // === admin/10-theme-preview.js ===
 // ---- Design Tokens live preview (Phase 6.2) ----
 // Viewport-aware theme preview rendered inside the Design Tokens panel.
@@ -7313,6 +9507,8 @@ async function publishThemePreview() {
     renderThemeTokens();
     applyThemePreview(themeTokensValues);
     syncThemePreviewDirty();
+    // Phase 6.7: keep the builder canvas in sync with the newly published theme.
+    if (typeof window.refreshBuilderPublishedTheme === 'function') window.refreshBuilderPublishedTheme();
   } catch (err) {
     toast(err && err.message ? err.message : t('theme_publish_failed'), 'error');
   } finally {
@@ -8504,6 +10700,8 @@ t('theme_discarded', 'Edits discarded.');
       api('/api/v1/theme/presets/publish', { method: 'POST', body: { presetId: selectedId } }).then(function () {
         loadPresets();
         showToast(t('preset_published'), 'ok', { dismissMs: 1500 });
+        // Phase 6.7: keep the builder canvas in sync with the newly published theme.
+        if (typeof window.refreshBuilderPublishedTheme === 'function') window.refreshBuilderPublishedTheme();
       });
     }).appendTo(actions);
     $('<button/>', {
@@ -8572,4 +10770,496 @@ t('theme_discarded', 'Edits discarded.');
   };
 
 })();
+
+// === admin/14-theme-css.js ===
+// ---- Custom CSS editor (Phase 6.6 — safe customization) ----
+// Optional custom CSS for the theme: restricted, size-limited (10 KB),
+// sanitized, previewable and revisioned — without exposing source/theme file
+// editing. The server remains authoritative (POST /api/v1/theme/css
+// re-validates and returns 422 with {path, code, message} details); the
+// client mirrors the same rules for immediate feedback.
+//
+// Flow: edits save as a draft (theme_custom_css_draft); the preview injects
+// the CSS scoped to the preview root only (<style id="wp-theme-custom-css">);
+// Publish promotes the draft to the published theme_custom_css (previous
+// published CSS is revisioned server-side). The tokens publish flow
+// (POST /api/v1/theme/tokens/publish) also promotes a pending CSS draft.
+
+const THEME_CSS_MAX_BYTES = 10240;
+const THEME_CSS_STYLE_ID = 'wp-theme-custom-css';
+
+let themeCssRoot = null;
+let themeCssPreviewRoot = null;
+let themeCssValue = '';      // current textarea content
+let themeCssSaved = '';      // last server-returned css (draft or published)
+let themeCssSource = 'none'; // none | draft | published
+let themeCssDirty = false;
+let themeCssBeforeUnload = false;
+
+function initThemeCss() {
+  themeCssRoot = document.getElementById('wpThemeCssRoot');
+  if (!themeCssRoot) return;
+  loadThemeCss().then(renderThemeCss).catch(function (err) {
+    clear(themeCssRoot);
+    themeCssRoot.appendChild(renderErrorEmpty(t('theme_css_title'), err.message, initThemeCss));
+    toast('Failed to load custom CSS: ' + err.message, 'error');
+  });
+}
+
+async function loadThemeCss() {
+  var data = await api('/api/v1/theme/css');
+  themeCssValue = data && typeof data.css === 'string' ? data.css : '';
+  themeCssSaved = themeCssValue;
+  themeCssSource = data && data.source ? data.source : 'none';
+  syncThemeCssDirty();
+}
+
+function themeCssByteLength(s) {
+  if (typeof TextEncoder !== 'undefined') {
+    return new TextEncoder().encode(s).length;
+  }
+  // Fallback for very old browsers: UTF-8 byte length via encodeURIComponent.
+  return encodeURIComponent(s).replace(/%[A-Fa-f0-9]{2}/g, 'aa').length;
+}
+
+function themeCssFormatBytes(n) {
+  if (n < 1024) return n + ' B';
+  return (n / 1024).toFixed(1) + ' KB';
+}
+
+// ---- Client-side validation mirroring ThemeCss.php (server authoritative) ----
+
+function themeCssDangerPatterns() {
+  return [
+    { re: /@import\b/i, code: 'import', message: '@import is not allowed in custom CSS.' },
+    { re: /@charset\b|@namespace\b|@document\b/i, code: 'at_rule', message: 'Only @media, @supports, @keyframes and @font-face at-rules are allowed.' },
+    { re: /url\s*\(\s*(?:"|')?\s*(?:javascript|vbscript|data)\s*:/i, code: 'dangerous_url', message: 'url() may not reference javascript:, vbscript: or data: URIs.' },
+    { re: /(?:javascript|vbscript)\s*:/i, code: 'dangerous_scheme', message: 'javascript: and vbscript: URIs are not allowed in custom CSS.' },
+    { re: /expression\s*\(/i, code: 'expression', message: 'expression() is not allowed in custom CSS.' },
+    { re: /-moz-binding/i, code: 'moz_binding', message: '-moz-binding is not allowed in custom CSS.' },
+    { re: /behavior\s*:/i, code: 'behavior', message: 'behavior: is not allowed in custom CSS.' },
+    { re: /<\s*(?:script|iframe|object|embed|applet)\b/i, code: 'tag', message: 'HTML tags (script, iframe, object, embed, applet) are not allowed in custom CSS.' },
+  ];
+}
+
+function validateThemeCssClient(css) {
+  var details = [];
+  var bytes = themeCssByteLength(css);
+  if (bytes > THEME_CSS_MAX_BYTES) {
+    details.push({ path: 'css', code: 'too_large', message: 'Custom CSS exceeds the 10 KB limit (' + bytes + ' bytes given, ' + THEME_CSS_MAX_BYTES + ' allowed).' });
+  }
+  if (/[\x00-\x08\x0B\x0C\x0E-\x1F\x7F]/.test(css)) {
+    details.push({ path: 'css', code: 'control_chars', message: 'Custom CSS contains control characters.' });
+  }
+  // Strip comments before pattern checks (mirrors the server).
+  var stripped = css.replace(/\/\*[\s\S]*?\*\//g, '');
+  var patterns = themeCssDangerPatterns();
+  for (var i = 0; i < patterns.length; i++) {
+    if (patterns[i].re.test(stripped)) {
+      details.push({ path: 'css', code: patterns[i].code, message: patterns[i].message });
+    }
+  }
+  // Brace balance (light structural check; the server does the full parse).
+  var depth = 0;
+  for (var j = 0; j < stripped.length; j++) {
+    if (stripped[j] === '{') depth++;
+    if (stripped[j] === '}') depth--;
+    if (depth < 0) break;
+  }
+  if (depth !== 0) {
+    details.push({ path: 'css', code: 'unbalanced', message: 'CSS contains unbalanced braces.' });
+  }
+  return { valid: details.length === 0, details: details };
+}
+
+// ---- Preview scoping ----
+// The injected <style> must affect the preview only, never the whole admin.
+// Every rule selector is prefixed with the preview root selector; @media and
+// @supports recurse; @keyframes/@font-face pass through unchanged (keyframe
+// steps and font descriptors are not selectors).
+
+function themeCssStripComments(css) {
+  return css.replace(/\/\*[\s\S]*?\*\//g, '');
+}
+
+function themeCssScopeForPreview(css, prefix) {
+  var out = '';
+  var i = 0;
+  var n = css.length;
+  var prelude = '';
+  while (i < n) {
+    var ch = css[i];
+    if (ch === '{') {
+      var trimmed = prelude.trim();
+      prelude = '';
+      // Find the matching close brace.
+      var depth = 1;
+      var j = i + 1;
+      while (j < n && depth > 0) {
+        if (css[j] === '{') depth++;
+        else if (css[j] === '}') depth--;
+        j++;
+      }
+      var inner = css.slice(i + 1, j - 1);
+      if (trimmed.charAt(0) === '@') {
+        var atName = (trimmed.replace(/^@\s*([a-zA-Z-]+).*/, '$1') || '').toLowerCase();
+        if (atName === 'media' || atName === 'supports') {
+          out += trimmed + ' {\n' + themeCssScopeForPreview(inner, prefix) + '}\n';
+        } else {
+          // @keyframes, @font-face and friends: keep verbatim.
+          out += trimmed + ' {' + inner + '}\n';
+        }
+      } else if (trimmed !== '') {
+        var selectors = trimmed.split(',');
+        var scoped = [];
+        for (var s = 0; s < selectors.length; s++) {
+          var sel = selectors[s].trim();
+          if (sel !== '') scoped.push(prefix + ' ' + sel);
+        }
+        out += scoped.join(',\n') + ' {' + inner + '}\n';
+      }
+      i = j;
+      continue;
+    }
+    prelude += ch;
+    i++;
+  }
+  return out;
+}
+
+function themeCssInjectPreview(css) {
+  if (!themeCssPreviewRoot) return;
+  var existing = themeCssPreviewRoot.querySelector('#' + THEME_CSS_STYLE_ID);
+  if (existing) existing.remove();
+  var clean = String(css || '').trim();
+  if (clean === '') return;
+  var scoped = themeCssScopeForPreview(themeCssStripComments(clean), '#wpThemeCssPreviewRoot');
+  var style = document.createElement('style');
+  style.id = THEME_CSS_STYLE_ID;
+  style.textContent = scoped;
+  themeCssPreviewRoot.appendChild(style);
+}
+
+function themeCssRemovePreview() {
+  if (!themeCssPreviewRoot) return;
+  var existing = themeCssPreviewRoot.querySelector('#' + THEME_CSS_STYLE_ID);
+  if (existing) existing.remove();
+}
+
+// ---- Token variables for the preview shell (same --tt-* contract as 6.2) ----
+
+function themeCssApplyTokenVars() {
+  if (!themeCssPreviewRoot) return;
+  api('/api/v1/theme/tokens').then(function (data) {
+    var groups = data && data.groups ? data.groups : {};
+    var css = '';
+    for (var gkey in groups) {
+      if (!Object.prototype.hasOwnProperty.call(groups, gkey)) continue;
+      var group = groups[gkey];
+      if (!group || typeof group !== 'object') continue;
+      for (var tkey in group) {
+        if (!Object.prototype.hasOwnProperty.call(group, tkey)) continue;
+        css += '--tt-' + gkey + '-' + tkey + ': ' + String(group[tkey] || '') + '; ';
+      }
+    }
+    themeCssPreviewRoot.style.cssText = css;
+  }).catch(function () {
+    // Tokens unavailable — preview falls back to bundled tp-* defaults.
+  });
+}
+
+// ---- Rendering ----
+
+function renderThemeCss() {
+  if (!themeCssRoot) return;
+  clear(themeCssRoot);
+  var canSave = typeof can === 'function' && can('settings.save');
+
+  var sourceLabel;
+  var sourceClass = 'wp-badge-neutral';
+  if (themeCssSource === 'draft') {
+    sourceLabel = t('theme_css_source_draft');
+    sourceClass = 'wp-badge-warn';
+  } else if (themeCssSource === 'published') {
+    sourceLabel = t('theme_css_source_published');
+    sourceClass = 'wp-badge-success';
+  } else {
+    sourceLabel = t('theme_css_source_none');
+  }
+
+  // Editor card.
+  var textarea = el('textarea', {
+    class: 'wp-theme-css-textarea wp-code',
+    id: 'wpThemeCssInput',
+    spellcheck: 'false',
+    autocomplete: 'off',
+    disabled: !canSave,
+    placeholder: '.tp-card {\n  border: 1px solid #e2e8f0;\n}\n\n.tp-h1:hover {\n  color: #059669;\n}',
+  });
+  textarea.value = themeCssValue;
+
+  var sizeEl = el('span', { class: 'wp-theme-css-size', id: 'wpThemeCssSize', text: themeCssSizeText(themeCssValue) });
+  var errEl = el('div', { class: 'wp-stack', id: 'wpThemeCssErrors' });
+
+  // The textarea is a fresh element on every render, so bind unconditionally
+  // (no duplicate-listener risk).
+  textarea.addEventListener('input', function () {
+    themeCssValue = textarea.value;
+    updateThemeCssSize();
+    syncThemeCssDirty();
+  });
+
+  themeCssRoot.appendChild(el('div', { class: 'wp-card wp-stack' },
+    el('div', { class: 'wp-card-head' },
+      el('div', null,
+        el('h2', null, t('theme_css_title')),
+        el('p', { class: 'wp-muted' }, t('theme_css_desc'))
+      ),
+      el('div', { class: 'wp-toolbar' },
+        el('span', { class: 'wp-badge ' + sourceClass, id: 'wpThemeCssSourceBadge', text: sourceLabel }),
+        sizeEl
+      )
+    ),
+    el('p', { class: 'wp-muted' }, t('theme_css_server_authoritative')),
+    el('label', { class: 'wp-field' },
+      el('span', { text: t('theme_css_input') }),
+      textarea,
+      el('div', { class: 'wp-row-between' },
+        el('span', { class: 'wp-muted', text: t('theme_css_hint') }),
+        el('span', { class: 'wp-muted', id: 'wpThemeCssSizeMirror', text: themeCssSizeText(themeCssValue) })
+      )
+    ),
+    errEl,
+    el('div', { class: 'wp-row-end' },
+      el('button', {
+        type: 'button', class: 'wp-btn wp-btn-sm wp-btn-outline', id: 'wpThemeCssResetBtn',
+        disabled: !canSave, onclick: resetThemeCss,
+      }, svgIcon('undo', 'wp-svg wp-svg-sm'), t('theme_css_reset')),
+      el('button', {
+        type: 'button', class: 'wp-btn wp-btn-sm wp-btn-outline', id: 'wpThemeCssPreviewBtn',
+        disabled: !canSave, onclick: previewThemeCss,
+      }, svgIcon('eye', 'wp-svg wp-svg-sm'), t('theme_css_preview')),
+      el('button', {
+        type: 'button', class: 'wp-btn wp-btn-sm wp-btn-outline', id: 'wpThemeCssPublishBtn',
+        disabled: !canSave || themeCssSource !== 'draft', onclick: publishThemeCss,
+      }, svgIcon('check-circle', 'wp-svg wp-svg-sm'), t('theme_css_publish')),
+      el('button', {
+        type: 'button', class: 'wp-btn wp-btn-primary', id: 'wpThemeCssSaveBtn',
+        disabled: !canSave, onclick: saveThemeCss,
+      }, svgIcon('save', 'wp-svg wp-svg-sm'), t('theme_css_save'))
+    ),
+    el('p', { class: 'wp-muted wp-theme-dirty-hint', id: 'wpThemeCssDirtyHint', hidden: !themeCssDirty }, t('theme_css_dirty')),
+    el('p', { class: 'wp-muted' }, canSave ? t('theme_css_save_hint') : t('theme_css_save_no_cap'))
+  ));
+
+  // Preview card.
+  var shellChildren = [];
+  if (typeof renderPreviewShell === 'function') {
+    shellChildren = renderPreviewShell();
+  } else {
+    shellChildren = [
+      el('header', { class: 'tp-header' }, el('div', { class: 'tp-brand', text: 'AbhyasOS' })),
+      el('main', { class: 'tp-main' },
+        el('section', { class: 'tp-hero' },
+          el('h1', { class: 'tp-h1', text: 'Electric Charges and Fields' }),
+          el('p', { class: 'tp-lead', text: 'Preview shell for custom CSS.' })
+        )
+      ),
+    ];
+  }
+  themeCssRoot.appendChild(el('div', { class: 'wp-card wp-stack' },
+    el('div', { class: 'wp-card-head' },
+      el('div', null,
+        el('h3', null, t('theme_css_preview_title')),
+        el('p', { class: 'wp-muted' }, t('theme_css_preview_desc'))
+      )
+    ),
+    el('div', { class: 'wp-theme-css-preview' },
+      el('div', { class: 'tp-page', id: 'wpThemeCssPreviewRoot' }, shellChildren)
+    ),
+    el('p', { class: 'wp-muted' }, t('theme_css_preview_hint'))
+  ));
+
+  themeCssPreviewRoot = document.getElementById('wpThemeCssPreviewRoot');
+  themeCssApplyTokenVars();
+  // Re-apply any CSS that is already saved/published so the preview is live.
+  if (themeCssSaved.trim() !== '') {
+    themeCssInjectPreview(themeCssSaved);
+  }
+  updateThemeCssSize();
+  syncThemePreviewButtons();
+}
+
+function themeCssSizeText(css) {
+  var bytes = themeCssByteLength(css);
+  return themeCssFormatBytes(bytes) + ' / ' + themeCssFormatBytes(THEME_CSS_MAX_BYTES);
+}
+
+function updateThemeCssSize() {
+  var bytes = themeCssByteLength(themeCssValue);
+  var text = themeCssSizeText(themeCssValue);
+  var over = bytes > THEME_CSS_MAX_BYTES;
+  var sizeEl = document.getElementById('wpThemeCssSize');
+  if (sizeEl) {
+    sizeEl.textContent = text;
+    sizeEl.classList.toggle('is-over', over);
+  }
+  var mirror = document.getElementById('wpThemeCssSizeMirror');
+  if (mirror) {
+    mirror.textContent = text;
+    mirror.classList.toggle('is-over', over);
+  }
+}
+
+function showThemeCssErrors(details) {
+  var box = document.getElementById('wpThemeCssErrors');
+  if (!box) return;
+  clear(box);
+  if (!details || details.length === 0) return;
+  var list = el('div', { class: 'wp-card wp-stack', style: 'border-color: var(--wp-danger);' });
+  for (var i = 0; i < details.length; i++) {
+    list.appendChild(el('span', { class: 'wp-field-error', role: 'alert', text: details[i].message }));
+  }
+  box.appendChild(list);
+}
+
+function syncThemeCssDirty() {
+  themeCssDirty = themeCssValue !== themeCssSaved;
+  var hint = document.getElementById('wpThemeCssDirtyHint');
+  if (hint) hint.hidden = !themeCssDirty;
+  syncThemePreviewButtons();
+  setThemeCssBeforeUnload(themeCssDirty);
+}
+
+function syncThemePreviewButtons() {
+  var canSave = typeof can === 'function' && can('settings.save');
+  var saveBtn = document.getElementById('wpThemeCssSaveBtn');
+  var previewBtn = document.getElementById('wpThemeCssPreviewBtn');
+  var resetBtn = document.getElementById('wpThemeCssResetBtn');
+  var publishBtn = document.getElementById('wpThemeCssPublishBtn');
+  var overLimit = themeCssByteLength(themeCssValue) > THEME_CSS_MAX_BYTES;
+  if (saveBtn) saveBtn.disabled = !canSave;
+  if (previewBtn) previewBtn.disabled = !canSave || overLimit;
+  if (resetBtn) resetBtn.disabled = !canSave;
+  if (publishBtn) publishBtn.disabled = !canSave || themeCssSource !== 'draft';
+}
+
+// ---- Actions ----
+
+async function saveThemeCss() {
+  var btn = document.getElementById('wpThemeCssSaveBtn');
+  setBtnBusy(btn, true);
+  showThemeCssErrors([]);
+  try {
+    var check = validateThemeCssClient(themeCssValue);
+    if (!check.valid) {
+      showThemeCssErrors(check.details);
+      toast(t('theme_css_invalid'), 'error');
+      return;
+    }
+    var data = await api('/api/v1/theme/css', { method: 'POST', body: { css: themeCssValue } });
+    themeCssSaved = data && typeof data.css === 'string' ? data.css : themeCssValue;
+    themeCssValue = themeCssSaved;
+    themeCssSource = 'draft';
+    var input = document.getElementById('wpThemeCssInput');
+    if (input) input.value = themeCssValue;
+    var badge = document.getElementById('wpThemeCssSourceBadge');
+    if (badge) {
+      badge.textContent = t('theme_css_source_draft');
+      badge.className = 'wp-badge wp-badge-warn';
+    }
+    themeCssInjectPreview(themeCssSaved);
+    toast(t('theme_css_saved'), 'ok');
+    syncThemeCssDirty();
+  } catch (err) {
+    var details = err && err.details ? err.details : [];
+    if (details.length > 0) showThemeCssErrors(details);
+    toast(err && err.message ? err.message : 'Failed to save custom CSS.', 'error');
+  } finally {
+    setBtnBusy(btn, false);
+  }
+}
+
+function previewThemeCss() {
+  showThemeCssErrors([]);
+  var check = validateThemeCssClient(themeCssValue);
+  if (!check.valid) {
+    showThemeCssErrors(check.details);
+    toast(t('theme_css_invalid'), 'error');
+    return;
+  }
+  themeCssInjectPreview(themeCssValue);
+  toast(t('theme_css_preview_applied'), 'ok');
+}
+
+function resetThemeCss() {
+  askConfirm(t('theme_css_reset'), t('theme_css_reset_confirm'), t('theme_css_reset'), async function () {
+    try {
+      var data = await api('/api/v1/theme/css', { method: 'POST', body: { css: '' } });
+      themeCssValue = '';
+      themeCssSaved = data && typeof data.css === 'string' ? data.css : '';
+      themeCssSource = 'draft';
+      var input = document.getElementById('wpThemeCssInput');
+      if (input) input.value = '';
+      var badge = document.getElementById('wpThemeCssSourceBadge');
+      if (badge) {
+        badge.textContent = t('theme_css_source_draft');
+        badge.className = 'wp-badge wp-badge-warn';
+      }
+      themeCssRemovePreview();
+      showThemeCssErrors([]);
+      toast(t('theme_css_reset_done'), 'ok');
+      syncThemeCssDirty();
+    } catch (err) {
+      toast(err && err.message ? err.message : 'Failed to reset custom CSS.', 'error');
+    }
+  });
+}
+
+function publishThemeCss() {
+  askConfirm(t('theme_css_publish'), t('theme_css_publish_confirm'), t('theme_css_publish'), async function () {
+    var btn = document.getElementById('wpThemeCssPublishBtn');
+    setBtnBusy(btn, true);
+    try {
+      var data = await api('/api/v1/theme/css/publish', { method: 'POST', body: {} });
+      themeCssSource = 'published';
+      if (data && typeof data.css === 'string') {
+        themeCssSaved = data.css;
+        themeCssValue = data.css;
+        var input = document.getElementById('wpThemeCssInput');
+        if (input) input.value = themeCssValue;
+      }
+      var badge = document.getElementById('wpThemeCssSourceBadge');
+      if (badge) {
+        badge.textContent = t('theme_css_source_published');
+        badge.className = 'wp-badge wp-badge-success';
+      }
+      themeCssInjectPreview(themeCssSaved);
+      toast(t('theme_css_published'), 'ok');
+      syncThemeCssDirty();
+      // Phase 6.7: keep the builder canvas in sync with the newly published CSS.
+      if (typeof window.refreshBuilderPublishedTheme === 'function') window.refreshBuilderPublishedTheme();
+    } catch (err) {
+      toast(err && err.message ? err.message : 'Failed to publish custom CSS.', 'error');
+    } finally {
+      setBtnBusy(btn, false);
+    }
+  });
+}
+
+function setThemeCssBeforeUnload(on) {
+  if (on === themeCssBeforeUnload) return;
+  themeCssBeforeUnload = on;
+  if (on) {
+    window.addEventListener('beforeunload', onThemeCssBeforeUnload);
+  } else {
+    window.removeEventListener('beforeunload', onThemeCssBeforeUnload);
+  }
+}
+
+function onThemeCssBeforeUnload(e) {
+  e.preventDefault();
+  e.returnValue = '';
+  return t('theme_css_beforeunload');
+}
 })();

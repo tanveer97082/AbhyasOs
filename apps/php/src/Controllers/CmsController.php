@@ -351,6 +351,220 @@ final class CmsController
     }
 
     /**
+     * POST /api/admin/content/chapter-review
+     * Body: { class, subject, chapterId, action, ... }
+     * Actions:
+     *   assign_reviewer  { reviewerId, reviewerName }  — gate chapters.review_assign
+     *   add_comment      { comment, reviewerId }        — gate chapters.review_approve
+     *   transition       { status, comment?, changeSummary? }  — gate via ContentStatus requiredAction
+     *   schedule_publish { publishAt }                  — gate chapters.schedule_publish
+     *   unpublish        { status: 'draft'|'archived' } — gate chapters.unpublish
+     * Records a revision snapshot + audit entry on every state-changing action.
+     */
+    public function chapterReview(): never
+    {
+        $body = Http::jsonBody();
+
+        $class = trim((string) ($body['class'] ?? 'class12'));
+        $subject = trim((string) ($body['subject'] ?? 'physics'));
+        $chapterId = max(1, (int) ($body['chapterId'] ?? 1));
+        $action = trim((string) ($body['action'] ?? ''));
+
+        if ($chapterId < 1) {
+            Http::error('Valid chapterId is required.', 422);
+        }
+        if ($action === '') {
+            Http::error('action is required (assign_reviewer, add_comment, transition, schedule_publish, unpublish).', 422);
+        }
+
+        $rel = $this->notes->chapterRelativePath($class, $subject, $chapterId);
+        if ($rel === null) {
+            Http::error('Unknown chapter mapping.', 404);
+        }
+
+        $chapter = $this->notes->readSafeJson($rel) ?? ['id' => $chapterId, 'mcqs' => []];
+        $fromStatus = ContentStatus::currentStatus($chapter);
+
+        switch ($action) {
+            case 'assign_reviewer':
+                $actor = RoleMiddleware::requireCan('chapters.review_assign');
+                $reviewerId = trim((string) ($body['reviewerId'] ?? ''));
+                $reviewerName = trim((string) ($body['reviewerName'] ?? ''));
+                if ($reviewerId === '' || $reviewerName === '') {
+                    Http::error('reviewerId and reviewerName are required.', 422);
+                }
+                $chapter['reviewerId'] = $reviewerId;
+                $chapter['reviewerName'] = $reviewerName;
+                $chapter['reviewerAssignedAt'] = gmdate('Y-m-d\TH:i:s\Z');
+                $chapter['reviewerAssignedBy'] = (int) ($actor['id'] ?? 0);
+                $chapter['updatedAt'] = gmdate('Y-m-d\TH:i:s\Z');
+                $chapter['editedBy'] = (int) ($actor['id'] ?? 0);
+                $changeSummary = 'Reviewer assigned: ' . $reviewerName;
+                break;
+
+            case 'add_comment':
+                $actor = RoleMiddleware::requireCan('chapters.review_approve');
+                $comment = trim((string) ($body['comment'] ?? ''));
+                $reviewerId = trim((string) ($body['reviewerId'] ?? ''));
+                if ($comment === '' || $reviewerId === '') {
+                    Http::error('comment and reviewerId are required.', 422);
+                }
+                $chapter['reviewComment'] = $comment;
+                $chapter['reviewedAt'] = gmdate('Y-m-d\TH:i:s\Z');
+                $chapter['reviewedBy'] = $reviewerId;
+                $chapter['updatedAt'] = gmdate('Y-m-d\TH:i:s\Z');
+                $chapter['editedBy'] = (int) ($actor['id'] ?? 0);
+                $changeSummary = 'Review comment added';
+                break;
+
+            case 'transition':
+                $requestedStatus = trim((string) ($body['status'] ?? ''));
+                if ($requestedStatus === '') {
+                    Http::error('status is required for transition.', 422);
+                }
+                $toStatus = ContentStatus::normalizeStatus($requestedStatus);
+                if ($toStatus === null) {
+                    Http::error('Invalid status. Allowed: ' . implode(', ', ContentStatus::STATUSES) . '.', 422);
+                }
+                if ($toStatus === $fromStatus) {
+                    Http::json([
+                        'ok' => true,
+                        'file' => $rel,
+                        'status' => $fromStatus,
+                        'message' => 'Already in ' . $fromStatus . '.',
+                    ]);
+                }
+                if (!ContentStatus::isValidTransition($fromStatus, $toStatus)) {
+                    Http::error("Invalid status transition: {$fromStatus} -> {$toStatus}.", 422);
+                }
+                $requiredAction = ContentStatus::requiredAction($fromStatus, $toStatus);
+                if ($requiredAction !== null && !RoleMiddleware::can($actor ?? RoleMiddleware::requireUser(), $requiredAction)) {
+                    Http::error("Transition {$fromStatus} -> {$toStatus} requires the {$requiredAction} capability.", 403);
+                }
+                $actor = $actor ?? RoleMiddleware::requireUser();
+                $chapter['publishStatus'] = $toStatus;
+                $chapter['updatedAt'] = gmdate('Y-m-d\TH:i:s\Z');
+                $chapter['editedBy'] = (int) ($actor['id'] ?? 0);
+                if (isset($body['comment']) && is_string($body['comment']) && trim($body['comment']) !== '') {
+                    $chapter['reviewComment'] = trim($body['comment']);
+                    $chapter['reviewedAt'] = gmdate('Y-m-d\TH:i:s\Z');
+                    $chapter['reviewedBy'] = (string) ($actor['id'] ?? '');
+                }
+                $changeSummary = $body['changeSummary'] ?? ('Transition: ' . $fromStatus . ' → ' . $toStatus);
+                break;
+
+            case 'schedule_publish':
+                $actor = RoleMiddleware::requireCan('chapters.schedule_publish');
+                $rawPublishAt = trim((string) ($body['publishAt'] ?? ''));
+                if ($rawPublishAt === '') {
+                    Http::error('publishAt is required for schedule_publish.', 422);
+                }
+                $normalizedPublishAt = ContentStatus::parsePublishAt($rawPublishAt);
+                if ($normalizedPublishAt === null) {
+                    Http::error('Invalid publishAt. Use ISO-8601 datetime.', 422);
+                }
+                if (!ContentStatus::isFuturePublishAt($normalizedPublishAt)) {
+                    Http::error('Scheduled publishAt must be in the future.', 422);
+                }
+                $toStatus = 'scheduled';
+                if (!ContentStatus::isValidTransition($fromStatus, $toStatus)) {
+                    Http::error("Invalid status transition: {$fromStatus} -> {$toStatus}.", 422);
+                }
+                $requiredAction = ContentStatus::requiredAction($fromStatus, $toStatus);
+                if ($requiredAction !== null && !RoleMiddleware::can($actor, $requiredAction)) {
+                    Http::error("Transition {$fromStatus} -> {$toStatus} requires the {$requiredAction} capability.", 403);
+                }
+                $chapter['publishStatus'] = $toStatus;
+                $chapter['publishAt'] = $normalizedPublishAt;
+                $chapter['updatedAt'] = gmdate('Y-m-d\TH:i:s\Z');
+                $chapter['editedBy'] = (int) ($actor['id'] ?? 0);
+                $changeSummary = 'Scheduled for publish at ' . $normalizedPublishAt;
+                break;
+
+            case 'unpublish':
+                $actor = RoleMiddleware::requireCan('chapters.unpublish');
+                $targetStatus = trim((string) ($body['status'] ?? 'draft'));
+                $toStatus = ContentStatus::normalizeStatus($targetStatus);
+                if ($toStatus === null || !in_array($toStatus, ['draft', 'archived'], true)) {
+                    Http::error('Unpublish target must be draft or archived.', 422);
+                }
+                if (!ContentStatus::isValidTransition($fromStatus, $toStatus)) {
+                    Http::error("Invalid status transition: {$fromStatus} -> {$toStatus}.", 422);
+                }
+                $requiredAction = ContentStatus::requiredAction($fromStatus, $toStatus);
+                if ($requiredAction !== null && !RoleMiddleware::can($actor, $requiredAction)) {
+                    Http::error("Transition {$fromStatus} -> {$toStatus} requires the {$requiredAction} capability.", 403);
+                }
+                if (isset($chapter['publishAt']) && $toStatus !== 'scheduled') {
+                    unset($chapter['publishAt']);
+                }
+                $chapter['publishStatus'] = $toStatus;
+                $chapter['updatedAt'] = gmdate('Y-m-d\TH:i:s\Z');
+                $chapter['editedBy'] = (int) ($actor['id'] ?? 0);
+                $changeSummary = 'Unpublished to ' . $toStatus;
+                break;
+
+            default:
+                Http::error('Unknown action: ' . $action . '.', 422);
+        }
+
+        // Bump version + record revision snapshot (capped at 5)
+        $existingVersion = isset($chapter['version']) && is_numeric($chapter['version'])
+            ? (int) $chapter['version']
+            : 0;
+        $chapter['version'] = max(1, $existingVersion + 1);
+        $chapter['revisionId'] = Http::uuidV4();
+
+        try {
+            $record = Revisions::recordRevision($rel, $chapter, $chapter, (string) ($actor['id'] ?? '0'), $changeSummary);
+            if (isset($record['chapter']) && is_array($record['chapter'])) {
+                $chapter = array_merge($chapter, $record['chapter']);
+            }
+        } catch (\Exception $e) {
+            // Revision failure should not block the review action.
+        }
+
+        // Conflict detection: re-read and reject if a newer version exists on disk
+        $currentOnDisk = $this->notes->readSafeJson($rel);
+        if (is_array($currentOnDisk) && isset($currentOnDisk['version']) && is_numeric($currentOnDisk['version'])
+            && (int) $currentOnDisk['version'] > (int) $chapter['version']) {
+            Http::json([
+                'ok' => false,
+                'error' => 'Conflict: the chapter has been modified by another session since it was fetched.',
+                'currentVersion' => (int) $currentOnDisk['version'],
+                'currentChapter' => $currentOnDisk,
+            ], 409);
+            exit;
+        }
+
+        if (!$this->notes->writeSafeJson($rel, $chapter)) {
+            Http::error('Unable to save chapter review state.', 500);
+        }
+
+        AuditLogger::record($actor, 'content.chapter_review', 'chapter', $rel, [
+            'action' => $action,
+            'fromStatus' => $fromStatus,
+            'toStatus' => $chapter['publishStatus'] ?? $fromStatus,
+            'changeSummary' => $changeSummary,
+            'version' => $chapter['version'],
+        ]);
+
+        Http::json([
+            'ok' => true,
+            'file' => $rel,
+            'chapterId' => $chapterId,
+            'fromStatus' => $fromStatus,
+            'status' => $chapter['publishStatus'] ?? $fromStatus,
+            'publishAt' => $chapter['publishAt'] ?? null,
+            'version' => $chapter['version'],
+            'revisionId' => $chapter['revisionId'],
+            'reviewerId' => $chapter['reviewerId'] ?? null,
+            'reviewComment' => $chapter['reviewComment'] ?? null,
+            'changeSummary' => $changeSummary,
+        ]);
+    }
+
+    /**
      * POST /api/admin/content/mcqs/bulk-tag
      * Body: { class, subject, chapterId, tags: [{ mcqId, topicId, tier }] }
      * Delegates business logic to BulkActions::tagMCQsChapter().

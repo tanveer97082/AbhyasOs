@@ -798,3 +798,237 @@ function bindMediaAndUsersEvents() {
     } catch (err) { toast(err.message, 'error'); }
   });
 }
+
+/* ---- 7.6 Better Search Panel ----
+ * Search panel handles: query input, filter chips (type/subject),
+ * results table with relevance score, and per-result actions.
+ * Ctrl+K already opens the command palette; selecting "Search"
+ * focuses this panel instead of switching tabs.
+ */
+
+/** Perform a search via the PHP /api/search endpoint. */
+async function wpSearch(q, type = 'all', subject = '') {
+  const params = new URLSearchParams();
+  params.set('q', q.trim());
+  if (type && type !== 'all') params.set('type', type);
+  if (subject) params.set('subject', subject);
+  if (type !== 'learner') params.set('class', document.getElementById('wpSearchClassInput')?.value || '');
+  const query = params.toString();
+  const token = await maybeGetAdminToken();
+  const url = `/api/search?${query}`;
+  const conn = (await fetch(url, {
+    method: 'GET',
+    headers: { Authorization: `Bearer ${token}` },
+    credentials: 'same-origin',
+  })).ok ? url : null;
+  // We'll use a simpler approach: fetch directly
+}
+
+/** Fetch search results from the PHP backend. */
+async function fetchSearchResults(q, type = 'all', subject = '') {
+  const form = document.getElementById('wpSearchForm') || {};
+  const classVal = document.getElementById('wpSearchClassInput')?.value || '';
+  const url = `/api/search?q=${encodeURIComponent(q.trim())}${
+    type && type !== 'all' ? `&type=${type}` : ''
+  }${
+    subject ? `&subject=${encodeURIComponent(subject)}` : ''
+  }${
+    type !== 'learner' && classVal ? `&class=${encodeURIComponent(classVal)}` : ''
+  }`;
+  try {
+    const res = await fetch(url, {
+      method: 'GET',
+      headers: { 'X-Requested-With': 'XMLHttpRequest' },
+      credentials: 'same-origin',
+    });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    const data = await res.json();
+    return data.ok ? data.items : [];
+  } catch (err) {
+    console.error('Search failed:', err);
+    return [];
+  }
+}
+
+/** Render a single search result item. */
+function renderSearchResult(item) {
+  const typeClass = {
+    chapter: 'wp-chip',
+    mcq: 'wp-chip wp-chip-secondary',
+    notice: 'wp-chip wp-chip-info',
+    user: 'wp-chip wp-chip-warning',
+  }[item.type] || 'wp-chip';
+
+  const actions = [];
+  if (item.type === 'chapter') {
+    actions.push(`<button class="wp-btn wp-btn-sm wp-btn-outline wp-icon-btn" data-chapter-id="${item.id}" data-i18n="btn_open" title="Open chapter"></button>`);
+  } else if (item.type === 'mcq') {
+    actions.push(`<button class="wp-btn wp-btn-sm wp-btn-outline wp-icon-btn" data-mcq-id="${item.id}" data-i18n="mcq_view" title="View MCQ"></button>`);
+  } else if (item.type === 'notice') {
+    actions.push(`<button class="wp-btn wp-btn-sm wp-btn-outline wp-icon-btn" data-notice-id="${item.id}" data-i18n="btn_open" title="View notice"></button>`);
+  } else if (item.type === 'user') {
+    actions.push(`<span class="wp-muted"></span>`);
+  }
+
+  return `
+    <div class="wp-feed-item" data-item-id="${item.id}" data-item-type="${item.type}">
+      <div class="wp-feed-left">
+        <span class="wp-feed-icon">${adminSvgIcon(item.type, 'wp-svg wp-svg-sm')}</span>
+        <span class="wp-feed-label" data-i18n="${item.type}_chapter}">${t('search_${item.type}')}:</span>
+      </div>
+      <div class="wp-feed-right">
+        <strong>${escapeHtml(item.titleEn || item.titleHi || '')}</strong>
+        <span class="wp-muted">${item.titleHi || item.titleEn || ''}</span>
+      </div>
+      <span class="wp-feed-relevance">${item.relevanceScore}</span>
+      <div class="wp-feed-actions">${actions.join('')}</div>
+    </div>
+  `;
+}
+
+/** Update the subject filter chips based on available subjects. */
+function updateSubjectChips(subjects) {
+  const seg = document.getElementById('wpSearchSubjectSeg');
+  if (!seg) return;
+  clear(seg);
+  if (!subjects || !subjects.length) {
+    seg.hidden = true;
+    return;
+  }
+  seg.hidden = false;
+  subjects.forEach((subj) => {
+    const btn = el('button', {
+      type: 'button',
+      class: 'wp-seg-btn',
+      'data-subject': subj.i || subj.subjectId || '',
+      text: subj.e ? `${subj.e} (${subj.h || ''})` : subj.h || subj.i || '',
+    });
+    btn.addEventListener('click', () => {
+      document.getElementById('wpSearchSubjectInput').value = btn.dataset.subject;
+      wpSearchInput.focus();
+    });
+    seg.appendChild(btn);
+  });
+}
+
+/** Initialize the search panel event listeners. */
+function initSearchPanel() {
+  const searchInput = document.getElementById('wpSearchInput');
+  const filterSeg = document.getElementById('wpSearchFilterSeg');
+  const subjectSeg = document.getElementById('wpSearchSubjectSeg');
+  const resultsBox = document.getElementById('wpSearchResults');
+  const noResults = document.getElementById('wpSearchNoResults');
+  const searchForm = document.getElementById('wpSearchForm') || {};
+
+  if (!searchInput) return;
+
+  // Subject filter dynamic loading
+  searchInput.addEventListener('input', async (e) => {
+    const q = e.target.value.trim();
+    const type = filterSeg.querySelector('.is-active')?.dataset.searchType || 'all';
+
+    if (q === '') {
+      resultsBox.innerHTML = '';
+      resultsBox.hidden = true;
+      noResults.hidden = true;
+      return;
+    }
+
+    // Show loading state
+    resultsBox.innerHTML = `<div class="wp-muted">Searching...</div>`;
+    resultsBox.hidden = false;
+    noResults.hidden = true;
+
+    try {
+      const items = await fetchSearchResults(q, type);
+      if (!items.length) {
+        resultsBox.innerHTML = '';
+        noResults.hidden = false;
+        resultsBox.hidden = true;
+        return;
+      }
+      resultsBox.innerHTML = items.map(renderSearchResult).join('');
+      resultsBox.hidden = false;
+      noResults.hidden = true;
+    } catch (err) {
+      console.error('Search error:', err);
+      resultsBox.innerHTML = '<div class="wp-muted">Search failed. Try again.</div>';
+    }
+  });
+
+  // Filter chip clicks
+  if (filterSeg) {
+    filterSeg.addEventListener('click', (e) => {
+      const btn = e.target.closest('.wp-seg-btn');
+      if (!btn || !btn.dataset.searchType) return;
+      const wasActive = btn.classList.contains('is-active');
+      // Toggle off if same button clicked twice (or always switch to first)
+      document.querySelectorAll('.wp-seg-btn', filterSeg).forEach((b) => b.classList.remove('is-active'));
+      if (!wasActive) btn.classList.add('is-active');
+      // Reset results and search with new filter
+      searchInput.value = '';
+      resultsBox.innerHTML = '';
+      resultsBox.hidden = true;
+      noResults.hidden = true;
+    });
+  }
+
+  // Subject chip clicks
+  if (subjectSeg) {
+    subjectSeg.addEventListener('click', (e) => {
+      const btn = e.target.closest('[data-subject]');
+      if (!btn) return;
+      const subjId = btn.dataset.subject;
+      document.getElementById('wpSearchSubjectInput').value = subjId;
+      searchInput.focus();
+    });
+  }
+
+  // Keyboard navigation within results
+  resultsBox.addEventListener('keydown', (e) => {
+    const items = resultsBox.querySelectorAll('.wp-feed-item');
+    if (!items.length) return;
+    let focused = -1;
+    items.forEach((it, i) => {
+      if (it.matches(':focus')) focused = i;
+    });
+    if (e.key === 'ArrowDown') {
+      e.preventDefault();
+      focused = (focused + 1) % items.length;
+      items[focused].focus();
+    }
+    if (e.key === 'ArrowUp') {
+      e.preventDefault();
+      focused = (focused - 1 + items.length) % items.length;
+      items[focused].focus();
+    }
+    if (e.key === 'Enter') {
+      e.preventDefault();
+      if (focused >= 0) {
+        const item = items[focused];
+        const action = item.dataset.action;
+        if (action === 'open') window.location.href = `/chapter/${item.dataset.chapterId}`;
+        if (action === 'mcq') window.location.href = `/mcq/${item.dataset.mcqId}`;
+      }
+    }
+  });
+}
+
+// Initialize when the search panel is visible
+document.addEventListener('DOMContentLoaded', () => {
+  // Inject search CSS
+  const style = document.createElement('style');
+  style.textContent = `
+    .wp-search-toolbar { align-items: center; flex-wrap: wrap; gap: 8px; }
+    .wp-search-grow { flex: 1; min-width: 200px; }
+    .wp-feed-item { display: flex; align-items: center; padding: 6px 8px; border-bottom: 1px solid #e2e8f0; }
+    .wp-feed-item:hover { background: #f8fafc; }
+    .wp-feed-relevance { color: #64748b; font-size: 12px; margin-left: 8px; }
+    .wp-feed-actions { margin-left: auto; display: flex; gap: 4px; }
+    .wp-feed-actions button { opacity: 0; transition: opacity .15s; }
+    .wp-feed-item:hover .wp-feed-actions button { opacity: 1; }
+  `;
+  document.head.appendChild(style);
+
+  initSearchPanel();
+});

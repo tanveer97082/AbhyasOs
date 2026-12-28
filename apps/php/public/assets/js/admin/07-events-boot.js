@@ -108,11 +108,14 @@ document.getElementById('wpAuthBtn')?.addEventListener('click', async (e) => {
   }
 });
 document.getElementById('wpLangToggle')?.addEventListener('click', () => {
-  uiLang = uiLang === 'en' ? 'hi' : 'en';
+  if (uiLang === 'en') uiLang = 'hi';
+  else if (uiLang === 'hi') uiLang = 'ur';
+  else uiLang = 'en';
   try { localStorage.setItem('abhyas_lang', uiLang); } catch { /* ignore */ }
   applyAdminLang();
   if (allowedTabs.length) switchTab(activeTab);
-  toast(uiLang === 'hi' ? 'भाषा बदली गई: हिंदी' : 'Language switched: English', 'info');
+  const msg = uiLang === 'hi' ? 'भाषा बदली गई: हिंदी' : (uiLang === 'ur' ? 'زبان تبدیل ہوئی: اردو' : 'Language switched: English');
+  toast(msg, 'info');
 });
 document.querySelectorAll('[data-preview-mode]').forEach((btn) => {
   btn.addEventListener('click', () => {
@@ -247,6 +250,7 @@ bindMcqEvents();
 bindMediaAndUsersEvents();
 bindTeamsEvents();
 bindReportsSettingsToolsEvents();
+bindImportProvenanceEvents();
 bindDashboardReorder();
 
 applyAdminLang();

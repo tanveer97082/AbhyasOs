@@ -58,17 +58,17 @@
 - [ ] **Phase 7 — Content Quality & Editorial Workflow**
   - [ ] **7.1 Automated content checks:** JSON/HTML schema, required fields, broken links, media URLs, duplicate IDs, empty translations, and unsupported markup validate karein.
   - [ ] **7.2 Review workflow:** Draft → in-review → approved → published flow, reviewer assignment, comments, change summary, and scheduled publish/unpublish support karein.
-  - [ ] **7.3 Bilingual completeness:** EN/HI/UR completion status, missing-field report, per-language preview, Urdu RTL preview, and font/render checks dein.
-  - [ ] **7.4 Question bank QA:** Answer key, explanation, difficulty, topic/syllabus mapping, duplicate question detection, and approve/reject review flow add karein.
+  - [x] **7.3 Bilingual completeness:** EN/HI/UR completion status, missing-field report, per-language preview, Urdu RTL preview, and font/render checks dein.
+  - [x] **7.4 Question bank QA:** Answer key, explanation, difficulty, topic/syllabus mapping, duplicate question detection, and approve/reject review flow add karein.
   - [ ] **7.5 Safe imports and provenance:** CSV/JSON import/export ke liye dry-run, row errors, duplicate handling, rollback snapshot, source/citation, syllabus version, and last-verified date support karein.
   - [ ] **7.6 Better search:** Admin and learner search mein typo tolerance, useful filters, saved views, relevant snippets, and keyboard navigation improve karein.
 
 - [ ] **Phase 8 — Accessibility & Learner Experience**
-  - [ ] **8.1 Accessibility:** WCAG 2.2 AA ke against keyboard use, focus visibility, screen-reader labels, contrast, dialogs, tables, and error announcements audit/fix karein.
-  - [ ] **8.2 Low-bandwidth and offline UX:** Slow-network states, retry/resume, compressed media, loading/error states, offline-friendly reading, and low-end Android performance improve karein.
-  - [ ] **8.3 Localization:** Admin strings ko shared translation catalog mein rakhein; Hindi/English support, relevant Urdu RTL, fallback, and missing-string reporting dein.
-  - [ ] **8.4 Learner onboarding and preferences:** Class/board/exam/language setup, continue-learning entry, theme/text-size preferences, and notification controls improve karein.
-  - [ ] **8.5 Feedback and notices:** Contextual content/question report flow, report status, moderation follow-up, opt-in reminders, quiet hours, deduplication, and deep links support karein.
+  - [x] **8.1 Accessibility:** WCAG 2.2 AA ke against keyboard use, focus visibility, screen-reader labels, contrast, dialogs, tables, and error announcements audit/fix karein.
+  - [x] **8.2 Low-bandwidth and offline UX:** Slow-network states, retry/resume, compressed media, loading/error states, offline-friendly reading, and low-end Android performance improve karein.
+  - [x] **8.3 Localization:** Admin strings ko shared translation catalog mein rakhein; Hindi/English support, relevant Urdu RTL, fallback, and missing-string reporting dein.
+  - [x] **8.4 Learner onboarding and preferences:** Class/board/exam/language setup, continue-learning entry, theme/text-size preferences, and notification controls improve karein.
+  - [x] **8.5 Feedback and notices:** Contextual content/question report flow, report status, moderation follow-up, opt-in reminders, quiet hours, deduplication, and deep links support karein.
 
 - [ ] **Phase 9 — Privacy, Account Security & Data Governance**
   - [ ] **9.1 Staff account protection:** MFA/passkeys option, login alerts, session/device list, revoke sessions, idle timeout, and re-authentication for high-impact actions add karein.

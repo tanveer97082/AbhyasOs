@@ -2,7 +2,7 @@
 function switchTab(tab) {
   if (!allowedTabs.includes(tab)) return;
   activeTab = tab;
-  const titles = uiLang === 'hi' ? SECTION_TITLES_HI : SECTION_TITLES;
+  const titles = uiLang === 'hi' ? SECTION_TITLES_HI : (uiLang === 'ur' ? SECTION_TITLES_UR : SECTION_TITLES);
   document.getElementById('wpSectionTitle').textContent = titles[tab] || tab;
   document.getElementById('wpBreadcrumbLeaf').textContent = titles[tab] || tab;
   document.querySelectorAll('[data-wp-nav]').forEach((b) => b.classList.toggle('is-active', b.dataset.wpNav === tab));
@@ -21,9 +21,13 @@ function switchTab(tab) {
   else if (tab === 'appearance' || tab === 'settings') loadSettings();
   else if (tab === 'ai' && typeof loadAiConsole === 'function') loadAiConsole();
   else if (tab === 'tools') loadTools();
+  else if (tab === 'bilingual-report') loadContentBilingualReport();
+  else if (tab === 'import-provenance') loadImportProvenance();
+  else if (tab === 'mcq-qa-report') loadContentMcqQaReport();
   else if (tab === 'builder') initBuilder();
   else if (tab === 'theme-layout' && typeof initThemeLayout === 'function') initThemeLayout();
   else if (tab === 'theme-presets' && typeof window.initPresets === 'function') window.initPresets();
+  else if (tab === 'theme-css' && typeof initThemeCss === 'function') initThemeCss();
 }
 
 function applyAuthUi(overview = null) {
@@ -67,6 +71,10 @@ function applyAuthUi(overview = null) {
 }
 
 async function boot() {
+  // Show the current network state (online / slow / offline) up front so the
+  // admin is never left on a blank screen while the first requests settle.
+  showNetworkIndicator();
+
   try {
     const setup = await api('/api/auth/admin-status');
     document.getElementById('wpSetupWrap').hidden = !setup.needsSetup;
@@ -208,13 +216,14 @@ function renderDashboard(ov) {
         ));
       }
       teamsBox.appendChild(el('div', { class: 'wp-table-wrap' },
-        el('table', { class: 'wp-table' },
+        el('table', { class: 'wp-table', 'aria-label': t('teams_title') },
+          el('caption', { class: 'wp-sr-only', text: t('teams_title') }),
           el('thead', {}, el('tr', {},
-            el('th', { text: t('tbl_code') }),
-            el('th', { text: t('tbl_team_name') }),
-            el('th', { text: t('tbl_track') }),
-            el('th', { class: 'wp-num-col', text: t('tbl_members') }),
-            el('th', { text: t('users_table_actions') })
+            el('th', { scope: 'col', text: t('tbl_code') }),
+            el('th', { scope: 'col', text: t('tbl_team_name') }),
+            el('th', { scope: 'col', text: t('tbl_track') }),
+            el('th', { scope: 'col', class: 'wp-num-col', text: t('tbl_members') }),
+            el('th', { scope: 'col', text: t('users_table_actions') })
           )),
           tbody
         )

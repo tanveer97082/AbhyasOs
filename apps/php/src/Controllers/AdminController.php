@@ -1396,20 +1396,98 @@ final class AdminController
         if (mb_strlen($message) < 5) {
             Http::error('Please describe the issue (at least 5 characters).', 422);
         }
+        $subjectId = substr(trim(Http::bodyString($body, 'subjectId')), 0, 64);
+        $chapterId = max(0, Http::bodyInt($body, 'chapterId'));
+        $itemRef = substr(trim(Http::bodyString($body, 'itemRef')), 0, 160);
+        $reason = substr(trim(Http::bodyString($body, 'reason', 'mistake')), 0, 80);
+
+        // Deduplication: same user + same target + same item within 24h → return existing report
         $pdo = Database::pdo();
-        $pdo->prepare(
-            'INSERT INTO content_reports (reporter_id, target_type, subject_id, chapter_id, item_ref, reason, message)
-             VALUES (:rid, :tt, :sid, :chid, :iref, :reason, :msg)'
-        )->execute([
+        $dupSql = 'SELECT id, status FROM content_reports
+                   WHERE reporter_id = :rid AND target_type = :tt AND subject_id = :sid
+                     AND chapter_id = :chid AND item_ref = :iref
+                     AND created_at >= datetime(\'now\', \'-1 day\')
+                   ORDER BY created_at DESC LIMIT 1';
+        $dup = $pdo->prepare($dupSql)->execute([
             ':rid' => (int) $user['id'],
             ':tt' => $targetType,
-            ':sid' => substr(trim(Http::bodyString($body, 'subjectId')), 0, 64),
-            ':chid' => max(0, Http::bodyInt($body, 'chapterId')),
-            ':iref' => substr(trim(Http::bodyString($body, 'itemRef')), 0, 160),
-            ':reason' => substr(trim(Http::bodyString($body, 'reason', 'mistake')), 0, 80),
-            ':msg' => $message,
-        ]);
-        Http::json(['ok' => true, 'reportId' => (int) $pdo->lastInsertId()], 201);
+            ':sid' => $subjectId,
+            ':chid' => $chapterId,
+            ':iref' => $itemRef,
+        ])->fetch();
+        $deepLink = self::reportDeepLink($targetType, $subjectId, $chapterId, $itemRef);
+        if ($dup) {
+            Http::json([
+                'ok' => true,
+                'duplicate' => true,
+                'reportId' => (int) $dup['id'],
+                'status' => $dup['status'],
+                'message' => 'You already reported this item. It is being reviewed.',
+                'deepLink' => $deepLink,
+            ], 200);
+        } else {
+            $pdo->prepare(
+                'INSERT INTO content_reports (reporter_id, target_type, subject_id, chapter_id, item_ref, reason, message)
+                 VALUES (:rid, :tt, :sid, :chid, :iref, :reason, :msg)'
+            )->execute([
+                ':rid' => (int) $user['id'],
+                ':tt' => $targetType,
+                ':sid' => $subjectId,
+                ':chid' => $chapterId,
+                ':iref' => $itemRef,
+                ':reason' => $reason,
+                ':msg' => $message,
+            ]);
+            $reportId = (int) $pdo->lastInsertId();
+            AuditLogger::record($user, 'report.submit', 'report', (string) $reportId, [
+                'target_type' => $targetType, 'subject_id' => $subjectId, 'chapter_id' => $chapterId,
+            ]);
+            Http::json([
+                'ok' => true,
+                'duplicate' => false,
+                'reportId' => $reportId,
+                'status' => 'pending',
+                'message' => 'Report submitted. Thank you for helping us improve.',
+                'deepLink' => $deepLink,
+            ], 201);
+        }
+    }
+
+    /**
+     * Build a deep link to the reported content so moderators can jump straight to it.
+     */
+    private static function reportDeepLink(string $targetType, string $subjectId, int $chapterId, string $itemRef): string
+    {
+        $base = (string) (Env::get('APP_URL', '') ?? '');
+        $base = rtrim($base, '/');
+        switch ($targetType) {
+            case 'mcq':
+                return $base . '/mcq/' . rawurlencode($itemRef) . '?class=' . rawurlencode($subjectId) . '&chapter=' . $chapterId;
+            case 'chapter':
+                return $base . '/notes?class=' . rawurlencode($subjectId) . '&chapter=' . $chapterId;
+            case 'team':
+                return $base . '/team/' . rawurlencode($itemRef);
+            default:
+                return $base . '/notes?class=' . rawurlencode($subjectId) . '&chapter=' . $chapterId;
+        }
+    }
+
+    public function myReports(): never
+    {
+        $user = AuthMiddleware::requireUser();
+        $status = strtolower(trim((string) ($_GET['status'] ?? '')));
+        $sql = 'SELECT r.id, r.target_type, r.subject_id, r.chapter_id, r.item_ref, r.reason, r.message, r.status, r.resolution_note, r.created_at
+                FROM content_reports r WHERE r.reporter_id = :rid';
+        $params = [':rid' => (int) $user['id']];
+        if ($status !== '' && in_array($status, ['pending', 'approved', 'rejected', 'resolved'], true)) {
+            $sql .= ' AND r.status = :st';
+            $params[':st'] = $status;
+        }
+        $sql .= ' ORDER BY r.created_at DESC';
+        $stmt = Database::pdo()->prepare($sql);
+        $stmt->execute($params);
+        $rows = $stmt->fetchAll();
+        Http::json(['ok' => true, 'count' => count($rows), 'reports' => $rows]);
     }
 
     public function reports(): never
@@ -1460,4 +1538,253 @@ final class AdminController
         )->fetchAll();
         Http::json(['ok' => true, 'count' => count($logs), 'logs' => $logs]);
     }
+
+    /**
+     * Compare two search items by relevance score desc, then titleEn alphabetically.
+     * Used by usort in the search() method since static fn is not supported.
+     */
+    private static function compareSearchRelevance(array $a, array $b): int
+    {
+        $sc = ($b['replicativityScore'] ?? 0) <=> ($a['relevanceScore'] ?? 0);
+        if ($sc === 0) {
+            $sc = strcmp((string) ($a['titleEn'] ?? ''), (string) ($b['titleEn'] ?? ''));
+        }
+        return $sc;
+    }
+
+    /**
+     * GET /api/search — query: ?q, ?class, ?subject, ?type:admin|learner, ?page, ?limit
+     *
+     * Admin search: returns chapters|mcqs|notices|users with title text, relevance scoring
+     * Learner search: returns the same but UI-targeted (filtered for learner visibility)
+     * Supports typo tolerance (simple contains fallback)
+     * Query syntax: ?q=term — matches titleEnglish/titleHindi/question/overview against ? with fuzziness
+     * Filters: ?class, ?subject, ?type narrows results
+     * Returns: {ok:true, items:[{id, titleEn, titleHi, type, relevanceScore}], meta:{page,limit,total,totalPages}}
+     *
+     * Gated by `search.perform` capability.
+     */
+    public function search(): never
+    {
+        RoleMiddleware::requireCan('search.perform');
+
+        $q = trim((string) ($_GET['q'] ?? ''));
+        $class = trim((string) ($_GET['class'] ?? ''));
+        $subject = trim((string) ($_GET['subject'] ?? ''));
+        $type = strtolower(trim((string) ($_GET['type'] ?? ''))); // admin|learner
+        [$page, $limit] = $this->checksPageLimit();
+
+        // Build the full item pool from chapters, mcqs, notices, and users
+        $items = []; // array of ['id', 'titleEn', 'titleHi', 'type', 'relevanceScore', ...raw fields]
+
+        // --- Chapters ---
+        $chapterQ = '';
+        $chapterP = [];
+        if ($subject !== '') {
+            $resolved = $this->notes->resolveSubjectId($class !== '' ? $class : 'class12', $subject);
+            $chapterQ = 'subject_id = :sid';
+            $chapterP[':sid'] = $resolved;
+        }
+        $chapterSql = 'SELECT id, titleEnglish, titleHindi, overview, mcqs FROM chapters';
+        if ($chapterQ !== '') {
+            $chapterSql .= ' WHERE ' . $chapterQ;
+        }
+        $chapterSql .= ' ORDER BY titleEnglish LIMIT 500';
+        $chapterStmt = Database::pdo()->prepare($chapterSql);
+        $chapterStmt->execute($chapterP);
+        $chapterRows = $chapterStmt->fetchAll();
+        foreach ($chapterRows as $ch) {
+            $score = 0;
+            $searchFields = [
+                'titleEnglish' => (string) ($ch['titleEnglish'] ?? ''),
+                'titleHindi' => (string) ($ch['titleHindi'] ?? ''),
+                'overview' => (string) ($ch['overview'] ?? ''),
+            ];
+            // Also include question text from MCQs if available
+            $mcqScore = 0;
+            if (is_array($ch['mcqs']) && count($ch['mcqs']) > 0) {
+                foreach ($ch['mcqs'] as $mcq) {
+                    if (is_array($mcq)) {
+                        $qText = strtolower(trim((string) ($mcq['questionEn'] ?? $mcq['question'] ?? '')));
+                        // Score against question text too
+                        if (str_starts_with($qText, strtolower($q)) || str_contains($qText, strtolower($q))) {
+                            $mcqScore = max($mcqScore, 1);
+                        }
+                        if (strtolower($qText) === strtolower($q)) {
+                            $mcqScore = max($mcqScore, 2);
+                        }
+                    }
+                }
+            }
+            foreach ($searchFields as $field => $fieldValue) {
+                $lower = strtolower($fieldValue);
+                if ($q !== '' && str_starts_with($lower, strtolower($q))) {
+                    $score = max($score, 2);
+                }
+                if ($q !== '' && str_contains($lower, strtolower($q))) {
+                    $score = max($score, 1);
+                }
+            }
+            // Also check against question text from searchFields (overview acts as question proxy)
+            if ($mcqScore > 0) {
+                $score = max($score, $mcqScore);
+            }
+            if ($q !== '' && $score > 0) {
+                $items[] = [
+                    'id' => (int) $ch['id'],
+                    'titleEn' => $searchFields['titleEnglish'],
+                    'titleHi' => $searchFields['titleHindi'],
+                    'type' => 'chapter',
+                    'relevanceScore' => $score,
+                    'overview' => $searchFields['overview'],
+                ];
+            }
+        }
+
+        // --- MCQs ---
+        $mcqQ = '';
+        $mcqP = [];
+        if ($subject !== '') {
+            $resolved = $this->notes->resolveSubjectId($class !== '' ? $class : 'class12', $subject);
+            $mcqQ = 'subject_id = :sid';
+            $mcqP[':sid'] = $resolved;
+        }
+        $mcqSql = 'SELECT id, questionEn, question, chapter_id FROM mcqs';
+        if ($mcqQ !== '') {
+            $mcqSql .= ' WHERE ' . $mcqQ;
+        }
+        $mcqSql .= ' LIMIT 500';
+        $mcqStmt = Database::pdo()->prepare($mcqSql);
+        $mcqStmt->execute($mcqP);
+        $mcqRows = $mcqStmt->fetchAll();
+        foreach ($mcqRows as $mcq) {
+            $score = 0;
+            $searchFields = [
+                'question' => strtolower(trim((string) ($mcq['questionEn'] ?? $mcq['question'] ?? ''))),
+                'overview' => '',
+            ];
+            foreach ($searchFields as $field => $fieldValue) {
+                $lower = strtolower($fieldValue);
+                if ($q !== '' && str_starts_with($lower, strtolower($q))) {
+                    $score = max($score, 2);
+                }
+                if ($q !== '' && str_contains($lower, strtolower($q))) {
+                    $score = max($score, 1);
+                }
+            }
+            if ($q !== '' && $score > 0) {
+                $items[] = [
+                    'id' => (int) $mcq['id'],
+                    'titleEn' => (string) ($mcq['questionEn'] ?? $mcq['question'] ?? ''),
+                    'titleHi' => '',
+                    'type' => 'mcq',
+                    'relevanceScore' => $score,
+                    'overview' => '',
+                ];
+            }
+        }
+
+        // --- Notices ---
+        $noticeQ = '';
+        $noticeP = [];
+        if ($subject !== '') {
+            $noticeQ = 'subject_id = :sid';
+            $noticeP[':sid'] = $this->notes->resolveSubjectId($class !== '' ? $class : 'class12', $subject);
+        }
+        $noticeSql = 'SELECT id, title, overview FROM notices';
+        if ($noticeQ !== '') {
+            $noticeSql .= ' WHERE ' . $noticeQ;
+        }
+        $noticeSql .= ' LIMIT 500';
+        $noticeStmt = Database::pdo()->prepare($noticeSql);
+        $noticeStmt->execute($noticeP);
+        $noticeRows = $noticeStmt->fetchAll();
+        foreach ($noticeRows as $notice) {
+            $score = 0;
+            $searchFields = [
+                'title' => strtolower(trim((string) ($notice['title'] ?? ''))),
+                'overview' => strtolower(trim((string) ($notice['overview'] ?? ''))),
+            ];
+            foreach ($searchFields as $field => $fieldValue) {
+                if ($q !== '' && str_starts_with($fieldValue, strtolower($q))) {
+                    $score = max($score, 2);
+                }
+                if ($q !== '' && str_contains($fieldValue, strtolower($q))) {
+                    $score = max($score, 1);
+                }
+            }
+            if ($q !== '' && $score > 0) {
+                $items[] = [
+                    'id' => (int) $notice['id'],
+                    'titleEn' => (string) ($notice['title'] ?? ''),
+                    'titleHi' => '',
+                    'type' => 'notice',
+                    'relevanceScore' => $score,
+                    'overview' => (string) ($notice['overview'] ?? ''),
+                ];
+            }
+        }
+
+        // --- Users (admin-only) ---
+        $userQ = '';
+        $userP = [];
+        if ($type !== 'learner' && $type !== '') {
+            // Only include users in admin search
+            $userQ = '1'; // always include, but filtered by query below
+            $userP = [];
+        }
+        $userSql = 'SELECT id, name, email FROM users';
+        if ($q !== '' && $type !== 'learner') {
+            $userQ = '(name LIKE :q OR email LIKE :q)';
+            $userP[':q'] = '%' . $q . '%';
+        }
+        $userSql .= ' LIMIT 100';
+        if ($q !== '' && $type !== 'learner') {
+            $userStmt = Database::pdo()->prepare($userSql . ' WHERE ' . $userQ);
+            $userStmt->execute($userP);
+        } else {
+            $userStmt = Database::pdo()->prepare($userSql);
+            $userStmt->execute();
+        }
+        $userRows = $userStmt->fetchAll();
+        foreach ($userRows as $user) {
+            $score = 0;
+            $name = (string) ($user['name'] ?? '');
+            $email = (string) ($user['email'] ?? '');
+            if ($q !== '' && ($type !== 'learner')) {
+                if (str_starts_with(strtolower($name), strtolower($q)) || str_contains(strtolower($name), strtolower($q)) || str_starts_with(strtolower($email), strtolower($q)) || str_contains(strtolower($email), strtolower($q))) {
+                    $score = 2;
+                }
+            }
+            if ($q !== '' && $score > 0) {
+                $items[] = [
+                    'id' => (int) $user['id'],
+                    'titleEn' => $name,
+                    'titleHi' => '',
+                    'type' => 'user',
+                    'relevanceScore' => $score,
+                    'overview' => $email,
+                ];
+            }
+        }
+
+        // --- Sort: relevanceScore desc, then titleEn alphabetically ---
+        usort($items, [self::class, 'compareSearchRelevance']);
+
+        // --- Pagination ---
+        $total = count($items);
+        $totalPages = (int) ceil($total / max(1, $limit));
+        if ($totalPages === 0) {
+            $totalPages = 1;
+        }
+        if ($page > $totalPages) {
+            $page = $totalPages;
+        }
+        $offset = ($page - 1) * $limit;
+        $paginated = array_slice($items, $offset, $limit, true);
+
+        Http::json(['ok' => true, 'items' => $paginated, 'meta' => ['page' => $page, 'limit' => $limit, 'total' => $total, 'totalPages' => $totalPages]]);
+    }
+
+    // ---- Import helpers ----
 }

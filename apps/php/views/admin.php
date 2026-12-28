@@ -12,11 +12,13 @@ function adminSvgIcon(string $name, string $class = 'wp-svg'): string
         'dashboard' => '<rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/>',
         'chapters' => '<path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/><path d="M8 7h8"/><path d="M8 11h6"/>',
         'mcqs' => '<path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/>',
+        'mcq-qa-report' => '<path d="M9 11l3 3L22 4"/><circle cx="12" cy="13" r="1"/><path d="M5 19H19a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2z"/><polyline points="12 6 12 12 16 14"/>',
         'media' => '<rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/>',
         'feeds' => '<path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/>',
         'teams' => '<path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>',
         'users' => '<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/>',
         'reports' => '<path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/>',
+        'bilingual-report' => '<path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-2 10H7v2h10zm0-4H7v2h10zM7 9v2H7V9z"/>',
         'appearance' => '<circle cx="12" cy="12" r="3"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="M4.93 4.93l1.41 1.41"/><path d="M17.66 17.66l1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="M6.34 17.66l-1.41 1.41"/><path d="M19.07 4.93l-1.41 1.41"/>',
         'tools' => '<path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>',
         'settings' => '<line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="1" y1="14" x2="7" y2="14"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="17" y1="16" x2="23" y2="16"/>',
@@ -58,17 +60,21 @@ $menuItems = [
     ['id' => 'dashboard', 'label' => 'Dashboard', 'group' => 'Overview'],
     ['id' => 'chapters', 'label' => 'Chapters & Notes', 'group' => 'Content'],
     ['id' => 'mcqs', 'label' => 'MCQ Bank & Tagger', 'group' => 'Content'],
+    ['id' => 'mcq-qa-report', 'label' => 'MCQ QA Report', 'group' => 'Content'],
     ['id' => 'media', 'label' => 'Media & Ebooks', 'group' => 'Content'],
     ['id' => 'feeds', 'label' => 'Feeds & Notices', 'group' => 'Content'],
     ['id' => 'teams', 'label' => 'Teams & Batches', 'group' => 'Community'],
     ['id' => 'users', 'label' => 'Users & Roles', 'group' => 'Community'],
     ['id' => 'reports', 'label' => 'Reports & Mod', 'group' => 'Community'],
+    ['id' => 'bilingual-report', 'label' => 'Bilingual Report', 'group' => 'Community'],
+    ['id' => 'import-provenance', 'label' => 'Safe Import &amp; Provenance', 'group' => 'Community'],
     ['id' => 'appearance', 'label' => 'Appearance & Flags', 'group' => 'System'],
     ['id' => 'tools', 'label' => 'Tools & Backup', 'group' => 'System'],
     ['id' => 'settings', 'label' => 'Settings', 'group' => 'System'],
     ['id' => 'ai', 'label' => 'AI Console', 'group' => 'System'],
     ['id' => 'builder', 'label' => 'Page Builder', 'group' => 'System'],
     ['id' => 'theme-presets', 'label' => 'Presets', 'group' => 'System'],
+    ['id' => 'theme-css', 'label' => 'Custom CSS', 'group' => 'System'],
 ];
 
 $classOptions = [
@@ -85,7 +91,7 @@ $classOptions = [
 ];
 ?>
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -292,6 +298,83 @@ $classOptions = [
         </div>
       </section>
 
+      <!-- 8.5 Feedback & Notices - My Reports -->
+      <section class="wp-panel" data-wp-panel="my-reports" hidden>
+        <div class="wp-card wp-stack">
+          <div class="wp-card-head">
+            <div>
+              <h2 data-i18n="reports_my_title">My Reports</h2>
+              <p class="wp-muted" data-i18n="reports_my_desc">View the status of reports you have submitted.</p>
+            </div>
+          </div>
+          <div class="wp-card-body">
+            <div id="wpMyReportsBox" class="wp-feed-list"></div>
+            <div class="wp-toolbar wp-grid-2">
+              <button type="button" class="wp-btn wp-btn-sm" data-status="all" onclick="loadMyReports('all')">All</button>
+              <button type="button" class="wp-btn wp-btn-sm wp-btn-primary" data-status="pending" onclick="loadMyReports('pending')">Pending</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. Chapters & Notes CMS -->
+      <section class="wp-panel" data-wp-panel="report-submission" hidden>
+        <div class="wp-card wp-stack">
+          <div class="wp-card-head">
+            <div>
+              <h2 data-i18n="reports_submit_title">Report Content or Question</h2>
+              <p class="wp-muted" data-i18n="reports_submit_desc">Help us improve by reporting issues with chapters, MCQs, or other content.</p>
+            </div>
+          </div>
+          <div class="wp-card-body">
+            <form id="wpReportModalForm" class="wp-stack">
+              <input type="hidden" name="targetType" value="mcq">
+              <div class="wp-grid-2">
+                <label class="wp-field">
+                  <span>Target Type</span>
+                  <select name="targetType" class="wp-select">
+                    <option value="mcq">MCQ</option>
+                    <option value="chapter">Chapter</option>
+                    <option value="other">Other</option>
+                  </select>
+                </label>
+                <label class="wp-field">
+                  <span>Subject</span>
+                  <select name="subjectId" class="wp-select">
+                    <option value="physics">Physics</option>
+                    <option value="chemistry">Chemistry</option>
+                    <option value="biology">Biology</option>
+                    <option value="mathematics">Mathematics</option>
+                  </select>
+                </label>
+              </div>
+              <div class="wp-grid-2">
+                <label class="wp-field">
+                  <span>Chapter</span>
+                  <input type="number" name="chapterId" min="1" placeholder="Chapter #">
+                </label>
+                <label class="wp-field">
+                  <span>Item Reference (MCQ ID)</span>
+                  <input type="text" name="itemRef" placeholder="MCQ ID or chapter reference">
+                </label>
+              </div>
+              <label class="wp-field">
+                <span>Reason (required)</span>
+                <input type="text" name="reason" placeholder="e.g. incorrect answer, broken link, typo" required maxlength="80">
+              </label>
+              <label class="wp-field">
+                <span>Description (optional)</span>
+                <textarea name="message" rows="3" placeholder="Describe the issue in detail..."></textarea>
+              </label>
+              <div class="wp-row-end">
+                <button type="submit" class="wp-btn wp-btn-primary" data-i18n="reports_submit_btn">Submit Report</button>
+                <button type="button" class="wp-btn wp-btn-ghost" onclick="closeModal('wpReportModal')">Cancel</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+
       <!-- 2. Chapters & Notes CMS -->
       <section class="wp-panel" data-wp-panel="chapters" hidden>
         <div class="wp-card wp-selector-bar">
@@ -354,6 +437,16 @@ $classOptions = [
             <label class="wp-field" id="cmsPublishAtField" style="display:none;">
               <span data-i18n="cms_publish_at">Publish At</span>
               <input type="datetime-local" name="publishAt" id="cmsPublishAt" />
+            </label>
+            <label class="wp-field" id="cmsReviewSection" style="display:none; margin-top:12px; padding-top:12px; border-top:1px solid #e2e8f0;">
+              <span data-i18n="cms_review_title">Review Workflow</span>
+              <span id="cmsReviewerInfo" class="wp-muted wp-tabular" style="display:block; margin-bottom:8px;"></span>
+              <div class="wp-grid-2">
+                <label class="wp-field"><span data-i18n="cms_reviewer_id">Reviewer ID</span><input type="text" id="cmsReviewerId" placeholder="e.g. mentor_01" /></label>
+                <label class="wp-field"><span data-i18n="cms_reviewer_name">Reviewer Name</span><input type="text" id="cmsReviewerName" placeholder="e.g. Mr. Sharma" /></label>
+              </div>
+              <label class="wp-field"><span data-i18n="cms_review_comment">Review Comment</span><textarea id="cmsReviewComment" rows="2" placeholder="Feedback for the author..."></textarea></label>
+              <label class="wp-field"><span data-i18n="cms_review_change_summary">Change Summary</span><input type="text" id="cmsChangeSummary" placeholder="What changed and why..." /></label>
             </label>
           </div>
           <label class="wp-field"><span data-i18n="cms_overview">Chapter Overview</span><textarea name="overview" id="cmsOverview" rows="2" placeholder="Short summary shown at the top of the chapter notes..."></textarea></label>
@@ -425,6 +518,18 @@ $classOptions = [
             <button type="submit" class="wp-btn wp-btn-primary" data-i18n="cms_save_notes" title="Save chapter notes (Ctrl+S / Cmd+S)">
               <?= adminSvgIcon('save', 'wp-svg wp-svg-sm') ?>
               <span>Save Chapter Notes</span>
+            </button>
+            <button type="button" id="cmsBtnAssignReviewer" class="wp-btn wp-btn-sm" data-i18n="cms_action_assign_reviewer" title="Assign a reviewer to this chapter">
+              <span>Assign Reviewer</span>
+            </button>
+            <button type="button" id="cmsBtnAddComment" class="wp-btn wp-btn-sm" data-i18n="cms_action_add_comment" title="Add a review comment">
+              <span>Add Comment</span>
+            </button>
+            <button type="button" id="cmsBtnSchedulePublish" class="wp-btn wp-btn-sm" data-i18n="cms_action_schedule_publish" title="Schedule this chapter for publishing">
+              <span>Schedule Publish</span>
+            </button>
+            <button type="button" id="cmsBtnUnpublish" class="wp-btn wp-btn-ghost wp-btn-sm" data-i18n="cms_action_unpublish" title="Unpublish this chapter">
+              <span>Unpublish</span>
             </button>
           </div>
         </form>
@@ -550,6 +655,41 @@ $classOptions = [
 
         <div id="mcqCardsBox" class="wp-stack"></div>
         <div id="mcqPagination" class="wp-pagination"></div>
+      </section>
+
+      <!-- 3.5. MCQ QA Report (sub-phase 7.4) -->
+      <section class="wp-panel" data-wp-panel="mcq-qa-report" hidden>
+        <div class="wp-card wp-stack">
+          <div class="wp-card-head">
+            <div>
+              <h2 data-i18n="mcq_qa_title">MCQ QA Report</h2>
+              <p class="wp-muted" data-i18n="mcq_qa_desc">Answer key, explanation, difficulty, topic mapping, and duplicate detection across all chapters.</p>
+            </div>
+          </div>
+          <div class="wp-selector-actions wp-stack" style="gap:8px; align-items:flex-start;">
+            <div class="wp-input-icon wp-search-grow" style="min-width:170px; max-width:220px;">
+              <?= adminSvgIcon('search', 'wp-svg wp-svg-sm') ?>
+              <input type="search" id="wpQaSubject" placeholder="Filter by subject (e.g. physics)" />
+            </div>
+            <div class="wp-input-icon wp-search-grow" style="min-width:130px; max-width:180px;">
+              <?= adminSvgIcon('search', 'wp-svg wp-svg-sm') ?>
+              <input type="search" id="wpQaClass" placeholder="Filter by class (e.g. class12)" />
+            </div>
+            <div class="wp-seg" id="wpQaIssueSeg" role="group" aria-label="QA issue filter">
+              <button type="button" class="wp-seg-btn is-active" data-qa-issue="" data-i18n="content_checks_severity_all">All</button>
+              <button type="button" class="wp-seg-btn" data-qa-issue="missing_answer_key" data-i18n="mcq_qa_missing_answer_key">Missing answer key</button>
+              <button type="button" class="wp-seg-btn" data-qa-issue="missing_explanation" data-i18n="mcq_qa_missing_explanation">Missing explanation</button>
+              <button type="button" class="wp-seg-btn" data-qa-issue="missing_difficulty" data-i18n="mcq_qa_missing_difficulty">Missing difficulty</button>
+              <button type="button" class="wp-seg-btn" data-qa-issue="missing_topic" data-i18n="mcq_qa_missing_topic">Missing topic</button>
+              <button type="button" class="wp-seg-btn" data-qa-issue="duplicate_question" data-i18n="mcq_qa_duplicate">Duplicate question</button>
+            </div>
+            <button type="button" id="wpQaRunBtn" class="wp-btn wp-btn-sm wp-btn-primary" data-i18n="mcq_qa_run">
+              <?= adminSvgIcon('refresh', 'wp-svg wp-svg-sm') ?><span>Run QA Report</span>
+            </button>
+          </div>
+          <div id="wpQaSummary" class="wp-grid-4 wp-stack"></div>
+          <div id="wpQaBox" class="wp-stack"></div>
+        </div>
       </section>
 
       <!-- 4. Media & Ebooks Manager -->
@@ -709,13 +849,39 @@ $classOptions = [
           </div>
           <div id="wpRolesMatrix"></div>
         </div>
+
+      <!-- 7.6 Better Search -->
+      <section class="wp-panel" data-wp-panel="search" hidden>
+        <div class="wp-card wp-stack">
+          <div class="wp-card-head">
+            <div>
+              <h2 data-i18n="search_title">Search</h2>
+              <p class="wp-muted" data-i18n="search_desc">Search chapters, MCQs, notices and users with filters and typo tolerance</p>
+            </div>
+          </div>
+          <div class="wp-toolbar wp-search-toolbar">
+            <div class="wp-input-icon wp-search-grow">
+              <?= adminSvgIcon("search", "wp-svg wp-svg-sm") ?>
+              <input type="search" id="wpSearchInput" placeholder="<?= $ADMIN_I18N["en"]["search_placeholder"] ?? "Search chapters, MCQs, notices & users" ?>" data-i18n-placeholder="search_placeholder" />
+            </div>
+            <div class="wp-seg" id="wpSearchFilterSeg" role="group" aria-label="Filter by type">
+              <button type="button" class="wp-seg-btn is-active" data-search-type="all" data-i18n="search_type_all">All</button>
+              <button type="button" class="wp-seg-btn" data-search-type="admin" data-i18n="search_type_admin">Admin</button>
+              <button type="button" class="wp-seg-btn" data-search-type="learner" data-i18n="search_type_learner">Learner</button>
+            </div>
+            <div class="wp-seg" id="wpSearchSubjectSeg" role="group" aria-label="Filter by subject" style="margin-left:12px;">
+              <!-- Subject chips will be populated by JS -->
+            </div>
+          </div>
+          <div id="wpSearchResults" class="wp-feed-list"></div>
+          <div id="wpSearchNoResults" class="wp-muted" hidden data-i18n="search_no_results"></div>
+        </div>
+      </section>
       </section>
 
       <!-- 8. Reports & Moderation -->
       <section class="wp-panel" data-wp-panel="reports" hidden>
         <div class="wp-card wp-selector-actions">
-          <div class="wp-seg" id="wpReportFilterSeg" role="group" aria-label="Report status filter">
-            <button type="button" class="wp-seg-btn is-active" data-report-st="pending" data-i18n="reports_pending">Pending</button>
             <button type="button" class="wp-seg-btn" data-report-st="" data-i18n="users_all_roles">All</button>
             <button type="button" class="wp-seg-btn" data-report-st="approved" data-i18n="reports_approved">Approved</button>
             <button type="button" class="wp-seg-btn" data-report-st="resolved" data-i18n="reports_resolved">Resolved</button>
@@ -727,6 +893,142 @@ $classOptions = [
           </button>
         </div>
         <div id="wpReportsBox" class="wp-stack"></div>
+      </section>
+
+      <!-- 8.5. Bilingual Completeness / Missing-Field Report (sub-phase 7.3) -->
+      <section class="wp-panel" data-wp-panel="bilingual-report" hidden>
+        <div class="wp-card wp-stack">
+          <div class="wp-card-head">
+            <div>
+              <h2 data-i18n="bilingual_title">Bilingual Completeness</h2>
+              <p class="wp-muted" data-i18n="bilingual_desc">EN/HI/UR completion status per chapter, missing-field report, and per-language preview.</p>
+            </div>
+          </div>
+          <div id="wpBilingualBox" class="wp-stack"></div>
+        </div>
+      </section>
+
+      <!-- 8.75. Safe Import & Provenance (sub-phase 7.5) -->
+      <section class="wp-panel" data-wp-panel="import-provenance" hidden>
+        <div class="wp-card wp-stack">
+          <div class="wp-card-head">
+            <div>
+              <h2 data-i18n="import_title">Safe Import &amp; Provenance</h2>
+              <p class="wp-muted" data-i18n="import_desc">Dry-run, row errors, duplicate handling, rollback snapshots, and source/citation provenance for CSV/JSON imports.</p>
+            </div>
+          </div>
+          <div class="wp-grid-2">
+            <div class="wp-card wp-stack">
+              <div class="wp-card-head">
+                <div>
+                  <h3 data-i18n="import_dryrun_title">Dry-Run / Import</h3>
+                  <p class="wp-muted" data-i18n="import_dryrun_desc">Validate rows without writing, then import with rollback snapshot.</p>
+                </div>
+              </div>
+              <form id="wpImportForm" class="wp-stack">
+                <label class="wp-field">
+                  <span data-i18n="import_source">Source</span>
+                  <select id="wpImportSource" required>
+                    <option value="csv" data-i18n="import_source_csv">CSV</option>
+                    <option value="json" data-i18n="import_source_json">JSON</option>
+                  </select>
+                </label>
+                <label class="wp-field">
+                  <span data-i18n="import_target">Target</span>
+                  <select id="wpImportTarget" required>
+                    <option value="chapters" data-i18n="import_target_chapters">Chapters</option>
+                    <option value="mcqs" data-i18n="import_target_mcqs">MCQs</option>
+                    <option value="notices" data-i18n="import_target_notices">Notices</option>
+                  </select>
+                </label>
+                <label class="wp-field">
+                  <span data-i18n="import_class">Class</span>
+                  <input type="text" id="wpImportClass" value="class12" placeholder="class12" />
+                </label>
+                <label class="wp-field">
+                  <span data-i18n="import_subject">Subject</span>
+                  <input type="text" id="wpImportSubject" value="physics" placeholder="physics" />
+                </label>
+                <label class="wp-field">
+                  <span data-i18n="import_chapter">Chapter #</span>
+                  <input type="number" id="wpImportChapter" value="1" min="1" max="200" />
+                </label>
+                <label class="wp-field">
+                  <span data-i18n="import_citation">Source / Citation</span>
+                  <input type="text" id="wpImportCitation" placeholder="e.g. NCERT Physics Class 12, Chapter 1" />
+                </label>
+                <label class="wp-field">
+                  <span data-i18n="import_syllabus">Syllabus Version</span>
+                  <input type="text" id="wpImportSyllabus" placeholder="e.g. 2027-BSEB" />
+                </label>
+                <label class="wp-field">
+                  <span data-i18n="import_last_verified">Last Verified (YYYY-MM-DD)</span>
+                  <input type="text" id="wpImportLastVerified" placeholder="2026-12-28" />
+                </label>
+                <label class="wp-field">
+                  <span data-i18n="import_dup_strategy">Duplicate Handling</span>
+                  <select id="wpImportDupStrategy">
+                    <option value="skip" data-i18n="import_dup_skip">Skip duplicates</option>
+                    <option value="replace" data-i18n="import_dup_replace">Replace duplicates</option>
+                  </select>
+                </label>
+                <label class="wp-field">
+                  <span data-i18n="import_file">Choose CSV/JSON file</span>
+                  <input type="file" id="wpImportFile" accept=".csv,.json,text/csv,application/json" />
+                </label>
+                <label class="wp-field">
+                  <span data-i18n="import_paste">Or paste CSV / JSON content</span>
+                  <textarea id="wpImportText" rows="6" class="wp-code" placeholder='Paste CSV rows with headers, or a JSON array of objects...'></textarea>
+                </label>
+                <div class="wp-row-start" style="gap:8px;">
+                  <button type="button" id="wpImportDryRunBtn" class="wp-btn wp-btn-ghost" data-i18n="import_btn_dryrun">
+                    <?= adminSvgIcon('refresh', 'wp-svg wp-svg-sm') ?><span>Dry-Run</span>
+                  </button>
+                  <button type="button" id="wpImportBtn" class="wp-btn wp-btn-primary" data-i18n="import_btn_import">
+                    <?= adminSvgIcon('save', 'wp-svg wp-svg-sm') ?><span>Import</span>
+                  </button>
+                </div>
+                <p id="wpImportPreview" class="wp-muted"></p>
+              </form>
+            </div>
+            <div class="wp-card wp-stack">
+              <div class="wp-card-head">
+                <div>
+                  <h3 data-i18n="import_results_title">Dry-Run Results</h3>
+                  <p class="wp-muted" data-i18n="import_results_desc">Per-row status: ok / skipped (duplicate) / error with messages.</p>
+                </div>
+              </div>
+              <div id="wpImportSummary" class="wp-grid-4 wp-stack"></div>
+              <div id="wpImportResultsBox" class="wp-stack"></div>
+              <div class="wp-row-end" style="margin-top:8px;">
+                <button type="button" id="wpImportRollbackBtn" class="wp-btn wp-btn-danger" data-i18n="import_btn_rollback" hidden>
+                  <?= adminSvgIcon('undo', 'wp-svg wp-svg-sm') ?><span>Rollback Last Import</span>
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="wp-divider"></div>
+          <div class="wp-card wp-stack">
+            <div class="wp-card-head">
+              <div>
+                <h3 data-i18n="import_provenance_title">Provenance / Import History</h3>
+                <p class="wp-muted" data-i18n="import_provenance_desc">Source, citation, syllabus version, last-verified date, and import actor per batch.</p>
+              </div>
+              <div class="wp-toolbar">
+                <select id="wpProvTargetFilter">
+                  <option value="" data-i18n="import_prov_all">All targets</option>
+                  <option value="chapters" data-i18n="import_target_chapters">Chapters</option>
+                  <option value="mcqs" data-i18n="import_target_mcqs">MCQs</option>
+                  <option value="notices" data-i18n="import_target_notices">Notices</option>
+                </select>
+                <button type="button" id="wpProvLoadBtn" class="wp-btn wp-btn-sm" data-i18n="reports_refresh">
+                  <?= adminSvgIcon('refresh', 'wp-svg wp-svg-sm') ?><span>Refresh</span>
+                </button>
+              </div>
+            </div>
+            <div id="wpProvBox" class="wp-stack"></div>
+          </div>
+        </div>
       </section>
 
       <!-- 9. Appearance & Feature Flags -->
@@ -803,6 +1105,11 @@ $classOptions = [
 
       <section class="wp-panel" data-wp-panel="theme-presets" hidden>
         <div id="wpThemePresetsRoot" class="wp-theme-presets"></div>
+      </section>
+
+      <!-- Custom CSS editor (sub-phase 6.6 — safe customization) -->
+      <section class="wp-panel" data-wp-panel="theme-css" hidden>
+        <div id="wpThemeCssRoot" class="wp-theme-css"></div>
       </section>
 
       <!-- 10. Tools & Backup -->

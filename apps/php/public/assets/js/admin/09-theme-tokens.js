@@ -155,6 +155,26 @@ function renderThemeTokens() {
   );
   themeTokenRoot.appendChild(header);
 
+  // Theme Revisions section
+  var revisions = [];
+  if (themeTokensSource === 'settings' && typeof api === 'function') {
+    // Only load revisions when viewing stored tokens
+    loadThemeTokenRevisions().then(r => {
+      revisions = r;
+      renderThemeTokenRevisionsSection(revisions);
+    }).catch(() => {
+      // revisions unavailable, skip section
+    });
+  } else if (themeTokensSource === 'settings') {
+    // Load immediately if we already have the source
+    loadThemeTokenRevisions().then(r => {
+      revisions = r;
+      renderThemeTokenRevisionsSection(revisions);
+    }).catch(() => {
+      // revisions unavailable, skip section
+    });
+  }
+
   if (themeTokensSource !== 'settings' && themeTokensSource !== 'draft') {
     themeTokenRoot.appendChild(el('div', { class: 'wp-card wp-stack' },
       el('p', { class: 'wp-muted' }, t('theme_tokens_not_saved_yet'))
@@ -576,5 +596,74 @@ async function saveThemeTokens() {
     toast(err && err.message ? err.message : 'Failed to save tokens.', 'error');
   } finally {
     setBtnBusy(btn, false);
+  }
+}
+
+async function loadThemeTokenRevisions() {
+  try {
+    var data = await api('/api/v1/theme/tokens/revisions');
+    return data && data.revisions ? data.revisions : [];
+  } catch (err) {
+    console.error('Failed to load theme token revisions:', err);
+    return [];
+  }
+}
+
+function renderThemeTokenRevisionsSection(revisions) {
+  var revSection = el('div', { class: 'wp-card wp-stack wp-theme-revisions' },
+    el('div', { class: 'wp-card-head' },
+      el('div', null,
+        el('h3', null, t('theme_revisions_title')),
+        el('p', { class: 'wp-muted' }, t('theme_revisions_desc'))
+      )
+    ),
+    el('div', { class: 'wp-revisions-list' },
+      revisions.length === 0
+        ? el('p', { class: 'wp-muted' }, t('theme_revisions_none'))
+        : null
+    ),
+    el('div', { class: 'wp-revision-actions' },
+      revisions.length > 0
+        ? (function () {
+            var buttons = [];
+            revisions.forEach(function (rev, idx) {
+              var date = rev.timestamp ? rev.timestamp.substring(0, 16) : 'unknown date';
+              var actor = rev.actor ? rev.actor.substring(0, 8) : 'admin';
+              buttons.push(el('button', {
+                type: 'button',
+                class: 'wp-btn wp-btn-sm wp-btn-ghost wp-revision-btn',
+                'data-index': idx,
+                title: t('theme_revisions_restore', { date: date, actor: actor }),
+                onclick: (function (i) { return function () { restoreThemeTokenRevision(i); }; })(idx)
+              },
+                el('svg', { class: 'wp-svg wp-svg-xs', width: '1em', height: '1em', viewBox: '0 0 24 24' },
+                  el('path', { fill: 'currentColor', d: 'M19 13h-6v6h-2v-6H5c-1.1 0-2 .9-2 2v6h6v-4h2v4h4v-6h2zM7 3v2h10V3H7zM7 9v2h10V9H7zM7 15v2h10v-2H7z'})
+                )
+              ));
+            });
+            el('div', { class: 'wp-toolbar' }, buttons);
+          })()
+        : null
+    )
+  );
+  themeTokenRoot.appendChild(revSection);
+}
+
+function restoreThemeTokenRevision(index) {
+  if (confirm(t('theme_revisions_restore_confirm'))) {
+    api('/api/v1/theme/tokens/restore-revision', { method: 'POST', body: { index: index } })
+      .then(function (response) {
+        if (response && response.ok) {
+          themeTokensValues = response.tokens;
+          themeTokensSource = 'draft';
+          toast(t('theme_revisions_restored'), 'ok');
+          renderThemeTokens();
+        } else {
+          toast(response && response.message ? response.message : t('theme_revisions_restore_failed'), 'error');
+        }
+      })
+      .catch(function (err) {
+        toast(err && err.message ? err.message : t('theme_revisions_restore_failed'), 'error');
+      });
   }
 }

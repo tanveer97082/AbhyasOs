@@ -12,8 +12,10 @@ use App\Support\BuilderSchema;
 use App\Support\Catalog;
 use App\Support\Http;
 use App\Support\NotesRepository;
+use App\Support\ThemeCss;
 use App\Support\ThemePresets;
 use App\Support\ThemeTokens;
+use InvalidArgumentException;
 use PDO;
 
 /**
@@ -55,6 +57,8 @@ final class AdminApiController
             'theme/presets/publish',
             'theme/presets/import',
             'theme/presets/export',
+            'theme/css',
+            'theme/css/publish',
         ];
         $isAllowedWrite = in_array($resource, $writeResources, true) && in_array($method, ['POST', 'PUT'], true);
         if ($method !== 'GET' && !$isAllowedWrite) {
@@ -77,6 +81,9 @@ final class AdminApiController
             $resource === 'theme/tokens/reset-draft' => $this->themeTokensResetDraft(),
             $resource === 'theme/tokens/revisions' => $this->themeTokenRevisions(),
             $resource === 'theme/tokens/restore-revision' => $this->themeTokenRestoreRevision(),
+            $resource === 'theme/css' => $method === 'GET' ? $this->themeCss() : $this->themeCssSave(),
+            $resource === 'theme/css/publish' => $this->themeCssPublish(),
+            $resource === 'theme/css/schema' => $this->themeCssSchema(),
             $resource === 'builder' => $method === 'GET' ? $this->builder() : $this->builder_save(),
             $resource === 'builder/schema' => $method === 'GET' ? $this->builderSchema() : Http::error('Method not allowed. Use GET.', 405),
             $resource === 'theme/presets' => match (true) {
@@ -133,10 +140,17 @@ final class AdminApiController
                 ['path' => '/api/v1/theme/presets/publish', 'method' => 'POST|PUT', 'auth' => 'requireCan(settings.save) — manage_options', 'body' => '{ presetId }', 'description' => 'Promote the preset\'s tokens to the published theme (theme_tokens) and clear its draft.'],
                 ['path' => '/api/v1/theme/presets/import', 'method' => 'POST|PUT', 'auth' => 'requireCan(settings.save) — manage_options', 'body' => '{ json }', 'description' => 'Import a preset from a JSON blob (validated/sanitized/migrated)'],
                 ['path' => '/api/v1/theme/presets/export', 'method' => 'GET|POST|PUT', 'auth' => 'requireCan(settings.read) — manage_options', 'description' => 'Export a preset JSON for download.'],
+                // Theme tokens (GET supports ?published=1 — Phase 6.7)
+                ['path' => '/api/v1/theme/tokens', 'method' => 'GET', 'auth' => 'requireCan(settings.read) — manage_options', 'filters' => ['published=1 — published only, skip draft (Phase 6.7)'], 'description' => 'Get design tokens (draft when one exists, else published, else bundled defaults; ?published=1 forces published). Returns {ok, source, version, groups, tokens}'],
                 // Theme token revisions (Phase 6.5)
                 ['path' => '/api/v1/theme/tokens/revisions', 'method' => 'GET', 'auth' => 'requireCan(settings.read) — manage_options', 'filters' => [], 'description' => 'List all saved theme token revisions'],
                 ['path' => '/api/v1/theme/tokens/restore-revision', 'method' => 'POST|PUT', 'auth' => 'requireCan(settings.save) — manage_options', 'body' => '{ index }', 'description' => 'Restore a theme token revision by index; sets as new draft'],
-                ['path' => '/api/v1/theme/tokens/publish', 'method' => 'POST|PUT', 'auth' => 'requireCan(settings.save) — manage_options', 'body' => '{ }', 'description' => 'Publish theme tokens; creates a revision before overwriting'],
+                ['path' => '/api/v1/theme/tokens/publish', 'method' => 'POST|PUT', 'auth' => 'requireCan(settings.save) — manage_options', 'body' => '{ }', 'description' => 'Publish theme tokens; creates a revision before overwriting; also promotes a pending custom CSS draft'],
+                // Custom CSS (Phase 6.6)
+                ['path' => '/api/v1/theme/css', 'method' => 'GET', 'auth' => 'requireCan(settings.read) — manage_options', 'filters' => ['published=1 — published only, skip draft (Phase 6.7)'], 'description' => 'Get custom CSS (draft when one exists, else published; ?published=1 forces published). Returns {ok, css, source, sizeBytes, maxBytes}'],
+                ['path' => '/api/v1/theme/css', 'method' => 'POST|PUT', 'auth' => 'requireCan(settings.save) — manage_options', 'body' => '{ css }', 'description' => 'Validate, sanitize and persist custom CSS as a draft (max 10 KB; @import/javascript:/expression()/-moz-binding rejected; !important stripped). Returns {ok, css, sizeBytes, source}'],
+                ['path' => '/api/v1/theme/css/publish', 'method' => 'POST|PUT', 'auth' => 'requireCan(settings.save) — manage_options', 'body' => '{ }', 'description' => 'Promote the custom CSS draft to the published theme_custom_css (revision created). Returns {ok, published, css, sizeBytes}'],
+                ['path' => '/api/v1/theme/css/schema', 'method' => 'GET', 'auth' => 'requireCan(settings.read) — manage_options', 'filters' => [], 'description' => 'Get the custom CSS constraints descriptor (max bytes, blocked patterns, allowed at-rules)'],
             ],
         ]);
     }
@@ -1124,13 +1138,19 @@ final class AdminApiController
 
     /**
      * GET /api/v1/theme/tokens — returns draft if present else published else defaults.
+     *
+     * Phase 6.7: ?published=1 skips the draft and returns the published
+     * theme_tokens only (falling back to the bundled defaults when nothing is
+     * published) — the same source the portal emits in views/layout.php and
+     * the builder preview applies to its canvas.
      */
     public function themeTokens(): never
     {
         RoleMiddleware::requireCan('settings.read');
+        $publishedOnly = isset($_GET['published']) && (string) $_GET['published'] !== '0';
         $pdo = Database::pdo();
         $map = $this->readSiteSettingsMap($pdo, ['theme_tokens_draft', 'theme_tokens']);
-        $hasDraft = isset($map['theme_tokens_draft']);
+        $hasDraft = !$publishedOnly && isset($map['theme_tokens_draft']);
         $source = $hasDraft ? 'draft' : (isset($map['theme_tokens']) ? 'published' : 'defaults');
         $raw = $hasDraft ? $map['theme_tokens_draft'] : ($map['theme_tokens'] ?? '');
         $decoded = $raw !== '' ? json_decode($raw, true) : null;
@@ -1192,7 +1212,10 @@ final class AdminApiController
     /**
      * POST|PUT /api/v1/theme/tokens/publish — publish theme tokens.
      * Creates a revision before overwriting theme_tokens, then publishes.
-     * Body empty; audit theme.presets_publish.
+     * Phase 6.6: also promotes a pending custom CSS draft (theme_custom_css_draft)
+     * to the published theme_custom_css, revisioning the previous CSS first.
+     * Body empty; audit theme.presets_publish (+ theme.css_publish when a CSS
+     * draft was promoted).
      */
     public function themeTokensPublish(): never
     {
@@ -1227,13 +1250,68 @@ final class AdminApiController
             }
         }
         $pdo->prepare('DELETE FROM site_settings WHERE setting_key = :k')->execute([':k' => 'theme_tokens_draft']);
+
+        // Phase 6.6: promote a pending custom CSS draft alongside the tokens.
+        // The CSS draft (theme_custom_css_draft) becomes the published
+        // theme_custom_css; the previously published CSS is revisioned first.
+        $cssPromoted = $this->promoteCustomCssDraft($pdo, $actor);
+
         // Audit the publish action (now includes revision creation)
         $auditDetails = [];
         if (!empty($currentTokens)) {
             $auditDetails['revisionCreated'] = true;
         }
+        if ($cssPromoted) {
+            $auditDetails['customCssPublished'] = true;
+        }
         AuditLogger::record($actor, 'theme.presets_publish', 'settings', 'theme_tokens', $auditDetails, null, 'published with revision');
-        Http::json(['ok' => true, 'published' => true]);
+        Http::json(['ok' => true, 'published' => true, 'customCssPublished' => $cssPromoted]);
+    }
+
+    /**
+     * Promote the custom CSS draft (theme_custom_css_draft) to the published
+     * theme_custom_css, revisioning the previous published CSS first.
+     *
+     * Shared by POST /api/v1/theme/css/publish and the theme tokens publish
+     * flow. Returns true when a draft was promoted, false when there was
+     * nothing to promote.
+     */
+    private function promoteCustomCssDraft(PDO $pdo, array $actor): bool
+    {
+        $map = $this->readSiteSettingsMap($pdo, [ThemeCss::getCssDraftStorageKey(), ThemeCss::getCssStorageKey()]);
+        $draft = $map[ThemeCss::getCssDraftStorageKey()] ?? null;
+        if ($draft === null) {
+            return false;
+        }
+
+        // Revision the current published CSS before overwriting it.
+        $currentCss = $map[ThemeCss::getCssStorageKey()] ?? '';
+        if ($currentCss !== '') {
+            ThemeCss::createRevision($currentCss);
+        }
+
+        // Re-validate + sanitize the draft defensively before promoting.
+        $validation = ThemeCss::validateCss($draft);
+        if (!$validation['valid']) {
+            // Drop an unsafe draft rather than promoting it.
+            $pdo->prepare('DELETE FROM site_settings WHERE setting_key = :k')->execute([':k' => ThemeCss::getCssDraftStorageKey()]);
+            return false;
+        }
+        try {
+            $clean = ThemeCss::sanitizeCss($draft);
+        } catch (InvalidArgumentException $e) {
+            $pdo->prepare('DELETE FROM site_settings WHERE setting_key = :k')->execute([':k' => ThemeCss::getCssDraftStorageKey()]);
+            return false;
+        }
+
+        $this->upsertSiteSetting($pdo, ThemeCss::getCssStorageKey(), $clean);
+        $pdo->prepare('DELETE FROM site_settings WHERE setting_key = :k')->execute([':k' => ThemeCss::getCssDraftStorageKey()]);
+
+        AuditLogger::record($actor, 'theme.css_publish', 'settings', ThemeCss::getCssStorageKey(), [
+            'sizeBytes' => strlen($clean),
+        ], null, 'custom CSS published');
+
+        return true;
     }
 
     /**
@@ -1296,6 +1374,124 @@ final class AdminApiController
         AuditLogger::record($actor, 'theme.tokens_restore_revision', 'settings', 'theme_tokens_draft', $auditDetails, null, 'theme token revision restored: index ' . (int) $index);
 
         Http::json(['ok' => true, 'tokens' => $tokens]);
+    }
+
+    /**
+     * GET /api/v1/theme/css — custom CSS (Phase 6.6, safe customization).
+     * settings.read; returns the draft when one exists, else the published
+     * theme_custom_css (empty string when neither exists).
+     * Returns {ok, css, source, sizeBytes, maxBytes}.
+     *
+     * Phase 6.7: ?published=1 skips the draft and returns the published
+     * theme_custom_css only (empty string when nothing is published) — the
+     * same source the portal emits in views/layout.php and the builder
+     * preview applies to its canvas.
+     */
+    public function themeCss(): never
+    {
+        RoleMiddleware::requireCan('settings.read');
+        $publishedOnly = isset($_GET['published']) && (string) $_GET['published'] !== '0';
+        $pdo = Database::pdo();
+        $map = $this->readSiteSettingsMap($pdo, [ThemeCss::getCssDraftStorageKey(), ThemeCss::getCssStorageKey()]);
+        // A draft row exists once the editor has saved (even an empty string —
+        // the Reset flow saves an empty draft), so existence drives the source.
+        $hasDraft = !$publishedOnly && isset($map[ThemeCss::getCssDraftStorageKey()]);
+        $hasPublished = isset($map[ThemeCss::getCssStorageKey()]) && $map[ThemeCss::getCssStorageKey()] !== '';
+        $source = $hasDraft ? 'draft' : ($hasPublished ? 'published' : 'none');
+        $css = $hasDraft ? $map[ThemeCss::getCssDraftStorageKey()] : ($map[ThemeCss::getCssStorageKey()] ?? '');
+
+        Http::json([
+            'ok' => true,
+            'css' => $css,
+            'source' => $source,
+            'sizeBytes' => strlen($css),
+            'maxBytes' => ThemeCss::MAX_CSS_BYTES,
+        ]);
+    }
+
+    /**
+     * GET /api/v1/theme/css/schema — custom CSS constraints descriptor.
+     * settings.read; returns {ok, schema} with maxBytes, blocked patterns and
+     * allowed at-rules so the web editor can mirror validation locally.
+     */
+    public function themeCssSchema(): never
+    {
+        RoleMiddleware::requireCan('settings.read');
+        Http::json(['ok' => true, 'schema' => ThemeCss::descriptor()]);
+    }
+
+    /**
+     * POST|PUT /api/v1/theme/css — save custom CSS as a draft.
+     * settings.save; body { css }; validates (422 with {path, code, message}
+     * details on invalid/unsafe input), sanitizes, persists to
+     * theme_custom_css_draft, audits theme.css_save.
+     * Returns {ok, css, sizeBytes, source, maxBytes}.
+     */
+    public function themeCssSave(): never
+    {
+        $actor = RoleMiddleware::requireCan('settings.save');
+        $pdo = Database::pdo();
+        $body = Http::jsonBody();
+        $css = $body['css'] ?? null;
+        if (!is_string($css)) {
+            Http::error('Invalid or missing "css" string in request body.', 422, [
+                ['path' => 'css', 'code' => 'missing', 'message' => 'css must be a string.'],
+            ]);
+        }
+
+        $validation = ThemeCss::validateCss($css);
+        if (!$validation['valid']) {
+            Http::error('Invalid custom CSS.', 422, array_values($validation['details']));
+        }
+
+        try {
+            $clean = ThemeCss::sanitizeCss($css);
+        } catch (InvalidArgumentException $e) {
+            Http::error('Invalid custom CSS.', 422, [
+                ['path' => 'css', 'code' => 'unsafe', 'message' => $e->getMessage()],
+            ]);
+        }
+
+        $this->upsertSiteSetting($pdo, ThemeCss::getCssDraftStorageKey(), $clean);
+        AuditLogger::record($actor, 'theme.css_save', 'settings', ThemeCss::getCssDraftStorageKey(), [
+            'sizeBytes' => strlen($clean),
+        ], null, 'custom CSS draft saved');
+
+        Http::json([
+            'ok' => true,
+            'css' => $clean,
+            'sizeBytes' => strlen($clean),
+            'source' => 'draft',
+            'maxBytes' => ThemeCss::MAX_CSS_BYTES,
+        ]);
+    }
+
+    /**
+     * POST|PUT /api/v1/theme/css/publish — promote the custom CSS draft to the
+     * published theme_custom_css (previous published CSS is revisioned).
+     * settings.save; body { }; audits theme.css_publish (via
+     * promoteCustomCssDraft); returns {ok, published, css, sizeBytes}.
+     */
+    public function themeCssPublish(): never
+    {
+        $actor = RoleMiddleware::requireCan('settings.save');
+        $pdo = Database::pdo();
+
+        $promoted = $this->promoteCustomCssDraft($pdo, $actor);
+        if (!$promoted) {
+            Http::error('No custom CSS draft to publish.', 409, [
+                ['path' => 'css', 'code' => 'no_draft', 'message' => 'No custom CSS draft to publish.'],
+            ]);
+        }
+
+        $map = $this->readSiteSettingsMap($pdo, [ThemeCss::getCssStorageKey()]);
+        $css = $map[ThemeCss::getCssStorageKey()] ?? '';
+        Http::json([
+            'ok' => true,
+            'published' => true,
+            'css' => $css,
+            'sizeBytes' => strlen($css),
+        ]);
     }
 
     /**

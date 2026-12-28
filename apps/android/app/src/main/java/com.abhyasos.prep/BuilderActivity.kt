@@ -291,6 +291,7 @@ class BuilderActivity : AppCompatActivity() {
             }
             setImageResource(android.R.drawable.ic_menu_gallery)
             setColorFilter(Color.GRAY)
+            contentDescription = b.props["alt"] ?: "Image placeholder"
         }
         val src = b.props["src"] ?: ""
         if (src.isNotBlank()) {
@@ -371,6 +372,7 @@ class BuilderActivity : AppCompatActivity() {
                 layoutParams = LinearLayout.LayoutParams(80, 80)
                 setImageResource(android.R.drawable.ic_menu_gallery)
                 setColorFilter(Color.GRAY)
+                contentDescription = "Card image placeholder"
             }
             inner.addView(iv)
         }

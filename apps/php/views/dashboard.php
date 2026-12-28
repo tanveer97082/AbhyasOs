@@ -42,6 +42,24 @@ $subjectCount = count($subjects);
   </div>
 </section>
 
+<!-- Continue Learning (Phase 8.4) -->
+<section class="section" id="dashContinueSection" hidden>
+  <div class="section-head">
+    <h2 data-i18n="continueLearning">Continue Learning</h2>
+    <a class="btn btn-ghost btn-sm" href="/notes" data-i18n="openNotes">Open Notes Reader</a>
+  </div>
+  <div class="card stack continue-card" id="dashContinueCard">
+    <div id="dashContinueEmpty" class="empty-state muted" data-i18n="continueEmpty">No recent chapter. Start reading from Notes.</div>
+    <div id="dashContinueContent" hidden>
+      <div class="continue-meta" id="dashContinueMeta"></div>
+      <div class="actions no-print" style="margin-top:8px;">
+        <a class="btn btn-sm btn-primary" id="dashContinueBtn" data-i18n="resumeChapter">Resume Chapter</a>
+        <a class="btn btn-sm btn-ghost" href="/notes" data-i18n="openNotes">Open Notes Reader</a>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="section">
   <div class="section-head">
     <!-- Mobile: horizontally scrollable pill strip; hidden select kept for JS -->

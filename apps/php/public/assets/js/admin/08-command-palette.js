@@ -6,6 +6,7 @@
 const CMD_PALETTE_TARGETS = [
   { id: 'dashboard', icon: 'dashboard', hint: 'Admin home' },
   { id: 'chapters', icon: 'chapters', hint: 'Content · Notes' },
+  { id: 'search', icon: 'search', hint: 'Search all content' },
   { id: 'users', icon: 'users', hint: 'Community · Roles' },
   { id: 'settings', icon: 'settings', hint: 'System' },
   { id: 'feeds', icon: 'feeds', hint: 'Content · Notices' },

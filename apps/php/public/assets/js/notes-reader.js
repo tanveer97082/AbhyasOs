@@ -1222,6 +1222,23 @@
       } catch (_e) { /* keep defaults */ }
     }
 
+    // Phase 8.4: remember where the learner left off so the dashboard can offer a continue entry.
+    function saveContinuePosition() {
+      if (!lastChapterData) return;
+      const ch = lastChapterData.chapter || {};
+      const pos = {
+        classId: cls.value,
+        subjectId: subj.value,
+        chapterId: chSel.value || '1',
+        chapterTitle: ch.titleEnglish || ch.titleHindi || `Chapter ${chSel.value || '1'}`,
+        subjectHindi: subj.options[subj.selectedIndex]?.textContent || subj.value,
+        lang: medium,
+        scroll: window.scrollY,
+        ts: Date.now()
+      };
+      try { localStorage.setItem('abhyas_continue', JSON.stringify(pos)); } catch { /* ignore */ }
+    }
+
     async function loadChapter() {
       if (chapterAbort) chapterAbort.abort();
       chapterAbort = new AbortController();
@@ -1245,6 +1262,7 @@
         const data = await api(`/api/chapter?${qs.toString()}`, { signal });
         if (signal.aborted) return;
         lastChapterData = data;
+        saveContinuePosition();
         lastChapterLang = reqLang;
         activeTopicIdx = 0;
         activeChapterTab = 'fullnotes';
@@ -1339,6 +1357,25 @@
         setStatus('notesStatus', err.message, 'error');
       }
     });
+
+    // Keep the resume position fresh as the learner reads (scroll + chapter).
+    let continueSaveTimer = null;
+    function saveContinuePositionNow() {
+      if (!lastChapterData) return;
+      try {
+        const pos = JSON.parse(localStorage.getItem('abhyas_continue') || '{}');
+        pos.scroll = window.scrollY;
+        pos.ts = Date.now();
+        localStorage.setItem('abhyas_continue', JSON.stringify(pos));
+      } catch { /* ignore */ }
+    }
+    const saveContinueOnScroll = () => {
+      if (!lastChapterData) return;
+      if (continueSaveTimer) clearTimeout(continueSaveTimer);
+      continueSaveTimer = setTimeout(saveContinuePositionNow, 800);
+    };
+    window.addEventListener('scroll', saveContinueOnScroll, { passive: true });
+    document.addEventListener('visibilitychange', saveContinuePositionNow);
 
     (async () => {
       await refreshSubjectsForClass(urlSubj);

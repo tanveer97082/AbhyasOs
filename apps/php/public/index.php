@@ -210,6 +210,9 @@ if ($path === '/api' || str_starts_with($path, '/api/')) {
 
         // Moderation Reports (user submission)
         $method === 'POST' && $path === '/api/reports/submit' => (new AdminController())->submitReport(),
+        $method === 'GET' && $path === '/api/reports/mine' => (new AdminController())->myReports(),
+        // User's own reports - reporter can check status
+        $method === 'GET' && $path === '/api/reports/my' => (new AdminController())->myReports(),
 
         // Admin Core, Helpdesk & Reports (capability-enforced)
         $method === 'GET' && $path === '/api/admin/overview' => (new AdminController())->overview(),
@@ -259,6 +262,19 @@ if ($path === '/api' || str_starts_with($path, '/api/')) {
         $method === 'GET' && $path === '/api/admin/content/chapter-revisions' => (new CmsController())->chapterRevisions(),
         $method === 'POST' && $path === '/api/admin/content/chapter-restore' => (new CmsController())->chapterRestore(),
         $method === 'GET' && $path === '/api/admin/content/checks' => (new AdminController())->contentChecks(),
+        // Phase 7.3 — Bilingual completeness / missing-field report (EN/HI/UR)
+        $method === 'GET' && $path === '/api/admin/content/bilingual-report' => (new AdminController())->contentBilingualReport(),
+        // Phase 7.2 — Review workflow (draft → in-review → approved → published, reviewers, comments, scheduling)
+        $method === 'POST' && $path === '/api/admin/content/chapter-review' => (new CmsController())->chapterReview(),
+        // Phase 7.4 — Question bank QA (answer key, explanation, difficulty, topic mapping, duplicates, approve/reject)
+        $method === 'GET' && $path === '/api/admin/content/mcqs/qa-report' => (new AdminController())->contentMcqQaReport(),
+        $method === 'POST' && $path === '/api/admin/content/mcqs/qa-action' => (new AdminController())->contentMcqQaAction(),
+        // Phase 7.5 — Safe imports & provenance (dry-run, import, rollback, provenance)
+        $method === 'POST' && $path === '/api/admin/content/import-dry-run' => (new AdminController())->contentImportDryRun(),
+        $method === 'POST' && $path === '/api/admin/content/import' => (new AdminController())->contentImport(),
+        $method === 'POST' && $path === '/api/admin/content/import-rollback' => (new AdminController())->contentImportRollback(),
+        $method === 'GET' && $path === '/api/admin/content/provenance' => (new AdminController())->contentProvenance(),
+        $method === 'GET' && $path === '/api/search' => (new AdminController())->contentSearch(),
 
         default => Http::error('API endpoint not found.', 404),
     };

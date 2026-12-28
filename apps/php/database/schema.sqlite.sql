@@ -208,6 +208,25 @@ CREATE TABLE IF NOT EXISTS site_settings (
   updated_at        TEXT NOT NULL DEFAULT (datetime('now'))
 );
 
+-- Phase 7.5: Import batches & provenance tracking (source, citation, syllabus version, last-verified, rollback snapshot)
+CREATE TABLE IF NOT EXISTS imports (
+  id              INTEGER PRIMARY KEY AUTOINCREMENT,
+  target          TEXT NOT NULL CHECK (target IN ('chapters', 'mcqs', 'notices')),
+  source          TEXT NOT NULL CHECK (source IN ('csv', 'json')),
+  citation        TEXT NULL,
+  syllabus_version TEXT NULL,
+  last_verified   TEXT NULL,
+  imported_at     TEXT NOT NULL DEFAULT (datetime('now')),
+  imported_by     INTEGER NOT NULL,
+  snapshot_id     TEXT NOT NULL,
+  row_count       INTEGER NOT NULL DEFAULT 0,
+  error_count     INTEGER NOT NULL DEFAULT 0,
+  details_json    TEXT NULL,
+  FOREIGN KEY (imported_by) REFERENCES users(id) ON DELETE SET NULL
+);
+CREATE INDEX IF NOT EXISTS idx_imports_target ON imports(target, imported_at);
+CREATE INDEX IF NOT EXISTS idx_imports_snapshot ON imports(snapshot_id);
+
 -- Student profile extension (avatar, Bihar district, target exam, daily goal, etc.)
 CREATE TABLE IF NOT EXISTS user_profiles (
   id              INTEGER PRIMARY KEY AUTOINCREMENT,

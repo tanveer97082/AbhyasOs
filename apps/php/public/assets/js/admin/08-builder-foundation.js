@@ -901,6 +901,83 @@
     });
   }
 
+  // ---- Published theme consistency (Phase 6.7) ----
+  // The builder canvas previews the same published theme the portal emits in
+  // views/layout.php: published design tokens (site_settings.theme_tokens) as
+  // --tt-* custom properties scoped to the canvas, and the published custom
+  // CSS (site_settings.theme_custom_css) scoped to the canvas as well, so the
+  // admin chrome is never touched. Both come from the published source only
+  // (?published=1) — drafts stay in the theme panels. Fallbacks match the
+  // portal: no stored tokens → bundled defaults; no published CSS → no
+  // overlay. The theme publish flows call refreshBuilderPublishedTheme() so
+  // the canvas stays in sync after a publish.
+
+  var BUILDER_THEME_VARS_STYLE_ID = 'wp-builder-theme-vars';
+  var BUILDER_THEME_CSS_STYLE_ID = 'wp-builder-published-theme';
+
+  function builderTokensToVarsCss(groups) {
+    var css = '';
+    for (var gkey in groups) {
+      if (!Object.prototype.hasOwnProperty.call(groups, gkey)) continue;
+      var group = groups[gkey];
+      if (!group || typeof group !== 'object') continue;
+      for (var tkey in group) {
+        if (!Object.prototype.hasOwnProperty.call(group, tkey)) continue;
+        css += '--tt-' + gkey + '-' + tkey + ': ' + String(group[tkey] || '') + '; ';
+      }
+    }
+    return '#wpBuilderCanvas { ' + css + '}';
+  }
+
+  function injectBuilderThemeStyle(styleId, cssText) {
+    var canvas = refs.canvas;
+    if (!canvas) return;
+    // Styles live on the canvas wrapper, not the canvas itself: renderCanvas()
+    // clears the canvas children on every re-render. Scoping is by the
+    // #wpBuilderCanvas id selector, so placement does not matter.
+    var host = canvas.parentNode || canvas;
+    var existing = host.querySelector('#' + styleId);
+    if (existing) existing.remove();
+    if (!cssText) return;
+    var style = document.createElement('style');
+    style.id = styleId;
+    style.textContent = cssText;
+    host.appendChild(style);
+  }
+
+  function applyPublishedThemeToCanvas() {
+    var canvas = refs.canvas;
+    if (!canvas) return;
+
+    // Published tokens → --tt-* custom properties scoped to the canvas.
+    api('/api/v1/theme/tokens?published=1').then(function (data) {
+      var groups = data && data.groups ? data.groups : {};
+      injectBuilderThemeStyle(BUILDER_THEME_VARS_STYLE_ID, builderTokensToVarsCss(groups));
+    }).catch(function () {
+      // Tokens unavailable — canvas falls back to the bundled defaults.
+    });
+
+    // Published custom CSS → scoped to the canvas (same scoper as the theme
+    // CSS preview in 14-theme-css.js). Without the scoper we skip injection
+    // rather than apply unscoped CSS to the whole admin.
+    api('/api/v1/theme/css?published=1').then(function (data) {
+      var css = data && typeof data.css === 'string' ? String(data.css).trim() : '';
+      if (css === '') {
+        injectBuilderThemeStyle(BUILDER_THEME_CSS_STYLE_ID, '');
+        return;
+      }
+      if (typeof themeCssScopeForPreview !== 'function' || typeof themeCssStripComments !== 'function') return;
+      var scoped = themeCssScopeForPreview(themeCssStripComments(css), '#wpBuilderCanvas');
+      injectBuilderThemeStyle(BUILDER_THEME_CSS_STYLE_ID, scoped);
+    }).catch(function () {
+      // Custom CSS unavailable — no overlay (bundled defaults apply).
+    });
+  }
+
+  // Exposed so the theme publish flows (10-theme-preview.js, 12-theme-presets.js,
+  // 14-theme-css.js) can refresh the canvas after a successful publish.
+  window.refreshBuilderPublishedTheme = applyPublishedThemeToCanvas;
+
   // ---- Public entry ----
   window.initBuilder = function () {
     if (builderState.isMounted) return;
@@ -910,6 +987,7 @@
     renderAll();
     if (!restored) fetchServerLayout();
     startServerAutosave();
+    applyPublishedThemeToCanvas();
     builderState.isMounted = true;
     showToast(t('builder_title') + ' loaded.', 'ok', { dismissMs: 1500 });
   };

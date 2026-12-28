@@ -13,7 +13,7 @@
 
   --wp-text: #0f172a;
   --wp-text-secondary: #334155;
-  --wp-muted: #64748b;
+  --wp-muted: #5b7185;
 
   --wp-primary: #2271b1;
   --wp-primary-hover: #135e96;
@@ -265,7 +265,7 @@ body.wp-body {
 .wp-dash-pending-count {
   position: absolute; top: 10px; right: 56px;
   font-size: 11px; font-weight: 600; padding: 2px 8px; border-radius: 10px;
-  background: #fff3cd; color: #8a6d1b; border: 1px solid #e0c366;
+  background: #fff3cd; color: #7f5a10; border: 1px solid #e0c366;
 }
 .is-dragging { opacity: 0.6; border: 2px dashed var(--wp-border); }
 
@@ -1332,6 +1332,14 @@ input[type="color"].wp-token-input { width: 34px; height: 38px; padding: 0; bord
 .wp-theme-preview-frame--mobile { width: 375px; }
 .wp-theme-dirty-hint { font-size: 12.5px; }
 
+/* ---- Custom CSS panel (sub-phase 6.6 — safe customization) ---- */
+.wp-row-between { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+.wp-theme-css-textarea { width: 100%; min-height: 280px; resize: vertical; background: var(--wp-surface-sub, #f8fafc); }
+.wp-theme-css-size { font-size: 12px; font-weight: 700; color: var(--wp-muted, #64748b); white-space: nowrap; }
+.wp-theme-css-size.is-over, #wpThemeCssSizeMirror.is-over { color: var(--wp-danger); }
+.wp-theme-css-preview { border: 1px solid var(--wp-border-strong, #e2e8f0); border-radius: var(--wp-radius-lg, 14px); overflow: hidden; background: #ffffff; }
+.wp-theme-css-preview .tp-page { min-height: 340px; }
+
 /* Preview page shell (renders with --tt-* vars applied on .tp-page) */
 .tp-page { background: var(--tt-color-bg, #f8fafc); color: var(--tt-color-ink, #0f172a); font-family: var(--tt-typography-font-family-body, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif); font-size: var(--tt-typography-font-scale-base, 1rem); line-height: var(--tt-typography-line-height, 1.5); min-height: 100%; display: flex; flex-direction: column; }
 
@@ -1416,3 +1424,67 @@ input[type="color"].wp-token-input { width: 34px; height: 38px; padding: 0; bord
 .wp-preset-import-export .wp-btn { flex: 1; }
 .wp-preset-chip { display: inline-flex; padding: 2px 8px; border: 1px solid var(--tt-color-border, #e2e8f0); border-radius: 999px; background: var(--tt-color-surface-subtle, #f1f5f9); color: var(--tt-color-ink-2, #334155); font-size: 0.8125rem; margin-right: 4px; margin-bottom: 4px; }
 .wp-preset-type { color: var(--tt-color-muted, #64748b); font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 8px; }
+
+/* ========================================================================
+   Phase 8.3 — Urdu RTL support
+   Mirrors layout for right-to-left languages and loads the Urdu font.
+   ======================================================================== */
+
+/* Urdu font (Noto Nastaliq Urdu, bundled WOFF2) */
+@font-face {
+  font-family: 'Noto Nastaliq Urdu';
+  src: url('/assets/fonts/NotoNastaliqUrdu.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Base RTL direction + language-aware font */
+[dir="rtl"] {
+  direction: rtl;
+  text-align: right;
+}
+[dir="rtl"] body { font-family: 'Noto Nastaliq Urdu', var(--wp-font); }
+
+/* Flip text alignment */
+[dir="rtl"] .wp-menu-item,
+[dir="rtl"] .wp-field > span,
+[dir="rtl"] .wp-switch-row div,
+[dir="rtl"] .wp-card-head,
+[dir="rtl"] .wp-selector-actions,
+[dir="rtl"] .wp-row-end,
+[dir="rtl"] .wp-row-start,
+[dir="rtl"] .wp-toolbar,
+[dir="rtl"] .wp-seg,
+[dir="rtl"] .wp-pagination,
+[dir="rtl"] .wp-modal-foot,
+[dir="rtl"] .wp-tabular,
+[dir="rtl"] .wp-breadcrumb,
+[dir="rtl"] .wp-menu-label,
+[dir="rtl"] .wp-btn { text-align: right; }
+
+/* Flip logical spacing (start <-> end) for RTL */
+[dir="rtl"] .wp-field { align-items: flex-end; }
+[dir="rtl"] .wp-card-head { align-items: flex-end; }
+[dir="rtl"] .wp-selector-actions { align-items: flex-end; }
+[dir="rtl"] .wp-row-end { justify-content: flex-start; }
+[dir="rtl"] .wp-row-start { justify-content: flex-end; }
+[dir="rtl"] .wp-toolbar { justify-content: flex-end; }
+[dir="rtl"] .wp-seg { flex-direction: row-reverse; }
+[dir="rtl"] .wp-pagination { flex-direction: row-reverse; }
+[dir="rtl"] .wp-modal-foot { flex-direction: row-reverse; }
+
+/* Numeric/table columns keep right alignment in RTL too (they are inherently right-aligned) */
+[dir="rtl"] .wp-table td.wp-num-col,
+[dir="rtl"] .wp-table th.wp-num-col { text-align: left; }
+
+/* Sidebar & nav mirroring */
+[dir="rtl"] #wpSidebar { left: auto; right: 0; transform: translatex(100%); }
+[dir="rtl"] #wpSidebar.is-open { transform: translatex(0); }
+[dir="rtl"] .wp-sidebar-backdrop { left: auto; right: 0; }
+
+/* Ensure scrollbars and overlays respect RTL */
+[dir="rtl"] .wp-main { direction: rtl; }
+
+/* Urdu-specific: increase line height slightly for Nastaliq readability */
+[dir="rtl"] .wp-body { line-height: 1.7; }

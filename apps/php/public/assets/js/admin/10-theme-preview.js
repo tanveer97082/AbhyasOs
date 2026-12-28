@@ -191,6 +191,8 @@ async function publishThemePreview() {
     renderThemeTokens();
     applyThemePreview(themeTokensValues);
     syncThemePreviewDirty();
+    // Phase 6.7: keep the builder canvas in sync with the newly published theme.
+    if (typeof window.refreshBuilderPublishedTheme === 'function') window.refreshBuilderPublishedTheme();
   } catch (err) {
     toast(err && err.message ? err.message : t('theme_publish_failed'), 'error');
   } finally {

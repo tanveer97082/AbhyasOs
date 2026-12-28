@@ -280,6 +280,8 @@
       api('/api/v1/theme/presets/publish', { method: 'POST', body: { presetId: selectedId } }).then(function () {
         loadPresets();
         showToast(t('preset_published'), 'ok', { dismissMs: 1500 });
+        // Phase 6.7: keep the builder canvas in sync with the newly published theme.
+        if (typeof window.refreshBuilderPublishedTheme === 'function') window.refreshBuilderPublishedTheme();
       });
     }).appendTo(actions);
     $('<button/>', {

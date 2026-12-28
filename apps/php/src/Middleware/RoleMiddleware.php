@@ -21,6 +21,17 @@ final class RoleMiddleware
         'moderate_reports',
         'manage_teams',
         'view_analytics',
+        'chapters.review_assign',
+        'chapters.review_approve',
+        'chapters.schedule_publish',
+        'chapters.unpublish',
+        'content.bilingual',
+        'mcqs.qa_report',
+        'mcqs.qa_review',
+        'content.import',
+        'content.import_rollback',
+        'content.provenance',
+        'search.perform',
     ];
 
     /** Legacy PHP role keys kept only for normalizing old DB rows; never loaded as active roles. */
@@ -60,7 +71,19 @@ final class RoleMiddleware
         'chapters.transition_publish' => ['any' => ['publish_chapters']],
         'chapters.save_taxonomy' => ['any' => ['edit_chapters']],
         'content.checks'         => ['any' => ['edit_chapters', 'publish_chapters', 'manage_mcqs']],
+        'chapters.review_assign' => ['any' => ['edit_chapters', 'publish_chapters']],
+        'chapters.review_approve'=> ['any' => ['publish_chapters']],
+        'chapters.schedule_publish'=> ['any' => ['publish_chapters']],
+        'chapters.unpublish'     => ['any' => ['edit_chapters', 'publish_chapters']],
+        'content.bilingual'      => ['any' => ['edit_chapters', 'publish_chapters', 'manage_mcqs']],
+        'content.checks'         => ['any' => ['edit_chapters', 'publish_chapters', 'manage_mcqs']],
         'mcqs.bulk_tag'          => ['any' => ['manage_mcqs']],
+        'mcqs.qa_report'         => ['any' => ['manage_mcqs', 'edit_chapters', 'publish_chapters']],
+        'mcqs.qa_review'         => ['any' => ['publish_chapters', 'manage_mcqs']],
+        'content.import'         => ['any' => ['publish_chapters', 'manage_mcqs', 'edit_chapters']],
+        'content.import_rollback'=> ['any' => ['publish_chapters']],
+        'content.provenance'     => ['any' => ['manage_mcqs', 'edit_chapters', 'publish_chapters']],
+        'search.perform'         => ['any' => ['edit_chapters', 'publish_chapters', 'manage_mcqs', 'manage_users']],
         'media.list'             => ['any' => ['edit_chapters', 'publish_chapters']],
         'media.upload'           => ['any' => ['edit_chapters', 'publish_chapters']],
         'media.save_ebook'       => ['any' => ['edit_chapters', 'publish_chapters']],
@@ -81,6 +104,10 @@ final class RoleMiddleware
         'tools.health'           => ['any' => ['manage_options', 'view_analytics']],
         'tools.export'           => ['super_admin' => true],
         'tools.import'           => ['super_admin' => true],
+        'content.import'         => ['any' => ['edit_chapters', 'publish_chapters', 'manage_mcqs']],
+        'content.import_rollback'=> ['any' => ['publish_chapters', 'manage_options']],
+        'content.provenance'     => ['any' => ['edit_chapters', 'publish_chapters', 'manage_mcqs', 'view_analytics']],
+        'search.perform'         => ['any' => ['manage_options', 'edit_chapters', 'publish_chapters', 'manage_mcqs']],
     ];
 
     /**
@@ -230,6 +257,10 @@ final class RoleMiddleware
         if (in_array('manage_mcqs', $caps, true)) {
             $tabs[] = 'mcqs';
         }
+        if (in_array('mcqs.qa_report', $caps, true) || in_array('manage_mcqs', $caps, true)
+            || in_array('edit_chapters', $caps, true) || in_array('publish_chapters', $caps, true)) {
+            $tabs[] = 'mcq-qa-report';
+        }
         if (in_array('manage_teams', $caps, true)) {
             $tabs[] = 'teams';
         }
@@ -238,6 +269,12 @@ final class RoleMiddleware
         }
         if (in_array('moderate_reports', $caps, true)) {
             $tabs[] = 'reports';
+        }
+        if (in_array('content.bilingual', $caps, true) || in_array('edit_chapters', $caps, true) || in_array('publish_chapters', $caps, true)) {
+            $tabs[] = 'bilingual-report';
+        }
+        if (in_array('content.import', $caps, true) || in_array('content.provenance', $caps, true) || in_array('content.import_rollback', $caps, true)) {
+            $tabs[] = 'import-provenance';
         }
         if (in_array('manage_options', $caps, true)) {
             $tabs[] = 'appearance';

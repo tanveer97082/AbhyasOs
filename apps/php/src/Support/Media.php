@@ -244,7 +244,8 @@ final class Media
         }
 
         if ($finfo !== false) {
-            finfo_close($finfo);
+            // finfo_close() is deprecated since PHP 8.5 (resources free automatically).
+            @finfo_close($finfo);
         }
 
         return $results;

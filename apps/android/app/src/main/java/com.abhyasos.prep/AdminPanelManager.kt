@@ -774,7 +774,7 @@ object AdminPanelManager {
             val params = mutableListOf<String>()
             if (subject.isNotBlank()) params.add("subject=${URLEncoder.encode(subject.trim(), "UTF-8")}")
             if (classId.isNotBlank()) params.add("class=${URLEncoder.encode(classId.trim(), "UTF-8")}")
-            if (status.isNotBlank() && status != "all") params.add("status=${URLEncoder.encode(status.trim(), "UTF-8")}")
+            if (status?.isNotBlank() == true && status != "all") params.add("status=${URLEncoder.encode(status?.trim() ?: "", "UTF-8")}")
             if (missingOnly) params.add("missing=1")
             params.add("page=$page")
             params.add("limit=$limit")
@@ -944,8 +944,8 @@ object AdminPanelManager {
         try {
             val (_, token) = AdminPanelFirestoreHelpers.requireAdminToken(context)
             val body = JSONObject().apply {
-                if (snapshotId.isNotBlank()) put("snapshotId", snapshotId.trim())
-                if (target.isNotBlank()) put("target", target.trim().lowercase(Locale.US))
+                if (snapshotId?.isNotBlank() == true) put("snapshotId", snapshotId?.trim() ?: "")
+                if (target?.isNotBlank() == true) put("target", target?.trim()?.lowercase(Locale.US) ?: "")
             }
             val conn = (URL("$PHP_BASE_URL/api/admin/content/import-rollback").openConnection() as HttpURLConnection).apply {
                 requestMethod = "POST"
@@ -983,8 +983,8 @@ object AdminPanelManager {
         try {
             val (_, token) = AdminPanelFirestoreHelpers.requireAdminToken(context)
             val params = mutableListOf<String>()
-            if (target.isNotBlank() && target != "all") {
-                params.add("target=${URLEncoder.encode(target.trim(), "UTF-8")}")
+            if (target?.isNotBlank() == true && target != "all") {
+                params.add("target=${URLEncoder.encode(target?.trim() ?: "", "UTF-8")}")
             }
             val query = params.joinToString("&")
             val conn = (URL("$PHP_BASE_URL/api/admin/content/provenance?$query").openConnection() as HttpURLConnection).apply {
@@ -1056,11 +1056,11 @@ object AdminPanelManager {
         try {
             val (_, token) = AdminPanelFirestoreHelpers.requireAdminToken(context)
             val params = mutableListOf<String>()
-            if (subject.isNotBlank()) params.add("subject=${URLEncoder.encode(subject.trim(), "UTF-8")}")
-            if (classId.isNotBlank()) params.add("class=${URLEncoder.encode(classId.trim(), "UTF-8")}")
-            if (tier.isNotBlank()) params.add("tier=${URLEncoder.encode(tier.trim(), "UTF-8")}")
-            if (difficulty.isNotBlank()) params.add("difficulty=${URLEncoder.encode(difficulty.trim(), "UTF-8")}")
-            if (qaIssue.isNotBlank() && qaIssue != "all") params.add("qaIssue=${URLEncoder.encode(qaIssue.trim(), "UTF-8")}")
+            if (subject?.isNotBlank() == true) params.add("subject=${URLEncoder.encode(subject?.trim() ?: "", "UTF-8")}")
+            if (classId?.isNotBlank() == true) params.add("class=${URLEncoder.encode(classId?.trim() ?: "", "UTF-8")}")
+            if (tier?.isNotBlank() == true) params.add("tier=${URLEncoder.encode(tier?.trim() ?: "", "UTF-8")}")
+            if (difficulty?.isNotBlank() == true) params.add("difficulty=${URLEncoder.encode(difficulty?.trim() ?: "", "UTF-8")}")
+            if (qaIssue?.isNotBlank() == true && qaIssue != "all") params.add("qaIssue=${URLEncoder.encode(qaIssue?.trim() ?: "", "UTF-8")}")
             params.add("page=$page")
             params.add("limit=$limit")
             val query = params.joinToString("&")
@@ -1119,8 +1119,8 @@ object AdminPanelManager {
                 put("chapterId", cleanChapterId)
                 put("mcqId", mcqId.trim())
                 put("action", cleanAction)
-                if (comment.isNotBlank()) put("comment", comment.trim())
-                if (changeSummary.isNotBlank()) put("changeSummary", changeSummary.trim())
+                if (comment?.isNotBlank() == true) put("comment", comment?.trim() ?: "")
+                if (changeSummary?.isNotBlank() == true) put("changeSummary", changeSummary?.trim() ?: "")
             }
             val conn = (URL("$PHP_BASE_URL/api/admin/content/mcqs/qa-action").openConnection() as HttpURLConnection).apply {
                 requestMethod = "POST"
@@ -1404,8 +1404,8 @@ object AdminPanelManager {
                 put("chapterId", cleanChapterId)
                 put("action", "transition")
                 put("status", cleanStatus)
-                if (comment.isNotBlank()) put("comment", comment.trim())
-                if (changeSummary.isNotBlank()) put("changeSummary", changeSummary.trim())
+                if (comment?.isNotBlank() == true) put("comment", comment?.trim() ?: "")
+                if (changeSummary?.isNotBlank() == true) put("changeSummary", changeSummary?.trim() ?: "")
             }
             val conn = (URL("$PHP_BASE_URL/api/admin/content/chapter-review").openConnection() as HttpURLConnection).apply {
                 requestMethod = "POST"
@@ -1700,7 +1700,7 @@ object AdminPanelManager {
         val ts = AppPreferences.prefs(context).getLong(offlineChapterTsKey(classId, subjectId, chapterId), 0L)
         if (System.currentTimeMillis() - ts > OFFLINE_CHAPTER_TTL_MS) return null
         return AppPreferences.prefs(context).getString(offlineChapterKey(classId, subjectId, chapterId), "")
-            .takeIf { it.isNotBlank() }
+            ?.takeIf { it.isNotBlank() }
     }
 
     suspend fun listCollection(
@@ -2413,7 +2413,7 @@ object AdminPanelManager {
             val (_, token) = AdminPanelFirestoreHelpers.requireAdminToken(context)
             val body = JSONObject().apply {
                 if (revokeAllOthers) put("revokeAllOthers", true)
-                else if (sessionId.isNotBlank()) put("sessionId", sessionId)
+                else if (sessionId?.isNotBlank() == true) put("sessionId", sessionId)
                 else throw IllegalArgumentException("sessionId or revokeAllOthers required")
             }
             val conn = (URL("$PHP_BASE_URL/api/admin/staff/sessions/revoke").openConnection() as HttpURLConnection).apply {
@@ -2707,7 +2707,7 @@ object AdminPanelManager {
      * Returns a failed Result when idle timeout is exceeded (caller should prompt
      * for re-auth). Otherwise returns success. Call before high-impact actions.
      */
-    fun requireAuthIfIdle(context: Context): Result<Unit> = withContext(Dispatchers.IO) {
+    suspend fun requireAuthIfIdle(context: Context): Result<Unit> = withContext(Dispatchers.IO) {
         if (isAdminIdleExceeded(context)) {
             Result.failure(IllegalStateException("idle_timeout_exceeded"))
         } else {
@@ -2767,7 +2767,7 @@ object AdminPanelManager {
     )
 
     /** GET a JSON body from a PHP admin endpoint. */
-    private suspend fun phpGetJson(context: Context, path: String): String = withContext(Dispatchers.IO) {
+    private suspend fun phpGetJson(context: Context, path: String): Result<String> = withContext(Dispatchers.IO) {
         val (_, token) = AdminPanelFirestoreHelpers.requireAdminToken(context)
         val conn = (URL("$PHP_BASE_URL$path").openConnection() as HttpURLConnection).apply {
             requestMethod = "GET"
@@ -3139,7 +3139,7 @@ object AdminPanelManager {
             val body = JSONObject().apply {
                 put("domain", domain.trim())
                 put("table", table.trim())
-                if (column.isNotBlank()) put("column", column.trim())
+                if (column?.isNotBlank() == true) put("column", column?.trim() ?: "")
                 put("data_category", dataCategory.trim())
                 put("pii", pii)
                 put("retention_days", retentionDays.coerceAtLeast(0))
@@ -3199,9 +3199,9 @@ object AdminPanelManager {
             }
             val body = JSONObject().apply {
                 put("type", cleanType)
-                if (subjectUid.isNotBlank()) put("subject_uid", subjectUid.trim())
-                if (subjectEmail.isNotBlank()) put("subject_email", subjectEmail.trim())
-                if (note.isNotBlank()) put("note", note.trim())
+                if (subjectUid?.isNotBlank() == true) put("subject_uid", subjectUid?.trim() ?: "")
+                if (subjectEmail?.isNotBlank() == true) put("subject_email", subjectEmail?.trim() ?: "")
+                if (note?.isNotBlank() == true) put("note", note?.trim() ?: "")
             }
             val res = phpPostJson(context, "/api/admin/privacy/requests", body)
             val json = JSONObject(res.getOrElse { "{}" })
@@ -3211,13 +3211,13 @@ object AdminPanelManager {
             Result.success(PrivacyRequest(
                 id = id,
                 type = cleanType,
-                subjectUid = subjectUid.takeIf { it.isNotBlank() },
-                subjectEmail = subjectEmail.takeIf { it.isNotBlank() },
+                subjectUid = subjectUid?.takeIf { it.isNotBlank() },
+                subjectEmail = subjectEmail?.takeIf { it.isNotBlank() },
                 status = "pending",
                 createdAt = null,
                 resolvedAt = null,
                 resolvedBy = null,
-                note = note.takeIf { it.isNotBlank() },
+                note = note?.takeIf { it.isNotBlank() },
             ))
         } catch (ex: Exception) {
             Log.e(TAG, "createPrivacyRequest failed", ex)
@@ -3419,8 +3419,8 @@ object AdminPanelManager {
             if (cleanName.isBlank()) throw IllegalArgumentException("Secret name is required.")
             val body = JSONObject().apply {
                 put("name", cleanName)
-                if (secretType.isNotBlank()) put("secret_type", secretType.trim())
-                if (note.isNotBlank()) put("note", note.trim())
+                if (secretType?.isNotBlank() == true) put("secret_type", secretType?.trim() ?: "")
+                if (note?.isNotBlank() == true) put("note", note?.trim() ?: "")
             }
             val res = phpPostJson(context, "/api/admin/security/secrets/rotate", body)
             val json = JSONObject(res.getOrElse { "{}" })
@@ -3545,10 +3545,10 @@ object AdminPanelManager {
             if (cleanTitle.isBlank()) throw IllegalArgumentException("Incident title is required.")
             val body = JSONObject().apply {
                 put("title", cleanTitle)
-                if (severity.isNotBlank()) put("severity", severity.trim())
-                if (status.isNotBlank()) put("status", status.trim())
-                if (description.isNotBlank()) put("description", description.trim())
-                if (resolutionNote.isNotBlank()) put("resolution_note", resolutionNote.trim())
+                if (severity?.isNotBlank() == true) put("severity", severity?.trim() ?: "")
+                if (status?.isNotBlank() == true) put("status", status?.trim() ?: "")
+                if (description?.isNotBlank() == true) put("description", description?.trim() ?: "")
+                if (resolutionNote?.isNotBlank() == true) put("resolution_note", resolutionNote?.trim() ?: "")
                 if (id?.isNotBlank() == true) put("id", id.trim())
             }
             val res = phpPostJson(context, "/api/admin/security/incidents", body)
@@ -3587,16 +3587,16 @@ object AdminPanelManager {
             val body = JSONObject().apply {
                 put("userId", cleanUid)
                 put("credential_type", cleanType)
-                if (reason.isNotBlank()) put("reason", reason.trim())
-                if (scope.isNotBlank()) put("scope", scope.trim())
+                if (reason?.isNotBlank() == true) put("reason", reason?.trim() ?: "")
+                if (scope?.isNotBlank() == true) put("scope", scope?.trim() ?: "")
             }
             val res = phpPostJson(context, "/api/admin/security/credential-revoke", body)
             val json = JSONObject(res.getOrElse { "{}" })
             Result.success(CredentialRevocation(
                 userId = cleanUid,
                 credentialType = cleanType,
-                reason = reason.takeIf { it.isNotBlank() },
-                scope = scope.takeIf { it.isNotBlank() },
+                reason = reason?.takeIf { it.isNotBlank() },
+                scope = scope?.takeIf { it.isNotBlank() },
                 revokedAt = json.optString("revoked_at").takeIf { it.isNotBlank() },
                 revokedBy = json.optString("revoked_by").takeIf { it.isNotBlank() },
                 status = json.optString("status").takeIf { it.isNotBlank() },

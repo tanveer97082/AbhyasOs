@@ -1262,11 +1262,55 @@ $classOptions = [
           <label class="wp-field"><span data-i18n="email_from_name">From Name</span><input type="text" name="EMAIL_FROM_NAME" placeholder="AbhyasOS" /></label>
           <label class="wp-field"><span data-i18n="email_admin">Admin Notify Address</span><input type="email" name="EMAIL_ADMIN_NOTIFY" placeholder="admin@example.com" /></label>
           <label class="wp-field"><span data-i18n="email_subject_prefix">Subject Prefix</span><input type="text" name="EMAIL_SUBJECT_PREFIX" placeholder="[AbhyasOS]" /></label>
-          <div class="wp-row-end">
-            <button type="submit" class="wp-btn wp-btn-primary" data-i18n="settings_save" title="Save settings (Ctrl+S / Cmd+S)">
-              <?= adminSvgIcon('save', 'wp-svg wp-svg-sm') ?><span>Save Settings</span>
-            </button>
+          <!-- Email settings saved above -->
+          <!-- Firebase Cloud Messaging -->
+          <div class="wp-card-head">
+            <div>
+              <h2 data-i18n="fcm_title">Firebase Cloud Messaging</h2>
+              <p class="wp-muted" data-i18n="fcm_desc">Send push notifications to registered users (requires FCM server key in .env).</p>
+            </div>
           </div>
+          <label class="wp-field"><span data-i18n="fcm_title">Title</span><input type="text" name="fcm_title" placeholder="New update available" /></label>
+          <label class="wp-field"><span data-i18n="fcm_body">Body</span><input type="text" name="fcm_body" placeholder="Check out the new features!" /></label>
+          <label class="wp-field"><span data-i18n="fcm_token">Device Token</span><input type="text" name="fcm_token" placeholder="FCM registration token" /></label>
+          <div class="wp-grid-2">
+            <label class="wp-field"><span data-i18n="fcm_topic">Topic</span><input type="text" name="fcm_topic" placeholder="e.g. news, alerts, general" /></label>
+            <label class="wp-field wp-field-switch"><span data-i18n="fcm_send_to_topic">Send to Topic</span>
+              <input type="checkbox" name="fcm_send_to_topic" class="wp-switch-input" />
+              <span class="wp-switch-slider"></span></label>
+          </div>
+          <button type="button" id="wpFcmSendBtn" class="wp-btn wp-btn-primary" data-i18n="fcm_send">Send Notification</button>
+          <div id="wpFcmStatus" class="status" role="status" style="margin-top:10px;"></div>
+
+          <!-- AdSense -->
+          <div class="wp-card-head">
+            <div>
+              <h2 data-i18n="adsense_title">AdSense Configuration</h2>
+              <p class="wp-muted" data-i18n="adsense_desc">Enable AdSense to display ads on portal pages.</p>
+            </div>
+          </div>
+          <label class="wp-field"><span data-i18n="adsense_client_id">AdSense Client ID</span><input type="text" name="adsense_client_id" placeholder="ca-pub-XXXXXXXXXXXXXXXX" /></label>
+          <label class="wp-field wp-field-switch">
+            <span data-i18n="adsense_enabled">Enable AdSense</span>
+            <input type="checkbox" name="adsense_enabled" class="wp-switch-input" />
+            <span class="wp-switch-slider"></span>
+          </label>
+          <small class="muted" style="font-size:11px; margin-top:10px;">AdSense approval required from Google.</small>
+          </div>
+
+          <!-- SEO -->
+          <div class="wp-card-head">
+            <div>
+              <h2 data-i18n="seo_title">SEO Configuration</h2>
+              <p class="wp-muted" data-i18n="seo_desc">Configure SEO meta tags for better search engine visibility.</p>
+            </div>
+          </div>
+          <label class="wp-field"><span data-i18n="seo_title">Site Title</span><input type="text" name="seo_title" placeholder="AbhyasOS" /></label>
+          <label class="wp-field"><span data-i18n="seo_description">Site Description</span><input type="text" name="seo_description" placeholder="Bilingual Study & Exam Prep Platform" /></label>
+          <label class="wp-field"><span data-i18n="seo_keywords">Keywords</span><input type="text" name="seo_keywords" placeholder="education, study, notes, cbse, bseb, neet, jee" /></label>
+          <label class="wp-field"><span data-i18n="seo_author">Author</span><input type="text" name="seo_author" placeholder="AbhyasOS" /></label>
+          </div>
+
         </form>
       </section>
 

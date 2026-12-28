@@ -915,11 +915,11 @@ class BuilderActivity : AppCompatActivity() {
                         ids.add(t.optString("templateId", ""))
                         names.add("${t.optString("name", "Untitled")} [${t.optString("category", "untitled")}]")
                     }
-                    android.app.AlertDialog.Builder(this)
+                    android.app.AlertDialog.Builder(this@BuilderActivity)
                         .setTitle(getString(R.string.builder_template_apply))
                         .setItems(names.toTypedArray()) { _, which ->
                             val templateId = ids[which]
-                            android.app.AlertDialog.Builder(this)
+                            android.app.AlertDialog.Builder(this@BuilderActivity)
                                 .setTitle(getString(R.string.builder_template_apply_confirm))
                                 .setPositiveButton(getString(R.string.builder_template_apply)) { _, _ ->
                                     applyTemplateFromServer(templateId)
@@ -961,11 +961,11 @@ class BuilderActivity : AppCompatActivity() {
                         ids.add(t.optString("templateId", ""))
                         names.add("${t.optString("name", "Untitled")} [${t.optString("category", "untitled")}]")
                     }
-                    android.app.AlertDialog.Builder(this)
+                    android.app.AlertDialog.Builder(this@BuilderActivity)
                         .setTitle(getString(R.string.builder_template_delete))
                         .setItems(names.toTypedArray()) { _, which ->
                             val templateId = ids[which]
-                            android.app.AlertDialog.Builder(this)
+                            android.app.AlertDialog.Builder(this@BuilderActivity)
                                 .setTitle("Delete template?")
                                 .setPositiveButton(getString(android.R.string.ok)) { _, _ ->
                                     deleteTemplateFromServer(templateId)

@@ -59,15 +59,12 @@ internal fun SettingsActivity.setupBackupStorageCard() {
         runUiSafely("Trigger DB backup") {
             lifecycleScope.launch {
                 val result = AdminPanelManager.triggerBackup(hostActivity)
-                when (result) {
-                    is kotlinx.coroutines.Result.Success -> {
-                        Toast.makeText(hostActivity, hostActivity.getString(R.string.backup_toast_triggered), Toast.LENGTH_LONG).show()
-                        refreshBackupStatus(hostActivity)
-                    }
-                    is kotlinx.coroutines.Result.Failure -> {
-                        Log.e("SettingsActivity", "DB backup trigger failed", result.exception)
-                        Toast.makeText(hostActivity, hostActivity.getString(R.string.backup_toast_failed), Toast.LENGTH_LONG).show()
-                    }
+                if (result.isSuccess) {
+                    Toast.makeText(hostActivity, hostActivity.getString(R.string.backup_toast_triggered), Toast.LENGTH_LONG).show()
+                    refreshBackupStatus(hostActivity)
+                } else {
+                    Log.e("SettingsActivity", "DB backup trigger failed", result.exceptionOrNull())
+                    Toast.makeText(hostActivity, hostActivity.getString(R.string.backup_toast_failed), Toast.LENGTH_LONG).show()
                 }
             }
         }
@@ -115,9 +112,9 @@ internal fun SettingsActivity.setupBackupStorageCard() {
 internal fun SettingsActivity.refreshBackupStatus(hostActivity: SettingsActivity) {
     lifecycleScope.launch {
         val result = AdminPanelManager.fetchBackupStatus(hostActivity)
-        when (result) {
-            is kotlinx.coroutines.Result.Success -> {
-                val b = result.data
+        if (result.isSuccess) {
+            val b = result.getOrNull()
+            if (b != null) {
                 val label = when (b.status) {
                     "ok" -> hostActivity.getString(R.string.backup_status_ok)
                     "failed" -> hostActivity.getString(R.string.backup_status_failed)
@@ -137,9 +134,8 @@ internal fun SettingsActivity.refreshBackupStatus(hostActivity: SettingsActivity
                     }
                 }
             }
-            is kotlinx.coroutines.Result.Failure -> {
-                Log.e("SettingsActivity", "Backup status fetch failed", result.exception)
-            }
+        } else {
+            Log.e("SettingsActivity", "Backup status fetch failed", result.exceptionOrNull())
         }
     }
 }

@@ -13,6 +13,8 @@
     "security:check": "node scripts/security-check.mjs",
     "test:portal": "node scripts/test-portal-boot.mjs",
     "test:critical-flows": "node scripts/test-critical-flows.mjs",
+    "test:contracts": "node scripts/test-contracts.mjs",
+    "test:cross-platform": "node scripts/test-cross-platform.mjs",
     "verify": "node scripts/verify-local.mjs",
     "verify:php": "php scripts/verify-php-data.php",
     "test": "node services/firebase/firestore.rules.emulator.test.mjs",

@@ -103,6 +103,10 @@ async function loadSettings() {
       if (sf.elements['EMAIL_FROM_NAME']) sf.elements['EMAIL_FROM_NAME'].value = s.EMAIL_FROM_NAME || 'AbhyasOS';
       if (sf.elements['EMAIL_ADMIN_NOTIFY']) sf.elements['EMAIL_ADMIN_NOTIFY'].value = s.EMAIL_ADMIN_NOTIFY || '';
       if (sf.elements['EMAIL_SUBJECT_PREFIX']) sf.elements['EMAIL_SUBJECT_PREFIX'].value = s.EMAIL_SUBJECT_PREFIX || '[AbhyasOS]';
+      if (sf.elements['fcm_title']) sf.elements['fcm_title'].value = s.fcm_title || '';
+      if (sf.elements['fcm_body']) sf.elements['fcm_body'].value = s.fcm_body || '';
+      if (sf.elements['fcm_token']) sf.elements['fcm_token'].value = s.fcm_token || '';
+      if (sf.elements['fcm_topic']) sf.elements['fcm_topic'].value = s.fcm_topic || '';
     }
   } catch (err) { toast(err.message, 'error'); }
 }
@@ -804,6 +808,48 @@ document.getElementById('wpReportModalForm')?.addEventListener('submit', async (
       });
       toast('Settings saved.', 'ok');
     } catch (err) { toast(err.message, 'error'); }
+  });
+
+  // FCM Send Button
+  document.getElementById('wpFcmSendBtn')?.addEventListener('click', async () => {
+    const title = document.getElementById('fcm_title')?.value.trim() || '';
+    const body = document.getElementById('fcm_body')?.value.trim() || '';
+    const token = document.getElementById('fcm_token')?.value.trim() || '';
+    const sendToTopic = document.querySelector('input[name="fcm_send_to_topic"]')?.checked || false;
+    const topic = (document.getElementById('fcm_topic')?.value.trim() || '').trim();
+
+    if (title === '' || body === '') {
+      toast('Title and body are required.', 'error');
+      return;
+    }
+    if (sendToTopic && topic === '') {
+      toast('Topic is required when sending to topic.', 'error');
+      return;
+    }
+
+    try {
+      let payload = { title, body };
+      if (sendToTopic) {
+        payload.topic = topic;
+      } else {
+        payload.token = token;
+      }
+
+      const res = await api('/api/fcm/send', {
+        method: 'POST',
+        body: payload,
+      });
+
+      if (res.ok) {
+        const data = await res.json();
+        toast(data.message || 'Notification sent.', 'ok');
+      } else {
+        const err = await res.json();
+        toast(err.error || 'Failed to send notification.', 'error');
+      }
+    } catch (err) {
+      toast(err.message, 'error');
+    }
   });
 
   // Tools Backup Export & Import (uses persistent session cookie or Bearer token)

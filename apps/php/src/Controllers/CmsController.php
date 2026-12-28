@@ -186,7 +186,7 @@ final class CmsController
             'status' => $chapter['publishStatus'] ?? 'published',
             'publishAt' => $chapter['publishAt'] ?? null,
             'version' => $chapter['version'],
-            'revisionId' => $chapter['revisionId'],
+            'revisionId' => isset($record['revisionId']) ? $record['revisionId'] : ($chapter['revisionId'] ?? null),
         ]);
     }
 
@@ -256,7 +256,7 @@ final class CmsController
         AuditLogger::record($actor, 'cms.chapter_autosave', 'chapter', $rel, [
             'status' => $chapter['publishStatus'] ?? 'published',
             'version' => $chapter['version'],
-            'revisionId' => $chapter['revisionId'],
+            'revisionId' => isset($record['revisionId']) ? $record['revisionId'] : ($chapter['revisionId'] ?? null),
         ]);
 
         Http::json([
@@ -265,7 +265,7 @@ final class CmsController
             'status' => $chapter['publishStatus'] ?? 'published',
             'publishAt' => $chapter['publishAt'] ?? null,
             'version' => $chapter['version'],
-            'revisionId' => $chapter['revisionId'],
+            'revisionId' => isset($record['revisionId']) ? $record['revisionId'] : ($chapter['revisionId'] ?? null),
         ]);
     }
 
@@ -557,7 +557,7 @@ final class CmsController
             'status' => $chapter['publishStatus'] ?? $fromStatus,
             'publishAt' => $chapter['publishAt'] ?? null,
             'version' => $chapter['version'],
-            'revisionId' => $chapter['revisionId'],
+            'revisionId' => isset($record['revisionId']) ? $record['revisionId'] : ($chapter['revisionId'] ?? null),
             'reviewerId' => $chapter['reviewerId'] ?? null,
             'reviewComment' => $chapter['reviewComment'] ?? null,
             'changeSummary' => $changeSummary,

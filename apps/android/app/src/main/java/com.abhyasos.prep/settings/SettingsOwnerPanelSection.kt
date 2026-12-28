@@ -2,6 +2,7 @@ package com.abhyasos.prep
 
 import android.annotation.SuppressLint
 import android.app.AlertDialog
+import android.content.Context
 import android.text.InputType
 import android.util.TypedValue
 import android.view.View
@@ -1498,8 +1499,8 @@ internal fun SettingsActivity.showMasterOwnerControlPanel() {
     root.addView(btnCreateDsar)
     btnCreateDsar.setOnClickListener {
         val spType = android.widget.Spinner(this).apply {
-            adapter = android.widget.ArrayAdapter(this, android.R.layout.simple_spinner_dropdown_item,
-                arrayOf("export", "correction", "deletion", "restrict"))
+            adapter = android.widget.ArrayAdapter<String>(this, android.R.layout.simple_spinner_dropdown_item,
+                listOf("export", "correction", "deletion", "restrict"))
             contentDescription = "Request type"
         }
         val etSubjectUid = EditText(this).apply { hint = "Subject UID (optional)"; setTextSize(TypedValue.COMPLEX_UNIT_SP, 16f); setMinHeight(((48.0f * dp).toInt()).coerceAtLeast(16)) }

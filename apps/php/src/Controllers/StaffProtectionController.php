@@ -31,7 +31,7 @@ final class StaffProtectionController
 {
     public function sessions(): never
     {
-        $actor = RoleMiddleware::requireUser();
+        $actor = RoleMiddleware::requireStaff();
         $userId = (int) $actor['id'];
         $pdo = Database::pdo();
 
@@ -61,7 +61,7 @@ final class StaffProtectionController
 
     public function revokeSession(): never
     {
-        $actor = RoleMiddleware::requireUser();
+        $actor = RoleMiddleware::requireStaff();
         $userId = (int) $actor['id'];
         $body = Http::jsonBody();
         $sessionId = trim((string) ($body['sessionId'] ?? ''));
@@ -96,7 +96,7 @@ final class StaffProtectionController
 
     public function mfa(): never
     {
-        $actor = RoleMiddleware::requireUser();
+        $actor = RoleMiddleware::requireStaff();
         $userId = (int) $actor['id'];
         $pdo = Database::pdo();
 
@@ -117,7 +117,7 @@ final class StaffProtectionController
 
     public function mfaToggle(): never
     {
-        $actor = RoleMiddleware::requireUser();
+        $actor = RoleMiddleware::requireStaff();
         $userId = (int) $actor['id'];
         $body = Http::jsonBody();
         $enable = !empty($body['enable']);
@@ -147,7 +147,7 @@ final class StaffProtectionController
 
     public function alerts(): never
     {
-        $actor = RoleMiddleware::requireUser();
+        $actor = RoleMiddleware::requireStaff();
         $userId = (int) $actor['id'];
         $pdo = Database::pdo();
 
@@ -174,7 +174,7 @@ final class StaffProtectionController
 
     public function ackAlert(): never
     {
-        $actor = RoleMiddleware::requireUser();
+        $actor = RoleMiddleware::requireStaff();
         $userId = (int) $actor['id'];
         $body = Http::jsonBody();
         $alertId = Http::bodyInt($body, 'alertId');
@@ -196,7 +196,7 @@ final class StaffProtectionController
 
     public function idleTimeout(): never
     {
-        $actor = RoleMiddleware::requireUser();
+        $actor = RoleMiddleware::requireStaff();
         $pdo = Database::pdo();
 
         $stmt = $pdo->prepare("SELECT setting_value FROM site_settings WHERE setting_key = 'admin_idle_timeout_minutes' LIMIT 1");
@@ -211,7 +211,7 @@ final class StaffProtectionController
 
     public function reauth(): never
     {
-        $actor = RoleMiddleware::requireUser();
+        $actor = RoleMiddleware::requireStaff();
         $body = Http::jsonBody();
         $password = (string) ($body['password'] ?? '');
         $action = trim((string) ($body['action'] ?? 'high_impact_action'));

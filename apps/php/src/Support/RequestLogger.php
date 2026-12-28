@@ -54,6 +54,17 @@ final class RequestLogger
     /** @var int|null Response status code once known. */
     private static ?int $statusCode = null;
 
+    /** @var string|null Sanitized error message for the current request (errors only). */
+    private static ?string $errorMessage = null;
+
+    /**
+     * Set a sanitized error message for the current request (no stack trace).
+     */
+    public static function setErrorMessage(?string $message): void
+    {
+        self::$errorMessage = $message !== null ? self::sanitizeMessage($message) : null;
+    }
+
     /**
      * Set the request ID for the current request. Call once at router entry.
      */
@@ -149,8 +160,8 @@ final class RequestLogger
             'slowQuery' => false,
         ];
 
-        if ($error && $sanitizedMessage !== null) {
-            $entry['message'] = self::sanitizeMessage($sanitizedMessage);
+        if ($error) {
+            $entry['message'] = $sanitizedMessage ?? self::$errorMessage ?? 'error';
         }
 
         foreach ($extra as $k => $v) {

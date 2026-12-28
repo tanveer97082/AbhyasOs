@@ -2,8 +2,6 @@
 declare(strict_types=1);
 
 /**
- * AbhyasOS Zero-Framework Front Controller Router (PHP 8.2+)
- * Handles both `/api/*` JSON endpoints and modular PHP page views.
  */
 
 if (PHP_SAPI === 'cli-server') {
@@ -48,11 +46,29 @@ use App\Controllers\V1\AdminApiController;
 use App\Middleware\AuthMiddleware;
 use App\Middleware\CorsMiddleware;
 use App\Middleware\RateLimitMiddleware;
+use App\Middleware\RequestIdMiddleware;
 use App\Middleware\RoleMiddleware;
 use App\Support\Http;
+use App\Support\RequestLogger;
 use App\Support\SessionService;
 
 Env::load(dirname(__DIR__) . '/.env');
+
+// Phase 10.2 Observability: echo request ID back to clients for correlation.
+RequestIdMiddleware::respond(RequestLogger::requestId() ?? '');
+
+// Log the request when the request lifecycle ends (covers Http::json()/error() exit paths).
+register_shutdown_function(static function (): void {
+    $status = http_response_code() ?: 200;
+    $error = $status >= 400;
+    $message = null;
+    if ($error && \App\Support\RequestLogger::requestId() !== null) {
+        $message = 'HTTP ' . $status;
+    }
+    \App\Support\RequestLogger::setStatusCode($status);
+    \App\Support\RequestLogger::log([], $error, $message);
+
+});
 
 // Handle global exceptions cleanly without leaking stack traces in production
 set_exception_handler(static function (Throwable $e): void {
@@ -90,6 +106,8 @@ if ($path === '//') {
 if ($path === '/api/v1' || str_starts_with($path, '/api/v1/')) {
     CorsMiddleware::handle();
     RateLimitMiddleware::check('api_global');
+    RequestIdMiddleware::resolve();
+    RequestLogger::setRoute($path);
 
     $isMaintenanceBypass = $path === '/api/v1'
         || str_starts_with($path, '/api/v1/auth/');
@@ -112,6 +130,8 @@ if ($path === '/api/v1' || str_starts_with($path, '/api/v1/')) {
 if ($path === '/api' || str_starts_with($path, '/api/')) {
     CorsMiddleware::handle();
     RateLimitMiddleware::check('api_global');
+    RequestIdMiddleware::resolve();
+    RequestLogger::setRoute($path);
 
     // Reject method-override attempts up front: the router only trusts REQUEST_METHOD.
     if (
@@ -133,6 +153,10 @@ if ($path === '/api' || str_starts_with($path, '/api/')) {
             Http::error('Invalid CSRF token or cross-origin request blocked.', 403);
         }
     }
+
+    // Phase 10.2 Observability: request ID + structured logging
+    $requestId = RequestIdMiddleware::resolve();
+    RequestLogger::setRoute($path);
 
     $isMaintenanceBypass = $path === '/api/health'
         || $path === '/api/content/health'

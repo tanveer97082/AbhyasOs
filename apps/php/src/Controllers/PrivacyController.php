@@ -146,7 +146,7 @@ final class PrivacyController
      */
     public function createRequest(): never
     {
-        $actor = RoleMiddleware::requireUser();
+        $actor = RoleMiddleware::requireStaff();
         $body = Http::jsonBody();
 
         $requestType = strtolower(trim((string) ($body['requestType'] ?? '')));
@@ -218,7 +218,7 @@ final class PrivacyController
     /** GET /api/admin/privacy/consent — current user's consent/preferences */
     public function consent(): never
     {
-        $actor = RoleMiddleware::requireUser();
+        $actor = RoleMiddleware::requireStaff();
         $pdo = Database::pdo();
         $row = $pdo->prepare(
             'SELECT marketing, analytics, profile_sharing, essential, version, updated_at
@@ -251,7 +251,7 @@ final class PrivacyController
      */
     public function saveConsent(): never
     {
-        $actor = RoleMiddleware::requireUser();
+        $actor = RoleMiddleware::requireStaff();
         $body = Http::jsonBody();
 
         $marketing = (bool) ($body['marketing'] ?? false);

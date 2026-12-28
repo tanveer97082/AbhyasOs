@@ -150,9 +150,16 @@ final class Http
         self::securityHeaders(false);
         http_response_code($status);
         header('Content-Type: application/json; charset=utf-8');
+        // Phase 10.2: echo request ID back to client
+        $rid = \App\Support\RequestLogger::requestId();
+        if ($rid !== null && $rid !== '') {
+            header('X-Request-Id: ' . $rid);
+        }
         foreach ($extraHeaders as $k => $v) {
             header("{$k}: {$v}");
         }
+        // Phase 10.2: structured request log
+        \App\Support\RequestLogger::logRequest($status, false);
         $encoded = json_encode(
             $payload,
             JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_INVALID_UTF8_SUBSTITUTE
@@ -260,6 +267,12 @@ final class Http
 
     public static function error(string $message, int $status = 400, array $details = []): never
     {
+        // Phase 10.2: structured error log (sanitized message, no stack trace)
+        $rid = \App\Support\RequestLogger::requestId();
+        if ($rid !== null && $rid !== '') {
+            header('X-Request-Id: ' . $rid);
+        }
+        \App\Support\RequestLogger::logRequest($status, true, $message);
         $body = ['ok' => false, 'error' => $message];
         if ($details !== []) {
             $body['details'] = $details;

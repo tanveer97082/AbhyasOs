@@ -23,6 +23,20 @@ final class AuditLogger
     ];
 
     /**
+     * @param array<string, mixed> $data
+     * @return array<string, mixed>
+     */
+    public static function redactArrayPublic(array $data): array
+    {
+        return self::redactArray($data);
+    }
+
+    public static function redactStringPublic(string $value): string
+    {
+        return self::redactString($value);
+    }
+
+    /**
      * @param array<string, mixed> $actor       Typed PHP actor from AuthMiddleware/RoleMiddleware (id, role, …)
      * @param array<string, mixed> $details     Operational context (non-sensitive)
      * @param string|null          $before      Safe before-state summary (redacted internally)

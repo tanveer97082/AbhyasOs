@@ -65,12 +65,14 @@ $menuItems = [
     ['id' => 'feeds', 'label' => 'Feeds & Notices', 'group' => 'Content'],
     ['id' => 'teams', 'label' => 'Teams & Batches', 'group' => 'Community'],
     ['id' => 'users', 'label' => 'Users & Roles', 'group' => 'Community'],
+    ['id' => 'access-reviews', 'label' => 'Access Reviews', 'group' => 'Community'],
     ['id' => 'reports', 'label' => 'Reports & Mod', 'group' => 'Community'],
     ['id' => 'bilingual-report', 'label' => 'Bilingual Report', 'group' => 'Community'],
     ['id' => 'import-provenance', 'label' => 'Safe Import &amp; Provenance', 'group' => 'Community'],
     ['id' => 'appearance', 'label' => 'Appearance & Flags', 'group' => 'System'],
     ['id' => 'tools', 'label' => 'Tools & Backup', 'group' => 'System'],
     ['id' => 'settings', 'label' => 'Settings', 'group' => 'System'],
+    ['id' => 'security', 'label' => 'Security', 'group' => 'System'],
     ['id' => 'ai', 'label' => 'AI Console', 'group' => 'System'],
     ['id' => 'builder', 'label' => 'Page Builder', 'group' => 'System'],
     ['id' => 'theme-presets', 'label' => 'Presets', 'group' => 'System'],
@@ -850,6 +852,72 @@ $classOptions = [
           <div id="wpRolesMatrix"></div>
         </div>
 
+      <!-- 9.2 Access Reviews -->
+      <section class="wp-panel" data-wp-panel="access-reviews" hidden>
+        <div class="wp-grid-2">
+          <!-- Least-privilege presets -->
+          <div class="wp-card wp-stack">
+            <div class="wp-card-head">
+              <div>
+                <h2 data-i18n="access_presets_title">Least-Privilege Role Presets</h2>
+                <p class="wp-muted" data-i18n="access_presets_desc">Apply a minimal capability template to a staff user. Presets: Read-Only Auditor, Content Editor Only, Helpdesk.</p>
+              </div>
+            </div>
+            <div id="wpPresetsList" class="wp-feed-list"></div>
+            <div class="wp-toolbar wp-stack">
+              <div class="wp-input-icon wp-search-grow" style="max-width:260px;">
+                <?= adminSvgIcon('search', 'wp-svg wp-svg-sm') ?>
+                <input type="search" id="wpApplyPresetUser" placeholder="Select or type a user id/email..." />
+              </div>
+              <div class="wp-row-start" style="gap:8px;">
+                <button type="button" id="wpBtnApplyPreset" class="wp-btn wp-btn-sm wp-btn-primary" data-i18n="access_apply_preset">Apply Preset to User</button>
+              </div>
+              <p id="wpPresetHint" class="wp-muted" style="margin-top:8px;">Pick a preset below, then enter the target staff user id/email and apply.</p>
+            </div>
+          </div>
+
+          <!-- Role grants & temporary expiry -->
+          <div class="wp-card wp-stack">
+            <div class="wp-card-head">
+              <div>
+                <h2 data-i18n="access_grants_title">Role Grants &amp; Temporary Expiry</h2>
+                <p class="wp-muted" data-i18n="access_grants_desc">Staff role grants with optional expiry. Expired grants lose admin capabilities on the next auth check.</p>
+              </div>
+            </div>
+            <div id="wpGrantsList" class="wp-feed-list"></div>
+            <div class="wp-toolbar wp-stack">
+              <div class="wp-input-icon wp-search-grow" style="max-width:220px;">
+                <?= adminSvgIcon('search', 'wp-svg wp-svg-sm') ?>
+                <input type="search" id="wpExpiryUserId" placeholder="User id" />
+              </div>
+              <div class="wp-input-icon wp-search-grow" style="max-width:200px;">
+                <input type="text" id="wpExpiryDate" placeholder="Expiry (YYYY-MM-DD HH:MM)" />
+              </div>
+              <div class="wp-row-start" style="gap:8px;">
+                <button type="button" id="wpBtnSetExpiry" class="wp-btn wp-btn-sm wp-btn-primary" data-i18n="access_set_expiry">Set Expiry</button>
+                <button type="button" id="wpBtnClearExpiry" class="wp-btn wp-btn-sm wp-btn-ghost" data-i18n="access_clear_expiry">Clear Expiry</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Access review cycles -->
+        <div class="wp-card wp-stack">
+          <div class="wp-card-head">
+            <div>
+              <h2 data-i18n="access_reviews_title">Periodic Access Reviews</h2>
+              <p class="wp-muted" data-i18n="access_reviews_desc">Launch a review cycle listing all staff users. Reviewers confirm, downgrade, or revoke each grant; decisions are recorded with start/end dates.</p>
+            </div>
+            <div class="wp-toolbar">
+              <button type="button" id="wpBtnNewReview" class="wp-btn wp-btn-sm wp-btn-primary" data-i18n="access_new_review">New Access Review</button>
+              <button type="button" id="wpBtnRefreshReviews" class="wp-btn wp-btn-sm wp-btn-ghost" data-i18n="reports_refresh">Refresh</button>
+            </div>
+          </div>
+          <div id="wpReviewsList" class="wp-feed-list"></div>
+          <div id="wpReviewDecisionsBox" class="wp-stack" style="margin-top:12px;"></div>
+        </div>
+      </section>
+
       <!-- 7.6 Better Search -->
       <section class="wp-panel" data-wp-panel="search" hidden>
         <div class="wp-card wp-stack">
@@ -1188,6 +1256,79 @@ $classOptions = [
             </button>
           </div>
         </form>
+      </section>
+
+      <!-- 11.5 Staff Account Protection (Phase 9.1) -->
+      <section class="wp-panel" data-wp-panel="security" hidden>
+        <div class="wp-grid-2">
+          <!-- MFA toggle -->
+          <div class="wp-card wp-stack">
+            <div class="wp-card-head">
+              <div>
+                <h2 data-i18n="security_mfa_title">MFA / Second Factor</h2>
+                <p class="wp-muted" data-i18n="security_mfa_desc">Enable TOTP-based two-factor login for your staff account.</p>
+              </div>
+            </div>
+            <div class="wp-switch-list">
+              <label class="wp-switch-row">
+                <div>
+                  <strong data-i18n="security_mfa_enabled">Two-factor authentication (TOTP)</strong>
+                  <span class="wp-muted" data-i18n="security_mfa_enabled_desc">Require a TOTP code in addition to password on sign-in.</span>
+                </div>
+                <input type="checkbox" class="wp-switch" id="secMfaToggle" />
+              </label>
+            </div>
+            <div id="secMfaStatus" class="wp-muted wp-stack"></div>
+            <div class="wp-row-end" style="gap:8px;">
+              <button type="button" id="secMfaSaveBtn" class="wp-btn wp-btn-sm wp-btn-primary" data-i18n="security_mfa_save">Save MFA Setting</button>
+            </div>
+          </div>
+
+          <!-- Idle timeout -->
+          <div class="wp-card wp-stack">
+            <div class="wp-card-head">
+              <div>
+                <h2 data-i18n="security_idle_title">Idle Session Timeout</h2>
+                <p class="wp-muted" data-i18n="security_idle_desc">Force re-login after the configured period of admin inactivity.</p>
+              </div>
+            </div>
+            <div class="wp-switch-list">
+              <label class="wp-field">
+                <span data-i18n="security_idle_minutes">Idle timeout (minutes)</span>
+                <input type="number" id="secIdleMinutes" name="admin_idle_timeout_minutes" min="5" max="10080" value="30" />
+                <span class="wp-muted" data-i18n="security_idle_desc_hint">Set to 0 to disable idle timeout.</span>
+              </label>
+            </div>
+            <div class="wp-row-end">
+              <button type="button" id="secIdleSaveBtn" class="wp-btn wp-btn-sm wp-btn-primary" data-i18n="security_idle_save">Save Timeout</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sessions / devices list -->
+        <section class="wp-card wp-stack" id="secSessionsCard">
+          <div class="wp-card-head">
+            <div>
+              <h2 data-i18n="security_sessions_title">Active Sessions &amp; Devices</h2>
+              <p class="wp-muted" data-i18n="security_sessions_desc">View and revoke active sign-in sessions for your account.</p>
+            </div>
+          </div>
+          <div class="wp-toolbar wp-stack">
+            <button type="button" id="secRevokeOthersBtn" class="wp-btn wp-btn-ghost wp-btn-sm" data-i18n="security_revoke_others">Revoke All Other Sessions</button>
+          </div>
+          <div id="secSessionsList" class="wp-feed-list"></div>
+        </section>
+
+        <!-- Login alerts -->
+        <section class="wp-card wp-stack" id="secAlertsCard">
+          <div class="wp-card-head">
+            <div>
+              <h2 data-i18n="security_alerts_title">Login Alerts</h2>
+              <p class="wp-muted" data-i18n="security_alerts_desc">New-device and successful sign-in alerts for your account.</p>
+            </div>
+          </div>
+          <div id="secAlertsList" class="wp-feed-list"></div>
+        </section>
       </section>
 
       <!-- 12. AI Console (OpenCode BYO / Super Admin Global + Exam Cron Control) -->

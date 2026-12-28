@@ -8,6 +8,41 @@ import kotlinx.coroutines.launch
 import org.json.JSONArray
 import org.json.JSONObject
 
+internal fun MainActivity.bridgeAdminFetchSystemHealth(callbackId: String?) {
+    val host = this
+    val safeCb = callbackId.orEmpty().trim().take(64).ifBlank { "admin_system_health" }
+    lifecycleScope.launch {
+        val result = AdminPanelManager.fetchSystemHealth(host)
+        val resJson: String = result.fold(
+            onSuccess = {
+                org.json.JSONObject()
+                    .put("ok", true)
+                    .put("checkedAt", it.checkedAt)
+                    .put("requestId", it.requestId)
+                    .put("checks", org.json.JSONArray(it.checks.map { c ->
+                        org.json.JSONObject()
+                            .put("name", c.name)
+                            .put("status", c.status)
+                            .put("latencyMs", c.latencyMs)
+                            .apply { if (c.detail != null) put("detail", c.detail) }
+                    }))
+                    .toString()
+            },
+            onFailure = {
+                org.json.JSONObject()
+                    .put("ok", false)
+                    .put("error", it.message ?: "System health fetch failed")
+                    .toString()
+            }
+        )
+        if (!host.isFinishing && !host.isDestroyed) {
+            host.broadcastJsEvent(
+                "if (window.onNativeAdminSystemHealthResult) window.onNativeAdminSystemHealthResult(${org.json.JSONObject.quote(safeCb)}, ${org.json.JSONObject.quote(resJson)});"
+            )
+        }
+    }
+}
+
 internal fun MainActivity.bridgeAdminFetchDashboard() {
     val host = this
     lifecycleScope.launch {

@@ -11938,6 +11938,7 @@ Disallow: /notes_data/practice_bank/</pre>
       portalAdminAttempted: false,
       portalAdminError: "",
       portalAdminData: { users: [], crashReports: [], liveTests: [], uninstallRequests: [], auditLogs: [], deletionRequests: [] },
+      portalAdminHealth: { ok: false, checks: [], loading: false, error: '' },
       portalGuardianConsentChecked: false,
       portalDeletionRequestStatus: "",
       portalDeletionRequestBusy: false,
@@ -16769,6 +16770,10 @@ ${found}` : found;
             queueMicrotask(function() {
               try {
                 window.AndroidBridge.adminFetchDashboard();
+                if (window.AndroidBridge && typeof window.AndroidBridge.adminFetchSystemHealth === "function") {
+                  state.portalAdminHealth.loading = true;
+                  window.AndroidBridge.adminFetchSystemHealth("startup_health");
+                }
               } catch (_e) {
                 state.portalAdminLoading = false;
                 if (MODE === "dashboard") fn.renderDashboard();
@@ -16961,6 +16966,7 @@ ${found}` : found;
           <button type="button" class="btn btn-sm" data-portal-view-as="student">🎓 ${fn.t("View as Student", "Student व्यू")}</button>
         `)}
         ${renderPortalDemoBuilderHtml()}
+        ${renderPortalAdminSystemHealthHtml()}
       `;
       }
       return `${demoBanner}<section class="countdown-card" style="margin-bottom:10px;">
@@ -16978,6 +16984,33 @@ ${found}` : found;
       ${extraControls}
     </section>`;
     }
+    function renderPortalAdminSystemHealthHtml() {
+      const h = state.portalAdminHealth || {};
+      const checks = Array.isArray(h.checks) ? h.checks : [];
+      const ok = h.ok === true;
+      const badge = ok ? "\u2705" : (checks.length ? "\u26a0" : "\u2796");
+      const title = ok ? "\u0938\u093f\u0938\u094d\u091f\u092e \u0935\u094d\u0935\u0938\u093f" : "\u0938\u093f\u0938\u094d\u091f\u092e degraded/down";
+      const rows = checks.map(function(c) {
+        const st = String(c.status || "down").toLowerCase();
+        const icon = st === "ok" ? "\u2705" : (st === "degraded" ? "\u26a0" : "\u274c");
+        const lat = typeof c.latencyMs === "number" && c.latencyMs >= 0 ? " (" + c.latencyMs + " ms)" : "";
+        const detail = c.detail ? " \u2014 " + fn.esc(String(c.detail)) : "";
+        return '<div style="display:flex;justify-content:space-between;font-size:12px;padding:4px 6px;border-bottom:1px solid var(--border);">' +
+          '<span>' + icon + ' ' + fn.esc(String(c.name || "check")) + '</span>' +
+          '<span style="font-weight:800;">' + fn.esc(st) + lat + detail + '</span>' +
+          '</div>';
+      }).join("");
+      const loading = h.loading === true ? '<div style="font-size:12px;color:var(--muted);">Loading system health…</div>' : "";
+      const err = h.error ? '<div style="font-size:12px;color:#b00020;margin-top:4px;">' + fn.esc(String(h.error)) + '</div>' : "";
+      return '<div class="admin-card-box" style="margin-top:10px;">' +
+        '<div style="font-weight:800;font-size:12.5px;margin-bottom:6px;">' + badge + ' ' + fn.esc(title) + '</div>' +
+        loading +
+        '<div style="font-size:11px;color:var(--muted);">' + (checks.length ? checks.length + " checks" : "no checks") + '</div>' +
+        '<div style="max-height:180px;overflow-y:auto;border:1px solid var(--border);border-radius:8px;background:var(--bg);">' + rows + '</div>' +
+        err +
+        '</div>';
+    }
+
     function formatPortalFirestoreError(raw, fallback) {
       const msg = String(raw || "").trim();
       const lower = msg.toLowerCase();
@@ -17336,6 +17369,24 @@ ${found}` : found;
         }
       } catch (_e) {
         state.portalAdminError = "Admin data parse error";
+      }
+      if (MODE === "dashboard") fn.renderDashboard();
+    };
+    window.onNativeAdminSystemHealthResult = function(callbackId, payloadJson) {
+      state.portalAdminHealth.loading = false;
+      try {
+        const parsed = JSON.parse(String(payloadJson || "{}"));
+        if (parsed && parsed.ok === false && parsed.error) {
+          state.portalAdminHealth.error = parsed.error || "System health unavailable.";
+          state.portalAdminHealth.checks = [];
+        } else {
+          state.portalAdminHealth.error = "";
+          state.portalAdminHealth.ok = parsed.ok === true;
+          state.portalAdminHealth.checks = Array.isArray(parsed.checks) ? parsed.checks : [];
+        }
+      } catch (_e) {
+        state.portalAdminHealth.error = "System health parse error.";
+        state.portalAdminHealth.checks = [];
       }
       if (MODE === "dashboard") fn.renderDashboard();
     };

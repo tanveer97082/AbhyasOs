@@ -67,6 +67,7 @@ final class AdminApiController
 
         match (true) {
             $resource === '' => $this->index(),
+            $resource === 'health' => $this->health(),
             $resource === 'notes' => $this->notes(),
             $resource === 'mcqs' => $this->mcqs(),
             $resource === 'notices' => $this->notices(),
@@ -125,6 +126,7 @@ final class AdminApiController
             'pagination' => '{ page, limit, total, totalPages }',
             'resources' => [
                 ['path' => '/api/v1/notes', 'method' => 'GET', 'auth' => 'requireUser', 'filters' => ['subject', 'class', 'status', 'q'], 'description' => 'List notes/chapters with pagination, filtering, and search.'],
+                ['path' => '/api/v1/health', 'method' => 'GET', 'auth' => 'public read-only', 'filters' => [], 'description' => 'System health/readiness status. Returns { ok, checkedAt, requestId, checks[] }. Degrades gracefully, never 500 for a single dependency.'],
                 ['path' => '/api/v1/mcqs', 'method' => 'GET', 'auth' => 'requireUser', 'filters' => ['tier', 'topic', 'difficulty', 'q'], 'description' => 'List MCQs with pagination, filtering, and search.'],
                 ['path' => '/api/v1/notices', 'method' => 'GET', 'auth' => 'requireUser', 'filters' => [], 'description' => 'List official notices with pagination.'],
                 ['path' => '/api/v1/media', 'method' => 'GET', 'auth' => 'requireUser', 'filters' => ['folder', 'mime'], 'description' => 'List uploaded media files with pagination, filtering.'],
@@ -159,6 +161,188 @@ final class AdminApiController
      * GET /api/v1/notes — list notes/chapters.
      * Query: ?subject, ?class, ?status, ?q, ?page, ?limit
      */
+
+    /**
+     * GET /api/v1/health — system health/readiness status.
+     * Public read-only (no PII). Degrades gracefully: never returns 500 for a
+     * single failing dependency.
+     * Response: { ok, checkedAt, requestId, checks: [{ name, status, latencyMs, detail? }] }
+     */
+    public function health(): never
+    {
+        $checkedAt = (new DateTime('now', new DateTimeZone('UTC')))->format(DateTimeInterface::ATOM);
+        $requestId = Http::uuidV4();
+        $checks = [];
+        $allCriticalOk = true;
+
+        $checks[] = $this->checkDatabase();
+        $checks[] = $this->checkSiteSettings();
+        $checks[] = $this->checkStorage();
+        $checks[] = $this->checkContentOrigin();
+        $checks[] = $this->checkFirebase();
+        $checks[] = $this->checkJobs();
+
+        foreach ($checks as $c) {
+            if ($c['status'] === 'down') {
+                $allCriticalOk = false;
+            }
+        }
+
+        Http::json([
+            'ok' => $allCriticalOk,
+            'checkedAt' => $checkedAt,
+            'requestId' => $requestId,
+            'checks' => $checks,
+        ]);
+    }
+
+    /**
+     * Run a single dependency check, measuring latency in ms.
+     * @param string $name
+     * @param callable(): array{status: string, detail?: string} $fn
+     * @return array{name: string, status: string, latencyMs: int, detail?: string}
+     */
+    private function check(string $name, callable $fn): array
+    {
+        $start = microtime(true);
+        try {
+            $res = $fn();
+            $latencyMs = (int) round((microtime(true) - $start) * 1000);
+            $status = $res['status'] ?? 'down';
+            if (!in_array($status, ['ok', 'degraded', 'down'], true)) {
+                $status = 'down';
+            }
+            $out = ['name' => $name, 'status' => $status, 'latencyMs' => $latencyMs];
+            if (isset($res['detail']) && is_string($res['detail'])) {
+                $out['detail'] = $res['detail'];
+            }
+            return $out;
+        } catch (\Throwable $e) {
+            $latencyMs = (int) round((microtime(true) - $start) * 1000);
+            return ['name' => $name, 'status' => 'down', 'latencyMs' => $latencyMs, 'detail' => $e->getMessage()];
+        }
+    }
+
+    private function checkDatabase(): array
+    {
+        return $this->check('database', function (): array {
+            $pdo = Database::pdo();
+            $stmt = $pdo->prepare('SELECT 1');
+            $stmt->execute();
+            $row = $stmt->fetchColumn();
+            if ($row === false || (int) $row !== 1) {
+                return ['status' => 'down', 'detail' => 'SELECT 1 returned unexpected value'];
+            }
+            return ['status' => 'ok', 'detail' => 'database reachable'];
+        });
+    }
+
+    private function checkSiteSettings(): array
+    {
+        return $this->check('site_settings', function (): array {
+            $pdo = Database::pdo();
+            try {
+                $stmt = $pdo->prepare('SELECT setting_value FROM site_settings WHERE setting_key = :k LIMIT 1');
+                $stmt->execute([':k' => 'site_title']);
+                $val = $stmt->fetchColumn();
+                if ($val === false) {
+                    return ['status' => 'down', 'detail' => 'site_settings table empty or key missing'];
+                }
+                return ['status' => 'ok', 'detail' => 'site_settings readable'];
+            } catch (\Throwable $e) {
+                // Table may not exist on fresh install -> degrade, not 500
+                return ['status' => 'down', 'detail' => 'site_settings table unavailable: ' . $e->getMessage()];
+            }
+        });
+    }
+
+    private function checkStorage(): array
+    {
+        return $this->check('storage', function (): array {
+            $uploadDir = Env::resolvePath('public/uploads');
+            if (!is_dir($uploadDir) && !@mkdir($uploadDir, 0750, true) && !is_dir($uploadDir)) {
+                return ['status' => 'down', 'detail' => 'uploads dir missing and not creatable'];
+            }
+            $testFile = $uploadDir . DIRECTORY_SEPARATOR . '.health_' . Http::uuidV4() . '.tmp';
+            $ok = @file_put_contents($testFile, 'health') !== false;
+            if ($ok) {
+                @unlink($testFile);
+            }
+            if (!$ok) {
+                return ['status' => 'down', 'detail' => 'uploads dir not writable'];
+            }
+            return ['status' => 'ok', 'detail' => 'uploads dir writable'];
+        });
+    }
+
+    private function checkContentOrigin(): array
+    {
+        return $this->check('content_origin', function (): array {
+            $url = rtrim(Env::get('APP_URL', ''), '/') . '/r2/';
+            if ($url === '/r2/') {
+                $url = 'https://abhyasos.dpdns.org/r2/';
+            }
+            $parsed = parse_url($url);
+            if ($parsed === false || !isset($parsed['scheme']) || !isset($parsed['host'])) {
+                return ['status' => 'down', 'detail' => 'invalid content origin URL'];
+            }
+            $ctx = stream_context_create(['http' => [
+                'method' => 'HEAD',
+                'timeout' => 5,
+                'ignore_errors' => true,
+            ]]);
+            $res = @file_get_contents($url, false, $ctx);
+            if ($res === false) {
+                return ['status' => 'degraded', 'detail' => 'content origin HEAD request failed'];
+            }
+            return ['status' => 'ok', 'detail' => 'content origin reachable'];
+        });
+    }
+
+    private function checkFirebase(): array
+    {
+        return $this->check('firebase', function (): array {
+            $configFile = Env::resolvePath('firebase-applet-config.json');
+            if (!is_file($configFile)) {
+                return ['status' => 'degraded', 'detail' => 'firebase config file not present'];
+            }
+            $json = json_decode(file_get_contents($configFile), true);
+            if (!is_array($json) || empty($json)) {
+                return ['status' => 'degraded', 'detail' => 'firebase config unreadable'];
+            }
+            return ['status' => 'ok', 'detail' => 'firebase config present'];
+        });
+    }
+
+    private function checkJobs(): array
+    {
+        return $this->check('jobs', function (): array {
+            $cronFile = Env::resolvePath('data/cron_seen_notices.json');
+            $ts = null;
+            if (is_file($cronFile)) {
+                $data = json_decode(file_get_contents($cronFile), true);
+                if (is_array($data) && isset($data['last_run_at'])) {
+                    $ts = (string) $data['last_run_at'];
+                }
+            }
+            if ($ts === null) {
+                // Fall back to a site_setting timestamp if present
+                try {
+                    $pdo = Database::pdo();
+                    $stmt = $pdo->prepare('SELECT setting_value FROM site_settings WHERE setting_key = :k LIMIT 1');
+                    $stmt->execute([':k' => 'last_cron_sync_exams_at']);
+                    $ts = $stmt->fetchColumn();
+                } catch (\Throwable) {
+                    $ts = null;
+                }
+            }
+            if ($ts === null) {
+                return ['status' => 'degraded', 'detail' => 'no last cron-sync-exams timestamp found'];
+            }
+            return ['status' => 'ok', 'detail' => 'last cron-sync-exams at ' . $ts];
+        });
+    }
+
     public function notes(): never
     {
         AuthMiddleware::requireUser();

@@ -58,6 +58,8 @@ object AdminPanelManager {
     private const val PREF_OFFLINE_CHAPTER_TS = "admin_offline_chapter_ts_v1"
     private const val PREF_QUESTION_OVERRIDES = "admin_question_overrides_v1"
     private const val PREF_AUTH_SETTINGS = "app_config_auth_settings_v1"
+    private const val PREF_ADMIN_LAST_ACTIVITY = "admin_last_activity_ms"
+    private const val PREF_ADMIN_REAUTH_AT = "admin_reauth_at_ms"
     private val SAFE_COLLECTION_REGEX = Regex("^[a-zA-Z0-9_-]{1,64}$")
     private val SAFE_DOC_PATH_REGEX = Regex("^[a-zA-Z0-9_/-]{3,160}$")
     private val PUBLIC_APP_CONFIG_DOCS = setOf(
@@ -1606,6 +1608,35 @@ object AdminPanelManager {
         }
     }
 
+    /** POST a JSON body to a PHP admin endpoint (PHP_BASE_URL + path). */
+    suspend fun phpPostJson(context: Context, path: String, body: JSONObject): Result<String> = withContext(Dispatchers.IO) {
+        try {
+            val (_, token) = AdminPanelFirestoreHelpers.requireAdminToken(context)
+            val conn = (URL("$PHP_BASE_URL$path").openConnection() as HttpURLConnection).apply {
+                requestMethod = "POST"
+                setRequestProperty("Authorization", "Bearer $token")
+                setRequestProperty("Content-Type", "application/json; charset=UTF-8")
+                connectTimeout = 15000
+                readTimeout = 15000
+                doOutput = true
+            }
+            try {
+                OutputStreamWriter(conn.outputStream, Charsets.UTF_8).use { it.write(body.toString()) }
+                val code = conn.responseCode
+                val text = readBody(if (code in 200..299) conn.inputStream else conn.errorStream)
+                if (code !in 200..299) {
+                    throw IllegalStateException("PHP POST $path failed ($code): ${text.take(500)}")
+                }
+                Result.success(text)
+            } finally {
+                conn.disconnect()
+            }
+        } catch (ex: Exception) {
+            Log.e(TAG, "phpPostJson $path failed", ex)
+            Result.failure(ex)
+        }
+    }
+
     private fun readBody(stream: InputStream?): String {
         if (stream == null) return ""
         return BufferedReader(InputStreamReader(stream, Charsets.UTF_8)).use { it.readText() }
@@ -1951,6 +1982,8 @@ object AdminPanelManager {
 
     data class ThemeTokenEntry(val group: String, val key: String, val value: String)
     data class ThemeTokens(val tokens: List<ThemeTokenEntry>)
+    data class HealthCheck(val name: String, val status: String, val latencyMs: Int, val detail: String? = null)
+    data class HealthResponse(val ok: Boolean, val checkedAt: String, val requestId: String, val checks: List<HealthCheck>)
 
     private fun phpV1Request(token: String, path: String, method: String = "GET", jsonBody: String? = null): String {
         val conn = (URL("$PHP_BASE_URL$path").openConnection() as HttpURLConnection).apply {
@@ -2022,6 +2055,35 @@ object AdminPanelManager {
         }
     }
 
+    /** Phase 10.1: GET /api/v1/health — system health/readiness status. */
+    suspend fun fetchSystemHealth(context: Context): Result<HealthResponse> = withContext(Dispatchers.IO) {
+        try {
+            val (_, token) = AdminPanelFirestoreHelpers.requireAdminToken(context)
+            val raw = phpV1Request(token, "/api/v1/health")
+            val json = org.json.JSONObject(raw)
+            val ok = json.optBoolean("ok", false)
+            val checkedAt = json.optString("checkedAt", "")
+            val requestId = json.optString("requestId", "")
+            val checks = mutableListOf<HealthCheck>()
+            val arr = json.optJSONArray("checks")
+            if (arr != null) {
+                for (i in 0 until arr.length()) {
+                    val o = arr.optJSONObject(i) ?: continue
+                    checks.add(HealthCheck(
+                        name = o.optString("name", ""),
+                        status = o.optString("status", "down"),
+                        latencyMs = o.optInt("latencyMs", -1),
+                        detail = o.optString("detail").takeIf { it.isNotBlank() }
+                    ))
+                }
+            }
+            Result.success(HealthResponse(ok, checkedAt, requestId, checks))
+        } catch (ex: Exception) {
+            Log.e(TAG, "fetchSystemHealth failed", ex)
+            Result.failure(ex)
+        }
+    }
+
     suspend fun publishThemeTokens(context: Context): Result<Unit> = withContext(Dispatchers.IO) {
         try {
             val (_, token) = AdminPanelFirestoreHelpers.requireAdminToken(context)
@@ -2066,6 +2128,1339 @@ object AdminPanelManager {
             Result.success(json.optString("css", ""))
         } catch (ex: Exception) {
             Log.e(TAG, "fetchThemeCss failed", ex)
+            Result.failure(ex)
+        }
+    }
+
+    // ==================== Phase 9.1 — Staff account protection (PHP panel) ====================
+
+    data class StaffSession(
+        val id: String,
+        val deviceName: String,
+        val userAgent: String,
+        val ipHash: String,
+        val isCurrent: Boolean,
+        val lastSeenAt: String?,
+        val createdAt: String?,
+        val expiresAt: String?,
+        val revokedAt: String?,
+    )
+
+    data class LoginAlert(
+        val id: String,
+        val event: String,
+        val deviceName: String?,
+        val userAgent: String?,
+        val ipHash: String?,
+        val occurredAt: String?,
+        val acknowledged: Boolean,
+    )
+
+    /** List the logged-in staff user's active sessions/devices (GET /api/admin/staff/sessions). */
+    suspend fun fetchStaffSessions(context: Context): Result<List<StaffSession>> = withContext(Dispatchers.IO) {
+        try {
+            val (_, token) = AdminPanelFirestoreHelpers.requireAdminToken(context)
+            val conn = (URL("$PHP_BASE_URL/api/admin/staff/sessions").openConnection() as HttpURLConnection).apply {
+                requestMethod = "GET"
+                setRequestProperty("Authorization", "Bearer $token")
+                connectTimeout = 15000
+                readTimeout = 15000
+            }
+            try {
+                val code = conn.responseCode
+                val text = readBody(if (code in 200..299) conn.inputStream else conn.errorStream)
+                if (code !in 200..299) {
+                    throw IllegalStateException("PHP staff sessions failed ($code): ${text.take(500)}")
+                }
+                val json = JSONObject(text)
+                val arr = json.optJSONArray("sessions")
+                val list = mutableListOf<StaffSession>()
+                if (arr != null) {
+                    for (i in 0 until arr.length()) {
+                        val o = arr.optJSONObject(i) ?: continue
+                        list.add(StaffSession(
+                            id = o.optString("id", ""),
+                            deviceName = o.optString("device_name", ""),
+                            userAgent = o.optString("user_agent", ""),
+                            ipHash = o.optString("ip_hash", ""),
+                            isCurrent = o.optBoolean("is_current", false),
+                            lastSeenAt = o.optString("last_seen_at").takeIf { it.isNotBlank() },
+                            createdAt = o.optString("created_at").takeIf { it.isNotBlank() },
+                            expiresAt = o.optString("expires_at").takeIf { it.isNotBlank() },
+                            revokedAt = o.optString("revoked_at").takeIf { it.isNotBlank() },
+                        ))
+                    }
+                }
+                Result.success(list)
+            } finally {
+                conn.disconnect()
+            }
+        } catch (ex: Exception) {
+            Log.e(TAG, "fetchStaffSessions failed", ex)
+            Result.failure(ex)
+        }
+    }
+
+    /** Revoke a specific session or all other sessions (POST /api/admin/staff/sessions/revoke). */
+    suspend fun revokeStaffSession(
+        context: Context,
+        sessionId: String? = null,
+        revokeAllOthers: Boolean = false
+    ): Result<Unit> = withContext(Dispatchers.IO) {
+        try {
+            val (_, token) = AdminPanelFirestoreHelpers.requireAdminToken(context)
+            val body = JSONObject().apply {
+                if (revokeAllOthers) put("revokeAllOthers", true)
+                else if (sessionId.isNotBlank()) put("sessionId", sessionId)
+                else throw IllegalArgumentException("sessionId or revokeAllOthers required")
+            }
+            val conn = (URL("$PHP_BASE_URL/api/admin/staff/sessions/revoke").openConnection() as HttpURLConnection).apply {
+                requestMethod = "POST"
+                setRequestProperty("Authorization", "Bearer $token")
+                setRequestProperty("Content-Type", "application/json; charset=UTF-8")
+                connectTimeout = 15000
+                readTimeout = 15000
+                doOutput = true
+            }
+            try {
+                OutputStreamWriter(conn.outputStream, Charsets.UTF_8).use { it.write(body.toString()) }
+                val code = conn.responseCode
+                val text = readBody(if (code in 200..299) conn.inputStream else conn.errorStream)
+                if (code !in 200..299) {
+                    throw IllegalStateException("PHP revoke session failed ($code): ${text.take(500)}")
+                }
+                Result.success(Unit)
+            } finally {
+                conn.disconnect()
+            }
+        } catch (ex: Exception) {
+            Log.e(TAG, "revokeStaffSession failed", ex)
+            Result.failure(ex)
+        }
+    }
+
+    /** Get MFA enrollment state (GET /api/admin/staff/mfa). */
+    suspend fun fetchStaffMfa(context: Context): Result<Boolean> = withContext(Dispatchers.IO) {
+        try {
+            val (_, token) = AdminPanelFirestoreHelpers.requireAdminToken(context)
+            val conn = (URL("$PHP_BASE_URL/api/admin/staff/mfa").openConnection() as HttpURLConnection).apply {
+                requestMethod = "GET"
+                setRequestProperty("Authorization", "Bearer $token")
+                connectTimeout = 15000
+                readTimeout = 15000
+            }
+            try {
+                val code = conn.responseCode
+                val text = readBody(if (code in 200..299) conn.inputStream else conn.errorStream)
+                if (code !in 200..299) {
+                    throw IllegalStateException("PHP staff mfa failed ($code): ${text.take(500)}")
+                }
+                val json = JSONObject(text)
+                val mfa = json.optJSONObject("mfa")
+                Result.success(mfa?.optBoolean("enabled", false) ?: false)
+            } finally {
+                conn.disconnect()
+            }
+        } catch (ex: Exception) {
+            Log.e(TAG, "fetchStaffMfa failed", ex)
+            Result.failure(ex)
+        }
+    }
+
+    /** Enable/disable MFA (POST /api/admin/staff/mfa/toggle). */
+    suspend fun toggleStaffMfa(context: Context, enable: Boolean): Result<Unit> = withContext(Dispatchers.IO) {
+        try {
+            val (_, token) = AdminPanelFirestoreHelpers.requireAdminToken(context)
+            val body = JSONObject().apply { put("enable", enable); put("method", "totp") }
+            val conn = (URL("$PHP_BASE_URL/api/admin/staff/mfa/toggle").openConnection() as HttpURLConnection).apply {
+                requestMethod = "POST"
+                setRequestProperty("Authorization", "Bearer $token")
+                setRequestProperty("Content-Type", "application/json; charset=UTF-8")
+                connectTimeout = 15000
+                readTimeout = 15000
+                doOutput = true
+            }
+            try {
+                OutputStreamWriter(conn.outputStream, Charsets.UTF_8).use { it.write(body.toString()) }
+                val code = conn.responseCode
+                val text = readBody(if (code in 200..299) conn.inputStream else conn.errorStream)
+                if (code !in 200..299) {
+                    throw IllegalStateException("PHP toggle mfa failed ($code): ${text.take(500)}")
+                }
+                Result.success(Unit)
+            } finally {
+                conn.disconnect()
+            }
+        } catch (ex: Exception) {
+            Log.e(TAG, "toggleStaffMfa failed", ex)
+            Result.failure(ex)
+        }
+    }
+
+    /** List login alerts (GET /api/admin/staff/alerts). */
+    suspend fun fetchStaffLoginAlerts(context: Context): Result<List<LoginAlert>> = withContext(Dispatchers.IO) {
+        try {
+            val (_, token) = AdminPanelFirestoreHelpers.requireAdminToken(context)
+            val conn = (URL("$PHP_BASE_URL/api/admin/staff/alerts").openConnection() as HttpURLConnection).apply {
+                requestMethod = "GET"
+                setRequestProperty("Authorization", "Bearer $token")
+                connectTimeout = 15000
+                readTimeout = 15000
+            }
+            try {
+                val code = conn.responseCode
+                val text = readBody(if (code in 200..299) conn.inputStream else conn.errorStream)
+                if (code !in 200..299) {
+                    throw IllegalStateException("PHP staff alerts failed ($code): ${text.take(500)}")
+                }
+                val json = JSONObject(text)
+                val arr = json.optJSONArray("alerts")
+                val list = mutableListOf<LoginAlert>()
+                if (arr != null) {
+                    for (i in 0 until arr.length()) {
+                        val o = arr.optJSONObject(i) ?: continue
+                        list.add(LoginAlert(
+                            id = o.optString("id", ""),
+                            event = o.optString("event", ""),
+                            deviceName = o.optString("device_name").takeIf { it.isNotBlank() },
+                            userAgent = o.optString("user_agent").takeIf { it.isNotBlank() },
+                            ipHash = o.optString("ip_hash").takeIf { it.isNotBlank() },
+                            occurredAt = o.optString("occurred_at").takeIf { it.isNotBlank() },
+                            acknowledged = o.optBoolean("acknowledged", false),
+                        ))
+                    }
+                }
+                Result.success(list)
+            } finally {
+                conn.disconnect()
+            }
+        } catch (ex: Exception) {
+            Log.e(TAG, "fetchStaffLoginAlerts failed", ex)
+            Result.failure(ex)
+        }
+    }
+
+    /** Acknowledge a login alert (POST /api/admin/staff/alerts/ack). */
+    suspend fun ackStaffLoginAlert(context: Context, alertId: Int): Result<Unit> = withContext(Dispatchers.IO) {
+        try {
+            val (_, token) = AdminPanelFirestoreHelpers.requireAdminToken(context)
+            val body = JSONObject().apply { put("alertId", alertId) }
+            val conn = (URL("$PHP_BASE_URL/api/admin/staff/alerts/ack").openConnection() as HttpURLConnection).apply {
+                requestMethod = "POST"
+                setRequestProperty("Authorization", "Bearer $token")
+                setRequestProperty("Content-Type", "application/json; charset=UTF-8")
+                connectTimeout = 15000
+                readTimeout = 15000
+                doOutput = true
+            }
+            try {
+                OutputStreamWriter(conn.outputStream, Charsets.UTF_8).use { it.write(body.toString()) }
+                val code = conn.responseCode
+                val text = readBody(if (code in 200..299) conn.inputStream else conn.errorStream)
+                if (code !in 200..299) {
+                    throw IllegalStateException("PHP ack alert failed ($code): ${text.take(500)}")
+                }
+                Result.success(Unit)
+            } finally {
+                conn.disconnect()
+            }
+        } catch (ex: Exception) {
+            Log.e(TAG, "ackStaffLoginAlert failed", ex)
+            Result.failure(ex)
+        }
+    }
+
+    /** Get idle timeout minutes (GET /api/admin/staff/idle-timeout). */
+    suspend fun fetchStaffIdleTimeout(context: Context): Result<Int> = withContext(Dispatchers.IO) {
+        try {
+            val (_, token) = AdminPanelFirestoreHelpers.requireAdminToken(context)
+            val conn = (URL("$PHP_BASE_URL/api/admin/staff/idle-timeout").openConnection() as HttpURLConnection).apply {
+                requestMethod = "GET"
+                setRequestProperty("Authorization", "Bearer $token")
+                connectTimeout = 15000
+                readTimeout = 15000
+            }
+            try {
+                val code = conn.responseCode
+                val text = readBody(if (code in 200..299) conn.inputStream else conn.errorStream)
+                if (code !in 200..299) {
+                    throw IllegalStateException("PHP idle timeout failed ($code): ${text.take(500)}")
+                }
+                val json = JSONObject(text)
+                Result.success(json.optInt("idleTimeoutMinutes", 30))
+            } finally {
+                conn.disconnect()
+            }
+        } catch (ex: Exception) {
+            Log.e(TAG, "fetchStaffIdleTimeout failed", ex)
+            Result.failure(ex)
+        }
+    }
+
+    /** Re-authenticate with password before a high-impact action (POST /api/admin/staff/reauth). */
+    suspend fun reauthStaff(
+        context: Context,
+        password: String,
+        action: String = "high_impact_action"
+    ): Result<Unit> = withContext(Dispatchers.IO) {
+        try {
+            val (_, token) = AdminPanelFirestoreHelpers.requireAdminToken(context)
+            val body = JSONObject().apply {
+                put("password", password)
+                put("action", action)
+            }
+            val conn = (URL("$PHP_BASE_URL/api/admin/staff/reauth").openConnection() as HttpURLConnection).apply {
+                requestMethod = "POST"
+                setRequestProperty("Authorization", "Bearer $token")
+                setRequestProperty("Content-Type", "application/json; charset=UTF-8")
+                connectTimeout = 15000
+                readTimeout = 15000
+                doOutput = true
+            }
+            try {
+                OutputStreamWriter(conn.outputStream, Charsets.UTF_8).use { it.write(body.toString()) }
+                val code = conn.responseCode
+                val text = readBody(if (code in 200..299) conn.inputStream else conn.errorStream)
+                if (code !in 200..299) {
+                    throw IllegalStateException("PHP reauth failed ($code): ${text.take(500)}")
+                }
+                Result.success(Unit)
+            } finally {
+                conn.disconnect()
+            }
+        } catch (ex: Exception) {
+            Log.e(TAG, "reauthStaff failed", ex)
+            Result.failure(ex)
+        }
+    }
+
+    /** Verify TOTP code after MFA-required login (POST /api/auth/mfa-verify). */
+    suspend fun mfaVerify(context: Context, challenge: String, totpCode: String): Result<String> = withContext(Dispatchers.IO) {
+        try {
+            val body = JSONObject().apply {
+                put("mfa_challenge", challenge)
+                put("totp_code", totpCode)
+            }
+            val conn = (URL("$PHP_BASE_URL/api/auth/mfa-verify").openConnection() as HttpURLConnection).apply {
+                requestMethod = "POST"
+                setRequestProperty("Content-Type", "application/json; charset=UTF-8")
+                connectTimeout = 15000
+                readTimeout = 15000
+                doOutput = true
+            }
+            try {
+                OutputStreamWriter(conn.outputStream, Charsets.UTF_8).use { it.write(body.toString()) }
+                val code = conn.responseCode
+                val text = readBody(if (code in 200..299) conn.inputStream else conn.errorStream)
+                if (code !in 200..299) {
+                    throw IllegalStateException("PHP mfa-verify failed ($code): ${text.take(500)}")
+                }
+                Result.success(text)
+            } finally {
+                conn.disconnect()
+            }
+        } catch (ex: Exception) {
+            Log.e(TAG, "mfaVerify failed", ex)
+            Result.failure(ex)
+        }
+    }
+
+    // ==================== Phase 9.1 — Android idle timeout & re-auth tracking ====================
+
+    /** Mark the current time as admin activity (call on each admin interaction). */
+    fun recordAdminActivity(context: Context) {
+        AppPreferences.prefs(context).edit().putLong(PREF_ADMIN_LAST_ACTIVITY, System.currentTimeMillis()).apply()
+    }
+
+    /** Record that the admin has just re-authenticated (resets idle + re-auth window). */
+    fun markAdminReauth(context: Context) {
+        val now = System.currentTimeMillis()
+        AppPreferences.prefs(context).edit()
+            .putLong(PREF_ADMIN_LAST_ACTIVITY, now)
+            .putLong(PREF_ADMIN_REAUTH_AT, now)
+            .apply()
+    }
+
+    /**
+     * Returns true when the admin has been idle longer than the configured timeout
+     * (from PHP site_settings admin_idle_timeout_minutes, default 30 min), meaning
+     * re-authentication is required before the next high-impact action.
+     */
+    fun isAdminIdleExceeded(context: Context): Boolean {
+        val prefs = AppPreferences.prefs(context)
+        val lastActivity = prefs.getLong(PREF_ADMIN_LAST_ACTIVITY, 0L)
+        if (lastActivity <= 0L) return false
+        val idleMinutes = getAdminIdleTimeoutMinutes(context)
+        if (idleMinutes <= 0) return false // disabled
+        return (System.currentTimeMillis() - lastActivity) > (idleMinutes.toLong() * 60 * 1000)
+    }
+
+    /** Reads admin_idle_timeout_minutes from locally cached auth_settings (default 30). */
+    fun getAdminIdleTimeoutMinutes(context: Context): Int {
+        val raw = AppPreferences.prefs(context).getString(PREF_AUTH_SETTINGS, "{}").orEmpty()
+        return runCatching { JSONObject(raw).optInt("admin_idle_timeout_minutes", 30) }.getOrDefault(30)
+    }
+
+    /**
+     * Returns a failed Result when idle timeout is exceeded (caller should prompt
+     * for re-auth). Otherwise returns success. Call before high-impact actions.
+     */
+    fun requireAuthIfIdle(context: Context): Result<Unit> = withContext(Dispatchers.IO) {
+        if (isAdminIdleExceeded(context)) {
+            Result.failure(IllegalStateException("idle_timeout_exceeded"))
+        } else {
+            Result.success(Unit)
+        }
+    }
+
+    // ==================== Phase 9.2 — Access reviews (PHP panel) ====================
+
+    data class AccessPreset(
+        val roleKey: String,
+        val isPreset: Boolean,
+        val displayName: String,
+        val description: String?,
+        val capabilities: List<String>,
+    )
+
+    data class AccessGrant(
+        val id: Int,
+        val name: String?,
+        val email: String?,
+        val role: String,
+        val isBanned: Boolean,
+        val capabilities: List<String>,
+        val isStaff: Boolean,
+        val grantExpiresAt: String?,
+        val grantExpired: Boolean,
+        val grantGrantedAt: String?,
+        val lastSeenAt: String?,
+    )
+
+    data class AccessReview(
+        val id: Int,
+        val title: String,
+        val scope: String,
+        val startedBy: Int,
+        val startedByName: String?,
+        val startedAt: String?,
+        val completedAt: String?,
+        val decisionDeadline: String?,
+        val status: String,
+        val decisionCount: Int,
+    )
+
+    data class AccessReviewDecision(
+        val id: Int,
+        val userId: Int,
+        val name: String?,
+        val email: String?,
+        val currentRole: String,
+        val currentCapabilities: List<String>,
+        val decidedRole: String?,
+        val decision: String,
+        val decidedBy: Int,
+        val decidedAt: String?,
+        val note: String?,
+    )
+
+    /** GET a JSON body from a PHP admin endpoint. */
+    private suspend fun phpGetJson(context: Context, path: String): String = withContext(Dispatchers.IO) {
+        val (_, token) = AdminPanelFirestoreHelpers.requireAdminToken(context)
+        val conn = (URL("$PHP_BASE_URL$path").openConnection() as HttpURLConnection).apply {
+            requestMethod = "GET"
+            setRequestProperty("Authorization", "Bearer $token")
+            setRequestProperty("Content-Type", "application/json; charset=UTF-8")
+            connectTimeout = 15000
+            readTimeout = 20000
+        }
+        try {
+            val code = conn.responseCode
+            val text = readBody(if (code in 200..299) conn.inputStream else conn.errorStream)
+            if (code !in 200..299) {
+                throw IllegalStateException("PHP GET $path failed ($code): ${text.take(500)}")
+            }
+            Result.success(text)
+        } finally {
+            conn.disconnect()
+        }
+    }
+
+    /** List least-privilege role presets (GET /api/admin/access/presets). */
+    suspend fun fetchAccessPresets(context: Context): Result<List<AccessPreset>> = withContext(Dispatchers.IO) {
+        try {
+            val text = phpGetJson(context, "/api/admin/access/presets")
+            val json = JSONObject(text)
+            val arr = json.optJSONArray("presets")
+            val list = mutableListOf<AccessPreset>()
+            if (arr != null) {
+                for (i in 0 until arr.length()) {
+                    val o = arr.optJSONObject(i) ?: continue
+                    val caps = mutableListOf<String>()
+                    val cArr = o.optJSONArray("capabilities")
+                    if (cArr != null) {
+                        for (j in 0 until cArr.length()) caps.add(cArr.optString(j, ""))
+                    }
+                    list.add(AccessPreset(
+                        roleKey = o.optString("role_key", ""),
+                        isPreset = o.optBoolean("is_preset", true),
+                        displayName = o.optString("display_name", ""),
+                        description = o.optString("description").takeIf { it.isNotBlank() },
+                        capabilities = caps,
+                    ))
+                }
+            }
+            Result.success(list)
+        } catch (ex: Exception) {
+            Log.e(TAG, "fetchAccessPresets failed", ex)
+            Result.failure(ex)
+        }
+    }
+
+    /** Apply a least-privilege preset to a staff user (POST /api/admin/access/presets/apply). */
+    suspend fun applyAccessPreset(
+        context: Context,
+        userId: String,
+        roleKey: String,
+    ): Result<Unit> = withContext(Dispatchers.IO) {
+        try {
+            val body = JSONObject().apply {
+                put("userId", userId)
+                put("role_key", roleKey)
+            }
+            val res = phpPostJson(context, "/api/admin/access/presets/apply", body)
+            res.map { Unit }
+        } catch (ex: Exception) {
+            Log.e(TAG, "applyAccessPreset failed", ex)
+            Result.failure(ex)
+        }
+    }
+
+    /** List staff users with role grants & temporary expiry (GET /api/admin/access/grants). */
+    suspend fun fetchAccessGrants(context: Context): Result<List<AccessGrant>> = withContext(Dispatchers.IO) {
+        try {
+            val text = phpGetJson(context, "/api/admin/access/grants")
+            val json = JSONObject(text)
+            val arr = json.optJSONArray("grants")
+            val list = mutableListOf<AccessGrant>()
+            if (arr != null) {
+                for (i in 0 until arr.length()) {
+                    val o = arr.optJSONObject(i) ?: continue
+                    val caps = mutableListOf<String>()
+                    val cArr = o.optJSONArray("capabilities")
+                    if (cArr != null) {
+                        for (j in 0 until cArr.length()) caps.add(cArr.optString(j, ""))
+                    }
+                    list.add(AccessGrant(
+                        id = o.optInt("id", 0),
+                        name = o.optString("name").takeIf { it.isNotBlank() },
+                        email = o.optString("email").takeIf { it.isNotBlank() },
+                        role = o.optString("role", "student"),
+                        isBanned = o.optBoolean("is_banned", false),
+                        capabilities = caps,
+                        isStaff = o.optBoolean("is_staff", false),
+                        grantExpiresAt = o.optString("grant_expires_at").takeIf { it.isNotBlank() },
+                        grantExpired = o.optBoolean("grant_expired", false),
+                        grantGrantedAt = o.optString("grant_granted_at").takeIf { it.isNotBlank() },
+                        lastSeenAt = o.optString("last_seen_at").takeIf { it.isNotBlank() },
+                    ))
+                }
+            }
+            Result.success(list)
+        } catch (ex: Exception) {
+            Log.e(TAG, "fetchAccessGrants failed", ex)
+            Result.failure(ex)
+        }
+    }
+
+    /** Set or clear expiry on a role grant (POST /api/admin/access/grants/expiry). */
+    suspend fun setGrantExpiry(
+        context: Context,
+        userId: String,
+        roleKey: String,
+        expiresAt: String?,
+    ): Result<Unit> = withContext(Dispatchers.IO) {
+        try {
+            val body = JSONObject().apply {
+                put("userId", userId)
+                put("role_key", roleKey)
+                put("expiresAt", expiresAt.orEmpty())
+            }
+            val res = phpPostJson(context, "/api/admin/access/grants/expiry", body)
+            res.map { Unit }
+        } catch (ex: Exception) {
+            Log.e(TAG, "setGrantExpiry failed", ex)
+            Result.failure(ex)
+        }
+    }
+
+    /** List access review cycles (GET /api/admin/access/reviews). */
+    suspend fun fetchAccessReviews(context: Context): Result<List<AccessReview>> = withContext(Dispatchers.IO) {
+        try {
+            val text = phpGetJson(context, "/api/admin/access/reviews")
+            val json = JSONObject(text)
+            val arr = json.optJSONArray("reviews")
+            val list = mutableListOf<AccessReview>()
+            if (arr != null) {
+                for (i in 0 until arr.length()) {
+                    val o = arr.optJSONObject(i) ?: continue
+                    list.add(AccessReview(
+                        id = o.optInt("id", 0),
+                        title = o.optString("title", ""),
+                        scope = o.optString("scope", "all_staff"),
+                        startedBy = o.optInt("started_by", 0),
+                        startedByName = o.optString("started_by_name").takeIf { it.isNotBlank() },
+                        startedAt = o.optString("started_at").takeIf { it.isNotBlank() },
+                        completedAt = o.optString("completed_at").takeIf { it.isNotBlank() },
+                        decisionDeadline = o.optString("decision_deadline").takeIf { it.isNotBlank() },
+                        status = o.optString("status", "open"),
+                        decisionCount = o.optInt("decision_count", 0),
+                    ))
+                }
+            }
+            Result.success(list)
+        } catch (ex: Exception) {
+            Log.e(TAG, "fetchAccessReviews failed", ex)
+            Result.failure(ex)
+        }
+    }
+
+    /** Create a new access review cycle (POST /api/admin/access/reviews). */
+    suspend fun createAccessReview(
+        context: Context,
+        title: String,
+        scope: String = "all_staff",
+    ): Result<Int> = withContext(Dispatchers.IO) {
+        try {
+            val body = JSONObject().apply {
+                put("title", title)
+                put("scope", scope)
+            }
+            val res = phpPostJson(context, "/api/admin/access/reviews", body)
+            val json = JSONObject(res.getOrElse { "{}" })
+            val id = json.optInt("reviewId", -1)
+            if (id <= 0) throw IllegalStateException("Review not created")
+            Result.success(id)
+        } catch (ex: Exception) {
+            Log.e(TAG, "createAccessReview failed", ex)
+            Result.failure(ex)
+        }
+    }
+
+    /** Per-staff decisions for a review cycle (GET /api/admin/access/reviews/{id}/decisions). */
+    suspend fun fetchAccessReviewDecisions(
+        context: Context,
+        reviewId: Int,
+    ): Result<Pair<AccessReview, List<AccessReviewDecision>>> = withContext(Dispatchers.IO) {
+        try {
+            val text = phpGetJson(context, "/api/admin/access/reviews/$reviewId/decisions")
+            val json = JSONObject(text)
+            val reviewObj = json.optJSONObject("review")
+            val review = AccessReview(
+                id = reviewObj?.optInt("id", reviewId) ?: reviewId,
+                title = reviewObj?.optString("title", "") ?: "",
+                scope = reviewObj?.optString("scope", "all_staff"),
+                startedBy = 0,
+                startedByName = null,
+                startedAt = null,
+                completedAt = null,
+                decisionDeadline = null,
+                status = reviewObj?.optString("status", "open") ?: "open",
+                decisionCount = 0,
+            )
+            val arr = json.optJSONArray("decisions")
+            val list = mutableListOf<AccessReviewDecision>()
+            if (arr != null) {
+                for (i in 0 until arr.length()) {
+                    val o = arr.optJSONObject(i) ?: continue
+                    val caps = mutableListOf<String>()
+                    val cArr = o.optJSONArray("current_capabilities")
+                    if (cArr != null) {
+                        for (j in 0 until cArr.length()) caps.add(cArr.optString(j, ""))
+                    }
+                    list.add(AccessReviewDecision(
+                        id = o.optInt("id", 0),
+                        userId = o.optInt("user_id", 0),
+                        name = o.optString("name").takeIf { it.isNotBlank() },
+                        email = o.optString("email").takeIf { it.isNotBlank() },
+                        currentRole = o.optString("current_role", "student"),
+                        currentCapabilities = caps,
+                        decidedRole = o.optString("decided_role").takeIf { it.isNotBlank() },
+                        decision = o.optString("decision", "defer"),
+                        decidedBy = o.optInt("decided_by", 0),
+                        decidedAt = o.optString("decided_at").takeIf { it.isNotBlank() },
+                        note = o.optString("note").takeIf { it.isNotBlank() },
+                    ))
+                }
+            }
+            Result.success(review to list)
+        } catch (ex: Exception) {
+            Log.e(TAG, "fetchAccessReviewDecisions failed", ex)
+            Result.failure(ex)
+        }
+    }
+
+    /** Record/review a decision for one staff user (POST /api/admin/access/reviews/{id}/decision). */
+    suspend fun recordAccessReviewDecision(
+        context: Context,
+        reviewId: Int,
+        userId: Int,
+        decision: String,
+        decidedRole: String? = null,
+        note: String? = null,
+    ): Result<Unit> = withContext(Dispatchers.IO) {
+        try {
+            val body = JSONObject().apply {
+                put("userId", userId)
+                put("decision", decision)
+                if (decidedRole != null) put("decided_role", decidedRole)
+                if (note != null) put("note", note)
+            }
+            val res = phpPostJson(context, "/api/admin/access/reviews/$reviewId/decision", body)
+            res.map { Unit }
+        } catch (ex: Exception) {
+            Log.e(TAG, "recordAccessReviewDecision failed", ex)
+            Result.failure(ex)
+        }
+    }
+
+    /** Complete or cancel a review cycle (POST /api/admin/access/reviews/{id}/complete). */
+    suspend fun completeAccessReview(
+        context: Context,
+        reviewId: Int,
+        status: String,
+    ): Result<Unit> = withContext(Dispatchers.IO) {
+        try {
+            val body = JSONObject().apply { put("status", status) }
+            val res = phpPostJson(context, "/api/admin/access/reviews/$reviewId/complete", body)
+            res.map { Unit }
+        } catch (ex: Exception) {
+            Log.e(TAG, "completeAccessReview failed", ex)
+            Result.failure(ex)
+        }
+    }
+
+    // ==================== Phase 9.3 — Privacy operations (PHP panel) ====================
+
+    /** A row in the data inventory: what personal data is stored, where, and on what lawful basis. */
+    data class PrivacyInventoryEntry(
+        val id: String,
+        val domain: String,
+        val table: String,
+        val column: String?,
+        val dataCategory: String,
+        val pii: Boolean,
+        val retentionDays: Int,
+        val lawfulBasis: String,
+        val createdAt: String?,
+        val updatedAt: String?,
+    )
+
+    /** A DSAR (data subject access request): export / correction / deletion / restrict. */
+    data class PrivacyRequest(
+        val id: String,
+        val type: String, // export | correction | deletion | restrict
+        val subjectUid: String?,
+        val subjectEmail: String?,
+        val status: String, // pending | completed | rejected | cancelled
+        val createdAt: String?,
+        val resolvedAt: String?,
+        val resolvedBy: String?,
+        val note: String?,
+    )
+
+    /** Current user's consent / preferences. */
+    data class PrivacyConsent(
+        val marketing: Boolean,
+        val analytics: Boolean,
+        val profileSharing: Boolean,
+        val essential: Boolean,
+        val updatedAt: String?,
+    )
+
+    /** One sensitive-data access audit log entry. */
+    data class PrivacyAccessAuditEntry(
+        val id: String,
+        val actor: String?,
+        val target: String?,
+        val domain: String?,
+        val action: String?,
+        val recordType: String?,
+        val recordId: String?,
+        val timestamp: String?,
+    )
+
+    /** List data inventory entries (GET /api/admin/privacy/inventory). */
+    suspend fun fetchPrivacyInventory(context: Context): Result<List<PrivacyInventoryEntry>> = withContext(Dispatchers.IO) {
+        try {
+            val text = phpGetJson(context, "/api/admin/privacy/inventory")
+            val json = JSONObject(text)
+            val arr = json.optJSONArray("inventory") ?: (if (json.has("entries")) json.optJSONArray("entries") else null)
+            val list = mutableListOf<PrivacyInventoryEntry>()
+            if (arr != null) {
+                for (i in 0 until arr.length()) {
+                    val o = arr.optJSONObject(i) ?: continue
+                    list.add(PrivacyInventoryEntry(
+                        id = o.optString("id", "").takeIf { it.isNotBlank() } ?: java.util.UUID.randomUUID().toString(),
+                        domain = o.optString("domain", ""),
+                        table = o.optString("table", ""),
+                        column = o.optString("column").takeIf { it.isNotBlank() },
+                        dataCategory = o.optString("data_category", o.optString("dataCategory", "")),
+                        pii = o.optBoolean("pii", false),
+                        retentionDays = o.optInt("retention_days", o.optInt("retentionDays", 0)),
+                        lawfulBasis = o.optString("lawful_basis", o.optString("lawfulBasis", "")),
+                        createdAt = o.optString("created_at").takeIf { it.isNotBlank() },
+                        updatedAt = o.optString("updated_at").takeIf { it.isNotBlank() },
+                    ))
+                }
+            }
+            Result.success(list)
+        } catch (ex: Exception) {
+            Log.e(TAG, "fetchPrivacyInventory failed", ex)
+            Result.failure(ex)
+        }
+    }
+
+    /** Upsert one inventory entry (POST /api/admin/privacy/inventory). */
+    suspend fun savePrivacyInventory(
+        context: Context,
+        domain: String,
+        table: String,
+        column: String?,
+        dataCategory: String,
+        pii: Boolean,
+        retentionDays: Int,
+        lawfulBasis: String,
+        id: String? = null,
+    ): Result<Unit> = withContext(Dispatchers.IO) {
+        try {
+            val body = JSONObject().apply {
+                put("domain", domain.trim())
+                put("table", table.trim())
+                if (column.isNotBlank()) put("column", column.trim())
+                put("data_category", dataCategory.trim())
+                put("pii", pii)
+                put("retention_days", retentionDays.coerceAtLeast(0))
+                put("lawful_basis", lawfulBasis.trim())
+                if (id.isNotBlank()) put("id", id.trim())
+            }
+            val res = phpPostJson(context, "/api/admin/privacy/inventory", body)
+            res.map { Unit }
+        } catch (ex: Exception) {
+            Log.e(TAG, "savePrivacyInventory failed", ex)
+            Result.failure(ex)
+        }
+    }
+
+    /** List DSAR requests (GET /api/admin/privacy/requests). */
+    suspend fun fetchPrivacyRequests(context: Context): Result<List<PrivacyRequest>> = withContext(Dispatchers.IO) {
+        try {
+            val text = phpGetJson(context, "/api/admin/privacy/requests")
+            val json = JSONObject(text)
+            val arr = json.optJSONArray("requests") ?: (if (json.has("entries")) json.optJSONArray("entries") else null)
+            val list = mutableListOf<PrivacyRequest>()
+            if (arr != null) {
+                for (i in 0 until arr.length()) {
+                    val o = arr.optJSONObject(i) ?: continue
+                    list.add(PrivacyRequest(
+                        id = o.optString("id", "").takeIf { it.isNotBlank() } ?: java.util.UUID.randomUUID().toString(),
+                        type = o.optString("type", "export"),
+                        subjectUid = o.optString("subject_uid").takeIf { it.isNotBlank() },
+                        subjectEmail = o.optString("subject_email").takeIf { it.isNotBlank() },
+                        status = o.optString("status", "pending"),
+                        createdAt = o.optString("created_at").takeIf { it.isNotBlank() },
+                        resolvedAt = o.optString("resolved_at").takeIf { it.isNotBlank() },
+                        resolvedBy = o.optString("resolved_by").takeIf { it.isNotBlank() },
+                        note = o.optString("note").takeIf { it.isNotBlank() },
+                    ))
+                }
+            }
+            Result.success(list)
+        } catch (ex: Exception) {
+            Log.e(TAG, "fetchPrivacyRequests failed", ex)
+            Result.failure(ex)
+        }
+    }
+
+    /** Create a DSAR request (POST /api/admin/privacy/requests). */
+    suspend fun createPrivacyRequest(
+        context: Context,
+        type: String,
+        subjectUid: String?,
+        subjectEmail: String?,
+        note: String?,
+    ): Result<PrivacyRequest> = withContext(Dispatchers.IO) {
+        try {
+            val cleanType = type.trim().lowercase(Locale.US)
+            if (cleanType !in setOf("export", "correction", "deletion", "restrict")) {
+                throw IllegalArgumentException("Invalid request type: $type")
+            }
+            val body = JSONObject().apply {
+                put("type", cleanType)
+                if (subjectUid.isNotBlank()) put("subject_uid", subjectUid.trim())
+                if (subjectEmail.isNotBlank()) put("subject_email", subjectEmail.trim())
+                if (note.isNotBlank()) put("note", note.trim())
+            }
+            val res = phpPostJson(context, "/api/admin/privacy/requests", body)
+            val json = JSONObject(res.getOrElse { "{}" })
+            val id = json.optString("id").takeIf { it.isNotBlank() }
+                ?: json.optString("requestId").takeIf { it.isNotBlank() }
+                ?: java.util.UUID.randomUUID().toString()
+            Result.success(PrivacyRequest(
+                id = id,
+                type = cleanType,
+                subjectUid = subjectUid.takeIf { it.isNotBlank() },
+                subjectEmail = subjectEmail.takeIf { it.isNotBlank() },
+                status = "pending",
+                createdAt = null,
+                resolvedAt = null,
+                resolvedBy = null,
+                note = note.takeIf { it.isNotBlank() },
+            ))
+        } catch (ex: Exception) {
+            Log.e(TAG, "createPrivacyRequest failed", ex)
+            Result.failure(ex)
+        }
+    }
+
+    /** Resolve a DSAR request (POST /api/admin/privacy/requests/{id}/resolve). */
+    suspend fun resolvePrivacyRequest(
+        context: Context,
+        requestId: String,
+        status: String,
+        note: String? = null,
+    ): Result<Unit> = withContext(Dispatchers.IO) {
+        try {
+            val cleanStatus = status.trim().lowercase(Locale.US)
+            if (cleanStatus !in setOf("completed", "rejected", "cancelled")) {
+                throw IllegalArgumentException("Invalid status: $status")
+            }
+            val body = JSONObject().apply {
+                put("status", cleanStatus)
+                if (note.isNotBlank()) put("note", note.trim())
+            }
+            val res = phpPostJson(context, "/api/admin/privacy/requests/$requestId/resolve", body)
+            res.map { Unit }
+        } catch (ex: Exception) {
+            Log.e(TAG, "resolvePrivacyRequest failed", ex)
+            Result.failure(ex)
+        }
+    }
+
+    /** Current user's consent / preferences (GET /api/admin/privacy/consent). */
+    suspend fun fetchPrivacyConsent(context: Context): Result<PrivacyConsent> = withContext(Dispatchers.IO) {
+        try {
+            val text = phpGetJson(context, "/api/admin/privacy/consent")
+            val json = JSONObject(text)
+            val c = json.optJSONObject("consent") ?: json
+            Result.success(PrivacyConsent(
+                marketing = c.optBoolean("marketing", false),
+                analytics = c.optBoolean("analytics", false),
+                profileSharing = c.optBoolean("profile_sharing", c.optBoolean("profileSharing", false)),
+                essential = c.optBoolean("essential", true),
+                updatedAt = c.optString("updated_at").takeIf { it.isNotBlank() },
+            ))
+        } catch (ex: Exception) {
+            Log.e(TAG, "fetchPrivacyConsent failed", ex)
+            Result.failure(ex)
+        }
+    }
+
+    /** Update current user's consent / preferences (POST /api/admin/privacy/consent). */
+    suspend fun savePrivacyConsent(
+        context: Context,
+        marketing: Boolean,
+        analytics: Boolean,
+        profileSharing: Boolean,
+        essential: Boolean,
+    ): Result<Unit> = withContext(Dispatchers.IO) {
+        try {
+            val body = JSONObject().apply {
+                put("marketing", marketing)
+                put("analytics", analytics)
+                put("profile_sharing", profileSharing)
+                put("essential", essential)
+            }
+            val res = phpPostJson(context, "/api/admin/privacy/consent", body)
+            res.map { Unit }
+        } catch (ex: Exception) {
+            Log.e(TAG, "savePrivacyConsent failed", ex)
+            Result.failure(ex)
+        }
+    }
+
+    /** Sensitive-data access audit log (GET /api/admin/privacy/access-audit). */
+    suspend fun fetchPrivacyAccessAudit(context: Context): Result<List<PrivacyAccessAuditEntry>> = withContext(Dispatchers.IO) {
+        try {
+            val text = phpGetJson(context, "/api/admin/privacy/access-audit")
+            val json = JSONObject(text)
+            val arr = json.optJSONArray("audit") ?: (if (json.has("entries")) json.optJSONArray("entries") else null)
+            val list = mutableListOf<PrivacyAccessAuditEntry>()
+            if (arr != null) {
+                for (i in 0 until arr.length()) {
+                    val o = arr.optJSONObject(i) ?: continue
+                    list.add(PrivacyAccessAuditEntry(
+                        id = o.optString("id", "").takeIf { it.isNotBlank() } ?: java.util.UUID.randomUUID().toString(),
+                        actor = o.optString("actor").takeIf { it.isNotBlank() },
+                        target = o.optString("target").takeIf { it.isNotBlank() },
+                        domain = o.optString("domain").takeIf { it.isNotBlank() },
+                        action = o.optString("action").takeIf { it.isNotBlank() },
+                        recordType = o.optString("record_type").takeIf { it.isNotBlank() },
+                        recordId = o.optString("record_id").takeIf { it.isNotBlank() },
+                        timestamp = o.optString("timestamp").takeIf { it.isNotBlank() },
+                    ))
+                }
+            }
+            Result.success(list)
+        } catch (ex: Exception) {
+            Log.e(TAG, "fetchPrivacyAccessAudit failed", ex)
+            Result.failure(ex)
+        }
+    }
+
+    // ==================== Phase 9.4 — Secrets & incident readiness (PHP panel) ====================
+
+    /** Secret rotation registry entry (GET /api/admin/security/secrets). */
+    data class SecuritySecret(
+        val id: String,
+        val name: String,
+        val secretType: String?,
+        val rotatedAt: String?,
+        val nextRotationAt: String?,
+        val rotatedBy: String?,
+        val status: String?,
+        val note: String?,
+    )
+
+    /** Security header / cookie setting (GET/POST /api/admin/security/headers). */
+    data class SecurityHeader(
+        val id: String?,
+        val name: String,
+        val value: String,
+        val appliesTo: String?, // "header" | "cookie"
+        val createdAt: String?,
+        val updatedAt: String?,
+    )
+
+    /** Security incident record (GET/POST /api/admin/security/incidents). */
+    data class SecurityIncident(
+        val id: String?,
+        val title: String,
+        val severity: String?,
+        val status: String?,
+        val description: String?,
+        val resolutionNote: String?,
+        val reportedAt: String?,
+        val resolvedAt: String?,
+        val reportedBy: String?,
+    )
+
+    /** Credential revocation result (POST /api/admin/security/credential-revoke). */
+    data class CredentialRevocation(
+        val userId: String,
+        val credentialType: String,
+        val reason: String?,
+        val scope: String?,
+        val revokedAt: String?,
+        val revokedBy: String?,
+        val status: String?,
+    )
+
+    /** Audit log retention policy (GET/POST /api/admin/security/audit-retention). */
+    data class AuditRetentionPolicy(
+        val id: String?,
+        val logType: String,
+        val retentionDays: Int,
+        val archiveBeforeDelete: Boolean,
+        val createdAt: String?,
+        val updatedAt: String?,
+    )
+
+    /** Secret rotation registry — list registered secrets (GET /api/admin/security/secrets). */
+    suspend fun fetchSecuritySecrets(context: Context): Result<List<SecuritySecret>> = withContext(Dispatchers.IO) {
+        try {
+            val text = phpGetJson(context, "/api/admin/security/secrets")
+            val json = JSONObject(text)
+            val arr = json.optJSONArray("secrets") ?: (if (json.has("entries")) json.optJSONArray("entries") else null)
+            val list = mutableListOf<SecuritySecret>()
+            if (arr != null) {
+                for (i in 0 until arr.length()) {
+                    val o = arr.optJSONObject(i) ?: continue
+                    list.add(SecuritySecret(
+                        id = o.optString("id", "").takeIf { it.isNotBlank() } ?: java.util.UUID.randomUUID().toString(),
+                        name = o.optString("name", ""),
+                        secretType = o.optString("secret_type", o.optString("secretType")).takeIf { it.isNotBlank() },
+                        rotatedAt = o.optString("rotated_at").takeIf { it.isNotBlank() },
+                        nextRotationAt = o.optString("next_rotation_at").takeIf { it.isNotBlank() },
+                        rotatedBy = o.optString("rotated_by").takeIf { it.isNotBlank() },
+                        status = o.optString("status").takeIf { it.isNotBlank() },
+                        note = o.optString("note").takeIf { it.isNotBlank() },
+                    ))
+                }
+            }
+            Result.success(list)
+        } catch (ex: Exception) {
+            Log.e(TAG, "fetchSecuritySecrets failed", ex)
+            Result.failure(ex)
+        }
+    }
+
+    /** Rotate or register a secret (super_admin only) — POST /api/admin/security/secrets/rotate. */
+    suspend fun rotateSecuritySecret(
+        context: Context,
+        name: String,
+        secretType: String? = null,
+        note: String? = null,
+    ): Result<SecuritySecret> = withContext(Dispatchers.IO) {
+        try {
+            val cleanName = name.trim()
+            if (cleanName.isBlank()) throw IllegalArgumentException("Secret name is required.")
+            val body = JSONObject().apply {
+                put("name", cleanName)
+                if (secretType.isNotBlank()) put("secret_type", secretType.trim())
+                if (note.isNotBlank()) put("note", note.trim())
+            }
+            val res = phpPostJson(context, "/api/admin/security/secrets/rotate", body)
+            val json = JSONObject(res.getOrElse { "{}" })
+            val s = json.optJSONObject("secret") ?: json
+            Result.success(SecuritySecret(
+                id = s.optString("id").takeIf { it.isNotBlank() } ?: java.util.UUID.randomUUID().toString(),
+                name = s.optString("name", cleanName),
+                secretType = s.optString("secret_type", s.optString("secretType")).takeIf { it.isNotBlank() },
+                rotatedAt = s.optString("rotated_at").takeIf { it.isNotBlank() },
+                nextRotationAt = s.optString("next_rotation_at").takeIf { it.isNotBlank() },
+                rotatedBy = s.optString("rotated_by").takeIf { it.isNotBlank() },
+                status = s.optString("status").takeIf { it.isNotBlank() },
+                note = s.optString("note").takeIf { it.isNotBlank() },
+            ))
+        } catch (ex: Exception) {
+            Log.e(TAG, "rotateSecuritySecret failed", ex)
+            Result.failure(ex)
+        }
+    }
+
+    /** Security headers / cookie settings — list (GET /api/admin/security/headers). */
+    suspend fun fetchSecurityHeaders(context: Context): Result<List<SecurityHeader>> = withContext(Dispatchers.IO) {
+        try {
+            val text = phpGetJson(context, "/api/admin/security/headers")
+            val json = JSONObject(text)
+            val arr = json.optJSONArray("headers") ?: (if (json.has("entries")) json.optJSONArray("entries") else null)
+            val list = mutableListOf<SecurityHeader>()
+            if (arr != null) {
+                for (i in 0 until arr.length()) {
+                    val o = arr.optJSONObject(i) ?: continue
+                    list.add(SecurityHeader(
+                        id = o.optString("id").takeIf { it.isNotBlank() },
+                        name = o.optString("name", ""),
+                        value = o.optString("value", ""),
+                        appliesTo = o.optString("applies_to", o.optString("appliesTo")).takeIf { it.isNotBlank() },
+                        createdAt = o.optString("created_at").takeIf { it.isNotBlank() },
+                        updatedAt = o.optString("updated_at").takeIf { it.isNotBlank() },
+                    ))
+                }
+            }
+            Result.success(list)
+        } catch (ex: Exception) {
+            Log.e(TAG, "fetchSecurityHeaders failed", ex)
+            Result.failure(ex)
+        }
+    }
+
+    /** Upsert a security header / cookie setting (POST /api/admin/security/headers). */
+    suspend fun saveSecurityHeader(
+        context: Context,
+        name: String,
+        value: String,
+        appliesTo: String? = null,
+    ): Result<SecurityHeader> = withContext(Dispatchers.IO) {
+        try {
+            val cleanName = name.trim()
+            if (cleanName.isBlank()) throw IllegalArgumentException("Header/cookie name is required.")
+            val body = JSONObject().apply {
+                put("name", cleanName)
+                put("value", value.trim())
+                if (appliesTo.isNotBlank()) put("applies_to", appliesTo.trim())
+            }
+            val res = phpPostJson(context, "/api/admin/security/headers", body)
+            val json = JSONObject(res.getOrElse { "{}" })
+            val h = json.optJSONObject("header") ?: json
+            Result.success(SecurityHeader(
+                id = h.optString("id").takeIf { it.isNotBlank() },
+                name = h.optString("name", cleanName),
+                value = h.optString("value", value.trim()),
+                appliesTo = h.optString("applies_to", h.optString("appliesTo")).takeIf { it.isNotBlank() },
+                createdAt = h.optString("created_at").takeIf { it.isNotBlank() },
+                updatedAt = h.optString("updated_at").takeIf { it.isNotBlank() },
+            ))
+        } catch (ex: Exception) {
+            Log.e(TAG, "saveSecurityHeader failed", ex)
+            Result.failure(ex)
+        }
+    }
+
+    /** Incident records — list (GET /api/admin/security/incidents). */
+    suspend fun fetchSecurityIncidents(context: Context): Result<List<SecurityIncident>> = withContext(Dispatchers.IO) {
+        try {
+            val text = phpGetJson(context, "/api/admin/security/incidents")
+            val json = JSONObject(text)
+            val arr = json.optJSONArray("incidents") ?: (if (json.has("entries")) json.optJSONArray("entries") else null)
+            val list = mutableListOf<SecurityIncident>()
+            if (arr != null) {
+                for (i in 0 until arr.length()) {
+                    val o = arr.optJSONObject(i) ?: continue
+                    list.add(SecurityIncident(
+                        id = o.optString("id").takeIf { it.isNotBlank() },
+                        title = o.optString("title", ""),
+                        severity = o.optString("severity").takeIf { it.isNotBlank() },
+                        status = o.optString("status").takeIf { it.isNotBlank() },
+                        description = o.optString("description").takeIf { it.isNotBlank() },
+                        resolutionNote = o.optString("resolution_note", o.optString("resolutionNote")).takeIf { it.isNotBlank() },
+                        reportedAt = o.optString("reported_at").takeIf { it.isNotBlank() },
+                        resolvedAt = o.optString("resolved_at").takeIf { it.isNotBlank() },
+                        reportedBy = o.optString("reported_by").takeIf { it.isNotBlank() },
+                    ))
+                }
+            }
+            Result.success(list)
+        } catch (ex: Exception) {
+            Log.e(TAG, "fetchSecurityIncidents failed", ex)
+            Result.failure(ex)
+        }
+    }
+
+    /** Create or update an incident record (POST /api/admin/security/incidents). */
+    suspend fun saveSecurityIncident(
+        context: Context,
+        title: String,
+        severity: String? = null,
+        status: String? = null,
+        description: String? = null,
+        resolutionNote: String? = null,
+        id: String? = null,
+    ): Result<SecurityIncident> = withContext(Dispatchers.IO) {
+        try {
+            val cleanTitle = title.trim()
+            if (cleanTitle.isBlank()) throw IllegalArgumentException("Incident title is required.")
+            val body = JSONObject().apply {
+                put("title", cleanTitle)
+                if (severity.isNotBlank()) put("severity", severity.trim())
+                if (status.isNotBlank()) put("status", status.trim())
+                if (description.isNotBlank()) put("description", description.trim())
+                if (resolutionNote.isNotBlank()) put("resolution_note", resolutionNote.trim())
+                if (id.isNotBlank()) put("id", id.trim())
+            }
+            val res = phpPostJson(context, "/api/admin/security/incidents", body)
+            val json = JSONObject(res.getOrElse { "{}" })
+            val inc = json.optJSONObject("incident") ?: json
+            Result.success(SecurityIncident(
+                id = inc.optString("id").takeIf { it.isNotBlank() },
+                title = inc.optString("title", cleanTitle),
+                severity = inc.optString("severity").takeIf { it.isNotBlank() },
+                status = inc.optString("status").takeIf { it.isNotBlank() },
+                description = inc.optString("description").takeIf { it.isNotBlank() },
+                resolutionNote = inc.optString("resolution_note", inc.optString("resolutionNote")).takeIf { it.isNotBlank() },
+                reportedAt = inc.optString("reported_at").takeIf { it.isNotBlank() },
+                resolvedAt = inc.optString("resolved_at").takeIf { it.isNotBlank() },
+                reportedBy = inc.optString("reported_by").takeIf { it.isNotBlank() },
+            ))
+        } catch (ex: Exception) {
+            Log.e(TAG, "saveSecurityIncident failed", ex)
+            Result.failure(ex)
+        }
+    }
+
+    /** Revoke credentials for a user (super_admin only) — POST /api/admin/security/credential-revoke. */
+    suspend fun revokeCredential(
+        context: Context,
+        userId: String,
+        credentialType: String,
+        reason: String? = null,
+        scope: String? = null,
+    ): Result<CredentialRevocation> = withContext(Dispatchers.IO) {
+        try {
+            val cleanUid = userId.trim()
+            val cleanType = credentialType.trim()
+            if (cleanUid.isBlank()) throw IllegalArgumentException("User ID is required.")
+            if (cleanType.isBlank()) throw IllegalArgumentException("Credential type is required.")
+            val body = JSONObject().apply {
+                put("userId", cleanUid)
+                put("credential_type", cleanType)
+                if (reason.isNotBlank()) put("reason", reason.trim())
+                if (scope.isNotBlank()) put("scope", scope.trim())
+            }
+            val res = phpPostJson(context, "/api/admin/security/credential-revoke", body)
+            val json = JSONObject(res.getOrElse { "{}" })
+            Result.success(CredentialRevocation(
+                userId = cleanUid,
+                credentialType = cleanType,
+                reason = reason.takeIf { it.isNotBlank() },
+                scope = scope.takeIf { it.isNotBlank() },
+                revokedAt = json.optString("revoked_at").takeIf { it.isNotBlank() },
+                revokedBy = json.optString("revoked_by").takeIf { it.isNotBlank() },
+                status = json.optString("status").takeIf { it.isNotBlank() },
+            ))
+        } catch (ex: Exception) {
+            Log.e(TAG, "revokeCredential failed", ex)
+            Result.failure(ex)
+        }
+    }
+
+    /** Audit retention policies — list (GET /api/admin/security/audit-retention). */
+    suspend fun fetchAuditRetention(context: Context): Result<List<AuditRetentionPolicy>> = withContext(Dispatchers.IO) {
+        try {
+            val text = phpGetJson(context, "/api/admin/security/audit-retention")
+            val json = JSONObject(text)
+            val arr = json.optJSONArray("policies") ?: (if (json.has("entries")) json.optJSONArray("entries") else null)
+            val list = mutableListOf<AuditRetentionPolicy>()
+            if (arr != null) {
+                for (i in 0 until arr.length()) {
+                    val o = arr.optJSONObject(i) ?: continue
+                    list.add(AuditRetentionPolicy(
+                        id = o.optString("id").takeIf { it.isNotBlank() },
+                        logType = o.optString("log_type", o.optString("logType", "")),
+                        retentionDays = o.optInt("retention_days", o.optInt("retentionDays", 0)),
+                        archiveBeforeDelete = o.optBoolean("archive_before_delete", o.optBoolean("archiveBeforeDelete", false)),
+                        createdAt = o.optString("created_at").takeIf { it.isNotBlank() },
+                        updatedAt = o.optString("updated_at").takeIf { it.isNotBlank() },
+                    ))
+                }
+            }
+            Result.success(list)
+        } catch (ex: Exception) {
+            Log.e(TAG, "fetchAuditRetention failed", ex)
+            Result.failure(ex)
+        }
+    }
+
+    /** Upsert an audit retention policy (POST /api/admin/security/audit-retention). */
+    suspend fun saveAuditRetention(
+        context: Context,
+        logType: String,
+        retentionDays: Int,
+        archiveBeforeDelete: Boolean,
+        id: String? = null,
+    ): Result<AuditRetentionPolicy> = withContext(Dispatchers.IO) {
+        try {
+            val cleanType = logType.trim()
+            if (cleanType.isBlank()) throw IllegalArgumentException("Log type is required.")
+            val body = JSONObject().apply {
+                put("log_type", cleanType)
+                put("retention_days", retentionDays.coerceAtLeast(0))
+                put("archive_before_delete", archiveBeforeDelete)
+                if (id.isNotBlank()) put("id", id.trim())
+            }
+            val res = phpPostJson(context, "/api/admin/security/audit-retention", body)
+            val json = JSONObject(res.getOrElse { "{}" })
+            Result.success(AuditRetentionPolicy(
+                id = json.optString("id").takeIf { it.isNotBlank() },
+                logType = json.optString("log_type", json.optString("logType", cleanType)),
+                retentionDays = json.optInt("retention_days", json.optInt("retentionDays", retentionDays.coerceAtLeast(0))),
+                archiveBeforeDelete = json.optBoolean("archive_before_delete", json.optBoolean("archiveBeforeDelete", archiveBeforeDelete)),
+                createdAt = json.optString("created_at").takeIf { it.isNotBlank() },
+                updatedAt = json.optString("updated_at").takeIf { it.isNotBlank() },
+            ))
+        } catch (ex: Exception) {
+            Log.e(TAG, "saveAuditRetention failed", ex)
             Result.failure(ex)
         }
     }

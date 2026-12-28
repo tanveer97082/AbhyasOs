@@ -39,7 +39,11 @@ use App\Controllers\ProfileController;
 use App\Controllers\QuizController;
 use App\Controllers\RevisionController;
 use App\Controllers\RolesAndSettingsController;
+use App\Controllers\StaffProtectionController;
+use App\Controllers\AccessReviewController;
 use App\Controllers\TeamController;
+use App\Controllers\PrivacyController;
+use App\Controllers\SecuritySettingsController;
 use App\Controllers\V1\AdminApiController;
 use App\Middleware\AuthMiddleware;
 use App\Middleware\CorsMiddleware;
@@ -162,6 +166,7 @@ if ($path === '/api' || str_starts_with($path, '/api/')) {
         $method === 'POST' && $path === '/api/auth/register' => (new AuthController())->register(),
         $method === 'POST' && $path === '/api/auth/login' => (new AuthController())->login(),
         $method === 'POST' && $path === '/api/auth/logout' => (new AuthController())->logout(),
+        $method === 'POST' && $path === '/api/auth/mfa-verify' => (new AuthController())->mfaVerify(),
         $method === 'GET' && $path === '/api/auth/me' => (new AuthController())->me(),
         $method === 'GET' && $path === '/api/auth/admin-status' => (new AuthController())->adminSetupStatus(),
         $method === 'POST' && $path === '/api/auth/firebase-login' => (new AuthController())->firebaseLogin(),
@@ -232,6 +237,29 @@ if ($path === '/api' || str_starts_with($path, '/api/')) {
         $method === 'GET' && $path === '/api/admin/reports' => (new AdminController())->reports(),
         $method === 'POST' && $path === '/api/admin/reports/resolve' => (new AdminController())->resolveReport(),
         $method === 'GET' && $path === '/api/admin/audit-logs' => (new AdminController())->auditLogs(),
+
+        // Phase 9.3 — Privacy operations
+        $method === 'GET' && $path === '/api/admin/privacy/inventory' => (new PrivacyController())->inventory(),
+        $method === 'POST' && $path === '/api/admin/privacy/inventory' => (new PrivacyController())->saveInventory(),
+        $method === 'GET' && $path === '/api/admin/privacy/requests' => (new PrivacyController())->requests(),
+        $method === 'POST' && $path === '/api/admin/privacy/requests' => (new PrivacyController())->createRequest(),
+        $method === 'POST' && preg_match('#^/api/admin/privacy/requests/([0-9]+)/resolve$#', $path, $m) === 1
+            => (new PrivacyController())->resolveRequest($m[1]),
+        $method === 'GET' && $path === '/api/admin/privacy/consent' => (new PrivacyController())->consent(),
+        $method === 'POST' && $path === '/api/admin/privacy/consent' => (new PrivacyController())->saveConsent(),
+        $method === 'GET' && $path === '/api/admin/privacy/access-audit' => (new PrivacyController())->accessAudit(),
+
+        // Phase 9.4 — Secrets and incident readiness
+        $method === 'GET' && $path === '/api/admin/security/secrets' => (new SecuritySettingsController())->secrets(),
+        $method === 'POST' && $path === '/api/admin/security/secrets/rotate' => (new SecuritySettingsController())->rotateSecret(),
+        $method === 'GET' && $path === '/api/admin/security/headers' => (new SecuritySettingsController())->headers(),
+        $method === 'POST' && $path === '/api/admin/security/headers' => (new SecuritySettingsController())->saveHeader(),
+        $method === 'GET' && $path === '/api/admin/security/incidents' => (new SecuritySettingsController())->incidents(),
+        $method === 'POST' && $path === '/api/admin/security/incidents' => (new SecuritySettingsController())->saveIncident(),
+        $method === 'POST' && $path === '/api/admin/security/credential-revoke' => (new SecuritySettingsController())->revokeCredential(),
+        $method === 'GET' && $path === '/api/admin/security/audit-retention' => (new SecuritySettingsController())->auditRetention(),
+        $method === 'POST' && $path === '/api/admin/security/audit-retention' => (new SecuritySettingsController())->saveAuditRetention(),
+
         $method === 'GET' && $path === '/api/admin/ai/settings' => (new AiController())->getSettings(),
         $method === 'POST' && $path === '/api/admin/ai/settings' => (new AiController())->saveSettings(),
         $method === 'POST' && $path === '/api/admin/ai/run' => (new AiController())->runTask(),
@@ -247,6 +275,27 @@ if ($path === '/api' || str_starts_with($path, '/api/')) {
         $method === 'GET' && $path === '/api/admin/media/list' => (new CmsController())->listMedia(),
         $method === 'POST' && $path === '/api/admin/media/upload' => (new CmsController())->uploadMedia(),
         $method === 'POST' && $path === '/api/admin/media/ebook' => (new CmsController())->saveEbook(),
+
+        // Phase 9.1 — Staff account protection (sessions, MFA, login alerts, idle timeout, re-auth)
+        $method === 'GET' && $path === '/api/admin/staff/sessions' => (new StaffProtectionController())->sessions(),
+        $method === 'POST' && $path === '/api/admin/staff/sessions/revoke' => (new StaffProtectionController())->revokeSession(),
+        $method === 'GET' && $path === '/api/admin/staff/mfa' => (new StaffProtectionController())->mfa(),
+        $method === 'POST' && $path === '/api/admin/staff/mfa/toggle' => (new StaffProtectionController())->mfaToggle(),
+        $method === 'GET' && $path === '/api/admin/staff/alerts' => (new StaffProtectionController())->alerts(),
+        $method === 'POST' && $path === '/api/admin/staff/alerts/ack' => (new StaffProtectionController())->ackAlert(),
+        $method === 'GET' && $path === '/api/admin/staff/idle-timeout' => (new StaffProtectionController())->idleTimeout(),
+        $method === 'POST' && $path === '/api/admin/staff/reauth' => (new StaffProtectionController())->reauth(),
+
+        // Phase 9.2 — Access reviews: presets, temporary expiry, access review workflow
+        $method === 'GET' && $path === '/api/admin/access/presets' => (new AccessReviewController())->listPresets(),
+        $method === 'POST' && $path === '/api/admin/access/presets/apply' => (new AccessReviewController())->applyPreset(),
+        $method === 'GET' && $path === '/api/admin/access/grants' => (new AccessReviewController())->listGrants(),
+        $method === 'POST' && $path === '/api/admin/access/grants/expiry' => (new AccessReviewController())->setGrantExpiry(),
+        $method === 'GET' && $path === '/api/admin/access/reviews' => (new AccessReviewController())->listReviews(),
+        $method === 'POST' && $path === '/api/admin/access/reviews' => (new AccessReviewController())->createReview(),
+        $method === 'GET' && preg_match('#^/api/admin/access/reviews/([0-9]+)/decisions$#', $path, $m) === 1 => (new AccessReviewController())->reviewDecisions($m[1]),
+        $method === 'POST' && preg_match('#^/api/admin/access/reviews/([0-9]+)/decision$#', $path, $m) === 1 => (new AccessReviewController())->recordDecision($m[1]),
+        $method === 'POST' && preg_match('#^/api/admin/access/reviews/([0-9]+)/complete$#', $path, $m) === 1 => (new AccessReviewController())->completeReview($m[1]),
 
         // Custom Role Builder, Feature Flags/Settings & Tools/Backup
         $method === 'GET' && $path === '/api/admin/roles' => (new RolesAndSettingsController())->listRoles(),

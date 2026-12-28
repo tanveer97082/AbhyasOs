@@ -32,6 +32,7 @@ final class RolesAndSettingsController
         'site_favicon',
         'default_language',
         'invite_base_url',
+        'admin_idle_timeout_minutes',
     ];
 
     /**
@@ -55,6 +56,8 @@ final class RolesAndSettingsController
     public function saveRole(): never
     {
         $actor = RoleMiddleware::requireCan('roles.save');
+        // Phase 9.1: re-authentication required before changing role capabilities.
+        RoleMiddleware::requireReauth();
         $body = Http::jsonBody();
 
         $roleKey = strtolower(preg_replace('/[^a-z0-9_]/', '_', trim((string) ($body['roleKey'] ?? ''))) ?? '');
@@ -158,6 +161,8 @@ final class RolesAndSettingsController
     public function saveSettings(): never
     {
         $actor = RoleMiddleware::requireCan('settings.save');
+        // Phase 9.1: re-authentication required before changing site settings.
+        RoleMiddleware::requireReauth();
         $body = Http::jsonBody();
         $incoming = is_array($body['settings'] ?? null) ? $body['settings'] : $body;
 

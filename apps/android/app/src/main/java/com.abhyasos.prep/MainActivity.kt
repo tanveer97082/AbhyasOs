@@ -1785,6 +1785,14 @@ class MainActivity : AppCompatActivity() {
         }
 
         @JavascriptInterface
+        fun adminFetchSystemHealth(callbackId: String?) {
+            runOnUiThread {
+                if (!isTrustedBridgeWebView(hostWebView, requiredTabId = R.id.nav_dashboard)) return@runOnUiThread
+                bridgeAdminFetchSystemHealth(callbackId)
+            }
+        }
+
+        @JavascriptInterface
         fun adminInspectStudent(uid: String?) {
             runOnUiThread {
                 if (!isTrustedBridgeWebView(hostWebView, requiredTabId = R.id.nav_dashboard)) return@runOnUiThread

@@ -71,13 +71,13 @@
   - [x] **8.5 Feedback and notices:** Contextual content/question report flow, report status, moderation follow-up, opt-in reminders, quiet hours, deduplication, and deep links support karein.
 
 - [ ] **Phase 9 — Privacy, Account Security & Data Governance**
-  - [ ] **9.1 Staff account protection:** MFA/passkeys option, login alerts, session/device list, revoke sessions, idle timeout, and re-authentication for high-impact actions add karein.
-  - [ ] **9.2 Access reviews:** Least-privilege presets, temporary access expiry, role-change audit, and periodic access review workflow support karein.
-  - [ ] **9.3 Privacy operations:** Data inventory, retention schedule, export/correction/deletion requests, consent/preferences, and sensitive-data access audit define karein.
-  - [ ] **9.4 Secrets and incident readiness:** Secret rotation, secure headers/cookie settings, incident checklist, credential revocation, and evidence-preserving audit retention document karein.
+  - [x] **9.1 Staff account protection:** MFA/passkeys option, login alerts, session/device list, revoke sessions, idle timeout, and re-authentication for high-impact actions add karein.
+  - [x] **9.2 Access reviews:** Least-privilege presets, temporary access expiry, role-change audit, and periodic access review workflow support karein.
+  - [x] **9.3 Privacy operations:** Data inventory, retention schedule, export/correction/deletion requests, consent/preferences, and sensitive-data access audit define karein.
+  - [x] **9.4 Secrets and incident readiness:** Secret rotation, secure headers/cookie settings, incident checklist, credential revocation, and evidence-preserving audit retention document karein.
 
 - [ ] **Phase 10 — Reliability, Performance & Operations**
-  - [ ] **10.1 Health checks:** App, database, content origin/R2, Firebase dependencies, storage, and scheduled jobs ka safe health/readiness status show karein.
+  - [x] **10.1 Health checks:** App, database, content origin/R2, Firebase dependencies, storage, and scheduled jobs ka safe health/readiness status show karein.
   - [ ] **10.2 Observability:** Request IDs, structured error logs, latency/error metrics, slow query reporting, and PII/secret redaction add karein.
   - [ ] **10.3 Job visibility and alerts:** Backup, sync, content publish, feed refresh, and bundle jobs ke last status, retries, and actionable alerts show karein.
   - [ ] **10.4 Backup/restore drills:** Encrypted backups, retention, integrity checks, scheduled restore rehearsal, recovery time, and restore outcomes record karein.

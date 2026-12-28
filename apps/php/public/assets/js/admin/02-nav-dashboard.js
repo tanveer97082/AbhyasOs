@@ -23,6 +23,7 @@ function switchTab(tab) {
   else if (tab === 'tools') loadTools();
   else if (tab === 'bilingual-report') loadContentBilingualReport();
   else if (tab === 'import-provenance') loadImportProvenance();
+  else if (tab === 'security') loadSecurity();
   else if (tab === 'mcq-qa-report') loadContentMcqQaReport();
   else if (tab === 'builder') initBuilder();
   else if (tab === 'theme-layout' && typeof initThemeLayout === 'function') initThemeLayout();

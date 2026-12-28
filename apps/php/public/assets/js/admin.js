@@ -16,6 +16,7 @@ const SECTION_TITLES = {
   appearance: 'Appearance & Flags',
   tools: 'Tools & Backup',
   settings: 'Settings',
+  security: 'Security',
   ai: 'AI Console',
   builder: 'Page Builder',
   'theme-layout': 'Header, Footer & Nav',
@@ -469,6 +470,12 @@ const ADMIN_I18N = {
     reports_pending: 'Pending',
     reports_all: 'All',
     reports_approved: 'Approved',
+    reports_submit_title: 'Report Content or Question',
+    reports_submit_desc: 'Help us improve by reporting issues with chapters, MCQs, or other content.',
+    reports_submit_btn: 'Submit Report',
+    reports_cancel_btn: 'Cancel',
+    reports_my_title: 'My Reports',
+    reports_my_desc: 'View the status of reports you have submitted.',
     reports_resolved: 'Resolved',
     reports_rejected: 'Rejected',
     reports_refresh: 'Refresh',
@@ -664,6 +671,22 @@ const ADMIN_I18N = {
     settings_hi: 'Hindi (हिंदी)',
     settings_en: 'English',
     settings_save: 'Save Settings',
+    // Security (Phase 9.1 — Staff account protection)
+    security_mfa_title: 'MFA / Second Factor',
+    security_mfa_desc: 'Enable TOTP-based two-factor login for your staff account.',
+    security_mfa_enabled: 'Two-factor authentication (TOTP)',
+    security_mfa_enabled_desc: 'Require a TOTP code in addition to password on sign-in.',
+    security_mfa_save: 'Save MFA Setting',
+    security_idle_title: 'Idle Session Timeout',
+    security_idle_desc: 'Force re-login after the configured period of admin inactivity.',
+    security_idle_minutes: 'Idle timeout (minutes)',
+    security_idle_desc_hint: 'Set to 0 to disable idle timeout.',
+    security_idle_save: 'Save Timeout',
+    security_sessions_title: 'Active Sessions & Devices',
+    security_sessions_desc: 'View and revoke active sign-in sessions for your account.',
+    security_revoke_others: 'Revoke All Other Sessions',
+    security_alerts_title: 'Login Alerts',
+    security_alerts_desc: 'New-device and successful sign-in alerts for your account.',
     // Page Builder (sub-phase 5.1)
     builder_title: 'Page Builder',
     builder_desc: 'Compose pages from widgets — drag blocks onto the canvas, arrange them, and save.',
@@ -1149,6 +1172,12 @@ const ADMIN_I18N = {
     reports_pending: 'लंबित',
     reports_all: 'सभी',
     reports_approved: 'स्वीकृत',
+    reports_submit_title: 'रिपोर्ट सामग्री या प्रश्न',
+    reports_submit_desc: 'अध्याय, एमसीक्यू या अन्य सामग्री में मुद्दों की रिपोर्ट करके हमारी मदद करें।',
+    reports_submit_btn: 'रिपोर्ट सबमिट करें',
+    reports_cancel_btn: 'रद्द करें',
+    reports_my_title: 'मेरी रिपोर्टें',
+    reports_my_desc: 'आपने जमा की गई रिपोर्टों की स्थिति देखें।',
     reports_resolved: 'हल किया गया',
     reports_rejected: 'अस्वीकृत',
     reports_refresh: 'ताज़ा करें',
@@ -1344,6 +1373,22 @@ const ADMIN_I18N = {
     settings_hi: 'हिन्दी (हिन्दी)',
     settings_en: 'अंग्रेज़ी',
     settings_save: 'सेटिंग्स सहेजें',
+    // Security (Phase 9.1 — Staff account protection)
+    security_mfa_title: 'MFA / द्वितीयक कारक',
+    security_mfa_desc: 'अपने स्टाफ खाते के लिए TOTP-आधारित दो-कारक लॉगिन सक्षम करें।',
+    security_mfa_enabled: 'दो-कारक प्रमाणीकरण (TOTP)',
+    security_mfa_enabled_desc: 'साइन-इन पर पासवर्ड के अलावा TOTP कोड की आवश्यकता होगी।',
+    security_mfa_save: 'MFA सेटिंग सहेजें',
+    security_idle_title: 'निष्क्रिय सत्र टाइमआउट',
+    security_idle_desc: 'एडमिन निष्क्रियता की निर्धारित अवधि के बाद पुनः लॉगिन के लिए बाध्य करें।',
+    security_idle_minutes: 'निष्क्रियता टाइमआउट (मिनट)',
+    security_idle_desc_hint: 'निष्क्रियता टाइमआउट अक्षम करने के लिए 0 सेट करें।',
+    security_idle_save: 'टाइमआउट सहेजें',
+    security_sessions_title: 'सक्रिय सत्र और उपकरण',
+    security_sessions_desc: 'अपने खाते के सक्रिय साइन-इन सत्र देखें और रद्द करें।',
+    security_revoke_others: 'सभी अन्य सत्र रद्द करें',
+    security_alerts_title: 'लॉगिन अलर्ट',
+    security_alerts_desc: 'अपने खाते के लिए नए-डिवाइस और सफल साइन-इन अलर्ट।',
     // Page Builder (sub-phase 5.1)
     builder_title: 'पेज बिल्डर',
     builder_desc: 'विजेट्स से पेज बनाएं — ब्लॉक्स को कैनवस पर खींचें, व्यवस्थित करें और सहेजें।',
@@ -1767,6 +1812,22 @@ const ADMIN_I18N = {
     settings_hi: 'ہندی (ہندی)',
     settings_en: 'انگریزی',
     settings_save: 'سیٹنگز محفوظ کریں',
+    // Security (Phase 9.1 — Staff account protection)
+    security_mfa_title: 'MFA / دوسرا عنصر',
+    security_mfa_desc: 'اپنے سٹاف اکاؤنٹ کے لیے TOTP مبنی دو-عنصر لاگ ان فعال کریں۔',
+    security_mfa_enabled: 'دو-عنصر تصدیق (TOTP)',
+    security_mfa_enabled_desc: 'سائن ان پر پاسورڈ کے علاہ TOTP کوڈ درکار ہوگا۔',
+    security_mfa_save: 'MFA سیٹنگ محفوظ کریں',
+    security_idle_title: 'غیر فعال سیشن ٹাইم آؤٹ',
+    security_idle_desc: 'ایڈمن کی غیر فعالیتی مدت کے بعد دوبارہ لاگ ان پر مجبور کریں۔',
+    security_idle_minutes: 'غیر فعال ٹIME آؤٹ (منٹ)',
+    security_idle_desc_hint: 'غیر فعال ٹIME آؤٹ بند کرنے کے لیے 0 سیٹ کریں۔',
+    security_idle_save: 'ٹIME آؤٹ محفوظ کریں',
+    security_sessions_title: ' فعال سیشن اور آلات',
+    security_sessions_desc: 'اپنے اکاؤنٹ کے فعال سائن-ان سیشن دیکھیں اور منسوخ کریں۔',
+    security_revoke_others: 'تمام دیگر سیشن منسوخ کریں',
+    security_alerts_title: 'لاگ ان الرٹ',
+    security_alerts_desc: 'اپنے اکاؤنٹ کے لیے نئے آلہ اور کامیاب سائن-ان الرٹ۔',
     // Auth Gate
     auth_setup_title: 'پہلا رن سپر اڈمن سیٹ اپ',
     auth_setup_desc: 'ابھی تک کوئی سپر اڈمن موجود نہیں ہے۔ اس سیٹ اپ فارم کو لاک کرنے کے لیے مالिक اکاونٹ بنائیں۔',
@@ -2628,6 +2689,7 @@ function switchTab(tab) {
   else if (tab === 'tools') loadTools();
   else if (tab === 'bilingual-report') loadContentBilingualReport();
   else if (tab === 'import-provenance') loadImportProvenance();
+  else if (tab === 'security') loadSecurity();
   else if (tab === 'mcq-qa-report') loadContentMcqQaReport();
   else if (tab === 'builder') initBuilder();
   else if (tab === 'theme-layout' && typeof initThemeLayout === 'function') initThemeLayout();
@@ -5829,7 +5891,84 @@ document.addEventListener('DOMContentLoaded', () => {
 
 // === admin/06-reports-settings-tools.js ===
 // ---- 7. Reports ----
-async function loadReports() {
+// Report submission: open modal to report content/question
+function openReportModal(targetType = 'mcq', subjectId = '', chapterId = '', itemRef = '') {
+  const form = document.getElementById('wpReportModalForm');
+  if (!form) return;
+  form.reset();
+  form.elements.targetType.value = targetType;
+  form.elements.subjectId.value = subjectId || '';
+  form.elements.chapterId.value = chapterId || '';
+  form.elements.itemRef.value = itemRef || '';
+  openModal('wpReportModal');
+}
+
+async function submitReport() {
+  const form = document.getElementById('wpReportModalForm');
+  if (!form) return;
+  const fd = new FormData(form);
+  try {
+    const res = await api('/api/reports/submit', {
+      method: 'POST',
+      body: fd,
+    });
+    closeModal('wpReportModal');
+    toast('Report submitted. Report ID: ' + res.reportId + '. You can check status in My Reports.', 'ok');
+    loadReports();
+  } catch (err) { toast(err.message, 'error'); }
+}
+
+// ---- 7.1 Content Quality Checks ----
+// (rest of the file, keeping original loadReports function)
+
+// Refresh reports list after submit
+function refreshReports() {
+  const st = document.getElementById('wpReportFilter')?.value;
+  const box = document.getElementById('wpReportsBox');
+  if (!box) return;
+  renderSkeletonCards(box, 2);
+  try {
+    const data = await api(`/api/admin/reports${st ? `?status=${encodeURIComponent(st)}` : ''}`);
+    clear(box);
+    for (const r of (data.reports || [])) {
+      const badgeClass = r.status === 'pending' ? 'wp-badge wp-badge-warn' : r.status === 'rejected' ? 'wp-badge wp-badge-danger' : 'wp-badge wp-badge-ok';
+      const btns = el('div', { class: 'wp-toolbar' });
+      for (const ns of ['approved', 'resolved', 'rejected']) {
+        btns.appendChild(el('button', {
+          type: 'button',
+          class: `wp-btn wp-btn-sm${ns === 'resolved' ? ' wp-btn-primary' : ns === 'rejected' ? ' wp-btn-danger' : ''}`,
+          text: ns.charAt(0).toUpperCase() + ns.slice(1),
+          onclick: async () => {
+            try {
+              await api('/api/admin/reports/resolve', { method: 'POST', body: { reportId: r.id, status: ns } });
+              toast(`Report #${r.id} marked ${ns}.`, 'ok');
+              refreshReports();
+            } catch (err) { toast(err.message, 'error'); }
+          },
+        }));
+      }
+      box.appendChild(el('div', { class: 'wp-card wp-stack' },
+        el('div', { class: 'wp-row' },
+          el('div', { class: 'wp-toolbar' },
+            el('span', { class: badgeClass, text: ({ pending: t('reports_pending'), approved: t('reports_approved'), resolved: t('reports_resolved'), rejected: t('reports_rejected') })[r.status] || r.status.charAt(0).toUpperCase() + r.status.slice(1) }),
+            el('span', { class: 'wp-muted', text: `${r.target_type} · ${r.subject_id || 'general'}${r.reporter_name ? ` · by ${r.reporter_name}` : ''}` })
+          ),
+          el('span', { class: 'wp-muted wp-tabular', text: r.created_at || '' })
+        ),
+        el('p', { text: r.message, class: 'wp-item-title' }),
+        r.status === 'pending' ? btns : null
+      ));
+    }
+    if (!(data.reports || []).length) box.appendChild(renderEmpty('No reports found', 'Switch status filters to view past moderation items.'));
+  } catch (err) {
+    clear(box);
+    box.appendChild(renderErrorEmpty('रिपोर्टें लोड नहीं हुईं', err.message, loadReports));
+    toast(err.message, 'error');
+  }
+}
+
+// ---- 8. Settings & Flags ----
+// (rest of the file)
   const st = document.getElementById('wpReportFilter').value;
   const box = document.getElementById('wpReportsBox');
   renderSkeletonCards(box, 2);
@@ -6498,6 +6637,59 @@ function bindReportsSettingsToolsEvents() {
   });
   document.getElementById('wpReportLoadBtn')?.addEventListener('click', loadReports);
 
+function loadMyReports(status = 'all') {
+  const box = document.getElementById('wpMyReportsBox');
+  if (!box) return;
+  renderSkeletonCards(box, 2);
+  try {
+    const data = await api(`/api/reports/my${status !== 'all' ? `?status=${encodeURIComponent(status)}` : ''}`);
+    clear(box);
+    for (const r of (data.reports || [])) {
+      const badgeClass = r.status === 'pending' ? 'wp-badge wp-badge-warn' : r.status === 'rejected' ? 'wp-badge wp-badge-danger' : 'wp-badge wp-badge-ok';
+      box.appendChild(el('div', { class: 'wp-card wp-stack' },
+        el('div', { class: 'wp-row' },
+          el('div', { class: 'wp-toolbar' },
+            el('span', { class: badgeClass, text: r.status.charAt(0).toUpperCase() + r.status.slice(1) }),
+            el('span', { class: 'wp-muted', text: `${r.target_type} · ${r.subject_id || 'general'}` })
+          ),
+          el('span', { class: 'wp-muted wp-tabular', text: r.created_at || '' })
+        ),
+        el('p', { text: r.message, class: 'wp-item-title' })
+      ));
+    }
+    if (!(data.reports || []).length) {
+      box.appendChild(renderEmpty('No reports found', 'You have not submitted any reports yet.'));
+    }
+  } catch (err) {
+    clear(box);
+    box.appendChild(renderErrorEmpty('रिपोर्टें लोड नहीं हुईं', err.message, loadMyReports));
+    toast(err.message, 'error');
+  }
+}
+
+// My Reports status filter buttons
+document.querySelectorAll('#wpMyReportsSeg [data-report-st]').forEach((btn) => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('#wpMyReportsSeg [data-report-st]').forEach((b) => b.classList.toggle('is-active', b === btn));
+    loadMyReports(btn.dataset.reportSt);
+  });
+});
+
+// Report modal submit
+document.getElementById('wpReportModalForm')?.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const fd = new FormData(e.target);
+    try {
+      const res = await api('/api/reports/submit', {
+        method: 'POST',
+        body: fd,
+      });
+      closeModal('wpReportModal');
+      toast('Report submitted. Report ID: ' + res.reportId + '. You can check status in My Reports.', 'ok');
+      loadReports();
+    } catch (err) { toast(err.message, 'error'); }
+  });
+
   // Flags & Settings
   document.getElementById('wpFlagsForm')?.addEventListener('submit', async (e) => {
     e.preventDefault();
@@ -6918,9 +7110,27 @@ document.getElementById('wpLoginForm')?.addEventListener('submit', async (e) => 
   const fd = new FormData(e.target);
   try {
     const res = await api('/api/auth/login', { method: 'POST', body: { email: String(fd.get('email')), password: String(fd.get('password')) } });
+    if (res.mfa_required) {
+      await promptMfaVerify(res.mfa_challenge, res.user);
+      return;
+    }
     authToken = res.token; currentUser = res.user; await boot();
   } catch (err) { toast(err.message, 'error'); }
 });
+
+/**
+ * Phase 9.1 — Prompt for a TOTP code and verify it via /api/auth/mfa-verify,
+ * then complete the login.
+ */
+async function promptMfaVerify(challenge, user) {
+  const code = prompt(`Two-factor authentication required for ${user.email || user.name}.\nEnter the 6-digit TOTP code from your authenticator app.`);
+  if (code == null) return; // user cancelled
+  if (!/^\d{6}$/.test(String(code).trim())) { toast('Please enter a valid 6-digit code.', 'error'); return await promptMfaVerify(challenge, user); }
+  try {
+    const res = await api('/api/auth/mfa-verify', { method: 'POST', body: { mfa_challenge: challenge, totp_code: String(code).trim() } });
+    authToken = res.token; currentUser = res.user; await boot();
+  } catch (err) { toast(err.message, 'error'); await promptMfaVerify(challenge, user); }
+}
 document.getElementById('wpSetupForm')?.addEventListener('submit', async (e) => {
   e.preventDefault();
   const fd = new FormData(e.target);
@@ -8640,6 +8850,156 @@ async function loadAiConsole() {
   } catch (err) {
     toast(err.message || 'Unable to load AI settings', 'error');
   }
+}
+
+// === admin/09-security.js ===
+// ---- 11.5 Staff Account Protection (Phase 9.1) ----
+async function loadSecurity() {
+  const statusBox = document.getElementById('secMfaStatus');
+  const mfaToggle = document.getElementById('secMfaToggle');
+  const mfaSaveBtn = document.getElementById('secMfaSaveBtn');
+  const idleInput = document.getElementById('secIdleMinutes');
+  const idleSaveBtn = document.getElementById('secIdleSaveBtn');
+  const sessionsList = document.getElementById('secSessionsList');
+  const alertsList = document.getElementById('secAlertsList');
+  const revokeOthersBtn = document.getElementById('secRevokeOthersBtn');
+
+  // MFA state
+  try {
+    const mfa = await api('/api/admin/staff/mfa');
+    if (mfa && mfa.mfa) {
+      mfaToggle.checked = !!mfa.mfa.enabled;
+      statusBox.textContent = mfa.mfa.enabled
+        ? 'Two-factor (TOTP) is enrolled for your account.'
+        : 'Two-factor (TOTP) is not enrolled.';
+    }
+  } catch (err) {
+    statusBox.textContent = 'Could not load MFA status: ' + err.message;
+  }
+
+  mfaSaveBtn?.addEventListener('click', async () => {
+    mfaSaveBtn.disabled = true;
+    try {
+      await api('/api/admin/staff/mfa/toggle', {
+        method: 'POST',
+        body: { enable: mfaToggle.checked, method: 'totp' },
+      });
+      statusBox.textContent = mfaToggle.checked
+        ? 'Two-factor (TOTP) enabled — a TOTP app will be required on next sign-in.'
+        : 'Two-factor (TOTP) disabled.';
+      toast(mfaToggle.checked ? 'MFA enabled.' : 'MFA disabled.', 'ok');
+    } catch (err) { toast(err.message, 'error'); } finally { mfaSaveBtn.disabled = false; }
+  });
+
+  // Idle timeout
+  try {
+    const it = await api('/api/admin/staff/idle-timeout');
+    if (it && it.idleTimeoutMinutes != null) idleInput.value = it.idleTimeoutMinutes;
+  } catch (err) { /* keep default */ }
+
+  idleSaveBtn?.addEventListener('click', async () => {
+    idleSaveBtn.disabled = true;
+    try {
+      await api('/api/admin/settings', { method: 'POST', body: { admin_idle_timeout_minutes: String(idleInput.value) } });
+      toast('Idle timeout saved.', 'ok');
+    } catch (err) { toast(err.message, 'error'); } finally { idleSaveBtn.disabled = false; }
+  });
+
+  // Sessions
+  async function renderSessions() {
+    if (!sessionsList) return;
+    clear(sessionsList);
+    try {
+      const data = await api('/api/admin/staff/sessions');
+      const sessions = Array.isArray(data.sessions) ? data.sessions : [];
+      if (!sessions.length) {
+        sessionsList.appendChild(renderEmpty('No active sessions', 'Sign in on a device to see it here.'));
+        return;
+      }
+      for (const s of sessions) {
+        const row = el('div', { class: 'wp-item wp-stack' },
+          el('div', { class: 'wp-item-main' },
+            el('div', { class: 'wp-item-title', text: s.device_name || 'Unknown Device' }),
+            el('span', { class: 'wp-muted wp-tabular', text: `${s.user_agent ? s.user_agent.slice(0, 60) : ''} · ${s.ip_hash ? s.ip_hash.slice(0, 12) : ''}` }),
+            el('div', { class: 'wp-item-title wp-muted', text: `Last seen: ${s.last_seen_at || '—'} · Created: ${s.created_at || '—'}` })
+          ),
+          el('div', { class: 'wp-toolbar' },
+            s.is_current
+              ? el('span', { class: 'wp-badge wp-badge-ok', text: 'Current session' })
+              : el('button', {
+                  type: 'button',
+                  class: 'wp-btn wp-btn-sm wp-btn-danger',
+                  onclick: async () => {
+                    try {
+                      await api('/api/admin/staff/sessions/revoke', { method: 'POST', body: { sessionId: s.id } });
+                      toast('Session revoked.', 'ok');
+                      renderSessions();
+                    } catch (e) { toast(e.message, 'error'); }
+                  },
+                  text: 'Revoke'
+                })
+          )
+        );
+        sessionsList.appendChild(row);
+      }
+    } catch (err) {
+      sessionsList.appendChild(renderErrorEmpty('Sessions not loaded', err.message, renderSessions));
+    }
+  }
+
+  revokeOthersBtn?.addEventListener('click', async () => {
+    if (!confirm('Revoke all other active sessions for your account? You will stay signed in on this device.')) return;
+    revokeOthersBtn.disabled = true;
+    try {
+      await api('/api/admin/staff/sessions/revoke', { method: 'POST', body: { revokeAllOthers: true } });
+      toast('All other sessions revoked.', 'ok');
+      renderSessions();
+    } catch (err) { toast(err.message, 'error'); } finally { revokeOthersBtn.disabled = false; }
+  });
+
+  renderSessions();
+
+  // Login alerts
+  async function renderAlerts() {
+    if (!alertsList) return;
+    clear(alertsList);
+    try {
+      const data = await api('/api/admin/staff/alerts');
+      const alerts = Array.isArray(data.alerts) ? data.alerts : [];
+      if (!alerts.length) {
+        alertsList.appendChild(renderEmpty('No login alerts', 'Sign-in alerts will appear here.'));
+        return;
+      }
+      for (const a of alerts) {
+        const row = el('div', { class: 'wp-item wp-stack' },
+          el('div', { class: 'wp-item-main' },
+            el('div', { class: 'wp-item-title', text: `${a.event} · ${a.device_name || 'Unknown device'}` }),
+            el('span', { class: 'wp-muted wp-tabular', text: `${a.ip_hash ? a.ip_hash.slice(0, 12) : ''} · ${a.occurred_at || '—'}` })
+          ),
+          el('div', { class: 'wp-toolbar' },
+            a.acknowledged
+              ? el('span', { class: 'wp-badge wp-badge-ok', text: 'Acknowledged' })
+              : el('button', {
+                  type: 'button',
+                  class: 'wp-btn wp-btn-sm wp-btn-primary',
+                  onclick: async () => {
+                    try {
+                      await api('/api/admin/staff/alerts/ack', { method: 'POST', body: { alertId: Number(a.id) } });
+                      toast('Alert acknowledged.', 'ok');
+                      renderAlerts();
+                    } catch (e) { toast(e.message, 'error'); }
+                  },
+                  text: 'Acknowledge'
+                })
+          )
+        );
+        alertsList.appendChild(row);
+      }
+    } catch (err) {
+      alertsList.appendChild(renderErrorEmpty('Alerts not loaded', err.message, renderAlerts));
+    }
+  }
+  renderAlerts();
 }
 
 // === admin/09-theme-tokens.js ===

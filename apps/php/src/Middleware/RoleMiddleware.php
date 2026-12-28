@@ -5,6 +5,7 @@ namespace App\Middleware;
 
 use App\Config\Database;
 use App\Support\Http;
+use App\Support\SessionService;
 
 /**
  * WordPress-style dynamic RBAC engine supporting 8 built-in roles,
@@ -108,6 +109,23 @@ final class RoleMiddleware
         'content.import_rollback'=> ['any' => ['publish_chapters', 'manage_options']],
         'content.provenance'     => ['any' => ['edit_chapters', 'publish_chapters', 'manage_mcqs', 'view_analytics']],
         'search.perform'         => ['any' => ['manage_options', 'edit_chapters', 'publish_chapters', 'manage_mcqs']],
+        // Phase 9.2 — Access reviews
+        'access.presets'         => ['any' => ['manage_options', 'manage_users']],
+        // Phase 9.3 — Privacy operations
+        'privacy.inventory'      => ['any' => ['manage_options', 'manage_users']],
+        // Phase 9.4 — Secrets and incident readiness
+        'security.secrets'       => ['super_admin' => true],
+        'security.headers'       => ['any' => ['manage_options']],
+        'security.incidents'     => ['any' => ['manage_options', 'manage_users']],
+        'security.credential-revoke' => ['super_admin' => true],
+        'security.audit-retention' => ['super_admin' => true],
+        'privacy.requests'       => ['any' => ['manage_options', 'manage_users', 'moderate_reports']],
+        'privacy.access_audit'   => ['any' => ['manage_options', 'manage_users']],
+        'access.grant'           => ['super_admin' => true],
+        'access.revoke'          => ['super_admin' => true],
+        'access.reviews.list'    => ['any' => ['manage_options', 'manage_users']],
+        'access.reviews.start'   => ['super_admin' => true],
+        'access.reviews.decide'  => ['super_admin' => true],
     ];
 
     /**
@@ -280,13 +298,61 @@ final class RoleMiddleware
             $tabs[] = 'appearance';
             $tabs[] = 'tools';
             $tabs[] = 'settings';
+            $tabs[] = 'security';
+            $tabs[] = 'access-reviews';
+        } elseif (in_array('manage_users', $caps, true)) {
+            $tabs[] = 'security';
+            $tabs[] = 'access-reviews';
         }
         return array_values(array_unique($tabs));
     }
 
-    public static function hasCapability(array $user, string $capability): bool
+    /**
+     * Resolve the effective role for an authenticated user, honouring temporary
+     * role-grant expiry (Phase 9.2). A staff user whose active role grant has
+     * expired (or been revoked) is treated as a non-staff `student` for all
+     * capability checks, so they lose admin access server-side on every check.
+     * `super_admin` (platform ownership) is never expired.
+     *
+     * @param array<string, mixed> $user
+     */
+    public static function effectiveRole(array $user): string
     {
         $role = self::normalizeRole((string) ($user['role'] ?? 'student'));
+        if ($role === 'super_admin' || $role === 'student') {
+            return $role;
+        }
+        $uid = (int) ($user['id'] ?? 0);
+        if ($uid <= 0) {
+            return 'student';
+        }
+        try {
+            $pdo = Database::pdo();
+            $stmt = $pdo->prepare(
+                'SELECT expires_at, revoked_at FROM role_grants
+                 WHERE user_id = :uid AND role_key = :role AND revoked_at IS NULL
+                 ORDER BY granted_at DESC LIMIT 1'
+            );
+            $stmt->execute([':uid' => $uid, ':role' => $role]);
+            $grant = $stmt->fetch();
+            if (!is_array($grant)) {
+                // No active grant for this staff role -> not staff.
+                return 'student';
+            }
+            $expires = (string) ($grant['expires_at'] ?? '');
+            if ($expires !== '' && strtotime($expires) <= time()) {
+                // Grant expired -> staff capabilities revoked.
+                return 'student';
+            }
+        } catch (\Throwable) {
+            // If the grants table is not yet available, fall back to the stored role.
+        }
+        return $role;
+    }
+
+    public static function hasCapability(array $user, string $capability): bool
+    {
+        $role = self::effectiveRole($user);
         if ($role === 'super_admin') {
             return true;
         }
@@ -304,7 +370,7 @@ final class RoleMiddleware
         if ($rule === null) {
             return false;
         }
-        $role = self::normalizeRole((string) ($user['role'] ?? 'student'));
+        $role = self::effectiveRole($user);
         if (!empty($rule['super_admin'])) {
             return $role === 'super_admin';
         }
@@ -350,7 +416,7 @@ final class RoleMiddleware
     public static function requireCapability(string $capability): array
     {
         $user = AuthMiddleware::requireUser();
-        $user['role'] = self::normalizeRole((string) ($user['role'] ?? 'student'));
+        $user['role'] = self::effectiveRole($user);
         if (!self::hasCapability($user, $capability)) {
             Http::error("Missing required capability: {$capability}.", 403);
         }
@@ -364,7 +430,7 @@ final class RoleMiddleware
     public static function requireAnyCapability(array $capabilities): array
     {
         $user = AuthMiddleware::requireUser();
-        $user['role'] = self::normalizeRole((string) ($user['role'] ?? 'student'));
+        $user['role'] = self::effectiveRole($user);
         foreach ($capabilities as $cap) {
             if (self::hasCapability($user, $cap)) {
                 return $user;
@@ -380,12 +446,79 @@ final class RoleMiddleware
     public static function requireRole(array $allowedRoles): array
     {
         $user = AuthMiddleware::requireUser();
-        $role = self::normalizeRole((string) ($user['role'] ?? 'student'));
+        $role = self::effectiveRole($user);
         $user['role'] = $role;
         if (!in_array($role, $allowedRoles, true)) {
             Http::error('Insufficient role permissions.', 403);
         }
         return $user;
+    }
+
+    /**
+     * Phase 9.2 — If the user holds a staff role only through a role_grant that has
+     * expired (expires_at in the past and not revoked), demote them to 'student' for
+     * this request so the expired grant no longer confers admin capabilities.
+     * Returns the (possibly adjusted) user array.
+     *
+     * @param array<string, mixed> $user
+     * @return array<string, mixed>
+     */
+    public static function applyGrantExpiry(array $user): array
+    {
+        $role = self::normalizeRole((string) ($user['role'] ?? 'student'));
+        if ($role === 'student' || $role === 'super_admin') {
+            return $user;
+        }
+        try {
+            $pdo = Database::pdo();
+            $stmt = $pdo->prepare(
+                'SELECT id, role_key, expires_at, revoked_at FROM role_grants
+                 WHERE user_id = :uid AND role_key = :role AND revoked_at IS NULL
+                 ORDER BY granted_at DESC LIMIT 1'
+            );
+            $stmt->execute([':uid' => (int) ($user['id'] ?? 0), ':role' => $role]);
+            $grant = $stmt->fetch();
+            if (is_array($grant) && (string) ($grant['expires_at'] ?? '') !== '') {
+                $expires = strtotime((string) $grant['expires_at']);
+                if ($expires !== false && $expires <= time()) {
+                    $user['role'] = 'student';
+                }
+            }
+        } catch (\Throwable) {
+            // Table may not exist yet on fresh install; fall back to stored role.
+        }
+        return $user;
+    }
+
+    /**
+     * Phase 9.2 — Least-privilege preset definitions (capability subsets applied to a role).
+     *
+     * @return array<string, array{display_name: string, description: string, capabilities: array<int, string>}>
+     */
+    public static function leastPrivilegePresets(): array
+    {
+        return [
+            'read_only_auditor' => [
+                'display_name' => 'Read-Only Auditor',
+                'description' => 'Can view dashboards, audit logs, and reports; cannot modify anything.',
+                'capabilities' => ['view_analytics', 'audit.logs', 'search.perform'],
+            ],
+            'helpdesk' => [
+                'display_name' => 'Helpdesk / Tutor',
+                'description' => 'Views user profiles, resets progress/passwords, checks read-only logs.',
+                'capabilities' => ['manage_users', 'view_analytics'],
+            ],
+            'content_editor_only' => [
+                'display_name' => 'Content Editor',
+                'description' => 'Edits chapters and notes; cannot publish or manage users.',
+                'capabilities' => ['edit_chapters', 'content.bilingual', 'search.perform'],
+            ],
+            'moderator_only' => [
+                'display_name' => 'Reports Moderator',
+                'description' => 'Reviews and resolves content reports only.',
+                'capabilities' => ['moderate_reports', 'search.perform'],
+            ],
+        ];
     }
 
     /**
@@ -396,10 +529,28 @@ final class RoleMiddleware
     public static function requireStaff(): array
     {
         $user = AuthMiddleware::requireUser();
-        $role = self::normalizeRole((string) ($user['role'] ?? 'student'));
+        $role = self::effectiveRole($user);
         $user['role'] = $role;
         if (self::capabilitiesFor($role) === []) {
             Http::error('Admin dashboard access requires a staff role.', 403);
+        }
+        return $user;
+    }
+
+    /**
+     * Phase 9.1 — Require a recent password re-authentication (within 5 minutes)
+     * before a high-impact action. Call this at the start of privileged mutations
+     * such as role changes, bans, publish, and settings writes.
+     *
+     * @return array<string, mixed>
+     */
+    public static function requireReauth(): array
+    {
+        $user = AuthMiddleware::requireUser();
+        SessionService::start();
+        $reauthAt = (int) ($_SESSION['reauth_at'] ?? 0);
+        if ($reauthAt <= 0 || (time() - $reauthAt) > 300) {
+            Http::error('Re-authentication required for this high-impact action. Please enter your password again.', 403);
         }
         return $user;
     }

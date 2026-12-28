@@ -210,6 +210,226 @@ CREATE TABLE IF NOT EXISTS site_settings (
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 -- Student profile extension (avatar, Bihar district, target exam, daily goal, etc.)
+-- Phase 9.1 — Staff account protection: active sessions / device list
+CREATE TABLE IF NOT EXISTS user_sessions (
+  id              CHAR(36) PRIMARY KEY,
+  user_id         BIGINT UNSIGNED NOT NULL,
+  device_name     VARCHAR(160) NULL,
+  user_agent      VARCHAR(255) NULL,
+  ip_hash         CHAR(64) NOT NULL,
+  is_current      TINYINT(1) NOT NULL DEFAULT 0,
+  last_seen_at    DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  created_at      DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  expires_at      DATETIME NULL,
+  revoked_at      DATETIME NULL,
+  INDEX idx_user_sessions_user (user_id, revoked_at),
+  CONSTRAINT fk_sessions_user FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- Phase 9.1 — Staff account protection: MFA / second-factor enrollment state
+CREATE TABLE IF NOT EXISTS user_mfa (
+  user_id         BIGINT UNSIGNED PRIMARY KEY,
+  enabled         TINYINT(1) NOT NULL DEFAULT 0,
+  method          VARCHAR(32) NOT NULL DEFAULT 'totp',
+  secret_enc      VARCHAR(255) NULL,       -- encrypted TOTP secret (at rest)
+  recovery_codes_json JSON NULL,           -- single-use recovery codes
+  created_at      DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  updated_at      DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+  CONSTRAINT fk_mfa_user FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- Phase 9.1 — Staff account protection: login alert / new-device login log
+CREATE TABLE IF NOT EXISTS login_alerts (
+  id              BIGINT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+  user_id         BIGINT UNSIGNED NOT NULL,
+  event           ENUM('login_success','login_failed','new_device','mfa_enabled','mfa_disabled','session_revoked','reauth') NOT NULL,
+  device_name     VARCHAR(160) NULL,
+  user_agent      VARCHAR(255) NULL,
+  ip_hash         CHAR(64) NOT NULL,
+  occurred_at     DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  acknowledged    TINYINT(1) NOT NULL DEFAULT 0,
+  INDEX idx_login_alerts_user (user_id, occurred_at),
+  CONSTRAINT fk_login_alerts_user FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- Phase 9.2 — Access reviews: role grants with temporary expiry
+CREATE TABLE IF NOT EXISTS role_grants (
+  id              BIGINT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+  user_id         BIGINT UNSIGNED NOT NULL,
+  role_key        VARCHAR(48) NOT NULL,
+  granted_by      BIGINT UNSIGNED NULL,
+  granted_at      DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  expires_at      DATETIME NULL,
+  revoked_at      DATETIME NULL,
+  revoked_by      BIGINT UNSIGNED NULL,
+  reason          VARCHAR(255) NULL,
+  INDEX idx_role_grants_user (user_id, revoked_at),
+  CONSTRAINT fk_role_grants_user FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE,
+  CONSTRAINT fk_role_grants_grantor FOREIGN KEY (granted_by) REFERENCES users(id) ON DELETE SET NULL,
+  CONSTRAINT fk_role_grants_revoker FOREIGN KEY (revoked_by) REFERENCES users(id) ON DELETE SET NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- Phase 9.2 — Access reviews: periodic access review cycles
+CREATE TABLE IF NOT EXISTS access_reviews (
+  id              BIGINT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+  title           VARCHAR(160) NOT NULL,
+  scope           VARCHAR(48) NOT NULL DEFAULT 'all_staff',
+  started_by      BIGINT UNSIGNED NOT NULL,
+  started_at      DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  completed_at    DATETIME NULL,
+  decision_deadline DATETIME NULL,
+  status          ENUM('open','completed','cancelled') NOT NULL DEFAULT 'open',
+  INDEX idx_access_reviews_status (status, started_at),
+  CONSTRAINT fk_access_reviews_started_by FOREIGN KEY (started_by) REFERENCES users(id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- Phase 9.2 — Access reviews: per-staff decisions within a review cycle
+CREATE TABLE IF NOT EXISTS access_review_decisions (
+  id              BIGINT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+  review_id       BIGINT UNSIGNED NOT NULL,
+  user_id         BIGINT UNSIGNED NOT NULL,
+  current_role    VARCHAR(48) NOT NULL,
+  decided_role    VARCHAR(48) NULL,
+  decision        ENUM('confirm','downgrade','revoke','defer') NOT NULL,
+  decided_by      BIGINT UNSIGNED NULL,
+  decided_at      DATETIME NULL,
+  note            VARCHAR(500) NULL,
+  UNIQUE KEY uq_review_user (review_id, user_id),
+  CONSTRAINT fk_review_decision_review FOREIGN KEY (review_id) REFERENCES access_reviews(id) ON DELETE CASCADE,
+  CONSTRAINT fk_review_decision_user FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE,
+  CONSTRAINT fk_review_decision_decider FOREIGN KEY (decided_by) REFERENCES users(id) ON DELETE SET NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- Phase 9.3 — Privacy operations: data inventory (what data is stored, where, retention)
+CREATE TABLE IF NOT EXISTS privacy_data_inventory (
+  id              BIGINT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+  domain          VARCHAR(64) NOT NULL,        -- users, content, reports, audit, sessions, etc.
+  table_name      VARCHAR(120) NOT NULL,
+  column_name     VARCHAR(120) NULL,           -- specific column if field-level
+  data_category   VARCHAR(64) NOT NULL,        -- identity, contact, academic, behavioral, technical, sensitive
+  contains_pii    TINYINT(1) NOT NULL DEFAULT 0,
+  retention_days  INT UNSIGNED NULL,           -- NULL = indefinite / follow global default
+  lawful_basis    VARCHAR(64) NULL,            -- consent, contract, legal_obligation, vital_interest, public_task, legitimate_interest
+  notes           VARCHAR(500) NULL,
+  created_at      DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  updated_at      DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+  UNIQUE KEY uq_inventory_domain_table (domain, table_name, column_name)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- Phase 9.3 — Privacy operations: export/correction/deletion requests (DSAR)
+CREATE TABLE IF NOT EXISTS privacy_requests (
+  id              BIGINT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+  user_id         BIGINT UNSIGNED NOT NULL,
+  request_type    ENUM('export','correct','delete','restrict') NOT NULL,
+  status          ENUM('pending','in_progress','completed','rejected','cancelled') NOT NULL DEFAULT 'pending',
+  details_json    JSON NULL,                   -- requested corrections, export format, etc.
+  resolved_by     BIGINT UNSIGNED NULL,
+  resolved_at     DATETIME NULL,
+  completed_at    DATETIME NULL,
+  created_at      DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  INDEX idx_privacy_requests_user (user_id, created_at),
+  INDEX idx_privacy_requests_status (status, created_at),
+  CONSTRAINT fk_privacy_requests_user FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE,
+  CONSTRAINT fk_privacy_requests_resolver FOREIGN KEY (resolved_by) REFERENCES users(id) ON DELETE SET NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- Phase 9.3 — Privacy operations: user consent / preferences
+CREATE TABLE IF NOT EXISTS privacy_consent (
+  user_id         BIGINT UNSIGNED PRIMARY KEY,
+  marketing       TINYINT(1) NOT NULL DEFAULT 0,
+  analytics       TINYINT(1) NOT NULL DEFAULT 0,
+  profile_sharing TINYINT(1) NOT NULL DEFAULT 0,
+  essential       TINYINT(1) NOT NULL DEFAULT 1,
+  version         VARCHAR(32) NOT NULL DEFAULT '1.0',
+  updated_at      DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+  CONSTRAINT fk_privacy_consent_user FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- Phase 9.3 — Privacy operations: sensitive-data access audit
+CREATE TABLE IF NOT EXISTS privacy_access_audit (
+  id              BIGINT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+  actor_user_id   BIGINT UNSIGNED NOT NULL,
+  target_user_id  BIGINT UNSIGNED NULL,
+  domain          VARCHAR(64) NOT NULL,
+  action          VARCHAR(64) NOT NULL,        -- read, export, delete, correct
+  record_type     VARCHAR(64) NULL,
+  record_id       VARCHAR(160) NULL,
+  ip_hash         CHAR(64) NOT NULL,
+  request_id      VARCHAR(128) NULL,
+  created_at      DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  INDEX idx_privacy_access_actor (actor_user_id, created_at),
+  INDEX idx_privacy_access_target (target_user_id, created_at),
+  CONSTRAINT fk_privacy_access_actor FOREIGN KEY (actor_user_id) REFERENCES users(id) ON DELETE CASCADE,
+  CONSTRAINT fk_privacy_access_target FOREIGN KEY (target_user_id) REFERENCES users(id) ON DELETE SET NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- Phase 9.4 — Secrets and incident readiness: secret rotation registry
+CREATE TABLE IF NOT EXISTS secret_rotation (
+  id              BIGINT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+  secret_name     VARCHAR(128) NOT NULL UNIQUE,
+  current_version INT UNSIGNED NOT NULL DEFAULT 1,
+  previous_version INT UNSIGNED NULL,
+  last_rotated_at DATETIME NULL,
+  next_due_at     DATETIME NULL,
+  rotated_by      BIGINT UNSIGNED NULL,
+  notes           VARCHAR(500) NULL,
+  created_at      DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  updated_at      DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+  CONSTRAINT fk_secret_rotation_rotator FOREIGN KEY (rotated_by) REFERENCES users(id) ON DELETE SET NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- Phase 9.4 — Secrets and incident readiness: secure headers/cookie settings
+CREATE TABLE IF NOT EXISTS security_headers_config (
+  id              BIGINT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+  setting_key     VARCHAR(128) NOT NULL UNIQUE,
+  setting_value   TEXT NOT NULL,
+  is_enabled      TINYINT(1) NOT NULL DEFAULT 1,
+  updated_by      BIGINT UNSIGNED NULL,
+  updated_at      DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+  CONSTRAINT fk_security_headers_updater FOREIGN KEY (updated_by) REFERENCES users(id) ON DELETE SET NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- Phase 9.4 — Secrets and incident readiness: incident records
+CREATE TABLE IF NOT EXISTS security_incidents (
+  id              BIGINT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+  title           VARCHAR(200) NOT NULL,
+  severity        ENUM('low','medium','high','critical') NOT NULL DEFAULT 'medium',
+  status          ENUM('open','investigating','contained','resolved','closed') NOT NULL DEFAULT 'open',
+  description     TEXT NULL,
+  reported_by     BIGINT UNSIGNED NOT NULL,
+  reported_at     DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  resolved_at     DATETIME NULL,
+  resolution_note VARCHAR(1000) NULL,
+  INDEX idx_incidents_status (status, reported_at),
+  CONSTRAINT fk_incidents_reporter FOREIGN KEY (reported_by) REFERENCES users(id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- Phase 9.4 — Secrets and incident readiness: credential revocation log
+CREATE TABLE IF NOT EXISTS credential_revocation (
+  id              BIGINT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+  user_id         BIGINT UNSIGNED NOT NULL,
+  credential_type VARCHAR(64) NOT NULL,        -- password, api_key, session, token, mfa
+  revoked_by      BIGINT UNSIGNED NULL,
+  revoked_at      DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  reason          VARCHAR(255) NULL,
+  scope           VARCHAR(64) NULL,            -- all, session_id, key_id, etc.
+  INDEX idx_cred_rev_user (user_id, revoked_at),
+  CONSTRAINT fk_cred_rev_user FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE,
+  CONSTRAINT fk_cred_rev_revoker FOREIGN KEY (revoked_by) REFERENCES users(id) ON DELETE SET NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- Phase 9.4 — Secrets and incident readiness: evidence-preserving audit retention
+CREATE TABLE IF NOT EXISTS audit_retention_policy (
+  id              BIGINT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+  log_type        VARCHAR(64) NOT NULL UNIQUE,  -- admin_audit, privacy_access, login_alerts, etc.
+  retention_days  INT UNSIGNED NOT NULL DEFAULT 90,
+  archive_before_delete TINYINT(1) NOT NULL DEFAULT 1,
+  last_purged_at  DATETIME NULL,
+  updated_by      BIGINT UNSIGNED NULL,
+  updated_at      DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+  CONSTRAINT fk_audit_retention_updater FOREIGN KEY (updated_by) REFERENCES users(id) ON DELETE SET NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
 CREATE TABLE IF NOT EXISTS user_profiles (
   id              BIGINT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
   user_id         BIGINT UNSIGNED NOT NULL UNIQUE,

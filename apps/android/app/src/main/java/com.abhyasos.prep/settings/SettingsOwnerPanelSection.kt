@@ -823,12 +823,1561 @@ internal fun SettingsActivity.showMasterOwnerControlPanel() {
     root.addView(btnRunQa)
     root.addView(tvQaResult)
 
+    // 10. 🔐 Staff Account Protection (Phase 9.1) — MFA, sessions, login alerts, idle timeout
+    addSectionTitle("10. 🔐 Staff Account Protection (Phase 9.1)")
+    val tvSecHint = android.widget.TextView(this).apply {
+        text = "Manage your own staff account security: two-factor (TOTP), active sessions/devices, " +
+               "login alerts, idle timeout, and re-authentication before high-impact actions."
+        textSize = 12.5f
+        setPadding(0, 0, 0, (6 * dp).toInt())
+    }
+    root.addView(tvSecHint)
+
+    // MFA toggle
+    val secMfaRow = android.widget.LinearLayout(this).apply {
+        orientation = android.widget.LinearLayout.HORIZONTAL
+        setPadding(0, (8 * dp).toInt(), 0, (4 * dp).toInt())
+    }
+    val secMfaCb = android.widget.CheckBox(this).apply {
+        text = "Enable two-factor (TOTP) for my account"
+        textSize = 15f
+        setPadding((6 * dp).toInt(), 0, 0, 0)
+    }
+    val secMfaStatus = android.widget.TextView(this).apply {
+        text = "Loading MFA status…"
+        textSize = 12.5f
+        setPadding((6 * dp).toInt(), 0, 0, 0)
+    }
+    secMfaRow.addView(secMfaCb)
+    secMfaRow.addView(secMfaStatus)
+    root.addView(secMfaRow)
+
+    val secMfaSave = MaterialButton(this).apply {
+        text = "Save MFA Setting"
+        isAllCaps = false
+        setPadding((12 * dp).toInt(), (8 * dp).toInt(), (12 * dp).toInt(), (8 * dp).toInt())
+    }
+    root.addView(secMfaSave)
+
+    // Idle timeout
+    val secIdleRow = android.widget.LinearLayout(this).apply {
+        orientation = android.widget.LinearLayout.HORIZONTAL
+        setPadding(0, (12 * dp).toInt(), 0, (4 * dp).toInt())
+    }
+    val secIdleLabel = android.widget.TextView(this).apply {
+        text = "Idle session timeout (minutes):"
+        textSize = 15f
+        setPadding((6 * dp).toInt(), 0, (6 * dp).toInt(), 0)
+    }
+    val secIdleInput = android.widget.EditText(this).apply {
+        inputType = android.text.InputType.TYPE_CLASS_NUMBER
+        text = "30"
+        setWidth((80 * dp).toInt())
+        setTextSize(android.util.TypedValue.COMPLEX_UNIT_SP, 15f)
+        setMinHeight((40 * dp).toInt())
+    }
+    val secIdleSave = MaterialButton(this).apply {
+        text = "Save Timeout"
+        isAllCaps = false
+        setPadding((12 * dp).toInt(), (8 * dp).toInt(), (12 * dp).toInt(), (8 * dp).toInt())
+    }
+    secIdleRow.addView(secIdleLabel)
+    secIdleRow.addView(secIdleInput)
+    secIdleRow.addView(secIdleSave)
+    root.addView(secIdleRow)
+
+    // Sessions list
+    addSectionTitle("Active Sessions & Devices")
+    val secSessionsList = android.widget.LinearLayout(this).apply {
+        orientation = android.widget.LinearLayout.VERTICAL
+    }
+    val secSessionsScroll = android.widget.ScrollView(this).apply {
+        addView(secSessionsList)
+        layoutParams = android.widget.LinearLayout.LayoutParams(
+            android.widget.LinearLayout.LayoutParams.MATCH_PARENT,
+            (220 * dp).toInt()
+        )
+    }
+    root.addView(secSessionsScroll)
+    val secReviveOthers = MaterialButton(this).apply {
+        text = "Revoke All Other Sessions"
+        isAllCaps = false
+    }
+    root.addView(secReviveOthers)
+
+    // Login alerts
+    addSectionTitle("Login Alerts")
+    val secAlertsList = android.widget.LinearLayout(this).apply {
+        orientation = android.widget.LinearLayout.VERTICAL
+    }
+    val secAlertsScroll = android.widget.ScrollView(this).apply {
+        addView(secAlertsList)
+        layoutParams = android.widget.LinearLayout.LayoutParams(
+            android.widget.LinearLayout.LayoutParams.MATCH_PARENT,
+            (160 * dp).toInt()
+        )
+    }
+    root.addView(secAlertsScroll)
+
+    // Load data
+    lifecycleScope.launch {
+        AdminPanelManager.recordAdminActivity(hostActivity)
+        // MFA
+        val mfaRes = AdminPanelManager.fetchStaffMfa(hostActivity)
+        if (mfaRes.isSuccess) {
+            val enabled = mfaRes.getOrNull() == true
+            secMfaCb.isChecked = enabled
+            secMfaStatus.text = if (enabled) "TOTP enabled — code required on next sign-in." else "TOTP not enrolled."
+        } else {
+            secMfaStatus.text = "Could not load MFA status."
+        }
+
+        // Idle timeout
+        val idleRes = AdminPanelManager.fetchStaffIdleTimeout(hostActivity)
+        if (idleRes.isSuccess) {
+            val mins = idleRes.getOrNull() ?: 30
+            secIdleInput.text = mins.toString()
+            // Cache for local idle-timeout enforcement
+            val prefs = AppPreferences.prefs(hostActivity)
+            val existing = runCatching { org.json.JSONObject(prefs.getString("app_config_auth_settings_v1", "{}").orEmpty()) }.getOrDefault(org.json.JSONObject())
+            existing.put("admin_idle_timeout_minutes", mins)
+            prefs.edit().putString("app_config_auth_settings_v1", existing.toString()).apply()
+        }
+
+        // Sessions
+        val sessRes = AdminPanelManager.fetchStaffSessions(hostActivity)
+        if (sessRes.isSuccess) {
+            secSessionsList.removeAllViews()
+            val sessions = sessRes.getOrNull() ?: emptyList()
+            if (sessions.isEmpty()) {
+                secSessionsList.addView(android.widget.TextView(hostActivity).apply {
+                    text = "No active sessions."
+                    textSize = 13f
+                    setPadding(0, (8 * dp).toInt(), 0, (8 * dp).toInt())
+                })
+            } else {
+                for (s in sessions) {
+                    val row = android.widget.LinearLayout(hostActivity).apply {
+                        orientation = android.widget.LinearLayout.VERTICAL
+                        setPadding(0, (8 * dp).toInt(), 0, (8 * dp).toInt())
+                    }
+                    val title = android.widget.TextView(hostActivity).apply {
+                        text = "${s.deviceName} ${if (s.isCurrent) " (current)" else ""}"
+                        textSize = 14f
+                        setTypeface(null, android.graphics.Typeface.BOLD)
+                    }
+                    val detail = android.widget.TextView(hostActivity).apply {
+                        text = "UA: ${s.userAgent.take(60)} · IP: ${s.ipHash.take(12)} · Last seen: ${s.lastSeenAt.orEmpty()}"
+                        textSize = 12f
+                        setPadding(0, (2 * dp).toInt(), 0, 0)
+                    }
+                    val revokeBtn = MaterialButton(hostActivity).apply {
+                        text = "Revoke"
+                        isAllCaps = false
+                        setPadding((10 * dp).toInt(), (6 * dp).toInt(), (10 * dp).toInt(), (6 * dp).toInt())
+                    }
+                    if (s.isCurrent) revokeBtn.isEnabled = false
+                    revokeBtn.setOnClickListener {
+                        revokeBtn.isEnabled = false
+                        promptReauthAndRun("revoke this session") {
+                            lifecycleScope.launch {
+                                val res = AdminPanelManager.revokeStaffSession(hostActivity, sessionId = s.id)
+                                if (res.isSuccess) {
+                                    Toast.makeText(hostActivity, "Session revoked.", Toast.LENGTH_SHORT).show()
+                                } else {
+                                    Toast.makeText(hostActivity, "Revoke failed: ${res.exceptionOrNull()?.message}", Toast.LENGTH_SHORT).show()
+                                }
+                                revokeBtn.isEnabled = true
+                            }
+                        }
+                    }
+                    row.addView(title)
+                    row.addView(detail)
+                    row.addView(revokeBtn)
+                    secSessionsList.addView(row)
+                }
+            }
+        }
+
+        // Alerts
+        val alertRes = AdminPanelManager.fetchStaffLoginAlerts(hostActivity)
+        if (alertRes.isSuccess) {
+            secAlertsList.removeAllViews()
+            val alerts = alertRes.getOrNull() ?: emptyList()
+            if (alerts.isEmpty()) {
+                secAlertsList.addView(android.widget.TextView(hostActivity).apply {
+                    text = "No login alerts."
+                    textSize = 13f
+                    setPadding(0, (8 * dp).toInt(), 0, (8 * dp).toInt())
+                })
+            } else {
+                for (a in alerts) {
+                    val row = android.widget.LinearLayout(hostActivity).apply {
+                        orientation = android.widget.LinearLayout.VERTICAL
+                        setPadding(0, (8 * dp).toInt(), 0, (8 * dp).toInt())
+                    }
+                    val title = android.widget.TextView(hostActivity).apply {
+                        text = "${a.event} · ${a.deviceName.orEmpty()}"
+                        textSize = 14f
+                    }
+                    val detail = android.widget.TextView(hostActivity).apply {
+                        text = "IP: ${a.ipHash.orEmpty().take(12)} · ${a.occurredAt.orEmpty()}"
+                        textSize = 12f
+                        setPadding(0, (2 * dp).toInt(), 0, 0)
+                    }
+                    val ackBtn = MaterialButton(hostActivity).apply {
+                        text = "Acknowledge"
+                        isAllCaps = false
+                        setPadding((10 * dp).toInt(), (6 * dp).toInt(), (10 * dp).toInt(), (6 * dp).toInt())
+                    }
+                    if (a.acknowledged) ackBtn.isEnabled = false
+                    ackBtn.setOnClickListener {
+                        ackBtn.isEnabled = false
+                        val aid = a.id.toIntOrNull()
+                        if (aid != null) {
+                            lifecycleScope.launch {
+                                val res = AdminPanelManager.ackStaffLoginAlert(hostActivity, aid)
+                                if (res.isSuccess) {
+                                    Toast.makeText(hostActivity, "Alert acknowledged.", Toast.LENGTH_SHORT).show()
+                                } else {
+                                    Toast.makeText(hostActivity, "Ack failed: ${res.exceptionOrNull()?.message}", Toast.LENGTH_SHORT).show()
+                                }
+                                ackBtn.isEnabled = true
+                            }
+                        }
+                    }
+                    row.addView(title)
+                    row.addView(detail)
+                    row.addView(ackBtn)
+                    secAlertsList.addView(row)
+                }
+            }
+        }
+    }
+
+    secMfaSave.setOnClickListener {
+        secMfaSave.isEnabled = false
+        promptReauthAndRun("change MFA setting") {
+            lifecycleScope.launch {
+                val res = AdminPanelManager.toggleStaffMfa(hostActivity, secMfaCb.isChecked)
+                if (res.isSuccess) {
+                    secMfaStatus.text = if (secMfaCb.isChecked) "TOTP enabled — code required on next sign-in." else "TOTP disabled."
+                    Toast.makeText(hostActivity, "MFA saved.", Toast.LENGTH_SHORT).show()
+                } else {
+                    Toast.makeText(hostActivity, "MFA save failed: ${res.exceptionOrNull()?.message}", Toast.LENGTH_SHORT).show()
+                }
+                secMfaSave.isEnabled = true
+            }
+        }
+    }
+
+    secIdleSave.setOnClickListener {
+        secIdleSave.isEnabled = false
+        promptReauthAndRun("save idle timeout") {
+            val mins = secIdleInput.text.toString().toIntOrNull() ?: 30
+            val body = org.json.JSONObject().put("admin_idle_timeout_minutes", mins)
+            lifecycleScope.launch {
+                val fsRes = AdminPanelManager.upsertDoc(hostActivity, "app_config/auth_settings", body.toString())
+                val phpRes = AdminPanelManager.phpPostJson(hostActivity, "/api/admin/settings", body)
+                if (phpRes.isSuccess || fsRes.isSuccess) {
+                    Toast.makeText(hostActivity, "Idle timeout saved ($mins min).", Toast.LENGTH_SHORT).show()
+                } else {
+                    Toast.makeText(hostActivity, "Timeout save failed.", Toast.LENGTH_SHORT).show()
+                }
+                secIdleSave.isEnabled = true
+            }
+        }
+    }
+
+    secReviveOthers.setOnClickListener {
+        promptReauthAndRun("revoke all other sessions") {
+            val confirm = androidx.appcompat.app.AlertDialog.Builder(hostActivity)
+                .setTitle("Revoke All Other Sessions?")
+                .setMessage("This will sign out your account from all other devices. You will remain signed in on this device.")
+                .setPositiveButton("Revoke") { _, _ ->
+                    secReviveOthers.isEnabled = false
+                    lifecycleScope.launch {
+                        val res = AdminPanelManager.revokeStaffSession(hostActivity, revokeAllOthers = true)
+                        if (res.isSuccess) {
+                            Toast.makeText(hostActivity, "All other sessions revoked.", Toast.LENGTH_SHORT).show()
+                        } else {
+                            Toast.makeText(hostActivity, "Revoke failed: ${res.exceptionOrNull()?.message}", Toast.LENGTH_SHORT).show()
+                        }
+                        secReviveOthers.isEnabled = true
+                    }
+                }
+                .setNegativeButton("Cancel", null)
+                .create()
+            confirm.show()
+        }
+    }
+
+    // 11. Access Reviews (Phase 9.2)
+    addSectionTitle("11. 🔐 Access Reviews (Phase 9.2)")
+    val acc92Hint = android.widget.TextView(this).apply {
+        text = "Least-privilege presets, temporary access expiry, and periodic access review cycles (PHP admin backend)."
+        textSize = 12.5f
+        setPadding(0, 0, 0, (6 * dp).toInt())
+    }
+    root.addView(acc92Hint)
+
+    val acc92Row = android.widget.LinearLayout(this).apply {
+        orientation = android.widget.LinearLayout.HORIZONTAL
+        setPadding(0, (8 * dp).toInt(), 0, (4 * dp).toInt())
+    }
+    val btnAccPresets = MaterialButton(this).apply {
+        text = "List Presets"
+        isAllCaps = false
+        setPadding((10 * dp).toInt(), (6 * dp).toInt(), (10 * dp).toInt(), (6 * dp).toInt())
+    }
+    val btnAccGrants = MaterialButton(this).apply {
+        text = "Grants & Expiry"
+        isAllCaps = false
+        setPadding((10 * dp).toInt(), (6 * dp).toInt(), (10 * dp).toInt(), (6 * dp).toInt())
+    }
+    val btnAccReview = MaterialButton(this).apply {
+        text = "Start Access Review"
+        isAllCaps = false
+        setPadding((10 * dp).toInt(), (6 * dp).toInt(), (10 * dp).toInt(), (6 * dp).toInt())
+    }
+    val acc92Result = android.widget.TextView(this).apply {
+        text = "Tap an action below."
+        textSize = 12.5f
+        setPadding(0, (8 * dp).toInt(), 0, 0)
+    }
+    acc92Row.addView(btnAccPresets)
+    acc92Row.addView(btnAccGrants)
+    acc92Row.addView(btnAccReview)
+    root.addView(acc92Row)
+    root.addView(acc92Result)
+
+    btnAccPresets.setOnClickListener {
+        btnAccPresets.isEnabled = false
+        lifecycleScope.launch {
+            val res = AdminPanelManager.fetchAccessPresets(hostActivity)
+            btnAccPresets.isEnabled = true
+            if (res.isSuccess) {
+                val list = res.getOrNull() ?: emptyList()
+                val sb = StringBuilder("Presets:\n")
+                for (p in list) {
+                    sb.append("• ").append(p.displayName).append(" (").append(p.roleKey).append("): ")
+                    sb.append(p.capabilities.joinToString(",")).append("\n")
+                }
+                acc92Result.text = sb.toString().ifBlank { "No presets." }
+            } else {
+                acc92Result.text = "Presets failed: ${res.exceptionOrNull()?.message}"
+            }
+        }
+    }
+
+    btnAccGrants.setOnClickListener {
+        btnAccGrants.isEnabled = false
+        lifecycleScope.launch {
+            val res = AdminPanelManager.fetchAccessGrants(hostActivity)
+            btnAccGrants.isEnabled = true
+            if (res.isSuccess) {
+                val list = res.getOrNull() ?: emptyList()
+                val sb = StringBuilder("Staff grants:\n")
+                for (g in list) {
+                    sb.append("• ").append(g.name.orEmpty()).append(" (").append(g.email.orEmpty()).append(") role=")
+                    sb.append(g.role).append(" staff=").append(g.isStaff)
+                    if (g.grantExpired) sb.append(" [EXPIRED]")
+                    else if (g.grantExpiresAt != null) sb.append(" exp=").append(g.grantExpiresAt)
+                    sb.append("\n")
+                }
+                acc92Result.text = sb.toString().ifBlank { "No grants." }
+            } else {
+                acc92Result.text = "Grants failed: ${res.exceptionOrNull()?.message}"
+            }
+        }
+    }
+
+    btnAccReview.setOnClickListener {
+        btnAccReview.isEnabled = false
+        val input = android.widget.EditText(hostActivity).apply {
+            hint = "Review title (e.g. Quarterly access review)"
+            setTextSize(android.util.TypedValue.COMPLEX_UNIT_SP, 16f)
+            setMinHeight(((48.0f * dp).toInt()).coerceAtLeast(16))
+        }
+        androidx.appcompat.app.AlertDialog.Builder(hostActivity)
+            .setTitle("Start Access Review")
+            .setView(input)
+            .setNegativeButton("Cancel", null)
+            .setPositiveButton("Start") { _, _ ->
+                val title = input.text.toString().trim()
+                if (title.isBlank()) {
+                    Toast.makeText(hostActivity, "Title required.", Toast.LENGTH_SHORT).show()
+                    btnAccReview.isEnabled = true
+                    return@setPositiveButton
+                }
+                btnAccReview.isEnabled = false
+                lifecycleScope.launch {
+                    val res = AdminPanelManager.createAccessReview(hostActivity, title, "all_staff")
+                    btnAccReview.isEnabled = true
+                    if (res.isSuccess) {
+                        Toast.makeText(hostActivity, "Review started (#${res.getOrNull()}).", Toast.LENGTH_SHORT).show()
+                        acc92Result.text = "Review started (#${res.getOrNull()})."
+                    } else {
+                        Toast.makeText(hostActivity, "Review failed: ${res.exceptionOrNull()?.message}", Toast.LENGTH_SHORT).show()
+                    }
+                }
+            }
+            .show()
+    }
+
+    // 12. 🔒 Privacy Operations (Phase 9.3)
+    addSectionTitle("12. 🔒 Privacy Operations (Phase 9.3)")
+    val tvP93Hint = android.widget.TextView(this).apply {
+        text = "Data inventory, DSAR requests (export / correction / deletion / restrict), consent/preferences, " +
+               "and sensitive-data access audit. Endpoints: /api/admin/privacy/* (PHP). Mutations require re-auth " +
+               "and are server-side authorized — never trust client-supplied roles."
+        textSize = 12.5f
+        setPadding(0, 0, 0, (6 * dp).toInt())
+    }
+    root.addView(tvP93Hint)
+
+    // ---------- 12.1 Data inventory ----------
+    addSectionTitle("12.1 📋 Data Inventory")
+    val tvInvHint = android.widget.TextView(this).apply {
+        text = "Lists what personal data is stored, where, and on what lawful basis (GET /api/admin/privacy/inventory)."
+        textSize = 12.5f
+        setPadding(0, 0, 0, (4 * dp).toInt())
+    }
+    root.addView(tvInvHint)
+    val btnLoadInv = MaterialButton(this).apply {
+        text = "↻ Load Data Inventory"
+        isAllCaps = false
+        setPadding((10 * dp).toInt(), (6 * dp).toInt(), (10 * dp).toInt(), (6 * dp).toInt())
+    }
+    val invList = android.widget.LinearLayout(hostActivity).apply { orientation = android.widget.LinearLayout.VERTICAL }
+    val invScroll = android.widget.ScrollView(hostActivity).apply {
+        addView(invList)
+        layoutParams = android.widget.LinearLayout.LayoutParams(
+            android.widget.LinearLayout.LayoutParams.MATCH_PARENT, (200 * dp).toInt())
+    }
+    root.addView(btnLoadInv)
+    root.addView(invScroll)
+    val tvInvResult = android.widget.TextView(hostActivity).apply {
+        text = "Tap “Load Data Inventory”."
+        textSize = 12.5f
+        setPadding(0, (8 * dp).toInt(), 0, 0)
+    }
+    root.addView(tvInvResult)
+
+    btnLoadInv.setOnClickListener {
+        btnLoadInv.isEnabled = false
+        tvInvResult.text = "Loading inventory…"
+        lifecycleScope.launch {
+            val res = AdminPanelManager.fetchPrivacyInventory(hostActivity)
+            btnLoadInv.isEnabled = true
+            invList.removeAllViews()
+            if (res.isSuccess) {
+                val entries = res.getOrNull() ?: emptyList()
+                if (entries.isEmpty()) {
+                    invList.addView(android.widget.TextView(hostActivity).apply {
+                        text = "No inventory entries."
+                        textSize = 13f
+                        setPadding(0, (8 * dp).toInt(), 0, (8 * dp).toInt())
+                    })
+                    tvInvResult.text = "0 inventory entries."
+                } else {
+                    for (e in entries) {
+                        val row = android.widget.LinearLayout(hostActivity).apply {
+                            orientation = android.widget.LinearLayout.VERTICAL
+                            setPadding(0, (6 * dp).toInt(), 0, (6 * dp).toInt())
+                        }
+                        val title = android.widget.TextView(hostActivity).apply {
+                            text = "${e.domain} · ${e.table}${e.column.takeIf { it.isNotBlank() }?.let { ".${it}" } ?: ""} — ${e.dataCategory} ${if (e.pii) "⚠ PII" else ""}"
+                            textSize = 14f
+                            setTypeface(null, android.graphics.Typeface.BOLD)
+                        }
+                        val detail = android.widget.TextView(hostActivity).apply {
+                            text = "Retention: ${e.retentionDays} days · Lawful basis: ${e.lawfulBasis} · ID: ${e.id}"
+                            textSize = 12f
+                            setPadding(0, (2 * dp).toInt(), 0, 0)
+                        }
+                        row.addView(title)
+                        row.addView(detail)
+                        invList.addView(row)
+                    }
+                    tvInvResult.text = "${entries.size} inventory entry(ies) loaded."
+                }
+            } else {
+                tvInvResult.text = "Inventory load failed: ${res.exceptionOrNull()?.message ?: "unknown error"}"
+            }
+        }
+    }
+
+    val btnAddInv = MaterialButton(this).apply {
+        text = "➕ Add / Edit Inventory Entry"
+        isAllCaps = false
+        setPadding((10 * dp).toInt(), (6 * dp).toInt(), (10 * dp).toInt(), (6 * dp).toInt())
+    }
+    root.addView(btnAddInv)
+    btnAddInv.setOnClickListener {
+        val etDomain = EditText(this).apply { hint = "Domain (e.g. students)"; setTextSize(TypedValue.COMPLEX_UNIT_SP, 16f); setMinHeight(((48.0f * dp).toInt()).coerceAtLeast(16)) }
+        val etTable = EditText(this).apply { hint = "Table (e.g. user_profiles)"; setTextSize(TypedValue.COMPLEX_UNIT_SP, 16f); setMinHeight(((48.0f * dp).toInt()).coerceAtLeast(16)) }
+        val etColumn = EditText(this).apply { hint = "Column (optional)"; setTextSize(TypedValue.COMPLEX_UNIT_SP, 16f); setMinHeight(((48.0f * dp).toInt()).coerceAtLeast(16)) }
+        val etCategory = EditText(this).apply { hint = "Data category (e.g. identity, contact, academic)"; setTextSize(TypedValue.COMPLEX_UNIT_SP, 16f); setMinHeight(((48.0f * dp).toInt()).coerceAtLeast(16)) }
+        val cbPii = android.widget.CheckBox(this).apply { text = "PII / sensitive"; textSize = 15f }
+        val etRetention = EditText(this).apply { hint = "Retention days (0 = indefinite)"; inputType = InputType.TYPE_CLASS_NUMBER; text = "0"; setTextSize(TypedValue.COMPLEX_UNIT_SP, 16f); setMinHeight(((48.0f * dp).toInt()).coerceAtLeast(16)) }
+        val etBasis = EditText(this).apply { hint = "Lawful basis (consent, contract, legal_obligation, ...)"; setTextSize(TypedValue.COMPLEX_UNIT_SP, 16f); setMinHeight(((48.0f * dp).toInt()).coerceAtLeast(16)) }
+        val etId = EditText(this).apply { hint = "Entry ID (optional, leave blank to create)"; setTextSize(TypedValue.COMPLEX_UNIT_SP, 16f); setMinHeight(((48.0f * dp).toInt()).coerceAtLeast(16)) }
+        val dlgRoot = android.widget.LinearLayout(this).apply {
+            orientation = android.widget.LinearLayout.VERTICAL
+            setPadding((12 * dp).toInt(), (12 * dp).toInt(), (12 * dp).toInt(), (12 * dp).toInt())
+        }
+        listOf(etDomain, etTable, etColumn, etCategory, cbPii, etRetention, etBasis, etId).forEach { dlgRoot.addView(it) }
+        val spInner = android.widget.ScrollView(this).apply { addView(dlgRoot) }
+        MaterialAlertDialogBuilder(this)
+            .setTitle("📋 Inventory Entry")
+            .setView(spInner)
+            .setNegativeButton("Cancel", null)
+            .setPositiveButton("Save") { _, _ ->
+                val domain = etDomain.text.toString().trim()
+                val table = etTable.text.toString().trim()
+                if (domain.isBlank() || table.isBlank()) {
+                    Toast.makeText(hostActivity, "Domain and table are required.", Toast.LENGTH_SHORT).show()
+                    return@setPositiveButton
+                }
+                promptReauthAndRun("save inventory entry") {
+                    lifecycleScope.launch {
+                        val res = AdminPanelManager.savePrivacyInventory(
+                            hostActivity,
+                            domain = domain,
+                            table = table,
+                            column = etColumn.text.toString().trim().takeIf { it.isNotBlank() },
+                            dataCategory = etCategory.text.toString().trim(),
+                            pii = cbPii.isChecked,
+                            retentionDays = etRetention.text.toString().toIntOrNull() ?: 0,
+                            lawfulBasis = etBasis.text.toString().trim(),
+                            id = etId.text.toString().trim().takeIf { it.isNotBlank() },
+                        )
+                        if (res.isSuccess) {
+                            Toast.makeText(hostActivity, "Inventory entry saved.", Toast.LENGTH_SHORT).show()
+                            btnLoadInv.performClick()
+                        } else {
+                            Toast.makeText(hostActivity, "Save failed: ${res.exceptionOrNull()?.message}", Toast.LENGTH_SHORT).show()
+                        }
+                    }
+                }
+            }
+            .show()
+    }
+
+    // ---------- 12.2 DSAR requests ----------
+    addSectionTitle("12.2 📨 DSAR Requests (Export / Correction / Deletion / Restrict)")
+    val tvDsarHint = android.widget.TextView(this).apply {
+        text = "List and resolve data-subject access requests (GET/POST /api/admin/privacy/requests, resolve via POST /api/admin/privacy/requests/{id}/resolve)."
+        textSize = 12.5f
+        setPadding(0, 0, 0, (4 * dp).toInt())
+    }
+    root.addView(tvDsarHint)
+    val btnLoadDsar = MaterialButton(this).apply {
+        text = "↻ Load DSAR Requests"
+        isAllCaps = false
+        setPadding((10 * dp).toInt(), (6 * dp).toInt(), (10 * dp).toInt(), (6 * dp).toInt())
+    }
+    val dsarList = android.widget.LinearLayout(hostActivity).apply { orientation = android.widget.LinearLayout.VERTICAL }
+    val dsarScroll = android.widget.ScrollView(hostActivity).apply {
+        addView(dsarList)
+        layoutParams = android.widget.LinearLayout.LayoutParams(
+            android.widget.LinearLayout.LayoutParams.MATCH_PARENT, (220 * dp).toInt())
+    }
+    root.addView(btnLoadDsar)
+    root.addView(dsarScroll)
+    val tvDsarResult = android.widget.TextView(hostActivity).apply {
+        text = "Tap “Load DSAR Requests”."
+        textSize = 12.5f
+        setPadding(0, (8 * dp).toInt(), 0, 0)
+    }
+    root.addView(tvDsarResult)
+
+    btnLoadDsar.setOnClickListener {
+        btnLoadDsar.isEnabled = false
+        tvDsarResult.text = "Loading requests…"
+        lifecycleScope.launch {
+            val res = AdminPanelManager.fetchPrivacyRequests(hostActivity)
+            btnLoadDsar.isEnabled = true
+            dsarList.removeAllViews()
+            if (res.isSuccess) {
+                val requests = res.getOrNull() ?: emptyList()
+                if (requests.isEmpty()) {
+                    dsarList.addView(android.widget.TextView(hostActivity).apply {
+                        text = "No DSAR requests."
+                        textSize = 13f
+                        setPadding(0, (8 * dp).toInt(), 0, (8 * dp).toInt())
+                    })
+                    tvDsarResult.text = "0 requests."
+                } else {
+                    val resolvedStates = listOf("completed", "rejected", "cancelled")
+                    for (r in requests) {
+                        val row = android.widget.LinearLayout(hostActivity).apply {
+                            orientation = android.widget.LinearLayout.VERTICAL
+                            setPadding(0, (6 * dp).toInt(), 0, (6 * dp).toInt())
+                        }
+                        val subject = listOfNotNull(r.subjectEmail, r.subjectUid).joinToString(" / ")
+                        val title = android.widget.TextView(hostActivity).apply {
+                            text = "${r.type} · ${subject.ifBlank { "—" }} · ${r.status} · ${r.createdAt.orEmpty()}"
+                            textSize = 14f
+                            setTypeface(null, android.graphics.Typeface.BOLD)
+                        }
+                        val detail = android.widget.TextView(hostActivity).apply {
+                            text = "ID: ${r.id} · ${r.note.orEmpty()}"
+                            textSize = 12f
+                            setPadding(0, (2 * dp).toInt(), 0, 0)
+                        }
+                        val btnResolve = MaterialButton(hostActivity).apply {
+                            text = "Resolve → ${if (r.status in resolvedStates) "Re-open" else "Resolve"}"
+                            isAllCaps = false
+                            setPadding((10 * dp).toInt(), (6 * dp).toInt(), (10 * dp).toInt(), (6 * dp).toInt())
+                            isEnabled = r.status !in resolvedStates
+                        }
+                        btnResolve.setOnClickListener {
+                            val spStatus = android.widget.Spinner(hostActivity).apply {
+                                adapter = android.widget.ArrayAdapter(hostActivity, android.R.layout.simple_spinner_dropdown_item, resolvedStates)
+                                contentDescription = "Resolution status"
+                                setSelection(resolvedStates.indexOf(r.status).coerceAtLeast(0))
+                            }
+                            val etResolveNote = EditText(hostActivity).apply {
+                                hint = "Resolution note (optional)"
+                                setTextSize(TypedValue.COMPLEX_UNIT_SP, 16f)
+                                setMinHeight(((48.0f * dp).toInt()).coerceAtLeast(16))
+                            }
+                            val dlg = android.widget.LinearLayout(hostActivity).apply {
+                                orientation = android.widget.LinearLayout.VERTICAL
+                                setPadding((12 * dp).toInt(), (12 * dp).toInt(), (12 * dp).toInt(), (12 * dp).toInt())
+                            }
+                            dlg.addView(spStatus)
+                            dlg.addView(etResolveNote)
+                            MaterialAlertDialogBuilder(hostActivity)
+                                .setTitle("Resolve DSAR #${r.id}")
+                                .setView(dlg)
+                                .setNegativeButton("Cancel", null)
+                                .setPositiveButton("Resolve") { _, _ ->
+                                    val status = spStatus.selectedItem.toString()
+                                    btnResolve.isEnabled = false
+                                    promptReauthAndRun("resolve DSAR request") {
+                                        lifecycleScope.launch {
+                                            val res2 = AdminPanelManager.resolvePrivacyRequest(
+                                                hostActivity,
+                                                requestId = r.id,
+                                                status = status,
+                                                note = etResolveNote.text.toString().trim().takeIf { it.isNotBlank() },
+                                            )
+                                            btnResolve.isEnabled = true
+                                            if (res2.isSuccess) {
+                                                Toast.makeText(hostActivity, "Request resolved ($status).", Toast.LENGTH_SHORT).show()
+                                                btnLoadDsar.performClick()
+                                            } else {
+                                                Toast.makeText(hostActivity, "Resolve failed: ${res2.exceptionOrNull()?.message}", Toast.LENGTH_SHORT).show()
+                                            }
+                                        }
+                                    }
+                                }
+                                .show()
+                        }
+                        row.addView(title)
+                        row.addView(detail)
+                        row.addView(btnResolve)
+                        dsarList.addView(row)
+                    }
+                    tvDsarResult.text = "${requests.size} request(s) loaded."
+                }
+            } else {
+                tvDsarResult.text = "Requests load failed: ${res.exceptionOrNull()?.message ?: "unknown error"}"
+            }
+        }
+    }
+
+    val btnCreateDsar = MaterialButton(this).apply {
+        text = "➕ Create DSAR Request"
+        isAllCaps = false
+        setPadding((10 * dp).toInt(), (6 * dp).toInt(), (10 * dp).toInt(), (6 * dp).toInt())
+    }
+    root.addView(btnCreateDsar)
+    btnCreateDsar.setOnClickListener {
+        val spType = android.widget.Spinner(this).apply {
+            adapter = android.widget.ArrayAdapter(this, android.R.layout.simple_spinner_dropdown_item,
+                listOf("export", "correction", "deletion", "restrict"))
+            contentDescription = "Request type"
+        }
+        val etSubjectUid = EditText(this).apply { hint = "Subject UID (optional)"; setTextSize(TypedValue.COMPLEX_UNIT_SP, 16f); setMinHeight(((48.0f * dp).toInt()).coerceAtLeast(16)) }
+        val etSubjectEmail = EditText(this).apply { hint = "Subject email (optional)"; setTextSize(TypedValue.COMPLEX_UNIT_SP, 16f); setMinHeight(((48.0f * dp).toInt()).coerceAtLeast(16)) }
+        val etNote = EditText(this).apply { hint = "Reason / note (optional)"; setTextSize(TypedValue.COMPLEX_UNIT_SP, 16f); setMinHeight(((48.0f * dp).toInt()).coerceAtLeast(16)) }
+        val dlg = android.widget.LinearLayout(this).apply {
+            orientation = android.widget.LinearLayout.VERTICAL
+            setPadding((12 * dp).toInt(), (12 * dp).toInt(), (12 * dp).toInt(), (12 * dp).toInt())
+        }
+        listOf(spType, etSubjectUid, etSubjectEmail, etNote).forEach { dlg.addView(it) }
+        MaterialAlertDialogBuilder(this)
+            .setTitle("➕ Create DSAR Request")
+            .setView(dlg)
+            .setNegativeButton("Cancel", null)
+            .setPositiveButton("Create") { _, _ ->
+                val type = spType.selectedItem.toString()
+                promptReauthAndRun("create DSAR request") {
+                    lifecycleScope.launch {
+                        val res = AdminPanelManager.createPrivacyRequest(
+                            hostActivity,
+                            type = type,
+                            subjectUid = etSubjectUid.text.toString().trim().takeIf { it.isNotBlank() },
+                            subjectEmail = etSubjectEmail.text.toString().trim().takeIf { it.isNotBlank() },
+                            note = etNote.text.toString().trim().takeIf { it.isNotBlank() },
+                        )
+                        if (res.isSuccess) {
+                            Toast.makeText(hostActivity, "DSAR request created (#${res.getOrNull()?.id}).", Toast.LENGTH_SHORT).show()
+                            btnLoadDsar.performClick()
+                        } else {
+                            Toast.makeText(hostActivity, "Create failed: ${res.exceptionOrNull()?.message}", Toast.LENGTH_SHORT).show()
+                        }
+                    }
+                }
+            }
+            .show()
+    }
+
+    // ---------- 12.3 Consent / preferences ----------
+    addSectionTitle("12.3 ✅ Consent / Preferences")
+    val tvConsentHint = android.widget.TextView(this).apply {
+        text = "View and update the current user's marketing / analytics / profile_sharing / essential consent (GET/POST /api/admin/privacy/consent)."
+        textSize = 12.5f
+        setPadding(0, 0, 0, (4 * dp).toInt())
+    }
+    root.addView(tvConsentHint)
+    val cbMkt = android.widget.CheckBox(this).apply { text = "Marketing"; textSize = 15f }
+    val cbAna = android.widget.CheckBox(this).apply { text = "Analytics"; textSize = 15f }
+    val cbProf = android.widget.CheckBox(this).apply { text = "Profile sharing"; textSize = 15f }
+    val cbEss = android.widget.CheckBox(this).apply { text = "Essential"; textSize = 15f }
+    val tvConsentTs = android.widget.TextView(this).apply { text = "Updated: —"; textSize = 12.5f; setPadding(0, (4 * dp).toInt(), 0, 0) }
+    val btnLoadConsent = MaterialButton(this).apply { text = "↻ Load Consent"; isAllCaps = false; setPadding((10 * dp).toInt(), (6 * dp).toInt(), (10 * dp).toInt(), (6 * dp).toInt()) }
+    val btnSaveConsent = MaterialButton(this).apply { text = "💾 Save Consent"; isAllCaps = false; setPadding((10 * dp).toInt(), (6 * dp).toInt(), (10 * dp).toInt(), (6 * dp).toInt()) }
+    root.addView(btnLoadConsent)
+    root.addView(btnSaveConsent)
+    root.addView(cbMkt)
+    root.addView(cbAna)
+    root.addView(cbProf)
+    root.addView(cbEss)
+    root.addView(tvConsentTs)
+
+    btnLoadConsent.setOnClickListener {
+        btnLoadConsent.isEnabled = false
+        tvConsentTs.text = "Loading consent…"
+        lifecycleScope.launch {
+            val res = AdminPanelManager.fetchPrivacyConsent(hostActivity)
+            btnLoadConsent.isEnabled = true
+            if (res.isSuccess) {
+                val c = res.getOrNull()
+                if (c != null) {
+                    cbMkt.isChecked = c.marketing
+                    cbAna.isChecked = c.analytics
+                    cbProf.isChecked = c.profileSharing
+                    cbEss.isChecked = c.essential
+                    tvConsentTs.text = "Updated: ${c.updatedAt.orEmpty().ifBlank { "—" }}"
+                }
+            } else {
+                tvConsentTs.text = "Consent load failed: ${res.exceptionOrNull()?.message ?: "unknown error"}"
+            }
+        }
+    }
+
+    btnSaveConsent.setOnClickListener {
+        btnSaveConsent.isEnabled = false
+        promptReauthAndRun("save consent") {
+            lifecycleScope.launch {
+                val res = AdminPanelManager.savePrivacyConsent(
+                    hostActivity,
+                    marketing = cbMkt.isChecked,
+                    analytics = cbAna.isChecked,
+                    profileSharing = cbProf.isChecked,
+                    essential = cbEss.isChecked,
+                )
+                btnSaveConsent.isEnabled = true
+                if (res.isSuccess) {
+                    Toast.makeText(hostActivity, "Consent saved.", Toast.LENGTH_SHORT).show()
+                    tvConsentTs.text = "Updated: just now"
+                } else {
+                    Toast.makeText(hostActivity, "Consent save failed: ${res.exceptionOrNull()?.message}", Toast.LENGTH_SHORT).show()
+                }
+            }
+        }
+    }
+
+    // ---------- 12.4 Sensitive-data access audit ----------
+    addSectionTitle("12.4 🔎 Sensitive-Data Access Audit")
+    val tvAuditHint = android.widget.TextView(this).apply {
+        text = "Audit log of accesses to sensitive data (actor, target, domain, action, record type/id, timestamp). GET /api/admin/privacy/access-audit."
+        textSize = 12.5f
+        setPadding(0, 0, 0, (4 * dp).toInt())
+    }
+    root.addView(tvAuditHint)
+    val btnLoadAudit = MaterialButton(this).apply { text = "↻ Load Access Audit"; isAllCaps = false; setPadding((10 * dp).toInt(), (6 * dp).toInt(), (10 * dp).toInt(), (6 * dp).toInt()) }
+    val auditList = android.widget.LinearLayout(hostActivity).apply { orientation = android.widget.LinearLayout.VERTICAL }
+    val auditScroll = android.widget.ScrollView(hostActivity).apply {
+        addView(auditList)
+        layoutParams = android.widget.LinearLayout.LayoutParams(
+            android.widget.LinearLayout.LayoutParams.MATCH_PARENT, (200 * dp).toInt())
+    }
+    root.addView(btnLoadAudit)
+    root.addView(auditScroll)
+    val tvAuditResult = android.widget.TextView(hostActivity).apply {
+        text = "Tap “Load Access Audit”."
+        textSize = 12.5f
+        setPadding(0, (8 * dp).toInt(), 0, 0)
+    }
+    root.addView(tvAuditResult)
+
+    btnLoadAudit.setOnClickListener {
+        btnLoadAudit.isEnabled = false
+        tvAuditResult.text = "Loading audit log…"
+        lifecycleScope.launch {
+            val res = AdminPanelManager.fetchPrivacyAccessAudit(hostActivity)
+            btnLoadAudit.isEnabled = true
+            auditList.removeAllViews()
+            if (res.isSuccess) {
+                val entries = res.getOrNull() ?: emptyList()
+                if (entries.isEmpty()) {
+                    auditList.addView(android.widget.TextView(hostActivity).apply {
+                        text = "No audit entries."
+                        textSize = 13f
+                        setPadding(0, (8 * dp).toInt(), 0, (8 * dp).toInt())
+                    })
+                    tvAuditResult.text = "0 audit entries."
+                } else {
+                    for (e in entries) {
+                        val row = android.widget.LinearLayout(hostActivity).apply {
+                            orientation = android.widget.LinearLayout.VERTICAL
+                            setPadding(0, (6 * dp).toInt(), 0, (6 * dp).toInt())
+                        }
+                        val title = android.widget.TextView(hostActivity).apply {
+                            text = "${e.actor.orEmpty().ifBlank { "—" }} → ${e.target.orEmpty().ifBlank { "—" }} · ${e.domain.orEmpty().ifBlank { "—" }} · ${e.action.orEmpty().ifBlank { "—" }}"
+                            textSize = 14f
+                            setTypeface(null, android.graphics.Typeface.BOLD)
+                        }
+                        val detail = android.widget.TextView(hostActivity).apply {
+                            text = "Record: ${e.recordType.orEmpty().ifBlank { "—" }}/${e.recordId.orEmpty().ifBlank { "—" }} · ${e.timestamp.orEmpty().ifBlank { "—" }} · ID: ${e.id}"
+                            textSize = 12f
+                            setPadding(0, (2 * dp).toInt(), 0, 0)
+                        }
+                        row.addView(title)
+                        row.addView(detail)
+                        auditList.addView(row)
+                    }
+                    tvAuditResult.text = "${entries.size} audit entry(ies) loaded."
+                }
+            } else {
+                tvAuditResult.text = "Audit load failed: ${res.exceptionOrNull()?.message ?: "unknown error"}"
+            }
+        }
+    }
+
+    // 13. 🔐 Security & Incident Readiness (Phase 9.4)
+    addSectionTitle("13. 🔐 Security & Incident Readiness (Phase 9.4)")
+    val tvP94Hint = android.widget.TextView(this).apply {
+        text = "Secret rotation, secure headers / cookie settings, incident checklist, credential revocation, " +
+               "and evidence-preserving audit retention — PHP backend (/api/admin/security/*). Mutations require " +
+               "re-auth and are server-side authorized (super_admin where marked) — never trust client-supplied roles."
+        textSize = 12.5f
+        setPadding(0, 0, 0, (6 * dp).toInt())
+    }
+    root.addView(tvP94Hint)
+
+    // ---------- 13.1 Secret rotation ----------
+    addSectionTitle("13.1 🔑 Secret Rotation")
+    val tvRotHint = android.widget.TextView(this).apply {
+        text = "View the secret rotation registry and rotate / register a secret (super_admin only)."
+        textSize = 12.5f
+        setPadding(0, 0, 0, (4 * dp).toInt())
+    }
+    root.addView(tvRotHint)
+    val btnLoadSecrets = MaterialButton(this).apply {
+        text = "↻ Load Secret Registry"
+        isAllCaps = false
+        setPadding((10 * dp).toInt(), (6 * dp).toInt(), (10 * dp).toInt(), (6 * dp).toInt())
+    }
+    val secretsList = android.widget.LinearLayout(hostActivity).apply { orientation = android.widget.LinearLayout.VERTICAL }
+    val secretsScroll = android.widget.ScrollView(hostActivity).apply {
+        addView(secretsList)
+        layoutParams = android.widget.LinearLayout.LayoutParams(
+            android.widget.LinearLayout.LayoutParams.MATCH_PARENT, (160 * dp).toInt())
+    }
+    root.addView(btnLoadSecrets)
+    root.addView(secretsScroll)
+    val tvRotResult = android.widget.TextView(hostActivity).apply {
+        text = "Tap “Load Secret Registry”."
+        textSize = 12.5f
+        setPadding(0, (8 * dp).toInt(), 0, 0)
+    }
+    root.addView(tvRotResult)
+
+    btnLoadSecrets.setOnClickListener {
+        btnLoadSecrets.isEnabled = false
+        tvRotResult.text = "Loading secrets…"
+        lifecycleScope.launch {
+            val res = AdminPanelManager.fetchSecuritySecrets(hostActivity)
+            btnLoadSecrets.isEnabled = true
+            secretsList.removeAllViews()
+            if (res.isSuccess) {
+                val entries = res.getOrNull() ?: emptyList()
+                if (entries.isEmpty()) {
+                    secretsList.addView(android.widget.TextView(hostActivity).apply {
+                        text = "No secrets registered."
+                        textSize = 13f
+                        setPadding(0, (8 * dp).toInt(), 0, (8 * dp).toInt())
+                    })
+                    tvRotResult.text = "0 secrets."
+                } else {
+                    for (s in entries) {
+                        val row = android.widget.LinearLayout(hostActivity).apply {
+                            orientation = android.widget.LinearLayout.VERTICAL
+                            setPadding(0, (6 * dp).toInt(), 0, (6 * dp).toInt())
+                        }
+                        val title = android.widget.TextView(hostActivity).apply {
+                            text = "${s.name} ${s.secretType.takeIf { it.isNotBlank() }?.let { "($it)" } ?: ""} · ${s.status.orEmpty().ifBlank { "—" }}"
+                            textSize = 14f
+                            setTypeface(null, android.graphics.Typeface.BOLD)
+                        }
+                        val detail = android.widget.TextView(hostActivity).apply {
+                            text = "ID: ${s.id} · Rotated: ${s.rotatedAt.orEmpty().ifBlank { "—" }} · Next: ${s.nextRotationAt.orEmpty().ifBlank { "—" }} · By: ${s.rotatedBy.orEmpty().ifBlank { "—" }}"
+                            textSize = 12f
+                            setPadding(0, (2 * dp).toInt(), 0, 0)
+                        }
+                        row.addView(title)
+                        row.addView(detail)
+                        s.note.takeIf { it.isNotBlank() }?.let { note ->
+                            row.addView(android.widget.TextView(hostActivity).apply {
+                                text = "Note: $note"
+                                textSize = 12f
+                                setPadding(0, (2 * dp).toInt(), 0, 0)
+                            })
+                        }
+                        secretsList.addView(row)
+                    }
+                    tvRotResult.text = "${entries.size} secret(s) loaded."
+                }
+            } else {
+                tvRotResult.text = "Secret load failed: ${res.exceptionOrNull()?.message ?: "unknown error"}"
+            }
+        }
+    }
+
+    val btnRotateSecret = MaterialButton(this).apply {
+        text = "🔄 Rotate / Register Secret"
+        isAllCaps = false
+        setPadding((10 * dp).toInt(), (6 * dp).toInt(), (10 * dp).toInt(), (6 * dp).toInt())
+    }
+    root.addView(btnRotateSecret)
+    btnRotateSecret.setOnClickListener {
+        val etSecretName = EditText(this).apply {
+            hint = "Secret name (e.g. signing_key_v2)"
+            setTextSize(TypedValue.COMPLEX_UNIT_SP, 16f)
+            setMinHeight(((48.0f * dp).toInt()).coerceAtLeast(16))
+        }
+        val etSecretType = EditText(this).apply {
+            hint = "Secret type (api_key / signing_key / db_password / jwt_signing / other)"
+            setTextSize(TypedValue.COMPLEX_UNIT_SP, 16f)
+            setMinHeight(((48.0f * dp).toInt()).coerceAtLeast(16))
+        }
+        val etSecretNote = EditText(this).apply {
+            hint = "Note (optional)"
+            setTextSize(TypedValue.COMPLEX_UNIT_SP, 16f)
+            setMinHeight(((48.0f * dp).toInt()).coerceAtLeast(16))
+        }
+        val dlgRoot = android.widget.LinearLayout(this).apply {
+            orientation = android.widget.LinearLayout.VERTICAL
+            setPadding((12 * dp).toInt(), (12 * dp).toInt(), (12 * dp).toInt(), (12 * dp).toInt())
+        }
+        listOf(etSecretName, etSecretType, etSecretNote).forEach { dlgRoot.addView(it) }
+        val spInner = android.widget.ScrollView(this).apply { addView(dlgRoot) }
+        MaterialAlertDialogBuilder(this)
+            .setTitle("🔄 Rotate / Register Secret")
+            .setView(spInner)
+            .setNegativeButton("Cancel", null)
+            .setPositiveButton("Rotate") { _, _ ->
+                val name = etSecretName.text.toString().trim()
+                if (name.isBlank()) {
+                    Toast.makeText(hostActivity, "Secret name is required.", Toast.LENGTH_SHORT).show()
+                    return@setPositiveButton
+                }
+                promptReauthAndRun("rotate secret $name") {
+                    lifecycleScope.launch {
+                        val res = AdminPanelManager.rotateSecuritySecret(
+                            hostActivity,
+                            name = name,
+                            secretType = etSecretType.text.toString().trim().takeIf { it.isNotBlank() },
+                            note = etSecretNote.text.toString().trim().takeIf { it.isNotBlank() },
+                        )
+                        if (res.isSuccess) {
+                            Toast.makeText(
+                                hostActivity,
+                                "Secret rotated: ${res.getOrNull()?.name}",
+                                Toast.LENGTH_SHORT
+                            ).show()
+                            btnLoadSecrets.performClick()
+                        } else {
+                            Toast.makeText(hostActivity, "Rotate failed: ${res.exceptionOrNull()?.message}", Toast.LENGTH_SHORT).show()
+                        }
+                    }
+                }
+            }
+            .show()
+    }
+
+    // ---------- 13.2 Secure headers / cookies ----------
+    addSectionTitle("13.2 🛡️ Secure Headers / Cookies")
+    val tvHeadHint = android.widget.TextView(this).apply {
+        text = "View and upsert security header / cookie settings (HSTS, CSP, SameSite, secure, etc.)."
+        textSize = 12.5f
+        setPadding(0, 0, 0, (4 * dp).toInt())
+    }
+    root.addView(tvHeadHint)
+    val btnLoadHeaders = MaterialButton(this).apply {
+        text = "↻ Load Headers / Cookies"
+        isAllCaps = false
+        setPadding((10 * dp).toInt(), (6 * dp).toInt(), (10 * dp).toInt(), (6 * dp).toInt())
+    }
+    val headersList = android.widget.LinearLayout(hostActivity).apply { orientation = android.widget.LinearLayout.VERTICAL }
+    val headersScroll = android.widget.ScrollView(hostActivity).apply {
+        addView(headersList)
+        layoutParams = android.widget.LinearLayout.LayoutParams(
+            android.widget.LinearLayout.LayoutParams.MATCH_PARENT, (160 * dp).toInt())
+    }
+    root.addView(btnLoadHeaders)
+    root.addView(headersScroll)
+    val tvHeadResult = android.widget.TextView(hostActivity).apply {
+        text = "Tap “Load Headers / Cookies”."
+        textSize = 12.5f
+        setPadding(0, (8 * dp).toInt(), 0, 0)
+    }
+    root.addView(tvHeadResult)
+
+    btnLoadHeaders.setOnClickListener {
+        btnLoadHeaders.isEnabled = false
+        tvHeadResult.text = "Loading headers…"
+        lifecycleScope.launch {
+            val res = AdminPanelManager.fetchSecurityHeaders(hostActivity)
+            btnLoadHeaders.isEnabled = true
+            headersList.removeAllViews()
+            if (res.isSuccess) {
+                val entries = res.getOrNull() ?: emptyList()
+                if (entries.isEmpty()) {
+                    headersList.addView(android.widget.TextView(hostActivity).apply {
+                        text = "No header / cookie settings."
+                        textSize = 13f
+                        setPadding(0, (8 * dp).toInt(), 0, (8 * dp).toInt())
+                    })
+                    tvHeadResult.text = "0 settings."
+                } else {
+                    for (h in entries) {
+                        val row = android.widget.LinearLayout(hostActivity).apply {
+                            orientation = android.widget.LinearLayout.VERTICAL
+                            setPadding(0, (6 * dp).toInt(), 0, (6 * dp).toInt())
+                        }
+                        val title = android.widget.TextView(hostActivity).apply {
+                            text = "${h.name} [${h.appliesTo.orEmpty().ifBlank { "header" }}]"
+                            textSize = 14f
+                            setTypeface(null, android.graphics.Typeface.BOLD)
+                        }
+                        val detail = android.widget.TextView(hostActivity).apply {
+                            text = "Value: ${h.value.take(120)}${if (h.value.length > 120) "…" else ""} · ID: ${h.id.orEmpty().ifBlank { "—" }}"
+                            textSize = 12f
+                            setPadding(0, (2 * dp).toInt(), 0, 0)
+                        }
+                        row.addView(title)
+                        row.addView(detail)
+                        headersList.addView(row)
+                    }
+                    tvHeadResult.text = "${entries.size} setting(s) loaded."
+                }
+            } else {
+                tvHeadResult.text = "Headers load failed: ${res.exceptionOrNull()?.message ?: "unknown error"}"
+            }
+        }
+    }
+
+    val btnSaveHeader = MaterialButton(this).apply {
+        text = "💾 Save Header / Cookie Setting"
+        isAllCaps = false
+        setPadding((10 * dp).toInt(), (6 * dp).toInt(), (10 * dp).toInt(), (6 * dp).toInt())
+    }
+    root.addView(btnSaveHeader)
+    btnSaveHeader.setOnClickListener {
+        val etHeaderName = EditText(this).apply {
+            hint = "Name (e.g. Strict-Transport-Security or session cookie)"
+            setTextSize(TypedValue.COMPLEX_UNIT_SP, 16f)
+            setMinHeight(((48.0f * dp).toInt()).coerceAtLeast(16))
+        }
+        val etHeaderValue = EditText(this).apply {
+            hint = "Value (e.g. max-age=31536000; includeSubDomains)"
+            setTextSize(TypedValue.COMPLEX_UNIT_SP, 16f)
+            setMinHeight(((48.0f * dp).toInt()).coerceAtLeast(16))
+        }
+        val spAppliesTo = android.widget.Spinner(this).apply {
+            adapter = android.widget.ArrayAdapter(hostActivity, android.R.layout.simple_spinner_dropdown_item, listOf("header", "cookie"))
+            contentDescription = "Applies to"
+        }
+        val dlgRoot = android.widget.LinearLayout(this).apply {
+            orientation = android.widget.LinearLayout.VERTICAL
+            setPadding((12 * dp).toInt(), (12 * dp).toInt(), (12 * dp).toInt(), (12 * dp).toInt())
+        }
+        listOf(etHeaderName, etHeaderValue, spAppliesTo).forEach { dlgRoot.addView(it) }
+        val spInner = android.widget.ScrollView(this).apply { addView(dlgRoot) }
+        MaterialAlertDialogBuilder(this)
+            .setTitle("💾 Header / Cookie Setting")
+            .setView(spInner)
+            .setNegativeButton("Cancel", null)
+            .setPositiveButton("Save") { _, _ ->
+                val name = etHeaderName.text.toString().trim()
+                if (name.isBlank()) {
+                    Toast.makeText(hostActivity, "Name is required.", Toast.LENGTH_SHORT).show()
+                    return@setPositiveButton
+                }
+                promptReauthAndRun("save header $name") {
+                    lifecycleScope.launch {
+                        val res = AdminPanelManager.saveSecurityHeader(
+                            hostActivity,
+                            name = name,
+                            value = etHeaderValue.text.toString().trim(),
+                            appliesTo = spAppliesTo.selectedItem.toString(),
+                        )
+                        if (res.isSuccess) {
+                            Toast.makeText(hostActivity, "Header saved.", Toast.LENGTH_SHORT).show()
+                            btnLoadHeaders.performClick()
+                        } else {
+                            Toast.makeText(hostActivity, "Save failed: ${res.exceptionOrNull()?.message}", Toast.LENGTH_SHORT).show()
+                        }
+                    }
+                }
+            }
+            .show()
+    }
+
+    // ---------- 13.3 Incident records ----------
+    addSectionTitle("13.3 🚨 Incident Records")
+    val tvIncHint = android.widget.TextView(this).apply {
+        text = "View the incident list and create / update incidents (title, severity, status, description, resolution note)."
+        textSize = 12.5f
+        setPadding(0, 0, 0, (4 * dp).toInt())
+    }
+    root.addView(tvIncHint)
+    val btnLoadIncidents = MaterialButton(this).apply {
+        text = "↻ Load Incidents"
+        isAllCaps = false
+        setPadding((10 * dp).toInt(), (6 * dp).toInt(), (10 * dp).toInt(), (6 * dp).toInt())
+    }
+    val incidentsList = android.widget.LinearLayout(hostActivity).apply { orientation = android.widget.LinearLayout.VERTICAL }
+    val incidentsScroll = android.widget.ScrollView(hostActivity).apply {
+        addView(incidentsList)
+        layoutParams = android.widget.LinearLayout.LayoutParams(
+            android.widget.LinearLayout.LayoutParams.MATCH_PARENT, (180 * dp).toInt())
+    }
+    root.addView(btnLoadIncidents)
+    root.addView(incidentsScroll)
+    val tvIncResult = android.widget.TextView(hostActivity).apply {
+        text = "Tap “Load Incidents”."
+        textSize = 12.5f
+        setPadding(0, (8 * dp).toInt(), 0, 0)
+    }
+    root.addView(tvIncResult)
+
+    btnLoadIncidents.setOnClickListener {
+        btnLoadIncidents.isEnabled = false
+        tvIncResult.text = "Loading incidents…"
+        lifecycleScope.launch {
+            val res = AdminPanelManager.fetchSecurityIncidents(hostActivity)
+            btnLoadIncidents.isEnabled = true
+            incidentsList.removeAllViews()
+            if (res.isSuccess) {
+                val entries = res.getOrNull() ?: emptyList()
+                if (entries.isEmpty()) {
+                    incidentsList.addView(android.widget.TextView(hostActivity).apply {
+                        text = "No incidents recorded."
+                        textSize = 13f
+                        setPadding(0, (8 * dp).toInt(), 0, (8 * dp).toInt())
+                    })
+                    tvIncResult.text = "0 incidents."
+                } else {
+                    for (inc in entries) {
+                        val row = android.widget.LinearLayout(hostActivity).apply {
+                            orientation = android.widget.LinearLayout.VERTICAL
+                            setPadding(0, (6 * dp).toInt(), 0, (6 * dp).toInt())
+                        }
+                        val title = android.widget.TextView(hostActivity).apply {
+                            text = "${inc.title} · ${inc.severity.orEmpty().ifBlank { "—" }} · ${inc.status.orEmpty().ifBlank { "—" }}"
+                            textSize = 14f
+                            setTypeface(null, android.graphics.Typeface.BOLD)
+                        }
+                        val detail = android.widget.TextView(hostActivity).apply {
+                            text = "ID: ${inc.id.orEmpty().ifBlank { "—" }} · Reported: ${inc.reportedAt.orEmpty().ifBlank { "—" }} · By: ${inc.reportedBy.orEmpty().ifBlank { "—" }}"
+                            textSize = 12f
+                            setPadding(0, (2 * dp).toInt(), 0, 0)
+                        }
+                        val btnEditInc = MaterialButton(hostActivity).apply {
+                            text = "Edit"
+                            isAllCaps = false
+                            setPadding((10 * dp).toInt(), (6 * dp).toInt(), (10 * dp).toInt(), (6 * dp).toInt())
+                        }
+                        btnEditInc.setOnClickListener {
+                            openIncidentDialog(inc)
+                            btnLoadIncidents.performClick()
+                        }
+                        row.addView(title)
+                        row.addView(detail)
+                        row.addView(btnEditInc)
+                        incidentsList.addView(row)
+                    }
+                    tvIncResult.text = "${entries.size} incident(s) loaded."
+                }
+            } else {
+                tvIncResult.text = "Incidents load failed: ${res.exceptionOrNull()?.message ?: "unknown error"}"
+            }
+        }
+    }
+
+    val btnCreateIncident = MaterialButton(this).apply {
+        text = "➕ Create Incident"
+        isAllCaps = false
+        setPadding((10 * dp).toInt(), (6 * dp).toInt(), (10 * dp).toInt(), (6 * dp).toInt())
+    }
+    root.addView(btnCreateIncident)
+    btnCreateIncident.setOnClickListener {
+        openIncidentDialog(null)
+    }
+
+    fun openIncidentDialog(prefill: AdminPanelManager.SecurityIncident?) {
+        val dlgHost = this@showMasterOwnerControlPanel
+        val etIncTitle = EditText(dlgHost).apply {
+            hint = "Incident title (required)"
+            setText(prefill?.title)
+            setTextSize(TypedValue.COMPLEX_UNIT_SP, 16f)
+            setMinHeight(((48.0f * dp).toInt()).coerceAtLeast(16))
+        }
+        val spIncSeverity = android.widget.Spinner(dlgHost).apply {
+            adapter = android.widget.ArrayAdapter(dlgHost, android.R.layout.simple_spinner_dropdown_item,
+                listOf("low", "medium", "high", "critical"))
+            contentDescription = "Severity"
+            prefill?.severity?.let { sev ->
+                setSelection(listOf("low", "medium", "high", "critical").indexOf(sev).coerceAtLeast(0))
+            }
+        }
+        val spIncStatus = android.widget.Spinner(dlgHost).apply {
+            adapter = android.widget.ArrayAdapter(dlgHost, android.R.layout.simple_spinner_dropdown_item,
+                listOf("open", "investigating", "resolved", "closed"))
+            contentDescription = "Status"
+            prefill?.status?.let { st ->
+                setSelection(listOf("open", "investigating", "resolved", "closed").indexOf(st).coerceAtLeast(0))
+            }
+        }
+        val etIncDesc = EditText(dlgHost).apply {
+            hint = "Description"
+            setText(prefill?.description)
+            setTextSize(TypedValue.COMPLEX_UNIT_SP, 16f)
+            setMinHeight(((96.0f * dp).toInt()).coerceAtLeast(48))
+            setMaxLines(6)
+        }
+        val etIncRes = EditText(dlgHost).apply {
+            hint = "Resolution note (optional)"
+            setText(prefill?.resolutionNote)
+            setTextSize(TypedValue.COMPLEX_UNIT_SP, 16f)
+            setMinHeight(((48.0f * dp).toInt()).coerceAtLeast(16))
+        }
+        val dlgRoot = android.widget.LinearLayout(dlgHost).apply {
+            orientation = android.widget.LinearLayout.VERTICAL
+            setPadding((12 * dp).toInt(), (12 * dp).toInt(), (12 * dp).toInt(), (12 * dp).toInt())
+        }
+        listOf(etIncTitle, spIncSeverity, spIncStatus, etIncDesc, etIncRes).forEach { dlgRoot.addView(it) }
+        val spInner = android.widget.ScrollView(dlgHost).apply { addView(dlgRoot) }
+        MaterialAlertDialogBuilder(dlgHost)
+            .setTitle(if (prefill == null) "➕ Create Incident" else "✏️ Edit Incident #${prefill.id ?: "?"}")
+            .setView(spInner)
+            .setNegativeButton("Cancel", null)
+            .setPositiveButton("Save") { _, _ ->
+                val title = etIncTitle.text.toString().trim()
+                if (title.isBlank()) {
+                    Toast.makeText(dlgHost, "Title is required.", Toast.LENGTH_SHORT).show()
+                    return@setPositiveButton
+                }
+                promptReauthAndRun("save incident $title") {
+                    lifecycleScope.launch {
+                        val res = AdminPanelManager.saveSecurityIncident(
+                            dlgHost,
+                            title = title,
+                            severity = spIncSeverity.selectedItem.toString(),
+                            status = spIncStatus.selectedItem.toString(),
+                            description = etIncDesc.text.toString().trim().takeIf { it.isNotBlank() },
+                            resolutionNote = etIncRes.text.toString().trim().takeIf { it.isNotBlank() },
+                            id = prefill?.id,
+                        )
+                        if (res.isSuccess) {
+                            Toast.makeText(dlgHost, "Incident saved.", Toast.LENGTH_SHORT).show()
+                            btnLoadIncidents.performClick()
+                        } else {
+                            Toast.makeText(dlgHost, "Save failed: ${res.exceptionOrNull()?.message}", Toast.LENGTH_SHORT).show()
+                        }
+                    }
+                }
+            }
+            .show()
+    }
+
+    // ---------- 13.4 Credential revocation ----------
+    addSectionTitle("13.4 🔐 Credential Revocation")
+    val tvCredHint = android.widget.TextView(this).apply {
+        text = "Revoke credentials for a user (userId, credential type, reason, scope) — super_admin only."
+        textSize = 12.5f
+        setPadding(0, 0, 0, (4 * dp).toInt())
+    }
+    root.addView(tvCredHint)
+    val btnRevokeCred = MaterialButton(this).apply {
+        text = "🔐 Revoke Credentials"
+        isAllCaps = false
+        setPadding((10 * dp).toInt(), (6 * dp).toInt(), (10 * dp).toInt(), (6 * dp).toInt())
+    }
+    root.addView(btnRevokeCred)
+    btnRevokeCred.setOnClickListener {
+        val etCredUserId = EditText(this).apply {
+            hint = "User ID (uid) whose credentials to revoke"
+            setTextSize(TypedValue.COMPLEX_UNIT_SP, 16f)
+            setMinHeight(((48.0f * dp).toInt()).coerceAtLeast(16))
+        }
+        val spCredType = android.widget.Spinner(this).apply {
+            adapter = android.widget.ArrayAdapter(hostActivity, android.R.layout.simple_spinner_dropdown_item,
+                listOf("password", "session", "api_key", "totp", "oauth_token", "other"))
+            contentDescription = "Credential type"
+        }
+        val etCredReason = EditText(this).apply {
+            hint = "Reason (optional)"
+            setTextSize(TypedValue.COMPLEX_UNIT_SP, 16f)
+            setMinHeight(((48.0f * dp).toInt()).coerceAtLeast(16))
+        }
+        val spCredScope = android.widget.Spinner(this).apply {
+            adapter = android.widget.ArrayAdapter(hostActivity, android.R.layout.simple_spinner_dropdown_item,
+                listOf("all", "sessions", "api_keys", "tokens", "other"))
+            contentDescription = "Scope"
+        }
+        val dlgRoot = android.widget.LinearLayout(this).apply {
+            orientation = android.widget.LinearLayout.VERTICAL
+            setPadding((12 * dp).toInt(), (12 * dp).toInt(), (12 * dp).toInt(), (12 * dp).toInt())
+        }
+        listOf(etCredUserId, spCredType, etCredReason, spCredScope).forEach { dlgRoot.addView(it) }
+        val spInner = android.widget.ScrollView(this).apply { addView(dlgRoot) }
+        MaterialAlertDialogBuilder(this)
+            .setTitle("🔐 Revoke Credentials")
+            .setView(spInner)
+            .setNegativeButton("Cancel", null)
+            .setPositiveButton("Revoke") { _, _ ->
+                val userId = etCredUserId.text.toString().trim()
+                if (userId.isBlank()) {
+                    Toast.makeText(hostActivity, "User ID is required.", Toast.LENGTH_SHORT).show()
+                    return@setPositiveButton
+                }
+                promptReauthAndRun("revoke credentials for $userId") {
+                    lifecycleScope.launch {
+                        val res = AdminPanelManager.revokeCredential(
+                            hostActivity,
+                            userId = userId,
+                            credentialType = spCredType.selectedItem.toString(),
+                            reason = etCredReason.text.toString().trim().takeIf { it.isNotBlank() },
+                            scope = spCredScope.selectedItem.toString().takeIf { it != "all" },
+                        )
+                        if (res.isSuccess) {
+                            Toast.makeText(hostActivity, "Credentials revoked.", Toast.LENGTH_SHORT).show()
+                        } else {
+                            Toast.makeText(hostActivity, "Revoke failed: ${res.exceptionOrNull()?.message}", Toast.LENGTH_SHORT).show()
+                        }
+                    }
+                }
+            }
+            .show()
+    }
+
+    // ---------- 13.5 Audit retention ----------
+    addSectionTitle("13.5 📋 Audit Retention Policies")
+    val tvRetHint = android.widget.TextView(this).apply {
+        text = "View and upsert audit log retention policies (log type, retention days, archive before delete)."
+        textSize = 12.5f
+        setPadding(0, 0, 0, (4 * dp).toInt())
+    }
+    root.addView(tvRetHint)
+    val btnLoadRet = MaterialButton(this).apply {
+        text = "↻ Load Retention Policies"
+        isAllCaps = false
+        setPadding((10 * dp).toInt(), (6 * dp).toInt(), (10 * dp).toInt(), (6 * dp).toInt())
+    }
+    val retList = android.widget.LinearLayout(hostActivity).apply { orientation = android.widget.LinearLayout.VERTICAL }
+    val retScroll = android.widget.ScrollView(hostActivity).apply {
+        addView(retList)
+        layoutParams = android.widget.LinearLayout.LayoutParams(
+            android.widget.LinearLayout.LayoutParams.MATCH_PARENT, (160 * dp).toInt())
+    }
+    root.addView(btnLoadRet)
+    root.addView(retScroll)
+    val tvRetResult = android.widget.TextView(hostActivity).apply {
+        text = "Tap “Load Retention Policies”."
+        textSize = 12.5f
+        setPadding(0, (8 * dp).toInt(), 0, 0)
+    }
+    root.addView(tvRetResult)
+
+    btnLoadRet.setOnClickListener {
+        btnLoadRet.isEnabled = false
+        tvRetResult.text = "Loading policies…"
+        lifecycleScope.launch {
+            val res = AdminPanelManager.fetchAuditRetention(hostActivity)
+            btnLoadRet.isEnabled = true
+            retList.removeAllViews()
+            if (res.isSuccess) {
+                val entries = res.getOrNull() ?: emptyList()
+                if (entries.isEmpty()) {
+                    retList.addView(android.widget.TextView(hostActivity).apply {
+                        text = "No retention policies."
+                        textSize = 13f
+                        setPadding(0, (8 * dp).toInt(), 0, (8 * dp).toInt())
+                    })
+                    tvRetResult.text = "0 policies."
+                } else {
+                    for (p in entries) {
+                        val row = android.widget.LinearLayout(hostActivity).apply {
+                            orientation = android.widget.LinearLayout.VERTICAL
+                            setPadding(0, (6 * dp).toInt(), 0, (6 * dp).toInt())
+                        }
+                        val title = android.widget.TextView(hostActivity).apply {
+                            text = "${p.logType} · ${p.retentionDays} days · ${if (p.archiveBeforeDelete) "archive before delete" else "delete"}"
+                            textSize = 14f
+                            setTypeface(null, android.graphics.Typeface.BOLD)
+                        }
+                        val detail = android.widget.TextView(hostActivity).apply {
+                            text = "ID: ${p.id.orEmpty().ifBlank { "—" }} · Updated: ${p.updatedAt.orEmpty().ifBlank { "—" }}"
+                            textSize = 12f
+                            setPadding(0, (2 * dp).toInt(), 0, 0)
+                        }
+                        row.addView(title)
+                        row.addView(detail)
+                        retList.addView(row)
+                    }
+                    tvRetResult.text = "${entries.size} policy(ies) loaded."
+                }
+            } else {
+                tvRetResult.text = "Policies load failed: ${res.exceptionOrNull()?.message ?: "unknown error"}"
+            }
+        }
+    }
+
+    val btnSaveRet = MaterialButton(this).apply {
+        text = "💾 Save Retention Policy"
+        isAllCaps = false
+        setPadding((10 * dp).toInt(), (6 * dp).toInt(), (10 * dp).toInt(), (6 * dp).toInt())
+    }
+    root.addView(btnSaveRet)
+    btnSaveRet.setOnClickListener {
+        val etRetType = EditText(this).apply {
+            hint = "Log type (e.g. admin_audit, security_events, privacy_access)"
+            setTextSize(TypedValue.COMPLEX_UNIT_SP, 16f)
+            setMinHeight(((48.0f * dp).toInt()).coerceAtLeast(16))
+        }
+        val etRetDays = EditText(this).apply {
+            inputType = InputType.TYPE_CLASS_NUMBER
+            hint = "Retention days (0 = indefinite)"
+            text = "90"
+            setTextSize(TypedValue.COMPLEX_UNIT_SP, 16f)
+            setMinHeight(((48.0f * dp).toInt()).coerceAtLeast(16))
+        }
+        val cbRetArchive = android.widget.CheckBox(this).apply { text = "Archive before delete"; textSize = 15f }
+        val dlgRoot = android.widget.LinearLayout(this).apply {
+            orientation = android.widget.LinearLayout.VERTICAL
+            setPadding((12 * dp).toInt(), (12 * dp).toInt(), (12 * dp).toInt(), (12 * dp).toInt())
+        }
+        listOf(etRetType, etRetDays, cbRetArchive).forEach { dlgRoot.addView(it) }
+        val spInner = android.widget.ScrollView(this).apply { addView(dlgRoot) }
+        MaterialAlertDialogBuilder(this)
+            .setTitle("💾 Retention Policy")
+            .setView(spInner)
+            .setNegativeButton("Cancel", null)
+            .setPositiveButton("Save") { _, _ ->
+                val logType = etRetType.text.toString().trim()
+                if (logType.isBlank()) {
+                    Toast.makeText(hostActivity, "Log type is required.", Toast.LENGTH_SHORT).show()
+                    return@setPositiveButton
+                }
+                promptReauthAndRun("save retention policy $logType") {
+                    lifecycleScope.launch {
+                        val res = AdminPanelManager.saveAuditRetention(
+                            hostActivity,
+                            logType = logType,
+                            retentionDays = etRetDays.text.toString().toIntOrNull() ?: 90,
+                            archiveBeforeDelete = cbRetArchive.isChecked,
+                        )
+                        if (res.isSuccess) {
+                            Toast.makeText(hostActivity, "Retention policy saved.", Toast.LENGTH_SHORT).show()
+                            btnLoadRet.performClick()
+                        } else {
+                            Toast.makeText(hostActivity, "Save failed: ${res.exceptionOrNull()?.message}", Toast.LENGTH_SHORT).show()
+                        }
+                    }
+                }
+            }
+            .show()
+    }
+
     MaterialAlertDialogBuilder(this)
         .setTitle("👑 Master Owner Control Panel")
         .setView(scroll)
         .setPositiveButton("Done") { _, _ ->
             hostActivity.adminPanelScrollY = scroll.scrollY
         }
+        .show()
+}
+
+/**
+ * Phase 9.1 — Prompt the admin for their password, call re-auth on the PHP
+ * backend, and only then run `action`. Shows a short-lived password dialog.
+ */
+internal fun SettingsActivity.promptReauthAndRun(
+    actionLabel: String,
+    onSuccess: () -> Unit
+) {
+    val hostActivity = this
+    val dp = resources.displayMetrics.density
+    val pad = (16 * dp).toInt()
+    val input = android.widget.EditText(this).apply {
+        inputType = android.text.InputType.TYPE_CLASS_TEXT or android.text.InputType.TYPE_TEXT_VARIATION_PASSWORD
+        hint = "Enter your password to $actionLabel"
+        setPadding(pad, pad, pad, pad)
+        setTextSize(android.util.TypedValue.COMPLEX_UNIT_SP, 16f)
+        setMinHeight(((48.0f * dp).toInt()).coerceAtLeast(pad))
+    }
+    androidx.appcompat.app.AlertDialog.Builder(this)
+        .setTitle("🔐 Re-authenticate")
+        .setMessage("This is a high-impact action. Please confirm your password.")
+        .setView(input)
+        .setNegativeButton("Cancel", null)
+        .setPositiveButton("Confirm") { _, _ ->
+            val password = input.text?.toString().orEmpty().trim()
+            if (password.isBlank()) {
+                Toast.makeText(hostActivity, "Password is required.", Toast.LENGTH_SHORT).show()
+                return@setPositiveButton
+            }
+            val btn = (androidx.appcompat.app.AlertDialog.Builder(this) as androidx.appcompat.app.AlertDialog.Builder)
+            // proceed via coroutine
+            lifecycleScope.launch {
+                try {
+                    val res = AdminPanelManager.reauthStaff(hostActivity, password, actionLabel)
+                    if (res.isSuccess) {
+                        AdminPanelManager.markAdminReauth(hostActivity)
+                        onSuccess()
+                    } else {
+                        Toast.makeText(
+                            hostActivity,
+                            "Re-auth failed: ${res.exceptionOrNull()?.message ?: "unknown error"}",
+                            Toast.LENGTH_SHORT
+                        ).show()
+                    }
+                } catch (e: Exception) {
+                    Toast.makeText(hostActivity, "Re-auth error: ${e.message}", Toast.LENGTH_SHORT).show()
+                }
+            }
+        }
+        .create()
         .show()
 }
 

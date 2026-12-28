@@ -66,7 +66,9 @@ final class AuthMiddleware
             }
             return null;
         }
-        $user['role'] = RoleMiddleware::normalizeRole((string) ($user['role'] ?? 'student'));
+        // Phase 9.2: honour temporary role-grant expiry — an expired staff grant
+        // demotes the actor to non-staff for every subsequent capability check.
+        $user['role'] = RoleMiddleware::effectiveRole($user);
 
         return $user;
     }

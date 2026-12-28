@@ -151,6 +151,69 @@ final class Database
             $pdo->exec('CREATE INDEX IF NOT EXISTS idx_imports_snapshot ON imports(snapshot_id)');
         }
 
+        // Phase 9.2 — Access reviews: role grants with temporary expiry
+        $rgExists = (int) $pdo->query(
+            "SELECT COUNT(*) FROM sqlite_master WHERE type = 'table' AND name = 'role_grants'"
+        )->fetchColumn();
+        if ((int) $rgExists === 0) {
+            $pdo->exec("CREATE TABLE IF NOT EXISTS role_grants (
+              id              INTEGER PRIMARY KEY AUTOINCREMENT,
+              user_id         INTEGER NOT NULL,
+              role_key        TEXT NOT NULL,
+              granted_by      INTEGER NULL,
+              granted_at      TEXT NOT NULL DEFAULT (datetime('now')),
+              expires_at      TEXT NULL,
+              revoked_at      TEXT NULL,
+              revoked_by      INTEGER NULL,
+              reason          TEXT NULL,
+              FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE,
+              FOREIGN KEY (granted_by) REFERENCES users(id) ON DELETE SET NULL,
+              FOREIGN KEY (revoked_by) REFERENCES users(id) ON DELETE SET NULL
+            )");
+            $pdo->exec("CREATE INDEX IF NOT EXISTS idx_role_grants_user ON role_grants(user_id, revoked_at)");
+        }
+
+        // Phase 9.2 — Access reviews: periodic access review cycles
+        $arExists = (int) $pdo->query(
+            "SELECT COUNT(*) FROM sqlite_master WHERE type = 'table' AND name = 'access_reviews'"
+        )->fetchColumn();
+        if ((int) $arExists === 0) {
+            $pdo->exec("CREATE TABLE IF NOT EXISTS access_reviews (
+              id              INTEGER PRIMARY KEY AUTOINCREMENT,
+              title           TEXT NOT NULL,
+              scope           TEXT NOT NULL DEFAULT 'all_staff',
+              started_by      INTEGER NOT NULL,
+              started_at      TEXT NOT NULL DEFAULT (datetime('now')),
+              completed_at    TEXT NULL,
+              decision_deadline TEXT NULL,
+              status          TEXT NOT NULL DEFAULT 'open' CHECK (status IN ('open', 'completed', 'cancelled')),
+              FOREIGN KEY (started_by) REFERENCES users(id)
+            )");
+            $pdo->exec("CREATE INDEX IF NOT EXISTS idx_access_reviews_status ON access_reviews(status, started_at)");
+        }
+
+        // Phase 9.2 — Access reviews: per-staff decisions within a review cycle
+        $ardExists = (int) $pdo->query(
+            "SELECT COUNT(*) FROM sqlite_master WHERE type = 'table' AND name = 'access_review_decisions'"
+        )->fetchColumn();
+        if ((int) $ardExists === 0) {
+            $pdo->exec("CREATE TABLE IF NOT EXISTS access_review_decisions (
+              id              INTEGER PRIMARY KEY AUTOINCREMENT,
+              review_id       INTEGER NOT NULL,
+              user_id         INTEGER NOT NULL,
+              current_role    TEXT NOT NULL,
+              decided_role    TEXT NULL,
+              decision        TEXT NOT NULL CHECK (decision IN ('confirm', 'downgrade', 'revoke', 'defer')),
+              decided_by      INTEGER NULL,
+              decided_at      TEXT NULL,
+              note            TEXT NULL,
+              UNIQUE (review_id, user_id),
+              FOREIGN KEY (review_id) REFERENCES access_reviews(id) ON DELETE CASCADE,
+              FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE,
+              FOREIGN KEY (decided_by) REFERENCES users(id) ON DELETE SET NULL
+            )");
+        }
+
         // Ensure user_profiles table exists (idempotent)
         $profileExists = (int) $pdo->query(
             "SELECT COUNT(*) FROM sqlite_master WHERE type = 'table' AND name = 'user_profiles'"
@@ -207,6 +270,7 @@ final class Database
                 'default_cbt_tier' => 'board',
                 'default_cbt_count' => '15',
                 'invite_base_url' => Env::get('APP_URL', ''),
+                'admin_idle_timeout_minutes' => '30',
             ];
             $sql = $driver === 'mysql'
                 ? 'INSERT IGNORE INTO site_settings (setting_key, setting_value) VALUES (:k, :v)'

@@ -227,6 +227,274 @@ CREATE TABLE IF NOT EXISTS imports (
 CREATE INDEX IF NOT EXISTS idx_imports_target ON imports(target, imported_at);
 CREATE INDEX IF NOT EXISTS idx_imports_snapshot ON imports(snapshot_id);
 
+-- Phase 9.1 — Staff account protection: active sessions / device list
+CREATE TABLE IF NOT EXISTS user_sessions (
+  id              TEXT PRIMARY KEY,
+  user_id         INTEGER NOT NULL,
+  device_name     TEXT NULL,
+  user_agent      TEXT NULL,
+  ip_hash         TEXT NOT NULL,
+  is_current      INTEGER NOT NULL DEFAULT 0,
+  last_seen_at    TEXT NOT NULL DEFAULT (datetime('now')),
+  created_at      TEXT NOT NULL DEFAULT (datetime('now')),
+  expires_at      TEXT NULL,
+  revoked_at      TEXT NULL,
+  FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE
+);
+CREATE INDEX IF NOT EXISTS idx_user_sessions_user ON user_sessions(user_id, revoked_at);
+
+-- Phase 9.1 — Staff account protection: MFA / second-factor enrollment state
+CREATE TABLE IF NOT EXISTS user_mfa (
+  user_id         INTEGER PRIMARY KEY,
+  enabled         INTEGER NOT NULL DEFAULT 0,
+  method          TEXT NOT NULL DEFAULT 'totp',
+  secret_enc      TEXT NULL,       -- encrypted TOTP secret (at rest)
+  recovery_codes_json TEXT NULL,   -- single-use recovery codes
+  created_at      TEXT NOT NULL DEFAULT (datetime('now')),
+  updated_at      TEXT NOT NULL DEFAULT (datetime('now')),
+  FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE
+);
+
+-- Phase 9.1 — Staff account protection: login alert / new-device login log
+CREATE TABLE IF NOT EXISTS login_alerts (
+  id              INTEGER PRIMARY KEY AUTOINCREMENT,
+  user_id         INTEGER NOT NULL,
+  event           TEXT NOT NULL CHECK (event IN ('login_success','login_failed','new_device','mfa_enabled','mfa_disabled','session_revoked','reauth')),
+  device_name     TEXT NULL,
+  user_agent      TEXT NULL,
+  ip_hash         TEXT NOT NULL,
+  occurred_at     TEXT NOT NULL DEFAULT (datetime('now')),
+  acknowledged    INTEGER NOT NULL DEFAULT 0,
+  FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE
+);
+CREATE INDEX IF NOT EXISTS idx_login_alerts_user ON login_alerts(user_id, occurred_at);
+
+-- Phase 9.2 — Access reviews: role grants with temporary expiry
+CREATE TABLE IF NOT EXISTS role_grants (
+  id              INTEGER PRIMARY KEY AUTOINCREMENT,
+  user_id         INTEGER NOT NULL,
+  role_key        TEXT NOT NULL,
+  granted_by      INTEGER NULL,
+  granted_at      TEXT NOT NULL DEFAULT (datetime('now')),
+  expires_at      TEXT NULL,
+  revoked_at      TEXT NULL,
+  revoked_by      INTEGER NULL,
+  reason          TEXT NULL,
+  FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE,
+  FOREIGN KEY (granted_by) REFERENCES users(id) ON DELETE SET NULL,
+  FOREIGN KEY (revoked_by) REFERENCES users(id) ON DELETE SET NULL
+);
+CREATE INDEX IF NOT EXISTS idx_role_grants_user ON role_grants(user_id, revoked_at);
+
+-- Phase 9.2 — Access reviews: periodic access review cycles
+CREATE TABLE IF NOT EXISTS access_reviews (
+  id              INTEGER PRIMARY KEY AUTOINCREMENT,
+  title           TEXT NOT NULL,
+  scope           TEXT NOT NULL DEFAULT 'all_staff',
+  started_by      INTEGER NOT NULL,
+  started_at      TEXT NOT NULL DEFAULT (datetime('now')),
+  completed_at    TEXT NULL,
+  decision_deadline TEXT NULL,
+  status          TEXT NOT NULL DEFAULT 'open' CHECK (status IN ('open','completed','cancelled')),
+  FOREIGN KEY (started_by) REFERENCES users(id)
+);
+CREATE INDEX IF NOT EXISTS idx_access_reviews_status ON access_reviews(status, started_at);
+
+-- Phase 9.2 — Access reviews: per-staff decisions within a review cycle
+CREATE TABLE IF NOT EXISTS access_review_decisions (
+  id              INTEGER PRIMARY KEY AUTOINCREMENT,
+  review_id       INTEGER NOT NULL,
+  user_id         INTEGER NOT NULL,
+  current_role    TEXT NOT NULL,
+  decided_role    TEXT NULL,
+  decision        TEXT NOT NULL CHECK (decision IN ('confirm','downgrade','revoke','defer')),
+  decided_by      INTEGER NULL,
+  decided_at      TEXT NULL,
+  note            TEXT NULL,
+  UNIQUE (review_id, user_id),
+  FOREIGN KEY (review_id) REFERENCES access_reviews(id) ON DELETE CASCADE,
+  FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE,
+  FOREIGN KEY (decided_by) REFERENCES users(id) ON DELETE SET NULL
+);
+
+-- Phase 9.2 — Access reviews: role grants with temporary expiry
+CREATE TABLE IF NOT EXISTS role_grants (
+  id              INTEGER PRIMARY KEY AUTOINCREMENT,
+  user_id         INTEGER NOT NULL,
+  role_key        TEXT NOT NULL,
+  granted_by      INTEGER NULL,
+  granted_at      TEXT NOT NULL DEFAULT (datetime('now')),
+  expires_at      TEXT NULL,
+  revoked_at      TEXT NULL,
+  revoked_by      INTEGER NULL,
+  reason          TEXT NULL,
+  FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE,
+  FOREIGN KEY (granted_by) REFERENCES users(id) ON DELETE SET NULL,
+  FOREIGN KEY (revoked_by) REFERENCES users(id) ON DELETE SET NULL
+);
+CREATE INDEX IF NOT EXISTS idx_role_grants_user ON role_grants(user_id, revoked_at);
+
+-- Phase 9.2 — Access reviews: periodic access review cycles
+CREATE TABLE IF NOT EXISTS access_reviews (
+  id              INTEGER PRIMARY KEY AUTOINCREMENT,
+  title           TEXT NOT NULL,
+  scope           TEXT NOT NULL DEFAULT 'all_staff',
+  started_by      INTEGER NOT NULL,
+  started_at      TEXT NOT NULL DEFAULT (datetime('now')),
+  completed_at    TEXT NULL,
+  decision_deadline TEXT NULL,
+  status          TEXT NOT NULL DEFAULT 'open' CHECK (status IN ('open', 'completed', 'cancelled')),
+  FOREIGN KEY (started_by) REFERENCES users(id)
+);
+CREATE INDEX IF NOT EXISTS idx_access_reviews_status ON access_reviews(status, started_at);
+
+-- Phase 9.2 — Access reviews: per-staff decisions within a review cycle
+CREATE TABLE IF NOT EXISTS access_review_decisions (
+  id              INTEGER PRIMARY KEY AUTOINCREMENT,
+  review_id       INTEGER NOT NULL,
+  user_id         INTEGER NOT NULL,
+  current_role    TEXT NOT NULL,
+  decided_role    TEXT NULL,
+  decision        TEXT NOT NULL CHECK (decision IN ('confirm', 'downgrade', 'revoke', 'defer')),
+  decided_by      INTEGER NULL,
+  decided_at      TEXT NULL,
+  note            TEXT NULL,
+  UNIQUE (review_id, user_id),
+  FOREIGN KEY (review_id) REFERENCES access_reviews(id) ON DELETE CASCADE,
+  FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE,
+  FOREIGN KEY (decided_by) REFERENCES users(id) ON DELETE SET NULL
+);
+
+-- Phase 9.3 — Privacy operations: data inventory (what data is stored, where, retention)
+CREATE TABLE IF NOT EXISTS privacy_data_inventory (
+  id              INTEGER PRIMARY KEY AUTOINCREMENT,
+  domain          TEXT NOT NULL,
+  table_name      TEXT NOT NULL,
+  column_name     TEXT NULL,
+  data_category   TEXT NOT NULL,
+  contains_pii    INTEGER NOT NULL DEFAULT 0,
+  retention_days  INTEGER NULL,
+  lawful_basis    TEXT NULL,
+  notes           TEXT NULL,
+  created_at      TEXT NOT NULL DEFAULT (datetime('now')),
+  updated_at      TEXT NOT NULL DEFAULT (datetime('now')),
+  UNIQUE (domain, table_name, column_name)
+);
+
+-- Phase 9.3 — Privacy operations: export/correction/deletion requests (DSAR)
+CREATE TABLE IF NOT EXISTS privacy_requests (
+  id              INTEGER PRIMARY KEY AUTOINCREMENT,
+  user_id         INTEGER NOT NULL,
+  request_type    TEXT NOT NULL CHECK (request_type IN ('export','correct','delete','restrict')),
+  status          TEXT NOT NULL DEFAULT 'pending' CHECK (status IN ('pending','in_progress','completed','rejected','cancelled')),
+  details_json    TEXT NULL,
+  resolved_by     INTEGER NULL,
+  resolved_at     TEXT NULL,
+  completed_at    TEXT NULL,
+  created_at      TEXT NOT NULL DEFAULT (datetime('now')),
+  FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE,
+  FOREIGN KEY (resolved_by) REFERENCES users(id) ON DELETE SET NULL
+);
+CREATE INDEX IF NOT EXISTS idx_privacy_requests_user ON privacy_requests(user_id, created_at);
+CREATE INDEX IF NOT EXISTS idx_privacy_requests_status ON privacy_requests(status, created_at);
+
+-- Phase 9.3 — Privacy operations: user consent / preferences
+CREATE TABLE IF NOT EXISTS privacy_consent (
+  user_id         INTEGER PRIMARY KEY,
+  marketing       INTEGER NOT NULL DEFAULT 0,
+  analytics       INTEGER NOT NULL DEFAULT 0,
+  profile_sharing INTEGER NOT NULL DEFAULT 0,
+  essential       INTEGER NOT NULL DEFAULT 1,
+  version         TEXT NOT NULL DEFAULT '1.0',
+  updated_at      TEXT NOT NULL DEFAULT (datetime('now')),
+  FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE
+);
+
+-- Phase 9.3 — Privacy operations: sensitive-data access audit
+CREATE TABLE IF NOT EXISTS privacy_access_audit (
+  id              INTEGER PRIMARY KEY AUTOINCREMENT,
+  actor_user_id   INTEGER NOT NULL,
+  target_user_id  INTEGER NULL,
+  domain          TEXT NOT NULL,
+  action          TEXT NOT NULL,
+  record_type     TEXT NULL,
+  record_id       TEXT NULL,
+  ip_hash         TEXT NOT NULL,
+  request_id      TEXT NULL,
+  created_at      TEXT NOT NULL DEFAULT (datetime('now')),
+  FOREIGN KEY (actor_user_id) REFERENCES users(id) ON DELETE CASCADE,
+  FOREIGN KEY (target_user_id) REFERENCES users(id) ON DELETE SET NULL
+);
+CREATE INDEX IF NOT EXISTS idx_privacy_access_actor ON privacy_access_audit(actor_user_id, created_at);
+CREATE INDEX IF NOT EXISTS idx_privacy_access_target ON privacy_access_audit(target_user_id, created_at);
+
+-- Phase 9.4 — Secrets and incident readiness: secret rotation registry
+CREATE TABLE IF NOT EXISTS secret_rotation (
+  id              INTEGER PRIMARY KEY AUTOINCREMENT,
+  secret_name     TEXT NOT NULL UNIQUE,
+  current_version INTEGER NOT NULL DEFAULT 1,
+  previous_version INTEGER NULL,
+  last_rotated_at TEXT NULL,
+  next_due_at     TEXT NULL,
+  rotated_by      INTEGER NULL,
+  notes           TEXT NULL,
+  created_at      TEXT NOT NULL DEFAULT (datetime('now')),
+  updated_at      TEXT NOT NULL DEFAULT (datetime('now')),
+  FOREIGN KEY (rotated_by) REFERENCES users(id) ON DELETE SET NULL
+);
+
+-- Phase 9.4 — Secrets and incident readiness: secure headers/cookie settings
+CREATE TABLE IF NOT EXISTS security_headers_config (
+  id              INTEGER PRIMARY KEY AUTOINCREMENT,
+  setting_key     TEXT NOT NULL UNIQUE,
+  setting_value   TEXT NOT NULL,
+  is_enabled      INTEGER NOT NULL DEFAULT 1,
+  updated_by      INTEGER NULL,
+  updated_at      TEXT NOT NULL DEFAULT (datetime('now')),
+  FOREIGN KEY (updated_by) REFERENCES users(id) ON DELETE SET NULL
+);
+
+-- Phase 9.4 — Secrets and incident readiness: incident records
+CREATE TABLE IF NOT EXISTS security_incidents (
+  id              INTEGER PRIMARY KEY AUTOINCREMENT,
+  title           TEXT NOT NULL,
+  severity        TEXT NOT NULL DEFAULT 'medium' CHECK (severity IN ('low','medium','high','critical')),
+  status          TEXT NOT NULL DEFAULT 'open' CHECK (status IN ('open','investigating','contained','resolved','closed')),
+  description     TEXT NULL,
+  reported_by     INTEGER NOT NULL,
+  reported_at     TEXT NOT NULL DEFAULT (datetime('now')),
+  resolved_at     TEXT NULL,
+  resolution_note TEXT NULL,
+  FOREIGN KEY (reported_by) REFERENCES users(id)
+);
+CREATE INDEX IF NOT EXISTS idx_incidents_status ON security_incidents(status, reported_at);
+
+-- Phase 9.4 — Secrets and incident readiness: credential revocation log
+CREATE TABLE IF NOT EXISTS credential_revocation (
+  id              INTEGER PRIMARY KEY AUTOINCREMENT,
+  user_id         INTEGER NOT NULL,
+  credential_type TEXT NOT NULL,
+  revoked_by      INTEGER NULL,
+  revoked_at      TEXT NOT NULL DEFAULT (datetime('now')),
+  reason          TEXT NULL,
+  scope           TEXT NULL,
+  FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE,
+  FOREIGN KEY (revoked_by) REFERENCES users(id) ON DELETE SET NULL
+);
+CREATE INDEX IF NOT EXISTS idx_cred_rev_user ON credential_revocation(user_id, revoked_at);
+
+-- Phase 9.4 — Secrets and incident readiness: evidence-preserving audit retention
+CREATE TABLE IF NOT EXISTS audit_retention_policy (
+  id              INTEGER PRIMARY KEY AUTOINCREMENT,
+  log_type        TEXT NOT NULL UNIQUE,
+  retention_days  INTEGER NOT NULL DEFAULT 90,
+  archive_before_delete INTEGER NOT NULL DEFAULT 1,
+  last_purged_at  TEXT NULL,
+  updated_by      INTEGER NULL,
+  updated_at      TEXT NOT NULL DEFAULT (datetime('now')),
+  FOREIGN KEY (updated_by) REFERENCES users(id) ON DELETE SET NULL
+);
+
 -- Student profile extension (avatar, Bihar district, target exam, daily goal, etc.)
 CREATE TABLE IF NOT EXISTS user_profiles (
   id              INTEGER PRIMARY KEY AUTOINCREMENT,

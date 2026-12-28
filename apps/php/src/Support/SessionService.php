@@ -81,7 +81,68 @@ final class SessionService
         if (!self::startIfPresent()) {
             return 0;
         }
+        // Phase 9.1 — enforce admin idle timeout: force re-login after inactivity.
+        if (self::isIdleTimeoutExceeded()) {
+            self::clear();
+            return 0;
+        }
+        self::touchLastActivity();
         return max(0, (int) ($_SESSION['uid'] ?? 0));
+    }
+
+    /**
+     * Records the current request time as the last activity for idle-timeout
+     * tracking. Only meaningful once a session is active.
+     */
+    public static function touchLastActivity(): void
+    {
+        if (session_status() === PHP_SESSION_ACTIVE) {
+            $_SESSION['last_activity'] = time();
+        }
+    }
+
+    /**
+     * Returns true when the admin idle timeout (site_settings
+     * admin_idle_timeout_minutes) has been exceeded since last activity.
+     */
+    public static function isIdleTimeoutExceeded(): bool
+    {
+        if (!self::startIfPresent() && session_status() !== PHP_SESSION_ACTIVE) {
+            return false;
+        }
+        $uid = (int) ($_SESSION['uid'] ?? 0);
+        if ($uid <= 0) {
+            return false;
+        }
+        $lastActivity = (int) ($_SESSION['last_activity'] ?? 0);
+        if ($lastActivity <= 0) {
+            return false;
+        }
+        $minutes = self::adminIdleTimeoutMinutes();
+        if ($minutes <= 0) {
+            return false; // disabled
+        }
+        return (time() - $lastActivity) > ($minutes * 60);
+    }
+
+    /**
+     * Reads admin_idle_timeout_minutes from site_settings (default 30).
+     */
+    public static function adminIdleTimeoutMinutes(): int
+    {
+        try {
+            $pdo = \App\Config\Database::pdo();
+            $stmt = $pdo->prepare("SELECT setting_value FROM site_settings WHERE setting_key = 'admin_idle_timeout_minutes' LIMIT 1");
+            $stmt->execute();
+            $row = $stmt->fetch();
+            if (is_array($row)) {
+                $v = (int) ($row['setting_value'] ?? 30);
+                return $v > 0 ? $v : 30;
+            }
+        } catch (\Throwable) {
+            // table may not exist yet
+        }
+        return 30;
     }
 
     public static function csrfToken(): string

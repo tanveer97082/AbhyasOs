@@ -231,6 +231,8 @@ final class AdminController
     public function updateUserRole(): never
     {
         $actor = RoleMiddleware::requireCan('users.role_change');
+        // Phase 9.1: re-authentication required before changing a user's role.
+        RoleMiddleware::requireReauth();
         $body = Http::jsonBody();
 
         $userId = Http::bodyInt($body, 'userId');
@@ -262,6 +264,19 @@ final class AdminController
 
         $upd = $pdo->prepare('UPDATE users SET role = :role WHERE id = :id');
         $upd->execute([':role' => $newRole, ':id' => $userId]);
+
+        // Record a role grant so temporary expiry (Phase 9.2) can be enforced on this role.
+        $pdo->prepare(
+            'INSERT INTO role_grants (user_id, role_key, granted_by, granted_at, reason)
+             VALUES (:uid, :rk, :by, :ga, :reason)'
+        )->execute([
+            ':uid' => $userId,
+            ':rk' => $newRole,
+            ':by' => (int) $actor['id'],
+            ':ga' => date('Y-m-d H:i:s'),
+            ':reason' => "Role changed {$oldRole} -> {$newRole} by user {$actor['id']}",
+        ]);
+
         AuditLogger::record($actor, 'user.role_change', 'user', (string) $userId, ['from' => $oldRole, 'to' => $newRole], $oldRole, $newRole);
 
         Http::json(['ok' => true, 'userId' => $userId, 'role' => $newRole]);
@@ -270,6 +285,8 @@ final class AdminController
     public function toggleUserBan(): never
     {
         $actor = RoleMiddleware::requireCan('users.ban');
+        // Phase 9.1: re-authentication required before suspending/unbanning an account.
+        RoleMiddleware::requireReauth();
         $body = Http::jsonBody();
         $userId = Http::bodyInt($body, 'userId');
         $banned = !empty($body['banned']);
@@ -954,6 +971,10 @@ final class AdminController
     {
         $body = Http::jsonBody(4 * 1024 * 1024);
         $actor = RoleMiddleware::requireCan(!empty($body['mcqId']) ? 'chapters.tag_mcq' : 'chapters.update');
+        // Phase 9.1: re-authentication required before publishing/changing chapter status.
+        if (!empty($body['chapter']) && isset($body['chapter']['publishStatus'])) {
+            RoleMiddleware::requireReauth();
+        }
         $relPath = $this->notes->chapterRelativePath(
             trim(Http::bodyString($body, 'class', 'class12')),
             trim(Http::bodyString($body, 'subject', 'physics')),
@@ -1063,6 +1084,8 @@ final class AdminController
     public function updateFeed(): never
     {
         $actor = RoleMiddleware::requireCan('feeds.update');
+        // Phase 9.1: re-authentication required before publishing/replacing feeds.
+        RoleMiddleware::requireReauth();
         $body = Http::jsonBody();
         $type = strtolower(trim((string) ($body['type'] ?? 'notices')));
         if (!isset(self::ALLOWED_FEED_FILES[$type])) {

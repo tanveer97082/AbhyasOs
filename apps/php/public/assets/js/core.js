@@ -11,9 +11,6 @@ try { medium = localStorage.getItem('abhyas_lang') === 'hi' ? 'hi' : 'en'; } cat
 
 const VALID_THEMES = ['light', 'dark', 'sepia', 'editorial', 'midnight', 'cyber', 'eye-shield'];
 const DARK_THEMES = new Set(['dark', 'midnight', 'cyber', 'eye-shield']);
-const TEXT_SCALE_KEY = 'abhyas_text_scale';
-const TEXT_SCALES = ['0.90', '1.00', '1.125', '1.25'];
-const NOTIFICATIONS_KEY = 'abhyas_notifications';
 const THEME_META_COLORS = {
   light: '#10B981',
   dark: '#09090b',
@@ -62,7 +59,7 @@ const I18N = {
     heroTitle: 'Focused Study, Topic-Scoped Practice & Timed CBT Mocks',
     heroLead: 'Browse bilingual Class 6–12 BSEB & CBSE notes, practice only the MCQs tied to your current topic and exam tier, and run shared team mock tests with server-side scoring.',
     heroNotes: 'Open Notes Reader', heroCbt: 'Start CBT Exam', heroTeam: 'Join Team Hub',
-    browseSubjects: 'Browse Subjects', quickRevision: 'Quick Revision', recentCbt: 'Recent CBT Attempts', continueLearning: 'Continue Learning', continueEmpty: 'No recent chapter. Start reading from Notes.', resumeChapter: 'Resume Chapter',
+    browseSubjects: 'Browse Subjects', quickRevision: 'Quick Revision', recentCbt: 'Recent CBT Attempts',
     notesTitle: 'Notes Reader & Scoped Practice', cbtTitle: 'CBT Exam Studio',
     fcTitle: 'Formula Pocket & Flashcards', revTitle: 'Mistake Book & Revision Hub',
     anaTitle: 'Test History & Analytics', feedsTitle: 'Official Notices, Feeds & Ebooks',
@@ -135,7 +132,7 @@ const I18N = {
     heroTitle: 'केंद्रित अध्ययन, टॉपिक-आधारित अभ्यास और CBT मॉक टेस्ट',
     heroLead: 'कक्षा 6–12 BSEB व CBSE के हिंदी/अंग्रेज़ी नोट्स पढ़ें, केवल चुने हुए टॉपिक और परीक्षा स्तर के प्रश्न हल करें, और सर्वर-आधारित स्कोरिंग के साथ टीम टेस्ट दें।',
     heroNotes: 'नोट्स रीडर खोलें', heroCbt: 'CBT टेस्ट शुरू करें', heroTeam: 'टीम हब से जुड़ें',
-    browseSubjects: 'विषय देखें', quickRevision: 'त्वरित रिवीज़न', recentCbt: 'हाल के CBT प्रयास', continueLearning: 'सीखना जारी रखें', continueEmpty: 'अभी तक कोई अध्याय नहीं पढ़ा गया। नोट्स से पढ़ना शुरू करें।', resumeChapter: 'अध्याय फिर से शुरू करें',
+    browseSubjects: 'विषय देखें', quickRevision: 'त्वरित रिवीज़न', recentCbt: 'हाल के CBT प्रयास',
     notesTitle: 'नोट्स रीडर और टॉपिक अभ्यास', cbtTitle: 'CBT परीक्षा स्टूडियो',
     fcTitle: 'फ़ॉर्मूला पॉकेट और फ़्लैशकार्ड', revTitle: 'मिस्टेक बुक और रिवीज़न हब',
     anaTitle: 'टेस्ट इतिहास और एनालिटिक्स', feedsTitle: 'आधिकारिक सूचनाएँ और ईबुक',
@@ -532,17 +529,6 @@ function applyTheme(theme, silent = false) {
     const lbl = THEME_LABELS[currentTheme];
     toast(lbl ? (medium === 'hi' ? lbl.hi : lbl.en) : currentTheme, 'info');
   }
-}
-
-function applyTextScale(scale) {
-  try {
-    const s = String(scale || '1');
-    if (!TEXT_SCALES.includes(s)) s = '1.00';
-    document.documentElement.style.setProperty('--abhyas-text-scale', s);
-    localStorage.setItem(TEXT_SCALE_KEY, s);
-    const sel = document.getElementById('settingsTextScale');
-    if (sel) sel.value = s;
-  } catch { /* ignore */ }
 }
 
 function applyGlobalLang() {
@@ -1575,7 +1561,6 @@ async function initDashboard() {
   loadSubjects();
   loadExamCountdown();
   hydrateApkCards();
-  initContinueLearning();
 
   if (!authToken && !currentUser) {
     if (historyBox) historyBox.textContent = tr('dashHistoryGuest');
@@ -1621,37 +1606,6 @@ async function initDashboard() {
   } catch (_err) {
     if (historyBox) historyBox.textContent = tr('dashHistoryError');
   }
-}
-
-// ---------------- Continue Learning (Phase 8.4) ----------------
-// Resumes the last chapter the learner read, stored in localStorage (guest or signed-in).
-function initContinueLearning() {
-  const section = document.getElementById('dashContinueSection');
-  const empty = document.getElementById('dashContinueEmpty');
-  const content = document.getElementById('dashContinueContent');
-  const meta = document.getElementById('dashContinueMeta');
-  const btn = document.getElementById('dashContinueBtn');
-  if (!section || !empty || !content || !meta || !btn) return;
-  let pos = null;
-  try {
-    const raw = localStorage.getItem('abhyas_continue');
-    pos = raw ? JSON.parse(raw) : null;
-    if (pos && (!pos.chapterId && pos.chapterId !== 0)) pos = null;
-  } catch { pos = null; }
-  if (!pos) {
-    section.hidden = true;
-    return;
-  }
-  const isHi = medium === 'hi';
-  const clsLabel = pos.classId || pos.class || '';
-  const subjLabel = pos.subjectId || '';
-  const chLabel = pos.chapterTitle || `Chapter ${pos.chapterId}`;
-  const langTag = pos.lang === 'hi' ? ' · हिंदी' : '';
-  meta.textContent = `${clsLabel} · ${subjLabel} · ${chLabel}${langTag}`;
-  btn.href = `/notes?class=${encodeURIComponent(pos.classId || pos.class || 'class12')}&subject=${encodeURIComponent(pos.subjectId || '')}&chapter=${encodeURIComponent(String(pos.chapterId || '1'))}`;
-  empty.hidden = true;
-  content.hidden = false;
-  section.hidden = false;
 }
 
 // === core/05-team-settings.js ===
@@ -1946,70 +1900,6 @@ function initSettings() {
     settingsThemeSel.value = currentTheme;
     settingsThemeSel.addEventListener('change', (e) => {
       applyTheme(e.target.value);
-    });
-  }
-
-  // ---- Text size (Phase 8.4) ----
-  const settingsTextScale = document.getElementById('settingsTextScale');
-  if (settingsTextScale) {
-    try {
-      const savedScale = localStorage.getItem(TEXT_SCALE_KEY) || '1.00';
-      applyTextScale(savedScale);
-    } catch { /* ignore */ }
-    settingsTextScale.addEventListener('change', (e) => {
-      applyTextScale(e.target.value);
-      const isHi = medium === 'hi';
-      toast(isHi ? 'टेक्स्ट साइज़ लागू किया गया।' : 'Text size applied.', 'info');
-    });
-  }
-
-  // ---- Notification preferences (Phase 8.4) ----
-  const notifyReminders = document.getElementById('notifyReminders');
-  const notifyRemindersValue = document.getElementById('notifyRemindersValue');
-  const notifyQuietStart = document.getElementById('notifyQuietStart');
-  const notifyQuietEnd = document.getElementById('notifyQuietEnd');
-  function readNotifications() {
-    try {
-      const raw = localStorage.getItem(NOTIFICATIONS_KEY);
-      if (raw) {
-        const n = JSON.parse(raw);
-        if (typeof n === 'object' && n !== null) return n;
-      }
-    } catch { /* ignore */ }
-    return { enabled: false, quietStart: '', quietEnd: '' };
-  }
-  function writeNotifications(n) {
-    try { localStorage.setItem(NOTIFICATIONS_KEY, JSON.stringify(n)); } catch { /* ignore */ }
-  }
-  function applyNotificationsUI(n) {
-    if (!notifyReminders) return;
-    notifyReminders.checked = !!n.enabled;
-    notifyRemindersValue.textContent = n.enabled ? (medium === 'hi' ? 'चालू' : 'On') : (medium === 'hi' ? 'बंद' : 'Off');
-    notifyRemindersValue.className = 'badge' + (n.enabled ? ' is-ok' : '');
-    if (notifyQuietStart) notifyQuietStart.value = n.quietStart || '';
-    if (notifyQuietEnd) notifyQuietEnd.value = n.quietEnd || '';
-  }
-  if (notifyReminders || notifyQuietStart || notifyQuietEnd) {
-    applyNotificationsUI(readNotifications());
-  }
-  if (notifyReminders) {
-    notifyReminders.addEventListener('change', (e) => {
-      const n = readNotifications();
-      n.enabled = e.target.checked;
-      writeNotifications(n);
-      applyNotificationsUI(n);
-      const isHi = medium === 'hi';
-      toast(n.enabled ? isHi ? 'रिमाइंडर चालू किए गए।' : 'Reminders turned on.' : isHi ? 'रिमाइंडर बंद किए गए।' : 'Reminders turned off.', 'info');
-    });
-  }
-  if (notifyQuietStart) {
-    notifyQuietStart.addEventListener('change', (e) => {
-      const n = readNotifications(); n.quietStart = e.target.value; writeNotifications(n);
-    });
-  }
-  if (notifyQuietEnd) {
-    notifyQuietEnd.addEventListener('change', (e) => {
-      const n = readNotifications(); n.quietEnd = e.target.value; writeNotifications(n);
     });
   }
 

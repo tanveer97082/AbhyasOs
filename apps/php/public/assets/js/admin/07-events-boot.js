@@ -203,9 +203,27 @@ document.getElementById('wpLoginForm')?.addEventListener('submit', async (e) => 
   const fd = new FormData(e.target);
   try {
     const res = await api('/api/auth/login', { method: 'POST', body: { email: String(fd.get('email')), password: String(fd.get('password')) } });
+    if (res.mfa_required) {
+      await promptMfaVerify(res.mfa_challenge, res.user);
+      return;
+    }
     authToken = res.token; currentUser = res.user; await boot();
   } catch (err) { toast(err.message, 'error'); }
 });
+
+/**
+ * Phase 9.1 — Prompt for a TOTP code and verify it via /api/auth/mfa-verify,
+ * then complete the login.
+ */
+async function promptMfaVerify(challenge, user) {
+  const code = prompt(`Two-factor authentication required for ${user.email || user.name}.\nEnter the 6-digit TOTP code from your authenticator app.`);
+  if (code == null) return; // user cancelled
+  if (!/^\d{6}$/.test(String(code).trim())) { toast('Please enter a valid 6-digit code.', 'error'); return await promptMfaVerify(challenge, user); }
+  try {
+    const res = await api('/api/auth/mfa-verify', { method: 'POST', body: { mfa_challenge: challenge, totp_code: String(code).trim() } });
+    authToken = res.token; currentUser = res.user; await boot();
+  } catch (err) { toast(err.message, 'error'); await promptMfaVerify(challenge, user); }
+}
 document.getElementById('wpSetupForm')?.addEventListener('submit', async (e) => {
   e.preventDefault();
   const fd = new FormData(e.target);

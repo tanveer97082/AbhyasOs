@@ -8,6 +8,7 @@ use App\Config\Env;
 use App\Middleware\AuthMiddleware;
 use App\Middleware\RateLimitMiddleware;
 use App\Middleware\RoleMiddleware;
+use App\Support\AuditLogger;
 use App\Support\Catalog;
 use App\Support\Http;
 use App\Support\SessionService;
@@ -109,16 +110,54 @@ final class AuthController
         $stmt->execute([':email' => $email]);
         $row = $stmt->fetch();
 
+        $resolvedUserId = is_array($row) ? (int) ($row['id'] ?? 0) : 0;
+
         if (!is_array($row) || !password_verify($password, (string) $row['password_hash'])) {
+            $this->recordLoginEvent($resolvedUserId, 'login_failed', $email);
             Http::error('Invalid email or password.', 401);
         }
         if (!empty($row['is_banned'])) {
             $reason = trim((string) ($row['ban_reason'] ?? 'Account suspended by administrator.'));
+            $this->recordLoginEvent($resolvedUserId, 'login_failed', $email);
             Http::error($reason !== '' ? $reason : 'Account suspended.', 403);
         }
 
         unset($row['password_hash']);
         $row['role'] = RoleMiddleware::normalizeRole((string) ($row['role'] ?? 'student'));
+
+        // Phase 9.1 — MFA at login: if the account has TOTP enrolled, require a
+        // second-factor code before issuing a full session. A short-lived pending
+        // MFA state is stored in the PHP session; the full session/token is only
+        // created after successful mfa-verify.
+        $mfaEnabled = false;
+        try {
+            $mfaRow = Database::pdo()->prepare('SELECT enabled, secret_enc FROM user_mfa WHERE user_id = :uid LIMIT 1')
+                ->execute([':uid' => (int) $row['id']])->fetch();
+            $mfaEnabled = is_array($mfaRow) && (int) ($mfaRow['enabled'] ?? 0) === 1;
+        } catch (\Throwable) {
+            // user_mfa table may not exist yet; treat as MFA not enrolled.
+        }
+
+        if ($mfaEnabled) {
+            SessionService::start();
+            $_SESSION['mfa_pending_user_id'] = (int) $row['id'];
+            $_SESSION['mfa_pending_challenge'] = bin2hex(random_bytes(16));
+            $_SESSION['mfa_pending_at'] = time();
+            $this->recordLoginEvent((int) $row['id'], 'login_success', $row['email'] ?? '');
+
+            Http::json([
+                'ok' => true,
+                'mfa_required' => true,
+                'mfa_challenge' => $_SESSION['mfa_pending_challenge'],
+                'user' => [
+                    'id' => (int) $row['id'],
+                    'name' => (string) ($row['name'] ?? ''),
+                    'email' => (string) $row['email'],
+                    'role' => (string) $row['role'],
+                ],
+            ]);
+        }
+
         $token = TokenService::issue([
             'sub' => (int) $row['id'],
             'role' => (string) $row['role'],
@@ -126,14 +165,152 @@ final class AuthController
         ]);
         $csrf = SessionService::setUser($row);
 
+        // Phase 9.1: record login alert and create a session/device record.
+        $this->recordLoginEvent((int) $row['id'], 'login_success', $row['email'] ?? '');
+
         Http::json([
             'ok' => true,
             'token' => $token,
             'csrfToken' => $csrf,
             'user' => $row,
+            'mfaEnrolled' => $mfaEnabled,
             'permissions' => RoleMiddleware::permissionsFor((string) $row['role']),
             'capabilities' => RoleMiddleware::capabilitiesFor((string) $row['role']),
         ]);
+    }
+
+    /**
+     * Phase 9.1 — Verify TOTP code and upgrade the pending MFA session to a full
+     * authenticated session. POST /api/auth/mfa-verify
+     * Body: { mfa_challenge, totp_code }
+     */
+    public function mfaVerify(): never
+    {
+        RateLimitMiddleware::check('auth_mfa_verify', Env::int('RATE_LIMIT_AUTH_MAX', 15));
+        SessionService::start();
+
+        $pendingUserId = (int) ($_SESSION['mfa_pending_user_id'] ?? 0);
+        $pendingChallenge = (string) ($_SESSION['mfa_pending_challenge'] ?? '');
+        $pendingAt = (int) ($_SESSION['mfa_pending_at'] ?? 0);
+
+        if ($pendingUserId <= 0 || $pendingChallenge === '' || $pendingAt === 0) {
+            Http::error('No pending MFA challenge. Sign in again.', 400);
+        }
+        // Pending MFA expires after 5 minutes.
+        if (time() - $pendingAt > 300) {
+            $this->clearMfaPending();
+            Http::error('MFA challenge expired. Sign in again.', 401);
+        }
+
+        $body = Http::jsonBody();
+        $challenge = trim((string) ($body['mfa_challenge'] ?? ''));
+        $totpCode = trim((string) ($body['totp_code'] ?? ''));
+
+        if ($challenge === '' || !hash_equals($pendingChallenge, $challenge)) {
+            Http::error('Invalid MFA challenge.', 401);
+        }
+        if ($totpCode === '' || !preg_match('/^\d{6}$/', $totpCode)) {
+            Http::error('A 6-digit TOTP code is required.', 422);
+        }
+
+        // Fetch the enrolled user's TOTP secret.
+        $pdo = Database::pdo();
+        $stmt = $pdo->prepare('SELECT id, name, email, role, is_banned, student_class, board, medium, secret_enc FROM user_mfa um JOIN users u ON u.id = um.user_id WHERE um.user_id = :uid AND um.enabled = 1 LIMIT 1');
+        $stmt->execute([':uid' => $pendingUserId]);
+        $mfaRow = $stmt->fetch();
+        if (!is_array($mfaRow)) {
+            Http::error('MFA not enrolled for this account.', 400);
+        }
+        if (!empty($mfaRow['is_banned'])) {
+            $this->clearMfaPending();
+            Http::error('Account suspended.', 403);
+        }
+
+        $secret = (string) ($mfaRow['secret_enc'] ?? '');
+        if ($secret === '' || !self::totpVerify($secret, $totpCode)) {
+            $this->recordLoginEvent($pendingUserId, 'login_failed', (string) ($mfaRow['email'] ?? ''));
+            Http::error('Invalid TOTP code.', 401);
+        }
+
+        // Upgrade to a full authenticated session.
+        $user = [
+            'id' => $pendingUserId,
+            'name' => (string) ($mfaRow['name'] ?? ''),
+            'email' => (string) ($mfaRow['email'] ?? ''),
+            'role' => RoleMiddleware::normalizeRole((string) ($mfaRow['role'] ?? 'student')),
+            'student_class' => (string) ($mfaRow['student_class'] ?? 'class12'),
+            'board' => (string) ($mfaRow['board'] ?? 'bseb'),
+            'medium' => (string) ($mfaRow['medium'] ?? 'hi'),
+        ];
+        $this->clearMfaPending();
+        $token = TokenService::issue([
+            'sub' => $pendingUserId,
+            'role' => $user['role'],
+            'email' => $user['email'],
+        ]);
+        $csrf = SessionService::setUser($user);
+
+        // Record successful MFA login and create a session/device record.
+        $this->recordLoginEvent($pendingUserId, 'login_success', $user['email']);
+
+        Http::json([
+            'ok' => true,
+            'token' => $token,
+            'csrfToken' => $csrf,
+            'user' => $user,
+            'mfaEnrolled' => true,
+            'permissions' => RoleMiddleware::permissionsFor($user['role']),
+            'capabilities' => RoleMiddleware::capabilitiesFor($user['role']),
+        ]);
+    }
+
+    private function clearMfaPending(): void
+    {
+        unset($_SESSION['mfa_pending_user_id'], $_SESSION['mfa_pending_challenge'], $_SESSION['mfa_pending_at']);
+    }
+
+    // ---- Phase 9.1 — TOTP helpers (RFC 6238) ----
+
+    /**
+     * Verify a 6-digit TOTP code against a hex-encoded secret. Allows a +/-1
+     * time-step (30s) clock-drift tolerance.
+     *
+     * @param string $secret Hex-encoded TOTP secret.
+     * @param string $code   6-digit code supplied by the user.
+     */
+    private static function totpVerify(string $secret, string $code): bool
+    {
+        $key = hex2bin($secret);
+        if ($key === false || $key === '') {
+            return false;
+        }
+        $now = (int) floor(time() / 30);
+        for ($step = $now - 1; $step <= $now + 1; $step++) {
+            if (self::totpCompute($key, $step) === $code) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    private static function totpCompute(string $key, int $timeStep): string
+    {
+        // 8-byte big-endian counter.
+        $counter = pack('NN', 0, $timeStep);
+        $hash = hash_hmac('sha1', $counter, $key, true);
+        if ($hash === false) {
+            return '';
+        }
+        $bin = unpack('C*', $hash);
+        $offset = $bin[20] & 0x0f; // last byte's low nibble (PHP 8: index 20 is the 21st byte)
+        // PHP unpack is 1-based; bytes 21-24 (1-based) = offsets $offset..$offset+3 (0-based).
+        $o1 = $bin[$offset + 1] ?? 0;
+        $o2 = $bin[$offset + 2] ?? 0;
+        $o3 = $bin[$offset + 3] ?? 0;
+        $o4 = $bin[$offset + 4] ?? 0;
+        $binary = (($o1 & 0x7f) << 24) | (($o2 & 0xff) << 16) | (($o3 & 0xff) << 8) | ($o4 & 0xff);
+        $otp = $binary % 1000000;
+        return str_pad((string) $otp, 6, '0', STR_PAD_LEFT);
     }
 
     public function logout(): never
@@ -468,5 +645,92 @@ final class AuthController
         $rawName = trim((string) ($info['name'] ?? ''));
         $name = mb_substr($rawName !== '' ? $rawName : $email, 0, 120);
         return ['email' => $email, 'name' => $name];
+    }
+
+    /**
+     * Phase 9.1 — Record a login alert event and (for successes) create/refresh
+     * a session/device record. Flags new_device when no prior session exists for
+     * this user with the same user-agent fingerprint.
+     *
+     * @param int $userId
+     * @param string $event One of login_success, login_failed, new_device
+     * @param string $email
+     */
+    private function recordLoginEvent(int $userId, string $event, string $email): void
+    {
+        $userAgent = Http::header('User-Agent');
+        $deviceName = $this->deviceNameFromUserAgent($userAgent);
+        $ipHash = hash('sha256', Http::clientIp());
+        $uaHash = hash('sha256', $userAgent);
+
+        $pdo = Database::pdo();
+        $pdo->prepare(
+            'INSERT INTO login_alerts (user_id, event, device_name, user_agent, ip_hash)
+             VALUES (:uid, :event, :device, :ua, :iph)'
+        )->execute([
+            ':uid' => $userId,
+            ':event' => $event,
+            ':device' => $deviceName,
+            ':ua' => substr($userAgent, 0, 255),
+            ':iph' => $ipHash,
+        ]);
+
+        if ($event === 'login_success' && $userId > 0) {
+            $isNewDevice = (int) $pdo->prepare(
+                'SELECT COUNT(*) FROM user_sessions WHERE user_id = :uid AND user_agent = :uah AND revoked_at IS NULL'
+            )->execute([':uid' => $userId, ':uah' => $uaHash])->fetchColumn() === 0;
+
+            if ($isNewDevice) {
+                $pdo->prepare(
+                    'INSERT INTO login_alerts (user_id, event, device_name, user_agent, ip_hash)
+                     VALUES (:uid, \'new_device\', :device, :ua, :iph)'
+                )->execute([
+                    ':uid' => $userId,
+                    ':device' => $deviceName,
+                    ':ua' => substr($userAgent, 0, 255),
+                    ':iph' => $ipHash,
+                ]);
+            }
+
+            $this->createSession($userId, $deviceName, $userAgent, $ipHash);
+        }
+    }
+
+    private function createSession(int $userId, string $deviceName, string $userAgent, string $ipHash): void
+    {
+        $sessionId = session_id() !== '' ? session_id() : bin2hex(random_bytes(16));
+        $ttl = Env::int('SESSION_TTL_SECONDS', 60 * 60 * 24 * 14);
+        $expiresAt = date('Y-m-d H:i:s', time() + $ttl);
+
+        $pdo = Database::pdo();
+        // Mark any existing current session as not current.
+        $pdo->prepare('UPDATE user_sessions SET is_current = 0 WHERE user_id = :uid AND is_current = 1')
+            ->execute([':uid' => $userId]);
+        $pdo->prepare(
+            'INSERT INTO user_sessions (id, user_id, device_name, user_agent, ip_hash, is_current, last_seen_at, expires_at)
+             VALUES (:sid, :uid, :device, :ua, :iph, 1, datetime(\'now\'), :exp)'
+        )->execute([
+            ':sid' => $sessionId,
+            ':uid' => $userId,
+            ':device' => $deviceName,
+            ':ua' => substr($userAgent, 0, 255),
+            ':iph' => $ipHash,
+            ':exp' => $expiresAt,
+        ]);
+    }
+
+    private function deviceNameFromUserAgent(string $userAgent): string
+    {
+        $ua = strtolower($userAgent);
+        if (str_contains($ua, 'mobile')) {
+            return 'Mobile Device';
+        }
+        if (str_contains($ua, 'tablet')) {
+            return 'Tablet';
+        }
+        if (preg_match('/(windows|macintosh|linux|android)/', $ua, $m)) {
+            return ucfirst($m[1]) . ' Device';
+        }
+        return 'Unknown Device';
     }
 }

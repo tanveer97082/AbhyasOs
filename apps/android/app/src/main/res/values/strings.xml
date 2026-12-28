@@ -150,6 +150,17 @@
     <string name="btn_export_backup">💾 Export JSON</string>
     <string name="btn_restore_backup">📂 Restore</string>
     <string name="btn_clear_cache">🧹 Clear Cache</string>
+
+    <string name="backup_status_heading">DB Backup Status</string>
+    <string name="backup_status_never">Kabhi backup nahi hua</string>
+    <string name="backup_status_ok">Backup OK</string>
+    <string name="backup_status_failed">Backup fail hua</string>
+    <string name="backup_status_running">Backup chal raha hai</string>
+    <string name="backup_btn_trigger">🗄️ Trigger DB Backup</string>
+    <string name="backup_btn_refresh">🔄 Refresh</string>
+    <string name="backup_toast_triggered">DB backup shuru ho gaya hai</string>
+    <string name="backup_toast_failed">DB backup fail hua</string>
+
     <string name="btn_reset_stats">🗑 Reset Stats</string>
     <string name="btn_view_crash_log">🛠 View Crash Diagnostics Log</string>
     <string name="settings_focus_shield_heading">🛡️ Focus Shield (Reels &amp; Shorts)</string>
@@ -219,6 +230,20 @@
     <string name="builder_block_settings">Block settings</string>
     <string name="builder_no_selection">Select a block to edit.</string>
     <string name="builder_delete">Delete</string>
+    <string name="builder_template_save">Save as Template</string>
+    <string name="builder_template_apply">Apply Template</string>
+    <string name="builder_template_delete">Delete Template</string>
+    <string name="builder_template_name">Template name</string>
+    <string name="builder_template_category">Category</string>
+    <string name="builder_template_description">Description</string>
+    <string name="builder_template_list">Template Library</string>
+    <string name="builder_template_no_templates">No templates yet.</string>
+    <string name="builder_template_apply_confirm">Apply this template? It will replace the current layout.</string>
+    <string name="builder_template_creating">Creating template…</string>
+    <string name="builder_template_saved">Template saved.</string>
+    <string name="builder_template_deleted">Template deleted.</string>
+    <string name="builder_template_import">Import Template</string>
+    <string name="builder_template_export">Export Template</string>
     <string name="widget_heading">Heading</string>
     <string name="widget_richtext">Rich Text</string>
     <string name="widget_image">Image</string>

@@ -131,8 +131,9 @@ final class AuthController
         // created after successful mfa-verify.
         $mfaEnabled = false;
         try {
-            $mfaRow = Database::pdo()->prepare('SELECT enabled, secret_enc FROM user_mfa WHERE user_id = :uid LIMIT 1')
-                ->execute([':uid' => (int) $row['id']])->fetch();
+        $mfaStmt = Database::pdo()->prepare('SELECT enabled, secret_enc FROM user_mfa WHERE user_id = :uid LIMIT 1');
+        $mfaStmt->execute([':uid' => (int) $row['id']]);
+        $mfaRow = $mfaStmt->fetch();
             $mfaEnabled = is_array($mfaRow) && (int) ($mfaRow['enabled'] ?? 0) === 1;
         } catch (\Throwable) {
             // user_mfa table may not exist yet; treat as MFA not enrolled.
@@ -676,9 +677,11 @@ final class AuthController
         ]);
 
         if ($event === 'login_success' && $userId > 0) {
-            $isNewDevice = (int) $pdo->prepare(
+            $isNewDeviceStmt = $pdo->prepare(
                 'SELECT COUNT(*) FROM user_sessions WHERE user_id = :uid AND user_agent = :uah AND revoked_at IS NULL'
-            )->execute([':uid' => $userId, ':uah' => $uaHash])->fetchColumn() === 0;
+            );
+            $isNewDeviceStmt->execute([':uid' => $userId, ':uah' => $uaHash]);
+            $isNewDevice = (int) $isNewDeviceStmt->fetchColumn() === 0;
 
             if ($isNewDevice) {
                 $pdo->prepare(

@@ -192,6 +192,25 @@ final class Database
             $pdo->exec("CREATE INDEX IF NOT EXISTS idx_access_reviews_status ON access_reviews(status, started_at)");
         }
 
+        // Phase 10.3 — Job visibility: track cron/backup/publish job runs
+        $jrExists = (int) $pdo->query(
+            "SELECT COUNT(*) FROM sqlite_master WHERE type = 'table' AND name = 'job_runs'"
+        )->fetchColumn();
+        if ((int) $jrExists === 0) {
+            $pdo->exec("CREATE TABLE IF NOT EXISTS job_runs (
+              id              INTEGER PRIMARY KEY AUTOINCREMENT,
+              job_name        TEXT NOT NULL,
+              status          TEXT NOT NULL DEFAULT 'running' CHECK (status IN ('running', 'ok', 'failed')),
+              started_at      TEXT NOT NULL DEFAULT (datetime('now')),
+              finished_at     TEXT NULL,
+              retries         INTEGER NOT NULL DEFAULT 0,
+              last_error      TEXT NULL,
+              created_at      TEXT NOT NULL DEFAULT (datetime('now'))
+            )");
+            $pdo->exec("CREATE INDEX IF NOT EXISTS idx_job_runs_name ON job_runs(job_name, created_at)");
+            $pdo->exec("CREATE INDEX IF NOT EXISTS idx_job_runs_status ON job_runs(status)");
+        }
+
         // Phase 9.2 — Access reviews: per-staff decisions within a review cycle
         $ardExists = (int) $pdo->query(
             "SELECT COUNT(*) FROM sqlite_master WHERE type = 'table' AND name = 'access_review_decisions'"
@@ -271,6 +290,10 @@ final class Database
                 'default_cbt_count' => '15',
                 'invite_base_url' => Env::get('APP_URL', ''),
                 'admin_idle_timeout_minutes' => '30',
+                // Phase 10.5: feature flags (default off / fail closed).
+                'ff_health_endpoint' => '0',
+                'ff_backup_endpoint' => '0',
+                'ff_deploy_version' => '1',
             ];
             $sql = $driver === 'mysql'
                 ? 'INSERT IGNORE INTO site_settings (setting_key, setting_value) VALUES (:k, :v)'

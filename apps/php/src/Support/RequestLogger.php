@@ -156,7 +156,7 @@ final class RequestLogger
         }
 
         $entry = [
-            'ts' => (new DateTime('now', new DateTimeZone('Asia/Kolkata')))->format(DateTimeInterface::ATOM),
+            'ts' => (new \DateTime('now', new \DateTimeZone('Asia/Kolkata')))->format(\DateTimeInterface::ATOM),
             'requestId' => self::$requestId ?? '-',
             'route' => self::$route ?? '-',
             'method' => self::$method ?? '-',
@@ -185,6 +185,21 @@ final class RequestLogger
     }
 
     /**
+     * Convenience wrapper called by Http::json()/Http::error() to write a
+     * request completion log line with a status code and optional sanitized
+     * error message.
+     *
+     * @param int $statusCode HTTP response status code
+     * @param bool $error Whether this is an error response
+     * @param string|null $message Sanitized error message (no stack trace)
+     */
+    public static function logRequest(int $statusCode, bool $error = false, ?string $message = null): void
+    {
+        self::setStatusCode($statusCode);
+        self::log([], $error, $message);
+    }
+
+    /**
      * Log a slow query (hash only — never raw SQL which may contain PII).
      *
      * @param string $queryHash sha256 of the normalized query
@@ -196,7 +211,7 @@ final class RequestLogger
             return;
         }
         $entry = [
-            'ts' => (new DateTime('now', new DateTimeZone('Asia/Kolkata')))->format(DateTimeInterface::ATOM),
+            'ts' => (new \DateTime('now', new \DateTimeZone('Asia/Kolkata')))->format(\DateTimeInterface::ATOM),
             'requestId' => self::$requestId ?? '-',
             'route' => self::$route ?? '-',
             'method' => self::$method ?? '-',

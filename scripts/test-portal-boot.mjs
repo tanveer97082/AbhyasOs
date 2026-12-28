@@ -382,3 +382,89 @@ for (const mode of ['dashboard', 'revision', 'tests', 'notices', 'notices-sync-f
 }
 
 console.log('[test-portal-boot] ALL PORTAL BOOT & CALLBACK SMOKE TESTS PASSED');
+
+// ============================================================================
+// Phase 10.5 — Staging smoke checks: boot PHP front controller and hit key
+// /api/v1 endpoints. Runs as a preflight before deploy.
+// ============================================================================
+
+import { spawn } from 'node:child_process';
+
+const PHP_PORT = 8123;
+const PHP_BASE = `http://127.0.0.1:${PHP_PORT}`;
+const SMOKE_ENDPOINTS = [
+  { path: '/api/v1/health', expectOk: true },
+  { path: '/api/v1/jobs', expectOk: true },
+  { path: '/api/v1/backup', expectOk: true },
+  { path: '/api/v1/notes', expectOk: true },
+];
+
+async function httpGet(url) {
+  const res = await fetch(url);
+  const body = await res.text();
+  return { status: res.status, body };
+}
+
+async function runPhpSmokeChecks() {
+  // Boot the PHP front controller via the built-in CLI web server.
+  const publicDir = path.join(ROOT, 'apps', 'php', 'public');
+  const phpServer = spawn('php', ['-S', `127.0.0.1:${PHP_PORT}`, '-t', publicDir, 'index.php'], {
+    cwd: publicDir,
+    stdio: ['ignore', 'pipe', 'pipe'],
+    env: { ...process.env, APP_ENV: 'testing', DB_DRIVER: 'sqlite' },
+  });
+
+  let phpStderr = '';
+  phpServer.stderr.on('data', (d) => { phpStderr += d.toString(); });
+
+  // Wait for the server to accept connections.
+  let serverReady = false;
+  for (let i = 0; i < 50; i++) {
+    await new Promise((r) => setTimeout(r, 200));
+    try {
+      const r = await httpGet(`${PHP_BASE}/api/v1/deploy/version`);
+      if (r.status === 200 || r.status === 404 || r.status === 500) {
+        serverReady = true;
+        break;
+      }
+    } catch {
+      // Not up yet.
+    }
+  }
+
+  if (!serverReady) {
+    phpServer.kill();
+    fail(`PHP CLI server did not become ready on port ${PHP_PORT}: ${phpStderr.slice(-500)}`);
+  }
+
+  let allPassed = true;
+  for (const ep of SMOKE_ENDPOINTS) {
+    try {
+      const res = await httpGet(`${PHP_BASE}${ep.path}`);
+      let parsed;
+      try {
+        parsed = JSON.parse(res.body);
+      } catch {
+        parsed = null;
+      }
+
+      const ok = res.status === 200 && parsed !== null && parsed.ok !== false;
+      console.log(`[test-portal-boot] PHP smoke ${ep.path} -> ${res.status} ${ok ? 'PASS' : 'FAIL'}`);
+      if (!ok) {
+        allPassed = false;
+        console.error(`  body: ${res.body.slice(0, 300)}`);
+      }
+    } catch (err) {
+      allPassed = false;
+      console.error(`[test-portal-boot] PHP smoke ${ep.path} -> ERROR: ${err.message}`);
+    }
+  }
+
+  phpServer.kill();
+  if (!allPassed) {
+    fail('PHP staging smoke checks failed — see failures above.');
+  }
+  console.log('[test-portal-boot] PHP STAGING SMOKE CHECKS PASSED');
+}
+
+runPhpSmokeChecks();

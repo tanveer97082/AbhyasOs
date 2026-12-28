@@ -43,6 +43,104 @@ internal fun MainActivity.bridgeAdminFetchSystemHealth(callbackId: String?) {
     }
 }
 
+internal fun MainActivity.bridgeAdminFetchJobStatus(callbackId: String?) {
+    val host = this
+    val safeCb = callbackId.orEmpty().trim().take(64).ifBlank { "admin_jobs" }
+    lifecycleScope.launch {
+        val result = AdminPanelManager.fetchJobStatus(host)
+        val resJson: String = result.fold(
+            onSuccess = {
+                org.json.JSONObject()
+                    .put("ok", true)
+                    .put("jobs", org.json.JSONArray(it.jobs.map { j ->
+                        org.json.JSONObject()
+                            .put("name", j.name)
+                            .put("status", j.status)
+                            .put("lastRun", j.lastRun ?: org.json.JSONObject.NULL)
+                            .put("lastFinished", j.lastFinished ?: org.json.JSONObject.NULL)
+                            .put("retries", j.retries)
+                            .put("lastError", j.lastError ?: org.json.JSONObject.NULL)
+                            .put("nextRun", j.nextRun ?: org.json.JSONObject.NULL)
+                            .apply { if (j.alert != null) put("alert", j.alert) }
+                    }))
+                    .toString()
+            },
+            onFailure = {
+                org.json.JSONObject()
+                    .put("ok", false)
+                    .put("error", it.message ?: "Job status fetch failed")
+                    .toString()
+            }
+        )
+        if (!host.isFinishing && !host.isDestroyed) {
+            host.broadcastJsEvent(
+                "if (window.onNativeAdminJobStatusResult) window.onNativeAdminJobStatusResult(${org.json.JSONObject.quote(safeCb)}, ${org.json.JSONObject.quote(resJson)});"
+            )
+        }
+    }
+}
+
+internal fun MainActivity.bridgeAdminFetchBackupStatus(callbackId: String?) {
+    val host = this
+    val safeCb = callbackId.orEmpty().trim().take(64).ifBlank { "admin_backup_status" }
+    lifecycleScope.launch {
+        val result = AdminPanelManager.fetchBackupStatus(host)
+        val resJson: String = result.fold(
+            onSuccess = {
+                org.json.JSONObject()
+                    .put("ok", true)
+                    .put("status", it.status)
+                    .put("path", it.path ?: org.json.JSONObject.NULL)
+                    .put("sizeBytes", it.sizeBytes ?: org.json.JSONObject.NULL)
+                    .put("lastTime", it.lastTime ?: org.json.JSONObject.NULL)
+                    .put("encrypted", it.encrypted ?: org.json.JSONObject.NULL)
+                    .put("integrityCheck", it.integrityCheck ?: org.json.JSONObject.NULL)
+                    .put("recoveryTimeMs", it.recoveryTimeMs ?: org.json.JSONObject.NULL)
+                    .put("outcome", it.outcome ?: org.json.JSONObject.NULL)
+                    .toString()
+            },
+            onFailure = {
+                org.json.JSONObject()
+                    .put("ok", false)
+                    .put("error", it.message ?: "Backup status fetch failed")
+                    .toString()
+            }
+        )
+        if (!host.isFinishing && !host.isDestroyed) {
+            host.broadcastJsEvent(
+                "if (window.onNativeAdminBackupStatusResult) window.onNativeAdminBackupStatusResult(${org.json.JSONObject.quote(safeCb)}, ${org.json.JSONObject.quote(resJson)});"
+            )
+        }
+    }
+}
+
+internal fun MainActivity.bridgeAdminTriggerBackup(callbackId: String?) {
+    val host = this
+    val safeCb = callbackId.orEmpty().trim().take(64).ifBlank { "admin_trigger_backup" }
+    lifecycleScope.launch {
+        val result = AdminPanelManager.triggerBackup(host)
+        val resJson: String = result.fold(
+            onSuccess = {
+                org.json.JSONObject()
+                    .put("ok", true)
+                    .put("message", "Backup trigger shuru ho gaya!")
+                    .toString()
+            },
+            onFailure = {
+                org.json.JSONObject()
+                    .put("ok", false)
+                    .put("error", it.message ?: "Backup trigger fail hua")
+                    .toString()
+            }
+        )
+        if (!host.isFinishing && !host.isDestroyed) {
+            host.broadcastJsEvent(
+                "if (window.onNativeAdminTriggerBackupResult) window.onNativeAdminTriggerBackupResult(${org.json.JSONObject.quote(safeCb)}, ${org.json.JSONObject.quote(resJson)});"
+            )
+        }
+    }
+}
+
 internal fun MainActivity.bridgeAdminFetchDashboard() {
     val host = this
     lifecycleScope.launch {

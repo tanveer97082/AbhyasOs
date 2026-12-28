@@ -68,6 +68,33 @@
                 android:backgroundTint="@color/accent_emerald"
                 android:text="@string/builder_save"
                 android:textColor="@color/pure_white" />
+
+            <Button
+                android:id="@+id/builderBtnTemplateSave"
+                style="?attr/borderlessButtonStyle"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:minWidth="48dp"
+                android:text="@string/builder_template_save"
+                android:textColor="@color/pure_white" />
+
+            <Button
+                android:id="@+id/builderBtnTemplateApply"
+                style="?attr/borderlessButtonStyle"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:minWidth="48dp"
+                android:text="@string/builder_template_apply"
+                android:textColor="@color/pure_white" />
+
+            <Button
+                android:id="@+id/builderBtnTemplateDelete"
+                style="?attr/borderlessButtonStyle"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:minWidth="48dp"
+                android:text="@string/builder_template_delete"
+                android:textColor="@color/pure_white" />
         </LinearLayout>
     </LinearLayout>
 

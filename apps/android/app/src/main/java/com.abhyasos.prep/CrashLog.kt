@@ -17,6 +17,8 @@ internal object CrashLog {
     private const val MAX_LOG_BYTES = 15 * 1024
     @Volatile private var installed = false
     @Volatile private var noticeShown = false
+    /** Phase 10.2: optional in-flight request ID for correlating crashes with server request logs. */
+    @Volatile var requestId: String? = null
 
     private val RE_BEARER = Regex("""(?i)(Bearer\s+)[A-Za-z0-9._\-~+/=]+""")
     private val RE_FIRESTORE_URL = Regex("""https://firestore\.googleapis\.com/[^\s"']+""")
@@ -76,6 +78,7 @@ internal object CrashLog {
                     put("appVersion", versionName.take(40))
                     put("timestampIso", SimpleDateFormat("yyyy-MM-dd'T'HH:mm:ss.SSS'Z'", Locale.US).format(Date()))
                     put("source", "android_native")
+                    if (requestId != null) put("requestId", requestId)
                 }
                 AppPreferences.savePendingNativeCrashJson(appContext, payload.toString())
             } catch (loggingError: Exception) {

@@ -99,6 +99,10 @@ async function loadSettings() {
       if (sf.elements.site_logo) sf.elements.site_logo.value = s.site_logo || '';
       if (sf.elements.site_favicon) sf.elements.site_favicon.value = s.site_favicon || '';
       if (sf.elements.default_language) sf.elements.default_language.value = s.default_language || 'hi';
+      if (sf.elements['EMAIL_FROM']) sf.elements['EMAIL_FROM'].value = s.EMAIL_FROM || '';
+      if (sf.elements['EMAIL_FROM_NAME']) sf.elements['EMAIL_FROM_NAME'].value = s.EMAIL_FROM_NAME || 'AbhyasOS';
+      if (sf.elements['EMAIL_ADMIN_NOTIFY']) sf.elements['EMAIL_ADMIN_NOTIFY'].value = s.EMAIL_ADMIN_NOTIFY || '';
+      if (sf.elements['EMAIL_SUBJECT_PREFIX']) sf.elements['EMAIL_SUBJECT_PREFIX'].value = s.EMAIL_SUBJECT_PREFIX || '[AbhyasOS]';
     }
   } catch (err) { toast(err.message, 'error'); }
 }
@@ -791,6 +795,10 @@ document.getElementById('wpReportModalForm')?.addEventListener('submit', async (
             site_logo: f.elements.site_logo?.value || '',
             site_favicon: f.elements.site_favicon?.value || '',
             default_language: f.elements.default_language?.value || 'hi',
+            'EMAIL_FROM': f.elements['EMAIL_FROM']?.value || '',
+            'EMAIL_FROM_NAME': f.elements['EMAIL_FROM_NAME']?.value || 'AbhyasOS',
+            'EMAIL_ADMIN_NOTIFY': f.elements['EMAIL_ADMIN_NOTIFY']?.value || '',
+            'EMAIL_SUBJECT_PREFIX': f.elements['EMAIL_SUBJECT_PREFIX']?.value || '[AbhyasOS]',
           },
         },
       });

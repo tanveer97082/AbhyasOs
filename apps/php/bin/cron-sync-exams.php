@@ -25,9 +25,15 @@ $rootDir = dirname(__DIR__);
 if (is_file($rootDir . '/autoload.php')) {
     require_once $rootDir . '/autoload.php';
 }
+use App\Support\JobRunner;
 $statePath = $rootDir . '/data/cron_seen_notices.json';
 $feedPath = $rootDir . '/public/uploads/latest_notifications.json';
 
+$jobRunner = new JobRunner('cron_sync_exams');
+if (!$jobRunner->start()) {
+    echo "[{$nowIso}] SKIP: Another cron_sync_exams run is already in progress.\n";
+    exit(0);
+}
 $sources = [
     [
         'id' => 'jee-main',
@@ -375,6 +381,7 @@ $merged = array_slice(array_merge($newItems, $feed), 0, 30);
 
 if ($dryRun) {
     echo "[{$nowIso}] DRY-RUN: Would write " . count($newItems) . " new notices (total feed: " . count($merged) . ").\n";
+    $jobRunner->finish('ok');
     exit(0);
 }
 
@@ -393,4 +400,5 @@ file_put_contents($feedPath, json_encode([
     'items' => $merged,
 ], JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE));
 
+$jobRunner->finish('ok');
 echo "[{$nowIso}] DONE: Published " . count($newItems) . " new popup notification(s) to latest_notifications.json.\n";

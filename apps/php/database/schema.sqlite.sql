@@ -509,3 +509,18 @@ CREATE TABLE IF NOT EXISTS user_profiles (
   updated_at      TEXT NOT NULL DEFAULT (datetime('now')),
   FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE
 );
+
+-- Phase 10.3 — Job visibility and alerts: track cron/backup/publish job runs
+CREATE TABLE IF NOT EXISTS job_runs (
+  id              INTEGER PRIMARY KEY AUTOINCREMENT,
+  job_name        TEXT NOT NULL,
+  status          TEXT NOT NULL DEFAULT 'running' CHECK (status IN ('running', 'ok', 'failed')),
+  started_at      TEXT NOT NULL DEFAULT (datetime('now')),
+  finished_at     TEXT NULL,
+  retries         INTEGER NOT NULL DEFAULT 0,
+  last_error      TEXT NULL,
+  created_at      TEXT NOT NULL DEFAULT (datetime('now'))
+);
+CREATE INDEX IF NOT EXISTS idx_job_runs_name ON job_runs(job_name, created_at);
+CREATE INDEX IF NOT EXISTS idx_job_runs_status ON job_runs(status);
+

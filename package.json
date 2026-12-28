@@ -12,6 +12,7 @@
     "generate:class10": "node scripts/generate-class10.mjs",
     "security:check": "node scripts/security-check.mjs",
     "test:portal": "node scripts/test-portal-boot.mjs",
+    "test:critical-flows": "node scripts/test-critical-flows.mjs",
     "verify": "node scripts/verify-local.mjs",
     "verify:php": "php scripts/verify-php-data.php",
     "test": "node services/firebase/firestore.rules.emulator.test.mjs",

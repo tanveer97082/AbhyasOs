@@ -78,9 +78,9 @@
 
 - [ ] **Phase 10 — Reliability, Performance & Operations**
   - [x] **10.1 Health checks:** App, database, content origin/R2, Firebase dependencies, storage, and scheduled jobs ka safe health/readiness status show karein.
-  - [ ] **10.2 Observability:** Request IDs, structured error logs, latency/error metrics, slow query reporting, and PII/secret redaction add karein.
-  - [ ] **10.3 Job visibility and alerts:** Backup, sync, content publish, feed refresh, and bundle jobs ke last status, retries, and actionable alerts show karein.
-  - [ ] **10.4 Backup/restore drills:** Encrypted backups, retention, integrity checks, scheduled restore rehearsal, recovery time, and restore outcomes record karein.
+  - [x] **10.2 Observability:** Request IDs, structured error logs, latency/error metrics, slow query reporting, and PII/secret redaction add karein.
+  - [x] **10.3 Job visibility and alerts:** Backup, sync, content publish, feed refresh, and bundle jobs ke last status, retries, and actionable alerts show karein.
+  - [x] **10.4 Backup/restore drills:** Encrypted backups, retention, integrity checks, scheduled restore rehearsal, recovery time, and restore outcomes record karein.
   - [ ] **10.5 Safe releases and resilience:** Staging smoke checks, migration preflight, deploy version, rollback, feature-flagged rollout, timeout/retry/backoff, and idempotent actions support karein.
 
 - [ ] **Phase 11 — Testing, Integration & Extensibility**

@@ -1980,6 +1980,125 @@ object AdminPanelManager {
         }
     }
 
+    // Sub-phase 5.6 — Consistent rendering (server layout fetch)
+
+    suspend fun getBuilderLayout(context: Context): Result<String> = withContext(Dispatchers.IO) {
+        try {
+            val (_, token) = AdminPanelFirestoreHelpers.requireAdminToken(context)
+            val conn = (URL("$PHP_BASE_URL/api/v1/builder").openConnection() as HttpURLConnection).apply {
+                requestMethod = "GET"
+                setRequestProperty("Authorization", "Bearer $token")
+                connectTimeout = 15000
+                readTimeout = 15000
+            }
+            try {
+                val code = conn.responseCode
+                if (code !in 200..299) {
+                    val err = readErrorBody(conn).take(500)
+                    throw IllegalStateException("PHP builder layout fetch failed ($code): $err")
+                }
+                Result.success(readBody(conn.inputStream))
+            } finally {
+                conn.disconnect()
+            }
+        } catch (ex: Exception) {
+            Log.e(TAG, "getBuilderLayout failed", ex)
+            Result.failure(ex)
+        }
+    }
+
+    // Sub-phase 5.5 — Templates
+
+    suspend fun getBuilderTemplates(context: Context): Result<String> = withContext(Dispatchers.IO) {
+        try {
+            val (_, token) = AdminPanelFirestoreHelpers.requireAdminToken(context)
+            val conn = (URL("$PHP_BASE_URL/api/v1/builder/templates").openConnection() as HttpURLConnection).apply {
+                requestMethod = "GET"
+                setRequestProperty("Authorization", "Bearer $token")
+                connectTimeout = 15000
+                readTimeout = 15000
+            }
+            try {
+                val code = conn.responseCode
+                if (code !in 200..299) {
+                    val err = readErrorBody(conn).take(500)
+                    throw IllegalStateException("PHP builder templates failed ($code): $err")
+                }
+                Result.success(readBody(conn.inputStream))
+            } finally {
+                conn.disconnect()
+            }
+        } catch (ex: Exception) {
+            Log.e(TAG, "getBuilderTemplates failed", ex)
+            Result.failure(ex)
+        }
+    }
+
+    suspend fun saveBuilderTemplate(context: Context, name: String, category: String, layoutJson: String, description: String = ""): Result<String> = withContext(Dispatchers.IO) {
+        try {
+            val (_, token) = AdminPanelFirestoreHelpers.requireAdminToken(context)
+            val body = JSONObject().apply {
+                put("name", name)
+                put("category", category)
+                put("layout", JSONObject(layoutJson))
+                put("description", description)
+            }
+            val conn = (URL("$PHP_BASE_URL/api/v1/builder/template/save").openConnection() as HttpURLConnection).apply {
+                requestMethod = "POST"
+                doOutput = true
+                setRequestProperty("Authorization", "Bearer $token")
+                setRequestProperty("Content-Type", "application/json; charset=UTF-8")
+                connectTimeout = 15000
+                readTimeout = 15000
+            }
+            try {
+                conn.outputStream.use { it.write(body.toString().toByteArray(Charsets.UTF_8)) }
+                val code = conn.responseCode
+                if (code !in 200..299) {
+                    val err = readErrorBody(conn).take(500)
+                    throw IllegalStateException("PHP builder template save failed ($code): $err")
+                }
+                Result.success(readBody(conn.inputStream))
+            } finally {
+                conn.disconnect()
+            }
+        } catch (ex: Exception) {
+            Log.e(TAG, "saveBuilderTemplate failed", ex)
+            Result.failure(ex)
+        }
+    }
+
+    suspend fun deleteBuilderTemplate(context: Context, templateId: String): Result<String> = withContext(Dispatchers.IO) {
+        try {
+            val (_, token) = AdminPanelFirestoreHelpers.requireAdminToken(context)
+            val body = JSONObject().apply {
+                put("templateId", templateId)
+            }
+            val conn = (URL("$PHP_BASE_URL/api/v1/builder/template/delete").openConnection() as HttpURLConnection).apply {
+                requestMethod = "POST"
+                doOutput = true
+                setRequestProperty("Authorization", "Bearer $token")
+                setRequestProperty("Content-Type", "application/json; charset=UTF-8")
+                connectTimeout = 15000
+                readTimeout = 15000
+            }
+            try {
+                conn.outputStream.use { it.write(body.toString().toByteArray(Charsets.UTF_8)) }
+                val code = conn.responseCode
+                if (code !in 200..299) {
+                    val err = readErrorBody(conn).take(500)
+                    throw IllegalStateException("PHP builder template delete failed ($code): $err")
+                }
+                Result.success(readBody(conn.inputStream))
+            } finally {
+                conn.disconnect()
+            }
+        } catch (ex: Exception) {
+            Log.e(TAG, "deleteBuilderTemplate failed", ex)
+            Result.failure(ex)
+        }
+    }
+
     data class ThemeTokenEntry(val group: String, val key: String, val value: String)
     data class ThemeTokens(val tokens: List<ThemeTokenEntry>)
     data class HealthCheck(val name: String, val status: String, val latencyMs: Int, val detail: String? = null)
@@ -2084,7 +2203,89 @@ object AdminPanelManager {
         }
     }
 
-    suspend fun publishThemeTokens(context: Context): Result<Unit> = withContext(Dispatchers.IO) {
+    data class JobStatus(val name: String, val status: String, val lastRun: String?, val lastFinished: String?, val retries: Int, val lastError: String?, val nextRun: String?, val alert: String?)
+    data class JobStatusResponse(val ok: Boolean, val jobs: List<JobStatus>)
+
+    /** Phase 10.3: GET /api/v1/jobs — job visibility with alerts. */
+    suspend fun fetchJobStatus(context: Context): Result<JobStatusResponse> = withContext(Dispatchers.IO) {
+        try {
+            val (_, token) = AdminPanelFirestoreHelpers.requireAdminToken(context)
+            val raw = phpV1Request(token, "/api/v1/jobs")
+            val json = org.json.JSONObject(raw)
+            val ok = json.optBoolean("ok", false)
+            val jobs = mutableListOf<JobStatus>()
+            val arr = json.optJSONArray("jobs")
+            if (arr != null) {
+                for (i in 0 until arr.length()) {
+                    val o = arr.optJSONObject(i) ?: continue
+                    jobs.add(JobStatus(
+                        name = o.optString("name", ""),
+                        status = o.optString("status", ""),
+                        lastRun = o.optString("lastRun").takeIf { it.isNotBlank() },
+                        lastFinished = o.optString("lastFinished").takeIf { it.isNotBlank() },
+                        retries = o.optInt("retries", 0),
+                        lastError = o.optString("lastError").takeIf { it.isNotBlank() },
+                        nextRun = o.optString("nextRun").takeIf { it.isNotBlank() },
+                        alert = o.optString("alert").takeIf { it.isNotBlank() },
+                    ))
+                }
+            }
+            Result.success(JobStatusResponse(ok, jobs))
+        } catch (ex: Exception) {
+            Log.e(TAG, "fetchJobStatus failed", ex)
+            Result.failure(ex)
+        }
+    }
+
+
+    data class BackupStatusResponse(
+        val ok: Boolean,
+        val status: String,
+        val path: String?,
+        val sizeBytes: Long?,
+        val lastTime: String?,
+        val encrypted: Boolean?,
+        val integrityCheck: String?,
+        val recoveryTimeMs: Int?,
+        val outcome: String?
+    )
+
+    /** Phase 10.4: GET /api/v1/backup/status — last backup status (admin only). */
+    suspend fun fetchBackupStatus(context: Context): Result<BackupStatusResponse> = withContext(Dispatchers.IO) {
+        try {
+            val (_, token) = AdminPanelFirestoreHelpers.requireAdminToken(context)
+            val raw = phpV1Request(token, "/api/v1/backup/status")
+            val json = org.json.JSONObject(raw)
+            val ok = json.optBoolean("ok", false)
+            val backup = json.optJSONObject("backup")
+            val status = if (backup != null) backup.optString("status", "never_run") else "never_run"
+            val path = backup.optString("path").takeIf { it.isNotBlank() }
+            val sizeBytes = if (backup != null && !backup.isNull("size_bytes")) backup.optLong("size_bytes") else null
+            val lastTime = backup.optString("last_time").takeIf { it.isNotBlank() }
+            val encrypted = if (backup != null && !backup.isNull("encrypted")) backup.optBoolean("encrypted", false) else null
+            val integrityCheck = backup.optString("integrity_check").takeIf { it.isNotBlank() }
+            val recoveryTimeMs = if (backup != null && !backup.isNull("recovery_time_ms")) backup.optInt("recovery_time_ms") else null
+            val outcome = backup.optString("outcome").takeIf { it.isNotBlank() }
+            Result.success(BackupStatusResponse(ok, status, path, sizeBytes, lastTime, encrypted, integrityCheck, recoveryTimeMs, outcome))
+        } catch (ex: Exception) {
+            Log.e(TAG, "fetchBackupStatus failed", ex)
+            Result.failure(ex)
+        }
+    }
+
+    /** Phase 10.4: POST /api/v1/backup/trigger — trigger an on-demand DB backup (admin only). */
+    suspend fun triggerBackup(context: Context): Result<Unit> = withContext(Dispatchers.IO) {
+        try {
+            val (_, token) = AdminPanelFirestoreHelpers.requireAdminToken(context)
+            phpV1Request(token, "/api/v1/backup/trigger", "POST", "{}")
+            Result.success(Unit)
+        } catch (ex: Exception) {
+            Log.e(TAG, "triggerBackup failed", ex)
+            Result.failure(ex)
+        }
+    }
+
+$anchor
         try {
             val (_, token) = AdminPanelFirestoreHelpers.requireAdminToken(context)
             phpV1Request(token, "/api/v1/theme/tokens/publish", "POST", "{}")
@@ -2942,7 +3143,7 @@ object AdminPanelManager {
                 put("pii", pii)
                 put("retention_days", retentionDays.coerceAtLeast(0))
                 put("lawful_basis", lawfulBasis.trim())
-                if (id.isNotBlank()) put("id", id.trim())
+                if (id?.isNotBlank() == true) put("id", id.trim())
             }
             val res = phpPostJson(context, "/api/admin/privacy/inventory", body)
             res.map { Unit }
@@ -3279,7 +3480,7 @@ object AdminPanelManager {
             val body = JSONObject().apply {
                 put("name", cleanName)
                 put("value", value.trim())
-                if (appliesTo.isNotBlank()) put("applies_to", appliesTo.trim())
+                if (appliesTo?.isNotBlank() == true) put("applies_to", appliesTo.trim())
             }
             val res = phpPostJson(context, "/api/admin/security/headers", body)
             val json = JSONObject(res.getOrElse { "{}" })
@@ -3311,13 +3512,13 @@ object AdminPanelManager {
                     list.add(SecurityIncident(
                         id = o.optString("id").takeIf { it.isNotBlank() },
                         title = o.optString("title", ""),
-                        severity = o.optString("severity").takeIf { it.isNotBlank() },
-                        status = o.optString("status").takeIf { it.isNotBlank() },
-                        description = o.optString("description").takeIf { it.isNotBlank() },
-                        resolutionNote = o.optString("resolution_note", o.optString("resolutionNote")).takeIf { it.isNotBlank() },
-                        reportedAt = o.optString("reported_at").takeIf { it.isNotBlank() },
-                        resolvedAt = o.optString("resolved_at").takeIf { it.isNotBlank() },
-                        reportedBy = o.optString("reported_by").takeIf { it.isNotBlank() },
+                        severity = o.optString("severity")?.takeIf { it.isNotBlank() },
+                        status = o.optString("status")?.takeIf { it.isNotBlank() },
+                        description = o.optString("description")?.takeIf { it.isNotBlank() },
+                        resolutionNote = o.optString("resolution_note", o.optString("resolutionNote"))?.takeIf { it.isNotBlank() },
+                        reportedAt = o.optString("reported_at")?.takeIf { it.isNotBlank() },
+                        resolvedAt = o.optString("resolved_at")?.takeIf { it.isNotBlank() },
+                        reportedBy = o.optString("reported_by")?.takeIf { it.isNotBlank() },
                     ))
                 }
             }
@@ -3347,7 +3548,7 @@ object AdminPanelManager {
                 if (status.isNotBlank()) put("status", status.trim())
                 if (description.isNotBlank()) put("description", description.trim())
                 if (resolutionNote.isNotBlank()) put("resolution_note", resolutionNote.trim())
-                if (id.isNotBlank()) put("id", id.trim())
+                if (id?.isNotBlank() == true) put("id", id.trim())
             }
             val res = phpPostJson(context, "/api/admin/security/incidents", body)
             val json = JSONObject(res.getOrElse { "{}" })
@@ -3447,7 +3648,7 @@ object AdminPanelManager {
                 put("log_type", cleanType)
                 put("retention_days", retentionDays.coerceAtLeast(0))
                 put("archive_before_delete", archiveBeforeDelete)
-                if (id.isNotBlank()) put("id", id.trim())
+                if (id?.isNotBlank() == true) put("id", id.trim())
             }
             val res = phpPostJson(context, "/api/admin/security/audit-retention", body)
             val json = JSONObject(res.getOrElse { "{}" })

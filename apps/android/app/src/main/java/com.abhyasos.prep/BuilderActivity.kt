@@ -81,6 +81,9 @@ class BuilderActivity : AppCompatActivity() {
         findViewById<Button>(R.id.builderBtnRedo).setOnClickListener { redo() }
         findViewById<Button>(R.id.builderBtnPreview).setOnClickListener { cyclePreview() }
         findViewById<Button>(R.id.builderBtnSave).setOnClickListener { saveLayout() }
+        findViewById<Button>(R.id.builderBtnTemplateSave).setOnClickListener { showTemplateSaveDialog() }
+        findViewById<Button>(R.id.builderBtnTemplateApply).setOnClickListener { showTemplateApplyDialog() }
+        findViewById<Button>(R.id.builderBtnTemplateDelete).setOnClickListener { showTemplateDeleteDialog() }
 
         refreshPreview()
     }
@@ -664,6 +667,46 @@ class BuilderActivity : AppCompatActivity() {
         canvas.setPadding(padding, padding, padding, padding)
     }
 
+    // ---- Sub-phase 5.6 — Consistent rendering (server layout fetch) ----
+
+    private fun fetchLayoutFromServer() {
+        lifecycleScope.launch {
+            val res = withContext(Dispatchers.IO) {
+                AdminPanelManager.getBuilderLayout(this@BuilderActivity)
+            }
+            withContext(Dispatchers.Main) {
+                if (!res.isSuccess) {
+                    // Server unavailable — silently keep local canvas
+                    return@withContext
+                }
+                val json = res.getOrNull() ?: "{}"
+                try {
+                    val root = JSONObject(json)
+                    val builder = root.optJSONObject("builder") ?: JSONObject()
+                    val layout = builder.optJSONObject("layout")
+                    if (layout == null) return@withContext
+                    blocks.clear()
+                    val widgets = layout.optJSONArray("widgets") ?: JSONArray()
+                    for (i in 0 until widgets.length()) {
+                        val w = widgets.getJSONObject(i)
+                        val props = mutableMapOf<String, String>()
+                        val pObj = w.optJSONObject("props") ?: JSONObject()
+                        val keys = pObj.keys()
+                        while (keys.hasNext()) {
+                            val k = keys.next()
+                            props[k] = pObj.optString(k, "")
+                        }
+                        blocks.add(BuilderBlock(w.optString("id", ""), w.optString("type", "richtext"), props))
+                    }
+                    selectedIndex = if (blocks.isNotEmpty()) 0 else -1
+                    rebuildUi()
+                } catch (e: Exception) {
+                    // Silent fail — keep local canvas
+                }
+            }
+        }
+    }
+
     // ---- Settings bottom sheet ----
     private var settingsSheet: BottomSheetDialog? = null
 
@@ -795,6 +838,215 @@ class BuilderActivity : AppCompatActivity() {
                     toast(getString(R.string.builder_saved))
                 } else {
                     toast(getString(R.string.builder_save_failed))
+                }
+            }
+        }
+    }
+
+    // ---- Sub-phase 5.5 — Templates ----
+
+    private fun showTemplateSaveDialog() {
+        val input = android.widget.EditText(this)
+        input.hint = getString(R.string.builder_template_name)
+        input.inputType = android.text.InputType.TYPE_CLASS_TEXT
+        val catInput = android.widget.EditText(this)
+        catInput.hint = getString(R.string.builder_template_category)
+        catInput.inputType = android.text.InputType.TYPE_CLASS_TEXT
+        val layout = android.widget.LinearLayout(this).apply {
+            orientation = android.widget.LinearLayout.VERTICAL
+            addView(input)
+            addView(catInput)
+        }
+        android.app.AlertDialog.Builder(this)
+            .setTitle(getString(R.string.builder_template_save))
+            .setView(layout)
+            .setPositiveButton(getString(android.R.string.ok)) { _, _ ->
+                val name = input.text.toString().trim()
+                val category = catInput.text.toString().trim().takeIf { it.isNotEmpty() } ?: "untitled"
+                if (name.isEmpty()) {
+                    toast("Template name required")
+                    return@setPositiveButton
+                }
+                val payload = JSONObject().apply {
+                    put("name", name)
+                    put("category", category)
+                    put("layout", blocksJson())
+                }
+                lifecycleScope.launch {
+                    val res = withContext(Dispatchers.IO) {
+                        AdminPanelManager.saveBuilderTemplate(this@BuilderActivity, name, category, payload.toString())
+                    }
+                    withContext(Dispatchers.Main) {
+                        if (res.isSuccess) {
+                            toast(getString(R.string.builder_template_saved))
+                        } else {
+                            toast(res.exceptionOrNull()?.message ?: "Template save failed")
+                        }
+                    }
+                }
+            }
+            .setNegativeButton(getString(android.R.string.cancel), null)
+            .show()
+    }
+
+    private fun showTemplateApplyDialog() {
+        lifecycleScope.launch {
+            val res = withContext(Dispatchers.IO) {
+                AdminPanelManager.getBuilderTemplates(this@BuilderActivity)
+            }
+            withContext(Dispatchers.Main) {
+                if (!res.isSuccess) {
+                    toast(res.exceptionOrNull()?.message ?: "Failed to load templates")
+                    return@withContext
+                }
+                val json = res.getOrNull() ?: "{}"
+                try {
+                    val root = JSONObject(json)
+                    val templates = root.optJSONArray("templates") ?: JSONArray()
+                    if (templates.length() == 0) {
+                        toast(getString(R.string.builder_template_no_templates))
+                        return@withContext
+                    }
+                    val names = ArrayList<String>()
+                    val ids = ArrayList<String>()
+                    for (i in 0 until templates.length()) {
+                        val t = templates.getJSONObject(i)
+                        ids.add(t.optString("templateId", ""))
+                        names.add("${t.optString("name", "Untitled")} [${t.optString("category", "untitled")}]")
+                    }
+                    android.app.AlertDialog.Builder(this)
+                        .setTitle(getString(R.string.builder_template_apply))
+                        .setItems(names.toTypedArray()) { _, which ->
+                            val templateId = ids[which]
+                            android.app.AlertDialog.Builder(this)
+                                .setTitle(getString(R.string.builder_template_apply_confirm))
+                                .setPositiveButton(getString(R.string.builder_template_apply)) { _, _ ->
+                                    applyTemplateFromServer(templateId)
+                                }
+                                .setNegativeButton(getString(android.R.string.cancel), null)
+                                .show()
+                        }
+                        .setNegativeButton(getString(android.R.string.cancel), null)
+                        .show()
+                } catch (e: Exception) {
+                    toast("Failed to parse templates: ${e.message}")
+                }
+            }
+        }
+    }
+
+    private fun showTemplateDeleteDialog() {
+        lifecycleScope.launch {
+            val res = withContext(Dispatchers.IO) {
+                AdminPanelManager.getBuilderTemplates(this@BuilderActivity)
+            }
+            withContext(Dispatchers.Main) {
+                if (!res.isSuccess) {
+                    toast(res.exceptionOrNull()?.message ?: "Failed to load templates")
+                    return@withContext
+                }
+                val json = res.getOrNull() ?: "{}"
+                try {
+                    val root = JSONObject(json)
+                    val templates = root.optJSONArray("templates") ?: JSONArray()
+                    if (templates.length() == 0) {
+                        toast(getString(R.string.builder_template_no_templates))
+                        return@withContext
+                    }
+                    val names = ArrayList<String>()
+                    val ids = ArrayList<String>()
+                    for (i in 0 until templates.length()) {
+                        val t = templates.getJSONObject(i)
+                        ids.add(t.optString("templateId", ""))
+                        names.add("${t.optString("name", "Untitled")} [${t.optString("category", "untitled")}]")
+                    }
+                    android.app.AlertDialog.Builder(this)
+                        .setTitle(getString(R.string.builder_template_delete))
+                        .setItems(names.toTypedArray()) { _, which ->
+                            val templateId = ids[which]
+                            android.app.AlertDialog.Builder(this)
+                                .setTitle("Delete template?")
+                                .setPositiveButton(getString(android.R.string.ok)) { _, _ ->
+                                    deleteTemplateFromServer(templateId)
+                                }
+                                .setNegativeButton(getString(android.R.string.cancel), null)
+                                .show()
+                        }
+                        .setNegativeButton(getString(android.R.string.cancel), null)
+                        .show()
+                } catch (e: Exception) {
+                    toast("Failed to parse templates: ${e.message}")
+                }
+            }
+        }
+    }
+
+    private fun applyTemplateFromServer(templateId: String) {
+        toast(getString(R.string.builder_template_creating))
+        lifecycleScope.launch {
+            val res = withContext(Dispatchers.IO) {
+                AdminPanelManager.getBuilderTemplates(this@BuilderActivity)
+            }
+            withContext(Dispatchers.Main) {
+                if (!res.isSuccess) {
+                    toast(res.exceptionOrNull()?.message ?: "Failed to load templates")
+                    return@withContext
+                }
+                val json = res.getOrNull() ?: "{}"
+                try {
+                    val root = JSONObject(json)
+                    val templates = root.optJSONArray("templates") ?: JSONArray()
+                    var target: JSONObject? = null
+                    for (i in 0 until templates.length()) {
+                        val t = templates.getJSONObject(i)
+                        if (t.optString("templateId", "") == templateId) {
+                            target = t
+                            break
+                        }
+                    }
+                    if (target == null) {
+                        toast("Template not found")
+                        return@withContext
+                    }
+                    val layout = target.optJSONObject("layout")
+                    if (layout == null) {
+                        toast("Template has no layout")
+                        return@withContext
+                    }
+                    // Apply layout to canvas
+                    blocks.clear()
+                    val widgets = layout.optJSONArray("widgets") ?: JSONArray()
+                    for (i in 0 until widgets.length()) {
+                        val w = widgets.getJSONObject(i)
+                        val props = mutableMapOf<String, String>()
+                        val pObj = w.optJSONObject("props") ?: JSONObject()
+                        val keys = pObj.keys()
+                        while (keys.hasNext()) {
+                            val k = keys.next()
+                            props[k] = pObj.optString(k, "")
+                        }
+                        blocks.add(BuilderBlock(w.optString("id", ""), w.optString("type", "richtext"), props))
+                    }
+                    selectedIndex = if (blocks.isNotEmpty()) 0 else -1
+                    rebuildUi()
+                    toast(getString(R.string.builder_template_saved))
+                } catch (e: Exception) {
+                    toast("Failed to apply template: ${e.message}")
+                }
+            }
+        }
+    }
+
+    private fun deleteTemplateFromServer(templateId: String) {
+        lifecycleScope.launch {
+            val res = withContext(Dispatchers.IO) {
+                AdminPanelManager.deleteBuilderTemplate(this@BuilderActivity, templateId)
+            }
+            withContext(Dispatchers.Main) {
+                if (res.isSuccess) {
+                    toast(getString(R.string.builder_template_deleted))
+                } else {
+                    toast(res.exceptionOrNull()?.message ?: "Template delete failed")
                 }
             }
         }

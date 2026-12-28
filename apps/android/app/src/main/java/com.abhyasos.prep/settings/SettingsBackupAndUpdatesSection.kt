@@ -55,6 +55,30 @@ internal fun SettingsActivity.setupBackupStorageCard() {
             }
         }
     }
+    binding.cardBackupStorage.btnTriggerDbBackup.setOnClickListener {
+        runUiSafely("Trigger DB backup") {
+            lifecycleScope.launch {
+                val result = AdminPanelManager.triggerBackup(hostActivity)
+                when (result) {
+                    is kotlinx.coroutines.Result.Success -> {
+                        Toast.makeText(hostActivity, hostActivity.getString(R.string.backup_toast_triggered), Toast.LENGTH_LONG).show()
+                        refreshBackupStatus(hostActivity)
+                    }
+                    is kotlinx.coroutines.Result.Failure -> {
+                        Log.e("SettingsActivity", "DB backup trigger failed", result.exception)
+                        Toast.makeText(hostActivity, hostActivity.getString(R.string.backup_toast_failed), Toast.LENGTH_LONG).show()
+                    }
+                }
+            }
+        }
+    }
+    binding.cardBackupStorage.btnRefreshBackupStatus.setOnClickListener {
+        runUiSafely("Refresh backup status") {
+            refreshBackupStatus(hostActivity)
+        }
+    }
+    refreshBackupStatus(hostActivity)
+
     binding.cardBackupStorage.btnResetAnalytics.setOnClickListener {
         runUiSafely("Reset analytics") {
             MaterialAlertDialogBuilder(this)
@@ -85,6 +109,41 @@ internal fun SettingsActivity.setupBackupStorageCard() {
     }
     updateStorageUsage()
 }
+
+
+/** Phase 10.4: Refresh DB backup status from GET /api/v1/backup/status. */
+internal fun SettingsActivity.refreshBackupStatus(hostActivity: SettingsActivity) {
+    lifecycleScope.launch {
+        val result = AdminPanelManager.fetchBackupStatus(hostActivity)
+        when (result) {
+            is kotlinx.coroutines.Result.Success -> {
+                val b = result.data
+                val label = when (b.status) {
+                    "ok" -> hostActivity.getString(R.string.backup_status_ok)
+                    "failed" -> hostActivity.getString(R.string.backup_status_failed)
+                    "running" -> hostActivity.getString(R.string.backup_status_running)
+                    else -> hostActivity.getString(R.string.backup_status_never)
+                }
+                val detail = buildString {
+                    append(label)
+                    if (b.recoveryTimeMs != null) append(" • recovery ${b.recoveryTimeMs} ms")
+                    if (b.integrityCheck != null) append(" • integrity ${b.integrityCheck}")
+                    if (b.encrypted == true) append(" • encrypted")
+                    if (b.path != null) append(" • ${b.path}")
+                }
+                if (!hostActivity.isFinishing && !hostActivity.isDestroyed) {
+                    hostActivity.runOnUiThread {
+                        hostActivity.binding.cardBackupStorage.tvBackupStatus.text = detail
+                    }
+                }
+            }
+            is kotlinx.coroutines.Result.Failure -> {
+                Log.e("SettingsActivity", "Backup status fetch failed", result.exception)
+            }
+        }
+    }
+}
+
 
 @RequiresApi(Build.VERSION_CODES.Q)
 

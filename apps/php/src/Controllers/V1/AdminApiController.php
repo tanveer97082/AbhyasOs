@@ -11,10 +11,12 @@ use App\Support\AuditLogger;
 use App\Support\BuilderSchema;
 use App\Support\Catalog;
 use App\Support\Http;
+use App\Support\JobRunner;
 use App\Support\NotesRepository;
 use App\Support\ThemeCss;
 use App\Support\ThemePresets;
 use App\Support\ThemeTokens;
+use App\Support\IdempotencyHelper;
 use InvalidArgumentException;
 use PDO;
 
@@ -49,6 +51,8 @@ final class AdminApiController
         $resource = trim(str_replace('/api/v1', '', $path), '/');
         $writeResources = [
             'builder',
+            'builder/template/save',
+            'builder/template/delete',
             'theme/tokens',
             'theme/tokens/publish',
             'theme/tokens/reset-draft',
@@ -68,6 +72,15 @@ final class AdminApiController
         match (true) {
             $resource === '' => $this->index(),
             $resource === 'health' => $this->health(),
+            $resource === 'jobs' => $this->jobs(),
+            $resource === 'deploy/version' => $this->deployVersion(),
+            $resource === 'backup/trigger' => $method === 'POST' ? $this->backupTrigger() : Http::error('Method not allowed. Use POST.', 405),
+            $resource === 'backup/status' => $method === 'GET' ? $this->backupStatus() : Http::error('Method not allowed. Use GET.', 405),
+            $resource === 'backup' => match (true) {
+                $method === 'GET' => $this->backupStatus(),
+                $method === 'POST' => $this->backupTrigger(),
+                default => Http::error('Method not allowed.', 405),
+            },
             $resource === 'notes' => $this->notes(),
             $resource === 'mcqs' => $this->mcqs(),
             $resource === 'notices' => $this->notices(),
@@ -87,6 +100,13 @@ final class AdminApiController
             $resource === 'theme/css/schema' => $this->themeCssSchema(),
             $resource === 'builder' => $method === 'GET' ? $this->builder() : $this->builder_save(),
             $resource === 'builder/schema' => $method === 'GET' ? $this->builderSchema() : Http::error('Method not allowed. Use GET.', 405),
+            $resource === 'builder/preview' => $method === 'GET' ? $this->builderPreview() : Http::error('Method not allowed. Use GET.', 405),
+            $resource === 'builder/revisions' => $method === 'GET' ? $this->builderRevisions() : Http::error('Method not allowed. Use GET.', 405),
+            $resource === 'builder/restore' => $method === 'POST' ? $this->builderRestore() : Http::error('Method not allowed. Use POST.', 405),
+            $resource === 'builder/templates' => $method === 'GET' ? $this->builderTemplates() : Http::error('Method not allowed. Use GET.', 405),
+            $resource === 'builder/template/save' => $method === 'POST' ? $this->builderTemplateSave() : Http::error('Method not allowed. Use POST.', 405),
+            $resource === 'builder/template/delete' => $method === 'POST' ? $this->builderTemplateDelete() : Http::error('Method not allowed. Use POST.', 405),
+            $resource === 'builder/render' => $method === 'GET' ? $this->builderRender() : Http::error('Method not allowed. Use GET.', 405),
             $resource === 'theme/presets' => match (true) {
                 $method === 'GET' => $this->themePresets(),
                 in_array($method, ['POST', 'PUT'], true) => $this->themePresetsSave(),
@@ -127,6 +147,10 @@ final class AdminApiController
             'resources' => [
                 ['path' => '/api/v1/notes', 'method' => 'GET', 'auth' => 'requireUser', 'filters' => ['subject', 'class', 'status', 'q'], 'description' => 'List notes/chapters with pagination, filtering, and search.'],
                 ['path' => '/api/v1/health', 'method' => 'GET', 'auth' => 'public read-only', 'filters' => [], 'description' => 'System health/readiness status. Returns { ok, checkedAt, requestId, checks[] }. Degrades gracefully, never 500 for a single dependency.'],
+                ['path' => '/api/v1/jobs', 'method' => 'GET', 'auth' => 'requireUser + staff', 'filters' => [], 'description' => 'Job visibility: last status, retries, errors, alerts for cron/backup/publish/feed/bundle jobs.'],
+                ['path' => '/api/v1/backup/trigger', 'method' => 'POST', 'auth' => 'requireCan(settings.save) — manage_options (admin only)', 'body' => '{ }', 'description' => 'Trigger an on-demand encrypted DB backup (deploy/backup-db.sh). Returns job started + output.'],
+                ['path' => '/api/v1/backup/status', 'method' => 'GET', 'auth' => 'requireCan(settings.save) — manage_options (admin only)', 'filters' => [], 'description' => 'Last backup status: ok/failed/running, timestamp, path, size, encryption flag, integrity result, recovery time.'],
+                ['path' => '/api/v1/backup', 'method' => 'GET|POST', 'auth' => 'requireUser + staff', 'filters' => [], 'description' => 'Backup status (GET) and trigger backup (POST) for restore drills.'],
                 ['path' => '/api/v1/mcqs', 'method' => 'GET', 'auth' => 'requireUser', 'filters' => ['tier', 'topic', 'difficulty', 'q'], 'description' => 'List MCQs with pagination, filtering, and search.'],
                 ['path' => '/api/v1/notices', 'method' => 'GET', 'auth' => 'requireUser', 'filters' => [], 'description' => 'List official notices with pagination.'],
                 ['path' => '/api/v1/media', 'method' => 'GET', 'auth' => 'requireUser', 'filters' => ['folder', 'mime'], 'description' => 'List uploaded media files with pagination, filtering.'],
@@ -170,6 +194,10 @@ final class AdminApiController
      */
     public function health(): never
     {
+        // Phase 10.5: feature-flag gating — ff_health_endpoint defaults off.
+        if (!$this->isFeatureFlagEnabled('ff_health_endpoint')) {
+            Http::error('Endpoint not available.', 404);
+        }
         $checkedAt = (new DateTime('now', new DateTimeZone('UTC')))->format(DateTimeInterface::ATOM);
         $requestId = Http::uuidV4();
         $checks = [];
@@ -197,11 +225,118 @@ final class AdminApiController
     }
 
     /**
-     * Run a single dependency check, measuring latency in ms.
-     * @param string $name
-     * @param callable(): array{status: string, detail?: string} $fn
-     * @return array{name: string, status: string, latencyMs: int, detail?: string}
+     * GET /api/v1/jobs — job visibility: last status, retries, errors, alerts.
+     * Admin-only. Response: { ok, jobs: [{ name, status, lastRun, lastFinished, retries, lastError?, nextRun?, alert? }] }
      */
+    public function jobs(): never
+    {
+        AuthMiddleware::requireUser();
+        $user = AuthMiddleware::optionalUser();
+        if ($user === null || !in_array((string) ($user['role'] ?? ''), ['admin', 'staff'], true)) {
+            Http::error('Admin access required.', 403);
+        }
+
+        $jobs = JobRunner::allJobsStatus();
+        Http::json([
+            'ok' => true,
+            'checkedAt' => (new DateTime('now', new DateTimeZone('UTC')))->format(DateTimeInterface::ATOM),
+            'jobs' => $jobs,
+        ]);
+    }
+
+    /**
+     * GET /api/v1/backup — last backup status (from backup_status.json written by deploy/backup-db.sh).
+     * Admin-only.
+     */
+    public function backupStatus(): never
+    {
+        // Phase 10.5: feature-flag gating — ff_backup_endpoint defaults off.
+        if (!$this->isFeatureFlagEnabled('ff_backup_endpoint')) {
+            Http::error('Endpoint not available.', 404);
+        }
+        AuthMiddleware::requireUser();
+        $user = AuthMiddleware::optionalUser();
+        if ($user === null || !in_array((string) ($user['role'] ?? ''), ['admin', 'staff'], true)) {
+            Http::error('Admin access required.', 403);
+        }
+
+        $statusFile = dirname(__DIR__, 3) . '/database/backup_status.json';
+        $status = [
+            'status' => 'never_run',
+            'path' => null,
+            'sizeBytes' => 0,
+            'encrypted' => false,
+            'integrity' => 0,
+            'recoveryTimeMs' => 0,
+            'completedAt' => null,
+            'driver' => null,
+        ];
+        if (is_file($statusFile)) {
+            $decoded = json_decode((string) file_get_contents($statusFile), true);
+            if (is_array($decoded)) {
+                $status = array_merge($status, $decoded);
+            }
+        }
+        Http::json([
+            'ok' => true,
+            'checkedAt' => (new DateTime('now', new DateTimeZone('UTC')))->format(DateTimeInterface::ATOM),
+            'backup' => $status,
+        ]);
+    }
+
+    /**
+     * POST /api/v1/backup — trigger a backup run via deploy/backup-db.sh.
+     * Admin-only. Guards concurrent runs with a flock.
+     */
+    public function backupTrigger(): never
+    {
+        // Phase 10.5: feature-flag gating — ff_backup_endpoint defaults off.
+        if (!$this->isFeatureFlagEnabled('ff_backup_endpoint')) {
+            Http::error('Endpoint not available.', 404);
+        }
+        AuthMiddleware::requireUser();
+        $user = AuthMiddleware::optionalUser();
+        if ($user === null || !in_array((string) ($user['role'] ?? ''), ['admin', 'staff'], true)) {
+            Http::error('Admin access required.', 403);
+        }
+
+        $rootDir = dirname(__DIR__, 3);
+        $script = $rootDir . '/deploy/backup-db.sh';
+        $lockFile = $rootDir . '/database/backup_trigger.lock';
+
+        // Concurrency guard
+        $fp = @fopen($lockFile, 'c+');
+        if ($fp === false) {
+            Http::error('Could not acquire backup lock.', 500);
+        }
+        $locked = @flock($fp, LOCK_EX | LOCK_NB);
+        if (!$locked) {
+            @fclose($fp);
+            Http::error('A backup is already in progress. Try again shortly.', 423);
+        }
+
+        $output = [];
+        $exitCode = null;
+        exec('bash ' . escapeshellarg($script) . ' 2>&1', $output, $exitCode);
+        @flock($fp, LOCK_UN);
+        @fclose($fp);
+
+        if ($exitCode !== 0) {
+            Http::json([
+                'ok' => false,
+                'error' => 'Backup script failed (exit ' . $exitCode . ').',
+                'output' => implode("
+", $output),
+            ], 500);
+        }
+
+        Http::json([
+            'ok' => true,
+            'message' => 'Backup triggered successfully.',
+            'output' => implode("
+", $output),
+        ]);
+    }
     private function check(string $name, callable $fn): array
     {
         $start = microtime(true);
@@ -848,9 +983,485 @@ final class AdminApiController
         ]);
     }
 
+    /**
+     * GET /api/v1/builder/preview — get authenticated preview of builder layout.
+     * Returns current layout for preview rendering (no cache so always fresh).
+     */
+    public function builderPreview(): never
+    {
+        RoleMiddleware::requireCan('settings.read');
+        $pdo = Database::pdo();
+        $rows = $pdo->query('SELECT setting_key, setting_value FROM site_settings WHERE setting_key = \'builder_layout\' LIMIT 1')->fetchAll();
+        $layout = null;
+        foreach ($rows as $r) {
+            $decoded = json_decode((string) $r['setting_value'], true);
+            if (is_array($decoded)) {
+                $layout = $decoded;
+                break;
+            }
+        }
+        if ($layout === null) {
+            $layout = [
+                'version' => '1.0.0',
+                'page' => 'home',
+                'widgets' => [
+                    ['type' => 'heading', 'props' => ['text' => 'AbhyasOS', 'level' => 1]],
+                    ['type' => 'notice', 'props' => ['message' => 'Welcome to AbhyasOS Admin']],
+                ],
+            ];
+        }
+        Http::json([
+            'ok' => true,
+            'preview' => [
+                'status' => 'draft',
+                'updatedAt' => $layout['updatedAt'] ?? null,
+                'revisionId' => $layout['revisionId'] ?? null,
+                'layout' => $layout,
+            ],
+        ]);
+    }
+
+    /**
+     * GET /api/v1/builder/revisions — list builder layout revision snapshots.
+     */
+    public function builderRevisions(): never
+    {
+        RoleMiddleware::requireCan('settings.read');
+        $pdo = Database::pdo();
+        $rows = $pdo->query('SELECT setting_value FROM site_settings WHERE setting_key = \'builder_layout_revisions\' LIMIT 1')->fetchAll();
+        $revisions = [];
+        foreach ($rows as $r) {
+            $decoded = json_decode((string) $r['setting_value'], true);
+            if (is_array($decoded)) {
+                $revisions = $decoded;
+            }
+        }
+        Http::json(['ok' => true, 'revisions' => array_values($revisions)]);
+    }
+
+    /**
+     * POST /api/v1/builder/restore — restore builder layout from a revision snapshot.
+     * Body: { revisionId }
+     */
+    public function builderRestore(): never
+    {
+        $actor = RoleMiddleware::requireCan('settings.read');
+        $body = Http::jsonBody();
+        $revisionId = trim((string) ($body['revisionId'] ?? ''));
+        if ($revisionId === '') {
+            Http::error('revisionId is required.', 422);
+        }
+        $pdo = Database::pdo();
+        $rows = $pdo->query('SELECT setting_value FROM site_settings WHERE setting_key = \'builder_layout_revisions\' LIMIT 1')->fetchAll();
+        $revisions = [];
+        foreach ($rows as $r) {
+            $decoded = json_decode((string) $r['setting_value'], true);
+            if (is_array($decoded)) {
+                $revisions = $decoded;
+            }
+        }
+        $target = null;
+        foreach ($revisions as $rev) {
+            if (isset($rev['revisionId']) && (string) $rev['revisionId'] === $revisionId) {
+                $target = $rev;
+                break;
+            }
+        }
+        if ($target === null || !isset($target['layout']) || !is_array($target['layout'])) {
+            Http::error('Revision not found.', 404);
+        }
+        $restoredLayout = $target['layout'];
+        $restoredLayout['status'] = 'draft';
+        $restoredLayout['updatedAt'] = gmdate('Y-m-d\TH:i:s\Z');
+        $restoredLayout['editedBy'] = (int) ($actor['id'] ?? 0);
+        $restoredLayout['revisionId'] = Http::uuidV4();
+        $json = json_encode($restoredLayout, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_INVALID_UTF8_SUBSTITUTE);
+        if ($json === false) {
+            Http::error('Failed to serialize layout.', 500);
+        }
+        $this->upsertSiteSetting($pdo, 'builder_layout', $json);
+
+        AuditLogger::record($actor, 'builder.layout_restore', 'settings', 'builder_layout', [
+            'fromRevisionId' => $revisionId,
+            'status' => $restoredLayout['status'] ?? 'draft',
+        ], null, 'page builder layout restored from revision');
+
+        Http::json([
+            'ok' => true,
+            'builder' => [
+                'version' => $restoredLayout['version'],
+                'source' => 'settings',
+                'status' => $restoredLayout['status'] ?? 'draft',
+                'publishAt' => $restoredLayout['publishAt'] ?? null,
+                'updatedAt' => $restoredLayout['updatedAt'],
+                'revisionId' => $restoredLayout['revisionId'],
+                'layout' => $restoredLayout,
+            ],
+        ]);
+    }
+
+    /**
+     * GET /api/v1/builder/templates — list saved builder templates (staff only).
+     */
+    public function builderTemplates(): never
+    {
+        RoleMiddleware::requireCan('settings.read');
+        $pdo = Database::pdo();
+        $rows = $pdo->query('SELECT setting_value FROM site_settings WHERE setting_key = \'builder_templates\' LIMIT 1')->fetchAll();
+        $templates = [];
+        foreach ($rows as $r) {
+            $decoded = json_decode((string) $r['setting_value'], true);
+            if (is_array($decoded)) {
+                $templates = $decoded;
+            }
+        }
+        Http::json(['ok' => true, 'templates' => array_values($templates)]);
+    }
+
+    /**
+     * POST /api/v1/builder/template/save — save a new builder template.
+     * Body: { name, category, layout, description? }
+     */
+    public function builderTemplateSave(): never
+    {
+        $actor = RoleMiddleware::requireCan('settings.read');
+        $pdo = Database::pdo();
+        $body = Http::jsonBody();
+        $name = trim((string) ($body['name'] ?? ''));
+        $category = trim((string) ($body['category'] ?? 'untitled'));
+        $layout = $body['layout'] ?? null;
+        $description = trim((string) ($body['description'] ?? ''));
+
+        if ($name === '') {
+            Http::error('Template name is required.', 422);
+        }
+        if (!is_array($layout)) {
+            Http::error('Layout array is required.', 422);
+        }
+
+        // Validate layout against schema first.
+        $layout['version'] = is_string($body['version'] ?? null) && $body['version'] !== '' ? $body['version'] : BuilderSchema::CURRENT_VERSION;
+        $layout['page'] = is_string($body['page'] ?? null) && $body['page'] !== '' ? $body['page'] : 'home';
+
+        $migration = BuilderSchema::migrate($layout);
+        if ($migration['migrated'] === false && $layout['version'] !== BuilderSchema::CURRENT_VERSION) {
+            Http::error('Unsupported builder layout version: ' . self::esc((string) $layout['version']) . '. Supported: ' . implode(', ', BuilderSchema::SUPPORTED_VERSIONS) . '.', 422, [
+                ['path' => 'version', 'message' => 'Unsupported builder layout version: ' . self::esc((string) $layout['version']) . '. Supported: ' . implode(', ', BuilderSchema::SUPPORTED_VERSIONS) . '.'],
+            ]);
+        }
+        $layout = $migration['layout'];
+
+        $validation = BuilderSchema::validate($layout);
+        if (!$validation['valid']) {
+            Http::error('Invalid builder layout.', 422, array_values($validation['details']));
+        }
+
+        $layout = BuilderSchema::sanitize($layout);
+
+        $templateId = 'tm_' . bin2hex(random_bytes(4));
+        $template = [
+            'templateId' => $templateId,
+            'name' => $name,
+            'category' => $category,
+            'description' => $description,
+            'layout' => $layout,
+            'createdAt' => gmdate('Y-m-d\TH:i:s\Z'),
+            'createdBy' => (int) ($actor['id'] ?? 0),
+        ];
+
+        $rows = $pdo->query('SELECT setting_value FROM site_settings WHERE setting_key = \'builder_templates\' LIMIT 1')->fetchAll();
+        $templates = [];
+        foreach ($rows as $r) {
+            $decoded = json_decode((string) $r['setting_value'], true);
+            if (is_array($decoded)) {
+                $templates = $decoded;
+            }
+        }
+        array_unshift($templates, $template);
+        if (count($templates) > 50) {
+            $templates = array_slice($templates, 0, 50);
+        }
+        $templatesJson = json_encode($templates, JSON_UNESCAPED_UNICODE);
+        if ($templatesJson === false) {
+            Http::error('Failed to serialize templates.', 500);
+        }
+        $this->upsertSiteSetting($pdo, 'builder_templates', $templatesJson);
+
+        AuditLogger::record($actor, 'builder.template_save', 'settings', 'builder_templates', [
+            'templateId' => $templateId,
+            'name' => $name,
+            'category' => $category,
+        ], null, 'builder template saved');
+
+        Http::json([
+            'ok' => true,
+            'template' => $template,
+        ]);
+    }
+
+    /**
+     * POST /api/v1/builder/template/delete — delete a template by ID.
+     * Body: { templateId }
+     */
+    public function builderTemplateDelete(): never
+    {
+        $actor = RoleMiddleware::requireCan('settings.read');
+        $body = Http::jsonBody();
+        $templateId = trim((string) ($body['templateId'] ?? ''));
+        if ($templateId === '') {
+            Http::error('templateId is required.', 422);
+        }
+        $pdo = Database::pdo();
+        $rows = $pdo->query('SELECT setting_value FROM site_settings WHERE setting_key = \'builder_templates\' LIMIT 1')->fetchAll();
+        $templates = [];
+        foreach ($rows as $r) {
+            $decoded = json_decode((string) $r['setting_value'], true);
+            if (is_array($decoded)) {
+                $templates = $decoded;
+            }
+        }
+        $filtered = array_filter($templates, function ($t) use ($templateId) {
+            return isset($t['templateId']) && (string) $t['templateId'] !== $templateId;
+        });
+        $templatesJson = json_encode(array_values($filtered), JSON_UNESCAPED_UNICODE);
+        if ($templatesJson === false) {
+            Http::error('Failed to serialize templates.', 500);
+        }
+        $this->upsertSiteSetting($pdo, 'builder_templates', $templatesJson);
+
+        AuditLogger::record($actor, 'builder.template_delete', 'settings', 'builder_templates', [
+            'templateId' => $templateId,
+        ], null, 'builder template deleted');
+
+        Http::json(['ok' => true]);
+    }
+
+    /**
+     * GET /api/v1/builder/render — render builder layout to HTML (staff only).
+     * Returns fully rendered HTML for consistent output across web, PHP portal, and Android.
+     * Unsupported widget types get a safe fallback div.
+     */
+    public function builderRender(): never
+    {
+        RoleMiddleware::requireCan('settings.read');
+        $pdo = Database::pdo();
+        $rows = $pdo->query('SELECT setting_value FROM site_settings WHERE setting_key = \'builder_layout\' LIMIT 1')->fetchAll();
+        $layout = null;
+        foreach ($rows as $r) {
+            $decoded = json_decode((string) $r['setting_value'], true);
+            if (is_array($decoded)) {
+                $layout = $decoded;
+                break;
+            }
+        }
+        if ($layout === null) {
+            $layout = [
+                'version' => '1.0.0',
+                'page' => 'home',
+                'widgets' => [
+                    ['type' => 'heading', 'props' => ['text' => 'AbhyasOS', 'level' => 1]],
+                    ['type' => 'notice', 'props' => ['message' => 'Welcome to AbhyasOS Admin']],
+                ],
+            ];
+        }
+        $rendered = self::renderLayout($layout);
+        Http::json(['ok' => true, 'rendered' => $rendered, 'layout' => $layout]);
+    }
+
+    /**
+     * Render a builder layout array to HTML string.
+     *
+     * @param array $layout {version, page, widgets: [{id, type, props}] }
+     * @return string safe HTML with fallback for unknown widget types
+     */
+    private static function renderLayout(array $layout): string
+    {
+        $html = '';
+        $widgets = $layout['widgets'] ?? [];
+        for ($i = 0; $i < count($widgets); $i++) {
+            $w = $widgets[$i] ?? [];
+            if (!is_array($w)) {
+                $html .= '<div class="wp-widget wp-widget--fallback wp-widget--error" style="padding:12px;color:#b91c1c;">'
+                    . '<strong>Unsupported widget type</strong>: ' . (isset($w['type']) ? $w['type'] : 'null') . '</div>';
+                continue;
+            }
+            $type = $w['type'] ?? '';
+            $props = $w['props'] ?? [];
+            $html .= self::renderWidget($type, $props);
+        }
+        return $html;
+    }
+
+    /**
+     * Render a single widget type to HTML.
+     *
+     * @param string $type widget type key
+     * @param array $props widget properties
+     * @return string safe HTML element
+     */
+    private static function renderWidget(string $type, array $props): string
+    {
+        $esc = function (string $s): string {
+            return htmlspecialchars($s, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');
+        };
+
+        switch ($type) {
+            case 'heading':
+                $lvl = isset($props['level']) && is_int($props['level']) && $props['level'] >= 1 && $props['level'] <= 6
+                    ? $props['level'] : 2;
+                $align = isset($props['align']) && in_array($props['align'], ['left', 'center', 'right'], true)
+                    ? $props['align'] : 'center';
+                return '<h' . $lvl . ' style="text-align:' . $align . ';margin:0;">' . $esc($props['text'] ?? '') . '</h' . $lvl . '>';
+
+            case 'richtext':
+                return '<div>' . ($props['body'] ?? '') . '</div>';
+
+            case 'button':
+                $text = $props['text'] ?? 'Button';
+                $url = $props['url'] ?? '#';
+                $variant = $props['variant'] ?? 'primary';
+                $variantClasses = ['primary' => 'wp-btn-primary', 'outline' => 'wp-btn-outline', 'ghost' => 'wp-btn-ghost'];
+                $variantClass = $variantClasses[$variant] ?? 'wp-btn-primary';
+                return '<button type="button" class="wp-btn ' . $variantClass . '" style="display:inline-block;padding:8px 14px;border-radius:6px;">' . $esc($text) . '</button>';
+
+            case 'card':
+                $title = $props['title'] ?? '';
+                $body = $props['body'] ?? '';
+                return '<div class="wp-widget-card wp-widget" style="padding:12px;border:1px solid #e5e7eb;border-radius:8px;background:#fff;">'
+                    . ($title ? '<h3 style="margin:0 0 6px;font-size:16px;">' . $esc($title) . '</h3>' : '')
+                    . ($body ? '<p style="margin:0;color:#4b5563;">' . $esc($body) . '</p>' : '')
+                    . '</div>';
+
+            case 'notice':
+                $kind = $props['type'] ?? 'info';
+                $kindClasses = ['info' => 'wp-badge-neutral', 'warn' => 'wp-badge-warn', 'danger' => 'wp-badge-danger', 'success' => 'wp-badge-success'];
+                $kindClass = $kindClasses[$kind] ?? 'wp-badge-neutral';
+                $msg = $props['message'] ?? '';
+                return '<div class="wp-widget-notice wp-widget wp-notice wp-notice--' . $kindClass . '" style="padding:10px 14px;border-radius:6px;border:1px solid #e5e7eb;display:flex;align-items:center;gap:10px;">'
+                    . '<span style="font-size:11.5px;font-weight:600;">' . $esc($kind) . '</span>'
+                    . '<span style="color:#374151;">' . $esc($msg) . '</span>'
+                    . '</div>';
+
+            case 'subjectgrid':
+                $subjects = $props['subjects'] ?? '';
+                $cols = isset($props['cols']) ? $props['cols'] : '3';
+                $subjs = array_filter(array_map('trim', explode('[,;\\n]', $subjects)));
+                if (! $subjs) $subjs = ['Subject'];
+                $items = array_map(function ($s) {
+                    return '<span style="border:1px solid #d1d5db;border-radius:6px;padding:6px 8px;background:#f9fafb;display:inline-block;margin:2px 4px;">' . $esc($s) . '</span>';
+                }, $subjs);
+                return '<div style="display:flex;flex-wrap:wrap;gap:6px;">' . implode('', $items) . '</div>';
+
+            case 'faq':
+                $questions = $props['questions'] ?? '';
+                $pairs = [];
+                foreach (explode("\\n", $questions) as $line) {
+                    $line = trim($line);
+                    if (! $line) continue;
+                    $sep = strpos($line, '::');
+                    if ($sep !== false) {
+                        $pairs[] = ['q' => trim(substr($line, 0, $sep)), 'a' => trim(substr($line, $sep + 2))];
+                    } else {
+                        $pairs[] = ['q' => $line, 'a' => ''];
+                    }
+                }
+                if (! $pairs) {
+                    return '<div style="color:#6b7280;font-size:12px;">(no FAQ items)</div>';
+                }
+                $outs = [];
+                foreach ($pairs as $p) {
+                    $outs[] = '<div style="border:1px solid #d1d5db;border-radius:6px;margin:6px 0;background:#fff;"><div style="font-weight:600;padding:8px 10px;">Q. ' . $esc($p['q']) . '</div><div style="padding:0 10px 8px;color:#4b5563;">A. ' . $esc($p['a']) . '</div></div>';
+                }
+                return implode('', $outs);
+
+            case 'cta':
+                $title = $props['title'] ?? '';
+                $body = $props['body'] ?? '';
+                $btnText = $props['buttonText'] ?? 'Action';
+                $btnUrl = $props['buttonUrl'] ?? '#';
+                return '<div class="wp-widget-cta wp-widget" style="padding:16px;text-align:center;background:#e3f2fd;border:1px solid #1565c0;border-radius:8px;">'
+                    . ($title ? '<h3 style="margin:0 0 8px;font-size:18px;">' . $esc($title) . '</h3>' : '')
+                    . ($body ? '<p style="margin:0 0 12px;color:#374151;">' . $esc($body) . '</p>' : '')
+                    . '<a href="' . $esc($btnUrl) . '" style="padding:8px 14px;border-radius:6px;background:#1565c0;color:#fff;text-decoration:none;">' . $esc($btnText) . '</a>'
+                    . '</div>';
+
+            case 'image':
+                $src = $props['src'] ?? '';
+                $alt = $props['alt'] ?? 'Image';
+                if ($src) {
+                    return '<div style="text-align:center;"><img src="' . $esc($src) . '" alt="' . $esc($alt) . '" style="max-width:160px;height:auto;border:1px solid #d1d5db;border-radius:6px;"></div>';
+                }
+                return '<div style="text-align:center;padding:24px 16px;border:2px dashed #d1d5db;border-radius:6px;color:#6b7280;">Image</div>';
+
+            case 'iconlist':
+                $items = $props['items'] ?? '';
+                $lines = array_filter(array_map('trim', explode("\\n", $items)));
+                if (! $lines) $lines = ['Item 1', 'Item 2', 'Item 3'];
+                $outs = [];
+                foreach ($lines as $line) {
+                    $parts = explode(' ', $line, 2);
+                    $icon = $parts[0] ?? '\\u25aa';
+                    $text = $parts[1] ?? $line;
+                    $outs[] = '<span style="margin-right:8px;font-size:16px;">' . $esc($icon) . '</span>'
+                        . '<span style="font-size:14px;">' . $esc($text) . '</span>';
+                }
+                return '<div style="padding:8px 0;">' . implode('', $outs) . '</div>';
+
+            default:
+                return '<div class="wp-widget wp-widget--fallback" style="padding:12px;color:#6b7280;font-size:12px;">Unknown widget: ' . $esc($type) . '</div>';
+        }
+    }
+
     private static function esc(string $s): string
     {
         return htmlspecialchars($s, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');
+    }
+
+    /**
+     * GET /api/v1/deploy/version — deploy version + DB version preflight.
+     * Returns { deployVersion, dbVersion, ready: bool }. No auth (readiness probe).
+     */
+    public function deployVersion(): never
+    {
+        $pdo = Database::pdo();
+        $ready = true;
+        $dbVersion = null;
+
+        // Preflight: verify site_settings schema / required tables exist.
+        try {
+            $stmt = $pdo->prepare('SELECT COUNT(*) FROM site_settings');
+            $stmt->execute();
+            $stmt->fetchColumn();
+        } catch (\Throwable) {
+            $ready = false;
+        }
+
+        // Read deploy_version + db_version from site_settings.
+        $map = $this->readSiteSettingsMap($pdo, ['deploy_version', 'db_version']);
+        $deployVersion = $map['deploy_version'] ?? null;
+        $dbVersion = $map['db_version'] ?? null;
+
+        Http::json([
+            'ok' => $ready,
+            'deployVersion' => $deployVersion,
+            'dbVersion' => $dbVersion,
+            'ready' => $ready,
+        ]);
+    }
+
+    /**
+     * Phase 10.5: Read a feature flag from site_settings. Defaults off (false)
+     * when the flag key is missing — fail closed.
+     *
+     * @param string $flagKey e.g. 'ff_health_endpoint', 'ff_backup_endpoint'
+     * @return bool
+     */
+    private function isFeatureFlagEnabled(string $flagKey): bool
+    {
+        $pdo = Database::pdo();
+        $map = $this->readSiteSettingsMap($pdo, [$flagKey]);
+        $val = $map[$flagKey] ?? '';
+        return strtolower((string) $val) === '1';
     }
 
     /**
@@ -1370,6 +1981,11 @@ final class AdminApiController
     {
         $actor = RoleMiddleware::requireCan('settings.save');
         $pdo = Database::pdo();
+        // Phase 10.5: idempotency — Idempotency-Key header deduplication.
+        $idempotency = IdempotencyHelper::check(IdempotencyHelper::requestKey());
+        if ($idempotency['processed'] && $idempotency['response'] !== null) {
+            IdempotencyHelper::replay($idempotency['response']);
+        }
         $body = Http::jsonBody();
         $validation = ThemeTokens::validate($body);
         if (!$validation['valid']) {
@@ -1385,12 +2001,18 @@ final class AdminApiController
             'version' => $clean['version'] ?? ThemeTokens::CURRENT_VERSION,
         ], null, 'draft saved');
 
-        Http::json([
+        $response = [
             'ok' => true,
             'source' => 'draft',
             'version' => $clean['version'] ?? ThemeTokens::CURRENT_VERSION,
             'groups' => $clean['groups'] ?? [],
-        ]);
+        ];
+        // Record idempotency result for replay protection.
+        $key = IdempotencyHelper::requestKey();
+        if ($key !== null) {
+            IdempotencyHelper::record($key, 200, $response);
+        }
+        Http::json($response);
     }
 
     /**

@@ -871,7 +871,7 @@ internal fun SettingsActivity.showMasterOwnerControlPanel() {
     }
     val secIdleInput = android.widget.EditText(this).apply {
         inputType = android.text.InputType.TYPE_CLASS_NUMBER
-        text = "30"
+        setText("30")
         setWidth((80 * dp).toInt())
         setTextSize(android.util.TypedValue.COMPLEX_UNIT_SP, 15f)
         setMinHeight((40 * dp).toInt())
@@ -936,7 +936,7 @@ internal fun SettingsActivity.showMasterOwnerControlPanel() {
         val idleRes = AdminPanelManager.fetchStaffIdleTimeout(hostActivity)
         if (idleRes.isSuccess) {
             val mins = idleRes.getOrNull() ?: 30
-            secIdleInput.text = mins.toString()
+            secIdleInput.setText(mins.toString())
             // Cache for local idle-timeout enforcement
             val prefs = AppPreferences.prefs(hostActivity)
             val existing = runCatching { org.json.JSONObject(prefs.getString("app_config_auth_settings_v1", "{}").orEmpty()) }.getOrDefault(org.json.JSONObject())
@@ -1287,7 +1287,7 @@ internal fun SettingsActivity.showMasterOwnerControlPanel() {
                             setPadding(0, (6 * dp).toInt(), 0, (6 * dp).toInt())
                         }
                         val title = android.widget.TextView(hostActivity).apply {
-                            text = "${e.domain} · ${e.table}${e.column.takeIf { it.isNotBlank() }?.let { ".${it}" } ?: ""} — ${e.dataCategory} ${if (e.pii) "⚠ PII" else ""}"
+                            text = "${e.domain} · ${e.table}${e.column?.takeIf { it.isNotBlank() }?.let { ".${it}" } ?: ""} — ${e.dataCategory} ${if (e.pii) "⚠ PII" else ""}"
                             textSize = 14f
                             setTypeface(null, android.graphics.Typeface.BOLD)
                         }
@@ -1320,7 +1320,7 @@ internal fun SettingsActivity.showMasterOwnerControlPanel() {
         val etColumn = EditText(this).apply { hint = "Column (optional)"; setTextSize(TypedValue.COMPLEX_UNIT_SP, 16f); setMinHeight(((48.0f * dp).toInt()).coerceAtLeast(16)) }
         val etCategory = EditText(this).apply { hint = "Data category (e.g. identity, contact, academic)"; setTextSize(TypedValue.COMPLEX_UNIT_SP, 16f); setMinHeight(((48.0f * dp).toInt()).coerceAtLeast(16)) }
         val cbPii = android.widget.CheckBox(this).apply { text = "PII / sensitive"; textSize = 15f }
-        val etRetention = EditText(this).apply { hint = "Retention days (0 = indefinite)"; inputType = InputType.TYPE_CLASS_NUMBER; text = "0"; setTextSize(TypedValue.COMPLEX_UNIT_SP, 16f); setMinHeight(((48.0f * dp).toInt()).coerceAtLeast(16)) }
+        val etRetention = EditText(this).apply { hint = "Retention days (0 = indefinite)"; inputType = InputType.TYPE_CLASS_NUMBER; setText("0"); setTextSize(TypedValue.COMPLEX_UNIT_SP, 16f); setMinHeight(((48.0f * dp).toInt()).coerceAtLeast(16)) }
         val etBasis = EditText(this).apply { hint = "Lawful basis (consent, contract, legal_obligation, ...)"; setTextSize(TypedValue.COMPLEX_UNIT_SP, 16f); setMinHeight(((48.0f * dp).toInt()).coerceAtLeast(16)) }
         val etId = EditText(this).apply { hint = "Entry ID (optional, leave blank to create)"; setTextSize(TypedValue.COMPLEX_UNIT_SP, 16f); setMinHeight(((48.0f * dp).toInt()).coerceAtLeast(16)) }
         val dlgRoot = android.widget.LinearLayout(this).apply {
@@ -1499,7 +1499,7 @@ internal fun SettingsActivity.showMasterOwnerControlPanel() {
     btnCreateDsar.setOnClickListener {
         val spType = android.widget.Spinner(this).apply {
             adapter = android.widget.ArrayAdapter(this, android.R.layout.simple_spinner_dropdown_item,
-                listOf("export", "correction", "deletion", "restrict"))
+                arrayOf("export", "correction", "deletion", "restrict"))
             contentDescription = "Request type"
         }
         val etSubjectUid = EditText(this).apply { hint = "Subject UID (optional)"; setTextSize(TypedValue.COMPLEX_UNIT_SP, 16f); setMinHeight(((48.0f * dp).toInt()).coerceAtLeast(16)) }
@@ -1733,7 +1733,7 @@ internal fun SettingsActivity.showMasterOwnerControlPanel() {
                             setPadding(0, (6 * dp).toInt(), 0, (6 * dp).toInt())
                         }
                         val title = android.widget.TextView(hostActivity).apply {
-                            text = "${s.name} ${s.secretType.takeIf { it.isNotBlank() }?.let { "($it)" } ?: ""} · ${s.status.orEmpty().ifBlank { "—" }}"
+                            text = "${s.name} ${s.secretType?.takeIf { it.isNotBlank() }?.let { "($it)" } ?: ""} · ${s.status.orEmpty().ifBlank { "—" }}"
                             textSize = 14f
                             setTypeface(null, android.graphics.Typeface.BOLD)
                         }
@@ -1744,7 +1744,7 @@ internal fun SettingsActivity.showMasterOwnerControlPanel() {
                         }
                         row.addView(title)
                         row.addView(detail)
-                        s.note.takeIf { it.isNotBlank() }?.let { note ->
+                        s.note?.takeIf { it.isNotBlank() }?.let { note ->
                             row.addView(android.widget.TextView(hostActivity).apply {
                                 text = "Note: $note"
                                 textSize = 12f
@@ -2018,7 +2018,7 @@ internal fun SettingsActivity.showMasterOwnerControlPanel() {
                             setPadding((10 * dp).toInt(), (6 * dp).toInt(), (10 * dp).toInt(), (6 * dp).toInt())
                         }
                         btnEditInc.setOnClickListener {
-                            openIncidentDialog(inc)
+                            openIncidentDialog(inc, hostActivity, btnLoadIncidents)
                             btnLoadIncidents.performClick()
                         }
                         row.addView(title)
@@ -2041,83 +2041,7 @@ internal fun SettingsActivity.showMasterOwnerControlPanel() {
     }
     root.addView(btnCreateIncident)
     btnCreateIncident.setOnClickListener {
-        openIncidentDialog(null)
-    }
-
-    fun openIncidentDialog(prefill: AdminPanelManager.SecurityIncident?) {
-        val dlgHost = this@showMasterOwnerControlPanel
-        val etIncTitle = EditText(dlgHost).apply {
-            hint = "Incident title (required)"
-            setText(prefill?.title)
-            setTextSize(TypedValue.COMPLEX_UNIT_SP, 16f)
-            setMinHeight(((48.0f * dp).toInt()).coerceAtLeast(16))
-        }
-        val spIncSeverity = android.widget.Spinner(dlgHost).apply {
-            adapter = android.widget.ArrayAdapter(dlgHost, android.R.layout.simple_spinner_dropdown_item,
-                listOf("low", "medium", "high", "critical"))
-            contentDescription = "Severity"
-            prefill?.severity?.let { sev ->
-                setSelection(listOf("low", "medium", "high", "critical").indexOf(sev).coerceAtLeast(0))
-            }
-        }
-        val spIncStatus = android.widget.Spinner(dlgHost).apply {
-            adapter = android.widget.ArrayAdapter(dlgHost, android.R.layout.simple_spinner_dropdown_item,
-                listOf("open", "investigating", "resolved", "closed"))
-            contentDescription = "Status"
-            prefill?.status?.let { st ->
-                setSelection(listOf("open", "investigating", "resolved", "closed").indexOf(st).coerceAtLeast(0))
-            }
-        }
-        val etIncDesc = EditText(dlgHost).apply {
-            hint = "Description"
-            setText(prefill?.description)
-            setTextSize(TypedValue.COMPLEX_UNIT_SP, 16f)
-            setMinHeight(((96.0f * dp).toInt()).coerceAtLeast(48))
-            setMaxLines(6)
-        }
-        val etIncRes = EditText(dlgHost).apply {
-            hint = "Resolution note (optional)"
-            setText(prefill?.resolutionNote)
-            setTextSize(TypedValue.COMPLEX_UNIT_SP, 16f)
-            setMinHeight(((48.0f * dp).toInt()).coerceAtLeast(16))
-        }
-        val dlgRoot = android.widget.LinearLayout(dlgHost).apply {
-            orientation = android.widget.LinearLayout.VERTICAL
-            setPadding((12 * dp).toInt(), (12 * dp).toInt(), (12 * dp).toInt(), (12 * dp).toInt())
-        }
-        listOf(etIncTitle, spIncSeverity, spIncStatus, etIncDesc, etIncRes).forEach { dlgRoot.addView(it) }
-        val spInner = android.widget.ScrollView(dlgHost).apply { addView(dlgRoot) }
-        MaterialAlertDialogBuilder(dlgHost)
-            .setTitle(if (prefill == null) "➕ Create Incident" else "✏️ Edit Incident #${prefill.id ?: "?"}")
-            .setView(spInner)
-            .setNegativeButton("Cancel", null)
-            .setPositiveButton("Save") { _, _ ->
-                val title = etIncTitle.text.toString().trim()
-                if (title.isBlank()) {
-                    Toast.makeText(dlgHost, "Title is required.", Toast.LENGTH_SHORT).show()
-                    return@setPositiveButton
-                }
-                promptReauthAndRun("save incident $title") {
-                    lifecycleScope.launch {
-                        val res = AdminPanelManager.saveSecurityIncident(
-                            dlgHost,
-                            title = title,
-                            severity = spIncSeverity.selectedItem.toString(),
-                            status = spIncStatus.selectedItem.toString(),
-                            description = etIncDesc.text.toString().trim().takeIf { it.isNotBlank() },
-                            resolutionNote = etIncRes.text.toString().trim().takeIf { it.isNotBlank() },
-                            id = prefill?.id,
-                        )
-                        if (res.isSuccess) {
-                            Toast.makeText(dlgHost, "Incident saved.", Toast.LENGTH_SHORT).show()
-                            btnLoadIncidents.performClick()
-                        } else {
-                            Toast.makeText(dlgHost, "Save failed: ${res.exceptionOrNull()?.message}", Toast.LENGTH_SHORT).show()
-                        }
-                    }
-                }
-            }
-            .show()
+        openIncidentDialog(null, hostActivity, btnLoadIncidents)
     }
 
     // ---------- 13.4 Credential revocation ----------
@@ -2278,7 +2202,7 @@ internal fun SettingsActivity.showMasterOwnerControlPanel() {
         val etRetDays = EditText(this).apply {
             inputType = InputType.TYPE_CLASS_NUMBER
             hint = "Retention days (0 = indefinite)"
-            text = "90"
+            setText("90")
             setTextSize(TypedValue.COMPLEX_UNIT_SP, 16f)
             setMinHeight(((48.0f * dp).toInt()).coerceAtLeast(16))
         }
@@ -2663,4 +2587,83 @@ internal fun SettingsActivity.navigateToAdminSection(key: String) {
         "settings" -> { /* Already on the Settings screen. */ }
         else -> finish()
     }
+}
+
+internal fun SettingsActivity.openIncidentDialog(
+    prefill: AdminPanelManager.SecurityIncident?,
+    hostActivity: Context,
+    btnLoadIncidents: android.widget.Button
+) {
+    val etIncTitle = EditText(hostActivity).apply {
+        hint = "Incident title (required)"
+        setText(prefill?.title)
+        setTextSize(TypedValue.COMPLEX_UNIT_SP, 16f)
+        setMinHeight(((48.0f * dp).toInt()).coerceAtLeast(16))
+    }
+    val spIncSeverity = android.widget.Spinner(hostActivity).apply {
+        adapter = android.widget.ArrayAdapter(hostActivity, android.R.layout.simple_spinner_dropdown_item,
+            arrayOf("low", "medium", "high", "critical"))
+        contentDescription = "Severity"
+        prefill?.severity?.let { sev ->
+            setSelection(listOf("low", "medium", "high", "critical").indexOf(sev).coerceAtLeast(0))
+        }
+    }
+    val spIncStatus = android.widget.Spinner(hostActivity).apply {
+        adapter = android.widget.ArrayAdapter(hostActivity, android.R.layout.simple_spinner_dropdown_item,
+            arrayOf("open", "investigating", "resolved", "closed"))
+        contentDescription = "Status"
+        prefill?.status?.let { st ->
+            setSelection(listOf("open", "investigating", "resolved", "closed").indexOf(st).coerceAtLeast(0))
+        }
+    }
+    val etIncDesc = EditText(hostActivity).apply {
+        hint = "Description"
+        setText(prefill?.description)
+        setTextSize(TypedValue.COMPLEX_UNIT_SP, 16f)
+        setMinHeight(((96.0f * dp).toInt()).coerceAtLeast(48))
+        setMaxLines(6)
+    }
+    val etIncRes = EditText(hostActivity).apply {
+        hint = "Resolution note (optional)"
+        setText(prefill?.resolutionNote)
+        setTextSize(TypedValue.COMPLEX_UNIT_SP, 16f)
+        setMinHeight(((48.0f * dp).toInt()).coerceAtLeast(16))
+    }
+    val dlgRoot = android.widget.LinearLayout(hostActivity).apply {
+        orientation = android.widget.LinearLayout.VERTICAL
+        setPadding((12 * dp).toInt(), (12 * dp).toInt(), (12 * dp).toInt(), (12 * dp).toInt())
+    }
+    listOf(etIncTitle, spIncSeverity, spIncStatus, etIncDesc, etIncRes).forEach { dlgRoot.addView(it) }
+    val spInner = android.widget.ScrollView(hostActivity).apply { addView(dlgRoot) }
+    MaterialAlertDialogBuilder(hostActivity)
+        .setTitle(if (prefill == null) "➕ Create Incident" else "✏️ Edit Incident #${prefill.id ?: "?"}")
+        .setView(spInner)
+        .setNegativeButton("Cancel", null)
+        .setPositiveButton("Save") { _, _ ->
+            val title = etIncTitle.text.toString().trim()
+            if (title.isBlank()) {
+                Toast.makeText(hostActivity, "Title is required.", Toast.LENGTH_SHORT).show()
+                return@setPositiveButton
+            }
+            promptReauthAndRun("save incident $title") {
+                lifecycleScope.launch {
+                    val res = AdminPanelManager.saveSecurityIncident(
+                        hostActivity,
+                        title = title,
+                        severity = spIncSeverity.selectedItem.toString(),
+                        status = spIncStatus.selectedItem.toString(),
+                        description = etIncDesc.text.toString().trim().takeIf { it.isNotBlank() },
+                        resolutionNote = etIncRes.text.toString().trim().takeIf { it.isNotBlank() },
+                        id = prefill?.id,
+                    )
+                    if (res.isSuccess) {
+                        Toast.makeText(hostActivity, "Incident saved.", Toast.LENGTH_SHORT).show()
+                        btnLoadIncidents.performClick()
+                    } else {
+                        Toast.makeText(hostActivity, "Save failed: ${res.exceptionOrNull()?.message}", Toast.LENGTH_SHORT).show()
+                    }
+                }
+            }
+        }
+        .show()
 }

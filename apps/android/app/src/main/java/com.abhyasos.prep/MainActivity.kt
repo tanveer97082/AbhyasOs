@@ -1793,6 +1793,30 @@ class MainActivity : AppCompatActivity() {
         }
 
         @JavascriptInterface
+        fun adminFetchJobStatus(callbackId: String?) {
+            runOnUiThread {
+                if (!isTrustedBridgeWebView(hostWebView, requiredTabId = R.id.nav_dashboard)) return@runOnUiThread
+                bridgeAdminFetchJobStatus(callbackId)
+            }
+        }
+
+        @JavascriptInterface
+        fun adminFetchBackupStatus(callbackId: String?) {
+            runOnUiThread {
+                if (!isTrustedBridgeWebView(hostWebView, requiredTabId = R.id.nav_dashboard)) return@runOnUiThread
+                bridgeAdminFetchBackupStatus(callbackId)
+            }
+        }
+
+        @JavascriptInterface
+        fun adminTriggerBackup(callbackId: String?) {
+            runOnUiThread {
+                if (!isTrustedBridgeWebView(hostWebView, requiredTabId = R.id.nav_dashboard)) return@runOnUiThread
+                bridgeAdminTriggerBackup(callbackId)
+            }
+        }
+
+        @JavascriptInterface
         fun adminInspectStudent(uid: String?) {
             runOnUiThread {
                 if (!isTrustedBridgeWebView(hostWebView, requiredTabId = R.id.nav_dashboard)) return@runOnUiThread

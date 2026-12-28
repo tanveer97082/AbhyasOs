@@ -11939,6 +11939,7 @@ Disallow: /notes_data/practice_bank/</pre>
       portalAdminError: "",
       portalAdminData: { users: [], crashReports: [], liveTests: [], uninstallRequests: [], auditLogs: [], deletionRequests: [] },
       portalAdminHealth: { ok: false, checks: [], loading: false, error: '' },
+      portalAdminJobs: { ok: false, jobs: [], loading: false, error: '' },
       portalGuardianConsentChecked: false,
       portalDeletionRequestStatus: "",
       portalDeletionRequestBusy: false,
@@ -16773,6 +16774,10 @@ ${found}` : found;
                 if (window.AndroidBridge && typeof window.AndroidBridge.adminFetchSystemHealth === "function") {
                   state.portalAdminHealth.loading = true;
                   window.AndroidBridge.adminFetchSystemHealth("startup_health");
+                  if (window.AndroidBridge && typeof window.AndroidBridge.adminFetchJobStatus === "function") {
+                    state.portalAdminJobs.loading = true;
+                    window.AndroidBridge.adminFetchJobStatus("startup_jobs");
+                  }
                 }
               } catch (_e) {
                 state.portalAdminLoading = false;
@@ -16967,6 +16972,7 @@ ${found}` : found;
         `)}
         ${renderPortalDemoBuilderHtml()}
         ${renderPortalAdminSystemHealthHtml()}
+        ${renderPortalAdminJobStatusHtml()}
       `;
       }
       return `${demoBanner}<section class="countdown-card" style="margin-bottom:10px;">
@@ -16984,6 +16990,36 @@ ${found}` : found;
       ${extraControls}
     </section>`;
     }
+    function renderPortalAdminJobStatusHtml() {
+      const j = state.portalAdminJobs || {};
+      const jobs = Array.isArray(j.jobs) ? j.jobs : [];
+      const ok = j.ok === true;
+      const badge = ok ? "✅" : (jobs.length ? "⚠" : "➖");
+      const title = ok ? "ज्यून्द्रान व्वसि" : "ज्यून्द्रान degraded/unavailable";
+      const loading = j.loading === true ? '<div style="font-size:12px;color:var(--muted);">Loading job status…</div>' : "";
+      const err = j.error ? '<div style="font-size:12px;color:#b00020;margin-top:4px;">' + fn.esc(String(j.error)) + '</div>' : "";
+      const rows = jobs.map(function(job) {
+        const st = String(job.status || "never_run").toLowerCase();
+        const alert = job.alert ? " [" + fn.esc(String(job.alert)) + "]" : "";
+        const icon = st === "ok" ? "✅" : (st === "failed" ? "❌" : "⚠");
+        const lastRun = job.lastRun ? " · " + fn.esc(String(job.lastRun)) : "";
+        const lastFinished = job.lastFinished ? " · finished " + fn.esc(String(job.lastFinished)) : "";
+        const retries = job.retries != null ? " · retries: " + String(job.retries) : "";
+        const errMsg = job.lastError ? " — " + fn.esc(String(job.lastError)) : "";
+        return '<div style="display:flex;justify-content:space-between;font-size:12px;padding:4px 6px;border-bottom:1px solid var(--border);">' +
+          '<span>' + icon + ' ' + fn.esc(String(job.name || "job")) + fn.esc(alert) + '</span>' +
+          '<span style="font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">' + fn.esc(st) + lastRun + lastFinished + retries + errMsg + '</span>' +
+          '</div>';
+      }).join("");
+      return '<div class="admin-card-box" style="margin-top:10px;">' +
+        '<div style="font-weight:800;font-size:12.5px;margin-bottom:6px;">' + badge + ' ' + fn.esc(title) + '</div>' +
+        loading +
+        '<div style="font-size:11px;color:var(--muted);">' + (jobs.length ? jobs.length + " jobs" : "no jobs") + '</div>' +
+        '<div style="max-height:180px;overflow-y:auto;border:1px solid var(--border);border-radius:8px;background:var(--bg);">' + rows + '</div>' +
+        err +
+        '</div>';
+    }
+
     function renderPortalAdminSystemHealthHtml() {
       const h = state.portalAdminHealth || {};
       const checks = Array.isArray(h.checks) ? h.checks : [];
@@ -17390,6 +17426,25 @@ ${found}` : found;
       }
       if (MODE === "dashboard") fn.renderDashboard();
     };
+    window.onNativeAdminJobStatusResult = function(callbackId, payloadJson) {
+      state.portalAdminJobs.loading = false;
+      try {
+        const parsed = JSON.parse(String(payloadJson || "{}"));
+        if (parsed && parsed.ok === false) {
+          state.portalAdminJobs.error = parsed.error || "Job status unavailable.";
+          state.portalAdminJobs.jobs = [];
+        } else {
+          state.portalAdminJobs.error = "";
+          state.portalAdminJobs.ok = parsed.ok === true;
+          state.portalAdminJobs.jobs = Array.isArray(parsed.jobs) ? parsed.jobs : [];
+        }
+      } catch (_e) {
+        state.portalAdminJobs.error = "Job status parse error.";
+        state.portalAdminJobs.jobs = [];
+      }
+      if (MODE === "dashboard") fn.renderDashboard();
+    };
+
     window.onNativeAdminStudentVault = function(payloadJson) {
       try {
         const parsed = JSON.parse(String(payloadJson || "{}"));

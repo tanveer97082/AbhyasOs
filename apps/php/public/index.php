@@ -39,6 +39,7 @@ use App\Controllers\RevisionController;
 use App\Controllers\RolesAndSettingsController;
 use App\Controllers\StaffProtectionController;
 use App\Controllers\AccessReviewController;
+use App\Controllers\EmailController;
 use App\Controllers\TeamController;
 use App\Controllers\PrivacyController;
 use App\Controllers\SecuritySettingsController;
@@ -200,6 +201,15 @@ if ($path === '/api' || str_starts_with($path, '/api/')) {
         $method === 'PUT' && $path === '/api/profile' => (new ProfileController())->updateProfile(),
         $method === 'POST' && $path === '/api/auth/password-reset-request' => (new ProfileController())->passwordResetRequest(),
         $method === 'POST' && $path === '/api/auth/password-reset' => (new ProfileController())->passwordReset(),
+
+        // Email (zero-dependency PHP mail())
+        $method === 'GET' && $path === '/api/email/status' => (new EmailController())->status(),
+        $method === 'POST' && $path === '/api/email/send' => (new EmailController())->send(),
+        $method === 'POST' && $path === '/api/email/contact' => (new EmailController())->contact(),
+        $method === 'POST' && $path === '/api/email/password-reset' => (new EmailController())->passwordReset(),
+        $method === 'POST' && $path === '/api/email/welcome' => (new EmailController())->welcome(),
+        $method === 'GET' && $path === '/api/email/settings' => (new EmailController())->settings(),
+        $method === 'POST' && $path === '/api/email/settings' => (new EmailController())->saveSettings(),
 
         // Progress & Bookmarks
         $method === 'GET' && $path === '/api/progress' => (new ProgressController())->index(),

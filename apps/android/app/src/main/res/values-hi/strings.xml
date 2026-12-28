@@ -150,6 +150,17 @@
     <string name="btn_export_backup">💾 जेसन निर्यात करें</string>
     <string name="btn_restore_backup">📂 रिस्टोर करें</string>
     <string name="btn_clear_cache">🧹 कैश साफ़ करें</string>
+
+    <string name="backup_status_heading">DB Backup Status</string>
+    <string name="backup_status_never">Kabhi backup nahi hua</string>
+    <string name="backup_status_ok">Backup OK</string>
+    <string name="backup_status_failed">Backup fail hua</string>
+    <string name="backup_status_running">Backup chal raha hai</string>
+    <string name="backup_btn_trigger">🗄️ DB Backup trigger karein</string>
+    <string name="backup_btn_refresh">🔄 Refresh</string>
+    <string name="backup_toast_triggered">DB backup shuru ho gaya hai</string>
+    <string name="backup_toast_failed">DB backup fail hua</string>
+
     <string name="btn_reset_stats">🗑 आंकड़े रीसेट करें</string>
     <string name="btn_view_crash_log">🛠 क्रैश डायग्नोस्टिक्स लॉग देखें</string>
     <string name="settings_focus_shield_heading">🛡️ फोकस शील्ड (रील्स और शॉर्ट्स)</string>

@@ -1250,6 +1250,18 @@ $classOptions = [
               <option value="en" data-i18n="settings_en">English</option>
             </select>
           </label>
+
+          <!-- Email settings -->
+          <div class="wp-card-head">
+            <div>
+              <h2 data-i18n="email_title">Email Settings</h2>
+              <p class="wp-muted" data-i18n="email_desc">Configure outbound email for password reset and contact messages using PHP mail() (no external provider needed).</p>
+            </div>
+          </div>
+          <label class="wp-field"><span data-i18n="email_from">From Address</span><input type="email" name="EMAIL_FROM" placeholder="noreply@example.com" /></label>
+          <label class="wp-field"><span data-i18n="email_from_name">From Name</span><input type="text" name="EMAIL_FROM_NAME" placeholder="AbhyasOS" /></label>
+          <label class="wp-field"><span data-i18n="email_admin">Admin Notify Address</span><input type="email" name="EMAIL_ADMIN_NOTIFY" placeholder="admin@example.com" /></label>
+          <label class="wp-field"><span data-i18n="email_subject_prefix">Subject Prefix</span><input type="text" name="EMAIL_SUBJECT_PREFIX" placeholder="[AbhyasOS]" /></label>
           <div class="wp-row-end">
             <button type="submit" class="wp-btn wp-btn-primary" data-i18n="settings_save" title="Save settings (Ctrl+S / Cmd+S)">
               <?= adminSvgIcon('save', 'wp-svg wp-svg-sm') ?><span>Save Settings</span>

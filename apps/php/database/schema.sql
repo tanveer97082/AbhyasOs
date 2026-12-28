@@ -443,3 +443,18 @@ CREATE TABLE IF NOT EXISTS user_profiles (
   updated_at      DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
   CONSTRAINT fk_profiles_user FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- Phase 10.3 — Job visibility and alerts: track cron/backup/publish job runs
+CREATE TABLE IF NOT EXISTS job_runs (
+  id              BIGINT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+  job_name        VARCHAR(64) NOT NULL,
+  status          VARCHAR(16) NOT NULL DEFAULT 'running' CHECK (status IN ('running', 'ok', 'failed')),
+  started_at      DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  finished_at     DATETIME NULL,
+  retries         INT UNSIGNED NOT NULL DEFAULT 0,
+  last_error      TEXT NULL,
+  created_at      DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  INDEX idx_job_runs_name (job_name, created_at),
+  INDEX idx_job_runs_status (status)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+

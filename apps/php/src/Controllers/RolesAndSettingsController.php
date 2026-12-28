@@ -33,6 +33,10 @@ final class RolesAndSettingsController
         'default_language',
         'invite_base_url',
         'admin_idle_timeout_minutes',
+        'EMAIL_FROM',
+        'EMAIL_FROM_NAME',
+        'EMAIL_ADMIN_NOTIFY',
+        'EMAIL_SUBJECT_PREFIX',
     ];
 
     /**
@@ -189,6 +193,10 @@ final class RolesAndSettingsController
                 $val = UrlValidator::sanitize($val, [], true, true);
             } elseif ($k === 'invite_base_url') {
                 $val = UrlValidator::http($val);
+            } elseif (in_array($k, ['EMAIL_FROM', 'EMAIL_ADMIN_NOTIFY'], true)) {
+                if ($val !== '' && filter_var($val, FILTER_VALIDATE_EMAIL) === false) {
+                    Http::error('$k must be a valid email address.', 422);
+                }
             }
 
             $stmt->execute([':k' => $k, ':v' => $val, ':uid' => (int) $actor['id']]);
@@ -931,6 +939,10 @@ final class RolesAndSettingsController
                 $val = UrlValidator::sanitize($val, [], true, true);
             } elseif ($k === 'invite_base_url') {
                 $val = UrlValidator::http($val);
+            } elseif (in_array($k, ['EMAIL_FROM', 'EMAIL_ADMIN_NOTIFY'], true)) {
+                if ($val !== '' && filter_var($val, FILTER_VALIDATE_EMAIL) === false) {
+                    Http::error('$k must be a valid email address.', 422);
+                }
             }
             $stmt->execute([':k' => $k, ':v' => $val, ':uid' => (int) $actor['id']]);
             $count++;
@@ -987,6 +999,10 @@ final class RolesAndSettingsController
                 $val = UrlValidator::sanitize($val, [], true, true);
             } elseif ($k === 'invite_base_url') {
                 $val = UrlValidator::http($val);
+            } elseif (in_array($k, ['EMAIL_FROM', 'EMAIL_ADMIN_NOTIFY'], true)) {
+                if ($val !== '' && filter_var($val, FILTER_VALIDATE_EMAIL) === false) {
+                    Http::error('$k must be a valid email address.', 422);
+                }
             }
             $stmt->execute([':k' => $k, ':v' => $val, ':uid' => (int) $actor['id']]);
             $count++;

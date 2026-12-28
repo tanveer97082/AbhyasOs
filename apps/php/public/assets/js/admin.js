@@ -671,6 +671,13 @@ const ADMIN_I18N = {
     settings_hi: 'Hindi (हिंदी)',
     settings_en: 'English',
     settings_save: 'Save Settings',
+    // Email settings
+    email_title: 'Email Settings',
+    email_desc: 'Configure outbound email for password reset and contact messages using PHP mail() (no external provider needed).',
+    email_from: 'From Address',
+    email_from_name: 'From Name',
+    email_admin: 'Admin Notify Address',
+    email_subject_prefix: 'Subject Prefix',
     // Security (Phase 9.1 — Staff account protection)
     security_mfa_title: 'MFA / Second Factor',
     security_mfa_desc: 'Enable TOTP-based two-factor login for your staff account.',
@@ -1373,6 +1380,13 @@ const ADMIN_I18N = {
     settings_hi: 'हिन्दी (हिन्दी)',
     settings_en: 'अंग्रेज़ी',
     settings_save: 'सेटिंग्स सहेजें',
+    // Email settings
+    email_title: 'ईमेल सेटिंग्स',
+    email_desc: 'पासवर्ड रीसेट और संपर्क संदेशों के लिए आउटबाउंड ईमेल कॉन्फ़िगर करें PHP mail() का उपयोग करके (कोई बाहरी प्रदाता आवश्यक नहीं)।',
+    email_from: 'प्रेषक पता',
+    email_from_name: 'प्रेषक नाम',
+    email_admin: 'एडमिन सूचना पता',
+    email_subject_prefix: 'विषय उपसर्ग',
     // Security (Phase 9.1 — Staff account protection)
     security_mfa_title: 'MFA / द्वितीयक कारक',
     security_mfa_desc: 'अपने स्टाफ खाते के लिए TOTP-आधारित दो-कारक लॉगिन सक्षम करें।',
@@ -1812,6 +1826,13 @@ const ADMIN_I18N = {
     settings_hi: 'ہندی (ہندی)',
     settings_en: 'انگریزی',
     settings_save: 'سیٹنگز محفوظ کریں',
+    // Email settings
+    email_title: 'ای میل سیٹنگز',
+    email_desc: 'پس ورڈ ریسیٹ اور رابطہ پیغامات کے لیے آؤٹ باؤنڈ ای میل幕 PHP mail() کے ذریعے سیٹ کریں (کسی بیرونی فراہم کنندہ کی ضرورت نہیں).',
+    email_from: ' فرستہ پتہ',
+    email_from_name: ' فرستہ نام',
+    email_admin: 'ایڈمن اطلاع پتہ',
+    email_subject_prefix: 'موضوع урсу',
     // Security (Phase 9.1 — Staff account protection)
     security_mfa_title: 'MFA / دوسرا عنصر',
     security_mfa_desc: 'اپنے سٹاف اکاؤنٹ کے لیے TOTP مبنی دو-عنصر لاگ ان فعال کریں۔',

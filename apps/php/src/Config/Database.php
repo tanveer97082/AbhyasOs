@@ -355,6 +355,49 @@ final class Database
         )");
         $pdo->exec('CREATE INDEX IF NOT EXISTS idx_class_schedule_class ON class_schedule(class_id, start_date)');
 
+        // Phase 9.1 — Staff account protection: ensure login_alerts, user_sessions and user_mfa
+        // tables exist on pre-existing databases created before Phase 9.1. These tables live only
+        // in schema.sqlite.sql, which is skipped when all 7 core tables already exist, so they are
+        // added here as an idempotent upgrade (CREATE TABLE IF NOT EXISTS + indexes).
+        $pdo->exec("CREATE TABLE IF NOT EXISTS user_sessions (
+          id              TEXT PRIMARY KEY,
+          user_id         INTEGER NOT NULL,
+          device_name     TEXT NULL,
+          user_agent      TEXT NULL,
+          ip_hash         TEXT NOT NULL,
+          is_current      INTEGER NOT NULL DEFAULT 0,
+          last_seen_at    TEXT NOT NULL DEFAULT (datetime('now')),
+          created_at      TEXT NOT NULL DEFAULT (datetime('now')),
+          expires_at      TEXT NULL,
+          revoked_at      TEXT NULL,
+          FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE
+        )");
+        $pdo->exec('CREATE INDEX IF NOT EXISTS idx_user_sessions_user ON user_sessions(user_id, revoked_at)');
+
+        $pdo->exec("CREATE TABLE IF NOT EXISTS user_mfa (
+          user_id             INTEGER PRIMARY KEY,
+          enabled             INTEGER NOT NULL DEFAULT 0,
+          method              TEXT NOT NULL DEFAULT 'totp',
+          secret_enc          TEXT NULL,
+          recovery_codes_json TEXT NULL,
+          created_at          TEXT NOT NULL DEFAULT (datetime('now')),
+          updated_at          TEXT NOT NULL DEFAULT (datetime('now')),
+          FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE
+        )");
+
+        $pdo->exec("CREATE TABLE IF NOT EXISTS login_alerts (
+          id              INTEGER PRIMARY KEY AUTOINCREMENT,
+          user_id         INTEGER NOT NULL,
+          event           TEXT NOT NULL CHECK (event IN ('login_success','login_failed','new_device','mfa_enabled','mfa_disabled','session_revoked','reauth')),
+          device_name     TEXT NULL,
+          user_agent      TEXT NULL,
+          ip_hash         TEXT NOT NULL,
+          occurred_at     TEXT NOT NULL DEFAULT (datetime('now')),
+          acknowledged    INTEGER NOT NULL DEFAULT 0,
+          FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE
+        )");
+        $pdo->exec('CREATE INDEX IF NOT EXISTS idx_login_alerts_user ON login_alerts(user_id, occurred_at)');
+
         self::seedDefaults($pdo, $driver);
     }
 

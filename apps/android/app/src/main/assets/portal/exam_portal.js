@@ -12251,12 +12251,19 @@
     state.portalOnboardingDraft = {
       studentName: (function() {
         try {
+          if (fn && typeof fn.refreshPortalGoogleAuthSync === "function") fn.refreshPortalGoogleAuthSync();
+        } catch (_e) {
+        }
+        const authNow = state.portalGoogleAuth || {};
+        const authName = String(authNow.displayName || authNow.recentName || "").trim();
+        try {
           if (window.AndroidBridge && window.AndroidBridge.getStudentName) {
-            return window.AndroidBridge.getStudentName() || "Student";
+            const savedName = String(window.AndroidBridge.getStudentName() || "").trim();
+            if (savedName && savedName.toLowerCase() !== "student") return savedName;
           }
         } catch (_e) {
         }
-        return "Student";
+        return authName && authName.toLowerCase() !== "student" ? authName : "Student";
       })(),
       studentDistrict: (function() {
         try {
@@ -15320,6 +15327,7 @@ ${found}` : found;
       state.portalLeaderboardOpen = false;
       state.portalXpModalOpen = false;
       state.portalAuthModalOpen = false;
+      state.portalInfoPagesOpen = false;
       state.portalUninstallModalOpen = false;
       state.portalViewAsMenuOpen = false;
       state.portalEbooksModalOpen = false;
@@ -15337,6 +15345,15 @@ ${found}` : found;
     }
     window.closeAllPortalModals = closeAllPortalModals;
     function closeActivePortalOverlay() {
+      // Policies/info sits above the auth modal: close only it (and keep the
+      // typed auth form inputs) instead of closing every modal or exiting.
+      if (state.portalInfoPagesOpen) {
+        preservePortalAuthDraftInputs();
+        state.portalInfoPagesOpen = false;
+        if (MODE === "dashboard" && typeof fn.renderDashboard === "function") fn.renderDashboard();
+        else renderPortalGlobalOverlays();
+        return true;
+      }
       if (state.portalViewAsMenuOpen) {
         state.portalViewAsMenuOpen = false;
         renderPortalGlobalOverlays();
@@ -15361,7 +15378,7 @@ ${found}` : found;
         return false;
       }
       const hasOpen = Boolean(
-        state.snapModalOpen || state.formulaSheetOpen || state.portalLiveSyllabusModalOpen || state.portalSubjectDetailId || state.portalStreakModalOpen || state.portalTargetModalOpen || state.portalTargetWizardOpen || state.portalLeaderboardOpen || state.portalXpModalOpen || state.portalAuthModalOpen && !isPortalAuthGateRequired() || state.portalUninstallModalOpen || state.portalEbooksModalOpen || state.portalAdminModalOpen || state.portalLivePopupOpen || state.portalDemoBuilderOpen || portalPdfViewer || portalUninstallReleasePopup || state.sheetPicker || typeof state.portalIsFaiExpanded === "function" && state.portalIsFaiExpanded()
+        state.snapModalOpen || state.formulaSheetOpen || state.portalLiveSyllabusModalOpen || state.portalSubjectDetailId || state.portalStreakModalOpen || state.portalTargetModalOpen || state.portalTargetWizardOpen || state.portalLeaderboardOpen || state.portalXpModalOpen || state.portalAuthModalOpen && !isPortalAuthGateRequired() || state.portalInfoPagesOpen || state.portalUninstallModalOpen || state.portalEbooksModalOpen || state.portalAdminModalOpen || state.portalLivePopupOpen || state.portalDemoBuilderOpen || portalPdfViewer || portalUninstallReleasePopup || state.sheetPicker || typeof state.portalIsFaiExpanded === "function" && state.portalIsFaiExpanded()
       );
       if (!hasOpen) return false;
       closeAllPortalModals();
@@ -15371,7 +15388,7 @@ ${found}` : found;
     }
     function syncPortalOverlayScrollLockAndFocus() {
       const overlayOpen = Boolean(
-        state.snapModalOpen || state.formulaSheetOpen || state.portalLiveSyllabusModalOpen || state.portalSubjectDetailId || state.portalStreakModalOpen || state.portalTargetModalOpen || state.portalTargetWizardOpen || state.portalLeaderboardOpen || state.portalXpModalOpen || state.portalAuthModalOpen || state.portalUninstallModalOpen || state.portalEbooksModalOpen || state.portalAdminModalOpen || state.portalLivePopupOpen || state.portalDemoBuilderOpen || portalPdfViewer || state.sheetPicker || state.teamTestModal && state.teamTestModal.open || typeof state.portalIsFaiExpanded === "function" && state.portalIsFaiExpanded()
+        state.snapModalOpen || state.formulaSheetOpen || state.portalLiveSyllabusModalOpen || state.portalSubjectDetailId || state.portalStreakModalOpen || state.portalTargetModalOpen || state.portalTargetWizardOpen || state.portalLeaderboardOpen || state.portalXpModalOpen || state.portalAuthModalOpen || state.portalInfoPagesOpen || state.portalUninstallModalOpen || state.portalEbooksModalOpen || state.portalAdminModalOpen || state.portalLivePopupOpen || state.portalDemoBuilderOpen || portalPdfViewer || state.sheetPicker || state.teamTestModal && state.teamTestModal.open || typeof state.portalIsFaiExpanded === "function" && state.portalIsFaiExpanded()
       );
       document.documentElement.classList.toggle("overlay-scroll-lock", overlayOpen);
       document.body.classList.toggle("overlay-scroll-lock", overlayOpen);
@@ -16662,6 +16679,21 @@ ${found}` : found;
           }
         }
       } catch (e) {
+      }
+    }
+    function preservePortalAuthDraftInputs() {
+      try {
+        const nm = document.getElementById("portalAuthName");
+        if (nm) state.portalAuthNameVal = String(nm.value || "");
+        const em = document.getElementById("portalAuthEmail");
+        if (em) state.portalAuthEmailVal = String(em.value || "");
+        const ph = document.getElementById("portalAuthPhone");
+        if (ph) state.portalPhoneNumberVal = String(ph.value || "");
+        const dEm = document.getElementById("inpPortalDualOtpEmail");
+        if (dEm) state.portalDualOtpEmailVal = String(dEm.value || "");
+        const dPh = document.getElementById("inpPortalDualOtpPhone");
+        if (dPh) state.portalDualOtpPhoneVal = String(dPh.value || "");
+      } catch (_e) {
       }
     }
     function getPortalBaseRole() {
@@ -18080,6 +18112,7 @@ ${found}` : found;
       getPortalGreeting,
       refreshPortalAiModelStatusFromBridge,
       refreshPortalGoogleAuthSync,
+      preservePortalAuthDraftInputs,
       getPortalBaseRole,
       findPortalCustomRole,
       getPortalAllowedViewAsRoles,
@@ -20434,7 +20467,7 @@ ${found}` : found;
               <div style="font-size:15.5px;font-weight:900;">🛡️ ${fn.t("Policies, Rules & About", "नीतियाँ, नियम व परिचय")}</div>
               <div style="font-size:11.5px;color:var(--muted);">${fn.t("AbhyasOS Offline-First Student Guidelines", "AbhyasOS छात्र मार्गदर्शिका व नियम")}</div>
             </div>
-            <button type="button" class="btn btn-sm" id="btnClosePortalInfoPages" aria-label="${fn.t("Close", "बंद करें")}">✕</button>
+            <button type="button" class="btn btn-sm portal-info-close" id="btnClosePortalInfoPages" aria-label="${fn.t("Close", "बंद करें")}">✕</button>
           </div>
           ${_sharedRenderInfoPagesModalHtml ? _sharedRenderInfoPagesModalHtml(state.portalInfoPageActive, state.studyMedium === "en") : ""}
         </div>
@@ -21819,6 +21852,9 @@ ${found}` : found;
       document.querySelectorAll("[data-portal-open-info]").forEach(function(btn) {
         btn.onclick = function(ev) {
           if (ev && ev.preventDefault) ev.preventDefault();
+          // Keep whatever the user typed in the auth form underneath before the
+          // dashboard re-renders with the policies overlay on top.
+          if (typeof fn.preservePortalAuthDraftInputs === "function") fn.preservePortalAuthDraftInputs();
           state.portalInfoPageActive = this.getAttribute("data-portal-open-info") || "privacy";
           state.portalInfoPagesOpen = true;
           if (MODE === "dashboard") fn.renderDashboard();
@@ -21828,6 +21864,7 @@ ${found}` : found;
       const portalInfoBg = document.getElementById("portalInfoPagesBackdrop");
       if (portalInfoBg) portalInfoBg.onclick = function(e) {
         if (e.target === portalInfoBg) {
+          if (typeof fn.preservePortalAuthDraftInputs === "function") fn.preservePortalAuthDraftInputs();
           state.portalInfoPagesOpen = false;
           if (MODE === "dashboard") fn.renderDashboard();
           else fn.renderPortalGlobalOverlays();
@@ -21842,6 +21879,7 @@ ${found}` : found;
       });
       const btnClosePortalInfoPages = document.getElementById("btnClosePortalInfoPages");
       if (btnClosePortalInfoPages) btnClosePortalInfoPages.onclick = function() {
+        if (typeof fn.preservePortalAuthDraftInputs === "function") fn.preservePortalAuthDraftInputs();
         state.portalInfoPagesOpen = false;
         if (MODE === "dashboard") fn.renderDashboard();
         else fn.renderPortalGlobalOverlays();
@@ -34269,6 +34307,20 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
         if (state.testHistoryHubOpenPortal) {
           state.testHistoryHubOpenPortal = false;
           fn.renderPortalFeatureOverlays();
+          return true;
+        }
+        if (state.testHubScopeOpen) {
+          state.testHubScopeOpen = false;
+          fn.renderTestsView();
+          return true;
+        }
+        if (state.testHubSubjectId) {
+          state.testHubSubjectId = null;
+          if (state.testHubSelectedChapters && typeof state.testHubSelectedChapters.clear === "function") state.testHubSelectedChapters.clear();
+          if (state.testHubSelectedTopicIds && typeof state.testHubSelectedTopicIds.clear === "function") state.testHubSelectedTopicIds.clear();
+          if (state.testHubSelectedSubTopicIds && typeof state.testHubSelectedSubTopicIds.clear === "function") state.testHubSelectedSubTopicIds.clear();
+          if (state.testHubExpandedUnits && typeof state.testHubExpandedUnits.clear === "function") state.testHubExpandedUnits.clear();
+          fn.renderTestsView();
           return true;
         }
         if (state.pendingExamPortal) {

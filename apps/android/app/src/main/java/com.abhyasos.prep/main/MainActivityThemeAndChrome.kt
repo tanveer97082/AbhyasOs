@@ -333,14 +333,22 @@ internal fun MainActivity.isStudentChromeVisible(): Boolean {
 internal fun MainActivity.updateTopBarVisibility() {
     val preLoginLocked = isPreLoginGateActive && portalStudentChromeOverride == null
     val studentChrome = isStudentChromeVisible()
-    val showTopBar = !preLoginLocked && activeTabId == R.id.nav_dashboard && !isFullScreenReading && !isExamModeActive
+    // Keep the top bar (hamburger/back) on the Tests & Exam Sets hub too, not just
+    // Dashboard, so students/staff are never trapped on that screen. The live
+    // exam itself stays immersive via isExamModeActive below.
+    val showTopBar = !preLoginLocked &&
+        (activeTabId == R.id.nav_dashboard || activeTabId == R.id.nav_tests) &&
+        !isFullScreenReading && !isExamModeActive
     binding.topAppBar.root.visibility = if (showTopBar) View.VISIBLE else View.GONE
     val studentBadgesVis = if (showTopBar && studentChrome) View.VISIBLE else View.GONE
     binding.topAppBar.btnTopBarTarget.visibility = studentBadgesVis
     binding.topAppBar.btnTopBarStreak.visibility = studentBadgesVis
     binding.topAppBar.btnTopBarXp.visibility = studentBadgesVis
     binding.topAppBar.btnTopBarLeaderboard.visibility = studentBadgesVis
-    binding.bottomNav.visibility = if (preLoginLocked || isExamModeActive || isFullScreenReading || !studentChrome) View.GONE else View.VISIBLE
+    binding.bottomNav.visibility = if (
+        preLoginLocked || isExamModeActive || isFullScreenReading ||
+            (!studentChrome && activeTabId != R.id.nav_tests)
+    ) View.GONE else View.VISIBLE
     val minExamTopPad = if (isExamModeActive) (8 * resources.displayMetrics.density).roundToInt() else 0
     val topPad = if (showTopBar) 0 else maxOf(lastStatusBarTopInset, minExamTopPad)
     val bottomNavVisible = binding.bottomNav.visibility == View.VISIBLE

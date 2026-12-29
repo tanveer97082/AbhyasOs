@@ -1,6 +1,7 @@
 package com.abhyasos.prep
 
 import android.graphics.Color
+import android.graphics.drawable.ColorDrawable
 import android.os.Build
 import android.view.View
 import android.view.Window
@@ -110,6 +111,11 @@ internal object SystemBarInsets {
             window.isNavigationBarContrastEnforced = false
         }
         window.decorView.setBackgroundColor(navigationBarColor)
+        // Paint the window background with the active palette too: the IME/keyboard
+        // area and overscroll regions render over the window background, which in
+        // the light qualifier theme is near-white and showed as a white bar above
+        // the keyboard on the dark login screen.
+        window.setBackgroundDrawable(ColorDrawable(navigationBarColor))
         WindowInsetsControllerCompat(window, window.decorView).apply {
             isAppearanceLightStatusBars = lightStatusBars
             isAppearanceLightNavigationBars = lightNavigationBars

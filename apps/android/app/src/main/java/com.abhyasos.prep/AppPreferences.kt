@@ -779,8 +779,20 @@ object AppPreferences {
 
     fun getStudentName(context: Context): String {
         val sp = prefs(context)
-        if (!sp.contains(KEY_STUDENT_NAME)) return "Student"
-        return sp.getString(KEY_STUDENT_NAME, "").orEmpty().trim().take(48).ifBlank { "Student" }
+        val saved = if (sp.contains(KEY_STUDENT_NAME)) {
+            sp.getString(KEY_STUDENT_NAME, "").orEmpty().trim().take(48)
+        } else {
+            ""
+        }
+        if (saved.isNotBlank() && !saved.equals("Student", ignoreCase = true)) return saved
+        // No saved profile name yet (e.g. first-run onboarding): fall back to the
+        // signed-in Google account's real display name so onboarding/top-bar show
+        // the user's actual name instead of the generic "Student" placeholder.
+        val googleName = runCatching {
+            GoogleSignInManager.currentUser(context)?.displayName?.trim()?.take(48).orEmpty()
+        }.getOrNull().orEmpty()
+        if (googleName.isNotBlank() && !googleName.equals("Student", ignoreCase = true)) return googleName
+        return saved.ifBlank { "Student" }
     }
 
     fun setStudentName(context: Context, name: String) {

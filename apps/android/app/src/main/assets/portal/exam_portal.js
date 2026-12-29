@@ -3654,7 +3654,7 @@
     const { unseenCount, totalCount, masteredPct, t } = opts;
     return `
     <div class="anti-rep-bar">
-      <span>🛡️ ${t("Smart Anti-Repeat:", "स्मार्ट एंटी-रिपीट:")} <strong>${unseenCount}/${totalCount}</strong> ${t("fresh cards ahead", "नए कार्ड बाकी")}</span>
+      <span><span class="qr-anti-icon">🛡️</span>${t("Smart Anti-Repeat:", "स्मार्ट एंटी-रिपीट:")} <strong>${unseenCount}/${totalCount}</strong> ${t("fresh cards ahead", "नए कार्ड बाकी")}</span>
       ${unseenCount < totalCount ? `<button type="button" class="btn btn-sm" id="btnQrResetSeen" data-rev-action="fc-reset-seen" style="padding:2px 8px;min-height:24px;font-size:10.5px;">↺ ${t("Reset Cycle", "रीसेट")}</button>` : ""}
     </div>
     <div class="bio-fc-progress-track" title="${masteredPct}% ${t("Mastered", "याद")}"><div class="bio-fc-progress-fill" style="width:${masteredPct}%;"></div></div>
@@ -11924,6 +11924,7 @@
       qrTopicFilter: "",
       qrCardIdx: 0,
       qrCardFlipped: false,
+      qrLoading: false,
       qrDrillRevealed: {},
       qrSprint: null,
       qrAutoPlayIdx: 0,
@@ -23118,6 +23119,9 @@ ${found}` : found;
         masteredPct,
         t: fn.t
       });
+      if (state.qrLoading && cards.length === 0) {
+        return `${metaHtml}<div class="qr-skeleton"><div class="qr-skeleton-avatar"></div><div class="qr-skeleton-line long"></div><div class="qr-skeleton-line short"></div><div class="qr-skeleton-line short"></div></div>`;
+      }
       if (cards.length === 0) {
         return `${metaHtml}<div class="weak-meta">${fn.t("No flashcards match this filter.", "इस फ़िल्टर के लिए कोई फ्लैशकार्ड नहीं मिला।")}</div>`;
       }
@@ -23341,6 +23345,7 @@ ${found}` : found;
         }
         bodyHtml = state.portalChapterQuiz ? fn.renderPortalChapterQuizHtml(state.portalChapterQuiz) : `<div class="weak-meta">${fn.t("Select a chapter to start the 10-question NCERT quiz.", "10-प्रश्न NCERT क्विज़ के लिए अध्याय चुनें।")}</div>`;
       } else if (state.qrMode === "flashcards") {
+        state.qrLoading = true;
         const filterBar = _sharedRenderFlashcardFilterBarHtml({
           subjectId: state.qrSubjectId,
           bioDefsOnly: state.qrBioDefsOnly,
@@ -23353,6 +23358,7 @@ ${found}` : found;
         ${filterBar}
         <div id="qrFcDeckArea">${fn.renderQrFlashcardDeckHtml(cards, knownCount, reviseCount, isUrQr)}</div>
       `;
+      state.qrLoading = false;
       } else if (state.qrMode === "due_today") {
         if (dueQueue.length === 0) {
           bodyHtml = `

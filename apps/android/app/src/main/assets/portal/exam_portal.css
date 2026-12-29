@@ -3570,9 +3570,16 @@ html[data-theme="high-contrast"] .screen-crop-handle::after { border-color: #000
 .bio-fc-pill.active { background: var(--brand); border-color: var(--brand); color: var(--brand-ink, #fff); font-weight: 800; }
 .bio-fc-progress-track { width: 100%; height: 6px; border-radius: 999px; background: var(--border); overflow: hidden; margin: 4px 0 8px; }
 .bio-fc-progress-fill { height: 100%; border-radius: 999px; background: var(--brand); transition: width 0.25s ease; }
- .anti-rep-bar { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; padding: 6px 10px max(6px, env(safe-area-inset-bottom, 0px)); border-radius: 9px; background: var(--brand-soft); border: 1px solid var(--border); font-size: 11.2px; font-weight: 700; color: var(--ink); margin-bottom: 8px; }
+ .anti-rep-bar { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; padding: 6px 10px max(6px, env(safe-area-inset-bottom, 0px)); border-radius: 9px; background: var(--brand-soft); border: 1px solid var(--border); font-size: 11.2px; font-weight: 700; color: var(--ink); margin-bottom: 8px; }  .qr-anti-icon { display: inline-block; margin-right: 6px; line-height: 1; }
 .target-layer-card { border-radius: 12px; border: 1px solid var(--border); background: var(--card); padding: 12px; margin-bottom: 12px; }
 .target-layer-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; margin-bottom: 8px; }
+  .qr-skeleton { display: flex; flex-direction: column; gap: 10px; padding: 14px; }
+  .qr-skeleton-line { height: 14px; border-radius: 7px; background: linear-gradient(90deg, var(--border-subtle) 25%, var(--bg-elevated) 50%, var(--border-subtle) 75%); background-size: 200% 100%; animation: qrSkeleton 1.5s infinite; }
+  .qr-skeleton-line.short { width: 60%; }
+  .qr-skeleton-line.long { width: 100%; }
+  .qr-skeleton-card { border: 1px solid var(--border); border-radius: 12px; padding: 16px; background: var(--card); }
+  .qr-skeleton-avatar { width: 44px; height: 44px; border-radius: 50%; background: var(--border-subtle); margin-bottom: 10px; }
+  @keyframes qrSkeleton { 0% { background-position: 200% 0; } 100% { background-position: -200% 0; } }
 .target-layer-title { font-size: 13.6px; font-weight: 900; color: var(--ink); }
 .target-layer-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
 .target-layer-btn { text-align: left; padding: 9px 10px; border-radius: 10px; border: 1.5px solid var(--border); background: var(--bg); color: var(--ink); font: inherit; cursor: pointer; }

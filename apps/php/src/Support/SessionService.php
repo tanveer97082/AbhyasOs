@@ -18,7 +18,24 @@ final class SessionService
             return true;
         }
         $proto = strtolower(Http::header('X-Forwarded-Proto'));
-        return $proto === 'https';
+        if ($proto === 'https') {
+            return true;
+        }
+        $scheme = strtolower(Http::header('X-Forwarded-Scheme'));
+        if ($scheme === 'https') {
+            return true;
+        }
+        $cfVisitor = Http::header('CF-Visitor');
+        return $cfVisitor !== '' && stripos($cfVisitor, '"https"') !== false;
+    }
+
+    public static function sessionRecordId(?string $rawId = null): string
+    {
+        $sid = $rawId !== null ? trim($rawId) : session_id();
+        if ($sid === '') {
+            return bin2hex(random_bytes(16));
+        }
+        return strlen($sid) > 36 ? substr(hash('sha256', $sid), 0, 36) : $sid;
     }
 
     public static function start(): void
@@ -68,9 +85,18 @@ final class SessionService
         self::start();
         if (session_status() === PHP_SESSION_ACTIVE) {
             session_regenerate_id(true);
+            $now = time();
             $_SESSION['uid'] = (int) ($user['id'] ?? 0);
             $_SESSION['role'] = (string) ($user['role'] ?? 'student');
-            $_SESSION['issued_at'] = time();
+            $_SESSION['issued_at'] = $now;
+            $_SESSION['last_activity'] = $now;
+            unset(
+                $_SESSION['reauth_at'],
+                $_SESSION['reauth_action'],
+                $_SESSION['mfa_pending_user_id'],
+                $_SESSION['mfa_pending_challenge'],
+                $_SESSION['mfa_pending_at']
+            );
             return self::rotateCsrfToken();
         }
         return '';
@@ -112,6 +138,11 @@ final class SessionService
         }
         $uid = (int) ($_SESSION['uid'] ?? 0);
         if ($uid <= 0) {
+            return false;
+        }
+        // Admin idle timeout applies only to staff roles; student sessions stay persistent for SESSION_TTL_SECONDS.
+        $role = \App\Middleware\RoleMiddleware::normalizeRole((string) ($_SESSION['role'] ?? 'student'));
+        if (\App\Middleware\RoleMiddleware::capabilitiesFor($role) === []) {
             return false;
         }
         $lastActivity = (int) ($_SESSION['last_activity'] ?? 0);

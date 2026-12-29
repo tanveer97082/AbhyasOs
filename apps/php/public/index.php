@@ -188,11 +188,23 @@ if ($path === '/api' || str_starts_with($path, '/api/')) {
     //  - Origin/Referer must stay same-origin whenever provided (including bearer calls).
     //  - Any request carrying a PHP session cookie must present the session-bound CSRF token,
     //    even on routes whose controllers do not call AuthMiddleware (e.g. logout, quiz).
+    //  - Credential/auth-entry endpoints remain protected by same-origin check above and rotate
+    //    the session upon success so a stale/cross-tab cookie never blocks signing in.
     if (!in_array($method, ['GET', 'HEAD', 'OPTIONS'], true)) {
         if (!SessionService::verifyOriginForMutation()) {
             Http::error('Invalid CSRF token or cross-origin request blocked.', 403);
         }
-        if (SessionService::userId() > 0 && !SessionService::verifyCsrfForMutation()) {
+        $csrfExemptAuthPaths = [
+            '/api/auth/login',
+            '/api/auth/register',
+            '/api/auth/firebase-login',
+            '/api/auth/mfa-verify',
+            '/api/auth/claim-admin',
+            '/api/auth/password-reset-request',
+            '/api/auth/password-reset',
+        ];
+        $requiresSessionCsrf = !in_array($path, $csrfExemptAuthPaths, true);
+        if ($requiresSessionCsrf && SessionService::userId() > 0 && !SessionService::verifyCsrfForMutation()) {
             Http::error('Invalid CSRF token or cross-origin request blocked.', 403);
         }
     }
@@ -515,7 +527,7 @@ match ($path) {
         $user = AuthMiddleware::optionalUser();
         if ($user === null) {
             Http::securityHeaders(true);
-            header('Location: /dashboard');
+            header('Location: /dashboard?signin=1&next=%2Fadmin');
             exit;
         }
         if (RoleMiddleware::capabilitiesFor((string) ($user['role'] ?? 'student')) === []) {

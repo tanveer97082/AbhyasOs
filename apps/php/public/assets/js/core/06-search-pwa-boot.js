@@ -486,6 +486,24 @@ async function bootApp() {
     initGoogleOneTap();
   }
   enforceGuestGate();
+
+  const authParams = new URLSearchParams(window.location.search);
+  const nextPath = String(authParams.get('next') || '').trim();
+  if (currentUser) {
+    const isAdminTarget = nextPath === '/admin' || nextPath.startsWith('/admin/');
+    const userRole = String(currentUser.role || 'student').toLowerCase();
+    const allowNext = nextPath.startsWith('/') && !nextPath.startsWith('//') && nextPath !== window.location.pathname + window.location.search
+      && (!isAdminTarget || !['student', 'topper', 'guest'].includes(userRole));
+    if (allowNext) {
+      location.assign(nextPath);
+      return;
+    }
+    if (typeof stripSigninQueryParam === 'function') stripSigninQueryParam();
+  } else if (authParams.get('signin') === '1' && typeof openAuthModal === 'function') {
+    openAuthModal();
+  } else if (typeof maybeOpenSetupWizard === 'function') {
+    maybeOpenSetupWizard();
+  }
 }
 
 if (document.readyState !== 'complete') {

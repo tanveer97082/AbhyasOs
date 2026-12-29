@@ -142,6 +142,41 @@ function applyClassSelection(track, sourceId = '') {
   }
 }
 
+function closeSetupWizard(skipped = false) {
+  const wizardModal = document.getElementById('setupWizardModal');
+  const wizardForm = document.getElementById('setupWizardForm');
+  const switcher = document.getElementById('quickClassSwitcher');
+  if (skipped) {
+    try { localStorage.setItem(SETUP_SKIPPED_KEY, '1'); } catch (_e) { /* ignore */ }
+    if (!readProfile()) {
+      const cls = wizardForm?.querySelector('select[name="studentClass"]')?.value || switcher?.value || 'class12';
+      saveProfile({ name: '', studentClass: cls });
+    }
+  }
+  if (!wizardModal || wizardModal.hidden) return;
+  wizardModal.hidden = true;
+  deactivateFocusTrap(wizardModal);
+}
+
+function maybeOpenSetupWizard() {
+  const wizardModal = document.getElementById('setupWizardModal');
+  const skipBtn = document.getElementById('setupWizardSkipBtn');
+  if (!wizardModal || !wizardModal.hidden) return;
+  const authModalOpen = !document.getElementById('authModal')?.hidden;
+  const isAppEmbed = document.documentElement.dataset.appEmbed === '1';
+  const wantsSignIn = new URLSearchParams(window.location.search).get('signin') === '1';
+  let setupSkipped = false;
+  try { setupSkipped = localStorage.getItem(SETUP_SKIPPED_KEY) === '1'; } catch (_e) { /* ignore */ }
+  const profile = readProfile();
+  const isSignedIn = Boolean(currentUser || authToken);
+  if (isAppEmbed || wantsSignIn || authModalOpen || profile || setupSkipped || isSignedIn) return;
+  wizardModal.hidden = false;
+  activateFocusTrap(wizardModal, {
+    initialFocus: wizardModal.querySelector('input[name="studentName"]') || skipBtn,
+    onClose: () => closeSetupWizard(true),
+  });
+}
+
 function initOnboardingAndSwitcher() {
   const switcher = document.getElementById('quickClassSwitcher');
   const wizardModal = document.getElementById('setupWizardModal');
@@ -151,38 +186,10 @@ function initOnboardingAndSwitcher() {
   if (switcher && switcher.dataset.bound === '1') return;
   if (switcher) switcher.dataset.bound = '1';
 
-  const markSetupSkipped = () => {
-    try { localStorage.setItem(SETUP_SKIPPED_KEY, '1'); } catch (_e) { /* ignore */ }
-  };
-
-  const closeSetupWizard = (skipped = false) => {
-    if (skipped) {
-      markSetupSkipped();
-      if (!readProfile()) {
-        const cls = wizardForm?.querySelector('select[name="studentClass"]')?.value || switcher?.value || 'class12';
-        saveProfile({ name: '', studentClass: cls });
-      }
-    }
-    if (!wizardModal || wizardModal.hidden) return;
-    wizardModal.hidden = true;
-    deactivateFocusTrap(wizardModal);
-  };
-
   const profile = readProfile();
-  let setupSkipped = false;
-  try { setupSkipped = localStorage.getItem(SETUP_SKIPPED_KEY) === '1'; } catch (_e) { /* ignore */ }
-  const isSignedIn = Boolean(currentUser || authToken);
   updateDashWelcome(currentUser?.student_class || profile?.studentClass);
-
-  const isAppEmbed = document.documentElement.dataset.appEmbed === '1';
-  if (profile && !isSignedIn) {
+  if (profile && !(currentUser || authToken)) {
     applyClassSelection(profile.studentClass);
-  } else if (!isAppEmbed && !profile && !setupSkipped && !isSignedIn && wizardModal) {
-    wizardModal.hidden = false;
-    activateFocusTrap(wizardModal, {
-      initialFocus: wizardModal.querySelector('input[name="studentName"]') || skipBtn,
-      onClose: () => closeSetupWizard(true),
-    });
   }
 
   skipBtn?.addEventListener('click', () => closeSetupWizard(true));
@@ -197,7 +204,7 @@ function initOnboardingAndSwitcher() {
     const name = String(fd.get('studentName') || '').trim();
     const studentClass = String(fd.get('studentClass') || 'class12');
     saveProfile({ name, studentClass });
-    markSetupSkipped();
+    try { localStorage.setItem(SETUP_SKIPPED_KEY, '1'); } catch (_e) { /* ignore */ }
     closeSetupWizard(false);
     applyClassSelection(studentClass);
     if (typeof updateSessionUi === 'function') updateSessionUi();

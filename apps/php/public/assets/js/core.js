@@ -102,6 +102,9 @@ const I18N = {
     authFullName: 'Full Name', authFullNamePh: 'Student name',
     authEmail: 'Email', authEmailPh: 'student@example.com',
     authPassword: 'Password', authPasswordPh: 'Minimum 8 characters',
+    authMfaCode: 'Authenticator Code (6 digits)', authMfaCodePh: 'Enter 6-digit code',
+    authMfaPrompt: 'Two-factor authentication required. Enter the 6-digit code from your authenticator app.',
+    authSigningIn: 'Signing in…', authCreating: 'Creating account…', authVerifyingCode: 'Verifying code…',
     authClass: 'Class', authMedium: 'Medium', optHindi: 'Hindi', optEnglish: 'English',
     authForgot: 'Forgot password?', showPassword: 'Show password', hidePassword: 'Hide password',
     googleSigningIn: 'Signing in with Google…', googleVerifying: 'Verifying account…',
@@ -179,6 +182,9 @@ const I18N = {
     authFullName: 'पूरा नाम', authFullNamePh: 'छात्र का नाम',
     authEmail: 'ईमेल', authEmailPh: 'student@example.com',
     authPassword: 'पासवर्ड', authPasswordPh: 'कम से कम 8 अक्षर',
+    authMfaCode: 'ऑथेंटिकेटर कोड (6 अंक)', authMfaCodePh: '6 अंकों का कोड दर्ज करें',
+    authMfaPrompt: 'दो-चरणीय सत्यापन आवश्यक है। अपने ऑथेंटिकेटर ऐप से 6 अंकों का कोड दर्ज करें।',
+    authSigningIn: 'साइन इन हो रहा है…', authCreating: 'खाता बनाया जा रहा है…', authVerifyingCode: 'कोड सत्यापित हो रहा है…',
     authClass: 'कक्षा', authMedium: 'माध्यम', optHindi: 'हिंदी', optEnglish: 'अंग्रेज़ी',
     authForgot: 'पासवर्ड भूल गए?', showPassword: 'पासवर्ड दिखाएँ', hidePassword: 'पासवर्ड छिपाएँ',
     googleSigningIn: 'Google से साइन इन हो रहा है…', googleVerifying: 'खाता सत्यापित हो रहा है…',
@@ -651,6 +657,12 @@ function applyGlobalLang() {
   updateSessionUi();
 }
 
+function syncCsrfToken(nextToken) {
+  csrfToken = nextToken || null;
+  const meta = document.querySelector('meta[name="csrf-token"]');
+  if (meta) meta.setAttribute('content', csrfToken || '');
+}
+
 async function api(path, options = {}) {
   const method = (options.method || 'GET').toUpperCase();
   const headers = Object.assign({ 'Content-Type': 'application/json', 'X-Requested-With': 'XMLHttpRequest' }, options.headers || {});
@@ -667,7 +679,7 @@ async function api(path, options = {}) {
   });
   const data = await res.json().catch(() => ({ ok: false, error: 'Invalid server response.' }));
   if (data && typeof data.csrfToken === 'string' && data.csrfToken) {
-    csrfToken = data.csrfToken;
+    syncCsrfToken(data.csrfToken);
   }
   if (!res.ok) {
     const err = new Error(data.error || `Request failed (${res.status})`);
@@ -876,12 +888,54 @@ function getFirebaseAuth() {
   return window.firebase.auth();
 }
 
+async function waitForFirebaseAuth(timeoutMs = 3000) {
+  const immediate = getFirebaseAuth();
+  if (immediate) return immediate;
+  const started = Date.now();
+  while (Date.now() - started < timeoutMs) {
+    await new Promise((resolve) => setTimeout(resolve, 150));
+    const ready = getFirebaseAuth();
+    if (ready) return ready;
+  }
+  return null;
+}
+
+function getSafeAuthRedirectTarget(authResult) {
+  try {
+    const params = new URLSearchParams(window.location.search);
+    const next = String(params.get('next') || '').trim();
+    if (next.startsWith('/') && !next.startsWith('//') && next !== window.location.pathname + window.location.search) {
+      if (next === '/admin' || next.startsWith('/admin/')) {
+        const caps = Array.isArray(authResult?.capabilities) ? authResult.capabilities : null;
+        const role = String(authResult?.user?.role || currentUser?.role || 'student').toLowerCase();
+        const isStaff = caps ? caps.length > 0 : !['student', 'topper', 'guest'].includes(role);
+        if (!isStaff) return '';
+      }
+      return next;
+    }
+  } catch { /* ignore */ }
+  return '';
+}
+
+function stripSigninQueryParam() {
+  try {
+    const url = new URL(window.location.href);
+    if (url.searchParams.has('signin') || url.searchParams.has('next')) {
+      url.searchParams.delete('signin');
+      url.searchParams.delete('next');
+      const cleaned = url.pathname + (url.searchParams.toString() ? `?${url.searchParams.toString()}` : '') + url.hash;
+      history.replaceState(null, '', cleaned);
+    }
+  } catch { /* ignore */ }
+}
+
 async function completeFirebaseLogin(payload) {
   setStatus('authStatus', tr('googleVerifying'));
   const res = await api('/api/auth/firebase-login', {
     method: 'POST',
     body: payload,
   });
+  if (res.csrfToken) syncCsrfToken(res.csrfToken);
   authToken = res.token || null;
   currentUser = res.user || null;
   if (currentUser?.student_class && typeof applyClassSelection === 'function') {
@@ -891,6 +945,12 @@ async function completeFirebaseLogin(payload) {
   closeAuthModal();
   try { window.google?.accounts?.id?.cancel(); } catch { /* ignore */ }
   toast(tr('googleSuccess'), 'ok');
+  const nextUrl = getSafeAuthRedirectTarget(res);
+  if (nextUrl) {
+    location.assign(nextUrl);
+    return res;
+  }
+  stripSigninQueryParam();
   window.dispatchEvent(new CustomEvent('abhyas:auth', { detail: { user: currentUser } }));
   if (document.body.dataset.page === 'dashboard' && typeof initDashboard === 'function') {
     initDashboard();
@@ -974,6 +1034,11 @@ function initGoogleOneTap() {
 function openAuthModal() {
   const modal = document.getElementById('authModal');
   if (!modal || !modal.hidden) return;
+  const wiz = document.getElementById('setupWizardModal');
+  if (wiz && !wiz.hidden) {
+    wiz.hidden = true;
+    deactivateFocusTrap(wiz);
+  }
   resetAuthPasswordVisibility();
   setStatus('authStatus', '');
   modal.hidden = false;
@@ -985,6 +1050,13 @@ function closeAuthModal() {
   const modal = document.getElementById('authModal');
   if (!modal || modal.hidden) return;
   resetAuthPasswordVisibility();
+  const mfaWrap = document.getElementById('authMfaWrap');
+  const mfaInput = document.getElementById('authMfaInput');
+  if (mfaWrap) mfaWrap.hidden = true;
+  if (mfaInput) {
+    mfaInput.required = false;
+    mfaInput.value = '';
+  }
   modal.hidden = true;
   deactivateFocusTrap(modal);
 }
@@ -1102,15 +1174,34 @@ function initChrome() {
 
   document.getElementById('authBtn')?.addEventListener('click', async () => {
     if (currentUser) {
-      try { await api('/api/auth/logout', { method: 'POST' }); } catch { /* ignore */ }
-      authToken = null;
-      csrfToken = null;
-      currentUser = null;
-      updateSessionUi();
-      toast(medium === 'hi' ? 'सफलतापूर्वक लॉग आउट हुए।' : 'Signed out.', 'info');
-      window.dispatchEvent(new CustomEvent('abhyas:auth', { detail: { user: null } }));
-      // Full redirect so session fully clears and guest UI re-renders
-      setTimeout(() => { location.href = '/'; }, 400);
+      const authBtn = document.getElementById('authBtn');
+      if (authBtn) authBtn.disabled = true;
+      try {
+        try {
+          await api('/api/auth/logout', { method: 'POST' });
+        } catch (err) {
+          if (err?.status === 403) {
+            try { await api('/api/auth/me'); } catch { /* ignore */ }
+            await api('/api/auth/logout', { method: 'POST' });
+          } else {
+            throw err;
+          }
+        }
+        try { await getFirebaseAuth()?.signOut(); } catch { /* ignore */ }
+        try { window.google?.accounts?.id?.disableAutoSelect?.(); } catch { /* ignore */ }
+        authToken = null;
+        syncCsrfToken(null);
+        currentUser = null;
+        updateSessionUi();
+        toast(medium === 'hi' ? 'सफलतापूर्वक लॉग आउट हुए।' : 'Signed out.', 'info');
+        window.dispatchEvent(new CustomEvent('abhyas:auth', { detail: { user: null } }));
+        // Full redirect so session fully clears and guest UI re-renders
+        setTimeout(() => { location.href = '/'; }, 300);
+      } catch (err) {
+        toast(err?.message || (medium === 'hi' ? 'लॉग आउट विफल रहा। कृपया पेज रीफ़्रेश करें।' : 'Sign out failed. Please refresh and try again.'), 'error');
+      } finally {
+        if (authBtn) authBtn.disabled = false;
+      }
     } else {
       openAuthModal();
     }
@@ -1122,8 +1213,37 @@ function initChrome() {
   });
 
   let authMode = 'login';
+  let pendingMfaChallenge = '';
   const authModalEl = document.getElementById('authModal');
   if (authModalEl) authModalEl.dataset.authMode = authMode;
+
+  const syncAuthModeFields = () => {
+    const isReg = authMode === 'register';
+    const nameWrap = document.getElementById('authNameWrap');
+    const extraWrap = document.getElementById('authExtraWrap');
+    const mfaWrap = document.getElementById('authMfaWrap');
+    const mfaInput = document.getElementById('authMfaInput');
+    const nameInput = document.querySelector('#authForm input[name="name"]');
+    const pwInput = document.getElementById('authPasswordInput');
+    const submitBtn = document.getElementById('authSubmitBtn');
+    const titleEl = document.getElementById('authModalTitle');
+    if (nameWrap) nameWrap.hidden = !isReg;
+    if (extraWrap) extraWrap.hidden = !isReg;
+    if (nameInput) nameInput.required = isReg;
+    if (pwInput) {
+      if (isReg) pwInput.setAttribute('minlength', '8');
+      else pwInput.removeAttribute('minlength');
+      pwInput.setAttribute('autocomplete', isReg ? 'new-password' : 'current-password');
+    }
+    pendingMfaChallenge = '';
+    if (mfaWrap) mfaWrap.hidden = true;
+    if (mfaInput) {
+      mfaInput.required = false;
+      mfaInput.value = '';
+    }
+    if (submitBtn) submitBtn.textContent = tr(isReg ? 'authCreateAccount' : 'signIn');
+    if (titleEl) titleEl.textContent = tr(isReg ? 'authTitleRegister' : 'authTitleLogin');
+  };
 
   document.getElementById('authPasswordToggle')?.addEventListener('click', () => {
     const pwInput = document.getElementById('authPasswordInput');
@@ -1146,25 +1266,22 @@ function initChrome() {
         b.setAttribute('aria-selected', active ? 'true' : 'false');
         b.setAttribute('tabindex', active ? '0' : '-1');
       });
-      document.getElementById('authNameWrap').hidden = authMode !== 'register';
-      document.getElementById('authExtraWrap').hidden = authMode !== 'register';
-      document.getElementById('authSubmitBtn').textContent = tr(authMode === 'register' ? 'authCreateAccount' : 'signIn');
-      document.getElementById('authModalTitle').textContent = tr(authMode === 'register' ? 'authTitleRegister' : 'authTitleLogin');
+      syncAuthModeFields();
       resetAuthPasswordVisibility();
       setStatus('authStatus', '');
     });
   });
 
   document.getElementById('authGoogleBtn')?.addEventListener('click', async () => {
-    const fbAuth = getFirebaseAuth();
-    if (!fbAuth) {
-      setStatus('authStatus', tr('googleUnavailable'), 'error');
-      return;
-    }
     const googleBtn = document.getElementById('authGoogleBtn');
     if (googleBtn) googleBtn.disabled = true;
     try {
       setStatus('authStatus', tr('googleSigningIn'));
+      const fbAuth = await waitForFirebaseAuth();
+      if (!fbAuth) {
+        setStatus('authStatus', tr('googleUnavailable'), 'error');
+        return;
+      }
       const provider = new window.firebase.auth.GoogleAuthProvider();
       provider.addScope('email');
       provider.addScope('profile');
@@ -1180,6 +1297,8 @@ function initChrome() {
         || code === 'auth/cancelled-popup-request'
       ) {
         try {
+          const fbAuth = getFirebaseAuth();
+          if (!fbAuth) throw err;
           const provider = new window.firebase.auth.GoogleAuthProvider();
           provider.addScope('email');
           provider.addScope('profile');
@@ -1190,6 +1309,10 @@ function initChrome() {
           return;
         }
       }
+      if (code === 'auth/unauthorized-domain') {
+        setStatus('authStatus', medium === 'hi' ? 'इस डोमेन के लिए Google लॉगिन अधिकृत नहीं है। कृपया ईमेल से लॉग इन करें।' : 'Google sign-in is not authorized for this domain yet. Please sign in with email.', 'error');
+        return;
+      }
       setStatus('authStatus', err?.message || tr('googleError'), 'error');
     } finally {
       if (googleBtn) googleBtn.disabled = false;
@@ -1198,21 +1321,61 @@ function initChrome() {
 
   document.getElementById('authForm')?.addEventListener('submit', async (e) => {
     e.preventDefault();
-    const fd = new FormData(e.target);
-    const payload = {
-      email: String(fd.get('email') || '').trim(),
-      password: String(fd.get('password') || ''),
-    };
-    if (authMode === 'register') {
-      payload.name = String(fd.get('name') || '').trim();
-      payload.class = String(fd.get('class') || 'class12');
-      payload.medium = String(fd.get('medium') || 'hi');
-    }
+    const form = e.target;
+    const submitBtn = document.getElementById('authSubmitBtn');
+    const mfaWrap = document.getElementById('authMfaWrap');
+    const mfaInput = document.getElementById('authMfaInput');
+    if (submitBtn?.disabled) return;
+    if (submitBtn) submitBtn.disabled = true;
+
     try {
-      const res = await api(authMode === 'register' ? '/api/auth/register' : '/api/auth/login', {
-        method: 'POST',
-        body: payload,
-      });
+      const fd = new FormData(form);
+      let res;
+      if (pendingMfaChallenge && mfaWrap && !mfaWrap.hidden) {
+        const totpCode = String(fd.get('totpCode') || '').trim();
+        setStatus('authStatus', tr('authVerifyingCode'));
+        res = await api('/api/auth/mfa-verify', {
+          method: 'POST',
+          body: { mfa_challenge: pendingMfaChallenge, totp_code: totpCode },
+        });
+      } else {
+        const payload = {
+          email: String(fd.get('email') || '').trim(),
+          password: String(fd.get('password') || ''),
+        };
+        if (authMode === 'register') {
+          payload.name = String(fd.get('name') || '').trim();
+          payload.class = String(fd.get('class') || 'class12');
+          payload.medium = String(fd.get('medium') || 'hi');
+          setStatus('authStatus', tr('authCreating'));
+        } else {
+          setStatus('authStatus', tr('authSigningIn'));
+        }
+        res = await api(authMode === 'register' ? '/api/auth/register' : '/api/auth/login', {
+          method: 'POST',
+          body: payload,
+        });
+      }
+
+      if (res && res.mfa_required) {
+        pendingMfaChallenge = String(res.mfa_challenge || '');
+        if (mfaWrap) mfaWrap.hidden = false;
+        if (mfaInput) {
+          mfaInput.required = true;
+          mfaInput.value = '';
+          mfaInput.focus();
+        }
+        setStatus('authStatus', tr('authMfaPrompt'));
+        return;
+      }
+
+      pendingMfaChallenge = '';
+      if (mfaWrap) mfaWrap.hidden = true;
+      if (mfaInput) {
+        mfaInput.required = false;
+        mfaInput.value = '';
+      }
+      if (res?.csrfToken) syncCsrfToken(res.csrfToken);
       authToken = res.token || null;
       currentUser = res.user || null;
       if (currentUser?.student_class && typeof applyClassSelection === 'function') {
@@ -1220,11 +1383,19 @@ function initChrome() {
       }
       updateSessionUi();
       closeAuthModal();
+      const nextUrl = getSafeAuthRedirectTarget(res);
+      if (nextUrl) {
+        location.assign(nextUrl);
+        return;
+      }
+      stripSigninQueryParam();
       window.dispatchEvent(new CustomEvent('abhyas:auth', { detail: { user: currentUser } }));
       const page = document.body.dataset.page;
       if (page === 'dashboard') initDashboard();
     } catch (err) {
       setStatus('authStatus', err.message, 'error');
+    } finally {
+      if (submitBtn) submitBtn.disabled = false;
     }
   });
 }
@@ -1270,6 +1441,7 @@ window.AbhyasApp = {
   containsMathSyntax,
   sanitizeHtmlToFragment,
   getLang: () => medium,
+  getCsrfToken: () => csrfToken,
   hasToken: () => Boolean(authToken || currentUser),
   getUser: () => currentUser,
   setPendingPaperSession: (session) => { pendingPaperSession = session; },
@@ -1430,6 +1602,41 @@ function applyClassSelection(track, sourceId = '') {
   }
 }
 
+function closeSetupWizard(skipped = false) {
+  const wizardModal = document.getElementById('setupWizardModal');
+  const wizardForm = document.getElementById('setupWizardForm');
+  const switcher = document.getElementById('quickClassSwitcher');
+  if (skipped) {
+    try { localStorage.setItem(SETUP_SKIPPED_KEY, '1'); } catch (_e) { /* ignore */ }
+    if (!readProfile()) {
+      const cls = wizardForm?.querySelector('select[name="studentClass"]')?.value || switcher?.value || 'class12';
+      saveProfile({ name: '', studentClass: cls });
+    }
+  }
+  if (!wizardModal || wizardModal.hidden) return;
+  wizardModal.hidden = true;
+  deactivateFocusTrap(wizardModal);
+}
+
+function maybeOpenSetupWizard() {
+  const wizardModal = document.getElementById('setupWizardModal');
+  const skipBtn = document.getElementById('setupWizardSkipBtn');
+  if (!wizardModal || !wizardModal.hidden) return;
+  const authModalOpen = !document.getElementById('authModal')?.hidden;
+  const isAppEmbed = document.documentElement.dataset.appEmbed === '1';
+  const wantsSignIn = new URLSearchParams(window.location.search).get('signin') === '1';
+  let setupSkipped = false;
+  try { setupSkipped = localStorage.getItem(SETUP_SKIPPED_KEY) === '1'; } catch (_e) { /* ignore */ }
+  const profile = readProfile();
+  const isSignedIn = Boolean(currentUser || authToken);
+  if (isAppEmbed || wantsSignIn || authModalOpen || profile || setupSkipped || isSignedIn) return;
+  wizardModal.hidden = false;
+  activateFocusTrap(wizardModal, {
+    initialFocus: wizardModal.querySelector('input[name="studentName"]') || skipBtn,
+    onClose: () => closeSetupWizard(true),
+  });
+}
+
 function initOnboardingAndSwitcher() {
   const switcher = document.getElementById('quickClassSwitcher');
   const wizardModal = document.getElementById('setupWizardModal');
@@ -1439,38 +1646,10 @@ function initOnboardingAndSwitcher() {
   if (switcher && switcher.dataset.bound === '1') return;
   if (switcher) switcher.dataset.bound = '1';
 
-  const markSetupSkipped = () => {
-    try { localStorage.setItem(SETUP_SKIPPED_KEY, '1'); } catch (_e) { /* ignore */ }
-  };
-
-  const closeSetupWizard = (skipped = false) => {
-    if (skipped) {
-      markSetupSkipped();
-      if (!readProfile()) {
-        const cls = wizardForm?.querySelector('select[name="studentClass"]')?.value || switcher?.value || 'class12';
-        saveProfile({ name: '', studentClass: cls });
-      }
-    }
-    if (!wizardModal || wizardModal.hidden) return;
-    wizardModal.hidden = true;
-    deactivateFocusTrap(wizardModal);
-  };
-
   const profile = readProfile();
-  let setupSkipped = false;
-  try { setupSkipped = localStorage.getItem(SETUP_SKIPPED_KEY) === '1'; } catch (_e) { /* ignore */ }
-  const isSignedIn = Boolean(currentUser || authToken);
   updateDashWelcome(currentUser?.student_class || profile?.studentClass);
-
-  const isAppEmbed = document.documentElement.dataset.appEmbed === '1';
-  if (profile && !isSignedIn) {
+  if (profile && !(currentUser || authToken)) {
     applyClassSelection(profile.studentClass);
-  } else if (!isAppEmbed && !profile && !setupSkipped && !isSignedIn && wizardModal) {
-    wizardModal.hidden = false;
-    activateFocusTrap(wizardModal, {
-      initialFocus: wizardModal.querySelector('input[name="studentName"]') || skipBtn,
-      onClose: () => closeSetupWizard(true),
-    });
   }
 
   skipBtn?.addEventListener('click', () => closeSetupWizard(true));
@@ -1485,7 +1664,7 @@ function initOnboardingAndSwitcher() {
     const name = String(fd.get('studentName') || '').trim();
     const studentClass = String(fd.get('studentClass') || 'class12');
     saveProfile({ name, studentClass });
-    markSetupSkipped();
+    try { localStorage.setItem(SETUP_SKIPPED_KEY, '1'); } catch (_e) { /* ignore */ }
     closeSetupWizard(false);
     applyClassSelection(studentClass);
     if (typeof updateSessionUi === 'function') updateSessionUi();
@@ -2774,6 +2953,24 @@ async function bootApp() {
     initGoogleOneTap();
   }
   enforceGuestGate();
+
+  const authParams = new URLSearchParams(window.location.search);
+  const nextPath = String(authParams.get('next') || '').trim();
+  if (currentUser) {
+    const isAdminTarget = nextPath === '/admin' || nextPath.startsWith('/admin/');
+    const userRole = String(currentUser.role || 'student').toLowerCase();
+    const allowNext = nextPath.startsWith('/') && !nextPath.startsWith('//') && nextPath !== window.location.pathname + window.location.search
+      && (!isAdminTarget || !['student', 'topper', 'guest'].includes(userRole));
+    if (allowNext) {
+      location.assign(nextPath);
+      return;
+    }
+    if (typeof stripSigninQueryParam === 'function') stripSigninQueryParam();
+  } else if (authParams.get('signin') === '1' && typeof openAuthModal === 'function') {
+    openAuthModal();
+  } else if (typeof maybeOpenSetupWizard === 'function') {
+    maybeOpenSetupWizard();
+  }
 }
 
 if (document.readyState !== 'complete') {

@@ -563,13 +563,17 @@ $siteLogoUrl = trim((string) ($siteSettings['site_logo'] ?? ''));
         <div class="field">
           <label for="authPasswordInput" data-i18n="authPassword">Password</label>
           <div style="position:relative; display:flex; align-items:center;">
-            <input type="password" id="authPasswordInput" name="password" required minlength="8" maxlength="128" data-i18n-placeholder="authPasswordPh" placeholder="Minimum 8 characters" autocomplete="current-password" aria-describedby="authPasswordHint authStatus" style="padding-right:42px;" />
+            <input type="password" id="authPasswordInput" name="password" required maxlength="128" data-i18n-placeholder="authPasswordPh" placeholder="Minimum 8 characters" autocomplete="current-password" aria-describedby="authPasswordHint authStatus" style="padding-right:42px;" />
             <button type="button" id="authPasswordToggle" class="icon-btn" aria-label="Show password" aria-pressed="false" aria-controls="authPasswordInput" style="position:absolute; right:4px; top:50%; transform:translateY(-50%); width:32px; height:32px; min-height:32px; border:none; background:transparent;">
               <?= portalSvg('eye', 'ui-svg ui-svg-sm') ?>
             </button>
           </div>
           <span id="authPasswordHint" data-i18n="authPasswordPh" style="position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0;">Minimum 8 characters</span>
         </div>
+        <label class="field" id="authMfaWrap" hidden>
+          <span data-i18n="authMfaCode">Authenticator Code (6 digits)</span>
+          <input type="text" id="authMfaInput" name="totpCode" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" autocomplete="one-time-code" data-i18n-placeholder="authMfaCodePh" placeholder="Enter 6-digit code" />
+        </label>
         <div id="authExtraWrap" class="grid-2" hidden>
           <label class="field">
             <span data-i18n="authClass">Class</span>

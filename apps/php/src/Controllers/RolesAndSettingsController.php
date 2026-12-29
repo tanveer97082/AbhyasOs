@@ -749,7 +749,7 @@ final class RolesAndSettingsController
                    VALUES (:n, :e, :p, :r, :b, :br, :c, :bo, :m)
                    ON DUPLICATE KEY UPDATE name = VALUES(name), role = VALUES(role), is_banned = VALUES(is_banned),
                      ban_reason = VALUES(ban_reason), student_class = VALUES(student_class), board = VALUES(board),
-                     medium = VALUES(medium), updated_at = datetime(\'now\')'
+                     medium = VALUES(medium), updated_at = NOW()'
                 : 'INSERT INTO users (name, email, password_hash, role, is_banned, ban_reason, student_class, board, medium, created_at, updated_at)
                    VALUES (:n, :e, :p, :r, :b, :br, :c, :bo, :m, datetime(\'now\'), datetime(\'now\'))
                    ON CONFLICT(email) DO UPDATE SET name = excluded.name, role = excluded.role, is_banned = excluded.is_banned,
@@ -976,7 +976,8 @@ final class RolesAndSettingsController
         if ($json === false) {
             return 0;
         }
-        $stmt = $pdo->prepare('UPDATE site_settings SET setting_value = :v, updated_by = :uid, updated_at = datetime(\'now\') WHERE setting_key = :k');
+        $nowExpr = $isMysql ? 'NOW()' : "datetime('now')";
+        $stmt = $pdo->prepare("UPDATE site_settings SET setting_value = :v, updated_by = :uid, updated_at = {$nowExpr} WHERE setting_key = :k");
         $stmt->execute([':v' => $json, ':uid' => (int) $actor['id'], ':k' => 'builder_layout']);
         if ($stmt->rowCount() === 0) {
             $sql = $isMysql

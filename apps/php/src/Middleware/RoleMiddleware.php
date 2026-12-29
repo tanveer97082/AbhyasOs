@@ -350,8 +350,17 @@ final class RoleMiddleware
             $stmt->execute([':uid' => $uid, ':role' => $role]);
             $grant = $stmt->fetch();
             if (!is_array($grant)) {
-                // No active grant for this staff role -> not staff.
-                return 'student';
+                // Only demote when a matching staff grant was explicitly revoked.
+                // Legacy/pre-Phase-9.2 staff accounts and accounts created via admin user
+                // management may have no role_grants row yet and must retain their staff role.
+                $revokedStmt = $pdo->prepare(
+                    'SELECT 1 FROM role_grants WHERE user_id = :uid AND role_key = :role AND revoked_at IS NOT NULL LIMIT 1'
+                );
+                $revokedStmt->execute([':uid' => $uid, ':role' => $role]);
+                if ($revokedStmt->fetchColumn() !== false) {
+                    return 'student';
+                }
+                return $role;
             }
             $expires = (string) ($grant['expires_at'] ?? '');
             if ($expires !== '' && strtotime($expires) <= time()) {

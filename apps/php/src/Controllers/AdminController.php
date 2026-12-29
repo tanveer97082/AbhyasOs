@@ -411,6 +411,20 @@ final class AdminController
             ':medium' => $medium,
         ]);
         $userId = (int) $pdo->lastInsertId();
+        if (RoleMiddleware::capabilitiesFor($role) !== []) {
+            try {
+                $pdo->prepare(
+                    'INSERT INTO role_grants (user_id, role_key, granted_by, reason) VALUES (:uid, :rk, :gb, :rsn)'
+                )->execute([
+                    ':uid' => $userId,
+                    ':rk' => $role,
+                    ':gb' => (int) $actor['id'],
+                    ':rsn' => 'Created by admin user management',
+                ]);
+            } catch (\Throwable) {
+                // Non-fatal if role_grants is absent in minimal setups.
+            }
+        }
 
         AuditLogger::record($actor, 'user.create', 'user', (string) $userId, ['email' => $email, 'role' => $role]);
         Http::json([
@@ -1426,11 +1440,12 @@ final class AdminController
 
         // Deduplication: same user + same target + same item within 24h → return existing report
         $pdo = Database::pdo();
-        $dupSql = 'SELECT id, status FROM content_reports
+        $sinceExpr = Database::driver() === 'mysql' ? 'DATE_SUB(NOW(), INTERVAL 1 DAY)' : "datetime('now', '-1 day')";
+        $dupSql = "SELECT id, status FROM content_reports
                    WHERE reporter_id = :rid AND target_type = :tt AND subject_id = :sid
                      AND chapter_id = :chid AND item_ref = :iref
-                     AND created_at >= datetime(\'now\', \'-1 day\')
-                   ORDER BY created_at DESC LIMIT 1';
+                     AND created_at >= {$sinceExpr}
+                   ORDER BY created_at DESC LIMIT 1";
         $dupStmt = $pdo->prepare($dupSql);
         $dupStmt->execute([
             ':rid' => (int) $user['id'],

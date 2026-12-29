@@ -66,12 +66,14 @@ final class StaffProtectionController
         $body = Http::jsonBody();
         $sessionId = trim((string) ($body['sessionId'] ?? ''));
         $revokeAllOthers = !empty($body['revokeAllOthers']);
+        $nowExpr = Database::driver() === 'mysql' ? 'NOW()' : "datetime('now')";
+        $currentRecordId = SessionService::sessionRecordId();
 
         if ($revokeAllOthers) {
             $pdo = Database::pdo();
             $pdo->prepare(
-                'UPDATE user_sessions SET revoked_at = datetime(\'now\') WHERE user_id = :uid AND id != :current AND revoked_at IS NULL'
-            )->execute([':uid' => $userId, ':current' => session_id()]);
+                "UPDATE user_sessions SET revoked_at = {$nowExpr} WHERE user_id = :uid AND id != :current AND revoked_at IS NULL"
+            )->execute([':uid' => $userId, ':current' => $currentRecordId]);
             AuditLogger::record($actor, 'session.revoke_all_others', 'user_sessions', (string) $userId, []);
             Http::json(['ok' => true, 'revokedAllOthers' => true]);
         }
@@ -88,7 +90,7 @@ final class StaffProtectionController
             Http::error('Session not found.', 404);
         }
 
-        $pdo->prepare('UPDATE user_sessions SET revoked_at = datetime(\'now\') WHERE id = :sid AND user_id = :uid')
+        $pdo->prepare("UPDATE user_sessions SET revoked_at = {$nowExpr} WHERE id = :sid AND user_id = :uid")
             ->execute([':sid' => $sessionId, ':uid' => $userId]);
         AuditLogger::record($actor, 'session.revoke', 'user_sessions', $sessionId, []);
         Http::json(['ok' => true, 'revokedSessionId' => $sessionId]);
@@ -127,22 +129,58 @@ final class StaffProtectionController
         }
 
         $pdo = Database::pdo();
+        $isMysql = Database::driver() === 'mysql';
         if ($enable) {
-            $secret = bin2hex(random_bytes(16)); // 128-bit TOTP secret placeholder
-            $stmt = $pdo->prepare(
-                'INSERT INTO user_mfa (user_id, enabled, method, secret_enc, created_at, updated_at)
-                 VALUES (:uid, 1, :method, :secret, datetime(\'now\'), datetime(\'now\'))
-                 ON CONFLICT(user_id) DO UPDATE SET enabled = 1, method = :method, secret_enc = :secret, updated_at = datetime(\'now\')'
-            );
+            $secret = bin2hex(random_bytes(16)); // 128-bit TOTP secret
+            $sql = $isMysql
+                ? 'INSERT INTO user_mfa (user_id, enabled, method, secret_enc, created_at, updated_at)
+                   VALUES (:uid, 1, :method, :secret, NOW(), NOW())
+                   ON DUPLICATE KEY UPDATE enabled = 1, method = VALUES(method), secret_enc = VALUES(secret_enc), updated_at = NOW()'
+                : 'INSERT INTO user_mfa (user_id, enabled, method, secret_enc, created_at, updated_at)
+                   VALUES (:uid, 1, :method, :secret, datetime(\'now\'), datetime(\'now\'))
+                   ON CONFLICT(user_id) DO UPDATE SET enabled = 1, method = excluded.method, secret_enc = excluded.secret_enc, updated_at = datetime(\'now\')';
+            $stmt = $pdo->prepare($sql);
             $stmt->execute([':uid' => $userId, ':method' => $method, ':secret' => $secret]);
+            $base32 = self::hexToBase32($secret);
+            $label = rawurlencode('AbhyasOS:' . (string) ($actor['email'] ?? ('user-' . $userId)));
+            $otpauthUri = 'otpauth://totp/' . $label . '?secret=' . $base32 . '&issuer=AbhyasOS';
             AuditLogger::record($actor, 'mfa_enabled', 'user_mfa', (string) $userId, ['method' => $method]);
-            Http::json(['ok' => true, 'mfa' => ['enabled' => true, 'method' => $method]]);
+            Http::json([
+                'ok' => true,
+                'mfa' => [
+                    'enabled' => true,
+                    'method' => $method,
+                    'secretBase32' => $base32,
+                    'otpauthUri' => $otpauthUri,
+                ],
+            ]);
         } else {
-            $pdo->prepare('UPDATE user_mfa SET enabled = 0, updated_at = datetime(\'now\') WHERE user_id = :uid')
+            $nowExpr = $isMysql ? 'NOW()' : "datetime('now')";
+            $pdo->prepare("UPDATE user_mfa SET enabled = 0, updated_at = {$nowExpr} WHERE user_id = :uid")
                 ->execute([':uid' => $userId]);
             AuditLogger::record($actor, 'mfa_disabled', 'user_mfa', (string) $userId, []);
             Http::json(['ok' => true, 'mfa' => ['enabled' => false, 'method' => $method]]);
         }
+    }
+
+    private static function hexToBase32(string $hex): string
+    {
+        $raw = hex2bin($hex);
+        if ($raw === false || $raw === '') {
+            return '';
+        }
+        $alphabet = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ234567';
+        $bits = '';
+        $len = strlen($raw);
+        for ($i = 0; $i < $len; $i++) {
+            $bits .= str_pad(decbin(ord($raw[$i])), 8, '0', STR_PAD_LEFT);
+        }
+        $out = '';
+        for ($i = 0; $i < strlen($bits); $i += 5) {
+            $chunk = str_pad(substr($bits, $i, 5), 5, '0', STR_PAD_RIGHT);
+            $out .= $alphabet[bindec($chunk)];
+        }
+        return $out;
     }
 
     public function alerts(): never

@@ -30,6 +30,7 @@
 
 import fs from 'node:fs';
 import path from 'node:path';
+import crypto from 'node:crypto';
 import { spawn } from 'node:child_process';
 
 const ROOT = process.cwd();
@@ -602,6 +603,136 @@ async function main() {
       const j = res.json;
       ok('settings get after save HTTP 200', res.status === 200, `got ${res.status}`);
       ok('settings default_theme is dark', j?.settings?.default_theme === 'dark');
+    });
+
+    // =======================================================================
+    // Flow 8.5: Login reliability regressions (401, stale CSRF, staff role, MFA)
+    // =======================================================================
+    await flow('Auth regressions: wrong email 401, stale CSRF login, cross-origin 403, staff & MFA', async () => {
+      // 1. Unknown email must return 401 (never 500 FK violation on login_alerts)
+      const badEmail = await http('POST', `${BASE}/api/auth/login`, {
+        email: `nonexistent_${Date.now()}@abhyasos.test`,
+        password: 'WrongPassword123',
+      });
+      ok('unknown email returns 401 (not 500)', badEmail.status === 401, `got ${badEmail.status}`);
+
+      // 2. Same-origin login with stale session cookie + bad X-CSRF-Token must still succeed (200),
+      //    while cross-origin POST /api/auth/login must still return 403.
+      const resStaleCookie = await fetch(`${BASE}/api/auth/login`, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          Cookie: cookieHeader,
+          'X-CSRF-Token': 'stale-invalid-csrf-token',
+          Origin: BASE,
+        },
+        body: JSON.stringify({ email: 'admin@abhyasos.local', password: adminPassword }),
+      });
+      ok('same-origin login with stale CSRF token returns 200', resStaleCookie.status === 200, `got ${resStaleCookie.status}`);
+
+      const resCrossOrigin = await fetch(`${BASE}/api/auth/login`, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          Origin: 'https://evil.example',
+        },
+        body: JSON.stringify({ email: 'admin@abhyasos.local', password: adminPassword }),
+      });
+      ok('cross-origin login blocked with 403', resCrossOrigin.status === 403, `got ${resCrossOrigin.status}`);
+
+      // Re-sync global admin session jar after stale-cookie test rotated session id
+      const adminRelog = await http('POST', `${BASE}/api/auth/login`, {
+        email: 'admin@abhyasos.local',
+        password: adminPassword,
+      });
+      extractSession(adminRelog);
+      adminToken = adminRelog.json?.token ?? adminToken;
+      csrfToken = adminRelog.json?.csrfToken ?? csrfToken;
+
+      // 3. Create an `admin` (non-super_admin) user via Admin API and verify login + /api/auth/me + /api/admin/overview
+      const staffEmail = `staff_admin_${Date.now()}@abhyasos.test`;
+      const staffPass = 'StaffAdmin.2027!';
+      const createdStaff = await http('POST', `${BASE}/api/admin/users`, {
+        name: 'Staff Admin',
+        email: staffEmail,
+        password: staffPass,
+        role: 'admin',
+      }, { Authorization: `Bearer ${adminToken}` });
+      ok('create admin user HTTP 201', createdStaff.status === 201, `got ${createdStaff.status}`);
+
+      const staffLoginRes = await fetch(`${BASE}/api/auth/login`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', Origin: BASE },
+        body: JSON.stringify({ email: staffEmail, password: staffPass }),
+      });
+      const staffCookie = (staffLoginRes.headers.get('set-cookie') || '').split(';')[0];
+      const staffLoginJson = await staffLoginRes.json();
+      ok('non-super_admin login HTTP 200', staffLoginRes.status === 200, `got ${staffLoginRes.status}`);
+      ok('non-super_admin login preserves admin role', staffLoginJson?.user?.role === 'admin', `got ${staffLoginJson?.user?.role}`);
+
+      const staffMeRes = await fetch(`${BASE}/api/auth/me`, {
+        headers: { Cookie: staffCookie, Authorization: `Bearer ${staffLoginJson?.token || ''}` },
+      });
+      const staffMeJson = await staffMeRes.json();
+      ok('non-super_admin /api/auth/me preserves admin role', staffMeJson?.user?.role === 'admin', `got ${staffMeJson?.user?.role}`);
+
+      const staffOverviewRes = await fetch(`${BASE}/api/admin/overview`, {
+        headers: { Cookie: staffCookie, Authorization: `Bearer ${staffLoginJson?.token || ''}` },
+      });
+      ok('non-super_admin /api/admin/overview HTTP 200', staffOverviewRes.status === 200, `got ${staffOverviewRes.status}`);
+
+      // 4. Enable TOTP MFA for staff admin, verify mfa_required + mfa-verify completes login
+      const mfaToggleRes = await fetch(`${BASE}/api/admin/staff/mfa/toggle`, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          Cookie: staffCookie,
+          'X-CSRF-Token': staffLoginJson?.csrfToken || '',
+          Origin: BASE,
+        },
+        body: JSON.stringify({ enable: true, method: 'totp' }),
+      });
+      const mfaToggleJson = await mfaToggleRes.json();
+      ok('MFA toggle HTTP 200', mfaToggleRes.status === 200, `got ${mfaToggleRes.status}`);
+      const secretBase32 = String(mfaToggleJson?.mfa?.secretBase32 || '');
+      ok('MFA toggle returns Base32 setup key', secretBase32.length >= 16);
+
+      const base32Chars = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ234567';
+      let bits = '';
+      for (const ch of secretBase32.toUpperCase()) {
+        const idx = base32Chars.indexOf(ch);
+        if (idx >= 0) bits += idx.toString(2).padStart(5, '0');
+      }
+      const keyBytes = [];
+      for (let i = 0; i + 8 <= bits.length; i += 8) keyBytes.push(parseInt(bits.slice(i, i + 8), 2));
+      const counterBuf = Buffer.alloc(8);
+      counterBuf.writeUInt32BE(Math.floor(Date.now() / 30000), 4);
+      const hmac = crypto.createHmac('sha1', Buffer.from(keyBytes)).update(counterBuf).digest();
+      const offset = hmac[19] & 0x0f;
+      const otpCode = String((((hmac[offset] & 0x7f) << 24) | ((hmac[offset + 1] & 0xff) << 16) | ((hmac[offset + 2] & 0xff) << 8) | (hmac[offset + 3] & 0xff)) % 1000000).padStart(6, '0');
+
+      const mfaStep1 = await fetch(`${BASE}/api/auth/login`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', Origin: BASE },
+        body: JSON.stringify({ email: staffEmail, password: staffPass }),
+      });
+      const mfaStep1Cookie = (mfaStep1.headers.get('set-cookie') || '').split(';')[0];
+      const mfaStep1Json = await mfaStep1.json();
+      ok('MFA-enrolled login returns mfa_required=true', mfaStep1.status === 200 && mfaStep1Json?.mfa_required === true);
+
+      const mfaStep2 = await fetch(`${BASE}/api/auth/mfa-verify`, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          Cookie: mfaStep1Cookie,
+          'X-CSRF-Token': mfaStep1Json?.csrfToken || '',
+          Origin: BASE,
+        },
+        body: JSON.stringify({ mfa_challenge: mfaStep1Json?.mfa_challenge || '', totp_code: otpCode }),
+      });
+      const mfaStep2Json = await mfaStep2.json();
+      ok('MFA verify HTTP 200 with valid TOTP', mfaStep2.status === 200 && mfaStep2Json?.ok === true, `got ${mfaStep2.status}`);
+      ok('MFA verify preserves admin role', mfaStep2Json?.user?.role === 'admin', `got ${mfaStep2Json?.user?.role}`);
     });
 
     // =======================================================================

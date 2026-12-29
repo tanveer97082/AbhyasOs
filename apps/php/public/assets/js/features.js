@@ -2577,13 +2577,10 @@
 
     async function checkStaffRole() {
       try {
-        const res = await fetch('/api/auth/me', { credentials: 'same-origin' });
-        if (!res.ok) {
-          isStaff = false;
-        } else {
-          const data = await res.json();
-          isStaff = Boolean(data && data.ok && Array.isArray(data.capabilities) && data.capabilities.length > 0);
-        }
+        const data = typeof ctx === 'function' && ctx().api
+          ? await ctx().api('/api/auth/me')
+          : await fetch('/api/auth/me', { credentials: 'same-origin' }).then((r) => (r.ok ? r.json() : null));
+        isStaff = Boolean(data && data.ok && Array.isArray(data.capabilities) && data.capabilities.length > 0);
       } catch {
         isStaff = false;
       }
@@ -2606,8 +2603,11 @@
     }
 
     function csrfHeaders(extra = {}) {
+      const liveToken = typeof ctx === 'function' && typeof ctx().getCsrfToken === 'function'
+        ? ctx().getCsrfToken()
+        : '';
       const meta = document.querySelector('meta[name="csrf-token"]');
-      const token = meta ? meta.getAttribute('content') : '';
+      const token = liveToken || (meta ? meta.getAttribute('content') : '');
       return token ? { ...extra, 'X-CSRF-Token': token } : extra;
     }
 

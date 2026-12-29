@@ -51,6 +51,10 @@ final class PageController
             }
         }
         $canAccessAdmin = ($uid > 0) && (RoleMiddleware::capabilitiesFor($userRole) !== []);
+        if ($uid > 0 || $activePage === 'admin' || !empty($_COOKIE['abhyasos_sid'])) {
+            header('Cache-Control: private, no-store, no-cache, must-revalidate, max-age=0');
+            header('Pragma: no-cache');
+        }
 
         $siteTitle = $siteSettings['site_title'] ?? 'AbhyasOS';
         $guestAccessEnabled = ((string) ($siteSettings['guest_access_enabled'] ?? '1') !== '0');

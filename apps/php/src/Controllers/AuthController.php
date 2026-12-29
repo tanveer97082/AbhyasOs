@@ -12,6 +12,7 @@ use App\Support\AuditLogger;
 use App\Support\Catalog;
 use App\Support\Http;
 use App\Support\SessionService;
+use App\Support\SharedAuth;
 use App\Support\TokenService;
 
 /**
@@ -113,7 +114,9 @@ final class AuthController
         $resolvedUserId = is_array($row) ? (int) ($row['id'] ?? 0) : 0;
 
         if (!is_array($row) || !password_verify($password, (string) $row['password_hash'])) {
-            $this->recordLoginEvent($resolvedUserId, 'login_failed', $email);
+            if ($resolvedUserId > 0) {
+                $this->recordLoginEvent($resolvedUserId, 'login_failed', $email);
+            }
             Http::error('Invalid email or password.', 401);
         }
         if (!empty($row['is_banned'])) {
@@ -123,7 +126,7 @@ final class AuthController
         }
 
         unset($row['password_hash']);
-        $row['role'] = RoleMiddleware::normalizeRole((string) ($row['role'] ?? 'student'));
+        $row['role'] = RoleMiddleware::effectiveRole($row);
 
         // Phase 9.1 — MFA at login: if the account has TOTP enrolled, require a
         // second-factor code before issuing a full session. A short-lived pending
@@ -131,9 +134,9 @@ final class AuthController
         // created after successful mfa-verify.
         $mfaEnabled = false;
         try {
-        $mfaStmt = Database::pdo()->prepare('SELECT enabled, secret_enc FROM user_mfa WHERE user_id = :uid LIMIT 1');
-        $mfaStmt->execute([':uid' => (int) $row['id']]);
-        $mfaRow = $mfaStmt->fetch();
+            $mfaStmt = Database::pdo()->prepare('SELECT enabled, secret_enc FROM user_mfa WHERE user_id = :uid LIMIT 1');
+            $mfaStmt->execute([':uid' => (int) $row['id']]);
+            $mfaRow = $mfaStmt->fetch();
             $mfaEnabled = is_array($mfaRow) && (int) ($mfaRow['enabled'] ?? 0) === 1;
         } catch (\Throwable) {
             // user_mfa table may not exist yet; treat as MFA not enrolled.
@@ -141,15 +144,20 @@ final class AuthController
 
         if ($mfaEnabled) {
             SessionService::start();
-            $_SESSION['mfa_pending_user_id'] = (int) $row['id'];
-            $_SESSION['mfa_pending_challenge'] = bin2hex(random_bytes(16));
-            $_SESSION['mfa_pending_at'] = time();
-            $this->recordLoginEvent((int) $row['id'], 'login_success', $row['email'] ?? '');
+            if (session_status() === PHP_SESSION_ACTIVE) {
+                session_regenerate_id(true);
+                unset($_SESSION['uid'], $_SESSION['role'], $_SESSION['issued_at'], $_SESSION['last_activity'], $_SESSION['reauth_at'], $_SESSION['reauth_action']);
+                $_SESSION['mfa_pending_user_id'] = (int) $row['id'];
+                $_SESSION['mfa_pending_challenge'] = bin2hex(random_bytes(16));
+                $_SESSION['mfa_pending_at'] = time();
+                SessionService::rotateCsrfToken();
+            }
 
             Http::json([
                 'ok' => true,
                 'mfa_required' => true,
-                'mfa_challenge' => $_SESSION['mfa_pending_challenge'],
+                'mfa_challenge' => (string) ($_SESSION['mfa_pending_challenge'] ?? ''),
+                'csrfToken' => SessionService::csrfToken(),
                 'user' => [
                     'id' => (int) $row['id'],
                     'name' => (string) ($row['name'] ?? ''),
@@ -204,8 +212,8 @@ final class AuthController
         }
 
         $body = Http::jsonBody();
-        $challenge = trim((string) ($body['mfa_challenge'] ?? ''));
-        $totpCode = trim((string) ($body['totp_code'] ?? ''));
+        $challenge = trim((string) ($body['mfa_challenge'] ?? ($body['challenge'] ?? '')));
+        $totpCode = trim((string) ($body['totp_code'] ?? ($body['totpCode'] ?? ($body['code'] ?? ''))));
 
         if ($challenge === '' || !hash_equals($pendingChallenge, $challenge)) {
             Http::error('Invalid MFA challenge.', 401);
@@ -216,7 +224,7 @@ final class AuthController
 
         // Fetch the enrolled user's TOTP secret.
         $pdo = Database::pdo();
-        $stmt = $pdo->prepare('SELECT id, name, email, role, is_banned, student_class, board, medium, secret_enc FROM user_mfa um JOIN users u ON u.id = um.user_id WHERE um.user_id = :uid AND um.enabled = 1 LIMIT 1');
+        $stmt = $pdo->prepare('SELECT u.id, u.name, u.email, u.role, u.is_banned, u.student_class, u.board, u.medium, um.secret_enc FROM user_mfa um JOIN users u ON u.id = um.user_id WHERE um.user_id = :uid AND um.enabled = 1 LIMIT 1');
         $stmt->execute([':uid' => $pendingUserId]);
         $mfaRow = $stmt->fetch();
         if (!is_array($mfaRow)) {
@@ -238,7 +246,7 @@ final class AuthController
             'id' => $pendingUserId,
             'name' => (string) ($mfaRow['name'] ?? ''),
             'email' => (string) ($mfaRow['email'] ?? ''),
-            'role' => RoleMiddleware::normalizeRole((string) ($mfaRow['role'] ?? 'student')),
+            'role' => RoleMiddleware::effectiveRole(['id' => $pendingUserId, 'role' => (string) ($mfaRow['role'] ?? 'student')]),
             'student_class' => (string) ($mfaRow['student_class'] ?? 'class12'),
             'board' => (string) ($mfaRow['board'] ?? 'bseb'),
             'medium' => (string) ($mfaRow['medium'] ?? 'hi'),
@@ -517,6 +525,8 @@ final class AuthController
             }
         }
 
+        $role = RoleMiddleware::effectiveRole(['id' => $userId, 'role' => $role]);
+
         $user = [
             'id' => $userId,
             'name' => $name,
@@ -535,6 +545,7 @@ final class AuthController
         if ($csrf === '') {
             $csrf = SessionService::csrfToken();
         }
+        $this->recordLoginEvent($userId, 'login_success', $email);
 
         Http::json([
             'ok' => true,
@@ -581,18 +592,44 @@ final class AuthController
     }
 
     /**
+     * @return array{apiKey?: string, oAuthClientId?: string, projectId?: string}
+     */
+    private function loadFirebaseAppletConfig(): array
+    {
+        $candidates = [
+            dirname(__DIR__, 2) . '/firebase-applet-config.json',
+            dirname(__DIR__, 4) . '/firebase-applet-config.json',
+        ];
+        foreach ($candidates as $path) {
+            if (is_file($path)) {
+                $parsed = json_decode((string) file_get_contents($path), true);
+                if (is_array($parsed)) {
+                    return $parsed;
+                }
+            }
+        }
+        return [];
+    }
+
+    /**
      * @return array{email: string, name: string, uid: string}|null
      */
     private function verifyFirebaseToken(string $idToken): ?array
     {
-        $apiKey = Env::get('FIREBASE_API_KEY', '');
+        $apiKey = trim(Env::get('FIREBASE_API_KEY', ''));
         if ($apiKey === '') {
-            return null;
+            $cfg = $this->loadFirebaseAppletConfig();
+            if (is_string($cfg['apiKey'] ?? null)) {
+                $apiKey = trim($cfg['apiKey']);
+            }
+        }
+        if ($apiKey === '') {
+            return SharedAuth::verifyFirebaseIdToken($idToken);
         }
         $verifyUrl = 'https://identitytoolkit.googleapis.com/v1/accounts:lookup?key=' . rawurlencode($apiKey);
         $ch = curl_init();
         if ($ch === false) {
-            return null;
+            return SharedAuth::verifyFirebaseIdToken($idToken);
         }
         curl_setopt_array($ch, [
             CURLOPT_URL => $verifyUrl,
@@ -608,7 +645,7 @@ final class AuthController
         curl_close($ch);
 
         if ($httpCode !== 200 || !is_string($response)) {
-            return null;
+            return SharedAuth::verifyFirebaseIdToken($idToken);
         }
         $data = json_decode($response, true);
         if (!is_array($data) || empty($data['users'][0])) {
@@ -635,14 +672,11 @@ final class AuthController
      */
     private function verifyGoogleOneTapToken(string $googleIdToken): ?array
     {
-        $clientId = Env::get('GOOGLE_CLIENT_ID', '');
+        $clientId = trim(Env::get('GOOGLE_CLIENT_ID', ''));
         if ($clientId === '') {
-            $appletPath = dirname(__DIR__, 3) . '/firebase-applet-config.json';
-            if (is_file($appletPath)) {
-                $parsed = json_decode((string) file_get_contents($appletPath), true);
-                if (is_array($parsed) && is_string($parsed['oAuthClientId'] ?? null)) {
-                    $clientId = trim($parsed['oAuthClientId']);
-                }
+            $cfg = $this->loadFirebaseAppletConfig();
+            if (is_string($cfg['oAuthClientId'] ?? null)) {
+                $clientId = trim($cfg['oAuthClientId']);
             }
         }
         if ($clientId === '') {
@@ -703,64 +737,95 @@ final class AuthController
      */
     private function recordLoginEvent(int $userId, string $event, string $email): void
     {
-        $userAgent = Http::header('User-Agent');
-        $deviceName = $this->deviceNameFromUserAgent($userAgent);
-        $ipHash = hash('sha256', Http::clientIp());
-        $uaHash = hash('sha256', $userAgent);
+        if ($userId <= 0) {
+            return;
+        }
 
-        $pdo = Database::pdo();
-        $pdo->prepare(
-            'INSERT INTO login_alerts (user_id, event, device_name, user_agent, ip_hash)
-             VALUES (:uid, :event, :device, :ua, :iph)'
-        )->execute([
-            ':uid' => $userId,
-            ':event' => $event,
-            ':device' => $deviceName,
-            ':ua' => substr($userAgent, 0, 255),
-            ':iph' => $ipHash,
-        ]);
+        try {
+            $userAgent = Http::header('User-Agent');
+            $trimmedUa = substr($userAgent, 0, 255);
+            $deviceName = $this->deviceNameFromUserAgent($userAgent);
+            $ipHash = hash('sha256', Http::clientIp());
 
-        if ($event === 'login_success' && $userId > 0) {
-            $isNewDeviceStmt = $pdo->prepare(
-                'SELECT COUNT(*) FROM user_sessions WHERE user_id = :uid AND user_agent = :uah AND revoked_at IS NULL'
-            );
-            $isNewDeviceStmt->execute([':uid' => $userId, ':uah' => $uaHash]);
-            $isNewDevice = (int) $isNewDeviceStmt->fetchColumn() === 0;
+            $pdo = Database::pdo();
+            $pdo->prepare(
+                'INSERT INTO login_alerts (user_id, event, device_name, user_agent, ip_hash)
+                 VALUES (:uid, :event, :device, :ua, :iph)'
+            )->execute([
+                ':uid' => $userId,
+                ':event' => $event,
+                ':device' => $deviceName,
+                ':ua' => $trimmedUa,
+                ':iph' => $ipHash,
+            ]);
 
-            if ($isNewDevice) {
-                $pdo->prepare(
-                    'INSERT INTO login_alerts (user_id, event, device_name, user_agent, ip_hash)
-                     VALUES (:uid, \'new_device\', :device, :ua, :iph)'
-                )->execute([
-                    ':uid' => $userId,
-                    ':device' => $deviceName,
-                    ':ua' => substr($userAgent, 0, 255),
-                    ':iph' => $ipHash,
-                ]);
+            if ($event === 'login_success') {
+                $isNewDeviceStmt = $pdo->prepare(
+                    'SELECT COUNT(*) FROM user_sessions WHERE user_id = :uid AND user_agent = :ua AND revoked_at IS NULL'
+                );
+                $isNewDeviceStmt->execute([':uid' => $userId, ':ua' => $trimmedUa]);
+                $isNewDevice = (int) $isNewDeviceStmt->fetchColumn() === 0;
+
+                if ($isNewDevice) {
+                    $pdo->prepare(
+                        'INSERT INTO login_alerts (user_id, event, device_name, user_agent, ip_hash)
+                         VALUES (:uid, \'new_device\', :device, :ua, :iph)'
+                    )->execute([
+                        ':uid' => $userId,
+                        ':device' => $deviceName,
+                        ':ua' => $trimmedUa,
+                        ':iph' => $ipHash,
+                    ]);
+                }
+
+                $this->createSession($userId, $deviceName, $trimmedUa, $ipHash);
             }
-
-            $this->createSession($userId, $deviceName, $userAgent, $ipHash);
+        } catch (\Throwable) {
+            // Login alerts and device session tracking must never block authentication.
         }
     }
 
     private function createSession(int $userId, string $deviceName, string $userAgent, string $ipHash): void
     {
-        $sessionId = session_id() !== '' ? session_id() : bin2hex(random_bytes(16));
+        $sessionId = SessionService::sessionRecordId();
         $ttl = Env::int('SESSION_TTL_SECONDS', 60 * 60 * 24 * 14);
         $expiresAt = date('Y-m-d H:i:s', time() + $ttl);
+        $trimmedUa = substr($userAgent, 0, 255);
 
         $pdo = Database::pdo();
         // Mark any existing current session as not current.
         $pdo->prepare('UPDATE user_sessions SET is_current = 0 WHERE user_id = :uid AND is_current = 1')
             ->execute([':uid' => $userId]);
-        $pdo->prepare(
-            'INSERT INTO user_sessions (id, user_id, device_name, user_agent, ip_hash, is_current, last_seen_at, expires_at)
-             VALUES (:sid, :uid, :device, :ua, :iph, 1, datetime(\'now\'), :exp)'
-        )->execute([
+
+        $sql = Database::driver() === 'mysql'
+            ? 'INSERT INTO user_sessions (id, user_id, device_name, user_agent, ip_hash, is_current, last_seen_at, expires_at)
+               VALUES (:sid, :uid, :device, :ua, :iph, 1, NOW(), :exp)
+               ON DUPLICATE KEY UPDATE
+                 user_id = VALUES(user_id),
+                 device_name = VALUES(device_name),
+                 user_agent = VALUES(user_agent),
+                 ip_hash = VALUES(ip_hash),
+                 is_current = 1,
+                 revoked_at = NULL,
+                 last_seen_at = NOW(),
+                 expires_at = VALUES(expires_at)'
+            : 'INSERT INTO user_sessions (id, user_id, device_name, user_agent, ip_hash, is_current, last_seen_at, expires_at)
+               VALUES (:sid, :uid, :device, :ua, :iph, 1, datetime(\'now\'), :exp)
+               ON CONFLICT(id) DO UPDATE SET
+                 user_id = excluded.user_id,
+                 device_name = excluded.device_name,
+                 user_agent = excluded.user_agent,
+                 ip_hash = excluded.ip_hash,
+                 is_current = 1,
+                 revoked_at = NULL,
+                 last_seen_at = datetime(\'now\'),
+                 expires_at = excluded.expires_at';
+
+        $pdo->prepare($sql)->execute([
             ':sid' => $sessionId,
             ':uid' => $userId,
             ':device' => $deviceName,
-            ':ua' => substr($userAgent, 0, 255),
+            ':ua' => $trimmedUa,
             ':iph' => $ipHash,
             ':exp' => $expiresAt,
         ]);

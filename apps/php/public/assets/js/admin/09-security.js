@@ -27,12 +27,13 @@ async function loadSecurity() {
     mfaSaveBtn.addEventListener('click', async () => {
       mfaSaveBtn.disabled = true;
       try {
-        await api('/api/admin/staff/mfa/toggle', {
+        const res = await api('/api/admin/staff/mfa/toggle', {
           method: 'POST',
           body: { enable: mfaToggle.checked, method: 'totp' },
         });
+        const secretBase32 = res?.mfa?.secretBase32 ? ` Setup key (Base32): ${res.mfa.secretBase32}` : '';
         statusBox.textContent = mfaToggle.checked
-          ? 'Two-factor (TOTP) enabled — a TOTP app will be required on next sign-in.'
+          ? `Two-factor (TOTP) enabled — a TOTP app will be required on next sign-in.${secretBase32}`
           : 'Two-factor (TOTP) disabled.';
         toast(mfaToggle.checked ? 'MFA enabled.' : 'MFA disabled.', 'ok');
       } catch (err) { toast(err.message, 'error'); } finally { mfaSaveBtn.disabled = false; }

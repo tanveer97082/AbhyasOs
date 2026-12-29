@@ -27,6 +27,7 @@ import com.google.android.material.button.MaterialButton
 import com.google.android.material.switchmaterial.SwitchMaterial
 import kotlinx.coroutines.launch
 import org.json.JSONArray
+import java.util.Locale
 import kotlin.math.roundToInt
 
 
@@ -122,6 +123,31 @@ internal fun MainActivity.showNavigationDrawerDialog() {
         setTextSize(TypedValue.COMPLEX_UNIT_SP, 17f)
         setTypeface(null, Typeface.BOLD)
         maxLines = 1
+    })
+    val isAdminUser = GoogleSignInManager.isAdmin(hostActivity)
+    val resolvedRole = GoogleSignInManager.getResolvedUserRole(hostActivity).trim().lowercase(Locale.ENGLISH)
+    val staffRoles = setOf("super_admin", "admin", "tutor", "mentor", "tester", "topper", "owner")
+    val hasStaffConsoleAccess = isAdminUser || resolvedRole in staffRoles
+    val roleLabel = when {
+        resolvedRole == "super_admin" -> if (isEn) "Super Admin" else "सुपर एडमिन"
+        isAdminUser || resolvedRole == "admin" -> if (isEn) "Admin" else "एडमिन"
+        resolvedRole == "student" || resolvedRole.isBlank() -> if (isEn) "Student" else "छात्र"
+        else -> resolvedRole.replaceFirstChar { if (it.isLowerCase()) it.titlecase(Locale.ENGLISH) else it.toString() }
+    }
+    titleCol.addView(TextView(this).apply {
+        text = roleLabel
+        setTextColor(Color.WHITE)
+        setTextSize(TypedValue.COMPLEX_UNIT_SP, 10.5f)
+        setTypeface(null, Typeface.BOLD)
+        maxLines = 1
+        setPadding((6 * dp).roundToInt(), (2 * dp).roundToInt(), (6 * dp).roundToInt(), (2 * dp).roundToInt())
+        background = GradientDrawable().apply {
+            cornerRadius = 8 * dp
+            setColor(if (hasStaffConsoleAccess) Color.parseColor("#DC2626") else accentInk)
+        }
+        layoutParams = LinearLayout.LayoutParams(LinearLayout.LayoutParams.WRAP_CONTENT, LinearLayout.LayoutParams.WRAP_CONTENT).apply {
+            marginStart = (8 * dp).roundToInt()
+        }
     })
     titleCol.addView(TextView(this).apply {
         text = if (isEn) "Class 12 · Bihar Board 2027" else "कक्षा 12 · बिहार बोर्ड 2027"
@@ -225,6 +251,29 @@ internal fun MainActivity.showNavigationDrawerDialog() {
             setOnClickListener { onClick() }
         }
     }
+
+    fun makeSectionHeader(label: String): TextView = TextView(this).apply {
+        text = label
+        setTextColor(secondaryInk)
+        setTextSize(TypedValue.COMPLEX_UNIT_SP, 10.5f)
+        setTypeface(null, Typeface.BOLD)
+        letterSpacing = 0.08f
+        setPadding((2 * dp).roundToInt(), (6 * dp).roundToInt(), 0, (4 * dp).roundToInt())
+    }
+
+    fun openPortalPath(path: String) {
+        dialog.dismiss()
+        switchTab(R.id.nav_dashboard)
+        val url = "${AdminPanelManager.PHP_BASE_URL}$path"
+        ensureDashboardWebView()?.let { wv ->
+            dashboardPortalLoaded = false
+            dashboardWebViewReady = false
+            recordTrustedWebViewUrl(wv, url)
+            wv.loadUrl(url)
+        }
+    }
+
+    list.addView(makeSectionHeader(if (isEn) "QUICK UTILITIES" else "त्वरित उपयोगिताएँ"))
 
     // 1. Official BSEB 2027 Notices & System Updates
     list.addView(
@@ -634,6 +683,89 @@ internal fun MainActivity.showNavigationDrawerDialog() {
             openSettingsScreen()
         }
     )
+
+    // 7. Study navigation links (unified with web drawer sections)
+    list.addView(makeSectionHeader(if (isEn) "STUDY WORKSPACE" else "अध्ययन कार्यक्षेत्र"))
+    list.addView(
+        makeItemCard(
+            icon = "🃏",
+            title = if (isEn) "Flashcards" else "फ़्लैशकार्ड",
+            subtitle = if (isEn) "Spaced-repetition cards for quick recall" else "तेज़ याददाश्त के लिए रिवीज़न कार्ड"
+        ) {
+            openPortalPath("/flashcards")
+        }
+    )
+    list.addView(
+        makeItemCard(
+            icon = "📅",
+            title = if (isEn) "Syllabus & Calendar" else "पाठ्यक्रम व कैलेंडर",
+            subtitle = if (isEn) "Board syllabus, exam dates & academic calendar" else "बोर्ड पाठ्यक्रम, परीक्षा तिथियां व अकादमिक कैलेंडर"
+        ) {
+            openPortalPath("/syllabus")
+        }
+    )
+    list.addView(
+        makeItemCard(
+            icon = "📰",
+            title = if (isEn) "Official Feeds" else "आधिकारिक फ़ीड्स",
+            subtitle = if (isEn) "Board notifications & official study updates" else "बोर्ड अधिसूचनाएँ व आधिकारिक अपडेट्स"
+        ) {
+            openPortalPath("/feeds")
+        }
+    )
+    list.addView(
+        makeItemCard(
+            icon = "🏆",
+            title = if (isEn) "Leaderboard" else "लीडरबोर्ड",
+            subtitle = if (isEn) "Top scorers & class rankings" else "शीर्ष स्कोरर व क्लास रैंकिंग"
+        ) {
+            openPortalPath("/leaderboard")
+        }
+    )
+
+    list.addView(makeSectionHeader(if (isEn) "PORTAL & TOOLS" else "पोर्टल व टूल्स"))
+    list.addView(
+        makeItemCard(
+            icon = "💬",
+            title = if (isEn) "Community Chat" else "कम्युनिटी चैट",
+            subtitle = if (isEn) "Student community & discussion rooms" else "छात्र समुदाय व चर्चा कक्ष"
+        ) {
+            dialog.dismiss()
+            switchTab(R.id.nav_community)
+        }
+    )
+    list.addView(
+        makeItemCard(
+            icon = "👥",
+            title = if (isEn) "Team Hub" else "टीम हब",
+            subtitle = if (isEn) "Study groups & team rooms" else "अध्ययन समूह व टीम रूम"
+        ) {
+            openPortalPath("/team")
+        }
+    )
+    list.addView(
+        makeItemCard(
+            icon = "🖨️",
+            title = if (isEn) "Print Studio" else "प्रिंट स्टूडियो",
+            subtitle = if (isEn) "Export notes & worksheets to PDF" else "नोट्स व वर्कशीट को पीडीएफ में निर्यात करें"
+        ) {
+            dialog.dismiss()
+            showPrintStudioModal()
+        }
+    )
+    // Admin Console — staff-only (Google sign-in admin OR canonical staff role)
+    if (hasStaffConsoleAccess) {
+        list.addView(
+            makeItemCard(
+                icon = "🛡️",
+                title = if (isEn) "Admin Console" else "एडमिन कंसोल",
+                subtitle = if (isEn) "Staff-only administration panel" else "स्टाफ-केवल प्रशासन पैनल"
+            ) {
+                dialog.dismiss()
+                openPortalPath("/admin")
+            }
+        )
+    }
 
     scroll.addView(list)
     drawerPanel.addView(scroll)

@@ -55,7 +55,25 @@ private fun isAllowedEdgeContentUrl(rawUrl: String): Boolean {
     return path == "/api/content" || path.startsWith("/api/content/")
 }
 
-private fun isAllowedCommunitySubresourceUrl(rawUrl: String): Boolean {
+private val ALLOWED_PHP_PORTAL_PATHS = setOf(
+    "/",
+    "/dashboard",
+    "/notes",
+    "/flashcards",
+    "/revision",
+    "/cbt",
+    "/analytics",
+    "/feeds",
+    "/community",
+    "/team",
+    "/leaderboard",
+    "/syllabus",
+    "/print",
+    "/settings",
+    "/admin"
+)
+
+private fun isAllowedPortalSubresourceUrl(rawUrl: String): Boolean {
     val decoded = runCatching { Uri.decode(rawUrl) }.getOrDefault(rawUrl)
     if (rawUrl.contains("..") || rawUrl.contains("\\") || rawUrl.contains("\u0000") ||
         decoded.contains("..") || decoded.contains("\\") || decoded.contains("\u0000")
@@ -69,11 +87,11 @@ private fun isAllowedCommunitySubresourceUrl(rawUrl: String): Boolean {
     val path = parsed.path ?: return false
     if (path.contains("..") || path.contains("\\")) return false
     return path.startsWith("/assets/") ||
-        path == "/api/auth/me" ||
-        path.startsWith("/api/v1/community/") ||
-        path == "/api/v1/uploads" ||
+        path.startsWith("/api/") ||
+        path == "/api" ||
         path.startsWith("/uploads/") ||
-        path == "/favicon.svg"
+        path == "/favicon.svg" ||
+        path == "/manifest.webmanifest"
 }
 
 internal fun MainActivity.isAllowedLocalWebViewUrl(rawUrl: String): Boolean {
@@ -92,9 +110,10 @@ internal fun MainActivity.isAllowedLocalWebViewUrl(rawUrl: String): Boolean {
     if (parsed.host.equals(APP_ASSETS_HOST, ignoreCase = true)) {
         return uriPath == "/assets/" || uriPath.startsWith("/assets/")
     }
-    // Only allow the first-party Community page on the backend host (never /uploads/* or arbitrary paths).
+    // Allow exact first-party portal routes on the backend host (never /uploads/* or arbitrary paths).
     if (parsed.host.equals("abhyasos.dpdns.org", ignoreCase = true)) {
-        return uriPath == "/community" || uriPath == "/community/"
+        val normalizedPath = if (uriPath.length > 1) uriPath.trimEnd('/') else uriPath
+        return normalizedPath in ALLOWED_PHP_PORTAL_PATHS
     }
     return false
 }
@@ -263,8 +282,7 @@ private fun MainActivity.shouldInterceptSafeWebViewRequest(
     if (request.isForMainFrame != true &&
         view != null &&
         view === dashboardWebView &&
-        activeTabId == R.id.nav_community &&
-        isAllowedCommunitySubresourceUrl(rawUrl)
+        isAllowedPortalSubresourceUrl(rawUrl)
     ) {
         return null
     }

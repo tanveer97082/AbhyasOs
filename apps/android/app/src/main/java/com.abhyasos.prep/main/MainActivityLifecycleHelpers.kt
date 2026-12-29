@@ -306,7 +306,7 @@ internal fun MainActivity.handleMainOnResume() {
                 R.id.nav_community -> {
                     if (dashboardWebView == null) {
                         ensureDashboardWebView()?.let { wv ->
-                            val communityUrl = "${AdminPanelManager.PHP_BASE_URL}/community"
+                            val communityUrl = "${APP_ASSETS_BASE_URL}portal/community.html"
                             dashboardPortalLoaded = false
                             dashboardWebViewReady = false
                             recordTrustedWebViewUrl(wv, communityUrl)

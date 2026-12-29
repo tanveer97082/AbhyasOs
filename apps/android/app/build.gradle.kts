@@ -90,7 +90,10 @@ android {
         // Firebase/Google config is read from the committed web applet config so the
         // native Google sign-in (GoogleSignInManager) always uses the same project
         // and web OAuth client as the web view. No google-services.json required.
-        val firebaseAppletConfigFile = rootProject.file("../firebase-applet-config.json")
+        val firebaseAppletConfigFile = listOf(
+            rootProject.file("../../firebase-applet-config.json"),
+            rootProject.file("../firebase-applet-config.json")
+        ).firstOrNull { it.isFile } ?: rootProject.file("../../firebase-applet-config.json")
         val firebaseAppletConfigText =
             if (firebaseAppletConfigFile.isFile) firebaseAppletConfigFile.readText() else ""
         fun appletConfigValue(key: String): String =

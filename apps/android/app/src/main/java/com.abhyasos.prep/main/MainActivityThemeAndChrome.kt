@@ -575,7 +575,8 @@ internal fun MainActivity.switchTab(tabId: Int) {
     when (tabId) {
         R.id.nav_dashboard -> {
             val currentUri = dashboardWebView?.url?.let { runCatching { Uri.parse(it) }.getOrNull() }
-            val onDashboardAsset = currentUri?.host.equals(APP_ASSETS_HOST, ignoreCase = true)
+            val onDashboardAsset = currentUri?.host.equals(APP_ASSETS_HOST, ignoreCase = true) &&
+                !(currentUri?.path?.endsWith("/community.html", ignoreCase = true) == true)
             if (dashboardWebView != null && !onDashboardAsset) {
                 dashboardPortalLoaded = false
                 dashboardWebViewReady = false
@@ -589,10 +590,10 @@ internal fun MainActivity.switchTab(tabId: Int) {
         }
         R.id.nav_community -> {
             ensureDashboardWebView()?.let { wv ->
-                val communityUrl = "${AdminPanelManager.PHP_BASE_URL}/community"
+                val communityUrl = "${APP_ASSETS_BASE_URL}portal/community.html"
                 val currentUri = wv.url?.let { runCatching { Uri.parse(it) }.getOrNull() }
-                val onCommunity = currentUri?.host.equals("abhyasos.dpdns.org", ignoreCase = true) &&
-                    (currentUri?.path == "/community" || currentUri?.path == "/community/")
+                val onCommunity = currentUri?.host.equals(APP_ASSETS_HOST, ignoreCase = true) &&
+                    currentUri?.path?.endsWith("/community.html", ignoreCase = true) == true
                 if (!onCommunity) {
                     dashboardPortalLoaded = false
                     dashboardWebViewReady = false

@@ -16990,14 +16990,27 @@ ${found}` : found;
       ${extraControls}
     </section>`;
     }
+    function formatAdminProbeError(rawErr) {
+      const s = String(rawErr || "").trim();
+      if (!s) return "";
+      if (s.includes("(404)") || s.includes("Endpoint not available")) {
+        return fn.t("Health endpoint not deployed on live server (HTTP 404).", "लाइव सर्वर पर हेल्थ एंडपॉइंट डिप्लॉय नहीं है (HTTP 404)।");
+      }
+      if (s.includes("(401)") || s.includes("Authentication required")) {
+        return fn.t("Admin session token missing or expired — please sign in again (HTTP 401).", "एडमिन सेशन टोकन अनुपलब्ध या समाप्त — कृपया दोबारा साइन इन करें (HTTP 401)।");
+      }
+      return s;
+    }
+
     function renderPortalAdminJobStatusHtml() {
       const j = state.portalAdminJobs || {};
       const jobs = Array.isArray(j.jobs) ? j.jobs : [];
       const ok = j.ok === true;
       const badge = ok ? "✅" : (jobs.length ? "⚠" : "➖");
-      const title = ok ? "ज्यून्द्रान व्वसि" : "ज्यून्द्रान degraded/unavailable";
+      const title = ok ? fn.t("Background Jobs Healthy", "बैकग्राउंड जॉब्स ठीक") : fn.t("Background Jobs Unavailable", "बैकग्राउंड जॉब्स अनुपलब्ध");
       const loading = j.loading === true ? '<div style="font-size:12px;color:var(--muted);">Loading job status…</div>' : "";
-      const err = j.error ? '<div style="font-size:12px;color:#b00020;margin-top:4px;">' + fn.esc(String(j.error)) + '</div>' : "";
+      const errMsgClean = formatAdminProbeError(j.error);
+      const err = errMsgClean ? '<div style="font-size:12px;color:#b00020;margin-top:4px;">' + fn.esc(errMsgClean) + '</div>' : "";
       const rows = jobs.map(function(job) {
         const st = String(job.status || "never_run").toLowerCase();
         const alert = job.alert ? " [" + fn.esc(String(job.alert)) + "]" : "";
@@ -17025,7 +17038,7 @@ ${found}` : found;
       const checks = Array.isArray(h.checks) ? h.checks : [];
       const ok = h.ok === true;
       const badge = ok ? "\u2705" : (checks.length ? "\u26a0" : "\u2796");
-      const title = ok ? "\u0938\u093f\u0938\u094d\u091f\u092e \u0935\u094d\u0935\u0938\u093f" : "\u0938\u093f\u0938\u094d\u091f\u092e degraded/down";
+      const title = ok ? fn.t("System Health OK", "सिस्टम ठीक") : fn.t("System Health Unavailable", "सिस्टम अनुपलब्ध");
       const rows = checks.map(function(c) {
         const st = String(c.status || "down").toLowerCase();
         const icon = st === "ok" ? "\u2705" : (st === "degraded" ? "\u26a0" : "\u274c");
@@ -17037,7 +17050,8 @@ ${found}` : found;
           '</div>';
       }).join("");
       const loading = h.loading === true ? '<div style="font-size:12px;color:var(--muted);">Loading system health…</div>' : "";
-      const err = h.error ? '<div style="font-size:12px;color:#b00020;margin-top:4px;">' + fn.esc(String(h.error)) + '</div>' : "";
+      const errClean = formatAdminProbeError(h.error);
+      const err = errClean ? '<div style="font-size:12px;color:#b00020;margin-top:4px;">' + fn.esc(errClean) + '</div>' : "";
       return '<div class="admin-card-box" style="margin-top:10px;">' +
         '<div style="font-weight:800;font-size:12.5px;margin-bottom:6px;">' + badge + ' ' + fn.esc(title) + '</div>' +
         loading +
@@ -18915,7 +18929,7 @@ ${found}` : found;
       }) : users;
       let tabBody = "";
       if (state.portalAdminLoading) {
-        tabBody = `<div style="padding:24px;text-align:center;color:var(--muted);font-size:13px;">⏳ ${fn.t("Loading Firebase Admin data...", "Firebase डेटा लोड हो रहा है...")}</div>`;
+        tabBody = `<div style="padding:32px 16px;text-align:center;color:var(--muted);font-size:13px;">⏳ ${fn.t("Loading Admin data...", "एडमिन डेटा लोड हो रहा है...")}</div>`;
       } else if (state.portalAdminTab === "users") {
         const vaultIsAnonymized = Boolean(state.portalAdminVault && (state.portalAdminVault.anonymized || state.portalAdminVault.consentGranted === false));
         const vaultBox = state.portalAdminVault ? state.portalAdminVault.loading ? `<div style="padding:10px;border-radius:10px;background:var(--bg-elevated, var(--surface-subtle));margin-bottom:10px;font-size:12px;">⏳ Loading student vault...</div>` : `<div style="padding:12px;border-radius:12px;border:1.5px solid ${vaultIsAnonymized ? "#64748B" : "#2563EB"};background:${vaultIsAnonymized ? "rgba(100,116,139,0.08)" : "rgba(37,99,235,0.06)"};margin-bottom:10px;">
@@ -19627,36 +19641,46 @@ ${found}` : found;
         </div>
       `;
       }
+      const pendingUninstallCount = (state.portalAdminData.uninstallRequests || []).filter(function(r2) {
+        return String(r2.status || "requested") === "requested";
+      }).length;
       return `
-      <div class="onboarding-backdrop" id="portalAdminBackdrop" style="z-index:1750;">
-        <div class="onboarding-modal" style="max-width:520px;width:100%;">
-          <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px;">
-            <div style="font-weight:900;font-size:15.5px;color:var(--ink);">👑 ${fn.t("Admin Panel", "एडमिन पैनल")}</div>
-            <div style="display:flex;gap:6px;">
-              <button type="button" class="btn btn-sm" id="btnPortalAdminRefresh">↻</button>
-              <button type="button" class="btn btn-sm" id="btnClosePortalAdmin">✕</button>
+      <div id="portalAdminBackdrop" style="position:fixed;inset:0;z-index:1750;background:var(--bg);color:var(--ink);display:flex;flex-direction:column;width:100vw;height:100vh;overflow:hidden;">
+        <header style="display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 14px;border-bottom:1px solid var(--border);background:var(--card, var(--surface, var(--bg)));flex-shrink:0;">
+          <div style="display:flex;align-items:center;gap:10px;min-width:0;">
+            <button type="button" class="btn btn-sm" id="btnClosePortalAdmin" title="${fn.t("Back to Dashboard", "डैशबोर्ड पर वापस")}" style="flex-shrink:0;">←</button>
+            <div style="min-width:0;">
+              <div style="font-weight:900;font-size:15px;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">👑 ${fn.t("AbhyasOS Admin Console", "AbhyasOS एडमिन कंसोल")}</div>
+              <div style="font-size:11px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">${fn.esc(state.portalGoogleAuth.name || state.portalGoogleAuth.email || "Admin")} · ${fn.esc(state.portalGoogleAuth.role || "admin")}</div>
             </div>
           </div>
-          ${state.portalAdminError ? `<div style="margin-bottom:10px;padding:8px 10px;border-radius:10px;background:rgba(220,38,38,0.10);color:#dc2626;font-size:12px;font-weight:700;">${fn.esc(state.portalAdminError)}</div>` : ""}
-          <div class="admin-tabs-strip">
-            <button type="button" class="btn btn-sm ${state.portalAdminTab === "users" ? "btn-primary" : ""}" id="btnAdminTab_users">👥 ${fn.t("Users", "यूज़र्स")} (${users.length})</button>
-            <button type="button" class="btn btn-sm ${state.portalAdminTab === "questions" ? "btn-primary" : ""}" id="btnAdminTab_questions">📚 ${fn.t("Questions", "प्रश्न")}</button>
-            <button type="button" class="btn btn-sm ${state.portalAdminTab === "notes" ? "btn-primary" : ""}" id="btnAdminTab_notes">📝 ${fn.t("Chapter Notes", "अध्याय नोट्स")}</button>
-            <button type="button" class="btn btn-sm ${state.portalAdminTab === "features" ? "btn-primary" : ""}" id="btnAdminTab_features">🎛️ ${fn.t("Features", "फ़ीचर्स")}</button>
-            <button type="button" class="btn btn-sm ${state.portalAdminTab === "leaderboard" ? "btn-primary" : ""}" id="btnAdminTab_leaderboard">🏆 ${fn.t("Leaderboard", "लीडरबोर्ड")}</button>
-            <button type="button" class="btn btn-sm ${state.portalAdminTab === "tests" ? "btn-primary" : ""}" id="btnAdminTab_tests">🔴 ${fn.t("Live", "लाइव")}</button>
-            <button type="button" class="btn btn-sm ${state.portalAdminTab === "studio" ? "btn-primary" : ""}" id="btnAdminTab_studio">🔥 ${fn.t("Studio", "स्टूडियो")}</button>
-            <button type="button" class="btn btn-sm ${state.portalAdminTab === "roles" ? "btn-primary" : ""}" id="btnAdminTab_roles">🎭 ${fn.t("Roles", "रोल्स")}</button>
-            <button type="button" class="btn btn-sm ${state.portalAdminTab === "auth" ? "btn-primary" : ""}" id="btnAdminTab_auth">🔐 ${fn.t("Auth & OTP", "Auth & OTP")}</button>
-            <button type="button" class="btn btn-sm ${state.portalAdminTab === "updates" ? "btn-primary" : ""}" id="btnAdminTab_updates">🏪 ${fn.t("Updates", "अपडेट्स")}</button>
-            <button type="button" class="btn btn-sm ${state.portalAdminTab === "uninstall" ? "btn-primary" : ""}" id="btnAdminTab_uninstall">🔒 ${fn.t("Uninstall", "अनइंस्टॉल")} (${(state.portalAdminData.uninstallRequests || []).filter(function(r2) {
-        return String(r2.status || "requested") === "requested";
-      }).length})</button>
-            <button type="button" class="btn btn-sm ${state.portalAdminTab === "crashes" ? "btn-primary" : ""}" id="btnAdminTab_crashes">🔔 ${fn.t("Alerts", "अलर्ट")} (${crashes.length})</button>
-            <button type="button" class="btn btn-sm ${state.portalAdminTab === "audit" ? "btn-primary" : ""}" id="btnAdminTab_audit">📜 ${fn.t("Audit", "ऑडिट")}</button>
-            <button type="button" class="btn btn-sm ${state.portalAdminTab === "deletions" ? "btn-primary" : ""}" id="btnAdminTab_deletions">🗑️ ${fn.t("Deletions", "डिलीशन")}</button>
+          <div style="display:flex;gap:6px;flex-shrink:0;">
+            <button type="button" class="btn btn-sm" id="btnPortalAdminRefresh" title="${fn.t("Refresh", "रीफ़्रेश")}">↻</button>
           </div>
-          ${tabBody}
+        </header>
+        <div style="display:flex;flex:1;min-height:0;overflow:hidden;flex-direction:column;">
+          <nav aria-label="Admin Navigation" style="display:flex;gap:6px;overflow-x:auto;padding:8px 12px;border-bottom:1px solid var(--border);background:var(--bg-elevated, var(--surface-subtle, var(--bg)));flex-shrink:0;-webkit-overflow-scrolling:touch;">
+            <button type="button" class="btn btn-sm ${state.portalAdminTab === "users" ? "btn-primary" : ""}" id="btnAdminTab_users" style="white-space:nowrap;">👥 ${fn.t("Users", "यूज़र्स")} (${users.length})</button>
+            <button type="button" class="btn btn-sm ${state.portalAdminTab === "questions" ? "btn-primary" : ""}" id="btnAdminTab_questions" style="white-space:nowrap;">📚 ${fn.t("Questions", "प्रश्न")}</button>
+            <button type="button" class="btn btn-sm ${state.portalAdminTab === "notes" ? "btn-primary" : ""}" id="btnAdminTab_notes" style="white-space:nowrap;">📝 ${fn.t("Chapter Notes", "अध्याय नोट्स")}</button>
+            <button type="button" class="btn btn-sm ${state.portalAdminTab === "features" ? "btn-primary" : ""}" id="btnAdminTab_features" style="white-space:nowrap;">🎛️ ${fn.t("Features", "फ़ीचर्स")}</button>
+            <button type="button" class="btn btn-sm ${state.portalAdminTab === "leaderboard" ? "btn-primary" : ""}" id="btnAdminTab_leaderboard" style="white-space:nowrap;">🏆 ${fn.t("Leaderboard", "लीडरबोर्ड")}</button>
+            <button type="button" class="btn btn-sm ${state.portalAdminTab === "tests" ? "btn-primary" : ""}" id="btnAdminTab_tests" style="white-space:nowrap;">🔴 ${fn.t("Live", "लाइव")}</button>
+            <button type="button" class="btn btn-sm ${state.portalAdminTab === "studio" ? "btn-primary" : ""}" id="btnAdminTab_studio" style="white-space:nowrap;">🔥 ${fn.t("Studio", "स्टूडियो")}</button>
+            <button type="button" class="btn btn-sm ${state.portalAdminTab === "roles" ? "btn-primary" : ""}" id="btnAdminTab_roles" style="white-space:nowrap;">🎭 ${fn.t("Roles", "रोल्स")}</button>
+            <button type="button" class="btn btn-sm ${state.portalAdminTab === "auth" ? "btn-primary" : ""}" id="btnAdminTab_auth" style="white-space:nowrap;">🔐 ${fn.t("Auth & OTP", "Auth & OTP")}</button>
+            <button type="button" class="btn btn-sm ${state.portalAdminTab === "updates" ? "btn-primary" : ""}" id="btnAdminTab_updates" style="white-space:nowrap;">🏪 ${fn.t("Updates", "अपडेट्स")}</button>
+            <button type="button" class="btn btn-sm ${state.portalAdminTab === "uninstall" ? "btn-primary" : ""}" id="btnAdminTab_uninstall" style="white-space:nowrap;">🔒 ${fn.t("Uninstall", "अनइंस्टॉल")} (${pendingUninstallCount})</button>
+            <button type="button" class="btn btn-sm ${state.portalAdminTab === "crashes" ? "btn-primary" : ""}" id="btnAdminTab_crashes" style="white-space:nowrap;">🔔 ${fn.t("Alerts", "अलर्ट")} (${crashes.length})</button>
+            <button type="button" class="btn btn-sm ${state.portalAdminTab === "audit" ? "btn-primary" : ""}" id="btnAdminTab_audit" style="white-space:nowrap;">📜 ${fn.t("Audit", "ऑडिट")}</button>
+            <button type="button" class="btn btn-sm ${state.portalAdminTab === "deletions" ? "btn-primary" : ""}" id="btnAdminTab_deletions" style="white-space:nowrap;">🗑️ ${fn.t("Deletions", "डिलीशन")}</button>
+          </nav>
+          <main style="flex:1;min-height:0;overflow-y:auto;padding:14px 14px 40px;">
+            <div style="max-width:960px;margin:0 auto;">
+              ${state.portalAdminError ? `<div style="margin-bottom:12px;padding:10px 12px;border-radius:10px;background:rgba(220,38,38,0.10);border:1px solid rgba(220,38,38,0.28);color:#dc2626;font-size:12.5px;font-weight:700;">${fn.esc(state.portalAdminError)}</div>` : ""}
+              ${tabBody}
+            </div>
+          </main>
         </div>
       </div>
     `;

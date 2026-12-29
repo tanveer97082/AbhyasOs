@@ -2186,7 +2186,15 @@ object AdminPanelManager {
     suspend fun fetchSystemHealth(context: Context): Result<HealthResponse> = withContext(Dispatchers.IO) {
         try {
             val (_, token) = AdminPanelFirestoreHelpers.requireAdminToken(context)
-            val raw = phpV1Request(token, "/api/v1/health")
+            val raw = try {
+                phpV1Request(token, "/api/v1/health")
+            } catch (e: Exception) {
+                if (e.message?.contains("(404)") == true || e.message?.contains("Endpoint not available") == true) {
+                    phpV1Request(token, "/api/health")
+                } else {
+                    throw e
+                }
+            }
             val json = org.json.JSONObject(raw)
             val ok = json.optBoolean("ok", false)
             val checkedAt = json.optString("checkedAt", "")
@@ -2203,6 +2211,15 @@ object AdminPanelManager {
                         detail = o.optString("detail").takeIf { it.isNotBlank() }
                     ))
                 }
+            } else if (json.has("service") || json.has("php")) {
+                val svc = json.optString("service", "abhyasos-php")
+                val phpVer = json.optString("php", "")
+                checks.add(HealthCheck(
+                    name = svc,
+                    status = if (ok) "ok" else "down",
+                    latencyMs = -1,
+                    detail = if (phpVer.isNotBlank()) "PHP $phpVer" else null
+                ))
             }
             Result.success(HealthResponse(ok, checkedAt, requestId, checks))
         } catch (ex: Exception) {

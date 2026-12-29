@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+  <title>Community Chat — AbhyasOS</title>
+  <style>
+    :root {
+      --bg: #0b0f14;
+      --surface: #121821;
+      --surface-2: #18212d;
+      --border: #253041;
+      --ink: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #10b981;
+      --accent-soft: rgba(16, 185, 129, 0.14);
+      --danger: #ef4444;
+    }
+    @media (prefers-color-scheme: light) {
+      :root.auto-light {
+        --bg: #f8fafc;
+        --surface: #ffffff;
+        --surface-2: #f1f5f9;
+        --border: #e2e8f0;
+        --ink: #0f172a;
+        --muted: #64748b;
+        --accent: #059669;
+        --accent-soft: rgba(5, 150, 105, 0.1);
+      }
+    }
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    html, body { margin: 0; padding: 0; height: 100%; background: var(--bg); color: var(--ink); font-family: system-ui, -apple-system, sans-serif; }
+    body { display: flex; flex-direction: column; overflow: hidden; }
+    .hdr {
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      padding: 12px 14px; background: var(--surface); border-bottom: 1px solid var(--border); flex-shrink: 0;
+    }
+    .hdr-title { font-size: 16px; font-weight: 800; letter-spacing: -0.01em; }
+    .hdr-sub { font-size: 11px; color: var(--accent); font-weight: 600; margin-top: 1px; }
+    .btn {
+      background: var(--surface-2); color: var(--ink); border: 1px solid var(--border);
+      border-radius: 10px; padding: 7px 12px; font-size: 12.5px; font-weight: 700; cursor: pointer;
+    }
+    .btn-primary { background: var(--accent); color: #052e16; border-color: transparent; }
+    .btn:disabled { opacity: 0.55; cursor: not-allowed; }
+    .main { flex: 1; min-height: 0; overflow-y: auto; padding: 12px 14px 20px; display: flex; flex-direction: column; gap: 10px; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 12px; }
+    .group-item {
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      padding: 12px; border-radius: 12px; background: var(--surface); border: 1px solid var(--border);
+      color: var(--ink); width: 100%; text-align: left; cursor: pointer;
+    }
+    .group-item:active { background: var(--accent-soft); border-color: var(--accent); }
+    .group-name { font-size: 14px; font-weight: 800; }
+    .group-desc { font-size: 12px; color: var(--muted); margin-top: 2px; }
+    .badge {
+      font-size: 11px; font-weight: 700; padding: 3px 8px; border-radius: 999px;
+      background: var(--accent-soft); color: var(--accent); white-space: nowrap; flex-shrink: 0;
+    }
+    .msg {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 10px 12px;
+      display: flex; flex-direction: column; gap: 4px;
+    }
+    .msg-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; font-size: 11.5px; color: var(--muted); }
+    .msg-author { font-weight: 700; color: var(--accent); }
+    .msg-body { font-size: 13.5px; line-height: 1.45; white-space: pre-wrap; word-break: break-word; }
+    .composer {
+      display: flex; gap: 8px; align-items: flex-end; padding: 10px 12px;
+      background: var(--surface); border-top: 1px solid var(--border); flex-shrink: 0;
+    }
+    .composer textarea {
+      flex: 1; min-height: 40px; max-height: 100px; resize: none; border-radius: 12px;
+      border: 1px solid var(--border); background: var(--bg); color: var(--ink);
+      padding: 9px 12px; font: inherit; font-size: 13.5px; outline: none;
+    }
+    .composer textarea:focus { border-color: var(--accent); }
+    .empty { text-align: center; padding: 28px 16px; color: var(--muted); font-size: 13px; display: flex; flex-direction: column; align-items: center; gap: 10px; }
+    .err-box {
+      background: rgba(239, 68, 68, 0.1); border: 1px solid rgba(239, 68, 68, 0.35);
+      color: #fca5a5; border-radius: 12px; padding: 12px; font-size: 12.5px; text-align: center;
+    }
+    .pill-row { display: flex; gap: 6px; padding: 8px 14px 0; flex-shrink: 0; }
+    .pill {
+      padding: 5px 12px; border-radius: 999px; font-size: 12px; font-weight: 700;
+      border: 1px solid var(--border); background: var(--surface); color: var(--muted); cursor: pointer;
+    }
+    .pill.active { background: var(--accent-soft); color: var(--accent); border-color: var(--accent); }
+  </style>
+</head>
+<body>
+  <header class="hdr">
+    <div style="display:flex;align-items:center;gap:10px;min-width:0;">
+      <button type="button" class="btn" id="btnBack" hidden>←</button>
+      <div style="min-width:0;">
+        <div class="hdr-title" id="hdrTitle">Community Chat</div>
+        <div class="hdr-sub" id="hdrSub">Class-wise Anonymous Groups</div>
+      </div>
+    </div>
+    <button type="button" class="btn" id="btnRefresh">↻</button>
+  </header>
+
+  <div class="pill-row" id="scopeBar" hidden>
+    <button type="button" class="pill active" data-scope="all">All</button>
+    <button type="button" class="pill" data-scope="district">My District</button>
+  </div>
+
+  <main class="main" id="mainView">
+    <div class="empty">Loading groups…</div>
+  </main>
+
+  <form class="composer" id="composer" hidden>
+    <textarea id="msgInput" placeholder="Write a doubt or reply anonymously…" maxlength="2000" rows="1"></textarea>
+    <button type="submit" class="btn btn-primary" id="btnSend">Send</button>
+  </form>
+
+  <script>
+    (function () {
+      'use strict';
+      var state = {
+        view: 'groups',
+        groups: [],
+        activeGroup: null,
+        messages: [],
+        scope: 'all',
+        loading: false,
+        error: '',
+      };
+
+      var mainView = document.getElementById('mainView');
+      var hdrTitle = document.getElementById('hdrTitle');
+      var hdrSub = document.getElementById('hdrSub');
+      var btnBack = document.getElementById('btnBack');
+      var btnRefresh = document.getElementById('btnRefresh');
+      var scopeBar = document.getElementById('scopeBar');
+      var composer = document.getElementById('composer');
+      var msgInput = document.getElementById('msgInput');
+      var btnSend = document.getElementById('btnSend');
+
+      function esc(s) {
+        return String(s == null ? '' : s)
+          .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+      }
+
+      function render() {
+        var inChat = state.view === 'chat' && state.activeGroup;
+        btnBack.hidden = !inChat;
+        scopeBar.hidden = !inChat;
+        composer.hidden = !inChat;
+
+        if (inChat) {
+          hdrTitle.textContent = state.activeGroup.name || state.activeGroup.title || 'Group Chat';
+          hdrSub.textContent = state.activeGroup.class_id ? ('Class ' + state.activeGroup.class_id + ' · Anonymous') : 'Anonymous Group';
+        } else {
+          hdrTitle.textContent = 'Community Chat';
+          hdrSub.textContent = 'Class-wise Anonymous Groups';
+        }
+
+        if (state.loading) {
+          mainView.innerHTML = '<div class="empty">Loading…</div>';
+          return;
+        }
+        if (state.error) {
+          mainView.innerHTML =
+            '<div class="err-box">' +
+              '<div style="font-weight:700;margin-bottom:6px;">Unable to load community</div>' +
+              '<div>' + esc(state.error) + '</div>' +
+              '<button type="button" class="btn" id="btnRetryErr" style="margin-top:10px;">Retry</button>' +
+            '</div>';
+          var retry = document.getElementById('btnRetryErr');
+          if (retry) retry.onclick = function () { inChat ? fetchMessages() : fetchGroups(); };
+          return;
+        }
+
+        if (!inChat) {
+          if (!state.groups.length) {
+            mainView.innerHTML = '<div class="empty">No active groups available right now.<button type="button" class="btn" id="btnRetryEmpty">Refresh</button></div>';
+            var r2 = document.getElementById('btnRetryEmpty');
+            if (r2) r2.onclick = fetchGroups;
+            return;
+          }
+          mainView.innerHTML = state.groups.map(function (g, idx) {
+            var name = g.name || g.title || ('Group ' + (g.id || idx + 1));
+            var desc = g.description || (g.subject_id ? g.subject_id : 'Anonymous student discussion');
+            var count = g.message_count != null ? (g.message_count + ' msgs') : (g.class_id ? ('Class ' + g.class_id) : 'Open');
+            return '<button type="button" class="group-item" data-idx="' + idx + '">' +
+              '<div style="min-width:0;">' +
+                '<div class="group-name">' + esc(name) + '</div>' +
+                '<div class="group-desc">' + esc(desc) + '</div>' +
+              '</div>' +
+              '<span class="badge">' + esc(count) + '</span>' +
+            '</button>';
+          }).join('');
+          mainView.querySelectorAll('.group-item').forEach(function (btn) {
+            btn.onclick = function () {
+              var g = state.groups[Number(btn.getAttribute('data-idx'))];
+              if (!g) return;
+              state.activeGroup = g;
+              state.view = 'chat';
+              fetchMessages();
+            };
+          });
+          return;
+        }
+
+        if (!state.messages.length) {
+          mainView.innerHTML = '<div class="empty">No messages yet. Ask the first question below!</div>';
+          return;
+        }
+        mainView.innerHTML = state.messages.map(function (m) {
+          var author = m.display_name || m.author_name || m.anon_name || 'Student';
+          var ts = m.created_at || m.timestamp || '';
+          var body = m.content || m.message || m.text || '';
+          return '<div class="msg">' +
+            '<div class="msg-head">' +
+              '<span class="msg-author">' + esc(author) + '</span>' +
+              '<span>' + esc(ts) + '</span>' +
+            '</div>' +
+            '<div class="msg-body">' + esc(body) + '</div>' +
+          '</div>';
+        }).join('');
+        mainView.scrollTop = mainView.scrollHeight;
+      }
+
+      function fetchGroups() {
+        state.loading = true;
+        state.error = '';
+        render();
+        if (window.AndroidBridge && typeof window.AndroidBridge.fetchCommunityGroups === 'function') {
+          window.AndroidBridge.fetchCommunityGroups('portal_groups');
+        } else {
+          state.loading = false;
+          state.error = 'Native community bridge unavailable.';
+          render();
+        }
+      }
+
+      function fetchMessages() {
+        if (!state.activeGroup) return;
+        state.loading = true;
+        state.error = '';
+        render();
+        if (window.AndroidBridge && typeof window.AndroidBridge.fetchCommunityMessages === 'function') {
+          window.AndroidBridge.fetchCommunityMessages('portal_msgs', Number(state.activeGroup.id || 0), 0, state.scope, '');
+        } else {
+          state.loading = false;
+          state.error = 'Native community bridge unavailable.';
+          render();
+        }
+      }
+
+      window.onNativeCommunityGroupsResult = function (_cb, raw) {
+        state.loading = false;
+        try {
+          var data = typeof raw === 'string' ? JSON.parse(raw) : raw;
+          if (!data || data.ok === false) {
+            state.error = (data && data.error) || 'Could not load groups.';
+          } else {
+            state.groups = Array.isArray(data.groups) ? data.groups : (Array.isArray(data.data) ? data.data : []);
+          }
+        } catch (e) {
+          state.error = 'Invalid server response.';
+        }
+        render();
+      };
+
+      window.onNativeCommunityMessagesResult = function (_cb, raw) {
+        state.loading = false;
+        try {
+          var data = typeof raw === 'string' ? JSON.parse(raw) : raw;
+          if (!data || data.ok === false) {
+            state.error = (data && data.error) || 'Could not load messages.';
+          } else {
+            state.messages = Array.isArray(data.messages) ? data.messages : (Array.isArray(data.data) ? data.data : []);
+          }
+        } catch (e) {
+          state.error = 'Invalid server response.';
+        }
+        render();
+      };
+
+      window.onNativeCommunityMessageSent = function (_cb, raw) {
+        btnSend.disabled = false;
+        try {
+          var data = typeof raw === 'string' ? JSON.parse(raw) : raw;
+          if (!data || data.ok === false) {
+            alert((data && data.error) || 'Failed to send message.');
+            return;
+          }
+          msgInput.value = '';
+          fetchMessages();
+        } catch (e) {
+          fetchMessages();
+        }
+      };
+
+      window.communityPageLoaded = function () {
+        if (state.view === 'chat' && state.activeGroup) fetchMessages();
+        else fetchGroups();
+      };
+
+      btnBack.onclick = function () {
+        state.view = 'groups';
+        state.activeGroup = null;
+        state.error = '';
+        render();
+        if (!state.groups.length) fetchGroups();
+      };
+
+      btnRefresh.onclick = function () {
+        if (state.view === 'chat' && state.activeGroup) fetchMessages();
+        else fetchGroups();
+      };
+
+      scopeBar.querySelectorAll('.pill').forEach(function (pill) {
+        pill.onclick = function () {
+          scopeBar.querySelectorAll('.pill').forEach(function (p) { p.classList.remove('active'); });
+          pill.classList.add('active');
+          state.scope = pill.getAttribute('data-scope') || 'all';
+          fetchMessages();
+        };
+      });
+
+      composer.onsubmit = function (e) {
+        e.preventDefault();
+        var text = (msgInput.value || '').trim();
+        if (!text || !state.activeGroup) return;
+        btnSend.disabled = true;
+        if (window.AndroidBridge && typeof window.AndroidBridge.sendCommunityMessage === 'function') {
+          window.AndroidBridge.sendCommunityMessage('portal_send', Number(state.activeGroup.id || 0), text, 0, '');
+        } else {
+          btnSend.disabled = false;
+        }
+      };
+
+      fetchGroups();
+    })();
+  </script>
+</body>
+</html>

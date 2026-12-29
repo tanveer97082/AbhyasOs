@@ -34,10 +34,14 @@ function applyTheme(theme, silent = false) {
     metaTheme.setAttribute('content', THEME_META_COLORS[currentTheme] || '#10B981');
   }
   updateThemeIcon();
-  const drawerSel = document.getElementById('themeSelect');
-  if (drawerSel && drawerSel.value !== currentTheme) drawerSel.value = currentTheme;
   const settingsSel = document.getElementById('settingsThemeSelect');
   if (settingsSel && settingsSel.value !== currentTheme) settingsSel.value = currentTheme;
+  // Sync the drawer theme swatch buttons (replaces the removed #themeSelect <select>)
+  document.querySelectorAll('.theme-swatch').forEach((sw) => {
+    const isSel = sw.dataset.theme === currentTheme;
+    sw.classList.toggle('is-selected', isSel);
+    sw.setAttribute('aria-pressed', String(isSel));
+  });
   if (!silent) {
     const lbl = THEME_LABELS[currentTheme];
     toast(lbl ? (medium === 'hi' ? lbl.hi : lbl.en) : currentTheme, 'info');
@@ -113,6 +117,7 @@ function applyGlobalLang() {
     const titleMap = {
       notes: 'notesTitle', cbt: 'cbtTitle', flashcards: 'fcTitle',
       revision: 'revTitle', analytics: 'anaTitle', feeds: 'feedsTitle',
+      community: 'communityTitle',
       team: 'teamTitle', syllabus: 'syllabusTitle', leaderboard: 'leaderboardTitle',
       settings: 'settingsTitle', print: 'printTitle',
     };
@@ -191,6 +196,56 @@ function updateSessionUi() {
       drawerAvatar.appendChild(el('span', { class: 'avatar-badge', style: 'background:var(--brand-soft);color:var(--brand);', text: medium === 'hi' ? 'अ' : 'G' }));
     }
   }
+
+  // Admin nav/drawer entry is staff-only: hide/remove for guests & students,
+  // and ensure it appears if a staff user signs in dynamically without reload.
+  const role = String(currentUser?.role || 'guest').toLowerCase();
+  const isStaff = Boolean(currentUser && !['student', 'guest'].includes(role));
+  const staffBadge = document.getElementById('drawerStaffBadge');
+  if (staffBadge) staffBadge.hidden = !isStaff;
+
+  const navDict = I18N[medium]?.nav || I18N.en.nav;
+  const makeAdminShieldSvg = () => {
+    const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+    svg.setAttribute('class', 'ui-svg ui-svg-sm nav-icon');
+    svg.setAttribute('viewBox', '0 0 24 24');
+    svg.setAttribute('fill', 'none');
+    svg.setAttribute('stroke', 'currentColor');
+    svg.setAttribute('stroke-width', '1.8');
+    svg.setAttribute('stroke-linecap', 'round');
+    svg.setAttribute('stroke-linejoin', 'round');
+    svg.setAttribute('aria-hidden', 'true');
+    const p = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+    p.setAttribute('d', 'M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z');
+    svg.appendChild(p);
+    return svg;
+  };
+  if (isStaff) {
+    const primaryNav = document.getElementById('primaryNav');
+    if (primaryNav && !primaryNav.querySelector('[data-nav-key="admin"]')) {
+      const a = el('a', {
+        href: '/admin',
+        'data-nav-key': 'admin',
+        class: `nav-link${document.body.dataset.page === 'admin' ? ' is-active' : ''}`,
+      }, makeAdminShieldSvg(), el('span', { class: 'nav-text', text: navDict.admin || 'Admin' }));
+      primaryNav.appendChild(a);
+    }
+    const portalList = document.getElementById('drawerPortalNavList');
+    if (portalList && !portalList.querySelector('[data-nav-key="admin"]')) {
+      const a = el('a', {
+        href: '/admin',
+        'data-nav-key': 'admin',
+        class: `nav-drawer-item${document.body.dataset.page === 'admin' ? ' is-active' : ''}`,
+      }, makeAdminShieldSvg(), el('span', { class: 'nav-text', text: medium === 'hi' ? 'एडमिन कंसोल' : 'Admin Console' }));
+      portalList.appendChild(a);
+    }
+  }
+  document.querySelectorAll('[data-nav-key="admin"]').forEach((node) => {
+    node.hidden = !isStaff;
+    node.setAttribute('aria-hidden', String(!isStaff));
+    node.style.display = isStaff ? '' : 'none';
+  });
+
   if (typeof updateDashWelcome === 'function') {
     updateDashWelcome(currentUser?.student_class || activeTrack);
   }
@@ -459,10 +514,6 @@ function initChrome() {
     if (bd && !bd.hidden) closeNavDrawer();
     else openNavDrawer();
   });
-  document.getElementById('bottomMoreBtn')?.addEventListener('click', (e) => {
-    e.preventDefault();
-    openNavDrawer();
-  });
   document.getElementById('btnCloseNavDrawer')?.addEventListener('click', closeNavDrawer);
   document.getElementById('navDrawerBackdrop')?.addEventListener('click', (e) => {
     if (e.target === e.currentTarget) closeNavDrawer();
@@ -530,8 +581,8 @@ function initChrome() {
   document.getElementById('themeToggle')?.addEventListener('click', () => {
     applyTheme(DARK_THEMES.has(currentTheme) ? 'light' : 'dark');
   });
-  document.getElementById('themeSelect')?.addEventListener('change', (e) => {
-    applyTheme(e.target.value);
+  document.querySelectorAll('.theme-swatch').forEach((sw) => {
+    sw.addEventListener('click', () => applyTheme(sw.dataset.theme));
   });
   document.getElementById('guestGateSignInBtn')?.addEventListener('click', openAuthModal);
 

@@ -62,17 +62,22 @@ let themeLayoutDraftPerGroup = {
 };
 
 function initThemeLayout() {
-  loadThemeLayoutSchema().then(schema => {
-    themeLayoutSchema = schema;
-    loadThemeLayoutValues().then(renderThemeLayout).then(initThemeLayoutPreview);
-  }).catch(err => {
-    const root = document.getElementById('wpThemeLayoutRoot');
-    if (root) {
+  const root = document.getElementById('wpThemeLayoutRoot');
+  if (!root) return;
+  loadThemeLayoutSchema()
+    .then((schema) => {
+      themeLayoutSchema = schema;
+      return loadThemeLayoutValues();
+    })
+    .then(() => {
+      renderThemeLayout();
+      if (typeof initThemeLayoutPreview === 'function') initThemeLayoutPreview();
+    })
+    .catch((err) => {
       clear(root);
       root.appendChild(renderErrorEmpty('Header, Footer & Nav', err.message, initThemeLayout));
-    }
-    toast('Failed to load layout schema: ' + err.message, 'error');
-  });
+      toast('Failed to load layout: ' + err.message, 'error');
+    });
 }
 
 async function loadThemeLayoutSchema() {

@@ -333,6 +333,31 @@ async function initDashboard() {
     }
   }
 
+  if (classSel && !classSel.dataset.pillsBound) {
+    classSel.dataset.pillsBound = '1';
+    const pills = document.querySelectorAll('#dashClassFilterPills .class-selector-pill');
+    const syncActivePill = (val) => {
+      pills.forEach((p) => p.classList.toggle('active', p.getAttribute('data-value') === val));
+    };
+    pills.forEach((pill) => {
+      pill.addEventListener('click', () => {
+        const value = pill.getAttribute('data-value');
+        if (value && Array.from(classSel.options).some((o) => o.value === value)) {
+          classSel.value = value;
+          syncActivePill(value);
+          classSel.dispatchEvent(new Event('change', { bubbles: true }));
+        }
+      });
+      pill.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          pill.click();
+        }
+      });
+    });
+    classSel.addEventListener('change', () => syncActivePill(classSel.value));
+    syncActivePill(classSel.value);
+  }
   if (classSel && !classSel.dataset.bound) {
     classSel.dataset.bound = '1';
     classSel.addEventListener('change', (e) => {

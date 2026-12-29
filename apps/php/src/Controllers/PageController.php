@@ -4,9 +4,11 @@ declare(strict_types=1);
 namespace App\Controllers;
 
 use App\Config\Database;
+use App\Middleware\RoleMiddleware;
 use App\Support\Catalog;
 use App\Support\Http;
 use App\Support\NotesRepository;
+use App\Support\SessionService;
 
 /**
  * Renders modular PHP templates (`views/*.php`) with zero frontend build step.
@@ -23,6 +25,33 @@ final class PageController
         $activePage = in_array($page, $allowed, true) ? $page : 'dashboard';
 
         $siteSettings = $this->loadSiteSettings();
+
+        // Resolve the logged-in user's live role from the DB (falling back to
+        // session role only if DB is temporarily unavailable) so stale session
+        // roles never leak Admin UI to students or hide it from promoted staff.
+        SessionService::startIfPresent();
+        $uid = SessionService::userId();
+        $userRole = 'student';
+        if ($uid > 0) {
+            try {
+                $stmt = Database::pdo()->prepare('SELECT id, role, is_banned FROM users WHERE id = :id LIMIT 1');
+                $stmt->execute([':id' => $uid]);
+                $row = $stmt->fetch();
+                if (!is_array($row) || !empty($row['is_banned'])) {
+                    SessionService::clear();
+                    $uid = 0;
+                } else {
+                    $userRole = RoleMiddleware::effectiveRole($row);
+                    if (session_status() === PHP_SESSION_ACTIVE) {
+                        $_SESSION['role'] = $userRole;
+                    }
+                }
+            } catch (\Throwable) {
+                $userRole = RoleMiddleware::normalizeRole((string) ($_SESSION['role'] ?? 'student'));
+            }
+        }
+        $canAccessAdmin = ($uid > 0) && (RoleMiddleware::capabilitiesFor($userRole) !== []);
+
         $siteTitle = $siteSettings['site_title'] ?? 'AbhyasOS';
         $guestAccessEnabled = ((string) ($siteSettings['guest_access_enabled'] ?? '1') !== '0');
 

@@ -5,6 +5,7 @@
 // === admin/01-state-helpers.js ===
 const SECTION_TITLES = {
   dashboard: 'Dashboard',
+  search: 'Content Search',
   chapters: 'Chapters & Notes',
   mcqs: 'MCQ Bank & Tagger',
   'mcq-qa-report': 'MCQ QA Report',
@@ -13,6 +14,8 @@ const SECTION_TITLES = {
   teams: 'Teams & Batches',
   users: 'Users & Roles',
   reports: 'Reports & Moderation',
+  'my-reports': 'My Reports',
+  'report-submission': 'Submit Report',
   appearance: 'Appearance & Flags',
   tools: 'Tools & Backup',
   settings: 'Settings',
@@ -79,9 +82,12 @@ const SECTION_TITLES_HI = {
   teams: 'टीम्स और बैच',
   users: 'यूज़र्स और रोल्स',
   reports: 'रिपोर्ट और मॉडरेशन',
+  'my-reports': 'मेरी रिपोर्ट',
+  'report-submission': 'रिपोर्ट सबमिट करें',
   appearance: 'फ़ीचर फ्लैग्स',
   tools: 'टूल्स और बैकअप',
   settings: 'सेटिंग्स',
+  security: 'सुरक्षा',
   ai: 'AI कंसोल',
   builder: 'पेज बिल्डर',
   'theme-tokens': 'डिज़ाइन टोकन',
@@ -91,7 +97,7 @@ const SECTION_TITLES_HI = {
   'bilingual-report': 'द्विभाषिक पूर्णता',
   'import-provenance': 'सुरक्षित आयात और उत्पत्ति',
   'access-reviews': 'एक्सेस समीक्षा',
-  search: 'Search',
+  search: 'खोज',
   search_en: 'Search',
   search_hi: 'खोज',
   search_placeholder: 'Search chapters, MCQs, notices & users',
@@ -120,9 +126,12 @@ const SECTION_TITLES_UR = {
   teams: 'ٹیمز اور بیچ',
   users: 'صارفین اور کردار',
   reports: 'رپورٹ اور معقولسازی',
+  'my-reports': 'میری رپورٹس',
+  'report-submission': 'رپورٹ جمع کریں',
   appearance: 'خصوصیات اور فلیگ',
   tools: 'ٹولز اور بیک اپ',
-  settings: 'سيٹنگز',
+  settings: 'سیٹنگز',
+  security: 'سیکیورٹی',
   ai: 'AI کنسول',
   builder: 'صفحہ بلڈر',
   'theme-tokens': 'ڈیزائن ٹوکنز',
@@ -230,8 +239,10 @@ const ADMIN_I18N = {
     dashboard_summary: 'Summary',
     dashboard_publish_notice: 'Publish Notice',
     dashboard_recent_activity: 'Recent Activity',
+    dashboard_recent_activity_desc: 'Admin, CMS, and moderation actions.',
     dashboard_audit_logs: 'Audit Logs',
     dashboard_pending_reports: 'Pending Reports',
+    dashboard_pending_reports_desc: 'Flagged questions & mistakes awaiting moderation.',
     dashboard_review_all: 'Review All',
     // Chapters & Notes CMS
     cms_class: 'Class',
@@ -475,6 +486,7 @@ const ADMIN_I18N = {
     import_btn_rollback: 'Rollback Last Import',
     import_provenance_title: 'Provenance / Import History',
     import_provenance_desc: 'Source, citation, syllabus version, last-verified date, and import actor per batch.',
+    import_provenance_empty: 'No import batches yet',
     import_prov_all: 'All targets',
     // Reports
     reports_pending: 'Pending',
@@ -834,6 +846,49 @@ const ADMIN_I18N = {
     offline_indicator: 'Offline — ऑफ़लाइन मोड',
     slow_network: 'Slow network — धीमा नेटवर्क',
     online_indicator: 'Online — ऑनलाइन',
+    // Access Reviews, Search, Email, FCM, AdSense, SEO, GA
+    access_presets_title: 'Least-Privilege Role Presets',
+    access_presets_desc: 'Apply a minimal capability template to a staff user. Presets: Read-Only Auditor, Content Editor Only, Helpdesk.',
+    access_apply_preset: 'Apply Preset to User',
+    access_grants_title: 'Role Grants & Temporary Expiry',
+    access_grants_desc: 'Staff role grants with optional expiry. Expired grants lose admin capabilities on the next auth check.',
+    access_set_expiry: 'Set Expiry',
+    access_clear_expiry: 'Clear Expiry',
+    access_reviews_title: 'Periodic Access Reviews',
+    access_reviews_desc: 'Launch a review cycle listing all staff users. Reviewers confirm, downgrade, or revoke each grant.',
+    access_new_review: 'New Access Review',
+    search_title: 'Search',
+    search_desc: 'Search chapters, topics, notices, and ebooks with typo tolerance',
+    search_placeholder: 'Search chapters, topics, notices & ebooks',
+    search_type_all: 'All',
+    search_chapter: 'Chapters',
+    search_notice: 'Notices',
+    search_no_results: 'No results found',
+    email_title: 'Email Settings',
+    email_desc: 'Configure outbound email for password reset and contact messages using PHP mail().',
+    email_from: 'From Address',
+    email_from_name: 'From Name',
+    email_admin: 'Admin Notify Address',
+    email_subject_prefix: 'Subject Prefix',
+    fcm_title: 'Firebase Cloud Messaging',
+    fcm_desc: 'Send push notifications to registered users (requires FCM server key in .env).',
+    fcm_body: 'Body',
+    fcm_token: 'Device Token',
+    fcm_topic: 'Topic',
+    fcm_send_to_topic: 'Send to Topic',
+    fcm_send: 'Send Notification',
+    adsense_title: 'AdSense Configuration',
+    adsense_desc: 'Enable AdSense to display ads on portal pages.',
+    adsense_client_id: 'AdSense Client ID',
+    adsense_enabled: 'Enable AdSense',
+    seo_title: 'SEO Configuration',
+    seo_desc: 'Configure SEO meta tags for better search engine visibility.',
+    seo_description: 'Site Description',
+    seo_keywords: 'Keywords',
+    seo_author: 'Author',
+    ga_measurement_id: 'GA Measurement ID',
+    ga_desc: 'Track visitor behavior with Google Analytics 4.',
+    ga_enabled: 'Enable Analytics',
   },
   hi: {
     groups: { Overview: 'अवलोकन', Content: 'सामग्री', Community: 'समुदाय', System: 'सिस्टम' },
@@ -1177,6 +1232,7 @@ const ADMIN_I18N = {
     import_btn_rollback: 'पिछला आयात रोलबैक करें',
     import_provenance_title: 'उत्पत्ति / आयात इतिहास',
     import_provenance_desc: 'प्रति बैच स्रोत, उद्धरण, पाठ्यक्रम संस्करण, अंतिम सत्यापित तिथि, और आयात करने वाला अभिनेता।',
+    import_provenance_empty: 'अभी कोई आयात बैच नहीं है',
     import_prov_all: 'सभी लक्ष्य',
     // Reports
     reports_pending: 'लंबित',
@@ -1830,32 +1886,32 @@ const ADMIN_I18N = {
     security_mfa_save: 'MFA سیٹنگ محفوظ کریں',
     security_idle_title: 'غیر فعال سیشن ٹাইم آؤٹ',
     security_idle_desc: 'ایڈمن کی غیر فعالیتی مدت کے بعد دوبارہ لاگ ان پر مجبور کریں۔',
-    security_idle_minutes: 'غیر فعال ٹIME آؤٹ (منٹ)',
-    security_idle_desc_hint: 'غیر فعال ٹIME آؤٹ بند کرنے کے لیے 0 سیٹ کریں۔',
-    security_idle_save: 'ٹIME آؤٹ محفوظ کریں',
-    security_sessions_title: ' فعال سیشن اور آلات',
+    security_idle_minutes: 'غیر فعال ٹائم آؤٹ (منٹ)',
+    security_idle_desc_hint: 'غیر فعال ٹائم آؤٹ بند کرنے کے لیے 0 سیٹ کریں۔',
+    security_idle_save: 'ٹائم آؤٹ محفوظ کریں',
+    security_sessions_title: 'فعال سیشن اور آلات',
     security_sessions_desc: 'اپنے اکاؤنٹ کے فعال سائن-ان سیشن دیکھیں اور منسوخ کریں۔',
     security_revoke_others: 'تمام دیگر سیشن منسوخ کریں',
     security_alerts_title: 'لاگ ان الرٹ',
     security_alerts_desc: 'اپنے اکاؤنٹ کے لیے نئے آلہ اور کامیاب سائن-ان الرٹ۔',
     // Auth Gate
     auth_setup_title: 'پہلا رن سپر اڈمن سیٹ اپ',
-    auth_setup_desc: 'ابھی تک کوئی سپر اڈمن موجود نہیں ہے۔ اس سیٹ اپ فارم کو لاک کرنے کے لیے مالिक اکاونٹ بنائیں۔',
+    auth_setup_desc: 'ابھی تک کوئی سپر اڈمن موجود نہیں ہے۔ اس سیٹ اپ فارم کو لاک کرنے کے لیے مالک اکاؤنٹ بنائیں۔',
     auth_full_name: 'مکمل نام',
     auth_email: 'ای میل پتہ',
-    auth_password: 'پاسворд (کم از کم 10 حروف)',
+    auth_password: 'پاسورڈ (کم از کم 10 حروف)',
     auth_setup_token: 'سیٹ اپ ٹوکن',
     auth_claim: 'سپر اڈمن کا دعویٰ کریں',
-    auth_signin_title: 'اَبھی س우스OS اڈمن میں سائن ان کریں',
-    auth_signin_desc: 'مواد، امتحانات، صارفین اور سیٹنگز تک رسائی کے لیے qualquer مجاز سٹاف اکاونٹ استعمال کریں۔',
+    auth_signin_title: 'AbhyasOS اڈمن میں سائن ان کریں',
+    auth_signin_desc: 'مواد، امتحانات، صارفین اور سیٹنگز تک رسائی کے لیے مجاز سٹاف اکاؤنٹ استعمال کریں۔',
     auth_login_email: 'ای میل پتہ',
-    auth_login_password: 'پاسворд',
+    auth_login_password: 'پاسورڈ',
     auth_login_btn: 'لاگ ان کریں',
     saving: 'محفوظ ہو رہا ہے…',
-    field_required: 'یہフィールド لازمی ہے۔',
-    offline_indicator: 'آفلائن — آفلائن موڈ',
-    slow_network: 'سستا نیٹ ورک · Slow network',
-    online_indicator: 'آن لائن · Online',
+    field_required: 'یہ خانہ لازمی ہے۔',
+    offline_indicator: 'آف لائن — آف لائن موڈ',
+    slow_network: 'سست نیٹ ورک · Slow network',
+    online_indicator: 'آن لائن · Online',
   },
 };
 
@@ -2158,19 +2214,39 @@ let modalTrapHandler = null;
 let fieldErrorUid = 0;
 
 // ---- Safe DOM Helpers ----
+function esc(str) {
+  return String(str == null ? '' : str)
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+}
+
 function el(tag, attrs = {}, ...children) {
   const node = document.createElement(tag);
-  for (const [k, v] of Object.entries(attrs)) {
+  for (const [k, v] of Object.entries(attrs || {})) {
     if (v === null || v === undefined || v === false) continue;
     if (k === 'class') node.className = v;
     else if (k === 'text') node.textContent = String(v);
     else if (k.startsWith('on') && typeof v === 'function') node.addEventListener(k.slice(2), v);
     else node.setAttribute(k, v === true ? '' : String(v));
   }
-  for (const c of children) {
-    if (c === null || c === undefined || c === false) continue;
-    node.appendChild(typeof c === 'string' || typeof c === 'number' ? document.createTextNode(String(c)) : c);
-  }
+  const appendChildSafe = (c) => {
+    if (c === null || c === undefined || c === false) return;
+    if (Array.isArray(c)) {
+      for (const sub of c) appendChildSafe(sub);
+      return;
+    }
+    if (typeof c === 'string' || typeof c === 'number') {
+      node.appendChild(document.createTextNode(String(c)));
+    } else if (c && typeof c.nodeType === 'number') {
+      node.appendChild(c);
+    } else {
+      node.appendChild(document.createTextNode(String(c)));
+    }
+  };
+  for (const c of children) appendChildSafe(c);
   return node;
 }
 
@@ -2759,13 +2835,16 @@ function switchTab(tab) {
   applyAdminLang();
 
   if (tab === 'dashboard') loadDashboard();
+  else if (tab === 'search') setTimeout(() => document.getElementById('wpSearchInput')?.focus(), 40);
   else if (tab === 'chapters') syncSubjectAndChapters('cms', loadChapterCms);
   else if (tab === 'mcqs') syncSubjectAndChapters('mcq', loadMcqs);
   else if (tab === 'media') loadMedia();
   else if (tab === 'feeds') loadFeeds();
   else if (tab === 'teams') loadDashboard();
   else if (tab === 'users') { loadRoles(); loadUsers(); }
+  else if (tab === 'access-reviews' && typeof loadAccessReviews === 'function') loadAccessReviews();
   else if (tab === 'reports') loadReports();
+  else if (tab === 'my-reports' && typeof loadMyReports === 'function') loadMyReports('all');
   else if (tab === 'appearance' || tab === 'settings') loadSettings();
   else if (tab === 'ai' && typeof loadAiConsole === 'function') loadAiConsole();
   else if (tab === 'tools') loadTools();
@@ -2933,24 +3012,24 @@ function renderDashboard(ov) {
       teamsBox.appendChild(renderEmpty('No active teams yet', 'Create a team or batch above to share an invite code with students.'));
     } else {
       const tbody = el('tbody');
-      for (const t of loadedTeams) {
+      for (const team of loadedTeams) {
         const acts = el('div', { class: 'wp-toolbar' },
           el('button', {
             type: 'button',
             class: 'wp-btn wp-btn-sm',
-            onclick: () => openTeamModal(t),
+            onclick: () => openTeamModal(team),
           }, svgIcon('edit', 'wp-svg wp-svg-xs'), t('btn_edit')),
           el('button', {
             type: 'button',
             class: 'wp-btn wp-btn-sm wp-btn-danger',
             onclick: () => askConfirm(
-              `Delete team "${t.name}"?`,
+              `Delete team "${team.name}"?`,
               'This permanently deletes the team room and removes its members.',
               'Delete Team',
               async () => {
                 try {
-                  await api('/api/admin/teams/delete', { method: 'POST', body: { id: t.id } });
-                  toast(`Deleted team ${t.name}.`, 'ok');
+                  await api('/api/admin/teams/delete', { method: 'POST', body: { id: team.id } });
+                  toast(`Deleted team ${team.name}.`, 'ok');
                   loadDashboard();
                 } catch (err) { toast(err.message, 'error'); }
               }
@@ -2958,10 +3037,10 @@ function renderDashboard(ov) {
           }, svgIcon('trash', 'wp-svg wp-svg-xs'), t('btn_delete'))
         );
         tbody.appendChild(el('tr', {},
-          el('td', { 'data-label': t('tbl_code') }, el('code', { class: 'wp-code', text: t.code })),
-          el('td', { 'data-label': t('tbl_team_name') }, { text: t.name }),
-          el('td', { 'data-label': t('tbl_track') }, { text: `${t.class_id} · ${t.subject_id} · ${t.tier || 'board'}` }),
-          el('td', { 'data-label': t('tbl_members'), class: 'wp-num-col', text: `${t.member_count ?? 0}/${t.max_members ?? 50}` }),
+          el('td', { 'data-label': t('tbl_code') }, el('code', { class: 'wp-code', text: team.code })),
+          el('td', { 'data-label': t('tbl_team_name'), text: team.name }),
+          el('td', { 'data-label': t('tbl_track'), text: `${team.class_id} · ${team.subject_id} · ${team.tier || 'board'}` }),
+          el('td', { 'data-label': t('tbl_members'), class: 'wp-num-col', text: `${team.member_count ?? 0}/${team.max_members ?? 50}` }),
           el('td', { 'data-label': t('users_table_actions') }, acts)
         ));
       }
@@ -4763,35 +4842,35 @@ function bindMcqEvents() {
   });
 
   document.getElementById('mcqImportBtn')?.addEventListener('click', () => {
-    document.getElementById('wpImportFile').value = '';
-    document.getElementById('wpImportText').value = '';
-    document.getElementById('wpImportPreview').textContent = '';
+    document.getElementById('wpMcqImportFile').value = '';
+    document.getElementById('wpMcqImportText').value = '';
+    document.getElementById('wpMcqImportPreview').textContent = '';
     openModal('wpMcqImportModal');
   });
-  document.getElementById('wpImportFile')?.addEventListener('change', async (e) => {
+  document.getElementById('wpMcqImportFile')?.addEventListener('change', async (e) => {
     const f = e.target.files?.[0];
     if (!f) return;
     const txt = await f.text();
-    document.getElementById('wpImportText').value = txt;
+    document.getElementById('wpMcqImportText').value = txt;
     try {
       const parsed = parseImportPayload(txt);
-      document.getElementById('wpImportPreview').textContent = `Ready to import ${parsed.length} MCQs.`;
+      document.getElementById('wpMcqImportPreview').textContent = `Ready to import ${parsed.length} MCQs.`;
     } catch (err) {
-      document.getElementById('wpImportPreview').textContent = `Parse error: ${err.message}`;
+      document.getElementById('wpMcqImportPreview').textContent = `Parse error: ${err.message}`;
     }
   });
-  document.getElementById('wpImportText')?.addEventListener('input', (e) => {
+  document.getElementById('wpMcqImportText')?.addEventListener('input', (e) => {
     try {
       const parsed = parseImportPayload(e.target.value);
-      document.getElementById('wpImportPreview').textContent = parsed.length ? `Ready to import ${parsed.length} MCQs.` : '';
+      document.getElementById('wpMcqImportPreview').textContent = parsed.length ? `Ready to import ${parsed.length} MCQs.` : '';
     } catch (err) {
-      document.getElementById('wpImportPreview').textContent = `Parse error: ${err.message}`;
+      document.getElementById('wpMcqImportPreview').textContent = `Parse error: ${err.message}`;
     }
   });
   document.getElementById('wpMcqImportForm')?.addEventListener('submit', async (e) => {
     e.preventDefault();
     try {
-      const imported = parseImportPayload(document.getElementById('wpImportText').value);
+      const imported = parseImportPayload(document.getElementById('wpMcqImportText').value);
       if (!imported.length) { toast('No valid MCQs found to import.', 'error'); return; }
       const mode = document.getElementById('wpImportMode').value;
       const chId = Number(document.getElementById('mcqChapterSelect').value || 1);
@@ -5298,7 +5377,7 @@ async function loadRoles() {
           el('code', { class: 'wp-code wp-muted', text: r.role_key })
         ),
         el('td', { 'data-label': t('users_table_type') }, el('span', { class: r.is_system ? 'wp-badge wp-badge-neutral' : 'wp-badge', text: r.is_system ? t('users_type_system') : t('users_type_custom') })),
-        el('td', { 'data-label': t('users_table_caps'), class: 'wp-muted' }, { text: capsText }),
+        el('td', { 'data-label': t('users_table_caps'), class: 'wp-muted', text: capsText }),
         el('td', { 'data-label': t('users_table_actions') }, actions)
       ));
     }
@@ -5782,28 +5861,9 @@ function bindMediaAndUsersEvents() {
 
 /* ---- 7.6 Better Search Panel ----
  * Search panel handles: query input, filter chips (type/subject),
- * results table with relevance score, and per-result actions.
- * Ctrl+K already opens the command palette; selecting "Search"
- * focuses this panel instead of switching tabs.
+ * results list with relevance score, and per-result actions.
+ * Ctrl+K opens the command palette; selecting "Search" focuses this panel.
  */
-
-/** Perform a search via the PHP /api/search endpoint. */
-async function wpSearch(q, type = 'all', subject = '') {
-  const params = new URLSearchParams();
-  params.set('q', q.trim());
-  if (type && type !== 'all') params.set('type', type);
-  if (subject) params.set('subject', subject);
-  if (type !== 'learner') params.set('class', document.getElementById('wpSearchClassInput')?.value || '');
-  const query = params.toString();
-  const token = await maybeGetAdminToken();
-  const url = `/api/search?${query}`;
-  const conn = (await fetch(url, {
-    method: 'GET',
-    headers: { Authorization: `Bearer ${token}` },
-    credentials: 'same-origin',
-  })).ok ? url : null;
-  // We'll use a simpler approach: fetch directly
-}
 
 /** Fetch search results from the PHP backend. */
 async function fetchSearchResults(q, type = 'all', subject = '') {
@@ -5831,224 +5891,187 @@ async function fetchSearchResults(q, type = 'all', subject = '') {
   }
 }
 
-/** Escape HTML entities safely for template rendering. */
-function escapeSearchHtml(str) {
-  const d = document.createElement('div');
-  d.textContent = str == null ? '' : String(str);
-  return d.innerHTML;
-}
+/** Render a single search result item safely via DOM helpers. */
+function renderSearchResultRow(item) {
+  const iconMap = {
+    subject: 'file',
+    chapter: 'file',
+    topic: 'file',
+    mcq: 'check',
+    notice: 'alert',
+    ebook: 'external',
+    user: 'edit',
+  };
+  const iconNode = svgIcon(iconMap[item.type] || 'file', 'wp-svg wp-svg-sm');
+  const typeLabel = String(item.type || 'item').toUpperCase();
+  const primaryTitle = String(item.titleEn || item.titleHi || item.id || '');
+  const secondaryTitle = String(item.snippet || item.titleHi || '');
 
-/** Render a single search result item. */
-function renderSearchResult(item) {
-  const safeType = escapeSearchHtml(item.type || '');
-  const safeId = escapeSearchHtml(item.id || '');
-  const actions = [];
-  if (item.type === 'chapter') {
-    actions.push(`<button class="wp-btn wp-btn-sm wp-btn-outline wp-icon-btn" data-chapter-id="${safeId}" data-i18n="btn_open" title="Open chapter"></button>`);
-  } else if (item.type === 'mcq') {
-    actions.push(`<button class="wp-btn wp-btn-sm wp-btn-outline wp-icon-btn" data-mcq-id="${safeId}" data-i18n="mcq_view" title="View MCQ"></button>`);
-  } else if (item.type === 'notice') {
-    actions.push(`<button class="wp-btn wp-btn-sm wp-btn-outline wp-icon-btn" data-notice-id="${safeId}" data-i18n="btn_open" title="View notice"></button>`);
-  } else if (item.type === 'user') {
-    actions.push(`<span class="wp-muted"></span>`);
-  }
-
-  const iconHtml = svgIcon(item.type, 'wp-svg wp-svg-sm').outerHTML;
-  const label = escapeSearchHtml(t(`search_${item.type}`));
-  const primaryTitle = escapeSearchHtml(item.titleEn || item.titleHi || '');
-  const secondaryTitle = escapeSearchHtml(item.titleHi || item.titleEn || '');
-  const score = escapeSearchHtml(item.relevanceScore ?? '');
-
-  return `
-    <div class="wp-feed-item" data-item-id="${safeId}" data-item-type="${safeType}">
-      <div class="wp-feed-left">
-        <span class="wp-feed-icon">${iconHtml}</span>
-        <span class="wp-feed-label">${label}:</span>
-      </div>
-      <div class="wp-feed-right">
-        <strong>${primaryTitle}</strong>
-        <span class="wp-muted">${secondaryTitle}</span>
-      </div>
-      <span class="wp-feed-relevance">${score}</span>
-      <div class="wp-feed-actions">${actions.join('')}</div>
-    </div>
-  `;
-}
-
-/** Update the subject filter chips based on available subjects. */
-function updateSubjectChips(subjects) {
-  const seg = document.getElementById('wpSearchSubjectSeg');
-  if (!seg) return;
-  clear(seg);
-  if (!subjects || !subjects.length) {
-    seg.hidden = true;
-    return;
-  }
-  seg.hidden = false;
-  subjects.forEach((subj) => {
-    const btn = el('button', {
+  const actions = el('div', { class: 'wp-feed-actions' });
+  if (item.type === 'chapter' || item.type === 'topic' || item.type === 'subject') {
+    actions.appendChild(el('button', {
       type: 'button',
-      class: 'wp-seg-btn',
-      'data-subject': subj.i || subj.subjectId || '',
-      text: subj.e ? `${subj.e} (${subj.h || ''})` : subj.h || subj.i || '',
-    });
-    btn.addEventListener('click', () => {
-      document.getElementById('wpSearchSubjectInput').value = btn.dataset.subject;
-      wpSearchInput.focus();
-    });
-    seg.appendChild(btn);
-  });
+      class: 'wp-btn wp-btn-sm wp-btn-outline',
+      text: 'Open',
+      onclick: () => {
+        if (item.class && document.getElementById('cmsClass')) {
+          document.getElementById('cmsClass').value = item.class;
+        }
+        switchTab('chapters');
+      },
+    }));
+  } else if (item.type === 'notice' || item.type === 'ebook') {
+    if (item.url && /^https?:\/\//i.test(item.url)) {
+      actions.appendChild(el('a', {
+        class: 'wp-btn wp-btn-sm wp-btn-outline',
+        href: item.url,
+        target: '_blank',
+        rel: 'noopener noreferrer',
+        text: 'Open',
+      }));
+    } else {
+      actions.appendChild(el('button', {
+        type: 'button',
+        class: 'wp-btn wp-btn-sm wp-btn-outline',
+        text: 'Feeds',
+        onclick: () => switchTab('feeds'),
+      }));
+    }
+  }
+
+  return el('div', { class: 'wp-feed-item', tabindex: '0' },
+    el('div', { class: 'wp-feed-left' },
+      el('span', { class: 'wp-feed-icon' }, iconNode),
+      el('span', { class: 'wp-feed-label', text: typeLabel })
+    ),
+    el('div', { class: 'wp-feed-right' },
+      el('strong', { text: primaryTitle }),
+      secondaryTitle ? el('span', { class: 'wp-muted', text: secondaryTitle }) : null
+    ),
+    el('span', { class: 'wp-feed-relevance', text: String(item.relevanceScore ?? '') }),
+    actions
+  );
 }
 
 /** Initialize the search panel event listeners. */
 function initSearchPanel() {
   const searchInput = document.getElementById('wpSearchInput');
   const filterSeg = document.getElementById('wpSearchFilterSeg');
-  const subjectSeg = document.getElementById('wpSearchSubjectSeg');
   const resultsBox = document.getElementById('wpSearchResults');
   const noResults = document.getElementById('wpSearchNoResults');
-  const searchForm = document.getElementById('wpSearchForm') || {};
+  if (!searchInput || !resultsBox || searchInput.dataset.bound === '1') return;
+  searchInput.dataset.bound = '1';
 
-  if (!searchInput) return;
-
-  // Subject filter dynamic loading
-  searchInput.addEventListener('input', async (e) => {
-    const q = e.target.value.trim();
-    const type = filterSeg.querySelector('.is-active')?.dataset.searchType || 'all';
-
+  let searchTimer = null;
+  async function runAdminSearch() {
+    const q = searchInput.value.trim();
+    const type = filterSeg?.querySelector('.is-active')?.dataset.searchType || 'all';
     if (q === '') {
-      resultsBox.innerHTML = '';
+      clear(resultsBox);
       resultsBox.hidden = true;
-      noResults.hidden = true;
+      if (noResults) noResults.hidden = true;
       return;
     }
-
-    // Show loading state
-    resultsBox.innerHTML = `<div class="wp-muted">Searching...</div>`;
+    clear(resultsBox);
+    resultsBox.appendChild(el('div', { class: 'wp-muted', text: 'Searching…' }));
     resultsBox.hidden = false;
-    noResults.hidden = true;
+    if (noResults) noResults.hidden = true;
 
     try {
       const items = await fetchSearchResults(q, type);
+      clear(resultsBox);
       if (!items.length) {
-        resultsBox.innerHTML = '';
-        noResults.hidden = false;
         resultsBox.hidden = true;
+        if (noResults) {
+          noResults.textContent = 'No matching results found.';
+          noResults.hidden = false;
+        }
         return;
       }
-      resultsBox.innerHTML = items.map(renderSearchResult).join('');
+      items.forEach((it) => resultsBox.appendChild(renderSearchResultRow(it)));
       resultsBox.hidden = false;
-      noResults.hidden = true;
+      if (noResults) noResults.hidden = true;
     } catch (err) {
-      console.error('Search error:', err);
-      resultsBox.innerHTML = '<div class="wp-muted">Search failed. Try again.</div>';
+      clear(resultsBox);
+      resultsBox.appendChild(el('div', { class: 'wp-muted', text: 'Search failed. Try again.' }));
     }
+  }
+
+  searchInput.addEventListener('input', () => {
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(runAdminSearch, 180);
   });
 
-  // Filter chip clicks
-  if (filterSeg) {
-    filterSeg.addEventListener('click', (e) => {
-      const btn = e.target.closest('.wp-seg-btn');
-      if (!btn || !btn.dataset.searchType) return;
-      const wasActive = btn.classList.contains('is-active');
-      // Toggle off if same button clicked twice (or always switch to first)
-      document.querySelectorAll('.wp-seg-btn', filterSeg).forEach((b) => b.classList.remove('is-active'));
-      if (!wasActive) btn.classList.add('is-active');
-      // Reset results and search with new filter
-      searchInput.value = '';
-      resultsBox.innerHTML = '';
-      resultsBox.hidden = true;
-      noResults.hidden = true;
-    });
-  }
+  filterSeg?.addEventListener('click', (e) => {
+    const btn = e.target.closest('.wp-seg-btn');
+    if (!btn || !btn.dataset.searchType) return;
+    filterSeg.querySelectorAll('.wp-seg-btn').forEach((b) => b.classList.toggle('is-active', b === btn));
+    runAdminSearch();
+  });
 
-  // Subject chip clicks
-  if (subjectSeg) {
-    subjectSeg.addEventListener('click', (e) => {
-      const btn = e.target.closest('[data-subject]');
-      if (!btn) return;
-      const subjId = btn.dataset.subject;
-      document.getElementById('wpSearchSubjectInput').value = subjId;
-      searchInput.focus();
-    });
-  }
-
-  // Keyboard navigation within results
   resultsBox.addEventListener('keydown', (e) => {
-    const items = resultsBox.querySelectorAll('.wp-feed-item');
+    const items = Array.from(resultsBox.querySelectorAll('.wp-feed-item'));
     if (!items.length) return;
-    let focused = -1;
-    items.forEach((it, i) => {
-      if (it.matches(':focus')) focused = i;
-    });
+    const focused = items.findIndex((it) => it.matches(':focus'));
     if (e.key === 'ArrowDown') {
       e.preventDefault();
-      focused = (focused + 1) % items.length;
-      items[focused].focus();
-    }
-    if (e.key === 'ArrowUp') {
+      items[(focused + 1) % items.length].focus();
+    } else if (e.key === 'ArrowUp') {
       e.preventDefault();
-      focused = (focused - 1 + items.length) % items.length;
-      items[focused].focus();
-    }
-    if (e.key === 'Enter') {
-      e.preventDefault();
-      if (focused >= 0) {
-        const item = items[focused];
-        const action = item.dataset.action;
-        if (action === 'open') window.location.href = `/chapter/${item.dataset.chapterId}`;
-        if (action === 'mcq') window.location.href = `/mcq/${item.dataset.mcqId}`;
-      }
+      items[(focused - 1 + items.length) % items.length].focus();
+    } else if (e.key === 'Enter' && focused >= 0) {
+      const actionBtn = items[focused].querySelector('button, a');
+      if (actionBtn) actionBtn.click();
     }
   });
 }
 
-// Initialize when the search panel is visible
 document.addEventListener('DOMContentLoaded', () => {
-  // Inject search CSS
-  const style = document.createElement('style');
-  style.textContent = `
-    .wp-search-toolbar { align-items: center; flex-wrap: wrap; gap: 8px; }
-    .wp-search-grow { flex: 1; min-width: 200px; }
-    .wp-feed-item { display: flex; align-items: center; padding: 6px 8px; border-bottom: 1px solid #e2e8f0; }
-    .wp-feed-item:hover { background: #f8fafc; }
-    .wp-feed-relevance { color: #64748b; font-size: 12px; margin-left: 8px; }
-    .wp-feed-actions { margin-left: auto; display: flex; gap: 4px; }
-    .wp-feed-actions button { opacity: 0; transition: opacity .15s; }
-    .wp-feed-item:hover .wp-feed-actions button { opacity: 1; }
-  `;
-  document.head.appendChild(style);
-
   initSearchPanel();
 });
 
 // === admin/06-reports-settings-tools.js ===
 // ---- 7. Reports ----
-// Report submission: open modal to report content/question
+// Report submission: jump to report submission panel
 function openReportModal(targetType = 'mcq', subjectId = '', chapterId = '', itemRef = '') {
   const form = document.getElementById('wpReportModalForm');
   if (!form) return;
   form.reset();
-  form.elements.targetType.value = targetType;
-  form.elements.subjectId.value = subjectId || '';
-  form.elements.chapterId.value = chapterId || '';
-  form.elements.itemRef.value = itemRef || '';
-  openModal('wpReportModal');
+  if (form.elements.targetType) form.elements.targetType.value = targetType;
+  if (form.elements.subjectId) form.elements.subjectId.value = subjectId || '';
+  if (form.elements.chapterId) form.elements.chapterId.value = chapterId || '';
+  if (form.elements.itemRef) form.elements.itemRef.value = itemRef || '';
+  switchTab('report-submission');
 }
 
-async function submitReport() {
-  const form = document.getElementById('wpReportModalForm');
-  if (!form) return;
-  const fd = new FormData(form);
+async function loadMyReports(status = 'all') {
+  const box = document.getElementById('wpMyReportsBox');
+  if (!box) return;
+  renderSkeletonCards(box, 2);
   try {
-    const res = await api('/api/reports/submit', {
-      method: 'POST',
-      body: fd,
-    });
-    closeModal('wpReportModal');
-    toast('Report submitted. Report ID: ' + res.reportId + '. You can check status in My Reports.', 'ok');
-    loadReports();
-  } catch (err) { toast(err.message, 'error'); }
+    const data = await api(`/api/reports/my${status && status !== 'all' ? `?status=${encodeURIComponent(status)}` : ''}`);
+    clear(box);
+    for (const r of (data.reports || [])) {
+      const badgeClass = r.status === 'pending' ? 'wp-badge wp-badge-warn' : r.status === 'rejected' ? 'wp-badge wp-badge-danger' : 'wp-badge wp-badge-ok';
+      box.appendChild(el('div', { class: 'wp-card wp-stack' },
+        el('div', { class: 'wp-row' },
+          el('div', { class: 'wp-toolbar' },
+            el('span', { class: badgeClass, text: r.status.charAt(0).toUpperCase() + r.status.slice(1) }),
+            el('span', { class: 'wp-muted', text: `${r.target_type} · ${r.subject_id || 'general'}${r.reason ? ` · ${r.reason}` : ''}` })
+          ),
+          el('span', { class: 'wp-muted wp-tabular', text: r.created_at || '' })
+        ),
+        el('p', { text: r.message, class: 'wp-item-title' })
+      ));
+    }
+    if (!(data.reports || []).length) {
+      box.appendChild(renderEmpty('No reports found', 'You have not submitted any reports yet.'));
+    }
+  } catch (err) {
+    clear(box);
+    box.appendChild(renderErrorEmpty('रिपोर्टें लोड नहीं हुईं', err.message, () => loadMyReports(status)));
+    toast(err.message, 'error');
+  }
 }
 
 // ---- 7.1 Content Quality Checks ----
@@ -6738,56 +6761,39 @@ function bindReportsSettingsToolsEvents() {
   });
   document.getElementById('wpReportLoadBtn')?.addEventListener('click', loadReports);
 
-async function loadMyReports(status = 'all') {
-  const box = document.getElementById('wpMyReportsBox');
-  if (!box) return;
-  renderSkeletonCards(box, 2);
-  try {
-    const data = await api(`/api/reports/my${status !== 'all' ? `?status=${encodeURIComponent(status)}` : ''}`);
-    clear(box);
-    for (const r of (data.reports || [])) {
-      const badgeClass = r.status === 'pending' ? 'wp-badge wp-badge-warn' : r.status === 'rejected' ? 'wp-badge wp-badge-danger' : 'wp-badge wp-badge-ok';
-      box.appendChild(el('div', { class: 'wp-card wp-stack' },
-        el('div', { class: 'wp-row' },
-          el('div', { class: 'wp-toolbar' },
-            el('span', { class: badgeClass, text: r.status.charAt(0).toUpperCase() + r.status.slice(1) }),
-            el('span', { class: 'wp-muted', text: `${r.target_type} · ${r.subject_id || 'general'}` })
-          ),
-          el('span', { class: 'wp-muted wp-tabular', text: r.created_at || '' })
-        ),
-        el('p', { text: r.message, class: 'wp-item-title' })
-      ));
-    }
-    if (!(data.reports || []).length) {
-      box.appendChild(renderEmpty('No reports found', 'You have not submitted any reports yet.'));
-    }
-  } catch (err) {
-    clear(box);
-    box.appendChild(renderErrorEmpty('रिपोर्टें लोड नहीं हुईं', err.message, loadMyReports));
-    toast(err.message, 'error');
-  }
-}
-
-// My Reports status filter buttons
-document.querySelectorAll('#wpMyReportsSeg [data-report-st]').forEach((btn) => {
-  btn.addEventListener('click', () => {
-    document.querySelectorAll('#wpMyReportsSeg [data-report-st]').forEach((b) => b.classList.toggle('is-active', b === btn));
-    loadMyReports(btn.dataset.reportSt);
+  // My Reports status filter buttons
+  document.querySelectorAll('#wpMyReportsSeg [data-report-st]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('#wpMyReportsSeg [data-report-st]').forEach((b) => b.classList.toggle('is-active', b === btn));
+      loadMyReports(btn.dataset.reportSt);
+    });
   });
-});
 
-// Report modal submit
-document.getElementById('wpReportModalForm')?.addEventListener('submit', async (e) => {
+  document.getElementById('wpReportCancelBtn')?.addEventListener('click', () => {
+    document.getElementById('wpReportModalForm')?.reset();
+    switchTab(allowedTabs.includes('my-reports') ? 'my-reports' : 'dashboard');
+  });
+
+  // Report submission form (sends JSON object expected by AdminController::submitReport)
+  document.getElementById('wpReportModalForm')?.addEventListener('submit', async (e) => {
     e.preventDefault();
     const fd = new FormData(e.target);
+    const payload = {
+      targetType: String(fd.get('targetType') || 'mcq'),
+      subjectId: String(fd.get('subjectId') || '').trim(),
+      chapterId: Number(fd.get('chapterId') || 0) || 0,
+      itemRef: String(fd.get('itemRef') || '').trim(),
+      reason: String(fd.get('reason') || 'mistake').trim(),
+      message: String(fd.get('message') || '').trim(),
+    };
     try {
       const res = await api('/api/reports/submit', {
         method: 'POST',
-        body: fd,
+        body: payload,
       });
-      closeModal('wpReportModal');
-      toast('Report submitted. Report ID: ' + res.reportId + '. You can check status in My Reports.', 'ok');
-      loadReports();
+      e.target.reset();
+      toast('Report submitted. Report ID: ' + res.reportId, 'ok');
+      switchTab(allowedTabs.includes('my-reports') ? 'my-reports' : 'dashboard');
     } catch (err) { toast(err.message, 'error'); }
   });
 
@@ -7059,287 +7065,6 @@ document.getElementById('wpReportModalForm')?.addEventListener('submit', async (
     return d.innerHTML;
   }
 }
-
-// === admin/07-events-boot.js ===
-// ---- Global Events & Wiring ----
-document.getElementById('wpSidebarToggle')?.addEventListener('click', () => {
-  const sb = document.getElementById('wpSidebar');
-  if (window.innerWidth <= 900) setMobileDrawer(!sb.classList.contains('is-open'));
-  else {
-    const collapsed = sb.classList.toggle('is-collapsed');
-    document.getElementById('wpSidebarToggle')?.setAttribute('aria-expanded', collapsed ? 'false' : 'true');
-  }
-});
-document.getElementById('wpSidebarBackdrop')?.addEventListener('click', () => setMobileDrawer(false));
-
-document.getElementById('wpNewBtn')?.addEventListener('click', (e) => {
-  e.stopPropagation();
-  const list = document.getElementById('wpNewList');
-  const willOpen = list.hidden;
-  list.hidden = !willOpen;
-  e.currentTarget.setAttribute('aria-expanded', willOpen ? 'true' : 'false');
-});
-document.addEventListener('click', (e) => {
-  const menu = document.getElementById('wpNewMenu');
-  const list = document.getElementById('wpNewList');
-  if (list && !list.hidden && menu && !menu.contains(e.target)) {
-    list.hidden = true;
-    document.getElementById('wpNewBtn')?.setAttribute('aria-expanded', 'false');
-  }
-});
-document.addEventListener('keydown', (e) => {
-  if (e.key === 'Escape') {
-    document.querySelectorAll('.wp-modal:not([hidden])').forEach((m) => closeModal(m.id));
-    const list = document.getElementById('wpNewList');
-    if (list) list.hidden = true;
-    setMobileDrawer(false);
-  }
-});
-
-// ---- Global keyboard shortcuts (Ctrl / Cmd) ----
-// Ctrl+K: open command palette (quick jump)   Ctrl+S: save visible panel's form
-// Ctrl+N: New action                          Esc: close modals/dropdowns/sidebar (above)
-// Shortcuts only fire when no input/textarea/select is focused, so typing
-// in fields is never hijacked and browser shortcuts are preserved there.
-document.addEventListener('keydown', (e) => {
-  if (!(e.ctrlKey || e.metaKey)) return;
-  const active = document.activeElement;
-  if (active && (active.isContentEditable || active.tagName === 'INPUT' || active.tagName === 'TEXTAREA' || active.tagName === 'SELECT')) return;
-  const key = e.key;
-  if (key === 'k' || key === 'K') {
-    e.preventDefault();
-    const palette = window.wpCmdPalette;
-    if (palette && typeof palette.toggle === 'function') palette.toggle();
-    return;
-  }
-  if (key === 's' || key === 'S') {
-    e.preventDefault();
-    const panel = document.querySelector(`[data-wp-panel="${activeTab}"]:not([hidden])`);
-    const form = panel ? panel.querySelector('form') : null;
-    if (form) {
-      const submit = form.querySelector('button[type="submit"], input[type="submit"]');
-      if (submit) submit.click();
-      else if (typeof form.requestSubmit === 'function') form.requestSubmit();
-    }
-    return;
-  }
-  if (key === 'n' || key === 'N') {
-    e.preventDefault();
-    const btn = document.getElementById('wpNewBtn');
-    if (btn) { btn.click(); btn.focus(); }
-    return;
-  }
-});
-document.querySelectorAll('[data-close-modal]').forEach((btn) => {
-  btn.addEventListener('click', () => closeModal(btn.dataset.closeModal));
-});
-document.getElementById('wpConfirmOkBtn')?.addEventListener('click', async () => {
-  const fn = confirmCallback;
-  confirmCallback = null;
-  closeModal('wpConfirmModal');
-  if (typeof fn === 'function') await fn();
-});
-
-document.querySelectorAll('[data-quick-jump]').forEach((b) => {
-  b.addEventListener('click', () => {
-    document.getElementById('wpNewList').hidden = true;
-    switchTab(b.dataset.quickJump);
-  });
-});
-document.querySelectorAll('[data-wp-nav]').forEach((b) => {
-  b.addEventListener('click', () => switchTab(b.dataset.wpNav));
-});
-document.getElementById('wpAuthBtn')?.addEventListener('click', async (e) => {
-  const btn = e.currentTarget;
-  if (currentUser || authToken) {
-    btn.disabled = true;
-    try { await api('/api/auth/logout', { method: 'POST' }); } catch { /* ignore */ }
-    authToken = null; csrfToken = null; currentUser = null;
-    try { localStorage.removeItem('abhyas_token'); } catch { /* ignore */ }
-    ListState.clearAll();
-    applyAuthUi(null);
-    toast('Signed out.', 'info');
-    location.replace('/dashboard');
-  } else {
-    const gate = document.getElementById('wpAuthGate');
-    if (gate) gate.hidden = false;
-    const loginWrap = document.getElementById('wpLoginWrap');
-    const targetInput = (loginWrap && !loginWrap.hidden)
-      ? document.querySelector('#wpLoginForm input[name="email"]')
-      : document.querySelector('#wpSetupForm input[name="name"]');
-    targetInput?.focus();
-  }
-});
-document.getElementById('wpLangToggle')?.addEventListener('click', () => {
-  if (uiLang === 'en') uiLang = 'hi';
-  else if (uiLang === 'hi') uiLang = 'ur';
-  else uiLang = 'en';
-  try { localStorage.setItem('abhyas_lang', uiLang); } catch { /* ignore */ }
-  applyAdminLang();
-  if (allowedTabs.length) switchTab(activeTab);
-  const msg = uiLang === 'hi' ? 'भाषा बदली गई: हिंदी' : (uiLang === 'ur' ? 'زبان تبدیل ہوئی: اردو' : 'Language switched: English');
-  toast(msg, 'info');
-});
-document.querySelectorAll('[data-preview-mode]').forEach((btn) => {
-  btn.addEventListener('click', () => {
-    cmsPreviewMode = btn.dataset.previewMode;
-    document.querySelectorAll('[data-preview-mode]').forEach((b) => b.classList.toggle('is-active', b === btn));
-    updateCmsPreview(true);
-  });
-});
-
-// ---- Dashboard panel reorder (sub-phase 1.5) ----
-// Drag a panel by its order badge to reorder; order is persisted in sessionStorage per admin.
-let dragSrcPanel = null;
-function bindDashboardReorder() {
-  document.querySelectorAll('[data-wp-dash-panel]').forEach((panel) => {
-    const handle = panel.querySelector('.wp-dash-order-badge');
-    if (!handle) return;
-    handle.setAttribute('draggable', 'true');
-    handle.setAttribute('role', 'button');
-    handle.setAttribute('aria-label', t('dashboard_reorder_title') || 'Reorder panel');
-    handle.setAttribute('aria-keyshortcuts', 'Enter');
-    handle.addEventListener('keydown', (e) => {
-      if (e.key !== 'Enter' && e.key !== ' ') return;
-      e.preventDefault();
-      movePanel(panel, e.key === ' ' ? 1 : -1);
-    });
-    handle.addEventListener('click', (e) => {
-      if (e.target !== handle && !handle.contains(e.target)) return;
-      // Click badge again to move panel one step down (cycle to top).
-      movePanel(panel, 1);
-    });
-    handle.addEventListener('dragstart', (e) => {
-      dragSrcPanel = panel;
-      panel.classList.add('is-dragging');
-      e.dataTransfer.effectAllowed = 'move';
-      e.dataTransfer.setData('text/plain', panel.dataset.wpDashPanel);
-    });
-    handle.addEventListener('dragend', () => {
-      panel.classList.remove('is-dragging');
-      dragSrcPanel = null;
-    });
-  });
-  document.querySelectorAll('[data-wp-dash-panel]').forEach((panel) => {
-    panel.addEventListener('dragover', (e) => {
-      if (!dragSrcPanel || panel === dragSrcPanel) return;
-      e.preventDefault();
-      e.dataTransfer.dropEffect = 'move';
-      const rect = panel.getBoundingClientRect();
-      const midY = rect.top + rect.height / 2;
-      if (e.clientY < midY) panel.parentElement.insertBefore(dragSrcPanel, panel);
-      else panel.parentElement.insertBefore(dragSrcPanel, panel.nextSibling);
-    });
-    panel.addEventListener('drop', (e) => {
-      e.preventDefault();
-      saveDashboardPanelOrder();
-    });
-  });
-}
-
-function movePanel(panel, delta) {
-  const parent = panel.parentElement;
-  if (!parent) return;
-  const panels = Array.from(parent.querySelectorAll('[data-wp-dash-panel]:not([hidden])'));
-  const idx = panels.indexOf(panel);
-  if (idx === -1) return;
-  const target = Math.min(Math.max(idx + delta, 0), panels.length - 1);
-  if (target === idx) return;
-  const moving = panels[idx];
-  const ref = panels[target];
-  parent.insertBefore(moving, target > idx ? ref.nextSibling : ref);
-  saveDashboardPanelOrder();
-}
-
-function saveDashboardPanelOrder() {
-  const order = [];
-  document.querySelectorAll('[data-wp-dash-panel]:not([hidden])').forEach((panel) => {
-    order.push(panel.dataset.wpDashPanel);
-  });
-  persistDashboardPanelOrder(order);
-  toast(t('dashboard_order_updated') || 'Panel order saved.', 'info');
-}
-
-// Auth forms
-document.getElementById('wpLoginForm')?.addEventListener('submit', async (e) => {
-  e.preventDefault();
-  const fd = new FormData(e.target);
-  try {
-    const res = await api('/api/auth/login', { method: 'POST', body: { email: String(fd.get('email')), password: String(fd.get('password')) } });
-    if (res.mfa_required) {
-      await promptMfaVerify(res.mfa_challenge, res.user);
-      return;
-    }
-    authToken = res.token; currentUser = res.user; await boot();
-  } catch (err) { toast(err.message, 'error'); }
-});
-
-/**
- * Phase 9.1 — Prompt for a TOTP code and verify it via /api/auth/mfa-verify,
- * then complete the login.
- */
-async function promptMfaVerify(challenge, user) {
-  const code = await askPrompt(
-    'Two-Factor Authentication',
-    `Two-factor authentication required for ${user.email || user.name}. Enter the 6-digit TOTP code from your authenticator app.`,
-    { inputMode: 'numeric', maxLength: 6, placeholder: '123456', okLabel: 'Verify' }
-  );
-  if (code == null) return; // user cancelled
-  if (!/^\d{6}$/.test(String(code).trim())) { toast('Please enter a valid 6-digit code.', 'error'); return await promptMfaVerify(challenge, user); }
-  try {
-    const res = await api('/api/auth/mfa-verify', { method: 'POST', body: { mfa_challenge: challenge, totp_code: String(code).trim() } });
-    authToken = res.token; currentUser = res.user; await boot();
-  } catch (err) { toast(err.message, 'error'); await promptMfaVerify(challenge, user); }
-}
-document.getElementById('wpSetupForm')?.addEventListener('submit', async (e) => {
-  e.preventDefault();
-  const fd = new FormData(e.target);
-  try {
-    const res = await api('/api/auth/claim-admin', {
-      method: 'POST',
-      body: { name: String(fd.get('name')), email: String(fd.get('email')), password: String(fd.get('password')), setupToken: String(fd.get('setupToken') || '') },
-    });
-    authToken = res.token; currentUser = res.user; await boot();
-  } catch (err) { toast(err.message, 'error'); }
-});
-
-// Quick Notice
-document.getElementById('wpQuickNoticeForm')?.addEventListener('submit', async (e) => {
-  e.preventDefault();
-  const fd = new FormData(e.target);
-  try {
-    await api('/api/admin/feeds/update', {
-      method: 'POST',
-      body: { type: 'notices', item: { titleEn: String(fd.get('titleEn')), category: String(fd.get('category')), circularNo: String(fd.get('circularNo')), url: String(fd.get('url')), summaryEn: String(fd.get('summaryEn')) } },
-    });
-    e.target.reset();
-    toast('Notice published.', 'ok');
-    loadDashboard();
-  } catch (err) { toast(err.message, 'error'); }
-});
-
-// Restore the active panel's list state when the admin page is shown again
-// (browser back/forward or returning from another tab).
-window.addEventListener('pageshow', () => {
-  if (!currentUser || !allowedTabs.includes(activeTab)) return;
-  // Re-apply persisted state for the currently visible panel so back
-  // navigation restores the last search/filters/page.
-  if (activeTab === 'mcqs') { listRestorePending['mcqs'] = ListState.load('mcqs') || null; loadMcqs(); }
-  else if (activeTab === 'media') { listRestorePending['media'] = ListState.load('media') || null; loadMedia(); }
-  else if (activeTab === 'users') { listRestorePending['users'] = ListState.load('users') || null; loadUsers(); loadRoles(); }
-  else if (activeTab === 'reports') { listRestorePending['reports'] = ListState.load('reports') || null; loadReports(); }
-}, { passive: true });
-
-bindCmsEvents();
-bindMcqEvents();
-bindMediaAndUsersEvents();
-bindTeamsEvents();
-bindReportsSettingsToolsEvents();
-bindImportProvenanceEvents();
-bindDashboardReorder();
-
-applyAdminLang();
-boot();
 
 // === admin/07-import-provenance.js ===
 // ---- Safe Import & Provenance (sub-phase 7.5) ----
@@ -8920,6 +8645,8 @@ const CMD_PALETTE_TARGETS = [
   { id: 'media', icon: 'media', hint: 'Content · Ebooks' },
   { id: 'teams', icon: 'teams', hint: 'Community · Batches' },
   { id: 'reports', icon: 'reports', hint: 'Community · Moderation' },
+  { id: 'my-reports', icon: 'reports', hint: 'Community · My reports' },
+  { id: 'report-submission', icon: 'reports', hint: 'Community · Submit report' },
   { id: 'bilingual-report', icon: 'bilingual-report', hint: 'Community · Bilingual' },
   { id: 'import-provenance', icon: 'upload', hint: 'Community · Import' },
   { id: 'appearance', icon: 'appearance', hint: 'System · Flags' },
@@ -9037,9 +8764,12 @@ function cmdPaletteClose() {
   cmdPaletteIsOpen = false;
   cmdPaletteIndex = -1;
   cmdPaletteItems = [];
-  if (cmdPaletteLastFocus && typeof cmdPaletteLastFocus.focus === 'function') {
-    setTimeout(function () { cmdPaletteLastFocus.focus(); }, 20);
-    cmdPaletteLastFocus = null;
+  const lastFocus = cmdPaletteLastFocus;
+  cmdPaletteLastFocus = null;
+  if (lastFocus && typeof lastFocus.focus === 'function') {
+    setTimeout(function () {
+      if (document.contains(lastFocus)) lastFocus.focus();
+    }, 20);
   }
 }
 
@@ -9344,19 +9074,22 @@ async function loadSecurity() {
     statusBox.textContent = 'Could not load MFA status: ' + err.message;
   }
 
-  mfaSaveBtn?.addEventListener('click', async () => {
-    mfaSaveBtn.disabled = true;
-    try {
-      await api('/api/admin/staff/mfa/toggle', {
-        method: 'POST',
-        body: { enable: mfaToggle.checked, method: 'totp' },
-      });
-      statusBox.textContent = mfaToggle.checked
-        ? 'Two-factor (TOTP) enabled — a TOTP app will be required on next sign-in.'
-        : 'Two-factor (TOTP) disabled.';
-      toast(mfaToggle.checked ? 'MFA enabled.' : 'MFA disabled.', 'ok');
-    } catch (err) { toast(err.message, 'error'); } finally { mfaSaveBtn.disabled = false; }
-  });
+  if (mfaSaveBtn && !mfaSaveBtn.dataset.bound) {
+    mfaSaveBtn.dataset.bound = '1';
+    mfaSaveBtn.addEventListener('click', async () => {
+      mfaSaveBtn.disabled = true;
+      try {
+        await api('/api/admin/staff/mfa/toggle', {
+          method: 'POST',
+          body: { enable: mfaToggle.checked, method: 'totp' },
+        });
+        statusBox.textContent = mfaToggle.checked
+          ? 'Two-factor (TOTP) enabled — a TOTP app will be required on next sign-in.'
+          : 'Two-factor (TOTP) disabled.';
+        toast(mfaToggle.checked ? 'MFA enabled.' : 'MFA disabled.', 'ok');
+      } catch (err) { toast(err.message, 'error'); } finally { mfaSaveBtn.disabled = false; }
+    });
+  }
 
   // Idle timeout
   try {
@@ -9364,13 +9097,16 @@ async function loadSecurity() {
     if (it && it.idleTimeoutMinutes != null) idleInput.value = it.idleTimeoutMinutes;
   } catch (err) { /* keep default */ }
 
-  idleSaveBtn?.addEventListener('click', async () => {
-    idleSaveBtn.disabled = true;
-    try {
-      await api('/api/admin/settings', { method: 'POST', body: { admin_idle_timeout_minutes: String(idleInput.value) } });
-      toast('Idle timeout saved.', 'ok');
-    } catch (err) { toast(err.message, 'error'); } finally { idleSaveBtn.disabled = false; }
-  });
+  if (idleSaveBtn && !idleSaveBtn.dataset.bound) {
+    idleSaveBtn.dataset.bound = '1';
+    idleSaveBtn.addEventListener('click', async () => {
+      idleSaveBtn.disabled = true;
+      try {
+        await api('/api/admin/settings', { method: 'POST', body: { settings: { admin_idle_timeout_minutes: String(idleInput.value) } } });
+        toast('Idle timeout saved.', 'ok');
+      } catch (err) { toast(err.message, 'error'); } finally { idleSaveBtn.disabled = false; }
+    });
+  }
 
   // Sessions
   async function renderSessions() {
@@ -9414,21 +9150,24 @@ async function loadSecurity() {
     }
   }
 
-  revokeOthersBtn?.addEventListener('click', () => {
-    askConfirm(
-      'Revoke Other Sessions',
-      'Revoke all other active sessions for your account? You will stay signed in on this device.',
-      'Revoke',
-      async () => {
-        revokeOthersBtn.disabled = true;
-        try {
-          await api('/api/admin/staff/sessions/revoke', { method: 'POST', body: { revokeAllOthers: true } });
-          toast('All other sessions revoked.', 'ok');
-          renderSessions();
-        } catch (err) { toast(err.message, 'error'); } finally { revokeOthersBtn.disabled = false; }
-      }
-    );
-  });
+  if (revokeOthersBtn && !revokeOthersBtn.dataset.bound) {
+    revokeOthersBtn.dataset.bound = '1';
+    revokeOthersBtn.addEventListener('click', () => {
+      askConfirm(
+        'Revoke Other Sessions',
+        'Revoke all other active sessions for your account? You will stay signed in on this device.',
+        'Revoke',
+        async () => {
+          revokeOthersBtn.disabled = true;
+          try {
+            await api('/api/admin/staff/sessions/revoke', { method: 'POST', body: { revokeAllOthers: true } });
+            toast('All other sessions revoked.', 'ok');
+            renderSessions();
+          } catch (err) { toast(err.message, 'error'); } finally { revokeOthersBtn.disabled = false; }
+        }
+      );
+    });
+  }
 
   renderSessions();
 
@@ -9473,6 +9212,256 @@ async function loadSecurity() {
     }
   }
   renderAlerts();
+}
+
+// ---- 9.2 Access Reviews ----
+let selectedAccessPresetKey = '';
+let cachedStaffGrants = [];
+let accessReviewsSeq = 0;
+
+async function loadAccessReviews() {
+  const reqSeq = ++accessReviewsSeq;
+  const presetsBox = document.getElementById('wpPresetsList');
+  const grantsBox = document.getElementById('wpGrantsList');
+  const reviewsBox = document.getElementById('wpReviewsList');
+  const decisionsBox = document.getElementById('wpReviewDecisionsBox');
+  const applyPresetBtn = document.getElementById('wpBtnApplyPreset');
+  const setExpiryBtn = document.getElementById('wpBtnSetExpiry');
+  const clearExpiryBtn = document.getElementById('wpBtnClearExpiry');
+  const newReviewBtn = document.getElementById('wpBtnNewReview');
+  const refreshReviewsBtn = document.getElementById('wpBtnRefreshReviews');
+  if (!presetsBox || !grantsBox || !reviewsBox) return;
+
+  async function renderPresets() {
+    if (!presetsBox.children.length) {
+      presetsBox.appendChild(el('div', { class: 'wp-muted', text: 'Loading presets…' }));
+    }
+    try {
+      const data = await api('/api/admin/access/presets');
+      if (reqSeq !== accessReviewsSeq) return;
+      clear(presetsBox);
+      const presets = Array.isArray(data.presets) ? data.presets : [];
+      if (!selectedAccessPresetKey && presets[0]) selectedAccessPresetKey = presets[0].role_key;
+      if (!presets.length) {
+        presetsBox.appendChild(renderEmpty('No presets available', 'Built-in least-privilege presets appear here.'));
+        return;
+      }
+      presets.forEach((pr) => {
+        const active = pr.role_key === selectedAccessPresetKey;
+        const btn = el('button', {
+          type: 'button',
+          class: `wp-item wp-stack${active ? ' is-active' : ''}`,
+          style: `width:100%;text-align:left;cursor:pointer;${active ? 'border-color:var(--wp-primary);background:var(--wp-primary-soft);' : ''}`,
+          onclick: () => {
+            selectedAccessPresetKey = pr.role_key;
+            renderPresets();
+          },
+        },
+          el('div', { class: 'wp-row' },
+            el('strong', { class: 'wp-item-title', text: pr.display_name || pr.role_key }),
+            el('span', { class: 'wp-badge wp-badge-neutral', text: pr.role_key })
+          ),
+          el('p', { class: 'wp-muted', text: pr.description || '' }),
+          el('span', { class: 'wp-muted wp-code', text: (pr.capabilities || []).join(', ') })
+        );
+        presetsBox.appendChild(btn);
+      });
+    } catch (err) {
+      if (reqSeq !== accessReviewsSeq) return;
+      clear(presetsBox);
+      presetsBox.appendChild(renderErrorEmpty('Presets failed', err.message, renderPresets));
+    }
+  }
+
+  async function renderGrants() {
+    clear(grantsBox);
+    try {
+      const data = await api('/api/admin/access/grants');
+      const all = Array.isArray(data.grants) ? data.grants : [];
+      cachedStaffGrants = all;
+      const staffOnly = all.filter((g) => g.is_staff);
+      if (!staffOnly.length) {
+        grantsBox.appendChild(renderEmpty('No staff grants', 'Staff role assignments appear here.'));
+        return;
+      }
+      staffOnly.slice(0, 30).forEach((g) => {
+        const expText = g.grant_expires_at
+          ? `${g.grant_expired ? 'Expired' : 'Expires'}: ${g.grant_expires_at}`
+          : 'Permanent grant';
+        grantsBox.appendChild(el('div', { class: 'wp-item' },
+          el('div', { class: 'wp-item-main' },
+            el('span', { class: 'wp-item-title', text: `#${g.id} ${g.name} (${g.email})` }),
+            el('span', { class: 'wp-muted', text: `${g.role} · ${expText}` })
+          ),
+          el('button', {
+            type: 'button',
+            class: 'wp-btn wp-btn-sm',
+            text: 'Select',
+            onclick: () => {
+              const applyIn = document.getElementById('wpApplyPresetUser');
+              const expIn = document.getElementById('wpExpiryUserId');
+              if (applyIn) applyIn.value = String(g.id);
+              if (expIn) expIn.value = String(g.id);
+            },
+          })
+        ));
+      });
+    } catch (err) {
+      grantsBox.appendChild(renderErrorEmpty('Grants failed', err.message, renderGrants));
+    }
+  }
+
+  async function openReviewDecisions(reviewId) {
+    if (!decisionsBox) return;
+    clear(decisionsBox);
+    try {
+      const data = await api(`/api/admin/access/reviews/${reviewId}/decisions`);
+      const items = Array.isArray(data.decisions) ? data.decisions : [];
+      const rev = data.review || {};
+      decisionsBox.appendChild(el('div', { class: 'wp-row' },
+        el('strong', { text: `Review #${reviewId}: ${rev.title || ''} (${rev.status || 'open'})` }),
+        rev.status === 'open' ? el('button', {
+          type: 'button',
+          class: 'wp-btn wp-btn-sm wp-btn-primary',
+          text: 'Complete Review',
+          onclick: async () => {
+            try {
+              await api(`/api/admin/access/reviews/${reviewId}/complete`, { method: 'POST', body: { status: 'completed' } });
+              toast('Access review completed.', 'ok');
+              await renderReviews();
+              clear(decisionsBox);
+            } catch (e) { toast(e.message, 'error'); }
+          },
+        }) : null
+      ));
+      items.forEach((d) => {
+        const actions = el('div', { class: 'wp-toolbar' });
+        if (rev.status === 'open') {
+          ['confirm', 'revoke', 'defer'].forEach((dec) => {
+            actions.appendChild(el('button', {
+              type: 'button',
+              class: `wp-btn wp-btn-sm${d.decision === dec ? ' wp-btn-primary' : ''}`,
+              text: dec.charAt(0).toUpperCase() + dec.slice(1),
+              onclick: async () => {
+                try {
+                  await api(`/api/admin/access/reviews/${reviewId}/decision`, {
+                    method: 'POST',
+                    body: { userId: d.userId, decision: dec },
+                  });
+                  toast(`Recorded "${dec}" for ${d.name}.`, 'ok');
+                  openReviewDecisions(reviewId);
+                } catch (e) { toast(e.message, 'error'); }
+              },
+            }));
+          });
+        }
+        decisionsBox.appendChild(el('div', { class: 'wp-item' },
+          el('div', { class: 'wp-item-main' },
+            el('span', { class: 'wp-item-title', text: `${d.name} (${d.email})` }),
+            el('span', { class: 'wp-muted', text: `Role: ${d.currentRole} · Decision: ${d.decision || 'pending'}` })
+          ),
+          actions
+        ));
+      });
+    } catch (err) {
+      decisionsBox.appendChild(renderErrorEmpty('Decisions failed', err.message, () => openReviewDecisions(reviewId)));
+    }
+  }
+
+  async function renderReviews() {
+    clear(reviewsBox);
+    try {
+      const data = await api('/api/admin/access/reviews');
+      const reviews = Array.isArray(data.reviews) ? data.reviews : [];
+      if (!reviews.length) {
+        reviewsBox.appendChild(renderEmpty('No access reviews yet', 'Click "New Access Review" to start a review cycle.'));
+        return;
+      }
+      reviews.forEach((r) => {
+        reviewsBox.appendChild(el('div', { class: 'wp-item' },
+          el('div', { class: 'wp-item-main' },
+            el('span', { class: 'wp-item-title', text: r.title }),
+            el('span', { class: 'wp-muted', text: `${r.status} · ${r.decision_count} decisions · Started ${r.started_at}` })
+          ),
+          el('button', {
+            type: 'button',
+            class: 'wp-btn wp-btn-sm',
+            text: 'Review',
+            onclick: () => openReviewDecisions(r.id),
+          })
+        ));
+      });
+    } catch (err) {
+      reviewsBox.appendChild(renderErrorEmpty('Reviews failed', err.message, renderReviews));
+    }
+  }
+
+  if (applyPresetBtn && !applyPresetBtn.dataset.bound) {
+    applyPresetBtn.dataset.bound = '1';
+    applyPresetBtn.addEventListener('click', async () => {
+      const raw = (document.getElementById('wpApplyPresetUser')?.value || '').trim().toLowerCase();
+      if (!raw || !selectedAccessPresetKey) { toast('Pick a preset and enter a user ID or email.', 'error'); return; }
+      const matched = cachedStaffGrants.find((g) => String(g.id) === raw || g.email.toLowerCase() === raw);
+      const userId = matched ? matched.id : Number(raw);
+      if (!userId) { toast('User not found.', 'error'); return; }
+      try {
+        await api('/api/admin/access/presets/apply', {
+          method: 'POST',
+          body: { userId, role_key: selectedAccessPresetKey },
+        });
+        toast(`Applied preset ${selectedAccessPresetKey} to user #${userId}.`, 'ok');
+        renderGrants();
+      } catch (err) { toast(err.message, 'error'); }
+    });
+  }
+
+  const updateExpiry = async (clearVal) => {
+    const rawId = (document.getElementById('wpExpiryUserId')?.value || '').trim();
+    const userId = Number(rawId);
+    const matched = cachedStaffGrants.find((g) => g.id === userId);
+    const roleKey = matched?.role || '';
+    const expiresAt = clearVal ? '' : (document.getElementById('wpExpiryDate')?.value || '').trim();
+    if (!userId || !roleKey) { toast('Select a staff user ID first.', 'error'); return; }
+    if (!clearVal && !expiresAt) { toast('Enter expiry timestamp (YYYY-MM-DD HH:MM).', 'error'); return; }
+    try {
+      await api('/api/admin/access/grants/expiry', {
+        method: 'POST',
+        body: { userId, role_key: roleKey, expiresAt },
+      });
+      toast(clearVal ? 'Grant expiry cleared.' : 'Grant expiry updated.', 'ok');
+      renderGrants();
+    } catch (err) { toast(err.message, 'error'); }
+  };
+
+  if (setExpiryBtn && !setExpiryBtn.dataset.bound) {
+    setExpiryBtn.dataset.bound = '1';
+    setExpiryBtn.addEventListener('click', () => updateExpiry(false));
+  }
+  if (clearExpiryBtn && !clearExpiryBtn.dataset.bound) {
+    clearExpiryBtn.dataset.bound = '1';
+    clearExpiryBtn.addEventListener('click', () => updateExpiry(true));
+  }
+  if (newReviewBtn && !newReviewBtn.dataset.bound) {
+    newReviewBtn.dataset.bound = '1';
+    newReviewBtn.addEventListener('click', async () => {
+      const title = await askPrompt('New Access Review', 'Enter a title for this access review cycle:', {
+        placeholder: `Quarterly Review ${new Date().toISOString().slice(0, 10)}`,
+        okLabel: 'Create Review',
+      });
+      if (!title) return;
+      try {
+        await api('/api/admin/access/reviews', { method: 'POST', body: { title, scope: 'all_staff' } });
+        toast('Access review cycle created.', 'ok');
+        renderReviews();
+      } catch (err) { toast(err.message, 'error'); }
+    });
+  }
+  if (refreshReviewsBtn && !refreshReviewsBtn.dataset.bound) {
+    refreshReviewsBtn.dataset.bound = '1';
+    refreshReviewsBtn.addEventListener('click', () => { renderPresets(); renderGrants(); renderReviews(); });
+  }
+
+  await Promise.allSettled([renderPresets(), renderGrants(), renderReviews()]);
 }
 
 // === admin/09-theme-tokens.js ===
@@ -10510,17 +10499,22 @@ let themeLayoutDraftPerGroup = {
 };
 
 function initThemeLayout() {
-  loadThemeLayoutSchema().then(schema => {
-    themeLayoutSchema = schema;
-    loadThemeLayoutValues().then(renderThemeLayout).then(initThemeLayoutPreview);
-  }).catch(err => {
-    const root = document.getElementById('wpThemeLayoutRoot');
-    if (root) {
+  const root = document.getElementById('wpThemeLayoutRoot');
+  if (!root) return;
+  loadThemeLayoutSchema()
+    .then((schema) => {
+      themeLayoutSchema = schema;
+      return loadThemeLayoutValues();
+    })
+    .then(() => {
+      renderThemeLayout();
+      if (typeof initThemeLayoutPreview === 'function') initThemeLayoutPreview();
+    })
+    .catch((err) => {
       clear(root);
       root.appendChild(renderErrorEmpty('Header, Footer & Nav', err.message, initThemeLayout));
-    }
-    toast('Failed to load layout schema: ' + err.message, 'error');
-  });
+      toast('Failed to load layout: ' + err.message, 'error');
+    });
 }
 
 async function loadThemeLayoutSchema() {
@@ -11264,357 +11258,226 @@ t('theme_discard_body', 'Unpublished edits will be reverted to the last publishe
 t('theme_discarded', 'Edits discarded.');
 
 // === admin/12-theme-presets.js ===
-// ---- Theme Presets (sub-phase 6.4) ----
-// Manage presets (Corporate, Educational, Minimal) and import/export.
-// Apply a preset as draft, then publish. Server is authoritative.
+// ---- Theme Presets (sub-phase 6.4) — Vanilla JS (no jQuery) ----
+// Manage presets (light/dark), apply as draft/publish, import/export JSON.
 
 (function () {
   'use strict';
 
-  const PRESET_STORAGE_KEY = 'abhyas:theme:presets';
-  const DEFAULT_PRESET_COOKIE = 'abhyas:theme:preset-default';
-
-  // ---- Preset types (light/dark) ----
-  const PRESET_TYPES = ['light', 'dark'];
-
-  // ---- UI refs ----
-  var refs = {};
-
-  // ---- Preset data (loaded from server) ----
-  var presetData = {
-    presets: [],   // all presets {id, name, type, tokensSnapshot, createdAt, modifiedAt}
-    currentLightPresetId: null,
-    currentDarkPresetId: null,
-    isDirty: false,
-    isMounted: false
+  var presetState = {
+    presets: [],
+    selectedId: null,
+    loading: false,
   };
 
-  // ---- Helpers ----
-  function uuid4() {
-    return 'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g, function (c) {
-      var r = Math.random() * 16 | 0, v = c === 'x' ? r : (r & 0x3 | 0x8);
-      return v.toString(16);
+  function tr(key, fallback) {
+    try {
+      var val = t(key);
+      if (val && val !== key) return val;
+    } catch (_) {}
+    return fallback;
+  }
+
+  function renderPresetsUi() {
+    var root = document.getElementById('wpThemePresetsRoot');
+    if (!root) return;
+    clear(root);
+
+    var toolbar = el('div', { class: 'wp-toolbar' },
+      el('button', {
+        type: 'button',
+        class: 'wp-btn wp-btn-sm wp-btn-primary',
+        id: 'wpPresetApplyBtn',
+        disabled: !presetState.selectedId,
+        onclick: function () { applySelectedPreset(false); },
+      }, tr('preset_apply_draft', 'Apply as Draft')),
+      el('button', {
+        type: 'button',
+        class: 'wp-btn wp-btn-sm wp-btn-outline',
+        id: 'wpPresetPublishBtn',
+        disabled: !presetState.selectedId,
+        onclick: function () { applySelectedPreset(true); },
+      }, tr('preset_publish', 'Publish Selected')),
+      el('button', {
+        type: 'button',
+        class: 'wp-btn wp-btn-sm wp-btn-outline',
+        id: 'wpPresetResetBtn',
+        onclick: resetPresetDraft,
+      }, tr('preset_reset', 'Reset Draft')),
+      el('button', {
+        type: 'button',
+        class: 'wp-btn wp-btn-sm wp-btn-ghost',
+        onclick: exportPresets,
+      }, tr('export', 'Export JSON')),
+      el('button', {
+        type: 'button',
+        class: 'wp-btn wp-btn-sm wp-btn-ghost',
+        onclick: loadPresets,
+      }, tr('btn_refresh', 'Refresh'))
+    );
+
+    var listBox = el('div', { class: 'wp-stack', id: 'wpPresetList' });
+    if (presetState.loading) {
+      listBox.appendChild(el('div', { class: 'wp-skel wp-skel-card' }));
+    } else if (!presetState.presets.length) {
+      listBox.appendChild(renderEmpty(
+        tr('presets_no_presets', 'No presets yet'),
+        'Theme presets returned by /api/v1/theme/presets will appear here.'
+      ));
+    } else {
+      var grid = el('div', { class: 'wp-grid-2' });
+      presetState.presets.forEach(function (pr) {
+        var isSel = pr.id === presetState.selectedId;
+        var brandColor = (pr.tokensSnapshot && pr.tokensSnapshot.color && pr.tokensSnapshot.color.brand) || '#059669';
+        var swatch = el('span', {
+          class: 'wp-badge',
+          style: 'background:' + brandColor + ';color:#fff;border:none;',
+          text: (pr.type || 'light').toUpperCase(),
+        });
+        var card = el('button', {
+          type: 'button',
+          class: 'wp-card wp-item' + (isSel ? ' is-selected' : ''),
+          style: 'text-align:left;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:12px;' + (isSel ? 'border-color:var(--wp-primary);box-shadow:0 0 0 2px var(--wp-primary-ring);' : ''),
+          onclick: function () {
+            presetState.selectedId = pr.id;
+            renderPresetsUi();
+          },
+        },
+          el('div', { class: 'wp-item-main' },
+            el('div', { class: 'wp-item-title', text: pr.name || pr.id || 'Unnamed Preset' }),
+            el('span', { class: 'wp-muted', text: pr.description || ('Preset ID: ' + (pr.id || '—')) })
+          ),
+          swatch
+        );
+        grid.appendChild(card);
+      });
+      listBox.appendChild(grid);
+    }
+
+    var importArea = el('textarea', {
+      id: 'wpPresetImportText',
+      rows: '4',
+      placeholder: '{"name": "My Preset", "type": "light", "tokensSnapshot": {}}',
+      style: 'width:100%;font-family:monospace;font-size:12px;',
     });
+
+    root.appendChild(el('div', { class: 'wp-card wp-stack' },
+      el('div', { class: 'wp-card-head' },
+        el('div', {},
+          el('h2', { text: tr('presets_title', 'Theme Presets') }),
+          el('p', { class: 'wp-muted', text: tr('presets_desc', 'Select a light or dark theme preset, apply it as draft, or publish it live.') })
+        ),
+        toolbar
+      ),
+      listBox
+    ));
+
+    root.appendChild(el('div', { class: 'wp-card wp-stack' },
+      el('div', { class: 'wp-card-head' },
+        el('div', {},
+          el('h3', { text: tr('preset_import', 'Import Preset JSON') }),
+          el('p', { class: 'wp-muted', text: 'Paste a preset JSON object to import into the library.' })
+        ),
+        el('button', {
+          type: 'button',
+          class: 'wp-btn wp-btn-sm wp-btn-outline',
+          onclick: function () { importPresetJson(importArea.value); },
+        }, tr('import', 'Import'))
+      ),
+      importArea
+    ));
   }
 
-  function t(key) {
-    var d = ADMIN_I18N[uiLang] || ADMIN_I18N.en;
-    return d[key] ?? ADMIN_I18N.en[key] ?? key;
-  }
-
-  // ---- Load presets from server ----
   function loadPresets() {
-    api('/api/v1/theme/presets').then(function (data) {
-      var p = data && data.presets ? data.presets : [];
-      presetData.presets = p.map(function (pr) {
-        return {
-          id: pr.id || uuid4(),
-          name: pr.name || 'Unnamed',
-          type: pr.type || 'light',
-          tokensSnapshot: pr.tokensSnapshot || {},
-          createdAt: pr.createdAt,
-          modifiedAt: pr.modifiedAt
-        };
-      });
-      // Determine current active presets (most recent light/dark)
-      var light = p.filter(function (pr) { return pr.type === 'light'; }).sort(function (a, b) { return (b.modifiedAt || 0) - (a.modifiedAt || 0); } );
-      var dark = p.filter(function (pr) { return pr.type === 'dark'; }).sort(function (a, b) { return (b.modifiedAt || 0) - (a.modifiedAt || 0); } );
-      presetData.currentLightPresetId = light.length ? light[0].id : null;
-      presetData.currentDarkPresetId = dark.length ? dark[0].id : null;
-      renderPresetList();
-      updateApplyButtons();
-      showToast(t('presets_loaded'), 'ok', { dismissMs: 1500 });
-    }).catch(function () {
-      showToast(t('presets_load_failed'), 'error', { dismissMs: 3000 });
-    });
-  }
-
-  // ---- Render preset list ----
-  function renderPresetList() {
-    var list = $('#wpPresetList');
-    if (!list) return;
-    list.empty();
-    if (presetData.presets.length === 0) {
-      list.append($('<li/>', { text: t('presets_no_presets') }));
-      $('#wpPresetApplyBtn, #wpPresetPublishBtn, #wpPresetResetBtn').prop('disabled', true);
-      return;
-    }
-    var lightPresets = presetData.presets.filter(function (p) { return p.type === 'light'; });
-    var darkPresets = presetData.presets.filter(function (p) { return p.type === 'dark'; });
-
-    // Light presets
-    var lightHtml = '<h4>' + t('presets_light') + '</h4>';
-    lightHtml += '<ul class="wp-preset-list">';
-    lightPresets.forEach(function (pr) {
-      var swatch = '';
-      if (pr.tokensSnapshot && pr.tokensSnapshot.color) {
-        var c = pr.tokensSnapshot.color.brand || '';
-        swatch = '<span style="display:inline-block; width:12px; height:12px; background:' + c + '; margin-left:4px; border-radius:3px;"></span>';
-      }
-      lightHtml += '<li>';
-      lightHtml += '<button class="wp-preset-btn wp-btn wp-btn-ghost wp-preset-select" data-preset-id="' + pr.id + '" title="' + pr.name + '">';
-      lightHtml += '<span class="wp-preset-btn-label">' + pr.name + '</span>' + swatch;
-      lightHtml += '</button>';
-      lightHtml += '</li>';
-    });
-    lightHtml += '</ul>';
-
-    // Dark presets
-    var darkHtml = '<h4>' + t('presets_dark') + '</h4>';
-    darkHtml += '<ul class="wp-preset-list">';
-    darkPresets.forEach(function (pr) {
-      var swatch = '';
-      if (pr.tokensSnapshot && pr.tokensSnapshot.color) {
-        var c = pr.tokensSnapshot.color.brand || '';
-        swatch = '<span style="display:inline-block; width:12px; height:12px; background:' + c + '; margin-left:4px; border-radius:3px;"></span>';
-      }
-      darkHtml += '<li>';
-      darkHtml += '<button class="wp-preset-btn wp-btn wp-btn-ghost wp-preset-select" data-preset-id="' + pr.id + '" title="' + pr.name + '">';
-      darkHtml += '<span class="wp-preset-btn-label">' + pr.name + '</span>' + swatch;
-      darkHtml += '</button>';
-      darkHtml += '</li>';
-    });
-    darkHtml += '</ul>';
-
-    list.append(lightHtml);
-    list.append(darkHtml);
-
-    // Attach select handlers
-    list.find('.wp-preset-select').on('click', function () {
-      var id = $(this).data('preset-id');
-      selectPreset(id);
-    });
-    // Set initial state
-    if (presetData.currentLightPresetId) {
-      $('.wp-preset-select[data-preset-id="' + presetData.currentLightPresetId + '"]').addClass('is-selected');
-    }
-    if (presetData.currentDarkPresetId) {
-      $('.wp-preset-select[data-preset-id="' + presetData.currentDarkPresetId + '"]').addClass('is-selected');
-    }
-
-    // Enable action buttons
-    $('#wpPresetApplyBtn, #wpPresetPublishBtn, #wpPresetResetBtn').prop('disabled', false);
-  }
-
-  // ---- Select a preset ----
-  function selectPreset(id) {
-    var preset = presetData.presets.filter(function (p) { return p.id === id; })[0];
-    if (!preset) return;
-    // Apply as draft
-    applyPresetAsDraft(preset);
-    // Update selected visual state
-    $('.wp-preset-select').removeClass('is-selected');
-    $('.wp-preset-select[data-preset-id="' + id + '"]').addClass('is-selected');
-    showToast(t('preset_applied'), 'ok', { dismissMs: 1500 });
-  }
-
-  // ---- Apply preset as draft ----
-  function applyPresetAsDraft(preset) {
-    // Send to server to set as draft
-    api('/api/v1/theme/presets/publish', {
-      method: 'POST',
-      body: { presetId: preset.id }
-    }).then(function (data) {
-      // Refresh presets list
-      loadPresets();
-      // Apply the tokens to the preview
-      applyPresetTokens(preset.tokensSnapshot);
-      showToast(t('preset_applied'), 'ok', { dismissMs: 1500 });
-    }).catch(function (err) {
-      showToast(t('preset_apply_failed'), 'error', { dismissMs: 3000 });
-    });
-  }
-
-  // ---- Apply preset tokens to preview ----
-  function applyPresetTokens(tokens) {
-    var root = $('#wpThemePreviewRoot');
-    if (!root.length) return;
-    // Apply each token as inline CSS var
-    var css = '';
-    for (var key in tokens) {
-      if (tokens.hasOwnProperty(key)) {
-        css += '--tt-' + key + ': ' + tokens[key] + ';';
-      }
-    }
-    root.attr('style', css);
-    showToast(t('preset_tokens_applied'), 'ok', { dismissMs: 1000 });
-  }
-
-  // ---- Import preset ----
-  function importPreset() {
-    var json = $('#wpPresetImportText').val() || '';
-    if (json.trim() === '') {
-      showToast(t('preset_import_empty'), 'warn');
-      return;
-    }
-    api('/api/v1/theme/presets/import', {
-      method: 'POST',
-      body: { json: json }
-    }).then(function (data) {
-      loadPresets();
-      $('#wpPresetImportModal').modal('hide');
-      showToast(t('preset_imported'), 'ok', { dismissMs: 1500 });
-    }).catch(function () {
-      showToast(t('preset_import_failed'), 'error', { dismissMs: 3000 });
-    });
-  }
-
-  // ---- Export preset JSON ----
-  function exportPreset(id) {
-    api('/api/v1/theme/presets/export', {
-      method: 'GET',
-      body: { presetId: id }
-    }).then(function (data) {
-      var preset = data && data.preset ? data.preset : {};
-      $('#wpPresetExportText').val(JSON.stringify(preset, null, 2));
-      $('#wpPresetExportModal').modal('show');
-    }).catch(function () {
-      showToast(t('preset_export_failed'), 'error', { dismissMs: 3000 });
-    });
-  }
-
-  // ---- Reset draft ----
-  function resetDraft() {
-    api('/api/v1/theme/presets/reset-draft', {
-      method: 'POST',
-      body: { presetId: '' }
-    }).then(function () {
-      loadPresets();
-      applyPresetTokens({});
-      showToast(t('preset_reset'), 'ok', { dismissMs: 1500 });
-    }).catch(function () {
-      showToast(t('preset_reset_failed'), 'error', { dismissMs: 3000 });
-    });
-  }
-
-  // ---- UI construction ----
-  function buildUI() {
-    var panel = $('#wpThemeLayoutPanel');
-    if (!panel.length) return;
-    panel.empty();
-
-    var presetHeader = $('<div/>', { class: 'wp-card wp-stack wp-preset-header' });
-    presetHeader.append($('<h3/>', { text: t('presets_title') }));
-    var presetToolbar = $('<div/>', { class: 'wp-toolbar' });
-    presetToolbar.append($('<button/>', {
-      'class': 'wp-btn wp-btn-ghost',
-      'data-bw-preset-import': '1',
-      text: t('presets_import'),
-      click: function () { $('#wpPresetImportModal').modal('show'); }
-    }));
-    presetToolbar.append($('<button/>', {
-      'class': 'wp-btn wp-btn-primary',
-      'data-bw-preset-apply': '1',
-      text: t('presets_apply'),
-      click: function () { selectPreset($('.wp-preset-select.is-selected').data('preset-id') || ''); }
-    }));
-    presetToolbar.append($('<button/>', {
-      'class': 'wp-btn',
-      'data-bw-preset-reset': '1',
-      text: t('presets_reset'),
-      click: resetDraft
-    }));
-    presetHeader.append(presetToolbar);
-    panel.append(presetHeader);
-
-    // Preset list
-    var listCard = $('<div/>', { class: 'wp-card wp-stack' });
-    listCard.append($('<h4/>', { text: t('presets_your_presets') }));
-    var listWrap = $('<div/>', { id: 'wpPresetList', class: 'wp-preset-list-container' });
-    listCard.append(listWrap);
-    panel.append(listCard);
-
-    // Apply / Publish / Reset section
-    var actionsCard = $('<div/>', { class: 'wp-card wp-stack' });
-    actionsCard.append($('<h4/>', { text: t('presets_actions') }));
-    var actions = $('<div/>', { class: 'wp-toolbar' });
-    $('<button/>', {
-      'class': 'wp-btn wp-btn-primary',
-      'data-bw-preset-apply': '1',
-      text: t('presets_apply')
-    }).on('click', function () { selectPreset($('.wp-preset-select.is-selected').data('preset-id') || ''); }).appendTo(actions);
-    $('<button/>', {
-      'class': 'wp-btn',
-      'data-bw-preset-publish': '1',
-      text: t('presets_publish')
-    }).on('click', function () {
-      var selectedId = $('.wp-preset-select.is-selected').data('preset-id');
-      if (!selectedId) {
-        showToast(t('preset_select_first'), 'warn');
-        return;
-      }
-      api('/api/v1/theme/presets/publish', { method: 'POST', body: { presetId: selectedId } }).then(function () {
-        loadPresets();
-        showToast(t('preset_published'), 'ok', { dismissMs: 1500 });
-        // Phase 6.7: keep the builder canvas in sync with the newly published theme.
-        if (typeof window.refreshBuilderPublishedTheme === 'function') window.refreshBuilderPublishedTheme();
-      });
-    }).appendTo(actions);
-    $('<button/>', {
-      'class': 'wp-btn',
-      'data-bw-preset-reset': '1',
-      text: t('presets_reset')
-    }).on('click', resetDraft).appendTo(actions);
-    actionsCard.append(actions);
-    panel.append(actionsCard);
-
-    // Import/Export section
-    var ioCard = $('<div/>', { class: 'wp-card wp-stack' });
-    ioCard.append($('<h4/>', { text: t('presets_import_export') }));
-    var ioToolbar = $('<div/>', { class: 'wp-toolbar' });
-    $('<button/>', {
-      'class': 'wp-btn wp-btn-ghost',
-      text: t('presets_import'),
-      click: function () { $('#wpPresetImportModal').modal('show'); }
-    }).appendTo(ioToolbar);
-    $('<button/>', {
-      'class': 'wp-btn wp-btn-ghost',
-      text: t('presets_export'),
-      click: function () {
-        var selectedId = $('.wp-preset-select.is-selected').data('preset-id');
-        if (!selectedId) {
-          showToast(t('preset_select_first'), 'warn');
-          return;
+    var root = document.getElementById('wpThemePresetsRoot');
+    if (!root) return;
+    presetState.loading = true;
+    renderPresetsUi();
+    api('/api/v1/theme/presets')
+      .then(function (data) {
+        var list = Array.isArray(data && data.presets) ? data.presets : [];
+        presetState.presets = list;
+        if (!presetState.selectedId && list.length) {
+          presetState.selectedId = list[0].id;
         }
-        exportPreset(selectedId);
-      }
-    }).appendTo(ioToolbar);
-    ioCard.append(ioToolbar);
-
-    // Import modal
-    var importModalBody = $('<div/>', { class: 'wp-modal-body' });
-    importModalBody.append($('<textarea/>', { id: 'wpPresetImportText', rows: 10, placeholder: t('preset_import_json_placeholder') }));
-    var importModalFooter = $('<div/>', { class: 'wp-modal-footer' });
-    importModalFooter.append($('<button/>', { 'class': 'wp-btn wp-btn-primary', text: t('import'), click: importPreset }));
-    importModalFooter.append($('<button/>', { 'class': 'wp-btn', text: t('cancel'), click: function () { $('#wpPresetImportModal').modal('hide'); } }));
-    var importModal = $('<div/>', { id: 'wpPresetImportModal', class: 'wp-modal' });
-    importModal.append(importModalBody);
-    importModal.append(importModalFooter);
-    $('body').append(importModal);
-
-    // Export modal
-    var exportModalBody = $('<div/>', { class: 'wp-modal-body' });
-    exportModalBody.append($('<textarea/>', { id: 'wpPresetExportText', rows: 10 }));
-    var exportModalFooter = $('<div/>', { class: 'wp-modal-footer' });
-    exportModalFooter.append($('<button/>', { 'class': 'wp-btn wp-btn-primary', text: t('export'), click: function () { $('#wpPresetExportModal').modal('hide'); } }));
-    exportModalFooter.append($('<button/>', { 'class': 'wp-btn', text: t('cancel'), click: function () { $('#wpPresetExportModal').modal('hide'); } }));
-    var exportModal = $('<div/>', { id: 'wpPresetExportModal', class: 'wp-modal' });
-    exportModal.append(exportModalBody);
-    exportModal.append(exportModalFooter);
-    $('body').append(exportModal);
-
-    // Initialize: load presets from server
-    loadPresets();
+        presetState.loading = false;
+        renderPresetsUi();
+      })
+      .catch(function (err) {
+        presetState.loading = false;
+        clear(root);
+        root.appendChild(renderErrorEmpty(tr('presets_title', 'Theme Presets'), err.message || 'Failed to load presets', loadPresets));
+        toast('Failed to load presets: ' + (err.message || err), 'error');
+      });
   }
 
-  // ---- Public entry ----
-  window.initPresets = function () {
-    if (presetData.isMounted) return;
-    buildUI();
-    presetData.isMounted = true;
-    showToast(t('presets_title') + ' loaded.', 'ok', { dismissMs: 1500 });
-  };
+  function applySelectedPreset(publishNow) {
+    if (!presetState.selectedId) {
+      toast('Select a preset first.', 'warn');
+      return;
+    }
+    var endpoint = publishNow ? '/api/v1/theme/presets/publish' : '/api/v1/theme/presets';
+    api(endpoint, {
+      method: 'POST',
+      body: { presetId: presetState.selectedId },
+    })
+      .then(function () {
+        toast(publishNow ? 'Preset published live.' : 'Preset applied as draft.', 'ok');
+        loadPresets();
+      })
+      .catch(function (err) {
+        toast('Preset action failed: ' + (err.message || err), 'error');
+      });
+  }
 
+  function resetPresetDraft() {
+    api('/api/v1/theme/presets/reset-draft', { method: 'POST', body: {} })
+      .then(function () {
+        toast('Preset draft reset.', 'ok');
+        loadPresets();
+      })
+      .catch(function (err) {
+        toast('Failed to reset draft: ' + (err.message || err), 'error');
+      });
+  }
+
+  function exportPresets() {
+    api('/api/v1/theme/presets/export')
+      .then(function (data) {
+        var box = document.getElementById('wpPresetImportText');
+        if (box) box.value = JSON.stringify(data, null, 2);
+        toast('Presets exported into JSON box below.', 'ok');
+      })
+      .catch(function (err) {
+        toast('Export failed: ' + (err.message || err), 'error');
+      });
+  }
+
+  function importPresetJson(raw) {
+    if (!raw || !raw.trim()) {
+      toast('Paste preset JSON first.', 'warn');
+      return;
+    }
+    var parsed;
+    try {
+      parsed = JSON.parse(raw);
+    } catch (e) {
+      toast('Invalid JSON: ' + e.message, 'error');
+      return;
+    }
+    api('/api/v1/theme/presets/import', { method: 'POST', body: parsed })
+      .then(function () {
+        toast('Preset imported.', 'ok');
+        loadPresets();
+      })
+      .catch(function (err) {
+        toast('Import failed: ' + (err.message || err), 'error');
+      });
+  }
+
+  window.initPresets = function () {
+    loadPresets();
+  };
 })();
 
 // === admin/14-theme-css.js ===
@@ -12186,4 +12049,285 @@ function restoreThemeCssRevision(index) {
     }
   });
 }
+
+// === admin/99-events-boot.js ===
+// ---- Global Events & Wiring ----
+document.getElementById('wpSidebarToggle')?.addEventListener('click', () => {
+  const sb = document.getElementById('wpSidebar');
+  if (window.innerWidth <= 900) setMobileDrawer(!sb.classList.contains('is-open'));
+  else {
+    const collapsed = sb.classList.toggle('is-collapsed');
+    document.getElementById('wpSidebarToggle')?.setAttribute('aria-expanded', collapsed ? 'false' : 'true');
+  }
+});
+document.getElementById('wpSidebarBackdrop')?.addEventListener('click', () => setMobileDrawer(false));
+
+document.getElementById('wpNewBtn')?.addEventListener('click', (e) => {
+  e.stopPropagation();
+  const list = document.getElementById('wpNewList');
+  const willOpen = list.hidden;
+  list.hidden = !willOpen;
+  e.currentTarget.setAttribute('aria-expanded', willOpen ? 'true' : 'false');
+});
+document.addEventListener('click', (e) => {
+  const menu = document.getElementById('wpNewMenu');
+  const list = document.getElementById('wpNewList');
+  if (list && !list.hidden && menu && !menu.contains(e.target)) {
+    list.hidden = true;
+    document.getElementById('wpNewBtn')?.setAttribute('aria-expanded', 'false');
+  }
+});
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape') {
+    document.querySelectorAll('.wp-modal:not([hidden])').forEach((m) => closeModal(m.id));
+    const list = document.getElementById('wpNewList');
+    if (list) list.hidden = true;
+    setMobileDrawer(false);
+  }
+});
+
+// ---- Global keyboard shortcuts (Ctrl / Cmd) ----
+// Ctrl+K: open command palette (quick jump)   Ctrl+S: save visible panel's form
+// Ctrl+N: New action                          Esc: close modals/dropdowns/sidebar (above)
+// Shortcuts only fire when no input/textarea/select is focused, so typing
+// in fields is never hijacked and browser shortcuts are preserved there.
+document.addEventListener('keydown', (e) => {
+  if (!(e.ctrlKey || e.metaKey)) return;
+  const active = document.activeElement;
+  if (active && (active.isContentEditable || active.tagName === 'INPUT' || active.tagName === 'TEXTAREA' || active.tagName === 'SELECT')) return;
+  const key = e.key;
+  if (key === 'k' || key === 'K') {
+    e.preventDefault();
+    const palette = window.wpCmdPalette;
+    if (palette && typeof palette.toggle === 'function') palette.toggle();
+    return;
+  }
+  if (key === 's' || key === 'S') {
+    e.preventDefault();
+    const panel = document.querySelector(`[data-wp-panel="${activeTab}"]:not([hidden])`);
+    const form = panel ? panel.querySelector('form') : null;
+    if (form) {
+      const submit = form.querySelector('button[type="submit"], input[type="submit"]');
+      if (submit) submit.click();
+      else if (typeof form.requestSubmit === 'function') form.requestSubmit();
+    }
+    return;
+  }
+  if (key === 'n' || key === 'N') {
+    e.preventDefault();
+    const btn = document.getElementById('wpNewBtn');
+    if (btn) { btn.click(); btn.focus(); }
+    return;
+  }
+});
+document.querySelectorAll('[data-close-modal]').forEach((btn) => {
+  btn.addEventListener('click', () => closeModal(btn.dataset.closeModal));
+});
+document.getElementById('wpConfirmOkBtn')?.addEventListener('click', async () => {
+  const fn = confirmCallback;
+  confirmCallback = null;
+  closeModal('wpConfirmModal');
+  if (typeof fn === 'function') await fn();
+});
+
+document.querySelectorAll('[data-quick-jump]').forEach((b) => {
+  b.addEventListener('click', () => {
+    document.getElementById('wpNewList').hidden = true;
+    switchTab(b.dataset.quickJump);
+  });
+});
+document.querySelectorAll('[data-wp-nav]').forEach((b) => {
+  b.addEventListener('click', () => switchTab(b.dataset.wpNav));
+});
+document.getElementById('wpAuthBtn')?.addEventListener('click', async (e) => {
+  const btn = e.currentTarget;
+  if (currentUser || authToken) {
+    btn.disabled = true;
+    try { await api('/api/auth/logout', { method: 'POST' }); } catch { /* ignore */ }
+    authToken = null; csrfToken = null; currentUser = null;
+    try { localStorage.removeItem('abhyas_token'); } catch { /* ignore */ }
+    ListState.clearAll();
+    applyAuthUi(null);
+    toast('Signed out.', 'info');
+    location.replace('/dashboard');
+  } else {
+    const gate = document.getElementById('wpAuthGate');
+    if (gate) gate.hidden = false;
+    const loginWrap = document.getElementById('wpLoginWrap');
+    const targetInput = (loginWrap && !loginWrap.hidden)
+      ? document.querySelector('#wpLoginForm input[name="email"]')
+      : document.querySelector('#wpSetupForm input[name="name"]');
+    targetInput?.focus();
+  }
+});
+document.getElementById('wpLangToggle')?.addEventListener('click', () => {
+  if (uiLang === 'en') uiLang = 'hi';
+  else if (uiLang === 'hi') uiLang = 'ur';
+  else uiLang = 'en';
+  try { localStorage.setItem('abhyas_lang', uiLang); } catch { /* ignore */ }
+  applyAdminLang();
+  if (allowedTabs.length) switchTab(activeTab);
+  const msg = uiLang === 'hi' ? 'भाषा बदली गई: हिंदी' : (uiLang === 'ur' ? 'زبان تبدیل ہوئی: اردو' : 'Language switched: English');
+  toast(msg, 'info');
+});
+document.querySelectorAll('[data-preview-mode]').forEach((btn) => {
+  btn.addEventListener('click', () => {
+    cmsPreviewMode = btn.dataset.previewMode;
+    document.querySelectorAll('[data-preview-mode]').forEach((b) => b.classList.toggle('is-active', b === btn));
+    updateCmsPreview(true);
+  });
+});
+
+// ---- Dashboard panel reorder (sub-phase 1.5) ----
+// Drag a panel by its order badge to reorder; order is persisted in sessionStorage per admin.
+let dragSrcPanel = null;
+function bindDashboardReorder() {
+  document.querySelectorAll('[data-wp-dash-panel]').forEach((panel) => {
+    const handle = panel.querySelector('.wp-dash-order-badge');
+    if (!handle) return;
+    handle.setAttribute('draggable', 'true');
+    handle.setAttribute('role', 'button');
+    handle.setAttribute('aria-label', t('dashboard_reorder_title') || 'Reorder panel');
+    handle.setAttribute('aria-keyshortcuts', 'Enter');
+    handle.addEventListener('keydown', (e) => {
+      if (e.key !== 'Enter' && e.key !== ' ') return;
+      e.preventDefault();
+      movePanel(panel, e.key === ' ' ? 1 : -1);
+    });
+    handle.addEventListener('click', (e) => {
+      if (e.target !== handle && !handle.contains(e.target)) return;
+      // Click badge again to move panel one step down (cycle to top).
+      movePanel(panel, 1);
+    });
+    handle.addEventListener('dragstart', (e) => {
+      dragSrcPanel = panel;
+      panel.classList.add('is-dragging');
+      e.dataTransfer.effectAllowed = 'move';
+      e.dataTransfer.setData('text/plain', panel.dataset.wpDashPanel);
+    });
+    handle.addEventListener('dragend', () => {
+      panel.classList.remove('is-dragging');
+      dragSrcPanel = null;
+    });
+  });
+  document.querySelectorAll('[data-wp-dash-panel]').forEach((panel) => {
+    panel.addEventListener('dragover', (e) => {
+      if (!dragSrcPanel || panel === dragSrcPanel) return;
+      e.preventDefault();
+      e.dataTransfer.dropEffect = 'move';
+      const rect = panel.getBoundingClientRect();
+      const midY = rect.top + rect.height / 2;
+      if (e.clientY < midY) panel.parentElement.insertBefore(dragSrcPanel, panel);
+      else panel.parentElement.insertBefore(dragSrcPanel, panel.nextSibling);
+    });
+    panel.addEventListener('drop', (e) => {
+      e.preventDefault();
+      saveDashboardPanelOrder();
+    });
+  });
+}
+
+function movePanel(panel, delta) {
+  const parent = panel.parentElement;
+  if (!parent) return;
+  const panels = Array.from(parent.querySelectorAll('[data-wp-dash-panel]:not([hidden])'));
+  const idx = panels.indexOf(panel);
+  if (idx === -1) return;
+  const target = Math.min(Math.max(idx + delta, 0), panels.length - 1);
+  if (target === idx) return;
+  const moving = panels[idx];
+  const ref = panels[target];
+  parent.insertBefore(moving, target > idx ? ref.nextSibling : ref);
+  saveDashboardPanelOrder();
+}
+
+function saveDashboardPanelOrder() {
+  const order = [];
+  document.querySelectorAll('[data-wp-dash-panel]:not([hidden])').forEach((panel) => {
+    order.push(panel.dataset.wpDashPanel);
+  });
+  persistDashboardPanelOrder(order);
+  toast(t('dashboard_order_updated') || 'Panel order saved.', 'info');
+}
+
+// Auth forms
+document.getElementById('wpLoginForm')?.addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const fd = new FormData(e.target);
+  try {
+    const res = await api('/api/auth/login', { method: 'POST', body: { email: String(fd.get('email')), password: String(fd.get('password')) } });
+    if (res.mfa_required) {
+      await promptMfaVerify(res.mfa_challenge, res.user);
+      return;
+    }
+    authToken = res.token; currentUser = res.user; await boot();
+  } catch (err) { toast(err.message, 'error'); }
+});
+
+/**
+ * Phase 9.1 — Prompt for a TOTP code and verify it via /api/auth/mfa-verify,
+ * then complete the login.
+ */
+async function promptMfaVerify(challenge, user) {
+  const code = await askPrompt(
+    'Two-Factor Authentication',
+    `Two-factor authentication required for ${user.email || user.name}. Enter the 6-digit TOTP code from your authenticator app.`,
+    { inputMode: 'numeric', maxLength: 6, placeholder: '123456', okLabel: 'Verify' }
+  );
+  if (code == null) return; // user cancelled
+  if (!/^\d{6}$/.test(String(code).trim())) { toast('Please enter a valid 6-digit code.', 'error'); return await promptMfaVerify(challenge, user); }
+  try {
+    const res = await api('/api/auth/mfa-verify', { method: 'POST', body: { mfa_challenge: challenge, totp_code: String(code).trim() } });
+    authToken = res.token; currentUser = res.user; await boot();
+  } catch (err) { toast(err.message, 'error'); await promptMfaVerify(challenge, user); }
+}
+document.getElementById('wpSetupForm')?.addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const fd = new FormData(e.target);
+  try {
+    const res = await api('/api/auth/claim-admin', {
+      method: 'POST',
+      body: { name: String(fd.get('name')), email: String(fd.get('email')), password: String(fd.get('password')), setupToken: String(fd.get('setupToken') || '') },
+    });
+    authToken = res.token; currentUser = res.user; await boot();
+  } catch (err) { toast(err.message, 'error'); }
+});
+
+// Quick Notice
+document.getElementById('wpQuickNoticeForm')?.addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const fd = new FormData(e.target);
+  try {
+    await api('/api/admin/feeds/update', {
+      method: 'POST',
+      body: { type: 'notices', item: { titleEn: String(fd.get('titleEn')), category: String(fd.get('category')), circularNo: String(fd.get('circularNo')), url: String(fd.get('url')), summaryEn: String(fd.get('summaryEn')) } },
+    });
+    e.target.reset();
+    toast('Notice published.', 'ok');
+    loadDashboard();
+  } catch (err) { toast(err.message, 'error'); }
+});
+
+// Restore the active panel's list state when the admin page is shown again
+// (browser back/forward or returning from another tab).
+window.addEventListener('pageshow', () => {
+  if (!currentUser || !allowedTabs.includes(activeTab)) return;
+  // Re-apply persisted state for the currently visible panel so back
+  // navigation restores the last search/filters/page.
+  if (activeTab === 'mcqs') { listRestorePending['mcqs'] = ListState.load('mcqs') || null; loadMcqs(); }
+  else if (activeTab === 'media') { listRestorePending['media'] = ListState.load('media') || null; loadMedia(); }
+  else if (activeTab === 'users') { listRestorePending['users'] = ListState.load('users') || null; loadUsers(); loadRoles(); }
+  else if (activeTab === 'reports') { listRestorePending['reports'] = ListState.load('reports') || null; loadReports(); }
+}, { passive: true });
+
+bindCmsEvents();
+bindMcqEvents();
+bindMediaAndUsersEvents();
+bindTeamsEvents();
+bindReportsSettingsToolsEvents();
+bindImportProvenanceEvents();
+bindDashboardReorder();
+
+applyAdminLang();
+boot();
 })();

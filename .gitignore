@@ -42,7 +42,11 @@ apps/php/database/.jwt_secret
 apps/php/database/cache/
 apps/php/database/backups/
 apps/php/data/cache/
+apps/php/data/logs/
 apps/php/data/sessions/
+apps/php/data/sessions*/
+apps/php/data/uploads_*/
+apps/php/database/import_snapshots/
 apps/php/public/uploads/*
 !apps/php/public/uploads/.gitkeep
 

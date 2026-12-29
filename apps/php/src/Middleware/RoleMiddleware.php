@@ -266,7 +266,16 @@ final class RoleMiddleware
         if ($caps === []) {
             return [];
         }
-        $tabs = ['dashboard', 'ai'];
+        $tabs = ['dashboard', 'ai', 'my-reports', 'report-submission'];
+        if (
+            in_array('search.perform', $caps, true)
+            || in_array('manage_options', $caps, true)
+            || in_array('edit_chapters', $caps, true)
+            || in_array('publish_chapters', $caps, true)
+            || in_array('manage_mcqs', $caps, true)
+        ) {
+            $tabs[] = 'search';
+        }
         if (in_array('edit_chapters', $caps, true) || in_array('publish_chapters', $caps, true)) {
             $tabs[] = 'chapters';
             $tabs[] = 'media';

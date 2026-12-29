@@ -631,4 +631,23 @@ final class FeedsController
         }
         Http::cachedJson($fallback, 300);
     }
+
+    /**
+     * GET /api/feeds/notifications — Targeted exam popup notifications feed.
+     * Reads public/uploads/latest_notifications.json if present, else returns an empty list
+     * so clients never trigger 404 console errors when no popup notices exist yet.
+     */
+    public function notifications(): never
+    {
+        $feedPath = dirname(__DIR__, 2) . '/public/uploads/latest_notifications.json';
+        $items = [];
+        if (is_file($feedPath) && is_readable($feedPath)) {
+            $raw = file_get_contents($feedPath);
+            $decoded = is_string($raw) ? json_decode($raw, true) : null;
+            if (is_array($decoded['items'] ?? null)) {
+                $items = $decoded['items'];
+            }
+        }
+        Http::json(['ok' => true, 'items' => $items]);
+    }
 }

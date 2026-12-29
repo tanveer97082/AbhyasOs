@@ -546,35 +546,35 @@ function bindMcqEvents() {
   });
 
   document.getElementById('mcqImportBtn')?.addEventListener('click', () => {
-    document.getElementById('wpImportFile').value = '';
-    document.getElementById('wpImportText').value = '';
-    document.getElementById('wpImportPreview').textContent = '';
+    document.getElementById('wpMcqImportFile').value = '';
+    document.getElementById('wpMcqImportText').value = '';
+    document.getElementById('wpMcqImportPreview').textContent = '';
     openModal('wpMcqImportModal');
   });
-  document.getElementById('wpImportFile')?.addEventListener('change', async (e) => {
+  document.getElementById('wpMcqImportFile')?.addEventListener('change', async (e) => {
     const f = e.target.files?.[0];
     if (!f) return;
     const txt = await f.text();
-    document.getElementById('wpImportText').value = txt;
+    document.getElementById('wpMcqImportText').value = txt;
     try {
       const parsed = parseImportPayload(txt);
-      document.getElementById('wpImportPreview').textContent = `Ready to import ${parsed.length} MCQs.`;
+      document.getElementById('wpMcqImportPreview').textContent = `Ready to import ${parsed.length} MCQs.`;
     } catch (err) {
-      document.getElementById('wpImportPreview').textContent = `Parse error: ${err.message}`;
+      document.getElementById('wpMcqImportPreview').textContent = `Parse error: ${err.message}`;
     }
   });
-  document.getElementById('wpImportText')?.addEventListener('input', (e) => {
+  document.getElementById('wpMcqImportText')?.addEventListener('input', (e) => {
     try {
       const parsed = parseImportPayload(e.target.value);
-      document.getElementById('wpImportPreview').textContent = parsed.length ? `Ready to import ${parsed.length} MCQs.` : '';
+      document.getElementById('wpMcqImportPreview').textContent = parsed.length ? `Ready to import ${parsed.length} MCQs.` : '';
     } catch (err) {
-      document.getElementById('wpImportPreview').textContent = `Parse error: ${err.message}`;
+      document.getElementById('wpMcqImportPreview').textContent = `Parse error: ${err.message}`;
     }
   });
   document.getElementById('wpMcqImportForm')?.addEventListener('submit', async (e) => {
     e.preventDefault();
     try {
-      const imported = parseImportPayload(document.getElementById('wpImportText').value);
+      const imported = parseImportPayload(document.getElementById('wpMcqImportText').value);
       if (!imported.length) { toast('No valid MCQs found to import.', 'error'); return; }
       const mode = document.getElementById('wpImportMode').value;
       const chId = Number(document.getElementById('mcqChapterSelect').value || 1);

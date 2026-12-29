@@ -1870,12 +1870,12 @@ final class AdminController
         }
 
         usort($items, [self::class, 'compareSearchRelevance']);
-        $paginated = $this->paginateItems($items, $page, $limit);
+        [$paginated, $meta] = $this->paginateItems($items, $page, $limit);
         Http::json([
             'ok' => true,
             'query' => $rawQuery,
-            'items' => $paginated['items'],
-            'meta' => $paginated['meta'],
+            'items' => $paginated,
+            'meta' => $meta,
         ]);
     }
 

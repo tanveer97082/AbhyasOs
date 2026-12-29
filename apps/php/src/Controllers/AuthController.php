@@ -456,6 +456,7 @@ final class AuthController
 
         $email = $identity['email'];
         $name = $identity['name'];
+        $isAllowlistedAdmin = in_array(strtolower($email), $this->adminEmails(), true);
 
         $pdo = Database::pdo();
         $stmt = $pdo->prepare(
@@ -465,10 +466,11 @@ final class AuthController
         $row = $stmt->fetch();
 
         if (!is_array($row)) {
-            // First-time Firebase user → create local student account
+            // First-time Firebase user → create local account (allowlisted owners get super_admin)
             $studentClass = 'class12';
             $board = 'bseb';
             $medium = 'hi';
+            $role = $isAllowlistedAdmin ? 'super_admin' : 'student';
             $hash = password_hash(bin2hex(random_bytes(16)), PASSWORD_DEFAULT);
             $ins = $pdo->prepare(
                 'INSERT INTO users (name, email, password_hash, role, student_class, board, medium)
@@ -478,13 +480,12 @@ final class AuthController
                 ':name' => $name,
                 ':email' => $email,
                 ':hash' => $hash,
-                ':role' => 'student',
+                ':role' => $role,
                 ':class' => $studentClass,
                 ':board' => $board,
                 ':medium' => $medium,
             ]);
             $userId = (int) $pdo->lastInsertId();
-            $role = 'student';
         } else {
             if (!empty($row['is_banned'])) {
                 $reason = trim((string) ($row['ban_reason'] ?? 'Account suspended by administrator.'));
@@ -492,6 +493,12 @@ final class AuthController
             }
             $userId = (int) $row['id'];
             $role = RoleMiddleware::normalizeRole((string) ($row['role'] ?? 'student'));
+            // Keep allowlisted Owner/Admin Google accounts synced across Android and Web
+            if ($isAllowlistedAdmin && $role === 'student') {
+                $role = 'super_admin';
+                $pdo->prepare('UPDATE users SET role = :role WHERE id = :id')
+                    ->execute([':role' => $role, ':id' => $userId]);
+            }
             $name = $row['name'] ?: $name;
             $studentClass = (string) ($row['student_class'] ?? 'class12');
             $board = (string) ($row['board'] ?? 'bseb');
@@ -551,6 +558,26 @@ final class AuthController
             'needsSetup' => $adminCount === 0,
             'requiresSetupToken' => Env::get('ADMIN_SETUP_TOKEN', '') !== '',
         ]);
+    }
+
+    /**
+     * Allowlisted owner/admin emails (mirrors Android GoogleSignInManager.adminEmails).
+     *
+     * @return array<int, string>
+     */
+    private function adminEmails(): array
+    {
+        $raw = trim(Env::get('ADMIN_EMAILS', ''));
+        $fallback = [
+            'tanveeralam.lab@gmail.com',
+            'tanveer25022@gmail.com',
+            'admin.abhyasos@gmail.com',
+        ];
+        if ($raw === '') {
+            return $fallback;
+        }
+        $parts = preg_split('/[\s,;]+/', strtolower($raw), -1, PREG_SPLIT_NO_EMPTY);
+        return is_array($parts) && $parts !== [] ? array_values(array_unique($parts)) : $fallback;
     }
 
     /**

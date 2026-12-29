@@ -46,11 +46,17 @@ try {
     document.documentElement.setAttribute('data-theme', currentTheme);
   }
 } catch { /* ignore */ }
+try {
+  const savedScale = Number(localStorage.getItem('abhyas_text_scale'));
+  if ([0.9, 1, 1.125, 1.25].includes(savedScale)) {
+    document.documentElement.style.setProperty('--abhyas-text-scale', String(savedScale));
+  }
+} catch { /* ignore */ }
 
 const I18N = {
   en: {
-    nav: { dashboard: 'Dashboard', notes: 'Notes', flashcards: 'Flashcards', revision: 'Revision', cbt: 'CBT', analytics: 'Analytics', feeds: 'Feeds', team: 'Team', syllabus: 'Syllabus', leaderboard: 'Leaderboard', settings: 'Settings', print: 'Print Studio', admin: 'Admin' },
-    bottom: { dashboard: 'Home', notes: 'Notes', revision: 'Revise', cbt: 'CBT', team: 'Team', more: 'More' },
+    nav: { dashboard: 'Dashboard', notes: 'Notes', flashcards: 'Flashcards', revision: 'Revision', cbt: 'CBT', community: 'Community', analytics: 'Analytics', feeds: 'Feeds', team: 'Team', syllabus: 'Syllabus', leaderboard: 'Leaderboard', settings: 'Settings', print: 'Print Studio', admin: 'Admin' },
+    bottom: { dashboard: 'Dashboard', notes: 'Notes & Ebooks', revision: 'Revision', cbt: 'CBT / Tests', community: 'Community' },
     signIn: 'Sign In', signOut: 'Sign Out', guest: 'Guest session',
     langBtn: 'EN → हिं',
     footer: 'AbhyasOS · Class 6–12 BSEB/CBSE & NEET/JEE Study Portal',
@@ -60,12 +66,16 @@ const I18N = {
     heroLead: 'Browse bilingual Class 6–12 BSEB & CBSE notes, practice only the MCQs tied to your current topic and exam tier, and run shared team mock tests with server-side scoring.',
     heroNotes: 'Open Notes Reader', heroCbt: 'Start CBT Exam', heroTeam: 'Join Team Hub',
     browseSubjects: 'Browse Subjects', quickRevision: 'Quick Revision', recentCbt: 'Recent CBT Attempts',
+    continueLearning: 'Continue Learning', openNotes: 'Open Notes Reader',
+    continueEmpty: 'No recent chapter. Start reading from Notes.', resumeChapter: 'Resume Chapter',
     notesTitle: 'Notes Reader & Scoped Practice', cbtTitle: 'CBT Exam Studio',
     fcTitle: 'Formula Pocket & Flashcards', revTitle: 'Mistake Book & Revision Hub',
     anaTitle: 'Test History & Analytics', feedsTitle: 'Official Notices, Feeds & Ebooks',
+    communityTitle: 'Class-wise Anonymous Groups',
     teamTitle: 'Team Study Hub',
     syllabusTitle: 'Exam Calendar & Syllabus Tracker', leaderboardTitle: 'Topper Leaderboard',
     settingsTitle: 'Account Settings', printTitle: 'Print Studio',
+    drawerUtilities: 'Quick Utilities', drawerNotifications: 'Notifications & Updates', drawerBookmarks: 'Saved Bookmarks', drawerTestHistory: 'Test History & Analytics',
     drawerStudy: 'Study Workspace', drawerPortal: 'Portal & Tools', drawerTheme: 'Theme',
     searchTitle: 'Global Search', searchLabel: 'Search chapters, topics, formulas, notices',
     searchPh: 'e.g. Electrostatics, Photosynthesis, BSEB notice', searchEmpty: 'No results found.',
@@ -122,8 +132,8 @@ const I18N = {
     tblSubject: 'Subject', tblTier: 'Tier', tblScore: 'Score', tblAccuracy: 'Accuracy', tblDate: 'Date',
   },
   hi: {
-    nav: { dashboard: 'डैशबोर्ड', notes: 'नोट्स', flashcards: 'फ़्लैशकार्ड', revision: 'रिवीज़न', cbt: 'CBT टेस्ट', analytics: 'एनालिटिक्स', feeds: 'सूचनाएँ', team: 'टीम हब', syllabus: 'पाठ्यक्रम', leaderboard: 'लीडरबोर्ड', settings: 'सेटिंग्स', print: 'प्रिंट स्टूडियो', admin: 'एडमिन' },
-    bottom: { dashboard: 'होम', notes: 'नोट्स', revision: 'रिवीज़न', cbt: 'टेस्ट', team: 'टीम', more: 'और' },
+    nav: { dashboard: 'डैशबोर्ड', notes: 'नोट्स', flashcards: 'फ़्लैशकार्ड', revision: 'रिवीज़न', cbt: 'CBT टेस्ट', community: 'कम्युनिटी', analytics: 'एनालिटिक्स', feeds: 'सूचनाएँ', team: 'टीम हब', syllabus: 'पाठ्यक्रम', leaderboard: 'लीडरबोर्ड', settings: 'सेटिंग्स', print: 'प्रिंट स्टूडियो', admin: 'एडमिन' },
+    bottom: { dashboard: 'डैशबोर्ड', notes: 'नोट्स व ई-बुक', revision: 'रिवीज़न', cbt: 'CBT / टेस्ट', community: 'कम्युनिटी' },
     signIn: 'लॉग इन', signOut: 'लॉग आउट', guest: 'अतिथि सत्र',
     langBtn: 'हिं → EN',
     footer: 'AbhyasOS · कक्षा 6–12 BSEB/CBSE और NEET/JEE अध्ययन पोर्टल',
@@ -133,12 +143,16 @@ const I18N = {
     heroLead: 'कक्षा 6–12 BSEB व CBSE के हिंदी/अंग्रेज़ी नोट्स पढ़ें, केवल चुने हुए टॉपिक और परीक्षा स्तर के प्रश्न हल करें, और सर्वर-आधारित स्कोरिंग के साथ टीम टेस्ट दें।',
     heroNotes: 'नोट्स रीडर खोलें', heroCbt: 'CBT टेस्ट शुरू करें', heroTeam: 'टीम हब से जुड़ें',
     browseSubjects: 'विषय देखें', quickRevision: 'त्वरित रिवीज़न', recentCbt: 'हाल के CBT प्रयास',
+    continueLearning: 'अध्ययन जारी रखें', openNotes: 'नोट्स रीडर खोलें',
+    continueEmpty: 'कोई हालिया अध्याय नहीं। नोट्स से पढ़ना शुरू करें।', resumeChapter: 'अध्याय फिर शुरू करें',
     notesTitle: 'नोट्स रीडर और टॉपिक अभ्यास', cbtTitle: 'CBT परीक्षा स्टूडियो',
     fcTitle: 'फ़ॉर्मूला पॉकेट और फ़्लैशकार्ड', revTitle: 'मिस्टेक बुक और रिवीज़न हब',
     anaTitle: 'टेस्ट इतिहास और एनालिटिक्स', feedsTitle: 'आधिकारिक सूचनाएँ और ईबुक',
+    communityTitle: 'कक्षा-वार गुमनाम समूह चैट',
     teamTitle: 'टीम स्टडी हब',
     syllabusTitle: 'परीक्षा कैलेंडर और पाठ्यक्रम', leaderboardTitle: 'टॉपर लीडरबोर्ड',
     settingsTitle: 'खाता सेटिंग्स', printTitle: 'प्रिंट स्टूडियो',
+    drawerUtilities: 'त्वरित उपयोगिताएँ', drawerNotifications: 'सूचनाएँ व अपडेट्स', drawerBookmarks: 'सहेजे गए बुकमार्क', drawerTestHistory: 'टेस्ट इतिहास व विश्लेषण',
     drawerStudy: 'अध्ययन कार्यक्षेत्र', drawerPortal: 'पोर्टल और टूल', drawerTheme: 'थीम',
     searchTitle: 'ग्लोबल खोज', searchLabel: 'अध्याय, टॉपिक, सूत्र और सूचनाएँ खोजें',
     searchPh: 'उदा. स्थिरवैद्युत, प्रकाश संश्लेषण, BSEB सूचना', searchEmpty: 'कोई परिणाम नहीं मिला।',
@@ -521,10 +535,14 @@ function applyTheme(theme, silent = false) {
     metaTheme.setAttribute('content', THEME_META_COLORS[currentTheme] || '#10B981');
   }
   updateThemeIcon();
-  const drawerSel = document.getElementById('themeSelect');
-  if (drawerSel && drawerSel.value !== currentTheme) drawerSel.value = currentTheme;
   const settingsSel = document.getElementById('settingsThemeSelect');
   if (settingsSel && settingsSel.value !== currentTheme) settingsSel.value = currentTheme;
+  // Sync the drawer theme swatch buttons (replaces the removed #themeSelect <select>)
+  document.querySelectorAll('.theme-swatch').forEach((sw) => {
+    const isSel = sw.dataset.theme === currentTheme;
+    sw.classList.toggle('is-selected', isSel);
+    sw.setAttribute('aria-pressed', String(isSel));
+  });
   if (!silent) {
     const lbl = THEME_LABELS[currentTheme];
     toast(lbl ? (medium === 'hi' ? lbl.hi : lbl.en) : currentTheme, 'info');
@@ -600,6 +618,7 @@ function applyGlobalLang() {
     const titleMap = {
       notes: 'notesTitle', cbt: 'cbtTitle', flashcards: 'fcTitle',
       revision: 'revTitle', analytics: 'anaTitle', feeds: 'feedsTitle',
+      community: 'communityTitle',
       team: 'teamTitle', syllabus: 'syllabusTitle', leaderboard: 'leaderboardTitle',
       settings: 'settingsTitle', print: 'printTitle',
     };
@@ -678,6 +697,56 @@ function updateSessionUi() {
       drawerAvatar.appendChild(el('span', { class: 'avatar-badge', style: 'background:var(--brand-soft);color:var(--brand);', text: medium === 'hi' ? 'अ' : 'G' }));
     }
   }
+
+  // Admin nav/drawer entry is staff-only: hide/remove for guests & students,
+  // and ensure it appears if a staff user signs in dynamically without reload.
+  const role = String(currentUser?.role || 'guest').toLowerCase();
+  const isStaff = Boolean(currentUser && !['student', 'guest'].includes(role));
+  const staffBadge = document.getElementById('drawerStaffBadge');
+  if (staffBadge) staffBadge.hidden = !isStaff;
+
+  const navDict = I18N[medium]?.nav || I18N.en.nav;
+  const makeAdminShieldSvg = () => {
+    const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+    svg.setAttribute('class', 'ui-svg ui-svg-sm nav-icon');
+    svg.setAttribute('viewBox', '0 0 24 24');
+    svg.setAttribute('fill', 'none');
+    svg.setAttribute('stroke', 'currentColor');
+    svg.setAttribute('stroke-width', '1.8');
+    svg.setAttribute('stroke-linecap', 'round');
+    svg.setAttribute('stroke-linejoin', 'round');
+    svg.setAttribute('aria-hidden', 'true');
+    const p = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+    p.setAttribute('d', 'M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z');
+    svg.appendChild(p);
+    return svg;
+  };
+  if (isStaff) {
+    const primaryNav = document.getElementById('primaryNav');
+    if (primaryNav && !primaryNav.querySelector('[data-nav-key="admin"]')) {
+      const a = el('a', {
+        href: '/admin',
+        'data-nav-key': 'admin',
+        class: `nav-link${document.body.dataset.page === 'admin' ? ' is-active' : ''}`,
+      }, makeAdminShieldSvg(), el('span', { class: 'nav-text', text: navDict.admin || 'Admin' }));
+      primaryNav.appendChild(a);
+    }
+    const portalList = document.getElementById('drawerPortalNavList');
+    if (portalList && !portalList.querySelector('[data-nav-key="admin"]')) {
+      const a = el('a', {
+        href: '/admin',
+        'data-nav-key': 'admin',
+        class: `nav-drawer-item${document.body.dataset.page === 'admin' ? ' is-active' : ''}`,
+      }, makeAdminShieldSvg(), el('span', { class: 'nav-text', text: medium === 'hi' ? 'एडमिन कंसोल' : 'Admin Console' }));
+      portalList.appendChild(a);
+    }
+  }
+  document.querySelectorAll('[data-nav-key="admin"]').forEach((node) => {
+    node.hidden = !isStaff;
+    node.setAttribute('aria-hidden', String(!isStaff));
+    node.style.display = isStaff ? '' : 'none';
+  });
+
   if (typeof updateDashWelcome === 'function') {
     updateDashWelcome(currentUser?.student_class || activeTrack);
   }
@@ -946,10 +1015,6 @@ function initChrome() {
     if (bd && !bd.hidden) closeNavDrawer();
     else openNavDrawer();
   });
-  document.getElementById('bottomMoreBtn')?.addEventListener('click', (e) => {
-    e.preventDefault();
-    openNavDrawer();
-  });
   document.getElementById('btnCloseNavDrawer')?.addEventListener('click', closeNavDrawer);
   document.getElementById('navDrawerBackdrop')?.addEventListener('click', (e) => {
     if (e.target === e.currentTarget) closeNavDrawer();
@@ -1017,8 +1082,8 @@ function initChrome() {
   document.getElementById('themeToggle')?.addEventListener('click', () => {
     applyTheme(DARK_THEMES.has(currentTheme) ? 'light' : 'dark');
   });
-  document.getElementById('themeSelect')?.addEventListener('change', (e) => {
-    applyTheme(e.target.value);
+  document.querySelectorAll('.theme-swatch').forEach((sw) => {
+    sw.addEventListener('click', () => applyTheme(sw.dataset.theme));
   });
   document.getElementById('guestGateSignInBtn')?.addEventListener('click', openAuthModal);
 
@@ -1543,6 +1608,31 @@ async function initDashboard() {
     }
   }
 
+  if (classSel && !classSel.dataset.pillsBound) {
+    classSel.dataset.pillsBound = '1';
+    const pills = document.querySelectorAll('#dashClassFilterPills .class-selector-pill');
+    const syncActivePill = (val) => {
+      pills.forEach((p) => p.classList.toggle('active', p.getAttribute('data-value') === val));
+    };
+    pills.forEach((pill) => {
+      pill.addEventListener('click', () => {
+        const value = pill.getAttribute('data-value');
+        if (value && Array.from(classSel.options).some((o) => o.value === value)) {
+          classSel.value = value;
+          syncActivePill(value);
+          classSel.dispatchEvent(new Event('change', { bubbles: true }));
+        }
+      });
+      pill.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          pill.click();
+        }
+      });
+    });
+    classSel.addEventListener('change', () => syncActivePill(classSel.value));
+    syncActivePill(classSel.value);
+  }
   if (classSel && !classSel.dataset.bound) {
     classSel.dataset.bound = '1';
     classSel.addEventListener('change', (e) => {
@@ -1901,6 +1991,82 @@ function initSettings() {
     settingsThemeSel.addEventListener('change', (e) => {
       applyTheme(e.target.value);
     });
+  }
+
+  // Text Size selector (0.90 / 1.00 / 1.125 / 1.25)
+  const scaleBtns = Array.from(document.querySelectorAll('.tier-seg-btn[data-scale]'));
+  const applyTextScale = (rawScale, persist = false) => {
+    const val = Number(rawScale);
+    const scale = [0.9, 1, 1.125, 1.25].includes(val) ? val : 1;
+    document.documentElement.style.setProperty('--abhyas-text-scale', String(scale));
+    scaleBtns.forEach((b) => {
+      const active = Math.abs(Number(b.dataset.scale) - scale) < 0.001;
+      b.classList.toggle('is-active', active);
+      b.setAttribute('aria-pressed', active ? 'true' : 'false');
+    });
+    if (persist) {
+      try { localStorage.setItem('abhyas_text_scale', String(scale)); } catch { /* ignore */ }
+    }
+  };
+  if (scaleBtns.length > 0) {
+    let initialScale = 1;
+    try {
+      const stored = Number(localStorage.getItem('abhyas_text_scale'));
+      if ([0.9, 1, 1.125, 1.25].includes(stored)) initialScale = stored;
+    } catch { /* ignore */ }
+    applyTextScale(initialScale, false);
+    scaleBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        applyTextScale(btn.dataset.scale, true);
+        toast(isHi ? `फ़ॉन्ट आकार: ${btn.textContent.trim()}` : `Text size set to ${btn.textContent.trim()}`, 'info');
+      });
+    });
+  }
+
+  // Notification Preferences (localStorage persisted)
+  const NOTIFY_PREFS_KEY = 'abhyas_notify_prefs';
+  const notifyCheck = document.getElementById('notifyReminders');
+  const notifyBadge = document.getElementById('notifyRemindersValue');
+  const notifyQuietStart = document.getElementById('notifyQuietStart');
+  const notifyQuietEnd = document.getElementById('notifyQuietEnd');
+  const syncNotifyUi = (prefs) => {
+    const enabled = Boolean(prefs?.enabled);
+    if (notifyCheck) notifyCheck.checked = enabled;
+    if (notifyBadge) {
+      notifyBadge.textContent = enabled ? (isHi ? 'चालू' : 'On') : (isHi ? 'बंद' : 'Off');
+      notifyBadge.className = enabled ? 'badge is-ok' : 'badge';
+    }
+    if (notifyQuietStart && typeof prefs?.quietStart === 'string') notifyQuietStart.value = prefs.quietStart;
+    if (notifyQuietEnd && typeof prefs?.quietEnd === 'string') notifyQuietEnd.value = prefs.quietEnd;
+  };
+  if (notifyCheck || notifyQuietStart || notifyQuietEnd) {
+    let prefs = { enabled: false, quietStart: '22:00', quietEnd: '06:00' };
+    try {
+      const parsed = JSON.parse(localStorage.getItem(NOTIFY_PREFS_KEY) || 'null');
+      if (parsed && typeof parsed === 'object') {
+        prefs = {
+          enabled: Boolean(parsed.enabled),
+          quietStart: typeof parsed.quietStart === 'string' && parsed.quietStart ? parsed.quietStart : '22:00',
+          quietEnd: typeof parsed.quietEnd === 'string' && parsed.quietEnd ? parsed.quietEnd : '06:00',
+        };
+      }
+    } catch { /* ignore */ }
+    syncNotifyUi(prefs);
+    const saveNotifyPrefs = () => {
+      prefs = {
+        enabled: Boolean(notifyCheck?.checked),
+        quietStart: notifyQuietStart?.value || '22:00',
+        quietEnd: notifyQuietEnd?.value || '06:00',
+      };
+      try { localStorage.setItem(NOTIFY_PREFS_KEY, JSON.stringify(prefs)); } catch { /* ignore */ }
+      syncNotifyUi(prefs);
+    };
+    notifyCheck?.addEventListener('change', () => {
+      saveNotifyPrefs();
+      toast(prefs.enabled ? (isHi ? 'अध्ययन रिमाइंडर चालू' : 'Study reminders enabled') : (isHi ? 'अध्ययन रिमाइंडर बंद' : 'Study reminders paused'), 'info');
+    });
+    notifyQuietStart?.addEventListener('change', saveNotifyPrefs);
+    notifyQuietEnd?.addEventListener('change', saveNotifyPrefs);
   }
 
   async function loadProfileOptions() {
@@ -2528,7 +2694,7 @@ function showExamPopupBanner(item) {
 
 async function checkTargetedExamPopup() {
   try {
-    const res = await fetch('/uploads/latest_notifications.json', { cache: 'no-cache' });
+    const res = await fetch('/api/feeds/notifications', { cache: 'no-cache' });
     if (!res.ok) return;
     const data = await res.json();
     const items = Array.isArray(data?.items) ? data.items : [];
@@ -2540,7 +2706,9 @@ async function checkTargetedExamPopup() {
       if (Array.isArray(parsed)) seen = parsed;
     } catch { /* ignore */ }
 
-    const activeCls = (typeof currentClass !== 'undefined' && currentClass) || localStorage.getItem('abhyasos_class') || 'class12';
+    const activeCls = document.getElementById('quickClassSwitcher')?.value
+      || (typeof readProfile === 'function' ? readProfile()?.studentClass : '')
+      || 'class12';
     const match = items.find((it) => it && it.id && !seen.includes(it.id) && matchExamTarget(activeCls, it.target_exam));
     if (match) {
       showExamPopupBanner(match);

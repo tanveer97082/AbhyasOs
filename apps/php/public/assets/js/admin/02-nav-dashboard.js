@@ -11,13 +11,16 @@ function switchTab(tab) {
   applyAdminLang();
 
   if (tab === 'dashboard') loadDashboard();
+  else if (tab === 'search') setTimeout(() => document.getElementById('wpSearchInput')?.focus(), 40);
   else if (tab === 'chapters') syncSubjectAndChapters('cms', loadChapterCms);
   else if (tab === 'mcqs') syncSubjectAndChapters('mcq', loadMcqs);
   else if (tab === 'media') loadMedia();
   else if (tab === 'feeds') loadFeeds();
   else if (tab === 'teams') loadDashboard();
   else if (tab === 'users') { loadRoles(); loadUsers(); }
+  else if (tab === 'access-reviews' && typeof loadAccessReviews === 'function') loadAccessReviews();
   else if (tab === 'reports') loadReports();
+  else if (tab === 'my-reports' && typeof loadMyReports === 'function') loadMyReports('all');
   else if (tab === 'appearance' || tab === 'settings') loadSettings();
   else if (tab === 'ai' && typeof loadAiConsole === 'function') loadAiConsole();
   else if (tab === 'tools') loadTools();
@@ -185,24 +188,24 @@ function renderDashboard(ov) {
       teamsBox.appendChild(renderEmpty('No active teams yet', 'Create a team or batch above to share an invite code with students.'));
     } else {
       const tbody = el('tbody');
-      for (const t of loadedTeams) {
+      for (const team of loadedTeams) {
         const acts = el('div', { class: 'wp-toolbar' },
           el('button', {
             type: 'button',
             class: 'wp-btn wp-btn-sm',
-            onclick: () => openTeamModal(t),
+            onclick: () => openTeamModal(team),
           }, svgIcon('edit', 'wp-svg wp-svg-xs'), t('btn_edit')),
           el('button', {
             type: 'button',
             class: 'wp-btn wp-btn-sm wp-btn-danger',
             onclick: () => askConfirm(
-              `Delete team "${t.name}"?`,
+              `Delete team "${team.name}"?`,
               'This permanently deletes the team room and removes its members.',
               'Delete Team',
               async () => {
                 try {
-                  await api('/api/admin/teams/delete', { method: 'POST', body: { id: t.id } });
-                  toast(`Deleted team ${t.name}.`, 'ok');
+                  await api('/api/admin/teams/delete', { method: 'POST', body: { id: team.id } });
+                  toast(`Deleted team ${team.name}.`, 'ok');
                   loadDashboard();
                 } catch (err) { toast(err.message, 'error'); }
               }
@@ -210,10 +213,10 @@ function renderDashboard(ov) {
           }, svgIcon('trash', 'wp-svg wp-svg-xs'), t('btn_delete'))
         );
         tbody.appendChild(el('tr', {},
-          el('td', { 'data-label': t('tbl_code') }, el('code', { class: 'wp-code', text: t.code })),
-          el('td', { 'data-label': t('tbl_team_name') }, { text: t.name }),
-          el('td', { 'data-label': t('tbl_track') }, { text: `${t.class_id} · ${t.subject_id} · ${t.tier || 'board'}` }),
-          el('td', { 'data-label': t('tbl_members'), class: 'wp-num-col', text: `${t.member_count ?? 0}/${t.max_members ?? 50}` }),
+          el('td', { 'data-label': t('tbl_code') }, el('code', { class: 'wp-code', text: team.code })),
+          el('td', { 'data-label': t('tbl_team_name'), text: team.name }),
+          el('td', { 'data-label': t('tbl_track'), text: `${team.class_id} · ${team.subject_id} · ${team.tier || 'board'}` }),
+          el('td', { 'data-label': t('tbl_members'), class: 'wp-num-col', text: `${team.member_count ?? 0}/${team.max_members ?? 50}` }),
           el('td', { 'data-label': t('users_table_actions') }, acts)
         ));
       }

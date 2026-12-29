@@ -83,45 +83,7 @@ $subjectCount = count($subjects);
     </select>
   </div>
 
-  <script type="text/javascript">
-    // Handle pill clicks for mobile class selector
-    document.addEventListener('DOMContentLoaded', function() {
-      const pills = document.querySelectorAll('#dashClassFilterPills .class-selector-pill');
-      const hiddenSelect = document.getElementById('dashClassFilter');
-
-      if (pills.length > 0 && hiddenSelect) {
-        const syncActivePill = (val) => {
-          pills.forEach(p => p.classList.toggle('active', p.getAttribute('data-value') === val));
-        };
-        pills.forEach(pill => {
-          pill.addEventListener('click', function() {
-            const value = this.getAttribute('data-value');
-            if (hiddenSelect.querySelector(`option[value="${value}"]`)) {
-              hiddenSelect.value = value;
-              syncActivePill(value);
-              hiddenSelect.dispatchEvent(new Event('change', { bubbles: true }));
-            }
-          });
-
-          pill.addEventListener('keydown', function(e) {
-            if (e.key === 'Enter' || e.key === ' ') {
-              e.preventDefault();
-              this.click();
-            }
-          });
-        });
-        hiddenSelect.addEventListener('change', () => syncActivePill(hiddenSelect.value));
-
-        if (hiddenSelect.value === '') {
-          const firstPill = pills[0];
-          if (firstPill) {
-            firstPill.click();
-          }
-        }
-      }
-    });
-  </script>
-    <div id="dashSubjectsGrid" class="subject-grid">
+  <div id="dashSubjectsGrid" class="subject-grid">
     <div class="card empty-state" data-i18n="loadingSubjects">Loading subjects…</div>
   </div>
 </section>

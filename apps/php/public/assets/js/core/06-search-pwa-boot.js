@@ -420,7 +420,7 @@ function showExamPopupBanner(item) {
 
 async function checkTargetedExamPopup() {
   try {
-    const res = await fetch('/uploads/latest_notifications.json', { cache: 'no-cache' });
+    const res = await fetch('/api/feeds/notifications', { cache: 'no-cache' });
     if (!res.ok) return;
     const data = await res.json();
     const items = Array.isArray(data?.items) ? data.items : [];
@@ -432,7 +432,9 @@ async function checkTargetedExamPopup() {
       if (Array.isArray(parsed)) seen = parsed;
     } catch { /* ignore */ }
 
-    const activeCls = (typeof currentClass !== 'undefined' && currentClass) || localStorage.getItem('abhyasos_class') || 'class12';
+    const activeCls = document.getElementById('quickClassSwitcher')?.value
+      || (typeof readProfile === 'function' ? readProfile()?.studentClass : '')
+      || 'class12';
     const match = items.find((it) => it && it.id && !seen.includes(it.id) && matchExamTarget(activeCls, it.target_exam));
     if (match) {
       showExamPopupBanner(match);

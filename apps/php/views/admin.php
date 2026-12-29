@@ -17,8 +17,18 @@ function adminSvgIcon(string $name, string $class = 'wp-svg'): string
         'feeds' => '<path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/>',
         'teams' => '<path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>',
         'users' => '<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/>',
+        'access-reviews' => '<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/>',
         'reports' => '<path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/>',
+        'my-reports' => '<path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/>',
+        'report-submission' => '<path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="12" y1="18" x2="12" y2="12"/><line x1="9" y1="15" x2="15" y2="15"/>',
         'bilingual-report' => '<path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-2 10H7v2h10zm0-4H7v2h10zM7 9v2H7V9z"/>',
+        'import-provenance' => '<path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/>',
+        'security' => '<rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/>',
+        'builder' => '<rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/>',
+        'theme-tokens' => '<circle cx="12" cy="12" r="3"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>',
+        'theme-layout' => '<rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/>',
+        'theme-presets' => '<circle cx="13.5" cy="6.5" r=".5"/><circle cx="17.5" cy="10.5" r=".5"/><circle cx="8.5" cy="7.5" r=".5"/><circle cx="6.5" cy="12.5" r=".5"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"/>',
+        'theme-css' => '<polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/>',
         'appearance' => '<circle cx="12" cy="12" r="3"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="M4.93 4.93l1.41 1.41"/><path d="M17.66 17.66l1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="M6.34 17.66l-1.41 1.41"/><path d="M19.07 4.93l-1.41 1.41"/>',
         'tools' => '<path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>',
         'settings' => '<line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="1" y1="14" x2="7" y2="14"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="17" y1="16" x2="23" y2="16"/>',
@@ -58,6 +68,7 @@ function adminSvgIcon(string $name, string $class = 'wp-svg'): string
 
 $menuItems = [
     ['id' => 'dashboard', 'label' => 'Dashboard', 'group' => 'Overview'],
+    ['id' => 'search', 'label' => 'Content Search', 'group' => 'Overview'],
     ['id' => 'chapters', 'label' => 'Chapters & Notes', 'group' => 'Content'],
     ['id' => 'mcqs', 'label' => 'MCQ Bank & Tagger', 'group' => 'Content'],
     ['id' => 'mcq-qa-report', 'label' => 'MCQ QA Report', 'group' => 'Content'],
@@ -67,6 +78,8 @@ $menuItems = [
     ['id' => 'users', 'label' => 'Users & Roles', 'group' => 'Community'],
     ['id' => 'access-reviews', 'label' => 'Access Reviews', 'group' => 'Community'],
     ['id' => 'reports', 'label' => 'Reports & Mod', 'group' => 'Community'],
+    ['id' => 'my-reports', 'label' => 'My Reports', 'group' => 'Community'],
+    ['id' => 'report-submission', 'label' => 'Submit Report', 'group' => 'Community'],
     ['id' => 'bilingual-report', 'label' => 'Bilingual Report', 'group' => 'Community'],
     ['id' => 'import-provenance', 'label' => 'Safe Import &amp; Provenance', 'group' => 'Community'],
     ['id' => 'appearance', 'label' => 'Appearance & Flags', 'group' => 'System'],
@@ -312,16 +325,17 @@ $classOptions = [
             </div>
           </div>
           <div class="wp-card-body">
-            <div id="wpMyReportsBox" class="wp-feed-list"></div>
-            <div class="wp-toolbar wp-grid-2">
-              <button type="button" class="wp-btn wp-btn-sm" data-status="all" onclick="loadMyReports('all')">All</button>
-              <button type="button" class="wp-btn wp-btn-sm wp-btn-primary" data-status="pending" onclick="loadMyReports('pending')">Pending</button>
+            <div class="wp-seg" id="wpMyReportsSeg" role="group" aria-label="Filter my reports" style="margin-bottom:12px;">
+              <button type="button" class="wp-seg-btn is-active" data-report-st="all">All</button>
+              <button type="button" class="wp-seg-btn" data-report-st="pending">Pending</button>
+              <button type="button" class="wp-seg-btn" data-report-st="resolved">Resolved</button>
             </div>
+            <div id="wpMyReportsBox" class="wp-feed-list"></div>
           </div>
         </div>
       </section>
 
-      <!-- 2. Chapters & Notes CMS -->
+      <!-- Submit Report -->
       <section class="wp-panel" data-wp-panel="report-submission" hidden>
         <div class="wp-card wp-stack">
           <div class="wp-card-head">
@@ -332,7 +346,6 @@ $classOptions = [
           </div>
           <div class="wp-card-body">
             <form id="wpReportModalForm" class="wp-stack">
-              <input type="hidden" name="targetType" value="mcq">
               <div class="wp-grid-2">
                 <label class="wp-field">
                   <span>Target Type</span>
@@ -368,11 +381,11 @@ $classOptions = [
               </label>
               <label class="wp-field">
                 <span>Description (optional)</span>
-                <textarea name="message" rows="3" placeholder="Describe the issue in detail..."></textarea>
+                <textarea name="message" rows="3" placeholder="Describe the issue in detail..." required minlength="5"></textarea>
               </label>
               <div class="wp-row-end">
                 <button type="submit" class="wp-btn wp-btn-primary" data-i18n="reports_submit_btn">Submit Report</button>
-                <button type="button" class="wp-btn wp-btn-ghost" onclick="closeModal('wpReportModal')">Cancel</button>
+                <button type="button" id="wpReportCancelBtn" class="wp-btn wp-btn-ghost" data-i18n="reports_cancel_btn">Cancel</button>
               </div>
             </form>
           </div>
@@ -985,15 +998,14 @@ $classOptions = [
           <div class="wp-toolbar wp-search-toolbar">
             <div class="wp-input-icon wp-search-grow">
               <?= adminSvgIcon("search", "wp-svg wp-svg-sm") ?>
-              <input type="search" id="wpSearchInput" placeholder="<?= $ADMIN_I18N["en"]["search_placeholder"] ?? "Search chapters, MCQs, notices & users" ?>" data-i18n-placeholder="search_placeholder" />
+              <input type="search" id="wpSearchInput" placeholder="Search chapters, topics, notices &amp; ebooks" data-i18n-placeholder="search_placeholder" />
             </div>
             <div class="wp-seg" id="wpSearchFilterSeg" role="group" aria-label="Filter by type">
               <button type="button" class="wp-seg-btn is-active" data-search-type="all" data-i18n="search_type_all">All</button>
-              <button type="button" class="wp-seg-btn" data-search-type="admin" data-i18n="search_type_admin">Admin</button>
-              <button type="button" class="wp-seg-btn" data-search-type="learner" data-i18n="search_type_learner">Learner</button>
-            </div>
-            <div class="wp-seg" id="wpSearchSubjectSeg" role="group" aria-label="Filter by subject" style="margin-left:12px;">
-              <!-- Subject chips will be populated by JS -->
+              <button type="button" class="wp-seg-btn" data-search-type="chapter" data-i18n="search_chapter">Chapters</button>
+              <button type="button" class="wp-seg-btn" data-search-type="topic">Topics</button>
+              <button type="button" class="wp-seg-btn" data-search-type="notice" data-i18n="search_notice">Notices</button>
+              <button type="button" class="wp-seg-btn" data-search-type="ebook">Ebooks</button>
             </div>
           </div>
           <div id="wpSearchResults" class="wp-feed-list"></div>
@@ -1762,11 +1774,11 @@ $classOptions = [
       <form id="wpMcqImportForm" class="wp-stack">
         <label class="wp-field">
           <span data-i18n="import_choose_file">Choose CSV or JSON file</span>
-          <input type="file" id="wpImportFile" accept=".csv,.json,text/csv,application/json" />
+          <input type="file" id="wpMcqImportFile" accept=".csv,.json,text/csv,application/json" />
         </label>
         <label class="wp-field">
           <span data-i18n="import_paste">Or paste CSV / JSON content</span>
-          <textarea id="wpImportText" rows="7" class="wp-code" placeholder='[{"question":"...","questionEn":"...","options":["A","B","C","D"],"optionsEn":["A","B","C","D"],"correctIndex":0,"tier":"board"}]'></textarea>
+          <textarea id="wpMcqImportText" rows="7" class="wp-code" placeholder='[{"question":"...","questionEn":"...","options":["A","B","C","D"],"optionsEn":["A","B","C","D"],"correctIndex":0,"tier":"board"}]'></textarea>
         </label>
         <label class="wp-field">
           <span data-i18n="import_mode">Import Mode</span>
@@ -1775,7 +1787,7 @@ $classOptions = [
             <option value="replace" data-i18n="import_mode_replace">Replace all chapter MCQs</option>
           </select>
         </label>
-        <p id="wpImportPreview" class="wp-muted"></p>
+        <p id="wpMcqImportPreview" class="wp-muted"></p>
         <div class="wp-modal-foot">
           <button type="button" class="wp-btn wp-btn-ghost" data-close-modal="wpMcqImportModal" data-i18n="users_cancel">Cancel</button>
           <button type="submit" class="wp-btn wp-btn-primary" data-i18n="import_btn">Import MCQs</button>

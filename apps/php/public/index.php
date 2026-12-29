@@ -307,6 +307,7 @@ if ($path === '/api' || str_starts_with($path, '/api/')) {
         $method === 'GET' && $path === '/api/feeds/syllabus-scope' => (new FeedsController())->syllabusScope(),
         $method === 'GET' && $path === '/api/feeds/bseb-blueprint' => (new FeedsController())->bsebBlueprint(),
         $method === 'GET' && $path === '/api/feeds/app-release' => (new FeedsController())->appRelease(),
+        $method === 'GET' && $path === '/api/feeds/notifications' => (new FeedsController())->notifications(),
         $method === 'GET' && $path === '/api/papers/list' => (new FeedsController())->listPapers(),
         $method === 'GET' && $path === '/api/papers/get' => (new FeedsController())->getPaper(),
         $method === 'GET' && $path === '/api/papers/competitive' => (new FeedsController())->competitivePyq(),
@@ -448,6 +449,13 @@ if ($path === '/uploads' || str_starts_with($path, '/uploads/')) {
         || !is_file($target)
         || !str_starts_with($target, $uploadDir . DIRECTORY_SEPARATOR)
     ) {
+        if ($requested === 'latest_notifications.json') {
+            Http::securityHeaders(false);
+            header('Content-Type: application/json; charset=utf-8');
+            header('Cache-Control: no-cache, must-revalidate');
+            echo '{"items":[]}';
+            exit;
+        }
         http_response_code(404);
         header('Content-Type: text/plain; charset=utf-8');
         echo 'Not found.';

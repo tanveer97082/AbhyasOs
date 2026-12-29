@@ -292,6 +292,82 @@ function initSettings() {
     });
   }
 
+  // Text Size selector (0.90 / 1.00 / 1.125 / 1.25)
+  const scaleBtns = Array.from(document.querySelectorAll('.tier-seg-btn[data-scale]'));
+  const applyTextScale = (rawScale, persist = false) => {
+    const val = Number(rawScale);
+    const scale = [0.9, 1, 1.125, 1.25].includes(val) ? val : 1;
+    document.documentElement.style.setProperty('--abhyas-text-scale', String(scale));
+    scaleBtns.forEach((b) => {
+      const active = Math.abs(Number(b.dataset.scale) - scale) < 0.001;
+      b.classList.toggle('is-active', active);
+      b.setAttribute('aria-pressed', active ? 'true' : 'false');
+    });
+    if (persist) {
+      try { localStorage.setItem('abhyas_text_scale', String(scale)); } catch { /* ignore */ }
+    }
+  };
+  if (scaleBtns.length > 0) {
+    let initialScale = 1;
+    try {
+      const stored = Number(localStorage.getItem('abhyas_text_scale'));
+      if ([0.9, 1, 1.125, 1.25].includes(stored)) initialScale = stored;
+    } catch { /* ignore */ }
+    applyTextScale(initialScale, false);
+    scaleBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        applyTextScale(btn.dataset.scale, true);
+        toast(isHi ? `फ़ॉन्ट आकार: ${btn.textContent.trim()}` : `Text size set to ${btn.textContent.trim()}`, 'info');
+      });
+    });
+  }
+
+  // Notification Preferences (localStorage persisted)
+  const NOTIFY_PREFS_KEY = 'abhyas_notify_prefs';
+  const notifyCheck = document.getElementById('notifyReminders');
+  const notifyBadge = document.getElementById('notifyRemindersValue');
+  const notifyQuietStart = document.getElementById('notifyQuietStart');
+  const notifyQuietEnd = document.getElementById('notifyQuietEnd');
+  const syncNotifyUi = (prefs) => {
+    const enabled = Boolean(prefs?.enabled);
+    if (notifyCheck) notifyCheck.checked = enabled;
+    if (notifyBadge) {
+      notifyBadge.textContent = enabled ? (isHi ? 'चालू' : 'On') : (isHi ? 'बंद' : 'Off');
+      notifyBadge.className = enabled ? 'badge is-ok' : 'badge';
+    }
+    if (notifyQuietStart && typeof prefs?.quietStart === 'string') notifyQuietStart.value = prefs.quietStart;
+    if (notifyQuietEnd && typeof prefs?.quietEnd === 'string') notifyQuietEnd.value = prefs.quietEnd;
+  };
+  if (notifyCheck || notifyQuietStart || notifyQuietEnd) {
+    let prefs = { enabled: false, quietStart: '22:00', quietEnd: '06:00' };
+    try {
+      const parsed = JSON.parse(localStorage.getItem(NOTIFY_PREFS_KEY) || 'null');
+      if (parsed && typeof parsed === 'object') {
+        prefs = {
+          enabled: Boolean(parsed.enabled),
+          quietStart: typeof parsed.quietStart === 'string' && parsed.quietStart ? parsed.quietStart : '22:00',
+          quietEnd: typeof parsed.quietEnd === 'string' && parsed.quietEnd ? parsed.quietEnd : '06:00',
+        };
+      }
+    } catch { /* ignore */ }
+    syncNotifyUi(prefs);
+    const saveNotifyPrefs = () => {
+      prefs = {
+        enabled: Boolean(notifyCheck?.checked),
+        quietStart: notifyQuietStart?.value || '22:00',
+        quietEnd: notifyQuietEnd?.value || '06:00',
+      };
+      try { localStorage.setItem(NOTIFY_PREFS_KEY, JSON.stringify(prefs)); } catch { /* ignore */ }
+      syncNotifyUi(prefs);
+    };
+    notifyCheck?.addEventListener('change', () => {
+      saveNotifyPrefs();
+      toast(prefs.enabled ? (isHi ? 'अध्ययन रिमाइंडर चालू' : 'Study reminders enabled') : (isHi ? 'अध्ययन रिमाइंडर बंद' : 'Study reminders paused'), 'info');
+    });
+    notifyQuietStart?.addEventListener('change', saveNotifyPrefs);
+    notifyQuietEnd?.addEventListener('change', saveNotifyPrefs);
+  }
+
   async function loadProfileOptions() {
     try {
       const opts = await api('/api/profile/options');

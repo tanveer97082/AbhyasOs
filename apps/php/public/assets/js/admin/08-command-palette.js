@@ -23,6 +23,8 @@ const CMD_PALETTE_TARGETS = [
   { id: 'media', icon: 'media', hint: 'Content · Ebooks' },
   { id: 'teams', icon: 'teams', hint: 'Community · Batches' },
   { id: 'reports', icon: 'reports', hint: 'Community · Moderation' },
+  { id: 'my-reports', icon: 'reports', hint: 'Community · My reports' },
+  { id: 'report-submission', icon: 'reports', hint: 'Community · Submit report' },
   { id: 'bilingual-report', icon: 'bilingual-report', hint: 'Community · Bilingual' },
   { id: 'import-provenance', icon: 'upload', hint: 'Community · Import' },
   { id: 'appearance', icon: 'appearance', hint: 'System · Flags' },
@@ -140,9 +142,12 @@ function cmdPaletteClose() {
   cmdPaletteIsOpen = false;
   cmdPaletteIndex = -1;
   cmdPaletteItems = [];
-  if (cmdPaletteLastFocus && typeof cmdPaletteLastFocus.focus === 'function') {
-    setTimeout(function () { cmdPaletteLastFocus.focus(); }, 20);
-    cmdPaletteLastFocus = null;
+  const lastFocus = cmdPaletteLastFocus;
+  cmdPaletteLastFocus = null;
+  if (lastFocus && typeof lastFocus.focus === 'function') {
+    setTimeout(function () {
+      if (document.contains(lastFocus)) lastFocus.focus();
+    }, 20);
   }
 }
 

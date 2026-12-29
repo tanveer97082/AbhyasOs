@@ -1,5 +1,6 @@
 const SECTION_TITLES = {
   dashboard: 'Dashboard',
+  search: 'Content Search',
   chapters: 'Chapters & Notes',
   mcqs: 'MCQ Bank & Tagger',
   'mcq-qa-report': 'MCQ QA Report',
@@ -8,6 +9,8 @@ const SECTION_TITLES = {
   teams: 'Teams & Batches',
   users: 'Users & Roles',
   reports: 'Reports & Moderation',
+  'my-reports': 'My Reports',
+  'report-submission': 'Submit Report',
   appearance: 'Appearance & Flags',
   tools: 'Tools & Backup',
   settings: 'Settings',
@@ -74,9 +77,12 @@ const SECTION_TITLES_HI = {
   teams: 'टीम्स और बैच',
   users: 'यूज़र्स और रोल्स',
   reports: 'रिपोर्ट और मॉडरेशन',
+  'my-reports': 'मेरी रिपोर्ट',
+  'report-submission': 'रिपोर्ट सबमिट करें',
   appearance: 'फ़ीचर फ्लैग्स',
   tools: 'टूल्स और बैकअप',
   settings: 'सेटिंग्स',
+  security: 'सुरक्षा',
   ai: 'AI कंसोल',
   builder: 'पेज बिल्डर',
   'theme-tokens': 'डिज़ाइन टोकन',
@@ -86,7 +92,7 @@ const SECTION_TITLES_HI = {
   'bilingual-report': 'द्विभाषिक पूर्णता',
   'import-provenance': 'सुरक्षित आयात और उत्पत्ति',
   'access-reviews': 'एक्सेस समीक्षा',
-  search: 'Search',
+  search: 'खोज',
   search_en: 'Search',
   search_hi: 'खोज',
   search_placeholder: 'Search chapters, MCQs, notices & users',
@@ -115,9 +121,12 @@ const SECTION_TITLES_UR = {
   teams: 'ٹیمز اور بیچ',
   users: 'صارفین اور کردار',
   reports: 'رپورٹ اور معقولسازی',
+  'my-reports': 'میری رپورٹس',
+  'report-submission': 'رپورٹ جمع کریں',
   appearance: 'خصوصیات اور فلیگ',
   tools: 'ٹولز اور بیک اپ',
-  settings: 'سيٹنگز',
+  settings: 'سیٹنگز',
+  security: 'سیکیورٹی',
   ai: 'AI کنسول',
   builder: 'صفحہ بلڈر',
   'theme-tokens': 'ڈیزائن ٹوکنز',
@@ -225,8 +234,10 @@ const ADMIN_I18N = {
     dashboard_summary: 'Summary',
     dashboard_publish_notice: 'Publish Notice',
     dashboard_recent_activity: 'Recent Activity',
+    dashboard_recent_activity_desc: 'Admin, CMS, and moderation actions.',
     dashboard_audit_logs: 'Audit Logs',
     dashboard_pending_reports: 'Pending Reports',
+    dashboard_pending_reports_desc: 'Flagged questions & mistakes awaiting moderation.',
     dashboard_review_all: 'Review All',
     // Chapters & Notes CMS
     cms_class: 'Class',
@@ -470,6 +481,7 @@ const ADMIN_I18N = {
     import_btn_rollback: 'Rollback Last Import',
     import_provenance_title: 'Provenance / Import History',
     import_provenance_desc: 'Source, citation, syllabus version, last-verified date, and import actor per batch.',
+    import_provenance_empty: 'No import batches yet',
     import_prov_all: 'All targets',
     // Reports
     reports_pending: 'Pending',
@@ -829,6 +841,49 @@ const ADMIN_I18N = {
     offline_indicator: 'Offline — ऑफ़लाइन मोड',
     slow_network: 'Slow network — धीमा नेटवर्क',
     online_indicator: 'Online — ऑनलाइन',
+    // Access Reviews, Search, Email, FCM, AdSense, SEO, GA
+    access_presets_title: 'Least-Privilege Role Presets',
+    access_presets_desc: 'Apply a minimal capability template to a staff user. Presets: Read-Only Auditor, Content Editor Only, Helpdesk.',
+    access_apply_preset: 'Apply Preset to User',
+    access_grants_title: 'Role Grants & Temporary Expiry',
+    access_grants_desc: 'Staff role grants with optional expiry. Expired grants lose admin capabilities on the next auth check.',
+    access_set_expiry: 'Set Expiry',
+    access_clear_expiry: 'Clear Expiry',
+    access_reviews_title: 'Periodic Access Reviews',
+    access_reviews_desc: 'Launch a review cycle listing all staff users. Reviewers confirm, downgrade, or revoke each grant.',
+    access_new_review: 'New Access Review',
+    search_title: 'Search',
+    search_desc: 'Search chapters, topics, notices, and ebooks with typo tolerance',
+    search_placeholder: 'Search chapters, topics, notices & ebooks',
+    search_type_all: 'All',
+    search_chapter: 'Chapters',
+    search_notice: 'Notices',
+    search_no_results: 'No results found',
+    email_title: 'Email Settings',
+    email_desc: 'Configure outbound email for password reset and contact messages using PHP mail().',
+    email_from: 'From Address',
+    email_from_name: 'From Name',
+    email_admin: 'Admin Notify Address',
+    email_subject_prefix: 'Subject Prefix',
+    fcm_title: 'Firebase Cloud Messaging',
+    fcm_desc: 'Send push notifications to registered users (requires FCM server key in .env).',
+    fcm_body: 'Body',
+    fcm_token: 'Device Token',
+    fcm_topic: 'Topic',
+    fcm_send_to_topic: 'Send to Topic',
+    fcm_send: 'Send Notification',
+    adsense_title: 'AdSense Configuration',
+    adsense_desc: 'Enable AdSense to display ads on portal pages.',
+    adsense_client_id: 'AdSense Client ID',
+    adsense_enabled: 'Enable AdSense',
+    seo_title: 'SEO Configuration',
+    seo_desc: 'Configure SEO meta tags for better search engine visibility.',
+    seo_description: 'Site Description',
+    seo_keywords: 'Keywords',
+    seo_author: 'Author',
+    ga_measurement_id: 'GA Measurement ID',
+    ga_desc: 'Track visitor behavior with Google Analytics 4.',
+    ga_enabled: 'Enable Analytics',
   },
   hi: {
     groups: { Overview: 'अवलोकन', Content: 'सामग्री', Community: 'समुदाय', System: 'सिस्टम' },
@@ -1172,6 +1227,7 @@ const ADMIN_I18N = {
     import_btn_rollback: 'पिछला आयात रोलबैक करें',
     import_provenance_title: 'उत्पत्ति / आयात इतिहास',
     import_provenance_desc: 'प्रति बैच स्रोत, उद्धरण, पाठ्यक्रम संस्करण, अंतिम सत्यापित तिथि, और आयात करने वाला अभिनेता।',
+    import_provenance_empty: 'अभी कोई आयात बैच नहीं है',
     import_prov_all: 'सभी लक्ष्य',
     // Reports
     reports_pending: 'लंबित',
@@ -1825,32 +1881,32 @@ const ADMIN_I18N = {
     security_mfa_save: 'MFA سیٹنگ محفوظ کریں',
     security_idle_title: 'غیر فعال سیشن ٹাইم آؤٹ',
     security_idle_desc: 'ایڈمن کی غیر فعالیتی مدت کے بعد دوبارہ لاگ ان پر مجبور کریں۔',
-    security_idle_minutes: 'غیر فعال ٹIME آؤٹ (منٹ)',
-    security_idle_desc_hint: 'غیر فعال ٹIME آؤٹ بند کرنے کے لیے 0 سیٹ کریں۔',
-    security_idle_save: 'ٹIME آؤٹ محفوظ کریں',
-    security_sessions_title: ' فعال سیشن اور آلات',
+    security_idle_minutes: 'غیر فعال ٹائم آؤٹ (منٹ)',
+    security_idle_desc_hint: 'غیر فعال ٹائم آؤٹ بند کرنے کے لیے 0 سیٹ کریں۔',
+    security_idle_save: 'ٹائم آؤٹ محفوظ کریں',
+    security_sessions_title: 'فعال سیشن اور آلات',
     security_sessions_desc: 'اپنے اکاؤنٹ کے فعال سائن-ان سیشن دیکھیں اور منسوخ کریں۔',
     security_revoke_others: 'تمام دیگر سیشن منسوخ کریں',
     security_alerts_title: 'لاگ ان الرٹ',
     security_alerts_desc: 'اپنے اکاؤنٹ کے لیے نئے آلہ اور کامیاب سائن-ان الرٹ۔',
     // Auth Gate
     auth_setup_title: 'پہلا رن سپر اڈمن سیٹ اپ',
-    auth_setup_desc: 'ابھی تک کوئی سپر اڈمن موجود نہیں ہے۔ اس سیٹ اپ فارم کو لاک کرنے کے لیے مالिक اکاونٹ بنائیں۔',
+    auth_setup_desc: 'ابھی تک کوئی سپر اڈمن موجود نہیں ہے۔ اس سیٹ اپ فارم کو لاک کرنے کے لیے مالک اکاؤنٹ بنائیں۔',
     auth_full_name: 'مکمل نام',
     auth_email: 'ای میل پتہ',
-    auth_password: 'پاسворд (کم از کم 10 حروف)',
+    auth_password: 'پاسورڈ (کم از کم 10 حروف)',
     auth_setup_token: 'سیٹ اپ ٹوکن',
     auth_claim: 'سپر اڈمن کا دعویٰ کریں',
-    auth_signin_title: 'اَبھی س우스OS اڈمن میں سائن ان کریں',
-    auth_signin_desc: 'مواد، امتحانات، صارفین اور سیٹنگز تک رسائی کے لیے qualquer مجاز سٹاف اکاونٹ استعمال کریں۔',
+    auth_signin_title: 'AbhyasOS اڈمن میں سائن ان کریں',
+    auth_signin_desc: 'مواد، امتحانات، صارفین اور سیٹنگز تک رسائی کے لیے مجاز سٹاف اکاؤنٹ استعمال کریں۔',
     auth_login_email: 'ای میل پتہ',
-    auth_login_password: 'پاسворд',
+    auth_login_password: 'پاسورڈ',
     auth_login_btn: 'لاگ ان کریں',
     saving: 'محفوظ ہو رہا ہے…',
-    field_required: 'یہフィールド لازمی ہے۔',
-    offline_indicator: 'آفلائن — آفلائن موڈ',
-    slow_network: 'سستا نیٹ ورک · Slow network',
-    online_indicator: 'آن لائن · Online',
+    field_required: 'یہ خانہ لازمی ہے۔',
+    offline_indicator: 'آف لائن — آف لائن موڈ',
+    slow_network: 'سست نیٹ ورک · Slow network',
+    online_indicator: 'آن لائن · Online',
   },
 };
 
@@ -2153,19 +2209,39 @@ let modalTrapHandler = null;
 let fieldErrorUid = 0;
 
 // ---- Safe DOM Helpers ----
+function esc(str) {
+  return String(str == null ? '' : str)
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+}
+
 function el(tag, attrs = {}, ...children) {
   const node = document.createElement(tag);
-  for (const [k, v] of Object.entries(attrs)) {
+  for (const [k, v] of Object.entries(attrs || {})) {
     if (v === null || v === undefined || v === false) continue;
     if (k === 'class') node.className = v;
     else if (k === 'text') node.textContent = String(v);
     else if (k.startsWith('on') && typeof v === 'function') node.addEventListener(k.slice(2), v);
     else node.setAttribute(k, v === true ? '' : String(v));
   }
-  for (const c of children) {
-    if (c === null || c === undefined || c === false) continue;
-    node.appendChild(typeof c === 'string' || typeof c === 'number' ? document.createTextNode(String(c)) : c);
-  }
+  const appendChildSafe = (c) => {
+    if (c === null || c === undefined || c === false) return;
+    if (Array.isArray(c)) {
+      for (const sub of c) appendChildSafe(sub);
+      return;
+    }
+    if (typeof c === 'string' || typeof c === 'number') {
+      node.appendChild(document.createTextNode(String(c)));
+    } else if (c && typeof c.nodeType === 'number') {
+      node.appendChild(c);
+    } else {
+      node.appendChild(document.createTextNode(String(c)));
+    }
+  };
+  for (const c of children) appendChildSafe(c);
   return node;
 }
 

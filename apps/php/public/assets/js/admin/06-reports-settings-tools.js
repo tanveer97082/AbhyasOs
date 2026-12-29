@@ -1,29 +1,44 @@
 // ---- 7. Reports ----
-// Report submission: open modal to report content/question
+// Report submission: jump to report submission panel
 function openReportModal(targetType = 'mcq', subjectId = '', chapterId = '', itemRef = '') {
   const form = document.getElementById('wpReportModalForm');
   if (!form) return;
   form.reset();
-  form.elements.targetType.value = targetType;
-  form.elements.subjectId.value = subjectId || '';
-  form.elements.chapterId.value = chapterId || '';
-  form.elements.itemRef.value = itemRef || '';
-  openModal('wpReportModal');
+  if (form.elements.targetType) form.elements.targetType.value = targetType;
+  if (form.elements.subjectId) form.elements.subjectId.value = subjectId || '';
+  if (form.elements.chapterId) form.elements.chapterId.value = chapterId || '';
+  if (form.elements.itemRef) form.elements.itemRef.value = itemRef || '';
+  switchTab('report-submission');
 }
 
-async function submitReport() {
-  const form = document.getElementById('wpReportModalForm');
-  if (!form) return;
-  const fd = new FormData(form);
+async function loadMyReports(status = 'all') {
+  const box = document.getElementById('wpMyReportsBox');
+  if (!box) return;
+  renderSkeletonCards(box, 2);
   try {
-    const res = await api('/api/reports/submit', {
-      method: 'POST',
-      body: fd,
-    });
-    closeModal('wpReportModal');
-    toast('Report submitted. Report ID: ' + res.reportId + '. You can check status in My Reports.', 'ok');
-    loadReports();
-  } catch (err) { toast(err.message, 'error'); }
+    const data = await api(`/api/reports/my${status && status !== 'all' ? `?status=${encodeURIComponent(status)}` : ''}`);
+    clear(box);
+    for (const r of (data.reports || [])) {
+      const badgeClass = r.status === 'pending' ? 'wp-badge wp-badge-warn' : r.status === 'rejected' ? 'wp-badge wp-badge-danger' : 'wp-badge wp-badge-ok';
+      box.appendChild(el('div', { class: 'wp-card wp-stack' },
+        el('div', { class: 'wp-row' },
+          el('div', { class: 'wp-toolbar' },
+            el('span', { class: badgeClass, text: r.status.charAt(0).toUpperCase() + r.status.slice(1) }),
+            el('span', { class: 'wp-muted', text: `${r.target_type} · ${r.subject_id || 'general'}${r.reason ? ` · ${r.reason}` : ''}` })
+          ),
+          el('span', { class: 'wp-muted wp-tabular', text: r.created_at || '' })
+        ),
+        el('p', { text: r.message, class: 'wp-item-title' })
+      ));
+    }
+    if (!(data.reports || []).length) {
+      box.appendChild(renderEmpty('No reports found', 'You have not submitted any reports yet.'));
+    }
+  } catch (err) {
+    clear(box);
+    box.appendChild(renderErrorEmpty('रिपोर्टें लोड नहीं हुईं', err.message, () => loadMyReports(status)));
+    toast(err.message, 'error');
+  }
 }
 
 // ---- 7.1 Content Quality Checks ----
@@ -713,56 +728,39 @@ function bindReportsSettingsToolsEvents() {
   });
   document.getElementById('wpReportLoadBtn')?.addEventListener('click', loadReports);
 
-async function loadMyReports(status = 'all') {
-  const box = document.getElementById('wpMyReportsBox');
-  if (!box) return;
-  renderSkeletonCards(box, 2);
-  try {
-    const data = await api(`/api/reports/my${status !== 'all' ? `?status=${encodeURIComponent(status)}` : ''}`);
-    clear(box);
-    for (const r of (data.reports || [])) {
-      const badgeClass = r.status === 'pending' ? 'wp-badge wp-badge-warn' : r.status === 'rejected' ? 'wp-badge wp-badge-danger' : 'wp-badge wp-badge-ok';
-      box.appendChild(el('div', { class: 'wp-card wp-stack' },
-        el('div', { class: 'wp-row' },
-          el('div', { class: 'wp-toolbar' },
-            el('span', { class: badgeClass, text: r.status.charAt(0).toUpperCase() + r.status.slice(1) }),
-            el('span', { class: 'wp-muted', text: `${r.target_type} · ${r.subject_id || 'general'}` })
-          ),
-          el('span', { class: 'wp-muted wp-tabular', text: r.created_at || '' })
-        ),
-        el('p', { text: r.message, class: 'wp-item-title' })
-      ));
-    }
-    if (!(data.reports || []).length) {
-      box.appendChild(renderEmpty('No reports found', 'You have not submitted any reports yet.'));
-    }
-  } catch (err) {
-    clear(box);
-    box.appendChild(renderErrorEmpty('रिपोर्टें लोड नहीं हुईं', err.message, loadMyReports));
-    toast(err.message, 'error');
-  }
-}
-
-// My Reports status filter buttons
-document.querySelectorAll('#wpMyReportsSeg [data-report-st]').forEach((btn) => {
-  btn.addEventListener('click', () => {
-    document.querySelectorAll('#wpMyReportsSeg [data-report-st]').forEach((b) => b.classList.toggle('is-active', b === btn));
-    loadMyReports(btn.dataset.reportSt);
+  // My Reports status filter buttons
+  document.querySelectorAll('#wpMyReportsSeg [data-report-st]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('#wpMyReportsSeg [data-report-st]').forEach((b) => b.classList.toggle('is-active', b === btn));
+      loadMyReports(btn.dataset.reportSt);
+    });
   });
-});
 
-// Report modal submit
-document.getElementById('wpReportModalForm')?.addEventListener('submit', async (e) => {
+  document.getElementById('wpReportCancelBtn')?.addEventListener('click', () => {
+    document.getElementById('wpReportModalForm')?.reset();
+    switchTab(allowedTabs.includes('my-reports') ? 'my-reports' : 'dashboard');
+  });
+
+  // Report submission form (sends JSON object expected by AdminController::submitReport)
+  document.getElementById('wpReportModalForm')?.addEventListener('submit', async (e) => {
     e.preventDefault();
     const fd = new FormData(e.target);
+    const payload = {
+      targetType: String(fd.get('targetType') || 'mcq'),
+      subjectId: String(fd.get('subjectId') || '').trim(),
+      chapterId: Number(fd.get('chapterId') || 0) || 0,
+      itemRef: String(fd.get('itemRef') || '').trim(),
+      reason: String(fd.get('reason') || 'mistake').trim(),
+      message: String(fd.get('message') || '').trim(),
+    };
     try {
       const res = await api('/api/reports/submit', {
         method: 'POST',
-        body: fd,
+        body: payload,
       });
-      closeModal('wpReportModal');
-      toast('Report submitted. Report ID: ' + res.reportId + '. You can check status in My Reports.', 'ok');
-      loadReports();
+      e.target.reset();
+      toast('Report submitted. Report ID: ' + res.reportId, 'ok');
+      switchTab(allowedTabs.includes('my-reports') ? 'my-reports' : 'dashboard');
     } catch (err) { toast(err.message, 'error'); }
   });
 

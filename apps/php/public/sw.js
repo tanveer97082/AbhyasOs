@@ -43,6 +43,7 @@
     '/dashboard',
     '/notes',
     '/cbt',
+    '/community',
     '/flashcards',
     '/revision',
     '/feeds',

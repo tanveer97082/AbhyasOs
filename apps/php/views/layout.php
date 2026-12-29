@@ -70,6 +70,7 @@ function portalSvg(string $name, string $class = 'ui-svg'): string
         'cbt' => '<path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/>',
         'community' => '<path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>',
         'analytics' => '<line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/>',
+        'bookmarks' => '<path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/>',
         'feeds' => '<path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/>',
         'team' => '<path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>',
         'admin' => '<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>',
@@ -127,10 +128,11 @@ $drawerPortalItems = [
 ];
 
 $bottomTabs = [
-    ['id' => 'dashboard', 'href' => '/dashboard', 'label' => 'Home'],
-    ['id' => 'notes', 'href' => '/notes', 'label' => 'Notes'],
-    ['id' => 'cbt', 'href' => '/cbt', 'label' => 'CBT'],
-    ['id' => 'revision', 'href' => '/revision', 'label' => 'Revise'],
+    ['id' => 'dashboard', 'href' => '/dashboard', 'label' => 'Dashboard'],
+    ['id' => 'notes', 'href' => '/notes', 'label' => 'Notes & Ebooks'],
+    ['id' => 'revision', 'href' => '/revision', 'label' => 'Revision'],
+    ['id' => 'cbt', 'href' => '/cbt', 'label' => 'CBT / Tests'],
+    ['id' => 'community', 'href' => '/community', 'label' => 'Community'],
 ];
 ?>
 <?php
@@ -291,6 +293,7 @@ $siteLogoUrl = trim((string) ($siteSettings['site_logo'] ?? ''));
       </div>
       <nav id="primaryNav" class="nav" aria-label="Primary">
         <?php foreach ($navItems as $item): ?>
+          <?php if ($item['id'] === 'admin' && !$canAccessAdmin) continue; ?>
           <a href="<?= Http::esc($item['href']) ?>"
              data-nav-key="<?= Http::esc($item['id']) ?>"
              class="nav-link<?= $activePage === $item['id'] ? ' is-active' : '' ?>">
@@ -331,6 +334,7 @@ $siteLogoUrl = trim((string) ($siteSettings['site_logo'] ?? ''));
           <div style="min-width:0;">
             <div class="nav-drawer-title" id="drawerStudentName">AbhyasOS</div>
             <div class="nav-drawer-sub" id="drawerStudentMeta">Class 6–12 · BSEB/CBSE &amp; NEET/JEE</div>
+            <span id="drawerStaffBadge" class="drawer-role-badge"<?= $canAccessAdmin ? '' : ' hidden' ?>>Staff · Admin UI</span>
           </div>
         </a>
         <button type="button" id="btnCloseNavDrawer" class="icon-btn" aria-label="Close menu">
@@ -338,7 +342,22 @@ $siteLogoUrl = trim((string) ($siteSettings['site_logo'] ?? ''));
         </button>
       </div>
       <div class="nav-drawer-body">
-        <div class="nav-drawer-label" id="drawerSectionStudy" data-i18n="drawerStudy">Study Workspace</div>
+        <div class="nav-drawer-label" id="drawerSectionUtilities" data-i18n="drawerUtilities" style="margin-top:4px;">Quick Utilities</div>
+        <div class="drawer-nav-list">
+          <a href="/feeds" class="nav-drawer-item<?= $activePage === 'feeds' ? ' is-active' : '' ?>">
+            <?= portalSvg('feeds', 'ui-svg ui-svg-sm nav-icon') ?>
+            <span class="nav-text" data-i18n="drawerNotifications">Notifications &amp; Updates</span>
+          </a>
+          <a href="/revision#bookmarks" class="nav-drawer-item">
+            <?= portalSvg('bookmarks', 'ui-svg ui-svg-sm nav-icon') ?>
+            <span class="nav-text" data-i18n="drawerBookmarks">Saved Bookmarks</span>
+          </a>
+          <a href="/analytics" class="nav-drawer-item<?= $activePage === 'analytics' ? ' is-active' : '' ?>">
+            <?= portalSvg('analytics', 'ui-svg ui-svg-sm nav-icon') ?>
+            <span class="nav-text" data-i18n="drawerTestHistory">Test History &amp; Analytics</span>
+          </a>
+        </div>
+        <div class="nav-drawer-label" id="drawerSectionStudy" data-i18n="drawerStudy" style="margin-top:16px;">Study Workspace</div>
         <div class="drawer-study-grid">
           <?php foreach ($drawerStudyItems as $item): ?>
             <a href="<?= Http::esc($item['href']) ?>"
@@ -350,8 +369,9 @@ $siteLogoUrl = trim((string) ($siteSettings['site_logo'] ?? ''));
           <?php endforeach; ?>
         </div>
         <div class="nav-drawer-label" id="drawerSectionPortal" data-i18n="drawerPortal" style="margin-top:16px;">Portal &amp; Tools</div>
-        <div class="drawer-nav-list">
+        <div class="drawer-nav-list" id="drawerPortalNavList">
           <?php foreach ($drawerPortalItems as $item): ?>
+            <?php if ($item['id'] === 'admin' && !$canAccessAdmin) continue; ?>
             <a href="<?= Http::esc($item['href']) ?>"
                data-nav-key="<?= Http::esc($item['id']) ?>"
                class="nav-drawer-item<?= $activePage === $item['id'] ? ' is-active' : '' ?>">
@@ -361,17 +381,40 @@ $siteLogoUrl = trim((string) ($siteSettings['site_logo'] ?? ''));
           <?php endforeach; ?>
         </div>
       </div>
-      <div class="nav-drawer-foot" style="padding:12px 14px; border-top:1px solid var(--border); display:flex; align-items:center; justify-content:space-between; gap:10px;">
-        <span class="muted" data-i18n="drawerTheme" style="font-size:12px; font-weight:600;">Theme</span>
-        <select id="themeSelect" class="select-sm" aria-label="Color Theme">
-          <option value="light">Studio Light</option>
-          <option value="dark">Obsidian Dark</option>
-          <option value="sepia">Warm Sepia</option>
-          <option value="editorial">Editorial Paper</option>
-          <option value="midnight">Midnight Slate</option>
-          <option value="cyber">Cyber Contrast</option>
-          <option value="eye-shield">Eye-Shield Amber</option>
-        </select>
+      <div class="nav-drawer-foot">
+        <div class="nav-drawer-foot-head">
+          <span class="muted" data-i18n="drawerTheme" style="font-size:12px; font-weight:600;">Theme</span>
+        </div>
+        <div class="theme-swatch-grid" role="radiogroup" aria-label="Color Theme">
+          <button type="button" class="theme-swatch<?= $defaultTheme === 'light' ? ' is-selected' : '' ?>" data-theme="light" aria-pressed="<?= $defaultTheme === 'light' ? 'true' : 'false' ?>" aria-label="Studio Light">
+            <span class="swatch-pair"><span class="swatch-dot" style="background:#f8fafc;border-color:#cbd5e1;"></span><span class="swatch-accent" style="background:#059669;"></span></span>
+            <span class="swatch-label">Studio Light</span>
+          </button>
+          <button type="button" class="theme-swatch<?= $defaultTheme === 'dark' ? ' is-selected' : '' ?>" data-theme="dark" aria-pressed="<?= $defaultTheme === 'dark' ? 'true' : 'false' ?>" aria-label="Obsidian Dark">
+            <span class="swatch-pair"><span class="swatch-dot" style="background:#09090b;border-color:#334155;"></span><span class="swatch-accent" style="background:#10b981;"></span></span>
+            <span class="swatch-label">Obsidian Dark</span>
+          </button>
+          <button type="button" class="theme-swatch<?= $defaultTheme === 'sepia' ? ' is-selected' : '' ?>" data-theme="sepia" aria-pressed="<?= $defaultTheme === 'sepia' ? 'true' : 'false' ?>" aria-label="Warm Sepia">
+            <span class="swatch-pair"><span class="swatch-dot" style="background:#f4ecd8;border-color:#d1bfa0;"></span><span class="swatch-accent" style="background:#1d4ed8;"></span></span>
+            <span class="swatch-label">Warm Sepia</span>
+          </button>
+          <button type="button" class="theme-swatch<?= $defaultTheme === 'editorial' ? ' is-selected' : '' ?>" data-theme="editorial" aria-pressed="<?= $defaultTheme === 'editorial' ? 'true' : 'false' ?>" aria-label="Editorial Paper">
+            <span class="swatch-pair"><span class="swatch-dot" style="background:#faf8f5;border-color:#d6d3d1;"></span><span class="swatch-accent" style="background:#2563eb;"></span></span>
+            <span class="swatch-label">Editorial Paper</span>
+          </button>
+          <button type="button" class="theme-swatch<?= $defaultTheme === 'midnight' ? ' is-selected' : '' ?>" data-theme="midnight" aria-pressed="<?= $defaultTheme === 'midnight' ? 'true' : 'false' ?>" aria-label="Midnight Slate">
+            <span class="swatch-pair"><span class="swatch-dot" style="background:#0b1120;border-color:#334155;"></span><span class="swatch-accent" style="background:#3b82f6;"></span></span>
+            <span class="swatch-label">Midnight Slate</span>
+          </button>
+          <button type="button" class="theme-swatch<?= $defaultTheme === 'cyber' ? ' is-selected' : '' ?>" data-theme="cyber" aria-pressed="<?= $defaultTheme === 'cyber' ? 'true' : 'false' ?>" aria-label="Cyber Contrast">
+            <span class="swatch-pair"><span class="swatch-dot" style="background:#050505;border-color:#3f3f46;"></span><span class="swatch-accent" style="background:#facc15;"></span></span>
+            <span class="swatch-label">Cyber Contrast</span>
+          </button>
+          <button type="button" class="theme-swatch<?= $defaultTheme === 'eye-shield' ? ' is-selected' : '' ?>" data-theme="eye-shield" aria-pressed="<?= $defaultTheme === 'eye-shield' ? 'true' : 'false' ?>" aria-label="Eye-Shield Amber">
+            <span class="swatch-pair"><span class="swatch-dot" style="background:#080705;border-color:#3a3226;"></span><span class="swatch-accent" style="background:#d97706;"></span></span>
+            <span class="swatch-label">Eye-Shield Amber</span>
+          </button>
+        </div>
       </div>
     </aside>
   </div>
@@ -440,7 +483,7 @@ $siteLogoUrl = trim((string) ($siteSettings['site_logo'] ?? ''));
     </div>
   </footer>
 
-  <!-- Mobile Bottom Navigation -->
+  <!-- Mobile Bottom Navigation (5 unified tabs; drawer opens via top-left menu) -->
   <nav class="bottom-nav mobile-only" aria-label="Mobile Navigation">
     <?php foreach ($bottomTabs as $bt): ?>
       <a href="<?= Http::esc($bt['href']) ?>"
@@ -450,10 +493,6 @@ $siteLogoUrl = trim((string) ($siteSettings['site_logo'] ?? ''));
         <span class="bottom-tab-lbl"><?= Http::esc($bt['label']) ?></span>
       </a>
     <?php endforeach; ?>
-    <button type="button" id="bottomMoreBtn" class="bottom-tab" aria-label="More">
-      <?= portalSvg('more', 'ui-svg ui-svg-sm') ?>
-      <span class="bottom-tab-lbl">More</span>
-    </button>
   </nav>
 
   <!-- Auth Modal (Persistent HttpOnly PHP session cookie + CSRF token) -->

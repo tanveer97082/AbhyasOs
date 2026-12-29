@@ -42,11 +42,17 @@ try {
     document.documentElement.setAttribute('data-theme', currentTheme);
   }
 } catch { /* ignore */ }
+try {
+  const savedScale = Number(localStorage.getItem('abhyas_text_scale'));
+  if ([0.9, 1, 1.125, 1.25].includes(savedScale)) {
+    document.documentElement.style.setProperty('--abhyas-text-scale', String(savedScale));
+  }
+} catch { /* ignore */ }
 
 const I18N = {
   en: {
-    nav: { dashboard: 'Dashboard', notes: 'Notes', flashcards: 'Flashcards', revision: 'Revision', cbt: 'CBT', analytics: 'Analytics', feeds: 'Feeds', team: 'Team', syllabus: 'Syllabus', leaderboard: 'Leaderboard', settings: 'Settings', print: 'Print Studio', admin: 'Admin' },
-    bottom: { dashboard: 'Home', notes: 'Notes', revision: 'Revise', cbt: 'CBT', team: 'Team', more: 'More' },
+    nav: { dashboard: 'Dashboard', notes: 'Notes', flashcards: 'Flashcards', revision: 'Revision', cbt: 'CBT', community: 'Community', analytics: 'Analytics', feeds: 'Feeds', team: 'Team', syllabus: 'Syllabus', leaderboard: 'Leaderboard', settings: 'Settings', print: 'Print Studio', admin: 'Admin' },
+    bottom: { dashboard: 'Dashboard', notes: 'Notes & Ebooks', revision: 'Revision', cbt: 'CBT / Tests', community: 'Community' },
     signIn: 'Sign In', signOut: 'Sign Out', guest: 'Guest session',
     langBtn: 'EN → हिं',
     footer: 'AbhyasOS · Class 6–12 BSEB/CBSE & NEET/JEE Study Portal',
@@ -56,12 +62,16 @@ const I18N = {
     heroLead: 'Browse bilingual Class 6–12 BSEB & CBSE notes, practice only the MCQs tied to your current topic and exam tier, and run shared team mock tests with server-side scoring.',
     heroNotes: 'Open Notes Reader', heroCbt: 'Start CBT Exam', heroTeam: 'Join Team Hub',
     browseSubjects: 'Browse Subjects', quickRevision: 'Quick Revision', recentCbt: 'Recent CBT Attempts',
+    continueLearning: 'Continue Learning', openNotes: 'Open Notes Reader',
+    continueEmpty: 'No recent chapter. Start reading from Notes.', resumeChapter: 'Resume Chapter',
     notesTitle: 'Notes Reader & Scoped Practice', cbtTitle: 'CBT Exam Studio',
     fcTitle: 'Formula Pocket & Flashcards', revTitle: 'Mistake Book & Revision Hub',
     anaTitle: 'Test History & Analytics', feedsTitle: 'Official Notices, Feeds & Ebooks',
+    communityTitle: 'Class-wise Anonymous Groups',
     teamTitle: 'Team Study Hub',
     syllabusTitle: 'Exam Calendar & Syllabus Tracker', leaderboardTitle: 'Topper Leaderboard',
     settingsTitle: 'Account Settings', printTitle: 'Print Studio',
+    drawerUtilities: 'Quick Utilities', drawerNotifications: 'Notifications & Updates', drawerBookmarks: 'Saved Bookmarks', drawerTestHistory: 'Test History & Analytics',
     drawerStudy: 'Study Workspace', drawerPortal: 'Portal & Tools', drawerTheme: 'Theme',
     searchTitle: 'Global Search', searchLabel: 'Search chapters, topics, formulas, notices',
     searchPh: 'e.g. Electrostatics, Photosynthesis, BSEB notice', searchEmpty: 'No results found.',
@@ -118,8 +128,8 @@ const I18N = {
     tblSubject: 'Subject', tblTier: 'Tier', tblScore: 'Score', tblAccuracy: 'Accuracy', tblDate: 'Date',
   },
   hi: {
-    nav: { dashboard: 'डैशबोर्ड', notes: 'नोट्स', flashcards: 'फ़्लैशकार्ड', revision: 'रिवीज़न', cbt: 'CBT टेस्ट', analytics: 'एनालिटिक्स', feeds: 'सूचनाएँ', team: 'टीम हब', syllabus: 'पाठ्यक्रम', leaderboard: 'लीडरबोर्ड', settings: 'सेटिंग्स', print: 'प्रिंट स्टूडियो', admin: 'एडमिन' },
-    bottom: { dashboard: 'होम', notes: 'नोट्स', revision: 'रिवीज़न', cbt: 'टेस्ट', team: 'टीम', more: 'और' },
+    nav: { dashboard: 'डैशबोर्ड', notes: 'नोट्स', flashcards: 'फ़्लैशकार्ड', revision: 'रिवीज़न', cbt: 'CBT टेस्ट', community: 'कम्युनिटी', analytics: 'एनालिटिक्स', feeds: 'सूचनाएँ', team: 'टीम हब', syllabus: 'पाठ्यक्रम', leaderboard: 'लीडरबोर्ड', settings: 'सेटिंग्स', print: 'प्रिंट स्टूडियो', admin: 'एडमिन' },
+    bottom: { dashboard: 'डैशबोर्ड', notes: 'नोट्स व ई-बुक', revision: 'रिवीज़न', cbt: 'CBT / टेस्ट', community: 'कम्युनिटी' },
     signIn: 'लॉग इन', signOut: 'लॉग आउट', guest: 'अतिथि सत्र',
     langBtn: 'हिं → EN',
     footer: 'AbhyasOS · कक्षा 6–12 BSEB/CBSE और NEET/JEE अध्ययन पोर्टल',
@@ -129,12 +139,16 @@ const I18N = {
     heroLead: 'कक्षा 6–12 BSEB व CBSE के हिंदी/अंग्रेज़ी नोट्स पढ़ें, केवल चुने हुए टॉपिक और परीक्षा स्तर के प्रश्न हल करें, और सर्वर-आधारित स्कोरिंग के साथ टीम टेस्ट दें।',
     heroNotes: 'नोट्स रीडर खोलें', heroCbt: 'CBT टेस्ट शुरू करें', heroTeam: 'टीम हब से जुड़ें',
     browseSubjects: 'विषय देखें', quickRevision: 'त्वरित रिवीज़न', recentCbt: 'हाल के CBT प्रयास',
+    continueLearning: 'अध्ययन जारी रखें', openNotes: 'नोट्स रीडर खोलें',
+    continueEmpty: 'कोई हालिया अध्याय नहीं। नोट्स से पढ़ना शुरू करें।', resumeChapter: 'अध्याय फिर शुरू करें',
     notesTitle: 'नोट्स रीडर और टॉपिक अभ्यास', cbtTitle: 'CBT परीक्षा स्टूडियो',
     fcTitle: 'फ़ॉर्मूला पॉकेट और फ़्लैशकार्ड', revTitle: 'मिस्टेक बुक और रिवीज़न हब',
     anaTitle: 'टेस्ट इतिहास और एनालिटिक्स', feedsTitle: 'आधिकारिक सूचनाएँ और ईबुक',
+    communityTitle: 'कक्षा-वार गुमनाम समूह चैट',
     teamTitle: 'टीम स्टडी हब',
     syllabusTitle: 'परीक्षा कैलेंडर और पाठ्यक्रम', leaderboardTitle: 'टॉपर लीडरबोर्ड',
     settingsTitle: 'खाता सेटिंग्स', printTitle: 'प्रिंट स्टूडियो',
+    drawerUtilities: 'त्वरित उपयोगिताएँ', drawerNotifications: 'सूचनाएँ व अपडेट्स', drawerBookmarks: 'सहेजे गए बुकमार्क', drawerTestHistory: 'टेस्ट इतिहास व विश्लेषण',
     drawerStudy: 'अध्ययन कार्यक्षेत्र', drawerPortal: 'पोर्टल और टूल', drawerTheme: 'थीम',
     searchTitle: 'ग्लोबल खोज', searchLabel: 'अध्याय, टॉपिक, सूत्र और सूचनाएँ खोजें',
     searchPh: 'उदा. स्थिरवैद्युत, प्रकाश संश्लेषण, BSEB सूचना', searchEmpty: 'कोई परिणाम नहीं मिला।',

@@ -68,7 +68,7 @@ internal object AdminPanelFirestoreHelpers {
         val payload = GoogleSignInManager.decodeIdTokenPayload(token)
         val tokenEmail = payload?.optString("email", "").orEmpty().trim().lowercase()
         val isAllowlisted = tokenEmail.isNotBlank() && GoogleSignInManager.adminEmails().contains(tokenEmail)
-        val liveUserDoc = runCatching { fetchDoc("${baseUrl()}/users/$uid", token) }.getOrNull()
+        val liveUserDoc = runCatching { fetchDoc(context, "${baseUrl()}/users/$uid", token) }.getOrNull()
         val liveRole = liveUserDoc?.optString("role", "")?.trim()?.lowercase().orEmpty()
         if (liveRole.isNotBlank()) {
             GoogleSignInManager.setCachedUserRole(context, uid, liveRole)
@@ -81,67 +81,118 @@ internal object AdminPanelFirestoreHelpers {
         return uid to token
     }
 
-    fun fetchDoc(urlStr: String, idToken: String?): JSONObject? {
-        val conn = (URL(urlStr).openConnection() as HttpURLConnection).apply {
-            requestMethod = "GET"
-            if (!idToken.isNullOrBlank()) {
-                setRequestProperty("Authorization", "Bearer $idToken")
+    /**
+     * GET a Firestore doc with the given Bearer token (nullable: unauthenticated
+     * reads are supported by passing null). On HTTP 401 (expired / revoked token
+     * mid-flight) the ID token is force-refreshed once and the request is retried
+     * silently, so background jobs don't surface a 401 after a fresh login.
+     */
+    suspend fun fetchDoc(context: Context, urlStr: String, idToken: String?): JSONObject? {
+        var token = idToken
+        var attempt = 0
+        while (attempt < 2) {
+            val conn = (URL(urlStr).openConnection() as HttpURLConnection).apply {
+                requestMethod = "GET"
+                if (!token.isNullOrBlank()) {
+                    setRequestProperty("Authorization", "Bearer $token")
+                }
+                connectTimeout = 10000
+                readTimeout = 10000
             }
-            connectTimeout = 10000
-            readTimeout = 10000
+            try {
+                val code = conn.responseCode
+                if (code == 404) return null
+                if (code !in 200..299) {
+                    if (code == 401 && attempt == 0 && !token.isNullOrBlank()) {
+                        val fresh = GoogleSignInManager.forceRefreshIdToken(context)
+                            ?: GoogleSignInManager.ensureFreshIdToken(context)
+                            ?: return null
+                        token = fresh
+                        attempt++
+                        continue
+                    }
+                    return null
+                }
+                val body = conn.inputStream?.let { stream ->
+                    BufferedReader(InputStreamReader(stream)).use { it.readText() }
+                }.orEmpty()
+                return decodeFields(JSONObject(body).optJSONObject("fields") ?: JSONObject())
+            } finally {
+                conn.disconnect()
+            }
         }
-        return try {
-            val code = conn.responseCode
-            if (code == 404) return null
-            if (code !in 200..299) return null
-            val text = conn.inputStream?.let { BufferedReader(InputStreamReader(it)).use { r -> r.readText() } }.orEmpty()
-            val doc = JSONObject(text)
-            decodeFields(doc.optJSONObject("fields") ?: JSONObject())
-        } finally {
-            conn.disconnect()
-        }
+        return null
     }
 
-    fun fetchCollection(urlStr: String, idToken: String, pageSize: Int): List<JSONObject> {
+    /**
+     * GET a Firestore collection with the given Bearer token, paginating up to
+     * 10 pages. On HTTP 401 the ID token is force-refreshed once and the current
+     * page is retried silently.
+     */
+    /**
+     * GET a Firestore collection with the given Bearer token, paginating up to
+     * 10 pages. On HTTP 401 the ID token is force-refreshed once and the current
+     * page is retried silently.
+     */
+    suspend fun fetchCollection(context: Context, urlStr: String, idToken: String, pageSize: Int): List<JSONObject> {
         val out = ArrayList<JSONObject>()
         var pageToken = ""
+        var token = idToken
         for (page in 0 until 10) {
             val pageQuery = if (pageToken.isBlank()) {
                 "$urlStr?pageSize=$pageSize"
             } else {
                 "$urlStr?pageSize=$pageSize&pageToken=${URLEncoder.encode(pageToken, "UTF-8")}"
             }
-            val conn = (URL(pageQuery).openConnection() as HttpURLConnection).apply {
-                requestMethod = "GET"
-                setRequestProperty("Authorization", "Bearer $idToken")
-                connectTimeout = 10000
-                readTimeout = 10000
-            }
-            val responseJson = try {
-                val code = conn.responseCode
-                if (code !in 200..299) {
-                    val err = conn.errorStream?.let { BufferedReader(InputStreamReader(it)).use { r -> r.readText() } }.orEmpty()
-                    Log.w(TAG, "fetchCollection $urlStr failed ($code): ${err.take(200)}")
-                    break
+            var pageSucceeded = false
+            var attempt = 0
+            while (attempt < 2 && !pageSucceeded) {
+                val conn = (URL(pageQuery).openConnection() as HttpURLConnection).apply {
+                    requestMethod = "GET"
+                    setRequestProperty("Authorization", "Bearer $token")
+                    connectTimeout = 10000
+                    readTimeout = 10000
                 }
-                val text = conn.inputStream?.let { BufferedReader(InputStreamReader(it)).use { r -> r.readText() } }.orEmpty()
-                JSONObject(text)
-            } finally {
-                conn.disconnect()
-            }
-            val docs = responseJson.optJSONArray("documents")
-            if (docs != null) {
-                for (i in 0 until docs.length()) {
-                    val doc = docs.optJSONObject(i) ?: continue
-                    val obj = decodeFields(doc.optJSONObject("fields") ?: JSONObject())
-                    val name = doc.optString("name")
-                    if (name.contains("/")) {
-                        obj.put("_docId", name.substringAfterLast("/"))
+                try {
+                    val code = conn.responseCode
+                    if (code !in 200..299) {
+                        val err = conn.errorStream?.let { stream ->
+                            BufferedReader(InputStreamReader(stream)).use { r -> r.readText() }
+                        }.orEmpty()
+                        if (code == 401 && attempt == 0) {
+                            val fresh = GoogleSignInManager.forceRefreshIdToken(context)
+                                ?: GoogleSignInManager.ensureFreshIdToken(context)
+                                ?: return out
+                            token = fresh
+                            attempt++
+                            continue
+                        }
+                        Log.w(TAG, "fetchCollection $urlStr failed ($code): ${err.take(200)}")
+                        return out
                     }
-                    out.add(obj)
+                    val text = conn.inputStream?.let { stream ->
+                        BufferedReader(InputStreamReader(stream)).use { r -> r.readText() }
+                    }.orEmpty()
+                    val responseJson = JSONObject(text)
+                    val docs = responseJson.optJSONArray("documents")
+                    if (docs != null) {
+                        for (i in 0 until docs.length()) {
+                            val doc = docs.optJSONObject(i) ?: continue
+                            val obj = decodeFields(doc.optJSONObject("fields") ?: JSONObject())
+                            val name = doc.optString("name")
+                            if (name.contains("/")) {
+                                obj.put("_docId", name.substringAfterLast("/"))
+                            }
+                            out.add(obj)
+                        }
+                    }
+                    pageToken = responseJson.optString("nextPageToken", "").trim()
+                    pageSucceeded = true
+                } finally {
+                    conn.disconnect()
                 }
             }
-            pageToken = responseJson.optString("nextPageToken", "").trim()
+            if (!pageSucceeded) break
             if (pageToken.isBlank()) break
         }
         return out
@@ -415,7 +466,7 @@ internal object AdminPanelFirestoreHelpers {
                 "bookmarks", "focus_logs", "feature_grants", "security_control"
             )
             for (sub in subcols) {
-                val docs = fetchCollection("${baseUrl()}/users/$uid/$sub", token, 200)
+                val docs = fetchCollection(context, "${baseUrl()}/users/$uid/$sub", token, 200)
                 for (d in docs) {
                     val docId = d.optString("_docId", "")
                     if (docId.isNotEmpty()) {

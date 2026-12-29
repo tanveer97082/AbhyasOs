@@ -1001,4 +1001,33 @@ object GoogleSignInManager {
             stored.ifBlank { null }
         }
     }
+
+    /**
+     * Force-freshes the Firebase ID token from the server (ignores the ~60s
+     * expiry cache), used to silently recover from a 401 on an admin endpoint.
+     * Returns null only when signed out / unconfigured.
+     */
+    suspend fun forceRefreshIdToken(context: Context): String? {
+        return try {
+            val sdkUser = try { FirebaseAuth.getInstance().currentUser } catch (_: Exception) { null }
+            if (sdkUser != null) {
+                val fresh = sdkUser.getIdToken(true).await()
+                val freshToken = fresh.token.orEmpty()
+                if (freshToken.isNotBlank()) {
+                    EncryptedAuthPrefs.edit(context)
+                        .putString(AppPreferences.KEY_GOOGLE_ID_TOKEN, freshToken)
+                        .putLong(
+                            AppPreferences.KEY_GOOGLE_EXPIRY_MS,
+                            fresh.expirationTimestamp
+                                ?: (System.currentTimeMillis() + 3600_000L)
+                        )
+                        .apply()
+                    return freshToken
+                }
+            }
+            null
+        } catch (_: Exception) {
+            null
+        }
+    }
 }

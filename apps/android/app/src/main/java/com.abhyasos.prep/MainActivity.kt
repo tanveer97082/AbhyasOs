@@ -1110,7 +1110,7 @@ class MainActivity : AppCompatActivity() {
 
         @JavascriptInterface
         fun openNavigationDrawer() {
-            if (!isTrustedBridgeWebViewSync(hostWebView)) return
+            if (!isTrustedBridgeWebViewSync(hostWebView) || binding.rootContainer == null) return
             runOnUiThread {
                 if (isTrustedBridgeWebViewSync(hostWebView)) {
                     runUiSafely("Open Navigation Drawer") { showNavigationDrawerDialog() }

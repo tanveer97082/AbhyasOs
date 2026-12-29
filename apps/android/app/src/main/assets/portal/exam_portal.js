@@ -17845,6 +17845,12 @@ ${found}` : found;
       if (MODE === "dashboard") fn.renderDashboard();
     };
     function openPortalAdminPanel() {
+      // Refresh auth state first so a fresh login (or sign-out) is reflected
+      // before opening the admin panel — avoids opening with a stale/cached role.
+      try {
+        if (typeof fn.refreshPortalGoogleAuthSync === "function") fn.refreshPortalGoogleAuthSync();
+      } catch (_e) {
+      }
       if (!state.portalGoogleAuth || !state.portalGoogleAuth.isAdmin) return;
       fn.closeAllPortalModals();
       state.portalAdminModalOpen = true;
@@ -24614,6 +24620,9 @@ ${found}` : found;
             dp.cardsReviewed += 1;
             fn.persistQuickRev();
             fn.recordTodayStudyDatePortal();
+            // Mark the card as seen so the "नए कार्ड बाकी" counter decrements on rating,
+            // not only when the card body is tapped/flipped.
+            if (cid) fn.recordSeenPortal(`fc_${state.qrSubjectId}`, cid);
             if (status === "known") {
               fn.triggerCompletionPop(dp.cardsReviewed === 10 ? fn.t("Daily 10-Card Goal Done!", "दैनिक 10 कार्ड लक्ष्य पूर्ण!") : rawRate === "easy" ? fn.t("Easy (+7d)!", "आसान (+7 दिन)!") : fn.t("Card Mastered!", "कार्ड याद हो गया!"));
             }

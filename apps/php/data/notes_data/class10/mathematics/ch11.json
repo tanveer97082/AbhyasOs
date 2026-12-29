@@ -71,22 +71,26 @@
     {
       "term": "ज्यामितीय रचना",
       "englishTerm": "Geometrical construction",
-      "definition": "निर्धारित उपकरणों से चरणबद्ध विधि द्वारा सटीक ज्यामितीय आकृति बनाने की प्रक्रिया, जिसमें प्रत्येक चरण का औचित्य स्पष्ट होता है।"
+      "definition": "निर्धारित उपकरणों से चरणबद्ध विधि द्वारा सटीक ज्यामितीय आकृति बनाने की प्रक्रिया, जिसमें प्रत्येक चरण का औचित्य स्पष्ट होता है।",
+      "definitionEn": "The process of drawing an accurate geometrical figure by a definite series of steps with prescribed instruments, each step having justification."
     },
     {
       "term": "परकार",
       "englishTerm": "Compass",
-      "definition": "वह उपकरण जिसमें एक टाँग नियत केंद्र पर और दूसरी टाँग चाप या वृत्त खींचने के लिए प्रयोग होती है।"
+      "definition": "वह उपकरण जिसमें एक टाँग नियत केंद्र पर और दूसरी टाँग चाप या वृत्त खींचने के लिए प्रयोग होती है।",
+      "definitionEn": "An instrument in which one leg is fixed at the centre and the other leg is used to draw arcs or circles."
     },
     {
       "term": "सरल रूलर",
       "englishTerm": "Straight edge ruler",
-      "definition": "वह सीधी किनारी जिसका प्रयोग दिए गए दो बिंदुओं से होकर सरल रेखाखंड खींचने के लिए होता है।"
+      "definition": "वह सीधी किनारी जिसका प्रयोग दिए गए दो बिंदुओं से होकर सरल रेखाखंड खींचने के लिए होता है।",
+      "definitionEn": "A straight-edged instrument used to draw a straight line segment through two given points."
     },
     {
       "term": "कोण समद्विभाजन",
       "englishTerm": "Angle bisector construction",
-      "definition": "किसी दिए गए कोण को दो बराबर भागों में विभाजित करने वाली किरण की रचना, जिसमें कोण के समान भाग बनते हैं।"
+      "definition": "किसी दिए गए कोण को दो बराबर भागों में विभाजित करने वाली किरण की रचना, जिसमें कोण के समान भाग बनते हैं।",
+      "definitionEn": "The construction of a ray which divides a given angle into two equal parts, producing two equal angles."
     }
   ],
   "table": {

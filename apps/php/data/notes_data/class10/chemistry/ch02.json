@@ -69,22 +69,26 @@
     {
       "term": "अम्ल",
       "englishTerm": "Acid",
-      "definition": "वह पदार्थ जो जलीय विलयन में हाइड्रोजन आयन H+ उत्पन्न करता है, खट्टा स्वाद देता है और लिटमस को लाल करता है।"
+      "definition": "वह पदार्थ जो जलीय विलयन में हाइड्रोजन आयन H+ उत्पन्न करता है, खट्टा स्वाद देता है और लिटमस को लाल करता है।",
+      "definitionEn": "A substance which produces hydrogen ions H+ in aqueous solution, tastes sour and turns litmus red."
     },
     {
       "term": "क्षारक",
       "englishTerm": "Base",
-      "definition": "वह पदार्थ जो जलीय विलयन में हाइड्रॉक्साइड आयन OH- उत्पन्न करता है, कड़वा स्वाद देता है और लिटमस को नीला करता है।"
+      "definition": "वह पदार्थ जो जलीय विलयन में हाइड्रॉक्साइड आयन OH- उत्पन्न करता है, कड़वा स्वाद देता है और लिटमस को नीला करता है।",
+      "definitionEn": "A substance which produces hydroxide ions OH- in aqueous solution, tastes bitter and turns litmus blue."
     },
     {
       "term": "pH स्केल",
       "englishTerm": "pH scale",
-      "definition": "0 से 14 तक का मापक्रम जो विलयन में हाइड्रोजन आयन सांद्रता से उसकी अम्लता या क्षारीयता बताता है, जिसमें 7 उदासीन होता है।"
+      "definition": "0 से 14 तक का मापक्रम जो विलयन में हाइड्रोजन आयन सांद्रता से उसकी अम्लता या क्षारीयता बताता है, जिसमें 7 उदासीन होता है।",
+      "definitionEn": "A scale from 0 to 14 which indicates the acidity or basicity of a solution from the hydrogen ion concentration, with 7 being neutral."
     },
     {
       "term": "उदासीनीकरण",
       "englishTerm": "Neutralisation",
-      "definition": "अम्ल और क्षारक की अभिक्रिया जिसमें लवण और जल बनता है, जैसे HCl + NaOH → NaCl + H2O।"
+      "definition": "अम्ल और क्षारक की अभिक्रिया जिसमें लवण और जल बनता है, जैसे HCl + NaOH → NaCl + H2O।",
+      "definitionEn": "The reaction of an acid with a base in which a salt and water are formed, such as HCl + NaOH → NaCl + H2O."
     }
   ],
   "table": {

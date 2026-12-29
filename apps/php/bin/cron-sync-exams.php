@@ -78,12 +78,6 @@ $sources = [
         'target_exam' => 'cbse',
     ],
     [
-        'id' => 'nta-main',
-        'name' => 'NTA Official Notices',
-        'url' => 'https://nta.ac.in/NoticeBoardArchive',
-        'target_exam' => 'competitive',
-    ],
-    [
         'id' => 'iiser-iat',
         'name' => 'IISER IAT',
         'url' => 'https://iiseradmission.in/',
@@ -127,7 +121,9 @@ function fetchHtml(string $url): ?string
     ]);
     $body = curl_exec($ch);
     $status = (int) curl_getinfo($ch, CURLINFO_HTTP_CODE);
-    curl_close($ch);
+    if (PHP_VERSION_ID < 80000) {
+        curl_close($ch);
+    }
 
     if (!is_string($body) || $body === '' || $status < 200 || $status >= 400) {
         return null;
@@ -174,12 +170,73 @@ if (is_file($statePath)) {
     }
 }
 
+function decodeHtmlEntitiesClean(string $text): string
+{
+    $cur = str_replace(["\xc2\xa0", '&nbsp;'], ' ', $text);
+    for ($i = 0; $i < 4; $i++) {
+        $next = html_entity_decode($cur, ENT_QUOTES | ENT_HTML5, 'UTF-8');
+        if ($next === $cur) {
+            break;
+        }
+        $cur = $next;
+    }
+    $cur = str_replace("\xc2\xa0", ' ', $cur);
+    return trim((string) (preg_replace('/\s+/u', ' ', strip_tags($cur)) ?? $cur));
+}
+
+function isCurrentExamNotice(string $title, string $url, string $sourceId, int $minYear): bool
+{
+    if ($title === '' || strlen($title) < 12 || strlen($title) > 220) {
+        return false;
+    }
+    if (preg_match('/^(?:view|download|click\s*here)\s*(?:\([^)]*\))?\s*$/i', $title) === 1) {
+        return false;
+    }
+    $haystack = $title . ' ' . $url;
+    if (preg_match('/\b(?:DUET|UGC[\s\-]?NET|JNUEE|CEEB|NCHM|IGNOU|CMAT|GPAT|CSIR[\s\-]?UGC|ASSAM\s+OLYMPIAD)\b/i', $haystack) === 1) {
+        return false;
+    }
+    $years = [];
+    if (preg_match_all('/\b(20\d{2})\b/', $haystack, $m)) {
+        foreach ($m[1] as $y) {
+            $years[] = (int) $y;
+        }
+    }
+    if ($years !== []) {
+        if (max($years) < $minYear) {
+            return false;
+        }
+    } elseif ($sourceId === 'nta-main') {
+        return false;
+    }
+    return true;
+}
+
+$minNoticeYear = max(2025, (int) date('Y') - 1);
 $feed = [];
+$prunedStale = false;
 if (is_file($feedPath)) {
     $raw = file_get_contents($feedPath);
     $decoded = is_string($raw) ? json_decode($raw, true) : null;
     if (is_array($decoded['items'] ?? null)) {
-        $feed = $decoded['items'];
+        foreach ($decoded['items'] as $oldItem) {
+            if (!is_array($oldItem)) {
+                $prunedStale = true;
+                continue;
+            }
+            $cleanTitle = decodeHtmlEntitiesClean((string) ($oldItem['title'] ?? ''));
+            $oldUrl = trim((string) ($oldItem['url'] ?? ''));
+            $oldSrc = (string) ($oldItem['source_id'] ?? '');
+            if (!isCurrentExamNotice($cleanTitle, $oldUrl, $oldSrc, $minNoticeYear)) {
+                $prunedStale = true;
+                continue;
+            }
+            if ($cleanTitle !== ($oldItem['title'] ?? '')) {
+                $oldItem['title'] = $cleanTitle;
+                $prunedStale = true;
+            }
+            $feed[] = $oldItem;
+        }
     }
 }
 
@@ -199,10 +256,10 @@ foreach ($sources as $src) {
 
     $foundForSource = 0;
     foreach ($matches as $m) {
-        $url = resolveUrl($src['url'], html_entity_decode($m[1], ENT_QUOTES | ENT_HTML5, 'UTF-8'));
-        $title = trim(preg_replace('/\s+/', ' ', strip_tags(html_entity_decode($m[2], ENT_QUOTES | ENT_HTML5, 'UTF-8'))));
+        $url = resolveUrl($src['url'], decodeHtmlEntitiesClean($m[1]));
+        $title = decodeHtmlEntitiesClean($m[2]);
 
-        if ($url === '' || strlen($title) < 12 || strlen($title) > 220) {
+        if ($url === '' || !isCurrentExamNotice($title, $url, $src['id'], $minNoticeYear)) {
             continue;
         }
         $category = detectCategory($title, $keywords);
@@ -236,8 +293,9 @@ foreach ($sources as $src) {
     echo "[{$nowIso}] OK {$src['id']}: {$foundForSource} new notices.\n";
 }
 
-if (empty($newItems)) {
+if (empty($newItems) && !$prunedStale) {
     echo "[{$nowIso}] DONE: No new notices.\n";
+    $jobRunner->finish('ok');
     exit(0);
 }
 
@@ -319,7 +377,9 @@ if (
             ]);
             $res = curl_exec($ch);
             $code = (int) curl_getinfo($ch, CURLINFO_HTTP_CODE);
-            curl_close($ch);
+            if (PHP_VERSION_ID < 80000) {
+                curl_close($ch);
+            }
             if (is_string($res) && $code >= 200 && $code < 300) {
                 $d = json_decode($res, true);
                 $aiText = $d['choices'][0]['message']['content'] ?? null;
@@ -340,7 +400,9 @@ if (
             ]);
             $res = curl_exec($ch);
             $code = (int) curl_getinfo($ch, CURLINFO_HTTP_CODE);
-            curl_close($ch);
+            if (PHP_VERSION_ID < 80000) {
+                curl_close($ch);
+            }
             if (is_string($res) && $code >= 200 && $code < 300) {
                 $d = json_decode($res, true);
                 $aiText = $d['candidates'][0]['content']['parts'][0]['text'] ?? null;

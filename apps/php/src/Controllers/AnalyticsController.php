@@ -5,18 +5,28 @@ namespace App\Controllers;
 
 use App\Config\Database;
 use App\Middleware\AuthMiddleware;
+use App\Support\Catalog;
 use App\Support\Http;
+use App\Support\NotesRepository;
 
 /**
  * Analytics & Test History endpoints:
  * - GET /api/analytics/history
+ * - GET /api/analytics/attempt?id=...
+ * - GET /api/leaderboard[?class=...&subject=...]
  */
 final class AnalyticsController
 {
+    public function __construct(
+        private readonly NotesRepository $notes = new NotesRepository()
+    ) {
+    }
+
     public function history(): never
     {
         $user = AuthMiddleware::requireUser();
         $userId = (int) $user['id'];
+        $userClass = (string) ($user['student_class'] ?? 'class12');
         $pdo = Database::pdo();
 
         $attemptsStmt = $pdo->prepare(
@@ -29,7 +39,17 @@ final class AnalyticsController
              LIMIT 100'
         );
         $attemptsStmt->execute([':uid' => $userId, ':status' => 'submitted']);
-        $attempts = $attemptsStmt->fetchAll();
+        $rawAttempts = $attemptsStmt->fetchAll();
+
+        $attempts = [];
+        foreach ($rawAttempts as $a) {
+            $sid = (string) ($a['subject_id'] ?? '');
+            $cid = (string) ($a['class_id'] ?? $userClass);
+            $meta = $this->notes->resolveTopicMeta($sid, '', $cid);
+            $a['subjectNameEn'] = $meta['subjectNameEn'];
+            $a['subjectNameHi'] = $meta['subjectNameHi'];
+            $attempts[] = $a;
+        }
 
         // Topic-wise / chapter-wise accuracy breakdown
         $topicStmt = $pdo->prepare(
@@ -57,18 +77,21 @@ final class AnalyticsController
             $acc = $attempted > 0 ? round(($correct / $attempted) * 100, 1) : 0.0;
             $tid = (string) $row['topic_id'];
             $sid = (string) $row['subject_id'];
+            $meta = $this->notes->resolveTopicMeta($sid, $tid, $userClass);
+            $chId = $meta['chapterId'];
 
-            // Derive chapter bucket from topicId format like `physics-1-t2`
-            $chKey = "{$sid}:general";
-            if (preg_match('/^[a-z0-9]+-(\d+)/i', $tid, $m) === 1) {
-                $chKey = "{$sid}:ch{$m[1]}";
-            }
+            $chKey = $chId > 0 ? "{$sid}:ch{$chId}" : "{$sid}:general";
 
             if (!isset($chapterMap[$chKey])) {
+                $chLabel = $chId > 0 ? "Ch {$chId}" : 'General';
                 $chapterMap[$chKey] = [
                     'key' => $chKey,
                     'subjectId' => $sid,
-                    'chapter' => str_contains($chKey, ':ch') ? 'Ch ' . substr($chKey, strpos($chKey, ':ch') + 3) : 'General',
+                    'subjectNameEn' => $meta['subjectNameEn'],
+                    'subjectNameHi' => $meta['subjectNameHi'],
+                    'chapterId' => $chId,
+                    'chapter' => $meta['chapterTitleEn'] !== '' ? "{$chLabel} · {$meta['chapterTitleEn']}" : $chLabel,
+                    'chapterHi' => $meta['chapterTitleHi'] !== '' ? "अध्याय {$chId} · {$meta['chapterTitleHi']}" : ($chId > 0 ? "अध्याय {$chId}" : 'सामान्य'),
                     'total' => 0,
                     'correct' => 0,
                     'wrong' => 0,
@@ -81,8 +104,16 @@ final class AnalyticsController
 
             if ($attempted >= 1 && $acc < 60.0) {
                 $weakAreas[] = [
+                    'classId' => $meta['classId'] !== '' ? $meta['classId'] : $userClass,
                     'subjectId' => $sid,
+                    'subjectNameEn' => $meta['subjectNameEn'],
+                    'subjectNameHi' => $meta['subjectNameHi'],
+                    'chapterId' => $chId,
+                    'chapterTitleEn' => $meta['chapterTitleEn'],
+                    'chapterTitleHi' => $meta['chapterTitleHi'],
                     'topicId' => $tid,
+                    'topicTitleEn' => $meta['topicTitleEn'],
+                    'topicTitleHi' => $meta['topicTitleHi'],
                     'attempted' => $attempted,
                     'correct' => $correct,
                     'wrong' => $wrong,
@@ -103,19 +134,27 @@ final class AnalyticsController
         $totalTests = count($attempts);
         $avgAcc = 0.0;
         $totalCorrect = 0;
+        $totalWrong = 0;
+        $totalSkipped = 0;
         $totalQuestions = 0;
         foreach ($attempts as $a) {
             $avgAcc += (float) ($a['accuracy_pct'] ?? 0);
             $totalCorrect += (int) ($a['correct_count'] ?? 0);
+            $totalWrong += (int) ($a['wrong_count'] ?? 0);
+            $totalSkipped += (int) ($a['skipped_count'] ?? 0);
             $totalQuestions += (int) ($a['total_questions'] ?? 0);
         }
+        $totalAttempted = $totalCorrect + $totalWrong;
 
         Http::json([
             'ok' => true,
             'summary' => [
                 'totalTests' => $totalTests,
                 'avgAccuracyPct' => $totalTests > 0 ? round($avgAcc / $totalTests, 1) : 0.0,
+                'totalAttempted' => $totalAttempted,
                 'totalCorrect' => $totalCorrect,
+                'totalWrong' => $totalWrong,
+                'totalSkipped' => $totalSkipped,
                 'totalQuestions' => $totalQuestions,
                 'weakAreasCount' => count($weakAreas),
             ],
@@ -126,40 +165,164 @@ final class AnalyticsController
     }
 
     /**
-     * GET /api/leaderboard — Public aggregate rankings from quiz_attempts (no PII).
-     * Returns top students by best score with tests taken and average accuracy.
+     * GET /api/analytics/attempt?id=... — Detailed review & solutions for a single past quiz attempt.
+     */
+    public function attemptDetail(): never
+    {
+        $user = AuthMiddleware::requireUser();
+        $userId = (int) $user['id'];
+        $attemptId = trim((string) ($_GET['id'] ?? ''));
+        if ($attemptId === '') {
+            Http::error('Attempt ID is required.', 422);
+        }
+
+        $pdo = Database::pdo();
+        $stmt = $pdo->prepare(
+            'SELECT id, class_id, subject_id, tier, chapter_ids_json, answer_key_json,
+                    total_questions, correct_count, wrong_count, skipped_count,
+                    score, max_score, accuracy_pct, duration_sec, status, submitted_at
+             FROM quiz_attempts
+             WHERE id = :id AND user_id = :uid AND status = :status
+             LIMIT 1'
+        );
+        $stmt->execute([':id' => $attemptId, ':uid' => $userId, ':status' => 'submitted']);
+        $attempt = $stmt->fetch();
+
+        if (!is_array($attempt)) {
+            Http::error('Quiz attempt not found.', 404);
+        }
+
+        $classId = (string) ($attempt['class_id'] ?? 'class12');
+        $subjectId = (string) ($attempt['subject_id'] ?? '');
+        $subjMeta = $this->notes->resolveTopicMeta($subjectId, '', $classId);
+        $answerKey = json_decode((string) ($attempt['answer_key_json'] ?? '{}'), true);
+        if (!is_array($answerKey)) {
+            $answerKey = [];
+        }
+
+        // Lazy-enrich missing options for legacy attempts submitted before options were stored
+        $missingOptionsIds = [];
+        foreach ($answerKey as $qid => $meta) {
+            if (is_array($meta) && empty($meta['options']) && empty($meta['optionsEn'])) {
+                $missingOptionsIds[(string) $qid] = true;
+            }
+        }
+        $mcqIndex = [];
+        if ($missingOptionsIds !== []) {
+            foreach ($this->notes->collectQuizPool($classId, $subjectId) as $mcq) {
+                if (is_array($mcq) && !empty($mcq['id']) && isset($missingOptionsIds[(string) $mcq['id']])) {
+                    $mcqIndex[(string) $mcq['id']] = $mcq;
+                }
+            }
+        }
+
+        $reviewData = [];
+        foreach ($answerKey as $qid => $meta) {
+            if (!is_array($meta)) {
+                continue;
+            }
+            $qidStr = (string) $qid;
+            $topicId = (string) ($meta['topicId'] ?? '');
+            $tMeta = $this->notes->resolveTopicMeta($subjectId, $topicId, $classId);
+            $fallbackMcq = $mcqIndex[$qidStr] ?? [];
+            $optsHi = is_array($meta['options'] ?? null) && $meta['options'] !== []
+                ? $meta['options']
+                : (is_array($fallbackMcq['options'] ?? null) ? $fallbackMcq['options'] : []);
+            $optsEn = is_array($meta['optionsEn'] ?? null) && $meta['optionsEn'] !== []
+                ? $meta['optionsEn']
+                : (is_array($fallbackMcq['optionsEn'] ?? null) ? $fallbackMcq['optionsEn'] : []);
+
+            $selIdx = array_key_exists('selectedIndex', $meta) && $meta['selectedIndex'] !== null
+                ? (int) $meta['selectedIndex']
+                : null;
+            $corIdx = (int) ($meta['correctIndex'] ?? 0);
+            $outcome = (string) ($meta['outcome'] ?? ($selIdx === null ? 'reviewed' : ($selIdx === $corIdx ? 'correct' : 'wrong')));
+
+            $reviewData[] = [
+                'id' => $qidStr,
+                'chapterId' => (int) ($meta['chapterId'] ?? $tMeta['chapterId']),
+                'topicId' => $topicId,
+                'topicTitleEn' => $tMeta['topicTitleEn'],
+                'topicTitleHi' => $tMeta['topicTitleHi'],
+                'question' => (string) ($meta['question'] ?? ($fallbackMcq['question'] ?? '')),
+                'questionEn' => (string) ($meta['questionEn'] ?? ($fallbackMcq['questionEn'] ?? '')),
+                'options' => $optsHi,
+                'optionsEn' => $optsEn,
+                'correctIndex' => $corIdx,
+                'selectedIndex' => $selIdx,
+                'outcome' => $outcome,
+                'explanation' => (string) ($meta['explanation'] ?? ($fallbackMcq['explanation'] ?? '')),
+                'explanationEn' => (string) ($meta['explanationEn'] ?? ($fallbackMcq['explanationEn'] ?? '')),
+            ];
+        }
+
+        unset($attempt['answer_key_json']);
+        $attempt['subjectNameEn'] = $subjMeta['subjectNameEn'];
+        $attempt['subjectNameHi'] = $subjMeta['subjectNameHi'];
+
+        Http::json([
+            'ok' => true,
+            'attempt' => $attempt,
+            'reviewData' => $reviewData,
+        ], 200, ['Cache-Control' => 'private, no-store']);
+    }
+
+    /**
+     * GET /api/leaderboard[?class=...&subject=...] — Public aggregate rankings from quiz_attempts (no PII).
      */
     public function leaderboard(): never
     {
         $pdo = Database::pdo();
+        $user = AuthMiddleware::optionalUser();
+        $uid = $user !== null ? (int) ($user['id'] ?? 0) : 0;
 
-        $stmt = $pdo->prepare(
-            'SELECT u.id, u.name, u.student_class,
+        $classFilter = strtolower(trim((string) ($_GET['class'] ?? '')));
+        $subjectFilter = strtolower(trim((string) ($_GET['subject'] ?? '')));
+
+        $where = ['qa.status = :status', 'u.is_banned = 0'];
+        $params = [':status' => 'submitted'];
+        if ($classFilter !== '' && $classFilter !== 'all' && Catalog::isValid($classFilter)) {
+            $where[] = 'qa.class_id = :cid';
+            $params[':cid'] = $classFilter;
+        }
+        if ($subjectFilter !== '' && $subjectFilter !== 'all') {
+            $cleanSubj = preg_replace('/[^a-z0-9_\-]/i', '', $subjectFilter) ?? '';
+            if ($cleanSubj !== '') {
+                $where[] = 'qa.subject_id = :sid';
+                $params[':sid'] = $cleanSubj;
+            }
+        }
+
+        $sql = 'SELECT u.id, u.name, u.student_class,
                     MAX(qa.score) AS best_score,
                     COUNT(qa.id) AS tests_taken,
                     ROUND(AVG(qa.accuracy_pct), 1) AS avg_accuracy,
                     MAX(qa.submitted_at) AS last_test
-             FROM quiz_attempts qa
-             JOIN users u ON u.id = qa.user_id
-             WHERE qa.status = :status AND u.is_banned = 0
-             GROUP BY u.id, u.name, u.student_class
-             ORDER BY best_score DESC, tests_taken DESC, avg_accuracy DESC
-             LIMIT 100'
-        );
-        $stmt->execute([':status' => 'submitted']);
+                FROM quiz_attempts qa
+                JOIN users u ON u.id = qa.user_id
+                WHERE ' . implode(' AND ', $where) . '
+                GROUP BY u.id, u.name, u.student_class
+                ORDER BY best_score DESC, tests_taken DESC, avg_accuracy DESC
+                LIMIT 100';
+
+        $stmt = $pdo->prepare($sql);
+        $stmt->execute($params);
         $rows = $stmt->fetchAll();
 
         $leaderboard = [];
         $rank = 0;
         foreach ($rows as $row) {
             $rank++;
+            $rowUid = (int) $row['id'];
+            $isSelf = $uid > 0 && $rowUid === $uid;
 
             // Pseudonymous handle — no PII (no email/phone/district)
-            $handle = 'Std-' . strtoupper(substr(hash('md5', 'abhyasos-' . (int) $row['id']), 0, 6));
+            $handle = 'Std-' . strtoupper(substr(hash('md5', 'abhyasos-' . $rowUid), 0, 6));
 
             $leaderboard[] = [
                 'rank' => $rank,
                 'handle' => $handle,
+                'isSelf' => $isSelf,
                 'classId' => (string) ($row['student_class'] ?? ''),
                 'bestScore' => (float) $row['best_score'],
                 'testsTaken' => (int) $row['tests_taken'],
@@ -168,6 +331,11 @@ final class AnalyticsController
             ];
         }
 
-        Http::cachedJson(['ok' => true, 'count' => count($leaderboard), 'leaderboard' => $leaderboard], 300);
+        $payload = ['ok' => true, 'count' => count($leaderboard), 'leaderboard' => $leaderboard];
+        if ($uid > 0) {
+            Http::json($payload, 200, ['Cache-Control' => 'private, no-store']);
+        }
+        header('Vary: Cookie, Authorization');
+        Http::cachedJson($payload, 300);
     }
 }

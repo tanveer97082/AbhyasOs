@@ -1,5 +1,7 @@
   function initNotes() {
     const cls = document.getElementById('notesClass');
+    if (!cls || cls.dataset.notesBound === '1') return;
+    cls.dataset.notesBound = '1';
     const subj = document.getElementById('notesSubject');
     const chSel = document.getElementById('notesChapter');
     const topicSel = document.getElementById('notesTopic');
@@ -99,6 +101,18 @@
     const params = new URLSearchParams(window.location.search);
     if (params.get('class') && Array.from(cls.options).some((o) => o.value === params.get('class'))) {
       cls.value = params.get('class');
+    } else if (!params.get('subject')) {
+      let syncedCls = document.getElementById('quickClassSwitcher')?.value || '';
+      if (!syncedCls) {
+        try {
+          syncedCls = localStorage.getItem('abhyas_selected_class')
+            || JSON.parse(localStorage.getItem('abhyas_php_profile') || 'null')?.studentClass
+            || '';
+        } catch { /* ignore */ }
+      }
+      if (syncedCls && Array.from(cls.options).some((o) => o.value === syncedCls)) {
+        cls.value = syncedCls;
+      }
     }
     const rawUrlSubj = (params.get('subject') || '').trim();
     const subjectAliases = {
@@ -127,8 +141,52 @@
         cls.value = impliedClass;
       }
     }
-    const urlCh = params.get('id') || '';
+    const urlCh = params.get('id') || params.get('chapter') || '';
     const urlTopic = params.get('topicId') || '';
+    const bookmarkedKeys = new Set();
+
+    function currentBookmarkKey() {
+      if (!lastChapterData) return '';
+      return `${lastChapterData.class}:${lastChapterData.subjectId}:${lastChapterData.chapterId}`;
+    }
+
+    function syncBookmarkBtnState() {
+      const btn = document.getElementById('bookmarkChapterBtn');
+      if (!btn) return;
+      const isHi = medium === 'hi';
+      const key = currentBookmarkKey();
+      const saved = Boolean(key && bookmarkedKeys.has(key));
+      btn.classList.toggle('is-saved', saved);
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.title = saved
+        ? (isHi ? 'बुकमार्क हटाएँ' : 'Remove Bookmark')
+        : (isHi ? 'अध्याय बुकमार्क करें' : 'Bookmark Chapter');
+      clear(btn);
+      if (saved) {
+        btn.appendChild(el('span', { class: 'bm-saved-lbl', text: isHi ? '✓ बुकमार्क किया गया' : '✓ Bookmarked' }));
+        btn.appendChild(el('span', { class: 'bm-remove-lbl', text: isHi ? 'बुकमार्क हटाएँ' : 'Remove Bookmark' }));
+      } else {
+        btn.textContent = isHi ? 'अध्याय बुकमार्क करें' : 'Bookmark Chapter';
+      }
+    }
+
+    async function refreshUserBookmarks() {
+      if (!authToken && !currentUser) {
+        bookmarkedKeys.clear();
+        syncBookmarkBtnState();
+        return;
+      }
+      try {
+        const res = await api('/api/revision/mistakes');
+        bookmarkedKeys.clear();
+        if (Array.isArray(res?.bookmarks)) {
+          for (const b of res.bookmarks) {
+            if (b && b.item_key) bookmarkedKeys.add(String(b.item_key));
+          }
+        }
+      } catch { /* ignore */ }
+      syncBookmarkBtnState();
+    }
 
     function buildStructuredProseHtml(ch, isHi, isUrdu) {
       const htmlSrc = isHi
@@ -477,6 +535,20 @@
       return panel;
     }
 
+    function resolveDefEnglishText(ch, d) {
+      if (!d) return '';
+      const directEn = String(d.definitionEn || '').trim();
+      const hasDeva = (s) => /[\u0900-\u097F]/.test(String(s || ''));
+      if (directEn && !hasDeva(directEn)) return directEn;
+      const enTerm = String(d.englishTerm || d.term || '').trim().toLowerCase();
+      const tRows = Array.isArray(ch?.tableEn?.rows) ? ch.tableEn.rows : [];
+      if (enTerm && tRows.length > 0) {
+        const hit = tRows.find((r) => Array.isArray(r) && r.length >= 2 && String(r[0] || '').trim().toLowerCase() === enTerm && !hasDeva(r[1]));
+        if (hit) return String(hit[1]).trim();
+      }
+      return directEn || String(d.definition || d.def || '').trim();
+    }
+
     function renderDefinitionsSection(ch, isHi, isUrduRtl) {
       const defs = Array.isArray(ch.definitions) ? ch.definitions : [];
       if (defs.length === 0) return null;
@@ -486,7 +558,7 @@
         const term = isHi ? (d.term || d.englishTerm || '') : (d.englishTerm || d.term || '');
         const defText = isHi
           ? (d.definition || d.def || d.definitionEn || '')
-          : (d.definitionEn || d.definition || d.def || '');
+          : resolveDefEnglishText(ch, d);
         const itemRtl = Boolean(isUrduRtl) || (isUrduSubj && hasUrduScript(defText));
         const termRtl = !itemRtl && isUrduSubj && hasUrduScript(term);
         const item = el('div', {
@@ -1019,10 +1091,16 @@
       if (overviewNode) renderSafeInline(overviewNode, overviewText);
       const headerRtl = isUrduRtl || (isUrdu && hasUrduScript(title));
 
+      const marksBadge = ch.bsebMarksRange
+        ? (isHi
+          ? String(ch.bsebMarksRange).trim()
+          : String(ch.bsebMarksRange).trim().replace(/अंक|نمبر/g, /^\s*1\s*(?:अंक|نمبر)\s*$/.test(String(ch.bsebMarksRange)) ? 'Mark' : 'Marks'))
+        : '';
+
       reader.appendChild(el('div', { class: `card stack${headerRtl ? ' rtl-urdu' : ''}`, dir: headerRtl ? 'rtl' : null },
         el('div', { class: 'actions', style: 'justify-content:space-between;' },
           el('div', { class: 'actions' },
-            el('span', { class: 'badge', dir: 'ltr', text: `${subjectId} · Ch ${payload.chapterId}${ch.bsebMarksRange ? ` · ${ch.bsebMarksRange}` : ''}` }),
+            el('span', { class: 'badge', dir: 'ltr', text: `${subjectId} · Ch ${payload.chapterId}${marksBadge ? ` · ${marksBadge}` : ''}` }),
             unitLabel ? el('span', { class: 'badge badge-spark', text: unitLabel }) : null
           ),
           el('span', { class: 'muted', dir: 'ltr', text: `${topics.length} ${isHi ? 'टॉपिक' : 'Topics'} · ${Array.isArray(ch.mcqs) ? ch.mcqs.length : 0} MCQs` })
@@ -1162,9 +1240,13 @@
         const list = res.subjects || [];
         if (list.length > 0) {
           const prev = preferredSubject || subj.value;
+          const isNeetJee = cls.value === 'neet_jee';
           clear(subj);
           for (const s of list) {
-            const label = medium === 'hi' ? `${s.h || s.e} (${s.e || s.i})` : `${s.e || s.h}`;
+            const isBareBseb12 = isNeetJee && /^(physics|chemistry|mathematics|biology)$/.test(String(s.i || ''));
+            const enName = isBareBseb12 && !String(s.e || '').includes('BSEB') ? `${s.e || s.h} (Class 12 · BSEB)` : (s.e || s.h);
+            const hiName = isBareBseb12 && !String(s.h || '').includes('BSEB') ? `${s.h || s.e} (कक्षा 12 · BSEB)` : (s.h || s.e);
+            const label = medium === 'hi' ? `${hiName} (${enName || s.i})` : enName;
             subj.appendChild(el('option', { value: s.i, text: label }));
           }
           const wanted = String(prev || '').trim().toLowerCase();
@@ -1267,6 +1349,7 @@
         activeTopicIdx = 0;
         activeChapterTab = 'fullnotes';
         renderChapter(data);
+        syncBookmarkBtnState();
         updateFilterSummary();
         setFilterCollapsed(true);
         setStatus('notesStatus', medium === 'hi' ? 'नोट्स व टॉपिक अभ्यास लोड हुए।' : 'Chapter & topic recall loaded.', 'ok');
@@ -1324,35 +1407,54 @@
         refreshSubjectsForClass(),
         refreshChaptersAndTopics(chSel.value),
       ]);
-      if (lastChapterData) {
-        if (lastChapterLang !== medium) {
-          await loadChapter();
-        } else {
-          renderChapter(lastChapterData);
+        if (lastChapterData) {
+          if (lastChapterLang !== medium) {
+            await loadChapter();
+          } else {
+            renderChapter(lastChapterData);
+            syncBookmarkBtnState();
+          }
         }
-      }
       updateFilterSummary();
     });
+
+    window.addEventListener('abhyas:auth', refreshUserBookmarks);
 
     document.getElementById('bookmarkChapterBtn')?.addEventListener('click', async () => {
       if (!authToken && !currentUser) { openAuthModal(); return; }
       if (!lastChapterData) return;
       const ch = lastChapterData.chapter || {};
+      const itemKey = `${lastChapterData.class}:${lastChapterData.subjectId}:${lastChapterData.chapterId}`;
+      const isCurrentlySaved = bookmarkedKeys.has(itemKey);
+      const isHi = medium === 'hi';
       try {
-        await api('/api/progress/sync', {
-          method: 'POST',
-          body: {
-            bookmarks: [{
-              itemKey: `${lastChapterData.class}:${lastChapterData.subjectId}:${lastChapterData.chapterId}`,
-              classId: lastChapterData.class,
-              subjectId: lastChapterData.subjectId,
-              chapterId: lastChapterData.chapterId,
-              title: ch.titleEnglish || ch.titleHindi || `Chapter ${lastChapterData.chapterId}`,
-            }],
-          },
-        });
-        toast(medium === 'hi' ? 'अध्याय बुकमार्क किया गया।' : 'Chapter bookmarked.', 'ok');
-        setStatus('notesStatus', 'Chapter bookmarked to your account.', 'ok');
+        if (isCurrentlySaved) {
+          await api('/api/progress/sync', {
+            method: 'POST',
+            body: { removeBookmarks: [itemKey] },
+          });
+          bookmarkedKeys.delete(itemKey);
+          syncBookmarkBtnState();
+          toast(isHi ? 'बुकमार्क हटाया गया।' : 'Bookmark removed.', 'info');
+          setStatus('notesStatus', isHi ? 'बुकमार्क हटाया गया।' : 'Bookmark removed from your account.', 'ok');
+        } else {
+          await api('/api/progress/sync', {
+            method: 'POST',
+            body: {
+              bookmarks: [{
+                itemKey,
+                classId: lastChapterData.class,
+                subjectId: lastChapterData.subjectId,
+                chapterId: lastChapterData.chapterId,
+                title: ch.titleEnglish || ch.titleHindi || `Chapter ${lastChapterData.chapterId}`,
+              }],
+            },
+          });
+          bookmarkedKeys.add(itemKey);
+          syncBookmarkBtnState();
+          toast(isHi ? 'अध्याय बुकमार्क किया गया।' : 'Chapter bookmarked.', 'ok');
+          setStatus('notesStatus', isHi ? 'अध्याय आपके खाते में बुकमार्क किया गया।' : 'Chapter bookmarked to your account.', 'ok');
+        }
       } catch (err) {
         setStatus('notesStatus', err.message, 'error');
       }
@@ -1378,10 +1480,17 @@
     document.addEventListener('visibilitychange', saveContinuePositionNow);
 
     (async () => {
-      await refreshSubjectsForClass(urlSubj);
+      await Promise.all([
+        refreshSubjectsForClass(urlSubj),
+        refreshUserBookmarks(),
+      ]);
       await refreshChaptersAndTopics(urlCh || '1', urlTopic);
       await loadChapter();
     })();
+  }
+
+  if (document.readyState !== 'loading' && document.body?.dataset?.page === 'notes' && window.AbhyasApp) {
+    initNotes();
   }
 
   // ---------------- CBT Exam ----------------

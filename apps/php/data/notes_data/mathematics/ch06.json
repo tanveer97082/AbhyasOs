@@ -20,7 +20,8 @@
     {
       "term": "क्रांतिक बिंदु",
       "englishTerm": "Critical Point",
-      "definition": "वे बिंदु जहाँ f'(x) = 0 हो या f'(x) परिभाषित न हो।"
+      "definition": "वे बिंदु जहाँ f'(x) = 0 हो या f'(x) परिभाषित न हो।",
+      "definitionEn": "An interior point c of a function’s domain where either f'(c) = 0 or f'(c) is not differentiable."
     }
   ],
   "table": {

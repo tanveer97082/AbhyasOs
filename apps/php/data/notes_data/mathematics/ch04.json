@@ -21,7 +21,8 @@
     {
       "term": "सहखंडज आव्यूह",
       "englishTerm": "Adjoint of a Matrix",
-      "definition": "सहखंड (Cofactor) आव्यूह का परिवर्त (Transpose); A⁻¹ = (1/|A|)·adj(A)।"
+      "definition": "सहखंड (Cofactor) आव्यूह का परिवर्त (Transpose); A⁻¹ = (1/|A|)·adj(A)।",
+      "definitionEn": "The transpose of the matrix of cofactors of a square matrix A, used in A⁻¹ = (1/|A|)·adj(A)."
     }
   ],
   "table": {

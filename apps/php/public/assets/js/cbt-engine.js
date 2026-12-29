@@ -1,4 +1,8 @@
   function initCbt() {
+    const setupForm = document.getElementById('cbtSetupForm');
+    if (!setupForm || setupForm.dataset.cbtBound === '1') return;
+    setupForm.dataset.cbtBound = '1';
+
     let session = null;
     let currentIdx = 0;
     let answers = {};
@@ -23,7 +27,6 @@
     const palAside = document.getElementById('cbtPaletteAside');
     const palBackdrop = document.getElementById('cbtPalBackdrop');
     const palCloseBtn = document.getElementById('cbtPalCloseBtn');
-    const setupForm = document.getElementById('cbtSetupForm');
     const toggleSetupBtn = document.getElementById('cbtToggleSetupBtn');
     const workspace = document.getElementById('cbtWorkspace');
     const resultBox = document.getElementById('cbtResult');
@@ -237,12 +240,33 @@
     const cbtSubj = document.getElementById('cbtSubject');
     const cbtChapSel = document.getElementById('cbtChapter');
     const cbtChapIdsInput = document.querySelector('#cbtSetupForm input[name="chapterIds"]');
+    const cbtTopicsInput = document.querySelector('#cbtSetupForm input[name="topicIds"]');
     const cbtTier = document.querySelector('#cbtSetupForm select[name="tier"]');
     const cbtTeam = document.querySelector('#cbtSetupForm input[name="teamCode"]');
     if (cbtParams.get('class') && cbtClass && Array.from(cbtClass.options).some((o) => o.value === cbtParams.get('class'))) {
       cbtClass.value = cbtParams.get('class');
+    } else if (cbtClass) {
+      let syncedCls = document.getElementById('quickClassSwitcher')?.value || '';
+      if (!syncedCls) {
+        try {
+          syncedCls = localStorage.getItem('abhyas_selected_class')
+            || JSON.parse(localStorage.getItem('abhyas_php_profile') || 'null')?.studentClass
+            || '';
+        } catch { /* ignore */ }
+      }
+      if (syncedCls && Array.from(cbtClass.options).some((o) => o.value === syncedCls)) {
+        cbtClass.value = syncedCls;
+      }
     }
     const cbtUrlSubj = cbtParams.get('subject') || '';
+    const cbtUrlChapter = (cbtParams.get('chapter') || cbtParams.get('chapterIds') || '').trim();
+    const cbtUrlTopic = (cbtParams.get('topicId') || cbtParams.get('topicIds') || '').trim();
+    if (cbtChapIdsInput && cbtUrlChapter) {
+      cbtChapIdsInput.value = cbtUrlChapter;
+    }
+    if (cbtTopicsInput && cbtUrlTopic) {
+      cbtTopicsInput.value = cbtUrlTopic;
+    }
     if (cbtParams.get('tier') && cbtTier && Array.from(cbtTier.options).some((o) => o.value === cbtParams.get('tier'))) {
       cbtTier.value = cbtParams.get('tier');
     }
@@ -268,33 +292,54 @@
       }
     }
 
+    function applySubjectsToDropdown(list, preferredSubject = '') {
+      if (!cbtSubj || !Array.isArray(list) || list.length === 0) return;
+      const prev = preferredSubject || cbtSubj.value;
+      const isNeetJee = cbtClass?.value === 'neet_jee';
+      clear(cbtSubj);
+      for (const s of list) {
+        const isBareBseb12 = isNeetJee && /^(physics|chemistry|mathematics|biology)$/.test(String(s.i || ''));
+        const enName = isBareBseb12 && !String(s.e || '').includes('BSEB') ? `${s.e || s.h} (Class 12 · BSEB)` : (s.e || s.h || s.i);
+        const hiName = isBareBseb12 && !String(s.h || '').includes('BSEB') ? `${s.h || s.e} (कक्षा 12 · BSEB)` : (s.h || s.e || s.i);
+        const label = medium === 'hi' ? `${hiName} (${enName})` : enName;
+        cbtSubj.appendChild(el('option', { value: s.i, text: label }));
+      }
+      if (prev && Array.from(cbtSubj.options).some((o) => o.value === prev)) {
+        cbtSubj.value = prev;
+      } else if (cbtSubj.options.length > 0) {
+        cbtSubj.value = cbtSubj.options[0].value;
+      }
+    }
+
     async function refreshCbtSubjects(preferredSubject = '') {
       if (!cbtClass || !cbtSubj) return;
       if (subjectsAbort) subjectsAbort.abort();
       subjectsAbort = new AbortController();
+      const clsVal = cbtClass.value || 'class12';
+      const cacheKey = `abhyas_cbt_subj_cache:${clsVal}`;
       try {
-        const res = await api(`/api/subjects?class=${encodeURIComponent(cbtClass.value)}&compact=1&withChapters=1`, { signal: subjectsAbort.signal });
+        const res = await api(`/api/subjects?class=${encodeURIComponent(clsVal)}&compact=1&withChapters=1`, { signal: subjectsAbort.signal });
         cachedSubjects = res.subjects || [];
-        if (cachedSubjects.length > 0) {
-          const prev = preferredSubject || cbtSubj.value;
-          clear(cbtSubj);
-          for (const s of cachedSubjects) {
-            const label = medium === 'hi' ? `${s.h || s.e} (${s.e || s.i})` : `${s.e || s.h}`;
-            cbtSubj.appendChild(el('option', { value: s.i, text: label }));
-          }
-          if (prev && Array.from(cbtSubj.options).some((o) => o.value === prev)) {
-            cbtSubj.value = prev;
-          }
-        }
+        try { sessionStorage.setItem(cacheKey, JSON.stringify(cachedSubjects)); } catch { /* ignore */ }
+        applySubjectsToDropdown(cachedSubjects, preferredSubject);
         ctx().ensureUrduFontLoaded?.(cbtSubj.value);
-      } catch (_e) { /* keep existing options */ }
-      refreshCbtChapters();
+      } catch (err) {
+        if (err && err.name === 'AbortError') return;
+        try {
+          const cached = JSON.parse(sessionStorage.getItem(cacheKey) || '[]');
+          if (Array.isArray(cached) && cached.length > 0) {
+            cachedSubjects = cached;
+            applySubjectsToDropdown(cachedSubjects, preferredSubject);
+          }
+        } catch { /* ignore */ }
+      }
+      refreshCbtChapters((preferredSubject && preferredSubject === cbtUrlSubj && cbtUrlChapter) ? cbtUrlChapter.split(',')[0].trim() : '');
     }
 
     cbtClass?.addEventListener('change', () => refreshCbtSubjects());
     cbtSubj?.addEventListener('change', () => {
       ctx().ensureUrduFontLoaded?.(cbtSubj.value);
-      refreshCbtChapters();
+      refreshCbtChapters((preferredSubject && preferredSubject === cbtUrlSubj && cbtUrlChapter) ? cbtUrlChapter.split(',')[0].trim() : '');
       if (cbtChapIdsInput && cbtChapSel && cbtChapSel.value) {
         cbtChapIdsInput.value = cbtChapSel.value;
       }
@@ -418,6 +463,8 @@
       saveCbtState();
       renderQuestion();
       renderPalette();
+      setStatus('papersStatus', '');
+      setStatus('cbtPyqStatus', '');
       const status = document.getElementById('cbtStatus');
       if (status) {
         const isHi = medium === 'hi';
@@ -429,6 +476,7 @@
           : (isHi ? 'अतिथि पूर्वावलोकन सक्रिय। स्कोर सहेजने के लिए साइन इन करें।' : 'Guest preview active. Sign in to persist score.');
         setStatus('cbtStatus', msg + fallbackNote, 'ok');
       }
+      (activeBar || workspace)?.scrollIntoView?.({ behavior: 'smooth', block: 'start' });
     });
 
     function fmtTime(sec) {
@@ -437,8 +485,74 @@
       return `${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
     }
 
-    // ---------------- CBT auto-save / resume (localStorage) ----------------
-    // ---------------- CBT auto-save / resume (lightweight localStorage) ----------------
+    // ---------------- CBT auto-save / resume (localStorage + sessionStorage + IndexedDB fallback) ----------------
+    const CBT_IDB_NAME = 'abhyasos_cbt_db';
+    const CBT_IDB_STORE = 'cbt_state';
+
+    function openCbtIdb() {
+      return new Promise((resolve, reject) => {
+        if (typeof indexedDB === 'undefined') { reject(new Error('No IndexedDB')); return; }
+        try {
+          const req = indexedDB.open(CBT_IDB_NAME, 1);
+          req.onupgradeneeded = () => {
+            const db = req.result;
+            if (!db.objectStoreNames.contains(CBT_IDB_STORE)) {
+              db.createObjectStore(CBT_IDB_STORE);
+            }
+          };
+          req.onsuccess = () => resolve(req.result);
+          req.onerror = () => reject(req.error || new Error('IDB open failed'));
+        } catch (err) {
+          reject(err);
+        }
+      });
+    }
+
+    async function cbtIdbPut(key, value) {
+      try {
+        const db = await openCbtIdb();
+        await new Promise((resolve, reject) => {
+          const tx = db.transaction(CBT_IDB_STORE, 'readwrite');
+          tx.objectStore(CBT_IDB_STORE).put(value, key);
+          tx.oncomplete = () => resolve(true);
+          tx.onerror = () => reject(tx.error);
+        });
+        db.close();
+        return true;
+      } catch {
+        return false;
+      }
+    }
+
+    async function cbtIdbGet(key) {
+      try {
+        const db = await openCbtIdb();
+        const val = await new Promise((resolve, reject) => {
+          const tx = db.transaction(CBT_IDB_STORE, 'readonly');
+          const req = tx.objectStore(CBT_IDB_STORE).get(key);
+          req.onsuccess = () => resolve(req.result ?? null);
+          req.onerror = () => reject(req.error);
+        });
+        db.close();
+        return val;
+      } catch {
+        return null;
+      }
+    }
+
+    async function cbtIdbDelete(key) {
+      try {
+        const db = await openCbtIdb();
+        await new Promise((resolve) => {
+          const tx = db.transaction(CBT_IDB_STORE, 'readwrite');
+          tx.objectStore(CBT_IDB_STORE).delete(key);
+          tx.oncomplete = () => resolve(true);
+          tx.onerror = () => resolve(false);
+        });
+        db.close();
+      } catch { /* ignore */ }
+    }
+
     function cbtStorageKey(attemptId) {
       return `abhyas_cbt_${attemptId}`;
     }
@@ -451,50 +565,106 @@
       return Boolean(err && (err.name === 'QuotaExceededError' || err.name === 'NS_ERROR_DOM_QUOTA_REACHED' || err.code === 22));
     }
 
-    function pruneExpiredCbtStorage() {
+    function pruneExpiredCbtStorage(keepAttemptId = '', aggressive = false) {
       const now = Date.now();
-      try {
-        const toRemove = [];
-        for (let i = 0; i < localStorage.length; i++) {
-          const k = localStorage.key(i);
-          if (!k || !k.startsWith('abhyas_cbt_')) continue;
-          try {
-            const parsed = JSON.parse(localStorage.getItem(k) || 'null');
-            const ts = parsed && (parsed.updatedAt || parsed.createdAt);
-            if (!parsed || (ts && (now - ts) > CBT_TTL_MS)) {
+      const keepKeys = keepAttemptId
+        ? new Set([cbtStorageKey(keepAttemptId), cbtQuestionsKey(keepAttemptId), ACTIVE_CBT_KEY])
+        : new Set([ACTIVE_CBT_KEY]);
+      for (const store of [(() => { try { return localStorage; } catch { return null; } })(), (() => { try { return sessionStorage; } catch { return null; } })()]) {
+        if (!store) continue;
+        try {
+          const toRemove = [];
+          for (let i = 0; i < store.length; i++) {
+            const k = store.key(i);
+            if (!k) continue;
+            if (k.startsWith('abhyas_cbt_') && !keepKeys.has(k)) {
+              if (keepAttemptId || aggressive) {
+                toRemove.push(k);
+                continue;
+              }
+              try {
+                const parsed = JSON.parse(store.getItem(k) || 'null');
+                const ts = parsed && (parsed.updatedAt || parsed.createdAt);
+                if (!parsed || (ts && (now - ts) > CBT_TTL_MS)) {
+                  toRemove.push(k);
+                }
+              } catch {
+                toRemove.push(k);
+              }
+            } else if (aggressive && (k.startsWith('abhyas_rev_cache:') || k.startsWith('abhyas_rev_subjects:') || k.startsWith('abhyas_cbt_subj_cache:'))) {
               toRemove.push(k);
             }
-          } catch {
-            toRemove.push(k);
           }
-        }
-        for (const k of toRemove) localStorage.removeItem(k);
-      } catch { /* ignore */ }
+          for (const k of toRemove) store.removeItem(k);
+        } catch { /* ignore */ }
+      }
     }
 
-    function writeStorageWithPrune(key, jsonStr) {
+    function writeStorageWithPrune(key, jsonStr, attemptId = '') {
+      let savedLocal = false;
       try {
         localStorage.setItem(key, jsonStr);
-        return true;
+        savedLocal = true;
       } catch (err) {
         if (isQuotaExceeded(err)) {
-          pruneExpiredCbtStorage();
+          pruneExpiredCbtStorage(attemptId, true);
           try {
             localStorage.setItem(key, jsonStr);
-            return true;
-          } catch (err2) {
-            if (isQuotaExceeded(err2) && !quotaToastShown) {
-              quotaToastShown = true;
-              ctx().toast?.(medium === 'hi' ? 'ब्राउज़र स्टोरेज भर गया है — स्थानीय ऑटो-सेव सीमित है।' : 'Browser storage full — CBT auto-save is limited.', 'error');
-            }
+            savedLocal = true;
+          } catch (_err2) {
+            savedLocal = false;
           }
         }
-        return false;
       }
+      if (savedLocal) return true;
+
+      // Fallback 1: sessionStorage (separate per-tab quota)
+      let savedSession = false;
+      try {
+        sessionStorage.setItem(key, jsonStr);
+        savedSession = true;
+      } catch (err) {
+        if (isQuotaExceeded(err)) {
+          pruneExpiredCbtStorage(attemptId, true);
+          try {
+            sessionStorage.setItem(key, jsonStr);
+            savedSession = true;
+          } catch { /* try IDB */ }
+        }
+      }
+
+      // Fallback 2: IndexedDB (large persistent async storage)
+      cbtIdbPut(key, jsonStr).then((okIdb) => {
+        if (!okIdb && !savedSession && !quotaToastShown) {
+          quotaToastShown = true;
+          ctx().toast?.(medium === 'hi' ? 'ब्राउज़र स्टोरेज भर गया है — स्थानीय ऑटो-सेव सीमित है।' : 'Browser storage full — CBT auto-save is limited.', 'error');
+        }
+      });
+      return savedSession;
+    }
+
+    function readRawStorageItem(key) {
+      try {
+        const v = localStorage.getItem(key);
+        if (v !== null) return v;
+      } catch { /* ignore */ }
+      try {
+        const s = sessionStorage.getItem(key);
+        if (s !== null) return s;
+      } catch { /* ignore */ }
+      return null;
+    }
+
+    async function readRawStorageItemAsync(key) {
+      const syncVal = readRawStorageItem(key);
+      if (syncVal !== null) return syncVal;
+      const idbVal = await cbtIdbGet(key);
+      return typeof idbVal === 'string' ? idbVal : (idbVal ? JSON.stringify(idbVal) : null);
     }
 
     function saveCbtQuestionsOnce(sess) {
       if (!sess || !sess.attemptId || !Array.isArray(sess.questions)) return;
+      pruneExpiredCbtStorage(sess.attemptId, false);
       const metaPayload = {
         attemptId: sess.attemptId,
         questions: sess.questions,
@@ -510,7 +680,7 @@
         totalMarks: sess.totalMarks || null,
         createdAt: Date.now(),
       };
-      writeStorageWithPrune(cbtQuestionsKey(sess.attemptId), JSON.stringify(metaPayload));
+      writeStorageWithPrune(cbtQuestionsKey(sess.attemptId), JSON.stringify(metaPayload), sess.attemptId);
     }
 
     function saveCbtState() {
@@ -529,8 +699,8 @@
         remainingSec,
         updatedAt: now,
       };
-      writeStorageWithPrune(cbtStorageKey(session.attemptId), JSON.stringify(lightState));
-      writeStorageWithPrune(ACTIVE_CBT_KEY, JSON.stringify({ attemptId: session.attemptId, updatedAt: now }));
+      writeStorageWithPrune(cbtStorageKey(session.attemptId), JSON.stringify(lightState), session.attemptId);
+      writeStorageWithPrune(ACTIVE_CBT_KEY, JSON.stringify({ attemptId: session.attemptId, updatedAt: now }), session.attemptId);
     }
 
     function scheduleSaveCbtState() {
@@ -541,14 +711,14 @@
       }, 400);
     }
 
-    function loadCbtState(attemptId) {
+    async function loadCbtStateAsync(attemptId) {
       try {
-        const raw = localStorage.getItem(cbtStorageKey(attemptId));
+        const raw = await readRawStorageItemAsync(cbtStorageKey(attemptId));
         if (!raw) return null;
         const payload = JSON.parse(raw);
         if (!payload || payload.attemptId !== attemptId) return null;
         if (!Array.isArray(payload.questions)) {
-          const qRaw = localStorage.getItem(cbtQuestionsKey(attemptId));
+          const qRaw = await readRawStorageItemAsync(cbtQuestionsKey(attemptId));
           if (qRaw) {
             const qMeta = JSON.parse(qRaw);
             if (qMeta && qMeta.attemptId === attemptId) {
@@ -577,13 +747,21 @@
         clearTimeout(saveStateTimer);
         saveStateTimer = null;
       }
-      try {
-        if (attemptId) {
-          localStorage.removeItem(cbtStorageKey(attemptId));
-          localStorage.removeItem(cbtQuestionsKey(attemptId));
-        }
-        localStorage.removeItem(ACTIVE_CBT_KEY);
-      } catch { /* ignore */ }
+      for (const store of [(() => { try { return localStorage; } catch { return null; } })(), (() => { try { return sessionStorage; } catch { return null; } })()]) {
+        if (!store) continue;
+        try {
+          if (attemptId) {
+            store.removeItem(cbtStorageKey(attemptId));
+            store.removeItem(cbtQuestionsKey(attemptId));
+          }
+          store.removeItem(ACTIVE_CBT_KEY);
+        } catch { /* ignore */ }
+      }
+      if (attemptId) {
+        cbtIdbDelete(cbtStorageKey(attemptId));
+        cbtIdbDelete(cbtQuestionsKey(attemptId));
+      }
+      cbtIdbDelete(ACTIVE_CBT_KEY);
     }
 
     /**
@@ -592,7 +770,7 @@
      * Returns true if resumed; false if starting fresh (and clears stale state).
      */
     async function maybeResumeSaved(sess) {
-      const saved = loadCbtState(sess.attemptId);
+      const saved = await loadCbtStateAsync(sess.attemptId);
       if (!saved) return false;
       const answeredCount = Array.isArray(saved.answers) ? saved.answers.length : Object.keys(saved.answers || {}).length;
       const isHi = medium === 'hi';
@@ -626,14 +804,15 @@
       if (session || ctx().getPendingPaperSession?.()) return;
       let activeRef = null;
       try {
-        activeRef = JSON.parse(localStorage.getItem(ACTIVE_CBT_KEY) || 'null');
+        const rawActive = await readRawStorageItemAsync(ACTIVE_CBT_KEY);
+        activeRef = JSON.parse(rawActive || 'null');
       } catch { activeRef = null; }
       if (!activeRef || !activeRef.attemptId) return;
       if (activeRef.updatedAt && (Date.now() - activeRef.updatedAt) > CBT_TTL_MS) {
         clearCbtState(activeRef.attemptId);
         return;
       }
-      const saved = Array.isArray(activeRef.questions) ? activeRef : loadCbtState(activeRef.attemptId);
+      const saved = Array.isArray(activeRef.questions) ? activeRef : await loadCbtStateAsync(activeRef.attemptId);
       if (!saved || !saved.attemptId || !Array.isArray(saved.questions) || saved.questions.length === 0) return;
       // Ignore sessions older than 24 hours
       if (saved.updatedAt && (Date.now() - saved.updatedAt) > CBT_TTL_MS) {
@@ -1107,6 +1286,8 @@
         renderQuestion();
         renderPalette();
         const activeNowHi = medium === 'hi';
+        setStatus('papersStatus', '');
+        setStatus('cbtPyqStatus', '');
         setStatus('cbtStatus', session.persisted
           ? (activeNowHi ? 'लाइव टेस्ट सक्रिय (सर्वर द्वारा स्कोर किया जाएगा)।' : 'Live test active (server-scored).')
           : (activeNowHi ? 'अतिथि पूर्वावलोकन सक्रिय। स्कोर सहेजने के लिए साइन इन करें।' : 'Guest preview active. Sign in to persist score.'), 'ok');
@@ -1303,6 +1484,7 @@
                     method: 'POST',
                     body: { paperId: p.id, lang },
                   });
+                  setStatus('papersStatus', '');
                   ctx().setPendingPaperSession(res);
                   window.dispatchEvent(new CustomEvent('abhyas:paper-session'));
                 } catch (err) {
@@ -1518,5 +1700,9 @@
     ta.remove();
     if (ok) toast(successMsg, 'ok');
     return ok;
+  }
+
+  if (document.readyState !== 'loading' && document.body?.dataset?.page === 'cbt' && window.AbhyasApp) {
+    initCbt();
   }
 

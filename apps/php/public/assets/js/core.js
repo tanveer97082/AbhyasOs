@@ -6,6 +6,15 @@
 let authToken = null;
 let csrfToken = document.querySelector('meta[name="csrf-token"]')?.getAttribute('content') || null;
 let currentUser = null;
+try {
+  const ssrSeedRaw = document.body?.dataset?.ssrUser;
+  if (ssrSeedRaw) {
+    const parsedSeed = JSON.parse(ssrSeedRaw);
+    if (parsedSeed && typeof parsedSeed === 'object' && parsedSeed.id) {
+      currentUser = parsedSeed;
+    }
+  }
+} catch { /* ignore */ }
 let medium = 'en';
 try { medium = localStorage.getItem('abhyas_lang') === 'hi' ? 'hi' : 'en'; } catch { /* ignore */ }
 
@@ -68,7 +77,7 @@ try {
 
 const I18N = {
   en: {
-    nav: { dashboard: 'Dashboard', notes: 'Notes', flashcards: 'Flashcards', revision: 'Revision', cbt: 'CBT', community: 'Community', analytics: 'Analytics', feeds: 'Feeds', team: 'Team', syllabus: 'Syllabus', leaderboard: 'Leaderboard', 'ai-class': 'AI Online Class', settings: 'Settings', print: 'Print Studio', admin: 'Admin' },
+    nav: { dashboard: 'Dashboard', notes: 'Notes', flashcards: 'Flashcards', revision: 'Revision', cbt: 'CBT', community: 'Community', analytics: 'Analytics', feeds: 'Feeds', bookmarks: 'Saved Bookmarks', team: 'Team', syllabus: 'Syllabus', leaderboard: 'Leaderboard', 'ai-class': 'AI Online Class', settings: 'Settings', print: 'Print Studio', admin: 'Admin' },
     bottom: { dashboard: 'Dashboard', notes: 'Notes & Ebooks', revision: 'Revision', cbt: 'CBT / Tests', community: 'Community' },
     signIn: 'Sign In', signOut: 'Sign Out', guest: 'Guest session',
     langBtn: 'EN → हिं',
@@ -77,7 +86,7 @@ const I18N = {
     heroEyebrow: 'AbhyasOS · Bilingual Study Portal',
     heroTitle: 'Focused Study, Topic-Scoped Practice & Timed CBT Mocks',
     heroLead: 'Browse bilingual Class 6–12 BSEB & CBSE notes, practice only the MCQs tied to your current topic and exam tier, and run shared team mock tests with server-side scoring.',
-    heroNotes: 'Open Notes Reader', heroCbt: 'Start CBT Exam', heroTeam: 'Join Team Hub',
+    heroNotes: 'Open Notes Reader', heroCbt: 'Start CBT Exam', heroTeam: 'Join Team Hub', heroAiClass: 'AI Online Class',
     browseSubjects: 'Browse Subjects', quickRevision: 'Quick Revision', recentCbt: 'Recent CBT Attempts',
     continueLearning: 'Continue Learning', openNotes: 'Open Notes Reader',
     continueEmpty: 'No recent chapter. Start reading from Notes.', resumeChapter: 'Resume Chapter',
@@ -152,7 +161,7 @@ const I18N = {
     tblSubject: 'Subject', tblTier: 'Tier', tblScore: 'Score', tblAccuracy: 'Accuracy', tblDate: 'Date',
   },
   hi: {
-    nav: { dashboard: 'डैशबोर्ड', notes: 'नोट्स', flashcards: 'फ़्लैशकार्ड', revision: 'रिवीज़न', cbt: 'CBT टेस्ट', community: 'कम्युनिटी', analytics: 'एनालिटिक्स', feeds: 'सूचनाएँ', team: 'टीम हब', syllabus: 'पाठ्यक्रम', leaderboard: 'लीडरबोर्ड', 'ai-class': 'AI ऑनलाइन क्लास', settings: 'सेटिंग्स', print: 'प्रिंट स्टूडियो', admin: 'एडमिन' },
+    nav: { dashboard: 'डैशबोर्ड', notes: 'नोट्स', flashcards: 'फ़्लैशकार्ड', revision: 'रिवीज़न', cbt: 'CBT टेस्ट', community: 'कम्युनिटी', analytics: 'एनालिटिक्स', feeds: 'सूचनाएँ', bookmarks: 'सहेजे गए बुकमार्क', team: 'टीम हब', syllabus: 'पाठ्यक्रम', leaderboard: 'लीडरबोर्ड', 'ai-class': 'AI ऑनलाइन क्लास', settings: 'सेटिंग्स', print: 'प्रिंट स्टूडियो', admin: 'एडमिन' },
     bottom: { dashboard: 'डैशबोर्ड', notes: 'नोट्स व ई-बुक', revision: 'रिवीज़न', cbt: 'CBT / टेस्ट', community: 'कम्युनिटी' },
     signIn: 'लॉग इन', signOut: 'लॉग आउट', guest: 'अतिथि सत्र',
     langBtn: 'हिं → EN',
@@ -161,7 +170,7 @@ const I18N = {
     heroEyebrow: 'AbhyasOS · द्विभाषी अध्ययन पोर्टल',
     heroTitle: 'केंद्रित अध्ययन, टॉपिक-आधारित अभ्यास और CBT मॉक टेस्ट',
     heroLead: 'कक्षा 6–12 BSEB व CBSE के हिंदी/अंग्रेज़ी नोट्स पढ़ें, केवल चुने हुए टॉपिक और परीक्षा स्तर के प्रश्न हल करें, और सर्वर-आधारित स्कोरिंग के साथ टीम टेस्ट दें।',
-    heroNotes: 'नोट्स रीडर खोलें', heroCbt: 'CBT टेस्ट शुरू करें', heroTeam: 'टीम हब से जुड़ें',
+    heroNotes: 'नोट्स रीडर खोलें', heroCbt: 'CBT टेस्ट शुरू करें', heroTeam: 'टीम हब से जुड़ें', heroAiClass: 'AI ऑनलाइन क्लास',
     browseSubjects: 'विषय देखें', quickRevision: 'त्वरित रिवीज़न', recentCbt: 'हाल के CBT प्रयास',
     continueLearning: 'अध्ययन जारी रखें', openNotes: 'नोट्स रीडर खोलें',
     continueEmpty: 'कोई हालिया अध्याय नहीं। नोट्स से पढ़ना शुरू करें।', resumeChapter: 'अध्याय फिर शुरू करें',
@@ -236,6 +245,34 @@ const I18N = {
     tblSubject: 'विषय', tblTier: 'स्तर', tblScore: 'स्कोर', tblAccuracy: 'सटीकता', tblDate: 'दिनांक',
   },
 };
+
+const HTML_NAMED_ENTITIES = {
+  amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ',
+  ndash: '–', mdash: '—', lsquo: '‘', rsquo: '’', ldquo: '“', rdquo: '”',
+  hellip: '…', bull: '•', middot: '·', copy: '©', reg: '®', trade: '™',
+};
+
+function decodeHtmlEntities(raw) {
+  let str = String(raw || '');
+  if (!str || !str.includes('&')) return str;
+  for (let pass = 0; pass < 3; pass++) {
+    const next = str.replace(/&(#x[0-9a-f]+|#\d+|[a-z]+);/gi, (full, ent) => {
+      const lower = ent.toLowerCase();
+      if (lower.startsWith('#x')) {
+        const cp = parseInt(lower.slice(2), 16);
+        return Number.isFinite(cp) && cp > 0 && cp <= 0x10ffff ? String.fromCodePoint(cp) : full;
+      }
+      if (lower.startsWith('#')) {
+        const cp = parseInt(lower.slice(1), 10);
+        return Number.isFinite(cp) && cp > 0 && cp <= 0x10ffff ? String.fromCodePoint(cp) : full;
+      }
+      return HTML_NAMED_ENTITIES[lower] || full;
+    });
+    if (next === str) break;
+    str = next;
+  }
+  return str.replace(/\u00A0/g, ' ');
+}
 
 function tr(key) {
   return (I18N[medium] && I18N[medium][key]) || I18N.en[key] || key;
@@ -671,10 +708,6 @@ function applyGlobalLang() {
     if (ey) ey.textContent = tr('heroEyebrow');
     if (h1) h1.textContent = tr('heroTitle');
     if (ld) ld.textContent = tr('heroLead');
-    const ctas = document.querySelectorAll('.hero .actions a');
-    if (ctas[0]) ctas[0].textContent = tr('heroNotes');
-    if (ctas[1]) ctas[1].textContent = tr('heroCbt');
-    if (ctas[2]) ctas[2].textContent = tr('heroTeam');
     const heads = document.querySelectorAll('.section-head h2');
     if (heads[0]) heads[0].textContent = tr('browseSubjects');
     if (heads[1]) heads[1].textContent = tr('quickRevision');
@@ -736,24 +769,44 @@ async function api(path, options = {}) {
   return data;
 }
 
+function formatRoleLabel(role, isHi = medium === 'hi') {
+  const r = String(role || 'student').toLowerCase().trim();
+  const map = {
+    super_admin: isHi ? 'सुपर एडमिन' : 'Super Admin',
+    content_admin: isHi ? 'कंटेंट एडमिन' : 'Content Admin',
+    moderator: isHi ? 'मॉडरेटर' : 'Moderator',
+    teacher: isHi ? 'शिक्षक' : 'Teacher',
+    reviewer: isHi ? 'समीक्षक' : 'Reviewer',
+    support: isHi ? 'सहायता' : 'Support',
+    analyst: isHi ? 'विश्लेषक' : 'Analyst',
+    topper: isHi ? 'टॉपर' : 'Topper',
+    guest: isHi ? 'अतिथि' : 'Guest',
+    student: isHi ? 'छात्र' : 'Student',
+  };
+  return map[r] || r.replace(/_/g, ' ').replace(/\b\w/g, (c) => c.toUpperCase());
+}
+
 function updateSessionUi() {
   const indicator = document.getElementById('sessionIndicator');
   const authBtn = document.getElementById('authBtn');
   const drawerName = document.getElementById('drawerStudentName');
   const drawerMeta = document.getElementById('drawerStudentMeta');
   const drawerAvatar = document.getElementById('drawerAvatar');
-  const activeTrack = document.getElementById('dashClassFilter')?.value
-    || document.getElementById('quickClassSwitcher')?.value
+  const activeTrack = document.getElementById('quickClassSwitcher')?.value
+    || (typeof readSelectedClass === 'function' ? readSelectedClass() : '')
+    || document.body?.dataset?.ssrClass
+    || document.getElementById('dashClassFilter')?.value
     || (typeof readProfile === 'function' ? readProfile()?.studentClass : '')
     || '';
 
   if (currentUser) {
-    const userTrack = currentUser.student_class || activeTrack || 'class12';
+    const userTrack = activeTrack || currentUser.student_class || 'class12';
     const trackLabel = (typeof getClassLabel === 'function' ? getClassLabel(userTrack) : userTrack);
-    if (indicator) indicator.textContent = `${currentUser.name} (${currentUser.role})`;
+    const roleLabel = formatRoleLabel(currentUser.role);
+    if (indicator) indicator.textContent = `${currentUser.name} (${roleLabel})`;
     if (authBtn) authBtn.textContent = tr('signOut');
     if (drawerName) drawerName.textContent = currentUser.name;
-    if (drawerMeta) drawerMeta.textContent = `${trackLabel} · ${currentUser.role}`;
+    if (drawerMeta) drawerMeta.textContent = `${trackLabel} · ${roleLabel}`;
     if (drawerAvatar) {
       clear(drawerAvatar);
       drawerAvatar.appendChild(el('span', { class: 'avatar-badge', style: 'background:var(--brand-soft);color:var(--brand);', text: String(currentUser.name || 'A').trim().charAt(0).toUpperCase() || 'A' }));
@@ -820,7 +873,7 @@ function updateSessionUi() {
   });
 
   if (typeof updateDashWelcome === 'function') {
-    updateDashWelcome(currentUser?.student_class || activeTrack);
+    updateDashWelcome(activeTrack || currentUser?.student_class);
   }
   enforceGuestGate();
 }
@@ -986,7 +1039,9 @@ async function completeFirebaseLogin(payload) {
   authToken = res.token || null;
   currentUser = res.user || null;
   if (currentUser?.student_class && typeof applyClassSelection === 'function') {
-    applyClassSelection(currentUser.student_class);
+    try { localStorage.setItem('abhyas_class_uid', String(currentUser.id || '')); } catch { /* ignore */ }
+    if (typeof saveSelectedClass === 'function') saveSelectedClass(currentUser.student_class);
+    applyClassSelection(currentUser.student_class, 'authLogin');
   }
   updateSessionUi();
   closeAuthModal();
@@ -1243,6 +1298,7 @@ function initChrome() {
         authToken = null;
         syncCsrfToken(null);
         currentUser = null;
+        try { localStorage.removeItem('abhyas_class_uid'); } catch { /* ignore */ }
         updateSessionUi();
         toast(medium === 'hi' ? 'सफलतापूर्वक लॉग आउट हुए।' : 'Signed out.', 'info');
         window.dispatchEvent(new CustomEvent('abhyas:auth', { detail: { user: null } }));
@@ -1430,7 +1486,9 @@ function initChrome() {
       authToken = res.token || null;
       currentUser = res.user || null;
       if (currentUser?.student_class && typeof applyClassSelection === 'function') {
-        applyClassSelection(currentUser.student_class);
+        try { localStorage.setItem('abhyas_class_uid', String(currentUser.id || '')); } catch { /* ignore */ }
+        if (typeof saveSelectedClass === 'function') saveSelectedClass(currentUser.student_class);
+        applyClassSelection(currentUser.student_class, 'authLogin');
       }
       updateSessionUi();
       closeAuthModal();
@@ -1491,6 +1549,7 @@ window.AbhyasApp = {
   ensureKatexLoaded,
   ensureUrduFontLoaded,
   containsMathSyntax,
+  decodeHtmlEntities,
   sanitizeHtmlToFragment,
   getLang: () => medium,
   getCsrfToken: () => csrfToken,
@@ -1557,6 +1616,7 @@ async function hydrateApkCards() {
 
 // ---------------- Onboarding & Global Class Switcher ----------------
 const PROFILE_KEY = 'abhyas_php_profile';
+const SELECTED_CLASS_KEY = 'abhyas_selected_class';
 const SETUP_SKIPPED_KEY = 'abhyas_setup_skipped';
 const CLASS_LABELS = {
   class6: 'Class 6',
@@ -1610,14 +1670,58 @@ function saveProfile(profile) {
   } catch (_e) { /* ignore */ }
 }
 
+function readSelectedClass() {
+  if (currentUser?.id && currentUser?.student_class && CLASS_LABELS[currentUser.student_class]) {
+    try {
+      const uidOwner = localStorage.getItem('abhyas_class_uid') || '';
+      if (uidOwner && uidOwner !== String(currentUser.id)) {
+        // Stale guest/other-user class stored in localStorage: prefer logged-in user's profile class
+        saveSelectedClass(currentUser.student_class);
+        return currentUser.student_class;
+      }
+    } catch (_e) { /* ignore */ }
+  }
+  try {
+    const val = localStorage.getItem(SELECTED_CLASS_KEY);
+    if (val && CLASS_LABELS[val]) return val;
+  } catch (_e) { /* ignore */ }
+  if (currentUser?.student_class && CLASS_LABELS[currentUser.student_class]) {
+    return currentUser.student_class;
+  }
+  const ssrCls = document.body?.dataset?.ssrClass;
+  if (ssrCls && CLASS_LABELS[ssrCls]) return ssrCls;
+  const p = readProfile();
+  return (p && CLASS_LABELS[p.studentClass]) ? p.studentClass : '';
+}
+
+function saveSelectedClass(track) {
+  if (!CLASS_LABELS[track]) return;
+  try {
+    localStorage.setItem(SELECTED_CLASS_KEY, track);
+    localStorage.setItem('abhyas_class_uid', currentUser?.id ? String(currentUser.id) : 'guest');
+  } catch (_e) { /* ignore */ }
+}
+
+function hasExplicitClassSelection() {
+  try {
+    if (currentUser?.id) {
+      const uidOwner = localStorage.getItem('abhyas_class_uid') || '';
+      if (uidOwner !== String(currentUser.id)) return false;
+    }
+    if (localStorage.getItem(SELECTED_CLASS_KEY)) return true;
+  } catch (_e) { /* ignore */ }
+  return Boolean(!currentUser && readProfile()?.studentClass);
+}
+
 function updateDashWelcome(trackOverride) {
   const welcome = document.getElementById('dashWelcomeName');
   if (!welcome) return;
   const profile = readProfile();
   const track = trackOverride
-    || (currentUser && currentUser.student_class)
-    || document.getElementById('dashClassFilter')?.value
     || document.getElementById('quickClassSwitcher')?.value
+    || readSelectedClass()
+    || document.getElementById('dashClassFilter')?.value
+    || (currentUser && currentUser.student_class)
     || profile?.studentClass
     || '';
   const classText = track ? getClassLabel(track) : '';
@@ -1634,21 +1738,38 @@ function applyClassSelection(track, sourceId = '') {
   isSyncingClass = true;
   try {
     const apiClass = CLASS_LABELS[track] ? track : 'class12';
+    const urlClassParam = (() => {
+      try { return new URLSearchParams(window.location.search).get('class') || ''; } catch { return ''; }
+    })();
+    const allowOverrideUrlClass = sourceId === 'quickClassSwitcher' || sourceId === 'authLogin' || sourceId === 'setupWizard';
+
     const switcher = document.getElementById('quickClassSwitcher');
     if (switcher && sourceId !== 'quickClassSwitcher' && Array.from(switcher.options).some((o) => o.value === apiClass)) {
       switcher.value = apiClass;
     }
 
-    for (const id of ['dashClassFilter', 'notesClass', 'cbtClass', 'fcClass', 'syllabusClassFilter', 'printClass', 'aiClassSelect']) {
+    const targetIds = new Set([
+      'dashClassFilter', 'notesClass', 'cbtClass', 'fcClass',
+      'revClass', 'teamCreateClass', 'syllabusClassFilter',
+      'printClass', 'aiClassSelect', 'newGroupClass',
+    ]);
+    document.querySelectorAll('[data-class-sync]').forEach((node) => {
+      if (node.id) targetIds.add(node.id);
+    });
+
+    for (const id of targetIds) {
       if (id === sourceId) continue;
+      if (urlClassParam && CLASS_LABELS[urlClassParam] && !allowOverrideUrlClass && id !== 'dashClassFilter') continue;
       const sel = document.getElementById(id);
       if (!sel) continue;
-      if (Array.from(sel.options).some((o) => o.value === apiClass)) {
+      if (Array.from(sel.options).some((o) => o.value === apiClass) && sel.value !== apiClass) {
         sel.value = apiClass;
         sel.dispatchEvent(new CustomEvent('change', { detail: { fromSync: true } }));
       }
     }
     updateDashWelcome(apiClass);
+    if (typeof updateSessionUi === 'function') updateSessionUi();
+    window.dispatchEvent(new CustomEvent('abhyas:class', { detail: { classId: apiClass, sourceId } }));
   } finally {
     isSyncingClass = false;
   }
@@ -1698,10 +1819,10 @@ function initOnboardingAndSwitcher() {
   if (switcher && switcher.dataset.bound === '1') return;
   if (switcher) switcher.dataset.bound = '1';
 
-  const profile = readProfile();
-  updateDashWelcome(currentUser?.student_class || profile?.studentClass);
-  if (profile && !(currentUser || authToken)) {
-    applyClassSelection(profile.studentClass);
+  const initialClass = readSelectedClass() || currentUser?.student_class || document.body?.dataset?.ssrClass || switcher?.value || 'class12';
+  updateDashWelcome(initialClass);
+  if (initialClass) {
+    applyClassSelection(initialClass);
   }
 
   skipBtn?.addEventListener('click', () => closeSetupWizard(true));
@@ -1716,9 +1837,10 @@ function initOnboardingAndSwitcher() {
     const name = String(fd.get('studentName') || '').trim();
     const studentClass = String(fd.get('studentClass') || 'class12');
     saveProfile({ name, studentClass });
+    saveSelectedClass(studentClass);
     try { localStorage.setItem(SETUP_SKIPPED_KEY, '1'); } catch (_e) { /* ignore */ }
     closeSetupWizard(false);
-    applyClassSelection(studentClass);
+    applyClassSelection(studentClass, 'setupWizard');
     if (typeof updateSessionUi === 'function') updateSessionUi();
   });
 
@@ -1726,9 +1848,25 @@ function initOnboardingAndSwitcher() {
     const next = switcher.value;
     const cur = readProfile() || { name: '', studentClass: next };
     saveProfile({ name: cur.name, studentClass: next });
+    saveSelectedClass(next);
     applyClassSelection(next, 'quickClassSwitcher');
     if (typeof updateSessionUi === 'function') updateSessionUi();
   });
+
+  for (const syncId of ['notesClass', 'cbtClass', 'fcClass', 'revClass', 'teamCreateClass', 'syllabusClassFilter', 'printClass', 'aiClassSelect']) {
+    const sel = document.getElementById(syncId);
+    if (!sel || sel.dataset.globalSyncBound === '1') continue;
+    sel.dataset.globalSyncBound = '1';
+    sel.addEventListener('change', (e) => {
+      if (e?.detail?.fromSync) return;
+      const next = sel.value;
+      if (!CLASS_LABELS[next]) return;
+      const cur = readProfile() || { name: '', studentClass: next };
+      saveProfile({ name: cur.name, studentClass: next });
+      saveSelectedClass(next);
+      applyClassSelection(next, syncId);
+    });
+  }
 
   window.addEventListener('abhyas:auth', () => {
     if (currentUser && wizardModal && !wizardModal.hidden) {
@@ -1765,12 +1903,16 @@ async function initDashboard() {
       }
       for (const s of list) {
         const chaptersCount = typeof s.chapterCount === 'number' ? s.chapterCount : (Array.isArray(s.c) ? s.c.length : 0);
+        const isBareBseb12 = classSel.value === 'neet_jee' && /^(physics|chemistry|mathematics|biology)$/.test(String(s.i || ''));
+        const enTitle = isBareBseb12 && !String(s.e || '').includes('BSEB') ? `${s.e || s.h} (Class 12 · BSEB)` : (s.e || s.h);
+        const hiTitle = isBareBseb12 && !String(s.h || '').includes('BSEB') ? `${s.h || s.e} (कक्षा 12 · BSEB)` : (s.h || s.e);
+        const badgeText = isBareBseb12 ? `${s.s || s.i} · BSEB 12` : (s.s || s.i);
         const card = el(
           'div',
           { class: 'card subject-card' },
-          el('span', { class: 'badge', text: s.s || s.i }),
-          el('h3', { text: medium === 'hi' ? (s.h || s.e) : (s.e || s.h) }),
-          el('p', { class: 'muted', text: `${chaptersCount} ${tr('chaptersLabel')} · ${medium === 'hi' ? (s.e || '') : (s.h || '')}` }),
+          el('span', { class: 'badge', text: badgeText }),
+          el('h3', { text: medium === 'hi' ? hiTitle : enTitle }),
+          el('p', { class: 'muted', text: `${chaptersCount} ${tr('chaptersLabel')} · ${medium === 'hi' ? enTitle : hiTitle}` }),
           el('div', { class: 'actions no-print' },
             el('a', {
               class: 'btn btn-sm btn-primary',
@@ -1885,6 +2027,7 @@ async function initDashboard() {
       if (!e?.detail?.fromSync) {
         const cur = readProfile() || { name: '', studentClass: next };
         saveProfile({ name: cur.name, studentClass: next });
+        saveSelectedClass(next);
         applyClassSelection(next, 'dashClassFilter');
         if (typeof updateSessionUi === 'function') updateSessionUi();
       }
@@ -1969,9 +2112,99 @@ function initTeam() {
   }
 
   if (teamClassSel) {
+    const resolveTeamClass = () => (currentUser?.student_class && document.getElementById('quickClassSwitcher')?.value !== currentUser.student_class && !localStorage.getItem('abhyas_selected_class') ? currentUser.student_class : '')
+      || (typeof readSelectedClass === 'function' ? readSelectedClass() : '')
+      || currentUser?.student_class
+      || document.getElementById('quickClassSwitcher')?.value;
+    const syncedClass = resolveTeamClass();
+    if (syncedClass && Array.from(teamClassSel.options).some((o) => o.value === syncedClass)) {
+      teamClassSel.value = syncedClass;
+    }
     teamClassSel.addEventListener('change', refreshTeamSubjects);
+    window.addEventListener('abhyas:class', (e) => {
+      if (e?.detail?.sourceId === 'teamCreateClass') return;
+      const cls = e?.detail?.classId;
+      if (cls && Array.from(teamClassSel.options).some((o) => o.value === cls) && teamClassSel.value !== cls) {
+        teamClassSel.value = cls;
+        refreshTeamSubjects();
+      }
+    });
+    window.addEventListener('abhyas:auth', () => {
+      const nextCls = resolveTeamClass();
+      if (nextCls && Array.from(teamClassSel.options).some((o) => o.value === nextCls) && teamClassSel.value !== nextCls) {
+        teamClassSel.value = nextCls;
+        refreshTeamSubjects();
+      }
+      loadMyTeams();
+    });
   }
   refreshTeamSubjects();
+
+  const myTeamsSection = document.getElementById('myTeamsSection');
+  const myTeamsList = document.getElementById('myTeamsList');
+  async function loadMyTeams() {
+    if (!myTeamsSection || !myTeamsList) return;
+    if (!authToken && !currentUser) {
+      myTeamsSection.hidden = true;
+      clear(myTeamsList);
+      return;
+    }
+    const isHi = medium === 'hi';
+    myTeamsSection.hidden = false;
+    clear(myTeamsList);
+    myTeamsList.appendChild(el('p', { class: 'muted', text: isHi ? 'आपके टीम रूम लोड हो रहे हैं...' : 'Loading your team rooms…' }));
+    try {
+      const res = await api('/api/team/my');
+      const teams = Array.isArray(res?.teams) ? res.teams : [];
+      clear(myTeamsList);
+      if (teams.length === 0) {
+        myTeamsList.appendChild(el('p', {
+          class: 'muted',
+          text: isHi ? 'अभी आपने कोई टीम रूम नहीं बनाया या ज्वाइन किया है।' : 'You have not created or joined any team rooms yet.',
+        }));
+        return;
+      }
+      for (const tm of teams) {
+        const clsLabel = (typeof getClassLabel === 'function' ? getClassLabel(tm.classId) : tm.classId) || tm.classId;
+        const roleBadge = el('span', {
+          class: tm.role === 'owner' ? 'badge is-ok' : 'badge',
+          text: tm.role === 'owner' ? (isHi ? 'होस्ट' : 'Host') : (isHi ? 'सदस्य' : 'Member'),
+        });
+        const codeBadge = el('span', { class: 'badge badge-spark', text: tm.code });
+        myTeamsList.appendChild(el('div', { class: 'row-item' },
+          el('div', { class: 'stack', style: 'gap:4px;' },
+            el('div', { class: 'actions' }, roleBadge, codeBadge, el('strong', { text: tm.name })),
+            el('p', {
+              class: 'muted',
+              style: 'margin:0; font-size:12.5px;',
+              text: `${clsLabel} · ${tm.subjectId} · ${String(tm.tier || 'board').toUpperCase()} · ${tm.memberCount}/${tm.maxMembers} ${isHi ? 'सदस्य' : 'students'}`,
+            })
+          ),
+          el('div', { class: 'actions no-print' },
+            el('button', {
+              type: 'button',
+              class: 'btn btn-sm',
+              text: isHi ? 'लॉबी खोलें' : 'Open Lobby',
+              onclick: () => {
+                if (codeInput) codeInput.value = tm.code;
+                lookup(tm.code);
+              },
+            }),
+            el('a', {
+              class: 'btn btn-sm btn-primary',
+              href: `/cbt?team=${encodeURIComponent(tm.code)}&class=${encodeURIComponent(tm.classId)}&subject=${encodeURIComponent(tm.subjectId)}&tier=${encodeURIComponent(tm.tier)}`,
+              text: isHi ? 'टेस्ट शुरू करें' : 'Start Test',
+            })
+          )
+        ));
+      }
+    } catch (_e) {
+      clear(myTeamsList);
+      myTeamsList.appendChild(el('p', { class: 'muted', text: isHi ? 'टीम रूम सूची लोड नहीं हो सकी।' : 'Unable to load your team rooms.' }));
+    }
+  }
+  document.getElementById('myTeamsRefreshBtn')?.addEventListener('click', loadMyTeams);
+  loadMyTeams();
 
   function buildLiveInviteUrl(t) {
     if (t.inviteUrl && /^https?:\/\//i.test(t.inviteUrl)) return t.inviteUrl;
@@ -2100,6 +2333,7 @@ function initTeam() {
       });
       codeInput.value = data.team.code;
       await lookup(data.team.code);
+      loadMyTeams();
       toast(medium === 'hi' ? `टीम रूम ${data.team.code} तैयार है!` : `Team room ${data.team.code} created!`, 'ok');
     } catch (err) {
       setStatus('teamStatus', err.message, 'error');
@@ -2113,6 +2347,7 @@ function initTeam() {
     try {
       await api('/api/team/join', { method: 'POST', body: { code } });
       await lookup(code);
+      loadMyTeams();
       toast(medium === 'hi' ? `टीम ${code} से जुड़े!` : `Joined team ${code}!`, 'ok');
     } catch (err) {
       setStatus('teamStatus', err.message, 'error');
@@ -2394,6 +2629,12 @@ function initSettings() {
       setFormVal('phone', p.phone);
       setFormVal('city', p.city);
       syncAvatarSelection(p.avatar);
+      if (p.student_class) {
+        if (currentUser) currentUser.student_class = p.student_class;
+        if (typeof saveSelectedClass === 'function') saveSelectedClass(p.student_class);
+        if (typeof applyClassSelection === 'function') applyClassSelection(p.student_class, 'profileLoad');
+        window.dispatchEvent(new CustomEvent('abhyas:profile', { detail: { studentClass: p.student_class } }));
+      }
       if (status) setStatus('settingsStatus', isHi ? 'प्रोफ़ाइल लोड हो गया है।' : 'Profile loaded.', 'ok');
     } catch (err) {
       if (err.status === 401) {
@@ -2445,7 +2686,10 @@ function initSettings() {
       if (currentUser) {
         if (payload.name) currentUser.name = payload.name;
         if (payload.studentClass) currentUser.student_class = payload.studentClass;
+        if (typeof saveSelectedClass === 'function') saveSelectedClass(payload.studentClass);
+        if (typeof applyClassSelection === 'function') applyClassSelection(payload.studentClass, 'profileSave');
         updateSessionUi();
+        window.dispatchEvent(new CustomEvent('abhyas:profile', { detail: { studentClass: payload.studentClass } }));
       }
       if (msg) { msg.textContent = isHi ? 'प्रोफ़ाइल सेव कर दिया गया है।' : 'Profile saved.'; msg.className = 'muted'; }
       toast(isHi ? 'प्रोफ़ाइल सेव हो गया।' : 'Profile saved.', 'ok');
@@ -2707,12 +2951,15 @@ function initGlobalSearch() {
     if (items.length < 25) {
       for (const n of notices) {
         if (!n || typeof n !== 'object') continue;
-        const haystack = `${n.titleEn || ''} ${n.titleHi || ''} ${n.summaryEn || ''} ${n.summaryHi || ''} ${n.category || ''} ${n.issuedDate || ''}`.toLowerCase();
+        if (n.status === 'trash' || n.deletedAt) continue;
+        const rawTitle = medium === 'hi' ? (n.titleHi || n.titleEn || 'Official Notice') : (n.titleEn || n.titleHi || 'Official Notice');
+        const decodedTitle = decodeHtmlEntities(rawTitle);
+        const haystack = `${decodeHtmlEntities(n.titleEn || '')} ${decodeHtmlEntities(n.titleHi || '')} ${decodeHtmlEntities(n.summaryEn || '')} ${decodeHtmlEntities(n.summaryHi || '')} ${n.category || ''} ${n.issuedDate || ''}`.toLowerCase();
         if (haystack.includes(term)) {
           const rawUrl = n.pdfUrl || n.url || '/feeds';
           const safeNoticeUrl = isSafeHref(rawUrl) ? rawUrl : '/feeds';
           items.push({
-            title: medium === 'hi' ? (n.titleHi || n.titleEn || 'Official Notice') : (n.titleEn || n.titleHi || 'Official Notice'),
+            title: decodedTitle,
             subtitle: `${n.category || 'Notice'}${n.issuedDate ? ` · ${n.issuedDate}` : ''}`,
             url: safeNoticeUrl,
           });
@@ -2881,43 +3128,62 @@ function matchExamTarget(clsId, targetExam) {
   return true;
 }
 
+function isRelevantExamPopupNotice(item) {
+  if (!item || typeof item !== 'object') return false;
+  const title = decodeHtmlEntities(item.title || '').trim();
+  const url = String(item.url || '');
+  const hay = `${title} ${item.source || ''} ${url}`;
+  if (!title || /^(?:view|download)\s*\(/i.test(title)) return false;
+  // Filter out unrelated / legacy NTA archive exams (e.g. DUET-2020, UGC-NET 2019, JNUEE, CEEB, NCHM)
+  if (/\b(DUET|UGC[\s-]?NET|JNUEE|CEEB|NCHM|IGNOU|CMAT|GPAT|CUET[\s-]?PG|CSIR)\b/i.test(hay)) return false;
+  // Filter out notices explicitly mentioning outdated years (< currentYear - 1, min 2025)
+  const minYear = Math.max(2025, new Date().getFullYear() - 1);
+  const titleYears = (title.match(/\b(20\d{2})\b/g) || []).map(Number);
+  if (titleYears.length > 0 && Math.max(...titleYears) < minYear) return false;
+  return true;
+}
+
 function showExamPopupBanner(item) {
-  const region = document.getElementById('appToastRegion');
-  if (!region || !item || region.querySelector('[data-exam-popup="1"]')) return;
+  const mainEl = document.querySelector('main.main-content');
+  if (!mainEl || !item || document.querySelector('[data-exam-popup="1"]')) return;
 
   const isHi = medium === 'hi';
-  const card = el('div', {
-    class: 'toast toast-update',
+  const cleanTitle = decodeHtmlEntities(item.title || '').slice(0, 140);
+  const banner = el('div', {
+    class: 'exam-notice-banner no-print',
     role: 'status',
     'data-exam-popup': '1',
   });
-  const textWrap = el('div', { class: 'toast-update-msg' });
+  const textWrap = el('div', { class: 'exam-notice-banner-msg' });
   const badge = el('strong', {
-    text: `${item.badge || 'Exam Alert'}${item.source ? ` • ${item.source}` : ''}: `,
+    text: `${decodeHtmlEntities(item.badge || 'Exam Alert')}${item.source ? ` • ${decodeHtmlEntities(item.source)}` : ''}: `,
   });
-  const headline = el('span', { text: String(item.title || '').slice(0, 120) });
+  const headline = el('span', { text: cleanTitle });
   textWrap.appendChild(badge);
   textWrap.appendChild(headline);
 
-  const actions = el('div', { class: 'toast-update-actions' });
+  const actions = el('div', { class: 'exam-notice-banner-actions' });
   if (item.url && /^https?:\/\//i.test(item.url)) {
     const viewLink = el('a', {
       href: item.url,
       target: '_blank',
       rel: 'noopener noreferrer',
-      class: 'btn btn-sm btn-primary toast-update-btn',
+      class: 'btn btn-sm btn-primary',
       text: isHi ? 'खोलें' : 'View',
+    });
+    viewLink.addEventListener('click', () => {
+      markSeen(false);
     });
     actions.appendChild(viewLink);
   }
   const dismissBtn = el('button', {
     type: 'button',
-    class: 'btn btn-sm btn-ghost toast-update-dismiss',
+    class: 'btn btn-sm btn-ghost',
     'aria-label': isHi ? 'बंद करें' : 'Dismiss',
     text: '×',
   });
 
-  const markSeen = () => {
+  const markSeen = (dismissSession = true) => {
     try {
       const seen = JSON.parse(localStorage.getItem('abhyasos_seen_popup_ids') || '[]');
       if (Array.isArray(seen) && item.id && !seen.includes(item.id)) {
@@ -2925,23 +3191,32 @@ function showExamPopupBanner(item) {
         localStorage.setItem('abhyasos_seen_popup_ids', JSON.stringify(seen.slice(0, 50)));
       }
     } catch { /* ignore */ }
+    if (dismissSession) {
+      try { sessionStorage.setItem('abhyasos_exam_banner_dismissed', '1'); } catch { /* ignore */ }
+    }
   };
 
   dismissBtn.addEventListener('click', () => {
-    markSeen();
-    card.classList.remove('is-open');
-    setTimeout(() => card.remove(), 200);
+    markSeen(true);
+    banner.remove();
   });
 
   actions.appendChild(dismissBtn);
-  card.appendChild(textWrap);
-  card.appendChild(actions);
-  region.appendChild(card);
-  requestAnimationFrame(() => card.classList.add('is-open'));
+  banner.appendChild(textWrap);
+  banner.appendChild(actions);
+  const gate = document.getElementById('guestGateBanner');
+  if (gate && gate.parentNode === mainEl) {
+    gate.insertAdjacentElement('afterend', banner);
+  } else {
+    mainEl.prepend(banner);
+  }
 }
 
 async function checkTargetedExamPopup() {
   try {
+    try {
+      if (sessionStorage.getItem('abhyasos_exam_banner_dismissed') === '1') return;
+    } catch { /* ignore */ }
     const res = await fetch('/api/feeds/notifications', { cache: 'no-cache' });
     if (!res.ok) return;
     const data = await res.json();
@@ -2955,9 +3230,10 @@ async function checkTargetedExamPopup() {
     } catch { /* ignore */ }
 
     const activeCls = document.getElementById('quickClassSwitcher')?.value
+      || (typeof readSelectedClass === 'function' ? readSelectedClass() : '')
       || (typeof readProfile === 'function' ? readProfile()?.studentClass : '')
       || 'class12';
-    const match = items.find((it) => it && it.id && !seen.includes(it.id) && matchExamTarget(activeCls, it.target_exam));
+    const match = items.find((it) => it && it.id && !seen.includes(it.id) && isRelevantExamPopupNotice(it) && matchExamTarget(activeCls, it.target_exam));
     if (match) {
       showExamPopupBanner(match);
     }
@@ -2992,9 +3268,15 @@ async function bootApp() {
     const me = await api('/api/auth/me');
     if (me && me.user) {
       currentUser = me.user;
-      if (currentUser.student_class && typeof applyClassSelection === 'function') {
+      const uidStr = String(currentUser.id || '');
+      let storedUid = '';
+      try { storedUid = localStorage.getItem('abhyas_class_uid') || ''; } catch { /* ignore */ }
+      const hasSaved = typeof hasExplicitClassSelection === 'function' ? hasExplicitClassSelection() : false;
+      if ((!hasSaved || storedUid !== uidStr) && currentUser.student_class && typeof applyClassSelection === 'function') {
+        if (typeof saveSelectedClass === 'function') saveSelectedClass(currentUser.student_class);
         applyClassSelection(currentUser.student_class);
       }
+      try { if (uidStr) localStorage.setItem('abhyas_class_uid', uidStr); } catch { /* ignore */ }
       updateSessionUi();
       window.dispatchEvent(new CustomEvent('abhyas:auth', { detail: { user: currentUser } }));
       if (page === 'dashboard') initDashboard();
@@ -3244,11 +3526,13 @@ window.AbhyasOpenCode = {
 };
 
 function resolveSelectedClassTrack() {
-  const fromProfile = typeof readProfile === 'function' ? readProfile()?.studentClass : '';
   const fromUser = currentUser && currentUser.student_class ? currentUser.student_class : '';
-  const fromProfileForm = document.querySelector('#profileForm select[name="studentClass"]')?.value || '';
   const fromSwitcher = document.getElementById('quickClassSwitcher')?.value || '';
-  return fromProfileForm || fromUser || fromProfile || fromSwitcher || 'class12';
+  const fromSelected = typeof readSelectedClass === 'function' ? readSelectedClass() : '';
+  const fromSsr = document.body?.dataset?.ssrClass || '';
+  const fromProfile = typeof readProfile === 'function' ? readProfile()?.studentClass : '';
+  const fromProfileForm = document.querySelector('#profileForm select[name="studentClass"]')?.value || '';
+  return fromSelected || fromUser || fromSwitcher || fromSsr || fromProfile || fromProfileForm || 'class12';
 }
 
 function formatBytesWeb(bytes) {
@@ -3364,6 +3648,9 @@ function initSettingsExtensions() {
 
   document.querySelector('#profileForm select[name="studentClass"]')?.addEventListener('change', refreshStorageAndOfflineUi);
   document.getElementById('quickClassSwitcher')?.addEventListener('change', refreshStorageAndOfflineUi);
+  window.addEventListener('abhyas:profile', refreshStorageAndOfflineUi);
+  window.addEventListener('abhyas:auth', refreshStorageAndOfflineUi);
+  window.addEventListener('abhyas:class', refreshStorageAndOfflineUi);
 
   downloadBtn?.addEventListener('click', async () => {
     if (!('caches' in window)) {

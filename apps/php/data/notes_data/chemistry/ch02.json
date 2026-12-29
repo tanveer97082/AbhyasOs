@@ -20,12 +20,14 @@
     {
       "term": "अणुसंख्यक गुणधर्म",
       "englishTerm": "Colligative Properties",
-      "definition": "विलयन के वे गुण जो केवल विलेय के कणों की संख्या पर निर्भर करते हैं, प्रकृति पर नहीं।"
+      "definition": "विलयन के वे गुण जो केवल विलेय के कणों की संख्या पर निर्भर करते हैं, प्रकृति पर नहीं।",
+      "definitionEn": "Properties of dilute solutions that depend solely on the number of solute particles relative to solvent particles, not on their chemical nature."
     },
     {
       "term": "प्रतिलोम परासरण (RO)",
       "englishTerm": "Reverse Osmosis",
-      "definition": "परासरण दाब से अधिक दाब लगाकर समुद्री जल का विलवणीकरण करना।"
+      "definition": "परासरण दाब से अधिक दाब लगाकर समुद्री जल का विलवणीकरण करना।",
+      "definitionEn": "Reversal of solvent flow through a semipermeable membrane by applying external pressure greater than the osmotic pressure, used for water desalination."
     }
   ],
   "table": {

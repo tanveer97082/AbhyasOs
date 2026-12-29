@@ -36,22 +36,26 @@
     {
       "term": "स्पोरोपोलेनिन",
       "englishTerm": "Sporopollenin",
-      "definition": "परागकण के बाह्यचोल में उपस्थित सर्वाधिक प्रतिरोधी कार्बनिक पदार्थ जिसे कोई एंजाइम, उच्च ताप या अम्ल विघटित नहीं कर सकता।"
+      "definition": "परागकण के बाह्यचोल में उपस्थित सर्वाधिक प्रतिरोधी कार्बनिक पदार्थ जिसे कोई एंजाइम, उच्च ताप या अम्ल विघटित नहीं कर सकता।",
+      "definitionEn": "The most resistant organic material present in the exine of pollen grains, which cannot be degraded by any enzyme, high temperature, or strong acid."
     },
     {
       "term": "दोहरा निषेचन",
       "englishTerm": "Double Fertilization",
-      "definition": "भ्रूणकोष के भीतर युग्मक संलयन (2n युग्मनज) एवं त्रिसंलयन (3n भ्रूणपोष केंद्रक) का एक साथ घटित होना।"
+      "definition": "भ्रूणकोष के भीतर युग्मक संलयन (2n युग्मनज) एवं त्रिसंलयन (3n भ्रूणपोष केंद्रक) का एक साथ घटित होना।",
+      "definitionEn": "Simultaneous occurrence of syngamy (forming a 2n zygote) and triple fusion (forming a 3n primary endosperm nucleus) inside the embryo sac."
     },
     {
       "term": "विपुंसन एवं बोरावस्त्रण",
       "englishTerm": "Emasculation & Bagging",
-      "definition": "कृत्रिम संकरण में द्विलिंगी पुष्प की कली से परागकोष हटाना विपुंसन तथा वर्तिकाग्र को अवांछित पराग से बचाने हेतु थैली से ढँकना बोरावस्त्रण कहलाता है।"
+      "definition": "कृत्रिम संकरण में द्विलिंगी पुष्प की कली से परागकोष हटाना विपुंसन तथा वर्तिकाग्र को अवांछित पराग से बचाने हेतु थैली से ढँकना बोरावस्त्रण कहलाता है।",
+      "definitionEn": "In artificial hybridisation, removal of anthers from a bisexual flower bud is emasculation, and covering the stigma with a bag to prevent contamination by unwanted pollen is bagging."
     },
     {
       "term": "आभासी फल एवं अनिषेकजनित फल",
       "englishTerm": "False & Parthenocarpic Fruit",
-      "definition": "जब फल निर्माण में अंडाशय के अतिरिक्त पुष्पासन भाग ले (सेब, स्ट्रॉबेरी, काजू) तो आभासी फल; बिना निषेचन के बीज-रहित फल (केला) अनिषेकजनित फल कहलाता है।"
+      "definition": "जब फल निर्माण में अंडाशय के अतिरिक्त पुष्पासन भाग ले (सेब, स्ट्रॉबेरी, काजू) तो आभासी फल; बिना निषेचन के बीज-रहित फल (केला) अनिषेकजनित फल कहलाता है।",
+      "definitionEn": "A fruit formed with contributions from floral parts other than the ovary such as the thalamus (apple, strawberry, cashew) is a false fruit; a seedless fruit formed without fertilisation (banana) is a parthenocarpic fruit."
     }
   ],
   "table": {

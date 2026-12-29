@@ -32,9 +32,10 @@ use App\Support\Http;
   <div class="card filter-bar rev-studio-header" id="revStudioHeader">
     <label class="field">
       <span id="revClassLabel">Class</span>
+<?php $ssrClassVal = (string) ($ssrClass ?? 'class12'); $isSsrAuthed = !empty($ssrUser); ?>
       <select id="revClass" data-class-sync>
         <?php foreach (Catalog::all() as $cls): ?>
-          <option value="<?= Http::esc($cls['id']) ?>"<?= $cls['id'] === 'class12' ? ' selected' : '' ?>>
+          <option value="<?= Http::esc($cls['id']) ?>"<?= $cls['id'] === $ssrClassVal ? ' selected' : '' ?>>
             <?= Http::esc($cls['label']) ?>
           </option>
         <?php endforeach; ?>
@@ -63,8 +64,14 @@ use App\Support\Http;
     <button type="button" class="rev-mode-btn is-active" data-rev-mode="chapter_quiz" aria-selected="true" tabindex="0">
       <span class="rev-mode-icon">✓</span><span class="rev-mode-label">10-Q Chapter Quiz</span>
     </button>
+    <button type="button" class="rev-mode-btn" data-rev-mode="mistakes" aria-selected="false" tabindex="-1">
+      <span class="rev-mode-icon">📕</span><span class="rev-mode-label">Mistakes</span><span class="rev-badge" id="revBadgeMistakes"><?= $isSsrAuthed ? '…' : '0' ?></span>
+    </button>
+    <button type="button" class="rev-mode-btn" data-rev-mode="weak_topics" aria-selected="false" tabindex="-1">
+      <span class="rev-mode-icon">🎯</span><span class="rev-mode-label">Weak Topics</span><span class="rev-badge" id="revBadgeWeakTopics"><?= $isSsrAuthed ? '…' : '0' ?></span>
+    </button>
     <button type="button" class="rev-mode-btn" data-rev-mode="due_today" aria-selected="false" tabindex="-1">
-      <span class="rev-mode-icon">⏰</span><span class="rev-mode-label">Due Today</span><span class="rev-badge" id="revBadgeDueToday">0</span>
+      <span class="rev-mode-icon">⏰</span><span class="rev-mode-label">Due Today</span><span class="rev-badge" id="revBadgeDueToday">…</span>
     </button>
     <button type="button" class="rev-mode-btn" data-rev-mode="flashcards" aria-selected="false" tabindex="-1">
       <span class="rev-mode-icon">🃏</span><span class="rev-mode-label">Flashcards</span>
@@ -74,9 +81,6 @@ use App\Support\Http;
     </button>
     <button type="button" class="rev-mode-btn" data-rev-mode="last_hour" aria-selected="false" tabindex="-1">
       <span class="rev-mode-icon">⚡</span><span class="rev-mode-label">Last-Hour Sheet</span>
-    </button>
-    <button type="button" class="rev-mode-btn" data-rev-mode="weak_topics" aria-selected="false" tabindex="-1">
-      <span class="rev-mode-icon">🎯</span><span class="rev-mode-label">Weak Topics</span><span class="rev-badge" id="revBadgeWeakTopics">0</span>
     </button>
     <button type="button" class="rev-mode-btn" data-rev-mode="rapid_sheet" aria-selected="false" tabindex="-1">
       <span class="rev-mode-icon">📄</span><span class="rev-mode-label">5-Min Sheet</span>
@@ -96,9 +100,6 @@ use App\Support\Http;
     <button type="button" class="rev-mode-btn" data-rev-mode="match" aria-selected="false" tabindex="-1">
       <span class="rev-mode-icon">🔗</span><span class="rev-mode-label">Match Pairs</span>
     </button>
-    <button type="button" class="rev-mode-btn" data-rev-mode="mistakes" aria-selected="false" tabindex="-1">
-      <span class="rev-mode-icon">📕</span><span class="rev-mode-label">Mistakes</span><span class="rev-badge" id="revBadgeMistakes">0</span>
-    </button>
   </div>
 
   <!-- Phase 3A–3C — Studio panels (one visible at a time; Mistake Book panel moved here) -->
@@ -107,7 +108,7 @@ use App\Support\Http;
     <div id="revPanel-chapter_quiz" class="rev-panel" hidden>
       <h2 class="rev-panel-title" id="revPanelChapterQuizTitle">10-Q Chapter Quiz</h2>
       <div id="revQuizStatus" class="status" role="status"></div>
-      <div id="revQuizDeck" class="rev-quiz-deck"></div>
+      <div id="revQuizDeck" class="rev-quiz-deck"><p class="muted">Loading chapter questions…</p></div>
     </div>
 
     <div id="revPanel-due_today" class="rev-panel" hidden>
@@ -212,7 +213,7 @@ use App\Support\Http;
 
     <div id="revPanel-mistakes" class="rev-panel" hidden>
       <h2 id="revMistakesHeading">Mistake Book (Wrong &amp; Skipped Topics)</h2>
-      <div id="revMistakesList" class="empty-state">Sign in to load topics where you missed questions in CBT tests.</div>
+      <div id="revMistakesList" class="stack">Sign in above to load topics where you missed questions in CBT tests.</div>
     </div>
 
   </div>
@@ -222,10 +223,7 @@ use App\Support\Http;
     <div class="card stack" id="revPinCard">
       <h2 id="revPinHeading">Pin a Topic for Fast Recall</h2>
       <div id="pinFormGuestNote" class="stack" hidden>
-        <p class="muted" id="pinFormGuestMsg">Sign in to pin topics to your personal recall list.</p>
-        <div>
-          <button type="button" id="revPinSignInBtn" class="btn btn-primary btn-sm">Sign In to Pin Topics</button>
-        </div>
+        <p class="muted" id="pinFormGuestMsg">Sign in above to pin topics to your personal recall list.</p>
       </div>
       <form id="pinTopicForm" class="stack">
         <div class="grid-2">
@@ -267,8 +265,8 @@ use App\Support\Http;
   </div>
 
   <!-- Unchanged: Saved Bookmarks -->
-  <div class="card stack section">
+  <div id="bookmarks" class="card stack section">
     <h2 id="revBookmarksHeading">Saved Bookmarks</h2>
-    <div id="revBookmarksList" class="empty-state">Sign in to view your saved chapter bookmarks.</div>
+    <div id="revBookmarksList" class="stack">Sign in above to view your saved chapter bookmarks.</div>
   </div>
 </section>

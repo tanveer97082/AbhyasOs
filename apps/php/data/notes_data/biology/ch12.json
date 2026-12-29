@@ -38,22 +38,26 @@
     {
       "term": "RNA अंतरक्षेप (RNAi)",
       "englishTerm": "RNA Interference",
-      "definition": "सभी सुकेंद्रकी जीवों की कोशिकीय रक्षा तकनीक जिसमें पूरक dsRNA किसी खास mRNA से जुड़कर उसका प्रोटीन बनना रोक (Silence) देता है।"
+      "definition": "सभी सुकेंद्रकी जीवों की कोशिकीय रक्षा तकनीक जिसमें पूरक dsRNA किसी खास mRNA से जुड़कर उसका प्रोटीन बनना रोक (Silence) देता है।",
+      "definitionEn": "A cellular defence mechanism in eukaryotes where complementary double-stranded RNA binds to and silences a specific mRNA, preventing its translation."
     },
     {
       "term": "जीन चिकित्सा",
       "englishTerm": "Gene Therapy",
-      "definition": "किसी बच्चे या भ्रूण के खराब आनुवंशिक जीन की जगह सही काम करने वाला सामान्य जीन उसकी कोशिकाओं में डालकर बीमारी ठीक करने की विधि।"
+      "definition": "किसी बच्चे या भ्रूण के खराब आनुवंशिक जीन की जगह सही काम करने वाला सामान्य जीन उसकी कोशिकाओं में डालकर बीमारी ठीक करने की विधि।",
+      "definitionEn": "Correction of a genetic defect diagnosed in a child or embryo by delivering a functional normal gene into the patient’s cells or tissues."
     },
     {
       "term": "पारजीवी जंतु",
       "englishTerm": "Transgenic Animals",
-      "definition": "ऐसे जंतु जिनके DNA में जानबूझकर किसी दूसरे जीव का एक नया जीन जोड़ दिया गया हो और वह नया जीन उनके शरीर में काम भी करता हो।"
+      "definition": "ऐसे जंतु जिनके DNA में जानबूझकर किसी दूसरे जीव का एक नया जीन जोड़ दिया गया हो और वह नया जीन उनके शरीर में काम भी करता हो।",
+      "definitionEn": "Animals whose genome has been deliberately modified to carry and express an extra foreign gene."
     },
     {
       "term": "बायोपायरेसी",
       "englishTerm": "Biopiracy",
-      "definition": "किसी देश और उसके स्थानीय लोगों की बिना कानूनी अनुमति या मुआवजे के उनके प्राकृतिक पौधों, जीवों और पारंपरिक ज्ञान का चोरी-छिपे व्यावसायिक इस्तेमाल करना।"
+      "definition": "किसी देश और उसके स्थानीय लोगों की बिना कानूनी अनुमति या मुआवजे के उनके प्राकृतिक पौधों, जीवों और पारंपरिक ज्ञान का चोरी-छिपे व्यावसायिक इस्तेमाल करना।",
+      "definitionEn": "Unauthorised commercial exploitation of bio-resources and traditional knowledge by multinational companies or organisations without proper legal authorisation or compensation."
     }
   ],
   "table": {

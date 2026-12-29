@@ -27,11 +27,12 @@ use App\Support\Http;
   </div>
 
   <div id="notesFilterBar" class="card filter-bar no-print">
+<?php $ssrClassVal = (string) ($ssrClass ?? 'class12'); ?>
     <label class="field field-compact">
       <span>Class</span>
       <select id="notesClass">
         <?php foreach (Catalog::all() as $cls): ?>
-          <option value="<?= Http::esc($cls['id']) ?>"<?= $cls['id'] === 'class12' ? ' selected' : '' ?>>
+          <option value="<?= Http::esc($cls['id']) ?>"<?= $cls['id'] === $ssrClassVal ? ' selected' : '' ?>>
             <?= Http::esc($cls['label']) ?>
           </option>
         <?php endforeach; ?>

@@ -20,12 +20,14 @@
     {
       "term": "अधिशोषण",
       "englishTerm": "Adsorption",
-      "definition": "किसी पदार्थ के अणुओं का ठोस या द्रव की केवल सतह पर एकत्र होना (पृष्ठीय घटना)।"
+      "definition": "किसी पदार्थ के अणुओं का ठोस या द्रव की केवल सतह पर एकत्र होना (पृष्ठीय घटना)।",
+      "definitionEn": "A surface phenomenon involving the accumulation of molecular species at the surface of a solid or liquid rather than in its bulk."
     },
     {
       "term": "पेप्टीकरण",
       "englishTerm": "Peptization",
-      "definition": "ताजे अवक्षेप को उपयुक्त विद्युत-अपघट्य मिलाकर कोलाइडी सॉल में बदलना।"
+      "definition": "ताजे अवक्षेप को उपयुक्त विद्युत-अपघट्य मिलाकर कोलाइडी सॉल में बदलना।",
+      "definitionEn": "The process of converting a freshly prepared precipitate into a colloidal sol by shaking it with a dispersion medium in the presence of a small amount of electrolyte."
     }
   ],
   "table": {

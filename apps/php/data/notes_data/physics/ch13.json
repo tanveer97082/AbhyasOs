@@ -95,17 +95,20 @@
     {
       "term": "समस्थानिक (Isotopes)",
       "englishTerm": "Isotopes",
-      "definition": "एक ही तत्व के वे परमाणु जिनकी परमाणु संख्या (Z) समान परंतु द्रव्यमान संख्या (A) भिन्न होती है (जैसे ₁H¹, ₁H², ₁H³)।"
+      "definition": "एक ही तत्व के वे परमाणु जिनकी परमाणु संख्या (Z) समान परंतु द्रव्यमान संख्या (A) भिन्न होती है (जैसे ₁H¹, ₁H², ₁H³)।",
+      "definitionEn": "Atoms of the same element having the same atomic number (Z) but different mass numbers (A), such as ¹H, ²H, and ³H."
     },
     {
       "term": "समभारिक (Isobars)",
       "englishTerm": "Isobars",
-      "definition": "विभिन्न तत्वों के वे परमाणु जिनकी द्रव्यमान संख्या (A) समान परंतु परमाणु संख्या (Z) भिन्न होती है (जैसे ₆C¹⁴ तथा ₇N¹⁴)।"
+      "definition": "विभिन्न तत्वों के वे परमाणु जिनकी द्रव्यमान संख्या (A) समान परंतु परमाणु संख्या (Z) भिन्न होती है (जैसे ₆C¹⁴ तथा ₇N¹⁴)।",
+      "definitionEn": "Atoms of different elements having the same mass number (A) but different atomic numbers (Z), such as ¹⁴₆C and ¹⁴₇N."
     },
     {
       "term": "अर्द्ध-आयु (Half-Life)",
       "englishTerm": "Half-Life Period",
-      "definition": "वह समय अंतराल जिसमें किसी रेडियोधर्मी पदार्थ के परमाणुओं की संख्या घटकर प्रारंभिक मान की आधी (N₀/2) रह जाती है (T_{1/2} = 0.693/λ)।"
+      "definition": "वह समय अंतराल जिसमें किसी रेडियोधर्मी पदार्थ के परमाणुओं की संख्या घटकर प्रारंभिक मान की आधी (N₀/2) रह जाती है (T_{1/2} = 0.693/λ)।",
+      "definitionEn": "The time interval in which half of the initial number of radioactive nuclei decay (T_{1/2} = 0.693/λ)."
     }
   ],
   "table": {

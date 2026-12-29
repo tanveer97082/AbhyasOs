@@ -37,22 +37,26 @@
     {
       "term": "एक्रोसोम (अग्रपिंडक)",
       "englishTerm": "Acrosome",
-      "definition": "शुक्राणु के सिर के आगे लगी टोपी जैसी थैली (गॉल्जीकाय से बनी), जिसमें हायल्यूरोनिडेज जैसे एंजाइम होते हैं जो अंडाणु की दीवार गलाकर शुक्राणु को अंदर घुसने में मदद करते हैं।"
+      "definition": "शुक्राणु के सिर के आगे लगी टोपी जैसी थैली (गॉल्जीकाय से बनी), जिसमें हायल्यूरोनिडेज जैसे एंजाइम होते हैं जो अंडाणु की दीवार गलाकर शुक्राणु को अंदर घुसने में मदद करते हैं।",
+      "definitionEn": "A cap-like sac at the anterior tip of the sperm head (formed from the Golgi body) filled with hydrolytic enzymes such as hyaluronidase that help the sperm penetrate the ovum layers."
     },
     {
       "term": "LH सर्ज",
       "englishTerm": "LH Surge",
-      "definition": "मासिक चक्र के ठीक बीच (14वें दिन) LH हार्मोन का अचानक बहुत तेजी से बढ़ जाना, जिससे ग्राफी पुटक फटता है और अंडाणु बाहर निकल आता है (अंडोत्सर्ग)।"
+      "definition": "मासिक चक्र के ठीक बीच (14वें दिन) LH हार्मोन का अचानक बहुत तेजी से बढ़ जाना, जिससे ग्राफी पुटक फटता है और अंडाणु बाहर निकल आता है (अंडोत्सर्ग)।",
+      "definitionEn": "A rapid spike in luteinising hormone (LH) around mid-cycle (day 14) that triggers rupture of the Graafian follicle and release of the ovum (ovulation)."
     },
     {
       "term": "कोलोस्ट्रम (माँ का पहला दूध)",
       "englishTerm": "Colostrum",
-      "definition": "बच्चे के जन्म के शुरुआती दिनों में माँ से निकलने वाला पीला गाढ़ा दूध, जिसमें भरपूर IgA प्रतिरक्षी (Antibody) होती है जो बच्चे को रोगों से बचाती है।"
+      "definition": "बच्चे के जन्म के शुरुआती दिनों में माँ से निकलने वाला पीला गाढ़ा दूध, जिसमें भरपूर IgA प्रतिरक्षी (Antibody) होती है जो बच्चे को रोगों से बचाती है।",
+      "definitionEn": "The yellowish thick milk secreted by the mother during the initial days of lactation, rich in IgA antibodies that provide passive immunity to the newborn."
     },
     {
       "term": "अंतर्रोपण (गर्भ ठहरना)",
       "englishTerm": "Implantation",
-      "definition": "निषेचन के लगभग 7 दिन बाद कोरकपुटी (Blastocyst) का गर्भाशय की नरम भीतरी परत (Endometrium) में जाकर धँस जाना — इसी से गर्भ ठहरता है।"
+      "definition": "निषेचन के लगभग 7 दिन बाद कोरकपुटी (Blastocyst) का गर्भाशय की नरम भीतरी परत (Endometrium) में जाकर धँस जाना — इसी से गर्भ ठहरता है।",
+      "definitionEn": "Attachment and embedding of the blastocyst into the uterine endometrium about 7 days after fertilisation, establishing pregnancy."
     }
   ],
   "table": {

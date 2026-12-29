@@ -21,7 +21,8 @@
     {
       "term": "संतत फलन",
       "englishTerm": "Continuous Function",
-      "definition": "x = a पर फलन संतत होता है जब lim(x→a⁻) f(x) = lim(x→a⁺) f(x) = f(a)।"
+      "definition": "x = a पर फलन संतत होता है जब lim(x→a⁻) f(x) = lim(x→a⁺) f(x) = f(a)।",
+      "definitionEn": "A function f is continuous at x = a if lim(x→a⁻) f(x) = lim(x→a⁺) f(x) = f(a)."
     }
   ],
   "table": {

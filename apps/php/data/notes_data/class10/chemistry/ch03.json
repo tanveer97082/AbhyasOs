@@ -69,22 +69,26 @@
     {
       "term": "धातु",
       "englishTerm": "Metal",
-      "definition": "वह तत्व जो सामान्यतः चमकीला, आघातवर्धनीय और तन्य होता है, ऊष्मा व विद्युत का सुचालक होता है और इलेक्ट्रॉन त्यागकर धनायन बनाता है।"
+      "definition": "वह तत्व जो सामान्यतः चमकीला, आघातवर्धनीय और तन्य होता है, ऊष्मा व विद्युत का सुचालक होता है और इलेक्ट्रॉन त्यागकर धनायन बनाता है।",
+      "definitionEn": "An element which is generally lustrous, malleable and ductile, is a good conductor of heat and electricity and forms cations by losing electrons."
     },
     {
       "term": "अधातु",
       "englishTerm": "Non-metal",
-      "definition": "वह तत्व जो सामान्यतः भंगुर और ऊष्मा व विद्युत का कुचालक होता है तथा इलेक्ट्रॉन ग्रहणकर ऋणायन बनाने की प्रवृत्ति रखता है।"
+      "definition": "वह तत्व जो सामान्यतः भंगुर और ऊष्मा व विद्युत का कुचालक होता है तथा इलेक्ट्रॉन ग्रहणकर ऋणायन बनाने की प्रवृत्ति रखता है।",
+      "definitionEn": "An element which is generally brittle and a poor conductor of heat and electricity and tends to form anions by gaining electrons."
     },
     {
       "term": "आघातवर्धनीयता",
       "englishTerm": "Malleability",
-      "definition": "धातु का वह गुण जिससे उसे पीटकर पतले पत्तरों में बदला जा सकता है, जैसे सोने और चाँदी के पत्तर बनाना।"
+      "definition": "धातु का वह गुण जिससे उसे पीटकर पतले पत्तरों में बदला जा सकता है, जैसे सोने और चाँदी के पत्तर बनाना।",
+      "definitionEn": "The property of a metal by which it can be beaten into thin sheets, such as gold and silver foils."
     },
     {
       "term": "तन्यता",
       "englishTerm": "Ductility",
-      "definition": "धातु का वह गुण जिससे उसे खींचकर पतले तार बनाए जा सकते हैं, जैसे ताँबे के तारों का निर्माण।"
+      "definition": "धातु का वह गुण जिससे उसे खींचकर पतले तार बनाए जा सकते हैं, जैसे ताँबे के तारों का निर्माण।",
+      "definitionEn": "The property of a metal by which it can be drawn into thin wires, such as copper wires."
     }
   ],
   "table": {

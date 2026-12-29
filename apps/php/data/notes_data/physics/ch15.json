@@ -67,52 +67,62 @@
     {
       "term": "ट्रांसड्यूसर (Transducer)",
       "englishTerm": "Transducer",
-      "definition": "वह युक्ति जो ऊर्जा के एक रूप को दूसरे रूप (विशेषतः भौतिक संकेत को विद्युत संकेत में) परिवर्तित करती है; जैसे माइक्रोफोन व लाउडस्पीकर।"
+      "definition": "वह युक्ति जो ऊर्जा के एक रूप को दूसरे रूप (विशेषतः भौतिक संकेत को विद्युत संकेत में) परिवर्तित करती है; जैसे माइक्रोफोन व लाउडस्पीकर।",
+      "definitionEn": "A device that converts one form of energy into another (typically a physical signal into an electrical signal, e.g., microphone or loudspeaker)."
     },
     {
       "term": "क्षीणन (Attenuation)",
       "englishTerm": "Attenuation",
-      "definition": "माध्यम से संचरण के दौरान सिग्नल की प्रबलता या आयाम में होने वाली क्रमिक कमी।"
+      "definition": "माध्यम से संचरण के दौरान सिग्नल की प्रबलता या आयाम में होने वाली क्रमिक कमी।",
+      "definitionEn": "The gradual loss in strength or amplitude of a signal as it propagates through a transmission medium."
     },
     {
       "term": "मॉडुलन (Modulation)",
       "englishTerm": "Modulation",
-      "definition": "निम्न आवृत्ति के संदेश संकेत को उच्च आवृत्ति की वाहक तरंग के किसी प्राचल (आयाम, आवृत्ति या कला) पर अध्यारोपित करने की प्रक्रिया।"
+      "definition": "निम्न आवृत्ति के संदेश संकेत को उच्च आवृत्ति की वाहक तरंग के किसी प्राचल (आयाम, आवृत्ति या कला) पर अध्यारोपित करने की प्रक्रिया।",
+      "definitionEn": "The process of superimposing a low-frequency message signal onto a parameter (amplitude, frequency, or phase) of a high-frequency carrier wave."
     },
     {
       "term": "मॉडुलन सूचकांक (Modulation Index)",
       "englishTerm": "Modulation Index (μ)",
-      "definition": "मॉडुलक सिग्नल के आयाम Am तथा वाहक तरंग के आयाम Ac का अनुपात: μ = Am / Ac।"
+      "definition": "मॉडुलक सिग्नल के आयाम Am तथा वाहक तरंग के आयाम Ac का अनुपात: μ = Am / Ac।",
+      "definitionEn": "The ratio of the modulating signal amplitude (Am) to the unmodulated carrier wave amplitude (Ac): μ = Am / Ac."
     },
     {
       "term": "विमॉडुलन / संसूचन (Demodulation)",
       "englishTerm": "Demodulation / Detection",
-      "definition": "अभिग्राही पर मॉडुलित वाहक तरंग से मूल संदेश संकेत को पुनः प्राप्त करने की प्रक्रिया।"
+      "definition": "अभिग्राही पर मॉडुलित वाहक तरंग से मूल संदेश संकेत को पुनः प्राप्त करने की प्रक्रिया।",
+      "definitionEn": "The process of recovering the original message signal from a modulated carrier wave at the receiver."
     },
     {
       "term": "बैंडविड्थ (Bandwidth)",
       "englishTerm": "Bandwidth",
-      "definition": "किसी सिग्नल या संचार चैनल में उपस्थित उच्चतम तथा निम्नतम आवृत्तियों का अंतर (fmax − fmin)।"
+      "definition": "किसी सिग्नल या संचार चैनल में उपस्थित उच्चतम तथा निम्नतम आवृत्तियों का अंतर (fmax − fmin)।",
+      "definitionEn": "The frequency range over which a signal is spread or a communication channel operates (fmax − fmin)."
     },
     {
       "term": "पुनरावर्तक (Repeater)",
       "englishTerm": "Repeater",
-      "definition": "अभिग्राही और प्रेषित्र का संयोजन जो क्षीण सिग्नल को ग्रहण कर, प्रवर्धित कर आगे प्रेषित करता है ताकि संचार परास बढ़ सके।"
+      "definition": "अभिग्राही और प्रेषित्र का संयोजन जो क्षीण सिग्नल को ग्रहण कर, प्रवर्धित कर आगे प्रेषित करता है ताकि संचार परास बढ़ सके।",
+      "definitionEn": "A combination of a receiver and a transmitter that picks up a weak signal, amplifies it, and retransmits it to extend communication range."
     },
     {
       "term": "व्योम तरंग (Sky Wave)",
       "englishTerm": "Sky Wave",
-      "definition": "2 MHz से 30–40 MHz आवृत्ति की रेडियो तरंगें जो आयनमंडल से परावर्तित होकर पृथ्वी पर दूरस्थ स्थानों तक पहुँचती हैं।"
+      "definition": "2 MHz से 30–40 MHz आवृत्ति की रेडियो तरंगें जो आयनमंडल से परावर्तित होकर पृथ्वी पर दूरस्थ स्थानों तक पहुँचती हैं।",
+      "definitionEn": "2 MHz – 30/40 MHz"
     },
     {
       "term": "आकाश तरंग / दृष्टि-रेखा संचरण (Space Wave)",
       "englishTerm": "Space Wave (LOS)",
-      "definition": "40 MHz से अधिक आवृत्ति की तरंगें जो प्रेषी एंटीना से सीधे अभिग्राही एंटीना तक सीधी रेखा में या भू-परावर्तन से पहुँचती हैं।"
+      "definition": "40 MHz से अधिक आवृत्ति की तरंगें जो प्रेषी एंटीना से सीधे अभिग्राही एंटीना तक सीधी रेखा में या भू-परावर्तन से पहुँचती हैं।",
+      "definitionEn": "> 40 MHz (VHF/UHF)"
     },
     {
       "term": "पार्श्व बैंड (Sidebands)",
       "englishTerm": "Sidebands (USB & LSB)",
-      "definition": "AM तरंग में वाहक आवृत्ति fc के दोनों ओर बनने वाली दो नई आवृत्तियाँ: उच्च पार्श्व बैंड (fc + fm) तथा निम्न पार्श्व बैंड (fc − fm)।"
+      "definition": "AM तरंग में वाहक आवृत्ति fc के दोनों ओर बनने वाली दो नई आवृत्तियाँ: उच्च पार्श्व बैंड (fc + fm) तथा निम्न पार्श्व बैंड (fc − fm)।",
+      "definitionEn": "The two side frequencies flanking the carrier frequency fc in an AM wave: upper sideband (fc + fm) and lower sideband (fc − fm)."
     }
   ],
   "table": {

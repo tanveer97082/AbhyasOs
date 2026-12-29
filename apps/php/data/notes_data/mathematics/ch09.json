@@ -20,7 +20,8 @@
     {
       "term": "समाकलन गुणांक",
       "englishTerm": "Integrating Factor (I.F.)",
-      "definition": "रैखिक अवकल समीकरण dy/dx + Py = Q को हल करने का गुणक e^(∫P dx)।"
+      "definition": "रैखिक अवकल समीकरण dy/dx + Py = Q को हल करने का गुणक e^(∫P dx)।",
+      "definitionEn": "The multiplying factor I.F. = e^(∫P dx) used to convert a first-order linear differential equation dy/dx + Py = Q into an exact integrable form."
     }
   ],
   "table": {

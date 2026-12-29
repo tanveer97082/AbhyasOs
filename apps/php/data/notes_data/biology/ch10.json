@@ -37,22 +37,26 @@
     {
       "term": "BOD (जैव रासायनिक ऑक्सीजन माँग)",
       "englishTerm": "Biochemical Oxygen Demand",
-      "definition": "1 लीटर गंदे पानी में मौजूद पूरी कार्बनिक गंदगी को जीवाणुओं द्वारा तोड़ने में जितनी ऑक्सीजन खर्च होती है, उसे BOD कहते हैं। जितना ज्यादा BOD, पानी उतना ही ज्यादा गंदा!"
+      "definition": "1 लीटर गंदे पानी में मौजूद पूरी कार्बनिक गंदगी को जीवाणुओं द्वारा तोड़ने में जितनी ऑक्सीजन खर्च होती है, उसे BOD कहते हैं। जितना ज्यादा BOD, पानी उतना ही ज्यादा गंदा!",
+      "definitionEn": "The amount of oxygen consumed by aerobic microbes to oxidise all organic matter present in one litre of water; higher BOD indicates greater organic pollution."
     },
     {
       "term": "ऊर्णक (फ्लॉक्स)",
       "englishTerm": "Flocs",
-      "definition": "गंदे पानी के हवा वाले टैंक में कवक के रेशों से जुड़े जीवाणुओं के जाल जैसे गुच्छे, जो पानी की गंदगी खाकर BOD तेजी से घटाते हैं।"
+      "definition": "गंदे पानी के हवा वाले टैंक में कवक के रेशों से जुड़े जीवाणुओं के जाल जैसे गुच्छे, जो पानी की गंदगी खाकर BOD तेजी से घटाते हैं।",
+      "definitionEn": "Mesh-like masses of aerobic bacteria associated with fungal filaments formed in aeration tanks during secondary sewage treatment to sharply lower BOD."
     },
     {
       "term": "माइकोराइज़ा",
       "englishTerm": "Mycorrhiza",
-      "definition": "कवक (अक्सर ग्लोमस वंश) और बड़े पौधों की जड़ों की दोस्ती (सहजीवी संबंध); कवक मिट्टी से फॉस्फोरस लेकर पौधे को देता है और जड़ों को रोगों से बचाता है।"
+      "definition": "कवक (अक्सर ग्लोमस वंश) और बड़े पौधों की जड़ों की दोस्ती (सहजीवी संबंध); कवक मिट्टी से फॉस्फोरस लेकर पौधे को देता है और जड़ों को रोगों से बचाता है।",
+      "definitionEn": "A symbiotic association between fungi (commonly genus Glomus) and plant roots in which the fungus supplies phosphorus from soil and enhances resistance to root pathogens."
     },
     {
       "term": "मीथेनोजेन",
       "englishTerm": "Methanogens",
-      "definition": "बिना ऑक्सीजन के जीने वाले जीवाणु (जैसे मीथेनोबैक्टीरियम) जो गोबर व सेल्यूलोज को सड़ाकर खूब मीथेन (CH₄), CO₂ और H₂ गैस बनाते हैं।"
+      "definition": "बिना ऑक्सीजन के जीने वाले जीवाणु (जैसे मीथेनोबैक्टीरियम) जो गोबर व सेल्यूलोज को सड़ाकर खूब मीथेन (CH₄), CO₂ और H₂ गैस बनाते हैं।",
+      "definitionEn": "Anaerobic bacteria such as Methanobacterium that digest cellulosic material in cattle dung and sludge to produce biogas rich in methane (CH₄), CO₂, and H₂."
     }
   ],
   "table": {

@@ -69,22 +69,26 @@
     {
       "term": "रासायनिक अभिक्रिया",
       "englishTerm": "Chemical reaction",
-      "definition": "वह प्रक्रिया जिसमें पदार्थों के पुराने बंध टूटकर नए बंध बनते हैं और नए पदार्थ उत्पन्न होते हैं, जैसे लोहे पर जंग लगना।"
+      "definition": "वह प्रक्रिया जिसमें पदार्थों के पुराने बंध टूटकर नए बंध बनते हैं और नए पदार्थ उत्पन्न होते हैं, जैसे लोहे पर जंग लगना।",
+      "definitionEn": "A process in which old bonds of substances break and new bonds form to produce new substances, such as rusting of iron."
     },
     {
       "term": "संतुलित रासायनिक समीकरण",
       "englishTerm": "Balanced chemical equation",
-      "definition": "ऐसा समीकरण जिसमें दोनों पक्षों में प्रत्येक तत्व के परमाणुओं की संख्या समान होती है और द्रव्यमान संरक्षण का नियम लागू होता है।"
+      "definition": "ऐसा समीकरण जिसमें दोनों पक्षों में प्रत्येक तत्व के परमाणुओं की संख्या समान होती है और द्रव्यमान संरक्षण का नियम लागू होता है।",
+      "definitionEn": "An equation in which the number of atoms of each element is equal on both sides and the law of conservation of mass applies."
     },
     {
       "term": "संयोजन अभिक्रिया",
       "englishTerm": "Combination reaction",
-      "definition": "वह अभिक्रिया जिसमें दो या अधिक अभिकारक जुड़कर केवल एक उत्पाद बनाते हैं, अर्थात् A + B → AB रूप की अभिक्रिया।"
+      "definition": "वह अभिक्रिया जिसमें दो या अधिक अभिकारक जुड़कर केवल एक उत्पाद बनाते हैं, अर्थात् A + B → AB रूप की अभिक्रिया।",
+      "definitionEn": "A reaction in which two or more reactants combine to form only one product, of the form A + B → AB."
     },
     {
       "term": "वियोजन अभिक्रिया",
       "englishTerm": "Decomposition reaction",
-      "definition": "वह अभिक्रिया जिसमें एक अभिकारक टूटकर दो या अधिक उत्पाद बनाता है, अर्थात् AB → A + B रूप की अभिक्रिया।"
+      "definition": "वह अभिक्रिया जिसमें एक अभिकारक टूटकर दो या अधिक उत्पाद बनाता है, अर्थात् AB → A + B रूप की अभिक्रिया।",
+      "definitionEn": "A reaction in which one reactant breaks down to give two or more products, of the form AB → A + B."
     }
   ],
   "table": {

@@ -71,22 +71,26 @@
     {
       "term": "कार्तीय तल",
       "englishTerm": "Cartesian plane",
-      "definition": "लंबवत x-अक्ष और y-अक्ष से बना तल जिसमें प्रत्येक बिंदु निर्देशांकों के क्रमित युग्म (x, y) से दर्शाया जाता है।"
+      "definition": "लंबवत x-अक्ष और y-अक्ष से बना तल जिसमें प्रत्येक बिंदु निर्देशांकों के क्रमित युग्म (x, y) से दर्शाया जाता है।",
+      "definitionEn": "A plane formed by perpendicular x-axis and y-axis in which every point is represented by an ordered pair (x, y) of coordinates."
     },
     {
       "term": "मूलबिंदु",
       "englishTerm": "Origin",
-      "definition": "x-अक्ष और y-अक्ष का प्रतिच्छेद बिंदु (0, 0), जिससे दोनों अक्षों पर दूरियाँ मापी जाती हैं।"
+      "definition": "x-अक्ष और y-अक्ष का प्रतिच्छेद बिंदु (0, 0), जिससे दोनों अक्षों पर दूरियाँ मापी जाती हैं।",
+      "definitionEn": "The point of intersection of the x-axis and y-axis at (0, 0), from which distances on both axes are measured."
     },
     {
       "term": "भुज (x-निर्देशांक)",
       "englishTerm": "Abscissa (x-coordinate)",
-      "definition": "बिंदु की y-अक्ष से लंबवत दूरी का चिह्नित मान, जो x-अक्ष पर उसकी स्थिति बताता है।"
+      "definition": "बिंदु की y-अक्ष से लंबवत दूरी का चिह्नित मान, जो x-अक्ष पर उसकी स्थिति बताता है।",
+      "definitionEn": "The signed perpendicular distance of a point from the y-axis, which gives its position on the x-axis."
     },
     {
       "term": "कोटि (y-निर्देशांक)",
       "englishTerm": "Ordinate (y-coordinate)",
-      "definition": "बिंदु की x-अक्ष से लंबवत दूरी का चिह्नित मान, जो y-अक्ष पर उसकी स्थिति बताता है।"
+      "definition": "बिंदु की x-अक्ष से लंबवत दूरी का चिह्नित मान, जो y-अक्ष पर उसकी स्थिति बताता है।",
+      "definitionEn": "The signed perpendicular distance of a point from the x-axis, which gives its position on the y-axis."
     }
   ],
   "table": {

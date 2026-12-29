@@ -38,22 +38,26 @@
     {
       "term": "नेट प्राथमिक उत्पादकता (NPP)",
       "englishTerm": "Net Primary Productivity",
-      "definition": "पौधों द्वारा बनाए गए कुल भोजन (GPP) में से उनकी श्वसन खपत (R) घटाने पर बचा हुआ असली जैवभार (NPP = GPP − R), जिसे शाकाहारी व अपघटक खाते हैं।"
+      "definition": "पौधों द्वारा बनाए गए कुल भोजन (GPP) में से उनकी श्वसन खपत (R) घटाने पर बचा हुआ असली जैवभार (NPP = GPP − R), जिसे शाकाहारी व अपघटक खाते हैं।",
+      "definitionEn": "Gross primary productivity minus respiratory losses (NPP = GPP − R), representing the available biomass for consumption by herbivores and decomposers."
     },
     {
       "term": "खड़ी फसल (Standing Crop)",
       "englishTerm": "Standing Crop",
-      "definition": "किसी खास समय पर हर पोषी स्तर में मौजूद जीवित पदार्थ (कुल वजन/जैवभार या जीवों की संख्या) की मात्रा।"
+      "definition": "किसी खास समय पर हर पोषी स्तर में मौजूद जीवित पदार्थ (कुल वजन/जैवभार या जीवों की संख्या) की मात्रा।",
+      "definitionEn": "The mass of living material present at a particular trophic level at a given time, measured as biomass or number in a unit area."
     },
     {
       "term": "अन्वेषक जाति",
       "englishTerm": "Pioneer Species",
-      "definition": "किसी बिल्कुल खाली जगह पर सबसे पहले आकर बसने वाली जाति — जैसे नंगी चट्टानों पर लाइकेन और पानी में पादपप्लवक।"
+      "definition": "किसी बिल्कुल खाली जगह पर सबसे पहले आकर बसने वाली जाति — जैसे नंगी चट्टानों पर लाइकेन और पानी में पादपप्लवक।",
+      "definitionEn": "The first species to invade and colonise a bare area during ecological succession, such as lichens on bare rock or phytoplankton in water."
     },
     {
       "term": "स्तरीकरण",
       "englishTerm": "Stratification",
-      "definition": "किसी जंगल या परितंत्र में पौधों का ऊँचाई के हिसाब से अलग-अलग मंजिलों में बँटा होना (सबसे ऊपर बड़े पेड़, बीच में झाड़ियाँ, नीचे घास)।"
+      "definition": "किसी जंगल या परितंत्र में पौधों का ऊँचाई के हिसाब से अलग-अलग मंजिलों में बँटा होना (सबसे ऊपर बड़े पेड़, बीच में झाड़ियाँ, नीचे घास)।",
+      "definitionEn": "Vertical distribution of different species occupying different height layers in an ecosystem, such as trees, shrubs, and grasses in a forest."
     }
   ],
   "table": {

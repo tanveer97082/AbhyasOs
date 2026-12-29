@@ -83,22 +83,26 @@
     {
       "term": "तंत्रिका कोशिका (न्यूरॉन)",
       "englishTerm": "Neuron",
-      "definition": "तंत्रिका तंत्र की वह विशेष कोशिका जो संवेदी अंगों से संकेत ग्रहण करके मस्तिष्क या प्रभावी अंग तक पहुँचाती है।"
+      "definition": "तंत्रिका तंत्र की वह विशेष कोशिका जो संवेदी अंगों से संकेत ग्रहण करके मस्तिष्क या प्रभावी अंग तक पहुँचाती है।",
+      "definitionEn": "The specialised cell of the nervous system that receives signals from sense organs and carries them to the brain or effector organs."
     },
     {
       "term": "प्रतिवर्ती क्रिया",
       "englishTerm": "Reflex Action",
-      "definition": "उद्दीपन मिलने पर बिना सोचे समझे तुरंत होने वाली अनैच्छिक प्रतिक्रिया जैसे गर्म वस्तु छूने पर हाथ पीछे खींचना।"
+      "definition": "उद्दीपन मिलने पर बिना सोचे समझे तुरंत होने वाली अनैच्छिक प्रतिक्रिया जैसे गर्म वस्तु छूने पर हाथ पीछे खींचना।",
+      "definitionEn": "An involuntary immediate response to a stimulus without thinking such as pulling the hand back on touching a hot object."
     },
     {
       "term": "प्रतिवर्ती चाप",
       "englishTerm": "Reflex Arc",
-      "definition": "प्रतिवर्ती क्रिया के मार्ग जिसमें संदेश संवेदी अंग से मेरु रज्जु होकर पेशी तक पहुँचता है।"
+      "definition": "प्रतिवर्ती क्रिया के मार्ग जिसमें संदेश संवेदी अंग से मेरु रज्जु होकर पेशी तक पहुँचता है।",
+      "definitionEn": "The pathway of a reflex action in which the message travels from a sense organ through the spinal cord to a muscle."
     },
     {
       "term": "मेरु रज्जु",
       "englishTerm": "Spinal Cord",
-      "definition": "रीढ़ की हड्डी के भीतर स्थित तंत्रिका रज्जु जो मस्तिष्क और शरीर के भागों के बीच संदेशों का संवहन करती है।"
+      "definition": "रीढ़ की हड्डी के भीतर स्थित तंत्रिका रज्जु जो मस्तिष्क और शरीर के भागों के बीच संदेशों का संवहन करती है।",
+      "definitionEn": "The nerve cord inside the backbone that conveys messages between the brain and parts of the body."
     }
   ],
   "table": {

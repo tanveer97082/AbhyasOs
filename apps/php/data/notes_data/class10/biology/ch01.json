@@ -81,22 +81,26 @@
     {
       "term": "प्रकाश-संश्लेषण",
       "englishTerm": "Photosynthesis",
-      "definition": "क्लोरोफिल युक्त कोशिकाओं द्वारा सूर्य के प्रकाश की ऊर्जा से कार्बन डाइऑक्साइड और जल से ग्लूकोज बनाने की प्रक्रिया जिसमें ऑक्सीजन मुक्त होती है।"
+      "definition": "क्लोरोफिल युक्त कोशिकाओं द्वारा सूर्य के प्रकाश की ऊर्जा से कार्बन डाइऑक्साइड और जल से ग्लूकोज बनाने की प्रक्रिया जिसमें ऑक्सीजन मुक्त होती है।",
+      "definitionEn": "The process by which chlorophyll containing cells make glucose from carbon dioxide and water using sunlight energy and oxygen is released."
     },
     {
       "term": "क्लोरोफिल",
       "englishTerm": "Chlorophyll",
-      "definition": "हरितलवक में पाया जाने वाला हरा वर्णक जो सूर्य के प्रकाश को अवशोषित करके भोजन निर्माण प्रारंभ करता है।"
+      "definition": "हरितलवक में पाया जाने वाला हरा वर्णक जो सूर्य के प्रकाश को अवशोषित करके भोजन निर्माण प्रारंभ करता है।",
+      "definitionEn": "The green pigment found in chloroplasts that absorbs sunlight and initiates food formation."
     },
     {
       "term": "रंध्र",
       "englishTerm": "Stomata",
-      "definition": "पत्ती की सतह पर पाए जाने वाले छोटे छिद्र जिनसे गैसों का विनिमय और वाष्पोत्सर्जन द्वारा जल की हानि होती है।"
+      "definition": "पत्ती की सतह पर पाए जाने वाले छोटे छिद्र जिनसे गैसों का विनिमय और वाष्पोत्सर्जन द्वारा जल की हानि होती है।",
+      "definitionEn": "The small pores on the leaf surface through which gas exchange occurs and water is lost by transpiration."
     },
     {
       "term": "परपोषी पोषण",
       "englishTerm": "Heterotrophic Nutrition",
-      "definition": "वह पोषण विधि जिसमें जीव अपना भोजन स्वयं नहीं बनाता बल्कि दूसरों द्वारा बनाए गए भोजन पर निर्भर रहता है।"
+      "definition": "वह पोषण विधि जिसमें जीव अपना भोजन स्वयं नहीं बनाता बल्कि दूसरों द्वारा बनाए गए भोजन पर निर्भर रहता है।",
+      "definitionEn": "The mode of nutrition in which an organism does not make its own food but depends on food made by others."
     }
   ],
   "table": {

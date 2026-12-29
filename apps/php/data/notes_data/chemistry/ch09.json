@@ -20,12 +20,14 @@
     {
       "term": "समन्वय संख्या",
       "englishTerm": "Coordination Number",
-      "definition": "केंद्रीय धातु परमाणु से सीधे जुड़े लिगैंड दाता परमाणुओं की कुल संख्या।"
+      "definition": "केंद्रीय धातु परमाणु से सीधे जुड़े लिगैंड दाता परमाणुओं की कुल संख्या।",
+      "definitionEn": "The total number of ligand donor atoms directly bonded to the central metal atom or ion in a coordination entity."
     },
     {
       "term": "प्रभावी परमाणु संख्या (EAN)",
       "englishTerm": "Effective Atomic Number",
-      "definition": "EAN = Z − ऑक्सीकरण अवस्था + 2 × समन्वय संख्या।"
+      "definition": "EAN = Z − ऑक्सीकरण अवस्था + 2 × समन्वय संख्या।",
+      "definitionEn": "The total number of electrons associated with the central metal atom in a complex: EAN = Z − oxidation state + 2 × coordination number."
     }
   ],
   "table": {

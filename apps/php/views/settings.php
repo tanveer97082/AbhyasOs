@@ -3,6 +3,14 @@ declare(strict_types=1);
 
 use App\Support\Catalog;
 use App\Support\Http;
+$ssrClassVal = (string) ($ssrClass ?? 'class12');
+$ssrClassLbl = 'Class 12 BSEB';
+foreach (Catalog::all() as $cItem) {
+    if (($cItem['id'] ?? '') === $ssrClassVal) {
+        $ssrClassLbl = (string) $cItem['label'];
+        break;
+    }
+}
 ?>
 <section class="section settings-simple-page">
   <div class="section-head">
@@ -112,7 +120,7 @@ use App\Support\Http;
     <div class="settings-row settings-row-static" style="flex-wrap:wrap;">
       <div class="settings-row-icon" aria-hidden="true">📥</div>
       <div class="settings-row-body">
-        <div class="settings-row-title" id="webOfflineClassTitle">Complete Offline Mode · <span id="webOfflineClassLabel">Class 12 BSEB</span></div>
+        <div class="settings-row-title" id="webOfflineClassTitle">Complete Offline Mode · <span id="webOfflineClassLabel"><?= Http::esc($ssrClassLbl) ?></span></div>
         <div class="settings-row-sub" id="webOfflineClassSub">Download all notes, topics, papers &amp; study pages for your selected class so you can read without internet</div>
       </div>
       <div class="actions">
@@ -239,9 +247,12 @@ use App\Support\Http;
         <div class="settings-row-title">Study Reminders &amp; Quiet Hours</div>
         <div class="settings-row-sub">Opt-in reminders to keep up with your daily study goal</div>
       </div>
-      <div style="display:flex; align-items:center; gap:8px;">
+      <div style="display:flex; align-items:center; gap:10px;">
         <span id="notifyRemindersValue" class="badge" style="font-size:11px;">Off</span>
-        <input type="checkbox" id="notifyReminders" name="notifyReminders" class="checkbox" />
+        <label class="toggle-switch" aria-label="Enable study reminders">
+          <input type="checkbox" id="notifyReminders" name="notifyReminders" class="toggle-switch-input" role="switch" />
+          <span class="toggle-switch-track" aria-hidden="true"></span>
+        </label>
       </div>
     </div>
     <div class="settings-subpanel">
@@ -284,7 +295,7 @@ use App\Support\Http;
               <span>Class / Exam Track</span>
               <select name="studentClass">
                 <?php foreach (Catalog::all() as $cls): ?>
-                  <option value="<?= Http::esc($cls['id']) ?>"><?= Http::esc($cls['label']) ?></option>
+                  <option value="<?= Http::esc($cls['id']) ?>"<?= $cls['id'] === $ssrClassVal ? ' selected' : '' ?>><?= Http::esc($cls['label']) ?></option>
                 <?php endforeach; ?>
               </select>
             </label>

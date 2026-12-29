@@ -206,11 +206,13 @@ window.AbhyasOpenCode = {
 };
 
 function resolveSelectedClassTrack() {
-  const fromProfile = typeof readProfile === 'function' ? readProfile()?.studentClass : '';
   const fromUser = currentUser && currentUser.student_class ? currentUser.student_class : '';
-  const fromProfileForm = document.querySelector('#profileForm select[name="studentClass"]')?.value || '';
   const fromSwitcher = document.getElementById('quickClassSwitcher')?.value || '';
-  return fromProfileForm || fromUser || fromProfile || fromSwitcher || 'class12';
+  const fromSelected = typeof readSelectedClass === 'function' ? readSelectedClass() : '';
+  const fromSsr = document.body?.dataset?.ssrClass || '';
+  const fromProfile = typeof readProfile === 'function' ? readProfile()?.studentClass : '';
+  const fromProfileForm = document.querySelector('#profileForm select[name="studentClass"]')?.value || '';
+  return fromSelected || fromUser || fromSwitcher || fromSsr || fromProfile || fromProfileForm || 'class12';
 }
 
 function formatBytesWeb(bytes) {
@@ -326,6 +328,9 @@ function initSettingsExtensions() {
 
   document.querySelector('#profileForm select[name="studentClass"]')?.addEventListener('change', refreshStorageAndOfflineUi);
   document.getElementById('quickClassSwitcher')?.addEventListener('change', refreshStorageAndOfflineUi);
+  window.addEventListener('abhyas:profile', refreshStorageAndOfflineUi);
+  window.addEventListener('abhyas:auth', refreshStorageAndOfflineUi);
+  window.addEventListener('abhyas:class', refreshStorageAndOfflineUi);
 
   downloadBtn?.addEventListener('click', async () => {
     if (!('caches' in window)) {

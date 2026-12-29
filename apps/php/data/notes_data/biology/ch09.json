@@ -39,22 +39,26 @@
     {
       "term": "पूर्णशक्तता",
       "englishTerm": "Totipotency",
-      "definition": "पौधे की किसी एक कोशिका या छोटे टुकड़े (कर्तोतक / Explant) से सही पोषक माध्यम में पूरा नया पौधा उगा लेने की अद्भुत क्षमता।"
+      "definition": "पौधे की किसी एक कोशिका या छोटे टुकड़े (कर्तोतक / Explant) से सही पोषक माध्यम में पूरा नया पौधा उगा लेने की अद्भुत क्षमता।",
+      "definitionEn": "The capacity of any plant cell or small explant to regenerate a whole new plant when cultured on an appropriate nutrient medium."
     },
     {
       "term": "अंतःप्रजनन अवसादन",
       "englishTerm": "Inbreeding Depression",
-      "definition": "लगातार करीबी रिश्तेदार पशुओं में प्रजनन कराने से उनकी जनन क्षमता और दूध-मांस उत्पादन में आने वाली गिरावट; इसे एक बार बहिःसंकरण (Out-crossing) कराके दूर किया जाता है।"
+      "definition": "लगातार करीबी रिश्तेदार पशुओं में प्रजनन कराने से उनकी जनन क्षमता और दूध-मांस उत्पादन में आने वाली गिरावट; इसे एक बार बहिःसंकरण (Out-crossing) कराके दूर किया जाता है।",
+      "definitionEn": "Reduced fertility and productivity caused by continued close inbreeding; it can be restored by a single out-cross with unrelated superior animals of the same breed."
     },
     {
       "term": "जैव प्रबलीकरण",
       "englishTerm": "Biofortification",
-      "definition": "लोगों का स्वास्थ्य बेहतर करने के लिए फसलों में विटामिन, खनिज, प्रोटीन और अच्छी वसा की मात्रा बढ़ाकर नई पौष्टिक किस्में तैयार करने की विधि।"
+      "definition": "लोगों का स्वास्थ्य बेहतर करने के लिए फसलों में विटामिन, खनिज, प्रोटीन और अच्छी वसा की मात्रा बढ़ाकर नई पौष्टिक किस्में तैयार करने की विधि।",
+      "definitionEn": "Breeding crops with higher levels of vitamins, minerals, proteins, and healthier fats to improve public nutritional health."
     },
     {
       "term": "सोमाक्लोन",
       "englishTerm": "Somaclones",
-      "definition": "ऊतक संवर्धन (सूक्ष्मप्रवर्धन) से तैयार हजारों ऐसे पौधे जो आनुवंशिक रूप से बिल्कुल अपने मूल जनक पौधे की कॉपी होते हैं।"
+      "definition": "ऊतक संवर्धन (सूक्ष्मप्रवर्धन) से तैयार हजारों ऐसे पौधे जो आनुवंशिक रूप से बिल्कुल अपने मूल जनक पौधे की कॉपी होते हैं।",
+      "definitionEn": "Thousands of plants produced rapidly through micropropagation (tissue culture) that are genetically identical to the original parent plant."
     }
   ],
   "table": {

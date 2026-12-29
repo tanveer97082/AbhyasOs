@@ -20,7 +20,8 @@
     {
       "term": "सक्रियण ऊर्जा (Eₐ)",
       "englishTerm": "Activation Energy",
-      "definition": "अभिकारक अणुओं को देहली ऊर्जा तक पहुँचाकर उत्पाद बनाने हेतु आवश्यक अतिरिक्त ऊर्जा।"
+      "definition": "अभिकारक अणुओं को देहली ऊर्जा तक पहुँचाकर उत्पाद बनाने हेतु आवश्यक अतिरिक्त ऊर्जा।",
+      "definitionEn": "The minimum extra energy that reactant molecules must absorb to reach the threshold energy and form the activated complex."
     }
   ],
   "table": {

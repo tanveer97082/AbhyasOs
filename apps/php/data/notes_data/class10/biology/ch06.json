@@ -79,22 +79,26 @@
     {
       "term": "प्राकृतिक संसाधन",
       "englishTerm": "Natural Resources",
-      "definition": "प्रकृति से प्राप्त वे पदार्थ और ऊर्जा स्रोत जिनका मनुष्य अपनी आवश्यकताओं के लिए उपयोग करता है जैसे जल, वायु, वन और खनिज।"
+      "definition": "प्रकृति से प्राप्त वे पदार्थ और ऊर्जा स्रोत जिनका मनुष्य अपनी आवश्यकताओं के लिए उपयोग करता है जैसे जल, वायु, वन और खनिज।",
+      "definitionEn": "The substances and energy sources obtained from nature that humans use for their needs such as water, air, forests and minerals."
     },
     {
       "term": "नवीकरणीय संसाधन",
       "englishTerm": "Renewable Resources",
-      "definition": "वे संसाधन जिनका अपूर्ण उपयोग कम समय में प्रकृति द्वारा फिर से पूरा हो जाता है जैसे सौर ऊर्जा और वायु ऊर्जा।"
+      "definition": "वे संसाधन जिनका अपूर्ण उपयोग कम समय में प्रकृति द्वारा फिर से पूरा हो जाता है जैसे सौर ऊर्जा और वायु ऊर्जा।",
+      "definitionEn": "The resources whose use is replenished by nature in a short period such as solar energy and wind energy."
     },
     {
       "term": "अनवीकरणीय संसाधन",
       "englishTerm": "Non-Renewable Resources",
-      "definition": "वे संसाधन जो एक बार उपयोग के बाद समाप्त हो जाते हैं और जिन्हें बनने में लाखों वर्ष लगते हैं जैसे कोयला और पेट्रोलियम।"
+      "definition": "वे संसाधन जो एक बार उपयोग के बाद समाप्त हो जाते हैं और जिन्हें बनने में लाखों वर्ष लगते हैं जैसे कोयला और पेट्रोलियम।",
+      "definitionEn": "The resources that get exhausted after use and take millions of years to form such as coal and petroleum."
     },
     {
       "term": "वनोन्मूलन",
       "englishTerm": "Deforestation",
-      "definition": "वनों को बड़े पैमाने पर काटा जाना या नष्ट किया जाना जिससे जैव विविधता की हानि और जलवायु परिवर्तन होता है।"
+      "definition": "वनों को बड़े पैमाने पर काटा जाना या नष्ट किया जाना जिससे जैव विविधता की हानि और जलवायु परिवर्तन होता है।",
+      "definitionEn": "Large scale cutting or destruction of forests leading to loss of biodiversity and climate change."
     }
   ],
   "table": {

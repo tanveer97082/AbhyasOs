@@ -21,12 +21,14 @@
     {
       "term": "शॉट्की दोष",
       "englishTerm": "Schottky Defect",
-      "definition": "क्रिस्टल से समान संख्या में धनायन व ऋणायन का लुप्त होना — घनत्व घटता है।"
+      "definition": "क्रिस्टल से समान संख्या में धनायन व ऋणायन का लुप्त होना — घनत्व घटता है।",
+      "definitionEn": "A vacancy defect in ionic crystals where equal numbers of cations and anions are missing from their lattice sites, decreasing crystal density."
     },
     {
       "term": "फ्रेंकल दोष",
       "englishTerm": "Frenkel Defect",
-      "definition": "छोटे धनायन का अपने स्थान से हटकर अंतराकाशी स्थल में जाना — घनत्व समान रहता है।"
+      "definition": "छोटे धनायन का अपने स्थान से हटकर अंतराकाशी स्थल में जाना — घनत्व समान रहता है।",
+      "definitionEn": "A dislocation defect in ionic crystals where a smaller cation moves from its normal lattice site to an interstitial site, leaving density unchanged."
     }
   ],
   "table": {

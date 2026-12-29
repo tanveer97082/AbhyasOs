@@ -26,7 +26,7 @@ final class RevisionController
     {
         $class = trim((string) ($_GET['class'] ?? 'class12'));
         $subject = trim((string) ($_GET['subject'] ?? 'physics'));
-        $chapterId = max(1, (int) ($_GET['chapterId'] ?? ($_GET['id'] ?? 1)));
+        $chapterId = max(1, (int) ($_GET['chapterId'] ?? ($_GET['chapter'] ?? ($_GET['id'] ?? 1))));
 
         $chapter = $this->notes->loadChapter($class, $subject, $chapterId);
         if ($chapter === null) {
@@ -160,6 +160,33 @@ final class RevisionController
         $pinStmt->execute([':uid' => $userId]);
         $pinnedTopics = $pinStmt->fetchAll();
 
+        $userClass = (string) ($user['student_class'] ?? 'class12');
+        foreach ($mistakes as &$mk) {
+            $meta = $this->notes->resolveTopicMeta((string) ($mk['subject_id'] ?? ''), (string) ($mk['topic_id'] ?? ''), $userClass);
+            $mk['classId'] = $meta['classId'] !== '' ? $meta['classId'] : $userClass;
+            $mk['subjectNameEn'] = $meta['subjectNameEn'];
+            $mk['subjectNameHi'] = $meta['subjectNameHi'];
+            $mk['chapterId'] = $meta['chapterId'];
+            $mk['chapterTitleEn'] = $meta['chapterTitleEn'];
+            $mk['chapterTitleHi'] = $meta['chapterTitleHi'];
+            $mk['topicTitleEn'] = $meta['topicTitleEn'];
+            $mk['topicTitleHi'] = $meta['topicTitleHi'];
+        }
+        unset($mk);
+
+        foreach ($pinnedTopics as &$pt) {
+            $pClass = trim((string) ($pt['class_id'] ?? '')) ?: $userClass;
+            $meta = $this->notes->resolveTopicMeta((string) ($pt['subject_id'] ?? ''), (string) ($pt['topic_id'] ?? ''), $pClass);
+            $pt['subjectNameEn'] = $meta['subjectNameEn'];
+            $pt['subjectNameHi'] = $meta['subjectNameHi'];
+            if (empty($pt['chapter_id']) && $meta['chapterId'] > 0) {
+                $pt['chapter_id'] = $meta['chapterId'];
+            }
+            $pt['topicTitleEn'] = $meta['topicTitleEn'];
+            $pt['topicTitleHi'] = $meta['topicTitleHi'];
+        }
+        unset($pt);
+
         Http::json([
             'ok' => true,
             'mistakes' => $mistakes,
@@ -264,6 +291,45 @@ final class RevisionController
         $chTitleHi = trim((string) ($chapter['titleHindi'] ?? $chapter['titleEnglish'] ?? "अध्याय {$chapterId}"));
         $chTitleEn = trim((string) ($chapter['titleEnglish'] ?? $chapter['titleHindi'] ?? "Chapter {$chapterId}"));
 
+        // Build lookup map of English definitions from tableEn.rows, keyPointGroupsEn, and aligned importantFactsEn
+        $enDefMap = [];
+        $normalizeTerm = static function (string $s): string {
+            $clean = preg_replace('/\([^)]*\)/u', '', mb_strtolower(trim($s), 'UTF-8')) ?? '';
+            $clean = preg_replace('/[^\p{L}\p{N}]+/u', ' ', $clean) ?? '';
+            return trim($clean);
+        };
+        if (is_array($chapter['tableEn']['rows'] ?? null)) {
+            foreach ($chapter['tableEn']['rows'] as $row) {
+                if (!is_array($row) || count($row) < 2) {
+                    continue;
+                }
+                $k = $normalizeTerm((string) $row[0]);
+                $v = trim((string) $row[1]);
+                if ($k !== '' && $v !== '' && preg_match('/\p{Devanagari}/u', $v) !== 1) {
+                    $enDefMap[$k] = $v;
+                }
+            }
+        }
+        if (is_array($chapter['keyPointGroupsEn'] ?? null)) {
+            foreach ($chapter['keyPointGroupsEn'] as $grp) {
+                $pts = is_array($grp['points'] ?? null) ? $grp['points'] : (is_array($grp['items'] ?? null) ? $grp['items'] : []);
+                foreach ($pts as $pt) {
+                    $ptStr = trim(strip_tags((string) $pt));
+                    if ($ptStr === '' || preg_match('/\p{Devanagari}/u', $ptStr) === 1) {
+                        continue;
+                    }
+                    if (preg_match('/^([^:—–]{2,70}?)\s*(?::|—|–)\s*(.+)$/u', $ptStr, $m) === 1) {
+                        $k = $normalizeTerm($m[1]);
+                        if ($k !== '' && !isset($enDefMap[$k])) {
+                            $enDefMap[$k] = trim($m[2]);
+                        }
+                    }
+                }
+            }
+        }
+        $factsHi = is_array($chapter['importantFacts'] ?? null) ? $chapter['importantFacts'] : [];
+        $factsEn = is_array($chapter['importantFactsEn'] ?? null) ? $chapter['importantFactsEn'] : [];
+
         // 1. Definitions
         if (is_array($chapter['definitions'] ?? null)) {
             foreach ($chapter['definitions'] as $idx => $def) {
@@ -271,9 +337,41 @@ final class RevisionController
                     continue;
                 }
                 $term = trim((string) ($def['term'] ?? ''));
-                $termEn = trim((string) ($def['englishTerm'] ?? $term));
+                $termEn = trim((string) ($def['englishTerm'] ?? ''));
+                if ($termEn === '' || $termEn === $term) {
+                    if (
+                        preg_match('/\p{Devanagari}/u', $term) === 1
+                        && preg_match('/\(([^()]*[A-Za-z][^()]*)\)\s*$/u', $term, $tm) === 1
+                        && preg_match('/\p{Devanagari}/u', $tm[1]) !== 1
+                    ) {
+                        $termEn = trim($tm[1]);
+                    } elseif ($termEn === '') {
+                        $termEn = $term;
+                    }
+                }
                 $backHi = trim((string) ($def['definition'] ?? $def['def'] ?? ''));
-                $backEn = trim((string) ($def['definitionEn'] ?? $backHi));
+                $backEn = trim((string) ($def['definitionEn'] ?? ''));
+                if ($backEn === '' || preg_match('/\p{Devanagari}/u', $backEn) === 1) {
+                    $k = $normalizeTerm($termEn !== '' ? $termEn : $term);
+                    if ($k !== '' && isset($enDefMap[$k])) {
+                        $backEn = $enDefMap[$k];
+                    } else {
+                        // Try matching aligned importantFacts -> importantFactsEn
+                        $hiClean = trim(strip_tags($backHi));
+                        foreach ($factsHi as $fi => $fh) {
+                            if (trim(strip_tags((string) $fh)) === $hiClean && isset($factsEn[$fi]) && is_string($factsEn[$fi])) {
+                                $candidate = trim((string) $factsEn[$fi]);
+                                if ($candidate !== '' && preg_match('/\p{Devanagari}/u', $candidate) !== 1) {
+                                    $backEn = $candidate;
+                                    break;
+                                }
+                            }
+                        }
+                    }
+                }
+                if ($backEn === '') {
+                    $backEn = $backHi;
+                }
                 if (($term === '' && $termEn === '') || ($backHi === '' && $backEn === '')) {
                     continue;
                 }
@@ -397,12 +495,19 @@ final class RevisionController
             if (preg_match('/^([^:।?!]{4,72}?)\s*(?::|—|–)\s+.+$/u', $plain, $m) === 1 && !preg_match('/https?$/i', $m[1])) {
                 return $this->truncateTitle($m[1], 68);
             }
-            if ($isFormula && preg_match('/^([^=।?!]{4,68}?)\s*=\s*.+$/u', $plain, $m) === 1) {
+            if ($isFormula && preg_match('/^(.{4,58}?)\s+(?:is|are|states|gives)\s+[^=]*=[^=]+$/iu', $plain, $m) === 1) {
+                $subject = trim($m[1]);
+                if (preg_match('/[\p{L}]{3,}/u', $subject) === 1 && !preg_match('/[+\/*^_\\\\]|^\d/', $subject)) {
+                    return $this->truncateTitle($subject, 68);
+                }
+            }
+            if ($isFormula && preg_match('/^([^=।?!]{4,48}?)\s*=\s*.+$/u', $plain, $m) === 1) {
                 $lhs = trim($m[1]);
-                $isProseCondition = preg_match('/^(?:(?:if|for|when|let|given|where)\b|यदि\s|अगर\s|जब\s|माना\s|जहाँ\s)/iu', $lhs) === 1
-                    || preg_match('/^\d/', $lhs) === 1
+                $isProseOrExpr = preg_match('/^(?:(?:if|for|when|let|given|where|the)\b|यदि\s|अगर\s|जब\s|माना\s|जहाँ\s)/iu', $lhs) === 1
+                    || preg_match('/\b(?:is|are|was|were|gives|states|equals|where|of the)\b/i', $lhs) === 1
+                    || preg_match('/[+\-*\/^_\\\\]|\d/', $lhs) === 1
                     || str_contains($lhs, ',');
-                if (!$isProseCondition && mb_strlen($lhs, 'UTF-8') >= 4 && preg_match('/[\p{L}]/u', $lhs) === 1) {
+                if (!$isProseOrExpr && mb_strlen($lhs, 'UTF-8') >= 4 && mb_strlen($lhs, 'UTF-8') <= 36 && preg_match('/[\p{L}]/u', $lhs) === 1) {
                     return $this->truncateTitle($lhs, 68);
                 }
             }

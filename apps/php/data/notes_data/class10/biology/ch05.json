@@ -79,22 +79,26 @@
     {
       "term": "पारिस्थितिकी तंत्र",
       "englishTerm": "Ecosystem",
-      "definition": "ऐसी व्यवस्था जिसमें जीव और उनके भौतिक पर्यावरण के बीच परस्पर क्रियाएँ होती रहती हैं।"
+      "definition": "ऐसी व्यवस्था जिसमें जीव और उनके भौतिक पर्यावरण के बीच परस्पर क्रियाएँ होती रहती हैं।",
+      "definitionEn": "A system in which there are interactions between organisms and their physical environment."
     },
     {
       "term": "उत्पादक",
       "englishTerm": "Producer",
-      "definition": "वे हरे पादप जो प्रकाश-संश्लेषण द्वारा अपना भोजन स्वयं बनाकर अन्य जीवों के लिए भोजन का स्रोत बनते हैं।"
+      "definition": "वे हरे पादप जो प्रकाश-संश्लेषण द्वारा अपना भोजन स्वयं बनाकर अन्य जीवों के लिए भोजन का स्रोत बनते हैं।",
+      "definitionEn": "The green plants that make their own food by photosynthesis and form the source of food for other organisms."
     },
     {
       "term": "उपभोक्ता",
       "englishTerm": "Consumer",
-      "definition": "वे जीव जो भोजन के लिए उत्पादकों या अन्य जीवों पर निर्भर रहते हैं और अपना भोजन स्वयं नहीं बनाते।"
+      "definition": "वे जीव जो भोजन के लिए उत्पादकों या अन्य जीवों पर निर्भर रहते हैं और अपना भोजन स्वयं नहीं बनाते।",
+      "definitionEn": "The organisms that depend on producers or other organisms for food and do not make their own food."
     },
     {
       "term": "अपघटक",
       "englishTerm": "Decomposer",
-      "definition": "वे जीव जैसे बैक्टीरिया और कवक जो मृत जीवों के अपघटन से पोषक तत्व पर्यावरण में वापस लौटाते हैं।"
+      "definition": "वे जीव जैसे बैक्टीरिया और कवक जो मृत जीवों के अपघटन से पोषक तत्व पर्यावरण में वापस लौटाते हैं।",
+      "definitionEn": "The organisms such as bacteria and fungi that return nutrients to the environment by decomposing dead organisms."
     }
   ],
   "table": {

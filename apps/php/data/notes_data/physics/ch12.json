@@ -45,12 +45,14 @@
     {
       "term": "आयनन ऊर्जा (Ionisation Energy)",
       "englishTerm": "Ionisation Energy",
-      "definition": "किसी परमाणु की मूल अवस्था (n = 1) से इलेक्ट्रॉन को पूर्णतः बाहर (n = ∞) निकालने के लिए आवश्यक न्यूनतम ऊर्जा (हाइड्रोजन के लिए 13.6 eV)।"
+      "definition": "किसी परमाणु की मूल अवस्था (n = 1) से इलेक्ट्रॉन को पूर्णतः बाहर (n = ∞) निकालने के लिए आवश्यक न्यूनतम ऊर्जा (हाइड्रोजन के लिए 13.6 eV)।",
+      "definitionEn": "The minimum energy required to completely remove an electron from the ground state (n = 1) of an atom to infinity (13.6 eV for hydrogen)."
     },
     {
       "term": "उत्तेजन विभव (Excitation Potential)",
       "englishTerm": "Excitation Potential",
-      "definition": "वह न्यूनतम त्वरक विभव जो इलेक्ट्रॉन को निम्न ऊर्जा स्तर से किसी उच्च ऊर्जा स्तर में उत्तेजित करने के लिए आवश्यक होता है।"
+      "definition": "वह न्यूनतम त्वरक विभव जो इलेक्ट्रॉन को निम्न ऊर्जा स्तर से किसी उच्च ऊर्जा स्तर में उत्तेजित करने के लिए आवश्यक होता है।",
+      "definitionEn": "The minimum accelerating potential required to excite an electron from a lower energy state to a higher allowed energy state."
     }
   ],
   "table": {

@@ -84,17 +84,7 @@ final class QuizController
 
         foreach ($selected as $idx => $mcq) {
             $qid = (string) ($mcq['id'] ?? "{$subjectId}-q{$idx}");
-            $correctIdx = (int) ($mcq['correctIndex'] ?? 0);
-
-            $answerKey[$qid] = [
-                'correctIndex' => $correctIdx,
-                'topicId' => (string) ($mcq['topicId'] ?? "{$subjectId}-ch" . (int) ($mcq['chapterId'] ?? 0)),
-                'chapterId' => (int) ($mcq['chapterId'] ?? 0),
-                'question' => (string) ($mcq['question'] ?? ''),
-                'questionEn' => (string) ($mcq['questionEn'] ?? ''),
-                'explanation' => (string) ($mcq['explanation'] ?? ''),
-                'explanationEn' => (string) ($mcq['explanationEn'] ?? ''),
-            ];
+            $answerKey[$qid] = $this->buildAnswerKeyEntry($mcq, $subjectId);
 
             // Strip answer keys & explanations before sending to client
             $publicQuestions[] = $this->buildPublicQuestion($mcq, $qid, $lang);
@@ -284,17 +274,7 @@ final class QuizController
 
         foreach ($selected as $idx => $mcq) {
             $qid = (string) ($mcq['id'] ?? "{$paperId}-q{$idx}");
-            $correctIdx = (int) ($mcq['correctIndex'] ?? 0);
-
-            $answerKey[$qid] = [
-                'correctIndex' => $correctIdx,
-                'topicId' => (string) ($mcq['topicId'] ?? "{$subjectId}-ch" . (int) ($mcq['chapterId'] ?? 0)),
-                'chapterId' => (int) ($mcq['chapterId'] ?? 0),
-                'question' => (string) ($mcq['question'] ?? ''),
-                'questionEn' => (string) ($mcq['questionEn'] ?? ''),
-                'explanation' => (string) ($mcq['explanation'] ?? ''),
-                'explanationEn' => (string) ($mcq['explanationEn'] ?? ''),
-            ];
+            $answerKey[$qid] = $this->buildAnswerKeyEntry($mcq, $subjectId);
 
             $publicQuestions[] = $this->buildPublicQuestion($mcq, $qid, $lang);
         }
@@ -431,6 +411,9 @@ final class QuizController
                 }
             }
 
+            $answerKey[$qid]['selectedIndex'] = $hasSelection ? $selectedIdx : null;
+            $answerKey[$qid]['outcome'] = $outcome;
+
             $review[] = [
                 'id' => $qid,
                 'selectedIndex' => $hasSelection ? $selectedIdx : null,
@@ -449,6 +432,7 @@ final class QuizController
         $maxScore = round($total * $marking['correct'], 2);
         $accuracy = ($correct + $wrong) > 0 ? round(($correct / ($correct + $wrong)) * 100, 1) : 0.0;
         $isMysql = Database::driver() === 'mysql';
+        $persistedKeyJson = json_encode($answerKey, JSON_UNESCAPED_UNICODE) ?: (string) $attempt['answer_key_json'];
 
         $pdo->beginTransaction();
         try {
@@ -456,12 +440,12 @@ final class QuizController
                 ? 'UPDATE quiz_attempts
                    SET correct_count = :cor, wrong_count = :wrg, skipped_count = :skp,
                        score = :score, max_score = :maxScore, accuracy_pct = :acc,
-                       duration_sec = :dur, status = :status, submitted_at = NOW()
+                       duration_sec = :dur, answer_key_json = :keyJson, status = :status, submitted_at = NOW()
                    WHERE id = :id AND user_id = :uid'
                 : 'UPDATE quiz_attempts
                    SET correct_count = :cor, wrong_count = :wrg, skipped_count = :skp,
                        score = :score, max_score = :maxScore, accuracy_pct = :acc,
-                       duration_sec = :dur, status = :status, submitted_at = datetime(\'now\')
+                       duration_sec = :dur, answer_key_json = :keyJson, status = :status, submitted_at = datetime(\'now\')
                    WHERE id = :id AND user_id = :uid';
 
             $upd = $pdo->prepare($updSql);
@@ -473,6 +457,7 @@ final class QuizController
                 ':maxScore' => $maxScore,
                 ':acc' => $accuracy,
                 ':dur' => $durationSec,
+                ':keyJson' => $persistedKeyJson,
                 ':status' => 'submitted',
                 ':id' => $attemptId,
                 ':uid' => $userId,
@@ -675,6 +660,27 @@ final class QuizController
             'lang' => $lang !== '' ? $lang : 'bilingual',
             'questions' => $byId,
         ]);
+    }
+
+    /**
+     * @param array<string, mixed> $mcq
+     * @return array<string, mixed>
+     */
+    private function buildAnswerKeyEntry(array $mcq, string $subjectId): array
+    {
+        $optsHi = is_array($mcq['options'] ?? null) ? array_values(array_map('strval', $mcq['options'])) : [];
+        $optsEn = is_array($mcq['optionsEn'] ?? null) ? array_values(array_map('strval', $mcq['optionsEn'])) : [];
+        return [
+            'correctIndex' => (int) ($mcq['correctIndex'] ?? 0),
+            'topicId' => (string) ($mcq['topicId'] ?? "{$subjectId}-ch" . (int) ($mcq['chapterId'] ?? 0)),
+            'chapterId' => (int) ($mcq['chapterId'] ?? 0),
+            'question' => (string) ($mcq['question'] ?? ''),
+            'questionEn' => (string) ($mcq['questionEn'] ?? ''),
+            'options' => $optsHi,
+            'optionsEn' => $optsEn,
+            'explanation' => (string) ($mcq['explanation'] ?? ''),
+            'explanationEn' => (string) ($mcq['explanationEn'] ?? ''),
+        ];
     }
 
     /**

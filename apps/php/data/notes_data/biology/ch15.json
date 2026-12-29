@@ -37,22 +37,26 @@
     {
       "term": "जैव विविधता हॉटस्पॉट (तप्त स्थल)",
       "englishTerm": "Biodiversity Hotspots",
-      "definition": "ऐसे खास इलाके जहाँ बहुत ज्यादा जातियाँ हों, ऐसी जातियाँ हों जो दुनिया में कहीं और न मिलती हों (स्थानिकता), और जिन पर खत्म होने का भारी खतरा हो।"
+      "definition": "ऐसे खास इलाके जहाँ बहुत ज्यादा जातियाँ हों, ऐसी जातियाँ हों जो दुनिया में कहीं और न मिलती हों (स्थानिकता), और जिन पर खत्म होने का भारी खतरा हो।",
+      "definitionEn": "Regions characterised by exceptionally high species richness, high endemism, and accelerated habitat loss prioritised for conservation."
     },
     {
       "term": "स्थानिकता (Endemism)",
       "englishTerm": "Endemism",
-      "definition": "किसी जीव या पौधे का केवल एक खास इलाके में ही पाया जाना और दुनिया में प्राकृतिक रूप से कहीं और न मिलना।"
+      "definition": "किसी जीव या पौधे का केवल एक खास इलाके में ही पाया जाना और दुनिया में प्राकृतिक रूप से कहीं और न मिलना।",
+      "definitionEn": "The ecological state of a species being strictly confined to a specific geographical region and found nowhere else naturally."
     },
     {
       "term": "निम्नताप परिरक्षण",
       "englishTerm": "Cryopreservation",
-      "definition": "खत्म होने की कगार पर खड़े जीवों के युग्मकों, बीजों या ऊतकों को −196°C पर तरल (द्रव) नाइट्रोजन में सालों तक जिंदा सुरक्षित रखने की तकनीक।"
+      "definition": "खत्म होने की कगार पर खड़े जीवों के युग्मकों, बीजों या ऊतकों को −196°C पर तरल (द्रव) नाइट्रोजन में सालों तक जिंदा सुरक्षित रखने की तकनीक।",
+      "definitionEn": "Ex-situ preservation technique in which gametes, embryos, or tissues of threatened species are kept viable for long periods in liquid nitrogen at −196°C."
     },
     {
       "term": "पवित्र उपवन",
       "englishTerm": "Sacred Groves",
-      "definition": "धार्मिक आस्था और परंपरा के नाम पर बचाए गए जंगलों के ऐसे हिस्से जहाँ स्थानीय लोग किसी पेड़ को काटने या जानवर को मारने नहीं देते।"
+      "definition": "धार्मिक आस्था और परंपरा के नाम पर बचाए गए जंगलों के ऐसे हिस्से जहाँ स्थानीय लोग किसी पेड़ को काटने या जानवर को मारने नहीं देते।",
+      "definitionEn": "Patches of virgin forest protected through traditional religious beliefs and cultural reverence, providing total protection to resident flora and fauna."
     }
   ],
   "table": {

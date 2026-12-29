@@ -20,7 +20,8 @@
     {
       "term": "सुसंगत क्षेत्र",
       "englishTerm": "Feasible Region",
-      "definition": "सभी व्यवरोधों तथा ऋणेतर शर्तों (x ≥ 0, y ≥ 0) को संतुष्ट करने वाला उभयनिष्ठ ग्राफीय क्षेत्र।"
+      "definition": "सभी व्यवरोधों तथा ऋणेतर शर्तों (x ≥ 0, y ≥ 0) को संतुष्ट करने वाला उभयनिष्ठ ग्राफीय क्षेत्र।",
+      "definitionEn": "Common region of all constraints"
     }
   ],
   "table": {

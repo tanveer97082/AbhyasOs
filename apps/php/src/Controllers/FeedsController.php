@@ -31,6 +31,7 @@ final class FeedsController
         $files = [
             'notices' => 'bseb_2027_notices.json',
             'bseb' => 'bseb_2027_notices.json',
+            'cbse' => 'bseb_2027_notices.json',
             'jee' => 'jee_official_feed.json',
             'neet' => 'neet_official_feed.json',
             'ebooks' => 'official_ebooks.json',
@@ -47,6 +48,7 @@ final class FeedsController
                 if ($data === null) {
                     Http::error("Feed file {$rel} not found in NOTES_DATA_DIR.", 404);
                 }
+                $data = $this->transformOfficialFeed($data, $type);
                 return ['ok' => true, 'type' => $type, 'data' => $data];
             }, 1800, "official:{$type}");
         }
@@ -68,7 +70,8 @@ final class FeedsController
         Http::cachedFileJson($paths, function () use ($bundleFiles): array {
             $bundle = [];
             foreach ($bundleFiles as $key => $file) {
-                $bundle[$key] = $this->notes->readSafeJson($file) ?? [];
+                $raw = $this->notes->readSafeJson($file) ?? [];
+                $bundle[$key] = $this->transformOfficialFeed($raw, $key);
             }
             return ['ok' => true, 'feeds' => $bundle];
         }, 1800, 'official:all');
@@ -408,10 +411,24 @@ final class FeedsController
             ));
             $coveragePct = $totalChapters > 0 ? (int) round(($completedChapters / $totalChapters) * 100) : 0;
 
+            $subjEn = (string) ($row['e'] ?? ($scopeSubj['subjectEnglish'] ?? $sid));
+            $subjHi = (string) ($row['h'] ?? ($scopeSubj['subjectHindi'] ?? $sid));
+            if (
+                in_array($classFilter, ['neet_jee', 'neet-jee', 'jee_neet', 'neet', 'jee'], true)
+                && in_array($sid, ['physics', 'chemistry', 'mathematics', 'biology'], true)
+            ) {
+                if (!str_contains($subjEn, 'Class 12')) {
+                    $subjEn .= ' (Class 12 · BSEB)';
+                }
+                if (!str_contains($subjHi, 'कक्षा 12')) {
+                    $subjHi .= ' (कक्षा 12 · BSEB)';
+                }
+            }
+
             $subjects[] = [
                 'subjectId' => $sid,
-                'subjectEnglish' => (string) ($row['e'] ?? ($scopeSubj['subjectEnglish'] ?? $sid)),
-                'subjectHindi' => (string) ($row['h'] ?? ($scopeSubj['subjectHindi'] ?? $sid)),
+                'subjectEnglish' => $subjEn,
+                'subjectHindi' => $subjHi,
                 'classId' => Catalog::classForSubject($sid),
                 'totalChapters' => $totalChapters,
                 'completedChapters' => $completedChapters,
@@ -634,8 +651,8 @@ final class FeedsController
 
     /**
      * GET /api/feeds/notifications — Targeted exam popup notifications feed.
-     * Reads public/uploads/latest_notifications.json if present, else returns an empty list
-     * so clients never trigger 404 console errors when no popup notices exist yet.
+     * Reads public/uploads/latest_notifications.json if present, filters legacy/archive
+     * entries, decodes HTML entities, and returns an empty list if none are current.
      */
     public function notifications(): never
     {
@@ -645,9 +662,164 @@ final class FeedsController
             $raw = file_get_contents($feedPath);
             $decoded = is_string($raw) ? json_decode($raw, true) : null;
             if (is_array($decoded['items'] ?? null)) {
-                $items = $decoded['items'];
+                $minYear = max(2025, (int) date('Y') - 1);
+                foreach ($decoded['items'] as $it) {
+                    if (!is_array($it)) {
+                        continue;
+                    }
+                    $title = $this->decodeEntities((string) ($it['title'] ?? ''));
+                    $url = trim((string) ($it['url'] ?? ''));
+                    if ($title === '' || preg_match('/^(?:view|download)\s*\([^)]*\)\s*$/i', $title) === 1) {
+                        continue;
+                    }
+                    if (!$this->isCurrentNotificationItem($title, $url, (string) ($it['source_id'] ?? ''), $minYear)) {
+                        continue;
+                    }
+                    $it['title'] = $title;
+                    if (isset($it['summary']) && is_string($it['summary'])) {
+                        $it['summary'] = $this->decodeEntities($it['summary']);
+                    }
+                    if (isset($it['source']) && is_string($it['source'])) {
+                        $it['source'] = $this->decodeEntities($it['source']);
+                    }
+                    $items[] = $it;
+                }
             }
         }
-        Http::json(['ok' => true, 'items' => $items]);
+        Http::json(['ok' => true, 'items' => array_values($items)]);
+    }
+
+    private function decodeEntities(string $value): string
+    {
+        $cur = str_replace(["\xc2\xa0", '&nbsp;'], ' ', $value);
+        for ($i = 0; $i < 4; $i++) {
+            $next = html_entity_decode($cur, ENT_QUOTES | ENT_HTML5, 'UTF-8');
+            if ($next === $cur) {
+                break;
+            }
+            $cur = $next;
+        }
+        $cur = str_replace("\xc2\xa0", ' ', $cur);
+        return trim((string) (preg_replace('/\s+/u', ' ', $cur) ?? $cur));
+    }
+
+    private function isCurrentNotificationItem(string $title, string $url, string $sourceId, int $minYear): bool
+    {
+        $haystack = $title . ' ' . $url;
+        if (preg_match('/\b(?:DUET|UGC[\s\-]?NET|JNUEE|CEEB|NCHM|IGNOU|CMAT|GPAT|CSIR[\s\-]?UGC|ASSAM\s+OLYMPIAD)\b/i', $haystack) === 1) {
+            return false;
+        }
+        $years = [];
+        if (preg_match_all('/\b(20\d{2})\b/', $haystack, $m)) {
+            foreach ($m[1] as $y) {
+                $years[] = (int) $y;
+            }
+        }
+        if ($years !== []) {
+            if (max($years) < $minYear) {
+                return false;
+            }
+        } elseif ($sourceId === 'nta-main') {
+            return false;
+        }
+        return true;
+    }
+
+    private function resolveOfficialNoticeYear(string $title, string $url, mixed $fallbackYear): int|string|null
+    {
+        if (preg_match('/\b(?:JEE|NEET|CBSE|BSEB|NTA)[\s\-\x{2013}\x{2014}()A-Za-z]*(202[0-9]|203[0-5])\b/iu', $title, $m) === 1) {
+            return (int) $m[1];
+        }
+        if (preg_match('/\b(202[0-9]|203[0-5])\s*(?:Session|Re-?Exam|Result|Admit|Bulletin|Syllabus)\b/i', $title, $m) === 1) {
+            return (int) $m[1];
+        }
+        if ($url !== '' && preg_match('/\/uploads\/(20\d{2})\//', $url, $m) === 1) {
+            return (int) $m[1];
+        }
+        if (preg_match('/\b(202[0-9]|203[0-5])\b/', $title, $m) === 1) {
+            return (int) $m[1];
+        }
+        return is_numeric($fallbackYear) ? (int) $fallbackYear : ($fallbackYear !== '' ? (string) $fallbackYear : null);
+    }
+
+    private function transformOfficialFeed(mixed $data, string $type): mixed
+    {
+        if (in_array($type, ['notices', 'bseb', 'cbse'], true) && is_array($data)) {
+            $out = [];
+            foreach ($data as $item) {
+                if (!is_array($item)) {
+                    continue;
+                }
+                if (($item['status'] ?? '') === 'trash' || ($item['status'] ?? '') === 'draft' || !empty($item['deletedAt'])) {
+                    continue;
+                }
+                $scope = strtolower(trim((string) ($item['scope'] ?? '')));
+                $isBseb = $scope === 'bseb' || ($scope === '' && str_starts_with(strtolower((string) ($item['id'] ?? '')), 'bseb'));
+                if ($type === 'bseb' && !$isBseb) {
+                    continue;
+                }
+                if ($type === 'cbse' && $isBseb) {
+                    continue;
+                }
+                foreach (['titleEn', 'titleHi', 'summaryEn', 'summaryHi', 'category', 'circularNo', 'title'] as $k) {
+                    if (isset($item[$k]) && is_string($item[$k])) {
+                        $item[$k] = $this->decodeEntities($item[$k]);
+                    }
+                }
+                $out[] = $item;
+            }
+            return array_values($out);
+        }
+
+        if (in_array($type, ['jee', 'neet'], true) && is_array($data)) {
+            if (is_array($data['history'] ?? null)) {
+                foreach ($data['history'] as $hk => $hv) {
+                    if (is_string($hv)) {
+                        $data['history'][$hk] = $this->decodeEntities($hv);
+                    }
+                }
+            }
+            if (is_array($data['notifications'] ?? null)) {
+                $examTag = $type === 'neet' ? 'NEET (UG)' : 'JEE (Main)';
+                $seen = [];
+                $cleaned = [];
+                foreach ($data['notifications'] as $item) {
+                    if (!is_array($item)) {
+                        continue;
+                    }
+                    $rawTitle = $this->decodeEntities((string) ($item['title'] ?? ''));
+                    if ($rawTitle === '' || preg_match('/^(?:view|download|click\s*here)\s*(?:\([^)]*\))?\s*$/i', $rawTitle) === 1) {
+                        continue;
+                    }
+                    $url = trim((string) ($item['url'] ?? ''));
+                    $yr = $this->resolveOfficialNoticeYear($rawTitle, $url, $item['year'] ?? '');
+                    if (preg_match('/^(?:f\.?a\.?q\.?s?|information bulletin|syllabus|public notice)$/i', $rawTitle) === 1) {
+                        $rawTitle = $yr !== null && $yr !== ''
+                            ? "{$examTag} {$yr} — {$rawTitle}"
+                            : "{$examTag} — {$rawTitle}";
+                    }
+                    $dedupeKey = mb_strtolower($rawTitle, 'UTF-8') . '::' . mb_strtolower($url !== '' ? $url : (string) $yr, 'UTF-8');
+                    if (isset($seen[$dedupeKey])) {
+                        continue;
+                    }
+                    $seen[$dedupeKey] = true;
+                    $item['title'] = $rawTitle;
+                    $item['year'] = $yr;
+                    if (isset($item['source']) && is_string($item['source'])) {
+                        $src = $this->decodeEntities($item['source']);
+                        if (is_numeric($yr) && preg_match('/^(JEE Main Public Notices)\s+\d{4}$/i', $src, $sm) === 1) {
+                            $src = $sm[1] . ' ' . $yr;
+                        }
+                        $item['source'] = $src;
+                    }
+                    $cleaned[] = $item;
+                }
+                usort($cleaned, static fn (array $a, array $b): int => ((int) ($b['year'] ?? 0)) <=> ((int) ($a['year'] ?? 0)));
+                $data['notifications'] = $cleaned;
+            }
+            return $data;
+        }
+
+        return $data;
     }
 }

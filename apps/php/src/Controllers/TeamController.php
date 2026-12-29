@@ -203,6 +203,58 @@ final class TeamController
         ]);
     }
 
+    /**
+     * GET /api/team/my — Lists team rooms created or joined by the current logged-in user.
+     */
+    public function myTeams(): never
+    {
+        $user = AuthMiddleware::requireUser();
+        $userId = (int) $user['id'];
+        $pdo = Database::pdo();
+
+        $stmt = $pdo->prepare(
+            'SELECT t.id, t.code, t.name, t.class_id, t.subject_id, t.tier, t.max_members, t.created_at,
+                    tm.role, tm.best_score, tm.tests_taken, tm.joined_at,
+                    (SELECT COUNT(*) FROM team_members tm2 WHERE tm2.team_id = t.id) AS member_count,
+                    u.name AS owner_name
+             FROM team_members tm
+             JOIN teams t ON t.id = tm.team_id
+             JOIN users u ON u.id = t.owner_user_id
+             WHERE tm.user_id = :uid
+             ORDER BY tm.joined_at DESC, t.created_at DESC
+             LIMIT 50'
+        );
+        $stmt->execute([':uid' => $userId]);
+        $rows = $stmt->fetchAll();
+
+        $origin = $this->resolveOrigin();
+        $teams = [];
+        foreach ($rows as $r) {
+            $code = (string) ($r['code'] ?? '');
+            $teams[] = [
+                'code' => $code,
+                'name' => (string) ($r['name'] ?? ''),
+                'classId' => (string) ($r['class_id'] ?? 'class12'),
+                'subjectId' => (string) ($r['subject_id'] ?? ''),
+                'tier' => (string) ($r['tier'] ?? 'board'),
+                'role' => (string) ($r['role'] ?? 'member'),
+                'ownerName' => (string) ($r['owner_name'] ?? ''),
+                'memberCount' => (int) ($r['member_count'] ?? 1),
+                'maxMembers' => (int) ($r['max_members'] ?? 50),
+                'bestScore' => (float) ($r['best_score'] ?? 0),
+                'testsTaken' => (int) ($r['tests_taken'] ?? 0),
+                'inviteUrl' => $this->inviteUrl($code, $origin),
+                'createdAt' => (string) ($r['created_at'] ?? ''),
+            ];
+        }
+
+        Http::json([
+            'ok' => true,
+            'appOrigin' => $origin,
+            'teams' => $teams,
+        ], 200, ['Cache-Control' => 'private, no-store']);
+    }
+
     private function resolveOrigin(): string
     {
         $validateOrigin = static function (string $raw): ?string {

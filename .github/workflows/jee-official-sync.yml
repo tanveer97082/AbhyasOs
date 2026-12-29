@@ -2,7 +2,7 @@ name: JEE + NEET Official Feed Sync
 
 # Auto-fetch official JEE & NEET notifications + paper links daily.
 # Scripts only talk to official sites (jeemain.nta.nic.in, jeeadv.ac.in, neet.nta.nic.in)
-# and WRITE apps/android/app/src/main/assets/notes_data/jee_official_feed.json + neet_official_feed.json
+# and WRITE both apps/android/app/src/main/assets/notes_data and apps/php/data/notes_data feeds
 # (never wipe data on failure).
 
 on:
@@ -29,7 +29,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add apps/android/app/src/main/assets/notes_data/jee_official_feed.json apps/android/app/src/main/assets/notes_data/neet_official_feed.json
+          git add apps/android/app/src/main/assets/notes_data/jee_official_feed.json apps/android/app/src/main/assets/notes_data/neet_official_feed.json apps/php/data/notes_data/jee_official_feed.json apps/php/data/notes_data/neet_official_feed.json
           if git diff --cached --quiet; then
             echo "No JEE feed changes."
           else

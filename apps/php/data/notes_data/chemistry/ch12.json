@@ -21,12 +21,14 @@
     {
       "term": "टॉलेन परीक्षण",
       "englishTerm": "Tollen’s Test",
-      "definition": "ऐल्डिहाइड व कीटोन में अंतर करने का रजत दर्पण परीक्षण।"
+      "definition": "ऐल्डिहाइड व कीटोन में अंतर करने का रजत दर्पण परीक्षण।",
+      "definitionEn": "The silver mirror test using ammoniacal silver nitrate solution to distinguish aldehydes from ketones."
     },
     {
       "term": "HVZ अभिक्रिया",
       "englishTerm": "Hell-Volhard-Zelinsky",
-      "definition": "लाल फॉस्फोरस + X₂ द्वारा α-H युक्त कार्बोक्सिलिक अम्ल का α-हैलोअम्ल में रूपांतरण।"
+      "definition": "लाल फॉस्फोरस + X₂ द्वारा α-H युक्त कार्बोक्सिलिक अम्ल का α-हैलोअम्ल में रूपांतरण।",
+      "definitionEn": "Reaction converting carboxylic acids possessing an α-hydrogen into α-halocarboxylic acids upon treatment with Cl₂ or Br₂ and red phosphorus."
     }
   ],
   "table": {

@@ -71,22 +71,26 @@
     {
       "term": "बहुपद",
       "englishTerm": "Polynomial",
-      "definition": "चर के परिमेय गुणांकों वाले पदों का परिमित योग जिसमें चर की घातें पूर्णांक हों, जैसे 2x^2 − 3x + 5।"
+      "definition": "चर के परिमेय गुणांकों वाले पदों का परिमित योग जिसमें चर की घातें पूर्णांक हों, जैसे 2x^2 − 3x + 5।",
+      "definitionEn": "A finite sum of terms with rational coefficients in a variable in which the powers of the variable are integers, such as 2x^2 − 3x + 5."
     },
     {
       "term": "घात",
       "englishTerm": "Degree",
-      "definition": "एक चर वाले बहुपद में चर की सबसे बड़ी घात, जो बहुपद के प्रकार और पदों की प्रकृति निर्धारित करती है।"
+      "definition": "एक चर वाले बहुपद में चर की सबसे बड़ी घात, जो बहुपद के प्रकार और पदों की प्रकृति निर्धारित करती है।",
+      "definitionEn": "The highest power of the variable in a polynomial in one variable, which determines the type and nature of the polynomial."
     },
     {
       "term": "शून्य",
       "englishTerm": "Zero of a polynomial",
-      "definition": "चर का वह मान जिस पर बहुपद का मान शून्य हो जाता है, अर्थात् x = a पर p(a) = 0 होने पर a बहुपद का शून्य है।"
+      "definition": "चर का वह मान जिस पर बहुपद का मान शून्य हो जाता है, अर्थात् x = a पर p(a) = 0 होने पर a बहुपद का शून्य है।",
+      "definitionEn": "A value of the variable at which the polynomial becomes zero, that is, x = a is a zero when p(a) = 0."
     },
     {
       "term": "रैखिक बहुपद",
       "englishTerm": "Linear polynomial",
-      "definition": "घात 1 वाला बहुपद ax + b, जहाँ a ≠ 0 है और इसका आलेख एक सरल रेखा होता है।"
+      "definition": "घात 1 वाला बहुपद ax + b, जहाँ a ≠ 0 है और इसका आलेख एक सरल रेखा होता है।",
+      "definitionEn": "A polynomial of degree 1 of the form ax + b, where a ≠ 0 and its graph is a straight line."
     }
   ],
   "table": {

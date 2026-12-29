@@ -36,22 +36,26 @@
     {
       "term": "अनुकूली विकिरण",
       "englishTerm": "Adaptive Radiation",
-      "definition": "एक ही इलाके में एक पूर्वज से निकलकर अलग-अलग भोजन व आवास के अनुसार कई नई जातियों का बन जाना — जैसे डार्विन की फिंच चिड़ियाँ।"
+      "definition": "एक ही इलाके में एक पूर्वज से निकलकर अलग-अलग भोजन व आवास के अनुसार कई नई जातियों का बन जाना — जैसे डार्विन की फिंच चिड़ियाँ।",
+      "definitionEn": "Evolution of different species in a given geographical area starting from a single ancestral stock and radiating to diverse habitats and diets, exemplified by Darwin’s finches."
     },
     {
       "term": "औद्योगिक अतिकृष्णता",
       "englishTerm": "Industrial Melanism",
-      "definition": "इंग्लैंड में कारखानों के धुएँ (1920) से पेड़ों के तने काले पड़ गए, जिससे सफेद पतंगों को चिड़ियाँ खा गईं और काले पतंगे बच गए — यह प्राकृतिक चयन का जीता-जागता सबूत है।"
+      "definition": "इंग्लैंड में कारखानों के धुएँ (1920) से पेड़ों के तने काले पड़ गए, जिससे सफेद पतंगों को चिड़ियाँ खा गईं और काले पतंगे बच गए — यह प्राकृतिक चयन का जीता-जागता सबूत है।",
+      "definitionEn": "An example of natural selection in England (1920) where industrial soot darkened tree trunks, making dark-winged moths better camouflaged against predators than white-winged moths."
     },
     {
       "term": "हार्डी-वाइनबर्ग साम्यावस्था",
       "englishTerm": "Hardy-Weinberg Equilibrium",
-      "definition": "अगर कोई बाहरी दखल न हो तो बड़ी आबादी में जीन (एलील) की आवृत्ति पीढ़ी-दर-पीढ़ी एक जैसी (स्थिर) बनी रहती है: p² + 2pq + q² = 1।"
+      "definition": "अगर कोई बाहरी दखल न हो तो बड़ी आबादी में जीन (एलील) की आवृत्ति पीढ़ी-दर-पीढ़ी एक जैसी (स्थिर) बनी रहती है: p² + 2pq + q² = 1।",
+      "definitionEn": "Principle stating that allele frequencies in a large, randomly mating population remain stable and constant across generations in the absence of evolutionary disturbances: p² + 2pq + q² = 1."
     },
     {
       "term": "संस्थापक प्रभाव",
       "englishTerm": "Founder Effect",
-      "definition": "जब मूल आबादी से कुछ थोड़े से जीव भटककर नई जगह बस जाते हैं और वहाँ नई आबादी के \"संस्थापक\" बन जाते हैं, तो नई जगह की जीन आवृत्ति पहले से बिल्कुल अलग हो जाती है।"
+      "definition": "जब मूल आबादी से कुछ थोड़े से जीव भटककर नई जगह बस जाते हैं और वहाँ नई आबादी के \"संस्थापक\" बन जाते हैं, तो नई जगह की जीन आवृत्ति पहले से बिल्कुल अलग हो जाती है।",
+      "definitionEn": "A form of genetic drift in which a small drifted section of a population colonises a new habitat as founders, producing markedly different allele frequencies."
     }
   ],
   "table": {

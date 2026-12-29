@@ -71,22 +71,26 @@
     {
       "term": "द्विघात समीकरण",
       "englishTerm": "Quadratic equation",
-      "definition": "ax^2 + bx + c = 0 रूप का समीकरण जहाँ a ≠ 0 है, जैसे 2x^2 − 3x + 1 = 0।"
+      "definition": "ax^2 + bx + c = 0 रूप का समीकरण जहाँ a ≠ 0 है, जैसे 2x^2 − 3x + 1 = 0।",
+      "definitionEn": "An equation of the form ax^2 + bx + c = 0 where a ≠ 0, such as 2x^2 − 3x + 1 = 0."
     },
     {
       "term": "मूल",
       "englishTerm": "Roots",
-      "definition": "चर के वे मान जो द्विघात समीकरण को संतुष्ट करते हैं, अर्थात् समीकरण में रखने पर बायाँ पक्ष शून्य हो जाता है।"
+      "definition": "चर के वे मान जो द्विघात समीकरण को संतुष्ट करते हैं, अर्थात् समीकरण में रखने पर बायाँ पक्ष शून्य हो जाता है।",
+      "definitionEn": "The values of the variable which satisfy the quadratic equation, that is, make the left side zero when substituted."
     },
     {
       "term": "विविक्तकर",
       "englishTerm": "Discriminant",
-      "definition": "D = b^2 − 4ac द्वारा दिया गया मान जो द्विघात समीकरण के मूलों की प्रकृति निर्धारित करता है।"
+      "definition": "D = b^2 − 4ac द्वारा दिया गया मान जो द्विघात समीकरण के मूलों की प्रकृति निर्धारित करता है।",
+      "definitionEn": "The value D = b^2 − 4ac which determines the nature of the roots of a quadratic equation."
     },
     {
       "term": "द्विघात सूत्र",
       "englishTerm": "Quadratic formula",
-      "definition": "x = (−b ± √D)/(2a) सूत्र जो किसी भी द्विघात समीकरण के मूल सीधे प्रदान करता है।"
+      "definition": "x = (−b ± √D)/(2a) सूत्र जो किसी भी द्विघात समीकरण के मूल सीधे प्रदान करता है।",
+      "definitionEn": "The formula x = (−b ± √D)/(2a) which directly gives the roots of any quadratic equation."
     }
   ],
   "table": {

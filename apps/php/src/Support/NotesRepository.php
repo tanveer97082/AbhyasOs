@@ -15,6 +15,12 @@ final class NotesRepository
 
     private string $baseDir;
 
+    /** @var array<string, array<string, mixed>> */
+    private array $topicMetaCache = [];
+
+    /** @var array<string, array<string, mixed>> */
+    private array $taxonomyMemCache = [];
+
     public function __construct(?string $baseDir = null)
     {
         $configured = $baseDir ?? Env::resolvePath(Env::get('NOTES_DATA_DIR', 'data/notes_data'));
@@ -750,6 +756,147 @@ final class NotesRepository
             }
         }
         sort($out);
+        return $out;
+    }
+
+    /**
+     * Resolves a raw `(subjectId, topicId)` pair into localized subject, chapter, and topic titles.
+     *
+     * @return array{
+     *   subjectId: string,
+     *   subjectNameEn: string,
+     *   subjectNameHi: string,
+     *   classId: string,
+     *   chapterId: int,
+     *   chapterTitleEn: string,
+     *   chapterTitleHi: string,
+     *   topicTitleEn: string,
+     *   topicTitleHi: string
+     * }
+     */
+    public function resolveTopicMeta(string $subjectId, string $topicId = '', string $classHint = ''): array
+    {
+        $cleanSubj = strtolower(trim($subjectId));
+        $cleanTopic = trim($topicId);
+        $cleanClass = strtolower(trim($classHint));
+        $cacheKey = "{$cleanClass}|{$cleanSubj}|{$cleanTopic}";
+        if (isset($this->topicMetaCache[$cacheKey])) {
+            return $this->topicMetaCache[$cacheKey];
+        }
+
+        $effectiveClass = $cleanClass !== '' ? $cleanClass : Catalog::classForSubject($cleanSubj);
+        $entry = $this->findSubjectEntry($cleanSubj);
+        $resolvedId = $cleanSubj;
+        if ($entry === null) {
+            $resolvedId = $this->resolveSubjectId($effectiveClass !== '' ? $effectiveClass : 'class12', $cleanSubj);
+            $entry = $this->findSubjectEntry($resolvedId);
+        } elseif (!empty($entry['i'])) {
+            $resolvedId = (string) $entry['i'];
+        }
+
+        $subjClass = Catalog::classForSubject($resolvedId);
+        if ($subjClass !== '') {
+            $effectiveClass = $subjClass;
+        }
+        $fallbackSubj = ucwords(str_replace(['-', '_'], ' ', (string) (preg_replace('/(cb12|cb11|bseb11|\d+)$/', '', $resolvedId) ?? $cleanSubj)));
+        $subjEn = trim((string) ($entry['e'] ?? '')) ?: $fallbackSubj;
+        $subjHi = trim((string) ($entry['h'] ?? '')) ?: $subjEn;
+
+        $chapterId = 0;
+        $topicNum = 0;
+        if ($cleanTopic !== '' && preg_match('/^[a-z0-9_]+-(\d+)(?:-t(\d+))?/i', $cleanTopic, $m) === 1) {
+            $chapterId = (int) $m[1];
+            $topicNum = isset($m[2]) ? (int) $m[2] : 0;
+        } elseif ($cleanTopic !== '' && preg_match('/ch(?:apter)?[\-_]?(\d+)/i', $cleanTopic, $m) === 1) {
+            $chapterId = (int) $m[1];
+        }
+
+        $taxKey = "{$effectiveClass}|{$resolvedId}";
+        if (!isset($this->taxonomyMemCache[$taxKey])) {
+            $this->taxonomyMemCache[$taxKey] = $this->taxonomyFor($effectiveClass, $resolvedId);
+        }
+        $tax = $this->taxonomyMemCache[$taxKey];
+
+        $chTitleEn = '';
+        $chTitleHi = '';
+        if ($chapterId > 0 && is_array($tax['chaptersMeta'] ?? null)) {
+            foreach ($tax['chaptersMeta'] as $cm) {
+                if (is_array($cm) && (int) ($cm['id'] ?? 0) === $chapterId) {
+                    $chTitleEn = trim((string) ($cm['titleEn'] ?? ''));
+                    $chTitleHi = trim((string) ($cm['titleHi'] ?? ''));
+                    break;
+                }
+            }
+        }
+
+        $topicTitleEn = '';
+        $topicTitleHi = '';
+        if ($cleanTopic !== '' && $chapterId > 0) {
+            $chTopics = is_array($tax['chapters'][(string) $chapterId] ?? null)
+                ? $tax['chapters'][(string) $chapterId]
+                : (is_array($tax['chapters'][$chapterId] ?? null) ? $tax['chapters'][$chapterId] : []);
+            foreach ($chTopics as $t) {
+                if (is_array($t) && strcasecmp((string) ($t['id'] ?? ''), $cleanTopic) === 0) {
+                    $topicTitleEn = trim((string) ($t['titleEn'] ?? ''));
+                    $topicTitleHi = trim((string) ($t['titleHi'] ?? ''));
+                    break;
+                }
+            }
+            if ($topicTitleEn === '' && $topicTitleHi === '') {
+                $chData = $this->loadChapter($effectiveClass, $resolvedId, $chapterId);
+                if (is_array($chData)) {
+                    if ($chTitleEn === '') {
+                        $chTitleEn = trim((string) ($chData['titleEnglish'] ?? ''));
+                    }
+                    if ($chTitleHi === '') {
+                        $chTitleHi = trim((string) ($chData['titleHindi'] ?? ''));
+                    }
+                    if (is_array($chData['ncertTopics'] ?? null)) {
+                        foreach ($chData['ncertTopics'] as $t) {
+                            if (is_array($t) && strcasecmp((string) ($t['id'] ?? ''), $cleanTopic) === 0) {
+                                $topicTitleEn = trim((string) ($t['titleEn'] ?? ''));
+                                $topicTitleHi = trim((string) ($t['titleHi'] ?? ''));
+                                break;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+
+        if ($topicTitleEn === '') {
+            if ($chTitleEn !== '' && $topicNum > 0) {
+                $topicTitleEn = "{$chTitleEn} · Topic {$topicNum}";
+            } elseif ($chTitleEn !== '') {
+                $topicTitleEn = $chTitleEn;
+            } elseif ($chapterId > 0 && $topicNum > 0) {
+                $topicTitleEn = "{$subjEn} · Ch {$chapterId} Topic {$topicNum}";
+            } elseif ($cleanTopic !== '') {
+                $topicTitleEn = ucwords(str_replace(['-', '_'], ' ', $cleanTopic));
+            }
+        }
+        if ($topicTitleHi === '') {
+            if ($chTitleHi !== '' && $topicNum > 0) {
+                $topicTitleHi = "{$chTitleHi} · टॉपिक {$topicNum}";
+            } elseif ($chTitleHi !== '') {
+                $topicTitleHi = $chTitleHi;
+            } else {
+                $topicTitleHi = $topicTitleEn;
+            }
+        }
+
+        $out = [
+            'subjectId' => $resolvedId,
+            'subjectNameEn' => $subjEn,
+            'subjectNameHi' => $subjHi,
+            'classId' => $effectiveClass,
+            'chapterId' => $chapterId,
+            'chapterTitleEn' => $chTitleEn,
+            'chapterTitleHi' => $chTitleHi,
+            'topicTitleEn' => $topicTitleEn,
+            'topicTitleHi' => $topicTitleHi,
+        ];
+        $this->topicMetaCache[$cacheKey] = $out;
         return $out;
     }
 

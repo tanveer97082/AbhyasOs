@@ -69,22 +69,26 @@
     {
       "term": "विद्युत धारा",
       "englishTerm": "Electric current",
-      "definition": "किसी चालक के अनुप्रस्थ काट क्षेत्र से प्रति सेकंड प्रवाहित आवेश की मात्रा, अर्थात् I = Q/t, जिसका मात्रक ऐम्पियर है।"
+      "definition": "किसी चालक के अनुप्रस्थ काट क्षेत्र से प्रति सेकंड प्रवाहित आवेश की मात्रा, अर्थात् I = Q/t, जिसका मात्रक ऐम्पियर है।",
+      "definitionEn": "The amount of charge flowing through a cross-section of a conductor per second, I = Q/t, measured in ampere."
     },
     {
       "term": "विद्युत विभवांतर",
       "englishTerm": "Electric potential difference",
-      "definition": "दो बिंदुओं के बीच एकांक आवेश को ले जाने में किया गया कार्य, अर्थात् V = W/Q, जिसका मात्रक वोल्ट है।"
+      "definition": "दो बिंदुओं के बीच एकांक आवेश को ले जाने में किया गया कार्य, अर्थात् V = W/Q, जिसका मात्रक वोल्ट है।",
+      "definitionEn": "The work done in moving a unit charge between two points, V = W/Q, measured in volt."
     },
     {
       "term": "ओम का नियम",
       "englishTerm": "Ohm law",
-      "definition": "नियत ताप और अन्य भौतिक स्थितियों पर चालक में धारा, विभवांतर के समानुपाती होती है, अर्थात् V = IR।"
+      "definition": "नियत ताप और अन्य भौतिक स्थितियों पर चालक में धारा, विभवांतर के समानुपाती होती है, अर्थात् V = IR।",
+      "definitionEn": "At constant temperature and other physical conditions, the current in a conductor is proportional to the potential difference, V = IR."
     },
     {
       "term": "प्रतिरोध",
       "englishTerm": "Resistance",
-      "definition": "चालक द्वारा धारा प्रवाह का विरोध, जो V = IR से R = V/I द्वारा व्यक्त होता है और ओम में मापा जाता है।"
+      "definition": "चालक द्वारा धारा प्रवाह का विरोध, जो V = IR से R = V/I द्वारा व्यक्त होता है और ओम में मापा जाता है।",
+      "definitionEn": "The opposition offered by a conductor to the flow of current, expressed as R = V/I from V = IR and measured in ohm."
     }
   ],
   "table": {

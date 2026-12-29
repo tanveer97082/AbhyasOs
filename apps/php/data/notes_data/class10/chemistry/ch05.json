@@ -69,22 +69,26 @@
     {
       "term": "आवर्त सारणी",
       "englishTerm": "Periodic table",
-      "definition": "तत्वों की वह सारणीबद्ध व्यवस्था जिसमें तत्व परमाणु संख्या के बढ़ते क्रम में रखे जाते हैं और उनके गुण आवर्ती रूप से दोहराते हैं।"
+      "definition": "तत्वों की वह सारणीबद्ध व्यवस्था जिसमें तत्व परमाणु संख्या के बढ़ते क्रम में रखे जाते हैं और उनके गुण आवर्ती रूप से दोहराते हैं।",
+      "definitionEn": "The tabular arrangement of elements in increasing order of atomic number in which their properties recur periodically."
     },
     {
       "term": "आवर्त",
       "englishTerm": "Period",
-      "definition": "आवर्त सारणी की क्षैतिज पंक्ति, जिसके सभी तत्वों के परमाणुओं में इलेक्ट्रॉन कोशों की संख्या समान होती है और पंक्ति संख्या वही कोश संख्या बताती है।"
+      "definition": "आवर्त सारणी की क्षैतिज पंक्ति, जिसके सभी तत्वों के परमाणुओं में इलेक्ट्रॉन कोशों की संख्या समान होती है और पंक्ति संख्या वही कोश संख्या बताती है।",
+      "definitionEn": "A horizontal row of the periodic table in which all elements have atoms with the same number of electron shells, the row number giving that shell number."
     },
     {
       "term": "वर्ग",
       "englishTerm": "Group",
-      "definition": "आवर्त सारणी का ऊर्ध्वाधर स्तंभ, जिसके सभी तत्वों के बाह्य कोश में इलेक्ट्रॉनों की संख्या समान होती है और गुणों में समानता रहती है।"
+      "definition": "आवर्त सारणी का ऊर्ध्वाधर स्तंभ, जिसके सभी तत्वों के बाह्य कोश में इलेक्ट्रॉनों की संख्या समान होती है और गुणों में समानता रहती है।",
+      "definitionEn": "A vertical column of the periodic table in which all elements have the same number of electrons in the outermost shell and show similar properties."
     },
     {
       "term": "आधुनिक आवर्त नियम",
       "englishTerm": "Modern periodic law",
-      "definition": "वह नियम जिसके अनुसार तत्वों के भौतिक और रासायनिक गुण उनकी परमाणु संख्याओं के आवर्ती फलन होते हैं।"
+      "definition": "वह नियम जिसके अनुसार तत्वों के भौतिक और रासायनिक गुण उनकी परमाणु संख्याओं के आवर्ती फलन होते हैं।",
+      "definitionEn": "The law according to which the physical and chemical properties of elements are periodic functions of their atomic numbers."
     }
   ],
   "table": {

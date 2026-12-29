@@ -41,6 +41,19 @@ final class NotesController
                     $subjects,
                     fn (array $row): bool => $this->matchesClassFilter((string) ($row['i'] ?? ''), $classFilter)
                 ));
+                if ($this->canonicalClassAlias($classFilter) === 'neet_jee') {
+                    $bseb12Bare = ['physics', 'chemistry', 'mathematics', 'biology'];
+                    $subjects = array_map(static function (array $row) use ($bseb12Bare): array {
+                        $id = (string) ($row['i'] ?? '');
+                        if (in_array($id, $bseb12Bare, true)) {
+                            $row['e'] = trim((string) ($row['e'] ?? $id)) . ' (Class 12 · BSEB)';
+                            if (isset($row['h']) && is_string($row['h'])) {
+                                $row['h'] = trim($row['h']) . ' (कक्षा 12 · BSEB)';
+                            }
+                        }
+                        return $row;
+                    }, $subjects);
+                }
             }
 
             if ($compact) {

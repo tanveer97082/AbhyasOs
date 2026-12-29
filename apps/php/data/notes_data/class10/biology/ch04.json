@@ -85,22 +85,26 @@
     {
       "term": "आनुवंशिकता",
       "englishTerm": "Heredity",
-      "definition": "जनकों के लक्षणों का संततियों में स्थानान्तरण जो पीढ़ी दर पीढ़ी गुणसूत्रों और जीनों द्वारा होता है।"
+      "definition": "जनकों के लक्षणों का संततियों में स्थानान्तरण जो पीढ़ी दर पीढ़ी गुणसूत्रों और जीनों द्वारा होता है।",
+      "definitionEn": "The transfer of traits from parents to offspring from generation to generation through chromosomes and genes."
     },
     {
       "term": "भिन्नता",
       "englishTerm": "Variation",
-      "definition": "एक ही प्रजाति के जीवों में पाए जाने वाले लक्षणों के अंतर जो संततियों को जनकों से भिन्न बनाते हैं।"
+      "definition": "एक ही प्रजाति के जीवों में पाए जाने वाले लक्षणों के अंतर जो संततियों को जनकों से भिन्न बनाते हैं।",
+      "definitionEn": "The differences in traits found among organisms of the same species that make offspring different from parents."
     },
     {
       "term": "जीन",
       "englishTerm": "Gene",
-      "definition": "DNA का वह खंड जो किसी विशिष्ट लक्षण के लिए प्रोटीन बनाने का निर्देश देता है।"
+      "definition": "DNA का वह खंड जो किसी विशिष्ट लक्षण के लिए प्रोटीन बनाने का निर्देश देता है।",
+      "definitionEn": "The segment of DNA that carries instructions for making a protein for a specific trait."
     },
     {
       "term": "प्रभावी लक्षण",
       "englishTerm": "Dominant Trait",
-      "definition": "वह लक्षण जो विषमयुग्मजी अवस्था में भी प्रकट होता है और अप्रभावी लक्षण को दबा देता है जैसे मेण्डल के प्रयोग में लंबा तना।"
+      "definition": "वह लक्षण जो विषमयुग्मजी अवस्था में भी प्रकट होता है और अप्रभावी लक्षण को दबा देता है जैसे मेण्डल के प्रयोग में लंबा तना।",
+      "definitionEn": "The trait that appears even in heterozygous condition and suppresses the recessive trait such as tall stem in Mendels experiments."
     }
   ],
   "table": {

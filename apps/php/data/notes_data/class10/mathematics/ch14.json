@@ -71,22 +71,26 @@
     {
       "term": "आँकड़े",
       "englishTerm": "Data",
-      "definition": "किसी उद्देश्य के लिए एकत्र किए गए तथ्यों, अवलोकनों या संख्यात्मक सूचनाओं का संग्रह।"
+      "definition": "किसी उद्देश्य के लिए एकत्र किए गए तथ्यों, अवलोकनों या संख्यात्मक सूचनाओं का संग्रह।",
+      "definitionEn": "A collection of facts, observations or numerical information gathered for a purpose."
     },
     {
       "term": "बारंबारता",
       "englishTerm": "Frequency",
-      "definition": "किसी विशेष अवलोकन या वर्ग के आँकड़ों की वह संख्या जो कुल आँकड़ों में उतनी बार आता है।"
+      "definition": "किसी विशेष अवलोकन या वर्ग के आँकड़ों की वह संख्या जो कुल आँकड़ों में उतनी बार आता है।",
+      "definitionEn": "The number of times a particular observation or class occurs among the total data."
     },
     {
       "term": "वर्ग अंतराल",
       "englishTerm": "Class interval",
-      "definition": "आँकड़ों को समूहों में बाँटने का अंतराल, जैसे 10–20, जिसकी चौड़ाई ऊपरी सीमा घटा निचली सीमा होती है।"
+      "definition": "आँकड़ों को समूहों में बाँटने का अंतराल, जैसे 10–20, जिसकी चौड़ाई ऊपरी सीमा घटा निचली सीमा होती है।",
+      "definitionEn": "An interval used to group data, such as 10–20, whose width is the upper limit minus the lower limit."
     },
     {
       "term": "संचयी बारंबारता",
       "englishTerm": "Cumulative frequency",
-      "definition": "किसी वर्ग तक की बारंबारताओं का क्रमिक योग, जो उस वर्ग तक कुल बारंबारता बताता है।"
+      "definition": "किसी वर्ग तक की बारंबारताओं का क्रमिक योग, जो उस वर्ग तक कुल बारंबारता बताता है।",
+      "definitionEn": "The successive addition of frequencies upto a class, which gives the total frequency upto that class."
     }
   ],
   "table": {

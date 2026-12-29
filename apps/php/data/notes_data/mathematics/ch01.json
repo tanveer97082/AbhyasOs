@@ -30,12 +30,14 @@
     {
       "term": "तुल्यता संबंध",
       "englishTerm": "Equivalence Relation",
-      "definition": "समुच्चय A पर परिभाषित संबंध जो स्वतुल्य, सममित और संक्रामक तीनों हो।"
+      "definition": "समुच्चय A पर परिभाषित संबंध जो स्वतुल्य, सममित और संक्रामक तीनों हो।",
+      "definitionEn": "A relation R on a set A that is simultaneously reflexive, symmetric, and transitive."
     },
     {
       "term": "एकैकी-आच्छादक फलन",
       "englishTerm": "Bijective Function",
-      "definition": "ऐसा फलन जो One-One और Onto दोनों हो; इसका प्रतिलोम f⁻¹ अस्तित्व रखता है।"
+      "definition": "ऐसा फलन जो One-One और Onto दोनों हो; इसका प्रतिलोम f⁻¹ अस्तित्व रखता है।",
+      "definitionEn": "A function that is both one-one (injective) and onto (surjective), ensuring the existence of an inverse function f⁻¹."
     }
   ],
   "table": {

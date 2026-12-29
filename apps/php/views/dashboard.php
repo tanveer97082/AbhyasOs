@@ -16,10 +16,10 @@ $subjectCount = count($subjects);
       and run shared team mock tests with server-side scoring.
     </p>
     <div class="actions no-print">
-      <a class="btn btn-primary" href="/notes">Open Notes Reader</a>
-      <a class="btn btn-primary" href="/cbt">Start CBT Exam</a>
-      <a class="btn btn-ghost" href="/ai-class">AI Online Class</a>
-      <a class="btn btn-ghost" href="/team">Join Team Hub</a>
+      <a class="btn btn-primary" href="/notes" data-i18n="heroNotes">Open Notes Reader</a>
+      <a class="btn btn-primary" href="/cbt" data-i18n="heroCbt">Start CBT Exam</a>
+      <a class="btn btn-ghost" href="/team" data-i18n="heroTeam">Join Team Hub</a>
+      <a class="btn btn-ghost" href="/ai-class" data-i18n="heroAiClass">AI Online Class</a>
     </div>
   </div>
   <div class="kpi-grid">
@@ -60,12 +60,13 @@ $subjectCount = count($subjects);
   </div>
 </section>
 
+<?php $ssrClassVal = (string) ($ssrClass ?? 'class12'); ?>
 <section class="section">
   <div class="section-head">
     <!-- Mobile: horizontally scrollable pill strip; hidden select kept for JS -->
     <div class="class-selector-pills-mobile" id="dashClassFilterPills" aria-label="Filter by class" role="grid">
       <?php foreach (Catalog::all() as $cls): ?>
-        <div class="class-selector-pill <?= $cls['id'] === 'class12' ? 'active' : '' ?>" 
+        <div class="class-selector-pill <?= $cls['id'] === $ssrClassVal ? 'active' : '' ?>" 
              data-value="<?= Http::esc($cls['id']) ?>" 
              role="button"
              tabindex="0"
@@ -77,7 +78,7 @@ $subjectCount = count($subjects);
     <!-- Hidden select kept for JS change listeners -->
     <select id="dashClassFilter" class="select-sm" aria-label="Filter by class" style="display:none;">
       <?php foreach (Catalog::all() as $cls): ?>
-        <option value="<?= Http::esc($cls['id']) ?>"<?= $cls['id'] === 'class12' ? ' selected' : '' ?>>
+        <option value="<?= Http::esc($cls['id']) ?>"<?= $cls['id'] === $ssrClassVal ? ' selected' : '' ?>>
           <?= Http::esc($cls['label']) ?>
         </option>
       <?php endforeach; ?>

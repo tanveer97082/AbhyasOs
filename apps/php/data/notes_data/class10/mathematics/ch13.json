@@ -71,22 +71,26 @@
     {
       "term": "घनाभ",
       "englishTerm": "Cuboid",
-      "definition": "छह आयताकार फलकों वाला ठोस जिसकी लंबाई, चौड़ाई और ऊँचाई तीन विमाएँ होती हैं, जिसका आयतन lbh है।"
+      "definition": "छह आयताकार फलकों वाला ठोस जिसकी लंबाई, चौड़ाई और ऊँचाई तीन विमाएँ होती हैं, जिसका आयतन lbh है।",
+      "definitionEn": "A solid having six rectangular faces with three dimensions length, breadth and height, whose volume is lbh."
     },
     {
       "term": "बेलन",
       "englishTerm": "Cylinder",
-      "definition": "दो समान वृत्ताकार आधारों वाला ठोस जो आयत को उसकी एक भुजा के परितः घुमाने से बनता है, जिसका आयतन πr^2h है।"
+      "definition": "दो समान वृत्ताकार आधारों वाला ठोस जो आयत को उसकी एक भुजा के परितः घुमाने से बनता है, जिसका आयतन πr^2h है।",
+      "definitionEn": "A solid with two equal circular bases formed by revolving a rectangle about one side, whose volume is πr^2h."
     },
     {
       "term": "शंकु",
       "englishTerm": "Cone",
-      "definition": "वृत्ताकार आधार और एक शीर्ष वाला ठोस जो समकोण त्रिभुज को एक भुजा के परितः घुमाने से बनता है, जिसका आयतन (1/3)πr^2h है।"
+      "definition": "वृत्ताकार आधार और एक शीर्ष वाला ठोस जो समकोण त्रिभुज को एक भुजा के परितः घुमाने से बनता है, जिसका आयतन (1/3)πr^2h है।",
+      "definitionEn": "A solid with a circular base and one vertex formed by revolving a right triangle about one side, whose volume is (1/3)πr^2h."
     },
     {
       "term": "गोला",
       "englishTerm": "Sphere",
-      "definition": "एक नियत बिंदु केंद्र से नियत दूरी पर स्थित बिंदुओं से घिरा ठोस, जिसका आयतन (4/3)πr^3 है।"
+      "definition": "एक नियत बिंदु केंद्र से नियत दूरी पर स्थित बिंदुओं से घिरा ठोस, जिसका आयतन (4/3)πr^3 है।",
+      "definitionEn": "A solid bound by points at a fixed distance from a fixed centre, whose volume is (4/3)πr^3."
     }
   ],
   "table": {

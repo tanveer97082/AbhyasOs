@@ -23,9 +23,99 @@ function initTeam() {
   }
 
   if (teamClassSel) {
+    const resolveTeamClass = () => (currentUser?.student_class && document.getElementById('quickClassSwitcher')?.value !== currentUser.student_class && !localStorage.getItem('abhyas_selected_class') ? currentUser.student_class : '')
+      || (typeof readSelectedClass === 'function' ? readSelectedClass() : '')
+      || currentUser?.student_class
+      || document.getElementById('quickClassSwitcher')?.value;
+    const syncedClass = resolveTeamClass();
+    if (syncedClass && Array.from(teamClassSel.options).some((o) => o.value === syncedClass)) {
+      teamClassSel.value = syncedClass;
+    }
     teamClassSel.addEventListener('change', refreshTeamSubjects);
+    window.addEventListener('abhyas:class', (e) => {
+      if (e?.detail?.sourceId === 'teamCreateClass') return;
+      const cls = e?.detail?.classId;
+      if (cls && Array.from(teamClassSel.options).some((o) => o.value === cls) && teamClassSel.value !== cls) {
+        teamClassSel.value = cls;
+        refreshTeamSubjects();
+      }
+    });
+    window.addEventListener('abhyas:auth', () => {
+      const nextCls = resolveTeamClass();
+      if (nextCls && Array.from(teamClassSel.options).some((o) => o.value === nextCls) && teamClassSel.value !== nextCls) {
+        teamClassSel.value = nextCls;
+        refreshTeamSubjects();
+      }
+      loadMyTeams();
+    });
   }
   refreshTeamSubjects();
+
+  const myTeamsSection = document.getElementById('myTeamsSection');
+  const myTeamsList = document.getElementById('myTeamsList');
+  async function loadMyTeams() {
+    if (!myTeamsSection || !myTeamsList) return;
+    if (!authToken && !currentUser) {
+      myTeamsSection.hidden = true;
+      clear(myTeamsList);
+      return;
+    }
+    const isHi = medium === 'hi';
+    myTeamsSection.hidden = false;
+    clear(myTeamsList);
+    myTeamsList.appendChild(el('p', { class: 'muted', text: isHi ? 'आपके टीम रूम लोड हो रहे हैं...' : 'Loading your team rooms…' }));
+    try {
+      const res = await api('/api/team/my');
+      const teams = Array.isArray(res?.teams) ? res.teams : [];
+      clear(myTeamsList);
+      if (teams.length === 0) {
+        myTeamsList.appendChild(el('p', {
+          class: 'muted',
+          text: isHi ? 'अभी आपने कोई टीम रूम नहीं बनाया या ज्वाइन किया है।' : 'You have not created or joined any team rooms yet.',
+        }));
+        return;
+      }
+      for (const tm of teams) {
+        const clsLabel = (typeof getClassLabel === 'function' ? getClassLabel(tm.classId) : tm.classId) || tm.classId;
+        const roleBadge = el('span', {
+          class: tm.role === 'owner' ? 'badge is-ok' : 'badge',
+          text: tm.role === 'owner' ? (isHi ? 'होस्ट' : 'Host') : (isHi ? 'सदस्य' : 'Member'),
+        });
+        const codeBadge = el('span', { class: 'badge badge-spark', text: tm.code });
+        myTeamsList.appendChild(el('div', { class: 'row-item' },
+          el('div', { class: 'stack', style: 'gap:4px;' },
+            el('div', { class: 'actions' }, roleBadge, codeBadge, el('strong', { text: tm.name })),
+            el('p', {
+              class: 'muted',
+              style: 'margin:0; font-size:12.5px;',
+              text: `${clsLabel} · ${tm.subjectId} · ${String(tm.tier || 'board').toUpperCase()} · ${tm.memberCount}/${tm.maxMembers} ${isHi ? 'सदस्य' : 'students'}`,
+            })
+          ),
+          el('div', { class: 'actions no-print' },
+            el('button', {
+              type: 'button',
+              class: 'btn btn-sm',
+              text: isHi ? 'लॉबी खोलें' : 'Open Lobby',
+              onclick: () => {
+                if (codeInput) codeInput.value = tm.code;
+                lookup(tm.code);
+              },
+            }),
+            el('a', {
+              class: 'btn btn-sm btn-primary',
+              href: `/cbt?team=${encodeURIComponent(tm.code)}&class=${encodeURIComponent(tm.classId)}&subject=${encodeURIComponent(tm.subjectId)}&tier=${encodeURIComponent(tm.tier)}`,
+              text: isHi ? 'टेस्ट शुरू करें' : 'Start Test',
+            })
+          )
+        ));
+      }
+    } catch (_e) {
+      clear(myTeamsList);
+      myTeamsList.appendChild(el('p', { class: 'muted', text: isHi ? 'टीम रूम सूची लोड नहीं हो सकी।' : 'Unable to load your team rooms.' }));
+    }
+  }
+  document.getElementById('myTeamsRefreshBtn')?.addEventListener('click', loadMyTeams);
+  loadMyTeams();
 
   function buildLiveInviteUrl(t) {
     if (t.inviteUrl && /^https?:\/\//i.test(t.inviteUrl)) return t.inviteUrl;
@@ -154,6 +244,7 @@ function initTeam() {
       });
       codeInput.value = data.team.code;
       await lookup(data.team.code);
+      loadMyTeams();
       toast(medium === 'hi' ? `टीम रूम ${data.team.code} तैयार है!` : `Team room ${data.team.code} created!`, 'ok');
     } catch (err) {
       setStatus('teamStatus', err.message, 'error');
@@ -167,6 +258,7 @@ function initTeam() {
     try {
       await api('/api/team/join', { method: 'POST', body: { code } });
       await lookup(code);
+      loadMyTeams();
       toast(medium === 'hi' ? `टीम ${code} से जुड़े!` : `Joined team ${code}!`, 'ok');
     } catch (err) {
       setStatus('teamStatus', err.message, 'error');
@@ -448,6 +540,12 @@ function initSettings() {
       setFormVal('phone', p.phone);
       setFormVal('city', p.city);
       syncAvatarSelection(p.avatar);
+      if (p.student_class) {
+        if (currentUser) currentUser.student_class = p.student_class;
+        if (typeof saveSelectedClass === 'function') saveSelectedClass(p.student_class);
+        if (typeof applyClassSelection === 'function') applyClassSelection(p.student_class, 'profileLoad');
+        window.dispatchEvent(new CustomEvent('abhyas:profile', { detail: { studentClass: p.student_class } }));
+      }
       if (status) setStatus('settingsStatus', isHi ? 'प्रोफ़ाइल लोड हो गया है।' : 'Profile loaded.', 'ok');
     } catch (err) {
       if (err.status === 401) {
@@ -499,7 +597,10 @@ function initSettings() {
       if (currentUser) {
         if (payload.name) currentUser.name = payload.name;
         if (payload.studentClass) currentUser.student_class = payload.studentClass;
+        if (typeof saveSelectedClass === 'function') saveSelectedClass(payload.studentClass);
+        if (typeof applyClassSelection === 'function') applyClassSelection(payload.studentClass, 'profileSave');
         updateSessionUi();
+        window.dispatchEvent(new CustomEvent('abhyas:profile', { detail: { studentClass: payload.studentClass } }));
       }
       if (msg) { msg.textContent = isHi ? 'प्रोफ़ाइल सेव कर दिया गया है।' : 'Profile saved.'; msg.className = 'muted'; }
       toast(isHi ? 'प्रोफ़ाइल सेव हो गया।' : 'Profile saved.', 'ok');

@@ -3,8 +3,17 @@ declare(strict_types=1);
 
 use App\Support\Catalog;
 use App\Support\Http;
+use App\Support\NotesRepository;
 
 /** @var string $teamCode */
+$ssrClassVal = (string) ($ssrClass ?? 'class12');
+$defaultClassIds = array_flip(Catalog::subjectIds($ssrClassVal));
+$defaultSubjects = [];
+foreach ((new NotesRepository())->subjectsIndex() as $row) {
+    if (is_array($row) && isset($row['i']) && isset($defaultClassIds[(string) $row['i']])) {
+        $defaultSubjects[] = $row;
+    }
+}
 ?>
 <section class="section cbt-page-section">
   <div class="section-head">
@@ -20,9 +29,9 @@ use App\Support\Http;
   <form id="cbtSetupForm" class="card filter-bar">
     <label class="field field-compact">
       <span data-cbt-i18n="lblClass">Class</span>
-      <select name="class" id="cbtClass">
+      <select name="class" id="cbtClass" data-class-sync>
         <?php foreach (Catalog::all() as $cls): ?>
-          <option value="<?= Http::esc($cls['id']) ?>"<?= $cls['id'] === 'class12' ? ' selected' : '' ?>>
+          <option value="<?= Http::esc($cls['id']) ?>"<?= $cls['id'] === $ssrClassVal ? ' selected' : '' ?>>
             <?= Http::esc($cls['label']) ?>
           </option>
         <?php endforeach; ?>
@@ -31,7 +40,13 @@ use App\Support\Http;
     <label class="field field-wide">
       <span data-cbt-i18n="lblSubject">Subject</span>
       <select name="subject" id="cbtSubject">
-        <option value="">Select subject…</option>
+        <?php if ($defaultSubjects === []): ?>
+          <option value="">Select subject…</option>
+        <?php else: ?>
+          <?php foreach ($defaultSubjects as $s): ?>
+            <option value="<?= Http::esc((string) $s['i']) ?>"><?= Http::esc((string) ($s['e'] ?? $s['h'] ?? $s['i'])) ?></option>
+          <?php endforeach; ?>
+        <?php endif; ?>
       </select>
     </label>
     <label class="field field-wide">

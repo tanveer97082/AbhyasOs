@@ -36,22 +36,26 @@
     {
       "term": "केंद्रीय सिद्धांत",
       "englishTerm": "Central Dogma",
-      "definition": "फ्रांसिस क्रिक का नियम कि आनुवंशिक सूचना एक ही दिशा में बहती है: DNA → (अनुलेखन) → RNA → (अनुवादन) → प्रोटीन। (रिट्रोवायरस जैसे HIV में उलटा अनुलेखन होता है)।"
+      "definition": "फ्रांसिस क्रिक का नियम कि आनुवंशिक सूचना एक ही दिशा में बहती है: DNA → (अनुलेखन) → RNA → (अनुवादन) → प्रोटीन। (रिट्रोवायरस जैसे HIV में उलटा अनुलेखन होता है)।",
+      "definitionEn": "Francis Crick’s principle stating that genetic information flows unidirectionally from DNA → RNA (transcription) → Protein (translation), with reverse transcription occurring in retroviruses such as HIV."
     },
     {
       "term": "न्यूक्लियोसोम",
       "englishTerm": "Nucleosome",
-      "definition": "मोतियों की माला जैसी संरचना — जिसमें धनावेशित 8 हिस्टोन प्रोटीन के गोल टुकड़े पर ऋणावेशित DNA (लगभग 200 क्षार जोड़े) लिपटा रहता है।"
+      "definition": "मोतियों की माला जैसी संरचना — जिसमें धनावेशित 8 हिस्टोन प्रोटीन के गोल टुकड़े पर ऋणावेशित DNA (लगभग 200 क्षार जोड़े) लिपटा रहता है।",
+      "definitionEn": "A beads-on-string chromatin unit consisting of negatively charged DNA (~200 bp) wrapped around a positively charged histone octamer."
     },
     {
       "term": "स्प्लाइसिंग (संबंधन)",
       "englishTerm": "RNA Splicing",
-      "definition": "कच्चे hnRNA से बिना काम के टुकड़ों (Introns) को काटकर हटाना और काम के टुकड़ों (Exons) को जोड़कर पक्का mRNA बनाना।"
+      "definition": "कच्चे hnRNA से बिना काम के टुकड़ों (Introns) को काटकर हटाना और काम के टुकड़ों (Exons) को जोड़कर पक्का mRNA बनाना।",
+      "definitionEn": "Post-transcriptional processing of primary hnRNA in which non-coding introns are removed and coding exons are joined in order to form mature mRNA."
     },
     {
       "term": "VNTR",
       "englishTerm": "Variable Number of Tandem Repeats",
-      "definition": "DNA में बार-बार दोहराए जाने वाले छोटे हिस्से जिनकी गिनती हर व्यक्ति में अलग होती है — इसी की जांच से DNA फिंगरप्रिंटिंग की जाती है।"
+      "definition": "DNA में बार-बार दोहराए जाने वाले छोटे हिस्से जिनकी गिनती हर व्यक्ति में अलग होती है — इसी की जांच से DNA फिंगरप्रिंटिंग की जाती है।",
+      "definitionEn": "Short tandemly repeated DNA sequences whose copy number varies from person to person, forming the basis of DNA fingerprinting."
     }
   ],
   "table": {

@@ -69,22 +69,26 @@
     {
       "term": "वृत्त",
       "englishTerm": "Circle",
-      "definition": "उस तल में स्थित सभी बिंदुओं का बोधपथ जो एक नियत बिंदु केंद्र से नियत दूरी पर हों, वह नियत दूरी त्रिज्या कहलाती है।"
+      "definition": "उस तल में स्थित सभी बिंदुओं का बोधपथ जो एक नियत बिंदु केंद्र से नियत दूरी पर हों, वह नियत दूरी त्रिज्या कहलाती है।",
+      "definitionEn": "The locus of all points in a plane which are at a fixed distance from a fixed point called the centre, the fixed distance being the radius."
     },
     {
       "term": "केंद्र",
       "englishTerm": "Centre",
-      "definition": "वृत्त का वह नियत बिंदु जिससे वृत्त के सभी बिंदु समान दूरी पर होते हैं।"
+      "definition": "वृत्त का वह नियत बिंदु जिससे वृत्त के सभी बिंदु समान दूरी पर होते हैं।",
+      "definitionEn": "The fixed point of a circle from which all points of the circle are at equal distance."
     },
     {
       "term": "त्रिज्या",
       "englishTerm": "Radius",
-      "definition": "केंद्र को वृत्त के किसी बिंदु से जोड़ने वाला रेखाखंड या उसकी लंबाई, जो सभी बिंदुओं के लिए समान होती है।"
+      "definition": "केंद्र को वृत्त के किसी बिंदु से जोड़ने वाला रेखाखंड या उसकी लंबाई, जो सभी बिंदुओं के लिए समान होती है।",
+      "definitionEn": "The segment joining the centre to any point of the circle, or its length, which is the same for all points."
     },
     {
       "term": "जीवा",
       "englishTerm": "Chord",
-      "definition": "वृत्त के दो बिंदुओं को जोड़ने वाला रेखाखंड, जो केंद्र से हो भी सकता है और नहीं भी।"
+      "definition": "वृत्त के दो बिंदुओं को जोड़ने वाला रेखाखंड, जो केंद्र से हो भी सकता है और नहीं भी।",
+      "definitionEn": "A segment joining two points of the circle, which may or may not pass through the centre."
     }
   ],
   "table": {

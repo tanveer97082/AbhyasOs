@@ -20,12 +20,14 @@
     {
       "term": "पेप्टाइड बंध",
       "englishTerm": "Peptide Bond (–CO–NH–)",
-      "definition": "दो α-अमीनो अम्लों को जोड़ने वाला ऐमाइड बंध।"
+      "definition": "दो α-अमीनो अम्लों को जोड़ने वाला ऐमाइड बंध।",
+      "definitionEn": "The covalent amide linkage (–CO–NH–) formed between the carboxyl group of one α-amino acid and the amino group of the next."
     },
     {
       "term": "ज्विटर आयन",
       "englishTerm": "Zwitter Ion",
-      "definition": "उभयधर्मी द्विध्रुवी आयन जिसमें –NH₃⁺ तथा –COO⁻ दोनों समूह उपस्थित हों।"
+      "definition": "उभयधर्मी द्विध्रुवी आयन जिसमें –NH₃⁺ तथा –COO⁻ दोनों समूह उपस्थित हों।",
+      "definitionEn": "A neutral dipolar ion formed by internal proton transfer in amino acids carrying both positive (–NH₃⁺) and negative (–COO⁻) charges."
     }
   ],
   "table": {

@@ -6,6 +6,7 @@ use App\Support\Http;
 
 /** @var string $teamCode */
 $classes = Catalog::all();
+$ssrClassVal = (string) ($ssrClass ?? 'class12');
 ?>
 <section class="section">
   <div class="section-head">
@@ -15,7 +16,7 @@ $classes = Catalog::all();
     </div>
   </div>
 
-  <div class="grid-2">
+  <div class="grid-2 team-hub-grid">
     <form id="teamCreateForm" class="card stack">
       <span class="badge">TEAM TEST HUB</span>
       <h2>Create a Team Room</h2>
@@ -24,12 +25,12 @@ $classes = Catalog::all();
         <span>Team / Batch Name</span>
         <input type="text" name="name" required minlength="2" maxlength="120" placeholder="Patna Physics Batch 2027" />
       </label>
-      <div class="grid-2">
+      <div class="grid-2 team-hub-grid">
         <label class="field">
           <span>Class / Exam Track</span>
-          <select name="class" id="teamCreateClass">
+          <select name="class" id="teamCreateClass" data-class-sync>
             <?php foreach ($classes as $cls): ?>
-              <option value="<?= Http::esc($cls['id']) ?>"><?= Http::esc($cls['label']) ?></option>
+              <option value="<?= Http::esc($cls['id']) ?>"<?= $cls['id'] === $ssrClassVal ? ' selected' : '' ?>><?= Http::esc($cls['label']) ?></option>
             <?php endforeach; ?>
           </select>
         </label>
@@ -40,7 +41,7 @@ $classes = Catalog::all();
           </select>
         </label>
       </div>
-      <div class="grid-2">
+      <div class="grid-2 team-hub-grid">
         <label class="field">
           <span>Exam Tier</span>
           <select name="tier">
@@ -77,6 +78,17 @@ $classes = Catalog::all();
       </div>
       <p id="teamStatus" class="status" role="status"></p>
     </form>
+  </div>
+
+  <div id="myTeamsSection" class="card stack section" hidden>
+    <div class="section-head" style="margin-bottom:4px;">
+      <div>
+        <h2 id="myTeamsHeading" style="margin:0;">My Team Rooms</h2>
+        <p class="muted" id="myTeamsSub" style="margin:2px 0 0;">Rooms you created or joined — open a lobby or launch a synced team test in one tap.</p>
+      </div>
+      <button type="button" id="myTeamsRefreshBtn" class="btn btn-sm btn-ghost">Refresh</button>
+    </div>
+    <div id="myTeamsList" class="stack"></div>
   </div>
 
   <div id="teamDetails" class="section" hidden></div>

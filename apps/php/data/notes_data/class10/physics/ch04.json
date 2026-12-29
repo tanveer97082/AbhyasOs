@@ -69,22 +69,26 @@
     {
       "term": "चुंबकीय क्षेत्र",
       "englishTerm": "Magnetic field",
-      "definition": "चुंबक या धारावाही चालक के आसपास का वह क्षेत्र जिसमें अन्य चुंबक या धारावाही चालक बल का अनुभव करता है, जिसे B से दर्शाते हैं।"
+      "definition": "चुंबक या धारावाही चालक के आसपास का वह क्षेत्र जिसमें अन्य चुंबक या धारावाही चालक बल का अनुभव करता है, जिसे B से दर्शाते हैं।",
+      "definitionEn": "The region around a magnet or a current-carrying conductor in which another magnet or current-carrying conductor experiences a force, denoted by B."
     },
     {
       "term": "चुंबकीय क्षेत्र रेखाएँ",
       "englishTerm": "Magnetic field lines",
-      "definition": "काल्पनिक वक्र रेखाएँ जिनकी किसी बिंदु पर स्पर्श रेखा चुंबकीय क्षेत्र की दिशा बताती है, जो बाहर उत्तरी ध्रुव से दक्षिणी ध्रुव की ओर होती हैं।"
+      "definition": "काल्पनिक वक्र रेखाएँ जिनकी किसी बिंदु पर स्पर्श रेखा चुंबकीय क्षेत्र की दिशा बताती है, जो बाहर उत्तरी ध्रुव से दक्षिणी ध्रुव की ओर होती हैं।",
+      "definitionEn": "Imaginary curved lines whose tangent at a point gives the direction of the magnetic field, directed outside from the north pole to the south pole."
     },
     {
       "term": "दक्षिण हस्त अंगुष्ठ नियम",
       "englishTerm": "Right-hand thumb rule",
-      "definition": "दाहिने हाथ की अंगुलियों को धारा की दिशा में मोड़ने पर फैला अंगूठा उस बिंदु पर चुंबकीय क्षेत्र की दिशा बताता है।"
+      "definition": "दाहिने हाथ की अंगुलियों को धारा की दिशा में मोड़ने पर फैला अंगूठा उस बिंदु पर चुंबकीय क्षेत्र की दिशा बताता है।",
+      "definitionEn": "When the fingers of the right hand curl along the current, the stretched thumb gives the direction of the magnetic field at that point."
     },
     {
       "term": "फ्लेमिंग वामहस्त नियम",
       "englishTerm": "Fleming left-hand rule",
-      "definition": "बाएँ हाथ के अंगूठे, तर्जनी और मध्यमा अंगुली को परस्पर लंबवत रखने पर अंगूठा चालक पर बल की दिशा, तर्जनी क्षेत्र और मध्यमा धारा की दिशा बताती है।"
+      "definition": "बाएँ हाथ के अंगूठे, तर्जनी और मध्यमा अंगुली को परस्पर लंबवत रखने पर अंगूठा चालक पर बल की दिशा, तर्जनी क्षेत्र और मध्यमा धारा की दिशा बताती है।",
+      "definitionEn": "With the thumb, index finger and middle finger of the left hand mutually perpendicular, the thumb gives the force direction, the index finger the field direction and the middle finger the current direction."
     }
   ],
   "table": {

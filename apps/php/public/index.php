@@ -306,6 +306,7 @@ if ($path === '/api' || str_starts_with($path, '/api/')) {
         $method === 'POST' && $path === '/api/quiz/submit' => (new QuizController())->submit(),
 
         // Team Hub
+        $method === 'GET' && $path === '/api/team/my' => (new TeamController())->myTeams(),
         $method === 'POST' && $path === '/api/team/create' => (new TeamController())->create(),
         $method === 'POST' && $path === '/api/team/join' => (new TeamController())->join(),
         $method === 'GET' && preg_match('#^/api/team/([A-Za-z0-9]{4,12})$#', $path, $m) === 1 => (new TeamController())->show($m[1]),
@@ -316,6 +317,7 @@ if ($path === '/api' || str_starts_with($path, '/api/')) {
         $method === 'GET' && $path === '/api/revision/mistakes' => (new RevisionController())->mistakes(),
         $method === 'POST' && $path === '/api/revision/bookmark' => (new RevisionController())->bookmark(),
         $method === 'GET' && $path === '/api/analytics/history' => (new AnalyticsController())->history(),
+        $method === 'GET' && $path === '/api/analytics/attempt' => (new AnalyticsController())->attemptDetail(),
         $method === 'GET' && $path === '/api/leaderboard' => (new AnalyticsController())->leaderboard(),
 
         // Official Feeds, Ebooks & Model Papers

@@ -38,22 +38,26 @@
     {
       "term": "सहप्रभाविता",
       "englishTerm": "Codominance",
-      "definition": "जब F₁ पीढ़ी में माता और पिता दोनों के गुण आपस में घुले बिना एक साथ बराबर दिखें — जैसे इंसान का AB ब्लड ग्रुप (IᴬIᴮ)।"
+      "definition": "जब F₁ पीढ़ी में माता और पिता दोनों के गुण आपस में घुले बिना एक साथ बराबर दिखें — जैसे इंसान का AB ब्लड ग्रुप (IᴬIᴮ)।",
+      "definitionEn": "A pattern of inheritance where F₁ heterozygotes express traits of both parents simultaneously and equally without blending, as in the human AB blood group (IᴬIᴮ)."
     },
     {
       "term": "बहुप्रभाविता",
       "englishTerm": "Pleiotropy",
-      "definition": "जब अकेला एक जीन शरीर के एक से ज्यादा लक्षणों को एक साथ कंट्रोल करे — जैसे फेनिलकीटोन्यूरिया रोग और मटर के बीज का आकार व स्टार्च बनना।"
+      "definition": "जब अकेला एक जीन शरीर के एक से ज्यादा लक्षणों को एक साथ कंट्रोल करे — जैसे फेनिलकीटोन्यूरिया रोग और मटर के बीज का आकार व स्टार्च बनना।",
+      "definitionEn": "A phenomenon in which a single gene influences multiple phenotypic traits simultaneously, such as phenylketonuria in humans or starch grain size and seed shape in pea."
     },
     {
       "term": "सहलग्नता एवं पुनर्योजन",
       "englishTerm": "Linkage & Recombination",
-      "definition": "एक ही गुणसूत्र पर पास-पास बैठे जीनों का साथ-साथ अगली पीढ़ी में जाना सहलग्नता है, और नए मिश्रित गुण बनना पुनर्योजन (Crossing over) कहलाता है।"
+      "definition": "एक ही गुणसूत्र पर पास-पास बैठे जीनों का साथ-साथ अगली पीढ़ी में जाना सहलग्नता है, और नए मिश्रित गुण बनना पुनर्योजन (Crossing over) कहलाता है।",
+      "definitionEn": "Physical association of genes located close together on the same chromosome causing joint inheritance is linkage, while generation of non-parental gene combinations via crossing over is recombination."
     },
     {
       "term": "असुगुणिता",
       "englishTerm": "Aneuploidy",
-      "definition": "कोशिका विभाजन के समय गुणसूत्र ठीक से अलग न होने (Non-disjunction) के कारण कुल गुणसूत्रों की संख्या 1–2 बढ़ या घट जाना।"
+      "definition": "कोशिका विभाजन के समय गुणसूत्र ठीक से अलग न होने (Non-disjunction) के कारण कुल गुणसूत्रों की संख्या 1–2 बढ़ या घट जाना।",
+      "definitionEn": "Failure of chromatids to segregate during cell division resulting in the gain or loss of one or more chromosomes (such as Down syndrome or Turner syndrome)."
     }
   ],
   "table": {

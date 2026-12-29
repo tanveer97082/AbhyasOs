@@ -37,22 +37,26 @@
     {
       "term": "क्लोन",
       "englishTerm": "Clone",
-      "definition": "आकारिकी तथा आनुवंशिक रूप से एक-दूसरे तथा अपने एकल जनक के पूर्णतः समान संतति जीवों का समूह।"
+      "definition": "आकारिकी तथा आनुवंशिक रूप से एक-दूसरे तथा अपने एकल जनक के पूर्णतः समान संतति जीवों का समूह।",
+      "definitionEn": "A group of offspring that are morphologically and genetically identical to one another and to their single parent."
     },
     {
       "term": "अनिषेकजनन",
       "englishTerm": "Parthenogenesis",
-      "definition": "बिना निषेचन के मादा युग्मक (अण्डाणु) से सीधे नए जीव का विकास; उदाहरण—रोटीफर्स, मधुमक्खी (ड्रोन), कुछ छिपकलियाँ तथा टर्की पक्षी।"
+      "definition": "बिना निषेचन के मादा युग्मक (अण्डाणु) से सीधे नए जीव का विकास; उदाहरण—रोटीफर्स, मधुमक्खी (ड्रोन), कुछ छिपकलियाँ तथा टर्की पक्षी।",
+      "definitionEn": "Development of a new organism directly from an unfertilised female gamete (ovum); examples: rotifers, honeybee drones, some lizards, and turkeys."
     },
     {
       "term": "अण्डप्रजक एवं सजीवप्रजक",
       "englishTerm": "Oviparous & Viviparous",
-      "definition": "अण्डप्रजक जीव CaCO₃ कवच युक्त अण्डे देते हैं (सरीसृप, पक्षी), जबकि सजीवप्रजक मादा शरीर के भीतर भ्रूण विकसित कर शिशु को जन्म देते हैं (मानव, स्तनधारी)।"
+      "definition": "अण्डप्रजक जीव CaCO₃ कवच युक्त अण्डे देते हैं (सरीसृप, पक्षी), जबकि सजीवप्रजक मादा शरीर के भीतर भ्रूण विकसित कर शिशु को जन्म देते हैं (मानव, स्तनधारी)।",
+      "definitionEn": "Oviparous animals lay eggs covered by a calcareous CaCO₃ shell (reptiles, birds), whereas viviparous animals develop the embryo inside the female body and give birth to young ones (humans, mammals)."
     },
     {
       "term": "उभयलिंगाश्रयी एवं एकलिंगाश्रयी",
       "englishTerm": "Monoecious & Dioecious",
-      "definition": "एक ही पादप पर नर व मादा पुष्प होना उभयलिंगाश्रयी (कुकुरबिटा, नारियल) तथा अलग-अलग पादप पर होना एकलिंगाश्रयी (पपीता, खजूर) कहलाता है।"
+      "definition": "एक ही पादप पर नर व मादा पुष्प होना उभयलिंगाश्रयी (कुकुरबिटा, नारियल) तथा अलग-अलग पादप पर होना एकलिंगाश्रयी (पपीता, खजूर) कहलाता है।",
+      "definitionEn": "Having both male and female flowers on the same plant is monoecious (cucurbits, coconut), while having them on separate plants is dioecious (papaya, date palm)."
     }
   ],
   "table": {

@@ -185,12 +185,15 @@ function initGlobalSearch() {
     if (items.length < 25) {
       for (const n of notices) {
         if (!n || typeof n !== 'object') continue;
-        const haystack = `${n.titleEn || ''} ${n.titleHi || ''} ${n.summaryEn || ''} ${n.summaryHi || ''} ${n.category || ''} ${n.issuedDate || ''}`.toLowerCase();
+        if (n.status === 'trash' || n.deletedAt) continue;
+        const rawTitle = medium === 'hi' ? (n.titleHi || n.titleEn || 'Official Notice') : (n.titleEn || n.titleHi || 'Official Notice');
+        const decodedTitle = decodeHtmlEntities(rawTitle);
+        const haystack = `${decodeHtmlEntities(n.titleEn || '')} ${decodeHtmlEntities(n.titleHi || '')} ${decodeHtmlEntities(n.summaryEn || '')} ${decodeHtmlEntities(n.summaryHi || '')} ${n.category || ''} ${n.issuedDate || ''}`.toLowerCase();
         if (haystack.includes(term)) {
           const rawUrl = n.pdfUrl || n.url || '/feeds';
           const safeNoticeUrl = isSafeHref(rawUrl) ? rawUrl : '/feeds';
           items.push({
-            title: medium === 'hi' ? (n.titleHi || n.titleEn || 'Official Notice') : (n.titleEn || n.titleHi || 'Official Notice'),
+            title: decodedTitle,
             subtitle: `${n.category || 'Notice'}${n.issuedDate ? ` · ${n.issuedDate}` : ''}`,
             url: safeNoticeUrl,
           });
@@ -359,43 +362,62 @@ function matchExamTarget(clsId, targetExam) {
   return true;
 }
 
+function isRelevantExamPopupNotice(item) {
+  if (!item || typeof item !== 'object') return false;
+  const title = decodeHtmlEntities(item.title || '').trim();
+  const url = String(item.url || '');
+  const hay = `${title} ${item.source || ''} ${url}`;
+  if (!title || /^(?:view|download)\s*\(/i.test(title)) return false;
+  // Filter out unrelated / legacy NTA archive exams (e.g. DUET-2020, UGC-NET 2019, JNUEE, CEEB, NCHM)
+  if (/\b(DUET|UGC[\s-]?NET|JNUEE|CEEB|NCHM|IGNOU|CMAT|GPAT|CUET[\s-]?PG|CSIR)\b/i.test(hay)) return false;
+  // Filter out notices explicitly mentioning outdated years (< currentYear - 1, min 2025)
+  const minYear = Math.max(2025, new Date().getFullYear() - 1);
+  const titleYears = (title.match(/\b(20\d{2})\b/g) || []).map(Number);
+  if (titleYears.length > 0 && Math.max(...titleYears) < minYear) return false;
+  return true;
+}
+
 function showExamPopupBanner(item) {
-  const region = document.getElementById('appToastRegion');
-  if (!region || !item || region.querySelector('[data-exam-popup="1"]')) return;
+  const mainEl = document.querySelector('main.main-content');
+  if (!mainEl || !item || document.querySelector('[data-exam-popup="1"]')) return;
 
   const isHi = medium === 'hi';
-  const card = el('div', {
-    class: 'toast toast-update',
+  const cleanTitle = decodeHtmlEntities(item.title || '').slice(0, 140);
+  const banner = el('div', {
+    class: 'exam-notice-banner no-print',
     role: 'status',
     'data-exam-popup': '1',
   });
-  const textWrap = el('div', { class: 'toast-update-msg' });
+  const textWrap = el('div', { class: 'exam-notice-banner-msg' });
   const badge = el('strong', {
-    text: `${item.badge || 'Exam Alert'}${item.source ? ` • ${item.source}` : ''}: `,
+    text: `${decodeHtmlEntities(item.badge || 'Exam Alert')}${item.source ? ` • ${decodeHtmlEntities(item.source)}` : ''}: `,
   });
-  const headline = el('span', { text: String(item.title || '').slice(0, 120) });
+  const headline = el('span', { text: cleanTitle });
   textWrap.appendChild(badge);
   textWrap.appendChild(headline);
 
-  const actions = el('div', { class: 'toast-update-actions' });
+  const actions = el('div', { class: 'exam-notice-banner-actions' });
   if (item.url && /^https?:\/\//i.test(item.url)) {
     const viewLink = el('a', {
       href: item.url,
       target: '_blank',
       rel: 'noopener noreferrer',
-      class: 'btn btn-sm btn-primary toast-update-btn',
+      class: 'btn btn-sm btn-primary',
       text: isHi ? 'खोलें' : 'View',
+    });
+    viewLink.addEventListener('click', () => {
+      markSeen(false);
     });
     actions.appendChild(viewLink);
   }
   const dismissBtn = el('button', {
     type: 'button',
-    class: 'btn btn-sm btn-ghost toast-update-dismiss',
+    class: 'btn btn-sm btn-ghost',
     'aria-label': isHi ? 'बंद करें' : 'Dismiss',
     text: '×',
   });
 
-  const markSeen = () => {
+  const markSeen = (dismissSession = true) => {
     try {
       const seen = JSON.parse(localStorage.getItem('abhyasos_seen_popup_ids') || '[]');
       if (Array.isArray(seen) && item.id && !seen.includes(item.id)) {
@@ -403,23 +425,32 @@ function showExamPopupBanner(item) {
         localStorage.setItem('abhyasos_seen_popup_ids', JSON.stringify(seen.slice(0, 50)));
       }
     } catch { /* ignore */ }
+    if (dismissSession) {
+      try { sessionStorage.setItem('abhyasos_exam_banner_dismissed', '1'); } catch { /* ignore */ }
+    }
   };
 
   dismissBtn.addEventListener('click', () => {
-    markSeen();
-    card.classList.remove('is-open');
-    setTimeout(() => card.remove(), 200);
+    markSeen(true);
+    banner.remove();
   });
 
   actions.appendChild(dismissBtn);
-  card.appendChild(textWrap);
-  card.appendChild(actions);
-  region.appendChild(card);
-  requestAnimationFrame(() => card.classList.add('is-open'));
+  banner.appendChild(textWrap);
+  banner.appendChild(actions);
+  const gate = document.getElementById('guestGateBanner');
+  if (gate && gate.parentNode === mainEl) {
+    gate.insertAdjacentElement('afterend', banner);
+  } else {
+    mainEl.prepend(banner);
+  }
 }
 
 async function checkTargetedExamPopup() {
   try {
+    try {
+      if (sessionStorage.getItem('abhyasos_exam_banner_dismissed') === '1') return;
+    } catch { /* ignore */ }
     const res = await fetch('/api/feeds/notifications', { cache: 'no-cache' });
     if (!res.ok) return;
     const data = await res.json();
@@ -433,9 +464,10 @@ async function checkTargetedExamPopup() {
     } catch { /* ignore */ }
 
     const activeCls = document.getElementById('quickClassSwitcher')?.value
+      || (typeof readSelectedClass === 'function' ? readSelectedClass() : '')
       || (typeof readProfile === 'function' ? readProfile()?.studentClass : '')
       || 'class12';
-    const match = items.find((it) => it && it.id && !seen.includes(it.id) && matchExamTarget(activeCls, it.target_exam));
+    const match = items.find((it) => it && it.id && !seen.includes(it.id) && isRelevantExamPopupNotice(it) && matchExamTarget(activeCls, it.target_exam));
     if (match) {
       showExamPopupBanner(match);
     }
@@ -470,9 +502,15 @@ async function bootApp() {
     const me = await api('/api/auth/me');
     if (me && me.user) {
       currentUser = me.user;
-      if (currentUser.student_class && typeof applyClassSelection === 'function') {
+      const uidStr = String(currentUser.id || '');
+      let storedUid = '';
+      try { storedUid = localStorage.getItem('abhyas_class_uid') || ''; } catch { /* ignore */ }
+      const hasSaved = typeof hasExplicitClassSelection === 'function' ? hasExplicitClassSelection() : false;
+      if ((!hasSaved || storedUid !== uidStr) && currentUser.student_class && typeof applyClassSelection === 'function') {
+        if (typeof saveSelectedClass === 'function') saveSelectedClass(currentUser.student_class);
         applyClassSelection(currentUser.student_class);
       }
+      try { if (uidStr) localStorage.setItem('abhyas_class_uid', uidStr); } catch { /* ignore */ }
       updateSessionUi();
       window.dispatchEvent(new CustomEvent('abhyas:auth', { detail: { user: currentUser } }));
       if (page === 'dashboard') initDashboard();

@@ -38,22 +38,26 @@
     {
       "term": "जैव आवर्धन",
       "englishTerm": "Biomagnification",
-      "definition": "खाद्य शृंखला में नीचे से ऊपर जाने पर न सड़ने वाले जहरीले रसायनों (जैसे DDT या पारा) की मात्रा का हर अगले जीव के शरीर में कई गुना बढ़ते जाना।"
+      "definition": "खाद्य शृंखला में नीचे से ऊपर जाने पर न सड़ने वाले जहरीले रसायनों (जैसे DDT या पारा) की मात्रा का हर अगले जीव के शरीर में कई गुना बढ़ते जाना।",
+      "definitionEn": "Progressive increase in the concentration of non-biodegradable toxicants (such as DDT or mercury) at successive higher trophic levels along a food chain."
     },
     {
       "term": "सुपोषण (यूट्रोफिकेशन)",
       "englishTerm": "Eutrophication",
-      "definition": "नाइट्रोजन व फॉस्फोरस ज्यादा मिल जाने से झील का प्राकृतिक रूप से बूढ़ा होकर उथला व गंदा हो जाना, जिससे खूब काई जमती है और मछलियाँ मरने लगती हैं।"
+      "definition": "नाइट्रोजन व फॉस्फोरस ज्यादा मिल जाने से झील का प्राकृतिक रूप से बूढ़ा होकर उथला व गंदा हो जाना, जिससे खूब काई जमती है और मछलियाँ मरने लगती हैं।",
+      "definitionEn": "Natural or accelerated ageing of a lake caused by nutrient enrichment (nitrates and phosphates), leading to algal blooms, oxygen depletion, and death of aquatic life."
     },
     {
       "term": "डॉब्सन इकाई (DU)",
       "englishTerm": "Dobson Unit",
-      "definition": "वायुमंडल (समतापमंडल) में धरती से ऊपर तक ओजोन परत की मोटाई नापने की मानक इकाई।"
+      "definition": "वायुमंडल (समतापमंडल) में धरती से ऊपर तक ओजोन परत की मोटाई नापने की मानक इकाई।",
+      "definitionEn": "The standard unit used to measure the total thickness of the ozone column from the ground to the top of the atmosphere."
     },
     {
       "term": "पॉलीब्लेंड",
       "englishTerm": "Polyblend",
-      "definition": "अहमद खान द्वारा पुराने प्लास्टिक को रीसाइकिल करके बनाया गया बारीक पाउडर, जिसे डामर में मिलाकर बहुत मजबूत सड़कें बनती हैं।"
+      "definition": "अहमद खान द्वारा पुराने प्लास्टिक को रीसाइकिल करके बनाया गया बारीक पाउडर, जिसे डामर में मिलाकर बहुत मजबूत सड़कें बनती हैं।",
+      "definitionEn": "A fine powder of recycled modified plastic developed by Ahmed Khan that is blended with bitumen to lay water-repellent, longer-lasting roads."
     }
   ],
   "table": {

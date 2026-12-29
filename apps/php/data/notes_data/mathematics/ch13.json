@@ -21,7 +21,8 @@
     {
       "term": "बेज प्रमेय",
       "englishTerm": "Bayes' Theorem",
-      "definition": "प्रतिलोम प्रायिकता ज्ञात करने का प्रमेय: P(Eᵢ/A) = [P(Eᵢ)P(A/Eᵢ)] / Σ P(Eⱼ)P(A/Eⱼ)।"
+      "definition": "प्रतिलोम प्रायिकता ज्ञात करने का प्रमेय: P(Eᵢ/A) = [P(Eᵢ)P(A/Eᵢ)] / Σ P(Eⱼ)P(A/Eⱼ)।",
+      "definitionEn": "A theorem for evaluating reverse conditional probabilities: P(Eᵢ|A) = [P(Eᵢ)P(A|Eᵢ)] / Σ P(Eⱼ)P(A|Eⱼ)."
     }
   ],
   "table": {

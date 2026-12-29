@@ -71,22 +71,26 @@
     {
       "term": "समरूप त्रिभुज",
       "englishTerm": "Similar triangles",
-      "definition": "वह त्रिभुज युग्म जिनके संगत कोण बराबर हों और संगत भुजाएँ समानुपात में हों, परंतु आकार भिन्न हो सकता है।"
+      "definition": "वह त्रिभुज युग्म जिनके संगत कोण बराबर हों और संगत भुजाएँ समानुपात में हों, परंतु आकार भिन्न हो सकता है।",
+      "definitionEn": "A pair of triangles whose corresponding angles are equal and corresponding sides are proportional, though size may differ."
     },
     {
       "term": "सर्वांगसम त्रिभुज",
       "englishTerm": "Congruent triangles",
-      "definition": "वह त्रिभुज युग्म जिनकी संगत भुजाएँ और संगत कोण सभी बराबर हों, अर्थात् आकार और माप दोनों समान हों।"
+      "definition": "वह त्रिभुज युग्म जिनकी संगत भुजाएँ और संगत कोण सभी बराबर हों, अर्थात् आकार और माप दोनों समान हों।",
+      "definitionEn": "A pair of triangles whose corresponding sides and corresponding angles are all equal, that is, both shape and size are the same."
     },
     {
       "term": "आधारभूत समानुपात प्रमेय",
       "englishTerm": "Basic Proportionality Theorem",
-      "definition": "त्रिभुज की एक भुजा के समानांतर खींची गई रेखा शेष दो भुजाओं को समान अनुपात में विभाजित करती है, जिसे थेल्स प्रमेय भी कहते हैं।"
+      "definition": "त्रिभुज की एक भुजा के समानांतर खींची गई रेखा शेष दो भुजाओं को समान अनुपात में विभाजित करती है, जिसे थेल्स प्रमेय भी कहते हैं।",
+      "definitionEn": "A line drawn parallel to one side of a triangle divides the other two sides in the same ratio, also called the Thales theorem."
     },
     {
       "term": "पाइथागोरस प्रमेय",
       "englishTerm": "Pythagoras theorem",
-      "definition": "समकोण त्रिभुज में कर्ण का वर्ग शेष दो भुजाओं के वर्गों के योग के बराबर होता है, अर्थात् कर्ण^2 = लंब^2 + आधार^2।"
+      "definition": "समकोण त्रिभुज में कर्ण का वर्ग शेष दो भुजाओं के वर्गों के योग के बराबर होता है, अर्थात् कर्ण^2 = लंब^2 + आधार^2।",
+      "definitionEn": "In a right triangle the square of the hypotenuse equals the sum of squares of the other two sides, that is, hypotenuse^2 = perpendicular^2 + base^2."
     }
   ],
   "table": {

@@ -68,17 +68,20 @@
     {
       "term": "मादन (Doping)",
       "englishTerm": "Doping",
-      "definition": "शुद्ध अर्धचालक की चालकता बढ़ाने हेतु नियंत्रित मात्रा में उपयुक्त अशुद्धि परमाणु मिलाना।"
+      "definition": "शुद्ध अर्धचालक की चालकता बढ़ाने हेतु नियंत्रित मात्रा में उपयुक्त अशुद्धि परमाणु मिलाना।",
+      "definitionEn": "Deliberate addition of controlled amounts of suitable impurity atoms to a pure semiconductor to increase its electrical conductivity."
     },
     {
       "term": "दिष्टकारी",
       "englishTerm": "Rectifier",
-      "definition": "प्रत्यावर्ती धारा (AC) को दिष्ट धारा (DC) में परिवर्तित करने वाला डायोड परिपथ।"
+      "definition": "प्रत्यावर्ती धारा (AC) को दिष्ट धारा (DC) में परिवर्तित करने वाला डायोड परिपथ।",
+      "definitionEn": "A diode circuit that converts alternating current (AC) into unidirectional direct current (DC)."
     },
     {
       "term": "अवक्षय परत",
       "englishTerm": "Depletion Layer",
-      "definition": "p-n संधि के दोनों ओर का वह पतला क्षेत्र (~10⁻⁶ m) जिसमें कोई मुक्त गतिशील आवेश वाहक नहीं होता।"
+      "definition": "p-n संधि के दोनों ओर का वह पतला क्षेत्र (~10⁻⁶ m) जिसमें कोई मुक्त गतिशील आवेश वाहक नहीं होता।",
+      "definitionEn": "The thin space-charge region (~10⁻⁶ m) on both sides of a p-n junction depleted of free mobile charge carriers."
     }
   ],
   "table": {

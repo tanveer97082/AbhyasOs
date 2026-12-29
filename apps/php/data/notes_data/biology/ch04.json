@@ -28,22 +28,26 @@
     {
       "term": "सहेली (Saheli)",
       "englishTerm": "Non-steroidal Oral Pill",
-      "definition": "लखनऊ के वैज्ञानिकों (CDRI) द्वारा बनाई गई बिना स्टेरॉइड वाली गर्भनिरोधक गोली — इसे हफ्ते में सिर्फ एक बार खाना होता है और इसका कोई बड़ा नुकसान नहीं होता।"
+      "definition": "लखनऊ के वैज्ञानिकों (CDRI) द्वारा बनाई गई बिना स्टेरॉइड वाली गर्भनिरोधक गोली — इसे हफ्ते में सिर्फ एक बार खाना होता है और इसका कोई बड़ा नुकसान नहीं होता।",
+      "definitionEn": "A non-steroidal oral contraceptive pill (Saheli) developed at CDRI Lucknow, taken once a week with high contraceptive value and minimal side effects."
     },
     {
       "term": "वैसेक्टॉमी और ट्यूबेक्टॉमी",
       "englishTerm": "Vasectomy & Tubectomy",
-      "definition": "पक्का ऑपरेशन (नसबंदी): पुरुषों में शुक्रवाहक (Vas deferens) काटकर बाँधना वैसेक्टॉमी, और महिलाओं में फैलोपियन ट्यूब काटकर बाँधना ट्यूबेक्टॉमी कहलाता है।"
+      "definition": "पक्का ऑपरेशन (नसबंदी): पुरुषों में शुक्रवाहक (Vas deferens) काटकर बाँधना वैसेक्टॉमी, और महिलाओं में फैलोपियन ट्यूब काटकर बाँधना ट्यूबेक्टॉमी कहलाता है।",
+      "definitionEn": "Surgical sterilisation methods: cutting and tying a small part of the vas deferens in males is vasectomy, while cutting and tying the fallopian tubes in females is tubectomy."
     },
     {
       "term": "ZIFT और IUT (टेस्ट-ट्यूब बेबी)",
       "englishTerm": "ZIFT & IUT",
-      "definition": "लैब में बने 8 कोशिका तक के छोटे भ्रूण को फैलोपियन ट्यूब में रखना ZIFT कहलाता है, और 8 से ज्यादा कोशिका वाले भ्रूण को सीधे गर्भाशय में रखना IUT कहलाता है।"
+      "definition": "लैब में बने 8 कोशिका तक के छोटे भ्रूण को फैलोपियन ट्यूब में रखना ZIFT कहलाता है, और 8 से ज्यादा कोशिका वाले भ्रूण को सीधे गर्भाशय में रखना IUT कहलाता है।",
+      "definitionEn": "Transferring an in-vitro embryo up to 8 blastomeres into the fallopian tube is ZIFT (Zygote Intra Fallopian Transfer), whereas transferring an embryo with more than 8 blastomeres directly into the uterus is IUT (Intra Uterine Transfer)."
     },
     {
       "term": "उल्बवेधन",
       "englishTerm": "Amniocentesis",
-      "definition": "गर्भ के चारों ओर के द्रव (Amniotic fluid) की कोशिकाओं के गुणसूत्र देखकर होने वाले बच्चे में किसी आनुवंशिक बीमारी का पता लगाने की जांच।"
+      "definition": "गर्भ के चारों ओर के द्रव (Amniotic fluid) की कोशिकाओं के गुणसूत्र देखकर होने वाले बच्चे में किसी आनुवंशिक बीमारी का पता लगाने की जांच।",
+      "definitionEn": "A prenatal diagnostic procedure in which chromosomes from foetal cells in the amniotic fluid are analysed to detect genetic disorders."
     }
   ],
   "table": {

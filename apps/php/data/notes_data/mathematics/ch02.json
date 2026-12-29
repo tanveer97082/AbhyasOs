@@ -28,7 +28,8 @@
     {
       "term": "मुख्य मान शाखा",
       "englishTerm": "Principal Value Branch",
-      "definition": "प्रतिलोम त्रिकोणमितीय फलन का मानक सीमित परिसर जिसमें फलन एकैकी-आच्छादक होता है।"
+      "definition": "प्रतिलोम त्रिकोणमितीय फलन का मानक सीमित परिसर जिसमें फलन एकैकी-आच्छादक होता है।",
+      "definitionEn": "The standard restricted domain/range of a trigonometric function on which it is bijective and has a well-defined inverse."
     }
   ],
   "table": {

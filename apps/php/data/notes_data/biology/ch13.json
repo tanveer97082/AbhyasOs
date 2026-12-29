@@ -38,22 +38,26 @@
     {
       "term": "ऐलन का नियम",
       "englishTerm": "Allen’s Rule",
-      "definition": "ठंडे प्रदेशों में रहने वाले स्तनधारियों के कान और पैर छोटे होते हैं ताकि शरीर की गर्मी कम से कम बाहर निकले।"
+      "definition": "ठंडे प्रदेशों में रहने वाले स्तनधारियों के कान और पैर छोटे होते हैं ताकि शरीर की गर्मी कम से कम बाहर निकले।",
+      "definitionEn": "Ecological rule stating that mammals inhabiting colder climates generally have shorter ears and limbs to minimise heat loss."
     },
     {
       "term": "पोषण क्षमता (K)",
       "englishTerm": "Carrying Capacity",
-      "definition": "किसी इलाके के सीमित भोजन और जगह में किसी जाति के ज्यादा से ज्यादा कितने जीव आराम से पल सकते हैं — यही उस इलाके की पोषण क्षमता (K) है।"
+      "definition": "किसी इलाके के सीमित भोजन और जगह में किसी जाति के ज्यादा से ज्यादा कितने जीव आराम से पल सकते हैं — यही उस इलाके की पोषण क्षमता (K) है।",
+      "definitionEn": "The maximum population size (K) of a species that a given habitat can sustainably support with its available resources."
     },
     {
       "term": "अंडपरजीविता",
       "englishTerm": "Brood Parasitism",
-      "definition": "पक्षियों में परजीविता का अनोखा रूप जिसमें कोयल अपने अंडे कौए के घोंसले में चुपके से रख देती है और कौआ उन्हें अपना समझकर सेता है।"
+      "definition": "पक्षियों में परजीविता का अनोखा रूप जिसमें कोयल अपने अंडे कौए के घोंसले में चुपके से रख देती है और कौआ उन्हें अपना समझकर सेता है।",
+      "definitionEn": "A form of parasitism in birds where the parasitic bird (cuckoo/koel) lays its eggs in the nest of a host bird (crow), letting the host incubate them."
     },
     {
       "term": "गौसे का स्पर्धी अपवर्जन सिद्धांत",
       "englishTerm": "Gause’s Competitive Exclusion Principle",
-      "definition": "एक ही सीमित भोजन/संसाधन के लिए मुकाबला करने वाली दो करीबी जातियाँ हमेशा एक साथ नहीं रह सकतीं; आखिरकार कमजोर जाति वहाँ से खत्म हो जाती है।"
+      "definition": "एक ही सीमित भोजन/संसाधन के लिए मुकाबला करने वाली दो करीबी जातियाँ हमेशा एक साथ नहीं रह सकतीं; आखिरकार कमजोर जाति वहाँ से खत्म हो जाती है।",
+      "definitionEn": "Principle stating that two closely related species competing for the exact same limiting resources cannot coexist indefinitely, and the competitively inferior species is eventually eliminated."
     }
   ],
   "table": {

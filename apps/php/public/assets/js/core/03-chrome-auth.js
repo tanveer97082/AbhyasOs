@@ -143,10 +143,6 @@ function applyGlobalLang() {
     if (ey) ey.textContent = tr('heroEyebrow');
     if (h1) h1.textContent = tr('heroTitle');
     if (ld) ld.textContent = tr('heroLead');
-    const ctas = document.querySelectorAll('.hero .actions a');
-    if (ctas[0]) ctas[0].textContent = tr('heroNotes');
-    if (ctas[1]) ctas[1].textContent = tr('heroCbt');
-    if (ctas[2]) ctas[2].textContent = tr('heroTeam');
     const heads = document.querySelectorAll('.section-head h2');
     if (heads[0]) heads[0].textContent = tr('browseSubjects');
     if (heads[1]) heads[1].textContent = tr('quickRevision');
@@ -208,24 +204,44 @@ async function api(path, options = {}) {
   return data;
 }
 
+function formatRoleLabel(role, isHi = medium === 'hi') {
+  const r = String(role || 'student').toLowerCase().trim();
+  const map = {
+    super_admin: isHi ? 'सुपर एडमिन' : 'Super Admin',
+    content_admin: isHi ? 'कंटेंट एडमिन' : 'Content Admin',
+    moderator: isHi ? 'मॉडरेटर' : 'Moderator',
+    teacher: isHi ? 'शिक्षक' : 'Teacher',
+    reviewer: isHi ? 'समीक्षक' : 'Reviewer',
+    support: isHi ? 'सहायता' : 'Support',
+    analyst: isHi ? 'विश्लेषक' : 'Analyst',
+    topper: isHi ? 'टॉपर' : 'Topper',
+    guest: isHi ? 'अतिथि' : 'Guest',
+    student: isHi ? 'छात्र' : 'Student',
+  };
+  return map[r] || r.replace(/_/g, ' ').replace(/\b\w/g, (c) => c.toUpperCase());
+}
+
 function updateSessionUi() {
   const indicator = document.getElementById('sessionIndicator');
   const authBtn = document.getElementById('authBtn');
   const drawerName = document.getElementById('drawerStudentName');
   const drawerMeta = document.getElementById('drawerStudentMeta');
   const drawerAvatar = document.getElementById('drawerAvatar');
-  const activeTrack = document.getElementById('dashClassFilter')?.value
-    || document.getElementById('quickClassSwitcher')?.value
+  const activeTrack = document.getElementById('quickClassSwitcher')?.value
+    || (typeof readSelectedClass === 'function' ? readSelectedClass() : '')
+    || document.body?.dataset?.ssrClass
+    || document.getElementById('dashClassFilter')?.value
     || (typeof readProfile === 'function' ? readProfile()?.studentClass : '')
     || '';
 
   if (currentUser) {
-    const userTrack = currentUser.student_class || activeTrack || 'class12';
+    const userTrack = activeTrack || currentUser.student_class || 'class12';
     const trackLabel = (typeof getClassLabel === 'function' ? getClassLabel(userTrack) : userTrack);
-    if (indicator) indicator.textContent = `${currentUser.name} (${currentUser.role})`;
+    const roleLabel = formatRoleLabel(currentUser.role);
+    if (indicator) indicator.textContent = `${currentUser.name} (${roleLabel})`;
     if (authBtn) authBtn.textContent = tr('signOut');
     if (drawerName) drawerName.textContent = currentUser.name;
-    if (drawerMeta) drawerMeta.textContent = `${trackLabel} · ${currentUser.role}`;
+    if (drawerMeta) drawerMeta.textContent = `${trackLabel} · ${roleLabel}`;
     if (drawerAvatar) {
       clear(drawerAvatar);
       drawerAvatar.appendChild(el('span', { class: 'avatar-badge', style: 'background:var(--brand-soft);color:var(--brand);', text: String(currentUser.name || 'A').trim().charAt(0).toUpperCase() || 'A' }));
@@ -292,7 +308,7 @@ function updateSessionUi() {
   });
 
   if (typeof updateDashWelcome === 'function') {
-    updateDashWelcome(currentUser?.student_class || activeTrack);
+    updateDashWelcome(activeTrack || currentUser?.student_class);
   }
   enforceGuestGate();
 }
@@ -458,7 +474,9 @@ async function completeFirebaseLogin(payload) {
   authToken = res.token || null;
   currentUser = res.user || null;
   if (currentUser?.student_class && typeof applyClassSelection === 'function') {
-    applyClassSelection(currentUser.student_class);
+    try { localStorage.setItem('abhyas_class_uid', String(currentUser.id || '')); } catch { /* ignore */ }
+    if (typeof saveSelectedClass === 'function') saveSelectedClass(currentUser.student_class);
+    applyClassSelection(currentUser.student_class, 'authLogin');
   }
   updateSessionUi();
   closeAuthModal();
@@ -715,6 +733,7 @@ function initChrome() {
         authToken = null;
         syncCsrfToken(null);
         currentUser = null;
+        try { localStorage.removeItem('abhyas_class_uid'); } catch { /* ignore */ }
         updateSessionUi();
         toast(medium === 'hi' ? 'सफलतापूर्वक लॉग आउट हुए।' : 'Signed out.', 'info');
         window.dispatchEvent(new CustomEvent('abhyas:auth', { detail: { user: null } }));
@@ -902,7 +921,9 @@ function initChrome() {
       authToken = res.token || null;
       currentUser = res.user || null;
       if (currentUser?.student_class && typeof applyClassSelection === 'function') {
-        applyClassSelection(currentUser.student_class);
+        try { localStorage.setItem('abhyas_class_uid', String(currentUser.id || '')); } catch { /* ignore */ }
+        if (typeof saveSelectedClass === 'function') saveSelectedClass(currentUser.student_class);
+        applyClassSelection(currentUser.student_class, 'authLogin');
       }
       updateSessionUi();
       closeAuthModal();
@@ -963,6 +984,7 @@ window.AbhyasApp = {
   ensureKatexLoaded,
   ensureUrduFontLoaded,
   containsMathSyntax,
+  decodeHtmlEntities,
   sanitizeHtmlToFragment,
   getLang: () => medium,
   getCsrfToken: () => csrfToken,

@@ -71,22 +71,26 @@
     {
       "term": "दो चर वाला रैखिक समीकरण",
       "englishTerm": "Linear equation in two variables",
-      "definition": "ax + by + c = 0 रूप का समीकरण जहाँ a और b दोनों शून्य नहीं हैं, जैसे 3x + 2y = 7।"
+      "definition": "ax + by + c = 0 रूप का समीकरण जहाँ a और b दोनों शून्य नहीं हैं, जैसे 3x + 2y = 7।",
+      "definitionEn": "An equation of the form ax + by + c = 0 where a and b are not both zero, such as 3x + 2y = 7."
     },
     {
       "term": "समीकरण का हल",
       "englishTerm": "Solution of an equation",
-      "definition": "चर x और y के मानों का युग्म जो समीकरण को संतुष्ट करता है, जिसके एक समीकरण में अनंत हल होते हैं।"
+      "definition": "चर x और y के मानों का युग्म जो समीकरण को संतुष्ट करता है, जिसके एक समीकरण में अनंत हल होते हैं।",
+      "definitionEn": "A pair of values of x and y which satisfies the equation, a single equation having infinitely many solutions."
     },
     {
       "term": "संगत समीकरण युग्म",
       "englishTerm": "Consistent pair of equations",
-      "definition": "दो रैखिक समीकरणों का युग्म जिसका कम से कम एक उभयनिष्ठ हल हो।"
+      "definition": "दो रैखिक समीकरणों का युग्म जिसका कम से कम एक उभयनिष्ठ हल हो।",
+      "definitionEn": "A pair of linear equations which has at least one common solution."
     },
     {
       "term": "असंगत समीकरण युग्म",
       "englishTerm": "Inconsistent pair of equations",
-      "definition": "दो रैखिक समीकरणों का युग्म जिसका कोई उभयनिष्ठ हल न हो।"
+      "definition": "दो रैखिक समीकरणों का युग्म जिसका कोई उभयनिष्ठ हल न हो।",
+      "definitionEn": "A pair of linear equations which has no common solution."
     }
   ],
   "table": {

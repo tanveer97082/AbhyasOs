@@ -69,22 +69,26 @@
     {
       "term": "सहसंयोजी बंध",
       "englishTerm": "Covalent bond",
-      "definition": "परमाणुओं के बीच एक या एक से अधिक इलेक्ट्रॉन युग्मों की साझेदारी से बना बंध, जिससे अणु बनते हैं।"
+      "definition": "परमाणुओं के बीच एक या एक से अधिक इलेक्ट्रॉन युग्मों की साझेदारी से बना बंध, जिससे अणु बनते हैं।",
+      "definitionEn": "A bond formed by sharing of one or more pairs of electrons between atoms, resulting in molecules."
     },
     {
       "term": "समावयवी",
       "englishTerm": "Isomers",
-      "definition": "समान आणविक सूत्र परंतु भिन्न संरचना वाले यौगिक, जैसे n-ब्यूटेन और आइसोब्यूटेन दोनों का सूत्र C4H10 है।"
+      "definition": "समान आणविक सूत्र परंतु भिन्न संरचना वाले यौगिक, जैसे n-ब्यूटेन और आइसोब्यूटेन दोनों का सूत्र C4H10 है।",
+      "definitionEn": "Compounds having the same molecular formula but different structures, such as n-butane and isobutane, both with formula C4H10."
     },
     {
       "term": "संतृप्त हाइड्रोकार्बन",
       "englishTerm": "Saturated hydrocarbon",
-      "definition": "वे हाइड्रोकार्बन जिनमें कार्बन परमाणुओं के बीच केवल एकल बंध होते हैं और सामान्य सूत्र CnH2n+2 वाले एल्केन इसी वर्ग के हैं।"
+      "definition": "वे हाइड्रोकार्बन जिनमें कार्बन परमाणुओं के बीच केवल एकल बंध होते हैं और सामान्य सूत्र CnH2n+2 वाले एल्केन इसी वर्ग के हैं।",
+      "definitionEn": "Hydrocarbons in which carbon atoms are joined only by single bonds, the alkanes with general formula CnH2n+2 belonging to this class."
     },
     {
       "term": "असंतृप्त हाइड्रोकार्बन",
       "englishTerm": "Unsaturated hydrocarbon",
-      "definition": "वे हाइड्रोकार्बन जिनमें कार्बन परमाणुओं के बीच कम से कम एक द्वि-बंध या त्रि-बंध होता है, जैसे एल्कीन और एल्काइन।"
+      "definition": "वे हाइड्रोकार्बन जिनमें कार्बन परमाणुओं के बीच कम से कम एक द्वि-बंध या त्रि-बंध होता है, जैसे एल्कीन और एल्काइन।",
+      "definitionEn": "Hydrocarbons in which carbon atoms are joined by at least one double or triple bond, such as alkenes and alkynes."
     }
   ],
   "table": {

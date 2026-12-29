@@ -22,7 +22,8 @@
     {
       "term": "विषम फलन समाकलन",
       "englishTerm": "Odd Function Integral",
-      "definition": "यदि f(-x) = -f(x), तो सममित अंतराल [-a, a] पर निश्चित समाकलन सदैव 0 होता है।"
+      "definition": "यदि f(-x) = -f(x), तो सममित अंतराल [-a, a] पर निश्चित समाकलन सदैव 0 होता है।",
+      "definitionEn": "For an odd continuous function satisfying f(−x) = −f(x), the definite integral over the symmetric interval [−a, a] is always 0."
     }
   ],
   "table": {

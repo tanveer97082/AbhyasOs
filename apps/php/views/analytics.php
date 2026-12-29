@@ -44,6 +44,21 @@ declare(strict_types=1);
 
   <div class="card stack section">
     <h2 id="anaAttemptsHeading">Past Quiz Attempts</h2>
-    <div id="anaAttempts" class="empty-state">Sign in to load your submitted quiz history.</div>
+    <p class="muted" id="anaAttemptsHint" style="margin:0; font-size:12.5px;">Click any attempt row to review questions, answers, and solutions.</p>
+    <div id="anaAttempts" class="stack">Sign in above to load your submitted quiz history.</div>
   </div>
 </section>
+
+<div id="anaReviewModal" class="modal" hidden role="dialog" aria-modal="true" aria-labelledby="anaReviewTitle">
+  <div class="modal-card modal-card-wide" style="max-width:780px; max-height:88vh; overflow-y:auto;">
+    <div class="modal-head">
+      <div>
+        <h2 id="anaReviewTitle" style="margin:0;">Test Solutions Review</h2>
+        <p id="anaReviewMeta" class="muted" style="margin:4px 0 0; font-size:12.5px;"></p>
+      </div>
+      <button type="button" id="anaReviewCloseBtn" class="icon-btn" aria-label="Close">×</button>
+    </div>
+    <div id="anaReviewFilters" class="actions" style="margin:10px 0;"></div>
+    <div id="anaReviewBody" class="stack"></div>
+  </div>
+</div>

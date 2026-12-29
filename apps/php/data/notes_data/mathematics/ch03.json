@@ -21,7 +21,8 @@
     {
       "term": "विषम सममित आव्यूह",
       "englishTerm": "Skew-Symmetric Matrix",
-      "definition": "ऐसा वर्ग आव्यूह जिसके लिए A' = -A (अर्थात् aᵢⱼ = -aⱼᵢ) तथा सभी विकर्ण अवयव 0 होते हैं।"
+      "definition": "ऐसा वर्ग आव्यूह जिसके लिए A' = -A (अर्थात् aᵢⱼ = -aⱼᵢ) तथा सभी विकर्ण अवयव 0 होते हैं।",
+      "definitionEn": "A square matrix satisfying A' = −A (aᵢⱼ = −aⱼᵢ), whose principal diagonal elements are all zero."
     }
   ],
   "table": {

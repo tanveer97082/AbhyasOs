@@ -1,6 +1,7 @@
 <?php
 declare(strict_types=1);
 
+use App\Support\Catalog;
 use App\Support\Http;
 ?>
 <section class="section">
@@ -9,6 +10,24 @@ use App\Support\Http;
       <h1>Topper Leaderboard</h1>
       <p class="muted" id="leaderboardSubtitle">Public aggregate rankings from scored CBT attempts. No personal data is displayed.</p>
     </div>
+  </div>
+
+  <div class="card filter-bar" id="leaderboardFilters" style="margin-bottom:14px;">
+    <label class="field field-compact">
+      <span id="leaderboardClassLbl">Class / Track</span>
+      <select id="leaderboardClass">
+        <option value="">All Classes</option>
+        <?php foreach (Catalog::all() as $cls): ?>
+          <option value="<?= Http::esc($cls['id']) ?>"><?= Http::esc($cls['label']) ?></option>
+        <?php endforeach; ?>
+      </select>
+    </label>
+    <label class="field field-wide">
+      <span id="leaderboardSubjectLbl">Subject</span>
+      <select id="leaderboardSubject">
+        <option value="">All Subjects</option>
+      </select>
+    </label>
   </div>
 
   <div id="leaderboardStatus" class="status" role="status"></div>

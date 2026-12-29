@@ -19,21 +19,73 @@ import path from 'node:path';
 
 const ROOT = process.cwd();
 const OUT_ANDROID = path.join(ROOT, 'apps', 'android', 'app', 'src', 'main', 'assets', 'notes_data', 'neet_official_feed.json');
+const OUT_PHP = path.join(ROOT, 'apps', 'php', 'data', 'notes_data', 'neet_official_feed.json');
 const BASE = 'https://neet.nta.nic.in';
 const UA = 'Mozilla/5.0 (X11; Linux x86_64) AbhyasOS-NEET-Sync/1.0';
 const TIMEOUT_MS = 20000;
 const MAX_ARCHIVE_PAGES = 40;
 
+const NAMED_ENTITIES = {
+  amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ',
+  ndash: '–', mdash: '—', lsquo: '‘', rsquo: '’', ldquo: '“', rdquo: '”',
+  hellip: '…', bull: '•', middot: '·', deg: '°', copy: '©', reg: '®',
+};
+
+function decodeHtmlEntities(input) {
+  let cur = String(input || '');
+  for (let pass = 0; pass < 4; pass += 1) {
+    const next = cur
+      .replace(/&#(\d+);/g, (_, dec) => {
+        const cp = Number(dec);
+        return cp > 0 && cp <= 0x10FFFF ? String.fromCodePoint(cp) : _;
+      })
+      .replace(/&#x([0-9a-f]+);/gi, (_, hex) => {
+        const cp = parseInt(hex, 16);
+        return cp > 0 && cp <= 0x10FFFF ? String.fromCodePoint(cp) : _;
+      })
+      .replace(/&([a-z]+);/gi, (m, name) => NAMED_ENTITIES[name.toLowerCase()] ?? m);
+    if (next === cur) break;
+    cur = next;
+  }
+  return cur;
+}
+
 function cleanText(s) {
-  return String(s || '')
-    .replace(/<script[\s\S]*?<\/script>/gi, ' ')
-    .replace(/<style[\s\S]*?<\/style>/gi, ' ')
-    .replace(/<[^>]+>/g, ' ')
-    .replace(/&nbsp;/gi, ' ')
-    .replace(/&#8211;/gi, '–')
-    .replace(/&amp;/gi, '&')
+  return decodeHtmlEntities(
+    String(s || '')
+      .replace(/<script[\s\S]*?<\/script>/gi, ' ')
+      .replace(/<style[\s\S]*?<\/style>/gi, ' ')
+      .replace(/<[^>]+>/g, ' ')
+  )
+    .replace(/\u00a0/g, ' ')
     .replace(/\s+/g, ' ')
     .trim();
+}
+
+function isViewStubTitle(title) {
+  const t = String(title || '').trim();
+  return !t || /^(?:view|download|click\s*here)\s*(?:\([^)]*\))?\s*$/i.test(t) || /^title\s+date/i.test(t);
+}
+
+function resolveNoticeYear(title, url, fallbackYear) {
+  const t = String(title || '');
+  const u = String(url || '');
+  const examMatch = t.match(/\b(?:NEET|NTA)[\s\-–—()A-Za-z]*(202[0-9]|203[0-5])\b/i)
+    || t.match(/\b(202[0-9]|203[0-5])\s*(?:Session|Re-?Exam|Result|Admit|Bulletin|Syllabus)\b/i);
+  if (examMatch) return Number(examMatch[1]);
+  const uploadMatch = u.match(/\/uploads\/(20\d{2})\//);
+  if (uploadMatch) return Number(uploadMatch[1]);
+  const anyYear = t.match(/\b(202[0-9]|203[0-5])\b/);
+  if (anyYear) return Number(anyYear[1]);
+  return fallbackYear || null;
+}
+
+function disambiguateTitle(rawTitle, year) {
+  const clean = cleanText(rawTitle);
+  if (/^(?:f\.?a\.?q\.?s?|information bulletin|syllabus|public notice)$/i.test(clean)) {
+    return year ? `NEET (UG) ${year} — ${clean}` : `NEET (UG) — ${clean}`;
+  }
+  return clean;
 }
 
 async function fetchText(url) {
@@ -70,7 +122,7 @@ function dedupeByUrl(items) {
 }
 
 function loadExisting() {
-  for (const p of [OUT_ANDROID]) {
+  for (const p of [OUT_ANDROID, OUT_PHP]) {
     try {
       if (fs.existsSync(p)) return JSON.parse(fs.readFileSync(p, 'utf8'));
     } catch {
@@ -87,17 +139,17 @@ function parseArchiveRows(html, base) {
   let m;
   while ((m = rowRe.exec(html)) !== null) {
     const rowHtml = m[1];
-    const hrefMatch = rowHtml.match(/href="([^"]+\.pdf)"/i);
+    const hrefMatch = rowHtml.match(/href="([^"]+\.pdf(?:\?[^"]*)?)"/i);
     if (!hrefMatch) continue;
+    const url = absolute(base, decodeHtmlEntities(hrefMatch[1]));
     let title = cleanText(rowHtml);
-    title = title.replace(/Accessible Version\s*:?\s*View\s*\([^)]*\)\s*$/i, '').trim();
-    title = title.replace(/\bView\s*\(\d+[^)]*\)\s*$/i, '').trim();
-    if (!title || /^title date/i.test(title)) continue;
-    const yearMatch = title.match(/\b(20\d\d)\b/);
+    title = title.replace(/Accessible Version\s*:?\s*(?:View|Download)\s*\([^)]*\)\s*$/i, '').trim();
+    title = title.replace(/\b(?:View|Download)\s*\([^)]*\)\s*$/i, '').trim();
+    if (isViewStubTitle(title)) continue;
     rows.push({
       title,
-      year: yearMatch ? Number(yearMatch[1]) : null,
-      url: absolute(base, hrefMatch[1]),
+      year: resolveNoticeYear(title, url, null),
+      url,
     });
   }
   return rows;
@@ -108,9 +160,10 @@ function parseAnchors(html, base) {
   const re = /<a\b[^>]*href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/gi;
   let m;
   while ((m = re.exec(html)) !== null) {
-    const href = m[1].trim();
+    const href = decodeHtmlEntities(m[1].trim());
     const text = cleanText(m[2]);
     if (!href || href.startsWith('#') || href.startsWith('javascript:')) continue;
+    if (isViewStubTitle(text)) continue;
     out.push({ url: absolute(base, href), title: text });
   }
   return out;
@@ -149,16 +202,19 @@ async function main() {
         const catYearMatch = slug.match(/\b(20\d\d)\b/);
         const catYear = catYearMatch ? Number(catYearMatch[1]) : null;
         for (const row of parseArchiveRows(catHtml, catUrl)) {
-          const entry = { title: row.title, url: row.url, year: row.year || catYear };
-          if (isQuestionPaperTitle(row.title)) fetchedPapers.push({ year: entry.year, title: entry.title, url: entry.url });
+          const yr = resolveNoticeYear(row.title, row.url, catYear);
+          const title = disambiguateTitle(row.title, yr);
+          const entry = { title, url: row.url, year: yr };
+          if (isQuestionPaperTitle(title)) fetchedPapers.push({ year: entry.year, title: entry.title, url: entry.url });
           else fetchedNotifications.push({ ...entry, source: 'NEET (NTA) category' });
         }
         // Anchor fallback (rows without table markup)
         for (const a of parseAnchors(catHtml, catUrl)) {
-          if (!/\.pdf($|\?)/i.test(a.url) || !a.title) continue;
-          const ym = a.title.match(/\b(20\d\d)\b/);
-          const entry = { title: a.title, url: a.url, year: ym ? Number(ym[1]) : catYear };
-          if (isQuestionPaperTitle(a.title)) fetchedPapers.push({ year: entry.year, title: entry.title, url: entry.url });
+          if (!/\.pdf($|\?)/i.test(a.url) || isViewStubTitle(a.title)) continue;
+          const yr = resolveNoticeYear(a.title, a.url, catYear);
+          const title = disambiguateTitle(a.title, yr);
+          const entry = { title, url: a.url, year: yr };
+          if (isQuestionPaperTitle(title)) fetchedPapers.push({ year: entry.year, title: entry.title, url: entry.url });
           else fetchedNotifications.push({ ...entry, source: 'NEET (NTA) category' });
         }
         sources.push({ name: `NEET (NTA) category ${slug}`, url: catUrl, status: 'ok' });
@@ -208,6 +264,18 @@ async function main() {
   if (fetchedNotifications.length > 0) notifications = dedupeByUrl(fetchedNotifications);
   if (fetchedPapers.length > 0) papers = dedupeByUrl(fetchedPapers);
 
+  notifications = dedupeByUrl(
+    notifications
+      .map((it) => {
+        if (!it || !it.url) return null;
+        const raw = cleanText(it.title || '');
+        if (isViewStubTitle(raw)) return null;
+        const yr = resolveNoticeYear(raw, it.url, it.year);
+        return { ...it, year: yr, title: disambiguateTitle(raw, yr), source: cleanText(it.source || '') };
+      })
+      .filter(Boolean)
+  );
+
   const feed = {
     version: 1,
     generatedAt: new Date().toISOString(),
@@ -220,7 +288,7 @@ async function main() {
     sources,
   };
 
-  for (const out of [OUT_ANDROID]) {
+  for (const out of [OUT_ANDROID, OUT_PHP]) {
     fs.mkdirSync(path.dirname(out), { recursive: true });
     fs.writeFileSync(out, JSON.stringify(feed, null, 2) + '\n', 'utf8');
     console.log(`[neet-sync] wrote ${path.relative(ROOT, out)}`);

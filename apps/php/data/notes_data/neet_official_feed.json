@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-28T11:37:15.066Z",
+  "generatedAt": "2026-12-29T14:57:01.110Z",
   "history": {
     "neet": "AIPMT (CBSE) from late 1980s; NEET-UG first held 2013 (CBSE 2013-2018, except 2014-15 AIPMT); NTA conducts NEET since 2019",
     "coverageNote": "This feed links official NTA material only: archive QP sets (2020, all language sets) + latest NTA notices/keys currently published (2025-26 at the time of writing). Other years QP PDFs are not in the public NTA archive. Pre-2019 CBSE/AIPMT papers have no official online archive."
@@ -97,6 +97,12 @@
       "source": "NEET (NTA)"
     },
     {
+      "title": "Advisory for Candidates Regarding Dress Code and Permissible Items",
+      "url": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2026/04/20260430667364505.pdf",
+      "year": 2026,
+      "source": "NEET (NTA)"
+    },
+    {
       "title": "Advisory for Biometric Exception in NEET (UG) – 2026 -reg.",
       "url": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2026/04/202604291441667113.pdf",
       "year": 2026,
@@ -115,7 +121,19 @@
       "source": "NEET (NTA)"
     },
     {
-      "title": "Declaration of Result of concerned Candidates for National Eligibility cum Entrance Test (UG) – 2025 pursuant to the order of the Hon&#8217;ble High Court of Madhya Pradesh (Indore Bench) – reg.",
+      "title": "NEET (UG) 2026 — Syllabus",
+      "url": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2026/01/20260102588210790.pdf",
+      "year": 2026,
+      "source": "NEET (NTA) category"
+    },
+    {
+      "title": "NEET (UG) 2025 — Information Bulletin",
+      "url": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2025/02/2025020754.pdf",
+      "year": 2025,
+      "source": "NEET (NTA)"
+    },
+    {
+      "title": "Declaration of Result of concerned Candidates for National Eligibility cum Entrance Test (UG) – 2025 pursuant to the order of the Hon’ble High Court of Madhya Pradesh (Indore Bench) – reg.",
       "url": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2025/07/2025071435.pdf",
       "year": 2025,
       "source": "NEET (NTA) category"
@@ -183,12 +201,6 @@
     {
       "title": "Online Application Form for the National Eligibility-cum-Entrance Test [(NEET (UG)] 2025- Reg.",
       "url": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2025/02/2025020745.pdf",
-      "year": 2025,
-      "source": "NEET (NTA) category"
-    },
-    {
-      "title": "Syllabus",
-      "url": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2026/01/20260102588210790.pdf",
       "year": 2025,
       "source": "NEET (NTA) category"
     },
@@ -271,6 +283,18 @@
       "source": "NEET Archive (NTA)"
     },
     {
+      "title": "Examination Schedule",
+      "url": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/04/2022040794.pdf",
+      "year": 2022,
+      "source": "NEET Archive (NTA)"
+    },
+    {
+      "title": "Eligibility Criteria",
+      "url": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/04/2022040752.pdf",
+      "year": 2022,
+      "source": "NEET Archive (NTA)"
+    },
+    {
       "title": "FAQs for NEET (UG) – 2022",
       "url": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/04/2022040630.pdf",
       "year": 2022,
@@ -295,20 +319,74 @@
       "source": "NEET Archive (NTA)"
     },
     {
-      "title": "PUBLIC NOTICE 27 November 2021 Urgent Attention to the Candidates of NEET (UG) 2021 – Reg.",
-      "url": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021638.pdf",
-      "year": 2021,
+      "title": "Eligibility Criteria English",
+      "url": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021725.pdf",
+      "year": 2022,
+      "source": "NEET Archive (NTA)"
+    },
+    {
+      "title": "Eligibility Criteria Hindi",
+      "url": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021743.pdf",
+      "year": 2022,
       "source": "NEET Archive (NTA)"
     },
     {
       "title": "Public Notice Dated 22 July 2021 for Dubai as Exam City",
       "url": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021669.pdf",
-      "year": 2021,
+      "year": 2022,
       "source": "NEET Archive (NTA)"
     },
     {
       "title": "Public Notice Dated 13 July 2021 for Online Application",
       "url": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021654.pdf",
+      "year": 2022,
+      "source": "NEET Archive (NTA)"
+    },
+    {
+      "title": "PRESS RELEASE: Result of National Eligibility cum Entrance Test (UG) 2021",
+      "url": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021689.pdf",
+      "year": 2022,
+      "source": "NEET Archive (NTA)"
+    },
+    {
+      "title": "NATIONAL TESTING AGENCY National Eligibility cum Entrance Test (UG) – 2021 Final Answer Keys on which the Result Declared on 01.11.2021",
+      "url": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021699.pdf",
+      "year": 2022,
+      "source": "NEET Archive (NTA)"
+    },
+    {
+      "title": "IMPORTANT INSTRUCTIONS",
+      "url": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021617.pdf",
+      "year": 2022,
+      "source": "NEET Archive (NTA)"
+    },
+    {
+      "title": "How to fill in OMR Answer Sheet",
+      "url": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021683.pdf",
+      "year": 2022,
+      "source": "NEET Archive (NTA)"
+    },
+    {
+      "title": "PUBLIC NOTICE 06 August 2021 Sub: Urgent Attention for B.Sc.Nursing/B.Sc.(Hons.) Nursing course Aspirants Reg.",
+      "url": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021681.pdf",
+      "year": 2022,
+      "source": "NEET Archive (NTA)"
+    },
+    {
+      "title": "Information Bulletin Hindi",
+      "url": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021690.pdf",
+      "year": 2022,
+      "source": "NEET Archive (NTA)"
+    },
+    {
+      "title": "Information Bulletin English",
+      "url": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021657.pdf",
+      "year": 2022,
+      "source": "NEET Archive (NTA)"
+    },
+    {
+      "title": "PUBLIC NOTICE 27 November 2021 Urgent Attention to the Candidates of NEET (UG) 2021 – Reg.",
+      "url": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021638.pdf",
       "year": 2021,
       "source": "NEET Archive (NTA)"
     },
@@ -319,87 +397,9 @@
       "source": "NEET Archive (NTA)"
     },
     {
-      "title": "PRESS RELEASE: Result of National Eligibility cum Entrance Test (UG) 2021",
-      "url": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021689.pdf",
-      "year": 2021,
-      "source": "NEET Archive (NTA)"
-    },
-    {
-      "title": "NATIONAL TESTING AGENCY National Eligibility cum Entrance Test (UG) – 2021 Final Answer Keys on which the Result Declared on 01.11.2021",
-      "url": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021699.pdf",
-      "year": 2021,
-      "source": "NEET Archive (NTA)"
-    },
-    {
-      "title": "PUBLIC NOTICE 06 August 2021 Sub: Urgent Attention for B.Sc.Nursing/B.Sc.(Hons.) Nursing course Aspirants Reg.",
-      "url": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021681.pdf",
-      "year": 2021,
-      "source": "NEET Archive (NTA)"
-    },
-    {
       "title": "Reservation for OBC-NCL (Central List) and EWS Candidates in NEET (UG) 2021",
       "url": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021627-1.pdf",
       "year": 2021,
-      "source": "NEET Archive (NTA)"
-    },
-    {
-      "title": "Information Bulletin",
-      "url": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2025/02/2025020754.pdf",
-      "year": null,
-      "source": "NEET (NTA)"
-    },
-    {
-      "title": "Advisory for Candidates Regarding Dress Code and Permissible Items",
-      "url": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2026/04/20260430667364505.pdf",
-      "year": null,
-      "source": "NEET (NTA)"
-    },
-    {
-      "title": "Examination Schedule",
-      "url": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/04/2022040794.pdf",
-      "year": null,
-      "source": "NEET Archive (NTA)"
-    },
-    {
-      "title": "Eligibility Criteria",
-      "url": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/04/2022040752.pdf",
-      "year": null,
-      "source": "NEET Archive (NTA)"
-    },
-    {
-      "title": "Eligibility Criteria English",
-      "url": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021725.pdf",
-      "year": null,
-      "source": "NEET Archive (NTA)"
-    },
-    {
-      "title": "Eligibility Criteria Hindi",
-      "url": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021743.pdf",
-      "year": null,
-      "source": "NEET Archive (NTA)"
-    },
-    {
-      "title": "IMPORTANT INSTRUCTIONS",
-      "url": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021617.pdf",
-      "year": null,
-      "source": "NEET Archive (NTA)"
-    },
-    {
-      "title": "How to fill in OMR Answer Sheet",
-      "url": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021683.pdf",
-      "year": null,
-      "source": "NEET Archive (NTA)"
-    },
-    {
-      "title": "Information Bulletin Hindi",
-      "url": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021690.pdf",
-      "year": null,
-      "source": "NEET Archive (NTA)"
-    },
-    {
-      "title": "Information Bulletin English",
-      "url": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021657.pdf",
-      "year": null,
       "source": "NEET Archive (NTA)"
     }
   ],

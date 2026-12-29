@@ -69,22 +69,26 @@
     {
       "term": "परावर्तन",
       "englishTerm": "Reflection",
-      "definition": "प्रकाश का किसी चिकने पृष्ठ से उसी माध्यम में लौटना, जिसमें आपतन कोण परावर्तन कोण के बराबर होता है और आपतित किरण, परावर्तित किरण तथा अभिलंब एक तल में होते हैं।"
+      "definition": "प्रकाश का किसी चिकने पृष्ठ से उसी माध्यम में लौटना, जिसमें आपतन कोण परावर्तन कोण के बराबर होता है और आपतित किरण, परावर्तित किरण तथा अभिलंब एक तल में होते हैं।",
+      "definitionEn": "The return of light into the same medium from a smooth surface, in which the angle of incidence equals the angle of reflection and the incident ray, reflected ray and normal lie in one plane."
     },
     {
       "term": "अपवर्तन",
       "englishTerm": "Refraction",
-      "definition": "एक पारदर्शी माध्यम से दूसरे माध्यम में जाने पर प्रकाश की दिशा में परिवर्तन, जो माध्यम बदलने पर प्रकाश की चाल बदलने के कारण होता है।"
+      "definition": "एक पारदर्शी माध्यम से दूसरे माध्यम में जाने पर प्रकाश की दिशा में परिवर्तन, जो माध्यम बदलने पर प्रकाश की चाल बदलने के कारण होता है।",
+      "definitionEn": "The change in direction of light when it passes from one transparent medium to another, caused by a change in the speed of light in the new medium."
     },
     {
       "term": "अवतल दर्पण",
       "englishTerm": "Concave mirror",
-      "definition": "गोले के अंदर की ओर वक्रित परावर्तक पृष्ठ वाला दर्पण, जो समानांतर किरणों को एक बिंदु पर अभिसारित करता है।"
+      "definition": "गोले के अंदर की ओर वक्रित परावर्तक पृष्ठ वाला दर्पण, जो समानांतर किरणों को एक बिंदु पर अभिसारित करता है।",
+      "definitionEn": "A mirror having a reflecting surface curved inwards like the inside of a sphere, which converges parallel rays to a point."
     },
     {
       "term": "उत्तल दर्पण",
       "englishTerm": "Convex mirror",
-      "definition": "गोले के बाहर की ओर उभरा परावर्तक पृष्ठ वाला दर्पण, जो समानांतर किरणों को फैलाता है और विस्तृत दृष्टि क्षेत्र प्रदान करता है।"
+      "definition": "गोले के बाहर की ओर उभरा परावर्तक पृष्ठ वाला दर्पण, जो समानांतर किरणों को फैलाता है और विस्तृत दृष्टि क्षेत्र प्रदान करता है।",
+      "definitionEn": "A mirror having a reflecting surface bulging outwards like the outside of a sphere, which diverges parallel rays and gives a wide field of view."
     }
   ],
   "table": {

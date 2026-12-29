@@ -21,7 +21,8 @@
     {
       "term": "मात्रक सदिश",
       "englishTerm": "Unit Vector",
-      "definition": "जिसका परिमाण 1 हो; â = a / |a|।"
+      "definition": "जिसका परिमाण 1 हो; â = a / |a|।",
+      "definitionEn": "A vector having magnitude equal to unity (1), given by â = a / |a|."
     }
   ],
   "table": {

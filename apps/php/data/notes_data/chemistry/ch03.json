@@ -21,12 +21,14 @@
     {
       "term": "मानक हाइड्रोजन इलेक्ट्रोड (SHE)",
       "englishTerm": "Standard Hydrogen Electrode",
-      "definition": "संदर्भ इलेक्ट्रोड जिसका मानक विभव 0.00 V माना जाता है।"
+      "definition": "संदर्भ इलेक्ट्रोड जिसका मानक विभव 0.00 V माना जाता है।",
+      "definitionEn": "The reference half-cell whose standard electrode potential is assigned an exact value of 0.00 V at all temperatures."
     },
     {
       "term": "ईंधन सेल",
       "englishTerm": "Fuel Cell",
-      "definition": "H₂-O₂ दहन ऊर्जा को सीधे विद्युत ऊर्जा में बदलने वाला उच्च दक्षता व प्रदूषणरहित सेल।"
+      "definition": "H₂-O₂ दहन ऊर्जा को सीधे विद्युत ऊर्जा में बदलने वाला उच्च दक्षता व प्रदूषणरहित सेल।",
+      "definitionEn": "A high-efficiency, pollution-free galvanic cell that converts the chemical energy of continuous H₂–O₂ combustion directly into electrical energy."
     }
   ],
   "table": {

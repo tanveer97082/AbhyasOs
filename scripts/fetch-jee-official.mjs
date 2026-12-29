@@ -17,20 +17,73 @@ import path from 'node:path';
 
 const ROOT = process.cwd();
 const OUT_ANDROID = path.join(ROOT, 'apps', 'android', 'app', 'src', 'main', 'assets', 'notes_data', 'jee_official_feed.json');
+const OUT_PHP = path.join(ROOT, 'apps', 'php', 'data', 'notes_data', 'jee_official_feed.json');
 
 const UA = 'Mozilla/5.0 (X11; Linux x86_64) AbhyasOS-JEE-Sync/1.0';
 const TIMEOUT_MS = 20000;
 const CURRENT_YEAR = new Date().getFullYear();
 
+const NAMED_ENTITIES = {
+  amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ',
+  ndash: '–', mdash: '—', lsquo: '‘', rsquo: '’', ldquo: '“', rdquo: '”',
+  hellip: '…', bull: '•', middot: '·', deg: '°', copy: '©', reg: '®',
+};
+
+function decodeHtmlEntities(input) {
+  let cur = String(input || '');
+  for (let pass = 0; pass < 4; pass += 1) {
+    const next = cur
+      .replace(/&#(\d+);/g, (_, dec) => {
+        const cp = Number(dec);
+        return cp > 0 && cp <= 0x10FFFF ? String.fromCodePoint(cp) : _;
+      })
+      .replace(/&#x([0-9a-f]+);/gi, (_, hex) => {
+        const cp = parseInt(hex, 16);
+        return cp > 0 && cp <= 0x10FFFF ? String.fromCodePoint(cp) : _;
+      })
+      .replace(/&([a-z]+);/gi, (m, name) => NAMED_ENTITIES[name.toLowerCase()] ?? m);
+    if (next === cur) break;
+    cur = next;
+  }
+  return cur;
+}
+
 function cleanText(s) {
-  return String(s || '')
-    .replace(/<script[\s\S]*?<\/script>/gi, ' ')
-    .replace(/<style[\s\S]*?<\/style>/gi, ' ')
-    .replace(/<[^>]+>/g, ' ')
-    .replace(/&nbsp;/gi, ' ')
-    .replace(/&amp;/gi, '&')
+  return decodeHtmlEntities(
+    String(s || '')
+      .replace(/<script[\s\S]*?<\/script>/gi, ' ')
+      .replace(/<style[\s\S]*?<\/style>/gi, ' ')
+      .replace(/<[^>]+>/g, ' ')
+  )
+    .replace(/\u00a0/g, ' ')
     .replace(/\s+/g, ' ')
     .trim();
+}
+
+function isViewStubTitle(title) {
+  const t = String(title || '').trim();
+  return !t || /^(?:view|download|click\s*here)\s*(?:\([^)]*\))?\s*$/i.test(t) || /^title\s+date/i.test(t);
+}
+
+function resolveNoticeYear(title, url, fallbackYear) {
+  const t = String(title || '');
+  const u = String(url || '');
+  const examMatch = t.match(/\b(?:JEE|NTA)[\s\-–—()A-Za-z]*(202[0-9]|203[0-5])\b/i)
+    || t.match(/\b(202[0-9]|203[0-5])\s*(?:Session|Re-?Exam|Result|Admit|Bulletin|Syllabus)\b/i);
+  if (examMatch) return Number(examMatch[1]);
+  const uploadMatch = u.match(/\/uploads\/(20\d{2})\//);
+  if (uploadMatch) return Number(uploadMatch[1]);
+  const anyYear = t.match(/\b(202[0-9]|203[0-5])\b/);
+  if (anyYear) return Number(anyYear[1]);
+  return fallbackYear;
+}
+
+function disambiguateTitle(rawTitle, year) {
+  const clean = cleanText(rawTitle);
+  if (/^(?:f\.?a\.?q\.?s?|information bulletin|syllabus|public notice)$/i.test(clean)) {
+    return year ? `JEE (Main) ${year} — ${clean}` : `JEE (Main) — ${clean}`;
+  }
+  return clean;
 }
 
 async function fetchText(url) {
@@ -57,15 +110,58 @@ function absolute(base, href) {
   }
 }
 
+/** Parse document table rows so cell-1 title is paired with PDF link instead of "View(293 KB)". */
+function parseDocumentRows(html, base) {
+  const out = [];
+  const rowRe = /<tr[^>]*>([\s\S]*?)<\/tr>/gi;
+  let m;
+  while ((m = rowRe.exec(html)) !== null) {
+    const rowHtml = m[1];
+    const hrefMatch = rowHtml.match(/<a\b[^>]*href="([^"]+\.pdf(?:\?[^"]*)?)"[^>]*>/i);
+    if (!hrefMatch) continue;
+    const url = absolute(base, decodeHtmlEntities(hrefMatch[1].trim()));
+    // Collect cell texts excluding the size/View column
+    const cells = [...rowHtml.matchAll(/<td[^>]*>([\s\S]*?)<\/td>/gi)].map((c) => cleanText(c[1]));
+    let title = '';
+    for (const c of cells) {
+      const cleaned = c
+        .replace(/Accessible Version\s*:?\s*(?:View|Download)\s*\([^)]*\)\s*/gi, '')
+        .replace(/\b(?:View|Download)\s*\([^)]*\)\s*$/gi, '')
+        .trim();
+      if (!isViewStubTitle(cleaned) && cleaned.length > title.length) {
+        title = cleaned;
+      }
+    }
+    if (!title) {
+      // Fallback: strip View(...) from entire row
+      title = cleanText(rowHtml)
+        .replace(/Accessible Version\s*:?\s*(?:View|Download)\s*\([^)]*\)\s*/gi, '')
+        .replace(/\b(?:View|Download)\s*\([^)]*\)\s*/gi, '')
+        .trim();
+    }
+    if (!isViewStubTitle(title)) {
+      out.push({ url, title });
+    }
+  }
+  return out;
+}
+
 /** Parse all <a href>text</a> pairs from an HTML document. */
 function parseAnchors(html, base) {
   const out = [];
-  const re = /<a\b[^>]*href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/gi;
+  const re = /<a\b([^>]*)href="([^"]+)"([^>]*)>([\s\S]*?)<\/a>/gi;
   let m;
   while ((m = re.exec(html)) !== null) {
-    const href = m[1].trim();
-    const text = cleanText(m[2]);
+    const attrs = `${m[1]} ${m[3]}`;
+    const href = decodeHtmlEntities(m[2].trim());
+    let text = cleanText(m[4]);
+    if (isViewStubTitle(text)) {
+      const aria = attrs.match(/(?:aria-label|title)="([^"]+)"/i);
+      const cand = aria ? cleanText(aria[1]).replace(/\s*(?:View|Download)\s*\([^)]*\)\s*$/i, '').trim() : '';
+      if (!isViewStubTitle(cand)) text = cand;
+    }
     if (!href || href.startsWith('#') || href.startsWith('javascript:')) continue;
+    if (isViewStubTitle(text)) continue;
     out.push({ url: absolute(base, href), title: text });
   }
   return out;
@@ -81,7 +177,7 @@ function dedupeByUrl(items) {
 }
 
 function loadExisting() {
-  for (const p of [OUT_ANDROID]) {
+  for (const p of [OUT_ANDROID, OUT_PHP]) {
     try {
       if (fs.existsSync(p)) return JSON.parse(fs.readFileSync(p, 'utf8'));
     } catch {
@@ -158,13 +254,17 @@ async function fetchMainFeed(sources) {
       } catch {
         continue;
       }
-      const anchors = parseAnchors(html, url).filter((a) => /\.pdf($|\?)/i.test(a.url));
-      for (const a of anchors) {
-        const title = a.title || `JEE Main ${year} ${kind}`;
+      const tableItems = parseDocumentRows(html, url);
+      const anchorItems = parseAnchors(html, url).filter((a) => /\.pdf($|\?)/i.test(a.url));
+      const candidates = dedupeByUrl([...tableItems, ...anchorItems]);
+      for (const a of candidates) {
+        if (isViewStubTitle(a.title)) continue;
+        const yr = resolveNoticeYear(a.title, a.url, year);
+        const title = disambiguateTitle(a.title, yr);
         if (classifyMainPdf(title) === 'paper' || kind === 'question-papers') {
-          mainPapers.push({ year, title, url: a.url });
+          mainPapers.push({ year: yr, title, url: a.url });
         } else {
-          notifications.push({ year, title, url: a.url, source: `JEE Main Public Notices ${year}` });
+          notifications.push({ year: yr, title, url: a.url, source: `JEE Main Public Notices ${yr}` });
         }
       }
     }
@@ -173,13 +273,17 @@ async function fetchMainFeed(sources) {
   // 3) Homepage PDF links as a fallback for notices.
   if (homeHtml) {
     for (const a of parseAnchors(homeHtml, homeUrl)) {
-      if (/\.pdf($|\?)/i.test(a.url) && classifyMainPdf(a.title) === 'notice' && a.title) {
-        notifications.push({ year: CURRENT_YEAR, title: a.title, url: a.url, source: 'JEE Main (NTA)' });
+      if (/\.pdf($|\?)/i.test(a.url) && classifyMainPdf(a.title) === 'notice' && !isViewStubTitle(a.title)) {
+        const yr = resolveNoticeYear(a.title, a.url, CURRENT_YEAR);
+        notifications.push({ year: yr, title: disambiguateTitle(a.title, yr), url: a.url, source: 'JEE Main (NTA)' });
       }
     }
   }
 
-  return { notifications: dedupeByUrl(notifications), mainPapers: dedupeByUrl(mainPapers) };
+  return {
+    notifications: dedupeByUrl(notifications).sort((a, b) => (b.year || 0) - (a.year || 0)),
+    mainPapers: dedupeByUrl(mainPapers),
+  };
 }
 
 async function main() {
@@ -215,6 +319,21 @@ async function main() {
     sources.push({ name: 'JEE Main notifications/papers (NTA categories)', url: 'https://jeemain.nta.nic.in/', status: 'error', error: String(err && err.message || err) });
   }
 
+  // Sanitize notifications even when falling back to existing cache
+  const cleanNotices = [];
+  for (const it of notifications) {
+    if (!it || !it.url) continue;
+    const raw = cleanText(it.title || '');
+    if (isViewStubTitle(raw)) continue;
+    const yr = resolveNoticeYear(raw, it.url, it.year);
+    const title = disambiguateTitle(raw, yr);
+    const src = it.source && yr && /^JEE Main Public Notices\s+\d{4}$/i.test(it.source)
+      ? `JEE Main Public Notices ${yr}`
+      : cleanText(it.source || '');
+    cleanNotices.push({ ...it, year: yr, title, source: src });
+  }
+  notifications = dedupeByUrl(cleanNotices).sort((a, b) => (b.year || 0) - (a.year || 0));
+
   const feed = {
     version: 1,
     generatedAt: new Date().toISOString(),
@@ -229,7 +348,7 @@ async function main() {
     sources,
   };
 
-  for (const out of [OUT_ANDROID]) {
+  for (const out of [OUT_ANDROID, OUT_PHP]) {
     fs.mkdirSync(path.dirname(out), { recursive: true });
     fs.writeFileSync(out, JSON.stringify(feed, null, 2) + '\n', 'utf8');
     console.log(`[jee-sync] wrote ${path.relative(ROOT, out)}`);

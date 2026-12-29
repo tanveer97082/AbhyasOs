@@ -37,22 +37,26 @@
     {
       "term": "इंटरफेरॉन",
       "englishTerm": "Interferons",
-      "definition": "जब किसी कोशिका पर वायरस हमला करता है, तो वह खास प्रोटीन छोड़ती है जो पड़ोसी स्वस्थ कोशिकाओं को सतर्क कर वायरस से बचा लेता है।"
+      "definition": "जब किसी कोशिका पर वायरस हमला करता है, तो वह खास प्रोटीन छोड़ती है जो पड़ोसी स्वस्थ कोशिकाओं को सतर्क कर वायरस से बचा लेता है।",
+      "definitionEn": "Protective proteins secreted by virus-infected cells that shield neighbouring healthy cells from further viral infection (cytokine barrier of innate immunity)."
     },
     {
       "term": "मेटास्टेसिस",
       "englishTerm": "Metastasis",
-      "definition": "कैंसर का सबसे खतरनाक गुण — इसमें कैंसर कोशिकाएँ मुख्य गांठ से टूटकर खून के जरिए शरीर के नए हिस्सों में पहुँचती हैं और वहाँ नई गांठ बना देती हैं।"
+      "definition": "कैंसर का सबसे खतरनाक गुण — इसमें कैंसर कोशिकाएँ मुख्य गांठ से टूटकर खून के जरिए शरीर के नए हिस्सों में पहुँचती हैं और वहाँ नई गांठ बना देती हैं।",
+      "definitionEn": "The most feared property of malignant tumours in which cells slough off from the primary site, travel via blood to distant sites, and establish secondary tumours."
     },
     {
       "term": "सक्रिय व निष्क्रिय प्रतिरक्षा",
       "englishTerm": "Active & Passive Immunity",
-      "definition": "जब हमारा शरीर खुद लड़कर एंटीबॉडी बनाए तो सक्रिय प्रतिरक्षा (जैसे टीका लगवाना), और जब बाहर से बनी-बनाई एंटीबॉडी दी जाए तो निष्क्रिय प्रतिरक्षा (जैसे माँ का दूध IgA या टिटनेस का इंजेक्शन)।"
+      "definition": "जब हमारा शरीर खुद लड़कर एंटीबॉडी बनाए तो सक्रिय प्रतिरक्षा (जैसे टीका लगवाना), और जब बाहर से बनी-बनाई एंटीबॉडी दी जाए तो निष्क्रिय प्रतिरक्षा (जैसे माँ का दूध IgA या टिटनेस का इंजेक्शन)।",
+      "definitionEn": "Active immunity develops when the host produces its own antibodies after antigen exposure or vaccination, whereas passive immunity involves direct administration of preformed antibodies (such as maternal colostrum IgA or tetanus antitoxin)."
     },
     {
       "term": "एलर्जी",
       "englishTerm": "Allergy",
-      "definition": "धूल या परागकण जैसी सामान्य चीजों के प्रति शरीर का जरूरत से ज्यादा भड़क जाना; इसमें IgE एंटीबॉडी और मास्ट कोशिकाओं से हिस्टामीन व सेरोटोनिन निकलते हैं।"
+      "definition": "धूल या परागकण जैसी सामान्य चीजों के प्रति शरीर का जरूरत से ज्यादा भड़क जाना; इसमें IgE एंटीबॉडी और मास्ट कोशिकाओं से हिस्टामीन व सेरोटोनिन निकलते हैं।",
+      "definitionEn": "An exaggerated immune response to common environmental antigens involving IgE antibodies and release of histamine and serotonin from mast cells."
     }
   ],
   "table": {

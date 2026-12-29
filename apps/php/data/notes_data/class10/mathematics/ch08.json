@@ -71,22 +71,26 @@
     {
       "term": "ज्या (sinθ)",
       "englishTerm": "Sine (sinθ)",
-      "definition": "समकोण त्रिभुज में कोण θ के सामने वाली भुजा और कर्ण का अनुपात, अर्थात् sinθ = लंब/कर्ण।"
+      "definition": "समकोण त्रिभुज में कोण θ के सामने वाली भुजा और कर्ण का अनुपात, अर्थात् sinθ = लंब/कर्ण।",
+      "definitionEn": "In a right triangle, the ratio of the side opposite angle θ to the hypotenuse, sinθ = perpendicular/hypotenuse."
     },
     {
       "term": "कोज्या (cosθ)",
       "englishTerm": "Cosine (cosθ)",
-      "definition": "समकोण त्रिभुज में कोण θ से लगी भुजा और कर्ण का अनुपात, अर्थात् cosθ = आधार/कर्ण।"
+      "definition": "समकोण त्रिभुज में कोण θ से लगी भुजा और कर्ण का अनुपात, अर्थात् cosθ = आधार/कर्ण।",
+      "definitionEn": "In a right triangle, the ratio of the side adjacent to angle θ to the hypotenuse, cosθ = base/hypotenuse."
     },
     {
       "term": "स्पर्शज्या (tanθ)",
       "englishTerm": "Tangent (tanθ)",
-      "definition": "समकोण त्रिभुज में लंब और आधार का अनुपात, अर्थात् tanθ = लंब/आधार = sinθ/cosθ।"
+      "definition": "समकोण त्रिभुज में लंब और आधार का अनुपात, अर्थात् tanθ = लंब/आधार = sinθ/cosθ।",
+      "definitionEn": "In a right triangle, the ratio of perpendicular to base, tanθ = perpendicular/base = sinθ/cosθ."
     },
     {
       "term": "कोसेक (cosecθ)",
       "englishTerm": "Cosecant (cosecθ)",
-      "definition": "कर्ण और लंब का अनुपात, अर्थात् cosecθ = कर्ण/लंब = 1/sinθ।"
+      "definition": "कर्ण और लंब का अनुपात, अर्थात् cosecθ = कर्ण/लंब = 1/sinθ।",
+      "definitionEn": "The ratio of hypotenuse to perpendicular, cosecθ = hypotenuse/perpendicular = 1/sinθ."
     }
   ],
   "table": {

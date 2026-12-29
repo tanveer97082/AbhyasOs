@@ -53,13 +53,73 @@
   function getActiveClassTrack() {
     const switcher = document.getElementById('quickClassSwitcher');
     if (switcher && switcher.value && CLASS_LABELS_I18N[switcher.value]) return switcher.value;
-    const u = ctx().getUser ? ctx().getUser() : null;
-    if (u && u.student_class && CLASS_LABELS_I18N[u.student_class]) return u.student_class;
     try {
+      const sel = localStorage.getItem('abhyas_selected_class');
+      if (sel && CLASS_LABELS_I18N[sel]) return sel;
       const p = JSON.parse(localStorage.getItem('abhyas_php_profile') || 'null');
       if (p && p.studentClass && CLASS_LABELS_I18N[p.studentClass]) return p.studentClass;
     } catch (_e) { /* ignore */ }
+    const u = ctx().getUser ? ctx().getUser() : null;
+    if (u && u.student_class && CLASS_LABELS_I18N[u.student_class]) return u.student_class;
     return 'class12';
+  }
+
+  function decodeHtml(raw) {
+    if (ctx().decodeHtmlEntities) return ctx().decodeHtmlEntities(raw);
+    return String(raw || '');
+  }
+
+  function resolveDefEn(ch, d) {
+    if (!d) return '';
+    const hasDeva = (s) => /[\u0900-\u097F]/.test(String(s || ''));
+    const directEn = String(d.definitionEn || '').trim();
+    if (directEn && !hasDeva(directEn)) return directEn;
+    const enTerm = String(d.englishTerm || d.term || '').trim().toLowerCase();
+    const tRows = Array.isArray(ch?.tableEn?.rows) ? ch.tableEn.rows : [];
+    if (enTerm && tRows.length > 0) {
+      const hit = tRows.find((r) => Array.isArray(r) && r.length >= 2 && String(r[0] || '').trim().toLowerCase() === enTerm && !hasDeva(r[1]));
+      if (hit) return String(hit[1]).trim();
+    }
+    const kpgEn = Array.isArray(ch?.keyPointGroupsEn) ? ch.keyPointGroupsEn : [];
+    if (enTerm && kpgEn.length > 0) {
+      for (const g of kpgEn) {
+        for (const pt of (Array.isArray(g?.points) ? g.points : [])) {
+          const m = String(pt).match(/^([^:—–]{2,80}?)\s*[:—–]\s*(.+)$/);
+          if (m && m[1].trim().toLowerCase() === enTerm && !hasDeva(m[2])) return m[2].trim();
+        }
+      }
+    }
+    return directEn || String(d.definition || d.def || '').trim();
+  }
+
+  function formatNeetJeeSubjectName(s, clsId, lang) {
+    const isBareBseb12 = clsId === 'neet_jee' && /^(physics|chemistry|mathematics|biology)$/.test(String(s?.i || ''));
+    if (lang === 'hi') {
+      const base = s.h || s.e || s.i;
+      return isBareBseb12 && !String(base).includes('BSEB') ? `${base} (कक्षा 12 · BSEB)` : base;
+    }
+    const base = s.e || s.h || s.i;
+    return isBareBseb12 && !String(base).includes('BSEB') ? `${base} (Class 12 · BSEB)` : base;
+  }
+
+  function formatSubjectLabel(subjId, nameEn, nameHi, lang = 'en') {
+    const isHi = lang === 'hi';
+    const explicit = isHi ? (nameHi || nameEn) : (nameEn || nameHi);
+    if (explicit && explicit.trim()) return explicit.trim();
+    const cleaned = String(subjId || '').replace(/(cb12|cb11|bseb11|\d+)$/i, '').replace(/[-_]+/g, ' ').trim();
+    return cleaned ? cleaned.replace(/\b\w/g, (c) => c.toUpperCase()) : String(subjId || '');
+  }
+
+  function renderSkeleton(box, lines = 3) {
+    if (!box) return;
+    const { el, clear } = ctx();
+    clear(box);
+    const wrap = el('div', { class: 'skeleton-stack', 'aria-busy': 'true' });
+    const widths = ['is-wide', 'is-mid', 'is-short', 'is-wide', 'is-mid'];
+    for (let i = 0; i < lines; i++) {
+      wrap.appendChild(el('div', { class: `skeleton-line ${widths[i % widths.length]}` }));
+    }
+    box.appendChild(wrap);
   }
 
   // ---------------- Flashcards & Formula Pocket ----------------
@@ -81,6 +141,18 @@
     let cachedSubjects = [];
     let fcSubjectsAbort = null;
     let fcDeckAbort = null;
+
+    if (cls) {
+      const fcUrlCls = new URLSearchParams(window.location.search).get('class');
+      if (fcUrlCls && Array.from(cls.options).some((o) => o.value === fcUrlCls)) {
+        cls.value = fcUrlCls;
+      } else {
+        const synced = getActiveClassTrack();
+        if (synced && Array.from(cls.options).some((o) => o.value === synced)) {
+          cls.value = synced;
+        }
+      }
+    }
 
     function refreshFcChapters() {
       if (!chSel) return;
@@ -118,7 +190,9 @@
           const prev = subj.value;
           clear(subj);
           for (const s of cachedSubjects) {
-            const label = lang === 'hi' ? `${s.h || s.e} (${s.e || s.i})` : `${s.e || s.h}`;
+            const enName = formatNeetJeeSubjectName(s, cls.value, 'en');
+            const hiName = formatNeetJeeSubjectName(s, cls.value, 'hi');
+            const label = lang === 'hi' ? `${hiName} (${enName})` : enName;
             subj.appendChild(el('option', { value: s.i, text: label }));
           }
           if (prev && Array.from(subj.options).some((o) => o.value === prev)) {
@@ -208,10 +282,12 @@
       ctx().ensureUrduFontLoaded?.(subj?.value || '');
       setStatus('fcStatus', 'Loading flashcards...');
       try {
+        const langNow = ctx().getLang ? ctx().getLang() : 'en';
         const qs = new URLSearchParams({
           class: cls.value,
           subject: subj.value,
           chapterId: String(Number(chInput.value || 1)),
+          lang: langNow,
         });
         const data = await api(`/api/revision/flashcards?${qs.toString()}`, { signal });
         if (signal.aborted) return;
@@ -357,29 +433,11 @@
       }
     }
 
-    function renderGuestPrompt(container, msgEn, msgHi, includeCbt = false) {
+    function renderGuestPrompt(container, msgEn, msgHi) {
       if (!container) return;
       const isHi = getLang() === 'hi';
       clear(container);
-      const actions = el('div', { class: 'actions', style: 'margin-top:8px;' },
-        el('button', {
-          type: 'button',
-          class: 'btn btn-primary btn-sm',
-          text: isHi ? 'लॉग इन करें' : 'Sign In',
-          onclick: () => openAuthModal(),
-        })
-      );
-      if (includeCbt) {
-        actions.appendChild(el('a', {
-          class: 'btn btn-ghost btn-sm',
-          href: '/cbt',
-          text: isHi ? 'CBT मॉक शुरू करें' : 'Start CBT Mock',
-        }));
-      }
-      container.appendChild(el('div', { class: 'stack' },
-        el('p', { class: 'muted', text: isHi ? msgHi : msgEn }),
-        actions
-      ));
+      container.appendChild(el('p', { class: 'muted', style: 'margin:0;', text: isHi ? msgHi : msgEn }));
     }
 
     function syncAuthGate() {
@@ -499,8 +557,12 @@
         const label = isHi ? `${s.h || s.e} (${s.e || s.i})` : (s.e || s.h || s.i);
         subjSel.appendChild(el('option', { value: s.i, text: label }));
       }
+      const prevBase = prev.replace(/(cb12|cb11|bseb11|\d+)$/i, '');
       if (prev && Array.from(subjSel.options).some((o) => o.value === prev)) {
         subjSel.value = prev;
+      } else if (prevBase) {
+        const baseMatch = Array.from(subjSel.options).find((o) => o.value.replace(/(cb12|cb11|bseb11|\d+)$/i, '') === prevBase);
+        if (baseMatch) subjSel.value = baseMatch.value;
       }
       await loadTopicsForSubject();
     }
@@ -512,12 +574,15 @@
         const mBadge = document.getElementById('revBadgeMistakes');
         if (mBadge) mBadge.textContent = '0';
         setStatus('revStatus', isHi ? 'अपनी मिस्टेक बुक, बुकमार्क और पिन किए गए टॉपिक सिंक करने के लिए साइन इन करें।' : 'Sign in to view and sync your Mistake Book, bookmarks, and pinned topics.', '');
-        renderGuestPrompt(pinnedBox, 'Sign in to view and sync pinned topics.', 'पिन किए गए टॉपिक देखने व सिंक करने के लिए साइन इन करें।');
-        renderGuestPrompt(mistakesBox, 'Sign in to load topics where you missed questions in CBT tests.', 'CBT टेस्ट में गलत या छूटे प्रश्नों वाले टॉपिक देखने के लिए साइन इन करें।', true);
-        renderGuestPrompt(bookmarksBox, 'Sign in to view your saved chapter bookmarks.', 'अपने सहेजे गए अध्याय बुकमार्क देखने के लिए साइन इन करें।');
+        renderGuestPrompt(pinnedBox, 'Sign in above to view and sync pinned topics.', 'पिन किए गए टॉपिक देखने व सिंक करने के लिए ऊपर साइन इन करें।');
+        renderGuestPrompt(mistakesBox, 'Sign in above to load topics where you missed questions in CBT tests.', 'CBT टेस्ट में गलत या छूटे प्रश्नों वाले टॉपिक देखने के लिए ऊपर साइन इन करें।');
+        renderGuestPrompt(bookmarksBox, 'Sign in above to view your saved chapter bookmarks.', 'अपने सहेजे गए अध्याय बुकमार्क देखने के लिए ऊपर साइन इन करें।');
         return;
       }
       setStatus('revStatus', isHi ? 'रिवीज़न हब लोड हो रहा है...' : 'Loading revision hub...');
+      renderSkeleton(pinnedBox, 2);
+      renderSkeleton(mistakesBox, 3);
+      renderSkeleton(bookmarksBox, 2);
       try {
         const data = await api('/api/revision/mistakes');
         const mBadge = document.getElementById('revBadgeMistakes');
@@ -528,17 +593,27 @@
           pinnedBox.appendChild(el('p', { class: 'muted', text: isHi ? 'अभी कोई टॉपिक पिन नहीं किया गया है।' : 'No pinned topics yet.' }));
         } else {
           for (const p of data.pinnedTopics) {
+            const pSubj = formatSubjectLabel(p.subject_id, p.subjectNameEn, p.subjectNameHi, getLang());
+            const pTopic = (isHi ? p.topicTitleHi : p.topicTitleEn) || p.title || p.topic_id;
+            const pCh = p.chapter_id || (String(p.topic_id || '').match(/^[a-z0-9]+-(\d+)/i)?.[1]) || '';
+            const cbtUrl = `/cbt?class=${encodeURIComponent(p.class_id || getActiveClassTrack())}&subject=${encodeURIComponent(p.subject_id || 'physics')}${pCh ? `&chapter=${encodeURIComponent(pCh)}` : ''}&topicId=${encodeURIComponent(p.topic_id || '')}`;
             pinnedBox.appendChild(el('div', { class: 'row-item' },
-              el('div', {}, el('strong', { text: p.title }), el('p', { class: 'muted', text: `${p.subject_id} · ${p.topic_id}` })),
-              el('button', {
-                type: 'button',
-                class: 'btn btn-ghost btn-sm',
-                text: isHi ? 'हटाएँ' : 'Unpin',
-                onclick: async () => {
-                  await api('/api/revision/bookmark', { method: 'POST', body: { kind: 'pin', action: 'remove', topicId: p.topic_id } });
-                  load();
-                },
-              })
+              el('div', {},
+                el('strong', { text: p.title || pTopic }),
+                el('p', { class: 'muted', text: `${pSubj} · ${pTopic}` })
+              ),
+              el('div', { class: 'actions no-print' },
+                el('a', { class: 'btn btn-sm', href: cbtUrl, text: isHi ? 'अभ्यास' : 'Practice' }),
+                el('button', {
+                  type: 'button',
+                  class: 'btn btn-ghost btn-sm',
+                  text: isHi ? 'हटाएँ' : 'Unpin',
+                  onclick: async () => {
+                    await api('/api/revision/bookmark', { method: 'POST', body: { kind: 'pin', action: 'remove', topicId: p.topic_id } });
+                    load();
+                  },
+                })
+              )
             ));
           }
         }
@@ -552,13 +627,17 @@
         } else {
           const tbody = el('tbody');
           for (const m of data.mistakes) {
+            const subjName = formatSubjectLabel(m.subject_id, m.subjectNameEn, m.subjectNameHi, getLang());
+            const topicName = (isHi ? m.topicTitleHi : m.topicTitleEn) || m.topic_id;
+            const chNum = m.chapterId || (String(m.topic_id || '').match(/^[a-z0-9]+-(\d+)/i)?.[1]) || '';
+            const cbtHref = `/cbt?class=${encodeURIComponent(m.classId || getActiveClassTrack())}&subject=${encodeURIComponent(m.subject_id)}${chNum ? `&chapter=${encodeURIComponent(chNum)}` : ''}&topicId=${encodeURIComponent(m.topic_id)}`;
             tbody.appendChild(el('tr', {},
-              el('td', { text: m.subject_id }),
-              el('td', { text: m.topic_id }),
+              el('td', { text: subjName }),
+              el('td', {}, el('strong', { text: topicName })),
               el('td', { text: String(m.tier).toUpperCase() }),
               el('td', { text: String(m.wrong_count) }),
               el('td', { text: String(m.skipped_count) }),
-              el('td', {}, el('a', { class: 'btn btn-sm', href: `/cbt?subject=${encodeURIComponent(m.subject_id)}`, text: isHi ? 'पुनः अभ्यास' : 'Re-Practice' }))
+              el('td', {}, el('a', { class: 'btn btn-sm', href: cbtHref, text: isHi ? 'पुनः अभ्यास' : 'Re-Practice' }))
             ));
           }
           mistakesBox.appendChild(el('div', { class: 'table-wrap' },
@@ -657,10 +736,14 @@
     });
 
     document.getElementById('revSignInBtn')?.addEventListener('click', openAuthModal);
-    document.getElementById('revPinSignInBtn')?.addEventListener('click', openAuthModal);
     document.getElementById('revRefreshBtn')?.addEventListener('click', load);
     document.getElementById('quickClassSwitcher')?.addEventListener('change', loadSubjects);
-    window.addEventListener('abhyas:auth', load);
+    document.getElementById('revClass')?.addEventListener('change', loadSubjects);
+    window.addEventListener('abhyas:class', loadSubjects);
+    window.addEventListener('abhyas:auth', () => {
+      loadSubjects();
+      load();
+    });
     window.addEventListener('abhyas:lang', () => {
       applyRevisionStaticI18n();
       loadSubjects();
@@ -695,6 +778,11 @@
     const initChapterParam = urlParams.get('chapter');
     if (clsSel && initClassParam && Array.from(clsSel.options).some((o) => o.value === initClassParam)) {
       clsSel.value = initClassParam;
+    } else if (clsSel) {
+      const synced = getActiveClassTrack();
+      if (synced && Array.from(clsSel.options).some((o) => o.value === synced)) {
+        clsSel.value = synced;
+      }
     }
     if (chInput && initChapterParam && /^\d+$/.test(initChapterParam) && Number(initChapterParam) > 0) {
       chInput.value = initChapterParam;
@@ -703,6 +791,7 @@
     let subjects = [];
     let currentChapter = null;
     let currentCards = [];
+    let isLoadingChapter = true;
     let activeMode = 'chapter_quiz';
     let sprintTick = null;
     let sprintAutoTimeout = null;
@@ -835,7 +924,7 @@
         subjSel.appendChild(el('option', { value: '', text: T('No subjects found', 'कोई विषय नहीं मिला') }));
       } else {
         for (const s of subjects) {
-          const label = isHi() ? (s.h || s.e || s.i) : (s.e || s.h || s.i);
+          const label = formatNeetJeeSubjectName(s, clsVal, isHi() ? 'hi' : 'en');
           subjSel.appendChild(el('option', { value: s.i, text: label }));
         }
         if (prev && Array.from(subjSel.options).some((o) => o.value === prev)) {
@@ -884,21 +973,62 @@
       refreshMode(activeMode);
     }
 
+    function pruneRevCacheKeys(keepKey = '') {
+      try {
+        const revEntries = [];
+        for (let i = 0; i < localStorage.length; i++) {
+          const k = localStorage.key(i);
+          if (k && k.startsWith('abhyas_rev_cache:') && k !== keepKey) {
+            let savedAt = 0;
+            try { savedAt = JSON.parse(localStorage.getItem(k) || 'null')?.savedAt || 0; } catch { /* ignore */ }
+            revEntries.push({ key: k, savedAt });
+          }
+        }
+        revEntries.sort((a, b) => b.savedAt - a.savedAt);
+        for (const stale of revEntries.slice(2)) {
+          localStorage.removeItem(stale.key);
+        }
+      } catch { /* ignore */ }
+    }
+
     async function loadChapterData() {
       cleanupSprint();
-      if (!subjSel?.value) { setStatus('revStudioStatus', T('Select a subject first.', 'पहले विषय चुनें।'), 'error'); return; }
+      if (!subjSel?.value) {
+        isLoadingChapter = false;
+        setStatus('revStudioStatus', T('Select a subject first.', 'पहले विषय चुनें।'), 'error');
+        return;
+      }
+      isLoadingChapter = true;
+      if (activeMode === 'chapter_quiz') renderChapterQuiz();
       const chId = String(chInput?.value || 1);
       const cacheKey = `abhyas_rev_cache:${clsSel.value}:${subjSel.value}:${chId}`;
       setStatus('revStudioStatus', T('Loading chapter…', 'अध्याय लोड हो रहा है…'));
       try {
         const [chData, fcData] = await Promise.all([
           api(`/api/chapter?class=${encodeURIComponent(clsSel.value)}&subject=${encodeURIComponent(subjSel.value)}&id=${encodeURIComponent(chId)}`),
-          api(`/api/revision/flashcards?class=${encodeURIComponent(clsSel.value)}&subject=${encodeURIComponent(subjSel.value)}&chapterId=${encodeURIComponent(chId)}`),
+          api(`/api/revision/flashcards?class=${encodeURIComponent(clsSel.value)}&subject=${encodeURIComponent(subjSel.value)}&chapterId=${encodeURIComponent(chId)}&lang=${encodeURIComponent(getLang())}`),
         ]);
         currentChapter = chData.chapter || null;
         currentCards = Array.isArray(fcData.cards) ? fcData.cards : [];
+        isLoadingChapter = false;
         try {
-          localStorage.setItem(cacheKey, JSON.stringify({ chapter: currentChapter, cards: currentCards, savedAt: Date.now() }));
+          pruneRevCacheKeys(cacheKey);
+          const slimChapter = currentChapter ? {
+            id: currentChapter.id,
+            titleHindi: currentChapter.titleHindi,
+            titleEnglish: currentChapter.titleEnglish,
+            mcqs: currentChapter.mcqs,
+            importantFacts: currentChapter.importantFacts,
+            importantFactsEn: currentChapter.importantFactsEn,
+            definitions: currentChapter.definitions,
+            tableEn: currentChapter.tableEn,
+            keyPointGroups: currentChapter.keyPointGroups,
+            keyPointGroupsEn: currentChapter.keyPointGroupsEn,
+            diagrams: currentChapter.diagrams,
+            image: currentChapter.image,
+            images: currentChapter.images,
+          } : null;
+          localStorage.setItem(cacheKey, JSON.stringify({ chapter: slimChapter, cards: currentCards, savedAt: Date.now() }));
         } catch { /* ignore quota */ }
         syncLoadedChapterUi(false);
       } catch (err) {
@@ -907,11 +1037,14 @@
           if (cached && (cached.chapter || Array.isArray(cached.cards))) {
             currentChapter = cached.chapter || null;
             currentCards = Array.isArray(cached.cards) ? cached.cards : [];
+            isLoadingChapter = false;
             syncLoadedChapterUi(true);
             return;
           }
         } catch { /* ignore */ }
+        isLoadingChapter = false;
         setStatus('revStudioStatus', err.message, 'error');
+        refreshMode(activeMode);
       }
     }
 
@@ -946,10 +1079,18 @@
     }
     function normalizeMcq(m) {
       const langHi = isHi();
-      const text = String((langHi ? (m.qHi || m.q || m.question || m.text) : (m.qEn || m.q || m.question || m.text)) || '');
+      const text = String((langHi
+        ? (m.qHi || m.question || m.q || m.questionEn || m.qEn || m.text)
+        : (m.questionEn || m.qEn || m.q || m.question || m.text)) || '');
       let opts = [];
-      if (Array.isArray(m.options)) opts = m.options.map(String);
-      else opts = [m.a, m.b, m.c, m.d].filter((o) => o !== undefined && o !== null && String(o) !== '');
+      if (langHi) {
+        if (Array.isArray(m.options) && m.options.length) opts = m.options.map(String);
+        else if (Array.isArray(m.optionsEn) && m.optionsEn.length) opts = m.optionsEn.map(String);
+      } else {
+        if (Array.isArray(m.optionsEn) && m.optionsEn.length) opts = m.optionsEn.map(String);
+        else if (Array.isArray(m.options) && m.options.length) opts = m.options.map(String);
+      }
+      if (!opts.length) opts = [m.a, m.b, m.c, m.d].filter((o) => o !== undefined && o !== null && String(o) !== '');
       let correct = m.correctIndex ?? m.answerIndex ?? m.answer ?? m.correct ?? m.correctAnswer;
       if (typeof correct === 'string') {
         const idx = opts.findIndex((o) => String(o).trim() === String(correct).trim());
@@ -1003,6 +1144,10 @@
     function renderChapterQuiz() {
       const box = document.getElementById('revQuizDeck');
       clear(box);
+      if (isLoadingChapter && !currentChapter) {
+        renderSkeleton(box, 4);
+        return;
+      }
       const mcqs = Array.isArray(currentChapter?.mcqs) ? currentChapter.mcqs : [];
       if (mcqs.length === 0) {
         box.appendChild(el('p', { class: 'muted', text: isHi() ? 'इस अध्याय में कोई MCQ नहीं मिला।' : 'No MCQs found for this chapter.' }));
@@ -1298,10 +1443,19 @@
           const lang = isHi();
           const ft = lang ? (f.front || f.frontEn) : (f.frontEn || f.front);
           const fb = lang ? (f.back || f.backEn) : (f.backEn || f.back);
+          const fTitleEl = el('strong');
+          const fBodyEl = el('p', { class: 'muted' });
+          if (renderSafeInline) {
+            renderSafeInline(fTitleEl, ft);
+            renderSafeInline(fBodyEl, fb);
+          } else {
+            fTitleEl.textContent = ft;
+            fBodyEl.textContent = fb;
+          }
           grid.appendChild(el('div', { class: 'card stack' },
             el('span', { class: 'badge', text: f.mastered ? `${f.type} · ${T('Mastered', 'मास्टर्ड')}` : f.type }),
-            el('strong', { text: ft }),
-            el('p', { class: 'muted', text: fb })
+            fTitleEl,
+            fBodyEl
           ));
         }
         pocket.appendChild(grid);
@@ -1359,9 +1513,14 @@
     function renderLastHour() {
       const box = document.getElementById('revLastHour');
       clear(box);
-      const facts = Array.isArray(currentChapter?.importantFacts) ? currentChapter.importantFacts : [];
+      const hi = isHi();
+      const facts = (hi
+        ? (Array.isArray(currentChapter?.importantFacts) && currentChapter.importantFacts.length ? currentChapter.importantFacts : currentChapter?.importantFactsEn)
+        : (Array.isArray(currentChapter?.importantFactsEn) && currentChapter.importantFactsEn.length ? currentChapter.importantFactsEn : currentChapter?.importantFacts)) || [];
       const defs = Array.isArray(currentChapter?.definitions) ? currentChapter.definitions : [];
-      const groups = Array.isArray(currentChapter?.keyPointGroups) ? currentChapter.keyPointGroups : [];
+      const groups = (hi
+        ? (Array.isArray(currentChapter?.keyPointGroups) && currentChapter.keyPointGroups.length ? currentChapter.keyPointGroups : currentChapter?.keyPointGroupsEn)
+        : (Array.isArray(currentChapter?.keyPointGroupsEn) && currentChapter.keyPointGroupsEn.length ? currentChapter.keyPointGroupsEn : currentChapter?.keyPointGroups)) || [];
       box.appendChild(el('h3', { text: T('Key Formulas & Definitions', 'मुख्य सूत्र और परिभाषाएँ') }));
       let shown = 0;
       for (const f of facts) {
@@ -1371,8 +1530,8 @@
       }
       for (const d of defs) {
         if (shown >= 10) break;
-        const term = isHi() ? (d.term || d.englishTerm || '') : (d.englishTerm || d.term || '');
-        const def = d.definition || d.def || '';
+        const term = hi ? (d.term || d.englishTerm || '') : (d.englishTerm || d.term || '');
+        const def = hi ? (d.definition || d.def || d.definitionEn || '') : resolveDefEn(currentChapter, d);
         if (!term && !def) continue;
         box.appendChild(el('p', { class: 'muted', text: `${term}: ${def}` }));
         shown++;
@@ -1396,6 +1555,8 @@
         if (badge) badge.textContent = '0';
         return;
       }
+      renderSkeleton(box, 3);
+      if (badge) badge.textContent = '…';
       setStatus('revWeakStatus', T('Loading weak topics…', 'कमज़ोर टॉपिक लोड हो रहे हैं…'));
       try {
         const [histData, revData] = await Promise.all([
@@ -1407,40 +1568,55 @@
         const mistakes = Array.isArray(revData.mistakes) ? revData.mistakes : [];
         const pins = Array.isArray(revData.pinnedTopics) ? revData.pinnedTopics : [];
         const totalWeak = weak.length + mistakes.length + pins.length;
+        clear(box);
         if (badge) badge.textContent = String(totalWeak);
         setStatus('revWeakStatus', '', '');
         if (totalWeak === 0) {
           box.appendChild(el('p', { class: 'muted', text: T('No weak topics found.', 'कोई कमज़ोर टॉपिक नहीं मिला।') }));
           return;
         }
+        const langNow = getLang();
         for (const w of weak) {
+          const sLabel = formatSubjectLabel(w.subjectId, w.subjectNameEn, w.subjectNameHi, langNow);
+          const chTitle = isHi() ? (w.chapterHi || w.chapter) : (w.chapter || w.chapterHi);
+          const cbtHref = `/cbt?class=${encodeURIComponent(clsSel?.value || getActiveClassTrack())}&subject=${encodeURIComponent(w.subjectId)}${w.chapterId ? `&chapter=${encodeURIComponent(w.chapterId)}` : ''}`;
           box.appendChild(el('div', { class: 'row-item' },
             el('div', {},
-              el('strong', { text: `${w.subjectId} · ${w.chapter}` }),
+              el('strong', { text: `${sLabel} · ${chTitle}` }),
               el('p', { class: 'muted', text: `${w.accuracyPct}% ${T('accuracy', 'सटीकता')} (${w.correct || 0}/${w.attempted || 0})` })
             ),
-            el('a', { class: 'btn btn-sm', href: `/cbt?subject=${encodeURIComponent(w.subjectId)}`, text: T('Revise', 'दोहराएँ') })
+            el('a', { class: 'btn btn-sm', href: cbtHref, text: T('Revise', 'दोहराएँ') })
           ));
         }
         for (const m of mistakes) {
+          const sLabel = formatSubjectLabel(m.subject_id, m.subjectNameEn, m.subjectNameHi, langNow);
+          const tTitle = (isHi() ? m.topicTitleHi : m.topicTitleEn) || m.topic_id;
+          const chNum = m.chapterId || (String(m.topic_id || '').match(/^[a-z0-9]+-(\d+)/i)?.[1]) || '';
+          const cbtHref = `/cbt?class=${encodeURIComponent(m.classId || getActiveClassTrack())}&subject=${encodeURIComponent(m.subject_id)}${chNum ? `&chapter=${encodeURIComponent(chNum)}` : ''}&topicId=${encodeURIComponent(m.topic_id)}`;
           box.appendChild(el('div', { class: 'row-item' },
             el('div', {},
-              el('strong', { text: `${m.subject_id} · ${m.topic_id}` }),
+              el('strong', { text: `${sLabel} · ${tTitle}` }),
               el('p', { class: 'muted', text: `${T('Wrong', 'गलत')}: ${m.wrong_count || 0} · ${T('Skipped', 'छूटे')}: ${m.skipped_count || 0}` })
             ),
-            el('a', { class: 'btn btn-sm', href: `/cbt?subject=${encodeURIComponent(m.subject_id)}`, text: T('Practice', 'अभ्यास') })
+            el('a', { class: 'btn btn-sm', href: cbtHref, text: T('Practice', 'अभ्यास') })
           ));
         }
         for (const p of pins) {
+          const sLabel = formatSubjectLabel(p.subject_id, p.subjectNameEn, p.subjectNameHi, langNow);
+          const tTitle = (isHi() ? p.topicTitleHi : p.topicTitleEn) || p.title || p.topic_id;
+          const chNum = p.chapter_id || (String(p.topic_id || '').match(/^[a-z0-9]+-(\d+)/i)?.[1]) || '';
+          const cbtHref = `/cbt?class=${encodeURIComponent(p.class_id || getActiveClassTrack())}&subject=${encodeURIComponent(p.subject_id || 'physics')}${chNum ? `&chapter=${encodeURIComponent(chNum)}` : ''}&topicId=${encodeURIComponent(p.topic_id || '')}`;
           box.appendChild(el('div', { class: 'row-item' },
             el('div', {},
-              el('strong', { text: `📌 ${p.title || p.topic_id}` }),
-              el('p', { class: 'muted', text: `${p.subject_id} · ${p.topic_id}` })
+              el('strong', { text: `📌 ${p.title || tTitle}` }),
+              el('p', { class: 'muted', text: `${sLabel} · ${tTitle}` })
             ),
-            el('a', { class: 'btn btn-sm', href: `/cbt?subject=${encodeURIComponent(p.subject_id || 'physics')}`, text: T('Revise', 'दोहराएँ') })
+            el('a', { class: 'btn btn-sm', href: cbtHref, text: T('Revise', 'दोहराएँ') })
           ));
         }
       } catch (err) {
+        clear(box);
+        if (badge && badge.textContent === '…') badge.textContent = '0';
         setStatus('revWeakStatus', err.message, 'error');
         box.appendChild(el('p', { class: 'muted', text: T('Unable to load weak topics.', 'कमज़ोर टॉपिक लोड नहीं हो सके।') }));
       }
@@ -1450,7 +1626,10 @@
     function renderRapidSheet() {
       const box = document.getElementById('revRapidSheet');
       clear(box);
-      const groups = Array.isArray(currentChapter?.keyPointGroups) ? currentChapter.keyPointGroups : [];
+      const hi = isHi();
+      const groups = (hi
+        ? (Array.isArray(currentChapter?.keyPointGroups) && currentChapter.keyPointGroups.length ? currentChapter.keyPointGroups : currentChapter?.keyPointGroupsEn)
+        : (Array.isArray(currentChapter?.keyPointGroupsEn) && currentChapter.keyPointGroupsEn.length ? currentChapter.keyPointGroupsEn : currentChapter?.keyPointGroups)) || [];
       if (groups.length === 0) {
         box.appendChild(el('p', { class: 'muted', text: T('No quick points found.', 'त्वरित पढ़ने योग्य बिंदु नहीं मिले।') }));
         return;
@@ -1573,7 +1752,10 @@
           };
         });
       } else {
-        const facts = Array.isArray(currentChapter?.importantFacts) ? currentChapter.importantFacts : [];
+        const hi = isHi();
+        const facts = (hi
+          ? (Array.isArray(currentChapter?.importantFacts) && currentChapter.importantFacts.length ? currentChapter.importantFacts : currentChapter?.importantFactsEn)
+          : (Array.isArray(currentChapter?.importantFactsEn) && currentChapter.importantFactsEn.length ? currentChapter.importantFactsEn : currentChapter?.importantFacts)) || [];
         questions = facts.slice(0, 10).map((f) => ({ text: String(f), answer: true, answerText: T('True', 'सत्य') }));
       }
       if (questions.length === 0) {
@@ -1641,11 +1823,14 @@
     function renderFillBlank() {
       const box = document.getElementById('revFbDeck');
       clear(box);
-      const rawFacts = Array.isArray(currentChapter?.importantFacts) ? currentChapter.importantFacts : [];
+      const hi = isHi();
+      const rawFacts = (hi
+        ? (Array.isArray(currentChapter?.importantFacts) && currentChapter.importantFacts.length ? currentChapter.importantFacts : currentChapter?.importantFactsEn)
+        : (Array.isArray(currentChapter?.importantFactsEn) && currentChapter.importantFactsEn.length ? currentChapter.importantFactsEn : currentChapter?.importantFacts)) || [];
       const defs = Array.isArray(currentChapter?.definitions) ? currentChapter.definitions : [];
       const sourceLines = rawFacts.length
         ? rawFacts.map(String)
-        : defs.map((d) => `${d.englishTerm || d.term || ''}: ${d.definition || d.def || ''}`).filter((s) => s.length > 3);
+        : defs.map((d) => `${hi ? (d.term || d.englishTerm || '') : (d.englishTerm || d.term || '')}: ${hi ? (d.definition || d.def || d.definitionEn || '') : resolveDefEn(currentChapter, d)}`).filter((s) => s.length > 3);
       const facts = sourceLines.slice(0, 10);
       if (facts.length === 0) {
         box.appendChild(el('p', { class: 'muted', text: T('No fill-blank lines.', 'रिक्त-स्थान के लिए कोई पंक्ति नहीं मिली।') }));
@@ -1719,11 +1904,14 @@
     // ---------- 11. autoplay (TTS cycling) ----------
     function buildAudioItems() {
       const items = [];
+      const hi = isHi();
       for (const c of currentCards) {
-        const front = isHi() ? (c.front || c.frontEn) : (c.frontEn || c.front);
+        const front = hi ? (c.front || c.frontEn) : (c.frontEn || c.front);
         if (front) items.push({ text: front, type: c.type });
       }
-      const facts = Array.isArray(currentChapter?.importantFacts) ? currentChapter.importantFacts : [];
+      const facts = (hi
+        ? (Array.isArray(currentChapter?.importantFacts) && currentChapter.importantFacts.length ? currentChapter.importantFacts : currentChapter?.importantFactsEn)
+        : (Array.isArray(currentChapter?.importantFactsEn) && currentChapter.importantFactsEn.length ? currentChapter.importantFactsEn : currentChapter?.importantFacts)) || [];
       for (const f of facts) items.push({ text: String(f), type: 'vvi' });
       return items;
     }
@@ -1796,11 +1984,12 @@
     function renderMatch() {
       const box = document.getElementById('revMatchBoard');
       clear(box);
+      const hi = isHi();
       const defs = Array.isArray(currentChapter?.definitions) ? currentChapter.definitions : [];
       const pairs = defs.map((d, idx) => ({
         pairId: String(idx),
-        term: isHi() ? (d.term || d.englishTerm || '') : (d.englishTerm || d.term || ''),
-        def: String(d.definition || d.def || ''),
+        term: hi ? (d.term || d.englishTerm || '') : (d.englishTerm || d.term || ''),
+        def: hi ? String(d.definition || d.def || d.definitionEn || '') : resolveDefEn(currentChapter, d),
       })).filter((p) => p.term && p.def).slice(0, 6);
       if (pairs.length === 0) {
         box.appendChild(el('p', { class: 'muted', text: T('No definitions to match.', 'मिलान के लिए परिभाषाएँ नहीं मिलीं।') }));
@@ -1985,8 +2174,18 @@
     window.addEventListener('abhyas:auth', () => {
       if (activeMode === 'weak_topics' || hasToken()) renderWeakTopics();
     });
+    window.addEventListener('abhyas:class', async (e) => {
+      const next = e?.detail?.classId;
+      if (clsSel && next && Array.from(clsSel.options).some((o) => o.value === next) && clsSel.value !== next) {
+        clsSel.value = next;
+        await loadSubjects();
+        if (subjSel?.value) await loadChapterData();
+      }
+    });
     loadSubjects().then(() => {
       if (subjSel?.value) return loadChapterData();
+      isLoadingChapter = false;
+      refreshMode(activeMode);
       return null;
     });
     if (hasToken()) renderWeakTopics();
@@ -2054,10 +2253,10 @@
       if (!hasToken()) {
         if (guestBanner) guestBanner.hidden = false;
         clear(kpis);
-        setStatus('anaStatus', isHi ? 'अपना टेस्ट इतिहास और अध्याय-वार एनालिटिक्स देखने के लिए साइन इन करें।' : 'Sign in to load your test history and chapter-wise analytics.', '');
-        renderEmptyCard(chBox, 'Sign in to view your chapter-wise accuracy bars.', 'अपने अध्याय-वार सटीकता बार देखने के लिए साइन इन करें।', { showSignIn: true, showCbt: true });
-        renderEmptyCard(weakBox, 'Sign in and complete a CBT mock to identify weak topics automatically.', 'कमज़ोर टॉपिक अपने आप पहचानने के लिए साइन इन करें और CBT मॉक दें।', { showSignIn: true, showCbt: true });
-        renderEmptyCard(attBox, 'Sign in to load your submitted quiz history.', 'अपना सबमिट किया गया क्विज़ इतिहास देखने के लिए साइन इन करें।', { showSignIn: true, showCbt: true });
+        setStatus('anaStatus', '', '');
+        renderEmptyCard(chBox, 'Sign in to view your chapter-wise accuracy bars.', 'अपने अध्याय-वार सटीकता बार देखने के लिए साइन इन करें।', { showSignIn: false, showCbt: true });
+        renderEmptyCard(weakBox, 'Sign in and complete a CBT mock to identify weak topics automatically.', 'कमज़ोर टॉपिक अपने आप पहचानने के लिए साइन इन करें और CBT मॉक दें।', { showSignIn: false, showCbt: true });
+        renderEmptyCard(attBox, 'Sign in to load your submitted quiz history.', 'अपना सबमिट किया गया क्विज़ इतिहास देखने के लिए साइन इन करें।', { showSignIn: false, showCbt: true });
         return;
       }
       if (guestBanner) guestBanner.hidden = true;
@@ -2068,7 +2267,7 @@
         for (const [label, val] of [
           [isHi ? 'पूर्ण टेस्ट' : 'Tests Completed', s.totalTests ?? 0],
           [isHi ? 'औसत सटीकता' : 'Avg Accuracy', `${s.avgAccuracyPct ?? 0}%`],
-          [isHi ? 'हल किए गए प्रश्न' : 'Questions Solved', `${s.totalCorrect ?? 0} / ${s.totalQuestions ?? 0}`],
+          [isHi ? 'प्रयास किए गए प्रश्न' : 'Questions Attempted', `${s.totalAttempted ?? ((s.totalCorrect ?? 0) + (s.totalWrong ?? 0))} / ${s.totalQuestions ?? 0}`],
           [isHi ? 'कमज़ोर टॉपिक' : 'Weak Topics', s.weakAreasCount ?? 0],
         ]) {
           kpis.appendChild(el('div', { class: 'card kpi' },
@@ -2085,9 +2284,11 @@
             const pct = Math.max(0, Math.min(100, Number(c.accuracyPct || 0)));
             const fill = el('div', { class: 'progress-fill' + (pct < 60 ? ' is-warn' : '') });
             fill.style.width = `${pct}%`;
+            const subjName = formatSubjectLabel(c.subjectId, c.subjectNameEn, c.subjectNameHi, getLang());
+            const chTitle = isHi ? (c.chapterHi || c.chapter) : (c.chapter || c.chapterHi);
             chBox.appendChild(el('div', { class: 'progress-row' },
               el('div', { class: 'progress-label' },
-                el('span', { text: `${c.subjectId} · ${c.chapter}` }),
+                el('span', { text: `${subjName} · ${chTitle}` }),
                 el('strong', { text: `${pct}%` })
               ),
               el('div', { class: 'progress-track' }, fill)
@@ -2100,10 +2301,134 @@
           renderEmptyCard(weakBox, 'No weak areas flagged yet. Attempt a CBT mock to diagnose weak topics.', 'अभी कोई कमज़ोर क्षेत्र नहीं मिला। निदान के लिए CBT मॉक दें।', { showSignIn: false, showCbt: true });
         } else {
           for (const w of data.weakAreas) {
+            const subjName = formatSubjectLabel(w.subjectId, w.subjectNameEn, w.subjectNameHi, getLang());
+            const topicName = (isHi ? w.topicTitleHi : w.topicTitleEn) || w.topicId;
+            const chNum = w.chapterId || (String(w.topicId || '').match(/^[a-z0-9]+-(\d+)/i)?.[1]) || '';
+            const cbtHref = `/cbt?class=${encodeURIComponent(w.classId || getActiveClassTrack())}&subject=${encodeURIComponent(w.subjectId)}${chNum ? `&chapter=${encodeURIComponent(chNum)}` : ''}&topicId=${encodeURIComponent(w.topicId)}`;
             weakBox.appendChild(el('div', { class: 'row-item' },
-              el('div', {}, el('strong', { text: `${w.subjectId} · ${w.topicId}` }), el('p', { class: 'muted', text: `${w.correct}/${w.attempted} ${isHi ? 'सही' : 'correct'} (${w.accuracyPct}%)` })),
-              el('a', { class: 'btn btn-sm', href: `/cbt?subject=${encodeURIComponent(w.subjectId)}`, text: isHi ? 'दोहराएँ' : 'Revise' })
+              el('div', {},
+                el('strong', { text: `${subjName} · ${topicName}` }),
+                el('p', { class: 'muted', text: `${w.correct}/${w.attempted} ${isHi ? 'सही' : 'correct'} (${w.accuracyPct}%)` })
+              ),
+              el('a', { class: 'btn btn-sm', href: cbtHref, text: isHi ? 'दोहराएँ' : 'Revise' })
             ));
+          }
+        }
+
+        const reviewModal = document.getElementById('anaReviewModal');
+        const reviewTitle = document.getElementById('anaReviewTitle');
+        const reviewMeta = document.getElementById('anaReviewMeta');
+        const reviewFilters = document.getElementById('anaReviewFilters');
+        const reviewBody = document.getElementById('anaReviewBody');
+        const closeReviewModal = () => {
+          if (!reviewModal || reviewModal.hidden) return;
+          reviewModal.hidden = true;
+          ctx().deactivateFocusTrap?.(reviewModal);
+        };
+        if (reviewModal && reviewModal.dataset.bound !== '1') {
+          reviewModal.dataset.bound = '1';
+          document.getElementById('anaReviewCloseBtn')?.addEventListener('click', closeReviewModal);
+          reviewModal.addEventListener('click', (e) => { if (e.target === reviewModal) closeReviewModal(); });
+        }
+
+        async function openAttemptReview(attemptRow) {
+          if (!reviewModal || !reviewBody) return;
+          const langNow = getLang();
+          const hiNow = langNow === 'hi';
+          const subjLabel = formatSubjectLabel(attemptRow.subject_id, attemptRow.subjectNameEn, attemptRow.subjectNameHi, langNow);
+          if (reviewTitle) reviewTitle.textContent = hiNow ? `${subjLabel} · समाधान समीक्षा` : `${subjLabel} · Test Solutions Review`;
+          if (reviewMeta) reviewMeta.textContent = `${formatClassLabel(attemptRow.class_id, langNow)} · ${String(attemptRow.tier).toUpperCase()} · ${attemptRow.score}/${attemptRow.max_score} (${attemptRow.accuracy_pct}%)`;
+          if (reviewFilters) clear(reviewFilters);
+          renderSkeleton(reviewBody, 4);
+          reviewModal.hidden = false;
+          ctx().activateFocusTrap?.(reviewModal, {
+            initialFocus: document.getElementById('anaReviewCloseBtn'),
+            onClose: closeReviewModal,
+          });
+          try {
+            const detail = await api(`/api/analytics/attempt?id=${encodeURIComponent(attemptRow.id)}`);
+            const items = Array.isArray(detail?.reviewData) ? detail.reviewData : [];
+            let activeFilter = 'all';
+            const paintItems = () => {
+              clear(reviewBody);
+              const visible = items.filter((it) => activeFilter === 'all' || it.outcome === activeFilter);
+              if (visible.length === 0) {
+                reviewBody.appendChild(el('p', { class: 'muted', text: hiNow ? 'इस फ़िल्टर में कोई प्रश्न नहीं।' : 'No questions match this filter.' }));
+                return;
+              }
+              items.forEach((it, idx) => { it._qNo = idx + 1; });
+              for (const r of visible) {
+                const badgeCls = r.outcome === 'correct' ? 'badge is-ok' : (r.outcome === 'wrong' ? 'badge is-error' : 'badge');
+                const outcomeText = r.outcome === 'correct' ? (hiNow ? 'सही' : 'CORRECT')
+                  : r.outcome === 'wrong' ? (hiNow ? 'गलत' : 'WRONG')
+                  : r.outcome === 'skipped' ? (hiNow ? 'छूटा' : 'SKIPPED')
+                  : (hiNow ? 'समीक्षित' : 'SOLUTION');
+                const qStem = hiNow ? (r.question || r.questionEn || r.id) : (r.questionEn || r.question || r.id);
+                const opts = hiNow
+                  ? (Array.isArray(r.options) && r.options.length ? r.options : (r.optionsEn || []))
+                  : (Array.isArray(r.optionsEn) && r.optionsEn.length ? r.optionsEn : (r.options || []));
+                const qEl = el('strong');
+                ctx().renderSafeInline?.(qEl, `Q${r._qNo}. ${qStem}`);
+                const card = el('div', { class: 'card mcq-card stack', style: 'gap:6px;' },
+                  el('div', { class: 'actions', style: 'justify-content:space-between;' },
+                    el('span', { class: badgeCls, text: outcomeText }),
+                    r.topicTitleEn || r.topicTitleHi ? el('span', { class: 'muted', style: 'font-size:12px;', text: hiNow ? (r.topicTitleHi || r.topicTitleEn) : (r.topicTitleEn || r.topicTitleHi) }) : null
+                  ),
+                  qEl
+                );
+                if (opts.length > 0) {
+                  const ul = el('div', { class: 'stack', style: 'gap:4px; margin:4px 0;' });
+                  opts.forEach((optText, oIdx) => {
+                    const letter = String.fromCharCode(65 + oIdx);
+                    const isCor = oIdx === Number(r.correctIndex);
+                    const isSel = r.selectedIndex !== null && oIdx === Number(r.selectedIndex);
+                    const mark = isCor ? '✓ ' : (isSel ? '✕ ' : '');
+                    const style = isCor
+                      ? 'padding:6px 10px; border-radius:6px; background:var(--ok-soft, var(--brand-soft)); border:1px solid var(--ok, var(--brand)); font-weight:600;'
+                      : (isSel ? 'padding:6px 10px; border-radius:6px; background:var(--danger-soft, rgba(239,68,68,0.12)); border:1px solid var(--danger, #ef4444);'
+                        : 'padding:5px 10px; border-radius:6px; background:var(--elev);');
+                    const row = el('div', { style });
+                    ctx().renderSafeInline?.(row, `${mark}${letter}. ${optText}`);
+                    ul.appendChild(row);
+                  });
+                  card.appendChild(ul);
+                } else {
+                  const corL = String.fromCharCode(65 + Number(r.correctIndex || 0));
+                  const selL = r.selectedIndex !== null && r.selectedIndex !== undefined ? String.fromCharCode(65 + Number(r.selectedIndex)) : '—';
+                  card.appendChild(el('p', { class: 'muted', style: 'margin:0;', text: hiNow ? `सही उत्तर: ${corL} · आपका उत्तर: ${selL}` : `Correct: ${corL} · Your answer: ${selL}` }));
+                }
+                const expTxt = hiNow ? (r.explanation || r.explanationEn || '') : (r.explanationEn || r.explanation || '');
+                if (expTxt) {
+                  const expEl = el('p', { class: 'muted', style: 'margin:2px 0 0; font-size:13px;' });
+                  ctx().renderSafeInline?.(expEl, `${hiNow ? 'व्याख्या: ' : 'Solution: '}${expTxt}`);
+                  card.appendChild(expEl);
+                }
+                reviewBody.appendChild(card);
+              }
+            };
+            if (reviewFilters) {
+              for (const [fk, fl] of [['all', hiNow ? 'सभी' : 'All'], ['correct', hiNow ? 'सही' : 'Correct'], ['wrong', hiNow ? 'गलत' : 'Wrong'], ['skipped', hiNow ? 'छूटे' : 'Skipped']]) {
+                const cnt = fk === 'all' ? items.length : items.filter((it) => it.outcome === fk).length;
+                if (fk !== 'all' && cnt === 0) continue;
+                const btn = el('button', {
+                  type: 'button',
+                  class: `btn btn-sm ${activeFilter === fk ? 'btn-primary' : 'btn-ghost'}`,
+                  text: `${fl} (${cnt})`,
+                  onclick: () => {
+                    activeFilter = fk;
+                    Array.from(reviewFilters.querySelectorAll('button')).forEach((b) => {
+                      b.className = `btn btn-sm ${b === btn ? 'btn-primary' : 'btn-ghost'}`;
+                    });
+                    paintItems();
+                  },
+                });
+                reviewFilters.appendChild(btn);
+              }
+            }
+            paintItems();
+          } catch (err) {
+            clear(reviewBody);
+            reviewBody.appendChild(el('p', { class: 'muted', text: err.message || 'Unable to load test review.' }));
           }
         }
 
@@ -2113,13 +2438,35 @@
         } else {
           const tbody = el('tbody');
           for (const a of data.attempts) {
-            tbody.appendChild(el('tr', {},
-              el('td', { text: `${a.subject_id} (${formatClassLabel(a.class_id, getLang())})` }),
+            const subjName = formatSubjectLabel(a.subject_id, a.subjectNameEn, a.subjectNameHi, getLang());
+            const trRow = el('tr', {
+              class: 'is-clickable',
+              tabindex: '0',
+              title: isHi ? 'समाधान देखने के लिए क्लिक करें' : 'Click to review test solutions',
+              onclick: () => openAttemptReview(a),
+              onkeydown: (e) => {
+                if (e.key === 'Enter' || e.key === ' ') {
+                  e.preventDefault();
+                  openAttemptReview(a);
+                }
+              },
+            },
+              el('td', { text: `${subjName} (${formatClassLabel(a.class_id, getLang())})` }),
               el('td', { text: String(a.tier).toUpperCase() }),
               el('td', { text: `${a.score} / ${a.max_score}` }),
               el('td', { text: `${a.accuracy_pct}%` }),
-              el('td', { text: a.submitted_at ? formatDateMedium(a.submitted_at, getLang()) : '' })
-            ));
+              el('td', { text: a.submitted_at ? formatDateMedium(a.submitted_at, getLang()) : '' }),
+              el('td', {}, el('button', {
+                type: 'button',
+                class: 'btn btn-sm btn-ghost',
+                text: isHi ? 'समीक्षा' : 'Review',
+                onclick: (e) => {
+                  e.stopPropagation();
+                  openAttemptReview(a);
+                },
+              }))
+            );
+            tbody.appendChild(trRow);
           }
           attBox.appendChild(el('div', { class: 'table-wrap' },
             el('table', {},
@@ -2128,7 +2475,8 @@
                 el('th', { text: isHi ? 'स्तर' : 'Tier' }),
                 el('th', { text: isHi ? 'स्कोर' : 'Score' }),
                 el('th', { text: isHi ? 'सटीकता' : 'Accuracy' }),
-                el('th', { text: isHi ? 'सबमिट तिथि' : 'Submitted' })
+                el('th', { text: isHi ? 'सबमिट तिथि' : 'Submitted' }),
+                el('th', { text: isHi ? 'समाधान' : 'Solutions' })
               )),
               tbody
             )
@@ -2159,6 +2507,167 @@
     let feedsAbort = null;
     const tabCache = {};
 
+    const decodeText = (v) => (ctx().decodeHtmlEntities ? ctx().decodeHtmlEntities(v) : String(v ?? ''));
+    let activeEbookClass = 'all';
+
+    function isBrokenNoticeTitle(title) {
+      const t = String(title || '').trim();
+      return !t || /^(?:view|download)\s*\([^)]*\)\s*$/i.test(t);
+    }
+
+    function resolveNoticeYear(rawTitle, url, fallbackYear) {
+      const title = String(rawTitle || '');
+      const u = String(url || '');
+      const explicitExam = title.match(/\b(?:JEE|NEET|CBSE|BSEB|NTA)[\s\-–—()A-Za-z]*(202[0-9]|203[0-5])\b/i)
+        || title.match(/\b(202[0-9]|203[0-5])\s*(?:Session|Re-?Exam|Result|Admit|Bulletin|Syllabus)/i);
+      if (explicitExam) return explicitExam[1];
+      const upMatch = u.match(/\/uploads\/(20\d{2})\//);
+      if (upMatch) return upMatch[1];
+      const anyYear = title.match(/\b(202[0-9]|203[0-5])\b/);
+      if (anyYear) return anyYear[1];
+      return String(fallbackYear || '');
+    }
+
+    function formatOfficialNoticeTitle(item, tab, yr) {
+      let t = decodeText(item.title || '').replace(/\s+/g, ' ').trim();
+      if (/^(?:f\.?a\.?q\.?s?|information bulletin|syllabus|public notice)$/i.test(t)) {
+        const exam = tab === 'neet' ? 'NEET (UG)' : 'JEE (Main)';
+        t = `${exam} ${yr ? yr + ' — ' : ''}${t}`;
+      }
+      return t;
+    }
+
+    function getEbookClassBucket(subjId, info) {
+      const id = String(subjId || '').toLowerCase();
+      const title = `${info?.bookTitleEn || ''} ${info?.bookTitleHi || ''}`;
+      if (/(?:^|\D)(?:cb|bseb)?12$/.test(id) || /Class\s*12|कक्षा\s*12/i.test(title) || ['biology', 'physics', 'chemistry', 'mathematics', 'hindi', 'english', 'urdu'].includes(id)) return '12';
+      if (/(?:^|\D)(?:cb|bseb)?11$/.test(id) || /Class\s*11|कक्षा\s*11/i.test(title)) return '11';
+      if (/10$/.test(id) || /Class\s*10|कक्षा\s*10/i.test(title)) return '10';
+      if (/9$/.test(id) || /Class\s*9|कक्षा\s*9/i.test(title)) return '9';
+      if (/8$/.test(id) || /Class\s*8|कक्षा\s*8/i.test(title)) return '8';
+      if (/7$/.test(id) || /Class\s*7|कक्षा\s*7/i.test(title)) return '7';
+      if (/6$/.test(id) || /Class\s*6|कक्षा\s*6/i.test(title)) return '6';
+      return 'other';
+    }
+
+    function shortEbookLabel(subjId, info, isHi) {
+      const raw = decodeText(isHi ? (info.bookTitleHi || info.bookTitleEn || subjId) : (info.bookTitleEn || info.bookTitleHi || subjId));
+      return raw.replace(/^NCERT\s+/i, '').replace(/^BSEB\s+/i, '').replace(/\s*\+\s*(?:BSEB|CBSE).*$/i, '').replace(/\s*—\s*.*$/, '').trim();
+    }
+
+    function renderEbooksSection(subjectsObj, isHi) {
+      clear(box);
+      const entries = Object.entries(subjectsObj || {});
+      const classOrder = ['12', '11', '10', '9', '8', '7', '6'];
+      const buckets = {};
+      for (const c of classOrder) buckets[c] = [];
+      for (const pair of entries) {
+        const cls = getEbookClassBucket(pair[0], pair[1]);
+        if (!buckets[cls]) buckets[cls] = [];
+        buckets[cls].push(pair);
+      }
+
+      const bar = el('div', { class: 'card ebook-filter-bar' });
+      const filterRow = el('div', { class: 'ebook-filter-row', role: 'group', 'aria-label': isHi ? 'कक्षा फ़िल्टर' : 'Class Filter' });
+      const addFilterBtn = (key, label) => {
+        const btn = el('button', {
+          type: 'button',
+          class: `btn btn-sm ${activeEbookClass === key ? 'btn-primary is-active' : 'btn-ghost'}`,
+          'data-ebook-class': key,
+          'aria-pressed': activeEbookClass === key ? 'true' : 'false',
+          text: label,
+        });
+        btn.addEventListener('click', () => {
+          activeEbookClass = key;
+          renderEbooksSection(subjectsObj, isHi);
+        });
+        filterRow.appendChild(btn);
+      };
+      addFilterBtn('all', isHi ? `सभी (${entries.length})` : `All (${entries.length})`);
+      for (const c of classOrder) {
+        if (buckets[c] && buckets[c].length) {
+          addFilterBtn(c, isHi ? `कक्षा ${c} (${buckets[c].length})` : `Class ${c} (${buckets[c].length})`);
+        }
+      }
+      bar.appendChild(filterRow);
+
+      const filtered = activeEbookClass === 'all' ? entries : (buckets[activeEbookClass] || []);
+      const jumpRow = el('div', { class: 'ebook-jump-row', 'aria-label': isHi ? 'त्वरित जंप लिंक' : 'Quick Jump Links' });
+      jumpRow.appendChild(el('span', { class: 'muted ebook-jump-label', text: isHi ? 'त्वरित जंप:' : 'Quick jump:' }));
+      if (activeEbookClass === 'all') {
+        for (const c of classOrder) {
+          if (buckets[c] && buckets[c].length) {
+            jumpRow.appendChild(el('a', {
+              class: 'badge badge-accent',
+              href: `#ebook-class-${c}`,
+              text: isHi ? `कक्षा ${c} ↓` : `Class ${c} ↓`,
+            }));
+          }
+        }
+      } else {
+        for (const [subjId, info] of filtered) {
+          jumpRow.appendChild(el('a', {
+            class: 'badge badge-accent',
+            href: `#ebook-subj-${subjId}`,
+            text: shortEbookLabel(subjId, info, isHi),
+          }));
+        }
+      }
+      bar.appendChild(jumpRow);
+      box.appendChild(bar);
+
+      const renderClassGroup = (clsKey, groupEntries) => {
+        if (!groupEntries.length) return;
+        if (activeEbookClass === 'all') {
+          box.appendChild(el('div', { class: 'ebook-class-anchor', id: `ebook-class-${clsKey}` },
+            el('h3', { text: isHi ? `कक्षा ${clsKey} पाठ्यपुस्तकें (${groupEntries.length})` : `Class ${clsKey} Textbooks (${groupEntries.length})` })
+          ));
+        }
+        for (const [subjId, info] of groupEntries) {
+          const list = el('div', { class: 'stack' });
+          const chapters = Array.isArray(info.chapters) ? info.chapters : [];
+          const needsSource = info.mappingStatus === 'needs-source' || chapters.length === 0;
+          if (needsSource) {
+            list.appendChild(el('div', { class: 'row-item' },
+              el('div', {},
+                el('span', { class: 'badge', text: isHi ? 'स्रोत प्रतीक्षारत' : 'Pending Source' }),
+                el('p', {
+                  class: 'muted',
+                  text: decodeText(info.sourceNote || (isHi
+                    ? 'इस पाठ्यपुस्तक के सत्यापित अध्याय-वार आधिकारिक PDF अभी उपलब्ध नहीं हैं।'
+                    : 'Official per-chapter PDFs for this textbook are pending source verification.'))
+                })
+              )
+            ));
+          } else {
+            for (const ch of chapters.slice(0, 16)) {
+              const hiUrl = safeUrl(ch.urlHi);
+              const enUrl = safeUrl(ch.urlEn);
+              list.appendChild(el('div', { class: 'row-item' },
+                el('span', { text: `${isHi ? 'अध्याय' : 'Ch'} ${ch.ch}: ${decodeText(isHi ? (ch.titleHi || ch.titleEn || '') : (ch.titleEn || ch.titleHi || ''))}` }),
+                el('div', { class: 'actions no-print' },
+                  hiUrl ? el('a', { class: 'btn btn-sm btn-ghost', href: hiUrl, target: '_blank', rel: 'noopener noreferrer', text: isHi ? 'हिंदी PDF' : 'Hindi PDF' }) : null,
+                  enUrl ? el('a', { class: 'btn btn-sm', href: enUrl, target: '_blank', rel: 'noopener noreferrer', text: isHi ? 'अंग्रेज़ी PDF' : 'English PDF' }) : null
+                )
+              ));
+            }
+          }
+          box.appendChild(el('div', { class: 'card notice-card stack', id: `ebook-subj-${subjId}` },
+            el('h3', { text: decodeText(isHi ? (info.bookTitleHi || info.bookTitleEn || subjId) : (info.bookTitleEn || info.bookTitleHi || subjId)) }),
+            list
+          ));
+        }
+      };
+
+      if (activeEbookClass === 'all') {
+        for (const c of classOrder) renderClassGroup(c, buckets[c] || []);
+        if (buckets.other && buckets.other.length) renderClassGroup('other', buckets.other);
+      } else {
+        renderClassGroup(activeEbookClass, filtered);
+      }
+      setStatus('feedsStatus', isHi ? `${filtered.length} आधिकारिक पाठ्यपुस्तक संग्रह लोड हुए` : `Loaded ${filtered.length} official textbook collections`, 'ok');
+    }
+
     function applyFeedsStaticI18n() {
       const lang = ctx().getLang ? ctx().getLang() : 'en';
       const isHi = lang === 'hi';
@@ -2166,6 +2675,7 @@
       if (eyebrow) eyebrow.textContent = isHi ? 'सत्यापित अपडेट और पाठ्यपुस्तकें' : 'Verified Updates & Textbooks';
       const tabLabels = {
         notices: isHi ? 'BSEB 2027 सूचनाएँ' : 'BSEB 2027 Notices',
+        cbse: isHi ? 'CBSE एवं प्रवेश सूचनाएँ' : 'CBSE & Entrance Notices',
         jee: isHi ? 'JEE आधिकारिक फ़ीड' : 'JEE Official Feed',
         neet: isHi ? 'NEET आधिकारिक फ़ीड' : 'NEET Official Feed',
         ebooks: isHi ? 'आधिकारिक ईबुक' : 'Official Ebooks',
@@ -2194,83 +2704,78 @@
       const isHi = lang === 'hi';
       setStatus('feedsStatus', isHi ? 'आधिकारिक फ़ीड लोड हो रही है...' : 'Loading official feed...');
       try {
-        let res = tabCache[tab];
+        const apiType = tab === 'notices' ? 'bseb' : tab;
+        let res = tabCache[apiType];
         if (!res) {
-          res = await api(`/api/feeds/official?type=${encodeURIComponent(tab)}`, { signal });
+          res = await api(`/api/feeds/official?type=${encodeURIComponent(apiType)}`, { signal });
           if (signal.aborted) return;
-          tabCache[tab] = res;
+          tabCache[apiType] = res;
         }
         const d = res.data;
         let loadedCount = 0;
 
-        if ((tab === 'notices' || tab === 'bseb') && Array.isArray(d)) {
-          loadedCount = d.length;
-          for (const n of d) {
+        if ((tab === 'notices' || tab === 'bseb' || tab === 'cbse') && Array.isArray(d)) {
+          const items = d.filter((n) => {
+            if (!n || typeof n !== 'object') return false;
+            if (n.status === 'trash' || n.deletedAt) return false;
+            const scope = String(n.scope || '').toLowerCase();
+            if (tab === 'notices' || tab === 'bseb') return !scope || scope === 'bseb';
+            return scope && scope !== 'bseb';
+          });
+          loadedCount = items.length;
+          if (!items.length) {
+            box.appendChild(el('div', { class: 'card notice-card stack' },
+              el('p', { class: 'muted', text: isHi ? 'इस श्रेणी में कोई सूचना उपलब्ध नहीं है।' : 'No notices available in this category yet.' })
+            ));
+          }
+          for (const n of items) {
             const href = safeUrl(n.url || n.pdfUrl);
+            const title = decodeText(isHi ? (n.titleHi || n.titleEn || '') : (n.titleEn || n.titleHi || ''));
+            const summary = decodeText(isHi ? (n.summaryHi || n.summaryEn || '') : (n.summaryEn || n.summaryHi || ''));
             box.appendChild(el('div', { class: 'card notice-card stack' },
               el('div', { class: 'actions' },
-                el('span', { class: 'badge', text: n.category || (isHi ? 'सूचना' : 'Notice') }),
-                el('span', { class: 'muted', text: `${n.issuedDate ? formatDateMedium(n.issuedDate, lang) : ''} · ${n.circularNo || ''}` })
+                el('span', { class: 'badge', text: decodeText(n.category || (isHi ? 'सूचना' : 'Notice')) }),
+                el('span', { class: 'muted', text: `${n.issuedDate ? formatDateMedium(n.issuedDate, lang) : ''}${n.circularNo ? ` · ${decodeText(n.circularNo)}` : ''}` })
               ),
-              el('h3', { text: isHi ? (n.titleHi || n.titleEn || '') : (n.titleEn || n.titleHi || '') }),
-              el('p', { class: 'muted', text: isHi ? (n.summaryHi || n.summaryEn || '') : (n.summaryEn || n.summaryHi || '') }),
+              el('h3', { text: title }),
+              el('p', { class: 'muted', text: summary }),
               href ? el('a', { class: 'btn btn-sm', href, target: '_blank', rel: 'noopener noreferrer', text: isHi ? 'आधिकारिक परिपत्र खोलें' : 'Open Official Circular' }) : null
             ));
           }
           setStatus('feedsStatus', isHi ? `${loadedCount} आधिकारिक सूचनाएँ लोड हुईं` : `Loaded ${loadedCount} official notices`, 'ok');
         } else if ((tab === 'jee' || tab === 'neet') && d) {
           if (d.history) {
-            const vals = Object.values(d.history).filter((v) => typeof v === 'string');
+            const vals = Object.values(d.history).filter((v) => typeof v === 'string').map(decodeText);
             if (vals.length) box.appendChild(el('div', { class: 'card' }, el('p', { class: 'muted', text: vals.join(' · ') })));
           }
-          const items = (d.notifications || []).slice(0, 30);
+          const seen = new Set();
+          const cleaned = [];
+          for (const item of (d.notifications || [])) {
+            const rawTitle = decodeText(item.title || '').replace(/\s+/g, ' ').trim();
+            if (isBrokenNoticeTitle(rawTitle)) continue;
+            const href = safeUrl(item.url);
+            const yr = resolveNoticeYear(rawTitle, href, item.year);
+            const title = formatOfficialNoticeTitle(item, tab, yr);
+            const key = `${title.toLowerCase()}::${href || yr}`;
+            if (seen.has(key)) continue;
+            seen.add(key);
+            cleaned.push({ ...item, title, year: yr, href });
+          }
+          const items = cleaned.slice(0, 30);
           loadedCount = items.length;
           for (const item of items) {
-            const href = safeUrl(item.url);
             box.appendChild(el('div', { class: 'card notice-card row-item' },
-              el('div', {}, el('strong', { text: item.title || (isHi ? 'आधिकारिक सूचना' : 'Official Notice') }), el('p', { class: 'muted', text: `${item.year || ''} · ${item.source || ''}` })),
-              href ? el('a', { class: 'btn btn-sm btn-primary', href, target: '_blank', rel: 'noopener noreferrer', text: isHi ? 'PDF खोलें' : 'Open PDF' }) : null
+              el('div', { class: 'notice-meta' },
+                el('strong', { text: item.title || (isHi ? 'आधिकारिक सूचना' : 'Official Notice') }),
+                el('p', { class: 'muted', text: `${item.year || ''} · ${decodeText(item.source || '')}` })
+              ),
+              item.href ? el('a', { class: 'btn btn-sm btn-primary', href: item.href, target: '_blank', rel: 'noopener noreferrer', text: isHi ? 'PDF खोलें' : 'Open PDF' }) : null
             ));
           }
           setStatus('feedsStatus', isHi ? `${loadedCount} आधिकारिक सूचनाएँ लोड हुईं` : `Loaded ${loadedCount} official notices`, 'ok');
         } else if (tab === 'ebooks' && d && d.subjects) {
-          const entries = Object.entries(d.subjects);
-          loadedCount = entries.length;
-          for (const [subjId, info] of entries) {
-            const list = el('div', { class: 'stack' });
-            const chapters = Array.isArray(info.chapters) ? info.chapters : [];
-            const needsSource = info.mappingStatus === 'needs-source' || chapters.length === 0;
-            if (needsSource) {
-              list.appendChild(el('div', { class: 'row-item' },
-                el('div', {},
-                  el('span', { class: 'badge', text: isHi ? 'स्रोत प्रतीक्षारत' : 'Pending Source' }),
-                  el('p', {
-                    class: 'muted',
-                    text: info.sourceNote || (isHi
-                      ? 'इस पाठ्यपुस्तक के सत्यापित अध्याय-वार आधिकारिक PDF अभी उपलब्ध नहीं हैं।'
-                      : 'Official per-chapter PDFs for this textbook are pending source verification.')
-                  })
-                )
-              ));
-            } else {
-              for (const ch of chapters.slice(0, 16)) {
-                const hiUrl = safeUrl(ch.urlHi);
-                const enUrl = safeUrl(ch.urlEn);
-                list.appendChild(el('div', { class: 'row-item' },
-                  el('span', { text: `${isHi ? 'अध्याय' : 'Ch'} ${ch.ch}: ${isHi ? (ch.titleHi || ch.titleEn || '') : (ch.titleEn || ch.titleHi || '')}` }),
-                  el('div', { class: 'actions no-print' },
-                    hiUrl ? el('a', { class: 'btn btn-sm btn-ghost', href: hiUrl, target: '_blank', rel: 'noopener noreferrer', text: isHi ? 'हिंदी PDF' : 'Hindi PDF' }) : null,
-                    enUrl ? el('a', { class: 'btn btn-sm', href: enUrl, target: '_blank', rel: 'noopener noreferrer', text: isHi ? 'अंग्रेज़ी PDF' : 'English PDF' }) : null
-                  )
-                ));
-              }
-            }
-            box.appendChild(el('div', { class: 'card notice-card stack' },
-              el('h3', { text: isHi ? (info.bookTitleHi || info.bookTitleEn || subjId) : (info.bookTitleEn || info.bookTitleHi || subjId) }),
-              list
-            ));
-          }
-          setStatus('feedsStatus', isHi ? `${loadedCount} आधिकारिक पाठ्यपुस्तक संग्रह लोड हुए` : `Loaded ${loadedCount} official textbook collections`, 'ok');
+          loadedCount = Object.keys(d.subjects).length;
+          renderEbooksSection(d.subjects, isHi);
         } else {
           setStatus('feedsStatus', isHi ? 'आधिकारिक फ़ीड लोड हुई।' : 'Official feed loaded.', 'ok');
         }
@@ -2469,6 +2974,8 @@
     const { api, el, clear, setStatus } = ctx();
     const body = document.getElementById('leaderboardBody');
     const empty = document.getElementById('leaderboardEmpty');
+    const classSel = document.getElementById('leaderboardClass');
+    const subjSel = document.getElementById('leaderboardSubject');
     if (!body) return;
 
     function applyLeaderboardStaticI18n(lang) {
@@ -2478,6 +2985,13 @@
         sub.textContent = isHi
           ? 'स्कोर किए गए CBT प्रयासों की सार्वजनिक रैंकिंग। कोई व्यक्तिगत डेटा प्रदर्शित नहीं होता।'
           : 'Public aggregate rankings from scored CBT attempts. No personal data is displayed.';
+      }
+      const clsLbl = document.getElementById('leaderboardClassLbl');
+      if (clsLbl) clsLbl.textContent = isHi ? 'कक्षा / ट्रैक' : 'Class / Track';
+      const subjLbl = document.getElementById('leaderboardSubjectLbl');
+      if (subjLbl) subjLbl.textContent = isHi ? 'विषय' : 'Subject';
+      if (classSel && classSel.options[0] && classSel.options[0].value === '') {
+        classSel.options[0].textContent = isHi ? 'सभी कक्षाएँ' : 'All Classes';
       }
       const headers = {
         colHandle: isHi ? 'हैंडल' : 'Handle',
@@ -2498,12 +3012,39 @@
       }
     }
 
+    async function refreshSubjects() {
+      if (!subjSel) return;
+      const lang = ctx().getLang ? ctx().getLang() : 'en';
+      const isHi = lang === 'hi';
+      const prev = subjSel.value;
+      const clsVal = classSel?.value || '';
+      try {
+        const res = await api(`/api/subjects${clsVal ? `?class=${encodeURIComponent(clsVal)}&compact=1` : '?compact=1'}`);
+        const list = Array.isArray(res?.subjects) ? res.subjects : [];
+        clear(subjSel);
+        subjSel.appendChild(el('option', { value: '', text: isHi ? 'सभी विषय' : 'All Subjects' }));
+        for (const s of list) {
+          subjSel.appendChild(el('option', { value: s.i, text: formatNeetJeeSubjectName(s, clsVal, lang) }));
+        }
+        if (prev && Array.from(subjSel.options).some((o) => o.value === prev)) {
+          subjSel.value = prev;
+        }
+      } catch {
+        clear(subjSel);
+        subjSel.appendChild(el('option', { value: '', text: isHi ? 'सभी विषय' : 'All Subjects' }));
+      }
+    }
+
     async function load() {
       const lang = ctx().getLang ? ctx().getLang() : 'en';
       const isHi = lang === 'hi';
       applyLeaderboardStaticI18n(lang);
       try {
-        const data = await api('/api/leaderboard');
+        const qs = new URLSearchParams();
+        if (classSel?.value) qs.set('class', classSel.value);
+        if (subjSel?.value) qs.set('subject', subjSel.value);
+        const qStr = qs.toString();
+        const data = await api(`/api/leaderboard${qStr ? `?${qStr}` : ''}`);
         const rows = data.leaderboard || [];
         clear(body);
         if (rows.length === 0) {
@@ -2514,9 +3055,17 @@
         if (empty) empty.hidden = true;
         for (const r of rows) {
           const dt = r.lastTest ? formatDateMedium(r.lastTest, lang) : '—';
-          body.appendChild(el('tr', {},
+          const handleCell = el('td', {}, el('strong', { text: r.handle }));
+          if (r.isSelf) {
+            handleCell.appendChild(el('span', {
+              class: 'badge is-ok',
+              style: 'margin-left:6px;',
+              text: isHi ? 'आप' : 'You',
+            }));
+          }
+          body.appendChild(el('tr', { class: r.isSelf ? 'is-self-row' : null },
             el('td', { class: 'num', text: String(r.rank) }),
-            el('td', {}, el('strong', { text: r.handle })),
+            handleCell,
             el('td', { text: formatClassLabel(r.classId || '', lang) }),
             el('td', { class: 'num', text: Number(r.bestScore || 0).toFixed(2) }),
             el('td', { class: 'num', text: String(r.testsTaken) }),
@@ -2524,13 +3073,16 @@
             el('td', { text: dt })
           ));
         }
-        setStatus('leaderboardStatus', `${rows.length} ${isHi ? 'रैंक किए गए छात्र।' : 'ranked students.'}`, 'ok');
+        setStatus('leaderboardStatus', isHi ? `${rows.length} रैंक किए गए छात्र।` : `${rows.length} ranked ${rows.length === 1 ? 'student' : 'students'}.`, 'ok');
       } catch (err) {
         setStatus('leaderboardStatus', err.message, 'error');
       }
     }
-    window.addEventListener('abhyas:lang', load);
-    load();
+    classSel?.addEventListener('change', async () => { await refreshSubjects(); load(); });
+    subjSel?.addEventListener('change', load);
+    window.addEventListener('abhyas:auth', load);
+    window.addEventListener('abhyas:lang', async () => { await refreshSubjects(); load(); });
+    refreshSubjects().then(load);
   }
 
   // ---------------- Community Chat (CSP-safe external module) ----------------

@@ -17,6 +17,35 @@ use App\Support\ThemeTokens;
 /** @var bool $maintenanceMode */
 /** @var string $maintenanceBannerText */
 
+function portalRoleLabel(string $role): string
+{
+    return match (strtolower(trim($role))) {
+        'super_admin' => 'Super Admin',
+        'content_admin' => 'Content Admin',
+        'moderator' => 'Moderator',
+        'teacher' => 'Teacher',
+        'reviewer' => 'Reviewer',
+        'support' => 'Support',
+        'analyst' => 'Analyst',
+        'topper' => 'Topper',
+        'guest' => 'Guest',
+        default => 'Student',
+    };
+}
+
+$ssrUserData = is_array($ssrUser ?? null) ? $ssrUser : null;
+$activeSsrClass = (string) ($ssrClass ?? 'class12');
+$ssrClassLabels = [];
+foreach ($classes as $clsRow) {
+    if (isset($clsRow['id'], $clsRow['label'])) {
+        $ssrClassLabels[(string) $clsRow['id']] = (string) $clsRow['label'];
+    }
+}
+$activeSsrClassLabel = $ssrClassLabels[$activeSsrClass] ?? 'Class 12 BSEB';
+$ssrUserJson = $ssrUserData !== null
+    ? (json_encode($ssrUserData, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES) ?: '')
+    : '';
+
 function assetUrl(string $path): string
 {
     $clean = '/' . ltrim($path, '/');
@@ -121,6 +150,7 @@ $drawerPortalItems = [
     ['id' => 'syllabus', 'href' => '/syllabus', 'label' => 'Syllabus & Calendar'],
     ['id' => 'leaderboard', 'href' => '/leaderboard', 'label' => 'Leaderboard'],
     ['id' => 'feeds', 'href' => '/feeds', 'label' => 'Official Feeds'],
+    ['id' => 'bookmarks', 'href' => '/revision#bookmarks', 'label' => 'Saved Bookmarks'],
     ['id' => 'community', 'href' => '/community', 'label' => 'Community Chat'],
     ['id' => 'team', 'href' => '/team', 'label' => 'Team Hub'],
     ['id' => 'ai-class', 'href' => '/ai-class', 'label' => 'AI Online Class'],
@@ -292,7 +322,7 @@ $siteLogoUrl = trim((string) ($siteSettings['site_logo'] ?? ''));
   <meta name="apple-mobile-web-app-title" content="AbhyasOS" />
   <meta name="csrf-token" content="<?= Http::esc(SessionService::csrfToken()) ?>" />
 </head>
-<body data-page="<?= Http::esc($activePage) ?>" data-guest-access="<?= ($guestAccessEnabled ?? true) ? '1' : '0' ?>">
+<body data-page="<?= Http::esc($activePage) ?>" data-guest-access="<?= ($guestAccessEnabled ?? true) ? '1' : '0' ?>" data-ssr-class="<?= Http::esc($activeSsrClass) ?>"<?= $ssrUserJson !== '' ? ' data-ssr-user="' . Http::esc($ssrUserJson) . '"' : '' ?>>
   <header class="topbar">
     <div class="container topbar-inner">
       <div class="topbar-brand-row">
@@ -327,7 +357,7 @@ $siteLogoUrl = trim((string) ($siteSettings['site_logo'] ?? ''));
         </button>
         <select id="quickClassSwitcher" class="select-sm class-switcher" aria-label="Quick class switcher">
           <?php foreach (Catalog::all() as $cls): ?>
-            <option value="<?= Http::esc($cls['id']) ?>"<?= $cls['id'] === 'class12' ? ' selected' : '' ?>>
+            <option value="<?= Http::esc($cls['id']) ?>"<?= $cls['id'] === $activeSsrClass ? ' selected' : '' ?>>
               <?= Http::esc($cls['label']) ?>
             </option>
           <?php endforeach; ?>
@@ -339,7 +369,7 @@ $siteLogoUrl = trim((string) ($siteSettings['site_logo'] ?? ''));
         <button type="button" id="themeToggle" class="icon-btn" title="Switch Light / Dark theme" aria-label="Switch Light or Dark theme">
           <span id="themeToggleIcon"><?= portalSvg('moon', 'ui-svg ui-svg-sm') ?></span>
         </button>
-        <button type="button" id="authBtn" class="btn btn-primary btn-sm">Sign In</button>
+        <button type="button" id="authBtn" class="btn btn-primary btn-sm"><?= $ssrUserData !== null ? 'Sign Out' : 'Sign In' ?></button>
       </div>
     </div>
   </header>
@@ -349,10 +379,10 @@ $siteLogoUrl = trim((string) ($siteSettings['site_logo'] ?? ''));
     <aside id="navDrawerPanel" class="nav-drawer-panel" role="dialog" aria-modal="true" aria-label="Navigation Menu">
       <div class="nav-drawer-head">
         <a href="/settings" class="drawer-profile-card">
-          <span class="brand-emblem" id="drawerAvatar"><?= portalSvg('brand', 'abhyas-logo-svg') ?></span>
-          <div style="min-width:0;">
-            <div class="nav-drawer-title" id="drawerStudentName">AbhyasOS</div>
-            <div class="nav-drawer-sub" id="drawerStudentMeta">Class 6–12 · BSEB/CBSE &amp; NEET/JEE</div>
+          <span class="brand-emblem" id="drawerAvatar"><?php if ($ssrUserData !== null): ?><span class="avatar-badge" style="background:var(--brand-soft);color:var(--brand);"><?= Http::esc(mb_strtoupper(mb_substr(trim((string) ($ssrUserData['name'] ?? 'A')), 0, 1, 'UTF-8') ?: 'A', 'UTF-8')) ?></span><?php else: ?><?= portalSvg('brand', 'abhyas-logo-svg') ?><?php endif; ?></span>
+          <div style="min-width:0; flex:1;">
+            <div class="nav-drawer-title" id="drawerStudentName"><?= Http::esc($ssrUserData !== null ? (string) $ssrUserData['name'] : 'AbhyasOS') ?></div>
+            <div class="nav-drawer-sub" id="drawerStudentMeta"><?= Http::esc($ssrUserData !== null ? ($activeSsrClassLabel . ' · ' . portalRoleLabel((string) ($ssrUserData['role'] ?? 'student'))) : ($activeSsrClassLabel . ' · Guest session')) ?></div>
             <span id="drawerStaffBadge" class="drawer-role-badge"<?= $canAccessAdmin ? '' : ' hidden' ?>>Staff · Admin UI</span>
           </div>
         </a>
@@ -361,22 +391,7 @@ $siteLogoUrl = trim((string) ($siteSettings['site_logo'] ?? ''));
         </button>
       </div>
       <div class="nav-drawer-body">
-        <div class="nav-drawer-label" id="drawerSectionUtilities" data-i18n="drawerUtilities" style="margin-top:4px;">Quick Utilities</div>
-        <div class="drawer-nav-list">
-          <a href="/feeds" class="nav-drawer-item<?= $activePage === 'feeds' ? ' is-active' : '' ?>">
-            <?= portalSvg('feeds', 'ui-svg ui-svg-sm nav-icon') ?>
-            <span class="nav-text" data-i18n="drawerNotifications">Notifications &amp; Updates</span>
-          </a>
-          <a href="/revision#bookmarks" class="nav-drawer-item">
-            <?= portalSvg('bookmarks', 'ui-svg ui-svg-sm nav-icon') ?>
-            <span class="nav-text" data-i18n="drawerBookmarks">Saved Bookmarks</span>
-          </a>
-          <a href="/analytics" class="nav-drawer-item<?= $activePage === 'analytics' ? ' is-active' : '' ?>">
-            <?= portalSvg('analytics', 'ui-svg ui-svg-sm nav-icon') ?>
-            <span class="nav-text" data-i18n="drawerTestHistory">Test History &amp; Analytics</span>
-          </a>
-        </div>
-        <div class="nav-drawer-label" id="drawerSectionStudy" data-i18n="drawerStudy" style="margin-top:16px;">Study Workspace</div>
+        <div class="nav-drawer-label" id="drawerSectionStudy" data-i18n="drawerStudy" style="margin-top:4px;">Study Workspace</div>
         <div class="drawer-study-grid">
           <?php foreach ($drawerStudyItems as $item): ?>
             <a href="<?= Http::esc($item['href']) ?>"
@@ -429,9 +444,9 @@ $siteLogoUrl = trim((string) ($siteSettings['site_logo'] ?? ''));
             <span class="swatch-pair"><span class="swatch-dot" style="background:#050505;border-color:#3f3f46;"></span><span class="swatch-accent" style="background:#facc15;"></span></span>
             <span class="swatch-label">Cyber Contrast</span>
           </button>
-          <button type="button" class="theme-swatch<?= $defaultTheme === 'eye-shield' ? ' is-selected' : '' ?>" data-theme="eye-shield" aria-pressed="<?= $defaultTheme === 'eye-shield' ? 'true' : 'false' ?>" aria-label="Eye-Shield Amber">
+          <button type="button" class="theme-swatch<?= $defaultTheme === 'eye-shield' ? ' is-selected' : '' ?>" data-theme="eye-shield" aria-pressed="<?= $defaultTheme === 'eye-shield' ? 'true' : 'false' ?>" aria-label="Amber Eye-Shield">
             <span class="swatch-pair"><span class="swatch-dot" style="background:#080705;border-color:#3a3226;"></span><span class="swatch-accent" style="background:#d97706;"></span></span>
-            <span class="swatch-label">Eye-Shield Amber</span>
+            <span class="swatch-label">Eye-Shield</span>
           </button>
         </div>
       </div>

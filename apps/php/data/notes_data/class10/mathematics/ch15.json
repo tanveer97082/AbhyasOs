@@ -71,22 +71,26 @@
     {
       "term": "यादृच्छिक प्रयोग",
       "englishTerm": "Random experiment",
-      "definition": "वह प्रयोग जिसका परिणाम पहले से निश्चित न हो परंतु जिसके सभी संभावित परिणाम ज्ञात हों, जैसे पासा फेंकना।"
+      "definition": "वह प्रयोग जिसका परिणाम पहले से निश्चित न हो परंतु जिसके सभी संभावित परिणाम ज्ञात हों, जैसे पासा फेंकना।",
+      "definitionEn": "An experiment whose outcome is not known in advance but all of whose possible outcomes are known, such as throwing a die."
     },
     {
       "term": "प्रतिदर्श समष्टि",
       "englishTerm": "Sample space",
-      "definition": "यादृच्छिक प्रयोग के सभी संभावित परिणामों का समुच्चय, जैसे पासे के लिए {1, 2, 3, 4, 5, 6}।"
+      "definition": "यादृच्छिक प्रयोग के सभी संभावित परिणामों का समुच्चय, जैसे पासे के लिए {1, 2, 3, 4, 5, 6}।",
+      "definitionEn": "The set of all possible outcomes of a random experiment, such as {1, 2, 3, 4, 5, 6} for a die."
     },
     {
       "term": "घटना",
       "englishTerm": "Event",
-      "definition": "प्रतिदर्श समष्टि का कोई उपसमुच्चय जो प्रयोग के उन परिणामों का समूह है जो किसी शर्त को संतुष्ट करते हैं।"
+      "definition": "प्रतिदर्श समष्टि का कोई उपसमुच्चय जो प्रयोग के उन परिणामों का समूह है जो किसी शर्त को संतुष्ट करते हैं।",
+      "definitionEn": "A subset of the sample space consisting of those outcomes of the experiment which satisfy a condition."
     },
     {
       "term": "अनुकूल परिणाम",
       "englishTerm": "Favourable outcomes",
-      "definition": "प्रयोग के वे परिणाम जो विचाराधीन घटना को संतुष्ट या घटित करते हैं और जिनकी संख्या प्रायिकता के अंश में आती है।"
+      "definition": "प्रयोग के वे परिणाम जो विचाराधीन घटना को संतुष्ट या घटित करते हैं और जिनकी संख्या प्रायिकता के अंश में आती है।",
+      "definitionEn": "Those outcomes of the experiment which satisfy or make happen the event under consideration and whose number forms the numerator of probability."
     }
   ],
   "table": {

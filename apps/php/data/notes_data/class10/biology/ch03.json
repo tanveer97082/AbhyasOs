@@ -81,22 +81,26 @@
     {
       "term": "अलैंगिक जनन",
       "englishTerm": "Asexual Reproduction",
-      "definition": "जनन की वह विधि जिसमें केवल एक ही जनक भाग लेकर संतति उत्पन्न होती है और संतति आनुवंशिक रूप से जनक के समान होती है।"
+      "definition": "जनन की वह विधि जिसमें केवल एक ही जनक भाग लेकर संतति उत्पन्न होती है और संतति आनुवंशिक रूप से जनक के समान होती है।",
+      "definitionEn": "The method of reproduction in which offspring are produced from a single parent and are genetically identical to the parent."
     },
     {
       "term": "युग्मक",
       "englishTerm": "Gamete",
-      "definition": "जनन कोशिका जो नर या मादा जीव द्वारा उत्पन्न होती है और निषेचन में सम्मिलित होती है।"
+      "definition": "जनन कोशिका जो नर या मादा जीव द्वारा उत्पन्न होती है और निषेचन में सम्मिलित होती है।",
+      "definitionEn": "The reproductive cell produced by a male or female organism that takes part in fertilisation."
     },
     {
       "term": "द्विखंडन",
       "englishTerm": "Binary Fission",
-      "definition": "अलैंगिक जनन की विधि जिसमें एककोशिकीय जीव का केन्द्रक विभाजित होकर दो समान संतति कोशिकाएँ बनती हैं जैसे अमीबा में।"
+      "definition": "अलैंगिक जनन की विधि जिसमें एककोशिकीय जीव का केन्द्रक विभाजित होकर दो समान संतति कोशिकाएँ बनती हैं जैसे अमीबा में।",
+      "definitionEn": "The asexual method in which the nucleus of a unicellular organism divides forming two similar daughter cells as in Amoeba."
     },
     {
       "term": "मुकुलन",
       "englishTerm": "Budding",
-      "definition": "अलैंगिक जनन की विधि जिसमें जनक के शरीर पर उभरी छोटी कलिका वृद्धि करके नई संतति बनाती है जैसे हाइड्रा और यीस्ट में।"
+      "definition": "अलैंगिक जनन की विधि जिसमें जनक के शरीर पर उभरी छोटी कलिका वृद्धि करके नई संतति बनाती है जैसे हाइड्रा और यीस्ट में।",
+      "definitionEn": "The asexual method in which a small bud arising on the parent body grows into a new offspring as in Hydra and yeast."
     }
   ],
   "table": {

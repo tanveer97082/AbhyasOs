@@ -32,9 +32,12 @@ final class PageController
         SessionService::startIfPresent();
         $uid = SessionService::userId();
         $userRole = 'student';
+        $ssrUser = null;
         if ($uid > 0) {
             try {
-                $stmt = Database::pdo()->prepare('SELECT id, role, is_banned FROM users WHERE id = :id LIMIT 1');
+                $stmt = Database::pdo()->prepare(
+                    'SELECT id, name, role, student_class, board, medium, is_banned FROM users WHERE id = :id LIMIT 1'
+                );
                 $stmt->execute([':id' => $uid]);
                 $row = $stmt->fetch();
                 if (!is_array($row) || !empty($row['is_banned'])) {
@@ -45,12 +48,23 @@ final class PageController
                     if (session_status() === PHP_SESSION_ACTIVE) {
                         $_SESSION['role'] = $userRole;
                     }
+                    $ssrUser = [
+                        'id' => (int) ($row['id'] ?? $uid),
+                        'name' => (string) ($row['name'] ?? 'Student'),
+                        'role' => $userRole,
+                        'student_class' => (string) ($row['student_class'] ?? 'class12'),
+                        'board' => (string) ($row['board'] ?? 'bseb'),
+                        'medium' => (string) ($row['medium'] ?? 'hi'),
+                    ];
                 }
             } catch (\Throwable) {
                 $userRole = RoleMiddleware::normalizeRole((string) ($_SESSION['role'] ?? 'student'));
             }
         }
         $canAccessAdmin = ($uid > 0) && (RoleMiddleware::capabilitiesFor($userRole) !== []);
+        $ssrClass = ($ssrUser !== null && Catalog::isValid((string) ($ssrUser['student_class'] ?? '')))
+            ? (string) $ssrUser['student_class']
+            : 'class12';
         if ($uid > 0 || $activePage === 'admin' || !empty($_COOKIE['abhyasos_sid'])) {
             header('Cache-Control: private, no-store, no-cache, must-revalidate, max-age=0');
             header('Pragma: no-cache');

@@ -45,6 +45,7 @@ async function hydrateApkCards() {
 
 // ---------------- Onboarding & Global Class Switcher ----------------
 const PROFILE_KEY = 'abhyas_php_profile';
+const SELECTED_CLASS_KEY = 'abhyas_selected_class';
 const SETUP_SKIPPED_KEY = 'abhyas_setup_skipped';
 const CLASS_LABELS = {
   class6: 'Class 6',
@@ -98,14 +99,58 @@ function saveProfile(profile) {
   } catch (_e) { /* ignore */ }
 }
 
+function readSelectedClass() {
+  if (currentUser?.id && currentUser?.student_class && CLASS_LABELS[currentUser.student_class]) {
+    try {
+      const uidOwner = localStorage.getItem('abhyas_class_uid') || '';
+      if (uidOwner && uidOwner !== String(currentUser.id)) {
+        // Stale guest/other-user class stored in localStorage: prefer logged-in user's profile class
+        saveSelectedClass(currentUser.student_class);
+        return currentUser.student_class;
+      }
+    } catch (_e) { /* ignore */ }
+  }
+  try {
+    const val = localStorage.getItem(SELECTED_CLASS_KEY);
+    if (val && CLASS_LABELS[val]) return val;
+  } catch (_e) { /* ignore */ }
+  if (currentUser?.student_class && CLASS_LABELS[currentUser.student_class]) {
+    return currentUser.student_class;
+  }
+  const ssrCls = document.body?.dataset?.ssrClass;
+  if (ssrCls && CLASS_LABELS[ssrCls]) return ssrCls;
+  const p = readProfile();
+  return (p && CLASS_LABELS[p.studentClass]) ? p.studentClass : '';
+}
+
+function saveSelectedClass(track) {
+  if (!CLASS_LABELS[track]) return;
+  try {
+    localStorage.setItem(SELECTED_CLASS_KEY, track);
+    localStorage.setItem('abhyas_class_uid', currentUser?.id ? String(currentUser.id) : 'guest');
+  } catch (_e) { /* ignore */ }
+}
+
+function hasExplicitClassSelection() {
+  try {
+    if (currentUser?.id) {
+      const uidOwner = localStorage.getItem('abhyas_class_uid') || '';
+      if (uidOwner !== String(currentUser.id)) return false;
+    }
+    if (localStorage.getItem(SELECTED_CLASS_KEY)) return true;
+  } catch (_e) { /* ignore */ }
+  return Boolean(!currentUser && readProfile()?.studentClass);
+}
+
 function updateDashWelcome(trackOverride) {
   const welcome = document.getElementById('dashWelcomeName');
   if (!welcome) return;
   const profile = readProfile();
   const track = trackOverride
-    || (currentUser && currentUser.student_class)
-    || document.getElementById('dashClassFilter')?.value
     || document.getElementById('quickClassSwitcher')?.value
+    || readSelectedClass()
+    || document.getElementById('dashClassFilter')?.value
+    || (currentUser && currentUser.student_class)
     || profile?.studentClass
     || '';
   const classText = track ? getClassLabel(track) : '';
@@ -122,21 +167,38 @@ function applyClassSelection(track, sourceId = '') {
   isSyncingClass = true;
   try {
     const apiClass = CLASS_LABELS[track] ? track : 'class12';
+    const urlClassParam = (() => {
+      try { return new URLSearchParams(window.location.search).get('class') || ''; } catch { return ''; }
+    })();
+    const allowOverrideUrlClass = sourceId === 'quickClassSwitcher' || sourceId === 'authLogin' || sourceId === 'setupWizard';
+
     const switcher = document.getElementById('quickClassSwitcher');
     if (switcher && sourceId !== 'quickClassSwitcher' && Array.from(switcher.options).some((o) => o.value === apiClass)) {
       switcher.value = apiClass;
     }
 
-    for (const id of ['dashClassFilter', 'notesClass', 'cbtClass', 'fcClass', 'syllabusClassFilter', 'printClass', 'aiClassSelect']) {
+    const targetIds = new Set([
+      'dashClassFilter', 'notesClass', 'cbtClass', 'fcClass',
+      'revClass', 'teamCreateClass', 'syllabusClassFilter',
+      'printClass', 'aiClassSelect', 'newGroupClass',
+    ]);
+    document.querySelectorAll('[data-class-sync]').forEach((node) => {
+      if (node.id) targetIds.add(node.id);
+    });
+
+    for (const id of targetIds) {
       if (id === sourceId) continue;
+      if (urlClassParam && CLASS_LABELS[urlClassParam] && !allowOverrideUrlClass && id !== 'dashClassFilter') continue;
       const sel = document.getElementById(id);
       if (!sel) continue;
-      if (Array.from(sel.options).some((o) => o.value === apiClass)) {
+      if (Array.from(sel.options).some((o) => o.value === apiClass) && sel.value !== apiClass) {
         sel.value = apiClass;
         sel.dispatchEvent(new CustomEvent('change', { detail: { fromSync: true } }));
       }
     }
     updateDashWelcome(apiClass);
+    if (typeof updateSessionUi === 'function') updateSessionUi();
+    window.dispatchEvent(new CustomEvent('abhyas:class', { detail: { classId: apiClass, sourceId } }));
   } finally {
     isSyncingClass = false;
   }
@@ -186,10 +248,10 @@ function initOnboardingAndSwitcher() {
   if (switcher && switcher.dataset.bound === '1') return;
   if (switcher) switcher.dataset.bound = '1';
 
-  const profile = readProfile();
-  updateDashWelcome(currentUser?.student_class || profile?.studentClass);
-  if (profile && !(currentUser || authToken)) {
-    applyClassSelection(profile.studentClass);
+  const initialClass = readSelectedClass() || currentUser?.student_class || document.body?.dataset?.ssrClass || switcher?.value || 'class12';
+  updateDashWelcome(initialClass);
+  if (initialClass) {
+    applyClassSelection(initialClass);
   }
 
   skipBtn?.addEventListener('click', () => closeSetupWizard(true));
@@ -204,9 +266,10 @@ function initOnboardingAndSwitcher() {
     const name = String(fd.get('studentName') || '').trim();
     const studentClass = String(fd.get('studentClass') || 'class12');
     saveProfile({ name, studentClass });
+    saveSelectedClass(studentClass);
     try { localStorage.setItem(SETUP_SKIPPED_KEY, '1'); } catch (_e) { /* ignore */ }
     closeSetupWizard(false);
-    applyClassSelection(studentClass);
+    applyClassSelection(studentClass, 'setupWizard');
     if (typeof updateSessionUi === 'function') updateSessionUi();
   });
 
@@ -214,9 +277,25 @@ function initOnboardingAndSwitcher() {
     const next = switcher.value;
     const cur = readProfile() || { name: '', studentClass: next };
     saveProfile({ name: cur.name, studentClass: next });
+    saveSelectedClass(next);
     applyClassSelection(next, 'quickClassSwitcher');
     if (typeof updateSessionUi === 'function') updateSessionUi();
   });
+
+  for (const syncId of ['notesClass', 'cbtClass', 'fcClass', 'revClass', 'teamCreateClass', 'syllabusClassFilter', 'printClass', 'aiClassSelect']) {
+    const sel = document.getElementById(syncId);
+    if (!sel || sel.dataset.globalSyncBound === '1') continue;
+    sel.dataset.globalSyncBound = '1';
+    sel.addEventListener('change', (e) => {
+      if (e?.detail?.fromSync) return;
+      const next = sel.value;
+      if (!CLASS_LABELS[next]) return;
+      const cur = readProfile() || { name: '', studentClass: next };
+      saveProfile({ name: cur.name, studentClass: next });
+      saveSelectedClass(next);
+      applyClassSelection(next, syncId);
+    });
+  }
 
   window.addEventListener('abhyas:auth', () => {
     if (currentUser && wizardModal && !wizardModal.hidden) {
@@ -253,12 +332,16 @@ async function initDashboard() {
       }
       for (const s of list) {
         const chaptersCount = typeof s.chapterCount === 'number' ? s.chapterCount : (Array.isArray(s.c) ? s.c.length : 0);
+        const isBareBseb12 = classSel.value === 'neet_jee' && /^(physics|chemistry|mathematics|biology)$/.test(String(s.i || ''));
+        const enTitle = isBareBseb12 && !String(s.e || '').includes('BSEB') ? `${s.e || s.h} (Class 12 · BSEB)` : (s.e || s.h);
+        const hiTitle = isBareBseb12 && !String(s.h || '').includes('BSEB') ? `${s.h || s.e} (कक्षा 12 · BSEB)` : (s.h || s.e);
+        const badgeText = isBareBseb12 ? `${s.s || s.i} · BSEB 12` : (s.s || s.i);
         const card = el(
           'div',
           { class: 'card subject-card' },
-          el('span', { class: 'badge', text: s.s || s.i }),
-          el('h3', { text: medium === 'hi' ? (s.h || s.e) : (s.e || s.h) }),
-          el('p', { class: 'muted', text: `${chaptersCount} ${tr('chaptersLabel')} · ${medium === 'hi' ? (s.e || '') : (s.h || '')}` }),
+          el('span', { class: 'badge', text: badgeText }),
+          el('h3', { text: medium === 'hi' ? hiTitle : enTitle }),
+          el('p', { class: 'muted', text: `${chaptersCount} ${tr('chaptersLabel')} · ${medium === 'hi' ? enTitle : hiTitle}` }),
           el('div', { class: 'actions no-print' },
             el('a', {
               class: 'btn btn-sm btn-primary',
@@ -373,6 +456,7 @@ async function initDashboard() {
       if (!e?.detail?.fromSync) {
         const cur = readProfile() || { name: '', studentClass: next };
         saveProfile({ name: cur.name, studentClass: next });
+        saveSelectedClass(next);
         applyClassSelection(next, 'dashClassFilter');
         if (typeof updateSessionUi === 'function') updateSessionUi();
       }

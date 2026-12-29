@@ -2,6 +2,15 @@
 let authToken = null;
 let csrfToken = document.querySelector('meta[name="csrf-token"]')?.getAttribute('content') || null;
 let currentUser = null;
+try {
+  const ssrSeedRaw = document.body?.dataset?.ssrUser;
+  if (ssrSeedRaw) {
+    const parsedSeed = JSON.parse(ssrSeedRaw);
+    if (parsedSeed && typeof parsedSeed === 'object' && parsedSeed.id) {
+      currentUser = parsedSeed;
+    }
+  }
+} catch { /* ignore */ }
 let medium = 'en';
 try { medium = localStorage.getItem('abhyas_lang') === 'hi' ? 'hi' : 'en'; } catch { /* ignore */ }
 
@@ -64,7 +73,7 @@ try {
 
 const I18N = {
   en: {
-    nav: { dashboard: 'Dashboard', notes: 'Notes', flashcards: 'Flashcards', revision: 'Revision', cbt: 'CBT', community: 'Community', analytics: 'Analytics', feeds: 'Feeds', team: 'Team', syllabus: 'Syllabus', leaderboard: 'Leaderboard', 'ai-class': 'AI Online Class', settings: 'Settings', print: 'Print Studio', admin: 'Admin' },
+    nav: { dashboard: 'Dashboard', notes: 'Notes', flashcards: 'Flashcards', revision: 'Revision', cbt: 'CBT', community: 'Community', analytics: 'Analytics', feeds: 'Feeds', bookmarks: 'Saved Bookmarks', team: 'Team', syllabus: 'Syllabus', leaderboard: 'Leaderboard', 'ai-class': 'AI Online Class', settings: 'Settings', print: 'Print Studio', admin: 'Admin' },
     bottom: { dashboard: 'Dashboard', notes: 'Notes & Ebooks', revision: 'Revision', cbt: 'CBT / Tests', community: 'Community' },
     signIn: 'Sign In', signOut: 'Sign Out', guest: 'Guest session',
     langBtn: 'EN → हिं',
@@ -73,7 +82,7 @@ const I18N = {
     heroEyebrow: 'AbhyasOS · Bilingual Study Portal',
     heroTitle: 'Focused Study, Topic-Scoped Practice & Timed CBT Mocks',
     heroLead: 'Browse bilingual Class 6–12 BSEB & CBSE notes, practice only the MCQs tied to your current topic and exam tier, and run shared team mock tests with server-side scoring.',
-    heroNotes: 'Open Notes Reader', heroCbt: 'Start CBT Exam', heroTeam: 'Join Team Hub',
+    heroNotes: 'Open Notes Reader', heroCbt: 'Start CBT Exam', heroTeam: 'Join Team Hub', heroAiClass: 'AI Online Class',
     browseSubjects: 'Browse Subjects', quickRevision: 'Quick Revision', recentCbt: 'Recent CBT Attempts',
     continueLearning: 'Continue Learning', openNotes: 'Open Notes Reader',
     continueEmpty: 'No recent chapter. Start reading from Notes.', resumeChapter: 'Resume Chapter',
@@ -148,7 +157,7 @@ const I18N = {
     tblSubject: 'Subject', tblTier: 'Tier', tblScore: 'Score', tblAccuracy: 'Accuracy', tblDate: 'Date',
   },
   hi: {
-    nav: { dashboard: 'डैशबोर्ड', notes: 'नोट्स', flashcards: 'फ़्लैशकार्ड', revision: 'रिवीज़न', cbt: 'CBT टेस्ट', community: 'कम्युनिटी', analytics: 'एनालिटिक्स', feeds: 'सूचनाएँ', team: 'टीम हब', syllabus: 'पाठ्यक्रम', leaderboard: 'लीडरबोर्ड', 'ai-class': 'AI ऑनलाइन क्लास', settings: 'सेटिंग्स', print: 'प्रिंट स्टूडियो', admin: 'एडमिन' },
+    nav: { dashboard: 'डैशबोर्ड', notes: 'नोट्स', flashcards: 'फ़्लैशकार्ड', revision: 'रिवीज़न', cbt: 'CBT टेस्ट', community: 'कम्युनिटी', analytics: 'एनालिटिक्स', feeds: 'सूचनाएँ', bookmarks: 'सहेजे गए बुकमार्क', team: 'टीम हब', syllabus: 'पाठ्यक्रम', leaderboard: 'लीडरबोर्ड', 'ai-class': 'AI ऑनलाइन क्लास', settings: 'सेटिंग्स', print: 'प्रिंट स्टूडियो', admin: 'एडमिन' },
     bottom: { dashboard: 'डैशबोर्ड', notes: 'नोट्स व ई-बुक', revision: 'रिवीज़न', cbt: 'CBT / टेस्ट', community: 'कम्युनिटी' },
     signIn: 'लॉग इन', signOut: 'लॉग आउट', guest: 'अतिथि सत्र',
     langBtn: 'हिं → EN',
@@ -157,7 +166,7 @@ const I18N = {
     heroEyebrow: 'AbhyasOS · द्विभाषी अध्ययन पोर्टल',
     heroTitle: 'केंद्रित अध्ययन, टॉपिक-आधारित अभ्यास और CBT मॉक टेस्ट',
     heroLead: 'कक्षा 6–12 BSEB व CBSE के हिंदी/अंग्रेज़ी नोट्स पढ़ें, केवल चुने हुए टॉपिक और परीक्षा स्तर के प्रश्न हल करें, और सर्वर-आधारित स्कोरिंग के साथ टीम टेस्ट दें।',
-    heroNotes: 'नोट्स रीडर खोलें', heroCbt: 'CBT टेस्ट शुरू करें', heroTeam: 'टीम हब से जुड़ें',
+    heroNotes: 'नोट्स रीडर खोलें', heroCbt: 'CBT टेस्ट शुरू करें', heroTeam: 'टीम हब से जुड़ें', heroAiClass: 'AI ऑनलाइन क्लास',
     browseSubjects: 'विषय देखें', quickRevision: 'त्वरित रिवीज़न', recentCbt: 'हाल के CBT प्रयास',
     continueLearning: 'अध्ययन जारी रखें', openNotes: 'नोट्स रीडर खोलें',
     continueEmpty: 'कोई हालिया अध्याय नहीं। नोट्स से पढ़ना शुरू करें।', resumeChapter: 'अध्याय फिर शुरू करें',
@@ -232,6 +241,34 @@ const I18N = {
     tblSubject: 'विषय', tblTier: 'स्तर', tblScore: 'स्कोर', tblAccuracy: 'सटीकता', tblDate: 'दिनांक',
   },
 };
+
+const HTML_NAMED_ENTITIES = {
+  amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ',
+  ndash: '–', mdash: '—', lsquo: '‘', rsquo: '’', ldquo: '“', rdquo: '”',
+  hellip: '…', bull: '•', middot: '·', copy: '©', reg: '®', trade: '™',
+};
+
+function decodeHtmlEntities(raw) {
+  let str = String(raw || '');
+  if (!str || !str.includes('&')) return str;
+  for (let pass = 0; pass < 3; pass++) {
+    const next = str.replace(/&(#x[0-9a-f]+|#\d+|[a-z]+);/gi, (full, ent) => {
+      const lower = ent.toLowerCase();
+      if (lower.startsWith('#x')) {
+        const cp = parseInt(lower.slice(2), 16);
+        return Number.isFinite(cp) && cp > 0 && cp <= 0x10ffff ? String.fromCodePoint(cp) : full;
+      }
+      if (lower.startsWith('#')) {
+        const cp = parseInt(lower.slice(1), 10);
+        return Number.isFinite(cp) && cp > 0 && cp <= 0x10ffff ? String.fromCodePoint(cp) : full;
+      }
+      return HTML_NAMED_ENTITIES[lower] || full;
+    });
+    if (next === str) break;
+    str = next;
+  }
+  return str.replace(/\u00A0/g, ' ');
+}
 
 function tr(key) {
   return (I18N[medium] && I18N[medium][key]) || I18N.en[key] || key;

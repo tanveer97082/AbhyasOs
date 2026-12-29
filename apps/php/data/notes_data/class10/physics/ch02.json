@@ -69,22 +69,26 @@
     {
       "term": "मानव नेत्र",
       "englishTerm": "Human eye",
-      "definition": "वह प्रकाश-संवेदी अंग जिसमें कार्निया और लेंस से प्रकाश केंद्रित होकर रेटिना पर प्रतिबिंब बनाता है, जिसे मस्तिष्क दृष्टि के रूप में अनुभव करता है।"
+      "definition": "वह प्रकाश-संवेदी अंग जिसमें कार्निया और लेंस से प्रकाश केंद्रित होकर रेटिना पर प्रतिबिंब बनाता है, जिसे मस्तिष्क दृष्टि के रूप में अनुभव करता है।",
+      "definitionEn": "A light-sensitive organ in which light is focused by the cornea and lens to form an image on the retina, which the brain experiences as vision."
     },
     {
       "term": "रेटिना",
       "englishTerm": "Retina",
-      "definition": "नेत्र के पिछले भाग की प्रकाश-संवेदी परत जिसमें शलाका और शंकु कोशिकाएँ प्रकाश को विद्युत संकेतों में बदलती हैं।"
+      "definition": "नेत्र के पिछले भाग की प्रकाश-संवेदी परत जिसमें शलाका और शंकु कोशिकाएँ प्रकाश को विद्युत संकेतों में बदलती हैं।",
+      "definitionEn": "The light-sensitive layer at the back of the eye in which rod and cone cells convert light into electrical signals."
     },
     {
       "term": "समायोजन क्षमता",
       "englishTerm": "Power of accommodation",
-      "definition": "पक्ष्माभी पेशियों द्वारा नेत्र लेंस की फोकस दूरी बदलकर निकट और दूर वस्तुओं को स्पष्ट देखने की नेत्र की क्षमता।"
+      "definition": "पक्ष्माभी पेशियों द्वारा नेत्र लेंस की फोकस दूरी बदलकर निकट और दूर वस्तुओं को स्पष्ट देखने की नेत्र की क्षमता।",
+      "definitionEn": "The ability of the eye to adjust the focal length of its lens by ciliary muscles so that near and distant objects are seen clearly."
     },
     {
       "term": "निकट दृष्टि दोष",
       "englishTerm": "Myopia",
-      "definition": "दृष्टि दोष जिसमें दूर की वस्तुएँ धुंधली दिखती हैं क्योंकि प्रतिबिंब रेटिना से पहले बनता है, और सुधार अवतल लेंस से होता है।"
+      "definition": "दृष्टि दोष जिसमें दूर की वस्तुएँ धुंधली दिखती हैं क्योंकि प्रतिबिंब रेटिना से पहले बनता है, और सुधार अवतल लेंस से होता है।",
+      "definitionEn": "A defect of vision in which distant objects appear blurred because the image forms in front of the retina, corrected by a concave lens."
     }
   ],
   "table": {

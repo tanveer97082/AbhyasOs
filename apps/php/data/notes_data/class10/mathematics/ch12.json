@@ -71,22 +71,26 @@
     {
       "term": "वृत्त की परिधि",
       "englishTerm": "Circumference of a circle",
-      "definition": "वृत्त की सीमा की लंबाई, जो 2πr द्वारा दी जाती है जहाँ r वृत्त की त्रिज्या है।"
+      "definition": "वृत्त की सीमा की लंबाई, जो 2πr द्वारा दी जाती है जहाँ r वृत्त की त्रिज्या है।",
+      "definitionEn": "The length of the boundary of a circle, given by 2πr where r is the radius of the circle."
     },
     {
       "term": "वृत्त का क्षेत्रफल",
       "englishTerm": "Area of a circle",
-      "definition": "वृत्त से घिरे क्षेत्र का माप, जो πr^2 द्वारा दिया जाता है जहाँ r वृत्त की त्रिज्या है।"
+      "definition": "वृत्त से घिरे क्षेत्र का माप, जो πr^2 द्वारा दिया जाता है जहाँ r वृत्त की त्रिज्या है।",
+      "definitionEn": "The measure of the region enclosed by a circle, given by πr^2 where r is the radius of the circle."
     },
     {
       "term": "त्रिज्यखंड",
       "englishTerm": "Sector",
-      "definition": "वृत्त का वह क्षेत्र जो दो त्रिज्याओं और संगत चाप से घिरा होता है।"
+      "definition": "वृत्त का वह क्षेत्र जो दो त्रिज्याओं और संगत चाप से घिरा होता है।",
+      "definitionEn": "The region of a circle bound by two radii and the corresponding arc."
     },
     {
       "term": "लघु त्रिज्यखंड",
       "englishTerm": "Minor sector",
-      "definition": "वह त्रिज्यखंड जिसका संगत चाप लघु चाप हो और जिसका कोण 180° से कम या बराबर हो।"
+      "definition": "वह त्रिज्यखंड जिसका संगत चाप लघु चाप हो और जिसका कोण 180° से कम या बराबर हो।",
+      "definitionEn": "The sector whose corresponding arc is minor and whose angle is less than or equal to 180°."
     }
   ],
   "table": {

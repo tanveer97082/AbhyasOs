@@ -71,22 +71,26 @@
     {
       "term": "अनुक्रम",
       "englishTerm": "Sequence",
-      "definition": "किसी निश्चित क्रम में व्यवस्थित संख्याओं की सूची, जैसे 2, 5, 8, 11, ... एक अनुक्रम है।"
+      "definition": "किसी निश्चित क्रम में व्यवस्थित संख्याओं की सूची, जैसे 2, 5, 8, 11, ... एक अनुक्रम है।",
+      "definitionEn": "A list of numbers arranged in a definite order, such as 2, 5, 8, 11, ... is a sequence."
     },
     {
       "term": "समांतर श्रेणी (AP)",
       "englishTerm": "Arithmetic Progression (AP)",
-      "definition": "वह अनुक्रम जिसमें प्रत्येक पद अपने पिछले पद में नियत संख्या जोड़कर प्राप्त होता है, जैसे 3, 7, 11, 15, ...।"
+      "definition": "वह अनुक्रम जिसमें प्रत्येक पद अपने पिछले पद में नियत संख्या जोड़कर प्राप्त होता है, जैसे 3, 7, 11, 15, ...।",
+      "definitionEn": "A sequence in which each term is obtained by adding a fixed number to the preceding term, such as 3, 7, 11, 15, ...."
     },
     {
       "term": "प्रथम पद",
       "englishTerm": "First term",
-      "definition": "किसी AP का पहला पद, जिसे a से दर्शाते हैं और जिससे सभी पदों का निर्माण प्रारंभ होता है।"
+      "definition": "किसी AP का पहला पद, जिसे a से दर्शाते हैं और जिससे सभी पदों का निर्माण प्रारंभ होता है।",
+      "definitionEn": "The first term of an AP, denoted by a, from which all terms are generated."
     },
     {
       "term": "सार्व अंतर",
       "englishTerm": "Common difference",
-      "definition": "AP में क्रमागत पदों के बीच का नियत अंतर d, अर्थात् d = a2 − a1 = a3 − a2।"
+      "definition": "AP में क्रमागत पदों के बीच का नियत अंतर d, अर्थात् d = a2 − a1 = a3 − a2।",
+      "definitionEn": "The fixed difference d between consecutive terms of an AP, that is, d = a2 − a1 = a3 − a2."
     }
   ],
   "table": {

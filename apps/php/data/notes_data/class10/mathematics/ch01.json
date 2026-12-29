@@ -71,22 +71,26 @@
     {
       "term": "अभाज्य संख्या",
       "englishTerm": "Prime number",
-      "definition": "1 से बड़ी वह पूर्ण संख्या जिसके गुणनखंड केवल 1 और स्वयं वह संख्या हो, जैसे 2, 3, 5 और 7।"
+      "definition": "1 से बड़ी वह पूर्ण संख्या जिसके गुणनखंड केवल 1 और स्वयं वह संख्या हो, जैसे 2, 3, 5 और 7।",
+      "definitionEn": "An integer greater than 1 whose factors are only 1 and itself, such as 2, 3, 5 and 7."
     },
     {
       "term": "भाज्य संख्या",
       "englishTerm": "Composite number",
-      "definition": "1 से बड़ी वह पूर्ण संख्या जो अभाज्य न हो और जिसके 1 तथा स्वयं के अतिरिक्त भी गुणनखंड हों, जैसे 4, 6 और 8।"
+      "definition": "1 से बड़ी वह पूर्ण संख्या जो अभाज्य न हो और जिसके 1 तथा स्वयं के अतिरिक्त भी गुणनखंड हों, जैसे 4, 6 और 8।",
+      "definitionEn": "An integer greater than 1 which is not prime and has factors other than 1 and itself, such as 4, 6 and 8."
     },
     {
       "term": "यूक्लिड विभाजन एल्गोरिथ्म",
       "englishTerm": "Euclid division algorithm",
-      "definition": "दो संख्याओं का HCF ज्ञात करने की विधि जिसमें भाज्य = भाजक × भागफल + शेषफल पुनरावृत्त करके शेषफल शून्य होने तक भाग दिया जाता है।"
+      "definition": "दो संख्याओं का HCF ज्ञात करने की विधि जिसमें भाज्य = भाजक × भागफल + शेषफल पुनरावृत्त करके शेषफल शून्य होने तक भाग दिया जाता है।",
+      "definitionEn": "A method of finding the HCF of two numbers in which dividend = divisor × quotient + remainder is repeated until the remainder is zero."
     },
     {
       "term": "महत्तम समापवर्तक (HCF)",
       "englishTerm": "Highest Common Factor (HCF)",
-      "definition": "दो या अधिक संख्याओं का सबसे बड़ा उभयनिष्ठ गुणनखंड जो प्रत्येक संख्या को पूर्णतः विभाजित करता है।"
+      "definition": "दो या अधिक संख्याओं का सबसे बड़ा उभयनिष्ठ गुणनखंड जो प्रत्येक संख्या को पूर्णतः विभाजित करता है।",
+      "definitionEn": "The greatest common divisor of two or more numbers which divides each number exactly."
     }
   ],
   "table": {

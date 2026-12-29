@@ -188,7 +188,7 @@ function buildChapter(subject, raw, chNum) {
     titleHindi: raw.hi, titleEnglish: raw.en, bsebMarksRange: raw.marks,
     overview: raw.ovHi, overviewEn: raw.ovEn,
     keyPointGroups: groupDefs(false), keyPointGroupsEn: groupDefs(true),
-    definitions: facts.slice(0, 4).map((f) => ({ term: f[0], englishTerm: f[1], definition: f[2] })),
+    definitions: facts.slice(0, 4).map((f) => ({ term: f[0], englishTerm: f[1], definition: f[2], definitionEn: f[3] })),
     table: { title: `${raw.hi} — मुख्य पद एवं परिभाषाएँ`, headers: ['पद (Term)', 'परिभाषा (Definition)'], rows: facts.map((f) => [f[0], f[2]]) },
     tableEn: { title: `${raw.en} — Key Terms & Definitions`, headers: ['Term', 'Definition'], rows: facts.map((f) => [f[1], f[3]]) },
     importantFacts: facts.map((f) => f[2]), importantFactsEn: facts.map((f) => f[3]),

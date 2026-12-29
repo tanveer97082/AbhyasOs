@@ -35,22 +35,26 @@
     {
       "term": "पैलिंड्रोमिक न्यूक्लियोटाइड अनुक्रम",
       "englishTerm": "Palindromic Sequence",
-      "definition": "DNA के दोनों धागों पर क्षारों का ऐसा क्रम जिसे एक ही दिशा (5'→3') में आगे से या पीछे से पढ़ने पर बिल्कुल एक जैसा पढ़ा जाए (जैसे MALAYALAM; DNA में 5'-GAATTC-3' / 3'-CTTAAG-5')।"
+      "definition": "DNA के दोनों धागों पर क्षारों का ऐसा क्रम जिसे एक ही दिशा (5'→3') में आगे से या पीछे से पढ़ने पर बिल्कुल एक जैसा पढ़ा जाए (जैसे MALAYALAM; DNA में 5'-GAATTC-3' / 3'-CTTAAG-5')।",
+      "definitionEn": "A base sequence on the two strands of DNA that reads the same in the 5'→3' direction on both strands (e.g., EcoRI site 5'-GAATTC-3' / 3'-CTTAAG-5')."
     },
     {
       "term": "क्षालन (इल्यूशन)",
       "englishTerm": "Elution",
-      "definition": "एगारोज जेल इलेक्ट्रोफोरेसिस में अलग हो चुकी DNA पट्टियों को जेल से काटकर बाहर निकालने की प्रक्रिया।"
+      "definition": "एगारोज जेल इलेक्ट्रोफोरेसिस में अलग हो चुकी DNA पट्टियों को जेल से काटकर बाहर निकालने की प्रक्रिया।",
+      "definitionEn": "The step of cutting out separated DNA bands from an agarose gel and extracting the DNA fragments from the gel piece."
     },
     {
       "term": "निविष्ट निष्क्रियता",
       "englishTerm": "Insertional Inactivation",
-      "definition": "β-गैलेक्टोसिडेज़ एंजाइम बनाने वाले जीन के बीच में नया विजातीय DNA डालकर उसे बंद कर देना — इससे नए पुनर्योगज जीवाणु सफेद और बिना बदलाव वाले नीले रंग की कॉलोनी बनाते हैं।"
+      "definition": "β-गैलेक्टोसिडेज़ एंजाइम बनाने वाले जीन के बीच में नया विजातीय DNA डालकर उसे बंद कर देना — इससे नए पुनर्योगज जीवाणु सफेद और बिना बदलाव वाले नीले रंग की कॉलोनी बनाते हैं।",
+      "definitionEn": "Inactivation of an enzyme-coding gene (such as β-galactosidase) by inserting alien DNA within its coding sequence, producing white recombinant colonies vs blue non-recombinant colonies."
     },
     {
       "term": "अनुप्रवाह संसाधन",
       "englishTerm": "Downstream Processing",
-      "definition": "बायोरिएक्टर में उत्पाद तैयार हो जाने के बाद उसे अलग करने, शुद्ध करने, सुरक्षित पैक करने और गुणवत्ता जाँचने की अंतिम प्रक्रिया।"
+      "definition": "बायोरिएक्टर में उत्पाद तैयार हो जाने के बाद उसे अलग करने, शुद्ध करने, सुरक्षित पैक करने और गुणवत्ता जाँचने की अंतिम प्रक्रिया।",
+      "definitionEn": "The collective separation, purification, formulation, preservative addition, and clinical quality testing steps carried out after biosynthetic production in a bioreactor."
     }
   ],
   "table": {

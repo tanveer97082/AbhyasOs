@@ -71,22 +71,26 @@
     {
       "term": "दृष्टि रेखा",
       "englishTerm": "Line of sight",
-      "definition": "प्रेक्षक की आँख से देखी जा रही वस्तु के बिंदु तक खींची गई काल्पनिक रेखा।"
+      "definition": "प्रेक्षक की आँख से देखी जा रही वस्तु के बिंदु तक खींची गई काल्पनिक रेखा।",
+      "definitionEn": "The imaginary line drawn from the eye of the observer to the point of the object being viewed."
     },
     {
       "term": "क्षैतिज रेखा",
       "englishTerm": "Horizontal line",
-      "definition": "प्रेक्षक की आँख से होकर भूमि के समानांतर खींची गई रेखा, जिससे उन्नयन व अवनमन कोण मापे जाते हैं।"
+      "definition": "प्रेक्षक की आँख से होकर भूमि के समानांतर खींची गई रेखा, जिससे उन्नयन व अवनमन कोण मापे जाते हैं।",
+      "definitionEn": "The line drawn through the eye of the observer parallel to the ground, from which angles of elevation and depression are measured."
     },
     {
       "term": "उन्नयन कोण",
       "englishTerm": "Angle of elevation",
-      "definition": "क्षैतिज रेखा और दृष्टि रेखा के बीच बना कोण जब वस्तु का बिंदु क्षैतिज रेखा से ऊपर हो।"
+      "definition": "क्षैतिज रेखा और दृष्टि रेखा के बीच बना कोण जब वस्तु का बिंदु क्षैतिज रेखा से ऊपर हो।",
+      "definitionEn": "The angle between the horizontal line and the line of sight when the point of the object is above the horizontal line."
     },
     {
       "term": "अवनमन कोण",
       "englishTerm": "Angle of depression",
-      "definition": "क्षैतिज रेखा और दृष्टि रेखा के बीच नीचे की ओर बना कोण जब वस्तु का बिंदु क्षैतिज रेखा से नीचे हो।"
+      "definition": "क्षैतिज रेखा और दृष्टि रेखा के बीच नीचे की ओर बना कोण जब वस्तु का बिंदु क्षैतिज रेखा से नीचे हो।",
+      "definitionEn": "The angle below the horizontal line between the horizontal line and the line of sight when the point of the object is below the horizontal line."
     }
   ],
   "table": {

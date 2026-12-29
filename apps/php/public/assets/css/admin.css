@@ -692,7 +692,7 @@ table.wp-table { width: 100%; border-collapse: collapse; font-size: 13px; backgr
 }
 .wp-badge-ok { background: var(--wp-ok-soft); color: var(--wp-ok); }
 .wp-badge-warn { background: var(--wp-warn-soft); color: var(--wp-warn); }
-.wp-badge-danger { background: var(--wp-danger-soft); color: var(--wp-danger); }
+.wp-badge-danger { background: var(--wp-danger); color: #fff; }
 .wp-badge-neutral { background: #f1f5f9; color: var(--wp-text-secondary); }
 
 /* Capability Checkboxes */

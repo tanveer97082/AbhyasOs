@@ -28,7 +28,7 @@
             android:id="@+id/dashboardWebViewContainer"
             android:layout_width="match_parent"
             android:layout_height="match_parent"
-            android:background="@color/surface_light_alt"
+            android:background="@android:color/transparent"
             android:visibility="visible" />
 
         <!-- Tab 2: Notes & E-Books (A4 Chapter Notes + Official NCERT / BSEB E-Books) -->
@@ -151,7 +151,7 @@
                 android:id="@+id/revisionWebViewContainer"
                 android:layout_width="match_parent"
                 android:layout_height="match_parent"
-                android:background="@color/surface_light_alt" />
+                android:background="@android:color/transparent" />
 
             <ProgressBar
                 android:id="@+id/revisionLoadingIndicator"
@@ -172,7 +172,7 @@
                 android:id="@+id/testsWebViewContainer"
                 android:layout_width="match_parent"
                 android:layout_height="match_parent"
-                android:background="@color/surface_light_alt" />
+                android:background="@android:color/transparent" />
 
             <ProgressBar
                 android:id="@+id/testsLoadingIndicator"

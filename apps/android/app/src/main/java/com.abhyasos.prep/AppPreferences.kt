@@ -176,7 +176,10 @@ object AppPreferences {
     internal const val KEY_GOOGLE_ID_TOKEN = "google_auth_id_token_v1"
     internal const val KEY_GOOGLE_REFRESH_TOKEN = "google_auth_refresh_token_v1"
     internal const val KEY_GOOGLE_EXPIRY_MS = "google_auth_expiry_ms_v1"
-    internal const val KEY_EMAIL_LINK_EMAIL = "google_auth_email_link_pending_v1"
+    private const val KEY_RECENT_LOGIN_EMAIL = "recent_login_email_v1"
+    private const val KEY_RECENT_LOGIN_NAME = "recent_login_name_v1"
+    private const val KEY_RECENT_LOGIN_PROVIDER = "recent_login_provider_v1"
+    private const val KEY_POLICY_CONSENT_ACCEPTED = "policy_consent_accepted_v1"
 
     val BIHAR_DISTRICTS: List<String> = listOf(
         "Patna", "Gaya", "Muzaffarpur", "Bhagalpur", "Darbhanga", "Purnia", "Begusarai",
@@ -929,6 +932,45 @@ object AppPreferences {
             }
         }
         return true
+    }
+
+    fun isPolicyConsentAccepted(context: Context): Boolean =
+        prefs(context).getBoolean(KEY_POLICY_CONSENT_ACCEPTED, false)
+
+    fun setPolicyConsentAccepted(context: Context, accepted: Boolean) {
+        prefs(context).edit().putBoolean(KEY_POLICY_CONSENT_ACCEPTED, accepted).apply()
+    }
+
+    fun saveRecentLoginIdentity(
+        context: Context,
+        identifier: String,
+        displayName: String,
+        provider: String,
+    ) {
+        val cleanId = identifier.trim().take(120)
+        if (cleanId.isBlank()) return
+        prefs(context).edit()
+            .putString(KEY_RECENT_LOGIN_EMAIL, cleanId)
+            .putString(KEY_RECENT_LOGIN_NAME, displayName.trim().take(64))
+            .putString(KEY_RECENT_LOGIN_PROVIDER, provider.trim().take(32))
+            .apply()
+    }
+
+    fun getRecentLoginEmail(context: Context): String =
+        prefs(context).getString(KEY_RECENT_LOGIN_EMAIL, "").orEmpty()
+
+    fun getRecentLoginName(context: Context): String =
+        prefs(context).getString(KEY_RECENT_LOGIN_NAME, "").orEmpty()
+
+    fun getRecentLoginProvider(context: Context): String =
+        prefs(context).getString(KEY_RECENT_LOGIN_PROVIDER, "").orEmpty()
+
+    fun clearRecentLoginIdentity(context: Context) {
+        prefs(context).edit()
+            .remove(KEY_RECENT_LOGIN_EMAIL)
+            .remove(KEY_RECENT_LOGIN_NAME)
+            .remove(KEY_RECENT_LOGIN_PROVIDER)
+            .apply()
     }
 
 }

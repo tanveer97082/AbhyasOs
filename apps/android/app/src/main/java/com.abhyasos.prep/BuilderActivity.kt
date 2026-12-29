@@ -62,8 +62,19 @@ class BuilderActivity : AppCompatActivity() {
     )
 
     override fun onCreate(savedInstanceState: Bundle?) {
+        AppPreferences.applyNightMode(AppPreferences.getThemeMode(this))
         super.onCreate(savedInstanceState)
+        SystemBarInsets.enableEdgeToEdgeForTheme(this)
         setContentView(R.layout.activity_builder)
+        SystemBarInsets.applyContainer(window, findViewById(android.R.id.content), includeIme = true)
+        val pal = com.abhyasos.prep.theme.NativeThemePaletteResolver.resolve(this)
+        SystemBarInsets.applySystemBarColors(
+            window = window,
+            statusBarColor = pal.surfaceBg,
+            navigationBarColor = pal.surfaceBg,
+            lightStatusBars = com.abhyasos.prep.theme.NativeThemePaletteResolver.isLightColorInt(pal.surfaceBg),
+            lightNavigationBars = !pal.isDark
+        )
 
         canvas = findViewById(R.id.builderCanvas)
         outlineList = findViewById(R.id.builderOutlineList)

@@ -11,11 +11,12 @@ import androidx.credentials.ClearCredentialStateRequest
 import androidx.credentials.CredentialManager
 import androidx.credentials.CustomCredential
 import androidx.credentials.GetCredentialRequest
+import androidx.credentials.exceptions.GetCredentialCancellationException
 import androidx.credentials.exceptions.GetCredentialException
+import androidx.credentials.exceptions.NoCredentialException
 import com.google.android.libraries.identity.googleid.GetGoogleIdOption
 import com.google.android.libraries.identity.googleid.GoogleIdTokenCredential
 import com.google.firebase.FirebaseException
-import com.google.firebase.auth.ActionCodeSettings
 import com.google.firebase.auth.EmailAuthProvider
 import com.google.firebase.auth.FirebaseAuth
 import com.google.firebase.auth.FirebaseUser
@@ -252,6 +253,10 @@ object GoogleSignInManager {
             put("hasPassword", providers.contains("password"))
             put("hasPhone", providers.contains("phone") || phoneNumber.isNotBlank())
             put("phoneNumber", phoneNumber)
+            put("recentEmail", AppPreferences.getRecentLoginEmail(context))
+            put("recentName", AppPreferences.getRecentLoginName(context))
+            put("recentProvider", AppPreferences.getRecentLoginProvider(context))
+            put("consentAccepted", AppPreferences.isPolicyConsentAccepted(context))
             if (user != null) {
                 put("uid", user.uid)
                 put("email", user.email)
@@ -392,6 +397,8 @@ object GoogleSignInManager {
                         .putString(AppPreferences.KEY_GOOGLE_DISPLAY_NAME, resolvedName)
                         .putString(AppPreferences.KEY_GOOGLE_PHOTO_URL, "")
                         .apply()
+                    AppPreferences.saveRecentLoginIdentity(context, resolvedEmail, resolvedName, "password")
+                    AppPreferences.setPolicyConsentAccepted(context, true)
                     val idToken = json.optString("idToken").trim()
                     if (idToken.isNotBlank()) {
                         val appCtx = context.applicationContext
@@ -413,18 +420,19 @@ object GoogleSignInManager {
         }
     }
 
-    suspend fun confirmGuardianConsent(
+    suspend fun confirmPolicyConsent(
         activity: ComponentActivity,
         isEnglish: Boolean = true,
     ): Boolean = withContext(Dispatchers.Main) {
+        if (AppPreferences.isPolicyConsentAccepted(activity)) return@withContext true
         if (activity.isFinishing || activity.isDestroyed) return@withContext false
         suspendCancellableCoroutine { cont ->
             val pad = (20 * activity.resources.displayMetrics.density).toInt()
             val check = CheckBox(activity).apply {
                 text = if (isEnglish) {
-                    "I am 18 or older, or I have parent/guardian permission to use cloud sync"
+                    "I agree to the Privacy Policy & Terms of Use"
                 } else {
-                    "मेरी उम्र 18 वर्ष या अधिक है, या मुझे क्लाउड सिंक उपयोग करने के लिए माता-पिता/अभिभावक की अनुमति है"
+                    "मैं गोपनीयता नीति और उपयोग की शर्तों से सहमत हूँ"
                 }
             }
             val box = LinearLayout(activity).apply {
@@ -434,7 +442,7 @@ object GoogleSignInManager {
             }
             var settled = false
             val dialog = MaterialAlertDialogBuilder(activity)
-                .setTitle(if (isEnglish) "Cloud Sync Consent" else "क्लाउड सिंक सहमति")
+                .setTitle(if (isEnglish) "Privacy & Terms" else "गोपनीयता व शर्तें")
                 .setView(box)
                 .setNegativeButton(if (isEnglish) "Cancel" else "रद्द करें") { _, _ ->
                     if (!settled) {
@@ -442,7 +450,8 @@ object GoogleSignInManager {
                         cont.resume(false)
                     }
                 }
-                .setPositiveButton(if (isEnglish) "Continue with Google" else "Google से जारी रखें") { _, _ ->
+                .setPositiveButton(if (isEnglish) "Continue" else "जारी रखें") { _, _ ->
+                    AppPreferences.setPolicyConsentAccepted(activity, true)
                     if (!settled) {
                         settled = true
                         cont.resume(true)
@@ -476,22 +485,7 @@ object GoogleSignInManager {
             )
         }
         val googleIdToken = try {
-            val option = GetGoogleIdOption.Builder()
-                .setFilterByAuthorizedAccounts(false)
-                .setServerClientId(BuildConfig.GOOGLE_OAUTH_CLIENT_ID)
-                .build()
-            val request = GetCredentialRequest.Builder()
-                .addCredentialOption(option)
-                .build()
-            val result = CredentialManager.create(activity).getCredential(activity, request)
-            val credential = result.credential
-            if (credential is CustomCredential &&
-                credential.type == GoogleIdTokenCredential.TYPE_GOOGLE_ID_TOKEN_CREDENTIAL
-            ) {
-                GoogleIdTokenCredential.createFrom(credential.data).idToken
-            } else {
-                throw IllegalStateException("Unexpected credential type: ${credential.type}")
-            }
+            requestGoogleIdToken(activity, filterByAuthorizedAccounts = false, autoSelect = false)
         } catch (ex: CancellationException) {
             throw ex
         } catch (ex: GetCredentialException) {
@@ -501,7 +495,65 @@ object GoogleSignInManager {
             Log.e(TAG, "Google sign-in failed", ex)
             return Result.failure(ex)
         }
+        return exchangeGoogleCredentialToken(activity, googleIdToken)
+    }
 
+    /**
+     * Checks Google accounts saved on this device on app open and surfaces the native
+     * Credential Manager One-Tap chooser (authorized accounts first, then all Google IDs).
+     */
+    suspend fun autoPromptOneTap(activity: ComponentActivity): Result<GoogleUser> {
+        if (!isConfigured() || currentUser(activity) != null) {
+            return Result.failure(IllegalStateException("One-Tap skipped"))
+        }
+        val googleIdToken = try {
+            requestGoogleIdToken(activity, filterByAuthorizedAccounts = true, autoSelect = false)
+        } catch (ex: CancellationException) {
+            throw ex
+        } catch (_: NoCredentialException) {
+            try {
+                requestGoogleIdToken(activity, filterByAuthorizedAccounts = false, autoSelect = false)
+            } catch (ex2: CancellationException) {
+                throw ex2
+            } catch (ex2: Exception) {
+                return Result.failure(ex2)
+            }
+        } catch (ex: GetCredentialCancellationException) {
+            return Result.failure(ex)
+        } catch (ex: Exception) {
+            return Result.failure(ex)
+        }
+        return exchangeGoogleCredentialToken(activity, googleIdToken)
+    }
+
+    private suspend fun requestGoogleIdToken(
+        activity: ComponentActivity,
+        filterByAuthorizedAccounts: Boolean,
+        autoSelect: Boolean,
+    ): String {
+        val option = GetGoogleIdOption.Builder()
+            .setFilterByAuthorizedAccounts(filterByAuthorizedAccounts)
+            .setAutoSelectEnabled(autoSelect)
+            .setServerClientId(BuildConfig.GOOGLE_OAUTH_CLIENT_ID)
+            .build()
+        val request = GetCredentialRequest.Builder()
+            .addCredentialOption(option)
+            .build()
+        val result = CredentialManager.create(activity).getCredential(activity, request)
+        val credential = result.credential
+        return if (credential is CustomCredential &&
+            credential.type == GoogleIdTokenCredential.TYPE_GOOGLE_ID_TOKEN_CREDENTIAL
+        ) {
+            GoogleIdTokenCredential.createFrom(credential.data).idToken
+        } else {
+            throw IllegalStateException("Unexpected credential type: ${credential.type}")
+        }
+    }
+
+    private suspend fun exchangeGoogleCredentialToken(
+        activity: ComponentActivity,
+        googleIdToken: String,
+    ): Result<GoogleUser> {
         return try {
             val user = if (isSdkReady()) {
                 val cred = GoogleAuthProvider.getCredential(googleIdToken, null)
@@ -564,6 +616,17 @@ object GoogleSignInManager {
                 .putString(AppPreferences.KEY_STUDENT_NAME, resolvedName.take(48))
                 .apply()
         }
+        val primaryProvider = fu.providerData
+            .mapNotNull { it.providerId }
+            .firstOrNull { it != "firebase" && it.isNotBlank() }
+            ?: if (resolvedEmail.isNotBlank()) "google.com" else "phone"
+        AppPreferences.saveRecentLoginIdentity(
+            context = context,
+            identifier = resolvedEmail.ifBlank { resolvedPhone },
+            displayName = resolvedName,
+            provider = primaryProvider
+        )
+        AppPreferences.setPolicyConsentAccepted(context, true)
         val idToken = tokenResult.token.orEmpty()
         if (idToken.isNotBlank()) {
             val appCtx = context.applicationContext
@@ -848,68 +911,6 @@ object GoogleSignInManager {
             throw ex
         } catch (ex: Exception) {
             Log.e(TAG, "Unlink provider $providerId failed", ex)
-            Result.failure(IllegalStateException(GoogleSignInRestHelpers.friendlyAuthError(ex)))
-        }
-    }
-
-    suspend fun sendEmailLinkSignIn(context: Context, email: String): Result<Unit> {
-        val cleanEmail = email.trim().lowercase()
-        if (!cleanEmail.contains("@") || !cleanEmail.contains(".")) {
-            return Result.failure(IllegalStateException("Please enter a valid email address."))
-        }
-        if (!isSdkReady()) {
-            return Result.failure(
-                IllegalStateException("Email link login is not configured in this build.")
-            )
-        }
-        return try {
-            val settings = ActionCodeSettings.newBuilder()
-                .setUrl("https://${BuildConfig.FIREBASE_PROJECT_ID}.firebaseapp.com/__/auth/links")
-                .setHandleCodeInApp(true)
-                .setAndroidPackageName("com.abhyasos.prep", true, null)
-                .build()
-            AppPreferences.prefs(context).edit()
-                .putString(AppPreferences.KEY_EMAIL_LINK_EMAIL, cleanEmail)
-                .apply()
-            FirebaseAuth.getInstance().sendSignInLinkToEmail(cleanEmail, settings).await()
-            Result.success(Unit)
-        } catch (ex: CancellationException) {
-            throw ex
-        } catch (ex: Exception) {
-            Log.e(TAG, "Send email link failed", ex)
-            Result.failure(IllegalStateException(GoogleSignInRestHelpers.friendlyAuthError(ex)))
-        }
-    }
-
-    suspend fun completeEmailLinkSignIn(context: Context, linkUrl: String): Result<GoogleUser> {
-        if (!isSdkReady()) {
-            return Result.failure(
-                IllegalStateException("Email link login is not configured in this build.")
-            )
-        }
-        val auth = FirebaseAuth.getInstance()
-        if (!auth.isSignInWithEmailLink(linkUrl)) {
-            return Result.failure(IllegalStateException("This link is not a valid sign-in link."))
-        }
-        val pendingEmail = AppPreferences.prefs(context)
-            .getString(AppPreferences.KEY_EMAIL_LINK_EMAIL, "").orEmpty().trim()
-        if (pendingEmail.isBlank()) {
-            return Result.failure(
-                IllegalStateException("Please request a new sign-in link from inside the app.")
-            )
-        }
-        return try {
-            val fu = auth.signInWithEmailLink(pendingEmail, linkUrl).await().user
-                ?: throw IllegalStateException("Email link sign-in failed.")
-            val user = saveFirebaseSdkSession(context, fu)
-            AppPreferences.prefs(context).edit()
-                .remove(AppPreferences.KEY_EMAIL_LINK_EMAIL)
-                .apply()
-            Result.success(user)
-        } catch (ex: CancellationException) {
-            throw ex
-        } catch (ex: Exception) {
-            Log.e(TAG, "Email link sign-in failed", ex)
             Result.failure(IllegalStateException(GoogleSignInRestHelpers.friendlyAuthError(ex)))
         }
     }

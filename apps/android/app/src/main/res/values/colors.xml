@@ -11,6 +11,8 @@
     <color name="text_secondary_light">#4B5563</color>
 
     <color name="surface_pitch_black">#000000</color>
+    <color name="surface_obsidian_dark">#09090B</color>
+    <color name="panel_obsidian_dark">#111318</color>
 
     <color name="accent_emerald">#059669</color>
     <color name="accent_danger">#DC2626</color>

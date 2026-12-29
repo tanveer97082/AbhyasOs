@@ -1,21 +1,30 @@
 package com.abhyasos.prep
 
 import android.annotation.SuppressLint
+import android.app.Dialog
 import android.content.ComponentCallbacks2
 import android.content.Intent
 import android.graphics.Bitmap
 import android.graphics.Color
+import android.graphics.Typeface
+import android.graphics.drawable.ColorDrawable
 import android.net.Uri
 import android.util.Log
+import android.util.TypedValue
+import android.view.Gravity
 import android.view.View
 import android.view.ViewGroup
+import android.view.Window
+import android.view.WindowManager
 import android.webkit.WebResourceRequest
 import android.webkit.WebResourceResponse
 import android.webkit.WebSettings
 import android.webkit.WebView
 import android.webkit.WebViewClient
 import android.widget.FrameLayout
+import android.widget.LinearLayout
 import android.widget.TextView
+import androidx.core.view.WindowCompat
 import androidx.lifecycle.lifecycleScope
 import androidx.webkit.WebSettingsCompat
 import androidx.webkit.WebViewFeature
@@ -107,10 +116,24 @@ internal fun MainActivity.isAllowedLocalWebViewUrl(rawUrl: String): Boolean {
     if (parsed.port != -1 || !parsed.userInfo.isNullOrEmpty()) return false
     val uriPath = parsed.path ?: return false
     if (uriPath.contains("..") || uriPath.contains("\\")) return false
-    if (parsed.host.equals(APP_ASSETS_HOST, ignoreCase = true)) {
-        return uriPath == "/assets/" || uriPath.startsWith("/assets/")
+    return parsed.host.equals(APP_ASSETS_HOST, ignoreCase = true) &&
+        (uriPath == "/assets/" || uriPath.startsWith("/assets/"))
+}
+
+
+private fun MainActivity.isAllowedPortalWebModalUrl(rawUrl: String): Boolean {
+    if (isAllowedLocalWebViewUrl(rawUrl)) return true
+    val decoded = runCatching { Uri.decode(rawUrl) }.getOrDefault(rawUrl)
+    if (rawUrl.contains("..") || rawUrl.contains("\\") || rawUrl.contains("\u0000") ||
+        decoded.contains("..") || decoded.contains("\\") || decoded.contains("\u0000")
+    ) {
+        return false
     }
-    // Allow exact first-party portal routes on the backend host (never /uploads/* or arbitrary paths).
+    val parsed = runCatching { Uri.parse(rawUrl) }.getOrNull() ?: return false
+    if (!parsed.scheme.equals("https", ignoreCase = true)) return false
+    if (parsed.port != -1 || !parsed.userInfo.isNullOrEmpty()) return false
+    val uriPath = parsed.path ?: return false
+    if (uriPath.contains("..") || uriPath.contains("\\")) return false
     if (parsed.host.equals("abhyasos.dpdns.org", ignoreCase = true)) {
         val normalizedPath = if (uriPath.length > 1) uriPath.trimEnd('/') else uriPath
         return normalizedPath in ALLOWED_PHP_PORTAL_PATHS
@@ -281,7 +304,7 @@ private fun MainActivity.shouldInterceptSafeWebViewRequest(
     }
     if (request.isForMainFrame != true &&
         view != null &&
-        view === dashboardWebView &&
+        view === portalModalWebView &&
         isAllowedPortalSubresourceUrl(rawUrl)
     ) {
         return null
@@ -290,10 +313,14 @@ private fun MainActivity.shouldInterceptSafeWebViewRequest(
 }
 
 
-private fun MainActivity.handleSafeWebViewOverride(request: WebResourceRequest?): Boolean {
+private fun MainActivity.handleSafeWebViewOverride(
+    request: WebResourceRequest?,
+    allowPortalWebModal: Boolean = false
+): Boolean {
     val rawUrl = request?.url?.toString()?.trim().orEmpty()
     if (rawUrl.isEmpty()) return true
-    if (isAllowedLocalWebViewUrl(rawUrl)) return false
+    val allowedInFrame = if (allowPortalWebModal) isAllowedPortalWebModalUrl(rawUrl) else isAllowedLocalWebViewUrl(rawUrl)
+    if (allowedInFrame) return false
     val parsed = runCatching { Uri.parse(rawUrl) }.getOrNull()
     if (parsed?.host.equals(APP_ASSETS_HOST, ignoreCase = true)) {
         // Never forward malformed internal appassets URLs to external apps.
@@ -363,26 +390,9 @@ internal fun MainActivity.ensureDashboardWebView(): WebView? {
             dashboardWebViewReady = true
             updateBackCallbackState()
             pushNativeStateToWebView(view)
-            val pendingAuthPayload = pendingEmailLinkAuthPayload
-            val pendingLinkUrl = pendingEmailLinkUrl
-            if (pendingAuthPayload != null || pendingLinkUrl != null) {
-                pendingEmailLinkAuthPayload = null
-                pendingEmailLinkUrl = null
-                val script = buildString {
-                    if (pendingAuthPayload != null) {
-                        append("if (window.onNativeGoogleAuthResult) window.onNativeGoogleAuthResult(")
-                        append(JSONObject.quote(pendingAuthPayload))
-                        append("); ")
-                    }
-                    if (pendingLinkUrl != null) {
-                        append("if (typeof window.completeEmailLinkSignIn === 'function') window.completeEmailLinkSignIn(")
-                        append(JSONObject.quote(pendingLinkUrl))
-                        append(");")
-                    }
-                }
-                if (script.isNotBlank()) {
-                    view?.evaluateJavascript(script, null)
-                }
+            if (pendingOpenSyllabusInDashboard) {
+                pendingOpenSyllabusInDashboard = false
+                view?.evaluateJavascript("if (window.openPortalSyllabusModal) window.openPortalSyllabusModal();", null)
             }
         }
 
@@ -518,6 +528,13 @@ internal fun MainActivity.ensureRevisionWebView(): WebView? {
                 pendingOpenFormulaSheet = false
                 view?.evaluateJavascript(
                     "if (typeof window.openFormulaPocketSheet === 'function') window.openFormulaPocketSheet();",
+                    null
+                )
+            }
+            if (pendingOpenFlashcardsInRevision) {
+                pendingOpenFlashcardsInRevision = false
+                view?.evaluateJavascript(
+                    "if (typeof window.openPortalFlashcards === 'function') window.openPortalFlashcards();",
                     null
                 )
             }
@@ -954,4 +971,154 @@ internal fun MainActivity.pushAiModelStatusToWebViews() {
         dispatchNativeBridgeEvent("AI_DOWNLOAD_PROGRESS", statusJson)
         inAppTutorBadge?.text = OfflineAiTutorEngine.getStatus(this).statusLabel
     }
+}
+
+
+internal fun MainActivity.openPortalWebModal(path: String, title: String) {
+    val hostActivity = this
+    if (isFinishing || isDestroyed) return
+    val normalizedPath = path.trim().let { if (it.startsWith("/")) it else "/$it" }
+    val cleanBasePath = normalizedPath.substringBefore('?')
+    if (cleanBasePath !in ALLOWED_PHP_PORTAL_PATHS) return
+
+    portalModalDialog?.takeIf { it.isShowing }?.dismiss()
+
+    val themeKey = when (AppPreferences.getResolvedThemeKey(this)) {
+        "abhyas-dark", "amoled", "forest", "high-contrast" -> "dark"
+        "abhyas-light", "light" -> "light"
+        "navy" -> "midnight"
+        else -> AppPreferences.getResolvedThemeKey(this)
+    }
+    val langCode = if (printState.studyMedium == StudyMedium.ENGLISH) "en" else "hi"
+    val separator = if ('?' in normalizedPath) "&" else "?"
+    val targetUrl = "${AdminPanelManager.PHP_BASE_URL}$normalizedPath${separator}app_embed=1&theme=${Uri.encode(themeKey)}&lang=${Uri.encode(langCode)}"
+
+    val pal = resolveNativeThemePalette()
+    val isLightBar = isLightColorInt(pal.topBarBg)
+    val barInk = if (isLightBar) pal.primaryInk else Color.WHITE
+    val dp = resources.displayMetrics.density
+
+    val dialog = Dialog(this, android.R.style.Theme_NoTitleBar)
+    dialog.requestWindowFeature(Window.FEATURE_NO_TITLE)
+
+    val root = LinearLayout(this).apply {
+        orientation = LinearLayout.VERTICAL
+        setBackgroundColor(pal.surfaceBg)
+        layoutParams = ViewGroup.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT)
+    }
+
+    val header = LinearLayout(this).apply {
+        orientation = LinearLayout.HORIZONTAL
+        gravity = Gravity.CENTER_VERTICAL
+        setBackgroundColor(pal.topBarBg)
+        setPadding((6 * dp).roundToInt(), 0, (10 * dp).roundToInt(), 0)
+        layoutParams = LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, (54 * dp).roundToInt())
+    }
+    val btnBack = TextView(this).apply {
+        text = "←"
+        setTextColor(barInk)
+        setTextSize(TypedValue.COMPLEX_UNIT_SP, 20f)
+        setTypeface(null, Typeface.BOLD)
+        gravity = Gravity.CENTER
+        layoutParams = LinearLayout.LayoutParams((44 * dp).roundToInt(), (44 * dp).roundToInt())
+    }
+    val titleTv = TextView(this).apply {
+        text = title
+        setTextColor(barInk)
+        setTextSize(TypedValue.COMPLEX_UNIT_SP, 15.5f)
+        setTypeface(null, Typeface.BOLD)
+        maxLines = 1
+        ellipsize = android.text.TextUtils.TruncateAt.END
+        layoutParams = LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f).apply {
+            marginStart = (4 * dp).roundToInt()
+            marginEnd = (8 * dp).roundToInt()
+        }
+    }
+    val btnClose = TextView(this).apply {
+        text = "✕"
+        setTextColor(barInk)
+        setTextSize(TypedValue.COMPLEX_UNIT_SP, 17f)
+        gravity = Gravity.CENTER
+        layoutParams = LinearLayout.LayoutParams((40 * dp).roundToInt(), (44 * dp).roundToInt())
+    }
+    header.addView(btnBack)
+    header.addView(titleTv)
+    header.addView(btnClose)
+    root.addView(header)
+
+    val divider = View(this).apply {
+        setBackgroundColor(pal.borderColor)
+        layoutParams = LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, (1 * dp).roundToInt().coerceAtLeast(1))
+    }
+    root.addView(divider)
+
+    val wvContainer = FrameLayout(this).apply {
+        setBackgroundColor(pal.surfaceBg)
+        layoutParams = LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, 0, 1f)
+    }
+    val wv = WebView(this).apply {
+        layoutParams = FrameLayout.LayoutParams(FrameLayout.LayoutParams.MATCH_PARENT, FrameLayout.LayoutParams.MATCH_PARENT)
+    }
+    setupCommonWebView(wv, allowZoom = false, isNotesReader = false)
+    wv.webViewClient = object : WebViewClient() {
+        override fun shouldOverrideUrlLoading(view: WebView?, request: WebResourceRequest?): Boolean =
+            handleSafeWebViewOverride(request, allowPortalWebModal = true)
+
+        override fun shouldInterceptRequest(view: WebView?, request: WebResourceRequest?): WebResourceResponse? {
+            val reqUrl = request?.url?.toString()?.trim().orEmpty()
+            if (reqUrl.isNotEmpty() && reqUrl != "about:blank" && isAllowedPortalWebModalUrl(reqUrl)) {
+                return null
+            }
+            return shouldInterceptSafeWebViewRequest(view, request)
+        }
+
+        override fun onRenderProcessGone(view: WebView?, detail: android.webkit.RenderProcessGoneDetail?): Boolean {
+            releaseWebView(view)
+            if (portalModalWebView === view) portalModalWebView = null
+            dialog.dismiss()
+            return true
+        }
+    }
+    wvContainer.addView(wv)
+    root.addView(wvContainer)
+
+    btnBack.setOnClickListener {
+        if (wv.canGoBack()) wv.goBack() else dialog.dismiss()
+    }
+    btnClose.setOnClickListener { dialog.dismiss() }
+
+    dialog.setContentView(root)
+    dialog.window?.apply {
+        setLayout(WindowManager.LayoutParams.MATCH_PARENT, WindowManager.LayoutParams.MATCH_PARENT)
+        setBackgroundDrawable(ColorDrawable(pal.surfaceBg))
+        WindowCompat.setDecorFitsSystemWindows(this, false)
+        SystemBarInsets.apply(
+            window = this,
+            root = root,
+            header = header,
+            bottomInsetView = wvContainer,
+            applyImeToBottomView = true
+        )
+        SystemBarInsets.applySystemBarColors(
+            window = this,
+            statusBarColor = pal.topBarBg,
+            navigationBarColor = pal.surfaceBg,
+            lightStatusBars = isLightBar,
+            lightNavigationBars = !pal.isDark
+        )
+    }
+    dialog.setOnDismissListener {
+        if (portalModalWebView === wv) {
+            releaseWebView(wv)
+            portalModalWebView = null
+        }
+        if (portalModalDialog === dialog) portalModalDialog = null
+        updateBackCallbackState()
+    }
+
+    portalModalWebView = wv
+    portalModalDialog = dialog
+    updateBackCallbackState()
+    dialog.show()
+    wv.loadUrl(targetUrl)
 }

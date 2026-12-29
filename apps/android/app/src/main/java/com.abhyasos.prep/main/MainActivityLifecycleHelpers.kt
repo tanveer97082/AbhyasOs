@@ -81,53 +81,6 @@ internal fun MainActivity.handleEbookDownloadComplete(intent: Intent?) {
     }
 }
 
-internal fun MainActivity.tryCompleteEmailLinkIntent(intent: Intent?) {
-    val data = intent?.data ?: return
-    val url = data.toString()
-    if (!url.contains("mode=signIn") && !url.contains("oobCode=")) return
-    lifecycleScope.launch {
-        val result = GoogleSignInManager.completeEmailLinkSignIn(this@tryCompleteEmailLinkIntent, url)
-        val obj = runCatching { JSONObject(GoogleSignInManager.authStateJson(this@tryCompleteEmailLinkIntent)) }
-            .getOrDefault(JSONObject())
-        if (result.isSuccess) {
-            refreshGoogleAuthTopBarChip()
-            pushNativeStateToWebViews()
-            val payload = obj.toString()
-            if (dashboardWebViewReady) {
-                broadcastJsEvent(
-                    "if (window.onNativeGoogleAuthResult) " +
-                        "window.onNativeGoogleAuthResult(${JSONObject.quote(payload)}); " +
-                        "if (typeof window.completeEmailLinkSignIn === 'function') " +
-                        "window.completeEmailLinkSignIn(${JSONObject.quote(url)});"
-                )
-            } else {
-                pendingEmailLinkAuthPayload = payload
-                pendingEmailLinkUrl = url
-            }
-            showActionError("Signed in! Welcome back.")
-            switchTab(R.id.nav_dashboard)
-        } else {
-            val errMsg = result.exceptionOrNull()?.message ?: "Email sign-in link could not be completed."
-            obj.put("error", errMsg)
-            obj.put("emailLinkUrl", url)
-            val payload = obj.toString()
-            if (dashboardWebViewReady) {
-                broadcastJsEvent(
-                    "if (window.onNativeGoogleAuthResult) " +
-                        "window.onNativeGoogleAuthResult(${JSONObject.quote(payload)}); " +
-                        "if (typeof window.completeEmailLinkSignIn === 'function') " +
-                        "window.completeEmailLinkSignIn(${JSONObject.quote(url)});"
-                )
-            } else {
-                pendingEmailLinkAuthPayload = payload
-                pendingEmailLinkUrl = url
-            }
-            showActionError(errMsg)
-            switchTab(R.id.nav_dashboard)
-        }
-    }
-}
-
 internal fun MainActivity.loadInitialStudyDataAsync(launchIntent: Intent?) {
     lifecycleScope.launch {
         try {
@@ -204,6 +157,8 @@ internal fun MainActivity.cleanupMainActivityResources() {
     closeActivePdfRendererSession()
     runCatching { activeInAppPdfDialog?.dismiss() }
     activeInAppPdfDialog = null
+    runCatching { portalModalDialog?.dismiss() }
+    portalModalDialog = null
     OfflineTtsManager.stop()
     runCatching { PdfExportHelper.shutdownIoExecutor() }
     tempPrintWebView = null
@@ -212,11 +167,13 @@ internal fun MainActivity.cleanupMainActivityResources() {
         revisionWebView,
         testsWebView,
         notesWebView,
+        portalModalWebView,
     ).forEach { wv -> releaseWebView(wv) }
     dashboardWebView = null
     revisionWebView = null
     testsWebView = null
     notesWebView = null
+    portalModalWebView = null
 }
 
 internal fun MainActivity.handleMainOnResume() {

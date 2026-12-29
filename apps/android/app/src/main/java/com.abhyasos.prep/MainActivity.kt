@@ -1,6 +1,5 @@
 package com.abhyasos.prep
 
-import android.annotation.SuppressLint
 import android.app.Dialog
 import android.app.NotificationManager
 import android.content.BroadcastReceiver
@@ -140,6 +139,8 @@ class MainActivity : AppCompatActivity() {
     internal var pendingTestLaunchPayload: String? = null
     internal var pendingRevisionContext: Pair<String, Int>? = null
     internal var pendingOpenFormulaSheet: Boolean = false
+    internal var pendingOpenFlashcardsInRevision: Boolean = false
+    internal var pendingOpenSyllabusInDashboard: Boolean = false
     internal var testsWebViewReady: Boolean = false
     internal var isDirectExamFromDashboard: Boolean = false
     internal var revisionWebViewReady: Boolean = false
@@ -175,6 +176,8 @@ class MainActivity : AppCompatActivity() {
     internal var revisionWebView: WebView? = null
     internal var testsWebView: WebView? = null
     internal var tempPrintWebView: WebView? = null
+    internal var portalModalDialog: Dialog? = null
+    internal var portalModalWebView: WebView? = null
     internal var pendingInstallApkFile: File? = null
     internal var pendingOcrPhotoUri: Uri? = null
     internal var pendingOcrCallbackId: String = ""
@@ -189,8 +192,9 @@ class MainActivity : AppCompatActivity() {
     internal var inAppTutorBadge: TextView? = null
     internal var navDrawerDialog: Dialog? = null
     internal var screenCropDialog: Dialog? = null
-    internal var pendingEmailLinkAuthPayload: String? = null
-    internal var pendingEmailLinkUrl: String? = null
+    internal var isPreLoginGateActive: Boolean = false
+    internal var isPortalGuestMode: Boolean = false
+    internal var autoOneTapAttemptedThisSession: Boolean = false
 
     internal fun visibleSubjectSummaries(): List<SubjectSummaryModel> {
         return subjectSummaries.filter { AppPreferences.isSubjectEnabled(this, it.id) }
@@ -304,7 +308,6 @@ class MainActivity : AppCompatActivity() {
         if (intent.action == ACTION_SELECT_SCREEN_AREA) {
             binding.root.post { showScreenAreaCropOverlay() }
         }
-        tryCompleteEmailLinkIntent(intent)
         if (intent.getBooleanExtra("open_notices_drawer", false)) {
             intent.removeExtra("open_notices_drawer")
             binding.root.post { showOfficialBsebNoticesDrawer() }
@@ -351,6 +354,8 @@ class MainActivity : AppCompatActivity() {
         activeLanguageSubject = AppPreferences.getActiveLanguageSubject(this)
         appliedOtaBundleVersion = AppPreferences.getOtaBundleVersion(this)
 
+        isPreLoginGateActive = GoogleSignInManager.isConfigured() && GoogleSignInManager.currentUser(this) == null
+        isPortalGuestMode = false
         runUiSafely("Initialize WebView") { configureWebViews() }
         setupTopBar()
         setupNotesNavigationAndUtilities()
@@ -363,11 +368,10 @@ class MainActivity : AppCompatActivity() {
         switchTab(R.id.nav_dashboard)
         runUiSafely("Load dashboard portal") { loadDashboardPortal() }
         runUiSafely("Apply app theme") { applyLiveThemeToUi() }
-        if (intent?.getBooleanExtra("open_notices_drawer", false) == true) {
+        if (!isPreLoginGateActive && intent?.getBooleanExtra("open_notices_drawer", false) == true) {
             intent.removeExtra("open_notices_drawer")
             binding.root.post { showOfficialBsebNoticesDrawer() }
         }
-        tryCompleteEmailLinkIntent(intent)
         loadInitialStudyDataAsync(intent)
     }
 
@@ -447,7 +451,13 @@ class MainActivity : AppCompatActivity() {
 
     override fun onConfigurationChanged(newConfig: Configuration) {
         super.onConfigurationChanged(newConfig)
-        runUiSafely("Refresh app theme") { applyLiveThemeToUi() }
+        runUiSafely("Refresh app theme") {
+            SystemBarInsets.applyDisplayCutoutMode(window)
+            if (isBindingInitialized()) {
+                androidx.core.view.ViewCompat.requestApplyInsets(binding.rootContainer)
+            }
+            applyLiveThemeToUi()
+        }
     }
 
     internal fun logRedactedWebError(message: String?, stackTrace: String?) {
@@ -1126,22 +1136,19 @@ class MainActivity : AppCompatActivity() {
             runOnUiThread { if (!isFinishing && !isDestroyed) refreshTopBarTargetBadge(done, total) }
         }
 
-        @SuppressLint("SetTextI18n")
         @JavascriptInterface
         fun updateTopBarStreakBadge(days: Int) {
             if (!isTrustedBridgeWebViewSync(hostWebView)) return
             runOnUiThread {
-                if (!isFinishing && !isDestroyed) binding.topAppBar.btnTopBarStreak.text = "🔥 ${days.coerceAtLeast(1)}d"
+                if (!isFinishing && !isDestroyed) refreshTopBarStreakBadgeValue(days)
             }
         }
 
-        @SuppressLint("SetTextI18n")
         @JavascriptInterface
         fun updateTopBarXpBadge(totalXp: Int) {
             if (!isTrustedBridgeWebViewSync(hostWebView)) return
-            val cleanXp = totalXp.coerceAtLeast(0)
             runOnUiThread {
-                if (!isFinishing && !isDestroyed) binding.topAppBar.btnTopBarXp.text = "⭐ $cleanXp XP"
+                if (!isFinishing && !isDestroyed) refreshTopBarXpBadge(totalXp)
             }
         }
 
@@ -1346,11 +1353,45 @@ class MainActivity : AppCompatActivity() {
         }
 
         @JavascriptInterface
-        fun requestEmailLinkSignIn(email: String?) {
+        fun setPreLoginGateActive(active: Boolean) {
+            runOnUiThread {
+                if (isTrustedBridgeWebViewSync(hostWebView)) {
+                    bridgeSetPreLoginGateActive(active)
+                }
+            }
+        }
+
+        @JavascriptInterface
+        fun setGuestModeActive(active: Boolean) {
+            runOnUiThread {
+                if (isTrustedBridgeWebViewSync(hostWebView)) {
+                    bridgeSetGuestModeActive(active)
+                }
+            }
+        }
+
+        @JavascriptInterface
+        fun triggerAutoGoogleOneTap() {
             runOnUiThread {
                 if (isTrustedBridgeWebView(hostWebView)) {
-                    bridgeRequestEmailLinkSignIn(email)
+                    bridgeTriggerAutoGoogleOneTap()
                 }
+            }
+        }
+
+        @JavascriptInterface
+        fun dismissRecentLoginHint() {
+            runOnUiThread {
+                if (isTrustedBridgeWebView(hostWebView)) {
+                    bridgeDismissRecentLoginHint()
+                }
+            }
+        }
+
+        @JavascriptInterface
+        fun setPolicyConsentAccepted(accepted: Boolean) {
+            if (isTrustedBridgeWebViewSync(hostWebView)) {
+                bridgeSetPolicyConsentAccepted(accepted)
             }
         }
 

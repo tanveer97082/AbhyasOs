@@ -184,4 +184,39 @@ class Level3ReadinessTest {
         assertEquals(0, minX)
         assertEquals(48, minY)
     }
+
+    @Test
+    fun circularTopBarBadgesCutoutThemesAndDashboardIsolation() {
+        val topBarXml = readAppFile("src/main/res/layout/include_main_top_bar.xml")
+        listOf("btnTopBarTarget", "btnTopBarStreak", "btnTopBarXp", "btnTopBarLeaderboard").forEach { id ->
+            val block = topBarXml.substringAfter("android:id=\"@+id/$id\"").substringBefore("/>")
+            assertTrue("$id must use 44dp width", block.contains("android:layout_width=\"44dp\""))
+            assertTrue("$id must use 48dp touch height", block.contains("android:layout_height=\"48dp\""))
+            assertTrue("$id must use 1dp horizontal inset for 42dp visual width", block.contains("android:insetLeft=\"1dp\"") && block.contains("android:insetRight=\"1dp\""))
+            assertTrue("$id must use 3dp vertical inset for 42dp visual height", block.contains("android:insetTop=\"3dp\"") && block.contains("android:insetBottom=\"3dp\""))
+            assertTrue("$id must use 21dp cornerRadius for 42dp circle", block.contains("app:cornerRadius=\"21dp\""))
+        }
+
+        val dayTheme = readAppFile("src/main/res/values/themes.xml")
+        val nightTheme = readAppFile("src/main/res/values-night/themes.xml")
+        val v30Theme = readAppFile("src/main/res/values-v30/themes.xml")
+        listOf("day" to dayTheme, "night" to nightTheme).forEach { (label, xml) ->
+            assertTrue("$label theme must set transparent statusBarColor", xml.contains("android:statusBarColor\">@android:color/transparent"))
+            assertTrue("$label theme must set windowLayoutInDisplayCutoutMode", xml.contains("windowLayoutInDisplayCutoutMode"))
+        }
+        assertTrue("API 30+ theme must use always cutout mode", v30Theme.contains(">always<"))
+
+        val navDrawer = readAppFile("src/main/java/com.abhyasos.prep/main/MainActivityNavDrawer.kt")
+        val webViewKt = readAppFile("src/main/java/com.abhyasos.prep/main/MainActivityWebView.kt")
+        val communityHtml = readAppFile("src/main/assets/portal/community.html")
+        val builderKt = readAppFile("src/main/java/com.abhyasos.prep/BuilderActivity.kt")
+        val previewKt = readAppFile("src/main/java/com.abhyasos.prep/ThemePreviewActivity.kt")
+        assertFalse("Nav drawer must not hijack dashboardWebView with openPortalPath", navDrawer.contains("fun openPortalPath("))
+        assertTrue("Nav drawer must use openPortalWebModal for web portal tools", navDrawer.contains("openPortalWebModal(\"/team\""))
+        assertTrue("WebView must isolate primary tabs from remote URLs", webViewKt.contains("private fun MainActivity.isAllowedPortalWebModalUrl"))
+        assertTrue("community.html must support syncFromNative", communityHtml.contains("window.syncFromNative"))
+        assertFalse("community.html must not call blocking alert()", communityHtml.contains("alert("))
+        assertTrue("BuilderActivity must enable edge-to-edge", builderKt.contains("SystemBarInsets.enableEdgeToEdgeForTheme(this)"))
+        assertTrue("ThemePreviewActivity must enable edge-to-edge", previewKt.contains("SystemBarInsets.enableEdgeToEdgeForTheme(this)"))
+    }
 }

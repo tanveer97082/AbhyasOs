@@ -20,6 +20,7 @@ import kotlin.math.roundToInt
 
 
 internal fun MainActivity.openSettingsScreen() {
+    if (isPreLoginGateActive) return
     startActivity(Intent(this, SettingsActivity::class.java))
 }
 
@@ -113,14 +114,16 @@ internal fun MainActivity.applyLiveThemeToUi(pushToWebViews: Boolean = true) {
     binding.topAppBar.root.setBackgroundColor(topBarBg)
     binding.topAppBar.btnOpenNavDrawer.setTextColor(topBarInk)
     binding.topAppBar.tvTopBarTitle.setTextColor(topBarInk)
-    listOf(binding.topAppBar.btnTopBarTarget, binding.topAppBar.btnTopBarStreak, binding.topAppBar.btnTopBarLeaderboard, binding.topAppBar.btnTopBarGoogleAuth).forEach { chip ->
+    listOf(binding.topAppBar.btnTopBarTarget, binding.topAppBar.btnTopBarStreak, binding.topAppBar.btnTopBarGoogleAuth).forEach { chip ->
         chip.backgroundTintList = ColorStateList.valueOf(chipBg)
         chip.setTextColor(topBarInk)
         chip.strokeColor = ColorStateList.valueOf(chipBorder)
     }
-    binding.topAppBar.btnTopBarXp.backgroundTintList = ColorStateList.valueOf(xpBg)
-    binding.topAppBar.btnTopBarXp.setTextColor(xpInk)
-    binding.topAppBar.btnTopBarXp.strokeColor = ColorStateList.valueOf(xpBorder)
+    listOf(binding.topAppBar.btnTopBarXp, binding.topAppBar.btnTopBarLeaderboard).forEach { chip ->
+        chip.backgroundTintList = ColorStateList.valueOf(xpBg)
+        chip.setTextColor(xpInk)
+        chip.strokeColor = ColorStateList.valueOf(xpBorder)
+    }
 
     binding.rootContainer.setBackgroundColor(surfaceBg)
 
@@ -231,10 +234,6 @@ internal fun MainActivity.applyLiveThemeToUi(pushToWebViews: Boolean = true) {
         if (activeEbookSubjectId != null) renderEbooksChaptersSubpage()
         else renderEbooksSubjectsLanding()
     }
-    updateBookmarkButtonUi()
-    updateCompleteChapterButtonUi()
-    updateTopBarVisibility()
-
     binding.bottomNav.setBackgroundColor(panelBg)
     val navIconColors = ColorStateList(
         arrayOf(intArrayOf(android.R.attr.state_checked), intArrayOf()),
@@ -243,18 +242,9 @@ internal fun MainActivity.applyLiveThemeToUi(pushToWebViews: Boolean = true) {
     binding.bottomNav.itemIconTintList = navIconColors
     binding.bottomNav.itemTextColor = navIconColors
 
-    // Instant system bars synchronization across all themes (Android 15/16-safe)
-    if (liveExamStatusBarOverride == null) {
-        val bottomNavVisible = binding.bottomNav.visibility == View.VISIBLE
-        val navBg = if (bottomNavVisible) panelBg else surfaceBg
-        SystemBarInsets.applySystemBarColors(
-            window = window,
-            statusBarColor = topBarBg,
-            navigationBarColor = navBg,
-            lightStatusBars = isLightTopBar,
-            lightNavigationBars = isLightColorInt(navBg)
-        )
-    }
+    updateBookmarkButtonUi()
+    updateCompleteChapterButtonUi()
+    updateTopBarVisibility()
 
     val portalZoom = (AppPreferences.getUiScale(this) * 100f).toInt().coerceIn(85, 130)
     listOfNotNull(dashboardWebView, revisionWebView, testsWebView).forEach { wv ->
@@ -341,15 +331,16 @@ internal fun MainActivity.isStudentChromeVisible(): Boolean {
 
 
 internal fun MainActivity.updateTopBarVisibility() {
+    val preLoginLocked = isPreLoginGateActive && portalStudentChromeOverride == null
     val studentChrome = isStudentChromeVisible()
-    val showTopBar = activeTabId == R.id.nav_dashboard && !isFullScreenReading && !isExamModeActive
+    val showTopBar = !preLoginLocked && activeTabId == R.id.nav_dashboard && !isFullScreenReading && !isExamModeActive
     binding.topAppBar.root.visibility = if (showTopBar) View.VISIBLE else View.GONE
     val studentBadgesVis = if (showTopBar && studentChrome) View.VISIBLE else View.GONE
     binding.topAppBar.btnTopBarTarget.visibility = studentBadgesVis
     binding.topAppBar.btnTopBarStreak.visibility = studentBadgesVis
     binding.topAppBar.btnTopBarXp.visibility = studentBadgesVis
     binding.topAppBar.btnTopBarLeaderboard.visibility = studentBadgesVis
-    binding.bottomNav.visibility = if (isExamModeActive || isFullScreenReading || !studentChrome) View.GONE else View.VISIBLE
+    binding.bottomNav.visibility = if (preLoginLocked || isExamModeActive || isFullScreenReading || !studentChrome) View.GONE else View.VISIBLE
     val minExamTopPad = if (isExamModeActive) (8 * resources.displayMetrics.density).roundToInt() else 0
     val topPad = if (showTopBar) 0 else maxOf(lastStatusBarTopInset, minExamTopPad)
     val bottomNavVisible = binding.bottomNav.visibility == View.VISIBLE
@@ -414,7 +405,26 @@ internal fun MainActivity.setupBottomNavigation() {
     binding.bottomNav.isItemActiveIndicatorEnabled = false
     binding.bottomNav.selectedItemId = R.id.nav_dashboard
     binding.bottomNav.setOnItemSelectedListener { item ->
-        if (isProgrammaticTabSelect || item.itemId == activeTabId) return@setOnItemSelectedListener true
+        if (isProgrammaticTabSelect) return@setOnItemSelectedListener true
+        if (item.itemId == activeTabId) {
+            if (item.itemId == R.id.nav_dashboard) {
+                val currentUri = dashboardWebView?.url?.let { runCatching { Uri.parse(it) }.getOrNull() }
+                val onDashboardAsset = currentUri?.host.equals(APP_ASSETS_HOST, ignoreCase = true) &&
+                    currentUri?.path == "/assets/exam_portal.html" &&
+                    currentUri.query?.contains("mode=dashboard") == true
+                if (!onDashboardAsset) {
+                    dashboardPortalLoaded = false
+                    dashboardWebViewReady = false
+                    loadDashboardPortal()
+                } else if (dashboardWebViewReady) {
+                    dashboardWebView?.evaluateJavascript(
+                        "if (window.closeAllPortalModals) window.closeAllPortalModals(); if (window.refreshDashboard) window.refreshDashboard();",
+                        null
+                    )
+                }
+            }
+            return@setOnItemSelectedListener true
+        }
         try {
             switchTab(item.itemId)
             true
@@ -446,7 +456,8 @@ internal fun MainActivity.activeTabWebViewForBack(): WebView? = when (activeTabI
 internal fun MainActivity.shouldInterceptBackPress(): Boolean {
     if (isExamModeActive || isExamLockActive || isFullScreenReading) return true
     if (isBindingInitialized() && binding.notesReaderStage.chapterSearchBar.visibility == View.VISIBLE) return true
-    if (navDrawerDialog?.isShowing == true ||
+    if (portalModalDialog?.isShowing == true ||
+        navDrawerDialog?.isShowing == true ||
         screenCropDialog?.isShowing == true ||
         inAppTutorDialog?.isShowing == true ||
         activeStudioDialog?.isShowing == true ||
@@ -472,6 +483,15 @@ internal fun MainActivity.setupBackHandler() {
         override fun handleOnBackPressed() {
             val activeWebView = activeTabWebViewForBack()
             when {
+                portalModalDialog?.isShowing == true -> {
+                    val modalWv = portalModalWebView
+                    if (modalWv != null && modalWv.canGoBack()) {
+                        modalWv.goBack()
+                    } else {
+                        portalModalDialog?.dismiss()
+                    }
+                    updateBackCallbackState()
+                }
                 navDrawerDialog?.isShowing == true -> {
                     navDrawerDialog?.dismiss()
                     updateBackCallbackState()
@@ -576,7 +596,8 @@ internal fun MainActivity.switchTab(tabId: Int) {
         R.id.nav_dashboard -> {
             val currentUri = dashboardWebView?.url?.let { runCatching { Uri.parse(it) }.getOrNull() }
             val onDashboardAsset = currentUri?.host.equals(APP_ASSETS_HOST, ignoreCase = true) &&
-                !(currentUri?.path?.endsWith("/community.html", ignoreCase = true) == true)
+                currentUri?.path == "/assets/exam_portal.html" &&
+                currentUri.query?.contains("mode=dashboard") == true
             if (dashboardWebView != null && !onDashboardAsset) {
                 dashboardPortalLoaded = false
                 dashboardWebViewReady = false
@@ -622,7 +643,12 @@ internal fun MainActivity.switchTab(tabId: Int) {
         R.id.nav_revision -> {
             loadRevisionPortal()
             if (revisionWebViewReady) {
-                revisionWebView?.evaluateJavascript("if (window.refreshDashboard) window.refreshDashboard();", null)
+                if (pendingOpenFlashcardsInRevision) {
+                    pendingOpenFlashcardsInRevision = false
+                    revisionWebView?.evaluateJavascript("if (window.openPortalFlashcards) window.openPortalFlashcards();", null)
+                } else {
+                    revisionWebView?.evaluateJavascript("if (window.refreshDashboard) window.refreshDashboard();", null)
+                }
             }
         }
         R.id.nav_tests -> loadTestsPortal()

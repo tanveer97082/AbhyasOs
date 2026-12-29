@@ -111,6 +111,7 @@ internal fun MainActivity.resolveNoticeDrawerPalette(): IntArray {
 
 @SuppressLint("SetTextI18n")
 internal fun MainActivity.showOfficialBsebNoticesDrawer() {
+    if (isPreLoginGateActive) return
     val hostActivity = this
     val isEn = printState.studyMedium == StudyMedium.ENGLISH
     val pal = resolveNoticeDrawerPalette()

@@ -10,6 +10,7 @@ import android.graphics.Paint
 import android.graphics.Rect
 import android.graphics.RectF
 import android.graphics.Typeface
+import android.graphics.drawable.ColorDrawable
 import android.graphics.drawable.GradientDrawable
 import android.graphics.pdf.PdfRenderer
 import android.os.ParcelFileDescriptor
@@ -23,6 +24,8 @@ import android.view.Gravity
 import android.view.MotionEvent
 import android.view.View
 import android.view.ViewGroup
+import android.view.Window
+import android.view.WindowManager
 import android.widget.EditText
 import android.widget.FrameLayout
 import android.widget.HorizontalScrollView
@@ -33,6 +36,9 @@ import android.widget.ScrollView
 import android.widget.TextView
 import android.widget.Toast
 import androidx.core.content.FileProvider
+import androidx.core.view.ViewCompat
+import androidx.core.view.WindowCompat
+import androidx.core.view.WindowInsetsCompat
 import com.google.android.material.dialog.MaterialAlertDialogBuilder
 import org.json.JSONObject
 import java.io.ByteArrayOutputStream
@@ -326,8 +332,8 @@ internal fun MainActivity.showInAppNativePdfDialog(ebookId: String, file: File) 
     val themeKey = AppPreferences.getResolvedThemeKey(this)
     val pal = resolveNativeThemePalette()
     val displayTitle = resolveEbookDisplayTitle(ebookId)
-    val dialog = Dialog(this, android.R.style.Theme_Black_NoTitleBar_Fullscreen)
-    dialog.window?.let { SystemBarInsets.applyDisplayCutoutMode(it) }
+    val dialog = Dialog(this, android.R.style.Theme_NoTitleBar)
+    dialog.requestWindowFeature(Window.FEATURE_NO_TITLE)
     activeInAppPdfDialog = dialog
     updateBackCallbackState()
 
@@ -398,13 +404,14 @@ internal fun MainActivity.showInAppNativePdfDialog(ebookId: String, file: File) 
 
     // Compact 48dp glass topbar
     val topBarGlassBg = Color.argb(228, Color.red(pal.panelBg), Color.green(pal.panelBg), Color.blue(pal.panelBg))
+    val headerBaseH = dp(48)
     val header = LinearLayout(this).apply {
         orientation = LinearLayout.HORIZONTAL
         gravity = Gravity.CENTER_VERTICAL
         setBackgroundColor(topBarGlassBg)
         setPadding(dp(10), 0, dp(10), 0)
         elevation = dp(6).toFloat()
-        layoutParams = FrameLayout.LayoutParams(FrameLayout.LayoutParams.MATCH_PARENT, dp(48), Gravity.TOP)
+        layoutParams = FrameLayout.LayoutParams(FrameLayout.LayoutParams.MATCH_PARENT, headerBaseH, Gravity.TOP)
     }
     val btnBack = makeCircleBtn("←", wDp = 34, hDp = 34, textSp = 16f).apply {
         contentDescription = if (isEn) "Back" else "वापस"
@@ -536,14 +543,28 @@ internal fun MainActivity.showInAppNativePdfDialog(ebookId: String, file: File) 
         btnNight.text = if (nightInvert) "☀️" else "🌙"
     }
 
+    fun applyStageColorsAndSystemBars() {
+        val stageBg = resolveStageBgColor()
+        root.setBackgroundColor(stageBg)
+        scrollV.setBackgroundColor(stageBg)
+        dialog.window?.let { win ->
+            val lightBars = isLightColorInt(stageBg)
+            SystemBarInsets.applySystemBarColors(
+                window = win,
+                statusBarColor = stageBg,
+                navigationBarColor = stageBg,
+                lightStatusBars = lightBars,
+                lightNavigationBars = lightBars
+            )
+        }
+    }
+
     fun renderCurrentPage() {
         val safePage = currentPage.coerceIn(0, totalPages - 1)
         currentPage = safePage
         updateChromeControlsUi()
         pageImage.colorFilter = null
-        val stageBg = resolveStageBgColor()
-        root.setBackgroundColor(stageBg)
-        scrollV.setBackgroundColor(stageBg)
+        applyStageColorsAndSystemBars()
 
         runCatching {
             renderer.openPage(safePage).use { page ->
@@ -723,6 +744,37 @@ internal fun MainActivity.showInAppNativePdfDialog(ebookId: String, file: File) 
     }
 
     dialog.setContentView(root)
+    dialog.window?.let { win ->
+        win.setLayout(WindowManager.LayoutParams.MATCH_PARENT, WindowManager.LayoutParams.MATCH_PARENT)
+        win.setBackgroundDrawable(ColorDrawable(resolveStageBgColor()))
+        WindowCompat.setDecorFitsSystemWindows(win, false)
+        SystemBarInsets.applyDisplayCutoutMode(win)
+    }
+    ViewCompat.setOnApplyWindowInsetsListener(root) { _, insets ->
+        val barsAndCutout = insets.getInsets(
+            WindowInsetsCompat.Type.systemBars() or WindowInsetsCompat.Type.displayCutout()
+        )
+        val hp = header.layoutParams
+        hp.height = headerBaseH + barsAndCutout.top
+        header.layoutParams = hp
+        header.setPadding(dp(10) + barsAndCutout.left, barsAndCutout.top, dp(10) + barsAndCutout.right, 0)
+
+        val bp = bottomPill.layoutParams as FrameLayout.LayoutParams
+        bp.bottomMargin = dp(14) + barsAndCutout.bottom
+        bp.leftMargin = dp(8) + barsAndCutout.left
+        bp.rightMargin = dp(8) + barsAndCutout.right
+        bottomPill.layoutParams = bp
+
+        pageImage.setPadding(
+            dp(8) + barsAndCutout.left,
+            dp(58) + barsAndCutout.top,
+            dp(8) + barsAndCutout.right,
+            dp(80) + barsAndCutout.bottom
+        )
+        insets
+    }
+    applyStageColorsAndSystemBars()
     dialog.show()
+    ViewCompat.requestApplyInsets(root)
     renderCurrentPage()
 }

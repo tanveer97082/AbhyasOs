@@ -34,7 +34,7 @@ import kotlin.math.roundToInt
 @SuppressLint("SetTextI18n")
 internal fun MainActivity.showNavigationDrawerDialog() {
     val hostActivity = this
-    if (isFinishing || isDestroyed) return
+    if (isPreLoginGateActive || isFinishing || isDestroyed) return
     navDrawerDialog?.takeIf { it.isShowing }?.dismiss()
     if (dashboardWebViewReady) {
         dashboardWebView?.evaluateJavascript(
@@ -92,7 +92,7 @@ internal fun MainActivity.showNavigationDrawerDialog() {
     }
 
     val topPad = (lastStatusBarTopInset + (14 * dp).roundToInt()).coerceAtLeast((20 * dp).roundToInt())
-    val padH = (16 * dp).roundToInt()
+    val padH = (16 * dp).roundToInt() + lastSystemLeftInset
     val header = LinearLayout(this).apply {
         orientation = LinearLayout.HORIZONTAL
         gravity = Gravity.CENTER_VERTICAL
@@ -185,7 +185,7 @@ internal fun MainActivity.showNavigationDrawerDialog() {
     }
     val list = LinearLayout(this).apply {
         orientation = LinearLayout.VERTICAL
-        setPadding((12 * dp).roundToInt(), (10 * dp).roundToInt(), (12 * dp).roundToInt(), (24 * dp).roundToInt())
+        setPadding((12 * dp).roundToInt() + lastSystemLeftInset, (10 * dp).roundToInt(), (12 * dp).roundToInt(), (24 * dp).roundToInt())
     }
 
     fun makeItemCard(
@@ -261,18 +261,6 @@ internal fun MainActivity.showNavigationDrawerDialog() {
         setPadding((2 * dp).roundToInt(), (6 * dp).roundToInt(), 0, (4 * dp).roundToInt())
     }
 
-    fun openPortalPath(path: String) {
-        dialog.dismiss()
-        switchTab(R.id.nav_dashboard)
-        val url = "${AdminPanelManager.PHP_BASE_URL}$path"
-        ensureDashboardWebView()?.let { wv ->
-            dashboardPortalLoaded = false
-            dashboardWebViewReady = false
-            recordTrustedWebViewUrl(wv, url)
-            wv.loadUrl(url)
-        }
-    }
-
     list.addView(makeSectionHeader(if (isEn) "QUICK UTILITIES" else "त्वरित उपयोगिताएँ"))
 
     // 1. Official BSEB 2027 Notices & System Updates
@@ -315,22 +303,32 @@ internal fun MainActivity.showNavigationDrawerDialog() {
                     if (googleUser != null) {
                         GoogleSignInManager.signOut(hostActivity)
                         hostActivity.portalStudentChromeOverride = null
+                        hostActivity.isPortalGuestMode = false
+                        hostActivity.isPreLoginGateActive = GoogleSignInManager.isConfigured()
                         hostActivity.updateTopBarVisibility()
                         hostActivity.applyMediumLocalizationToChrome()
                         hostActivity.refreshGoogleAuthTopBarChip()
                         hostActivity.pushNativeStateToWebViews()
-                        hostActivity.broadcastJsEvent("if (window.onNativeSignedOut) window.onNativeSignedOut();")
+                        val payload = GoogleSignInManager.authStateJson(hostActivity)
+                        hostActivity.broadcastJsEvent(
+                            "if (window.onNativeSignedOut) window.onNativeSignedOut(); " +
+                                "if (window.onNativeGoogleAuthResult) window.onNativeGoogleAuthResult(${org.json.JSONObject.quote(payload)});"
+                        )
                         Toast.makeText(
                             hostActivity,
                             if (isEn) "Signed out" else "साइन आउट हो गया",
                             Toast.LENGTH_SHORT
                         ).show()
                     } else {
-                        if (!GoogleSignInManager.confirmGuardianConsent(hostActivity, isEn)) {
+                        if (!GoogleSignInManager.confirmPolicyConsent(hostActivity, isEn)) {
                             return@launch
                         }
                         val res = GoogleSignInManager.signIn(hostActivity)
                         hostActivity.portalStudentChromeOverride = null
+                        if (GoogleSignInManager.currentUser(hostActivity) != null) {
+                            hostActivity.isPortalGuestMode = false
+                            hostActivity.isPreLoginGateActive = false
+                        }
                         hostActivity.updateTopBarVisibility()
                         hostActivity.applyMediumLocalizationToChrome()
                         hostActivity.refreshGoogleAuthTopBarChip()
@@ -692,7 +690,9 @@ internal fun MainActivity.showNavigationDrawerDialog() {
             title = if (isEn) "Flashcards" else "फ़्लैशकार्ड",
             subtitle = if (isEn) "Spaced-repetition cards for quick recall" else "तेज़ याददाश्त के लिए रिवीज़न कार्ड"
         ) {
-            openPortalPath("/flashcards")
+            dialog.dismiss()
+            pendingOpenFlashcardsInRevision = true
+            switchTab(R.id.nav_revision)
         }
     )
     list.addView(
@@ -701,7 +701,17 @@ internal fun MainActivity.showNavigationDrawerDialog() {
             title = if (isEn) "Syllabus & Calendar" else "पाठ्यक्रम व कैलेंडर",
             subtitle = if (isEn) "Board syllabus, exam dates & academic calendar" else "बोर्ड पाठ्यक्रम, परीक्षा तिथियां व अकादमिक कैलेंडर"
         ) {
-            openPortalPath("/syllabus")
+            dialog.dismiss()
+            pendingOpenSyllabusInDashboard = true
+            if (activeTabId == R.id.nav_dashboard && dashboardWebViewReady) {
+                pendingOpenSyllabusInDashboard = false
+                dashboardWebView?.evaluateJavascript(
+                    "if (window.openPortalSyllabusModal) window.openPortalSyllabusModal();",
+                    null
+                )
+            } else {
+                switchTab(R.id.nav_dashboard)
+            }
         }
     )
     list.addView(
@@ -710,7 +720,8 @@ internal fun MainActivity.showNavigationDrawerDialog() {
             title = if (isEn) "Official Feeds" else "आधिकारिक फ़ीड्स",
             subtitle = if (isEn) "Board notifications & official study updates" else "बोर्ड अधिसूचनाएँ व आधिकारिक अपडेट्स"
         ) {
-            openPortalPath("/feeds")
+            dialog.dismiss()
+            showOfficialBsebNoticesDrawer()
         }
     )
     list.addView(
@@ -719,7 +730,16 @@ internal fun MainActivity.showNavigationDrawerDialog() {
             title = if (isEn) "Leaderboard" else "लीडरबोर्ड",
             subtitle = if (isEn) "Top scorers & class rankings" else "शीर्ष स्कोरर व क्लास रैंकिंग"
         ) {
-            openPortalPath("/leaderboard")
+            dialog.dismiss()
+            if (activeTabId != R.id.nav_dashboard) {
+                switchTab(R.id.nav_dashboard)
+            }
+            if (dashboardWebViewReady) {
+                dashboardWebView?.evaluateJavascript(
+                    "if (window.openLeaderboardModal) window.openLeaderboardModal();",
+                    null
+                )
+            }
         }
     )
 
@@ -740,7 +760,8 @@ internal fun MainActivity.showNavigationDrawerDialog() {
             title = if (isEn) "Team Hub" else "टीम हब",
             subtitle = if (isEn) "Study groups & team rooms" else "अध्ययन समूह व टीम रूम"
         ) {
-            openPortalPath("/team")
+            dialog.dismiss()
+            openPortalWebModal("/team", if (isEn) "Team Study Hub" else "टीम स्टडी हब")
         }
     )
     list.addView(
@@ -762,7 +783,7 @@ internal fun MainActivity.showNavigationDrawerDialog() {
                 subtitle = if (isEn) "Staff-only administration panel" else "स्टाफ-केवल प्रशासन पैनल"
             ) {
                 dialog.dismiss()
-                openPortalPath("/admin")
+                openPortalWebModal("/admin", if (isEn) "Admin Console" else "एडमिन कंसोल")
             }
         )
     }
@@ -783,7 +804,12 @@ internal fun MainActivity.showNavigationDrawerDialog() {
         orientation = LinearLayout.HORIZONTAL
         gravity = Gravity.CENTER_VERTICAL
         setBackgroundColor(cardBg)
-        setPadding((14 * dp).roundToInt(), (10 * dp).roundToInt(), (14 * dp).roundToInt(), (12 * dp).roundToInt())
+        setPadding(
+            (14 * dp).roundToInt() + lastSystemLeftInset,
+            (10 * dp).roundToInt(),
+            (14 * dp).roundToInt(),
+            (12 * dp).roundToInt() + lastSystemBottomInset
+        )
         addView(TextView(hostActivity).apply {
             text = "AbhyasOS · v$verLabel · OTA $otaTag"
             setTextColor(secondaryInk)

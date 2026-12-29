@@ -354,6 +354,22 @@ internal fun MainActivity.bridgeGetGoogleAuthState(): String = try {
     "{\"configured\":false,\"signedIn\":false}"
 }
 
+private fun MainActivity.syncAuthResultToChromeAndWebView(payload: String) {
+    if (isFinishing || isDestroyed) return
+    portalStudentChromeOverride = null
+    if (GoogleSignInManager.currentUser(this) != null) {
+        isPortalGuestMode = false
+        isPreLoginGateActive = false
+    }
+    updateTopBarVisibility()
+    applyMediumLocalizationToChrome()
+    refreshGoogleAuthTopBarChip()
+    pushNativeStateToWebViews()
+    broadcastJsEvent(
+        "if (window.onNativeGoogleAuthResult) window.onNativeGoogleAuthResult(${JSONObject.quote(payload)});"
+    )
+}
+
 internal fun MainActivity.bridgeRequestGoogleSignIn() {
     val host = this
     lifecycleScope.launch {
@@ -362,16 +378,7 @@ internal fun MainActivity.bridgeRequestGoogleSignIn() {
             .getOrDefault(JSONObject())
         result.exceptionOrNull()?.let { obj.put("error", it.message ?: "Google sign-in failed") }
         val payload = obj.toString()
-        if (!host.isFinishing && !host.isDestroyed) {
-            host.portalStudentChromeOverride = null
-            host.updateTopBarVisibility()
-            host.applyMediumLocalizationToChrome()
-            host.refreshGoogleAuthTopBarChip()
-            host.pushNativeStateToWebViews()
-            host.broadcastJsEvent(
-                "if (window.onNativeGoogleAuthResult) window.onNativeGoogleAuthResult(${JSONObject.quote(payload)});"
-            )
-        }
+        host.syncAuthResultToChromeAndWebView(payload)
         result.onSuccess { user ->
             if (!host.isFinishing && !host.isDestroyed) {
                 host.showActionError(
@@ -394,7 +401,13 @@ internal fun MainActivity.bridgeRequestGoogleSignOut() {
         val payload = GoogleSignInManager.authStateJson(host)
         if (!host.isFinishing && !host.isDestroyed) {
             host.portalStudentChromeOverride = null
-            host.updateTopBarVisibility()
+            host.isPortalGuestMode = false
+            host.isPreLoginGateActive = GoogleSignInManager.isConfigured()
+            if (host.activeTabId != R.id.nav_dashboard) {
+                host.switchTab(R.id.nav_dashboard)
+            } else {
+                host.updateTopBarVisibility()
+            }
             host.applyMediumLocalizationToChrome()
             host.refreshGoogleAuthTopBarChip()
             host.pushNativeStateToWebViews()
@@ -403,6 +416,61 @@ internal fun MainActivity.bridgeRequestGoogleSignOut() {
             )
         }
     }
+}
+
+internal fun MainActivity.bridgeSetPreLoginGateActive(active: Boolean) {
+    val host = this
+    val shouldLock = active && GoogleSignInManager.currentUser(host) == null && !host.isPortalGuestMode
+    if (host.isPreLoginGateActive != shouldLock) {
+        host.isPreLoginGateActive = shouldLock
+        if (shouldLock && host.activeTabId != R.id.nav_dashboard) {
+            host.switchTab(R.id.nav_dashboard)
+        } else {
+            host.updateTopBarVisibility()
+        }
+    }
+}
+
+internal fun MainActivity.bridgeSetGuestModeActive(active: Boolean) {
+    val host = this
+    host.isPortalGuestMode = active && GoogleSignInManager.currentUser(host) == null
+    host.isPreLoginGateActive = !host.isPortalGuestMode && GoogleSignInManager.isConfigured() && GoogleSignInManager.currentUser(host) == null
+    host.updateTopBarVisibility()
+    host.applyMediumLocalizationToChrome()
+    host.refreshGoogleAuthTopBarChip()
+}
+
+internal fun MainActivity.bridgeTriggerAutoGoogleOneTap() {
+    val host = this
+    if (host.autoOneTapAttemptedThisSession || !GoogleSignInManager.isConfigured() || GoogleSignInManager.currentUser(host) != null) {
+        return
+    }
+    host.autoOneTapAttemptedThisSession = true
+    lifecycleScope.launch {
+        val result = GoogleSignInManager.autoPromptOneTap(host)
+        if (result.isSuccess && !host.isFinishing && !host.isDestroyed) {
+            val payload = GoogleSignInManager.authStateJson(host)
+            host.syncAuthResultToChromeAndWebView(payload)
+            result.getOrNull()?.let { user ->
+                host.showActionError(
+                    "Welcome, ${user.displayName.ifBlank { user.email.ifBlank { "Student" } }}!"
+                )
+            }
+        }
+    }
+}
+
+internal fun MainActivity.bridgeDismissRecentLoginHint() {
+    val host = this
+    AppPreferences.clearRecentLoginIdentity(host)
+    val payload = GoogleSignInManager.authStateJson(host)
+    host.broadcastJsEvent(
+        "if (window.onNativeGoogleAuthResult) window.onNativeGoogleAuthResult(${JSONObject.quote(payload)});"
+    )
+}
+
+internal fun MainActivity.bridgeSetPolicyConsentAccepted(accepted: Boolean) {
+    AppPreferences.setPolicyConsentAccepted(this, accepted)
 }
 
 internal fun MainActivity.bridgeRequestEmailPasswordSignIn(email: String?, password: String?) {
@@ -427,16 +495,7 @@ private fun MainActivity.bridgeEmailPasswordAuth(email: String?, password: Strin
             .getOrDefault(JSONObject())
         result.exceptionOrNull()?.let { obj.put("error", it.message ?: "Email sign-in failed") }
         val payload = obj.toString()
-        if (!host.isFinishing && !host.isDestroyed) {
-            host.portalStudentChromeOverride = null
-            host.updateTopBarVisibility()
-            host.applyMediumLocalizationToChrome()
-            host.refreshGoogleAuthTopBarChip()
-            host.pushNativeStateToWebViews()
-            host.broadcastJsEvent(
-                "if (window.onNativeGoogleAuthResult) window.onNativeGoogleAuthResult(${JSONObject.quote(payload)});"
-            )
-        }
+        host.syncAuthResultToChromeAndWebView(payload)
         result.onSuccess { user ->
             if (!host.isFinishing && !host.isDestroyed) {
                 host.showActionError("Welcome, ${user.email.ifBlank { "Student" }}!")
@@ -457,11 +516,14 @@ internal fun MainActivity.bridgeRequestPhoneSendCode(phone: String?) {
         result.exceptionOrNull()?.let { obj.put("error", it.message ?: "OTP bhejna fail hua") }
         val payload = obj.toString()
         if (!host.isFinishing && !host.isDestroyed) {
-            host.refreshGoogleAuthTopBarChip()
-            if (GoogleSignInManager.currentUser(host) != null) host.pushNativeStateToWebViews()
-            host.broadcastJsEvent(
-                "if (window.onNativeGoogleAuthResult) window.onNativeGoogleAuthResult(${JSONObject.quote(payload)});"
-            )
+            if (GoogleSignInManager.currentUser(host) != null) {
+                host.syncAuthResultToChromeAndWebView(payload)
+            } else {
+                host.refreshGoogleAuthTopBarChip()
+                host.broadcastJsEvent(
+                    "if (window.onNativeGoogleAuthResult) window.onNativeGoogleAuthResult(${JSONObject.quote(payload)});"
+                )
+            }
         }
         result.onSuccess {
             if (GoogleSignInManager.currentUser(host) != null &&
@@ -481,37 +543,11 @@ internal fun MainActivity.bridgeRequestPhoneVerifyCode(code: String?) {
             .getOrDefault(JSONObject())
         result.exceptionOrNull()?.let { obj.put("error", it.message ?: "OTP verify fail hua") }
         val payload = obj.toString()
-        if (!host.isFinishing && !host.isDestroyed) {
-            host.portalStudentChromeOverride = null
-            host.updateTopBarVisibility()
-            host.applyMediumLocalizationToChrome()
-            host.refreshGoogleAuthTopBarChip()
-            host.pushNativeStateToWebViews()
-            host.broadcastJsEvent(
-                "if (window.onNativeGoogleAuthResult) window.onNativeGoogleAuthResult(${JSONObject.quote(payload)});"
-            )
-        }
+        host.syncAuthResultToChromeAndWebView(payload)
         result.onSuccess {
             if (!host.isFinishing && !host.isDestroyed) {
                 host.showActionError("Phone sign-in ho gaya!")
             }
-        }
-    }
-}
-
-internal fun MainActivity.bridgeRequestEmailLinkSignIn(email: String?) {
-    val host = this
-    lifecycleScope.launch {
-        val result = GoogleSignInManager.sendEmailLinkSignIn(host, email.orEmpty())
-        val obj = runCatching { JSONObject(GoogleSignInManager.authStateJson(host)) }
-            .getOrDefault(JSONObject())
-        if (result.isSuccess) obj.put("emailLinkSent", true)
-        result.exceptionOrNull()?.let { obj.put("error", it.message ?: "Email link bhejna fail hua") }
-        val payload = obj.toString()
-        if (!host.isFinishing && !host.isDestroyed) {
-            host.broadcastJsEvent(
-                "if (window.onNativeGoogleAuthResult) window.onNativeGoogleAuthResult(${JSONObject.quote(payload)});"
-            )
         }
     }
 }

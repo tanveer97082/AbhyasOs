@@ -226,6 +226,13 @@ internal object GoogleSignInRestHelpers {
             .putString(AppPreferences.KEY_GOOGLE_DISPLAY_NAME, user.displayName)
             .putString(AppPreferences.KEY_GOOGLE_PHOTO_URL, user.photoUrl)
             .apply()
+        AppPreferences.saveRecentLoginIdentity(
+            context = context,
+            identifier = user.email,
+            displayName = user.displayName,
+            provider = "google.com"
+        )
+        AppPreferences.setPolicyConsentAccepted(context, true)
         val idToken = json.optString("idToken").trim()
         if (idToken.isNotBlank()) {
             val appCtx = context.applicationContext

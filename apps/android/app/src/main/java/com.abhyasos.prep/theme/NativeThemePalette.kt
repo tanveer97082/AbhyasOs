@@ -101,13 +101,13 @@ internal object NativeThemePaletteResolver {
             else -> Color.parseColor("#475569")
         }
         val defaultAccent = when (themeKey) {
-            "abhyas-dark", "amoled", "forest", "high-contrast" -> Color.parseColor("#2563EB")
+            "abhyas-dark", "amoled", "forest", "high-contrast" -> Color.parseColor("#10B981")
             "cyber" -> Color.parseColor("#FACC15")
             "eye-shield" -> Color.parseColor("#D97706")
             "midnight", "navy" -> Color.parseColor("#3B82F6")
             "sepia" -> Color.parseColor("#1D4ED8")
             "editorial" -> Color.parseColor("#2563EB")
-            else -> Color.parseColor("#2563EB")
+            else -> Color.parseColor("#059669")
         }
         val accentColor = customAccent ?: defaultAccent
         val brandSolid = accentColor

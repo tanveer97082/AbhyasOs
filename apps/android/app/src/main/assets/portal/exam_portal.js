@@ -10709,23 +10709,43 @@
       icon: "🔒",
       bodyHtmlEn: `
       <h3>Privacy Policy — AbhyasOS</h3>
-      <p>AbhyasOS is built as an offline-first study operating system. Your chapter progress, bookmarks, flashcards, and analytics stay on your device unless you choose to sign in for cloud sync.</p>
+      <p>AbhyasOS is built as an offline-first study operating system. Your chapter progress, bookmarks, flashcards, and analytics stay safely on your device — no login is required for offline study.</p>
       <ul>
-        <li><strong>Account Data:</strong> When you sign in with Google, only your name, email, UID, and selected study profile (class/board/district) are used for vault sync.</li>
+        <li><strong>Optional Cloud Account:</strong> When you choose to sign in with Google, Email, or Mobile OTP, only your name, email/phone, UID, and study profile are stored for vault sync.</li>
         <li><strong>Zero-PII Leaderboard:</strong> The public Topper Showcase displays only display name, district/state, accuracy %, and streak days — never email, phone, or private vault keys.</li>
-        <li><strong>Permissions:</strong> Camera/Gallery is used only if you trigger OCR/diagram capture; Accessibility Focus Shield is strictly opt-in.</li>
-        <li><strong>Third-Party SDKs (Zero Ads):</strong> Uses Firebase (Auth/Firestore/AppCheck) for cloud sync and on-device ML Kit/Tesseract/Pdfium. No advertising or tracking SDKs.</li>
-        <li><strong>Student Age Consent:</strong> Students under 18 should use cloud sync with parent/guardian permission; offline study requires no account.</li>
-        <li><strong>Data Deletion:</strong> Request full cloud/account deletion anytime at <a href="mailto:admin.abhyasos@gmail.com">admin.abhyasos@gmail.com</a> or clear local data from Settings.</li>
+        <li><strong>Zero Ads &amp; Minimal Permissions:</strong> Uses Firebase (Auth/Firestore/AppCheck) solely for sync and on-device OCR/PDF libraries. Camera/Gallery runs only when you capture a question or diagram.</li>
+        <li><strong>Data Deletion:</strong> Delete your cloud account anytime from Account settings or email <a href="mailto:admin.abhyasos@gmail.com">admin.abhyasos@gmail.com</a>.</li>
       </ul>
     `,
       bodyHtmlHi: `
       <h3>गोपनीयता नीति — AbhyasOS</h3>
-      <p>AbhyasOS एक ऑफ़लाइन-फ़र्स्ट स्टडी प्लेटफ़ॉर्म है। आपकी प्रगति, बुकमार्क और फ़्लैशकार्ड आपके डिवाइस पर सुरक्षित रहते हैं।</p>
+      <p>AbhyasOS एक ऑफ़लाइन-फ़र्स्ट स्टडी प्लेटफ़ॉर्म है। आपकी प्रगति, बुकमार्क और फ़्लैशकार्ड आपके डिवाइस पर सुरक्षित रहते हैं — ऑफ़लाइन पढ़ाई के लिए किसी खाते की आवश्यकता नहीं है।</p>
       <ul>
-        <li><strong>खाता डेटा:</strong> Google साइन-इन करने पर केवल नाम, ईमेल, UID और चुना गया कोर्स/कक्षा क्लाउड सिंक के लिए उपयोग होता है।</li>
+        <li><strong>वैकल्पिक क्लाउड खाता:</strong> साइन इन करने पर केवल नाम, ईमेल/फ़ोन, UID और चुना गया कोर्स/कक्षा क्लाउड सिंक के लिए सहेजा जाता है।</li>
         <li><strong>Zero-PII लीडरबोर्ड:</strong> पब्लिक टॉपर लीडरबोर्ड में केवल नाम, ज़िला/राज्य, प्रतिशत व स्ट्रीक दिखती है — ईमेल या फ़ोन नंबर कभी नहीं।</li>
-        <li><strong>आयु सहमति व डेटा विलोपन:</strong> 18 वर्ष से कम उम्र के छात्र अभिभावक की अनुमति से ही क्लाउड सिंक का उपयोग करें। डेटा हटाने के लिए <a href="mailto:admin.abhyasos@gmail.com">admin.abhyasos@gmail.com</a> पर ईमेल करें।</li>
+        <li><strong>डेटा विलोपन:</strong> आप अकाउंट सेटिंग्स से या <a href="mailto:admin.abhyasos@gmail.com">admin.abhyasos@gmail.com</a> पर ईमेल करके डेटा हटा सकते हैं।</li>
+      </ul>
+    `
+    },
+    {
+      id: "terms",
+      labelEn: "Terms & Rules",
+      labelHi: "नियम व शर्तें",
+      icon: "📜",
+      bodyHtmlEn: `
+      <h3>Terms of Use &amp; Fair Study Rules</h3>
+      <ul>
+        <li><strong>Personal Study License:</strong> Notes, model papers, flashcards, and practice banks are intended strictly for individual exam preparation.</li>
+        <li><strong>Independent Education Platform:</strong> AbhyasOS is not officially affiliated with BSEB, CBSE, NTA, or NCERT. Always verify exam schedules on official board portals.</li>
+        <li><strong>Community Integrity:</strong> Automated scraping, spam, or leaderboard score manipulation is prohibited.</li>
+      </ul>
+    `,
+      bodyHtmlHi: `
+      <h3>उपयोग की शर्तें व नियम</h3>
+      <ul>
+        <li><strong>शैक्षणिक उपयोग:</strong> सभी नोट्स, मॉडल पेपर व टेस्ट केवल छात्रों की व्यक्तिगत तैयारी के लिए हैं।</li>
+        <li><strong>स्वतंत्र प्लेटफ़ॉर्म:</strong> AbhyasOS किसी सरकारी बोर्ड (BSEB/CBSE/NTA/NCERT) से आधिकारिक रूप से संबद्ध नहीं है।</li>
+        <li><strong>निष्पक्ष उपयोग:</strong> ऑटोमेटेड स्क्रैपिंग या लीडरबोर्ड स्कोर से छेड़छाड़ वर्जित है।</li>
       </ul>
     `
     },
@@ -10736,100 +10756,51 @@
       icon: "ℹ️",
       bodyHtmlEn: `
       <h3>About AbhyasOS</h3>
-      <p>AbhyasOS (Science &amp; Entrance Operating System) provides bilingual (Hindi, English, Urdu) NCERT &amp; State Board notes, timed CBT mock tests, flashcards, and formula sheets for Class 6–12, NEET, JEE, IAT/IISER, CUET, and Under-10 Foundation exams.</p>
+      <p>AbhyasOS provides bilingual (Hindi, English, Urdu) NCERT &amp; State Board notes, timed CBT mock tests, 13-mode active-recall flashcards, and formula sheets for Class 6–12, NEET, JEE, IAT/IISER, CUET, and Foundation entrance exams.</p>
       <ul>
-        <li><strong>56+ Subject Banks:</strong> Structured Class 6–12 notes and NCERT line-by-line practice banks.</li>
-        <li><strong>Offline-Ready:</strong> Bundled offline assets + verified OTA updates.</li>
+        <li><strong>56+ Subject Banks:</strong> Structured Class 6–12 notes and NCERT line-by-line practice sets.</li>
+        <li><strong>Offline-First + Fast Sync:</strong> Instant offline study with optional multi-device cloud backup.</li>
       </ul>
     `,
       bodyHtmlHi: `
       <h3>AbhyasOS के बारे में</h3>
-      <p>AbhyasOS कक्षा 6 से 12 (BSEB/CBSE), NEET, JEE, IAT/IISER, CUET और नवोदय/सैनिक स्कूल जैसी परीक्षाओं के लिए हिंदी, अंग्रेज़ी और उर्दू में ऑफ़लाइन नोट्स व CBT मॉक टेस्ट प्रदान करता है।</p>
-    `
-    },
-    {
-      id: "terms",
-      labelEn: "Terms & Disclaimer",
-      labelHi: "नियम व अस्वीकरण",
-      icon: "📜",
-      bodyHtmlEn: `
-      <h3>Terms of Use &amp; Academic Disclaimer</h3>
-      <ul>
-        <li><strong>Educational Use:</strong> Notes, model papers, and PYQ-pattern practice banks are strictly for personal exam preparation.</li>
-        <li><strong>Independent Platform:</strong> AbhyasOS is not officially affiliated with BSEB, CBSE, NTA, or NCERT. Always verify official dates on respective board websites.</li>
-        <li><strong>Fair Play:</strong> Automated scraping or score manipulation on leaderboards is prohibited.</li>
-      </ul>
-    `,
-      bodyHtmlHi: `
-      <h3>उपयोग की शर्तें व अस्वीकरण</h3>
-      <ul>
-        <li><strong>शैक्षणिक उपयोग:</strong> सभी नोट्स, मॉडल पेपर व टेस्ट केवल छात्रों की तैयारी के लिए हैं।</li>
-        <li><strong>स्वतंत्र प्लेटफ़ॉर्म:</strong> AbhyasOS किसी सरकारी बोर्ड (BSEB/CBSE/NTA/NCERT) से आधिकारिक रूप से संबद्ध नहीं है।</li>
-      </ul>
+      <p>AbhyasOS कक्षा 6 से 12 (BSEB/CBSE), NEET, JEE, IAT/IISER, CUET और नवोदय/सैनिक स्कूल परीक्षाओं के लिए हिंदी, अंग्रेज़ी और उर्दू में ऑफ़लाइन नोट्स व CBT मॉक टेस्ट प्रदान करता है।</p>
     `
     },
     {
       id: "cookies",
-      labelEn: "Cookies & Refund",
-      labelHi: "कुकी व रिफंड",
+      labelEn: "Storage & Free Access",
+      labelHi: "स्टोरेज व निःशुल्क सेवा",
       icon: "🍪",
       bodyHtmlEn: `
-      <h3>Cookie, Storage &amp; Refund Policy</h3>
+      <h3>Essential Storage &amp; 100% Free Access</h3>
       <ul>
-        <li><strong>Essential Storage Only:</strong> AbhyasOS uses browser <code>localStorage</code> / <code>IndexedDB</code> strictly to save study progress, theme preferences, and sign-in sessions. No ad or cross-site tracking cookies are used.</li>
-        <li><strong>100% Free &amp; No Hidden Fees:</strong> AbhyasOS has no paid subscriptions, in-app purchases, or hidden fees, so no payment charges or refunds apply.</li>
-        <li><strong>No Marketing Emails:</strong> We do not send promotional newsletters; transactional OTP/auth emails are sent only when requested by you.</li>
+        <li><strong>Essential Local Storage Only:</strong> AbhyasOS stores only study progress, reading theme preferences, and active sign-in sessions locally — zero ad or cross-site tracking cookies.</li>
+        <li><strong>Free &amp; Transparent:</strong> Core study materials carry no hidden fees or recurring surprise charges.</li>
+        <li><strong>No Spam Emails:</strong> Account emails are used only when you request OTP verification or password recovery.</li>
       </ul>
     `,
       bodyHtmlHi: `
-      <h3>कुकी, स्टोरेज व रिफंड नीति</h3>
+      <h3>आवश्यक स्टोरेज व निःशुल्क सेवा</h3>
       <ul>
-        <li><strong>केवल आवश्यक स्टोरेज:</strong> अध्ययन प्रगति और थीम सहेजने के लिए केवल आवश्यक <code>localStorage</code> का उपयोग होता है — कोई विज्ञापन ट्रैकिंग कुकी नहीं।</li>
-        <li><strong>100% निःशुल्क:</strong> कोई छिपा शुल्क या पेड सब्सक्रिप्शन नहीं है, इसलिए कोई भुगतान या रिफंड लागू नहीं होता।</li>
+        <li><strong>केवल आवश्यक स्टोरेज:</strong> अध्ययन प्रगति और थीम सहेजने के लिए केवल आवश्यक लोकल स्टोरेज का उपयोग होता है — कोई विज्ञापन ट्रैकिंग नहीं।</li>
+        <li><strong>स्पष्ट व निःशुल्क:</strong> कोई छिपा शुल्क या अनावश्यक प्रचार ईमेल नहीं भेजे जाते।</li>
       </ul>
-    `
-    },
-    {
-      id: "robots",
-      labelEn: "robots.txt & Sitemap",
-      labelHi: "robots.txt व नीति",
-      icon: "🤖",
-      bodyHtmlEn: `
-      <h3>Crawler &amp; Indexing Policy (<code>/robots.txt</code>)</h3>
-      <pre style="background:rgba(15,23,42,0.75);color:#e2e8f0;padding:12px;border-radius:10px;overflow:auto;font-size:12px;">User-agent: *
-Allow: /
-Allow: /privacy-policy.html
-Allow: /about-us.html
-Allow: /terms.html
-
-Disallow: /api/
-Disallow: /notes_data/practice_bank/</pre>
-    `,
-      bodyHtmlHi: `
-      <h3>क्रॉलर नीति (<code>/robots.txt</code>)</h3>
-      <pre style="background:rgba(15,23,42,0.75);color:#e2e8f0;padding:12px;border-radius:10px;overflow:auto;font-size:12px;">User-agent: *
-Allow: /
-Allow: /privacy-policy.html
-Allow: /about-us.html
-Allow: /terms.html
-
-Disallow: /api/
-Disallow: /notes_data/practice_bank/</pre>
     `
     },
     {
       id: "contact",
-      labelEn: "Contact & Support",
+      labelEn: "Support",
       labelHi: "संपर्क व सहायता",
       icon: "💬",
       bodyHtmlEn: `
-      <h3>Support, Publisher &amp; Data Deletion</h3>
+      <h3>Support &amp; Publisher Details</h3>
       <p><strong>Publisher:</strong> AbhyasOS Education · Bihar, India</p>
       <p><strong>Email:</strong> <a href="mailto:admin.abhyasos@gmail.com">admin.abhyasos@gmail.com</a></p>
-      <p>For syllabus corrections, account/data deletion requests, or bug reports, email us or use the in-app Help / Crash Diagnostics in Settings.</p>
+      <p>For syllabus corrections, account/data deletion requests, or technical help, email us or use Crash Diagnostics in Settings.</p>
     `,
       bodyHtmlHi: `
-      <h3>संपर्क, प्रकाशक व डेटा विलोपन</h3>
+      <h3>संपर्क, प्रकाशक व सहायता</h3>
       <p><strong>प्रकाशक:</strong> AbhyasOS Education · बिहार, भारत</p>
       <p><strong>ईमेल:</strong> <a href="mailto:admin.abhyasos@gmail.com">admin.abhyasos@gmail.com</a></p>
       <p>नोट्स में सुधार, खाता हटाने या तकनीकी सहायता के लिए ईमेल करें या ऐप सेटिंग्स में मौजूद सहायता विकल्प का उपयोग करें।</p>
@@ -11900,14 +11871,20 @@ Disallow: /notes_data/practice_bank/</pre>
       portalLeaderboardLoading: false,
       portalLeaderboardData: { source: "offline_cache", pendingQueueCount: 0, entries: [], myRank: -1, myEntry: null, myName: "Student", myDistrict: "Patna" },
       portalGoogleAuth: { configured: false, signedIn: false, isAdmin: false, role: "student", uid: "", email: "", displayName: "", photoUrl: "" },
+      portalGuestMode: false,
       portalAuthModalOpen: false,
       portalAuthMode: "signin",
+      portalAuthStep: "welcome",
       portalAuthBusy: false,
       portalAuthError: "",
+      portalAuthNameVal: "",
       portalAuthEmailVal: "",
       portalPhoneStage: "enter",
       portalPhoneNumberVal: "",
       portalAuthNotice: "",
+      portalConsentHighlight: false,
+      portalConsentDirty: false,
+      portalAutoOneTapDone: false,
       portalUninstallModalOpen: false,
       portalUninstallStatus: "",
       portalLastUninstallMarker: "",
@@ -15026,7 +15003,44 @@ ${found}` : found;
       if (MODE !== "dashboard") return false;
       fn.refreshPortalGoogleAuthSync();
       const a = state.portalGoogleAuth || {};
-      return a.configured === true && !a.signedIn;
+      return a.configured === true && !a.signedIn && !state.portalGuestMode;
+    }
+    function syncNativePreLoginAndGuestChrome() {
+      if (MODE !== "dashboard") return;
+      const bridge = window.AndroidBridge;
+      const gateLocked = isPortalAuthGateRequired();
+      if (gateLocked) {
+        state.portalAuthModalOpen = true;
+        if (bridge && typeof bridge.setPreLoginGateActive === "function") {
+          try {
+            bridge.setPreLoginGateActive(true);
+          } catch (_e) {
+          }
+        }
+        if (!state.portalAutoOneTapDone) {
+          state.portalAutoOneTapDone = true;
+          if (bridge && typeof bridge.triggerAutoGoogleOneTap === "function") {
+            try {
+              bridge.triggerAutoGoogleOneTap();
+            } catch (_e) {
+            }
+          }
+        }
+      } else {
+        if (bridge && typeof bridge.setPreLoginGateActive === "function") {
+          try {
+            bridge.setPreLoginGateActive(false);
+          } catch (_e) {
+          }
+        }
+        if (bridge && typeof bridge.setGuestModeActive === "function") {
+          const a = state.portalGoogleAuth || {};
+          try {
+            bridge.setGuestModeActive(!a.signedIn && Boolean(state.portalGuestMode));
+          } catch (_e) {
+          }
+        }
+      }
     }
     let lastFocusedBeforePortalOverlay = null;
     let wasPortalOverlayOpen = false;
@@ -15983,9 +15997,9 @@ ${found}` : found;
         out += fn.renderPortalAuthModalHtml();
         out += fn.renderPortalLeaderboardModalHtml();
         out += renderPortalUninstallModalHtml();
+        out += fn.renderPortalCourseChangerModalHtml();
+        out += fn.renderPortalInfoPagesModalHtml();
       }
-      out += fn.renderPortalCourseChangerModalHtml();
-      out += fn.renderPortalInfoPagesModalHtml();
       out += renderPortalEbooksModalHtml();
       out += renderPortalPdfModalHtml();
       out += renderPortalUninstallReleasePopupHtml();
@@ -16176,6 +16190,7 @@ ${found}` : found;
       normalizePortalAuthSettings,
       normalizePortalViewAsPolicy,
       isPortalAuthGateRequired,
+      syncNativePreLoginAndGuestChrome,
       renderPortalModalHeadHtml,
       renderPortalBottomSheetShellHtml,
       renderPortalEmptyStateHtml,
@@ -16384,7 +16399,12 @@ ${found}` : found;
       try {
         if (window.AndroidBridge && typeof window.AndroidBridge.getGoogleAuthStateJson === "function") {
           const parsed = JSON.parse(window.AndroidBridge.getGoogleAuthStateJson() || "{}");
-          if (parsed && typeof parsed.signedIn === "boolean") state.portalGoogleAuth = parsed;
+          if (parsed && typeof parsed.signedIn === "boolean") {
+            state.portalGoogleAuth = parsed;
+            if (parsed.consentAccepted === true && !state.portalConsentDirty) {
+              state.portalGuardianConsentChecked = true;
+            }
+          }
         }
       } catch (e) {
       }
@@ -17646,8 +17666,25 @@ ${found}` : found;
       }
       state.portalAuthBusy = false;
       if (state.portalGoogleAuth && state.portalGoogleAuth.signedIn) {
+        state.portalGuestMode = false;
+        state.portalAuthStep = "welcome";
+        state.portalConsentHighlight = false;
+        if (state.portalGoogleAuth.consentAccepted === true) {
+          state.portalGuardianConsentChecked = true;
+        }
         if (!wasSignedIn) {
           state.portalAuthModalOpen = false;
+          const typedName = String(state.portalAuthNameVal || "").trim();
+          state.portalAuthNameVal = "";
+          if (typedName && !state.portalGoogleAuth.displayName) {
+            state.portalOnboardingDraft.studentName = typedName;
+            if (window.AndroidBridge && typeof window.AndroidBridge.setStudentIdentity === "function") {
+              try {
+                window.AndroidBridge.setStudentIdentity(typedName, "");
+              } catch (_e) {
+              }
+            }
+          }
           triggerCloudVaultSync(true);
         }
         if (state.portalGoogleAuth.phoneLinkStep === "code_sent") {
@@ -17670,42 +17707,9 @@ ${found}` : found;
         state.portalPhoneStage = "code";
         state.portalAuthError = "";
         state.portalAuthNotice = fn.t("OTP bhej diya hai — SMS me code dalen.", "OTP भेज दिया है — SMS वाला कोड डालें।");
-      } else if (state.portalGoogleAuth && state.portalGoogleAuth.emailLinkSent) {
-        state.portalAuthNotice = fn.t("Sign-in link bhej diya hai — apna Gmail kholo, link par tap karke AbhyasOS chuno.", "Sign-in link भेज दिया है — Gmail खोलो, link पर tap करके AbhyasOS चुनो।");
       } else if (state.portalGoogleAuth && state.portalGoogleAuth.error) {
         state.portalAuthError = String(state.portalGoogleAuth.error);
         state.portalAuthNotice = "";
-      }
-      if (MODE === "dashboard") fn.renderDashboard();
-    };
-    window.completeEmailLinkSignIn = function(url) {
-      const cleanUrl = String(url || "").trim();
-      if (!cleanUrl) return;
-      try {
-        if (window.AndroidBridge && typeof window.AndroidBridge.getGoogleAuthStateJson === "function") {
-          const fresh = JSON.parse(window.AndroidBridge.getGoogleAuthStateJson() || "{}");
-          if (fresh && typeof fresh === "object") {
-            state.portalGoogleAuth = fresh;
-          }
-        }
-      } catch (_e) {
-      }
-      state.portalAuthBusy = false;
-      if (state.portalGoogleAuth && state.portalGoogleAuth.signedIn) {
-        state.portalAuthModalOpen = false;
-        state.portalAuthError = "";
-        state.portalAuthNotice = fn.t("Signed in via email link!", "ईमेल लिंक से साइन-इन हो गया!");
-        triggerCloudVaultSync(true);
-        fn.startPortalUninstallLockListener();
-      } else {
-        state.portalAuthModalOpen = true;
-        state.portalAuthNotice = "";
-        if (!state.portalAuthError) {
-          state.portalAuthError = fn.t(
-            "Email link received. Please request a fresh sign-in link on this device to verify.",
-            "ईमेल लिंक प्राप्त हुआ। सत्यापित करने के लिए इसी डिवाइस से नया साइन-इन लिंक भेजें।"
-          );
-        }
       }
       if (MODE === "dashboard") fn.renderDashboard();
     };
@@ -18119,98 +18123,190 @@ ${found}` : found;
         const showGoogle = authCfg.googleAuthEnabled !== false;
         const showEmail = authCfg.emailAuthEnabled !== false || !showGoogle;
         const showSms = authCfg.phoneSmsEnabled !== false;
-        const authTab = state.portalAuthSignInTab === "phone" && showSms ? "phone" : state.portalAuthSignInTab === "otp" ? "otp" : "email";
+        const step = state.portalAuthStep === "email_signin" && showEmail ? "email_signin" : state.portalAuthStep === "signup" && showEmail ? "signup" : state.portalAuthStep === "otp" ? "otp" : "welcome";
+        const isSignup = step === "signup";
+        const authTab = state.portalAuthSignInTab === "phone" && showSms ? "phone" : "otp";
         const consentOk = state.portalGuardianConsentChecked === true;
         const actionDisabled = busy ? "disabled" : "";
-        const channelCount = (showEmail ? 1 : 0) + (showSms ? 1 : 0) + 1;
         const googleLogoSvg = `<svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M23.49 12.27c0-.8-.07-1.57-.2-2.31H12v4.37h6.45a5.52 5.52 0 0 1-2.39 3.62v3h3.87c2.26-2.08 3.56-5.15 3.56-8.68Z"/><path fill="#34A853" d="M12 24c3.24 0 5.95-1.07 7.93-2.91l-3.87-3c-1.07.72-2.45 1.15-4.06 1.15-3.12 0-5.77-2.11-6.72-4.95H1.29v3.1A12 12 0 0 0 12 24Z"/><path fill="#FBBC05" d="M5.28 14.29a7.2 7.2 0 0 1 0-4.58v-3.1H1.29a12 12 0 0 0 0 10.78l3.99-3.1Z"/><path fill="#EA4335" d="M12 4.76c1.76 0 3.34.61 4.58 1.8l3.44-3.44A11.96 11.96 0 0 0 12 0 12 12 0 0 0 1.29 6.61l3.99 3.1C6.23 6.87 8.88 4.76 12 4.76Z"/></svg>`;
-        body = `
-        <div class="portal-auth-head">
-          <span class="portal-auth-emblem" aria-hidden="true">🔐</span>
-          <span class="portal-auth-eyebrow">${fn.t("Welcome to AbhyasOS", "AbhyasOS में आपका स्वागत है")}</span>
-          <div class="portal-auth-title">${isSignup ? fn.t("Create your account", "अपना खाता बनाएँ") : fn.t("Sign in to continue", "जारी रखने के लिए साइन इन करें")}</div>
-          <div class="portal-auth-sub">${fn.t("Your streak, rank list & cloud vault stay in sync.", "आपकी स्ट्रीक, रैंक सूची व क्लाउड वॉल्ट सिंक रहते हैं।")}</div>
-        </div>
+        const consentHtml = `
+        <label class="portal-auth-consent ${state.portalConsentHighlight ? "is-attention" : ""}">
+          <input type="checkbox" id="chkPortalGuardianConsent" ${consentOk ? "checked" : ""} />
+          <span>
+            ${fn.t("I agree to the", "मैं सहमत हूँ:")}
+            <button type="button" class="portal-auth-inline-policy" data-portal-open-info="privacy">${fn.t("Privacy Policy", "गोपनीयता नीति")}</button>
+            ${fn.t("&", "व")}
+            <button type="button" class="portal-auth-inline-policy" data-portal-open-info="terms">${fn.t("Terms & Rules", "नियम और शर्तें")}</button>
+          </span>
+        </label>
+        `;
+        const recentEmail = String(a.recentEmail || "").trim();
+        const recentName = String(a.recentName || "").trim();
+        const recentProv = String(a.recentProvider || "").trim().toLowerCase();
+        const recentProvLabel = recentProv.includes("google") ? "Google" : recentProv.includes("phone") ? fn.t("Phone", "फ़ोन") : recentProv ? fn.t("Email", "ईमेल") : "";
+        const recentDisplay = recentName || recentEmail || fn.t("Recent Account", "हालिया खाता");
+        const alertHtml = `
+          ${state.portalAuthError ? `<div class="portal-auth-alert is-error" role="alert">${fn.esc(state.portalAuthError)}</div>` : ""}
+          ${state.portalAuthNotice ? `<div class="portal-auth-alert is-ok" role="status">${fn.esc(state.portalAuthNotice)}</div>` : ""}
+        `;
 
-        <div class="portal-auth-tabs" role="tablist" aria-label="${fn.t("Sign in or create account", "साइन इन या खाता बनाएँ")}">
-          <button type="button" role="tab" id="btnPortalAuthTabSignIn" data-portal-auth-mode="signin" aria-selected="${!isSignup}">${fn.t("Sign In", "साइन इन")}</button>
-          <button type="button" role="tab" id="btnPortalAuthToggleMode" data-portal-auth-mode="signup" aria-selected="${isSignup}">${fn.t("Create Account", "खाता बनाएँ")}</button>
-        </div>
+        if (step === "welcome") {
+          body = `
+          <div class="portal-auth-head">
+            <span class="portal-auth-emblem" aria-hidden="true">📚</span>
+            <span class="portal-auth-eyebrow">${fn.t("AbhyasOS Study Portal", "AbhyasOS अध्ययन पोर्टल")}</span>
+            <div class="portal-auth-title">${fn.t("Welcome to AbhyasOS", "AbhyasOS में आपका स्वागत है")}</div>
+            <div class="portal-auth-sub">${fn.t("Sign in to sync your progress across devices, or explore offline as a guest.", "अपनी प्रगति सिंक करने के लिए साइन इन करें, या अतिथि के रूप में बिना लॉगिन पढ़ें।")}</div>
+          </div>
 
-        ${channelCount > 1 ? `
-        <div class="otp-channel-tabs portal-auth-channels">
-          ${showEmail ? `<button type="button" class="btn btn-sm otp-channel-tab ${authTab === "email" ? "btn-primary" : ""}" data-portal-auth-tab="email">📧 ${fn.t("Email", "ईमेल")}</button>` : ""}
-          ${showSms ? `<button type="button" class="btn btn-sm otp-channel-tab ${authTab === "phone" ? "btn-primary" : ""}" data-portal-auth-tab="phone">📱 ${fn.t("Mobile OTP", "मोबाइल OTP")}</button>` : ""}
-          <button type="button" class="btn btn-sm otp-channel-tab ${authTab === "otp" ? "btn-primary" : ""}" data-portal-auth-tab="otp">🔐 ${fn.t("Quick OTP", "त्वरित OTP")}</button>
-        </div>` : ""}
+          ${recentEmail ? `
+          <div class="portal-auth-recent-card">
+            <button type="button" class="portal-auth-recent-hit" id="btnPortalRecentContinue" ${actionDisabled}>
+              <span class="portal-auth-recent-avatar">${fn.esc((recentDisplay.trim().charAt(0) || "S").toUpperCase())}</span>
+              <span style="min-width:0;flex:1;">
+                <div style="font-size:10.5px;font-weight:800;color:var(--brand);text-transform:uppercase;letter-spacing:0.04em;">${fn.t("Recent login ID", "हालिया लॉगिन आईडी")}</div>
+                <div style="font-size:13px;font-weight:800;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">${fn.esc(recentDisplay)}</div>
+                <div style="font-size:11.2px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">${fn.esc(recentEmail)}${recentProvLabel ? ` · ${fn.esc(recentProvLabel)}` : ""}</div>
+              </span>
+              <span style="font-size:12px;font-weight:800;color:var(--brand);flex-shrink:0;">${fn.t("Continue", "जारी रखें")} →</span>
+            </button>
+            <button type="button" class="portal-auth-recent-dismiss" id="btnPortalDismissRecent" aria-label="${fn.t("Remove recent account", "हालिया खाता हटाएं")}">✕</button>
+          </div>
+          ` : ""}
 
-        ${state.portalAuthError ? `<div class="portal-auth-alert is-error" role="alert">${fn.esc(state.portalAuthError)}</div>` : ""}
+          ${alertHtml}
 
-        ${authTab === "email" && showEmail ? `
+          ${showGoogle ? `
+          <button type="button" class="btn portal-auth-google" id="btnPortalAuthGoogle" ${actionDisabled}>${googleLogoSvg}<span>${fn.t("Continue with Google", "Google से जारी रखें")}</span></button>
+          ` : ""}
+
+          ${consentHtml}
+
+          ${showEmail ? `
+          <div class="portal-auth-divider"><span>${fn.t("or use email", "या ईमेल से")}</span></div>
+          <div class="portal-auth-secondary-grid">
+            <button type="button" class="portal-auth-choice-btn" id="btnPortalGoEmailSignIn" ${actionDisabled}>✉️ ${fn.t("Email Sign In", "ईमेल साइन इन")}</button>
+            <button type="button" class="portal-auth-choice-btn" id="btnPortalGoSignUp" ${actionDisabled}>✨ ${fn.t("Create Account", "नया खाता")}</button>
+          </div>
+          ` : ""}
+
+          <button type="button" class="portal-auth-otp-link" id="btnPortalGoOtp" ${actionDisabled}>📱 ${fn.t("Mobile SMS / Quick OTP Login", "मोबाइल SMS / त्वरित OTP लॉगिन")}</button>
+
+          <div class="portal-auth-guest-wrap">
+            <button type="button" class="portal-auth-guest-btn" id="btnPortalContinueGuest">
+              <span>👤 ${fn.t("Continue as Guest", "अतिथि (Guest Mode) के रूप में जारी रखें")}</span>
+              <span class="portal-auth-guest-sub">${fn.t("Full offline notes, revision, mock tests & leaderboard preview", "ऑफ़लाइन नोट्स, रिवीज़न, टेस्ट और लीडरबोर्ड देखें")}</span>
+            </button>
+          </div>
+          `;
+        } else if (step === "email_signin" || step === "signup") {
+          body = `
+          <div class="portal-auth-back-row">
+            <button type="button" class="portal-auth-back" id="btnPortalAuthBack">← ${fn.t("Back", "वापस")}</button>
+            <span class="portal-auth-step-pill">${isSignup ? fn.t("Create Account", "नया खाता") : fn.t("Email Sign In", "ईमेल साइन इन")}</span>
+          </div>
+
+          <div class="portal-auth-head">
+            <div class="portal-auth-title">${isSignup ? fn.t("Create your account", "अपना नया खाता बनाएँ") : fn.t("Sign in with Email", "ईमेल से साइन इन करें")}</div>
+            <div class="portal-auth-sub">${isSignup ? fn.t("Save your study streak, bookmarks & cloud progress across devices.", "अपनी स्ट्रीक, बुकमार्क और प्रगति क्लाउड में सुरक्षित रखें।") : fn.t("Enter your registered email and password to continue.", "जारी रखने के लिए अपना पंजीकृत ईमेल व पासवर्ड डालें।")}</div>
+          </div>
+
+          ${alertHtml}
+
+          ${isSignup ? `
+            <label class="portal-auth-label" for="portalAuthName">${fn.t("Your Name (Optional)", "आपका नाम (वैकल्पिक)")}</label>
+            <div class="portal-auth-input-wrap">
+              <span aria-hidden="true">👤</span>
+              <input type="text" id="portalAuthName" value="${fn.esc(state.portalAuthNameVal || "")}" placeholder="${fn.t("e.g. Aarav Kumar", "जैसे: आरव कुमार")}" autocomplete="name" maxlength="36" />
+            </div>
+          ` : ""}
+
           <label class="portal-auth-label" for="portalAuthEmail">${fn.t("Email address", "ईमेल पता")}</label>
           <div class="portal-auth-input-wrap">
             <span aria-hidden="true">✉️</span>
-            <input type="email" id="portalAuthEmail" value="${fn.esc(state.portalAuthEmailVal || "")}" placeholder="you@example.com" autocomplete="email" />
+            <input type="email" id="portalAuthEmail" value="${fn.esc(state.portalAuthEmailVal || (isSignup ? "" : recentEmail))}" placeholder="you@example.com" autocomplete="email" />
           </div>
+
           <div class="portal-auth-label-row">
-            <label class="portal-auth-label" for="portalAuthPassword" style="margin-bottom:0;">${fn.t("Password", "पासवर्ड")}</label>
-            <button type="button" class="portal-auth-inline-link" id="btnPortalAuthForgot" ${busy ? "disabled" : ""}>${fn.t("Forgot password?", "पासवर्ड भूल गए?")}</button>
+            <label class="portal-auth-label" for="portalAuthPassword" style="margin:0;">${fn.t("Password", "पासवर्ड")}</label>
+            ${!isSignup ? `<button type="button" class="portal-auth-inline-link" id="btnPortalAuthForgot" ${busy ? "disabled" : ""}>${fn.t("Forgot password?", "पासवर्ड भूल गए?")}</button>` : ""}
           </div>
           <div class="portal-auth-input-wrap" style="margin-top:6px;">
             <span aria-hidden="true">🔒</span>
             <input type="password" id="portalAuthPassword" placeholder="${fn.t("At least 6 characters", "कम से कम 6 अक्षर")}" autocomplete="${isSignup ? "new-password" : "current-password"}" />
             <button type="button" class="portal-auth-eye" id="btnPortalAuthPwEye" aria-label="${fn.t("Show password", "पासवर्ड दिखाएँ")}">${fn.t("Show", "दिखाएँ")}</button>
           </div>
-          <button type="button" class="btn btn-primary portal-auth-submit" id="btnPortalAuthSubmit" ${actionDisabled}>${busy ? fn.t("Please wait…", "रुकें…") : isSignup ? fn.t("Create Account", "खाता बनाएं") : fn.t("Sign In", "साइन इन करें")} →</button>
-          <button type="button" class="btn btn-sm portal-auth-linkbtn" id="btnPortalEmailLink" ${actionDisabled}>📧 ${fn.t("Email me a sign-in link", "ईमेल साइन-इन लिंक भेजें")}</button>
-        ` : authTab === "phone" && showSms ? `
-          <label class="portal-auth-label" for="portalAuthPhone">${fn.t("Mobile number", "मोबाइल नंबर")}</label>
-          <div class="portal-auth-input-wrap">
-            <span aria-hidden="true">📱</span>
-            <input type="tel" id="portalAuthPhone" value="${fn.esc(state.portalPhoneNumberVal || "")}" placeholder="+91 98765 43210" autocomplete="tel" />
+
+          ${consentHtml}
+
+          <button type="button" class="btn btn-primary portal-auth-submit" id="btnPortalAuthSubmit" ${actionDisabled}>${busy ? fn.t("Please wait…", "रुकें…") : isSignup ? fn.t("Create Account", "खाता बनाएँ") : fn.t("Sign In", "साइन इन करें")} →</button>
+
+          <div class="portal-auth-switch-row">
+            ${isSignup ? `
+              ${fn.t("Already have an account?", "पहले से खाता है?")}
+              <button type="button" class="portal-auth-inline-policy" id="btnPortalSwitchToSignIn">${fn.t("Sign In", "साइन इन करें")}</button>
+            ` : `
+              ${fn.t("New to AbhyasOS?", "AbhyasOS पर नए हैं?")}
+              <button type="button" class="portal-auth-inline-policy" id="btnPortalSwitchToSignUp">${fn.t("Create Account", "नया खाता बनाएँ")}</button>
+            `}
           </div>
-          ${state.portalPhoneStage === "code" ? `
-          <div class="portal-auth-input-wrap" style="margin-top:10px;">
-            <span aria-hidden="true">🔢</span>
-            <input type="text" inputmode="numeric" id="portalAuthPhoneCode" placeholder="${fn.t("Enter OTP", "OTP डालें")}" />
+          `;
+        } else {
+          body = `
+          <div class="portal-auth-back-row">
+            <button type="button" class="portal-auth-back" id="btnPortalAuthBack">← ${fn.t("Back", "वापस")}</button>
+            <span class="portal-auth-step-pill">${fn.t("OTP Verification", "OTP सत्यापन")}</span>
           </div>
-          <button type="button" class="btn btn-primary portal-auth-submit" id="btnPortalPhoneVerify" ${actionDisabled}>${fn.t("Verify OTP", "OTP जांचें")}</button>
-          <button type="button" class="btn btn-sm portal-auth-linkbtn" id="btnPortalPhoneResend" ${actionDisabled}>${fn.t("Resend OTP on Mobile", "मोबाइल पर OTP दोबारा भेजें")}</button>
+
+          <div class="portal-auth-head">
+            <div class="portal-auth-title">${fn.t("Sign in with Mobile / Quick OTP", "मोबाइल / त्वरित OTP लॉगिन")}</div>
+            <div class="portal-auth-sub">${fn.t("Verify via SMS code or quick OTP without remembering a password.", "बिना पासवर्ड याद रखे SMS या त्वरित OTP से सत्यापित करें।")}</div>
+          </div>
+
+          ${showSms ? `
+          <div class="otp-channel-tabs portal-auth-channels">
+            <button type="button" class="btn btn-sm otp-channel-tab ${authTab === "phone" ? "btn-primary" : ""}" data-portal-auth-tab="phone">📱 ${fn.t("Mobile SMS", "मोबाइल SMS")}</button>
+            <button type="button" class="btn btn-sm otp-channel-tab ${authTab === "otp" ? "btn-primary" : ""}" data-portal-auth-tab="otp">🔐 ${fn.t("Quick OTP", "त्वरित OTP")}</button>
+          </div>
+          ` : ""}
+
+          ${alertHtml}
+
+          ${authTab === "phone" && showSms ? `
+            <label class="portal-auth-label" for="portalAuthPhone">${fn.t("Mobile number", "मोबाइल नंबर")}</label>
+            <div class="portal-auth-input-wrap">
+              <span aria-hidden="true">📱</span>
+              <input type="tel" id="portalAuthPhone" value="${fn.esc(state.portalPhoneNumberVal || "")}" placeholder="+91 98765 43210" autocomplete="tel" />
+            </div>
+            ${state.portalPhoneStage === "code" ? `
+            <div class="portal-auth-input-wrap" style="margin-top:10px;">
+              <span aria-hidden="true">🔢</span>
+              <input type="text" inputmode="numeric" id="portalAuthPhoneCode" placeholder="${fn.t("Enter OTP", "OTP डालें")}" />
+            </div>
+            <button type="button" class="btn btn-primary portal-auth-submit" id="btnPortalPhoneVerify" ${actionDisabled}>${fn.t("Verify OTP", "OTP जांचें")} →</button>
+            <button type="button" class="btn btn-sm portal-auth-linkbtn" id="btnPortalPhoneResend" ${actionDisabled}>${fn.t("Resend OTP on Mobile", "मोबाइल पर OTP दोबारा भेजें")}</button>
+            ` : `
+            <button type="button" class="btn btn-primary portal-auth-submit" id="btnPortalPhoneSend" ${actionDisabled}>📱 ${fn.t("Send OTP on Mobile", "मोबाइल पर OTP भेजें")}</button>
+            `}
           ` : `
-          <button type="button" class="btn btn-primary portal-auth-submit" id="btnPortalPhoneSend" ${actionDisabled}>📱 ${fn.t("Send OTP on Mobile", "मोबाइल पर OTP भेजें")}</button>
+            ${renderPortalDualOtpCardHtml(state.portalAuthEmailVal || recentEmail || "", state.portalPhoneNumberVal || "")}
           `}
-        ` : `
-          ${renderPortalDualOtpCardHtml(state.portalAuthEmailVal || "", state.portalPhoneNumberVal || "")}
-        `}
 
-        ${showGoogle ? `
-        <div class="portal-auth-divider"><span>${fn.t("or continue with", "या जारी रखें")}</span></div>
-        <button type="button" class="btn portal-auth-google" id="btnPortalAuthGoogle" ${actionDisabled}>${googleLogoSvg}<span>${fn.t("Continue with Google", "Google से जारी रखें")}</span></button>
-        ` : ""}
-
-        ${state.portalAuthNotice ? `<div class="portal-auth-alert is-ok" role="status">${fn.esc(state.portalAuthNotice)}</div>` : ""}
-
-        <label class="portal-auth-consent">
-          <input type="checkbox" id="chkPortalGuardianConsent" ${consentOk ? "checked" : ""} />
-          <span>${fn.t("I am 18+ or have parent/guardian permission for cloud sync", "मेरी उम्र 18+ है या मेरे पास क्लाउड सिंक के लिए अभिभावक की अनुमति है")}</span>
-        </label>
-
-        <div class="portal-auth-foot">
-          ${state.portalLeaderboardConfig.enabled !== false && state.portalLeaderboardConfig.allowGuestView !== false ? `<button type="button" class="btn btn-sm" id="btnPortalAuthOpenLb" style="width:100%;">🏆 ${fn.t("View Leaderboard (Without Login)", "बिना लॉगिन लीडरबोर्ड देखें")}</button>` : ""}
-          <div class="portal-auth-links">
-            <button type="button" class="btn btn-sm" data-portal-open-info="privacy">🔒 ${fn.t("Privacy Policy", "गोपनीयता")}</button>
-            <button type="button" class="btn btn-sm" data-portal-open-info="about">ℹ️ ${fn.t("About Us", "हमारे बारे में")}</button>
-            <button type="button" class="btn btn-sm" data-portal-open-info="terms">📜 ${fn.t("Terms", "नियम")}</button>
-            <button type="button" class="btn btn-sm" data-portal-open-info="robots">🤖 robots.txt</button>
-            <button type="button" class="btn btn-sm" data-portal-open-info="contact">💬 ${fn.t("Contact", "संपर्क")}</button>
-          </div>
-        </div>
-      `;
+          ${consentHtml}
+          `;
+        }
       }
-      return `
+      const gateLocked = fn.isPortalAuthGateRequired();
+      return gateLocked ? `
+      <div class="portal-auth-fullscreen" id="portalAuthBackdrop" role="dialog" aria-modal="true" aria-label="${fn.t("Sign in to AbhyasOS", "AbhyasOS में साइन इन करें")}">
+        <div class="portal-auth-modal">
+          ${body}
+        </div>
+      </div>
+    ` : `
       <div class="onboarding-backdrop" id="portalAuthBackdrop" style="z-index:1700;">
         <div class="onboarding-modal portal-auth-modal">
-          <button type="button" class="portal-auth-close" id="btnClosePortalAuth" aria-label="Close">✕</button>
+          <button type="button" class="portal-auth-close" id="btnClosePortalAuth" aria-label="${fn.t("Close", "बंद करें")}">✕</button>
           ${body}
         </div>
       </div>
@@ -18290,22 +18386,127 @@ ${found}` : found;
         if (MODE === "dashboard") fn.renderDashboard();
         else fn.renderPortalGlobalOverlays();
       };
+      const preserveAuthDraftInputs = function() {
+        const nm = document.getElementById("portalAuthName");
+        if (nm) state.portalAuthNameVal = String(nm.value || "");
+        const em = document.getElementById("portalAuthEmail");
+        if (em) state.portalAuthEmailVal = String(em.value || "");
+        const ph = document.getElementById("portalAuthPhone");
+        if (ph) state.portalPhoneNumberVal = String(ph.value || "");
+      };
+      const requireConsentOk = function() {
+        if (state.portalGuardianConsentChecked) return true;
+        state.portalConsentHighlight = true;
+        state.portalAuthError = fn.t("Please agree to the Privacy Policy & Terms first.", "कृपया पहले गोपनीयता नीति और शर्तों से सहमत हों।");
+        refreshAuthUi();
+        return false;
+      };
       const btnClosePortalAuth = document.getElementById("btnClosePortalAuth");
       if (btnClosePortalAuth) btnClosePortalAuth.onclick = function() {
+        if (fn.isPortalAuthGateRequired()) return;
         state.portalAuthModalOpen = false;
         state.portalAuthBusy = false;
+        state.portalConsentHighlight = false;
+        refreshAuthUi();
+      };
+      const btnPortalAuthBack = document.getElementById("btnPortalAuthBack");
+      if (btnPortalAuthBack) btnPortalAuthBack.onclick = function() {
+        preserveAuthDraftInputs();
+        state.portalAuthStep = "welcome";
+        state.portalAuthError = "";
+        state.portalAuthNotice = "";
+        state.portalConsentHighlight = false;
+        refreshAuthUi();
+      };
+      const openEmailStep = function(signup) {
+        preserveAuthDraftInputs();
+        state.portalAuthMode = signup ? "signup" : "signin";
+        state.portalAuthStep = signup ? "signup" : "email_signin";
+        state.portalAuthError = "";
+        state.portalAuthNotice = "";
+        state.portalConsentHighlight = false;
+        refreshAuthUi();
+      };
+      const btnGoEmail = document.getElementById("btnPortalGoEmailSignIn");
+      if (btnGoEmail) btnGoEmail.onclick = function() { openEmailStep(false); };
+      const btnSwitchEmail = document.getElementById("btnPortalSwitchToSignIn");
+      if (btnSwitchEmail) btnSwitchEmail.onclick = function() { openEmailStep(false); };
+      const btnGoSignUp = document.getElementById("btnPortalGoSignUp");
+      if (btnGoSignUp) btnGoSignUp.onclick = function() { openEmailStep(true); };
+      const btnSwitchSignUp = document.getElementById("btnPortalSwitchToSignUp");
+      if (btnSwitchSignUp) btnSwitchSignUp.onclick = function() { openEmailStep(true); };
+      const btnGoOtp = document.getElementById("btnPortalGoOtp");
+      if (btnGoOtp) btnGoOtp.onclick = function() {
+        preserveAuthDraftInputs();
+        const cfg = state.portalAuthSettings || fn.DEFAULT_PORTAL_AUTH_SETTINGS;
+        state.portalAuthSignInTab = cfg.phoneSmsEnabled !== false ? "phone" : "otp";
+        state.portalAuthStep = "otp";
+        state.portalAuthError = "";
+        state.portalAuthNotice = "";
+        state.portalConsentHighlight = false;
+        refreshAuthUi();
+      };
+      const btnRecentContinue = document.getElementById("btnPortalRecentContinue");
+      if (btnRecentContinue) btnRecentContinue.onclick = function() {
+        const aNow = state.portalGoogleAuth || {};
+        const recProv = String(aNow.recentProvider || "").toLowerCase();
+        const recEmail = String(aNow.recentEmail || "").trim();
+        if (recProv.includes("google") || !recEmail.includes("@")) {
+          if (!requireConsentOk()) return;
+          state.portalAuthBusy = true;
+          state.portalAuthError = "";
+          refreshAuthUi();
+          if (window.AndroidBridge && window.AndroidBridge.requestGoogleSignIn) window.AndroidBridge.requestGoogleSignIn();
+          else {
+            state.portalAuthBusy = false;
+            state.portalAuthError = fn.t("Google sign-in is available inside the Android app.", "Google साइन इन Android ऐप के अंदर उपलब्ध है।");
+            refreshAuthUi();
+          }
+        } else {
+          state.portalAuthEmailVal = recEmail;
+          openEmailStep(false);
+        }
+      };
+      const btnDismissRecent = document.getElementById("btnPortalDismissRecent");
+      if (btnDismissRecent) btnDismissRecent.onclick = function() {
+        if (window.AndroidBridge && typeof window.AndroidBridge.dismissRecentLoginHint === "function") {
+          window.AndroidBridge.dismissRecentLoginHint();
+        }
+        if (state.portalGoogleAuth) {
+          state.portalGoogleAuth.recentEmail = "";
+          state.portalGoogleAuth.recentName = "";
+          state.portalGoogleAuth.recentProvider = "";
+        }
+        refreshAuthUi();
+      };
+      const btnContinueGuest = document.getElementById("btnPortalContinueGuest");
+      if (btnContinueGuest) btnContinueGuest.onclick = function() {
+        state.portalGuestMode = true;
+        state.portalAuthModalOpen = false;
+        state.portalAuthBusy = false;
+        state.portalAuthError = "";
+        state.portalAuthNotice = "";
+        state.portalConsentHighlight = false;
+        if (window.AndroidBridge && typeof window.AndroidBridge.setGuestModeActive === "function") {
+          try {
+            window.AndroidBridge.setGuestModeActive(true);
+          } catch (_e) {
+          }
+        }
+        fn.showPortalToast(fn.t("👤 Guest Mode active — study offline & preview leaderboard anytime.", "👤 Guest Mode चालू — ऑफ़लाइन पढ़ें व लीडरबोर्ड देखें।"), "ok");
         refreshAuthUi();
       };
       document.querySelectorAll("[data-portal-auth-tab]").forEach(function(b) {
         b.onclick = function() {
-          state.portalAuthSignInTab = b.getAttribute("data-portal-auth-tab") || "email";
+          preserveAuthDraftInputs();
+          state.portalAuthSignInTab = b.getAttribute("data-portal-auth-tab") || "phone";
           state.portalAuthError = "";
           refreshAuthUi();
         };
       });
       const portalAuthBackdrop = document.getElementById("portalAuthBackdrop");
       if (portalAuthBackdrop) portalAuthBackdrop.onclick = function(e) {
-        if (e.target === portalAuthBackdrop) {
+        if (!fn.isPortalAuthGateRequired() && e.target === portalAuthBackdrop) {
           state.portalAuthModalOpen = false;
           state.portalAuthBusy = false;
           refreshAuthUi();
@@ -18315,11 +18516,15 @@ ${found}` : found;
       if (chkPortalGuardian) {
         chkPortalGuardian.onchange = function() {
           state.portalGuardianConsentChecked = !!chkPortalGuardian.checked;
-          const disable = state.portalAuthBusy;
-          ["btnPortalAuthGoogle", "btnPortalAuthSubmit", "btnPortalPhoneSend", "btnPortalPhoneVerify", "btnPortalPhoneResend", "btnPortalEmailLink"].forEach(function(bid) {
-            const b = document.getElementById(bid);
-            if (b) b.disabled = disable;
-          });
+          state.portalConsentDirty = true;
+          state.portalConsentHighlight = false;
+          if (state.portalAuthError && chkPortalGuardian.checked) state.portalAuthError = "";
+          if (window.AndroidBridge && typeof window.AndroidBridge.setPolicyConsentAccepted === "function") {
+            try {
+              window.AndroidBridge.setPolicyConsentAccepted(state.portalGuardianConsentChecked);
+            } catch (_e) {
+            }
+          }
         };
       }
       const btnPortalRequestDeletion = document.getElementById("btnPortalRequestDeletion");
@@ -18341,11 +18546,7 @@ ${found}` : found;
       };
       const btnPortalAuthGoogle = document.getElementById("btnPortalAuthGoogle");
       if (btnPortalAuthGoogle) btnPortalAuthGoogle.onclick = function() {
-        if (!state.portalGuardianConsentChecked) {
-          state.portalAuthError = fn.t("Please confirm 18+ / parent-guardian consent first.", "कृपया पहले 18+ / अभिभावक अनुमति पर टिक करें।");
-          refreshAuthUi();
-          return;
-        }
+        if (!requireConsentOk()) return;
         state.portalAuthBusy = true;
         state.portalAuthError = "";
         refreshAuthUi();
@@ -18430,11 +18631,8 @@ ${found}` : found;
       };
       const btnPortalAuthSubmit = document.getElementById("btnPortalAuthSubmit");
       if (btnPortalAuthSubmit) btnPortalAuthSubmit.onclick = function() {
-        if (!state.portalGuardianConsentChecked) {
-          state.portalAuthError = fn.t("Please confirm 18+ / parent-guardian consent first.", "कृपया पहले 18+ / अभिभावक अनुमति पर टिक करें।");
-          refreshAuthUi();
-          return;
-        }
+        preserveAuthDraftInputs();
+        if (!requireConsentOk()) return;
         const emEl = document.getElementById("portalAuthEmail");
         const pwEl = document.getElementById("portalAuthPassword");
         const emailVal = emEl ? String(emEl.value || "").trim() : "";
@@ -18445,7 +18643,8 @@ ${found}` : found;
           refreshAuthUi();
           return;
         }
-        if (state.portalAuthMode === "signup" && pwVal.length < 6) {
+        const isSignUpStep = state.portalAuthStep === "signup" || state.portalAuthMode === "signup";
+        if (isSignUpStep && pwVal.length < 6) {
           state.portalAuthError = fn.t("Password must be at least 6 characters.", "पासवर्ड कम से कम 6 अक्षर का होना चाहिए।");
           refreshAuthUi();
           return;
@@ -18459,7 +18658,7 @@ ${found}` : found;
         state.portalAuthError = "";
         refreshAuthUi();
         const bridge = window.AndroidBridge || {};
-        if (state.portalAuthMode === "signup" && bridge.requestEmailPasswordSignUp) bridge.requestEmailPasswordSignUp(emailVal, pwVal);
+        if (isSignUpStep && bridge.requestEmailPasswordSignUp) bridge.requestEmailPasswordSignUp(emailVal, pwVal);
         else if (bridge.requestEmailPasswordSignIn) bridge.requestEmailPasswordSignIn(emailVal, pwVal);
         else {
           state.portalAuthBusy = false;
@@ -18490,6 +18689,8 @@ ${found}` : found;
         }
       };
       const portalPhoneSendHandler = function() {
+        preserveAuthDraftInputs();
+        if (!requireConsentOk()) return;
         const phEl = document.getElementById("portalAuthPhone");
         const phoneVal = phEl ? String(phEl.value || "").trim() : "";
         state.portalPhoneNumberVal = phoneVal;
@@ -18517,6 +18718,7 @@ ${found}` : found;
       if (btnPortalPhoneResend) btnPortalPhoneResend.onclick = portalPhoneSendHandler;
       const btnPortalPhoneVerify = document.getElementById("btnPortalPhoneVerify");
       if (btnPortalPhoneVerify) btnPortalPhoneVerify.onclick = function() {
+        if (!requireConsentOk()) return;
         const codeEl = document.getElementById("portalAuthPhoneCode");
         const codeVal = codeEl ? String(codeEl.value || "").trim() : "";
         if (codeVal.length < 4) {
@@ -18533,28 +18735,6 @@ ${found}` : found;
         else {
           state.portalAuthBusy = false;
           state.portalAuthError = fn.t("Mobile OTP is available inside the Android app.", "मोबाइल OTP Android ऐप के अंदर उपलब्ध है।");
-          refreshAuthUi();
-        }
-      };
-      const btnPortalEmailLink = document.getElementById("btnPortalEmailLink");
-      if (btnPortalEmailLink) btnPortalEmailLink.onclick = function() {
-        const emEl = document.getElementById("portalAuthEmail");
-        const emailVal = emEl ? String(emEl.value || "").trim() : "";
-        state.portalAuthEmailVal = emailVal;
-        if (!emailVal || emailVal.indexOf("@") < 0 || emailVal.indexOf(".") < 0) {
-          state.portalAuthError = fn.t("Please enter a valid email address.", "कृपया सही ईमेल डालें।");
-          state.portalAuthNotice = "";
-          refreshAuthUi();
-          return;
-        }
-        state.portalAuthBusy = true;
-        state.portalAuthError = "";
-        state.portalAuthNotice = "";
-        refreshAuthUi();
-        if (window.AndroidBridge && window.AndroidBridge.requestEmailLinkSignIn) window.AndroidBridge.requestEmailLinkSignIn(emailVal);
-        else {
-          state.portalAuthBusy = false;
-          state.portalAuthError = fn.t("Email link is available inside the Android app.", "ईमेल लिंक Android ऐप के अंदर उपलब्ध है।");
           refreshAuthUi();
         }
       };
@@ -18589,24 +18769,6 @@ ${found}` : found;
           } catch (_e) {
           }
         });
-      };
-      const btnDualEmailLink = document.getElementById("btnPortalDualEmailLink");
-      if (btnDualEmailLink) btnDualEmailLink.onclick = function() {
-        const email = String(document.getElementById("inpPortalDualOtpEmail") && document.getElementById("inpPortalDualOtpEmail").value || "").trim();
-        state.portalDualOtpEmailVal = email;
-        if (!/^\S+@\S+\.\S+$/.test(email)) {
-          state.portalDualOtpStatus = fn.t("Enter a valid email address.", "मान्य ईमेल पता डालें।");
-          refreshAuthUi();
-          return;
-        }
-        if (window.AndroidBridge && typeof window.AndroidBridge.requestEmailLinkSignIn === "function") {
-          state.portalAuthBusy = true;
-          window.AndroidBridge.requestEmailLinkSignIn(email);
-          state.portalDualOtpStatus = fn.t("Verification email link requested…", "सत्यापन ईमेल लिंक भेजा जा रहा है…");
-        } else {
-          state.portalDualOtpStatus = fn.t("Email link requires Android Firebase bridge.", "ईमेल लिंक Android ऐप में उपलब्ध है।");
-        }
-        refreshAuthUi();
       };
       const btnDualEmailVerify = document.getElementById("btnPortalDualVerifyEmailOtp");
       if (btnDualEmailVerify) btnDualEmailVerify.onclick = function() {
@@ -19963,10 +20125,13 @@ ${found}` : found;
       }).join("")}
           </div>
           <div class="lb-pinned-me">
-            <div style="font-size:10.5px;font-weight:800;opacity:0.85;">${fn.t("YOUR PINNED RANK", "आपकी पिन की गई रैंक")} · ${myXp.totalXp} XP (${myXp.practiceQuestions} Qs · ${myXp.focusMinutes}m · ${myXp.completedChapters} Ch)</div>
-            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:2px;">
-              <div><strong>${data.myRank > 0 ? `#${data.myRank}` : "Unranked"}</strong> · ${fn.esc(data.myName || "Student")} (${fn.esc(data.myDistrict || "Patna")})</div>
-              <div style="font-weight:900;">${myEntry ? sc !== "mega" ? `${Math.round(myEntry.composite_xp != null ? myEntry.composite_xp : myEntry.score || 0)} XP · ${myEntry.accuracy_pct || 0}%` : `${fn.formatHalfMarkPortal(myEntry.score)}/${Math.round(myEntry.max_marks || 70)} · ${myEntry.accuracy_pct || 0}%` : `${myXp.totalXp} XP`}</div>
+            <div style="font-size:10.5px;font-weight:800;opacity:0.85;">${isSignedIn ? `${fn.t("YOUR PINNED RANK", "आपकी पिन की गई रैंक")} · ${myXp.totalXp} XP (${myXp.practiceQuestions} Qs · ${myXp.focusMinutes}m · ${myXp.completedChapters} Ch)` : fn.t("GUEST PREVIEW · SIGN IN TO SYNC YOUR RANK", "गेस्ट प्रीव्यू · अपनी रैंक सिंक करने के लिए साइन इन करें")}</div>
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:4px;flex-wrap:wrap;">
+              <div><strong>${isSignedIn ? data.myRank > 0 ? `#${data.myRank}` : "Unranked" : fn.t("Guest", "अतिथि")}</strong> · ${fn.esc(data.myName || "Student")} (${fn.esc(data.myDistrict || "Patna")})</div>
+              <div style="display:flex;align-items:center;gap:8px;">
+                <span style="font-weight:900;">${myEntry && isSignedIn ? sc !== "mega" ? `${Math.round(myEntry.composite_xp != null ? myEntry.composite_xp : myEntry.score || 0)} XP · ${myEntry.accuracy_pct || 0}%` : `${fn.formatHalfMarkPortal(myEntry.score)}/${Math.round(myEntry.max_marks || 70)} · ${myEntry.accuracy_pct || 0}%` : `${myXp.totalXp} XP`}</span>
+                ${!isSignedIn ? `<button type="button" class="btn btn-primary btn-sm" id="btnPortalLbSignInNow">${fn.t("Sign In", "साइन इन")}</button>` : ""}
+              </div>
             </div>
           </div>
           `}
@@ -20000,10 +20165,13 @@ ${found}` : found;
       if (!state.portalInfoPagesOpen) return "";
       return `
       <div class="onboarding-backdrop" id="portalInfoPagesBackdrop" style="z-index:1780;">
-        <div class="onboarding-modal" style="max-width:620px;max-height:86vh;overflow-y:auto;">
-          <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:10px;">
-            <div style="font-size:15.5px;font-weight:900;">ℹ️ ${fn.t("AbhyasOS — Pages & Policies", "AbhyasOS — पेज व नीतियाँ")}</div>
-            <button type="button" class="btn btn-sm" id="btnClosePortalInfoPages">✕</button>
+        <div class="onboarding-modal" style="max-width:600px;max-height:86vh;overflow-y:auto;">
+          <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:12px;">
+            <div>
+              <div style="font-size:15.5px;font-weight:900;">🛡️ ${fn.t("Policies, Rules & About", "नीतियाँ, नियम व परिचय")}</div>
+              <div style="font-size:11.5px;color:var(--muted);">${fn.t("AbhyasOS Offline-First Student Guidelines", "AbhyasOS छात्र मार्गदर्शिका व नियम")}</div>
+            </div>
+            <button type="button" class="btn btn-sm" id="btnClosePortalInfoPages" aria-label="${fn.t("Close", "बंद करें")}">✕</button>
           </div>
           ${_sharedRenderInfoPagesModalHtml ? _sharedRenderInfoPagesModalHtml(state.portalInfoPageActive, state.studyMedium === "en") : ""}
         </div>
@@ -21381,14 +21549,32 @@ ${found}` : found;
         if (MODE === "dashboard") fn.renderDashboard();
         else fn.renderPortalGlobalOverlays();
       };
+      const btnGuestBannerSignIn = document.getElementById("btnGuestBannerSignIn");
+      if (btnGuestBannerSignIn) btnGuestBannerSignIn.onclick = function() {
+        if (typeof window.openPortalAccountModal === "function") window.openPortalAccountModal();
+      };
+      const btnPortalLbSignInNow = document.getElementById("btnPortalLbSignInNow");
+      if (btnPortalLbSignInNow) btnPortalLbSignInNow.onclick = function() {
+        state.portalLeaderboardOpen = false;
+        if (typeof window.openPortalAccountModal === "function") window.openPortalAccountModal();
+      };
       document.querySelectorAll("[data-portal-open-info]").forEach(function(btn) {
-        btn.onclick = function() {
+        btn.onclick = function(ev) {
+          if (ev && ev.preventDefault) ev.preventDefault();
           state.portalInfoPageActive = this.getAttribute("data-portal-open-info") || "privacy";
           state.portalInfoPagesOpen = true;
           if (MODE === "dashboard") fn.renderDashboard();
           else fn.renderPortalGlobalOverlays();
         };
       });
+      const portalInfoBg = document.getElementById("portalInfoPagesBackdrop");
+      if (portalInfoBg) portalInfoBg.onclick = function(e) {
+        if (e.target === portalInfoBg) {
+          state.portalInfoPagesOpen = false;
+          if (MODE === "dashboard") fn.renderDashboard();
+          else fn.renderPortalGlobalOverlays();
+        }
+      };
       document.querySelectorAll("[data-info-page-tab]").forEach(function(btn) {
         btn.onclick = function() {
           state.portalInfoPageActive = this.getAttribute("data-info-page-tab") || "privacy";
@@ -26448,7 +26634,15 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
       return getOverallCompletedChaptersProgress(loadCompletedChaptersMap(), fn.loadSubjectsIndex());
     }
     function renderDashboard() {
-      if (fn.isPortalAuthGateRequired()) state.portalAuthModalOpen = true;
+      fn.syncNativePreLoginAndGuestChrome();
+      if (fn.isPortalAuthGateRequired()) {
+        state.portalAuthModalOpen = true;
+        const gateHtml = `<div class="portal-auth-canvas">${fn.renderPortalAuthModalHtml()}${fn.renderPortalInfoPagesModalHtml()}</div>`;
+        fn.setPortalAppHtml(gateHtml);
+        fn.bindDashboardEvents();
+        fn.renderPortalGlobalOverlays();
+        return;
+      }
       const subs = fn.loadSubjectsIndex();
       if ((!state.boardSubId || !fn.isSubjectEnabled(state.boardSubId)) && subs[0]) {
         state.boardSubId = subs[0].id;
@@ -26550,6 +26744,16 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
         fn.bindBottomSheetEvents();
         fn.renderPortalGlobalOverlays();
         return;
+      }
+      if (state.portalGuestMode && !(state.portalGoogleAuth && state.portalGoogleAuth.signedIn)) {
+        html += `
+        <section class="portal-guest-banner">
+          <div style="min-width:0;flex:1 1 200px;">
+            <div style="font-size:13px;font-weight:900;color:var(--ink);">👤 ${fn.t("Guest View · Studying Offline", "गेस्ट मोड · ऑफ़लाइन पढ़ाई")}</div>
+            <div style="font-size:11.5px;color:var(--muted);margin-top:2px;">${fn.t("Notes, 13-mode Revision, Practice Tests & Leaderboard preview active. Sign in anytime for cloud vault sync.", "नोट्स, रिवीज़न, टेस्ट व लीडरबोर्ड प्रीव्यू उपलब्ध हैं। क्लाउड सिंक के लिए कभी भी साइन इन करें।")}</div>
+          </div>
+          <button type="button" class="btn btn-primary btn-sm" id="btnGuestBannerSignIn">🔐 ${fn.t("Sign In / Sync", "साइन इन करें")}</button>
+        </section>`;
       }
       html += fn.renderPortalOemStoreBannerHtml();
       html += fn.renderPortalCommunityBannersHtml();
@@ -27000,7 +27204,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
           <button type="button" class="btn btn-sm" data-portal-open-info="privacy">🔒 ${fn.t("Privacy", "गोपनीयता")}</button>
           <button type="button" class="btn btn-sm" data-portal-open-info="about">ℹ️ ${fn.t("About Us", "हमारे बारे में")}</button>
           <button type="button" class="btn btn-sm" data-portal-open-info="terms">📜 ${fn.t("Terms", "नियम")}</button>
-          <button type="button" class="btn btn-sm" data-portal-open-info="robots">🤖 robots.txt</button>
+          <button type="button" class="btn btn-sm" data-portal-open-info="contact">💬 ${fn.t("Support", "सहायता")}</button>
         </div>
       </section>
     `;
@@ -27274,18 +27478,18 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
             <button type="button" class="btn btn-sm" id="btnPortalObSkip">${obT("Skip", "छोड़ें")}</button>
           </div>
           <div class="onboarding-progress-track"><div class="onboarding-progress-fill" style="width:${progressPct}%;"></div></div>
-          ${step === 1 ? `
-            <div style="margin:10px 0 12px;padding:12px;border-radius:12px;border:1.5px solid rgba(37,99,235,0.28);background:rgba(37,99,235,0.06);">
-              ${state.portalGoogleAuth && state.portalGoogleAuth.signedIn ? `
-                <div style="font-size:12.5px;font-weight:800;color:#16a34a;">✓ ${obT("Signed in as", "लॉगिन है:")} ${fn.esc(state.portalGoogleAuth.email || state.portalGoogleAuth.displayName || "Student")}</div>
-              ` : `
-                <div style="font-size:12.5px;font-weight:900;color:var(--ink);margin-bottom:4px;">☁️ ${obT("Save your study progress in Cloud", "अपनी पढ़ाई का प्रोग्रेस क्लाउड में सेव करें")}</div>
-                <div style="font-size:11.5px;color:var(--muted);margin-bottom:10px;">${obT("Sign in with Google so your chapters, XP, and tests stay safe across devices.", "Google से लॉगिन करें ताकि आपके अध्याय, XP और टेस्ट सुरक्षित रहें।")}</div>
-                <div style="display:flex;gap:8px;flex-wrap:wrap;">
-                  <button type="button" class="btn btn-primary btn-sm" id="btnPortalObGoogleSignIn" style="flex:1;">🔐 ${obT("Continue with Google", "Google से लॉगिन करें")}</button>
-                  <button type="button" class="btn btn-sm" id="btnPortalObOtherAuth">${obT("Other options", "अन्य विकल्प")}</button>
-                </div>
-              `}
+          ${step === 1 && state.portalGoogleAuth && state.portalGoogleAuth.signedIn ? `
+            <div style="margin:10px 0 12px;padding:10px 12px;border-radius:12px;border:1px solid rgba(16,185,129,0.35);background:rgba(16,185,129,0.08);">
+              <div style="font-size:12.5px;font-weight:800;color:#10b981;">✓ ${obT("Signed in as", "लॉगिन है:")} ${fn.esc(state.portalGoogleAuth.email || state.portalGoogleAuth.displayName || "Student")}</div>
+            </div>
+          ` : step === 1 && !state.portalGuestMode ? `
+            <div style="margin:10px 0 12px;padding:12px;border-radius:12px;border:1px solid var(--border);background:color-mix(in srgb, var(--brand) 6%, var(--bg));">
+              <div style="font-size:12.5px;font-weight:900;color:var(--ink);margin-bottom:4px;">☁️ ${obT("Save your study progress in Cloud", "अपनी पढ़ाई का प्रोग्रेस क्लाउड में सेव करें")}</div>
+              <div style="font-size:11.5px;color:var(--muted);margin-bottom:10px;">${obT("Sign in with Google so your chapters, XP, and tests stay safe across devices.", "Google से लॉगिन करें ताकि आपके अध्याय, XP और टेस्ट सुरक्षित रहें।")}</div>
+              <div style="display:flex;gap:8px;flex-wrap:wrap;">
+                <button type="button" class="btn btn-primary btn-sm" id="btnPortalObGoogleSignIn" style="flex:1;">🔐 ${obT("Continue with Google", "Google से लॉगिन करें")}</button>
+                <button type="button" class="btn btn-sm" id="btnPortalObOtherAuth">${obT("Other options", "अन्य विकल्प")}</button>
+              </div>
             </div>
           ` : ""}
           <div class="onboarding-step-stage dir-${state.portalOnboardingStepDir}">${body}</div>
@@ -31875,6 +32079,17 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
         state.portalTargetModalOpen = true;
         if (MODE === "dashboard") fn.renderDashboard();
       };
+      window.openPortalSyllabusModal = function() {
+        fn.closeAllPortalModals();
+        state.portalLiveSyllabusModalOpen = true;
+        if (MODE === "dashboard") fn.renderDashboard();
+      };
+      window.openPortalFlashcards = function() {
+        fn.closeAllPortalModals();
+        state.formulaSheetOpen = false;
+        state.qrMode = "flashcards";
+        if (MODE === "revision") fn.renderRevisionView();
+      };
       window.refreshDashboard = function() {
         state.analytics = fn.loadAnalytics();
         state.quickRev = fn.loadQuickRev();
@@ -32348,9 +32563,11 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
           }
         }
         fn.closeAllPortalModals();
+        state.portalAuthStep = "welcome";
         state.portalAuthModalOpen = true;
         state.portalAuthError = "";
         state.portalAuthNotice = "";
+        state.portalConsentHighlight = false;
         fn.renderPortalGlobalOverlays();
         if (MODE === "dashboard") fn.renderDashboard();
       };
@@ -32373,6 +32590,10 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
         if (MODE === "dashboard") fn.renderDashboard();
       };
       window.onNativeSignedOut = function() {
+        const curRecentEmail = state.portalGoogleAuth && state.portalGoogleAuth.recentEmail || "";
+        const curRecentName = state.portalGoogleAuth && state.portalGoogleAuth.recentName || "";
+        const curRecentProvider = state.portalGoogleAuth && state.portalGoogleAuth.recentProvider || "";
+        const curConsent = Boolean(state.portalGoogleAuth && state.portalGoogleAuth.consentAccepted);
         state.portalGoogleAuth = {
           configured: !!(state.portalGoogleAuth && state.portalGoogleAuth.configured),
           signedIn: false,
@@ -32381,13 +32602,23 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
           uid: "",
           email: "",
           displayName: "",
-          photoUrl: ""
+          photoUrl: "",
+          recentEmail: curRecentEmail,
+          recentName: curRecentName,
+          recentProvider: curRecentProvider,
+          consentAccepted: curConsent
         };
+        state.portalGuestMode = false;
+        state.portalAuthStep = "welcome";
         state.portalAuthBusy = false;
         state.portalAuthError = "";
         state.portalAuthNotice = "";
+        state.portalAuthNameVal = "";
+        state.portalAuthEmailVal = "";
         state.portalPhoneStage = "enter";
+        state.portalPhoneNumberVal = "";
         state.portalPhoneLinkStage = "enter";
+        state.portalConsentHighlight = false;
         state.portalAdminModalOpen = false;
         state.portalAdminLoading = false;
         state.portalAdminAttempted = false;
@@ -32400,11 +32631,16 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
           localStorage.removeItem("abhyasos.viewAsTrack.v1");
           localStorage.removeItem("abhyasos.emailVerified.v1");
           localStorage.removeItem("abhyasos.verifiedPhone.v1");
+          localStorage.removeItem("abhyasos.pendingOtp.v1.phone");
+          localStorage.removeItem("abhyasos.pendingOtp.v1.email");
         } catch (_e) {
         }
         state.portalLastUninstallMarker = "";
         fn.stopPortalUninstallLockListener();
-        if (window.AndroidBridge && typeof window.AndroidBridge.syncRoleChrome === "function") {
+        if (fn.isPortalAuthGateRequired()) {
+          state.portalAuthModalOpen = true;
+          fn.syncNativePreLoginAndGuestChrome();
+        } else if (window.AndroidBridge && typeof window.AndroidBridge.syncRoleChrome === "function") {
           try {
             window.AndroidBridge.syncRoleChrome("student", false);
           } catch (_e) {

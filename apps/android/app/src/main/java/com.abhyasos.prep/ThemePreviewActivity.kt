@@ -77,7 +77,9 @@ class ThemePreviewActivity : AppCompatActivity() {
     private val DEVICE_WIDTH_DP = mapOf("phone" to 375f, "tablet" to 768f, "desktop" to 1024f)
 
     override fun onCreate(savedInstanceState: Bundle?) {
+        AppPreferences.applyNightMode(AppPreferences.getThemeMode(this))
         super.onCreate(savedInstanceState)
+        SystemBarInsets.enableEdgeToEdgeForTheme(this)
 
         val root = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
         val scroll = ScrollView(this).apply { isFillViewport = true }
@@ -207,6 +209,16 @@ class ThemePreviewActivity : AppCompatActivity() {
         content.addView(dirtyHint)
 
         setContentView(root)
+        SystemBarInsets.applyContainer(window, root, includeIme = true)
+        val pal = com.abhyasos.prep.theme.NativeThemePaletteResolver.resolve(this)
+        root.setBackgroundColor(pal.surfaceBg)
+        SystemBarInsets.applySystemBarColors(
+            window = window,
+            statusBarColor = pal.surfaceBg,
+            navigationBarColor = pal.surfaceBg,
+            lightStatusBars = com.abhyasos.prep.theme.NativeThemePaletteResolver.isLightColorInt(pal.surfaceBg),
+            lightNavigationBars = !pal.isDark
+        )
 
         loadTokens()
     }

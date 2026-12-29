@@ -60,6 +60,11 @@ internal object SystemBarInsets {
             navigationBarStyle = navBarStyle
         )
         applyDisplayCutoutMode(activity.window)
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
+            activity.window.isStatusBarContrastEnforced = false
+            activity.window.isNavigationBarContrastEnforced = false
+        }
+        pal?.let { activity.window.decorView.setBackgroundColor(it.surfaceBg) }
     }
 
     /**
@@ -83,8 +88,8 @@ internal object SystemBarInsets {
     }
 
     /**
-     * Updates system bar icon appearance on all API levels and sets explicit bar
-     * colors only on API < 35 (where `statusBarColor`/`navigationBarColor` are not deprecated no-ops).
+     * Keeps system bars transparent so theme-colored app surfaces extend cleanly behind
+     * the notch/cutout and navigation bars, while updating light/dark bar icon legibility.
      */
     fun applySystemBarColors(
         window: Window,
@@ -96,10 +101,15 @@ internal object SystemBarInsets {
         if (Build.VERSION.SDK_INT < Build.VERSION_CODES.VANILLA_ICE_CREAM) {
             @Suppress("DEPRECATION")
             run {
-                window.statusBarColor = statusBarColor
-                window.navigationBarColor = navigationBarColor
+                window.statusBarColor = Color.TRANSPARENT
+                window.navigationBarColor = Color.TRANSPARENT
             }
         }
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
+            window.isStatusBarContrastEnforced = false
+            window.isNavigationBarContrastEnforced = false
+        }
+        window.decorView.setBackgroundColor(navigationBarColor)
         WindowInsetsControllerCompat(window, window.decorView).apply {
             isAppearanceLightStatusBars = lightStatusBars
             isAppearanceLightNavigationBars = lightNavigationBars

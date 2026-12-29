@@ -680,8 +680,9 @@ internal fun MainActivity.showStudentProfileDialog() {
         setTextSize(TypedValue.COMPLEX_UNIT_SP, 13f)
         setTypeface(null, Typeface.BOLD)
     })
+    val streakSingleLine = binding.topAppBar.btnTopBarStreak.text.toString().replace("\n", " ").trim()
     val badgeSummary = buildList {
-        add("🔥 ${binding.topAppBar.btnTopBarStreak.text} Streak")
+        add("$streakSingleLine Streak")
         add("📖 $completedCount ${if (isEn) "Chapters Done" else "अध्याय पूर्ण"}")
         add("📝 $histLen ${if (isEn) "Tests Taken" else "टेस्ट पूर्ण"}")
         if (completedCount >= 5) add("🏅 NCERT Finisher")

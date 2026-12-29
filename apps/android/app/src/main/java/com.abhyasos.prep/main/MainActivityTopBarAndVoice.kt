@@ -8,6 +8,9 @@ import android.os.Bundle
 import android.speech.RecognitionListener
 import android.speech.RecognizerIntent
 import android.speech.SpeechRecognizer
+import android.text.SpannableStringBuilder
+import android.text.Spanned
+import android.text.style.AbsoluteSizeSpan
 import android.util.Log
 import android.view.View
 import android.widget.Toast
@@ -112,7 +115,7 @@ internal fun MainActivity.setupTopBar() {
     }
     refreshTopBarStreakBadge()
     refreshTopBarTargetBadge(0, 3)
-    binding.topAppBar.btnTopBarXp.text = "⭐ 0 XP"
+    refreshTopBarXpBadge(0)
     val installBannerClick: () -> Unit = {
         val ready = GitHubUpdater.getDownloadedReadyApk(this)
         if (ready != null) {
@@ -127,6 +130,27 @@ internal fun MainActivity.setupTopBar() {
 }
 
 
+internal fun formatTopBarCircleBadge(icon: String, label: String): CharSequence {
+    val ssb = SpannableStringBuilder()
+    ssb.append(icon)
+    ssb.setSpan(AbsoluteSizeSpan(11, true), 0, ssb.length, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE)
+    ssb.append("\n")
+    val start = ssb.length
+    ssb.append(label)
+    val labelSizeSp = if (label.length >= 5) 8 else 9
+    ssb.setSpan(AbsoluteSizeSpan(labelSizeSp, true), start, ssb.length, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE)
+    return ssb
+}
+
+
+@SuppressLint("SetTextI18n")
+internal fun MainActivity.refreshTopBarStreakBadgeValue(days: Int) {
+    val safeDays = days.coerceAtLeast(1)
+    binding.topAppBar.btnTopBarStreak.text = formatTopBarCircleBadge("🔥", "${safeDays}d")
+    binding.topAppBar.btnTopBarStreak.contentDescription = "$safeDays day study streak"
+}
+
+
 @SuppressLint("SetTextI18n")
 internal fun MainActivity.refreshTopBarStreakBadge() {
     val streak = try {
@@ -135,14 +159,28 @@ internal fun MainActivity.refreshTopBarStreakBadge() {
     } catch (_: Exception) {
         1
     }
-    binding.topAppBar.btnTopBarStreak.text = "🔥 ${streak}d"
+    refreshTopBarStreakBadgeValue(streak)
+}
+
+
+internal fun MainActivity.refreshTopBarXpBadge(totalXp: Int) {
+    val cleanXp = totalXp.coerceAtLeast(0)
+    val label = if (cleanXp >= 1000) {
+        String.format(Locale.US, "%.1fk", cleanXp / 1000.0).replace(".0k", "k")
+    } else {
+        "$cleanXp XP"
+    }
+    binding.topAppBar.btnTopBarXp.text = formatTopBarCircleBadge("⭐", label)
+    binding.topAppBar.btnTopBarXp.contentDescription = "$cleanXp XP"
 }
 
 
 internal fun MainActivity.refreshTopBarTargetBadge(done: Int, total: Int) {
     val safeTotal = total.coerceAtLeast(1)
     val safeDone = done.coerceIn(0, safeTotal)
-    binding.topAppBar.btnTopBarTarget.text = if (safeDone >= safeTotal) "🎯 ✓" else "🎯 ${safeDone}/${safeTotal}"
+    val label = if (safeDone >= safeTotal) "✓" else "$safeDone/$safeTotal"
+    binding.topAppBar.btnTopBarTarget.text = formatTopBarCircleBadge("🎯", label)
+    binding.topAppBar.btnTopBarTarget.contentDescription = "Daily target $safeDone of $safeTotal"
 }
 
 
@@ -150,18 +188,24 @@ internal fun MainActivity.refreshGoogleAuthTopBarChip() {
     runOnUiThread {
         if (isFinishing || isDestroyed) return@runOnUiThread
         val user = GoogleSignInManager.currentUser(this)
+        val isEn = printState.studyMedium == StudyMedium.ENGLISH
         binding.topAppBar.btnTopBarGoogleAuth.text = when {
+            user == null && isPortalGuestMode -> "🔑"
             user == null -> "G"
             GoogleSignInManager.isAdmin(this) -> "👑"
             else -> "✓"
         }
-        binding.topAppBar.btnTopBarGoogleAuth.contentDescription =
-            user?.email?.ifBlank { "Google account" } ?: "Sign in with Google"
+        binding.topAppBar.btnTopBarGoogleAuth.contentDescription = when {
+            user != null -> user.email.ifBlank { "Google account" }
+            isPortalGuestMode -> if (isEn) "Guest Mode — Sign in" else "गेस्ट मोड — साइन इन करें"
+            else -> "Sign in with Google"
+        }
     }
 }
 
 
 internal fun MainActivity.handleGoogleAuthTopBarTap() {
+    if (isPreLoginGateActive) return
     if (dashboardWebViewReady) {
         if (activeTabId != R.id.nav_dashboard) {
             binding.bottomNav.selectedItemId = R.id.nav_dashboard
@@ -206,8 +250,13 @@ internal fun MainActivity.applyMediumLocalizationToChrome() {
     runOnUiThread {
         if (isFinishing || isDestroyed) return@runOnUiThread
         val isEn = printState.studyMedium == StudyMedium.ENGLISH
-        val displayUserName = AppPreferences.getStudentName(this).trim()
-            .ifBlank { "Student" }
+        val rawName = AppPreferences.getStudentName(this).trim()
+        val displayUserName = when {
+            rawName.isNotBlank() && !rawName.equals("Student", ignoreCase = true) -> rawName
+            GoogleSignInManager.currentUser(this) == null && isPortalGuestMode -> if (isEn) "Guest" else "अतिथि"
+            rawName.isNotBlank() -> rawName
+            else -> "Student"
+        }
         val firstName = displayUserName.split(Regex("\\s+")).firstOrNull()?.takeIf { it.isNotBlank() } ?: "Student"
         val hour = Calendar.getInstance().get(Calendar.HOUR_OF_DAY)
         val greeting = if (isEn) {

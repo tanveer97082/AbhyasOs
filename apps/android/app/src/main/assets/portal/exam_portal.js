@@ -32359,7 +32359,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
         </button>
         <button type="button" class="test-mode-card" data-test-hub-panel="series">
           <span class="test-mode-title">📚 ${fn.t("2018–2027 Official Papers", "2018–2027 मॉडल व बोर्ड पेपर")}</span>
-          <span class="test-mode-sub">${subCatalog.length} ${fn.t("Setup, Model & Sent-Up Sets", "सेटअप, मॉडल व सेंट-अप सेट्स")} →</span>
+          <span class="test-mode-sub">${subCatalog.length} ${fn.t("exam sets", "परीक्षा सेट्स")} →</span>
         </button>
       </div>
     `;

@@ -5294,16 +5294,19 @@ html[data-theme="abhyas-dark"] .sb-live-btn, html[data-theme="amoled"] .sb-live-
 .admin-studio-rules-ta,
 .admin-studio-json-ta {
   width: 100%;
-  padding: 9px 10px;
+  box-sizing: border-box;
+  padding: 10px 10px 14px;
   border-radius: 10px;
   border: 1px solid var(--border-subtle, var(--border));
   background: var(--bg);
   color: var(--ink);
   font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
   font-size: 11px;
-  line-height: 1.42;
+  line-height: 1.5;
   resize: vertical;
+  overflow: auto;
 }
+.admin-studio-rules-ta { min-height: 168px; }
 .admin-studio-doc-list {
   max-height: 200px;
   overflow-y: auto;

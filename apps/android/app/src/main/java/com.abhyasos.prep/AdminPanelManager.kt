@@ -102,50 +102,50 @@ object AdminPanelManager {
 
         try {
             val (adminUid, token) = AdminPanelFirestoreHelpers.requireAdminToken(context)
-            val users = AdminPanelFirestoreHelpers.fetchCollection("${baseUrl()}/users", token, 50)
+            val users = AdminPanelFirestoreHelpers.fetchCollection(context, "${baseUrl()}/users", token, 50)
                 .map { AdminPanelFirestoreHelpers.redactUserRecordSecrets(it) }
-            val crashes = AdminPanelFirestoreHelpers.fetchCollection("${baseUrl()}/crash_reports", token, 30)
-            val activeLiveEvent = AdminPanelFirestoreHelpers.fetchDoc("${baseUrl()}/community_config/active_live_event", token)
-            val broadcastNotice = AdminPanelFirestoreHelpers.fetchDoc("${baseUrl()}/community_config/broadcast_notice", token)
-            val overrides = AdminPanelFirestoreHelpers.fetchCollection("${baseUrl()}/question_overrides", token, 2000)
+            val crashes = AdminPanelFirestoreHelpers.fetchCollection(context, "${baseUrl()}/crash_reports", token, 30)
+            val activeLiveEvent = AdminPanelFirestoreHelpers.fetchDoc(context, "${baseUrl()}/community_config/active_live_event", token)
+            val broadcastNotice = AdminPanelFirestoreHelpers.fetchDoc(context, "${baseUrl()}/community_config/broadcast_notice", token)
+            val overrides = AdminPanelFirestoreHelpers.fetchCollection(context, "${baseUrl()}/question_overrides", token, 2000)
             cacheOverridesLocally(context, overrides)
             val questionBankDocs = runCatching {
-                AdminPanelFirestoreHelpers.fetchCollection("${baseUrl()}/question_bank", token, 2000)
+                AdminPanelFirestoreHelpers.fetchCollection(context, "${baseUrl()}/question_bank", token, 2000)
             }.getOrDefault(emptyList())
             val uninstallRequests = runCatching {
-                AdminPanelFirestoreHelpers.fetchCollection("${baseUrl()}/uninstall_requests", token, 50)
+                AdminPanelFirestoreHelpers.fetchCollection(context, "${baseUrl()}/uninstall_requests", token, 50)
             }.getOrDefault(emptyList())
             val customRoles = runCatching {
-                AdminPanelFirestoreHelpers.fetchCollection("${baseUrl()}/custom_roles", token, 50)
+                AdminPanelFirestoreHelpers.fetchCollection(context, "${baseUrl()}/custom_roles", token, 50)
             }.getOrDefault(emptyList())
             val authSettings = runCatching {
-                AdminPanelFirestoreHelpers.fetchDoc("${baseUrl()}/app_config/auth_settings", token)
+                AdminPanelFirestoreHelpers.fetchDoc(context, "${baseUrl()}/app_config/auth_settings", token)
             }.getOrNull()
             if (authSettings != null && authSettings.length() > 0) {
                 cacheAuthSettingsLocally(context, authSettings)
             }
             val viewAsPolicy = runCatching {
-                AdminPanelFirestoreHelpers.fetchDoc("${baseUrl()}/app_config/view_as_policy", token)
+                AdminPanelFirestoreHelpers.fetchDoc(context, "${baseUrl()}/app_config/view_as_policy", token)
             }.getOrNull()
             val featureControls = runCatching {
-                AdminPanelFirestoreHelpers.fetchDoc("${baseUrl()}/app_config/feature_controls", token)
+                AdminPanelFirestoreHelpers.fetchDoc(context, "${baseUrl()}/app_config/feature_controls", token)
             }.getOrNull()
             if (featureControls != null && featureControls.length() > 0) {
                 AppPreferences.setFeatureControlsJson(context, featureControls.toString())
             }
             val updateRouter = runCatching {
-                AdminPanelFirestoreHelpers.fetchDoc("${baseUrl()}/app_config/update_router", token)
+                AdminPanelFirestoreHelpers.fetchDoc(context, "${baseUrl()}/app_config/update_router", token)
             }.getOrNull()
             if (updateRouter != null && updateRouter.length() > 0) {
                 AppPreferences.setUpdateRouterJson(context, updateRouter.toString())
             }
             val auditLogs = runCatching {
-                AdminPanelFirestoreHelpers.fetchCollection("${baseUrl()}/admin_audit", token, 50)
+                AdminPanelFirestoreHelpers.fetchCollection(context, "${baseUrl()}/admin_audit", token, 50)
                     .sortedByDescending { it.optString("timestampIso", "") }
                     .take(50)
             }.getOrDefault(emptyList())
             val deletionRequests = runCatching {
-                AdminPanelFirestoreHelpers.fetchCollection("${baseUrl()}/data_deletion_requests", token, 50)
+                AdminPanelFirestoreHelpers.fetchCollection(context, "${baseUrl()}/data_deletion_requests", token, 50)
                     .sortedByDescending { it.optString("requestedAt", "") }
             }.getOrDefault(emptyList())
             val liveTests = mutableListOf<JSONObject>()
@@ -193,9 +193,9 @@ object AdminPanelManager {
                 throw IllegalArgumentException("Invalid student UID")
             }
 
-            val rawProfile = AdminPanelFirestoreHelpers.fetchDoc("${baseUrl()}/users/$cleanUid", token) ?: JSONObject()
+            val rawProfile = AdminPanelFirestoreHelpers.fetchDoc(context, "${baseUrl()}/users/$cleanUid", token) ?: JSONObject()
             val privacyDoc = runCatching {
-                AdminPanelFirestoreHelpers.fetchDoc("${baseUrl()}/users/$cleanUid/vault_state/privacy", token)
+                AdminPanelFirestoreHelpers.fetchDoc(context, "${baseUrl()}/users/$cleanUid/vault_state/privacy", token)
             }.getOrNull()
             val consentGranted = rawProfile.optBoolean("diagnosticConsent", false) ||
                 (privacyDoc?.optBoolean("diagnosticConsent", false) == true)
@@ -212,7 +212,7 @@ object AdminPanelManager {
                     put("diagnosticConsent", false)
                 }
                 val summaryDoc = runCatching {
-                    AdminPanelFirestoreHelpers.fetchDoc("${baseUrl()}/users/$cleanUid/vault_state/summary", token)
+                    AdminPanelFirestoreHelpers.fetchDoc(context, "${baseUrl()}/users/$cleanUid/vault_state/summary", token)
                 }.getOrNull() ?: JSONObject()
                 val anonSummary = JSONObject().apply {
                     put("xp", summaryDoc.optInt("xp", 0))
@@ -235,10 +235,10 @@ object AdminPanelManager {
                 return@withContext Result.success(out)
             }
 
-            val summary = AdminPanelFirestoreHelpers.fetchDoc("${baseUrl()}/users/$cleanUid/vault_state/summary", token) ?: JSONObject()
-            val tests = AdminPanelFirestoreHelpers.fetchCollection("${baseUrl()}/users/$cleanUid/test_history", token, 20)
-            val chapters = AdminPanelFirestoreHelpers.fetchCollection("${baseUrl()}/users/$cleanUid/chapter_progress", token, 100)
-            val bookmarks = AdminPanelFirestoreHelpers.fetchCollection("${baseUrl()}/users/$cleanUid/bookmarks", token, 40)
+            val summary = AdminPanelFirestoreHelpers.fetchDoc(context, "${baseUrl()}/users/$cleanUid/vault_state/summary", token) ?: JSONObject()
+            val tests = AdminPanelFirestoreHelpers.fetchCollection(context, "${baseUrl()}/users/$cleanUid/test_history", token, 20)
+            val chapters = AdminPanelFirestoreHelpers.fetchCollection(context, "${baseUrl()}/users/$cleanUid/chapter_progress", token, 100)
+            val bookmarks = AdminPanelFirestoreHelpers.fetchCollection(context, "${baseUrl()}/users/$cleanUid/bookmarks", token, 40)
 
             val out = JSONObject().apply {
                 put("uid", cleanUid)
@@ -273,7 +273,7 @@ object AdminPanelManager {
                 throw IllegalStateException("Aap apna khud ka admin role nahi hata sakte.")
             }
 
-            val existingUser = runCatching { AdminPanelFirestoreHelpers.fetchDoc("${baseUrl()}/users/$cleanUid", token) }.getOrNull()
+            val existingUser = runCatching { AdminPanelFirestoreHelpers.fetchDoc(context, "${baseUrl()}/users/$cleanUid", token) }.getOrNull()
             val beforeRole = existingUser?.optString("role", "student").orEmpty().ifBlank { "student" }
             val existingStats = existingUser?.optJSONObject("topperStats") ?: JSONObject()
             val avgScore = existingStats.optDouble("avgScore", 0.0)
@@ -590,6 +590,7 @@ object AdminPanelManager {
                 throw IllegalArgumentException("Invalid class or subject.")
             }
             val (adminUid, token) = AdminPanelFirestoreHelpers.requireAdminToken(context)
+            var currentToken = token
             val query = "class=${URLEncoder.encode(cleanClass, "UTF-8")}" +
                 "&subject=${URLEncoder.encode(cleanSubject, "UTF-8")}" +
                 "&chapterId=$cleanChapterId"
@@ -598,12 +599,19 @@ object AdminPanelManager {
             val text = fetchWithRetry(3, 800) {
                 val conn = (URL("$PHP_BASE_URL/api/admin/content/chapter-full?$query").openConnection() as HttpURLConnection).apply {
                     requestMethod = "GET"
-                    setRequestProperty("Authorization", "Bearer $token")
+                    setRequestProperty("Authorization", "Bearer $currentToken")
                     connectTimeout = 15000
                     readTimeout = 15000
                 }
                 try {
                     val code = conn.responseCode
+                    if (code == 401) {
+                        val fresh = GoogleSignInManager.forceRefreshIdToken(context)
+                            ?: GoogleSignInManager.ensureFreshIdToken(context)
+                            ?: throw IllegalStateException("Auth token missing — please sign in again.")
+                        currentToken = fresh
+                        throw IllegalStateException("PHP chapter-full 401, retrying with fresh token")
+                    }
                     if (code !in 200..299) {
                         val err = readErrorBody(conn).take(500)
                         throw IllegalStateException("PHP chapter-full failed ($code): $err")
@@ -656,18 +664,26 @@ object AdminPanelManager {
                 throw IllegalArgumentException("Invalid class or subject.")
             }
             val (adminUid, token) = AdminPanelFirestoreHelpers.requireAdminToken(context)
+            var currentToken = token
             val query = "class=${URLEncoder.encode(cleanClass, "UTF-8")}" +
                 "&subject=${URLEncoder.encode(cleanSubject, "UTF-8")}" +
                 "&chapterId=$cleanChapterId"
             val text = fetchWithRetry(3, 800) {
                 val conn = (URL("$PHP_BASE_URL/api/admin/content/chapter-full?$query").openConnection() as HttpURLConnection).apply {
                     requestMethod = "GET"
-                    setRequestProperty("Authorization", "Bearer $token")
+                    setRequestProperty("Authorization", "Bearer $currentToken")
                     connectTimeout = 15000
                     readTimeout = 15000
                 }
                 try {
                     val code = conn.responseCode
+                    if (code == 401) {
+                        val fresh = GoogleSignInManager.forceRefreshIdToken(context)
+                            ?: GoogleSignInManager.ensureFreshIdToken(context)
+                            ?: throw IllegalStateException("Auth token missing — please sign in again.")
+                        currentToken = fresh
+                        throw IllegalStateException("PHP chapter-full 401, retrying with fresh token")
+                    }
                     if (code !in 200..299) {
                         val err = readErrorBody(conn).take(500)
                         throw IllegalStateException("PHP chapter-full failed ($code): $err")
@@ -742,22 +758,16 @@ object AdminPanelManager {
             params.add("page=$page")
             params.add("limit=$limit")
             val query = params.joinToString("&")
-            val conn = (URL("$PHP_BASE_URL/api/admin/content/checks?$query").openConnection() as HttpURLConnection).apply {
-                requestMethod = "GET"
-                setRequestProperty("Authorization", "Bearer $token")
-                connectTimeout = 60000
-                readTimeout = 120000
+            val text = phpAdminRequest(
+                context = context,
+                method = "GET",
+                path = "/api/admin/content/checks?$query",
+                connectTimeout = 60000,
+                readTimeout = 120000,
+            ) { conn ->
+                readBody(conn.inputStream)
             }
-            try {
-                val code = conn.responseCode
-                val text = readBody(if (code in 200..299) conn.inputStream else conn.errorStream)
-                if (code !in 200..299) {
-                    throw IllegalStateException("PHP content checks failed ($code): ${text.take(500)}")
-                }
-                Result.success(text)
-            } finally {
-                conn.disconnect()
-            }
+            Result.success(text)
         } catch (ex: Exception) {
             Log.e(TAG, "fetchContentChecks failed", ex)
             Result.failure(ex)
@@ -787,22 +797,16 @@ object AdminPanelManager {
             params.add("page=$page")
             params.add("limit=$limit")
             val query = params.joinToString("&")
-            val conn = (URL("$PHP_BASE_URL/api/admin/content/bilingual-report?$query").openConnection() as HttpURLConnection).apply {
-                requestMethod = "GET"
-                setRequestProperty("Authorization", "Bearer $token")
-                connectTimeout = 60000
-                readTimeout = 120000
+            val text = phpAdminRequest(
+                context = context,
+                method = "GET",
+                path = "/api/admin/content/bilingual-report?$query",
+                connectTimeout = 60000,
+                readTimeout = 120000,
+            ) { conn ->
+                readBody(conn.inputStream)
             }
-            try {
-                val code = conn.responseCode
-                val text = readBody(if (code in 200..299) conn.inputStream else conn.errorStream)
-                if (code !in 200..299) {
-                    throw IllegalStateException("PHP bilingual report failed ($code): ${text.take(500)}")
-                }
-                Result.success(text)
-            } finally {
-                conn.disconnect()
-            }
+            Result.success(text)
         } catch (ex: Exception) {
             Log.e(TAG, "fetchContentBilingualReport failed", ex)
             Result.failure(ex)
@@ -851,25 +855,17 @@ object AdminPanelManager {
                 put("data", data)
                 put("dryRun", 1)
             }
-            val conn = (URL("$PHP_BASE_URL/api/admin/content/import-dry-run").openConnection() as HttpURLConnection).apply {
-                requestMethod = "POST"
-                setRequestProperty("Authorization", "Bearer $token")
-                setRequestProperty("Content-Type", "application/json; charset=UTF-8")
-                connectTimeout = 30000
-                readTimeout = 120000
-                doOutput = true
+            val text = phpAdminRequest(
+                context = context,
+                method = "POST",
+                path = "/api/admin/content/import-dry-run",
+                connectTimeout = 30000,
+                readTimeout = 120000,
+                body = body.toString(),
+            ) { conn ->
+                readBody(conn.inputStream)
             }
-            try {
-                OutputStreamWriter(conn.outputStream, Charsets.UTF_8).use { it.write(body.toString()) }
-                val code = conn.responseCode
-                val text = readBody(if (code in 200..299) conn.inputStream else conn.errorStream)
-                if (code !in 200..299) {
-                    throw IllegalStateException("PHP import dry-run failed ($code): ${text.take(500)}")
-                }
-                Result.success(text)
-            } finally {
-                conn.disconnect()
-            }
+            Result.success(text)
         } catch (ex: Exception) {
             Log.e(TAG, "contentImportDryRun failed", ex)
             Result.failure(ex)
@@ -915,25 +911,17 @@ object AdminPanelManager {
                 if (lastVerified.isNotBlank()) put("lastVerified", lastVerified.trim())
                 put("data", data)
             }
-            val conn = (URL("$PHP_BASE_URL/api/admin/content/import").openConnection() as HttpURLConnection).apply {
-                requestMethod = "POST"
-                setRequestProperty("Authorization", "Bearer $token")
-                setRequestProperty("Content-Type", "application/json; charset=UTF-8")
-                connectTimeout = 30000
-                readTimeout = 120000
-                doOutput = true
+            val text = phpAdminRequest(
+                context = context,
+                method = "POST",
+                path = "/api/admin/content/import",
+                connectTimeout = 30000,
+                readTimeout = 120000,
+                body = body.toString(),
+            ) { conn ->
+                readBody(conn.inputStream)
             }
-            try {
-                OutputStreamWriter(conn.outputStream, Charsets.UTF_8).use { it.write(body.toString()) }
-                val code = conn.responseCode
-                val text = readBody(if (code in 200..299) conn.inputStream else conn.errorStream)
-                if (code !in 200..299) {
-                    throw IllegalStateException("PHP import failed ($code): ${text.take(500)}")
-                }
-                Result.success(text)
-            } finally {
-                conn.disconnect()
-            }
+            Result.success(text)
         } catch (ex: Exception) {
             Log.e(TAG, "contentImport failed", ex)
             Result.failure(ex)
@@ -955,25 +943,17 @@ object AdminPanelManager {
                 if (snapshotId?.isNotBlank() == true) put("snapshotId", snapshotId?.trim() ?: "")
                 if (target?.isNotBlank() == true) put("target", target?.trim()?.lowercase(Locale.US) ?: "")
             }
-            val conn = (URL("$PHP_BASE_URL/api/admin/content/import-rollback").openConnection() as HttpURLConnection).apply {
-                requestMethod = "POST"
-                setRequestProperty("Authorization", "Bearer $token")
-                setRequestProperty("Content-Type", "application/json; charset=UTF-8")
-                connectTimeout = 30000
-                readTimeout = 120000
-                doOutput = true
+            val text = phpAdminRequest(
+                context = context,
+                method = "POST",
+                path = "/api/admin/content/import-rollback",
+                connectTimeout = 30000,
+                readTimeout = 120000,
+                body = body.toString(),
+            ) { conn ->
+                readBody(conn.inputStream)
             }
-            try {
-                OutputStreamWriter(conn.outputStream, Charsets.UTF_8).use { it.write(body.toString()) }
-                val code = conn.responseCode
-                val text = readBody(if (code in 200..299) conn.inputStream else conn.errorStream)
-                if (code !in 200..299) {
-                    throw IllegalStateException("PHP import rollback failed ($code): ${text.take(500)}")
-                }
-                Result.success(text)
-            } finally {
-                conn.disconnect()
-            }
+            Result.success(text)
         } catch (ex: Exception) {
             Log.e(TAG, "contentImportRollback failed", ex)
             Result.failure(ex)
@@ -995,22 +975,16 @@ object AdminPanelManager {
                 params.add("target=${URLEncoder.encode(target?.trim() ?: "", "UTF-8")}")
             }
             val query = params.joinToString("&")
-            val conn = (URL("$PHP_BASE_URL/api/admin/content/provenance?$query").openConnection() as HttpURLConnection).apply {
-                requestMethod = "GET"
-                setRequestProperty("Authorization", "Bearer $token")
-                connectTimeout = 30000
-                readTimeout = 60000
+            val text = phpAdminRequest(
+                context = context,
+                method = "GET",
+                path = "/api/admin/content/provenance?$query",
+                connectTimeout = 30000,
+                readTimeout = 60000,
+            ) { conn ->
+                readBody(conn.inputStream)
             }
-            try {
-                val code = conn.responseCode
-                val text = readBody(if (code in 200..299) conn.inputStream else conn.errorStream)
-                if (code !in 200..299) {
-                    throw IllegalStateException("PHP provenance failed ($code): ${text.take(500)}")
-                }
-                Result.success(text)
-            } finally {
-                conn.disconnect()
-            }
+            Result.success(text)
         } catch (ex: Exception) {
             Log.e(TAG, "contentProvenance failed", ex)
             Result.failure(ex)
@@ -1619,26 +1593,15 @@ object AdminPanelManager {
     /** POST a JSON body to a PHP admin endpoint (PHP_BASE_URL + path). */
     suspend fun phpPostJson(context: Context, path: String, body: JSONObject): Result<String> = withContext(Dispatchers.IO) {
         try {
-            val (_, token) = AdminPanelFirestoreHelpers.requireAdminToken(context)
-            val conn = (URL("$PHP_BASE_URL$path").openConnection() as HttpURLConnection).apply {
-                requestMethod = "POST"
-                setRequestProperty("Authorization", "Bearer $token")
-                setRequestProperty("Content-Type", "application/json; charset=UTF-8")
-                connectTimeout = 15000
-                readTimeout = 15000
-                doOutput = true
+            val text = phpAdminRequest(
+                context = context,
+                method = "POST",
+                path = path,
+                body = body.toString(),
+            ) { conn ->
+                readBody(conn.inputStream)
             }
-            try {
-                OutputStreamWriter(conn.outputStream, Charsets.UTF_8).use { it.write(body.toString()) }
-                val code = conn.responseCode
-                val text = readBody(if (code in 200..299) conn.inputStream else conn.errorStream)
-                if (code !in 200..299) {
-                    throw IllegalStateException("PHP POST $path failed ($code): ${text.take(500)}")
-                }
-                Result.success(text)
-            } finally {
-                conn.disconnect()
-            }
+            Result.success(text)
         } catch (ex: Exception) {
             Log.e(TAG, "phpPostJson $path failed", ex)
             Result.failure(ex)
@@ -1652,6 +1615,62 @@ object AdminPanelManager {
 
     private fun readErrorBody(conn: HttpURLConnection): String {
         return runCatching { readBody(conn.errorStream) }.getOrDefault("")
+    }
+
+    /**
+     * PHP admin request with silent token refresh + one retry on HTTP 401.
+     * `requireAdminToken` validates the admin session first; if the request
+     * returns 401 mid-flight the ID token is force-refreshed once and the call
+     * is retried silently, so background jobs don't surface a 401 after login.
+     * `build` receives the open connection (response already 2xx) and returns
+     * the parsed result.
+     */
+    private suspend fun <T> phpAdminRequest(
+        context: Context,
+        method: String,
+        path: String,
+        connectTimeout: Int = 15000,
+        readTimeout: Int = 15000,
+        body: String? = null,
+        build: suspend (HttpURLConnection) -> T
+    ): T {
+        val (_, token) = AdminPanelFirestoreHelpers.requireAdminToken(context)
+        var currentToken = token
+        var attempt = 0
+        while (attempt < 2) {
+            val conn = (URL("$PHP_BASE_URL$path").openConnection() as HttpURLConnection).apply {
+                requestMethod = method
+                setRequestProperty("Authorization", "Bearer $currentToken")
+                if (body != null) {
+                    setRequestProperty("Content-Type", "application/json; charset=UTF-8")
+                    doOutput = true
+                }
+                this.connectTimeout = connectTimeout
+                this.readTimeout = readTimeout
+            }
+            try {
+                if (body != null) {
+                    OutputStreamWriter(conn.outputStream, Charsets.UTF_8).use { it.write(body) }
+                }
+                val code = conn.responseCode
+                if (code == 401 && attempt == 0) {
+                    val fresh = GoogleSignInManager.forceRefreshIdToken(context)
+                        ?: GoogleSignInManager.ensureFreshIdToken(context)
+                        ?: throw IllegalStateException("Auth token missing — please sign in again.")
+                    currentToken = fresh
+                    attempt++
+                    continue
+                }
+                if (code !in 200..299) {
+                    val err = readErrorBody(conn).take(500)
+                    throw IllegalStateException("PHP $method $path failed ($code): $err")
+                }
+                return build(conn)
+            } finally {
+                conn.disconnect()
+            }
+        }
+        throw IllegalStateException("PHP $method $path failed after auth retry")
     }
 
     // Phase 8.2: retry an idempotent network block with exponential backoff.
@@ -1723,7 +1742,7 @@ object AdminPanelManager {
                 throw IllegalArgumentException("Invalid collection name: $cleanName")
             }
             val safeLimit = limit.coerceIn(1, 200)
-            val docs = AdminPanelFirestoreHelpers.fetchCollection("${baseUrl()}/$cleanName", token, safeLimit)
+            val docs = AdminPanelFirestoreHelpers.fetchCollection(context, "${baseUrl()}/$cleanName", token, safeLimit)
             val out = JSONObject()
                 .put("ok", true)
                 .put("collection", cleanName)
@@ -1811,8 +1830,8 @@ object AdminPanelManager {
     suspend fun fetchCustomRolesAndPolicy(context: Context): Result<String> = withContext(Dispatchers.IO) {
         try {
             val (adminUid, token) = AdminPanelFirestoreHelpers.requireAdminToken(context)
-            val roles = AdminPanelFirestoreHelpers.fetchCollection("${baseUrl()}/custom_roles", token, 50)
-            val viewAsPolicy = AdminPanelFirestoreHelpers.fetchDoc("${baseUrl()}/app_config/view_as_policy", token)
+            val roles = AdminPanelFirestoreHelpers.fetchCollection(context, "${baseUrl()}/custom_roles", token, 50)
+            val viewAsPolicy = AdminPanelFirestoreHelpers.fetchDoc(context, "${baseUrl()}/app_config/view_as_policy", token)
             val out = JSONObject()
                 .put("ok", true)
                 .put("roles", JSONArray(roles))
@@ -1864,8 +1883,8 @@ object AdminPanelManager {
             }
             val token = GoogleSignInManager.ensureFreshIdToken(context)
                 ?: throw IllegalStateException("Auth token missing — please sign in again.")
-            val doc = AdminPanelFirestoreHelpers.fetchDoc("${baseUrl()}/users/$uid/security_control/uninstall_lock", token)
-                ?: AdminPanelFirestoreHelpers.fetchDoc("${baseUrl()}/uninstall_requests/$uid", token)
+            val doc = AdminPanelFirestoreHelpers.fetchDoc(context, "${baseUrl()}/users/$uid/security_control/uninstall_lock", token)
+                ?: AdminPanelFirestoreHelpers.fetchDoc(context, "${baseUrl()}/uninstall_requests/$uid", token)
                 ?: JSONObject().put("uid", uid).put("status", "none")
             if (!doc.has("uid")) doc.put("uid", uid)
             if (!doc.has("status")) doc.put("status", "none")
@@ -1888,7 +1907,7 @@ object AdminPanelManager {
                 Log.w(TAG, "fetchAppConfigPublic token refresh failed, continuing unauthenticated: ${ex.message}")
                 null
             }
-            val doc = AdminPanelFirestoreHelpers.fetchDoc("${baseUrl()}/app_config/$cleanDocId", token)
+            val doc = AdminPanelFirestoreHelpers.fetchDoc(context, "${baseUrl()}/app_config/$cleanDocId", token)
             if (doc != null && doc.length() > 0) {
                 when (cleanDocId) {
                     "update_router" -> AppPreferences.setUpdateRouterJson(context, doc.toString())
@@ -1962,26 +1981,15 @@ object AdminPanelManager {
 
     suspend fun saveBuilderLayout(context: Context, payloadJson: String): Result<String> = withContext(Dispatchers.IO) {
         try {
-            val (_, token) = AdminPanelFirestoreHelpers.requireAdminToken(context)
-            val conn = (URL("$PHP_BASE_URL/api/v1/builder").openConnection() as HttpURLConnection).apply {
-                requestMethod = "POST"
-                doOutput = true
-                setRequestProperty("Authorization", "Bearer $token")
-                setRequestProperty("Content-Type", "application/json; charset=UTF-8")
-                connectTimeout = 15000
-                readTimeout = 15000
+            val text = phpAdminRequest(
+                context = context,
+                method = "POST",
+                path = "/api/v1/builder",
+                body = payloadJson,
+            ) { conn ->
+                readBody(conn.inputStream)
             }
-            try {
-                conn.outputStream.use { it.write(payloadJson.toByteArray(Charsets.UTF_8)) }
-                val code = conn.responseCode
-                if (code !in 200..299) {
-                    val err = readErrorBody(conn).take(500)
-                    throw IllegalStateException("PHP builder save failed ($code): $err")
-                }
-                Result.success(readBody(conn.inputStream))
-            } finally {
-                conn.disconnect()
-            }
+            Result.success(text)
         } catch (ex: Exception) {
             Log.e(TAG, "saveBuilderLayout failed", ex)
             Result.failure(ex)
@@ -1992,23 +2000,10 @@ object AdminPanelManager {
 
     suspend fun getBuilderLayout(context: Context): Result<String> = withContext(Dispatchers.IO) {
         try {
-            val (_, token) = AdminPanelFirestoreHelpers.requireAdminToken(context)
-            val conn = (URL("$PHP_BASE_URL/api/v1/builder").openConnection() as HttpURLConnection).apply {
-                requestMethod = "GET"
-                setRequestProperty("Authorization", "Bearer $token")
-                connectTimeout = 15000
-                readTimeout = 15000
+            val text = phpAdminRequest(context, "GET", "/api/v1/builder") { conn ->
+                readBody(conn.inputStream)
             }
-            try {
-                val code = conn.responseCode
-                if (code !in 200..299) {
-                    val err = readErrorBody(conn).take(500)
-                    throw IllegalStateException("PHP builder layout fetch failed ($code): $err")
-                }
-                Result.success(readBody(conn.inputStream))
-            } finally {
-                conn.disconnect()
-            }
+            Result.success(text)
         } catch (ex: Exception) {
             Log.e(TAG, "getBuilderLayout failed", ex)
             Result.failure(ex)
@@ -2019,23 +2014,10 @@ object AdminPanelManager {
 
     suspend fun getBuilderTemplates(context: Context): Result<String> = withContext(Dispatchers.IO) {
         try {
-            val (_, token) = AdminPanelFirestoreHelpers.requireAdminToken(context)
-            val conn = (URL("$PHP_BASE_URL/api/v1/builder/templates").openConnection() as HttpURLConnection).apply {
-                requestMethod = "GET"
-                setRequestProperty("Authorization", "Bearer $token")
-                connectTimeout = 15000
-                readTimeout = 15000
+            val text = phpAdminRequest(context, "GET", "/api/v1/builder/templates") { conn ->
+                readBody(conn.inputStream)
             }
-            try {
-                val code = conn.responseCode
-                if (code !in 200..299) {
-                    val err = readErrorBody(conn).take(500)
-                    throw IllegalStateException("PHP builder templates failed ($code): $err")
-                }
-                Result.success(readBody(conn.inputStream))
-            } finally {
-                conn.disconnect()
-            }
+            Result.success(text)
         } catch (ex: Exception) {
             Log.e(TAG, "getBuilderTemplates failed", ex)
             Result.failure(ex)

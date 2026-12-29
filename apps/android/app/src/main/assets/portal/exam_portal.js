@@ -3577,7 +3577,7 @@
     { id: "fill_blank", icon: "✎", en: "Fill Blanks", hi: "रिक्त स्थान" },
     { id: "autoplay", icon: "▶", en: "Auto / Audio", hi: "ऑटो / ऑडियो", isAutoPlayLabel: true },
     { id: "match", icon: "🔗", en: "Match Pairs", hi: "मिलान करें" },
-    { id: "mistakes", icon: "📕", en: "Mistakes", hi: "मिस्टेक" }
+    { id: "mistakes", icon: "📕", en: "Mistakes", hi: "गलतियाँ" }
   ];
   function renderQrSubjectScopeRowHtml(opts) {
     const mb = typeof opts.marginBottomPx === "number" ? opts.marginBottomPx : 8;
@@ -3654,7 +3654,7 @@
     const { unseenCount, totalCount, masteredPct, t } = opts;
     return `
     <div class="anti-rep-bar">
-      <span>🛡️ ${t("Smart Anti-Repeat:", "स्मार्ट एंटी-रिपीट:")} <strong>${unseenCount}/${totalCount}</strong> ${t("fresh cards ahead", "नए कार्ड बाकी")}</span>
+      <span><span class="qr-anti-icon">🛡️</span>${t("Smart Anti-Repeat:", "स्मार्ट एंटी-रिपीट:")} <strong>${unseenCount}/${totalCount}</strong> ${t("fresh cards ahead", "नए कार्ड बाकी")}</span>
       ${unseenCount < totalCount ? `<button type="button" class="btn btn-sm" id="btnQrResetSeen" data-rev-action="fc-reset-seen" style="padding:2px 8px;min-height:24px;font-size:10.5px;">↺ ${t("Reset Cycle", "रीसेट")}</button>` : ""}
     </div>
     <div class="bio-fc-progress-track" title="${masteredPct}% ${t("Mastered", "याद")}"><div class="bio-fc-progress-fill" style="width:${masteredPct}%;"></div></div>
@@ -11924,6 +11924,7 @@
       qrTopicFilter: "",
       qrCardIdx: 0,
       qrCardFlipped: false,
+      qrLoading: false,
       qrDrillRevealed: {},
       qrSprint: null,
       qrAutoPlayIdx: 0,
@@ -12251,12 +12252,19 @@
     state.portalOnboardingDraft = {
       studentName: (function() {
         try {
+          if (fn && typeof fn.refreshPortalGoogleAuthSync === "function") fn.refreshPortalGoogleAuthSync();
+        } catch (_e) {
+        }
+        const authNow = state.portalGoogleAuth || {};
+        const authName = String(authNow.displayName || authNow.recentName || "").trim();
+        try {
           if (window.AndroidBridge && window.AndroidBridge.getStudentName) {
-            return window.AndroidBridge.getStudentName() || "Student";
+            const savedName = String(window.AndroidBridge.getStudentName() || "").trim();
+            if (savedName && savedName.toLowerCase() !== "student") return savedName;
           }
         } catch (_e) {
         }
-        return "Student";
+        return authName && authName.toLowerCase() !== "student" ? authName : "Student";
       })(),
       studentDistrict: (function() {
         try {
@@ -12994,6 +13002,19 @@
       };
       if (existingIdx >= 0) quickRev.mistakes.splice(existingIdx, 1);
       quickRev.mistakes.unshift(entry);
+      // Deduplicate safety: if another mistake entry has the same question text,
+      // drop the older one so Titli/Horse-style data merge never surfaces.
+      const deduped = [];
+      const seenQ = new Set();
+      for (const m of quickRev.mistakes) {
+        const qKey = String(m.question || m.questionEn || "").trim().toLowerCase();
+        if (!qKey || seenQ.has(qKey)) continue;
+        seenQ.add(qKey);
+        deduped.push(m);
+      }
+      if (deduped.length !== quickRev.mistakes.length) {
+        quickRev.mistakes = deduped;
+      }
       quickRev.mistakes = quickRev.mistakes.slice(0, 80);
       persistQuickRev();
     }
@@ -13027,6 +13048,19 @@
       };
       if (existingIdx >= 0) quickRev.mistakes.splice(existingIdx, 1);
       quickRev.mistakes.unshift(entry);
+      // Deduplicate safety: if another mistake entry has the same question text,
+      // drop the older one so Titli/Horse-style data merge never surfaces.
+      const deduped = [];
+      const seenQ = new Set();
+      for (const m of quickRev.mistakes) {
+        const qKey = String(m.question || m.questionEn || "").trim().toLowerCase();
+        if (!qKey || seenQ.has(qKey)) continue;
+        seenQ.add(qKey);
+        deduped.push(m);
+      }
+      if (deduped.length !== quickRev.mistakes.length) {
+        quickRev.mistakes = deduped;
+      }
       quickRev.mistakes = quickRev.mistakes.slice(0, 80);
       persistQuickRev();
     }
@@ -15320,6 +15354,7 @@ ${found}` : found;
       state.portalLeaderboardOpen = false;
       state.portalXpModalOpen = false;
       state.portalAuthModalOpen = false;
+      state.portalInfoPagesOpen = false;
       state.portalUninstallModalOpen = false;
       state.portalViewAsMenuOpen = false;
       state.portalEbooksModalOpen = false;
@@ -15337,6 +15372,15 @@ ${found}` : found;
     }
     window.closeAllPortalModals = closeAllPortalModals;
     function closeActivePortalOverlay() {
+      // Policies/info sits above the auth modal: close only it (and keep the
+      // typed auth form inputs) instead of closing every modal or exiting.
+      if (state.portalInfoPagesOpen) {
+        preservePortalAuthDraftInputs();
+        state.portalInfoPagesOpen = false;
+        if (MODE === "dashboard" && typeof fn.renderDashboard === "function") fn.renderDashboard();
+        else renderPortalGlobalOverlays();
+        return true;
+      }
       if (state.portalViewAsMenuOpen) {
         state.portalViewAsMenuOpen = false;
         renderPortalGlobalOverlays();
@@ -15361,7 +15405,7 @@ ${found}` : found;
         return false;
       }
       const hasOpen = Boolean(
-        state.snapModalOpen || state.formulaSheetOpen || state.portalLiveSyllabusModalOpen || state.portalSubjectDetailId || state.portalStreakModalOpen || state.portalTargetModalOpen || state.portalTargetWizardOpen || state.portalLeaderboardOpen || state.portalXpModalOpen || state.portalAuthModalOpen && !isPortalAuthGateRequired() || state.portalUninstallModalOpen || state.portalEbooksModalOpen || state.portalAdminModalOpen || state.portalLivePopupOpen || state.portalDemoBuilderOpen || portalPdfViewer || portalUninstallReleasePopup || state.sheetPicker || typeof state.portalIsFaiExpanded === "function" && state.portalIsFaiExpanded()
+        state.snapModalOpen || state.formulaSheetOpen || state.portalLiveSyllabusModalOpen || state.portalSubjectDetailId || state.portalStreakModalOpen || state.portalTargetModalOpen || state.portalTargetWizardOpen || state.portalLeaderboardOpen || state.portalXpModalOpen || state.portalAuthModalOpen && !isPortalAuthGateRequired() || state.portalInfoPagesOpen || state.portalUninstallModalOpen || state.portalEbooksModalOpen || state.portalAdminModalOpen || state.portalLivePopupOpen || state.portalDemoBuilderOpen || portalPdfViewer || portalUninstallReleasePopup || state.sheetPicker || typeof state.portalIsFaiExpanded === "function" && state.portalIsFaiExpanded()
       );
       if (!hasOpen) return false;
       closeAllPortalModals();
@@ -15371,7 +15415,7 @@ ${found}` : found;
     }
     function syncPortalOverlayScrollLockAndFocus() {
       const overlayOpen = Boolean(
-        state.snapModalOpen || state.formulaSheetOpen || state.portalLiveSyllabusModalOpen || state.portalSubjectDetailId || state.portalStreakModalOpen || state.portalTargetModalOpen || state.portalTargetWizardOpen || state.portalLeaderboardOpen || state.portalXpModalOpen || state.portalAuthModalOpen || state.portalUninstallModalOpen || state.portalEbooksModalOpen || state.portalAdminModalOpen || state.portalLivePopupOpen || state.portalDemoBuilderOpen || portalPdfViewer || state.sheetPicker || state.teamTestModal && state.teamTestModal.open || typeof state.portalIsFaiExpanded === "function" && state.portalIsFaiExpanded()
+        state.snapModalOpen || state.formulaSheetOpen || state.portalLiveSyllabusModalOpen || state.portalSubjectDetailId || state.portalStreakModalOpen || state.portalTargetModalOpen || state.portalTargetWizardOpen || state.portalLeaderboardOpen || state.portalXpModalOpen || state.portalAuthModalOpen || state.portalInfoPagesOpen || state.portalUninstallModalOpen || state.portalEbooksModalOpen || state.portalAdminModalOpen || state.portalLivePopupOpen || state.portalDemoBuilderOpen || portalPdfViewer || state.sheetPicker || state.teamTestModal && state.teamTestModal.open || typeof state.portalIsFaiExpanded === "function" && state.portalIsFaiExpanded()
       );
       document.documentElement.classList.toggle("overlay-scroll-lock", overlayOpen);
       document.body.classList.toggle("overlay-scroll-lock", overlayOpen);
@@ -16664,6 +16708,21 @@ ${found}` : found;
       } catch (e) {
       }
     }
+    function preservePortalAuthDraftInputs() {
+      try {
+        const nm = document.getElementById("portalAuthName");
+        if (nm) state.portalAuthNameVal = String(nm.value || "");
+        const em = document.getElementById("portalAuthEmail");
+        if (em) state.portalAuthEmailVal = String(em.value || "");
+        const ph = document.getElementById("portalAuthPhone");
+        if (ph) state.portalPhoneNumberVal = String(ph.value || "");
+        const dEm = document.getElementById("inpPortalDualOtpEmail");
+        if (dEm) state.portalDualOtpEmailVal = String(dEm.value || "");
+        const dPh = document.getElementById("inpPortalDualOtpPhone");
+        if (dPh) state.portalDualOtpPhoneVal = String(dPh.value || "");
+      } catch (_e) {
+      }
+    }
     function getPortalBaseRole() {
       refreshPortalGoogleAuthSync();
       const a = state.portalGoogleAuth || {};
@@ -17330,7 +17389,7 @@ ${found}` : found;
       return '<div class="admin-card-box" style="margin-top:10px;">' +
         '<div style="font-weight:800;font-size:12.5px;margin-bottom:6px;">' + badge + ' ' + fn.esc(title) + '</div>' +
         loading +
-        '<div style="font-size:11px;color:var(--muted);">' + (checks.length ? checks.length + " checks" : "no checks") + '</div>' +
+        '<div style="font-size:11px;color:var(--muted);">' + (checks.length ? checks.length + " " + (checks.length === 1 ? fn.t("check", "चेक") : fn.t("checks", "चेक")) : fn.t("no_checks", "कोई चेक नहीं")) + '</div>' +
         '<div style="max-height:180px;overflow-y:auto;border:1px solid var(--border);border-radius:8px;background:var(--bg);">' + rows + '</div>' +
         err +
         '</div>';
@@ -17813,6 +17872,12 @@ ${found}` : found;
       if (MODE === "dashboard") fn.renderDashboard();
     };
     function openPortalAdminPanel() {
+      // Refresh auth state first so a fresh login (or sign-out) is reflected
+      // before opening the admin panel — avoids opening with a stale/cached role.
+      try {
+        if (typeof fn.refreshPortalGoogleAuthSync === "function") fn.refreshPortalGoogleAuthSync();
+      } catch (_e) {
+      }
       if (!state.portalGoogleAuth || !state.portalGoogleAuth.isAdmin) return;
       fn.closeAllPortalModals();
       state.portalAdminModalOpen = true;
@@ -18080,6 +18145,7 @@ ${found}` : found;
       getPortalGreeting,
       refreshPortalAiModelStatusFromBridge,
       refreshPortalGoogleAuthSync,
+      preservePortalAuthDraftInputs,
       getPortalBaseRole,
       findPortalCustomRole,
       getPortalAllowedViewAsRoles,
@@ -19759,7 +19825,7 @@ ${found}` : found;
         }).join("")}
               </select>
               <input type="search" id="inpPortalStudioSearch" value="${fn.esc(state.portalStudioSearch || "")}" placeholder="${fn.t("Filter docs...", "खोजें...")}" style="${inputSm}flex:1;" />
-              <button type="button" class="btn btn-primary btn-sm" id="btnPortalStudioList" ${state.portalStudioLoading ? "disabled" : ""}>🔄 ${state.portalStudioLoading ? "..." : fn.t("List", "लोड")}</button>
+              <button type="button" class="btn btn-primary btn-sm" id="btnPortalStudioList" ${state.portalStudioLoading ? "disabled" : ""}>🔄 ${state.portalStudioLoading ? "..." : fn.t("Load", "लोड")}</button>
               <button type="button" class="btn btn-sm" id="btnPortalStudioExport">📥 JSON</button>
             </div>
             <div class="admin-studio-doc-list">
@@ -19771,7 +19837,7 @@ ${found}` : found;
                   </div>
                   <button type="button" class="btn btn-sm" data-portal-studio-edit="${fn.esc(d.id)}">✏️</button>
                 </div>`;
-        }).join("") || `<div style="padding:10px;text-align:center;color:var(--muted);font-size:11.5px;">${fn.t("Tap List to fetch collection docs via WebAppBridge.", "कलेक्शन लोड करने के लिए List दबाएँ।")}</div>`}
+        }).join("") || `<div style="padding:10px;text-align:center;color:var(--muted);font-size:11.5px;">${fn.t("Tap Load to fetch collection docs via WebAppBridge.", "कलेक्शन लोड करने के लिए लोड दबाएँ।")}</div>`}
             </div>
             <div class="admin-studio-toolbar" style="margin-top:8px;">
               <input type="text" id="inpPortalStudioDocId" value="${fn.esc(state.portalStudioDocId || "")}" placeholder="${fn.t("Document ID", "Document ID")}" style="${inputSm}flex:1;" />
@@ -20084,7 +20150,7 @@ ${found}` : found;
           </div>
         </header>
         <div style="display:flex;flex:1;min-height:0;overflow:hidden;flex-direction:column;">
-          <nav aria-label="Admin Navigation" style="display:flex;gap:6px;overflow-x:auto;padding:8px 12px;border-bottom:1px solid var(--border);background:var(--bg-elevated, var(--surface-subtle, var(--bg)));flex-shrink:0;-webkit-overflow-scrolling:touch;">
+          <nav aria-label="Admin Navigation" class="admin-tabs-strip-top" style="display:flex;gap:6px;overflow-x:auto;padding:8px 16px 8px 12px;border-bottom:1px solid var(--border);background:var(--bg-elevated, var(--surface-subtle, var(--bg)));flex-shrink:0;-webkit-overflow-scrolling:touch;">
             <button type="button" class="btn btn-sm ${state.portalAdminTab === "users" ? "btn-primary" : ""}" id="btnAdminTab_users" style="white-space:nowrap;">👥 ${fn.t("Users", "यूज़र्स")} (${users.length})</button>
             <button type="button" class="btn btn-sm ${state.portalAdminTab === "questions" ? "btn-primary" : ""}" id="btnAdminTab_questions" style="white-space:nowrap;">📚 ${fn.t("Questions", "प्रश्न")}</button>
             <button type="button" class="btn btn-sm ${state.portalAdminTab === "notes" ? "btn-primary" : ""}" id="btnAdminTab_notes" style="white-space:nowrap;">📝 ${fn.t("Chapter Notes", "अध्याय नोट्स")}</button>
@@ -20434,7 +20500,7 @@ ${found}` : found;
               <div style="font-size:15.5px;font-weight:900;">🛡️ ${fn.t("Policies, Rules & About", "नीतियाँ, नियम व परिचय")}</div>
               <div style="font-size:11.5px;color:var(--muted);">${fn.t("AbhyasOS Offline-First Student Guidelines", "AbhyasOS छात्र मार्गदर्शिका व नियम")}</div>
             </div>
-            <button type="button" class="btn btn-sm" id="btnClosePortalInfoPages" aria-label="${fn.t("Close", "बंद करें")}">✕</button>
+            <button type="button" class="btn btn-sm portal-info-close" id="btnClosePortalInfoPages" aria-label="${fn.t("Close", "बंद करें")}">✕</button>
           </div>
           ${_sharedRenderInfoPagesModalHtml ? _sharedRenderInfoPagesModalHtml(state.portalInfoPageActive, state.studyMedium === "en") : ""}
         </div>
@@ -21819,6 +21885,9 @@ ${found}` : found;
       document.querySelectorAll("[data-portal-open-info]").forEach(function(btn) {
         btn.onclick = function(ev) {
           if (ev && ev.preventDefault) ev.preventDefault();
+          // Keep whatever the user typed in the auth form underneath before the
+          // dashboard re-renders with the policies overlay on top.
+          if (typeof fn.preservePortalAuthDraftInputs === "function") fn.preservePortalAuthDraftInputs();
           state.portalInfoPageActive = this.getAttribute("data-portal-open-info") || "privacy";
           state.portalInfoPagesOpen = true;
           if (MODE === "dashboard") fn.renderDashboard();
@@ -21828,6 +21897,7 @@ ${found}` : found;
       const portalInfoBg = document.getElementById("portalInfoPagesBackdrop");
       if (portalInfoBg) portalInfoBg.onclick = function(e) {
         if (e.target === portalInfoBg) {
+          if (typeof fn.preservePortalAuthDraftInputs === "function") fn.preservePortalAuthDraftInputs();
           state.portalInfoPagesOpen = false;
           if (MODE === "dashboard") fn.renderDashboard();
           else fn.renderPortalGlobalOverlays();
@@ -21842,6 +21912,7 @@ ${found}` : found;
       });
       const btnClosePortalInfoPages = document.getElementById("btnClosePortalInfoPages");
       if (btnClosePortalInfoPages) btnClosePortalInfoPages.onclick = function() {
+        if (typeof fn.preservePortalAuthDraftInputs === "function") fn.preservePortalAuthDraftInputs();
         state.portalInfoPagesOpen = false;
         if (MODE === "dashboard") fn.renderDashboard();
         else fn.renderPortalGlobalOverlays();
@@ -23074,6 +23145,9 @@ ${found}` : found;
         masteredPct,
         t: fn.t
       });
+      if (state.qrLoading && cards.length === 0) {
+        return `${metaHtml}<div class="qr-skeleton"><div class="qr-skeleton-avatar"></div><div class="qr-skeleton-line long"></div><div class="qr-skeleton-line short"></div><div class="qr-skeleton-line short"></div></div>`;
+      }
       if (cards.length === 0) {
         return `${metaHtml}<div class="weak-meta">${fn.t("No flashcards match this filter.", "इस फ़िल्टर के लिए कोई फ्लैशकार्ड नहीं मिला।")}</div>`;
       }
@@ -23297,6 +23371,7 @@ ${found}` : found;
         }
         bodyHtml = state.portalChapterQuiz ? fn.renderPortalChapterQuizHtml(state.portalChapterQuiz) : `<div class="weak-meta">${fn.t("Select a chapter to start the 10-question NCERT quiz.", "10-प्रश्न NCERT क्विज़ के लिए अध्याय चुनें।")}</div>`;
       } else if (state.qrMode === "flashcards") {
+        state.qrLoading = true;
         const filterBar = _sharedRenderFlashcardFilterBarHtml({
           subjectId: state.qrSubjectId,
           bioDefsOnly: state.qrBioDefsOnly,
@@ -23309,6 +23384,7 @@ ${found}` : found;
         ${filterBar}
         <div id="qrFcDeckArea">${fn.renderQrFlashcardDeckHtml(cards, knownCount, reviseCount, isUrQr)}</div>
       `;
+      state.qrLoading = false;
       } else if (state.qrMode === "due_today") {
         if (dueQueue.length === 0) {
           bodyHtml = `
@@ -24576,6 +24652,9 @@ ${found}` : found;
             dp.cardsReviewed += 1;
             fn.persistQuickRev();
             fn.recordTodayStudyDatePortal();
+            // Mark the card as seen so the "नए कार्ड बाकी" counter decrements on rating,
+            // not only when the card body is tapped/flipped.
+            if (cid) fn.recordSeenPortal(`fc_${state.qrSubjectId}`, cid);
             if (status === "known") {
               fn.triggerCompletionPop(dp.cardsReviewed === 10 ? fn.t("Daily 10-Card Goal Done!", "दैनिक 10 कार्ड लक्ष्य पूर्ण!") : rawRate === "easy" ? fn.t("Easy (+7d)!", "आसान (+7 दिन)!") : fn.t("Card Mastered!", "कार्ड याद हो गया!"));
             }
@@ -25497,18 +25576,20 @@ ${found}` : found;
         document.body.removeAttribute("data-exam-theme");
         if (appEl) appEl.removeAttribute("data-exam-theme");
       }
-      if (lastPortalExamModeSent !== next) {
-        lastPortalExamModeSent = next;
-        try {
-          if (window.AndroidBridge && typeof window.AndroidBridge.setExamMode === "function") {
-            window.AndroidBridge.setExamMode(next);
-          }
-          if (next && window.AndroidBridge && typeof window.AndroidBridge.syncAppTheme === "function") {
-            const isDarkExam = state.cbtExamThemePortal === "dark";
-            window.AndroidBridge.syncAppTheme("", isDarkExam ? "#000000" : "#FFFFFF", !isDarkExam);
-          }
-        } catch (_e) {
+      // Always re-assert native exam mode on every render (idempotent on the
+      // Kotlin side): a one-shot dedupe could leave the native bottom nav
+      // visible over the live exam (e.g. Option D) if any later UI refresh
+      // restored it or the first bridge call raced WebView attach.
+      lastPortalExamModeSent = next;
+      try {
+        if (window.AndroidBridge && typeof window.AndroidBridge.setExamMode === "function") {
+          window.AndroidBridge.setExamMode(next);
         }
+        if (next && window.AndroidBridge && typeof window.AndroidBridge.syncAppTheme === "function") {
+          const isDarkExam = state.cbtExamThemePortal === "dark";
+          window.AndroidBridge.syncAppTheme("", isDarkExam ? "#000000" : "#FFFFFF", !isDarkExam);
+        }
+      } catch (_e) {
       }
       if (typeof window.__refreshPortalFai === "function") {
         try {
@@ -32306,7 +32387,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
         </button>
         <button type="button" class="test-mode-card" data-test-hub-panel="series">
           <span class="test-mode-title">📚 ${fn.t("2018–2027 Official Papers", "2018–2027 मॉडल व बोर्ड पेपर")}</span>
-          <span class="test-mode-sub">${subCatalog.length} ${fn.t("Setup, Model & Sent-Up Sets", "सेटअप, मॉडल व सेंट-अप सेट्स")} →</span>
+          <span class="test-mode-sub">${subCatalog.length} ${fn.t("exam sets", "परीक्षा सेट्स")} →</span>
         </button>
       </div>
     `;
@@ -34269,6 +34350,20 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
         if (state.testHistoryHubOpenPortal) {
           state.testHistoryHubOpenPortal = false;
           fn.renderPortalFeatureOverlays();
+          return true;
+        }
+        if (state.testHubScopeOpen) {
+          state.testHubScopeOpen = false;
+          fn.renderTestsView();
+          return true;
+        }
+        if (state.testHubSubjectId) {
+          state.testHubSubjectId = null;
+          if (state.testHubSelectedChapters && typeof state.testHubSelectedChapters.clear === "function") state.testHubSelectedChapters.clear();
+          if (state.testHubSelectedTopicIds && typeof state.testHubSelectedTopicIds.clear === "function") state.testHubSelectedTopicIds.clear();
+          if (state.testHubSelectedSubTopicIds && typeof state.testHubSelectedSubTopicIds.clear === "function") state.testHubSelectedSubTopicIds.clear();
+          if (state.testHubExpandedUnits && typeof state.testHubExpandedUnits.clear === "function") state.testHubExpandedUnits.clear();
+          fn.renderTestsView();
           return true;
         }
         if (state.pendingExamPortal) {

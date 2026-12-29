@@ -104,6 +104,11 @@ final class Http
 
     public static function securityHeaders(bool $isHtml = false): void
     {
+        // Strip PHP's default X-Powered-By header (leaks PHP version, e.g.
+        // "PHP/8.3.6") from every response, including the Admin Dashboard, so
+        // internal server metadata is not exposed in production.
+        header_remove('X-Powered-By');
+
         header('X-Content-Type-Options: nosniff');
         header('X-Frame-Options: SAMEORIGIN');
         header('Referrer-Policy: strict-origin-when-cross-origin');

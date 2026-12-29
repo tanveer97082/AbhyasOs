@@ -42,6 +42,7 @@ class XmlAndGlitchRegressionTest {
         val layouts = listOf(
             R.layout.activity_main,
             R.layout.activity_settings,
+            R.layout.activity_student_profile,
             R.layout.activity_crash_report,
             R.layout.dialog_print_studio,
             R.layout.dialog_searchable_picker,
@@ -57,8 +58,10 @@ class XmlAndGlitchRegressionTest {
             R.layout.include_settings_reading,
             R.layout.include_settings_ai_tutor,
             R.layout.include_settings_focus_shield,
-            R.layout.include_settings_backup,
             R.layout.include_settings_updates,
+            R.layout.activity_online_ai_class,
+            R.layout.sheet_settings_offline_storage,
+            R.layout.sheet_settings_offline_ai,
             R.layout.widget_exam_countdown
         )
 
@@ -212,6 +215,82 @@ class XmlAndGlitchRegressionTest {
         assertFalse(activity.isAllowedLocalWebViewUrl("https://appassets.androidplatform.net/other/file.html"))
         assertFalse(activity.isAllowedLocalWebViewUrl("http://appassets.androidplatform.net/assets/exam_portal.html"))
 
+        controller.pause().stop().destroy()
+    }
+
+    @Test
+    fun studentProfileActivityLaunchesAndSavesMinimalProfileCleanly() {
+        val controller = Robolectric.buildActivity(StudentProfileActivity::class.java).setup()
+        val activity = controller.get()
+        assertFalse(activity.isFinishing)
+
+        val etName = activity.findViewById<android.widget.EditText>(R.id.etStudentName)
+        val btnSave = activity.findViewById<android.view.View>(R.id.btnSaveStudentProfile)
+        assertTrue(etName != null && btnSave != null)
+
+        etName.setText("Aarav Kumar")
+        btnSave.performClick()
+
+        assertEquals("Aarav Kumar", AppPreferences.getStudentName(context))
+        assertTrue(activity.isFinishing)
+        controller.pause().stop().destroy()
+    }
+
+    @Test
+    fun navigationDrawerRemovesMarkedItemsAndShowsGuestLoginInStudentSlot() {
+        val controller = Robolectric.buildActivity(MainActivity::class.java).setup()
+        val activity = controller.get()
+        activity.isPortalGuestMode = true
+        activity.isPreLoginGateActive = false
+
+        activity.showNavigationDrawerDialog()
+        val dialog = activity.navDrawerDialog
+        assertTrue("Navigation drawer dialog must be showing", dialog != null && dialog.isShowing)
+
+        val texts = mutableListOf<String>()
+        fun collectTexts(view: android.view.View?) {
+            if (view == null) return
+            if (view is android.widget.TextView) {
+                val t = view.text?.toString()?.trim().orEmpty()
+                if (t.isNotEmpty()) texts.add(t)
+            }
+            if (view is android.view.ViewGroup) {
+                for (i in 0 until view.childCount) {
+                    collectTexts(view.getChildAt(i))
+                }
+            }
+        }
+        collectTexts(dialog!!.window?.decorView)
+        val joined = texts.joinToString("\n")
+
+        // Student slot shows Login / Sign Up when logged out
+        assertTrue(
+            "Guest header must display Login / Sign Up action",
+            joined.contains("Login / Sign Up") || joined.contains("लॉग इन / साइन अप")
+        )
+
+        // All 5 removed items must be absent
+        listOf(
+            "Notices & System Updates",
+            "सूचनाएँ व सिस्टम अपडेट्स",
+            "Sign in with Google",
+            "Google से साइन इन करें",
+            "Reading Theme",
+            "पठन थीम",
+            "Flashcards",
+            "फ़्लैशकार्ड",
+            "Print Studio",
+            "प्रिंट स्टूडियो"
+        ).forEach { removedText ->
+            assertFalse("Removed item '$removedText' must not appear in drawer", joined.contains(removedText))
+        }
+
+        // Core remaining navigation items remain present
+        assertTrue(joined.contains("Settings") || joined.contains("सेटिंग्स"))
+        assertTrue(joined.contains("Official Feeds") || joined.contains("आधिकारिक फ़ीड्स"))
+        assertTrue(joined.contains("Community Chat") || joined.contains("कम्युनिटी चैट"))
+
+        dialog.dismiss()
         controller.pause().stop().destroy()
     }
 }

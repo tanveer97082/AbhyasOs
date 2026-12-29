@@ -22,7 +22,12 @@ import kotlin.math.roundToInt
 internal fun MainActivity.loadTopicTaxonomyJson(): JSONObject? {
     cachedTopicTaxonomyJson?.let { return it }
     return runCatching {
-        val raw = this.assets.open("notes_data/topic_taxonomy.json").use { it.readBytes().toString(Charsets.UTF_8) }
+        val offlineTax = OfflineClassContentManager.offlineFileFor(this, "topic_taxonomy.json")
+        val raw = if (offlineTax != null && offlineTax.isFile && offlineTax.length() > 20L) {
+            offlineTax.readText(Charsets.UTF_8)
+        } else {
+            this.assets.open("notes_data/topic_taxonomy.json").use { it.readBytes().toString(Charsets.UTF_8) }
+        }
         JSONObject(raw).also { cachedTopicTaxonomyJson = it }
     }.getOrNull()
 }

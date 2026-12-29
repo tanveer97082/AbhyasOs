@@ -1,20 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
-<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/focusShieldSheetRoot"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
-    android:layout_marginBottom="10dp"
-    app:cardBackgroundColor="@color/surface_light"
-    app:cardCornerRadius="12dp"
-    app:cardElevation="0dp"
-    app:strokeColor="@color/border_light"
-    app:strokeWidth="1dp">
+    android:fillViewport="true">
 
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:orientation="vertical"
-        android:padding="12dp">
+        android:padding="16dp">
 
         <LinearLayout
             android:layout_width="match_parent"
@@ -31,7 +27,7 @@
                 android:maxLines="1"
                 android:text="@string/settings_focus_shield_heading"
                 android:textColor="@color/text_primary_light"
-                android:textSize="14.5sp"
+                android:textSize="16sp"
                 android:textStyle="bold" />
 
             <TextView
@@ -40,7 +36,7 @@
                 android:layout_height="wrap_content"
                 android:text="@string/focus_shield_status_setup"
                 android:textColor="@color/brand_topbar"
-                android:textSize="11sp"
+                android:textSize="11.5sp"
                 android:textStyle="bold" />
         </LinearLayout>
 
@@ -48,63 +44,63 @@
             android:id="@+id/tvFocusShieldDesc"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="2dp"
+            android:layout_marginTop="4dp"
             android:text="@string/settings_focus_shield_desc"
             android:textColor="@color/text_secondary_light"
-            android:textSize="11.3sp" />
+            android:textSize="12sp" />
 
         <com.google.android.material.switchmaterial.SwitchMaterial
             android:id="@+id/switchFocusShieldMaster"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="4dp"
-            android:minHeight="42dp"
+            android:layout_marginTop="8dp"
+            android:minHeight="46dp"
             android:text="@string/switch_focus_shield_master"
-            android:textSize="12.6sp"
+            android:textSize="13sp"
             android:textStyle="bold" />
 
         <com.google.android.material.switchmaterial.SwitchMaterial
             android:id="@+id/switchBlockInstaReels"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:minHeight="40dp"
+            android:minHeight="44dp"
             android:text="@string/switch_block_insta_reels"
-            android:textSize="12.2sp" />
+            android:textSize="12.5sp" />
 
         <com.google.android.material.switchmaterial.SwitchMaterial
             android:id="@+id/switchBlockYtShorts"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:minHeight="40dp"
+            android:minHeight="44dp"
             android:text="@string/switch_block_yt_shorts"
-            android:textSize="12.2sp" />
+            android:textSize="12.5sp" />
 
         <com.google.android.material.switchmaterial.SwitchMaterial
             android:id="@+id/switchBlockYtEntertainment"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:minHeight="40dp"
+            android:minHeight="44dp"
             android:text="@string/switch_block_yt_entertainment"
-            android:textSize="12.2sp" />
+            android:textSize="12.5sp" />
 
         <com.google.android.material.switchmaterial.SwitchMaterial
             android:id="@+id/switchFocusShieldAutoTimer"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:minHeight="40dp"
+            android:minHeight="44dp"
             android:text="@string/switch_focus_shield_auto_timer"
-            android:textSize="12.2sp" />
+            android:textSize="12.5sp" />
 
         <com.google.android.material.button.MaterialButton
             android:id="@+id/btnEnableFocusShieldAccessibility"
             android:layout_width="match_parent"
             android:layout_height="48dp"
-            android:layout_marginTop="6dp"
+            android:layout_marginTop="8dp"
             android:insetTop="0dp"
             android:insetBottom="0dp"
             android:text="@string/btn_enable_focus_shield_accessibility"
             android:textColor="@color/pure_white"
-            android:textSize="11.8sp"
+            android:textSize="12sp"
             android:textStyle="bold"
             app:backgroundTint="@color/brand_topbar"
             app:cornerRadius="10dp" />
@@ -113,10 +109,10 @@
             android:id="@+id/tvFocusShieldPinStatus"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="8dp"
+            android:layout_marginTop="10dp"
             android:text="@string/focus_shield_pin_status_default"
             android:textColor="@color/text_secondary_light"
-            android:textSize="11.5sp" />
+            android:textSize="12sp" />
 
         <com.google.android.material.button.MaterialButton
             android:id="@+id/btnManageFocusShieldPin"
@@ -128,31 +124,7 @@
             android:insetBottom="0dp"
             android:text="@string/btn_manage_focus_shield_pin"
             android:textColor="@color/brand_topbar"
-            android:textSize="11.8sp"
-            android:textStyle="bold"
-            app:cornerRadius="10dp"
-            app:strokeColor="@color/brand_topbar" />
-
-        <TextView
-            android:id="@+id/tvUninstallGuardStatus"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="8dp"
-            android:text="@string/uninstall_guard_status_off"
-            android:textColor="@color/text_secondary_light"
-            android:textSize="11.5sp" />
-
-        <com.google.android.material.button.MaterialButton
-            android:id="@+id/btnToggleUninstallGuard"
-            style="@style/Widget.Material3.Button.OutlinedButton"
-            android:layout_width="match_parent"
-            android:layout_height="48dp"
-            android:layout_marginTop="4dp"
-            android:insetTop="0dp"
-            android:insetBottom="0dp"
-            android:text="@string/btn_toggle_uninstall_guard_enable"
-            android:textColor="@color/brand_topbar"
-            android:textSize="11.8sp"
+            android:textSize="12sp"
             android:textStyle="bold"
             app:cornerRadius="10dp"
             app:strokeColor="@color/brand_topbar" />
@@ -167,9 +139,9 @@
             android:insetBottom="0dp"
             android:text="@string/btn_pin_countdown_widget"
             android:textColor="@color/brand_topbar"
-            android:textSize="11.8sp"
+            android:textSize="12sp"
             android:textStyle="bold"
             app:cornerRadius="10dp"
             app:strokeColor="@color/brand_topbar" />
     </LinearLayout>
-</com.google.android.material.card.MaterialCardView>
+</ScrollView>

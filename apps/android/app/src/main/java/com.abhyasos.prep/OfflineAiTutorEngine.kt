@@ -212,12 +212,23 @@ object OfflineAiTutorEngine {
         }
     }
 
+    fun getEffectiveEngineLabel(context: Context): String {
+        val openCode = OpenCodeAiClient.getConfig(context)
+        if (openCode.isReady && openCode.preferOnline) {
+            val online = OpenCodeAiClient.isOnlineAvailable(context)
+            if (online) return "🌐 OpenCode · ${openCode.model.take(22)}"
+        }
+        return getStatus(context).statusLabel
+    }
+
     fun getStatusJson(context: Context): String {
         val snap = getStatus(context)
+        val openCode = OpenCodeAiClient.getConfig(context)
+        val onlineReady = openCode.isReady && openCode.preferOnline && OpenCodeAiClient.isOnlineAvailable(context)
         return JSONObject().apply {
             put("state", snap.state.name)
-            put("statusLabel", snap.statusLabel)
-            put("activeEngine", snap.activeEngineLabel)
+            put("statusLabel", if (onlineReady) "🌐 OpenCode · ${openCode.model}" else snap.statusLabel)
+            put("activeEngine", if (onlineReady) "OpenCode (${openCode.model})" else snap.activeEngineLabel)
             put("progress", snap.progressPercent)
             put("downloadedBytes", snap.downloadedBytes)
             put("totalBytes", snap.totalBytes)
@@ -227,6 +238,9 @@ object OfflineAiTutorEngine {
             put("tierLabel", snap.tierLabel)
             put("approxMb", snap.approxMb)
             put("modelReady", snap.state == AiModelState.SMALL_MODEL_ACTIVE)
+            put("onlineAiConfigured", openCode.isReady)
+            put("onlineAiModel", openCode.model)
+            put("isReady", snap.state == AiModelState.SMALL_MODEL_ACTIVE || onlineReady)
             put("isDownloading", snap.state == AiModelState.DOWNLOADING)
             put("isPaused", snap.state == AiModelState.PAUSED)
         }.toString()
@@ -469,6 +483,29 @@ object OfflineAiTutorEngine {
             }
         }
 
+        if (OpenCodeAiClient.shouldUseOnlineNow(context)) {
+            val cls = AppPreferences.getClassLevel(context)
+            val brd = AppPreferences.getStudentBoard(context)
+            val langPrompt = if (medium == StudyMedium.ENGLISH) {
+                "Explain clearly in simple, beginner-friendly English for a Class $cls ($brd) student."
+            } else {
+                "कक्षा $cls ($brd) के छात्र के लिए बिल्कुल आसान, रोज़मर्रा की हिंदी (Aasan Bhasha / Hinglish) में समझाएँ। कठिन शब्दों से बचें।"
+            }
+            val sys = "$langPrompt\nStructure cleanly with: 1) Simple Meaning, 2) Step-by-Step Breakdown, 3) Real-Life Example/Analogy, 4) Board Exam Tip."
+            val remote = withContext(Dispatchers.IO) {
+                OpenCodeAiClient.chatCompletion(
+                    context = context,
+                    messages = listOf(OpenCodeChatMessage("user", cleaned.take(2000))),
+                    systemPrompt = sys,
+                    temperature = 0.35,
+                    maxTokens = 900
+                )
+            }.getOrNull()
+            if (remote != null && remote.text.isNotBlank()) {
+                return@withContext remote.text
+            }
+        }
+
         if (isSmallModelReady(context)) {
             val llmOut = runCatching { runMediaPipeInference(context, cleaned, medium) }.getOrNull()
             if (!llmOut.isNullOrBlank()) {
@@ -585,11 +622,56 @@ object OfflineAiTutorEngine {
         modelPoints: List<String>,
         maxMarks: Int
     ): JSONObject? = withContext(Dispatchers.Default) {
-        val file = resolveReadyModelFile(context)?.second ?: return@withContext null
         val cleanAns = studentAnswer.trim()
         if (cleanAns.isEmpty()) return@withContext null
-
         val safeMax = maxMarks.coerceIn(1, 10)
+
+        if (OpenCodeAiClient.shouldUseOnlineNow(context)) {
+            val rubricPrompt = buildString {
+                append("You are a strict Indian Board Class ${AppPreferences.getClassLevel(context)} (${AppPreferences.getStudentBoard(context)}) NCERT examiner.\n")
+                append("Grade the student's answer strictly out of ").append(safeMax).append(" marks.\n")
+                append("Question: ").append(questionText.take(360)).append("\n")
+                append("Official NCERT Marking Points:\n")
+                modelPoints.take(8).forEachIndexed { idx, pt ->
+                    append("${idx + 1}. ").append(pt.take(200)).append("\n")
+                }
+                append("Student Answer: ").append(cleanAns.take(1200)).append("\n\n")
+                append("Respond ONLY in valid JSON with keys: ")
+                append("{\"score\": <number 0..").append(safeMax).append(">, ")
+                append("\"feedback\": \"<1 crisp sentence>\", ")
+                append("\"missedPoints\": [\"<short missed NCERT point>\"]}")
+            }
+            val onlineResp = withContext(Dispatchers.IO) {
+                OpenCodeAiClient.chatCompletion(
+                    context = context,
+                    messages = listOf(OpenCodeChatMessage("user", rubricPrompt)),
+                    systemPrompt = "Return valid JSON only. No markdown fences.",
+                    temperature = 0.1,
+                    maxTokens = 360
+                )
+            }.getOrNull()?.text
+            if (!onlineResp.isNullOrBlank()) {
+                val jStart = onlineResp.indexOf('{')
+                val jEnd = onlineResp.lastIndexOf('}')
+                if (jStart >= 0 && jEnd > jStart) {
+                    val parsedOnline = runCatching {
+                        val obj = JSONObject(onlineResp.substring(jStart, jEnd + 1))
+                        val sc = obj.optDouble("score", -1.0)
+                        if (sc < 0.0 || sc.isNaN()) null
+                        else {
+                            val rounded = ((sc * 2.0).toInt() / 2.0).coerceIn(0.0, safeMax.toDouble())
+                            obj.put("score", rounded)
+                            obj.put("engine", "opencode_ai")
+                            obj
+                        }
+                    }.getOrNull()
+                    if (parsedOnline != null) return@withContext parsedOnline
+                }
+            }
+        }
+
+        val file = resolveReadyModelFile(context)?.second ?: return@withContext null
+
         activeInferenceCount.incrementAndGet()
         val rawResp = try {
             runCatching {

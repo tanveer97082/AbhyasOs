@@ -303,4 +303,10 @@
     <string name="theme_css_readonly_empty">No custom CSS stored.</string>
     <string name="theme_css_readonly_size">%1$d bytes</string>
     <string name="theme_css_readonly_note">Read-only — edit custom CSS in the web admin (Custom CSS panel).</string>
+
+    <!-- Student Profile screen -->
+    <string name="student_profile_title">Student Profile</string>
+    <string name="cd_back_student_profile">Back</string>
+    <string name="hint_student_name">Enter your full name</string>
+    <string name="btn_save_profile">✓ Save Profile</string>
 </resources>

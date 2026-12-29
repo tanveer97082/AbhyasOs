@@ -1,29 +1,33 @@
 package com.abhyasos.prep
 
+import android.app.Activity
 import android.content.res.Configuration
 import android.os.Bundle
 import android.provider.Settings
 import android.util.Log
-import android.view.View
 import android.widget.Toast
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.appcompat.app.AppCompatActivity
 import androidx.lifecycle.lifecycleScope
-import com.google.android.material.dialog.MaterialAlertDialogBuilder
 import com.abhyasos.prep.databinding.ActivitySettingsBinding
+import com.abhyasos.prep.databinding.IncludeSettingsFocusShieldBinding
+import com.abhyasos.prep.databinding.SheetSettingsOfflineAiBinding
+import com.abhyasos.prep.databinding.SheetSettingsOfflineStorageBinding
+import com.google.android.material.dialog.MaterialAlertDialogBuilder
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
+import org.json.JSONObject
 import java.io.ByteArrayOutputStream
 import java.io.File
-import org.json.JSONObject
 
 /**
- * Compact, Multi-Theme Settings screen for AbhyasOS:
- * 1. Appearance: 6 Themes + System Auto, Custom Accent Color, and 4-step Display Scale
- * 2. Study Medium & Multi-Select Active Subjects via clean dropdown pickers
- * 3. Reading & Exam Experience (Awake + Haptics)
- * 4. App Share (APK), Silent OTA Update & GitHub Releases Updater
+ * Clean, categorized Settings screen for AbhyasOS:
+ * 1. Appearance: 8 Themes with live swatch gallery, Custom Accent Color, Display Scale
+ * 2. Study & Offline Library: Class/Board/Subjects, Medium, Evaluator, Complete Offline Class Download & Storage Manager
+ * 3. AI Tutor & OpenCode: BYO OpenCode API Key, AI Online Class launcher, Floating Bubble, On-Device AI Model
+ * 4. Experience & Focus: Screen Awake, Haptics, Study Reminders & Quiet Hours, Focus Shield & Widget
+ * 5. Account & App: Account sync, Share APK, APK Updates (& long-press LIVE for Owner Panel)
  */
 class SettingsActivity : AppCompatActivity() {
 
@@ -31,9 +35,11 @@ class SettingsActivity : AppCompatActivity() {
     internal var latestRelease: GitHubReleaseInfo? = null
     internal var pendingInstallApkFile: File? = null
     internal var isUpdatingToggleUi: Boolean = false
-    // Retains the native admin (Master Owner) control panel scroll position so
-    // reopening the panel after rotation/back navigation restores the last scroll.
     internal var adminPanelScrollY: Int = 0
+
+    internal var activeOfflineStorageBinding: SheetSettingsOfflineStorageBinding? = null
+    internal var activeOfflineAiBinding: SheetSettingsOfflineAiBinding? = null
+    internal var activeFocusShieldBinding: IncludeSettingsFocusShieldBinding? = null
 
     internal val subjectCatalog = listOf(
         Triple("biology", "जीव विज्ञान (Biology)", "Biology (जीव विज्ञान)"),
@@ -55,6 +61,17 @@ class SettingsActivity : AppCompatActivity() {
         "#B45309" to "Warm Amber (#B45309)",
         "CUSTOM" to "Custom Hex Color..."
     )
+
+    internal val profileLauncher = registerForActivityResult(
+        ActivityResultContracts.StartActivityForResult()
+    ) { res ->
+        if (res.resultCode == Activity.RESULT_OK) {
+            runUiSafely("Refresh study preferences") {
+                applyMediumLocalization()
+                applyCurrentThemePalette()
+            }
+        }
+    }
 
     internal val unknownSourcesLauncher = registerForActivityResult(
         ActivityResultContracts.StartActivityForResult()
@@ -106,48 +123,6 @@ class SettingsActivity : AppCompatActivity() {
         }
     }
 
-    internal val backupExportLauncher = registerForActivityResult(
-        ActivityResultContracts.CreateDocument("application/json")
-    ) { uri ->
-        if (uri != null) exportBackupToUri(uri)
-    }
-
-    internal val backupRestoreLauncher = registerForActivityResult(
-        ActivityResultContracts.OpenDocument()
-    ) { uri ->
-        if (uri != null) lifecycleScope.launch {
-            try {
-                val raw = withContext(Dispatchers.IO) {
-                    contentResolver.openInputStream(uri)?.use { input ->
-                        val maxBytes = 5 * 1024 * 1024
-                        val out = java.io.ByteArrayOutputStream()
-                        val buf = ByteArray(8192)
-                        var total = 0
-                        while (true) {
-                            val read = input.read(buf)
-                            if (read == -1) break
-                            total += read
-                            require(total <= maxBytes) { "Backup file exceeds 5 MB limit." }
-                            out.write(buf, 0, read)
-                        }
-                        out.toString(Charsets.UTF_8.name())
-                    } ?: throw IllegalStateException("Could not read the selected backup.")
-                }
-                withContext(Dispatchers.IO) {
-                    AppPreferences.restoreBackupJson(this@SettingsActivity, raw)
-                }
-                AppPreferences.applyNightMode(AppPreferences.getThemeMode(this@SettingsActivity))
-                refreshPreferenceControls()
-                applyMediumLocalization()
-                applyCurrentThemePalette()
-                Toast.makeText(this@SettingsActivity, "Backup restored successfully.", Toast.LENGTH_LONG).show()
-            } catch (ex: Exception) {
-                Log.e("SettingsActivity", "Could not restore backup", ex)
-                Toast.makeText(this@SettingsActivity, "Backup is invalid or could not be restored.", Toast.LENGTH_LONG).show()
-            }
-        }
-    }
-
     internal val backupServerRestoreLauncher = registerForActivityResult(
         ActivityResultContracts.OpenDocument()
     ) { uri ->
@@ -162,9 +137,9 @@ class SettingsActivity : AppCompatActivity() {
                         while (true) {
                             val read = input.read(buf)
                             if (read == -1) break
+                            total += read
                             require(total <= maxBytes) { "Backup file exceeds 5 MB limit." }
                             out.write(buf, 0, read)
-                            total += read
                         }
                         out.toString(Charsets.UTF_8.name())
                     } ?: throw IllegalStateException("Could not read the selected backup.")
@@ -241,35 +216,29 @@ class SettingsActivity : AppCompatActivity() {
         )
 
         binding.btnSettingsBack.setOnClickListener { runUiSafely("Return to dashboard") { finish() } }
-        binding.cardStudyPrefs.tvStudentNameLbl.visibility = View.GONE
-        binding.cardStudyPrefs.btnEditStudentName.visibility = View.GONE
-        binding.cardStudyPrefs.tvStudyMediumLbl.visibility = View.GONE
-        binding.cardStudyPrefs.btnSelectMedium.visibility = View.GONE
-        binding.cardStudyPrefs.tvActiveSubjectsLbl.visibility = View.GONE
-        binding.cardStudyPrefs.btnSelectSubjects.visibility = View.GONE
-        binding.cardStudyPrefs.tvEvaluatorLbl.visibility = View.GONE
 
-        setupAppearanceCard()
-        setupStudyPreferencesCard()
-        setupReadingPreferences()
-        setupOfflineAiModelCard()
-        setupFocusShieldAndWidgetCard()
-        setupBackupStorageCard()
-        setupGitHubUpdaterCard()
+        setupAppearanceSection()
+        setupStudyAndOfflineSection()
+        setupAiAndOpenCodeSection()
+        setupExperienceAndFocusSection()
+        setupUpdatesAndAccountSection()
+
         runUiSafely("Apply settings localization") { applyMediumLocalization() }
         runUiSafely("Apply settings theme") { applyCurrentThemePalette() }
     }
 
     override fun onResume() {
         super.onResume()
-        runUiSafely("Refresh Focus Shield status") { refreshFocusShieldUi() }
+        runUiSafely("Refresh settings state") {
+            applyMediumLocalization()
+            applyCurrentThemePalette()
+        }
     }
 
     override fun onConfigurationChanged(newConfig: Configuration) {
         super.onConfigurationChanged(newConfig)
         runUiSafely("Refresh settings theme") { applyCurrentThemePalette() }
     }
-
 
     internal fun runUiSafely(action: String, block: () -> Unit) {
         try {
@@ -280,9 +249,6 @@ class SettingsActivity : AppCompatActivity() {
         }
     }
 
-    /**
-     * Counts the items in a server backup section, used for the restore preview.
-     */
     private fun serverBackupSectionCount(parsed: JSONObject, section: String): Int = when (section) {
         "database" -> {
             val db = parsed.optJSONObject("database") ?: JSONObject()
@@ -299,5 +265,4 @@ class SettingsActivity : AppCompatActivity() {
         "media" -> parsed.optJSONArray("media")?.length() ?: 0
         else -> 0
     }
-
 }

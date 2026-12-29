@@ -132,6 +132,10 @@ class AppLaunchSmokeTest {
         assertFalse(settingsCtrl.get().isFinishing)
         settingsCtrl.pause().stop().destroy()
 
+        val profileCtrl = Robolectric.buildActivity(StudentProfileActivity::class.java).setup()
+        assertFalse(profileCtrl.get().isFinishing)
+        profileCtrl.pause().stop().destroy()
+
         val crashCtrl = Robolectric.buildActivity(CrashReportActivity::class.java).setup()
         assertFalse(crashCtrl.get().isFinishing)
         crashCtrl.pause().stop().destroy()

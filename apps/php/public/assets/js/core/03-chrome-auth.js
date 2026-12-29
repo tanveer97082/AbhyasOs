@@ -25,6 +25,44 @@ function updateThemeIcon() {
   host.appendChild(svg);
 }
 
+function computeContrastInk(hex) {
+  const m = String(hex || '').trim().match(/^#([0-9a-f]{6})$/i);
+  if (!m) return '#ffffff';
+  const r = parseInt(m[1].slice(0, 2), 16);
+  const g = parseInt(m[1].slice(2, 4), 16);
+  const b = parseInt(m[1].slice(4, 6), 16);
+  const lum = (0.299 * r + 0.587 * g + 0.114 * b) / 255;
+  return lum > 0.62 ? '#0f172a' : '#ffffff';
+}
+
+function applyCustomAccent(rawHex, persist = false) {
+  const clean = String(rawHex || '').trim().toUpperCase();
+  const root = document.documentElement;
+  if (/^#[0-9A-F]{6}$/.test(clean)) {
+    root.style.setProperty('--brand', clean);
+    root.style.setProperty('--accent-primary', clean);
+    root.style.setProperty('--brand-hover', clean);
+    root.style.setProperty('--brand-ink', computeContrastInk(clean));
+    if (persist) {
+      try { localStorage.setItem('abhyas_accent', clean); } catch { /* ignore */ }
+    }
+  } else {
+    root.style.removeProperty('--brand');
+    root.style.removeProperty('--accent-primary');
+    root.style.removeProperty('--brand-hover');
+    root.style.removeProperty('--brand-ink');
+    if (persist) {
+      try { localStorage.removeItem('abhyas_accent'); } catch { /* ignore */ }
+    }
+  }
+  document.querySelectorAll('.accent-chip[data-accent]').forEach((chip) => {
+    const val = String(chip.dataset.accent || '').toUpperCase();
+    const isActive = (/^#[0-9A-F]{6}$/.test(clean) && val === clean) || (!/^#[0-9A-F]{6}$/.test(clean) && val === '');
+    chip.classList.toggle('is-active', isActive);
+    chip.setAttribute('aria-pressed', isActive ? 'true' : 'false');
+  });
+}
+
 function applyTheme(theme, silent = false) {
   currentTheme = normalizeTheme(theme);
   document.documentElement.setAttribute('data-theme', currentTheme);
@@ -119,6 +157,7 @@ function applyGlobalLang() {
       revision: 'revTitle', analytics: 'anaTitle', feeds: 'feedsTitle',
       community: 'communityTitle',
       team: 'teamTitle', syllabus: 'syllabusTitle', leaderboard: 'leaderboardTitle',
+      'ai-class': 'aiClassTitle',
       settings: 'settingsTitle', print: 'printTitle',
     };
     if (titleMap[page]) h1.textContent = tr(titleMap[page]);
@@ -574,6 +613,10 @@ function closeNavDrawer() {
 
 function initChrome() {
   applyTheme(currentTheme, true);
+  try {
+    const savedAccent = localStorage.getItem('abhyas_accent') || '';
+    if (savedAccent) applyCustomAccent(savedAccent, false);
+  } catch { /* ignore */ }
 
   document.getElementById('mobileNavToggle')?.addEventListener('click', () => {
     const bd = document.getElementById('navDrawerBackdrop');
@@ -910,6 +953,7 @@ window.AbhyasApp = {
   toast,
   copyText,
   applyTheme,
+  applyCustomAccent,
   getTheme: () => currentTheme,
   openAuthModal,
   activateFocusTrap,

@@ -141,6 +141,8 @@ class MainActivity : AppCompatActivity() {
     internal var pendingOpenFormulaSheet: Boolean = false
     internal var pendingOpenFlashcardsInRevision: Boolean = false
     internal var pendingOpenSyllabusInDashboard: Boolean = false
+    internal var pendingOpenAuthModalInDashboard: Boolean = false
+    internal var pendingOpenLeaderboardInDashboard: Boolean = false
     internal var testsWebViewReady: Boolean = false
     internal var isDirectExamFromDashboard: Boolean = false
     internal var revisionWebViewReady: Boolean = false
@@ -192,7 +194,9 @@ class MainActivity : AppCompatActivity() {
     internal var inAppTutorBadge: TextView? = null
     internal var navDrawerDialog: Dialog? = null
     internal var screenCropDialog: Dialog? = null
+    @Volatile
     internal var isPreLoginGateActive: Boolean = false
+    @Volatile
     internal var isPortalGuestMode: Boolean = false
     internal var autoOneTapAttemptedThisSession: Boolean = false
 
@@ -299,6 +303,14 @@ class MainActivity : AppCompatActivity() {
         }
     }
 
+    internal val studentProfileLauncher = registerForActivityResult(
+        ActivityResultContracts.StartActivityForResult()
+    ) { result ->
+        runUiSafely("Refresh student profile") {
+            handleStudentProfileActivityResult(result.resultCode, result.data)
+        }
+    }
+
     override fun onNewIntent(intent: Intent) {
         super.onNewIntent(intent)
         setIntent(intent)
@@ -354,8 +366,12 @@ class MainActivity : AppCompatActivity() {
         activeLanguageSubject = AppPreferences.getActiveLanguageSubject(this)
         appliedOtaBundleVersion = AppPreferences.getOtaBundleVersion(this)
 
-        isPreLoginGateActive = GoogleSignInManager.isConfigured() && GoogleSignInManager.currentUser(this) == null
-        isPortalGuestMode = false
+        val signedInUser = GoogleSignInManager.currentUser(this)
+        if (signedInUser != null && AppPreferences.isPortalGuestModeActive(this)) {
+            AppPreferences.setPortalGuestModeActive(this, false)
+        }
+        isPortalGuestMode = signedInUser == null && AppPreferences.isPortalGuestModeActive(this)
+        isPreLoginGateActive = !isPortalGuestMode && GoogleSignInManager.isConfigured() && signedInUser == null
         runUiSafely("Initialize WebView") { configureWebViews() }
         setupTopBar()
         setupNotesNavigationAndUtilities()
@@ -1363,9 +1379,13 @@ class MainActivity : AppCompatActivity() {
 
         @JavascriptInterface
         fun setGuestModeActive(active: Boolean) {
-            runOnUiThread {
-                if (isTrustedBridgeWebViewSync(hostWebView)) {
-                    bridgeSetGuestModeActive(active)
+            if (isTrustedBridgeWebViewSync(hostWebView)) {
+                val allowGuest = active && GoogleSignInManager.currentUser(this@MainActivity) == null
+                AppPreferences.setPortalGuestModeActive(this@MainActivity, allowGuest)
+                isPortalGuestMode = allowGuest
+                isPreLoginGateActive = !allowGuest && GoogleSignInManager.isConfigured() && GoogleSignInManager.currentUser(this@MainActivity) == null
+                runOnUiThread {
+                    bridgeSetGuestModeActive(allowGuest)
                 }
             }
         }

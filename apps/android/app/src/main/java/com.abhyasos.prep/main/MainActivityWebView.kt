@@ -33,6 +33,7 @@ import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import org.json.JSONObject
 import java.io.ByteArrayInputStream
+import java.io.FileInputStream
 import java.util.Locale
 import kotlin.math.roundToInt
 
@@ -286,12 +287,30 @@ private fun MainActivity.shouldInterceptSafeWebViewRequest(
         return null
     }
     if (isAllowedLocalWebViewUrl(rawUrl)) {
-        return if (uri.host.equals(APP_ASSETS_HOST, ignoreCase = true)) {
-            webViewAssetLoader.shouldInterceptRequest(uri)
+        if (uri.host.equals(APP_ASSETS_HOST, ignoreCase = true)) {
+            val assetPath = uri.path.orEmpty()
+            if (assetPath.startsWith("/assets/notes_data/", ignoreCase = true) &&
+                assetPath.endsWith(".json", ignoreCase = true)
+            ) {
+                val rel = assetPath.removePrefix("/assets/notes_data/")
+                val offlineFile = OfflineClassContentManager.offlineFileFor(this, rel)
+                if (offlineFile != null && offlineFile.isFile && offlineFile.length() > 2L) {
+                    runCatching {
+                        return WebResourceResponse(
+                            "application/json",
+                            "utf-8",
+                            200,
+                            "OK",
+                            mapOf("Access-Control-Allow-Origin" to "*", "Cache-Control" to "no-store"),
+                            FileInputStream(offlineFile)
+                        )
+                    }
+                }
+            }
+            return webViewAssetLoader.shouldInterceptRequest(uri)
                 ?: WebResourceResponse("text/plain", "utf-8", ByteArrayInputStream(ByteArray(0)))
-        } else {
-            null
         }
+        return null
     }
     if (uri.host.equals(APP_ASSETS_HOST, ignoreCase = true)) {
         return WebResourceResponse("text/plain", "utf-8", ByteArrayInputStream(ByteArray(0)))
@@ -300,6 +319,20 @@ private fun MainActivity.shouldInterceptSafeWebViewRequest(
         return null
     }
     if (request.isForMainFrame != true && isAllowedEdgeContentUrl(rawUrl)) {
+        val reqPath = uri.path.orEmpty().removePrefix("/api/content/").removePrefix("notes_data/")
+        val savedFile = OfflineClassContentManager.resolveSavedContentFile(this, reqPath)
+        if (savedFile != null && savedFile.isFile && savedFile.length() > 2L) {
+            runCatching {
+                return WebResourceResponse(
+                    "application/json",
+                    "utf-8",
+                    200,
+                    "OK",
+                    mapOf("Access-Control-Allow-Origin" to "*", "Cache-Control" to "no-store"),
+                    FileInputStream(savedFile)
+                )
+            }
+        }
         return null
     }
     if (request.isForMainFrame != true &&
@@ -393,6 +426,14 @@ internal fun MainActivity.ensureDashboardWebView(): WebView? {
             if (pendingOpenSyllabusInDashboard) {
                 pendingOpenSyllabusInDashboard = false
                 view?.evaluateJavascript("if (window.openPortalSyllabusModal) window.openPortalSyllabusModal();", null)
+            }
+            if (pendingOpenLeaderboardInDashboard) {
+                pendingOpenLeaderboardInDashboard = false
+                view?.evaluateJavascript("if (window.openLeaderboardModal) window.openLeaderboardModal();", null)
+            }
+            if (pendingOpenAuthModalInDashboard) {
+                pendingOpenAuthModalInDashboard = false
+                view?.evaluateJavascript("if (window.openPortalAccountModal) window.openPortalAccountModal();", null)
             }
         }
 

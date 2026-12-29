@@ -54,9 +54,16 @@ internal fun MainActivity.registerEbookDownloadReceiver() {
 internal fun MainActivity.loadOfficialEbooksCatalog(): JSONObject? {
     officialEbooksCatalogJson?.let { return it }
     val raw = runCatching {
+        val offlineEbooks = OfflineClassContentManager.offlineFileFor(this, "official_ebooks.json")
         val otaFile = File(File(filesDir, "ota_bundle"), "notes_data/official_ebooks.json")
-        if (otaFile.isFile && otaFile.length() > 20L) otaFile.readText(Charsets.UTF_8)
-        else assets.open("notes_data/official_ebooks.json").bufferedReader(Charsets.UTF_8).use { it.readText() }
+        when {
+            offlineEbooks != null && offlineEbooks.isFile && offlineEbooks.length() > 20L ->
+                offlineEbooks.readText(Charsets.UTF_8)
+            otaFile.isFile && otaFile.length() > 20L ->
+                otaFile.readText(Charsets.UTF_8)
+            else ->
+                assets.open("notes_data/official_ebooks.json").bufferedReader(Charsets.UTF_8).use { it.readText() }
+        }
     }.getOrNull() ?: return null
     return runCatching { JSONObject(raw) }.getOrNull()?.also { officialEbooksCatalogJson = it }
 }

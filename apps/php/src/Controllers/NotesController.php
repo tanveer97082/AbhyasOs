@@ -396,4 +396,99 @@ final class NotesController
             default => $classFilter,
         };
     }
+
+    /**
+     * GET /api/offline/manifest?class=class12
+     * Returns the complete list of URLs (pages + API JSONs) needed to make a
+     * selected class/track work 100% offline in browser Cache Storage & Service Worker.
+     */
+    public function offlineManifest(): never
+    {
+        $rawClass = strtolower(trim((string) ($_GET['class'] ?? 'class12')));
+        $canonical = $this->canonicalClassAlias($rawClass);
+        if (!Catalog::isValid($canonical)) {
+            $canonical = 'class12';
+        }
+
+        $subjectsPath = $this->notes->resolveSafeFilePath('subjects_index.json');
+        if ($subjectsPath === null) {
+            Http::error('subjects_index.json not found in NOTES_DATA_DIR.', 404);
+        }
+
+        $queryKey = "offline_manifest:{$canonical}";
+        Http::cachedFileJson($subjectsPath, function () use ($canonical): array {
+            $subjectIds = Catalog::subjectIds($canonical);
+            $idSet = array_flip($subjectIds);
+            $index = $this->notes->subjectsIndex();
+
+            $pages = [
+                '/',
+                '/dashboard',
+                '/notes',
+                '/cbt',
+                '/flashcards',
+                '/revision',
+                '/syllabus',
+                '/feeds',
+                '/ai-class',
+                '/settings',
+            ];
+
+            $apis = [
+                '/api/subjects?class=' . rawurlencode($canonical) . '&compact=1',
+                '/api/subjects?class=' . rawurlencode($canonical) . '&compact=1&withChapters=1',
+                '/api/feeds/official?type=notices',
+                '/api/feeds/official?type=ebooks',
+                '/api/feeds/exam-calendar',
+                '/api/papers/list',
+                '/api/taxonomy?compact=1',
+            ];
+            if ($canonical === 'class11' || $canonical === 'class12' || $canonical === 'neet_jee') {
+                $apis[] = '/api/feeds/bseb-blueprint';
+            }
+            if ($canonical === 'neet_jee') {
+                $apis[] = '/api/feeds/official?type=neet';
+                $apis[] = '/api/feeds/official?type=jee';
+                $apis[] = '/api/papers/competitive';
+            }
+
+            $chaptersCount = 0;
+            $subjectsCount = 0;
+            foreach ($index as $row) {
+                $sid = (string) ($row['i'] ?? '');
+                if ($sid === '' || !isset($idSet[$sid])) {
+                    continue;
+                }
+                $subjectsCount++;
+                $apis[] = '/api/taxonomy?class=' . rawurlencode($canonical)
+                    . '&subject=' . rawurlencode($sid) . '&compact=1';
+
+                $chapters = is_array($row['c'] ?? null) ? $row['c'] : [];
+                foreach ($chapters as $ch) {
+                    $cid = (int) ($ch['i'] ?? 0);
+                    if ($cid < 1 || $cid > 200) {
+                        continue;
+                    }
+                    $chaptersCount++;
+                    $apis[] = '/api/chapter?class=' . rawurlencode($canonical)
+                        . '&subject=' . rawurlencode($sid)
+                        . '&id=' . $cid;
+                }
+            }
+
+            $apis = array_values(array_unique($apis));
+
+            return [
+                'ok' => true,
+                'class' => $canonical,
+                'classLabel' => Catalog::label($canonical, false),
+                'classLabelHi' => Catalog::label($canonical, true),
+                'subjectsCount' => $subjectsCount,
+                'chaptersCount' => $chaptersCount,
+                'pages' => $pages,
+                'apis' => $apis,
+                'totalUrls' => count($pages) + count($apis),
+            ];
+        }, 3600, $queryKey);
+    }
 }

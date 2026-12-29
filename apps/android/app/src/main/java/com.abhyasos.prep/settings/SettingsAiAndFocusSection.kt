@@ -1,48 +1,70 @@
 package com.abhyasos.prep
 
+import android.annotation.SuppressLint
+import android.app.TimePickerDialog
 import android.content.Intent
-import android.content.SharedPreferences
+import android.content.res.ColorStateList
+import android.graphics.Color
+import android.graphics.Typeface
 import android.net.Uri
 import android.provider.Settings
 import android.text.InputType
+import android.util.TypedValue
 import android.view.View
 import android.widget.EditText
 import android.widget.LinearLayout
+import android.widget.TextView
 import android.widget.Toast
 import androidx.lifecycle.lifecycleScope
+import com.abhyasos.prep.databinding.IncludeSettingsFocusShieldBinding
+import com.abhyasos.prep.databinding.SheetSettingsOfflineAiBinding
+import com.abhyasos.prep.theme.NativeThemePaletteResolver
+import com.google.android.material.bottomsheet.BottomSheetDialog
+import com.google.android.material.button.MaterialButton
 import com.google.android.material.dialog.MaterialAlertDialogBuilder
+import com.google.android.material.switchmaterial.SwitchMaterial
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import org.json.JSONObject
-import java.security.MessageDigest
-import java.text.SimpleDateFormat
-import java.util.Date
-import java.util.Locale
-import java.util.TimeZone
+import java.util.Calendar
+import kotlin.math.roundToInt
 
-internal fun SettingsActivity.setupOfflineAiModelCard() {
-    val hostActivity = this
+internal fun SettingsActivity.setupAiAndOpenCodeSection() {
     val aiTutorAllowed = AppPreferences.isFeatureEnabledCached(this, "ai_tutor")
     val aiModelDlAllowed = AppPreferences.isFeatureEnabledCached(this, "ai_model_download")
     val focusAllowed = AppPreferences.isFeatureEnabledCached(this, "focus_shield")
+
+    binding.tvCatAi.visibility = if (aiTutorAllowed || aiModelDlAllowed) View.VISIBLE else View.GONE
     binding.cardOfflineAiModel.root.visibility = if (aiTutorAllowed || aiModelDlAllowed) View.VISIBLE else View.GONE
-    binding.cardOfflineAiModel.switchFloatingAiBubble.visibility = if (aiTutorAllowed) View.VISIBLE else View.GONE
-    binding.cardOfflineAiModel.btnLaunchFloatingTutor.visibility = if (aiTutorAllowed) View.VISIBLE else View.GONE
-    binding.cardOfflineAiModel.aiTierToggleGroup.visibility = if (aiModelDlAllowed) View.VISIBLE else View.GONE
-    binding.cardOfflineAiModel.btnDownloadAiModel.visibility = if (aiModelDlAllowed) View.VISIBLE else View.GONE
-    binding.cardOfflineAiModel.btnRemoveAiModel.visibility = if (aiModelDlAllowed) View.VISIBLE else View.GONE
-    binding.cardFocusShield.root.visibility = if (focusAllowed) View.VISIBLE else View.GONE
+    binding.cardOfflineAiModel.rowFloatingBubble.visibility = if (aiTutorAllowed) View.VISIBLE else View.GONE
+    binding.cardOfflineAiModel.divAi3.visibility = if (aiTutorAllowed && aiModelDlAllowed) View.VISIBLE else View.GONE
+    binding.cardOfflineAiModel.rowOfflineAiModel.visibility = if (aiModelDlAllowed) View.VISIBLE else View.GONE
+
+    binding.cardReadingPrefs.divReading3.visibility = if (focusAllowed) View.VISIBLE else View.GONE
+    binding.cardReadingPrefs.rowFocusShield.visibility = if (focusAllowed) View.VISIBLE else View.GONE
+
     syncFloatingAiSwitchUi()
-    syncAiTierToggleUi()
+    refreshOpenCodeUi()
     refreshOfflineAiModelUi()
 
-    binding.cardOfflineAiModel.aiTierToggleGroup.addOnButtonCheckedListener { _, checkedId, isChecked ->
-        if (!isChecked || isUpdatingToggleUi) return@addOnButtonCheckedListener
-        val tier = if (checkedId == R.id.btnAiTierStandard) AiModelTier.STANDARD else AiModelTier.LITE
-        OfflineAiTutorEngine.setSelectedTier(this, tier)
-        applyMediumLocalization()
-        applyCurrentThemePalette()
+    binding.cardOfflineAiModel.rowOpenCodeAi.setOnClickListener {
+        runUiSafely("OpenCode AI Settings") {
+            showOpenCodeConfigSheet(this) {
+                refreshOpenCodeUi()
+                applyMediumLocalization()
+            }
+        }
+    }
+
+    binding.cardOfflineAiModel.rowOnlineAiClass.setOnClickListener {
+        runUiSafely("Launch AI Online Class") {
+            startActivity(Intent(this, OnlineAiClassActivity::class.java))
+        }
+    }
+
+    binding.cardOfflineAiModel.rowFloatingBubble.setOnClickListener {
+        binding.cardOfflineAiModel.switchFloatingAiBubble.toggle()
     }
 
     binding.cardOfflineAiModel.switchFloatingAiBubble.setOnCheckedChangeListener { _, isChecked ->
@@ -85,70 +107,32 @@ internal fun SettingsActivity.setupOfflineAiModelCard() {
         }
     }
 
-    binding.cardOfflineAiModel.btnDownloadAiModel.setOnClickListener {
-        runUiSafely("Manage offline AI tutor model") {
-            val snap = OfflineAiTutorEngine.getStatus(this)
-            when (snap.state) {
-                AiModelState.DOWNLOADING -> {
-                    OfflineAiTutorEngine.pauseDownload()
-                    refreshOfflineAiModelUi()
-                }
-                AiModelState.SMALL_MODEL_ACTIVE -> {
-                    Toast.makeText(
-                        this,
-                        "Small AI Model is already active in filesDir/ai_models/.",
-                        Toast.LENGTH_SHORT
-                    ).show()
-                }
-                AiModelState.RULE_BASED_ACTIVE, AiModelState.PAUSED -> {
-                    startOfflineAiModelDownload()
-                }
-            }
-        }
-    }
-
-    binding.cardOfflineAiModel.btnRemoveAiModel.setOnClickListener {
-        runUiSafely("Remove offline AI model") {
-            val isEn = AppPreferences.getStudyMedium(this) == StudyMedium.ENGLISH
-            val snap = OfflineAiTutorEngine.getStatus(this)
-            val freedMb = if (snap.downloadedBytes > 0L) {
-                (snap.downloadedBytes / (1024L * 1024L)).coerceAtLeast(1L)
-            } else {
-                snap.approxMb.toLong()
-            }
-            val tierName = if (snap.modelTier == "standard") "Standard" else "Lite"
-            MaterialAlertDialogBuilder(this)
-                .setTitle(if (isEn) "Remove $tierName AI Model?" else "$tierName AI मॉडल हटाएँ?")
-                .setMessage(
-                    if (isEn) "This frees ~$freedMb MB ($tierName AI) from filesDir/ai_models/. The instant offline NCERT Rule-Based Tutor stays active."
-                    else "यह filesDir/ai_models/ से ~$freedMb MB ($tierName AI) स्पेस खाली करेगा। तुरंत काम करने वाला ऑफ़लाइन NCERT Rule-Based Tutor सक्रिय रहेगा।"
-                )
-                .setNegativeButton(if (isEn) "Cancel" else "रद्द करें", null)
-                .setPositiveButton(if (isEn) "Remove" else "हटाएँ") { _, _ ->
-                    lifecycleScope.launch {
-                        withContext(Dispatchers.IO) { OfflineAiTutorEngine.removeModel(hostActivity) }
-                        refreshOfflineAiModelUi()
-                        updateStorageUsage()
-                        FloatingAiTutorService.refreshThemeIfRunning(hostActivity)
-                        Toast.makeText(
-                            hostActivity,
-                            if (isEn) "Model removed · Rule-Based Tutor Active" else "मॉडल हटाया गया · Rule-Based Tutor सक्रिय",
-                            Toast.LENGTH_SHORT
-                        ).show()
-                    }
-                }
-                .show()
-        }
-    }
-
-    binding.cardOfflineAiModel.btnLaunchFloatingTutor.setOnClickListener {
-        runUiSafely("Launch Floating AI Explainer") {
-            val targetState = !FloatingAiTutorService.isRunning
-            binding.cardOfflineAiModel.switchFloatingAiBubble.isChecked = targetState
-        }
+    binding.cardOfflineAiModel.rowOfflineAiModel.setOnClickListener {
+        runUiSafely("Open Offline AI Model Manager") { showOfflineAiModelSheet() }
     }
 }
 
+@SuppressLint("SetTextI18n")
+internal fun SettingsActivity.refreshOpenCodeUi() {
+    val isEn = AppPreferences.getStudyMedium(this) == StudyMedium.ENGLISH
+    val cfg = OpenCodeAiClient.getConfig(this)
+    if (cfg.isReady) {
+        val preset = OpenCodeProviderPreset.fromId(cfg.providerId)
+        binding.cardOfflineAiModel.tvOpenCodeSub.text =
+            "${preset.labelEn} · ${cfg.model} (${cfg.apiKeyMask})"
+        binding.cardOfflineAiModel.tvOpenCodeBadge.text = if (cfg.preferOnline) "ACTIVE" else "READY"
+    } else if (!cfg.enabled) {
+        binding.cardOfflineAiModel.tvOpenCodeSub.text = if (isEn) "Disabled" else "निष्क्रिय"
+        binding.cardOfflineAiModel.tvOpenCodeBadge.text = "OFF"
+    } else {
+        binding.cardOfflineAiModel.tvOpenCodeSub.text = if (isEn) {
+            "Tap to add your OpenCode / OpenRouter / Gemini API key"
+        } else {
+            "फुल AI क्लास के लिए अपनी OpenCode / API Key डालें"
+        }
+        binding.cardOfflineAiModel.tvOpenCodeBadge.text = if (isEn) "SETUP" else "सेट करें"
+    }
+}
 
 internal fun SettingsActivity.syncFloatingAiSwitchUi() {
     isUpdatingToggleUi = true
@@ -157,85 +141,369 @@ internal fun SettingsActivity.syncFloatingAiSwitchUi() {
     isUpdatingToggleUi = false
 }
 
-
-internal fun SettingsActivity.syncAiTierToggleUi() {
+internal fun SettingsActivity.setupExperienceAndFocusSection() {
     isUpdatingToggleUi = true
-    val tier = OfflineAiTutorEngine.getSelectedTier(this)
-    binding.cardOfflineAiModel.aiTierToggleGroup.check(
-        if (tier == AiModelTier.STANDARD) R.id.btnAiTierStandard else R.id.btnAiTierLite
-    )
+    binding.cardReadingPrefs.switchKeepScreenAwake.isChecked = AppPreferences.isKeepScreenAwakeEnabled(this)
+    binding.cardReadingPrefs.switchHapticFeedback.isChecked = AppPreferences.isHapticFeedbackEnabled(this)
     isUpdatingToggleUi = false
+
+    binding.cardReadingPrefs.rowKeepAwake.setOnClickListener {
+        binding.cardReadingPrefs.switchKeepScreenAwake.toggle()
+    }
+    binding.cardReadingPrefs.switchKeepScreenAwake.setOnCheckedChangeListener { _, checked ->
+        if (!isUpdatingToggleUi) AppPreferences.setKeepScreenAwakeEnabled(this, checked)
+    }
+
+    binding.cardReadingPrefs.rowHaptic.setOnClickListener {
+        binding.cardReadingPrefs.switchHapticFeedback.toggle()
+    }
+    binding.cardReadingPrefs.switchHapticFeedback.setOnCheckedChangeListener { _, checked ->
+        if (!isUpdatingToggleUi) AppPreferences.setHapticFeedbackEnabled(this, checked)
+    }
+
+    binding.cardReadingPrefs.rowStudyReminders.setOnClickListener {
+        runUiSafely("Configure Study Reminders") { showStudyRemindersSheet() }
+    }
+
+    binding.cardReadingPrefs.rowFocusShield.setOnClickListener {
+        runUiSafely("Configure Focus Shield") { showFocusShieldSheet() }
+    }
 }
 
+@SuppressLint("SetTextI18n")
+internal fun SettingsActivity.refreshRemindersSummaryUi() {
+    val isEn = AppPreferences.getStudyMedium(this) == StudyMedium.ENGLISH
+    val enabled = AppPreferences.isNotificationsEnabled(this)
+    val start = AppPreferences.getNotificationQuietStart(this).ifBlank { "22:00" }
+    val end = AppPreferences.getNotificationQuietEnd(this).ifBlank { "06:00" }
+    binding.cardReadingPrefs.tvRemindersSub.text = if (enabled) {
+        if (isEn) "ON · Quiet hours: $start – $end" else "चालू · शांत समय: $start – $end"
+    } else {
+        if (isEn) "OFF · Tap to enable study reminders" else "बंद · रिमाइंडर चालू करने के लिए टैप करें"
+    }
+}
 
-internal fun SettingsActivity.setupFocusShieldAndWidgetCard() {
-    refreshFocusShieldUi()
+@SuppressLint("SetTextI18n")
+internal fun SettingsActivity.showStudyRemindersSheet() {
+    val isEn = AppPreferences.getStudyMedium(this) == StudyMedium.ENGLISH
+    val pal = NativeThemePaletteResolver.resolve(this)
+    val dp = resources.displayMetrics.density
 
-    binding.cardFocusShield.switchFocusShieldMaster.setOnCheckedChangeListener { _, checked ->
+    val dialog = BottomSheetDialog(this)
+    val root = LinearLayout(this).apply {
+        orientation = LinearLayout.VERTICAL
+        setBackgroundColor(pal.panelBg)
+        val p = (16 * dp).roundToInt()
+        setPadding(p, p, p, (24 * dp).roundToInt())
+    }
+
+    root.addView(TextView(this).apply {
+        text = if (isEn) "🔔 Study Reminders & Quiet Hours" else "🔔 अध्ययन रिमाइंडर व शांत समय"
+        setTextColor(pal.primaryInk)
+        setTextSize(TypedValue.COMPLEX_UNIT_SP, 16f)
+        setTypeface(null, Typeface.BOLD)
+    })
+
+    val trackCol = Color.argb(70, Color.red(pal.accentColor), Color.green(pal.accentColor), Color.blue(pal.accentColor))
+    val swEnabled = SwitchMaterial(this).apply {
+        text = if (isEn) "Enable Study Reminders" else "अध्ययन रिमाइंडर चालू करें"
+        isChecked = AppPreferences.isNotificationsEnabled(this@showStudyRemindersSheet)
+        setTextColor(pal.primaryInk)
+        thumbTintList = ColorStateList.valueOf(pal.accentColor)
+        trackTintList = ColorStateList.valueOf(trackCol)
+        layoutParams = LinearLayout.LayoutParams(
+            LinearLayout.LayoutParams.MATCH_PARENT,
+            LinearLayout.LayoutParams.WRAP_CONTENT
+        ).apply { topMargin = (10 * dp).roundToInt() }
+        setOnCheckedChangeListener { _, checked ->
+            AppPreferences.setNotificationsEnabled(this@showStudyRemindersSheet, checked)
+            refreshRemindersSummaryUi()
+        }
+    }
+    root.addView(swEnabled)
+
+    root.addView(TextView(this).apply {
+        text = if (isEn) "Do-Not-Disturb Window" else "शांत समय (Do-Not-Disturb)"
+        setTextColor(pal.secondaryInk)
+        setTextSize(TypedValue.COMPLEX_UNIT_SP, 12f)
+        setTypeface(null, Typeface.BOLD)
+        layoutParams = LinearLayout.LayoutParams(
+            LinearLayout.LayoutParams.MATCH_PARENT,
+            LinearLayout.LayoutParams.WRAP_CONTENT
+        ).apply { topMargin = (10 * dp).roundToInt(); bottomMargin = (6 * dp).roundToInt() }
+    })
+
+    val timeRow = LinearLayout(this).apply {
+        orientation = LinearLayout.HORIZONTAL
+    }
+
+    fun showTimePicker(btn: MaterialButton, currentVal: String, prefix: String, onSave: (String) -> Unit) {
+        val cal = Calendar.getInstance()
+        val parts = currentVal.split(":")
+        val h = parts.getOrNull(0)?.toIntOrNull() ?: cal.get(Calendar.HOUR_OF_DAY)
+        val m = parts.getOrNull(1)?.toIntOrNull() ?: 0
+        TimePickerDialog(this, { _, sh, sm ->
+            val t = String.format("%02d:%02d", sh, sm)
+            btn.text = "$prefix: $t"
+            onSave(t)
+            refreshRemindersSummaryUi()
+        }, h, m, true).show()
+    }
+
+    val startVal = AppPreferences.getNotificationQuietStart(this).ifBlank { "22:00" }
+    val endVal = AppPreferences.getNotificationQuietEnd(this).ifBlank { "06:00" }
+    val startLbl = if (isEn) "Quiet From" else "कब से"
+    val endLbl = if (isEn) "Quiet To" else "कब तक"
+
+    val btnStart = MaterialButton(this, null, com.google.android.material.R.attr.materialButtonOutlinedStyle).apply {
+        text = "$startLbl: $startVal"
+        isAllCaps = false
+        setTextColor(pal.primaryInk)
+        backgroundTintList = ColorStateList.valueOf(pal.inputBg)
+        strokeColor = ColorStateList.valueOf(pal.borderColor)
+        cornerRadius = (10 * dp).roundToInt()
+        layoutParams = LinearLayout.LayoutParams(0, (46 * dp).roundToInt(), 1f).apply { marginEnd = (6 * dp).roundToInt() }
+        setOnClickListener {
+            showTimePicker(this, AppPreferences.getNotificationQuietStart(this@showStudyRemindersSheet).ifBlank { "22:00" }, startLbl) {
+                AppPreferences.setNotificationQuietStart(this@showStudyRemindersSheet, it)
+            }
+        }
+    }
+    val btnEnd = MaterialButton(this, null, com.google.android.material.R.attr.materialButtonOutlinedStyle).apply {
+        text = "$endLbl: $endVal"
+        isAllCaps = false
+        setTextColor(pal.primaryInk)
+        backgroundTintList = ColorStateList.valueOf(pal.inputBg)
+        strokeColor = ColorStateList.valueOf(pal.borderColor)
+        cornerRadius = (10 * dp).roundToInt()
+        layoutParams = LinearLayout.LayoutParams(0, (46 * dp).roundToInt(), 1f).apply { marginStart = (6 * dp).roundToInt() }
+        setOnClickListener {
+            showTimePicker(this, AppPreferences.getNotificationQuietEnd(this@showStudyRemindersSheet).ifBlank { "06:00" }, endLbl) {
+                AppPreferences.setNotificationQuietEnd(this@showStudyRemindersSheet, it)
+            }
+        }
+    }
+    timeRow.addView(btnStart)
+    timeRow.addView(btnEnd)
+    root.addView(timeRow)
+
+    root.addView(TextView(this).apply {
+        text = if (isEn) "No study notifications will ring during your quiet window." else "इस शांत समय के दौरान कोई अध्ययन सूचना नहीं बजेगी।"
+        setTextColor(pal.secondaryInk)
+        setTextSize(TypedValue.COMPLEX_UNIT_SP, 11.5f)
+        layoutParams = LinearLayout.LayoutParams(
+            LinearLayout.LayoutParams.MATCH_PARENT,
+            LinearLayout.LayoutParams.WRAP_CONTENT
+        ).apply { topMargin = (8 * dp).roundToInt() }
+    })
+
+    dialog.setContentView(root)
+    dialog.show()
+}
+
+@SuppressLint("SetTextI18n")
+internal fun SettingsActivity.showOfflineAiModelSheet() {
+    val host = this
+    val isEn = AppPreferences.getStudyMedium(this) == StudyMedium.ENGLISH
+    val pal = NativeThemePaletteResolver.resolve(this)
+    val sheet = SheetSettingsOfflineAiBinding.inflate(layoutInflater)
+    activeOfflineAiBinding = sheet
+
+    val dialog = BottomSheetDialog(this)
+    dialog.setContentView(sheet.root)
+    dialog.setOnDismissListener {
+        activeOfflineAiBinding = null
+    }
+
+    sheet.offlineAiSheetRoot.setBackgroundColor(pal.panelBg)
+    sheet.tvAiModelHeading.setTextColor(pal.primaryInk)
+    sheet.tvAiSheetStatusBadge.setTextColor(pal.accentColor)
+    sheet.tvAiModelDesc.setTextColor(pal.secondaryInk)
+    sheet.btnDownloadAiModel.backgroundTintList = ColorStateList.valueOf(pal.brandSolid)
+    sheet.btnDownloadAiModel.setTextColor(pal.onAccentInk)
+    sheet.btnRemoveAiModel.backgroundTintList = ColorStateList.valueOf(pal.inputBg)
+
+    sheet.tvAiModelHeading.text = if (isEn) "🧠 Offline On-Device AI Model" else "🧠 ऑफ़लाइन ऑन-डिवाइस AI मॉडल"
+
+    fun syncTierUi() {
+        isUpdatingToggleUi = true
+        val tier = OfflineAiTutorEngine.getSelectedTier(host)
+        sheet.aiTierToggleGroup.check(if (tier == AiModelTier.STANDARD) R.id.btnAiTierStandard else R.id.btnAiTierLite)
+        styleSegmentedGroup(
+            listOf(sheet.btnAiTierLite, sheet.btnAiTierStandard),
+            sheet.aiTierToggleGroup.checkedButtonId,
+            pal.inputBg,
+            pal.borderColor,
+            pal.primaryInk,
+            pal.brandSolid,
+            pal.onAccentInk
+        )
+        isUpdatingToggleUi = false
+    }
+
+    fun updateDesc() {
+        val st = OfflineAiTutorEngine.getStatus(host)
+        val tierName = if (st.modelTier == "standard") "Standard" else "Lite"
+        sheet.tvAiModelDesc.text = if (isEn) {
+            "Instant NCERT simplifier works offline now (0 MB). Optional $tierName AI (~${st.approxMb} MB) downloads to filesDir/ai_models/."
+        } else {
+            "ऑफ़लाइन NCERT सिम्प्लिफ़ायर अभी तैयार है (0 MB)। वैकल्पिक $tierName AI (~${st.approxMb} MB) filesDir/ai_models/ में डाउनलोड किया जा सकता है।"
+        }
+    }
+
+    sheet.aiTierToggleGroup.addOnButtonCheckedListener { _, checkedId, isChecked ->
+        if (!isChecked || isUpdatingToggleUi) return@addOnButtonCheckedListener
+        val tier = if (checkedId == R.id.btnAiTierStandard) AiModelTier.STANDARD else AiModelTier.LITE
+        OfflineAiTutorEngine.setSelectedTier(host, tier)
+        syncTierUi()
+        updateDesc()
+        refreshOfflineAiModelUi()
+    }
+
+    sheet.btnDownloadAiModel.setOnClickListener {
+        val snap = OfflineAiTutorEngine.getStatus(host)
+        when (snap.state) {
+            AiModelState.DOWNLOADING -> {
+                OfflineAiTutorEngine.pauseDownload()
+                refreshOfflineAiModelUi()
+            }
+            AiModelState.SMALL_MODEL_ACTIVE -> {
+                Toast.makeText(host, "Small AI Model is already active.", Toast.LENGTH_SHORT).show()
+            }
+            AiModelState.RULE_BASED_ACTIVE, AiModelState.PAUSED -> {
+                startOfflineAiModelDownload()
+            }
+        }
+    }
+
+    sheet.btnRemoveAiModel.setOnClickListener {
+        val snap = OfflineAiTutorEngine.getStatus(host)
+        val freedMb = if (snap.downloadedBytes > 0L) (snap.downloadedBytes / (1024L * 1024L)).coerceAtLeast(1L) else snap.approxMb.toLong()
+        val tierName = if (snap.modelTier == "standard") "Standard" else "Lite"
+        MaterialAlertDialogBuilder(host)
+            .setTitle(if (isEn) "Remove $tierName AI Model?" else "$tierName AI मॉडल हटाएँ?")
+            .setMessage(
+                if (isEn) "Frees ~$freedMb MB. Instant offline NCERT Rule-Based Tutor stays active."
+                else "यह ~$freedMb MB स्पेस खाली करेगा। ऑफ़लाइन Rule-Based Tutor सक्रिय रहेगा।"
+            )
+            .setNegativeButton(if (isEn) "Cancel" else "रद्द करें", null)
+            .setPositiveButton(if (isEn) "Remove" else "हटाएँ") { _, _ ->
+                lifecycleScope.launch {
+                    withContext(Dispatchers.IO) { OfflineAiTutorEngine.removeModel(host) }
+                    refreshOfflineAiModelUi()
+                    refreshOfflineAndStorageSummaryUi()
+                    FloatingAiTutorService.refreshThemeIfRunning(host)
+                    Toast.makeText(
+                        host,
+                        if (isEn) "Model removed · Rule-Based Tutor Active" else "मॉडल हटाया गया · Rule-Based Tutor सक्रिय",
+                        Toast.LENGTH_SHORT
+                    ).show()
+                }
+            }
+            .show()
+    }
+
+    syncTierUi()
+    updateDesc()
+    refreshOfflineAiModelUi()
+    dialog.show()
+}
+
+@SuppressLint("SetTextI18n")
+internal fun SettingsActivity.showFocusShieldSheet() {
+    val host = this
+    val isEn = AppPreferences.getStudyMedium(this) == StudyMedium.ENGLISH
+    val pal = NativeThemePaletteResolver.resolve(this)
+    val sheet = IncludeSettingsFocusShieldBinding.inflate(layoutInflater)
+    activeFocusShieldBinding = sheet
+
+    val dialog = BottomSheetDialog(this)
+    dialog.setContentView(sheet.root)
+    dialog.setOnDismissListener {
+        activeFocusShieldBinding = null
+    }
+
+    sheet.focusShieldSheetRoot.setBackgroundColor(pal.panelBg)
+    sheet.tvFocusShieldHeading.setTextColor(pal.primaryInk)
+    sheet.tvFocusShieldStatus.setTextColor(pal.accentColor)
+    sheet.tvFocusShieldDesc.setTextColor(pal.secondaryInk)
+    sheet.tvFocusShieldPinStatus.setTextColor(pal.secondaryInk)
+
+    val trackCol = Color.argb(70, Color.red(pal.accentColor), Color.green(pal.accentColor), Color.blue(pal.accentColor))
+    listOf(
+        sheet.switchFocusShieldMaster,
+        sheet.switchBlockInstaReels,
+        sheet.switchBlockYtShorts,
+        sheet.switchBlockYtEntertainment,
+        sheet.switchFocusShieldAutoTimer
+    ).forEach { sw ->
+        sw.setTextColor(pal.primaryInk)
+        sw.thumbTintList = ColorStateList.valueOf(pal.accentColor)
+        sw.trackTintList = ColorStateList.valueOf(trackCol)
+    }
+
+    sheet.btnEnableFocusShieldAccessibility.backgroundTintList = ColorStateList.valueOf(pal.brandSolid)
+    sheet.btnEnableFocusShieldAccessibility.setTextColor(pal.onAccentInk)
+    listOf(sheet.btnManageFocusShieldPin, sheet.btnPinCountdownWidgetSettings).forEach { btn ->
+        btn.backgroundTintList = ColorStateList.valueOf(pal.inputBg)
+        btn.setTextColor(pal.accentColor)
+        btn.strokeColor = ColorStateList.valueOf(pal.accentColor)
+    }
+
+    sheet.tvFocusShieldHeading.text = if (isEn) "🛡️ Focus Shield (Reels & Shorts)" else "🛡️ फ़ोकस शील्ड (Reels & Shorts)"
+    sheet.switchFocusShieldMaster.text = if (isEn) "Enable Focus Shield (Synced with Quick Tile)" else "फ़ोकस शील्ड चालू करें (Quick Tile सिंक)"
+    sheet.switchBlockInstaReels.text = if (isEn) "Block Instagram Reels" else "Instagram Reels ब्लॉक करें"
+    sheet.switchBlockYtShorts.text = if (isEn) "Block YouTube Shorts (Keep study videos open)" else "YouTube Shorts ब्लॉक करें (पढ़ाई के वीडियो खुले रहें)"
+    sheet.switchBlockYtEntertainment.text = if (isEn) "Block YouTube Entertainment (Keep lectures open)" else "YouTube मनोरंजन ब्लॉक करें (लेक्चर खुले रहें)"
+    sheet.switchFocusShieldAutoTimer.text = if (isEn) "Auto-Enable During Focus Timer" else "फ़ोकस टाइमर के दौरान अपने-आप चालू"
+    sheet.btnPinCountdownWidgetSettings.text = if (isEn) "📌 Add Countdown Widget to Home Screen" else "📌 होम स्क्रीन पर काउंटडाउन विजेट जोड़ें"
+
+    sheet.switchFocusShieldMaster.setOnCheckedChangeListener { _, checked ->
         if (isUpdatingToggleUi) return@setOnCheckedChangeListener
-        AppPreferences.setFocusShieldEnabled(this, checked)
+        AppPreferences.setFocusShieldEnabled(host, checked)
         refreshFocusShieldUi()
         if (checked) {
             Toast.makeText(
-                this,
+                host,
                 "Now turn ON your phone's native Focus Mode / DND to pause distracting apps.",
                 Toast.LENGTH_LONG
             ).show()
         }
     }
-    binding.cardFocusShield.switchBlockInstaReels.setOnCheckedChangeListener { _, checked ->
-        if (isUpdatingToggleUi) return@setOnCheckedChangeListener
-        AppPreferences.setBlockInstaReelsEnabled(this, checked)
+    sheet.switchBlockInstaReels.setOnCheckedChangeListener { _, checked ->
+        if (!isUpdatingToggleUi) AppPreferences.setBlockInstaReelsEnabled(host, checked)
     }
-    binding.cardFocusShield.switchBlockYtShorts.setOnCheckedChangeListener { _, checked ->
-        if (isUpdatingToggleUi) return@setOnCheckedChangeListener
-        AppPreferences.setBlockYtShortsEnabled(this, checked)
+    sheet.switchBlockYtShorts.setOnCheckedChangeListener { _, checked ->
+        if (!isUpdatingToggleUi) AppPreferences.setBlockYtShortsEnabled(host, checked)
     }
-    binding.cardFocusShield.switchBlockYtEntertainment.setOnCheckedChangeListener { _, checked ->
-        if (isUpdatingToggleUi) return@setOnCheckedChangeListener
-        AppPreferences.setBlockYtEntertainmentEnabled(this, checked)
+    sheet.switchBlockYtEntertainment.setOnCheckedChangeListener { _, checked ->
+        if (!isUpdatingToggleUi) AppPreferences.setBlockYtEntertainmentEnabled(host, checked)
     }
-    binding.cardFocusShield.switchFocusShieldAutoTimer.setOnCheckedChangeListener { _, checked ->
-        if (isUpdatingToggleUi) return@setOnCheckedChangeListener
-        AppPreferences.setFocusShieldAutoTimerEnabled(this, checked)
+    sheet.switchFocusShieldAutoTimer.setOnCheckedChangeListener { _, checked ->
+        if (!isUpdatingToggleUi) AppPreferences.setFocusShieldAutoTimerEnabled(host, checked)
     }
-    binding.cardFocusShield.btnManageFocusShieldPin.setOnClickListener {
+    sheet.btnManageFocusShieldPin.setOnClickListener {
         runUiSafely("Manage Focus Shield PIN") { showFocusShieldPinDialog() }
     }
-    binding.cardFocusShield.btnToggleUninstallGuard.setOnClickListener {
-        runUiSafely("Manage Uninstall Guard") { handleUninstallGuardAction() }
-    }
-    binding.cardFocusShield.btnEnableFocusShieldAccessibility.setOnClickListener {
+    sheet.btnEnableFocusShieldAccessibility.setOnClickListener {
         runUiSafely("Open Phone Focus Settings") {
-            val isEn = AppPreferences.getStudyMedium(this) == StudyMedium.ENGLISH
-            Toast.makeText(
-                this,
-                if (isEn) "Turn ON Focus Mode / Do-Not-Disturb to pause distracting apps natively."
-                else "भटकाव ऐप्स रोकने के लिए Focus Mode / DND चालू करें।",
-                Toast.LENGTH_LONG
-            ).show()
-            val wellbeingIntent =
-                packageManager.getLaunchIntentForPackage("com.google.android.apps.wellbeing")
-            if (wellbeingIntent != null) {
-                startActivity(wellbeingIntent)
-            } else {
-                startActivity(android.content.Intent(android.provider.Settings.ACTION_SOUND_SETTINGS))
-            }
+            val wellbeingIntent = packageManager.getLaunchIntentForPackage("com.google.android.apps.wellbeing")
+            if (wellbeingIntent != null) startActivity(wellbeingIntent)
+            else startActivity(Intent(Settings.ACTION_SOUND_SETTINGS))
         }
     }
-    binding.cardFocusShield.btnPinCountdownWidgetSettings.setOnClickListener {
+    sheet.btnPinCountdownWidgetSettings.setOnClickListener {
         runUiSafely("Pin Countdown Widget") {
-            val isEn = AppPreferences.getStudyMedium(this) == StudyMedium.ENGLISH
-            val pinned = ExamCountdownWidgetProvider.requestPinWidget(this)
+            val pinned = ExamCountdownWidgetProvider.requestPinWidget(host)
             if (pinned) {
                 Toast.makeText(
-                    this,
+                    host,
                     if (isEn) "📌 Confirm on your Home Screen to place the AbhyasOS Widget!"
                     else "📌 विजेट जोड़ने के लिए होम स्क्रीन पर पुष्टि करें!",
                     Toast.LENGTH_LONG
                 ).show()
             } else {
-                MaterialAlertDialogBuilder(this)
+                MaterialAlertDialogBuilder(host)
                     .setTitle(if (isEn) "Add Countdown Widget" else "काउंटडाउन विजेट जोड़ें")
                     .setMessage(
                         if (isEn) "Long-press an empty space on your Home Screen → tap 'Widgets' → select 'AbhyasOS' → drag 'AbhyasOS Exam Countdown' onto your screen."
@@ -246,9 +514,12 @@ internal fun SettingsActivity.setupFocusShieldAndWidgetCard() {
             }
         }
     }
+
+    refreshFocusShieldUi()
+    dialog.show()
 }
 
-
+@SuppressLint("SetTextI18n")
 internal fun SettingsActivity.refreshFocusShieldUi() {
     val isEn = AppPreferences.getStudyMedium(this) == StudyMedium.ENGLISH
     val focusObj = runCatching {
@@ -262,27 +533,25 @@ internal fun SettingsActivity.refreshFocusShieldUi() {
     val shieldOn = AppPreferences.isFocusShieldEnabled(this)
     val blockedCount = AppPreferences.getFocusShieldBlockedCount(this)
 
+    val statusText = when {
+        nativeFocusActive && shieldOn -> if (isEn) "FOCUS ON · $blockedCount" else "फ़ोकस चालू · $blockedCount"
+        shieldOn -> if (isEn) "SHIELD ON" else "शील्ड चालू"
+        nativeFocusActive -> if (isEn) "PHONE FOCUS ON" else "फ़ोन फ़ोकस चालू"
+        usageAccessGranted -> if (isEn) "READY" else "तैयार"
+        else -> if (isEn) "OFF" else "बंद"
+    }
+    binding.cardReadingPrefs.tvFocusShieldStatus.text = statusText
+
+    val sheet = activeFocusShieldBinding ?: return
     isUpdatingToggleUi = true
-    binding.cardFocusShield.switchFocusShieldMaster.isChecked = shieldOn
-    binding.cardFocusShield.switchBlockInstaReels.isChecked = AppPreferences.isBlockInstaReelsEnabled(this)
-    binding.cardFocusShield.switchBlockYtShorts.isChecked = AppPreferences.isBlockYtShortsEnabled(this)
-    binding.cardFocusShield.switchBlockYtEntertainment.isChecked = AppPreferences.isBlockYtEntertainmentEnabled(this)
-    binding.cardFocusShield.switchFocusShieldAutoTimer.isChecked = AppPreferences.isFocusShieldAutoTimerEnabled(this)
+    sheet.switchFocusShieldMaster.isChecked = shieldOn
+    sheet.switchBlockInstaReels.isChecked = AppPreferences.isBlockInstaReelsEnabled(this)
+    sheet.switchBlockYtShorts.isChecked = AppPreferences.isBlockYtShortsEnabled(this)
+    sheet.switchBlockYtEntertainment.isChecked = AppPreferences.isBlockYtEntertainmentEnabled(this)
+    sheet.switchFocusShieldAutoTimer.isChecked = AppPreferences.isFocusShieldAutoTimerEnabled(this)
     isUpdatingToggleUi = false
 
-    binding.cardFocusShield.tvFocusShieldStatus.text = when {
-        nativeFocusActive && shieldOn ->
-            if (isEn) "FOCUS ON · $blockedCount blocked" else "फ़ोकस चालू · $blockedCount ब्लॉक"
-        shieldOn ->
-            if (isEn) "SHIELD ON · $blockedCount blocked" else "शील्ड चालू · $blockedCount ब्लॉक"
-        nativeFocusActive ->
-            if (isEn) "PHONE FOCUS ON" else "फ़ोन फ़ोकस चालू"
-        usageAccessGranted ->
-            if (isEn) "READY" else "तैयार"
-        else ->
-            if (isEn) "FOCUS OFF" else "फ़ोकस बंद"
-    }
-
+    sheet.tvFocusShieldStatus.text = statusText
     val focusSummary = if (isEn) {
         "Phone Focus: ${if (nativeFocusActive) "ON" else "OFF"} · Usage Access: ${if (usageAccessGranted) "Granted" else "Not granted"}"
     } else {
@@ -293,39 +562,24 @@ internal fun SettingsActivity.refreshFocusShieldUi() {
     } else {
         "पढ़ाई के वीडियो खुले रखते हुए Instagram Reels, YouTube Shorts व मनोरंजन ब्लॉक करता है।"
     }
-    binding.cardFocusShield.tvFocusShieldDesc.text = "$focusSummary\n$baseDesc"
+    sheet.tvFocusShieldDesc.text = "$focusSummary\n$baseDesc"
 
-    binding.cardFocusShield.btnEnableFocusShieldAccessibility.text = when {
-        nativeFocusActive ->
-            if (isEn) "⚙️ Phone Focus Active · Open Settings" else "⚙️ Phone Focus सक्रिय · सेटिंग्स खोलें"
-        wellbeingInstalled ->
-            if (isEn) "⚙️ Open Digital Wellbeing / Focus Mode" else "⚙️ Digital Wellbeing / Focus Mode खोलें"
-        else ->
-            if (isEn) "⚙️ Open Phone Focus / DND Settings" else "⚙️ Phone Focus / DND सेटिंग्स खोलें"
+    sheet.btnEnableFocusShieldAccessibility.text = when {
+        nativeFocusActive -> if (isEn) "⚙️ Phone Focus Active · Open Settings" else "⚙️ Phone Focus सक्रिय · सेटिंग्स खोलें"
+        wellbeingInstalled -> if (isEn) "⚙️ Open Digital Wellbeing / Focus Mode" else "⚙️ Digital Wellbeing / Focus Mode खोलें"
+        else -> if (isEn) "⚙️ Open Phone Focus / DND Settings" else "⚙️ Phone Focus / DND सेटिंग्स खोलें"
     }
 
     val hasPin = AppPreferences.hasFocusShieldPin(this)
-    binding.cardFocusShield.tvFocusShieldPinStatus.text = if (hasPin) {
+    sheet.tvFocusShieldPinStatus.text = if (hasPin) {
         if (isEn) "Study Unlock PIN: Custom PIN Set" else "स्टडी अनलॉक PIN: कस्टम PIN सेट है"
     } else {
         if (isEn) "Study Unlock PIN: Default (2027)" else "स्टडी अनलॉक PIN: डिफ़ॉल्ट (2027)"
     }
-    binding.cardFocusShield.btnManageFocusShieldPin.text = if (hasPin) {
+    sheet.btnManageFocusShieldPin.text = if (hasPin) {
         if (isEn) "🔑 Change / Clear Study Unlock PIN" else "🔑 स्टडी अनलॉक PIN बदलें / हटाएँ"
     } else {
         if (isEn) "🔑 Set Study Unlock PIN" else "🔑 स्टडी अनलॉक PIN सेट करें"
-    }
-
-    val guardActive = isUninstallProtectionActiveLocal()
-    binding.cardFocusShield.tvUninstallGuardStatus.text = if (guardActive) {
-        if (isEn) "Uninstall Guard: Active (Device Admin ON)" else "अनइंस्टॉल गार्ड: सक्रिय (Device Admin ON)"
-    } else {
-        if (isEn) "Uninstall Guard: Inactive" else "अनइंस्टॉल गार्ड: निष्क्रिय"
-    }
-    binding.cardFocusShield.btnToggleUninstallGuard.text = if (guardActive) {
-        if (isEn) "🔓 Request Approval / Disable Guard" else "🔓 एडमिन स्वीकृति से गार्ड हटाएँ"
-    } else {
-        if (isEn) "🛡️ Enable Uninstall Guard (Device Admin)" else "🛡️ अनइंस्टॉल गार्ड चालू करें (Device Admin)"
     }
 }
 
@@ -413,35 +667,6 @@ private fun SettingsActivity.showFocusShieldPinDialog() {
     builder.show()
 }
 
-private fun SettingsActivity.isUninstallProtectionActiveLocal(): Boolean = false
-
-private fun SettingsActivity.uninstallGuardEncryptedPrefs(): SharedPreferences? =
-    com.abhyasos.prep.EncryptedAuthPrefs.openEncryptedPrefsSafely(this, "abhyasos_uninstall_guard")
-
-private fun uninstallSha256Hex(text: String): String {
-    val digest = MessageDigest.getInstance("SHA-256").digest(text.toByteArray(Charsets.UTF_8))
-    return digest.joinToString("") { "%02x".format(it) }
-}
-
-private fun uninstallApprovalCodeFor(uid: String, date: Date): String {
-    val fmt = SimpleDateFormat("yyyy-MM-dd", Locale.US).apply {
-        timeZone = TimeZone.getTimeZone("UTC")
-    }
-    val hex = uninstallSha256Hex("abhyasos-deviceadmin-v1:" + uid.trim() + ":" + fmt.format(date))
-    val numeric = hex.substring(0, 8).toLong(16) % 1_000_000L
-    return String.format(Locale.US, "%06d", numeric)
-}
-
-private fun SettingsActivity.handleUninstallGuardAction() {
-    val isEn = AppPreferences.getStudyMedium(this) == StudyMedium.ENGLISH
-    Toast.makeText(
-        this,
-        if (isEn) "Uninstall Guard via Device Admin is no longer available." else "Device Admin के माध्यम से अनइंस्टॉल गार्ड अब उपलब्ध नहीं है।",
-        Toast.LENGTH_LONG
-    ).show()
-}
-
-
 internal fun SettingsActivity.startOfflineAiModelDownload() {
     val hostActivity = this
     refreshOfflineAiModelUi()
@@ -456,7 +681,7 @@ internal fun SettingsActivity.startOfflineAiModelDownload() {
         }
         if (!isFinishing && !isDestroyed) {
             refreshOfflineAiModelUi()
-            updateStorageUsage()
+            refreshOfflineAndStorageSummaryUi()
             FloatingAiTutorService.refreshThemeIfRunning(hostActivity)
             result.onFailure { err ->
                 Toast.makeText(
@@ -469,57 +694,63 @@ internal fun SettingsActivity.startOfflineAiModelDownload() {
     }
 }
 
-
 internal fun SettingsActivity.refreshOfflineAiModelUi() {
     applyOfflineAiModelSnapshot(OfflineAiTutorEngine.getStatus(this))
 }
 
-
+@SuppressLint("SetTextI18n")
 internal fun SettingsActivity.applyOfflineAiModelSnapshot(snap: AiModelStatusSnapshot) {
     val isEn = AppPreferences.getStudyMedium(this) == StudyMedium.ENGLISH
     val mb = snap.approxMb
     binding.cardOfflineAiModel.tvAiModelStatusBadge.text = snap.statusLabel
+    binding.cardOfflineAiModel.tvOfflineAiSub.text = when (snap.state) {
+        AiModelState.SMALL_MODEL_ACTIVE ->
+            if (isEn) "${snap.modelTier.uppercase()} (~$mb MB) · Ready offline" else "${snap.modelTier.uppercase()} (~$mb MB) · ऑफ़लाइन तैयार"
+        AiModelState.DOWNLOADING ->
+            if (isEn) "Downloading ${snap.progressPercent}%..." else "डाउनलोड हो रहा है ${snap.progressPercent}%..."
+        AiModelState.PAUSED ->
+            if (isEn) "Paused at ${snap.progressPercent}% · Tap to resume" else "${snap.progressPercent}% पर रुका · जारी रखें"
+        AiModelState.RULE_BASED_ACTIVE ->
+            if (isEn) "0 MB Rule-Based active · Optional ${mb} MB AI" else "0 MB Rule-Based सक्रिय · वैकल्पिक ${mb} MB AI"
+    }
+
+    val sheet = activeOfflineAiBinding ?: return
+    sheet.tvAiSheetStatusBadge.text = snap.statusLabel
     when (snap.state) {
         AiModelState.RULE_BASED_ACTIVE -> {
-            binding.cardOfflineAiModel.progressAiModel.visibility = View.GONE
-            binding.cardOfflineAiModel.btnDownloadAiModel.isEnabled = true
-            binding.cardOfflineAiModel.btnDownloadAiModel.text = if (snap.modelTier == "standard") {
-                if (isEn) "⬇️ Download Standard AI (~${mb} MB)" else "⬇️ स्टैंडर्ड AI डाउनलोड करें (~${mb} MB)"
+            sheet.progressAiModel.visibility = View.GONE
+            sheet.btnDownloadAiModel.isEnabled = true
+            sheet.btnDownloadAiModel.text = if (snap.modelTier == "standard") {
+                if (isEn) "⬇️ Download Standard AI (~$mb MB)" else "⬇️ स्टैंडर्ड AI डाउनलोड करें (~$mb MB)"
             } else {
-                if (isEn) "⚡ Download Ultra-Fast Lite AI (~${mb} MB)" else "⚡ अल्ट्रा-फ़ास्ट लाइट AI डाउनलोड करें (~${mb} MB)"
+                if (isEn) "⚡ Download Ultra-Fast Lite AI (~$mb MB)" else "⚡ अल्ट्रा-फ़ास्ट लाइट AI डाउनलोड करें (~$mb MB)"
             }
-            binding.cardOfflineAiModel.btnRemoveAiModel.visibility = View.GONE
+            sheet.btnRemoveAiModel.visibility = View.GONE
         }
         AiModelState.DOWNLOADING -> {
-            binding.cardOfflineAiModel.progressAiModel.visibility = View.VISIBLE
-            binding.cardOfflineAiModel.progressAiModel.isIndeterminate = snap.progressPercent <= 0
-            binding.cardOfflineAiModel.progressAiModel.progress = snap.progressPercent
-            binding.cardOfflineAiModel.btnDownloadAiModel.isEnabled = true
-            binding.cardOfflineAiModel.btnDownloadAiModel.text =
+            sheet.progressAiModel.visibility = View.VISIBLE
+            sheet.progressAiModel.isIndeterminate = snap.progressPercent <= 0
+            sheet.progressAiModel.progress = snap.progressPercent
+            sheet.btnDownloadAiModel.isEnabled = true
+            sheet.btnDownloadAiModel.text =
                 if (isEn) "⏸ Pause (${snap.progressPercent}%)" else "⏸ रोकें (${snap.progressPercent}%)"
-            binding.cardOfflineAiModel.btnRemoveAiModel.visibility = View.VISIBLE
+            sheet.btnRemoveAiModel.visibility = View.VISIBLE
         }
         AiModelState.PAUSED -> {
-            binding.cardOfflineAiModel.progressAiModel.visibility = View.VISIBLE
-            binding.cardOfflineAiModel.progressAiModel.isIndeterminate = false
-            binding.cardOfflineAiModel.progressAiModel.progress = snap.progressPercent
-            binding.cardOfflineAiModel.btnDownloadAiModel.isEnabled = true
-            binding.cardOfflineAiModel.btnDownloadAiModel.text =
+            sheet.progressAiModel.visibility = View.VISIBLE
+            sheet.progressAiModel.isIndeterminate = false
+            sheet.progressAiModel.progress = snap.progressPercent
+            sheet.btnDownloadAiModel.isEnabled = true
+            sheet.btnDownloadAiModel.text =
                 if (isEn) "▶ Resume Download (${snap.progressPercent}%)" else "▶ फिर से शुरू करें (${snap.progressPercent}%)"
-            binding.cardOfflineAiModel.btnRemoveAiModel.visibility = View.VISIBLE
+            sheet.btnRemoveAiModel.visibility = View.VISIBLE
         }
         AiModelState.SMALL_MODEL_ACTIVE -> {
-            binding.cardOfflineAiModel.progressAiModel.visibility = View.GONE
-            binding.cardOfflineAiModel.btnDownloadAiModel.isEnabled = true
-            binding.cardOfflineAiModel.btnDownloadAiModel.text =
+            sheet.progressAiModel.visibility = View.GONE
+            sheet.btnDownloadAiModel.isEnabled = true
+            sheet.btnDownloadAiModel.text =
                 if (isEn) "✓ Ready · ${snap.modelTier.uppercase()} Offline Active" else "✓ तैयार · ${snap.modelTier.uppercase()} ऑफ़लाइन सक्रिय"
-            binding.cardOfflineAiModel.btnRemoveAiModel.visibility = View.VISIBLE
+            sheet.btnRemoveAiModel.visibility = View.VISIBLE
         }
     }
-    binding.cardOfflineAiModel.btnLaunchFloatingTutor.text = if (FloatingAiTutorService.isRunning) {
-        if (isEn) "✕ Hide Floating AI Explainer" else "✕ फ्लोटिंग AI ट्यूटर बंद करें"
-    } else {
-        if (isEn) "🤖 Launch Floating AI Explainer (Aasan Bhasha)" else "🤖 फ्लोटिंग AI ट्यूटर खोलें (Aasan Bhasha)"
-    }
 }
-

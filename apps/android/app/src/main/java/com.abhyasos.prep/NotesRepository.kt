@@ -52,13 +52,28 @@ class NotesRepository(appOrActivityContext: Context) {
     @Synchronized
     fun getSubjectsIndexRawJson(): String {
         rawSubjectsIndexJson?.let { return it }
+        val offlineIdx = OfflineClassContentManager.offlineFileFor(context, "subjects_index.json")
+        if (offlineIdx != null && offlineIdx.isFile && offlineIdx.length() > 20L) {
+            val offlineText = runCatching { offlineIdx.readText(Charsets.UTF_8) }.getOrNull()
+            if (!offlineText.isNullOrBlank() && isValidJsonPayload(offlineText)) {
+                rawSubjectsIndexJson = offlineText
+                return offlineText
+            }
+        }
         val text = readBundledAsset("notes_data/subjects_index.json")
         rawSubjectsIndexJson = text
         return text
     }
 
     fun getModelPapersRawJson(subjectId: String? = null): String {
-        if (subjectId == null) return readBundledAsset("notes_data/model_papers/index.json")
+        if (subjectId == null) {
+            val offlineIdx = OfflineClassContentManager.offlineFileFor(context, "model_papers/index.json")
+            if (offlineIdx != null && offlineIdx.isFile && offlineIdx.length() > 2L) {
+                val offlineText = runCatching { offlineIdx.readText(Charsets.UTF_8) }.getOrNull()
+                if (!offlineText.isNullOrBlank() && isValidJsonPayload(offlineText)) return offlineText
+            }
+            return readBundledAsset("notes_data/model_papers/index.json")
+        }
         require(SAFE_SLUG_REGEX.matches(subjectId)) { "Invalid subject ID" }
         return readContentJson("model:$subjectId", "model_papers/$subjectId.json")
     }
@@ -196,6 +211,12 @@ class NotesRepository(appOrActivityContext: Context) {
     private fun readContentJson(cacheKey: String, safeRelPath: String): String {
         require(isSafeContentRelPath(safeRelPath)) { "Invalid content path" }
         assetCache.get(cacheKey)?.let { return it }
+
+        val permanentOffline = OfflineClassContentManager.offlineFileFor(context, safeRelPath)
+        permanentOffline?.let { readDiskCache(it, 0L) }?.let { offlineJson ->
+            assetCache.put(cacheKey, offlineJson)
+            return offlineJson
+        }
 
         val diskFile = diskCacheFileFor(safeRelPath)
         diskFile?.let { readDiskCache(it, CONTENT_CACHE_TTL_MS) }?.let { cached ->

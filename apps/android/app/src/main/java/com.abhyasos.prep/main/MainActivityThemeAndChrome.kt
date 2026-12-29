@@ -605,7 +605,32 @@ internal fun MainActivity.switchTab(tabId: Int) {
             } else {
                 loadDashboardPortal()
                 if (dashboardWebViewReady) {
-                    dashboardWebView?.evaluateJavascript("if (window.refreshDashboard) window.refreshDashboard();", null)
+                    when {
+                        pendingOpenAuthModalInDashboard -> {
+                            pendingOpenAuthModalInDashboard = false
+                            dashboardWebView?.evaluateJavascript(
+                                "if (window.openPortalAccountModal) window.openPortalAccountModal();",
+                                null
+                            )
+                        }
+                        pendingOpenLeaderboardInDashboard -> {
+                            pendingOpenLeaderboardInDashboard = false
+                            dashboardWebView?.evaluateJavascript(
+                                "if (window.openLeaderboardModal) window.openLeaderboardModal();",
+                                null
+                            )
+                        }
+                        pendingOpenSyllabusInDashboard -> {
+                            pendingOpenSyllabusInDashboard = false
+                            dashboardWebView?.evaluateJavascript(
+                                "if (window.openPortalSyllabusModal) window.openPortalSyllabusModal();",
+                                null
+                            )
+                        }
+                        else -> {
+                            dashboardWebView?.evaluateJavascript("if (window.refreshDashboard) window.refreshDashboard();", null)
+                        }
+                    }
                 }
             }
         }

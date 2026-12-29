@@ -97,6 +97,7 @@ object EncryptedAuthPrefs {
     private const val KEY_CLOUD_SNAPSHOT_PREFIX = "cloud_vault_snap_"
     private const val KEY_USER_ROLE_PREFIX = "user_role_"
     private const val KEY_LOCAL_VAULT_KEY_B64 = "local_vault_key_b64_v2"
+    private const val KEY_OPENCODE_API_KEY = "opencode_api_key_v1"
     private const val LEGACY_CLOUD_SNAPSHOT_PREF = "cloud_vault_snapshot_v1"
     private const val LEGACY_ROLE_PREFS_NAME = "abhyasos_user_roles_v1"
 
@@ -260,6 +261,24 @@ object EncryptedAuthPrefs {
         val created = android.util.Base64.encodeToString(bytes, android.util.Base64.NO_WRAP)
         enc.edit().putString(KEY_LOCAL_VAULT_KEY_B64, created).apply()
         return created
+    }
+
+    /** Stores the user's BYO OpenCode / OpenAI-compatible API key strictly in Keystore-backed storage. */
+    fun saveOpenCodeApiKey(context: Context, apiKey: String) {
+        val clean = apiKey.trim().take(512)
+        val enc = getEncryptedPrefs(context)
+        if (clean.isEmpty()) {
+            enc.edit().remove(KEY_OPENCODE_API_KEY).apply()
+        } else {
+            enc.edit().putString(KEY_OPENCODE_API_KEY, clean).apply()
+        }
+    }
+
+    fun getOpenCodeApiKey(context: Context): String =
+        getEncryptedPrefs(context).getString(KEY_OPENCODE_API_KEY, "").orEmpty().trim()
+
+    fun clearOpenCodeApiKey(context: Context) {
+        getEncryptedPrefs(context).edit().remove(KEY_OPENCODE_API_KEY).apply()
     }
 
     fun edit(context: Context): Editor = Editor(context)

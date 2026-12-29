@@ -306,4 +306,10 @@
     <string name="theme_css_readonly_empty">کوئی کسٹم CSS محفوظ نہیں ہے۔</string>
     <string name="theme_css_readonly_size">%1$d بائٹس</string>
     <string name="theme_css_readonly_note">صرف پڑھنے کے قابل — کسٹم CSS ویب ایڈمن (کسٹم CSS پینل) میں ترمیم کریں۔</string>
+
+    <!-- Student Profile screen -->
+    <string name="student_profile_title">طالب علم پروفائل</string>
+    <string name="cd_back_student_profile">واپس</string>
+    <string name="hint_student_name">اپنا پورا نام درج کریں</string>
+    <string name="btn_save_profile">✓ پروفائل محفوظ کریں</string>
 </resources>

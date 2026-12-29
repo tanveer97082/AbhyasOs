@@ -6,7 +6,8 @@
   const SHELL_CACHE = 'abhyasos-shell-v3';
   const PAGES_CACHE = 'abhyasos-pages-v3';
   const DATA_CACHE = 'abhyasos-data-v1';
-  const ACTIVE_CACHES = new Set([SHELL_CACHE, PAGES_CACHE, DATA_CACHE]);
+  const OFFLINE_CLASS_CACHE = 'abhyasos-offline-class-v1';
+  const ACTIVE_CACHES = new Set([SHELL_CACHE, PAGES_CACHE, DATA_CACHE, OFFLINE_CLASS_CACHE]);
 
   const DATA_CACHE_MAX_ENTRIES = 40;
   const PAGE_TIMEOUT_MS = 2500;
@@ -50,6 +51,7 @@
     '/leaderboard',
     '/syllabus',
     '/analytics',
+    '/ai-class',
     '/settings',
     '/team',
     '/print',
@@ -84,6 +86,7 @@
     '/api/chapter',
     '/api/feeds/',
     '/api/papers/',
+    '/api/offline/',
   ];
 
   const OFFLINE_HTML = `<!DOCTYPE html>
@@ -267,10 +270,11 @@
     }
 
     const cache = await caches.open(DATA_CACHE);
+    const offlineCache = await caches.open(OFFLINE_CLASS_CACHE);
     const isCatalog = PUBLIC_CATALOG_APIS.has(url.pathname);
 
     if (isCatalog) {
-      const cached = await cache.match(event.request);
+      const cached = (await offlineCache.match(event.request)) || (await cache.match(event.request));
       const networkPromise = fetch(event.request)
         .then(async (resp) => {
           if (isCacheablePublicResponse(resp)) {
@@ -282,14 +286,14 @@
 
       if (cached) {
         event.waitUntil(networkPromise);
-        event.waitUntil(touchLruEntry(cache, event.request, cached));
         return cached;
       }
       const fresh = await networkPromise;
       return fresh || offlineJsonResponse();
     }
 
-    // Network-first for chapter content, feeds, papers
+    // Network-first for chapter content, feeds, papers — falling back to dedicated
+    // OFFLINE_CLASS_CACHE (never LRU-evicted) before DATA_CACHE.
     try {
       const resp = await fetch(event.request);
       if (isCacheablePublicResponse(resp)) {
@@ -300,6 +304,8 @@
       }
       return resp;
     } catch (_) {
+      const offlineHit = await offlineCache.match(event.request);
+      if (offlineHit) return offlineHit;
       const cached = await cache.match(event.request);
       if (cached) {
         event.waitUntil(touchLruEntry(cache, event.request, cached));
@@ -311,6 +317,7 @@
 
   async function handleSsrPage(event, url) {
     const cache = await caches.open(PAGES_CACHE);
+    const offlineCache = await caches.open(OFFLINE_CLASS_CACHE);
     const controller = typeof AbortController === 'function' ? new AbortController() : null;
     const timer = controller ? setTimeout(() => controller.abort(), PAGE_TIMEOUT_MS) : null;
 
@@ -325,7 +332,9 @@
       return resp;
     } catch (_) {
       if (timer) clearTimeout(timer);
-      const cached = (await cache.match(event.request)) || (await cache.match(url.pathname));
+      const cached = (await offlineCache.match(url.pathname))
+        || (await cache.match(event.request))
+        || (await cache.match(url.pathname));
       if (cached) return cached;
       const offlinePage = await cache.match(OFFLINE_FALLBACK_KEY);
       return offlinePage || offlineHtmlResponse();

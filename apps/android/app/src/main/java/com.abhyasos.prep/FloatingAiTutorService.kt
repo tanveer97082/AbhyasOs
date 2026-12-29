@@ -36,6 +36,7 @@ import android.widget.TextView
 import android.widget.Toast
 import androidx.core.app.NotificationCompat
 import androidx.core.content.ContextCompat
+import com.abhyasos.prep.theme.NativeThemePaletteResolver
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
@@ -415,64 +416,15 @@ class FloatingAiTutorService : Service() {
     private fun dp(value: Float): Int = (value * resources.displayMetrics.density).roundToInt()
 
     private fun resolvePalette(): ThemePalette {
-        val themeKey = AppPreferences.getResolvedThemeKey(this)
-        val customAccentHex = AppPreferences.getCustomAccentHex(this)
-        val customAccent = if (customAccentHex.isNotBlank()) runCatching { Color.parseColor(customAccentHex) }.getOrNull() else null
-
-        val cardBg = when (themeKey) {
-            "cyber", "high-contrast" -> Color.parseColor("#0B0B0F")
-            "eye-shield" -> Color.parseColor("#12100C")
-            "amoled", "forest" -> Color.parseColor("#0C0C0E")
-            "midnight", "navy" -> Color.parseColor("#131C31")
-            "sepia" -> Color.parseColor("#FBF6EA")
-            "editorial" -> Color.parseColor("#FFFFFF")
-            else -> Color.WHITE
-        }
-        val inputBg = when (themeKey) {
-            "cyber", "high-contrast" -> Color.parseColor("#141419")
-            "eye-shield" -> Color.parseColor("#1A1712")
-            "amoled", "forest" -> Color.parseColor("#14161A")
-            "midnight", "navy" -> Color.parseColor("#1B2742")
-            "sepia" -> Color.parseColor("#EBE0C7")
-            "editorial" -> Color.parseColor("#F3EFE8")
-            else -> Color.parseColor("#F1F5F9")
-        }
-        val border = when (themeKey) {
-            "cyber", "high-contrast" -> Color.parseColor("#FACC15")
-            "eye-shield" -> Color.parseColor("#262118")
-            "amoled", "forest" -> Color.parseColor("#1F1F23")
-            "midnight", "navy" -> Color.parseColor("#1E293B")
-            "sepia" -> Color.parseColor("#DFD1B4")
-            "editorial" -> Color.parseColor("#E7E5E4")
-            else -> Color.parseColor("#E2E8F0")
-        }
-        val ink = when (themeKey) {
-            "cyber", "high-contrast", "amoled", "forest" -> Color.WHITE
-            "eye-shield" -> Color.parseColor("#F5EFE6")
-            "midnight", "navy" -> Color.parseColor("#F8FAFC")
-            "sepia" -> Color.parseColor("#3B2F2F")
-            "editorial" -> Color.parseColor("#1C1917")
-            else -> Color.parseColor("#0F172A")
-        }
-        val muted = when (themeKey) {
-            "cyber", "high-contrast" -> Color.parseColor("#E5E7EB")
-            "eye-shield" -> Color.parseColor("#C9BDA6")
-            "amoled", "forest" -> Color.parseColor("#A1A1AA")
-            "midnight", "navy" -> Color.parseColor("#94A3B8")
-            "sepia" -> Color.parseColor("#6B5748")
-            "editorial" -> Color.parseColor("#57534E")
-            else -> Color.parseColor("#475569")
-        }
-        val accent = customAccent ?: when (themeKey) {
-            "cyber", "high-contrast" -> Color.parseColor("#FACC15")
-            "eye-shield" -> Color.parseColor("#D97706")
-            "amoled", "forest" -> Color.parseColor("#10B981")
-            "midnight", "navy" -> Color.parseColor("#38BDF8")
-            "sepia" -> Color.parseColor("#B45309")
-            "editorial" -> Color.parseColor("#0F4C5C")
-            else -> Color.parseColor("#2563EB")
-        }
-        return ThemePalette(cardBg, inputBg, border, ink, muted, accent)
+        val pal = NativeThemePaletteResolver.resolve(this)
+        return ThemePalette(
+            cardBg = pal.panelBg,
+            inputBg = pal.inputBg,
+            border = pal.borderColor,
+            ink = pal.primaryInk,
+            muted = pal.secondaryInk,
+            accent = pal.accentColor
+        )
     }
 
     private data class ThemePalette(
@@ -561,7 +513,7 @@ class FloatingAiTutorService : Service() {
             tag = "ink"
         }
         val badgeTxt = TextView(this).apply {
-            text = OfflineAiTutorEngine.getStatus(this@FloatingAiTutorService).statusLabel
+            text = OfflineAiTutorEngine.getEffectiveEngineLabel(this@FloatingAiTutorService)
             setTextSize(TypedValue.COMPLEX_UNIT_SP, 10.5f)
             setTypeface(null, Typeface.BOLD)
             tag = "muted"
@@ -885,7 +837,7 @@ class FloatingAiTutorService : Service() {
                 setStroke(dp(1f), p.border)
             }
         }
-        engineBadgeView?.text = OfflineAiTutorEngine.getStatus(this).statusLabel
+        engineBadgeView?.text = OfflineAiTutorEngine.getEffectiveEngineLabel(this)
 
         fun themeChildren(v: View) {
             when (v.tag) {
@@ -1104,7 +1056,7 @@ class FloatingAiTutorService : Service() {
             )
             out?.text = result
             applyScriptDirection(result)
-            engineBadgeView?.text = OfflineAiTutorEngine.getStatus(this@FloatingAiTutorService).statusLabel
+            engineBadgeView?.text = OfflineAiTutorEngine.getEffectiveEngineLabel(this@FloatingAiTutorService)
             btn?.isEnabled = true
         }
     }

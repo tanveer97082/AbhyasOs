@@ -33,6 +33,7 @@ use App\Controllers\CommunityController;
 use App\Controllers\FeedsController;
 use App\Controllers\HomeworkController;
 use App\Controllers\NotesController;
+use App\Controllers\OnlineClassController;
 use App\Controllers\PageController;
 use App\Controllers\ProgressController;
 use App\Controllers\ProfileController;
@@ -232,10 +233,14 @@ if ($path === '/api' || str_starts_with($path, '/api/')) {
     match (true) {
         $method === 'GET' && $path === '/api/health' => Http::json(['ok' => true, 'service' => 'abhyasos-php', 'php' => PHP_VERSION]),
 
-        // Notes & Taxonomy
+        // Notes, Taxonomy & Per-Class Offline Manifest
         $method === 'GET' && $path === '/api/subjects' => (new NotesController())->subjects(),
         $method === 'GET' && $path === '/api/taxonomy' => (new NotesController())->taxonomy(),
         $method === 'GET' && $path === '/api/chapter' => (new NotesController())->chapter(),
+        $method === 'GET' && $path === '/api/offline/manifest' => (new NotesController())->offlineManifest(),
+
+        // OpenCode / BYO-API-Key AI Online Class stateless relay
+        $method === 'POST' && $path === '/api/ai/opencode-chat' => (new OnlineClassController())->opencodeChat(),
 
         // Direct content files (app/web fetch notes JSON straight from PHP)
         $method === 'GET' && $path === '/api/content/health' => Http::json(['ok' => true, 'service' => 'abhyasos-php-content']),
@@ -509,6 +514,7 @@ match ($path) {
     '/feeds' => $pages->render('feeds'),
     '/team' => $pages->render('team'),
     '/settings' => $pages->render('settings'),
+    '/ai-class' => $pages->render('ai-class'),
     '/leaderboard' => $pages->render('leaderboard'),
     '/syllabus' => $pages->render('syllabus'),
     '/print' => $pages->render('print'),

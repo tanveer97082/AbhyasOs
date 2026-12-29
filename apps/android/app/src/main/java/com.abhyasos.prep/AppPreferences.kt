@@ -180,6 +180,13 @@ object AppPreferences {
     private const val KEY_RECENT_LOGIN_NAME = "recent_login_name_v1"
     private const val KEY_RECENT_LOGIN_PROVIDER = "recent_login_provider_v1"
     private const val KEY_POLICY_CONSENT_ACCEPTED = "policy_consent_accepted_v1"
+    private const val KEY_PORTAL_GUEST_MODE = "portal_guest_mode_v1"
+    internal const val KEY_OPENCODE_ENABLED = "opencode_enabled_v1"
+    internal const val KEY_OPENCODE_PROVIDER = "opencode_provider_v1"
+    internal const val KEY_OPENCODE_BASE_URL = "opencode_base_url_v1"
+    internal const val KEY_OPENCODE_MODEL = "opencode_model_v1"
+    internal const val KEY_OPENCODE_PREFER_ONLINE = "opencode_prefer_online_v1"
+    internal const val KEY_OFFLINE_CLASS_SYNC_META = "offline_class_sync_meta_v1"
 
     val BIHAR_DISTRICTS: List<String> = listOf(
         "Patna", "Gaya", "Muzaffarpur", "Bhagalpur", "Darbhanga", "Purnia", "Begusarai",
@@ -934,6 +941,13 @@ object AppPreferences {
         return true
     }
 
+    fun isPortalGuestModeActive(context: Context): Boolean =
+        prefs(context).getBoolean(KEY_PORTAL_GUEST_MODE, false)
+
+    fun setPortalGuestModeActive(context: Context, active: Boolean) {
+        prefs(context).edit().putBoolean(KEY_PORTAL_GUEST_MODE, active).apply()
+    }
+
     fun isPolicyConsentAccepted(context: Context): Boolean =
         prefs(context).getBoolean(KEY_POLICY_CONSENT_ACCEPTED, false)
 
@@ -971,6 +985,51 @@ object AppPreferences {
             .remove(KEY_RECENT_LOGIN_NAME)
             .remove(KEY_RECENT_LOGIN_PROVIDER)
             .apply()
+    }
+
+    fun isOpenCodeEnabled(context: Context): Boolean =
+        prefs(context).getBoolean(KEY_OPENCODE_ENABLED, true)
+
+    fun setOpenCodeEnabled(context: Context, enabled: Boolean) {
+        prefs(context).edit().putBoolean(KEY_OPENCODE_ENABLED, enabled).apply()
+    }
+
+    fun getOpenCodeProviderId(context: Context): String =
+        prefs(context).getString(KEY_OPENCODE_PROVIDER, "opencode_zen").orEmpty().trim().ifBlank { "opencode_zen" }
+
+    fun setOpenCodeProviderId(context: Context, providerId: String) {
+        prefs(context).edit().putString(KEY_OPENCODE_PROVIDER, providerId.trim().take(48)).apply()
+    }
+
+    fun getOpenCodeBaseUrl(context: Context): String =
+        prefs(context).getString(KEY_OPENCODE_BASE_URL, "https://opencode.ai/zen/v1").orEmpty().trim()
+
+    fun setOpenCodeBaseUrl(context: Context, baseUrl: String) {
+        prefs(context).edit().putString(KEY_OPENCODE_BASE_URL, baseUrl.trim().trimEnd('/').take(240)).apply()
+    }
+
+    fun getOpenCodeModel(context: Context): String =
+        prefs(context).getString(KEY_OPENCODE_MODEL, "qwen3-coder").orEmpty().trim()
+
+    fun setOpenCodeModel(context: Context, model: String) {
+        prefs(context).edit().putString(KEY_OPENCODE_MODEL, model.trim().take(160)).apply()
+    }
+
+    fun isOpenCodePreferOnline(context: Context): Boolean =
+        prefs(context).getBoolean(KEY_OPENCODE_PREFER_ONLINE, true)
+
+    fun setOpenCodePreferOnline(context: Context, preferOnline: Boolean) {
+        prefs(context).edit().putBoolean(KEY_OPENCODE_PREFER_ONLINE, preferOnline).apply()
+    }
+
+    fun getOfflineClassSyncMetaJson(context: Context): String =
+        prefs(context).getString(KEY_OFFLINE_CLASS_SYNC_META, "{}").orEmpty().ifBlank { "{}" }
+
+    fun setOfflineClassSyncMetaJson(context: Context, json: String) {
+        runCatching {
+            val clean = JSONObject(json.ifBlank { "{}" }).toString()
+            prefs(context).edit().putString(KEY_OFFLINE_CLASS_SYNC_META, clean).apply()
+        }
     }
 
 }

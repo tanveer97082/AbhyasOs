@@ -18,6 +18,7 @@ $subjectCount = count($subjects);
     <div class="actions no-print">
       <a class="btn btn-primary" href="/notes">Open Notes Reader</a>
       <a class="btn btn-primary" href="/cbt">Start CBT Exam</a>
+      <a class="btn btn-ghost" href="/ai-class">AI Online Class</a>
       <a class="btn btn-ghost" href="/team">Join Team Hub</a>
     </div>
   </div>
@@ -112,6 +113,11 @@ $subjectCount = count($subjects);
       <span class="badge" data-i18n="badgeInsights">Insights</span>
       <h3 data-i18n="quickAnaTitle">Test History &amp; Analytics</h3>
       <p class="muted" data-i18n="quickAnaDesc">Check chapter-wise accuracy bars and weak areas.</p>
+    </a>
+    <a class="card quick-rev-card" href="/ai-class">
+      <span class="badge" data-i18n="badgeAiClass">OpenCode AI</span>
+      <h3 data-i18n="quickAiClassTitle">AI Online Class</h3>
+      <p class="muted" data-i18n="quickAiClassDesc">Interactive syllabus lectures &amp; chapter doubts using your API key or offline tutor.</p>
     </a>
     <a class="card quick-rev-card" href="/feeds">
       <span class="badge" data-i18n="badgeOfficial">Official</span>

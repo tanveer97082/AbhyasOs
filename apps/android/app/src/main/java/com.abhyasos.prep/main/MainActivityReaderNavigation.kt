@@ -352,7 +352,11 @@ internal fun MainActivity.updateChapterUnitPickerLabel() {
 
 internal fun MainActivity.buildNativeSyncPayloadJson(): String {
     val hostActivity = this
+    val signedIn = GoogleSignInManager.currentUser(hostActivity) != null
+    val guestMode = !signedIn && (hostActivity.isPortalGuestMode || AppPreferences.isPortalGuestModeActive(hostActivity))
     val payload = JSONObject().apply {
+        put("signedIn", signedIn)
+        put("guestMode", guestMode)
         put("dark", AppPreferences.isDarkThemeActive(hostActivity))
         put("themeMode", AppPreferences.getResolvedThemeKey(hostActivity))
         put("accentColor", AppPreferences.getCustomAccentHex(hostActivity))

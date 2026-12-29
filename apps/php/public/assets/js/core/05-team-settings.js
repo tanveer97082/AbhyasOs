@@ -568,4 +568,7 @@ function initSettings() {
 
   loadProfile();
   hydrateApkCards();
+  if (typeof initSettingsExtensions === 'function') {
+    initSettingsExtensions();
+  }
 }

@@ -204,19 +204,31 @@ internal fun MainActivity.refreshGoogleAuthTopBarChip() {
 }
 
 
-internal fun MainActivity.handleGoogleAuthTopBarTap() {
-    if (isPreLoginGateActive) return
-    if (dashboardWebViewReady) {
+internal fun MainActivity.openAccountAuthFlow() {
+    if (isPreLoginGateActive || isFinishing || isDestroyed) return
+    val currentUri = dashboardWebView?.url?.let { runCatching { android.net.Uri.parse(it) }.getOrNull() }
+    val onDashboardPortal = currentUri?.host.equals(APP_ASSETS_HOST, ignoreCase = true) &&
+        currentUri?.path == "/assets/exam_portal.html" &&
+        currentUri?.query?.contains("mode=dashboard") == true
+    if (dashboardWebViewReady && onDashboardPortal) {
+        pendingOpenAuthModalInDashboard = false
         if (activeTabId != R.id.nav_dashboard) {
-            binding.bottomNav.selectedItemId = R.id.nav_dashboard
+            switchTab(R.id.nav_dashboard)
         }
         dashboardWebView?.evaluateJavascript(
             "if (window.openPortalAccountModal) window.openPortalAccountModal();",
             null
         )
-        return
+    } else {
+        pendingOpenAuthModalInDashboard = true
+        switchTab(R.id.nav_dashboard)
     }
-    showStudentProfileDialog()
+}
+
+
+internal fun MainActivity.handleGoogleAuthTopBarTap() {
+    if (isPreLoginGateActive) return
+    openAccountAuthFlow()
 }
 
 

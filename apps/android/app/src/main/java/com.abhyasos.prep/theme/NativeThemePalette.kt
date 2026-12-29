@@ -3,10 +3,12 @@ package com.abhyasos.prep.theme
 import android.content.Context
 import android.graphics.Color
 import com.abhyasos.prep.AppPreferences
+import com.abhyasos.prep.AppThemeMode
 
 /**
  * Single source of truth for native Android theme palettes across MainActivity,
- * SettingsActivity, and native dialogs, aligned with the WebView CSS theme tokens.
+ * SettingsActivity, FloatingAiTutorService, OnlineAiClassActivity, and native dialogs,
+ * aligned with the WebView CSS theme tokens.
  */
 internal data class NativeThemePalette(
     val topBarBg: Int,
@@ -19,6 +21,23 @@ internal data class NativeThemePalette(
     val accentColor: Int,
     val brandSolid: Int,
     val isDark: Boolean
+) {
+    /** Readable foreground ink (white or dark slate) on top of [accentColor] / [brandSolid]. */
+    val onAccentInk: Int
+        get() = NativeThemePaletteResolver.contrastInkFor(accentColor)
+}
+
+internal data class ThemeDescriptor(
+    val mode: AppThemeMode,
+    val id: String,
+    val labelEn: String,
+    val labelHi: String,
+    val descEn: String,
+    val descHi: String,
+    val bgColor: Int,
+    val cardColor: Int,
+    val accentColor: Int,
+    val inkColor: Int
 )
 
 internal object NativeThemePaletteResolver {
@@ -28,11 +47,114 @@ internal object NativeThemePaletteResolver {
         return lum > 0.62
     }
 
+    fun contrastInkFor(backgroundColor: Int): Int {
+        return if (isLightColorInt(backgroundColor)) Color.parseColor("#0F172A") else Color.WHITE
+    }
+
     fun resolveCustomAccentOrNull(context: Context): Int? {
         val hex = AppPreferences.getCustomAccentHex(context)
         if (hex.isBlank()) return null
         return runCatching { Color.parseColor(hex) }.getOrNull()
     }
+
+    fun allThemeDescriptors(): List<ThemeDescriptor> = listOf(
+        ThemeDescriptor(
+            mode = AppThemeMode.AMOLED_DARK,
+            id = "abhyas-dark",
+            labelEn = "Pitch-Black AMOLED",
+            labelHi = "पिच-ब्लैक AMOLED",
+            descEn = "Deep obsidian dark with emerald accents",
+            descHi = "गहरा डार्क थीम · कम बैटरी खपत",
+            bgColor = Color.parseColor("#09090B"),
+            cardColor = Color.parseColor("#111318"),
+            accentColor = Color.parseColor("#10B981"),
+            inkColor = Color.parseColor("#F8FAFC")
+        ),
+        ThemeDescriptor(
+            mode = AppThemeMode.LIGHT,
+            id = "abhyas-light",
+            labelEn = "Studio Light",
+            labelHi = "स्टूडियो लाइट",
+            descEn = "Crisp daylight studio white",
+            descHi = "साफ़ और उजला डे-मोड थीम",
+            bgColor = Color.parseColor("#F8FAFC"),
+            cardColor = Color.parseColor("#FFFFFF"),
+            accentColor = Color.parseColor("#059669"),
+            inkColor = Color.parseColor("#0F172A")
+        ),
+        ThemeDescriptor(
+            mode = AppThemeMode.EDITORIAL,
+            id = "editorial",
+            labelEn = "Editorial Paper",
+            labelHi = "एडिटोरियल पेपर",
+            descEn = "Calm off-white textbook paper",
+            descHi = "किताब जैसा हल्का ऑफ-व्हाइट पेपर",
+            bgColor = Color.parseColor("#FAF8F5"),
+            cardColor = Color.parseColor("#FFFFFF"),
+            accentColor = Color.parseColor("#2563EB"),
+            inkColor = Color.parseColor("#1C1917")
+        ),
+        ThemeDescriptor(
+            mode = AppThemeMode.SEPIA,
+            id = "sepia",
+            labelEn = "Warm Sepia",
+            labelHi = "वॉर्म सेपिया",
+            descEn = "Gentle cream paper for long reading",
+            descHi = "लंबे अध्ययन के लिए आरामदायक क्रीम पेपर",
+            bgColor = Color.parseColor("#F4ECD8"),
+            cardColor = Color.parseColor("#FBF6EA"),
+            accentColor = Color.parseColor("#1D4ED8"),
+            inkColor = Color.parseColor("#3B2F2F")
+        ),
+        ThemeDescriptor(
+            mode = AppThemeMode.MIDNIGHT,
+            id = "midnight",
+            labelEn = "Midnight Slate",
+            labelHi = "मिडनाइट स्लेट",
+            descEn = "Deep navy blue night study mode",
+            descHi = "गहरा नेवी ब्लू नाइट स्टडी मोड",
+            bgColor = Color.parseColor("#0B1120"),
+            cardColor = Color.parseColor("#131C31"),
+            accentColor = Color.parseColor("#3B82F6"),
+            inkColor = Color.parseColor("#F8FAFC")
+        ),
+        ThemeDescriptor(
+            mode = AppThemeMode.CYBER,
+            id = "cyber",
+            labelEn = "Cyber High-Contrast",
+            labelHi = "साइबर हाई-कंट्रास्ट",
+            descEn = "Pure black with high-contrast gold",
+            descHi = "हाई-कंट्रास्ट ब्लैक और येलो एक्सेंट",
+            bgColor = Color.parseColor("#050505"),
+            cardColor = Color.parseColor("#0D0D10"),
+            accentColor = Color.parseColor("#FACC15"),
+            inkColor = Color.parseColor("#FFFFFF")
+        ),
+        ThemeDescriptor(
+            mode = AppThemeMode.EYE_SHIELD,
+            id = "eye-shield",
+            labelEn = "Amber Eye-Shield",
+            labelHi = "एम्बर आई-शील्ड",
+            descEn = "Reduced blue-light amber comfort",
+            descHi = "कम ब्लू-लाइट · रात की पढ़ाई के लिए सुरक्षित",
+            bgColor = Color.parseColor("#080705"),
+            cardColor = Color.parseColor("#12100C"),
+            accentColor = Color.parseColor("#D97706"),
+            inkColor = Color.parseColor("#F5EFE6")
+        ),
+        ThemeDescriptor(
+            mode = AppThemeMode.SYSTEM,
+            id = "system",
+            labelEn = "System Auto",
+            labelHi = "सिस्टम ऑटो",
+            descEn = "Follows your phone's dark/light setting",
+            descHi = "फ़ोन की डार्क/लाइट सेटिंग के अनुसार",
+            bgColor = Color.parseColor("#1E293B"),
+            cardColor = Color.parseColor("#334155"),
+            accentColor = Color.parseColor("#10B981"),
+            inkColor = Color.parseColor("#F8FAFC")
+        )
+    )
 
     fun resolve(context: Context): NativeThemePalette {
         val themeKey = AppPreferences.getResolvedThemeKey(context)

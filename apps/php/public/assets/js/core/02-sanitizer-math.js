@@ -129,7 +129,7 @@ function sanitizeHtmlToFragment(rawHtml) {
   return frag;
 }
 
-const MATH_ROUTES = new Set(['notes', 'cbt', 'flashcards', 'revision', 'print']);
+const MATH_ROUTES = new Set(['notes', 'cbt', 'flashcards', 'revision', 'print', 'ai-class']);
 const KATEX_DELIMITERS = [
   { left: '$$', right: '$$', display: true },
   { left: '$', right: '$', display: false },

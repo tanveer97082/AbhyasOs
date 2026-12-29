@@ -127,7 +127,7 @@ function applyClassSelection(track, sourceId = '') {
       switcher.value = apiClass;
     }
 
-    for (const id of ['dashClassFilter', 'notesClass', 'cbtClass', 'fcClass', 'syllabusClassFilter', 'printClass']) {
+    for (const id of ['dashClassFilter', 'notesClass', 'cbtClass', 'fcClass', 'syllabusClassFilter', 'printClass', 'aiClassSelect']) {
       if (id === sourceId) continue;
       const sel = document.getElementById(id);
       if (!sel) continue;

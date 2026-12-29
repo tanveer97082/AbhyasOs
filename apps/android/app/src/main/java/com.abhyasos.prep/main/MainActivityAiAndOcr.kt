@@ -38,6 +38,7 @@ import androidx.core.content.ContextCompat
 import androidx.core.content.FileProvider
 import androidx.core.view.WindowCompat
 import androidx.lifecycle.lifecycleScope
+import com.abhyasos.prep.theme.NativeThemePaletteResolver
 import com.google.android.material.bottomsheet.BottomSheetDialog
 import com.google.android.material.button.MaterialButton
 import com.google.android.material.dialog.MaterialAlertDialogBuilder
@@ -76,11 +77,13 @@ internal fun MainActivity.showInAppFloatingAiTutor(initialText: String) {
     }
 
     val isEn = AppPreferences.getStudyMedium(this) == StudyMedium.ENGLISH
+    val pal = NativeThemePaletteResolver.resolve(this)
     val dp = resources.displayMetrics.density
     val pad = (14 * dp).roundToInt()
 
     val root = LinearLayout(this).apply {
         orientation = LinearLayout.VERTICAL
+        setBackgroundColor(pal.panelBg)
         setPadding(pad, pad, pad, (20 * dp).roundToInt())
     }
 
@@ -94,11 +97,13 @@ internal fun MainActivity.showInAppFloatingAiTutor(initialText: String) {
     }
     val tvTitle = TextView(this).apply {
         text = "✦ Aasan Bhasha AI Tutor"
+        setTextColor(pal.primaryInk)
         setTextSize(TypedValue.COMPLEX_UNIT_SP, 15.5f)
         setTypeface(null, Typeface.BOLD)
     }
     val tvBadge = TextView(this).apply {
-        text = OfflineAiTutorEngine.getStatus(hostActivity).statusLabel
+        text = OfflineAiTutorEngine.getEffectiveEngineLabel(hostActivity)
+        setTextColor(pal.accentColor)
         setTextSize(TypedValue.COMPLEX_UNIT_SP, 11.5f)
         setTypeface(null, Typeface.BOLD)
     }
@@ -106,9 +111,26 @@ internal fun MainActivity.showInAppFloatingAiTutor(initialText: String) {
     titleCol.addView(tvTitle)
     titleCol.addView(tvBadge)
 
-    val btnSystemFloat = MaterialButton(this, null, com.google.android.material.R.attr.materialButtonOutlinedStyle).apply {
-        text = if (isEn) "Float Over Apps" else "फ्लोटिंग ओवरले"
+    val btnOnlineClass = MaterialButton(this, null, com.google.android.material.R.attr.materialButtonOutlinedStyle).apply {
+        text = if (isEn) "🎓 AI Class" else "🎓 AI क्लास"
         setTextSize(TypedValue.COMPLEX_UNIT_SP, 11f)
+        setTextColor(pal.accentColor)
+        strokeColor = ColorStateList.valueOf(pal.accentColor)
+        layoutParams = LinearLayout.LayoutParams(
+            LinearLayout.LayoutParams.WRAP_CONTENT,
+            LinearLayout.LayoutParams.WRAP_CONTENT
+        ).apply { marginEnd = (6 * dp).roundToInt() }
+        setOnClickListener {
+            inAppTutorDialog?.dismiss()
+            startActivity(Intent(hostActivity, OnlineAiClassActivity::class.java))
+        }
+    }
+
+    val btnSystemFloat = MaterialButton(this, null, com.google.android.material.R.attr.materialButtonOutlinedStyle).apply {
+        text = if (isEn) "Float" else "फ़्लोट"
+        setTextSize(TypedValue.COMPLEX_UNIT_SP, 11f)
+        setTextColor(pal.primaryInk)
+        strokeColor = ColorStateList.valueOf(pal.borderColor)
         setOnClickListener {
             pendingFloatingTutorText = inAppTutorInput?.text?.toString().orEmpty()
             if (!Settings.canDrawOverlays(hostActivity)) {
@@ -124,6 +146,7 @@ internal fun MainActivity.showInAppFloatingAiTutor(initialText: String) {
         }
     }
     header.addView(titleCol)
+    header.addView(btnOnlineClass)
     header.addView(btnSystemFloat)
 
     val etInput = EditText(this).apply {

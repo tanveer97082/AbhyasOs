@@ -233,6 +233,7 @@ internal object GoogleSignInRestHelpers {
             provider = "google.com"
         )
         AppPreferences.setPolicyConsentAccepted(context, true)
+        AppPreferences.setPortalGuestModeActive(context, false)
         val idToken = json.optString("idToken").trim()
         if (idToken.isNotBlank()) {
             val appCtx = context.applicationContext

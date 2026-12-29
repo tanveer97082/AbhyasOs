@@ -307,4 +307,10 @@
     <string name="theme_css_readonly_empty">कोई कस्टम सीएसएस संग्रहीत नहीं है।</string>
     <string name="theme_css_readonly_size">%1$d बाइट्स</string>
     <string name="theme_css_readonly_note">केवल पठन — कस्टम सीएसएस वेब एडमिन में संपादित करें (कस्टम सीएसएस पैनल)।</string>
+
+    <!-- Student Profile screen -->
+    <string name="student_profile_title">विद्यार्थी प्रोफ़ाइल</string>
+    <string name="cd_back_student_profile">वापस</string>
+    <string name="hint_student_name">अपना पूरा नाम लिखें</string>
+    <string name="btn_save_profile">✓ प्रोफ़ाइल सहेजें</string>
 </resources>

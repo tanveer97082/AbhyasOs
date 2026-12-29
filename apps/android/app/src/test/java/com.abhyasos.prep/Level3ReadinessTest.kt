@@ -48,13 +48,17 @@ class Level3ReadinessTest {
     fun allActivitiesEnableEdgeToEdgeBeforeSetContentViewWithCutoutInsets() {
         val mainActivity = readAppFile("src/main/java/com.abhyasos.prep/MainActivity.kt")
         val settingsActivity = readAppFile("src/main/java/com.abhyasos.prep/SettingsActivity.kt")
+        val studentProfileActivity = readAppFile("src/main/java/com.abhyasos.prep/StudentProfileActivity.kt")
         val crashReportActivity = readAppFile("src/main/java/com.abhyasos.prep/CrashReportActivity.kt")
+        val onlineAiClassActivity = readAppFile("src/main/java/com.abhyasos.prep/OnlineAiClassActivity.kt")
         val systemBarInsets = readAppFile("src/main/java/com.abhyasos.prep/SystemBarInsets.kt")
 
         listOf(
             "MainActivity" to mainActivity,
             "SettingsActivity" to settingsActivity,
-            "CrashReportActivity" to crashReportActivity
+            "StudentProfileActivity" to studentProfileActivity,
+            "CrashReportActivity" to crashReportActivity,
+            "OnlineAiClassActivity" to onlineAiClassActivity
         ).forEach { (name, source) ->
             val edgeIdx = source.indexOf("SystemBarInsets.enableEdgeToEdgeForTheme(this)")
             val setContentIdx = source.indexOf("setContentView(")
@@ -218,5 +222,62 @@ class Level3ReadinessTest {
         assertFalse("community.html must not call blocking alert()", communityHtml.contains("alert("))
         assertTrue("BuilderActivity must enable edge-to-edge", builderKt.contains("SystemBarInsets.enableEdgeToEdgeForTheme(this)"))
         assertTrue("ThemePreviewActivity must enable edge-to-edge", previewKt.contains("SystemBarInsets.enableEdgeToEdgeForTheme(this)"))
+
+        val appPrefsKt = readAppFile("src/main/java/com.abhyasos.prep/AppPreferences.kt")
+        val signInMgrKt = readAppFile("src/main/java/com.abhyasos.prep/GoogleSignInManager.kt")
+        val mainActivityKt = readAppFile("src/main/java/com.abhyasos.prep/MainActivity.kt")
+        val readerNavKt = readAppFile("src/main/java/com.abhyasos.prep/main/MainActivityReaderNavigation.kt")
+        val portalJs = readAppFile("src/main/assets/portal/exam_portal.js")
+        assertTrue("AppPreferences must persist guest mode", appPrefsKt.contains("fun isPortalGuestModeActive(") && appPrefsKt.contains("fun setPortalGuestModeActive("))
+        assertTrue("GoogleSignInManager.authStateJson must report guestMode", signInMgrKt.contains("put(\"guestMode\""))
+        assertTrue("MainActivity.onCreate must restore persisted guest mode", mainActivityKt.contains("AppPreferences.isPortalGuestModeActive(this)"))
+        assertTrue("buildNativeSyncPayloadJson must include guestMode", readerNavKt.contains("put(\"guestMode\""))
+        assertTrue("exam_portal.js must persist portalGuestMode across dashboard reloads", portalJs.contains("PORTAL_GUEST_MODE_KEY"))
+    }
+
+    @Test
+    fun studentProfilePageAndMinimalNavigationDrawerContract() {
+        val manifest = readAppFile("src/main/AndroidManifest.xml")
+        assertTrue(
+            "AndroidManifest.xml must declare StudentProfileActivity",
+            manifest.contains("com.abhyasos.prep.StudentProfileActivity")
+        )
+
+        val profileActivityKt = readAppFile("src/main/java/com.abhyasos.prep/StudentProfileActivity.kt")
+        assertTrue("StudentProfileActivity must call SystemBarInsets.apply", profileActivityKt.contains("SystemBarInsets.apply("))
+        assertTrue("StudentProfileActivity must save profile fields", profileActivityKt.contains("AppPreferences.setStudentName(this"))
+        assertTrue("StudentProfileActivity must expose ACTION_OPEN_AUTH", profileActivityKt.contains("ACTION_OPEN_AUTH"))
+
+        val profileDialogKt = readAppFile("src/main/java/com.abhyasos.prep/main/MainActivityProfileDialog.kt")
+        assertTrue("openStudentProfileScreen must launch StudentProfileActivity", profileDialogKt.contains("Intent(this, StudentProfileActivity::class.java)"))
+        assertFalse("Legacy BottomSheetDialog profile must be replaced", profileDialogKt.contains("BottomSheetDialog"))
+
+        val navDrawerKt = readAppFile("src/main/java/com.abhyasos.prep/main/MainActivityNavDrawer.kt")
+        listOf(
+            "Notices & System Updates",
+            "सूचनाएँ व सिस्टम अपडेट्स",
+            "Sign in with Google",
+            "Google से साइन इन करें",
+            "Reading Theme",
+            "पठन थीम",
+            "Flashcards",
+            "फ़्लैशकार्ड",
+            "Print Studio",
+            "प्रिंट स्टूडियो"
+        ).forEach { removed ->
+            assertFalse("Drawer must not contain removed item: $removed", navDrawerKt.contains(removed))
+        }
+        assertTrue("Drawer guest slot must offer Login / Sign Up", navDrawerKt.contains("Login / Sign Up"))
+        assertTrue("Drawer guest slot must invoke openAccountAuthFlow()", navDrawerKt.contains("openAccountAuthFlow()"))
+        assertTrue("Drawer student header must open StudentProfileActivity", navDrawerKt.contains("openStudentProfileScreen()"))
+
+        val enStrings = readAppFile("src/main/res/values/strings.xml")
+        val hiStrings = readAppFile("src/main/res/values-hi/strings.xml")
+        val urStrings = readAppFile("src/main/res/values-ur/strings.xml")
+        listOf("student_profile_title", "cd_back_student_profile", "hint_student_name", "btn_save_profile").forEach { key ->
+            assertTrue("values/strings.xml must define $key", enStrings.contains("name=\"$key\""))
+            assertTrue("values-hi/strings.xml must define $key", hiStrings.contains("name=\"$key\""))
+            assertTrue("values-ur/strings.xml must define $key", urStrings.contains("name=\"$key\""))
+        }
     }
 }

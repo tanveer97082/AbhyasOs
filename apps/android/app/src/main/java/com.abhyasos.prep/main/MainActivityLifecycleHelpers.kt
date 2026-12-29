@@ -221,6 +221,7 @@ internal fun MainActivity.handleMainOnResume() {
         ExamCountdownWidgetProvider.updateAllWidgets(this)
         applyLiveThemeToUi()
         applyMediumLocalizationToChrome()
+        refreshGoogleAuthTopBarChip()
         updateChapterUnitPickerLabel()
         updateKeepScreenAwake()
         renderNotesSubjectsLanding()

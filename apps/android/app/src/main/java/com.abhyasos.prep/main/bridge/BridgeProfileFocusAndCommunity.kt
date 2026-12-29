@@ -358,6 +358,7 @@ private fun MainActivity.syncAuthResultToChromeAndWebView(payload: String) {
     if (isFinishing || isDestroyed) return
     portalStudentChromeOverride = null
     if (GoogleSignInManager.currentUser(this) != null) {
+        AppPreferences.setPortalGuestModeActive(this, false)
         isPortalGuestMode = false
         isPreLoginGateActive = false
     }
@@ -401,6 +402,7 @@ internal fun MainActivity.bridgeRequestGoogleSignOut() {
         val payload = GoogleSignInManager.authStateJson(host)
         if (!host.isFinishing && !host.isDestroyed) {
             host.portalStudentChromeOverride = null
+            AppPreferences.setPortalGuestModeActive(host, false)
             host.isPortalGuestMode = false
             host.isPreLoginGateActive = GoogleSignInManager.isConfigured()
             if (host.activeTabId != R.id.nav_dashboard) {
@@ -420,7 +422,11 @@ internal fun MainActivity.bridgeRequestGoogleSignOut() {
 
 internal fun MainActivity.bridgeSetPreLoginGateActive(active: Boolean) {
     val host = this
-    val shouldLock = active && GoogleSignInManager.currentUser(host) == null && !host.isPortalGuestMode
+    val signedOut = GoogleSignInManager.currentUser(host) == null
+    if (signedOut && !host.isPortalGuestMode && AppPreferences.isPortalGuestModeActive(host)) {
+        host.isPortalGuestMode = true
+    }
+    val shouldLock = active && signedOut && !host.isPortalGuestMode
     if (host.isPreLoginGateActive != shouldLock) {
         host.isPreLoginGateActive = shouldLock
         if (shouldLock && host.activeTabId != R.id.nav_dashboard) {
@@ -433,11 +439,14 @@ internal fun MainActivity.bridgeSetPreLoginGateActive(active: Boolean) {
 
 internal fun MainActivity.bridgeSetGuestModeActive(active: Boolean) {
     val host = this
-    host.isPortalGuestMode = active && GoogleSignInManager.currentUser(host) == null
-    host.isPreLoginGateActive = !host.isPortalGuestMode && GoogleSignInManager.isConfigured() && GoogleSignInManager.currentUser(host) == null
+    val nextGuest = active && GoogleSignInManager.currentUser(host) == null
+    AppPreferences.setPortalGuestModeActive(host, nextGuest)
+    host.isPortalGuestMode = nextGuest
+    host.isPreLoginGateActive = !nextGuest && GoogleSignInManager.isConfigured() && GoogleSignInManager.currentUser(host) == null
     host.updateTopBarVisibility()
     host.applyMediumLocalizationToChrome()
     host.refreshGoogleAuthTopBarChip()
+    host.pushNativeStateToWebViews()
 }
 
 internal fun MainActivity.bridgeTriggerAutoGoogleOneTap() {

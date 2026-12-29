@@ -463,6 +463,7 @@ async function bootApp() {
   else if (page === 'cbt' && typeof initCbt === 'function') initCbt();
   else if (page === 'team') initTeam();
   else if (page === 'settings') initSettings();
+  else if (page === 'ai-class' && typeof initAiClass === 'function') initAiClass();
   else if (page === 'print' && typeof window.AbhyasPrint?.initPrintStudio === 'function') window.AbhyasPrint.initPrintStudio();
 
   try {

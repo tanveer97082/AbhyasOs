@@ -246,6 +246,7 @@ object GoogleSignInManager {
         return JSONObject().apply {
             put("configured", isConfigured())
             put("signedIn", user != null)
+            put("guestMode", user == null && AppPreferences.isPortalGuestModeActive(context))
             put("isAdmin", admin)
             put("role", resolvedRole)
             put("providers", org.json.JSONArray(providers))
@@ -399,6 +400,7 @@ object GoogleSignInManager {
                         .apply()
                     AppPreferences.saveRecentLoginIdentity(context, resolvedEmail, resolvedName, "password")
                     AppPreferences.setPolicyConsentAccepted(context, true)
+                    AppPreferences.setPortalGuestModeActive(context, false)
                     val idToken = json.optString("idToken").trim()
                     if (idToken.isNotBlank()) {
                         val appCtx = context.applicationContext
@@ -627,6 +629,7 @@ object GoogleSignInManager {
             provider = primaryProvider
         )
         AppPreferences.setPolicyConsentAccepted(context, true)
+        AppPreferences.setPortalGuestModeActive(context, false)
         val idToken = tokenResult.token.orEmpty()
         if (idToken.isNotBlank()) {
             val appCtx = context.applicationContext
@@ -933,6 +936,7 @@ object GoogleSignInManager {
         lastRoleSyncUid = ""
         lastRoleSyncMs = 0L
         EncryptedAuthPrefs.clearAuthKeys(context)
+        AppPreferences.setPortalGuestModeActive(context, false)
         AppPreferences.prefs(context).edit()
             .remove(PREF_GOOGLE_PHONE)
             .remove(AppPreferences.KEY_STUDENT_NAME)

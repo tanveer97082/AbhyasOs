@@ -24,7 +24,9 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import org.json.JSONArray
+import org.json.JSONObject
 import kotlin.math.roundToInt
+import java.util.Locale
 
 
 internal fun MainActivity.resolveNoticeDrawerPalette(): IntArray {
@@ -127,6 +129,7 @@ internal fun MainActivity.showOfficialBsebNoticesDrawer() {
     ) Color.parseColor("#0F172A") else Color.WHITE
     val dp = resources.displayMetrics.density
     val prefs = getSharedPreferences("bseb_notices_prefs", Context.MODE_PRIVATE)
+    val archivedIds = HashSet<String>(prefs.getStringSet("archived_notice_ids", emptySet()) ?: emptySet())
 
     val dialog = BottomSheetDialog(this)
     val root = LinearLayout(this).apply {
@@ -192,16 +195,62 @@ internal fun MainActivity.showOfficialBsebNoticesDrawer() {
     val isEligibleAutofetch = AppPreferences.isOfficialNoticeAutofetchEligible(hostActivity)
     val isNoticeFeatureAllowed = AppPreferences.isFeatureEnabled(hostActivity, "official_notices")
 
-    // Category Filter Bar
-    val categories = listOf(
-        "all" to if (isEn) "All Notices" else "सभी सूचनाएँ",
-        "exam_form" to if (isEn) "Exam Form & Registration" else "परीक्षा फॉर्म व पंजीयन",
-        "admit_card" to if (isEn) "Dummy / Admit Card" else "डमी / एडमिट कार्ड",
-        "sentup_practical" to if (isEn) "Sent-Up & Practical" else "सेंट-अप व प्रैक्टिकल",
-        "model_datesheet" to if (isEn) "Model Paper & Date Sheet" else "मॉडल पेपर व डेट शीट"
-    )
-    var selectedCat = "all"
+    // -------- Class / track filter chips --------
+    var selectedGroup = "all"
     var latestArr = if (isEligibleAutofetch && isNoticeFeatureAllowed) (cachedNoticesJson ?: JSONArray()) else JSONArray()
+
+    fun groupKeyOf(item: JSONObject): String {
+        val tracksArr = item.optJSONArray("trackIds")
+        if (tracksArr != null) {
+            for (j in 0 until tracksArr.length()) {
+                val tk = tracksArr.optString(j).trim().lowercase(Locale.US)
+                if (tk == "jee_main_adv") return "iit"
+                if (tk == "neet_ug") return "neet"
+            }
+        }
+        val classesArr = item.optJSONArray("classes")
+        if (classesArr != null && classesArr.length() > 0) {
+            return "class_${classesArr.optString(0)}"
+        }
+        return when (item.optString("scope", "").trim().lowercase(Locale.US)) {
+            "cbse" -> "board_cbse"
+            "bseb" -> "board_bseb"
+            else -> "board_other"
+        }
+    }
+
+    fun groupLabel(key: String): String = when (key) {
+        "all" -> if (isEn) "All" else "सभी"
+        "iit" -> if (isEn) "IIT (JEE)" else "IIT (जेईई)"
+        "neet" -> if (isEn) "NEET" else "नीट"
+        "board_cbse" -> if (isEn) "CBSE Board" else "CBSE बोर्ड"
+        "board_bseb" -> if (isEn) "BSEB Board" else "बिहार बोर्ड"
+        "board_other" -> if (isEn) "Other Boards" else "अन्य बोर्ड"
+        else -> {
+            val n = key.removePrefix("class_")
+            if (isEn) "Class $n" else "कक्षा $n"
+        }
+    }
+
+    fun countInGroup(arr: JSONArray, key: String): Int {
+        var c = 0
+        for (i in 0 until arr.length()) {
+            val it = arr.optJSONObject(i) ?: continue
+            val id = it.optString("id")
+            if (id.isNotBlank() && id in archivedIds) continue
+            if (key == "all" || groupKeyOf(it) == key) c++
+        }
+        return c
+    }
+
+    fun itemClassLabel(item: JSONObject): String {
+        val classesArr = item.optJSONArray("classes")
+        if (classesArr != null && classesArr.length() > 0) {
+            val n = classesArr.optString(0)
+            return if (isEn) "Class $n" else "कक्षा $n"
+        }
+        return ""
+    }
 
     val filterScroll = HorizontalScrollView(this).apply {
         isHorizontalScrollBarEnabled = false
@@ -227,6 +276,31 @@ internal fun MainActivity.showOfficialBsebNoticesDrawer() {
     scroll.addView(listLayout)
     root.addView(scroll)
 
+    // -------- Archive section (collapsible) --------
+    val archiveHeader = LinearLayout(this).apply {
+        orientation = LinearLayout.HORIZONTAL
+        gravity = Gravity.CENTER_VERTICAL
+        layoutParams = LinearLayout.LayoutParams(
+            LinearLayout.LayoutParams.MATCH_PARENT,
+            LinearLayout.LayoutParams.WRAP_CONTENT
+        ).apply { topMargin = (10 * dp).roundToInt() }
+    }
+    val tvArchiveToggle = TextView(this).apply {
+        setTextColor(secondaryInk)
+        setTextSize(TypedValue.COMPLEX_UNIT_SP, 12f)
+        setTypeface(null, Typeface.BOLD)
+    }
+    archiveHeader.addView(tvArchiveToggle)
+    archiveHeader.addView(TextView(this).apply {
+        text = if (isEn) " · tap to show/hide" else " · दिखाने/छिपाने के लिए टैप करें"
+        setTextColor(secondaryInk)
+        setTextSize(TypedValue.COMPLEX_UNIT_SP, 10f)
+    })
+    val archiveList = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
+    var archiveExpanded = false
+    root.addView(archiveHeader)
+    root.addView(archiveList)
+
     fun renderList() {
         listLayout.removeAllViews()
         if (!isNoticeFeatureAllowed) {
@@ -251,15 +325,20 @@ internal fun MainActivity.showOfficialBsebNoticesDrawer() {
         }
         val readIds = HashSet(prefs.getStringSet("read_ids", emptySet()) ?: emptySet())
         filterRow.removeAllViews()
-        categories.forEach { (catKey, catLabel) ->
-            var cnt = 0
-            for (i in 0 until latestArr.length()) {
-                val item = latestArr.optJSONObject(i) ?: continue
-                if (catKey == "all" || normalizeNoticeCategoryKey(item) == catKey) cnt++
-            }
-            val active = selectedCat == catKey
+        val chipKeys = mutableListOf("all")
+        val present = LinkedHashSet<String>()
+        for (i in 0 until latestArr.length()) {
+            val it = latestArr.optJSONObject(i) ?: continue
+            val id = it.optString("id")
+            if (id.isNotBlank() && id in archivedIds) continue
+            present.add(groupKeyOf(it))
+        }
+        chipKeys.addAll(present)
+        chipKeys.forEach { key ->
+            val cnt = countInGroup(latestArr, key)
+            val active = selectedGroup == key
             val btn = MaterialButton(hostActivity).apply {
-                text = "$catLabel ($cnt)"
+                text = "${groupLabel(key)} ($cnt)"
                 setTextSize(TypedValue.COMPLEX_UNIT_SP, 11f)
                 isAllCaps = false
                 cornerRadius = (8 * dp).roundToInt()
@@ -276,7 +355,7 @@ internal fun MainActivity.showOfficialBsebNoticesDrawer() {
                     LinearLayout.LayoutParams.WRAP_CONTENT
                 ).apply { marginEnd = (6 * dp).roundToInt() }
                 setOnClickListener {
-                    selectedCat = catKey
+                    selectedGroup = key
                     renderList()
                 }
             }
@@ -286,9 +365,10 @@ internal fun MainActivity.showOfficialBsebNoticesDrawer() {
         var shown = 0
         for (i in 0 until latestArr.length()) {
             val item = latestArr.optJSONObject(i) ?: continue
-            if (selectedCat != "all" && normalizeNoticeCategoryKey(item) != selectedCat) continue
-            shown++
             val noticeId = item.optString("id")
+            if (noticeId.isNotBlank() && noticeId in archivedIds) continue
+            if (selectedGroup != "all" && groupKeyOf(item) != selectedGroup) continue
+            shown++
             val isUnread = noticeId.isNotBlank() && noticeId !in readIds
 
             val card = MaterialCardView(hostActivity).apply {
@@ -318,8 +398,10 @@ internal fun MainActivity.showOfficialBsebNoticesDrawer() {
             val dt = item.optString("issuedDate").ifBlank { item.optString("date") }
             val refNo = item.optString("circularNo")
             val cat = item.optString("category").ifBlank { item.optString("tag") }
+            val classLabel = itemClassLabel(item)
             body.addView(TextView(hostActivity).apply {
                 val parts = mutableListOf(refNo, cat, dt)
+                if (classLabel.isNotBlank()) parts.add(classLabel)
                 if (isUnread) parts.add(if (isEn) "NEW" else "नया")
                 text = parts.filter { it.isNotBlank() }.joinToString(" · ")
                 setTextColor(accentInk)
@@ -379,6 +461,7 @@ internal fun MainActivity.showOfficialBsebNoticesDrawer() {
                 insetTop = 0
                 insetBottom = 0
                 setPadding((10 * dp).roundToInt(), (3 * dp).roundToInt(), (10 * dp).roundToInt(), (3 * dp).roundToInt())
+                layoutParams = LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f)
                 setOnClickListener {
                     if (noticeId.isNotBlank()) {
                         readIds.add(noticeId)
@@ -393,17 +476,113 @@ internal fun MainActivity.showOfficialBsebNoticesDrawer() {
                     }
                 }
             })
+            footRow.addView(MaterialButton(hostActivity).apply {
+                text = if (isEn) "🗄️ Archive" else "🗄️ आर्काइव करें"
+                setTextSize(TypedValue.COMPLEX_UNIT_SP, 10.5f)
+                isAllCaps = false
+                cornerRadius = (8 * dp).roundToInt()
+                strokeWidth = (1 * dp).roundToInt()
+                strokeColor = ColorStateList.valueOf(borderCol)
+                backgroundTintList = ColorStateList.valueOf(panelBg)
+                setTextColor(secondaryInk)
+                minHeight = (32 * dp).roundToInt()
+                insetTop = 0
+                insetBottom = 0
+                setPadding((8 * dp).roundToInt(), (3 * dp).roundToInt(), (8 * dp).roundToInt(), (3 * dp).roundToInt())
+                layoutParams = LinearLayout.LayoutParams(LinearLayout.LayoutParams.WRAP_CONTENT, LinearLayout.LayoutParams.WRAP_CONTENT).apply { marginStart = (6 * dp).roundToInt() }
+                setOnClickListener {
+                    if (noticeId.isNotBlank()) {
+                        archivedIds.add(noticeId)
+                        readIds.add(noticeId)
+                        prefs.edit().putStringSet("archived_notice_ids", archivedIds).putStringSet("read_ids", readIds).apply()
+                        updateNoticeBadgeFromPrefs(latestArr)
+                        renderList()
+                    }
+                }
+            })
             body.addView(footRow)
             card.addView(body)
             listLayout.addView(card)
         }
         if (shown == 0) {
             listLayout.addView(TextView(hostActivity).apply {
-                text = if (isEn) "No official board circulars in this category yet." else "इस श्रेणी में अभी कोई आधिकारिक बोर्ड परिपत्र नहीं है।"
+                text = if (isEn) "No notices in this section yet." else "इस सेक्शन में अभी कोई सूचना नहीं है।"
                 setTextColor(secondaryInk)
                 setTextSize(TypedValue.COMPLEX_UNIT_SP, 12.5f)
                 setPadding((8 * dp).roundToInt(), (16 * dp).roundToInt(), (8 * dp).roundToInt(), (16 * dp).roundToInt())
             })
+        }
+
+        // -------- Archive section (collapsible) --------
+        val archivedItems = ArrayList<JSONObject>()
+        for (i in 0 until latestArr.length()) {
+            val it = latestArr.optJSONObject(i) ?: continue
+            val id = it.optString("id")
+            if (id.isNotBlank() && id in archivedIds) archivedItems.add(it)
+        }
+        tvArchiveToggle.text = if (isEn) "🗄️ Archived Notices (${archivedItems.size})" else "🗄️ अभिलेखित सूचनाएँ (${archivedItems.size})"
+        archiveList.visibility = if (archiveExpanded) View.VISIBLE else View.GONE
+        archiveHeader.setOnClickListener {
+            archiveExpanded = !archiveExpanded
+            archiveList.visibility = if (archiveExpanded) View.VISIBLE else View.GONE
+        }
+        archiveList.removeAllViews()
+        if (archivedItems.isNotEmpty()) {
+            archiveList.addView(TextView(hostActivity).apply {
+                text = if (isEn) "These are archived (read) notices. Tap Unarchive to restore." else "ये अभिलेखित (पढ़ी हुई) सूचनाएँ हैं। वापस लाने के लिए Unarchive टैप करें।"
+                setTextColor(secondaryInk)
+                setTextSize(TypedValue.COMPLEX_UNIT_SP, 11f)
+                layoutParams = LinearLayout.LayoutParams(
+                    LinearLayout.LayoutParams.MATCH_PARENT,
+                    LinearLayout.LayoutParams.WRAP_CONTENT
+                ).apply { bottomMargin = (8 * dp).roundToInt() }
+            })
+            for (it in archivedItems) {
+                val arcId = it.optString("id")
+                val arcRow = LinearLayout(hostActivity).apply {
+                    orientation = LinearLayout.HORIZONTAL
+                    gravity = Gravity.CENTER_VERTICAL
+                    layoutParams = LinearLayout.LayoutParams(
+                        LinearLayout.LayoutParams.MATCH_PARENT,
+                        LinearLayout.LayoutParams.WRAP_CONTENT
+                    ).apply { bottomMargin = (6 * dp).roundToInt() }
+                }
+                val arcInfo = LinearLayout(hostActivity).apply { orientation = LinearLayout.VERTICAL }
+                val arcDt = it.optString("issuedDate").ifBlank { it.optString("date") }
+                arcInfo.addView(TextView(hostActivity).apply {
+                    text = if (isEn) it.optString("titleEn").ifBlank { it.optString("titleHi") }
+                    else it.optString("titleHi").ifBlank { it.optString("titleEn") }
+                    setTextColor(primaryInk)
+                    setTextSize(TypedValue.COMPLEX_UNIT_SP, 12f)
+                    setTypeface(null, Typeface.BOLD)
+                })
+                arcInfo.addView(TextView(hostActivity).apply {
+                    text = listOf(arcDt, itemClassLabel(it)).filter { it.isNotBlank() }.joinToString(" · ")
+                    setTextColor(secondaryInk)
+                    setTextSize(TypedValue.COMPLEX_UNIT_SP, 10.5f)
+                })
+                arcRow.addView(arcInfo)
+                arcRow.addView(MaterialButton(hostActivity).apply {
+                    text = if (isEn) "Unarchive" else "बहाल करें"
+                    setTextSize(TypedValue.COMPLEX_UNIT_SP, 10f)
+                    isAllCaps = false
+                    cornerRadius = (8 * dp).roundToInt()
+                    strokeWidth = (1 * dp).roundToInt()
+                    strokeColor = ColorStateList.valueOf(accentInk)
+                    backgroundTintList = ColorStateList.valueOf(panelBg)
+                    setTextColor(accentInk)
+                    minHeight = (30 * dp).roundToInt()
+                    insetTop = 0
+                    insetBottom = 0
+                    setPadding((8 * dp).roundToInt(), (2 * dp).roundToInt(), (8 * dp).roundToInt(), (2 * dp).roundToInt())
+                    setOnClickListener {
+                        archivedIds.remove(arcId)
+                        prefs.edit().putStringSet("archived_notice_ids", archivedIds).apply()
+                        renderList()
+                    }
+                })
+                archiveList.addView(arcRow)
+            }
         }
     }
 

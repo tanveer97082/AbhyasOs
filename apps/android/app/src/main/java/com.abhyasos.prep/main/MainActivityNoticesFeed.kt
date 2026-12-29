@@ -157,6 +157,36 @@ internal fun MainActivity.filterSep2026OnwardNotices(rawJson: String): JSONArray
         }
         list.add(copy)
     }
+    // Split notices that target multiple senior competitive tracks into one
+    // notice per track, so JEE, NEET and IISER show as separate class-wise
+    // notices instead of one lumped item (a JEE student must not see NEET
+    // and vice-versa). Board / under-10 notices are left as-is.
+    val seniorTracks = setOf("jee_main_adv", "neet_ug", "iiser_iat", "olympiad_pcmb")
+    val splitList = ArrayList<JSONObject>()
+    for (it in list) {
+        val tracksArr = it.optJSONArray("trackIds")
+        val senior = ArrayList<String>()
+        if (tracksArr != null) {
+            for (j in 0 until tracksArr.length()) {
+                val t = tracksArr.optString(j).trim().lowercase(Locale.US)
+                if (t.isNotBlank() && t in seniorTracks && t !in senior) senior.add(t)
+            }
+        }
+        if (senior.size <= 1) {
+            splitList.add(it)
+        } else {
+            val baseId = it.optString("id")
+            for (t in senior) {
+                val copy = JSONObject(it.toString())
+                copy.put("trackIds", JSONArray(listOf(t)))
+                copy.put("id", if (baseId.isBlank()) "split-$t" else "$baseId-$t")
+                splitList.add(copy)
+            }
+        }
+    }
+    list.clear()
+    list.addAll(splitList)
+
     list.sortByDescending { it.optString("issuedDate").ifBlank { it.optString("date") } }
     list.forEach { out.put(it) }
     return out
@@ -293,6 +323,20 @@ internal fun MainActivity.filterNoticesForProfile(allNotices: JSONArray): JSONAr
     val board = AppPreferences.getStudentBoard(this)
     val goal = AppPreferences.getGoalCategory(this)
     val tid = AppPreferences.getTargetTrackId(this)
+    val boardScope = when (board.uppercase(Locale.US)) {
+        "CBSE", "ICSE" -> "cbse"
+        else -> "bseb"
+    }
+    val seniorTracks = setOf("jee_main_adv", "neet_ug", "iiser_iat", "olympiad_pcmb")
+    val under10Tracks = setOf(
+        "navodaya_jnvst", "sainik_school", "rms_cet", "nmms_scholarship",
+        "junior_olympiads", "ioqm_imo", "simultala", "amu_entrance",
+        "jmi_entrance", "emrs_selection", "private_school_olympiads"
+    )
+    val isSenior = goal == "competitive" || tid in seniorTracks
+    val isUnder10 = goal == "entrance" || tid in under10Tracks
+    val isCbseBoard = board.uppercase(Locale.US) == "CBSE"
+    val isBsebBoard = board.uppercase(Locale.US) == "BSEB"
     val out = JSONArray()
     for (i in 0 until allNotices.length()) {
         val item = allNotices.optJSONObject(i) ?: continue
@@ -305,33 +349,30 @@ internal fun MainActivity.filterNoticesForProfile(allNotices: JSONArray): JSONAr
                 else -> "bseb"
             }
         }
-        val tracksArr = item.optJSONArray("trackIds")
-        var trackMatch = false
-        if (tracksArr != null) {
-            for (j in 0 until tracksArr.length()) {
-                if (tracksArr.optString(j) == tid) {
-                    trackMatch = true
-                    break
-                }
-            }
-        }
         val classesArr = item.optJSONArray("classes")
-        var classMatch = (classesArr == null || classesArr.length() == 0)
+        val tracksArr = item.optJSONArray("trackIds")
+        var classMatch = classesArr == null || classesArr.length() == 0
         if (!classMatch && classesArr != null) {
             for (j in 0 until classesArr.length()) {
-                if (classesArr.optString(j) == cls) {
-                    classMatch = true
-                    break
-                }
+                if (classesArr.optString(j) == cls) { classMatch = true; break }
             }
         }
-        val include = when {
-            scope == "all" || trackMatch -> true
-            goal == "competitive" -> scope == "competitive" || (classMatch && scope == if (board == "CBSE") "cbse" else "bseb")
-            goal == "entrance" -> scope == "under10_entrance" || ((cls == "9" || cls == "10") && classMatch && scope == if (board == "CBSE") "cbse" else "bseb")
-            board == "CBSE" -> scope == "cbse" && classMatch
-            board == "BSEB" -> scope == "bseb" && classMatch
-            else -> (scope == "cbse" || scope == "bseb") && classMatch
+        var trackMatch = tracksArr == null || tracksArr.length() == 0
+        if (!trackMatch && tracksArr != null) {
+            for (j in 0 until tracksArr.length()) {
+                if (tracksArr.optString(j) == tid) { trackMatch = true; break }
+            }
+        }
+        // A student only sees a notice when it applies to their own class AND
+        // their own track/exam. Competitive (JEE/NEET/IISER) notices are never
+        // shown to board-only students, and JEE is never mixed with NEET.
+        val include = when (scope) {
+            "all" -> classMatch && trackMatch
+            "competitive" -> isSenior && trackMatch && classMatch
+            "under10_entrance" -> isUnder10 && trackMatch && classMatch
+            "cbse" -> isCbseBoard && classMatch && trackMatch
+            "bseb" -> isBsebBoard && classMatch && trackMatch
+            else -> (scope == boardScope || scope == "all") && classMatch && trackMatch
         }
         if (include) out.put(item)
     }

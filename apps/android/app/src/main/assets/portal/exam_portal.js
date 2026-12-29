@@ -25550,18 +25550,20 @@ ${found}` : found;
         document.body.removeAttribute("data-exam-theme");
         if (appEl) appEl.removeAttribute("data-exam-theme");
       }
-      if (lastPortalExamModeSent !== next) {
-        lastPortalExamModeSent = next;
-        try {
-          if (window.AndroidBridge && typeof window.AndroidBridge.setExamMode === "function") {
-            window.AndroidBridge.setExamMode(next);
-          }
-          if (next && window.AndroidBridge && typeof window.AndroidBridge.syncAppTheme === "function") {
-            const isDarkExam = state.cbtExamThemePortal === "dark";
-            window.AndroidBridge.syncAppTheme("", isDarkExam ? "#000000" : "#FFFFFF", !isDarkExam);
-          }
-        } catch (_e) {
+      // Always re-assert native exam mode on every render (idempotent on the
+      // Kotlin side): a one-shot dedupe could leave the native bottom nav
+      // visible over the live exam (e.g. Option D) if any later UI refresh
+      // restored it or the first bridge call raced WebView attach.
+      lastPortalExamModeSent = next;
+      try {
+        if (window.AndroidBridge && typeof window.AndroidBridge.setExamMode === "function") {
+          window.AndroidBridge.setExamMode(next);
         }
+        if (next && window.AndroidBridge && typeof window.AndroidBridge.syncAppTheme === "function") {
+          const isDarkExam = state.cbtExamThemePortal === "dark";
+          window.AndroidBridge.syncAppTheme("", isDarkExam ? "#000000" : "#FFFFFF", !isDarkExam);
+        }
+      } catch (_e) {
       }
       if (typeof window.__refreshPortalFai === "function") {
         try {

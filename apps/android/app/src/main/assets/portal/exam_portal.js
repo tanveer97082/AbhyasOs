@@ -13002,6 +13002,19 @@
       };
       if (existingIdx >= 0) quickRev.mistakes.splice(existingIdx, 1);
       quickRev.mistakes.unshift(entry);
+      // Deduplicate safety: if another mistake entry has the same question text,
+      // drop the older one so Titli/Horse-style data merge never surfaces.
+      const deduped = [];
+      const seenQ = new Set();
+      for (const m of quickRev.mistakes) {
+        const qKey = String(m.question || m.questionEn || "").trim().toLowerCase();
+        if (!qKey || seenQ.has(qKey)) continue;
+        seenQ.add(qKey);
+        deduped.push(m);
+      }
+      if (deduped.length !== quickRev.mistakes.length) {
+        quickRev.mistakes = deduped;
+      }
       quickRev.mistakes = quickRev.mistakes.slice(0, 80);
       persistQuickRev();
     }
@@ -13035,6 +13048,19 @@
       };
       if (existingIdx >= 0) quickRev.mistakes.splice(existingIdx, 1);
       quickRev.mistakes.unshift(entry);
+      // Deduplicate safety: if another mistake entry has the same question text,
+      // drop the older one so Titli/Horse-style data merge never surfaces.
+      const deduped = [];
+      const seenQ = new Set();
+      for (const m of quickRev.mistakes) {
+        const qKey = String(m.question || m.questionEn || "").trim().toLowerCase();
+        if (!qKey || seenQ.has(qKey)) continue;
+        seenQ.add(qKey);
+        deduped.push(m);
+      }
+      if (deduped.length !== quickRev.mistakes.length) {
+        quickRev.mistakes = deduped;
+      }
       quickRev.mistakes = quickRev.mistakes.slice(0, 80);
       persistQuickRev();
     }

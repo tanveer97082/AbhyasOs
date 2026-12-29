@@ -19799,7 +19799,7 @@ ${found}` : found;
         }).join("")}
               </select>
               <input type="search" id="inpPortalStudioSearch" value="${fn.esc(state.portalStudioSearch || "")}" placeholder="${fn.t("Filter docs...", "खोजें...")}" style="${inputSm}flex:1;" />
-              <button type="button" class="btn btn-primary btn-sm" id="btnPortalStudioList" ${state.portalStudioLoading ? "disabled" : ""}>🔄 ${state.portalStudioLoading ? "..." : fn.t("List", "लोड")}</button>
+              <button type="button" class="btn btn-primary btn-sm" id="btnPortalStudioList" ${state.portalStudioLoading ? "disabled" : ""}>🔄 ${state.portalStudioLoading ? "..." : fn.t("Load", "लोड")}</button>
               <button type="button" class="btn btn-sm" id="btnPortalStudioExport">📥 JSON</button>
             </div>
             <div class="admin-studio-doc-list">
@@ -19811,7 +19811,7 @@ ${found}` : found;
                   </div>
                   <button type="button" class="btn btn-sm" data-portal-studio-edit="${fn.esc(d.id)}">✏️</button>
                 </div>`;
-        }).join("") || `<div style="padding:10px;text-align:center;color:var(--muted);font-size:11.5px;">${fn.t("Tap List to fetch collection docs via WebAppBridge.", "कलेक्शन लोड करने के लिए List दबाएँ।")}</div>`}
+        }).join("") || `<div style="padding:10px;text-align:center;color:var(--muted);font-size:11.5px;">${fn.t("Tap Load to fetch collection docs via WebAppBridge.", "कलेक्शन लोड करने के लिए लोड दबाएँ।")}</div>`}
             </div>
             <div class="admin-studio-toolbar" style="margin-top:8px;">
               <input type="text" id="inpPortalStudioDocId" value="${fn.esc(state.portalStudioDocId || "")}" placeholder="${fn.t("Document ID", "Document ID")}" style="${inputSm}flex:1;" />

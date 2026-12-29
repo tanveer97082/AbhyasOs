@@ -3577,7 +3577,7 @@
     { id: "fill_blank", icon: "✎", en: "Fill Blanks", hi: "रिक्त स्थान" },
     { id: "autoplay", icon: "▶", en: "Auto / Audio", hi: "ऑटो / ऑडियो", isAutoPlayLabel: true },
     { id: "match", icon: "🔗", en: "Match Pairs", hi: "मिलान करें" },
-    { id: "mistakes", icon: "📕", en: "Mistakes", hi: "मिस्टेक" }
+    { id: "mistakes", icon: "📕", en: "Mistakes", hi: "गलतियाँ" }
   ];
   function renderQrSubjectScopeRowHtml(opts) {
     const mb = typeof opts.marginBottomPx === "number" ? opts.marginBottomPx : 8;
@@ -17362,7 +17362,7 @@ ${found}` : found;
       return '<div class="admin-card-box" style="margin-top:10px;">' +
         '<div style="font-weight:800;font-size:12.5px;margin-bottom:6px;">' + badge + ' ' + fn.esc(title) + '</div>' +
         loading +
-        '<div style="font-size:11px;color:var(--muted);">' + (checks.length ? checks.length + " checks" : "no checks") + '</div>' +
+        '<div style="font-size:11px;color:var(--muted);">' + (checks.length ? checks.length + " " + (checks.length === 1 ? fn.t("check", "चेक") : fn.t("checks", "चेक")) : fn.t("no_checks", "कोई चेक नहीं")) + '</div>' +
         '<div style="max-height:180px;overflow-y:auto;border:1px solid var(--border);border-radius:8px;background:var(--bg);">' + rows + '</div>' +
         err +
         '</div>';

@@ -119,7 +119,7 @@ class StudentProfileActivity : AppCompatActivity() {
             bottomInsetView = binding.studentProfileBottomBar,
             applyImeToBottomView = true
         ) { snapshot ->
-            binding.studentProfileContent.setPadding(snapshot.left, 0, snapshot.right, 0)
+            binding.studentProfileContent.setPadding(snapshot.left, 0, snapshot.right, snapshot.bottom)
         }
 
         loadSavedProfileState()

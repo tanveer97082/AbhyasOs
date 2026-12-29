@@ -1478,3 +1478,20 @@ th { background: var(--elev); color: var(--muted); font-size: 12px; font-weight:
 .msg-action-danger { color: var(--danger); }
 .replies-wrap { margin-top: 6px; }
 
+/* App-embedded mode inside Android modal WebView (eliminates duplicate chrome & setup overlays) */
+html[data-app-embed="1"] .topbar,
+html[data-app-embed="1"] .bottom-nav,
+html[data-app-embed="1"] .nav-drawer-backdrop,
+html[data-app-embed="1"] #cookieBanner,
+html[data-app-embed="1"] #setupWizardModal,
+html[data-app-embed="1"] #apkDownloadSection {
+  display: none !important;
+}
+html[data-app-embed="1"] .main-content {
+  padding-top: 14px;
+  padding-bottom: 24px;
+}
+html[data-app-embed="1"] .footer {
+  margin-bottom: 0 !important;
+}
+

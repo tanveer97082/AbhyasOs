@@ -38,12 +38,25 @@ function normalizeTheme(raw) {
   return VALID_THEMES.includes(val) ? val : 'light';
 }
 
+const _appEmbed = document.documentElement.dataset.appEmbed === '1';
+const _embedParams = _appEmbed ? new URLSearchParams(window.location.search) : null;
+const _embedLang = _embedParams?.get('lang');
+if (_embedLang === 'hi' || _embedLang === 'en') {
+  medium = _embedLang;
+}
+
 let currentTheme = 'light';
 try {
-  const savedTheme = localStorage.getItem('abhyas_theme');
-  if (savedTheme) {
-    currentTheme = normalizeTheme(savedTheme);
+  const _embedTheme = _embedParams?.get('theme');
+  if (_appEmbed && _embedTheme) {
+    currentTheme = normalizeTheme(_embedTheme);
     document.documentElement.setAttribute('data-theme', currentTheme);
+  } else {
+    const savedTheme = localStorage.getItem('abhyas_theme');
+    if (savedTheme) {
+      currentTheme = normalizeTheme(savedTheme);
+      document.documentElement.setAttribute('data-theme', currentTheme);
+    }
   }
 } catch { /* ignore */ }
 try {
@@ -1449,9 +1462,10 @@ function initOnboardingAndSwitcher() {
   const isSignedIn = Boolean(currentUser || authToken);
   updateDashWelcome(currentUser?.student_class || profile?.studentClass);
 
+  const isAppEmbed = document.documentElement.dataset.appEmbed === '1';
   if (profile && !isSignedIn) {
     applyClassSelection(profile.studentClass);
-  } else if (!profile && !setupSkipped && !isSignedIn && wizardModal) {
+  } else if (!isAppEmbed && !profile && !setupSkipped && !isSignedIn && wizardModal) {
     wizardModal.hidden = false;
     activateFocusTrap(wizardModal, {
       initialFocus: wizardModal.querySelector('input[name="studentName"]') || skipBtn,
@@ -2718,15 +2732,18 @@ async function checkTargetedExamPopup() {
 
 // Boot: restore persistent HttpOnly PHP session cookie automatically across page refreshes
 async function bootApp() {
+  const isAppEmbed = document.documentElement.dataset.appEmbed === '1';
   initChrome();
   initNetworkStatusBanner();
   initGlobalSearch();
   applyGlobalLang();
   initOnboardingAndSwitcher();
-  initCookieBanner();
+  if (!isAppEmbed) {
+    initCookieBanner();
+    setTimeout(checkTargetedExamPopup, 1500);
+  }
   ensureUrduFontLoaded();
   registerServiceWorker();
-  setTimeout(checkTargetedExamPopup, 1500);
 
   const page = document.body.dataset.page;
   if (page === 'dashboard') initDashboard();

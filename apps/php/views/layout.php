@@ -136,15 +136,32 @@ $bottomTabs = [
 ];
 ?>
 <?php
+$appEmbed = (($_GET['app_embed'] ?? '') === '1');
+$reqThemeRaw = strtolower(trim((string) ($_GET['theme'] ?? '')));
+$reqThemeMap = [
+    'abhyas-light' => 'light',
+    'abhyas-dark' => 'dark',
+    'amoled' => 'dark',
+    'forest' => 'dark',
+    'high-contrast' => 'dark',
+    'navy' => 'midnight',
+];
+$reqTheme = $reqThemeMap[$reqThemeRaw] ?? $reqThemeRaw;
 $defaultTheme = in_array(($siteSettings['default_theme'] ?? 'light'), ['light', 'dark', 'cyber', 'eye-shield', 'editorial', 'sepia', 'midnight'], true)
     ? $siteSettings['default_theme']
     : 'light';
-$defaultLang = (($siteSettings['default_language'] ?? 'en') === 'hi') ? 'hi' : 'en';
+if ($appEmbed && in_array($reqTheme, ['light', 'dark', 'cyber', 'eye-shield', 'editorial', 'sepia', 'midnight'], true)) {
+    $defaultTheme = $reqTheme;
+}
+$reqLang = strtolower(trim((string) ($_GET['lang'] ?? '')));
+$defaultLang = ($appEmbed && in_array($reqLang, ['hi', 'en'], true))
+    ? $reqLang
+    : ((($siteSettings['default_language'] ?? 'en') === 'hi') ? 'hi' : 'en');
 $faviconHref = trim((string) ($siteSettings['site_favicon'] ?? '/favicon.svg')) ?: '/favicon.svg';
 $siteLogoUrl = trim((string) ($siteSettings['site_logo'] ?? ''));
 ?>
 <!DOCTYPE html>
-<html lang="<?= Http::esc($defaultLang) ?>" data-theme="<?= Http::esc($defaultTheme) ?>">
+<html lang="<?= Http::esc($defaultLang) ?>" data-theme="<?= Http::esc($defaultTheme) ?>"<?= $appEmbed ? ' data-app-embed="1"' : '' ?>>
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />

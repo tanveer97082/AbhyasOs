@@ -34,12 +34,25 @@ function normalizeTheme(raw) {
   return VALID_THEMES.includes(val) ? val : 'light';
 }
 
+const _appEmbed = document.documentElement.dataset.appEmbed === '1';
+const _embedParams = _appEmbed ? new URLSearchParams(window.location.search) : null;
+const _embedLang = _embedParams?.get('lang');
+if (_embedLang === 'hi' || _embedLang === 'en') {
+  medium = _embedLang;
+}
+
 let currentTheme = 'light';
 try {
-  const savedTheme = localStorage.getItem('abhyas_theme');
-  if (savedTheme) {
-    currentTheme = normalizeTheme(savedTheme);
+  const _embedTheme = _embedParams?.get('theme');
+  if (_appEmbed && _embedTheme) {
+    currentTheme = normalizeTheme(_embedTheme);
     document.documentElement.setAttribute('data-theme', currentTheme);
+  } else {
+    const savedTheme = localStorage.getItem('abhyas_theme');
+    if (savedTheme) {
+      currentTheme = normalizeTheme(savedTheme);
+      document.documentElement.setAttribute('data-theme', currentTheme);
+    }
   }
 } catch { /* ignore */ }
 try {

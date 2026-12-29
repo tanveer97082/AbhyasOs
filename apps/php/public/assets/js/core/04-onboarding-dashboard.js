@@ -174,9 +174,10 @@ function initOnboardingAndSwitcher() {
   const isSignedIn = Boolean(currentUser || authToken);
   updateDashWelcome(currentUser?.student_class || profile?.studentClass);
 
+  const isAppEmbed = document.documentElement.dataset.appEmbed === '1';
   if (profile && !isSignedIn) {
     applyClassSelection(profile.studentClass);
-  } else if (!profile && !setupSkipped && !isSignedIn && wizardModal) {
+  } else if (!isAppEmbed && !profile && !setupSkipped && !isSignedIn && wizardModal) {
     wizardModal.hidden = false;
     activateFocusTrap(wizardModal, {
       initialFocus: wizardModal.querySelector('input[name="studentName"]') || skipBtn,

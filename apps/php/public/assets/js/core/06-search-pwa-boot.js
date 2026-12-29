@@ -444,15 +444,18 @@ async function checkTargetedExamPopup() {
 
 // Boot: restore persistent HttpOnly PHP session cookie automatically across page refreshes
 async function bootApp() {
+  const isAppEmbed = document.documentElement.dataset.appEmbed === '1';
   initChrome();
   initNetworkStatusBanner();
   initGlobalSearch();
   applyGlobalLang();
   initOnboardingAndSwitcher();
-  initCookieBanner();
+  if (!isAppEmbed) {
+    initCookieBanner();
+    setTimeout(checkTargetedExamPopup, 1500);
+  }
   ensureUrduFontLoaded();
   registerServiceWorker();
-  setTimeout(checkTargetedExamPopup, 1500);
 
   const page = document.body.dataset.page;
   if (page === 'dashboard') initDashboard();

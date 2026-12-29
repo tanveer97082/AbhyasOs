@@ -2503,12 +2503,14 @@ body.dark-theme .ch-complete-inline {
   overflow-x: auto;
   overflow-y: hidden;
   gap: 6px;
-  padding: 2px 1px 8px;
+  padding: 2px 12px 8px 0;
   margin-bottom: 6px;
   scrollbar-width: none;
   -ms-overflow-style: none;
   -webkit-overflow-scrolling: touch;
   scroll-snap-type: x proximity;
+  mask-image: linear-gradient(to right, #000 92%, transparent 8%);
+  -webkit-mask-image: linear-gradient(to right, #000 92%, transparent 8%);
 }
 .rev-mode-strip::-webkit-scrollbar { display: none; }
 .rev-mode-btn {

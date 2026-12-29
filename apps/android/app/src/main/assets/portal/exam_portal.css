@@ -5251,6 +5251,9 @@ html[data-theme="abhyas-dark"] .sb-live-btn, html[data-theme="amoled"] .sb-live-
 }
 
 /* ==================== ADMIN STUDIO, ROLES, OTP & DEMO BUILDER ==================== */
+.admin-tabs-strip-top { scrollbar-width: none; }
+.admin-tabs-strip-top::-webkit-scrollbar { display: none; }
+.admin-tabs-strip-top .btn { flex-shrink: 0; }
 .admin-tabs-strip {
   display: flex;
   gap: 5px;

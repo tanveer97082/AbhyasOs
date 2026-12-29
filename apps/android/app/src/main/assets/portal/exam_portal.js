@@ -20124,7 +20124,7 @@ ${found}` : found;
           </div>
         </header>
         <div style="display:flex;flex:1;min-height:0;overflow:hidden;flex-direction:column;">
-          <nav aria-label="Admin Navigation" style="display:flex;gap:6px;overflow-x:auto;padding:8px 12px;border-bottom:1px solid var(--border);background:var(--bg-elevated, var(--surface-subtle, var(--bg)));flex-shrink:0;-webkit-overflow-scrolling:touch;">
+          <nav aria-label="Admin Navigation" class="admin-tabs-strip-top" style="display:flex;gap:6px;overflow-x:auto;padding:8px 16px 8px 12px;border-bottom:1px solid var(--border);background:var(--bg-elevated, var(--surface-subtle, var(--bg)));flex-shrink:0;-webkit-overflow-scrolling:touch;">
             <button type="button" class="btn btn-sm ${state.portalAdminTab === "users" ? "btn-primary" : ""}" id="btnAdminTab_users" style="white-space:nowrap;">👥 ${fn.t("Users", "यूज़र्स")} (${users.length})</button>
             <button type="button" class="btn btn-sm ${state.portalAdminTab === "questions" ? "btn-primary" : ""}" id="btnAdminTab_questions" style="white-space:nowrap;">📚 ${fn.t("Questions", "प्रश्न")}</button>
             <button type="button" class="btn btn-sm ${state.portalAdminTab === "notes" ? "btn-primary" : ""}" id="btnAdminTab_notes" style="white-space:nowrap;">📝 ${fn.t("Chapter Notes", "अध्याय नोट्स")}</button>

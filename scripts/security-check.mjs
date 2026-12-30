@@ -273,18 +273,69 @@ function checkPhpAuditTrail() {
     'apps/php/src/Controllers/AdminController.php',
     'apps/php/src/Controllers/CmsController.php',
     'apps/php/src/Controllers/RolesAndSettingsController.php',
-    'apps/php/src/Controllers/V1/AdminApiController.php',
   ]) {
     const c = readText(rel);
-    if (c && !c.includes('use App\\Support\\AuditLogger;') && !c.includes("use App\\Support\\AuditLogger;")) {
+    if (c && !c.includes('use App\\Support\\AuditLogger;')) {
       failures.push(`${rel} must import AuditLogger (centralized audit service).`);
     }
   }
 
-  // V1 AdminApiController builder_save must audit (it writes site_settings).
-  const v1 = readText('apps/php/src/Controllers/V1/AdminApiController.php');
-  if (v1 && !v1.includes("builder.layout_save")) {
-    failures.push('V1 AdminApiController::builder_save must record an audit entry (builder.layout_save).');
+  // V1 AdminApiController + composed traits: every file calling AuditLogger:: must import it,
+  // and builder_save() must enforce settings.save and record builder.layout_save.
+  const v1Rel = 'apps/php/src/Controllers/V1/AdminApiController.php';
+  const v1 = readText(v1Rel);
+  const v1Sources = [];
+  if (v1) {
+    v1Sources.push({ rel: v1Rel, src: v1 });
+    const classStart = v1.indexOf('class AdminApiController');
+    const classBody = classStart === -1 ? '' : v1.slice(classStart);
+    for (const m of classBody.matchAll(/^\s*use\s+(AdminApi[A-Za-z0-9_]+Trait);/mg)) {
+      const traitRel = `apps/php/src/Controllers/V1/${m[1]}.php`;
+      const traitSrc = readText(traitRel);
+      if (traitSrc) {
+        v1Sources.push({ rel: traitRel, src: traitSrc });
+      }
+    }
+    let anyImportsAudit = false;
+    for (const item of v1Sources) {
+      const importsAudit = item.src.includes('use App\\Support\\AuditLogger;');
+      if (importsAudit) anyImportsAudit = true;
+      if (item.src.includes('AuditLogger::') && !importsAudit) {
+        failures.push(`${item.rel} calls AuditLogger:: without importing AuditLogger.`);
+      }
+    }
+    if (!anyImportsAudit) {
+      failures.push(`${v1Rel} (or its composed traits) must import AuditLogger (centralized audit service).`);
+    }
+
+    let builderSaveBody = null;
+    for (const item of v1Sources) {
+      const start = item.src.indexOf('public function builder_save(');
+      if (start === -1) continue;
+      const brace = item.src.indexOf('{', start);
+      if (brace === -1) continue;
+      let depth = 0;
+      let end = -1;
+      for (let i = brace; i < item.src.length; i++) {
+        if (item.src[i] === '{') depth++;
+        else if (item.src[i] === '}') {
+          depth--;
+          if (depth === 0) { end = i; break; }
+        }
+      }
+      builderSaveBody = end === -1 ? '' : item.src.slice(brace + 1, end);
+      break;
+    }
+    if (builderSaveBody === null) {
+      failures.push('V1 AdminApiController::builder_save method not found in controller or composed traits.');
+    } else {
+      if (!/RoleMiddleware::requireCan\('settings\.save'\)/.test(builderSaveBody)) {
+        failures.push("V1 AdminApiController::builder_save must enforce RoleMiddleware::requireCan('settings.save').");
+      }
+      if (!/AuditLogger::record\([\s\S]*?'builder\.layout_save'/.test(builderSaveBody)) {
+        failures.push('V1 AdminApiController::builder_save must record an audit entry (builder.layout_save).');
+      }
+    }
   }
 }
 

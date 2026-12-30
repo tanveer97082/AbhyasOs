@@ -487,7 +487,6 @@ foreach ([
     'AdminController.php',
     'CmsController.php',
     'RolesAndSettingsController.php',
-    'V1/AdminApiController.php',
 ] as $ctrlRel) {
     $ctrlPath = "$phpRoot/src/Controllers/$ctrlRel";
     if (is_file($ctrlPath)) {
@@ -500,14 +499,63 @@ foreach ([
     }
 }
 
-// V1 AdminApiController builder_save must audit (it writes site_settings).
+// V1 AdminApiController + composed traits: every file calling AuditLogger:: must import it,
+// and builder_save() must enforce settings.save and record builder.layout_save.
 $v1File = "$phpRoot/src/Controllers/V1/AdminApiController.php";
 if (is_file($v1File)) {
-    $v1Src = file_get_contents($v1File);
-    if (str_contains($v1Src, 'builder.layout_save')) {
-        ok("V1 AdminApiController::builder_save records builder.layout_save audit entry");
+    $v1Src = (string) file_get_contents($v1File);
+    $v1Sources = ['V1/AdminApiController.php' => $v1Src];
+    $classPos = strpos($v1Src, 'class AdminApiController');
+    $classBody = $classPos === false ? '' : substr($v1Src, $classPos);
+    if (preg_match_all('/^\s*use\s+(AdminApi[A-Za-z0-9_]+Trait);/m', $classBody, $tm)) {
+        foreach ($tm[1] as $traitName) {
+            $traitRel = "V1/{$traitName}.php";
+            $traitFile = "$phpRoot/src/Controllers/{$traitRel}";
+            if (is_file($traitFile)) {
+                $v1Sources[$traitRel] = (string) file_get_contents($traitFile);
+            } else {
+                miss("V1/AdminApiController.php references missing trait {$traitRel}");
+            }
+        }
+    }
+
+    $anyImportsAudit = false;
+    $missingAuditImports = [];
+    foreach ($v1Sources as $rel => $src) {
+        $importsAudit = str_contains($src, 'use App\\Support\\AuditLogger;');
+        if ($importsAudit) {
+            $anyImportsAudit = true;
+        }
+        if (str_contains($src, 'AuditLogger::') && !$importsAudit) {
+            $missingAuditImports[] = $rel;
+        }
+    }
+    if ($anyImportsAudit && $missingAuditImports === []) {
+        ok('V1/AdminApiController.php and composed traits import AuditLogger where used');
     } else {
-        miss("V1 AdminApiController::builder_save must record builder.layout_save audit entry");
+        miss('V1/AdminApiController.php (and composed traits calling AuditLogger::) must import AuditLogger: ' . implode(', ', $missingAuditImports));
+    }
+
+    $builderSaveBody = null;
+    foreach ($v1Sources as $src) {
+        if (str_contains($src, 'public function builder_save(')) {
+            $builderSaveBody = adminMethodBody($src, 'builder_save');
+            break;
+        }
+    }
+    if ($builderSaveBody === null) {
+        miss('V1 AdminApiController::builder_save method not found in controller or composed traits');
+    } else {
+        if (str_contains($builderSaveBody, "RoleMiddleware::requireCan('settings.save')")) {
+            ok("V1 AdminApiController::builder_save enforces RoleMiddleware::requireCan('settings.save')");
+        } else {
+            miss("V1 AdminApiController::builder_save must enforce RoleMiddleware::requireCan('settings.save')");
+        }
+        if (preg_match("/AuditLogger::record\\([\\s\\S]*?'builder\\.layout_save'/", $builderSaveBody) === 1) {
+            ok('V1 AdminApiController::builder_save records builder.layout_save audit entry');
+        } else {
+            miss('V1 AdminApiController::builder_save must record builder.layout_save audit entry');
+        }
     }
 }
 

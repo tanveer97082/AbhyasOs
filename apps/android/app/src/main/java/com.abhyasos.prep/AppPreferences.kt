@@ -1076,4 +1076,39 @@ object AppPreferences {
         }
     }
 
-}
+
+
+    // App Update Scanning
+    internal const val KEY_APP_UPDATE_AVAILABLE = "app_update_available_v1"
+    internal const val KEY_APP_UPDATE_URL = "app_update_url_v1"
+    internal const val KEY_APP_UPDATE_VERSION_CODE = "app_update_version_code_v1"
+    internal const val KEY_APP_UPDATE_LAST_CHECK = "app_update_last_check_v1"
+
+    fun isAppUpdateAvailable(context: Context): Boolean =
+        prefs(context).getBoolean(KEY_APP_UPDATE_AVAILABLE, false)
+
+    fun setAppUpdateAvailable(context: Context, available: Boolean) {
+        prefs(context).edit().putBoolean(KEY_APP_UPDATE_AVAILABLE, available).apply()
+    }
+
+    fun getAppUpdateUrl(context: Context): String =
+        prefs(context).getString(KEY_APP_UPDATE_URL, "").orEmpty()
+
+    fun setAppUpdateUrl(context: Context, url: String) {
+        prefs(context).edit().putString(KEY_APP_UPDATE_URL, url.trim()).apply()
+    }
+
+    fun getAppUpdateVersionCode(context: Context): Int =
+        prefs(context).getInt(KEY_APP_UPDATE_VERSION_CODE, 0)
+
+    fun setAppUpdateVersionCode(context: Context, versionCode: Int) {
+        prefs(context).edit().putInt(KEY_APP_UPDATE_VERSION_CODE, versionCode).apply()
+    }
+
+    fun getAppUpdateLastCheck(context: Context): Long =
+        prefs(context).getLong(KEY_APP_UPDATE_LAST_CHECK, 0L)
+
+    fun setAppUpdateLastCheck(context: Context, timestamp: Long) {
+    }
+    
+    }

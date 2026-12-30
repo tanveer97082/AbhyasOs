@@ -61,6 +61,18 @@ if (fs.existsSync(portalSrcJsDir)) {
   }
   console.log(`[verify] portal-src JS syntax checks passed (${portalModules.length} files)`);
 }
+const portalPyqDir = path.join(ROOT, 'apps', 'android', 'app', 'src', 'main', 'assets', 'portal', 'data', 'pyq');
+if (fs.existsSync(portalPyqDir)) {
+  const pyqFiles = fs.readdirSync(portalPyqDir).filter((n) => n.endsWith('.json')).sort();
+  for (const f of pyqFiles) {
+    const parsed = JSON.parse(fs.readFileSync(path.join(portalPyqDir, f), 'utf8'));
+    if (!Array.isArray(parsed) || parsed.length === 0) {
+      console.error(`[verify] FAILED: invalid PYQ JSON payload in portal/data/pyq/${f}`);
+      process.exit(1);
+    }
+  }
+  console.log(`[verify] portal lazy PYQ JSON checks passed (${pyqFiles.length} files)`);
+}
 const hasPhp = spawnSync('php', ['-v'], { stdio: 'ignore' }).status === 0;
 if (hasPhp) {
   const phpVerify = spawnSync('php', ['scripts/verify-php-data.php'], { cwd: ROOT, stdio: 'inherit' });

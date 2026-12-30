@@ -67,22 +67,7 @@
         r("Perimeter vs Area", "Perimeter बनाम Area", "Perimeter is the boundary length; area is the space inside.", "Perimeter सीमा की लंबाई है; area अंदर का स्थान है।")
       ],
       pyq: JNVST_SET_A,
-      pyqSets: [
-        {
-          titleEn: "JNVST Set B (complete paper)",
-          titleHi: "JNVST सेट B (पूरा प्रश्नपत्र)",
-          noteEn: "Full pattern: Mental Ability 40 + Arithmetic 20 + Language 20. Official model papers: navodaya.gov.in → JNVST → Sample Papers.",
-          noteHi: "पूरा पैटर्न: मानसिक योग्यता 40 + अंकगणित 20 + भाषा 20। आधिकारिक मॉडल पेपर: navodaya.gov.in → JNVST → Sample Papers।",
-          questions: JNVST_SET_B
-        },
-        {
-          titleEn: "JNVST Class 9 Lateral Entry (complete paper)",
-          titleHi: "JNVST कक्षा 9 लेटरल एंट्री (पूरा प्रश्नपत्र)",
-          noteEn: "Official LEST pattern: 100 questions / 100 marks / 2.5 h, Class-8 level — English 15, Hindi 15, Maths 35, General Science 35. Merit = Maths + Science + better language.",
-          noteHi: "आधिकारिक LEST पैटर्न: 100 प्रश्न / 100 अंक / 2.5 घंटे, कक्षा-8 स्तर — English 15, Hindi 15, Maths 35, General Science 35। मेरिट = Maths + Science + बेहतर भाषा।",
-          questions: JNVST_SET_9
-        }
-      ]
+      hasLazyPyqSets: true
     },
     {
       trackId: "sainik_school",
@@ -856,6 +841,19 @@
       ]
     }
   ];
+  const LAZY_PYQ_TRACK_IDS = new Set([
+    "navodaya_jnvst",
+    "sainik_school",
+    "rms_cet",
+    "nmms_scholarship",
+    "junior_olympiads",
+    "ioqm_imo",
+    "simultala",
+    "amu_entrance",
+    "jmi_entrance",
+    "emrs_selection",
+    "private_school_olympiads"
+  ]);
   for (const pack of EXAM_TRACK_PACKS) {
-    if (!pack.pyqSets && UNDER10_PYQ_SETS[pack.trackId]) pack.pyqSets = UNDER10_PYQ_SETS[pack.trackId];
+    if (LAZY_PYQ_TRACK_IDS.has(pack.trackId)) pack.hasLazyPyqSets = true;
   }

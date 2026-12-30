@@ -292,6 +292,8 @@ val verifyBundledWebAssets by tasks.registering {
             "exam_portal.html",
             "portal/exam_portal.css",
             "portal/exam_portal.js",
+            "portal/data/pyq/navodaya_jnvst.json",
+            "portal/data/pyq/nmms_scholarship.json",
             "fonts/NotoNastaliqUrdu.woff2",
             "notes_data/subjects_index.json"
         )

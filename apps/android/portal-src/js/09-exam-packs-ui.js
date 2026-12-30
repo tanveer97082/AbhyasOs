@@ -333,15 +333,12 @@
     }).join("");
     const pyqHtml = pack.pyq.map((item, i) => questionHtml(item, isEn, i)).join("");
     const testHtml = pack.pyq.map((item, i) => questionHtml(item, isEn, i)).join("");
-    const pyqSetsHtml = (pack.pyqSets || []).map((set, si) => {
-      const note = isEn ? set.noteEn : set.noteHi || set.noteEn;
-      return `<h4 class="ep-h4">${esc(isEn ? set.titleEn : set.titleHi)}</h4>
-    ${note ? `<p class="ep-note">${esc(note)}</p>` : ""}
-    <div data-ep-quiz="pyq-set-${si + 1}">
-      <div class="ep-score" data-ep-score>0 / ${set.questions.length} · ${isEn ? "Attempted: 0" : "प्रयास: 0"}</div>
-      ${set.questions.map((item, i) => questionHtml(item, isEn, i)).join("")}
-    </div>`;
-    }).join("");
+    const cachedSets = epPyqSetsCache.get(pack.trackId);
+    const pyqSetsHtml = pack.hasLazyPyqSets
+      ? cachedSets
+        ? `<div data-ep-pyq-sets="${esc(pack.trackId)}" data-ep-pyq-lang="${isEn ? "en" : "hi"}" data-ep-pyq-state="loaded">${renderPyqSetsHtml(cachedSets, isEn)}</div>`
+        : `<div data-ep-pyq-sets="${esc(pack.trackId)}" data-ep-pyq-lang="${isEn ? "en" : "hi"}" data-ep-pyq-state="idle"><p class="ep-note">${isEn ? "Full practice paper sets load automatically when you open this tab." : "इस टैब को खोलने पर पूरे अभ्यास प्रश्नपत्र सेट अपने-आप लोड होंगे।"}</p></div>`
+      : renderPyqSetsHtml(pack.pyqSets || [], isEn);
     const revisionHtml = pack.revision.map(
       (card) => `<div class="ep-revcard"><b>${esc(isEn ? card.titleEn : card.titleHi)}</b><span>${esc(isEn ? card.factEn : card.factHi)}</span></div>`
     ).join("");
@@ -451,37 +448,45 @@
       resultEl.classList.add("ep-show");
     }
   }
-  function bindExamPackCardControls(doc, callbacks) {
-    doc.querySelectorAll("[data-ep-select]").forEach((sel) => {
-      sel.addEventListener("change", () => {
-        if (callbacks.onTrackChange && sel.value) callbacks.onTrackChange(sel.value);
+  const epPyqSetsCache = new Map();
+  const epPyqSetsInflight = new Map();
+  function renderPyqSetsHtml(sets, isEn) {
+    return (sets || []).map((set, si) => {
+      const note = isEn ? set.noteEn : set.noteHi || set.noteEn;
+      return `<h4 class="ep-h4">${esc(isEn ? set.titleEn : set.titleHi)}</h4>
+    ${note ? `<p class="ep-note">${esc(note)}</p>` : ""}
+    <div data-ep-quiz="pyq-set-${si + 1}">
+      <div class="ep-score" data-ep-score>0 / ${set.questions.length} · ${isEn ? "Attempted: 0" : "प्रयास: 0"}</div>
+      ${set.questions.map((item, i) => questionHtml(item, isEn, i)).join("")}
+    </div>`;
+    }).join("");
+  }
+  function loadExamPackPyqSets(trackId) {
+    if (!trackId) return Promise.resolve([]);
+    if (epPyqSetsCache.has(trackId)) return Promise.resolve(epPyqSetsCache.get(trackId));
+    if (epPyqSetsInflight.has(trackId)) return epPyqSetsInflight.get(trackId);
+    const req = fetch(`./portal/data/pyq/${encodeURIComponent(trackId)}.json`)
+      .then((res) => {
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        return res.json();
+      })
+      .then((sets) => {
+        if (!Array.isArray(sets)) throw new Error("Invalid PYQ payload");
+        epPyqSetsCache.set(trackId, sets);
+        epPyqSetsInflight.delete(trackId);
+        return sets;
+      })
+      .catch((err) => {
+        epPyqSetsInflight.delete(trackId);
+        throw err;
       });
-    });
-    doc.querySelectorAll("[data-ep-tab]").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        const card = btn.closest(".ep-card");
-        if (!card) return;
-        const target = btn.dataset.epTab;
-        card.querySelectorAll("[data-ep-tab]").forEach((b) => b.classList.toggle("ep-active", b === btn));
-        card.querySelectorAll("[data-ep-panel]").forEach((panel) => {
-          panel.classList.toggle("ep-hidden", panel.dataset.epPanel !== target);
-        });
-      });
-    });
-    doc.querySelectorAll("[data-pyq-toggle]").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        const wrap = btn.closest("[data-pyq-wrap]");
-        if (!wrap) return;
-        toggleExtraSyllabusBlocks(wrap, btn, "[data-syllabus-extra]");
-      });
-    });
-    doc.querySelectorAll("[data-ep-open-tab]").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        const tab = btn.dataset.epOpenTab;
-        if (tab === "notes" || tab === "revision" || tab === "tests") callbacks.onOpenTab?.(tab);
-      });
-    });
-    doc.querySelectorAll("[data-ep-opt]").forEach((btn) => {
+    epPyqSetsInflight.set(trackId, req);
+    return req;
+  }
+  function bindEpOptionButtons(rootEl) {
+    rootEl.querySelectorAll("[data-ep-opt]").forEach((btn) => {
+      if (btn.dataset.epBound === "1") return;
+      btn.dataset.epBound = "1";
       btn.addEventListener("click", () => {
         const qEl = btn.closest("[data-ep-question]");
         const quizEl = btn.closest("[data-ep-quiz]");
@@ -505,6 +510,63 @@
         }
       });
     });
+  }
+  function ensureExamPackPyqSetsLoaded(card) {
+    const slot = card?.querySelector("[data-ep-pyq-sets]");
+    if (!slot) return;
+    const state = slot.dataset.epPyqState;
+    if (state === "loaded" || state === "loading") return;
+    const trackId = slot.dataset.epPyqSets || "";
+    const isEn = slot.dataset.epPyqLang === "en";
+    slot.dataset.epPyqState = "loading";
+    slot.innerHTML = `<p class="ep-note">${isEn ? "Loading full practice paper sets..." : "पूरे अभ्यास प्रश्नपत्र सेट लोड हो रहे हैं..."}</p>`;
+    loadExamPackPyqSets(trackId)
+      .then((sets) => {
+        if (!slot.isConnected) return;
+        slot.dataset.epPyqState = "loaded";
+        slot.innerHTML = renderPyqSetsHtml(sets, isEn);
+        bindEpOptionButtons(slot);
+      })
+      .catch(() => {
+        if (!slot.isConnected) return;
+        slot.dataset.epPyqState = "error";
+        slot.innerHTML = `<p class="ep-note">${isEn ? "Could not load full paper sets." : "पूरे प्रश्नपत्र सेट लोड नहीं हो सके।"} <button type="button" class="ep-openbtn" data-ep-pyq-retry>${isEn ? "Retry" : "फिर कोशिश करें"}</button></p>`;
+        const retryBtn = slot.querySelector("[data-ep-pyq-retry]");
+        if (retryBtn) retryBtn.addEventListener("click", () => ensureExamPackPyqSetsLoaded(card));
+      });
+  }
+  function bindExamPackCardControls(doc, callbacks) {
+    doc.querySelectorAll("[data-ep-select]").forEach((sel) => {
+      sel.addEventListener("change", () => {
+        if (callbacks.onTrackChange && sel.value) callbacks.onTrackChange(sel.value);
+      });
+    });
+    doc.querySelectorAll("[data-ep-tab]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const card = btn.closest(".ep-card");
+        if (!card) return;
+        const target = btn.dataset.epTab;
+        card.querySelectorAll("[data-ep-tab]").forEach((b) => b.classList.toggle("ep-active", b === btn));
+        card.querySelectorAll("[data-ep-panel]").forEach((panel) => {
+          panel.classList.toggle("ep-hidden", panel.dataset.epPanel !== target);
+        });
+        if (target === "pyq") ensureExamPackPyqSetsLoaded(card);
+      });
+    });
+    doc.querySelectorAll("[data-pyq-toggle]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const wrap = btn.closest("[data-pyq-wrap]");
+        if (!wrap) return;
+        toggleExtraSyllabusBlocks(wrap, btn, "[data-syllabus-extra]");
+      });
+    });
+    doc.querySelectorAll("[data-ep-open-tab]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const tab = btn.dataset.epOpenTab;
+        if (tab === "notes" || tab === "revision" || tab === "tests") callbacks.onOpenTab?.(tab);
+      });
+    });
+    bindEpOptionButtons(doc);
     doc.querySelectorAll("[data-ep-start-test]").forEach((btn) => {
       btn.addEventListener("click", () => {
         const card = btn.closest(".ep-card");

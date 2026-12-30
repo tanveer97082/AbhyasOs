@@ -212,6 +212,60 @@ function checkTrackedSecrets() {
   }
 }
 
+function readControllerSources(ctrlRel, shortClass) {
+  const src = readText(ctrlRel);
+  if (!src) return [];
+  const sources = [{ rel: ctrlRel, src }];
+  const dirRel = path.posix.dirname(ctrlRel);
+  const classStart = src.indexOf(`class ${shortClass}`);
+  const classBody = classStart === -1 ? '' : src.slice(classStart);
+  for (const m of classBody.matchAll(/^\s*use\s+([A-Za-z0-9_]+Trait);/mg)) {
+    const traitRel = `${dirRel}/${m[1]}.php`;
+    const traitSrc = readText(traitRel);
+    if (traitSrc) {
+      sources.push({ rel: traitRel, src: traitSrc });
+    }
+  }
+  return sources;
+}
+
+function findMethodBody(sources, methodName) {
+  for (const item of sources) {
+    const start = item.src.indexOf(`public function ${methodName}(`);
+    if (start === -1) continue;
+    const brace = item.src.indexOf('{', start);
+    if (brace === -1) continue;
+    let depth = 0;
+    let end = -1;
+    for (let i = brace; i < item.src.length; i++) {
+      if (item.src[i] === '{') depth++;
+      else if (item.src[i] === '}') {
+        depth--;
+        if (depth === 0) { end = i; break; }
+      }
+    }
+    return end === -1 ? '' : item.src.slice(brace + 1, end);
+  }
+  return null;
+}
+
+function checkAuditImportAcrossSources(ctrlRel, shortClass) {
+  const sources = readControllerSources(ctrlRel, shortClass);
+  if (sources.length === 0) return [];
+  let anyImportsAudit = false;
+  for (const item of sources) {
+    const importsAudit = item.src.includes('use App\\Support\\AuditLogger;');
+    if (importsAudit) anyImportsAudit = true;
+    if (item.src.includes('AuditLogger::') && !importsAudit) {
+      failures.push(`${item.rel} calls AuditLogger:: without importing AuditLogger.`);
+    }
+  }
+  if (!anyImportsAudit) {
+    failures.push(`${ctrlRel} (or its composed traits) must import AuditLogger (centralized audit service).`);
+  }
+  return sources;
+}
+
 function checkPhpAuditTrail() {
   const auditLogger = readText('apps/php/src/Support/AuditLogger.php');
   if (!auditLogger) {
@@ -270,7 +324,6 @@ function checkPhpAuditTrail() {
 
   // Every admin mutation controller must import AuditLogger.
   for (const rel of [
-    'apps/php/src/Controllers/AdminController.php',
     'apps/php/src/Controllers/CmsController.php',
     'apps/php/src/Controllers/RolesAndSettingsController.php',
   ]) {
@@ -280,52 +333,15 @@ function checkPhpAuditTrail() {
     }
   }
 
+  // AdminController + composed traits: every file calling AuditLogger:: must import it.
+  checkAuditImportAcrossSources('apps/php/src/Controllers/AdminController.php', 'AdminController');
+
   // V1 AdminApiController + composed traits: every file calling AuditLogger:: must import it,
   // and builder_save() must enforce settings.save and record builder.layout_save.
   const v1Rel = 'apps/php/src/Controllers/V1/AdminApiController.php';
-  const v1 = readText(v1Rel);
-  const v1Sources = [];
-  if (v1) {
-    v1Sources.push({ rel: v1Rel, src: v1 });
-    const classStart = v1.indexOf('class AdminApiController');
-    const classBody = classStart === -1 ? '' : v1.slice(classStart);
-    for (const m of classBody.matchAll(/^\s*use\s+(AdminApi[A-Za-z0-9_]+Trait);/mg)) {
-      const traitRel = `apps/php/src/Controllers/V1/${m[1]}.php`;
-      const traitSrc = readText(traitRel);
-      if (traitSrc) {
-        v1Sources.push({ rel: traitRel, src: traitSrc });
-      }
-    }
-    let anyImportsAudit = false;
-    for (const item of v1Sources) {
-      const importsAudit = item.src.includes('use App\\Support\\AuditLogger;');
-      if (importsAudit) anyImportsAudit = true;
-      if (item.src.includes('AuditLogger::') && !importsAudit) {
-        failures.push(`${item.rel} calls AuditLogger:: without importing AuditLogger.`);
-      }
-    }
-    if (!anyImportsAudit) {
-      failures.push(`${v1Rel} (or its composed traits) must import AuditLogger (centralized audit service).`);
-    }
-
-    let builderSaveBody = null;
-    for (const item of v1Sources) {
-      const start = item.src.indexOf('public function builder_save(');
-      if (start === -1) continue;
-      const brace = item.src.indexOf('{', start);
-      if (brace === -1) continue;
-      let depth = 0;
-      let end = -1;
-      for (let i = brace; i < item.src.length; i++) {
-        if (item.src[i] === '{') depth++;
-        else if (item.src[i] === '}') {
-          depth--;
-          if (depth === 0) { end = i; break; }
-        }
-      }
-      builderSaveBody = end === -1 ? '' : item.src.slice(brace + 1, end);
-      break;
-    }
+  const v1Sources = checkAuditImportAcrossSources(v1Rel, 'AdminApiController');
+  if (v1Sources.length > 0) {
+    const builderSaveBody = findMethodBody(v1Sources, 'builder_save');
     if (builderSaveBody === null) {
       failures.push('V1 AdminApiController::builder_save method not found in controller or composed traits.');
     } else {
@@ -430,13 +446,14 @@ function checkPhpUploadAndOutputSafety() {
     }
   }
 
-  // AdminController feed URLs: use UrlValidator::http, not inline parse_url scheme check.
+  // AdminController (+ composed traits) feed URLs: use UrlValidator::http, not inline parse_url scheme check.
   if (contents['apps/php/src/Controllers/AdminController.php']) {
-    const c = contents['apps/php/src/Controllers/AdminController.php'];
-    if (!c.includes('UrlValidator::http')) {
+    const adminSources = readControllerSources('apps/php/src/Controllers/AdminController.php', 'AdminController');
+    const combined = adminSources.map((s) => s.src).join('\n');
+    if (!combined.includes('UrlValidator::http')) {
       failures.push('AdminController feed URLs must use UrlValidator::http');
     }
-    if (/parse_url\(\$urlRaw, PHP_URL_SCHEME\)/.test(c)) {
+    if (/parse_url\(\$urlRaw, PHP_URL_SCHEME\)/.test(combined)) {
       failures.push('AdminController must not validate feed URLs with inline parse_url');
     }
   }
@@ -552,19 +569,10 @@ function checkAdminIsolation() {
     const methodName = m[4];
     const shortClass = m[3].split('\\').pop();
     const ctrlRel = `apps/php/src/Controllers/${shortClass}.php`;
-    const src = readText(ctrlRel);
-    if (!src) continue;
-    const start = src.indexOf(`public function ${methodName}(`);
-    if (start === -1) continue;
-    const brace = src.indexOf('{', start);
-    if (brace === -1) continue;
-    let depth = 0;
-    let end = -1;
-    for (let i = brace; i < src.length; i++) {
-      if (src[i] === '{') depth++;
-      else if (src[i] === '}') { depth--; if (depth === 0) { end = i; break; } }
-    }
-    const body = end === -1 ? '' : src.slice(brace + 1, end);
+    const sources = readControllerSources(ctrlRel, shortClass);
+    if (sources.length === 0) continue;
+    const body = findMethodBody(sources, methodName);
+    if (body === null) continue;
     const hasRequireCan = /RoleMiddleware::requireCan\(|RoleMiddleware::requireSuperAdmin\(|RoleMiddleware::requireStaff\(|AuthMiddleware::requireAdmin\(/.test(body);
     const hasRequireAuth = /AuthMiddleware::requireAuth\(/.test(body);
     // Every /api/admin/* route must authenticate and authorize server-side. AiController (/api/admin/ai/*)

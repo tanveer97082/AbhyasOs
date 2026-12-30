@@ -405,9 +405,41 @@ if (str_contains($indexSrc, 'str_starts_with($path, \'/uploads/\'') && str_conta
     miss("index.php must serve /uploads/* with nosniff + Content-Disposition attachment");
 }
 
-// AdminController must use UrlValidator for feed URLs.
-$adminSrc = file_get_contents("$phpRoot/src/Controllers/AdminController.php");
-if (str_contains($adminSrc, 'UrlValidator::http') && !str_contains($adminSrc, 'parse_url($urlRaw, PHP_URL_SCHEME)')) {
+/**
+ * Loads a controller source together with any composed `use ...Trait;` files in the same directory.
+ *
+ * @return array<string, string>
+ */
+function loadControllerSources(string $ctrlFile, string $shortClass, string $labelPrefix = ''): array
+{
+    if (!is_file($ctrlFile)) {
+        return [];
+    }
+    $src = (string) file_get_contents($ctrlFile);
+    $label = $labelPrefix !== '' ? $labelPrefix : basename($ctrlFile);
+    $sources = [$label => $src];
+    $dir = dirname($ctrlFile);
+    $dirPrefix = str_contains($label, '/') ? dirname($label) . '/' : '';
+    $classPos = strpos($src, "class {$shortClass}");
+    $classBody = $classPos === false ? '' : substr($src, $classPos);
+    if (preg_match_all('/^\s*use\s+([A-Za-z0-9_]+Trait);/m', $classBody, $tm)) {
+        foreach ($tm[1] as $traitName) {
+            $traitRel = "{$dirPrefix}{$traitName}.php";
+            $traitFile = "{$dir}/{$traitName}.php";
+            if (is_file($traitFile)) {
+                $sources[$traitRel] = (string) file_get_contents($traitFile);
+            } else {
+                miss("{$label} references missing trait {$traitRel}");
+            }
+        }
+    }
+    return $sources;
+}
+
+// AdminController (+ composed traits) must use UrlValidator for feed URLs.
+$adminSources = loadControllerSources("$phpRoot/src/Controllers/AdminController.php", 'AdminController', 'AdminController.php');
+$adminCombined = implode("\n", $adminSources);
+if (str_contains($adminCombined, 'UrlValidator::http') && !str_contains($adminCombined, 'parse_url($urlRaw, PHP_URL_SCHEME)')) {
     ok("AdminController feed URLs use UrlValidator::http");
 } else {
     miss("AdminController feed URLs must use UrlValidator::http");
@@ -484,7 +516,6 @@ if (is_file($auditLoggerFile)) {
 
 // Every admin mutation controller must import AuditLogger.
 foreach ([
-    'AdminController.php',
     'CmsController.php',
     'RolesAndSettingsController.php',
 ] as $ctrlRel) {
@@ -499,25 +530,31 @@ foreach ([
     }
 }
 
+// AdminController + composed traits: every file calling AuditLogger:: must import it.
+if ($adminSources !== []) {
+    $anyAdminAudit = false;
+    $missingAdminAudit = [];
+    foreach ($adminSources as $rel => $src) {
+        $importsAudit = str_contains($src, 'use App\\Support\\AuditLogger;');
+        if ($importsAudit) {
+            $anyAdminAudit = true;
+        }
+        if (str_contains($src, 'AuditLogger::') && !$importsAudit) {
+            $missingAdminAudit[] = $rel;
+        }
+    }
+    if ($anyAdminAudit && $missingAdminAudit === []) {
+        ok('AdminController.php and composed traits import AuditLogger where used');
+    } else {
+        miss('AdminController.php (and composed traits calling AuditLogger::) must import AuditLogger: ' . implode(', ', $missingAdminAudit));
+    }
+}
+
 // V1 AdminApiController + composed traits: every file calling AuditLogger:: must import it,
 // and builder_save() must enforce settings.save and record builder.layout_save.
 $v1File = "$phpRoot/src/Controllers/V1/AdminApiController.php";
 if (is_file($v1File)) {
-    $v1Src = (string) file_get_contents($v1File);
-    $v1Sources = ['V1/AdminApiController.php' => $v1Src];
-    $classPos = strpos($v1Src, 'class AdminApiController');
-    $classBody = $classPos === false ? '' : substr($v1Src, $classPos);
-    if (preg_match_all('/^\s*use\s+(AdminApi[A-Za-z0-9_]+Trait);/m', $classBody, $tm)) {
-        foreach ($tm[1] as $traitName) {
-            $traitRel = "V1/{$traitName}.php";
-            $traitFile = "$phpRoot/src/Controllers/{$traitRel}";
-            if (is_file($traitFile)) {
-                $v1Sources[$traitRel] = (string) file_get_contents($traitFile);
-            } else {
-                miss("V1/AdminApiController.php references missing trait {$traitRel}");
-            }
-        }
-    }
+    $v1Sources = loadControllerSources($v1File, 'AdminApiController', 'V1/AdminApiController.php');
 
     $anyImportsAudit = false;
     $missingAuditImports = [];
@@ -671,8 +708,14 @@ if ($routeLines === []) {
             miss("Controller file missing for {$classFull} ({$path})");
             continue;
         }
-        $ctrlSrc = file_get_contents($ctrlFile);
-        $body = adminMethodBody($ctrlSrc, $method);
+        $ctrlSources = loadControllerSources($ctrlFile, $shortClass, "{$shortClass}.php");
+        $body = '';
+        foreach ($ctrlSources as $src) {
+            if (str_contains($src, "public function {$method}(")) {
+                $body = adminMethodBody($src, $method);
+                break;
+            }
+        }
         $gated = preg_match(
             '/RoleMiddleware::requireCan\(|RoleMiddleware::requireSuperAdmin\(|RoleMiddleware::requireStaff\(|AuthMiddleware::requireAdmin\(|AuthMiddleware::requireAuth\(/',
             $body

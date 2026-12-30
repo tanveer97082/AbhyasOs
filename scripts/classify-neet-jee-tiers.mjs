@@ -90,32 +90,57 @@ function repScore(q) {
   return score;
 }
 
-const files = fs
-  .readdirSync(bankDir)
-  .filter((f) => f.endsWith('.json'))
-  .sort();
+function discoverPacks(dir) {
+  const entries = fs.readdirSync(dir, { withFileTypes: true }).sort((a, b) => a.name.localeCompare(b.name));
+  const packs = [];
+  for (const e of entries) {
+    if (e.isFile() && e.name.endsWith('.json')) {
+      packs.push({ packId: e.name.replace(/\.json$/, ''), filePaths: [path.join(dir, e.name)] });
+    } else if (e.isDirectory()) {
+      const subDir = path.join(dir, e.name);
+      const subFiles = fs
+        .readdirSync(subDir)
+        .filter((f) => f.endsWith('.json') && f !== 'index.json')
+        .sort()
+        .map((f) => path.join(subDir, f));
+      if (subFiles.length > 0) {
+        packs.push({ packId: e.name, filePaths: subFiles });
+      }
+    }
+  }
+  return packs;
+}
 
-if (files.length === 0) {
-  console.error(`[classify-neet-jee-tiers] ERROR: no JSON files in ${bankDir}`);
+const packs = discoverPacks(bankDir);
+
+if (packs.length === 0) {
+  console.error(`[classify-neet-jee-tiers] ERROR: no JSON packs found in ${bankDir}`);
   process.exit(1);
 }
 
 const grand = { total: 0, clustersGt1: 0, inClustersGt1: 0, high_yield: 0, core: 0, drill: 0 };
 
-for (const file of files) {
-  const fullPath = path.join(bankDir, file);
-  const rawText = fs.readFileSync(fullPath, 'utf8');
-  const data = JSON.parse(rawText);
-  const mcqs = Array.isArray(data.mcqs) ? data.mcqs : [];
-
-  const clusters = new Map();
-  mcqs.forEach((q, idx) => {
-    const prefix = normalizeStemPrefix(q);
-    if (!clusters.has(prefix)) clusters.set(prefix, []);
-    clusters.get(prefix).push({ q, idx });
+for (const pack of packs) {
+  const loadedFiles = pack.filePaths.map((fullPath) => {
+    const rawText = fs.readFileSync(fullPath, 'utf8');
+    const data = JSON.parse(rawText);
+    return { fullPath, rawText, data, mcqs: Array.isArray(data.mcqs) ? data.mcqs : [] };
   });
 
-  const fileCounts = { total: mcqs.length, clustersGt1: 0, inClustersGt1: 0, high_yield: 0, core: 0, drill: 0 };
+  // Cluster across ALL chapters in the pack so cross-chapter duplicates match legacy flat-file behavior.
+  const clusters = new Map();
+  let globalIdx = 0;
+  let totalMcqs = 0;
+  for (const lf of loadedFiles) {
+    for (const q of lf.mcqs) {
+      const prefix = normalizeStemPrefix(q);
+      if (!clusters.has(prefix)) clusters.set(prefix, []);
+      clusters.get(prefix).push({ q, idx: globalIdx++ });
+      totalMcqs += 1;
+    }
+  }
+
+  const fileCounts = { total: totalMcqs, clustersGt1: 0, inClustersGt1: 0, high_yield: 0, core: 0, drill: 0 };
 
   for (const [prefix, members] of clusters.entries()) {
     const clusterSize = members.length;
@@ -157,10 +182,11 @@ for (const file of files) {
   }
 
   if (!dryRun) {
-    // Preserve compact single-line or pretty style? Keep standard JSON.stringify(data) matching existing files
-    const usesNewlines = rawText.slice(0, 200).includes('\n');
-    const serialized = usesNewlines ? `${JSON.stringify(data, null, 2)}\n` : JSON.stringify(data);
-    fs.writeFileSync(fullPath, serialized, 'utf8');
+    for (const lf of loadedFiles) {
+      const usesNewlines = lf.rawText.slice(0, 200).includes('\n');
+      const serialized = usesNewlines ? `${JSON.stringify(lf.data, null, 2)}\n` : JSON.stringify(lf.data);
+      fs.writeFileSync(lf.fullPath, serialized, 'utf8');
+    }
   }
 
   grand.total += fileCounts.total;
@@ -171,11 +197,11 @@ for (const file of files) {
   grand.drill += fileCounts.drill;
 
   console.log(
-    `${file.padEnd(23)} total=${String(fileCounts.total).padStart(4)}  clusters>1=${String(fileCounts.clustersGt1).padStart(3)}  inClusters=${String(fileCounts.inClustersGt1).padStart(4)}  high_yield=${String(fileCounts.high_yield).padStart(4)}  core=${String(fileCounts.core).padStart(4)}  drill=${String(fileCounts.drill).padStart(4)}`,
+    `${pack.packId.padEnd(23)} files=${String(loadedFiles.length).padStart(2)}  total=${String(fileCounts.total).padStart(4)}  clusters>1=${String(fileCounts.clustersGt1).padStart(3)}  inClusters=${String(fileCounts.inClustersGt1).padStart(4)}  high_yield=${String(fileCounts.high_yield).padStart(4)}  core=${String(fileCounts.core).padStart(4)}  drill=${String(fileCounts.drill).padStart(4)}`,
   );
 }
 
 console.log(
   `TOTAL`.padEnd(23) +
-    ` total=${String(grand.total).padStart(4)}  clusters>1=${String(grand.clustersGt1).padStart(3)}  inClusters=${String(grand.inClustersGt1).padStart(4)}  high_yield=${String(grand.high_yield).padStart(4)}  core=${String(grand.core).padStart(4)}  drill=${String(grand.drill).padStart(4)}`,
+    `            total=${String(grand.total).padStart(4)}  clusters>1=${String(grand.clustersGt1).padStart(3)}  inClusters=${String(grand.inClustersGt1).padStart(4)}  high_yield=${String(grand.high_yield).padStart(4)}  core=${String(grand.core).padStart(4)}  drill=${String(grand.drill).padStart(4)}`,
 );

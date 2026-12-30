@@ -316,19 +316,29 @@ for (const rel of jsonFiles) {
     thinPractice.push({ file: rel, mcqs: mcqs.length, shortQuestions: sqs.length, longQuestions: lqs.length, total: mcqs.length + sqs.length + lqs.length });
   }
   if (top === 'neet_jee_bank' && kind === 'bank') {
-    const local = new Map();
+    const segs = rel.split('/');
+    // Aggregate chapter-split packs (`neet_jee_bank/<packId>/ch-N.json`) under their pack key.
+    const packKey = segs.length >= 3 ? `${segs[0]}/${segs[1]}.json` : rel;
+    if (!neetPerFile[packKey]) {
+      neetPerFile[packKey] = { mcqs: 0, local: new Map() };
+    }
+    const bucket = neetPerFile[packKey];
+    bucket.mcqs += mcqs.length;
     for (const q of mcqs) {
       const prefix = qText(q).trim().slice(0, 120);
       neetStems.set(prefix, (neetStems.get(prefix) || 0) + 1);
-      local.set(prefix, (local.get(prefix) || 0) + 1);
+      bucket.local.set(prefix, (bucket.local.get(prefix) || 0) + 1);
     }
-    const inClusters = [...local.values()].filter((v) => v > 1);
-    neetPerFile[rel] = {
-      mcqs: mcqs.length,
-      duplicateClusters: inClusters.length,
-      questionsInDuplicateClusters: inClusters.reduce((a, b) => a + b, 0),
-    };
   }
+}
+
+for (const [k, bucket] of Object.entries(neetPerFile)) {
+  const inClusters = [...bucket.local.values()].filter((v) => v > 1);
+  neetPerFile[k] = {
+    mcqs: bucket.mcqs,
+    duplicateClusters: inClusters.length,
+    questionsInDuplicateClusters: inClusters.reduce((a, b) => a + b, 0),
+  };
 }
 
 // Load baseline BEFORE writing --out (self-comparison via default out must work).

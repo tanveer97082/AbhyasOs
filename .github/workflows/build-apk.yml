@@ -33,6 +33,15 @@ jobs:
             npm install --no-audit --no-fund
           fi
           npm run test:portal
+          for f in apps/android/portal-src/js/*.js; do
+            node --check "$f"
+          done
+          npm run build:portal
+          if ! git diff --exit-code -- apps/android/app/src/main/assets/portal/exam_portal.js apps/android/app/src/main/assets/portal/exam_portal.css; then
+            echo "::error::apps/android portal assets are stale. Run 'npm run build:portal' and commit updated outputs."
+            git diff --stat -- apps/android/app/src/main/assets/portal/exam_portal.js apps/android/app/src/main/assets/portal/exam_portal.css
+            exit 1
+          fi
           npm run security:check
           node scripts/check-kotlin-hygiene.mjs
           npm audit --omit=dev --audit-level=high || echo "::warning::npm audit found high/critical advisories."

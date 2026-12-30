@@ -46,6 +46,21 @@ if (fs.existsSync(phpJsDir)) {
   }
   console.log(`[verify] php JS syntax checks passed (${jsTargets.length} files)`);
 }
+
+// Android portal modular source checks (syntax + generated bundle parity without mutating disk)
+const portalSrcJsDir = path.join(ROOT, 'apps', 'android', 'portal-src', 'js');
+if (fs.existsSync(portalSrcJsDir)) {
+  const portalModules = fs.readdirSync(portalSrcJsDir).filter((n) => n.endsWith('.js')).sort();
+  for (const f of portalModules) {
+    const target = path.join(portalSrcJsDir, f);
+    const chk = spawnSync(process.execPath, ['--check', target], { cwd: ROOT, stdio: 'inherit' });
+    if (chk.status !== 0) {
+      console.error(`[verify] FAILED: portal JS syntax check failed for ${path.relative(ROOT, target)}`);
+      process.exit(chk.status ?? 1);
+    }
+  }
+  console.log(`[verify] portal-src JS syntax checks passed (${portalModules.length} files)`);
+}
 const hasPhp = spawnSync('php', ['-v'], { stdio: 'ignore' }).status === 0;
 if (hasPhp) {
   const phpVerify = spawnSync('php', ['scripts/verify-php-data.php'], { cwd: ROOT, stdio: 'inherit' });

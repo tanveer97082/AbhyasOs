@@ -6,6 +6,7 @@
   "scripts": {
     "build": "node scripts/build-php-assets.mjs",
     "build:php": "node scripts/build-php-assets.mjs",
+    "build:portal": "node scripts/build-portal-assets.mjs",
     "sync:jee": "node scripts/fetch-jee-official.mjs",
     "sync:neet": "node scripts/fetch-neet-official.mjs",
     "add:chem-num": "node scripts/add-chemistry-numericals.mjs",

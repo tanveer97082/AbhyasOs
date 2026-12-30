@@ -293,6 +293,69 @@
       focusEn: "Appearing students: Board (11–12) + NEET/JEE merged dashboard, syllabus, notes & revision",
       focusHi: "Appearing students: बोर्ड (11–12) + NEET/JEE संयुक्त dashboard, syllabus, notes व revision",
       recommendedSubjects: ["physics", "chemistry", "mathematics", "biology"]
+    },
+    // ---------------- Bihar Board Arts & Commerce (Class 12) ----------------
+    {
+      id: "bseb_arts",
+      category: "boards_10_12",
+      name: "BSEB 12th Arts",
+      shortName: "BSEB कला",
+      badge: "📜",
+      focusEn: "Bihar Board Class 12 Arts — History, Political Science, Economics, Hindi, English",
+      focusHi: "बिहार बोर्ड कक्षा 12 कला — इतिहास, राजनीति विज्ञान, अर्थशास्त्र, हिंदी, अंग्रेजी",
+      recommendedSubjects: ["history", "politicalscience", "economics", "hindi", "english"]
+    },
+    {
+      id: "bseb_commerce",
+      category: "boards_10_12",
+      name: "BSEB 12th Commerce",
+      shortName: "BSEB वाणिज्य",
+      badge: "📊",
+      focusEn: "Bihar Board Class 12 Commerce — Accountancy, Business Studies, Economics, Hindi, English, Maths",
+      focusHi: "बिहार बोर्ड कक्षा 12 वाणिज्य — लेखा शास्त्र, व्यवसाय अध्ययन, अर्थशास्त्र, हिंदी, अंग्रेजी, गणित",
+      recommendedSubjects: ["accountancy", "businessstudies", "economics", "hindi", "english", "mathematics"]
+    },
+    // ---------------- CBSE Arts & Commerce (Class 12) ----------------
+    {
+      id: "cbse_arts",
+      category: "boards_10_12",
+      name: "CBSE 12th Arts",
+      shortName: "CBSE कला",
+      badge: "📜",
+      focusEn: "CBSE Class 12 Arts — History, Political Science, Economics, Hindi, English",
+      focusHi: "CBSE कक्षा 12 कला — इतिहास, राजनीति विज्ञान, अर्थशास्त्र, हिंदी, अंग्रेजी",
+      recommendedSubjects: ["history", "politicalscience", "economics", "hindi", "english"]
+    },
+    {
+      id: "cbse_commerce",
+      category: "boards_10_12",
+      name: "CBSE 12th Commerce",
+      shortName: "CBSE वाणिज्य",
+      badge: "📊",
+      focusEn: "CBSE Class 12 Commerce — Accountancy, Business Studies, Economics, Hindi, English, Maths",
+      focusHi: "CBSE कक्षा 12 वाणिज्य — लेखा शास्त्र, व्यवसाय अध्ययन, अर्थशास्त्र, हिंदी, अंग्रेजी, गणित",
+      recommendedSubjects: ["accountancy", "businessstudies", "economics", "hindi", "english", "mathematics"]
+    },
+    // ---------------- Bihar Paramedical & Diploma Entrance ----------------
+    {
+      id: "paramedical_bihar",
+      category: "competitive_entrances",
+      name: "Bihar Paramedical",
+      shortName: "बिहार पैरामेडिकल",
+      badge: "🏥",
+      focusEn: "Bihar Paramedical Entrance Exam — Nursing, Lab Tech, Radiology, Physiotherapy & allied health",
+      focusHi: "बिहार पैरामेडिकल प्रवेश परीक्षा — नर्सिंग, लैब टेक्नीशियन, रेडियोलॉजी, फिज़ियोथेरेपी व संबद्ध स्वास्थ्य",
+      recommendedSubjects: ["physics", "chemistry", "biology", "hindi", "english"]
+    },
+    {
+      id: "diploma_entrance",
+      category: "competitive_entrances",
+      name: "Diploma Entrance (Polytechnic)",
+      shortName: "डिप्लोमा प्रवेश",
+      badge: "🎓",
+      focusEn: "Polytechnic Diploma Entrance — Engineering & non-engineering diploma courses (Bihar / State)",
+      focusHi: "पॉलिटेक्निक डिप्लोमा प्रवेश परीक्षा — इंजीनियरिंग व गैर-इंजीनियरिंग डिप्लोमा पाठ्यक्रम (बिहार / राज्य)",
+      recommendedSubjects: ["mathematics", "physics", "chemistry", "english", "hindi"]
     }
   ];
   const COURSE_CATEGORY_CARDS = [
@@ -310,7 +373,9 @@
         { id: "c9_bseb", labelEn: "Class 9", labelHi: "कक्षा 9", classLevel: "9", board: "BSEB", goalCategory: "board", targetTrackId: "bseb_foundation" },
         { id: "c10_bseb", labelEn: "Class 10", labelHi: "कक्षा 10", classLevel: "10", board: "BSEB", goalCategory: "board", targetTrackId: "bseb_matric" },
         { id: "c11_bseb", labelEn: "Class 11", labelHi: "कक्षा 11", classLevel: "11", board: "BSEB", goalCategory: "board", targetTrackId: "bseb_science" },
-        { id: "c12_bseb", labelEn: "Class 12", labelHi: "कक्षा 12", classLevel: "12", board: "BSEB", goalCategory: "board", targetTrackId: "bseb_science" }
+        { id: "c12_bseb", labelEn: "Class 12", labelHi: "कक्षा 12", classLevel: "12", board: "BSEB", goalCategory: "board", targetTrackId: "bseb_science" },
+        { id: "c12_bseb_arts", labelEn: "BSEB 12th Arts", labelHi: "BSEB 12वीं कला", classLevel: "12", board: "BSEB", goalCategory: "board", targetTrackId: "bseb_arts", stream: "arts" },
+        { id: "c12_bseb_comm", labelEn: "BSEB 12th Commerce", labelHi: "BSEB 12वीं वाणिज्य", classLevel: "12", board: "BSEB", goalCategory: "board", targetTrackId: "bseb_commerce", stream: "commerce" }
       ]
     },
     {
@@ -323,6 +388,10 @@
       pills: [
         { id: "c12_bseb_sci", labelEn: "BSEB 12th", labelHi: "BSEB 12वीं", classLevel: "12", board: "BSEB", goalCategory: "board", targetTrackId: "bseb_science", stream: "pcmb" },
         { id: "c12_cbse_sci", labelEn: "CBSE 12th", labelHi: "CBSE 12वीं", classLevel: "12", board: "CBSE", goalCategory: "board", targetTrackId: "cbse_science", stream: "pcmb" },
+        { id: "c12_bseb_arts", labelEn: "BSEB 12th Arts", labelHi: "BSEB 12वीं कला", classLevel: "12", board: "BSEB", goalCategory: "board", targetTrackId: "bseb_arts", stream: "arts" },
+        { id: "c12_bseb_comm", labelEn: "BSEB 12th Commerce", labelHi: "BSEB 12वीं वाणिज्य", classLevel: "12", board: "BSEB", goalCategory: "board", targetTrackId: "bseb_commerce", stream: "commerce" },
+        { id: "c12_cbse_arts", labelEn: "CBSE 12th Arts", labelHi: "CBSE 12वीं कला", classLevel: "12", board: "CBSE", goalCategory: "board", targetTrackId: "cbse_arts", stream: "arts" },
+        { id: "c12_cbse_comm", labelEn: "CBSE 12th Commerce", labelHi: "CBSE 12वीं वाणिज्य", classLevel: "12", board: "CBSE", goalCategory: "board", targetTrackId: "cbse_commerce", stream: "commerce" },
         { id: "c12_pcm", labelEn: "PCM", labelHi: "PCM (गणित)", classLevel: "12", board: "BSEB", goalCategory: "board", targetTrackId: "bseb_science", stream: "pcm" },
         { id: "c12_pcb", labelEn: "PCB", labelHi: "PCB (जीव विज्ञान)", classLevel: "12", board: "BSEB", goalCategory: "board", targetTrackId: "bseb_science", stream: "pcb" }
       ]
@@ -378,6 +447,18 @@
       ]
     },
     {
+      id: "paramedical_diploma",
+      titleEn: "Paramedical & Diploma Entrance",
+      titleHi: "पैरामेडिकल व डिप्लोमा प्रवेश",
+      icon: "🏥",
+      tintBg: "rgba(16, 185, 129, 0.10)",
+      accentColor: "#059669",
+      pills: [
+        { id: "paramedical_bihar_12", labelEn: "Bihar Paramedical", labelHi: "बिहार पैरामेडिकल", classLevel: "12", board: "BSEB", goalCategory: "competitive", targetTrackId: "paramedical_bihar", stream: "pcmb" },
+        { id: "diploma_entrance_12", labelEn: "Diploma Entrance (Polytechnic)", labelHi: "डिप्लोमा प्रवेश (पॉलिटेक्निक)", classLevel: "10", board: "BSEB", goalCategory: "competitive", targetTrackId: "diploma_entrance", stream: "pcm" }
+      ]
+    },
+    {
       id: "under10_entrance",
       titleEn: "Navodaya & Sainik (Under-10)",
       titleHi: "नवोदय व सैनिक स्कूल",
@@ -419,10 +500,10 @@
     {
       id: "acc_competitive",
       titleEn: "Competitive Exams",
-      titleHi: "प्रतियोगी परीक्षाएँ (NEET / JEE / IAT / CUET)",
-      subtitleEn: "NEET UG, IIT JEE Main & Adv, IAT / IISER, CUET UG",
-      subtitleHi: "NEET UG, IIT JEE मेन, IAT / IISER, CUET UG",
-      items: COURSE_CATEGORY_CARDS[2].pills.concat(COURSE_CATEGORY_CARDS[3].pills, COURSE_CATEGORY_CARDS[5].pills)
+      titleHi: "प्रतियोगी परीक्षाएँ (NEET / JEE / IAT / CUET / Paramedical / Diploma)",
+      subtitleEn: "NEET UG, IIT JEE Main & Adv, IAT / IISER, CUET UG, Bihar Paramedical, Diploma Entrance",
+      subtitleHi: "NEET UG, IIT JEE मेन, IAT / IISER, CUET UG, बिहार पैरामेडिकल, डिप्लोमा प्रवेश",
+      items: COURSE_CATEGORY_CARDS[2].pills.concat(COURSE_CATEGORY_CARDS[3].pills, COURSE_CATEGORY_CARDS[5].pills, COURSE_CATEGORY_CARDS[6].pills)
     },
     {
       id: "acc_under10",
@@ -1366,7 +1447,7 @@
   const CLASS11_CBSE_IDS = ["physicscb11", "chemistrycb11", "mathematicscb11", "biologycb11", "englishcb11", "hindicb11", "urducb11"];
   const CLASS11_BSEB_IDS = ["physicsbseb11", "chemistrybseb11", "mathematicsbseb11", "biologybseb11", "englishbseb11", "hindibseb11", "urdubseb11"];
   const LEGACY_CLASS11_IDS = ["physics11", "chemistry11", "mathematics11", "biology11", "english11", "hindi11", "urdu11"];
-  const CLASS12_CBSE_IDS = ["physicscb12", "chemistrycb12", "mathematicscb12", "biologycb12", "hindicb12", "englishcb12", "urducb12"];
+  const CLASS12_CBSE_IDS = ["physicscb12", "chemistrycb12", "mathematicscb12", "biologycb12", "hindicb12", "englishcb12", "urducb12", "accountancycb12", "businessstudiescb12", "geographycb12", "psychologycb12", "sociologycb12", "historycb12", "politicalsciencecb12", "economicscb12"];
   const HUMANITIES11_IDS = ["history11", "politicalscience11", "economics11"];
   const HUMANITIES12_IDS = ["history12", "politicalscience12", "economics12"];
   const CLASS11_SUBJECT_IDS = [...CLASS11_CBSE_IDS, ...CLASS11_BSEB_IDS, ...LEGACY_CLASS11_IDS, ...HUMANITIES11_IDS];

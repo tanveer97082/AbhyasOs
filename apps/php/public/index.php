@@ -30,6 +30,7 @@ use App\Controllers\AnalyticsController;
 use App\Controllers\AuthController;
 use App\Controllers\CmsController;
 use App\Controllers\CommunityController;
+use App\Controllers\ExamsController;
 use App\Controllers\FeedsController;
 use App\Controllers\HomeworkController;
 use App\Controllers\NotesController;
@@ -245,6 +246,17 @@ if ($path === '/api' || str_starts_with($path, '/api/')) {
         // Direct content files (app/web fetch notes JSON straight from PHP)
         $method === 'GET' && $path === '/api/content/health' => Http::json(['ok' => true, 'service' => 'abhyasos-php-content']),
         $method === 'GET' && preg_match('#^/api/content/(.+)$#', $path, $m) === 1 => (new NotesController())->contentFile(rawurldecode($m[1])),
+
+        // v2 Split Datasets: 26 Exams, Countdowns, Revision, Under-10 PYQs & Tag Metadata (public read-only)
+        $method === 'GET' && $path === '/api/exams' => (new ExamsController())->index(),
+        $method === 'GET' && preg_match('#^/api/exams/([^/]+)/chapter$#', $path, $m) === 1 => (new ExamsController())->chapter(rawurldecode($m[1])),
+        $method === 'GET' && preg_match('#^/api/exams/([^/]+)$#', $path, $m) === 1 => (new ExamsController())->show(rawurldecode($m[1])),
+        $method === 'GET' && $path === '/api/countdowns' => (new ExamsController())->countdowns(),
+        $method === 'GET' && $path === '/api/revision' => (new ExamsController())->revisionIndex(),
+        $method === 'GET' && $path === '/api/revision/chapter' => (new ExamsController())->revisionChapter(),
+        $method === 'GET' && $path === '/api/pyq/under10' => (new ExamsController())->under10Index(),
+        $method === 'GET' && $path === '/api/pyq/under10/chapter' => (new ExamsController())->under10Chapter(),
+        $method === 'GET' && $path === '/api/meta/tags' => (new ExamsController())->metaTags(),
 
         // Auth
         $method === 'POST' && $path === '/api/auth/register' => (new AuthController())->register(),
@@ -522,6 +534,7 @@ match ($path) {
     '/team' => $pages->render('team'),
     '/settings' => $pages->render('settings'),
     '/ai-class' => $pages->render('ai-class'),
+    '/exams' => (new ExamsController())->page(),
     '/leaderboard' => $pages->render('leaderboard'),
     '/syllabus' => $pages->render('syllabus'),
     '/print' => $pages->render('print'),

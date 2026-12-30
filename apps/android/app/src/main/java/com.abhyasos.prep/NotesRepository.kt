@@ -10,6 +10,9 @@ import java.io.File
 import java.io.InputStreamReader
 import java.net.HttpURLConnection
 import java.net.URL
+import java.net.URLEncoder
+import java.security.MessageDigest
+import java.util.concurrent.ConcurrentHashMap
 
 /**
  * Offline-first native Kotlin repository loading core indexes from bundled APK assets
@@ -20,13 +23,22 @@ class NotesRepository(appOrActivityContext: Context) {
 
     companion object {
         private const val CONTENT_CACHE_DIR = "content_cache"
+        private const val API_CACHE_SUBDIR = "api"
         private const val CONTENT_CACHE_TTL_MS = 7L * 24 * 60 * 60 * 1000L
+        private const val COUNTDOWN_CACHE_TTL_MS = 6L * 60 * 60 * 1000L
         private const val CONNECT_TIMEOUT_MS = 10_000
         private const val READ_TIMEOUT_MS = 15_000
         private const val MAX_CONTENT_BYTES = 10L * 1024 * 1024L
         private val SAFE_CONTENT_PATH_REGEX = Regex("^[A-Za-z0-9_/-]+\\.json$")
         private val SAFE_SLUG_REGEX = Regex("^[a-z0-9_-]+$")
+        private val SAFE_CLASS_KEY_REGEX = Regex("^(class)?[0-9]{1,2}$")
+        private val VALID_EXAM_SECTIONS = setOf("notes", "pyqSets", "testSets", "revisionSheets")
+        private val VALID_BOARDS = setOf("bseb", "cbse")
+        private val VALID_UNDER10_EXAMS = setOf("under10", "jnvst", "olympiad_ntse")
+        private val VALID_EXAM_TIERS = setOf("foundation", "competitive", "board")
     }
+
+    private val staleApiCacheFlags = ConcurrentHashMap<String, Boolean>()
 
     private val context: Context = appOrActivityContext.applicationContext
     // 12 MB bounded cache sized in KB so large chapter JSONs cannot OOM the heap.
@@ -46,7 +58,228 @@ class NotesRepository(appOrActivityContext: Context) {
 
     @Synchronized
     fun clearDiskContentCache() {
+        staleApiCacheFlags.clear()
         runCatching { File(context.cacheDir, CONTENT_CACHE_DIR).deleteRecursively() }
+    }
+
+    fun isApiCacheStale(cacheKey: String): Boolean = staleApiCacheFlags[cacheKey] == true
+
+    /**
+     * Fetches the lightweight index of all competitive/entrance/board exams.
+     */
+    fun fetchExamsIndex(
+        tier: String = "",
+        classFilter: String = "",
+        query: String = ""
+    ): String {
+        val params = mutableListOf<Pair<String, String>>()
+        val cleanTier = tier.trim().lowercase()
+        if (cleanTier.isNotEmpty() && cleanTier in VALID_EXAM_TIERS) {
+            params.add("tier" to cleanTier)
+        }
+        val cleanClass = classFilter.trim()
+        if (cleanClass.isNotEmpty() && SAFE_CLASS_KEY_REGEX.matches(cleanClass.lowercase())) {
+            params.add("class" to cleanClass.lowercase().removePrefix("class"))
+        }
+        val cleanQuery = query.trim().take(80)
+        if (cleanQuery.isNotEmpty()) {
+            params.add("q" to cleanQuery)
+        }
+        val path = buildApiPathWithQuery("/api/exams", params)
+        return fetchApiJsonCached(path, "api:exams:$cleanTier:$cleanClass:$cleanQuery", CONTENT_CACHE_TTL_MS)
+    }
+
+    /**
+     * Fetches exam overview/subject summaries or a filtered section payload for one exam.
+     */
+    fun fetchExamDetail(
+        examId: String,
+        section: String = "",
+        subject: String = ""
+    ): String {
+        val cleanExamId = examId.trim().lowercase()
+        require(SAFE_SLUG_REGEX.matches(cleanExamId)) { "Invalid exam ID" }
+        val params = mutableListOf<Pair<String, String>>()
+        val cleanSection = section.trim()
+        if (cleanSection.isNotEmpty()) {
+            require(cleanSection in VALID_EXAM_SECTIONS) { "Invalid exam section" }
+            params.add("section" to cleanSection)
+        }
+        val cleanSubject = subject.trim().lowercase()
+        if (cleanSubject.isNotEmpty()) {
+            require(SAFE_SLUG_REGEX.matches(cleanSubject)) { "Invalid subject ID" }
+            params.add("subject" to cleanSubject)
+        }
+        val path = buildApiPathWithQuery("/api/exams/$cleanExamId", params)
+        return fetchApiJsonCached(path, "api:exam:$cleanExamId:$cleanSection:$cleanSubject", CONTENT_CACHE_TTL_MS)
+    }
+
+    /**
+     * Fetches a single chapter note slice for an exam and subject.
+     */
+    fun fetchExamChapter(
+        examId: String,
+        subject: String,
+        chapterId: Int
+    ): String {
+        val cleanExamId = examId.trim().lowercase()
+        val cleanSubject = subject.trim().lowercase()
+        require(SAFE_SLUG_REGEX.matches(cleanExamId)) { "Invalid exam ID" }
+        require(SAFE_SLUG_REGEX.matches(cleanSubject)) { "Invalid subject ID" }
+        require(chapterId in 1..200) { "Invalid chapter ID" }
+        val path = buildApiPathWithQuery(
+            "/api/exams/$cleanExamId/chapter",
+            listOf("subject" to cleanSubject, "chapter" to chapterId.toString())
+        )
+        return fetchApiJsonCached(path, "api:exam_ch:$cleanExamId:$cleanSubject:$chapterId", CONTENT_CACHE_TTL_MS)
+    }
+
+    /**
+     * Fetches active 2027 countdown timers sorted by upcoming exam date (6-hour TTL).
+     */
+    fun fetchCountdownTimers(
+        classFilter: String = "",
+        examId: String = ""
+    ): String {
+        val params = mutableListOf<Pair<String, String>>()
+        val cleanClass = classFilter.trim()
+        if (cleanClass.isNotEmpty() && SAFE_CLASS_KEY_REGEX.matches(cleanClass.lowercase())) {
+            params.add("class" to cleanClass.lowercase().removePrefix("class"))
+        }
+        val cleanExamId = examId.trim().lowercase()
+        if (cleanExamId.isNotEmpty()) {
+            require(SAFE_SLUG_REGEX.matches(cleanExamId)) { "Invalid exam ID" }
+            params.add("examId" to cleanExamId)
+        }
+        val path = buildApiPathWithQuery("/api/countdowns", params)
+        return fetchApiJsonCached(path, "api:countdowns:$cleanClass:$cleanExamId", COUNTDOWN_CACHE_TTL_MS)
+    }
+
+    /**
+     * Fetches the lightweight revision index across board chapters.
+     */
+    fun fetchRevisionIndex(
+        board: String = "",
+        classKey: String = "",
+        subject: String = ""
+    ): String {
+        val params = mutableListOf<Pair<String, String>>()
+        val cleanBoard = board.trim().lowercase()
+        if (cleanBoard.isNotEmpty()) {
+            require(cleanBoard in VALID_BOARDS) { "Invalid board" }
+            params.add("board" to cleanBoard)
+        }
+        val cleanClass = classKey.trim().lowercase()
+        if (cleanClass.isNotEmpty()) {
+            require(SAFE_CLASS_KEY_REGEX.matches(cleanClass)) { "Invalid class key" }
+            params.add("class" to cleanClass)
+        }
+        val cleanSubject = subject.trim().lowercase()
+        if (cleanSubject.isNotEmpty()) {
+            require(SAFE_SLUG_REGEX.matches(cleanSubject)) { "Invalid subject ID" }
+            params.add("subject" to cleanSubject)
+        }
+        val path = buildApiPathWithQuery("/api/revision", params)
+        return fetchApiJsonCached(path, "api:revision:$cleanBoard:$cleanClass:$cleanSubject", CONTENT_CACHE_TTL_MS)
+    }
+
+    /**
+     * Fetches a single lightweight board chapter revision extract.
+     */
+    fun fetchRevisionChapter(
+        board: String,
+        classKey: String,
+        subject: String,
+        chapterId: Int
+    ): String {
+        val cleanBoard = board.trim().lowercase()
+        val cleanClass = classKey.trim().lowercase()
+        val cleanSubject = subject.trim().lowercase()
+        require(cleanBoard in VALID_BOARDS) { "Invalid board" }
+        require(SAFE_CLASS_KEY_REGEX.matches(cleanClass)) { "Invalid class key" }
+        require(SAFE_SLUG_REGEX.matches(cleanSubject)) { "Invalid subject ID" }
+        require(chapterId in 1..200) { "Invalid chapter ID" }
+        val path = buildApiPathWithQuery(
+            "/api/revision/chapter",
+            listOf(
+                "board" to cleanBoard,
+                "class" to cleanClass,
+                "subject" to cleanSubject,
+                "id" to chapterId.toString()
+            )
+        )
+        return fetchApiJsonCached(
+            path,
+            "api:revision_ch:$cleanBoard:$cleanClass:$cleanSubject:$chapterId",
+            CONTENT_CACHE_TTL_MS
+        )
+    }
+
+    /**
+     * Fetches the Under-10 / JNVST / Olympiad-NTSE split PYQ chapter index.
+     */
+    fun fetchUnder10PyqIndex(
+        exam: String = "under10",
+        classKey: String = "",
+        subject: String = ""
+    ): String {
+        val cleanExam = exam.trim().lowercase().ifEmpty { "under10" }
+        require(cleanExam in VALID_UNDER10_EXAMS) { "Invalid under10 exam filter" }
+        val params = mutableListOf("exam" to cleanExam)
+        val cleanClass = classKey.trim().lowercase()
+        if (cleanClass.isNotEmpty()) {
+            require(SAFE_CLASS_KEY_REGEX.matches(cleanClass)) { "Invalid class key" }
+            params.add("class" to cleanClass)
+        }
+        val cleanSubject = subject.trim().lowercase()
+        if (cleanSubject.isNotEmpty()) {
+            require(SAFE_SLUG_REGEX.matches(cleanSubject)) { "Invalid subject ID" }
+            params.add("subject" to cleanSubject)
+        }
+        val path = buildApiPathWithQuery("/api/pyq/under10", params)
+        return fetchApiJsonCached(path, "api:under10:$cleanExam:$cleanClass:$cleanSubject", CONTENT_CACHE_TTL_MS)
+    }
+
+    /**
+     * Fetches one Under-10 / JNVST / Olympiad-NTSE chapter PYQ set.
+     */
+    fun fetchUnder10PyqChapter(
+        classKey: String,
+        subject: String,
+        chapterId: Int,
+        exam: String = "under10"
+    ): String {
+        val cleanExam = exam.trim().lowercase().ifEmpty { "under10" }
+        val cleanClass = classKey.trim().lowercase()
+        val cleanSubject = subject.trim().lowercase()
+        require(cleanExam in VALID_UNDER10_EXAMS) { "Invalid under10 exam filter" }
+        require(cleanExam == "olympiad_ntse" || SAFE_CLASS_KEY_REGEX.matches(cleanClass)) { "Invalid class key" }
+        if (cleanClass.isNotEmpty()) {
+            require(SAFE_CLASS_KEY_REGEX.matches(cleanClass)) { "Invalid class key" }
+        }
+        require(SAFE_SLUG_REGEX.matches(cleanSubject)) { "Invalid subject ID" }
+        require(chapterId in 1..200) { "Invalid chapter ID" }
+        val params = mutableListOf(
+            "exam" to cleanExam,
+            "subject" to cleanSubject,
+            "chapter" to chapterId.toString()
+        )
+        if (cleanClass.isNotEmpty()) {
+            params.add("class" to cleanClass)
+        }
+        val path = buildApiPathWithQuery("/api/pyq/under10/chapter", params)
+        return fetchApiJsonCached(
+            path,
+            "api:under10_ch:$cleanExam:$cleanClass:$cleanSubject:$chapterId",
+            CONTENT_CACHE_TTL_MS
+        )
+    }
+
+    /**
+     * Fetches the canonical tag vocabulary and live question counts.
+     */
+    fun fetchMetaTags(): String {
+        return fetchApiJsonCached("/api/meta/tags", "api:meta:tags", CONTENT_CACHE_TTL_MS)
     }
 
     @Synchronized
@@ -293,8 +526,78 @@ class NotesRepository(appOrActivityContext: Context) {
         }
     }
 
+    private fun isSafeApiPath(apiPath: String): Boolean {
+        if (apiPath.isEmpty() || apiPath.length > 512) return false
+        if (!apiPath.startsWith("/api/")) return false
+        if (apiPath.contains("..") || apiPath.contains("\\") || apiPath.contains("\u0000") || apiPath.contains("#")) {
+            return false
+        }
+        return apiPath.none { ch -> ch.code < 0x20 || ch.code == 0x7F }
+    }
+
+    private fun buildApiPathWithQuery(basePath: String, params: List<Pair<String, String>>): String {
+        if (params.isEmpty()) return basePath
+        val query = params.joinToString("&") { (k, v) ->
+            "${URLEncoder.encode(k, "UTF-8")}=${URLEncoder.encode(v, "UTF-8")}"
+        }
+        return "$basePath?$query"
+    }
+
+    private fun apiDiskCacheFileFor(cacheKey: String): File? = runCatching {
+        val digest = MessageDigest.getInstance("SHA-256")
+            .digest(cacheKey.toByteArray(Charsets.UTF_8))
+            .joinToString("") { "%02x".format(it) }
+        val root = File(context.cacheDir, "$CONTENT_CACHE_DIR/$API_CACHE_SUBDIR")
+        val target = File(root, "$digest.json")
+        val rootCanon = root.canonicalPath
+        val targetCanon = target.canonicalPath
+        if (targetCanon.startsWith(rootCanon + File.separator)) target else null
+    }.getOrNull()
+
+    private fun fetchApiJsonCached(apiPath: String, cacheKey: String, ttlMs: Long): String {
+        require(isSafeApiPath(apiPath)) { "Invalid API path" }
+        val urlStr = "${AdminPanelManager.PHP_BASE_URL}$apiPath"
+        require(urlStr.startsWith("https://", ignoreCase = true)) { "HTTPS is required" }
+
+        val diskFile = apiDiskCacheFileFor(cacheKey)
+        // Return memory cache immediately when the backing disk copy is still within TTL.
+        assetCache.get(cacheKey)?.let { cachedMem ->
+            val memFresh = diskFile == null ||
+                (diskFile.isFile && (ttlMs <= 0L || (System.currentTimeMillis() - diskFile.lastModified()) <= ttlMs))
+            if (memFresh) {
+                staleApiCacheFlags[cacheKey] = false
+                return cachedMem
+            }
+        }
+        diskFile?.let { readDiskCache(it, ttlMs) }?.let { cached ->
+            staleApiCacheFlags[cacheKey] = false
+            assetCache.put(cacheKey, cached)
+            return cached
+        }
+
+        performHttpsGet(urlStr)?.let { fetched ->
+            staleApiCacheFlags[cacheKey] = false
+            diskFile?.let { writeDiskCacheAtomic(it, fetched) }
+            assetCache.put(cacheKey, fetched)
+            return fetched
+        }
+
+        diskFile?.let { readDiskCache(it, 0L) }?.let { stale ->
+            staleApiCacheFlags[cacheKey] = true
+            assetCache.put(cacheKey, stale)
+            return stale
+        }
+
+        staleApiCacheFlags[cacheKey] = false
+        return ""
+    }
+
     private fun fetchRemoteContentJson(safeRelPath: String): String? {
         val urlStr = "${AdminPanelManager.PHP_BASE_URL}/api/content/$safeRelPath"
+        return performHttpsGet(urlStr)
+    }
+
+    private fun performHttpsGet(urlStr: String): String? {
         if (!urlStr.startsWith("https://", ignoreCase = true)) return null
         val conn = runCatching {
             URL(urlStr).openConnection() as? HttpURLConnection

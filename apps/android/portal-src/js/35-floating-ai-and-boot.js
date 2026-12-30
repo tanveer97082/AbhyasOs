@@ -944,7 +944,9 @@
       } else {
         fn.renderDashboard();
         const portalCountdownHandle = setInterval(function() {
-          if (MODE !== "dashboard" || document.hidden) return;
+          // No document.hidden guard: chat embeds / WebViews can report
+          // hidden while the countdown is on screen, which froze the timer.
+          if (MODE !== "dashboard") return;
           const slots = fn.getPortalCountdownSlots(state.countdownExamYear);
           if (!Array.isArray(slots) || slots.length === 0) return;
           const activeCd = slots.find((x) => x.subjectId === state.countdownSubjectId) || slots[0];

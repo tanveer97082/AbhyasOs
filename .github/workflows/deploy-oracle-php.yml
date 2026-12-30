@@ -81,6 +81,14 @@ jobs:
           scp -i ~/.ssh/oci_key -o StrictHostKeyChecking=yes -o ConnectTimeout=15 \
             apps/php/public/index.php "${REMOTE}/public/index.php"
 
+          ssh -i ~/.ssh/oci_key -o StrictHostKeyChecking=yes -o ConnectTimeout=15 \
+            "${OCI_USER}@${OCI_HOST}" "sudo mkdir -p /var/www/abhyasos/data && sudo chown -R ${OCI_USER}:www-data /var/www/abhyasos/data"
+
+          rsync -avz --no-perms --no-owner --no-group --delete \
+            --exclude='cache/' --exclude='logs/' \
+            -e "$SSH_CMD" \
+            apps/php/data/ "${REMOTE}/data/"
+
       - name: Fix permissions & reload PHP-FPM
         env:
           OCI_HOST: ${{ secrets.OCI_HOST }}
@@ -92,9 +100,11 @@ jobs:
           cd /var/www/abhyasos
           sudo find src views public/assets bin -type d -exec chmod 755 {} +
           sudo find src views public/assets -type f -exec chmod 644 {} +
+          sudo find data -path 'data/cache' -prune -o -path 'data/logs' -prune -o -type d -exec chmod 755 {} +
+          sudo find data -path 'data/cache' -prune -o -path 'data/logs' -prune -o -type f -exec chmod 644 {} +
           sudo find bin -type f -exec chmod 755 {} +
           sudo chmod 644 public/index.php
-          sudo chgrp -R www-data src views public/assets public/index.php bin
+          sudo chgrp -R www-data src views public/assets public/index.php bin data
           sudo systemctl reload php8.3-fpm
           sudo nginx -t && sudo systemctl reload nginx
           EOF
@@ -105,4 +115,4 @@ jobs:
           OCI_USER: ${{ secrets.OCI_USER }}
         run: |
           ssh -i ~/.ssh/oci_key -o StrictHostKeyChecking=yes -o ConnectTimeout=15 \
-            "${OCI_USER}@${OCI_HOST}" 'curl -fsS -H "Host: abhyasos.dpdns.org" http://127.0.0.1/api/health && echo ""'
+            "${OCI_USER}@${OCI_HOST}" 'curl -fsS -H "Host: abhyasos.dpdns.org" http://127.0.0.1/api/health && echo "" && curl -fsS -H "Host: abhyasos.dpdns.org" http://127.0.0.1/api/exams | head -c 200 && echo ""'

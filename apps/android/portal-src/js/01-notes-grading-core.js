@@ -405,12 +405,38 @@
       shiftHi: "प्रथम पाली (100M)",
       shiftEn: "1st Sitting (100M)",
       code: "107"
+    },
+    {
+      subjectId: "history",
+      labelHi: "इतिहास",
+      labelEn: "History",
+      shiftHi: "प्रथम पाली (100M)",
+      shiftEn: "1st Sitting (100M)",
+      code: ""
+    },
+    {
+      subjectId: "politicalscience",
+      labelHi: "राजनीति विज्ञान",
+      labelEn: "Political Science",
+      shiftHi: "प्रथम पाली (100M)",
+      shiftEn: "1st Sitting (100M)",
+      code: ""
+    },
+    {
+      subjectId: "economics",
+      labelHi: "अर्थशास्त्र",
+      labelEn: "Economics",
+      shiftHi: "प्रथम पाली (100M)",
+      shiftEn: "1st Sitting (100M)",
+      code: ""
     }
   ];
   const VERIFIED_FEB_DAYS_BY_YEAR = {
-    2026: [2, 3, 4, 5, 6, 9, 10],
+    // First 7 days are the verified routine; humanities days continue
+    // on the next weekdays so existing subjects keep their dates.
+    2026: [2, 3, 4, 5, 6, 9, 10, 11, 12, 13],
     // Feb 8, 2026 was Sunday
-    2027: [2, 3, 4, 5, 6, 8, 9]
+    2027: [2, 3, 4, 5, 6, 8, 9, 10, 11, 12]
     // Feb 7, 2027 is Sunday
   };
   const MIN_SUPPORTED_EXAM_YEAR = 2026;

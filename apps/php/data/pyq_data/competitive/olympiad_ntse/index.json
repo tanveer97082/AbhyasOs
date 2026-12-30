@@ -1,0 +1,77 @@
+{
+  "schemaVersion": "2.0.0",
+  "source": "pyq_data/competitive/olympiad_ntse/competitive_pyq_sets.json",
+  "totals": {
+    "files": 5,
+    "mcqs": 52,
+    "shortQuestions": 16,
+    "longQuestions": 11
+  },
+  "chapters": [
+    {
+      "file": "physics/ch01.json",
+      "classId": "class11",
+      "subjectId": "physics",
+      "chapterId": 1,
+      "years": [
+        2025
+      ],
+      "setCount": 2,
+      "mcqCount": 12,
+      "shortCount": 4,
+      "longCount": 3
+    },
+    {
+      "file": "physics/ch02.json",
+      "classId": "class11cbse",
+      "subjectId": "physics",
+      "chapterId": 2,
+      "years": [
+        2025
+      ],
+      "setCount": 1,
+      "mcqCount": 10,
+      "shortCount": 3,
+      "longCount": 2
+    },
+    {
+      "file": "physics/ch03.json",
+      "classId": "class11cbse",
+      "subjectId": "physics",
+      "chapterId": 3,
+      "years": [
+        2025
+      ],
+      "setCount": 1,
+      "mcqCount": 10,
+      "shortCount": 3,
+      "longCount": 2
+    },
+    {
+      "file": "physics/ch04.json",
+      "classId": "class11cbse",
+      "subjectId": "physics",
+      "chapterId": 4,
+      "years": [
+        2025
+      ],
+      "setCount": 1,
+      "mcqCount": 10,
+      "shortCount": 3,
+      "longCount": 2
+    },
+    {
+      "file": "physics/ch05.json",
+      "classId": "class11cbse",
+      "subjectId": "physics",
+      "chapterId": 5,
+      "years": [
+        2025
+      ],
+      "setCount": 1,
+      "mcqCount": 10,
+      "shortCount": 3,
+      "longCount": 2
+    }
+  ]
+}

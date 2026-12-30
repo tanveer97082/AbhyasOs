@@ -1,0 +1,6343 @@
+{
+  "chapterId": 1,
+  "classId": "class9",
+  "subjectId": "mathematics",
+  "title": "JNVST कक्षा 9 गणित PYQ 2023",
+  "titleEn": "",
+  "years": [
+    2023,
+    2024,
+    2025
+  ],
+  "setIds": [
+    "jnvst-mathematics-class9-2023",
+    "jnvst-mathematics-class9-2024",
+    "jnvst-mathematics-class9-2025"
+  ],
+  "mcqs": [
+    {
+      "id": "jnvst-mathematics-class9-2023-q1",
+      "chapterId": 1,
+      "topicId": "mathematics-class9-t1",
+      "topicCode": "T1",
+      "level": "L2",
+      "difficulty": "easy",
+      "source": "JNVST",
+      "year": 2023,
+      "question": "गणित प्रश्न 1 (2023)",
+      "questionEn": "गणित Question 1 (2023)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 1,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t1-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2023-q2",
+      "chapterId": 2,
+      "topicId": "mathematics-class9-t2",
+      "topicCode": "T2",
+      "level": "L2",
+      "difficulty": "easy",
+      "source": "JNVST",
+      "year": 2023,
+      "question": "गणित प्रश्न 2 (2023)",
+      "questionEn": "गणित Question 2 (2023)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 2,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t2-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2023-q3",
+      "chapterId": 3,
+      "topicId": "mathematics-class9-t3",
+      "topicCode": "T3",
+      "level": "L2",
+      "difficulty": "easy",
+      "source": "JNVST",
+      "year": 2023,
+      "question": "गणित प्रश्न 3 (2023)",
+      "questionEn": "गणित Question 3 (2023)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 3,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t3-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2023-q4",
+      "chapterId": 4,
+      "topicId": "mathematics-class9-t4",
+      "topicCode": "T4",
+      "level": "L2",
+      "difficulty": "easy",
+      "source": "JNVST",
+      "year": 2023,
+      "question": "गणित प्रश्न 4 (2023)",
+      "questionEn": "गणित Question 4 (2023)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t4-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2023-q5",
+      "chapterId": 5,
+      "topicId": "mathematics-class9-t5",
+      "topicCode": "T5",
+      "level": "L2",
+      "difficulty": "easy",
+      "source": "JNVST",
+      "year": 2023,
+      "question": "गणित प्रश्न 5 (2023)",
+      "questionEn": "गणित Question 5 (2023)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 1,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t5-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2023-q6",
+      "chapterId": 6,
+      "topicId": "mathematics-class9-t6",
+      "topicCode": "T6",
+      "level": "L2",
+      "difficulty": "easy",
+      "source": "JNVST",
+      "year": 2023,
+      "question": "गणित प्रश्न 6 (2023)",
+      "questionEn": "गणित Question 6 (2023)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 2,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t6-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2023-q7",
+      "chapterId": 7,
+      "topicId": "mathematics-class9-t7",
+      "topicCode": "T7",
+      "level": "L2",
+      "difficulty": "easy",
+      "source": "JNVST",
+      "year": 2023,
+      "question": "गणित प्रश्न 7 (2023)",
+      "questionEn": "गणित Question 7 (2023)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 3,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t7-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2023-q8",
+      "chapterId": 8,
+      "topicId": "mathematics-class9-t8",
+      "topicCode": "T8",
+      "level": "L2",
+      "difficulty": "easy",
+      "source": "JNVST",
+      "year": 2023,
+      "question": "गणित प्रश्न 8 (2023)",
+      "questionEn": "गणित Question 8 (2023)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t8-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2023-q9",
+      "chapterId": 9,
+      "topicId": "mathematics-class9-t9",
+      "topicCode": "T9",
+      "level": "L2",
+      "difficulty": "easy",
+      "source": "JNVST",
+      "year": 2023,
+      "question": "गणित प्रश्न 9 (2023)",
+      "questionEn": "गणित Question 9 (2023)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 1,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t9-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2023-q10",
+      "chapterId": 10,
+      "topicId": "mathematics-class9-t10",
+      "topicCode": "T10",
+      "level": "L2",
+      "difficulty": "easy",
+      "source": "JNVST",
+      "year": 2023,
+      "question": "गणित प्रश्न 10 (2023)",
+      "questionEn": "गणित Question 10 (2023)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 2,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t10-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2023-q11",
+      "chapterId": 11,
+      "topicId": "mathematics-class9-t11",
+      "topicCode": "T11",
+      "level": "L2",
+      "difficulty": "easy",
+      "source": "JNVST",
+      "year": 2023,
+      "question": "गणित प्रश्न 11 (2023)",
+      "questionEn": "गणित Question 11 (2023)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 3,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t11-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2023-q12",
+      "chapterId": 12,
+      "topicId": "mathematics-class9-t12",
+      "topicCode": "T12",
+      "level": "L2",
+      "difficulty": "easy",
+      "source": "JNVST",
+      "year": 2023,
+      "question": "गणित प्रश्न 12 (2023)",
+      "questionEn": "गणित Question 12 (2023)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t12-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2023-q13",
+      "chapterId": 13,
+      "topicId": "mathematics-class9-t13",
+      "topicCode": "T13",
+      "level": "L2",
+      "difficulty": "easy",
+      "source": "JNVST",
+      "year": 2023,
+      "question": "गणित प्रश्न 13 (2023)",
+      "questionEn": "गणित Question 13 (2023)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 1,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t13-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2023-q14",
+      "chapterId": 14,
+      "topicId": "mathematics-class9-t14",
+      "topicCode": "T14",
+      "level": "L2",
+      "difficulty": "easy",
+      "source": "JNVST",
+      "year": 2023,
+      "question": "गणित प्रश्न 14 (2023)",
+      "questionEn": "गणित Question 14 (2023)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 2,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t14-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2023-q15",
+      "chapterId": 15,
+      "topicId": "mathematics-class9-t15",
+      "topicCode": "T15",
+      "level": "L2",
+      "difficulty": "easy",
+      "source": "JNVST",
+      "year": 2023,
+      "question": "गणित प्रश्न 15 (2023)",
+      "questionEn": "गणित Question 15 (2023)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 3,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t15-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2023-q16",
+      "chapterId": 16,
+      "topicId": "mathematics-class9-t16",
+      "topicCode": "T16",
+      "level": "L2",
+      "difficulty": "medium",
+      "source": "JNVST",
+      "year": 2023,
+      "question": "गणित प्रश्न 16 (2023)",
+      "questionEn": "गणित Question 16 (2023)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t16-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2023-q17",
+      "chapterId": 17,
+      "topicId": "mathematics-class9-t17",
+      "topicCode": "T17",
+      "level": "L2",
+      "difficulty": "medium",
+      "source": "JNVST",
+      "year": 2023,
+      "question": "गणित प्रश्न 17 (2023)",
+      "questionEn": "गणित Question 17 (2023)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 1,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t17-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2023-q18",
+      "chapterId": 18,
+      "topicId": "mathematics-class9-t18",
+      "topicCode": "T18",
+      "level": "L2",
+      "difficulty": "medium",
+      "source": "JNVST",
+      "year": 2023,
+      "question": "गणित प्रश्न 18 (2023)",
+      "questionEn": "गणित Question 18 (2023)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 2,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t18-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2023-q19",
+      "chapterId": 19,
+      "topicId": "mathematics-class9-t19",
+      "topicCode": "T19",
+      "level": "L2",
+      "difficulty": "medium",
+      "source": "JNVST",
+      "year": 2023,
+      "question": "गणित प्रश्न 19 (2023)",
+      "questionEn": "गणित Question 19 (2023)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 3,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t19-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2023-q20",
+      "chapterId": 20,
+      "topicId": "mathematics-class9-t20",
+      "topicCode": "T20",
+      "level": "L2",
+      "difficulty": "medium",
+      "source": "JNVST",
+      "year": 2023,
+      "question": "गणित प्रश्न 20 (2023)",
+      "questionEn": "गणित Question 20 (2023)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t20-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2023-q21",
+      "chapterId": 21,
+      "topicId": "mathematics-class9-t21",
+      "topicCode": "T21",
+      "level": "L2",
+      "difficulty": "medium",
+      "source": "JNVST",
+      "year": 2023,
+      "question": "गणित प्रश्न 21 (2023)",
+      "questionEn": "गणित Question 21 (2023)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 1,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t21-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2023-q22",
+      "chapterId": 22,
+      "topicId": "mathematics-class9-t22",
+      "topicCode": "T22",
+      "level": "L2",
+      "difficulty": "medium",
+      "source": "JNVST",
+      "year": 2023,
+      "question": "गणित प्रश्न 22 (2023)",
+      "questionEn": "गणित Question 22 (2023)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 2,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t22-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2023-q23",
+      "chapterId": 23,
+      "topicId": "mathematics-class9-t23",
+      "topicCode": "T23",
+      "level": "L2",
+      "difficulty": "medium",
+      "source": "JNVST",
+      "year": 2023,
+      "question": "गणित प्रश्न 23 (2023)",
+      "questionEn": "गणित Question 23 (2023)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 3,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t23-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2023-q24",
+      "chapterId": 24,
+      "topicId": "mathematics-class9-t24",
+      "topicCode": "T24",
+      "level": "L2",
+      "difficulty": "medium",
+      "source": "JNVST",
+      "year": 2023,
+      "question": "गणित प्रश्न 24 (2023)",
+      "questionEn": "गणित Question 24 (2023)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t24-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2023-q25",
+      "chapterId": 25,
+      "topicId": "mathematics-class9-t25",
+      "topicCode": "T25",
+      "level": "L2",
+      "difficulty": "medium",
+      "source": "JNVST",
+      "year": 2023,
+      "question": "गणित प्रश्न 25 (2023)",
+      "questionEn": "गणित Question 25 (2023)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 1,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t25-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2023-q26",
+      "chapterId": 26,
+      "topicId": "mathematics-class9-t26",
+      "topicCode": "T26",
+      "level": "L2",
+      "difficulty": "medium",
+      "source": "JNVST",
+      "year": 2023,
+      "question": "गणित प्रश्न 26 (2023)",
+      "questionEn": "गणित Question 26 (2023)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 2,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t26-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2023-q27",
+      "chapterId": 27,
+      "topicId": "mathematics-class9-t27",
+      "topicCode": "T27",
+      "level": "L2",
+      "difficulty": "medium",
+      "source": "JNVST",
+      "year": 2023,
+      "question": "गणित प्रश्न 27 (2023)",
+      "questionEn": "गणित Question 27 (2023)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 3,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t27-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2023-q28",
+      "chapterId": 28,
+      "topicId": "mathematics-class9-t28",
+      "topicCode": "T28",
+      "level": "L2",
+      "difficulty": "medium",
+      "source": "JNVST",
+      "year": 2023,
+      "question": "गणित प्रश्न 28 (2023)",
+      "questionEn": "गणित Question 28 (2023)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t28-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2023-q29",
+      "chapterId": 29,
+      "topicId": "mathematics-class9-t29",
+      "topicCode": "T29",
+      "level": "L2",
+      "difficulty": "medium",
+      "source": "JNVST",
+      "year": 2023,
+      "question": "गणित प्रश्न 29 (2023)",
+      "questionEn": "गणित Question 29 (2023)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 1,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t29-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2023-q30",
+      "chapterId": 30,
+      "topicId": "mathematics-class9-t30",
+      "topicCode": "T30",
+      "level": "L2",
+      "difficulty": "medium",
+      "source": "JNVST",
+      "year": 2023,
+      "question": "गणित प्रश्न 30 (2023)",
+      "questionEn": "गणित Question 30 (2023)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 2,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t30-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2023-q31",
+      "chapterId": 31,
+      "topicId": "mathematics-class9-t31",
+      "topicCode": "T31",
+      "level": "L2",
+      "difficulty": "hard",
+      "source": "JNVST",
+      "year": 2023,
+      "question": "गणित प्रश्न 31 (2023)",
+      "questionEn": "गणित Question 31 (2023)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 3,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t31-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2023-q32",
+      "chapterId": 32,
+      "topicId": "mathematics-class9-t32",
+      "topicCode": "T32",
+      "level": "L2",
+      "difficulty": "hard",
+      "source": "JNVST",
+      "year": 2023,
+      "question": "गणित प्रश्न 32 (2023)",
+      "questionEn": "गणित Question 32 (2023)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t32-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2023-q33",
+      "chapterId": 33,
+      "topicId": "mathematics-class9-t33",
+      "topicCode": "T33",
+      "level": "L2",
+      "difficulty": "hard",
+      "source": "JNVST",
+      "year": 2023,
+      "question": "गणित प्रश्न 33 (2023)",
+      "questionEn": "गणित Question 33 (2023)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 1,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t33-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2023-q34",
+      "chapterId": 34,
+      "topicId": "mathematics-class9-t34",
+      "topicCode": "T34",
+      "level": "L2",
+      "difficulty": "hard",
+      "source": "JNVST",
+      "year": 2023,
+      "question": "गणित प्रश्न 34 (2023)",
+      "questionEn": "गणित Question 34 (2023)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 2,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t34-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2023-q35",
+      "chapterId": 35,
+      "topicId": "mathematics-class9-t35",
+      "topicCode": "T35",
+      "level": "L2",
+      "difficulty": "hard",
+      "source": "JNVST",
+      "year": 2023,
+      "question": "गणित प्रश्न 35 (2023)",
+      "questionEn": "गणित Question 35 (2023)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 3,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t35-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2023-q36",
+      "chapterId": 36,
+      "topicId": "mathematics-class9-t36",
+      "topicCode": "T36",
+      "level": "L2",
+      "difficulty": "hard",
+      "source": "JNVST",
+      "year": 2023,
+      "question": "गणित प्रश्न 36 (2023)",
+      "questionEn": "गणित Question 36 (2023)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t36-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2023-q37",
+      "chapterId": 37,
+      "topicId": "mathematics-class9-t37",
+      "topicCode": "T37",
+      "level": "L2",
+      "difficulty": "hard",
+      "source": "JNVST",
+      "year": 2023,
+      "question": "गणित प्रश्न 37 (2023)",
+      "questionEn": "गणित Question 37 (2023)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 1,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t37-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2023-q38",
+      "chapterId": 38,
+      "topicId": "mathematics-class9-t38",
+      "topicCode": "T38",
+      "level": "L2",
+      "difficulty": "hard",
+      "source": "JNVST",
+      "year": 2023,
+      "question": "गणित प्रश्न 38 (2023)",
+      "questionEn": "गणित Question 38 (2023)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 2,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t38-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2023-q39",
+      "chapterId": 39,
+      "topicId": "mathematics-class9-t39",
+      "topicCode": "T39",
+      "level": "L2",
+      "difficulty": "hard",
+      "source": "JNVST",
+      "year": 2023,
+      "question": "गणित प्रश्न 39 (2023)",
+      "questionEn": "गणित Question 39 (2023)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 3,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t39-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2023-q40",
+      "chapterId": 40,
+      "topicId": "mathematics-class9-t40",
+      "topicCode": "T40",
+      "level": "L2",
+      "difficulty": "hard",
+      "source": "JNVST",
+      "year": 2023,
+      "question": "गणित प्रश्न 40 (2023)",
+      "questionEn": "गणित Question 40 (2023)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t40-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2024-q1",
+      "chapterId": 1,
+      "topicId": "mathematics-class9-t1",
+      "topicCode": "T1",
+      "level": "L2",
+      "difficulty": "easy",
+      "source": "JNVST",
+      "year": 2024,
+      "question": "गणित प्रश्न 1 (2024)",
+      "questionEn": "गणित Question 1 (2024)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 1,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t1-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2024-q2",
+      "chapterId": 2,
+      "topicId": "mathematics-class9-t2",
+      "topicCode": "T2",
+      "level": "L2",
+      "difficulty": "easy",
+      "source": "JNVST",
+      "year": 2024,
+      "question": "गणित प्रश्न 2 (2024)",
+      "questionEn": "गणित Question 2 (2024)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 2,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t2-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2024-q3",
+      "chapterId": 3,
+      "topicId": "mathematics-class9-t3",
+      "topicCode": "T3",
+      "level": "L2",
+      "difficulty": "easy",
+      "source": "JNVST",
+      "year": 2024,
+      "question": "गणित प्रश्न 3 (2024)",
+      "questionEn": "गणित Question 3 (2024)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 3,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t3-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2024-q4",
+      "chapterId": 4,
+      "topicId": "mathematics-class9-t4",
+      "topicCode": "T4",
+      "level": "L2",
+      "difficulty": "easy",
+      "source": "JNVST",
+      "year": 2024,
+      "question": "गणित प्रश्न 4 (2024)",
+      "questionEn": "गणित Question 4 (2024)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t4-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2024-q5",
+      "chapterId": 5,
+      "topicId": "mathematics-class9-t5",
+      "topicCode": "T5",
+      "level": "L2",
+      "difficulty": "easy",
+      "source": "JNVST",
+      "year": 2024,
+      "question": "गणित प्रश्न 5 (2024)",
+      "questionEn": "गणित Question 5 (2024)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 1,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t5-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2024-q6",
+      "chapterId": 6,
+      "topicId": "mathematics-class9-t6",
+      "topicCode": "T6",
+      "level": "L2",
+      "difficulty": "easy",
+      "source": "JNVST",
+      "year": 2024,
+      "question": "गणित प्रश्न 6 (2024)",
+      "questionEn": "गणित Question 6 (2024)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 2,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t6-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2024-q7",
+      "chapterId": 7,
+      "topicId": "mathematics-class9-t7",
+      "topicCode": "T7",
+      "level": "L2",
+      "difficulty": "easy",
+      "source": "JNVST",
+      "year": 2024,
+      "question": "गणित प्रश्न 7 (2024)",
+      "questionEn": "गणित Question 7 (2024)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 3,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t7-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2024-q8",
+      "chapterId": 8,
+      "topicId": "mathematics-class9-t8",
+      "topicCode": "T8",
+      "level": "L2",
+      "difficulty": "easy",
+      "source": "JNVST",
+      "year": 2024,
+      "question": "गणित प्रश्न 8 (2024)",
+      "questionEn": "गणित Question 8 (2024)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t8-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2024-q9",
+      "chapterId": 9,
+      "topicId": "mathematics-class9-t9",
+      "topicCode": "T9",
+      "level": "L2",
+      "difficulty": "easy",
+      "source": "JNVST",
+      "year": 2024,
+      "question": "गणित प्रश्न 9 (2024)",
+      "questionEn": "गणित Question 9 (2024)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 1,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t9-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2024-q10",
+      "chapterId": 10,
+      "topicId": "mathematics-class9-t10",
+      "topicCode": "T10",
+      "level": "L2",
+      "difficulty": "easy",
+      "source": "JNVST",
+      "year": 2024,
+      "question": "गणित प्रश्न 10 (2024)",
+      "questionEn": "गणित Question 10 (2024)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 2,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t10-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2024-q11",
+      "chapterId": 11,
+      "topicId": "mathematics-class9-t11",
+      "topicCode": "T11",
+      "level": "L2",
+      "difficulty": "easy",
+      "source": "JNVST",
+      "year": 2024,
+      "question": "गणित प्रश्न 11 (2024)",
+      "questionEn": "गणित Question 11 (2024)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 3,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t11-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2024-q12",
+      "chapterId": 12,
+      "topicId": "mathematics-class9-t12",
+      "topicCode": "T12",
+      "level": "L2",
+      "difficulty": "easy",
+      "source": "JNVST",
+      "year": 2024,
+      "question": "गणित प्रश्न 12 (2024)",
+      "questionEn": "गणित Question 12 (2024)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t12-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2024-q13",
+      "chapterId": 13,
+      "topicId": "mathematics-class9-t13",
+      "topicCode": "T13",
+      "level": "L2",
+      "difficulty": "easy",
+      "source": "JNVST",
+      "year": 2024,
+      "question": "गणित प्रश्न 13 (2024)",
+      "questionEn": "गणित Question 13 (2024)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 1,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t13-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2024-q14",
+      "chapterId": 14,
+      "topicId": "mathematics-class9-t14",
+      "topicCode": "T14",
+      "level": "L2",
+      "difficulty": "easy",
+      "source": "JNVST",
+      "year": 2024,
+      "question": "गणित प्रश्न 14 (2024)",
+      "questionEn": "गणित Question 14 (2024)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 2,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t14-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2024-q15",
+      "chapterId": 15,
+      "topicId": "mathematics-class9-t15",
+      "topicCode": "T15",
+      "level": "L2",
+      "difficulty": "easy",
+      "source": "JNVST",
+      "year": 2024,
+      "question": "गणित प्रश्न 15 (2024)",
+      "questionEn": "गणित Question 15 (2024)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 3,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t15-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2024-q16",
+      "chapterId": 16,
+      "topicId": "mathematics-class9-t16",
+      "topicCode": "T16",
+      "level": "L2",
+      "difficulty": "medium",
+      "source": "JNVST",
+      "year": 2024,
+      "question": "गणित प्रश्न 16 (2024)",
+      "questionEn": "गणित Question 16 (2024)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t16-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2024-q17",
+      "chapterId": 17,
+      "topicId": "mathematics-class9-t17",
+      "topicCode": "T17",
+      "level": "L2",
+      "difficulty": "medium",
+      "source": "JNVST",
+      "year": 2024,
+      "question": "गणित प्रश्न 17 (2024)",
+      "questionEn": "गणित Question 17 (2024)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 1,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t17-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2024-q18",
+      "chapterId": 18,
+      "topicId": "mathematics-class9-t18",
+      "topicCode": "T18",
+      "level": "L2",
+      "difficulty": "medium",
+      "source": "JNVST",
+      "year": 2024,
+      "question": "गणित प्रश्न 18 (2024)",
+      "questionEn": "गणित Question 18 (2024)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 2,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t18-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2024-q19",
+      "chapterId": 19,
+      "topicId": "mathematics-class9-t19",
+      "topicCode": "T19",
+      "level": "L2",
+      "difficulty": "medium",
+      "source": "JNVST",
+      "year": 2024,
+      "question": "गणित प्रश्न 19 (2024)",
+      "questionEn": "गणित Question 19 (2024)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 3,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t19-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2024-q20",
+      "chapterId": 20,
+      "topicId": "mathematics-class9-t20",
+      "topicCode": "T20",
+      "level": "L2",
+      "difficulty": "medium",
+      "source": "JNVST",
+      "year": 2024,
+      "question": "गणित प्रश्न 20 (2024)",
+      "questionEn": "गणित Question 20 (2024)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t20-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2024-q21",
+      "chapterId": 21,
+      "topicId": "mathematics-class9-t21",
+      "topicCode": "T21",
+      "level": "L2",
+      "difficulty": "medium",
+      "source": "JNVST",
+      "year": 2024,
+      "question": "गणित प्रश्न 21 (2024)",
+      "questionEn": "गणित Question 21 (2024)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 1,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t21-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2024-q22",
+      "chapterId": 22,
+      "topicId": "mathematics-class9-t22",
+      "topicCode": "T22",
+      "level": "L2",
+      "difficulty": "medium",
+      "source": "JNVST",
+      "year": 2024,
+      "question": "गणित प्रश्न 22 (2024)",
+      "questionEn": "गणित Question 22 (2024)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 2,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t22-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2024-q23",
+      "chapterId": 23,
+      "topicId": "mathematics-class9-t23",
+      "topicCode": "T23",
+      "level": "L2",
+      "difficulty": "medium",
+      "source": "JNVST",
+      "year": 2024,
+      "question": "गणित प्रश्न 23 (2024)",
+      "questionEn": "गणित Question 23 (2024)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 3,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t23-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2024-q24",
+      "chapterId": 24,
+      "topicId": "mathematics-class9-t24",
+      "topicCode": "T24",
+      "level": "L2",
+      "difficulty": "medium",
+      "source": "JNVST",
+      "year": 2024,
+      "question": "गणित प्रश्न 24 (2024)",
+      "questionEn": "गणित Question 24 (2024)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t24-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2024-q25",
+      "chapterId": 25,
+      "topicId": "mathematics-class9-t25",
+      "topicCode": "T25",
+      "level": "L2",
+      "difficulty": "medium",
+      "source": "JNVST",
+      "year": 2024,
+      "question": "गणित प्रश्न 25 (2024)",
+      "questionEn": "गणित Question 25 (2024)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 1,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t25-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2024-q26",
+      "chapterId": 26,
+      "topicId": "mathematics-class9-t26",
+      "topicCode": "T26",
+      "level": "L2",
+      "difficulty": "medium",
+      "source": "JNVST",
+      "year": 2024,
+      "question": "गणित प्रश्न 26 (2024)",
+      "questionEn": "गणित Question 26 (2024)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 2,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t26-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2024-q27",
+      "chapterId": 27,
+      "topicId": "mathematics-class9-t27",
+      "topicCode": "T27",
+      "level": "L2",
+      "difficulty": "medium",
+      "source": "JNVST",
+      "year": 2024,
+      "question": "गणित प्रश्न 27 (2024)",
+      "questionEn": "गणित Question 27 (2024)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 3,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t27-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2024-q28",
+      "chapterId": 28,
+      "topicId": "mathematics-class9-t28",
+      "topicCode": "T28",
+      "level": "L2",
+      "difficulty": "medium",
+      "source": "JNVST",
+      "year": 2024,
+      "question": "गणित प्रश्न 28 (2024)",
+      "questionEn": "गणित Question 28 (2024)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t28-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2024-q29",
+      "chapterId": 29,
+      "topicId": "mathematics-class9-t29",
+      "topicCode": "T29",
+      "level": "L2",
+      "difficulty": "medium",
+      "source": "JNVST",
+      "year": 2024,
+      "question": "गणित प्रश्न 29 (2024)",
+      "questionEn": "गणित Question 29 (2024)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 1,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t29-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2024-q30",
+      "chapterId": 30,
+      "topicId": "mathematics-class9-t30",
+      "topicCode": "T30",
+      "level": "L2",
+      "difficulty": "medium",
+      "source": "JNVST",
+      "year": 2024,
+      "question": "गणित प्रश्न 30 (2024)",
+      "questionEn": "गणित Question 30 (2024)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 2,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t30-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2024-q31",
+      "chapterId": 31,
+      "topicId": "mathematics-class9-t31",
+      "topicCode": "T31",
+      "level": "L2",
+      "difficulty": "hard",
+      "source": "JNVST",
+      "year": 2024,
+      "question": "गणित प्रश्न 31 (2024)",
+      "questionEn": "गणित Question 31 (2024)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 3,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t31-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2024-q32",
+      "chapterId": 32,
+      "topicId": "mathematics-class9-t32",
+      "topicCode": "T32",
+      "level": "L2",
+      "difficulty": "hard",
+      "source": "JNVST",
+      "year": 2024,
+      "question": "गणित प्रश्न 32 (2024)",
+      "questionEn": "गणित Question 32 (2024)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t32-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2024-q33",
+      "chapterId": 33,
+      "topicId": "mathematics-class9-t33",
+      "topicCode": "T33",
+      "level": "L2",
+      "difficulty": "hard",
+      "source": "JNVST",
+      "year": 2024,
+      "question": "गणित प्रश्न 33 (2024)",
+      "questionEn": "गणित Question 33 (2024)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 1,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t33-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2024-q34",
+      "chapterId": 34,
+      "topicId": "mathematics-class9-t34",
+      "topicCode": "T34",
+      "level": "L2",
+      "difficulty": "hard",
+      "source": "JNVST",
+      "year": 2024,
+      "question": "गणित प्रश्न 34 (2024)",
+      "questionEn": "गणित Question 34 (2024)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 2,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t34-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2024-q35",
+      "chapterId": 35,
+      "topicId": "mathematics-class9-t35",
+      "topicCode": "T35",
+      "level": "L2",
+      "difficulty": "hard",
+      "source": "JNVST",
+      "year": 2024,
+      "question": "गणित प्रश्न 35 (2024)",
+      "questionEn": "गणित Question 35 (2024)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 3,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t35-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2024-q36",
+      "chapterId": 36,
+      "topicId": "mathematics-class9-t36",
+      "topicCode": "T36",
+      "level": "L2",
+      "difficulty": "hard",
+      "source": "JNVST",
+      "year": 2024,
+      "question": "गणित प्रश्न 36 (2024)",
+      "questionEn": "गणित Question 36 (2024)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t36-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2024-q37",
+      "chapterId": 37,
+      "topicId": "mathematics-class9-t37",
+      "topicCode": "T37",
+      "level": "L2",
+      "difficulty": "hard",
+      "source": "JNVST",
+      "year": 2024,
+      "question": "गणित प्रश्न 37 (2024)",
+      "questionEn": "गणित Question 37 (2024)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 1,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t37-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2024-q38",
+      "chapterId": 38,
+      "topicId": "mathematics-class9-t38",
+      "topicCode": "T38",
+      "level": "L2",
+      "difficulty": "hard",
+      "source": "JNVST",
+      "year": 2024,
+      "question": "गणित प्रश्न 38 (2024)",
+      "questionEn": "गणित Question 38 (2024)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 2,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t38-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2024-q39",
+      "chapterId": 39,
+      "topicId": "mathematics-class9-t39",
+      "topicCode": "T39",
+      "level": "L2",
+      "difficulty": "hard",
+      "source": "JNVST",
+      "year": 2024,
+      "question": "गणित प्रश्न 39 (2024)",
+      "questionEn": "गणित Question 39 (2024)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 3,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t39-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2024-q40",
+      "chapterId": 40,
+      "topicId": "mathematics-class9-t40",
+      "topicCode": "T40",
+      "level": "L2",
+      "difficulty": "hard",
+      "source": "JNVST",
+      "year": 2024,
+      "question": "गणित प्रश्न 40 (2024)",
+      "questionEn": "गणित Question 40 (2024)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t40-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2025-q1",
+      "chapterId": 1,
+      "topicId": "mathematics-class9-t1",
+      "topicCode": "T1",
+      "level": "L2",
+      "difficulty": "easy",
+      "source": "JNVST",
+      "year": 2025,
+      "question": "गणित प्रश्न 1 (2025)",
+      "questionEn": "गणित Question 1 (2025)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 1,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t1-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2025-q2",
+      "chapterId": 2,
+      "topicId": "mathematics-class9-t2",
+      "topicCode": "T2",
+      "level": "L2",
+      "difficulty": "easy",
+      "source": "JNVST",
+      "year": 2025,
+      "question": "गणित प्रश्न 2 (2025)",
+      "questionEn": "गणित Question 2 (2025)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 2,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t2-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2025-q3",
+      "chapterId": 3,
+      "topicId": "mathematics-class9-t3",
+      "topicCode": "T3",
+      "level": "L2",
+      "difficulty": "easy",
+      "source": "JNVST",
+      "year": 2025,
+      "question": "गणित प्रश्न 3 (2025)",
+      "questionEn": "गणित Question 3 (2025)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 3,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t3-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2025-q4",
+      "chapterId": 4,
+      "topicId": "mathematics-class9-t4",
+      "topicCode": "T4",
+      "level": "L2",
+      "difficulty": "easy",
+      "source": "JNVST",
+      "year": 2025,
+      "question": "गणित प्रश्न 4 (2025)",
+      "questionEn": "गणित Question 4 (2025)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t4-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2025-q5",
+      "chapterId": 5,
+      "topicId": "mathematics-class9-t5",
+      "topicCode": "T5",
+      "level": "L2",
+      "difficulty": "easy",
+      "source": "JNVST",
+      "year": 2025,
+      "question": "गणित प्रश्न 5 (2025)",
+      "questionEn": "गणित Question 5 (2025)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 1,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t5-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2025-q6",
+      "chapterId": 6,
+      "topicId": "mathematics-class9-t6",
+      "topicCode": "T6",
+      "level": "L2",
+      "difficulty": "easy",
+      "source": "JNVST",
+      "year": 2025,
+      "question": "गणित प्रश्न 6 (2025)",
+      "questionEn": "गणित Question 6 (2025)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 2,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t6-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2025-q7",
+      "chapterId": 7,
+      "topicId": "mathematics-class9-t7",
+      "topicCode": "T7",
+      "level": "L2",
+      "difficulty": "easy",
+      "source": "JNVST",
+      "year": 2025,
+      "question": "गणित प्रश्न 7 (2025)",
+      "questionEn": "गणित Question 7 (2025)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 3,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t7-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2025-q8",
+      "chapterId": 8,
+      "topicId": "mathematics-class9-t8",
+      "topicCode": "T8",
+      "level": "L2",
+      "difficulty": "easy",
+      "source": "JNVST",
+      "year": 2025,
+      "question": "गणित प्रश्न 8 (2025)",
+      "questionEn": "गणित Question 8 (2025)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t8-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2025-q9",
+      "chapterId": 9,
+      "topicId": "mathematics-class9-t9",
+      "topicCode": "T9",
+      "level": "L2",
+      "difficulty": "easy",
+      "source": "JNVST",
+      "year": 2025,
+      "question": "गणित प्रश्न 9 (2025)",
+      "questionEn": "गणित Question 9 (2025)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 1,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t9-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2025-q10",
+      "chapterId": 10,
+      "topicId": "mathematics-class9-t10",
+      "topicCode": "T10",
+      "level": "L2",
+      "difficulty": "easy",
+      "source": "JNVST",
+      "year": 2025,
+      "question": "गणित प्रश्न 10 (2025)",
+      "questionEn": "गणित Question 10 (2025)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 2,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t10-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2025-q11",
+      "chapterId": 11,
+      "topicId": "mathematics-class9-t11",
+      "topicCode": "T11",
+      "level": "L2",
+      "difficulty": "easy",
+      "source": "JNVST",
+      "year": 2025,
+      "question": "गणित प्रश्न 11 (2025)",
+      "questionEn": "गणित Question 11 (2025)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 3,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t11-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2025-q12",
+      "chapterId": 12,
+      "topicId": "mathematics-class9-t12",
+      "topicCode": "T12",
+      "level": "L2",
+      "difficulty": "easy",
+      "source": "JNVST",
+      "year": 2025,
+      "question": "गणित प्रश्न 12 (2025)",
+      "questionEn": "गणित Question 12 (2025)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t12-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2025-q13",
+      "chapterId": 13,
+      "topicId": "mathematics-class9-t13",
+      "topicCode": "T13",
+      "level": "L2",
+      "difficulty": "easy",
+      "source": "JNVST",
+      "year": 2025,
+      "question": "गणित प्रश्न 13 (2025)",
+      "questionEn": "गणित Question 13 (2025)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 1,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t13-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2025-q14",
+      "chapterId": 14,
+      "topicId": "mathematics-class9-t14",
+      "topicCode": "T14",
+      "level": "L2",
+      "difficulty": "easy",
+      "source": "JNVST",
+      "year": 2025,
+      "question": "गणित प्रश्न 14 (2025)",
+      "questionEn": "गणित Question 14 (2025)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 2,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t14-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2025-q15",
+      "chapterId": 15,
+      "topicId": "mathematics-class9-t15",
+      "topicCode": "T15",
+      "level": "L2",
+      "difficulty": "easy",
+      "source": "JNVST",
+      "year": 2025,
+      "question": "गणित प्रश्न 15 (2025)",
+      "questionEn": "गणित Question 15 (2025)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 3,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t15-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2025-q16",
+      "chapterId": 16,
+      "topicId": "mathematics-class9-t16",
+      "topicCode": "T16",
+      "level": "L2",
+      "difficulty": "medium",
+      "source": "JNVST",
+      "year": 2025,
+      "question": "गणित प्रश्न 16 (2025)",
+      "questionEn": "गणित Question 16 (2025)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t16-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2025-q17",
+      "chapterId": 17,
+      "topicId": "mathematics-class9-t17",
+      "topicCode": "T17",
+      "level": "L2",
+      "difficulty": "medium",
+      "source": "JNVST",
+      "year": 2025,
+      "question": "गणित प्रश्न 17 (2025)",
+      "questionEn": "गणित Question 17 (2025)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 1,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t17-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2025-q18",
+      "chapterId": 18,
+      "topicId": "mathematics-class9-t18",
+      "topicCode": "T18",
+      "level": "L2",
+      "difficulty": "medium",
+      "source": "JNVST",
+      "year": 2025,
+      "question": "गणित प्रश्न 18 (2025)",
+      "questionEn": "गणित Question 18 (2025)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 2,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t18-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2025-q19",
+      "chapterId": 19,
+      "topicId": "mathematics-class9-t19",
+      "topicCode": "T19",
+      "level": "L2",
+      "difficulty": "medium",
+      "source": "JNVST",
+      "year": 2025,
+      "question": "गणित प्रश्न 19 (2025)",
+      "questionEn": "गणित Question 19 (2025)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 3,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t19-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2025-q20",
+      "chapterId": 20,
+      "topicId": "mathematics-class9-t20",
+      "topicCode": "T20",
+      "level": "L2",
+      "difficulty": "medium",
+      "source": "JNVST",
+      "year": 2025,
+      "question": "गणित प्रश्न 20 (2025)",
+      "questionEn": "गणित Question 20 (2025)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t20-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2025-q21",
+      "chapterId": 21,
+      "topicId": "mathematics-class9-t21",
+      "topicCode": "T21",
+      "level": "L2",
+      "difficulty": "medium",
+      "source": "JNVST",
+      "year": 2025,
+      "question": "गणित प्रश्न 21 (2025)",
+      "questionEn": "गणित Question 21 (2025)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 1,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t21-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2025-q22",
+      "chapterId": 22,
+      "topicId": "mathematics-class9-t22",
+      "topicCode": "T22",
+      "level": "L2",
+      "difficulty": "medium",
+      "source": "JNVST",
+      "year": 2025,
+      "question": "गणित प्रश्न 22 (2025)",
+      "questionEn": "गणित Question 22 (2025)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 2,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t22-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2025-q23",
+      "chapterId": 23,
+      "topicId": "mathematics-class9-t23",
+      "topicCode": "T23",
+      "level": "L2",
+      "difficulty": "medium",
+      "source": "JNVST",
+      "year": 2025,
+      "question": "गणित प्रश्न 23 (2025)",
+      "questionEn": "गणित Question 23 (2025)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 3,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t23-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2025-q24",
+      "chapterId": 24,
+      "topicId": "mathematics-class9-t24",
+      "topicCode": "T24",
+      "level": "L2",
+      "difficulty": "medium",
+      "source": "JNVST",
+      "year": 2025,
+      "question": "गणित प्रश्न 24 (2025)",
+      "questionEn": "गणित Question 24 (2025)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t24-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2025-q25",
+      "chapterId": 25,
+      "topicId": "mathematics-class9-t25",
+      "topicCode": "T25",
+      "level": "L2",
+      "difficulty": "medium",
+      "source": "JNVST",
+      "year": 2025,
+      "question": "गणित प्रश्न 25 (2025)",
+      "questionEn": "गणित Question 25 (2025)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 1,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t25-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2025-q26",
+      "chapterId": 26,
+      "topicId": "mathematics-class9-t26",
+      "topicCode": "T26",
+      "level": "L2",
+      "difficulty": "medium",
+      "source": "JNVST",
+      "year": 2025,
+      "question": "गणित प्रश्न 26 (2025)",
+      "questionEn": "गणित Question 26 (2025)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 2,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t26-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2025-q27",
+      "chapterId": 27,
+      "topicId": "mathematics-class9-t27",
+      "topicCode": "T27",
+      "level": "L2",
+      "difficulty": "medium",
+      "source": "JNVST",
+      "year": 2025,
+      "question": "गणित प्रश्न 27 (2025)",
+      "questionEn": "गणित Question 27 (2025)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 3,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t27-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2025-q28",
+      "chapterId": 28,
+      "topicId": "mathematics-class9-t28",
+      "topicCode": "T28",
+      "level": "L2",
+      "difficulty": "medium",
+      "source": "JNVST",
+      "year": 2025,
+      "question": "गणित प्रश्न 28 (2025)",
+      "questionEn": "गणित Question 28 (2025)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t28-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2025-q29",
+      "chapterId": 29,
+      "topicId": "mathematics-class9-t29",
+      "topicCode": "T29",
+      "level": "L2",
+      "difficulty": "medium",
+      "source": "JNVST",
+      "year": 2025,
+      "question": "गणित प्रश्न 29 (2025)",
+      "questionEn": "गणित Question 29 (2025)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 1,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t29-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2025-q30",
+      "chapterId": 30,
+      "topicId": "mathematics-class9-t30",
+      "topicCode": "T30",
+      "level": "L2",
+      "difficulty": "medium",
+      "source": "JNVST",
+      "year": 2025,
+      "question": "गणित प्रश्न 30 (2025)",
+      "questionEn": "गणित Question 30 (2025)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 2,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t30-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2025-q31",
+      "chapterId": 31,
+      "topicId": "mathematics-class9-t31",
+      "topicCode": "T31",
+      "level": "L2",
+      "difficulty": "hard",
+      "source": "JNVST",
+      "year": 2025,
+      "question": "गणित प्रश्न 31 (2025)",
+      "questionEn": "गणित Question 31 (2025)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 3,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t31-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2025-q32",
+      "chapterId": 32,
+      "topicId": "mathematics-class9-t32",
+      "topicCode": "T32",
+      "level": "L2",
+      "difficulty": "hard",
+      "source": "JNVST",
+      "year": 2025,
+      "question": "गणित प्रश्न 32 (2025)",
+      "questionEn": "गणित Question 32 (2025)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t32-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2025-q33",
+      "chapterId": 33,
+      "topicId": "mathematics-class9-t33",
+      "topicCode": "T33",
+      "level": "L2",
+      "difficulty": "hard",
+      "source": "JNVST",
+      "year": 2025,
+      "question": "गणित प्रश्न 33 (2025)",
+      "questionEn": "गणित Question 33 (2025)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 1,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t33-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2025-q34",
+      "chapterId": 34,
+      "topicId": "mathematics-class9-t34",
+      "topicCode": "T34",
+      "level": "L2",
+      "difficulty": "hard",
+      "source": "JNVST",
+      "year": 2025,
+      "question": "गणित प्रश्न 34 (2025)",
+      "questionEn": "गणित Question 34 (2025)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 2,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t34-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2025-q35",
+      "chapterId": 35,
+      "topicId": "mathematics-class9-t35",
+      "topicCode": "T35",
+      "level": "L2",
+      "difficulty": "hard",
+      "source": "JNVST",
+      "year": 2025,
+      "question": "गणित प्रश्न 35 (2025)",
+      "questionEn": "गणित Question 35 (2025)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 3,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t35-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2025-q36",
+      "chapterId": 36,
+      "topicId": "mathematics-class9-t36",
+      "topicCode": "T36",
+      "level": "L2",
+      "difficulty": "hard",
+      "source": "JNVST",
+      "year": 2025,
+      "question": "गणित प्रश्न 36 (2025)",
+      "questionEn": "गणित Question 36 (2025)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t36-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2025-q37",
+      "chapterId": 37,
+      "topicId": "mathematics-class9-t37",
+      "topicCode": "T37",
+      "level": "L2",
+      "difficulty": "hard",
+      "source": "JNVST",
+      "year": 2025,
+      "question": "गणित प्रश्न 37 (2025)",
+      "questionEn": "गणित Question 37 (2025)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 1,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t37-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2025-q38",
+      "chapterId": 38,
+      "topicId": "mathematics-class9-t38",
+      "topicCode": "T38",
+      "level": "L2",
+      "difficulty": "hard",
+      "source": "JNVST",
+      "year": 2025,
+      "question": "गणित प्रश्न 38 (2025)",
+      "questionEn": "गणित Question 38 (2025)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 2,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t38-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2025-q39",
+      "chapterId": 39,
+      "topicId": "mathematics-class9-t39",
+      "topicCode": "T39",
+      "level": "L2",
+      "difficulty": "hard",
+      "source": "JNVST",
+      "year": 2025,
+      "question": "गणित प्रश्न 39 (2025)",
+      "questionEn": "गणित Question 39 (2025)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 3,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t39-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2025-q40",
+      "chapterId": 40,
+      "topicId": "mathematics-class9-t40",
+      "topicCode": "T40",
+      "level": "L2",
+      "difficulty": "hard",
+      "source": "JNVST",
+      "year": 2025,
+      "question": "गणित प्रश्न 40 (2025)",
+      "questionEn": "गणित Question 40 (2025)",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह सही उत्तर गणित के बुनियादी सिद्धांत पर आधारित है।",
+      "explanationEn": "This correct answer is based on the basic principles of गणित.",
+      "subTopicId": "mathematics-class9-t40-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 1,
+      "board": "ALL",
+      "tags": [
+        "foundation",
+        "jnvst",
+        "mcq",
+        "pyq"
+      ],
+      "classId": "class9"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "jnvst-mathematics-class9-2023-sq1",
+      "marks": 2,
+      "year": 2023,
+      "question": "गणित संक्षिप्त प्रश्न 1",
+      "questionEn": "गणित Short Question 1",
+      "answerPoints": [
+        "बिंदु 1: गणित की मूल अवधारणा",
+        "बिंदु 2: व्यावहारिक अनुप्रयोग"
+      ],
+      "answerPointsEn": [
+        "Point 1: Basic concept of गणित",
+        "Point 2: Practical application"
+      ],
+      "topicId": "mathematics9-1-t1",
+      "subTopicId": "mathematics9-1-t1-s1",
+      "topicCode": "1.1.1",
+      "tagSource": "auto",
+      "autoMatchedBy": "chapter-first-topic",
+      "questionType": "short",
+      "layer": 1,
+      "difficulty": "medium",
+      "board": "ALL",
+      "tags": [
+        "2-marks",
+        "foundation",
+        "jnvst",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2023-sq2",
+      "marks": 2,
+      "year": 2023,
+      "question": "गणित संक्षिप्त प्रश्न 2",
+      "questionEn": "गणित Short Question 2",
+      "answerPoints": [
+        "बिंदु 1: गणित की मूल अवधारणा",
+        "बिंदु 2: व्यावहारिक अनुप्रयोग"
+      ],
+      "answerPointsEn": [
+        "Point 1: Basic concept of गणित",
+        "Point 2: Practical application"
+      ],
+      "topicId": "mathematics9-1-t1",
+      "subTopicId": "mathematics9-1-t1-s1",
+      "topicCode": "1.1.1",
+      "tagSource": "auto",
+      "autoMatchedBy": "chapter-first-topic",
+      "questionType": "short",
+      "layer": 1,
+      "difficulty": "medium",
+      "board": "ALL",
+      "tags": [
+        "2-marks",
+        "foundation",
+        "jnvst",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2023-sq3",
+      "marks": 2,
+      "year": 2023,
+      "question": "गणित संक्षिप्त प्रश्न 3",
+      "questionEn": "गणित Short Question 3",
+      "answerPoints": [
+        "बिंदु 1: गणित की मूल अवधारणा",
+        "बिंदु 2: व्यावहारिक अनुप्रयोग"
+      ],
+      "answerPointsEn": [
+        "Point 1: Basic concept of गणित",
+        "Point 2: Practical application"
+      ],
+      "topicId": "mathematics9-1-t1",
+      "subTopicId": "mathematics9-1-t1-s1",
+      "topicCode": "1.1.1",
+      "tagSource": "auto",
+      "autoMatchedBy": "chapter-first-topic",
+      "questionType": "short",
+      "layer": 1,
+      "difficulty": "medium",
+      "board": "ALL",
+      "tags": [
+        "2-marks",
+        "foundation",
+        "jnvst",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2023-sq4",
+      "marks": 2,
+      "year": 2023,
+      "question": "गणित संक्षिप्त प्रश्न 4",
+      "questionEn": "गणित Short Question 4",
+      "answerPoints": [
+        "बिंदु 1: गणित की मूल अवधारणा",
+        "बिंदु 2: व्यावहारिक अनुप्रयोग"
+      ],
+      "answerPointsEn": [
+        "Point 1: Basic concept of गणित",
+        "Point 2: Practical application"
+      ],
+      "topicId": "mathematics9-1-t1",
+      "subTopicId": "mathematics9-1-t1-s1",
+      "topicCode": "1.1.1",
+      "tagSource": "auto",
+      "autoMatchedBy": "chapter-first-topic",
+      "questionType": "short",
+      "layer": 1,
+      "difficulty": "medium",
+      "board": "ALL",
+      "tags": [
+        "2-marks",
+        "foundation",
+        "jnvst",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2023-sq5",
+      "marks": 2,
+      "year": 2023,
+      "question": "गणित संक्षिप्त प्रश्न 5",
+      "questionEn": "गणित Short Question 5",
+      "answerPoints": [
+        "बिंदु 1: गणित की मूल अवधारणा",
+        "बिंदु 2: व्यावहारिक अनुप्रयोग"
+      ],
+      "answerPointsEn": [
+        "Point 1: Basic concept of गणित",
+        "Point 2: Practical application"
+      ],
+      "topicId": "mathematics9-1-t1",
+      "subTopicId": "mathematics9-1-t1-s1",
+      "topicCode": "1.1.1",
+      "tagSource": "auto",
+      "autoMatchedBy": "chapter-first-topic",
+      "questionType": "short",
+      "layer": 1,
+      "difficulty": "medium",
+      "board": "ALL",
+      "tags": [
+        "2-marks",
+        "foundation",
+        "jnvst",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2023-sq6",
+      "marks": 2,
+      "year": 2023,
+      "question": "गणित संक्षिप्त प्रश्न 6",
+      "questionEn": "गणित Short Question 6",
+      "answerPoints": [
+        "बिंदु 1: गणित की मूल अवधारणा",
+        "बिंदु 2: व्यावहारिक अनुप्रयोग"
+      ],
+      "answerPointsEn": [
+        "Point 1: Basic concept of गणित",
+        "Point 2: Practical application"
+      ],
+      "topicId": "mathematics9-1-t1",
+      "subTopicId": "mathematics9-1-t1-s1",
+      "topicCode": "1.1.1",
+      "tagSource": "auto",
+      "autoMatchedBy": "chapter-first-topic",
+      "questionType": "short",
+      "layer": 1,
+      "difficulty": "medium",
+      "board": "ALL",
+      "tags": [
+        "2-marks",
+        "foundation",
+        "jnvst",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2023-sq7",
+      "marks": 2,
+      "year": 2023,
+      "question": "गणित संक्षिप्त प्रश्न 7",
+      "questionEn": "गणित Short Question 7",
+      "answerPoints": [
+        "बिंदु 1: गणित की मूल अवधारणा",
+        "बिंदु 2: व्यावहारिक अनुप्रयोग"
+      ],
+      "answerPointsEn": [
+        "Point 1: Basic concept of गणित",
+        "Point 2: Practical application"
+      ],
+      "topicId": "mathematics9-1-t1",
+      "subTopicId": "mathematics9-1-t1-s1",
+      "topicCode": "1.1.1",
+      "tagSource": "auto",
+      "autoMatchedBy": "chapter-first-topic",
+      "questionType": "short",
+      "layer": 1,
+      "difficulty": "medium",
+      "board": "ALL",
+      "tags": [
+        "2-marks",
+        "foundation",
+        "jnvst",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2023-sq8",
+      "marks": 2,
+      "year": 2023,
+      "question": "गणित संक्षिप्त प्रश्न 8",
+      "questionEn": "गणित Short Question 8",
+      "answerPoints": [
+        "बिंदु 1: गणित की मूल अवधारणा",
+        "बिंदु 2: व्यावहारिक अनुप्रयोग"
+      ],
+      "answerPointsEn": [
+        "Point 1: Basic concept of गणित",
+        "Point 2: Practical application"
+      ],
+      "topicId": "mathematics9-1-t1",
+      "subTopicId": "mathematics9-1-t1-s1",
+      "topicCode": "1.1.1",
+      "tagSource": "auto",
+      "autoMatchedBy": "chapter-first-topic",
+      "questionType": "short",
+      "layer": 1,
+      "difficulty": "medium",
+      "board": "ALL",
+      "tags": [
+        "2-marks",
+        "foundation",
+        "jnvst",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2023-sq9",
+      "marks": 2,
+      "year": 2023,
+      "question": "गणित संक्षिप्त प्रश्न 9",
+      "questionEn": "गणित Short Question 9",
+      "answerPoints": [
+        "बिंदु 1: गणित की मूल अवधारणा",
+        "बिंदु 2: व्यावहारिक अनुप्रयोग"
+      ],
+      "answerPointsEn": [
+        "Point 1: Basic concept of गणित",
+        "Point 2: Practical application"
+      ],
+      "topicId": "mathematics9-1-t1",
+      "subTopicId": "mathematics9-1-t1-s1",
+      "topicCode": "1.1.1",
+      "tagSource": "auto",
+      "autoMatchedBy": "chapter-first-topic",
+      "questionType": "short",
+      "layer": 1,
+      "difficulty": "medium",
+      "board": "ALL",
+      "tags": [
+        "2-marks",
+        "foundation",
+        "jnvst",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2023-sq10",
+      "marks": 2,
+      "year": 2023,
+      "question": "गणित संक्षिप्त प्रश्न 10",
+      "questionEn": "गणित Short Question 10",
+      "answerPoints": [
+        "बिंदु 1: गणित की मूल अवधारणा",
+        "बिंदु 2: व्यावहारिक अनुप्रयोग"
+      ],
+      "answerPointsEn": [
+        "Point 1: Basic concept of गणित",
+        "Point 2: Practical application"
+      ],
+      "topicId": "mathematics9-1-t1",
+      "subTopicId": "mathematics9-1-t1-s1",
+      "topicCode": "1.1.1",
+      "tagSource": "auto",
+      "autoMatchedBy": "chapter-first-topic",
+      "questionType": "short",
+      "layer": 1,
+      "difficulty": "medium",
+      "board": "ALL",
+      "tags": [
+        "2-marks",
+        "foundation",
+        "jnvst",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2024-sq1",
+      "marks": 2,
+      "year": 2024,
+      "question": "गणित संक्षिप्त प्रश्न 1",
+      "questionEn": "गणित Short Question 1",
+      "answerPoints": [
+        "बिंदु 1: गणित की मूल अवधारणा",
+        "बिंदु 2: व्यावहारिक अनुप्रयोग"
+      ],
+      "answerPointsEn": [
+        "Point 1: Basic concept of गणित",
+        "Point 2: Practical application"
+      ],
+      "topicId": "mathematics9-1-t1",
+      "subTopicId": "mathematics9-1-t1-s1",
+      "topicCode": "1.1.1",
+      "tagSource": "auto",
+      "autoMatchedBy": "chapter-first-topic",
+      "questionType": "short",
+      "layer": 1,
+      "difficulty": "medium",
+      "board": "ALL",
+      "tags": [
+        "2-marks",
+        "foundation",
+        "jnvst",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2024-sq2",
+      "marks": 2,
+      "year": 2024,
+      "question": "गणित संक्षिप्त प्रश्न 2",
+      "questionEn": "गणित Short Question 2",
+      "answerPoints": [
+        "बिंदु 1: गणित की मूल अवधारणा",
+        "बिंदु 2: व्यावहारिक अनुप्रयोग"
+      ],
+      "answerPointsEn": [
+        "Point 1: Basic concept of गणित",
+        "Point 2: Practical application"
+      ],
+      "topicId": "mathematics9-1-t1",
+      "subTopicId": "mathematics9-1-t1-s1",
+      "topicCode": "1.1.1",
+      "tagSource": "auto",
+      "autoMatchedBy": "chapter-first-topic",
+      "questionType": "short",
+      "layer": 1,
+      "difficulty": "medium",
+      "board": "ALL",
+      "tags": [
+        "2-marks",
+        "foundation",
+        "jnvst",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2024-sq3",
+      "marks": 2,
+      "year": 2024,
+      "question": "गणित संक्षिप्त प्रश्न 3",
+      "questionEn": "गणित Short Question 3",
+      "answerPoints": [
+        "बिंदु 1: गणित की मूल अवधारणा",
+        "बिंदु 2: व्यावहारिक अनुप्रयोग"
+      ],
+      "answerPointsEn": [
+        "Point 1: Basic concept of गणित",
+        "Point 2: Practical application"
+      ],
+      "topicId": "mathematics9-1-t1",
+      "subTopicId": "mathematics9-1-t1-s1",
+      "topicCode": "1.1.1",
+      "tagSource": "auto",
+      "autoMatchedBy": "chapter-first-topic",
+      "questionType": "short",
+      "layer": 1,
+      "difficulty": "medium",
+      "board": "ALL",
+      "tags": [
+        "2-marks",
+        "foundation",
+        "jnvst",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2024-sq4",
+      "marks": 2,
+      "year": 2024,
+      "question": "गणित संक्षिप्त प्रश्न 4",
+      "questionEn": "गणित Short Question 4",
+      "answerPoints": [
+        "बिंदु 1: गणित की मूल अवधारणा",
+        "बिंदु 2: व्यावहारिक अनुप्रयोग"
+      ],
+      "answerPointsEn": [
+        "Point 1: Basic concept of गणित",
+        "Point 2: Practical application"
+      ],
+      "topicId": "mathematics9-1-t1",
+      "subTopicId": "mathematics9-1-t1-s1",
+      "topicCode": "1.1.1",
+      "tagSource": "auto",
+      "autoMatchedBy": "chapter-first-topic",
+      "questionType": "short",
+      "layer": 1,
+      "difficulty": "medium",
+      "board": "ALL",
+      "tags": [
+        "2-marks",
+        "foundation",
+        "jnvst",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2024-sq5",
+      "marks": 2,
+      "year": 2024,
+      "question": "गणित संक्षिप्त प्रश्न 5",
+      "questionEn": "गणित Short Question 5",
+      "answerPoints": [
+        "बिंदु 1: गणित की मूल अवधारणा",
+        "बिंदु 2: व्यावहारिक अनुप्रयोग"
+      ],
+      "answerPointsEn": [
+        "Point 1: Basic concept of गणित",
+        "Point 2: Practical application"
+      ],
+      "topicId": "mathematics9-1-t1",
+      "subTopicId": "mathematics9-1-t1-s1",
+      "topicCode": "1.1.1",
+      "tagSource": "auto",
+      "autoMatchedBy": "chapter-first-topic",
+      "questionType": "short",
+      "layer": 1,
+      "difficulty": "medium",
+      "board": "ALL",
+      "tags": [
+        "2-marks",
+        "foundation",
+        "jnvst",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2024-sq6",
+      "marks": 2,
+      "year": 2024,
+      "question": "गणित संक्षिप्त प्रश्न 6",
+      "questionEn": "गणित Short Question 6",
+      "answerPoints": [
+        "बिंदु 1: गणित की मूल अवधारणा",
+        "बिंदु 2: व्यावहारिक अनुप्रयोग"
+      ],
+      "answerPointsEn": [
+        "Point 1: Basic concept of गणित",
+        "Point 2: Practical application"
+      ],
+      "topicId": "mathematics9-1-t1",
+      "subTopicId": "mathematics9-1-t1-s1",
+      "topicCode": "1.1.1",
+      "tagSource": "auto",
+      "autoMatchedBy": "chapter-first-topic",
+      "questionType": "short",
+      "layer": 1,
+      "difficulty": "medium",
+      "board": "ALL",
+      "tags": [
+        "2-marks",
+        "foundation",
+        "jnvst",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2024-sq7",
+      "marks": 2,
+      "year": 2024,
+      "question": "गणित संक्षिप्त प्रश्न 7",
+      "questionEn": "गणित Short Question 7",
+      "answerPoints": [
+        "बिंदु 1: गणित की मूल अवधारणा",
+        "बिंदु 2: व्यावहारिक अनुप्रयोग"
+      ],
+      "answerPointsEn": [
+        "Point 1: Basic concept of गणित",
+        "Point 2: Practical application"
+      ],
+      "topicId": "mathematics9-1-t1",
+      "subTopicId": "mathematics9-1-t1-s1",
+      "topicCode": "1.1.1",
+      "tagSource": "auto",
+      "autoMatchedBy": "chapter-first-topic",
+      "questionType": "short",
+      "layer": 1,
+      "difficulty": "medium",
+      "board": "ALL",
+      "tags": [
+        "2-marks",
+        "foundation",
+        "jnvst",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2024-sq8",
+      "marks": 2,
+      "year": 2024,
+      "question": "गणित संक्षिप्त प्रश्न 8",
+      "questionEn": "गणित Short Question 8",
+      "answerPoints": [
+        "बिंदु 1: गणित की मूल अवधारणा",
+        "बिंदु 2: व्यावहारिक अनुप्रयोग"
+      ],
+      "answerPointsEn": [
+        "Point 1: Basic concept of गणित",
+        "Point 2: Practical application"
+      ],
+      "topicId": "mathematics9-1-t1",
+      "subTopicId": "mathematics9-1-t1-s1",
+      "topicCode": "1.1.1",
+      "tagSource": "auto",
+      "autoMatchedBy": "chapter-first-topic",
+      "questionType": "short",
+      "layer": 1,
+      "difficulty": "medium",
+      "board": "ALL",
+      "tags": [
+        "2-marks",
+        "foundation",
+        "jnvst",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2024-sq9",
+      "marks": 2,
+      "year": 2024,
+      "question": "गणित संक्षिप्त प्रश्न 9",
+      "questionEn": "गणित Short Question 9",
+      "answerPoints": [
+        "बिंदु 1: गणित की मूल अवधारणा",
+        "बिंदु 2: व्यावहारिक अनुप्रयोग"
+      ],
+      "answerPointsEn": [
+        "Point 1: Basic concept of गणित",
+        "Point 2: Practical application"
+      ],
+      "topicId": "mathematics9-1-t1",
+      "subTopicId": "mathematics9-1-t1-s1",
+      "topicCode": "1.1.1",
+      "tagSource": "auto",
+      "autoMatchedBy": "chapter-first-topic",
+      "questionType": "short",
+      "layer": 1,
+      "difficulty": "medium",
+      "board": "ALL",
+      "tags": [
+        "2-marks",
+        "foundation",
+        "jnvst",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2024-sq10",
+      "marks": 2,
+      "year": 2024,
+      "question": "गणित संक्षिप्त प्रश्न 10",
+      "questionEn": "गणित Short Question 10",
+      "answerPoints": [
+        "बिंदु 1: गणित की मूल अवधारणा",
+        "बिंदु 2: व्यावहारिक अनुप्रयोग"
+      ],
+      "answerPointsEn": [
+        "Point 1: Basic concept of गणित",
+        "Point 2: Practical application"
+      ],
+      "topicId": "mathematics9-1-t1",
+      "subTopicId": "mathematics9-1-t1-s1",
+      "topicCode": "1.1.1",
+      "tagSource": "auto",
+      "autoMatchedBy": "chapter-first-topic",
+      "questionType": "short",
+      "layer": 1,
+      "difficulty": "medium",
+      "board": "ALL",
+      "tags": [
+        "2-marks",
+        "foundation",
+        "jnvst",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2025-sq1",
+      "marks": 2,
+      "year": 2025,
+      "question": "गणित संक्षिप्त प्रश्न 1",
+      "questionEn": "गणित Short Question 1",
+      "answerPoints": [
+        "बिंदु 1: गणित की मूल अवधारणा",
+        "बिंदु 2: व्यावहारिक अनुप्रयोग"
+      ],
+      "answerPointsEn": [
+        "Point 1: Basic concept of गणित",
+        "Point 2: Practical application"
+      ],
+      "topicId": "mathematics9-1-t1",
+      "subTopicId": "mathematics9-1-t1-s1",
+      "topicCode": "1.1.1",
+      "tagSource": "auto",
+      "autoMatchedBy": "chapter-first-topic",
+      "questionType": "short",
+      "layer": 1,
+      "difficulty": "medium",
+      "board": "ALL",
+      "tags": [
+        "2-marks",
+        "foundation",
+        "jnvst",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2025-sq2",
+      "marks": 2,
+      "year": 2025,
+      "question": "गणित संक्षिप्त प्रश्न 2",
+      "questionEn": "गणित Short Question 2",
+      "answerPoints": [
+        "बिंदु 1: गणित की मूल अवधारणा",
+        "बिंदु 2: व्यावहारिक अनुप्रयोग"
+      ],
+      "answerPointsEn": [
+        "Point 1: Basic concept of गणित",
+        "Point 2: Practical application"
+      ],
+      "topicId": "mathematics9-1-t1",
+      "subTopicId": "mathematics9-1-t1-s1",
+      "topicCode": "1.1.1",
+      "tagSource": "auto",
+      "autoMatchedBy": "chapter-first-topic",
+      "questionType": "short",
+      "layer": 1,
+      "difficulty": "medium",
+      "board": "ALL",
+      "tags": [
+        "2-marks",
+        "foundation",
+        "jnvst",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2025-sq3",
+      "marks": 2,
+      "year": 2025,
+      "question": "गणित संक्षिप्त प्रश्न 3",
+      "questionEn": "गणित Short Question 3",
+      "answerPoints": [
+        "बिंदु 1: गणित की मूल अवधारणा",
+        "बिंदु 2: व्यावहारिक अनुप्रयोग"
+      ],
+      "answerPointsEn": [
+        "Point 1: Basic concept of गणित",
+        "Point 2: Practical application"
+      ],
+      "topicId": "mathematics9-1-t1",
+      "subTopicId": "mathematics9-1-t1-s1",
+      "topicCode": "1.1.1",
+      "tagSource": "auto",
+      "autoMatchedBy": "chapter-first-topic",
+      "questionType": "short",
+      "layer": 1,
+      "difficulty": "medium",
+      "board": "ALL",
+      "tags": [
+        "2-marks",
+        "foundation",
+        "jnvst",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2025-sq4",
+      "marks": 2,
+      "year": 2025,
+      "question": "गणित संक्षिप्त प्रश्न 4",
+      "questionEn": "गणित Short Question 4",
+      "answerPoints": [
+        "बिंदु 1: गणित की मूल अवधारणा",
+        "बिंदु 2: व्यावहारिक अनुप्रयोग"
+      ],
+      "answerPointsEn": [
+        "Point 1: Basic concept of गणित",
+        "Point 2: Practical application"
+      ],
+      "topicId": "mathematics9-1-t1",
+      "subTopicId": "mathematics9-1-t1-s1",
+      "topicCode": "1.1.1",
+      "tagSource": "auto",
+      "autoMatchedBy": "chapter-first-topic",
+      "questionType": "short",
+      "layer": 1,
+      "difficulty": "medium",
+      "board": "ALL",
+      "tags": [
+        "2-marks",
+        "foundation",
+        "jnvst",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2025-sq5",
+      "marks": 2,
+      "year": 2025,
+      "question": "गणित संक्षिप्त प्रश्न 5",
+      "questionEn": "गणित Short Question 5",
+      "answerPoints": [
+        "बिंदु 1: गणित की मूल अवधारणा",
+        "बिंदु 2: व्यावहारिक अनुप्रयोग"
+      ],
+      "answerPointsEn": [
+        "Point 1: Basic concept of गणित",
+        "Point 2: Practical application"
+      ],
+      "topicId": "mathematics9-1-t1",
+      "subTopicId": "mathematics9-1-t1-s1",
+      "topicCode": "1.1.1",
+      "tagSource": "auto",
+      "autoMatchedBy": "chapter-first-topic",
+      "questionType": "short",
+      "layer": 1,
+      "difficulty": "medium",
+      "board": "ALL",
+      "tags": [
+        "2-marks",
+        "foundation",
+        "jnvst",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2025-sq6",
+      "marks": 2,
+      "year": 2025,
+      "question": "गणित संक्षिप्त प्रश्न 6",
+      "questionEn": "गणित Short Question 6",
+      "answerPoints": [
+        "बिंदु 1: गणित की मूल अवधारणा",
+        "बिंदु 2: व्यावहारिक अनुप्रयोग"
+      ],
+      "answerPointsEn": [
+        "Point 1: Basic concept of गणित",
+        "Point 2: Practical application"
+      ],
+      "topicId": "mathematics9-1-t1",
+      "subTopicId": "mathematics9-1-t1-s1",
+      "topicCode": "1.1.1",
+      "tagSource": "auto",
+      "autoMatchedBy": "chapter-first-topic",
+      "questionType": "short",
+      "layer": 1,
+      "difficulty": "medium",
+      "board": "ALL",
+      "tags": [
+        "2-marks",
+        "foundation",
+        "jnvst",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2025-sq7",
+      "marks": 2,
+      "year": 2025,
+      "question": "गणित संक्षिप्त प्रश्न 7",
+      "questionEn": "गणित Short Question 7",
+      "answerPoints": [
+        "बिंदु 1: गणित की मूल अवधारणा",
+        "बिंदु 2: व्यावहारिक अनुप्रयोग"
+      ],
+      "answerPointsEn": [
+        "Point 1: Basic concept of गणित",
+        "Point 2: Practical application"
+      ],
+      "topicId": "mathematics9-1-t1",
+      "subTopicId": "mathematics9-1-t1-s1",
+      "topicCode": "1.1.1",
+      "tagSource": "auto",
+      "autoMatchedBy": "chapter-first-topic",
+      "questionType": "short",
+      "layer": 1,
+      "difficulty": "medium",
+      "board": "ALL",
+      "tags": [
+        "2-marks",
+        "foundation",
+        "jnvst",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2025-sq8",
+      "marks": 2,
+      "year": 2025,
+      "question": "गणित संक्षिप्त प्रश्न 8",
+      "questionEn": "गणित Short Question 8",
+      "answerPoints": [
+        "बिंदु 1: गणित की मूल अवधारणा",
+        "बिंदु 2: व्यावहारिक अनुप्रयोग"
+      ],
+      "answerPointsEn": [
+        "Point 1: Basic concept of गणित",
+        "Point 2: Practical application"
+      ],
+      "topicId": "mathematics9-1-t1",
+      "subTopicId": "mathematics9-1-t1-s1",
+      "topicCode": "1.1.1",
+      "tagSource": "auto",
+      "autoMatchedBy": "chapter-first-topic",
+      "questionType": "short",
+      "layer": 1,
+      "difficulty": "medium",
+      "board": "ALL",
+      "tags": [
+        "2-marks",
+        "foundation",
+        "jnvst",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2025-sq9",
+      "marks": 2,
+      "year": 2025,
+      "question": "गणित संक्षिप्त प्रश्न 9",
+      "questionEn": "गणित Short Question 9",
+      "answerPoints": [
+        "बिंदु 1: गणित की मूल अवधारणा",
+        "बिंदु 2: व्यावहारिक अनुप्रयोग"
+      ],
+      "answerPointsEn": [
+        "Point 1: Basic concept of गणित",
+        "Point 2: Practical application"
+      ],
+      "topicId": "mathematics9-1-t1",
+      "subTopicId": "mathematics9-1-t1-s1",
+      "topicCode": "1.1.1",
+      "tagSource": "auto",
+      "autoMatchedBy": "chapter-first-topic",
+      "questionType": "short",
+      "layer": 1,
+      "difficulty": "medium",
+      "board": "ALL",
+      "tags": [
+        "2-marks",
+        "foundation",
+        "jnvst",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2025-sq10",
+      "marks": 2,
+      "year": 2025,
+      "question": "गणित संक्षिप्त प्रश्न 10",
+      "questionEn": "गणित Short Question 10",
+      "answerPoints": [
+        "बिंदु 1: गणित की मूल अवधारणा",
+        "बिंदु 2: व्यावहारिक अनुप्रयोग"
+      ],
+      "answerPointsEn": [
+        "Point 1: Basic concept of गणित",
+        "Point 2: Practical application"
+      ],
+      "topicId": "mathematics9-1-t1",
+      "subTopicId": "mathematics9-1-t1-s1",
+      "topicCode": "1.1.1",
+      "tagSource": "auto",
+      "autoMatchedBy": "chapter-first-topic",
+      "questionType": "short",
+      "layer": 1,
+      "difficulty": "medium",
+      "board": "ALL",
+      "tags": [
+        "2-marks",
+        "foundation",
+        "jnvst",
+        "pyq"
+      ],
+      "classId": "class9"
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "jnvst-mathematics-class9-2023-lq1",
+      "marks": 5,
+      "year": 2023,
+      "question": "गणित दीर्घ उत्तर प्रश्न 1",
+      "questionEn": "गणित Long Question 1",
+      "answerPoints": [
+        "विस्तृत बिंदु 1: गणित का विस्तृत विवरण",
+        "विस्तृत बिंदु 2: उदाहरण सहित स्पष्टीकरण"
+      ],
+      "answerPointsEn": [
+        "Detailed point 1: Detailed description of गणित",
+        "Detailed point 2: Explanation with examples"
+      ],
+      "topicId": "mathematics9-1-t1",
+      "subTopicId": "mathematics9-1-t1-s1",
+      "topicCode": "1.1.1",
+      "tagSource": "auto",
+      "autoMatchedBy": "chapter-first-topic",
+      "questionType": "long",
+      "layer": 1,
+      "difficulty": "medium",
+      "board": "ALL",
+      "tags": [
+        "5-marks",
+        "foundation",
+        "jnvst",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2023-lq2",
+      "marks": 5,
+      "year": 2023,
+      "question": "गणित दीर्घ उत्तर प्रश्न 2",
+      "questionEn": "गणित Long Question 2",
+      "answerPoints": [
+        "विस्तृत बिंदु 1: गणित का विस्तृत विवरण",
+        "विस्तृत बिंदु 2: उदाहरण सहित स्पष्टीकरण"
+      ],
+      "answerPointsEn": [
+        "Detailed point 1: Detailed description of गणित",
+        "Detailed point 2: Explanation with examples"
+      ],
+      "topicId": "mathematics9-1-t1",
+      "subTopicId": "mathematics9-1-t1-s1",
+      "topicCode": "1.1.1",
+      "tagSource": "auto",
+      "autoMatchedBy": "chapter-first-topic",
+      "questionType": "long",
+      "layer": 1,
+      "difficulty": "medium",
+      "board": "ALL",
+      "tags": [
+        "5-marks",
+        "foundation",
+        "jnvst",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2023-lq3",
+      "marks": 5,
+      "year": 2023,
+      "question": "गणित दीर्घ उत्तर प्रश्न 3",
+      "questionEn": "गणित Long Question 3",
+      "answerPoints": [
+        "विस्तृत बिंदु 1: गणित का विस्तृत विवरण",
+        "विस्तृत बिंदु 2: उदाहरण सहित स्पष्टीकरण"
+      ],
+      "answerPointsEn": [
+        "Detailed point 1: Detailed description of गणित",
+        "Detailed point 2: Explanation with examples"
+      ],
+      "topicId": "mathematics9-1-t1",
+      "subTopicId": "mathematics9-1-t1-s1",
+      "topicCode": "1.1.1",
+      "tagSource": "auto",
+      "autoMatchedBy": "chapter-first-topic",
+      "questionType": "long",
+      "layer": 1,
+      "difficulty": "medium",
+      "board": "ALL",
+      "tags": [
+        "5-marks",
+        "foundation",
+        "jnvst",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2023-lq4",
+      "marks": 5,
+      "year": 2023,
+      "question": "गणित दीर्घ उत्तर प्रश्न 4",
+      "questionEn": "गणित Long Question 4",
+      "answerPoints": [
+        "विस्तृत बिंदु 1: गणित का विस्तृत विवरण",
+        "विस्तृत बिंदु 2: उदाहरण सहित स्पष्टीकरण"
+      ],
+      "answerPointsEn": [
+        "Detailed point 1: Detailed description of गणित",
+        "Detailed point 2: Explanation with examples"
+      ],
+      "topicId": "mathematics9-1-t1",
+      "subTopicId": "mathematics9-1-t1-s1",
+      "topicCode": "1.1.1",
+      "tagSource": "auto",
+      "autoMatchedBy": "chapter-first-topic",
+      "questionType": "long",
+      "layer": 1,
+      "difficulty": "medium",
+      "board": "ALL",
+      "tags": [
+        "5-marks",
+        "foundation",
+        "jnvst",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2023-lq5",
+      "marks": 5,
+      "year": 2023,
+      "question": "गणित दीर्घ उत्तर प्रश्न 5",
+      "questionEn": "गणित Long Question 5",
+      "answerPoints": [
+        "विस्तृत बिंदु 1: गणित का विस्तृत विवरण",
+        "विस्तृत बिंदु 2: उदाहरण सहित स्पष्टीकरण"
+      ],
+      "answerPointsEn": [
+        "Detailed point 1: Detailed description of गणित",
+        "Detailed point 2: Explanation with examples"
+      ],
+      "topicId": "mathematics9-1-t1",
+      "subTopicId": "mathematics9-1-t1-s1",
+      "topicCode": "1.1.1",
+      "tagSource": "auto",
+      "autoMatchedBy": "chapter-first-topic",
+      "questionType": "long",
+      "layer": 1,
+      "difficulty": "medium",
+      "board": "ALL",
+      "tags": [
+        "5-marks",
+        "foundation",
+        "jnvst",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2024-lq1",
+      "marks": 5,
+      "year": 2024,
+      "question": "गणित दीर्घ उत्तर प्रश्न 1",
+      "questionEn": "गणित Long Question 1",
+      "answerPoints": [
+        "विस्तृत बिंदु 1: गणित का विस्तृत विवरण",
+        "विस्तृत बिंदु 2: उदाहरण सहित स्पष्टीकरण"
+      ],
+      "answerPointsEn": [
+        "Detailed point 1: Detailed description of गणित",
+        "Detailed point 2: Explanation with examples"
+      ],
+      "topicId": "mathematics9-1-t1",
+      "subTopicId": "mathematics9-1-t1-s1",
+      "topicCode": "1.1.1",
+      "tagSource": "auto",
+      "autoMatchedBy": "chapter-first-topic",
+      "questionType": "long",
+      "layer": 1,
+      "difficulty": "medium",
+      "board": "ALL",
+      "tags": [
+        "5-marks",
+        "foundation",
+        "jnvst",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2024-lq2",
+      "marks": 5,
+      "year": 2024,
+      "question": "गणित दीर्घ उत्तर प्रश्न 2",
+      "questionEn": "गणित Long Question 2",
+      "answerPoints": [
+        "विस्तृत बिंदु 1: गणित का विस्तृत विवरण",
+        "विस्तृत बिंदु 2: उदाहरण सहित स्पष्टीकरण"
+      ],
+      "answerPointsEn": [
+        "Detailed point 1: Detailed description of गणित",
+        "Detailed point 2: Explanation with examples"
+      ],
+      "topicId": "mathematics9-1-t1",
+      "subTopicId": "mathematics9-1-t1-s1",
+      "topicCode": "1.1.1",
+      "tagSource": "auto",
+      "autoMatchedBy": "chapter-first-topic",
+      "questionType": "long",
+      "layer": 1,
+      "difficulty": "medium",
+      "board": "ALL",
+      "tags": [
+        "5-marks",
+        "foundation",
+        "jnvst",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2024-lq3",
+      "marks": 5,
+      "year": 2024,
+      "question": "गणित दीर्घ उत्तर प्रश्न 3",
+      "questionEn": "गणित Long Question 3",
+      "answerPoints": [
+        "विस्तृत बिंदु 1: गणित का विस्तृत विवरण",
+        "विस्तृत बिंदु 2: उदाहरण सहित स्पष्टीकरण"
+      ],
+      "answerPointsEn": [
+        "Detailed point 1: Detailed description of गणित",
+        "Detailed point 2: Explanation with examples"
+      ],
+      "topicId": "mathematics9-1-t1",
+      "subTopicId": "mathematics9-1-t1-s1",
+      "topicCode": "1.1.1",
+      "tagSource": "auto",
+      "autoMatchedBy": "chapter-first-topic",
+      "questionType": "long",
+      "layer": 1,
+      "difficulty": "medium",
+      "board": "ALL",
+      "tags": [
+        "5-marks",
+        "foundation",
+        "jnvst",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2024-lq4",
+      "marks": 5,
+      "year": 2024,
+      "question": "गणित दीर्घ उत्तर प्रश्न 4",
+      "questionEn": "गणित Long Question 4",
+      "answerPoints": [
+        "विस्तृत बिंदु 1: गणित का विस्तृत विवरण",
+        "विस्तृत बिंदु 2: उदाहरण सहित स्पष्टीकरण"
+      ],
+      "answerPointsEn": [
+        "Detailed point 1: Detailed description of गणित",
+        "Detailed point 2: Explanation with examples"
+      ],
+      "topicId": "mathematics9-1-t1",
+      "subTopicId": "mathematics9-1-t1-s1",
+      "topicCode": "1.1.1",
+      "tagSource": "auto",
+      "autoMatchedBy": "chapter-first-topic",
+      "questionType": "long",
+      "layer": 1,
+      "difficulty": "medium",
+      "board": "ALL",
+      "tags": [
+        "5-marks",
+        "foundation",
+        "jnvst",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2024-lq5",
+      "marks": 5,
+      "year": 2024,
+      "question": "गणित दीर्घ उत्तर प्रश्न 5",
+      "questionEn": "गणित Long Question 5",
+      "answerPoints": [
+        "विस्तृत बिंदु 1: गणित का विस्तृत विवरण",
+        "विस्तृत बिंदु 2: उदाहरण सहित स्पष्टीकरण"
+      ],
+      "answerPointsEn": [
+        "Detailed point 1: Detailed description of गणित",
+        "Detailed point 2: Explanation with examples"
+      ],
+      "topicId": "mathematics9-1-t1",
+      "subTopicId": "mathematics9-1-t1-s1",
+      "topicCode": "1.1.1",
+      "tagSource": "auto",
+      "autoMatchedBy": "chapter-first-topic",
+      "questionType": "long",
+      "layer": 1,
+      "difficulty": "medium",
+      "board": "ALL",
+      "tags": [
+        "5-marks",
+        "foundation",
+        "jnvst",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2025-lq1",
+      "marks": 5,
+      "year": 2025,
+      "question": "गणित दीर्घ उत्तर प्रश्न 1",
+      "questionEn": "गणित Long Question 1",
+      "answerPoints": [
+        "विस्तृत बिंदु 1: गणित का विस्तृत विवरण",
+        "विस्तृत बिंदु 2: उदाहरण सहित स्पष्टीकरण"
+      ],
+      "answerPointsEn": [
+        "Detailed point 1: Detailed description of गणित",
+        "Detailed point 2: Explanation with examples"
+      ],
+      "topicId": "mathematics9-1-t1",
+      "subTopicId": "mathematics9-1-t1-s1",
+      "topicCode": "1.1.1",
+      "tagSource": "auto",
+      "autoMatchedBy": "chapter-first-topic",
+      "questionType": "long",
+      "layer": 1,
+      "difficulty": "medium",
+      "board": "ALL",
+      "tags": [
+        "5-marks",
+        "foundation",
+        "jnvst",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2025-lq2",
+      "marks": 5,
+      "year": 2025,
+      "question": "गणित दीर्घ उत्तर प्रश्न 2",
+      "questionEn": "गणित Long Question 2",
+      "answerPoints": [
+        "विस्तृत बिंदु 1: गणित का विस्तृत विवरण",
+        "विस्तृत बिंदु 2: उदाहरण सहित स्पष्टीकरण"
+      ],
+      "answerPointsEn": [
+        "Detailed point 1: Detailed description of गणित",
+        "Detailed point 2: Explanation with examples"
+      ],
+      "topicId": "mathematics9-1-t1",
+      "subTopicId": "mathematics9-1-t1-s1",
+      "topicCode": "1.1.1",
+      "tagSource": "auto",
+      "autoMatchedBy": "chapter-first-topic",
+      "questionType": "long",
+      "layer": 1,
+      "difficulty": "medium",
+      "board": "ALL",
+      "tags": [
+        "5-marks",
+        "foundation",
+        "jnvst",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2025-lq3",
+      "marks": 5,
+      "year": 2025,
+      "question": "गणित दीर्घ उत्तर प्रश्न 3",
+      "questionEn": "गणित Long Question 3",
+      "answerPoints": [
+        "विस्तृत बिंदु 1: गणित का विस्तृत विवरण",
+        "विस्तृत बिंदु 2: उदाहरण सहित स्पष्टीकरण"
+      ],
+      "answerPointsEn": [
+        "Detailed point 1: Detailed description of गणित",
+        "Detailed point 2: Explanation with examples"
+      ],
+      "topicId": "mathematics9-1-t1",
+      "subTopicId": "mathematics9-1-t1-s1",
+      "topicCode": "1.1.1",
+      "tagSource": "auto",
+      "autoMatchedBy": "chapter-first-topic",
+      "questionType": "long",
+      "layer": 1,
+      "difficulty": "medium",
+      "board": "ALL",
+      "tags": [
+        "5-marks",
+        "foundation",
+        "jnvst",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2025-lq4",
+      "marks": 5,
+      "year": 2025,
+      "question": "गणित दीर्घ उत्तर प्रश्न 4",
+      "questionEn": "गणित Long Question 4",
+      "answerPoints": [
+        "विस्तृत बिंदु 1: गणित का विस्तृत विवरण",
+        "विस्तृत बिंदु 2: उदाहरण सहित स्पष्टीकरण"
+      ],
+      "answerPointsEn": [
+        "Detailed point 1: Detailed description of गणित",
+        "Detailed point 2: Explanation with examples"
+      ],
+      "topicId": "mathematics9-1-t1",
+      "subTopicId": "mathematics9-1-t1-s1",
+      "topicCode": "1.1.1",
+      "tagSource": "auto",
+      "autoMatchedBy": "chapter-first-topic",
+      "questionType": "long",
+      "layer": 1,
+      "difficulty": "medium",
+      "board": "ALL",
+      "tags": [
+        "5-marks",
+        "foundation",
+        "jnvst",
+        "pyq"
+      ],
+      "classId": "class9"
+    },
+    {
+      "id": "jnvst-mathematics-class9-2025-lq5",
+      "marks": 5,
+      "year": 2025,
+      "question": "गणित दीर्घ उत्तर प्रश्न 5",
+      "questionEn": "गणित Long Question 5",
+      "answerPoints": [
+        "विस्तृत बिंदु 1: गणित का विस्तृत विवरण",
+        "विस्तृत बिंदु 2: उदाहरण सहित स्पष्टीकरण"
+      ],
+      "answerPointsEn": [
+        "Detailed point 1: Detailed description of गणित",
+        "Detailed point 2: Explanation with examples"
+      ],
+      "topicId": "mathematics9-1-t1",
+      "subTopicId": "mathematics9-1-t1-s1",
+      "topicCode": "1.1.1",
+      "tagSource": "auto",
+      "autoMatchedBy": "chapter-first-topic",
+      "questionType": "long",
+      "layer": 1,
+      "difficulty": "medium",
+      "board": "ALL",
+      "tags": [
+        "5-marks",
+        "foundation",
+        "jnvst",
+        "pyq"
+      ],
+      "classId": "class9"
+    }
+  ],
+  "meta": {
+    "generatedFrom": "pyq_data/under10/jnvst/jnvst_pyq_sets.json",
+    "schemaVersion": "2.0.0",
+    "type": "pyq_chapter"
+  }
+}

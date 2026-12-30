@@ -1,4 +1,4 @@
-package com.bseb.revisionnotes
+package com.abhyasos.prep
 
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse

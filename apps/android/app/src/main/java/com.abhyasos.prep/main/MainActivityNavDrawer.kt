@@ -658,6 +658,16 @@ internal fun MainActivity.showNavigationDrawerDialog() {
     list.addView(makeSectionHeader(if (isEn) "STUDY" else "अध्ययन"))
     list.addView(
         makeItemCard(
+            icon = "🎯",
+            title = if (isEn) "All Exams & Entrances" else "सभी परीक्षाएँ और प्रवेश",
+            subtitle = if (isEn) "Sainik, RMS, JNVST, Madarsa, ICSE, AMU, JMI" else "सैनिक, RMS, JNVST, मदरसा, ICSE, AMU, JMI"
+        ) {
+            dialog.dismiss()
+            startActivity(Intent(hostActivity, CompetitiveExamsActivity::class.java))
+        }
+    )
+    list.addView(
+        makeItemCard(
             icon = "📅",
             title = if (isEn) "Syllabus & Calendar" else "पाठ्यक्रम व कैलेंडर",
             subtitle = if (isEn) "Syllabus & exam dates" else "सिलेबस व परीक्षा तिथियां"

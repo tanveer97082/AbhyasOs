@@ -1,0 +1,405 @@
+{
+  "schemaVersion": "2.0.0",
+  "generatedAt": "2026-12-30T19:30:38.929933+00:00",
+  "totalQuestions": 89813,
+  "byDataset": {
+    "chapter_notes": 23397,
+    "competitive_bank": 39789,
+    "model_papers": 9860,
+    "olympiad_ntse": 79,
+    "practice_bank": 14853,
+    "under10_jnvst": 1835
+  },
+  "byMarks": {
+    "1": 78058,
+    "2": 8125,
+    "3": 4,
+    "5": 3626
+  },
+  "byBoard": {
+    "ALL": 41703,
+    "BSEB": 39434,
+    "CBSE": 8676
+  },
+  "byLayer": {
+    "1": 7068,
+    "2": 38356,
+    "3": 41790,
+    "4": 2137,
+    "board": 462
+  },
+  "byDifficulty": {
+    "board": 416,
+    "easy": 4468,
+    "entrance": 46,
+    "hard": 3591,
+    "medium": 11535,
+    "ncert": 62375,
+    "normal": 1488,
+    "vvi": 5894
+  },
+  "byTag": {
+    "mcq": {
+      "total": 78058,
+      "byDataset": {
+        "chapter_notes": 16264,
+        "competitive_bank": 39584,
+        "model_papers": 7250,
+        "olympiad_ntse": 52,
+        "practice_bank": 13586,
+        "under10_jnvst": 1322
+      },
+      "byMarks": {
+        "1": 78058
+      },
+      "byLayer": {
+        "1": 3686,
+        "2": 30215,
+        "3": 41558,
+        "4": 2137,
+        "board": 462
+      }
+    },
+    "ncert": {
+      "total": 65906,
+      "byDataset": {
+        "chapter_notes": 19578,
+        "competitive_bank": 34587,
+        "model_papers": 1504,
+        "practice_bank": 10237
+      },
+      "byMarks": {
+        "1": 59139,
+        "2": 4555,
+        "3": 4,
+        "5": 2208
+      },
+      "byLayer": {
+        "1": 4814,
+        "2": 24991,
+        "3": 35791,
+        "4": 268,
+        "board": 42
+      }
+    },
+    "neet": {
+      "total": 21281,
+      "byDataset": {
+        "competitive_bank": 21230,
+        "olympiad_ntse": 51
+      },
+      "byMarks": {
+        "1": 21176,
+        "2": 84,
+        "5": 21
+      },
+      "byLayer": {
+        "1": 296,
+        "2": 2960,
+        "3": 16798,
+        "4": 1227
+      }
+    },
+    "jee-main": {
+      "total": 21159,
+      "byDataset": {
+        "competitive_bank": 21159
+      },
+      "byMarks": {
+        "1": 21059,
+        "2": 79,
+        "5": 21
+      },
+      "byLayer": {
+        "1": 522,
+        "2": 2937,
+        "3": 16497,
+        "4": 1203
+      }
+    },
+    "pyq": {
+      "total": 15745,
+      "byDataset": {
+        "chapter_notes": 3524,
+        "competitive_bank": 2691,
+        "model_papers": 7272,
+        "olympiad_ntse": 79,
+        "practice_bank": 344,
+        "under10_jnvst": 1835
+      },
+      "byMarks": {
+        "1": 11739,
+        "2": 2966,
+        "5": 1040
+      },
+      "byLayer": {
+        "1": 1894,
+        "2": 11964,
+        "3": 290,
+        "4": 1135,
+        "board": 462
+      }
+    },
+    "definition": {
+      "total": 12672,
+      "byDataset": {
+        "chapter_notes": 11166,
+        "competitive_bank": 1361,
+        "model_papers": 111,
+        "practice_bank": 34
+      },
+      "byMarks": {
+        "1": 12337,
+        "2": 305,
+        "3": 1,
+        "5": 29
+      },
+      "byLayer": {
+        "1": 11,
+        "2": 11297,
+        "3": 1364
+      }
+    },
+    "ncert-exemplar": {
+      "total": 11869,
+      "byDataset": {
+        "chapter_notes": 5571,
+        "competitive_bank": 431,
+        "model_papers": 1339,
+        "practice_bank": 4528
+      },
+      "byMarks": {
+        "1": 5425,
+        "2": 4353,
+        "3": 2,
+        "5": 2089
+      },
+      "byLayer": {
+        "1": 2762,
+        "2": 3877,
+        "3": 4962,
+        "4": 268
+      }
+    },
+    "board-official": {
+      "total": 9860,
+      "byDataset": {
+        "model_papers": 9860
+      },
+      "byMarks": {
+        "1": 7250,
+        "2": 2030,
+        "5": 580
+      },
+      "byLayer": {
+        "1": 154,
+        "2": 8721,
+        "3": 977,
+        "4": 8
+      }
+    },
+    "high-yield": {
+      "total": 9183,
+      "byDataset": {
+        "chapter_notes": 595,
+        "competitive_bank": 2405,
+        "model_papers": 2280,
+        "practice_bank": 3903
+      },
+      "byMarks": {
+        "1": 8275,
+        "2": 605,
+        "5": 303
+      },
+      "byLayer": {
+        "1": 233,
+        "2": 3135,
+        "3": 5665,
+        "4": 150
+      }
+    },
+    "2-marks": {
+      "total": 8129,
+      "byDataset": {
+        "chapter_notes": 4446,
+        "competitive_bank": 163,
+        "model_papers": 2030,
+        "olympiad_ntse": 16,
+        "practice_bank": 1136,
+        "under10_jnvst": 338
+      },
+      "byMarks": {
+        "2": 8125,
+        "3": 4
+      },
+      "byLayer": {
+        "1": 2241,
+        "2": 5709,
+        "3": 179
+      }
+    },
+    "foundation": {
+      "total": 7068,
+      "byDataset": {
+        "chapter_notes": 2372,
+        "competitive_bank": 818,
+        "model_papers": 154,
+        "practice_bank": 1889,
+        "under10_jnvst": 1835
+      },
+      "byMarks": {
+        "1": 3686,
+        "2": 2240,
+        "3": 1,
+        "5": 1141
+      },
+      "byLayer": {
+        "1": 7068
+      }
+    },
+    "numerical": {
+      "total": 5996,
+      "byDataset": {
+        "chapter_notes": 132,
+        "competitive_bank": 4777,
+        "model_papers": 51,
+        "practice_bank": 1036
+      },
+      "byMarks": {
+        "1": 5864,
+        "2": 96,
+        "3": 2,
+        "5": 34
+      },
+      "byLayer": {
+        "1": 154,
+        "2": 1760,
+        "3": 3193,
+        "4": 883,
+        "board": 6
+      }
+    },
+    "5-marks": {
+      "total": 3626,
+      "byDataset": {
+        "chapter_notes": 2687,
+        "competitive_bank": 42,
+        "model_papers": 580,
+        "olympiad_ntse": 11,
+        "practice_bank": 131,
+        "under10_jnvst": 175
+      },
+      "byMarks": {
+        "5": 3626
+      },
+      "byLayer": {
+        "1": 1141,
+        "2": 2432,
+        "3": 53
+      }
+    },
+    "expected-2027": {
+      "total": 2102,
+      "byDataset": {
+        "chapter_notes": 291,
+        "competitive_bank": 74,
+        "model_papers": 1399,
+        "practice_bank": 338
+      },
+      "byMarks": {
+        "1": 1320,
+        "2": 498,
+        "5": 284
+      },
+      "byLayer": {
+        "1": 73,
+        "2": 1767,
+        "3": 254,
+        "4": 8
+      }
+    },
+    "jnvst": {
+      "total": 1652,
+      "byDataset": {
+        "under10_jnvst": 1652
+      },
+      "byMarks": {
+        "1": 1201,
+        "2": 301,
+        "5": 150
+      },
+      "byLayer": {
+        "1": 1652
+      }
+    },
+    "derivation": {
+      "total": 757,
+      "byDataset": {
+        "chapter_notes": 286,
+        "competitive_bank": 239,
+        "model_papers": 160,
+        "olympiad_ntse": 1,
+        "practice_bank": 71
+      },
+      "byMarks": {
+        "1": 287,
+        "2": 153,
+        "5": 317
+      },
+      "byLayer": {
+        "1": 15,
+        "2": 534,
+        "3": 201,
+        "board": 7
+      }
+    },
+    "diagram": {
+      "total": 613,
+      "byDataset": {
+        "chapter_notes": 275,
+        "competitive_bank": 166,
+        "model_papers": 61,
+        "practice_bank": 111
+      },
+      "byMarks": {
+        "1": 449,
+        "2": 27,
+        "5": 137
+      },
+      "byLayer": {
+        "1": 21,
+        "2": 326,
+        "3": 263,
+        "4": 3
+      }
+    },
+    "olympiad": {
+      "total": 200,
+      "byDataset": {
+        "olympiad_ntse": 79,
+        "under10_jnvst": 121
+      },
+      "byMarks": {
+        "1": 173,
+        "2": 16,
+        "5": 11
+      },
+      "byLayer": {
+        "1": 121,
+        "3": 79
+      }
+    },
+    "jee-adv": {
+      "total": 1,
+      "byDataset": {
+        "olympiad_ntse": 1
+      },
+      "byMarks": {
+        "1": 1
+      },
+      "byLayer": {
+        "3": 1
+      }
+    }
+  }
+}

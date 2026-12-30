@@ -1,0 +1,655 @@
+{
+  "schemaVersion": "2.0.0",
+  "generatedAt": "2026-12-30T19:30:38.929933+00:00",
+  "updatedAt": "2026-12-31",
+  "source": "exam_data/exams/competitive_exams.json",
+  "sourceBytes": 19052383,
+  "totalSplitBytes": 12220410,
+  "examCount": 26,
+  "exams": [
+    {
+      "examId": "jnvst",
+      "title": "JNVST — Jawahar Navodaya Vidyalaya Selection Test",
+      "titleHi": "जेएनवीएसटी — जवाहर नवोदय विद्यालय चयन परीक्षा",
+      "tier": "foundation",
+      "targetClasses": [
+        6,
+        9
+      ],
+      "subjectCount": 4,
+      "totalMarks": 100,
+      "durationMinutes": 120,
+      "examDate": "2027-04-15",
+      "countdownEnabled": true,
+      "counts": {
+        "targetClasses": 2,
+        "subjects": 4,
+        "notes": 30,
+        "pyqSets": 4,
+        "testSets": 4,
+        "revisionSheets": 4
+      },
+      "bytes": 304228,
+      "file": "by_exam/jnvst.json"
+    },
+    {
+      "examId": "amu",
+      "title": "AMU — Aligarh Muslim University Entrance Exam",
+      "titleHi": "एएमयू — अलीगढ़ मुस्लिम विश्वविद्यालय प्रवेश परीक्षा",
+      "tier": "competitive",
+      "targetClasses": [
+        6
+      ],
+      "subjectCount": 5,
+      "totalMarks": 100,
+      "durationMinutes": 120,
+      "examDate": "2027-05-10",
+      "countdownEnabled": true,
+      "counts": {
+        "targetClasses": 1,
+        "subjects": 5,
+        "notes": 40,
+        "pyqSets": 5,
+        "testSets": 5,
+        "revisionSheets": 5
+      },
+      "bytes": 364018,
+      "file": "by_exam/amu.json"
+    },
+    {
+      "examId": "amu-class9",
+      "title": "AMU — Class 9 Entrance Exam",
+      "titleHi": "एएमयू — कक्षा 9 प्रवेश परीक्षा",
+      "tier": "competitive",
+      "targetClasses": [
+        9
+      ],
+      "subjectCount": 5,
+      "totalMarks": 100,
+      "durationMinutes": 120,
+      "examDate": "2027-05-12",
+      "countdownEnabled": true,
+      "counts": {
+        "targetClasses": 1,
+        "subjects": 5,
+        "notes": 40,
+        "pyqSets": 5,
+        "testSets": 5,
+        "revisionSheets": 5
+      },
+      "bytes": 366954,
+      "file": "by_exam/amu-class9.json"
+    },
+    {
+      "examId": "jmi",
+      "title": "JMI — Jamia Millia Islamia Entrance Exam",
+      "titleHi": "जामिया मिलिया इस्लामिया — प्रवेश परीक्षा",
+      "tier": "competitive",
+      "targetClasses": [
+        6
+      ],
+      "subjectCount": 5,
+      "totalMarks": 100,
+      "durationMinutes": 120,
+      "examDate": "2027-05-20",
+      "countdownEnabled": true,
+      "counts": {
+        "targetClasses": 1,
+        "subjects": 5,
+        "notes": 40,
+        "pyqSets": 5,
+        "testSets": 5,
+        "revisionSheets": 5
+      },
+      "bytes": 363052,
+      "file": "by_exam/jmi.json"
+    },
+    {
+      "examId": "jmi-class9",
+      "title": "JMI — Class 9 Entrance Exam",
+      "titleHi": "जामिया मिलिया इस्लामिया — कक्षा 9 प्रवेश परीक्षा",
+      "tier": "competitive",
+      "targetClasses": [
+        9
+      ],
+      "subjectCount": 5,
+      "totalMarks": 100,
+      "durationMinutes": 120,
+      "examDate": "2027-05-22",
+      "countdownEnabled": true,
+      "counts": {
+        "targetClasses": 1,
+        "subjects": 5,
+        "notes": 40,
+        "pyqSets": 5,
+        "testSets": 5,
+        "revisionSheets": 5
+      },
+      "bytes": 368504,
+      "file": "by_exam/jmi-class9.json"
+    },
+    {
+      "examId": "ntse",
+      "title": "NTSE — National Talent Search Examination",
+      "titleHi": "एनटीएसई — राष्ट्रीय प्रतिभा खोज परीक्षा",
+      "tier": "competitive",
+      "targetClasses": [
+        10
+      ],
+      "subjectCount": 4,
+      "totalMarks": 100,
+      "durationMinutes": 120,
+      "examDate": "2027-11-05",
+      "countdownEnabled": true,
+      "counts": {
+        "targetClasses": 1,
+        "subjects": 4,
+        "notes": 38,
+        "pyqSets": 4,
+        "testSets": 4,
+        "revisionSheets": 4
+      },
+      "bytes": 323427,
+      "file": "by_exam/ntse.json"
+    },
+    {
+      "examId": "olympiad",
+      "title": "Olympiad — Math, Science, English Olympiad",
+      "titleHi": "ओलंपियाड — गणित, विज्ञान, अंग्रेजी ओलंपियाड",
+      "tier": "foundation",
+      "targetClasses": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "subjectCount": 3,
+      "totalMarks": 50,
+      "durationMinutes": 60,
+      "examDate": "2027-12-01",
+      "countdownEnabled": true,
+      "counts": {
+        "targetClasses": 10,
+        "subjects": 3,
+        "notes": 22,
+        "pyqSets": 3,
+        "testSets": 3,
+        "revisionSheets": 3
+      },
+      "bytes": 213917,
+      "file": "by_exam/olympiad.json"
+    },
+    {
+      "examId": "sainik",
+      "title": "Sainik School Entrance Exam — Class 6",
+      "titleHi": "सैनिक स्कूल प्रवेश परीक्षा — कक्षा 6",
+      "tier": "competitive",
+      "targetClasses": [
+        6
+      ],
+      "subjectCount": 5,
+      "totalMarks": 150,
+      "durationMinutes": 150,
+      "examDate": "2027-01-15",
+      "countdownEnabled": true,
+      "counts": {
+        "targetClasses": 1,
+        "subjects": 5,
+        "notes": 38,
+        "pyqSets": 5,
+        "testSets": 5,
+        "revisionSheets": 5
+      },
+      "bytes": 364623,
+      "file": "by_exam/sainik.json"
+    },
+    {
+      "examId": "sainik-class9",
+      "title": "Sainik School Entrance Exam — Class 9",
+      "titleHi": "सैनिक स्कूल प्रवेश परीक्षा — कक्षा 9",
+      "tier": "competitive",
+      "targetClasses": [
+        9
+      ],
+      "subjectCount": 5,
+      "totalMarks": 150,
+      "durationMinutes": 150,
+      "examDate": "2027-01-17",
+      "countdownEnabled": true,
+      "counts": {
+        "targetClasses": 1,
+        "subjects": 5,
+        "notes": 38,
+        "pyqSets": 5,
+        "testSets": 5,
+        "revisionSheets": 5
+      },
+      "bytes": 369530,
+      "file": "by_exam/sainik-class9.json"
+    },
+    {
+      "examId": "simutala",
+      "title": "Simutala Residential School Entrance — Class 6",
+      "titleHi": "सिमुताला आवासीय विद्यालय प्रवेश परीक्षा — कक्षा 6",
+      "tier": "competitive",
+      "targetClasses": [
+        6
+      ],
+      "subjectCount": 6,
+      "totalMarks": 100,
+      "durationMinutes": 120,
+      "examDate": "2027-02-20",
+      "countdownEnabled": true,
+      "counts": {
+        "targetClasses": 1,
+        "subjects": 6,
+        "notes": 44,
+        "pyqSets": 6,
+        "testSets": 6,
+        "revisionSheets": 6
+      },
+      "bytes": 428190,
+      "file": "by_exam/simutala.json"
+    },
+    {
+      "examId": "simutala-class9",
+      "title": "Simutala Residential School Entrance — Class 9",
+      "titleHi": "सिमुताला आवासीय विद्यालय प्रवेश परीक्षा — कक्षा 9",
+      "tier": "competitive",
+      "targetClasses": [
+        9
+      ],
+      "subjectCount": 6,
+      "totalMarks": 100,
+      "durationMinutes": 120,
+      "examDate": "2027-02-22",
+      "countdownEnabled": true,
+      "counts": {
+        "targetClasses": 1,
+        "subjects": 6,
+        "notes": 44,
+        "pyqSets": 6,
+        "testSets": 6,
+        "revisionSheets": 6
+      },
+      "bytes": 434077,
+      "file": "by_exam/simutala-class9.json"
+    },
+    {
+      "examId": "islamic",
+      "title": "Islamic Studies Entrance Exam — Madarsa/Darsgah",
+      "titleHi": "इस्लामी अध्ययन प्रवेश परीक्षा — मदरसा/दारगाह",
+      "tier": "foundation",
+      "targetClasses": [
+        5,
+        8,
+        11
+      ],
+      "subjectCount": 8,
+      "totalMarks": 100,
+      "durationMinutes": 120,
+      "examDate": "2027-06-10",
+      "countdownEnabled": true,
+      "counts": {
+        "targetClasses": 3,
+        "subjects": 8,
+        "notes": 56,
+        "pyqSets": 8,
+        "testSets": 8,
+        "revisionSheets": 8
+      },
+      "bytes": 562238,
+      "file": "by_exam/islamic.json"
+    },
+    {
+      "examId": "rms",
+      "title": "RMS — Rashtriya Military School Entrance Exam",
+      "titleHi": "रास्ट्रीय सैनिक स्कूल प्रवेश परीक्षा",
+      "tier": "competitive",
+      "targetClasses": [
+        6,
+        9
+      ],
+      "subjectCount": 6,
+      "totalMarks": 150,
+      "durationMinutes": 150,
+      "examDate": "2027-02-10",
+      "countdownEnabled": true,
+      "counts": {
+        "targetClasses": 2,
+        "subjects": 6,
+        "notes": 44,
+        "pyqSets": 6,
+        "testSets": 6,
+        "revisionSheets": 6
+      },
+      "bytes": 426958,
+      "file": "by_exam/rms.json"
+    },
+    {
+      "examId": "rms-class9",
+      "title": "RMS — Rashtriya Military School Entrance Exam — Class 9",
+      "titleHi": "रास्ट्रीय सैनिक स्कूल प्रवेश परीक्षा — कक्षा 9",
+      "tier": "competitive",
+      "targetClasses": [
+        9
+      ],
+      "subjectCount": 6,
+      "totalMarks": 150,
+      "durationMinutes": 150,
+      "examDate": "2027-02-12",
+      "countdownEnabled": true,
+      "counts": {
+        "targetClasses": 1,
+        "subjects": 6,
+        "notes": 44,
+        "pyqSets": 6,
+        "testSets": 6,
+        "revisionSheets": 6
+      },
+      "bytes": 433632,
+      "file": "by_exam/rms-class9.json"
+    },
+    {
+      "examId": "rimc",
+      "title": "RIMC — Rashtriya Indian Military College Entrance Exam — Class 8",
+      "titleHi": "रास्ट्रीय भारतीय सैन्य कॉलेज प्रवेश परीक्षा — कक्षा 8",
+      "tier": "competitive",
+      "targetClasses": [
+        8
+      ],
+      "subjectCount": 4,
+      "totalMarks": 100,
+      "durationMinutes": 120,
+      "examDate": "2027-03-05",
+      "countdownEnabled": true,
+      "counts": {
+        "targetClasses": 1,
+        "subjects": 4,
+        "notes": 32,
+        "pyqSets": 4,
+        "testSets": 4,
+        "revisionSheets": 4
+      },
+      "bytes": 294753,
+      "file": "by_exam/rimc.json"
+    },
+    {
+      "examId": "emrs",
+      "title": "EMRS — Eklavya Model Residential School Entrance Exam — Class 6",
+      "titleHi": "एकलव्य मॉडल आवासीय विद्यालय प्रवेश परीक्षा — कक्षा 6",
+      "tier": "competitive",
+      "targetClasses": [
+        6
+      ],
+      "subjectCount": 5,
+      "totalMarks": 100,
+      "durationMinutes": 120,
+      "examDate": "2027-03-20",
+      "countdownEnabled": true,
+      "counts": {
+        "targetClasses": 1,
+        "subjects": 5,
+        "notes": 40,
+        "pyqSets": 5,
+        "testSets": 5,
+        "revisionSheets": 5
+      },
+      "bytes": 364618,
+      "file": "by_exam/emrs.json"
+    },
+    {
+      "examId": "kvs",
+      "title": "KVS — Kendriya Vidyalaya Admission Test",
+      "titleHi": "केंद्रीय विद्यालय प्रवेश परीक्षा",
+      "tier": "foundation",
+      "targetClasses": [
+        1,
+        6,
+        9
+      ],
+      "subjectCount": 4,
+      "totalMarks": 100,
+      "durationMinutes": 90,
+      "examDate": "2027-04-01",
+      "countdownEnabled": true,
+      "counts": {
+        "targetClasses": 3,
+        "subjects": 4,
+        "notes": 26,
+        "pyqSets": 4,
+        "testSets": 4,
+        "revisionSheets": 4
+      },
+      "bytes": 267121,
+      "file": "by_exam/kvs.json"
+    },
+    {
+      "examId": "amu-class11",
+      "title": "AMU — Class 11 Entrance Exam",
+      "titleHi": "एएमयू — कक्षा 11 प्रवेश परीक्षा",
+      "tier": "competitive",
+      "targetClasses": [
+        11
+      ],
+      "subjectCount": 7,
+      "totalMarks": 100,
+      "durationMinutes": 120,
+      "examDate": "2027-05-14",
+      "countdownEnabled": true,
+      "counts": {
+        "targetClasses": 1,
+        "subjects": 7,
+        "notes": 54,
+        "pyqSets": 7,
+        "testSets": 7,
+        "revisionSheets": 7
+      },
+      "bytes": 511486,
+      "file": "by_exam/amu-class11.json"
+    },
+    {
+      "examId": "jmi-class11",
+      "title": "JMI — Class 11 Entrance Exam",
+      "titleHi": "जामिया मिलिया इस्लामिया — कक्षा 11 प्रवेश परीक्षा",
+      "tier": "competitive",
+      "targetClasses": [
+        11
+      ],
+      "subjectCount": 6,
+      "totalMarks": 100,
+      "durationMinutes": 120,
+      "examDate": "2027-05-24",
+      "countdownEnabled": true,
+      "counts": {
+        "targetClasses": 1,
+        "subjects": 6,
+        "notes": 48,
+        "pyqSets": 6,
+        "testSets": 6,
+        "revisionSheets": 6
+      },
+      "bytes": 448132,
+      "file": "by_exam/jmi-class11.json"
+    },
+    {
+      "examId": "madarsa-munshi",
+      "title": "Bihar Madarsa Board — Munshi/Faukani Exam",
+      "titleHi": "बिहार मदरसा बोर्ड — मुंशी/फौकानि परीक्षा",
+      "tier": "board",
+      "targetClasses": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "subjectCount": 6,
+      "totalMarks": 100,
+      "durationMinutes": 120,
+      "examDate": "2027-03-15",
+      "countdownEnabled": true,
+      "counts": {
+        "targetClasses": 4,
+        "subjects": 6,
+        "notes": 32,
+        "pyqSets": 6,
+        "testSets": 6,
+        "revisionSheets": 6
+      },
+      "bytes": 382323,
+      "file": "by_exam/madarsa-munshi.json"
+    },
+    {
+      "examId": "madarsa-maulvi",
+      "title": "Bihar Madarsa Board — Maulvi Exam (Class 10 Equivalent)",
+      "titleHi": "बिहार मदरसा बोर्ड — मौलवी परीक्षा (कक्षा 10 समतुल्य)",
+      "tier": "board",
+      "targetClasses": [
+        10
+      ],
+      "subjectCount": 10,
+      "totalMarks": 150,
+      "durationMinutes": 180,
+      "examDate": "2027-03-20",
+      "countdownEnabled": true,
+      "counts": {
+        "targetClasses": 1,
+        "subjects": 10,
+        "notes": 60,
+        "pyqSets": 10,
+        "testSets": 10,
+        "revisionSheets": 10
+      },
+      "bytes": 663098,
+      "file": "by_exam/madarsa-maulvi.json"
+    },
+    {
+      "examId": "madarsa-alim",
+      "title": "Bihar Madarsa Board — Alim Exam (Class 12 Equivalent)",
+      "titleHi": "बिहार मदरसा बोर्ड — आलिम परीक्षा (कक्षा 12 समतुल्य)",
+      "tier": "board",
+      "targetClasses": [
+        12
+      ],
+      "subjectCount": 10,
+      "totalMarks": 150,
+      "durationMinutes": 180,
+      "examDate": "2027-03-25",
+      "countdownEnabled": true,
+      "counts": {
+        "targetClasses": 1,
+        "subjects": 10,
+        "notes": 80,
+        "pyqSets": 10,
+        "testSets": 10,
+        "revisionSheets": 10
+      },
+      "bytes": 730511,
+      "file": "by_exam/madarsa-alim.json"
+    },
+    {
+      "examId": "madarsa-kamil",
+      "title": "Bihar Madarsa Board — Kamil Exam (Graduation Equivalent)",
+      "titleHi": "बिहार मदरसा बोर्ड — कामिल परीक्षा (स्नातक समतुल्य)",
+      "tier": "board",
+      "targetClasses": [
+        13,
+        14,
+        15
+      ],
+      "subjectCount": 9,
+      "totalMarks": 200,
+      "durationMinutes": 240,
+      "examDate": "2027-03-30",
+      "countdownEnabled": true,
+      "counts": {
+        "targetClasses": 3,
+        "subjects": 9,
+        "notes": 92,
+        "pyqSets": 9,
+        "testSets": 9,
+        "revisionSheets": 9
+      },
+      "bytes": 728668,
+      "file": "by_exam/madarsa-kamil.json"
+    },
+    {
+      "examId": "icse-class10",
+      "title": "ICSE — Class 10 Board Exam",
+      "titleHi": "आईसीएसई — कक्षा 10 बोर्ड परीक्षा",
+      "tier": "board",
+      "targetClasses": [
+        10
+      ],
+      "subjectCount": 11,
+      "totalMarks": 100,
+      "durationMinutes": 120,
+      "examDate": "2027-02-15",
+      "countdownEnabled": true,
+      "counts": {
+        "targetClasses": 1,
+        "subjects": 11,
+        "notes": 78,
+        "pyqSets": 11,
+        "testSets": 11,
+        "revisionSheets": 11
+      },
+      "bytes": 861982,
+      "file": "by_exam/icse-class10.json"
+    },
+    {
+      "examId": "isc-class11",
+      "title": "ISC — Class 11 Board Exam",
+      "titleHi": "आईएससी — कक्षा 11 बोर्ड परीक्षा",
+      "tier": "board",
+      "targetClasses": [
+        11
+      ],
+      "subjectCount": 9,
+      "totalMarks": 100,
+      "durationMinutes": 120,
+      "examDate": "2027-02-20",
+      "countdownEnabled": true,
+      "counts": {
+        "targetClasses": 1,
+        "subjects": 9,
+        "notes": 94,
+        "pyqSets": 9,
+        "testSets": 9,
+        "revisionSheets": 9
+      },
+      "bytes": 822185,
+      "file": "by_exam/isc-class11.json"
+    },
+    {
+      "examId": "isc-class12",
+      "title": "ISC — Class 12 Board Exam",
+      "titleHi": "आईएससी — कक्षा 12 बोर्ड परीक्षा",
+      "tier": "board",
+      "targetClasses": [
+        12
+      ],
+      "subjectCount": 9,
+      "totalMarks": 100,
+      "durationMinutes": 120,
+      "examDate": "2027-02-22",
+      "countdownEnabled": true,
+      "counts": {
+        "targetClasses": 1,
+        "subjects": 9,
+        "notes": 94,
+        "pyqSets": 9,
+        "testSets": 9,
+        "revisionSheets": 9
+      },
+      "bytes": 822185,
+      "file": "by_exam/isc-class12.json"
+    }
+  ]
+}

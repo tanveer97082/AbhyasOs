@@ -1,0 +1,499 @@
+{
+  "timers": [
+    {
+      "examId": "jnvst",
+      "examNameHi": "जेएनवीएसटी 2027",
+      "examNameEn": "JNVST 2027",
+      "examDate": "2027-04-15",
+      "classes": [
+        6,
+        9
+      ],
+      "subjects": [
+        "mental-ability",
+        "arithmetic",
+        "language-hindi",
+        "language-english"
+      ],
+      "active": true
+    },
+    {
+      "examId": "amu",
+      "examNameHi": "एएमयू कक्षा 6 प्रवेश परीक्षा 2027",
+      "examNameEn": "AMU Class 6 Entrance Exam 2027",
+      "examDate": "2027-05-10",
+      "classes": [
+        6
+      ],
+      "subjects": [
+        "math",
+        "science",
+        "english",
+        "hindi",
+        "gk"
+      ],
+      "active": true
+    },
+    {
+      "examId": "amu-class9",
+      "examNameHi": "एएमयू कक्षा 9 प्रवेश परीक्षा 2027",
+      "examNameEn": "AMU Class 9 Entrance Exam 2027",
+      "examDate": "2027-05-12",
+      "classes": [
+        9
+      ],
+      "subjects": [
+        "math",
+        "science",
+        "english",
+        "hindi",
+        "gk"
+      ],
+      "active": true
+    },
+    {
+      "examId": "jmi",
+      "examNameHi": "जामिया मिलिया इस्लामिया कक्षा 6 प्रवेश 2027",
+      "examNameEn": "JMI Class 6 Entrance 2027",
+      "examDate": "2027-05-20",
+      "classes": [
+        6
+      ],
+      "subjects": [
+        "math",
+        "science",
+        "english",
+        "hindi",
+        "gk"
+      ],
+      "active": true
+    },
+    {
+      "examId": "jmi-class9",
+      "examNameHi": "जामिया मिलिया इस्लामिया कक्षा 9 प्रवेश 2027",
+      "examNameEn": "JMI Class 9 Entrance 2027",
+      "examDate": "2027-05-22",
+      "classes": [
+        9
+      ],
+      "subjects": [
+        "math",
+        "science",
+        "english",
+        "hindi",
+        "gk"
+      ],
+      "active": true
+    },
+    {
+      "examId": "ntse",
+      "examNameHi": "एनटीएसई 2027",
+      "examNameEn": "NTSE 2027",
+      "examDate": "2027-11-05",
+      "classes": [
+        10
+      ],
+      "subjects": [
+        "mental-ability",
+        "science",
+        "math",
+        "socialscience"
+      ],
+      "active": true
+    },
+    {
+      "examId": "olympiad",
+      "examNameHi": "ओलंपियाड 2027",
+      "examNameEn": "Olympiad 2027",
+      "examDate": "2027-12-01",
+      "classes": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "subjects": [
+        "math",
+        "science",
+        "english"
+      ],
+      "active": true
+    },
+    {
+      "examId": "sainik",
+      "examNameHi": "सैनिक स्कूल प्रवेश परीक्षा 2027 — कक्षा 6",
+      "examNameEn": "Sainik School Entrance 2027 — Class 6",
+      "examDate": "2027-01-15",
+      "classes": [
+        6
+      ],
+      "subjects": [
+        "math",
+        "english",
+        "gk",
+        "reasoning",
+        "intelligence"
+      ],
+      "active": true
+    },
+    {
+      "examId": "sainik-class9",
+      "examNameHi": "सैनिक स्कूल प्रवेश परीक्षा 2027 — कक्षा 9",
+      "examNameEn": "Sainik School Entrance 2027 — Class 9",
+      "examDate": "2027-01-17",
+      "classes": [
+        9
+      ],
+      "subjects": [
+        "math",
+        "english",
+        "gk",
+        "reasoning",
+        "intelligence"
+      ],
+      "active": true
+    },
+    {
+      "examId": "simutala",
+      "examNameHi": "सिमुताला आवासीय विद्यालय प्रवेश 2027 — कक्षा 6",
+      "examNameEn": "Simutala School Entrance 2027 — Class 6",
+      "examDate": "2027-02-20",
+      "classes": [
+        6
+      ],
+      "subjects": [
+        "math",
+        "science",
+        "english",
+        "hindi",
+        "reasoning",
+        "gk"
+      ],
+      "active": true
+    },
+    {
+      "examId": "simutala-class9",
+      "examNameHi": "सिमुताला आवासीय विद्यालय प्रवेश 2027 — कक्षा 9",
+      "examNameEn": "Simutala School Entrance 2027 — Class 9",
+      "examDate": "2027-02-22",
+      "classes": [
+        9
+      ],
+      "subjects": [
+        "math",
+        "science",
+        "english",
+        "hindi",
+        "reasoning",
+        "gk"
+      ],
+      "active": true
+    },
+    {
+      "examId": "islamic",
+      "examNameHi": "इस्लामी अध्ययन प्रवेश परीक्षा 2027",
+      "examNameEn": "Islamic Studies Entrance 2027",
+      "examDate": "2027-06-10",
+      "classes": [
+        5,
+        8,
+        11
+      ],
+      "subjects": [
+        "quran",
+        "hadith",
+        "fiqh",
+        "history",
+        "seerah",
+        "arabic",
+        "aqeedah",
+        "akhlaq"
+      ],
+      "active": true
+    },
+    {
+      "examId": "rms",
+      "examNameHi": "रास्ट्रीय सैनिक स्कूल प्रवेश परीक्षा 2027 — कक्षा 6",
+      "examNameEn": "RMS Entrance 2027 — Class 6",
+      "examDate": "2027-02-10",
+      "classes": [
+        6
+      ],
+      "subjects": [
+        "math",
+        "english",
+        "hindi",
+        "gk",
+        "reasoning",
+        "intelligence"
+      ],
+      "active": true
+    },
+    {
+      "examId": "rms-class9",
+      "examNameHi": "रास्ट्रीय सैनिक स्कूल प्रवेश परीक्षा 2027 — कक्षा 9",
+      "examNameEn": "RMS Entrance 2027 — Class 9",
+      "examDate": "2027-02-12",
+      "classes": [
+        9
+      ],
+      "subjects": [
+        "math",
+        "english",
+        "hindi",
+        "gk",
+        "reasoning",
+        "intelligence"
+      ],
+      "active": true
+    },
+    {
+      "examId": "rimc",
+      "examNameHi": "रास्ट्रीय भारतीय सैन्य कॉलेज प्रवेश 2027 — कक्षा 8",
+      "examNameEn": "RIMC Entrance 2027 — Class 8",
+      "examDate": "2027-03-05",
+      "classes": [
+        8
+      ],
+      "subjects": [
+        "math",
+        "english",
+        "gk",
+        "reasoning"
+      ],
+      "active": true
+    },
+    {
+      "examId": "emrs",
+      "examNameHi": "एकलव्य मॉडल आवासीय विद्यालय प्रवेश 2027 — कक्षा 6",
+      "examNameEn": "EMRS Entrance 2027 — Class 6",
+      "examDate": "2027-03-20",
+      "classes": [
+        6
+      ],
+      "subjects": [
+        "math",
+        "science",
+        "english",
+        "hindi",
+        "gk"
+      ],
+      "active": true
+    },
+    {
+      "examId": "kvs",
+      "examNameHi": "केंद्रीय विद्यालय प्रवेश परीक्षा 2027",
+      "examNameEn": "KVS Admission Test 2027",
+      "examDate": "2027-04-01",
+      "classes": [
+        1,
+        6,
+        9
+      ],
+      "subjects": [
+        "math",
+        "english",
+        "hindi",
+        "gk"
+      ],
+      "active": true
+    },
+    {
+      "examId": "amu-class11",
+      "examNameHi": "एएमयू कक्षा 11 प्रवेश परीक्षा 2027",
+      "examNameEn": "AMU Class 11 Entrance Exam 2027",
+      "examDate": "2027-05-14",
+      "classes": [
+        11
+      ],
+      "subjects": [
+        "math",
+        "science",
+        "english",
+        "hindi",
+        "urdu",
+        "islamic-studies",
+        "gk"
+      ],
+      "active": true
+    },
+    {
+      "examId": "jmi-class11",
+      "examNameHi": "जामिया मिलिया इस्लामिया कक्षा 11 प्रवेश 2027",
+      "examNameEn": "JMI Class 11 Entrance 2027",
+      "examDate": "2027-05-24",
+      "classes": [
+        11
+      ],
+      "subjects": [
+        "math",
+        "science",
+        "english",
+        "urdu",
+        "islamic-studies",
+        "gk"
+      ],
+      "active": true
+    },
+    {
+      "examId": "madarsa-munshi",
+      "examNameHi": "बिहार मदरसा बोर्ड मुंशी/फौकानि परीक्षा 2027",
+      "examNameEn": "Bihar Madarsa Board Munshi/Faukani 2027",
+      "examDate": "2027-03-15",
+      "classes": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "subjects": [
+        "quran",
+        "hadith",
+        "fiqh",
+        "arabic",
+        "urdu",
+        "gk"
+      ],
+      "active": true
+    },
+    {
+      "examId": "madarsa-maulvi",
+      "examNameHi": "बिहार मदरसा बोर्ड मौलवी परीक्षा 2027",
+      "examNameEn": "Bihar Madarsa Board Maulvi 2027",
+      "examDate": "2027-03-20",
+      "classes": [
+        10
+      ],
+      "subjects": [
+        "quran",
+        "hadith",
+        "fiqh",
+        "history",
+        "seerah",
+        "arabic",
+        "urdu",
+        "aqeedah",
+        "akhlaq",
+        "gk"
+      ],
+      "active": true
+    },
+    {
+      "examId": "madarsa-alim",
+      "examNameHi": "बिहार मदरसा बोर्ड आलिम परीक्षा 2027",
+      "examNameEn": "Bihar Madarsa Board Alim 2027",
+      "examDate": "2027-03-25",
+      "classes": [
+        12
+      ],
+      "subjects": [
+        "quran",
+        "hadith",
+        "fiqh",
+        "history",
+        "seerah",
+        "arabic",
+        "urdu",
+        "aqeedah",
+        "akhlaq",
+        "gk"
+      ],
+      "active": true
+    },
+    {
+      "examId": "madarsa-kamil",
+      "examNameHi": "बिहार मदरसा बोर्ड कामिल परीक्षा 2027",
+      "examNameEn": "Bihar Madarsa Board Kamil 2027",
+      "examDate": "2027-03-30",
+      "classes": [
+        13,
+        14,
+        15
+      ],
+      "subjects": [
+        "quran",
+        "hadith",
+        "fiqh",
+        "history",
+        "seerah",
+        "arabic",
+        "urdu",
+        "aqeedah",
+        "akhlaq"
+      ],
+      "active": true
+    },
+    {
+      "examId": "icse-class10",
+      "examNameHi": "आईसीएसई कक्षा 10 बोर्ड परीक्षा 2027",
+      "examNameEn": "ICSE Class 10 Board Exam 2027",
+      "examDate": "2027-02-15",
+      "classes": [
+        10
+      ],
+      "subjects": [
+        "english",
+        "english-lit",
+        "hindi",
+        "math",
+        "physics",
+        "chemistry",
+        "biology",
+        "history",
+        "geography",
+        "economics",
+        "computer"
+      ],
+      "active": true
+    },
+    {
+      "examId": "isc-class11",
+      "examNameHi": "आईएससी कक्षा 11 बोर्ड परीक्षा 2027",
+      "examNameEn": "ISC Class 11 Board Exam 2027",
+      "examDate": "2027-02-20",
+      "classes": [
+        11
+      ],
+      "subjects": [
+        "english",
+        "math",
+        "physics",
+        "chemistry",
+        "biology",
+        "english-lit",
+        "hindi",
+        "economics",
+        "computer"
+      ],
+      "active": true
+    },
+    {
+      "examId": "isc-class12",
+      "examNameHi": "आईएससी कक्षा 12 बोर्ड परीक्षा 2027",
+      "examNameEn": "ISC Class 12 Board Exam 2027",
+      "examDate": "2027-02-22",
+      "classes": [
+        12
+      ],
+      "subjects": [
+        "english",
+        "math",
+        "physics",
+        "chemistry",
+        "biology",
+        "english-lit",
+        "hindi",
+        "economics",
+        "computer"
+      ],
+      "active": true
+    }
+  ],
+  "updatedAt": "2026-12-31"
+}

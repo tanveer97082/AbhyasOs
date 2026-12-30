@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="hi" data-theme="abhyas-dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>AbhyasOS — Navigation Panel + All Settings Review</title>
+<style>
+  :root{
+    --bg:#09090B; --card:#111318; --card2:#171C24; --line:#232A35;
+    --ink:#F8FAFC; --muted:#94A3B8; --accent:#10B981; --accent-ink:#06281C;
+    --danger:#DC2626; --warn:#FBBF24; --blue:#38BDF8;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,'Noto Sans Devanagari',sans-serif}
+  a{color:var(--accent)}
+  .wrap{max-width:1180px;margin:0 auto;padding:18px 14px 48px}
+  h1{font-size:21px;margin:4px 0 4px}
+  .sub{color:var(--muted);font-size:13px;line-height:1.55;margin:0 0 10px}
+  .src{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 14px}
+  .src code{font-size:11px;background:var(--card2);border:1px solid var(--line);border-radius:999px;padding:4px 9px;color:#CBD5E1}
+  .controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;margin-bottom:16px}
+  .controls .lbl{font-size:12px;color:var(--muted);font-weight:700}
+  .seg{display:inline-flex;background:#0B0F14;border:1px solid var(--line);border-radius:999px;padding:3px}
+  .seg button{border:0;background:transparent;color:var(--muted);font:inherit;font-size:12.5px;font-weight:700;padding:7px 12px;border-radius:999px;cursor:pointer}
+  .seg button.on{background:var(--accent);color:var(--accent-ink)}
+  .btn{border:1px solid var(--accent);color:var(--accent);background:rgba(16,185,129,.08);font:inherit;font-size:12.5px;font-weight:800;padding:8px 13px;border-radius:10px;cursor:pointer}
+  .btn.solid{background:var(--accent);color:var(--accent-ink)}
+  .btn:active{transform:scale(.98)}
+  .grid{display:grid;grid-template-columns:390px 1fr;gap:18px;align-items:start}
+  @media(max-width:900px){.grid{grid-template-columns:1fr}.phone-col{margin:0 auto}}
+  /* ---------- PHONE ---------- */
+  .phone-col{position:sticky;top:12px}
+  @media(max-width:900px){.phone-col{position:static}}
+  .phone{width:min(390px,100%);height:760px;max-height:88vh;margin:0 auto;border:10px solid #1C222C;border-radius:38px;overflow:hidden;position:relative;background:#0B0F14;box-shadow:0 24px 60px rgba(0,0,0,.55)}
+  .dashbg{position:absolute;inset:0;padding:16px;background:linear-gradient(180deg,#0E141B,#09090B)}
+  .dashbg .tb{height:52px;border-radius:12px;background:#10161F;border:1px solid var(--line);display:flex;align-items:center;gap:10px;padding:0 12px;color:var(--muted);font-size:13px}
+  .dashbg .sk{height:110px;border-radius:16px;background:#111926;border:1px solid var(--line);margin-top:14px}
+  .dashbg .sk2{height:64px}
+  .dashbg .hint{margin-top:14px;font-size:12px;color:var(--muted);text-align:center;line-height:1.5}
+  /* drawer = MainActivityNavDrawer.kt replica */
+  .backdrop{position:absolute;inset:0;background:rgba(2,6,23,.55);display:flex}
+  .drawer{width:84%;max-width:336px;min-width:270px;height:100%;background:#0D1117;display:flex;flex-direction:column;box-shadow:18px 0 40px rgba(0,0,0,.4)}
+  .d-head{background:var(--card);padding:20px 16px 14px;border-bottom:1px solid var(--line)}
+  .d-row{display:flex;align-items:center;gap:12px}
+  .avatar{width:42px;height:42px;border-radius:50%;background:#1B2432;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;font-size:17px;flex:none}
+  .avatar.signed{background:var(--accent);color:var(--accent-ink);font-weight:900;border:0}
+  .d-name{font-weight:800;font-size:16px;display:flex;align-items:center;gap:6px;min-width:0}
+  .role{font-size:10px;font-weight:800;background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:2px 6px}
+  .role.staff{background:var(--danger);color:#fff}
+  .d-meta{color:var(--muted);font-size:11.5px;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .d-prof{color:var(--accent);font-size:11px;font-weight:800;margin-top:2px}
+  .d-close{margin-left:auto;color:var(--muted);font-size:17px;padding:10px;cursor:pointer;flex:none}
+  .d-auth{display:flex;gap:8px;margin-top:10px}
+  .d-auth .btn{flex:1;min-height:44px}
+  .d-scroll{flex:1;overflow-y:auto;padding:10px 12px 24px;touch-action:pan-y}
+  .d-sec{color:var(--muted);font-size:10.5px;font-weight:800;letter-spacing:.08em;padding:8px 2px 6px}
+  .d-card{background:var(--card);border:1px solid var(--line);border-radius:11px;padding:10px 12px;margin-bottom:8px;display:flex;align-items:center;gap:10px;cursor:pointer}
+  .d-card:active{background:var(--card2)}
+  .d-ic{width:28px;text-align:center;font-size:16.5px;flex:none}
+  .d-t{font-weight:800;font-size:13.5px}
+  .d-s{color:var(--muted);font-size:11.2px}
+  .d-chev{margin-left:auto;color:var(--muted);font-size:16px}
+  .badge{margin-left:auto;background:var(--danger);color:#fff;font-size:10.5px;font-weight:800;border-radius:12px;padding:2px 7px}
+  .d-foot{background:var(--card);border-top:1px solid var(--line);padding:10px 14px 12px;color:var(--muted);font-size:11.2px}
+  .ai-btns{display:flex;gap:6px;margin-top:10px}
+  .ai-btns .btn{flex:1;font-size:11.5px;padding:10px 4px;text-align:center}
+  .bm-list{display:none;margin:0 0 8px}
+  .bm-list.open{display:block}
+  .bm{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:9px 10px;margin-bottom:5px;font-size:12.2px;cursor:pointer}
+  /* switch */
+  .sw{margin-left:auto;width:46px;height:26px;border-radius:999px;background:#2A3442;position:relative;cursor:pointer;flex:none;transition:.15s}
+  .sw::after{content:"";position:absolute;top:3px;left:3px;width:20px;height:20px;border-radius:50%;background:#CBD5E1;transition:.15s}
+  .sw.on{background:rgba(16,185,129,.45)}
+  .sw.on::after{left:23px;background:var(--accent)}
+  /* ---------- SETTINGS VIEW (inside phone) ---------- */
+  .setview{position:absolute;inset:0;background:#0B0F14;display:none;flex-direction:column}
+  .setview.open{display:flex}
+  .set-top{height:56px;background:#0F766E;display:flex;align-items:center;gap:6px;padding:0 12px;flex:none}
+  .set-top .back{color:#fff;font-size:20px;padding:10px;cursor:pointer}
+  .set-top .ttl{color:#fff;font-weight:800;font-size:17px}
+  .set-scroll{flex:1;overflow-y:auto;padding:12px 14px 28px;touch-action:pan-y}
+  .set-cat{color:var(--accent);font-size:11px;font-weight:800;letter-spacing:.06em;padding:12px 4px 6px}
+  .set-card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+  .srow{display:flex;align-items:center;gap:10px;padding:12px 14px;border-bottom:1px solid var(--line);cursor:pointer}
+  .srow:last-child{border-bottom:0}
+  .srow .ic{font-size:17px;width:26px;text-align:center;flex:none}
+  .srow .t{font-weight:700;font-size:13.5px}
+  .srow .s{color:var(--muted);font-size:11.5px;margin-top:1px;line-height:1.4}
+  .srow .chev{margin-left:auto;color:var(--muted);flex:none}
+  .pill{margin-left:auto;font-size:10px;font-weight:800;color:var(--accent);border:1px solid rgba(16,185,129,.4);border-radius:999px;padding:2px 8px;flex:none;white-space:nowrap}
+  .detail{display:none;padding:10px 14px 14px;border-bottom:1px solid var(--line);background:#0E1319;font-size:12px;color:#CBD5E1;line-height:1.6}
+  .detail.open{display:block}
+  .detail:last-child{border-bottom:0}
+  .chip{display:inline-block;border:1px solid var(--line);background:var(--card2);border-radius:999px;padding:4px 10px;margin:2px 3px 2px 0;font-size:11.5px}
+  .chip.on{border-color:var(--accent);color:var(--accent)}
+  .dot{display:inline-flex;align-items:center;gap:6px;margin:3px 8px 3px 0;font-size:11.5px}
+  .dot i{width:16px;height:16px;border-radius:50%;display:inline-block;border:1.5px solid rgba(148,163,184,.5)}
+  .mini-btn{display:inline-block;margin:4px 6px 0 0;border:1px solid var(--line);background:var(--card2);color:var(--ink);border-radius:9px;padding:8px 10px;font-size:12px;font-weight:700;cursor:pointer}
+  .mini-btn.danger{border-color:rgba(220,38,38,.55);color:#FCA5A5}
+  .mini-btn.ex{border-color:var(--accent);color:var(--accent)}
+  input[type=range]{width:100%;accent-color:var(--accent)}
+  input[type=text],input[type=password]{width:100%;background:#0B0F14;border:1px solid var(--line);color:var(--ink);border-radius:9px;padding:10px;font:inherit;font-size:12.5px;margin:4px 0}
+  .togrow{display:flex;align-items:center;gap:8px;padding:6px 0;font-size:12.5px}
+  /* ---------- RIGHT CHECKLIST ---------- */
+  .panel{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+  .panel h2{font-size:16px;margin:2px 0 4px}
+  .panel h3{font-size:12px;letter-spacing:.06em;color:var(--accent);margin:16px 0 6px}
+  .panel ul{margin:0;padding-left:18px;color:#D7DEE8;font-size:13px;line-height:1.75}
+  .panel li b{color:var(--ink)}
+  .panel .note{color:var(--muted);font-size:12px;line-height:1.55}
+  .count{display:inline-block;background:rgba(16,185,129,.12);color:var(--accent);border:1px solid rgba(16,185,129,.35);font-size:11px;font-weight:800;border-radius:999px;padding:2px 8px;margin-left:6px;vertical-align:2px}
+  .toast{position:fixed;left:50%;bottom:18px;transform:translateX(-50%) translateY(80px);background:#111827;border:1px solid var(--accent);color:var(--ink);border-radius:12px;padding:11px 16px;font-size:13px;max-width:92vw;text-align:center;transition:.25s;z-index:99;box-shadow:0 14px 40px rgba(0,0,0,.5)}
+  .toast.show{transform:translateX(-50%) translateY(0)}
+  .hidden{display:none!important}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>🧭 AbhyasOS — Navigation Panel + Saari Settings <span style="color:var(--muted);font-size:13px">(review page)</span></h1>
+  <p class="sub">Haan, bilkul ban sakta hai — ye page <b>dashboard-original/index.html jaisi demo-harness</b> style me hai. Left me phone ke andar
+  app ka asli <b>Navigation Drawer</b> dikh raha hai (source: <code>MainActivityNavDrawer.kt</code>). Drawer me <b>Settings</b> dabao —
+  phone ke andar poori <b>SettingsActivity</b> khulegi jisme 5 categories ki har setting, unke sheet-options, aur sabse neeche chhupa
+  <b>Owner Panel (14 sections)</b> bhi hai. Right side poori checklist hai taaki kuch miss na ho.</p>
+  <div class="src">
+    <code>MainActivityNavDrawer.kt</code><code>SettingsActivity.kt</code><code>settings/SettingsAppearanceSection.kt</code>
+    <code>SettingsStudySection.kt</code><code>SettingsAiAndFocusSection.kt</code><code>SettingsBackupAndUpdatesSection.kt</code>
+    <code>SettingsOwnerPanel*.kt (5 files)</code>
+  </div>
+
+  <div class="controls">
+    <span class="lbl">DRAWER HEADER:</span>
+    <span class="seg" id="segUser"><button class="on" data-u="guest">👤 Guest</button><button data-u="signed">🟢 Signed-in</button></span>
+    <span class="lbl">STAFF ROLE:</span>
+    <span class="seg" id="segStaff"><button class="on" data-s="no">Student</button><button data-s="yes">Admin/Owner</button></span>
+    <button class="btn solid" id="btnOpenSettings">⚙️ Drawer se Settings kholo</button>
+    <button class="btn" id="btnBackDrawer">← Wapas Drawer</button>
+  </div>
+
+  <div class="grid">
+    <!-- ================= PHONE ================= -->
+    <div class="phone-col">
+      <div class="phone" id="phone">
+        <div class="dashbg">
+          <div class="tb">☰ &nbsp;AbhyasOS Dashboard<span style="margin-left:auto">🔔 ⚙️</span></div>
+          <div class="sk"></div><div class="sk sk2"></div><div class="sk sk2"></div>
+          <p class="hint">Peeche dashboard hai — drawer 84% width ka left panel hai<br>(backdrop tap = band).</p>
+        </div>
+
+        <!-- DRAWER -->
+        <div class="backdrop" id="drawer">
+          <div class="drawer">
+            <div class="d-head">
+              <div id="headGuest">
+                <div class="d-row" onclick="toast('Guest header → openAccountAuthFlow() · Login / Sign Up')">
+                  <div class="avatar">👤</div>
+                  <div style="min-width:0"><div class="d-name">Login / Sign Up</div><div class="d-meta">Guest · Class 10 · BSEB</div></div>
+                  <span class="d-close" onclick="event.stopPropagation();toast('✕ Close menu')">✕</span>
+                </div>
+                <div class="d-auth">
+                  <button class="btn solid" onclick="toast('Login / Sign Up → (Google / Email / Phone OTP auth flow)')">Login / Sign Up →</button>
+                  <button class="btn" onclick="toast('Profile › → StudentProfileActivity')">Profile ›</button>
+                </div>
+              </div>
+              <div id="headSigned" class="hidden">
+                <div class="d-row" onclick="toast('Signed-in header → StudentProfileActivity (Profile & Account)')">
+                  <div class="avatar signed">A</div>
+                  <div style="min-width:0">
+                    <div class="d-name">Aarav Kumar <span class="role" id="roleBadge">Student</span></div>
+                    <div class="d-meta">Class 10 · BSEB</div><div class="d-prof">Profile &amp; Account ›</div>
+                  </div>
+                  <span class="d-close" onclick="event.stopPropagation();toast('✕ Close menu')">✕</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="d-scroll">
+              <div class="d-sec">QUICK TOOLS</div>
+              <div class="d-card" style="display:block;cursor:default">
+                <div style="display:flex;align-items:center;gap:10px">
+                  <div><div class="d-t">✦ AI Tutor Bubble</div><div class="d-s">Screen crop &amp; quick explain</div></div>
+                  <div class="sw on" id="swAi" title="Floating AI bubble on/off (overlay permission mangta hai)"></div>
+                </div>
+                <div class="ai-btns">
+                  <button class="btn" onclick="toast('✂️ Select Area → screen-area crop overlay')">✂️ Select Area</button>
+                  <button class="btn" onclick="toast('💬 Tutor → floating AI tutor khulta hai')">💬 Tutor</button>
+                  <button class="btn" onclick="toast('🎓 AI Class → OnlineAiClassActivity')">🎓 AI Class</button>
+                </div>
+              </div>
+              <div class="d-card" onclick="toast('📊 Test History → Tests tab + openTestHistoryHub() (12 tests)')">
+                <span class="d-ic">📊</span><div><div class="d-t">Test History</div><div class="d-s">Scores &amp; AI review · 12 Tests</div></div><span class="d-chev">›</span>
+              </div>
+              <div class="d-card" id="bmToggle">
+                <span class="d-ic">🔖</span><div><div class="d-t">Bookmarks (3)</div><div class="d-s">Saved chapters</div></div>
+              </div>
+              <div class="bm-list" id="bmList">
+                <div class="bm" onclick="toast('★ Biology · Ch 1 — chapter khulta hai')">★ Biology · Ch 1 — Life Processes</div>
+                <div class="bm" onclick="toast('★ Physics · Ch 2 — chapter khulta hai')">★ Physics · Ch 2 — Light</div>
+                <div class="bm" onclick="toast('★ Chemistry · Ch 1 — chapter khulta hai')">★ Chemistry · Ch 1 — Chemical Reactions</div>
+              </div>
+              <div class="d-card" onclick="openSettings()">
+                <span class="d-ic">⚙️</span><div><div class="d-t">Settings</div><div class="d-s">Theme, Focus Shield &amp; backup</div></div><span class="d-chev">›</span>
+              </div>
+
+              <div class="d-sec">STUDY</div>
+              <div class="d-card" onclick="toast('📅 Syllabus & Calendar → dashboard syllabus modal')">
+                <span class="d-ic">📅</span><div><div class="d-t">Syllabus &amp; Calendar</div><div class="d-s">Syllabus &amp; exam dates</div></div><span class="d-chev">›</span>
+              </div>
+              <div class="d-card" onclick="toast('📰 Official Feeds → BSEB notices drawer (3 unread)')">
+                <span class="d-ic">📰</span><div><div class="d-t">Official Feeds</div><div class="d-s">Board updates &amp; circulars</div></div><span class="badge">3</span>
+              </div>
+              <div class="d-card" onclick="toast('🏆 Leaderboard → dashboard leaderboard modal')">
+                <span class="d-ic">🏆</span><div><div class="d-t">Leaderboard</div><div class="d-s">Top scorers &amp; rankings</div></div><span class="d-chev">›</span>
+              </div>
+
+              <div class="d-sec">COMMUNITY &amp; TOOLS</div>
+              <div class="d-card" onclick="toast('💬 Community Chat → Community tab')">
+                <span class="d-ic">💬</span><div><div class="d-t">Community Chat</div><div class="d-s">Student discussions</div></div><span class="d-chev">›</span>
+              </div>
+              <div class="d-card" onclick="toast('👥 Team Hub → portal web modal /team')">
+                <span class="d-ic">👥</span><div><div class="d-t">Team Hub</div><div class="d-s">Study groups</div></div><span class="d-chev">›</span>
+              </div>
+              <div class="d-card hidden" id="adminCard" onclick="toast('🛡️ Admin Console → portal web modal /admin (staff-only)')">
+                <span class="d-ic">🛡️</span><div><div class="d-t">Admin Console</div><div class="d-s">Staff panel</div></div><span class="d-chev">›</span>
+              </div>
+            </div>
+            <div class="d-foot">AbhyasOS · v280 · OTA bundled</div>
+          </div>
+        </div>
+
+        <!-- SETTINGS VIEW -->
+        <div class="setview" id="setView">
+          <div class="set-top"><span class="back" onclick="closeSettings()">←</span><span class="ttl">Settings</span>
+            <span style="margin-left:auto;color:#fff;font-size:11px;opacity:.85">SettingsActivity</span></div>
+          <div class="set-scroll" id="setScroll">
+
+            <div class="set-cat">APPEARANCE</div>
+            <div class="set-card">
+              <div class="srow" data-d="dTheme"><span class="ic">🎨</span><div><div class="t">App Theme</div><div class="s" id="themeSub">Pitch-Black AMOLED</div></div><span class="chev">›</span></div>
+              <div class="detail" id="dTheme">
+                <div class="dot"><i style="background:#10B981"></i>Pitch-Black AMOLED</div>
+                <div class="dot"><i style="background:#F8FAFC"></i>Studio Light</div>
+                <div class="dot"><i style="background:#2563EB"></i>Editorial Paper</div>
+                <div class="dot"><i style="background:#F4ECD8"></i>Warm Sepia</div>
+                <div class="dot"><i style="background:#3B82F6"></i>Midnight Slate</div>
+                <div class="dot"><i style="background:#FACC15"></i>Cyber High-Contrast</div>
+                <div class="dot"><i style="background:#D97706"></i>Amber Eye-Shield</div>
+                <div class="dot"><i style="background:#475569"></i>System Auto</div><br>Live swatch gallery · tap = turant apply + theme preview.
+              </div>
+              <div class="srow" data-d="dAccent"><span class="ic">🖌️</span><div><div class="t">Accent Color</div><div class="s">Theme Default</div></div><span class="chev">›</span></div>
+              <div class="detail" id="dAccent">
+                <span class="chip">Theme Default</span><span class="chip">Deep Teal #0F4C5C</span><span class="chip">Royal Blue #1D4ED8</span>
+                <span class="chip">Emerald #059669</span><span class="chip">Violet #6D28D9</span><span class="chip">Crimson #BE123C</span>
+                <span class="chip">Warm Amber #B45309</span><span class="chip">Custom Hex Color…</span>
+              </div>
+              <div class="srow" data-d="dScale"><span class="ic">🔠</span><div><div class="t">Text Size &amp; Display Scale</div><div class="s" id="scaleSub">100%</div></div><span class="chev">›</span></div>
+              <div class="detail" id="dScale">
+                <input type="range" min="85" max="140" value="100" step="5" id="scaleRange">
+                <span id="scaleVal">100%</span> — poore app ka text/UI bada-chhota (AppPreferences.getUiScale).
+              </div>
+            </div>
+
+            <div class="set-cat">STUDY &amp; OFFLINE LIBRARY</div>
+            <div class="set-card">
+              <div class="srow" data-d="dClass"><span class="ic">📚</span><div><div class="t">Class, Board &amp; Subjects</div><div class="s">Class 10 · BSEB · 3 active subjects</div></div><span class="chev">›</span></div>
+              <div class="detail" id="dClass">
+                Class picker (6–12) · Board (BSEB / CBSE…) · Subjects: <span class="chip on">Biology</span><span class="chip on">Physics</span><span class="chip on">Chemistry</span><span class="chip">Mathematics</span><span class="chip">English</span><span class="chip">Hindi</span><span class="chip">Urdu</span>
+              </div>
+              <div class="srow" data-d="dMedium"><span class="ic">🗣️</span><div><div class="t">Study Medium</div><div class="s" id="medSub">हिंदी माध्यम (Hindi Medium)</div></div><span class="chev">›</span></div>
+              <div class="detail" id="dMedium">
+                <span class="chip on" onclick="pickMed(this,'हिंदी माध्यम (Hindi Medium)')">हिंदी माध्यम</span><span class="chip" onclick="pickMed(this,'English Medium')">English Medium</span>
+              </div>
+              <div class="srow" data-d="dEval"><span class="ic">✍️</span><div><div class="t">2M / 5M Answer Evaluator</div><div class="s">NCERT Rubric (0 MB · Offline)</div></div><span class="chev">›</span></div>
+              <div class="detail" id="dEval">
+                ○ NCERT Rubric — offline, 0 MB<br>○ On-Device Small AI (~model size) — fallback rubric<br>○ OpenCode Online AI (API key + model chahiye)
+              </div>
+              <div class="srow" data-d="dOffline"><span class="ic">📦</span><div><div class="t">Offline Study Pack (Class 10)</div><div class="s">Save notes, tests &amp; papers for offline study</div></div><span class="pill">SAVE</span></div>
+              <div class="detail" id="dOffline">
+                <div class="togrow">Include all subjects of this class (not just active) <span class="sw on" data-sw></span></div>
+                <div class="togrow">Also download Official NCERT E-Book PDFs <span class="sw" data-sw></span></div>
+                <button class="mini-btn ex" onclick="toast('⬇️ Make Class 100% Offline — download shuru (progress + Stop)')">⬇️ Make Class 100% Offline</button>
+                <button class="mini-btn" onclick="toast('⏹ Stop — download rukega')">Stop</button>
+              </div>
+              <div class="srow" data-d="dStorage"><span class="ic">💾</span><div><div class="t">Storage Management</div><div class="s">Cache + offline files ka size</div></div><span class="chev">›</span></div>
+              <div class="detail" id="dStorage">
+                Storage breakdown (notes / tests / e-books / cache)<br>
+                <button class="mini-btn" onclick="toast('🧹 Cache saaf ho gaya')">🧹 Clear Cache</button>
+                <button class="mini-btn danger" onclick="toast('🗑 Offline class files delete (confirm dialog)')">🗑 Delete Offline Files</button>
+                <button class="mini-btn danger" onclick="toast('📕 Saved e-book PDFs delete')">📕 Delete Saved E-Book PDFs</button>
+              </div>
+            </div>
+
+            <div class="set-cat">AI TUTOR &amp; OPENCODE</div>
+            <div class="set-card">
+              <div class="srow" data-d="dApi"><span class="ic">🔑</span><div><div class="t">OpenCode Online AI (API Key)</div><div class="s">Add your API key for full AI classes</div></div><span class="pill">SETUP</span></div>
+              <div class="detail" id="dApi">
+                API Key <input type="password" placeholder="sk-… (device par encrypted store hota hai)">
+                Model <input type="text" placeholder="e.g. opencode/gpt-…">
+                <button class="mini-btn ex" onclick="toast('✓ Key save + test — ACTIVE badge ayega')">Save &amp; Test</button>
+              </div>
+              <div class="srow" onclick="toast('🎓 AI Online Class — interactive AI lectures, quizzes & chapter doubts')"><span class="ic">🎓</span><div><div class="t">AI Online Class</div><div class="s">Interactive AI lectures, quizzes &amp; chapter doubts</div></div><span class="chev">›</span></div>
+              <div class="srow"><span class="ic">🤖</span><div><div class="t">Floating AI Tutor Bubble</div><div class="s">Overlay window over notes &amp; PDFs</div></div><span class="sw on" data-sw></span></div>
+              <div class="srow" data-d="dAiModel"><span class="ic">🧠</span><div><div class="t">Offline On-Device AI Model</div><div class="s">Phone par chalne wala AI — bina internet</div></div><span class="pill">NOT READY</span></div>
+              <div class="detail" id="dAiModel">
+                Tiers: Lite AI (chhota, tez) / Standard (~MB bada, behtar jawab)<br>
+                <button class="mini-btn ex" onclick="toast('⬇ Offline AI model download (progress bar)')">⬇ Download Model</button>
+                <button class="mini-btn danger" onclick="toast('🗑 Model delete karke jagah khaali')">Delete Model</button>
+              </div>
+            </div>
+
+            <div class="set-cat">EXPERIENCE &amp; FOCUS</div>
+            <div class="set-card">
+              <div class="srow"><span class="ic">💡</span><div><div class="t">Keep Screen Awake</div><div class="s">Stay awake in notes &amp; exams</div></div><span class="sw on" data-sw></span></div>
+              <div class="srow"><span class="ic">📳</span><div><div class="t">Haptic Feedback on MCQ</div><div class="s">Tactile vibration on MCQ tap</div></div><span class="sw" data-sw></span></div>
+              <div class="srow" data-d="dRemind"><span class="ic">⏰</span><div><div class="t">Study Reminders &amp; Quiet Hours</div><div class="s" id="remSub">Disabled</div></div><span class="chev">›</span></div>
+              <div class="detail" id="dRemind">
+                <div class="togrow">Daily reminder ON <span class="sw on" data-sw onclick="document.getElementById('remSub').textContent='Daily 7:00 PM'"></span></div>
+                Time: <span class="chip">7:00 PM ▾</span> Days: <span class="chip on">Mon</span><span class="chip on">Tue</span><span class="chip on">Wed</span><span class="chip on">Thu</span><span class="chip on">Fri</span><span class="chip">Sat</span><span class="chip">Sun</span>
+                <div class="togrow">Quiet Hours (raat me reminder band) <span class="sw on" data-sw></span></div>
+              </div>
+              <div class="srow" data-d="dFocus"><span class="ic">🛡️</span><div><div class="t">Focus Shield (Reels &amp; Shorts)</div><div class="s">Reels &amp; Shorts blocker · PIN · Widget</div></div><span class="pill" id="focusPill">OFF</span></div>
+              <div class="detail" id="dFocus">
+                <div class="togrow">Enable Focus Shield (Synced with Quick Tile) <span class="sw" data-sw id="focusMaster"></span></div>
+                <div class="togrow">Block Instagram Reels <span class="sw on" data-sw></span></div>
+                <div class="togrow">Block YouTube Shorts (study videos open rahenge) <span class="sw on" data-sw></span></div>
+                <div class="togrow">Block YouTube Entertainment (lectures open rahenge) <span class="sw" data-sw></span></div>
+                <div class="togrow">Auto-Enable During Focus Timer <span class="sw" data-sw></span></div>
+                <button class="mini-btn" onclick="toast('♿ Accessibility service ON karo — blocker ke liye')">Enable Accessibility</button>
+                <button class="mini-btn" onclick="toast('🔢 Unlock PIN set / manage karo')">Manage PIN</button>
+                <button class="mini-btn ex" onclick="toast('📌 Countdown widget home screen par pin hoga')">📌 Add Countdown Widget</button>
+              </div>
+            </div>
+
+            <div class="set-cat">ACCOUNT &amp; APP</div>
+            <div class="set-card">
+              <div class="srow" onclick="toast('🔐 Google se sign-in / sign-out (GoogleSignInManager)')"><span class="ic">👤</span><div><div class="t" id="authTitle">Sign in with Google</div><div class="s" id="authSub">Tap karke Google account jodo</div></div><span class="chev">›</span></div>
+              <div class="srow" data-d="dVault"><span class="ic">☁️</span><div><div class="t">Personal Cloud Vault &amp; Sync</div><div class="s">Backup export / restore (5 MB tak)</div></div><span class="chev">›</span></div>
+              <div class="detail" id="dVault">
+                <button class="mini-btn ex" onclick="toast('⬆ Backup export — .json file download')">Export Backup</button>
+                <button class="mini-btn" onclick="toast('⬇ Restore — file picker → sections preview → confirm')">Restore Backup</button><br>
+                Sections: database · settings · notes_content · media · layouts · theme
+              </div>
+              <div class="srow" onclick="toast('📤 Share Offline APK — APK file share sheet khulegi')"><span class="ic">📤</span><div><div class="t">Share Offline App (APK)</div><div class="s">Bina internet doston ko bhejo</div></div><span class="chev">›</span></div>
+              <div class="srow" data-d="dUpdate"><span class="ic">⬇️</span><div><div class="t">Check APK Update</div><div class="s">Tap to check for latest release · github.com/tanveer97082/AbhyasOs</div></div><span class="pill" id="livePill">LIVE</span></div>
+              <div class="detail" id="dUpdate">
+                Installed: v280 · Status: <b>LATEST / NEW APK</b> badge<br>
+                <button class="mini-btn ex" onclick="toast('⬇ APK download → Install (unknown-sources permission mang sakta hai)')">Download &amp; Install APK</button><br>
+                <span style="color:var(--muted)">💡 Secret: <b>LIVE</b> badge ko <b>long-press</b> karne par 👑 Owner Panel khulta hai (PIN verification ke baad).</span>
+              </div>
+              <div class="srow hidden" id="oemRow" onclick="toast('🏪 OEM store se update (Samsung/POCO store link)')"><span class="ic">🏪</span><div><div class="t">Update via Store</div><div class="s">Device ke store app se update karo</div></div><span class="chev">›</span></div>
+            </div>
+
+            <div class="set-cat">👑 OWNER PANEL — LIVE badge long-press se (PIN ke baad)</div>
+            <div class="set-card" style="padding:4px 0">
+              <div class="srow" data-d="dOwner"><span class="ic">👑</span><div><div class="t">Master Owner Control Panel</div><div class="s">14 numbered sections — neeche poori list</div></div><span class="chev">›</span></div>
+              <div class="detail" id="dOwner">
+                1. 🔴 Launch Live Mega Test (subject/pattern 70M·100M·Sprint, window)<br>
+                2. 📅 Schedule Modular / Subject Test<br>
+                3. 📢 Broadcast Notice &amp; Moderation (push/clear, leaderboard moderation, feature controls)<br>
+                4. 📊 Dashboard Counts — Users · Pending · Audit Logs · Crash Reports<br>
+                5. 💾 Server Backup &amp; Restore<br>
+                6. 🔍 Content Quality Checks &nbsp; 7. 🌐 Bilingual Report &nbsp; 8. 🔄 Review Workflow &nbsp; 9. ❓ MCQ QA Report<br>
+                10. 🔐 Staff Account Protection + Sessions/Devices + Login Alerts + MFA/TOTP<br>
+                11. 🔐 Access Reviews (presets · grants · review workflow)<br>
+                12. 🔒 Privacy Operations — 12.1 Data Inventory · 12.2 DSAR · 12.3 Consent · 12.4 Access Audit<br>
+                13. 🔐 Security Readiness — 13.1 Secret Rotation · 13.2 Headers/Cookies · 13.3 Incidents · 13.4 Credential Revocation · 13.5 Retention Policies<br>
+                14. 🎨 Visual Builder &amp; Theme Preview<br>
+                + Admin Search (sections khojo) · Moderate Leaderboard Entries
+              </div>
+            </div>
+            <p style="color:var(--muted);font-size:11px;text-align:center;margin-top:14px">Review page hai — controls sirf dikhane ke liye hain,<br>asli app me ye sab real me kaam karte hain.</p>
+          </div>
+        </div>
+      </div>
+      <p style="text-align:center;color:var(--muted);font-size:12px;margin-top:10px">👆 Phone ke andar drawer → <b style="color:var(--ink)">Settings</b> dabao, phir har row dabao — andar ke options dikhenge.</p>
+    </div>
+
+    <!-- ================= CHECKLIST ================= -->
+    <div class="panel">
+      <h2>✅ Poori Settings Checklist <span class="count">5 categories · 21 main rows + sheets</span></h2>
+      <p class="note">Ye list <code>SettingsActivity.kt</code> ke 5 sections se li gayi hai — phone wala preview bilkul isi order me hai. Kisi bhi row par click = phone me wahi Settings screen khul jayegi.</p>
+
+      <h3>🎨 APPEARANCE <span class="count">3</span></h3>
+      <ul>
+        <li><b>App Theme</b> — 8 themes: Pitch-Black AMOLED, Studio Light, Editorial Paper, Warm Sepia, Midnight Slate, Cyber High-Contrast, Amber Eye-Shield, System Auto</li>
+        <li><b>Accent Color</b> — Theme Default, Deep Teal, Royal Blue, Emerald, Violet, Crimson, Warm Amber, Custom Hex</li>
+        <li><b>Text Size &amp; Display Scale</b> — 85%–140% slider</li>
+      </ul>
+
+      <h3>📚 STUDY &amp; OFFLINE LIBRARY <span class="count">5</span></h3>
+      <ul>
+        <li><b>Class, Board &amp; Subjects</b> — Class 6–12, board, Biology/Physics/Chemistry/Maths/English/Hindi/Urdu aktif-subjects</li>
+        <li><b>Study Medium</b> — हिंदी माध्यम / English Medium</li>
+        <li><b>2M/5M Answer Evaluator</b> — NCERT Rubric · On-Device Small AI · OpenCode Online AI</li>
+        <li><b>Offline Study Pack</b> (sheet) — all-subjects switch, NCERT e-books switch, <i>Make Class 100% Offline</i>, <i>Stop</i>, progress</li>
+        <li><b>Storage Management</b> (sheet) — size breakdown, Clear Cache, Delete Offline Files, Delete Saved E-Book PDFs</li>
+      </ul>
+
+      <h3>🤖 AI TUTOR &amp; OPENCODE <span class="count">4</span></h3>
+      <ul>
+        <li><b>OpenCode Online AI (API Key)</b> — key + model, SETUP/ACTIVE/OFF badge</li>
+        <li><b>AI Online Class</b> — lectures, quizzes, chapter doubts</li>
+        <li><b>Floating AI Tutor Bubble</b> — switch (overlay permission)</li>
+        <li><b>Offline On-Device AI Model</b> (sheet) — Lite/Standard tier download, delete model, status badge</li>
+      </ul>
+
+      <h3>🧘 EXPERIENCE &amp; FOCUS <span class="count">4</span></h3>
+      <ul>
+        <li><b>Keep Screen Awake</b> — switch (notes/tests me screen band nahi hogi)</li>
+        <li><b>Haptic Feedback on MCQ</b> — switch</li>
+        <li><b>Study Reminders &amp; Quiet Hours</b> (sheet) — daily time, weekday chips, quiet-hours window</li>
+        <li><b>Focus Shield</b> (sheet) — master switch (Quick Tile sync), Instagram Reels block, YouTube Shorts block, YouTube Entertainment block, auto-enable timer par, Accessibility enable, Unlock PIN manage, Countdown Widget pin</li>
+      </ul>
+
+      <h3>☁️ ACCOUNT &amp; APP <span class="count">5</span></h3>
+      <ul>
+        <li><b>Google Sign-In / Sign-Out</b></li>
+        <li><b>Personal Cloud Vault &amp; Sync</b> — backup export/restore (database, settings, notes_content, media, layouts, theme)</li>
+        <li><b>Share Offline App (APK)</b></li>
+        <li><b>Check APK Update</b> — LIVE badge, release notes/size, Download &amp; Install · <b>LIVE long-press = Owner Panel</b></li>
+        <li><b>Update via OEM Store</b> — device brand ke store se update (jab available ho)</li>
+      </ul>
+
+      <h3>👑 OWNER PANEL (hidden — LIVE badge long-press, PIN verified) <span class="count">14 sections</span></h3>
+      <ul>
+        <li>1 🔴 Live Mega Test launcher · 2 📅 Modular Test schedule · 3 📢 Broadcast &amp; Moderation (+ Feature Controls)</li>
+        <li>4 📊 Dashboard Counts (Users/Pending/Audit/Crash) · 5 💾 Server Backup &amp; Restore</li>
+        <li>6 🔍 Content Quality · 7 🌐 Bilingual Report · 8 🔄 Review Workflow · 9 ❓ MCQ QA</li>
+        <li>10 🔐 Staff Protection — sessions, login alerts, MFA/TOTP · 11 🔐 Access Reviews</li>
+        <li>12 🔒 Privacy — Data Inventory, DSAR, Consent, Access Audit</li>
+        <li>13 🔐 Security — Secret Rotation, Headers, Incidents, Credential Revocation, Retention</li>
+        <li>14 🎨 Visual Builder &amp; Theme Preview · + 🔍 Admin Search</li>
+      </ul>
+
+      <h3>🧭 NAVIGATION DRAWER (left panel, 84% width)</h3>
+      <ul>
+        <li><b>Header</b> — Guest: Login/Sign Up + Profile buttons · Signed-in: avatar, naam, role badge (staff = red), Class·Board, Profile &amp; Account ›</li>
+        <li><b>QUICK TOOLS</b> — ✦ AI Tutor Bubble (switch + Select Area/Tutor/AI Class), 📊 Test History (test-count badge), 🔖 Bookmarks (expandable), ⚙️ Settings</li>
+        <li><b>STUDY</b> — 📅 Syllabus &amp; Calendar, 📰 Official Feeds (unread badge), 🏆 Leaderboard</li>
+        <li><b>COMMUNITY &amp; TOOLS</b> — 💬 Community Chat, 👥 Team Hub, 🛡️ Admin Console (sirf staff roles ko dikhta hai)</li>
+        <li><b>Footer</b> — AbhyasOS · version · OTA bundle version</li>
+      </ul>
+      <p class="note" style="margin-top:14px">Source files: <code>apps/android/app/src/main/java/com.abhyasos.prep/main/MainActivityNavDrawer.kt</code> ·
+      <code>SettingsActivity.kt</code> + <code>settings/*.kt</code> (10 files) · themes <code>theme/NativeThemePalette.kt</code>.
+      Ye review page <code>dashboard-original/nav-panel-review.html</code> me save hai — dashboard-original wale harness ki tarah.</p>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+<script>
+  var toastEl=document.getElementById('toast'), toastTimer=null;
+  function toast(msg){ toastEl.textContent=msg; toastEl.classList.add('show'); clearTimeout(toastTimer); toastTimer=setTimeout(function(){toastEl.classList.remove('show')},2600); }
+  function openSettings(){ document.getElementById('drawer').classList.add('hidden'); document.getElementById('setView').classList.add('open'); }
+  function closeSettings(){ document.getElementById('setView').classList.remove('open'); document.getElementById('drawer').classList.remove('hidden'); }
+  document.getElementById('btnOpenSettings').onclick=openSettings;
+  document.getElementById('btnBackDrawer').onclick=closeSettings;
+
+  // guest / signed-in header
+  document.getElementById('segUser').addEventListener('click',function(e){
+    if(e.target.tagName!=='BUTTON')return;
+    this.querySelectorAll('button').forEach(function(b){b.classList.remove('on')}); e.target.classList.add('on');
+    var signed=e.target.dataset.u==='signed';
+    document.getElementById('headGuest').classList.toggle('hidden',signed);
+    document.getElementById('headSigned').classList.toggle('hidden',!signed);
+    document.getElementById('authTitle').textContent=signed?'Signed in · Tap to Sign Out':'Sign in with Google';
+    document.getElementById('authSub').textContent=signed?'Aarav Kumar · aarav@example.com':'Tap karke Google account jodo';
+    if(signed)document.getElementById('oemRow').classList.remove('hidden');
+  });
+  // staff -> Admin Console card + red role badge
+  document.getElementById('segStaff').addEventListener('click',function(e){
+    if(e.target.tagName!=='BUTTON')return;
+    this.querySelectorAll('button').forEach(function(b){b.classList.remove('on')}); e.target.classList.add('on');
+    var staff=e.target.dataset.s==='yes';
+    document.getElementById('adminCard').classList.toggle('hidden',!staff);
+    var rb=document.getElementById('roleBadge');
+    if(staff){ rb.textContent='Admin'; rb.classList.add('staff'); } else { rb.textContent='Student'; rb.classList.remove('staff'); }
+    toast(staff?'🛡️ Staff role ON — Admin Console card drawer me dikhega (red badge)':'Student role — Admin Console chhupa rahega');
+  });
+  // switches (preview only)
+  document.addEventListener('click',function(e){
+    var sw=e.target.closest('.sw'); if(!sw)return;
+    sw.classList.toggle('on');
+    if(sw.id==='swAi')toast(sw.classList.contains('on')?'✦ AI Bubble ON (asli app me overlay permission mangega)':'✦ AI Bubble OFF');
+    if(sw.id==='focusMaster'){ var p=document.getElementById('focusPill'); p.textContent=sw.classList.contains('on')?'ON':'OFF'; }
+  });
+  // bookmarks expand
+  document.getElementById('bmToggle').onclick=function(){ document.getElementById('bmList').classList.toggle('open'); };
+  // settings rows -> details
+  document.querySelectorAll('.srow[data-d]').forEach(function(r){
+    r.addEventListener('click',function(){ document.getElementById(r.dataset.d).classList.toggle('open'); });
+  });
+  // scale slider
+  var sr=document.getElementById('scaleRange');
+  sr.addEventListener('input',function(){ document.getElementById('scaleVal').textContent=sr.value+'%'; document.getElementById('scaleSub').textContent=sr.value+'%'; });
+  // medium picker
+  function pickMed(el,label){ el.parentElement.querySelectorAll('.chip').forEach(function(c){c.classList.remove('on')}); el.classList.add('on'); document.getElementById('medSub').textContent=label; }
+  // LIVE long-press -> owner hint
+  var live=document.getElementById('livePill'), lpTimer=null;
+  live.addEventListener('pointerdown',function(){ lpTimer=setTimeout(function(){ toast('👑 Master Owner Verification — PIN mangega, phir Owner Panel (14 sections) khulega'); document.getElementById('dOwner').classList.add('open'); document.getElementById('setScroll').scrollTop=99999; },600); });
+  live.addEventListener('pointerup',function(){ clearTimeout(lpTimer); });
+  live.addEventListener('pointerleave',function(){ clearTimeout(lpTimer); });
+  // checklist click -> phone settings kholo
+  document.querySelectorAll('.panel li').forEach(function(li){ li.style.cursor='pointer'; li.title='Phone me Settings kholo'; li.onclick=function(){ openSettings(); document.getElementById('setScroll').scrollTop=0; toast('⚙️ Settings screen khul gayi — saari categories upar se neeche scroll karo'); }; });
+</script>
+</body>
+</html>

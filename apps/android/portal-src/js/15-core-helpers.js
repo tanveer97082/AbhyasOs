@@ -64,6 +64,7 @@
       if (lvl === "6" || lvl === "7" || lvl === "8" || lvl === "9") return lvl;
       if (lvl === "10") return "10";
       if (lvl === "11") return board11 === "BSEB" ? "bseb11" : "cb11";
+      if (lvl === "12") return board11 === "BSEB" ? "" : "cb12";
       return "";
     }
     function portalBoardOf11(subjectId) {
@@ -109,10 +110,14 @@
     function activePortalBoard12() {
       const enabledSubjectsSet = state.enabledSubjectsSet;
       if (enabledSubjectsSet && enabledSubjectsSet.size > 0) {
+        // Only board-marked ids vote: cb12 ids vs unsuffixed BSEB-12 core
+        // ids. Board-neutral humanities ids (history12 etc.) must not
+        // outvote cb12 subjects in Arts/Commerce profiles.
+        var BSEB12_CORE = ["physics", "chemistry", "mathematics", "biology", "english", "hindi", "urdu"];
         var cb = 0, other = 0;
         enabledSubjectsSet.forEach(function(id) {
           if (/cb12$/.test(id)) cb++;
-          else if (portalClassLevelOf(id) === "12") other++;
+          else if (BSEB12_CORE.indexOf(id) >= 0) other++;
         });
         return cb > 0 && cb >= other ? "CBSE" : "BSEB";
       }
@@ -150,6 +155,69 @@
       return state.studyMedium === "en" ? s.nameEnglish : s.nameHindi;
     }
     function getPortalCountdownSlots(year) {
+      const lvlNow = activePortalClassLevel();
+      // Board for countdown slots: Class 11/12 from enabled-subject board
+      // markers; Class <=10 ids carry no board suffix, so use the saved
+      // onboarding profile (wizard/course-changer) first, then the draft.
+      let boardNow = "BSEB";
+      if (lvlNow === "12") boardNow = activePortalBoard12();
+      else if (lvlNow === "11") boardNow = activePortalBoard11();
+      else {
+        try {
+          const prof = JSON.parse(localStorage.getItem("bseb_onboarding_profile_v1") || "{}");
+          const profBoard = prof && prof.board ? String(prof.board) : "";
+          const draftBoard = state.portalOnboardingDraft && state.portalOnboardingDraft.board ? String(state.portalOnboardingDraft.board) : "";
+          boardNow = (profBoard || draftBoard).toUpperCase() === "CBSE" ? "CBSE" : "BSEB";
+        } catch (_e) {}
+      }
+      // CBSE Class 10/12: exact official 2027 routine only (CBSE Date Sheet
+      // X-XII/2026-27 dated 06.11.2026, exams from 16 Feb 2027 at 10:30 AM).
+      // No other year's dates are shown until announced. The BSEB template
+      // below must NOT be used for CBSE profiles.
+      if ((lvlNow === "10" || lvlNow === "12") && boardNow === "CBSE") {
+        if (Number(year) !== 2027) return [];
+        /* CBSE Date Sheet X-XII/2026-27 dated 06.11.2026 — exams from
+           16 Feb 2027 at 10:30 AM. Sources: cbse.gov.in official PDF.
+           Only 2027 dates are shown; other years return []. */
+        const monHi = { 2: "फरवरी", 3: "मार्च", 4: "अप्रैल" };
+        const monEn = { 2: "Feb", 3: "Mar", 4: "Apr" };
+        const slot = (sid, hi, en, m, d) => ({
+          year: 2027, subjectId: sid, labelHi: hi, labelEn: en,
+          examIso: `2027-${String(m).padStart(2,"0")}-${String(d).padStart(2,"0")}T10:30:00+05:30`,
+          dateHi: `${d} ${monHi[m]} 2027 · 10:30 AM`,
+          dateEn: `${monEn[m]} ${d}, 2027 · 10:30 AM`
+        });
+        const exactCb = lvlNow === "10" ? [
+          /* Class 10 — confirmed from official date sheet */
+          slot("mathematics10", "गणित", "Mathematics", 2, 17),
+          slot("hindi10", "हिंदी", "Hindi", 3, 3),
+          slot("socialscience10", "सामाजिक विज्ञान", "Social Science", 3, 8),
+          slot("sanskrit10", "संस्कृत", "Sanskrit", 3, 1),
+          slot("urdu10", "उर्दू", "Urdu", 3, 4),
+          slot("english10", "अंग्रेज़ी", "English", 3, 10),
+          slot("science10", "विज्ञान", "Science", 2, 22)
+        ] : [
+          /* Class 12 — confirmed from official date sheet */
+          slot("physicscb12", "भौतिकी", "Physics", 2, 16),
+          slot("accountancycb12", "लेखा शास्त्र", "Accountancy", 2, 23),
+          slot("geography12", "भूगोल", "Geography", 2, 25),
+          slot("chemistrycb12", "रसायन विज्ञान", "Chemistry", 2, 27),
+          slot("urducb12", "उर्दू", "Urdu", 3, 1),
+          slot("psychology12", "मनोविज्ञान", "Psychology", 3, 2),
+          slot("englishcb12", "अंग्रेज़ी", "English", 3, 5),
+          slot("mathematicscb12", "गणित", "Mathematics", 3, 9),
+          slot("hindicb12", "हिंदी", "Hindi", 3, 13),
+          slot("economicscb12", "अर्थशास्त्र", "Economics", 3, 16),
+          slot("politicalsciencecb12", "राजनीति विज्ञान", "Political Science", 3, 19),
+          slot("biologycb12", "जीव विज्ञान", "Biology", 3, 24),
+          slot("historycb12", "इतिहास", "History", 3, 27),
+          slot("geographycb12", "भूगोल", "Geography", 3, 25),
+          slot("psychologycb12", "मनोविज्ञान", "Psychology", 3, 2),
+          slot("sociologycb12", "समाजशास्त्र", "Sociology", 3, 30),
+          slot("businessstudiescb12", "व्यवसाय अध्ययन", "Business Studies", 4, 1)
+        ];
+        return exactCb;
+      }
       // Class 10 (BSEB Matric): exact official 2027 routine only — no other
       // year's dates are shown until announced. Sources: BSEB Annual
       // Secondary Exam 2027 timetable (Feb 17-26, both shifts same subject):
@@ -157,7 +225,6 @@
       // Language, Feb 22 Social Science, Feb 23 Science (Phy+Chem+Bio),
       // Feb 24 English. In-app mapping: hindi10 = Mother Tongue (17),
       // sanskrit10/urdu10 = Second Indian Language (19).
-      const lvlNow = activePortalClassLevel();
       if (lvlNow === "10") {
         if (Number(year) !== 2027) return [];
         const exact10 = [
@@ -188,15 +255,20 @@
       // match enabled subjects and stay subject-wise for every class.
       const lvl = activePortalClassLevel();
       const sfx = lvl === "12" ? (activePortalBoard12() === "CBSE" ? "cb12" : "") : portalClassSuffix(lvl, activePortalBoard11());
-      return _sharedGetExamTimetableForSession(year).map((slot) => ({
-        year: slot.year,
-        subjectId: slot.subjectId + sfx,
-        labelHi: slot.labelHi,
-        labelEn: slot.labelEn,
-        examIso: slot.examIso,
-        dateHi: slot.dateLabelHi,
-        dateEn: slot.dateLabelEn
-      }));
+      return _sharedGetExamTimetableForSession(year).map((slot) => {
+        // Humanities ids carry no board suffix (history11/history12 for
+        // both BSEB and CBSE), matching portalObSubjectId in the wizard.
+        const isHumanities = slot.subjectId === "history" || slot.subjectId === "politicalscience" || slot.subjectId === "economics";
+        return {
+          year: slot.year,
+          subjectId: isHumanities ? slot.subjectId + lvl : slot.subjectId + sfx,
+          labelHi: slot.labelHi,
+          labelEn: slot.labelEn,
+          examIso: slot.examIso,
+          dateHi: slot.dateLabelHi,
+          dateEn: slot.dateLabelEn
+        };
+      });
     }
     // Fixed (compulsory) subject bases for competitive exams. Pattern for
     // every competitive track: dashboard/notes show ONLY these subjects.

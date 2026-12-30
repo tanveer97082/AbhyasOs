@@ -8,16 +8,20 @@ import android.content.Context
 import android.content.Intent
 import android.os.Build
 import android.widget.RemoteViews
+import org.json.JSONObject
 import java.text.SimpleDateFormat
 import java.util.Calendar
 import java.util.Date
 import java.util.Locale
 import java.util.TimeZone
+import java.util.concurrent.Executors
+import java.util.concurrent.atomic.AtomicBoolean
 
 /**
  * Native Android Home Screen Widget displaying:
- * - Live AbhyasOS Exam Countdown (Days · Hours · Mins) with dynamic multi-year schedule (2026, 2027, 2028+)
- * - Next upcoming subject exam date from the active Board schedule
+ * - Live AbhyasOS Exam Countdown (Days · Hours · Mins) synced from `/api/countdowns`
+ *   (with 6-hour SharedPreferences cache and dynamic multi-year IST Board fallback)
+ * - Next upcoming exam / subject date from the active schedule
  * - Today's 3-Step Target progress (X/3) and Target Board Score
  * Tapping anywhere on the widget launches AbhyasOS immediately.
  */
@@ -28,18 +32,39 @@ class ExamCountdownWidgetProvider : AppWidgetProvider() {
         appWidgetManager: AppWidgetManager,
         appWidgetIds: IntArray
     ) {
+        val appCtx = context.applicationContext
         for (widgetId in appWidgetIds) {
-            updateSingleWidget(context, appWidgetManager, widgetId)
+            updateSingleWidget(appCtx, appWidgetManager, widgetId)
         }
+        refreshFromApiAsyncIfStale(appCtx, goAsync())
     }
 
     override fun onEnabled(context: Context) {
         super.onEnabled(context)
-        updateAllWidgets(context)
+        val appCtx = context.applicationContext
+        updateAllWidgets(appCtx)
+        refreshFromApiAsyncIfStale(appCtx, goAsync())
     }
 
     companion object {
         private val IST_TZ: TimeZone = TimeZone.getTimeZone("Asia/Kolkata")
+        private const val PREFS_CACHE_NAME = "abhyas_widget_countdown_cache"
+        private const val KEY_CACHED_JSON = "countdowns_json"
+        private const val KEY_CACHED_AT_MS = "countdowns_fetched_at_ms"
+        private const val KEY_CACHED_CLASS = "countdowns_class_filter"
+        private const val API_REFRESH_TTL_MS = 6L * 60L * 60L * 1000L // 6 hours
+
+        private val refreshExecutor = Executors.newSingleThreadExecutor()
+        private val refreshInFlight = AtomicBoolean(false)
+
+        private data class ApiCountdownSlot(
+            val examId: String,
+            val labelEn: String,
+            val labelHi: String,
+            val startMs: Long,
+            val dateText: String,
+            val year: Int
+        )
 
         private data class SubjectMeta(
             val subjectId: String,
@@ -142,6 +167,98 @@ class ExamCountdownWidgetProvider : AppWidgetProvider() {
             }.getOrDefault(false)
         }
 
+        private fun cachePrefs(context: Context) =
+            context.applicationContext.getSharedPreferences(PREFS_CACHE_NAME, Context.MODE_PRIVATE)
+
+        private fun parseApiDateToIstMs(isoDate: String): Triple<Long, String, Int>? {
+            val clean = isoDate.trim()
+            if (!Regex("""^\d{4}-\d{2}-\d{2}$""").matches(clean)) return null
+            val parts = clean.split("-")
+            val y = parts[0].toIntOrNull() ?: return null
+            val m = (parts[1].toIntOrNull() ?: return null) - 1
+            val d = parts[2].toIntOrNull() ?: return null
+            if (m !in 0..11 || d !in 1..31) return null
+            val cal = Calendar.getInstance(IST_TZ).apply {
+                isLenient = false
+                set(y, m, d, 9, 30, 0)
+                set(Calendar.MILLISECOND, 0)
+            }
+            val startMs = runCatching { cal.timeInMillis }.getOrNull() ?: return null
+            val formatted = SimpleDateFormat("d MMM yyyy", Locale.US).apply {
+                timeZone = IST_TZ
+            }.format(Date(startMs))
+            return Triple(startMs, formatted, y)
+        }
+
+        private fun resolveNearestApiCountdown(context: Context, nowMs: Long): ApiCountdownSlot? {
+            val prefs = cachePrefs(context)
+            val raw = prefs.getString(KEY_CACHED_JSON, null)?.takeIf { it.isNotBlank() } ?: return null
+            val root = runCatching { JSONObject(raw) }.getOrNull() ?: return null
+            val timers = root.optJSONArray("timers") ?: root.optJSONArray("countdowns") ?: return null
+            var best: ApiCountdownSlot? = null
+            for (i in 0 until timers.length()) {
+                val obj = timers.optJSONObject(i) ?: continue
+                if (!obj.optBoolean("active", true)) continue
+                val dateStr = obj.optString("examDate", "")
+                val parsed = parseApiDateToIstMs(dateStr) ?: continue
+                val (startMs, dateText, year) = parsed
+                if (startMs <= nowMs) continue
+                val examId = obj.optString("examId", "").trim()
+                val labelEn = obj.optString("examNameEn", examId).trim().ifBlank { examId }
+                val labelHi = obj.optString("examNameHi", labelEn).trim().ifBlank { labelEn }
+                if (best == null || startMs < best.startMs) {
+                    best = ApiCountdownSlot(examId, labelEn, labelHi, startMs, dateText, year)
+                }
+            }
+            return best
+        }
+
+        /**
+         * Triggers a background refresh from `/api/countdowns` if cached data is missing,
+         * stale (>6h), or from a different class filter. Never blocks the BroadcastReceiver
+         * main thread; falls back cleanly to cache or built-in IST schedule offline.
+         */
+        fun refreshFromApiAsyncIfStale(context: Context, pendingResult: PendingResult?) {
+            val appCtx = context.applicationContext
+            val classFilter = AppPreferences.getClassLevel(appCtx).trim()
+            val prefs = cachePrefs(appCtx)
+            val lastAt = prefs.getLong(KEY_CACHED_AT_MS, 0L)
+            val lastClass = prefs.getString(KEY_CACHED_CLASS, "").orEmpty()
+            val nowMs = System.currentTimeMillis()
+            val hasCache = !prefs.getString(KEY_CACHED_JSON, null).isNullOrBlank()
+            val isFresh = hasCache && lastClass == classFilter && (nowMs - lastAt) in 0L..API_REFRESH_TTL_MS
+
+            if (isFresh || !refreshInFlight.compareAndSet(false, true)) {
+                runCatching { pendingResult?.finish() }
+                return
+            }
+
+            refreshExecutor.execute {
+                try {
+                    val repo = NotesRepository(appCtx)
+                    var raw = runCatching { repo.fetchCountdownTimers(classFilter = classFilter) }.getOrNull()
+                    if (raw.isNullOrBlank() && classFilter.isNotEmpty()) {
+                        raw = runCatching { repo.fetchCountdownTimers() }.getOrNull()
+                    }
+                    if (!raw.isNullOrBlank()) {
+                        val validObj = runCatching { JSONObject(raw) }.getOrNull()
+                        val hasTimers = validObj?.optJSONArray("timers")?.length()?.let { it > 0 } == true
+                        if (hasTimers) {
+                            prefs.edit()
+                                .putString(KEY_CACHED_JSON, raw)
+                                .putLong(KEY_CACHED_AT_MS, System.currentTimeMillis())
+                                .putString(KEY_CACHED_CLASS, classFilter)
+                                .apply()
+                            updateAllWidgets(appCtx)
+                        }
+                    }
+                } finally {
+                    refreshInFlight.set(false)
+                    runCatching { pendingResult?.finish() }
+                }
+            }
+        }
+
         private fun updateSingleWidget(
             context: Context,
             appWidgetManager: AppWidgetManager,
@@ -162,12 +279,21 @@ class ExamCountdownWidgetProvider : AppWidgetProvider() {
             } else {
                 null
             }
-            val nextSlot = overriddenSlot?.takeIf { examStartMillis(it) > nowMs }
+            val nextBoardSlot = overriddenSlot?.takeIf { examStartMillis(it) > nowMs }
                 ?: activeSlots.firstOrNull { examStartMillis(it) > nowMs }
-            val diffMs = if (nextSlot != null) {
-                (examStartMillis(nextSlot) - nowMs).coerceAtLeast(0L)
+
+            // Prefer synced `/api/countdowns` timer when user has not pinned a specific board subject.
+            val apiSlot = if (savedSubId.isBlank() && savedExamDate.isBlank()) {
+                resolveNearestApiCountdown(context, nowMs)
             } else {
-                0L
+                null
+            }
+
+            val displayYear = apiSlot?.year ?: activeYear
+            val diffMs = when {
+                apiSlot != null -> (apiSlot.startMs - nowMs).coerceAtLeast(0L)
+                nextBoardSlot != null -> (examStartMillis(nextBoardSlot) - nowMs).coerceAtLeast(0L)
+                else -> 0L
             }
 
             val days = diffMs / (1000L * 60L * 60L * 24L)
@@ -183,7 +309,7 @@ class ExamCountdownWidgetProvider : AppWidgetProvider() {
             val views = RemoteViews(context.packageName, R.layout.widget_exam_countdown)
             views.setTextViewText(
                 R.id.tvWidgetTitle,
-                if (isEn) "AbhyasOS · Exam $activeYear" else "AbhyasOS · परीक्षा $activeYear"
+                if (isEn) "AbhyasOS · Exam $displayYear" else "AbhyasOS · परीक्षा $displayYear"
             )
             views.setTextViewText(
                 R.id.tvWidgetTargetBadge,
@@ -195,12 +321,19 @@ class ExamCountdownWidgetProvider : AppWidgetProvider() {
 
             views.setTextViewText(
                 R.id.tvWidgetNextExam,
-                if (nextSlot != null) {
-                    val subLabel = if (isEn) nextSlot.labelEn else nextSlot.labelHi
-                    val dateShown = savedExamDate.ifBlank { nextSlot.dateText }
-                    if (isEn) "Next: $subLabel · $dateShown" else "अगला: $subLabel · $dateShown"
-                } else {
-                    if (isEn) "All $activeYear Board Exams Completed 🎉" else "सभी $activeYear बोर्ड परीक्षाएँ पूर्ण 🎉"
+                when {
+                    apiSlot != null -> {
+                        val examLabel = if (isEn) apiSlot.labelEn else apiSlot.labelHi
+                        if (isEn) "Next: $examLabel · ${apiSlot.dateText}" else "अगला: $examLabel · ${apiSlot.dateText}"
+                    }
+                    nextBoardSlot != null -> {
+                        val subLabel = if (isEn) nextBoardSlot.labelEn else nextBoardSlot.labelHi
+                        val dateShown = savedExamDate.ifBlank { nextBoardSlot.dateText }
+                        if (isEn) "Next: $subLabel · $dateShown" else "अगला: $subLabel · $dateShown"
+                    }
+                    else -> {
+                        if (isEn) "All $activeYear Board Exams Completed 🎉" else "सभी $activeYear बोर्ड परीक्षाएँ पूर्ण 🎉"
+                    }
                 }
             )
             views.setTextViewText(

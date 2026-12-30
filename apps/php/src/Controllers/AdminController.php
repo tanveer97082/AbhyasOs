@@ -224,7 +224,6 @@ final class AdminController
             ['page' => $page, 'limit' => $limit, 'total' => $total, 'totalPages' => $totalPages],
         ];
     }
-}
 
     // Exam Calendar Management
     public function adminExams(): never
@@ -324,3 +323,4 @@ final class AdminController
 
         Http::json(['success' => true]);
     }
+}

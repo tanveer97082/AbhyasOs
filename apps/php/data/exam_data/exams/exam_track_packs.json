@@ -1,0 +1,2930 @@
+{
+  "packId": "exam_track_packs",
+  "title": "Exam Track Packs (Board & Competitive)",
+  "titleHi": "परीक्षा ट्रैक पैक (बोर्ड और प्रतियोगी)",
+  "description": "Chapter-wise full-syllabus packs mapped to BSEB/CBSE board tracks and NEET/JEE exam tracks.",
+  "descriptionHi": "बीएसईबी/सीबीएसई बोर्ड ट्रैक और नीट/जेईई परीक्षा ट्रैक से मैप किए गए टॉपिक-वार पूर्ण पाठ्यक्रम पैक।",
+  "subjectId": "physics",
+  "classId": "class12",
+  "tier": "board",
+  "totalMarks": 70,
+  "durationMinutes": 180,
+  "mcqChoiceCap": 35,
+  "updatedAt": "2026-12-30",
+  "tracks": [
+    {
+      "id": "track-phy-board-class12",
+      "title": "Class 12 Physics — Board Track Full Pack",
+      "titleHi": "कक्षा 12 भौतिकी — बोर्ड ट्रैक पूर्ण पैक",
+      "subjectId": "physics",
+      "classId": "class12",
+      "tier": "board",
+      "year": 2027,
+      "totalMarks": 70,
+      "durationMinutes": 180,
+      "mcqChoiceCap": 35,
+      "shortChoiceCap": 10,
+      "longChoiceCap": 3,
+      "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "mcqs": [
+        {
+          "id": "track-phy-b-c12-q1",
+          "chapterId": 1,
+          "topicId": "physics-12-1-t1",
+          "topicCode": "T1",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "BSEB Board",
+          "year": 2027,
+          "question": "Coulomb's law gives the force between two point charges as:",
+          "questionEn": "Coulomb's law gives the force between two point charges as:",
+          "options": [
+            "F = kq₁q₂/r",
+            "F = kq₁q₂/r²",
+            "F = kq₁q₂/r³",
+            "F = k(q₁+q₂)/r²"
+          ],
+          "optionsEn": [
+            "F = kq₁q₂/r",
+            "F = kq₁q₂/r²",
+            "F = kq₁q₂/r³",
+            "F = k(q₁+q₂)/r²"
+          ],
+          "correctIndex": 1,
+          "explanation": "Coulomb's law: F = (1/4πε₀) · q₁q₂/r² = kq₁q₂/r².",
+          "explanationEn": "Coulomb's law: F = (1/4πε₀) · q₁q₂/r² = kq₁q₂/r²."
+        }
+      ],
+      "shortQuestions": [
+        {
+          "id": "track-phy-b-c12-sq1",
+          "marks": 2,
+          "year": 2027,
+          "question": "Define one coulomb of charge.",
+          "questionEn": "Define one coulomb of charge.",
+          "answerPoints": [
+            "One coulomb is the charge that, when placed 1 m from an identical charge in vacuum, repels it with a force of 9 × 10⁹ N."
+          ],
+          "answerPointsEn": [
+            "One coulomb is the charge that, when placed 1 m from an identical charge in vacuum, repels it with a force of 9 × 10⁹ N."
+          ]
+        }
+      ],
+      "longQuestions": [
+        {
+          "id": "track-phy-b-c12-lq1",
+          "marks": 5,
+          "year": 2027,
+          "question": "Derive the expression for electric field due to an electric dipole at a point on its axial line.",
+          "questionEn": "Derive the expression for electric field due to an electric dipole at a point on its axial line.",
+          "answerPoints": [
+            "Dipole moment p = q × 2a.",
+            "Field at axial point: E = (1/4πε₀) · 2pr/(r² - a²)².",
+            "For short dipole (r >> a): E ≈ (1/4πε₀) · 2p/r³."
+          ],
+          "answerPointsEn": [
+            "Dipole moment p = q × 2a.",
+            "Field at axial point: E = (1/4πε₀) · 2pr/(r² - a²)².",
+            "For short dipole (r >> a): E ≈ (1/4πε₀) · 2p/r³."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "track-phy-board-class12",
+      "title": "Class 12 Physics — Board Track Full Pack",
+      "titleHi": "कक्षा 12 भौतिकी — बोर्ड ट्रैक पूर्ण पैक",
+      "subjectId": "physics",
+      "classId": "class12",
+      "tier": "board",
+      "year": 2027,
+      "totalMarks": 70,
+      "durationMinutes": 180,
+      "mcqChoiceCap": 35,
+      "shortChoiceCap": 10,
+      "longChoiceCap": 3,
+      "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "mcqs": [
+        {
+          "id": "track-phy-board-class12-c1-q1",
+          "chapterId": 1,
+          "topicId": "physics-class12-c1-t1",
+          "topicCode": "T1",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "BOARD Board",
+          "year": 2027,
+          "question": "Physics Class 12 Chapter 1 Board Question 1",
+          "questionEn": "Physics Class 12 Chapter 1 Board Question 1",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 1,
+          "explanation": "यह बोर्ड स्तर का प्रश्न है जो physics अध्याय 1 पर आधारित है।",
+          "explanationEn": "This is a board-level question based on physics chapter 1."
+        },
+        {
+          "id": "track-phy-board-class12-c2-q1",
+          "chapterId": 2,
+          "topicId": "physics-class12-c2-t1",
+          "topicCode": "T1",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "BOARD Board",
+          "year": 2027,
+          "question": "Physics Class 12 Chapter 2 Board Question 1",
+          "questionEn": "Physics Class 12 Chapter 2 Board Question 1",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 1,
+          "explanation": "यह बोर्ड स्तर का प्रश्न है जो physics अध्याय 2 पर आधारित है।",
+          "explanationEn": "This is a board-level question based on physics chapter 2."
+        },
+        {
+          "id": "track-phy-board-class12-c3-q1",
+          "chapterId": 3,
+          "topicId": "physics-class12-c3-t1",
+          "topicCode": "T1",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "BOARD Board",
+          "year": 2027,
+          "question": "Physics Class 12 Chapter 3 Board Question 1",
+          "questionEn": "Physics Class 12 Chapter 3 Board Question 1",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 1,
+          "explanation": "यह बोर्ड स्तर का प्रश्न है जो physics अध्याय 3 पर आधारित है।",
+          "explanationEn": "This is a board-level question based on physics chapter 3."
+        },
+        {
+          "id": "track-phy-board-class12-c4-q1",
+          "chapterId": 4,
+          "topicId": "physics-class12-c4-t1",
+          "topicCode": "T1",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "BOARD Board",
+          "year": 2027,
+          "question": "Physics Class 12 Chapter 4 Board Question 1",
+          "questionEn": "Physics Class 12 Chapter 4 Board Question 1",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 1,
+          "explanation": "यह बोर्ड स्तर का प्रश्न है जो physics अध्याय 4 पर आधारित है।",
+          "explanationEn": "This is a board-level question based on physics chapter 4."
+        },
+        {
+          "id": "track-phy-board-class12-c5-q1",
+          "chapterId": 5,
+          "topicId": "physics-class12-c5-t1",
+          "topicCode": "T1",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "BOARD Board",
+          "year": 2027,
+          "question": "Physics Class 12 Chapter 5 Board Question 1",
+          "questionEn": "Physics Class 12 Chapter 5 Board Question 1",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 1,
+          "explanation": "यह बोर्ड स्तर का प्रश्न है जो physics अध्याय 5 पर आधारित है।",
+          "explanationEn": "This is a board-level question based on physics chapter 5."
+        }
+      ],
+      "shortQuestions": [
+        {
+          "id": "track-phy-board-class12-c1-sq1",
+          "marks": 2,
+          "year": 2027,
+          "question": "Physics Chapter 1 Short Question 1",
+          "questionEn": "Physics Chapter 1 Short Question 1",
+          "answerPoints": [
+            "संक्षिप्त उत्तर बिंदु 1",
+            "संक्षिप्त उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Short answer point 1",
+            "Short answer point 2"
+          ]
+        },
+        {
+          "id": "track-phy-board-class12-c2-sq1",
+          "marks": 2,
+          "year": 2027,
+          "question": "Physics Chapter 2 Short Question 1",
+          "questionEn": "Physics Chapter 2 Short Question 1",
+          "answerPoints": [
+            "संक्षिप्त उत्तर बिंदु 1",
+            "संक्षिप्त उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Short answer point 1",
+            "Short answer point 2"
+          ]
+        },
+        {
+          "id": "track-phy-board-class12-c3-sq1",
+          "marks": 2,
+          "year": 2027,
+          "question": "Physics Chapter 3 Short Question 1",
+          "questionEn": "Physics Chapter 3 Short Question 1",
+          "answerPoints": [
+            "संक्षिप्त उत्तर बिंदु 1",
+            "संक्षिप्त उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Short answer point 1",
+            "Short answer point 2"
+          ]
+        },
+        {
+          "id": "track-phy-board-class12-c4-sq1",
+          "marks": 2,
+          "year": 2027,
+          "question": "Physics Chapter 4 Short Question 1",
+          "questionEn": "Physics Chapter 4 Short Question 1",
+          "answerPoints": [
+            "संक्षिप्त उत्तर बिंदु 1",
+            "संक्षिप्त उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Short answer point 1",
+            "Short answer point 2"
+          ]
+        },
+        {
+          "id": "track-phy-board-class12-c5-sq1",
+          "marks": 2,
+          "year": 2027,
+          "question": "Physics Chapter 5 Short Question 1",
+          "questionEn": "Physics Chapter 5 Short Question 1",
+          "answerPoints": [
+            "संक्षिप्त उत्तर बिंदु 1",
+            "संक्षिप्त उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Short answer point 1",
+            "Short answer point 2"
+          ]
+        }
+      ],
+      "longQuestions": [
+        {
+          "id": "track-phy-board-class12-c1-lq1",
+          "marks": 5,
+          "year": 2027,
+          "question": "Physics Chapter 1 Long Question 1",
+          "questionEn": "Physics Chapter 1 Long Question 1",
+          "answerPoints": [
+            "विस्तृत उत्तर बिंदु 1",
+            "विस्तृत उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Long answer point 1",
+            "Long answer point 2"
+          ]
+        },
+        {
+          "id": "track-phy-board-class12-c2-lq1",
+          "marks": 5,
+          "year": 2027,
+          "question": "Physics Chapter 2 Long Question 1",
+          "questionEn": "Physics Chapter 2 Long Question 1",
+          "answerPoints": [
+            "विस्तृत उत्तर बिंदु 1",
+            "विस्तृत उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Long answer point 1",
+            "Long answer point 2"
+          ]
+        },
+        {
+          "id": "track-phy-board-class12-c3-lq1",
+          "marks": 5,
+          "year": 2027,
+          "question": "Physics Chapter 3 Long Question 1",
+          "questionEn": "Physics Chapter 3 Long Question 1",
+          "answerPoints": [
+            "विस्तृत उत्तर बिंदु 1",
+            "विस्तृत उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Long answer point 1",
+            "Long answer point 2"
+          ]
+        },
+        {
+          "id": "track-phy-board-class12-c4-lq1",
+          "marks": 5,
+          "year": 2027,
+          "question": "Physics Chapter 4 Long Question 1",
+          "questionEn": "Physics Chapter 4 Long Question 1",
+          "answerPoints": [
+            "विस्तृत उत्तर बिंदु 1",
+            "विस्तृत उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Long answer point 1",
+            "Long answer point 2"
+          ]
+        },
+        {
+          "id": "track-phy-board-class12-c5-lq1",
+          "marks": 5,
+          "year": 2027,
+          "question": "Physics Chapter 5 Long Question 1",
+          "questionEn": "Physics Chapter 5 Long Question 1",
+          "answerPoints": [
+            "विस्तृत उत्तर बिंदु 1",
+            "विस्तृत उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Long answer point 1",
+            "Long answer point 2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "track-chem-board-class12",
+      "title": "Class 12 Chemistry — Board Track Full Pack",
+      "titleHi": "कक्षा 12 रसायन विज्ञान — बोर्ड ट्रैक पूर्ण पैक",
+      "subjectId": "chemistry",
+      "classId": "class12",
+      "tier": "board",
+      "year": 2027,
+      "totalMarks": 70,
+      "durationMinutes": 180,
+      "mcqChoiceCap": 35,
+      "shortChoiceCap": 10,
+      "longChoiceCap": 3,
+      "chapters": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "mcqs": [
+        {
+          "id": "track-chem-board-class12-c1-q1",
+          "chapterId": 1,
+          "topicId": "chemistry-class12-c1-t1",
+          "topicCode": "T1",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "BOARD Board",
+          "year": 2027,
+          "question": "Chemistry Class 12 Chapter 1 Board Question 1",
+          "questionEn": "Chemistry Class 12 Chapter 1 Board Question 1",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 1,
+          "explanation": "यह बोर्ड स्तर का प्रश्न है जो chemistry अध्याय 1 पर आधारित है।",
+          "explanationEn": "This is a board-level question based on chemistry chapter 1."
+        },
+        {
+          "id": "track-chem-board-class12-c2-q1",
+          "chapterId": 2,
+          "topicId": "chemistry-class12-c2-t1",
+          "topicCode": "T1",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "BOARD Board",
+          "year": 2027,
+          "question": "Chemistry Class 12 Chapter 2 Board Question 1",
+          "questionEn": "Chemistry Class 12 Chapter 2 Board Question 1",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 1,
+          "explanation": "यह बोर्ड स्तर का प्रश्न है जो chemistry अध्याय 2 पर आधारित है।",
+          "explanationEn": "This is a board-level question based on chemistry chapter 2."
+        },
+        {
+          "id": "track-chem-board-class12-c3-q1",
+          "chapterId": 3,
+          "topicId": "chemistry-class12-c3-t1",
+          "topicCode": "T1",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "BOARD Board",
+          "year": 2027,
+          "question": "Chemistry Class 12 Chapter 3 Board Question 1",
+          "questionEn": "Chemistry Class 12 Chapter 3 Board Question 1",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 1,
+          "explanation": "यह बोर्ड स्तर का प्रश्न है जो chemistry अध्याय 3 पर आधारित है।",
+          "explanationEn": "This is a board-level question based on chemistry chapter 3."
+        },
+        {
+          "id": "track-chem-board-class12-c4-q1",
+          "chapterId": 4,
+          "topicId": "chemistry-class12-c4-t1",
+          "topicCode": "T1",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "BOARD Board",
+          "year": 2027,
+          "question": "Chemistry Class 12 Chapter 4 Board Question 1",
+          "questionEn": "Chemistry Class 12 Chapter 4 Board Question 1",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 1,
+          "explanation": "यह बोर्ड स्तर का प्रश्न है जो chemistry अध्याय 4 पर आधारित है।",
+          "explanationEn": "This is a board-level question based on chemistry chapter 4."
+        }
+      ],
+      "shortQuestions": [
+        {
+          "id": "track-chem-board-class12-c1-sq1",
+          "marks": 2,
+          "year": 2027,
+          "question": "Chemistry Chapter 1 Short Question 1",
+          "questionEn": "Chemistry Chapter 1 Short Question 1",
+          "answerPoints": [
+            "संक्षिप्त उत्तर बिंदु 1",
+            "संक्षिप्त उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Short answer point 1",
+            "Short answer point 2"
+          ]
+        },
+        {
+          "id": "track-chem-board-class12-c2-sq1",
+          "marks": 2,
+          "year": 2027,
+          "question": "Chemistry Chapter 2 Short Question 1",
+          "questionEn": "Chemistry Chapter 2 Short Question 1",
+          "answerPoints": [
+            "संक्षिप्त उत्तर बिंदु 1",
+            "संक्षिप्त उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Short answer point 1",
+            "Short answer point 2"
+          ]
+        },
+        {
+          "id": "track-chem-board-class12-c3-sq1",
+          "marks": 2,
+          "year": 2027,
+          "question": "Chemistry Chapter 3 Short Question 1",
+          "questionEn": "Chemistry Chapter 3 Short Question 1",
+          "answerPoints": [
+            "संक्षिप्त उत्तर बिंदु 1",
+            "संक्षिप्त उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Short answer point 1",
+            "Short answer point 2"
+          ]
+        },
+        {
+          "id": "track-chem-board-class12-c4-sq1",
+          "marks": 2,
+          "year": 2027,
+          "question": "Chemistry Chapter 4 Short Question 1",
+          "questionEn": "Chemistry Chapter 4 Short Question 1",
+          "answerPoints": [
+            "संक्षिप्त उत्तर बिंदु 1",
+            "संक्षिप्त उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Short answer point 1",
+            "Short answer point 2"
+          ]
+        }
+      ],
+      "longQuestions": [
+        {
+          "id": "track-chem-board-class12-c1-lq1",
+          "marks": 5,
+          "year": 2027,
+          "question": "Chemistry Chapter 1 Long Question 1",
+          "questionEn": "Chemistry Chapter 1 Long Question 1",
+          "answerPoints": [
+            "विस्तृत उत्तर बिंदु 1",
+            "विस्तृत उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Long answer point 1",
+            "Long answer point 2"
+          ]
+        },
+        {
+          "id": "track-chem-board-class12-c2-lq1",
+          "marks": 5,
+          "year": 2027,
+          "question": "Chemistry Chapter 2 Long Question 1",
+          "questionEn": "Chemistry Chapter 2 Long Question 1",
+          "answerPoints": [
+            "विस्तृत उत्तर बिंदु 1",
+            "विस्तृत उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Long answer point 1",
+            "Long answer point 2"
+          ]
+        },
+        {
+          "id": "track-chem-board-class12-c3-lq1",
+          "marks": 5,
+          "year": 2027,
+          "question": "Chemistry Chapter 3 Long Question 1",
+          "questionEn": "Chemistry Chapter 3 Long Question 1",
+          "answerPoints": [
+            "विस्तृत उत्तर बिंदु 1",
+            "विस्तृत उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Long answer point 1",
+            "Long answer point 2"
+          ]
+        },
+        {
+          "id": "track-chem-board-class12-c4-lq1",
+          "marks": 5,
+          "year": 2027,
+          "question": "Chemistry Chapter 4 Long Question 1",
+          "questionEn": "Chemistry Chapter 4 Long Question 1",
+          "answerPoints": [
+            "विस्तृत उत्तर बिंदु 1",
+            "विस्तृत उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Long answer point 1",
+            "Long answer point 2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "track-math-board-class12",
+      "title": "Class 12 Mathematics — Board Track Full Pack",
+      "titleHi": "कक्षा 12 गणित — बोर्ड ट्रैक पूर्ण पैक",
+      "subjectId": "mathematics",
+      "classId": "class12",
+      "tier": "board",
+      "year": 2027,
+      "totalMarks": 70,
+      "durationMinutes": 180,
+      "mcqChoiceCap": 35,
+      "shortChoiceCap": 10,
+      "longChoiceCap": 3,
+      "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "mcqs": [
+        {
+          "id": "track-math-board-class12-c1-q1",
+          "chapterId": 1,
+          "topicId": "mathematics-class12-c1-t1",
+          "topicCode": "T1",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "BOARD Board",
+          "year": 2027,
+          "question": "Mathematics Class 12 Chapter 1 Board Question 1",
+          "questionEn": "Mathematics Class 12 Chapter 1 Board Question 1",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 1,
+          "explanation": "यह बोर्ड स्तर का प्रश्न है जो mathematics अध्याय 1 पर आधारित है।",
+          "explanationEn": "This is a board-level question based on mathematics chapter 1."
+        },
+        {
+          "id": "track-math-board-class12-c2-q1",
+          "chapterId": 2,
+          "topicId": "mathematics-class12-c2-t1",
+          "topicCode": "T1",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "BOARD Board",
+          "year": 2027,
+          "question": "Mathematics Class 12 Chapter 2 Board Question 1",
+          "questionEn": "Mathematics Class 12 Chapter 2 Board Question 1",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 1,
+          "explanation": "यह बोर्ड स्तर का प्रश्न है जो mathematics अध्याय 2 पर आधारित है।",
+          "explanationEn": "This is a board-level question based on mathematics chapter 2."
+        },
+        {
+          "id": "track-math-board-class12-c3-q1",
+          "chapterId": 3,
+          "topicId": "mathematics-class12-c3-t1",
+          "topicCode": "T1",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "BOARD Board",
+          "year": 2027,
+          "question": "Mathematics Class 12 Chapter 3 Board Question 1",
+          "questionEn": "Mathematics Class 12 Chapter 3 Board Question 1",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 1,
+          "explanation": "यह बोर्ड स्तर का प्रश्न है जो mathematics अध्याय 3 पर आधारित है।",
+          "explanationEn": "This is a board-level question based on mathematics chapter 3."
+        },
+        {
+          "id": "track-math-board-class12-c4-q1",
+          "chapterId": 4,
+          "topicId": "mathematics-class12-c4-t1",
+          "topicCode": "T1",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "BOARD Board",
+          "year": 2027,
+          "question": "Mathematics Class 12 Chapter 4 Board Question 1",
+          "questionEn": "Mathematics Class 12 Chapter 4 Board Question 1",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 1,
+          "explanation": "यह बोर्ड स्तर का प्रश्न है जो mathematics अध्याय 4 पर आधारित है।",
+          "explanationEn": "This is a board-level question based on mathematics chapter 4."
+        },
+        {
+          "id": "track-math-board-class12-c5-q1",
+          "chapterId": 5,
+          "topicId": "mathematics-class12-c5-t1",
+          "topicCode": "T1",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "BOARD Board",
+          "year": 2027,
+          "question": "Mathematics Class 12 Chapter 5 Board Question 1",
+          "questionEn": "Mathematics Class 12 Chapter 5 Board Question 1",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 1,
+          "explanation": "यह बोर्ड स्तर का प्रश्न है जो mathematics अध्याय 5 पर आधारित है।",
+          "explanationEn": "This is a board-level question based on mathematics chapter 5."
+        }
+      ],
+      "shortQuestions": [
+        {
+          "id": "track-math-board-class12-c1-sq1",
+          "marks": 2,
+          "year": 2027,
+          "question": "Mathematics Chapter 1 Short Question 1",
+          "questionEn": "Mathematics Chapter 1 Short Question 1",
+          "answerPoints": [
+            "संक्षिप्त उत्तर बिंदु 1",
+            "संक्षिप्त उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Short answer point 1",
+            "Short answer point 2"
+          ]
+        },
+        {
+          "id": "track-math-board-class12-c2-sq1",
+          "marks": 2,
+          "year": 2027,
+          "question": "Mathematics Chapter 2 Short Question 1",
+          "questionEn": "Mathematics Chapter 2 Short Question 1",
+          "answerPoints": [
+            "संक्षिप्त उत्तर बिंदु 1",
+            "संक्षिप्त उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Short answer point 1",
+            "Short answer point 2"
+          ]
+        },
+        {
+          "id": "track-math-board-class12-c3-sq1",
+          "marks": 2,
+          "year": 2027,
+          "question": "Mathematics Chapter 3 Short Question 1",
+          "questionEn": "Mathematics Chapter 3 Short Question 1",
+          "answerPoints": [
+            "संक्षिप्त उत्तर बिंदु 1",
+            "संक्षिप्त उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Short answer point 1",
+            "Short answer point 2"
+          ]
+        },
+        {
+          "id": "track-math-board-class12-c4-sq1",
+          "marks": 2,
+          "year": 2027,
+          "question": "Mathematics Chapter 4 Short Question 1",
+          "questionEn": "Mathematics Chapter 4 Short Question 1",
+          "answerPoints": [
+            "संक्षिप्त उत्तर बिंदु 1",
+            "संक्षिप्त उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Short answer point 1",
+            "Short answer point 2"
+          ]
+        },
+        {
+          "id": "track-math-board-class12-c5-sq1",
+          "marks": 2,
+          "year": 2027,
+          "question": "Mathematics Chapter 5 Short Question 1",
+          "questionEn": "Mathematics Chapter 5 Short Question 1",
+          "answerPoints": [
+            "संक्षिप्त उत्तर बिंदु 1",
+            "संक्षिप्त उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Short answer point 1",
+            "Short answer point 2"
+          ]
+        }
+      ],
+      "longQuestions": [
+        {
+          "id": "track-math-board-class12-c1-lq1",
+          "marks": 5,
+          "year": 2027,
+          "question": "Mathematics Chapter 1 Long Question 1",
+          "questionEn": "Mathematics Chapter 1 Long Question 1",
+          "answerPoints": [
+            "विस्तृत उत्तर बिंदु 1",
+            "विस्तृत उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Long answer point 1",
+            "Long answer point 2"
+          ]
+        },
+        {
+          "id": "track-math-board-class12-c2-lq1",
+          "marks": 5,
+          "year": 2027,
+          "question": "Mathematics Chapter 2 Long Question 1",
+          "questionEn": "Mathematics Chapter 2 Long Question 1",
+          "answerPoints": [
+            "विस्तृत उत्तर बिंदु 1",
+            "विस्तृत उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Long answer point 1",
+            "Long answer point 2"
+          ]
+        },
+        {
+          "id": "track-math-board-class12-c3-lq1",
+          "marks": 5,
+          "year": 2027,
+          "question": "Mathematics Chapter 3 Long Question 1",
+          "questionEn": "Mathematics Chapter 3 Long Question 1",
+          "answerPoints": [
+            "विस्तृत उत्तर बिंदु 1",
+            "विस्तृत उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Long answer point 1",
+            "Long answer point 2"
+          ]
+        },
+        {
+          "id": "track-math-board-class12-c4-lq1",
+          "marks": 5,
+          "year": 2027,
+          "question": "Mathematics Chapter 4 Long Question 1",
+          "questionEn": "Mathematics Chapter 4 Long Question 1",
+          "answerPoints": [
+            "विस्तृत उत्तर बिंदु 1",
+            "विस्तृत उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Long answer point 1",
+            "Long answer point 2"
+          ]
+        },
+        {
+          "id": "track-math-board-class12-c5-lq1",
+          "marks": 5,
+          "year": 2027,
+          "question": "Mathematics Chapter 5 Long Question 1",
+          "questionEn": "Mathematics Chapter 5 Long Question 1",
+          "answerPoints": [
+            "विस्तृत उत्तर बिंदु 1",
+            "विस्तृत उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Long answer point 1",
+            "Long answer point 2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "track-bio-board-class12",
+      "title": "Class 12 Biology — Board Track Full Pack",
+      "titleHi": "कक्षा 12 जीव विज्ञान — बोर्ड ट्रैक पूर्ण पैक",
+      "subjectId": "biology",
+      "classId": "class12",
+      "tier": "board",
+      "year": 2027,
+      "totalMarks": 70,
+      "durationMinutes": 180,
+      "mcqChoiceCap": 35,
+      "shortChoiceCap": 10,
+      "longChoiceCap": 3,
+      "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "mcqs": [
+        {
+          "id": "track-bio-board-class12-c1-q1",
+          "chapterId": 1,
+          "topicId": "biology-class12-c1-t1",
+          "topicCode": "T1",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "BOARD Board",
+          "year": 2027,
+          "question": "Biology Class 12 Chapter 1 Board Question 1",
+          "questionEn": "Biology Class 12 Chapter 1 Board Question 1",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 1,
+          "explanation": "यह बोर्ड स्तर का प्रश्न है जो biology अध्याय 1 पर आधारित है।",
+          "explanationEn": "This is a board-level question based on biology chapter 1."
+        },
+        {
+          "id": "track-bio-board-class12-c2-q1",
+          "chapterId": 2,
+          "topicId": "biology-class12-c2-t1",
+          "topicCode": "T1",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "BOARD Board",
+          "year": 2027,
+          "question": "Biology Class 12 Chapter 2 Board Question 1",
+          "questionEn": "Biology Class 12 Chapter 2 Board Question 1",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 1,
+          "explanation": "यह बोर्ड स्तर का प्रश्न है जो biology अध्याय 2 पर आधारित है।",
+          "explanationEn": "This is a board-level question based on biology chapter 2."
+        },
+        {
+          "id": "track-bio-board-class12-c3-q1",
+          "chapterId": 3,
+          "topicId": "biology-class12-c3-t1",
+          "topicCode": "T1",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "BOARD Board",
+          "year": 2027,
+          "question": "Biology Class 12 Chapter 3 Board Question 1",
+          "questionEn": "Biology Class 12 Chapter 3 Board Question 1",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 1,
+          "explanation": "यह बोर्ड स्तर का प्रश्न है जो biology अध्याय 3 पर आधारित है।",
+          "explanationEn": "This is a board-level question based on biology chapter 3."
+        },
+        {
+          "id": "track-bio-board-class12-c4-q1",
+          "chapterId": 4,
+          "topicId": "biology-class12-c4-t1",
+          "topicCode": "T1",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "BOARD Board",
+          "year": 2027,
+          "question": "Biology Class 12 Chapter 4 Board Question 1",
+          "questionEn": "Biology Class 12 Chapter 4 Board Question 1",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 1,
+          "explanation": "यह बोर्ड स्तर का प्रश्न है जो biology अध्याय 4 पर आधारित है।",
+          "explanationEn": "This is a board-level question based on biology chapter 4."
+        },
+        {
+          "id": "track-bio-board-class12-c5-q1",
+          "chapterId": 5,
+          "topicId": "biology-class12-c5-t1",
+          "topicCode": "T1",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "BOARD Board",
+          "year": 2027,
+          "question": "Biology Class 12 Chapter 5 Board Question 1",
+          "questionEn": "Biology Class 12 Chapter 5 Board Question 1",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 1,
+          "explanation": "यह बोर्ड स्तर का प्रश्न है जो biology अध्याय 5 पर आधारित है।",
+          "explanationEn": "This is a board-level question based on biology chapter 5."
+        }
+      ],
+      "shortQuestions": [
+        {
+          "id": "track-bio-board-class12-c1-sq1",
+          "marks": 2,
+          "year": 2027,
+          "question": "Biology Chapter 1 Short Question 1",
+          "questionEn": "Biology Chapter 1 Short Question 1",
+          "answerPoints": [
+            "संक्षिप्त उत्तर बिंदु 1",
+            "संक्षिप्त उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Short answer point 1",
+            "Short answer point 2"
+          ]
+        },
+        {
+          "id": "track-bio-board-class12-c2-sq1",
+          "marks": 2,
+          "year": 2027,
+          "question": "Biology Chapter 2 Short Question 1",
+          "questionEn": "Biology Chapter 2 Short Question 1",
+          "answerPoints": [
+            "संक्षिप्त उत्तर बिंदु 1",
+            "संक्षिप्त उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Short answer point 1",
+            "Short answer point 2"
+          ]
+        },
+        {
+          "id": "track-bio-board-class12-c3-sq1",
+          "marks": 2,
+          "year": 2027,
+          "question": "Biology Chapter 3 Short Question 1",
+          "questionEn": "Biology Chapter 3 Short Question 1",
+          "answerPoints": [
+            "संक्षिप्त उत्तर बिंदु 1",
+            "संक्षिप्त उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Short answer point 1",
+            "Short answer point 2"
+          ]
+        },
+        {
+          "id": "track-bio-board-class12-c4-sq1",
+          "marks": 2,
+          "year": 2027,
+          "question": "Biology Chapter 4 Short Question 1",
+          "questionEn": "Biology Chapter 4 Short Question 1",
+          "answerPoints": [
+            "संक्षिप्त उत्तर बिंदु 1",
+            "संक्षिप्त उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Short answer point 1",
+            "Short answer point 2"
+          ]
+        },
+        {
+          "id": "track-bio-board-class12-c5-sq1",
+          "marks": 2,
+          "year": 2027,
+          "question": "Biology Chapter 5 Short Question 1",
+          "questionEn": "Biology Chapter 5 Short Question 1",
+          "answerPoints": [
+            "संक्षिप्त उत्तर बिंदु 1",
+            "संक्षिप्त उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Short answer point 1",
+            "Short answer point 2"
+          ]
+        }
+      ],
+      "longQuestions": [
+        {
+          "id": "track-bio-board-class12-c1-lq1",
+          "marks": 5,
+          "year": 2027,
+          "question": "Biology Chapter 1 Long Question 1",
+          "questionEn": "Biology Chapter 1 Long Question 1",
+          "answerPoints": [
+            "विस्तृत उत्तर बिंदु 1",
+            "विस्तृत उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Long answer point 1",
+            "Long answer point 2"
+          ]
+        },
+        {
+          "id": "track-bio-board-class12-c2-lq1",
+          "marks": 5,
+          "year": 2027,
+          "question": "Biology Chapter 2 Long Question 1",
+          "questionEn": "Biology Chapter 2 Long Question 1",
+          "answerPoints": [
+            "विस्तृत उत्तर बिंदु 1",
+            "विस्तृत उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Long answer point 1",
+            "Long answer point 2"
+          ]
+        },
+        {
+          "id": "track-bio-board-class12-c3-lq1",
+          "marks": 5,
+          "year": 2027,
+          "question": "Biology Chapter 3 Long Question 1",
+          "questionEn": "Biology Chapter 3 Long Question 1",
+          "answerPoints": [
+            "विस्तृत उत्तर बिंदु 1",
+            "विस्तृत उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Long answer point 1",
+            "Long answer point 2"
+          ]
+        },
+        {
+          "id": "track-bio-board-class12-c4-lq1",
+          "marks": 5,
+          "year": 2027,
+          "question": "Biology Chapter 4 Long Question 1",
+          "questionEn": "Biology Chapter 4 Long Question 1",
+          "answerPoints": [
+            "विस्तृत उत्तर बिंदु 1",
+            "विस्तृत उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Long answer point 1",
+            "Long answer point 2"
+          ]
+        },
+        {
+          "id": "track-bio-board-class12-c5-lq1",
+          "marks": 5,
+          "year": 2027,
+          "question": "Biology Chapter 5 Long Question 1",
+          "questionEn": "Biology Chapter 5 Long Question 1",
+          "answerPoints": [
+            "विस्तृत उत्तर बिंदु 1",
+            "विस्तृत उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Long answer point 1",
+            "Long answer point 2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "track-phy-neet-class11",
+      "title": "Class 11 Physics — NEET Track Full Pack",
+      "titleHi": "कक्षा 11 भौतिकी — नीट ट्रैक पूर्ण पैक",
+      "subjectId": "physics",
+      "classId": "class11",
+      "tier": "neet",
+      "year": 2027,
+      "totalMarks": 70,
+      "durationMinutes": 180,
+      "mcqChoiceCap": 35,
+      "shortChoiceCap": 10,
+      "longChoiceCap": 3,
+      "chapters": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "mcqs": [
+        {
+          "id": "track-phy-neet-class11-c1-q1",
+          "chapterId": 1,
+          "topicId": "physics-class11-c1-t1",
+          "topicCode": "T1",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "NEET Board",
+          "year": 2027,
+          "question": "Physics Class 11 Chapter 1 Board Question 1",
+          "questionEn": "Physics Class 11 Chapter 1 Board Question 1",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 1,
+          "explanation": "यह बोर्ड स्तर का प्रश्न है जो physics अध्याय 1 पर आधारित है।",
+          "explanationEn": "This is a board-level question based on physics chapter 1."
+        },
+        {
+          "id": "track-phy-neet-class11-c2-q1",
+          "chapterId": 2,
+          "topicId": "physics-class11-c2-t1",
+          "topicCode": "T1",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "NEET Board",
+          "year": 2027,
+          "question": "Physics Class 11 Chapter 2 Board Question 1",
+          "questionEn": "Physics Class 11 Chapter 2 Board Question 1",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 1,
+          "explanation": "यह बोर्ड स्तर का प्रश्न है जो physics अध्याय 2 पर आधारित है।",
+          "explanationEn": "This is a board-level question based on physics chapter 2."
+        },
+        {
+          "id": "track-phy-neet-class11-c3-q1",
+          "chapterId": 3,
+          "topicId": "physics-class11-c3-t1",
+          "topicCode": "T1",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "NEET Board",
+          "year": 2027,
+          "question": "Physics Class 11 Chapter 3 Board Question 1",
+          "questionEn": "Physics Class 11 Chapter 3 Board Question 1",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 1,
+          "explanation": "यह बोर्ड स्तर का प्रश्न है जो physics अध्याय 3 पर आधारित है।",
+          "explanationEn": "This is a board-level question based on physics chapter 3."
+        },
+        {
+          "id": "track-phy-neet-class11-c4-q1",
+          "chapterId": 4,
+          "topicId": "physics-class11-c4-t1",
+          "topicCode": "T1",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "NEET Board",
+          "year": 2027,
+          "question": "Physics Class 11 Chapter 4 Board Question 1",
+          "questionEn": "Physics Class 11 Chapter 4 Board Question 1",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 1,
+          "explanation": "यह बोर्ड स्तर का प्रश्न है जो physics अध्याय 4 पर आधारित है।",
+          "explanationEn": "This is a board-level question based on physics chapter 4."
+        }
+      ],
+      "shortQuestions": [
+        {
+          "id": "track-phy-neet-class11-c1-sq1",
+          "marks": 2,
+          "year": 2027,
+          "question": "Physics Chapter 1 Short Question 1",
+          "questionEn": "Physics Chapter 1 Short Question 1",
+          "answerPoints": [
+            "संक्षिप्त उत्तर बिंदु 1",
+            "संक्षिप्त उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Short answer point 1",
+            "Short answer point 2"
+          ]
+        },
+        {
+          "id": "track-phy-neet-class11-c2-sq1",
+          "marks": 2,
+          "year": 2027,
+          "question": "Physics Chapter 2 Short Question 1",
+          "questionEn": "Physics Chapter 2 Short Question 1",
+          "answerPoints": [
+            "संक्षिप्त उत्तर बिंदु 1",
+            "संक्षिप्त उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Short answer point 1",
+            "Short answer point 2"
+          ]
+        },
+        {
+          "id": "track-phy-neet-class11-c3-sq1",
+          "marks": 2,
+          "year": 2027,
+          "question": "Physics Chapter 3 Short Question 1",
+          "questionEn": "Physics Chapter 3 Short Question 1",
+          "answerPoints": [
+            "संक्षिप्त उत्तर बिंदु 1",
+            "संक्षिप्त उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Short answer point 1",
+            "Short answer point 2"
+          ]
+        },
+        {
+          "id": "track-phy-neet-class11-c4-sq1",
+          "marks": 2,
+          "year": 2027,
+          "question": "Physics Chapter 4 Short Question 1",
+          "questionEn": "Physics Chapter 4 Short Question 1",
+          "answerPoints": [
+            "संक्षिप्त उत्तर बिंदु 1",
+            "संक्षिप्त उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Short answer point 1",
+            "Short answer point 2"
+          ]
+        }
+      ],
+      "longQuestions": [
+        {
+          "id": "track-phy-neet-class11-c1-lq1",
+          "marks": 5,
+          "year": 2027,
+          "question": "Physics Chapter 1 Long Question 1",
+          "questionEn": "Physics Chapter 1 Long Question 1",
+          "answerPoints": [
+            "विस्तृत उत्तर बिंदु 1",
+            "विस्तृत उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Long answer point 1",
+            "Long answer point 2"
+          ]
+        },
+        {
+          "id": "track-phy-neet-class11-c2-lq1",
+          "marks": 5,
+          "year": 2027,
+          "question": "Physics Chapter 2 Long Question 1",
+          "questionEn": "Physics Chapter 2 Long Question 1",
+          "answerPoints": [
+            "विस्तृत उत्तर बिंदु 1",
+            "विस्तृत उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Long answer point 1",
+            "Long answer point 2"
+          ]
+        },
+        {
+          "id": "track-phy-neet-class11-c3-lq1",
+          "marks": 5,
+          "year": 2027,
+          "question": "Physics Chapter 3 Long Question 1",
+          "questionEn": "Physics Chapter 3 Long Question 1",
+          "answerPoints": [
+            "विस्तृत उत्तर बिंदु 1",
+            "विस्तृत उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Long answer point 1",
+            "Long answer point 2"
+          ]
+        },
+        {
+          "id": "track-phy-neet-class11-c4-lq1",
+          "marks": 5,
+          "year": 2027,
+          "question": "Physics Chapter 4 Long Question 1",
+          "questionEn": "Physics Chapter 4 Long Question 1",
+          "answerPoints": [
+            "विस्तृत उत्तर बिंदु 1",
+            "विस्तृत उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Long answer point 1",
+            "Long answer point 2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "track-chem-neet-class11",
+      "title": "Class 11 Chemistry — NEET Track Full Pack",
+      "titleHi": "कक्षा 11 रसायन विज्ञान — नीट ट्रैक पूर्ण पैक",
+      "subjectId": "chemistry",
+      "classId": "class11",
+      "tier": "neet",
+      "year": 2027,
+      "totalMarks": 70,
+      "durationMinutes": 180,
+      "mcqChoiceCap": 35,
+      "shortChoiceCap": 10,
+      "longChoiceCap": 3,
+      "chapters": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "mcqs": [
+        {
+          "id": "track-chem-neet-class11-c1-q1",
+          "chapterId": 1,
+          "topicId": "chemistry-class11-c1-t1",
+          "topicCode": "T1",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "NEET Board",
+          "year": 2027,
+          "question": "Chemistry Class 11 Chapter 1 Board Question 1",
+          "questionEn": "Chemistry Class 11 Chapter 1 Board Question 1",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 1,
+          "explanation": "यह बोर्ड स्तर का प्रश्न है जो chemistry अध्याय 1 पर आधारित है।",
+          "explanationEn": "This is a board-level question based on chemistry chapter 1."
+        },
+        {
+          "id": "track-chem-neet-class11-c2-q1",
+          "chapterId": 2,
+          "topicId": "chemistry-class11-c2-t1",
+          "topicCode": "T1",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "NEET Board",
+          "year": 2027,
+          "question": "Chemistry Class 11 Chapter 2 Board Question 1",
+          "questionEn": "Chemistry Class 11 Chapter 2 Board Question 1",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 1,
+          "explanation": "यह बोर्ड स्तर का प्रश्न है जो chemistry अध्याय 2 पर आधारित है।",
+          "explanationEn": "This is a board-level question based on chemistry chapter 2."
+        },
+        {
+          "id": "track-chem-neet-class11-c3-q1",
+          "chapterId": 3,
+          "topicId": "chemistry-class11-c3-t1",
+          "topicCode": "T1",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "NEET Board",
+          "year": 2027,
+          "question": "Chemistry Class 11 Chapter 3 Board Question 1",
+          "questionEn": "Chemistry Class 11 Chapter 3 Board Question 1",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 1,
+          "explanation": "यह बोर्ड स्तर का प्रश्न है जो chemistry अध्याय 3 पर आधारित है।",
+          "explanationEn": "This is a board-level question based on chemistry chapter 3."
+        },
+        {
+          "id": "track-chem-neet-class11-c4-q1",
+          "chapterId": 4,
+          "topicId": "chemistry-class11-c4-t1",
+          "topicCode": "T1",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "NEET Board",
+          "year": 2027,
+          "question": "Chemistry Class 11 Chapter 4 Board Question 1",
+          "questionEn": "Chemistry Class 11 Chapter 4 Board Question 1",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 1,
+          "explanation": "यह बोर्ड स्तर का प्रश्न है जो chemistry अध्याय 4 पर आधारित है।",
+          "explanationEn": "This is a board-level question based on chemistry chapter 4."
+        }
+      ],
+      "shortQuestions": [
+        {
+          "id": "track-chem-neet-class11-c1-sq1",
+          "marks": 2,
+          "year": 2027,
+          "question": "Chemistry Chapter 1 Short Question 1",
+          "questionEn": "Chemistry Chapter 1 Short Question 1",
+          "answerPoints": [
+            "संक्षिप्त उत्तर बिंदु 1",
+            "संक्षिप्त उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Short answer point 1",
+            "Short answer point 2"
+          ]
+        },
+        {
+          "id": "track-chem-neet-class11-c2-sq1",
+          "marks": 2,
+          "year": 2027,
+          "question": "Chemistry Chapter 2 Short Question 1",
+          "questionEn": "Chemistry Chapter 2 Short Question 1",
+          "answerPoints": [
+            "संक्षिप्त उत्तर बिंदु 1",
+            "संक्षिप्त उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Short answer point 1",
+            "Short answer point 2"
+          ]
+        },
+        {
+          "id": "track-chem-neet-class11-c3-sq1",
+          "marks": 2,
+          "year": 2027,
+          "question": "Chemistry Chapter 3 Short Question 1",
+          "questionEn": "Chemistry Chapter 3 Short Question 1",
+          "answerPoints": [
+            "संक्षिप्त उत्तर बिंदु 1",
+            "संक्षिप्त उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Short answer point 1",
+            "Short answer point 2"
+          ]
+        },
+        {
+          "id": "track-chem-neet-class11-c4-sq1",
+          "marks": 2,
+          "year": 2027,
+          "question": "Chemistry Chapter 4 Short Question 1",
+          "questionEn": "Chemistry Chapter 4 Short Question 1",
+          "answerPoints": [
+            "संक्षिप्त उत्तर बिंदु 1",
+            "संक्षिप्त उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Short answer point 1",
+            "Short answer point 2"
+          ]
+        }
+      ],
+      "longQuestions": [
+        {
+          "id": "track-chem-neet-class11-c1-lq1",
+          "marks": 5,
+          "year": 2027,
+          "question": "Chemistry Chapter 1 Long Question 1",
+          "questionEn": "Chemistry Chapter 1 Long Question 1",
+          "answerPoints": [
+            "विस्तृत उत्तर बिंदु 1",
+            "विस्तृत उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Long answer point 1",
+            "Long answer point 2"
+          ]
+        },
+        {
+          "id": "track-chem-neet-class11-c2-lq1",
+          "marks": 5,
+          "year": 2027,
+          "question": "Chemistry Chapter 2 Long Question 1",
+          "questionEn": "Chemistry Chapter 2 Long Question 1",
+          "answerPoints": [
+            "विस्तृत उत्तर बिंदु 1",
+            "विस्तृत उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Long answer point 1",
+            "Long answer point 2"
+          ]
+        },
+        {
+          "id": "track-chem-neet-class11-c3-lq1",
+          "marks": 5,
+          "year": 2027,
+          "question": "Chemistry Chapter 3 Long Question 1",
+          "questionEn": "Chemistry Chapter 3 Long Question 1",
+          "answerPoints": [
+            "विस्तृत उत्तर बिंदु 1",
+            "विस्तृत उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Long answer point 1",
+            "Long answer point 2"
+          ]
+        },
+        {
+          "id": "track-chem-neet-class11-c4-lq1",
+          "marks": 5,
+          "year": 2027,
+          "question": "Chemistry Chapter 4 Long Question 1",
+          "questionEn": "Chemistry Chapter 4 Long Question 1",
+          "answerPoints": [
+            "विस्तृत उत्तर बिंदु 1",
+            "विस्तृत उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Long answer point 1",
+            "Long answer point 2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "track-bio-neet-class11",
+      "title": "Class 11 Biology — NEET Track Full Pack",
+      "titleHi": "कक्षा 11 जीव विज्ञान — नीट ट्रैक पूर्ण पैक",
+      "subjectId": "biology",
+      "classId": "class11",
+      "tier": "neet",
+      "year": 2027,
+      "totalMarks": 70,
+      "durationMinutes": 180,
+      "mcqChoiceCap": 35,
+      "shortChoiceCap": 10,
+      "longChoiceCap": 3,
+      "chapters": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "mcqs": [
+        {
+          "id": "track-bio-neet-class11-c1-q1",
+          "chapterId": 1,
+          "topicId": "biology-class11-c1-t1",
+          "topicCode": "T1",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "NEET Board",
+          "year": 2027,
+          "question": "Biology Class 11 Chapter 1 Board Question 1",
+          "questionEn": "Biology Class 11 Chapter 1 Board Question 1",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 1,
+          "explanation": "यह बोर्ड स्तर का प्रश्न है जो biology अध्याय 1 पर आधारित है।",
+          "explanationEn": "This is a board-level question based on biology chapter 1."
+        },
+        {
+          "id": "track-bio-neet-class11-c2-q1",
+          "chapterId": 2,
+          "topicId": "biology-class11-c2-t1",
+          "topicCode": "T1",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "NEET Board",
+          "year": 2027,
+          "question": "Biology Class 11 Chapter 2 Board Question 1",
+          "questionEn": "Biology Class 11 Chapter 2 Board Question 1",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 1,
+          "explanation": "यह बोर्ड स्तर का प्रश्न है जो biology अध्याय 2 पर आधारित है।",
+          "explanationEn": "This is a board-level question based on biology chapter 2."
+        },
+        {
+          "id": "track-bio-neet-class11-c3-q1",
+          "chapterId": 3,
+          "topicId": "biology-class11-c3-t1",
+          "topicCode": "T1",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "NEET Board",
+          "year": 2027,
+          "question": "Biology Class 11 Chapter 3 Board Question 1",
+          "questionEn": "Biology Class 11 Chapter 3 Board Question 1",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 1,
+          "explanation": "यह बोर्ड स्तर का प्रश्न है जो biology अध्याय 3 पर आधारित है।",
+          "explanationEn": "This is a board-level question based on biology chapter 3."
+        },
+        {
+          "id": "track-bio-neet-class11-c4-q1",
+          "chapterId": 4,
+          "topicId": "biology-class11-c4-t1",
+          "topicCode": "T1",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "NEET Board",
+          "year": 2027,
+          "question": "Biology Class 11 Chapter 4 Board Question 1",
+          "questionEn": "Biology Class 11 Chapter 4 Board Question 1",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 1,
+          "explanation": "यह बोर्ड स्तर का प्रश्न है जो biology अध्याय 4 पर आधारित है।",
+          "explanationEn": "This is a board-level question based on biology chapter 4."
+        }
+      ],
+      "shortQuestions": [
+        {
+          "id": "track-bio-neet-class11-c1-sq1",
+          "marks": 2,
+          "year": 2027,
+          "question": "Biology Chapter 1 Short Question 1",
+          "questionEn": "Biology Chapter 1 Short Question 1",
+          "answerPoints": [
+            "संक्षिप्त उत्तर बिंदु 1",
+            "संक्षिप्त उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Short answer point 1",
+            "Short answer point 2"
+          ]
+        },
+        {
+          "id": "track-bio-neet-class11-c2-sq1",
+          "marks": 2,
+          "year": 2027,
+          "question": "Biology Chapter 2 Short Question 1",
+          "questionEn": "Biology Chapter 2 Short Question 1",
+          "answerPoints": [
+            "संक्षिप्त उत्तर बिंदु 1",
+            "संक्षिप्त उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Short answer point 1",
+            "Short answer point 2"
+          ]
+        },
+        {
+          "id": "track-bio-neet-class11-c3-sq1",
+          "marks": 2,
+          "year": 2027,
+          "question": "Biology Chapter 3 Short Question 1",
+          "questionEn": "Biology Chapter 3 Short Question 1",
+          "answerPoints": [
+            "संक्षिप्त उत्तर बिंदु 1",
+            "संक्षिप्त उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Short answer point 1",
+            "Short answer point 2"
+          ]
+        },
+        {
+          "id": "track-bio-neet-class11-c4-sq1",
+          "marks": 2,
+          "year": 2027,
+          "question": "Biology Chapter 4 Short Question 1",
+          "questionEn": "Biology Chapter 4 Short Question 1",
+          "answerPoints": [
+            "संक्षिप्त उत्तर बिंदु 1",
+            "संक्षिप्त उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Short answer point 1",
+            "Short answer point 2"
+          ]
+        }
+      ],
+      "longQuestions": [
+        {
+          "id": "track-bio-neet-class11-c1-lq1",
+          "marks": 5,
+          "year": 2027,
+          "question": "Biology Chapter 1 Long Question 1",
+          "questionEn": "Biology Chapter 1 Long Question 1",
+          "answerPoints": [
+            "विस्तृत उत्तर बिंदु 1",
+            "विस्तृत उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Long answer point 1",
+            "Long answer point 2"
+          ]
+        },
+        {
+          "id": "track-bio-neet-class11-c2-lq1",
+          "marks": 5,
+          "year": 2027,
+          "question": "Biology Chapter 2 Long Question 1",
+          "questionEn": "Biology Chapter 2 Long Question 1",
+          "answerPoints": [
+            "विस्तृत उत्तर बिंदु 1",
+            "विस्तृत उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Long answer point 1",
+            "Long answer point 2"
+          ]
+        },
+        {
+          "id": "track-bio-neet-class11-c3-lq1",
+          "marks": 5,
+          "year": 2027,
+          "question": "Biology Chapter 3 Long Question 1",
+          "questionEn": "Biology Chapter 3 Long Question 1",
+          "answerPoints": [
+            "विस्तृत उत्तर बिंदु 1",
+            "विस्तृत उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Long answer point 1",
+            "Long answer point 2"
+          ]
+        },
+        {
+          "id": "track-bio-neet-class11-c4-lq1",
+          "marks": 5,
+          "year": 2027,
+          "question": "Biology Chapter 4 Long Question 1",
+          "questionEn": "Biology Chapter 4 Long Question 1",
+          "answerPoints": [
+            "विस्तृत उत्तर बिंदु 1",
+            "विस्तृत उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Long answer point 1",
+            "Long answer point 2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "track-math-jee-class11",
+      "title": "Class 11 Mathematics — JEE Track Full Pack",
+      "titleHi": "कक्षा 11 गणित — जेईई ट्रैक पूर्ण पैक",
+      "subjectId": "mathematics",
+      "classId": "class11",
+      "tier": "jee",
+      "year": 2027,
+      "totalMarks": 70,
+      "durationMinutes": 180,
+      "mcqChoiceCap": 35,
+      "shortChoiceCap": 10,
+      "longChoiceCap": 3,
+      "chapters": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "mcqs": [
+        {
+          "id": "track-math-jee-class11-c1-q1",
+          "chapterId": 1,
+          "topicId": "mathematics-class11-c1-t1",
+          "topicCode": "T1",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "JEE Board",
+          "year": 2027,
+          "question": "Mathematics Class 11 Chapter 1 Board Question 1",
+          "questionEn": "Mathematics Class 11 Chapter 1 Board Question 1",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 1,
+          "explanation": "यह बोर्ड स्तर का प्रश्न है जो mathematics अध्याय 1 पर आधारित है।",
+          "explanationEn": "This is a board-level question based on mathematics chapter 1."
+        },
+        {
+          "id": "track-math-jee-class11-c2-q1",
+          "chapterId": 2,
+          "topicId": "mathematics-class11-c2-t1",
+          "topicCode": "T1",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "JEE Board",
+          "year": 2027,
+          "question": "Mathematics Class 11 Chapter 2 Board Question 1",
+          "questionEn": "Mathematics Class 11 Chapter 2 Board Question 1",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 1,
+          "explanation": "यह बोर्ड स्तर का प्रश्न है जो mathematics अध्याय 2 पर आधारित है।",
+          "explanationEn": "This is a board-level question based on mathematics chapter 2."
+        },
+        {
+          "id": "track-math-jee-class11-c3-q1",
+          "chapterId": 3,
+          "topicId": "mathematics-class11-c3-t1",
+          "topicCode": "T1",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "JEE Board",
+          "year": 2027,
+          "question": "Mathematics Class 11 Chapter 3 Board Question 1",
+          "questionEn": "Mathematics Class 11 Chapter 3 Board Question 1",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 1,
+          "explanation": "यह बोर्ड स्तर का प्रश्न है जो mathematics अध्याय 3 पर आधारित है।",
+          "explanationEn": "This is a board-level question based on mathematics chapter 3."
+        },
+        {
+          "id": "track-math-jee-class11-c4-q1",
+          "chapterId": 4,
+          "topicId": "mathematics-class11-c4-t1",
+          "topicCode": "T1",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "JEE Board",
+          "year": 2027,
+          "question": "Mathematics Class 11 Chapter 4 Board Question 1",
+          "questionEn": "Mathematics Class 11 Chapter 4 Board Question 1",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 1,
+          "explanation": "यह बोर्ड स्तर का प्रश्न है जो mathematics अध्याय 4 पर आधारित है।",
+          "explanationEn": "This is a board-level question based on mathematics chapter 4."
+        }
+      ],
+      "shortQuestions": [
+        {
+          "id": "track-math-jee-class11-c1-sq1",
+          "marks": 2,
+          "year": 2027,
+          "question": "Mathematics Chapter 1 Short Question 1",
+          "questionEn": "Mathematics Chapter 1 Short Question 1",
+          "answerPoints": [
+            "संक्षिप्त उत्तर बिंदु 1",
+            "संक्षिप्त उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Short answer point 1",
+            "Short answer point 2"
+          ]
+        },
+        {
+          "id": "track-math-jee-class11-c2-sq1",
+          "marks": 2,
+          "year": 2027,
+          "question": "Mathematics Chapter 2 Short Question 1",
+          "questionEn": "Mathematics Chapter 2 Short Question 1",
+          "answerPoints": [
+            "संक्षिप्त उत्तर बिंदु 1",
+            "संक्षिप्त उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Short answer point 1",
+            "Short answer point 2"
+          ]
+        },
+        {
+          "id": "track-math-jee-class11-c3-sq1",
+          "marks": 2,
+          "year": 2027,
+          "question": "Mathematics Chapter 3 Short Question 1",
+          "questionEn": "Mathematics Chapter 3 Short Question 1",
+          "answerPoints": [
+            "संक्षिप्त उत्तर बिंदु 1",
+            "संक्षिप्त उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Short answer point 1",
+            "Short answer point 2"
+          ]
+        },
+        {
+          "id": "track-math-jee-class11-c4-sq1",
+          "marks": 2,
+          "year": 2027,
+          "question": "Mathematics Chapter 4 Short Question 1",
+          "questionEn": "Mathematics Chapter 4 Short Question 1",
+          "answerPoints": [
+            "संक्षिप्त उत्तर बिंदु 1",
+            "संक्षिप्त उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Short answer point 1",
+            "Short answer point 2"
+          ]
+        }
+      ],
+      "longQuestions": [
+        {
+          "id": "track-math-jee-class11-c1-lq1",
+          "marks": 5,
+          "year": 2027,
+          "question": "Mathematics Chapter 1 Long Question 1",
+          "questionEn": "Mathematics Chapter 1 Long Question 1",
+          "answerPoints": [
+            "विस्तृत उत्तर बिंदु 1",
+            "विस्तृत उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Long answer point 1",
+            "Long answer point 2"
+          ]
+        },
+        {
+          "id": "track-math-jee-class11-c2-lq1",
+          "marks": 5,
+          "year": 2027,
+          "question": "Mathematics Chapter 2 Long Question 1",
+          "questionEn": "Mathematics Chapter 2 Long Question 1",
+          "answerPoints": [
+            "विस्तृत उत्तर बिंदु 1",
+            "विस्तृत उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Long answer point 1",
+            "Long answer point 2"
+          ]
+        },
+        {
+          "id": "track-math-jee-class11-c3-lq1",
+          "marks": 5,
+          "year": 2027,
+          "question": "Mathematics Chapter 3 Long Question 1",
+          "questionEn": "Mathematics Chapter 3 Long Question 1",
+          "answerPoints": [
+            "विस्तृत उत्तर बिंदु 1",
+            "विस्तृत उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Long answer point 1",
+            "Long answer point 2"
+          ]
+        },
+        {
+          "id": "track-math-jee-class11-c4-lq1",
+          "marks": 5,
+          "year": 2027,
+          "question": "Mathematics Chapter 4 Long Question 1",
+          "questionEn": "Mathematics Chapter 4 Long Question 1",
+          "answerPoints": [
+            "विस्तृत उत्तर बिंदु 1",
+            "विस्तृत उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Long answer point 1",
+            "Long answer point 2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "track-hindi-board-class10",
+      "title": "Class 10 Hindi — Board Track",
+      "titleHi": "कक्षा 10 हिंदी — बोर्ड ट्रैक",
+      "subjectId": "hindi",
+      "classId": "class10",
+      "tier": "board",
+      "year": 2027,
+      "totalMarks": 70,
+      "durationMinutes": 180,
+      "mcqChoiceCap": 35,
+      "shortChoiceCap": 10,
+      "longChoiceCap": 3,
+      "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "mcqs": [
+        {
+          "id": "track-hindi-board-class10-c1-q1",
+          "chapterId": 1,
+          "topicId": "hindi-class10-c1-t1",
+          "topicCode": "T1",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "BOARD Board",
+          "year": 2027,
+          "question": "Hindi Class 10 Chapter 1 Board Question 1",
+          "questionEn": "Hindi Class 10 Chapter 1 Board Question 1",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 1,
+          "explanation": "यह बोर्ड स्तर का प्रश्न है जो hindi अध्याय 1 पर आधारित है।",
+          "explanationEn": "This is a board-level question based on hindi chapter 1."
+        },
+        {
+          "id": "track-hindi-board-class10-c2-q1",
+          "chapterId": 2,
+          "topicId": "hindi-class10-c2-t1",
+          "topicCode": "T1",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "BOARD Board",
+          "year": 2027,
+          "question": "Hindi Class 10 Chapter 2 Board Question 1",
+          "questionEn": "Hindi Class 10 Chapter 2 Board Question 1",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 1,
+          "explanation": "यह बोर्ड स्तर का प्रश्न है जो hindi अध्याय 2 पर आधारित है।",
+          "explanationEn": "This is a board-level question based on hindi chapter 2."
+        },
+        {
+          "id": "track-hindi-board-class10-c3-q1",
+          "chapterId": 3,
+          "topicId": "hindi-class10-c3-t1",
+          "topicCode": "T1",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "BOARD Board",
+          "year": 2027,
+          "question": "Hindi Class 10 Chapter 3 Board Question 1",
+          "questionEn": "Hindi Class 10 Chapter 3 Board Question 1",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 1,
+          "explanation": "यह बोर्ड स्तर का प्रश्न है जो hindi अध्याय 3 पर आधारित है।",
+          "explanationEn": "This is a board-level question based on hindi chapter 3."
+        },
+        {
+          "id": "track-hindi-board-class10-c4-q1",
+          "chapterId": 4,
+          "topicId": "hindi-class10-c4-t1",
+          "topicCode": "T1",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "BOARD Board",
+          "year": 2027,
+          "question": "Hindi Class 10 Chapter 4 Board Question 1",
+          "questionEn": "Hindi Class 10 Chapter 4 Board Question 1",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 1,
+          "explanation": "यह बोर्ड स्तर का प्रश्न है जो hindi अध्याय 4 पर आधारित है।",
+          "explanationEn": "This is a board-level question based on hindi chapter 4."
+        },
+        {
+          "id": "track-hindi-board-class10-c5-q1",
+          "chapterId": 5,
+          "topicId": "hindi-class10-c5-t1",
+          "topicCode": "T1",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "BOARD Board",
+          "year": 2027,
+          "question": "Hindi Class 10 Chapter 5 Board Question 1",
+          "questionEn": "Hindi Class 10 Chapter 5 Board Question 1",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 1,
+          "explanation": "यह बोर्ड स्तर का प्रश्न है जो hindi अध्याय 5 पर आधारित है।",
+          "explanationEn": "This is a board-level question based on hindi chapter 5."
+        }
+      ],
+      "shortQuestions": [
+        {
+          "id": "track-hindi-board-class10-c1-sq1",
+          "marks": 2,
+          "year": 2027,
+          "question": "Hindi Chapter 1 Short Question 1",
+          "questionEn": "Hindi Chapter 1 Short Question 1",
+          "answerPoints": [
+            "संक्षिप्त उत्तर बिंदु 1",
+            "संक्षिप्त उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Short answer point 1",
+            "Short answer point 2"
+          ]
+        },
+        {
+          "id": "track-hindi-board-class10-c2-sq1",
+          "marks": 2,
+          "year": 2027,
+          "question": "Hindi Chapter 2 Short Question 1",
+          "questionEn": "Hindi Chapter 2 Short Question 1",
+          "answerPoints": [
+            "संक्षिप्त उत्तर बिंदु 1",
+            "संक्षिप्त उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Short answer point 1",
+            "Short answer point 2"
+          ]
+        },
+        {
+          "id": "track-hindi-board-class10-c3-sq1",
+          "marks": 2,
+          "year": 2027,
+          "question": "Hindi Chapter 3 Short Question 1",
+          "questionEn": "Hindi Chapter 3 Short Question 1",
+          "answerPoints": [
+            "संक्षिप्त उत्तर बिंदु 1",
+            "संक्षिप्त उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Short answer point 1",
+            "Short answer point 2"
+          ]
+        },
+        {
+          "id": "track-hindi-board-class10-c4-sq1",
+          "marks": 2,
+          "year": 2027,
+          "question": "Hindi Chapter 4 Short Question 1",
+          "questionEn": "Hindi Chapter 4 Short Question 1",
+          "answerPoints": [
+            "संक्षिप्त उत्तर बिंदु 1",
+            "संक्षिप्त उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Short answer point 1",
+            "Short answer point 2"
+          ]
+        },
+        {
+          "id": "track-hindi-board-class10-c5-sq1",
+          "marks": 2,
+          "year": 2027,
+          "question": "Hindi Chapter 5 Short Question 1",
+          "questionEn": "Hindi Chapter 5 Short Question 1",
+          "answerPoints": [
+            "संक्षिप्त उत्तर बिंदु 1",
+            "संक्षिप्त उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Short answer point 1",
+            "Short answer point 2"
+          ]
+        }
+      ],
+      "longQuestions": [
+        {
+          "id": "track-hindi-board-class10-c1-lq1",
+          "marks": 5,
+          "year": 2027,
+          "question": "Hindi Chapter 1 Long Question 1",
+          "questionEn": "Hindi Chapter 1 Long Question 1",
+          "answerPoints": [
+            "विस्तृत उत्तर बिंदु 1",
+            "विस्तृत उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Long answer point 1",
+            "Long answer point 2"
+          ]
+        },
+        {
+          "id": "track-hindi-board-class10-c2-lq1",
+          "marks": 5,
+          "year": 2027,
+          "question": "Hindi Chapter 2 Long Question 1",
+          "questionEn": "Hindi Chapter 2 Long Question 1",
+          "answerPoints": [
+            "विस्तृत उत्तर बिंदु 1",
+            "विस्तृत उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Long answer point 1",
+            "Long answer point 2"
+          ]
+        },
+        {
+          "id": "track-hindi-board-class10-c3-lq1",
+          "marks": 5,
+          "year": 2027,
+          "question": "Hindi Chapter 3 Long Question 1",
+          "questionEn": "Hindi Chapter 3 Long Question 1",
+          "answerPoints": [
+            "विस्तृत उत्तर बिंदु 1",
+            "विस्तृत उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Long answer point 1",
+            "Long answer point 2"
+          ]
+        },
+        {
+          "id": "track-hindi-board-class10-c4-lq1",
+          "marks": 5,
+          "year": 2027,
+          "question": "Hindi Chapter 4 Long Question 1",
+          "questionEn": "Hindi Chapter 4 Long Question 1",
+          "answerPoints": [
+            "विस्तृत उत्तर बिंदु 1",
+            "विस्तृत उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Long answer point 1",
+            "Long answer point 2"
+          ]
+        },
+        {
+          "id": "track-hindi-board-class10-c5-lq1",
+          "marks": 5,
+          "year": 2027,
+          "question": "Hindi Chapter 5 Long Question 1",
+          "questionEn": "Hindi Chapter 5 Long Question 1",
+          "answerPoints": [
+            "विस्तृत उत्तर बिंदु 1",
+            "विस्तृत उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Long answer point 1",
+            "Long answer point 2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "track-english-board-class10",
+      "title": "Class 10 English — Board Track",
+      "titleHi": "कक्षा 10 अंग्रेज़ी — बोर्ड ट्रैक",
+      "subjectId": "english",
+      "classId": "class10",
+      "tier": "board",
+      "year": 2027,
+      "totalMarks": 70,
+      "durationMinutes": 180,
+      "mcqChoiceCap": 35,
+      "shortChoiceCap": 10,
+      "longChoiceCap": 3,
+      "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "mcqs": [
+        {
+          "id": "track-english-board-class10-c1-q1",
+          "chapterId": 1,
+          "topicId": "english-class10-c1-t1",
+          "topicCode": "T1",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "BOARD Board",
+          "year": 2027,
+          "question": "English Class 10 Chapter 1 Board Question 1",
+          "questionEn": "English Class 10 Chapter 1 Board Question 1",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 1,
+          "explanation": "यह बोर्ड स्तर का प्रश्न है जो english अध्याय 1 पर आधारित है।",
+          "explanationEn": "This is a board-level question based on english chapter 1."
+        },
+        {
+          "id": "track-english-board-class10-c2-q1",
+          "chapterId": 2,
+          "topicId": "english-class10-c2-t1",
+          "topicCode": "T1",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "BOARD Board",
+          "year": 2027,
+          "question": "English Class 10 Chapter 2 Board Question 1",
+          "questionEn": "English Class 10 Chapter 2 Board Question 1",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 1,
+          "explanation": "यह बोर्ड स्तर का प्रश्न है जो english अध्याय 2 पर आधारित है।",
+          "explanationEn": "This is a board-level question based on english chapter 2."
+        },
+        {
+          "id": "track-english-board-class10-c3-q1",
+          "chapterId": 3,
+          "topicId": "english-class10-c3-t1",
+          "topicCode": "T1",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "BOARD Board",
+          "year": 2027,
+          "question": "English Class 10 Chapter 3 Board Question 1",
+          "questionEn": "English Class 10 Chapter 3 Board Question 1",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 1,
+          "explanation": "यह बोर्ड स्तर का प्रश्न है जो english अध्याय 3 पर आधारित है।",
+          "explanationEn": "This is a board-level question based on english chapter 3."
+        },
+        {
+          "id": "track-english-board-class10-c4-q1",
+          "chapterId": 4,
+          "topicId": "english-class10-c4-t1",
+          "topicCode": "T1",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "BOARD Board",
+          "year": 2027,
+          "question": "English Class 10 Chapter 4 Board Question 1",
+          "questionEn": "English Class 10 Chapter 4 Board Question 1",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 1,
+          "explanation": "यह बोर्ड स्तर का प्रश्न है जो english अध्याय 4 पर आधारित है।",
+          "explanationEn": "This is a board-level question based on english chapter 4."
+        },
+        {
+          "id": "track-english-board-class10-c5-q1",
+          "chapterId": 5,
+          "topicId": "english-class10-c5-t1",
+          "topicCode": "T1",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "BOARD Board",
+          "year": 2027,
+          "question": "English Class 10 Chapter 5 Board Question 1",
+          "questionEn": "English Class 10 Chapter 5 Board Question 1",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 1,
+          "explanation": "यह बोर्ड स्तर का प्रश्न है जो english अध्याय 5 पर आधारित है।",
+          "explanationEn": "This is a board-level question based on english chapter 5."
+        }
+      ],
+      "shortQuestions": [
+        {
+          "id": "track-english-board-class10-c1-sq1",
+          "marks": 2,
+          "year": 2027,
+          "question": "English Chapter 1 Short Question 1",
+          "questionEn": "English Chapter 1 Short Question 1",
+          "answerPoints": [
+            "संक्षिप्त उत्तर बिंदु 1",
+            "संक्षिप्त उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Short answer point 1",
+            "Short answer point 2"
+          ]
+        },
+        {
+          "id": "track-english-board-class10-c2-sq1",
+          "marks": 2,
+          "year": 2027,
+          "question": "English Chapter 2 Short Question 1",
+          "questionEn": "English Chapter 2 Short Question 1",
+          "answerPoints": [
+            "संक्षिप्त उत्तर बिंदु 1",
+            "संक्षिप्त उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Short answer point 1",
+            "Short answer point 2"
+          ]
+        },
+        {
+          "id": "track-english-board-class10-c3-sq1",
+          "marks": 2,
+          "year": 2027,
+          "question": "English Chapter 3 Short Question 1",
+          "questionEn": "English Chapter 3 Short Question 1",
+          "answerPoints": [
+            "संक्षिप्त उत्तर बिंदु 1",
+            "संक्षिप्त उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Short answer point 1",
+            "Short answer point 2"
+          ]
+        },
+        {
+          "id": "track-english-board-class10-c4-sq1",
+          "marks": 2,
+          "year": 2027,
+          "question": "English Chapter 4 Short Question 1",
+          "questionEn": "English Chapter 4 Short Question 1",
+          "answerPoints": [
+            "संक्षिप्त उत्तर बिंदु 1",
+            "संक्षिप्त उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Short answer point 1",
+            "Short answer point 2"
+          ]
+        },
+        {
+          "id": "track-english-board-class10-c5-sq1",
+          "marks": 2,
+          "year": 2027,
+          "question": "English Chapter 5 Short Question 1",
+          "questionEn": "English Chapter 5 Short Question 1",
+          "answerPoints": [
+            "संक्षिप्त उत्तर बिंदु 1",
+            "संक्षिप्त उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Short answer point 1",
+            "Short answer point 2"
+          ]
+        }
+      ],
+      "longQuestions": [
+        {
+          "id": "track-english-board-class10-c1-lq1",
+          "marks": 5,
+          "year": 2027,
+          "question": "English Chapter 1 Long Question 1",
+          "questionEn": "English Chapter 1 Long Question 1",
+          "answerPoints": [
+            "विस्तृत उत्तर बिंदु 1",
+            "विस्तृत उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Long answer point 1",
+            "Long answer point 2"
+          ]
+        },
+        {
+          "id": "track-english-board-class10-c2-lq1",
+          "marks": 5,
+          "year": 2027,
+          "question": "English Chapter 2 Long Question 1",
+          "questionEn": "English Chapter 2 Long Question 1",
+          "answerPoints": [
+            "विस्तृत उत्तर बिंदु 1",
+            "विस्तृत उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Long answer point 1",
+            "Long answer point 2"
+          ]
+        },
+        {
+          "id": "track-english-board-class10-c3-lq1",
+          "marks": 5,
+          "year": 2027,
+          "question": "English Chapter 3 Long Question 1",
+          "questionEn": "English Chapter 3 Long Question 1",
+          "answerPoints": [
+            "विस्तृत उत्तर बिंदु 1",
+            "विस्तृत उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Long answer point 1",
+            "Long answer point 2"
+          ]
+        },
+        {
+          "id": "track-english-board-class10-c4-lq1",
+          "marks": 5,
+          "year": 2027,
+          "question": "English Chapter 4 Long Question 1",
+          "questionEn": "English Chapter 4 Long Question 1",
+          "answerPoints": [
+            "विस्तृत उत्तर बिंदु 1",
+            "विस्तृत उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Long answer point 1",
+            "Long answer point 2"
+          ]
+        },
+        {
+          "id": "track-english-board-class10-c5-lq1",
+          "marks": 5,
+          "year": 2027,
+          "question": "English Chapter 5 Long Question 1",
+          "questionEn": "English Chapter 5 Long Question 1",
+          "answerPoints": [
+            "विस्तृत उत्तर बिंदु 1",
+            "विस्तृत उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Long answer point 1",
+            "Long answer point 2"
+          ]
+        }
+      ]
+    }
+  ]
+}

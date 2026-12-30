@@ -21,7 +21,7 @@ final class PageController
     public function render(string $page): never
     {
         Http::securityHeaders(true);
-        $allowed = ['dashboard', 'community', 'notes', 'flashcards', 'revision', 'cbt', 'analytics', 'feeds', 'team', 'settings', 'leaderboard', 'syllabus', 'print', 'ai-class', 'admin'];
+        $allowed = ['dashboard', 'community', 'notes', 'flashcards', 'revision', 'cbt', 'analytics', 'feeds', 'team', 'settings', 'leaderboard', 'syllabus', 'exams', 'print', 'ai-class', 'admin'];
         $activePage = in_array($page, $allowed, true) ? $page : 'dashboard';
 
         $siteSettings = $this->loadSiteSettings();
@@ -100,6 +100,7 @@ final class PageController
             'ai-class' => 'AI Online Class (OpenCode) — ' . $siteTitle,
             'leaderboard' => 'Topper Leaderboard — ' . $siteTitle,
             'syllabus' => 'Syllabus & Exam Calendar — ' . $siteTitle,
+            'exams' => 'Competitive & Entrance Exams — ' . $siteTitle,
             'print' => 'Print Studio — ' . $siteTitle,
             'admin' => 'Admin Console — ' . $siteTitle,
             default => $siteTitle . ' — Dashboard',

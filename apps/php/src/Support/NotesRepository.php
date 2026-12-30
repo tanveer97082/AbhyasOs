@@ -15,17 +15,36 @@ final class NotesRepository
 
     private string $baseDir;
 
+    private string $dataRoot;
+
+    /** @var array{fileAliases: array<string, string>, prefixAliases: array<string, string>}|null */
+    private ?array $pathAliasesCache = null;
+
     /** @var array<string, array<string, mixed>> */
     private array $topicMetaCache = [];
 
     /** @var array<string, array<string, mixed>> */
     private array $taxonomyMemCache = [];
 
+    /** @var array<string, string>|null */
+    private ?array $taxonomyIndexCache = null;
+
     public function __construct(?string $baseDir = null)
     {
         $configured = $baseDir ?? Env::resolvePath(Env::get('NOTES_DATA_DIR', 'data/notes_data'));
         $real = realpath($configured);
         $this->baseDir = $real !== false ? $real : $configured;
+        $parent = dirname($this->baseDir);
+        $parentReal = realpath($parent);
+        $this->dataRoot = $parentReal !== false ? $parentReal : $parent;
+    }
+
+    /**
+     * Returns the resolved parent data root (e.g. `apps/php/data`).
+     */
+    public function dataRoot(): string
+    {
+        return $this->dataRoot;
     }
 
     /**
@@ -156,22 +175,35 @@ final class NotesRepository
     }
 
     /**
-     * Loads topic taxonomy filtered by class/subject, synthesizing from chapter `ncertTopics`
-     * when a class-specific subject (Class 6-11 / Humanities) is not listed in top-level `topic_taxonomy.json`.
+     * Loads topic taxonomy filtered by class/subject, checking pre-built `_meta/taxonomy/` first
+     * and falling back to `topic_taxonomy.json` or runtime synthesis from chapter `ncertTopics`.
      *
      * @return array<string, mixed>
      */
     public function taxonomyFor(string $class = '', string $subject = ''): array
     {
-        $all = $this->topicTaxonomy();
         if ($subject === '') {
             return [
                 'class' => $class !== '' ? $class : 'all',
-                'taxonomy' => $all,
+                'taxonomy' => $this->topicTaxonomy(),
             ];
         }
 
         $resolvedId = $this->resolveSubjectId($class !== '' ? $class : 'class12', $subject);
+
+        // Fast path: pre-built `_meta/taxonomy/index.json` -> `<board>/<class>/<subject>.json`
+        $prebuilt = $this->loadPrebuiltTaxonomy($resolvedId);
+        if ($prebuilt !== null && is_array($prebuilt['chapters'] ?? null)) {
+            return [
+                'class' => $class !== '' ? $class : 'class12',
+                'subject' => $subject,
+                'subjectId' => $resolvedId,
+                'chaptersMeta' => is_array($prebuilt['chaptersMeta'] ?? null) ? $prebuilt['chaptersMeta'] : [],
+                'chapters' => $prebuilt['chapters'] !== [] ? $prebuilt['chapters'] : new \stdClass(),
+            ];
+        }
+
+        $all = $this->topicTaxonomy();
         $baseKey = strtolower(preg_replace('/(cb12|cb11|bseb11|10|11|12|6|7|8|9)$/i', '', $resolvedId) ?? $subject);
         $cleanClass = strtolower(preg_replace('/[^a-z0-9_]/i', '', $class) ?? '');
 
@@ -562,8 +594,9 @@ final class NotesRepository
     }
 
     /**
-     * Atomically writes JSON strictly confined inside `NOTES_DATA_DIR`.
-     * Prevents path traversal and partial writes via temp file + rename.
+     * Atomically writes JSON strictly confined inside `$this->dataRoot` (for aliased v2 paths)
+     * or `NOTES_DATA_DIR` (`$this->baseDir`). Prevents path traversal and partial writes via
+     * temp file + rename.
      *
      * @param array<mixed> $payload
      */
@@ -579,19 +612,41 @@ final class NotesRepository
             return false;
         }
 
-        $baseReal = realpath($this->baseDir);
-        if ($baseReal === false) {
+        // Default confinement root is NOTES_DATA_DIR; switch to dataRoot when path maps via v2 alias.
+        $confineDir = $this->baseDir;
+        $targetRel = $cleanRel;
+
+        $baseRealCheck = realpath($this->baseDir);
+        $directExists = $baseRealCheck !== false && is_file($baseRealCheck . DIRECTORY_SEPARATOR . str_replace('/', DIRECTORY_SEPARATOR, $cleanRel));
+        if (!$directExists) {
+            $aliases = $this->pathAliases();
+            if (isset($aliases['fileAliases'][$cleanRel])) {
+                $confineDir = $this->dataRoot;
+                $targetRel = $aliases['fileAliases'][$cleanRel];
+            } else {
+                foreach ($aliases['prefixAliases'] as $prefix => $targetPrefix) {
+                    if (str_starts_with($cleanRel, $prefix)) {
+                        $confineDir = $this->dataRoot;
+                        $targetRel = $targetPrefix . substr($cleanRel, strlen($prefix));
+                        break;
+                    }
+                }
+            }
+        }
+
+        $rootReal = realpath($confineDir);
+        if ($rootReal === false) {
             return false;
         }
 
-        $targetPath = $baseReal . DIRECTORY_SEPARATOR . str_replace('/', DIRECTORY_SEPARATOR, $cleanRel);
+        $targetPath = $rootReal . DIRECTORY_SEPARATOR . str_replace('/', DIRECTORY_SEPARATOR, $targetRel);
         $parentDir = dirname($targetPath);
         if (!is_dir($parentDir) && !mkdir($parentDir, 0750, true) && !is_dir($parentDir)) {
             return false;
         }
 
         $parentReal = realpath($parentDir);
-        if ($parentReal === false || ($parentReal !== $baseReal && !str_starts_with($parentReal, $baseReal . DIRECTORY_SEPARATOR))) {
+        if ($parentReal === false || ($parentReal !== $rootReal && !str_starts_with($parentReal, $rootReal . DIRECTORY_SEPARATOR))) {
             return false;
         }
 
@@ -615,7 +670,21 @@ final class NotesRepository
     }
 
     /**
-     * Lists safe JSON pack filenames (without `.json`) inside an allowlisted subdirectory.
+     * Resolves a v2 relative directory path under `$this->dataRoot` for a `neet_jee_bank` pack ID
+     * (e.g. `neet-physics12` -> `pyq_data/competitive/neet/physics/class12`).
+     */
+    private function neetJeeBankV2RelDir(string $packId): ?string
+    {
+        if (preg_match('/^(neet|jee)-([a-z]+)(\d+)$/', $packId, $m) !== 1) {
+            return null;
+        }
+        return "pyq_data/competitive/{$m[1]}/{$m[2]}/class{$m[3]}";
+    }
+
+    /**
+     * Lists safe JSON pack filenames (without `.json`) inside an allowlisted subdirectory,
+     * supporting both v2 (`model_papers/{bseb,cbse}/`, `pyq_data/competitive/<exam>/<subject>/class<N>/`)
+     * and legacy `notes_data/` layouts.
      *
      * @return array<int, string>
      */
@@ -625,35 +694,65 @@ final class NotesRepository
         if (!in_array($cleanSub, ['model_papers', 'neet_jee_bank'], true)) {
             return [];
         }
-        $baseReal = realpath($this->baseDir);
-        if ($baseReal === false) {
-            return [];
-        }
-        $dirReal = realpath($baseReal . DIRECTORY_SEPARATOR . $cleanSub);
-        if ($dirReal === false || !is_dir($dirReal) || !str_starts_with($dirReal, $baseReal . DIRECTORY_SEPARATOR)) {
-            return [];
-        }
         $ids = [];
-        $files = glob($dirReal . DIRECTORY_SEPARATOR . '*.json');
-        if ($files !== false) {
-            foreach ($files as $f) {
-                $name = basename($f, '.json');
-                if ($name !== 'index' && preg_match('/^[A-Za-z0-9_\-]+$/', $name) === 1 && is_file($f)) {
-                    $ids[$name] = true;
-                }
+        $baseReal = realpath($this->baseDir);
+        $rootReal = realpath($this->dataRoot);
+
+        if ($cleanSub === 'model_papers') {
+            $scanDirs = [];
+            if ($rootReal !== false) {
+                $scanDirs[] = [$rootReal, $rootReal . DIRECTORY_SEPARATOR . 'model_papers'];
+                $scanDirs[] = [$rootReal, $rootReal . DIRECTORY_SEPARATOR . 'model_papers' . DIRECTORY_SEPARATOR . 'bseb'];
+                $scanDirs[] = [$rootReal, $rootReal . DIRECTORY_SEPARATOR . 'model_papers' . DIRECTORY_SEPARATOR . 'cbse'];
             }
-        }
-        if ($cleanSub === 'neet_jee_bank') {
-            $dirs = glob($dirReal . DIRECTORY_SEPARATOR . '*', GLOB_ONLYDIR);
-            if ($dirs !== false) {
-                foreach ($dirs as $d) {
-                    $name = basename($d);
-                    if (preg_match('/^[A-Za-z0-9_\-]+$/', $name) === 1 && is_file($d . DIRECTORY_SEPARATOR . 'index.json')) {
+            if ($baseReal !== false) {
+                $scanDirs[] = [$baseReal, $baseReal . DIRECTORY_SEPARATOR . 'model_papers'];
+            }
+            foreach ($scanDirs as [$confine, $candidate]) {
+                $dirReal = realpath($candidate);
+                if ($dirReal === false || !is_dir($dirReal) || !str_starts_with($dirReal, $confine . DIRECTORY_SEPARATOR)) {
+                    continue;
+                }
+                foreach (glob($dirReal . DIRECTORY_SEPARATOR . '*.json') ?: [] as $f) {
+                    $name = basename($f, '.json');
+                    if ($name !== 'index' && preg_match('/^[A-Za-z0-9_\-]+$/', $name) === 1 && is_file($f)) {
                         $ids[$name] = true;
                     }
                 }
             }
+        } else {
+            // v2 competitive banks: pyq_data/competitive/<exam>/<subject>/class<N>/index.json
+            if ($rootReal !== false) {
+                $compRoot = realpath($rootReal . DIRECTORY_SEPARATOR . 'pyq_data' . DIRECTORY_SEPARATOR . 'competitive');
+                if ($compRoot !== false && is_dir($compRoot) && str_starts_with($compRoot, $rootReal . DIRECTORY_SEPARATOR)) {
+                    foreach (glob($compRoot . DIRECTORY_SEPARATOR . '*' . DIRECTORY_SEPARATOR . '*' . DIRECTORY_SEPARATOR . 'class*' . DIRECTORY_SEPARATOR . 'index.json') ?: [] as $idxFile) {
+                        $rel = str_replace('\\', '/', substr($idxFile, strlen($compRoot) + 1));
+                        if (preg_match('#^(neet|jee)/([a-z]+)/class(\d+)/index\.json$#', $rel, $m) === 1) {
+                            $ids["{$m[1]}-{$m[2]}{$m[3]}"] = true;
+                        }
+                    }
+                }
+            }
+            // Legacy fallback: notes_data/neet_jee_bank/
+            if ($baseReal !== false) {
+                $dirReal = realpath($baseReal . DIRECTORY_SEPARATOR . 'neet_jee_bank');
+                if ($dirReal !== false && is_dir($dirReal) && str_starts_with($dirReal, $baseReal . DIRECTORY_SEPARATOR)) {
+                    foreach (glob($dirReal . DIRECTORY_SEPARATOR . '*.json') ?: [] as $f) {
+                        $name = basename($f, '.json');
+                        if ($name !== 'index' && preg_match('/^[A-Za-z0-9_\-]+$/', $name) === 1 && is_file($f)) {
+                            $ids[$name] = true;
+                        }
+                    }
+                    foreach (glob($dirReal . DIRECTORY_SEPARATOR . '*', GLOB_ONLYDIR) ?: [] as $d) {
+                        $name = basename($d);
+                        if (preg_match('/^[A-Za-z0-9_\-]+$/', $name) === 1 && is_file($d . DIRECTORY_SEPARATOR . 'index.json')) {
+                            $ids[$name] = true;
+                        }
+                    }
+                }
+            }
         }
+
         $out = array_keys($ids);
         sort($out);
         return $out;
@@ -664,7 +763,20 @@ final class NotesRepository
         if (preg_match('/^[A-Za-z0-9_\-]+$/', $packId) !== 1) {
             return null;
         }
-        return $this->readSafeJson("neet_jee_bank/{$packId}/index.json");
+        $data = $this->readSafeJson("neet_jee_bank/{$packId}/index.json");
+        if ($data !== null) {
+            return $data;
+        }
+        $v2Dir = $this->neetJeeBankV2RelDir($packId);
+        if ($v2Dir !== null) {
+            $path = $this->resolveDataFilePath("{$v2Dir}/index.json");
+            if ($path !== null) {
+                $raw = @file_get_contents($path);
+                $decoded = $raw !== false ? json_decode($raw, true) : null;
+                return is_array($decoded) ? $decoded : null;
+            }
+        }
+        return null;
     }
 
     public function readNeetJeeBankChapter(string $packId, int $chapterId): ?array
@@ -672,12 +784,25 @@ final class NotesRepository
         if ($chapterId <= 0 || preg_match('/^[A-Za-z0-9_\-]+$/', $packId) !== 1) {
             return null;
         }
-        return $this->readSafeJson("neet_jee_bank/{$packId}/ch-{$chapterId}.json");
+        $data = $this->readSafeJson("neet_jee_bank/{$packId}/ch-{$chapterId}.json");
+        if ($data !== null) {
+            return $data;
+        }
+        $v2Dir = $this->neetJeeBankV2RelDir($packId);
+        if ($v2Dir !== null) {
+            $path = $this->resolveDataFilePath("{$v2Dir}/ch-{$chapterId}.json");
+            if ($path !== null) {
+                $raw = @file_get_contents($path);
+                $decoded = $raw !== false ? json_decode($raw, true) : null;
+                return is_array($decoded) ? $decoded : null;
+            }
+        }
+        return null;
     }
 
     /**
-     * Returns all file paths backing a neet_jee_bank pack (legacy flat JSON or split dir files)
-     * for cache invalidation / ETag generation.
+     * Returns all file paths backing a neet_jee_bank pack (v2 structured dir, legacy flat JSON,
+     * or legacy split dir files) for cache invalidation / ETag generation.
      *
      * @return array<int, string>
      */
@@ -690,17 +815,25 @@ final class NotesRepository
         if ($flat !== null) {
             return [$flat];
         }
+        $v2Dir = $this->neetJeeBankV2RelDir($packId);
         $idxPath = $this->resolveSafeFilePath("neet_jee_bank/{$packId}/index.json");
+        $useV2Direct = false;
+        if ($idxPath === null && $v2Dir !== null) {
+            $idxPath = $this->resolveDataFilePath("{$v2Dir}/index.json");
+            $useV2Direct = $idxPath !== null;
+        }
         if ($idxPath === null) {
             return [];
         }
         $paths = [$idxPath];
-        $idx = $this->readSafeJson("neet_jee_bank/{$packId}/index.json");
+        $idx = $this->readNeetJeeBankIndex($packId);
         if (is_array($idx)) {
             foreach ($idx['chapters'] ?? [] as $ch) {
                 $file = is_array($ch) ? (string) ($ch['file'] ?? '') : '';
                 if ($file !== '' && preg_match('/^ch-\d+\.json$/', $file) === 1) {
-                    $p = $this->resolveSafeFilePath("neet_jee_bank/{$packId}/{$file}");
+                    $p = $useV2Direct && $v2Dir !== null
+                        ? $this->resolveDataFilePath("{$v2Dir}/{$file}")
+                        : $this->resolveSafeFilePath("neet_jee_bank/{$packId}/{$file}");
                     if ($p !== null) {
                         $paths[] = $p;
                     }
@@ -708,7 +841,9 @@ final class NotesRepository
             }
             $unassigned = (string) ($idx['unassignedFile'] ?? '');
             if ($unassigned === 'general.json') {
-                $gp = $this->resolveSafeFilePath("neet_jee_bank/{$packId}/general.json");
+                $gp = $useV2Direct && $v2Dir !== null
+                    ? $this->resolveDataFilePath("{$v2Dir}/general.json")
+                    : $this->resolveSafeFilePath("neet_jee_bank/{$packId}/general.json");
                 if ($gp !== null) {
                     $paths[] = $gp;
                 }
@@ -780,7 +915,37 @@ final class NotesRepository
     }
 
     /**
-     * Resolves the realpath of a JSON file strictly inside `NOTES_DATA_DIR`, or null if missing/unsafe.
+     * Resolves the realpath of a file strictly inside `$this->dataRoot` (e.g. `apps/php/data`),
+     * or null if missing or unsafe.
+     */
+    public function resolveDataFilePath(string $relativePath): ?string
+    {
+        $cleanRel = ltrim(str_replace('\\', '/', $relativePath), '/');
+        if ($cleanRel === '' || str_contains($cleanRel, '..') || str_contains($cleanRel, "\0")) {
+            return null;
+        }
+
+        $rootReal = realpath($this->dataRoot);
+        if ($rootReal === false) {
+            return null;
+        }
+
+        $targetReal = realpath($rootReal . DIRECTORY_SEPARATOR . str_replace('/', DIRECTORY_SEPARATOR, $cleanRel));
+        if ($targetReal === false || !is_file($targetReal)) {
+            return null;
+        }
+
+        if (!str_starts_with($targetReal, $rootReal . DIRECTORY_SEPARATOR)) {
+            return null;
+        }
+
+        return $targetReal;
+    }
+
+    /**
+     * Resolves the realpath of a JSON file strictly inside `NOTES_DATA_DIR`, falling back to
+     * v2 path aliases in `_meta/path_aliases.json` confined inside `$this->dataRoot`.
+     * Returns null if missing or unsafe.
      */
     public function resolveSafeFilePath(string $relativePath): ?string
     {
@@ -789,21 +954,90 @@ final class NotesRepository
             return null;
         }
 
+        // 1) Direct lookup inside legacy NOTES_DATA_DIR (zero regression).
         $baseReal = realpath($this->baseDir);
-        if ($baseReal === false) {
-            return null;
+        if ($baseReal !== false) {
+            $targetReal = realpath($baseReal . DIRECTORY_SEPARATOR . $cleanRel);
+            if ($targetReal !== false && is_file($targetReal) && str_starts_with($targetReal, $baseReal . DIRECTORY_SEPARATOR)) {
+                return $targetReal;
+            }
         }
 
-        $targetReal = realpath($baseReal . DIRECTORY_SEPARATOR . $cleanRel);
-        if ($targetReal === false || !is_file($targetReal)) {
-            return null;
+        // 2) Exact file alias lookup under dataRoot.
+        $aliases = $this->pathAliases();
+        if (isset($aliases['fileAliases'][$cleanRel])) {
+            $mapped = $this->resolveDataFilePath($aliases['fileAliases'][$cleanRel]);
+            if ($mapped !== null) {
+                return $mapped;
+            }
         }
 
-        if (!str_starts_with($targetReal, $baseReal . DIRECTORY_SEPARATOR)) {
-            return null;
+        // 3) Longest-matching prefix alias lookup under dataRoot.
+        foreach ($aliases['prefixAliases'] as $prefix => $targetPrefix) {
+            if (str_starts_with($cleanRel, $prefix)) {
+                $candidate = $targetPrefix . substr($cleanRel, strlen($prefix));
+                $mapped = $this->resolveDataFilePath($candidate);
+                if ($mapped !== null) {
+                    return $mapped;
+                }
+            }
         }
 
-        return $targetReal;
+        return null;
+    }
+
+    /**
+     * Lazily loads `_meta/path_aliases.json` once per repository instance.
+     *
+     * @return array{fileAliases: array<string, string>, prefixAliases: array<string, string>}
+     */
+    private function pathAliases(): array
+    {
+        if ($this->pathAliasesCache !== null) {
+            return $this->pathAliasesCache;
+        }
+
+        $empty = ['fileAliases' => [], 'prefixAliases' => []];
+        $path = $this->resolveDataFilePath('_meta/path_aliases.json');
+        if ($path === null) {
+            $this->pathAliasesCache = $empty;
+            return $empty;
+        }
+
+        $raw = @file_get_contents($path);
+        $decoded = $raw !== false ? json_decode($raw, true) : null;
+        if (!is_array($decoded)) {
+            $this->pathAliasesCache = $empty;
+            return $empty;
+        }
+
+        $fileAliases = [];
+        if (is_array($decoded['fileAliases'] ?? null)) {
+            foreach ($decoded['fileAliases'] as $src => $dst) {
+                if (is_string($src) && is_string($dst) && $src !== '' && $dst !== '' && !str_contains($dst, '..') && !str_contains($dst, "\0")) {
+                    $fileAliases[ltrim(str_replace('\\', '/', $src), '/')] = ltrim(str_replace('\\', '/', $dst), '/');
+                }
+            }
+        }
+
+        $prefixAliases = [];
+        if (is_array($decoded['prefixAliases'] ?? null)) {
+            foreach ($decoded['prefixAliases'] as $src => $dst) {
+                if (is_string($src) && is_string($dst) && $src !== '' && $dst !== '' && !str_contains($dst, '..') && !str_contains($dst, "\0")) {
+                    $prefixAliases[ltrim(str_replace('\\', '/', $src), '/')] = ltrim(str_replace('\\', '/', $dst), '/');
+                }
+            }
+            uksort(
+                $prefixAliases,
+                static fn (string $a, string $b): int => strlen($b) <=> strlen($a)
+            );
+        }
+
+        $this->pathAliasesCache = [
+            'fileAliases' => $fileAliases,
+            'prefixAliases' => $prefixAliases,
+        ];
+        return $this->pathAliasesCache;
     }
 
     /**
@@ -882,7 +1116,9 @@ final class NotesRepository
     }
 
     /**
-     * Lists safe JSON pack file paths inside an allowlisted subdirectory.
+     * Lists safe JSON pack file paths inside an allowlisted subdirectory,
+     * supporting both v2 (`model_papers/{bseb,cbse}/`, `pyq_data/competitive/<exam>/<subject>/class<N>/`)
+     * and legacy `notes_data/` layouts.
      *
      * @return array<int, string>
      */
@@ -892,38 +1128,66 @@ final class NotesRepository
         if (!in_array($cleanSub, ['model_papers', 'neet_jee_bank'], true)) {
             return [];
         }
-        $baseReal = realpath($this->baseDir);
-        if ($baseReal === false) {
-            return [];
-        }
-        $dirReal = realpath($baseReal . DIRECTORY_SEPARATOR . $cleanSub);
-        if ($dirReal === false || !is_dir($dirReal) || !str_starts_with($dirReal, $baseReal . DIRECTORY_SEPARATOR)) {
-            return [];
-        }
         $out = [];
-        $files = glob($dirReal . DIRECTORY_SEPARATOR . '*.json');
-        if ($files !== false) {
-            foreach ($files as $f) {
-                $name = basename($f, '.json');
-                if ($name !== 'index' && preg_match('/^[A-Za-z0-9_\-]+$/', $name) === 1 && is_file($f)) {
-                    $out[] = $f;
+        $baseReal = realpath($this->baseDir);
+        $rootReal = realpath($this->dataRoot);
+
+        if ($cleanSub === 'model_papers') {
+            $scanDirs = [];
+            if ($rootReal !== false) {
+                $scanDirs[] = [$rootReal, $rootReal . DIRECTORY_SEPARATOR . 'model_papers'];
+                $scanDirs[] = [$rootReal, $rootReal . DIRECTORY_SEPARATOR . 'model_papers' . DIRECTORY_SEPARATOR . 'bseb'];
+                $scanDirs[] = [$rootReal, $rootReal . DIRECTORY_SEPARATOR . 'model_papers' . DIRECTORY_SEPARATOR . 'cbse'];
+            }
+            if ($baseReal !== false) {
+                $scanDirs[] = [$baseReal, $baseReal . DIRECTORY_SEPARATOR . 'model_papers'];
+            }
+            foreach ($scanDirs as [$confine, $candidate]) {
+                $dirReal = realpath($candidate);
+                if ($dirReal === false || !is_dir($dirReal) || !str_starts_with($dirReal, $confine . DIRECTORY_SEPARATOR)) {
+                    continue;
+                }
+                foreach (glob($dirReal . DIRECTORY_SEPARATOR . '*.json') ?: [] as $f) {
+                    $name = basename($f, '.json');
+                    if ($name !== 'index' && preg_match('/^[A-Za-z0-9_\-]+$/', $name) === 1 && is_file($f)) {
+                        $out[$f] = true;
+                    }
                 }
             }
-        }
-        if ($cleanSub === 'neet_jee_bank') {
-            $dirs = glob($dirReal . DIRECTORY_SEPARATOR . '*', GLOB_ONLYDIR);
-            if ($dirs !== false) {
-                foreach ($dirs as $d) {
-                    $name = basename($d);
-                    $idxFile = $d . DIRECTORY_SEPARATOR . 'index.json';
-                    if (preg_match('/^[A-Za-z0-9_\-]+$/', $name) === 1 && is_file($idxFile)) {
-                        $out[] = $idxFile;
+        } else {
+            if ($rootReal !== false) {
+                $compRoot = realpath($rootReal . DIRECTORY_SEPARATOR . 'pyq_data' . DIRECTORY_SEPARATOR . 'competitive');
+                if ($compRoot !== false && is_dir($compRoot) && str_starts_with($compRoot, $rootReal . DIRECTORY_SEPARATOR)) {
+                    foreach (glob($compRoot . DIRECTORY_SEPARATOR . '*' . DIRECTORY_SEPARATOR . '*' . DIRECTORY_SEPARATOR . 'class*' . DIRECTORY_SEPARATOR . 'index.json') ?: [] as $idxFile) {
+                        if (is_file($idxFile)) {
+                            $out[$idxFile] = true;
+                        }
+                    }
+                }
+            }
+            if ($baseReal !== false) {
+                $dirReal = realpath($baseReal . DIRECTORY_SEPARATOR . 'neet_jee_bank');
+                if ($dirReal !== false && is_dir($dirReal) && str_starts_with($dirReal, $baseReal . DIRECTORY_SEPARATOR)) {
+                    foreach (glob($dirReal . DIRECTORY_SEPARATOR . '*.json') ?: [] as $f) {
+                        $name = basename($f, '.json');
+                        if ($name !== 'index' && preg_match('/^[A-Za-z0-9_\-]+$/', $name) === 1 && is_file($f)) {
+                            $out[$f] = true;
+                        }
+                    }
+                    foreach (glob($dirReal . DIRECTORY_SEPARATOR . '*', GLOB_ONLYDIR) ?: [] as $d) {
+                        $name = basename($d);
+                        $idxFile = $d . DIRECTORY_SEPARATOR . 'index.json';
+                        if (preg_match('/^[A-Za-z0-9_\-]+$/', $name) === 1 && is_file($idxFile)) {
+                            $out[$idxFile] = true;
+                        }
                     }
                 }
             }
         }
-        sort($out);
-        return $out;
+
+        $files = array_keys($out);
+        sort($files);
+        return $files;
     }
 
     /**
@@ -1080,6 +1344,50 @@ final class NotesRepository
         }
 
         $raw = file_get_contents($targetReal);
+        if ($raw === false) {
+            return null;
+        }
+
+        $decoded = json_decode($raw, true);
+        return is_array($decoded) ? $decoded : null;
+    }
+
+    /**
+     * Lazily loads `_meta/taxonomy/index.json` (`subjectId -> relativeFile`) and returns
+     * the pre-built taxonomy payload when available.
+     *
+     * @return array<string, mixed>|null
+     */
+    private function loadPrebuiltTaxonomy(string $subjectId): ?array
+    {
+        if ($this->taxonomyIndexCache === null) {
+            $map = [];
+            $indexPath = $this->resolveDataFilePath('_meta/taxonomy/index.json');
+            if ($indexPath !== null) {
+                $raw = @file_get_contents($indexPath);
+                $decoded = $raw !== false ? json_decode($raw, true) : null;
+                if (is_array($decoded) && is_array($decoded['subjects'] ?? null)) {
+                    foreach ($decoded['subjects'] as $sid => $rel) {
+                        if (is_string($sid) && is_string($rel) && $rel !== '' && !str_contains($rel, '..') && !str_contains($rel, "\0")) {
+                            $map[strtolower($sid)] = ltrim(str_replace('\\', '/', $rel), '/');
+                        }
+                    }
+                }
+            }
+            $this->taxonomyIndexCache = $map;
+        }
+
+        $rel = $this->taxonomyIndexCache[strtolower($subjectId)] ?? null;
+        if ($rel === null) {
+            return null;
+        }
+
+        $path = $this->resolveDataFilePath("_meta/taxonomy/{$rel}");
+        if ($path === null) {
+            return null;
+        }
+
+        $raw = @file_get_contents($path);
         if ($raw === false) {
             return null;
         }

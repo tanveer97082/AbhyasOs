@@ -1,0 +1,174 @@
+{
+  "schemaVersion": "2.0.0",
+  "description": "Canonical controlled vocabulary and required field schema for AbhyasOS v2 datasets.",
+  "boards": [
+    "BSEB",
+    "CBSE",
+    "ALL"
+  ],
+  "questionTypes": [
+    "mcq",
+    "short",
+    "long",
+    "numerical",
+    "assertion_reason",
+    "case_study",
+    "fill_blank",
+    "true_false",
+    "match"
+  ],
+  "marks": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "difficulties": [
+    "easy",
+    "medium",
+    "hard",
+    "ncert"
+  ],
+  "layers": {
+    "1": "foundation",
+    "2": "board",
+    "3": "competitive"
+  },
+  "exams": [
+    "BSEB",
+    "CBSE",
+    "NEET",
+    "JEE_MAIN",
+    "JEE_ADV",
+    "JNVST",
+    "NTSE",
+    "OLYMPIAD",
+    "CUET",
+    "NDA",
+    "UNDER10"
+  ],
+  "releaseSources": [
+    "board_official",
+    "predicted",
+    "sample",
+    "pyq",
+    "ncert",
+    "ncert_exemplar"
+  ],
+  "tags": [
+    "high-yield",
+    "pyq",
+    "revision",
+    "expected-2027",
+    "important",
+    "diagram",
+    "numerical",
+    "formula",
+    "definition",
+    "derivation",
+    "ncert",
+    "ncert-exemplar",
+    "board-official",
+    "foundation",
+    "jnvst",
+    "neet",
+    "jee-main",
+    "jee-adv",
+    "olympiad",
+    "2-marks",
+    "5-marks",
+    "mcq",
+    "concept",
+    "application",
+    "memory-based"
+  ],
+  "requiredFields": {
+    "notesChapter": [
+      "id",
+      "titleHindi",
+      "titleEnglish",
+      "board",
+      "tags"
+    ],
+    "mcq": [
+      "id",
+      "topicId",
+      "subTopicId",
+      "topicCode",
+      "questionType",
+      "marks",
+      "difficulty",
+      "layer",
+      "source",
+      "board",
+      "tags"
+    ],
+    "shortQuestion": [
+      "id",
+      "topicId",
+      "subTopicId",
+      "topicCode",
+      "marks",
+      "year",
+      "difficulty",
+      "layer",
+      "source",
+      "board",
+      "tags"
+    ],
+    "longQuestion": [
+      "id",
+      "topicId",
+      "subTopicId",
+      "topicCode",
+      "marks",
+      "year",
+      "difficulty",
+      "layer",
+      "source",
+      "board",
+      "tags"
+    ],
+    "modelPaper": [
+      "id",
+      "subjectId",
+      "year",
+      "board",
+      "exam",
+      "source",
+      "totalMarks",
+      "durationMinutes",
+      "mcqs",
+      "shortQuestions",
+      "longQuestions",
+      "tags"
+    ],
+    "neetJeeMcq": [
+      "id",
+      "topicId",
+      "subTopicId",
+      "topicCode",
+      "questionType",
+      "marks",
+      "year",
+      "difficulty",
+      "layer",
+      "source",
+      "exam",
+      "tags"
+    ],
+    "under10Set": [
+      "id",
+      "subjectId",
+      "year",
+      "source",
+      "board",
+      "exam",
+      "totalMarks",
+      "durationMinutes",
+      "mcqs",
+      "tags"
+    ]
+  }
+}

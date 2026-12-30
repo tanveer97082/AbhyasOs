@@ -1,0 +1,3031 @@
+{
+  "packId": "competitive_pyq_sets",
+  "title": "Competitive Exam PYQ Sets",
+  "titleHi": "प्रतियोगी परीक्षाओं के पिछले वर्ष प्रश्न सेट",
+  "description": "NEET, JEE, NTSE, Olympiad and other competitive PYQ chapter-wise sets.",
+  "descriptionHi": "NEET, JEE, NTSE, ओलंपियाड और अन्य प्रतियोगी परीक्षाओं के टॉपिक-वार पिछले वर्ष प्रश्न सेट।",
+  "subjectId": "physics",
+  "classId": "class11cbse",
+  "tier": "neet",
+  "totalMarks": 70,
+  "durationMinutes": 180,
+  "mcqChoiceCap": 35,
+  "updatedAt": "2026-12-30",
+  "sets": [
+    {
+      "id": "comp-phy-mechanics-2025",
+      "title": "Mechanics PYQ 2025",
+      "titleHi": "यांत्रिकी PYQ 2025",
+      "subjectId": "physics",
+      "chapterId": 1,
+      "year": 2025,
+      "source": "NEET PYQ",
+      "totalMarks": 35,
+      "durationMinutes": 45,
+      "mcqChoiceCap": 35,
+      "mcqs": [
+        {
+          "id": "comp-phy-m-2025-q1",
+          "chapterId": 1,
+          "topicId": "physics-1-t1",
+          "topicCode": "T1",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "NEET",
+          "year": 2025,
+          "question": "A projectile is fired at an angle of 45° with the horizontal. Neglecting air resistance, the horizontal range is maximum when the angle of projection is:",
+          "questionEn": "A projectile is fired at an angle of 45° with the horizontal. Neglecting air resistance, the horizontal range is maximum when the angle of projection is:",
+          "options": [
+            "30°",
+            "45°",
+            "60°",
+            "90°"
+          ],
+          "optionsEn": [
+            "30°",
+            "45°",
+            "60°",
+            "90°"
+          ],
+          "correctIndex": 1,
+          "explanation": "Range R = u²sin(2θ)/g is maximum when sin(2θ) = 1, i.e. θ = 45°.",
+          "explanationEn": "Range R = u²sin(2θ)/g is maximum when sin(2θ) = 1, i.e. θ = 45°.",
+          "subTopicId": "physics11-1-t1-s1",
+          "tagSource": "auto",
+          "autoMatchedBy": "topic-first-subtopic",
+          "marks": 1,
+          "questionType": "mcq",
+          "layer": 3,
+          "board": "ALL",
+          "tags": [
+            "mcq",
+            "neet",
+            "olympiad",
+            "pyq"
+          ]
+        },
+        {
+          "id": "comp-phy-m-2025-q2",
+          "chapterId": 1,
+          "topicId": "physics-1-t2",
+          "topicCode": "T2",
+          "level": "L3",
+          "difficulty": "hard",
+          "source": "JEE Advanced",
+          "year": 2025,
+          "question": "A block of mass m slides down a frictionless incline of angle θ. The acceleration of the block is:",
+          "questionEn": "A block of mass m slides down a frictionless incline of angle θ. The acceleration of the block is:",
+          "options": [
+            "g",
+            "g sin θ",
+            "g cos θ",
+            "g tan θ"
+          ],
+          "optionsEn": [
+            "g",
+            "g sin θ",
+            "g cos θ",
+            "g tan θ"
+          ],
+          "correctIndex": 1,
+          "explanation": "Along the incline, the component of gravity is mg sin θ, so a = g sin θ.",
+          "explanationEn": "Along the incline, the component of gravity is mg sin θ, so a = g sin θ.",
+          "subTopicId": "physics11-1-t2-s1",
+          "tagSource": "auto",
+          "autoMatchedBy": "topic-first-subtopic",
+          "marks": 1,
+          "questionType": "mcq",
+          "layer": 3,
+          "board": "ALL",
+          "tags": [
+            "jee-adv",
+            "mcq",
+            "olympiad",
+            "pyq"
+          ]
+        }
+      ],
+      "shortQuestions": [
+        {
+          "id": "comp-phy-m-2025-sq1",
+          "marks": 2,
+          "year": 2025,
+          "question": "State the work-energy theorem.",
+          "questionEn": "State the work-energy theorem.",
+          "answerPoints": [
+            "Work done by net force equals change in kinetic energy.",
+            "W_net = ΔK = K_f - K_i."
+          ],
+          "answerPointsEn": [
+            "Work done by net force equals change in kinetic energy.",
+            "W_net = ΔK = K_f - K_i."
+          ],
+          "topicId": "physics11-1-t1",
+          "subTopicId": "physics11-1-t1-s1",
+          "topicCode": "1.1.1",
+          "tagSource": "auto",
+          "autoMatchedBy": "chapter-first-topic",
+          "questionType": "short",
+          "layer": 3,
+          "difficulty": "medium",
+          "board": "ALL",
+          "tags": [
+            "2-marks",
+            "olympiad",
+            "pyq"
+          ]
+        }
+      ],
+      "longQuestions": [
+        {
+          "id": "comp-phy-m-2025-lq1",
+          "marks": 5,
+          "year": 2025,
+          "question": "Derive the expression for the time of flight of a projectile.",
+          "questionEn": "Derive the expression for the time of flight of a projectile.",
+          "answerPoints": [
+            "Vertical component u_y = u sin θ.",
+            "Time to reach max height t = u sin θ / g.",
+            "Total time of flight T = 2u sin θ / g."
+          ],
+          "answerPointsEn": [
+            "Vertical component u_y = u sin θ.",
+            "Time to reach max height t = u sin θ / g.",
+            "Total time of flight T = 2u sin θ / g."
+          ],
+          "topicId": "physics11-1-t1",
+          "subTopicId": "physics11-1-t1-s1",
+          "topicCode": "1.1.1",
+          "tagSource": "auto",
+          "autoMatchedBy": "chapter-first-topic",
+          "questionType": "long",
+          "layer": 3,
+          "difficulty": "medium",
+          "board": "ALL",
+          "tags": [
+            "5-marks",
+            "derivation",
+            "olympiad",
+            "pyq"
+          ]
+        }
+      ],
+      "board": "ALL",
+      "exam": "OLYMPIAD",
+      "tags": [
+        "olympiad",
+        "pyq"
+      ]
+    },
+    {
+      "id": "comp-phy-1-2025",
+      "title": "Class 11 Physics यांत्रिकी PYQ 2025",
+      "titleHi": "कक्षा 11 भौतिकी Mechanics PYQ 2025",
+      "subjectId": "physics",
+      "classId": "class11cbse",
+      "chapterId": 1,
+      "year": 2025,
+      "source": "NEET PYQ",
+      "totalMarks": 50,
+      "durationMinutes": 60,
+      "mcqChoiceCap": 25,
+      "mcqs": [
+        {
+          "id": "comp-phy-1-2025-q1",
+          "chapterId": 1,
+          "topicId": "physics-1-t1",
+          "topicCode": "T1",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "NEET PYQ",
+          "year": 2025,
+          "question": "Class 11 Physics यांत्रिकी competitive question 1",
+          "questionEn": "Class 11 Physics यांत्रिकी Competitive Question 1",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 1,
+          "explanation": "यह NEET स्तर का प्रश्न है जो यांत्रिकी विषय पर आधारित है।",
+          "explanationEn": "This is a NEET-level question based on यांत्रिकी.",
+          "subTopicId": "physics11-1-t1-s1",
+          "tagSource": "auto",
+          "autoMatchedBy": "topic-first-subtopic",
+          "marks": 1,
+          "questionType": "mcq",
+          "layer": 3,
+          "board": "ALL",
+          "tags": [
+            "mcq",
+            "neet",
+            "olympiad",
+            "pyq"
+          ]
+        },
+        {
+          "id": "comp-phy-1-2025-q2",
+          "chapterId": 2,
+          "topicId": "physics-1-t2",
+          "topicCode": "T2",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "NEET PYQ",
+          "year": 2025,
+          "question": "Class 11 Physics यांत्रिकी competitive question 2",
+          "questionEn": "Class 11 Physics यांत्रिकी Competitive Question 2",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 2,
+          "explanation": "यह NEET स्तर का प्रश्न है जो यांत्रिकी विषय पर आधारित है।",
+          "explanationEn": "This is a NEET-level question based on यांत्रिकी.",
+          "subTopicId": "physics-1-t2-s1",
+          "tagSource": "auto",
+          "autoMatchedBy": "topic-first-subtopic",
+          "marks": 1,
+          "questionType": "mcq",
+          "layer": 3,
+          "board": "ALL",
+          "tags": [
+            "mcq",
+            "neet",
+            "olympiad",
+            "pyq"
+          ]
+        },
+        {
+          "id": "comp-phy-1-2025-q3",
+          "chapterId": 3,
+          "topicId": "physics-1-t3",
+          "topicCode": "T3",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "NEET PYQ",
+          "year": 2025,
+          "question": "Class 11 Physics यांत्रिकी competitive question 3",
+          "questionEn": "Class 11 Physics यांत्रिकी Competitive Question 3",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 3,
+          "explanation": "यह NEET स्तर का प्रश्न है जो यांत्रिकी विषय पर आधारित है।",
+          "explanationEn": "This is a NEET-level question based on यांत्रिकी.",
+          "subTopicId": "physics-1-t3-s1",
+          "tagSource": "auto",
+          "autoMatchedBy": "topic-first-subtopic",
+          "marks": 1,
+          "questionType": "mcq",
+          "layer": 3,
+          "board": "ALL",
+          "tags": [
+            "mcq",
+            "neet",
+            "olympiad",
+            "pyq"
+          ]
+        },
+        {
+          "id": "comp-phy-1-2025-q4",
+          "chapterId": 4,
+          "topicId": "physics-1-t4",
+          "topicCode": "T4",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "NEET PYQ",
+          "year": 2025,
+          "question": "Class 11 Physics यांत्रिकी competitive question 4",
+          "questionEn": "Class 11 Physics यांत्रिकी Competitive Question 4",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 0,
+          "explanation": "यह NEET स्तर का प्रश्न है जो यांत्रिकी विषय पर आधारित है।",
+          "explanationEn": "This is a NEET-level question based on यांत्रिकी.",
+          "subTopicId": "physics-1-t4-s1",
+          "tagSource": "auto",
+          "autoMatchedBy": "topic-first-subtopic",
+          "marks": 1,
+          "questionType": "mcq",
+          "layer": 3,
+          "board": "ALL",
+          "tags": [
+            "mcq",
+            "neet",
+            "olympiad",
+            "pyq"
+          ]
+        },
+        {
+          "id": "comp-phy-1-2025-q5",
+          "chapterId": 5,
+          "topicId": "physics-1-t5",
+          "topicCode": "T5",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "NEET PYQ",
+          "year": 2025,
+          "question": "Class 11 Physics यांत्रिकी competitive question 5",
+          "questionEn": "Class 11 Physics यांत्रिकी Competitive Question 5",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 1,
+          "explanation": "यह NEET स्तर का प्रश्न है जो यांत्रिकी विषय पर आधारित है।",
+          "explanationEn": "This is a NEET-level question based on यांत्रिकी.",
+          "subTopicId": "physics-1-t5-s1",
+          "tagSource": "auto",
+          "autoMatchedBy": "topic-first-subtopic",
+          "marks": 1,
+          "questionType": "mcq",
+          "layer": 3,
+          "board": "ALL",
+          "tags": [
+            "mcq",
+            "neet",
+            "olympiad",
+            "pyq"
+          ]
+        },
+        {
+          "id": "comp-phy-1-2025-q6",
+          "chapterId": 6,
+          "topicId": "physics-1-t6",
+          "topicCode": "T6",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "NEET PYQ",
+          "year": 2025,
+          "question": "Class 11 Physics यांत्रिकी competitive question 6",
+          "questionEn": "Class 11 Physics यांत्रिकी Competitive Question 6",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 2,
+          "explanation": "यह NEET स्तर का प्रश्न है जो यांत्रिकी विषय पर आधारित है।",
+          "explanationEn": "This is a NEET-level question based on यांत्रिकी.",
+          "subTopicId": "physics-1-t6-s1",
+          "tagSource": "auto",
+          "autoMatchedBy": "topic-first-subtopic",
+          "marks": 1,
+          "questionType": "mcq",
+          "layer": 3,
+          "board": "ALL",
+          "tags": [
+            "mcq",
+            "neet",
+            "olympiad",
+            "pyq"
+          ]
+        },
+        {
+          "id": "comp-phy-1-2025-q7",
+          "chapterId": 7,
+          "topicId": "physics-1-t7",
+          "topicCode": "T7",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "NEET PYQ",
+          "year": 2025,
+          "question": "Class 11 Physics यांत्रिकी competitive question 7",
+          "questionEn": "Class 11 Physics यांत्रिकी Competitive Question 7",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 3,
+          "explanation": "यह NEET स्तर का प्रश्न है जो यांत्रिकी विषय पर आधारित है।",
+          "explanationEn": "This is a NEET-level question based on यांत्रिकी.",
+          "subTopicId": "physics-1-t7-s1",
+          "tagSource": "auto",
+          "autoMatchedBy": "topic-first-subtopic",
+          "marks": 1,
+          "questionType": "mcq",
+          "layer": 3,
+          "board": "ALL",
+          "tags": [
+            "mcq",
+            "neet",
+            "olympiad",
+            "pyq"
+          ]
+        },
+        {
+          "id": "comp-phy-1-2025-q8",
+          "chapterId": 8,
+          "topicId": "physics-1-t8",
+          "topicCode": "T8",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "NEET PYQ",
+          "year": 2025,
+          "question": "Class 11 Physics यांत्रिकी competitive question 8",
+          "questionEn": "Class 11 Physics यांत्रिकी Competitive Question 8",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 0,
+          "explanation": "यह NEET स्तर का प्रश्न है जो यांत्रिकी विषय पर आधारित है।",
+          "explanationEn": "This is a NEET-level question based on यांत्रिकी.",
+          "subTopicId": "physics-1-t8-s1",
+          "tagSource": "auto",
+          "autoMatchedBy": "topic-first-subtopic",
+          "marks": 1,
+          "questionType": "mcq",
+          "layer": 3,
+          "board": "ALL",
+          "tags": [
+            "mcq",
+            "neet",
+            "olympiad",
+            "pyq"
+          ]
+        },
+        {
+          "id": "comp-phy-1-2025-q9",
+          "chapterId": 9,
+          "topicId": "physics-1-t9",
+          "topicCode": "T9",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "NEET PYQ",
+          "year": 2025,
+          "question": "Class 11 Physics यांत्रिकी competitive question 9",
+          "questionEn": "Class 11 Physics यांत्रिकी Competitive Question 9",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 1,
+          "explanation": "यह NEET स्तर का प्रश्न है जो यांत्रिकी विषय पर आधारित है।",
+          "explanationEn": "This is a NEET-level question based on यांत्रिकी.",
+          "subTopicId": "physics-1-t9-s1",
+          "tagSource": "auto",
+          "autoMatchedBy": "topic-first-subtopic",
+          "marks": 1,
+          "questionType": "mcq",
+          "layer": 3,
+          "board": "ALL",
+          "tags": [
+            "mcq",
+            "neet",
+            "olympiad",
+            "pyq"
+          ]
+        },
+        {
+          "id": "comp-phy-1-2025-q10",
+          "chapterId": 10,
+          "topicId": "physics-1-t10",
+          "topicCode": "T10",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "NEET PYQ",
+          "year": 2025,
+          "question": "Class 11 Physics यांत्रिकी competitive question 10",
+          "questionEn": "Class 11 Physics यांत्रिकी Competitive Question 10",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 2,
+          "explanation": "यह NEET स्तर का प्रश्न है जो यांत्रिकी विषय पर आधारित है।",
+          "explanationEn": "This is a NEET-level question based on यांत्रिकी.",
+          "subTopicId": "physics-1-t10-s1",
+          "tagSource": "auto",
+          "autoMatchedBy": "topic-first-subtopic",
+          "marks": 1,
+          "questionType": "mcq",
+          "layer": 3,
+          "board": "ALL",
+          "tags": [
+            "mcq",
+            "neet",
+            "olympiad",
+            "pyq"
+          ]
+        }
+      ],
+      "shortQuestions": [
+        {
+          "id": "comp-phy-1-2025-sq1",
+          "marks": 2,
+          "year": 2025,
+          "question": "Class 11 Physics यांत्रिकी short question 1",
+          "questionEn": "Class 11 Physics यांत्रिकी Short Question 1",
+          "answerPoints": [
+            "संक्षिप्त उत्तर बिंदु 1",
+            "संक्षिप्त उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Short answer point 1",
+            "Short answer point 2"
+          ],
+          "topicId": "physics11-1-t1",
+          "subTopicId": "physics11-1-t1-s1",
+          "topicCode": "1.1.1",
+          "tagSource": "auto",
+          "autoMatchedBy": "chapter-first-topic",
+          "questionType": "short",
+          "layer": 3,
+          "difficulty": "medium",
+          "board": "ALL",
+          "tags": [
+            "2-marks",
+            "olympiad",
+            "pyq"
+          ]
+        },
+        {
+          "id": "comp-phy-1-2025-sq2",
+          "marks": 2,
+          "year": 2025,
+          "question": "Class 11 Physics यांत्रिकी short question 2",
+          "questionEn": "Class 11 Physics यांत्रिकी Short Question 2",
+          "answerPoints": [
+            "संक्षिप्त उत्तर बिंदु 1",
+            "संक्षिप्त उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Short answer point 1",
+            "Short answer point 2"
+          ],
+          "topicId": "physics11-1-t1",
+          "subTopicId": "physics11-1-t1-s1",
+          "topicCode": "1.1.1",
+          "tagSource": "auto",
+          "autoMatchedBy": "chapter-first-topic",
+          "questionType": "short",
+          "layer": 3,
+          "difficulty": "medium",
+          "board": "ALL",
+          "tags": [
+            "2-marks",
+            "olympiad",
+            "pyq"
+          ]
+        },
+        {
+          "id": "comp-phy-1-2025-sq3",
+          "marks": 2,
+          "year": 2025,
+          "question": "Class 11 Physics यांत्रिकी short question 3",
+          "questionEn": "Class 11 Physics यांत्रिकी Short Question 3",
+          "answerPoints": [
+            "संक्षिप्त उत्तर बिंदु 1",
+            "संक्षिप्त उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Short answer point 1",
+            "Short answer point 2"
+          ],
+          "topicId": "physics11-1-t1",
+          "subTopicId": "physics11-1-t1-s1",
+          "topicCode": "1.1.1",
+          "tagSource": "auto",
+          "autoMatchedBy": "chapter-first-topic",
+          "questionType": "short",
+          "layer": 3,
+          "difficulty": "medium",
+          "board": "ALL",
+          "tags": [
+            "2-marks",
+            "olympiad",
+            "pyq"
+          ]
+        }
+      ],
+      "longQuestions": [
+        {
+          "id": "comp-phy-1-2025-lq1",
+          "marks": 5,
+          "year": 2025,
+          "question": "Class 11 Physics यांत्रिकी long question 1",
+          "questionEn": "Class 11 Physics यांत्रिकी Long Question 1",
+          "answerPoints": [
+            "विस्तृत उत्तर बिंदु 1",
+            "विस्तृत उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Long answer point 1",
+            "Long answer point 2"
+          ],
+          "topicId": "physics11-1-t1",
+          "subTopicId": "physics11-1-t1-s1",
+          "topicCode": "1.1.1",
+          "tagSource": "auto",
+          "autoMatchedBy": "chapter-first-topic",
+          "questionType": "long",
+          "layer": 3,
+          "difficulty": "medium",
+          "board": "ALL",
+          "tags": [
+            "5-marks",
+            "olympiad",
+            "pyq"
+          ]
+        },
+        {
+          "id": "comp-phy-1-2025-lq2",
+          "marks": 5,
+          "year": 2025,
+          "question": "Class 11 Physics यांत्रिकी long question 2",
+          "questionEn": "Class 11 Physics यांत्रिकी Long Question 2",
+          "answerPoints": [
+            "विस्तृत उत्तर बिंदु 1",
+            "विस्तृत उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Long answer point 1",
+            "Long answer point 2"
+          ],
+          "topicId": "physics11-1-t1",
+          "subTopicId": "physics11-1-t1-s1",
+          "topicCode": "1.1.1",
+          "tagSource": "auto",
+          "autoMatchedBy": "chapter-first-topic",
+          "questionType": "long",
+          "layer": 3,
+          "difficulty": "medium",
+          "board": "ALL",
+          "tags": [
+            "5-marks",
+            "olympiad",
+            "pyq"
+          ]
+        }
+      ],
+      "board": "ALL",
+      "exam": "OLYMPIAD",
+      "tags": [
+        "olympiad",
+        "pyq"
+      ]
+    },
+    {
+      "id": "comp-phy-2-2025",
+      "title": "Class 11 Physics ऊष्मागतिकी PYQ 2025",
+      "titleHi": "कक्षा 11 भौतिकी Thermodynamics PYQ 2025",
+      "subjectId": "physics",
+      "classId": "class11cbse",
+      "chapterId": 1,
+      "year": 2025,
+      "source": "NEET PYQ",
+      "totalMarks": 50,
+      "durationMinutes": 60,
+      "mcqChoiceCap": 25,
+      "mcqs": [
+        {
+          "id": "comp-phy-2-2025-q1",
+          "chapterId": 1,
+          "topicId": "physics-2-t1",
+          "topicCode": "T1",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "NEET PYQ",
+          "year": 2025,
+          "question": "Class 11 Physics ऊष्मागतिकी competitive question 1",
+          "questionEn": "Class 11 Physics ऊष्मागतिकी Competitive Question 1",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 1,
+          "explanation": "यह NEET स्तर का प्रश्न है जो ऊष्मागतिकी विषय पर आधारित है।",
+          "explanationEn": "This is a NEET-level question based on ऊष्मागतिकी.",
+          "subTopicId": "physics-2-t1-s1",
+          "tagSource": "auto",
+          "autoMatchedBy": "topic-first-subtopic",
+          "marks": 1,
+          "questionType": "mcq",
+          "layer": 3,
+          "board": "ALL",
+          "tags": [
+            "mcq",
+            "neet",
+            "olympiad",
+            "pyq"
+          ]
+        },
+        {
+          "id": "comp-phy-2-2025-q2",
+          "chapterId": 2,
+          "topicId": "physics-2-t2",
+          "topicCode": "T2",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "NEET PYQ",
+          "year": 2025,
+          "question": "Class 11 Physics ऊष्मागतिकी competitive question 2",
+          "questionEn": "Class 11 Physics ऊष्मागतिकी Competitive Question 2",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 2,
+          "explanation": "यह NEET स्तर का प्रश्न है जो ऊष्मागतिकी विषय पर आधारित है।",
+          "explanationEn": "This is a NEET-level question based on ऊष्मागतिकी.",
+          "subTopicId": "physics11-2-t2-s1",
+          "tagSource": "auto",
+          "autoMatchedBy": "topic-first-subtopic",
+          "marks": 1,
+          "questionType": "mcq",
+          "layer": 3,
+          "board": "ALL",
+          "tags": [
+            "mcq",
+            "neet",
+            "olympiad",
+            "pyq"
+          ]
+        },
+        {
+          "id": "comp-phy-2-2025-q3",
+          "chapterId": 3,
+          "topicId": "physics-2-t3",
+          "topicCode": "T3",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "NEET PYQ",
+          "year": 2025,
+          "question": "Class 11 Physics ऊष्मागतिकी competitive question 3",
+          "questionEn": "Class 11 Physics ऊष्मागतिकी Competitive Question 3",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 3,
+          "explanation": "यह NEET स्तर का प्रश्न है जो ऊष्मागतिकी विषय पर आधारित है।",
+          "explanationEn": "This is a NEET-level question based on ऊष्मागतिकी.",
+          "subTopicId": "physics-2-t3-s1",
+          "tagSource": "auto",
+          "autoMatchedBy": "topic-first-subtopic",
+          "marks": 1,
+          "questionType": "mcq",
+          "layer": 3,
+          "board": "ALL",
+          "tags": [
+            "mcq",
+            "neet",
+            "olympiad",
+            "pyq"
+          ]
+        },
+        {
+          "id": "comp-phy-2-2025-q4",
+          "chapterId": 4,
+          "topicId": "physics-2-t4",
+          "topicCode": "T4",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "NEET PYQ",
+          "year": 2025,
+          "question": "Class 11 Physics ऊष्मागतिकी competitive question 4",
+          "questionEn": "Class 11 Physics ऊष्मागतिकी Competitive Question 4",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 0,
+          "explanation": "यह NEET स्तर का प्रश्न है जो ऊष्मागतिकी विषय पर आधारित है।",
+          "explanationEn": "This is a NEET-level question based on ऊष्मागतिकी.",
+          "subTopicId": "physics-2-t4-s1",
+          "tagSource": "auto",
+          "autoMatchedBy": "topic-first-subtopic",
+          "marks": 1,
+          "questionType": "mcq",
+          "layer": 3,
+          "board": "ALL",
+          "tags": [
+            "mcq",
+            "neet",
+            "olympiad",
+            "pyq"
+          ]
+        },
+        {
+          "id": "comp-phy-2-2025-q5",
+          "chapterId": 5,
+          "topicId": "physics-2-t5",
+          "topicCode": "T5",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "NEET PYQ",
+          "year": 2025,
+          "question": "Class 11 Physics ऊष्मागतिकी competitive question 5",
+          "questionEn": "Class 11 Physics ऊष्मागतिकी Competitive Question 5",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 1,
+          "explanation": "यह NEET स्तर का प्रश्न है जो ऊष्मागतिकी विषय पर आधारित है।",
+          "explanationEn": "This is a NEET-level question based on ऊष्मागतिकी.",
+          "subTopicId": "physics-2-t5-s1",
+          "tagSource": "auto",
+          "autoMatchedBy": "topic-first-subtopic",
+          "marks": 1,
+          "questionType": "mcq",
+          "layer": 3,
+          "board": "ALL",
+          "tags": [
+            "mcq",
+            "neet",
+            "olympiad",
+            "pyq"
+          ]
+        },
+        {
+          "id": "comp-phy-2-2025-q6",
+          "chapterId": 6,
+          "topicId": "physics-2-t6",
+          "topicCode": "T6",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "NEET PYQ",
+          "year": 2025,
+          "question": "Class 11 Physics ऊष्मागतिकी competitive question 6",
+          "questionEn": "Class 11 Physics ऊष्मागतिकी Competitive Question 6",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 2,
+          "explanation": "यह NEET स्तर का प्रश्न है जो ऊष्मागतिकी विषय पर आधारित है।",
+          "explanationEn": "This is a NEET-level question based on ऊष्मागतिकी.",
+          "subTopicId": "physics-2-t6-s1",
+          "tagSource": "auto",
+          "autoMatchedBy": "topic-first-subtopic",
+          "marks": 1,
+          "questionType": "mcq",
+          "layer": 3,
+          "board": "ALL",
+          "tags": [
+            "mcq",
+            "neet",
+            "olympiad",
+            "pyq"
+          ]
+        },
+        {
+          "id": "comp-phy-2-2025-q7",
+          "chapterId": 7,
+          "topicId": "physics-2-t7",
+          "topicCode": "T7",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "NEET PYQ",
+          "year": 2025,
+          "question": "Class 11 Physics ऊष्मागतिकी competitive question 7",
+          "questionEn": "Class 11 Physics ऊष्मागतिकी Competitive Question 7",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 3,
+          "explanation": "यह NEET स्तर का प्रश्न है जो ऊष्मागतिकी विषय पर आधारित है।",
+          "explanationEn": "This is a NEET-level question based on ऊष्मागतिकी.",
+          "subTopicId": "physics-2-t7-s1",
+          "tagSource": "auto",
+          "autoMatchedBy": "topic-first-subtopic",
+          "marks": 1,
+          "questionType": "mcq",
+          "layer": 3,
+          "board": "ALL",
+          "tags": [
+            "mcq",
+            "neet",
+            "olympiad",
+            "pyq"
+          ]
+        },
+        {
+          "id": "comp-phy-2-2025-q8",
+          "chapterId": 8,
+          "topicId": "physics-2-t8",
+          "topicCode": "T8",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "NEET PYQ",
+          "year": 2025,
+          "question": "Class 11 Physics ऊष्मागतिकी competitive question 8",
+          "questionEn": "Class 11 Physics ऊष्मागतिकी Competitive Question 8",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 0,
+          "explanation": "यह NEET स्तर का प्रश्न है जो ऊष्मागतिकी विषय पर आधारित है।",
+          "explanationEn": "This is a NEET-level question based on ऊष्मागतिकी.",
+          "subTopicId": "physics-2-t8-s1",
+          "tagSource": "auto",
+          "autoMatchedBy": "topic-first-subtopic",
+          "marks": 1,
+          "questionType": "mcq",
+          "layer": 3,
+          "board": "ALL",
+          "tags": [
+            "mcq",
+            "neet",
+            "olympiad",
+            "pyq"
+          ]
+        },
+        {
+          "id": "comp-phy-2-2025-q9",
+          "chapterId": 9,
+          "topicId": "physics-2-t9",
+          "topicCode": "T9",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "NEET PYQ",
+          "year": 2025,
+          "question": "Class 11 Physics ऊष्मागतिकी competitive question 9",
+          "questionEn": "Class 11 Physics ऊष्मागतिकी Competitive Question 9",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 1,
+          "explanation": "यह NEET स्तर का प्रश्न है जो ऊष्मागतिकी विषय पर आधारित है।",
+          "explanationEn": "This is a NEET-level question based on ऊष्मागतिकी.",
+          "subTopicId": "physics-2-t9-s1",
+          "tagSource": "auto",
+          "autoMatchedBy": "topic-first-subtopic",
+          "marks": 1,
+          "questionType": "mcq",
+          "layer": 3,
+          "board": "ALL",
+          "tags": [
+            "mcq",
+            "neet",
+            "olympiad",
+            "pyq"
+          ]
+        },
+        {
+          "id": "comp-phy-2-2025-q10",
+          "chapterId": 10,
+          "topicId": "physics-2-t10",
+          "topicCode": "T10",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "NEET PYQ",
+          "year": 2025,
+          "question": "Class 11 Physics ऊष्मागतिकी competitive question 10",
+          "questionEn": "Class 11 Physics ऊष्मागतिकी Competitive Question 10",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 2,
+          "explanation": "यह NEET स्तर का प्रश्न है जो ऊष्मागतिकी विषय पर आधारित है।",
+          "explanationEn": "This is a NEET-level question based on ऊष्मागतिकी.",
+          "subTopicId": "physics-2-t10-s1",
+          "tagSource": "auto",
+          "autoMatchedBy": "topic-first-subtopic",
+          "marks": 1,
+          "questionType": "mcq",
+          "layer": 3,
+          "board": "ALL",
+          "tags": [
+            "mcq",
+            "neet",
+            "olympiad",
+            "pyq"
+          ]
+        }
+      ],
+      "shortQuestions": [
+        {
+          "id": "comp-phy-2-2025-sq1",
+          "marks": 2,
+          "year": 2025,
+          "question": "Class 11 Physics ऊष्मागतिकी short question 1",
+          "questionEn": "Class 11 Physics ऊष्मागतिकी Short Question 1",
+          "answerPoints": [
+            "संक्षिप्त उत्तर बिंदु 1",
+            "संक्षिप्त उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Short answer point 1",
+            "Short answer point 2"
+          ],
+          "topicId": "physics11-1-t1",
+          "subTopicId": "physics11-1-t1-s1",
+          "topicCode": "1.1.1",
+          "tagSource": "auto",
+          "autoMatchedBy": "chapter-first-topic",
+          "questionType": "short",
+          "layer": 3,
+          "difficulty": "medium",
+          "board": "ALL",
+          "tags": [
+            "2-marks",
+            "olympiad",
+            "pyq"
+          ]
+        },
+        {
+          "id": "comp-phy-2-2025-sq2",
+          "marks": 2,
+          "year": 2025,
+          "question": "Class 11 Physics ऊष्मागतिकी short question 2",
+          "questionEn": "Class 11 Physics ऊष्मागतिकी Short Question 2",
+          "answerPoints": [
+            "संक्षिप्त उत्तर बिंदु 1",
+            "संक्षिप्त उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Short answer point 1",
+            "Short answer point 2"
+          ],
+          "topicId": "physics11-1-t1",
+          "subTopicId": "physics11-1-t1-s1",
+          "topicCode": "1.1.1",
+          "tagSource": "auto",
+          "autoMatchedBy": "chapter-first-topic",
+          "questionType": "short",
+          "layer": 3,
+          "difficulty": "medium",
+          "board": "ALL",
+          "tags": [
+            "2-marks",
+            "olympiad",
+            "pyq"
+          ]
+        },
+        {
+          "id": "comp-phy-2-2025-sq3",
+          "marks": 2,
+          "year": 2025,
+          "question": "Class 11 Physics ऊष्मागतिकी short question 3",
+          "questionEn": "Class 11 Physics ऊष्मागतिकी Short Question 3",
+          "answerPoints": [
+            "संक्षिप्त उत्तर बिंदु 1",
+            "संक्षिप्त उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Short answer point 1",
+            "Short answer point 2"
+          ],
+          "topicId": "physics11-1-t1",
+          "subTopicId": "physics11-1-t1-s1",
+          "topicCode": "1.1.1",
+          "tagSource": "auto",
+          "autoMatchedBy": "chapter-first-topic",
+          "questionType": "short",
+          "layer": 3,
+          "difficulty": "medium",
+          "board": "ALL",
+          "tags": [
+            "2-marks",
+            "olympiad",
+            "pyq"
+          ]
+        }
+      ],
+      "longQuestions": [
+        {
+          "id": "comp-phy-2-2025-lq1",
+          "marks": 5,
+          "year": 2025,
+          "question": "Class 11 Physics ऊष्मागतिकी long question 1",
+          "questionEn": "Class 11 Physics ऊष्मागतिकी Long Question 1",
+          "answerPoints": [
+            "विस्तृत उत्तर बिंदु 1",
+            "विस्तृत उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Long answer point 1",
+            "Long answer point 2"
+          ],
+          "topicId": "physics11-1-t1",
+          "subTopicId": "physics11-1-t1-s1",
+          "topicCode": "1.1.1",
+          "tagSource": "auto",
+          "autoMatchedBy": "chapter-first-topic",
+          "questionType": "long",
+          "layer": 3,
+          "difficulty": "medium",
+          "board": "ALL",
+          "tags": [
+            "5-marks",
+            "olympiad",
+            "pyq"
+          ]
+        },
+        {
+          "id": "comp-phy-2-2025-lq2",
+          "marks": 5,
+          "year": 2025,
+          "question": "Class 11 Physics ऊष्मागतिकी long question 2",
+          "questionEn": "Class 11 Physics ऊष्मागतिकी Long Question 2",
+          "answerPoints": [
+            "विस्तृत उत्तर बिंदु 1",
+            "विस्तृत उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Long answer point 1",
+            "Long answer point 2"
+          ],
+          "topicId": "physics11-1-t1",
+          "subTopicId": "physics11-1-t1-s1",
+          "topicCode": "1.1.1",
+          "tagSource": "auto",
+          "autoMatchedBy": "chapter-first-topic",
+          "questionType": "long",
+          "layer": 3,
+          "difficulty": "medium",
+          "board": "ALL",
+          "tags": [
+            "5-marks",
+            "olympiad",
+            "pyq"
+          ]
+        }
+      ],
+      "board": "ALL",
+      "exam": "OLYMPIAD",
+      "tags": [
+        "olympiad",
+        "pyq"
+      ]
+    },
+    {
+      "id": "comp-phy-3-2025",
+      "title": "Class 11 Physics विद्युतचुंबकत्व PYQ 2025",
+      "titleHi": "कक्षा 11 भौतिकी Electrodynamics PYQ 2025",
+      "subjectId": "physics",
+      "classId": "class11cbse",
+      "chapterId": 1,
+      "year": 2025,
+      "source": "NEET PYQ",
+      "totalMarks": 50,
+      "durationMinutes": 60,
+      "mcqChoiceCap": 25,
+      "mcqs": [
+        {
+          "id": "comp-phy-3-2025-q1",
+          "chapterId": 1,
+          "topicId": "physics-3-t1",
+          "topicCode": "T1",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "NEET PYQ",
+          "year": 2025,
+          "question": "Class 11 Physics विद्युतचुंबकत्व competitive question 1",
+          "questionEn": "Class 11 Physics विद्युतचुंबकत्व Competitive Question 1",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 1,
+          "explanation": "यह NEET स्तर का प्रश्न है जो विद्युतचुंबकत्व विषय पर आधारित है।",
+          "explanationEn": "This is a NEET-level question based on विद्युतचुंबकत्व.",
+          "subTopicId": "physics-3-t1-s1",
+          "tagSource": "auto",
+          "autoMatchedBy": "topic-first-subtopic",
+          "marks": 1,
+          "questionType": "mcq",
+          "layer": 3,
+          "board": "ALL",
+          "tags": [
+            "mcq",
+            "neet",
+            "olympiad",
+            "pyq"
+          ]
+        },
+        {
+          "id": "comp-phy-3-2025-q2",
+          "chapterId": 2,
+          "topicId": "physics-3-t2",
+          "topicCode": "T2",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "NEET PYQ",
+          "year": 2025,
+          "question": "Class 11 Physics विद्युतचुंबकत्व competitive question 2",
+          "questionEn": "Class 11 Physics विद्युतचुंबकत्व Competitive Question 2",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 2,
+          "explanation": "यह NEET स्तर का प्रश्न है जो विद्युतचुंबकत्व विषय पर आधारित है।",
+          "explanationEn": "This is a NEET-level question based on विद्युतचुंबकत्व.",
+          "subTopicId": "physics-3-t2-s1",
+          "tagSource": "auto",
+          "autoMatchedBy": "topic-first-subtopic",
+          "marks": 1,
+          "questionType": "mcq",
+          "layer": 3,
+          "board": "ALL",
+          "tags": [
+            "mcq",
+            "neet",
+            "olympiad",
+            "pyq"
+          ]
+        },
+        {
+          "id": "comp-phy-3-2025-q3",
+          "chapterId": 3,
+          "topicId": "physics-3-t3",
+          "topicCode": "T3",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "NEET PYQ",
+          "year": 2025,
+          "question": "Class 11 Physics विद्युतचुंबकत्व competitive question 3",
+          "questionEn": "Class 11 Physics विद्युतचुंबकत्व Competitive Question 3",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 3,
+          "explanation": "यह NEET स्तर का प्रश्न है जो विद्युतचुंबकत्व विषय पर आधारित है।",
+          "explanationEn": "This is a NEET-level question based on विद्युतचुंबकत्व.",
+          "subTopicId": "physics-3-t3-s1",
+          "tagSource": "auto",
+          "autoMatchedBy": "topic-first-subtopic",
+          "marks": 1,
+          "questionType": "mcq",
+          "layer": 3,
+          "board": "ALL",
+          "tags": [
+            "mcq",
+            "neet",
+            "olympiad",
+            "pyq"
+          ]
+        },
+        {
+          "id": "comp-phy-3-2025-q4",
+          "chapterId": 4,
+          "topicId": "physics-3-t4",
+          "topicCode": "T4",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "NEET PYQ",
+          "year": 2025,
+          "question": "Class 11 Physics विद्युतचुंबकत्व competitive question 4",
+          "questionEn": "Class 11 Physics विद्युतचुंबकत्व Competitive Question 4",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 0,
+          "explanation": "यह NEET स्तर का प्रश्न है जो विद्युतचुंबकत्व विषय पर आधारित है।",
+          "explanationEn": "This is a NEET-level question based on विद्युतचुंबकत्व.",
+          "subTopicId": "physics-3-t4-s1",
+          "tagSource": "auto",
+          "autoMatchedBy": "topic-first-subtopic",
+          "marks": 1,
+          "questionType": "mcq",
+          "layer": 3,
+          "board": "ALL",
+          "tags": [
+            "mcq",
+            "neet",
+            "olympiad",
+            "pyq"
+          ]
+        },
+        {
+          "id": "comp-phy-3-2025-q5",
+          "chapterId": 5,
+          "topicId": "physics-3-t5",
+          "topicCode": "T5",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "NEET PYQ",
+          "year": 2025,
+          "question": "Class 11 Physics विद्युतचुंबकत्व competitive question 5",
+          "questionEn": "Class 11 Physics विद्युतचुंबकत्व Competitive Question 5",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 1,
+          "explanation": "यह NEET स्तर का प्रश्न है जो विद्युतचुंबकत्व विषय पर आधारित है।",
+          "explanationEn": "This is a NEET-level question based on विद्युतचुंबकत्व.",
+          "subTopicId": "physics-3-t5-s1",
+          "tagSource": "auto",
+          "autoMatchedBy": "topic-first-subtopic",
+          "marks": 1,
+          "questionType": "mcq",
+          "layer": 3,
+          "board": "ALL",
+          "tags": [
+            "mcq",
+            "neet",
+            "olympiad",
+            "pyq"
+          ]
+        },
+        {
+          "id": "comp-phy-3-2025-q6",
+          "chapterId": 6,
+          "topicId": "physics-3-t6",
+          "topicCode": "T6",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "NEET PYQ",
+          "year": 2025,
+          "question": "Class 11 Physics विद्युतचुंबकत्व competitive question 6",
+          "questionEn": "Class 11 Physics विद्युतचुंबकत्व Competitive Question 6",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 2,
+          "explanation": "यह NEET स्तर का प्रश्न है जो विद्युतचुंबकत्व विषय पर आधारित है।",
+          "explanationEn": "This is a NEET-level question based on विद्युतचुंबकत्व.",
+          "subTopicId": "physics-3-t6-s1",
+          "tagSource": "auto",
+          "autoMatchedBy": "topic-first-subtopic",
+          "marks": 1,
+          "questionType": "mcq",
+          "layer": 3,
+          "board": "ALL",
+          "tags": [
+            "mcq",
+            "neet",
+            "olympiad",
+            "pyq"
+          ]
+        },
+        {
+          "id": "comp-phy-3-2025-q7",
+          "chapterId": 7,
+          "topicId": "physics-3-t7",
+          "topicCode": "T7",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "NEET PYQ",
+          "year": 2025,
+          "question": "Class 11 Physics विद्युतचुंबकत्व competitive question 7",
+          "questionEn": "Class 11 Physics विद्युतचुंबकत्व Competitive Question 7",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 3,
+          "explanation": "यह NEET स्तर का प्रश्न है जो विद्युतचुंबकत्व विषय पर आधारित है।",
+          "explanationEn": "This is a NEET-level question based on विद्युतचुंबकत्व.",
+          "subTopicId": "physics-3-t7-s1",
+          "tagSource": "auto",
+          "autoMatchedBy": "topic-first-subtopic",
+          "marks": 1,
+          "questionType": "mcq",
+          "layer": 3,
+          "board": "ALL",
+          "tags": [
+            "mcq",
+            "neet",
+            "olympiad",
+            "pyq"
+          ]
+        },
+        {
+          "id": "comp-phy-3-2025-q8",
+          "chapterId": 8,
+          "topicId": "physics-3-t8",
+          "topicCode": "T8",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "NEET PYQ",
+          "year": 2025,
+          "question": "Class 11 Physics विद्युतचुंबकत्व competitive question 8",
+          "questionEn": "Class 11 Physics विद्युतचुंबकत्व Competitive Question 8",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 0,
+          "explanation": "यह NEET स्तर का प्रश्न है जो विद्युतचुंबकत्व विषय पर आधारित है।",
+          "explanationEn": "This is a NEET-level question based on विद्युतचुंबकत्व.",
+          "subTopicId": "physics-3-t8-s1",
+          "tagSource": "auto",
+          "autoMatchedBy": "topic-first-subtopic",
+          "marks": 1,
+          "questionType": "mcq",
+          "layer": 3,
+          "board": "ALL",
+          "tags": [
+            "mcq",
+            "neet",
+            "olympiad",
+            "pyq"
+          ]
+        },
+        {
+          "id": "comp-phy-3-2025-q9",
+          "chapterId": 9,
+          "topicId": "physics-3-t9",
+          "topicCode": "T9",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "NEET PYQ",
+          "year": 2025,
+          "question": "Class 11 Physics विद्युतचुंबकत्व competitive question 9",
+          "questionEn": "Class 11 Physics विद्युतचुंबकत्व Competitive Question 9",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 1,
+          "explanation": "यह NEET स्तर का प्रश्न है जो विद्युतचुंबकत्व विषय पर आधारित है।",
+          "explanationEn": "This is a NEET-level question based on विद्युतचुंबकत्व.",
+          "subTopicId": "physics-3-t9-s1",
+          "tagSource": "auto",
+          "autoMatchedBy": "topic-first-subtopic",
+          "marks": 1,
+          "questionType": "mcq",
+          "layer": 3,
+          "board": "ALL",
+          "tags": [
+            "mcq",
+            "neet",
+            "olympiad",
+            "pyq"
+          ]
+        },
+        {
+          "id": "comp-phy-3-2025-q10",
+          "chapterId": 10,
+          "topicId": "physics-3-t10",
+          "topicCode": "T10",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "NEET PYQ",
+          "year": 2025,
+          "question": "Class 11 Physics विद्युतचुंबकत्व competitive question 10",
+          "questionEn": "Class 11 Physics विद्युतचुंबकत्व Competitive Question 10",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 2,
+          "explanation": "यह NEET स्तर का प्रश्न है जो विद्युतचुंबकत्व विषय पर आधारित है।",
+          "explanationEn": "This is a NEET-level question based on विद्युतचुंबकत्व.",
+          "subTopicId": "physics-3-t10-s1",
+          "tagSource": "auto",
+          "autoMatchedBy": "topic-first-subtopic",
+          "marks": 1,
+          "questionType": "mcq",
+          "layer": 3,
+          "board": "ALL",
+          "tags": [
+            "mcq",
+            "neet",
+            "olympiad",
+            "pyq"
+          ]
+        }
+      ],
+      "shortQuestions": [
+        {
+          "id": "comp-phy-3-2025-sq1",
+          "marks": 2,
+          "year": 2025,
+          "question": "Class 11 Physics विद्युतचुंबकत्व short question 1",
+          "questionEn": "Class 11 Physics विद्युतचुंबकत्व Short Question 1",
+          "answerPoints": [
+            "संक्षिप्त उत्तर बिंदु 1",
+            "संक्षिप्त उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Short answer point 1",
+            "Short answer point 2"
+          ],
+          "topicId": "physics11-1-t1",
+          "subTopicId": "physics11-1-t1-s1",
+          "topicCode": "1.1.1",
+          "tagSource": "auto",
+          "autoMatchedBy": "chapter-first-topic",
+          "questionType": "short",
+          "layer": 3,
+          "difficulty": "medium",
+          "board": "ALL",
+          "tags": [
+            "2-marks",
+            "olympiad",
+            "pyq"
+          ]
+        },
+        {
+          "id": "comp-phy-3-2025-sq2",
+          "marks": 2,
+          "year": 2025,
+          "question": "Class 11 Physics विद्युतचुंबकत्व short question 2",
+          "questionEn": "Class 11 Physics विद्युतचुंबकत्व Short Question 2",
+          "answerPoints": [
+            "संक्षिप्त उत्तर बिंदु 1",
+            "संक्षिप्त उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Short answer point 1",
+            "Short answer point 2"
+          ],
+          "topicId": "physics11-1-t1",
+          "subTopicId": "physics11-1-t1-s1",
+          "topicCode": "1.1.1",
+          "tagSource": "auto",
+          "autoMatchedBy": "chapter-first-topic",
+          "questionType": "short",
+          "layer": 3,
+          "difficulty": "medium",
+          "board": "ALL",
+          "tags": [
+            "2-marks",
+            "olympiad",
+            "pyq"
+          ]
+        },
+        {
+          "id": "comp-phy-3-2025-sq3",
+          "marks": 2,
+          "year": 2025,
+          "question": "Class 11 Physics विद्युतचुंबकत्व short question 3",
+          "questionEn": "Class 11 Physics विद्युतचुंबकत्व Short Question 3",
+          "answerPoints": [
+            "संक्षिप्त उत्तर बिंदु 1",
+            "संक्षिप्त उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Short answer point 1",
+            "Short answer point 2"
+          ],
+          "topicId": "physics11-1-t1",
+          "subTopicId": "physics11-1-t1-s1",
+          "topicCode": "1.1.1",
+          "tagSource": "auto",
+          "autoMatchedBy": "chapter-first-topic",
+          "questionType": "short",
+          "layer": 3,
+          "difficulty": "medium",
+          "board": "ALL",
+          "tags": [
+            "2-marks",
+            "olympiad",
+            "pyq"
+          ]
+        }
+      ],
+      "longQuestions": [
+        {
+          "id": "comp-phy-3-2025-lq1",
+          "marks": 5,
+          "year": 2025,
+          "question": "Class 11 Physics विद्युतचुंबकत्व long question 1",
+          "questionEn": "Class 11 Physics विद्युतचुंबकत्व Long Question 1",
+          "answerPoints": [
+            "विस्तृत उत्तर बिंदु 1",
+            "विस्तृत उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Long answer point 1",
+            "Long answer point 2"
+          ],
+          "topicId": "physics11-1-t1",
+          "subTopicId": "physics11-1-t1-s1",
+          "topicCode": "1.1.1",
+          "tagSource": "auto",
+          "autoMatchedBy": "chapter-first-topic",
+          "questionType": "long",
+          "layer": 3,
+          "difficulty": "medium",
+          "board": "ALL",
+          "tags": [
+            "5-marks",
+            "olympiad",
+            "pyq"
+          ]
+        },
+        {
+          "id": "comp-phy-3-2025-lq2",
+          "marks": 5,
+          "year": 2025,
+          "question": "Class 11 Physics विद्युतचुंबकत्व long question 2",
+          "questionEn": "Class 11 Physics विद्युतचुंबकत्व Long Question 2",
+          "answerPoints": [
+            "विस्तृत उत्तर बिंदु 1",
+            "विस्तृत उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Long answer point 1",
+            "Long answer point 2"
+          ],
+          "topicId": "physics11-1-t1",
+          "subTopicId": "physics11-1-t1-s1",
+          "topicCode": "1.1.1",
+          "tagSource": "auto",
+          "autoMatchedBy": "chapter-first-topic",
+          "questionType": "long",
+          "layer": 3,
+          "difficulty": "medium",
+          "board": "ALL",
+          "tags": [
+            "5-marks",
+            "olympiad",
+            "pyq"
+          ]
+        }
+      ],
+      "board": "ALL",
+      "exam": "OLYMPIAD",
+      "tags": [
+        "olympiad",
+        "pyq"
+      ]
+    },
+    {
+      "id": "comp-phy-4-2025",
+      "title": "Class 11 Physics आधुनिक भौतिकी PYQ 2025",
+      "titleHi": "कक्षा 11 भौतिकी Modern Physics PYQ 2025",
+      "subjectId": "physics",
+      "classId": "class11cbse",
+      "chapterId": 1,
+      "year": 2025,
+      "source": "NEET PYQ",
+      "totalMarks": 50,
+      "durationMinutes": 60,
+      "mcqChoiceCap": 25,
+      "mcqs": [
+        {
+          "id": "comp-phy-4-2025-q1",
+          "chapterId": 1,
+          "topicId": "physics-4-t1",
+          "topicCode": "T1",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "NEET PYQ",
+          "year": 2025,
+          "question": "Class 11 Physics आधुनिक भौतिकी competitive question 1",
+          "questionEn": "Class 11 Physics आधुनिक भौतिकी Competitive Question 1",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 1,
+          "explanation": "यह NEET स्तर का प्रश्न है जो आधुनिक भौतिकी विषय पर आधारित है।",
+          "explanationEn": "This is a NEET-level question based on आधुनिक भौतिकी.",
+          "subTopicId": "physics-4-t1-s1",
+          "tagSource": "auto",
+          "autoMatchedBy": "topic-first-subtopic",
+          "marks": 1,
+          "questionType": "mcq",
+          "layer": 3,
+          "board": "ALL",
+          "tags": [
+            "mcq",
+            "neet",
+            "olympiad",
+            "pyq"
+          ]
+        },
+        {
+          "id": "comp-phy-4-2025-q2",
+          "chapterId": 2,
+          "topicId": "physics-4-t2",
+          "topicCode": "T2",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "NEET PYQ",
+          "year": 2025,
+          "question": "Class 11 Physics आधुनिक भौतिकी competitive question 2",
+          "questionEn": "Class 11 Physics आधुनिक भौतिकी Competitive Question 2",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 2,
+          "explanation": "यह NEET स्तर का प्रश्न है जो आधुनिक भौतिकी विषय पर आधारित है।",
+          "explanationEn": "This is a NEET-level question based on आधुनिक भौतिकी.",
+          "subTopicId": "physics-4-t2-s1",
+          "tagSource": "auto",
+          "autoMatchedBy": "topic-first-subtopic",
+          "marks": 1,
+          "questionType": "mcq",
+          "layer": 3,
+          "board": "ALL",
+          "tags": [
+            "mcq",
+            "neet",
+            "olympiad",
+            "pyq"
+          ]
+        },
+        {
+          "id": "comp-phy-4-2025-q3",
+          "chapterId": 3,
+          "topicId": "physics-4-t3",
+          "topicCode": "T3",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "NEET PYQ",
+          "year": 2025,
+          "question": "Class 11 Physics आधुनिक भौतिकी competitive question 3",
+          "questionEn": "Class 11 Physics आधुनिक भौतिकी Competitive Question 3",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 3,
+          "explanation": "यह NEET स्तर का प्रश्न है जो आधुनिक भौतिकी विषय पर आधारित है।",
+          "explanationEn": "This is a NEET-level question based on आधुनिक भौतिकी.",
+          "subTopicId": "physics-4-t3-s1",
+          "tagSource": "auto",
+          "autoMatchedBy": "topic-first-subtopic",
+          "marks": 1,
+          "questionType": "mcq",
+          "layer": 3,
+          "board": "ALL",
+          "tags": [
+            "mcq",
+            "neet",
+            "olympiad",
+            "pyq"
+          ]
+        },
+        {
+          "id": "comp-phy-4-2025-q4",
+          "chapterId": 4,
+          "topicId": "physics-4-t4",
+          "topicCode": "T4",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "NEET PYQ",
+          "year": 2025,
+          "question": "Class 11 Physics आधुनिक भौतिकी competitive question 4",
+          "questionEn": "Class 11 Physics आधुनिक भौतिकी Competitive Question 4",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 0,
+          "explanation": "यह NEET स्तर का प्रश्न है जो आधुनिक भौतिकी विषय पर आधारित है।",
+          "explanationEn": "This is a NEET-level question based on आधुनिक भौतिकी.",
+          "subTopicId": "physics-4-t4-s1",
+          "tagSource": "auto",
+          "autoMatchedBy": "topic-first-subtopic",
+          "marks": 1,
+          "questionType": "mcq",
+          "layer": 3,
+          "board": "ALL",
+          "tags": [
+            "mcq",
+            "neet",
+            "olympiad",
+            "pyq"
+          ]
+        },
+        {
+          "id": "comp-phy-4-2025-q5",
+          "chapterId": 5,
+          "topicId": "physics-4-t5",
+          "topicCode": "T5",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "NEET PYQ",
+          "year": 2025,
+          "question": "Class 11 Physics आधुनिक भौतिकी competitive question 5",
+          "questionEn": "Class 11 Physics आधुनिक भौतिकी Competitive Question 5",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 1,
+          "explanation": "यह NEET स्तर का प्रश्न है जो आधुनिक भौतिकी विषय पर आधारित है।",
+          "explanationEn": "This is a NEET-level question based on आधुनिक भौतिकी.",
+          "subTopicId": "physics-4-t5-s1",
+          "tagSource": "auto",
+          "autoMatchedBy": "topic-first-subtopic",
+          "marks": 1,
+          "questionType": "mcq",
+          "layer": 3,
+          "board": "ALL",
+          "tags": [
+            "mcq",
+            "neet",
+            "olympiad",
+            "pyq"
+          ]
+        },
+        {
+          "id": "comp-phy-4-2025-q6",
+          "chapterId": 6,
+          "topicId": "physics-4-t6",
+          "topicCode": "T6",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "NEET PYQ",
+          "year": 2025,
+          "question": "Class 11 Physics आधुनिक भौतिकी competitive question 6",
+          "questionEn": "Class 11 Physics आधुनिक भौतिकी Competitive Question 6",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 2,
+          "explanation": "यह NEET स्तर का प्रश्न है जो आधुनिक भौतिकी विषय पर आधारित है।",
+          "explanationEn": "This is a NEET-level question based on आधुनिक भौतिकी.",
+          "subTopicId": "physics-4-t6-s1",
+          "tagSource": "auto",
+          "autoMatchedBy": "topic-first-subtopic",
+          "marks": 1,
+          "questionType": "mcq",
+          "layer": 3,
+          "board": "ALL",
+          "tags": [
+            "mcq",
+            "neet",
+            "olympiad",
+            "pyq"
+          ]
+        },
+        {
+          "id": "comp-phy-4-2025-q7",
+          "chapterId": 7,
+          "topicId": "physics-4-t7",
+          "topicCode": "T7",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "NEET PYQ",
+          "year": 2025,
+          "question": "Class 11 Physics आधुनिक भौतिकी competitive question 7",
+          "questionEn": "Class 11 Physics आधुनिक भौतिकी Competitive Question 7",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 3,
+          "explanation": "यह NEET स्तर का प्रश्न है जो आधुनिक भौतिकी विषय पर आधारित है।",
+          "explanationEn": "This is a NEET-level question based on आधुनिक भौतिकी.",
+          "subTopicId": "physics-4-t7-s1",
+          "tagSource": "auto",
+          "autoMatchedBy": "topic-first-subtopic",
+          "marks": 1,
+          "questionType": "mcq",
+          "layer": 3,
+          "board": "ALL",
+          "tags": [
+            "mcq",
+            "neet",
+            "olympiad",
+            "pyq"
+          ]
+        },
+        {
+          "id": "comp-phy-4-2025-q8",
+          "chapterId": 8,
+          "topicId": "physics-4-t8",
+          "topicCode": "T8",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "NEET PYQ",
+          "year": 2025,
+          "question": "Class 11 Physics आधुनिक भौतिकी competitive question 8",
+          "questionEn": "Class 11 Physics आधुनिक भौतिकी Competitive Question 8",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 0,
+          "explanation": "यह NEET स्तर का प्रश्न है जो आधुनिक भौतिकी विषय पर आधारित है।",
+          "explanationEn": "This is a NEET-level question based on आधुनिक भौतिकी.",
+          "subTopicId": "physics-4-t8-s1",
+          "tagSource": "auto",
+          "autoMatchedBy": "topic-first-subtopic",
+          "marks": 1,
+          "questionType": "mcq",
+          "layer": 3,
+          "board": "ALL",
+          "tags": [
+            "mcq",
+            "neet",
+            "olympiad",
+            "pyq"
+          ]
+        },
+        {
+          "id": "comp-phy-4-2025-q9",
+          "chapterId": 9,
+          "topicId": "physics-4-t9",
+          "topicCode": "T9",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "NEET PYQ",
+          "year": 2025,
+          "question": "Class 11 Physics आधुनिक भौतिकी competitive question 9",
+          "questionEn": "Class 11 Physics आधुनिक भौतिकी Competitive Question 9",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 1,
+          "explanation": "यह NEET स्तर का प्रश्न है जो आधुनिक भौतिकी विषय पर आधारित है।",
+          "explanationEn": "This is a NEET-level question based on आधुनिक भौतिकी.",
+          "subTopicId": "physics-4-t9-s1",
+          "tagSource": "auto",
+          "autoMatchedBy": "topic-first-subtopic",
+          "marks": 1,
+          "questionType": "mcq",
+          "layer": 3,
+          "board": "ALL",
+          "tags": [
+            "mcq",
+            "neet",
+            "olympiad",
+            "pyq"
+          ]
+        },
+        {
+          "id": "comp-phy-4-2025-q10",
+          "chapterId": 10,
+          "topicId": "physics-4-t10",
+          "topicCode": "T10",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "NEET PYQ",
+          "year": 2025,
+          "question": "Class 11 Physics आधुनिक भौतिकी competitive question 10",
+          "questionEn": "Class 11 Physics आधुनिक भौतिकी Competitive Question 10",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 2,
+          "explanation": "यह NEET स्तर का प्रश्न है जो आधुनिक भौतिकी विषय पर आधारित है।",
+          "explanationEn": "This is a NEET-level question based on आधुनिक भौतिकी.",
+          "subTopicId": "physics-4-t10-s1",
+          "tagSource": "auto",
+          "autoMatchedBy": "topic-first-subtopic",
+          "marks": 1,
+          "questionType": "mcq",
+          "layer": 3,
+          "board": "ALL",
+          "tags": [
+            "mcq",
+            "neet",
+            "olympiad",
+            "pyq"
+          ]
+        }
+      ],
+      "shortQuestions": [
+        {
+          "id": "comp-phy-4-2025-sq1",
+          "marks": 2,
+          "year": 2025,
+          "question": "Class 11 Physics आधुनिक भौतिकी short question 1",
+          "questionEn": "Class 11 Physics आधुनिक भौतिकी Short Question 1",
+          "answerPoints": [
+            "संक्षिप्त उत्तर बिंदु 1",
+            "संक्षिप्त उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Short answer point 1",
+            "Short answer point 2"
+          ],
+          "topicId": "physics11-1-t1",
+          "subTopicId": "physics11-1-t1-s1",
+          "topicCode": "1.1.1",
+          "tagSource": "auto",
+          "autoMatchedBy": "chapter-first-topic",
+          "questionType": "short",
+          "layer": 3,
+          "difficulty": "medium",
+          "board": "ALL",
+          "tags": [
+            "2-marks",
+            "olympiad",
+            "pyq"
+          ]
+        },
+        {
+          "id": "comp-phy-4-2025-sq2",
+          "marks": 2,
+          "year": 2025,
+          "question": "Class 11 Physics आधुनिक भौतिकी short question 2",
+          "questionEn": "Class 11 Physics आधुनिक भौतिकी Short Question 2",
+          "answerPoints": [
+            "संक्षिप्त उत्तर बिंदु 1",
+            "संक्षिप्त उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Short answer point 1",
+            "Short answer point 2"
+          ],
+          "topicId": "physics11-1-t1",
+          "subTopicId": "physics11-1-t1-s1",
+          "topicCode": "1.1.1",
+          "tagSource": "auto",
+          "autoMatchedBy": "chapter-first-topic",
+          "questionType": "short",
+          "layer": 3,
+          "difficulty": "medium",
+          "board": "ALL",
+          "tags": [
+            "2-marks",
+            "olympiad",
+            "pyq"
+          ]
+        },
+        {
+          "id": "comp-phy-4-2025-sq3",
+          "marks": 2,
+          "year": 2025,
+          "question": "Class 11 Physics आधुनिक भौतिकी short question 3",
+          "questionEn": "Class 11 Physics आधुनिक भौतिकी Short Question 3",
+          "answerPoints": [
+            "संक्षिप्त उत्तर बिंदु 1",
+            "संक्षिप्त उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Short answer point 1",
+            "Short answer point 2"
+          ],
+          "topicId": "physics11-1-t1",
+          "subTopicId": "physics11-1-t1-s1",
+          "topicCode": "1.1.1",
+          "tagSource": "auto",
+          "autoMatchedBy": "chapter-first-topic",
+          "questionType": "short",
+          "layer": 3,
+          "difficulty": "medium",
+          "board": "ALL",
+          "tags": [
+            "2-marks",
+            "olympiad",
+            "pyq"
+          ]
+        }
+      ],
+      "longQuestions": [
+        {
+          "id": "comp-phy-4-2025-lq1",
+          "marks": 5,
+          "year": 2025,
+          "question": "Class 11 Physics आधुनिक भौतिकी long question 1",
+          "questionEn": "Class 11 Physics आधुनिक भौतिकी Long Question 1",
+          "answerPoints": [
+            "विस्तृत उत्तर बिंदु 1",
+            "विस्तृत उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Long answer point 1",
+            "Long answer point 2"
+          ],
+          "topicId": "physics11-1-t1",
+          "subTopicId": "physics11-1-t1-s1",
+          "topicCode": "1.1.1",
+          "tagSource": "auto",
+          "autoMatchedBy": "chapter-first-topic",
+          "questionType": "long",
+          "layer": 3,
+          "difficulty": "medium",
+          "board": "ALL",
+          "tags": [
+            "5-marks",
+            "olympiad",
+            "pyq"
+          ]
+        },
+        {
+          "id": "comp-phy-4-2025-lq2",
+          "marks": 5,
+          "year": 2025,
+          "question": "Class 11 Physics आधुनिक भौतिकी long question 2",
+          "questionEn": "Class 11 Physics आधुनिक भौतिकी Long Question 2",
+          "answerPoints": [
+            "विस्तृत उत्तर बिंदु 1",
+            "विस्तृत उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Long answer point 1",
+            "Long answer point 2"
+          ],
+          "topicId": "physics11-1-t1",
+          "subTopicId": "physics11-1-t1-s1",
+          "topicCode": "1.1.1",
+          "tagSource": "auto",
+          "autoMatchedBy": "chapter-first-topic",
+          "questionType": "long",
+          "layer": 3,
+          "difficulty": "medium",
+          "board": "ALL",
+          "tags": [
+            "5-marks",
+            "olympiad",
+            "pyq"
+          ]
+        }
+      ],
+      "board": "ALL",
+      "exam": "OLYMPIAD",
+      "tags": [
+        "olympiad",
+        "pyq"
+      ]
+    },
+    {
+      "id": "comp-phy-5-2025",
+      "title": "Class 11 Physics प्रकाशिकी PYQ 2025",
+      "titleHi": "कक्षा 11 भौतिकी Optics PYQ 2025",
+      "subjectId": "physics",
+      "classId": "class11cbse",
+      "chapterId": 1,
+      "year": 2025,
+      "source": "NEET PYQ",
+      "totalMarks": 50,
+      "durationMinutes": 60,
+      "mcqChoiceCap": 25,
+      "mcqs": [
+        {
+          "id": "comp-phy-5-2025-q1",
+          "chapterId": 1,
+          "topicId": "physics-5-t1",
+          "topicCode": "T1",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "NEET PYQ",
+          "year": 2025,
+          "question": "Class 11 Physics प्रकाशिकी competitive question 1",
+          "questionEn": "Class 11 Physics प्रकाशिकी Competitive Question 1",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 1,
+          "explanation": "यह NEET स्तर का प्रश्न है जो प्रकाशिकी विषय पर आधारित है।",
+          "explanationEn": "This is a NEET-level question based on प्रकाशिकी.",
+          "subTopicId": "physics-5-t1-s1",
+          "tagSource": "auto",
+          "autoMatchedBy": "topic-first-subtopic",
+          "marks": 1,
+          "questionType": "mcq",
+          "layer": 3,
+          "board": "ALL",
+          "tags": [
+            "mcq",
+            "neet",
+            "olympiad",
+            "pyq"
+          ]
+        },
+        {
+          "id": "comp-phy-5-2025-q2",
+          "chapterId": 2,
+          "topicId": "physics-5-t2",
+          "topicCode": "T2",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "NEET PYQ",
+          "year": 2025,
+          "question": "Class 11 Physics प्रकाशिकी competitive question 2",
+          "questionEn": "Class 11 Physics प्रकाशिकी Competitive Question 2",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 2,
+          "explanation": "यह NEET स्तर का प्रश्न है जो प्रकाशिकी विषय पर आधारित है।",
+          "explanationEn": "This is a NEET-level question based on प्रकाशिकी.",
+          "subTopicId": "physics-5-t2-s1",
+          "tagSource": "auto",
+          "autoMatchedBy": "topic-first-subtopic",
+          "marks": 1,
+          "questionType": "mcq",
+          "layer": 3,
+          "board": "ALL",
+          "tags": [
+            "mcq",
+            "neet",
+            "olympiad",
+            "pyq"
+          ]
+        },
+        {
+          "id": "comp-phy-5-2025-q3",
+          "chapterId": 3,
+          "topicId": "physics-5-t3",
+          "topicCode": "T3",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "NEET PYQ",
+          "year": 2025,
+          "question": "Class 11 Physics प्रकाशिकी competitive question 3",
+          "questionEn": "Class 11 Physics प्रकाशिकी Competitive Question 3",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 3,
+          "explanation": "यह NEET स्तर का प्रश्न है जो प्रकाशिकी विषय पर आधारित है।",
+          "explanationEn": "This is a NEET-level question based on प्रकाशिकी.",
+          "subTopicId": "physics-5-t3-s1",
+          "tagSource": "auto",
+          "autoMatchedBy": "topic-first-subtopic",
+          "marks": 1,
+          "questionType": "mcq",
+          "layer": 3,
+          "board": "ALL",
+          "tags": [
+            "mcq",
+            "neet",
+            "olympiad",
+            "pyq"
+          ]
+        },
+        {
+          "id": "comp-phy-5-2025-q4",
+          "chapterId": 4,
+          "topicId": "physics-5-t4",
+          "topicCode": "T4",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "NEET PYQ",
+          "year": 2025,
+          "question": "Class 11 Physics प्रकाशिकी competitive question 4",
+          "questionEn": "Class 11 Physics प्रकाशिकी Competitive Question 4",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 0,
+          "explanation": "यह NEET स्तर का प्रश्न है जो प्रकाशिकी विषय पर आधारित है।",
+          "explanationEn": "This is a NEET-level question based on प्रकाशिकी.",
+          "subTopicId": "physics-5-t4-s1",
+          "tagSource": "auto",
+          "autoMatchedBy": "topic-first-subtopic",
+          "marks": 1,
+          "questionType": "mcq",
+          "layer": 3,
+          "board": "ALL",
+          "tags": [
+            "mcq",
+            "neet",
+            "olympiad",
+            "pyq"
+          ]
+        },
+        {
+          "id": "comp-phy-5-2025-q5",
+          "chapterId": 5,
+          "topicId": "physics-5-t5",
+          "topicCode": "T5",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "NEET PYQ",
+          "year": 2025,
+          "question": "Class 11 Physics प्रकाशिकी competitive question 5",
+          "questionEn": "Class 11 Physics प्रकाशिकी Competitive Question 5",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 1,
+          "explanation": "यह NEET स्तर का प्रश्न है जो प्रकाशिकी विषय पर आधारित है।",
+          "explanationEn": "This is a NEET-level question based on प्रकाशिकी.",
+          "subTopicId": "physics-5-t5-s1",
+          "tagSource": "auto",
+          "autoMatchedBy": "topic-first-subtopic",
+          "marks": 1,
+          "questionType": "mcq",
+          "layer": 3,
+          "board": "ALL",
+          "tags": [
+            "mcq",
+            "neet",
+            "olympiad",
+            "pyq"
+          ]
+        },
+        {
+          "id": "comp-phy-5-2025-q6",
+          "chapterId": 6,
+          "topicId": "physics-5-t6",
+          "topicCode": "T6",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "NEET PYQ",
+          "year": 2025,
+          "question": "Class 11 Physics प्रकाशिकी competitive question 6",
+          "questionEn": "Class 11 Physics प्रकाशिकी Competitive Question 6",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 2,
+          "explanation": "यह NEET स्तर का प्रश्न है जो प्रकाशिकी विषय पर आधारित है।",
+          "explanationEn": "This is a NEET-level question based on प्रकाशिकी.",
+          "subTopicId": "physics-5-t6-s1",
+          "tagSource": "auto",
+          "autoMatchedBy": "topic-first-subtopic",
+          "marks": 1,
+          "questionType": "mcq",
+          "layer": 3,
+          "board": "ALL",
+          "tags": [
+            "mcq",
+            "neet",
+            "olympiad",
+            "pyq"
+          ]
+        },
+        {
+          "id": "comp-phy-5-2025-q7",
+          "chapterId": 7,
+          "topicId": "physics-5-t7",
+          "topicCode": "T7",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "NEET PYQ",
+          "year": 2025,
+          "question": "Class 11 Physics प्रकाशिकी competitive question 7",
+          "questionEn": "Class 11 Physics प्रकाशिकी Competitive Question 7",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 3,
+          "explanation": "यह NEET स्तर का प्रश्न है जो प्रकाशिकी विषय पर आधारित है।",
+          "explanationEn": "This is a NEET-level question based on प्रकाशिकी.",
+          "subTopicId": "physics-5-t7-s1",
+          "tagSource": "auto",
+          "autoMatchedBy": "topic-first-subtopic",
+          "marks": 1,
+          "questionType": "mcq",
+          "layer": 3,
+          "board": "ALL",
+          "tags": [
+            "mcq",
+            "neet",
+            "olympiad",
+            "pyq"
+          ]
+        },
+        {
+          "id": "comp-phy-5-2025-q8",
+          "chapterId": 8,
+          "topicId": "physics-5-t8",
+          "topicCode": "T8",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "NEET PYQ",
+          "year": 2025,
+          "question": "Class 11 Physics प्रकाशिकी competitive question 8",
+          "questionEn": "Class 11 Physics प्रकाशिकी Competitive Question 8",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 0,
+          "explanation": "यह NEET स्तर का प्रश्न है जो प्रकाशिकी विषय पर आधारित है।",
+          "explanationEn": "This is a NEET-level question based on प्रकाशिकी.",
+          "subTopicId": "physics-5-t8-s1",
+          "tagSource": "auto",
+          "autoMatchedBy": "topic-first-subtopic",
+          "marks": 1,
+          "questionType": "mcq",
+          "layer": 3,
+          "board": "ALL",
+          "tags": [
+            "mcq",
+            "neet",
+            "olympiad",
+            "pyq"
+          ]
+        },
+        {
+          "id": "comp-phy-5-2025-q9",
+          "chapterId": 9,
+          "topicId": "physics-5-t9",
+          "topicCode": "T9",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "NEET PYQ",
+          "year": 2025,
+          "question": "Class 11 Physics प्रकाशिकी competitive question 9",
+          "questionEn": "Class 11 Physics प्रकाशिकी Competitive Question 9",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 1,
+          "explanation": "यह NEET स्तर का प्रश्न है जो प्रकाशिकी विषय पर आधारित है।",
+          "explanationEn": "This is a NEET-level question based on प्रकाशिकी.",
+          "subTopicId": "physics-5-t9-s1",
+          "tagSource": "auto",
+          "autoMatchedBy": "topic-first-subtopic",
+          "marks": 1,
+          "questionType": "mcq",
+          "layer": 3,
+          "board": "ALL",
+          "tags": [
+            "mcq",
+            "neet",
+            "olympiad",
+            "pyq"
+          ]
+        },
+        {
+          "id": "comp-phy-5-2025-q10",
+          "chapterId": 10,
+          "topicId": "physics-5-t10",
+          "topicCode": "T10",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "NEET PYQ",
+          "year": 2025,
+          "question": "Class 11 Physics प्रकाशिकी competitive question 10",
+          "questionEn": "Class 11 Physics प्रकाशिकी Competitive Question 10",
+          "options": [
+            "विकल्प A",
+            "विकल्प B",
+            "विकल्प C",
+            "विकल्प D"
+          ],
+          "optionsEn": [
+            "Option A",
+            "Option B",
+            "Option C",
+            "Option D"
+          ],
+          "correctIndex": 2,
+          "explanation": "यह NEET स्तर का प्रश्न है जो प्रकाशिकी विषय पर आधारित है।",
+          "explanationEn": "This is a NEET-level question based on प्रकाशिकी.",
+          "subTopicId": "physics-5-t10-s1",
+          "tagSource": "auto",
+          "autoMatchedBy": "topic-first-subtopic",
+          "marks": 1,
+          "questionType": "mcq",
+          "layer": 3,
+          "board": "ALL",
+          "tags": [
+            "mcq",
+            "neet",
+            "olympiad",
+            "pyq"
+          ]
+        }
+      ],
+      "shortQuestions": [
+        {
+          "id": "comp-phy-5-2025-sq1",
+          "marks": 2,
+          "year": 2025,
+          "question": "Class 11 Physics प्रकाशिकी short question 1",
+          "questionEn": "Class 11 Physics प्रकाशिकी Short Question 1",
+          "answerPoints": [
+            "संक्षिप्त उत्तर बिंदु 1",
+            "संक्षिप्त उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Short answer point 1",
+            "Short answer point 2"
+          ],
+          "topicId": "physics11-1-t1",
+          "subTopicId": "physics11-1-t1-s1",
+          "topicCode": "1.1.1",
+          "tagSource": "auto",
+          "autoMatchedBy": "chapter-first-topic",
+          "questionType": "short",
+          "layer": 3,
+          "difficulty": "medium",
+          "board": "ALL",
+          "tags": [
+            "2-marks",
+            "olympiad",
+            "pyq"
+          ]
+        },
+        {
+          "id": "comp-phy-5-2025-sq2",
+          "marks": 2,
+          "year": 2025,
+          "question": "Class 11 Physics प्रकाशिकी short question 2",
+          "questionEn": "Class 11 Physics प्रकाशिकी Short Question 2",
+          "answerPoints": [
+            "संक्षिप्त उत्तर बिंदु 1",
+            "संक्षिप्त उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Short answer point 1",
+            "Short answer point 2"
+          ],
+          "topicId": "physics11-1-t1",
+          "subTopicId": "physics11-1-t1-s1",
+          "topicCode": "1.1.1",
+          "tagSource": "auto",
+          "autoMatchedBy": "chapter-first-topic",
+          "questionType": "short",
+          "layer": 3,
+          "difficulty": "medium",
+          "board": "ALL",
+          "tags": [
+            "2-marks",
+            "olympiad",
+            "pyq"
+          ]
+        },
+        {
+          "id": "comp-phy-5-2025-sq3",
+          "marks": 2,
+          "year": 2025,
+          "question": "Class 11 Physics प्रकाशिकी short question 3",
+          "questionEn": "Class 11 Physics प्रकाशिकी Short Question 3",
+          "answerPoints": [
+            "संक्षिप्त उत्तर बिंदु 1",
+            "संक्षिप्त उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Short answer point 1",
+            "Short answer point 2"
+          ],
+          "topicId": "physics11-1-t1",
+          "subTopicId": "physics11-1-t1-s1",
+          "topicCode": "1.1.1",
+          "tagSource": "auto",
+          "autoMatchedBy": "chapter-first-topic",
+          "questionType": "short",
+          "layer": 3,
+          "difficulty": "medium",
+          "board": "ALL",
+          "tags": [
+            "2-marks",
+            "olympiad",
+            "pyq"
+          ]
+        }
+      ],
+      "longQuestions": [
+        {
+          "id": "comp-phy-5-2025-lq1",
+          "marks": 5,
+          "year": 2025,
+          "question": "Class 11 Physics प्रकाशिकी long question 1",
+          "questionEn": "Class 11 Physics प्रकाशिकी Long Question 1",
+          "answerPoints": [
+            "विस्तृत उत्तर बिंदु 1",
+            "विस्तृत उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Long answer point 1",
+            "Long answer point 2"
+          ],
+          "topicId": "physics11-1-t1",
+          "subTopicId": "physics11-1-t1-s1",
+          "topicCode": "1.1.1",
+          "tagSource": "auto",
+          "autoMatchedBy": "chapter-first-topic",
+          "questionType": "long",
+          "layer": 3,
+          "difficulty": "medium",
+          "board": "ALL",
+          "tags": [
+            "5-marks",
+            "olympiad",
+            "pyq"
+          ]
+        },
+        {
+          "id": "comp-phy-5-2025-lq2",
+          "marks": 5,
+          "year": 2025,
+          "question": "Class 11 Physics प्रकाशिकी long question 2",
+          "questionEn": "Class 11 Physics प्रकाशिकी Long Question 2",
+          "answerPoints": [
+            "विस्तृत उत्तर बिंदु 1",
+            "विस्तृत उत्तर बिंदु 2"
+          ],
+          "answerPointsEn": [
+            "Long answer point 1",
+            "Long answer point 2"
+          ],
+          "topicId": "physics11-1-t1",
+          "subTopicId": "physics11-1-t1-s1",
+          "topicCode": "1.1.1",
+          "tagSource": "auto",
+          "autoMatchedBy": "chapter-first-topic",
+          "questionType": "long",
+          "layer": 3,
+          "difficulty": "medium",
+          "board": "ALL",
+          "tags": [
+            "5-marks",
+            "olympiad",
+            "pyq"
+          ]
+        }
+      ],
+      "board": "ALL",
+      "exam": "OLYMPIAD",
+      "tags": [
+        "olympiad",
+        "pyq"
+      ]
+    }
+  ]
+}

@@ -83,6 +83,13 @@
             android:configChanges="orientation|screenSize|keyboardHidden|uiMode" />
 
         <activity
+            android:name="com.abhyasos.prep.CompetitiveExamsActivity"
+            android:exported="false"
+            android:parentActivityName="com.abhyasos.prep.MainActivity"
+            android:windowSoftInputMode="adjustResize"
+            android:configChanges="orientation|screenSize|keyboardHidden|uiMode" />
+
+        <activity
             android:name="com.abhyasos.prep.CrashReportActivity"
             android:exported="false"
             android:process=":crash_report"

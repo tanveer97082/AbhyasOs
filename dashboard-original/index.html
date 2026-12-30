@@ -7,41 +7,78 @@
   <meta http-equiv="Pragma" content="no-cache" />
   <meta http-equiv="Expires" content="0" />
   <title>AbhyasOS — Science &amp; Entrance Portal</title>
-  <!-- DEMO harness: this is the app's original assets/exam_portal.html running
-       unmodified; the only addition is bridge-shim.js (browser stub for the
-       native AndroidBridge) loaded before the original portal loader.
-       Original split-bundle assets are copied in ./portal/ (keep in sync
-       with apps/android/app/src/main/assets/portal/ after each rebuild). -->
+  <!-- DEMO harness shell around the ORIGINAL portal bundle.
+       Mirrors the Android app chrome:
+         • Top bar  (include_main_top_bar.xml)
+         • Bottom navigation — 5 tabs (menu/bottom_nav_menu.xml)
+         • Sign-in / Sign-up gate = the portal's own auth modal, shown before
+           the dashboard when not signed in (isPortalAuthGateRequired).
+       Each tab loads its own host page (portal-host.html for Dashboard,
+       community-demo.html for Community; Notes/Revision/Tests are native
+       Android tabs shown here as placeholders), exactly like the real app's
+       separate WebViews. bridge-shim.js stubs the native AndroidBridge. -->
   <style>
     @layer base, components, state, a11y;
     @layer base {
       html, body { margin: 0; padding: 0; min-height: 100%; background: #09090B; color: #F8FAFC; font-family: system-ui, -apple-system, 'Noto Sans Devanagari', sans-serif; }
-      .portal-boot-msg { display: flex; align-items: center; justify-content: center; min-height: 40vh; font-size: 14px; font-weight: 700; opacity: 0.85; padding: 24px; text-align: center; }
     }
-  </style>
-  <link rel="stylesheet" href="./portal/exam_portal.css" />
-  <style>
-    /* DEMO harness sizing only (portal CSS untouched): the chat embed sizes
-       itself from document flow height, but the wizard backdrop is
-       position:fixed (flow height ~0) and vh units in this host track the
-       small embed, not the expanded view — both clipped the wizard to a
-       sliver. Put the backdrop back into normal flow with natural height
-       so the whole wizard is laid out (and measured) in the page flow. */
-    #app { position: relative; }
+    /* --- App shell (mirrors the Android app's chrome) --- */
+    #app { position: relative; min-height: 100%; display: flex; flex-direction: column; }
     html, body { touch-action: pan-y !important; overscroll-behavior: contain; }
+    .app-shell { display: flex; flex-direction: column; min-height: 100vh; }
+    .app-shell header.topbar {
+      display: flex; align-items: center; justify-content: space-between;
+      height: 56px; padding: 0 10px; background: #0F4C5C; color: #FFFFFF;
+      flex-shrink: 0; z-index: 50;
+    }
+    .topbar-left { display: flex; align-items: center; gap: 8px; }
+    .topbar-title { flex: 1; min-width: 0; font-weight: 900; font-size: 15px; line-height: 1.1; padding-right: 6px; }
+    .topbar-actions { display: flex; align-items: center; gap: 6px; }
+    .topbar-actions .chip {
+      width: 44px; height: 40px; border-radius: 20px; border: 1px solid rgba(255,255,255,.35);
+      background: rgba(255,255,255,.08); color: #fff; font-size: 11.5px; font-weight: 800;
+      display: flex; align-items: center; justify-content: center; line-height: 1.1; cursor: pointer;
+    }
+    .topbar-actions .chip.active { background: rgba(255,255,255,.2); border-color: rgba(255,255,255,.6); }
+    .topbar-btn { background: transparent; border: none; color: #fff; font-size: 22px; cursor: pointer; padding: 0 8px; }
+
+    /* content area: dashboard loads the portal iframe; other tabs are placeholders */
+    .app-content { flex: 1; overflow: auto; position: relative; min-height: 0; }
+    .section { display: none; width: 100%; min-height: 0; }
+    .section.active { display: block; }
+
+    /* portal iframe: fills the dashboard section */
+    .portal-iframe { width: 100%; height: 100%; display: block; border: none; background: #09090B; }
+
+    /* --- Sign-in / Sign-up gate overlay (shown before dashboard when locked) ---
+       The portal's REAL auth modal renders inside the portal iframe, so this
+       overlay only dims the shell nav and offers a "Close / Continue as guest"
+       escape hatch. The actual sign-in / sign-up / OTP UI lives in the portal. */
+    .auth-gate {
+      position: fixed; inset: 0; z-index: 60; background: rgba(2,6,23,.5);
+      display: flex; align-items: center; justify-content: center; padding: 24px 10px;
+      overflow-y: auto;
+    }
+    .auth-gate.hidden { display: none !important; }
+    .auth-gate-panel { width: 100%; max-width: 420px; background: #0B1018; border: 1px solid #1E293B; border-radius: 16px; padding: 22px 18px 26px; box-shadow: 0 20px 60px rgba(0,0,0,.7); }
+    .auth-gate-head { text-align: center; margin-bottom: 14px; }
+    .auth-gate-emblem { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 12px; background: #2563EB; color: #fff; font-size: 20px; font-weight: 900; margin-bottom: 10px; }
+    .auth-gate-title { font-size: 18px; font-weight: 900; color: #F8FAFC; margin: 0 0 4px; line-height: 1.2; }
+    .auth-gate-sub { font-size: 12.5px; color: #94A3B8; margin: 0; line-height: 1.45; }
+    .auth-gate-msg { margin: 10px 0 14px; font-size: 12px; color: #CBD5E1; text-align: center; }
+    .btn { width: 100%; border: none; border-radius: 10px; padding: 10px; font: inherit; font-size: 13.5px; font-weight: 900; cursor: pointer; text-align: center; }
+    .btn-primary { background: #2563EB; color: #fff; }
+    .btn-outline { background: transparent; border: 1px solid #334155; color: #F8FAFC; margin-top: 8px; }
+    .auth-gate-footer { margin-top: 14px; padding-top: 14px; border-top: 1px solid #1E293B; text-align: center; font-size: 12.5px; color: #94A3B8; }
+    .auth-gate-footer .switch { color: #38BDF8; font-weight: 900; cursor: pointer; text-decoration: none; }
+    .auth-gate-footer .switch:hover { text-decoration: underline; }
+
+    /* wizard modal sizing (portal renders into its iframe) */
     .onboarding-backdrop {
-      position: relative !important;
-      top: auto !important; right: auto !important; bottom: auto !important; left: auto !important;
+      position: relative !important; top: auto !important; right: auto !important; bottom: auto !important; left: auto !important;
       min-height: 0 !important; display: block !important; touch-action: pan-y !important;
     }
-    /* Modal is its own scroller: the chat host captures page-level vertical
-       drags for its own list, so tall wizard steps must scroll inside the
-       modal (touch-action keeps the gesture with this scrollable box). */
     .onboarding-modal {
-      /* Fixed px height, NO vh: in this host vh tracks the small embed
-         viewport, which traps the modal at sliver height. A fixed 560px
-         flow height makes the embed size itself to the modal, and the
-         modal scrolls internally when the window is shorter. */
       height: 560px !important; max-height: 560px !important;
       overflow-y: auto !important; margin: 0 auto;
       touch-action: pan-y !important; overscroll-behavior: contain;
@@ -50,11 +87,262 @@
     .onboarding-modal::-webkit-scrollbar, html::-webkit-scrollbar { width: 10px; }
     .onboarding-modal::-webkit-scrollbar-thumb, html::-webkit-scrollbar-thumb { background: #38bdf8; border-radius: 999px; border: 2px solid #0b1220; }
     .onboarding-modal::-webkit-scrollbar-track, html::-webkit-scrollbar-track { background: rgba(148,163,184,.18); border-radius: 999px; }
+
+    /* --- Bottom navigation (same 5 tabs as the Android app) --- */
+    .bottom-nav {
+      position: fixed; left: 0; right: 0; bottom: 0; height: 64px;
+      display: flex; align-items: center; background: #FFFFFF; border-top: 1px solid #E2E8F0;
+      flex-shrink: 0; z-index: 100; padding-bottom: env(safe-area-inset-bottom, 0);
+    }
+    .bottom-nav .nav-item {
+      flex: 1; height: 64px; display: flex; flex-direction: column; align-items: center; justify-content: center;
+      gap: 4px; border: none; background: none; color: #6B7280; font-size: 11px; font-weight: 800;
+      cursor: pointer; position: relative; padding: 0;
+    }
+    .bottom-nav .nav-item.active { color: #0F4C5C; }
+    .bottom-nav .nav-item svg { width: 22px; height: 22px; fill: currentColor; }
+    .bottom-nav .nav-item .label { white-space: nowrap; line-height: 1.05; }
+    .bottom-nav .nav-item .label.hi { font-size: 10px; opacity: .85; margin-top: 1px; }
+
+    /* section placeholder style for non-dashboard native tabs */
+    .section-placeholder { text-align: center; padding-top: 26vh; color: #94A3B8; }
+    .section-placeholder .big { font-size: 40px; margin-bottom: 10px; display: block; }
+    .section-placeholder h2 { font-size: 17px; font-weight: 900; color: #F8FAFC; margin: 0 0 4px; }
+    .section-placeholder p { font-size: 12.5px; margin: 0; }
+
+    /* demo chrome sits above the nav */
+    #demoBridgeBar { top: auto !important; bottom: 72px !important; }
+    .section iframe { height: 100%; width: 100%; display: block; border: none; }
   </style>
 </head>
 <body>
-  <div id="app" class="page-wrap"><div class="portal-boot-msg">Loading AbhyasOS Study Portal...</div></div>
+  <div class="app-shell">
+    <!-- Top bar (mirrors include_main_top_bar.xml) -->
+    <header class="topbar" id="appTopBar">
+      <div class="topbar-left">
+        <button class="topbar-btn" aria-label="Open navigation drawer">☰</button>
+        <div class="topbar-title" id="topBarTitle">Good Morning, Student</div>
+      </div>
+      <div class="topbar-actions">
+        <button class="chip active" title="Target" aria-label="Target badge">🎯 0/3</button>
+        <button class="chip" title="Streak" aria-label="Streak badge">🔥 1d</button>
+        <button class="chip" title="XP" aria-label="XP badge">⭐ 0 XP</button>
+        <button class="chip" title="Leaderboard" aria-label="Leaderboard">🏆</button>
+      </div>
+    </header>
+
+    <div class="app-content">
+      <!-- Sign-in / Sign-up gate overlay (before dashboard until authed/guest) -->
+      <div id="authGate" class="auth-gate">
+        <div class="auth-gate-panel">
+          <div class="auth-gate-head">
+            <div class="auth-gate-emblem">📚</div>
+            <div class="auth-gate-title">AbhyasOS Study Portal</div>
+            <div class="auth-gate-sub">Sign in to sync your progress across devices, or continue as a guest.</div>
+          </div>
+          <div class="auth-gate-msg" id="authGateMsg"></div>
+          <button class="btn btn-primary" id="gateSignIn">✨ Sign in / Create Account</button>
+          <button class="btn btn-outline" id="gateGuest" style="margin-top:8px;">👤 Continue as Guest</button>
+          <div class="auth-gate-footer">
+            <a class="switch" id="gateClose">Skip for now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Dashboard: loads the ORIGINAL portal bundle in its own host page -->
+      <div id="sectionDashboard" class="section section-dashboard active">
+        <iframe class="portal-iframe" id="frameDashboard" src="portal-host.html?mode=dashboard" allow="autoplay"></iframe>
+      </div>
+
+      <!-- Native-section placeholders (in the real app these are separate Android tabs) -->
+      <div id="sectionNotes" class="section section-placeholder">
+        <span class="big">📚</span>
+        <h2>Notes &amp; E-Books</h2>
+        <p>A4 Chapter Notes · NCERT / BSEB E-Books · Subjects landing (native tab)</p>
+      </div>
+      <div id="sectionRevision" class="section section-placeholder">
+        <span class="big">🔁</span>
+        <h2>Revision</h2>
+        <p>Quick revision modes · flashcards · practice sets (native tab)</p>
+      </div>
+      <div id="sectionTests" class="section section-placeholder">
+        <span class="big">📝</span>
+        <h2>Tests &amp; Sets</h2>
+        <p>Live CBT Test Engine · BSEB Model Sets 2018–2026 (native tab)</p>
+      </div>
+      <div id="sectionCommunity" class="section section-placeholder">
+        <span class="big">💬</span>
+        <h2>Community</h2>
+        <p>Community chat · leaderboard · study groups (native tab)</p>
+      </div>
+    </div>
+
+    <!-- Bottom navigation (same 5 tabs as the Android app) -->
+    <nav class="bottom-nav" id="bottomNav">
+      <button class="nav-item active" data-tab="dashboard" aria-label="Dashboard" aria-current="true">
+        <svg viewBox="0 0 24 24"><path d="M3,13h8V3H3v10zM3,21h8v-6H3v6zM13,21h8V11h-8v10zM13,3v6h8V3h-8z" /></svg>
+        <span class="label">Dashboard</span>
+        <span class="label hi">डैशबोर्ड</span>
+      </button>
+      <button class="nav-item" data-tab="notes" aria-label="Notes &amp; E-Books">
+        <svg viewBox="0 0 24 24"><path d="M18,2H6C4.9,2 4,2.9 4,4v16c0,1.1 0.9,2 2,2h12c1.1,0 2,-0.9 2,-2V4C20,2.9 19.1,2 18,2zM8,6h8v2H8V6zM8,10h8v2H8V10zM8,14h5v2H8V14z" /></svg>
+        <span class="label">Notes &amp; E-Books</span>
+        <span class="label hi">नोट्स और ई-बुक्स</span>
+      </button>
+      <button class="nav-item" data-tab="revision" aria-label="Revision">
+        <svg viewBox="0 0 24 24"><path d="M13,2L3,14h7l-1,8 10,-12h-7l1,-8z" /></svg>
+        <span class="label">Revision</span>
+        <span class="label hi">रीविज़न</span>
+      </button>
+      <button class="nav-item" data-tab="tests" aria-label="Tests &amp; Sets">
+        <svg viewBox="0 0 24 24"><path d="M19,3H5C3.9,3 3,3.9 3,5v14c0,1.1 0.9,2 2,2h14c1.1,0 2,-0.9 2,-2V5C21,3.9 20.1,3 19,3zM10,17l-4,-4l1.41,-1.41L10,14.17l6.59,-6.59L18,9L10,17z" /></svg>
+        <span class="label">Tests &amp; Sets</span>
+        <span class="label hi">टेस्ट और सेट्स</span>
+      </button>
+      <button class="nav-item" data-tab="community" aria-label="Community">
+        <svg viewBox="0 0 24 24"><path d="M20,2H4C2.9,2 2,2.9 2,4v18l4,-4h14c1.1,0 2,-0.9 2,-2V4C22,2.9 21.1,2 20,2zM18,14H6v-2h12v2zM18,11H6V9h12v2zM18,8H6V6h12v2z" /></svg>
+        <span class="label">Community</span>
+        <span class="label hi">कम्युनिटी</span>
+      </button>
+    </nav>
+  </div>
+
   <script src="./bridge-shim.js"></script>
-  <script src="./portal/portal_loader.js"></script>
+  <script>
+    (function () {
+      "use strict";
+
+      /* ---------- app shell state ---------- */
+      var sections = {
+        dashboard: "sectionDashboard",
+        notes: "sectionNotes",
+        revision: "sectionRevision",
+        tests: "sectionTests",
+        community: "sectionCommunity"
+      };
+      var sectionEls = {};
+      Object.keys(sections).forEach(function (k) {
+        sectionEls[k] = document.getElementById(sections[k]);
+      });
+
+      var elAuthGate = document.getElementById("authGate");
+      var elAuthGateMsg = document.getElementById("authGateMsg");
+      var gateLocked = false;
+      var gateSignedIn = false;
+      var gateGuest = false;
+
+      function showSection(tab) {
+        Object.keys(sections).forEach(function (k) {
+          var el = sectionEls[k];
+          if (el) el.classList.toggle("active", k === tab);
+        });
+        document.querySelectorAll(".bottom-nav .nav-item").forEach(function (b) {
+          var active = b.getAttribute("data-tab") === tab;
+          b.classList.toggle("active", active);
+          b.setAttribute("aria-current", active ? "true" : "false");
+        });
+        document.getElementById("topBarTitle").textContent = {
+          dashboard: "Good Morning, Student",
+          notes: "Notes & E-Books",
+          revision: "Revision",
+          tests: "Tests & Sets",
+          community: "Community"
+        }[tab];
+        // When dashboard becomes active, ensure its iframe is loaded & visible.
+        if (tab === "dashboard") {
+          var fr = document.getElementById("frameDashboard");
+          if (fr && !fr.src) fr.src = "portal-host.html?mode=dashboard";
+          if (gateLocked) showAuthGate(true);
+        }
+      }
+
+      function setGate(locked, signedIn, guest) {
+        gateLocked = locked;
+        gateSignedIn = signedIn;
+        gateGuest = guest;
+        if (locked && !guest) {
+          elAuthGateMsg.textContent = signedIn
+            ? "Signed in. Opening dashboard…"
+            : "Sign in to sync progress, or continue as a guest.";
+          showAuthGate(true);
+        } else {
+          showAuthGate(false);
+          if (signedIn) {
+            elAuthGateMsg.textContent = "Signed in.";
+            setTimeout(function () { elAuthGateMsg.textContent = ""; }, 900);
+          }
+        }
+      }
+
+      function showAuthGate(show) {
+        if (show) elAuthGate.classList.remove("hidden");
+        else elAuthGate.classList.add("hidden");
+      }
+
+      /* listen for gate changes from the portal iframe (postMessage) */
+      window.addEventListener("message", function (e) {
+        if (!e.data || e.data.source !== "abhyas-demo-harness") return;
+        if (e.data.type === "gate") {
+          setGate(e.data.locked === true, e.data.signedIn === true, e.data.guest === true);
+        }
+      }, false);
+
+      /* gate buttons */
+      document.getElementById("gateSignIn").addEventListener("click", function () {
+        // Hide the shell gate so the portal's REAL sign-in / sign-up modal
+        // (Google, email, create-account, OTP — rendered inside the iframe by
+        // isPortalAuthGateRequired) becomes reachable. Focus the iframe so taps
+        // land on the portal auth form.
+        showAuthGate(false);
+        var fr = document.getElementById("frameDashboard");
+        if (fr && fr.contentWindow) {
+          try { fr.contentWindow.focus(); } catch (_e) {}
+          setTimeout(function () {
+            try { if (typeof fr.contentWindow.refreshDashboard === "function") fr.contentWindow.refreshDashboard(); } catch (_e) {}
+          }, 300);
+        }
+        elAuthGateMsg.textContent = "";
+      });
+      document.getElementById("gateGuest").addEventListener("click", function () {
+        if (window.AndroidBridge && typeof window.AndroidBridge.setGuestModeActive === "function") {
+          window.AndroidBridge.setGuestModeActive(true);
+        }
+        setGate(false, false, true);
+        showAuthGate(false);
+      });
+      document.getElementById("gateClose").addEventListener("click", function () {
+        showAuthGate(false);
+      });
+
+      /* bottom nav switching */
+      document.querySelectorAll(".bottom-nav .nav-item").forEach(function (b) {
+        b.addEventListener("click", function () {
+          if (b.classList.contains("active")) return;
+          var tab = b.getAttribute("data-tab");
+          // Community loads its own host page; others are placeholders for now.
+          if (tab === "community") {
+            sectionEls.community.innerHTML = '<iframe class="portal-iframe" src="community-demo.html"></iframe>';
+          }
+          showSection(tab);
+        });
+      });
+
+      /* ---------- boot ---------- */
+      function boot() {
+        showSection("dashboard");
+        // sync initial gate state from bridge
+        var locked = false, signedIn = false, guest = false;
+        try {
+          var st = JSON.parse(window.AndroidBridge.getGoogleAuthStateJson || "{}");
+          signedIn = !!st.signedIn;
+          guest = !!st.guestMode;
+          locked = st.configured && !signedIn && !guest;
+        } catch (e) {}
+        setGate(locked, signedIn, guest);
+      }
+      if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot);
+      else boot();
+    })();
+  </script>
 </body>
 </html>

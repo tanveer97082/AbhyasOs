@@ -1,0 +1,730 @@
+{
+  "chapterId": 1,
+  "classId": "class11",
+  "subjectId": "physics",
+  "title": "Mechanics PYQ 2025",
+  "titleEn": "",
+  "years": [
+    2025
+  ],
+  "setIds": [
+    "comp-phy-mechanics-2025",
+    "comp-phy-1-2025"
+  ],
+  "mcqs": [
+    {
+      "id": "comp-phy-m-2025-q1",
+      "chapterId": 1,
+      "topicId": "physics-1-t1",
+      "topicCode": "T1",
+      "level": "L2",
+      "difficulty": "medium",
+      "source": "NEET",
+      "year": 2025,
+      "question": "A projectile is fired at an angle of 45° with the horizontal. Neglecting air resistance, the horizontal range is maximum when the angle of projection is:",
+      "questionEn": "A projectile is fired at an angle of 45° with the horizontal. Neglecting air resistance, the horizontal range is maximum when the angle of projection is:",
+      "options": [
+        "30°",
+        "45°",
+        "60°",
+        "90°"
+      ],
+      "optionsEn": [
+        "30°",
+        "45°",
+        "60°",
+        "90°"
+      ],
+      "correctIndex": 1,
+      "explanation": "Range R = u²sin(2θ)/g is maximum when sin(2θ) = 1, i.e. θ = 45°.",
+      "explanationEn": "Range R = u²sin(2θ)/g is maximum when sin(2θ) = 1, i.e. θ = 45°.",
+      "subTopicId": "physics11-1-t1-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 3,
+      "board": "ALL",
+      "tags": [
+        "mcq",
+        "neet",
+        "olympiad",
+        "pyq"
+      ],
+      "classId": "class11"
+    },
+    {
+      "id": "comp-phy-m-2025-q2",
+      "chapterId": 1,
+      "topicId": "physics-1-t2",
+      "topicCode": "T2",
+      "level": "L3",
+      "difficulty": "hard",
+      "source": "JEE Advanced",
+      "year": 2025,
+      "question": "A block of mass m slides down a frictionless incline of angle θ. The acceleration of the block is:",
+      "questionEn": "A block of mass m slides down a frictionless incline of angle θ. The acceleration of the block is:",
+      "options": [
+        "g",
+        "g sin θ",
+        "g cos θ",
+        "g tan θ"
+      ],
+      "optionsEn": [
+        "g",
+        "g sin θ",
+        "g cos θ",
+        "g tan θ"
+      ],
+      "correctIndex": 1,
+      "explanation": "Along the incline, the component of gravity is mg sin θ, so a = g sin θ.",
+      "explanationEn": "Along the incline, the component of gravity is mg sin θ, so a = g sin θ.",
+      "subTopicId": "physics11-1-t2-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 3,
+      "board": "ALL",
+      "tags": [
+        "jee-adv",
+        "mcq",
+        "olympiad",
+        "pyq"
+      ],
+      "classId": "class11"
+    },
+    {
+      "id": "comp-phy-1-2025-q1",
+      "chapterId": 1,
+      "topicId": "physics-1-t1",
+      "topicCode": "T1",
+      "level": "L2",
+      "difficulty": "medium",
+      "source": "NEET PYQ",
+      "year": 2025,
+      "question": "Class 11 Physics यांत्रिकी competitive question 1",
+      "questionEn": "Class 11 Physics यांत्रिकी Competitive Question 1",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 1,
+      "explanation": "यह NEET स्तर का प्रश्न है जो यांत्रिकी विषय पर आधारित है।",
+      "explanationEn": "This is a NEET-level question based on यांत्रिकी.",
+      "subTopicId": "physics11-1-t1-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 3,
+      "board": "ALL",
+      "tags": [
+        "mcq",
+        "neet",
+        "olympiad",
+        "pyq"
+      ],
+      "classId": "class11cbse"
+    },
+    {
+      "id": "comp-phy-1-2025-q2",
+      "chapterId": 2,
+      "topicId": "physics-1-t2",
+      "topicCode": "T2",
+      "level": "L2",
+      "difficulty": "medium",
+      "source": "NEET PYQ",
+      "year": 2025,
+      "question": "Class 11 Physics यांत्रिकी competitive question 2",
+      "questionEn": "Class 11 Physics यांत्रिकी Competitive Question 2",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 2,
+      "explanation": "यह NEET स्तर का प्रश्न है जो यांत्रिकी विषय पर आधारित है।",
+      "explanationEn": "This is a NEET-level question based on यांत्रिकी.",
+      "subTopicId": "physics-1-t2-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 3,
+      "board": "ALL",
+      "tags": [
+        "mcq",
+        "neet",
+        "olympiad",
+        "pyq"
+      ],
+      "classId": "class11cbse"
+    },
+    {
+      "id": "comp-phy-1-2025-q3",
+      "chapterId": 3,
+      "topicId": "physics-1-t3",
+      "topicCode": "T3",
+      "level": "L2",
+      "difficulty": "medium",
+      "source": "NEET PYQ",
+      "year": 2025,
+      "question": "Class 11 Physics यांत्रिकी competitive question 3",
+      "questionEn": "Class 11 Physics यांत्रिकी Competitive Question 3",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 3,
+      "explanation": "यह NEET स्तर का प्रश्न है जो यांत्रिकी विषय पर आधारित है।",
+      "explanationEn": "This is a NEET-level question based on यांत्रिकी.",
+      "subTopicId": "physics-1-t3-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 3,
+      "board": "ALL",
+      "tags": [
+        "mcq",
+        "neet",
+        "olympiad",
+        "pyq"
+      ],
+      "classId": "class11cbse"
+    },
+    {
+      "id": "comp-phy-1-2025-q4",
+      "chapterId": 4,
+      "topicId": "physics-1-t4",
+      "topicCode": "T4",
+      "level": "L2",
+      "difficulty": "medium",
+      "source": "NEET PYQ",
+      "year": 2025,
+      "question": "Class 11 Physics यांत्रिकी competitive question 4",
+      "questionEn": "Class 11 Physics यांत्रिकी Competitive Question 4",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह NEET स्तर का प्रश्न है जो यांत्रिकी विषय पर आधारित है।",
+      "explanationEn": "This is a NEET-level question based on यांत्रिकी.",
+      "subTopicId": "physics-1-t4-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 3,
+      "board": "ALL",
+      "tags": [
+        "mcq",
+        "neet",
+        "olympiad",
+        "pyq"
+      ],
+      "classId": "class11cbse"
+    },
+    {
+      "id": "comp-phy-1-2025-q5",
+      "chapterId": 5,
+      "topicId": "physics-1-t5",
+      "topicCode": "T5",
+      "level": "L2",
+      "difficulty": "medium",
+      "source": "NEET PYQ",
+      "year": 2025,
+      "question": "Class 11 Physics यांत्रिकी competitive question 5",
+      "questionEn": "Class 11 Physics यांत्रिकी Competitive Question 5",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 1,
+      "explanation": "यह NEET स्तर का प्रश्न है जो यांत्रिकी विषय पर आधारित है।",
+      "explanationEn": "This is a NEET-level question based on यांत्रिकी.",
+      "subTopicId": "physics-1-t5-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 3,
+      "board": "ALL",
+      "tags": [
+        "mcq",
+        "neet",
+        "olympiad",
+        "pyq"
+      ],
+      "classId": "class11cbse"
+    },
+    {
+      "id": "comp-phy-1-2025-q6",
+      "chapterId": 6,
+      "topicId": "physics-1-t6",
+      "topicCode": "T6",
+      "level": "L2",
+      "difficulty": "medium",
+      "source": "NEET PYQ",
+      "year": 2025,
+      "question": "Class 11 Physics यांत्रिकी competitive question 6",
+      "questionEn": "Class 11 Physics यांत्रिकी Competitive Question 6",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 2,
+      "explanation": "यह NEET स्तर का प्रश्न है जो यांत्रिकी विषय पर आधारित है।",
+      "explanationEn": "This is a NEET-level question based on यांत्रिकी.",
+      "subTopicId": "physics-1-t6-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 3,
+      "board": "ALL",
+      "tags": [
+        "mcq",
+        "neet",
+        "olympiad",
+        "pyq"
+      ],
+      "classId": "class11cbse"
+    },
+    {
+      "id": "comp-phy-1-2025-q7",
+      "chapterId": 7,
+      "topicId": "physics-1-t7",
+      "topicCode": "T7",
+      "level": "L2",
+      "difficulty": "medium",
+      "source": "NEET PYQ",
+      "year": 2025,
+      "question": "Class 11 Physics यांत्रिकी competitive question 7",
+      "questionEn": "Class 11 Physics यांत्रिकी Competitive Question 7",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 3,
+      "explanation": "यह NEET स्तर का प्रश्न है जो यांत्रिकी विषय पर आधारित है।",
+      "explanationEn": "This is a NEET-level question based on यांत्रिकी.",
+      "subTopicId": "physics-1-t7-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 3,
+      "board": "ALL",
+      "tags": [
+        "mcq",
+        "neet",
+        "olympiad",
+        "pyq"
+      ],
+      "classId": "class11cbse"
+    },
+    {
+      "id": "comp-phy-1-2025-q8",
+      "chapterId": 8,
+      "topicId": "physics-1-t8",
+      "topicCode": "T8",
+      "level": "L2",
+      "difficulty": "medium",
+      "source": "NEET PYQ",
+      "year": 2025,
+      "question": "Class 11 Physics यांत्रिकी competitive question 8",
+      "questionEn": "Class 11 Physics यांत्रिकी Competitive Question 8",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह NEET स्तर का प्रश्न है जो यांत्रिकी विषय पर आधारित है।",
+      "explanationEn": "This is a NEET-level question based on यांत्रिकी.",
+      "subTopicId": "physics-1-t8-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 3,
+      "board": "ALL",
+      "tags": [
+        "mcq",
+        "neet",
+        "olympiad",
+        "pyq"
+      ],
+      "classId": "class11cbse"
+    },
+    {
+      "id": "comp-phy-1-2025-q9",
+      "chapterId": 9,
+      "topicId": "physics-1-t9",
+      "topicCode": "T9",
+      "level": "L2",
+      "difficulty": "medium",
+      "source": "NEET PYQ",
+      "year": 2025,
+      "question": "Class 11 Physics यांत्रिकी competitive question 9",
+      "questionEn": "Class 11 Physics यांत्रिकी Competitive Question 9",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 1,
+      "explanation": "यह NEET स्तर का प्रश्न है जो यांत्रिकी विषय पर आधारित है।",
+      "explanationEn": "This is a NEET-level question based on यांत्रिकी.",
+      "subTopicId": "physics-1-t9-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 3,
+      "board": "ALL",
+      "tags": [
+        "mcq",
+        "neet",
+        "olympiad",
+        "pyq"
+      ],
+      "classId": "class11cbse"
+    },
+    {
+      "id": "comp-phy-1-2025-q10",
+      "chapterId": 10,
+      "topicId": "physics-1-t10",
+      "topicCode": "T10",
+      "level": "L2",
+      "difficulty": "medium",
+      "source": "NEET PYQ",
+      "year": 2025,
+      "question": "Class 11 Physics यांत्रिकी competitive question 10",
+      "questionEn": "Class 11 Physics यांत्रिकी Competitive Question 10",
+      "options": [
+        "विकल्प A",
+        "विकल्प B",
+        "विकल्प C",
+        "विकल्प D"
+      ],
+      "optionsEn": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correctIndex": 2,
+      "explanation": "यह NEET स्तर का प्रश्न है जो यांत्रिकी विषय पर आधारित है।",
+      "explanationEn": "This is a NEET-level question based on यांत्रिकी.",
+      "subTopicId": "physics-1-t10-s1",
+      "tagSource": "auto",
+      "autoMatchedBy": "topic-first-subtopic",
+      "marks": 1,
+      "questionType": "mcq",
+      "layer": 3,
+      "board": "ALL",
+      "tags": [
+        "mcq",
+        "neet",
+        "olympiad",
+        "pyq"
+      ],
+      "classId": "class11cbse"
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "comp-phy-m-2025-sq1",
+      "marks": 2,
+      "year": 2025,
+      "question": "State the work-energy theorem.",
+      "questionEn": "State the work-energy theorem.",
+      "answerPoints": [
+        "Work done by net force equals change in kinetic energy.",
+        "W_net = ΔK = K_f - K_i."
+      ],
+      "answerPointsEn": [
+        "Work done by net force equals change in kinetic energy.",
+        "W_net = ΔK = K_f - K_i."
+      ],
+      "topicId": "physics11-1-t1",
+      "subTopicId": "physics11-1-t1-s1",
+      "topicCode": "1.1.1",
+      "tagSource": "auto",
+      "autoMatchedBy": "chapter-first-topic",
+      "questionType": "short",
+      "layer": 3,
+      "difficulty": "medium",
+      "board": "ALL",
+      "tags": [
+        "2-marks",
+        "olympiad",
+        "pyq"
+      ],
+      "classId": "class11"
+    },
+    {
+      "id": "comp-phy-1-2025-sq1",
+      "marks": 2,
+      "year": 2025,
+      "question": "Class 11 Physics यांत्रिकी short question 1",
+      "questionEn": "Class 11 Physics यांत्रिकी Short Question 1",
+      "answerPoints": [
+        "संक्षिप्त उत्तर बिंदु 1",
+        "संक्षिप्त उत्तर बिंदु 2"
+      ],
+      "answerPointsEn": [
+        "Short answer point 1",
+        "Short answer point 2"
+      ],
+      "topicId": "physics11-1-t1",
+      "subTopicId": "physics11-1-t1-s1",
+      "topicCode": "1.1.1",
+      "tagSource": "auto",
+      "autoMatchedBy": "chapter-first-topic",
+      "questionType": "short",
+      "layer": 3,
+      "difficulty": "medium",
+      "board": "ALL",
+      "tags": [
+        "2-marks",
+        "olympiad",
+        "pyq"
+      ],
+      "classId": "class11cbse"
+    },
+    {
+      "id": "comp-phy-1-2025-sq2",
+      "marks": 2,
+      "year": 2025,
+      "question": "Class 11 Physics यांत्रिकी short question 2",
+      "questionEn": "Class 11 Physics यांत्रिकी Short Question 2",
+      "answerPoints": [
+        "संक्षिप्त उत्तर बिंदु 1",
+        "संक्षिप्त उत्तर बिंदु 2"
+      ],
+      "answerPointsEn": [
+        "Short answer point 1",
+        "Short answer point 2"
+      ],
+      "topicId": "physics11-1-t1",
+      "subTopicId": "physics11-1-t1-s1",
+      "topicCode": "1.1.1",
+      "tagSource": "auto",
+      "autoMatchedBy": "chapter-first-topic",
+      "questionType": "short",
+      "layer": 3,
+      "difficulty": "medium",
+      "board": "ALL",
+      "tags": [
+        "2-marks",
+        "olympiad",
+        "pyq"
+      ],
+      "classId": "class11cbse"
+    },
+    {
+      "id": "comp-phy-1-2025-sq3",
+      "marks": 2,
+      "year": 2025,
+      "question": "Class 11 Physics यांत्रिकी short question 3",
+      "questionEn": "Class 11 Physics यांत्रिकी Short Question 3",
+      "answerPoints": [
+        "संक्षिप्त उत्तर बिंदु 1",
+        "संक्षिप्त उत्तर बिंदु 2"
+      ],
+      "answerPointsEn": [
+        "Short answer point 1",
+        "Short answer point 2"
+      ],
+      "topicId": "physics11-1-t1",
+      "subTopicId": "physics11-1-t1-s1",
+      "topicCode": "1.1.1",
+      "tagSource": "auto",
+      "autoMatchedBy": "chapter-first-topic",
+      "questionType": "short",
+      "layer": 3,
+      "difficulty": "medium",
+      "board": "ALL",
+      "tags": [
+        "2-marks",
+        "olympiad",
+        "pyq"
+      ],
+      "classId": "class11cbse"
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "comp-phy-m-2025-lq1",
+      "marks": 5,
+      "year": 2025,
+      "question": "Derive the expression for the time of flight of a projectile.",
+      "questionEn": "Derive the expression for the time of flight of a projectile.",
+      "answerPoints": [
+        "Vertical component u_y = u sin θ.",
+        "Time to reach max height t = u sin θ / g.",
+        "Total time of flight T = 2u sin θ / g."
+      ],
+      "answerPointsEn": [
+        "Vertical component u_y = u sin θ.",
+        "Time to reach max height t = u sin θ / g.",
+        "Total time of flight T = 2u sin θ / g."
+      ],
+      "topicId": "physics11-1-t1",
+      "subTopicId": "physics11-1-t1-s1",
+      "topicCode": "1.1.1",
+      "tagSource": "auto",
+      "autoMatchedBy": "chapter-first-topic",
+      "questionType": "long",
+      "layer": 3,
+      "difficulty": "medium",
+      "board": "ALL",
+      "tags": [
+        "5-marks",
+        "derivation",
+        "olympiad",
+        "pyq"
+      ],
+      "classId": "class11"
+    },
+    {
+      "id": "comp-phy-1-2025-lq1",
+      "marks": 5,
+      "year": 2025,
+      "question": "Class 11 Physics यांत्रिकी long question 1",
+      "questionEn": "Class 11 Physics यांत्रिकी Long Question 1",
+      "answerPoints": [
+        "विस्तृत उत्तर बिंदु 1",
+        "विस्तृत उत्तर बिंदु 2"
+      ],
+      "answerPointsEn": [
+        "Long answer point 1",
+        "Long answer point 2"
+      ],
+      "topicId": "physics11-1-t1",
+      "subTopicId": "physics11-1-t1-s1",
+      "topicCode": "1.1.1",
+      "tagSource": "auto",
+      "autoMatchedBy": "chapter-first-topic",
+      "questionType": "long",
+      "layer": 3,
+      "difficulty": "medium",
+      "board": "ALL",
+      "tags": [
+        "5-marks",
+        "olympiad",
+        "pyq"
+      ],
+      "classId": "class11cbse"
+    },
+    {
+      "id": "comp-phy-1-2025-lq2",
+      "marks": 5,
+      "year": 2025,
+      "question": "Class 11 Physics यांत्रिकी long question 2",
+      "questionEn": "Class 11 Physics यांत्रिकी Long Question 2",
+      "answerPoints": [
+        "विस्तृत उत्तर बिंदु 1",
+        "विस्तृत उत्तर बिंदु 2"
+      ],
+      "answerPointsEn": [
+        "Long answer point 1",
+        "Long answer point 2"
+      ],
+      "topicId": "physics11-1-t1",
+      "subTopicId": "physics11-1-t1-s1",
+      "topicCode": "1.1.1",
+      "tagSource": "auto",
+      "autoMatchedBy": "chapter-first-topic",
+      "questionType": "long",
+      "layer": 3,
+      "difficulty": "medium",
+      "board": "ALL",
+      "tags": [
+        "5-marks",
+        "olympiad",
+        "pyq"
+      ],
+      "classId": "class11cbse"
+    }
+  ],
+  "meta": {
+    "generatedFrom": "pyq_data/competitive/olympiad_ntse/competitive_pyq_sets.json",
+    "schemaVersion": "2.0.0",
+    "type": "pyq_chapter"
+  }
+}

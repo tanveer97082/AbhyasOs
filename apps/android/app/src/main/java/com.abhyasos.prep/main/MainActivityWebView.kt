@@ -50,19 +50,33 @@ private fun isSafeInlineImageDataUrl(rawUrl: String): Boolean {
 }
 
 // P0-2: the portal's edge-content fetch (portalFetchEdgeJson) must be able
-// to reach the PHP /api/content endpoints, but nothing else remote may
-// load inside the WebView. Narrow allowlist: https subresource (non
-// main-frame) requests to abhyasos.dpdns.org /api/content/* only.
+// to reach the PHP read-only /api/content and v2 study API endpoints, but
+// nothing else remote may load inside the WebView. Narrow allowlist: https
+// subresource (non main-frame) requests to abhyasos.dpdns.org for explicitly
+// listed read-only API paths only (no wildcard).
 // Returning null lets the request proceed; everything else gets the
 // empty 200 stub below. Main-frame navigations stay governed by
 // handleSafeWebViewOverride (external Intent), never in-page loads.
 // Host literal below must match the single config source (docs/ARCHITECTURE-CONTRACT.md).
 private fun isAllowedEdgeContentUrl(rawUrl: String): Boolean {
+    val decoded = runCatching { Uri.decode(rawUrl) }.getOrDefault(rawUrl)
+    if (rawUrl.contains("..") || rawUrl.contains("\\") || rawUrl.contains("\u0000") ||
+        decoded.contains("..") || decoded.contains("\\") || decoded.contains("\u0000")
+    ) {
+        return false
+    }
     val parsed = runCatching { Uri.parse(rawUrl) }.getOrNull() ?: return false
     if (!parsed.scheme.equals("https", ignoreCase = true)) return false
     if (!parsed.host.equals("abhyasos.dpdns.org", ignoreCase = true)) return false
+    if (parsed.port != -1 || !parsed.userInfo.isNullOrEmpty()) return false
     val path = parsed.path ?: return false
-    return path == "/api/content" || path.startsWith("/api/content/")
+    if (path.contains("..") || path.contains("\\")) return false
+    return path == "/api/content" || path.startsWith("/api/content/") ||
+        path == "/api/exams" || path.startsWith("/api/exams/") ||
+        path == "/api/countdowns" ||
+        path == "/api/revision" || path.startsWith("/api/revision/") ||
+        path.startsWith("/api/pyq/") ||
+        path == "/api/meta/tags"
 }
 
 private val ALLOWED_PHP_PORTAL_PATHS = setOf(
@@ -319,18 +333,21 @@ private fun MainActivity.shouldInterceptSafeWebViewRequest(
         return null
     }
     if (request.isForMainFrame != true && isAllowedEdgeContentUrl(rawUrl)) {
-        val reqPath = uri.path.orEmpty().removePrefix("/api/content/").removePrefix("notes_data/")
-        val savedFile = OfflineClassContentManager.resolveSavedContentFile(this, reqPath)
-        if (savedFile != null && savedFile.isFile && savedFile.length() > 2L) {
-            runCatching {
-                return WebResourceResponse(
-                    "application/json",
-                    "utf-8",
-                    200,
-                    "OK",
-                    mapOf("Access-Control-Allow-Origin" to "*", "Cache-Control" to "no-store"),
-                    FileInputStream(savedFile)
-                )
+        val uriPath = uri.path.orEmpty()
+        if (uriPath.startsWith("/api/content/")) {
+            val reqPath = uriPath.removePrefix("/api/content/").removePrefix("notes_data/")
+            val savedFile = OfflineClassContentManager.resolveSavedContentFile(this, reqPath)
+            if (savedFile != null && savedFile.isFile && savedFile.length() > 2L) {
+                runCatching {
+                    return WebResourceResponse(
+                        "application/json",
+                        "utf-8",
+                        200,
+                        "OK",
+                        mapOf("Access-Control-Allow-Origin" to "*", "Cache-Control" to "no-store"),
+                        FileInputStream(savedFile)
+                    )
+                }
             }
         }
         return null

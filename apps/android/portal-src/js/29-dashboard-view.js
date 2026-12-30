@@ -224,16 +224,7 @@
         fn.renderPortalGlobalOverlays();
         return;
       }
-      if (state.portalGuestMode && !(state.portalGoogleAuth && state.portalGoogleAuth.signedIn)) {
-        html += `
-        <section class="portal-guest-banner">
-          <div style="min-width:0;flex:1 1 200px;">
-            <div style="font-size:13px;font-weight:900;color:var(--ink);">👤 ${fn.t("Guest View · Studying Offline", "गेस्ट मोड · ऑफ़लाइन पढ़ाई")}</div>
-            <div style="font-size:11.5px;color:var(--muted);margin-top:2px;">${fn.t("Notes, 13-mode Revision, Practice Tests & Leaderboard preview active. Sign in anytime for cloud vault sync.", "नोट्स, रिवीज़न, टेस्ट व लीडरबोर्ड प्रीव्यू उपलब्ध हैं। क्लाउड सिंक के लिए कभी भी साइन इन करें।")}</div>
-          </div>
-          <button type="button" class="btn btn-primary btn-sm" id="btnGuestBannerSignIn">🔐 ${fn.t("Sign In / Sync", "साइन इन करें")}</button>
-        </section>`;
-      }
+      // Guest Mode banner card removed from the dashboard (all profiles).
       html += fn.renderPortalOemStoreBannerHtml();
       html += fn.renderPortalCommunityBannersHtml();
       html += _sharedRenderCountdownCardHtml({
@@ -252,14 +243,10 @@
         hoursLabel: fn.t("HOURS", "घंटे"),
         minsLabel: fn.t("MINS", "मिनट")
       });
-      if (fn.isPortalFeatureActive("exam_packs") && _sharedGetExamTrackPackById && _sharedRenderExamPackHtml) {
-        const portalExamPack = _sharedGetExamTrackPackById(state.portalExamPackTrackId);
-        if (portalExamPack) {
-          html += _sharedRenderExamPackHtml(portalExamPack, {
-            isEn: state.studyMedium === "en",
-            selectedTrackId: state.portalExamPackTrackId
-          });
-        } else if (state.portalExamPackTrackId === "jee_main_adv" && _sharedRenderJeeOfficialCardHtml) {
+      if (fn.isPortalFeatureActive("exam_packs")) {
+        // Generic Exam Pack card (e.g. Navodaya JNVST) removed from the
+        // dashboard for every track; only JEE/NEET official + dual views remain.
+        if (state.portalExamPackTrackId === "jee_main_adv" && _sharedRenderJeeOfficialCardHtml) {
           html += _sharedRenderJeeOfficialCardHtml(state.portalJeeFeedCache, state.studyMedium === "en", "JEE", { attempts: _sharedLoadAttempts ? _sharedLoadAttempts() : [], completedKeys: Object.keys(completedChaptersMap || {}), examDates: _sharedLoadExamDates ? _sharedLoadExamDates() : {} });
         } else if (state.portalExamPackTrackId === "neet_ug" && _sharedRenderJeeOfficialCardHtml) {
           html += _sharedRenderJeeOfficialCardHtml(state.portalNeetFeedCache, state.studyMedium === "en", "NEET", { attempts: _sharedLoadAttempts ? _sharedLoadAttempts() : [], completedKeys: Object.keys(completedChaptersMap || {}), examDates: _sharedLoadExamDates ? _sharedLoadExamDates() : {} });

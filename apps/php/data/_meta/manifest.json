@@ -1,0 +1,127 @@
+{
+  "schemaVersion": "2.0.0",
+  "layout": "v2",
+  "generatedAt": "2026-12-30T19:30:38.929933+00:00",
+  "migratedAt": "2026-12-30T19:22:10.656198+00:00",
+  "totalJsonFiles": 2559,
+  "totalBytes": 252586442,
+  "indices": {
+    "tagsRegistry": "_meta/tags_registry.json",
+    "pathAliases": "_meta/path_aliases.json",
+    "tagsIndex": "_meta/tags_index.json",
+    "subjectsIndex": "_meta/subjects_index.json",
+    "taxonomyIndex": "_meta/taxonomy/index.json",
+    "revisionIndex": "revision_data/index.json",
+    "under10Index": "pyq_data/under10/index.json",
+    "jnvstIndex": "pyq_data/under10/jnvst/index.json",
+    "olympiadIndex": "pyq_data/competitive/olympiad_ntse/index.json",
+    "modelPapersIndex": "model_papers/index.json",
+    "competitiveExamsIndex": "exam_data/exams/index.json"
+  },
+  "counts": {
+    "movedFiles": 1366,
+    "chapterNotes": 1054,
+    "subjectsIndexPathsUpdated": 1110,
+    "revisionChapters": 1054,
+    "revisionBytes": 15702501,
+    "sourceNotesBytes": 78543536,
+    "neetJeePacks": 12,
+    "modelPapersBseb": 23,
+    "modelPapersCbse": 7,
+    "under10SplitChapters": 12,
+    "jnvstSplitChapters": 10,
+    "olympiadNtseSplitChapters": 5,
+    "prefixAliases": 39,
+    "fileAliases": 44,
+    "competitiveExamsSplit": 26,
+    "competitiveExamsIndexBytes": 18358,
+    "taxonomyUniqueFiles": 75,
+    "taxonomySubjects": 79,
+    "indexedQuestions": 89813,
+    "indexedTags": 19
+  },
+  "datasets": {
+    "chapterNotes": {
+      "files": 1054,
+      "bytes": 73423656,
+      "questions": 23397
+    },
+    "revisionData": {
+      "files": 1054,
+      "bytes": 15832671,
+      "chapters": 1054
+    },
+    "modelPapers": {
+      "files": 30,
+      "bytes": 13249990,
+      "questions": 9860
+    },
+    "practiceBank": {
+      "files": 79,
+      "bytes": 19939475,
+      "questions": 14853
+    },
+    "competitiveBank": {
+      "neet": {
+        "files": 92,
+        "bytes": 47563519
+      },
+      "jee": {
+        "files": 84,
+        "bytes": 43188920
+      },
+      "questions": 39789
+    },
+    "under10Jnvst": {
+      "files": 22,
+      "bytes": 2337865,
+      "questions": 1835
+    },
+    "olympiadNtse": {
+      "files": 5,
+      "bytes": 94820,
+      "questions": 79
+    },
+    "examData": {
+      "files": 35,
+      "bytes": 31484961,
+      "competitiveExams": 26
+    },
+    "taxonomyCache": {
+      "files": 75,
+      "bytes": 1668441,
+      "subjects": 79
+    }
+  },
+  "sharedPaths": {
+    "class11CbseStem": {
+      "subjects": [
+        "physicscb11",
+        "chemistrycb11",
+        "mathematicscb11",
+        "biologycb11"
+      ],
+      "sharedRoot": "notes_data/boards/bseb/class11/",
+      "note": "CBSE Class 11 STEM subjects share identical chapter JSON files with BSEB Class 11 without duplicating bytes on disk. CBSE-specific languages (english, hindi, urdu) live under notes_data/boards/cbse/class11/."
+    }
+  },
+  "retainedLegacy": [
+    "notes_data/_fixtures/old-schema-chapter.json (referenced by scripts/test-contracts.mjs and scripts/migrate-old-schema.mjs)",
+    "pyq_data/under10/under10_pyq_sets.json (legacy API compatibility)",
+    "pyq_data/under10/jnvst/jnvst_pyq_sets.json (legacy API compatibility)",
+    "pyq_data/competitive/olympiad_ntse/competitive_pyq_sets.json (legacy API compatibility)"
+  ],
+  "locations": {
+    "chapterNotes": "notes_data/boards/",
+    "ebooks": "notes_data/ebooks/official_ebooks.json",
+    "revision": "revision_data/boards/",
+    "under10Pyq": "pyq_data/under10/",
+    "jnvstPyq": "pyq_data/under10/jnvst/",
+    "competitiveBank": "pyq_data/competitive/",
+    "olympiadNtsePyq": "pyq_data/competitive/olympiad_ntse/",
+    "practiceBank": "pyq_data/practice_bank/",
+    "modelPapers": "model_papers/",
+    "examData": "exam_data/",
+    "meta": "_meta/"
+  }
+}

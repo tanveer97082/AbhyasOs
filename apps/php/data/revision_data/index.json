@@ -1,0 +1,107 @@
+{
+  "schemaVersion": "2.0.0",
+  "generatedAt": "2026-12-30T19:22:10.604288+00:00",
+  "totalChapters": 1054,
+  "sourceBytes": 78543536,
+  "revisionBytes": 15702501,
+  "compressionRatio": 0.2,
+  "boards": {
+    "bseb": {
+      "class10": {
+        "biology": 6,
+        "chemistry": 5,
+        "english": 22,
+        "hindi": 20,
+        "mathematics": 15,
+        "physics": 4,
+        "sanskrit": 12,
+        "socialscience": 22,
+        "urdu": 12
+      },
+      "class11": {
+        "biology": 19,
+        "chemistry": 9,
+        "economics": 11,
+        "english": 32,
+        "hindi": 27,
+        "history": 8,
+        "mathematics": 14,
+        "physics": 14,
+        "politicalscience": 17,
+        "urdu": 12
+      },
+      "class12": {
+        "biology": 16,
+        "chemistry": 16,
+        "economics": 10,
+        "english": 31,
+        "hindi": 31,
+        "history": 12,
+        "mathematics": 13,
+        "physics": 15,
+        "politicalscience": 14,
+        "urdu": 22
+      },
+      "class6": {
+        "biology": 5,
+        "chemistry": 6,
+        "english": 17,
+        "hindi": 18,
+        "mathematics": 13,
+        "physics": 4,
+        "sanskrit": 15,
+        "socialscience": 14,
+        "urdu": 10
+      },
+      "class7": {
+        "biology": 6,
+        "chemistry": 5,
+        "english": 18,
+        "hindi": 16,
+        "mathematics": 15,
+        "physics": 4,
+        "sanskrit": 12,
+        "socialscience": 25,
+        "urdu": 10
+      },
+      "class8": {
+        "biology": 5,
+        "chemistry": 5,
+        "english": 18,
+        "hindi": 17,
+        "mathematics": 16,
+        "physics": 5,
+        "sanskrit": 12,
+        "socialscience": 24,
+        "urdu": 10
+      },
+      "class9": {
+        "biology": 5,
+        "chemistry": 4,
+        "english": 26,
+        "hindi": 19,
+        "mathematics": 15,
+        "physics": 5,
+        "sanskrit": 12,
+        "socialscience": 20,
+        "urdu": 12
+      }
+    },
+    "cbse": {
+      "class11": {
+        "english": 17,
+        "hindi": 20,
+        "urdu": 18
+      },
+      "class12": {
+        "biology": 13,
+        "chemistry": 12,
+        "english": 15,
+        "hindi": 16,
+        "mathematics": 13,
+        "physics": 13,
+        "urdu": 13
+      }
+    }
+  }
+}

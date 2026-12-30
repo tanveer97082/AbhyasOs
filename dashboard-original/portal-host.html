@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="abhyas-dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=2.0, user-scalable=yes, viewport-fit=cover" />
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+  <meta http-equiv="Pragma" content="no-cache" />
+  <meta http-equiv="Expires" content="0" />
+  <title>AbhyasOS Portal</title>
+  <!-- Bare host for the ORIGINAL portal bundle, embedded as a tab iframe by
+       index.html (the app shell). This mirrors assets/exam_portal.html and adds
+       only bridge-shim.js (browser stub for the native AndroidBridge).
+       Mode is selected with ?mode=dashboard|revision|tests (portal_loader.js). -->
+  <style>
+    @layer base, components, state, a11y;
+    @layer base {
+      html, body { margin: 0; padding: 0; height: 100%; background: #09090B; color: #F8FAFC; font-family: system-ui, -apple-system, 'Noto Sans Devanagari', sans-serif; }
+      .portal-boot-msg { display: flex; align-items: center; justify-content: center; min-height: 40vh; font-size: 14px; font-weight: 700; opacity: 0.85; padding: 24px; text-align: center; }
+    }
+    /* Inside the shell iframe the iframe itself is the viewport, so the portal's
+       own fixed modals/backdrops behave normally. Hide the shim's floating demo
+       chrome (the shell provides navigation + reset). */
+    #demoBridgeBar, #demoVBar { display: none !important; }
+  </style>
+  <link rel="stylesheet" href="./portal/exam_portal.css" />
+</head>
+<body>
+  <div id="app" class="page-wrap"><div class="portal-boot-msg">Loading AbhyasOS Study Portal...</div></div>
+  <script src="./bridge-shim.js"></script>
+  <script src="./portal/portal_loader.js"></script>
+</body>
+</html>

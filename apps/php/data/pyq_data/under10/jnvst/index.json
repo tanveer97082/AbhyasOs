@@ -1,0 +1,162 @@
+{
+  "schemaVersion": "2.0.0",
+  "source": "pyq_data/under10/jnvst/jnvst_pyq_sets.json",
+  "totals": {
+    "files": 10,
+    "mcqs": 1201,
+    "shortQuestions": 301,
+    "longQuestions": 150
+  },
+  "chapters": [
+    {
+      "file": "class6/arithmetic/ch01.json",
+      "classId": "class6",
+      "subjectId": "arithmetic",
+      "chapterId": 1,
+      "years": [
+        2023,
+        2024,
+        2025
+      ],
+      "setCount": 3,
+      "mcqCount": 120,
+      "shortCount": 30,
+      "longCount": 15
+    },
+    {
+      "file": "class6/language-english/ch01.json",
+      "classId": "class6",
+      "subjectId": "language-english",
+      "chapterId": 1,
+      "years": [
+        2023,
+        2024,
+        2025
+      ],
+      "setCount": 3,
+      "mcqCount": 120,
+      "shortCount": 30,
+      "longCount": 15
+    },
+    {
+      "file": "class6/language-hindi/ch01.json",
+      "classId": "class6",
+      "subjectId": "language-hindi",
+      "chapterId": 1,
+      "years": [
+        2023,
+        2024,
+        2025
+      ],
+      "setCount": 3,
+      "mcqCount": 120,
+      "shortCount": 30,
+      "longCount": 15
+    },
+    {
+      "file": "class6/mathematics/ch01.json",
+      "classId": "class6",
+      "subjectId": "mathematics",
+      "chapterId": 1,
+      "years": [
+        2023,
+        2024,
+        2025
+      ],
+      "setCount": 4,
+      "mcqCount": 121,
+      "shortCount": 31,
+      "longCount": 15
+    },
+    {
+      "file": "class6/mental-ability/ch01.json",
+      "classId": "class6",
+      "subjectId": "mental-ability",
+      "chapterId": 1,
+      "years": [
+        2023,
+        2024,
+        2025
+      ],
+      "setCount": 3,
+      "mcqCount": 120,
+      "shortCount": 30,
+      "longCount": 15
+    },
+    {
+      "file": "class9/arithmetic/ch01.json",
+      "classId": "class9",
+      "subjectId": "arithmetic",
+      "chapterId": 1,
+      "years": [
+        2023,
+        2024,
+        2025
+      ],
+      "setCount": 3,
+      "mcqCount": 120,
+      "shortCount": 30,
+      "longCount": 15
+    },
+    {
+      "file": "class9/language-english/ch01.json",
+      "classId": "class9",
+      "subjectId": "language-english",
+      "chapterId": 1,
+      "years": [
+        2023,
+        2024,
+        2025
+      ],
+      "setCount": 3,
+      "mcqCount": 120,
+      "shortCount": 30,
+      "longCount": 15
+    },
+    {
+      "file": "class9/language-hindi/ch01.json",
+      "classId": "class9",
+      "subjectId": "language-hindi",
+      "chapterId": 1,
+      "years": [
+        2023,
+        2024,
+        2025
+      ],
+      "setCount": 3,
+      "mcqCount": 120,
+      "shortCount": 30,
+      "longCount": 15
+    },
+    {
+      "file": "class9/mathematics/ch01.json",
+      "classId": "class9",
+      "subjectId": "mathematics",
+      "chapterId": 1,
+      "years": [
+        2023,
+        2024,
+        2025
+      ],
+      "setCount": 3,
+      "mcqCount": 120,
+      "shortCount": 30,
+      "longCount": 15
+    },
+    {
+      "file": "class9/mental-ability/ch01.json",
+      "classId": "class9",
+      "subjectId": "mental-ability",
+      "chapterId": 1,
+      "years": [
+        2023,
+        2024,
+        2025
+      ],
+      "setCount": 3,
+      "mcqCount": 120,
+      "shortCount": 30,
+      "longCount": 15
+    }
+  ]
+}

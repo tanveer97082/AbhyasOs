@@ -8,6 +8,7 @@
   "use strict";
 
   var FRESH_KEY = "abhyasos_demo_fresh_v1";
+  var DEMO_PROFILE_KEY = "abhyasos_demo_profile_v1";
   var FRESH_KEYS = [
     "bseb_onboarding_done",
     "bseb_onboarding_profile_v1",
@@ -15,12 +16,31 @@
     "bseb_notes_studio_completed_chapters_v1",
     "abhyasos.portalGuestMode.v1"
   ];
+  /* ?wizard=1 (harness "Exact App Wizard" button) wipes the saved demo
+     profile once, so the ORIGINAL onboarding wizard opens exactly like a
+     first app launch. The param is stripped right away so a later manual
+     reload does not wipe a freshly finished wizard. */
+  var forceWizard = false;
+  try { forceWizard = new URLSearchParams(location.search).get("wizard") === "1"; } catch (e) {}
   try {
-    if (!sessionStorage.getItem(FRESH_KEY)) {
-      FRESH_KEYS.forEach(function (k) { try { localStorage.removeItem(k); } catch (e) {} });
+    if (forceWizard) {
+      [DEMO_PROFILE_KEY].concat(FRESH_KEYS).forEach(function (k) { try { localStorage.removeItem(k); } catch (e) {} });
+      sessionStorage.removeItem(FRESH_KEY);
+      try {
+        var cleanUrl = new URL(location.href);
+        cleanUrl.searchParams.delete("wizard");
+        history.replaceState(null, "", cleanUrl.toString());
+      } catch (e) {}
+    } else if (!sessionStorage.getItem(FRESH_KEY)) {
+      /* Keep a harness-saved Class/Subject profile across sessions: only a
+         truly fresh visitor (no demo profile yet) gets the clean slate. */
+      if (!localStorage.getItem(DEMO_PROFILE_KEY)) {
+        FRESH_KEYS.forEach(function (k) { try { localStorage.removeItem(k); } catch (e) {} });
+      }
       sessionStorage.setItem(FRESH_KEY, "1");
     }
   } catch (e) {}
+  window.__abhyasDemoForceWizard = forceWizard;
 
   function loadText(url) {
     try {
@@ -90,6 +110,123 @@
     lastDraft: null
   };
 
+  /* --- stateful demo auth (drives the portal's REAL sign-in/sign-up gate) ---
+     The real app reports Google/email/phone auth through getGoogleAuthStateJson
+     and window.onNativeGoogleAuthResult. In the browser harness we simulate the
+     same protocol so the unmodified portal auth UI (welcome / email / sign-up /
+     OTP / guest) works end to end. The shell (index.html) listens for gate
+     changes via postMessage to show/hide its native-style top bar + bottom nav. */
+  var AUTH_KEY = "abhyasos_demo_auth_state_v1";
+  function freshAuthState() {
+    return {
+      configured: true, signedIn: false, isAdmin: false, role: "student",
+      guestMode: false, uid: "", email: "", displayName: "", provider: "",
+      phoneNumber: "", recentEmail: "", recentName: "", recentProvider: ""
+    };
+  }
+  var authState = freshAuthState();
+  try {
+    var savedAuth = sessionStorage.getItem(AUTH_KEY);
+    if (savedAuth) {
+      var parsedAuth = JSON.parse(savedAuth);
+      if (parsedAuth && typeof parsedAuth === "object") authState = Object.assign(freshAuthState(), parsedAuth);
+    }
+  } catch (e) {}
+  function saveAuthState() { try { sessionStorage.setItem(AUTH_KEY, JSON.stringify(authState)); } catch (e) {} }
+  function notifyGate(active) {
+    try {
+      if (window.parent && window.parent !== window) {
+        window.parent.postMessage({
+          source: "abhyas-demo-harness", type: "gate",
+          locked: active === true, signedIn: !!authState.signedIn, guest: !!authState.guestMode
+        }, "*");
+      }
+    } catch (e) {}
+  }
+  function emitAuthResult(extra) {
+    try {
+      var payload = Object.assign({}, authState, extra || {});
+      if (typeof window.onNativeGoogleAuthResult === "function") {
+        window.onNativeGoogleAuthResult(JSON.stringify(payload));
+      }
+    } catch (e) {}
+  }
+  function demoNameFromEmail(em) {
+    var base = String(em || "").split("@")[0].replace(/[._-]+/g, " ").trim();
+    if (!base) return "Student";
+    return base.replace(/\b\w/g, function (c) { return c.toUpperCase(); });
+  }
+  function simulateSignIn(extra) {
+    authState.signedIn = true;
+    authState.guestMode = false;
+    authState.isAdmin = false;
+    authState.role = "student";
+    Object.assign(authState, extra || {});
+    saveAuthState();
+    setTimeout(function () { emitAuthResult(); notifyGate(false); }, 650);
+  }
+  function simulateSignOut() {
+    authState = freshAuthState();
+    saveAuthState();
+    setTimeout(function () { emitAuthResult({ signedIn: false }); notifyGate(true); }, 300);
+  }
+
+  /* DEMO harness profile: the Class/Subject selection saved by
+     class-subject-harness.js (or persisted below whenever the real wizard
+     finishes and calls applyOnboardingWizardJson). Restoring it here means
+     the ORIGINAL portal boots straight onto the dashboard for that class —
+     the portal reads enabledSubjects/class from this bridge at boot
+     (getEnabledSubjectsJson / getStudentProfileJson), exactly like native.
+     First-ever visit (no saved profile, no wizard profile) seeds the
+     wizard's own Class 10 · BSEB subject set so the dashboard is visible
+     immediately; ?wizard=1 skips seeding so the exact-app wizard opens. */
+  function persistDemoProfile() {
+    try {
+      localStorage.setItem(DEMO_PROFILE_KEY, JSON.stringify({
+        enabledSubjects: store.enabledSubjects,
+        onboardingDone: store.onboardingDone,
+        studentName: store.studentName,
+        studyMedium: store.studyMedium,
+        draft: store.lastDraft || {}
+      }));
+    } catch (e) {}
+  }
+  window.__abhyasDemoPersistProfile = persistDemoProfile;
+  (function restoreOrSeedDemoProfile() {
+    if (window.__abhyasDemoForceWizard) return;
+    try {
+      var saved = JSON.parse(localStorage.getItem(DEMO_PROFILE_KEY) || "null");
+      if (saved && Array.isArray(saved.enabledSubjects) && saved.enabledSubjects.length) {
+        store.enabledSubjects = saved.enabledSubjects.slice();
+        store.onboardingDone = saved.onboardingDone !== false;
+        if (saved.draft && typeof saved.draft === "object") store.lastDraft = saved.draft;
+        if (saved.studentName) store.studentName = String(saved.studentName);
+        if (saved.studyMedium) store.studyMedium = saved.studyMedium === "en" ? "en" : "hi";
+        return;
+      }
+      if (localStorage.getItem("bseb_onboarding_profile_v1")) return;
+      /* Seed = buildPortalObBiharSubjects() for 10th (physics, chemistry,
+         biology, mathematics, socialscience, english + hindi + sanskrit). */
+      store.enabledSubjects = ["physics10", "chemistry10", "biology10", "mathematics10", "socialscience10", "english10", "hindi10", "sanskrit10"];
+      store.onboardingDone = true;
+      store.studentName = "Student";
+      store.lastDraft = {
+        studentName: "Student", classLevel: "10th", board: "BSEB",
+        goalCategory: "board", stream: "pcmb", targetTrackId: "bseb_matric",
+        studentDistrict: "Patna", studentState: "Bihar",
+        studyMedium: "hi", dailyTargetGoal: 10,
+        enabledSubjects: store.enabledSubjects.slice()
+      };
+      localStorage.setItem("bseb_onboarding_profile_v1", JSON.stringify({
+        goalCategory: "board", board: "BSEB", classLevel: "10th", stream: "pcmb",
+        targetTrackId: "bseb_matric", district: "Patna", studentState: "Bihar",
+        comingSoonSubjects: []
+      }));
+      localStorage.setItem("bseb_onboarding_done", "1");
+      persistDemoProfile();
+    } catch (e) {}
+  })();
+
   function resolveCb(cbId, json) {
     try {
       if (cbId && typeof window.__resolveBridgePromise === "function") {
@@ -145,7 +282,7 @@
   var target = {
     /* --- onboarding / profile (setup wizard) --- */
     isOnboardingDone: function () { return store.onboardingDone === true; },
-    setOnboardingDone: function (done) { store.onboardingDone = done === true; },
+    setOnboardingDone: function (done) { store.onboardingDone = done === true; persistDemoProfile(); },
     getStudentName: function () { return store.studentName; },
     getStudentAvatar: function () { return store.studentAvatar || "scholar"; },
     getStudentProfileJson: function () {
@@ -177,23 +314,44 @@
         if (Array.isArray(d.enabledSubjects) && d.enabledSubjects.length) {
           store.enabledSubjects = d.enabledSubjects.slice();
         }
+        /* Persist so a finished wizard's Class/Subjects survive reloads
+           (native SharedPreferences plays this role in the real app). */
+        persistDemoProfile();
       } catch (e) {}
     },
     getDailyTargetGoal: function () { return store.dailyTargetGoal; },
     setDailyTargetGoal: function (goal) { store.dailyTargetGoal = Number(goal) || 10; },
 
-    /* --- auth: guest demo user, so the auth gate stays open and the wizard shows --- */
+    /* --- auth: stateful demo user (Google / email / sign-up / OTP / guest) ---
+       Mirrors native getGoogleAuthStateJson so the portal's real auth gate
+       (isPortalAuthGateRequired) and welcome screen work end to end. */
     getGoogleAuthStateJson: function () {
+      var a = authState;
       return JSON.stringify({
-        configured: false, signedIn: false, isAdmin: false,
-        role: "student", guestMode: true, uid: "", email: "",
-        displayName: "", provider: ""
+        configured: a.configured, signedIn: a.signedIn, isAdmin: a.isAdmin,
+        role: a.role, guestMode: a.guestMode, uid: a.uid, email: a.email,
+        displayName: a.displayName, provider: a.provider,
+        phoneNumber: a.phoneNumber,
+        recentEmail: a.recentEmail, recentName: a.recentName, recentProvider: a.recentProvider
       });
     },
-    requestGoogleSignIn: function () { demoToast("Demo: Google sign-in AndroidBridge se aata hai — yahan guest mode hai"); },
-    requestGoogleSignOut: function () {},
-    setGuestModeActive: function () {},
-    setPreLoginGateActive: function () {},
+    requestGoogleSignIn: function () {
+      simulateSignIn({
+        uid: "demo-uid-google", email: "aarav.kumar@gmail.com",
+        displayName: "Aarav Kumar", provider: "google"
+      });
+      demoToast("Google se sign-in ho gaya.");
+    },
+    requestGoogleSignOut: function () { simulateSignOut(); demoToast("Signed out."); },
+    setGuestModeActive: function (active) {
+      authState.signedIn = false;
+      authState.guestMode = active === true;
+      saveAuthState();
+      notifyGate(!authState.guestMode);
+    },
+    setPreLoginGateActive: function (active) {
+      notifyGate(active === true);
+    },
     triggerAutoGoogleOneTap: function () {},
     dismissRecentLoginHint: function () {},
 
@@ -349,11 +507,8 @@
     toastEl.style.cssText = "position:fixed;bottom:14px;left:50%;transform:translateX(-50%);z-index:999999;background:#082f3a;color:#a5f3fc;border:1px solid #155e75;border-radius:12px;padding:10px 14px;font-size:12.5px;font-weight:700;font-family:system-ui,sans-serif;opacity:0;transition:opacity .25s;max-width:88vw;text-align:center;pointer-events:none";
     document.body.appendChild(toastEl);
     document.getElementById("demoResetWizard").addEventListener("click", function () {
-      try {
-        FRESH_KEYS.forEach(function (k) { localStorage.removeItem(k); });
-        sessionStorage.removeItem(FRESH_KEY);
-      } catch (e) {}
-      location.reload();
+      try { localStorage.removeItem(DEMO_PROFILE_KEY); } catch (e) {}
+      location.href = location.pathname + "?wizard=1" + location.hash;
     });
   }
   /* Touch-scroll fallback for the wizard modal: if the host chat list tries

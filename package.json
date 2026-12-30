@@ -4,6 +4,8 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
+    "dev": "node scripts/dev-server.mjs",
+    "lint": "node --check dashboard-original/bridge-shim.js scripts/dev-server.mjs scripts/dev-server-core.mjs scripts/dev-server.test.mjs",
     "build": "node scripts/build-php-assets.mjs",
     "build:php": "node scripts/build-php-assets.mjs",
     "build:portal": "node scripts/build-portal-assets.mjs",

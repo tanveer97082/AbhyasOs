@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 import { execFileSync } from 'node:child_process';
-import { mkdirSync, readdirSync, readFileSync, statSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readdirSync, readFileSync, statSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -17,6 +17,7 @@ mkdirSync(cssDistDir, { recursive: true });
 
 function assembleModules(subDir, outFile, { wrapIife = false } = {}) {
   const dir = join(jsDir, subDir);
+  if (!existsSync(dir)) return;
   const parts = readdirSync(dir).filter((f) => f.endsWith('.js')).sort();
   if (!parts.length) return;
   const body = parts

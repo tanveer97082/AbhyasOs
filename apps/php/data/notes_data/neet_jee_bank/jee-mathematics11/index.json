@@ -1,0 +1,149 @@
+{
+  "subjectId": "jee-mathematics11",
+  "totalMcqs": 3080,
+  "totalShort": 14,
+  "totalLong": 0,
+  "chapters": [
+    {
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "mcqCount": 220,
+      "shortCount": 0,
+      "longCount": 0,
+      "file": "ch-1.json",
+      "bytes": 476774
+    },
+    {
+      "chapterId": 2,
+      "chapterTitle": "अध्याय 2",
+      "chapterTitleEn": "Chapter 2",
+      "mcqCount": 220,
+      "shortCount": 0,
+      "longCount": 0,
+      "file": "ch-2.json",
+      "bytes": 479896
+    },
+    {
+      "chapterId": 3,
+      "chapterTitle": "अध्याय 3",
+      "chapterTitleEn": "Chapter 3",
+      "mcqCount": 220,
+      "shortCount": 0,
+      "longCount": 0,
+      "file": "ch-3.json",
+      "bytes": 475447
+    },
+    {
+      "chapterId": 4,
+      "chapterTitle": "अध्याय 4",
+      "chapterTitleEn": "Chapter 4",
+      "mcqCount": 220,
+      "shortCount": 0,
+      "longCount": 0,
+      "file": "ch-4.json",
+      "bytes": 467741
+    },
+    {
+      "chapterId": 5,
+      "chapterTitle": "अध्याय 5",
+      "chapterTitleEn": "Chapter 5",
+      "mcqCount": 220,
+      "shortCount": 0,
+      "longCount": 0,
+      "file": "ch-5.json",
+      "bytes": 486435
+    },
+    {
+      "chapterId": 6,
+      "chapterTitle": "अध्याय 6",
+      "chapterTitleEn": "Chapter 6",
+      "mcqCount": 220,
+      "shortCount": 0,
+      "longCount": 0,
+      "file": "ch-6.json",
+      "bytes": 501821
+    },
+    {
+      "chapterId": 7,
+      "chapterTitle": "अध्याय 7",
+      "chapterTitleEn": "Chapter 7",
+      "mcqCount": 220,
+      "shortCount": 0,
+      "longCount": 0,
+      "file": "ch-7.json",
+      "bytes": 487975
+    },
+    {
+      "chapterId": 8,
+      "chapterTitle": "अध्याय 8",
+      "chapterTitleEn": "Chapter 8",
+      "mcqCount": 220,
+      "shortCount": 0,
+      "longCount": 0,
+      "file": "ch-8.json",
+      "bytes": 472825
+    },
+    {
+      "chapterId": 9,
+      "chapterTitle": "अध्याय 9",
+      "chapterTitleEn": "Chapter 9",
+      "mcqCount": 220,
+      "shortCount": 0,
+      "longCount": 0,
+      "file": "ch-9.json",
+      "bytes": 489150
+    },
+    {
+      "chapterId": 10,
+      "chapterTitle": "अध्याय 10",
+      "chapterTitleEn": "Chapter 10",
+      "mcqCount": 220,
+      "shortCount": 0,
+      "longCount": 0,
+      "file": "ch-10.json",
+      "bytes": 514844
+    },
+    {
+      "chapterId": 11,
+      "chapterTitle": "अध्याय 11",
+      "chapterTitleEn": "Chapter 11",
+      "mcqCount": 220,
+      "shortCount": 0,
+      "longCount": 0,
+      "file": "ch-11.json",
+      "bytes": 519723
+    },
+    {
+      "chapterId": 12,
+      "chapterTitle": "अध्याय 12",
+      "chapterTitleEn": "Chapter 12",
+      "mcqCount": 220,
+      "shortCount": 0,
+      "longCount": 0,
+      "file": "ch-12.json",
+      "bytes": 478209
+    },
+    {
+      "chapterId": 13,
+      "chapterTitle": "अध्याय 13",
+      "chapterTitleEn": "Chapter 13",
+      "mcqCount": 220,
+      "shortCount": 0,
+      "longCount": 0,
+      "file": "ch-13.json",
+      "bytes": 480457
+    },
+    {
+      "chapterId": 14,
+      "chapterTitle": "अध्याय 14",
+      "chapterTitleEn": "Chapter 14",
+      "mcqCount": 220,
+      "shortCount": 0,
+      "longCount": 0,
+      "file": "ch-14.json",
+      "bytes": 483994
+    }
+  ],
+  "unassignedFile": "general.json"
+}

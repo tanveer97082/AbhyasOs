@@ -126,17 +126,29 @@ final class FeedsController
                     $id = (string) ($item['id'] ?? '');
                     $hasFull = false;
                     if ($id !== '' && preg_match('/^[A-Za-z0-9_\-]{2,120}$/', $id) === 1) {
-                        $pack = null;
                         if (isset($modelPaperSet[$id])) {
                             $pack = $this->notes->readSafeJson("model_papers/{$id}.json");
+                            if (is_array($pack)) {
+                                $hasFull = (is_array($pack['mcqs'] ?? null) && $pack['mcqs'] !== [])
+                                    || (is_array($pack['questions'] ?? null) && $pack['questions'] !== [])
+                                    || (is_array($pack['shortQuestions'] ?? null) && $pack['shortQuestions'] !== [])
+                                    || (is_array($pack['longQuestions'] ?? null) && $pack['longQuestions'] !== []);
+                            }
                         } elseif (isset($neetJeeSet[$id])) {
-                            $pack = $this->notes->readSafeJson("neet_jee_bank/{$id}.json");
-                        }
-                        if (is_array($pack)) {
-                            $hasFull = (is_array($pack['mcqs'] ?? null) && $pack['mcqs'] !== [])
-                                || (is_array($pack['questions'] ?? null) && $pack['questions'] !== [])
-                                || (is_array($pack['shortQuestions'] ?? null) && $pack['shortQuestions'] !== [])
-                                || (is_array($pack['longQuestions'] ?? null) && $pack['longQuestions'] !== []);
+                            $packIdx = $this->notes->readNeetJeeBankIndex($id);
+                            if (is_array($packIdx)) {
+                                $hasFull = (int) ($packIdx['totalMcqs'] ?? 0) > 0
+                                    || (int) ($packIdx['totalShort'] ?? 0) > 0
+                                    || (int) ($packIdx['totalLong'] ?? 0) > 0;
+                            } else {
+                                $pack = $this->notes->readNeetJeeBankPack($id);
+                                if (is_array($pack)) {
+                                    $hasFull = (is_array($pack['mcqs'] ?? null) && $pack['mcqs'] !== [])
+                                        || (is_array($pack['questions'] ?? null) && $pack['questions'] !== [])
+                                        || (is_array($pack['shortQuestions'] ?? null) && $pack['shortQuestions'] !== [])
+                                        || (is_array($pack['longQuestions'] ?? null) && $pack['longQuestions'] !== []);
+                                }
+                            }
                         }
                     }
                     $item['hasFullQuestions'] = $hasFull;
@@ -188,17 +200,20 @@ final class FeedsController
             Http::error('Invalid paper id.', 422);
         }
 
-        $packPath = $this->notes->resolveSafeFilePath("model_papers/{$rawId}.json")
-            ?? $this->notes->resolveSafeFilePath("neet_jee_bank/{$rawId}.json");
+        $modelPath = $this->notes->resolveSafeFilePath("model_papers/{$rawId}.json");
+        $neetStatFiles = $modelPath === null ? $this->notes->getNeetJeeBankPackStatFiles($rawId) : [];
         $indexPath = $this->notes->resolveSafeFilePath('model_papers/index.json');
-        $statFiles = array_values(array_filter([$packPath, $indexPath]));
+        $statFiles = array_values(array_filter(array_merge(
+            $modelPath !== null ? [$modelPath] : $neetStatFiles,
+            $indexPath !== null ? [$indexPath] : []
+        )));
 
         Http::cachedFileJson($statFiles, function () use ($rawId): array {
             // First look up full pack JSON inside model_papers/ or neet_jee_bank/
             $fullPaper = $this->notes->readSafeJson("model_papers/{$rawId}.json");
             $source = 'model_papers';
             if ($fullPaper === null) {
-                $fullPaper = $this->notes->readSafeJson("neet_jee_bank/{$rawId}.json");
+                $fullPaper = $this->notes->readNeetJeeBankPack($rawId);
                 $source = 'neet_jee_bank';
             }
 

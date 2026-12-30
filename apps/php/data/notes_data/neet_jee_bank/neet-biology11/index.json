@@ -1,0 +1,199 @@
+{
+  "subjectId": "neet-biology11",
+  "totalMcqs": 3097,
+  "totalShort": 19,
+  "totalLong": 0,
+  "chapters": [
+    {
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "mcqCount": 163,
+      "shortCount": 0,
+      "longCount": 0,
+      "file": "ch-1.json",
+      "bytes": 377217
+    },
+    {
+      "chapterId": 2,
+      "chapterTitle": "अध्याय 2",
+      "chapterTitleEn": "Chapter 2",
+      "mcqCount": 163,
+      "shortCount": 0,
+      "longCount": 0,
+      "file": "ch-2.json",
+      "bytes": 411922
+    },
+    {
+      "chapterId": 3,
+      "chapterTitle": "अध्याय 3",
+      "chapterTitleEn": "Chapter 3",
+      "mcqCount": 163,
+      "shortCount": 0,
+      "longCount": 0,
+      "file": "ch-3.json",
+      "bytes": 375001
+    },
+    {
+      "chapterId": 4,
+      "chapterTitle": "अध्याय 4",
+      "chapterTitleEn": "Chapter 4",
+      "mcqCount": 163,
+      "shortCount": 0,
+      "longCount": 0,
+      "file": "ch-4.json",
+      "bytes": 397486
+    },
+    {
+      "chapterId": 5,
+      "chapterTitle": "अध्याय 5",
+      "chapterTitleEn": "Chapter 5",
+      "mcqCount": 163,
+      "shortCount": 0,
+      "longCount": 0,
+      "file": "ch-5.json",
+      "bytes": 380513
+    },
+    {
+      "chapterId": 6,
+      "chapterTitle": "अध्याय 6",
+      "chapterTitleEn": "Chapter 6",
+      "mcqCount": 163,
+      "shortCount": 0,
+      "longCount": 0,
+      "file": "ch-6.json",
+      "bytes": 384031
+    },
+    {
+      "chapterId": 7,
+      "chapterTitle": "अध्याय 7",
+      "chapterTitleEn": "Chapter 7",
+      "mcqCount": 163,
+      "shortCount": 0,
+      "longCount": 0,
+      "file": "ch-7.json",
+      "bytes": 386044
+    },
+    {
+      "chapterId": 8,
+      "chapterTitle": "अध्याय 8",
+      "chapterTitleEn": "Chapter 8",
+      "mcqCount": 163,
+      "shortCount": 0,
+      "longCount": 0,
+      "file": "ch-8.json",
+      "bytes": 390556
+    },
+    {
+      "chapterId": 9,
+      "chapterTitle": "अध्याय 9",
+      "chapterTitleEn": "Chapter 9",
+      "mcqCount": 163,
+      "shortCount": 0,
+      "longCount": 0,
+      "file": "ch-9.json",
+      "bytes": 379351
+    },
+    {
+      "chapterId": 10,
+      "chapterTitle": "अध्याय 10",
+      "chapterTitleEn": "Chapter 10",
+      "mcqCount": 163,
+      "shortCount": 0,
+      "longCount": 0,
+      "file": "ch-10.json",
+      "bytes": 391030
+    },
+    {
+      "chapterId": 11,
+      "chapterTitle": "अध्याय 11",
+      "chapterTitleEn": "Chapter 11",
+      "mcqCount": 163,
+      "shortCount": 0,
+      "longCount": 0,
+      "file": "ch-11.json",
+      "bytes": 410666
+    },
+    {
+      "chapterId": 12,
+      "chapterTitle": "अध्याय 12",
+      "chapterTitleEn": "Chapter 12",
+      "mcqCount": 163,
+      "shortCount": 0,
+      "longCount": 0,
+      "file": "ch-12.json",
+      "bytes": 402081
+    },
+    {
+      "chapterId": 13,
+      "chapterTitle": "अध्याय 13",
+      "chapterTitleEn": "Chapter 13",
+      "mcqCount": 163,
+      "shortCount": 0,
+      "longCount": 0,
+      "file": "ch-13.json",
+      "bytes": 368574
+    },
+    {
+      "chapterId": 14,
+      "chapterTitle": "अध्याय 14",
+      "chapterTitleEn": "Chapter 14",
+      "mcqCount": 163,
+      "shortCount": 0,
+      "longCount": 0,
+      "file": "ch-14.json",
+      "bytes": 386536
+    },
+    {
+      "chapterId": 15,
+      "chapterTitle": "अध्याय 15",
+      "chapterTitleEn": "Chapter 15",
+      "mcqCount": 163,
+      "shortCount": 0,
+      "longCount": 0,
+      "file": "ch-15.json",
+      "bytes": 375717
+    },
+    {
+      "chapterId": 16,
+      "chapterTitle": "अध्याय 16",
+      "chapterTitleEn": "Chapter 16",
+      "mcqCount": 163,
+      "shortCount": 0,
+      "longCount": 0,
+      "file": "ch-16.json",
+      "bytes": 382786
+    },
+    {
+      "chapterId": 17,
+      "chapterTitle": "अध्याय 17",
+      "chapterTitleEn": "Chapter 17",
+      "mcqCount": 163,
+      "shortCount": 0,
+      "longCount": 0,
+      "file": "ch-17.json",
+      "bytes": 373943
+    },
+    {
+      "chapterId": 18,
+      "chapterTitle": "अध्याय 18",
+      "chapterTitleEn": "Chapter 18",
+      "mcqCount": 163,
+      "shortCount": 0,
+      "longCount": 0,
+      "file": "ch-18.json",
+      "bytes": 383660
+    },
+    {
+      "chapterId": 19,
+      "chapterTitle": "अध्याय 19",
+      "chapterTitleEn": "Chapter 19",
+      "mcqCount": 163,
+      "shortCount": 0,
+      "longCount": 0,
+      "file": "ch-19.json",
+      "bytes": 395098
+    }
+  ],
+  "unassignedFile": "general.json"
+}

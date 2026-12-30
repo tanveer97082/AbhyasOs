@@ -160,12 +160,47 @@ if ($missing !== []) {
 // ------------------------------------------------------------------
 foreach (['practice_bank', 'neet_jee_bank'] as $bank) {
     $bankDir = "$notesDataDir/$bank";
-    $count = is_dir($bankDir) ? (int) count(glob("$bankDir/*.json")) : 0;
-    echo "$bank: $count JSON file(s)\n";
-    if ($count === 0) {
-        miss("$bank has no JSON files");
+    $flatFiles = is_dir($bankDir) ? (glob("$bankDir/*.json") ?: []) : [];
+    $splitIndexes = ($bank === 'neet_jee_bank' && is_dir($bankDir))
+        ? (glob("$bankDir/*/index.json") ?: [])
+        : [];
+    $count = count($flatFiles) + count($splitIndexes);
+    if ($bank === 'neet_jee_bank' && count($splitIndexes) > 0) {
+        $chTotal = 0;
+        $badRefs = 0;
+        foreach ($splitIndexes as $idxPath) {
+            $idx = json_decode((string) file_get_contents($idxPath), true);
+            $packDir = dirname($idxPath);
+            if (!is_array($idx) || !is_array($idx['chapters'] ?? null)) {
+                $badRefs++;
+                continue;
+            }
+            foreach ($idx['chapters'] as $ch) {
+                $f = is_array($ch) ? (string) ($ch['file'] ?? '') : '';
+                if ($f === '' || !is_file("$packDir/$f")) {
+                    $badRefs++;
+                } else {
+                    $chTotal++;
+                }
+            }
+            $u = (string) ($idx['unassignedFile'] ?? '');
+            if ($u !== '' && !is_file("$packDir/$u")) {
+                $badRefs++;
+            }
+        }
+        echo "$bank: $count pack(s) (" . count($splitIndexes) . " chapter-split, $chTotal chapter files, " . count($flatFiles) . " flat)\n";
+        if ($badRefs > 0) {
+            miss("$bank has $badRefs invalid/missing chapter file reference(s)");
+        } else {
+            ok("$bank has $count pack(s) with $chTotal verified chapter files");
+        }
     } else {
-        ok("$bank has $count JSON file(s)");
+        echo "$bank: $count JSON file(s)\n";
+        if ($count === 0) {
+            miss("$bank has no JSON files");
+        } else {
+            ok("$bank has $count JSON file(s)");
+        }
     }
 }
 

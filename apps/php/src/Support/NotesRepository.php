@@ -385,10 +385,35 @@ final class NotesRepository
                 if ($cleanTier === 'jee' && str_contains($lowerPack, 'neet') && !str_contains($lowerPack, 'jee')) {
                     continue;
                 }
-                $packData = $this->readJson("neet_jee_bank/{$packId}.json");
-                if (is_array($packData) && is_array($packData['mcqs'] ?? null)) {
-                    foreach ($packData['mcqs'] as $mcq) {
-                        $pushMcq($mcq);
+                if ($chapterIds !== []) {
+                    $loadedAnyChapter = false;
+                    foreach ($chapterIds as $wantedCid) {
+                        $cidInt = (int) $wantedCid;
+                        if ($cidInt <= 0) {
+                            continue;
+                        }
+                        $chData = $this->readNeetJeeBankChapter($packId, $cidInt);
+                        if (is_array($chData) && is_array($chData['mcqs'] ?? null)) {
+                            $loadedAnyChapter = true;
+                            foreach ($chData['mcqs'] as $mcq) {
+                                $pushMcq($mcq, $cidInt);
+                            }
+                        }
+                    }
+                    if (!$loadedAnyChapter && $this->readNeetJeeBankIndex($packId) === null) {
+                        $packData = $this->readNeetJeeBankPack($packId);
+                        if (is_array($packData) && is_array($packData['mcqs'] ?? null)) {
+                            foreach ($packData['mcqs'] as $mcq) {
+                                $pushMcq($mcq);
+                            }
+                        }
+                    }
+                } else {
+                    $packData = $this->readNeetJeeBankPack($packId);
+                    if (is_array($packData) && is_array($packData['mcqs'] ?? null)) {
+                        foreach ($packData['mcqs'] as $mcq) {
+                            $pushMcq($mcq);
+                        }
                     }
                 }
             }
@@ -608,19 +633,150 @@ final class NotesRepository
         if ($dirReal === false || !is_dir($dirReal) || !str_starts_with($dirReal, $baseReal . DIRECTORY_SEPARATOR)) {
             return [];
         }
-        $files = glob($dirReal . DIRECTORY_SEPARATOR . '*.json');
-        if ($files === false) {
-            return [];
-        }
         $ids = [];
-        foreach ($files as $f) {
-            $name = basename($f, '.json');
-            if ($name !== 'index' && preg_match('/^[A-Za-z0-9_\-]+$/', $name) === 1) {
-                $ids[] = $name;
+        $files = glob($dirReal . DIRECTORY_SEPARATOR . '*.json');
+        if ($files !== false) {
+            foreach ($files as $f) {
+                $name = basename($f, '.json');
+                if ($name !== 'index' && preg_match('/^[A-Za-z0-9_\-]+$/', $name) === 1 && is_file($f)) {
+                    $ids[$name] = true;
+                }
             }
         }
-        sort($ids);
-        return $ids;
+        if ($cleanSub === 'neet_jee_bank') {
+            $dirs = glob($dirReal . DIRECTORY_SEPARATOR . '*', GLOB_ONLYDIR);
+            if ($dirs !== false) {
+                foreach ($dirs as $d) {
+                    $name = basename($d);
+                    if (preg_match('/^[A-Za-z0-9_\-]+$/', $name) === 1 && is_file($d . DIRECTORY_SEPARATOR . 'index.json')) {
+                        $ids[$name] = true;
+                    }
+                }
+            }
+        }
+        $out = array_keys($ids);
+        sort($out);
+        return $out;
+    }
+
+    public function readNeetJeeBankIndex(string $packId): ?array
+    {
+        if (preg_match('/^[A-Za-z0-9_\-]+$/', $packId) !== 1) {
+            return null;
+        }
+        return $this->readSafeJson("neet_jee_bank/{$packId}/index.json");
+    }
+
+    public function readNeetJeeBankChapter(string $packId, int $chapterId): ?array
+    {
+        if ($chapterId <= 0 || preg_match('/^[A-Za-z0-9_\-]+$/', $packId) !== 1) {
+            return null;
+        }
+        return $this->readSafeJson("neet_jee_bank/{$packId}/ch-{$chapterId}.json");
+    }
+
+    /**
+     * Returns all file paths backing a neet_jee_bank pack (legacy flat JSON or split dir files)
+     * for cache invalidation / ETag generation.
+     *
+     * @return array<int, string>
+     */
+    public function getNeetJeeBankPackStatFiles(string $packId): array
+    {
+        if (preg_match('/^[A-Za-z0-9_\-]+$/', $packId) !== 1) {
+            return [];
+        }
+        $flat = $this->resolveSafeFilePath("neet_jee_bank/{$packId}.json");
+        if ($flat !== null) {
+            return [$flat];
+        }
+        $idxPath = $this->resolveSafeFilePath("neet_jee_bank/{$packId}/index.json");
+        if ($idxPath === null) {
+            return [];
+        }
+        $paths = [$idxPath];
+        $idx = $this->readSafeJson("neet_jee_bank/{$packId}/index.json");
+        if (is_array($idx)) {
+            foreach ($idx['chapters'] ?? [] as $ch) {
+                $file = is_array($ch) ? (string) ($ch['file'] ?? '') : '';
+                if ($file !== '' && preg_match('/^ch-\d+\.json$/', $file) === 1) {
+                    $p = $this->resolveSafeFilePath("neet_jee_bank/{$packId}/{$file}");
+                    if ($p !== null) {
+                        $paths[] = $p;
+                    }
+                }
+            }
+            $unassigned = (string) ($idx['unassignedFile'] ?? '');
+            if ($unassigned === 'general.json') {
+                $gp = $this->resolveSafeFilePath("neet_jee_bank/{$packId}/general.json");
+                if ($gp !== null) {
+                    $paths[] = $gp;
+                }
+            }
+        }
+        return $paths;
+    }
+
+    /**
+     * Reads a full neet_jee_bank pack, transparently supporting both legacy flat
+     * `neet_jee_bank/{packId}.json` files and chapter-wise split directories.
+     */
+    public function readNeetJeeBankPack(string $packId): ?array
+    {
+        if (preg_match('/^[A-Za-z0-9_\-]+$/', $packId) !== 1) {
+            return null;
+        }
+        $flat = $this->readSafeJson("neet_jee_bank/{$packId}.json");
+        if ($flat !== null) {
+            return $flat;
+        }
+        $idx = $this->readNeetJeeBankIndex($packId);
+        if ($idx === null) {
+            return null;
+        }
+        $mcqs = [];
+        $shortQuestions = [];
+        $longQuestions = [];
+        foreach ($idx['chapters'] ?? [] as $ch) {
+            $file = is_array($ch) ? (string) ($ch['file'] ?? '') : '';
+            if ($file === '' || preg_match('/^ch-\d+\.json$/', $file) !== 1) {
+                continue;
+            }
+            $part = $this->readSafeJson("neet_jee_bank/{$packId}/{$file}");
+            if (!is_array($part)) {
+                continue;
+            }
+            foreach ($part['mcqs'] ?? [] as $m) {
+                $mcqs[] = $m;
+            }
+            foreach ($part['shortQuestions'] ?? [] as $s) {
+                $shortQuestions[] = $s;
+            }
+            foreach ($part['longQuestions'] ?? [] as $l) {
+                $longQuestions[] = $l;
+            }
+        }
+        if ((string) ($idx['unassignedFile'] ?? '') === 'general.json') {
+            $gen = $this->readSafeJson("neet_jee_bank/{$packId}/general.json");
+            if (is_array($gen)) {
+                foreach ($gen['mcqs'] ?? [] as $m) {
+                    $mcqs[] = $m;
+                }
+                foreach ($gen['shortQuestions'] ?? [] as $s) {
+                    $shortQuestions[] = $s;
+                }
+                foreach ($gen['longQuestions'] ?? [] as $l) {
+                    $longQuestions[] = $l;
+                }
+            }
+        }
+        return [
+            'subjectId' => (string) ($idx['subjectId'] ?? $packId),
+            'totalMcqs' => count($mcqs),
+            'mcqs' => $mcqs,
+            'shortQuestions' => $shortQuestions,
+            'longQuestions' => $longQuestions,
+        ];
     }
 
     /**
@@ -744,15 +900,26 @@ final class NotesRepository
         if ($dirReal === false || !is_dir($dirReal) || !str_starts_with($dirReal, $baseReal . DIRECTORY_SEPARATOR)) {
             return [];
         }
-        $files = glob($dirReal . DIRECTORY_SEPARATOR . '*.json');
-        if ($files === false) {
-            return [];
-        }
         $out = [];
-        foreach ($files as $f) {
-            $name = basename($f, '.json');
-            if ($name !== 'index' && preg_match('/^[A-Za-z0-9_\-]+$/', $name) === 1 && is_file($f)) {
-                $out[] = $f;
+        $files = glob($dirReal . DIRECTORY_SEPARATOR . '*.json');
+        if ($files !== false) {
+            foreach ($files as $f) {
+                $name = basename($f, '.json');
+                if ($name !== 'index' && preg_match('/^[A-Za-z0-9_\-]+$/', $name) === 1 && is_file($f)) {
+                    $out[] = $f;
+                }
+            }
+        }
+        if ($cleanSub === 'neet_jee_bank') {
+            $dirs = glob($dirReal . DIRECTORY_SEPARATOR . '*', GLOB_ONLYDIR);
+            if ($dirs !== false) {
+                foreach ($dirs as $d) {
+                    $name = basename($d);
+                    $idxFile = $d . DIRECTORY_SEPARATOR . 'index.json';
+                    if (preg_match('/^[A-Za-z0-9_\-]+$/', $name) === 1 && is_file($idxFile)) {
+                        $out[] = $idxFile;
+                    }
+                }
             }
         }
         sort($out);

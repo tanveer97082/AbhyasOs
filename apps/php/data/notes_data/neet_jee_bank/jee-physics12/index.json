@@ -1,0 +1,158 @@
+{
+  "subjectId": "jee-physics12",
+  "totalMcqs": 3075,
+  "totalShort": 14,
+  "totalLong": 7,
+  "chapters": [
+    {
+      "chapterId": 1,
+      "chapterTitle": "वैद्युत आवेश तथा क्षेत्र",
+      "chapterTitleEn": "Electric Charges and Fields",
+      "mcqCount": 205,
+      "shortCount": 7,
+      "longCount": 3,
+      "file": "ch-1.json",
+      "bytes": 383399
+    },
+    {
+      "chapterId": 2,
+      "chapterTitle": "अध्याय 2",
+      "chapterTitleEn": "Chapter 2",
+      "mcqCount": 205,
+      "shortCount": 5,
+      "longCount": 3,
+      "file": "ch-2.json",
+      "bytes": 441027
+    },
+    {
+      "chapterId": 3,
+      "chapterTitle": "विद्युत धारा",
+      "chapterTitleEn": "Current Electricity",
+      "mcqCount": 205,
+      "shortCount": 0,
+      "longCount": 0,
+      "file": "ch-3.json",
+      "bytes": 385890
+    },
+    {
+      "chapterId": 4,
+      "chapterTitle": "अध्याय 4",
+      "chapterTitleEn": "Chapter 4",
+      "mcqCount": 205,
+      "shortCount": 0,
+      "longCount": 0,
+      "file": "ch-4.json",
+      "bytes": 411822
+    },
+    {
+      "chapterId": 5,
+      "chapterTitle": "अध्याय 5",
+      "chapterTitleEn": "Chapter 5",
+      "mcqCount": 205,
+      "shortCount": 0,
+      "longCount": 0,
+      "file": "ch-5.json",
+      "bytes": 520349
+    },
+    {
+      "chapterId": 6,
+      "chapterTitle": "वैद्युतचुंबकीय प्रेरण",
+      "chapterTitleEn": "Electromagnetic Induction",
+      "mcqCount": 205,
+      "shortCount": 0,
+      "longCount": 0,
+      "file": "ch-6.json",
+      "bytes": 509047
+    },
+    {
+      "chapterId": 7,
+      "chapterTitle": "अध्याय 7",
+      "chapterTitleEn": "Chapter 7",
+      "mcqCount": 205,
+      "shortCount": 1,
+      "longCount": 0,
+      "file": "ch-7.json",
+      "bytes": 442461
+    },
+    {
+      "chapterId": 8,
+      "chapterTitle": "अध्याय 8",
+      "chapterTitleEn": "Chapter 8",
+      "mcqCount": 205,
+      "shortCount": 0,
+      "longCount": 0,
+      "file": "ch-8.json",
+      "bytes": 568274
+    },
+    {
+      "chapterId": 9,
+      "chapterTitle": "किरण प्रकाशिकी एवं प्रकाशिक यंत्र",
+      "chapterTitleEn": "Ray Optics and Optical Instruments",
+      "mcqCount": 205,
+      "shortCount": 0,
+      "longCount": 1,
+      "file": "ch-9.json",
+      "bytes": 393331
+    },
+    {
+      "chapterId": 10,
+      "chapterTitle": "अध्याय 10",
+      "chapterTitleEn": "Chapter 10",
+      "mcqCount": 205,
+      "shortCount": 1,
+      "longCount": 0,
+      "file": "ch-10.json",
+      "bytes": 490960
+    },
+    {
+      "chapterId": 11,
+      "chapterTitle": "विकिरण तथा द्रव्य की द्वैत प्रकृति",
+      "chapterTitleEn": "Dual Nature of Radiation and Matter",
+      "mcqCount": 205,
+      "shortCount": 0,
+      "longCount": 0,
+      "file": "ch-11.json",
+      "bytes": 479863
+    },
+    {
+      "chapterId": 12,
+      "chapterTitle": "अध्याय 12",
+      "chapterTitleEn": "Chapter 12",
+      "mcqCount": 205,
+      "shortCount": 0,
+      "longCount": 0,
+      "file": "ch-12.json",
+      "bytes": 460915
+    },
+    {
+      "chapterId": 13,
+      "chapterTitle": "अध्याय 13",
+      "chapterTitleEn": "Chapter 13",
+      "mcqCount": 205,
+      "shortCount": 0,
+      "longCount": 0,
+      "file": "ch-13.json",
+      "bytes": 415544
+    },
+    {
+      "chapterId": 14,
+      "chapterTitle": "अर्धचालक इलेक्ट्रॉनिकी",
+      "chapterTitleEn": "Semiconductor Electronics",
+      "mcqCount": 205,
+      "shortCount": 0,
+      "longCount": 0,
+      "file": "ch-14.json",
+      "bytes": 397414
+    },
+    {
+      "chapterId": 15,
+      "chapterTitle": "अध्याय 15",
+      "chapterTitleEn": "Chapter 15",
+      "mcqCount": 205,
+      "shortCount": 0,
+      "longCount": 0,
+      "file": "ch-15.json",
+      "bytes": 441935
+    }
+  ]
+}

@@ -219,15 +219,47 @@ final class NotesController
             Http::error('Content file not found.', 404);
         }
 
-        $path = $this->notes->resolveSafeFilePath($rel);
-        if ($path === null) {
-            Http::error('Content file not found.', 404);
-        }
-
         // Public read-only JSON endpoint (no credentials) so WebView appassets origin can fetch directly.
         header('Access-Control-Allow-Origin: *');
         header('Access-Control-Allow-Methods: GET, HEAD, OPTIONS');
         header('Access-Control-Allow-Headers: If-None-Match');
+
+        // Backward-compatible virtual endpoint for chapter-wise split neet_jee_bank packs:
+        // - GET /api/content/neet_jee_bank/{packId}.json?chapter=N -> returns only ch-N.json
+        // - GET /api/content/neet_jee_bank/{packId}.json           -> reassembles full pack
+        $path = $this->notes->resolveSafeFilePath($rel);
+        if ($path === null && preg_match('#^neet_jee_bank/([A-Za-z0-9_\-]+)\.json$#', $rel, $pm) === 1) {
+            $packId = $pm[1];
+            $chapterParam = isset($_GET['chapter']) ? (int) $_GET['chapter'] : 0;
+            if ($chapterParam > 0) {
+                $chPath = $this->notes->resolveSafeFilePath("neet_jee_bank/{$packId}/ch-{$chapterParam}.json");
+                if ($chPath === null) {
+                    Http::error('Content chapter not found.', 404);
+                }
+                Http::cachedFileJson($chPath, static function () use ($chPath): array {
+                    $raw = @file_get_contents($chPath);
+                    $decoded = $raw !== false ? json_decode($raw, true) : null;
+                    if (!is_array($decoded)) {
+                        Http::error('Content file is not valid JSON.', 500);
+                    }
+                    return $decoded;
+                });
+            }
+            $statFiles = $this->notes->getNeetJeeBankPackStatFiles($packId);
+            if ($statFiles === []) {
+                Http::error('Content file not found.', 404);
+            }
+            Http::cachedFileJson($statFiles, function () use ($packId): array {
+                $pack = $this->notes->readNeetJeeBankPack($packId);
+                if (!is_array($pack)) {
+                    Http::error('Content file is not valid JSON.', 500);
+                }
+                return $pack;
+            });
+        }
+        if ($path === null) {
+            Http::error('Content file not found.', 404);
+        }
 
         Http::cachedFileJson($path, static function () use ($path): array {
             $raw = @file_get_contents($path);

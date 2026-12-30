@@ -1,0 +1,168 @@
+{
+  "subjectId": "neet-chemistry12",
+  "totalMcqs": 3782,
+  "totalShort": 14,
+  "totalLong": 7,
+  "chapters": [
+    {
+      "chapterId": 1,
+      "chapterTitle": "अध्याय 1",
+      "chapterTitleEn": "Chapter 1",
+      "mcqCount": 193,
+      "shortCount": 5,
+      "longCount": 3,
+      "file": "ch-1.json",
+      "bytes": 272641
+    },
+    {
+      "chapterId": 2,
+      "chapterTitle": "विलयन",
+      "chapterTitleEn": "Solutions",
+      "mcqCount": 519,
+      "shortCount": 6,
+      "longCount": 3,
+      "file": "ch-2.json",
+      "bytes": 498967
+    },
+    {
+      "chapterId": 3,
+      "chapterTitle": "वैद्युतरसायन",
+      "chapterTitleEn": "Electrochemistry",
+      "mcqCount": 339,
+      "shortCount": 2,
+      "longCount": 1,
+      "file": "ch-3.json",
+      "bytes": 381984
+    },
+    {
+      "chapterId": 4,
+      "chapterTitle": "रासायनिक बलगतिकी",
+      "chapterTitleEn": "Chemical Kinetics",
+      "mcqCount": 415,
+      "shortCount": 0,
+      "longCount": 0,
+      "file": "ch-4.json",
+      "bytes": 438572
+    },
+    {
+      "chapterId": 5,
+      "chapterTitle": "अध्याय 5",
+      "chapterTitleEn": "Chapter 5",
+      "mcqCount": 193,
+      "shortCount": 0,
+      "longCount": 0,
+      "file": "ch-5.json",
+      "bytes": 441825
+    },
+    {
+      "chapterId": 6,
+      "chapterTitle": "अध्याय 6",
+      "chapterTitleEn": "Chapter 6",
+      "mcqCount": 193,
+      "shortCount": 0,
+      "longCount": 0,
+      "file": "ch-6.json",
+      "bytes": 415975
+    },
+    {
+      "chapterId": 7,
+      "chapterTitle": "अध्याय 7",
+      "chapterTitleEn": "Chapter 7",
+      "mcqCount": 193,
+      "shortCount": 0,
+      "longCount": 0,
+      "file": "ch-7.json",
+      "bytes": 384182
+    },
+    {
+      "chapterId": 8,
+      "chapterTitle": "अध्याय 8",
+      "chapterTitleEn": "Chapter 8",
+      "mcqCount": 193,
+      "shortCount": 0,
+      "longCount": 0,
+      "file": "ch-8.json",
+      "bytes": 347762
+    },
+    {
+      "chapterId": 9,
+      "chapterTitle": "उपसहसंयोजन यौगिक",
+      "chapterTitleEn": "Coordination Compounds",
+      "mcqCount": 193,
+      "shortCount": 0,
+      "longCount": 0,
+      "file": "ch-9.json",
+      "bytes": 352549
+    },
+    {
+      "chapterId": 10,
+      "chapterTitle": "अध्याय 10",
+      "chapterTitleEn": "Chapter 10",
+      "mcqCount": 193,
+      "shortCount": 0,
+      "longCount": 0,
+      "file": "ch-10.json",
+      "bytes": 376178
+    },
+    {
+      "chapterId": 11,
+      "chapterTitle": "अध्याय 11",
+      "chapterTitleEn": "Chapter 11",
+      "mcqCount": 193,
+      "shortCount": 0,
+      "longCount": 0,
+      "file": "ch-11.json",
+      "bytes": 385634
+    },
+    {
+      "chapterId": 12,
+      "chapterTitle": "ऐल्डिहाइड, कीटोन एवं कार्बोक्सिलिक अम्ल",
+      "chapterTitleEn": "Aldehydes, Ketones and Carboxylic Acids",
+      "mcqCount": 193,
+      "shortCount": 0,
+      "longCount": 0,
+      "file": "ch-12.json",
+      "bytes": 448459
+    },
+    {
+      "chapterId": 13,
+      "chapterTitle": "अध्याय 13",
+      "chapterTitleEn": "Chapter 13",
+      "mcqCount": 193,
+      "shortCount": 1,
+      "longCount": 0,
+      "file": "ch-13.json",
+      "bytes": 433469
+    },
+    {
+      "chapterId": 14,
+      "chapterTitle": "जैव-अणु",
+      "chapterTitleEn": "Biomolecules",
+      "mcqCount": 193,
+      "shortCount": 0,
+      "longCount": 0,
+      "file": "ch-14.json",
+      "bytes": 404828
+    },
+    {
+      "chapterId": 15,
+      "chapterTitle": "अध्याय 15",
+      "chapterTitleEn": "Chapter 15",
+      "mcqCount": 193,
+      "shortCount": 0,
+      "longCount": 0,
+      "file": "ch-15.json",
+      "bytes": 364793
+    },
+    {
+      "chapterId": 16,
+      "chapterTitle": "अध्याय 16",
+      "chapterTitleEn": "Chapter 16",
+      "mcqCount": 193,
+      "shortCount": 0,
+      "longCount": 0,
+      "file": "ch-16.json",
+      "bytes": 478994
+    }
+  ]
+}

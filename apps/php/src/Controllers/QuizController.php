@@ -194,7 +194,7 @@ final class QuizController
         $fullPaper = $this->notes->readSafeJson("model_papers/{$paperId}.json");
         $fileSource = 'model_paper';
         if ($fullPaper === null) {
-            $fullPaper = $this->notes->readSafeJson("neet_jee_bank/{$paperId}.json");
+            $fullPaper = $this->notes->readNeetJeeBankPack($paperId);
             $fileSource = 'neet_jee_bank';
         }
 
@@ -626,7 +626,7 @@ final class QuizController
         $pool = [];
         if ($paperId !== '' && preg_match('/^[A-Za-z0-9_\-]{2,120}$/', $paperId) === 1) {
             $fullPaper = $this->notes->readSafeJson("model_papers/{$paperId}.json")
-                ?? $this->notes->readSafeJson("neet_jee_bank/{$paperId}.json");
+                ?? $this->notes->readNeetJeeBankPack($paperId);
             if (is_array($fullPaper)) {
                 $rawMcqs = is_array($fullPaper['mcqs'] ?? null)
                     ? $fullPaper['mcqs']

@@ -227,7 +227,7 @@ class Level3ReadinessTest {
         val signInMgrKt = readAppFile("src/main/java/com.abhyasos.prep/GoogleSignInManager.kt")
         val mainActivityKt = readAppFile("src/main/java/com.abhyasos.prep/MainActivity.kt")
         val readerNavKt = readAppFile("src/main/java/com.abhyasos.prep/main/MainActivityReaderNavigation.kt")
-        val portalJs = readAppFile("src/main/assets/portal/exam_portal.js")
+        val portalJs = readAppFile("src/main/assets/portal/portal_core.js")
         assertTrue("AppPreferences must persist guest mode", appPrefsKt.contains("fun isPortalGuestModeActive(") && appPrefsKt.contains("fun setPortalGuestModeActive("))
         assertTrue("GoogleSignInManager.authStateJson must report guestMode", signInMgrKt.contains("put(\"guestMode\""))
         assertTrue("MainActivity.onCreate must restore persisted guest mode", mainActivityKt.contains("AppPreferences.isPortalGuestModeActive(this)"))

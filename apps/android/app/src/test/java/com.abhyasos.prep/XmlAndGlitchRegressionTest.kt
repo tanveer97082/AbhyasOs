@@ -106,14 +106,14 @@ class XmlAndGlitchRegressionTest {
         // so this regression reads the committed fixture JSONs directly and
         // runs the same sanitize pipeline over every chapter body.
         val fixturesRoot = listOf(
-            File("../tests/fixtures/notes_data"),
-            File("tests/fixtures/notes_data"),
-            File("../../tests/fixtures/notes_data"),
-            File("../../../tests/fixtures/notes_data"),
             File("apps/php/data/notes_data"),
             File("../php/data/notes_data"),
             File("../../apps/php/data/notes_data"),
-            File("../../../apps/php/data/notes_data")
+            File("../../../apps/php/data/notes_data"),
+            File("../tests/fixtures/notes_data"),
+            File("tests/fixtures/notes_data"),
+            File("../../tests/fixtures/notes_data"),
+            File("../../../tests/fixtures/notes_data")
         ).firstOrNull { it.isDirectory }
         assertTrue("notes_data fixtures must exist for sanitizer regression", fixturesRoot != null)
         val chapterFiles = fixturesRoot!!.walkTopDown().filter { src ->

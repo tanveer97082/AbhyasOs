@@ -1,0 +1,877 @@
+{
+  "id": 5,
+  "unitId": "bio10-u3",
+  "unitLabel": "इकाई III · पर्यावरण एवं संसाधन प्रबंधन",
+  "unitLabelEn": "Unit III · Environment and Management of Natural Resources",
+  "titleHindi": "हमारा पर्यावरण",
+  "titleEnglish": "Our Environment",
+  "bsebMarksRange": "3–4 अंक (BSEB) · ~5 अंक (CBSE)",
+  "overview": "हमारा पर्यावरण कक्षा 10 जीव विज्ञान की इकाई III का अत्यंत स्कोरिंग अध्याय है। इसमें पारितंत्र (Ecosystem) के जैविक व अजैविक घटक, आहार श्रृंखला व आहार जाल, पोषी स्तर, लिंडमैन का 10% ऊर्जा प्रवाह नियम, जैव-आवर्धन (Biological Magnification), ओज़ोन परत का निर्माण व CFCs द्वारा क्षरण, तथा जैव निम्नीकरणीय व अजैव निम्नीकरणीय कचरे का उचित प्रबंधन का पूर्ण अध्ययन शामिल है।",
+  "overviewEn": "Our Environment is a concise, high-scoring chapter covering ecosystems (biotic and abiotic components), food chains and food webs, trophic levels, the 10% law of energy transfer, biological magnification, ozone layer formation and depletion by CFCs, and biodegradable vs non-biodegradable waste management.",
+  "keyPointGroups": [
+    {
+      "heading": "पारितंत्र, ऊर्जा प्रवाह एवं जैव-आवर्धन",
+      "points": [
+        "पारितंत्र में सभी जैविक घटक (उत्पादक, उपभोक्ता, अपघटक) और अजैविक घटक (ताप, वर्षा, वायु, मृदा, खनिज) परस्पर क्रिया करते हैं। प्राकृतिक: वन, तालाब; कृत्रिम: बगीचा, खेत, एक्वेरियम।",
+        "हरे पौधे सूर्य की लगभग 1% ऊर्जा का ही प्रकाश-संश्लेषण में उपयोग करते हैं। प्रत्येक अगले पोषी स्तर पर केवल 10% ऊर्जा स्थानांतरित होती है (शेष 90% ऊष्मा व जैविक क्रियाओं में व्यय होती है)।",
+        "ऊर्जा का प्रवाह सदैव एकदिशीय (Unidirectional) होता है — सूर्य → उत्पादक → शाकाहारी → मांसाहारी → शीर्ष मांसाहारी। इसीलिए आहार श्रृंखला सामान्यतः 3–4 चरणों तक सीमित होती है।",
+        "जैव-आवर्धन (Biological Magnification): DDT जैसे अजैव निम्नीकरणीय विषैले रसायनों की सांद्रता प्रत्येक अगले पोषी स्तर पर बढ़ती जाती है और शीर्ष पर स्थित मानव में सर्वाधिक होती है।"
+      ]
+    },
+    {
+      "heading": "ओज़ोन परत एवं कचरा प्रबंधन",
+      "points": [
+        "ओज़ोन (O₃) ऑक्सीजन के तीन परमाणुओं से बना अणु है; समतापमंडल (Stratosphere) में यह सूर्य की हानिकारक पराबैंगनी (UV) किरणों को रोककर त्वचा कैंसर व मोतियाबिंद से बचाता है।",
+        "CFCs (क्लोरोफ्लोरोकार्बन — रेफ्रिजरेटर व AC से) ओज़ोन क्षरण के प्रमुख कारण हैं। 1987 में UNEP समझौते (मॉन्ट्रियल प्रोटोकॉल) द्वारा CFC उत्पादन सीमित करने का निर्णय हुआ।",
+        "जैव निम्नीकरणीय कचरा (सब्जी के छिलके, कागज, लकड़ी) सूक्ष्मजीवों (अपघटकों) द्वारा टूट जाता है, जबकि अजैव निम्नीकरणीय (प्लास्टिक, काँच, DDT) लंबे समय तक पर्यावरण में जमा रहता है।"
+      ]
+    }
+  ],
+  "keyPointGroupsEn": [
+    {
+      "heading": "Ecosystem, Energy Flow & Biomagnification",
+      "points": [
+        "An ecosystem integrates biotic components (producers, consumers, decomposers) with abiotic factors (temperature, rainfall, wind, soil, minerals). Natural: forest, pond; artificial: garden, crop field, aquarium.",
+        "Green plants capture only ~1% of incoming solar energy. At each trophic level, only ~10% of energy passes to the next level; 90% is lost as heat and life processes.",
+        "Energy flow is strictly unidirectional (Sun → producers → herbivores → carnivores). Hence food chains rarely exceed 3–4 trophic levels.",
+        "Biological magnification is the progressive accumulation of non-biodegradable toxins (like DDT) up a food chain, reaching maximum concentration in top consumers such as humans."
+      ]
+    },
+    {
+      "heading": "Ozone Layer & Waste Management",
+      "points": [
+        "Ozone (O₃) forms in the stratosphere under UV radiation and shields Earth from harmful UV rays that cause skin cancer and cataracts.",
+        "CFCs (chlorofluorocarbons from refrigerators and ACs) deplete the ozone layer; the 1987 UNEP agreement froze CFC production at 1986 levels.",
+        "Biodegradable wastes (vegetable peels, paper, wood) are broken down by decomposers; non-biodegradable wastes (plastics, glass, DDT) persist and pollute ecosystems."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "पारितंत्र (Ecosystem)",
+      "englishTerm": "Ecosystem",
+      "definition": "किसी क्षेत्र के सभी जीवधारी (जैविक घटक) और अजैविक वातावरण मिलकर जो स्व-संचालित इकाई बनाते हैं, उसे पारितंत्र कहते हैं।"
+    },
+    {
+      "term": "आहार श्रृंखला एवं आहार जाल (Food Chain & Web)",
+      "englishTerm": "Food Chain & Food Web",
+      "definition": "एक जीव का दूसरे जीव को खाने से बना रेखीय ऊर्जा पथ आहार श्रृंखला है; अनेक परस्पर जुड़ी आहार श्रृंखलाओं का जाल आहार जाल कहलाता है।"
+    },
+    {
+      "term": "पोषी स्तर (Trophic Level)",
+      "englishTerm": "Trophic Level",
+      "definition": "आहार श्रृंखला का प्रत्येक चरण या स्तर जहाँ भोजन और ऊर्जा का स्थानांतरण होता है (उत्पादक = प्रथम स्तर)।"
+    },
+    {
+      "term": "10% नियम (Ten Percent Law)",
+      "englishTerm": "10% Law of Energy Transfer",
+      "definition": "एक पोषी स्तर से अगले पोषी स्तर में केवल लगभग 10% कार्बनिक ऊर्जा स्थानांतरित होती है; शेष 90% ऊष्मा आदि के रूप में नष्ट हो जाती है।"
+    },
+    {
+      "term": "जैव-आवर्धन (Biological Magnification)",
+      "englishTerm": "Biological Magnification",
+      "definition": "आहार श्रृंखला के प्रत्येक अगले पोषी स्तर पर DDT जैसे अजैव निम्नीकरणीय विषैले रसायनों की सांद्रता में क्रमिक वृद्धि।"
+    },
+    {
+      "term": "ओज़ोन परत (Ozone Layer)",
+      "englishTerm": "Ozone Layer",
+      "definition": "समतापमंडल में O₃ अणुओं की सुरक्षात्मक परत जो सूर्य की हानिकारक पराबैंगनी (UV) किरणों को पृथ्वी तक पहुँचने से रोकती है।"
+    },
+    {
+      "term": "अपघटक (Decomposers)",
+      "englishTerm": "Decomposers",
+      "definition": "जीवाणु और कवक जो मृत जैव अवशेषों व अपशिष्ट को सरल अकार्बनिक पदार्थों में तोड़कर मिट्टी की उर्वरता लौटाते हैं।"
+    }
+  ],
+  "table": {
+    "title": "जैव निम्नीकरणीय बनाम अजैव निम्नीकरणीय अपशिष्ट",
+    "headers": [
+      "तुलना बिंदु",
+      "जैव निम्नीकरणीय (Biodegradable)",
+      "अजैव निम्नीकरणीय (Non-biodegradable)"
+    ],
+    "rows": [
+      [
+        "अपघटन",
+        "जीवाणु व कवक (एंजाइम) द्वारा सरल पदार्थों में टूट जाते हैं",
+        "सूक्ष्मजीवों द्वारा आसानी से नहीं टूटते"
+      ],
+      [
+        "पर्यावरण प्रभाव",
+        "कम हानिकारक; खाद बनकर पोषक चक्र पूरा करते हैं",
+        "लंबे समय तक जमा होकर प्रदूषण व जैव-आवर्धन फैलाते हैं"
+      ],
+      [
+        "उदाहरण",
+        "सब्जी/फल के छिलके, कागज, सूती कपड़ा, लकड़ी, गोबर",
+        "प्लास्टिक, पॉलीथीन, काँच, DDT, ई-कचरा, एल्युमिनियम डिब्बे"
+      ]
+    ]
+  },
+  "tableEn": {
+    "title": "Biodegradable vs Non-Biodegradable Wastes",
+    "headers": [
+      "Feature",
+      "Biodegradable",
+      "Non-Biodegradable"
+    ],
+    "rows": [
+      [
+        "Breakdown",
+        "Decomposed naturally by microbial enzymes into simple substances",
+        "Cannot be broken down easily by microorganisms"
+      ],
+      [
+        "Environmental Impact",
+        "Minimal harm; recycles nutrients back into soil",
+        "Persists for long periods; causes pollution and biomagnification"
+      ],
+      [
+        "Examples",
+        "Vegetable peels, paper, cotton cloth, wood, dung",
+        "Plastics, polythene, glass, DDT, e-waste, aluminium cans"
+      ]
+    ]
+  },
+  "importantFacts": [
+    "सूर्य के कुल प्रकाश में से स्थलीय हरे पौधे केवल लगभग 1% ऊर्जा ही भोजन (रासायनिक ऊर्जा) में बदल पाते हैं।",
+    "एंजाइम की क्रिया विशिष्ट (Specific) होती है — इसीलिए जो सूक्ष्मजीव कागज/लकड़ी को सड़ा सकते हैं, वे प्लास्टिक को नहीं तोड़ सकते।",
+    "ओज़ोन (O₃) निचले वायुमंडल (क्षोभमंडल) में एक घातक विष है, परंतु ऊपरी समतापमंडल में यह जीवन-रक्षक ढाल का काम करता है।",
+    "संख्यात्मक ट्रिक: यदि उत्पादक स्तर पर 10,000 J ऊर्जा है, तो प्राथमिक उपभोक्ता = 1,000 J, द्वितीयक = 100 J और तृतीयक = 10 J।",
+    "एक्वेरियम (कृत्रिम पारितंत्र) में अपघटकों की कमी के कारण उसकी नियमित सफाई करनी पड़ती है, जबकि प्राकृतिक तालाब स्वतः साफ रहता है।"
+  ],
+  "importantFactsEn": [
+    "Terrestrial green plants capture only about 1% of the sunlight falling on their leaves into food energy.",
+    "Enzymes are specific in action — that is why microbes that digest paper or peels cannot break down plastics.",
+    "Ozone (O₃) is a deadly poison at ground level, yet serves as an essential protective shield in the stratosphere.",
+    "Numerical rule: If producers hold 10,000 J of energy, primary consumers get 1,000 J, secondary 100 J, and tertiary 10 J.",
+    "An aquarium (artificial ecosystem) lacks natural decomposers and therefore needs periodic manual cleaning, unlike a natural pond."
+  ],
+  "fullNotesHtml": "<section><h2>(A) अध्याय अवलोकन एवं अंक भार (Chapter Overview &amp; Weightage)</h2><p><strong>बोर्ड अंक भार:</strong> बिहार बोर्ड (BSEB) में <strong>3–4 अंक</strong> तथा CBSE कक्षा 10 विज्ञान में लगभग <strong>5 अंक</strong>। <strong>कठिनाई स्तर:</strong> सरल (अत्यधिक स्कोरिंग और संख्यात्मक 10% नियम आधारित)।</p><p><strong>पूर्व-अपेक्षित अवधारणाएँ:</strong> प्रकाश-संश्लेषण, स्वपोषी व विषमपोषी पोषण (जैव प्रक्रम), तथा सामान्य पर्यावरण जागरूकता।</p><p><strong>अति-महत्वपूर्ण विषय:</strong> आहार श्रृंखला बनाम आहार जाल, 10% नियम के संख्यात्मक प्रश्न, जैव-आवर्धन, ओज़ोन का बनना व क्षरण (समीकरण सहित), और अपघटकों की भूमिका।</p></section><section><h2>(B) विस्तृत विषय-वार अवधारणा नोट्स (Detailed Topic-Wise Concept Notes)</h2><h3>1. पारितंत्र (Ecosystem) एवं इसके घटक</h3><p>किसी भी क्षेत्र के सभी जीव और उनका भौतिक वातावरण मिलकर एक <strong>पारितंत्र</strong> बनाते हैं। इसके दो प्रकार हैं: <strong>प्राकृतिक पारितंत्र</strong> (वन, तालाब, झील) और <strong>मानव-निर्मित / कृत्रिम पारितंत्र</strong> (बगीचा, खेत, एक्वेरियम)।</p><ul><li><strong>अजैविक घटक (Abiotic):</strong> निर्जीव भौतिक कारक — ताप, वर्षा, वायु, मृदा, खनिज व प्रकाश।</li><li><strong>जैविक घटक (Biotic):</strong> (i) <strong>उत्पादक (Producers):</strong> हरे पौधे एवं कुछ जीवाणु जो प्रकाश-संश्लेषण से भोजन बनाते हैं। (ii) <strong>उपभोक्ता (Consumers):</strong> शाकाहारी (प्राथमिक), मांसाहारी (द्वितीयक/तृतीयक), सर्वाहारी और परजीवी। (iii) <strong>अपघटक (Decomposers):</strong> जीवाणु और कवक जो मृत अवशेषों को सरल अकार्बनिक पदार्थों में तोड़कर मिट्टी में मिला देते हैं (प्राकृतिक सफाईकर्मी)।</li></ul><h3>2. आहार श्रृंखला, पोषी स्तर एवं आहार जाल</h3><p>आहार श्रृंखला का प्रत्येक चरण <strong>पोषी स्तर (Trophic level)</strong> कहलाता है:</p><ul><li><strong>प्रथम पोषी स्तर (T1):</strong> उत्पादक (घास, शैवाल, वृक्ष)।</li><li><strong>द्वितीय पोषी स्तर (T2):</strong> प्राथमिक उपभोक्ता / शाकाहारी (टिड्डा, हिरण, बकरी)।</li><li><strong>तृतीय पोषी स्तर (T3):</strong> द्वितीयक उपभोक्ता / छोटे मांसाहारी (मेंढक, मछली, लोमड़ी)।</li><li><strong>चतुर्थ पोषी स्तर (T4):</strong> तृतीयक उपभोक्ता / शीर्ष मांसाहारी (साँप, बाज, शेर)।</li></ul><p>प्रकृति में भोजन संबंध सीधी रेखा में नहीं, बल्कि शाखाओं के एक जटिल <strong>आहार जाल (Food Web)</strong> के रूप में होते हैं क्योंकि एक जीव अनेक स्रोतों से भोजन लेता है और अनेक जीवों का भोजन बनता है।</p><h3>3. ऊर्जा प्रवाह का 10% नियम एवं विशेषताएँ</h3><ul><li>हरे पौधे पत्तियों पर पड़ने वाली सूर्य ऊर्जा का केवल लगभग <strong>1%</strong> ही रासायनिक ऊर्जा (भोजन) में बदल पाते हैं।</li><li><strong>10% नियम (लिंडमैन नियम):</strong> जब भोजन एक पोषी स्तर से अगले स्तर पर जाता है, तो औसतन केवल <strong>10% ऊर्जा</strong> ही आगे पहुँचती है। शेष 90% ऊष्मा, पाचन, गति और जनन में व्यय हो जाती है।</li><li>इसी कारण <strong>3 या 4 चरणों के बाद</strong> इतनी कम उपयोगी ऊर्जा बचती है कि लंबी आहार श्रृंखला संभव नहीं होती। साथ ही निचले स्तर (उत्पादक) में जीवों की संख्या सर्वाधिक और शीर्ष स्तर में सबसे कम होती है।</li><li><strong>एकदिशीय प्रवाह:</strong> ऊर्जा सदैव <em>सूर्य → उत्पादक → शाकाहारी → मांसाहारी</em> की एक ही दिशा में प्रवाहित होती है; यह वापस सूर्य या पिछले स्तर को नहीं लौट सकती।</li></ul><h3>4. जैव-आवर्धन (Biological Magnification)</h3><p>फसलों को रोगों/कीटों से बचाने हेतु छिड़के गए पीड़कनाशक (जैसे <strong>DDT</strong>) और अन्य विषैले रसायन अजैव निम्नीकरणीय होते हैं। ये वर्षा जल के साथ मिट्टी व जलाशयों में पहुँचते हैं और पौधों/जलीय जीवों द्वारा अवशोषित होकर आहार श्रृंखला में प्रवेश करते हैं। चूँकि ये शरीर में टूट नहीं पाते, इसलिए प्रत्येक अगले पोषी स्तर पर इनकी सांद्रता बढ़ती जाती है। मानव किसी भी आहार श्रृंखला में शीर्ष पर है, इसलिए मानव शरीर (फल, सब्जी, अनाज, मांस आदि के माध्यम से) में इन रसायनों की मात्रा <strong>सर्वाधिक</strong> संचित होती है।</p><h3>5. ओज़ोन परत का निर्माण एवं क्षरण</h3><p>ओज़ोन (<strong>O<sub>3</sub></strong>) ऑक्सीजन के तीन परमाणुओं से बनी गैस है। यद्यपि भूतल पर यह घातक विष है, पर समतापमंडल (Stratosphere) में यह सूर्य से आने वाली घातक <strong>पराबैंगनी (UV) किरणों</strong> को अवशोषित कर हमें त्वचा कैंसर, मोतियाबिंद और प्रतिरक्षा हानि से बचाती है।</p><p><strong>निर्माण समीकरण:</strong> UV किरणों के प्रभाव से ऑक्सीजन अणु टूटते हैं: <code>O<sub>2</sub> --(UV)--&gt; O + O</code> फिर स्वतंत्र ऑक्सीजन परमाणु जुड़ते हैं: <code>O + O<sub>2</sub> --&gt; O<sub>3</sub> (ओज़ोन)</code>।</p><p><strong>क्षरण का कारण:</strong> 1980 के दशक से <strong>CFCs (क्लोरोफ्लोरोकार्बन)</strong> जैसे संश्लेषित रसायनों (जो रेफ्रिजरेटर, AC और अग्निशामकों में प्रयुक्त होते थे) के कारण ओज़ोन परत तेजी से पतली होने लगी। <strong>1987</strong> में संयुक्त राष्ट्र पर्यावरण कार्यक्रम (<strong>UNEP</strong>) ने सर्वसम्मति से निर्णय लिया कि सभी देश CFC उत्पादन को 1986 के स्तर पर सीमित रखेंगे।</p><h3>6. कचरे का निपटान एवं एंजाइम की विशिष्टता</h3><p>एंजाइम अपनी क्रिया में विशिष्ट होते हैं — किसी एक विशेष पदार्थ को तोड़ने हेतु विशिष्ट एंजाइम चाहिए। इसीलिए प्राकृतिक अपघटक (जीवाणु/कवक) सब्जी के छिलके, कागज और सूती कपड़े को सड़ा देते हैं (<strong>जैव निम्नीकरणीय</strong>), किंतु प्लास्टिक या पॉलीथीन को नहीं तोड़ सकते (<strong>अजैव निम्नीकरणीय</strong>)। प्लास्टिक कप के स्थान पर कागज/कुल्हड़/पुनः प्रयोज्य स्टील ग्लास, कचरा पृथक्करण (गीला बनाम सूखा कूड़ा), कम्पोस्टिंग और 3R (Reduce, Reuse, Recycle) पर्यावरण रक्षा के व्यावहारिक उपाय हैं।</p></section><section><h2>(C) सूत्र, समीकरण एवं त्वरित पुनरावृत्ति तालिकाएँ (Formulas &amp; Tables)</h2><p><strong>मुख्य सूत्र (10% नियम):</strong> <code>अगले स्तर की ऊर्जा = पिछले स्तर की ऊर्जा × (10 / 100) = 0.1 × E</code></p><p><strong>ओज़ोन निर्माण समीकरण:</strong> <code>O<sub>2</sub> --(UV)--&gt; O + O</code> &nbsp;|&nbsp; <code>O + O<sub>2</sub> --&gt; O<sub>3</sub></code></p><table><thead><tr><th>पोषी स्तर</th><th>श्रेणी</th><th>उदाहरण (घास स्थल)</th><th>10% नियम से ऊर्जा</th></tr></thead><tbody><tr><td>T1 (प्रथम)</td><td>उत्पादक</td><td>हरी घास</td><td>10,000 J (सूर्य से ~1% अवशोषित)</td></tr><tr><td>T2 (द्वितीय)</td><td>प्राथमिक उपभोक्ता</td><td>टिड्डा</td><td>1,000 J</td></tr><tr><td>T3 (तृतीय)</td><td>द्वितीयक उपभोक्ता</td><td>मेंढक</td><td>100 J</td></tr><tr><td>T4 (चतुर्थ)</td><td>तृतीयक उपभोक्ता</td><td>साँप / बाज</td><td>10 J</td></tr></tbody></table><table><thead><tr><th>गुण</th><th>आहार श्रृंखला (Food Chain)</th><th>आहार जाल (Food Web)</th></tr></thead><tbody><tr><td>संरचना</td><td>सरल एवं एकल रेखीय पथ</td><td>अनेक जुड़ी श्रृंखलाओं का जटिल जाल</td></tr><tr><td>भोजन विकल्प</td><td>एक जीव के लिए एक ही भोजन स्रोत</td><td>एक जीव के लिए अनेक वैकल्पिक स्रोत</td></tr><tr><td>स्थिरता</td><td>कम स्थिर (एक कड़ी हटने से पूरा तंत्र प्रभावित)</td><td>अधिक स्थिर पारितंत्र</td></tr></tbody></table></section><section><h2>(D) पाठ-आधारित आरेख एवं फ्लोचार्ट (Text-Based Diagrams &amp; Flowcharts)</h2><pre>1. ऊर्जा का 10% प्रवाह (UNIDIRECTIONAL ENERGY FLOW):\n\n   [सूर्य का प्रकाश: 10,00,000 J]\n                 |\n            (केवल ~1%)\n                 v\n   [T1 उत्पादक: हरी घास]        ===&gt; 10,000 J\n                 |\n         (10% आगे | 90% ऊष्मा व्यय)\n                 v\n   [T2 शाकाहारी: टिड्डा]        ===&gt;  1,000 J\n                 |\n         (10% आगे | 90% ऊष्मा व्यय)\n                 v\n   [T3 मांसाहारी: मेंढक]        ===&gt;    100 J\n                 |\n         (10% आगे | 90% ऊष्मा व्यय)\n                 v\n   [T4 शीर्ष मांसाहारी: साँप]   ===&gt;     10 J\n\n2. जैव-आवर्धन (TOXIN CONCENTRATION INCREASES UPWARD):\n\n   जल (0.0001 ppm) --&gt; शैवाल --&gt; छोटी मछली --&gt; बड़ी मछली --&gt; मानव (सर्वाधिक ppm)</pre></section><section><h2>(E) व्यापक प्रश्न बैंक (Comprehensive Question Bank)</h2><p>इस अध्याय के नीचे संलग्न संरचित प्रश्न बैंक में पूर्ण हल सहित शामिल हैं: <strong>20 बहुविकल्पीय प्रश्न (MCQ)</strong> (8 सरल, 7 मध्यम, 5 कठिन जिनमें 2 अभिकथन-कारण प्रश्न शामिल हैं), <strong>10 अति-लघु उत्तरीय (2-अंक)</strong> प्रश्न, <strong>8 लघु उत्तरीय (3-अंक)</strong> चरण-दर-चरण हल सहित प्रश्न, तथा <strong>5 दीर्घ उत्तरीय (5-अंक)</strong> बोर्ड-पैटर्न प्रश्न।</p></section><section><h2>(F) सामान्य गलतियाँ एवं परीक्षक के जाल (Common Mistakes &amp; Examiner Traps)</h2><ol><li><strong>सूर्य से पौधों तक 10% नियम लगाना:</strong> गलती! सूर्य से हरे पौधे केवल <strong>~1%</strong> ऊर्जा लेते हैं; 10% नियम T1 (पौधे) से T2, T3, T4 के बीच लगता है।</li><li><strong>ऊर्जा प्रवाह को चक्रीय लिखना:</strong> पोषक तत्व (खनिज) चक्रीय होते हैं, पर <em>ऊर्जा का प्रवाह सदैव एकदिशीय</em> होता है।</li><li><strong>अपघटकों को 'उपभोक्ता' की तरह हल्के में लेना:</strong> यदि अपघटक हटा दिए जाएँ तो मृत शरीरों का ढेर लग जाएगा और मिट्टी की उर्वरता समाप्त हो जाएगी।</li><li><strong>जैव-आवर्धन में सांद्रता की दिशा उलटना:</strong> DDT की सांद्रता उत्पादक में सबसे <em>कम</em> और शीर्ष उपभोक्ता (मानव) में सबसे <em>अधिक</em> होती है (ऊर्जा के ठीक विपरीत!)।</li><li><strong>ओज़ोन (O₃) और ऑक्सीजन (O₂) का सूत्र मिलाना:</strong> ओज़ोन का सूत्र <em>O<sub>3</sub></em> है और इसके क्षरण का मुख्य रसायन <em>CFCs</em> है।</li><li><strong>जलीय पारितंत्र की ऊर्जा में 10,000 J को 10% कम कर 9,000 J लिखना:</strong> 10% 'आगे जाता' है, 'घटता' नहीं — 10,000 का 10% = <em>1,000 J</em>।</li></ol></section><section><h2>(G) सक्रिय पुनरावृत्ति एवं स्व-जाँच चेकलिस्ट (Active Recall &amp; Self-Check)</h2><ol><li><strong>हरे पौधे सूर्य की लगभग कितनी ऊर्जा को भोजन ऊर्जा में बदलते हैं?</strong> — लगभग 1%।</li><li><strong>यदि मेंढक (T3) के पास 100 J ऊर्जा है, तो घास (T1) के पास कितनी होगी?</strong> — 10,000 J।</li><li><strong>पारितंत्र में ऊर्जा प्रवाह की दिशा कैसी होती है?</strong> — एकदिशीय (Unidirectional)।</li><li><strong>ओज़ोन परत पृथ्वी को सूर्य की किस हानिकारक किरण से बचाती है?</strong> — पराबैंगनी (UV) किरणें।</li><li><strong>ओज़ोन क्षरण का प्रमुख मानव-निर्मित रसायन कौन-सा है?</strong> — क्लोरोफ्लोरोकार्बन (CFCs)।</li><li><strong>UNEP का CFC नियंत्रण समझौता किस वर्ष हुआ था?</strong> — 1987।</li><li><strong>DDT की सांद्रता आहार श्रृंखला के किस स्तर पर सर्वाधिक होगी?</strong> — शीर्ष उपभोक्ता (जैसे मानव)।</li><li><strong>किन्हीं दो कृत्रिम पारितंत्रों के नाम लिखिए।</strong> — बगीचा, खेत और एक्वेरियम।</li></ol></section>",
+  "fullNotesHtmlEn": "<section><h2>(A) Chapter Overview &amp; Weightage</h2><p><strong>Board Exam Weightage:</strong> <strong>3–4 marks</strong> in Bihar Board (BSEB) and approximately <strong>5 marks</strong> in CBSE Class 10 Science. <strong>Difficulty Level:</strong> Easy (very high-scoring, with predictable 10% law numericals).</p><p><strong>Prerequisites:</strong> Photosynthesis, autotrophic vs heterotrophic nutrition (Life Processes), and basic environmental awareness.</p><p><strong>High-Yield Topics:</strong> Food chains vs food webs, 10% law energy calculations, biological magnification, ozone formation/depletion equations (CFCs), and role of decomposers.</p></section><section><h2>(B) Detailed Topic-Wise Concept Notes</h2><h3>1. Ecosystem and Its Components</h3><p>All living organisms in an area interacting with their non-living environment form an <strong>ecosystem</strong>. Natural ecosystems include forests, ponds, and lakes; artificial (man-made) ecosystems include gardens, crop fields, and aquariums.</p><ul><li><strong>Abiotic components:</strong> Non-living physical factors — temperature, rainfall, wind, soil, minerals, and sunlight.</li><li><strong>Biotic components:</strong> (i) <strong>Producers:</strong> Green plants and certain bacteria making food via photosynthesis; (ii) <strong>Consumers:</strong> Herbivores (primary), carnivores (secondary/tertiary), omnivores, and parasites; (iii) <strong>Decomposers:</strong> Bacteria and fungi that break down dead organic matter into simple inorganic nutrients, recycling them to soil.</li></ul><h3>2. Food Chains, Trophic Levels &amp; Food Webs</h3><p>Each step or level of a food chain forms a <strong>trophic level</strong>:</p><ul><li><strong>1st Trophic Level (T1):</strong> Producers (grass, algae, trees).</li><li><strong>2nd Trophic Level (T2):</strong> Primary consumers / herbivores (grasshopper, deer).</li><li><strong>3rd Trophic Level (T3):</strong> Secondary consumers / small carnivores (frog, small fish).</li><li><strong>4th Trophic Level (T4):</strong> Tertiary consumers / top carnivores (snake, hawk, lion).</li></ul><p>Because each organism is usually eaten by several others, straight food chains interlock into a branched <strong>food web</strong>, making ecosystems more stable.</p><h3>3. Flow of Energy &amp; the 10% Law</h3><ul><li>Green plants capture only about <strong>1%</strong> of sunlight falling on their leaves and convert it into chemical food energy.</li><li><strong>10% Law:</strong> Only an average of <strong>10%</strong> of available organic energy passes from one trophic level to the next; 90% is spent as heat, digestion, movement, and reproduction.</li><li>Because usable energy drops sharply at every step, food chains rarely have more than <strong>3 or 4 trophic levels</strong>. Organisms are most numerous at T1 (producers) and fewest at the top.</li><li><strong>Unidirectional Flow:</strong> Energy moves strictly one way (<em>Sun → producers → herbivores → carnivores</em>) and never reverts to the previous level or the Sun.</li></ul><h3>4. Biological Magnification</h3><p>Pesticides like <strong>DDT</strong> and toxic chemicals are non-biodegradable. Washed into soil and water bodies, they enter plants and aquatic life and pass up the food chain. Because organisms cannot break them down, their concentration multiplies at each higher trophic level. Since humans sit at the top of many food chains, maximum toxin concentration accumulates in human bodies.</p><h3>5. Ozone Layer Formation and Depletion</h3><p>Ozone (<strong>O<sub>3</sub></strong>) consists of three oxygen atoms. While toxic at ground level, stratospheric ozone shields Earth from harmful <strong>ultraviolet (UV) radiation</strong> that causes skin cancer and cataracts.</p><p><strong>Formation Equations:</strong> High-energy UV splits oxygen: <code>O<sub>2</sub> --(UV)--&gt; O + O</code>, then free oxygen combines with molecular oxygen: <code>O + O<sub>2</sub> --&gt; O<sub>3</sub> (Ozone)</code>.</p><p><strong>Depletion:</strong> Synthetic chemicals called <strong>CFCs (chlorofluorocarbons)</strong>, used in refrigerators and fire extinguishers, rapidly depleted ozone from the 1980s onward. In <strong>1987</strong>, the United Nations Environment Programme (<strong>UNEP</strong>) succeeded in forging an agreement to freeze CFC production at 1986 levels.</p><h3>6. Waste Management &amp; Enzyme Specificity</h3><p>Enzymes are specific in their action — particular enzymes break down particular materials. Microbial decomposers degrade vegetable peels, paper, and cotton (<strong>biodegradable</strong>), but cannot digest synthetic plastics (<strong>non-biodegradable</strong>). Practical solutions include separating wet/dry waste, composting, avoiding single-use plastics, and following Reduce–Reuse–Recycle.</p></section><section><h2>(C) Formulas, Equations &amp; Quick-Revision Tables</h2><p><strong>10% Law Formula:</strong> <code>Energy at next level = 0.1 × Energy at current level</code></p><p><strong>Ozone Formation:</strong> <code>O<sub>2</sub> --(UV)--&gt; O + O</code> &nbsp;|&nbsp; <code>O + O<sub>2</sub> --&gt; O<sub>3</sub></code></p><table><thead><tr><th>Trophic Level</th><th>Category</th><th>Grassland Example</th><th>Energy (10% Law)</th></tr></thead><tbody><tr><td>T1 (1st)</td><td>Producers</td><td>Green grass</td><td>10,000 J (~1% of sunlight)</td></tr><tr><td>T2 (2nd)</td><td>Primary Consumer</td><td>Grasshopper</td><td>1,000 J</td></tr><tr><td>T3 (3rd)</td><td>Secondary Consumer</td><td>Frog</td><td>100 J</td></tr><tr><td>T4 (4th)</td><td>Tertiary Consumer</td><td>Snake / Hawk</td><td>10 J</td></tr></tbody></table><table><thead><tr><th>Feature</th><th>Food Chain</th><th>Food Web</th></tr></thead><tbody><tr><td>Structure</td><td>Single straight linear pathway</td><td>Network of interconnected food chains</td></tr><tr><td>Food Options</td><td>Only one source per organism</td><td>Multiple alternative sources</td></tr><tr><td>Stability</td><td>Lower (loss of one link disrupts whole chain)</td><td>Higher ecosystem stability</td></tr></tbody></table></section><section><h2>(D) Text-Based Diagrams &amp; Flowcharts</h2><pre>1. UNIDIRECTIONAL ENERGY FLOW (10% LAW):\n\n   [Sunlight: 10,00,000 J]\n              |\n          (only ~1%)\n              v\n   [T1 Producer: Grass]        ===&gt; 10,000 J\n              |\n      (10% passed | 90% lost)\n              v\n   [T2 Herbivore: Grasshopper] ===&gt;  1,000 J\n              |\n      (10% passed | 90% lost)\n              v\n   [T3 Carnivore: Frog]        ===&gt;    100 J\n              |\n      (10% passed | 90% lost)\n              v\n   [T4 Top Carnivore: Snake]   ===&gt;     10 J\n\n2. BIOLOGICAL MAGNIFICATION (TOXIN RISES UPWARD):\n\n   Water (0.0001 ppm) --&gt; Algae --&gt; Small Fish --&gt; Big Fish --&gt; Humans (Max ppm)</pre></section><section><h2>(E) Comprehensive Question Bank</h2><p>The structured question bank attached to this chapter contains <strong>20 solved MCQs</strong> (8 easy, 7 medium, 5 hard including 2 Assertion-Reason questions), <strong>10 Very Short (2-mark)</strong> questions, <strong>8 Short (3-mark)</strong> step-by-step questions, and <strong>5 Long (5-mark)</strong> board-pattern answers.</p></section><section><h2>(F) Common Mistakes &amp; Examiner Traps</h2><ol><li><strong>Applying 10% Law From Sun to Plants:</strong> Green plants capture only <strong>~1%</strong> of sunlight; the 10% law applies only between trophic levels (T1 → T2 → T3 → T4).</li><li><strong>Calling Energy Flow Cyclic:</strong> Matter/nutrients recycle, but <em>energy flow is strictly unidirectional</em>.</li><li><strong>Ignoring Decomposers:</strong> Without decomposers, dead waste piles up and soil nutrient replenishment stops.</li><li><strong>Reversing Biomagnification Direction:</strong> Toxin levels are <em>lowest</em> in producers and <em>highest</em> in top consumers (opposite of energy!).</li><li><strong>Confusing O₂ and O₃:</strong> Ozone formula is <em>O<sub>3</sub></em> and its major depleting chemical is <em>CFCs</em>.</li><li><strong>Subtracting 10% Instead of Keeping 10%:</strong> 10% is <em>transferred</em>, not subtracted — 10% of 10,000 J is <em>1,000 J</em>, NOT 9,000 J.</li></ol></section><section><h2>(G) Active Recall &amp; Self-Check Checklist</h2><ol><li><strong>What % of sunlight do green plants capture as food energy?</strong> — About 1%.</li><li><strong>If frogs (T3) have 100 J, how much energy did grass (T1) hold?</strong> — 10,000 J.</li><li><strong>What is the direction of energy flow in an ecosystem?</strong> — Unidirectional.</li><li><strong>Which harmful radiation is absorbed by the ozone layer?</strong> — Ultraviolet (UV) radiation.</li><li><strong>Which man-made chemicals primarily deplete ozone?</strong> — Chlorofluorocarbons (CFCs).</li><li><strong>In which year did UNEP agree to freeze CFC production?</strong> — 1987.</li><li><strong>Which trophic level accumulates the highest DDT concentration?</strong> — Top consumers (such as humans).</li><li><strong>Name two artificial ecosystems.</strong> — Garden, crop field, and aquarium.</li></ol></section>",
+  "mcqs": [
+    {
+      "id": "bio10-ch5-m01",
+      "year": "NCERT",
+      "difficulty": "easy",
+      "question": "निम्न में से कौन-से समूहों में केवल जैव निम्नीकरणीय पदार्थ हैं?",
+      "questionEn": "Which of the following groups contain only biodegradable items?",
+      "options": [
+        "घास, पुष्प तथा चमड़ा",
+        "घास, लकड़ी तथा प्लास्टिक",
+        "फलों के छिलके, केक एवं नींबू का रस",
+        "केक, लकड़ी एवं घास"
+      ],
+      "optionsEn": [
+        "Grass, flowers and leather",
+        "Grass, wood and plastic",
+        "Fruit-peels, cake and lime-juice",
+        "Cake, wood and grass"
+      ],
+      "correctIndex": 2,
+      "explanation": "फलों के छिलके, केक व नींबू का रस पूर्णतः व शीघ्र जैव निम्नीकरणीय हैं; जबकि प्लास्टिक अजैव निम्नीकरणीय है।",
+      "explanationEn": "Fruit-peels, cake, and lime-juice are purely and readily biodegradable (plastic is non-biodegradable)."
+    },
+    {
+      "id": "bio10-ch5-m02",
+      "year": "NCERT",
+      "difficulty": "easy",
+      "question": "निम्न में से कौन आहार श्रृंखला का निर्माण करते हैं?",
+      "questionEn": "Which of the following constitute a food chain?",
+      "options": [
+        "घास, गेहूँ तथा आम",
+        "घास, बकरी तथा मानव",
+        "बकरी, गाय तथा हाथी",
+        "घास, मछली तथा बकरी"
+      ],
+      "optionsEn": [
+        "Grass, wheat and mango",
+        "Grass, goat and human",
+        "Goat, cow and elephant",
+        "Grass, fish and goat"
+      ],
+      "correctIndex": 1,
+      "explanation": "घास (उत्पादक) → बकरी (शाकाहारी) → मानव (सर्वाहारी/मांसाहारी) एक सही आहार श्रृंखला है।",
+      "explanationEn": "Grass (producer) → goat (herbivore) → human (consumer) forms a valid food chain."
+    },
+    {
+      "id": "bio10-ch5-m03",
+      "year": "Board Pattern",
+      "difficulty": "easy",
+      "question": "ओज़ोन गैस का रासायनिक सूत्र क्या है?",
+      "questionEn": "What is the chemical formula of ozone?",
+      "options": ["O", "O₂", "O₃", "O₄"],
+      "optionsEn": ["O", "O₂", "O₃", "O₄"],
+      "correctIndex": 2,
+      "explanation": "ओज़ोन ऑक्सीजन के तीन परमाणुओं से बना अणु है, अतः इसका सूत्र O₃ है।",
+      "explanationEn": "Ozone is a triatomic molecule of oxygen with chemical formula O₃."
+    },
+    {
+      "id": "bio10-ch5-m04",
+      "year": "Board Pattern",
+      "difficulty": "easy",
+      "question": "ओज़ोन परत के क्षरण के लिए सबसे प्रमुख उत्तरदायी रसायन कौन-सा है?",
+      "questionEn": "Which chemical is primarily responsible for depletion of the ozone layer?",
+      "options": ["CO₂", "CFCs (क्लोरोफ्लोरोकार्बन)", "O₂", "N₂"],
+      "optionsEn": ["CO₂", "CFCs (Chlorofluorocarbons)", "O₂", "N₂"],
+      "correctIndex": 1,
+      "explanation": "रेफ्रिजरेटर और अग्निशामकों में प्रयुक्त CFCs समतापमंडल में ओज़ोन परत को नष्ट करते हैं।",
+      "explanationEn": "CFCs released from refrigerators and fire extinguishers break down stratospheric ozone."
+    },
+    {
+      "id": "bio10-ch5-m05",
+      "year": "Board Pattern",
+      "difficulty": "easy",
+      "question": "निम्नलिखित में से कौन एक कृत्रिम (मानव-निर्मित) पारितंत्र है?",
+      "questionEn": "Which of the following is an artificial (man-made) ecosystem?",
+      "options": ["वन", "तालाब", "एक्वेरियम", "झील"],
+      "optionsEn": ["Forest", "Pond", "Aquarium", "Lake"],
+      "correctIndex": 2,
+      "explanation": "एक्वेरियम, बगीचा और खेत मानव-निर्मित पारितंत्र हैं; वन, तालाब व झील प्राकृतिक हैं।",
+      "explanationEn": "Aquarium (along with garden and crop field) is man-made; forest, pond, and lake are natural."
+    },
+    {
+      "id": "bio10-ch5-m06",
+      "year": "Board Pattern",
+      "difficulty": "easy",
+      "question": "हरे पौधे पारिस्थितिक तंत्र में क्या कहलाते हैं?",
+      "questionEn": "In an ecosystem, green plants are categorised as:",
+      "options": ["उत्पादक (Producers)", "शाकाहारी", "मांसाहारी", "अपघटक"],
+      "optionsEn": ["Producers", "Herbivores", "Carnivores", "Decomposers"],
+      "correctIndex": 0,
+      "explanation": "हरे पौधे प्रकाश-संश्लेषण द्वारा स्वयं भोजन बनाते हैं, इसलिए उत्पादक कहलाते हैं।",
+      "explanationEn": "Green plants make their own food through photosynthesis and are called producers."
+    },
+    {
+      "id": "bio10-ch5-m07",
+      "year": "Board Pattern",
+      "difficulty": "easy",
+      "question": "ओज़ोन परत सूर्य से आने वाली किन हानिकारक किरणों को पृथ्वी पर आने से रोकती है?",
+      "questionEn": "The ozone layer shields Earth from which harmful solar radiation?",
+      "options": ["अवरक्त (Infrared)", "पराबैंगनी (Ultraviolet / UV)", "रेडियो तरंगें", "दृश्य प्रकाश"],
+      "optionsEn": ["Infrared", "Ultraviolet (UV)", "Radio waves", "Visible light"],
+      "correctIndex": 1,
+      "explanation": "ओज़ोन परत हानिकारक UV किरणों को अवशोषित करके त्वचा कैंसर आदि से रक्षा करती है।",
+      "explanationEn": "Ozone absorbs harmful UV radiation that otherwise causes skin cancer and cataracts."
+    },
+    {
+      "id": "bio10-ch5-m08",
+      "year": "Board Pattern",
+      "difficulty": "easy",
+      "question": "पारितंत्र में ऊर्जा का प्रवाह सदैव कैसा होता है?",
+      "questionEn": "Flow of energy in an ecosystem is always:",
+      "options": ["एकदिशीय (Unidirectional)", "द्विदिशीय", "चक्रीय", "बहुदिशीय"],
+      "optionsEn": ["Unidirectional", "Bidirectional", "Cyclic", "Multidirectional"],
+      "correctIndex": 0,
+      "explanation": "ऊर्जा सूर्य से उत्पादक और फिर उपभोक्ता तक एक ही दिशा में प्रवाहित होती है, वापस नहीं लौटती।",
+      "explanationEn": "Energy flows strictly one way from producers up to higher trophic levels and never flows back."
+    },
+    {
+      "id": "bio10-ch5-m09",
+      "year": "Board Pattern",
+      "difficulty": "medium",
+      "question": "स्थलीय हरे पौधे अपनी पत्तियों पर पड़ने वाली सौर ऊर्जा का लगभग कितना प्रतिशत भाग खाद्य ऊर्जा में परिवर्तित करते हैं?",
+      "questionEn": "Approximately what percentage of incoming sunlight energy is captured by green plants in a terrestrial ecosystem?",
+      "options": ["10%", "1%", "50%", "90%"],
+      "optionsEn": ["10%", "1%", "50%", "90%"],
+      "correctIndex": 1,
+      "explanation": "हरे पौधे सौर ऊर्जा का केवल लगभग 1% भाग प्रकाश-संश्लेषण से भोजन में बदलते हैं।",
+      "explanationEn": "Terrestrial green plants capture only ~1% of the sunlight falling on their leaves."
+    },
+    {
+      "id": "bio10-ch5-m10",
+      "year": "Board Pattern",
+      "difficulty": "medium",
+      "question": "एक पोषी स्तर से अगले पोषी स्तर में औसतन कितनी ऊर्जा स्थानांतरित होती है?",
+      "questionEn": "On average, what percentage of energy is transferred from one trophic level to the next?",
+      "options": ["1%", "10%", "50%", "90%"],
+      "optionsEn": ["1%", "10%", "50%", "90%"],
+      "correctIndex": 1,
+      "explanation": "10% नियम के अनुसार केवल लगभग 10% ऊर्जा अगले पोषी स्तर को उपलब्ध होती है।",
+      "explanationEn": "According to the 10% law, only ~10% passes to the next trophic level."
+    },
+    {
+      "id": "bio10-ch5-m11",
+      "year": "Board Pattern",
+      "difficulty": "medium",
+      "question": "निम्नलिखित में से किस वर्ष UNEP ने CFC उत्पादन को 1986 के स्तर पर सीमित करने का समझौता किया था?",
+      "questionEn": "In which year did UNEP forge an agreement to freeze CFC production at 1986 levels?",
+      "options": ["1972", "1987", "1995", "2005"],
+      "optionsEn": ["1972", "1987", "1995", "2005"],
+      "correctIndex": 1,
+      "explanation": "1987 में UNEP समझौते द्वारा CFC उत्पादन सीमित करने पर सहमति बनी थी।",
+      "explanationEn": "The UNEP agreement freezing CFC production at 1986 levels was forged in 1987."
+    },
+    {
+      "id": "bio10-ch5-m12",
+      "year": "Board Pattern",
+      "difficulty": "medium",
+      "question": "DDT जैसे अजैव निम्नीकरणीय रसायनों की सांद्रता आहार श्रृंखला के किस स्तर में सर्वाधिक होती है?",
+      "questionEn": "Concentration of non-biodegradable toxins like DDT is highest in which level of a food chain?",
+      "options": ["उत्पादक (पौधे)", "प्राथमिक उपभोक्ता", "द्वितीयक उपभोक्ता", "शीर्ष उपभोक्ता (मानव/बाज)"],
+      "optionsEn": ["Producers (plants)", "Primary consumers", "Secondary consumers", "Top consumers (humans/hawks)"],
+      "correctIndex": 3,
+      "explanation": "जैव-आवर्धन के कारण प्रत्येक पोषी स्तर पर रसायन संचित होकर शीर्ष स्तर पर सर्वाधिक हो जाते हैं।",
+      "explanationEn": "Due to biological magnification, toxins accumulate progressively and peak at the top trophic level."
+    },
+    {
+      "id": "bio10-ch5-m13",
+      "year": "Board Pattern",
+      "difficulty": "medium",
+      "question": "जीवाणु और कवक द्वारा प्लास्टिक का अपघटन क्यों नहीं हो पाता?",
+      "questionEn": "Why can bacteria and fungi not decompose plastics?",
+      "options": [
+        "प्लास्टिक जल में घुल जाती है",
+        "एंजाइम विशिष्ट होते हैं और प्लास्टिक तोड़ने हेतु एंजाइम नहीं होते",
+        "प्लास्टिक में कार्बन नहीं होता",
+        "जीवाणु प्रकाश में मर जाते हैं"
+      ],
+      "optionsEn": [
+        "Plastic dissolves quickly in water",
+        "Enzymes are specific and microbes lack enzymes to break down plastics",
+        "Plastics contain no carbon",
+        "Microbes die in sunlight"
+      ],
+      "correctIndex": 1,
+      "explanation": "एंजाइम की क्रिया विशिष्ट होती है; प्राकृतिक सूक्ष्मजीवों के पास संश्लेषित प्लास्टिक तोड़ने वाले एंजाइम नहीं होते।",
+      "explanationEn": "Decomposer enzymes are specific and cannot digest man-made polymers like plastics."
+    },
+    {
+      "id": "bio10-ch5-m14",
+      "year": "Board Pattern",
+      "difficulty": "medium",
+      "question": "यदि आहार श्रृंखला में 'घास → हिरण → शेर' हो और सभी शेर हटा दिए जाएँ, तो क्या प्रभाव होगा?",
+      "questionEn": "In the food chain 'Grass → Deer → Lion', what happens if all lions are removed?",
+      "options": [
+        "घास की मात्रा तेजी से बढ़ेगी",
+        "हिरणों की संख्या बढ़ेगी और घास घटने लगेगी",
+        "कोई परिवर्तन नहीं होगा",
+        "हिरण समाप्त हो जाएँगे"
+      ],
+      "optionsEn": [
+        "Grass biomass rises rapidly",
+        "Deer population increases and grass decreases due to overgrazing",
+        "No change occurs",
+        "Deer disappear immediately"
+      ],
+      "correctIndex": 1,
+      "explanation": "शेर न होने से हिरणों की संख्या अनियंत्रित रूप से बढ़ेगी, जिससे अत्यधिक चरने के कारण घास कम हो जाएगी।",
+      "explanationEn": "Without predators, deer multiply rapidly and overgraze the grass population."
+    },
+    {
+      "id": "bio10-ch5-m15",
+      "year": "Board Pattern",
+      "difficulty": "medium",
+      "question": "एक्वेरियम को नियमित साफ करना पड़ता है जबकि प्राकृतिक तालाब को नहीं — इसका मुख्य कारण है:",
+      "questionEn": "An aquarium needs periodic cleaning while a natural pond does not primarily because:",
+      "options": [
+        "तालाब में मछलियाँ नहीं होतीं",
+        "एक्वेरियम में प्राकृतिक अपघटक (सूक्ष्मजीव) अनुपस्थित या बहुत कम होते हैं",
+        "एक्वेरियम में प्रकाश अधिक होता है",
+        "तालाब में पानी गर्म रहता है"
+      ],
+      "optionsEn": [
+        "Ponds contain no fish",
+        "Aquariums lack sufficient natural decomposers to recycle wastes",
+        "Aquariums receive more sunlight",
+        "Pond water stays warmer"
+      ],
+      "correctIndex": 1,
+      "explanation": "प्राकृतिक तालाब में जीवाणु व कवक अपशिष्ट का अपघटन करते रहते हैं; कृत्रिम एक्वेरियम में यह तंत्र अधूरा होता है।",
+      "explanationEn": "Natural ponds harbour balanced decomposer communities that continuously clean organic waste."
+    },
+    {
+      "id": "bio10-ch5-m16",
+      "year": "Board Pattern",
+      "difficulty": "hard",
+      "question": "आहार श्रृंखला 'पौधे → टिड्डा → मेंढक → साँप' में यदि मेंढक स्तर पर 50 J ऊर्जा उपलब्ध है, तो पौधों (उत्पादक) स्तर पर कितनी ऊर्जा थी?",
+      "questionEn": "In the food chain 'Plants → Grasshopper → Frog → Snake', if 50 J of energy is available at the frog level, how much energy was available at the producer (plant) level?",
+      "options": ["500 J", "5,000 J", "50,000 J", "5 J"],
+      "optionsEn": ["500 J", "5,000 J", "50,000 J", "5 J"],
+      "correctIndex": 1,
+      "explanation": "10% नियम उल्टा लगाने पर: मेंढक = 50 J → टिड्डा = 500 J → पौधे = 5,000 J।",
+      "explanationEn": "Working backward using the 10% law: Frog (50 J) ← Grasshopper (500 J) ← Plants (5,000 J)."
+    },
+    {
+      "id": "bio10-ch5-m17",
+      "year": "Board Pattern",
+      "difficulty": "hard",
+      "question": "सामान्यतः किसी आहार श्रृंखला में 4 या 5 से अधिक पोषी स्तर क्यों नहीं होते?",
+      "questionEn": "Why does a food chain generally not have more than 3 or 4 trophic levels?",
+      "options": [
+        "सूर्य की ऊर्जा अचानक समाप्त हो जाती है",
+        "हर चरण पर 90% ऊर्जा व्यय हो जाने से चौथे चरण के बाद नगण्य उपयोगी ऊर्जा बचती है",
+        "अपघटक चौथे स्तर को रोक देते हैं",
+        "शीर्ष मांसाहारी घास नहीं खा सकते"
+      ],
+      "optionsEn": [
+        "Solar energy stops reaching the ecosystem",
+        "Loss of 90% energy at each step leaves negligible usable energy beyond 4 levels",
+        "Decomposers block higher levels",
+        "Top carnivores cannot eat grass"
+      ],
+      "correctIndex": 1,
+      "explanation": "प्रत्येक पोषी स्तर पर केवल 10% ऊर्जा आगे जाने से चौथे स्तर के बाद पर्याप्त ऊर्जा नहीं बचती।",
+      "explanationEn": "Since only ~10% transfers upward, very little usable energy remains after three or four steps."
+    },
+    {
+      "id": "bio10-ch5-m18",
+      "type": "assertion_reason",
+      "year": "Board Pattern",
+      "difficulty": "hard",
+      "question": "अभिकथन (A): आहार श्रृंखला में DDT जैसे पीड़कनाशकों की सर्वाधिक सांद्रता मानव शरीर में पाई जाती है। कारण (R): अजैव निम्नीकरणीय रसायन प्रत्येक पोषी स्तर पर संचित व आवर्धित होते जाते हैं।",
+      "questionEn": "Assertion (A): The highest concentration of pesticides like DDT in a food chain is found in humans. Reason (R): Non-biodegradable chemicals progressively accumulate at each higher trophic level.",
+      "assertion": "आहार श्रृंखला में DDT जैसे पीड़कनाशकों की सर्वाधिक सांद्रता मानव शरीर में पाई जाती है।",
+      "assertionEn": "The highest concentration of pesticides like DDT in a food chain is found in humans.",
+      "reason": "अजैव निम्नीकरणीय रसायन प्रत्येक पोषी स्तर पर संचित व आवर्धित होते जाते हैं।",
+      "reasonEn": "Non-biodegradable chemicals progressively accumulate at each higher trophic level.",
+      "options": [
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या करता है",
+        "A और R दोनों सत्य हैं पर R, A की सही व्याख्या नहीं है",
+        "A सत्य है पर R असत्य है",
+        "A असत्य है पर R सत्य है"
+      ],
+      "optionsEn": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is not the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "correctIndex": 0,
+      "explanation": "दोनों सत्य हैं और जैव-आवर्धन (Biomagnification) ही मानव में अधिकतम संचयन का कारण है।",
+      "explanationEn": "Both statements are true, and biomagnification explains why top consumers accumulate maximum DDT."
+    },
+    {
+      "id": "bio10-ch5-m19",
+      "type": "assertion_reason",
+      "year": "Board Pattern",
+      "difficulty": "hard",
+      "question": "अभिकथन (A): ओज़ोन गैस भूतल पर मानव स्वास्थ्य के लिए लाभदायक होती है। कारण (R): समतापमंडल में ओज़ोन पराबैंगनी (UV) किरणों से पृथ्वी की रक्षा करती है।",
+      "questionEn": "Assertion (A): Ozone gas is beneficial for human health when present at ground level. Reason (R): In the stratosphere, ozone shields Earth from harmful UV radiation.",
+      "assertion": "ओज़ोन गैस भूतल पर मानव स्वास्थ्य के लिए लाभदायक होती है।",
+      "assertionEn": "Ozone gas is beneficial for human health when present at ground level.",
+      "reason": "समतापमंडल में ओज़ोन पराबैंगनी (UV) किरणों से पृथ्वी की रक्षा करती है।",
+      "reasonEn": "In the stratosphere, ozone shields Earth from harmful UV radiation.",
+      "options": [
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या करता है",
+        "A और R दोनों सत्य हैं पर R, A की सही व्याख्या नहीं है",
+        "A सत्य है पर R असत्य है",
+        "A असत्य है पर R सत्य है"
+      ],
+      "optionsEn": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is not the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "correctIndex": 3,
+      "explanation": "A असत्य है क्योंकि निचले वायुमंडल/भूतल पर ओज़ोन एक घातक विष है; R सत्य है कि समतापमंडल में यह सुरक्षा करती है।",
+      "explanationEn": "A is false because ground-level ozone is a deadly poison; R is true regarding stratospheric UV protection."
+    },
+    {
+      "id": "bio10-ch5-m20",
+      "year": "Board Pattern",
+      "difficulty": "hard",
+      "question": "आहार श्रृंखला 'पौधे → बकरी → मानव' में 2000 J ऊर्जा उत्पादक स्तर पर है; मानव स्तर पर कितनी ऊर्जा पहुँचेगी?",
+      "questionEn": "In the chain 'Plants → Goat → Human', if 2,000 J of energy is present at the producer level, how much energy reaches humans?",
+      "options": ["200 J", "20 J", "2 J", "1,000 J"],
+      "optionsEn": ["200 J", "20 J", "2 J", "1,000 J"],
+      "correctIndex": 1,
+      "explanation": "10% नियम: पौधे (2000 J) → बकरी (200 J) → मानव (20 J)।",
+      "explanationEn": "By the 10% law: Plants (2,000 J) → Goat (200 J) → Human (20 J)."
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "bio10-ch5-s01",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "क्या कारण है कि कुछ पदार्थ जैव निम्नीकरणीय होते हैं और कुछ अजैव निम्नीकरणीय?",
+      "questionEn": "Why are some substances biodegradable and some non-biodegradable?",
+      "answerPoints": [
+        "एंजाइम अपनी क्रिया में विशिष्ट होते हैं — किसी एक विशेष पदार्थ को तोड़ने हेतु विशिष्ट एंजाइम चाहिए।",
+        "जीवाणुओं व कवकों के पास कागज या छिलकों को तोड़ने वाले एंजाइम होते हैं, पर प्लास्टिक जैसे संश्लेषित पदार्थों के लिए नहीं होते।"
+      ],
+      "answerPointsEn": [
+        "Enzymes are specific in their action — a specific enzyme breaks down only a specific substance.",
+        "Microbes possess enzymes to digest organic wastes (peels, paper) but not synthetic materials like plastics."
+      ]
+    },
+    {
+      "id": "bio10-ch5-s02",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "पोषी स्तर (Trophic level) क्या है? एक आहार श्रृंखला का उदाहरण देकर विभिन्न पोषी स्तर लिखिए।",
+      "questionEn": "What are trophic levels? Give an example of a food chain and state its trophic levels.",
+      "answerPoints": [
+        "आहार श्रृंखला के प्रत्येक चरण जहाँ ऊर्जा का स्थानांतरण होता है, पोषी स्तर कहलाता है।",
+        "उदाहरण: घास (T1 उत्पादक) → टिड्डा (T2 प्राथमिक उपभोक्ता) → मेंढक (T3 द्वितीयक) → साँप (T4 तृतीयक)।"
+      ],
+      "answerPointsEn": [
+        "Each step or level of a food chain where energy transfers is called a trophic level.",
+        "Example: Grass (T1 producer) → Grasshopper (T2 primary) → Frog (T3 secondary) → Snake (T4 tertiary)."
+      ]
+    },
+    {
+      "id": "bio10-ch5-s03",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "पारितंत्र में अपमार्जकों (अपघटकों) की क्या भूमिका है?",
+      "questionEn": "What is the role of decomposers in the ecosystem?",
+      "answerPoints": [
+        "जीवाणु और कवक मृत पौधों, जंतुओं व अपशिष्ट को सरल अकार्बनिक पदार्थों में तोड़ते हैं (प्राकृतिक सफाईकर्मी)।",
+        "ये पोषक तत्वों को पुनः मिट्टी में लौटाकर पोषक चक्र पूरा करते हैं जिससे पौधों को उर्वरता मिलती है।"
+      ],
+      "answerPointsEn": [
+        "Bacteria and fungi break down dead remains and wastes into simple inorganic substances.",
+        "They replenish soil nutrients and maintain continuous nutrient cycling."
+      ]
+    },
+    {
+      "id": "bio10-ch5-s04",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "ओज़ोन क्या है तथा यह किसी पारितंत्र को किस प्रकार प्रभावित करती है?",
+      "questionEn": "What is ozone and how does it affect any ecosystem?",
+      "answerPoints": [
+        "ओज़ोन (O₃) ऑक्सीजन के तीन परमाणुओं से बनी गैस है जो समतापमंडल में पाई जाती है।",
+        "यह सूर्य की हानिकारक पराबैंगनी (UV) किरणों को रोकती है, अन्यथा त्वचा कैंसर, मोतियाबिंद व फसलों को क्षति होती है।"
+      ],
+      "answerPointsEn": [
+        "Ozone (O₃) is a triatomic oxygen molecule forming a protective shield in the stratosphere.",
+        "It blocks harmful UV rays, preventing skin cancer, cataracts, and ecological damage."
+      ]
+    },
+    {
+      "id": "bio10-ch5-s05",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "आप कचरा निपटान की समस्या कम करने में क्या योगदान कर सकते हैं? किन्हीं दो तरीकों का वर्णन कीजिए।",
+      "questionEn": "How can you help reduce the problem of waste disposal? Give any two methods.",
+      "answerPoints": [
+        "गीला (जैव निम्नीकरणीय) और सूखा (अजैव निम्नीकरणीय) कचरा अलग-अलग करके गीले कचरे से कम्पोस्ट खाद बनाना।",
+        "प्लास्टिक थैलों के बजाय कपड़े/जूट के थैले उपयोग करना तथा 3R (Reduce, Reuse, Recycle) अपनाना।"
+      ],
+      "answerPointsEn": [
+        "Segregating biodegradable and non-biodegradable wastes and composting wet organic waste.",
+        "Replacing single-use plastics with cloth/jute bags and practising Reduce, Reuse, and Recycle."
+      ]
+    },
+    {
+      "id": "bio10-ch5-s06",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "यदि हम एक पोषी स्तर के सभी जीवों को समाप्त कर दें तो क्या होगा?",
+      "questionEn": "What will happen if we kill all the organisms in one trophic level?",
+      "answerPoints": [
+        "निचले पोषी स्तर के जीवों की संख्या अत्यधिक बढ़ जाएगी क्योंकि उन्हें खाने वाले शिकारी नहीं रहेंगे।",
+        "ऊपरी पोषी स्तर के जीव भोजन की कमी से मरने लगेंगे — पूरे पारितंत्र का संतुलन बिगड़ जाएगा।"
+      ],
+      "answerPointsEn": [
+        "The population of the lower trophic level will explode due to absence of predators.",
+        "The higher trophic level will starve and decline, destabilising the entire ecosystem."
+      ]
+    },
+    {
+      "id": "bio10-ch5-s07",
+      "year": "Board Pattern",
+      "marks": 2,
+      "question": "ऊर्जा प्रवाह का 10% नियम लिखिए।",
+      "questionEn": "State the 10% law of energy transfer.",
+      "answerPoints": [
+        "एक पोषी स्तर पर उपलब्ध कुल कार्बनिक ऊर्जा का औसतन केवल 10% ही अगले पोषी स्तर में स्थानांतरित होता है।",
+        "शेष 90% ऊष्मा, श्वसन, पाचन व अन्य जैविक क्रियाओं में व्यय हो जाती है।"
+      ],
+      "answerPointsEn": [
+        "Only ~10% of the energy at one trophic level is transferred to the next higher level.",
+        "The remaining ~90% is lost as heat and spent in life processes."
+      ]
+    },
+    {
+      "id": "bio10-ch5-s08",
+      "year": "Board Pattern",
+      "marks": 2,
+      "question": "प्राकृतिक और कृत्रिम पारितंत्र के दो-दो उदाहरण लिखिए।",
+      "questionEn": "Give two examples each of natural and artificial ecosystems.",
+      "answerPoints": [
+        "प्राकृतिक पारितंत्र: वन (Forest), तालाब (Pond) या झील।",
+        "कृत्रिम (मानव-निर्मित) पारितंत्र: बगीचा (Garden), खेत (Crop field) या एक्वेरियम।"
+      ],
+      "answerPointsEn": [
+        "Natural ecosystems: Forest, pond (or lake).",
+        "Artificial ecosystems: Garden, crop field (or aquarium)."
+      ]
+    },
+    {
+      "id": "bio10-ch5-s09",
+      "year": "Board Pattern",
+      "marks": 2,
+      "question": "समतापमंडल में ओज़ोन के निर्माण की रासायनिक समीकरण लिखिए।",
+      "questionEn": "Write the chemical equations for the formation of ozone in the stratosphere.",
+      "answerPoints": [
+        "उच्च ऊर्जा वाली UV किरणें O₂ अणु को तोड़ती हैं: O₂ --(UV)--> O + O।",
+        "स्वतंत्र O परमाणु O₂ से जुड़कर ओज़ोन बनाता है: O + O₂ --> O₃।"
+      ],
+      "answerPointsEn": [
+        "High-energy UV splits molecular oxygen: O₂ --(UV)--> O + O.",
+        "Free oxygen atoms combine with O₂: O + O₂ --> O₃ (ozone)."
+      ]
+    },
+    {
+      "id": "bio10-ch5-s10",
+      "year": "Board Pattern",
+      "marks": 2,
+      "question": "आहार श्रृंखला और आहार जाल में दो अंतर लिखिए।",
+      "questionEn": "Write two differences between a food chain and a food web.",
+      "answerPoints": [
+        "आहार श्रृंखला एकल सीधी रेखा में ऊर्जा का पथ है; आहार जाल कई जुड़ी श्रृंखलाओं का जटिल नेटवर्क है।",
+        "आहार जाल अधिक स्थिर होता है क्योंकि जीवों के पास भोजन के वैकल्पिक स्रोत होते हैं।"
+      ],
+      "answerPointsEn": [
+        "A food chain is a single linear sequence; a food web is a network of interconnected chains.",
+        "Food webs provide greater stability because organisms have multiple food alternatives."
+      ]
+    },
+    {
+      "id": "bio10-ch5-s11",
+      "year": "NCERT",
+      "marks": 3,
+      "question": "जैविक आवर्धन (Biological Magnification) क्या है? क्या पारितंत्र के विभिन्न स्तरों पर इसका प्रभाव भिन्न होता है?",
+      "questionEn": "What is biological magnification? Will the levels of this magnification differ at different levels of the ecosystem?",
+      "answerPoints": [
+        "1. परिभाषा: DDT जैसे अजैव निम्नीकरणीय विषैले रसायनों का आहार श्रृंखला में प्रवेश कर प्रत्येक अगले पोषी स्तर पर अधिक मात्रा में संचित होना जैव-आवर्धन कहलाता है।",
+        "2. हाँ, प्रत्येक स्तर पर इसकी मात्रा भिन्न होती है — उत्पादकों में सबसे कम और शीर्ष उपभोक्ता में सर्वाधिक।",
+        "3. मानव अधिकांश आहार श्रृंखलाओं में शीर्ष पर है, इसलिए मानव शरीर में इनकी सांद्रता सबसे अधिक होती है।"
+      ],
+      "answerPointsEn": [
+        "1. Progressive accumulation of non-biodegradable toxins (like DDT) up successive trophic levels is biological magnification.",
+        "2. Yes, concentration differs sharply across levels — lowest in producers and highest in top consumers.",
+        "3. Humans sit at the top of most food chains, so they accumulate the maximum concentration."
+      ]
+    },
+    {
+      "id": "bio10-ch5-s12",
+      "year": "NCERT",
+      "marks": 3,
+      "question": "ओज़ोन परत की क्षति हमारे लिए चिंता का विषय क्यों है? इसे सीमित करने के लिए क्या कदम उठाए गए हैं?",
+      "questionEn": "Why is damage to the ozone layer a cause for concern? What steps are being taken to limit it?",
+      "answerPoints": [
+        "1. ओज़ोन परत सूर्य की घातक UV किरणों को रोकती है। इसकी क्षति से त्वचा कैंसर, मोतियाबिंद, प्रतिरक्षा हानि व फसलों को गंभीर नुकसान होता है।",
+        "2. 1987 में UNEP समझौते के तहत CFC उत्पादन को 1986 के स्तर पर सीमित करने पर वैश्विक सहमति बनी।",
+        "3. आजकल CFC-मुक्त रेफ्रिजरेटर और सुरक्षित विकल्पों का उपयोग अनिवार्य किया जा रहा है।"
+      ],
+      "answerPointsEn": [
+        "1. Ozone shields Earth from UV radiation; depletion increases skin cancer, cataracts, and crop damage.",
+        "2. In 1987, the UNEP agreement froze CFC production at 1986 levels globally.",
+        "3. Manufacturers are now mandated to build CFC-free refrigerators and eco-friendly cooling systems."
+      ]
+    },
+    {
+      "id": "bio10-ch5-s13",
+      "year": "NCERT",
+      "marks": 3,
+      "question": "हमारे द्वारा उत्पादित अजैव निम्नीकरणीय कचरे से कौन-सी तीन मुख्य समस्याएँ उत्पन्न होती हैं?",
+      "questionEn": "What are three main problems caused by the non-biodegradable wastes that we generate?",
+      "answerPoints": [
+        "1. ये नालियों को अवरुद्ध करते हैं और भूमि व जल स्रोतों में लंबे समय तक प्रदूषण फैलाते हैं।",
+        "2. मृदा की उर्वरता और सूक्ष्मजीव संतुलन नष्ट करते हैं।",
+        "3. DDT आदि रसायन आहार श्रृंखला में घुसकर जैव-आवर्धन द्वारा मानव स्वास्थ्य को गंभीर क्षति पहुँचाते हैं।"
+      ],
+      "answerPointsEn": [
+        "1. They clog drains and persist in soil and water, causing long-term pollution.",
+        "2. They lower soil fertility and harm natural microbial ecosystems.",
+        "3. Toxic chemicals like DDT enter food chains and cause biomagnification harmful to humans."
+      ]
+    },
+    {
+      "id": "bio10-ch5-s14",
+      "year": "Board Pattern",
+      "marks": 3,
+      "question": "आहार श्रृंखला 'पौधे → कीट → मेंढक → साँप → बाज' में यदि पौधों के पास 20,000 J ऊर्जा है, तो मेंढक और बाज को कितनी-कितनी ऊर्जा मिलेगी? गणना कीजिए।",
+      "questionEn": "In the chain 'Plants → Insect → Frog → Snake → Hawk', if plants hold 20,000 J, calculate energy at the frog and hawk levels.",
+      "answerPoints": [
+        "1. 10% नियम के अनुसार: पौधे (T1) = 20,000 J → कीट (T2) = 2,000 J।",
+        "2. मेंढक (T3) = 2,000 का 10% = 200 J।",
+        "3. साँप (T4) = 20 J → बाज (T5) = 2 J।"
+      ],
+      "answerPointsEn": [
+        "1. By the 10% law: Plants (T1) = 20,000 J → Insect (T2) = 2,000 J.",
+        "2. Frog (T3) = 10% of 2,000 = 200 J.",
+        "3. Snake (T4) = 20 J → Hawk (T5) = 2 J."
+      ]
+    },
+    {
+      "id": "bio10-ch5-s15",
+      "year": "Board Pattern",
+      "marks": 3,
+      "question": "ऐसे दो तरीके बताइए जिनसे जैव निम्नीकरणीय पदार्थ पर्यावरण को प्रभावित करते हैं और दो तरीके जिनसे अजैव निम्नीकरणीय प्रभावित करते हैं।",
+      "questionEn": "Give two ways each in which biodegradable and non-biodegradable substances affect the environment.",
+      "answerPoints": [
+        "1. जैव निम्नीकरणीय: (i) अपघटन के दौरान दुर्गंध व मच्छर/रोगजनक पनप सकते हैं; (ii) अंततः खाद बनकर पोषक चक्र पूरा करते हैं।",
+        "2. अजैव निम्नीकरणीय: (i) प्लास्टिक नालियाँ जाम करता है और पशु निगलकर मर सकते हैं; (ii) विषैले रसायन जैव-आवर्धन द्वारा शरीर में जमा होते हैं।"
+      ],
+      "answerPointsEn": [
+        "1. Biodegradable: (i) temporary foul smell and breeding of flies/pathogens if left open; (ii) recycle nutrients into fertile soil.",
+        "2. Non-biodegradable: (i) plastics choke drains and harm animals; (ii) toxic chemicals persist and cause biomagnification."
+      ]
+    },
+    {
+      "id": "bio10-ch5-s16",
+      "year": "Board Pattern",
+      "marks": 3,
+      "question": "स्पष्ट कीजिए कि यदि किसी पारितंत्र के सभी अपघटक नष्ट हो जाएँ तो क्या तीन गंभीर परिणाम होंगे।",
+      "questionEn": "Explain three serious consequences if all decomposers were removed from an ecosystem.",
+      "answerPoints": [
+        "1. मृत पौधों, जंतुओं व जैविक कचरे के विशाल ढेर लग जाएँगे (सफाई बंद हो जाएगी)।",
+        "2. खनिज व पोषक तत्व मिट्टी में वापस नहीं लौटेंगे और पोषक चक्र टूट जाएगा।",
+        "3. मिट्टी की उर्वरता समाप्त होकर उत्पादक पौधे सूखने लगेंगे और संपूर्ण पारितंत्र नष्ट हो जाएगा।"
+      ],
+      "answerPointsEn": [
+        "1. Dead plants, animals, and organic wastes would accumulate endlessly.",
+        "2. Mineral recycling back into soil would stop completely.",
+        "3. Soil fertility would collapse, causing producers and the entire ecosystem to fail."
+      ]
+    },
+    {
+      "id": "bio10-ch5-s17",
+      "year": "NCERT",
+      "marks": 3,
+      "question": "चाय के लिए डिस्पोजेबल प्लास्टिक कप की तुलना में कागज के कप या कुल्हड़ के उपयोग के तीन पर्यावरण लाभ लिखिए।",
+      "questionEn": "State three environmental advantages of using disposable paper cups instead of plastic cups.",
+      "answerPoints": [
+        "1. कागज के कप जैव निम्नीकरणीय होते हैं — वे सूक्ष्मजीवों द्वारा आसानी से विघटित हो जाते हैं।",
+        "2. प्लास्टिक कप की तरह मिट्टी या नालियों में वर्षों तक प्रदूषण नहीं फैलाते।",
+        "3. कुल्हड़ मिट्टी से बने होते हैं, पर बड़े पैमाने पर निर्माण से उपजाऊ ऊपरी मिट्टी नष्ट हो सकती है — अतः कागज या पुनः प्रयोज्य स्टील कप श्रेष्ठ हैं।"
+      ],
+      "answerPointsEn": [
+        "1. Paper cups are biodegradable and decompose naturally.",
+        "2. Unlike plastics, they do not persist for centuries polluting soil and drains.",
+        "3. Compared to clay kulhads (which consume fertile topsoil at scale), paper or reusable steel cups are more sustainable."
+      ]
+    },
+    {
+      "id": "bio10-ch5-s18",
+      "year": "Board Pattern",
+      "marks": 3,
+      "question": "जलीय आहार श्रृंखला और स्थलीय आहार श्रृंखला का एक-एक चार-स्तरीय उदाहरण लिखिए तथा उनके पोषी स्तर दर्शाएँ।",
+      "questionEn": "Write one four-level example each of an aquatic and a terrestrial food chain, labelling trophic levels.",
+      "answerPoints": [
+        "1. स्थलीय आहार श्रृंखला: घास (T1) → टिड्डा (T2) → मेंढक (T3) → साँप (T4)।",
+        "2. जलीय आहार श्रृंखला: पादप-प्लवक/शैवाल (T1) → जन्तु-प्लवक (T2) → छोटी मछली (T3) → बड़ी मछली/सारस (T4)।",
+        "3. दोनों में प्रथम स्तर उत्पादक (स्वपोषी) होता है जो सौर ऊर्जा संचित करता है।"
+      ],
+      "answerPointsEn": [
+        "1. Terrestrial: Grass (T1) → Grasshopper (T2) → Frog (T3) → Snake (T4).",
+        "2. Aquatic: Phytoplankton/Algae (T1) → Zooplankton (T2) → Small fish (T3) → Large fish/Crane (T4).",
+        "3. Both start with autotrophic producers capturing solar energy."
+      ]
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "bio10-ch5-l01",
+      "year": "Board Pattern",
+      "marks": 5,
+      "question": "पारितंत्र (Ecosystem) किसे कहते हैं? इसके जैविक और अजैविक घटकों का विस्तृत वर्णन कीजिए तथा बताइए कि प्राकृतिक व कृत्रिम पारितंत्र में क्या अंतर है।",
+      "questionEn": "What is an ecosystem? Describe its biotic and abiotic components in detail and distinguish between natural and artificial ecosystems.",
+      "answerPoints": [
+        "1. परिभाषा: किसी क्षेत्र के सभी जीवधारी (जैविक) और भौतिक पर्यावरण (अजैविक) मिलकर जो परस्पर क्रियात्मक इकाई बनाते हैं, उसे पारितंत्र कहते हैं।",
+        "2. अजैविक घटक: ताप, वर्षा, वायु, प्रकाश, मृदा और खनिज पदार्थ जो जीवों के जीवन को प्रभावित करते हैं।",
+        "3. जैविक घटक: उत्पादक (हरे पौधे), उपभोक्ता (शाकाहारी, मांसाहारी, सर्वाहारी, परजीवी) और अपघटक (जीवाणु, कवक)।",
+        "4. प्राकृतिक पारितंत्र: प्रकृति द्वारा स्वयं संतुलित — वन, तालाब, झील (पर्याप्त अपघटक उपस्थित)।",
+        "5. कृत्रिम पारितंत्र: मानव द्वारा निर्मित — बगीचा, खेत, एक्वेरियम (मानव देखभाल व नियमित सफाई आवश्यक)।"
+      ],
+      "answerPointsEn": [
+        "1. Definition: A self-sustaining functional unit formed by all living organisms interacting with non-living factors.",
+        "2. Abiotic factors: Temperature, rainfall, wind, sunlight, soil, and minerals.",
+        "3. Biotic components: Producers (green plants), consumers (herbivores, carnivores, omnivores, parasites), and decomposers (bacteria, fungi).",
+        "4. Natural ecosystems: Self-regulated — forests, ponds, lakes.",
+        "5. Artificial ecosystems: Man-made — gardens, crop fields, aquariums requiring maintenance."
+      ]
+    },
+    {
+      "id": "bio10-ch5-l02",
+      "year": "Board Pattern",
+      "marks": 5,
+      "question": "पारितंत्र में ऊर्जा प्रवाह का विस्तृत वर्णन कीजिए। 10% नियम समझाते हुए कारण बताइए कि ऊर्जा प्रवाह एकदिशीय क्यों है और आहार श्रृंखलाएँ छोटी क्यों होती हैं।",
+      "questionEn": "Describe energy flow in an ecosystem. Explain the 10% law, why flow is unidirectional, and why food chains stay short.",
+      "answerPoints": [
+        "1. सौर ऊर्जा अवशोषण: स्थलीय हरे पौधे सूर्य प्रकाश का केवल ~1% भाग रासायनिक (खाद्य) ऊर्जा में परिवर्तित करते हैं।",
+        "2. 10% नियम: प्रत्येक पोषी स्तर पर औसतन 10% ऊर्जा अगले स्तर को जाती है; 90% ऊष्मा, श्वसन व जैविक क्रियाओं में खर्च होती है।",
+        "3. उदाहरण गणना: उत्पादक (10,000 J) → शाकाहारी (1,000 J) → मांसाहारी (100 J) → शीर्ष मांसाहारी (10 J)।",
+        "4. एकदिशीय प्रवाह: स्वपोषियों द्वारा ग्रहण की गई ऊर्जा सूर्य को वापस नहीं लौटती और शाकाहारी से पौधों को वापस नहीं जाती।",
+        "5. छोटी आहार श्रृंखला: 3–4 चरणों के बाद शेष उपयोगी ऊर्जा इतनी कम होती है कि उससे आगे के स्तर का जीवन संभव नहीं रहता।"
+      ],
+      "answerPointsEn": [
+        "1. Solar capture: Terrestrial plants convert only ~1% of incident sunlight into food energy.",
+        "2. 10% law: Only ~10% energy transfers upward at each step; ~90% is lost as heat and metabolism.",
+        "3. Sample calculation: Producers (10,000 J) → Herbivores (1,000 J) → Carnivores (100 J) → Top carnivores (10 J).",
+        "4. Unidirectionality: Energy captured by producers cannot return to the Sun or backwards to lower levels.",
+        "5. Short chains: Negligible usable energy remains after 3–4 transfers."
+      ]
+    },
+    {
+      "id": "bio10-ch5-l03",
+      "year": "Board Pattern",
+      "marks": 5,
+      "question": "ओज़ोन परत क्या है? समतापमंडल में यह कैसे बनती है, इसके क्षरण के प्रमुख कारण व दुष्प्रभाव क्या हैं, और इसे बचाने हेतु क्या वैश्विक प्रयास हुए?",
+      "questionEn": "What is the ozone layer? Explain how it forms, causes and effects of its depletion, and international steps taken to protect it.",
+      "answerPoints": [
+        "1. परिचय: समतापमंडल में स्थित O₃ गैस की सुरक्षात्मक परत जो सूर्य की हानिकारक UV किरणों को पृथ्वी पर पहुँचने से रोकती है।",
+        "2. निर्माण समीकरण: UV द्वारा O₂ टूटता है (O₂ → O + O), फिर O + O₂ → O₃ (ओज़ोन)।",
+        "3. क्षरण का कारण: रेफ्रिजरेटर, AC और अग्निशामकों में प्रयुक्त CFCs (क्लोरोफ्लोरोकार्बन) 1980 के बाद से ओज़ोन नष्ट कर रहे हैं।",
+        "4. दुष्प्रभाव: त्वचा कैंसर, मोतियाबिंद, कमजोर प्रतिरक्षा प्रणाली व फसलों तथा जलीय जीवों को भारी क्षति।",
+        "5. वैश्विक उपाय: 1987 में UNEP समझौते द्वारा सभी देशों ने CFC उत्पादन को 1986 के स्तर पर सीमित करने और CFC-मुक्त उपकरण बनाने का संकल्प लिया।"
+      ],
+      "answerPointsEn": [
+        "1. Definition: Stratospheric shield of O₃ molecules absorbing harmful UV radiation.",
+        "2. Formation: UV splits O₂ → O + O; then O + O₂ → O₃.",
+        "3. Cause of depletion: CFCs from refrigerators, ACs, and fire extinguishers broke down ozone from the 1980s onward.",
+        "4. Effects: Skin cancer, cataracts, immune damage, and harm to crops and aquatic life.",
+        "5. Global step: 1987 UNEP agreement froze CFC production at 1986 levels and promoted CFC-free appliances."
+      ]
+    },
+    {
+      "id": "bio10-ch5-l04",
+      "year": "Board Pattern",
+      "marks": 5,
+      "question": "जैव-आवर्धन (Biological Magnification) की प्रक्रिया को उदाहरण सहित समझाइए तथा बताइए कि खेतों में पीड़कनाशकों का अंधाधुंध प्रयोग मानव स्वास्थ्य को कैसे प्रभावित करता है।",
+      "questionEn": "Explain biological magnification with an example and describe how excessive pesticide use affects human health.",
+      "answerPoints": [
+        "1. परिभाषा: DDT जैसे अजैव निम्नीकरणीय विषैले रसायनों की सांद्रता का प्रत्येक पोषी स्तर पर क्रमशः बढ़ते जाना जैव-आवर्धन कहलाता है।",
+        "2. प्रवेश का मार्ग: वर्षा जल द्वारा रसायन मिट्टी व जलाशयों में पहुँचते हैं जहाँ से पौधे व प्लवक इन्हें अवशोषित कर लेते हैं।",
+        "3. उदाहरण प्रवाह: जल (न्यूनतम) → शैवाल → छोटी मछली → बड़ी मछली → मानव (सर्वाधिक सांद्रता)।",
+        "4. शरीर पर प्रभाव: ये रसायन शरीर में टूटते नहीं हैं; भोजन (सब्जी, अनाज, दूध, मांस) के साथ मानव वसा ऊतकों में जमा होकर गंभीर रोग पैदा करते हैं।",
+        "5. समाधान: जैविक खेती, प्राकृतिक कीट नियंत्रण और पीड़कनाशकों के सीमित व सुरक्षित उपयोग को बढ़ावा देना।"
+      ],
+      "answerPointsEn": [
+        "1. Definition: Progressive increase in concentration of non-biodegradable toxins (like DDT) up a food chain.",
+        "2. Entry route: Runoff washes pesticides into soil and water where plants and plankton absorb them.",
+        "3. Example chain: Water (lowest) → Algae → Small fish → Big fish → Humans (highest).",
+        "4. Health impact: Since they cannot be metabolised or excreted easily, they accumulate inside human tissues from crops, milk, and meat.",
+        "5. Solution: Organic farming, natural pest control, and reduced reliance on synthetic pesticides."
+      ]
+    },
+    {
+      "id": "bio10-ch5-l05",
+      "year": "Board Pattern",
+      "marks": 5,
+      "question": "जैव निम्नीकरणीय और अजैव निम्नीकरणीय कचरे में अंतर स्पष्ट कीजिए। घरेलू और सामुदायिक स्तर पर ठोस कचरा प्रबंधन के पाँच व्यावहारिक उपाय लिखिए।",
+      "questionEn": "Differentiate between biodegradable and non-biodegradable waste, and list five practical measures for household and community waste management.",
+      "answerPoints": [
+        "1. अंतर: जैव निम्नीकरणीय कचरा (छिलके, कागज, लकड़ी) सूक्ष्मजीवों से टूट जाता है; अजैव निम्नीकरणीय (प्लास्टिक, काँच, DDT) लंबे समय तक नष्ट नहीं होता।",
+        "2. पृथक्करण: घर में ही गीले (हरा डिब्बा) और सूखे (नीला डिब्बा) कचरे को अलग-अलग रखना।",
+        "3. कम्पोस्टिंग: सब्जी/फल के छिलकों व बगीचे की पत्तियों से जैविक खाद बनाना।",
+        "4. प्लास्टिक में कमी: एकल-उपयोग पॉलीथीन छोड़कर कपड़े/जूट के थैले व स्टील की बोतल अपनाना।",
+        "5. 3R सिद्धांत एवं पुनर्चक्रण: Reduce, Reuse और Recycle (कागज, धातु, काँच को कबाड़ी/रीसाइक्लिंग केंद्र को देना)।"
+      ],
+      "answerPointsEn": [
+        "1. Difference: Biodegradable wastes (peels, paper, wood) decompose naturally; non-biodegradable wastes (plastics, glass, DDT) persist and pollute.",
+        "2. Segregation: Separate wet (green bin) and dry (blue bin) waste at source.",
+        "3. Composting: Convert kitchen and garden organic waste into nutrient-rich manure.",
+        "4. Cutting single-use plastic: Switch to cloth/jute bags and reusable steel bottles/containers.",
+        "5. 3R approach: Reduce consumption, Reuse items, and Recycle paper, glass, and metals responsibly."
+      ]
+    }
+  ]
+}

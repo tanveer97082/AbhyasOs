@@ -1,0 +1,901 @@
+{
+  "id": 3,
+  "unitId": "bio10-u2",
+  "unitLabel": "इकाई II · जनन, आनुवंशिकता एवं विकास",
+  "unitLabelEn": "Unit II · Reproduction, Heredity and Evolution",
+  "titleHindi": "जीवों में जनन",
+  "titleEnglish": "How Do Organisms Reproduce",
+  "bsebMarksRange": "5–6 अंक (BSEB) · ~6–7 अंक (CBSE)",
+  "overview": "जीवों में जनन (How Do Organisms Reproduce) कक्षा 10 जीव विज्ञान की इकाई II का अत्यंत महत्वपूर्ण अध्याय है। इसमें DNA प्रतिकृति व विभिन्नता का महत्व, अलैंगिक जनन की सभी विधियाँ (द्विखंडन, बहुखंडन, खंडन, पुनरुद्भवन, मुकुलन, कायिक प्रवर्धन व बीजाणु समासंघ), पुष्पीय पादपों में लैंगिक जनन (पुष्प की संरचना, परागण, निषेचन, बीज व फल निर्माण), मानव नर व मादा जनन तंत्र, मासिक धर्म (रजोधर्म), गर्भधारण व अपरा (Placenta), तथा जनन स्वास्थ्य (गर्भनिरोधक विधियाँ एवं STDs) का विस्तृत अध्ययन शामिल है।",
+  "overviewEn": "How Do Organisms Reproduce explores how species maintain continuity and generate variation. It covers DNA copying and variation, all modes of asexual reproduction (binary & multiple fission, fragmentation, regeneration, budding, vegetative propagation, spore formation), sexual reproduction in flowering plants (flower anatomy, pollination, fertilisation, seed & fruit formation), human male and female reproductive systems, menstruation, placenta, and reproductive health (contraceptive methods and STDs).",
+  "keyPointGroups": [
+    {
+      "heading": "DNA प्रतिकृति एवं अलैंगिक जनन की विधियाँ",
+      "points": [
+        "जनन में DNA की प्रतिकृति (कॉपी) बनना मूल घटना है; जैव-रासायनिक प्रक्रिया की सूक्ष्म त्रुटियों से विभिन्नताएँ (Variations) पैदा होती हैं जो बदलते पर्यावरण में प्रजाति के जीवित रहने (उत्तरजीविता) में सहायक होती हैं।",
+        "विखंडन: अमीबा व लीशमैनिया (द्विखंडन), प्लाज़्मोडियम (बहुखंडन)। खंडन: स्पाइरोगाइरा। पुनरुद्भवन: प्लेनेरिया व हाइड्रा। मुकुलन: यीस्ट व हाइड्रा। बीजाणु समासंघ: राइज़ोपस (ब्रेड मोल्ड)।",
+        "कायिक प्रवर्धन (जड़, तना, पत्ती से): ब्रायोफिलम की पत्तियों की कोर से कलियाँ, आलू/अदरक/गन्ना, तथा कृत्रिम रूप से कलम, दाब और ग्राफ्टिंग। लाभ: बीज रहित पौधे उगते हैं और जनक के समान गुण बने रहते हैं।",
+        "लैंगिक जनन में दो युग्मकों (अर्धसूत्री विभाजन द्वारा बने अगुणित — n) का संलयन होता है, जिससे गुणसूत्र संख्या स्थिर (2n) रहती है और अधिक विभिन्नताएँ आती हैं।"
+      ]
+    },
+    {
+      "heading": "पुष्पीय पादप एवं मानव लैंगिक जनन व स्वास्थ्य",
+      "points": [
+        "पुष्प में पुंकेसर (नर — परागकोश, तंतु) तथा स्त्रीकेसर (मादा — वर्तिकाग्र, वर्तिका, अंडाशय)। एकलिंगी पुष्प: पपीता, तरबूज; उभयलिंगी: गुड़हल, सरसों।",
+        "निषेचन के बाद बीजांड (Ovule) से बीज और अंडाशय (Ovary) से फल बनता है। भ्रूण को पोषण बीजपत्र (Cotyledons) से मिलता है।",
+        "मानव में शुक्राणु निर्माण वृषण (उदर गुहा के बाहर वृषण कोष में, कम तापमान हेतु) में होता है। अंडोत्सर्ग के बाद निषेचन अंडवाहिनी (फैलोपियन ट्यूब) में होता है और भ्रूण गर्भाशय में अपरा (Placenta) द्वारा पोषित होता है।",
+        "गर्भनिरोधक विधियाँ: रोधक/अवरोधी (कंडोम — STDs से भी सुरक्षा), रासायनिक (गर्भनिरोधक गोलियाँ), IUCD (कॉपर-T), तथा शल्यक्रिया (पुरुष नसबंदी / Vasectomy, महिला नसबंदी / Tubectomy)।"
+      ]
+    }
+  ],
+  "keyPointGroupsEn": [
+    {
+      "heading": "DNA Copying & Modes of Asexual Reproduction",
+      "points": [
+        "DNA copying is the core event in reproduction; slight biochemical inaccuracies create variations essential for species survival in changing environments.",
+        "Fission: Amoeba & Leishmania (binary), Plasmodium (multiple). Fragmentation: Spirogyra. Regeneration: Planaria & Hydra. Budding: Yeast & Hydra. Spore formation: Rhizopus (bread mould).",
+        "Vegetative propagation (roots, stems, leaves): Bryophyllum leaf notches, potato, ginger, sugarcane; artificial methods include cutting, layering, and grafting — keeps traits identical and works for seedless plants.",
+        "Sexual reproduction fuses two haploid (n) gametes formed by meiosis, restoring constant diploid (2n) chromosome number while generating greater variation."
+      ]
+    },
+    {
+      "heading": "Sexual Reproduction in Plants, Humans & Health",
+      "points": [
+        "Flower reproductive parts: stamen (male — anther & filament) and pistil/carpel (female — stigma, style, ovary). Unisexual: papaya, watermelon; bisexual: hibiscus, mustard.",
+        "Post-fertilisation: ovule develops into the seed, ovary ripens into the fruit, and cotyledons store food for the embryo.",
+        "In humans, testes lie outside the abdomen in the scrotum to stay 2–3°C cooler for sperm formation. Fertilisation occurs in the fallopian tube (oviduct); the embryo receives nutrition via the placenta.",
+        "Contraceptive methods: barrier (condoms — also prevent STDs), chemical (oral pills), IUCD (Copper-T), and surgical (vasectomy in males, tubectomy in females)."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "DNA प्रतिकृति (DNA Copying)",
+      "englishTerm": "DNA Copying",
+      "definition": "कोशिका विभाजन से पूर्व DNA अणु द्वारा अपनी एक समान (किंतु सूक्ष्म विभिन्नता वाली) प्रतिलिपि बनाना ताकि लक्षण अगली पीढ़ी में जाएँ।"
+    },
+    {
+      "term": "मुकुलन (Budding)",
+      "englishTerm": "Budding",
+      "definition": "जनक जीव के शरीर पर एक विशेष उभार (कलिका) विकसित होना जो पूर्ण जीव बनकर जनक से अलग हो जाता है (जैसे हाइड्रा, यीस्ट)।"
+    },
+    {
+      "term": "पुनरुद्भवन (Regeneration)",
+      "englishTerm": "Regeneration",
+      "definition": "पूर्ण विभेदित जीव के कटे हुए प्रत्येक शरीर खंड से पुनः संपूर्ण नए जीव का विकास होना (जैसे प्लेनेरिया)।"
+    },
+    {
+      "term": "कायिक प्रवर्धन (Vegetative Propagation)",
+      "englishTerm": "Vegetative Propagation",
+      "definition": "पौधों की जड़, तने या पत्ती जैसे कायिक भागों से उपयुक्त परिस्थितियों में नए पौधे विकसित होने की अलैंगिक विधि।"
+    },
+    {
+      "term": "परागण (Pollination)",
+      "englishTerm": "Pollination",
+      "definition": "परागकोश से परागकणों का वर्तिकाग्र तक स्थानांतरण — एक ही पुष्प में स्व-परागण तथा अन्य पुष्प पर पर-परागण।"
+    },
+    {
+      "term": "अपरा (Placenta)",
+      "englishTerm": "Placenta",
+      "definition": "गर्भाशय की भित्ति में धँसी तश्तरीनुमा विशेष संरचना जो माता के रक्त से भ्रूण को ग्लूकोज़ व O₂ देती है और अपशिष्ट निकालती है।"
+    },
+    {
+      "term": "रजोधर्म / मासिक धर्म (Menstruation)",
+      "englishTerm": "Menstruation",
+      "definition": "अंड के निषेचित न होने पर गर्भाशय की मोटी व स्पंजी आंतरिक परत का टूटकर रक्त और श्लेष्मा के रूप में योनि से बाहर निकलना (लगभग 2–8 दिन)।"
+    }
+  ],
+  "table": {
+    "title": "अलैंगिक जनन की प्रमुख विधियों का त्वरित सारांश",
+    "headers": [
+      "विधि",
+      "प्रमुख विशेषता",
+      "उदाहरण"
+    ],
+    "rows": [
+      [
+        "द्विखंडन (Binary Fission)",
+        "एक कोशिका दो समान भागों में बँटती है (निश्चित या किसी भी तल में)",
+        "अमीबा, लीशमैनिया"
+      ],
+      [
+        "बहुखंडन (Multiple Fission)",
+        "एक साथ अनेक संतति कोशिकाओं में विभाजन",
+        "प्लाज़्मोडियम (मलेरिया परजीवी)"
+      ],
+      [
+        "खंडन (Fragmentation)",
+        "परिपक्व होने पर शरीर छोटे टुकड़ों में टूटकर नए जीव बनाता है",
+        "स्पाइरोगाइरा"
+      ],
+      [
+        "पुनरुद्भवन (Regeneration)",
+        "विशेष कोशिकाओं द्वारा कटे हुए हिस्से से पूरा जीव बनना",
+        "प्लेनेरिया, हाइड्रा"
+      ],
+      [
+        "मुकुलन (Budding)",
+        "शरीर पर कलिका (Bud) उभरकर नया जीव बनाती है",
+        "हाइड्रा, यीस्ट"
+      ],
+      [
+        "बीजाणु समासंघ (Spore Formation)",
+        "बीजाणुधानी में मोटी भित्ति वाले सूक्ष्म बीजाणु बनते हैं",
+        "राइज़ोपस (ब्रेड मोल्ड)"
+      ]
+    ]
+  },
+  "tableEn": {
+    "title": "Quick Summary of Asexual Reproduction Methods",
+    "headers": [
+      "Method",
+      "Key Feature",
+      "Example"
+    ],
+    "rows": [
+      [
+        "Binary Fission",
+        "Single parent cell splits into two daughter cells",
+        "Amoeba, Leishmania"
+      ],
+      [
+        "Multiple Fission",
+        "Parent divides into many daughter cells simultaneously",
+        "Plasmodium (malaria parasite)"
+      ],
+      [
+        "Fragmentation",
+        "Mature filament breaks into pieces that grow into new individuals",
+        "Spirogyra"
+      ],
+      [
+        "Regeneration",
+        "Specialised cells rebuild an entire organism from cut body parts",
+        "Planaria, Hydra"
+      ],
+      [
+        "Budding",
+        "A small outgrowth (bud) grows and detaches as a new individual",
+        "Hydra, Yeast"
+      ],
+      [
+        "Spore Formation",
+        "Thick-walled spores inside sporangia survive harsh conditions",
+        "Rhizopus (bread mould)"
+      ]
+    ]
+  },
+  "importantFacts": [
+    "लीशमैनिया (कालाजार परजीवी) में द्विखंडन एक निश्चित तल (अनुदैर्ध्य) में होता है क्योंकि इसके एक सिरे पर चाबुक जैसी संरचना (फ्लैजेला) होती है।",
+    "पुनरुद्भवन और वास्तविक जनन अलग हैं — प्लेनेरिया को सामान्यतः जीवित रहने के लिए टुकड़ों में कटने का इंतजार नहीं करना पड़ता।",
+    "बीज के तीन भाग होते हैं: प्रांकुर (Plumule — भावी प्ररोह/तना), मूलांकुर (Radicle — भावी जड़), और बीजपत्र (Cotyledon — संचित भोजन)।",
+    "शुक्राणु निर्माण हेतु शरीर से लगभग 2–3°C कम तापमान आवश्यक है, इसलिए वृषण उदर गुहा के बाहर वृषण कोष में स्थित होते हैं।",
+    "प्रमुख यौन संचारित रोग (STDs): जीवाणुजनित — गोनोरिया और सिफलिस; विषाणुजनित — मस्सा (Wart) तथा HIV-AIDS।"
+  ],
+  "importantFactsEn": [
+    "In Leishmania (kala-azar parasite), binary fission occurs in a definite longitudinal plane because of its whip-like flagellum at one end.",
+    "Regeneration is not strictly identical to reproduction since organisms like Planaria do not depend on being cut up to reproduce normally.",
+    "A seed contains three key parts: plumule (future shoot), radicle (future root), and cotyledon (stored food reserve).",
+    "Sperm formation requires a temperature 2–3°C lower than normal body temperature, so testes are located outside the abdomen in the scrotum.",
+    "Common STDs: bacterial — gonorrhoea and syphilis; viral — warts and HIV-AIDS."
+  ],
+  "fullNotesHtml": "<section><h2>(A) अध्याय अवलोकन एवं अंक भार (Chapter Overview &amp; Weightage)</h2><p><strong>बोर्ड अंक भार:</strong> बिहार बोर्ड (BSEB) में <strong>5–6 अंक</strong> तथा CBSE कक्षा 10 विज्ञान में लगभग <strong>6–7 अंक</strong> का भार। <strong>कठिनाई स्तर:</strong> मध्यम (आरेख, तुलना और शब्दावली प्रधान)।</p><p><strong>पूर्व-अपेक्षित अवधारणाएँ (Prerequisites):</strong> कोशिका विभाजन (समसूत्री एवं अर्धसूत्री विभाजन की मूल समझ), गुणसूत्र व DNA की अवधारणा, तथा पौधे के मुख्य भाग।</p><p><strong>अति-महत्वपूर्ण विषय:</strong> अलैंगिक जनन की विधियाँ (विशेषकर द्विखंडन बनाम बहुखंडन, खंडन बनाम पुनरुद्भवन), पुष्प की अनुदैर्ध्य काट का चित्र, परागण बनाम निषेचन, मानव जनन तंत्र, अपरा का कार्य और गर्भनिरोधक विधियाँ।</p></section><section><h2>(B) विस्तृत विषय-वार अवधारणा नोट्स (Detailed Topic-Wise Concept Notes)</h2><h3>1. जनन में DNA प्रतिकृति और विभिन्नता का महत्व</h3><p>जनन केवल एक व्यक्ति के जीवित रहने के लिए आवश्यक नहीं, बल्कि प्रजाति की निरंतरता के लिए आवश्यक है। जनन की मूल घटना <strong>DNA प्रतिकृति (DNA Copying)</strong> है। चूँकि कोई भी जैव-रासायनिक प्रक्रिया पूर्णतः सटीक नहीं होती, इसलिए प्रतिलिपि बनते समय सूक्ष्म <strong>विभिन्नताएँ (Variations)</strong> उत्पन्न होती हैं। यदि पर्यावरण अचानक बदल जाए (जैसे जल का तापमान बढ़ना), तो अधिकांश जीव मर सकते हैं पर कुछ विभिन्नता-युक्त जीव (जैसे ऊष्मा-सहिष्णु जीवाणु) बच जाते हैं और प्रजाति को आगे बढ़ाते हैं।</p><h3>2. अलैंगिक जनन (Asexual Reproduction) की विधियाँ</h3><p>केवल एक ही जनक भाग लेता है और युग्मक संलयन नहीं होता:</p><ul><li><strong>विखंडन (Fission):</strong> एककोशिकीय जीवों में। <em>द्विखंडन:</em> अमीबा में किसी भी तल से दो समान कोशिकाएँ बनती हैं; <em>लीशमैनिया</em> (कालाजार परजीवी) में निश्चित अनुदैर्ध्य तल से विभाजन होता है। <em>बहुखंडन:</em> <em>प्लाज़्मोडियम</em> (मलेरिया परजीवी) एक साथ अनेक संतति कोशिकाएँ बनाता है।</li><li><strong>खंडन (Fragmentation):</strong> सरल बहुकोशिकीय जीव (जैसे <em>स्पाइरोगाइरा</em>) परिपक्व होने पर छोटे-छोटे खंडों में टूट जाते हैं और हर खंड नया जीव बन जाता है। (जटिल बहुकोशिकीय जीवों में कोशिकाएँ ऊतक/अंगों में विशिष्टीकृत होती हैं, इसलिए उनमें खंडन संभव नहीं।)</li><li><strong>पुनरुद्भवन (Regeneration):</strong> <em>प्लेनेरिया</em> और <em>हाइड्रा</em> के शरीर को कई टुकड़ों में काट देने पर प्रत्येक टुकड़े की विशेष कोशिकाएँ गुणित होकर पूरा जीव बना देती हैं।</li><li><strong>मुकुलन (Budding):</strong> <em>हाइड्रा</em> में बार-बार कोशिका विभाजन से एक कलिका (Bud) उभरती है जो पूर्ण जीव बनने पर जनक से अलग हो जाती है। <em>यीस्ट</em> में भी मुकुलन द्वारा कलिकाएँ बनती हैं।</li><li><strong>कायिक प्रवर्धन (Vegetative Propagation):</strong> पौधे की जड़, तने या पत्ती से नया पौधा बनना। उदाहरण: <em>ब्रायोफिलम</em> की पत्तियों के किनारों पर कलियाँ; आलू (तना/कंद), अदरक, गन्ना; कृत्रिम विधियाँ — कलम लगाना (गुलाब), दाब लगाना (चमेली), और ग्राफ्टिंग (आम)। <strong>लाभ:</strong> (i) केला, संतरा, गुलाब जैसे बीज-रहित पौधे उगते हैं; (ii) जल्दी फूल व फल आते हैं; (iii) आनुवंशिक रूप से जनक के समान पौधे बनते हैं।</li><li><strong>बीजाणु समासंघ (Spore Formation):</strong> <em>राइज़ोपस (ब्रेड मोल्ड)</em> के कवकतंतुओं के सिरे पर गोल संरचना (बीजाणुधानी / Sporangium) होती है जिसमें मोटी भित्ति वाले बीजाणु बनते हैं। मोटी भित्ति प्रतिकूल परिस्थितियों से बचाती है; नम सतह मिलते ही नए पौधे में अंकुरण होता है।</li></ul><h3>3. पुष्पीय पादपों में लैंगिक जनन</h3><p>लैंगिक जनन में दो युग्मक (नर व मादा) मिलते हैं। <strong>अर्धसूत्री विभाजन (Meiosis)</strong> द्वारा बने युग्मकों में गुणसूत्रों की संख्या आधी (n) होती है ताकि निषेचन के बाद युग्मनज (Zygote) में मूल संख्या (2n) पुनर्स्थापित हो सके।</p><ul><li><strong>पुष्प के चार भाग:</strong> बाह्यदल (Sepals — सुरक्षा), पंखुड़ियाँ (Petals — परागण हेतु कीट आकर्षण), <strong>पुंकेसर (Stamen — नर भाग:</strong> तंतु व परागकोश जिसमें परागकण होते हैं), और <strong>स्त्रीकेसर/कार्पेल (Pistil — मादा भाग:</strong> वर्तिकाग्र, वर्तिका, अंडाशय जिसमें बीजांड व अंड कोशिका होती है)।</li><li><strong>एकलिंगी पुष्प:</strong> केवल पुंकेसर या केवल स्त्रीकेसर (जैसे पपीता, तरबूज)। <strong>उभयलिंगी पुष्प:</strong> दोनों उपस्थित (जैसे गुड़हल, सरसों)।</li><li><strong>परागण (Pollination):</strong> परागकोश से परागकण का वर्तिकाग्र पर पहुँचना। एक ही पुष्प में हो तो <em>स्व-परागण</em>; उसी जाति के दूसरे पुष्प पर हो तो <em>पर-परागण</em> (वायु, जल या कीट द्वारा)।</li><li><strong>निषेचन व बीज निर्माण:</strong> वर्तिकाग्र पर अंकुरित परागकण से एक <strong>परागनली (Pollen tube)</strong> वर्तिका से होते हुए बीजांड तक पहुँचती है और नर युग्मक को अंड कोशिका से मिलाती है। निषेचन के बाद: <strong>युग्मनज → भ्रूण</strong>, <strong>बीजांड → कठोर आवरण युक्त बीज</strong>, <strong>अंडाशय → फल</strong>; जबकि पंखुड़ियाँ, बाह्यदल व पुंकेसर मुरझाकर झड़ जाते हैं। बीज में <em>प्रांकुर</em> (भावी तना), <em>मूलांकुर</em> (भावी जड़) और <em>बीजपत्र</em> (भोजन भंडार) होते हैं।</li></ul><h3>4. मानव जनन तंत्र एवं यौवनारंभ</h3><p>किशोरावस्था में लैंगिक परिपक्वता को <strong>यौवनारंभ (Puberty)</strong> कहते हैं — लड़कों में आवाज भारी होना, दाढ़ी-मूँछ आना; लड़कियों में स्तन विकास, मासिक चक्र शुरू होना आदि।</p><ul><li><strong>नर जनन तंत्र:</strong> (i) <strong>वृषण (Testes):</strong> उदर गुहा के बाहर <em>वृषण कोष (Scrotum)</em> में स्थित (शुक्राणु निर्माण हेतु शरीर से 2–3°C कम तापमान आवश्यक)। ये शुक्राणु व <em>टेस्टोस्टेरोन</em> हार्मोन बनाते हैं। (ii) <strong>शुक्रवाहिका (Vas deferens):</strong> शुक्राणुओं को मूत्राशय तक ले जाती है। (iii) <strong>प्रोस्टेट व शुक्राशय ग्रंथियाँ:</strong> तरल स्राव छोड़ती हैं जो शुक्राणुओं को पोषण और गतिशील माध्यम देता है। (iv) <strong>मूत्रमार्ग व शिश्न:</strong> मूत्र व शुक्राणु का साझा मार्ग।</li><li><strong>मादा जनन तंत्र:</strong> (i) <strong>अंडाशय (Ovaries):</strong> एक जोड़ी; हर माह एक अंड (मादा युग्मक) तथा <em>एस्ट्रोजन</em> हार्मोन बनाती है। (ii) <strong>अंडवाहिनी / फैलोपियन ट्यूब (Oviduct):</strong> अंड को गर्भाशय तक ले जाती है; <strong>निषेचन यहीं होता है</strong>। (iii) <strong>गर्भाशय (Uterus):</strong> थैलीनुमा अंग जहाँ निषेचित अंड (भ्रूण) रोपित होकर विकसित होता है। (iv) <strong>ग्रीवा व योनि:</strong> शुक्राणुओं के प्रवेश का मार्ग।</li><li><strong>अपरा (Placenta):</strong> गर्भाशय की भित्ति में धँसी विशेष तश्तरीनुमा संरचना जिसके भ्रूण-पक्ष में <em>रसांकुर (Villi)</em> और माता-पक्ष में रक्त स्थान होते हैं। यह माता से भ्रूण को <strong>ग्लूकोज़ और O<sub>2</sub></strong> प्रदान करती है तथा भ्रूण के अपशिष्ट पदार्थ माता के रक्त में स्थानांतरित करती है। (गर्भकाल लगभग 9 माह)।</li><li><strong>रजोधर्म / मासिक धर्म (Menstruation):</strong> हर माह गर्भाशय भ्रूण ग्रहण करने के लिए अपनी परत मोटी व स्पंजी बनाता है। यदि अंड का निषेचन नहीं होता, तो लगभग 1 दिन बाद अंड जीवित नहीं रहता और गर्भाशय की मोटी परत टूटकर रक्त व श्लेष्मा के रूप में 2–8 दिनों तक योनि से बाहर निकलती है।</li></ul><h3>5. जनन स्वास्थ्य (Reproductive Health)</h3><p>असुरक्षित यौन संपर्क से <strong>यौन संचारित रोग (STDs)</strong> फैलते हैं: जीवाणुजनित — <em>गोनोरिया व सिफलिस</em>; विषाणुजनित — <em>मस्सा (Warts) व HIV-AIDS</em>। अनचाहे गर्भ से बचाव व जनसंख्या नियंत्रण के लिए चार गर्भनिरोधक विधियाँ:</p><ol><li><strong>यांत्रिक/रोधक विधियाँ (Barrier):</strong> कंडोम (शुक्राणुओं को रोकता है + <em>STDs से भी बचाता है</em>)।</li><li><strong>रासायनिक विधियाँ (Hormonal pills):</strong> गर्भनिरोधक गोलियाँ हार्मोन संतुलन बदलकर अंडोत्सर्ग रोकती हैं (साइड इफेक्ट संभव)।</li><li><strong>गर्भ-अंतर-उपकरण (IUCD):</strong> कॉपर-T या लूप को गर्भाशय में रखा जाता है (कभी-कभी गर्भाशय में जलन)।</li><li><strong>शल्यक्रिया (Surgical):</strong> पुरुषों में शुक्रवाहिका को अवरुद्ध करना (<em>Vasectomy</em>) तथा महिलाओं में अंडवाहिनी को अवरुद्ध करना (<em>Tubectomy</em>) — दीर्घकालिक व स्थायी, पर संक्रमण का थोड़ा जोखिम।</li></ol></section><section><h2>(C) तुलनात्मक एवं त्वरित पुनरावृत्ति तालिकाएँ (Quick-Revision Comparison Tables)</h2><table><thead><tr><th>गुण</th><th>अलैंगिक जनन (Asexual)</th><th>लैंगिक जनन (Sexual)</th></tr></thead><tbody><tr><td>जनकों की संख्या</td><td>एक ही जनक</td><td>दो जनक (नर एवं मादा)</td></tr><tr><td>युग्मक निर्माण/संलयन</td><td>नहीं होता</td><td>अर्धसूत्री विभाजन से युग्मक व निषेचन होता है</td></tr><tr><td>विभिन्नता (Variation)</td><td>नगण्य (क्लोन जैसे संतति)</td><td>अधिक (विकास के लिए सहायक)</td></tr><tr><td>उदाहरण</td><td>अमीबा, हाइड्रा, ब्रायोफिलम, राइज़ोपस</td><td>पुष्पीय पादप, मनुष्य एवं उच्च जंतु</td></tr></tbody></table><table><thead><tr><th>गुण</th><th>स्व-परागण (Self-Pollination)</th><th>पर-परागण (Cross-Pollination)</th></tr></thead><tbody><tr><td>परागकण का स्थान</td><td>उसी पुष्प के वर्तिकाग्र पर</td><td>उसी जाति के दूसरे पौधे के पुष्प पर</td></tr><tr><td>माध्यम (वाहक)</td><td>सामान्यतः आवश्यकता नहीं</td><td>वायु, जल, कीट या पक्षी आवश्यक</td></tr><tr><td>विभिन्नता</td><td>कम</td><td>अधिक (स्वस्थ व उन्नत बीज)</td></tr></tbody></table><table><thead><tr><th>गुण</th><th>परागण (Pollination)</th><th>निषेचन (Fertilisation)</th></tr></thead><tbody><tr><td>प्रक्रिया</td><td>परागकण का वर्तिकाग्र तक स्थानांतरण</td><td>नर व मादा युग्मक का संलयन</td></tr><tr><td>स्थान</td><td>वर्तिकाग्र (बाहरी भाग)</td><td>बीजांड (अंडाशय के भीतर)</td></tr><tr><td>परिणाम</td><td>निषेचन की पूर्व-शर्त पूरी करता है</td><td>युग्मनज (Zygote) → भ्रूण → बीज व फल</td></tr></tbody></table></section><section><h2>(D) पाठ-आधारित आरेख एवं फ्लोचार्ट (Text-Based Diagrams &amp; Flowcharts)</h2><pre>1. पुष्पीय पादप में लैंगिक जनन का क्रम:\n\n[परागकोश: परागकण] ---(परागण)---&gt; [वर्तिकाग्र]\n                                      |\n                           (परागनली की वृद्धि: रसायनानुवर्तन)\n                                      v\n                          [बीजांड (अंडाशय के अंदर)]\n                       (नर युग्मक + अंड कोशिका = निषेचन)\n                                      |\n                                      v\n                          [युग्मनज (Zygote, 2n)]\n                                      |\n              +-----------------------+-----------------------+\n              v                                               v\n      [बीजांड --&gt; बीज]                                [अंडाशय --&gt; फल]\n   (प्रांकुर | मूलांकुर | बीजपत्र)\n\n2. मानव निषेचन एवं गर्भधारण प्रवाह:\n\n   [वृषण] --(शुक्राणु, n)--&gt; शुक्रवाहिका --&gt; योनि --&gt; गर्भाशय\n                                                        |\n   [अंडाशय] --(अंड, n)----&gt; अंडवाहिनी (Fallopian tube) &lt;+\n                                 |\n                         (निषेचन: Zygote 2n)\n                                 v\n                     [गर्भाशय में रोपण (Implantation)]\n                                 |\n                   [अपरा (Placenta) द्वारा पोषण व O2]\n                                 |\n                         (लगभग 9 माह विकास)\n                                 v\n                            [शिशु जन्म]</pre></section><section><h2>(E) व्यापक प्रश्न बैंक (Comprehensive Question Bank)</h2><p>इस अध्याय के नीचे संलग्न संरचित प्रश्न बैंक में पूर्ण हल सहित शामिल हैं: <strong>20 बहुविकल्पीय प्रश्न (MCQ)</strong> (8 सरल, 7 मध्यम, 5 कठिन जिनमें 2 अभिकथन-कारण प्रश्न शामिल हैं), <strong>10 अति-लघु उत्तरीय (2-अंक)</strong> प्रश्न, <strong>8 लघु उत्तरीय (3-अंक)</strong> चरण-दर-चरण हल सहित प्रश्न, तथा <strong>5 दीर्घ उत्तरीय (5-अंक)</strong> बोर्ड-पैटर्न प्रश्न।</p></section><section><h2>(F) सामान्य गलतियाँ एवं परीक्षक के जाल (Common Mistakes &amp; Examiner Traps)</h2><ol><li><strong>बीजांड और अंडाशय का रूपांतरण उल्टा लिखना:</strong> याद रखें — <em>बीजांड → बीज</em> (Ovule → Seed) और <em>अंडाशय → फल</em> (Ovary → Fruit)।</li><li><strong>मानव में निषेचन का स्थान गर्भाशय लिखना:</strong> निषेचन हमेशा <em>अंडवाहिनी (फैलोपियन ट्यूब)</em> में होता है, जबकि भ्रूण का विकास/रोपण <em>गर्भाशय</em> में होता है।</li><li><strong>STDs से सुरक्षा में कॉपर-T लिखना:</strong> कॉपर-T केवल गर्भनिरोधक है; <em>कंडोम</em> (रोधक विधि) ही HIV/सिफलिस जैसे STDs से सुरक्षा देता है।</li><li><strong>परागकोश में अंड या बीजांड समझना:</strong> परागकोश (पुंकेसर) में <em>परागकण (नर युग्मक)</em> होते हैं, जबकि बीजांड (अंडाशय) में <em>अंड कोशिका (मादा युग्मक)</em> होती है।</li><li><strong>अमीबा और प्लाज़्मोडियम का विभाजन मिलाना:</strong> अमीबा = <em>द्विखंडन</em> (दो कोशिकाएँ); प्लाज़्मोडियम = <em>बहुखंडन</em> (अनेक कोशिकाएँ)।</li><li><strong>वृषण के बाहर होने का कारण गलत लिखना:</strong> वृषण शरीर से बाहर इसलिए होते हैं ताकि शुक्राणु निर्माण के लिए <em>2–3°C कम तापमान</em> मिल सके।</li></ol></section><section><h2>(G) सक्रिय पुनरावृत्ति एवं स्व-जाँच चेकलिस्ट (Active Recall &amp; Self-Check)</h2><ol><li><strong>प्लाज़्मोडियम और लीशमैनिया में किस प्रकार का अलैंगिक जनन होता है?</strong> — प्लाज़्मोडियम: बहुखंडन; लीशमैनिया: निश्चित तल में द्विखंडन।</li><li><strong>ब्रायोफिलम पौधा किस भाग से कायिक प्रवर्धन करता है?</strong> — पत्ती के किनारों की कलियों से।</li><li><strong>निषेचन के बाद अंडाशय और बीजांड किसमें बदलते हैं?</strong> — अंडाशय → फल; बीजांड → बीज।</li><li><strong>मानव में निषेचन कहाँ संपन्न होता है?</strong> — अंडवाहिनी (फैलोपियन ट्यूब) में।</li><li><strong>भ्रूण को माँ के रक्त से पोषण व ऑक्सीजन कौन प्रदान करता है?</strong> — अपरा (Placenta)।</li><li><strong>कौन-सी गर्भनिरोधक विधि यौन संचारित रोगों (STDs) से भी बचाती है?</strong> — कंडोम (रोधक विधि)।</li><li><strong>किन्हीं दो विषाणुजनित यौन संचारित रोगों के नाम लिखिए।</strong> — मस्सा (Warts) और HIV-AIDS।</li><li><strong>बीज का कौन-सा भाग भावी तना और कौन-सा भाग भावी जड़ बनता है?</strong> — प्रांकुर (Plumule) → तना; मूलांकुर (Radicle) → जड़।</li></ol></section>",
+  "fullNotesHtmlEn": "<section><h2>(A) Chapter Overview &amp; Weightage</h2><p><strong>Board Exam Weightage:</strong> <strong>5–6 marks</strong> in Bihar Board (BSEB) and approximately <strong>6–7 marks</strong> in CBSE Class 10 Science. <strong>Difficulty Level:</strong> Moderate (diagram-, comparison-, and terminology-heavy).</p><p><strong>Prerequisites:</strong> Basic concepts of cell division (mitosis vs meiosis), chromosomes and DNA, and basic plant anatomy.</p><p><strong>High-Yield Topics:</strong> Asexual reproduction modes (binary vs multiple fission, fragmentation vs regeneration), longitudinal section of a flower, pollination vs fertilisation, human male/female reproductive systems, placenta function, and contraception/STDs.</p></section><section><h2>(B) Detailed Topic-Wise Concept Notes</h2><h3>1. DNA Copying and Importance of Variation</h3><p>Reproduction is essential not for an individual's survival, but for maintaining the continuity of a species. The fundamental event is <strong>DNA copying</strong>. Because no biochemical copying reaction is 100% accurate, subtle <strong>variations</strong> arise. When an ecosystem changes drastically (e.g., sudden rise in water temperature), most individuals may perish, yet variants adapted to the new condition survive and perpetuate the species.</p><h3>2. Modes of Asexual Reproduction</h3><p>Only one parent participates, with no gamete formation or fertilisation:</p><ul><li><strong>Fission:</strong> In unicellular organisms. <em>Binary fission:</em> Amoeba divides in any plane; <em>Leishmania</em> (kala-azar parasite) divides in a definite longitudinal plane due to its whip-like flagellum. <em>Multiple fission:</em> <em>Plasmodium</em> (malaria parasite) produces many daughter cells simultaneously.</li><li><strong>Fragmentation:</strong> Simple multicellular organisms like <em>Spirogyra</em> break into pieces upon maturation, each growing into a new individual. (Complex multicellular organisms cannot simply fragment because cells are organised into specialised tissues and organs.)</li><li><strong>Regeneration:</strong> Organisms like <em>Planaria</em> and <em>Hydra</em> can regenerate whole individuals from cut body segments through specialised cells that proliferate and differentiate.</li><li><strong>Budding:</strong> In <em>Hydra</em>, repeated cell division at one site forms a bud that develops into a tiny adult and detaches. <em>Yeast</em> also reproduces by budding.</li><li><strong>Vegetative Propagation:</strong> New plants arise from vegetative parts (roots, stems, leaves) — e.g., leaf-margin buds of <em>Bryophyllum</em>, potato tubers, ginger, sugarcane; artificial techniques include cutting, layering, and grafting. <strong>Advantages:</strong> (i) propagates seedless plants (banana, rose, jasmine); (ii) faster flowering and fruiting; (iii) genetically identical offspring retaining desirable parental traits.</li><li><strong>Spore Formation:</strong> In <em>Rhizopus</em> (bread mould), blob-like <strong>sporangia</strong> contain thick-walled spores that withstand harsh conditions and germinate on moist surfaces.</li></ul><h3>3. Sexual Reproduction in Flowering Plants</h3><p>Sexual reproduction combines DNA from two gametes produced via <strong>meiosis</strong> (halving chromosome count to haploid, <em>n</em>), so fertilisation restores the constant diploid number (<em>2n</em>) in the zygote while creating greater genetic variation.</p><ul><li><strong>Floral Anatomy:</strong> Sepals (protection), petals (attract pollinators), <strong>stamen</strong> (male: filament + anther containing pollen grains), and <strong>pistil/carpel</strong> (female: stigma, style, ovary containing ovules with egg cells).</li><li><strong>Unisexual flowers:</strong> Contain either stamen or pistil (papaya, watermelon). <strong>Bisexual flowers:</strong> Contain both (hibiscus, mustard).</li><li><strong>Pollination:</strong> Transfer of pollen grains from anther to stigma — <em>self-pollination</em> (same flower) vs <em>cross-pollination</em> (different flower of the same species via wind, water, or insects).</li><li><strong>Fertilisation &amp; Seed Formation:</strong> After landing on a suitable stigma, a <strong>pollen tube</strong> grows through the style into the ovule, delivering the male germ cell to fuse with the egg. Post-fertilisation: <strong>zygote → embryo</strong>, <strong>ovule → seed</strong> (tough coat), <strong>ovary → fruit</strong>; petals, sepals, and stamens shrivel and fall off. A seed has a <em>plumule</em> (future shoot), <em>radicle</em> (future root), and <em>cotyledon</em> (food reserve).</li></ul><h3>4. Human Reproductive Systems &amp; Puberty</h3><p>Sexual maturation during adolescence is <strong>puberty</strong> (deepening voice and facial hair in boys; breast development and onset of menstruation in girls).</p><ul><li><strong>Male Reproductive System:</strong> (i) <strong>Testes:</strong> Located outside the abdomen in the <em>scrotum</em> because sperm formation requires a temperature 2–3°C lower than body temperature; also secrete <em>testosterone</em>. (ii) <strong>Vas deferens:</strong> Transports sperm toward the urinary bladder duct. (iii) <strong>Seminal vesicles &amp; prostate gland:</strong> Add fluid supplying nutrition and easier transport. (iv) <strong>Urethra &amp; penis:</strong> Common passage for urine and sperm.</li><li><strong>Female Reproductive System:</strong> (i) <strong>Ovaries:</strong> Pair producing eggs (one per month) and <em>oestrogen</em>. (ii) <strong>Oviduct (Fallopian tube):</strong> Carries the egg to the uterus; <strong>site of fertilisation</strong>. (iii) <strong>Uterus:</strong> Elastic muscular bag where the embryo implants and grows. (iv) <strong>Cervix &amp; vagina:</strong> Birth canal and sperm entry passage.</li><li><strong>Placenta:</strong> A disc-like tissue embedded in the uterine wall with <em>villi</em> on the embryo's side surrounded by maternal blood spaces. It transfers <strong>glucose and O<sub>2</sub></strong> from mother to embryo and removes wastes into maternal blood (gestation ≈ 9 months).</li><li><strong>Menstruation:</strong> Every month the uterine lining thickens with blood vessels to receive an embryo. If the egg is unfertilised, the lining breaks down and exits through the vagina as blood and mucus lasting roughly 2–8 days.</li></ul><h3>5. Reproductive Health</h3><p>Unprotected sex transmits <strong>Sexually Transmitted Diseases (STDs)</strong>: bacterial — <em>gonorrhoea, syphilis</em>; viral — <em>warts, HIV-AIDS</em>. Contraceptive methods prevent unwanted pregnancy:</p><ol><li><strong>Mechanical Barriers:</strong> Condoms block sperm and <em>also protect against STDs</em>.</li><li><strong>Chemical Methods:</strong> Oral hormonal pills alter hormone balance to stop egg release (possible side effects).</li><li><strong>IUCDs:</strong> Devices like Copper-T placed in the uterus to prevent implantation (may cause irritation).</li><li><strong>Surgical Methods:</strong> Blocking vas deferens in males (<em>vasectomy</em>) or fallopian tubes in females (<em>tubectomy</em>) — highly effective long-term, minor infection risk if poorly done.</li></ol></section><section><h2>(C) Quick-Revision Comparison Tables</h2><table><thead><tr><th>Feature</th><th>Asexual Reproduction</th><th>Sexual Reproduction</th></tr></thead><tbody><tr><td>Number of Parents</td><td>Single parent</td><td>Two parents (male &amp; female)</td></tr><tr><td>Gametes &amp; Fertilisation</td><td>Absent</td><td>Present (meiosis + fusion)</td></tr><tr><td>Variation</td><td>Minimal (near-identical clones)</td><td>High (drives evolution)</td></tr><tr><td>Examples</td><td>Amoeba, Hydra, Bryophyllum, Rhizopus</td><td>Flowering plants, humans, animals</td></tr></tbody></table><table><thead><tr><th>Feature</th><th>Self-Pollination</th><th>Cross-Pollination</th></tr></thead><tbody><tr><td>Pollen Destination</td><td>Stigma of same flower</td><td>Stigma of another flower of same species</td></tr><tr><td>Pollinating Agent</td><td>Usually not required</td><td>Wind, water, insects, or birds</td></tr><tr><td>Genetic Variation</td><td>Low</td><td>High (healthier, adaptable seeds)</td></tr></tbody></table><table><thead><tr><th>Feature</th><th>Pollination</th><th>Fertilisation</th></tr></thead><tbody><tr><td>Definition</td><td>Transfer of pollen from anther to stigma</td><td>Fusion of male and female gametes</td></tr><tr><td>Location</td><td>Stigma (external floral surface)</td><td>Ovule inside the ovary</td></tr><tr><td>Result</td><td>Prepares for fertilisation</td><td>Zygote → embryo → seed &amp; fruit</td></tr></tbody></table></section><section><h2>(D) Text-Based Diagrams &amp; Flowcharts</h2><pre>1. SEXUAL REPRODUCTION IN FLOWERING PLANTS:\n\n[Anther: Pollen] ---(Pollination)---&gt; [Stigma]\n                                         |\n                         (Pollen tube grows: Chemotropism)\n                                         v\n                           [Ovule inside Ovary]\n                         (Male gamete + Egg = Fertilisation)\n                                         |\n                                         v\n                               [Zygote (2n)]\n                                         |\n                 +-----------------------+-----------------------+\n                 v                                               v\n         [Ovule --&gt; Seed]                                [Ovary --&gt; Fruit]\n     (Plumule | Radicle | Cotyledon)\n\n2. HUMAN FERTILISATION &amp; PREGNANCY:\n\n   [Testes] --(Sperm, n)--&gt; Vas deferens --&gt; Vagina --&gt; Uterus\n                                                          |\n   [Ovary] ---(Egg, n)----&gt; Oviduct (Fallopian tube) &lt;----+\n                                    |\n                          (Fertilisation: Zygote 2n)\n                                    v\n                       [Implantation in Uterus]\n                                    |\n                   [Placenta: Nutrition, O2 &amp; Wastes]\n                                    |\n                           (~9 months gestation)\n                                    v\n                               [Childbirth]</pre></section><section><h2>(E) Comprehensive Question Bank</h2><p>The structured question bank attached to this chapter contains <strong>20 solved MCQs</strong> (8 easy, 7 medium, 5 hard including 2 Assertion-Reason questions), <strong>10 Very Short (2-mark)</strong> questions, <strong>8 Short (3-mark)</strong> step-by-step questions, and <strong>5 Long (5-mark)</strong> board-pattern answers.</p></section><section><h2>(F) Common Mistakes &amp; Examiner Traps</h2><ol><li><strong>Swapping Ovule and Ovary Fates:</strong> Remember: <em>Ovule → Seed</em> and <em>Ovary → Fruit</em>.</li><li><strong>Stating Fertilisation Happens in the Uterus:</strong> In humans, fertilisation occurs in the <em>oviduct (fallopian tube)</em>; implantation and foetal growth happen in the <em>uterus</em>.</li><li><strong>Thinking Copper-T Blocks STDs:</strong> Only <em>barrier methods (condoms)</em> protect against STDs like HIV and syphilis.</li><li><strong>Confusing Anther Contents with Egg Cells:</strong> Anther holds <em>pollen grains (male)</em>; ovule holds the <em>egg cell (female)</em>.</li><li><strong>Mixing Amoeba vs Plasmodium Division:</strong> Amoeba = <em>binary fission</em>; Plasmodium = <em>multiple fission</em>.</li><li><strong>Forgetting Why Testes Are External:</strong> Scrotum keeps testes <em>2–3°C cooler</em> than body temperature for healthy sperm production.</li></ol></section><section><h2>(G) Active Recall &amp; Self-Check Checklist</h2><ol><li><strong>Which fission occurs in Plasmodium and Leishmania?</strong> — Plasmodium: multiple fission; Leishmania: definite-plane binary fission.</li><li><strong>Which part of Bryophyllum propagates new plants?</strong> — Leaf-margin buds/notches.</li><li><strong>After fertilisation, what do ovary and ovule become?</strong> — Ovary → fruit; ovule → seed.</li><li><strong>Where does fertilisation take place in humans?</strong> — Oviduct (fallopian tube).</li><li><strong>Which structure supplies nutrients and oxygen to the embryo?</strong> — Placenta.</li><li><strong>Which contraceptive also prevents STDs?</strong> — Condom (barrier method).</li><li><strong>Name two viral STDs.</strong> — Warts and HIV-AIDS.</li><li><strong>Which seed part forms shoot and which forms root?</strong> — Plumule → shoot; radicle → root.</li></ol></section>",
+  "mcqs": [
+    {
+      "id": "bio10-ch3-m01",
+      "year": "NCERT",
+      "difficulty": "easy",
+      "question": "अलैंगिक जनन मुकुलन द्वारा किसमें होता है?",
+      "questionEn": "Asexual reproduction takes place through budding in:",
+      "options": ["अमीबा", "यीस्ट", "प्लाज़्मोडियम", "लीशमैनिया"],
+      "optionsEn": ["Amoeba", "Yeast", "Plasmodium", "Leishmania"],
+      "correctIndex": 1,
+      "explanation": "यीस्ट और हाइड्रा में अलैंगिक जनन मुकुलन (Budding) द्वारा होता है।",
+      "explanationEn": "Yeast (and Hydra) reproduce asexually by budding."
+    },
+    {
+      "id": "bio10-ch3-m02",
+      "year": "NCERT",
+      "difficulty": "easy",
+      "question": "परागकोश में होते हैं:",
+      "questionEn": "The anther contains:",
+      "options": ["बाह्यदल", "अंडाशय", "अंडप", "परागकण"],
+      "optionsEn": ["Sepals", "Ovules", "Carpel", "Pollen grains"],
+      "correctIndex": 3,
+      "explanation": "परागकोश (Anther) पुंकेसर का भाग है जो परागकण उत्पन्न करता है।",
+      "explanationEn": "The anther of the stamen produces pollen grains."
+    },
+    {
+      "id": "bio10-ch3-m03",
+      "year": "NCERT",
+      "difficulty": "easy",
+      "question": "निम्नलिखित में से कौन मानव में मादा जनन तंत्र का भाग नहीं है?",
+      "questionEn": "Which of the following is NOT a part of the female reproductive system in human beings?",
+      "options": ["अंडाशय", "गर्भाशय", "शुक्रवाहिका", "डिंबवाहिनी (अंडवाहिनी)"],
+      "optionsEn": ["Ovary", "Uterus", "Vas deferens", "Fallopian tube"],
+      "correctIndex": 2,
+      "explanation": "शुक्रवाहिका (Vas deferens) नर जनन तंत्र का भाग है जो शुक्राणुओं का वहन करती है।",
+      "explanationEn": "Vas deferens is a part of the male reproductive system that transports sperm."
+    },
+    {
+      "id": "bio10-ch3-m04",
+      "year": "Board Pattern",
+      "difficulty": "easy",
+      "question": "प्लाज़्मोडियम (मलेरिया परजीवी) में किस प्रकार का अलैंगिक जनन होता है?",
+      "questionEn": "Which mode of asexual reproduction occurs in Plasmodium?",
+      "options": ["द्विखंडन", "बहुखंडन", "मुकुलन", "खंडन"],
+      "optionsEn": ["Binary fission", "Multiple fission", "Budding", "Fragmentation"],
+      "correctIndex": 1,
+      "explanation": "प्लाज़्मोडियम बहुखंडन द्वारा एक साथ अनेक संतति कोशिकाओं में विभाजित होता है।",
+      "explanationEn": "Plasmodium divides into many daughter cells simultaneously by multiple fission."
+    },
+    {
+      "id": "bio10-ch3-m05",
+      "year": "Board Pattern",
+      "difficulty": "easy",
+      "question": "ब्रायोफिलम के किस भाग से कायिक प्रवर्धन होता है?",
+      "questionEn": "Vegetative propagation in Bryophyllum occurs through its:",
+      "options": ["जड़", "तना", "पत्ती की कलियाँ", "पुष्प"],
+      "optionsEn": ["Root", "Stem", "Leaf buds", "Flower"],
+      "correctIndex": 2,
+      "explanation": "ब्रायोफिलम की पत्तियों के किनारों की कोरों में कलियाँ विकसित होती हैं जो नया पौधा बनाती हैं।",
+      "explanationEn": "Buds formed in notches along Bryophyllum leaf margins drop off and grow into new plants."
+    },
+    {
+      "id": "bio10-ch3-m06",
+      "year": "Board Pattern",
+      "difficulty": "easy",
+      "question": "निषेचन के बाद अंडाशय (Ovary) किसमें परिवर्तित हो जाता है?",
+      "questionEn": "After fertilisation, the ovary develops into a:",
+      "options": ["बीज", "फल", "पंखुड़ी", "जड़"],
+      "optionsEn": ["Seed", "Fruit", "Petal", "Root"],
+      "correctIndex": 1,
+      "explanation": "निषेचन के बाद अंडाशय तेजी से बढ़कर फल बनता है जबकि बीजांड बीज बन जाता है।",
+      "explanationEn": "The ovary ripens into the fruit, while the ovule develops into the seed."
+    },
+    {
+      "id": "bio10-ch3-m07",
+      "year": "Board Pattern",
+      "difficulty": "easy",
+      "question": "मनुष्य में निषेचन की प्रक्रिया कहाँ संपन्न होती है?",
+      "questionEn": "In humans, fertilisation occurs in the:",
+      "options": ["गर्भाशय", "योनि", "अंडवाहिनी (फैलोपियन ट्यूब)", "अंडाशय"],
+      "optionsEn": ["Uterus", "Vagina", "Oviduct (Fallopian tube)", "Ovary"],
+      "correctIndex": 2,
+      "explanation": "शुक्राणु और अंड का संलयन (निषेचन) अंडवाहिनी/फैलोपियन ट्यूब में होता है।",
+      "explanationEn": "Fusion of sperm and egg takes place in the oviduct (fallopian tube)."
+    },
+    {
+      "id": "bio10-ch3-m08",
+      "year": "Board Pattern",
+      "difficulty": "easy",
+      "question": "निम्न में से कौन-सा एक एकलिंगी पुष्प का उदाहरण है?",
+      "questionEn": "Which of the following is an example of a unisexual flower?",
+      "options": ["गुड़हल", "सरसों", "पपीता", "गुलाब"],
+      "optionsEn": ["Hibiscus", "Mustard", "Papaya", "Rose"],
+      "correctIndex": 2,
+      "explanation": "पपीता और तरबूज एकलिंगी पुष्प हैं जिनमें केवल पुंकेसर या केवल स्त्रीकेसर होता है।",
+      "explanationEn": "Papaya (and watermelon) bear unisexual flowers having either stamens or pistils."
+    },
+    {
+      "id": "bio10-ch3-m09",
+      "year": "Board Pattern",
+      "difficulty": "medium",
+      "question": "स्पाइरोगाइरा किस अलैंगिक विधि द्वारा जनन करता है?",
+      "questionEn": "Spirogyra reproduces asexually by:",
+      "options": ["मुकुलन", "खंडन (Fragmentation)", "बीजाणु समासंघ", "बहुखंडन"],
+      "optionsEn": ["Budding", "Fragmentation", "Spore formation", "Multiple fission"],
+      "correctIndex": 1,
+      "explanation": "स्पाइरोगाइरा परिपक्व होने पर छोटे-छोटे खंडों में टूटकर नए जीवों में बढ़ता है।",
+      "explanationEn": "Mature Spirogyra filaments break into fragments, each growing into a new individual."
+    },
+    {
+      "id": "bio10-ch3-m10",
+      "year": "Board Pattern",
+      "difficulty": "medium",
+      "question": "बीज का कौन-सा भाग भावी प्ररोह (तना) तथा कौन-सा भावी जड़ बनाता है?",
+      "questionEn": "Which parts of a seed develop into the future shoot and future root respectively?",
+      "options": [
+        "मूलांकुर एवं प्रांकुर",
+        "प्रांकुर एवं मूलांकुर",
+        "बीजपत्र एवं मूलांकुर",
+        "बीजावरण एवं प्रांकुर"
+      ],
+      "optionsEn": [
+        "Radicle and plumule",
+        "Plumule and radicle",
+        "Cotyledon and radicle",
+        "Seed coat and plumule"
+      ],
+      "correctIndex": 1,
+      "explanation": "प्रांकुर (Plumule) से प्ररोह/तना और मूलांकुर (Radicle) से जड़ विकसित होती है।",
+      "explanationEn": "Plumule forms the future shoot and radicle forms the future root."
+    },
+    {
+      "id": "bio10-ch3-m11",
+      "year": "Board Pattern",
+      "difficulty": "medium",
+      "question": "मानव में वृषण उदर गुहा के बाहर वृषण कोष में क्यों स्थित होते हैं?",
+      "questionEn": "Why are testes located outside the abdominal cavity in the scrotum?",
+      "options": [
+        "मूत्र निर्माण के लिए",
+        "शुक्राणु निर्माण हेतु शरीर से कम तापमान आवश्यक होने के कारण",
+        "हार्मोन को सीधे रक्त में रोकने के लिए",
+        "रक्तचाप कम करने के लिए"
+      ],
+      "optionsEn": [
+        "For urine formation",
+        "Because sperm formation needs a temperature lower than normal body temperature",
+        "To prevent hormones from entering the blood",
+        "To reduce blood pressure"
+      ],
+      "correctIndex": 1,
+      "explanation": "शुक्राणु निर्माण के लिए सामान्य शरीर तापमान से लगभग 2–3°C कम तापमान चाहिए।",
+      "explanationEn": "Sperm production requires a temperature 2–3°C below core body temperature."
+    },
+    {
+      "id": "bio10-ch3-m12",
+      "year": "Board Pattern",
+      "difficulty": "medium",
+      "question": "निम्नलिखित में से कौन-सा यौन संचारित रोग (STD) विषाणु (Virus) द्वारा होता है?",
+      "questionEn": "Which of the following sexually transmitted diseases (STDs) is caused by a virus?",
+      "options": ["गोनोरिया", "सिफलिस", "HIV-AIDS", "मलेरिया"],
+      "optionsEn": ["Gonorrhoea", "Syphilis", "HIV-AIDS", "Malaria"],
+      "correctIndex": 2,
+      "explanation": "गोनोरिया व सिफलिस जीवाणुजनित STDs हैं; HIV-AIDS और मस्सा (Warts) विषाणुजनित STDs हैं।",
+      "explanationEn": "Gonorrhoea and syphilis are bacterial STDs; HIV-AIDS and warts are viral STDs."
+    },
+    {
+      "id": "bio10-ch3-m13",
+      "year": "Board Pattern",
+      "difficulty": "medium",
+      "question": "माता के शरीर में गर्भस्थ भ्रूण को पोषण व ऑक्सीजन किसके द्वारा मिलती है?",
+      "questionEn": "The developing embryo receives nutrition and oxygen from the mother's blood through the:",
+      "options": ["अंडवाहिनी", "अपरा (Placenta)", "ग्रीवा", "मूत्राशय"],
+      "optionsEn": ["Oviduct", "Placenta", "Cervix", "Urinary bladder"],
+      "correctIndex": 1,
+      "explanation": "अपरा (Placenta) माता से ग्लूकोज़ व O₂ भ्रूण तक और भ्रूण का अपशिष्ट माता के रक्त में भेजती है।",
+      "explanationEn": "The placenta transfers glucose and oxygen from mother to embryo and removes wastes."
+    },
+    {
+      "id": "bio10-ch3-m14",
+      "year": "Board Pattern",
+      "difficulty": "medium",
+      "question": "निम्नलिखित में से कौन-सी गर्भनिरोधक विधि यौन संचारित रोगों (STDs) के संचरण को रोकने में भी सहायक है?",
+      "questionEn": "Which contraceptive method also helps prevent the transmission of sexually transmitted diseases (STDs)?",
+      "options": ["गर्भनिरोधक गोलियाँ", "कॉपर-T", "कंडोम (रोधक विधि)", "नलिका उच्छेदन (Tubectomy)"],
+      "optionsEn": ["Oral pills", "Copper-T", "Condom (barrier method)", "Tubectomy"],
+      "correctIndex": 2,
+      "explanation": "कंडोम शारीरिक अवरोध बनाता है जिससे शुक्राणु और रोगाणु दोनों का संचरण रुकता है।",
+      "explanationEn": "Condoms create a physical barrier that prevents both fertilisation and STD transmission."
+    },
+    {
+      "id": "bio10-ch3-m15",
+      "year": "Board Pattern",
+      "difficulty": "medium",
+      "question": "राइज़ोपस (ब्रेड मोल्ड) में किस संरचना के भीतर बीजाणु बनते हैं?",
+      "questionEn": "In Rhizopus (bread mould), spores are produced inside the:",
+      "options": ["कलिका (Bud)", "बीजाणुधानी (Sporangium)", "परागकोश", "पत्ती की कोर"],
+      "optionsEn": ["Bud", "Sporangium", "Anther", "Leaf margin"],
+      "correctIndex": 1,
+      "explanation": "कवकतंतु के ऊपरी सिरे पर स्थित गोल थैली जैसी बीजाणुधानी (Sporangium) में बीजाणु सुरक्षित रहते हैं।",
+      "explanationEn": "Spores develop inside blob-on-a-stick structures called sporangia."
+    },
+    {
+      "id": "bio10-ch3-m16",
+      "year": "Board Pattern",
+      "difficulty": "hard",
+      "question": "यदि किसी महिला में अंडवाहिनी (फैलोपियन ट्यूब) को अवरुद्ध कर दिया जाए, तो क्या होगा?",
+      "questionEn": "If a woman's fallopian tubes (oviducts) are blocked surgically, what happens?",
+      "options": [
+        "अंडाशय अंड नहीं बनाएगा",
+        "अंड गर्भाशय तक नहीं पहुँच सकेगा और निषेचन नहीं होगा",
+        "मासिक धर्म तुरंत बंद हो जाएगा",
+        "टेस्टोस्टेरोन बनने लगेगा"
+      ],
+      "optionsEn": [
+        "Ovaries will stop producing eggs",
+        "The egg cannot reach the uterus and fertilisation will not take place",
+        "Menstruation stops immediately",
+        "Testosterone starts being secreted"
+      ],
+      "correctIndex": 1,
+      "explanation": "ट्यूबेकटॉमी में अंडवाहिनी अवरुद्ध होने से अंड गर्भाशय तक नहीं पहुँच पाता और शुक्राणु से नहीं मिलता।",
+      "explanationEn": "Blocking the oviducts (tubectomy) prevents eggs from meeting sperm, stopping fertilisation."
+    },
+    {
+      "id": "bio10-ch3-m17",
+      "year": "Board Pattern",
+      "difficulty": "hard",
+      "question": "लैंगिक जनन करने वाले जीवों की अगली पीढ़ी में गुणसूत्रों की संख्या स्थिर कैसे बनी रहती है?",
+      "questionEn": "How does the chromosome number remain constant across generations in sexually reproducing organisms?",
+      "options": [
+        "निषेचन के समय आधे गुणसूत्र नष्ट हो जाते हैं",
+        "अर्धसूत्री विभाजन से बने अगुणित (n) युग्मकों के संलयन से 2n पुनर्स्थापित होता है",
+        "केवल मादा के गुणसूत्र संतान में जाते हैं",
+        "DNA प्रतिकृति नहीं होती"
+      ],
+      "optionsEn": [
+        "Half the chromosomes are destroyed during fertilisation",
+        "Haploid (n) gametes formed by meiosis fuse to restore diploid (2n) number",
+        "Only maternal chromosomes enter the offspring",
+        "DNA copying does not occur"
+      ],
+      "correctIndex": 1,
+      "explanation": "युग्मकों में अर्धसूत्री विभाजन से गुणसूत्र आधे (n) रह जाते हैं; नर व मादा युग्मक मिलने पर मूल 2n संख्या फिर बन जाती है।",
+      "explanationEn": "Meiosis halves chromosomes to haploid (n) in gametes; fusion restores the original diploid (2n) count."
+    },
+    {
+      "id": "bio10-ch3-m18",
+      "type": "assertion_reason",
+      "year": "Board Pattern",
+      "difficulty": "hard",
+      "question": "अभिकथन (A): जटिल बहुकोशिकीय जीव जैसे मनुष्य खंडन (Fragmentation) विधि से जनन नहीं कर सकते। कारण (R): जटिल जीवों में कोशिकाएँ ऊतकों और अंगों में विशिष्टीकृत एवं व्यवस्थित होती हैं।",
+      "questionEn": "Assertion (A): Complex multicellular organisms like humans cannot reproduce by fragmentation. Reason (R): In complex organisms, cells are specialised and organised into tissues and organs.",
+      "assertion": "जटिल बहुकोशिकीय जीव जैसे मनुष्य खंडन (Fragmentation) विधि से जनन नहीं कर सकते।",
+      "assertionEn": "Complex multicellular organisms like humans cannot reproduce by fragmentation.",
+      "reason": "जटिल जीवों में कोशिकाएँ ऊतकों और अंगों में विशिष्टीकृत एवं व्यवस्थित होती हैं।",
+      "reasonEn": "In complex organisms, cells are specialised and organised into tissues and organs.",
+      "options": [
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या करता है",
+        "A और R दोनों सत्य हैं पर R, A की सही व्याख्या नहीं है",
+        "A सत्य है पर R असत्य है",
+        "A असत्य है पर R सत्य है"
+      ],
+      "optionsEn": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is not the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "correctIndex": 0,
+      "explanation": "दोनों सत्य हैं; जटिल संरचना और विशिष्टीकरण ही सरल कोशिका-दर-कोशिका खंडन जनन को असंभव बनाता है।",
+      "explanationEn": "Both are true; tissue and organ specialisation directly prevents simple fragmentation reproduction."
+    },
+    {
+      "id": "bio10-ch3-m19",
+      "type": "assertion_reason",
+      "year": "Board Pattern",
+      "difficulty": "hard",
+      "question": "अभिकथन (A): किसी व्यक्ति द्वारा कॉपर-T का उपयोग करने से उसे HIV-AIDS जैसे रोगों से सुरक्षा मिल जाती है। कारण (R): कॉपर-T गर्भाशय में भ्रूण के रोपण को रोकने के लिए लगाया जाता है।",
+      "questionEn": "Assertion (A): Using Copper-T protects a woman from sexually transmitted diseases like HIV-AIDS. Reason (R): Copper-T is placed inside the uterus to prevent implantation/pregnancy.",
+      "assertion": "किसी व्यक्ति द्वारा कॉपर-T का उपयोग करने से उसे HIV-AIDS जैसे रोगों से सुरक्षा मिल जाती है।",
+      "assertionEn": "Using Copper-T protects a woman from sexually transmitted diseases like HIV-AIDS.",
+      "reason": "कॉपर-T गर्भाशय में भ्रूण के रोपण को रोकने के लिए लगाया जाता है।",
+      "reasonEn": "Copper-T is placed inside the uterus to prevent implantation/pregnancy.",
+      "options": [
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या करता है",
+        "A और R दोनों सत्य हैं पर R, A की सही व्याख्या नहीं है",
+        "A सत्य है पर R असत्य है",
+        "A असत्य है पर R सत्य है"
+      ],
+      "optionsEn": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is not the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "correctIndex": 3,
+      "explanation": "A असत्य है क्योंकि कॉपर-T STDs से सुरक्षा नहीं देता (केवल कंडोम देता है), जबकि R सत्य है।",
+      "explanationEn": "A is false because Copper-T offers no STD protection; R is true about preventing pregnancy inside the uterus."
+    },
+    {
+      "id": "bio10-ch3-m20",
+      "year": "Board Pattern",
+      "difficulty": "hard",
+      "question": "लीशमैनिया (कालाजार परजीवी) में द्विखंडन अमीबा से किस प्रकार भिन्न है?",
+      "questionEn": "How does binary fission in Leishmania differ from binary fission in Amoeba?",
+      "options": [
+        "लीशमैनिया में बहुखंडन होता है",
+        "लीशमैनिया में निश्चित अनुदैर्ध्य तल से विभाजन होता है",
+        "अमीबा में केवल मुकुलन होता है",
+        "लीशमैनिया में लैंगिक जनन होता है"
+      ],
+      "optionsEn": [
+        "Leishmania undergoes multiple fission",
+        "Leishmania divides in a definite longitudinal plane",
+        "Amoeba reproduces only by budding",
+        "Leishmania reproduces sexually"
+      ],
+      "correctIndex": 1,
+      "explanation": "लीशमैनिया के एक सिरे पर चाबुक जैसी फ्लैजेला संरचना होने के कारण उसमें द्विखंडन एक निश्चित तल में होता है।",
+      "explanationEn": "Because of its whip-like flagellum at one end, Leishmania undergoes binary fission in a definite plane."
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "bio10-ch3-s01",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "DNA प्रतिकृति का प्रजनन में क्या महत्व है?",
+      "questionEn": "What is the importance of DNA copying in reproduction?",
+      "answerPoints": [
+        "DNA में शरीर की संरचना और कार्य का मूल ब्लूप्रिंट होता है; इसकी प्रतिकृति से जनक के मूल लक्षण संतति पीढ़ी में स्थानांतरित होते हैं।",
+        "प्रतिकृति में उत्पन्न सूक्ष्म विभिन्नताएँ बदलते पर्यावरण में प्रजाति के जीवित रहने की संभावना बढ़ाती हैं।"
+      ],
+      "answerPointsEn": [
+        "DNA holds the cellular blueprint; copying transmits basic parental body design to offspring.",
+        "Minor inaccuracies create variations that help the species survive environmental changes."
+      ]
+    },
+    {
+      "id": "bio10-ch3-s02",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "द्विखंडन बहुखंडन से किस प्रकार भिन्न है?",
+      "questionEn": "How does binary fission differ from multiple fission?",
+      "answerPoints": [
+        "द्विखंडन: एक जनक कोशिका दो समान संतति कोशिकाओं में बँटती है (उदा.: अमीबा, लीशमैनिया)।",
+        "बहुखंडन: एक जनक कोशिका एक साथ अनेक संतति कोशिकाओं में विभाजित होती है (उदा.: प्लाज़्मोडियम)।"
+      ],
+      "answerPointsEn": [
+        "Binary fission: One parent cell splits into two daughter cells (Amoeba, Leishmania).",
+        "Multiple fission: One parent cell divides into many daughter cells simultaneously (Plasmodium)."
+      ]
+    },
+    {
+      "id": "bio10-ch3-s03",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "बीजाणु द्वारा जनन से जीव किस प्रकार लाभान्वित होता है?",
+      "questionEn": "How will an organism be benefited if it reproduces through spores?",
+      "answerPoints": [
+        "बीजाणु एक मोटी भित्ति से ढके होते हैं जो उन्हें गर्मी, सूखे जैसी प्रतिकूल परिस्थितियों से बचाती है।",
+        "अनेक हल्के बीजाणु एक साथ हवा में फैलकर नम सतह मिलते ही नए पौधों में अंकुरित हो जाते हैं।"
+      ],
+      "answerPointsEn": [
+        "Spores have thick protective walls helping them survive harsh conditions like heat and dryness.",
+        "Large numbers of light spores disperse widely and germinate once they land on moist surfaces."
+      ]
+    },
+    {
+      "id": "bio10-ch3-s04",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "परागण क्रिया निषेचन से किस प्रकार भिन्न है?",
+      "questionEn": "How is the process of pollination different from fertilisation?",
+      "answerPoints": [
+        "परागण: परागकोश से परागकणों का वर्तिकाग्र तक स्थानांतरण है।",
+        "निषेचन: बीजांड के भीतर नर युग्मक और मादा अंड कोशिका का संलयन (युग्मनज निर्माण) है।"
+      ],
+      "answerPointsEn": [
+        "Pollination: Transfer of pollen grains from anther to stigma.",
+        "Fertilisation: Fusion of male gamete and female egg cell inside the ovule to form a zygote."
+      ]
+    },
+    {
+      "id": "bio10-ch3-s05",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "कुछ पौधों को उगाने के लिए कायिक प्रवर्धन का उपयोग क्यों किया जाता है?",
+      "questionEn": "Why is vegetative propagation practised for growing some types of plants?",
+      "answerPoints": [
+        "केला, संतरा, गुलाब और चमेली जैसे पौधों ने बीज उत्पन्न करने की क्षमता खो दी है।",
+        "इस विधि से कम समय में फूल-फल आते हैं और नए पौधे आनुवंशिक रूप से जनक के समान गुण वाले होते हैं।"
+      ],
+      "answerPointsEn": [
+        "Plants like banana, orange, rose, and jasmine have lost the capacity to produce viable seeds.",
+        "It gives earlier flowering/fruiting and genetically identical plants preserving desirable traits."
+      ]
+    },
+    {
+      "id": "bio10-ch3-s06",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "ऋतुस्राव (मासिक धर्म) क्यों होता है?",
+      "questionEn": "Why does menstruation occur?",
+      "answerPoints": [
+        "हर माह गर्भाशय निषेचित अंड ग्रहण करने हेतु अपनी आंतरिक परत को मोटी और स्पंजी बनाता है।",
+        "जब अंड का निषेचन नहीं होता तो यह परत टूटकर रक्त व श्लेष्मा के रूप में 2–8 दिनों तक योनि से बाहर निकलती है।"
+      ],
+      "answerPointsEn": [
+        "Every month the uterus prepares a thick, spongy lining to receive a fertilised egg.",
+        "If fertilisation does not happen, the lining breaks down and exits as blood and mucus lasting 2–8 days."
+      ]
+    },
+    {
+      "id": "bio10-ch3-s07",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "शुक्राशय एवं प्रोस्टेट ग्रंथि की क्या भूमिका है?",
+      "questionEn": "What is the role of the seminal vesicles and the prostate gland?",
+      "answerPoints": [
+        "ये ग्रंथियाँ एक तरल पदार्थ स्रावित करती हैं जो शुक्राणुओं को स्थानांतरण के लिए सुगम तरल माध्यम देता है।",
+        "यह तरल शुक्राणुओं को गतिशील रहने हेतु पोषण भी प्रदान करता है।"
+      ],
+      "answerPointsEn": [
+        "They add secretions placing sperms in a fluid medium for easier transport.",
+        "The fluid also provides nutrition to keep sperms active and motile."
+      ]
+    },
+    {
+      "id": "bio10-ch3-s08",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "माँ के शरीर में गर्भस्थ भ्रूण को पोषण किस प्रकार प्राप्त होता है?",
+      "questionEn": "How does the embryo get nourishment inside the mother's body?",
+      "answerPoints": [
+        "गर्भाशय की भित्ति में धँसी तश्तरीनुमा संरचना अपरा (Placenta) के माध्यम से पोषण मिलता है।",
+        "अपरा द्वारा माता के रक्त से ग्लूकोज़ व O₂ भ्रूण तक पहुँचते हैं और अपशिष्ट वापस माता के रक्त में जाते हैं।"
+      ],
+      "answerPointsEn": [
+        "Nourishment occurs via the placenta, a disc-like tissue embedded in the uterine wall.",
+        "Glucose and oxygen pass from mother's blood to the embryo while wastes move back into maternal blood."
+      ]
+    },
+    {
+      "id": "bio10-ch3-s09",
+      "year": "Board Pattern",
+      "marks": 2,
+      "question": "स्व-परागण तथा पर-परागण में दो अंतर लिखिए।",
+      "questionEn": "State two differences between self-pollination and cross-pollination.",
+      "answerPoints": [
+        "स्व-परागण: उसी पुष्प के वर्तिकाग्र पर परागकण गिरते हैं; वाहक की आवश्यकता नहीं होती व विभिन्नता कम होती है।",
+        "पर-परागण: उसी जाति के दूसरे पौधे के पुष्प पर परागकण पहुँचते हैं; कीट/वायु/जल आवश्यक हैं व विभिन्नता अधिक होती है।"
+      ],
+      "answerPointsEn": [
+        "Self-pollination: Transfer within the same flower; no agent needed and less variation.",
+        "Cross-pollination: Transfer to another flower of same species; requires wind/water/insects and produces greater variation."
+      ]
+    },
+    {
+      "id": "bio10-ch3-s10",
+      "year": "Board Pattern",
+      "marks": 2,
+      "question": "किन्हीं दो जीवाणुजनित और दो विषाणुजनित यौन संचारित रोगों (STDs) के नाम लिखिए।",
+      "questionEn": "Name two bacterial and two viral sexually transmitted diseases (STDs).",
+      "answerPoints": [
+        "जीवाणुजनित STDs: गोनोरिया (Gonorrhoea) और सिफलिस (Syphilis)।",
+        "विषाणुजनित STDs: मस्सा (Warts) और HIV-AIDS।"
+      ],
+      "answerPointsEn": [
+        "Bacterial STDs: Gonorrhoea and Syphilis.",
+        "Viral STDs: Warts and HIV-AIDS."
+      ]
+    },
+    {
+      "id": "bio10-ch3-s11",
+      "year": "NCERT",
+      "marks": 3,
+      "question": "विभिन्नता (Variation) किसी स्पीशीज़ के लिए तो लाभदायक है परंतु व्यष्टि (एक जीव) के लिए आवश्यक नहीं है, क्यों?",
+      "questionEn": "Why is variation beneficial to the species but not necessarily for the individual?",
+      "answerPoints": [
+        "1. स्थिर पर्यावरण में एक सामान्य जीव बिना विभिन्नता के भी आसानी से जीवित रह सकता है।",
+        "2. परंतु यदि पर्यावरण अचानक बदल जाए (जैसे तापमान या रोग), तो अधिकांश जीव मर सकते हैं।",
+        "3. ऐसे समय में कुछ विभिन्नता-युक्त जीव (जैसे ऊष्मा-सहिष्णु) बच जाते हैं और पूरी स्पीशीज़ को विलुप्त होने से बचा लेते हैं।"
+      ],
+      "answerPointsEn": [
+        "1. In a stable environment, an individual survives well without any new variation.",
+        "2. If conditions change drastically (temperature, disease), most individuals may perish.",
+        "3. A few variants suited to the new condition survive, preserving the species as a whole."
+      ]
+    },
+    {
+      "id": "bio10-ch3-s12",
+      "year": "NCERT",
+      "marks": 3,
+      "question": "क्या जटिल संरचना वाले जीव पुनरुद्भवन द्वारा नई संतति उत्पन्न कर सकते हैं? कारण बताइए।",
+      "questionEn": "Can you think of reasons why more complex organisms cannot give rise to new individuals through regeneration?",
+      "answerPoints": [
+        "1. नहीं, जटिल बहुकोशिकीय जीवों में सरल कोशिका विभाजन द्वारा नया जीव बनाना संभव नहीं है।",
+        "2. उनकी कोशिकाएँ ऊतकों और विशिष्ट अंगों में व्यवस्थित होती हैं जो अलग-अलग स्थानों पर कार्य करते हैं।",
+        "3. प्लेनेरिया जैसी सरल संरचना की तुलना में जटिल जीवों में प्रत्येक अंग का क्रमिक विकास विशेष जनन कोशिकाओं से ही संभव है।"
+      ],
+      "answerPointsEn": [
+        "1. No, complex organisms cannot reproduce simply by regeneration.",
+        "2. Their cells are organised into specialised tissues and organs placed at definite positions.",
+        "3. Such complexity requires dedicated reproductive cells and sequential embryonic development."
+      ]
+    },
+    {
+      "id": "bio10-ch3-s13",
+      "year": "NCERT",
+      "marks": 3,
+      "question": "यदि कोई महिला कॉपर-T का प्रयोग कर रही है, तो क्या यह उसकी यौन-संचरित रोगों से रक्षा करेगा? स्पष्ट कीजिए।",
+      "questionEn": "If a woman is using a Copper-T, will it help in protecting her from sexually transmitted diseases? Explain.",
+      "answerPoints": [
+        "1. नहीं, कॉपर-T केवल एक गर्भ-अंतर-उपकरण (IUCD) है जो गर्भाशय में भ्रूण के रोपण को रोकता है।",
+        "2. यह यौन संपर्क के दौरान शारीरिक तरलों और रोगाणुओं के संचरण को नहीं रोक सकता।",
+        "3. HIV-AIDS या सिफलिस जैसे STDs से बचाव के लिए केवल कंडोम जैसी रोधक विधि ही प्रभावी है।"
+      ],
+      "answerPointsEn": [
+        "1. No, Copper-T is an intrauterine device that only prevents implantation inside the uterus.",
+        "2. It does not block contact between body fluids or pathogens during intercourse.",
+        "3. Only barrier methods like condoms protect against STDs such as HIV-AIDS and syphilis."
+      ]
+    },
+    {
+      "id": "bio10-ch3-s14",
+      "year": "NCERT",
+      "marks": 3,
+      "question": "यौवनारंभ के समय लड़कियों में कौन-से तीन मुख्य परिवर्तन दिखाई देते हैं?",
+      "questionEn": "What are the changes seen in girls at the time of puberty?",
+      "answerPoints": [
+        "1. स्तनों के आकार में वृद्धि होने लगती है और उनके अग्रभाग की त्वचा का रंग गहरा होता है।",
+        "2. बगल और जाँघों के मध्य जननांगी क्षेत्र में बाल उग आते हैं, त्वचा तैलीय होकर मुँहासे हो सकते हैं।",
+        "3. अंडाशय में अंड परिपक्व होने लगते हैं तथा मासिक धर्म (रजोधर्म) आरंभ हो जाता है।"
+      ],
+      "answerPointsEn": [
+        "1. Breast size begins to increase and nipples darken.",
+        "2. Hair grows in armpits and genital area; skin becomes oily and pimples may appear.",
+        "3. Ovaries start releasing mature eggs and menstruation begins."
+      ]
+    },
+    {
+      "id": "bio10-ch3-s15",
+      "year": "Board Pattern",
+      "marks": 3,
+      "question": "अलैंगिक जनन की तुलना में लैंगिक जनन के तीन मुख्य लाभ लिखिए।",
+      "questionEn": "What are the three main advantages of sexual reproduction over asexual reproduction?",
+      "answerPoints": [
+        "1. दो भिन्न जनकों के DNA मिलने से अधिक आनुवंशिक विभिन्नताएँ (Variations) उत्पन्न होती हैं।",
+        "2. बदलते पर्यावरण में प्रजाति के अनुकूलन और जीवित रहने की क्षमता बढ़ जाती है।",
+        "3. यही विभिन्नताएँ दीर्घकाल में जैव विकास (Evolution) का आधार बनती हैं।"
+      ],
+      "answerPointsEn": [
+        "1. Combining DNA from two distinct parents generates greater genetic variation.",
+        "2. Enhances adaptability and survival of the species in changing environments.",
+        "3. Drives long-term biological evolution."
+      ]
+    },
+    {
+      "id": "bio10-ch3-s16",
+      "year": "Board Pattern",
+      "marks": 3,
+      "question": "पुष्प में निषेचन के पश्चात होने वाले तीन प्रमुख परिवर्तन लिखिए।",
+      "questionEn": "List three major post-fertilisation changes that occur in a flower.",
+      "answerPoints": [
+        "1. युग्मनज (Zygote) बार-बार विभाजित होकर बीजांड के भीतर भ्रूण (Embryo) बनाता है।",
+        "2. बीजांड (Ovule) एक कठोर आवरण विकसित करके बीज (Seed) बन जाता है।",
+        "3. अंडाशय (Ovary) तेजी से बढ़कर फल (Fruit) बनता है, जबकि बाह्यदल, पंखुड़ियाँ व पुंकेसर मुरझाकर झड़ जाते हैं।"
+      ],
+      "answerPointsEn": [
+        "1. Zygote divides repeatedly to form an embryo inside the ovule.",
+        "2. The ovule develops a tough coat and transforms into a seed.",
+        "3. The ovary grows and ripens into a fruit, while sepals, petals, and stamens wither and fall off."
+      ]
+    },
+    {
+      "id": "bio10-ch3-s17",
+      "year": "Board Pattern",
+      "marks": 3,
+      "question": "गर्भनिरोध की तीन प्रमुख विधियों का संक्षेप में वर्णन कीजिए।",
+      "questionEn": "Briefly describe three different methods of contraception.",
+      "answerPoints": [
+        "1. रोधक (Barrier) विधि: कंडोम शुक्राणुओं को अंड तक पहुँचने से रोकता है और STDs से भी सुरक्षा देता है।",
+        "2. रासायनिक/गोलियाँ एवं IUCD: गर्भनिरोधक गोलियाँ अंडोत्सर्ग रोकती हैं; कॉपर-T गर्भाशय में रोपण रोकती है।",
+        "3. शल्यक्रिया: पुरुष में शुक्रवाहिका (Vasectomy) या महिला में अंडवाहिनी (Tubectomy) को अवरुद्ध कर स्थायी बचाव।"
+      ],
+      "answerPointsEn": [
+        "1. Barrier method: Condoms stop sperm entry and also guard against STDs.",
+        "2. Chemical/IUCD: Oral pills alter hormones to prevent egg release; Copper-T prevents implantation.",
+        "3. Surgical method: Blocking vas deferens (vasectomy) or oviducts (tubectomy) for long-term prevention."
+      ]
+    },
+    {
+      "id": "bio10-ch3-s18",
+      "year": "Board Pattern",
+      "marks": 3,
+      "question": "बीज के तीन भागों (प्रांकुर, मूलांकुर, बीजपत्र) के कार्य बताइए।",
+      "questionEn": "Explain the functions of the three main parts of a seed: plumule, radicle, and cotyledon.",
+      "answerPoints": [
+        "1. प्रांकुर (Plumule): अंकुरण के बाद भावी प्ररोह/तना व पत्तियों का निर्माण करता है।",
+        "2. मूलांकुर (Radicle): अंकुरण के बाद भावी जड़ तंत्र का निर्माण करता है।",
+        "3. बीजपत्र (Cotyledon): नवोद्भिद (छोटे पौधे) के लिए भोजन का भंडार संचित रखता है।"
+      ],
+      "answerPointsEn": [
+        "1. Plumule: Develops into the future shoot (stem and leaves) upon germination.",
+        "2. Radicle: Develops into the future root system.",
+        "3. Cotyledon: Stores food reserves to nourish the growing embryo."
+      ]
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "bio10-ch3-l01",
+      "year": "Board Pattern",
+      "marks": 5,
+      "question": "अलैंगिक जनन किसे कहते हैं? इसकी किन्हीं पाँच विधियों का एक-एक उदाहरण सहित विस्तृत वर्णन कीजिए।",
+      "questionEn": "What is asexual reproduction? Describe any five methods of asexual reproduction with one example each.",
+      "answerPoints": [
+        "1. परिभाषा: जनन की वह विधि जिसमें केवल एक ही जनक भाग लेता है और बिना युग्मक संलयन के संतति बनती है।",
+        "2. विखंडन: द्विखंडन (अमीबा — दो समान भाग; लीशमैनिया — निश्चित तल) और बहुखंडन (प्लाज़्मोडियम — अनेक कोशिकाएँ)।",
+        "3. खंडन (स्पाइरोगाइरा): परिपक्व तंतु छोटे टुकड़ों में टूटकर नए जीव बनाते हैं।",
+        "4. पुनरुद्भवन (प्लेनेरिया): कटे शरीर के टुकड़ों से विशेष कोशिकाओं द्वारा संपूर्ण जीव का पुनर्निर्माण।",
+        "5. मुकुलन (हाइड्रा, यीस्ट) एवं बीजाणु समासंघ (राइज़ोपस): मुकुलन में कलिका उभरती है; बीजाणु समासंघ में बीजाणुधानी मोटी भित्ति वाले बीजाणु बनाती है।"
+      ],
+      "answerPointsEn": [
+        "1. Definition: Reproduction involving a single parent without gamete fusion.",
+        "2. Fission: Binary fission (Amoeba, Leishmania) and multiple fission (Plasmodium).",
+        "3. Fragmentation (Spirogyra): Mature filament breaks into pieces that grow independently.",
+        "4. Regeneration (Planaria): Specialised cells rebuild entire organisms from cut segments.",
+        "5. Budding (Hydra, Yeast) & Spore formation (Rhizopus): Buds grow and detach; thick-walled spores form inside sporangia."
+      ]
+    },
+    {
+      "id": "bio10-ch3-l02",
+      "year": "Board Pattern",
+      "marks": 5,
+      "question": "एक पुष्प की संरचना का वर्णन कीजिए तथा पुष्पीय पादपों में परागण से लेकर निषेचन एवं बीज-फल निर्माण तक की संपूर्ण प्रक्रिया स्पष्ट कीजिए।",
+      "questionEn": "Describe the structure of a flower and explain the complete process from pollination to fertilisation, seed, and fruit formation.",
+      "answerPoints": [
+        "1. पुष्प के भाग: बाह्यदल (सुरक्षा), पंखुड़ियाँ (आकर्षण), पुंकेसर (नर — तंतु व परागकोश), स्त्रीकेसर (मादा — वर्तिकाग्र, वर्तिका, अंडाशय)।",
+        "2. परागण: परागकोश से परागकण का वर्तिकाग्र पर पहुँचना (स्व-परागण या कीट/वायु/जल द्वारा पर-परागण)।",
+        "3. परागनली व निषेचन: वर्तिकाग्र पर परागकण अंकुरित होकर परागनली बनाता है जो वर्तिका से बीजांड तक जाकर नर युग्मक को अंड कोशिका से मिलाती है (युग्मनज निर्माण)।",
+        "4. बीज निर्माण: युग्मनज भ्रूण में बदलता है और बीजांड कठोर आवरण वाला बीज बनता है (प्रांकुर, मूलांकुर, बीजपत्र युक्त)।",
+        "5. फल निर्माण: अंडाशय बढ़कर फल बनता है जबकि बाह्यदल, पंखुड़ियाँ और पुंकेसर मुरझाकर झड़ जाते हैं।"
+      ],
+      "answerPointsEn": [
+        "1. Floral parts: Sepals (protection), petals (pollination attraction), stamen (male: anther + filament), pistil (female: stigma, style, ovary).",
+        "2. Pollination: Transfer of pollen grains from anther to stigma (self- or cross-pollination).",
+        "3. Pollen tube & fertilisation: Pollen tube grows down the style into the ovule, delivering the male gamete to fuse with the egg (forming zygote).",
+        "4. Seed formation: Zygote becomes embryo; ovule forms a tough-coated seed containing plumule, radicle, and cotyledon.",
+        "5. Fruit formation: Ovary ripens into fruit while sepals, petals, and stamens fall off."
+      ]
+    },
+    {
+      "id": "bio10-ch3-l03",
+      "year": "Board Pattern",
+      "marks": 5,
+      "question": "मानव नर जनन तंत्र के प्रमुख अंगों के नाम लिखिए और प्रत्येक के मुख्य कार्य का वर्णन कीजिए।",
+      "questionEn": "Name the main organs of the human male reproductive system and describe the function of each.",
+      "answerPoints": [
+        "1. वृषण (Testes): उदर गुहा के बाहर वृषण कोष में स्थित (कम तापमान हेतु); शुक्राणु और टेस्टोस्टेरोन हार्मोन बनाते हैं।",
+        "2. शुक्रवाहिका (Vas deferens): वृषण से बने शुक्राणुओं को मूत्राशय की नली तक पहुँचाती है।",
+        "3. शुक्राशय (Seminal vesicles) व प्रोस्टेट ग्रंथि: तरल स्राव मिलाकर शुक्राणुओं को गतिशील माध्यम और पोषण देते हैं।",
+        "4. मूत्रमार्ग (Urethra): शुक्राणु और मूत्र दोनों के बाहर निकलने का साझा मार्ग।",
+        "5. शिश्न (Penis): शुक्राणुओं को मादा जनन मार्ग (योनि) तक पहुँचाने का बाहरी अंग।"
+      ],
+      "answerPointsEn": [
+        "1. Testes: Placed outside abdomen in scrotum (cooler temp); produce sperm and testosterone.",
+        "2. Vas deferens: Duct transporting sperm from testes to unite with the urinary tube.",
+        "3. Seminal vesicles & prostate gland: Add nourishing fluid aiding sperm transport.",
+        "4. Urethra: Common passage for both urine and sperm.",
+        "5. Penis: Transfers sperm into the female reproductive tract during mating."
+      ]
+    },
+    {
+      "id": "bio10-ch3-l04",
+      "year": "Board Pattern",
+      "marks": 5,
+      "question": "मानव मादा जनन तंत्र की संरचना, निषेचन, अपरा (Placenta) की भूमिका और रजोधर्म (Menstruation) का वर्णन कीजिए।",
+      "questionEn": "Describe the human female reproductive system, fertilisation, role of placenta, and menstruation.",
+      "answerPoints": [
+        "1. अंडाशय (Ovaries): एक जोड़ी; हर माह एक अंड और एस्ट्रोजन हार्मोन बनाती हैं।",
+        "2. अंडवाहिनी (Fallopian tube): अंड को गर्भाशय तक लाती है; निषेचन इसी भाग में संपन्न होता है।",
+        "3. गर्भाशय (Uterus) एवं योनि: निषेचित युग्मनज गर्भाशय में रोपित होकर लगभग 9 माह विकसित होता है।",
+        "4. अपरा (Placenta): गर्भाशय भित्ति में धँसी तश्तरीनुमा संरचना जो माता से ग्लूकोज़ व O₂ भ्रूण को देती है और अपशिष्ट निकालती है।",
+        "5. रजोधर्म (Menstruation): निषेचन न होने पर गर्भाशय की मोटी परत टूटकर रक्त व श्लेष्मा के रूप में 2–8 दिनों तक बाहर निकलती है।"
+      ],
+      "answerPointsEn": [
+        "1. Ovaries: Pair releasing one egg monthly and secreting oestrogen.",
+        "2. Oviduct (Fallopian tube): Carries egg toward uterus; exact site of fertilisation.",
+        "3. Uterus & vagina: Embryo implants and develops for ~9 months inside the muscular uterus.",
+        "4. Placenta: Disc-like tissue transferring glucose/oxygen from mother to embryo and removing wastes.",
+        "5. Menstruation: If unfertilised, thickened uterine lining sheds as blood and mucus for 2–8 days."
+      ]
+    },
+    {
+      "id": "bio10-ch3-l05",
+      "year": "Board Pattern",
+      "marks": 5,
+      "question": "जनन स्वास्थ्य से आप क्या समझते हैं? गर्भनिरोधक की चार प्रमुख विधियों, उनके लाभ तथा संभावित दुष्प्रभावों का वर्णन कीजिए।",
+      "questionEn": "What is reproductive health? Describe four major contraceptive methods along with their benefits and limitations.",
+      "answerPoints": [
+        "1. जनन स्वास्थ्य: सुरक्षित यौन संबंध, यौन संचारित रोगों (गोनोरिया, सिफलिस, मस्सा, HIV-AIDS) से बचाव और अनचाहे गर्भ का नियमन।",
+        "2. यांत्रिक/रोधक विधि (कंडोम): शुक्राणुओं को अंड से मिलने से रोकती है। मुख्य लाभ — STDs से भी सुरक्षा।",
+        "3. रासायनिक/हार्मोनल गोलियाँ: हार्मोन संतुलन बदलकर अंडोत्सर्ग रोकती हैं। सीमा — नियमित सेवन आवश्यक व शरीर पर दुष्प्रभाव संभव।",
+        "4. गर्भ-अंतर-उपकरण (IUCD — कॉपर-T): गर्भाशय में रोपण रोकती है। सीमा — कभी-कभी जलन व STDs से सुरक्षा नहीं।",
+        "5. शल्यक्रिया (Vasectomy/Tubectomy): शुक्रवाहिका या अंडवाहिनी को अवरुद्ध कर दीर्घकालिक बचाव। सीमा — शल्यक्रिया ठीक से न होने पर संक्रमण का जोखिम।"
+      ],
+      "answerPointsEn": [
+        "1. Reproductive health: Safe practices protecting against STDs (gonorrhoea, syphilis, warts, HIV-AIDS) and managing pregnancy timing.",
+        "2. Barrier method (condoms): Physically blocks sperm; major advantage — protects against STDs.",
+        "3. Chemical/oral pills: Alter hormone balance to suppress ovulation; drawback — side effects possible.",
+        "4. IUCD (Copper-T): Placed in uterus to stop implantation; drawback — possible irritation and no STD protection.",
+        "5. Surgical (vasectomy/tubectomy): Blocks sperm/egg ducts permanently; drawback — infection risk if improperly performed."
+      ]
+    }
+  ]
+}

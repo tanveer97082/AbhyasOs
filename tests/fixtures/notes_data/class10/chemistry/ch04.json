@@ -1,0 +1,784 @@
+{
+  "id": 4,
+  "unitId": "chem10-u2",
+  "unitLabel": "इकाई II · धातु एवं कार्बन यौगिक",
+  "unitLabelEn": "Unit II · Metals & Carbon Compounds",
+  "titleHindi": "कार्बन एवं उसके यौगिक",
+  "titleEnglish": "Carbon and its Compounds",
+  "bsebMarksRange": "6 अंक (BSEB) · ~6 अंक (CBSE)",
+  "overview": "कार्बन एवं उसके यौगिक कक्षा 10 रसायन का सबसे महत्वपूर्ण कार्बनिक अध्याय है। इसमें सहसंयोजक आबंध, कार्बन की सर्वतोमुखी प्रकृति (शृंखलन व चतुर्संयोजकता), अपररूप (हीरा, ग्रेफाइट, फुलरीन), संतृप्त व असंतृप्त हाइड्रोकार्बन, समजातीय श्रेणी, प्रकार्यात्मक समूह एवं IUPAC नामकरण, रासायनिक अभिक्रियाएँ (दहन, ऑक्सीकरण, संकलन, प्रतिस्थापन), एथेनॉल व एथेनॉइक अम्ल (एस्टरीकरण व साबुनीकरण) तथा साबुन व अपमार्जक की सफाई क्रिया (मिसेल) शामिल है।",
+  "overviewEn": "Carbon and its Compounds is the core organic chemistry chapter of Class 10. It covers covalent bonding, carbon's versatile nature (catenation & tetravalency), allotropes (diamond, graphite, fullerene), saturated and unsaturated hydrocarbons, homologous series, functional groups and IUPAC nomenclature, key reactions (combustion, oxidation, addition, substitution), ethanol and ethanoic acid (esterification & saponification), and soaps vs detergents (micelle cleansing action).",
+  "keyPointGroups": [
+    {
+      "heading": "सहसंयोजक बंध, शृंखलन एवं हाइड्रोकार्बन",
+      "points": [
+        "कार्बन (Z = 6, विन्यास 2,4) न C⁴⁺ न C⁴⁻ बनाता है; यह इलेक्ट्रॉन साझेदारी से मजबूत सहसंयोजक आबंध बनाता है।",
+        "शृंखलन (Catenation) और चतुर्संयोजकता के कारण कार्बन लाखों स्थायी यौगिक बनाता है।",
+        "ऐल्केन: CₙH₂ₙ₊₂ (एकल बंध); ऐल्कीन: CₙH₂ₙ (द्विबंध); ऐल्काइन: CₙH₂ₙ₋₂ (त्रिबंध)। समजातीय श्रेणी में क्रमागत सदस्यों का अंतर −CH₂− (14 u) होता है।"
+      ]
+    },
+    {
+      "heading": "कार्बनिक अभिक्रियाएँ, एथेनॉल, एथेनॉइक अम्ल एवं साबुन",
+      "points": [
+        "हाइड्रोजनीकरण (संकलन): वनस्पति तेल + H₂ →(Ni/Pd) वनस्पति घी। प्रतिस्थापन: CH₄ + Cl₂ →(सूर्य प्रकाश) CH₃Cl + HCl।",
+        "एस्टरीकरण: CH₃COOH + C₂H₅OH ⇌(सांद्र H₂SO₄) CH₃COOC₂H₅ (मीठी गंध वाला एस्टर) + H₂O।",
+        "साबुन कठोर जल में Ca²⁺/Mg²⁺ से झाग नहीं देता (मैल/स्कम बनता है); अपमार्जक कठोर व मृदु दोनों जल में कारगर हैं।"
+      ]
+    }
+  ],
+  "keyPointGroupsEn": [
+    {
+      "heading": "Covalent Bonding, Catenation & Hydrocarbons",
+      "points": [
+        "Carbon (Z = 6, config 2,4) forms neither C⁴⁺ nor C⁴⁻; it shares electrons to form strong covalent bonds.",
+        "Catenation (self-linking) and tetravalency allow carbon to form millions of stable compounds.",
+        "Alkanes: CₙH₂ₙ₊₂ (single); Alkenes: CₙH₂ₙ (double); Alkynes: CₙH₂ₙ₋₂ (triple). Successive homologues differ by −CH₂− (14 u)."
+      ]
+    },
+    {
+      "heading": "Reactions, Ethanol, Ethanoic Acid & Soaps",
+      "points": [
+        "Hydrogenation (addition): Vegetable oil + H₂ →(Ni/Pd) vegetable ghee. Substitution: CH₄ + Cl₂ →(sunlight) CH₃Cl + HCl.",
+        "Esterification: CH₃COOH + C₂H₅OH ⇌(conc. H₂SO₄) CH₃COOC₂H₅ (sweet-smelling ester) + H₂O.",
+        "Soaps form insoluble scum with Ca²⁺/Mg²⁺ in hard water; detergents work effectively in both hard and soft water."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "सहसंयोजक आबंध (Covalent Bond)",
+      "englishTerm": "Covalent Bond",
+      "definition": "दो परमाणुओं के बीच इलेक्ट्रॉनों की आपसी साझेदारी से बनने वाला आबंध। सहसंयोजक यौगिकों के गलनांक/क्वथनांक कम होते हैं और ये विद्युत के कुचालक होते हैं।"
+    },
+    {
+      "term": "शृंखलन (Catenation)",
+      "englishTerm": "Catenation",
+      "definition": "कार्बन परमाणुओं की अन्य कार्बन परमाणुओं के साथ जुड़कर लंबी सीधी, शाखित या वलयाकार शृंखला बनाने की अद्वितीय क्षमता।"
+    },
+    {
+      "term": "समजातीय श्रेणी (Homologous Series)",
+      "englishTerm": "Homologous Series",
+      "definition": "कार्बनिक यौगिकों की ऐसी शृंखला जिसमें समान प्रकार्यात्मक समूह हो और किन्हीं दो क्रमागत सदस्यों में −CH₂− इकाई (आणविक द्रव्यमान 14 u) का अंतर हो।"
+    },
+    {
+      "term": "एस्टरीकरण (Esterification)",
+      "englishTerm": "Esterification",
+      "definition": "अम्ल उत्प्रेरक (सांद्र H₂SO₄) की उपस्थिति में कार्बोक्सिलिक अम्ल और ऐल्कोहॉल की क्रिया से मीठी गंध वाला एस्टर बनना।"
+    },
+    {
+      "term": "साबुनीकरण (Saponification)",
+      "englishTerm": "Saponification",
+      "definition": "एस्टर की क्षार (NaOH) से अभिक्रिया द्वारा ऐल्कोहॉल और कार्बोक्सिलिक अम्ल का सोडियम लवण (साबुन) बनने की प्रक्रिया।"
+    },
+    {
+      "term": "मिसेल (Micelle)",
+      "englishTerm": "Micelle",
+      "definition": "जल में साबुन के अणुओं की गोलाकार व्यवस्था जिसमें जल-विरागी (हाइड्रोफोबिक) पूँछ तेल/मैल की ओर अंदर तथा जल-रागी (आयनिक) सिरा बाहर जल की ओर होता है।"
+    }
+  ],
+  "table": {
+    "title": "प्रमुख प्रकार्यात्मक समूह एवं IUPAC प्रत्यय/उपसर्ग",
+    "headers": ["प्रकार्यात्मक समूह", "सूत्र", "उपसर्ग / प्रत्यय", "उदाहरण"],
+    "rows": [
+      ["हैलो (Halo)", "−Cl, −Br", "क्लोरो- / ब्रोमो-", "क्लोरोप्रोपेन (CH₃CH₂CH₂Cl)"],
+      ["ऐल्कोहॉल (Alcohol)", "−OH", "−ऑल (−ol)", "एथेनॉल (CH₃CH₂OH)"],
+      ["ऐल्डिहाइड (Aldehyde)", "−CHO", "−अल (−al)", "एथेनल (CH₃CHO)"],
+      ["कीटोन (Ketone)", "−CO−", "−ओन (−one)", "प्रोपेनोन (CH₃COCH₃)"],
+      ["कार्बोक्सिलिक अम्ल", "−COOH", "−ऑइक अम्ल (−oic acid)", "एथेनॉइक अम्ल (CH₃COOH)"]
+    ]
+  },
+  "tableEn": {
+    "title": "Key Functional Groups & IUPAC Naming",
+    "headers": ["Functional Group", "Formula", "Prefix / Suffix", "Example"],
+    "rows": [
+      ["Halo", "−Cl, −Br", "chloro- / bromo-", "Chloropropane (CH₃CH₂CH₂Cl)"],
+      ["Alcohol", "−OH", "-ol", "Ethanol (CH₃CH₂OH)"],
+      ["Aldehyde", "−CHO", "-al", "Ethanal (CH₃CHO)"],
+      ["Ketone", "−CO−", "-one", "Propanone (CH₃COCH₃)"],
+      ["Carboxylic acid", "−COOH", "-oic acid", "Ethanoic acid (CH₃COOH)"]
+    ]
+  },
+  "importantFacts": [
+    "एथेनॉइक अम्ल को 'ग्लेशियल एसिटिक अम्ल' कहते हैं क्योंकि सर्दियों में यह 290 K पर बर्फ जैसा जम जाता है; सिरका 5–8% एसिटिक अम्ल का जलीय विलयन है।",
+    "संतृप्त हाइड्रोकार्बन साफ नीली लौ से जलते हैं; असंतृप्त हाइड्रोकार्बन पीली कज्जली (काली धुएँदार) लौ देते हैं।",
+    "एथेनॉल के निर्जलीकरण में सांद्र H₂SO₄ (443 K) निर्जलीकारक का कार्य कर एथीन (CH₂=CH₂) बनाता है।",
+    "बेंजीन (C₆H₆) में 6 कार्बन, 6 हाइड्रोजन, 3 द्विबंध और 9 एकल बंध (कुल 12 बंध: 3 C=C, 3 C−C, 6 C−H) होते हैं।",
+    "हीरा (चतुष्फलकीय, कुचालक) व ग्रेफाइट (षट्कोणीय परतें, सुचालक) दोनों शुद्ध कार्बन के अपररूप हैं।"
+  ],
+  "importantFactsEn": [
+    "Pure ethanoic acid is called glacial acetic acid because it freezes around 290 K in winter; vinegar is a 5–8% aqueous solution of acetic acid.",
+    "Saturated hydrocarbons burn with a clean blue flame; unsaturated hydrocarbons burn with a yellow sooty flame.",
+    "Concentrated H₂SO₄ acts as a dehydrating agent converting ethanol to ethene at 443 K.",
+    "Benzene (C₆H₆) contains 3 C=C double bonds, 3 C−C single bonds, and 6 C−H single bonds.",
+    "Diamond (3D tetrahedral, insulator) and graphite (hexagonal layers, conductor) are allotropes of pure carbon."
+  ],
+  "fullNotesHtml": "<section><h2>(A) अध्याय अवलोकन एवं अंक भार (Overview &amp; Weightage)</h2><ul><li><strong>बोर्ड भार:</strong> BSEB कक्षा 10 विज्ञान में 6 अंक | CBSE कक्षा 10 विज्ञान में ~6 अंक (IUPAC नाम, इलेक्ट्रॉन-बिंदु संरचना, अभिक्रियाएँ व मिसेल सफाई क्रिया)।</li><li><strong>कठिनाई स्तर:</strong> मध्यम से कठिन — सूत्रों और अभिक्रिया उत्प्रेरकों की सूची याद होने पर पूरे अंक पक्के।</li><li><strong>पूर्व-आवश्यक अवधारणाएँ:</strong> परमाणु संख्या, इलेक्ट्रॉनिक विन्यास, संतुलित समीकरण और अम्ल-क्षार क्रियाएँ।</li></ul></section><section><h2>(B) विस्तृत विषयवार नोट्स (Topic-Wise Concept Notes)</h2><h3>1. कार्बन में सहसंयोजक आबंध एवं सर्वतोमुखी प्रकृति</h3><p>कार्बन (परमाणु संख्या 6, विन्यास 2,4) न तो 4 इलेक्ट्रॉन ग्रहण कर <strong>C⁴⁻</strong> बना सकता है (6 प्रोटॉन के लिए 10 इलेक्ट्रॉन सँभालना कठिन) और न 4 इलेक्ट्रॉन त्यागकर <strong>C⁴⁺</strong> बना सकता है (अत्यधिक ऊर्जा आवश्यक)। इसलिए यह इलेक्ट्रॉनों की <strong>साझेदारी से सहसंयोजक आबंध</strong> बनाता है।</p><ul><li><strong>दो मुख्य कारण:</strong> (i) <strong>शृंखलन (Catenation)</strong> — C–C बंध अत्यंत मजबूत व छोटे आकार के कारण स्थायी शृंखला। (ii) <strong>चतुर्संयोजकता (Tetravalency)</strong> — संयोजकता 4।</li><li><strong>सहसंयोजक यौगिकों के गुण:</strong> अंतर-आणविक बल दुर्बल ⇒ कम गलनांक/क्वथनांक; आयनों का अभाव ⇒ विद्युत के कुचालक।</li><li><strong>कार्बन के अपररूप:</strong> <strong>हीरा</strong> (3D चतुष्फलकीय, कठोरतम, कुचालक), <strong>ग्रेफाइट</strong> (षट्कोणीय परतें, मुलायम, मुक्त इलेक्ट्रॉन से सुचालक), <strong>फुलरीन (C₆₀)</strong> (फुटबॉल आकार)।</li></ul><h3>2. हाइड्रोकार्बन एवं समजातीय श्रेणी</h3><ul><li><strong>संतृप्त (ऐल्केन):</strong> केवल एकल बंध, सूत्र <code>CₙH₂ₙ₊₂</code> (मेथेन CH₄, एथेन C₂H₆, प्रोपेन C₃H₈)।</li><li><strong>असंतृप्त (ऐल्कीन):</strong> कम-से-कम एक द्विबंध, सूत्र <code>CₙH₂ₙ</code> (एथीन C₂H₄)।</li><li><strong>असंतृप्त (ऐल्काइन):</strong> कम-से-कम एक त्रिबंध, सूत्र <code>CₙH₂ₙ₋₂</code> (एथाइन C₂H₂)।</li><li><strong>संरचनात्मक समावयव (Isomers):</strong> समान अणुसूत्र किंतु भिन्न संरचना। उदाहरण: ब्यूटेन (C₄H₁₀) के 2 समावयव (n-ब्यूटेन और आइसोब्यूटेन)।</li><li><strong>समजातीय श्रेणी के गुण:</strong> समान सामान्य सूत्र व रासायनिक गुण; क्रमागत सदस्यों में <strong>−CH₂− (14 u)</strong> का अंतर; आणविक द्रव्यमान बढ़ने पर गलनांक/क्वथनांक क्रमशः बढ़ते हैं।</li></ul><h3>3. कार्बन यौगिकों की 4 प्रमुख रासायनिक अभिक्रियाएँ</h3><ol><li><strong>दहन (Combustion):</strong> <code>CH₄ + 2O₂ → CO₂ + 2H₂O + ऊष्मा व प्रकाश</code>। संतृप्त → नीली लौ; असंतृप्त → पीली काली धुएँदार लौ (अपूर्ण दहन से भी कालिख)।</li><li><strong>ऑक्सीकरण (Oxidation):</strong> क्षारीय KMnO₄ या अम्लीकृत K₂Cr₂O₇ (उपचायक) द्वारा: <code>CH₃CH₂OH →(क्षारीय KMnO₄ / Δ) CH₃COOH</code>।</li><li><strong>संकलन अभिक्रिया (Addition / हाइड्रोजनीकरण):</strong> Ni या Pd उत्प्रेरक की उपस्थिति में असंतृप्त → संतृप्त: <code>CH₂=CH₂ + H₂ →(Ni) CH₃−CH₃</code>। उपयोग: वनस्पति तेल से वनस्पति घी बनाना।</li><li><strong>प्रतिस्थापन अभिक्रिया (Substitution):</strong> सूर्य प्रकाश में संतृप्त हाइड्रोकार्बन का H परमाणु Cl द्वारा बदलता है: <code>CH₄ + Cl₂ →(hν) CH₃Cl + HCl</code>।</li></ol><h3>4. एथेनॉल (C₂H₅OH) एवं एथेनॉइक अम्ल (CH₃COOH)</h3><p><strong>एथेनॉल:</strong> रंगहीन द्रव, जल में घुलनशील, टिंक्चर आयोडीन व कफ सिरप में विलायक।</p><ul><li>सोडियम से क्रिया: <code>2Na + 2CH₃CH₂OH → 2CH₃CH₂ONa + H₂↑</code>।</li><li>निर्जलीकरण (443 K, सांद्र H₂SO₄): <code>CH₃CH₂OH → CH₂=CH₂ + H₂O</code>।</li></ul><p><strong>एथेनॉइक अम्ल (एसिटिक अम्ल):</strong> 5–8% जलीय विलयन = <strong>सिरका</strong>; शुद्ध अवस्था 290 K पर जमने से <strong>ग्लेशियल एसिटिक अम्ल</strong>।</p><ul><li><strong>एस्टरीकरण:</strong> <code>CH₃COOH + C₂H₅OH ⇌(सांद्र H₂SO₄) CH₃COOC₂H₅ (मीठी गंध वाला एस्टर) + H₂O</code>।</li><li><strong>साबुनीकरण:</strong> <code>CH₃COOC₂H₅ + NaOH → C₂H₅OH + CH₃COONa</code>।</li><li><strong>कार्बोनेट/बाइकार्बोनेट से:</strong> <code>2CH₃COOH + Na₂CO₃ → 2CH₃COONa + H₂O + CO₂↑</code>।</li></ul><h3>5. साबुन बनाम अपमार्जक एवं मिसेल की सफाई क्रिया</h3><p><strong>साबुन</strong> लंबी शृंखला वाले कार्बोक्सिलिक अम्लों के सोडियम/पोटेशियम लवण हैं। इसके दो सिरे होते हैं: <strong>जल-रागी आयनिक सिर (−COO⁻Na⁺)</strong> और <strong>जल-विरागी हाइड्रोकार्बन पूँछ</strong>।</p><ul><li>जल में तेल/मैल के चारों ओर अणु इस प्रकार जुड़ते हैं कि पूँछ मैल के अंदर और आयनिक सिर बाहर जल की ओर रहता है — इस समूह को <strong>मिसेल (Micelle)</strong> कहते हैं। खंगालने पर यह तेल को जल के साथ बहा ले जाता है।</li><li><strong>कठोर जल की समस्या:</strong> साबुन कठोर जल में मौजूद <strong>Ca²⁺ व Mg²⁺</strong> आयनों से क्रिया कर अघुलनशील <strong>मैल (Scum)</strong> बनाता है और झाग नहीं देता।</li><li><strong>अपमार्जक (Detergents):</strong> सल्फोनिक अम्लों के सोडियम/अमोनियम लवण — Ca²⁺/Mg²⁺ के साथ अघुलनशील मैल नहीं बनाते, इसलिए कठोर जल में भी अच्छा झाग देते हैं।</li></ul></section><section><h2>(C) हाइड्रोकार्बन, अभिक्रिया एवं साबुन-अपमार्जक तालिकाएँ (Tables)</h2><table><thead><tr><th>श्रेणी</th><th>सामान्य सूत्र</th><th>बंध प्रकार</th><th>प्रथम दो सदस्य</th></tr></thead><tbody><tr><td>ऐल्केन (Alkane)</td><td>CₙH₂ₙ₊₂</td><td>केवल एकल (C−C)</td><td>CH₄ (मेथेन), C₂H₆ (एथेन)</td></tr><tr><td>ऐल्कीन (Alkene)</td><td>CₙH₂ₙ</td><td>द्विबंध (C=C)</td><td>C₂H₄ (एथीन), C₃H₆ (प्रोपीन)</td></tr><tr><td>ऐल्काइन (Alkyne)</td><td>CₙH₂ₙ₋₂</td><td>त्रिबंध (C≡C)</td><td>C₂H₂ (एथाइन), C₃H₄ (प्रोपाइन)</td></tr></tbody></table><h3>साबुन बनाम अपमार्जक</h3><table><thead><tr><th>आधार</th><th>साबुन (Soap)</th><th>अपमार्जक (Detergent)</th></tr></thead><tbody><tr><td>रासायनिक प्रकृति</td><td>वसा अम्लों के Na/K लवण</td><td>सल्फोनिक अम्लों के Na/NH₄ लवण</td></tr><tr><td>कठोर जल में प्रभाव</td><td>Ca²⁺/Mg²⁺ से स्कम बनाता है (कम झाग)</td><td>स्कम नहीं बनाता (अधिक झाग)</td></tr><tr><td>जैव-निम्नीकरणीयता</td><td>पूर्णतः जैव-निम्नीकरणीय</td><td>कुछ गैर-निम्नीकरणीय (प्रदूषण)</td></tr></tbody></table></section><section><h2>(D) पाठ-आधारित आरेख एवं फ्लोचार्ट (Text Diagrams)</h2><pre>1. मिसेल (Micelle) की संरचना:\n         Na⁺  Na⁺  Na⁺\n       O⁻  \\  |  /  O⁻\n    Na⁺─O⁻──[ तेल/मैल ]──O⁻─Na⁺   (पूँछ = अंदर, जल-विरागी)\n       O⁻  /  |  \\  O⁻            (आयनिक सिरा = बाहर, जल-रागी)\n         Na⁺  Na⁺  Na⁺\n\n2. कार्बनिक रूपांतरण फ्लोचार्ट:\n   CH₂=CH₂ (एथीन) ──(+H₂, Ni)──▶ CH₃−CH₃ (एथेन)\n        ▲\n   (सांद्र H₂SO₄, 443 K)\n        │\n   CH₃CH₂OH (एथेनॉल) ──(क्षारीय KMnO₄, Δ)──▶ CH₃COOH (एथेनॉइक अम्ल)\n        │                                           │\n        └───────────(+ सांद्र H₂SO₄)────────────────┘\n                              ▼\n                  CH₃COOC₂H₅ (एस्टर, मीठी गंध)\n                         ──(+NaOH)──▶ साबुन + एथेनॉल</pre></section><section><h2>(E) प्रश्न बैंक सारांश (Solved Question Bank)</h2><p>इस अध्याय के नीचे <strong>20 हल सहित MCQs</strong> (8 Easy, 7 Medium, 5 Hard/Assertion-Reason), <strong>10 अति लघु (2 अंक)</strong>, <strong>8 लघु (3 अंक)</strong> और <strong>5 दीर्घ (5 अंक)</strong> बोर्ड-पैटर्न प्रश्न चरण-दर-चरण उत्तरों के साथ जोड़े गए हैं।</p></section><section><h2>(F) सामान्य गलतियाँ व परीक्षक के जाल (Common Mistakes &amp; Traps)</h2><ol><li><strong>एथेन (C₂H₆) में सहसंयोजक बंधों की संख्या गलत गिनना:</strong> 1 C–C + 6 C–H = कुल <strong>7 सहसंयोजक बंध</strong>।</li><li><strong>'मेथीन' या 'मेथाइन' लिख देना:</strong> द्विबंध/त्रिबंध के लिए कम-से-कम 2 कार्बन चाहिए — ऐल्कीन/ऐल्काइन <strong>एथीन/एथाइन</strong> से शुरू होते हैं।</li><li><strong>हाइड्रोजनीकरण का उत्प्रेरक भूलना:</strong> हमेशा <strong>Ni या Pd</strong> लिखें।</li><li><strong>निर्जलीकरण और ऑक्सीकरण के अभिकर्मक उलटना:</strong> निर्जलीकरण = <strong>सांद्र H₂SO₄ (443 K)</strong>; ऑक्सीकरण = <strong>क्षारीय KMnO₄ / अम्लीकृत K₂Cr₂O₇</strong>।</li><li><strong>मिसेल का सिरा और पूँछ उलटना:</strong> आयनिक सिरा = <strong>जल-रागी (बाहर)</strong>; हाइड्रोकार्बन पूँछ = <strong>जल-विरागी (तेल के अंदर)</strong>।</li><li><strong>कार्बन के C⁴⁺/C⁴⁻ न बनाने का कारण छोड़ना:</strong> दोनों ऊर्जा/स्थिरता कारण स्पष्ट लिखें।</li><li><strong>कठोर जल के दो आयन भूलना:</strong> <strong>Ca²⁺ और Mg²⁺</strong>।</li></ol></section><section><h2>(G) सक्रिय स्मरण चेकलिस्ट (Active Recall Checklist)</h2><ol><li><strong>प्रश्न:</strong> एथेन (C₂H₆) में कुल कितने सहसंयोजक बंध होते हैं? — <strong>उत्तर:</strong> 7।</li><li><strong>प्रश्न:</strong> समजातीय श्रेणी के दो क्रमागत सदस्यों में क्या अंतर होता है? — <strong>उत्तर:</strong> −CH₂− (14 u)।</li><li><strong>प्रश्न:</strong> ब्यूटेनोन में कौन-सा प्रकार्यात्मक समूह है? — <strong>उत्तर:</strong> कीटोन (−CO−)।</li><li><strong>प्रश्न:</strong> वनस्पति तेल के हाइड्रोजनीकरण में कौन-सा उत्प्रेरक लगता है? — <strong>उत्तर:</strong> निकेल (Ni) या पैलेडियम (Pd)।</li><li><strong>प्रश्न:</strong> सिरके में कितने प्रतिशत एसिटिक अम्ल होता है? — <strong>उत्तर:</strong> 5–8%।</li><li><strong>प्रश्न:</strong> कठोर जल में झाग न बनने के लिए उत्तरदायी दो आयन? — <strong>उत्तर:</strong> Ca²⁺ और Mg²⁺।</li><li><strong>प्रश्न:</strong> C₆H₆ (बेंजीन) में कितने द्विबंध होते हैं? — <strong>उत्तर:</strong> 3।</li></ol></section>",
+  "fullNotesHtmlEn": "<section><h2>(A) Chapter Overview &amp; Weightage</h2><ul><li><strong>Board Weightage:</strong> 6 marks in BSEB Class 10 Science | ~6 marks in CBSE Class 10 Science (IUPAC naming, electron-dot structures, reactions &amp; micelle cleansing).</li><li><strong>Difficulty Level:</strong> Moderate to High — knowing formulas and reaction reagents locks in full marks.</li><li><strong>Prerequisites:</strong> Atomic number, electronic configuration, balancing equations, and acid–base reactions.</li></ul></section><section><h2>(B) Detailed Topic-Wise Concept Notes</h2><h3>1. Covalent Bonding &amp; Versatile Nature of Carbon</h3><p>Carbon (Z = 6, config 2,4) forms neither <strong>C⁴⁻</strong> (hard for 6 protons to hold 10 electrons) nor <strong>C⁴⁺</strong> (requires enormous energy). Hence it shares electrons to form strong <strong>covalent bonds</strong>.</p><ul><li><strong>Two key factors:</strong> (i) <strong>Catenation</strong> (strong C–C self-linking) and (ii) <strong>Tetravalency</strong> (valency 4).</li><li><strong>Properties of covalent compounds:</strong> Weak intermolecular forces ⇒ low melting/boiling points; no free ions ⇒ poor electrical conductors.</li><li><strong>Allotropes of carbon:</strong> <strong>Diamond</strong> (3D tetrahedral, hardest, insulator), <strong>Graphite</strong> (hexagonal layers, soft, conductor), <strong>Fullerene (C₆₀)</strong> (football shape).</li></ul><h3>2. Hydrocarbons &amp; Homologous Series</h3><ul><li><strong>Saturated (Alkanes):</strong> Single bonds only, <code>CₙH₂ₙ₊₂</code> (CH₄, C₂H₆, C₃H₈).</li><li><strong>Unsaturated (Alkenes):</strong> At least one C=C double bond, <code>CₙH₂ₙ</code> (C₂H₄).</li><li><strong>Unsaturated (Alkynes):</strong> At least one C≡C triple bond, <code>CₙH₂ₙ₋₂</code> (C₂H₂).</li><li><strong>Structural isomers:</strong> Same molecular formula, different structures (e.g., butane C₄H₁₀: n-butane &amp; isobutane).</li><li><strong>Homologous series:</strong> Same functional group &amp; chemical properties; consecutive members differ by <strong>−CH₂− (14 u)</strong>; m.p./b.p. rise smoothly with mass.</li></ul><h3>3. Four Major Organic Reactions</h3><ol><li><strong>Combustion:</strong> <code>CH₄ + 2O₂ → CO₂ + 2H₂O + Heat &amp; Light</code>. Saturated → clean blue flame; unsaturated → yellow sooty flame.</li><li><strong>Oxidation:</strong> Using alkaline KMnO₄ or acidified K₂Cr₂O₇: <code>CH₃CH₂OH → CH₃COOH</code>.</li><li><strong>Addition (Hydrogenation):</strong> Unsaturated → saturated with Ni/Pd catalyst: <code>CH₂=CH₂ + H₂ → CH₃−CH₃</code> (vegetable oils → vegetable ghee).</li><li><strong>Substitution:</strong> In sunlight: <code>CH₄ + Cl₂ → CH₃Cl + HCl</code>.</li></ol><h3>4. Ethanol (C₂H₅OH) &amp; Ethanoic Acid (CH₃COOH)</h3><p><strong>Ethanol:</strong> Colourless liquid, miscible in water, used in tincture iodine &amp; cough syrups.</p><ul><li>With sodium: <code>2Na + 2CH₃CH₂OH → 2CH₃CH₂ONa + H₂↑</code>.</li><li>Dehydration (conc. H₂SO₄, 443 K): <code>CH₃CH₂OH → CH₂=CH₂ + H₂O</code>.</li></ul><p><strong>Ethanoic acid:</strong> 5–8% solution = <strong>vinegar</strong>; pure acid freezes around 290 K (<strong>glacial acetic acid</strong>).</p><ul><li><strong>Esterification:</strong> <code>CH₃COOH + C₂H₅OH ⇌(conc. H₂SO₄) CH₃COOC₂H₅ (sweet ester) + H₂O</code>.</li><li><strong>Saponification:</strong> <code>CH₃COOC₂H₅ + NaOH → C₂H₅OH + CH₃COONa</code>.</li><li><strong>With carbonate:</strong> <code>2CH₃COOH + Na₂CO₃ → 2CH₃COONa + H₂O + CO₂↑</code>.</li></ul><h3>5. Soaps vs Detergents &amp; Micelle Cleansing Action</h3><p><strong>Soaps</strong> are sodium/potassium salts of long-chain carboxylic acids having a <strong>hydrophilic ionic head (−COO⁻Na⁺)</strong> and a <strong>hydrophobic hydrocarbon tail</strong>.</p><ul><li>In water, tails cluster inward around oily dirt while ionic heads face outward into water — forming a <strong>micelle</strong> that lifts dirt off during rinsing.</li><li><strong>Hard water issue:</strong> Soaps react with <strong>Ca²⁺ and Mg²⁺</strong> ions in hard water to form insoluble <strong>scum</strong>.</li><li><strong>Detergents:</strong> Sodium salts of sulphonic acids (or ammonium salts) that do not form scum with Ca²⁺/Mg²⁺ and stay effective in hard water.</li></ul></section><section><h2>(C) Hydrocarbons &amp; Soap vs Detergent Tables</h2><table><thead><tr><th>Series</th><th>General Formula</th><th>Bond Type</th><th>First Two Members</th></tr></thead><tbody><tr><td>Alkanes</td><td>CₙH₂ₙ₊₂</td><td>Single (C−C)</td><td>CH₄ (methane), C₂H₆ (ethane)</td></tr><tr><td>Alkenes</td><td>CₙH₂ₙ</td><td>Double (C=C)</td><td>C₂H₄ (ethene), C₃H₆ (propene)</td></tr><tr><td>Alkynes</td><td>CₙH₂ₙ₋₂</td><td>Triple (C≡C)</td><td>C₂H₂ (ethyne), C₃H₄ (propyne)</td></tr></tbody></table><h3>Soap vs Detergent</h3><table><thead><tr><th>Basis</th><th>Soap</th><th>Detergent</th></tr></thead><tbody><tr><td>Chemical nature</td><td>Na/K salts of fatty acids</td><td>Na/NH₄ salts of sulphonic acids</td></tr><tr><td>Hard water action</td><td>Forms scum with Ca²⁺/Mg²⁺ (poor lather)</td><td>No scum (rich lather)</td></tr><tr><td>Biodegradability</td><td>Fully biodegradable</td><td>Some are non-biodegradable</td></tr></tbody></table></section><section><h2>(D) Text-Based Diagrams &amp; Flowcharts</h2><pre>1. Structure of a Micelle:\n         Na⁺  Na⁺  Na⁺\n       O⁻  \\  |  /  O⁻\n    Na⁺─O⁻──[ Oil/Dirt ]──O⁻─Na⁺   (Tails inside: hydrophobic)\n       O⁻  /  |  \\  O⁻            (Ionic heads outside: hydrophilic)\n         Na⁺  Na⁺  Na⁺\n\n2. Organic Conversion Flowchart:\n   CH₂=CH₂ (Ethene) ──(+H₂, Ni)──▶ CH₃−CH₃ (Ethane)\n        ▲\n   (conc. H₂SO₄, 443 K)\n        │\n   CH₃CH₂OH (Ethanol) ──(alk. KMnO₄, Δ)──▶ CH₃COOH (Ethanoic acid)\n        │                                           │\n        └───────────(+ conc. H₂SO₄)────────────────┘\n                              ▼\n                  CH₃COOC₂H₅ (Sweet-smelling ester)\n                         ──(+NaOH)──▶ Soap + Ethanol</pre></section><section><h2>(E) Comprehensive Question Bank</h2><p>Includes <strong>20 solved MCQs</strong> (8 Easy, 7 Medium, 5 Hard/Assertion-Reason), <strong>10 Very Short (2-mark)</strong>, <strong>8 Short (3-mark)</strong>, and <strong>5 Long (5-mark)</strong> board-pattern answers below.</p></section><section><h2>(F) Common Mistakes &amp; Examiner Traps</h2><ol><li><strong>Miscounting covalent bonds in ethane (C₂H₆):</strong> 1 C–C + 6 C–H = <strong>7 covalent bonds</strong>.</li><li><strong>Writing 'methene' or 'methyne':</strong> At least 2 carbons are required — alkenes/alkynes start from <strong>ethene/ethyne</strong>.</li><li><strong>Omitting hydrogenation catalyst:</strong> Always write <strong>Ni or Pd</strong>.</li><li><strong>Swapping oxidation &amp; dehydration reagents:</strong> Dehydration = <strong>conc. H₂SO₄ (443 K)</strong>; Oxidation = <strong>alk. KMnO₄ / acidified K₂Cr₂O₇</strong>.</li><li><strong>Reversing micelle ends:</strong> Ionic head = <strong>hydrophilic (outward)</strong>; tail = <strong>hydrophobic (into oil)</strong>.</li><li><strong>Skipping why C⁴⁺/C⁴⁻ do not form:</strong> State both electron stability and energy reasons.</li><li><strong>Forgetting hard water ions:</strong> <strong>Ca²⁺ and Mg²⁺</strong>.</li></ol></section><section><h2>(G) Active Recall &amp; Self-Check Checklist</h2><ol><li><strong>Q:</strong> Total covalent bonds in ethane (C₂H₆)? — <strong>A:</strong> 7.</li><li><strong>Q:</strong> Difference between consecutive homologues? — <strong>A:</strong> −CH₂− (14 u).</li><li><strong>Q:</strong> Functional group in butanone? — <strong>A:</strong> Ketone (−CO−).</li><li><strong>Q:</strong> Catalyst used in hydrogenation of vegetable oils? — <strong>A:</strong> Nickel (Ni) or Palladium (Pd).</li><li><strong>Q:</strong> % of acetic acid in vinegar? — <strong>A:</strong> 5–8%.</li><li><strong>Q:</strong> Ions responsible for hard water scum? — <strong>A:</strong> Ca²⁺ and Mg²⁺.</li><li><strong>Q:</strong> Number of double bonds in benzene (C₆H₆)? — <strong>A:</strong> 3.</li></ol></section>",
+  "mcqs": [
+    {
+      "id": "chem10-ch4-m01",
+      "year": "NCERT",
+      "difficulty": "easy",
+      "question": "एथेन, जिसका आणविक सूत्र C₂H₆ है, में कितने सहसंयोजक आबंध होते हैं?",
+      "questionEn": "Ethane, with the molecular formula C₂H₆, has:",
+      "options": ["6 सहसंयोजक आबंध", "7 सहसंयोजक आबंध", "8 सहसंयोजक आबंध", "9 सहसंयोजक आबंध"],
+      "optionsEn": ["6 covalent bonds", "7 covalent bonds", "8 covalent bonds", "9 covalent bonds"],
+      "correctIndex": 1,
+      "explanation": "1 C–C एकल आबंध और 6 C–H एकल आबंध = कुल 7 सहसंयोजक आबंध।",
+      "explanationEn": "There is 1 C–C bond and 6 C–H bonds, making 7 covalent bonds in total."
+    },
+    {
+      "id": "chem10-ch4-m02",
+      "year": "NCERT",
+      "difficulty": "easy",
+      "question": "ब्यूटेनोन (Butanone) एक चार-कार्बन यौगिक है जिसमें प्रकार्यात्मक समूह है:",
+      "questionEn": "Butanone is a four-carbon compound with the functional group:",
+      "options": ["कार्बोक्सिलिक अम्ल", "ऐल्डिहाइड", "कीटोन", "ऐल्कोहॉल"],
+      "optionsEn": ["Carboxylic acid", "Aldehyde", "Ketone", "Alcohol"],
+      "correctIndex": 2,
+      "explanation": "'−ओन (−one)' प्रत्यय कीटोन (−CO−) प्रकार्यात्मक समूह को दर्शाता है।",
+      "explanationEn": "The suffix '-one' represents the ketone (−CO−) functional group."
+    },
+    {
+      "id": "chem10-ch4-m03",
+      "year": "Board Pattern",
+      "difficulty": "easy",
+      "question": "समजातीय श्रेणी के दो क्रमागत सदस्यों के बीच किस समूह का अंतर होता है?",
+      "questionEn": "Two consecutive members of a homologous series differ by:",
+      "options": ["−CH₃−", "−CH₂− (14 u)", "−CH₄−", "−C₂H₂−"],
+      "optionsEn": ["−CH₃−", "−CH₂− (14 u)", "−CH₄−", "−C₂H₂−"],
+      "correctIndex": 1,
+      "explanation": "सभी समजातीय श्रेणियों में क्रमागत सदस्यों का अंतर −CH₂− इकाई और 14 u द्रव्यमान होता है।",
+      "explanationEn": "Successive homologues always differ by a −CH₂− unit (molecular mass 14 u)."
+    },
+    {
+      "id": "chem10-ch4-m04",
+      "year": "Board Pattern",
+      "difficulty": "easy",
+      "question": "ऐल्कीन श्रेणी का सामान्य सूत्र क्या होता है?",
+      "questionEn": "What is the general formula of the alkene homologous series?",
+      "options": ["CₙH₂ₙ₊₂", "CₙH₂ₙ", "CₙH₂ₙ₋₂", "CₙH₂ₙ₊₁OH"],
+      "optionsEn": ["CₙH₂ₙ₊₂", "CₙH₂ₙ", "CₙH₂ₙ₋₂", "CₙH₂ₙ₊₁OH"],
+      "correctIndex": 1,
+      "explanation": "ऐल्केन = CₙH₂ₙ₊₂, ऐल्कीन = CₙH₂ₙ और ऐल्काइन = CₙH₂ₙ₋₂।",
+      "explanationEn": "Alkanes = CₙH₂ₙ₊₂, alkenes = CₙH₂ₙ, and alkynes = CₙH₂ₙ₋₂."
+    },
+    {
+      "id": "chem10-ch4-m05",
+      "year": "Board Pattern",
+      "difficulty": "easy",
+      "question": "कार्बन का कौन-सा अपररूप विद्युत का सुचालक होता है?",
+      "questionEn": "Which allotrope of carbon is a good conductor of electricity?",
+      "options": ["हीरा", "ग्रेफाइट", "कोयला", "लकड़ी का कोयला"],
+      "optionsEn": ["Diamond", "Graphite", "Coal", "Charcoal"],
+      "correctIndex": 1,
+      "explanation": "ग्रेफाइट में प्रत्येक कार्बन तीन अन्य से जुड़ा रहता है और चौथा इलेक्ट्रॉन मुक्त रहने से विद्युत चालन करता है।",
+      "explanationEn": "Each carbon in graphite bonds to three others, leaving one free electron to conduct electricity."
+    },
+    {
+      "id": "chem10-ch4-m06",
+      "year": "Board Pattern",
+      "difficulty": "easy",
+      "question": "वनस्पति तेलों के हाइड्रोजनीकरण में सामान्यतः कौन-सा उत्प्रेरक प्रयुक्त होता है?",
+      "questionEn": "Which catalyst is commonly used in the hydrogenation of vegetable oils?",
+      "options": ["लोहा (Fe)", "ताँबा (Cu)", "निकेल (Ni) / पैलेडियम (Pd)", "सोडियम (Na)"],
+      "optionsEn": ["Iron (Fe)", "Copper (Cu)", "Nickel (Ni) / Palladium (Pd)", "Sodium (Na)"],
+      "correctIndex": 2,
+      "explanation": "Ni या Pd उत्प्रेरक की उपस्थिति में असंतृप्त वसा हाइड्रोजन जोड़कर संतृप्त वसा बनती है।",
+      "explanationEn": "Hydrogen adds across double bonds in the presence of nickel or palladium catalysts."
+    },
+    {
+      "id": "chem10-ch4-m07",
+      "year": "Board Pattern",
+      "difficulty": "easy",
+      "question": "सिरके (Vinegar) में एसिटिक अम्ल की लगभग प्रतिशत मात्रा होती है:",
+      "questionEn": "Vinegar is an aqueous solution containing approximately what percentage of acetic acid?",
+      "options": ["1–2%", "5–8%", "25–30%", "50–60%"],
+      "optionsEn": ["1–2%", "5–8%", "25–30%", "50–60%"],
+      "correctIndex": 1,
+      "explanation": "जल में 5–8% एसिटिक अम्ल (एथेनॉइक अम्ल) का विलयन सिरका कहलाता है।",
+      "explanationEn": "A 5–8% aqueous solution of ethanoic (acetic) acid is called vinegar."
+    },
+    {
+      "id": "chem10-ch4-m08",
+      "year": "NCERT",
+      "difficulty": "easy",
+      "question": "खाना बनाते समय यदि बर्तन की तली बाहर से काली हो रही है, तो इसका अर्थ है कि:",
+      "questionEn": "While cooking, if the bottom of the vessel is getting blackened on the outside, it means that:",
+      "options": ["भोजन पूरी तरह नहीं पका है", "ईंधन पूरी तरह नहीं जल रहा है", "ईंधन आर्द्र है", "ईंधन पूरी तरह से जल रहा है"],
+      "optionsEn": ["The food is not cooked completely", "The fuel is not burning completely", "The fuel is wet", "The fuel is burning completely"],
+      "correctIndex": 1,
+      "explanation": "वायु की कमी से अपूर्ण दहन होता है जिससे पीली धुएँदार लौ और कालिख (कार्बन कण) बनती है।",
+      "explanationEn": "Limited oxygen causes incomplete combustion, producing yellow sooty flames that blacken vessels."
+    },
+    {
+      "id": "chem10-ch4-m09",
+      "year": "Board Pattern",
+      "difficulty": "medium",
+      "question": "बेंजीन (C₆H₆) की संरचना में कितने द्विबंध (Double bonds) होते हैं?",
+      "questionEn": "How many double bonds are present in the structure of benzene (C₆H₆)?",
+      "options": ["1", "2", "3", "6"],
+      "optionsEn": ["1", "2", "3", "6"],
+      "correctIndex": 2,
+      "explanation": "बेंजीन के षट्कोणीय वलय में एकांतर रूप से 3 द्विबंध और 3 एकल C–C बंध होते हैं।",
+      "explanationEn": "The hexagonal ring of benzene has 3 alternating C=C double bonds."
+    },
+    {
+      "id": "chem10-ch4-m10",
+      "year": "Board Pattern",
+      "difficulty": "medium",
+      "question": "CH₃COOH + C₂H₅OH ⇌(सांद्र H₂SO₄) CH₃COOC₂H₅ + H₂O अभिक्रिया क्या कहलाती है?",
+      "questionEn": "What is the reaction CH₃COOH + C₂H₅OH ⇌(conc. H₂SO₄) CH₃COOC₂H₅ + H₂O called?",
+      "options": ["साबुनीकरण", "एस्टरीकरण", "हाइड्रोजनीकरण", "प्रतिस्थापन"],
+      "optionsEn": ["Saponification", "Esterification", "Hydrogenation", "Substitution"],
+      "correctIndex": 1,
+      "explanation": "कार्बोक्सिलिक अम्ल और ऐल्कोहॉल से मीठी गंध वाला एस्टर बनना एस्टरीकरण कहलाता है।",
+      "explanationEn": "Formation of a sweet-smelling ester from an acid and alcohol is esterification."
+    },
+    {
+      "id": "chem10-ch4-m11",
+      "year": "Board Pattern",
+      "difficulty": "medium",
+      "question": "एथेनॉल को 443 K पर अधिक सांद्र H₂SO₄ के साथ गर्म करने पर कौन-सी गैस बनती है?",
+      "questionEn": "Heating ethanol with excess concentrated H₂SO₄ at 443 K produces which compound?",
+      "options": ["मेथेन", "एथीन (CH₂=CH₂)", "एथेन", "एथेनॉइक अम्ल"],
+      "optionsEn": ["Methane", "Ethene (CH₂=CH₂)", "Ethane", "Ethanoic acid"],
+      "correctIndex": 1,
+      "explanation": "सांद्र H₂SO₄ निर्जलीकारक का कार्य कर जल का अणु हटाकर एथीन बनाता है।",
+      "explanationEn": "Concentrated H₂SO₄ dehydrates ethanol to yield ethene (CH₂=CH₂) and water."
+    },
+    {
+      "id": "chem10-ch4-m12",
+      "year": "Board Pattern",
+      "difficulty": "medium",
+      "question": "सूर्य के प्रकाश की उपस्थिति में CH₄ + Cl₂ → CH₃Cl + HCl किस प्रकार की अभिक्रिया है?",
+      "questionEn": "CH₄ + Cl₂ → CH₃Cl + HCl in the presence of sunlight is an example of:",
+      "options": ["संकलन अभिक्रिया", "प्रतिस्थापन अभिक्रिया", "एस्टरीकरण", "निर्जलीकरण"],
+      "optionsEn": ["Addition reaction", "Substitution reaction", "Esterification", "Dehydration"],
+      "correctIndex": 1,
+      "explanation": "संतृप्त मेथेन के एक H परमाणु का क्लोरीन परमाणु द्वारा प्रतिस्थापन हो रहा है।",
+      "explanationEn": "A chlorine atom replaces one hydrogen atom of methane — a substitution reaction."
+    },
+    {
+      "id": "chem10-ch4-m13",
+      "year": "Board Pattern",
+      "difficulty": "medium",
+      "question": "ब्यूटेन (C₄H₁₀) के कितने संरचनात्मक समावयव (Structural isomers) संभव हैं?",
+      "questionEn": "How many structural isomers are possible for butane (C₄H₁₀)?",
+      "options": ["1", "2", "3", "4"],
+      "optionsEn": ["1", "2", "3", "4"],
+      "correctIndex": 1,
+      "explanation": "ब्यूटेन के दो समावयव होते हैं: n-ब्यूटेन (सीधी शृंखला) और आइसोब्यूटेन / 2-मेथिलप्रोपेन (शाखित)।",
+      "explanationEn": "Butane has 2 structural isomers: n-butane (straight chain) and isobutane (branched chain)."
+    },
+    {
+      "id": "chem10-ch4-m14",
+      "year": "Board Pattern",
+      "difficulty": "medium",
+      "question": "कठोर जल में साबुन के साथ अघुलनशील मैल (Scum) किन आयनों के कारण बनता है?",
+      "questionEn": "Which ions in hard water react with soap to form insoluble scum?",
+      "options": ["Na⁺ और K⁺", "Ca²⁺ और Mg²⁺", "Cl⁻ और SO₄²⁻", "H⁺ और OH⁻"],
+      "optionsEn": ["Na⁺ and K⁺", "Ca²⁺ and Mg²⁺", "Cl⁻ and SO₄²⁻", "H⁺ and OH⁻"],
+      "correctIndex": 1,
+      "explanation": "कठोर जल में कैल्शियम (Ca²⁺) और मैग्नीशियम (Mg²⁺) लवण साबुन के साथ अघुलनशील अवक्षेप बनाते हैं।",
+      "explanationEn": "Calcium (Ca²⁺) and magnesium (Mg²⁺) ions precipitate soap as insoluble scum."
+    },
+    {
+      "id": "chem10-ch4-m15",
+      "year": "Board Pattern",
+      "difficulty": "medium",
+      "question": "निम्नलिखित में से किसमें संकलन (Addition) अभिक्रिया होगी?",
+      "questionEn": "Which of the following hydrocarbons undergoes an addition reaction?",
+      "options": ["C₂H₆", "C₃H₈", "C₃H₆", "CH₄"],
+      "optionsEn": ["C₂H₆", "C₃H₈", "C₃H₆", "CH₄"],
+      "correctIndex": 2,
+      "explanation": "संकलन अभिक्रिया केवल असंतृप्त हाइड्रोकार्बन (ऐल्कीन/ऐल्काइन) दिखाते हैं; C₃H₆ एक ऐल्कीन (प्रोपीन) है।",
+      "explanationEn": "Only unsaturated hydrocarbons undergo addition reactions; C₃H₆ (propene) is an alkene."
+    },
+    {
+      "id": "chem10-ch4-m16",
+      "year": "Board Pattern",
+      "difficulty": "hard",
+      "question": "यौगिक CH₃−CH₂−CHO का सही IUPAC नाम क्या है?",
+      "questionEn": "What is the correct IUPAC name of CH₃−CH₂−CHO?",
+      "options": ["प्रोपेनोन", "प्रोपेनल (Propanal)", "प्रोपेनॉल", "प्रोपेनॉइक अम्ल"],
+      "optionsEn": ["Propanone", "Propanal", "Propanol", "Propanoic acid"],
+      "correctIndex": 1,
+      "explanation": "3 कार्बन (प्रोप-) और −CHO ऐल्डिहाइड समूह (प्रत्यय: -अल) ⇒ प्रोपेनल।",
+      "explanationEn": "3 carbons ('prop-') with aldehyde group (−CHO, suffix '-al') gives propanal."
+    },
+    {
+      "id": "chem10-ch4-m17",
+      "year": "Board Pattern",
+      "difficulty": "hard",
+      "question": "शुद्ध एथेनॉइक अम्ल को 'ग्लेशियल एसिटिक अम्ल' क्यों कहा जाता है?",
+      "questionEn": "Why is pure ethanoic acid known as 'glacial acetic acid'?",
+      "options": ["यह ग्लेशियर से निकाला जाता है", "यह ठंडे मौसम में लगभग 290 K पर बर्फ जैसा जम जाता है", "यह नीला दिखाई देता है", "यह जल में अघुलनशील है"],
+      "optionsEn": ["It is extracted from glaciers", "It freezes like ice around 290 K in cold climates", "It looks bluish", "It is insoluble in water"],
+      "correctIndex": 1,
+      "explanation": "शुद्ध एथेनॉइक अम्ल का गलनांक 290 K (~17°C) है, इसलिए सर्दियों में जम जाता है।",
+      "explanationEn": "Pure ethanoic acid melts at 290 K (~17°C), so it often freezes into ice-like crystals in winter."
+    },
+    {
+      "id": "chem10-ch4-m18",
+      "type": "assertion_reason",
+      "year": "Board Pattern",
+      "difficulty": "hard",
+      "question": "अभिकथन (A): कार्बन सहसंयोजक आबंध बनाता है, आयनिक आबंध नहीं। कारण (R): कार्बन परमाणु न तो C⁴⁻ ऋणायन और न ही C⁴⁺ धनायन सरलता से बना सकता है।",
+      "questionEn": "Assertion (A): Carbon forms covalent bonds rather than ionic bonds. Reason (R): Carbon cannot easily form either C⁴⁻ anion or C⁴⁺ cation.",
+      "assertion": "कार्बन सहसंयोजक आबंध बनाता है, आयनिक आबंध नहीं।",
+      "assertionEn": "Carbon forms covalent bonds rather than ionic bonds.",
+      "reason": "कार्बन परमाणु न तो C⁴⁻ ऋणायन और न ही C⁴⁺ धनायन सरलता से बना सकता है।",
+      "reasonEn": "Carbon cannot easily form either C⁴⁻ anion or C⁴⁺ cation.",
+      "options": [
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या करता है",
+        "A और R दोनों सत्य हैं पर R, A की सही व्याख्या नहीं है",
+        "A सत्य है पर R असत्य है",
+        "A असत्य है पर R सत्य है"
+      ],
+      "optionsEn": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is not the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "correctIndex": 0,
+      "explanation": "दोनों कथन सत्य हैं और C⁴⁺/C⁴⁻ न बनने की असमर्थता ही सहसंयोजक बंध का सटीक कारण है।",
+      "explanationEn": "Both are true, and the instability/energy barrier of C⁴⁺/C⁴⁻ directly explains covalent bonding."
+    },
+    {
+      "id": "chem10-ch4-m19",
+      "type": "assertion_reason",
+      "year": "Board Pattern",
+      "difficulty": "hard",
+      "question": "अभिकथन (A): साबुन कठोर जल में अच्छी तरह झाग देता है। कारण (R): साबुन के अणु जल में मिसेल बनाते हैं।",
+      "questionEn": "Assertion (A): Soap lathers well in hard water. Reason (R): Soap molecules form micelles in water.",
+      "assertion": "साबुन कठोर जल में अच्छी तरह झाग देता है।",
+      "assertionEn": "Soap lathers well in hard water.",
+      "reason": "साबुन के अणु जल में मिसेल बनाते हैं।",
+      "reasonEn": "Soap molecules form micelles in water.",
+      "options": [
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या करता है",
+        "A और R दोनों सत्य हैं पर R, A की सही व्याख्या नहीं है",
+        "A सत्य है पर R असत्य है",
+        "A असत्य है पर R सत्य है"
+      ],
+      "optionsEn": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is not the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "correctIndex": 3,
+      "explanation": "A असत्य है (साबुन कठोर जल में Ca²⁺/Mg²⁺ से स्कम बनाकर कम झाग देता है), जबकि R सत्य है (मृदु जल में मिसेल बनाता है)।",
+      "explanationEn": "A is false because soap forms scum in hard water, while R is true."
+    },
+    {
+      "id": "chem10-ch4-m20",
+      "year": "Board Pattern",
+      "difficulty": "hard",
+      "question": "निम्न में से किस यौगिक की सोडियम धातु से क्रिया द्वारा H₂ गैस निकलती है?",
+      "questionEn": "Which compound evolves hydrogen gas when treated with sodium metal?",
+      "options": ["एथेन", "एथेनॉल (C₂H₅OH)", "मेथेन", "बेंजीन"],
+      "optionsEn": ["Ethane", "Ethanol (C₂H₅OH)", "Methane", "Benzene"],
+      "correctIndex": 1,
+      "explanation": "2Na + 2CH₃CH₂OH → 2CH₃CH₂ONa (सोडियम एथॉक्साइड) + H₂↑।",
+      "explanationEn": "2Na + 2CH₃CH₂OH → 2CH₃CH₂ONa (sodium ethoxide) + H₂↑."
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "chem10-ch4-s01",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "कार्बन के दो प्रमुख गुणधर्म कौन-से हैं जिनके कारण हमारे चारों ओर कार्बन यौगिकों की विशाल संख्या दिखती है?",
+      "questionEn": "What are the two properties of carbon that lead to the huge number of carbon compounds we see around us?",
+      "answerPoints": [
+        "1. शृंखलन (Catenation): कार्बन का अन्य कार्बन परमाणुओं के साथ जुड़कर लंबी शृंखला/वलय बनाना।",
+        "2. चतुर्संयोजकता (Tetravalency): संयोजकता 4 होने के कारण चार अन्य परमाणुओं (C, H, O, N, S, Cl) से बंध बनाना।"
+      ],
+      "answerPointsEn": [
+        "1. Catenation: Unique ability of carbon to link with other carbon atoms forming long chains or rings.",
+        "2. Tetravalency: Valency of 4 lets carbon bond with four atoms of C, H, O, N, S, Cl, etc."
+      ]
+    },
+    {
+      "id": "chem10-ch4-s02",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "समजातीय श्रेणी (Homologous series) क्या है? उदाहरण सहित समझाइए।",
+      "questionEn": "What is a homologous series? Explain with an example.",
+      "answerPoints": [
+        "समान प्रकार्यात्मक समूह वाले कार्बनिक यौगिकों की ऐसी श्रेणी जिसके दो क्रमागत सदस्यों में −CH₂− (14 u) का अंतर हो।",
+        "उदाहरण: ऐल्केन श्रेणी — CH₄, C₂H₆, C₃H₈, C₄H₁₀ (सामान्य सूत्र: CₙH₂ₙ₊₂)।"
+      ],
+      "answerPointsEn": [
+        "A series of carbon compounds with the same functional group where successive members differ by −CH₂− (14 u).",
+        "Example: Alkane series — CH₄, C₂H₆, C₃H₈, C₄H₁₀ (general formula: CₙH₂ₙ₊₂)."
+      ]
+    },
+    {
+      "id": "chem10-ch4-s03",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "एथेनॉल को एथेनॉइक अम्ल में बदलना ऑक्सीकरण अभिक्रिया क्यों कहलाता है?",
+      "questionEn": "Why is the conversion of ethanol to ethanoic acid an oxidation reaction?",
+      "answerPoints": [
+        "CH₃CH₂OH →(क्षारीय KMnO₄, Δ) CH₃COOH।",
+        "इसमें एक ऑक्सीजन परमाणु जुड़ता है और दो हाइड्रोजन परमाणु हटते हैं, इसलिए यह ऑक्सीकरण (उपचयन) अभिक्रिया है।"
+      ],
+      "answerPointsEn": [
+        "CH₃CH₂OH →(alk. KMnO₄, Δ) CH₃COOH.",
+        "Since oxygen is added and hydrogen is removed, it is an oxidation reaction."
+      ]
+    },
+    {
+      "id": "chem10-ch4-s04",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "हाइड्रोजनीकरण क्या है? इसका औद्योगिक उपयोग लिखिए।",
+      "questionEn": "What is hydrogenation? What is its industrial application?",
+      "answerPoints": [
+        "Ni या Pd उत्प्रेरक की उपस्थिति में असंतृप्त हाइड्रोकार्बनों में हाइड्रोजन का जुड़ना हाइड्रोजनीकरण (संकलन) है।",
+        "औद्योगिक उपयोग: वनस्पति तेल (असंतृप्त) से वनस्पति घी (संतृप्त वसा) बनाना।"
+      ],
+      "answerPointsEn": [
+        "Addition of hydrogen to unsaturated hydrocarbons in presence of Ni or Pd catalyst.",
+        "Industrial application: Converting vegetable oils into solid vegetable ghee."
+      ]
+    },
+    {
+      "id": "chem10-ch4-s05",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "ऑक्सीजन तथा एथाइन के मिश्रण का दहन वेल्डिंग के लिए किया जाता है। एथाइन और वायु के मिश्रण का उपयोग क्यों नहीं करते?",
+      "questionEn": "A mixture of oxygen and ethyne is burnt for welding. Why is a mixture of ethyne and air not used?",
+      "answerPoints": [
+        "वायु में केवल ~21% ऑक्सीजन होती है, जिससे एथाइन का अपूर्ण दहन होता है और कालिख भरी पीली लौ निकलती है।",
+        "शुद्ध ऑक्सीजन के साथ पूर्ण दहन होता है और वेल्डिंग के लिए आवश्यक अत्यधिक उच्च तापमान वाली नीली लौ मिलती है।"
+      ],
+      "answerPointsEn": [
+        "Air contains insufficient oxygen for complete combustion of ethyne, producing a sooty yellow flame of low temperature.",
+        "Pure oxygen enables complete combustion generating the very high temperature needed for welding."
+      ]
+    },
+    {
+      "id": "chem10-ch4-s06",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "प्रयोग द्वारा ऐल्कोहॉल और कार्बोक्सिलिक अम्ल में अंतर आप कैसे करेंगे?",
+      "questionEn": "How would you distinguish experimentally between an alcohol and a carboxylic acid?",
+      "answerPoints": [
+        "दोनों में सोडियम कार्बोनेट (Na₂CO₃) या सोडियम बाइकार्बोनेट (NaHCO₃) मिलाएँ।",
+        "कार्बोक्सिलिक अम्ल तेज़ बुदबुदाहट के साथ CO₂ गैस निकालता है (चूने के पानी को दूधिया करती है), जबकि ऐल्कोहॉल कोई अभिक्रिया नहीं करता।"
+      ],
+      "answerPointsEn": [
+        "Add sodium carbonate (Na₂CO₃) or sodium hydrogencarbonate (NaHCO₃) to both.",
+        "Carboxylic acid produces brisk effervescence of CO₂ (turns lime water milky), whereas alcohol shows no reaction."
+      ]
+    },
+    {
+      "id": "chem10-ch4-s07",
+      "year": "Board Pattern",
+      "marks": 2,
+      "question": "सहसंयोजक यौगिक विद्युत के कुचालक तथा निम्न गलनांक वाले क्यों होते हैं?",
+      "questionEn": "Why are covalent compounds generally poor conductors of electricity and have low melting points?",
+      "answerPoints": [
+        "इनमें कोई मुक्त आयन नहीं होते (इलेक्ट्रॉन साझेदारी से बँधे होते हैं), इसलिए विद्युत के कुचालक होते हैं।",
+        "इनके अणुओं के बीच आकर्षण बल दुर्बल होने से कम ऊर्जा में ही ये पिघल/उबल जाते हैं।"
+      ],
+      "answerPointsEn": [
+        "They lack free ions (bonding involves shared electrons), so they cannot conduct electricity.",
+        "Weak intermolecular forces require very little energy to overcome, giving low melting and boiling points."
+      ]
+    },
+    {
+      "id": "chem10-ch4-s08",
+      "year": "Board Pattern",
+      "marks": 2,
+      "question": "समावयव (Isomers) किसे कहते हैं? ब्यूटेन के दोनों समावयव लिखिए।",
+      "questionEn": "What are structural isomers? Name the two isomers of butane (C₄H₁₀).",
+      "answerPoints": [
+        "समान अणुसूत्र किंतु भिन्न संरचनात्मक व्यवस्था वाले यौगिक समावयव कहलाते हैं।",
+        "ब्यूटेन (C₄H₁₀) के समावयव: 1. n-ब्यूटेन (CH₃−CH₂−CH₂−CH₃) और 2. आइसोब्यूटेन / 2-मेथिलप्रोपेन।"
+      ],
+      "answerPointsEn": [
+        "Compounds having the same molecular formula but different structural arrangements are isomers.",
+        "Isomers of butane (C₄H₁₀): 1. n-butane (straight chain) and 2. isobutane / 2-methylpropane (branched)."
+      ]
+    },
+    {
+      "id": "chem10-ch4-s09",
+      "year": "Board Pattern",
+      "marks": 2,
+      "question": "एस्टरीकरण और साबुनीकरण में समीकरण सहित अंतर लिखिए।",
+      "questionEn": "Differentiate between esterification and saponification with balanced equations.",
+      "answerPoints": [
+        "एस्टरीकरण: CH₃COOH + C₂H₅OH ⇌(सांद्र H₂SO₄) CH₃COOC₂H₅ + H₂O (एस्टर निर्माण)।",
+        "साबुनीकरण: CH₃COOC₂H₅ + NaOH → C₂H₅OH + CH₃COONa (एस्टर का क्षारीय जल-अपघटन; साबुन निर्माण)।"
+      ],
+      "answerPointsEn": [
+        "Esterification: CH₃COOH + C₂H₅OH ⇌(conc. H₂SO₄) CH₃COOC₂H₅ + H₂O (forms ester).",
+        "Saponification: CH₃COOC₂H₅ + NaOH → C₂H₅OH + CH₃COONa (alkaline hydrolysis of ester; forms soap)."
+      ]
+    },
+    {
+      "id": "chem10-ch4-s10",
+      "year": "Board Pattern",
+      "marks": 2,
+      "question": "हीरा और ग्रेफाइट दोनों कार्बन से बने होने पर भी गुणों में बहुत भिन्न क्यों हैं?",
+      "questionEn": "Why do diamond and graphite show very different properties despite both being made of pure carbon?",
+      "answerPoints": [
+        "हीरे में प्रत्येक कार्बन चार अन्य से दृढ़ 3D चतुष्फलकीय बंध बनाता है (अत्यंत कठोर, कुचालक)।",
+        "ग्रेफाइट में प्रत्येक कार्बन तीन अन्य से षट्कोणीय परतें बनाता है और चौथा मुक्त इलेक्ट्रॉन इसे चिकना व सुचालक बनाता है।"
+      ],
+      "answerPointsEn": [
+        "In diamond, each carbon forms 4 strong covalent bonds in a rigid 3D lattice (hardest, insulator).",
+        "In graphite, each carbon bonds to 3 others in hexagonal sheets with a free electron (slippery, conductor)."
+      ]
+    },
+    {
+      "id": "chem10-ch4-s11",
+      "year": "Board Pattern",
+      "marks": 3,
+      "question": "कार्बन C⁴⁺ धनायन और C⁴⁻ ऋणायन क्यों नहीं बनाता? वह सहसंयोजक आबंध क्यों बनाता है?",
+      "questionEn": "Why does carbon form neither C⁴⁺ cation nor C⁴⁻ anion, and instead forms covalent bonds?",
+      "answerPoints": [
+        "1. C⁴⁻ नहीं बन सकता: 6 प्रोटॉन वाले नाभिक के लिए 10 इलेक्ट्रॉनों को थामना अत्यंत कठिन व अस्थिर होगा।",
+        "2. C⁴⁺ नहीं बन सकता: 4 इलेक्ट्रॉनों को निकालने में अत्यधिक आयनन ऊर्जा की आवश्यकता होगी।",
+        "3. समाधान: कार्बन अन्य परमाणुओं के साथ 4 इलेक्ट्रॉनों की साझेदारी करके सहसंयोजक आबंध द्वारा अष्टक पूर्ण करता है।"
+      ],
+      "answerPointsEn": [
+        "1. C⁴⁻ cannot form: A nucleus with 6 protons cannot easily hold 10 electrons stably.",
+        "2. C⁴⁺ cannot form: Removing 4 electrons demands prohibitively high energy.",
+        "3. Therefore, carbon achieves noble-gas configuration by sharing 4 electrons via covalent bonds."
+      ]
+    },
+    {
+      "id": "chem10-ch4-s12",
+      "year": "NCERT",
+      "marks": 3,
+      "question": "साबुन कठोर जल में झाग क्यों नहीं बनाता? इसके स्थान पर अपमार्जक अधिक उपयोगी क्यों हैं?",
+      "questionEn": "Explain the formation of scum when hard water is treated with soap. Why are detergents more effective?",
+      "answerPoints": [
+        "1. कठोर जल में घुले Ca²⁺ और Mg²⁺ आयन साबुन से क्रिया कर अघुलनशील अवक्षेप (स्कम / मैल) बना देते हैं।",
+        "2. जब तक सारे Ca²⁺/Mg²⁺ अवक्षेपित न हो जाएँ, साबुन का झाग नहीं बनता और साबुन व्यर्थ होता है।",
+        "3. अपमार्जक (सल्फोनिक अम्ल लवण) Ca²⁺/Mg²⁺ के साथ अघुलनशील स्कम नहीं बनाते, अतः कठोर जल में भी पूरी तरह सफाई करते हैं।"
+      ],
+      "answerPointsEn": [
+        "1. Dissolved Ca²⁺ and Mg²⁺ ions in hard water react with soap to form an insoluble precipitate called scum.",
+        "2. Soap fails to lather properly and gets wasted.",
+        "3. Detergents do not form insoluble precipitates with Ca²⁺/Mg²⁺, so they clean effectively even in hard water."
+      ]
+    },
+    {
+      "id": "chem10-ch4-s13",
+      "year": "Board Pattern",
+      "marks": 3,
+      "question": "संतृप्त और असंतृप्त हाइड्रोकार्बन में तीन स्पष्ट अंतर लिखिए (सूत्र, बंध और ज्वाला परीक्षण सहित)।",
+      "questionEn": "Give three differences between saturated and unsaturated hydrocarbons (formula, bonding, and flame test).",
+      "answerPoints": [
+        "1. बंध: संतृप्त (ऐल्केन) में केवल एकल बंध; असंतृप्त (ऐल्कीन/ऐल्काइन) में द्विबंध या त्रिबंध।",
+        "2. सूत्र: संतृप्त CₙH₂ₙ₊₂; असंतृप्त CₙH₂ₙ या CₙH₂ₙ₋₂।",
+        "3. ज्वाला व अभिक्रिया: संतृप्त साफ नीली लौ से जलते हैं (प्रतिस्थापन); असंतृप्त पीली धुएँदार लौ से जलते हैं (संकलन)।"
+      ],
+      "answerPointsEn": [
+        "1. Bonding: Saturated (alkanes) have only single bonds; unsaturated have double/triple bonds.",
+        "2. Formula: Saturated CₙH₂ₙ₊₂; unsaturated CₙH₂ₙ or CₙH₂ₙ₋₂.",
+        "3. Flame & reactions: Saturated burn blue (substitution); unsaturated burn yellow and sooty (addition)."
+      ]
+    },
+    {
+      "id": "chem10-ch4-s14",
+      "year": "Board Pattern",
+      "marks": 3,
+      "question": "निम्नलिखित यौगिकों के IUPAC नाम लिखिए: (a) CH₃−CH₂−Br (b) HCHO (c) CH₃−CO−CH₃।",
+      "questionEn": "Write the IUPAC names of: (a) CH₃−CH₂−Br (b) HCHO (c) CH₃−CO−CH₃.",
+      "answerPoints": [
+        "(a) ब्रोमोएथेन (Bromoethane)।",
+        "(b) मेथेनल (Methanal — सामान्य नाम फॉर्मेल्डिहाइड)।",
+        "(c) प्रोपेनोन (Propanone — सामान्य नाम एसीटोन)।"
+      ],
+      "answerPointsEn": [
+        "(a) Bromoethane.",
+        "(b) Methanal (common name: formaldehyde).",
+        "(c) Propanone (common name: acetone)."
+      ]
+    },
+    {
+      "id": "chem10-ch4-s15",
+      "year": "Board Pattern",
+      "marks": 3,
+      "question": "एथेनॉल के तीन महत्वपूर्ण रासायनिक गुण समीकरण सहित लिखिए।",
+      "questionEn": "Write three important chemical reactions of ethanol with balanced equations.",
+      "answerPoints": [
+        "1. सोडियम से क्रिया: 2Na + 2CH₃CH₂OH → 2CH₃CH₂ONa + H₂↑।",
+        "2. निर्जलीकरण (443 K, सांद्र H₂SO₄): CH₃CH₂OH → CH₂=CH₂ + H₂O।",
+        "3. ऑक्सीकरण (क्षारीय KMnO₄, Δ): CH₃CH₂OH → CH₃COOH।"
+      ],
+      "answerPointsEn": [
+        "1. With sodium: 2Na + 2CH₃CH₂OH → 2CH₃CH₂ONa + H₂↑.",
+        "2. Dehydration (conc. H₂SO₄, 443 K): CH₃CH₂OH → CH₂=CH₂ + H₂O.",
+        "3. Oxidation (alk. KMnO₄, Δ): CH₃CH₂OH → CH₃COOH."
+      ]
+    },
+    {
+      "id": "chem10-ch4-s16",
+      "year": "Board Pattern",
+      "marks": 3,
+      "question": "एथेनॉइक अम्ल की तीन प्रमुख रासायनिक अभिक्रियाएँ समीकरण सहित लिखिए।",
+      "questionEn": "Write three chemical reactions of ethanoic acid with balanced equations.",
+      "answerPoints": [
+        "1. एस्टरीकरण: CH₃COOH + C₂H₅OH ⇌(सांद्र H₂SO₄) CH₃COOC₂H₅ + H₂O।",
+        "2. क्षार से उदासीनीकरण: CH₃COOH + NaOH → CH₃COONa + H₂O।",
+        "3. कार्बोनेट से: 2CH₃COOH + Na₂CO₃ → 2CH₃COONa + H₂O + CO₂↑।"
+      ],
+      "answerPointsEn": [
+        "1. Esterification: CH₃COOH + C₂H₅OH ⇌(conc. H₂SO₄) CH₃COOC₂H₅ + H₂O.",
+        "2. With base: CH₃COOH + NaOH → CH₃COONa + H₂O.",
+        "3. With carbonate: 2CH₃COOH + Na₂CO₃ → 2CH₃COONa + H₂O + CO₂↑."
+      ]
+    },
+    {
+      "id": "chem10-ch4-s17",
+      "year": "Board Pattern",
+      "marks": 3,
+      "question": "ऑक्सीकारक (उपचायक) से क्या तात्पर्य है? कार्बनिक रसायन में प्रयुक्त दो प्रमुख उपचायकों के नाम लिखिए।",
+      "questionEn": "What is an oxidising agent? Name two common oxidising agents used in organic chemistry.",
+      "answerPoints": [
+        "1. वे पदार्थ जो किसी अन्य पदार्थ को ऑक्सीजन प्रदान करने या उससे हाइड्रोजन हटाने की क्षमता रखते हैं, उपचायक कहलाते हैं।",
+        "2. दो उदाहरण: (i) क्षारीय पोटेशियम परमैंगनेट (Alkaline KMnO₄) और (ii) अम्लीकृत पोटेशियम डाइक्रोमेट (Acidified K₂Cr₂O₇)।",
+        "3. दोनों एथेनॉल को एथेनॉइक अम्ल में ऑक्सीकृत कर देते हैं।"
+      ],
+      "answerPointsEn": [
+        "1. Substances capable of adding oxygen to (or removing hydrogen from) another compound are oxidising agents.",
+        "2. Examples: (i) Alkaline potassium permanganate (KMnO₄) and (ii) Acidified potassium dichromate (K₂Cr₂O₇).",
+        "3. Both oxidise ethanol to ethanoic acid."
+      ]
+    },
+    {
+      "id": "chem10-ch4-s18",
+      "year": "Board Pattern",
+      "marks": 3,
+      "question": "समजातीय श्रेणी की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "List three characteristic properties of a homologous series.",
+      "answerPoints": [
+        "1. सभी सदस्यों को एक ही सामान्य सूत्र से लिखा जा सकता है (जैसे ऐल्केन CₙH₂ₙ₊₂)।",
+        "2. दो क्रमागत सदस्यों में −CH₂− समूह तथा 14 u आणविक द्रव्यमान का अंतर होता है।",
+        "3. रासायनिक गुण समान रहते हैं, जबकि आणविक द्रव्यमान बढ़ने के साथ गलनांक व क्वथनांक क्रमिक रूप से बढ़ते हैं।"
+      ],
+      "answerPointsEn": [
+        "1. All members share the same general formula (e.g., alkanes CₙH₂ₙ₊₂).",
+        "2. Consecutive members differ by −CH₂− and a molecular mass of 14 u.",
+        "3. Chemical properties remain similar, while physical properties (m.p., b.p.) show a gradual increase with molecular mass."
+      ]
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "chem10-ch4-l01",
+      "year": "Board Pattern",
+      "marks": 5,
+      "question": "मिसेल (Micelle) की संरचना समझाइए और साबुन की सफाई क्रिया (Cleansing action of soap) का चरण-दर-चरण वर्णन कीजिए।",
+      "questionEn": "Explain the structure of a micelle and describe the cleansing action of soap step by step.",
+      "answerPoints": [
+        "1. साबुन अणु के दो भाग: (i) जल-रागी (Hydrophilic) आयनिक सिरा (−COO⁻Na⁺) जो जल में घुलता है, और (ii) जल-विरागी (Hydrophobic) लंबी हाइड्रोकार्बन पूँछ जो तेल/ग्रीस में घुलती है।",
+        "2. जल में मैले कपड़े डुबोने पर साबुन अणु तेल की बूँद के चारों ओर एकत्रित होते हैं — पूँछ तेल के अंदर और आयनिक सिरा बाहर जल की ओर।",
+        "3. इस गोलाकार संरचना को मिसेल (Micelle) कहते हैं जो जल में एक इमल्शन (कोलॉइडी निलंबन) बनाती है।",
+        "4. रगड़ने/खंगालने पर आयनिक सिरों के आपसी प्रतिकर्षण से तेल की बूँद कपड़े से अलग होकर पानी में तैर जाती है और बह जाती है।",
+        "5. नोट: कठोर जल में Ca²⁺/Mg²⁺ से स्कम बन जाने के कारण साबुन के बजाय अपमार्जक अधिक कारगर होते हैं।"
+      ],
+      "answerPointsEn": [
+        "1. A soap molecule has two ends: a hydrophilic ionic head (−COO⁻Na⁺) soluble in water, and a hydrophobic hydrocarbon tail soluble in oil/grease.",
+        "2. Around an oily dirt droplet in water, soap molecules orient with tails buried inside the oil and ionic heads pointing outward into water.",
+        "3. This spherical cluster is called a micelle and forms a stable emulsion in water.",
+        "4. Agitation/rinsing lifts the trapped oily dirt away from the fabric and washes it out with water.",
+        "5. Note: In hard water, Ca²⁺/Mg²⁺ form scum with soap, so detergents are preferred."
+      ]
+    },
+    {
+      "id": "chem10-ch4-l02",
+      "year": "Board Pattern",
+      "marks": 5,
+      "question": "निम्नलिखित चारों प्रमुख कार्बनिक अभिक्रियाओं को परिभाषा, आवश्यक उत्प्रेरक/परिस्थिति और संतुलित समीकरण सहित समझाइए: (i) दहन (ii) ऑक्सीकरण (iii) संकलन (iv) प्रतिस्थापन।",
+      "questionEn": "Explain with conditions and balanced equations: (i) Combustion (ii) Oxidation (iii) Addition (iv) Substitution.",
+      "answerPoints": [
+        "1. दहन: ऑक्सीजन में जलकर CO₂, H₂O व ऊष्मा देना। उदा.: CH₄ + 2O₂ → CO₂ + 2H₂O + ऊष्मा व प्रकाश।",
+        "2. ऑक्सीकरण: क्षारीय KMnO₄ या अम्लीकृत K₂Cr₂O₇ (Δ) से O जोड़ना। उदा.: CH₃CH₂OH → CH₃COOH।",
+        "3. संकलन (हाइड्रोजनीकरण): Ni या Pd उत्प्रेरक की उपस्थिति में असंतृप्त → संतृप्त। उदा.: CH₂=CH₂ + H₂ → CH₃−CH₃ (वनस्पति तेल → घी)।",
+        "4. प्रतिस्थापन: सूर्य प्रकाश में संतृप्त हाइड्रोकार्बन का H परमाणु हैलोजन से बदलता है। उदा.: CH₄ + Cl₂ →(hν) CH₃Cl + HCl।",
+        "5. पहचान: संकलन असंतृप्त यौगिकों की और प्रतिस्थापन संतृप्त यौगिकों की विशिष्ट पहचान अभिक्रियाएँ हैं।"
+      ],
+      "answerPointsEn": [
+        "1. Combustion: Burning in oxygen to yield CO₂, H₂O, and heat. Ex: CH₄ + 2O₂ → CO₂ + 2H₂O + Heat & Light.",
+        "2. Oxidation: Adding oxygen using alkaline KMnO₄ or acidified K₂Cr₂O₇ with heat. Ex: CH₃CH₂OH → CH₃COOH.",
+        "3. Addition (hydrogenation): Converting unsaturated to saturated using Ni/Pd catalyst. Ex: CH₂=CH₂ + H₂ → CH₃−CH₃.",
+        "4. Substitution: Replacing H atoms of saturated hydrocarbons in sunlight. Ex: CH₄ + Cl₂ →(hν) CH₃Cl + HCl.",
+        "5. Key distinction: Addition characterises unsaturated compounds, while substitution characterises saturated ones."
+      ]
+    },
+    {
+      "id": "chem10-ch4-l03",
+      "year": "Board Pattern",
+      "marks": 5,
+      "question": "एथेनॉल और एथेनॉइक अम्ल के बीच भौतिक व रासायनिक गुणों में किन्हीं पाँच बिंदुओं पर विस्तृत तुलना कीजिए (समीकरण सहित)।",
+      "questionEn": "Compare ethanol and ethanoic acid on five physical and chemical properties with balanced equations.",
+      "answerPoints": [
+        "1. गंध व अवस्था: एथेनॉल की सुगंधित गंध होती है; एथेनॉइक अम्ल की तीखी सिरके जैसी गंध (290 K पर बर्फ जैसा जमता है)।",
+        "2. लिटमस परीक्षण: एथेनॉल उदासीन है (लिटमस नहीं बदलता); एथेनॉइक अम्ल नीले लिटमस को लाल करता है।",
+        "3. Na₂CO₃/NaHCO₃ से क्रिया: एथेनॉल कोई क्रिया नहीं; एथेनॉइक अम्ल तेज़ CO₂ निकालता है (2CH₃COOH + Na₂CO₃ → 2CH₃COONa + H₂O + CO₂↑)।",
+        "4. क्षार (NaOH) से क्रिया: एथेनॉल कोई क्रिया नहीं; एथेनॉइक अम्ल उदासीनीकरण करता है (CH₃COOH + NaOH → CH₃COONa + H₂O)।",
+        "5. एस्टरीकरण: दोनों सांद्र H₂SO₄ की उपस्थिति में मिलकर मीठी गंध वाला एस्टर बनाते हैं: CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O।"
+      ],
+      "answerPointsEn": [
+        "1. Odour & state: Ethanol has a pleasant spirit smell; ethanoic acid has a pungent vinegar smell (freezes at 290 K).",
+        "2. Litmus test: Ethanol is neutral (no change); ethanoic acid turns blue litmus red.",
+        "3. With Na₂CO₃/NaHCO₃: Ethanol shows no reaction; ethanoic acid evolves CO₂ (2CH₃COOH + Na₂CO₃ → 2CH₃COONa + H₂O + CO₂↑).",
+        "4. With NaOH: Ethanol does not react; ethanoic acid forms sodium ethanoate and water.",
+        "5. Esterification: Together with conc. H₂SO₄ they yield sweet-smelling ethyl ethanoate (CH₃COOC₂H₅)."
+      ]
+    },
+    {
+      "id": "chem10-ch4-l04",
+      "year": "Board Pattern",
+      "marks": 5,
+      "question": "कार्बन की सर्वतोमुखी प्रकृति क्या है? शृंखलन, चतुर्संयोजकता और अपररूपों (हीरा, ग्रेफाइट, फुलरीन) का वर्णन कीजिए।",
+      "questionEn": "Explain the versatile nature of carbon, detailing catenation, tetravalency, and the three allotropes (diamond, graphite, fullerene).",
+      "answerPoints": [
+        "1. शृंखलन: कार्बन परमाणुओं की अन्य कार्बन से जुड़कर लंबी सीधी, शाखित व वलयाकार शृंखला बनाने की क्षमता (C–C बंध छोटा व अत्यंत मजबूत)।",
+        "2. चतुर्संयोजकता: संयोजकता 4 होने से कार्बन चार एकल या द्वि/त्रि बंध बनाकर अनगिनत यौगिक बनाता है।",
+        "3. हीरा: प्रत्येक C चार अन्य C से 3D चतुष्फलकीय बंध बनाता है — कठोरतम प्राकृतिक पदार्थ, उच्च गलनांक, विद्युत का कुचालक।",
+        "4. ग्रेफाइट: प्रत्येक C तीन अन्य C से षट्कोणीय परतें बनाता है — मुलायम, चिकना व चौथे मुक्त इलेक्ट्रॉन के कारण सुचालक।",
+        "5. फुलरीन (C₆₀): 60 कार्बन परमाणुओं से बनी फुटबॉल जैसी गोलाकार संरचना (बकमिंस्टर फुलरीन)।"
+      ],
+      "answerPointsEn": [
+        "1. Catenation: Carbon's ability to form strong C–C bonds creating straight, branched, and cyclic chains.",
+        "2. Tetravalency: Valency 4 enables bonding with four other atoms (C, H, O, N, S, Cl).",
+        "3. Diamond: Each C bonds to 4 others in a rigid 3D tetrahedral network — hardest natural substance, electrical insulator.",
+        "4. Graphite: Each C bonds to 3 others in layered hexagonal rings — soft, slippery, electrical conductor via delocalised electrons.",
+        "5. Fullerene (C₆₀): Cage-like football-shaped allotrope made of 60 carbon atoms."
+      ]
+    },
+    {
+      "id": "chem10-ch4-l05",
+      "year": "NCERT",
+      "marks": 5,
+      "question": "निम्नलिखित यौगिकों की संरचना और प्रकार्यात्मक समूह लिखिए: (i) एथेनॉइक अम्ल (ii) ब्रोमोपेन्टेन (iii) ब्यूटेनोन (iv) हेक्सेनल (v) प्रोपेनॉल। साथ ही बताइए कि इनमें से कौन से यौगिक एक ही समजातीय श्रेणी में आ सकते हैं?",
+      "questionEn": "Write the condensed structural formula and functional group for: (i) Ethanoic acid (ii) Bromopentane (iii) Butanone (iv) Hexanal (v) Propanol.",
+      "answerPoints": [
+        "(i) एथेनॉइक अम्ल: CH₃−COOH | समूह: कार्बोक्सिलिक अम्ल (−COOH)।",
+        "(ii) ब्रोमोपेन्टेन: CH₃−CH₂−CH₂−CH₂−CH₂−Br | समूह: हैलो (−Br)।",
+        "(iii) ब्यूटेनोन: CH₃−CO−CH₂−CH₃ | समूह: कीटोन (−CO−)।",
+        "(iv) हेक्सेनल: CH₃−CH₂−CH₂−CH₂−CH₂−CHO | समूह: ऐल्डिहाइड (−CHO)।",
+        "(v) प्रोपेनॉल: CH₃−CH₂−CH₂−OH | समूह: ऐल्कोहॉल (−OH)। ये पाँचों अलग-अलग प्रकार्यात्मक समूह होने से अलग-अलग समजातीय श्रेणियों से हैं।"
+      ],
+      "answerPointsEn": [
+        "(i) Ethanoic acid: CH₃−COOH | Group: Carboxylic acid (−COOH).",
+        "(ii) Bromopentane: CH₃−CH₂−CH₂−CH₂−CH₂−Br | Group: Halo (−Br).",
+        "(iii) Butanone: CH₃−CO−CH₂−CH₃ | Group: Ketone (−CO−).",
+        "(iv) Hexanal: CH₃−CH₂−CH₂−CH₂−CH₂−CHO | Group: Aldehyde (−CHO).",
+        "(v) Propanol: CH₃−CH₂−CH₂−OH | Group: Alcohol (−OH). Because each has a distinct functional group, they belong to five different homologous series."
+      ]
+    }
+  ]
+}

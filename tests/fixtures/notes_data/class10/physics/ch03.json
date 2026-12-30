@@ -1,0 +1,780 @@
+{
+  "id": 3,
+  "unitId": "phy10-u2",
+  "unitLabel": "इकाई II · विद्युत एवं चुम्बकत्व",
+  "unitLabelEn": "Unit II · Electricity & Magnetism",
+  "titleHindi": "विद्युत",
+  "titleEnglish": "Electricity",
+  "bsebMarksRange": "7–8 अंक (BSEB) · ~7 अंक (CBSE)",
+  "overview": "विद्युत (Electricity) कक्षा 10 भौतिकी का सबसे अधिक संख्यात्मक (numerical) और उच्च-अंकदायी अध्याय है। इसमें विद्युत आवेश व धारा, विभवांतर, ओम का नियम, प्रतिरोध एवं प्रतिरोधकता, प्रतिरोधकों का श्रेणीक्रम व पार्श्वक्रम (समानांतर) संयोजन, जूल का ऊष्मीय प्रभाव, विद्युत शक्ति तथा ऊर्जा की व्यावसायिक इकाई (kWh) का पूर्ण अध्ययन शामिल है।",
+  "overviewEn": "Electricity is the most numerical-rich and high-scoring chapter in Class 10 Physics. It covers electric charge and current, potential difference, Ohm's law, resistance and resistivity, series and parallel combinations of resistors, Joule's heating effect, electric power, and the commercial unit of electrical energy (kWh).",
+  "keyPointGroups": [
+    {
+      "heading": "विद्युत धारा, विभवांतर एवं ओम का नियम",
+      "points": [
+        "विद्युत आवेश Q = ne (जहाँ e = 1.6×10⁻¹⁹ C) तथा विद्युत धारा I = Q/t (SI मात्रक: ऐम्पियर A)। 1 C आवेश में 6.25×10¹⁸ इलेक्ट्रॉन होते हैं।",
+        "विभवांतर V = W/Q (SI मात्रक: वोल्ट V)। ऐमीटर को सदैव श्रेणीक्रम में और वोल्टमीटर को सदैव पार्श्वक्रम में जोड़ा जाता है।",
+        "ओम का नियम (नियत ताप पर): V = IR; V–I ग्राफ मूल बिंदु से गुजरने वाली सरल रेखा होती है जिसका ढाल (V/I) प्रतिरोध R देता है।"
+      ]
+    },
+    {
+      "heading": "प्रतिरोध, संयोजन, ऊष्मा एवं शक्ति",
+      "points": [
+        "प्रतिरोध R = ρL/A, जहाँ ρ (ओम-मीटर, Ω·m) प्रतिरोधकता है जो केवल पदार्थ की प्रकृति व ताप पर निर्भर करती है, लंबाई/क्षेत्रफल पर नहीं।",
+        "श्रेणीक्रम: Rs = R₁ + R₂ + ... (धारा समान); पार्श्वक्रम: 1/Rp = 1/R₁ + 1/R₂ + ... (विभवांतर समान)।",
+        "जूल ऊष्मीय नियम: H = I²Rt = VIt = V²t/R; विद्युत शक्ति: P = VI = I²R = V²/R; 1 kWh = 3.6×10⁶ J।"
+      ]
+    }
+  ],
+  "keyPointGroupsEn": [
+    {
+      "heading": "Electric Current, Potential Difference & Ohm's Law",
+      "points": [
+        "Charge is quantized: Q = ne (e = 1.6×10⁻¹⁹ C), and electric current I = Q/t (SI unit: ampere, A). 1 C contains 6.25×10¹⁸ electrons.",
+        "Potential difference V = W/Q (SI unit: volt, V). An ammeter is always connected in series; a voltmeter is always connected in parallel.",
+        "Ohm's law (at constant temperature): V = IR. The V–I graph is a straight line through the origin whose slope (V/I) equals resistance R."
+      ]
+    },
+    {
+      "heading": "Resistance, Combinations, Heating & Power",
+      "points": [
+        "Resistance R = ρL/A, where resistivity ρ (Ω·m) depends only on the material and temperature, not on length or cross-sectional area.",
+        "Series: Rs = R₁ + R₂ + ... (same current); Parallel: 1/Rp = 1/R₁ + 1/R₂ + ... (same potential difference).",
+        "Joule's heating law: H = I²Rt = VIt = V²t/R; Electric power: P = VI = I²R = V²/R; 1 kWh = 3.6×10⁶ J."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "विद्युत धारा (Electric Current)",
+      "englishTerm": "Electric Current (I)",
+      "definition": "किसी चालक के अनुप्रस्थ-काट से एकांक समय में प्रवाहित होने वाले विद्युत आवेश की मात्रा: I = Q/t। SI मात्रक: ऐम्पियर (A = C/s)।"
+    },
+    {
+      "term": "विभवांतर (Potential Difference)",
+      "englishTerm": "Potential Difference (V)",
+      "definition": "विद्युत परिपथ में एकांक धन आवेश को एक बिंदु से दूसरे बिंदु तक लाने में किया गया कार्य: V = W/Q। SI मात्रक: वोल्ट (V = J/C)।"
+    },
+    {
+      "term": "ओम का नियम (Ohm's Law)",
+      "englishTerm": "Ohm's Law",
+      "definition": "नियत ताप पर किसी चालक के सिरों के बीच का विभवांतर (V) उसमें प्रवाहित विद्युत धारा (I) के अनुक्रमानुपाती होता है: V ∝ I ⇒ V = IR।"
+    },
+    {
+      "term": "प्रतिरोधकता (Resistivity)",
+      "englishTerm": "Resistivity (ρ)",
+      "definition": "एकांक लंबाई और एकांक अनुप्रस्थ-काट क्षेत्रफल वाले चालक का प्रतिरोध (ρ = RA/L)। SI मात्रक: ओम-मीटर (Ω·m)।"
+    },
+    {
+      "term": "जूल का ऊष्मीय नियम (Joule's Law of Heating)",
+      "englishTerm": "Joule's Law of Heating",
+      "definition": "किसी प्रतिरोधक में उत्पन्न ऊष्मा (H) धारा के वर्ग (I²), प्रतिरोध (R) और समय (t) के अनुक्रमानुपाती होती है: H = I²Rt।"
+    },
+    {
+      "term": "किलोवाट-घंटा (kWh / यूनिट)",
+      "englishTerm": "Kilowatt-hour (kWh)",
+      "definition": "विद्युत ऊर्जा का व्यावसायिक मात्रक: 1 kW शक्ति वाले उपकरण द्वारा 1 घंटे में व्यय ऊर्जा। 1 kWh = 1000 W × 3600 s = 3.6×10⁶ J।"
+    }
+  ],
+  "table": {
+    "title": "श्रेणीक्रम बनाम पार्श्वक्रम (समानांतर) संयोजन",
+    "headers": ["गुण", "श्रेणीक्रम (Series)", "पार्श्वक्रम (Parallel)"],
+    "rows": [
+      ["विद्युत धारा (I)", "सभी प्रतिरोधकों में समान", "शाखाओं में विभाजित (I = I₁ + I₂ + ...)"],
+      ["विभवांतर (V)", "प्रतिरोधकों में विभाजित (V = V₁ + V₂ + ...)", "सभी प्रतिरोधकों पर समान"],
+      ["समतुल्य प्रतिरोध", "Rs = R₁ + R₂ + ... (सबसे बड़े से अधिक)", "1/Rp = 1/R₁ + 1/R₂ + ... (सबसे छोटे से कम)"],
+      ["एक उपकरण खराब होने पर", "पूरा परिपथ बंद हो जाता है", "अन्य उपकरण सामान्य रूप से चलते हैं"],
+      ["उपयोग", "सजावटी लड़ियाँ, फ्यूज़", "घरेलू विद्युत परिपथ"]
+    ]
+  },
+  "tableEn": {
+    "title": "Series vs Parallel Combination of Resistors",
+    "headers": ["Property", "Series Combination", "Parallel Combination"],
+    "rows": [
+      ["Current (I)", "Same through every resistor", "Divides across branches (I = I₁ + I₂ + ...)"],
+      ["Potential difference (V)", "Divides across resistors (V = V₁ + V₂ + ...)", "Same across every resistor"],
+      ["Equivalent resistance", "Rs = R₁ + R₂ + ... (greater than largest)", "1/Rp = 1/R₁ + 1/R₂ + ... (less than smallest)"],
+      ["If one appliance fails", "Entire circuit breaks", "Other appliances keep working"],
+      ["Common uses", "Decorative string lights, safety fuse", "Domestic household wiring"]
+    ]
+  },
+  "importantFacts": [
+    "प्रतिरोधकता (ρ) चालक की लंबाई या मोटाई बदलने से नहीं बदलती; यह केवल पदार्थ और तापमान का गुण है।",
+    "मिश्रधातु (जैसे नाइक्रोम, मैंगनिन, कॉन्स्टेंटन) की प्रतिरोधकता शुद्ध धातुओं से अधिक होती है और ये उच्च ताप पर शीघ्र ऑक्सीकृत नहीं होतीं।",
+    "विद्युत बल्ब के तंतु के लिए टंगस्टन (गलनांक ~3380°C) तथा फ्यूज़ तार के लिए कम गलनांक वाली मिश्रधातु (टिन-सीसा) का उपयोग होता है।",
+    "तार को खींचकर लंबाई n गुना करने पर (आयतन नियत) नया प्रतिरोध R' = n²R हो जाता है।",
+    "घरेलू परिपथ में सभी उपकरण पार्श्वक्रम में जुड़े होते हैं ताकि सभी को 220 V समान विभवांतर और स्वतंत्र स्विच मिल सके।"
+  ],
+  "importantFactsEn": [
+    "Resistivity (ρ) does not change when length or thickness changes; it depends solely on material and temperature.",
+    "Alloys (nichrome, manganin, constantan) have higher resistivity than pure metals and do not oxidize easily at high temperatures.",
+    "Tungsten (melting point ~3380°C) is used for bulb filaments; a low-melting-point alloy (e.g., tin–lead) is used for safety fuses.",
+    "When a wire is stretched to n times its original length (constant volume), its new resistance becomes R' = n²R.",
+    "Household appliances are connected in parallel so every device receives the full 220 V supply and can be switched independently."
+  ],
+  "fullNotesHtml": "<section><h2>(A) अध्याय अवलोकन एवं अंक भार (Overview &amp; Weightage)</h2><ul><li><strong>बोर्ड भार:</strong> BSEB कक्षा 10 विज्ञान में 7–8 अंक | CBSE कक्षा 10 विज्ञान में ~7 अंक (वस्तुनिष्ठ, परिपथ आरेख, व्युत्पत्तियाँ एवं संख्यात्मक प्रश्न)।</li><li><strong>कठिनाई स्तर:</strong> मध्यम से कठिन — सूत्र चयन, इकाई रूपांतरण और भिन्न गणनाओं पर पकड़ से पूरे अंक मिलते हैं।</li><li><strong>पूर्व-आवश्यक अवधारणाएँ:</strong> घात व वर्गमूल, भिन्नों का जोड़-घटाव, सरल रेखीय ग्राफ का ढाल और SI इकाइयों का रूपांतरण।</li></ul></section><section><h2>(B) विस्तृत विषयवार नोट्स (Topic-Wise Concept Notes)</h2><h3>1. विद्युत आवेश, धारा एवं इलेक्ट्रॉनों की संख्या</h3><p>विद्युत आवेश पदार्थ का मूलभूत गुण है जिसका SI मात्रक <strong>कूलॉम (C)</strong> है। एक इलेक्ट्रॉन पर आवेश <code>e = 1.6 × 10⁻¹⁹ C</code> होता है। किसी चालक में आवेश के प्रवाह की दर को <strong>विद्युत धारा (I)</strong> कहते हैं:</p><ul><li><code>Q = n × e</code> (जहाँ n = इलेक्ट्रॉनों की संख्या)। 1 C आवेश में <code>n = 1/(1.6×10⁻¹⁹) = 6.25 × 10¹⁸</code> इलेक्ट्रॉन।</li><li><code>I = Q / t</code> (SI मात्रक: <strong>ऐम्पियर, A = C/s</strong>)। छोटी इकाइयाँ: <code>1 mA = 10⁻³ A</code>, <code>1 µA = 10⁻⁶ A</code>।</li><li><strong>धारा की परंपरागत दिशा:</strong> इलेक्ट्रॉन प्रवाह (ऋण → धन) की विपरीत दिशा में (धन → ऋण)।</li><li><strong>मापन यंत्र:</strong> ऐमीटर (Ammeter) — बहुत कम प्रतिरोध, परिपथ में सदैव <strong>श्रेणीक्रम</strong> में।</li></ul><h3>2. विद्युत विभव एवं विभवांतर</h3><p>एकांक धन आवेश को अनंत से किसी बिंदु तक लाने में किया गया कार्य विद्युत विभव तथा एक बिंदु से दूसरे बिंदु तक ले जाने में किया गया कार्य <strong>विभवांतर (V)</strong> कहलाता है:</p><ul><li><code>V = W / Q</code> (SI मात्रक: <strong>वोल्ट, V = J/C</strong>)।</li><li><strong>1 वोल्ट:</strong> जब 1 C आवेश को दो बिंदुओं के बीच ले जाने में 1 J कार्य करना पड़े।</li><li><strong>मापन यंत्र:</strong> वोल्टमीटर (Voltmeter) — अत्यधिक उच्च प्रतिरोध, सदैव <strong>पार्श्वक्रम</strong> में।</li></ul><h3>3. ओम का नियम एवं V–I ग्राफ</h3><p>जर्मन भौतिक विज्ञानी जॉर्ज साइमन ओम के अनुसार, <strong>नियत तापमान</strong> पर किसी धातु चालक के सिरों के बीच का विभवांतर उसमें प्रवाहित धारा के अनुक्रमानुपाती होता है:</p><p><code>V ∝ I ⇒ V = I × R ⇒ R = V / I</code> (प्रतिरोध का SI मात्रक: <strong>ओम, Ω = V/A</strong>)।</p><ul><li><strong>ओमिक चालक (धातु तार):</strong> V–I ग्राफ मूल बिंदु से गुजरती सीधी रेखा होती है; ढाल (<code>ΔV/ΔI</code>) = R (नियत)।</li><li><strong>अन-ओमिक युक्तियाँ (डायोड, LED, फिलामेंट बल्ब उच्च ताप पर):</strong> V–I ग्राफ वक्रीय होता है; प्रतिरोध नियत नहीं रहता।</li><li><strong>अपवाद/शर्त:</strong> ओम का नियम तभी सत्य है जब चालक का तापमान व भौतिक अवस्था नियत रहे।</li></ul><h3>4. प्रतिरोध एवं प्रतिरोधकता के कारक</h3><p>प्रयोगों द्वारा देखा गया कि किसी एकसमान चालक का प्रतिरोध R: (i) लंबाई L के अनुक्रमानुपाती (<code>R ∝ L</code>), (ii) अनुप्रस्थ-काट क्षेत्रफल A के व्युत्क्रमानुपाती (<code>R ∝ 1/A</code>), (iii) पदार्थ की प्रकृति एवं (iv) तापमान पर निर्भर करता है।</p><p><code>R = ρ × (L / A)</code>, जहाँ <strong>ρ (रो)</strong> प्रतिरोधकता है (SI मात्रक: <strong>Ω·m</strong>)।</p><ul><li><strong>तार खींचने (Stretching) का नियम:</strong> यदि किसी तार को खींचकर लंबाई <em>n</em> गुना कर दी जाए (आयतन <code>A·L</code> नियत), तो क्षेत्रफल <code>A/n</code> हो जाता है और नया प्रतिरोध <code>R' = ρ(nL)/(A/n) = n²R</code> हो जाता है।</li><li><strong>मिश्रधातु बनाम शुद्ध धातु:</strong> नाइक्रोम जैसे मिश्रधातु की प्रतिरोधकता शुद्ध धातुओं (जैसे ताँबा ~1.6×10⁻⁸ Ω·m) से लगभग 60–100 गुना अधिक होती है और उच्च ताप पर ये शीघ्र जलते/ऑक्सीकृत नहीं होते — इसलिए हीटर, टोस्टर और प्रेस में उपयोग होते हैं।</li></ul><h3>5. प्रतिरोधकों का संयोजन (व्युत्पत्ति सहित)</h3><p><strong>(i) श्रेणीक्रम संयोजन (Series):</strong> मान लें R₁, R₂, R₃ श्रेणीक्रम में जुड़े हैं। तीनों से समान धारा I गुजरती है और कुल विभवांतर बँट जाता है: <code>V = V₁ + V₂ + V₃</code>। ओम के नियम से <code>IRs = IR₁ + IR₂ + IR₃ ⇒ Rs = R₁ + R₂ + R₃</code>।</p><p><strong>(ii) पार्श्वक्रम संयोजन (Parallel):</strong> सभी के सिरों पर समान विभवांतर V रहता है और कुल धारा बँट जाती है: <code>I = I₁ + I₂ + I₃</code>। ओम के नियम से <code>V/Rp = V/R₁ + V/R₂ + V/R₃ ⇒ 1/Rp = 1/R₁ + 1/R₂ + 1/R₃</code>। दो प्रतिरोधकों के लिए शॉर्टकट: <code>Rp = (R₁·R₂) / (R₁ + R₂)</code>।</p><p><strong>उदाहरण:</strong> 4 Ω, 6 Ω और 12 Ω को पार्श्वक्रम में जोड़ने पर: <code>1/Rp = 1/4 + 1/6 + 1/12 = 6/12 = 1/2 ⇒ Rp = 2 Ω</code>।</p><h3>6. विद्युत धारा का ऊष्मीय प्रभाव (जूल का नियम) एवं अनुप्रयोग</h3><p>जब धारा किसी प्रतिरोधक से गुजरती है, तो विद्युत ऊर्जा ऊष्मा में बदलती है। कार्य <code>W = VQ = VIt</code>। ओम के नियम <code>V = IR</code> को रखने पर:</p><p><code>H = I²Rt = VIt = (V²/R)·t</code> (SI मात्रक: <strong>जूल, J</strong>)।</p><ul><li><strong>विद्युत बल्ब:</strong> उच्च गलनांक (~3380°C) वाला <strong>टंगस्टन</strong> तंतु; ऑक्सीकरण रोकने हेतु नाइट्रोजन/आर्गन जैसी निष्क्रिय गैस भरी जाती है।</li><li><strong>विद्युत फ्यूज़:</strong> श्रेणीक्रम में जोड़ा जाता है; कम गलनांक और उच्च प्रतिरोध वाले मिश्रधातु (जैसे टिन-सीसा) से बना होता है जो अतिभार/लघुपथन होने पर पिघलकर परिपथ तोड़ देता है।</li><li><strong>हीटर/प्रेस/टोस्टर:</strong> उच्च प्रतिरोधकता वाले <strong>नाइक्रोम</strong> (Ni-Cr-Mn-Fe) तार की कुंडली का उपयोग होता है।</li></ul><h3>7. विद्युत शक्ति एवं व्यावसायिक ऊर्जा मात्रक</h3><p>विद्युत ऊर्जा के व्यय या रूपांतरण की दर को <strong>विद्युत शक्ति (P)</strong> कहते हैं: <code>P = W/t = VI = I²R = V²/R</code> (SI मात्रक: <strong>वाट, W = J/s</strong>)। <code>1 kW = 1000 W</code>, <code>1 HP = 746 W</code>।</p><p><strong>व्यावसायिक मात्रक:</strong> <code>1 kWh (यूनिट) = 1000 W × 3600 s = 3.6 × 10⁶ J</code>। बिजली बिल गणना: <code>यूनिट = [शक्ति(W) × घंटे × दिन] / 1000</code>।</p></section><section><h2>(C) सूत्र, मात्रक एवं त्वरित तुलना तालिकाएँ (Formulas &amp; Tables)</h2><table><thead><tr><th>भौतिक राशि / नियम</th><th>सूत्र</th><th>चर एवं SI मात्रक</th></tr></thead><tbody><tr><td>विद्युत आवेश</td><td>Q = ne</td><td>Q (C), n (संख्या), e = 1.6×10⁻¹⁹ C</td></tr><tr><td>विद्युत धारा</td><td>I = Q / t</td><td>I (ऐम्पियर, A), Q (C), t (सेकंड, s)</td></tr><tr><td>विभवांतर</td><td>V = W / Q</td><td>V (वोल्ट, V), W (जूल, J), Q (C)</td></tr><tr><td>ओम का नियम</td><td>V = IR</td><td>R = प्रतिरोध (ओम, Ω)</td></tr><tr><td>प्रतिरोधकता</td><td>R = ρL / A</td><td>ρ (Ω·m), L (m), A (m²)</td></tr><tr><td>जूल ऊष्मीय नियम</td><td>H = I²Rt = VIt = V²t/R</td><td>H = ऊष्मा ऊर्जा (J)</td></tr><tr><td>विद्युत शक्ति</td><td>P = VI = I²R = V²/R</td><td>P = शक्ति (वाट, W)</td></tr><tr><td>ऊर्जा रूपांतरण</td><td>1 kWh = 3.6×10⁶ J</td><td>1 यूनिट = 1 किलोवाट-घंटा</td></tr></tbody></table><h3>प्रतिरोध (R) बनाम प्रतिरोधकता (ρ)</h3><table><thead><tr><th>आधार</th><th>प्रतिरोध (R)</th><th>प्रतिरोधकता (ρ)</th></tr></thead><tbody><tr><td>परिभाषा</td><td>धारा के प्रवाह में कुल अवरोध (V/I)</td><td>एकांक लंबाई व एकांक क्षेत्रफल वाले तार का प्रतिरोध</td></tr><tr><td>SI मात्रक</td><td>ओम (Ω)</td><td>ओम-मीटर (Ω·m)</td></tr><tr><td>L व A पर निर्भरता</td><td>हाँ (R ∝ L, R ∝ 1/A)</td><td>नहीं (लम्बाई/मोटाई से स्वतंत्र)</td></tr><tr><td>ताप व पदार्थ पर</td><td>दोनों पर निर्भर</td><td>दोनों पर निर्भर</td></tr></tbody></table></section><section><h2>(D) पाठ-आधारित परिपथ आरेख एवं फ्लोचार्ट (Text Diagrams)</h2><pre>1. ओम का नियम सत्यापन परिपथ (ऐमीटर श्रेणी में, वोल्टमीटर समानांतर में):\n        ┌───────[ R ]───────┐\n        │     ┌─( V )─┐     │   (V = वोल्टमीटर: R के पार्श्वक्रम में)\n        │     └───────┘     │\n        └───( A )───[ Rh ]──┘   (A = ऐमीटर: श्रेणीक्रम में)\n              │       │\n              └───||──( K )\n               बैटरी  कुंजी\n\n2. विद्युत अवधारणा फ्लोचार्ट:\n   आवेश (Q = ne) ──÷t──▶ धारा (I = Q/t, A)\n                               │\n                               ▼\n   कार्य (W) ──÷Q──▶ विभवांतर (V = IR, V)\n                               │\n               ┌───────────────┴───────────────┐\n               ▼                               ▼\n        श्रेणी: Rs = R₁+R₂             पार्श्व: 1/Rp = 1/R₁+1/R₂\n               │                               │\n               └───────────────┬───────────────┘\n                               ▼\n         ऊष्मा H = I²Rt   |   शक्ति P = VI = I²R = V²/R\n                               ▼\n         व्यावसायिक ऊर्जा: 1 kWh = 3.6 × 10⁶ J\n\n3. श्रेणीक्रम बनाम पार्श्वक्रम:\n   श्रेणी:   ──[R₁]──[R₂]──[R₃]──     (धारा I समान)\n   पार्श्व:      ┌──[R₁]──┐\n            ────┼──[R₂]──┼────        (विभवांतर V समान)\n                └──[R₃]──┘</pre></section><section><h2>(E) प्रश्न बैंक सारांश (Solved Question Bank)</h2><p>इस अध्याय के नीचे <strong>20 हल सहित MCQs</strong> (8 Easy, 7 Medium, 5 Hard/Assertion-Reason), <strong>10 अति लघु (2 अंक)</strong>, <strong>8 लघु (3 अंक)</strong> और <strong>5 दीर्घ (5 अंक)</strong> बोर्ड-पैटर्न प्रश्न चरण-दर-चरण उत्तरों के साथ शामिल हैं।</p></section><section><h2>(F) सामान्य गलतियाँ व परीक्षक के जाल (Common Mistakes &amp; Traps)</h2><ol><li><strong>ऐमीटर व वोल्टमीटर की स्थिति बदलना:</strong> ऐमीटर सदैव <strong>श्रेणीक्रम</strong> में और वोल्टमीटर सदैव <strong>पार्श्वक्रम</strong> में जुड़ता है।</li><li><strong>पार्श्वक्रम में व्युत्क्रम न पलटना:</strong> <code>1/Rp = 1/2</code> निकालने के बाद उत्तर <code>0.5 Ω</code> लिख देने की गलती न करें — पलटकर <code>Rp = 2 Ω</code> लिखें!</li><li><strong>मिनट को सेकंड में न बदलना:</strong> <code>Q = It</code> और <code>H = I²Rt</code> में समय t हमेशा <strong>सेकंड</strong> में रखना होता है।</li><li><strong>खींचने पर R ∝ L मान लेना:</strong> तार को खींचकर लंबाई दोगुनी करने पर आयतन नियत होने से क्षेत्रफल आधा होता है, इसलिए <strong>R चार गुना (n²R)</strong> होता है, दोगुना नहीं।</li><li><strong>प्रतिरोधकता को आकार पर निर्भर बताना:</strong> तार काटने या खींचने पर R बदलता है, <strong>ρ वही रहती है</strong>।</li><li><strong>शक्ति (W) व ऊर्जा (kWh) में भ्रम:</strong> kWh शक्ति नहीं, बल्कि <strong>ऊर्जा</strong> का मात्रक है।</li><li><strong>फ्यूज़ और बल्ब की सामग्री उलटना:</strong> बल्ब फिलामेंट = उच्च गलनांक (टंगस्टन); फ्यूज़ तार = कम गलनांक (टिन-सीसा)।</li></ol></section><section><h2>(G) सक्रिय स्मरण चेकलिस्ट (Active Recall Checklist)</h2><ol><li><strong>प्रश्न:</strong> 1 कूलॉम आवेश में कितने इलेक्ट्रॉन होते हैं? — <strong>उत्तर:</strong> 6.25 × 10¹⁸ इलेक्ट्रॉन।</li><li><strong>प्रश्न:</strong> प्रतिरोधकता का SI मात्रक क्या है? — <strong>उत्तर:</strong> ओम-मीटर (Ω·m)।</li><li><strong>प्रश्न:</strong> 1 kWh में कितने जूल होते हैं? — <strong>उत्तर:</strong> 3.6 × 10⁶ J।</li><li><strong>प्रश्न:</strong> 2 Ω और 2 Ω को पार्श्वक्रम में जोड़ने पर तुल्य प्रतिरोध? — <strong>उत्तर:</strong> 1 Ω।</li><li><strong>प्रश्न:</strong> किसी तार की लंबाई खींचकर तिगुनी कर दें तो प्रतिरोध कितने गुना होगा? — <strong>उत्तर:</strong> 3² = 9 गुना।</li><li><strong>प्रश्न:</strong> घरेलू वायरिंग में उपकरण किस क्रम में जुड़ते हैं? — <strong>उत्तर:</strong> पार्श्वक्रम (समानांतर) में।</li><li><strong>प्रश्न:</strong> 100 W, 220 V के बल्ब का प्रतिरोध कितना है? — <strong>उत्तर:</strong> R = V²/P = 48400/100 = 484 Ω।</li></ol></section>",
+  "fullNotesHtmlEn": "<section><h2>(A) Chapter Overview &amp; Weightage</h2><ul><li><strong>Board Weightage:</strong> 7–8 marks in BSEB Class 10 Science | ~7 marks in CBSE Class 10 Science (MCQs, circuit diagrams, derivations, and numericals).</li><li><strong>Difficulty Level:</strong> Moderate to High — precision with formulas, unit conversions, and fractions secures full marks.</li><li><strong>Prerequisites:</strong> Exponents and square roots, fraction addition/inversion, slope of linear graphs, and SI unit conversions.</li></ul></section><section><h2>(B) Detailed Topic-Wise Concept Notes</h2><h3>1. Electric Charge, Current &amp; Electron Count</h3><p>Electric charge is a fundamental property of matter with SI unit <strong>coulomb (C)</strong>. One electron carries <code>e = 1.6 × 10⁻¹⁹ C</code>. Electric current is the rate of flow of electric charge through a cross-section:</p><ul><li><code>Q = n × e</code>. Number of electrons in 1 C: <code>n = 1 / (1.6×10⁻¹⁹) = 6.25 × 10¹⁸</code> electrons.</li><li><code>I = Q / t</code> (SI unit: <strong>ampere, A = C/s</strong>). Sub-units: <code>1 mA = 10⁻³ A</code>, <code>1 µA = 10⁻⁶ A</code>.</li><li><strong>Conventional direction:</strong> Opposite to electron flow (from positive terminal to negative terminal outside the cell).</li><li><strong>Instrument:</strong> Ammeter (very low resistance), always connected in <strong>series</strong>.</li></ul><h3>2. Electric Potential &amp; Potential Difference</h3><p>Potential difference (V) between two points is the work done in moving a unit positive charge from one point to the other:</p><ul><li><code>V = W / Q</code> (SI unit: <strong>volt, V = J/C</strong>).</li><li><strong>1 volt:</strong> 1 joule of work done in moving 1 coulomb of charge between two points.</li><li><strong>Instrument:</strong> Voltmeter (very high resistance), always connected in <strong>parallel</strong>.</li></ul><h3>3. Ohm's Law &amp; V–I Graph</h3><p>At <strong>constant temperature</strong>, the potential difference across a metallic conductor is directly proportional to the current flowing through it:</p><p><code>V ∝ I ⇒ V = IR ⇒ R = V / I</code> (SI unit of resistance: <strong>ohm, Ω = V/A</strong>).</p><ul><li><strong>Ohmic conductors (metals):</strong> Straight-line V–I graph through origin; slope (<code>ΔV/ΔI</code>) equals constant R.</li><li><strong>Non-ohmic devices (diodes, LEDs, hot filament bulbs):</strong> Curved V–I graph; resistance changes with voltage/current.</li><li><strong>Condition:</strong> Physical conditions (especially temperature) must remain unchanged.</li></ul><h3>4. Factors Affecting Resistance &amp; Resistivity</h3><p>For a uniform conductor: <code>R ∝ L</code>, <code>R ∝ 1/A</code>, and depends on material and temperature. Combining gives <code>R = ρ(L / A)</code>, where <strong>ρ</strong> is resistivity (SI unit: <strong>Ω·m</strong>).</p><ul><li><strong>Wire-stretching rule:</strong> When stretched to <em>n</em> times its original length (volume <code>AL</code> constant), area becomes <code>A/n</code>, so <code>R' = ρ(nL)/(A/n) = n²R</code>.</li><li><strong>Alloys vs pure metals:</strong> Alloys like nichrome have much higher resistivity than pure metals (e.g., copper ~1.6×10⁻⁸ Ω·m) and resist oxidation at high temperatures, making them ideal for heaters, toasters, and irons.</li></ul><h3>5. Series &amp; Parallel Combinations (Derivations)</h3><p><strong>(i) Series:</strong> Same current I flows through all resistors; voltage divides: <code>V = V₁ + V₂ + V₃ ⇒ IRs = IR₁ + IR₂ + IR₃ ⇒ Rs = R₁ + R₂ + R₃</code>.</p><p><strong>(ii) Parallel:</strong> Same voltage V across all branches; current divides: <code>I = I₁ + I₂ + I₃ ⇒ V/Rp = V/R₁ + V/R₂ + V/R₃ ⇒ 1/Rp = 1/R₁ + 1/R₂ + 1/R₃</code>. Two-resistor shortcut: <code>Rp = (R₁·R₂)/(R₁ + R₂)</code>.</p><p><strong>Worked Example:</strong> 4 Ω, 6 Ω, and 12 Ω in parallel: <code>1/Rp = 1/4 + 1/6 + 1/12 = 6/12 = 1/2 ⇒ Rp = 2 Ω</code>.</p><h3>6. Joule's Law of Heating &amp; Applications</h3><p>Work done by source <code>W = VQ = VIt</code> dissipates as heat in a pure resistor. Substituting <code>V = IR</code> gives:</p><p><code>H = I²Rt = VIt = (V²/R)·t</code> (SI unit: <strong>joule, J</strong>).</p><ul><li><strong>Incandescent bulb:</strong> Uses high-melting-point (~3380°C) <strong>tungsten</strong> filament inside inert nitrogen/argon gas.</li><li><strong>Safety fuse:</strong> Connected in <strong>series</strong>; low-melting-point alloy (e.g., tin–lead) melts during overload/short circuit to protect appliances.</li><li><strong>Heating elements:</strong> High-resistivity <strong>nichrome</strong> coils in irons, geysers, and room heaters.</li></ul><h3>7. Electric Power &amp; Commercial Unit of Energy</h3><p>Electric power is the rate at which electrical energy is consumed: <code>P = W/t = VI = I²R = V²/R</code> (SI unit: <strong>watt, W = J/s</strong>). <code>1 kW = 1000 W</code>, <code>1 HP = 746 W</code>.</p><p><strong>Commercial unit:</strong> <code>1 kWh (1 unit) = 1000 W × 3600 s = 3.6 × 10⁶ J</code>. Energy bill: <code>Units = [Power(W) × hours/day × days] / 1000</code>.</p></section><section><h2>(C) Key Formulas &amp; Quick-Revision Tables</h2><table><thead><tr><th>Quantity / Law</th><th>Formula</th><th>Variables &amp; SI Units</th></tr></thead><tbody><tr><td>Electric charge</td><td>Q = ne</td><td>Q (C), n (count), e = 1.6×10⁻¹⁹ C</td></tr><tr><td>Electric current</td><td>I = Q / t</td><td>I (ampere, A), Q (C), t (second, s)</td></tr><tr><td>Potential difference</td><td>V = W / Q</td><td>V (volt, V), W (joule, J), Q (C)</td></tr><tr><td>Ohm's law</td><td>V = IR</td><td>R = resistance (ohm, Ω)</td></tr><tr><td>Resistivity relation</td><td>R = ρL / A</td><td>ρ (Ω·m), L (m), A (m²)</td></tr><tr><td>Joule's heating law</td><td>H = I²Rt = VIt = V²t/R</td><td>H = heat energy (J)</td></tr><tr><td>Electric power</td><td>P = VI = I²R = V²/R</td><td>P = power (watt, W)</td></tr><tr><td>Commercial energy</td><td>1 kWh = 3.6×10⁶ J</td><td>1 unit = 1 kilowatt-hour</td></tr></tbody></table><h3>Resistance (R) vs Resistivity (ρ)</h3><table><thead><tr><th>Basis</th><th>Resistance (R)</th><th>Resistivity (ρ)</th></tr></thead><tbody><tr><td>Definition</td><td>Total opposition to current (V/I)</td><td>Resistance of unit length &amp; unit area conductor</td></tr><tr><td>SI unit</td><td>Ohm (Ω)</td><td>Ohm-metre (Ω·m)</td></tr><tr><td>Depends on L &amp; A?</td><td>Yes (R ∝ L, R ∝ 1/A)</td><td>No (independent of shape/size)</td></tr><tr><td>Depends on material &amp; T?</td><td>Yes</td><td>Yes</td></tr></tbody></table></section><section><h2>(D) Text-Based Diagrams &amp; Flowcharts</h2><pre>1. Ohm's Law Verification Circuit:\n        ┌───────[ R ]───────┐\n        │     ┌─( V )─┐     │   (V = Voltmeter in PARALLEL across R)\n        │     └───────┘     │\n        └───( A )───[ Rh ]──┘   (A = Ammeter in SERIES)\n              │       │\n              └───||──( K )\n             Battery  Switch\n\n2. Concept Flowchart:\n   Charge (Q = ne) ──÷t──▶ Current (I = Q/t, A)\n                               │\n                               ▼\n   Work (W) ──÷Q──▶ Potential Diff (V = IR, V)\n                               │\n               ┌───────────────┴───────────────┐\n               ▼                               ▼\n        Series: Rs = R₁+R₂             Parallel: 1/Rp = 1/R₁+1/R₂\n               │                               │\n               └───────────────┬───────────────┘\n                               ▼\n         Heat H = I²Rt   |   Power P = VI = I²R = V²/R\n                               ▼\n         Commercial Energy: 1 kWh = 3.6 × 10⁶ J\n\n3. Series vs Parallel Schematics:\n   Series:    ──[R₁]──[R₂]──[R₃]──     (same current I)\n   Parallel:      ┌──[R₁]──┐\n              ────┼──[R₂]──┼────       (same voltage V)\n                  └──[R₃]──┘</pre></section><section><h2>(E) Comprehensive Question Bank</h2><p>Includes <strong>20 solved MCQs</strong> (8 Easy, 7 Medium, 5 Hard/Assertion-Reason), <strong>10 Very Short (2-mark)</strong>, <strong>8 Short (3-mark)</strong>, and <strong>5 Long (5-mark)</strong> board-pattern answers below.</p></section><section><h2>(F) Common Mistakes &amp; Examiner Traps</h2><ol><li><strong>Swapping ammeter &amp; voltmeter connections:</strong> Ammeter goes in <strong>series</strong>; voltmeter goes in <strong>parallel</strong>.</li><li><strong>Forgetting to invert 1/Rp:</strong> After finding <code>1/Rp = 1/2</code>, write <code>Rp = 2 Ω</code>, not <code>0.5 Ω</code>!</li><li><strong>Not converting minutes to seconds:</strong> Time <em>t</em> in <code>Q = It</code> and <code>H = I²Rt</code> must be in <strong>seconds</strong>.</li><li><strong>Assuming R ∝ L when stretched:</strong> Stretching to double length halves area (constant volume), so <strong>R quadruples (n²R)</strong>.</li><li><strong>Saying resistivity changes with length/area:</strong> Only R changes; <strong>ρ stays constant</strong> for a given material and temperature.</li><li><strong>Confusing kWh with power:</strong> kWh measures <strong>energy</strong>, not power.</li><li><strong>Mixing up fuse and filament properties:</strong> Bulb filament = high melting point (tungsten); fuse = low melting point (tin–lead alloy).</li></ol></section><section><h2>(G) Active Recall &amp; Self-Check Checklist</h2><ol><li><strong>Q:</strong> How many electrons make 1 coulomb? — <strong>A:</strong> 6.25 × 10¹⁸ electrons.</li><li><strong>Q:</strong> SI unit of resistivity? — <strong>A:</strong> Ohm-metre (Ω·m).</li><li><strong>Q:</strong> Joules in 1 kWh? — <strong>A:</strong> 3.6 × 10⁶ J.</li><li><strong>Q:</strong> Equivalent resistance of two 2 Ω resistors in parallel? — <strong>A:</strong> 1 Ω.</li><li><strong>Q:</strong> If a wire is stretched to 3× its length, new resistance? — <strong>A:</strong> 3² = 9 times original.</li><li><strong>Q:</strong> How are domestic appliances connected? — <strong>A:</strong> In parallel.</li><li><strong>Q:</strong> Resistance of a 100 W, 220 V bulb? — <strong>A:</strong> R = V²/P = 48400/100 = 484 Ω.</li></ol></section>",
+  "mcqs": [
+    {
+      "id": "phy10-ch3-m01",
+      "year": "NCERT",
+      "difficulty": "easy",
+      "question": "विद्युत आवेश का SI मात्रक क्या है?",
+      "questionEn": "What is the SI unit of electric charge?",
+      "options": ["ऐम्पियर (A)", "कूलॉम (C)", "वोल्ट (V)", "ओम (Ω)"],
+      "optionsEn": ["Ampere (A)", "Coulomb (C)", "Volt (V)", "Ohm (Ω)"],
+      "correctIndex": 1,
+      "explanation": "विद्युत आवेश का SI मात्रक कूलॉम (C) होता है।",
+      "explanationEn": "The SI unit of electric charge is the coulomb (C)."
+    },
+    {
+      "id": "phy10-ch3-m02",
+      "year": "NCERT",
+      "difficulty": "easy",
+      "question": "प्रतिरोधकता (Resistivity) का SI मात्रक है:",
+      "questionEn": "The SI unit of resistivity is:",
+      "options": ["Ω", "Ω/m", "Ω·m", "m/Ω"],
+      "optionsEn": ["Ω", "Ω/m", "Ω·m", "m/Ω"],
+      "correctIndex": 2,
+      "explanation": "ρ = RA/L, अतः मात्रक = Ω × m² / m = Ω·m (ओम-मीटर)।",
+      "explanationEn": "Since ρ = RA/L, its SI unit is Ω × m² / m = Ω·m (ohm-metre)."
+    },
+    {
+      "id": "phy10-ch3-m03",
+      "year": "Board Pattern",
+      "difficulty": "easy",
+      "question": "विद्युत परिपथ में ऐमीटर को किस क्रम में जोड़ा जाता है?",
+      "questionEn": "How is an ammeter connected in an electric circuit?",
+      "options": ["पार्श्वक्रम (समानांतर)", "श्रेणीक्रम (Series)", "दोनों क्रमों में", "किसी भी क्रम में नहीं"],
+      "optionsEn": ["In parallel", "In series", "Either series or parallel", "Outside the circuit"],
+      "correctIndex": 1,
+      "explanation": "ऐमीटर का प्रतिरोध बहुत कम होता है और संपूर्ण धारा मापने के लिए इसे सदैव श्रेणीक्रम में जोड़ा जाता है।",
+      "explanationEn": "An ammeter has very low resistance and is always connected in series to measure the total current."
+    },
+    {
+      "id": "phy10-ch3-m04",
+      "year": "NCERT",
+      "difficulty": "easy",
+      "question": "1 kWh (किलोवाट-घंटा) कितने जूल के बराबर होता है?",
+      "questionEn": "1 kWh (kilowatt-hour) is equal to how many joules?",
+      "options": ["3.6 × 10⁵ J", "3.6 × 10⁶ J", "36 × 10⁶ J", "1000 J"],
+      "optionsEn": ["3.6 × 10⁵ J", "3.6 × 10⁶ J", "36 × 10⁶ J", "1000 J"],
+      "correctIndex": 1,
+      "explanation": "1 kWh = 1000 W × 3600 s = 3,600,000 J = 3.6 × 10⁶ J।",
+      "explanationEn": "1 kWh = 1000 W × 3600 s = 3,600,000 J = 3.6 × 10⁶ J."
+    },
+    {
+      "id": "phy10-ch3-m05",
+      "year": "NCERT",
+      "difficulty": "easy",
+      "question": "निम्न में से कौन-सा पद विद्युत शक्ति को नहीं दर्शाता है?",
+      "questionEn": "Which of the following terms does NOT represent electrical power in a circuit?",
+      "options": ["I²R", "IR²", "VI", "V²/R"],
+      "optionsEn": ["I²R", "IR²", "VI", "V²/R"],
+      "correctIndex": 1,
+      "explanation": "विद्युत शक्ति P = VI = I²R = V²/R होती है; IR² शक्ति का सूत्र नहीं है।",
+      "explanationEn": "Electric power is P = VI = I²R = V²/R. Therefore, IR² does not represent power."
+    },
+    {
+      "id": "phy10-ch3-m06",
+      "year": "Board Pattern",
+      "difficulty": "easy",
+      "question": "विद्युत बल्ब का तंतु (filament) किस धातु का बना होता है?",
+      "questionEn": "Which metal is used to make the filament of an incandescent electric bulb?",
+      "options": ["ताँबा", "नाइक्रोम", "टंगस्टन", "ऐल्युमिनियम"],
+      "optionsEn": ["Copper", "Nichrome", "Tungsten", "Aluminium"],
+      "correctIndex": 2,
+      "explanation": "टंगस्टन का गलनांक बहुत अधिक (~3380°C) होता है, इसलिए यह बिना पिघले श्वेत-तप्त होकर प्रकाश देता है।",
+      "explanationEn": "Tungsten has a very high melting point (~3380°C), so it glows white-hot without melting."
+    },
+    {
+      "id": "phy10-ch3-m07",
+      "year": "NCERT",
+      "difficulty": "easy",
+      "question": "1 कूलॉम आवेश की रचना करने वाले इलेक्ट्रॉनों की संख्या लगभग कितनी है?",
+      "questionEn": "How many electrons approximately constitute 1 coulomb of charge?",
+      "options": ["1.6 × 10¹⁹", "6.25 × 10¹⁸", "6.25 × 10¹⁹", "1.6 × 10¹⁸"],
+      "optionsEn": ["1.6 × 10¹⁹", "6.25 × 10¹⁸", "6.25 × 10¹⁹", "1.6 × 10¹⁸"],
+      "correctIndex": 1,
+      "explanation": "n = Q/e = 1 / (1.6 × 10⁻¹⁹) = 6.25 × 10¹⁸ इलेक्ट्रॉन।",
+      "explanationEn": "n = Q/e = 1 / (1.6 × 10⁻¹⁹) = 6.25 × 10¹⁸ electrons."
+    },
+    {
+      "id": "phy10-ch3-m08",
+      "year": "Board Pattern",
+      "difficulty": "easy",
+      "question": "विभवांतर मापने वाला यंत्र कौन-सा है?",
+      "questionEn": "Which instrument is used to measure potential difference?",
+      "options": ["ऐमीटर", "गैल्वेनोमीटर", "वोल्टमीटर", "रियोस्टेट"],
+      "optionsEn": ["Ammeter", "Galvanometer", "Voltmeter", "Rheostat"],
+      "correctIndex": 2,
+      "explanation": "वोल्टमीटर विभवांतर मापता है और परिपथ के दो बिंदुओं के बीच पार्श्वक्रम में जोड़ा जाता है।",
+      "explanationEn": "A voltmeter measures potential difference and is connected in parallel across the two points."
+    },
+    {
+      "id": "phy10-ch3-m09",
+      "year": "NCERT",
+      "difficulty": "medium",
+      "question": "किसी बल्ब से 10 मिनट में 0.5 A धारा प्रवाहित होती है। प्रवाहित आवेश की मात्रा होगी:",
+      "questionEn": "A current of 0.5 A is drawn by a bulb filament for 10 minutes. The charge flowing through the circuit is:",
+      "options": ["5 C", "30 C", "300 C", "600 C"],
+      "optionsEn": ["5 C", "30 C", "300 C", "600 C"],
+      "correctIndex": 2,
+      "explanation": "t = 10 × 60 = 600 s; Q = I × t = 0.5 × 600 = 300 C।",
+      "explanationEn": "t = 10 × 60 = 600 s; Q = I × t = 0.5 × 600 = 300 C."
+    },
+    {
+      "id": "phy10-ch3-m10",
+      "year": "NCERT",
+      "difficulty": "medium",
+      "question": "4 Ω, 6 Ω और 12 Ω के तीन प्रतिरोधकों को पार्श्वक्रम में जोड़ने पर समतुल्य प्रतिरोध होगा:",
+      "questionEn": "Three resistors of 4 Ω, 6 Ω, and 12 Ω are connected in parallel. Their equivalent resistance is:",
+      "options": ["22 Ω", "2 Ω", "0.5 Ω", "4 Ω"],
+      "optionsEn": ["22 Ω", "2 Ω", "0.5 Ω", "4 Ω"],
+      "correctIndex": 1,
+      "explanation": "1/Rp = 1/4 + 1/6 + 1/12 = (3+2+1)/12 = 6/12 = 1/2 ⇒ Rp = 2 Ω।",
+      "explanationEn": "1/Rp = 1/4 + 1/6 + 1/12 = (3+2+1)/12 = 6/12 = 1/2 ⇒ Rp = 2 Ω."
+    },
+    {
+      "id": "phy10-ch3-m11",
+      "year": "NCERT",
+      "difficulty": "medium",
+      "question": "एक विद्युत बल्ब का अनुमतांक 220 V, 100 W है। इसे 110 V पर प्रचालित करने पर इसके द्वारा व्यय शक्ति होगी:",
+      "questionEn": "An electric bulb is rated 220 V and 100 W. When operated on 110 V, the power consumed is:",
+      "options": ["100 W", "75 W", "50 W", "25 W"],
+      "optionsEn": ["100 W", "75 W", "50 W", "25 W"],
+      "correctIndex": 3,
+      "explanation": "बल्ब का प्रतिरोध R = V²/P = 220²/100 = 484 Ω। 110 V पर P' = 110²/484 = 12100/484 = 25 W।",
+      "explanationEn": "Resistance R = V²/P = 220²/100 = 484 Ω. At 110 V, P' = 110²/484 = 25 W."
+    },
+    {
+      "id": "phy10-ch3-m12",
+      "year": "NCERT",
+      "difficulty": "medium",
+      "question": "1/5 Ω के पाँच प्रतिरोधकों को जोड़कर प्राप्त अधिकतम प्रतिरोध कितना होगा?",
+      "questionEn": "What is the maximum resistance that can be made using five resistors each of 1/5 Ω?",
+      "options": ["1/5 Ω", "1/25 Ω", "1 Ω", "5 Ω"],
+      "optionsEn": ["1/5 Ω", "1/25 Ω", "1 Ω", "5 Ω"],
+      "correctIndex": 2,
+      "explanation": "अधिकतम प्रतिरोध श्रेणीक्रम में मिलता है: Rs = 5 × (1/5) = 1 Ω।",
+      "explanationEn": "Maximum resistance is obtained in series: Rs = 5 × (1/5) = 1 Ω."
+    },
+    {
+      "id": "phy10-ch3-m13",
+      "year": "NCERT",
+      "difficulty": "medium",
+      "question": "1/5 Ω के पाँच प्रतिरोधकों को जोड़कर प्राप्त न्यूनतम प्रतिरोध कितना होगा?",
+      "questionEn": "What is the minimum resistance that can be made using five resistors each of 1/5 Ω?",
+      "options": ["1/5 Ω", "1/25 Ω", "1 Ω", "1/10 Ω"],
+      "optionsEn": ["1/5 Ω", "1/25 Ω", "1 Ω", "1/10 Ω"],
+      "correctIndex": 1,
+      "explanation": "न्यूनतम प्रतिरोध पार्श्वक्रम में मिलता है: Rp = (1/5) ÷ 5 = 1/25 Ω।",
+      "explanationEn": "Minimum resistance is obtained in parallel: Rp = (1/5) ÷ 5 = 1/25 Ω."
+    },
+    {
+      "id": "phy10-ch3-m14",
+      "year": "Board Pattern",
+      "difficulty": "medium",
+      "question": "5 C आवेश को दो बिंदुओं के बीच ले जाने में 60 J कार्य किया जाता है। उन बिंदुओं के बीच विभवांतर है:",
+      "questionEn": "60 J of work is done in moving a charge of 5 C between two points. The potential difference is:",
+      "options": ["300 V", "12 V", "6 V", "55 V"],
+      "optionsEn": ["300 V", "12 V", "6 V", "55 V"],
+      "correctIndex": 1,
+      "explanation": "V = W/Q = 60/5 = 12 V।",
+      "explanationEn": "V = W/Q = 60/5 = 12 V."
+    },
+    {
+      "id": "phy10-ch3-m15",
+      "year": "NCERT",
+      "difficulty": "medium",
+      "question": "किसी 4 Ω प्रतिरोधक में प्रति सेकंड 100 J ऊष्मा उत्पन्न हो रही है। प्रतिरोधक के सिरों पर विभवांतर होगा:",
+      "questionEn": "100 J of heat is produced each second in a 4 Ω resistance. The potential difference across the resistor is:",
+      "options": ["10 V", "20 V", "25 V", "40 V"],
+      "optionsEn": ["10 V", "20 V", "25 V", "40 V"],
+      "correctIndex": 1,
+      "explanation": "H = I²Rt ⇒ 100 = I² × 4 × 1 ⇒ I = 5 A। इसलिए V = IR = 5 × 4 = 20 V।",
+      "explanationEn": "H = I²Rt ⇒ 100 = I² × 4 × 1 ⇒ I = 5 A. Thus V = IR = 5 × 4 = 20 V."
+    },
+    {
+      "id": "phy10-ch3-m16",
+      "year": "Board Pattern",
+      "difficulty": "hard",
+      "question": "R प्रतिरोध के एक तार को खींचकर उसकी लंबाई दोगुनी कर दी जाती है (आयतन नियत)। तार का नया प्रतिरोध होगा:",
+      "questionEn": "A wire of resistance R is stretched to double its original length (keeping volume constant). Its new resistance will be:",
+      "options": ["R", "2R", "4R", "R/4"],
+      "optionsEn": ["R", "2R", "4R", "R/4"],
+      "correctIndex": 2,
+      "explanation": "लंबाई दोगुनी (L' = 2L) होने पर क्षेत्रफल आधा (A' = A/2) हो जाता है। R' = ρ(2L)/(A/2) = 4ρL/A = 4R।",
+      "explanationEn": "When L' = 2L at constant volume, A' = A/2. Hence R' = ρ(2L)/(A/2) = 4R."
+    },
+    {
+      "id": "phy10-ch3-m17",
+      "year": "NCERT",
+      "difficulty": "hard",
+      "question": "220 V स्रोत से 5 A धारा लेने के लिए 176 Ω के कितने प्रतिरोधकों को पार्श्वक्रम में जोड़ना होगा?",
+      "questionEn": "How many 176 Ω resistors in parallel are required to carry 5 A on a 220 V line?",
+      "options": ["2", "3", "4", "5"],
+      "optionsEn": ["2", "3", "4", "5"],
+      "correctIndex": 2,
+      "explanation": "आवश्यक कुल प्रतिरोध Rp = V/I = 220/5 = 44 Ω। समान n प्रतिरोधकों के लिए Rp = R/n ⇒ n = 176/44 = 4।",
+      "explanationEn": "Required total resistance Rp = V/I = 220/5 = 44 Ω. For n identical resistors in parallel, n = 176/44 = 4."
+    },
+    {
+      "id": "phy10-ch3-m18",
+      "type": "assertion_reason",
+      "year": "Board Pattern",
+      "difficulty": "hard",
+      "question": "अभिकथन (A): विद्युत हीटर के तापन अवयव मिश्रधातु (नाइक्रोम) के बनाए जाते हैं। कारण (R): मिश्रधातुओं की प्रतिरोधकता शुद्ध धातुओं की तुलना में अधिक होती है और वे उच्च ताप पर शीघ्र ऑक्सीकृत नहीं होते।",
+      "questionEn": "Assertion (A): Heating elements of electric heaters are made of an alloy (nichrome). Reason (R): Alloys have higher resistivity than pure metals and do not oxidize readily at high temperatures.",
+      "assertion": "विद्युत हीटर के तापन अवयव मिश्रधातु (नाइक्रोम) के बनाए जाते हैं।",
+      "assertionEn": "Heating elements of electric heaters are made of an alloy (nichrome).",
+      "reason": "मिश्रधातुओं की प्रतिरोधकता शुद्ध धातुओं की तुलना में अधिक होती है और वे उच्च ताप पर शीघ्र ऑक्सीकृत नहीं होते।",
+      "reasonEn": "Alloys have higher resistivity than pure metals and do not oxidize readily at high temperatures.",
+      "options": [
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या करता है",
+        "A और R दोनों सत्य हैं पर R, A की सही व्याख्या नहीं है",
+        "A सत्य है पर R असत्य है",
+        "A असत्य है पर R सत्य है"
+      ],
+      "optionsEn": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is not the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "correctIndex": 0,
+      "explanation": "दोनों कथन सत्य हैं; उच्च प्रतिरोधकता और ऑक्सीकरण-प्रतिरोध ही नाइक्रोम को तापन अवयव के लिए आदर्श बनाते हैं।",
+      "explanationEn": "Both statements are true, and high resistivity combined with oxidation resistance directly explains why nichrome is used."
+    },
+    {
+      "id": "phy10-ch3-m19",
+      "type": "assertion_reason",
+      "year": "Board Pattern",
+      "difficulty": "hard",
+      "question": "अभिकथन (A): किसी ताँबे के तार की लंबाई दोगुनी करने पर उसकी प्रतिरोधकता दोगुनी हो जाती है। कारण (R): प्रतिरोधकता केवल पदार्थ की प्रकृति और तापमान पर निर्भर करती है।",
+      "questionEn": "Assertion (A): Doubling the length of a copper wire doubles its resistivity. Reason (R): Resistivity depends only on the nature of the material and temperature.",
+      "assertion": "किसी ताँबे के तार की लंबाई दोगुनी करने पर उसकी प्रतिरोधकता दोगुनी हो जाती है।",
+      "assertionEn": "Doubling the length of a copper wire doubles its resistivity.",
+      "reason": "प्रतिरोधकता केवल पदार्थ की प्रकृति और तापमान पर निर्भर करती है।",
+      "reasonEn": "Resistivity depends only on the nature of the material and temperature.",
+      "options": [
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या करता है",
+        "A और R दोनों सत्य हैं पर R, A की सही व्याख्या नहीं है",
+        "A सत्य है पर R असत्य है",
+        "A असत्य है पर R सत्य है"
+      ],
+      "optionsEn": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is not the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "correctIndex": 3,
+      "explanation": "लंबाई दोगुनी करने पर प्रतिरोध (R) बढ़ता है, प्रतिरोधकता (ρ) अपरिवर्तित रहती है। इसलिए A असत्य है और R सत्य है।",
+      "explanationEn": "Doubling length affects resistance (R), not resistivity (ρ). Therefore, A is false while R is true."
+    },
+    {
+      "id": "phy10-ch3-m20",
+      "year": "Board Pattern",
+      "difficulty": "hard",
+      "question": "दो चालक तार जिनके पदार्थ, लंबाई और व्यास समान हैं, पहले श्रेणीक्रम और फिर पार्श्वक्रम में समान विभवांतर से जोड़े जाते हैं। श्रेणी व पार्श्व में उत्पन्न ऊष्मा का अनुपात होगा:",
+      "questionEn": "Two conducting wires of the same material, equal lengths, and equal diameters are first connected in series and then in parallel across the same potential difference. The ratio of heat produced in series to parallel is:",
+      "options": ["1 : 2", "2 : 1", "1 : 4", "4 : 1"],
+      "optionsEn": ["1 : 2", "2 : 1", "1 : 4", "4 : 1"],
+      "correctIndex": 2,
+      "explanation": "Rs = 2R और Rp = R/2। समान V व t के लिए H = V²t/R ⇒ Hs/Hp = Rp/Rs = (R/2)/(2R) = 1/4 = 1 : 4।",
+      "explanationEn": "Rs = 2R and Rp = R/2. For same V and t, H = V²t/R ⇒ Hs/Hp = Rp/Rs = (R/2)/(2R) = 1 : 4."
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "phy10-ch3-s01",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "विद्युत परिपथ का क्या अर्थ है?",
+      "questionEn": "What is meant by an electric circuit?",
+      "answerPoints": [
+        "विद्युत धारा के सतत (continuous) तथा बंद (closed) पथ को विद्युत परिपथ कहते हैं।",
+        "यदि परिपथ कहीं से टूट जाए (स्विच खुला हो), तो धारा प्रवाह रुक जाता है।"
+      ],
+      "answerPointsEn": [
+        "A continuous and closed path of an electric current is called an electric circuit.",
+        "If the circuit is broken anywhere (switch open), the flow of current stops."
+      ]
+    },
+    {
+      "id": "phy10-ch3-s02",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "विद्युत धारा के मात्रक (1 ऐम्पियर) की परिभाषा लिखिए।",
+      "questionEn": "Define the unit of electric current (1 ampere).",
+      "answerPoints": [
+        "यदि किसी चालक के अनुप्रस्थ-काट से 1 सेकंड में 1 कूलॉम आवेश प्रवाहित हो, तो विद्युत धारा 1 ऐम्पियर (1 A) कहलाती है।",
+        "सूत्र: 1 A = 1 C / 1 s।"
+      ],
+      "answerPointsEn": [
+        "When 1 coulomb of charge flows through any cross-section of a conductor in 1 second, the current is 1 ampere.",
+        "Formula: 1 A = 1 C / 1 s."
+      ]
+    },
+    {
+      "id": "phy10-ch3-s03",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "यह कहने का क्या तात्पर्य है कि दो बिंदुओं के बीच विभवांतर 1 V है?",
+      "questionEn": "What is meant by saying that the potential difference between two points is 1 V?",
+      "answerPoints": [
+        "इसका अर्थ है कि 1 कूलॉम धन आवेश को एक बिंदु से दूसरे बिंदु तक ले जाने में 1 जूल कार्य किया जाता है।",
+        "1 V = 1 J / 1 C।"
+      ],
+      "answerPointsEn": [
+        "It means 1 joule of work is done to move a charge of 1 coulomb from one point to the other.",
+        "1 V = 1 J / 1 C."
+      ]
+    },
+    {
+      "id": "phy10-ch3-s04",
+      "year": "Board Pattern",
+      "marks": 2,
+      "question": "ओम का नियम लिखिए तथा इसका गणितीय रूप बताइए।",
+      "questionEn": "State Ohm's law and write its mathematical form.",
+      "answerPoints": [
+        "नियत ताप पर किसी चालक के सिरों के बीच विभवांतर (V) उसमें प्रवाहित विद्युत धारा (I) के अनुक्रमानुपाती होता है।",
+        "गणितीय रूप: V = IR, जहाँ R नियतांक (चालक का प्रतिरोध, SI मात्रक: Ω) है।"
+      ],
+      "answerPointsEn": [
+        "At constant temperature, the potential difference (V) across a metallic conductor is directly proportional to the current (I) through it.",
+        "Mathematical form: V = IR, where R is the resistance (SI unit: Ω)."
+      ]
+    },
+    {
+      "id": "phy10-ch3-s05",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "विद्युत लैंप के तंतुओं के निर्माण में प्रायः टंगस्टन का ही उपयोग क्यों किया जाता है?",
+      "questionEn": "Why is tungsten used almost exclusively for filaments of electric lamps?",
+      "answerPoints": [
+        "1. टंगस्टन का गलनांक अत्यधिक उच्च (~3380°C) होता है, अतः यह ऊष्मा से पिघलता नहीं।",
+        "2. इसकी प्रतिरोधकता उच्च होती है और गर्म होने पर चमकदार प्रकाश उत्सर्जित करता है।"
+      ],
+      "answerPointsEn": [
+        "1. Tungsten has a very high melting point (~3380°C), so it does not melt while glowing.",
+        "2. It has high resistivity and emits bright light when white-hot."
+      ]
+    },
+    {
+      "id": "phy10-ch3-s06",
+      "year": "Board Pattern",
+      "marks": 2,
+      "question": "विद्युत फ्यूज़ परिपथ की सुरक्षा कैसे करता है? इसे किस क्रम में जोड़ा जाता है?",
+      "questionEn": "How does an electric fuse protect a circuit? How is it connected?",
+      "answerPoints": [
+        "फ्यूज़ कम गलनांक वाले मिश्रधातु का पतला तार होता है जो अतिभार या लघुपथन में अधिक धारा बहने पर पिघलकर परिपथ तोड़ देता है।",
+        "इसे परिपथ के गर्म तार (Live wire) के साथ सदैव श्रेणीक्रम में जोड़ा जाता है।"
+      ],
+      "answerPointsEn": [
+        "A fuse is a thin wire of low-melting-point alloy that melts and breaks the circuit if current exceeds a safe limit during overload or short circuit.",
+        "It is always connected in series with the live wire."
+      ]
+    },
+    {
+      "id": "phy10-ch3-s07",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "समान पदार्थ के दो तारों में एक पतला तथा दूसरा मोटा है। समान स्रोत से जोड़ने पर किसमें विद्युत धारा अधिक आसानी से प्रवाहित होगी?",
+      "questionEn": "Will current flow more easily through a thick wire or a thin wire of the same material connected to the same source?",
+      "answerPoints": [
+        "मोटे तार में धारा अधिक आसानी से प्रवाहित होगी।",
+        "क्योंकि R ∝ 1/A; मोटे तार का अनुप्रस्थ-काट क्षेत्रफल A अधिक होने से उसका प्रतिरोध R कम होता है।"
+      ],
+      "answerPointsEn": [
+        "Current flows more easily through the thick wire.",
+        "Since R ∝ 1/A, the thicker wire has a larger cross-sectional area and therefore lower resistance."
+      ]
+    },
+    {
+      "id": "phy10-ch3-s08",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "विद्युत संचरण (Transmission) के लिए प्रायः ताँबे व ऐल्युमिनियम तारों का उपयोग क्यों किया जाता है?",
+      "questionEn": "Why are copper and aluminium wires usually employed for electricity transmission?",
+      "answerPoints": [
+        "1. ताँबा और ऐल्युमिनियम की प्रतिरोधकता बहुत कम होती है, अतः ऊर्जा क्षय (I²Rt) न्यूनतम होता है।",
+        "2. ये अच्छे चालक, तन्य और किफायती होते हैं।"
+      ],
+      "answerPointsEn": [
+        "1. Both have very low resistivity, minimizing energy loss as heat (I²Rt).",
+        "2. They are ductile, durable, and cost-effective conductors."
+      ]
+    },
+    {
+      "id": "phy10-ch3-s09",
+      "year": "Board Pattern",
+      "marks": 2,
+      "question": "किसी 12 V बैटरी से 2.4 Ω का प्रतिरोधक जोड़ा गया है। परिपथ में धारा की गणना कीजिए।",
+      "questionEn": "A 2.4 Ω resistor is connected across a 12 V battery. Calculate the current in the circuit.",
+      "answerPoints": [
+        "दिया है: V = 12 V, R = 2.4 Ω।",
+        "ओम के नियम से: I = V / R = 12 / 2.4 = 5 A।"
+      ],
+      "answerPointsEn": [
+        "Given: V = 12 V, R = 2.4 Ω.",
+        "By Ohm's law: I = V / R = 12 / 2.4 = 5 A."
+      ]
+    },
+    {
+      "id": "phy10-ch3-s10",
+      "year": "Board Pattern",
+      "marks": 2,
+      "question": "प्रतिरोध (R) और प्रतिरोधकता (ρ) में दो मुख्य अंतर लिखिए।",
+      "questionEn": "Write two key differences between resistance (R) and resistivity (ρ).",
+      "answerPoints": [
+        "1. R का SI मात्रक Ω है जबकि ρ का Ω·m है।",
+        "2. R चालक की लंबाई और क्षेत्रफल पर निर्भर करता है, जबकि ρ इनसे स्वतंत्र है (केवल पदार्थ व ताप पर निर्भर)।"
+      ],
+      "answerPointsEn": [
+        "1. The SI unit of R is ohm (Ω), whereas that of ρ is ohm-metre (Ω·m).",
+        "2. R depends on length and cross-sectional area, whereas ρ is independent of dimensions (depends only on material and temperature)."
+      ]
+    },
+    {
+      "id": "phy10-ch3-s11",
+      "year": "NCERT",
+      "marks": 3,
+      "question": "किसी चालक का प्रतिरोध किन तीन कारकों पर निर्भर करता है? गणितीय सूत्र सहित समझाइए।",
+      "questionEn": "On what factors does the resistance of a conductor depend? Explain with the mathematical formula.",
+      "answerPoints": [
+        "1. लंबाई (L): R ∝ L (लंबा तार ⇒ अधिक प्रतिरोध)।",
+        "2. अनुप्रस्थ-काट क्षेत्रफल (A): R ∝ 1/A (मोटा तार ⇒ कम प्रतिरोध)।",
+        "3. पदार्थ की प्रकृति एवं ताप: R = ρL/A, जहाँ ρ पदार्थ की प्रतिरोधकता है (ताप बढ़ने पर धातुओं का प्रतिरोध बढ़ता है)।"
+      ],
+      "answerPointsEn": [
+        "1. Length (L): R ∝ L (longer wire ⇒ greater resistance).",
+        "2. Area of cross-section (A): R ∝ 1/A (thicker wire ⇒ smaller resistance).",
+        "3. Nature of material and temperature: R = ρL/A, where ρ is resistivity (metallic resistance rises with temperature)."
+      ]
+    },
+    {
+      "id": "phy10-ch3-s12",
+      "year": "NCERT",
+      "marks": 3,
+      "question": "20 Ω प्रतिरोध की कोई विद्युत इस्तरी 5 A विद्युत धारा लेती है। 30 सेकंड में उत्पन्न ऊष्मा का परिकलन कीजिए।",
+      "questionEn": "An electric iron of resistance 20 Ω takes a current of 5 A. Calculate the heat developed in 30 s.",
+      "answerPoints": [
+        "दिया है: R = 20 Ω, I = 5 A, t = 30 s।",
+        "जूल के नियम से: H = I²Rt = (5)² × 20 × 30 = 25 × 600 = 15,000 J।",
+        "उत्तर: उत्पन्न ऊष्मा = 1.5 × 10⁴ J (या 15 kJ)।"
+      ],
+      "answerPointsEn": [
+        "Given: R = 20 Ω, I = 5 A, t = 30 s.",
+        "By Joule's law: H = I²Rt = (5)² × 20 × 30 = 25 × 600 = 15,000 J.",
+        "Answer: Heat developed = 1.5 × 10⁴ J (15 kJ)."
+      ]
+    },
+    {
+      "id": "phy10-ch3-s13",
+      "year": "NCERT",
+      "marks": 3,
+      "question": "घरेलू विद्युत परिपथों में श्रेणीक्रम संयोजन के स्थान पर पार्श्वक्रम (समानांतर) संयोजन के 3 लाभ लिखिए।",
+      "questionEn": "State 3 advantages of connecting electrical devices in parallel instead of series in domestic circuits.",
+      "answerPoints": [
+        "1. प्रत्येक उपकरण को समान विभवांतर (220 V) मिलता है, अतः सभी पूर्ण दक्षता से कार्य करते हैं।",
+        "2. अलग-अलग धारा आवश्यकताओं वाले उपकरणों को स्वतंत्र स्विच से चलाया/बंद किया जा सकता है।",
+        "3. एक उपकरण खराब होने पर शेष परिपथ चालू रहता है तथा कुल प्रतिरोध भी कम रहता है।"
+      ],
+      "answerPointsEn": [
+        "1. Every appliance receives the full supply voltage (220 V) and operates at rated efficiency.",
+        "2. Each appliance draws the current it needs and has its own independent switch.",
+        "3. If one appliance fails, the rest continue working; total effective resistance is also reduced."
+      ]
+    },
+    {
+      "id": "phy10-ch3-s14",
+      "year": "NCERT",
+      "marks": 3,
+      "question": "6 Ω प्रतिरोध के तीन प्रतिरोधकों को किस प्रकार संयोजित करें कि समतुल्य प्रतिरोध (i) 9 Ω और (ii) 4 Ω प्राप्त हो?",
+      "questionEn": "Show how you would connect three resistors each of resistance 6 Ω so that the combination has resistance of (i) 9 Ω and (ii) 4 Ω.",
+      "answerPoints": [
+        "(i) 9 Ω के लिए: दो 6 Ω प्रतिरोधकों को पार्श्वक्रम में जोड़ें ⇒ Rp = (6×6)/(6+6) = 3 Ω। फिर इसे तीसरे 6 Ω के साथ श्रेणीक्रम में जोड़ें ⇒ Rकुल = 3 + 6 = 9 Ω।",
+        "(ii) 4 Ω के लिए: दो 6 Ω प्रतिरोधकों को श्रेणीक्रम में जोड़ें ⇒ Rs = 6 + 6 = 12 Ω। फिर इसे तीसरे 6 Ω के साथ पार्श्वक्रम में जोड़ें ⇒ Rकुल = (12×6)/(12+6) = 72/18 = 4 Ω।"
+      ],
+      "answerPointsEn": [
+        "(i) For 9 Ω: Connect two 6 Ω resistors in parallel ⇒ Rp = (6×6)/(6+6) = 3 Ω. Connect the third 6 Ω resistor in series ⇒ Rtotal = 3 + 6 = 9 Ω.",
+        "(ii) For 4 Ω: Connect two 6 Ω resistors in series ⇒ Rs = 6 + 6 = 12 Ω. Connect the third 6 Ω resistor in parallel ⇒ Rtotal = (12×6)/(12+6) = 72/18 = 4 Ω."
+      ]
+    },
+    {
+      "id": "phy10-ch3-s15",
+      "year": "NCERT",
+      "marks": 3,
+      "question": "400 W अनुमतांक का कोई विद्युत रेफ्रिजरेटर 8 घंटे/दिन चलाया जाता है। ₹3.00 प्रति kWh की दर से इसे 30 दिन चलाने का खर्च ज्ञात कीजिए।",
+      "questionEn": "An electric refrigerator rated 400 W operates 8 hours/day. What is the cost of energy to operate it for 30 days at ₹3.00 per kWh?",
+      "answerPoints": [
+        "30 दिन में कुल ऊर्जा E = P × t = 400 W × (8 × 30 h) = 400 × 240 = 96,000 Wh।",
+        "kWh में: E = 96,000 / 1000 = 96 kWh (96 यूनिट)।",
+        "कुल खर्च = 96 × ₹3.00 = ₹288।"
+      ],
+      "answerPointsEn": [
+        "Total energy in 30 days: E = 400 W × (8 × 30 h) = 96,000 Wh.",
+        "In kWh: E = 96,000 / 1000 = 96 kWh (96 units).",
+        "Total cost = 96 × ₹3.00 = ₹288."
+      ]
+    },
+    {
+      "id": "phy10-ch3-s16",
+      "year": "NCERT",
+      "marks": 3,
+      "question": "100 W, 220 V और 60 W, 220 V के दो विद्युत लैंप 220 V स्रोत के साथ पार्श्वक्रम में जुड़े हैं। मुख्य तार से कितनी धारा ली जाएगी?",
+      "questionEn": "Two lamps rated 100 W at 220 V and 60 W at 220 V are connected in parallel to a 220 V supply. Calculate the total current drawn.",
+      "answerPoints": [
+        "पार्श्वक्रम में दोनों लैंपों पर V = 220 V समान होगा।",
+        "I₁ = P₁/V = 100/220 A, I₂ = P₂/V = 60/220 A।",
+        "कुल धारा I = I₁ + I₂ = 160/220 = 8/11 ≈ 0.73 A।"
+      ],
+      "answerPointsEn": [
+        "In parallel, both lamps receive V = 220 V.",
+        "I₁ = P₁/V = 100/220 A, I₂ = P₂/V = 60/220 A.",
+        "Total current I = I₁ + I₂ = 160/220 = 8/11 ≈ 0.73 A."
+      ]
+    },
+    {
+      "id": "phy10-ch3-s17",
+      "year": "Board Pattern",
+      "marks": 3,
+      "question": "जूल का ऊष्मीय नियम लिखिए और इसके तीन व्यावहारिक अनुप्रयोग बताइए।",
+      "questionEn": "State Joule's law of heating and give three practical applications.",
+      "answerPoints": [
+        "नियम: किसी प्रतिरोधक में उत्पन्न ऊष्मा H धारा के वर्ग (I²), प्रतिरोध (R) और समय (t) के अनुक्रमानुपाती होती है: H = I²Rt।",
+        "अनुप्रयोग: 1. विद्युत हीटर/टोस्टर/इस्तरी (नाइक्रोम कुंडली), 2. विद्युत बल्ब (टंगस्टन तंतु), 3. विद्युत फ्यूज़ (सुरक्षा युक्ति)।"
+      ],
+      "answerPointsEn": [
+        "Law: Heat produced in a resistor is directly proportional to I², R, and t: H = I²Rt.",
+        "Applications: 1. Electric iron/heater/toaster (nichrome coil), 2. Incandescent bulb (tungsten filament), 3. Safety fuse."
+      ]
+    },
+    {
+      "id": "phy10-ch3-s18",
+      "year": "Board Pattern",
+      "marks": 3,
+      "question": "किसी विद्युत परिपथ में 10 Ω, 20 Ω और 30 Ω के तीन प्रतिरोधक श्रेणीक्रम में 12 V बैटरी से जुड़े हैं। कुल प्रतिरोध, धारा और 20 Ω के सिरों पर विभवांतर ज्ञात कीजिए।",
+      "questionEn": "Three resistors of 10 Ω, 20 Ω, and 30 Ω are connected in series to a 12 V battery. Find total resistance, circuit current, and voltage across 20 Ω.",
+      "answerPoints": [
+        "1. कुल प्रतिरोध Rs = 10 + 20 + 30 = 60 Ω।",
+        "2. कुल धारा I = V / Rs = 12 / 60 = 0.2 A।",
+        "3. 20 Ω के सिरों पर विभवांतर V₂ = I × R₂ = 0.2 × 20 = 4 V।"
+      ],
+      "answerPointsEn": [
+        "1. Total resistance Rs = 10 + 20 + 30 = 60 Ω.",
+        "2. Circuit current I = V / Rs = 12 / 60 = 0.2 A.",
+        "3. Potential difference across 20 Ω: V₂ = I × R₂ = 0.2 × 20 = 4 V."
+      ]
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "phy10-ch3-l01",
+      "year": "Board Pattern",
+      "marks": 5,
+      "question": "ओम का नियम क्या है? इसके प्रायोगिक सत्यापन के लिए परिपथ आरेख, विधि, प्रेक्षण और V–I ग्राफ का निष्कर्ष लिखिए।",
+      "questionEn": "State Ohm's law. Describe its experimental verification including circuit arrangement, procedure, observations, and the V–I graph conclusion.",
+      "answerPoints": [
+        "1. कथन: नियत ताप पर किसी चालक के सिरों के बीच विभवांतर (V) उसमें प्रवाहित धारा (I) के अनुक्रमानुपाती होता है (V = IR)।",
+        "2. परिपथ व्यवस्था: एक अज्ञात प्रतिरोधक R (नाइक्रोम तार), ऐमीटर (A) श्रेणीक्रम में, वोल्टमीटर (V) R के पार्श्वक्रम में, बैटरी, कुंजी K और धारा नियंत्रक (Rh) जोड़ते हैं।",
+        "3. विधि: कुंजी बंद कर Rh द्वारा धारा बदल-बदलकर कम-से-कम 4–5 जोड़ी पाठ्यांक (I, V) नोट करते हैं।",
+        "4. प्रेक्षण: प्रत्येक स्थिति में अनुपात V/I लगभग समान (स्थिरांक R) प्राप्त होता है।",
+        "5. ग्राफ निष्कर्ष: V (y-अक्ष) और I (x-अक्ष) के बीच ग्राफ मूल बिंदु से गुजरती सीधी रेखा होती है, जिसका ढाल R = ΔV/ΔI देता है। अतः V ∝ I सिद्ध होता है।"
+      ],
+      "answerPointsEn": [
+        "1. Statement: At constant temperature, potential difference (V) across a metallic conductor is directly proportional to current (I): V = IR.",
+        "2. Circuit setup: Connect resistor R (nichrome wire), ammeter A, battery, key K, and rheostat Rh in series; connect voltmeter V in parallel across R.",
+        "3. Procedure: Close K and vary current using Rh to record 4–5 pairs of (I, V) readings.",
+        "4. Observation: In every trial, the ratio V/I remains approximately constant (= R).",
+        "5. Graph conclusion: Plotting V vs I gives a straight line passing through the origin; its slope ΔV/ΔI equals R, verifying V ∝ I."
+      ]
+    },
+    {
+      "id": "phy10-ch3-l02",
+      "year": "Board Pattern",
+      "marks": 5,
+      "question": "तीन प्रतिरोधकों R₁, R₂ तथा R₃ के (a) श्रेणीक्रम और (b) पार्श्वक्रम संयोजन के लिए समतुल्य प्रतिरोध का व्यंजक व्युत्पन्न कीजिए।",
+      "questionEn": "Derive the expression for equivalent resistance of three resistors R₁, R₂, and R₃ connected in (a) series and (b) parallel.",
+      "answerPoints": [
+        "(a) श्रेणीक्रम व्युत्पत्ति: तीनों प्रतिरोधकों से समान धारा I बहती है, जबकि विभवांतर बँटकर V = V₁ + V₂ + V₃ होता है।",
+        "ओम के नियम से: V₁ = IR₁, V₂ = IR₂, V₃ = IR₃ तथा समतुल्य के लिए V = IRs। मान रखने पर IRs = I(R₁ + R₂ + R₃) ⇒ Rs = R₁ + R₂ + R₃।",
+        "(b) पार्श्वक्रम व्युत्पत्ति: तीनों के सिरों पर विभवांतर V समान रहता है, जबकि कुल धारा बँटकर I = I₁ + I₂ + I₃ होती है।",
+        "ओम के नियम से: I₁ = V/R₁, I₂ = V/R₂, I₃ = V/R₃ तथा समतुल्य के लिए I = V/Rp।",
+        "मान रखने पर V/Rp = V(1/R₁ + 1/R₂ + 1/R₃) ⇒ 1/Rp = 1/R₁ + 1/R₂ + 1/R₃।"
+      ],
+      "answerPointsEn": [
+        "(a) Series derivation: Current I is identical across all three resistors while voltage divides: V = V₁ + V₂ + V₃.",
+        "By Ohm's law: V₁ = IR₁, V₂ = IR₂, V₃ = IR₃, and V = IRs ⇒ IRs = I(R₁ + R₂ + R₃) ⇒ Rs = R₁ + R₂ + R₃.",
+        "(b) Parallel derivation: Potential difference V is identical across all three branches while current divides: I = I₁ + I₂ + I₃.",
+        "By Ohm's law: I₁ = V/R₁, I₂ = V/R₂, I₃ = V/R₃, and I = V/Rp.",
+        "Substituting gives V/Rp = V(1/R₁ + 1/R₂ + 1/R₃) ⇒ 1/Rp = 1/R₁ + 1/R₂ + 1/R₃."
+      ]
+    },
+    {
+      "id": "phy10-ch3-l03",
+      "year": "NCERT",
+      "marks": 5,
+      "question": "किसी ताँबे के तार का व्यास 0.5 mm तथा प्रतिरोधकता 1.6 × 10⁻⁸ Ω·m है। 10 Ω प्रतिरोध बनाने के लिए कितने लंबे तार की आवश्यकता होगी? यदि व्यास दोगुना कर दें तो प्रतिरोध में क्या अंतर आएगा?",
+      "questionEn": "A copper wire has diameter 0.5 mm and resistivity 1.6 × 10⁻⁸ Ω·m. What length of this wire is required to make its resistance 10 Ω? How much does the resistance change if the diameter is doubled?",
+      "answerPoints": [
+        "दिया है: d = 0.5 mm = 5 × 10⁻⁴ m, ρ = 1.6 × 10⁻⁸ Ω·m, R = 10 Ω।",
+        "अनुप्रस्थ-काट क्षेत्रफल A = πd²/4 = (3.1416 × 25 × 10⁻⁸) / 4 ≈ 1.9635 × 10⁻⁷ m²।",
+        "R = ρL/A ⇒ L = RA/ρ = (10 × 1.9635 × 10⁻⁷) / (1.6 × 10⁻⁸) ≈ 122.7 m।",
+        "यदि व्यास दोगुना (d' = 2d) कर दिया जाए, तो नया क्षेत्रफल A' = π(2d)²/4 = 4A हो जाएगा।",
+        "चूँकि R ∝ 1/A, नया प्रतिरोध R' = R/4 = 10/4 = 2.5 Ω (पहले का एक-चौथाई, अर्थात् 7.5 Ω की कमी)।"
+      ],
+      "answerPointsEn": [
+        "Given: d = 0.5 mm = 5 × 10⁻⁴ m, ρ = 1.6 × 10⁻⁸ Ω·m, R = 10 Ω.",
+        "Area A = πd²/4 = (3.1416 × 25 × 10⁻⁸) / 4 ≈ 1.9635 × 10⁻⁷ m².",
+        "Length L = RA/ρ = (10 × 1.9635 × 10⁻⁷) / (1.6 × 10⁻⁸) ≈ 122.7 m.",
+        "If diameter is doubled (d' = 2d), new area A' = π(2d)²/4 = 4A.",
+        "Since R ∝ 1/A, new resistance R' = R/4 = 10/4 = 2.5 Ω (one-fourth of original, a reduction of 7.5 Ω)."
+      ]
+    },
+    {
+      "id": "phy10-ch3-l04",
+      "year": "NCERT",
+      "marks": 5,
+      "question": "100 Ω का विद्युत लैंप, 50 Ω का टोस्टर तथा 500 Ω का जल फिल्टर 220 V स्रोत से पार्श्वक्रम में जुड़े हैं। उस विद्युत इस्तरी का प्रतिरोध क्या है जो उतनी ही धारा लेती है, और उसमें प्रवाहित धारा कितनी है?",
+      "questionEn": "An electric lamp of 100 Ω, a toaster of 50 Ω, and a water filter of 500 Ω are connected in parallel to a 220 V source. What is the resistance of an electric iron connected to the same source that takes as much current as all three appliances, and what is the current through it?",
+      "answerPoints": [
+        "दिया है: R₁ = 100 Ω, R₂ = 50 Ω, R₃ = 500 Ω, V = 220 V।",
+        "पार्श्वक्रम समतुल्य: 1/Rp = 1/100 + 1/50 + 1/500 = (5 + 10 + 1)/500 = 16/500 = 4/125।",
+        "अतः इस्तरी का आवश्यक प्रतिरोध Rp = 125/4 = 31.25 Ω।",
+        "इस्तरी से प्रवाहित धारा I = V / Rp = 220 / 31.25 = 7.04 A।",
+        "सत्यापन: I₁ = 2.2 A, I₂ = 4.4 A, I₃ = 0.44 A ⇒ कुल धारा = 2.2 + 4.4 + 0.44 = 7.04 A।"
+      ],
+      "answerPointsEn": [
+        "Given: R₁ = 100 Ω, R₂ = 50 Ω, R₃ = 500 Ω, V = 220 V.",
+        "Parallel equivalent: 1/Rp = 1/100 + 1/50 + 1/500 = (5 + 10 + 1)/500 = 16/500 = 4/125.",
+        "Hence required resistance of the iron: Rp = 125/4 = 31.25 Ω.",
+        "Current through the iron: I = V / Rp = 220 / 31.25 = 7.04 A.",
+        "Check: I₁ = 2.2 A, I₂ = 4.4 A, I₃ = 0.44 A ⇒ Total = 7.04 A."
+      ]
+    },
+    {
+      "id": "phy10-ch3-l05",
+      "year": "Board Pattern",
+      "marks": 5,
+      "question": "विद्युत शक्ति (P) को परिभाषित कीजिए और सिद्ध कीजिए कि P = VI = I²R = V²/R। साथ ही सिद्ध कीजिए कि 1 kWh = 3.6 × 10⁶ J।",
+      "questionEn": "Define electric power (P) and prove that P = VI = I²R = V²/R. Also show that 1 kWh = 3.6 × 10⁶ J.",
+      "answerPoints": [
+        "1. परिभाषा: किसी विद्युत परिपथ में ऊर्जा व्यय या रूपांतरण की दर को विद्युत शक्ति कहते हैं: P = W / t (SI मात्रक: वाट, W = J/s)।",
+        "2. P = VI: t समय में Q आवेश को V विभवांतर पर चलाने में कार्य W = VQ = V(It) = VIt ⇒ P = W/t = VI।",
+        "3. P = I²R: ओम का नियम V = IR रखने पर P = (IR)I = I²R।",
+        "4. P = V²/R: ओम का नियम I = V/R रखने पर P = V(V/R) = V²/R।",
+        "5. 1 kWh = 1 kW × 1 h = 1000 W × (60 × 60 s) = 1000 J/s × 3600 s = 3,600,000 J = 3.6 × 10⁶ J।"
+      ],
+      "answerPointsEn": [
+        "1. Definition: Electric power is the rate at which electrical energy is consumed or dissipated in a circuit: P = W / t (SI unit: watt, W = J/s).",
+        "2. P = VI: Work done moving charge Q = It through potential difference V is W = VQ = VIt ⇒ P = W/t = VI.",
+        "3. P = I²R: Substituting V = IR gives P = (IR)I = I²R.",
+        "4. P = V²/R: Substituting I = V/R gives P = V(V/R) = V²/R.",
+        "5. 1 kWh = 1 kW × 1 h = 1000 J/s × 3600 s = 3,600,000 J = 3.6 × 10⁶ J."
+      ]
+    }
+  ]
+}

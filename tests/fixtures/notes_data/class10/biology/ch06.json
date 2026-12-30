@@ -1,0 +1,844 @@
+{
+  "id": 6,
+  "unitId": "bio10-u3",
+  "unitLabel": "इकाई III · पर्यावरण एवं संसाधन प्रबंधन",
+  "unitLabelEn": "Unit III · Environment and Management of Natural Resources",
+  "titleHindi": "प्राकृतिक संसाधनों का प्रबंधन",
+  "titleEnglish": "Management of Natural Resources",
+  "bsebMarksRange": "3–4 अंक (BSEB) · NCERT/Foundation (Internal Assessment in CBSE)",
+  "overview": "प्राकृतिक संसाधनों का प्रबंधन कक्षा 10 जीव विज्ञान की इकाई III का अंतिम अध्याय है। इसमें संपोषित विकास (Sustainable Development), संसाधन संरक्षण के 5 R's (Refuse, Reduce, Reuse, Repurpose, Recycle), गंगा कार्य योजना व कोलिफॉर्म जीवाणु संकेतक, वन एवं वन्यजीव प्रबंधन (चार दावेदार, चिपको आंदोलन, अमृता देवी बिश्नोई व खेजड़ी वृक्ष, अराबाड़ी साल वन), जल प्रबंधन (बड़े बाँधों की समस्याएँ, पारंपरिक जल संग्रहण प्रणालियाँ — खड़ीन, कुल्ह, बंधारस, पाइन/आहर), तथा कोयला व पेट्रोलियम के विवेकपूर्ण उपयोग का पूर्ण अध्ययन शामिल है। नोट: CBSE बोर्ड परीक्षा में यह अध्याय आंतरिक मूल्यांकन (Internal Assessment) हेतु निर्धारित है, जबकि BSEB व प्रतियोगी नींव के लिए पूर्ण अध्याय यहाँ शामिल है।",
+  "overviewEn": "Management of Natural Resources is the final chapter of Class 10 Biology Unit III. It covers sustainable development, the 5 R's of conservation (Refuse, Reduce, Reuse, Repurpose, Recycle), Ganga Action Plan and coliform bacteria indicator, forest & wildlife conservation (four stakeholders, Chipko movement, Amrita Devi Bishnoi & Khejri trees, Arabari sal forest), water management (dam pros/cons and traditional water harvesting systems like Khadin, Kulh, Bandharas, Ahars/Pynes), and wise use of coal and petroleum. Note: Assessed as internal assessment in rationalised CBSE exams; included in full here for BSEB and foundation prep.",
+  "keyPointGroups": [
+    {
+      "heading": "5 R's, गंगा जल प्रदूषण एवं वन/वन्यजीव प्रबंधन",
+      "points": [
+        "5 R's सिद्धांत: Refuse (इनकार), Reduce (कम उपयोग), Reuse (पुनः उपयोग — सबसे ऊर्जा-कुशल!), Repurpose (पुनः प्रयोजन), Recycle (पुनर्चक्रण)।",
+        "गंगा कार्य योजना (1985): जल प्रदूषण मापने के लिए pH (यूनिवर्सल इंडिकेटर से) तथा मानव मल संदूषण के सूचक 'कोलिफॉर्म जीवाणु' (Coliform bacteria) की जाँच की जाती है।",
+        "वनों के 4 दावेदार: (1) स्थानीय निवासी, (2) वन विभाग, (3) उद्योगपति, (4) वन्यजीव एवं प्रकृति प्रेमी।",
+        "प्रसिद्ध जन-आंदोलन: अमृता देवी बिश्नोई (1731, राजस्थान के खेजराली में खेजड़ी वृक्ष हेतु 363 लोगों का बलिदान); चिपको आंदोलन (1970 के दशक में गढ़वाल के रेनी गाँव में); अराबाड़ी साल वन (बंगाल, A.K. बनर्जी द्वारा जन-भागीदारी मॉडल)।"
+      ]
+    },
+    {
+      "heading": "जल संग्रहण एवं जीवाश्म ईंधन (कोयला व पेट्रोलियम)",
+      "points": [
+        "बड़े बाँधों (टिहरी, सरदार सरोवर, भाखड़ा-नांगल) के लाभ: सिंचाई, जल विद्युत, पेयजल। तीन मुख्य समस्याएँ: (1) सामाजिक (विस्थापन व अपर्याप्त पुनर्वास), (2) आर्थिक (भारी लागत), (3) पर्यावरणीय (वनों का नाश व जैव विविधता हानि)।",
+        "पारंपरिक जल संग्रहण: खादीन/नाडी (राजस्थान), बंधारस व ताल (महाराष्ट्र), बंधिस (मध्य प्रदेश/UP), आहर एवं पाइन (बिहार), कुल्ह (हिमाचल प्रदेश), एरिस (तमिलनाडु), सुरंगम (केरल), कट्टा (कर्नाटक)।",
+        "कोयला एवं पेट्रोलियम करोड़ों वर्ष पूर्व मृत जीवों के अवशेष से बने अनवीकरणीय संसाधन हैं; इनके दहन से CO₂, SO₂, NO₂ और CO (अपूर्ण दहन) निकलते हैं जो ग्लोबल वार्मिंग व अम्ल वर्षा करते हैं।"
+      ]
+    }
+  ],
+  "keyPointGroupsEn": [
+    {
+      "heading": "5 R's, Ganga Water Quality & Forest Conservation",
+      "points": [
+        "The 5 R's: Refuse, Reduce, Reuse (more energy-efficient than recycling!), Repurpose, and Recycle.",
+        "Ganga Action Plan (1985): Water quality is monitored using pH (universal indicator) and coliform bacteria (indicators of faecal contamination).",
+        "Four stakeholders in forests: local people living around forests, Forest Department, industrialists, and wildlife/nature enthusiasts.",
+        "Key conservation movements: Amrita Devi Bishnoi (1731, Khejri trees in Rajasthan — 363 lives sacrificed), Chipko Movement (1970s, Reni village, Garhwal), and Arabari sal forest revival (West Bengal, led by A.K. Banerjee)."
+      ]
+    },
+    {
+      "heading": "Water Harvesting & Fossil Fuels (Coal & Petroleum)",
+      "points": [
+        "Large dams (Tehri, Sardar Sarovar) supply irrigation, electricity, and drinking water, but face three criticisms: social (displacement), economic (huge public cost), and environmental (deforestation & biodiversity loss).",
+        "Traditional water harvesting structures: Khadins/Nadis (Rajasthan), Bandharas & Tals (Maharashtra), Bundhis (MP/UP), Ahars & Pynes (Bihar), Kulhs (Himachal Pradesh), Eris (Tamil Nadu), Surangams (Kerala), Kattas (Karnataka).",
+        "Coal and petroleum are non-renewable fossil fuels; burning them emits CO₂ (greenhouse effect/global warming), SO₂ & NO₂ (acid rain), and CO (poisonous gas on incomplete combustion)."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "संपोषित विकास (Sustainable Development)",
+      "englishTerm": "Sustainable Development",
+      "definition": "प्राकृतिक संसाधनों का इस प्रकार विवेकपूर्ण उपयोग कि वर्तमान की आवश्यकताएँ पूरी हों और भावी पीढ़ियों के लिए भी संसाधन सुरक्षित रहें।"
+    },
+    {
+      "term": "कोलिफॉर्म जीवाणु (Coliform Bacteria)",
+      "englishTerm": "Coliform Bacteria",
+      "definition": "मानव आँत में पाया जाने वाला जीवाणु समूह, जिसकी जल में उपस्थिति मल-मूत्र एवं रोगजनकों द्वारा जल प्रदूषण की पुष्टि करती है।"
+    },
+    {
+      "term": "जैव विविधता (Biodiversity)",
+      "englishTerm": "Biodiversity",
+      "definition": "किसी क्षेत्र में पाई जाने वाली वनस्पतियों, जंतुओं और सूक्ष्मजीवों की समस्त प्रजातियों की विविधता। वन 'जैव विविधता के तप्त स्थल' (Hotspots) कहलाते हैं।"
+    },
+    {
+      "term": "जल संग्रहण (Water Harvesting)",
+      "englishTerm": "Water Harvesting",
+      "definition": "वर्षा जल को रोककर भूमिगत जल स्तर बढ़ाने और स्थानीय जल आवश्यकताओं को पूरा करने की पारंपरिक व वैज्ञानिक तकनीक।"
+    },
+    {
+      "term": "चिपको आंदोलन (Chipko Movement)",
+      "englishTerm": "Chipko Movement",
+      "definition": "1970 के दशक में गढ़वाल के रेनी गाँव में महिलाओं द्वारा पेड़ों से चिपककर उन्हें ठेकेदारों की कटाई से बचाने का प्रसिद्ध जन-आंदोलन।"
+    },
+    {
+      "term": "अमृता देवी बिश्नोई राष्ट्रीय पुरस्कार",
+      "englishTerm": "Amrita Devi Bishnoi National Award",
+      "definition": "1731 में राजस्थान के खेजड़ी वृक्षों की रक्षा हेतु बलिदान देने वाली अमृता देवी बिश्नोई की स्मृति में वन्यजीव संरक्षण हेतु भारत सरकार का राष्ट्रीय पुरस्कार।"
+    }
+  ],
+  "table": {
+    "title": "भारत की प्रमुख पारंपरिक जल संग्रहण प्रणालियाँ (राज्य-वार)",
+    "headers": [
+      "राज्य / क्षेत्र",
+      "पारंपरिक जल संग्रहण संरचना"
+    ],
+    "rows": [
+      ["बिहार", "आहर एवं पाइन (Ahars & Pynes)"],
+      ["राजस्थान", "खादीन, बड़े टैंक एवं नाड़ी (Khadins & Nadis)"],
+      ["हिमाचल प्रदेश", "कुल्ह (Kulhs — स्थानीय नहर प्रणाली)"],
+      ["महाराष्ट्र", "बंधारस एवं ताल (Bandharas & Tals)"],
+      ["मध्य प्रदेश एवं उत्तर प्रदेश", "बंधिस (Bundhis)"],
+      ["तमिलनाडु", "एरिस / टैंक (Eris)"],
+      ["केरल एवं कर्नाटक", "सुरंगम (केरल) एवं कट्टा (कर्नाटक)"]
+    ]
+  },
+  "tableEn": {
+    "title": "Traditional Water Harvesting Systems of India (State-wise)",
+    "headers": [
+      "State / Region",
+      "Traditional Water Harvesting Structure"
+    ],
+    "rows": [
+      ["Bihar", "Ahars and Pynes"],
+      ["Rajasthan", "Khadins, Tanks, and Nadis"],
+      ["Himachal Pradesh", "Kulhs (community canal system)"],
+      ["Maharashtra", "Bandharas and Tals"],
+      ["Madhya Pradesh & UP", "Bundhis"],
+      ["Tamil Nadu", "Eris (Tanks)"],
+      ["Kerala & Karnataka", "Surangams (Kerala) & Kattas (Karnataka)"]
+    ]
+  },
+  "importantFacts": [
+    "पुनः उपयोग (Reuse) पुनर्चक्रण (Recycle) से बेहतर है क्योंकि पुनर्चक्रण में वस्तु को गलाकर नया बनाने में अतिरिक्त ऊर्जा खर्च होती है।",
+    "वन जैव विविधता के 'तप्त स्थल' (Hotspots) होते हैं; जैव विविधता का संरक्षण पारिस्थितिक संतुलन के लिए अनिवार्य है।",
+    "1972 में पश्चिम बंगाल के मिदनापुर जिले के अराबाड़ी वन में वन अधिकारी A.K. बनर्जी ने ग्रामीणों को 25% लाभ की हिस्सेदारी देकर 1,272 हेक्टेयर साल वन बचाया था।",
+    "बिहार बोर्ड के लिए विशेष: बिहार की पारंपरिक जल संग्रहण प्रणाली 'आहर एवं पाइन' (Ahars and Pynes) है।",
+    "बंद कमरे में कोयला जलाने (अपूर्ण दहन) पर अत्यंत विषैली कार्बन मोनोऑक्साइड (CO) गैस बनती है जो रक्त में हीमोग्लोबिन से जुड़कर ऑक्सीजन परिवहन रोक देती है।"
+  ],
+  "importantFactsEn": [
+    "Reuse is strictly better than Recycle because recycling consumes extra energy to reprocess discarded materials.",
+    "Forests are called 'biodiversity hotspots' because they harbour the widest variety of living species.",
+    "In 1972, A.K. Banerjee saved 1,272 hectares of degraded Arabari sal forest (West Bengal) by sharing 25% of harvest proceeds and offering employment to villagers.",
+    "Especially high-yield for BSEB: Bihar's traditional water harvesting system consists of Ahars and Pynes.",
+    "Burning coal in a closed room with limited oxygen produces deadly carbon monoxide (CO), which impairs oxygen transport in blood."
+  ],
+  "fullNotesHtml": "<section><h2>(A) अध्याय अवलोकन एवं अंक भार (Chapter Overview &amp; Weightage)</h2><p><strong>बोर्ड अंक भार:</strong> बिहार बोर्ड (BSEB) में <strong>3–4 अंक</strong> (पर्यावरण व जल संग्रहण से अक्सर प्रश्न पूछे जाते हैं) तथा CBSE में आंतरिक मूल्यांकन (Internal Assessment) एवं प्रतियोगी/NCERT नींव के लिए अत्यंत उपयोगी। <strong>कठिनाई स्तर:</strong> सरल एवं तथ्य-आधारित।</p><p><strong>पूर्व-अपेक्षित अवधारणाएँ:</strong> हमारा पर्यावरण (पिछला अध्याय), जीवाश्म ईंधन व अम्ल वर्षा (रसायन)।</p><p><strong>अति-महत्वपूर्ण विषय:</strong> 5 R's सिद्धांत (विशेषकर Reuse &gt; Recycle), गंगा प्रदूषण व कोलिफॉर्म जीवाणु, वनों के 4 दावेदार, चिपको आंदोलन, बड़े बाँधों के 3 नुकसान, बिहार सहित राज्यों की पारंपरिक जल संग्रहण प्रणालियाँ, तथा कोयला-पेट्रोलियम संरक्षण।</p></section><section><h2>(B) विस्तृत विषय-वार अवधारणा नोट्स (Detailed Topic-Wise Concept Notes)</h2><h3>1. संपोषित विकास एवं पर्यावरण संरक्षण के 5 R's</h3><p>प्राकृतिक संसाधन (मिट्टी, जल, वन, वन्यजीव, कोयला, पेट्रोलियम) सीमित हैं। इनका न्यायोचित वितरण और ऐसा उपयोग जो वर्तमान आवश्यकताओं के साथ-साथ भावी पीढ़ियों की जरूरतें भी पूरी करे, <strong>संपोषित विकास (Sustainable Development)</strong> कहलाता है। इसके 5 R's:</p><ol><li><strong>Refuse (इनकार):</strong> अनावश्यक प्लास्टिक थैले व एकल-उपयोग वस्तुओं को लेने से मना करना।</li><li><strong>Reduce (कम उपयोग):</strong> पंखे/लाइट अनावश्यक न जलाना, टपकते नल ठीक कराना, कम से कम संसाधन खर्च करना।</li><li><strong>Reuse (पुनः उपयोग):</strong> लिफाफे या जैम की खाली शीशियों का दोबारा उपयोग करना। (यह <em>Recycle से श्रेष्ठ</em> है क्योंकि इसमें अतिरिक्त ऊर्जा नहीं लगती।)</li><li><strong>Repurpose (पुनः प्रयोजन):</strong> टूटी वस्तु को किसी नए उपयोगी काम में लगाना (जैसे चटका कप पौधे के छोटे गमले में)।</li><li><strong>Recycle (पुनर्चक्रण):</strong> प्लास्टिक, कागज, काँच व धातु को अलग करके नई वस्तुएँ बनवाना।</li></ol><h3>2. गंगा कार्य योजना एवं जल प्रदूषण सूचक</h3><p>गंगा नदी को स्वच्छ रखने के लिए <strong>1985 में गंगा कार्य योजना (Ganga Action Plan)</strong> तथा बाद में <em>नमामि गंगे कार्यक्रम</em> शुरू किया गया। जल की गुणवत्ता जाँचने के दो प्रमुख पैमाने हैं: (i) <strong>pH मान</strong> (यूनिवर्सल इंडिकेटर से), और (ii) <strong>कोलिफॉर्म जीवाणु (Coliform Bacteria)</strong> की संख्या — ये मानव आँत में रहते हैं, इसलिए नदी में इनकी उपस्थिति मल संदूषण और घातक रोगाणुओं की चेतावनी देती है।</p><h3>3. वन एवं वन्यजीव प्रबंधन (जैव विविधता के तप्त स्थल)</h3><p>वनों के चार मुख्य <strong>दावेदार (Stakeholders)</strong> होते हैं: (1) <em>स्थानीय निवासी</em> (ईंधन, चारा, बाँस, फल व औषधि हेतु निर्भर — संपोषित दोहन), (2) <em>वन विभाग</em> (वनों का सरकारी स्वामित्व व राजस्व; एकल वृक्षारोपण जैसे पाइन/सागौन से जैव विविधता घटी), (3) <em>उद्योगपति</em> (लकड़ी व तेंदूपत्ता कच्चे माल हेतु; एक वन कटने पर दूसरे में चले जाते हैं), और (4) <em>वन्यजीव व प्रकृति प्रेमी</em> (प्रकृति संरक्षण)।</p><p><strong>जन-भागीदारी के ऐतिहासिक उदाहरण:</strong></p><ul><li><strong>अमृता देवी बिश्नोई (1731):</strong> राजस्थान के जोधपुर के पास खेजराली गाँव में <em>खेजड़ी वृक्षों</em> को बचाने के लिए अमृता देवी सहित 363 लोगों ने अपने प्राणों की आहुति दे दी।</li><li><strong>चिपको आंदोलन (1970 का दशक):</strong> उत्तराखंड (गढ़वाल) के <em>रेनी गाँव</em> में ग्रामीण महिलाओं ने ठेकेदार की कटाई रोकने हेतु पेड़ों से लिपटकर आंदोलन किया।</li><li><strong>अराबाड़ी साल वन (पश्चिम बंगाल, 1972):</strong> वन अधिकारी <em>A.K. बनर्जी</em> ने ग्रामीणों को वन संरक्षण में भागीदार बनाया और रोजगार व उपज में <strong>25% हिस्सेदारी</strong> दी; 1,272 हेक्टेयर बंजर साल वन पुनः समृद्ध हो गया।</li></ul><h3>4. जल प्रबंधन, बड़े बाँध एवं पारंपरिक जल संग्रहण</h3><p><strong>बड़े बाँधों</strong> (टिहरी बाँध — गंगा/भागीरथी पर, सरदार सरोवर बाँध — नर्मदा पर, भाखड़ा-नांगल — सतलज पर) से सिंचाई, जलविद्युत और नहरों द्वारा पेयजल मिलता है। किंतु इनकी <strong>तीन गंभीर समस्याएँ</strong> हैं: (1) <em>सामाजिक</em> (बड़ी संख्या में आदिवासी व किसान विस्थापित; उचित पुनर्वास नहीं), (2) <em>आर्थिक</em> (भारी जनधन व्यय के अनुपात में कम लाभ), और (3) <em>पर्यावरणीय</em> (वनों का जलमग्न होना व जैव विविधता नष्ट होना)।</p><p><strong>पारंपरिक जल संग्रहण (Watershed &amp; Rainwater Harvesting):</strong> भूमिगत जल पुनर्भरण हेतु वर्षा जल का संरक्षण अति सुरक्षित व टिकाऊ है (वाष्पीकरण नहीं होता, मच्छर नहीं पनपते, कुएँ रीचार्ज होते हैं)। प्रमुख क्षेत्रीय नाम: <strong>आहर व पाइन (बिहार)</strong>, खादीन व नाड़ी (राजस्थान), बंधारस व ताल (महाराष्ट्र), बंधिस (MP/UP), कुल्ह (हिमाचल प्रदेश), एरिस (तमिलनाडु), सुरंगम (केरल), कट्टा (कर्नाटक)।</p><h3>5. कोयला और पेट्रोलियम (जीवाश्म ईंधन)</h3><p>ये करोड़ों वर्ष पूर्व मृत वनस्पतियों और समुद्री जीवों के अपघटन से बने सीमित <strong>अनवीकरणीय संसाधन</strong> हैं। इनमें कार्बन के साथ हाइड्रोजन, नाइट्रोजन और सल्फर होते हैं:</p><ul><li>पूर्ण दहन → <strong>CO<sub>2</sub></strong> (ग्रीनहाउस गैस — ग्लोबल वार्मिंग), सल्फर व नाइट्रोजन के ऑक्साइड (<strong>SO<sub>2</sub>, NO<sub>2</sub></strong> — अम्ल वर्षा)।</li><li>सीमित ऑक्सीजन में अपूर्ण दहन → <strong>CO (कार्बन मोनोऑक्साइड)</strong> — अत्यंत विषैली गैस।</li><li><strong>संरक्षण के उपाय:</strong> निजी वाहन की जगह सार्वजनिक परिवहन/साइकिल, ट्रैफिक सिग्नल पर इंजन बंद करना, LED बल्ब का उपयोग, लिफ्ट के बजाय सीढ़ियों का उपयोग, सौर ऊर्जा व हीटर के स्थान पर अतिरिक्त स्वेटर पहनना।</li></ul></section><section><h2>(C) तुलनात्मक एवं त्वरित पुनरावृत्ति तालिकाएँ (Quick-Revision Tables)</h2><table><thead><tr><th>तुलना बिंदु</th><th>पुनः उपयोग (Reuse)</th><th>पुनर्चक्रण (Recycle)</th></tr></thead><tbody><tr><td>प्रक्रिया</td><td>उसी वस्तु का बिना गलाए दोबारा उपयोग</td><td>वस्तु को गलाकर/प्रोसेस कर नई वस्तु बनाना</td></tr><tr><td>ऊर्जा व्यय</td><td>शून्य अतिरिक्त ऊर्जा (अत्यंत कुशल)</td><td>अधिक ऊर्जा व औद्योगिक संसाधन खर्च होते हैं</td></tr><tr><td>उदाहरण</td><td>काँच की बोतल/लिफाफे का बार-बार उपयोग</td><td>पुराने प्लास्टिक/कागज को फैक्ट्री में रीसाइकल करना</td></tr></tbody></table><table><thead><tr><th>ऊर्जा स्रोत / घटना</th><th>संबंधित स्थान / वर्ष / मुख्य तथ्य</th></tr></thead><tbody><tr><td>गंगा कार्य योजना</td><td>1985 · कोलिफॉर्म जीवाणु व pH से प्रदूषण जाँच</td></tr><tr><td>अमृता देवी बिश्नोई आंदोलन</td><td>1731 · खेजराली (राजस्थान) · खेजड़ी वृक्ष · 363 बलिदान</td></tr><tr><td>चिपको आंदोलन</td><td>1970 का दशक · रेनी गाँव (गढ़वाल, उत्तराखंड)</td></tr><tr><td>अराबाड़ी साल वन मॉडल</td><td>1972 · मिदनापुर (पश्चिम बंगाल) · A.K. बनर्जी · 25% लाभ भागीदारी</td></tr><tr><td>बिहार की जल संग्रहण प्रणाली</td><td>आहर एवं पाइन (Ahars &amp; Pynes)</td></tr></tbody></table></section><section><h2>(D) पाठ-आधारित आरेख एवं फ्लोचार्ट (Text-Based Diagrams &amp; Flowcharts)</h2><pre>1. संपोषित संरक्षण के 5 R's (पदानुक्रम: ऊपर से नीचे):\n\n   [1. REFUSE   ]  --&gt; अनावश्यक प्लास्टिक/उत्पाद को मना करें\n         |\n   [2. REDUCE   ]  --&gt; बिजली, पानी, कागज की खपत घटाएँ\n         |\n   [3. REUSE    ]  --&gt; बिना ऊर्जा खर्च किए दोबारा उपयोग (Recycle से श्रेष्ठ)\n         |\n   [4. REPURPOSE]  --&gt; टूटी वस्तु को नए उपयोगी रूप में इस्तेमाल करें\n         |\n   [5. RECYCLE  ]  --&gt; प्लास्टिक/काँच/धातु/कागज का पुनर्चक्रण\n\n2. भूमिगत जल संग्रहण (GROUNDWATER HARVESTING) के लाभ:\n\n   [वर्षा जल] --&gt; (खादीन / आहर-पाइन / चेक डैम) --&gt; [भूमि में रिसाव]\n                                                         |\n                    +------------------------------------+--------------------+\n                    v                                                         v\n          [कुओं का पुनर्भरण]                                        [वाष्पीकरण नहीं, मच्छर नहीं]\n          [मिट्टी में नमी व हरियाली]                               [साल भर स्वच्छ जल उपलब्ध]</pre></section><section><h2>(E) व्यापक प्रश्न बैंक (Comprehensive Question Bank)</h2><p>इस अध्याय के नीचे संलग्न संरचित प्रश्न बैंक में पूर्ण हल सहित शामिल हैं: <strong>20 बहुविकल्पीय प्रश्न (MCQ)</strong> (8 सरल, 7 मध्यम, 5 कठिन जिनमें 2 अभिकथन-कारण प्रश्न शामिल हैं), <strong>10 अति-लघु उत्तरीय (2-अंक)</strong> प्रश्न, <strong>8 लघु उत्तरीय (3-अंक)</strong> चरण-दर-चरण हल सहित प्रश्न, तथा <strong>5 दीर्घ उत्तरीय (5-अंक)</strong> बोर्ड-पैटर्न प्रश्न।</p></section><section><h2>(F) सामान्य गलतियाँ एवं परीक्षक के जाल (Common Mistakes &amp; Examiner Traps)</h2><ol><li><strong>Reuse बनाम Recycle में गलत चुनाव:</strong> छात्र अक्सर Recycle को बेहतर लिखते हैं। सही उत्तर: <em>Reuse (पुनः उपयोग)</em> बेहतर है क्योंकि उसमें ऊर्जा खर्च नहीं होती।</li><li><strong>कोलिफॉर्म को जल शुद्ध करने वाला जीवाणु लिखना:</strong> कोलिफॉर्म जल को साफ नहीं करता, बल्कि <em>मानव मल संदूषण (प्रदूषण) का संकेतक</em> है।</li><li><strong>खेजड़ी और साल वन को आपस में मिलाना:</strong> अमृता देवी बिश्नोई = <em>खेजड़ी वृक्ष (राजस्थान, 1731)</em>; अराबाड़ी = <em>साल वन (पश्चिम बंगाल, 1972)</em>; चिपको = <em>रेनी गाँव (गढ़वाल)</em>।</li><li><strong>राज्यों की जल संग्रहण प्रणालियाँ उलटी लिखना:</strong> खादीन = राजस्थान, <em>आहर-पाइन = बिहार</em>, कुल्ह = हिमाचल प्रदेश, बंधारस = महाराष्ट्र, सुरंगम = केरल।</li><li><strong>बड़े बाँधों की तीनों समस्याओं के नाम छोड़ देना:</strong> हमेशा तीनों स्पष्ट लिखें — <em>सामाजिक, आर्थिक और पर्यावरणीय</em>।</li><li><strong>सीमित हवा में कोयला दहन का उत्पाद CO₂ लिखना:</strong> पर्याप्त O₂ में <em>CO<sub>2</sub></em>; सीमित O₂ (अपूर्ण दहन) में विषैली <em>CO (कार्बन मोनोऑक्साइड)</em>।</li></ol></section><section><h2>(G) सक्रिय पुनरावृत्ति एवं स्व-जाँच चेकलिस्ट (Active Recall &amp; Self-Check)</h2><ol><li><strong>प्राकृतिक संसाधन संरक्षण के 5 R's क्या हैं?</strong> — Refuse, Reduce, Reuse, Repurpose, Recycle।</li><li><strong>Reuse और Recycle में कौन अधिक पर्यावरण अनुकूल है और क्यों?</strong> — Reuse, क्योंकि इसमें पुनर्चक्रण की तरह अतिरिक्त ऊर्जा नहीं लगती।</li><li><strong>गंगा के जल में मल प्रदूषण का पता किस जीवाणु की उपस्थिति से चलता है?</strong> — कोलिफॉर्म जीवाणु (Coliform bacteria)।</li><li><strong>अमृता देवी बिश्नोई ने किस वृक्ष की रक्षा हेतु बलिदान दिया था?</strong> — खेजड़ी वृक्ष (1731, राजस्थान)।</li><li><strong>बिहार की पारंपरिक जल संग्रहण प्रणाली का नाम क्या है?</strong> — आहर एवं पाइन (Ahars &amp; Pynes)।</li><li><strong>चिपको आंदोलन किस राज्य और गाँव से शुरू हुआ था?</strong> — उत्तराखंड (गढ़वाल) के रेनी गाँव से।</li><li><strong>बड़े बाँधों की तीन प्रमुख समस्याएँ कौन-सी हैं?</strong> — सामाजिक, आर्थिक और पर्यावरणीय समस्याएँ।</li><li><strong>अपूर्ण दहन में कोयले से कौन-सी विषैली गैस निकलती है?</strong> — कार्बन मोनोऑक्साइड (CO)।</li></ol></section>",
+  "fullNotesHtmlEn": "<section><h2>(A) Chapter Overview &amp; Weightage</h2><p><strong>Board Exam Weightage:</strong> <strong>3–4 marks</strong> in Bihar Board (BSEB) and designated for internal assessment in rationalised CBSE exams (also useful for competitive/foundation awareness). <strong>Difficulty Level:</strong> Easy and fact-based.</p><p><strong>Prerequisites:</strong> Our Environment (previous chapter), fossil fuels, and acid rain basics.</p><p><strong>High-Yield Topics:</strong> 5 R's hierarchy (Reuse &gt; Recycle), Ganga Action Plan &amp; coliform bacteria, four forest stakeholders, Chipko &amp; Bishnoi movements, three problems of large dams, traditional water harvesting systems (especially Bihar's Ahars &amp; Pynes), and fossil fuel conservation.</p></section><section><h2>(B) Detailed Topic-Wise Concept Notes</h2><h3>1. Sustainable Development &amp; the 5 R's</h3><p>Using natural resources equitably so both present needs and future generations are safeguarded is <strong>sustainable development</strong>. The <strong>5 R's</strong> guiding daily conservation:</p><ol><li><strong>Refuse:</strong> Say no to unnecessary single-use plastics and unwanted items.</li><li><strong>Reduce:</strong> Switch off unused lights/fans, fix leaking taps, conserve fuel and water.</li><li><strong>Reuse:</strong> Use jars, bottles, and envelopes repeatedly (<em>better than Recycle</em> because it consumes zero extra processing energy).</li><li><strong>Repurpose:</strong> Adapt a broken item for a new purpose (e.g., cracked cup as a small plant pot).</li><li><strong>Recycle:</strong> Segregate plastic, glass, paper, and metals for reprocessing into new goods.</li></ol><h3>2. Ganga Action Plan &amp; Water Quality Indicators</h3><p>Launched in <strong>1985</strong> (later supplemented by Namami Gange) to clean the river. Two common tests measure water quality: (i) <strong>pH level</strong> (using universal indicator), and (ii) count of <strong>coliform bacteria</strong> — normally found in human intestines, their presence signals sewage/faecal contamination and disease-causing microbes.</p><h3>3. Forest &amp; Wildlife Management (Biodiversity Hotspots)</h3><p>Four major <strong>stakeholders</strong> depend on forests: (1) <em>Local people</em> (firewood, fodder, bamboo, medicines — sustainable use); (2) <em>Forest Department</em> (ownership and revenue; monocultures like pine/teak reduced biodiversity); (3) <em>Industrialists</em> (raw timber/tendu leaves; tend to relocate after depleting one forest); (4) <em>Wildlife &amp; nature enthusiasts</em> (conservation without profit).</p><p><strong>Landmark People's Movements:</strong></p><ul><li><strong>Amrita Devi Bishnoi (1731):</strong> In Khejrali village near Jodhpur (Rajasthan), 363 Bishnois sacrificed their lives hugging <em>Khejri trees</em> to prevent royal loggers from felling them.</li><li><strong>Chipko Movement (1970s):</strong> Women in <em>Reni village</em> (Garhwal, Uttarakhand) hugged trees to block commercial logging contractors.</li><li><strong>Arabari Sal Forest (West Bengal, 1972):</strong> Forest officer <em>A.K. Banerjee</em> involved villagers by giving employment and <strong>25% share of final harvest</strong>, successfully reviving 1,272 hectares of degraded sal forest.</li></ul><h3>4. Water Management, Large Dams &amp; Traditional Harvesting</h3><p><strong>Large dams</strong> (Tehri on Ganga/Bhagirathi, Sardar Sarovar on Narmada, Bhakra-Nangal on Sutlej) provide irrigation, hydroelectricity, and canal drinking water. However, they pose <strong>three major problems</strong>: (1) <em>Social</em> (displacing peasants/tribals without adequate rehabilitation); (2) <em>Economic</em> (huge public expenditure with disputed net benefits); (3) <em>Environmental</em> (deforestation and biodiversity loss).</p><p><strong>Traditional Water Harvesting:</strong> Capturing rainwater to recharge groundwater prevents evaporation, stops mosquito breeding, and restores wells. Key regional structures: <strong>Ahars &amp; Pynes (Bihar)</strong>, Khadins &amp; Nadis (Rajasthan), Bandharas &amp; Tals (Maharashtra), Bundhis (MP/UP), Kulhs (Himachal Pradesh), Eris (Tamil Nadu), Surangams (Kerala), and Kattas (Karnataka).</p><h3>5. Coal and Petroleum (Fossil Fuels)</h3><p>Non-renewable fuels formed over millions of years from biomass containing C, H, N, and S. Complete combustion emits <strong>CO<sub>2</sub></strong> (global warming), plus <strong>SO<sub>2</sub> and NO<sub>2</sub></strong> (acid rain). Incomplete combustion in limited air produces poisonous <strong>CO (carbon monoxide)</strong>. Conservation steps: public transport/cycling, turning off engines at red lights, LED bulbs, stairs over lifts, wearing an extra sweater instead of electric heaters, and promoting solar power.</p></section><section><h2>(C) Quick-Revision Comparison Tables</h2><table><thead><tr><th>Feature</th><th>Reuse</th><th>Recycle</th></tr></thead><tbody><tr><td>Process</td><td>Use the same item again without reprocessing</td><td>Melt/reprocess discarded material into new goods</td></tr><tr><td>Energy Used</td><td>Zero extra industrial energy (most efficient)</td><td>Significant energy and resources required</td></tr><tr><td>Example</td><td>Refilling glass bottles, reusing envelopes</td><td>Melting scrap plastics/glass in factories</td></tr></tbody></table><table><thead><tr><th>Initiative / Structure</th><th>Location / Year / Key Fact</th></tr></thead><tbody><tr><td>Ganga Action Plan</td><td>1985 · Coliform bacteria &amp; pH monitoring</td></tr><tr><td>Amrita Devi Bishnoi Movement</td><td>1731 · Khejrali (Rajasthan) · Khejri trees · 363 lives</td></tr><tr><td>Chipko Movement</td><td>1970s · Reni village (Garhwal, Uttarakhand)</td></tr><tr><td>Arabari Sal Forest Model</td><td>1972 · West Bengal · A.K. Banerjee · 25% share</td></tr><tr><td>Bihar's Harvesting System</td><td>Ahars and Pynes</td></tr></tbody></table></section><section><h2>(D) Text-Based Diagrams &amp; Flowcharts</h2><pre>1. THE 5 R's HIERARCHY (BEST TO LAST):\n\n   [1. REFUSE   ]  --&gt; Decline single-use plastics / unneeded items\n         |\n   [2. REDUCE   ]  --&gt; Cut electricity, water &amp; fuel waste\n         |\n   [3. REUSE    ]  --&gt; Use again without processing energy (&gt; Recycle)\n         |\n   [4. REPURPOSE]  --&gt; Give damaged items a new useful function\n         |\n   [5. RECYCLE  ]  --&gt; Process glass, paper, plastic &amp; metal\n\n2. BENEFITS OF GROUNDWATER RECHARGE:\n\n   [Rainwater] --&gt; (Khadin / Ahar-Pyne / Check Dam) --&gt; [Percolation into Soil]\n                                                              |\n                     +----------------------------------------+-----------------+\n                     v                                                          v\n           [Recharges Wells &amp; Springs]                               [No Evaporation / No Mosquitoes]\n           [Sustains Soil Moisture]                                  [Year-Round Clean Water]</pre></section><section><h2>(E) Comprehensive Question Bank</h2><p>The structured question bank attached to this chapter contains <strong>20 solved MCQs</strong> (8 easy, 7 medium, 5 hard including 2 Assertion-Reason questions), <strong>10 Very Short (2-mark)</strong> questions, <strong>8 Short (3-mark)</strong> step-by-step questions, and <strong>5 Long (5-mark)</strong> board-pattern answers.</p></section><section><h2>(F) Common Mistakes &amp; Examiner Traps</h2><ol><li><strong>Picking Recycle Over Reuse:</strong> Always state that <em>Reuse</em> is superior because it uses no extra energy.</li><li><strong>Calling Coliform a Purifier:</strong> Coliform bacteria are <em>indicators of sewage/faecal pollution</em>, not cleaners.</li><li><strong>Mixing Conservation Movements:</strong> Amrita Devi Bishnoi = <em>Khejri (Rajasthan, 1731)</em>; Arabari = <em>Sal (West Bengal, 1972)</em>; Chipko = <em>Reni village (Garhwal)</em>.</li><li><strong>Swapping Regional Water Structures:</strong> Khadin = Rajasthan, <em>Ahars-Pynes = Bihar</em>, Kulh = Himachal Pradesh, Bandharas = Maharashtra, Surangam = Kerala.</li><li><strong>Omitting One of the Three Dam Issues:</strong> Always mention all three — <em>social, economic, and environmental</em>.</li><li><strong>Writing CO₂ for Limited-Air Burning:</strong> Complete combustion gives <em>CO<sub>2</sub></em>; incomplete combustion gives toxic <em>CO (carbon monoxide)</em>.</li></ol></section><section><h2>(G) Active Recall &amp; Self-Check Checklist</h2><ol><li><strong>List the 5 R's of resource conservation.</strong> — Refuse, Reduce, Reuse, Repurpose, Recycle.</li><li><strong>Which is better: Reuse or Recycle, and why?</strong> — Reuse, since it avoids reprocessing energy.</li><li><strong>Which bacteria indicate faecal pollution in river water?</strong> — Coliform bacteria.</li><li><strong>Which tree did Amrita Devi Bishnoi sacrifice her life to protect?</strong> — Khejri tree (1731, Rajasthan).</li><li><strong>Name Bihar's traditional water harvesting system.</strong> — Ahars and Pynes.</li><li><strong>Where did the Chipko Movement originate?</strong> — Reni village in Garhwal (Uttarakhand).</li><li><strong>Name the three problems linked to large dams.</strong> — Social, economic, and environmental.</li><li><strong>Which toxic gas forms when coal burns in limited oxygen?</strong> — Carbon monoxide (CO).</li></ol></section>",
+  "mcqs": [
+    {
+      "id": "bio10-ch6-m01",
+      "year": "Board Pattern",
+      "difficulty": "easy",
+      "question": "गंगा नदी के जल में किस जीवाणु की उपस्थिति मानव मल द्वारा संदूषण का संकेत देती है?",
+      "questionEn": "The presence of which group of bacteria in Ganga water indicates faecal contamination?",
+      "options": ["लैक्टोबैसिलस", "कोलिफॉर्म (Coliform)", "राइज़ोबियम", "साइनोबैक्टीरिया"],
+      "optionsEn": ["Lactobacillus", "Coliform", "Rhizobium", "Cyanobacteria"],
+      "correctIndex": 1,
+      "explanation": "कोलिफॉर्म जीवाणु मानव आँत में होते हैं; जल में उनकी उपस्थिति मल संदूषण की पुष्टि करती है।",
+      "explanationEn": "Coliform bacteria inhabit human intestines and indicate sewage contamination in river water."
+    },
+    {
+      "id": "bio10-ch6-m02",
+      "year": "Board Pattern",
+      "difficulty": "easy",
+      "question": "बिहार की पारंपरिक जल संग्रहण प्रणाली कौन-सी है?",
+      "questionEn": "Which is the traditional water harvesting system of Bihar?",
+      "options": ["खादीन", "कुल्ह", "आहर एवं पाइन", "सुरंगम"],
+      "optionsEn": ["Khadin", "Kulh", "Ahars and Pynes", "Surangam"],
+      "correctIndex": 2,
+      "explanation": "बिहार में वर्षा जल संचयन हेतु 'आहर और पाइन' पारंपरिक प्रणाली का उपयोग होता है।",
+      "explanationEn": "Ahars and Pynes are Bihar's historic traditional water harvesting systems."
+    },
+    {
+      "id": "bio10-ch6-m03",
+      "year": "Board Pattern",
+      "difficulty": "easy",
+      "question": "अमृता देवी बिश्नोई ने किस वृक्ष की रक्षा के लिए अपने प्राणों की आहुति दी थी?",
+      "questionEn": "Amrita Devi Bishnoi sacrificed her life to protect which tree in Rajasthan?",
+      "options": ["साल", "खेजड़ी", "बरगद", "पीपल"],
+      "optionsEn": ["Sal", "Khejri", "Banyan", "Peepal"],
+      "correctIndex": 1,
+      "explanation": "1731 में राजस्थान के खेजराली गाँव में खेजड़ी वृक्षों के लिए 363 लोगों ने बलिदान दिया।",
+      "explanationEn": "In 1731, Amrita Devi Bishnoi and 362 others sacrificed their lives protecting Khejri trees."
+    },
+    {
+      "id": "bio10-ch6-m04",
+      "year": "Board Pattern",
+      "difficulty": "easy",
+      "question": "चिपको आंदोलन किस राज्य से प्रारंभ हुआ था?",
+      "questionEn": "The Chipko Movement originated in which region/state?",
+      "options": ["राजस्थान", "उत्तराखंड (गढ़वाल)", "बिहार", "केरल"],
+      "optionsEn": ["Rajasthan", "Uttarakhand (Garhwal)", "Bihar", "Kerala"],
+      "correctIndex": 1,
+      "explanation": "1970 के दशक में गढ़वाल (उत्तराखंड) के रेनी गाँव में महिलाओं ने पेड़ों से चिपककर आंदोलन शुरू किया।",
+      "explanationEn": "Chipko began in Reni village, Garhwal (Uttarakhand) during the early 1970s."
+    },
+    {
+      "id": "bio10-ch6-m05",
+      "year": "Board Pattern",
+      "difficulty": "easy",
+      "question": "निम्नलिखित में से किसे 'जैव विविधता का तप्त स्थल' (Biodiversity Hotspot) कहा जाता है?",
+      "questionEn": "Which of the following is referred to as a 'biodiversity hotspot'?",
+      "options": ["रेगिस्तान", "वन (Forests)", "पक्की सड़कें", "औद्योगिक क्षेत्र"],
+      "optionsEn": ["Deserts", "Forests", "Paved roads", "Industrial zones"],
+      "correctIndex": 1,
+      "explanation": "वनों में सर्वाधिक प्रकार की वनस्पतियाँ, जंतु और सूक्ष्मजीव निवास करते हैं, अतः इन्हें जैव विविधता का तप्त स्थल कहते हैं।",
+      "explanationEn": "Forests support the richest diversity of plant, animal, and microbial species."
+    },
+    {
+      "id": "bio10-ch6-m06",
+      "year": "Board Pattern",
+      "difficulty": "easy",
+      "question": "गंगा कार्य योजना (Ganga Action Plan) किस वर्ष प्रारंभ की गई थी?",
+      "questionEn": "In which year was the Ganga Action Plan launched?",
+      "options": ["1972", "1985", "1992", "2001"],
+      "optionsEn": ["1972", "1985", "1992", "2001"],
+      "correctIndex": 1,
+      "explanation": "गंगा नदी की जल गुणवत्ता सुधारने के लिए 1985 में गंगा कार्य योजना शुरू हुई।",
+      "explanationEn": "The Ganga Action Plan was initiated in 1985 to improve the river's water quality."
+    },
+    {
+      "id": "bio10-ch6-m07",
+      "year": "Board Pattern",
+      "difficulty": "easy",
+      "question": "निम्नलिखित में से कौन-सा एक जीवाश्म ईंधन नहीं है?",
+      "questionEn": "Which of the following is NOT a fossil fuel?",
+      "options": ["कोयला", "पेट्रोलियम", "प्राकृतिक गैस", "बायोगैस / सौर ऊर्जा"],
+      "optionsEn": ["Coal", "Petroleum", "Natural gas", "Biogas / Solar energy"],
+      "correctIndex": 3,
+      "explanation": "कोयला, पेट्रोलियम और प्राकृतिक गैस अनवीकरणीय जीवाश्म ईंधन हैं; सौर ऊर्जा नवीकरणीय है।",
+      "explanationEn": "Coal, petroleum, and natural gas are fossil fuels; solar energy is renewable."
+    },
+    {
+      "id": "bio10-ch6-m08",
+      "year": "Board Pattern",
+      "difficulty": "easy",
+      "question": "'कुल्ह' किस राज्य की पारंपरिक स्थानीय सिंचाई प्रणाली है?",
+      "questionEn": "'Kulhs' are the traditional canal irrigation systems found in:",
+      "options": ["हिमाचल प्रदेश", "तमिलनाडु", "कर्नाटक", "राजस्थान"],
+      "optionsEn": ["Himachal Pradesh", "Tamil Nadu", "Karnataka", "Rajasthan"],
+      "correctIndex": 0,
+      "explanation": "हिमाचल प्रदेश के पहाड़ी क्षेत्रों में लगभग 400 वर्षों से 'कुल्ह' प्रणाली उपयोग में रही है।",
+      "explanationEn": "Kulhs are centuries-old community-managed irrigation canals in Himachal Pradesh."
+    },
+    {
+      "id": "bio10-ch6-m09",
+      "year": "Board Pattern",
+      "difficulty": "medium",
+      "question": "'पुनः उपयोग' (Reuse) और 'पुनर्चक्रण' (Recycle) में से कौन अधिक श्रेष्ठ है और क्यों?",
+      "questionEn": "Why is 'Reuse' considered better than 'Recycle'?",
+      "options": [
+        "पुनर्चक्रण में कोई ऊर्जा नहीं लगती",
+        "पुनः उपयोग में वस्तु को दोबारा प्रोसेस करने की अतिरिक्त ऊर्जा खर्च नहीं होती",
+        "पुनः उपयोग केवल धातु पर लागू होता है",
+        "पुनर्चक्रण से जंगल बढ़ते हैं"
+      ],
+      "optionsEn": [
+        "Recycling requires zero energy",
+        "Reuse saves the extra industrial energy needed to reprocess materials",
+        "Reuse applies only to metals",
+        "Recycling creates forests"
+      ],
+      "correctIndex": 1,
+      "explanation": "पुनः उपयोग में वस्तु को सीधे दोबारा इस्तेमाल करते हैं; पुनर्चक्रण में उसे गलाकर बनाने हेतु ऊर्जा लगती है।",
+      "explanationEn": "Reusing uses an item as-is, avoiding the energy and resources consumed during recycling."
+    },
+    {
+      "id": "bio10-ch6-m10",
+      "year": "Board Pattern",
+      "difficulty": "medium",
+      "question": "निम्न में से कौन-सा विकल्प 'सुरंगम' जल संग्रहण प्रणाली वाले राज्य को दर्शाता है?",
+      "questionEn": "'Surangams' are traditional water harvesting structures in:",
+      "options": ["केरल", "बिहार", "मध्य प्रदेश", "असम"],
+      "optionsEn": ["Kerala", "Bihar", "Madhya Pradesh", "Assam"],
+      "correctIndex": 0,
+      "explanation": "केरल में सुरंगम, कर्नाटक में कट्टा, तमिलनाडु में एरिस और राजस्थान में खादीन प्रसिद्ध हैं।",
+      "explanationEn": "Surangams are traditional horizontal tunnel wells in Kerala."
+    },
+    {
+      "id": "bio10-ch6-m11",
+      "year": "Board Pattern",
+      "difficulty": "medium",
+      "question": "अराबाड़ी साल वन (पश्चिम बंगाल) के पुनर्जीवन में ग्रामीणों को उपज में कितने प्रतिशत हिस्सेदारी दी गई?",
+      "questionEn": "In the Arabari sal forest revival model (West Bengal), what percentage of the final harvest was promised to villagers?",
+      "options": ["10%", "25%", "50%", "75%"],
+      "optionsEn": ["10%", "25%", "50%", "75%"],
+      "correctIndex": 1,
+      "explanation": "वन अधिकारी A.K. बनर्जी ने ग्रामीणों को रोजगार और अंतिम उपज में 25% लाभ की भागीदारी दी।",
+      "explanationEn": "A.K. Banerjee secured local cooperation by promising employment and 25% of the final timber harvest."
+    },
+    {
+      "id": "bio10-ch6-m12",
+      "year": "Board Pattern",
+      "difficulty": "medium",
+      "question": "बंद कमरे में पर्याप्त ऑक्सीजन के बिना कोयला जलाने पर कौन-सी अत्यधिक विषैली गैस बनती है?",
+      "questionEn": "Which highly poisonous gas is produced when coal burns in a closed room with insufficient oxygen?",
+      "options": ["CO₂", "CO (कार्बन मोनोऑक्साइड)", "O₃", "N₂"],
+      "optionsEn": ["CO₂", "CO (Carbon monoxide)", "O₃", "N₂"],
+      "correctIndex": 1,
+      "explanation": "अपूर्ण दहन से कार्बन मोनोऑक्साइड (CO) बनती है जो हीमोग्लोबिन से जुड़कर ऑक्सीजन परिवहन रोक देती है।",
+      "explanationEn": "Incomplete combustion yields toxic carbon monoxide (CO), blocking oxygen binding in blood."
+    },
+    {
+      "id": "bio10-ch6-m13",
+      "year": "Board Pattern",
+      "difficulty": "medium",
+      "question": "सरदार सरोवर बाँध किस नदी पर निर्मित है?",
+      "questionEn": "The Sardar Sarovar Dam is built on which river?",
+      "options": ["गंगा", "नर्मदा", "सतलज", "कावेरी"],
+      "optionsEn": ["Ganga", "Narmada", "Sutlej", "Kaveri"],
+      "correctIndex": 1,
+      "explanation": "सरदार सरोवर बाँध नर्मदा नदी पर है; टिहरी बाँध गंगा (भागीरथी) पर स्थित है।",
+      "explanationEn": "Sardar Sarovar Dam stands on the Narmada river, whereas Tehri Dam is on the Ganga."
+    },
+    {
+      "id": "bio10-ch6-m14",
+      "year": "Board Pattern",
+      "difficulty": "medium",
+      "question": "भूमिगत जल के रूप में वर्षा जल संरक्षण का निम्न में से कौन-सा लाभ नहीं है?",
+      "questionEn": "Which of the following is NOT an advantage of storing rainwater as groundwater?",
+      "options": [
+        "जल का वाष्पीकरण नहीं होता",
+        "मच्छरों के प्रजनन की समस्या नहीं होती",
+        "जल कुओं को पुनर्भरण करता है",
+        "सूर्य की गर्मी से पानी भाप बनकर तुरंत उड़ जाता है"
+      ],
+      "optionsEn": [
+        "It does not evaporate",
+        "It does not provide breeding grounds for mosquitoes",
+        "It recharges wells and springs",
+        "It quickly evaporates away under sunlight"
+      ],
+      "correctIndex": 3,
+      "explanation": "भूमिगत जल सुरक्षित रहता है, वाष्पित नहीं होता और आस-पास के कुओं व वनस्पति को नमी देता है।",
+      "explanationEn": "Stored groundwater does not evaporate, resists contamination, and recharges nearby wells."
+    },
+    {
+      "id": "bio10-ch6-m15",
+      "year": "Board Pattern",
+      "difficulty": "medium",
+      "question": "5 R's में टूटी हुई क्रॉकरी या पुराने डिब्बे का उपयोग पौधे लगाने में करना क्या कहलाता है?",
+      "questionEn": "Using a cracked cup or discarded jar to grow a small plant exemplifies which of the 5 R's?",
+      "options": ["Refuse", "Reduce", "Repurpose (पुनः प्रयोजन)", "Recycle"],
+      "optionsEn": ["Refuse", "Reduce", "Repurpose", "Recycle"],
+      "correctIndex": 2,
+      "explanation": "किसी वस्तु को उसके मूल कार्य के बजाय दूसरे उपयोगी कार्य में लगाना Repurpose (पुनः प्रयोजन) है।",
+      "explanationEn": "Adapting an item for a completely different useful purpose is known as Repurposing."
+    },
+    {
+      "id": "bio10-ch6-m16",
+      "year": "Board Pattern",
+      "difficulty": "hard",
+      "question": "बड़े बाँधों के निर्माण के विरोध में तीन प्रमुख आलोचनात्मक पक्ष कौन-से उठाए जाते हैं?",
+      "questionEn": "Which three major problems are highlighted in debates against large dams?",
+      "options": [
+        "सामाजिक, आर्थिक और पर्यावरणीय",
+        "केवल धार्मिक, राजनीतिक और सांस्कृतिक",
+        "केवल खनिज, यातायात और चिकित्सा",
+        "उपरोक्त में से कोई नहीं"
+      ],
+      "optionsEn": [
+        "Social, economic, and environmental",
+        "Only religious, political, and cultural",
+        "Only mineral, transport, and medical",
+        "None of the above"
+      ],
+      "correctIndex": 0,
+      "explanation": "बड़े बाँधों में विस्थापन (सामाजिक), भारी सार्वजनिक खर्च (आर्थिक), तथा वन व जैव विविधता हानि (पर्यावरणीय) मुख्य मुद्दे हैं।",
+      "explanationEn": "Large dams raise social (displacement), economic (high cost), and environmental (deforestation) concerns."
+    },
+    {
+      "id": "bio10-ch6-m17",
+      "year": "Board Pattern",
+      "difficulty": "hard",
+      "question": "एकल वृक्षारोपण (Monoculture — जैसे केवल पाइन या सागौन उगाना) से वनों को मुख्य नुकसान क्या हुआ?",
+      "questionEn": "What was the main ecological drawback of monoculture plantations (like pine or teak) by the Forest Department?",
+      "options": [
+        "अधिक वर्षा होने लगी",
+        "क्षेत्र की जैव विविधता नष्ट हो गई और स्थानीय लोगों की विविध जरूरतें पूरी नहीं हुईं",
+        "पेड़ बहुत छोटे रह गए",
+        "कोयला बनने लगा"
+      ],
+      "optionsEn": [
+        "Excessive rainfall occurred",
+        "Local biodiversity declined and villagers' diverse needs for fodder/fruit went unmet",
+        "Trees remained stunted",
+        "Coal began forming underground"
+      ],
+      "correctIndex": 1,
+      "explanation": "विविध प्राकृतिक वनों को काटकर एक ही जाति के पेड़ लगाने से जैव विविधता और स्थानीय जीविका दोनों प्रभावित हुईं।",
+      "explanationEn": "Replacing mixed forests with single-species plantations reduced biodiversity and local livelihoods."
+    },
+    {
+      "id": "bio10-ch6-m18",
+      "type": "assertion_reason",
+      "year": "Board Pattern",
+      "difficulty": "hard",
+      "question": "अभिकथन (A): संसाधन संरक्षण के लिए पुनर्चक्रण (Recycle) से बेहतर पुनः उपयोग (Reuse) को माना जाता है। कारण (R): पुनर्चक्रण प्रक्रिया में प्रयुक्त वस्तुओं को गलाकर नया उत्पाद बनाने में अतिरिक्त ऊर्जा व्यय होती है।",
+      "questionEn": "Assertion (A): Reuse is considered better than Recycle for conserving resources. Reason (R): Recycling requires extra energy to reprocess discarded materials into new products.",
+      "assertion": "संसाधन संरक्षण के लिए पुनर्चक्रण (Recycle) से बेहतर पुनः उपयोग (Reuse) को माना जाता है।",
+      "assertionEn": "Reuse is considered better than Recycle for conserving resources.",
+      "reason": "पुनर्चक्रण प्रक्रिया में प्रयुक्त वस्तुओं को गलाकर नया उत्पाद बनाने में अतिरिक्त ऊर्जा व्यय होती है।",
+      "reasonEn": "Recycling requires extra energy to reprocess discarded materials into new products.",
+      "options": [
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या करता है",
+        "A और R दोनों सत्य हैं पर R, A की सही व्याख्या नहीं है",
+        "A सत्य है पर R असत्य है",
+        "A असत्य है पर R सत्य है"
+      ],
+      "optionsEn": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is not the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "correctIndex": 0,
+      "explanation": "दोनों कथन सत्य हैं और ऊर्जा बचत ही Reuse के श्रेष्ठ होने का सीधा कारण है।",
+      "explanationEn": "Both are true, and saving reprocessing energy directly explains why Reuse beats Recycle."
+    },
+    {
+      "id": "bio10-ch6-m19",
+      "type": "assertion_reason",
+      "year": "Board Pattern",
+      "difficulty": "hard",
+      "question": "अभिकथन (A): कोयला और पेट्रोलियम नवीकरणीय ऊर्जा संसाधन हैं। कारण (R): इनके दहन से CO₂, SO₂ और NO₂ जैसी गैसें निकलती हैं जो पर्यावरण को प्रदूषित करती हैं।",
+      "questionEn": "Assertion (A): Coal and petroleum are renewable energy sources. Reason (R): Burning them releases CO₂, SO₂, and NO₂ gases that contribute to pollution and global warming.",
+      "assertion": "कोयला और पेट्रोलियम नवीकरणीय ऊर्जा संसाधन हैं।",
+      "assertionEn": "Coal and petroleum are renewable energy sources.",
+      "reason": "इनके दहन से CO₂, SO₂ और NO₂ जैसी गैसें निकलती हैं जो पर्यावरण को प्रदूषित करती हैं।",
+      "reasonEn": "Burning them releases CO₂, SO₂, and NO₂ gases that contribute to pollution and global warming.",
+      "options": [
+        "A और R दोनों सत्य हैं तथा R, A की सही व्याख्या करता है",
+        "A और R दोनों सत्य हैं पर R, A की सही व्याख्या नहीं है",
+        "A सत्य है पर R असत्य है",
+        "A असत्य है पर R सत्य है"
+      ],
+      "optionsEn": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is not the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "correctIndex": 3,
+      "explanation": "A असत्य है क्योंकि कोयला व पेट्रोलियम अनवीकरणीय (सीमित) जीवाश्म ईंधन हैं; R सत्य है।",
+      "explanationEn": "A is false because coal and petroleum are non-renewable fossil fuels; R is true."
+    },
+    {
+      "id": "bio10-ch6-m20",
+      "year": "Board Pattern",
+      "difficulty": "hard",
+      "question": "गलत जोड़ा पहचानिए (राज्य : पारंपरिक जल संग्रहण संरचना):",
+      "questionEn": "Identify the INCORRECT pair (State : Traditional water harvesting system):",
+      "options": [
+        "राजस्थान : खादीन",
+        "बिहार : आहर एवं पाइन",
+        "महाराष्ट्र : बंधारस एवं ताल",
+        "हिमाचल प्रदेश : एरिस"
+      ],
+      "optionsEn": [
+        "Rajasthan : Khadin",
+        "Bihar : Ahars and Pynes",
+        "Maharashtra : Bandharas and Tals",
+        "Himachal Pradesh : Eris"
+      ],
+      "correctIndex": 3,
+      "explanation": "'एरिस' तमिलनाडु में पाई जाती हैं, जबकि हिमाचल प्रदेश की प्रणाली 'कुल्ह' है।",
+      "explanationEn": "Eris belong to Tamil Nadu; Himachal Pradesh uses Kulhs."
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "bio10-ch6-s01",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "पुनः उपयोग (Reuse) पुनर्चक्रण (Recycle) से बेहतर क्यों माना जाता है?",
+      "questionEn": "Why is 'Reuse' better than 'Recycle'?",
+      "answerPoints": [
+        "पुनर्चक्रण में बेकार वस्तुओं को गलाकर या प्रोसेस करके नया बनाने हेतु अतिरिक्त ऊर्जा व जल खर्च होता है।",
+        "पुनः उपयोग में बिना किसी अतिरिक्त ऊर्जा व्यय के उसी वस्तु का बार-बार उपयोग किया जाता है।"
+      ],
+      "answerPointsEn": [
+        "Recycling consumes additional energy and resources to reprocess waste into new goods.",
+        "Reuse repeatedly uses the same item with zero extra processing energy."
+      ]
+    },
+    {
+      "id": "bio10-ch6-s02",
+      "year": "NCERT",
+      "marks": 2,
+      "question": "पर्यावरण मित्र बनने के लिए आप अपनी आदतों में कौन-से दो परिवर्तन लाएँगे?",
+      "questionEn": "Suggest two changes you would make in your habits to become more eco-friendly.",
+      "answerPoints": [
+        "अनावश्यक लाइट, पंखे बंद करना और टपकते नलों की तुरंत मरम्मत कराना (Reduce)।",
+        "प्लास्टिक थैलों की जगह कपड़े/जूट के थैले उपयोग करना और कचरा अलग-अलग रखना।"
+      ],
+      "answerPointsEn": [
+        "Switching off unused lights/fans and fixing leaking taps promptly.",
+        "Using cloth/jute bags instead of single-use plastics and segregating waste at source."
+      ]
+    },
+    {
+      "id": "bio10-ch6-s03",
+      "year": "Board Pattern",
+      "marks": 2,
+      "question": "संपोषित विकास (Sustainable Development) से आप क्या समझते हैं?",
+      "questionEn": "What is meant by sustainable development?",
+      "answerPoints": [
+        "संसाधनों का ऐसा संतुलित और विवेकपूर्ण उपयोग जिससे वर्तमान मानव आवश्यकताएँ पूरी हों।",
+        "साथ ही भावी पीढ़ियों के लिए भी पर्यावरण व संसाधन सुरक्षित व उपलब्ध बने रहें।"
+      ],
+      "answerPointsEn": [
+        "Balanced management of natural resources to meet present human needs.",
+        "Simultaneously preserving the environment and resources for future generations."
+      ]
+    },
+    {
+      "id": "bio10-ch6-s04",
+      "year": "Board Pattern",
+      "marks": 2,
+      "question": "कोलिफॉर्म जीवाणु क्या हैं? गंगा जल में इनकी उपस्थिति क्या दर्शाती है?",
+      "questionEn": "What are coliform bacteria? What does their presence in river water indicate?",
+      "answerPoints": [
+        "कोलिफॉर्म मानव आँत में पाए जाने वाले जीवाणुओं का एक समूह है।",
+        "नदी के जल में इनकी उपस्थिति रोगजनक सूक्ष्मजीवों और मानव मल द्वारा प्रदूषण की पुष्टि करती है।"
+      ],
+      "answerPointsEn": [
+        "Coliform is a group of bacteria commonly found in human intestines.",
+        "Their presence in water signals contamination by sewage and disease-causing microbes."
+      ]
+    },
+    {
+      "id": "bio10-ch6-s05",
+      "year": "Board Pattern",
+      "marks": 2,
+      "question": "अमृता देवी बिश्नोई राष्ट्रीय पुरस्कार किस क्षेत्र में और क्यों दिया जाता है?",
+      "questionEn": "Why is the Amrita Devi Bishnoi National Award instituted?",
+      "answerPoints": [
+        "यह पुरस्कार भारत सरकार द्वारा वन्यजीव संरक्षण के क्षेत्र में उत्कृष्ट योगदान के लिए दिया जाता है।",
+        "1731 में राजस्थान में खेजड़ी वृक्षों हेतु 363 लोगों के साथ बलिदान देने वाली अमृता देवी की स्मृति में यह स्थापित है।"
+      ],
+      "answerPointsEn": [
+        "Instituted by the Government of India to honour outstanding work in wildlife conservation.",
+        "Commemorates Amrita Devi Bishnoi and 362 others who sacrificed their lives in 1731 protecting Khejri trees."
+      ]
+    },
+    {
+      "id": "bio10-ch6-s06",
+      "year": "Board Pattern",
+      "marks": 2,
+      "question": "भूमिगत जल के रूप में वर्षा जल संरक्षण के कोई दो लाभ लिखिए।",
+      "questionEn": "State two advantages of harvesting rainwater as groundwater.",
+      "answerPoints": [
+        "यह वाष्पित नहीं होता और मच्छरों के प्रजनन का स्थान नहीं बनता।",
+        "यह आस-पास के कुओं को पुनर्भरण करता है और बड़े क्षेत्र में वनस्पति को नमी देता है।"
+      ],
+      "answerPointsEn": [
+        "It does not evaporate and does not provide breeding grounds for mosquitoes.",
+        "It recharges wells and provides moisture to vegetation over a wide area."
+      ]
+    },
+    {
+      "id": "bio10-ch6-s07",
+      "year": "Board Pattern",
+      "marks": 2,
+      "question": "कोयला एवं पेट्रोलियम के सीमित उपयोग के दो पर्यावरण लाभ लिखिए।",
+      "questionEn": "Write two environmental benefits of reducing the use of coal and petroleum.",
+      "answerPoints": [
+        "CO₂ उत्सर्जन घटता है जिससे ग्रीनहाउस प्रभाव व ग्लोबल वार्मिंग नियंत्रित रहती है।",
+        "SO₂ और NO₂ कम होने से वायु प्रदूषण और अम्ल वर्षा में कमी आती है।"
+      ],
+      "answerPointsEn": [
+        "Lower CO₂ emissions curb the greenhouse effect and global warming.",
+        "Reduced SO₂ and NO₂ emissions decrease air pollution and acid rain."
+      ]
+    },
+    {
+      "id": "bio10-ch6-s08",
+      "year": "Board Pattern",
+      "marks": 2,
+      "question": "बिहार, राजस्थान, महाराष्ट्र और हिमाचल प्रदेश की एक-एक पारंपरिक जल संग्रहण प्रणाली का नाम लिखिए।",
+      "questionEn": "Name one traditional water harvesting system each of Bihar, Rajasthan, Maharashtra, and Himachal Pradesh.",
+      "answerPoints": [
+        "बिहार — आहर एवं पाइन; राजस्थान — खादीन/नाड़ी।",
+        "महाराष्ट्र — बंधारस एवं ताल; हिमाचल प्रदेश — कुल्ह।"
+      ],
+      "answerPointsEn": [
+        "Bihar — Ahars & Pynes; Rajasthan — Khadins/Nadis.",
+        "Maharashtra — Bandharas & Tals; Himachal Pradesh — Kulhs."
+      ]
+    },
+    {
+      "id": "bio10-ch6-s09",
+      "year": "Board Pattern",
+      "marks": 2,
+      "question": "हमें वन और वन्यजीवों का संरक्षण क्यों करना चाहिए? दो कारण लिखिए।",
+      "questionEn": "Why should we conserve forests and wildlife? Give two reasons.",
+      "answerPoints": [
+        "वन जैव विविधता के तप्त स्थल हैं; जैव विविधता नष्ट होने से पारिस्थितिक संतुलन बिगड़ता है।",
+        "वन हमें ऑक्सीजन, औषधियाँ, इमारती लकड़ी देते हैं तथा मृदा अपरदन रोकते हैं।"
+      ],
+      "answerPointsEn": [
+        "Forests are biodiversity hotspots whose loss disrupts ecological stability.",
+        "They supply oxygen, medicines, and timber while preventing soil erosion."
+      ]
+    },
+    {
+      "id": "bio10-ch6-s10",
+      "year": "Board Pattern",
+      "marks": 2,
+      "question": "5 R's के पाँचों शब्दों के नाम लिखिए।",
+      "questionEn": "List the five R's of environmental conservation.",
+      "answerPoints": [
+        "1. Refuse (इनकार), 2. Reduce (कम उपयोग), 3. Reuse (पुनः उपयोग)।",
+        "4. Repurpose (पुनः प्रयोजन), 5. Recycle (पुनर्चक्रण)।"
+      ],
+      "answerPointsEn": [
+        "1. Refuse, 2. Reduce, 3. Reuse.",
+        "4. Repurpose, 5. Recycle."
+      ]
+    },
+    {
+      "id": "bio10-ch6-s11",
+      "year": "NCERT",
+      "marks": 3,
+      "question": "वनों के प्रमुख चार दावेदार (Stakeholders) कौन हैं? प्रत्येक की वन पर निर्भरता संक्षेप में लिखिए।",
+      "questionEn": "Who are the four main stakeholders in forests? Briefly explain the role of each.",
+      "answerPoints": [
+        "1. स्थानीय लोग: ईंधन, चारा, बाँस, फल व औषधियों के लिए वनों पर आश्रित (संपोषित उपयोगकर्ता)।",
+        "2. वन विभाग: सरकारी स्वामित्व व नियंत्रण, व्यावसायिक राजस्व हेतु अक्सर एकल वृक्षारोपण किया।",
+        "3. उद्योगपति: कच्चे माल (कागज, तेंदूपत्ता, लकड़ी) हेतु वनों का दोहन; एक वन कटने पर अन्यत्र चले जाते हैं।",
+        "4. वन्यजीव व प्रकृति प्रेमी: वनों के संरक्षण और जैव विविधता की रक्षा चाहते हैं।"
+      ],
+      "answerPointsEn": [
+        "1. Local residents: Depend sustainably on forests for firewood, fodder, bamboo, and medicines.",
+        "2. Forest Department: Controls land and revenue; often promoted monoculture plantations.",
+        "3. Industrialists: Extract raw material (timber, tendu leaves) with little stake in long-term sustainability.",
+        "4. Wildlife/nature enthusiasts: Advocate pure conservation and biodiversity protection."
+      ]
+    },
+    {
+      "id": "bio10-ch6-s12",
+      "year": "NCERT",
+      "marks": 3,
+      "question": "बड़े बाँधों के निर्माण से जुड़ी तीन मुख्य समस्याओं का वर्णन कीजिए।",
+      "questionEn": "Explain the three major problems associated with constructing large dams.",
+      "answerPoints": [
+        "1. सामाजिक समस्याएँ: बड़ी संख्या में किसान और आदिवासी विस्थापित होते हैं जिन्हें अक्सर पर्याप्त मुआवजा व पुनर्वास नहीं मिलता।",
+        "2. आर्थिक समस्याएँ: अत्यधिक सार्वजनिक धन खर्च होता है जबकि उस अनुपात में वास्तविक लाभ नहीं मिलता।",
+        "3. पर्यावरणीय समस्याएँ: बड़े पैमाने पर वनों का विनाश होता है और जैव विविधता की अपूरणीय हानि होती है।"
+      ],
+      "answerPointsEn": [
+        "1. Social problems: Displacement of large peasant and tribal populations without adequate rehabilitation.",
+        "2. Economic problems: Massive public expenditure without proportionate guaranteed returns.",
+        "3. Environmental problems: Widespread deforestation and severe loss of biodiversity."
+      ]
+    },
+    {
+      "id": "bio10-ch6-s13",
+      "year": "NCERT",
+      "marks": 3,
+      "question": "कोयला तथा पेट्रोलियम के संरक्षण के लिए आप व्यक्तिगत स्तर पर क्या तीन उपाय कर सकते हैं?",
+      "questionEn": "Suggest three personal measures to conserve coal and petroleum.",
+      "answerPoints": [
+        "1. निजी कार/बाइक के बजाय बस, ट्रेन, साइकिल या पैदल यात्रा करना तथा रेड लाइट पर इंजन बंद रखना।",
+        "2. घरों में साधारण बल्ब की जगह LED बल्ब लगाना और अनावश्यक बिजली उपकरण बंद करना।",
+        "3. सर्दियों में हीटर चलाने के बजाय एक अतिरिक्त स्वेटर पहनना व सौर ऊर्जा उपकरणों को अपनाना।"
+      ],
+      "answerPointsEn": [
+        "1. Use public transport, cycling, or walking instead of private vehicles; switch off engines at red lights.",
+        "2. Replace regular bulbs with energy-efficient LEDs and turn off unused appliances.",
+        "3. Wear an extra sweater instead of using room heaters and adopt solar alternatives."
+      ]
+    },
+    {
+      "id": "bio10-ch6-s14",
+      "year": "Board Pattern",
+      "marks": 3,
+      "question": "चिपको आंदोलन पर एक संक्षिप्त टिप्पणी लिखिए — कब, कहाँ और क्यों हुआ?",
+      "questionEn": "Write a short note on the Chipko Movement — when, where, and why it happened.",
+      "answerPoints": [
+        "1. समय व स्थान: 1970 के दशक के प्रारंभ में उत्तराखंड (गढ़वाल) के रेनी गाँव में।",
+        "2. कारण: वन विभाग द्वारा स्थानीय लोगों की अनुमति के बिना एक ठेकेदार को पेड़ों की कटाई का अधिकार देने के विरोध में।",
+        "3. परिणाम: ग्रामीण महिलाओं ने पेड़ों से चिपककर कटाई रोकी — यह आंदोलन पूरे देश में वन संरक्षण का प्रतीक बना।"
+      ],
+      "answerPointsEn": [
+        "1. When & where: Early 1970s in Reni village, Garhwal (Uttarakhand).",
+        "2. Cause: Protest against a contractor authorised to fell forest trees against villagers' wishes.",
+        "3. Impact: Village women hugged trees to halt logging, inspiring nationwide forest conservation."
+      ]
+    },
+    {
+      "id": "bio10-ch6-s15",
+      "year": "Board Pattern",
+      "marks": 3,
+      "question": "अराबाड़ी साल वन (पश्चिम बंगाल) का उदाहरण जन-भागीदारी की सफलता कैसे दर्शाता है?",
+      "questionEn": "How does the Arabari sal forest example show the success of people's participation in conservation?",
+      "answerPoints": [
+        "1. 1972 में मिदनापुर के अराबाड़ी वन क्षेत्र के 1,272 हेक्टेयर बंजर साल वन को बचाने हेतु A.K. बनर्जी ने स्थानीय लोगों का सहयोग लिया।",
+        "2. ग्रामीणों को वन संरक्षण में रोजगार और अंतिम उपज में 25% लाभ तथा ईंधन व चारे की अनुमति दी गई।",
+        "3. परिणाम: 1983 तक यह वन पुनः हरा-भरा होकर करोड़ों रुपये की संपत्ति में बदल गया।"
+      ],
+      "answerPointsEn": [
+        "1. In 1972, A.K. Banerjee involved villagers to protect 1,272 hectares of degraded sal forest in Arabari.",
+        "2. In return, villagers received employment, firewood/fodder access, and 25% of the final timber harvest.",
+        "3. By 1983, the forest completely regenerated into a thriving ecological and economic asset."
+      ]
+    },
+    {
+      "id": "bio10-ch6-s16",
+      "year": "Board Pattern",
+      "marks": 3,
+      "question": "प्राकृतिक संसाधनों के समान (न्यायोचित) वितरण की आवश्यकता क्यों है? इसके विरुद्ध कार्य करने वाली दो शक्तियाँ बताइए।",
+      "questionEn": "Why is equitable distribution of natural resources needed? Name two forces working against it.",
+      "answerPoints": [
+        "1. आवश्यकता: अमीर और गरीब सभी को पृथ्वी के सीमित संसाधनों से समान लाभ मिल सके तथा समाज में स्थिरता बनी रहे।",
+        "2. बाधक शक्तियाँ: (i) बड़े उद्योगपतियों व शक्तिशाली वर्ग का अल्पकालिक लाभ हेतु अति-दोहन; (ii) भ्रष्टाचार एवं अपर्याप्त स्थानीय भागीदारी।"
+      ],
+      "answerPointsEn": [
+        "1. Need: Ensures both rich and poor benefit fairly from Earth's limited resources.",
+        "2. Opposing forces: (i) Short-term profit-driven exploitation by powerful groups; (ii) corruption and exclusion of local communities."
+      ]
+    },
+    {
+      "id": "bio10-ch6-s17",
+      "year": "Board Pattern",
+      "marks": 3,
+      "question": "गंगा जल के प्रदूषण के तीन मुख्य कारण और जाँच के दो सूचक लिखिए।",
+      "questionEn": "State three main causes of Ganga river pollution and two indicators used to assess water quality.",
+      "answerPoints": [
+        "1. मुख्य कारण: अनुपचारित घरेलू मल (सीवेज), औद्योगिक रासायनिक अपशिष्ट, तथा नदी किनारे अधजली लाशें/पूजा सामग्री का विसर्जन।",
+        "2. जाँच सूचक: (i) यूनिवर्सल इंडिकेटर से pH मान; (ii) कोलिफॉर्म जीवाणु की संख्या।"
+      ],
+      "answerPointsEn": [
+        "1. Causes: Untreated sewage, toxic industrial effluents, and religious/cremation wastes dumped into the river.",
+        "2. Indicators: (i) pH level using universal indicator; (ii) coliform bacteria count."
+      ]
+    },
+    {
+      "id": "bio10-ch6-s18",
+      "year": "Board Pattern",
+      "marks": 3,
+      "question": "जैव विविधता संरक्षण के क्षेत्र में पारंपरिक 'पवित्र उपवन' और एकल वृक्षारोपण में क्या अंतर है?",
+      "questionEn": "Contrast traditional mixed-forest conservation with monoculture plantations.",
+      "answerPoints": [
+        "1. मिश्रित/पारंपरिक वन: अनेक प्रकार के पेड़-पौधे, पक्षी व जंतु एक साथ संतुलन में रहते हैं (उच्च जैव विविधता)।",
+        "2. एकल वृक्षारोपण (Monoculture): केवल एक व्यावसायिक वृक्ष (पाइन/सागौन) उगाने से जैव विविधता व वन्यजीव घटते हैं।",
+        "3. स्थानीय लाभ: मिश्रित वन ग्रामीणों को ईंधन, चारा व औषधियाँ देते हैं जबकि एकल वन केवल उद्योगों के काम आते हैं।"
+      ],
+      "answerPointsEn": [
+        "1. Mixed forests sustain diverse plants, birds, and wildlife (high biodiversity).",
+        "2. Monoculture plantations grow one commercial species (pine/teak), sharply reducing biodiversity.",
+        "3. Mixed forests support rural livelihoods; monocultures mainly serve industrial timber demand."
+      ]
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "bio10-ch6-l01",
+      "year": "Board Pattern",
+      "marks": 5,
+      "question": "प्राकृतिक संसाधनों के संपोषित प्रबंधन हेतु 5 R's सिद्धांत का उदाहरण सहित विस्तृत वर्णन कीजिए तथा स्पष्ट कीजिए कि पुनः उपयोग (Reuse) पुनर्चक्रण (Recycle) से क्यों श्रेष्ठ है।",
+      "questionEn": "Explain the 5 R's principle for sustainable management of natural resources with examples, and justify why Reuse is better than Recycle.",
+      "answerPoints": [
+        "1. Refuse (इनकार): अनावश्यक एकल-उपयोग प्लास्टिक थैलों व वस्तुओं को लेने से मना करना।",
+        "2. Reduce (कम उपयोग): बिजली, जल और ईंधन की बचत (पंखे बंद करना, टपकते नल ठीक करना)।",
+        "3. Reuse (पुनः उपयोग): जैम की शीशियाँ, काँच की बोतलें व लिफाफे बार-बार उपयोग करना।",
+        "4. Repurpose (पुनः प्रयोजन): टूटी/बेकार वस्तु को नए काम में लगाना (चटके कप को गमला बनाना)।",
+        "5. Recycle (पुनर्चक्रण): प्लास्टिक, कागज, धातु व काँच की रीसाइक्लिंग। Reuse बेहतर है क्योंकि इसमें पुनर्चक्रण की तरह अतिरिक्त ऊर्जा खर्च नहीं होती।"
+      ],
+      "answerPointsEn": [
+        "1. Refuse: Decline single-use plastics and unneeded items.",
+        "2. Reduce: Cut waste of electricity, water, and fossil fuels.",
+        "3. Reuse: Use bottles, jars, and envelopes repeatedly.",
+        "4. Repurpose: Adapt broken items to a different useful role (cracked cup as planter).",
+        "5. Recycle: Process scrap plastic, paper, glass, and metals. Reuse beats Recycle because it spends zero reprocessing energy."
+      ]
+    },
+    {
+      "id": "bio10-ch6-l02",
+      "year": "Board Pattern",
+      "marks": 5,
+      "question": "वन एवं वन्यजीव संरक्षण में जन-भागीदारी की भूमिका को चिपको आंदोलन, अमृता देवी बिश्नोई तथा अराबाड़ी साल वन के उदाहरणों सहित समझाइए।",
+      "questionEn": "Explain the role of people's participation in forest conservation using the Chipko Movement, Amrita Devi Bishnoi, and Arabari sal forest examples.",
+      "answerPoints": [
+        "1. अमृता देवी बिश्नोई (1731): राजस्थान के खेजराली में खेजड़ी वृक्षों को बचाने हेतु अमृता देवी सहित 363 लोगों ने बलिदान दिया।",
+        "2. चिपको आंदोलन (1970 का दशक): उत्तराखंड (गढ़वाल) के रेनी गाँव में महिलाओं ने पेड़ों से लिपटकर ठेकेदार की कटाई रोकी।",
+        "3. अराबाड़ी साल वन (1972): पश्चिम बंगाल में A.K. बनर्जी ने ग्रामीणों को रोजगार व अंतिम उपज में 25% हिस्सा देकर 1,272 हेक्टेयर वन को पुनः जीवित किया।",
+        "4. प्रमुख सीख: केवल सरकारी कानून पर्याप्त नहीं; स्थानीय लोगों की भागीदारी व सम्मानजनक आजीविका के बिना वन संरक्षण असंभव है।",
+        "5. परिणाम: जैव विविधता, जल स्रोत और स्थानीय अर्थव्यवस्था तीनों सुरक्षित रहते हैं।"
+      ],
+      "answerPointsEn": [
+        "1. Amrita Devi Bishnoi (1731): 363 lives sacrificed in Rajasthan protecting Khejri trees.",
+        "2. Chipko Movement (1970s): Reni village women in Garhwal hugged trees to stop logging contractors.",
+        "3. Arabari sal forest (1972): A.K. Banerjee partnered with villagers (jobs + 25% share) to restore 1,272 hectares.",
+        "4. Key lesson: Top-down laws alone fail without active local participation and fair benefit-sharing.",
+        "5. Outcome: Both biodiversity and rural livelihoods thrive together."
+      ]
+    },
+    {
+      "id": "bio10-ch6-l03",
+      "year": "Board Pattern",
+      "marks": 5,
+      "question": "जल संग्रहण (Water Harvesting) क्या है? बड़े बाँधों के लाभ व तीन हानियाँ लिखिए तथा भारत की किन्हीं चार पारंपरिक जल संग्रहण प्रणालियों के राज्य-वार नाम बताइए।",
+      "questionEn": "What is water harvesting? State benefits and three drawbacks of large dams, and name four traditional water harvesting systems in India.",
+      "answerPoints": [
+        "1. जल संग्रहण: वर्षा जल को रोककर भूमिगत जल स्तर बढ़ाने और स्थानीय सिंचाई/पेयजल की व्यवस्था करने की टिकाऊ तकनीक।",
+        "2. बड़े बाँधों के लाभ: व्यापक सिंचाई नहरें, जल विद्युत उत्पादन और शहरी पेयजल आपूर्ति।",
+        "3. तीन समस्याएँ: सामाजिक (विस्थापन), आर्थिक (अत्यधिक खर्च), पर्यावरणीय (वनों का विनाश व जैव विविधता हानि)।",
+        "4. भूमिगत जल के लाभ: वाष्पीकरण नहीं, मच्छर नहीं, कुओं का पुनर्भरण।",
+        "5. चार पारंपरिक प्रणालियाँ: आहर एवं पाइन (बिहार), खादीन व नाड़ी (राजस्थान), बंधारस व ताल (महाराष्ट्र), कुल्ह (हिमाचल प्रदेश)।"
+      ],
+      "answerPointsEn": [
+        "1. Water harvesting: Capturing rainwater locally to recharge groundwater and meet dry-season demand.",
+        "2. Large dam benefits: Irrigation canals, hydroelectricity, and piped drinking water.",
+        "3. Three major problems: Social (displacement), economic (high cost), and environmental (deforestation).",
+        "4. Groundwater advantages: No evaporation, no mosquito breeding, recharges wells.",
+        "5. Four traditional systems: Ahars & Pynes (Bihar), Khadins (Rajasthan), Bandharas (Maharashtra), Kulhs (Himachal Pradesh)."
+      ]
+    },
+    {
+      "id": "bio10-ch6-l04",
+      "year": "Board Pattern",
+      "marks": 5,
+      "question": "कोयला और पेट्रोलियम को अनवीकरणीय संसाधन क्यों कहा जाता है? इनके अत्यधिक दहन से होने वाले पर्यावरणीय खतरों एवं संरक्षण के पाँच व्यावहारिक उपाय लिखिए।",
+      "questionEn": "Why are coal and petroleum called non-renewable resources? Describe the hazards of burning them and five practical conservation measures.",
+      "answerPoints": [
+        "1. अनवीकरणीय कारण: ये करोड़ों वर्ष पूर्व मृत जैव अवशेषों से बने हैं और सीमित भंडार तेजी से समाप्त हो रहे हैं।",
+        "2. पर्यावरणीय खतरे: CO₂ से ग्लोबल वार्मिंग, SO₂ व NO₂ से अम्ल वर्षा, तथा अपूर्ण दहन से विषैली CO (कार्बन मोनोऑक्साइड) गैस।",
+        "3. परिवहन उपाय: निजी वाहनों की जगह सार्वजनिक परिवहन, साइकिल व कार-पूलिंग अपनाना; सिग्नल पर इंजन बंद करना।",
+        "4. घरेलू ऊर्जा बचत: LED बल्ब, सौर ऊर्जा, सीढ़ियों का प्रयोग व सर्दियों में हीटर की जगह अतिरिक्त स्वेटर।",
+        "5. निष्कर्ष: स्वच्छ व नवीकरणीय ऊर्जा (सौर/पवन) की ओर बढ़ना ही स्थायी समाधान है।"
+      ],
+      "answerPointsEn": [
+        "1. Non-renewable nature: Formed over millions of years from ancient biomass; finite reserves are exhausting rapidly.",
+        "2. Hazards: CO₂ drives global warming, SO₂/NO₂ cause acid rain, and incomplete burning produces toxic CO.",
+        "3. Transport measures: Use public transit, cycling, or carpooling; switch off engines at traffic lights.",
+        "4. Household savings: Switch to LEDs, stairs over lifts, extra sweaters over heaters, and solar devices.",
+        "5. Long-term solution: Transition toward clean renewable energy (solar, wind)."
+      ]
+    },
+    {
+      "id": "bio10-ch6-l05",
+      "year": "Board Pattern",
+      "marks": 5,
+      "question": "वनों के चार दावेदारों (Stakeholders) की भूमिका की तुलना कीजिए और स्पष्ट कीजिए कि स्थानीय पारंपरिक ज्ञान एवं संपोषित वन प्रबंधन आज की आवश्यकता क्यों है।",
+      "questionEn": "Compare the roles of the four stakeholders in forests and explain why sustainable, participatory forest management is essential today.",
+      "answerPoints": [
+        "1. स्थानीय निवासी: ईंधन, चारा, बाँस व औषधि हेतु वनों से संतुलित रूप से जुड़े रहते हैं और वनों की रक्षा में प्रत्यक्ष रुचि रखते हैं।",
+        "2. वन विभाग: स्वामित्व व प्रशासन; राजस्व हेतु एकल वृक्षारोपण (पाइन/सागौन) अपनाया जिससे जैव विविधता घटी।",
+        "3. उद्योगपति: केवल कच्चे माल व मुनाफे के लिए दोहन; एक वन समाप्त होने पर दूसरे में चले जाते हैं।",
+        "4. वन्यजीव व प्रकृति प्रेमी: वन्यजीवों व मूल पारितंत्र को अक्षुण्ण रखने पर बल देते हैं।",
+        "5. संपोषित प्रबंधन की आवश्यकता: अराबाड़ी साल वन जैसे मॉडल दिखाते हैं कि स्थानीय सहभागिता से वन संरक्षण, रोजगार और जैव विविधता तीनों एक साथ फलते-फूलते हैं।"
+      ],
+      "answerPointsEn": [
+        "1. Local residents: Rely directly and sustainably on firewood, fodder, bamboo, and forest produce.",
+        "2. Forest Department: Administrative control; revenue-driven monocultures lowered biodiversity.",
+        "3. Industrialists: Extract raw timber for profit and move on once an area is depleted.",
+        "4. Wildlife enthusiasts: Champion preservation of species and natural ecosystems.",
+        "5. Why participatory management works: As Arabari proved, sharing benefits with locals simultaneously revives forests, biodiversity, and rural incomes."
+      ]
+    }
+  ]
+}

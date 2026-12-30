@@ -1,0 +1,81 @@
+name: Android PR Checks (Unit Tests & Lint)
+
+on:
+  push:
+    branches:
+      - php-sync
+      - main
+    paths:
+      - 'apps/android/**'
+      - 'apps/portal/**'
+      - 'scripts/verify-android-local.sh'
+      - '.github/workflows/android-checks.yml'
+  pull_request:
+    branches:
+      - main
+    paths:
+      - 'apps/android/**'
+      - 'apps/portal/**'
+      - 'scripts/verify-android-local.sh'
+      - '.github/workflows/android-checks.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  android_debug_checks:
+    name: Gradle Unit Tests & Debug Lint
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Java 17 (Temurin)
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '17'
+
+      - name: Set up Android SDK
+        uses: android-actions/setup-android@v3
+        with:
+          packages: platform-tools build-tools;35.0.0 platforms;android-35
+
+      - name: Accept Android SDK Licenses
+        run: yes | sdkmanager --licenses || true
+
+      - name: Set up Gradle 8.13
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.13'
+
+      - name: Ensure Gradle Wrapper
+        working-directory: apps/android
+        run: |
+          if [ ! -f gradle/wrapper/gradle-wrapper.jar ]; then
+            gradle wrapper --gradle-version 8.13 --distribution-type bin --validate-url --no-daemon
+          fi
+          chmod +x gradlew
+
+      - name: Run JVM unit tests & debug lint (no signing secrets required)
+        working-directory: apps/android
+        run: ./gradlew testDebugUnitTest lintDebug --no-daemon --stacktrace
+
+      - name: Upload Unit Test Report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: android-pr-unit-test-report
+          path: apps/android/app/build/reports/tests/testDebugUnitTest/
+          if-no-files-found: ignore
+          retention-days: 14
+
+      - name: Upload Debug Lint Report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: android-pr-lint-debug-report
+          path: apps/android/app/build/reports/lint-results-debug.*
+          if-no-files-found: ignore
+          retention-days: 14

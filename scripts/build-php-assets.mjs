@@ -32,6 +32,7 @@ function assembleModules(subDir, outFile, { wrapIife = false } = {}) {
 
 assembleModules('core', 'core.js', { wrapIife: false });
 assembleModules('admin', 'admin.js', { wrapIife: true });
+assembleModules('features', 'features.js', { wrapIife: true });
 
 const jsFiles = readdirSync(jsDir).filter((f) => f.endsWith('.js')).sort();
 for (const file of jsFiles) {

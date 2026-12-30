@@ -30,7 +30,7 @@ for (const [index, [label, args]] of steps.entries()) {
 const phpJsDir = path.join(ROOT, 'apps', 'php', 'public', 'assets', 'js');
 if (fs.existsSync(phpJsDir)) {
   const jsTargets = [];
-  for (const sub of ['', 'core', 'admin', 'dist']) {
+  for (const sub of ['', 'core', 'admin', 'features', 'dist']) {
     const dir = sub ? path.join(phpJsDir, sub) : phpJsDir;
     if (!fs.existsSync(dir)) continue;
     for (const f of fs.readdirSync(dir).filter((n) => n.endsWith('.js')).sort()) {

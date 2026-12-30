@@ -52,13 +52,13 @@ jobs:
 
       - name: PHP JS syntax check & dist parity
         run: |
-          for f in apps/php/public/assets/js/*.js apps/php/public/assets/js/core/*.js apps/php/public/assets/js/admin/*.js; do
+          for f in apps/php/public/assets/js/*.js apps/php/public/assets/js/core/*.js apps/php/public/assets/js/admin/*.js apps/php/public/assets/js/features/*.js; do
             node --check "$f"
           done
           npm run build:php
-          if ! git diff --exit-code -- apps/php/public/assets/js/core.js apps/php/public/assets/js/admin.js apps/php/public/assets/js/dist apps/php/public/assets/css/dist; then
+          if ! git diff --exit-code -- apps/php/public/assets/js/core.js apps/php/public/assets/js/admin.js apps/php/public/assets/js/features.js apps/php/public/assets/js/dist apps/php/public/assets/css/dist; then
             echo "::error::apps/php built/dist assets are stale. Run 'npm run build:php' and commit the updated files."
-            git diff --stat -- apps/php/public/assets/js/core.js apps/php/public/assets/js/admin.js apps/php/public/assets/js/dist apps/php/public/assets/css/dist
+            git diff --stat -- apps/php/public/assets/js/core.js apps/php/public/assets/js/admin.js apps/php/public/assets/js/features.js apps/php/public/assets/js/dist apps/php/public/assets/css/dist
             exit 1
           fi
 

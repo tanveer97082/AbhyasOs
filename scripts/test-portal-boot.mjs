@@ -98,6 +98,7 @@ for (const mode of ['dashboard', 'revision', 'tests', 'notices', 'notices-sync-f
   };
 
   const ls = new Map();
+  ls.set('bseb_onboarding_done', '1'); // existing user: setup wizard must not block dashboard
   const runtimeErrors = [];
   const roleChromeCalls = [];
   let savedAnalyticsCallCount = 0;

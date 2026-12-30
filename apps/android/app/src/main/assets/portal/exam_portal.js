@@ -11772,10 +11772,34 @@
     const portalOnboardingOpen = (function() {
       if (MODE !== "dashboard") return false;
       try {
-        if (window.AndroidBridge && window.AndroidBridge.isOnboardingDone) {
-          return !window.AndroidBridge.isOnboardingDone();
+        const bridgeDone = !!(window.AndroidBridge && window.AndroidBridge.isOnboardingDone && window.AndroidBridge.isOnboardingDone());
+        const localDone = localStorage.getItem("bseb_onboarding_done") === "1";
+        if (bridgeDone || localDone) return false;
+        let isExistingStudent = !!localStorage.getItem("bseb_onboarding_profile_v1");
+        if (!isExistingStudent && window.AndroidBridge && window.AndroidBridge.getStudentName) {
+          const savedName = String(window.AndroidBridge.getStudentName() || "").trim();
+          isExistingStudent = !!savedName && savedName.toLowerCase() !== "student";
         }
-        return localStorage.getItem("bseb_onboarding_done") !== "1";
+        if (!isExistingStudent) {
+          try {
+            const rawAnalytics = localStorage.getItem("bseb_notes_studio_analytics_v2");
+            const savedAnalytics = rawAnalytics ? JSON.parse(rawAnalytics) : null;
+            const completedRaw = localStorage.getItem("bseb_notes_studio_completed_chapters_v1");
+            isExistingStudent = !!(
+              (savedAnalytics && Array.isArray(savedAnalytics.history) && savedAnalytics.history.length > 0) ||
+              (completedRaw && completedRaw !== "{}" && completedRaw !== "[]")
+            );
+          } catch (_e2) {
+          }
+        }
+        if (isExistingStudent) {
+          try {
+            localStorage.setItem("bseb_onboarding_done", "1");
+          } catch (_e3) {
+          }
+          return false;
+        }
+        return true;
       } catch (_e) {
         return false;
       }
@@ -12017,6 +12041,8 @@
       portalGoogleAuth: { configured: false, signedIn: false, isAdmin: false, role: "student", uid: "", email: "", displayName: "", photoUrl: "" },
       portalGuestMode: initialPortalGuestMode,
       portalAuthModalOpen: false,
+      portalAuthGateAutoOpened: false,
+      portalAuthGateJustSignedIn: false,
       portalAuthMode: "signin",
       portalAuthStep: "welcome",
       portalAuthBusy: false,
@@ -12291,12 +12317,27 @@
       })(),
       studentDistrict: (function() {
         try {
-          if (window.AndroidBridge && window.AndroidBridge.getStudentIdentityJson) {
-            return JSON.parse(window.AndroidBridge.getStudentIdentityJson()).district || "Patna";
-          }
+          const savedProfile = JSON.parse(localStorage.getItem("bseb_onboarding_profile_v1") || "{}");
+          if (savedProfile && savedProfile.district) return String(savedProfile.district);
         } catch (_e) {
         }
-        return "Patna";
+        return "";
+      })(),
+      studentState: (function() {
+        try {
+          const savedProfile = JSON.parse(localStorage.getItem("bseb_onboarding_profile_v1") || "{}");
+          if (savedProfile && savedProfile.studentState) return String(savedProfile.studentState);
+        } catch (_e) {
+        }
+        return "";
+      })(),
+      comingSoonSubjects: (function() {
+        try {
+          const savedProfile = JSON.parse(localStorage.getItem("bseb_onboarding_profile_v1") || "{}");
+          if (savedProfile && Array.isArray(savedProfile.comingSoonSubjects)) return savedProfile.comingSoonSubjects.slice();
+        } catch (_e) {
+        }
+        return [];
       })(),
       studentAvatar: state.portalStudentAvatar,
       studyMedium: state.studyMedium === "en" ? "en" : "hi",
@@ -15290,6 +15331,7 @@ ${found}` : found;
       const gateLocked = isPortalAuthGateRequired();
       if (gateLocked) {
         state.portalAuthModalOpen = true;
+        state.portalAuthGateAutoOpened = true;
         if (bridge && typeof bridge.setPreLoginGateActive === "function") {
           try {
             bridge.setPreLoginGateActive(true);
@@ -15379,6 +15421,7 @@ ${found}` : found;
       state.portalLeaderboardOpen = false;
       state.portalXpModalOpen = false;
       state.portalAuthModalOpen = false;
+      state.portalAuthGateAutoOpened = false;
       state.portalInfoPagesOpen = false;
       state.portalUninstallModalOpen = false;
       state.portalViewAsMenuOpen = false;
@@ -15467,6 +15510,16 @@ ${found}` : found;
       window.addEventListener("keydown", function(ev) {
         if (ev.key !== "Escape") return;
         if (closeActivePortalOverlay()) ev.preventDefault();
+      });
+      window.addEventListener("popstate", function(ev) {
+        if (MODE !== "dashboard" || !state.portalOnboardingOpen) return;
+        const targetStep = ev.state && typeof ev.state.portalObStep === "number" ? ev.state.portalObStep : 1;
+        if (targetStep !== state.portalOnboardingStep) {
+          state.portalOnboardingStepDir = "prev";
+          state.portalOnboardingStep = targetStep;
+          state.portalObHistoryStep = targetStep;
+          if (typeof fn.renderDashboard === "function") fn.renderDashboard();
+        }
       });
       document.addEventListener("click", function(ev) {
         if (!state.portalViewAsMenuOpen) return;
@@ -16535,7 +16588,9 @@ ${found}` : found;
                 classLevel: state.portalOnboardingDraft.classLevel,
                 stream: state.portalOnboardingDraft.stream || "pcmb",
                 targetTrackId: state.portalOnboardingDraft.targetTrackId || "",
-                district: state.portalOnboardingDraft.studentDistrict || "Patna"
+                district: state.portalOnboardingDraft.studentDistrict || "",
+                studentState: state.portalOnboardingDraft.studentState || "",
+                comingSoonSubjects: state.portalOnboardingDraft.comingSoonSubjects || []
               }));
             } catch (_e) {
             }
@@ -16711,7 +16766,7 @@ ${found}` : found;
     ];
     function renderPortalAvatarSvg(avatarId) {
       const av = PORTAL_AVATARS.find((a) => a.id === avatarId) || PORTAL_AVATARS[0];
-      return `<svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="14" fill="${av.bg}"/>${av.svg}</svg>`;
+      return `<svg viewBox="0 0 48 48" width="52" height="52" aria-hidden="true" style="display:block;flex-shrink:0;"><rect width="48" height="48" rx="14" fill="${av.bg}"/>${av.svg}</svg>`;
     }
     function getPortalSubjectAccent(subjectId) {
       const map = { biology: "#059669", physics: "#0284C7", chemistry: "#7C3AED", mathematics: "#D97706", english: "#E11D48", hindi: "#EA580C", urdu: "#0D9488" };
@@ -16781,8 +16836,14 @@ ${found}` : found;
         if (window.AndroidBridge && typeof window.AndroidBridge.getGoogleAuthStateJson === "function") {
           const parsed = JSON.parse(window.AndroidBridge.getGoogleAuthStateJson() || "{}");
           if (parsed && typeof parsed.signedIn === "boolean") {
+            const prevSignedIn = !!(state.portalGoogleAuth && state.portalGoogleAuth.signedIn);
             state.portalGoogleAuth = parsed;
             if (parsed.signedIn) {
+              if (!prevSignedIn && state.portalAuthGateAutoOpened && state.portalAuthModalOpen) {
+                state.portalAuthModalOpen = false;
+                state.portalAuthGateAutoOpened = false;
+                state.portalAuthGateJustSignedIn = true;
+              }
               state.portalGuestMode = false;
               try {
                 localStorage.removeItem(state.PORTAL_GUEST_MODE_KEY);
@@ -18075,6 +18136,9 @@ ${found}` : found;
     };
     window.onNativeGoogleAuthResult = function(payloadJson) {
       const wasSignedIn = !!(state.portalGoogleAuth && state.portalGoogleAuth.signedIn);
+      const gateJustSignedIn = state.portalAuthGateJustSignedIn === true;
+      const gateAutoOpened = state.portalAuthGateAutoOpened === true;
+      state.portalAuthGateJustSignedIn = false;
       try {
         state.portalGoogleAuth = JSON.parse(String(payloadJson || "{}")) || state.portalGoogleAuth;
       } catch (e) {
@@ -18091,7 +18155,7 @@ ${found}` : found;
         if (state.portalGoogleAuth.consentAccepted === true) {
           state.portalGuardianConsentChecked = true;
         }
-        if (!wasSignedIn) {
+        if (!wasSignedIn || gateJustSignedIn || gateAutoOpened) {
           state.portalAuthModalOpen = false;
           const typedName = String(state.portalAuthNameVal || "").trim();
           state.portalAuthNameVal = "";
@@ -18106,6 +18170,7 @@ ${found}` : found;
           }
           triggerCloudVaultSync(true);
         }
+        state.portalAuthGateAutoOpened = false;
         if (state.portalGoogleAuth.phoneLinkStep === "code_sent") {
           state.portalPhoneLinkStage = "code";
           state.portalAuthNotice = fn.t("OTP bhej diya hai — SMS me code dalen.", "OTP भेज दिया है — SMS वाला कोड डालें।");
@@ -20858,6 +20923,7 @@ ${found}` : found;
             window.AndroidBridge.openSettings();
           } else if (act === "open-auth") {
             state.portalAuthModalOpen = true;
+            state.portalAuthGateAutoOpened = false;
             if (MODE === "dashboard") fn.renderDashboard();
           } else if (act === "open-focus" && window.AndroidBridge && window.AndroidBridge.openPhoneFocusSettings) {
             window.AndroidBridge.openPhoneFocusSettings();
@@ -21811,6 +21877,7 @@ ${found}` : found;
       if (btnPortalOpenAuth) btnPortalOpenAuth.onclick = function() {
         fn.closeAllPortalModals();
         state.portalAuthModalOpen = true;
+        state.portalAuthGateAutoOpened = false;
         state.portalAuthError = "";
         if (window.AndroidBridge && typeof window.AndroidBridge.fetchAppConfigJson === "function") {
           try {
@@ -22076,7 +22143,9 @@ ${found}` : found;
                 classLevel: state.portalOnboardingDraft.classLevel,
                 stream: state.portalOnboardingDraft.stream || "pcmb",
                 targetTrackId: state.portalOnboardingDraft.targetTrackId || "",
-                district: state.portalOnboardingDraft.studentDistrict || "Patna"
+                district: state.portalOnboardingDraft.studentDistrict || "",
+                studentState: state.portalOnboardingDraft.studentState || "",
+                comingSoonSubjects: state.portalOnboardingDraft.comingSoonSubjects || []
               }));
             } catch (_e) {
             }
@@ -27195,8 +27264,16 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
       fn.syncNativePreLoginAndGuestChrome();
       if (fn.isPortalAuthGateRequired()) {
         state.portalAuthModalOpen = true;
+        state.portalAuthGateAutoOpened = true;
         const gateHtml = `<div class="portal-auth-canvas">${fn.renderPortalAuthModalHtml()}${fn.renderPortalInfoPagesModalHtml()}</div>`;
         fn.setPortalAppHtml(gateHtml);
+        fn.bindDashboardEvents();
+        fn.renderPortalGlobalOverlays();
+        return;
+      }
+      if (state.portalOnboardingOpen) {
+        const onboardingHtml = `${fn.renderPortalOnboardingWizardHtml()}${fn.renderPortalAuthModalHtml()}${fn.renderPortalInfoPagesModalHtml()}`;
+        fn.setPortalAppHtml(onboardingHtml);
         fn.bindDashboardEvents();
         fn.renderPortalGlobalOverlays();
         return;
@@ -27508,6 +27585,21 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
       const activeDaysWeek = focusByDay.filter((d) => d.active || d.mins > 0).length;
       const maxFocusDay = Math.max(30, ...focusByDay.map((d) => d.mins));
       const activeAnalyticsTab = state.dashAnalyticsTab === "topics" ? "mastery" : (state.dashAnalyticsTab || "mastery");
+      let obNaBases = [];
+      try {
+        const obNaProfile = JSON.parse(localStorage.getItem("bseb_onboarding_profile_v1") || "{}");
+        const obNaSpec = typeof fn.getPortalObStreamSpec === "function" ? fn.getPortalObStreamSpec(obNaProfile.stream) : null;
+        const obSelectedComing = Array.isArray(obNaProfile.comingSoonSubjects) ? obNaProfile.comingSoonSubjects : (obNaSpec && Array.isArray(obNaSpec.comingSoon) ? obNaSpec.comingSoon : []);
+        obSelectedComing.forEach((base) => {
+          const mappedId = typeof fn.portalObSubjectId === "function" ? fn.portalObSubjectId(base, obNaProfile) : base;
+          const realSub = (state.rawSubjectsIndex || []).find((s) => s.id === mappedId);
+          if (realSub) {
+            if (!subs.some((s) => s.id === mappedId)) subs.push(realSub);
+          } else {
+            obNaBases.push(base);
+          }
+        });
+      } catch (_e) {}
       let analyticsBody = "";
       if (activeAnalyticsTab === "mastery") {
         analyticsBody = `
@@ -27544,6 +27636,11 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
                 </div>`;
         }).join("")}
           </div>
+          ${obNaBases.length > 0 ? `
+          <div style="margin-top:10px;border-top:1px solid var(--border);padding-top:10px;">
+            <div style="font-size:11px;font-weight:800;color:var(--muted);margin-bottom:6px;">⚛️ ${fn.t("Syllabus Subjects", "सिलेबस विषय")}</div>
+            ${obNaBases.map((b) => `<div style="display:flex;justify-content:space-between;align-items:center;gap:10px;padding:7px 2px;opacity:.65;"><span style="font-size:12.5px;font-weight:700;color:var(--ink);">${fn.esc(typeof fn.portalObSubjectLabel === "function" ? fn.portalObSubjectLabel(b, state.studyMedium === "en") : b)}</span><span style="font-size:10px;font-weight:800;color:var(--muted);border:1px solid var(--border);border-radius:999px;padding:3px 8px;white-space:nowrap;">${fn.t("Notes not available", "Notes उपलब्ध नहीं")}</span></div>`).join("")}
+          </div>` : ""}
         </div>
       `;
       } else if (activeAnalyticsTab === "trend") {
@@ -27701,7 +27798,6 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
       html += fn.renderPortalUninstallModalHtml();
       html += fn.renderPortalCourseChangerModalHtml();
       html += fn.renderPortalInfoPagesModalHtml();
-      html += fn.renderPortalOnboardingWizardHtml();
       fn.setPortalAppHtml(html);
       fn.bindDashboardEvents();
       fn.bindBottomSheetEvents();
@@ -27924,22 +28020,121 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
         });
       }
       if (_sharedPickDefaultTrackForProfile && _sharedGetTracksForProfile) {
-        const validTracks = _sharedGetTracksForProfile(draftObj.classLevel || "12th", draftObj.board || "BSEB", draftObj.goalCategory || "board");
+        const validTracks = _sharedGetTracksForProfile(draftObj.goalCategory || "board", draftObj.classLevel || "12th", draftObj.board || "BSEB");
         if (!validTracks.some(function(tr) {
           return tr.id === draftObj.targetTrackId;
         })) {
-          draftObj.targetTrackId = _sharedPickDefaultTrackForProfile(draftObj.classLevel || "12th", draftObj.board || "BSEB", draftObj.goalCategory || "board");
+          draftObj.targetTrackId = _sharedPickDefaultTrackForProfile(draftObj.goalCategory || "board", draftObj.board || "BSEB", draftObj.classLevel || "12th");
         }
       }
+    }
+    function getPortalOnboardingStepKeys() {
+      return ["profile", "medium", "goal", "boardClass", "target", "overview"];
+    }
+    const PORTAL_OB_DISTRICTS_BY_STATE = {
+      "Bihar": ["Araria", "Arwal", "Aurangabad", "Banka", "Begusarai", "Bhagalpur", "Bhojpur", "Buxar", "Darbhanga", "East Champaran", "Gaya", "Gopalganj", "Jamui", "Jehanabad", "Kaimur", "Katihar", "Khagaria", "Kishanganj", "Lakhisarai", "Madhepura", "Madhubani", "Munger", "Muzaffarpur", "Nalanda", "Nawada", "Patna", "Purnia", "Rohtas", "Saharsa", "Samastipur", "Saran", "Sheikhpura", "Sheohar", "Sitamarhi", "Siwan", "Supaul", "Vaishali", "West Champaran"],
+      "Delhi": ["Central Delhi", "East Delhi", "New Delhi", "North Delhi", "North East Delhi", "North West Delhi", "Shahdara", "South Delhi", "South East Delhi", "South West Delhi", "West Delhi"],
+      "Jharkhand": ["Bokaro", "Chatra", "Deoghar", "Dhanbad", "Dumka", "East Singhbhum", "Garhwa", "Giridih", "Godda", "Gumla", "Hazaribag", "Jamtara", "Khunti", "Koderma", "Latehar", "Lohardaga", "Pakur", "Palamu", "Ramgarh", "Ranchi", "Sahibganj", "Seraikela Kharsawan", "Simdega", "West Singhbhum"],
+      "West Bengal": ["Alipurduar", "Bankura", "Birbhum", "Cooch Behar", "Dakshin Dinajpur", "Darjeeling", "Hooghly", "Howrah", "Jalpaiguri", "Jhargram", "Kalimpong", "Kolkata", "Malda", "Murshidabad", "Nadia", "North 24 Parganas", "Paschim Bardhaman", "Paschim Medinipur", "Purba Bardhaman", "Purba Medinipur", "Purulia", "South 24 Parganas", "Uttar Dinajpur"],
+      "Haryana": ["Ambala", "Bhiwani", "Charkhi Dadri", "Faridabad", "Fatehabad", "Gurugram", "Hisar", "Jhajjar", "Jind", "Kaithal", "Karnal", "Kurukshetra", "Mahendragarh", "Nuh", "Palwal", "Panchkula", "Panipat", "Rewari", "Rohtak", "Sirsa", "Sonipat", "Yamunanagar"],
+      "Punjab": ["Amritsar", "Barnala", "Bathinda", "Faridkot", "Fatehgarh Sahib", "Fazilka", "Firozpur", "Gurdaspur", "Hoshiarpur", "Jalandhar", "Kapurthala", "Ludhiana", "Malerkotla", "Mansa", "Moga", "Muktsar", "Pathankot", "Patiala", "Rupnagar", "Sangrur", "SBS Nagar", "SAS Nagar", "Tarn Taran"],
+      "Uttarakhand": ["Almora", "Bageshwar", "Chamoli", "Champawat", "Dehradun", "Haridwar", "Nainital", "Pauri Garhwal", "Pithoragarh", "Rudraprayag", "Tehri Garhwal", "Udham Singh Nagar", "Uttarkashi"],
+      "Himachal Pradesh": ["Bilaspur", "Chamba", "Hamirpur", "Kangra", "Kinnaur", "Kullu", "Lahaul Spiti", "Mandi", "Shimla", "Sirmaur", "Solan", "Una"]
+    };
+    const PORTAL_OB_COMP_CLASS_LEVELS = {
+      navodaya_jnvst: ["6th", "9th"],
+      sainik_school: ["6th", "9th"],
+      rms_cet: ["6th", "9th"],
+      nmms_scholarship: ["8th"],
+      junior_olympiads: ["8th", "9th", "10th"],
+      ioqm_imo: ["8th", "9th", "10th", "11th", "12th"],
+      simultala: ["6th"],
+      amu_entrance: ["6th", "9th", "11th"],
+      jmi_entrance: ["6th", "9th", "11th"],
+      emrs_selection: ["6th", "9th"],
+      private_school_olympiads: ["6th", "7th", "8th", "9th", "10th"]
+    };
+    const PORTAL_OB_SUBJECT_LABELS = {
+      science: { en: "Science", hi: "विज्ञान", icon: "🔬" },
+      socialscience: { en: "Social Science", hi: "सामाजिक विज्ञान", icon: "🌍" },
+      sanskrit: { en: "Sanskrit", hi: "संस्कृत", icon: "🕉️" },
+      physics: { en: "Physics", hi: "भौतिकी", icon: "⚡" },
+      chemistry: { en: "Chemistry", hi: "रसायन विज्ञान", icon: "🧪" },
+      mathematics: { en: "Mathematics", hi: "गणित", icon: "📐" },
+      biology: { en: "Biology", hi: "जीव विज्ञान", icon: "🧬" },
+      english: { en: "English", hi: "अंग्रेज़ी", icon: "📘" },
+      hindi: { en: "Hindi", hi: "हिंदी", icon: "📙" },
+      urdu: { en: "Urdu", hi: "اردو", icon: "📗" },
+      history: { en: "History", hi: "इतिहास", icon: "📜" },
+      politicalscience: { en: "Political Science", hi: "राजनीति विज्ञान", icon: "🗳️" },
+      economics: { en: "Economics", hi: "अर्थशास्त्र", icon: "📈" },
+      geography: { en: "Geography", hi: "भूगोल", icon: "🌍" },
+      psychology: { en: "Psychology", hi: "मनोविज्ञान", icon: "🧠" },
+      sociology: { en: "Sociology", hi: "समाजशास्त्र", icon: "👥" },
+      philosophy: { en: "Philosophy", hi: "दर्शनशास्त्र", icon: "💭" },
+      homescience: { en: "Home Science", hi: "गृह विज्ञान", icon: "🏠" },
+      finearts: { en: "Fine Arts", hi: "चित्रकला", icon: "🎨" },
+      accountancy: { en: "Accountancy", hi: "लेखाशास्त्र", icon: "🧾" },
+      businessstudies: { en: "Business Studies", hi: "व्यावसायिक अध्ययन", icon: "💼" },
+      computerscience: { en: "Computer Science", hi: "कंप्यूटर विज्ञान", icon: "💻" }
+    };
+    function portalObSubjectLabel(base, isEn) {
+      const row = PORTAL_OB_SUBJECT_LABELS[base] || { en: base, hi: base, icon: "📘" };
+      return `${row.icon} ${isEn ? row.en : row.hi}`;
+    }
+    function getPortalObStreamSpec(stream) {
+      if (stream === "neet") return { locked: ["physics", "chemistry", "biology", "english"], checks: ["mathematics"], defaultChecks: [] };
+      if (stream === "jee") return { locked: ["physics", "chemistry", "mathematics", "english"], checks: ["biology"], defaultChecks: [] };
+      if (stream === "arts") return { locked: ["english", "history", "politicalscience", "economics"], checks: ["mathematics"], defaultChecks: [], comingSoon: ["geography", "psychology", "sociology", "philosophy", "homescience", "finearts"] };
+      if (stream === "commerce") return { locked: ["english", "economics"], checks: ["mathematics"], defaultChecks: ["mathematics"], comingSoon: ["accountancy", "businessstudies", "computerscience"] };
+      return { locked: ["physics", "chemistry", "english"], checks: ["mathematics", "biology"], defaultChecks: ["mathematics", "biology"] };
+      const MAX_SUBJECTS = 8;
+      // Maximum total subjects allowed for senior streams (Arts, Commerce, Science). Adjust as needed.
+
+    }
+    function portalObSubjectId(base, draft) {
+      if (base === "history" || base === "politicalscience" || base === "economics") {
+        return base + ((String((draft && draft.classLevel) || "12th").match(/\d+/) || ["12"])[0]);
+      }
+      return base + fn.portalClassSuffix(draft && draft.classLevel, draft && draft.board);
+    }
+    function buildPortalObBiharSubjects(draft) {
+      if (!draft) return;
+      const cNum = (String(draft.classLevel || "10th").match(/\d+/) || ["10"])[0];
+      const bases = ["physics", "chemistry", "biology", "mathematics", "socialscience", "english"];
+      if (draft.biharSecondLang === "sanskrit" || draft.biharSecondLang === "urdu") bases.push("hindi", draft.biharSecondLang);
+      draft.enabledSubjects = bases.map((b) => b + cNum);
+    }
+    function buildPortalObStreamSubjects(draft, preserve) {
+      if (!draft) return;
+      const spec = getPortalObStreamSpec(draft.stream);
+      const lang = draft.languageSubject === "urdu" ? "urdu" : "hindi";
+      const prevBases = preserve && Array.isArray(draft.enabledSubjects) ? new Set(draft.enabledSubjects.map((id) => fn.baseSubjectIdPortal(id))) : null;
+      const bases = [...spec.locked, lang];
+      spec.checks.forEach((b) => {
+        if (prevBases ? prevBases.has(b) : spec.defaultChecks.includes(b)) bases.push(b);
+      });
+      draft.enabledSubjects = [...new Set(bases)].map((b) => portalObSubjectId(b, draft));
     }
     function renderPortalOnboardingWizardHtml() {
       if (!state.portalOnboardingOpen) return "";
       if (fn.isPortalAuthGateRequired()) return "";
-      const step = state.portalOnboardingStep;
       const d = state.portalOnboardingDraft;
       const obT = (en, hi) => d.studyMedium === "en" ? en : hi;
-      const totalSteps = 3;
+      const stepKeys = getPortalOnboardingStepKeys();
+      const totalSteps = stepKeys.length;
+      if (state.portalOnboardingStep > totalSteps) state.portalOnboardingStep = totalSteps;
+      if (state.portalOnboardingStep < 1) state.portalOnboardingStep = 1;
+      const step = state.portalOnboardingStep;
+      const stepKey = stepKeys[step - 1];
       const progressPct = Math.round(step / totalSteps * 100);
+      if (state.portalObHistoryStep !== step) {
+        const prevObHistoryStep = state.portalObHistoryStep || 0;
+        state.portalObHistoryStep = step;
+        if (step > prevObHistoryStep) {
+          try { history.pushState({ portalObStep: step }, "", location.href); } catch (_e) {}
+        }
+      }
       const obSfx = fn.portalClassSuffix(d.classLevel, d.board);
       const isUnder10Ob = d.classLevel === "6th" || d.classLevel === "7th" || d.classLevel === "8th" || d.classLevel === "9th" || d.classLevel === "10th";
       const subOpts = isUnder10Ob ? [
@@ -27971,121 +28166,269 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
         { id: "pcb", lbl: "PCB" },
         { id: "custom", lbl: obT("Custom", "कस्टम") }
       ];
-      const obTracks = _sharedGetTracksForProfile ? _sharedGetTracksForProfile(d.classLevel || "12th", d.board || "BSEB", d.goalCategory || "board") : [];
+      const obTracks = _sharedGetTracksForProfile ? _sharedGetTracksForProfile(d.goalCategory || "board", d.classLevel || "12th", d.board || "BSEB") : [];
       const obAutoFetchOn = _sharedIsOfficialNoticeAutofetchEligible ? _sharedIsOfficialNoticeAutofetchEligible({ classLevel: d.classLevel || "12th", board: d.board || "BSEB", goalCategory: d.goalCategory || "board", targetTrackId: d.targetTrackId || "" }) : true;
       const obDistricts = ["Patna", "Gaya", "Muzaffarpur", "Bhagalpur", "Darbhanga", "Purnia", "Samastipur", "Begusarai", "Saran", "Nalanda", "Vaishali", "Rohtas", "Munger", "East Champaran", "West Champaran", "Madhubani", "Siwan", "Gopalganj", "Saharsa", "Katihar", "Bhojpur", "Aurangabad", "New Delhi", "Bengaluru", "Kota", "Prayagraj", "Other / India"];
+      const obStates = ["Bihar", "Uttar Pradesh", "Madhya Pradesh", "Delhi", "Jharkhand", "West Bengal", "Odisha", "Assam", "Haryana", "Punjab", "Rajasthan", "Gujarat", "Maharashtra", "Chhattisgarh", "Uttarakhand", "Himachal Pradesh", "Karnataka", "Tamil Nadu", "Andhra Pradesh", "Telangana", "Kerala", "Goa", "Other / India"];
+      const obDistrictOptions = PORTAL_OB_DISTRICTS_BY_STATE[d.studentState] || obDistricts;
       const qGoal = Math.max(10, Math.min(60, Number(d.dailyTargetGoal) || 10));
       const cGoal = Math.max(5, Math.min(40, Number(d.cardsGoal) || 5));
       const chGoal = Math.max(1, Math.min(3, Number(d.chaptersGoal) || 1));
       const estMins = Math.round(qGoal * 1.1 + cGoal * 0.5 + chGoal * 15);
       const tierLbl = qGoal >= 50 ? obT("🏆 Rank-1 Sprint", "🏆 रैंक-1 स्प्रिंट") : qGoal >= 35 ? obT("🔥 Topper 90%+", "🔥 टॉपर 90%+") : qGoal >= 20 ? obT("🎯 Board 85%+", "🎯 बोर्ड 85%+") : obT("🌱 Gentle Starter", "🌱 हल्की शुरुआत");
       let body = "";
-      if (step === 1) {
+      if (stepKey === "profile") {
         body = `
-        <div style="display:flex;align-items:center;gap:12px;margin-bottom:10px;">
+        <div style="display:flex;align-items:center;gap:10px;margin-bottom:14px;">
           ${fn.renderPortalAvatarSvg(d.studentAvatar || "scholar")}
           <div style="min-width:0;">
-            <div class="onboarding-title" style="margin-bottom:2px;">${obT("Welcome to AbhyasOS! Build Your Profile", "AbhyasOS में स्वागत है! प्रोफ़ाइल बनाएँ")}</div>
-            <div class="onboarding-sub" style="margin-bottom:0;">${obT("Enter your name, city/district, and study medium.", "अपना नाम, ज़िला/शहर और अध्ययन माध्यम चुनें।")}</div>
+            <div class="onboarding-title" style="font-size:15.5px;margin-bottom:2px;">${obT("Welcome to AbhyasOS!", "AbhyasOS में स्वागत है!")}</div>
+            <div class="onboarding-sub" style="margin-bottom:0;">${obT("Set up your profile to start studying.", "पढ़ाई शुरू करने के लिए प्रोफ़ाइल सेट करें।")}</div>
           </div>
         </div>
-        <div style="display:grid;grid-template-columns:1.2fr 0.8fr;gap:8px;">
+        <div style="display:flex;flex-direction:column;gap:10px;">
           <div>
             <label style="display:block;font-size:11px;font-weight:800;color:var(--muted);margin-bottom:4px;">${obT("Full Name", "पूरा नाम")}</label>
-            <input type="text" id="inputPortalObName" maxlength="48" value="${fn.esc(d.studentName)}" placeholder="${obT("Your full name", "आपका पूरा नाम")}" style="width:100%;min-height:40px;padding:8px 10px;border-radius:11px;border:1.5px solid var(--brand);background:var(--bg);color:var(--ink);font:inherit;font-size:14px;font-weight:700;" />
+            <input type="text" id="inputPortalObName" maxlength="48" value="${fn.esc(d.studentName)}" placeholder="${obT("Your full name", "आपका पूरा नाम")}" style="width:100%;min-height:44px;padding:9px 11px;border-radius:11px;border:1.5px solid var(--border);background:var(--bg);color:var(--ink);font:inherit;font-size:14px;font-weight:600;" />
+          </div>
+          <div>
+            <label style="display:block;font-size:11px;font-weight:800;color:var(--muted);margin-bottom:4px;">${obT("State", "राज्य")}</label>
+            <select id="selectPortalObState" style="width:100%;min-height:44px;padding:9px 11px;border-radius:11px;border:1px solid var(--border);background:var(--bg);color:var(--ink);font:inherit;font-size:13.5px;font-weight:600;">
+              <option value="" ${!d.studentState ? "selected" : ""}>${obT("Select state", "राज्य चुनें")}</option>
+              ${obStates.map((st) => `<option value="${fn.esc(st)}" ${d.studentState === st ? "selected" : ""}>${fn.esc(st)}</option>`).join("")}
+            </select>
           </div>
           <div>
             <label style="display:block;font-size:11px;font-weight:800;color:var(--muted);margin-bottom:4px;">${obT("District / City", "ज़िला / शहर")}</label>
-            <select id="selectPortalObDistrict" style="width:100%;min-height:40px;padding:8px 8px;border-radius:11px;border:1px solid var(--border);background:var(--bg);color:var(--ink);font:inherit;font-size:13px;font-weight:700;">
-              ${obDistricts.map((dist) => `<option value="${fn.esc(dist)}" ${(d.studentDistrict || "Patna") === dist ? "selected" : ""}>${fn.esc(dist)}</option>`).join("")}
-            </select>
+            <input type="text" id="selectPortalObDistrict" list="portalObDistrictList" maxlength="48" value="${fn.esc(d.studentDistrict || "")}" placeholder="${obT("Your district / city", "अपना ज़िला / शहर")}" style="width:100%;min-height:44px;padding:9px 11px;border-radius:11px;border:1px solid var(--border);background:var(--bg);color:var(--ink);font:inherit;font-size:13.5px;font-weight:600;" />
+            <datalist id="portalObDistrictList">${obDistrictOptions.map((dist) => `<option value="${fn.esc(dist)}"></option>`).join("")}</datalist>
           </div>
         </div>
-        <div style="font-size:11px;font-weight:800;color:var(--muted);margin-top:10px;">${obT("Study Medium", "अध्ययन माध्यम")}</div>
-        <div class="onboarding-choice-grid">
-          <button type="button" class="onboarding-choice-btn ${d.studyMedium === "en" ? "active" : ""}" data-p-ob-med="en"><strong>English Medium</strong><span style="display:block;font-size:10.8px;color:var(--muted);margin-top:2px;">NCERT Science, PYQs &amp; Entrance Notes</span></button>
-          <button type="button" class="onboarding-choice-btn ${d.studyMedium === "hi" ? "active" : ""}" data-p-ob-med="hi"><strong>हिंदी माध्यम</strong><span style="display:block;font-size:10.8px;color:var(--muted);margin-top:2px;">हिंदी साइंस नोट्स, PYQ व व्याख्या</span></button>
+      `;
+      } else if (stepKey === "medium") {
+        body = `
+        <div class="onboarding-title">📚 ${obT("Study Medium", "अध्ययन माध्यम")}</div>
+        <div class="onboarding-sub">${obT("Notes in which language do you want to read?", "आप किस भाषा में नोट्स पढ़ना चाहते हैं?")}</div>
+        <div style="display:flex;flex-direction:column;gap:8px;">
+          <button type="button" class="onboarding-choice-btn ${d.studyMedium === "en" ? "active" : ""}" data-p-ob-med="en" style="min-height:58px;"><strong style="font-size:14px;">English Medium</strong><span style="display:block;font-size:11px;color:var(--muted);margin-top:2px;">NCERT notes &amp; PYQs in English</span></button>
+          <button type="button" class="onboarding-choice-btn ${d.studyMedium === "hi" ? "active" : ""}" data-p-ob-med="hi" style="min-height:58px;"><strong style="font-size:14px;">हिंदी माध्यम</strong><span style="display:block;font-size:11px;color:var(--muted);margin-top:2px;">NCERT नोट्स व PYQ हिंदी में</span></button>
         </div>
       `;
-      } else if (step === 2) {
+      } else if (stepKey === "goal") {
         body = `
-        <div class="onboarding-title">🎯 ${obT("Goal, Board, Class & Exam Track", "लक्ष्य, बोर्ड, कक्षा और परीक्षा ट्रैक")}</div>
-        <div class="onboarding-sub">${obT("Select your pathway, class (6–12), exam track & subjects.", "अपना लक्ष्य वर्ग, कक्षा (6–12), परीक्षा ट्रैक और विषय चुनें।")}</div>
+        <div class="onboarding-title">🎯 ${obT("What's your goal?", "आपका लक्ष्य क्या है?")}</div>
+        <div class="onboarding-sub">${obT("Pick the path that fits you — you can change it later in settings.", "अपने हिसाब का रास्ता चुनें — बाद में Settings से बदल सकते हैं।")}</div>
         <div style="display:flex;flex-direction:column;gap:6px;margin-bottom:8px;">
           ${goalOpts.map(function(g) {
           return `<button type="button" class="onboarding-choice-btn ${d.goalCategory === g.id ? "active" : ""}" data-p-ob-goal="${g.id}"><strong>${fn.esc(g.title)}</strong><span style="display:block;font-size:10.6px;color:var(--muted);margin-top:2px;">${fn.esc(g.sub)}</span></button>`;
         }).join("")}
         </div>
-        <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:8px;">
-          <div>
-            <div style="font-size:11px;font-weight:800;color:var(--muted);margin-bottom:4px;">${obT("Board", "बोर्ड")}</div>
-            <div style="display:flex;gap:4px;flex-wrap:wrap;">
-              ${boardOpts.map(function(b) {
-          return `<button type="button" class="btn btn-sm ${d.board === b ? "btn-primary" : ""}" data-p-ob-board="${b}">${fn.esc(b)}</button>`;
-        }).join("")}
-            </div>
-          </div>
-          <div>
-            <div style="font-size:11px;font-weight:800;color:var(--muted);margin-bottom:4px;">${obT("Class", "कक्षा")}</div>
-            <div style="display:flex;gap:4px;flex-wrap:wrap;">
-              ${classOpts.map(function(c) {
-          return `<button type="button" class="btn btn-sm ${d.classLevel === c ? "btn-primary" : ""}" data-p-ob-class="${c}">${fn.esc(c)}</button>`;
-        }).join("")}
-            </div>
-          </div>
+      `;
+      } else if (stepKey === "boardClass") {
+        const obIsSenior = d.classLevel === "11th" || d.classLevel === "12th" || d.classLevel === "12th+";
+        const obBoardChosen = !!state.portalObBoardChosen;
+        const obClassChosen = !!state.portalObClassChosen;
+        const obStreamChosen = !!state.portalObStreamChosen;
+        const obEnabledBases = new Set((d.enabledSubjects || []).map((id) => fn.baseSubjectIdPortal(id)));
+        const obSpec = getPortalObStreamSpec(d.stream);
+        const obIsEn = d.studyMedium === "en";
+        const obSelectStyle = "width:100%;min-height:48px;padding:10px 11px;border-radius:11px;border:1.5px solid var(--border);background:var(--bg);color:var(--ink);font:inherit;font-size:14px;font-weight:700;";
+        const obFieldLabel = "display:block;font-size:11px;font-weight:800;color:var(--muted);margin-bottom:4px;";
+        const obIsEntrance = d.goalCategory === "entrance";
+        const obIsCompetitive = d.goalCategory === "competitive";
+        const obExamChosen = !!state.portalObExamChosen;
+        const obCompTracks = _sharedGetTracksForProfile ? _sharedGetTracksForProfile("entrance", d.classLevel || "6th", d.board || "BSEB") : [];
+        const obLockedRowsHtml = obSpec.locked.map((b) => `<div style="display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 12px;border-radius:11px;border:1.5px solid var(--border);background:var(--bg);"><span style="font-size:13.5px;font-weight:700;">🔒 ${fn.esc(portalObSubjectLabel(b, obIsEn))}</span><input type="checkbox" checked disabled aria-label="${fn.esc(portalObSubjectLabel(b, obIsEn))}"></div>`).join("");
+        const obCheckRowsHtml = obSpec.checks.map((b) => `<label style="display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 12px;border-radius:11px;border:1.5px solid var(--border);background:var(--bg);cursor:pointer;"><span style="font-size:13.5px;font-weight:700;">${fn.esc(portalObSubjectLabel(b, obIsEn))}</span><input type="checkbox" data-p-ob-subject-check="${b}" ${obEnabledBases.has(b) ? "checked" : ""} aria-label="${fn.esc(portalObSubjectLabel(b, obIsEn))}"></label>`).join("");
+        const obComingSoonRowsHtml = (obSpec.comingSoon || []).map((b) => `<label style="display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 12px;border-radius:11px;border:1.5px dashed var(--border);background:var(--bg);cursor:pointer;"><span style="font-size:13.5px;font-weight:700;">${fn.esc(portalObSubjectLabel(b, obIsEn))} <span style="font-size:10px;font-weight:800;color:var(--muted);border:1px solid var(--border);border-radius:999px;padding:3px 8px;white-space:nowrap;margin-left:6px;">${obT("Notes not available", "Notes उपलब्ध नहीं")}</span></span><input type="checkbox" data-p-ob-comingsoon-check="${b}" ${(d.comingSoonSubjects || []).includes(b) ? "checked" : ""} aria-label="${fn.esc(portalObSubjectLabel(b, obIsEn))}"></label>`).join("");
+        body = `
+        <div class="onboarding-title">${obIsEntrance ? `🎯 ${obT("Entrance Exam & Subjects", "प्रवेश परीक्षा और विषय")}` : obIsCompetitive ? `🏆 ${obT("Olympiad / Competitive Exam", "ओलंपियाड / प्रतियोगी परीक्षा")}` : `🏫 ${obT("Board, Class & Subjects", "बोर्ड, कक्षा और विषय")}`}</div>
+        <div class="onboarding-sub">${obIsEntrance ? obT("Exam chunein, fir class aur vishay set karein.", "परीक्षा चुनें, फिर कक्षा और विषय सेट करें।") : obIsCompetitive ? obT("Apna exam chunein — class aur subjects usi ke hisaab se auto-set honge.", "अपना एग्ज़ाम चुनें — कक्षा और विषय उसी के हिसाब से auto-set होंगे।") : obT("Board chunein, fir class — uske baad vishay isi page par set honge.", "बोर्ड चुनें, फिर कक्षा — उसके बाद विषय इसी पेज पर सेट होंगे।")}</div>
+        ${obIsEntrance ? `
+        <div style="margin-bottom:12px;">
+          <label style="${obFieldLabel}">🎯 ${obT("Entrance Exam", "प्रवेश परीक्षा")}</label>
+          <select id="selectPortalObExam" style="${obSelectStyle}">
+            <option value="" ${!obExamChosen ? "selected" : ""}>${obT("Select exam", "परीक्षा चुनें")}</option>
+            <option value="neet_ug" ${d.targetTrackId === "neet_ug" ? "selected" : ""}>🧬 NEET UG</option>
+            <option value="jee_main_adv" ${d.targetTrackId === "jee_main_adv" ? "selected" : ""}>⚡ JEE Main &amp; Advanced</option>
+            <option value="iiser_iat" ${d.targetTrackId === "iiser_iat" ? "selected" : ""}>🔬 IISER IAT</option>
+            <option value="board_neet_jee" ${d.targetTrackId === "board_neet_jee" ? "selected" : ""}>🏫 ${obT("Board + NEET/JEE (Dual)", "बोर्ड + NEET/JEE (दोहरी तैयारी)")}</option>
+          </select>
         </div>
-        ${obTracks.length > 0 ? `
-          <div style="margin-bottom:8px;">
-            <div style="font-size:11px;font-weight:800;color:var(--muted);margin-bottom:4px;">🧭 ${obT("Target Exam Track", "लक्ष्य परीक्षा ट्रैक")}</div>
-            <div style="display:flex;gap:5px;flex-wrap:wrap;">
-              ${obTracks.map((tr) => `<button type="button" class="btn btn-sm ${d.targetTrackId === tr.id ? "btn-primary" : ""}" data-p-ob-track="${fn.esc(tr.id)}">${fn.esc(obT(tr.labelEn, tr.labelHi))}</button>`).join("")}
+        ${obExamChosen ? `
+        <div style="margin-bottom:12px;">
+          <label style="${obFieldLabel}">${obT("Class", "कक्षा")}</label>
+          <select id="selectPortalObEntranceClass" style="${obSelectStyle}">
+            <option value="" ${!obClassChosen ? "selected" : ""}>${obT("Select class", "कक्षा चुनें")}</option>
+            <option value="11th" ${obClassChosen && d.classLevel === "11th" ? "selected" : ""}>11th</option>
+            <option value="12th" ${obClassChosen && d.classLevel === "12th" ? "selected" : ""}>12th</option>
+            <option value="12th+" ${obClassChosen && d.classLevel === "12th+" ? "selected" : ""}>12th+ ${obT("(Dropper — Complete)", "(ड्रॉपर — complete)")}</option>
+          </select>
+        </div>` : ""}
+` : obIsCompetitive ? `
+        <div style="margin-bottom:12px;">
+          <label style="${obFieldLabel}">🏆 ${obT("Olympiad / Competitive Exam", "ओलंपियाड / प्रतियोगी परीक्षा")}</label>
+          <select id="selectPortalObCompTrack" style="${obSelectStyle}">
+            <option value="" ${!state.portalObCompChosen ? "selected" : ""}>${obT("Select exam", "परीक्षा चुनें")}</option>
+            ${obCompTracks.map((tr) => `<option value="${fn.esc(tr.id)}" ${d.targetTrackId === tr.id ? "selected" : ""}>${fn.esc(tr.badge || "🏆")} ${fn.esc(tr.name || tr.id)}</option>`).join("")}
+          </select>
+        </div>
+        ${state.portalObCompChosen ? `
+        <div style="margin-bottom:12px;">
+          <label style="${obFieldLabel}">${obT("Class", "कक्षा")}</label>
+          <select id="selectPortalObCompClass" style="${obSelectStyle}">
+            <option value="" ${!state.portalObCompClassChosen ? "selected" : ""}>${obT("Select class", "कक्षा चुनें")}</option>
+            ${(PORTAL_OB_COMP_CLASS_LEVELS[d.targetTrackId] || []).map((c) => `<option value="${c}" ${d.classLevel === c ? "selected" : ""}>${c}</option>`).join("")}
+          </select>
+        </div>` : ""}` : `
+        <div style="margin-bottom:12px;">
+          <label style="${obFieldLabel}">${obT("Board", "बोर्ड")}</label>
+          <select id="selectPortalObBoard" style="${obSelectStyle}">
+            <option value="" ${!obBoardChosen ? "selected" : ""}>${obT("Select board", "बोर्ड चुनें")}</option>
+            ${boardOpts.map((b) => `<option value="${fn.esc(b)}" ${obBoardChosen && d.board === b ? "selected" : ""}>${fn.esc(b)}</option>`).join("")}
+          </select>
+        </div>`}
+        ${obBoardChosen && !obIsEntrance && !obIsCompetitive ? `
+        <div style="margin-bottom:12px;">
+          <label style="${obFieldLabel}">${obT("Class", "कक्षा")}</label>
+          <select id="selectPortalObClass" style="${obSelectStyle}">
+            <option value="" ${!obClassChosen ? "selected" : ""}>${obT("Select class", "कक्षा चुनें")}</option>
+            ${classOpts.map((c) => `<option value="${fn.esc(c)}" ${obClassChosen && d.classLevel === c ? "selected" : ""}>${fn.esc(c)}</option>`).join("")}
+          </select>
+        </div>` : ""}
+        ${obBoardChosen && !obIsEntrance && !obIsCompetitive && obClassChosen && obIsSenior ? `
+        <div style="margin-bottom:12px;">
+          <label style="${obFieldLabel}">🧪 ${obT("Stream (Class 11–12)", "संकाय (कक्षा 11–12)")}</label>
+          <select id="selectPortalObStream" style="${obSelectStyle}">
+            <option value="" ${!obStreamChosen ? "selected" : ""}>${obT("Select stream", "संकाय चुनें")}</option>
+            <option value="science" ${obStreamChosen && d.stream === "science" ? "selected" : ""}>🔬 ${obT("Science", "विज्ञान")}</option>
+            <option value="arts" ${obStreamChosen && d.stream === "arts" ? "selected" : ""}>📜 ${obT("Arts", "कला")}</option>
+            <option value="commerce" ${obStreamChosen && d.stream === "commerce" ? "selected" : ""}>📈 ${obT("Commerce", "वाणिज्य")}</option>
+          </select>
+        </div>` : ""}
+        ${obBoardChosen && !obIsEntrance && !obIsCompetitive && obClassChosen && obIsSenior && obStreamChosen ? `
+        <div style="display:flex;flex-direction:column;gap:7px;margin-bottom:12px;">
+          <div style="${obFieldLabel}">⚛️ ${obT("Subjects", "विषय")}</div>
+          ${obLockedRowsHtml}
+          ${obCheckRowsHtml}
+          ${obComingSoonRowsHtml}
+        </div>` : ""}
+        ${obBoardChosen && !obIsEntrance && !obIsCompetitive && obClassChosen && !obIsSenior ? `
+        ${d.board === "BSEB" ? `
+        <div style="display:flex;flex-direction:column;gap:7px;margin-bottom:12px;">
+          <div style="${obFieldLabel}">⚛️ ${obT("Subjects", "विषय")}</div>
+          ${["science", "mathematics", "socialscience", "english"].map((b) => `<div style="display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 12px;border-radius:11px;border:1.5px solid var(--border);background:var(--bg);"><span style="font-size:13.5px;font-weight:700;">🔒 ${fn.esc(portalObSubjectLabel(b, obIsEn))}</span><input type="checkbox" checked disabled aria-label="${fn.esc(portalObSubjectLabel(b, obIsEn))}"></div>`).join("")}
+          ${state.portalObBiharLangChosen ? `<div style="display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 12px;border-radius:11px;border:1.5px solid var(--border);background:var(--bg);"><span style="font-size:13.5px;font-weight:700;">🔒 ${fn.esc(portalObSubjectLabel("hindi", obIsEn))}</span><input type="checkbox" checked disabled aria-label="${fn.esc(portalObSubjectLabel("hindi", obIsEn))}"></div>` : ""}
+        </div>
+        <div>
+          <label style="${obFieldLabel}">🗣️ ${obT("Second Language", "दूसरी भाषा")}</label>
+          <select id="selectPortalObBiharLang" style="${obSelectStyle}">
+            <option value="" selected>${obT("Select Sanskrit / Urdu", "संस्कृत / उर्दू चुनें")}</option>
+            <option value="sanskrit">🕉️ ${obT("Sanskrit", "संस्कृत")}</option>
+            <option value="urdu">📗 ${obT("Urdu", "اردو")}</option>
+          </select>
+        </div>` : `
+        <div style="margin-bottom:12px;">
+          <div style="${obFieldLabel}">⚛️ ${obT("Subjects — tap to select", "विषय — चुनने के लिए टैप करें")}</div>
+          <div class="onboarding-choice-grid">
+            ${subOpts.filter((s) => { const b = fn.baseSubjectIdPortal(s.id); return b !== "hindi" && b !== "urdu"; }).map((s) => `<button type="button" class="onboarding-choice-btn ${d.enabledSubjects.includes(s.id) ? "active" : ""}" data-p-ob-sub="${s.id}" style="min-height:50px;"><strong style="font-size:13px;">${d.enabledSubjects.includes(s.id) ? "✓ " : ""}${fn.esc(s.lbl)}</strong></button>`).join("")}
+          </div>
+        </div>`}` : ""}
+        ${obBoardChosen && !obIsEntrance && !obIsCompetitive && obClassChosen && ((!obIsSenior && d.board !== "BSEB") || obStreamChosen) ? `
+        <div>
+          <label style="${obFieldLabel}">🗣️ ${obT("Language Subject", "भाषा विषय")}</label>
+          <select id="selectPortalObLanguage" style="${obSelectStyle}">
+            <option value="" selected>${obT("Select language to continue", "आगे बढ़ने के लिए भाषा चुनें")}</option>
+            <option value="hindi">📙 ${obT("Hindi", "हिंदी")}</option>
+            <option value="urdu">📗 ${obT("Urdu", "اردو")}</option>
+          </select>
+        </div>` : ""}
+      `;
+      } else if (stepKey === "target") {
+        const obPresets = [
+          { id: "gentle", icon: "🌱", en: "Gentle Starter", hi: "हल्का स्टार्टर", q: 10, cards: 5, ch: 1 },
+          { id: "board", icon: "🎯", en: "Board 85%+", hi: "बोर्ड 85%+", q: 25, cards: 10, ch: 1 },
+          { id: "topper", icon: "🔥", en: "Topper 90%+", hi: "टॉपर 90%+", q: 40, cards: 15, ch: 2 }
+        ];
+        const obIsCustomMode = !!state.portalObTargetCustom;
+        const obPresetEst = (p) => Math.round(p.q * 1.1 + p.cards * 0.5 + p.ch * 15);
+        body = `
+        <div class="onboarding-title">🌱 ${obT("Your Daily Target", "आपका दैनिक लक्ष्य")}</div>
+        <div class="onboarding-sub">${obT("Ek level chunein, ya custom target khud set karein.", "एक लेवल चुनें, या कस्टम लक्ष्य खुद सेट करें।")}</div>
+        <div style="display:flex;flex-direction:column;gap:8px;margin-bottom:12px;">
+          ${obPresets.map((p) => { const isActive = !obIsCustomMode && qGoal === p.q && cGoal === p.cards && chGoal === p.ch; return `<button type="button" class="onboarding-choice-btn ${isActive ? "active" : ""}" data-p-ob-level="${p.id}" style="min-height:58px;"><strong style="font-size:14px;">${p.icon} ${obT(p.en, p.hi)}</strong><span style="display:block;font-size:11px;color:var(--muted);margin-top:2px;">${p.q} ${obT("Qs", "प्रश्न")} · ${p.cards} ${obT("cards", "कार्ड")} · ${p.ch} ${obT("chapter", "अध्याय")} · ⏱ ~${obPresetEst(p)} ${obT("min/day", "मिनट/दिन")}</span></button>`; }).join("")}
+          <button type="button" class="onboarding-choice-btn ${obIsCustomMode ? "active" : ""}" data-p-ob-custom="1" style="min-height:58px;border-style:dashed;"><strong style="font-size:14px;">✏️ ${obT("Custom Target", "कस्टम लक्ष्य")}</strong><span style="display:block;font-size:11px;color:var(--muted);margin-top:2px;">${obT("Sliders se apna target khud set karein", "स्लाइडर से अपना लक्ष्य खुद सेट करें")}</span></button>
+        </div>
+        ${obIsCustomMode ? `
+        <div class="onboarding-backdrop" id="portalObCustomBackdrop" style="z-index:2300;">
+          <div class="onboarding-modal" style="max-width:400px;">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
+              <div style="font-size:14.5px;font-weight:900;color:var(--ink);">✏️ ${obT("Custom Target", "कस्टम लक्ष्य")}</div>
+              <button type="button" class="btn btn-sm" id="btnPortalObCustomClose" aria-label="${obT("Close", "बंद करें")}">✕</button>
+            </div>
+            <div class="ob-slider-card">
+              <div class="ob-slider-header">
+                <span class="ob-slider-title">🎯 ${obT("Daily Practice Questions", "दैनिक अभ्यास प्रश्न")}</span>
+                <span class="ob-slider-val" id="pObValQuestions">${qGoal} ${obT("Qs/day", "प्रश्न/दिन")}</span>
+              </div>
+              <input type="range" class="ob-range-input" id="sliderPortalObQuestions" min="10" max="60" step="5" value="${qGoal}" />
+            </div>
+            <div class="ob-slider-card">
+              <div class="ob-slider-header">
+                <span class="ob-slider-title">⚡ ${obT("Revision Flashcards", "रिवीजन फ्लैशकार्ड")}</span>
+                <span class="ob-slider-val" id="pObValCards">${cGoal} ${obT("cards/day", "कार्ड/दिन")}</span>
+              </div>
+              <input type="range" class="ob-range-input" id="sliderPortalObCards" min="5" max="40" step="5" value="${cGoal}" />
+            </div>
+            <div class="ob-slider-card">
+              <div class="ob-slider-header">
+                <span class="ob-slider-title">📖 ${obT("Unread Chapters Goal", "अपठित अध्याय लक्ष्य")}</span>
+                <span class="ob-slider-val" id="pObValChapters">${chGoal} ${obT("ch/day", "अध्याय/दिन")}</span>
+              </div>
+              <input type="range" class="ob-range-input" id="sliderPortalObChapters" min="1" max="3" step="1" value="${chGoal}" />
+            </div>
+            <div class="ob-tier-banner">
+              <span id="pObTierLabel">${tierLbl}</span>
+              <span id="pObEstTime">⏱ ~${estMins} ${obT("min / day", "मिनट / दिन")}</span>
             </div>
           </div>
-        ` : ""}
-        ${streamOpts.length > 0 ? `
-          <div style="margin-bottom:8px;">
-            <div style="font-size:11px;font-weight:800;color:var(--muted);margin-bottom:4px;">🧪 ${obT("Stream", "संकाय")}</div>
-            <div style="display:flex;gap:5px;flex-wrap:wrap;">
-              ${streamOpts.map((st) => `<button type="button" class="btn btn-sm ${(d.stream || "pcmb") === st.id ? "btn-primary" : ""}" data-p-ob-stream="${st.id}">${fn.esc(st.lbl)}</button>`).join("")}
-            </div>
-          </div>
-        ` : ""}
-        <div style="font-size:11px;font-weight:800;color:var(--muted);margin-bottom:4px;">⚛️ ${obT("Active Subjects", "सक्रिय विषय")}</div>
-        <div class="onboarding-choice-grid">
-          ${subOpts.map((s) => `<button type="button" class="onboarding-choice-btn ${d.enabledSubjects.includes(s.id) ? "active" : ""}" data-p-ob-sub="${s.id}"><strong>${d.enabledSubjects.includes(s.id) ? "✓ " : ""}${fn.esc(s.lbl)}</strong></button>`).join("")}
-        </div>
-        <div style="margin-top:8px;padding:7px 10px;border-radius:10px;font-size:11px;font-weight:700;background:${obAutoFetchOn ? "rgba(16,185,129,0.10)" : "rgba(100,116,139,0.12)"};color:${obAutoFetchOn ? "#10b981" : "var(--muted)"};">
-          ${obAutoFetchOn ? obT("🔔 Official Board/Exam Notices Auto-Fetch: ACTIVE (Class 9–12 / CBSE / BSEB / Competition)", "🔔 आधिकारिक बोर्ड/परीक्षा सूचना ऑटो-फ़ेच: सक्रिय (कक्षा 9–12 / CBSE / BSEB / प्रतियोगी)") : obT("🔕 Official Notice Auto-Fetch: OFF for regular Class 6–8 school tracks (switch to Competition to enable)", "🔕 आधिकारिक सूचना ऑटो-फ़ेच: सामान्य कक्षा 6–8 के लिए बंद (सक्रिय करने हेतु प्रतियोगी चुनें)")}
-        </div>
+        </div>` : ""}
       `;
       } else {
+        const obGoalLbl = (goalOpts.find((g) => g.id === d.goalCategory) || {}).title || d.goalCategory || "—";
+        const obStreamLblMap = { science: obT("Science", "विज्ञान"), arts: obT("Arts", "कला"), commerce: obT("Commerce", "वाणिज्य"), neet: "NEET UG", jee: "JEE Main & Advanced", pcmb: "PCMB", pcm: "PCM", pcb: "PCB", custom: obT("Custom", "कस्टम") };
+        const obStreamLbl = obStreamLblMap[d.stream] || d.stream || "";
+        const obTrackId = d.targetTrackId || (_sharedPickDefaultTrackForProfile ? _sharedPickDefaultTrackForProfile(d.goalCategory || "board", d.board || "BSEB", d.classLevel || "12th") : "");
+        let obTrackObj = obTracks.find((tr) => tr.id === obTrackId);
+        if (!obTrackObj && d.goalCategory === "competitive" && _sharedGetTracksForProfile) {
+          obTrackObj = _sharedGetTracksForProfile("entrance", d.classLevel || "6th", d.board || "BSEB").find((tr) => tr.id === d.targetTrackId);
+        }
+        const obSubjectLbls = (d.enabledSubjects || []).map((sid) => {
+          const match = subOpts.find((s) => s.id === sid);
+          return match ? match.lbl : portalObSubjectLabel(fn.baseSubjectIdPortal(sid), d.studyMedium === "en");
+        });
+        const obRows = [
+          [obT("Name", "नाम"), d.studentName || "—"],
+          [obT("State", "राज्य"), d.studentState || "—"],
+          [obT("District", "ज़िला"), d.studentDistrict || "—"],
+          [obT("Medium", "माध्यम"), d.studyMedium === "en" ? "English" : "हिंदी"],
+          [obT("Goal", "लक्ष्य"), obGoalLbl]
+        ];
+        if (d.goalCategory !== "competitive") obRows.push([obT("Board", "बोर्ड"), d.board || "—"]);
+        obRows.push([obT("Class", "कक्षा"), d.classLevel || "—"]);
+        if (d.goalCategory === "board" && state.portalObStreamChosen && obStreamLbl) obRows.push([obT("Stream", "संकाय"), obStreamLbl]);
+        if (obTrackObj) obRows.push([obT("Exam Track", "परीक्षा ट्रैक"), obTrackObj.name || obTrackObj.id]);
+        obRows.push([obT("Subjects", "विषय"), obSubjectLbls.length > 0 ? obSubjectLbls.join(", ") : "—"]);
+        obRows.push([obT("Daily Target", "दैनिक लक्ष्य"), `${qGoal} ${obT("Qs", "प्रश्न")} · ${cGoal} ${obT("cards", "कार्ड")} · ${chGoal} ${obT("chapters", "अध्याय")} (~${estMins} ${obT("min/day", "मिनट/दिन")})`]);
         body = `
-        <div class="onboarding-title">🌱 ${obT("Your Lightweight Starter Goal", "आपका हल्का स्टार्टर लक्ष्य")}</div>
-        <div class="onboarding-sub">${obT("Chhoti shuruaat, roz consistency. Theme AbhyasOS Obsidian Dark rahega — Settings se Studio Light ya koi bhi theme badal sakte ho.", "छोटी शुरुआत, रोज़ consistency। Theme AbhyasOS Obsidian Dark रहेगा — Settings से Studio Light या अन्य थीम चुनें।")}</div>
-        <div class="ob-slider-card">
-          <div class="ob-slider-header">
-            <span class="ob-slider-title">🎯 ${obT("Daily Practice Questions", "दैनिक अभ्यास प्रश्न")}</span>
-            <span class="ob-slider-val" id="pObValQuestions">${qGoal} ${obT("Qs/day", "प्रश्न/दिन")}</span>
-          </div>
-          <input type="range" class="ob-range-input" id="sliderPortalObQuestions" min="10" max="60" step="5" value="${qGoal}" />
+        <div class="onboarding-title">✅ ${obT("Review Your Setup", "अपना सेटअप देखें")}</div>
+        <div class="onboarding-sub">${obT("Sab sahi hai to Start dabao — peeche jaakar kabhi bhi badal sakte ho.", "सब सही है तो शुरू करें दबाएँ — पीछे जाकर कभी भी बदल सकते हैं।")}</div>
+        <div style="border:1px solid var(--border);border-radius:12px;background:var(--bg);padding:2px 12px;">
+          ${obRows.map((r, ri) => `<div style="display:flex;justify-content:space-between;align-items:center;gap:12px;padding:9px 0;${ri < obRows.length - 1 ? "border-bottom:1px solid var(--border);" : ""}"><span style="font-size:12px;color:var(--muted);flex-shrink:0;">${fn.esc(r[0])}</span><span style="font-size:13px;font-weight:700;color:var(--ink);text-align:right;min-width:0;">${fn.esc(r[1])}</span></div>`).join("")}
         </div>
-        <div class="ob-slider-card">
-          <div class="ob-slider-header">
-            <span class="ob-slider-title">⚡ ${obT("Revision Flashcards", "रिवीजन फ्लैशकार्ड")}</span>
-            <span class="ob-slider-val" id="pObValCards">${cGoal} ${obT("cards/day", "कार्ड/दिन")}</span>
-          </div>
-          <input type="range" class="ob-range-input" id="sliderPortalObCards" min="5" max="40" step="5" value="${cGoal}" />
-        </div>
-        <div class="ob-slider-card">
-          <div class="ob-slider-header">
-            <span class="ob-slider-title">📖 ${obT("Unread Chapters Goal", "अपठित अध्याय लक्ष्य")}</span>
-            <span class="ob-slider-val" id="pObValChapters">${chGoal} ${obT("ch/day", "अध्याय/दिन")}</span>
-          </div>
-          <input type="range" class="ob-range-input" id="sliderPortalObChapters" min="1" max="3" step="1" value="${chGoal}" />
-        </div>
-        <div class="ob-tier-banner">
-          <span id="pObTierLabel">${tierLbl}</span>
-          <span id="pObEstTime">⏱ ~${estMins} ${obT("min / day", "मिनट / दिन")}</span>
+        <div class="ob-tier-banner" style="margin-top:10px;">
+          <span>${fn.esc(tierLbl)}</span>
+          <span>⏱ ~${estMins} ${obT("min / day", "मिनट / दिन")}</span>
         </div>
       `;
       }
@@ -28094,17 +28437,16 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
         <div class="onboarding-modal">
           <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
             <span style="font-size:11px;font-weight:900;color:var(--brand);">${obT(`STEP ${step} OF ${totalSteps}`, `चरण ${step} / ${totalSteps}`)} · ${progressPct}%</span>
-            <button type="button" class="btn btn-sm" id="btnPortalObSkip">${obT("Skip", "छोड़ें")}</button>
           </div>
           <div class="onboarding-progress-track"><div class="onboarding-progress-fill" style="width:${progressPct}%;"></div></div>
           ${step === 1 && state.portalGoogleAuth && state.portalGoogleAuth.signedIn ? `
-            <div style="margin:10px 0 12px;padding:10px 12px;border-radius:12px;border:1px solid rgba(16,185,129,0.35);background:rgba(16,185,129,0.08);">
-              <div style="font-size:12.5px;font-weight:800;color:#10b981;">✓ ${obT("Signed in as", "लॉगिन है:")} ${fn.esc(state.portalGoogleAuth.email || state.portalGoogleAuth.displayName || "Student")}</div>
+            <div style="margin:8px 0 12px;padding:7px 11px;border-radius:999px;border:1px solid rgba(16,185,129,0.35);background:rgba(16,185,129,0.08);">
+              <div style="font-size:12px;font-weight:700;color:#10b981;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">✓ ${obT("Signed in as", "लॉगिन है:")} ${fn.esc(state.portalGoogleAuth.email || state.portalGoogleAuth.displayName || "Student")}</div>
             </div>
           ` : step === 1 && !state.portalGuestMode ? `
-            <div style="margin:10px 0 12px;padding:12px;border-radius:12px;border:1px solid var(--border);background:color-mix(in srgb, var(--brand) 6%, var(--bg));">
-              <div style="font-size:12.5px;font-weight:900;color:var(--ink);margin-bottom:4px;">☁️ ${obT("Save your study progress in Cloud", "अपनी पढ़ाई का प्रोग्रेस क्लाउड में सेव करें")}</div>
-              <div style="font-size:11.5px;color:var(--muted);margin-bottom:10px;">${obT("Sign in with Google so your chapters, XP, and tests stay safe across devices.", "Google से लॉगिन करें ताकि आपके अध्याय, XP और टेस्ट सुरक्षित रहें।")}</div>
+            <div style="margin:8px 0 12px;padding:11px;border-radius:12px;border:1px solid var(--border);background:color-mix(in srgb, var(--brand) 6%, var(--bg));">
+              <div style="font-size:12.5px;font-weight:800;color:var(--ink);margin-bottom:3px;">☁️ ${obT("Save your progress in the cloud", "अपनी प्रगति क्लाउड में सेव करें")}</div>
+              <div style="font-size:11.5px;color:var(--muted);margin-bottom:9px;">${obT("Sign in so your chapters, XP, and tests stay safe on every device.", "साइन इन करें ताकि अध्याय, XP और टेस्ट हर डिवाइस पर सुरक्षित रहें।")}</div>
               <div style="display:flex;gap:8px;flex-wrap:wrap;">
                 <button type="button" class="btn btn-primary btn-sm" id="btnPortalObGoogleSignIn" style="flex:1;">🔐 ${obT("Continue with Google", "Google से लॉगिन करें")}</button>
                 <button type="button" class="btn btn-sm" id="btnPortalObOtherAuth">${obT("Other options", "अन्य विकल्प")}</button>
@@ -28112,12 +28454,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
             </div>
           ` : ""}
           <div class="onboarding-step-stage dir-${state.portalOnboardingStepDir}">${body}</div>
-          <div class="onboarding-footer">
-            ${step > 1 ? `<button type="button" class="btn btn-sm" id="btnPortalObPrev">← ${obT("Back", "पीछे")}</button>` : "<span></span>"}
-            <div style="display:flex;gap:8px;align-items:center;">
-              ${step < totalSteps ? `<button type="button" class="btn btn-primary btn-sm" id="btnPortalObNext">${obT("Continue →", "आगे बढ़ें →")}</button>` : `<button type="button" class="btn btn-primary btn-sm" id="btnPortalObFinish">✓ ${obT("Start Studying", "शुरू करें")}</button>`}
-            </div>
-          </div>
+          ${stepKey === "overview" ? `<div style="margin-top:12px;padding:10px 12px;border-radius:11px;border:1.5px dashed var(--border);text-align:center;font-size:12px;font-weight:800;color:var(--muted);cursor:pointer;" id="portalObOverviewFinish" role="button" tabindex="0">${obT("👉 Tap here to start studying", "👉 पढ़ाई शुरू करने के लिए यहाँ टैप करें")}</div>` : ""}
         </div>
       </div>
     `;
@@ -28600,13 +28937,61 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
         state.portalOnboardingDraft.studentName = this.value.slice(0, 48);
       };
       const obDistEl = document.getElementById("selectPortalObDistrict");
-      if (obDistEl) obDistEl.onchange = function() {
-        state.portalOnboardingDraft.studentDistrict = this.value || "Patna";
+      if (obDistEl) obDistEl.oninput = function() {
+        state.portalOnboardingDraft.studentDistrict = this.value.slice(0, 48);
       };
+      const obStateEl = document.getElementById("selectPortalObState");
+      if (obStateEl) obStateEl.onchange = function() {
+        state.portalOnboardingDraft.studentState = this.value;
+        state.portalOnboardingDraft.studentDistrict = "";
+        fn.renderDashboard();
+      };
+      if (state.portalOnboardingOpen && !state.portalApproxLocationRequested && typeof fetch === "function") {
+        state.portalApproxLocationRequested = true;
+        fetch("https://ipapi.co/json/").then(function(r) {
+          return r && r.ok ? r.json() : null;
+        }).then(function(geo) {
+          if (!geo || geo.error) return;
+          let region = String(geo.region || "").trim();
+          if (region === "National Capital Territory of Delhi") region = "Delhi";
+          const city = String(geo.city || "").trim();
+          if (state.portalOnboardingDraft.studentState || state.portalOnboardingDraft.studentDistrict) return;
+          if (region) state.portalOnboardingDraft.studentState = region;
+          if (city) state.portalOnboardingDraft.studentDistrict = city;
+          const stNow = document.getElementById("selectPortalObState");
+          if (stNow && region) stNow.value = region;
+          const distNow = document.getElementById("selectPortalObDistrict");
+          if (distNow && city) distNow.value = city;
+        }).catch(function() {
+        });
+      }
       fn.bindPortalCommunityEvents();
+      const advancePortalOnboardingStep = function() {
+        const keys = getPortalOnboardingStepKeys();
+        if (state.portalOnboardingStep < keys.length) {
+          state.portalOnboardingStepDir = "next";
+          state.portalOnboardingStep++;
+        }
+      };
+      const maybeAdvanceFromProfile = function() {
+        const dr = state.portalOnboardingDraft;
+        if (String(dr.studentName || "").trim() && String(dr.studentState || "").trim() && String(dr.studentDistrict || "").trim()) {
+          advancePortalOnboardingStep();
+          fn.renderDashboard();
+        }
+      };
+      [obNameEl, obDistEl].forEach((el) => {
+        if (!el) return;
+        el.addEventListener("blur", maybeAdvanceFromProfile);
+        el.addEventListener("keydown", function(ev) {
+          if (ev.key === "Enter") maybeAdvanceFromProfile();
+        });
+      });
+      if (obStateEl) obStateEl.addEventListener("change", maybeAdvanceFromProfile);
       document.querySelectorAll("[data-p-ob-med]").forEach((b) => {
         b.onclick = function() {
           state.portalOnboardingDraft.studyMedium = this.getAttribute("data-p-ob-med") === "en" ? "en" : "hi";
+          advancePortalOnboardingStep();
           fn.renderDashboard();
         };
       });
@@ -28614,36 +28999,159 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
         b.onclick = function() {
           state.portalOnboardingDraft.goalCategory = this.getAttribute("data-p-ob-goal") || "board";
           portalSyncOnboardingSubjects(state.portalOnboardingDraft);
+          advancePortalOnboardingStep();
           fn.renderDashboard();
         };
       });
-      document.querySelectorAll("[data-p-ob-board]").forEach((b) => {
-        b.onclick = function() {
-          state.portalOnboardingDraft.board = this.getAttribute("data-p-ob-board") || "BSEB";
-          portalSyncOnboardingSubjects(state.portalOnboardingDraft);
+      const obBoardSel = document.getElementById("selectPortalObBoard");
+      if (obBoardSel) obBoardSel.onchange = function() {
+        if (!this.value) return;
+        state.portalObBoardChosen = true;
+        state.portalOnboardingDraft.board = this.value;
+        const draftNow = state.portalOnboardingDraft;
+        if ((draftNow.classLevel === "11th" || draftNow.classLevel === "12th" || draftNow.classLevel === "12th+") && state.portalObStreamChosen) buildPortalObStreamSubjects(draftNow, true);
+        else if (state.portalObClassChosen && draftNow.classLevel !== "11th" && draftNow.classLevel !== "12th" && draftNow.classLevel !== "12th+") {
+          if (draftNow.board === "BSEB") buildPortalObBiharSubjects(draftNow);
+          else portalSyncOnboardingSubjects(draftNow);
+        }
+        fn.renderDashboard();
+      };
+      const obClassSel = document.getElementById("selectPortalObClass");
+      if (obClassSel) obClassSel.onchange = function() {
+        if (!this.value) return;
+        state.portalObClassChosen = true;
+        state.portalOnboardingDraft.classLevel = this.value;
+        const draftNow = state.portalOnboardingDraft;
+        if (draftNow.classLevel === "11th" || draftNow.classLevel === "12th" || draftNow.classLevel === "12th+") {
+          if (state.portalObStreamChosen) buildPortalObStreamSubjects(draftNow, true);
+        } else if (draftNow.board === "BSEB") {
+          buildPortalObBiharSubjects(draftNow);
+        } else {
+          portalSyncOnboardingSubjects(draftNow);
+        }
+        fn.renderDashboard();
+      };
+      const obStreamSel = document.getElementById("selectPortalObStream");
+      if (obStreamSel) obStreamSel.onchange = function() {
+        if (!this.value) return;
+        state.portalObStreamChosen = true;
+        state.portalOnboardingDraft.stream = this.value;
+        buildPortalObStreamSubjects(state.portalOnboardingDraft, false);
+        // Initialize comingSoonSubjects with respect to max subject limit
+        const spec = getPortalObStreamSpec(this.value);
+        const lockedCount = (spec.locked || []).length;
+        const defaultChecksCount = (spec.defaultChecks || []).length;
+        const allowedComing = Math.max(0, MAX_SUBJECTS - lockedCount - defaultChecksCount);
+        const comingList = (spec.comingSoon || []).slice(0, allowedComing);
+        state.portalOnboardingDraft.comingSoonSubjects = [...comingList];
+        fn.renderDashboard();
+      };
+      document.querySelectorAll("[data-p-ob-comingsoon-check]").forEach((b) => {
+        b.onchange = function() {
+          const base = this.getAttribute("data-p-ob-comingsoon-check");
+          const draftNow = state.portalOnboardingDraft;
+          const set = new Set(draftNow.comingSoonSubjects || []);
+          const enabledCount = (draftNow.enabledSubjects || []).length;
+          const maxComing = Math.max(0, MAX_SUBJECTS - enabledCount);
+          if (this.checked) {
+            if (set.size >= maxComing) {
+              // Exceeds max allowed subjects, revert checkbox
+              this.checked = false;
+            } else {
+              set.add(base);
+            }
+          } else {
+            set.delete(base);
+          }
+          draftNow.comingSoonSubjects = Array.from(set);
           fn.renderDashboard();
         };
       });
-      document.querySelectorAll("[data-p-ob-class]").forEach((b) => {
-        b.onclick = function() {
-          state.portalOnboardingDraft.classLevel = this.getAttribute("data-p-ob-class") || "12th";
-          portalSyncOnboardingSubjects(state.portalOnboardingDraft);
+      const obExamSel = document.getElementById("selectPortalObExam");
+      if (obExamSel) obExamSel.onchange = function() {
+        if (!this.value) return;
+        state.portalObExamChosen = true;
+        state.portalObStreamChosen = true;
+        state.portalOnboardingDraft.targetTrackId = this.value;
+        state.portalOnboardingDraft.board = "CBSE";
+        state.portalOnboardingDraft.stream = this.value === "neet_ug" ? "neet" : this.value === "jee_main_adv" ? "jee" : "science";
+        buildPortalObStreamSubjects(state.portalOnboardingDraft, false);
+        fn.renderDashboard();
+      };
+      const obEntranceClassSel = document.getElementById("selectPortalObEntranceClass");
+      if (obEntranceClassSel) obEntranceClassSel.onchange = function() {
+        if (!this.value) return;
+        state.portalObClassChosen = true;
+        state.portalOnboardingDraft.classLevel = this.value;
+        buildPortalObStreamSubjects(state.portalOnboardingDraft, true);
+        advancePortalOnboardingStep();
+        fn.renderDashboard();
+      };
+      const obCompTrackSel = document.getElementById("selectPortalObCompTrack");
+      if (obCompTrackSel) obCompTrackSel.onchange = function() {
+        if (!this.value) return;
+        state.portalObCompChosen = true;
+        state.portalObCompClassChosen = false;
+        state.portalOnboardingDraft.targetTrackId = this.value;
+        fn.renderDashboard();
+      };
+      const obCompClassSel = document.getElementById("selectPortalObCompClass");
+      if (obCompClassSel) obCompClassSel.onchange = function() {
+        if (!this.value) return;
+        const draftNow = state.portalOnboardingDraft;
+        state.portalObCompClassChosen = true;
+        draftNow.classLevel = this.value;
+        const compTrack = (_sharedGetTracksForProfile ? _sharedGetTracksForProfile("entrance", draftNow.classLevel, draftNow.board || "BSEB") : []).find((tr) => tr.id === draftNow.targetTrackId);
+        const recBases = compTrack && Array.isArray(compTrack.recommendedSubjects) && compTrack.recommendedSubjects.length > 0 ? compTrack.recommendedSubjects : ["mathematics", "physics", "chemistry", "biology", "english"];
+        const langBase = draftNow.languageSubject === "urdu" ? "urdu" : "hindi";
+        draftNow.enabledSubjects = [...new Set([...recBases, langBase])].map((b) => portalObSubjectId(b, draftNow));
+        advancePortalOnboardingStep();
+        fn.renderDashboard();
+      };
+      document.querySelectorAll("[data-p-ob-subject-check]").forEach((b) => {
+        b.onchange = function() {
+          const base = this.getAttribute("data-p-ob-subject-check");
+          const draftNow = state.portalOnboardingDraft;
+          const sid = portalObSubjectId(base, draftNow);
+          const set = new Set(draftNow.enabledSubjects || []);
+          if (this.checked) set.add(sid);
+          else set.delete(sid);
+          draftNow.enabledSubjects = Array.from(set);
           fn.renderDashboard();
         };
       });
-      document.querySelectorAll("[data-p-ob-track]").forEach((b) => {
-        b.onclick = function() {
-          state.portalOnboardingDraft.targetTrackId = this.getAttribute("data-p-ob-track") || "";
-          fn.renderDashboard();
-        };
-      });
-      document.querySelectorAll("[data-p-ob-stream]").forEach((b) => {
-        b.onclick = function() {
-          state.portalOnboardingDraft.stream = this.getAttribute("data-p-ob-stream") || "pcmb";
-          portalSyncOnboardingSubjects(state.portalOnboardingDraft);
-          fn.renderDashboard();
-        };
-      });
+      const obLangSel = document.getElementById("selectPortalObLanguage");
+      if (obLangSel) obLangSel.onchange = function() {
+        if (!this.value) return;
+        const draftNow = state.portalOnboardingDraft;
+        draftNow.languageSubject = this.value;
+        if (draftNow.classLevel === "11th" || draftNow.classLevel === "12th" || draftNow.classLevel === "12th+") {
+          buildPortalObStreamSubjects(draftNow, true);
+        } else {
+          const set = new Set(draftNow.enabledSubjects || []);
+          ["hindi", "urdu"].forEach((lb) => set.delete(portalObSubjectId(lb, draftNow)));
+          set.add(portalObSubjectId(this.value, draftNow));
+          draftNow.enabledSubjects = Array.from(set);
+        }
+        advancePortalOnboardingStep();
+        fn.renderDashboard();
+      };
+      const obBiharLangSel = document.getElementById("selectPortalObBiharLang");
+      if (obBiharLangSel) obBiharLangSel.onchange = function() {
+        if (!this.value) return;
+        const draftNow = state.portalOnboardingDraft;
+        draftNow.biharSecondLang = this.value;
+        draftNow.languageSubject = this.value;
+        state.portalObBiharLangChosen = true;
+        buildPortalObBiharSubjects(draftNow);
+        fn.renderDashboard();
+        setTimeout(function() {
+          if (state.portalOnboardingOpen && state.portalOnboardingStep === getPortalOnboardingStepKeys().indexOf("boardClass") + 1) {
+            advancePortalOnboardingStep();
+            fn.renderDashboard();
+          }
+        }, 900);
+      };
       document.querySelectorAll("[data-p-ob-sub]").forEach((b) => {
         b.onclick = function() {
           const sid = this.getAttribute("data-p-ob-sub");
@@ -28692,6 +29200,42 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
         state.portalOnboardingDraft.chaptersGoal = Number(this.value) || 1;
         syncPortalObIntensityReadout();
       };
+      if (slCh) slCh.onchange = function() {
+        state.portalObTargetCustom = false;
+        advancePortalOnboardingStep();
+        fn.renderDashboard();
+      };
+      const obCustomClose = document.getElementById("btnPortalObCustomClose");
+      if (obCustomClose) obCustomClose.onclick = function() {
+        state.portalObTargetCustom = false;
+        fn.renderDashboard();
+      };
+      const obCustomBackdrop = document.getElementById("portalObCustomBackdrop");
+      if (obCustomBackdrop) obCustomBackdrop.onclick = function(ev) {
+        if (ev.target === obCustomBackdrop) {
+          state.portalObTargetCustom = false;
+          fn.renderDashboard();
+        }
+      };
+      document.querySelectorAll("[data-p-ob-level]").forEach((b) => {
+        b.onclick = function() {
+          const presets = { gentle: [10, 5, 1], board: [25, 10, 1], topper: [40, 15, 2] };
+          const pr = presets[this.getAttribute("data-p-ob-level")];
+          if (!pr) return;
+          state.portalObTargetCustom = false;
+          state.portalOnboardingDraft.dailyTargetGoal = pr[0];
+          state.portalOnboardingDraft.cardsGoal = pr[1];
+          state.portalOnboardingDraft.chaptersGoal = pr[2];
+          advancePortalOnboardingStep();
+          fn.renderDashboard();
+        };
+      });
+      document.querySelectorAll("[data-p-ob-custom]").forEach((b) => {
+        b.onclick = function() {
+          state.portalObTargetCustom = true;
+          fn.renderDashboard();
+        };
+      });
       const obPrev = document.getElementById("btnPortalObPrev");
       if (obPrev) obPrev.onclick = function() {
         if (state.portalOnboardingStep > 1) {
@@ -28702,7 +29246,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
       };
       const obNext = document.getElementById("btnPortalObNext");
       if (obNext) obNext.onclick = function() {
-        if (state.portalOnboardingStep < 3) {
+        if (state.portalOnboardingStep < getPortalOnboardingStepKeys().length) {
           state.portalOnboardingStepDir = "next";
           state.portalOnboardingStep++;
           fn.renderDashboard();
@@ -28718,6 +29262,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
       if (obOtherAuth) {
         obOtherAuth.onclick = function() {
           state.portalAuthModalOpen = true;
+          state.portalAuthGateAutoOpened = false;
           state.portalAuthError = "";
           fn.renderDashboard();
         };
@@ -28736,6 +29281,12 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
       }
       const finishPortalOnboarding = function() {
         portalSyncOnboardingSubjects(state.portalOnboardingDraft);
+        if ((state.portalOnboardingDraft.classLevel === "11th" || state.portalOnboardingDraft.classLevel === "12th" || state.portalOnboardingDraft.classLevel === "12th+") && ["science", "arts", "commerce", "neet", "jee"].includes(state.portalOnboardingDraft.stream)) {
+          buildPortalObStreamSubjects(state.portalOnboardingDraft, true);
+        }
+        if (state.portalOnboardingDraft.board === "BSEB" && ["6th", "7th", "8th", "9th", "10th"].includes(state.portalOnboardingDraft.classLevel)) {
+          buildPortalObBiharSubjects(state.portalOnboardingDraft);
+        }
         state.enabledSubjectsSet = new Set(state.portalOnboardingDraft.enabledSubjects);
         state.studyMedium = state.portalOnboardingDraft.studyMedium === "en" ? "en" : "hi";
         state.modelPapers = [];
@@ -28743,6 +29294,10 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
         state.rawSubjectsIndex = [];
         if (state.portalOnboardingDraft.targetTrackId) state.portalExamPackTrackId = state.portalOnboardingDraft.targetTrackId;
         state.portalOnboardingOpen = false;
+        if (typeof history !== "undefined" && state.portalObHistoryStep > 0) {
+          try { history.go(-state.portalObHistoryStep); } catch (_e) {}
+          state.portalObHistoryStep = 0;
+        }
         state.portalStudentAvatar = state.portalOnboardingDraft.studentAvatar || "scholar";
         const themeResOnb = fn.getPortalAllowedThemesResolution();
         let chosenTheme = fn.normalizePortalThemeId(
@@ -28769,17 +29324,27 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
             classLevel: state.portalOnboardingDraft.classLevel,
             stream: state.portalOnboardingDraft.stream || "pcmb",
             targetTrackId: state.portalOnboardingDraft.targetTrackId || "",
-            district: state.portalOnboardingDraft.studentDistrict || "Patna"
+            district: state.portalOnboardingDraft.studentDistrict || "",
+            studentState: state.portalOnboardingDraft.studentState || "",
+            comingSoonSubjects: state.portalOnboardingDraft.comingSoonSubjects || []
           }));
         } catch (_e) {
         }
         if (window.AndroidBridge && window.AndroidBridge.applyOnboardingWizardJson) {
           window.AndroidBridge.applyOnboardingWizardJson(JSON.stringify(state.portalOnboardingDraft));
         }
+        if (window.AndroidBridge && window.AndroidBridge.setOnboardingDone) {
+          try {
+            window.AndroidBridge.setOnboardingDone(true);
+          } catch (_e) {
+          }
+        }
         fn.renderDashboard();
       };
       const obFinish = document.getElementById("btnPortalObFinish");
       if (obFinish) obFinish.onclick = finishPortalOnboarding;
+      const obFinishZone = document.getElementById("portalObOverviewFinish");
+      if (obFinishZone) obFinishZone.onclick = function() { finishPortalOnboarding(); };
       document.querySelectorAll("[data-portal-dismiss-note-sub]").forEach((b) => {
         b.onclick = function() {
           fn.clearPortalInProgressNote(this.getAttribute("data-portal-dismiss-note-sub") || "", Number(this.getAttribute("data-portal-dismiss-note-ch") || 0));
@@ -29092,6 +29657,9 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
       renderPortalStreakModalHtml,
       portalSyncOnboardingSubjects,
       renderPortalOnboardingWizardHtml,
+      getPortalObStreamSpec,
+      portalObSubjectLabel,
+      portalObSubjectId,
       renderPortalTargetWizardControlsHtml,
       renderPortalTargetModalHtml,
       launchInTestsTab,
@@ -34593,6 +35161,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
         fn.closeAllPortalModals();
         state.portalAuthStep = "welcome";
         state.portalAuthModalOpen = true;
+        state.portalAuthGateAutoOpened = false;
         state.portalAuthError = "";
         state.portalAuthNotice = "";
         state.portalConsentHighlight = false;

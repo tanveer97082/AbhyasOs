@@ -80,7 +80,10 @@
       portalModules.dashboard.createDashboardModalsAndEvents(ctx);
     }
     if (portalModules.tests) {
-      portalModules.tests.createCbtTimersProctoringAndHistory(ctx);
+      portalModules.tests.createCbtTimerLockAndHistory(ctx);
+      portalModules.tests.createTeamTestControllerAndView(ctx);
+      portalModules.tests.createTeamTestModalEvents(ctx);
+      portalModules.tests.createPortalFeatureOverlays(ctx);
       portalModules.tests.createCbtSubmissionTestsAndEvents(ctx);
       portalModules.tests.createCbtLiveExamAndEvents(ctx);
     }

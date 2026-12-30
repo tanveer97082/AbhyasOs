@@ -42,7 +42,10 @@ const BUNDLE_DEFS = [
     registerName: 'tests',
     exports: [
       'createPaperGeneratorAndPracticeSets',
-      'createCbtTimersProctoringAndHistory',
+      'createCbtTimerLockAndHistory',
+      'createTeamTestControllerAndView',
+      'createTeamTestModalEvents',
+      'createPortalFeatureOverlays',
       'createCbtSubmissionTestsAndEvents',
       'createCbtLiveExamAndEvents',
     ],

@@ -33,13 +33,14 @@ jobs:
             npm install --no-audit --no-fund
           fi
           npm run test:portal
+          node --check apps/android/portal-src/portal_loader.js
           for f in apps/android/portal-src/js/*.js; do
             node --check "$f"
           done
           npm run build:portal
-          if ! git diff --exit-code -- apps/android/app/src/main/assets/portal/exam_portal.js apps/android/app/src/main/assets/portal/exam_portal.css; then
+          if ! git diff --exit-code -- apps/android/app/src/main/assets/portal/exam_portal.css apps/android/app/src/main/assets/portal/portal_loader.js apps/android/app/src/main/assets/portal/portal_core.js apps/android/app/src/main/assets/portal/portal_comm_admin.js apps/android/app/src/main/assets/portal/portal_mode_dashboard.js apps/android/app/src/main/assets/portal/portal_mode_revision.js apps/android/app/src/main/assets/portal/portal_mode_tests.js; then
             echo "::error::apps/android portal assets are stale. Run 'npm run build:portal' and commit updated outputs."
-            git diff --stat -- apps/android/app/src/main/assets/portal/exam_portal.js apps/android/app/src/main/assets/portal/exam_portal.css
+            git diff --stat -- apps/android/app/src/main/assets/portal/
             exit 1
           fi
           npm run security:check

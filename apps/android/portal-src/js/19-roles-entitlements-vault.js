@@ -1190,10 +1190,10 @@
         state.subjectChapterCache.clear();
       } catch (_e) {
       }
-      if (MODE === "dashboard") fn.renderDashboard();
-      else if (MODE === "tests") fn.renderTestsView();
-      else if (MODE === "revision") fn.renderRevisionView();
-      else if (MODE === "notices") fn.renderNoticesView();
+      if (MODE === "dashboard" && typeof fn.renderDashboard === "function") fn.renderDashboard();
+      else if (MODE === "tests" && typeof fn.renderTestsView === "function") fn.renderTestsView();
+      else if (MODE === "revision" && typeof fn.renderRevisionView === "function") fn.renderRevisionView();
+      else if (MODE === "notices" && typeof fn.renderNoticesView === "function") fn.renderNoticesView();
     };
     window.onNativeAdminData = function(payloadJson) {
       state.portalAdminLoading = false;

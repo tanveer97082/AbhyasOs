@@ -291,7 +291,12 @@ val verifyBundledWebAssets by tasks.registering {
         val requiredFiles = listOf(
             "exam_portal.html",
             "portal/exam_portal.css",
-            "portal/exam_portal.js",
+            "portal/portal_loader.js",
+            "portal/portal_core.js",
+            "portal/portal_comm_admin.js",
+            "portal/portal_mode_dashboard.js",
+            "portal/portal_mode_revision.js",
+            "portal/portal_mode_tests.js",
             "portal/data/pyq/navodaya_jnvst.json",
             "portal/data/pyq/nmms_scholarship.json",
             "fonts/NotoNastaliqUrdu.woff2",

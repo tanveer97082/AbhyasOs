@@ -356,7 +356,13 @@
       const backBtn = document.getElementById("btnPortalNoticesBack");
       if (backBtn) {
         backBtn.onclick = function() {
-          fn.renderDashboard();
+          if (typeof fn.renderDashboard === "function") {
+            fn.renderDashboard();
+          } else if (window.AndroidBridge && typeof window.AndroidBridge.openDashboard === "function") {
+            window.AndroidBridge.openDashboard();
+          } else {
+            window.location.href = "./exam_portal.html?mode=dashboard";
+          }
         };
       }
       const refreshBtn = document.getElementById("btnPortalNoticesRefresh");

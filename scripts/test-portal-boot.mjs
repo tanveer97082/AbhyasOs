@@ -5,7 +5,7 @@ import vm from 'node:vm';
 
 const ROOT = process.cwd();
 const ASSETS_DIR = path.join(ROOT, 'apps', 'android', 'app', 'src', 'main', 'assets');
-const PORTAL_JS_PATH = path.join(ASSETS_DIR, 'portal', 'exam_portal.js');
+const PORTAL_DIR = path.join(ASSETS_DIR, 'portal');
 const SUBJECTS_INDEX_PATH = path.join(ASSETS_DIR, 'notes_data', 'subjects_index.json');
 
 function fail(msg) {
@@ -13,14 +13,27 @@ function fail(msg) {
   process.exit(1);
 }
 
-if (!fs.existsSync(PORTAL_JS_PATH)) {
-  fail(`Missing compiled portal bundle: ${PORTAL_JS_PATH}.`);
+const REQUIRED_PORTAL_JS = [
+  'portal_loader.js',
+  'portal_core.js',
+  'portal_comm_admin.js',
+  'portal_mode_dashboard.js',
+  'portal_mode_revision.js',
+  'portal_mode_tests.js',
+];
+for (const file of REQUIRED_PORTAL_JS) {
+  const full = path.join(PORTAL_DIR, file);
+  if (!fs.existsSync(full)) {
+    fail(`Missing compiled portal bundle: ${full}. Run 'npm run build:portal'.`);
+  }
 }
 if (!fs.existsSync(SUBJECTS_INDEX_PATH)) {
   fail(`Missing subjects_index.json: ${SUBJECTS_INDEX_PATH}`);
 }
 
-const portalCode = fs.readFileSync(PORTAL_JS_PATH, 'utf8');
+const portalBundles = Object.fromEntries(
+  REQUIRED_PORTAL_JS.map((f) => [f, fs.readFileSync(path.join(PORTAL_DIR, f), 'utf8')])
+);
 const idxJson = fs.readFileSync(SUBJECTS_INDEX_PATH, 'utf8');
 const idx = JSON.parse(idxJson);
 if (!Array.isArray(idx) || idx.length < 7) {
@@ -300,7 +313,21 @@ for (const mode of ['dashboard', 'revision', 'tests', 'notices', 'notices-sync-f
     Intl,
   });
 
-  vm.runInContext(portalCode, ctx, { filename: `exam_portal.${mode}.js` });
+  const modeBundleList = ['portal_core.js'];
+  if (effectiveMode === 'dashboard') {
+    modeBundleList.push('portal_comm_admin.js', 'portal_mode_dashboard.js');
+  } else if (effectiveMode === 'revision') {
+    modeBundleList.push('portal_mode_revision.js');
+  } else if (effectiveMode === 'tests') {
+    modeBundleList.push('portal_mode_tests.js');
+  }
+  for (const bundleFile of modeBundleList) {
+    vm.runInContext(portalBundles[bundleFile], ctx, { filename: bundleFile });
+  }
+  if (!ctx.window.__AbhyasPortal || typeof ctx.window.__AbhyasPortal.boot !== 'function') {
+    fail(`Mode "${mode}" did not register window.__AbhyasPortal.boot`);
+  }
+  ctx.window.__AbhyasPortal.boot();
 
   if (runtimeErrors.length > 0) {
     fail(`Mode "${mode}" logged runtime errors:\n  ${runtimeErrors.join('\n  ')}`);

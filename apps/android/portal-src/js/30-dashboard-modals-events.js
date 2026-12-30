@@ -1,6 +1,10 @@
   function createDashboardModalsAndEvents(ctx) {
     const { shared, state, fn } = ctx;
     const {
+      portalSyncOnboardingSubjects,
+      launchInTestsTab
+    } = fn;
+    const {
       getTracksForProfile: _sharedGetTracksForProfile,
       pickDefaultTrackForProfile: _sharedPickDefaultTrackForProfile,
       resolveSubjectsForStream: _sharedResolveSubjectsForStream,
@@ -180,34 +184,6 @@
         </div>
       </div>
     `;
-    }
-    function portalSyncOnboardingSubjects(draftObj) {
-      if (!draftObj) return;
-      if (_sharedResolveSubjectsForStream) {
-        draftObj.enabledSubjects = _sharedResolveSubjectsForStream(
-          draftObj.classLevel || "12th",
-          draftObj.board || "BSEB",
-          draftObj.stream || "pcmb",
-          draftObj.languageSubject || "hindi",
-          draftObj.enabledSubjects || []
-        );
-      } else {
-        const sfx = fn.portalClassSuffix(draftObj.classLevel, draftObj.board);
-        const mapped = Array.from(new Set((draftObj.enabledSubjects || []).map(function(id) {
-          return fn.baseSubjectIdPortal(id) + sfx;
-        })));
-        draftObj.enabledSubjects = mapped.length > 0 ? mapped : ["biology", "physics", "chemistry", "mathematics", "english", "hindi"].map(function(id) {
-          return id + sfx;
-        });
-      }
-      if (_sharedPickDefaultTrackForProfile && _sharedGetTracksForProfile) {
-        const validTracks = _sharedGetTracksForProfile(draftObj.goalCategory || "board", draftObj.classLevel || "12th", draftObj.board || "BSEB");
-        if (!validTracks.some(function(tr) {
-          return tr.id === draftObj.targetTrackId;
-        })) {
-          draftObj.targetTrackId = _sharedPickDefaultTrackForProfile(draftObj.goalCategory || "board", draftObj.board || "BSEB", draftObj.classLevel || "12th");
-        }
-      }
     }
     function getPortalOnboardingStepKeys() {
       return ["profile", "medium", "goal", "boardClass", "target", "overview"];
@@ -723,17 +699,6 @@
         </div>
       </div>
     `;
-    }
-    function launchInTestsTab(payload) {
-      if (!payload || typeof payload !== "object") {
-        fn.showActionError("Test configuration is unavailable.");
-        return;
-      }
-      if (window.AndroidBridge && window.AndroidBridge.launchTestFromDashboard) {
-        window.AndroidBridge.launchTestFromDashboard(JSON.stringify(payload));
-      } else {
-        window.startConfiguredTest(JSON.stringify(payload));
-      }
     }
     function bindDashboardEvents() {
       if (_sharedBindExamPackEvents) {
@@ -1836,14 +1801,12 @@
     const api = {
       renderPortalSubjectDetailModalHtml,
       renderPortalStreakModalHtml,
-      portalSyncOnboardingSubjects,
       renderPortalOnboardingWizardHtml,
       getPortalObStreamSpec,
       portalObSubjectLabel,
       portalObSubjectId,
       renderPortalTargetWizardControlsHtml,
       renderPortalTargetModalHtml,
-      launchInTestsTab,
       bindDashboardEvents
     };
     ctx.registerFn(api);

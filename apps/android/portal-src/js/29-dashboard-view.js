@@ -1,6 +1,13 @@
   function createDashboardView(ctx) {
     const { shared, state, fn } = ctx;
     const {
+      loadCompletedChaptersMap,
+      getSubjectCompletedNotesCount,
+      getOverallCompletedChaptersProgress,
+      getSubjectCompletedChaptersCount,
+      getOverallChapterCompletionProgress
+    } = fn;
+    const {
       getAvailableExamYears: _sharedGetAvailableExamYears,
       getActiveExamCalendar: _sharedGetActiveExamCalendar,
       renderCountdownCardHtml: _sharedRenderCountdownCardHtml,
@@ -88,76 +95,6 @@
         if (st.subjectId === subjectId && st.total > 0) count++;
       });
       return count;
-    }
-    function loadCompletedChaptersMap() {
-      const result = {};
-      const absorb = (raw) => {
-        if (!raw) return;
-        try {
-          const parsed = JSON.parse(raw);
-          if (Array.isArray(parsed)) {
-            parsed.forEach((k) => {
-              if (typeof k === "string" && k.includes(":")) result[k] = Date.now();
-            });
-          } else if (parsed && typeof parsed === "object") {
-            Object.keys(parsed).forEach((k) => {
-              if (k.includes(":") && parsed[k]) result[k] = Number(parsed[k]) || Date.now();
-            });
-          }
-        } catch (e) {
-        }
-      };
-      try {
-        absorb(localStorage.getItem(state.COMPLETED_CHAPTERS_STORAGE_KEY));
-      } catch (e) {
-      }
-      if (window.AndroidBridge && window.AndroidBridge.getCompletedChaptersJson) {
-        try {
-          const nativeRaw = window.AndroidBridge.getCompletedChaptersJson() || "{}";
-          absorb(nativeRaw);
-          if (Object.keys(result).length > 0) {
-            try {
-              localStorage.setItem(state.COMPLETED_CHAPTERS_STORAGE_KEY, JSON.stringify(result));
-            } catch (e) {
-            }
-          }
-        } catch (e) {
-        }
-      }
-      return result;
-    }
-    function getSubjectCompletedNotesCount(completedMap, subjectSummary) {
-      if (!subjectSummary || !Array.isArray(subjectSummary.chapterSummaries)) return 0;
-      let count = 0;
-      subjectSummary.chapterSummaries.forEach((ch) => {
-        if (completedMap[subjectSummary.id + ":" + ch.id]) count++;
-      });
-      return count;
-    }
-    function getOverallCompletedChaptersProgress(completedMap, subs) {
-      let total = 0;
-      let completed = 0;
-      (subs || []).forEach((s) => {
-        const chs = s.chapterSummaries || [];
-        total += chs.length;
-        chs.forEach((ch) => {
-          if (completedMap[s.id + ":" + ch.id]) completed++;
-        });
-      });
-      return {
-        completed,
-        total,
-        pct: total > 0 ? Math.round(completed / total * 100) : 0
-      };
-    }
-    function getSubjectCompletedChaptersCount(subjectId) {
-      const subs = fn.loadSubjectsIndex();
-      const sub = subs.find((s) => s.id === subjectId);
-      if (!sub) return 0;
-      return getSubjectCompletedNotesCount(loadCompletedChaptersMap(), sub);
-    }
-    function getOverallChapterCompletionProgress() {
-      return getOverallCompletedChaptersProgress(loadCompletedChaptersMap(), fn.loadSubjectsIndex());
     }
     function renderDashboard() {
       fn.syncNativePreLoginAndGuestChrome();
@@ -706,11 +643,6 @@
       computeOverallStats,
       computeWeakChapters,
       getSubjectMasteredChaptersCount,
-      loadCompletedChaptersMap,
-      getSubjectCompletedNotesCount,
-      getOverallCompletedChaptersProgress,
-      getSubjectCompletedChaptersCount,
-      getOverallChapterCompletionProgress,
       renderDashboard
     };
     ctx.registerFn(api);

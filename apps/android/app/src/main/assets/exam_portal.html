@@ -9,7 +9,7 @@
   <title>AbhyasOS — Science &amp; Entrance Portal</title>
   <!--
     AbhyasOS Offline Study Portal Shell
-    Loads modular offline stylesheet (./portal/exam_portal.css) and interactive portal engine (./portal/exam_portal.js).
+    Loads modular offline stylesheet (./portal/exam_portal.css) and mode-split portal engine (./portal/portal_loader.js).
     All assets resolve locally via WebViewAssetLoader (assets/portal/) without external network fonts.
   -->
   <style>
@@ -23,6 +23,6 @@
 </head>
 <body>
   <div id="app" class="page-wrap"><div class="portal-boot-msg">Loading AbhyasOS Study Portal...</div></div>
-  <script src="./portal/exam_portal.js"></script>
+  <script src="./portal/portal_loader.js"></script>
 </body>
 </html>

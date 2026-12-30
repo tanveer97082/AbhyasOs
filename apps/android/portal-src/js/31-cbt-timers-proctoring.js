@@ -1,6 +1,13 @@
   function createCbtTimersProctoringAndHistory(ctx) {
     const { shared, state, fn, MODE } = ctx;
     const {
+      stopTimer,
+      formatTime,
+      readExamEnvPortal,
+      exitExamLockPortal,
+      recordExamFocusViolationPortal
+    } = fn;
+    const {
       renderQuestionStatusBadgeHtml: _sharedRenderQuestionStatusBadgeHtml,
       renderHistoryAttemptCardHtml: _sharedRenderHistoryAttemptCardHtml,
       renderExamKpiGridHtml: _sharedRenderExamKpiGridHtml,
@@ -19,12 +26,6 @@
       bankItemToMistake: _sharedBankItemToMistake,
       ABHYAS_SUBJECT_BANKS: _sharedAbhyasSubjectBanks
     } = shared;
-    function stopTimer() {
-      if (state.timerInterval) {
-        clearInterval(state.timerInterval);
-        state.timerInterval = null;
-      }
-    }
     function startTimer() {
       stopTimer();
       if (!state.activeTest || state.activeTest.submitted) return;
@@ -67,48 +68,6 @@
         }
       }, 1e3);
     }
-    function formatTime(sec) {
-      const s = Math.max(0, sec | 0);
-      const h = Math.floor(s / 3600);
-      const m = Math.floor(s % 3600 / 60);
-      const r2 = s % 60;
-      const pad = (n2) => n2 < 10 ? "0" + n2 : "" + n2;
-      return h > 0 ? `${h}:${pad(m)}:${pad(r2)}` : `${pad(m)}:${pad(r2)}`;
-    }
-    function readExamEnvPortal() {
-      const fallbackOnline = navigator.onLine !== false;
-      const webFs = Boolean(document.fullscreenElement);
-      const fallback = {
-        isOnline: fallbackOnline,
-        networkType: fallbackOnline ? "Wi-Fi / Mobile Data" : "Offline",
-        dndGranted: false,
-        dndActive: false,
-        screenPinned: false,
-        fullscreenActive: webFs || state.examLockEnteredPortal,
-        isLocked: state.examLockEnteredPortal,
-        isNativeAndroid: Boolean(window.AndroidBridge && window.AndroidBridge.enterExamLockMode)
-      };
-      try {
-        const bridge = window.AndroidBridge || window.NativeBridge;
-        const raw = bridge && typeof bridge.getDeviceProtectionStatus === "function" ? bridge.getDeviceProtectionStatus() : bridge && typeof bridge.getExamEnvironmentStatus === "function" ? bridge.getExamEnvironmentStatus() : "";
-        if (raw) {
-          const p = JSON.parse(raw);
-          const resolvedOnline = typeof p.isOffline === "boolean" ? !p.isOffline : typeof p.isOnline === "boolean" ? p.isOnline : fallback.isOnline;
-          return {
-            isOnline: resolvedOnline,
-            networkType: p.networkType ? String(p.networkType) : fallback.networkType,
-            dndGranted: Boolean(p.dndGranted),
-            dndActive: Boolean(p.isDndEnabled != null ? p.isDndEnabled : p.dndActive),
-            screenPinned: Boolean(p.isScreenPinned != null ? p.isScreenPinned : p.screenPinned),
-            fullscreenActive: Boolean(p.isImmersive || p.fullscreenActive || p.isLocked || webFs),
-            isLocked: Boolean(p.isLocked != null ? p.isLocked : p.isImmersive),
-            isNativeAndroid: true
-          };
-        }
-      } catch (_e) {
-      }
-      return fallback;
-    }
     function enterExamLockPortal(enablePinning, enableDnd, enableImmersive) {
       const wantImm = enableImmersive !== false;
       state.examLockEnteredPortal = true;
@@ -121,46 +80,6 @@
         }
       } catch (_e) {
       }
-    }
-    function exitExamLockPortal() {
-      state.examLockEnteredPortal = false;
-      try {
-        if (window.AndroidBridge && typeof window.AndroidBridge.exitExamLockMode === "function") {
-          window.AndroidBridge.exitExamLockMode();
-        }
-      } catch (_e) {
-      }
-      try {
-        if (document.fullscreenElement && document.exitFullscreen) {
-          document.exitFullscreen().catch(function() {
-          });
-        }
-      } catch (_e) {
-      }
-    }
-    function recordExamFocusViolationPortal(_reason) {
-      if (!state.activeTest || state.activeTest.submitted) return;
-      const now = Date.now();
-      if (now - state.lastExamFocusViolationPortalMs < 1800) return;
-      state.lastExamFocusViolationPortalMs = now;
-      const maxW = state.activeTest.maxFocusWarnings || 3;
-      const nextCount = (state.activeTest.focusSwitches || 0) + 1;
-      state.activeTest.focusSwitches = nextCount;
-      state.activeTest.maxFocusWarnings = maxW;
-      if (nextCount >= maxW) {
-        state.activeTest.autoSubmittedByProctor = true;
-        state.activeTest.proctorNotice = fn.t(
-          `Focus left exam screen ${nextCount}/${maxW} times. Exam auto-submitted by Integrity Shield.`,
-          `परीक्षा स्क्रीन से ${nextCount}/${maxW} बार बाहर गए। परीक्षा स्वतः सबमिट हो गई।`
-        );
-        fn.triggerCompletionPop(fn.t(`🚨 Auto-Submitted · ${nextCount}/${maxW} Focus Switches`, `🚨 स्वतः सबमिट · ${nextCount}/${maxW} फ़ोकस स्विच`));
-        fn.submitActiveTest();
-        return;
-      }
-      state.activeTest.proctorNotice = nextCount === maxW - 1 ? fn.t(`⚠️ Focus Left Exam Screen — Warning ${nextCount}/${maxW} (Final Warning! Next switch auto-submits exam.)`, `⚠️ परीक्षा स्क्रीन छोड़ी — चेतावनी ${nextCount}/${maxW} (अंतिम चेतावनी! अगली बार परीक्षा स्वतः सबमिट हो जाएगी।)`) : fn.t(`⚠️ Focus Left Exam Screen — Warning ${nextCount}/${maxW}. Stay inside the exam screen.`, `⚠️ परीक्षा स्क्रीन छोड़ी — चेतावनी ${nextCount}/${maxW}। परीक्षा स्क्रीन पर बने रहें।`);
-      state.analytics.resumableTest = state.activeTest;
-      fn.persistAnalytics();
-      fn.renderLiveCbt();
     }
     function ensurePortalOverlayRoot() {
       let el = document.getElementById("portalFeatureOverlayRoot");
@@ -2532,16 +2451,11 @@
       bindTeamTestModalEvents(host);
     }
     const api = {
-      stopTimer,
       startTimer,
       stopTeamTestTimers,
       openTeamTestModal,
       closeTeamTestModal,
-      formatTime,
-      readExamEnvPortal,
       enterExamLockPortal,
-      exitExamLockPortal,
-      recordExamFocusViolationPortal,
       ensurePortalOverlayRoot,
       requestLaunchExamPortal,
       requestLaunchSprintPortal,

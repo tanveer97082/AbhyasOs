@@ -955,7 +955,7 @@
           if (document.hidden) return;
           const activeEl = document.activeElement;
           const isTyping = activeEl && (activeEl.tagName === "INPUT" || activeEl.tagName === "TEXTAREA" || activeEl.tagName === "SELECT");
-          if (MODE === "dashboard" && !state.activeTest && !state.pendingExamPortal && !isTyping) {
+          if (MODE === "dashboard" && !state.activeTest && !state.pendingExamPortal && !isTyping && typeof fn.requestPortalCommunitySync === "function") {
             fn.requestPortalCommunitySync();
           }
         }, 45e3);
@@ -978,7 +978,7 @@
         } catch (_e) {
         }
         try {
-          fn.stopTeamTestTimers();
+          if (typeof fn.stopTeamTestTimers === "function") fn.stopTeamTestTimers();
         } catch (_e) {
         }
         try {
@@ -1002,9 +1002,9 @@
         } else {
           if (state.pendingExamPortal || state.pendingSprintPortal) {
             state.examEnvPortal = fn.readExamEnvPortal();
-            fn.renderPortalFeatureOverlays();
+            if (typeof fn.renderPortalFeatureOverlays === "function") fn.renderPortalFeatureOverlays();
           }
-          if (MODE === "dashboard" && !state.activeTest && !state.pendingExamPortal) {
+          if (MODE === "dashboard" && !state.activeTest && !state.pendingExamPortal && typeof fn.requestPortalCommunitySync === "function") {
             fn.requestPortalCommunitySync();
           }
         }
@@ -1014,11 +1014,11 @@
       });
       window.addEventListener("online", function() {
         state.examEnvPortal = fn.readExamEnvPortal();
-        if (state.pendingExamPortal || state.pendingSprintPortal) fn.renderPortalFeatureOverlays();
+        if ((state.pendingExamPortal || state.pendingSprintPortal) && typeof fn.renderPortalFeatureOverlays === "function") fn.renderPortalFeatureOverlays();
       });
       window.addEventListener("offline", function() {
         state.examEnvPortal = fn.readExamEnvPortal();
-        if (state.pendingExamPortal || state.pendingSprintPortal) fn.renderPortalFeatureOverlays();
+        if ((state.pendingExamPortal || state.pendingSprintPortal) && typeof fn.renderPortalFeatureOverlays === "function") fn.renderPortalFeatureOverlays();
       });
       fn.syncNativeCompletedTestsCountPortal();
       window.__refreshPortalFai = renderFai;
@@ -1027,7 +1027,7 @@
       fn.fetchPortalRemoteConfigsOnStartup();
       fn.startPortalUninstallLockListener();
       fn.renderPortalGlobalOverlays();
-      fn.requestPortalCommunitySync();
+      if (typeof fn.requestPortalCommunitySync === "function") fn.requestPortalCommunitySync();
     }
     const api = {
       sanitizePortalAasanReply,

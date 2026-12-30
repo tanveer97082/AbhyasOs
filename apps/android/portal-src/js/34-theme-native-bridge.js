@@ -72,12 +72,12 @@
         state.portalFocusStore = fn.loadPortalFocusStore();
         if (MODE === "dashboard") {
           fn.syncPortalStudyXp(false);
-          fn.renderDashboard();
-          fn.requestPortalCommunitySync();
+          if (typeof fn.renderDashboard === "function") fn.renderDashboard();
+          if (typeof fn.requestPortalCommunitySync === "function") fn.requestPortalCommunitySync();
         } else if (MODE === "revision") {
-          fn.renderRevisionView();
+          if (typeof fn.renderRevisionView === "function") fn.renderRevisionView();
         } else if (MODE === "notices") {
-          fn.renderNoticesView();
+          if (typeof fn.renderNoticesView === "function") fn.renderNoticesView();
         }
       };
       window.openRevisionContext = function(subjectId, chapterId) {
@@ -500,7 +500,7 @@
         state.activeTest = null;
         state.cbtChoiceNotice = "";
         fn.syncNativeExamModePortal(false);
-        fn.renderPortalFeatureOverlays();
+        if (typeof fn.renderPortalFeatureOverlays === "function") fn.renderPortalFeatureOverlays();
       };
       window.onNativeExamFocusLost = function(reason) {
         fn.recordExamFocusViolationPortal(reason || "app_switched");
@@ -519,7 +519,7 @@
             isLocked: typeof p.isLocked === "boolean" ? p.isLocked : state.examEnvPortal.isLocked,
             isNativeAndroid: true
           });
-          if (state.pendingExamPortal || state.pendingSprintPortal) fn.renderPortalFeatureOverlays();
+          if ((state.pendingExamPortal || state.pendingSprintPortal) && typeof fn.renderPortalFeatureOverlays === "function") fn.renderPortalFeatureOverlays();
         } catch (_e) {
         }
       };
@@ -743,7 +743,7 @@
       window.onOfflineAiModelStatus = function(payload) {
         fn.refreshPortalAiModelStatusFromBridge(payload);
         fn.renderFai();
-        if (state.portalOnboardingOpen) {
+        if (state.portalOnboardingOpen && typeof fn.renderDashboard === "function") {
           fn.renderDashboard();
         }
       };

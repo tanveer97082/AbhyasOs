@@ -306,8 +306,15 @@
       const enPrimary = fn.useEnglishFor(cur.subjectId);
       if (cur.submitted) {
         fn.syncNativeExamModePortal(false);
-        fn.setPortalAppHtml(renderPostSubmitAnalyticsHtmlPortal(cur, useEnCbt, showBothCbt, enPrimary, isUrdu) + fn.renderPortalLeaderboardModalHtml());
+        const lbHtml = typeof fn.renderPortalLeaderboardModalHtml === "function" ? fn.renderPortalLeaderboardModalHtml() : "";
+        fn.setPortalAppHtml(renderPostSubmitAnalyticsHtmlPortal(cur, useEnCbt, showBothCbt, enPrimary, isUrdu) + lbHtml);
         bindLiveCbtEvents();
+        if (state.portalLeaderboardOpen && typeof fn.renderPortalLeaderboardModalHtml !== "function" && window.__AbhyasPortal && typeof window.__AbhyasPortal.ensureCommAdmin === "function") {
+          window.__AbhyasPortal.ensureCommAdmin().then(function() {
+            if (typeof fn.renderPortalGlobalOverlays === "function") fn.renderPortalGlobalOverlays();
+          }).catch(function() {
+          });
+        }
         return;
       }
       fn.syncNativeExamModePortal(true);
@@ -837,7 +844,7 @@
         state.testHistoryTabPortal = "history";
         fn.renderPortalFeatureOverlays();
       };
-      fn.bindPortalCommunityEvents();
+      if (typeof fn.bindPortalCommunityEvents === "function") fn.bindPortalCommunityEvents();
       const printBtn = document.getElementById("btnPrintActiveTest");
       if (printBtn) printBtn.onclick = function() {
         if (state.activeTest) fn.printSessionAsA4Pdf(state.activeTest);

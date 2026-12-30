@@ -59,7 +59,15 @@ if (fs.existsSync(portalSrcJsDir)) {
       process.exit(chk.status ?? 1);
     }
   }
-  console.log(`[verify] portal-src JS syntax checks passed (${portalModules.length} files)`);
+  const portalLoaderPath = path.join(ROOT, 'apps', 'android', 'portal-src', 'portal_loader.js');
+  if (fs.existsSync(portalLoaderPath)) {
+    const chkL = spawnSync(process.execPath, ['--check', portalLoaderPath], { cwd: ROOT, stdio: 'inherit' });
+    if (chkL.status !== 0) {
+      console.error('[verify] FAILED: portal loader syntax check failed');
+      process.exit(chkL.status ?? 1);
+    }
+  }
+  console.log(`[verify] portal-src JS syntax checks passed (${portalModules.length} files + loader)`);
 }
 const portalPyqDir = path.join(ROOT, 'apps', 'android', 'app', 'src', 'main', 'assets', 'portal', 'data', 'pyq');
 if (fs.existsSync(portalPyqDir)) {

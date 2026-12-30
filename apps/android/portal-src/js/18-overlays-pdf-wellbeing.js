@@ -1051,11 +1051,28 @@
       }
       let out = _sharedRenderQuestionReportModalHtml ? _sharedRenderQuestionReportModalHtml(state.studyMedium === "en") : "";
       if (MODE !== "dashboard") {
-        out += fn.renderPortalAuthModalHtml();
-        out += fn.renderPortalLeaderboardModalHtml();
-        out += renderPortalUninstallModalHtml();
-        out += fn.renderPortalCourseChangerModalHtml();
-        out += fn.renderPortalInfoPagesModalHtml();
+        const wantsCommModal = Boolean(
+          state.portalAuthModalOpen ||
+          state.portalLeaderboardOpen ||
+          state.portalCourseChangerOpen ||
+          state.portalInfoPagesOpen ||
+          state.portalAdminModalOpen
+        );
+        if (typeof fn.renderPortalAuthModalHtml === "function") {
+          out += fn.renderPortalAuthModalHtml();
+          out += fn.renderPortalLeaderboardModalHtml();
+          out += renderPortalUninstallModalHtml();
+          out += fn.renderPortalCourseChangerModalHtml();
+          out += fn.renderPortalInfoPagesModalHtml();
+        } else {
+          out += renderPortalUninstallModalHtml();
+          if (wantsCommModal && window.__AbhyasPortal && typeof window.__AbhyasPortal.ensureCommAdmin === "function") {
+            window.__AbhyasPortal.ensureCommAdmin().then(function() {
+              if (typeof fn.renderPortalGlobalOverlays === "function") fn.renderPortalGlobalOverlays();
+            }).catch(function() {
+            });
+          }
+        }
       }
       out += renderPortalEbooksModalHtml();
       out += renderPortalPdfModalHtml();
@@ -1064,7 +1081,7 @@
       out += fn.renderPortalViewAsPillHtml();
       host.innerHTML = out;
       if (MODE !== "dashboard") {
-        fn.bindPortalAuthModalEvents();
+        if (typeof fn.bindPortalAuthModalEvents === "function") fn.bindPortalAuthModalEvents();
         bindPortalUninstallModalEvents();
       }
       const viewAsWrap = document.getElementById("portalViewAsPillWrap");

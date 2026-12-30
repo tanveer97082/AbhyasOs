@@ -1,7 +1,53 @@
+  const portalModules = {};
+  let activeCtx = null;
+  let commAdminBooted = false;
+  let commAdminLoadPromise = null;
+
+  function bootCommAdminIfReady(ctx) {
+    if (commAdminBooted || !ctx) return false;
+    const mod = portalModules.comm_admin;
+    if (!mod) return false;
+    commAdminBooted = true;
+    mod.createCommunityAndAuthOtp(ctx);
+    mod.createAdminModalsAndCommunityUi(ctx);
+    mod.createPortalCommunityEvents(ctx);
+    return true;
+  }
+
+  function ensureCommAdmin() {
+    if (commAdminBooted) return Promise.resolve(true);
+    if (portalModules.comm_admin && activeCtx) {
+      bootCommAdminIfReady(activeCtx);
+      return Promise.resolve(true);
+    }
+    if (commAdminLoadPromise) return commAdminLoadPromise;
+    commAdminLoadPromise = new Promise((resolve, reject) => {
+      const script = document.createElement("script");
+      script.src = "./portal/portal_comm_admin.js";
+      script.async = false;
+      script.onload = function() {
+        try {
+          if (activeCtx) bootCommAdminIfReady(activeCtx);
+          resolve(true);
+        } catch (err) {
+          commAdminLoadPromise = null;
+          reject(err);
+        }
+      };
+      script.onerror = function() {
+        commAdminLoadPromise = null;
+        reject(new Error("Failed to load portal_comm_admin.js"));
+      };
+      document.head.appendChild(script);
+    });
+    return commAdminLoadPromise;
+  }
+
   function bootPortalRuntime(shared) {
     const params = new URLSearchParams(window.location.search);
     const MODE = params.get("mode") || "dashboard";
     const ctx = createPortalContext(shared, MODE);
+    activeCtx = ctx;
     initBasePortalState(ctx);
     createCoreHelpers(ctx);
     createQuickRevCoreAndAudio(ctx);
@@ -12,23 +58,32 @@
     hydrateOverlayConfigState(ctx);
     const rolesEntitlementsAndVault = createRolesEntitlementsAndVault(ctx);
     ctx.state.portalStudioRulesText = rolesEntitlementsAndVault.PORTAL_STUDIO_RULES_TEMPLATES.strict;
-    createCommunityAndAuthOtp(ctx);
-    createAdminModalsAndCommunityUi(ctx);
-    createPortalCommunityEvents(ctx);
-    createRevisionBuildersAndSheets(ctx);
-    createRevisionStudioView(ctx);
+    createSharedCrossModeHelpers(ctx);
+    bootCommAdminIfReady(ctx);
+    if (portalModules.revision) {
+      portalModules.revision.createRevisionBuildersAndSheets(ctx);
+      portalModules.revision.createRevisionStudioView(ctx);
+    }
     createContentBundlesAndNotices(ctx);
-    createRevisionStudioEvents(ctx);
+    if (portalModules.revision) {
+      portalModules.revision.createRevisionStudioEvents(ctx);
+    }
     createCbtHelpersDataLoadersAndPool(ctx);
     ctx.state.analytics = ctx.fn.loadAnalytics();
     ctx.state.savedQuestions = ctx.fn.loadSavedQuestions();
     ctx.state.cbtExamThemePortal = ctx.fn.loadCbtExamThemePortal();
-    createPaperGeneratorAndPracticeSets(ctx);
-    createDashboardView(ctx);
-    createDashboardModalsAndEvents(ctx);
-    createCbtTimersProctoringAndHistory(ctx);
-    createCbtSubmissionTestsAndEvents(ctx);
-    createCbtLiveExamAndEvents(ctx);
+    if (portalModules.tests) {
+      portalModules.tests.createPaperGeneratorAndPracticeSets(ctx);
+    }
+    if (portalModules.dashboard) {
+      portalModules.dashboard.createDashboardView(ctx);
+      portalModules.dashboard.createDashboardModalsAndEvents(ctx);
+    }
+    if (portalModules.tests) {
+      portalModules.tests.createCbtTimersProctoringAndHistory(ctx);
+      portalModules.tests.createCbtSubmissionTestsAndEvents(ctx);
+      portalModules.tests.createCbtLiveExamAndEvents(ctx);
+    }
     const themeAndBridge = createThemeAndNativeBridgeCallbacks(ctx);
     initPortalOnboardingDraft(ctx);
     const floatingAi = createFloatingAiTutorAndBoot(ctx);
@@ -158,4 +213,12 @@
     sanitizeAllowedThemesList,
     sanitizeFeatureGrantsMap
   };
-  bootPortalRuntime(sharedDeps);
+  window.__AbhyasPortal = {
+    registerModule(name, factories) {
+      portalModules[name] = factories;
+    },
+    boot() {
+      bootPortalRuntime(sharedDeps);
+    },
+    ensureCommAdmin
+  };

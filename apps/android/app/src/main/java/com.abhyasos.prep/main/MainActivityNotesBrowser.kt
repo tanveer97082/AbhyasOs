@@ -14,6 +14,7 @@ import android.widget.TextView
 import androidx.core.content.ContextCompat
 import com.google.android.material.button.MaterialButton
 import com.google.android.material.card.MaterialCardView
+import com.google.android.material.dialog.MaterialAlertDialogBuilder
 import kotlin.math.roundToInt
 
 
@@ -22,6 +23,43 @@ internal fun MainActivity.renderNotesSubjectsLanding() {
     container.removeAllViews()
     val visible = visibleSubjectSummaries()
     if (visible.isEmpty()) return
+
+    // Class ≤10 Science follows the official NCERT/BSEB pattern: one unified
+    // Science book (Physics+Chemistry+Biology chapters together), not three
+    // separate subject cards. Chapters keep a per-chapter subject tag.
+    val scienceGroupSubs = visible.filter { sub ->
+        val base = AppPreferences.baseSubjectIdOf(sub.id)
+        val sfx = AppPreferences.classSuffixOf(sub.id)
+        (base == "physics" || base == "chemistry" || base == "biology") && sfx in setOf("6", "7", "8", "9", "10")
+    }
+    val displayVisible: List<SubjectSummaryModel> = if (scienceGroupSubs.size > 1) {
+        val out = mutableListOf<SubjectSummaryModel>()
+        var scienceInserted = false
+        visible.forEach { sub ->
+            if (sub in scienceGroupSubs) {
+                if (!scienceInserted) {
+                    scienceInserted = true
+                    out.add(
+                        SubjectSummaryModel(
+                            id = "__science__",
+                            nameHindi = "विज्ञान",
+                            nameEnglish = "Science",
+                            shortCode = "SCI",
+                            totalMarksLabel = "कक्षा 10 · 80 अंक (BSEB/CBSE)",
+                            subtitleHindi = "विज्ञान",
+                            units = scienceGroupSubs.flatMap { it.units },
+                            chapterSummaries = scienceGroupSubs.flatMap { it.chapterSummaries }
+                        )
+                    )
+                }
+            } else {
+                out.add(sub)
+            }
+        }
+        out
+    } else {
+        visible
+    }
 
     val pal = resolveNativeThemePalette()
     val dark = AppPreferences.isDarkThemeActive(this)
@@ -37,7 +75,7 @@ internal fun MainActivity.renderNotesSubjectsLanding() {
     val gap = (10 * dp).roundToInt()
 
     var i = 0
-    while (i < visible.size) {
+    while (i < displayVisible.size) {
         val row = LinearLayout(this).apply {
             orientation = LinearLayout.HORIZONTAL
             isBaselineAligned = false
@@ -48,7 +86,7 @@ internal fun MainActivity.renderNotesSubjectsLanding() {
         }
 
         for (col in 0..1) {
-            val sub = visible.getOrNull(i + col)
+            val sub = displayVisible.getOrNull(i + col)
             if (sub == null) {
                 val spacer = View(this).apply {
                     layoutParams = LinearLayout.LayoutParams(0, 1, 1f).apply {
@@ -72,7 +110,11 @@ internal fun MainActivity.renderNotesSubjectsLanding() {
                 isFocusable = true
                 setOnClickListener {
                     runUiSafely("Open subject units") {
-                        openSubjectUnitsBrowser(sub)
+                        if (sub.id == "__science__") {
+                            showScienceChapterPicker(scienceGroupSubs)
+                        } else {
+                            openSubjectUnitsBrowser(sub)
+                        }
                     }
                 }
             }
@@ -136,11 +178,21 @@ internal fun MainActivity.renderNotesSubjectsLanding() {
                 ).apply { topMargin = (4 * dp).roundToInt() }
             }
 
-            val completedCount = AppPreferences.getCompletedChapterCountForSubject(
-                this,
-                sub.id,
-                sub.chapterSummaries.map { it.id }.toSet()
-            )
+            val completedCount = if (sub.id == "__science__") {
+                scienceGroupSubs.sumOf { ssub ->
+                    AppPreferences.getCompletedChapterCountForSubject(
+                        this,
+                        ssub.id,
+                        ssub.chapterSummaries.map { it.id }.toSet()
+                    )
+                }
+            } else {
+                AppPreferences.getCompletedChapterCountForSubject(
+                    this,
+                    sub.id,
+                    sub.chapterSummaries.map { it.id }.toSet()
+                )
+            }
             val marksView = TextView(this).apply {
                 val completeText = when {
                     completedCount <= 0 -> sub.totalMarksLabel
@@ -174,6 +226,45 @@ internal fun MainActivity.renderNotesSubjectsLanding() {
         container.addView(row)
         i += 2
     }
+}
+
+
+/**
+ * Unified NCERT/BSEB Science chapter picker for Class ≤10: Physics,
+ * Chemistry and Biology chapters in one list (one official Science book),
+ * each chapter labelled with its subject tag above the chapter title.
+ * Tapping a chapter opens the native notes reader for that chapter.
+ */
+internal fun MainActivity.showScienceChapterPicker(scienceSubs: List<SubjectSummaryModel>) {
+    if (scienceSubs.isEmpty()) return
+    val isEn = printState.studyMedium == StudyMedium.ENGLISH
+    val labels = ArrayList<String>()
+    val targets = ArrayList<Pair<String, Int>>()
+    scienceSubs.forEach { ss ->
+        val base = AppPreferences.baseSubjectIdOf(ss.id)
+        val tag = when (base) {
+            "physics" -> if (isEn) "⚡ Physics" else "⚡ भौतिकी"
+            "chemistry" -> if (isEn) "🧪 Chemistry" else "🧪 रसायन विज्ञान"
+            "biology" -> if (isEn) "🧬 Biology" else "🧬 जीव विज्ञान"
+            else -> if (isEn) ss.nameEnglish else ss.nameHindi
+        }
+        ss.chapterSummaries.forEach { ch ->
+            val title = if (isEn) ch.titleEnglish.ifBlank { ch.titleHindi } else ch.titleHindi.ifBlank { ch.titleEnglish }
+            labels.add("$tag · $title")
+            targets.add(ss.id to ch.id)
+        }
+    }
+    if (labels.isEmpty()) return
+    MaterialAlertDialogBuilder(this)
+        .setTitle(if (isEn) "Science — Chapters (NCERT)" else "विज्ञान — अध्याय (NCERT)")
+        .setItems(labels.toTypedArray()) { _, which ->
+            val target = targets.getOrNull(which) ?: return@setItems
+            runUiSafely("Open science chapter") {
+                loadSubject(target.first, target.second, switchToNotes = true)
+            }
+        }
+        .setNegativeButton(if (isEn) "Close" else "बंद करें", null)
+        .show()
 }
 
 

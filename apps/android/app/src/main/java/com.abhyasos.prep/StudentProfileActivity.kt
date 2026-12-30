@@ -499,7 +499,17 @@ class StudentProfileActivity : AppCompatActivity() {
         val districts = AppPreferences.BIHAR_DISTRICTS
         val pickedDistrict = districts.getOrElse(binding.spDistrict.selectedItemPosition) { selectedDistrict }
         val suffix = resolveClassBoardSuffix(selectedClass, selectedBoard)
-        val resolvedSubjects = selectedBaseSubs.map { "${it}$suffix" }.toSet()
+        // Competitive tracks: save ONLY the exam's fixed subjects.
+        val fixedBases = AppPreferences.competitiveFixedBasesFor(
+            selectedGoal,
+            selectedTrackId,
+            if ("urdu" in selectedBaseSubs && "hindi" !in selectedBaseSubs) "urdu" else "hindi"
+        )
+        val resolvedSubjects = if (fixedBases != null) {
+            fixedBases.map { it + suffix }.toSet()
+        } else {
+            selectedBaseSubs.map { "${it}$suffix" }.toSet()
+        }
 
         AppPreferences.setStudentName(this, cleanName)
         AppPreferences.setStudentDistrict(this, pickedDistrict)

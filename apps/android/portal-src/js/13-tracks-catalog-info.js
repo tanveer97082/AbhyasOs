@@ -647,6 +647,21 @@
   `;
   }
   function renderCountdownCardHtml(opts) {
+    if (!opts.activeSlot) {
+      return `
+      <section class="countdown-card">
+        <div class="countdown-head">
+          <div style="min-width:0;">
+            <div class="countdown-kicker">🎯 ${esc(opts.kickerText)}</div>
+            <div class="countdown-sub">${esc(opts.useEn ? "Exam schedule not announced yet" : "परीक्षा कार्यक्रम अभी घोषित नहीं है")}</div>
+          </div>
+          <div class="countdown-year-pills" role="group" aria-label="${esc(opts.yearAriaLabel)}">
+            ${opts.availYears.map((yr) => `<button type="button" class="countdown-year-btn ${yr === opts.year ? "active" : ""}" data-cd-year="${yr}">${yr}</button>`).join("")}
+          </div>
+        </div>
+      </section>
+    `;
+    }
     const cdParts = computeExamCountdown(opts.activeSlot.examIso);
     const subLabel = opts.useEn ? opts.activeSlot.labelEn : opts.activeSlot.labelHi;
     const subDate = opts.useEn ? opts.activeSlot.dateEn || opts.activeSlot.dateLabelEn || "" : opts.activeSlot.dateHi || opts.activeSlot.dateLabelHi || "";

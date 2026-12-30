@@ -4,61 +4,126 @@
     {
       "id": "bseb-2027-board",
       "title": "BSEB Class 12 Board Exam 2027",
-      "titleHi": "बीएसईबी कक्षा 12 बोर्ड परीक्षा 2027",
+      "titleHi": "\u092c\u0940\u090f\u0938\u0908\u092c\u0940 \u0915\u0915\u094d\u0937\u093e 12 \u092c\u094b\u0930\u094d\u0921 \u092a\u0930\u0940\u0915\u094d\u0937\u093e 2027",
       "date": "2027-02-02",
       "subject": "All Subjects",
       "type": "Board",
-      "classes": ["class12", "class11"],
+      "classes": [
+        "class12",
+        "class11"
+      ],
       "daysFromNow": null
     },
     {
       "id": "bseb-2027-class10",
       "title": "BSEB Class 10 Board Exam 2027",
-      "titleHi": "बीएसईबी कक्षा 10 बोर्ड परीक्षा 2027",
-      "date": "2027-02-10",
+      "titleHi": "\u092c\u0940\u090f\u0938\u0908\u092c\u0940 \u0915\u0915\u094d\u0937\u093e 10 \u092c\u094b\u0930\u094d\u0921 \u092a\u0930\u0940\u0915\u094d\u0937\u093e 2027",
+      "date": "2027-02-17",
       "subject": "All Subjects",
       "type": "Board",
-      "classes": ["class10", "class9"],
+      "classes": [
+        "class10",
+        "class9"
+      ],
       "daysFromNow": null
     },
     {
       "id": "neet-2027",
       "title": "NEET (UG) 2027",
-      "titleHi": "नीट (यूजी) 2027",
+      "titleHi": "\u0928\u0940\u091f (\u092f\u0942\u091c\u0940) 2027",
       "date": "2027-05-03",
       "subject": "Physics, Chemistry, Biology",
       "type": "Competitive",
-      "classes": ["neet_jee"],
+      "classes": [
+        "neet_jee"
+      ],
       "daysFromNow": null
     },
     {
       "id": "jee-main-2027",
       "title": "JEE Main 2027 (Session 1)",
-      "titleHi": "जेईई मेन 2027 (सत्र 1)",
+      "titleHi": "\u091c\u0947\u0908\u0908 \u092e\u0947\u0928 2027 (\u0938\u0924\u094d\u0930 1)",
       "date": "2027-01-20",
       "subject": "Physics, Chemistry, Mathematics",
       "type": "Competitive",
-      "classes": ["neet_jee"],
+      "classes": [
+        "neet_jee"
+      ],
       "daysFromNow": null
     },
     {
       "id": "cbse-2027-board",
       "title": "CBSE Class 12 Board Exam 2027",
-      "titleHi": "सीबीएसई कक्षा 12 बोर्ड परीक्षा 2027",
+      "titleHi": "\u0938\u0940\u092c\u0940\u090f\u0938\u0908 \u0915\u0915\u094d\u0937\u093e 12 \u092c\u094b\u0930\u094d\u0921 \u092a\u0930\u0940\u0915\u094d\u0937\u093e 2027",
       "date": "2027-02-15",
       "subject": "All Subjects",
       "type": "Board",
-      "classes": ["class12cbse", "class11cbse"],
+      "classes": [
+        "class12cbse",
+        "class11cbse"
+      ],
       "daysFromNow": null
     },
     {
       "id": "jnvst-2027",
       "title": "JNVST Class 6 Selection Test 2027",
-      "titleHi": "जेएनवीएसटी कक्षा 6 चयन परीक्षा 2027",
+      "titleHi": "\u091c\u0947\u090f\u0928\u0935\u0940\u090f\u0938\u091f\u0940 \u0915\u0915\u094d\u0937\u093e 6 \u091a\u092f\u0928 \u092a\u0930\u0940\u0915\u094d\u0937\u093e 2027",
       "date": "2027-04-15",
       "subject": "Mental Ability, Arithmetic, Language",
       "type": "School",
-      "classes": ["class6", "class7", "class8"],
+      "classes": [
+        "class6",
+        "class7",
+        "class8"
+      ],
+      "daysFromNow": null
+    },
+    {
+      "id": "jee-main-2027-1",
+      "title": "JEE Main 2027 (Session 1)",
+      "titleHi": "\u091c\u0947\u0908\u0908 \u092e\u0947\u0928 2027 (\u0938\u0924\u094d\u0930 1)",
+      "date": "2027-01-20",
+      "subject": "Physics, Chemistry, Mathematics",
+      "type": "Competitive",
+      "classes": [
+        "neet_jee"
+      ],
+      "daysFromNow": null
+    },
+    {
+      "id": "jee-main-2027-2",
+      "title": "JEE Main 2027 (Session 2)",
+      "titleHi": "\u091c\u0947\u0908\u0908 \u092e\u0947\u0928 2027 (\u0938\u0924\u094d\u0930 2)",
+      "date": "2027-04-02",
+      "subject": "Physics, Chemistry, Mathematics",
+      "type": "Competitive",
+      "classes": [
+        "neet_jee"
+      ],
+      "daysFromNow": null
+    },
+    {
+      "id": "cuet-ug-2027",
+      "title": "CUET UG 2027",
+      "titleHi": "CUET UG 2027",
+      "date": "2027-05-15",
+      "subject": "Multiple Subjects",
+      "type": "Competitive",
+      "classes": [
+        "cuet_ug"
+      ],
+      "daysFromNow": null
+    },
+    {
+      "id": "iiser-iat-2027",
+      "title": "IISER IAT 2027",
+      "titleHi": "\u0906\u0908\u0906\u0908\u090f\u0938\u0906\u0908\u0906\u0908 \u090f\u091f 2027",
+      "date": "2027-06-15",
+      "subject": "Physics, Chemistry, Maths, Biology",
+      "type": "Competitive",
+      "classes": [
+        "iiser_iat"
+      ],
       "daysFromNow": null
     }
   ]

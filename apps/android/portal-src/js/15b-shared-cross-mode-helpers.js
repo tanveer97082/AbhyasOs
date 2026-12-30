@@ -770,7 +770,13 @@
         if (!validTracks.some(function(tr) {
           return tr.id === draftObj.targetTrackId;
         })) {
-          draftObj.targetTrackId = _sharedPickDefaultTrackForProfile(draftObj.goalCategory || "board", draftObj.board || "BSEB", draftObj.classLevel || "12th");
+          // Wizard "entrance" goal means NEET/JEE/IAT/CUET, but
+          // getTracksForProfile("entrance") only returns under-10 tracks —
+          // never reset an explicitly picked competitive-entrance track.
+          const COMPETITIVE_ENTRANCE_IDS = ["neet_ug", "jee_main_adv", "iiser_iat", "iat_iiser", "cuet_ug", "board_neet_jee", "senior_olympiads", "olympiad_pcmb"];
+          if (!COMPETITIVE_ENTRANCE_IDS.includes(draftObj.targetTrackId)) {
+            draftObj.targetTrackId = _sharedPickDefaultTrackForProfile(draftObj.goalCategory || "board", draftObj.board || "BSEB", draftObj.classLevel || "12th");
+          }
         }
       }
     }

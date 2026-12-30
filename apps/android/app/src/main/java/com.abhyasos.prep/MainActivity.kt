@@ -195,8 +195,14 @@ class MainActivity : AppCompatActivity() {
     internal var isPortalGuestMode: Boolean = false
     internal var autoOneTapAttemptedThisSession: Boolean = false
 
-    internal fun visibleSubjectSummaries(): List<SubjectSummaryModel> =
-        subjectSummaries.filter { AppPreferences.isSubjectEnabled(this, it.id) }
+    internal fun visibleSubjectSummaries(): List<SubjectSummaryModel> {
+        val visible = subjectSummaries.filter { AppPreferences.isSubjectEnabled(this, it.id) }
+        // Competitive tracks (NEET/JEE/IAT/CUET/olympiads...): Notes shows
+        // ONLY the exam's fixed subjects. Board profiles untouched.
+        val fixedBases = AppPreferences.getCompetitiveFixedSubjectBases(this) ?: return visible
+        val filtered = visible.filter { AppPreferences.baseSubjectIdOf(it.id) in fixedBases }
+        return filtered.ifEmpty { visible }
+    }
 
     internal val imagePickerLauncher = registerForActivityResult(ActivityResultContracts.GetContent()) { uri: Uri? ->
         handleImagePickerResult(uri)

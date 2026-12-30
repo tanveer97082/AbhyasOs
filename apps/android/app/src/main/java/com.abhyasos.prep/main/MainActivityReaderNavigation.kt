@@ -292,6 +292,26 @@ internal fun MainActivity.runInChapterSearch(query: String, stepDir: Int) {
 }
 
 
+/**
+ * Official NCERT/BSEB pattern for Class ≤10 Science notes: one unified
+ * Science book, so the reader header shows the book plus the chapter's
+ * subject tag (Physics/Chemistry/Biology). Blank for other subjects.
+ */
+private fun sciencePartBookPrefix(subjectId: String, isUrdu: Boolean, useEnglish: Boolean): String {
+    val base = AppPreferences.baseSubjectIdOf(subjectId)
+    val sfx = AppPreferences.classSuffixOf(subjectId)
+    if (sfx !in setOf("6", "7", "8", "9", "10")) return ""
+    val tag = when (base) {
+        "physics" -> if (useEnglish || isUrdu) "⚡ Physics" else "⚡ भौतिकी"
+        "chemistry" -> if (useEnglish || isUrdu) "🧪 Chemistry" else "🧪 रसायन विज्ञान"
+        "biology" -> if (useEnglish || isUrdu) "🧬 Biology" else "🧬 जीव विज्ञान"
+        else -> return ""
+    }
+    val book = if (useEnglish || isUrdu) "Science" else "विज्ञान"
+    return "$book · $tag"
+}
+
+
 @SuppressLint("SetTextI18n")
 internal fun MainActivity.updateChapterUnitPickerLabel() {
     val summary = activeSubjectSummary
@@ -343,7 +363,9 @@ internal fun MainActivity.updateChapterUnitPickerLabel() {
         }
     }
     val topicCount = activeFocusedTopicsByChapter.values.sumOf { it.size }
-    val finalLabel = if (topicCount > 0) "$label · 🎯 $topicCount" else label
+    val sciPrefix = if (activeScope == ExportScope.BOOK) "" else sciencePartBookPrefix(summary.id, isUrdu, useEnglish)
+    val prefixedLabel = if (sciPrefix.isNotBlank()) "$sciPrefix · $label" else label
+    val finalLabel = if (topicCount > 0) "$prefixedLabel · 🎯 $topicCount" else prefixedLabel
     binding.notesReaderStage.tvActiveChapterUnitLabel.text = finalLabel
     binding.notesReaderStage.tvActiveChapterUnitLabel.layoutDirection =
         if (isUrdu) View.LAYOUT_DIRECTION_RTL else View.LAYOUT_DIRECTION_LTR

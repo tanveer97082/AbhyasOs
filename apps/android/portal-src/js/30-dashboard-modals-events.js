@@ -17,6 +17,156 @@
     } = shared;
     function renderPortalSubjectDetailModalHtml(subs, completedMap) {
       if (!state.portalSubjectDetailId) return "";
+      if (state.portalSubjectDetailId === "__science__") {
+        const sciSubs = (subs || []).filter((x) => {
+          const base = fn.baseSubjectIdPortal(x.id);
+          const lvl = Number(fn.portalClassLevelOf(x.id));
+          return (base === "physics" || base === "chemistry" || base === "biology") && lvl >= 6 && lvl <= 10;
+        });
+        if (!sciSubs.length) return "";
+        const sciDone = sciSubs.reduce((acc, s) => acc + fn.getSubjectCompletedNotesCount(completedMap, s), 0);
+        const sciTot = sciSubs.reduce((acc, s) => acc + (s.chapterSummaries || []).length, 0);
+        const sciPct = sciTot > 0 ? Math.round(sciDone / sciTot * 100) : 0;
+        const sciBarCls = sciPct >= 75 ? "high" : sciPct >= 40 ? "mid" : "low";
+        const sciIdSet = new Set(sciSubs.map((s) => s.id));
+        const sciHist = (state.analytics && Array.isArray(state.analytics.history) ? state.analytics.history : []).filter((h) => h && sciIdSet.has(h.subjectId));
+        const sciTests = sciHist.length;
+        const sciAvg = sciTests > 0 ? Math.round(sciHist.reduce((acc, h) => acc + Number(h.percentage != null ? h.percentage : h.accuracyPct || 0), 0) / sciTests) : 0;
+        const sciBest = sciTests > 0 ? Math.round(Math.max(...sciHist.map((h) => Number(h.percentage != null ? h.percentage : h.accuracyPct || 0)))) : sciAvg;
+        const sciHistQs = sciHist.reduce((acc, h) => acc + (Number(h.questionsAttempted) || (Number(h.correctCount) || 0) + (Number(h.wrongCount) || 0)), 0);
+        const sciRawTopics = Object.values(state.quickRev && state.quickRev.topicStats || {}).filter((x) => x && sciIdSet.has(x.subjectId) && x.total > 0);
+        const sciRevQs = sciRawTopics.reduce((acc, x) => acc + (Number(x.total) || 0), 0);
+        const sciQuestions = sciHistQs + sciRevQs;
+        const sciGrouped = new Map();
+        sciRawTopics.forEach((x) => {
+          const rawTitle = String(x.topic || "").trim();
+          if (!rawTitle) return;
+          const normKey = rawTitle.toLowerCase();
+          const prev = sciGrouped.get(normKey) || {
+            topic: rawTitle,
+            correct: 0,
+            total: 0,
+            sampleChapterId: Number(x.chapterId || 0),
+            sampleSubjectId: x.subjectId || sciSubs[0].id
+          };
+          prev.correct += Number(x.correct || 0);
+          prev.total += Number(x.total || 0);
+          if (!prev.sampleChapterId && Number(x.chapterId || 0) > 0) prev.sampleChapterId = Number(x.chapterId || 0);
+          sciGrouped.set(normKey, prev);
+        });
+        const sciScored = Array.from(sciGrouped.values()).map((t) => Object.assign({}, t, {
+          pct: Math.round(t.correct / Math.max(1, t.total) * 100)
+        }));
+        const sciWeak = sciScored.filter((t) => t.pct < 75).sort((a, b) => a.pct - b.pct || b.total - a.total).slice(0, 6);
+        const sciStrong = sciScored.filter((t) => t.pct >= 75).sort((a, b) => b.pct - a.pct || b.total - a.total).slice(0, 5);
+        const sciFocusHist = state.portalFocusStore && Array.isArray(state.portalFocusStore.history) ? state.portalFocusStore.history : [];
+        const sciFocusMins = sciFocusHist.filter((e) => e && sciIdSet.has(e.subjectId)).reduce((acc, e) => acc + Math.max(0, Number(e.minutes) || 0), 0);
+        const sciMistakes = (state.quickRev && Array.isArray(state.quickRev.mistakes) ? state.quickRev.mistakes : []).filter((m) => m && sciIdSet.has(m.subjectId)).length;
+        let firstUnreadSid = sciSubs[0].id;
+        let firstUnreadCh = 1;
+        let foundUnread = false;
+        sciSubs.forEach((ss) => {
+          (ss.chapterSummaries || []).forEach((ch) => {
+            if (!foundUnread && !completedMap[`${ss.id}:${ch.id}`]) {
+              foundUnread = true;
+              firstUnreadSid = ss.id;
+              firstUnreadCh = Number(ch.id || 1);
+            }
+          });
+        });
+        const sciTitle = fn.t("Science", "विज्ञान");
+        return `
+      <div class="onboarding-backdrop" id="portalSubjectDetailBackdrop" role="dialog" aria-modal="true" aria-label="${fn.esc(sciTitle)}">
+        <div class="onboarding-modal sub-detail-modal-card">
+          <div class="sub-detail-head">
+            <div class="mastery-sub-left">
+              <span class="mastery-sub-code">🧪</span>
+              <div style="min-width:0;">
+                <div class="sub-detail-title">${fn.esc(sciTitle)}</div>
+                <div class="sub-detail-subtitle">${fn.t("Subject Performance & Topic Insights", "विषय प्रदर्शन व टॉपिक विश्लेषण")}</div>
+              </div>
+            </div>
+            <button type="button" class="btn btn-sm" id="btnClosePortalSubjectDetail" aria-label="${fn.t("Close", "बंद करें")}">✕</button>
+          </div>
+          <div class="sub-detail-scroll">
+            <div class="sub-detail-progress-box">
+              <div class="sub-detail-progress-row">
+                <span>${fn.t("Completion Progress", "पूर्णता प्रगति")}</span>
+                <span class="mastery-pct-pill ${sciBarCls}">${sciPct}%</span>
+              </div>
+              <div class="mastery-bar-track"><div class="mastery-bar-fill ${sciBarCls}" style="width:${sciPct}%;"></div></div>
+            </div>
+            <div class="sub-detail-kpi-grid">
+              <div class="dash-kpi-cell">
+                <span class="dash-kpi-val">${sciTests}</span>
+                <span class="dash-kpi-lbl">${fn.t("Tests Taken", "पूर्ण टेस्ट")}</span>
+              </div>
+              <div class="dash-kpi-cell">
+                <span class="dash-kpi-val brand">${sciTests > 0 ? `${sciAvg}%` : "—"}</span>
+                <span class="dash-kpi-lbl">${fn.t("Avg Score", "औसत स्कोर")}</span>
+              </div>
+              <div class="dash-kpi-cell">
+                <span class="dash-kpi-val ok">${sciTests > 0 ? `${sciBest}%` : "—"}</span>
+                <span class="dash-kpi-lbl">${fn.t("Best Score", "सर्वश्रेष्ठ स्कोर")}</span>
+              </div>
+              <div class="dash-kpi-cell">
+                <span class="dash-kpi-val">${sciQuestions}</span>
+                <span class="dash-kpi-lbl">${fn.t("Questions Solved", "हल प्रश्न")}</span>
+              </div>
+            </div>
+            ${sciFocusMins > 0 || sciMistakes > 0 ? `
+              <div class="sub-detail-meta-pills">
+                ${sciFocusMins > 0 ? `<span class="sub-detail-meta-pill">⏱ ${sciFocusMins} ${fn.t("min focused", "मिनट फ़ोकस")}</span>` : ""}
+                ${sciMistakes > 0 ? `<span class="sub-detail-meta-pill warn">📕 ${sciMistakes} ${sciMistakes === 1 ? fn.t("mistake logged", "गलती दर्ज") : fn.t("mistakes logged", "गलतियाँ दर्ज")}</span>` : ""}
+              </div>
+            ` : ""}
+            <div class="sub-detail-section">
+              <div class="topic-rank-head weak">⚠ ${fn.t("Weak Topics", "कमज़ोर टॉपिक")} (${sciWeak.length})</div>
+              ${sciWeak.length === 0 ? `<div class="sub-detail-empty">${fn.t("No weak topics detected yet. Attempt quizzes or tests to see weak topics here.", "अभी कोई कमज़ोर टॉपिक नहीं मिला। क्विज़ या टेस्ट देने पर कमज़ोर टॉपिक यहाँ दिखेंगे।")}</div>` : `
+                <div class="sub-detail-topic-list">
+                  ${sciWeak.map((t) => `
+                    <div class="topic-rank-item">
+                      <div style="min-width:0;flex:1;">
+                        <div class="sub-detail-topic-name">${fn.esc(t.topic)}</div>
+                        <div class="sub-detail-topic-meta">${t.correct}/${t.total} ${fn.t("correct", "सही")}</div>
+                        <div class="topic-meter-track"><div class="topic-meter-fill ${t.pct < 50 ? "weak" : "mid"}" style="width:${Math.max(8, t.pct)}%;"></div></div>
+                      </div>
+                      <div style="display:flex;align-items:center;gap:6px;flex-shrink:0;">
+                        <span class="sub-detail-topic-pct weak">${t.pct}%</span>
+                        <button type="button" class="btn btn-sm" data-portal-sub-weak-fix="${fn.esc(t.sampleSubjectId || sciSubs[0].id)}" data-portal-sub-weak-ch="${t.sampleChapterId}" style="padding:3px 8px;font-size:10.6px;">${fn.t("Fix", "अभ्यास")}</button>
+                      </div>
+                    </div>
+                  `).join("")}
+                </div>
+              `}
+            </div>
+            <div class="sub-detail-section">
+              <div class="topic-rank-head strong">🏆 ${fn.t("Strong Topics", "मज़बूत टॉपिक")} (${sciStrong.length})</div>
+              ${sciStrong.length === 0 ? `<div class="sub-detail-empty">${fn.t("Score 75%+ on topics to build your strong topics list.", "75%+ सटीकता वाले मज़बूत टॉपिक यहाँ दिखेंगे।")}</div>` : `
+                <div class="sub-detail-topic-list">
+                  ${sciStrong.map((t) => `
+                    <div class="topic-rank-item">
+                      <div style="min-width:0;flex:1;">
+                        <div class="sub-detail-topic-name">${fn.esc(t.topic)}</div>
+                        <div class="sub-detail-topic-meta">${t.correct}/${t.total} ${fn.t("correct", "सही")}</div>
+                        <div class="topic-meter-track"><div class="topic-meter-fill strong" style="width:${t.pct}%;"></div></div>
+                      </div>
+                      <span class="sub-detail-topic-pct strong">${t.pct}%</span>
+                    </div>
+                  `).join("")}
+                </div>
+              `}
+            </div>
+          </div>
+          <div class="sub-detail-actions">
+            <button type="button" class="btn btn-sm" data-portal-sub-modal-notes="${fn.esc(firstUnreadSid)}" data-portal-sub-modal-ch="${firstUnreadCh}">📖 ${fn.t("Notes", "नोट्स")}</button>
+            <button type="button" class="btn btn-sm" data-portal-sub-modal-rev="${fn.esc(sciSubs[0].id)}">⚡ ${fn.t("Revision", "रिवीज़न")}</button>
+            <button type="button" class="btn btn-primary btn-sm" data-portal-sub-modal-practice="${fn.esc(sciSubs[0].id)}">🎯 ${fn.t("Practice", "अभ्यास")}</button>
+          </div>
+        </div>
+      </div>
+    `;
+      }
       const subObj = (subs || []).find((x) => x && x.id === state.portalSubjectDetailId);
       if (!subObj) return "";
       const isUr = fn.isUrduSubjectPortal(subObj.id);
@@ -239,15 +389,14 @@
       const row = PORTAL_OB_SUBJECT_LABELS[base] || { en: base, hi: base, icon: "📘" };
       return `${row.icon} ${isEn ? row.en : row.hi}`;
     }
+    // Maximum total subjects allowed for senior streams (Arts, Commerce, Science). Adjust as needed.
+    const MAX_SUBJECTS = 8;
     function getPortalObStreamSpec(stream) {
       if (stream === "neet") return { locked: ["physics", "chemistry", "biology", "english"], checks: ["mathematics"], defaultChecks: [] };
       if (stream === "jee") return { locked: ["physics", "chemistry", "mathematics", "english"], checks: ["biology"], defaultChecks: [] };
       if (stream === "arts") return { locked: ["english", "history", "politicalscience", "economics"], checks: ["mathematics"], defaultChecks: [], comingSoon: ["geography", "psychology", "sociology", "philosophy", "homescience", "finearts"] };
       if (stream === "commerce") return { locked: ["english", "economics"], checks: ["mathematics"], defaultChecks: ["mathematics"], comingSoon: ["accountancy", "businessstudies", "computerscience"] };
       return { locked: ["physics", "chemistry", "english"], checks: ["mathematics", "biology"], defaultChecks: ["mathematics", "biology"] };
-      const MAX_SUBJECTS = 8;
-      // Maximum total subjects allowed for senior streams (Arts, Commerce, Science). Adjust as needed.
-
     }
     function portalObSubjectId(base, draft) {
       if (base === "history" || base === "politicalscience" || base === "economics") {
@@ -1432,6 +1581,12 @@
         }
         if (state.portalOnboardingDraft.board === "BSEB" && ["6th", "7th", "8th", "9th", "10th"].includes(state.portalOnboardingDraft.classLevel)) {
           buildPortalObBiharSubjects(state.portalOnboardingDraft);
+        }
+        if (typeof fn.getCompetitiveFixedSubjectBases === "function") {
+          const fixedBases = fn.getCompetitiveFixedSubjectBases();
+          if (fixedBases && fixedBases.length) {
+            state.portalOnboardingDraft.enabledSubjects = (state.portalOnboardingDraft.enabledSubjects || []).filter((sid) => fixedBases.includes(fn.baseSubjectIdPortal(sid)));
+          }
         }
         state.enabledSubjectsSet = new Set(state.portalOnboardingDraft.enabledSubjects);
         state.studyMedium = state.portalOnboardingDraft.studyMedium === "en" ? "en" : "hi";

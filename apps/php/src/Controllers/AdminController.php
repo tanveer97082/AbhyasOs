@@ -225,3 +225,102 @@ final class AdminController
         ];
     }
 }
+
+    // Exam Calendar Management
+    public function adminExams(): never
+    {
+        $actor = RoleMiddleware::requireCan('dashboard.view');
+        $pdo = Database::pdo();
+
+        $stmt = $pdo->query("SELECT id, title, title_hi, date, subject, type, classes, created_at, updated_at FROM exams ORDER BY date ASC");
+        $exams = [];
+        foreach ($stmt as $row) {
+            $exams[] = [
+                'id' => $row['id'],
+                'title' => $row['title'],
+                'titleHi' => $row['title_hi'] ?? '',
+                'date' => $row['date'],
+                'subject' => $row['subject'] ?? '',
+                'type' => $row['type'],
+                'classes' => json_decode($row['classes'], true) ?? [],
+                'createdAt' => $row['created_at'],
+                'updatedAt' => $row['updated_at'],
+            ];
+        }
+
+        Http::json($exams);
+    }
+
+    public function adminExamCreate(): never
+    {
+        $actor = RoleMiddleware::requireCan('exams.manage');
+        $data = Http::jsonDecode();
+
+        $allowedTypes = ['board', 'competitive', 'school'];
+        $type = $data['type'] ?? '';
+        if (!in_array($type, $allowedTypes)) {
+            Http::error(400, 'Invalid exam type');
+        }
+
+        $pdo = Database::pdo();
+        $stmt = $pdo->prepare(
+            "INSERT INTO exams (id, title, title_hi, date, subject, type, classes, created_at, updated_at) VALUES (?, ?, ?, ?, ?, ?, ?, NOW(), NOW())"
+        );
+        $classesJson = json_encode($data['classes'] ?? []);
+        $stmt->execute([
+            $data['id'],
+            $data['title'] ?? '',
+            $data['titleHi'] ?? '',
+            $data['date'] ?? '',
+            $data['subject'] ?? '',
+            $type,
+            $classesJson,
+        ]);
+
+        Http::json(['success' => true, 'id' => $data['id']]);
+    }
+
+    public function adminExamUpdate(): never
+    {
+        $actor = RoleMiddleware::requireCan('exams.manage');
+        $data = Http::jsonDecode();
+        $id = $data['id'] ?? '';
+
+        if (!$id) {
+            Http::error(400, 'Exam ID required');
+        }
+
+        $pdo = Database::pdo();
+        $stmt = $pdo->prepare(
+            "UPDATE exams SET title = ?, title_hi = ?, date = ?, subject = ?, type = ?, classes = ?, updated_at = NOW() WHERE id = ?"
+        );
+
+        $classesJson = json_encode($data['classes'] ?? []);
+        $stmt->execute([
+            $data['title'] ?? '',
+            $data['titleHi'] ?? '',
+            $data['date'] ?? '',
+            $data['subject'] ?? '',
+            $data['type'] ?? '',
+            $classesJson,
+            $id,
+        ]);
+
+        Http::json(['success' => true]);
+    }
+
+    public function adminExamDelete(): never
+    {
+        $actor = RoleMiddleware::requireCan('exams.manage');
+        $data = Http::jsonDecode();
+        $id = $data['id'] ?? '';
+
+        if (!$id) {
+            Http::error(400, 'Exam ID required');
+        }
+
+        $pdo = Database::pdo();
+        $pdo->executeStatement("DELETE FROM exams WHERE id = ?", [$id]);
+
+        Http::json(['success' => true]);
+    }

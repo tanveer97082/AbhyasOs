@@ -150,15 +150,89 @@
       return state.studyMedium === "en" ? s.nameEnglish : s.nameHindi;
     }
     function getPortalCountdownSlots(year) {
+      // Class 10 (BSEB Matric): exact official 2027 routine only — no other
+      // year's dates are shown until announced. Sources: BSEB Annual
+      // Secondary Exam 2027 timetable (Feb 17-26, both shifts same subject):
+      // Feb 17 Mother Tongue, Feb 18 Mathematics, Feb 19 Second Indian
+      // Language, Feb 22 Social Science, Feb 23 Science (Phy+Chem+Bio),
+      // Feb 24 English. In-app mapping: hindi10 = Mother Tongue (17),
+      // sanskrit10/urdu10 = Second Indian Language (19).
+      const lvlNow = activePortalClassLevel();
+      if (lvlNow === "10") {
+        if (Number(year) !== 2027) return [];
+        const exact10 = [
+          ["hindi10", "हिंदी", "Hindi", 17],
+          ["mathematics10", "गणित", "Mathematics", 18],
+          ["sanskrit10", "संस्कृत", "Sanskrit", 19],
+          ["urdu10", "उर्दू", "Urdu", 19],
+          ["socialscience10", "सामाजिक विज्ञान", "Social Science", 22],
+          ["physics10", "विज्ञान", "Science", 23],
+          ["english10", "अंग्रेज़ी", "English", 24]
+        ];
+        return exact10.map((row) => {
+          const dayPadded = String(row[3]).padStart(2, "0");
+          return {
+            year: 2027,
+            subjectId: row[0],
+            labelHi: row[1],
+            labelEn: row[2],
+            examIso: `2027-02-${dayPadded}T09:30:00+05:30`,
+            dateHi: `${row[3]} फरवरी 2027 · 09:30 AM`,
+            dateEn: `Feb ${row[3]}, 2027 · 09:30 AM`
+          };
+        });
+      }
+      // Timetable templates carry unsuffixed (Class 12 BSEB) subject ids.
+      // Map each base subject to the active class's id (e.g. biology ->
+      // biology10 for Class 10, biologycb12 for CBSE 12) so countdown pills
+      // match enabled subjects and stay subject-wise for every class.
+      const lvl = activePortalClassLevel();
+      const sfx = lvl === "12" ? (activePortalBoard12() === "CBSE" ? "cb12" : "") : portalClassSuffix(lvl, activePortalBoard11());
       return _sharedGetExamTimetableForSession(year).map((slot) => ({
         year: slot.year,
-        subjectId: slot.subjectId,
+        subjectId: slot.subjectId + sfx,
         labelHi: slot.labelHi,
         labelEn: slot.labelEn,
         examIso: slot.examIso,
         dateHi: slot.dateLabelHi,
         dateEn: slot.dateLabelEn
       }));
+    }
+    // Fixed (compulsory) subject bases for competitive exams. Pattern for
+    // every competitive track: dashboard/notes show ONLY these subjects.
+    // Mirrors ABHYAS_TRACKS recommendedSubjects (13-tracks-catalog-info.js);
+    // under-10 tracks additionally keep the active language subject.
+    function getCompetitiveFixedSubjectBases() {
+      const FIXED = {
+        neet_ug: ["biology", "chemistry", "physics"],
+        jee_main_adv: ["physics", "chemistry", "mathematics"],
+        iiser_iat: ["physics", "chemistry", "mathematics", "biology"],
+        iat_iiser: ["physics", "chemistry", "mathematics", "biology"],
+        cuet_ug: ["physics", "chemistry", "mathematics", "biology", "english"],
+        board_neet_jee: ["physics", "chemistry", "mathematics", "biology"],
+        senior_olympiads: ["physics", "chemistry", "mathematics", "biology"],
+        olympiad_pcmb: ["physics", "chemistry", "mathematics", "biology"],
+        ioqm_imo: ["mathematics"]
+      };
+      const UNDER10 = ["navodaya_jnvst", "sainik_school", "rms_cet", "nmms_scholarship", "junior_olympiads", "simultala", "amu_entrance", "jmi_entrance", "emrs_selection", "private_school_olympiads"];
+      const CORE4 = ["physics", "chemistry", "biology", "mathematics"];
+      const draft = state.portalOnboardingDraft || {};
+      const goal = draft.goalCategory || "";
+      const langBase = state.activeLanguageSubject === "urdu" ? "urdu" : "hindi";
+      const withLang = (bases) => bases.includes(langBase) ? bases.slice() : [...bases, langBase];
+      const draftTrack = draft.targetTrackId || "";
+      if (goal === "entrance" || goal === "competitive") {
+        if (draft.stream === "neet") return FIXED.neet_ug.slice();
+        if (draft.stream === "jee") return FIXED.jee_main_adv.slice();
+        if (FIXED[draftTrack]) return FIXED[draftTrack].slice();
+        if (UNDER10.includes(draftTrack)) return withLang(["mathematics", "physics", "chemistry", "biology"]);
+        return goal === "competitive" ? withLang(CORE4) : CORE4.slice();
+      }
+      const pack = state.portalExamPackTrackId || "";
+      if (["neet_ug", "jee_main_adv", "iiser_iat", "cuet_ug", "board_neet_jee", "senior_olympiads"].includes(pack) && FIXED[pack]) {
+        return FIXED[pack].slice();
+      }
+      return null;
     }
     function evaluateBsebChoicePortal(answeredMap, choiceCap) {
       return _sharedEvaluateBsebChoiceRule(answeredMap || {}, choiceCap);
@@ -403,6 +477,7 @@
       formatSubjectName,
       subjectShortLabel,
       getPortalCountdownSlots,
+      getCompetitiveFixedSubjectBases,
       evaluateBsebChoicePortal,
       scheduleSpacedPortal,
       isSpacedDuePortal,

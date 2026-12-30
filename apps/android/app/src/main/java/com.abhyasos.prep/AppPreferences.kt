@@ -888,6 +888,38 @@ object AppPreferences {
         prefs(context).edit().putString(KEY_TARGET_TRACK_ID, clean).apply()
     }
 
+    /**
+     * Fixed (compulsory) subject bases for competitive exams. Pattern for
+     * every competitive track: dashboard and Notes show ONLY these subjects.
+     * Mirrors the portal catalog (ABHYAS_TRACKS recommendedSubjects);
+     * under-10 tracks additionally keep the active language subject.
+     * Returns null for board profiles (no filtering).
+     */
+    fun competitiveFixedBasesFor(goalCategory: String, trackId: String, languageBase: String = "hindi"): List<String>? {
+        val core4 = listOf("physics", "chemistry", "biology", "mathematics")
+        val lang = if (languageBase == "urdu") "urdu" else "hindi"
+        val fixed = when (trackId.trim()) {
+            "neet_ug" -> listOf("biology", "chemistry", "physics")
+            "jee_main_adv" -> listOf("physics", "chemistry", "mathematics")
+            "iiser_iat", "iat_iiser", "board_neet_jee", "senior_olympiads", "olympiad_pcmb" -> core4
+            "cuet_ug" -> core4 + "english"
+            "ioqm_imo" -> listOf("mathematics")
+            "navodaya_jnvst", "sainik_school", "rms_cet", "nmms_scholarship", "junior_olympiads",
+            "simultala", "amu_entrance", "jmi_entrance", "emrs_selection", "private_school_olympiads" ->
+                if (lang in core4) core4 else core4 + lang
+            else -> null
+        }
+        if (fixed != null) return fixed
+        return when (goalCategory.trim().lowercase()) {
+            "competitive" -> if (lang in core4) core4 else core4 + lang
+            "entrance" -> core4
+            else -> null
+        }
+    }
+
+    fun getCompetitiveFixedSubjectBases(context: Context): List<String>? =
+        competitiveFixedBasesFor(getGoalCategory(context), getTargetTrackId(context), getActiveLanguageSubject(context).prefValue)
+
     fun getFeatureControlsJson(context: Context): String {
         val raw = prefs(context).getString(KEY_FEATURE_CONTROLS_JSON, "{}").orEmpty()
         return if (raw.isBlank()) "{}" else raw

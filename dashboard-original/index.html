@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="abhyas-dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=2.0, user-scalable=yes, viewport-fit=cover" />
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+  <meta http-equiv="Pragma" content="no-cache" />
+  <meta http-equiv="Expires" content="0" />
+  <title>AbhyasOS — Science &amp; Entrance Portal</title>
+  <!-- DEMO harness: this is the app's original assets/exam_portal.html running
+       unmodified; the only addition is bridge-shim.js (browser stub for the
+       native AndroidBridge) loaded before the original portal loader.
+       Original split-bundle assets are copied in ./portal/ (keep in sync
+       with apps/android/app/src/main/assets/portal/ after each rebuild). -->
+  <style>
+    @layer base, components, state, a11y;
+    @layer base {
+      html, body { margin: 0; padding: 0; min-height: 100%; background: #09090B; color: #F8FAFC; font-family: system-ui, -apple-system, 'Noto Sans Devanagari', sans-serif; }
+      .portal-boot-msg { display: flex; align-items: center; justify-content: center; min-height: 40vh; font-size: 14px; font-weight: 700; opacity: 0.85; padding: 24px; text-align: center; }
+    }
+  </style>
+  <link rel="stylesheet" href="./portal/exam_portal.css" />
+  <style>
+    /* DEMO harness sizing only (portal CSS untouched): the chat embed sizes
+       itself from document flow height, but the wizard backdrop is
+       position:fixed (flow height ~0) and vh units in this host track the
+       small embed, not the expanded view — both clipped the wizard to a
+       sliver. Put the backdrop back into normal flow with natural height
+       so the whole wizard is laid out (and measured) in the page flow. */
+    #app { position: relative; }
+    html, body { touch-action: pan-y !important; overscroll-behavior: contain; }
+    .onboarding-backdrop {
+      position: relative !important;
+      top: auto !important; right: auto !important; bottom: auto !important; left: auto !important;
+      min-height: 0 !important; display: block !important; touch-action: pan-y !important;
+    }
+    /* Modal is its own scroller: the chat host captures page-level vertical
+       drags for its own list, so tall wizard steps must scroll inside the
+       modal (touch-action keeps the gesture with this scrollable box). */
+    .onboarding-modal {
+      /* Fixed px height, NO vh: in this host vh tracks the small embed
+         viewport, which traps the modal at sliver height. A fixed 560px
+         flow height makes the embed size itself to the modal, and the
+         modal scrolls internally when the window is shorter. */
+      height: 560px !important; max-height: 560px !important;
+      overflow-y: auto !important; margin: 0 auto;
+      touch-action: pan-y !important; overscroll-behavior: contain;
+      -webkit-overflow-scrolling: touch;
+    }
+    .onboarding-modal::-webkit-scrollbar, html::-webkit-scrollbar { width: 10px; }
+    .onboarding-modal::-webkit-scrollbar-thumb, html::-webkit-scrollbar-thumb { background: #38bdf8; border-radius: 999px; border: 2px solid #0b1220; }
+    .onboarding-modal::-webkit-scrollbar-track, html::-webkit-scrollbar-track { background: rgba(148,163,184,.18); border-radius: 999px; }
+  </style>
+</head>
+<body>
+  <div id="app" class="page-wrap"><div class="portal-boot-msg">Loading AbhyasOS Study Portal...</div></div>
+  <script src="./bridge-shim.js"></script>
+  <script src="./portal/portal_loader.js"></script>
+</body>
+</html>

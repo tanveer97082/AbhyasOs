@@ -2816,7 +2816,7 @@
       class10: ['bseb-2027-class10'],
       class12cbse: ['cbse-2027-board'],
       class11cbse: ['cbse-2027-board'],
-      neet_jee: ['jee-main-2027', 'neet-2027'],
+      neet_jee: ['jee-main-2027', 'jee-main-2027-2', 'neet-2027', 'cuet-ug-2027', 'iiser-iat-2027'],
       class6: ['jnvst-2027'],
       class7: ['jnvst-2027', 'bseb-2027-class10'],
       class8: ['jnvst-2027', 'bseb-2027-class10'],

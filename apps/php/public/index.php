@@ -448,6 +448,11 @@ if ($path === '/api' || str_starts_with($path, '/api/')) {
         $method === 'POST' && $path === '/api/admin/content/import' => (new AdminController())->contentImport(),
         $method === 'POST' && $path === '/api/admin/content/import-rollback' => (new AdminController())->contentImportRollback(),
         $method === 'GET' && $path === '/api/admin/content/provenance' => (new AdminController())->contentProvenance(),
+        $method === 'GET' && $path === '/api/admin/exams' => (new AdminController())->adminExams(),
+        $method === 'POST' && $path === '/api/admin/exams' => (new AdminController())->adminExamCreate(),
+        $method === 'PUT' && $path === '/api/admin/exams' => (new AdminController())->adminExamUpdate(),
+        $method === 'DELETE' && $path === '/api/admin/exams' => (new AdminController())->adminExamDelete(),
+
         $method === 'GET' && $path === '/api/search' => (new AdminController())->contentSearch(),
 
         default => Http::error('API endpoint not found.', 404),

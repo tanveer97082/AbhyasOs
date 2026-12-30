@@ -1,0 +1,659 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AbhyasOS Dashboard Demo — Class Select pehle, dashboard baad me</title>
+<style>
+  :root{
+    --bg:#05070d; --phone:#0a0f1c; --card:#101827; --card2:#0d1424;
+    --ink:#f1f5f9; --muted:#94a3b8; --border:#1e293b;
+    --brand:#2563eb; --cyan:#06b6d4; --green:#10b981; --ok:#22c55e;
+    --amber:#f59e0b; --radius:18px;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",Arial,sans-serif}
+  body{padding:14px 10px 28px}
+  .wrap{max-width:430px;margin:0 auto}
+  .demo-badge{text-align:center;font-size:11px;font-weight:800;letter-spacing:.14em;color:var(--cyan);margin:2px 0 8px}
+  .demo-badge span{display:inline-block;border:1px solid #164e63;background:#082f3a;color:#67e8f9;border-radius:999px;padding:4px 10px}
+  /* ------- PHONE FRAME ------- */
+  .phone{background:var(--phone);border:1px solid #263248;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.55)}
+  @media(min-width:480px){ .phone{border-radius:38px} }
+  @media(max-width:479px){ .phone{border-radius:22px} }
+  .statusbar{display:flex;justify-content:space-between;align-items:center;padding:8px 18px 2px;font-size:12px;font-weight:700;color:#cbd5e1}
+  .topbar{display:flex;align-items:center;gap:8px;padding:10px 12px;background:linear-gradient(180deg,#0b1530,#0a0f1c);border-bottom:1px solid var(--border)}
+  .logo-mark{width:32px;height:32px;border-radius:9px;background:#0f2557;border:1px solid #1d4ed8;display:flex;align-items:center;justify-content:center;font-weight:900;color:#38bdf8;font-size:17px;flex:0 0 auto}
+  .topbar .app-name{font-weight:900;font-size:16px;line-height:1.05}
+  .topbar .app-sub{font-size:10.5px;color:var(--muted);font-weight:700}
+  .topbar .spacer{flex:1}
+  .chip-btn{border:1px solid var(--border);background:#16203a;color:var(--ink);border-radius:999px;padding:6px 9px;font-size:12px;font-weight:800;cursor:pointer;min-height:36px}
+  .chip-btn.gold{background:#3a2403;border-color:#92400e;color:#fbbf24}
+  .chip-btn:focus-visible,button:focus-visible{outline:2px solid var(--cyan);outline-offset:2px}
+  .screen{padding:12px 12px 18px;min-height:560px}
+  .hidden{display:none!important}
+  /* ------- CLASS SELECT (Fix #0) ------- */
+  .select-hero{text-align:center;padding:22px 6px 6px}
+  .big-logo{width:64px;height:64px;margin:0 auto 10px;border-radius:18px;background:#0f2557;border:1.5px solid #2563eb;display:flex;align-items:center;justify-content:center;font-size:32px;font-weight:900;color:#38bdf8}
+  .select-hero h1{font-size:24px;margin:0 0 6px}
+  .select-hero p{margin:0;color:var(--muted);font-size:13px;line-height:1.45}
+  .lang-row{display:flex;justify-content:flex-end;gap:6px;margin-bottom:2px}
+  .lang-row button{border:1px solid var(--border);background:var(--card);color:var(--muted);border-radius:999px;padding:6px 11px;font-size:12px;font-weight:800;cursor:pointer}
+  .lang-row button.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+  .sel-label{font-size:12px;font-weight:900;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:20px 2px 8px}
+  .class-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+  .class-card{border:1.5px solid var(--border);background:var(--card);color:var(--ink);border-radius:var(--radius);padding:16px 6px 12px;cursor:pointer;text-align:center;min-height:92px}
+  .class-card .big{font-size:26px;font-weight:900;line-height:1}
+  .class-card .small{font-size:11px;color:var(--muted);font-weight:700;margin-top:6px;line-height:1.3}
+  .class-card.active{border-color:var(--brand);background:#12275e;box-shadow:0 0 0 2px rgba(37,99,235,.35) inset}
+  .class-card.active .big{color:#60a5fa}
+  .pill-row{display:flex;gap:8px;flex-wrap:wrap}
+  .pill{flex:0 0 auto;border:1.5px solid var(--border);background:var(--card);color:var(--ink);border-radius:999px;padding:10px 16px;font-size:13px;font-weight:800;cursor:pointer;min-height:44px}
+  .pill.active{background:var(--brand);border-color:var(--brand);color:#fff}
+  .cta{width:100%;margin-top:26px;border:0;border-radius:16px;padding:16px;font-size:16px;font-weight:900;cursor:pointer;background:var(--brand);color:#fff;min-height:56px}
+  .cta:disabled{background:#1e293b;color:#64748b;cursor:not-allowed}
+  .cta-hint{text-align:center;font-size:12px;color:var(--amber);font-weight:800;margin-top:9px}
+  .select-note{margin-top:16px;border:1px dashed var(--border);border-radius:14px;padding:10px 12px;font-size:12px;color:var(--muted);line-height:1.5;background:var(--card2)}
+  /* ------- DASHBOARD ------- */
+  .card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:14px;margin:12px 0}
+  .countdown{background:linear-gradient(135deg,#0b2a6b,#08265e 55%,#0a1c44);border-color:#1d4ed8}
+  .cd-kicker{color:#22d3ee;font-size:12px;font-weight:900;letter-spacing:.06em;text-transform:uppercase}
+  .cd-subject{font-size:15px;font-weight:800;margin:3px 0 10px}
+  .cd-subject .change-class{float:right;border:1px solid #3b82f6;background:rgba(37,99,235,.25);color:#bfdbfe;border-radius:999px;padding:5px 10px;font-size:11px;font-weight:800;cursor:pointer}
+  .cd-pills{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
+  .cd-pill{border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.08);color:#dbeafe;border-radius:999px;padding:6px 11px;font-size:12px;font-weight:800;cursor:pointer}
+  .cd-pill.active{background:#fff;color:#1e3a8a;border-color:#fff}
+  .cd-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px}
+  .cd-cell{background:#071633;border:1px solid rgba(255,255,255,.08);border-radius:14px;text-align:center;padding:12px 4px 9px}
+  .cd-num{font-size:30px;font-weight:900;line-height:1;font-variant-numeric:tabular-nums}
+  .cd-lbl{font-size:10px;font-weight:800;letter-spacing:.12em;color:#7dd3fc;margin-top:5px}
+  .hero-grid{display:grid;grid-template-columns:118px 1fr;gap:12px;align-items:center}
+  .ring-box{text-align:center}
+  .ring-title{font-weight:900;font-size:13.5px;margin-top:6px}
+  .ring-sub{font-size:11px;color:var(--muted);font-weight:700;margin-top:2px}
+  .kpi-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+  .kpi{background:var(--card2);border:1px solid var(--border);border-radius:14px;padding:10px 12px}
+  .kpi .v{font-size:20px;font-weight:900;line-height:1.1}
+  .kpi .l{font-size:11px;color:var(--muted);font-weight:700;margin-top:3px}
+  .kpi.brand .v{color:#60a5fa} .kpi.ok .v{color:var(--ok)}
+  .notices{display:flex;justify-content:space-between;gap:10px;align-items:center}
+  .notices button{border:0;background:var(--brand);color:#fff;border-radius:10px;padding:9px 12px;font-weight:900;font-size:12.5px;cursor:pointer;white-space:nowrap}
+  .tabs{display:flex;gap:6px;background:var(--card2);border:1px solid var(--border);border-radius:999px;padding:4px;margin-bottom:12px}
+  .tabs button{flex:1;border:0;background:transparent;color:var(--muted);border-radius:999px;padding:9px 4px;font-size:12px;font-weight:900;cursor:pointer;min-height:40px}
+  .tabs button.active{background:var(--brand);color:#fff}
+  .subj-row{padding:11px 2px;border-bottom:1px solid var(--border);cursor:pointer;background:transparent;border-left:0;border-right:0;border-top:0;width:100%;text-align:left;color:var(--ink)}
+  .subj-row:last-child{border-bottom:0}
+  .subj-top{display:flex;align-items:center;gap:9px}
+  .subj-code{width:38px;height:38px;border-radius:11px;background:#16294f;border:1px solid var(--border);display:flex;align-items:center;justify-content:center;font-weight:900;font-size:11px;color:#93c5fd;flex:0 0 auto}
+  .subj-name{flex:1;font-weight:800;font-size:13.5px;line-height:1.25}
+  .subj-name .ch{font-size:11px;color:var(--muted);font-weight:700}
+  .pct-pill{font-size:12px;font-weight:900;border-radius:999px;padding:4px 9px;border:1px solid var(--border);background:var(--card2)}
+  .pct-pill.high{color:#4ade80;border-color:#166534} .pct-pill.mid{color:#60a5fa;border-color:#1d4ed8} .pct-pill.low{color:#fbbf24;border-color:#92400e}
+  .bar-track{height:8px;border-radius:999px;background:#1e293b;margin-top:9px;overflow:hidden}
+  .bar-fill{height:100%;border-radius:999px;background:var(--amber)}
+  .bar-fill.high{background:var(--ok)} .bar-fill.mid{background:var(--brand)} .bar-fill.low{background:var(--amber)}
+  .bar-fill.cyan{background:var(--cyan)}
+  .target-row{display:flex;gap:11px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--border)}
+  .target-row:last-child{border-bottom:0}
+  .check{width:26px;height:26px;border-radius:50%;flex:0 0 auto;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:900;border:2px solid #475569;color:#fff}
+  .check.done{background:var(--green);border-color:var(--green)}
+  .target-main{flex:1;min-width:0}
+  .target-title{font-weight:800;font-size:13.5px}
+  .target-right{font-size:12px;font-weight:900;color:var(--muted);text-align:right;white-space:nowrap}
+  .pill-done{font-size:11px;font-weight:900;color:#4ade80;border:1px solid #166534;background:#052e16;border-radius:999px;padding:4px 9px}
+  .section-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px}
+  .section-head .t{font-weight:900;font-size:15px}
+  .section-head .s{font-size:11px;font-weight:800;color:var(--cyan)}
+  .continue-row{display:flex;justify-content:space-between;align-items:center;gap:10px}
+  .continue-row button{border:0;background:var(--brand);color:#fff;border-radius:10px;padding:9px 13px;font-weight:900;cursor:pointer;white-space:nowrap}
+  .placeholder{text-align:center;padding:56px 18px}
+  .placeholder .em{font-size:44px}
+  .placeholder button{margin-top:16px;border:0;background:var(--brand);color:#fff;border-radius:12px;padding:12px 18px;font-weight:900;cursor:pointer}
+  /* bottom nav */
+  .bottomnav{display:flex;border-top:1px solid var(--border);background:#0c1322;padding:8px 6px calc(8px + env(safe-area-inset-bottom))}
+  .bottomnav button{flex:1;border:0;background:transparent;color:#7c8aa5;font-size:10.5px;font-weight:800;cursor:pointer;padding:4px 0 2px;border-radius:12px;min-height:52px}
+  .bottomnav button .ic{display:block;font-size:20px;line-height:1.15}
+  .bottomnav button.active{color:#60a5fa}
+  .bottomnav button:focus-visible{outline:2px solid var(--cyan);outline-offset:-2px}
+  /* ------- FIX LIST (demo ke bahar) ------- */
+  .fix-panel{margin-top:16px;background:#0b1120;border:1.5px dashed #334155;border-radius:20px;padding:14px}
+  .fix-panel h2{font-size:15px;margin:0 0 4px}
+  .fix-panel p{font-size:12px;color:var(--muted);margin:0 0 10px;line-height:1.5}
+  .fix-item{width:100%;display:flex;gap:10px;align-items:flex-start;text-align:left;background:var(--card);border:1px solid var(--border);color:var(--ink);border-radius:14px;padding:11px 12px;margin-top:8px;cursor:pointer}
+  .fix-item .n{flex:0 0 auto;width:26px;height:26px;border-radius:50%;background:var(--brand);color:#fff;font-weight:900;font-size:13px;display:flex;align-items:center;justify-content:center}
+  .fix-item .ft{font-weight:900;font-size:13px}
+  .fix-item .fd{font-size:11.5px;color:var(--muted);line-height:1.45;margin-top:2px}
+  .highlight{outline:3px solid var(--amber)!important;outline-offset:2px}
+  .toast{position:sticky;bottom:10px;margin:10px auto 0;max-width:340px;background:#082f3a;border:1px solid #155e75;color:#a5f3fc;border-radius:12px;padding:10px 12px;font-size:12.5px;font-weight:800;text-align:center}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="demo-badge"><span>ANDROID DASHBOARD · DEMO</span></div>
+
+  <div class="phone" id="phone">
+    <div class="statusbar" aria-hidden="true"><span id="clock">9:41</span><span>5G ▂▄▆ &nbsp;▭</span></div>
+
+    <!-- ============ SCREEN 0 : CLASS SELECT ============ -->
+    <section id="screenSelect" aria-label="Class select">
+      <div class="screen">
+        <div class="lang-row">
+          <button type="button" id="langHi" class="active">हिंदी</button>
+          <button type="button" id="langEn">English</button>
+        </div>
+        <div class="select-hero">
+          <div class="big-logo" aria-hidden="true">A</div>
+          <h1 id="selTitle">पहले अपनी कक्षा चुनें</h1>
+          <p id="selSub">Dashboard isi class ke subjects, exam countdown aur progress ke saath khulega.</p>
+        </div>
+
+        <div class="sel-label" id="lblClass">1 · कक्षा चुनें / Choose Class</div>
+        <div class="class-grid" id="classGrid" role="radiogroup" aria-label="Class"></div>
+
+        <div class="sel-label" id="lblBoard">2 · बोर्ड / Board <span style="text-transform:none;letter-spacing:0">(Class 11–12 par asar)</span></div>
+        <div class="pill-row" id="boardRow">
+          <button type="button" class="pill active" data-board="BSEB">BSEB</button>
+          <button type="button" class="pill" data-board="CBSE">CBSE</button>
+        </div>
+
+        <div class="sel-label" id="lblMedium">3 · माध्यम / Medium</div>
+        <div class="pill-row" id="mediumRow">
+          <button type="button" class="pill active" data-medium="hi">हिंदी माध्यम</button>
+          <button type="button" class="pill" data-medium="en">English</button>
+        </div>
+
+        <button type="button" class="cta" id="btnOpenDashboard" disabled>Dashboard खोलें →</button>
+        <div class="cta-hint" id="ctaHint">👆 Pehle upar se class select karo</div>
+
+        <div class="select-note" id="selNote">Demo note: class badalte hi neeche wala dashboard usi class ke subjects (asal <code>subjects_index.json</code> se liye chapter-counts), countdown date aur progress % ke saath badal jayega. Asli app me yehi selection <code>AppPreferences.setClassLevel()</code> me save hota hai.</div>
+      </div>
+    </section>
+
+    <!-- ============ SCREEN 1 : DASHBOARD ============ -->
+    <section id="screenDash" class="hidden" aria-label="Dashboard">
+      <div class="topbar">
+        <div class="logo-mark" aria-hidden="true">A</div>
+        <div>
+          <div class="app-name">AbhyasOS</div>
+          <div class="app-sub" id="topSub">Class 10 · BSEB</div>
+        </div>
+        <div class="spacer"></div>
+        <button type="button" class="chip-btn" id="chipTarget" aria-label="Today target">🎯 1/3</button>
+        <button type="button" class="chip-btn gold" id="chipStreak" aria-label="Streak">🔥 12</button>
+        <button type="button" class="chip-btn gold" id="chipXp" aria-label="XP">⭐ <span id="xpVal">640</span></button>
+      </div>
+
+      <div class="screen" id="dashScroll">
+        <!-- Fix #1 Countdown -->
+        <div class="card countdown" id="fix1">
+          <div class="cd-kicker" id="cdKicker">BSEB Class 10 Board Exam 2027</div>
+          <div class="cd-subject"><span id="cdSubject">Physics · 16 Feb 2027</span>
+            <button type="button" class="change-class" id="btnChangeClass">⇄ <span id="changeClassLbl">Class badlein</span></button>
+          </div>
+          <div class="cd-pills" id="cdPills"></div>
+          <div class="cd-grid">
+            <div class="cd-cell"><div class="cd-num" id="cdDays">42</div><div class="cd-lbl" data-l="days">DAYS</div></div>
+            <div class="cd-cell"><div class="cd-num" id="cdHours">07</div><div class="cd-lbl" data-l="hours">HOURS</div></div>
+            <div class="cd-cell"><div class="cd-num" id="cdMins">23</div><div class="cd-lbl" data-l="mins">MIN</div></div>
+          </div>
+        </div>
+
+        <!-- Fix #2 Notices strip -->
+        <div class="card" id="fix2" style="padding:12px 14px">
+          <div class="notices">
+            <div>
+              <div style="font-weight:900;font-size:13.5px">🔔 <span id="noticesTitle">Official Notices — Board + JEE + NEET</span></div>
+              <div style="font-size:11.5px;color:var(--muted);margin-top:3px" id="noticesSub">Har notice me official PDF link. Open karne par auto-fetch.</div>
+            </div>
+            <button type="button" id="btnNotices">Open →</button>
+          </div>
+        </div>
+
+        <!-- Fix #3 Ring + KPI -->
+        <div class="card" id="fix3">
+          <div class="hero-grid">
+            <div class="ring-box">
+              <svg width="104" height="104" viewBox="0 0 84 84" role="img" aria-label="Syllabus progress">
+                <circle cx="42" cy="42" r="34" fill="none" stroke="#1e293b" stroke-width="7"></circle>
+                <circle id="ringFg" cx="42" cy="42" r="34" fill="none" stroke="#10b981" stroke-width="7" stroke-linecap="round" stroke-dasharray="213.6" stroke-dashoffset="60" transform="rotate(-90 42 42)"></circle>
+                <text x="42" y="41" text-anchor="middle" fill="#f1f5f9" font-size="15" font-weight="900" id="ringPct">42%</text>
+                <text x="42" y="54" text-anchor="middle" fill="#94a3b8" font-size="8" font-weight="700" id="ringLbl">SYLLABUS</text>
+              </svg>
+              <div class="ring-title" id="ringTitle">Board Readiness</div>
+              <div class="ring-sub" id="ringSub">6 Active Subjects</div>
+            </div>
+            <div class="kpi-grid">
+              <div class="kpi brand"><div class="v" id="kpiAcc">0%</div><div class="l" data-l="acc">Avg Accuracy</div></div>
+              <div class="kpi"><div class="v" id="kpiTests">0</div><div class="l" data-l="tests">Tests Taken</div></div>
+              <div class="kpi"><div class="v" id="kpiQs">0</div><div class="l" data-l="qs">Questions Solved</div></div>
+              <div class="kpi brand"><div class="v" id="kpiTarget">0/3</div><div class="l" data-l="target">🎯 Today's Target</div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Fix #4 Analytics tabs + Subject progress -->
+        <div class="card" id="fix4">
+          <div class="tabs" role="tablist">
+            <button type="button" class="active" data-tab="progress" id="tabProgress">📊 Progress</button>
+            <button type="button" data-tab="trend" id="tabTrend">📈 Trend</button>
+            <button type="button" data-tab="focus" id="tabFocus">⏱ Focus</button>
+          </div>
+          <div id="tabBody"></div>
+        </div>
+
+        <!-- Fix #5 Today's target -->
+        <div class="card" id="fix5">
+          <div class="section-head">
+            <span class="t" id="targetTitle">Today's Target</span>
+            <span class="pill-done" id="targetDonePill">1 / 3 done</span>
+          </div>
+          <div id="targetList"></div>
+        </div>
+
+        <!-- Fix #6 Continue studying -->
+        <div class="card" id="fix6">
+          <div class="section-head"><span class="t" id="contTitle">Continue Studying</span><span class="s" id="contPct">62%</span></div>
+          <div class="continue-row">
+            <div style="min-width:0">
+              <div style="font-weight:800;font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis" id="contName">Physics · Rotational Motion</div>
+              <div class="bar-track" style="margin-top:8px"><div class="bar-fill cyan" id="contBar" style="width:62%"></div></div>
+            </div>
+            <button type="button" id="btnContinue">▶ <span id="contBtnLbl">Continue</span></button>
+          </div>
+        </div>
+      </div>
+
+      <nav class="bottomnav" id="fix7" aria-label="Bottom navigation">
+        <button type="button" class="active" data-nav="home"><span class="ic">⌂</span><span data-l8="home">Home</span></button>
+        <button type="button" data-nav="notes"><span class="ic">▦</span><span data-l8="notes">Notes</span></button>
+        <button type="button" data-nav="revision"><span class="ic">☑</span><span data-l8="revision">Revise</span></button>
+        <button type="button" data-nav="tests"><span class="ic">◎</span><span data-l8="tests">Tests</span></button>
+        <button type="button" data-nav="community"><span class="ic">👥</span><span data-l8="community">Community</span></button>
+      </nav>
+    </section>
+
+    <!-- ============ SCREEN 2 : TAB PLACEHOLDER ============ -->
+    <section id="screenPlaceholder" class="hidden" aria-label="Tab placeholder">
+      <div class="screen placeholder">
+        <div class="em" id="phEmoji">▦</div>
+        <h2 id="phTitle" style="margin:12px 0 6px">Notes</h2>
+        <p id="phText" style="color:var(--muted);font-size:13px;line-height:1.55;margin:0">Ye tab demo me abhi khaali hai.</p>
+        <button type="button" id="btnBackDash">← Dashboard par wapas</button>
+      </div>
+    </section>
+  </div>
+
+  <div class="toast hidden" id="toast" role="status"></div>
+
+  <!-- ============ FIX LIST (app ke bahar, sirf demo ke liye) ============ -->
+  <div class="fix-panel" id="fixPanel">
+    <h2>🔧 Fix List — ek-ek karke fixing</h2>
+    <p>Neeche kisi item par tap karo → demo me usi section par highlight aa jayega. Phir chat me bolo <b>“Fix #3”</b> (ya jo bhi), main wahi pehle sudharunga — asal Android <code>exam_portal.js</code> / Kotlin me bhi.</p>
+    <div id="fixList"></div>
+  </div>
+</div>
+
+<script>
+"use strict";
+/* Subject data: asin subjects_index.json (id, English, Hindi, chapter-count, pehla chapter)
+   Class 12 BSEB = bina suffix wale ids (biology/physics...), CBSE = cb12 ids (portal mapping). */
+const DATA = {
+  "6":  [["physics6","Physics","भौतिकी",4,"Motion and Measurement of Distances"],["chemistry6","Chemistry","रसायन विज्ञान",6,"Sorting Materials into Groups"],["mathematics6","Mathematics","गणित",13,"Knowing Our Numbers"],["biology6","Biology","जीव विज्ञान",5,"Food: Where Does It Come From?"],["english6","English","अंग्रेज़ी",17,"Who Did Patrick's Homework?"],["hindi6","Hindi","हिंदी",18,"Bachpan"],["socialscience6","Social Science","सामाजिक विज्ञान",14,"Locating Places on the Earth"]],
+  "7":  [["physics7","Physics","भौतिकी",4,"Heat"],["chemistry7","Chemistry","रसायन विज्ञान",5,"Fibre to Fabric"],["mathematics7","Mathematics","गणित",15,"Integers"],["biology7","Biology","जीव विज्ञान",6,"Nutrition in Plants"],["english7","English","अंग्रेज़ी",18,"Three Questions"],["hindi7","Hindi","हिंदी",16,"Dadi Maa"],["socialscience7","Social Science","सामाजिक विज्ञान",25,"New Kings and Kingdoms"]],
+  "8":  [["physics8","Physics","भौतिकी",5,"Force and Pressure"],["chemistry8","Chemistry","रसायन विज्ञान",5,"Synthetic Fibres and Plastics"],["mathematics8","Mathematics","गणित",16,"Rational Numbers"],["biology8","Biology","जीव विज्ञान",5,"Crop Production and Management"],["english8","English","अंग्रेज़ी",18,"The Best Christmas Present in the World"],["hindi8","Hindi","हिंदी",17,"Sudarshan"],["socialscience8","Social Science","सामाजिक विज्ञान",24,"How When and Where"]],
+  "9":  [["physics9","Physics","भौतिकी",5,"Motion"],["chemistry9","Chemistry","रसायन विज्ञान",4,"Matter in Our Surroundings"],["mathematics9","Mathematics","गणित",15,"Number Systems"],["biology9","Biology","जीव विज्ञान",5,"The Fundamental Unit of Life"],["english9","English","अंग्रेज़ी",26,"The Fun They Had"],["hindi9","Hindi","हिंदी",19,"Bade Ghar Ki Beti"],["socialscience9","Social Science","सामाजिक विज्ञान",20,"The French Revolution"]],
+  "10": [["physics10","Physics","भौतिकी",4,"Light – Reflection and Refraction"],["chemistry10","Chemistry","रसायन विज्ञान",5,"Chemical Reactions and Equations"],["mathematics10","Mathematics","गणित",15,"Real Numbers"],["biology10","Biology","जीव विज्ञान",6,"Life Processes"],["english10","English","अंग्रेज़ी",22,"A Letter to God"],["hindi10","Hindi","हिंदी",20,"Bade Bhai Sahab"],["socialscience10","Social Science","सामाजिक विज्ञान",22,"The Rise of Nationalism in Europe"]],
+  "11:BSEB": [["physicsbseb11","Physics","भौतिकी",14,"Units and Measurement"],["chemistrybseb11","Chemistry","रसायन विज्ञान",9,"Some Basic Concepts of Chemistry"],["mathematicsbseb11","Mathematics","गणित",14,"Sets"],["biologybseb11","Biology","जीव विज्ञान",19,"The Living World"],["englishbseb11","English","अंग्रेज़ी",32,"Animals in Prison"],["hindibseb11","Hindi","हिंदी",27,"Poos Ki Raat"]],
+  "11:CBSE": [["physicscb11","Physics","भौतिकी",14,"Units and Measurement"],["chemistrycb11","Chemistry","रसायन विज्ञान",9,"Some Basic Concepts of Chemistry"],["mathematicscb11","Mathematics","गणित",14,"Sets"],["biologycb11","Biology","जीव विज्ञान",19,"The Living World"],["englishcb11","English","अंग्रेज़ी",17,"The Portrait of a Lady"],["hindicb11","Hindi","हिंदी",20,"1. Namak Ka Daroga (Premchand)"]],
+  "12:BSEB": [["physics","Physics","भौतिकी",15,"Electric Charges and Fields"],["chemistry","Chemistry","रसायन विज्ञान",16,"The Solid State"],["mathematics","Mathematics","गणित",13,"Relations and Functions"],["biology","Biology","जीव विज्ञान",16,"Reproduction in Organisms"],["english","English","अंग्रेज़ी",31,"Indian Civilization and Culture"],["hindi","Hindi","हिंदी",31,"Baatchit — Balkrishna Bhatt"]],
+  "12:CBSE": [["physicscb12","Physics","भौतिकी",13,"Electric Charges and Fields"],["chemistrycb12","Chemistry","रसायन विज्ञान",12,"Solutions"],["mathematicscb12","Mathematics","गणित",13,"Relations and Functions"],["biologycb12","Biology","जीव विज्ञान",13,"Sexual Reproduction in Flowering Plants"],["englishcb12","English","अंग्रेज़ी",15,"The Last Lesson"],["hindicb12","Hindi","हिंदी",16,"Bhaktin — Mahadevi Verma"]]
+};
+const CLASS_META = {"6":"Foundation","7":"Foundation","8":"Foundation","9":"Board · Foundation","10":"Board · Matric","11":"Sr. Secondary","12":"Sr. Secondary · Board"};
+const EXAM_BASE = {"6":"2027-01-20","7":"2027-01-27","8":"2027-02-03","9":"2027-02-08","10":"2027-02-16","11":"2027-02-20","12":"2027-02-10"};
+const STREAK_BY_CLASS = {"6":6,"7":9,"8":4,"9":15,"10":21,"11":12,"12":18};
+
+const state = {
+  lang: "hi", cls: null, board: "BSEB", medium: "hi",
+  cdSubjectIdx: 0, tab: "progress", nav: "home", timer: null
+};
+try {
+  const saved = JSON.parse(localStorage.getItem("abhyasos_demo_class") || "null");
+  if (saved) { state.board = saved.board || "BSEB"; state.medium = saved.medium || "hi"; state.cls = saved.cls || null; }
+} catch(e) {}
+
+const $ = id => document.getElementById(id);
+const isEn = () => state.lang === "en";
+const t = (hi, en) => isEn() ? en : hi;
+
+function subjectsFor(){
+  const key = (state.cls === "11" || state.cls === "12") ? state.cls + ":" + state.board : state.cls;
+  return DATA[key] || DATA["12:BSEB"];
+}
+function hashPct(id, salt){
+  let h = 7;
+  const s = id + ":" + (salt || "");
+  for (let i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) % 997;
+  return 12 + (h % 76); /* 12..87 */
+}
+function examDateFor(idx){
+  const base = new Date(EXAM_BASE[state.cls] + "T09:00:00+05:30");
+  base.setDate(base.getDate() + idx * 2);
+  return base;
+}
+function fmtDate(d){
+  return d.toLocaleDateString(isEn() ? "en-IN" : "hi-IN", {day:"numeric", month:"short", year:"numeric", timeZone:"Asia/Kolkata"});
+}
+let toastTimer = null;
+function toast(msg){
+  const el = $("toast"); el.textContent = msg; el.classList.remove("hidden");
+  clearTimeout(toastTimer); toastTimer = setTimeout(()=>el.classList.add("hidden"), 2600);
+}
+
+/* ---------- SCREEN 0 : CLASS SELECT ---------- */
+function renderClassGrid(){
+  const grid = $("classGrid"); grid.innerHTML = "";
+  ["6","7","8","9","10","11","12"].forEach(c => {
+    const b = document.createElement("button");
+    b.type = "button"; b.className = "class-card" + (state.cls === c ? " active" : "");
+    b.setAttribute("role","radio"); b.setAttribute("aria-checked", state.cls === c ? "true" : "false");
+    b.innerHTML = '<div class="big">' + (isEn() ? "Class " : "कक्षा ") + c + '</div><div class="small">' + CLASS_META[c] + (c === "10" ? " · BSEB/CBSE" : "") + '</div>';
+    b.addEventListener("click", () => {
+      state.cls = c; state.cdSubjectIdx = 0;
+      renderClassGrid(); syncContinueBtn();
+    });
+    grid.appendChild(b);
+  });
+}
+function syncContinueBtn(){
+  const btn = $("btnOpenDashboard");
+  btn.disabled = !state.cls;
+  $("ctaHint").style.visibility = state.cls ? "hidden" : "visible";
+  if (state.cls) btn.textContent = (isEn() ? "Open Dashboard" : "Dashboard खोलें") + " · " + (isEn() ? "Class " : "कक्षा ") + state.cls + " · " + state.board + " →";
+}
+function applySelectLang(){
+  $("selTitle").textContent = isEn() ? "Choose your class first" : "पहले अपनी कक्षा चुनें";
+  $("selSub").textContent = isEn()
+    ? "Dashboard will open with this class's subjects, exam countdown and progress."
+    : "Dashboard isi class ke subjects, exam countdown aur progress ke saath khulega.";
+  $("lblClass").textContent = isEn() ? "1 · Choose Class" : "1 · कक्षा चुनें / Choose Class";
+  $("lblBoard").innerHTML = isEn()
+    ? '2 · Board <span style="text-transform:none;letter-spacing:0">(affects Class 11–12)</span>'
+    : '2 · बोर्ड / Board <span style="text-transform:none;letter-spacing:0">(Class 11–12 par asar)</span>';
+  $("lblMedium").textContent = isEn() ? "3 · Medium" : "3 · माध्यम / Medium";
+  $("langHi").classList.toggle("active", !isEn());
+  $("langEn").classList.toggle("active", isEn());
+  document.querySelectorAll("#boardRow .pill").forEach(p => p.classList.toggle("active", p.dataset.board === state.board));
+  document.querySelectorAll("#mediumRow .pill").forEach(p => p.classList.toggle("active", p.dataset.medium === state.medium));
+  renderClassGrid(); syncContinueBtn();
+}
+$("langHi").addEventListener("click", () => { state.lang = "hi"; applySelectLang(); });
+$("langEn").addEventListener("click", () => { state.lang = "en"; applySelectLang(); });
+document.querySelectorAll("#boardRow .pill").forEach(p => p.addEventListener("click", () => {
+  state.board = p.dataset.board; applySelectLang();
+}));
+document.querySelectorAll("#mediumRow .pill").forEach(p => p.addEventListener("click", () => {
+  state.medium = p.dataset.medium; applySelectLang();
+  if (state.cls) toast(t("माध्यम बदला गया — dashboard me dikhega", "Medium changed — applies on dashboard"));
+}));
+
+/* ---------- SCREEN 1 : DASHBOARD ---------- */
+function tickCountdown(){
+  const d = examDateFor(state.cdSubjectIdx);
+  let diff = Math.max(0, d - new Date());
+  const days = Math.floor(diff / 86400000); diff -= days * 86400000;
+  const hrs = Math.floor(diff / 3600000); diff -= hrs * 3600000;
+  const mins = Math.floor(diff / 60000);
+  $("cdDays").textContent = days;
+  $("cdHours").textContent = String(hrs).padStart(2,"0");
+  $("cdMins").textContent = String(mins).padStart(2,"0");
+}
+function barCls(pct){ return pct >= 75 ? "high" : pct >= 40 ? "mid" : "low"; }
+
+function renderTabBody(subs){
+  const body = $("tabBody");
+  if (state.tab === "progress") {
+    body.innerHTML = '<div style="font-size:11.5px;color:var(--muted);font-weight:700;margin-bottom:4px">' +
+      t("किसी विषय पर tap करें — demo me sirf % badlega jab class badlegi", "Tap a subject — in demo only % changes with class") + '</div>' +
+      subs.map((s,i) => {
+        const pct = hashPct(s[0], state.cls);
+        const name = state.medium === "en" ? s[1] : s[2] + " · " + s[1];
+        return '<button type="button" class="subj-row" data-subj="' + i + '">' +
+          '<span class="subj-top" style="display:flex">' +
+            '<span class="subj-code">' + s[1].slice(0,3).toUpperCase() + '</span>' +
+            '<span class="subj-name">' + name + '<br><span class="ch">' + s[3] + " " + (isEn()?"chapters":"अध्याय") + '</span></span>' +
+            '<span class="pct-pill ' + barCls(pct) + '">' + pct + '%</span>' +
+          '</span>' +
+          '<span class="bar-track" style="display:block"><span class="bar-fill ' + barCls(pct) + '" style="display:block;width:' + pct + '%"></span></span>' +
+        '</button>';
+      }).join("");
+    body.querySelectorAll(".subj-row").forEach(r => r.addEventListener("click", () => {
+      const s = subs[Number(r.dataset.subj)];
+      state.cdSubjectIdx = Number(r.dataset.subj);
+      renderDashboard(false);
+      toast("🎯 " + s[1] + " · " + fmtDate(examDateFor(state.cdSubjectIdx)) + " — countdown isi subject par set");
+      window.scrollTo({top:0, behavior:"smooth"});
+    }));
+  } else if (state.tab === "trend") {
+    const pts = [38,52,47,61,58,72,84].map((v,i)=>({x:20+i*52, y:118-v, v, lbl:"#"+(i+1)}));
+    const path = pts.map((p,i)=>(i===0?"M":"L")+" "+p.x+" "+p.y).join(" ");
+    body.innerHTML =
+      '<svg viewBox="0 0 360 140" style="width:100%;display:block" role="img" aria-label="Score trend">' +
+      '<line x1="20" y1="43" x2="340" y2="43" stroke="#22c55e" stroke-width="1.4" stroke-dasharray="5 4"></line>' +
+      '<path d="' + path + '" fill="none" stroke="#60a5fa" stroke-width="2.6" stroke-linecap="round"></path>' +
+      pts.map(p=>'<circle cx="'+p.x+'" cy="'+p.y+'" r="4.4" fill="#101827" stroke="#60a5fa" stroke-width="2.4"></circle><text x="'+p.x+'" y="'+(p.y-9)+'" text-anchor="middle" fill="#f1f5f9" font-size="10" font-weight="800">'+p.v+'%</text>').join("") +
+      '</svg><div style="font-size:11.5px;color:var(--muted);font-weight:700">' + t("Demo trend · 75% distinction line (hari dashed)", "Demo trend · 75% distinction line (green dashed)") + '</div>';
+  } else {
+    const days = ["Mon","Tue","Wed","Thu","Fri","Sat","Sun"];
+    const mins = [25,40,0,55,30,70,45];
+    const max = Math.max(30, ...mins);
+    body.innerHTML =
+      '<svg viewBox="0 0 360 140" style="width:100%;display:block" role="img" aria-label="7 day focus minutes">' +
+      mins.map((m,i)=>{ const h = m>0 ? Math.max(14, Math.round(m/max*92)) : 6; const x = 22+i*48;
+        return '<rect x="'+x+'" y="'+(112-h)+'" width="26" height="'+h+'" rx="6" fill="'+(m>0?"#2563eb":"#334155")+'"></rect>' +
+               '<text x="'+(x+13)+'" y="'+(104-h)+'" text-anchor="middle" fill="#f1f5f9" font-size="10" font-weight="800">'+(m>0?m+"m":"0")+'</text>' +
+               '<text x="'+(x+13)+'" y="132" text-anchor="middle" fill="#94a3b8" font-size="10" font-weight="700">'+days[i]+'</text>'; }).join("") +
+      '</svg><div style="font-size:11.5px;color:var(--muted);font-weight:700">280 ' + t("मिनट / सप्ताह · 6/7 सक्रिय दिन (demo)", "min/week · 6/7 active days (demo)") + '</div>';
+  }
+}
+
+function renderDashboard(scrollTop){
+  const subs = subjectsFor();
+  const cls = state.cls;
+  document.documentElement.lang = isEn() ? "en" : "hi";
+
+  $("topSub").textContent = (isEn() ? "Class " : "कक्षा ") + cls + " · " + state.board + " · " + (state.medium === "en" ? "English" : "हिंदी");
+  const streak = STREAK_BY_CLASS[cls] || 7;
+  $("chipStreak").textContent = "🔥 " + streak;
+  $("xpVal").textContent = 400 + hashPct(cls, "xp") * 6;
+
+  /* countdown */
+  const boardName = cls === "6" || cls === "7" || cls === "8" ? "" : state.board + " ";
+  $("cdKicker").textContent = (boardName + (isEn()?"Class ":"कक्षा ") + cls + " " + (isEn()?"Board Exam ":"बोर्ड परीक्षा ") + "2027").trim();
+  const active = subs[state.cdSubjectIdx] || subs[0];
+  $("cdSubject").textContent = (state.medium === "en" ? active[1] : active[2]) + " · " + fmtDate(examDateFor(state.cdSubjectIdx));
+  $("changeClassLbl").textContent = isEn() ? "Change class" : "Class badlein";
+  $("cdPills").innerHTML = subs.map((s,i) =>
+    '<button type="button" class="cd-pill' + (i === state.cdSubjectIdx ? " active" : "") + '" data-cd="' + i + '">' + (state.medium === "en" ? s[1] : s[2]) + '</button>'
+  ).join("");
+  document.querySelectorAll("[data-cd]").forEach(b => b.addEventListener("click", () => {
+    state.cdSubjectIdx = Number(b.dataset.cd); renderDashboard(false);
+  }));
+  tickCountdown();
+  clearInterval(state.timer); state.timer = setInterval(tickCountdown, 1000);
+
+  /* notices strip */
+  $("noticesTitle").textContent = isEn() ? "Official Notices — Board + JEE + NEET" : "आधिकारिक सूचनाएँ — बोर्ड + JEE + NEET";
+  $("noticesSub").textContent = isEn() ? "Full details + official PDF link on every notice." : "हर सूचना में पूरी जानकारी + आधिकारिक PDF link।";
+  $("btnNotices").textContent = isEn() ? "Open →" : "खोलें →";
+
+  /* ring + KPI */
+  const doneChapters = subs.reduce((a,s)=>a + Math.round(hashPct(s[0], cls) / 100 * s[3]), 0);
+  const totalChapters = subs.reduce((a,s)=>a + s[3], 0);
+  const syllabusPct = totalChapters ? Math.round(doneChapters / totalChapters * 100) : 0;
+  const circ = 213.6;
+  $("ringFg").style.strokeDashoffset = (circ * (1 - syllabusPct/100)).toFixed(1);
+  $("ringPct").textContent = syllabusPct + "%";
+  $("ringLbl").textContent = isEn() ? "SYLLABUS" : "सिलेबस";
+  $("ringTitle").textContent = isEn() ? "Board Readiness" : "बोर्ड तैयारी";
+  $("ringSub").textContent = subs.length + " " + (isEn() ? "Active Subjects" : "सक्रिय विषय");
+  const accuracy = 58 + (hashPct(cls, "acc") % 35);
+  $("kpiAcc").textContent = accuracy + "%";
+  $("kpiTests").textContent = 8 + (hashPct(cls,"tests") % 40);
+  $("kpiQs").textContent = (300 + hashPct(cls,"qs") * 17).toLocaleString("en-IN");
+  /* today's target (fix #5 data, KPI mirrors it) */
+  const targets = [
+    {hi:"1 unread chapter पढ़ें", en:"Read 1 unread chapter", done:true, prog:"Done", pct:100},
+    {hi:"20 flashcards revise करें", en:"Revise 20 flashcards", done:false, prog:"14/20", pct:70},
+    {hi:"1 practice test दें", en:"Take 1 practice test", done:false, prog:"0/1", pct:0}
+  ];
+  const stepsDone = targets.filter(x=>x.done).length;
+  $("kpiTarget").textContent = stepsDone + "/3";
+  $("kpiTarget").parentElement.className = "kpi " + (stepsDone === 3 ? "ok" : "brand");
+  $("chipTarget").textContent = "🎯 " + stepsDone + "/3";
+
+  /* labels hi/en */
+  document.querySelectorAll("[data-l]").forEach(el => {
+    const k = el.dataset.l;
+    el.textContent = {
+      days: isEn()?"DAYS":"दिन", hours: isEn()?"HOURS":"घंटे", mins: isEn()?"MIN":"मिनट",
+      acc: isEn()?"Avg Accuracy":"औसत सटीकता", tests: isEn()?"Tests Taken":"पूर्ण टेस्ट",
+      qs: isEn()?"Questions Solved":"हल किए प्रश्न", target: isEn()?"🎯 Today's Target":"🎯 आज का लक्ष्य"
+    }[k] || el.textContent;
+  });
+  $("tabProgress").textContent = "📊 " + (isEn()?"Progress":"विषय प्रगति");
+  $("tabTrend").textContent = "📈 " + (isEn()?"Trend":"स्कोर ट्रेंड");
+  $("tabFocus").textContent = "⏱ " + (isEn()?"Focus":"फ़ोकस समय");
+  document.querySelectorAll(".tabs button").forEach(b => b.classList.toggle("active", b.dataset.tab === state.tab));
+  renderTabBody(subs);
+
+  /* target list */
+  $("targetTitle").textContent = isEn() ? "Today's Target" : "आज का लक्ष्य";
+  $("targetDonePill").textContent = stepsDone + " / 3 " + (isEn()?"done":"पूर्ण");
+  $("targetList").innerHTML = targets.map(x =>
+    '<div class="target-row"><div class="check' + (x.done?" done":"") + '">' + (x.done?"✓":"") + '</div>' +
+    '<div class="target-main"><div class="target-title">' + (isEn()?x.en:x.hi) + '</div>' +
+    '<div class="bar-track"><div class="bar-fill ' + (x.done?"high":"") + '" style="width:' + x.pct + '%"></div></div></div>' +
+    '<div class="target-right">' + (isEn() && x.prog==="Done" ? "Done" : x.prog) + '</div></div>'
+  ).join("");
+
+  /* continue */
+  const cont = subs[1] || subs[0];
+  const contPct = 30 + (hashPct(cont[0], cls + ":cont") % 60);
+  $("contTitle").textContent = isEn() ? "Continue Studying" : "पढ़ाई जारी रखें";
+  $("contName").textContent = (state.medium === "en" ? cont[1] : cont[2]) + " · " + cont[4];
+  $("contPct").textContent = contPct + "%";
+  $("contBar").style.width = contPct + "%";
+  $("contBtnLbl").textContent = isEn() ? "Continue" : "जारी रखें";
+
+  /* bottom nav labels */
+  const navLbl = {home:isEn()?"Home":"होम", notes:isEn()?"Notes":"नोट्स", revision:isEn()?"Revise":"रिवीज़न", tests:isEn()?"Tests":"टेस्ट", community:isEn()?"Community":"समुदाय"};
+  document.querySelectorAll("[data-l8]").forEach(el => { el.textContent = navLbl[el.dataset.l8] || el.textContent; });
+
+  if (scrollTop !== false) window.scrollTo({top:0});
+}
+
+document.querySelectorAll(".tabs button").forEach(b => b.addEventListener("click", () => {
+  state.tab = b.dataset.tab; renderDashboard(false);
+}));
+$("btnChangeClass").addEventListener("click", () => {
+  clearInterval(state.timer);
+  $("screenDash").classList.add("hidden");
+  $("screenPlaceholder").classList.add("hidden");
+  $("screenSelect").classList.remove("hidden");
+  applySelectLang(); window.scrollTo({top:0});
+});
+$("btnOpenDashboard").addEventListener("click", () => {
+  if (!state.cls) return;
+  try { localStorage.setItem("abhyasos_demo_class", JSON.stringify({cls:state.cls, board:state.board, medium:state.medium})); } catch(e) {}
+  $("screenSelect").classList.add("hidden");
+  $("screenPlaceholder").classList.add("hidden");
+  $("screenDash").classList.remove("hidden");
+  state.nav = "home";
+  document.querySelectorAll(".bottomnav button").forEach(b => b.classList.toggle("active", b.dataset.nav === "home"));
+  renderDashboard(true);
+  toast("✓ " + (isEn()?"Class ":"कक्षा ") + state.cls + " · " + state.board + " — " + (isEn()?"dashboard ready. Ab fix-list se # number batao.":"dashboard taiyaar. Ab fix-list se # number batao."));
+});
+$("btnNotices").addEventListener("click", () => toast("🔔 Demo: Notices page asli app me /api se aata hai — Fix #2 me jodenge"));
+$("btnContinue").addEventListener("click", () => toast(t("▶ Demo: Notes reader Fix #6 ke baad aayega","▶ Demo: Notes reader comes after Fix #6")));
+$("chipTarget").addEventListener("click", () => { $("fix5").scrollIntoView({behavior:"smooth", block:"center"}); });
+$("chipStreak").addEventListener("click", () => toast("🔥 Demo streak — asli data AndroidBridge se aata hai"));
+$("chipXp").addEventListener("click", () => toast("⭐ Demo XP — computePortalStudyXp() asli app me"));
+
+const PH = {
+  notes:{em:"▦", hi:"Notes", en:"Notes"},
+  revision:{em:"☑", hi:"Revise", en:"Quick Revision"},
+  tests:{em:"◎", hi:"टेस्ट", en:"Tests"},
+  community:{em:"👥", hi:"समुदाय", en:"Community"}
+};
+document.querySelectorAll(".bottomnav button").forEach(b => b.addEventListener("click", () => {
+  const nav = b.dataset.nav; state.nav = nav;
+  document.querySelectorAll(".bottomnav button").forEach(x => x.classList.toggle("active", x === b));
+  if (nav === "home") {
+    $("screenPlaceholder").classList.add("hidden"); $("screenDash").classList.remove("hidden");
+  } else {
+    $("screenDash").classList.add("hidden"); $("screenPlaceholder").classList.remove("hidden");
+    const p = PH[nav];
+    $("phEmoji").textContent = p.em;
+    $("phTitle").textContent = isEn() ? p.en : p.hi;
+    $("phText").textContent = t(
+      "Ye tab demo me abhi khaali hai — fix list ke Fix #7 me ek-ek karke jodenge. Abhi ke liye Dashboard hi fix kar rahe hain.",
+      "This tab is empty in the demo for now — we will add it one by one in Fix #7. Right now we are fixing Dashboard only.");
+  }
+  window.scrollTo({top:0});
+}));
+$("btnBackDash").addEventListener("click", () => {
+  $("screenPlaceholder").classList.add("hidden"); $("screenDash").classList.remove("hidden");
+  state.nav = "home";
+  document.querySelectorAll(".bottomnav button").forEach(x => x.classList.toggle("active", x.dataset.nav === "home"));
+});
+
+/* ---------- FIX LIST ---------- */
+const FIXES = [
+  {n:0, id:null, hi:"Class Select (start se pehle)", en:"Class Select (before start)", dHi:"6–12 grid + Board + Medium. Dashboard isi selection se khulega. Asli app: MainActivity.onCreate se pehle gate.", dEn:"6–12 grid + Board + Medium. Dashboard opens from this selection. Real app: gate before MainActivity.onCreate load."},
+  {n:1, id:"fix1", hi:"Exam Countdown card", en:"Exam Countdown card", dHi:"BSEB Class X · subject pills · Days/Hours/Min live. Date galat/old hai to Fix #1 bolo.", dEn:"Board/class · subject pills · live Days/Hours/Min. Wrong date? Say Fix #1."},
+  {n:2, id:"fix2", hi:"Official Notices strip", en:"Official Notices strip", dHi:"Board + JEE + NEET notices banner + Open button.", dEn:"Board + JEE + NEET notices banner + Open button."},
+  {n:3, id:"fix3", hi:"Syllabus Ring + KPI grid", en:"Syllabus Ring + KPI grid", dHi:"% ring, Accuracy, Tests, Questions, Today's Target — numbers/format fix idhar.", dEn:"% ring, Accuracy, Tests, Questions, Today's Target — numbers/format fixes here."},
+  {n:4, id:"fix4", hi:"Analytics Tabs + Subject Progress", en:"Analytics Tabs + Subject Progress", dHi:"Progress / Trend / Focus tabs, subject bars, tap → countdown subject. Layout fix idhar.", dEn:"Progress / Trend / Focus tabs, subject bars, tap → countdown subject. Layout fixes here."},
+  {n:5, id:"fix5", hi:"Today's Target (3 steps)", en:"Today's Target (3 steps)", dHi:"Read chapter / Revise cards / Practice test — check, bar, count fix idhar.", dEn:"Read chapter / Revise cards / Practice test — check, bar, count fixes here."},
+  {n:6, id:"fix6", hi:"Continue Studying card", en:"Continue Studying card", dHi:"Adhura chapter card + % bar + Continue button.", dEn:"Continue chapter card + % bar + Continue button."},
+  {n:7, id:"fix7", hi:"Top Bar + Bottom Nav (5 tabs)", en:"Top Bar + Bottom Nav (5 tabs)", dHi:"🎯/🔥/⭐ chips aur Home·Notes·Revise·Tests·Community. Baaki tabs abhi placeholder hain.", dEn:"Target/streak/XP chips and Home·Notes·Revise·Tests·Community. Other tabs are placeholders for now."}
+];
+function renderFixList(){
+  $("fixList").innerHTML = FIXES.map(f =>
+    '<button type="button" class="fix-item" data-fix="' + f.n + '">' +
+      '<span class="n">' + f.n + '</span>' +
+      '<span><span class="ft">' + (isEn() ? f.en : f.hi) + '</span><div class="fd">' + (isEn() ? f.dEn : f.dHi) + '</div></span>' +
+    '</button>'
+  ).join("");
+  document.querySelectorAll(".fix-item").forEach(el => el.addEventListener("click", () => {
+    const f = FIXES.find(x => x.n === Number(el.dataset.fix));
+    document.querySelectorAll(".highlight").forEach(x => x.classList.remove("highlight"));
+    if (f.n === 0) {
+      $("screenDash").classList.add("hidden"); $("screenPlaceholder").classList.add("hidden");
+      $("screenSelect").classList.remove("hidden");
+      $("phone").scrollIntoView({behavior:"smooth"});
+      toast("Fix #0 — Class Select: pehle class, phir dashboard");
+      return;
+    }
+    if ($("screenDash").classList.contains("hidden")) {
+      if (!state.cls) { toast(t("पहले class select karo, phir dashboard khulega","Select a class first, dashboard will open")); return; }
+      $("screenSelect").classList.add("hidden"); $("screenPlaceholder").classList.add("hidden");
+      $("screenDash").classList.remove("hidden"); renderDashboard(false);
+    }
+    const target = $(f.id);
+    if (target) { target.classList.add("highlight"); target.scrollIntoView({behavior:"smooth", block:"center"});
+      setTimeout(()=>target.classList.remove("highlight"), 2600); }
+    toast("Fix #" + f.n + " — " + (isEn()?f.en:f.hi) + " · chat me iska number bolo");
+  }));
+}
+
+/* clock */
+function tickClock(){ $("clock").textContent = new Date().toLocaleTimeString("en-IN",{hour:"numeric",minute:"2-digit",hour12:true}).replace(/\s?[AP]M/i,""); }
+tickClock(); setInterval(tickClock, 30000);
+
+/* init: hamesha Class Select se start (user ki requirement) */
+applySelectLang();
+renderFixList();
+</script>
+</body>
+</html>

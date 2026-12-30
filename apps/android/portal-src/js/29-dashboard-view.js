@@ -114,7 +114,15 @@
         fn.renderPortalGlobalOverlays();
         return;
       }
-      const subs = fn.loadSubjectsIndex();
+      let subs = fn.loadSubjectsIndex();
+      // Competitive tracks (NEET/JEE/IAT/CUET/olympiads...): show ONLY the
+      // exam's fixed subjects on the dashboard. Board profiles untouched.
+      const compFixedBases = typeof fn.getCompetitiveFixedSubjectBases === "function" ? fn.getCompetitiveFixedSubjectBases() : null;
+      if (compFixedBases && compFixedBases.length) {
+        const filteredSubs = subs.filter((s) => compFixedBases.includes(fn.baseSubjectIdPortal(s.id)));
+        if (filteredSubs.length) subs = filteredSubs;
+      }
+      const isCompFixedSlot = (x) => !compFixedBases || compFixedBases.includes(fn.baseSubjectIdPortal(x.subjectId));
       if ((!state.boardSubId || !fn.isSubjectEnabled(state.boardSubId)) && subs[0]) {
         state.boardSubId = subs[0].id;
       }
@@ -126,12 +134,12 @@
       state.countdownExamYear = Math.max(2027, activeCal.year);
       const availYears = _sharedGetAvailableExamYears().filter((yr) => yr >= 2027);
       const sessionSlots = fn.getPortalCountdownSlots(state.countdownExamYear);
-      if (!sessionSlots.some((x) => x.subjectId === state.countdownSubjectId && fn.isSubjectEnabled(x.subjectId))) {
-        const firstCd = sessionSlots.find((x) => fn.isSubjectEnabled(x.subjectId)) || sessionSlots[0];
+      if (!sessionSlots.some((x) => x.subjectId === state.countdownSubjectId && fn.isSubjectEnabled(x.subjectId) && isCompFixedSlot(x))) {
+        const firstCd = sessionSlots.find((x) => fn.isSubjectEnabled(x.subjectId) && isCompFixedSlot(x)) || sessionSlots[0];
         state.countdownSubjectId = firstCd ? firstCd.subjectId : "biology";
       }
       const activeCd = sessionSlots.find((x) => x.subjectId === state.countdownSubjectId) || sessionSlots[0];
-      const cdPills = sessionSlots.filter((x) => fn.isSubjectEnabled(x.subjectId));
+      const cdPills = sessionSlots.filter((x) => fn.isSubjectEnabled(x.subjectId) && isCompFixedSlot(x));
       const streakDays7 = fn.getSevenDayStreakPortal();
       const kpi = computeOverallStats();
       const resumable = state.analytics.resumableTest;
@@ -374,15 +382,6 @@
       } else if (portalStudentFacing) {
         html += `<div class="card" style="margin:10px 0;">🔒 ${fn.t("Exam Packs are currently restricted by Admin for your level.", "Exam Packs अभी admin द्वारा आपके स्तर के लिए बंद हैं।")}</div>`;
       }
-      if (fn.isPortalFeatureActive("official_notices") || fn.isPortalFeatureActive("exam_packs")) {
-        html += `<div style="border:1.5px solid var(--border);border-radius:14px;padding:11px;margin:10px 0;background:var(--card);color:var(--ink)">
-        <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap">
-          <b style="font-size:14px;color:var(--ink)">🔔 ${fn.t("Official Notices — Board + JEE + NEET", "आधिकारिक सूचनाएँ — बोर्ड + JEE + NEET")}</b>
-          <button type="button" class="btn btn-primary btn-sm" id="btnPortalOpenNoticesPage">${fn.t("Open Notices Page", "सूचना पेज खोलें")}<span data-portal-notices-badge></span> →</button>
-        </div>
-        <div style="font-size:12px;color:var(--muted);margin-top:4px">${fn.t("Full details + official PDF source link on every notice. Auto-fetches on open; Refresh button inside.", "हर सूचना में पूरी जानकारी + आधिकारिक PDF source link। खुलने पर auto-fetch; अंदर Refresh button है।")}</div>
-      </div>`;
-      }
       html += `
       <div class="dash-hero-overview">
         <div class="dash-hero-grid-inner">
@@ -448,7 +447,42 @@
             <span class="dash-mastery-overall-pill">${syllabusPct}%</span>
           </div>
           <div class="mastery-subjects-stack">
-            ${subs.map((s) => {
+            ${(() => {
+          const isSciencePart = (s) => {
+            const base = fn.baseSubjectIdPortal(s.id);
+            const lvl = Number(fn.portalClassLevelOf(s.id));
+            return (base === "physics" || base === "chemistry" || base === "biology") && lvl >= 6 && lvl <= 10;
+          };
+          const scienceSubs = subs.filter(isSciencePart);
+          const useScienceGroup = scienceSubs.length > 1;
+          const scienceDone = scienceSubs.reduce((acc, s) => acc + getSubjectCompletedChaptersCount(s.id), 0);
+          const scienceTot = scienceSubs.reduce((acc, s) => acc + (s.chapterSummaries || []).length, 0);
+          const sciencePct = scienceTot > 0 ? Math.round(scienceDone / scienceTot * 100) : 0;
+          const scienceBarCls = sciencePct >= 75 ? "high" : sciencePct >= 40 ? "mid" : "low";
+          let scienceRendered = false;
+          return subs.map((s) => {
+          if (useScienceGroup && isSciencePart(s)) {
+            if (scienceRendered) return "";
+            scienceRendered = true;
+            const sciName = fn.t("Science", "विज्ञान");
+            const sciSub = scienceSubs.map((x) => fn.subjectShortLabel(x)).join(" · ");
+            return `
+                <div class="mastery-subject-row" data-open-subject-popup="__science__" role="button" tabindex="0" aria-label="${fn.esc(sciName)} ${sciencePct}%">
+                  <div class="mastery-sub-top">
+                    <div class="mastery-sub-left">
+                      <span class="mastery-sub-code">🧪</span>
+                      <div class="mastery-sub-titles">
+                        <span class="mastery-sub-name">${fn.esc(sciName)}</span>
+                        <span style="display:block;font-size:11px;color:var(--muted);font-weight:700;margin-top:2px;">${scienceTot} ${fn.t("chapters", "अध्याय")}</span>
+                      </div>
+                    </div>
+                    <div class="mastery-sub-right">
+                      <span class="mastery-pct-pill ${scienceBarCls}">${sciencePct}%</span>
+                    </div>
+                  </div>
+                  <div class="mastery-bar-track"><div class="mastery-bar-fill ${scienceBarCls}" style="width:${sciencePct}%;"></div></div>
+                </div>`;
+          }
           const done = getSubjectCompletedChaptersCount(s.id);
           const tot = (s.chapterSummaries || []).length;
           const pct = tot > 0 ? Math.round(done / tot * 100) : 0;
@@ -470,7 +504,7 @@
                   </div>
                   <div class="mastery-bar-track"><div class="mastery-bar-fill ${barCls}" style="width:${pct}%;"></div></div>
                 </div>`;
-        }).join("")}
+        }).join(""); })()}
           </div>
           ${obNaBases.length > 0 ? `
           <div style="margin-top:10px;border-top:1px solid var(--border);padding-top:10px;">

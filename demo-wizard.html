@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AbhyasOS — Wizard Demo (Arts / Commerce / Science)</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,"Segoe UI",Roboto,"Noto Sans Devanagari",sans-serif;background:#070b13;color:#e8eef7;padding:16px}
+  .phone{max-width:370px;margin:0 auto;border:1px solid #26334a;border-radius:18px;background:#121a29;padding:16px;box-shadow:0 18px 40px rgba(0,0,0,.45);min-height:560px}
+  .head{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+  .step{font-size:11px;font-weight:900;color:#10b981}
+  .track{height:5px;border-radius:999px;background:#26334a;overflow:hidden;margin-bottom:12px}
+  .fill{height:100%;border-radius:999px;background:linear-gradient(90deg,#14b8a6,#10b981);width:66%;transition:width .3s ease}
+  .title{font-size:16px;font-weight:900;margin-bottom:2px}
+  .sub{font-size:12px;color:#8a97ad;line-height:1.4;margin-bottom:12px}
+  .flabel{display:block;font-size:11px;font-weight:800;color:#8a97ad;margin-bottom:4px;margin-top:10px}
+  .sel,.field{width:100%;min-height:44px;padding:9px 11px;border-radius:11px;border:1.5px solid #26334a;background:#0b111e;color:#e8eef7;font:inherit;font-size:13.5px;font-weight:600;margin-bottom:8px;outline:none}
+  .sel:focus,.field:focus{border-color:#10b981}
+  .stack{display:flex;flex-direction:column;gap:8px}
+  .card{padding:12px;border-radius:12px;border:1.5px solid #26334a;background:#0b111e;color:#e8eef7;text-align:left;width:100%;font:inherit;min-height:58px;cursor:pointer;transition:border-color .15s,background .15s}
+  .card:hover{border-color:#3b82f6}
+  .card.active{border-color:#10b981;background:rgba(16,185,129,.12)}
+  .card strong{font-size:13.5px;display:block}
+  .card span{display:block;font-size:11px;color:#8a97ad;margin-top:2px}
+  .subjrow{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 12px;border-radius:11px;border:1.5px solid #26334a;background:#0b111e;margin-bottom:7px;font-size:13.5px;font-weight:700;cursor:pointer}
+  .subjrow.locked{border-color:#14532d;background:rgba(16,185,129,.06);cursor:default}
+  .subjrow.na{border:1.5px dashed #26334a;background:rgba(55,65,81,.15)}
+  .subjrow input{width:19px;height:19px;accent-color:#10b981;cursor:pointer}
+  .napill{font-size:10px;font-weight:800;color:#8a97ad;border:1px solid #26334a;border-radius:999px;padding:3px 8px;white-space:nowrap;margin-left:6px}
+  .badge{font-size:10px;font-weight:800;color:#10b981;border:1px solid #10b981;border-radius:999px;padding:2px 8px;margin-left:6px}
+  .hint{font-size:11.5px;color:#8a97ad;margin:8px 0;line-height:1.4}
+  .btn{width:100%;min-height:48px;border-radius:12px;border:none;background:#10b981;color:#052a22;font:inherit;font-size:15px;font-weight:900;cursor:pointer;margin-top:14px}
+  .btn:disabled{opacity:.5;cursor:not-allowed}
+  .demo-note{font-size:11px;color:#8a97ad;margin-top:10px;padding:8px;border-radius:8px;background:#16213e;border:1px dashed #334155}
+  .maxwarn{font-size:11px;color:#f59e0b;font-weight:800;margin-top:6px;display:none}
+</style>
+</head>
+<body>
+<div class="phone">
+  <div class="head"><span class="step">चरण 4 / 6 · 66%</span></div>
+  <div class="track"><div class="fill"></div></div>
+
+  <div class="title">🏫 बोर्ड, कक्षा और विषय</div>
+  <div class="sub">बोर्ड चुनें, फिर कक्षा — उसके बाद विषय इसी पेज पर सेट होंगे।</div>
+
+  <div class="flabel">बोर्ड</div>
+  <select class="sel" id="demoBoard">
+    <option value="">बोर्ड चुनें</option>
+    <option value="BSEB">BSEB</option>
+    <option value="CBSE">CBSE</option>
+    <option value="ICSE">ICSE</option>
+    <option value="State Board">State Board</option>
+  </select>
+
+  <div class="flabel">कक्षा</div>
+  <select class="sel" id="demoClass">
+    <option value="">कक्षा चुनें</option>
+    <option value="12th">12th</option>
+    <option value="11th">11th</option>
+    <option value="10th">10th</option>
+    <option value="9th">9th</option>
+    <option value="8th">8th</option>
+    <option value="7th">7th</option>
+    <option value="6th">6th</option>
+  </select>
+
+  <div id="streamWrap" style="display:none">
+    <div class="flabel">संकाय (कक्षा 11–12)</div>
+    <select class="sel" id="demoStream">
+      <option value="">संकाय चुनें</option>
+      <option value="science">🔬 विज्ञान (Science)</option>
+      <option value="arts">📜 कला (Arts)</option>
+      <option value="commerce">📈 वाणिज्य (Commerce)</option>
+    </select>
+  </div>
+
+  <div id="subjectsWrap" style="display:none;margin-top:10px"></div>
+
+  <div class="hint" id="demoHint">पहले बोर्ड और कक्षा चुनें, फिर संकाय चुनें।</div>
+  <button class="btn" id="demoNext">अगला →</button>
+</div>
+
+<script>
+"use strict";
+
+const MAX_SUBJECTS = 8;
+
+const SPEC = {
+  science:{locked:["physics","chemistry","english"],checks:["mathematics","biology"],def:["mathematics","biology"],comingSoon:[]},
+  arts:{locked:["english","history","politicalscience","economics"],checks:["mathematics"],def:[],comingSoon:["geography","psychology","sociology","philosophy","homescience","finearts"]},
+  commerce:{locked:["english","economics"],checks:["mathematics"],def:["mathematics"],comingSoon:["accountancy","businessstudies","computerscience"]},
+  neet:{locked:["physics","chemistry","biology","english"],checks:["mathematics"],def:[],comingSoon:[]},
+  jee:{locked:["physics","chemistry","mathematics","english"],checks:["biology"],def:[],comingSoon:[]}
+};
+
+const LABELS = {
+  physics:{en:"Physics",hi:"भौतिकी",icon:"⚡"}, chemistry:{en:"Chemistry",hi:"रसायन विज्ञान",icon:"🧪"},
+  mathematics:{en:"Mathematics",hi:"गणित",icon:"📐"}, biology:{en:"Biology",hi:"जीव विज्ञान",icon:"🧬"},
+  english:{en:"English",hi:"अंग्रेज़ी",icon:"📘"}, hindi:{en:"Hindi",hi:"हिंदी",icon:"📙"},
+  urdu:{en:"Urdu",hi:"اردو",icon:"📗"}, history:{en:"History",hi:"इतिहास",icon:"📜"},
+  politicalscience:{en:"Political Science",hi:"राजनीति विज्ञान",icon:"🗳️"}, economics:{en:"Economics",hi:"अर्थशास्त्र",icon:"📈"},
+  geography:{en:"Geography",hi:"भूगोल",icon:"🌍"}, psychology:{en:"Psychology",hi:"मनोविज्ञान",icon:"🧠"},
+  sociology:{en:"Sociology",hi:"समाजशास्त्र",icon:"👥"}, philosophy:{en:"Philosophy",hi:"दर्शनशास्त्र",icon:"💭"},
+  homescience:{en:"Home Science",hi:"गृह विज्ञान",icon:"🏠"}, finearts:{en:"Fine Arts",hi:"चित्रकला",icon:"🎨"},
+  accountancy:{en:"Accountancy",hi:"लेखाशास्त्र",icon:"🧾"}, businessstudies:{en:"Business Studies",hi:"व्यावसायिक अध्ययन",icon:"💼"},
+  computerscience:{en:"Computer Science",hi:"कंप्यूटर विज्ञान",icon:"💻"}
+};
+
+const isEn = () => true;
+const slabel = (b) => { const r = LABELS[b] || {en:b,hi:b,icon:"📘"}; return r.icon + " " + r.en; };
+
+const state = {
+  board:"", cls:"", stream:"",
+  enabledSubjects:[],
+  comingSoonSubjects:[]
+};
+
+const boardSel = document.getElementById("demoBoard");
+const classSel = document.getElementById("demoClass");
+const streamWrap = document.getElementById("streamWrap");
+const streamSel = document.getElementById("demoStream");
+const subjectsWrap = document.getElementById("subjectsWrap");
+const hint = document.getElementById("demoHint");
+const nextBtn = document.getElementById("demoNext");
+const maxWarn = document.createElement("div");
+maxWarn.className = "maxwarn";
+maxWarn.textContent = "⚠️ अधिकतम 8 विषय तक ही चुन सकेंगे।";
+
+function renderSubjects(){
+  subjectsWrap.innerHTML = "";
+  if(!state.stream){ subjectsWrap.style.display="none"; return; }
+  const spec = SPEC[state.stream] || SPEC.science;
+  const lockedCount = spec.locked.length;
+  const defaultChecksCount = (spec.def||[]).length;
+  const allowedComing = Math.max(0, MAX_SUBJECTS - lockedCount - defaultChecksCount);
+
+  // Locked rows
+  spec.locked.forEach(b => {
+    subjectsWrap.insertAdjacentHTML("beforeend",
+      `<div class="subjrow locked"><span>🔒 ${slabel(b)}</span><input type="checkbox" checked disabled></div>`);
+  });
+
+  // Optional checks
+  spec.checks.forEach(b => {
+    const checked = state.enabledSubjects.includes(b);
+    subjectsWrap.insertAdjacentHTML("beforeend",
+      `<label class="subjrow"><span>${slabel(b)}</span><input type="checkbox" data-check="${b}" ${checked?"checked":""}></label>`);
+  });
+
+  // Coming soon rows (Notes not available)
+  const comingList = spec.comingSoon.slice(0, allowedComing);
+  comingList.forEach(b => {
+    const checked = state.comingSoonSubjects.includes(b);
+    subjectsWrap.insertAdjacentHTML("beforeend",
+      `<label class="subjrow na"><span>${slabel(b)} <span class="napill">Notes not available</span></span><input type="checkbox" data-cscheck="${b}" ${checked?"checked":""}></label>`);
+  });
+
+  // Remaining coming soon (beyond limit) shown as disabled
+  const remaining = spec.comingSoon.slice(allowedComing);
+  remaining.forEach(b => {
+    subjectsWrap.insertAdjacentHTML("beforeend",
+      `<div class="subjrow na" style="opacity:.5"><span>${slabel(b)} <span class="napill">लिमिट पूर्ण</span></span><input type="checkbox" disabled></div>`);
+  });
+
+  subjectsWrap.style.display = "block";
+
+  // Wire up handlers
+  document.querySelectorAll("[data-check]").forEach(c => {
+    c.onchange = function(){
+      const b = this.getAttribute("data-check");
+      const i = state.enabledSubjects.indexOf(b);
+      if(this.checked && i<0) state.enabledSubjects.push(b);
+      if(!this.checked && i>=0) state.enabledSubjects.splice(i,1);
+      updateHint();
+    };
+  });
+  document.querySelectorAll("[data-cscheck]").forEach(c => {
+    c.onchange = function(){
+      const b = this.getAttribute("data-cscheck");
+      const i = state.comingSoonSubjects.indexOf(b);
+      const enabledCount = state.enabledSubjects.length + state.comingSoonSubjects.length;
+      const maxComing = Math.max(0, MAX_SUBJECTS - state.enabledSubjects.length);
+      if(this.checked){
+        if(state.comingSoonSubjects.length >= maxComing){
+          this.checked = false;
+          maxWarn.style.display = "block";
+          setTimeout(()=>maxWarn.style.display="none", 1800);
+          return;
+        }
+        if(i<0) state.comingSoonSubjects.push(b);
+      } else {
+        if(i>=0) state.comingSoonSubjects.splice(i,1);
+      }
+      updateHint();
+    };
+  });
+}
+
+function updateHint(){
+  const total = state.enabledSubjects.length + state.comingSoonSubjects.length;
+  hint.textContent = `चुने गए विषय: ${total} / ${MAX_SUBJECTS}`;
+  nextBtn.disabled = total === 0;
+}
+
+boardSel.onchange = function(){
+  state.board = this.value;
+  streamWrap.style.display = this.value ? "block" : "none";
+  subjectsWrap.style.display = "none";
+  state.stream = "";
+  state.enabledSubjects = [];
+  state.comingSoonSubjects = [];
+  renderSubjects();
+  updateHint();
+};
+
+classSel.onchange = function(){
+  state.cls = this.value;
+  const senior = state.cls==="11th"||state.cls==="12th";
+  streamWrap.style.display = (state.board && senior) ? "block" : "none";
+  if(!senior){ subjectsWrap.style.display="none"; state.stream=""; }
+  updateHint();
+};
+
+streamSel.onchange = function(){
+  state.stream = this.value;
+  const spec = SPEC[this.value];
+  state.enabledSubjects = [...spec.locked, ...(spec.def||[])];
+  state.comingSoonSubjects = [...spec.comingSoon.slice(0, Math.max(0, MAX_SUBJECTS - spec.locked.length - (spec.def||[]).length))];
+  renderSubjects();
+  updateHint();
+};
+
+subjectsWrap.appendChild(maxWarn);
+
+renderSubjects();
+updateHint();
+</script>
+</body>
+</html>

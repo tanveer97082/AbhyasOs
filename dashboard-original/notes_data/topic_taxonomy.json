@@ -1,0 +1,4308 @@
+{
+  "biology": {
+    "1": [
+      {
+        "id": "biology-1-t1",
+        "code": "1.1",
+        "titleEn": "Asexual Reproduction",
+        "titleHi": "अलैंगिक जनन",
+        "subTopics": [
+          {
+            "id": "biology-1-t1-s1",
+            "code": "1.1.1",
+            "titleEn": "Binary Fission, Budding, Zoospores, Conidia & Gemmules",
+            "titleHi": "द्विखंडन, मुकुलन, चलबीजाणु, कोनिडिया एवं जेम्यूल"
+          },
+          {
+            "id": "biology-1-t1-s2",
+            "code": "1.1.2",
+            "titleEn": "Vegetative Propagules (Runner, Rhizome, Sucker, Tuber, Offset, Bulb)",
+            "titleHi": "कायिक प्रवर्ध (ऊपरी भूस्तारी, प्रकंद, अंतःभूस्तारी, कंद, भूस्तारिका, शल्ककंद)"
+          }
+        ]
+      },
+      {
+        "id": "biology-1-t2",
+        "code": "1.2",
+        "titleEn": "Sexual Reproduction",
+        "titleHi": "लैंगिक जनन",
+        "subTopics": [
+          {
+            "id": "biology-1-t2-s1",
+            "code": "1.2.1",
+            "titleEn": "Pre-fertilisation Events: Gametogenesis & Gamete Transfer",
+            "titleHi": "निषेचन-पूर्व घटनाएँ: युग्मकजनन एवं युग्मक स्थानांतरण"
+          },
+          {
+            "id": "biology-1-t2-s2",
+            "code": "1.2.2",
+            "titleEn": "Fertilisation: Syngamy, Parthenogenesis, External & Internal",
+            "titleHi": "निषेचन: युग्मकसंलयन, अनिषेकजनन, बाह्य एवं आंतरिक निषेचन"
+          },
+          {
+            "id": "biology-1-t2-s3",
+            "code": "1.2.3",
+            "titleEn": "Post-fertilisation Events: The Zygote & Embryogenesis",
+            "titleHi": "निषेचन-पश्च घटनाएँ: युग्मनज एवं भ्रूणोद्भव"
+          }
+        ]
+      }
+    ],
+    "2": [
+      {
+        "id": "biology-2-t1",
+        "code": "2.1",
+        "titleEn": "Flower — A Fascinating Organ of Angiosperms",
+        "titleHi": "पुष्प — आवृतबीजियों का एक आकर्षक अंग",
+        "subTopics": [
+          {
+            "id": "biology-2-t1-s1",
+            "code": "2.1.1",
+            "titleEn": "Pre-fertilisation Floral Parts (Androecium & Gynoecium)",
+            "titleHi": "पुष्पीय भाग (पुमंग एवं जायांग)"
+          }
+        ]
+      },
+      {
+        "id": "biology-2-t2",
+        "code": "2.2",
+        "titleEn": "Pre-fertilisation: Structures and Events",
+        "titleHi": "निषेचन-पूर्व: संरचनाएँ एवं घटनाएँ",
+        "subTopics": [
+          {
+            "id": "biology-2-t2-s1",
+            "code": "2.2.1",
+            "titleEn": "Stamen, Microsporangium and Pollen Grain",
+            "titleHi": "पुंकेसर, लघुबीजाणुधानी तथा परागकण"
+          },
+          {
+            "id": "biology-2-t2-s2",
+            "code": "2.2.2",
+            "titleEn": "The Pistil, Megasporangium (Ovule) and Embryo Sac",
+            "titleHi": "स्त्रीकेसर, गुरुबीजाणुधानी (बीजांड) तथा भ्रूणकोष"
+          },
+          {
+            "id": "biology-2-t2-s3",
+            "code": "2.2.3",
+            "titleEn": "Pollination (Autogamy, Geitonogamy, Xenogamy, Outbreeding Devices & Pollen-Pistil Interaction)",
+            "titleHi": "परागण (स्वयुग्मन, सजातपुष्पी, परनिषेचन, बहिर्प्रजनन युक्तियाँ एवं पराग-स्त्रीकेसर संकर्षण)"
+          }
+        ]
+      },
+      {
+        "id": "biology-2-t3",
+        "code": "2.3",
+        "titleEn": "Double Fertilisation",
+        "titleHi": "दोहरा निषेचन",
+        "subTopics": [
+          {
+            "id": "biology-2-t3-s1",
+            "code": "2.3.1",
+            "titleEn": "Syngamy, Triple Fusion & Primary Endosperm Nucleus (PEN)",
+            "titleHi": "संलयन, त्रिसंलयन एवं प्राथमिक भ्रूणपोष केंद्रक (PEN)"
+          }
+        ]
+      },
+      {
+        "id": "biology-2-t4",
+        "code": "2.4",
+        "titleEn": "Post-fertilisation: Structures and Events",
+        "titleHi": "निषेचन-पश्च: संरचनाएँ एवं घटनाएँ",
+        "subTopics": [
+          {
+            "id": "biology-2-t4-s1",
+            "code": "2.4.1",
+            "titleEn": "Endosperm (Free-Nuclear & Cellular)",
+            "titleHi": "भ्रूणपोष (मुक्त-केंद्रकीय एवं कोशिकीय)"
+          },
+          {
+            "id": "biology-2-t4-s2",
+            "code": "2.4.2",
+            "titleEn": "Embryo (Dicot & Monocot Embryo Development)",
+            "titleHi": "भ्रूण (द्विबीजपत्री एवं एकबीजपत्री भ्रूण विकास)"
+          },
+          {
+            "id": "biology-2-t4-s3",
+            "code": "2.4.3",
+            "titleEn": "Seed (Albuminous, Non-albuminous, Perisperm) & Fruit (True, False, Parthenocarpic)",
+            "titleHi": "बीज (भ्रूणपोषी, अभ्रूणपोषी, परिभ्रूणपोष) एवं फल"
+          }
+        ]
+      },
+      {
+        "id": "biology-2-t5",
+        "code": "2.5",
+        "titleEn": "Apomixis and Polyembryony",
+        "titleHi": "असंगजनन एवं बहुभ्रूणता",
+        "subTopics": [
+          {
+            "id": "biology-2-t5-s1",
+            "code": "2.5.1",
+            "titleEn": "Apomictic Seeds & Nucellar Polyembryony (Citrus, Mango)",
+            "titleHi": "असंगजनित बीज एवं बीजांडकायी बहुभ्रूणता (नींबू, आम)"
+          }
+        ]
+      }
+    ],
+    "3": [
+      {
+        "id": "biology-3-t1",
+        "code": "3.1",
+        "titleEn": "The Male Reproductive System",
+        "titleHi": "पुरुष जनन तंत्र",
+        "subTopics": [
+          {
+            "id": "biology-3-t1-s1",
+            "code": "3.1.1",
+            "titleEn": "Testes, Seminiferous Tubules, Sertoli & Leydig Cells",
+            "titleHi": "वृषण, शुक्रजनक नलिकाएँ, सर्टोली एवं लीडिग कोशिकाएँ"
+          },
+          {
+            "id": "biology-3-t1-s2",
+            "code": "3.1.2",
+            "titleEn": "Male Sex Accessory Ducts, Glands & External Genitalia",
+            "titleHi": "पुरुष सहायक नलिकाएँ, सहायक ग्रंथियाँ एवं बाह्य जननेंद्रिय"
+          }
+        ]
+      },
+      {
+        "id": "biology-3-t2",
+        "code": "3.2",
+        "titleEn": "The Female Reproductive System",
+        "titleHi": "स्त्री जनन तंत्र",
+        "subTopics": [
+          {
+            "id": "biology-3-t2-s1",
+            "code": "3.2.1",
+            "titleEn": "Ovaries, Oviducts (Fallopian Tubes), Uterus & Vagina",
+            "titleHi": "अंडाशय, अंडवाहिनी (डिंबवाहिनी), गर्भाशय एवं योनि"
+          },
+          {
+            "id": "biology-3-t2-s2",
+            "code": "3.2.2",
+            "titleEn": "Female External Genitalia & Mammary Glands",
+            "titleHi": "स्त्री बाह्य जननेंद्रिय एवं स्तन ग्रंथियाँ"
+          }
+        ]
+      },
+      {
+        "id": "biology-3-t3",
+        "code": "3.3",
+        "titleEn": "Gametogenesis",
+        "titleHi": "युग्मकजनन",
+        "subTopics": [
+          {
+            "id": "biology-3-t3-s1",
+            "code": "3.3.1",
+            "titleEn": "Spermatogenesis, Hormonal Control & Structure of Sperm",
+            "titleHi": "शुक्रजनन, हार्मोन नियंत्रण एवं शुक्राणु की संरचना"
+          },
+          {
+            "id": "biology-3-t3-s2",
+            "code": "3.3.2",
+            "titleEn": "Oogenesis, Graafian Follicle & Secondary Oocyte",
+            "titleHi": "अंडजनन, ग्राफी पुटक एवं द्वितीयक अंडक"
+          }
+        ]
+      },
+      {
+        "id": "biology-3-t4",
+        "code": "3.4",
+        "titleEn": "Menstrual Cycle",
+        "titleHi": "आर्तव चक्र",
+        "subTopics": [
+          {
+            "id": "biology-3-t4-s1",
+            "code": "3.4.1",
+            "titleEn": "Menstrual, Follicular, Ovulatory (LH Surge) & Luteal Phases",
+            "titleHi": "आर्तव, पुटकीय, अंडोत्सर्ग (LH सर्ज) एवं पीतपिंड प्रावस्थाएँ"
+          }
+        ]
+      },
+      {
+        "id": "biology-3-t5",
+        "code": "3.5",
+        "titleEn": "Fertilisation and Implantation",
+        "titleHi": "निषेचन एवं अंतर्रोपण",
+        "subTopics": [
+          {
+            "id": "biology-3-t5-s1",
+            "code": "3.5.1",
+            "titleEn": "Acrosomal Reaction, Zona Pellucida, Cleavage, Morula & Blastocyst Implantation",
+            "titleHi": "एक्रोसोमल अभिक्रिया, विदलन, तूतक एवं कोरकपुटी अंतर्रोपण"
+          }
+        ]
+      },
+      {
+        "id": "biology-3-t6",
+        "code": "3.6",
+        "titleEn": "Pregnancy and Embryonic Development",
+        "titleHi": "सगर्भता तथा भ्रूणीय परिवर्धन",
+        "subTopics": [
+          {
+            "id": "biology-3-t6-s1",
+            "code": "3.6.1",
+            "titleEn": "Chorionic Villi, Placenta Hormones (hCG, hPL, Relaxin) & Germ Layers",
+            "titleHi": "जरायु अंकुरक, अपरा हार्मोन एवं जनन स्तर"
+          }
+        ]
+      },
+      {
+        "id": "biology-3-t7",
+        "code": "3.7",
+        "titleEn": "Parturition and Lactation",
+        "titleHi": "प्रसव एवं दुग्धस्रवण",
+        "subTopics": [
+          {
+            "id": "biology-3-t7-s1",
+            "code": "3.7.1",
+            "titleEn": "Foetal Ejection Reflex, Oxytocin & Colostrum (IgA)",
+            "titleHi": "गर्भ उत्क्षेपण प्रतिवर्त, ऑक्सीटोसिन एवं कोलोस्ट्रम (IgA)"
+          }
+        ]
+      }
+    ],
+    "4": [
+      {
+        "id": "biology-4-t1",
+        "code": "4.1",
+        "titleEn": "Reproductive Health — Problems and Strategies",
+        "titleHi": "जनन स्वास्थ्य — समस्याएँ एवं कार्यनीतियाँ",
+        "subTopics": [
+          {
+            "id": "biology-4-t1-s1",
+            "code": "4.1.1",
+            "titleEn": "RCH Programmes, Awareness & Statutory Ban on Amniocentesis",
+            "titleHi": "RCH कार्यक्रम, जागरूकता एवं उल्वबेधन (एम्नियोसेंटेसिस) पर प्रतिबंध"
+          }
+        ]
+      },
+      {
+        "id": "biology-4-t2",
+        "code": "4.2",
+        "titleEn": "Population Explosion and Birth Control",
+        "titleHi": "जनसंख्या विस्फोट और जन्म नियंत्रण",
+        "subTopics": [
+          {
+            "id": "biology-4-t2-s1",
+            "code": "4.2.1",
+            "titleEn": "Natural Methods, Barriers & IUDs (Lippes Loop, CuT, Cu7, LNG-20)",
+            "titleHi": "प्राकृतिक विधियाँ, रोधक एवं अंतःगर्भाशयी युक्तियाँ (IUDs)"
+          },
+          {
+            "id": "biology-4-t2-s2",
+            "code": "4.2.2",
+            "titleEn": "Oral Contraceptives (Saheli), Injectables/Implants & Surgical Methods (Vasectomy, Tubectomy)",
+            "titleHi": "मुखीय गोलियाँ (सहेली), अंतर्रोप एवं शल्यक्रिया विधियाँ"
+          }
+        ]
+      },
+      {
+        "id": "biology-4-t3",
+        "code": "4.3",
+        "titleEn": "Medical Termination of Pregnancy (MTP)",
+        "titleHi": "सगर्भता का चिकित्सीय समापन (MTP)",
+        "subTopics": [
+          {
+            "id": "biology-4-t3-s1",
+            "code": "4.3.1",
+            "titleEn": "MTP Amendment Act, Safe Trimester & Clinical Indications",
+            "titleHi": "MTP संशोधन अधिनियम, सुरक्षित तिमाही एवं चिकित्सीय नियम"
+          }
+        ]
+      },
+      {
+        "id": "biology-4-t4",
+        "code": "4.4",
+        "titleEn": "Sexually Transmitted Infections (STIs)",
+        "titleHi": "यौन संचारित संक्रमण (STIs)",
+        "subTopics": [
+          {
+            "id": "biology-4-t4-s1",
+            "code": "4.4.1",
+            "titleEn": "Gonorrhoea, Syphilis, Genital Herpes, Chlamydiasis, Hepatitis-B & HIV/AIDS",
+            "titleHi": "सुजाक, सिफलिस, जननिक हर्पीस, हेपेटाइटिस-B एवं एड्स"
+          }
+        ]
+      },
+      {
+        "id": "biology-4-t5",
+        "code": "4.5",
+        "titleEn": "Infertility",
+        "titleHi": "बंध्यता",
+        "subTopics": [
+          {
+            "id": "biology-4-t5-s1",
+            "code": "4.5.1",
+            "titleEn": "Assisted Reproductive Technologies (IVF-ET, ZIFT, IUT, GIFT, ICSI, AI/IUI)",
+            "titleHi": "सहायक जनन प्रौद्योगिकियाँ (IVF-ET, ZIFT, IUT, GIFT, ICSI, AI)"
+          }
+        ]
+      }
+    ],
+    "5": [
+      {
+        "id": "biology-5-t1",
+        "code": "5.1",
+        "titleEn": "Mendel's Laws of Inheritance",
+        "titleHi": "मेंडल के वंशागति के नियम",
+        "subTopics": [
+          {
+            "id": "biology-5-t1-s1",
+            "code": "5.1.1",
+            "titleEn": "Seven Contrasting Traits in Garden Pea (Pisum sativum)",
+            "titleHi": "उद्यान मटर के सात विपर्यासी विशेषक"
+          }
+        ]
+      },
+      {
+        "id": "biology-5-t2",
+        "code": "5.2",
+        "titleEn": "Inheritance of One Gene",
+        "titleHi": "एक जीन की वंशागति",
+        "subTopics": [
+          {
+            "id": "biology-5-t2-s1",
+            "code": "5.2.1",
+            "titleEn": "Law of Dominance, Law of Segregation & Test Cross",
+            "titleHi": "प्रभाविता का नियम, विसंयोजन का नियम एवं परीक्षार्थ संकरण"
+          },
+          {
+            "id": "biology-5-t2-s2",
+            "code": "5.2.2",
+            "titleEn": "Incomplete Dominance (Snapdragon) & Co-dominance (ABO Blood Groups)",
+            "titleHi": "अपूर्ण प्रभाविता (स्नैपड्रैगन) एवं सहप्रभाविता (ABO रक्त वर्ग)"
+          }
+        ]
+      },
+      {
+        "id": "biology-5-t3",
+        "code": "5.3",
+        "titleEn": "Inheritance of Two Genes",
+        "titleHi": "दो जीनों की वंशागति",
+        "subTopics": [
+          {
+            "id": "biology-5-t3-s1",
+            "code": "5.3.1",
+            "titleEn": "Law of Independent Assortment (9:3:3:1 Dihybrid Cross)",
+            "titleHi": "स्वतंत्र अपव्यूहन का नियम (द्विसंकर संकरण)"
+          },
+          {
+            "id": "biology-5-t3-s2",
+            "code": "5.3.2",
+            "titleEn": "Chromosomal Theory of Inheritance, Linkage & Recombination (Morgan)",
+            "titleHi": "वंशागति का क्रोमोसोम सिद्धांत, सहलग्नता एवं पुनर्योजन (मॉर्गन)"
+          }
+        ]
+      },
+      {
+        "id": "biology-5-t4",
+        "code": "5.4",
+        "titleEn": "Polygenic Inheritance",
+        "titleHi": "बहुजीनी वंशागति",
+        "subTopics": [
+          {
+            "id": "biology-5-t4-s1",
+            "code": "5.4.1",
+            "titleEn": "Human Height & Skin Colour Quantitative Inheritance",
+            "titleHi": "मानव ऊँचाई एवं त्वचा के रंग की बहुजीनी वंशागति"
+          }
+        ]
+      },
+      {
+        "id": "biology-5-t5",
+        "code": "5.5",
+        "titleEn": "Pleiotropy",
+        "titleHi": "बहुप्रभाविता",
+        "subTopics": [
+          {
+            "id": "biology-5-t5-s1",
+            "code": "5.5.1",
+            "titleEn": "Single Gene Affecting Multiple Phenotypes (Phenylketonuria)",
+            "titleHi": "एक जीन के अनेक लक्षणप्ररूप प्रभाव (फिनाइलकीटोन्यूरिया)"
+          }
+        ]
+      },
+      {
+        "id": "biology-5-t6",
+        "code": "5.6",
+        "titleEn": "Sex Determination",
+        "titleHi": "लिंग निर्धारण",
+        "subTopics": [
+          {
+            "id": "biology-5-t6-s1",
+            "code": "5.6.1",
+            "titleEn": "XX-XO, XX-XY (Humans & Drosophila), ZZ-ZW (Birds) & Haplodiploidy (Honey Bee)",
+            "titleHi": "XX-XO, XX-XY, ZZ-ZW एवं मधुमक्खी में अगुणित-द्विगुणित लिंग निर्धारण"
+          }
+        ]
+      },
+      {
+        "id": "biology-5-t7",
+        "code": "5.7",
+        "titleEn": "Mutation",
+        "titleHi": "उत्परिवर्तन",
+        "subTopics": [
+          {
+            "id": "biology-5-t7-s1",
+            "code": "5.7.1",
+            "titleEn": "Point Mutation, Frame-Shift Mutation & Mutagens",
+            "titleHi": "बिंदु उत्परिवर्तन, फ्रेम-शिफ्ट उत्परिवर्तन एवं उत्परिवर्तजन"
+          }
+        ]
+      },
+      {
+        "id": "biology-5-t8",
+        "code": "5.8",
+        "titleEn": "Genetic Disorders",
+        "titleHi": "आनुवंशिक विकार",
+        "subTopics": [
+          {
+            "id": "biology-5-t8-s1",
+            "code": "5.8.1",
+            "titleEn": "Pedigree Analysis & Mendelian Disorders (Colour Blindness, Haemophilia, Sickle-Cell Anaemia, Phenylketonuria, Thalassemia)",
+            "titleHi": "वंशावली विश्लेषण एवं मेंडलीय विकार"
+          },
+          {
+            "id": "biology-5-t8-s2",
+            "code": "5.8.2",
+            "titleEn": "Chromosomal Disorders (Down's, Klinefelter's & Turner's Syndrome)",
+            "titleHi": "क्रोमोसोमीय विकार (डाउन, क्लाइनफेल्टर एवं टर्नर सिंड्रोम)"
+          }
+        ]
+      }
+    ],
+    "6": [
+      {
+        "id": "biology-6-t1",
+        "code": "6.1",
+        "titleEn": "The DNA",
+        "titleHi": "डीएनए (DNA)",
+        "subTopics": [
+          {
+            "id": "biology-6-t1-s1",
+            "code": "6.1.1",
+            "titleEn": "Structure of Polynucleotide Chain, Double Helix & Chargaff Rule",
+            "titleHi": "पॉलीन्यूक्लियोटाइड श्रृंखला, द्विकुंडलिनी संरचना एवं चारगाफ नियम"
+          },
+          {
+            "id": "biology-6-t1-s2",
+            "code": "6.1.2",
+            "titleEn": "Packaging of DNA Helix (Nucleosome, Histone Octamer, Euchromatin & Heterochromatin)",
+            "titleHi": "DNA कुंडलिनी की पैकेजिंग (न्यूक्लियोसोम, यूक्रोमैटिन एवं हेटेरोक्रोमैटिन)"
+          }
+        ]
+      },
+      {
+        "id": "biology-6-t2",
+        "code": "6.2",
+        "titleEn": "The Search for Genetic Material",
+        "titleHi": "आनुवंशिक पदार्थ की खोज",
+        "subTopics": [
+          {
+            "id": "biology-6-t2-s1",
+            "code": "6.2.1",
+            "titleEn": "Transforming Principle (Griffith) & Biochemical Characterisation (Avery-MacLeod-McCarty)",
+            "titleHi": "रूपांतरण सिद्धांत (ग्रिफिथ) एवं जैवरासायनिक प्रकृति"
+          },
+          {
+            "id": "biology-6-t2-s2",
+            "code": "6.2.2",
+            "titleEn": "The Genetic Material is DNA (Hershey-Chase Experiment) & Properties of Genetic Material",
+            "titleHi": "हर्षे-चेज़ प्रयोग एवं आनुवंशिक पदार्थ के गुणधर्म"
+          }
+        ]
+      },
+      {
+        "id": "biology-6-t3",
+        "code": "6.3",
+        "titleEn": "RNA World",
+        "titleHi": "आरएनए (RNA) संसार",
+        "subTopics": [
+          {
+            "id": "biology-6-t3-s1",
+            "code": "6.3.1",
+            "titleEn": "RNA as First Genetic Material & Catalyst vs DNA Stability",
+            "titleHi": "प्रथम आनुवंशिक पदार्थ के रूप में RNA एवं DNA की स्थिरता"
+          }
+        ]
+      },
+      {
+        "id": "biology-6-t4",
+        "code": "6.4",
+        "titleEn": "Replication",
+        "titleHi": "प्रतिकृति",
+        "subTopics": [
+          {
+            "id": "biology-6-t4-s1",
+            "code": "6.4.1",
+            "titleEn": "The Experimental Proof (Meselson and Stahl Semi-Conservative Experiment)",
+            "titleHi": "प्रायोगिक प्रमाण (मेसेल्सन एवं स्टाहल अर्ध-संरक्षी प्रयोग)"
+          },
+          {
+            "id": "biology-6-t4-s2",
+            "code": "6.4.2",
+            "titleEn": "The Machinery and the Enzymes (Replication Fork, DNA Polymerase, Leading/Lagging Strands)",
+            "titleHi": "कार्यप्रणाली एवं एंजाइम (प्रतिकृति द्विशाख, DNA पॉलीमरेज़, ओकाज़ाकी खंड)"
+          }
+        ]
+      },
+      {
+        "id": "biology-6-t5",
+        "code": "6.5",
+        "titleEn": "Transcription",
+        "titleHi": "अनुलेखन",
+        "subTopics": [
+          {
+            "id": "biology-6-t5-s1",
+            "code": "6.5.1",
+            "titleEn": "Transcription Unit (Promoter, Structural Gene, Terminator) & Cistron",
+            "titleHi": "अनुलेखन इकाई (उन्नायक, संरचनात्मक जीन, समापक) एवं सिस्ट्रॉन"
+          },
+          {
+            "id": "biology-6-t5-s2",
+            "code": "6.5.2",
+            "titleEn": "Types of RNA, Prokaryotic & Eukaryotic Transcription (Splicing, Capping, Tailing)",
+            "titleHi": "RNA के प्रकार एवं अनुलेखन प्रक्रिया (स्प्लाइसिंग, कैपिंग, टेलिंग)"
+          }
+        ]
+      },
+      {
+        "id": "biology-6-t6",
+        "code": "6.6",
+        "titleEn": "Genetic Code",
+        "titleHi": "आनुवंशिक कूट",
+        "subTopics": [
+          {
+            "id": "biology-6-t6-s1",
+            "code": "6.6.1",
+            "titleEn": "Salient Features of Genetic Code, Mutations & tRNA — the Adapter Molecule",
+            "titleHi": "आनुवंशिक कूट की प्रमुख विशेषताएँ एवं tRNA अनुकूलक अणु"
+          }
+        ]
+      },
+      {
+        "id": "biology-6-t7",
+        "code": "6.7",
+        "titleEn": "Translation",
+        "titleHi": "स्थानांतरण (अनुवादन)",
+        "subTopics": [
+          {
+            "id": "biology-6-t7-s1",
+            "code": "6.7.1",
+            "titleEn": "Charging of tRNA, Ribosomal Peptide Bond Formation & UTRs",
+            "titleHi": "tRNA आवेशन, राइबोसोम पर पॉलीपेप्टाइड संश्लेषण एवं UTRs"
+          }
+        ]
+      },
+      {
+        "id": "biology-6-t8",
+        "code": "6.8",
+        "titleEn": "Regulation of Gene Expression",
+        "titleHi": "जीन अभिव्यक्ति का नियमन",
+        "subTopics": [
+          {
+            "id": "biology-6-t8-s1",
+            "code": "6.8.1",
+            "titleEn": "The Lac Operon (Jacob and Monod Inducible Operon)",
+            "titleHi": "लैक ओपेरॉन (जैकब एवं मोनोड मॉडल)"
+          }
+        ]
+      },
+      {
+        "id": "biology-6-t9",
+        "code": "6.9",
+        "titleEn": "Human Genome Project",
+        "titleHi": "मानव जीनोम परियोजना (HGP)",
+        "subTopics": [
+          {
+            "id": "biology-6-t9-s1",
+            "code": "6.9.1",
+            "titleEn": "Goals, Methodologies (ESTs, Sequence Annotation, BAC/YAC) & Salient Features",
+            "titleHi": "लक्ष्य, कार्यप्रणाली (BAC/YAC) एवं प्रमुख विशेषताएँ"
+          }
+        ]
+      },
+      {
+        "id": "biology-6-t10",
+        "code": "6.10",
+        "titleEn": "DNA Fingerprinting",
+        "titleHi": "डीएनए अंगुलीछापी (DNA Fingerprinting)",
+        "subTopics": [
+          {
+            "id": "biology-6-t10-s1",
+            "code": "6.10.1",
+            "titleEn": "VNTR Satellite DNA, Southern Blotting & Forensic Applications (Alec Jeffreys)",
+            "titleHi": "VNTR अनुषंगी DNA, सदर्न ब्लॉटिंग एवं उपयोग"
+          }
+        ]
+      }
+    ],
+    "7": [
+      {
+        "id": "biology-7-t1",
+        "code": "7.1",
+        "titleEn": "Origin of Life",
+        "titleHi": "जीवन की उत्पत्ति",
+        "subTopics": [
+          {
+            "id": "biology-7-t1-s1",
+            "code": "7.1.1",
+            "titleEn": "Big Bang Theory, Oparin-Haldane Chemical Evolution & S.L. Miller Experiment",
+            "titleHi": "बिग बैंग, ओपैरिन-हाल्डेन रासायनिक विकास एवं एस.एल. मिलर प्रयोग"
+          }
+        ]
+      },
+      {
+        "id": "biology-7-t2",
+        "code": "7.2",
+        "titleEn": "Evolution of Life Forms — A Theory",
+        "titleHi": "जीवन के स्वरूपों का विकास — एक सिद्धांत",
+        "subTopics": [
+          {
+            "id": "biology-7-t2-s1",
+            "code": "7.2.1",
+            "titleEn": "Special Creation vs Darwinian Fitness & Natural Selection (HMS Beagle)",
+            "titleHi": "डार्विन की योग्यतम की उत्तरजीविता एवं प्राकृतिक वरण"
+          }
+        ]
+      },
+      {
+        "id": "biology-7-t3",
+        "code": "7.3",
+        "titleEn": "What are the Evidences for Evolution?",
+        "titleHi": "विकास के प्रमाण क्या हैं?",
+        "subTopics": [
+          {
+            "id": "biology-7-t3-s1",
+            "code": "7.3.1",
+            "titleEn": "Palaeontological, Embryological, Homologous & Analogous Organs, Industrial Melanism",
+            "titleHi": "जीवाश्म, भ्रूणीय, समजात व समवृत्ति अंग एवं औद्योगिक मेलेनिज्म"
+          }
+        ]
+      },
+      {
+        "id": "biology-7-t4",
+        "code": "7.4",
+        "titleEn": "What is Adaptive Radiation?",
+        "titleHi": "अनुकूली विकिरण क्या है?",
+        "subTopics": [
+          {
+            "id": "biology-7-t4-s1",
+            "code": "7.4.1",
+            "titleEn": "Darwin's Finches (Galapagos), Australian Marsupials & Placental Mammals",
+            "titleHi": "डार्विन फिंच, ऑस्ट्रेलियाई मार्सुपियल एवं अपरा स्तनी"
+          }
+        ]
+      },
+      {
+        "id": "biology-7-t5",
+        "code": "7.5",
+        "titleEn": "Biological Evolution",
+        "titleHi": "जैव विकास",
+        "subTopics": [
+          {
+            "id": "biology-7-t5-s1",
+            "code": "7.5.1",
+            "titleEn": "Branching Descent, Natural Selection & Lamarckism vs Darwinism",
+            "titleHi": "शाखान्वित अवरोहण, प्राकृतिक वरण एवं लैमार्क बनाम डार्विन"
+          }
+        ]
+      },
+      {
+        "id": "biology-7-t6",
+        "code": "7.6",
+        "titleEn": "Mechanism of Evolution",
+        "titleHi": "विकास की क्रियाविधि",
+        "subTopics": [
+          {
+            "id": "biology-7-t6-s1",
+            "code": "7.6.1",
+            "titleEn": "Hugo de Vries Mutation Theory (Saltation) vs Darwinian Small Variations",
+            "titleHi": "ह्यूगो डी व्रीज़ का उत्परिवर्तन (सॉल्टेशन) सिद्धांत"
+          }
+        ]
+      },
+      {
+        "id": "biology-7-t7",
+        "code": "7.7",
+        "titleEn": "Hardy-Weinberg Principle",
+        "titleHi": "हार्डी-वाइनबर्ग सिद्धांत",
+        "subTopics": [
+          {
+            "id": "biology-7-t7-s1",
+            "code": "7.7.1",
+            "titleEn": "Genetic Equilibrium (p² + 2pq + q² = 1), 5 Affecting Factors & Selection Types",
+            "titleHi": "आनुवंशिक संतुलन (p²+2pq+q²=1), 5 कारक एवं प्राकृतिक वरण के प्रकार"
+          }
+        ]
+      },
+      {
+        "id": "biology-7-t8",
+        "code": "7.8",
+        "titleEn": "A Brief Account of Evolution",
+        "titleHi": "विकास का एक संक्षिप्त विवरण",
+        "subTopics": [
+          {
+            "id": "biology-7-t8-s1",
+            "code": "7.8.1",
+            "titleEn": "Geological Time Scale: Plants, Invertebrates, Fishes, Amphibians, Reptiles & Mammals",
+            "titleHi": "भूवैज्ञानिक समय सारणी: पादप व जंतु विकास क्रम"
+          }
+        ]
+      },
+      {
+        "id": "biology-7-t9",
+        "code": "7.9",
+        "titleEn": "Origin and Evolution of Man",
+        "titleHi": "मानव का उद्भव और विकास",
+        "subTopics": [
+          {
+            "id": "biology-7-t9-s1",
+            "code": "7.9.1",
+            "titleEn": "Dryopithecus, Ramapithecus, Australopithecines, Homo habilis, erectus, Neanderthal & sapiens",
+            "titleHi": "ड्रायोपिथेकस से होमो सैपियंस तक मानव विकास क्रम"
+          }
+        ]
+      }
+    ],
+    "8": [
+      {
+        "id": "biology-8-t1",
+        "code": "8.1",
+        "titleEn": "Common Diseases in Humans",
+        "titleHi": "मानव में सामान्य रोग",
+        "subTopics": [
+          {
+            "id": "biology-8-t1-s1",
+            "code": "8.1.1",
+            "titleEn": "Bacterial & Viral: Typhoid (Widal Test), Pneumonia & Common Cold",
+            "titleHi": "जीवाणु व विषाणु रोग: टाइफाइड (विडाल), निमोनिया एवं सामान्य जुकाम"
+          },
+          {
+            "id": "biology-8-t1-s2",
+            "code": "8.1.2",
+            "titleEn": "Protozoan, Helminthic & Fungal: Malaria (Plasmodium Cycle), Amoebiasis, Ascariasis, Filariasis & Ringworms",
+            "titleHi": "मलेरिया (प्लाज्मोडियम जीवन-चक्र), अमीबता, एस्केरिएसिस, फाइलेरिया एवं दाद"
+          }
+        ]
+      },
+      {
+        "id": "biology-8-t2",
+        "code": "8.2",
+        "titleEn": "Immunity",
+        "titleHi": "प्रतिरक्षा",
+        "subTopics": [
+          {
+            "id": "biology-8-t2-s1",
+            "code": "8.2.1",
+            "titleEn": "Innate Immunity (4 Barriers) & Acquired Immunity (Humoral/B-cells & CMI/T-cells, H₂L₂ Antibody)",
+            "titleHi": "सहज प्रतिरक्षा (4 अवरोध) एवं उपार्जित प्रतिरक्षा (B व T कोशिकाएँ, प्रतिरक्षी H₂L₂)"
+          },
+          {
+            "id": "biology-8-t2-s2",
+            "code": "8.2.2",
+            "titleEn": "Active vs Passive Immunity, Vaccination, Allergies, Auto-immunity & Lymphoid Organs",
+            "titleHi": "सक्रिय/निष्क्रिय प्रतिरक्षा, टीकाकरण, एलर्जी, स्वप्रतिरक्षा एवं लसीकाभ अंग"
+          }
+        ]
+      },
+      {
+        "id": "biology-8-t3",
+        "code": "8.3",
+        "titleEn": "AIDS",
+        "titleHi": "एड्स (AIDS)",
+        "subTopics": [
+          {
+            "id": "biology-8-t3-s1",
+            "code": "8.3.1",
+            "titleEn": "HIV Retrovirus Replication in Macrophages/Helper T-cells, ELISA Test & NACO Prevention",
+            "titleHi": "HIV रेट्रोवायरस प्रतिकृति, ELISA परीक्षण एवं रोकथाम"
+          }
+        ]
+      },
+      {
+        "id": "biology-8-t4",
+        "code": "8.4",
+        "titleEn": "Cancer",
+        "titleHi": "कैंसर",
+        "subTopics": [
+          {
+            "id": "biology-8-t4-s1",
+            "code": "8.4.1",
+            "titleEn": "Contact Inhibition, Benign vs Malignant Tumours, Metastasis, Oncogenes & Treatment",
+            "titleHi": "संस्पर्श संदमन, सुदम व दुर्दम अर्बुद, मेटास्टैसिस, निदान एवं उपचार"
+          }
+        ]
+      },
+      {
+        "id": "biology-8-t5",
+        "code": "8.5",
+        "titleEn": "Drugs and Alcohol Abuse",
+        "titleHi": "ड्रग्स और ऐल्कोहॉल कुप्रयोग",
+        "subTopics": [
+          {
+            "id": "biology-8-t5-s1",
+            "code": "8.5.1",
+            "titleEn": "Opioids, Cannabinoids, Coca Alkaloids, Tobacco, Adolescence Addiction & Prevention",
+            "titleHi": "ओपियोइड्स, कैनाबिनोइड्स, कोका ऐल्केलॉइड्स, व्यसन एवं नियंत्रण"
+          }
+        ]
+      }
+    ],
+    "9": [
+      {
+        "id": "biology-9-t1",
+        "code": "9.1",
+        "titleEn": "Animal Husbandry",
+        "titleHi": "पशुपालन",
+        "subTopics": [
+          {
+            "id": "biology-9-t1-s1",
+            "code": "9.1.1",
+            "titleEn": "Management of Farms and Farm Animals (Dairy, Poultry, Bee-keeping & Fisheries)",
+            "titleHi": "डेयरी, कुक्कुट, मधुमक्खी पालन एवं मत्स्यकी प्रबंधन"
+          },
+          {
+            "id": "biology-9-t1-s2",
+            "code": "9.1.2",
+            "titleEn": "Animal Breeding: Inbreeding, Out-crossing, Cross-breeding (Hisardale), Interspecific & MOET",
+            "titleHi": "पशु प्रजनन: अंतःप्रजनन, बहिर्प्रजनन (हिसारडेल) एवं MOET तकनीक"
+          }
+        ]
+      },
+      {
+        "id": "biology-9-t2",
+        "code": "9.2",
+        "titleEn": "Plant Breeding",
+        "titleHi": "पादप प्रजनन",
+        "subTopics": [
+          {
+            "id": "biology-9-t2-s1",
+            "code": "9.2.1",
+            "titleEn": "Steps of Plant Breeding, Green Revolution Varieties (Sonalika, Kalyan Sona, Jaya, Ratna)",
+            "titleHi": "पादप प्रजनन के चरण एवं हरित क्रांति की किस्में"
+          },
+          {
+            "id": "biology-9-t2-s2",
+            "code": "9.2.2",
+            "titleEn": "Breeding for Disease Resistance, Insect Pest Resistance & Biofortification (Atlas 66)",
+            "titleHi": "रोग प्रतिरोधकता, कीट प्रतिरोधकता एवं जैव प्रबलीकरण"
+          }
+        ]
+      },
+      {
+        "id": "biology-9-t3",
+        "code": "9.3",
+        "titleEn": "Single Cell Proteins (SCP)",
+        "titleHi": "एकल कोशिका प्रोटीन (SCP)",
+        "subTopics": [
+          {
+            "id": "biology-9-t3-s1",
+            "code": "9.3.1",
+            "titleEn": "Spirulina & Methylophilus methylotrophus as Alternate Protein Sources",
+            "titleHi": "स्पाइरुलिना एवं मिथाइलोफिलस मिथाइलोट्रोफस"
+          }
+        ]
+      },
+      {
+        "id": "biology-9-t4",
+        "code": "9.4",
+        "titleEn": "Tissue Culture",
+        "titleHi": "ऊतक संवर्धन",
+        "subTopics": [
+          {
+            "id": "biology-9-t4-s1",
+            "code": "9.4.1",
+            "titleEn": "Explant, Totipotency, Micro-propagation, Somaclones, Meristem Culture & Somatic Hybridisation (Pomato)",
+            "titleHi": "कर्तोतक, पूर्णशक्तता, सूक्ष्मप्रवर्धन, विभज्योतक संवर्धन एवं कायिक संकरण"
+          }
+        ]
+      }
+    ],
+    "10": [
+      {
+        "id": "biology-10-t1",
+        "code": "10.1",
+        "titleEn": "Microbes in Household Products",
+        "titleHi": "घरेलू उत्पादों में सूक्ष्मजीव",
+        "subTopics": [
+          {
+            "id": "biology-10-t1-s1",
+            "code": "10.1.1",
+            "titleEn": "LAB (Curd & Vitamin B12), Baker’s Yeast, Toddy, Swiss Cheese & Roquefort Cheese",
+            "titleHi": "लैक्टिक एसिड बैक्टीरिया, बेकर यीस्ट, स्विस एवं रोकफोर्ट चीज़"
+          }
+        ]
+      },
+      {
+        "id": "biology-10-t2",
+        "code": "10.2",
+        "titleEn": "Microbes in Industrial Products",
+        "titleHi": "औद्योगिक उत्पादों में सूक्ष्मजीव",
+        "subTopics": [
+          {
+            "id": "biology-10-t2-s1",
+            "code": "10.2.1",
+            "titleEn": "Fermented Beverages & Antibiotics (Penicillin — Fleming, Chain, Florey)",
+            "titleHi": "किण्वित पेय एवं प्रतिजैविक (पेनिसिलिन)"
+          },
+          {
+            "id": "biology-10-t2-s2",
+            "code": "10.2.2",
+            "titleEn": "Chemicals (Citric, Acetic, Butyric, Lactic Acids), Enzymes & Bioactive Molecules (Cyclosporin A, Statins)",
+            "titleHi": "कार्बनिक अम्ल, एंजाइम (स्ट्रेप्टोकाइनेज), साइक्लोस्पोरिन-A एवं स्टैटिन"
+          }
+        ]
+      },
+      {
+        "id": "biology-10-t3",
+        "code": "10.3",
+        "titleEn": "Microbes in Sewage Treatment",
+        "titleHi": "वाहित मल उपचार में सूक्ष्मजीव",
+        "subTopics": [
+          {
+            "id": "biology-10-t3-s1",
+            "code": "10.3.1",
+            "titleEn": "Primary vs Secondary (Biological) Treatment, Flocs, BOD, Activated Sludge & Ganga Action Plan",
+            "titleHi": "प्राथमिक व द्वितीयक उपचार, ऊर्णक, BOD एवं सक्रियित आपंक"
+          }
+        ]
+      },
+      {
+        "id": "biology-10-t4",
+        "code": "10.4",
+        "titleEn": "Microbes in Production of Biogas",
+        "titleHi": "बायोगैस के उत्पादन में सूक्ष्मजीव",
+        "subTopics": [
+          {
+            "id": "biology-10-t4-s1",
+            "code": "10.4.1",
+            "titleEn": "Methanogens (Methanobacterium), Rumen Bacteria & IARI/KVIC Biogas Plant",
+            "titleHi": "मीथेनोजेन (मीथेनोबैक्टीरियम) एवं बायोगैस संयंत्र"
+          }
+        ]
+      },
+      {
+        "id": "biology-10-t5",
+        "code": "10.5",
+        "titleEn": "Microbes as Biocontrol Agents",
+        "titleHi": "जैव नियंत्रण कारक के रूप में सूक्ष्मजीव",
+        "subTopics": [
+          {
+            "id": "biology-10-t5-s1",
+            "code": "10.5.1",
+            "titleEn": "Ladybird, Dragonflies, Bacillus thuringiensis (Bt), Trichoderma & Baculoviruses (NPV)",
+            "titleHi": "Bt, ट्राइकोडर्मा एवं बैक्यूलोवायरस (NPV)"
+          }
+        ]
+      },
+      {
+        "id": "biology-10-t6",
+        "code": "10.6",
+        "titleEn": "Microbes as Biofertilisers",
+        "titleHi": "जैव उर्वरक के रूप में सूक्ष्मजीव",
+        "subTopics": [
+          {
+            "id": "biology-10-t6-s1",
+            "code": "10.6.1",
+            "titleEn": "Rhizobium, Azospirillum, Azotobacter, Mycorrhiza (Glomus) & Cyanobacteria (Anabaena, Nostoc)",
+            "titleHi": "राइजोबियम, माइकोराइज़ा (ग्लोमस) एवं सायनोबैक्टीरिया"
+          }
+        ]
+      }
+    ],
+    "11": [
+      {
+        "id": "biology-11-t1",
+        "code": "11.1",
+        "titleEn": "Principles of Biotechnology",
+        "titleHi": "जैव प्रौद्योगिकी के सिद्धांत",
+        "subTopics": [
+          {
+            "id": "biology-11-t1-s1",
+            "code": "11.1.1",
+            "titleEn": "Genetic Engineering & Bioprocess Engineering (First rDNA — Cohen & Boyer)",
+            "titleHi": "आनुवंशिक इंजीनियरिंग एवं जैव प्रक्रम इंजीनियरिंग (प्रथम rDNA)"
+          }
+        ]
+      },
+      {
+        "id": "biology-11-t2",
+        "code": "11.2",
+        "titleEn": "Tools of Recombinant DNA Technology",
+        "titleHi": "पुनर्योगज डीएनए तकनीक के साधन",
+        "subTopics": [
+          {
+            "id": "biology-11-t2-s1",
+            "code": "11.2.1",
+            "titleEn": "Restriction Enzymes (EcoRI, Palindromes), DNA Ligase & Gel Electrophoresis",
+            "titleHi": "प्रतिबंधन एंजाइम (EcoRI), पैलिंड्रोम एवं जेल इलेक्ट्रोफोरेसिस"
+          },
+          {
+            "id": "biology-11-t2-s2",
+            "code": "11.2.2",
+            "titleEn": "Cloning Vectors (pBR322, Ori, Selectable Markers, Cloning Sites, Ti Plasmid & Retroviruses)",
+            "titleHi": "क्लोनिंग संवाहक (pBR322, Ori, वरणयोग्य चिह्नक, Ti प्लाज्मिड)"
+          },
+          {
+            "id": "biology-11-t2-s3",
+            "code": "11.2.3",
+            "titleEn": "Competent Host (Heat Shock, Micro-injection, Biolistics/Gene Gun & Disarmed Pathogens)",
+            "titleHi": "सक्षम परपोषी (माइक्रो-इंजेक्शन, जीन गन एवं निरस्त्र रोगजनक)"
+          }
+        ]
+      },
+      {
+        "id": "biology-11-t3",
+        "code": "11.3",
+        "titleEn": "Processes of Recombinant DNA Technology",
+        "titleHi": "पुनर्योगज डीएनए तकनीक के प्रक्रम",
+        "subTopics": [
+          {
+            "id": "biology-11-t3-s1",
+            "code": "11.3.1",
+            "titleEn": "Isolation of DNA, Cutting, Amplification of Gene of Interest using PCR (Denaturation, Annealing, Extension)",
+            "titleHi": "DNA का विलगन, खंडन एवं PCR द्वारा जीन प्रवर्धन"
+          },
+          {
+            "id": "biology-11-t3-s2",
+            "code": "11.3.2",
+            "titleEn": "Insertion into Host, Obtaining Foreign Gene Product (Stirred-Tank Bioreactors) & Downstream Processing",
+            "titleHi": "बायोरिएक्टर (विलोडन हौज) एवं अनुप्रवाह संसाधन"
+          }
+        ]
+      }
+    ],
+    "12": [
+      {
+        "id": "biology-12-t1",
+        "code": "12.1",
+        "titleEn": "Biotechnological Applications in Agriculture",
+        "titleHi": "कृषि में जैव प्रौद्योगिकी के उपयोग",
+        "subTopics": [
+          {
+            "id": "biology-12-t1-s1",
+            "code": "12.1.1",
+            "titleEn": "GMOs, Bt Cotton (cryIAc, cryIIAb, cryIAb) & Pest Resistant Plants (RNAi against Meloidegyne incognitia)",
+            "titleHi": "GMO फसलें, Bt कपास (cry जीन) एवं RNA अंतःक्षेप (RNAi)"
+          }
+        ]
+      },
+      {
+        "id": "biology-12-t2",
+        "code": "12.2",
+        "titleEn": "Biotechnological Applications in Medicine",
+        "titleHi": "चिकित्सा में जैव प्रौद्योगिकी के उपयोग",
+        "subTopics": [
+          {
+            "id": "biology-12-t2-s1",
+            "code": "12.2.1",
+            "titleEn": "Genetically Engineered Insulin (Pro-insulin C-peptide, Eli Lilly A & B Chains)",
+            "titleHi": "आनुवंशिकतः निर्मित इंसुलिन (एली लिली A व B श्रृंखला)"
+          },
+          {
+            "id": "biology-12-t2-s2",
+            "code": "12.2.2",
+            "titleEn": "Gene Therapy (ADA Deficiency) & Molecular Diagnosis (PCR, ELISA, Radioactive Probe)",
+            "titleHi": "जीन चिकित्सा (ADA न्यूनता) एवं आण्विक निदान (PCR, ELISA)"
+          }
+        ]
+      },
+      {
+        "id": "biology-12-t3",
+        "code": "12.3",
+        "titleEn": "Transgenic Animals",
+        "titleHi": "पारजीवी जंतु",
+        "subTopics": [
+          {
+            "id": "biology-12-t3-s1",
+            "code": "12.3.1",
+            "titleEn": "Normal Physiology, Study of Disease, Biological Products (α-1-antitrypsin, Rosie Cow), Vaccine & Chemical Safety",
+            "titleHi": "पारजीवी जंतुओं के लाभ (रोजी गाय, α-1-एंटीट्रिप्सिन, टीका सुरक्षा)"
+          }
+        ]
+      },
+      {
+        "id": "biology-12-t4",
+        "code": "12.4",
+        "titleEn": "Ethical Issues",
+        "titleHi": "नैतिक मुद्दे",
+        "subTopics": [
+          {
+            "id": "biology-12-t4-s1",
+            "code": "12.4.1",
+            "titleEn": "GEAC, Biopiracy, Basmati Rice Patent & Indian Patents Bill Amendments",
+            "titleHi": "GEAC, बायोपाइरेसी एवं बासमती चावल पेटेंट"
+          }
+        ]
+      }
+    ],
+    "13": [
+      {
+        "id": "biology-13-t1",
+        "code": "13.1",
+        "titleEn": "Organism and Its Environment",
+        "titleHi": "जीव और इसका पर्यावरण",
+        "subTopics": [
+          {
+            "id": "biology-13-t1-s1",
+            "code": "13.1.1",
+            "titleEn": "Major Abiotic Factors (Temperature, Water, Light, Soil) & Responses (Regulate, Conform, Migrate, Suspend)",
+            "titleHi": "प्रमुख अजैविक कारक एवं उनके प्रति अनुक्रियाएँ"
+          },
+          {
+            "id": "biology-13-t1-s2",
+            "code": "13.1.2",
+            "titleEn": "Adaptations (Kangaroo Rat, Desert CAM Plants, Allen's Rule, Altitude Sickness)",
+            "titleHi": "अनुकूलन (कंगारू चूहा, CAM पादप, ऐलन नियम, तुंगता बीमारी)"
+          }
+        ]
+      },
+      {
+        "id": "biology-13-t2",
+        "code": "13.2",
+        "titleEn": "Populations",
+        "titleHi": "समष्टियाँ",
+        "subTopics": [
+          {
+            "id": "biology-13-t2-s1",
+            "code": "13.2.1",
+            "titleEn": "Population Attributes (Birth/Death Rate, Sex Ratio, Age Pyramids & Density)",
+            "titleHi": "समष्टि गुण (जन्म/मृत्युदर, आयु पिरामिड एवं समष्टि घनत्व)"
+          },
+          {
+            "id": "biology-13-t2-s2",
+            "code": "13.2.2",
+            "titleEn": "Population Growth Models: Exponential (dN/dt = rN) & Verhulst-Pearl Logistic Growth (K)",
+            "titleHi": "समष्टि वृद्धि मॉडल: चरघातांकी (J) एवं लॉजिस्टिक वृद्धि (S वक्र)"
+          },
+          {
+            "id": "biology-13-t2-s3",
+            "code": "13.2.3",
+            "titleEn": "Life History Variation & Population Interactions (Predation, Competition/Gause, Parasitism, Commensalism, Mutualism)",
+            "titleHi": "जीवन वृत्त विभिन्नता एवं समष्टि पारस्परिक क्रियाएँ"
+          }
+        ]
+      }
+    ],
+    "14": [
+      {
+        "id": "biology-14-t1",
+        "code": "14.1",
+        "titleEn": "Ecosystem — Structure and Function",
+        "titleHi": "परितंत्र — संरचना एवं क्रियाशीलता",
+        "subTopics": [
+          {
+            "id": "biology-14-t1-s1",
+            "code": "14.1.1",
+            "titleEn": "Stratification & Four Functional Components (Productivity, Decomposition, Energy Flow, Nutrient Cycling)",
+            "titleHi": "स्तरविन्यास एवं परितंत्र के चार क्रियात्मक घटक"
+          }
+        ]
+      },
+      {
+        "id": "biology-14-t2",
+        "code": "14.2",
+        "titleEn": "Productivity",
+        "titleHi": "उत्पादकता",
+        "subTopics": [
+          {
+            "id": "biology-14-t2-s1",
+            "code": "14.2.1",
+            "titleEn": "Primary Productivity, GPP, NPP (GPP − R = NPP) & Secondary Productivity",
+            "titleHi": "प्राथमिक उत्पादकता, GPP, NPP एवं द्वितीयक उत्पादकता"
+          }
+        ]
+      },
+      {
+        "id": "biology-14-t3",
+        "code": "14.3",
+        "titleEn": "Decomposition",
+        "titleHi": "अपघटन",
+        "subTopics": [
+          {
+            "id": "biology-14-t3-s1",
+            "code": "14.3.1",
+            "titleEn": "Detritus & Five Steps: Fragmentation, Leaching, Catabolism, Humification & Mineralisation",
+            "titleHi": "अपरद एवं अपघटन के पाँच चरण"
+          }
+        ]
+      },
+      {
+        "id": "biology-14-t4",
+        "code": "14.4",
+        "titleEn": "Energy Flow",
+        "titleHi": "ऊर्जा प्रवाह",
+        "subTopics": [
+          {
+            "id": "biology-14-t4-s1",
+            "code": "14.4.1",
+            "titleEn": "PAR, Grazing & Detritus Food Chain, Trophic Levels, Standing Crop & 10% Law",
+            "titleHi": "PAR, चारण व अपरद खाद्य श्रृंखला, पोषी स्तर एवं 10% नियम"
+          }
+        ]
+      },
+      {
+        "id": "biology-14-t5",
+        "code": "14.5",
+        "titleEn": "Ecological Pyramids",
+        "titleHi": "पारिस्थितिक पिरामिड",
+        "subTopics": [
+          {
+            "id": "biology-14-t5-s1",
+            "code": "14.5.1",
+            "titleEn": "Pyramids of Number, Biomass (Inverted in Sea) & Energy (Always Upright)",
+            "titleHi": "संख्या, जैवभार एवं ऊर्जा के पिरामिड"
+          }
+        ]
+      },
+      {
+        "id": "biology-14-t6",
+        "code": "14.6",
+        "titleEn": "Ecological Succession",
+        "titleHi": "पारिस्थितिक अनुक्रमण",
+        "subTopics": [
+          {
+            "id": "biology-14-t6-s1",
+            "code": "14.6.1",
+            "titleEn": "Primary vs Secondary Succession, Hydrarch & Xerarch Succession of Plants",
+            "titleHi": "प्राथमिक व द्वितीयक अनुक्रमण, जलारंभी एवं शुष्कारंभी अनुक्रमण"
+          }
+        ]
+      },
+      {
+        "id": "biology-14-t7",
+        "code": "14.7",
+        "titleEn": "Nutrient Cycling",
+        "titleHi": "पोषक चक्रण",
+        "subTopics": [
+          {
+            "id": "biology-14-t7-s1",
+            "code": "14.7.1",
+            "titleEn": "Gaseous (Carbon Cycle) vs Sedimentary (Phosphorus Cycle) Biogeochemical Cycles",
+            "titleHi": "कार्बन चक्र एवं फॉस्फोरस चक्र"
+          }
+        ]
+      },
+      {
+        "id": "biology-14-t8",
+        "code": "14.8",
+        "titleEn": "Ecosystem Services",
+        "titleHi": "परितंत्र सेवाएँ",
+        "subTopics": [
+          {
+            "id": "biology-14-t8-s1",
+            "code": "14.8.1",
+            "titleEn": "Robert Constanza Valuation & Ecological Services",
+            "titleHi": "रॉबर्ट कॉन्स्टैंज़ा मूल्यांकन एवं पारिस्थितिक सेवाएँ"
+          }
+        ]
+      }
+    ],
+    "15": [
+      {
+        "id": "biology-15-t1",
+        "code": "15.1",
+        "titleEn": "Biodiversity",
+        "titleHi": "जैव विविधता",
+        "subTopics": [
+          {
+            "id": "biology-15-t1-s1",
+            "code": "15.1.1",
+            "titleEn": "Genetic, Species & Ecological Diversity; Global & India Species Estimates (Robert May)",
+            "titleHi": "आनुवंशिक, जातीय व पारिस्थितिक विविधता एवं भारत में विविधता"
+          },
+          {
+            "id": "biology-15-t1-s2",
+            "code": "15.1.2",
+            "titleEn": "Patterns of Biodiversity: Latitudinal Gradients & Species-Area Relationships (log S = log C + Z log A)",
+            "titleHi": "जैव विविधता के प्रतिरूप: अक्षांशीय प्रवणता एवं जाति-क्षेत्र संबंध"
+          },
+          {
+            "id": "biology-15-t1-s3",
+            "code": "15.1.3",
+            "titleEn": "Importance (Tilman, Rivet Popper Hypothesis) & Loss of Biodiversity (The Evil Quartet)",
+            "titleHi": "रिवेट पॉपर परिकल्पना एवं जैव विविधता की क्षति (दुष्ट चतुष्टय)"
+          }
+        ]
+      },
+      {
+        "id": "biology-15-t2",
+        "code": "15.2",
+        "titleEn": "Biodiversity Conservation",
+        "titleHi": "जैव विविधता संरक्षण",
+        "subTopics": [
+          {
+            "id": "biology-15-t2-s1",
+            "code": "15.2.1",
+            "titleEn": "Why Should We Conserve Biodiversity? (Narrowly, Broadly Utilitarian & Ethical)",
+            "titleHi": "हमें जैव विविधता को क्यों संरक्षित करना चाहिए?"
+          },
+          {
+            "id": "biology-15-t2-s2",
+            "code": "15.2.2",
+            "titleEn": "In-situ Conservation (Hotspots, National Parks, Sanctuaries, Biosphere Reserves, Sacred Groves) vs Ex-situ Conservation (Cryopreservation, Earth Summit)",
+            "titleHi": "स्वस्थाने बनाम बाह्यस्थाने संरक्षण (तप्तस्थल, पवित्र उपवन, निम्नताप परिरक्षण)"
+          }
+        ]
+      }
+    ],
+    "16": [
+      {
+        "id": "biology-16-t1",
+        "code": "16.1",
+        "titleEn": "Air Pollution and Its Control",
+        "titleHi": "वायु प्रदूषण एवं इसका नियंत्रण",
+        "subTopics": [
+          {
+            "id": "biology-16-t1-s1",
+            "code": "16.1.1",
+            "titleEn": "Electrostatic Precipitator, Scrubber, Catalytic Converter, CNG, Euro/Bharat Norms & Noise Pollution",
+            "titleHi": "स्थिरवैद्युत अवक्षेपित्रा, मार्जक, उत्प्रेरक परिवर्तक, CNG एवं ध्वनि प्रदूषण"
+          }
+        ]
+      },
+      {
+        "id": "biology-16-t2",
+        "code": "16.2",
+        "titleEn": "Water Pollution and Its Control",
+        "titleHi": "जल प्रदूषण एवं इसका नियंत्रण",
+        "subTopics": [
+          {
+            "id": "biology-16-t2-s1",
+            "code": "16.2.1",
+            "titleEn": "Domestic Sewage, BOD, Algal Bloom, Biomagnification (DDT), Eutrophication & FOAM Case Study",
+            "titleHi": "वाहित मल, BOD, शैवाल प्रस्फुटन, जैव आवर्धन (DDT) एवं सुपोषण"
+          }
+        ]
+      },
+      {
+        "id": "biology-16-t3",
+        "code": "16.3",
+        "titleEn": "Solid Wastes",
+        "titleHi": "ठोस अपशिष्ट",
+        "subTopics": [
+          {
+            "id": "biology-16-t3-s1",
+            "code": "16.3.1",
+            "titleEn": "Sanitary Landfills, Ahmed Khan Polyblend Case Study & E-wastes",
+            "titleHi": "सैनिटरी लैंडफिल, पॉलीब्लेंड एवं ई-अपशिष्ट"
+          }
+        ]
+      },
+      {
+        "id": "biology-16-t4",
+        "code": "16.4",
+        "titleEn": "Agro-chemicals and their Effects",
+        "titleHi": "कृषि-रसायन एवं उनके प्रभाव",
+        "subTopics": [
+          {
+            "id": "biology-16-t4-s1",
+            "code": "16.4.1",
+            "titleEn": "Integrated Organic Farming (Ramesh Chandra Dagar Case Study)",
+            "titleHi": "एकीकृत जैविक कृषि (रमेश चंद्र डागर)"
+          }
+        ]
+      },
+      {
+        "id": "biology-16-t5",
+        "code": "16.5",
+        "titleEn": "Radioactive Wastes",
+        "titleHi": "रेडियोसक्रिय अपशिष्ट",
+        "subTopics": [
+          {
+            "id": "biology-16-t5-s1",
+            "code": "16.5.1",
+            "titleEn": "Nuclear Accidents (Three Mile Island, Chernobyl) & Safe Deep Burial Disposal",
+            "titleHi": "नाभिकीय दुर्घटनाएँ एवं सुरक्षित निपटान"
+          }
+        ]
+      },
+      {
+        "id": "biology-16-t6",
+        "code": "16.6",
+        "titleEn": "Greenhouse Effect and Global Warming",
+        "titleHi": "ग्रीनहाउस प्रभाव एवं विश्वव्यापी उष्णता",
+        "subTopics": [
+          {
+            "id": "biology-16-t6-s1",
+            "code": "16.6.1",
+            "titleEn": "Greenhouse Gases (CO₂ 60%, CH₄ 20%, CFCs 14%, N₂O 6%), El Nino & Climate Impact",
+            "titleHi": "ग्रीनहाउस गैसें एवं विश्वव्यापी उष्णता नियंत्रण"
+          }
+        ]
+      },
+      {
+        "id": "biology-16-t7",
+        "code": "16.7",
+        "titleEn": "Ozone Depletion in the Stratosphere",
+        "titleHi": "समतापमंडल में ओजोन अवक्षय",
+        "subTopics": [
+          {
+            "id": "biology-16-t7-s1",
+            "code": "16.7.1",
+            "titleEn": "Dobson Units, CFC Photodissociation, UV-B Snow-blindness & Montreal Protocol",
+            "titleHi": "डॉबसन इकाई, CFC द्वारा ओजोन क्षय एवं मॉन्ट्रियल प्रोटोकॉल"
+          }
+        ]
+      },
+      {
+        "id": "biology-16-t8",
+        "code": "16.8",
+        "titleEn": "Degradation by Improper Resource Utilisation and Maintenance",
+        "titleHi": "अनुचित संसाधन उपयोग व अनुरक्षण द्वारा निम्नीकरण",
+        "subTopics": [
+          {
+            "id": "biology-16-t8-s1",
+            "code": "16.8.1",
+            "titleEn": "Soil Erosion, Desertification, Waterlogging & Soil Salinity",
+            "titleHi": "मृदा अपरदन, मरुस्थलीकरण, जलाक्रांति एवं लवणता"
+          }
+        ]
+      },
+      {
+        "id": "biology-16-t9",
+        "code": "16.9",
+        "titleEn": "Deforestation",
+        "titleHi": "वनोन्मूलन",
+        "subTopics": [
+          {
+            "id": "biology-16-t9-s1",
+            "code": "16.9.1",
+            "titleEn": "Slash and Burn (Jhum), Reforestation, Amrita Devi Bishnoi, Chipko Movement & JFM",
+            "titleHi": "झूम खेती, अमृता देवी बिश्नोई, चिपको आंदोलन एवं JFM"
+          }
+        ]
+      }
+    ]
+  },
+  "physics": {
+    "1": [
+      {
+        "id": "physics-1-t1",
+        "code": "1.1",
+        "titleEn": "Electric Charge & Conductors/Insulators",
+        "titleHi": "विद्युत आवेश तथा चालक एवं विद्युतरोधी",
+        "subTopics": [
+          {
+            "id": "physics-1-t1-s1",
+            "code": "1.1.1",
+            "titleEn": "Electric Charge (1.2), Conductors & Insulators (1.3), Charging by Induction",
+            "titleHi": "विद्युत आवेश, चालक-विद्युतरोधी एवं प्रेरण द्वारा आवेशन"
+          },
+          {
+            "id": "physics-1-t1-s2",
+            "code": "1.1.2",
+            "titleEn": "Basic Properties of Electric Charge (1.4): Additivity, Conservation & Quantisation (q = ±ne)",
+            "titleHi": "विद्युत आवेश के मूल गुण: योज्यता, संरक्षण एवं क्वांटीकरण"
+          }
+        ]
+      },
+      {
+        "id": "physics-1-t2",
+        "code": "1.2",
+        "titleEn": "Coulomb's Law & Forces between Multiple Charges",
+        "titleHi": "कूलॉम का नियम एवं बहुल आवेशों के बीच बल",
+        "subTopics": [
+          {
+            "id": "physics-1-t2-s1",
+            "code": "1.2.1",
+            "titleEn": "Coulomb's Law (1.5): Scalar & Vector Form, ε₀ & Permittivity",
+            "titleHi": "कूलॉम का नियम (अदिश व सदिश रूप) एवं विद्युतशीलता"
+          },
+          {
+            "id": "physics-1-t2-s2",
+            "code": "1.2.2",
+            "titleEn": "Forces between Multiple Charges (1.6) — Superposition Principle",
+            "titleHi": "बहुल आवेशों के बीच बल — अध्यारोपण सिद्धांत"
+          }
+        ]
+      },
+      {
+        "id": "physics-1-t3",
+        "code": "1.3",
+        "titleEn": "Electric Field, Field Lines & Electric Dipole",
+        "titleHi": "विद्युत क्षेत्र, विद्युत क्षेत्र रेखाएँ एवं विद्युत द्विध्रुव",
+        "subTopics": [
+          {
+            "id": "physics-1-t3-s1",
+            "code": "1.3.1",
+            "titleEn": "Electric Field (1.7) & Electric Field Lines (1.8)",
+            "titleHi": "विद्युत क्षेत्र एवं विद्युत क्षेत्र रेखाएँ"
+          },
+          {
+            "id": "physics-1-t3-s2",
+            "code": "1.3.2",
+            "titleEn": "Electric Dipole (1.10): Field on Axial & Equatorial Lines",
+            "titleHi": "विद्युत द्विध्रुव: अक्षीय एवं विषुवतीय तल पर विद्युत क्षेत्र"
+          },
+          {
+            "id": "physics-1-t3-s3",
+            "code": "1.3.3",
+            "titleEn": "Dipole in a Uniform External Field (1.11): Torque (τ = p × E)",
+            "titleHi": "एकसमान बाह्य क्षेत्र में द्विध्रुव पर बल-आघूर्ण"
+          }
+        ]
+      },
+      {
+        "id": "physics-1-t4",
+        "code": "1.4",
+        "titleEn": "Electric Flux, Continuous Charge Distribution & Gauss's Law",
+        "titleHi": "विद्युत फ्लक्स, सतत आवेश वितरण एवं गॉस का नियम",
+        "subTopics": [
+          {
+            "id": "physics-1-t4-s1",
+            "code": "1.4.1",
+            "titleEn": "Electric Flux (1.9), Continuous Charge Distribution (1.12) & Gauss's Law (1.13)",
+            "titleHi": "विद्युत फ्लक्स, सतत आवेश वितरण एवं गॉस का नियम (Φ = q/ε₀)"
+          },
+          {
+            "id": "physics-1-t4-s2",
+            "code": "1.4.2",
+            "titleEn": "Applications of Gauss's Law (1.14): Infinite Straight Wire, Infinite Plane Sheet & Thin Spherical Shell",
+            "titleHi": "गॉस नियम के अनुप्रयोग: अनंत तार, समतल चादर एवं गोलीय खोल"
+          }
+        ]
+      }
+    ],
+    "2": [
+      {
+        "id": "physics-2-t1",
+        "code": "2.1",
+        "titleEn": "Electrostatic Potential & Potential due to Point Charge / Dipole",
+        "titleHi": "स्थिरवैद्युत विभव तथा बिंदु आवेश व द्विध्रुव के कारण विभव",
+        "subTopics": [
+          {
+            "id": "physics-2-t1-s1",
+            "code": "2.1.1",
+            "titleEn": "Electrostatic Potential (2.2) & Potential due to a Point Charge (2.3)",
+            "titleHi": "स्थिरवैद्युत विभव एवं बिंदु आवेश के कारण विभव"
+          },
+          {
+            "id": "physics-2-t1-s2",
+            "code": "2.1.2",
+            "titleEn": "Potential due to an Electric Dipole (2.4) & System of Charges (2.5)",
+            "titleHi": "विद्युत द्विध्रुव एवं आवेशों के निकाय के कारण विभव"
+          },
+          {
+            "id": "physics-2-t1-s3",
+            "code": "2.1.3",
+            "titleEn": "Equipotential Surfaces (2.6) & Relation between Field and Potential (E = −dV/dr)",
+            "titleHi": "समविभव पृष्ठ एवं क्षेत्र व विभव में संबंध"
+          }
+        ]
+      },
+      {
+        "id": "physics-2-t2",
+        "code": "2.2",
+        "titleEn": "Potential Energy, Conductors & Dielectrics",
+        "titleHi": "स्थितिज ऊर्जा, चालक स्थिरवैद्युतिकी एवं परावैद्युत",
+        "subTopics": [
+          {
+            "id": "physics-2-t2-s1",
+            "code": "2.2.1",
+            "titleEn": "Potential Energy of a System of Charges (2.7) & in an External Field (2.8)",
+            "titleHi": "आवेशों के निकाय तथा बाह्य क्षेत्र में द्विध्रुव की स्थितिज ऊर्जा"
+          },
+          {
+            "id": "physics-2-t2-s2",
+            "code": "2.2.2",
+            "titleEn": "Electrostatics of Conductors (2.9) & Dielectrics and Polarisation (2.10)",
+            "titleHi": "चालकों की स्थिरवैद्युतिकी एवं परावैद्युत तथा ध्रुवण"
+          }
+        ]
+      },
+      {
+        "id": "physics-2-t3",
+        "code": "2.3",
+        "titleEn": "Capacitors, Capacitance & Energy Stored",
+        "titleHi": "संधारित्र, धारिता एवं संचित ऊर्जा",
+        "subTopics": [
+          {
+            "id": "physics-2-t3-s1",
+            "code": "2.3.1",
+            "titleEn": "Capacitors and Capacitance (2.11), The Parallel Plate Capacitor (2.12) & Effect of Dielectric (2.13)",
+            "titleHi": "संधारित्र व धारिता, समानांतर पट्टिका संधारित्र एवं परावैद्युत का प्रभाव"
+          },
+          {
+            "id": "physics-2-t3-s2",
+            "code": "2.3.2",
+            "titleEn": "Combination of Capacitors (2.14), Energy Stored in a Capacitor (2.15) & Van de Graaff Generator",
+            "titleHi": "संधारित्रों का संयोजन, संचित ऊर्जा (½CV²) एवं वान डी ग्राफ जनित्र"
+          }
+        ]
+      }
+    ],
+    "3": [
+      {
+        "id": "physics-3-t1",
+        "code": "3.1",
+        "titleEn": "Electric Current, Ohm's Law & Drift of Electrons",
+        "titleHi": "विद्युत धारा, ओम का नियम एवं इलेक्ट्रॉनों का अपवाह",
+        "subTopics": [
+          {
+            "id": "physics-3-t1-s1",
+            "code": "3.1.1",
+            "titleEn": "Electric Current (3.2), Current in Conductors (3.3) & Ohm's Law (3.4)",
+            "titleHi": "विद्युत धारा, चालकों में धारा एवं ओम का नियम"
+          },
+          {
+            "id": "physics-3-t1-s2",
+            "code": "3.1.2",
+            "titleEn": "Drift of Electrons and Origin of Resistivity (3.5), Mobility & Limitations of Ohm's Law (3.6)",
+            "titleHi": "इलेक्ट्रॉनों का अपवाह वेग, गतिशीलता एवं ओम के नियम की सीमाएँ"
+          }
+        ]
+      },
+      {
+        "id": "physics-3-t2",
+        "code": "3.2",
+        "titleEn": "Resistivity, Temperature Dependence & Electrical Energy/Power",
+        "titleHi": "प्रतिरोधकता, ताप निर्भरता एवं विद्युत ऊर्जा व शक्ति",
+        "subTopics": [
+          {
+            "id": "physics-3-t2-s1",
+            "code": "3.2.1",
+            "titleEn": "Resistivity of Various Materials (3.7) & Temperature Dependence of Resistivity (3.8)",
+            "titleHi": "विभिन्न पदार्थों की प्रतिरोधकता एवं ताप पर निर्भरता"
+          },
+          {
+            "id": "physics-3-t2-s2",
+            "code": "3.2.2",
+            "titleEn": "Electrical Energy, Power (3.9) & Combination of Resistors (Series & Parallel)",
+            "titleHi": "विद्युत ऊर्जा, शक्ति एवं प्रतिरोधकों का संयोजन"
+          }
+        ]
+      },
+      {
+        "id": "physics-3-t3",
+        "code": "3.3",
+        "titleEn": "Cells, EMF, Kirchhoff's Rules, Wheatstone Bridge & Potentiometer",
+        "titleHi": "सेल, EMF, किरचॉफ के नियम, व्हीटस्टोन सेतु एवं विभवमापी",
+        "subTopics": [
+          {
+            "id": "physics-3-t3-s1",
+            "code": "3.3.1",
+            "titleEn": "Cells, emf, Internal Resistance (3.10) & Cells in Series and in Parallel (3.11)",
+            "titleHi": "सेल, विद्युत वाहक बल, आंतरिक प्रतिरोध एवं श्रेणी-समानांतर संयोजन"
+          },
+          {
+            "id": "physics-3-t3-s2",
+            "code": "3.3.2",
+            "titleEn": "Kirchhoff's Rules (3.12): Junction Rule (KCL) & Loop Rule (KVL)",
+            "titleHi": "किरचॉफ के नियम: संधि नियम एवं पाश नियम"
+          },
+          {
+            "id": "physics-3-t3-s3",
+            "code": "3.3.3",
+            "titleEn": "Wheatstone Bridge (3.13), Meter Bridge & Potentiometer",
+            "titleHi": "व्हीटस्टोन सेतु, मीटर सेतु एवं विभवमापी"
+          }
+        ]
+      }
+    ],
+    "4": [
+      {
+        "id": "physics-4-t1",
+        "code": "4.1",
+        "titleEn": "Magnetic Force & Motion in a Magnetic Field",
+        "titleHi": "चुंबकीय बल एवं चुंबकीय क्षेत्र में गति",
+        "subTopics": [
+          {
+            "id": "physics-4-t1-s1",
+            "code": "4.1.1",
+            "titleEn": "Magnetic Force (4.2): Lorentz Force F = q(E + v×B) & Force on Current-Carrying Conductor",
+            "titleHi": "चुंबकीय बल: लॉरेंट्ज बल एवं धारावाही चालक पर बल"
+          },
+          {
+            "id": "physics-4-t1-s2",
+            "code": "4.1.2",
+            "titleEn": "Motion in a Magnetic Field (4.3): Circular/Helical Path, Velocity Selector & Cyclotron",
+            "titleHi": "चुंबकीय क्षेत्र में गति, वेग चयनक एवं साइक्लोट्रॉन"
+          }
+        ]
+      },
+      {
+        "id": "physics-4-t2",
+        "code": "4.2",
+        "titleEn": "Biot-Savart Law & Ampere's Circuital Law",
+        "titleHi": "बायो-सावर्त नियम एवं ऐम्पियर का परिपथीय नियम",
+        "subTopics": [
+          {
+            "id": "physics-4-t2-s1",
+            "code": "4.2.1",
+            "titleEn": "Magnetic Field due to a Current Element — Biot-Savart Law (4.4) & Circular Current Loop Axis (4.5)",
+            "titleHi": "बायो-सावर्त नियम एवं वृत्ताकार धारा पाश की अक्ष पर चुंबकीय क्षेत्र"
+          },
+          {
+            "id": "physics-4-t2-s2",
+            "code": "4.2.2",
+            "titleEn": "Ampere's Circuital Law (4.6) & The Solenoid and the Toroid (4.7)",
+            "titleHi": "ऐम्पियर का परिपथीय नियम, परिनालिका एवं टोरॉइड"
+          }
+        ]
+      },
+      {
+        "id": "physics-4-t3",
+        "code": "4.3",
+        "titleEn": "Force between Parallel Currents, Torque & Galvanometer",
+        "titleHi": "दो समानांतर धाराओं के बीच बल, बल-आघूर्ण एवं गैल्वेनोमीटर",
+        "subTopics": [
+          {
+            "id": "physics-4-t3-s1",
+            "code": "4.3.1",
+            "titleEn": "Force between Two Parallel Currents — The Ampere (4.8)",
+            "titleHi": "दो समानांतर धाराओं के बीच बल — ऐम्पियर की परिभाषा"
+          },
+          {
+            "id": "physics-4-t3-s2",
+            "code": "4.3.2",
+            "titleEn": "Torque on Current Loop, Magnetic Dipole (4.9) & The Moving Coil Galvanometer (4.10: Ammeter/Voltmeter)",
+            "titleHi": "धारा पाश पर बल-आघूर्ण एवं चल कुंडली गैल्वेनोमीटर (एमीटर/वोल्टमीटर रूपांतरण)"
+          }
+        ]
+      }
+    ],
+    "5": [
+      {
+        "id": "physics-5-t1",
+        "code": "5.1",
+        "titleEn": "The Bar Magnet & Magnetism and Gauss's Law",
+        "titleHi": "छड़ चुंबक तथा चुंबकत्व एवं गॉस का नियम",
+        "subTopics": [
+          {
+            "id": "physics-5-t1-s1",
+            "code": "5.1.1",
+            "titleEn": "The Bar Magnet (5.2): Field Lines, Equivalent Solenoid & Dipole in Uniform Field",
+            "titleHi": "छड़ चुंबक, परिनालिका तुल्यता एवं एकसमान क्षेत्र में द्विध्रुव"
+          },
+          {
+            "id": "physics-5-t1-s2",
+            "code": "5.1.2",
+            "titleEn": "Magnetism and Gauss's Law (5.3) & The Earth's Magnetism (Declination, Dip, Horizontal Component)",
+            "titleHi": "चुंबकत्व एवं गॉस नियम तथा भू-चुंबकत्व के अवयव"
+          }
+        ]
+      },
+      {
+        "id": "physics-5-t2",
+        "code": "5.2",
+        "titleEn": "Magnetisation & Magnetic Properties of Materials",
+        "titleHi": "चुंबकन एवं पदार्थों के चुंबकीय गुण",
+        "subTopics": [
+          {
+            "id": "physics-5-t2-s1",
+            "code": "5.2.1",
+            "titleEn": "Magnetisation and Magnetic Intensity (5.4): χ, μ_r & B = μ₀(H + M)",
+            "titleHi": "चुंबकन एवं चुंबकीय तीव्रता"
+          },
+          {
+            "id": "physics-5-t2-s2",
+            "code": "5.2.2",
+            "titleEn": "Magnetic Properties of Materials (5.5): Diamagnetism, Paramagnetism, Ferromagnetism, Curie Law & Hysteresis",
+            "titleHi": "प्रतिचुंबकीय, अनुचुंबकीय, लौहचुंबकीय पदार्थ, क्यूरी नियम एवं शैथिल्य"
+          }
+        ]
+      }
+    ],
+    "6": [
+      {
+        "id": "physics-6-t1",
+        "code": "6.1",
+        "titleEn": "Magnetic Flux, Faraday's & Lenz's Laws",
+        "titleHi": "चुंबकीय फ्लक्स, फैराडे एवं लेंज़ का नियम",
+        "subTopics": [
+          {
+            "id": "physics-6-t1-s1",
+            "code": "6.1.1",
+            "titleEn": "Experiments of Faraday & Henry (6.2), Magnetic Flux (6.3) & Faraday’s Law of Induction (6.4)",
+            "titleHi": "फैराडे व हेनरी के प्रयोग, चुंबकीय फ्लक्स एवं फैराडे का प्रेरण नियम"
+          },
+          {
+            "id": "physics-6-t1-s2",
+            "code": "6.1.2",
+            "titleEn": "Lenz's Law and Conservation of Energy (6.5)",
+            "titleHi": "लेंज़ का नियम एवं ऊर्जा संरक्षण"
+          }
+        ]
+      },
+      {
+        "id": "physics-6-t2",
+        "code": "6.2",
+        "titleEn": "Motional EMF, Eddy Currents, Inductance & AC Generator",
+        "titleHi": "गतिक EMF, भँवर धाराएँ, प्रेरकत्व एवं AC जनित्र",
+        "subTopics": [
+          {
+            "id": "physics-6-t2-s1",
+            "code": "6.2.1",
+            "titleEn": "Motional Electromotive Force (6.6) & Eddy Currents",
+            "titleHi": "गतिक विद्युत वाहक बल (ε = Blv) एवं भँवर धाराएँ"
+          },
+          {
+            "id": "physics-6-t2-s2",
+            "code": "6.2.2",
+            "titleEn": "Inductance (6.7): Mutual Inductance, Self-Inductance & Energy Stored (½LI²)",
+            "titleHi": "अन्योन्य प्रेरकत्व, स्वप्रेरकत्व एवं संचित चुंबकीय ऊर्जा"
+          },
+          {
+            "id": "physics-6-t2-s3",
+            "code": "6.2.3",
+            "titleEn": "AC Generator (6.8): Principle, Construction & Expression for Induced EMF",
+            "titleHi": "प्रत्यावर्ती धारा (AC) जनित्र का सिद्धांत एवं कार्यविधि"
+          }
+        ]
+      }
+    ],
+    "7": [
+      {
+        "id": "physics-7-t1",
+        "code": "7.1",
+        "titleEn": "AC Voltage Applied to Resistor, Inductor & Capacitor",
+        "titleHi": "प्रतिरोधक, प्रेरक एवं संधारित्र पर प्रयुक्त AC वोल्टता",
+        "subTopics": [
+          {
+            "id": "physics-7-t1-s1",
+            "code": "7.1.1",
+            "titleEn": "AC Voltage Applied to a Resistor (7.2), RMS Value & Phasors (7.3)",
+            "titleHi": "प्रतिरोधक पर AC वोल्टता, RMS मान एवं कलासमंजक (Phasors)"
+          },
+          {
+            "id": "physics-7-t1-s2",
+            "code": "7.1.2",
+            "titleEn": "AC Voltage Applied to an Inductor (7.4) & to a Capacitor (7.5)",
+            "titleHi": "प्रेरक (X_L) एवं संधारित्र (X_C) पर प्रयुक्त AC वोल्टता"
+          }
+        ]
+      },
+      {
+        "id": "physics-7-t2",
+        "code": "7.2",
+        "titleEn": "Series LCR Circuit, Resonance, Power & Transformers",
+        "titleHi": "श्रेणी LCR परिपथ, अनुनाद, शक्ति एवं ट्रांसफॉर्मर",
+        "subTopics": [
+          {
+            "id": "physics-7-t2-s1",
+            "code": "7.2.1",
+            "titleEn": "AC Voltage Applied to a Series LCR Circuit (7.6): Impedance Z, Resonance & Quality Factor",
+            "titleHi": "श्रेणी LCR परिपथ, प्रतिबाधा, अनुनाद एवं Q-गुणांक"
+          },
+          {
+            "id": "physics-7-t2-s2",
+            "code": "7.2.2",
+            "titleEn": "Power in AC Circuit: The Power Factor (7.7), Wattless Current & LC Oscillations",
+            "titleHi": "AC परिपथ में शक्ति, शक्ति गुणांक (cos φ) एवं LC दोलन"
+          },
+          {
+            "id": "physics-7-t2-s3",
+            "code": "7.2.3",
+            "titleEn": "Transformers (7.8): Principle, Turns Ratio & Energy Losses",
+            "titleHi": "ट्रांसफॉर्मर: सिद्धांत, परिणमन अनुपात एवं ऊर्जा क्षय"
+          }
+        ]
+      }
+    ],
+    "8": [
+      {
+        "id": "physics-8-t1",
+        "code": "8.1",
+        "titleEn": "Displacement Current & Electromagnetic Waves",
+        "titleHi": "विस्थापन धारा एवं विद्युतचुंबकीय तरंगें",
+        "subTopics": [
+          {
+            "id": "physics-8-t1-s1",
+            "code": "8.1.1",
+            "titleEn": "Displacement Current (8.2): Ampere-Maxwell Law (I_d = ε₀ dΦ_E/dt)",
+            "titleHi": "विस्थापन धारा एवं ऐम्पियर-मैक्सवेल समीकरण"
+          },
+          {
+            "id": "physics-8-t1-s2",
+            "code": "8.1.2",
+            "titleEn": "Electromagnetic Waves (8.3): Sources, Transverse Nature & Speed c = 1/√(μ₀ε₀)",
+            "titleHi": "विद्युतचुंबकीय तरंगों के स्रोत, अनुप्रस्थ प्रकृति एवं चाल"
+          }
+        ]
+      },
+      {
+        "id": "physics-8-t2",
+        "code": "8.2",
+        "titleEn": "Electromagnetic Spectrum",
+        "titleHi": "विद्युतचुंबकीय स्पेक्ट्रम",
+        "subTopics": [
+          {
+            "id": "physics-8-t2-s1",
+            "code": "8.2.1",
+            "titleEn": "Electromagnetic Spectrum (8.4): Radio, Micro, Infrared, Visible, UV, X-rays & Gamma Rays",
+            "titleHi": "विद्युतचुंबकीय स्पेक्ट्रम: तरंगदैर्ध्य परास एवं अनुप्रयोग"
+          }
+        ]
+      }
+    ],
+    "9": [
+      {
+        "id": "physics-9-t1",
+        "code": "9.1",
+        "titleEn": "Reflection, Refraction & Total Internal Reflection",
+        "titleHi": "परावर्तन, अपवर्तन एवं पूर्ण आंतरिक परावर्तन",
+        "subTopics": [
+          {
+            "id": "physics-9-t1-s1",
+            "code": "9.1.1",
+            "titleEn": "Reflection of Light by Spherical Mirrors (9.2) & Mirror Equation",
+            "titleHi": "गोलीय दर्पणों द्वारा परावर्तन एवं दर्पण समीकरण"
+          },
+          {
+            "id": "physics-9-t1-s2",
+            "code": "9.1.2",
+            "titleEn": "Refraction (9.3: Snell Law, Apparent Depth) & Total Internal Reflection (9.4: Optical Fibres, Prism)",
+            "titleHi": "अपवर्तन (स्नेल नियम) एवं पूर्ण आंतरिक परावर्तन (प्रकाशिक तंतु)"
+          }
+        ]
+      },
+      {
+        "id": "physics-9-t2",
+        "code": "9.2",
+        "titleEn": "Refraction at Spherical Surfaces, Lenses & Prism",
+        "titleHi": "गोलीय पृष्ठों व लेंसों द्वारा अपवर्तन एवं प्रिज्म",
+        "subTopics": [
+          {
+            "id": "physics-9-t2-s1",
+            "code": "9.2.1",
+            "titleEn": "Refraction at Spherical Surfaces and by Lenses (9.5): Lens Maker's Formula, Power & Thin Lens Combination",
+            "titleHi": "गोलीय पृष्ठ पर अपवर्तन, लेंस निर्माता सूत्र, क्षमता एवं संयोजन"
+          },
+          {
+            "id": "physics-9-t2-s2",
+            "code": "9.2.2",
+            "titleEn": "Refraction through a Prism (9.6): Minimum Deviation Formula & Dispersion",
+            "titleHi": "प्रिज्म द्वारा अपवर्तन, न्यूनतम विचलन सूत्र एवं वर्ण-विक्षेपण"
+          }
+        ]
+      },
+      {
+        "id": "physics-9-t3",
+        "code": "9.3",
+        "titleEn": "Optical Instruments",
+        "titleHi": "प्रकाशिक यंत्र",
+        "subTopics": [
+          {
+            "id": "physics-9-t3-s1",
+            "code": "9.3.1",
+            "titleEn": "Optical Instruments (9.7): Simple & Compound Microscope, Refracting & Reflecting Telescopes",
+            "titleHi": "सरल व संयुक्त सूक्ष्मदर्शी तथा अपवर्ती व परावर्ती दूरदर्शी"
+          }
+        ]
+      }
+    ],
+    "10": [
+      {
+        "id": "physics-10-t1",
+        "code": "10.1",
+        "titleEn": "Huygens' Principle & Reflection/Refraction of Plane Waves",
+        "titleHi": "हाइगेंस का सिद्धांत एवं समतल तरंगों का परावर्तन-अपवर्तन",
+        "subTopics": [
+          {
+            "id": "physics-10-t1-s1",
+            "code": "10.1.1",
+            "titleEn": "Huygens Principle (10.2) & Refraction and Reflection of Plane Waves using Huygens Principle (10.3)",
+            "titleHi": "हाइगेंस सिद्धांत द्वारा परावर्तन व अपवर्तन नियमों की उत्पत्ति"
+          }
+        ]
+      },
+      {
+        "id": "physics-10-t2",
+        "code": "10.2",
+        "titleEn": "Coherent Sources & Interference of Light Waves",
+        "titleHi": "कला-संबद्ध स्रोत एवं प्रकाश तरंगों का व्यतिकरण",
+        "subTopics": [
+          {
+            "id": "physics-10-t2-s1",
+            "code": "10.2.1",
+            "titleEn": "Coherent and Incoherent Addition of Waves (10.4) & Interference / Young's Double-Slit Experiment (10.5)",
+            "titleHi": "कला-संबद्ध योग एवं यंग का द्वि-स्लिट प्रयोग (β = λD/d)"
+          }
+        ]
+      },
+      {
+        "id": "physics-10-t3",
+        "code": "10.3",
+        "titleEn": "Diffraction & Polarisation",
+        "titleHi": "विवर्तन एवं ध्रुवण",
+        "subTopics": [
+          {
+            "id": "physics-10-t3-s1",
+            "code": "10.3.1",
+            "titleEn": "Diffraction (10.6): Single Slit Central Maximum & Resolving Power",
+            "titleHi": "एकल झिरी द्वारा विवर्तन एवं विभेदन क्षमता"
+          },
+          {
+            "id": "physics-10-t3-s2",
+            "code": "10.3.2",
+            "titleEn": "Polarisation (10.7): Polaroids, Malus's Law & Brewster's Law (μ = tan i_p)",
+            "titleHi": "ध्रुवण: पोलेरॉइड, मैलस नियम एवं ब्रूस्टर नियम"
+          }
+        ]
+      }
+    ],
+    "11": [
+      {
+        "id": "physics-11-t1",
+        "code": "11.1",
+        "titleEn": "Electron Emission & Photoelectric Effect",
+        "titleHi": "इलेक्ट्रॉन उत्सर्जन एवं प्रकाश-विद्युत प्रभाव",
+        "subTopics": [
+          {
+            "id": "physics-11-t1-s1",
+            "code": "11.1.1",
+            "titleEn": "Electron Emission (11.2), Photoelectric Effect (11.3) & Experimental Study (11.4)",
+            "titleHi": "इलेक्ट्रॉन उत्सर्जन एवं प्रकाश-विद्युत प्रभाव का प्रायोगिक अध्ययन"
+          },
+          {
+            "id": "physics-11-t1-s2",
+            "code": "11.1.2",
+            "titleEn": "Photoelectric Effect and Wave Theory (11.5), Einstein's Photoelectric Equation (11.6) & Particle Nature — Photon (11.7)",
+            "titleHi": "आइंस्टीन का प्रकाश-विद्युत समीकरण (K_max = hν − φ₀) एवं फोटॉन"
+          }
+        ]
+      },
+      {
+        "id": "physics-11-t2",
+        "code": "11.2",
+        "titleEn": "Wave Nature of Matter",
+        "titleHi": "द्रव्य की तरंग प्रकृति",
+        "subTopics": [
+          {
+            "id": "physics-11-t2-s1",
+            "code": "11.2.1",
+            "titleEn": "Wave Nature of Matter (11.8): de Broglie Wavelength (λ = h/p = 12.27/√V Å) & Davisson-Germer Experiment",
+            "titleHi": "डी-ब्रॉगली तरंगदैर्ध्य एवं डेविसन-जर्मर प्रयोग"
+          }
+        ]
+      }
+    ],
+    "12": [
+      {
+        "id": "physics-12-t1",
+        "code": "12.1",
+        "titleEn": "Alpha-Particle Scattering & Atomic Spectra",
+        "titleHi": "अल्फा-कण प्रकीर्णन एवं परमाण्वीय स्पेक्ट्रम",
+        "subTopics": [
+          {
+            "id": "physics-12-t1-s1",
+            "code": "12.1.1",
+            "titleEn": "Alpha-particle Scattering and Rutherford’s Nuclear Model of Atom (12.2) & Atomic Spectra (12.3)",
+            "titleHi": "रदरफोर्ड का नाभिकीय मॉडल, निकटतम पहुँच की दूरी एवं परमाण्वीय स्पेक्ट्रम"
+          }
+        ]
+      },
+      {
+        "id": "physics-12-t2",
+        "code": "12.2",
+        "titleEn": "Bohr's Model & de Broglie Explanation",
+        "titleHi": "बोर मॉडल एवं डी-ब्रॉगली स्पष्टीकरण",
+        "subTopics": [
+          {
+            "id": "physics-12-t2-s1",
+            "code": "12.2.1",
+            "titleEn": "Bohr Model of the Hydrogen Atom (12.4) & The Line Spectra of the Hydrogen Atom (12.5)",
+            "titleHi": "बोर मॉडल (त्रिज्या, वेग, ऊर्जा) एवं हाइड्रोजन स्पेक्ट्रम श्रेणियाँ"
+          },
+          {
+            "id": "physics-12-t2-s2",
+            "code": "12.2.2",
+            "titleEn": "de Broglie's Explanation of Bohr's Second Postulate of Quantisation (12.6)",
+            "titleHi": "बोर के द्वितीय अभिगृहीत का डी-ब्रॉगली स्पष्टीकरण"
+          }
+        ]
+      }
+    ],
+    "13": [
+      {
+        "id": "physics-13-t1",
+        "code": "13.1",
+        "titleEn": "Atomic Masses, Nuclear Size & Binding Energy",
+        "titleHi": "परमाणु द्रव्यमान, नाभिक का आकार एवं बंधन ऊर्जा",
+        "subTopics": [
+          {
+            "id": "physics-13-t1-s1",
+            "code": "13.1.1",
+            "titleEn": "Atomic Masses and Composition of Nucleus (13.2) & Size of the Nucleus (13.3: R = R₀A^(1/3))",
+            "titleHi": "नाभिक का संघटन, समस्थानिक व नाभिकीय त्रिज्या"
+          },
+          {
+            "id": "physics-13-t1-s2",
+            "code": "13.1.2",
+            "titleEn": "Mass-Energy and Nuclear Binding Energy (13.4) & Nuclear Force (13.5)",
+            "titleHi": "द्रव्यमान क्षति, बंधन ऊर्जा वक्र एवं नाभिकीय बल"
+          }
+        ]
+      },
+      {
+        "id": "physics-13-t2",
+        "code": "13.2",
+        "titleEn": "Radioactivity & Nuclear Energy",
+        "titleHi": "रेडियोधर्मिता एवं नाभिकीय ऊर्जा",
+        "subTopics": [
+          {
+            "id": "physics-13-t2-s1",
+            "code": "13.2.1",
+            "titleEn": "Radioactivity (13.6): Law of Radioactive Decay, Half-Life, α/β/γ Decay",
+            "titleHi": "रेडियोसक्रिय क्षय नियम, अर्ध-आयु एवं α, β, γ क्षय"
+          },
+          {
+            "id": "physics-13-t2-s2",
+            "code": "13.2.2",
+            "titleEn": "Nuclear Energy (13.7): Nuclear Fission, Nuclear Reactor & Nuclear Fusion (Stars)",
+            "titleHi": "नाभिकीय विखंडन, रिएक्टर एवं नाभिकीय संलयन"
+          }
+        ]
+      }
+    ],
+    "14": [
+      {
+        "id": "physics-14-t1",
+        "code": "14.1",
+        "titleEn": "Classification & Semiconductors (Intrinsic / Extrinsic)",
+        "titleHi": "वर्गीकरण एवं अर्धचालक (नैज व अपद्रव्यी)",
+        "subTopics": [
+          {
+            "id": "physics-14-t1-s1",
+            "code": "14.1.1",
+            "titleEn": "Classification of Metals, Conductors and Semiconductors (14.2) — Energy Bands",
+            "titleHi": "ऊर्जा बैंड के आधार पर चालक, कुचालक व अर्धचालक वर्गीकरण"
+          },
+          {
+            "id": "physics-14-t1-s2",
+            "code": "14.1.2",
+            "titleEn": "Intrinsic Semiconductor (14.3) & Extrinsic Semiconductor (14.4: n-type & p-type)",
+            "titleHi": "नैज एवं बाह्य (n-प्रकार व p-प्रकार) अर्धचालक"
+          }
+        ]
+      },
+      {
+        "id": "physics-14-t2",
+        "code": "14.2",
+        "titleEn": "p-n Junction, Diode & Rectifier Applications",
+        "titleHi": "p-n संधि, डायोड एवं दिष्टकारी अनुप्रयोग",
+        "subTopics": [
+          {
+            "id": "physics-14-t2-s1",
+            "code": "14.2.1",
+            "titleEn": "p-n Junction (14.5) & Semiconductor Diode (14.6: Forward & Reverse Bias)",
+            "titleHi": "p-n संधि, अवक्षय परत एवं अग्र/पश्च अभिनति"
+          },
+          {
+            "id": "physics-14-t2-s2",
+            "code": "14.2.2",
+            "titleEn": "Application of Junction Diode as a Rectifier (14.7: Half-Wave & Full-Wave) & Optoelectronic Diodes (Zener, LED, Photodiode, Solar Cell)",
+            "titleHi": "अर्ध व पूर्ण तरंग दिष्टकारी, जेनर डायोड, LED एवं सौर सेल"
+          }
+        ]
+      },
+      {
+        "id": "physics-14-t3",
+        "code": "14.3",
+        "titleEn": "Digital Electronics and Logic Gates",
+        "titleHi": "डिजिटल इलेक्ट्रॉनिकी एवं लॉजिक गेट्स",
+        "subTopics": [
+          {
+            "id": "physics-14-t3-s1",
+            "code": "14.3.1",
+            "titleEn": "Logic Gates (OR, AND, NOT, NAND, NOR): Symbols, Boolean Expressions & Truth Tables",
+            "titleHi": "लॉजिक गेट्स (OR, AND, NOT, NAND, NOR): प्रतीक एवं सत्यता सारणी"
+          }
+        ]
+      }
+    ],
+    "15": [
+      {
+        "id": "physics-15-t1",
+        "code": "15.1",
+        "titleEn": "Elements of a Communication System & Bandwidth",
+        "titleHi": "संचार व्यवस्था के तत्व एवं बैंडचौड़ाई",
+        "subTopics": [
+          {
+            "id": "physics-15-t1-s1",
+            "code": "15.1.1",
+            "titleEn": "Elements of a Communication System (15.2) & Basic Terminology (15.3)",
+            "titleHi": "संचार व्यवस्था के तत्व एवं आधारभूत शब्दावली"
+          },
+          {
+            "id": "physics-15-t1-s2",
+            "code": "15.1.2",
+            "titleEn": "Bandwidth of Signals (15.4) & Bandwidth of Transmission Medium (15.5)",
+            "titleHi": "सिग्नलों एवं संचरण माध्यम की बैंडचौड़ाई"
+          }
+        ]
+      },
+      {
+        "id": "physics-15-t2",
+        "code": "15.2",
+        "titleEn": "Propagation of EM Waves & Modulation",
+        "titleHi": "विद्युतचुंबकीय तरंगों का संचरण एवं मॉडुलन",
+        "subTopics": [
+          {
+            "id": "physics-15-t2-s1",
+            "code": "15.2.1",
+            "titleEn": "Propagation of Electromagnetic Waves (15.6): Ground, Sky & Space Waves (d = √2Rh)",
+            "titleHi": "भू-तरंग, व्योम तरंग एवं आकाश तरंग संचरण"
+          },
+          {
+            "id": "physics-15-t2-s2",
+            "code": "15.2.2",
+            "titleEn": "Modulation and its Necessity (15.7), Amplitude Modulation (15.8), Production (15.9) & Detection (15.10)",
+            "titleHi": "मॉडुलन की आवश्यकता, आयाम मॉडुलन (AM), उत्पादन एवं संसूचन"
+          }
+        ]
+      }
+    ]
+  },
+  "chemistry": {
+    "1": [
+      {
+        "id": "chemistry-1-t1",
+        "code": "1.1",
+        "titleEn": "General Characteristics, Amorphous & Crystalline Solids",
+        "titleHi": "ठोस अवस्था के सामान्य अभिलक्षण, अक्रिस्टलीय व क्रिस्टलीय ठोस",
+        "subTopics": [
+          {
+            "id": "chemistry-1-t1-s1",
+            "code": "1.1.1",
+            "titleEn": "General Characteristics (1.1), Amorphous & Crystalline Solids (1.2) & Classification of Crystalline Solids (1.3)",
+            "titleHi": "अक्रिस्टलीय व क्रिस्टलीय ठोस एवं आण्विक, आयनिक, धात्विक, सहसंयोजक ठोस"
+          }
+        ]
+      },
+      {
+        "id": "chemistry-1-t2",
+        "code": "1.2",
+        "titleEn": "Crystal Lattices, Unit Cells, Packing Efficiency & Density",
+        "titleHi": "क्रिस्टल जालक, एकक कोष्ठिका, संकुलन क्षमता एवं घनत्व",
+        "subTopics": [
+          {
+            "id": "chemistry-1-t2-s1",
+            "code": "1.2.1",
+            "titleEn": "Crystal Lattices and Unit Cells (1.4), Number of Atoms in a Unit Cell (1.5) & Close Packed Structures (1.6)",
+            "titleHi": "एकक कोष्ठिका (SCC, BCC, FCC), निबिड़ संकुलन एवं रिक्तियाँ"
+          },
+          {
+            "id": "chemistry-1-t2-s2",
+            "code": "1.2.2",
+            "titleEn": "Packing Efficiency (1.7) & Calculations Involving Unit Cell Dimensions (1.8: d = ZM/a³N_A)",
+            "titleHi": "संकुलन क्षमता (52.4%, 68%, 74%) एवं घनत्व गणना"
+          }
+        ]
+      },
+      {
+        "id": "chemistry-1-t3",
+        "code": "1.3",
+        "titleEn": "Imperfections in Solids, Electrical & Magnetic Properties",
+        "titleHi": "ठोसों में अपूर्णताएँ, विद्युतीय एवं चुंबकीय गुण",
+        "subTopics": [
+          {
+            "id": "chemistry-1-t3-s1",
+            "code": "1.3.1",
+            "titleEn": "Imperfections in Solids (1.9): Schottky, Frenkel, Metal Excess (F-Centres) & Impurity Defects",
+            "titleHi": "शॉट्की, फ्रेंकेल, धातु आधिक्य (F-केंद्र) एवं अशुद्धता दोष"
+          },
+          {
+            "id": "chemistry-1-t3-s2",
+            "code": "1.3.2",
+            "titleEn": "Electrical Properties (1.10) & Magnetic Properties (1.11)",
+            "titleHi": "विद्युतीय गुण (अर्धचालक डोपिंग) एवं चुंबकीय गुण"
+          }
+        ]
+      }
+    ],
+    "2": [
+      {
+        "id": "chemistry-2-t1",
+        "code": "2.1",
+        "titleEn": "Types of Solutions, Concentration & Solubility",
+        "titleHi": "विलयनों के प्रकार, सांद्रता व्यक्त करना एवं विलेयता",
+        "subTopics": [
+          {
+            "id": "chemistry-2-t1-s1",
+            "code": "2.1.1",
+            "titleEn": "Types of Solutions (2.1) & Expressing Concentration of Solutions (2.2: M, m, x, ppm)",
+            "titleHi": "विलयनों के प्रकार एवं सांद्रता पद (मोलरता, मोललता, मोल अंश)"
+          },
+          {
+            "id": "chemistry-2-t1-s2",
+            "code": "2.1.2",
+            "titleEn": "Solubility (2.3): Solid in Liquid & Gas in Liquid — Henry's Law (p = K_H x)",
+            "titleHi": "विलेयता एवं हेनरी का नियम व अनुप्रयोग"
+          }
+        ]
+      },
+      {
+        "id": "chemistry-2-t2",
+        "code": "2.2",
+        "titleEn": "Vapour Pressure, Raoult's Law & Ideal/Non-Ideal Solutions",
+        "titleHi": "वाष्प दाब, राउल्ट का नियम एवं आदर्श-अनादर्श विलयन",
+        "subTopics": [
+          {
+            "id": "chemistry-2-t2-s1",
+            "code": "2.2.1",
+            "titleEn": "Vapour Pressure of Liquid Solutions (2.4) — Raoult's Law",
+            "titleHi": "द्रव विलयनों का वाष्प दाब एवं राउल्ट का नियम"
+          },
+          {
+            "id": "chemistry-2-t2-s2",
+            "code": "2.2.2",
+            "titleEn": "Ideal and Non-ideal Solutions (2.5): Positive/Negative Deviations & Azeotropes",
+            "titleHi": "आदर्श एवं अनादर्श विलयन, विचलन एवं स्थिरक्वाथी मिश्रण"
+          }
+        ]
+      },
+      {
+        "id": "chemistry-2-t3",
+        "code": "2.3",
+        "titleEn": "Colligative Properties & Abnormal Molar Masses",
+        "titleHi": "अणुसंख्य गुणधर्म एवं असामान्य मोलर द्रव्यमान",
+        "subTopics": [
+          {
+            "id": "chemistry-2-t3-s1",
+            "code": "2.3.1",
+            "titleEn": "Colligative Properties and Determination of Molar Mass (2.6): RLVP, ΔT_b, ΔT_f & Osmotic Pressure (π = CRT)",
+            "titleHi": "वाष्पदाब अवनमन, क्वथनांक उन्नयन, हिमांक अवनमन एवं परासरण दाब"
+          },
+          {
+            "id": "chemistry-2-t3-s2",
+            "code": "2.3.2",
+            "titleEn": "Abnormal Molar Masses (2.7) — van't Hoff Factor (i)",
+            "titleHi": "असामान्य मोलर द्रव्यमान एवं वांट-हॉफ गुणांक (i)"
+          }
+        ]
+      }
+    ],
+    "3": [
+      {
+        "id": "chemistry-3-t1",
+        "code": "3.1",
+        "titleEn": "Electrochemical Cells, Galvanic Cells & Nernst Equation",
+        "titleHi": "वैद्युतरासायनिक सेल, गैल्वैनी सेल एवं नेर्न्स्ट समीकरण",
+        "subTopics": [
+          {
+            "id": "chemistry-3-t1-s1",
+            "code": "3.1.1",
+            "titleEn": "Electrochemical Cells (3.1) & Galvanic Cells (3.2: Daniell Cell, SHE, Electrode Potential)",
+            "titleHi": "डेनियल सेल, मानक हाइड्रोजन इलेक्ट्रोड एवं सेल विभव"
+          },
+          {
+            "id": "chemistry-3-t1-s2",
+            "code": "3.1.2",
+            "titleEn": "Nernst Equation (3.3): Equilibrium Constant K_c & Gibbs Energy (ΔG° = −nFE°)",
+            "titleHi": "नेर्न्स्ट समीकरण, साम्य स्थिरांक एवं गिब्स ऊर्जा"
+          }
+        ]
+      },
+      {
+        "id": "chemistry-3-t2",
+        "code": "3.2",
+        "titleEn": "Conductance of Electrolytic Solutions",
+        "titleHi": "वैद्युतअपघटनी विलयनों का चालकत्व",
+        "subTopics": [
+          {
+            "id": "chemistry-3-t2-s1",
+            "code": "3.2.1",
+            "titleEn": "Conductance of Electrolytic Solutions (3.4): κ, Λ_m, Variation with Concentration & Kohlrausch's Law",
+            "titleHi": "चालकता, मोलर चालकता, तनुता प्रभाव एवं कोलराउश नियम"
+          }
+        ]
+      },
+      {
+        "id": "chemistry-3-t3",
+        "code": "3.3",
+        "titleEn": "Electrolytic Cells, Batteries, Fuel Cells & Corrosion",
+        "titleHi": "वैद्युतअपघटनी सेल, बैटरियाँ, ईंधन सेल एवं संक्षारण",
+        "subTopics": [
+          {
+            "id": "chemistry-3-t3-s1",
+            "code": "3.3.1",
+            "titleEn": "Electrolytic Cells and Electrolysis (3.5): Faraday's First & Second Laws",
+            "titleHi": "वैद्युत अपघटन एवं फैराडे के प्रथम व द्वितीय नियम"
+          },
+          {
+            "id": "chemistry-3-t3-s2",
+            "code": "3.3.2",
+            "titleEn": "Batteries (3.6: Dry, Mercury, Lead Storage, Ni-Cd), Fuel Cells (3.7) & Corrosion (3.8)",
+            "titleHi": "बैटरियाँ, H₂-O₂ ईंधन सेल एवं संक्षारण की क्रियाविधि"
+          }
+        ]
+      }
+    ],
+    "4": [
+      {
+        "id": "chemistry-4-t1",
+        "code": "4.1",
+        "titleEn": "Rate of a Chemical Reaction & Factors Influencing Rate",
+        "titleHi": "रासायनिक अभिक्रिया का वेग एवं प्रभावित करने वाले कारक",
+        "subTopics": [
+          {
+            "id": "chemistry-4-t1-s1",
+            "code": "4.1.1",
+            "titleEn": "Rate of a Chemical Reaction (4.1) & Factors Influencing Rate (4.2): Rate Law, Order & Molecularity",
+            "titleHi": "अभिक्रिया वेग, वेग नियम, कोटि एवं आण्विकता"
+          }
+        ]
+      },
+      {
+        "id": "chemistry-4-t2",
+        "code": "4.2",
+        "titleEn": "Integrated Rate Equations & Pseudo First Order",
+        "titleHi": "समाकलित वेग समीकरण एवं छद्म प्रथम कोटि",
+        "subTopics": [
+          {
+            "id": "chemistry-4-t2-s1",
+            "code": "4.2.1",
+            "titleEn": "Integrated Rate Equations (4.3): Zero Order, First Order, Half-Life & Pseudo First Order Reactions",
+            "titleHi": "शून्य व प्रथम कोटि समाकलित समीकरण, अर्ध-आयु एवं छद्म प्रथम कोटि"
+          }
+        ]
+      },
+      {
+        "id": "chemistry-4-t3",
+        "code": "4.3",
+        "titleEn": "Temperature Dependence & Collision Theory",
+        "titleHi": "अभिक्रिया वेग की ताप पर निर्भरता एवं संघट्ट सिद्धांत",
+        "subTopics": [
+          {
+            "id": "chemistry-4-t3-s1",
+            "code": "4.3.1",
+            "titleEn": "Temperature Dependence of the Rate of a Reaction (4.4): Arrhenius Equation & Effect of Catalyst",
+            "titleHi": "आर्हीनियस समीकरण, सक्रियण ऊर्जा (E_a) एवं उत्प्रेरक प्रभाव"
+          },
+          {
+            "id": "chemistry-4-t3-s2",
+            "code": "4.3.2",
+            "titleEn": "Collision Theory of Chemical Reactions (4.5)",
+            "titleHi": "रासायनिक अभिक्रियाओं का संघट्ट सिद्धांत"
+          }
+        ]
+      }
+    ],
+    "5": [
+      {
+        "id": "chemistry-5-t1",
+        "code": "5.1",
+        "titleEn": "Adsorption & Catalysis",
+        "titleHi": "अधिशोषण एवं उत्प्रेरण",
+        "subTopics": [
+          {
+            "id": "chemistry-5-t1-s1",
+            "code": "5.1.1",
+            "titleEn": "Adsorption (5.1): Physisorption vs Chemisorption & Freundlich Adsorption Isotherm",
+            "titleHi": "भौतिक बनाम रासायनिक अधिशोषण एवं फ्रॉयंडलिक समतापी"
+          },
+          {
+            "id": "chemistry-5-t1-s2",
+            "code": "5.1.2",
+            "titleEn": "Catalysis (5.2): Homogeneous, Heterogeneous, Zeolites & Enzyme Catalysis",
+            "titleHi": "समांगी, विषमांगी, ज़ियोलाइट एवं एंजाइम उत्प्रेरण"
+          }
+        ]
+      },
+      {
+        "id": "chemistry-5-t2",
+        "code": "5.2",
+        "titleEn": "Colloids, Classification, Properties & Emulsions",
+        "titleHi": "कोलॉइड, वर्गीकरण, गुणधर्म एवं पायस",
+        "subTopics": [
+          {
+            "id": "chemistry-5-t2-s1",
+            "code": "5.2.1",
+            "titleEn": "Colloids (5.3), Classification of Colloids (5.4: Lyophilic/Lyophobic, Micelles, Peptisation)",
+            "titleHi": "कोलॉइड का वर्गीकरण, मिसेल (CMC) एवं विरचन विधियाँ"
+          },
+          {
+            "id": "chemistry-5-t2-s2",
+            "code": "5.2.2",
+            "titleEn": "Properties of Colloids (Tyndall, Brownian, Electrophoresis, Hardy-Schulze), Emulsions (5.5) & Colloids Around Us (5.6)",
+            "titleHi": "टिंडल प्रभाव, ब्राउनी गति, हार्डी-शुल्जे नियम एवं पायस"
+          }
+        ]
+      }
+    ],
+    "6": [
+      {
+        "id": "chemistry-6-t1",
+        "code": "6.1",
+        "titleEn": "Occurrence of Metals & Concentration of Ores",
+        "titleHi": "धातुओं की उपलब्धता एवं अयस्कों का सांद्रण",
+        "subTopics": [
+          {
+            "id": "chemistry-6-t1-s1",
+            "code": "6.1.1",
+            "titleEn": "Occurrence of Metals (6.1: Major Ores) & Concentration of Ores (6.2: Froth Floatation, Leaching)",
+            "titleHi": "प्रमुख अयस्क, फेन प्लवन, चुंबकीय पृथक्करण एवं निक्षालन"
+          }
+        ]
+      },
+      {
+        "id": "chemistry-6-t2",
+        "code": "6.2",
+        "titleEn": "Extraction, Ellingham Diagram, Electrochemistry & Refining",
+        "titleHi": "अपरिष्कृत धातु का निष्कर्षण, एलिंघम आरेख एवं शोधन",
+        "subTopics": [
+          {
+            "id": "chemistry-6-t2-s1",
+            "code": "6.2.1",
+            "titleEn": "Extraction of Crude Metal (6.3: Calcination/Roasting) & Thermodynamic Principles (6.4: Ellingham Diagram, Blast Furnace Fe)",
+            "titleHi": "निस्तापन, भर्जन, एलिंघम आरेख एवं लोहा निष्कर्षण"
+          },
+          {
+            "id": "chemistry-6-t2-s2",
+            "code": "6.2.2",
+            "titleEn": "Electrochemical Principles (6.5: Hall-Heroult Al), Oxidation-Reduction (6.6), Refining (6.7: Zone, Mond, van Arkel) & Uses (6.8)",
+            "titleHi": "हॉल-हेरॉल्ट प्रक्रम, मंडल/मॉन्ड/वान आर्केल शोधन एवं उपयोग"
+          }
+        ]
+      }
+    ],
+    "7": [
+      {
+        "id": "chemistry-7-t1",
+        "code": "7.1",
+        "titleEn": "Group 15 Elements (Nitrogen Family)",
+        "titleHi": "वर्ग 15 के तत्व (नाइट्रोजन परिवार)",
+        "subTopics": [
+          {
+            "id": "chemistry-7-t1-s1",
+            "code": "7.1.1",
+            "titleEn": "Group 15 Trends (7.1), Dinitrogen (7.2), Ammonia — Haber Process (7.3), Oxides of N (7.4) & Nitric Acid — Ostwald (7.5)",
+            "titleHi": "वर्ग 15 प्रवृत्तियाँ, हैबर प्रक्रम (NH₃) एवं ओस्टवाल्ड प्रक्रम (HNO₃)"
+          },
+          {
+            "id": "chemistry-7-t1-s2",
+            "code": "7.1.2",
+            "titleEn": "Phosphorus Allotropes (7.6), Phosphine (7.7), Phosphorus Halides (7.8) & Oxoacids of Phosphorus (7.9)",
+            "titleHi": "फॉस्फोरस के अपररूप, फॉस्फीन, हैलाइड एवं ऑक्सोअम्ल"
+          }
+        ]
+      },
+      {
+        "id": "chemistry-7-t2",
+        "code": "7.2",
+        "titleEn": "Group 16 Elements (Oxygen Family)",
+        "titleHi": "वर्ग 16 के तत्व (ऑक्सीजन परिवार)",
+        "subTopics": [
+          {
+            "id": "chemistry-7-t2-s1",
+            "code": "7.2.1",
+            "titleEn": "Group 16 Trends (7.10), Dioxygen (7.11), Simple Oxides (7.12), Ozone (7.13) & Sulphur Allotropes (7.14)",
+            "titleHi": "वर्ग 16 प्रवृत्तियाँ, ऑक्साइड, ओजोन एवं सल्फर अपररूप"
+          },
+          {
+            "id": "chemistry-7-t2-s2",
+            "code": "7.2.2",
+            "titleEn": "Sulphur Dioxide (7.15), Oxoacids of Sulphur (7.16) & Sulphuric Acid — Contact Process (7.17)",
+            "titleHi": "SO₂, सल्फर के ऑक्सोअम्ल एवं संपर्क प्रक्रम (H₂SO₄)"
+          }
+        ]
+      },
+      {
+        "id": "chemistry-7-t3",
+        "code": "7.3",
+        "titleEn": "Group 17 (Halogens) & Group 18 (Noble Gases)",
+        "titleHi": "वर्ग 17 (हैलोजन) एवं वर्ग 18 (उत्कृष्ट गैसें)",
+        "subTopics": [
+          {
+            "id": "chemistry-7-t3-s1",
+            "code": "7.3.1",
+            "titleEn": "Group 17 Trends (7.18), Chlorine (7.19), HCl (7.20), Oxoacids of Halogens (7.21) & Interhalogen Compounds (7.22)",
+            "titleHi": "हैलोजन, क्लोरीन, ऑक्सोअम्ल एवं अंतरहैलोजन यौगिक"
+          },
+          {
+            "id": "chemistry-7-t3-s2",
+            "code": "7.3.2",
+            "titleEn": "Group 18 Elements (7.23): Xenon Fluorides (XeF₂, XeF₄, XeF₆) & Xenon-Oxygen Compounds",
+            "titleHi": "उत्कृष्ट गैसें एवं जीनॉन यौगिकों की संरचना"
+          }
+        ]
+      }
+    ],
+    "8": [
+      {
+        "id": "chemistry-8-t1",
+        "code": "8.1",
+        "titleEn": "The Transition Elements (d-Block)",
+        "titleHi": "संक्रमण तत्व (d-ब्लॉक)",
+        "subTopics": [
+          {
+            "id": "chemistry-8-t1-s1",
+            "code": "8.1.1",
+            "titleEn": "Position (8.1), Electronic Configurations (8.2) & General Properties (8.3: Oxidation States, Colour, Magnetic Moment, Catalysts, Interstitial & Alloys)",
+            "titleHi": "इलेक्ट्रॉनिक विन्यास, ऑक्सीकरण अवस्था, रंग, चुंबकीय आघूर्ण एवं मिश्रधातु"
+          },
+          {
+            "id": "chemistry-8-t1-s2",
+            "code": "8.1.2",
+            "titleEn": "Some Important Compounds of Transition Elements (8.4): K₂Cr₂O₇ & KMnO₄ Preparation and Oxidising Action",
+            "titleHi": "पोटैशियम डाइक्रोमेट (K₂Cr₂O₇) एवं पोटैशियम परमैंगनेट (KMnO₄)"
+          }
+        ]
+      },
+      {
+        "id": "chemistry-8-t2",
+        "code": "8.2",
+        "titleEn": "The Inner Transition Elements (f-Block)",
+        "titleHi": "अंतःसंक्रमण तत्व (f-ब्लॉक)",
+        "subTopics": [
+          {
+            "id": "chemistry-8-t2-s1",
+            "code": "8.2.1",
+            "titleEn": "The Lanthanoids (8.5: Lanthanoid Contraction), The Actinoids (8.6) & Applications (8.7)",
+            "titleHi": "लैंथेनॉयड आकुंचन, ऐक्टिनॉयड एवं d व f ब्लॉक के अनुप्रयोग"
+          }
+        ]
+      }
+    ],
+    "9": [
+      {
+        "id": "chemistry-9-t1",
+        "code": "9.1",
+        "titleEn": "Werner's Theory, Definitions & Nomenclature",
+        "titleHi": "वर्नर सिद्धांत, परिभाषाएँ एवं IUPAC नामकरण",
+        "subTopics": [
+          {
+            "id": "chemistry-9-t1-s1",
+            "code": "9.1.1",
+            "titleEn": "Werner's Theory of Coordination Compounds (9.1) & Definitions of Some Important Terms (9.2: Ligands, Chelate, Coordination Number)",
+            "titleHi": "वर्नर सिद्धांत, लिगैंड, किलेट एवं उपसहसंयोजन संख्या"
+          },
+          {
+            "id": "chemistry-9-t1-s2",
+            "code": "9.1.2",
+            "titleEn": "Nomenclature of Coordination Compounds (9.3) & Isomerism (9.4: Geometrical, Optical, Linkage, Ionisation)",
+            "titleHi": "IUPAC नामकरण एवं समावयवता"
+          }
+        ]
+      },
+      {
+        "id": "chemistry-9-t2",
+        "code": "9.2",
+        "titleEn": "Bonding in Coordination Compounds & Applications",
+        "titleHi": "उपसहसंयोजन यौगिकों में आबंधन एवं अनुप्रयोग",
+        "subTopics": [
+          {
+            "id": "chemistry-9-t2-s1",
+            "code": "9.2.1",
+            "titleEn": "Bonding in Coordination Compounds (9.5): Valence Bond Theory (VBT) & Crystal Field Theory (CFT, Δ_o, Spectrochemical Series)",
+            "titleHi": "संयोजकता आबंध सिद्धांत (VBT) एवं क्रिस्टल क्षेत्र सिद्धांत (CFT)"
+          },
+          {
+            "id": "chemistry-9-t2-s2",
+            "code": "9.2.2",
+            "titleEn": "Bonding in Metal Carbonyls (9.6: Synergic Bonding) & Importance and Applications (9.7)",
+            "titleHi": "धातु कार्बोनिलों में आबंधन एवं महत्व व अनुप्रयोग"
+          }
+        ]
+      }
+    ],
+    "10": [
+      {
+        "id": "chemistry-10-t1",
+        "code": "10.1",
+        "titleEn": "Classification, Nomenclature, C-X Bond & Preparation",
+        "titleHi": "वर्गीकरण, नामकरण, C-X आबंध एवं विरचन",
+        "subTopics": [
+          {
+            "id": "chemistry-10-t1-s1",
+            "code": "10.1.1",
+            "titleEn": "Classification (10.1), Nomenclature (10.2), Nature of C-X Bond (10.3) & Methods of Preparation (10.4: Finkelstein, Swarts, Sandmeyer)",
+            "titleHi": "वर्गीकरण, नामकरण, फिंकेल्स्टाइन, स्वार्ट्स एवं सैंडमेयर अभिक्रियाएँ"
+          }
+        ]
+      },
+      {
+        "id": "chemistry-10-t2",
+        "code": "10.2",
+        "titleEn": "Physical & Chemical Reactions (SN1, SN2, Elimination, Haloarenes)",
+        "titleHi": "भौतिक एवं रासायनिक अभिक्रियाएँ (SN1, SN2, विलोपन)",
+        "subTopics": [
+          {
+            "id": "chemistry-10-t2-s1",
+            "code": "10.2.1",
+            "titleEn": "Physical Properties (10.5) & Chemical Reactions (10.6): SN1 vs SN2, Optical Activity, Saytzeff Elimination & Wurtz/Fittig",
+            "titleHi": "SN1 बनाम SN2, प्रकाशिक सक्रियता, विलोपन, वुर्ट्ज़ व फिटिग अभिक्रियाएँ"
+          },
+          {
+            "id": "chemistry-10-t2-s2",
+            "code": "10.2.2",
+            "titleEn": "Polyhalogen Compounds (10.7): Dichloromethane, Chloroform, Iodoform, Freons & DDT",
+            "titleHi": "पॉलीहैलोजन यौगिक (क्लोरोफॉर्म, आयोडोफॉर्म, फ्रीऑन, DDT)"
+          }
+        ]
+      }
+    ],
+    "11": [
+      {
+        "id": "chemistry-11-t1",
+        "code": "11.1",
+        "titleEn": "Classification, Nomenclature, Structures & Alcohols/Phenols",
+        "titleHi": "वर्गीकरण, नामकरण एवं ऐल्कोहॉल तथा फीनॉल",
+        "subTopics": [
+          {
+            "id": "chemistry-11-t1-s1",
+            "code": "11.1.1",
+            "titleEn": "Classification (11.1), Nomenclature (11.2), Structures of Functional Groups (11.3) & Preparation/Reactions of Alcohols (11.4: Lucas Test, Dehydration)",
+            "titleHi": "ऐल्कोहॉल विरचन, ल्यूकास परीक्षण एवं निर्जलीकरण क्रियाविधि"
+          },
+          {
+            "id": "chemistry-11-t1-s2",
+            "code": "11.1.2",
+            "titleEn": "Phenols (11.4): Acidity, Cumene Process, Kolbe’s & Reimer-Tiemann Reactions & Commercially Important Alcohols (11.5)",
+            "titleHi": "फीनॉल अम्लीयता, क्यूमीन प्रक्रम, कोल्बे एवं राइमर-टीमान अभिक्रिया"
+          }
+        ]
+      },
+      {
+        "id": "chemistry-11-t2",
+        "code": "11.2",
+        "titleEn": "Ethers",
+        "titleHi": "ईथर",
+        "subTopics": [
+          {
+            "id": "chemistry-11-t2-s1",
+            "code": "11.2.1",
+            "titleEn": "Ethers (11.6): Williamson Synthesis, Reaction with HI & Electrophilic Substitution in Anisole",
+            "titleHi": "विलियमसन संश्लेषण, HI से अभिक्रिया एवं ऐनिसोल प्रतिस्थापन"
+          }
+        ]
+      }
+    ],
+    "12": [
+      {
+        "id": "chemistry-12-t1",
+        "code": "12.1",
+        "titleEn": "Aldehydes and Ketones: Preparation & Reactions",
+        "titleHi": "ऐल्डिहाइड एवं कीटोन: विरचन तथा अभिक्रियाएँ",
+        "subTopics": [
+          {
+            "id": "chemistry-12-t1-s1",
+            "code": "12.1.1",
+            "titleEn": "Nomenclature & Structure (12.1), Preparation (12.2: Rosenmund, Stephen, Etard, Gattermann-Koch) & Physical Properties (12.3)",
+            "titleHi": "नामकरण, रोज़ेनमुंड, स्टीफन, इटार्ड एवं गाटरमान-कॉख अभिक्रियाएँ"
+          },
+          {
+            "id": "chemistry-12-t1-s2",
+            "code": "12.1.2",
+            "titleEn": "Chemical Reactions (12.4): Nucleophilic Addition, Clemmensen, Wolff-Kishner, Tollens'/Fehling's, Aldol & Cannizzaro & Uses (12.5)",
+            "titleHi": "क्लेमेंसन, वोल्फ-किश्नर, टॉलेन/फेलिंग, ऐल्डॉल एवं कैनिज़ारो अभिक्रियाएँ"
+          }
+        ]
+      },
+      {
+        "id": "chemistry-12-t2",
+        "code": "12.2",
+        "titleEn": "Carboxylic Acids",
+        "titleHi": "कार्बोक्सिलिक अम्ल",
+        "subTopics": [
+          {
+            "id": "chemistry-12-t2-s1",
+            "code": "12.2.1",
+            "titleEn": "Nomenclature (12.6), Methods of Preparation (12.7), Physical Properties (12.8), Chemical Reactions (12.9: Acidity, HVZ) & Uses (12.10)",
+            "titleHi": "कार्बोक्सिलिक अम्ल विरचन, अम्लीय प्रबलता एवं HVZ अभिक्रिया"
+          }
+        ]
+      }
+    ],
+    "13": [
+      {
+        "id": "chemistry-13-t1",
+        "code": "13.1",
+        "titleEn": "Amines: Structure, Preparation, Basicity & Reactions",
+        "titleHi": "ऐमीन: संरचना, विरचन, क्षारकता एवं अभिक्रियाएँ",
+        "subTopics": [
+          {
+            "id": "chemistry-13-t1-s1",
+            "code": "13.1.1",
+            "titleEn": "Structure (13.1), Classification (13.2), Nomenclature (13.3) & Preparation (13.4: Gabriel Phthalimide, Hoffmann Bromamide)",
+            "titleHi": "ऐमीन संरचना, गैब्रियल थैलिमाइड एवं हॉफमान ब्रोमामाइड निम्नीकरण"
+          },
+          {
+            "id": "chemistry-13-t1-s2",
+            "code": "13.1.2",
+            "titleEn": "Physical Properties (13.5) & Chemical Reactions (13.6: Basicity Order, Carbylamine, Hinsberg Test, Aniline Substitution)",
+            "titleHi": "क्षारकता क्रम, कार्बिलऐमीन एवं हिन्सबर्ग परीक्षण"
+          }
+        ]
+      },
+      {
+        "id": "chemistry-13-t2",
+        "code": "13.2",
+        "titleEn": "Diazonium Salts",
+        "titleHi": "डाइऐज़ोनियम लवण",
+        "subTopics": [
+          {
+            "id": "chemistry-13-t2-s1",
+            "code": "13.2.1",
+            "titleEn": "Method of Preparation (13.7), Physical Properties (13.8), Chemical Reactions (13.9: Sandmeyer, Gattermann, Coupling) & Importance (13.10)",
+            "titleHi": "डाइऐज़ोटीकरण, सैंडमेयर, गाटरमान एवं युग्मन अभिक्रियाएँ"
+          }
+        ]
+      }
+    ],
+    "14": [
+      {
+        "id": "chemistry-14-t1",
+        "code": "14.1",
+        "titleEn": "Carbohydrates",
+        "titleHi": "कार्बोहाइड्रेट",
+        "subTopics": [
+          {
+            "id": "chemistry-14-t1-s1",
+            "code": "14.1.1",
+            "titleEn": "Carbohydrates (14.1): Glucose Structure, Cyclic Haworth Forms, Disaccharides (Sucrose, Maltose, Lactose) & Polysaccharides (Starch, Cellulose, Glycogen)",
+            "titleHi": "ग्लूकोज़ संरचना, डाइसैकेराइड एवं पॉलिसैकेराइड"
+          }
+        ]
+      },
+      {
+        "id": "chemistry-14-t2",
+        "code": "14.2",
+        "titleEn": "Proteins, Enzymes, Vitamins, Nucleic Acids & Hormones",
+        "titleHi": "प्रोटीन, एंजाइम, विटामिन, न्यूक्लिक अम्ल एवं हार्मोन",
+        "subTopics": [
+          {
+            "id": "chemistry-14-t2-s1",
+            "code": "14.2.1",
+            "titleEn": "Proteins (14.2: Amino Acids, Zwitterion, Peptide Bond, Structures, Denaturation) & Enzymes (14.3)",
+            "titleHi": "अमीनो अम्ल, पेप्टाइड आबंध, प्रोटीन विकृतीकरण एवं एंजाइम"
+          },
+          {
+            "id": "chemistry-14-t2-s2",
+            "code": "14.2.2",
+            "titleEn": "Vitamins (14.4), Nucleic Acids (14.5: DNA & RNA) & Hormones (14.6)",
+            "titleHi": "विटामिन (कमी के रोग), न्यूक्लिक अम्ल (DNA/RNA) एवं हार्मोन"
+          }
+        ]
+      }
+    ],
+    "15": [
+      {
+        "id": "chemistry-15-t1",
+        "code": "15.1",
+        "titleEn": "Classification & Types of Polymerisation Reactions",
+        "titleHi": "बहुलकों का वर्गीकरण एवं बहुलकन अभिक्रियाओं के प्रकार",
+        "subTopics": [
+          {
+            "id": "chemistry-15-t1-s1",
+            "code": "15.1.1",
+            "titleEn": "Classification of Polymers (15.1) & Types of Polymerisation Reactions (15.2: Addition, Condensation, Copolymerisation, Rubber Vulcanisation)",
+            "titleHi": "योगात्मक, संघनन, सहबहुलकन एवं रबड़ का वल्कनीकरण"
+          }
+        ]
+      },
+      {
+        "id": "chemistry-15-t2",
+        "code": "15.2",
+        "titleEn": "Molecular Mass, Biodegradable & Commercial Polymers",
+        "titleHi": "आण्विक द्रव्यमान, जैवनिम्नीकरणीय एवं व्यावसायिक बहुलक",
+        "subTopics": [
+          {
+            "id": "chemistry-15-t2-s1",
+            "code": "15.2.1",
+            "titleEn": "Molecular Mass (15.3), Biodegradable Polymers (15.4: PHBV, Nylon-2-nylon-6) & Polymers of Commercial Importance (15.5: Nylon-6,6, Terylene, Bakelite, PVC, Teflon)",
+            "titleHi": "PHBV, नायलॉन-6,6, टेरीलीन, बैकेलाइट, PVC एवं टेफ्लॉन"
+          }
+        ]
+      }
+    ],
+    "16": [
+      {
+        "id": "chemistry-16-t1",
+        "code": "16.1",
+        "titleEn": "Drugs, Classification & Therapeutic Action",
+        "titleHi": "औषधियाँ, वर्गीकरण एवं चिकित्सीय प्रभाव",
+        "subTopics": [
+          {
+            "id": "chemistry-16-t1-s1",
+            "code": "16.1.1",
+            "titleEn": "Drugs and their Classification (16.1), Drug-Target Interaction (16.2) & Therapeutic Action (16.3: Antacids, Antihistamines, Tranquilizers, Analgesics, Antimicrobials, Antiseptics, Disinfectants)",
+            "titleHi": "प्रतिअम्ल, प्रशांतक, पीड़ाहारी, प्रतिजैविक, पूतिरोधी एवं विसंक्रामी"
+          }
+        ]
+      },
+      {
+        "id": "chemistry-16-t2",
+        "code": "16.2",
+        "titleEn": "Chemicals in Food & Cleansing Agents",
+        "titleHi": "भोजन में रसायन एवं शोधन अभिकर्मक",
+        "subTopics": [
+          {
+            "id": "chemistry-16-t2-s1",
+            "code": "16.2.1",
+            "titleEn": "Chemicals in Food (16.4: Artificial Sweeteners & Preservatives) & Cleansing Agents (16.5: Soaps & Synthetic Detergents)",
+            "titleHi": "कृत्रिम मधुरक, खाद्य परिरक्षक, साबुन एवं संश्लेषित अपमार्जक"
+          }
+        ]
+      }
+    ]
+  },
+  "mathematics": {
+    "1": [
+      {
+        "id": "mathematics-1-t1",
+        "code": "1.2",
+        "titleEn": "Types of Relations",
+        "titleHi": "संबंधों के प्रकार",
+        "subTopics": [
+          {
+            "id": "mathematics-1-t1-s1",
+            "code": "1.2.1",
+            "titleEn": "Empty, Universal, Reflexive, Symmetric, Transitive & Equivalence Relations",
+            "titleHi": "रिक्त, सार्वत्रिक, स्वतुल्य, सममित, संक्रामक एवं तुल्यता संबंध"
+          }
+        ]
+      },
+      {
+        "id": "mathematics-1-t2",
+        "code": "1.3",
+        "titleEn": "Types of Functions",
+        "titleHi": "फलनों के प्रकार",
+        "subTopics": [
+          {
+            "id": "mathematics-1-t2-s1",
+            "code": "1.3.1",
+            "titleEn": "One-One (Injective), Onto (Surjective) & Bijective Functions",
+            "titleHi": "एकैकी, आच्छादक एवं एकैकी-आच्छादी फलन"
+          }
+        ]
+      },
+      {
+        "id": "mathematics-1-t3",
+        "code": "1.4",
+        "titleEn": "Composition of Functions and Invertible Function",
+        "titleHi": "फलनों का संयोजन तथा व्युत्क्रमणीय फलन",
+        "subTopics": [
+          {
+            "id": "mathematics-1-t3-s1",
+            "code": "1.4.1",
+            "titleEn": "f∘g, g∘f Composition & Inverse Function Proof",
+            "titleHi": "फलनों का संयोजन (f∘g, g∘f) एवं व्युत्क्रम फलन"
+          }
+        ]
+      },
+      {
+        "id": "mathematics-1-t4",
+        "code": "1.5",
+        "titleEn": "Binary Operations",
+        "titleHi": "द्विआधारी संक्रियाएँ",
+        "subTopics": [
+          {
+            "id": "mathematics-1-t4-s1",
+            "code": "1.5.1",
+            "titleEn": "Commutative, Associative, Identity & Inverse Elements",
+            "titleHi": "क्रमविनिमेय, साहचर्य, तत्समक एवं व्युत्क्रम अवयव"
+          }
+        ]
+      }
+    ],
+    "2": [
+      {
+        "id": "mathematics-2-t1",
+        "code": "2.2",
+        "titleEn": "Basic Concepts",
+        "titleHi": "आधारभूत संकल्पनाएँ",
+        "subTopics": [
+          {
+            "id": "mathematics-2-t1-s1",
+            "code": "2.2.1",
+            "titleEn": "Domain, Range & Principal Value Branches of sin⁻¹, cos⁻¹, tan⁻¹, cot⁻¹, sec⁻¹, cosec⁻¹",
+            "titleHi": "प्रांत, परिसर एवं मुख्य मान शाखाएँ"
+          }
+        ]
+      },
+      {
+        "id": "mathematics-2-t2",
+        "code": "2.3",
+        "titleEn": "Properties of Inverse Trigonometric Functions",
+        "titleHi": "प्रतिलोम त्रिकोणमितीय फलनों के गुणधर्म",
+        "subTopics": [
+          {
+            "id": "mathematics-2-t2-s1",
+            "code": "2.3.1",
+            "titleEn": "Identities (tan⁻¹x + tan⁻¹y, 2tan⁻¹x), Simplification & Proofs",
+            "titleHi": "सर्वसमिकाएँ एवं सरलीकरण सिद्ध करना"
+          }
+        ]
+      }
+    ],
+    "3": [
+      {
+        "id": "mathematics-3-t1",
+        "code": "3.2",
+        "titleEn": "Matrix & Types of Matrices (3.3)",
+        "titleHi": "आव्यूह एवं आव्यूहों के प्रकार",
+        "subTopics": [
+          {
+            "id": "mathematics-3-t1-s1",
+            "code": "3.2.1",
+            "titleEn": "Order of Matrix, Row/Column/Square/Diagonal/Scalar/Identity & Equality of Matrices",
+            "titleHi": "आव्यूह की कोटि, प्रकार एवं आव्यूहों की समानता"
+          }
+        ]
+      },
+      {
+        "id": "mathematics-3-t2",
+        "code": "3.4",
+        "titleEn": "Operations on Matrices",
+        "titleHi": "आव्यूहों पर संक्रियाएँ",
+        "subTopics": [
+          {
+            "id": "mathematics-3-t2-s1",
+            "code": "3.4.1",
+            "titleEn": "Addition, Scalar Multiplication, Matrix Multiplication (AB ≠ BA) & Properties",
+            "titleHi": "योग, अदिश गुणन एवं आव्यूहों का गुणन"
+          }
+        ]
+      },
+      {
+        "id": "mathematics-3-t3",
+        "code": "3.5",
+        "titleEn": "Transpose, Symmetric & Skew Symmetric Matrices (3.6)",
+        "titleHi": "आव्यूह का परिवर्त, सममित एवं विषम-सममित आव्यूह",
+        "subTopics": [
+          {
+            "id": "mathematics-3-t3-s1",
+            "code": "3.5.1",
+            "titleEn": "Transpose Properties (AB)' = B'A' & Expressing Matrix as Sum of Symmetric & Skew-Symmetric",
+            "titleHi": "परिवर्त गुणधर्म एवं सममित व विषम-सममित आव्यूह का योग"
+          }
+        ]
+      },
+      {
+        "id": "mathematics-3-t4",
+        "code": "3.7",
+        "titleEn": "Elementary Operation & Invertible Matrices (3.8)",
+        "titleHi": "प्रारंभिक संक्रिया एवं व्युत्क्रमणीय आव्यूह",
+        "subTopics": [
+          {
+            "id": "mathematics-3-t4-s1",
+            "code": "3.7.1",
+            "titleEn": "Uniqueness of Inverse, (AB)⁻¹ = B⁻¹A⁻¹ & Inverse by Elementary Operations",
+            "titleHi": "व्युत्क्रम आव्यूह के गुणधर्म एवं प्रारंभिक रूपांतरण"
+          }
+        ]
+      }
+    ],
+    "4": [
+      {
+        "id": "mathematics-4-t1",
+        "code": "4.2",
+        "titleEn": "Determinant & Properties of Determinants (4.3)",
+        "titleHi": "सारणिक एवं सारणिकों के गुणधर्म",
+        "subTopics": [
+          {
+            "id": "mathematics-4-t1-s1",
+            "code": "4.2.1",
+            "titleEn": "Determinants of Order 2×2 & 3×3 and Row/Column Properties",
+            "titleHi": "2×2 व 3×3 सारणिक विस्तार एवं गुणधर्म"
+          }
+        ]
+      },
+      {
+        "id": "mathematics-4-t2",
+        "code": "4.4",
+        "titleEn": "Area of a Triangle & Minors and Cofactors (4.5)",
+        "titleHi": "त्रिभुज का क्षेत्रफल एवं उपसारणिक तथा सहखंड",
+        "subTopics": [
+          {
+            "id": "mathematics-4-t2-s1",
+            "code": "4.4.1",
+            "titleEn": "Area of Triangle Formula, Collinearity Condition, Minors M_ij & Cofactors A_ij",
+            "titleHi": "त्रिभुज का क्षेत्रफल, संरेखता शर्त, उपसारणिक एवं सहखंड"
+          }
+        ]
+      },
+      {
+        "id": "mathematics-4-t3",
+        "code": "4.6",
+        "titleEn": "Adjoint and Inverse of a Matrix",
+        "titleHi": "आव्यूह का सहखंडज और व्युत्क्रम",
+        "subTopics": [
+          {
+            "id": "mathematics-4-t3-s1",
+            "code": "4.6.1",
+            "titleEn": "A(adj A) = |A|I, Singular/Non-singular & Inverse Formula A⁻¹ = (1/|A|) adj A",
+            "titleHi": "सहखंडज प्रमेय एवं व्युत्क्रम सूत्र"
+          }
+        ]
+      },
+      {
+        "id": "mathematics-4-t4",
+        "code": "4.7",
+        "titleEn": "Applications of Determinants and Matrices",
+        "titleHi": "सारणिकों और आव्यूहों के अनुप्रयोग",
+        "subTopics": [
+          {
+            "id": "mathematics-4-t4-s1",
+            "code": "4.7.1",
+            "titleEn": "Consistency & Solution of System of Linear Equations (AX = B) by Matrix Method",
+            "titleHi": "रैखिक समीकरण निकाय (AX = B) का आव्यूह विधि से हल"
+          }
+        ]
+      }
+    ],
+    "5": [
+      {
+        "id": "mathematics-5-t1",
+        "code": "5.2",
+        "titleEn": "Continuity",
+        "titleHi": "सांतत्य",
+        "subTopics": [
+          {
+            "id": "mathematics-5-t1-s1",
+            "code": "5.2.1",
+            "titleEn": "LHL = RHL = f(a), Algebra of Continuous Functions & Finding Unknown k",
+            "titleHi": "सांतत्य जाँच एवं अज्ञात k का मान ज्ञात करना"
+          }
+        ]
+      },
+      {
+        "id": "mathematics-5-t2",
+        "code": "5.3",
+        "titleEn": "Differentiability & Chain Rule",
+        "titleHi": "अवकलनीयता एवं श्रृंखला नियम",
+        "subTopics": [
+          {
+            "id": "mathematics-5-t2-s1",
+            "code": "5.3.1",
+            "titleEn": "Derivatives of Composite, Implicit & Inverse Trigonometric Functions",
+            "titleHi": "संयुक्त, अस्पष्ट एवं प्रतिलोम त्रिकोणमितीय फलनों का अवकलन"
+          }
+        ]
+      },
+      {
+        "id": "mathematics-5-t3",
+        "code": "5.4",
+        "titleEn": "Exponential, Logarithmic & Parametric Differentiation (5.5–5.6)",
+        "titleHi": "चरघातांकी, लघुगणकीय एवं प्राचलिक अवकलन",
+        "subTopics": [
+          {
+            "id": "mathematics-5-t3-s1",
+            "code": "5.4.1",
+            "titleEn": "Exponential & Logarithmic Functions (5.4), Logarithmic Differentiation (5.5: u^v) & Parametric Forms (5.6)",
+            "titleHi": "लघुगणकीय अवकलन (u^v) एवं प्राचलिक रूपों का अवकलन"
+          }
+        ]
+      },
+      {
+        "id": "mathematics-5-t4",
+        "code": "5.7",
+        "titleEn": "Second Order Derivative & Mean Value Theorem (5.8)",
+        "titleHi": "द्वितीय कोटि का अवकलज एवं माध्यमान प्रमेय",
+        "subTopics": [
+          {
+            "id": "mathematics-5-t4-s1",
+            "code": "5.7.1",
+            "titleEn": "Second Order Derivatives (d²y/dx²), Rolle's Theorem & Lagrange's Mean Value Theorem",
+            "titleHi": "द्वितीय कोटि अवकलज, रोले प्रमेय एवं माध्यमान प्रमेय"
+          }
+        ]
+      }
+    ],
+    "6": [
+      {
+        "id": "mathematics-6-t1",
+        "code": "6.2",
+        "titleEn": "Rate of Change of Quantities",
+        "titleHi": "राशियों के परिवर्तन की दर",
+        "subTopics": [
+          {
+            "id": "mathematics-6-t1-s1",
+            "code": "6.2.1",
+            "titleEn": "Related Rates Word Problems (Area, Volume, Marginal Cost/Revenue)",
+            "titleHi": "परिवर्तन दर से संबंधित अनुप्रयोग प्रश्न"
+          }
+        ]
+      },
+      {
+        "id": "mathematics-6-t2",
+        "code": "6.3",
+        "titleEn": "Increasing and Decreasing Functions",
+        "titleHi": "वर्धमान और ह्रासमान फलन",
+        "subTopics": [
+          {
+            "id": "mathematics-6-t2-s1",
+            "code": "6.3.1",
+            "titleEn": "Sign of f'(x) & Finding Intervals of Strictly Increasing/Decreasing",
+            "titleHi": "वर्धमान व ह्रासमान अंतराल ज्ञात करना"
+          }
+        ]
+      },
+      {
+        "id": "mathematics-6-t3",
+        "code": "6.4",
+        "titleEn": "Tangents and Normals & Approximations (6.5)",
+        "titleHi": "स्पर्श रेखाएँ, अभिलंब एवं सन्निकटन",
+        "subTopics": [
+          {
+            "id": "mathematics-6-t3-s1",
+            "code": "6.4.1",
+            "titleEn": "Slope & Equations of Tangent/Normal, Orthogonal Curves & Differentials Approximation",
+            "titleHi": "स्पर्श रेखा व अभिलंब समीकरण तथा सन्निकट मान"
+          }
+        ]
+      },
+      {
+        "id": "mathematics-6-t4",
+        "code": "6.6",
+        "titleEn": "Maxima and Minima",
+        "titleHi": "उच्चतम और निम्नतम",
+        "subTopics": [
+          {
+            "id": "mathematics-6-t4-s1",
+            "code": "6.6.1",
+            "titleEn": "First & Second Derivative Tests, Local & Absolute Maxima/Minima Word Problems",
+            "titleHi": "प्रथम व द्वितीय अवकलज परीक्षण एवं अनुप्रयोग प्रश्न"
+          }
+        ]
+      }
+    ],
+    "7": [
+      {
+        "id": "mathematics-7-t1",
+        "code": "7.2",
+        "titleEn": "Integration as Inverse of Differentiation & Methods (7.3–7.6)",
+        "titleHi": "अवकलन के व्युत्क्रम प्रक्रम के रूप में समाकलन एवं विधियाँ",
+        "subTopics": [
+          {
+            "id": "mathematics-7-t1-s1",
+            "code": "7.2.1",
+            "titleEn": "Standard Integrals (7.2), Integration by Substitution & Trig Identities (7.3)",
+            "titleHi": "मानक सूत्र एवं प्रतिस्थापन विधि द्वारा समाकलन"
+          },
+          {
+            "id": "mathematics-7-t1-s2",
+            "code": "7.2.2",
+            "titleEn": "Integrals of Some Particular Functions (7.4), Partial Fractions (7.5) & Integration by Parts (7.6)",
+            "titleHi": "विशिष्ट फलनों, आंशिक भिन्न एवं खंडशः समाकलन"
+          }
+        ]
+      },
+      {
+        "id": "mathematics-7-t2",
+        "code": "7.7",
+        "titleEn": "Definite Integral, Fundamental Theorem & Properties (7.8–7.11)",
+        "titleHi": "निश्चित समाकलन, आधारभूत प्रमेय एवं गुणधर्म",
+        "subTopics": [
+          {
+            "id": "mathematics-7-t2-s1",
+            "code": "7.7.1",
+            "titleEn": "Definite Integral (7.7), Fundamental Theorem of Calculus (7.8) & Evaluation by Substitution (7.9)",
+            "titleHi": "कलन की आधारभूत प्रमेय एवं प्रतिस्थापन द्वारा निश्चित समाकलन"
+          },
+          {
+            "id": "mathematics-7-t2-s2",
+            "code": "7.7.2",
+            "titleEn": "Some Properties of Definite Integrals (7.10: P₀ to P₇, King Property, Even/Odd)",
+            "titleHi": "निश्चित समाकलन के गुणधर्म (P₀–P₇)"
+          }
+        ]
+      }
+    ],
+    "8": [
+      {
+        "id": "mathematics-8-t1",
+        "code": "8.2",
+        "titleEn": "Area under Simple Curves",
+        "titleHi": "साधारण वक्रों के अंतर्गत क्षेत्रफल",
+        "subTopics": [
+          {
+            "id": "mathematics-8-t1-s1",
+            "code": "8.2.1",
+            "titleEn": "Area Bounded by Circle, Ellipse (πab), Parabola & Coordinate Axes",
+            "titleHi": "वृत्त, दीर्घवृत्त एवं परवलय से घिरा क्षेत्रफल"
+          }
+        ]
+      },
+      {
+        "id": "mathematics-8-t2",
+        "code": "8.3",
+        "titleEn": "Area between Two Curves",
+        "titleHi": "दो वक्रों के मध्यवर्ती क्षेत्र का क्षेत्रफल",
+        "subTopics": [
+          {
+            "id": "mathematics-8-t2-s1",
+            "code": "8.3.1",
+            "titleEn": "Area Bounded by Line & Curve or Two Parabolas/Circles",
+            "titleHi": "रेखा-वक्र एवं दो वक्रों के बीच का क्षेत्रफल"
+          }
+        ]
+      }
+    ],
+    "9": [
+      {
+        "id": "mathematics-9-t1",
+        "code": "9.2",
+        "titleEn": "Basic Concepts: Order, Degree & General/Particular Solutions (9.3–9.4)",
+        "titleHi": "आधारभूत संकल्पनाएँ: कोटि, घात एवं हल",
+        "subTopics": [
+          {
+            "id": "mathematics-9-t1-s1",
+            "code": "9.2.1",
+            "titleEn": "Order and Degree of Differential Equations (9.2), Solutions (9.3) & Formation of DE (9.4)",
+            "titleHi": "अवकल समीकरण की कोटि, घात एवं निर्माण"
+          }
+        ]
+      },
+      {
+        "id": "mathematics-9-t2",
+        "code": "9.5",
+        "titleEn": "Methods of Solving First Order, First Degree Differential Equations",
+        "titleHi": "प्रथम कोटि एवं प्रथम घात के अवकल समीकरणों को हल करने की विधियाँ",
+        "subTopics": [
+          {
+            "id": "mathematics-9-t2-s1",
+            "code": "9.5.1",
+            "titleEn": "Differential Equations with Variables Separable & Homogeneous Differential Equations",
+            "titleHi": "चर पृथक्करणीय एवं समघातीय अवकल समीकरण"
+          },
+          {
+            "id": "mathematics-9-t2-s2",
+            "code": "9.5.2",
+            "titleEn": "Linear Differential Equations (dy/dx + Py = Q, Integrating Factor e^∫Pdx)",
+            "titleHi": "रैखिक अवकल समीकरण एवं समाकलन गुणांक"
+          }
+        ]
+      }
+    ],
+    "10": [
+      {
+        "id": "mathematics-10-t1",
+        "code": "10.2",
+        "titleEn": "Basic Concepts, Types & Addition of Vectors (10.3–10.5)",
+        "titleHi": "आधारभूत संकल्पनाएँ, प्रकार एवं सदिशों का योगफल",
+        "subTopics": [
+          {
+            "id": "mathematics-10-t1-s1",
+            "code": "10.2.1",
+            "titleEn": "Position Vector, Direction Cosines (l²+m²+n²=1), Types (10.3), Addition (10.4) & Multiplication by Scalar / Section Formula (10.5)",
+            "titleHi": "दिक-कोसाइन, मात्रक सदिश एवं विभाजन सूत्र"
+          }
+        ]
+      },
+      {
+        "id": "mathematics-10-t2",
+        "code": "10.6",
+        "titleEn": "Product of Two Vectors",
+        "titleHi": "दो सदिशों का गुणनफल",
+        "subTopics": [
+          {
+            "id": "mathematics-10-t2-s1",
+            "code": "10.6.1",
+            "titleEn": "Scalar (Dot) Product (a·b = |a||b|cosθ), Projection & Angle",
+            "titleHi": "अदिश (डॉट) गुणनफल एवं प्रक्षेप"
+          },
+          {
+            "id": "mathematics-10-t2-s2",
+            "code": "10.6.2",
+            "titleEn": "Vector (Cross) Product (a×b), Area of Parallelogram/Triangle & Scalar Triple Product",
+            "titleHi": "सदिश (क्रॉस) गुणनफल एवं क्षेत्रफल"
+          }
+        ]
+      }
+    ],
+    "11": [
+      {
+        "id": "mathematics-11-t1",
+        "code": "11.2",
+        "titleEn": "Direction Cosines and Direction Ratios of a Line",
+        "titleHi": "रेखा के दिक-कोसाइन और दिक-अनुपात",
+        "subTopics": [
+          {
+            "id": "mathematics-11-t1-s1",
+            "code": "11.2.1",
+            "titleEn": "Relation l²+m²+n²=1 & Direction Cosines of Line Joining Two Points",
+            "titleHi": "दो बिंदुओं को मिलाने वाली रेखा के दिक-कोसाइन व दिक-अनुपात"
+          }
+        ]
+      },
+      {
+        "id": "mathematics-11-t2",
+        "code": "11.3",
+        "titleEn": "Equation of a Line in Space, Angle & Shortest Distance (11.4–11.5)",
+        "titleHi": "अंतरिक्ष में रेखा का समीकरण, कोण एवं न्यूनतम दूरी",
+        "subTopics": [
+          {
+            "id": "mathematics-11-t2-s1",
+            "code": "11.3.1",
+            "titleEn": "Vector & Cartesian Equations of a Line (11.3) & Angle between Two Lines (11.4)",
+            "titleHi": "रेखा के सदिश व कार्तीय समीकरण तथा दो रेखाओं के बीच कोण"
+          },
+          {
+            "id": "mathematics-11-t2-s2",
+            "code": "11.3.2",
+            "titleEn": "Shortest Distance between Two Skew & Parallel Lines (11.5)",
+            "titleHi": "दो विषमतलीय व समानांतर रेखाओं के बीच न्यूनतम दूरी"
+          }
+        ]
+      },
+      {
+        "id": "mathematics-11-t3",
+        "code": "11.6",
+        "titleEn": "Plane, Coplanarity, Angle & Distance of a Point (11.7–11.10)",
+        "titleHi": "समतल, सहतलीयता एवं बिंदु से समतल की दूरी",
+        "subTopics": [
+          {
+            "id": "mathematics-11-t3-s1",
+            "code": "11.6.1",
+            "titleEn": "Equations of Plane (Normal, Intercept, 3-Point), Coplanarity (11.7), Angle (11.8/11.10) & Point-to-Plane Distance (11.9)",
+            "titleHi": "समतल के समीकरण, सहतलीयता एवं बिंदु से दूरी"
+          }
+        ]
+      }
+    ],
+    "12": [
+      {
+        "id": "mathematics-12-t1",
+        "code": "12.2",
+        "titleEn": "Linear Programming Problem and its Mathematical Formulation",
+        "titleHi": "रैखिक प्रोग्रामन समस्या और उसका गणितीय सूत्रीकरण",
+        "subTopics": [
+          {
+            "id": "mathematics-12-t1-s1",
+            "code": "12.2.1",
+            "titleEn": "Objective Function (Z = ax+by), Constraints, Feasible Region & Corner Point Method",
+            "titleHi": "उद्देश्य फलन, व्यवरोध, सुसंगत क्षेत्र एवं कोणीय बिंदु विधि"
+          }
+        ]
+      },
+      {
+        "id": "mathematics-12-t2",
+        "code": "12.3",
+        "titleEn": "Different Types of Linear Programming Problems",
+        "titleHi": "रैखिक प्रोग्रामन समस्याओं के विभिन्न प्रकार",
+        "subTopics": [
+          {
+            "id": "mathematics-12-t2-s1",
+            "code": "12.3.1",
+            "titleEn": "Manufacturing, Diet & Transportation Graphical Optimisation Problems",
+            "titleHi": "निर्माण, आहार एवं परिवहन आलेखीय समस्याएँ"
+          }
+        ]
+      }
+    ],
+    "13": [
+      {
+        "id": "mathematics-13-t1",
+        "code": "13.2",
+        "titleEn": "Conditional Probability, Multiplication Theorem & Independence (13.3–13.4)",
+        "titleHi": "सप्रतिबंध प्रायिकता, गुणन नियम एवं स्वतंत्र घटनाएँ",
+        "subTopics": [
+          {
+            "id": "mathematics-13-t1-s1",
+            "code": "13.2.1",
+            "titleEn": "Conditional Probability P(E|F) (13.2), Multiplication Theorem (13.3) & Independent Events (13.4)",
+            "titleHi": "सप्रतिबंध प्रायिकता, गुणन प्रमेय एवं स्वतंत्र घटनाएँ"
+          }
+        ]
+      },
+      {
+        "id": "mathematics-13-t2",
+        "code": "13.5",
+        "titleEn": "Bayes' Theorem & Total Probability",
+        "titleHi": "बेज़ प्रमेय एवं संपूर्ण प्रायिकता",
+        "subTopics": [
+          {
+            "id": "mathematics-13-t2-s1",
+            "code": "13.5.1",
+            "titleEn": "Partition of Sample Space, Theorem of Total Probability & Bayes' Theorem",
+            "titleHi": "संपूर्ण प्रायिकता प्रमेय एवं बेज़ प्रमेय"
+          }
+        ]
+      },
+      {
+        "id": "mathematics-13-t3",
+        "code": "13.6",
+        "titleEn": "Random Variables, Probability Distributions & Binomial Distribution (13.7)",
+        "titleHi": "यादृच्छिक चर, प्रायिकता बंटन एवं द्विपद बंटन",
+        "subTopics": [
+          {
+            "id": "mathematics-13-t3-s1",
+            "code": "13.6.1",
+            "titleEn": "Probability Distribution, Mean & Variance of Random Variable (13.6) & Bernoulli Trials / Binomial Distribution (13.7)",
+            "titleHi": "प्रायिकता बंटन, माध्य, प्रसरण एवं द्विपद बंटन"
+          }
+        ]
+      }
+    ]
+  },
+  "hindi": {
+    "1": [
+      {
+        "id": "hindi-1-t1",
+        "code": "1.1",
+        "titleEn": "गद्य पाठ 1–2: बातचीत (बालकृष्ण भट्ट) एवं उसने कहा था (चंद्रधर शर्मा गुलेरी)",
+        "titleHi": "गद्य पाठ 1–2: बातचीत एवं उसने कहा था",
+        "subTopics": [
+          {
+            "id": "hindi-1-t1-s1",
+            "code": "1.1.1",
+            "titleEn": "पाठ 1: बातचीत — बालकृष्ण भट्ट (निबंध, वाक्शक्ति व संवाद कला)",
+            "titleHi": "पाठ 1: बातचीत — बालकृष्ण भट्ट"
+          },
+          {
+            "id": "hindi-1-t1-s2",
+            "code": "1.1.2",
+            "titleEn": "पाठ 2: उसने कहा था — चंद्रधर शर्मा गुलेरी (लहना सिंह, प्रथम विश्वयुद्ध कथा)",
+            "titleHi": "पाठ 2: उसने कहा था — चंद्रधर शर्मा गुलेरी"
+          }
+        ]
+      },
+      {
+        "id": "hindi-1-t2",
+        "code": "1.2",
+        "titleEn": "गद्य पाठ 3–4: संपूर्ण क्रांति (जयप्रकाश नारायण) एवं अर्धनारीश्वर (दिनकर)",
+        "titleHi": "गद्य पाठ 3–4: संपूर्ण क्रांति एवं अर्धनारीश्वर",
+        "subTopics": [
+          {
+            "id": "hindi-1-t2-s1",
+            "code": "1.2.1",
+            "titleEn": "पाठ 3: संपूर्ण क्रांति — जयप्रकाश नारायण (5 जून 1974 पटना ऐतिहासिक भाषण)",
+            "titleHi": "पाठ 3: संपूर्ण क्रांति — जयप्रकाश नारायण"
+          },
+          {
+            "id": "hindi-1-t2-s2",
+            "code": "1.2.2",
+            "titleEn": "पाठ 4: अर्धनारीश्वर — रामधारी सिंह दिनकर (नर-नारी समानता व समन्वय)",
+            "titleHi": "पाठ 4: अर्धनारीश्वर — रामधारी सिंह दिनकर"
+          }
+        ]
+      },
+      {
+        "id": "hindi-1-t3",
+        "code": "1.3",
+        "titleEn": "गद्य पाठ 5–6: रोज़ (अज्ञेय) एवं एक लेख और एक पत्र (भगत सिंह)",
+        "titleHi": "गद्य पाठ 5–6: रोज़ एवं एक लेख और एक पत्र",
+        "subTopics": [
+          {
+            "id": "hindi-1-t3-s1",
+            "code": "1.3.1",
+            "titleEn": "पाठ 5: रोज़ — सच्चिदानंद हीरानंद वात्स्यायन अज्ञेय (मालती, गैंग्रीन)",
+            "titleHi": "पाठ 5: रोज़ — अज्ञेय"
+          },
+          {
+            "id": "hindi-1-t3-s2",
+            "code": "1.3.2",
+            "titleEn": "पाठ 6: एक लेख और एक पत्र — भगत सिंह (विद्यार्थी और राजनीति, सुखदेव को पत्र)",
+            "titleHi": "पाठ 6: एक लेख और एक पत्र — भगत सिंह"
+          }
+        ]
+      }
+    ],
+    "2": [
+      {
+        "id": "hindi-2-t1",
+        "code": "2.1",
+        "titleEn": "गद्य पाठ 7–8: ओ सदानीरा (जगदीशचंद्र माथुर) एवं सिपाही की माँ (मोहन राकेश)",
+        "titleHi": "गद्य पाठ 7–8: ओ सदानीरा एवं सिपाही की माँ",
+        "subTopics": [
+          {
+            "id": "hindi-2-t1-s1",
+            "code": "2.1.1",
+            "titleEn": "पाठ 7: ओ सदानीरा — जगदीशचंद्र माथुर (गंडक नदी, चंपारण, गांधीजी)",
+            "titleHi": "पाठ 7: ओ सदानीरा — जगदीशचंद्र माथुर"
+          },
+          {
+            "id": "hindi-2-t1-s2",
+            "code": "2.1.2",
+            "titleEn": "पाठ 8: सिपाही की माँ — मोहन राकेश (बिसनी, मानक, मुन्नी — एकांकी)",
+            "titleHi": "पाठ 8: सिपाही की माँ — मोहन राकेश"
+          }
+        ]
+      },
+      {
+        "id": "hindi-2-t2",
+        "code": "2.2",
+        "titleEn": "गद्य पाठ 9–11: प्रगीत और समाज, जूठन एवं हँसते हुए मेरा अकेलापन",
+        "titleHi": "गद्य पाठ 9–11: प्रगीत और समाज, जूठन एवं हँसते हुए मेरा अकेलापन",
+        "subTopics": [
+          {
+            "id": "hindi-2-t2-s1",
+            "code": "2.2.1",
+            "titleEn": "पाठ 9: प्रगीत और समाज — नामवर सिंह (आलोचनात्मक निबंध)",
+            "titleHi": "पाठ 9: प्रगीत और समाज — नामवर सिंह"
+          },
+          {
+            "id": "hindi-2-t2-s2",
+            "code": "2.2.2",
+            "titleEn": "पाठ 10: जूठन — ओमप्रकाश वाल्मीकि (दलित आत्मकथा)",
+            "titleHi": "पाठ 10: जूठन — ओमप्रकाश वाल्मीकि"
+          },
+          {
+            "id": "hindi-2-t2-s3",
+            "code": "2.2.3",
+            "titleEn": "पाठ 11: हँसते हुए मेरा अकेलापन — मलयज (डायरी साहित्य)",
+            "titleHi": "पाठ 11: हँसते हुए मेरा अकेलापन — मलयज"
+          }
+        ]
+      },
+      {
+        "id": "hindi-2-t3",
+        "code": "2.3",
+        "titleEn": "गद्य पाठ 12–13: तिरिछ (उदय प्रकाश) एवं शिक्षा (जे. कृष्णमूर्ति)",
+        "titleHi": "गद्य पाठ 12–13: तिरिछ एवं शिक्षा",
+        "subTopics": [
+          {
+            "id": "hindi-2-t3-s1",
+            "code": "2.3.1",
+            "titleEn": "पाठ 12: तिरिछ — उदय प्रकाश (प्रतीकात्मक कहानी, पिताजी का चरित्र)",
+            "titleHi": "पाठ 12: तिरिछ — उदय प्रकाश"
+          },
+          {
+            "id": "hindi-2-t3-s2",
+            "code": "2.3.2",
+            "titleEn": "पाठ 13: शिक्षा — जे. कृष्णमूर्ति (संभाषण, भयमुक्त शिक्षा)",
+            "titleHi": "पाठ 13: शिक्षा — जे. कृष्णमूर्ति"
+          }
+        ]
+      }
+    ],
+    "3": [
+      {
+        "id": "hindi-3-t1",
+        "code": "3.1",
+        "titleEn": "पद्य पाठ 1–2: कड़बक (जायसी) एवं पद (सूरदास)",
+        "titleHi": "पद्य पाठ 1–2: कड़बक एवं सूरदास के पद",
+        "subTopics": [
+          {
+            "id": "hindi-3-t1-s1",
+            "code": "3.1.1",
+            "titleEn": "पाठ 1: कड़बक — मलिक मुहम्मद जायसी (पद्मावत प्रेम-दर्शन व गुण की महत्ता)",
+            "titleHi": "पाठ 1: कड़बक — मलिक मुहम्मद जायसी"
+          },
+          {
+            "id": "hindi-3-t1-s2",
+            "code": "3.1.2",
+            "titleEn": "पाठ 2: पद — सूरदास (वात्सल्य रस, बाल-कृष्ण जागरण व भोजन)",
+            "titleHi": "पाठ 2: पद — सूरदास"
+          }
+        ]
+      },
+      {
+        "id": "hindi-3-t2",
+        "code": "3.2",
+        "titleEn": "पद्य पाठ 3–4: पद (तुलसीदास) एवं छप्पय (नाभादास)",
+        "titleHi": "पद्य पाठ 3–4: तुलसीदास के पद एवं छप्पय",
+        "subTopics": [
+          {
+            "id": "hindi-3-t2-s1",
+            "code": "3.2.1",
+            "titleEn": "पाठ 3: पद — तुलसीदास (विनय पत्रिका, राम-सीता भक्ति व दैन्य भाव)",
+            "titleHi": "पाठ 3: पद — तुलसीदास"
+          },
+          {
+            "id": "hindi-3-t2-s2",
+            "code": "3.2.2",
+            "titleEn": "पाठ 4: छप्पय — नाभादास (भक्तमाल: कबीर एवं सूरदास की स्तुति)",
+            "titleHi": "पाठ 4: छप्पय — नाभादास"
+          }
+        ]
+      },
+      {
+        "id": "hindi-3-t3",
+        "code": "3.3",
+        "titleEn": "पद्य पाठ 5–6: कवित्त (भूषण) एवं तुमुल कोलाहल कलह में (जयशंकर प्रसाद)",
+        "titleHi": "पद्य पाठ 5–6: कवित्त (भूषण) एवं तुमुल कोलाहल कलह में",
+        "subTopics": [
+          {
+            "id": "hindi-3-t3-s1",
+            "code": "3.3.1",
+            "titleEn": "पाठ 5: कवित्त — भूषण (वीर रस: शिवाजी एवं छत्रसाल की शौर्य गाथा)",
+            "titleHi": "पाठ 5: कवित्त — भूषण"
+          },
+          {
+            "id": "hindi-3-t3-s2",
+            "code": "3.3.2",
+            "titleEn": "पाठ 6: तुमुल कोलाहल कलह में — जयशंकर प्रसाद (कामायनी श्रद्धा-गीत)",
+            "titleHi": "पाठ 6: तुमुल कोलाहल कलह में — जयशंकर प्रसाद"
+          }
+        ]
+      }
+    ],
+    "4": [
+      {
+        "id": "hindi-4-t1",
+        "code": "4.1",
+        "titleEn": "पद्य पाठ 7–9: पुत्र वियोग, उषा एवं जन-जन का चेहरा एक",
+        "titleHi": "पद्य पाठ 7–9: पुत्र वियोग, उषा एवं जन-जन का चेहरा एक",
+        "subTopics": [
+          {
+            "id": "hindi-4-t1-s1",
+            "code": "4.1.1",
+            "titleEn": "पाठ 7: पुत्र वियोग — सुभद्रा कुमारी चौहान (मातृ शोकगीत)",
+            "titleHi": "पाठ 7: पुत्र वियोग — सुभद्रा कुमारी चौहान"
+          },
+          {
+            "id": "hindi-4-t1-s2",
+            "code": "4.1.2",
+            "titleEn": "पाठ 8: उषा — शमशेर बहादुर सिंह (प्रातःकालीन आकाश बिंब)",
+            "titleHi": "पाठ 8: उषा — शमशेर बहादुर सिंह"
+          },
+          {
+            "id": "hindi-4-t1-s3",
+            "code": "4.1.3",
+            "titleEn": "पाठ 9: जन-जन का चेहरा एक — गजानन माधव मुक्तिबोध (वैश्विक जन-एकता)",
+            "titleHi": "पाठ 9: जन-जन का चेहरा एक — मुक्तिबोध"
+          }
+        ]
+      },
+      {
+        "id": "hindi-4-t2",
+        "code": "4.2",
+        "titleEn": "पद्य पाठ 10–11: अधिनायक (रघुवीर सहाय) एवं प्यारे नन्हे बेटे को (विनोद कुमार शुक्ल)",
+        "titleHi": "पद्य पाठ 10–11: अधिनायक एवं प्यारे नन्हे बेटे को",
+        "subTopics": [
+          {
+            "id": "hindi-4-t2-s1",
+            "code": "4.2.1",
+            "titleEn": "पाठ 10: अधिनायक — रघुवीर सहाय (हरचरना व लोकतांत्रिक व्यंग्य)",
+            "titleHi": "पाठ 10: अधिनायक — रघुवीर सहाय"
+          },
+          {
+            "id": "hindi-4-t2-s2",
+            "code": "4.2.2",
+            "titleEn": "पाठ 11: प्यारे नन्हे बेटे को — विनोद कुमार शुक्ल (लोहा — कर्म व श्रम प्रतीक)",
+            "titleHi": "पाठ 11: प्यारे नन्हे बेटे को — विनोद कुमार शुक्ल"
+          }
+        ]
+      },
+      {
+        "id": "hindi-4-t3",
+        "code": "4.3",
+        "titleEn": "पद्य पाठ 12–13: हार-जीत (अशोक वाजपेयी) एवं गाँव का घर (ज्ञानेंद्रपति)",
+        "titleHi": "पद्य पाठ 12–13: हार-जीत एवं गाँव का घर",
+        "subTopics": [
+          {
+            "id": "hindi-4-t3-s1",
+            "code": "4.3.1",
+            "titleEn": "पाठ 12: हार-जीत — अशोक वाजपेयी (गद्य-कविता, बूढ़ा मशकवाला)",
+            "titleHi": "पाठ 12: हार-जीत — अशोक वाजपेयी"
+          },
+          {
+            "id": "hindi-4-t3-s2",
+            "code": "4.3.2",
+            "titleEn": "पाठ 13: गाँव का घर — ज्ञानेंद्रपति (ग्रामीण संस्कृति एवं बदलते मूल्य)",
+            "titleHi": "पाठ 13: गाँव का घर — ज्ञानेंद्रपति"
+          }
+        ]
+      }
+    ],
+    "5": [
+      {
+        "id": "hindi-5-t1",
+        "code": "5.1",
+        "titleEn": "प्रतिपूर्ति (संपूरक विश्व साहित्य — 3 पाठ)",
+        "titleHi": "प्रतिपूर्ति (3 पाठ)",
+        "subTopics": [
+          {
+            "id": "hindi-5-t1-s1",
+            "code": "5.1.1",
+            "titleEn": "पाठ 1: रस्सी का टुकड़ा — गाइ डी मोपासाँ (होशकोर्न व मेयर)",
+            "titleHi": "पाठ 1: रस्सी का टुकड़ा — गाइ डी मोपासाँ"
+          },
+          {
+            "id": "hindi-5-t1-s2",
+            "code": "5.1.2",
+            "titleEn": "पाठ 2: क्लर्क की मौत — अंतोन चेखव (इवान दिमित्रिच चेर्व्याकोव)",
+            "titleHi": "पाठ 2: क्लर्क की मौत — अंतोन चेखव"
+          },
+          {
+            "id": "hindi-5-t1-s3",
+            "code": "5.1.3",
+            "titleEn": "पाठ 3: पेशगी — हेनरी लोपेज़ (कारमेन व औपनिवेशिक यथार्थ)",
+            "titleHi": "पाठ 3: पेशगी — हेनरी लोपेज़"
+          }
+        ]
+      }
+    ],
+    "6": [
+      {
+        "id": "hindi-6-t1",
+        "code": "6.1",
+        "titleEn": "हिंदी व्याकरण (BSEB 100-अंक नियम)",
+        "titleHi": "हिंदी व्याकरण",
+        "subTopics": [
+          {
+            "id": "hindi-6-t1-s1",
+            "code": "6.1.1",
+            "titleEn": "वर्ण-विचार, संधि, समास, उपसर्ग एवं प्रत्यय",
+            "titleHi": "वर्ण-विचार, संधि, समास, उपसर्ग एवं प्रत्यय"
+          },
+          {
+            "id": "hindi-6-t1-s2",
+            "code": "6.1.2",
+            "titleEn": "संज्ञा, सर्वनाम, विशेषण, क्रिया, कारक, लिंग, वचन एवं काल",
+            "titleHi": "संज्ञा, सर्वनाम, विशेषण, कारक, लिंग, वचन एवं काल"
+          },
+          {
+            "id": "hindi-6-t1-s3",
+            "code": "6.1.3",
+            "titleEn": "विलोम, पर्यायवाची, मुहावरे, वाक्य-शुद्धि एवं अनेक शब्दों के एक शब्द",
+            "titleHi": "विलोम, पर्यायवाची, मुहावरे एवं वाक्य-शुद्धि"
+          }
+        ]
+      },
+      {
+        "id": "hindi-6-t2",
+        "code": "6.2",
+        "titleEn": "रचनात्मक लेखन (निबंध, पत्र, संक्षेपण व व्याख्या)",
+        "titleHi": "रचनात्मक लेखन",
+        "subTopics": [
+          {
+            "id": "hindi-6-t2-s1",
+            "code": "6.2.1",
+            "titleEn": "आवेदन-पत्र, औपचारिक/अनौपचारिक पत्र एवं संक्षेपण (1/3 नियम)",
+            "titleHi": "पत्र-लेखन एवं संक्षेपण (1/3 नियम)"
+          },
+          {
+            "id": "hindi-6-t2-s2",
+            "code": "6.2.2",
+            "titleEn": "VVI बोर्ड निबंध (8 अंक) एवं सप्रसंग व्याख्या (4 अंक)",
+            "titleHi": "VVI निबंध एवं सप्रसंग व्याख्या"
+          }
+        ]
+      }
+    ]
+  },
+  "english": {
+    "1": [
+      {
+        "id": "english-1-t1",
+        "code": "1.1",
+        "titleEn": "Prose Ch 1–2: Indian Civilization and Culture & Bharat is My Home",
+        "titleHi": "गद्य 1–2: Indian Civilization & Bharat is My Home",
+        "subTopics": [
+          {
+            "id": "english-1-t1-s1",
+            "code": "1.1.1",
+            "titleEn": "Ch 1: Indian Civilization and Culture — Mahatma Gandhi",
+            "titleHi": "Ch 1: Indian Civilization and Culture (महात्मा गांधी)"
+          },
+          {
+            "id": "english-1-t1-s2",
+            "code": "1.1.2",
+            "titleEn": "Ch 2: Bharat is My Home — Dr. Zakir Husain",
+            "titleHi": "Ch 2: Bharat is My Home (डॉ. ज़ाकिर हुसैन)"
+          }
+        ]
+      },
+      {
+        "id": "english-1-t2",
+        "code": "1.2",
+        "titleEn": "Prose Ch 3–4: A Pinch of Snuff & I Have a Dream",
+        "titleHi": "गद्य 3–4: A Pinch of Snuff & I Have a Dream",
+        "subTopics": [
+          {
+            "id": "english-1-t2-s1",
+            "code": "1.2.1",
+            "titleEn": "Ch 3: A Pinch of Snuff — Manohar Malgonkar (Nanukaka)",
+            "titleHi": "Ch 3: A Pinch of Snuff (मनोहर मालगांवकर)"
+          },
+          {
+            "id": "english-1-t2-s2",
+            "code": "1.2.2",
+            "titleEn": "Ch 4: I Have a Dream — Martin Luther King, Jr.",
+            "titleHi": "Ch 4: I Have a Dream (मार्टिन लूथर किंग जूनियर)"
+          }
+        ]
+      }
+    ],
+    "2": [
+      {
+        "id": "english-2-t1",
+        "code": "2.1",
+        "titleEn": "Prose Ch 5–6: Ideas That Have Helped Mankind & The Artist",
+        "titleHi": "गद्य 5–6: Ideas That Have Helped Mankind & The Artist",
+        "subTopics": [
+          {
+            "id": "english-2-t1-s1",
+            "code": "2.1.1",
+            "titleEn": "Ch 5: Ideas That Have Helped Mankind — Bertrand Russell",
+            "titleHi": "Ch 5: Ideas That Have Helped Mankind (बर्ट्रेंड रसेल)"
+          },
+          {
+            "id": "english-2-t1-s2",
+            "code": "2.1.2",
+            "titleEn": "Ch 6: The Artist — Shiga Naoya (Seibei & Gourds)",
+            "titleHi": "Ch 6: The Artist (शिगा नाओया — सेइबेई)"
+          }
+        ]
+      },
+      {
+        "id": "english-2-t2",
+        "code": "2.2",
+        "titleEn": "Prose Ch 7–8: A Child is Born & How Free is the Press",
+        "titleHi": "गद्य 7–8: A Child is Born & How Free is the Press",
+        "subTopics": [
+          {
+            "id": "english-2-t2-s1",
+            "code": "2.2.1",
+            "titleEn": "Ch 7: A Child is Born — Germaine Greer",
+            "titleHi": "Ch 7: A Child is Born (जर्मेन ग्रीयर)"
+          },
+          {
+            "id": "english-2-t2-s2",
+            "code": "2.2.2",
+            "titleEn": "Ch 8: How Free is the Press — Dorothy L. Sayers",
+            "titleHi": "Ch 8: How Free is the Press (डोरोथी एल. सेयर्स)"
+          }
+        ]
+      }
+    ],
+    "3": [
+      {
+        "id": "english-3-t1",
+        "code": "3.1",
+        "titleEn": "Prose Ch 9–11: The Earth, India Through a Traveller’s Eyes & A Marriage Proposal",
+        "titleHi": "गद्य 9–11: The Earth, India Through a Traveller’s Eyes & A Marriage Proposal",
+        "subTopics": [
+          {
+            "id": "english-3-t1-s1",
+            "code": "3.1.1",
+            "titleEn": "Ch 9: The Earth — H.E. Bates (Johnson, Benjy & Florence)",
+            "titleHi": "Ch 9: The Earth (एच.ई. बेट्स — बेंजी)"
+          },
+          {
+            "id": "english-3-t1-s2",
+            "code": "3.1.2",
+            "titleEn": "Ch 10: India Through a Traveller’s Eyes — Pearl S. Buck",
+            "titleHi": "Ch 10: India Through a Traveller’s Eyes (पर्ल एस. बक)"
+          },
+          {
+            "id": "english-3-t1-s3",
+            "code": "3.1.3",
+            "titleEn": "Ch 11: A Marriage Proposal — Anton Chekhov (Lomov, Natalia, Chubukov)",
+            "titleHi": "Ch 11: A Marriage Proposal (अंतोन चेखव)"
+          }
+        ]
+      }
+    ],
+    "4": [
+      {
+        "id": "english-4-t1",
+        "code": "4.1",
+        "titleEn": "Poetry 1–3: Sweetest Love, Song of Myself & Now the Leaves are Falling Fast",
+        "titleHi": "पद्य 1–3: Sweetest Love, Song of Myself & Now the Leaves",
+        "subTopics": [
+          {
+            "id": "english-4-t1-s1",
+            "code": "4.1.1",
+            "titleEn": "Poem 1: Sweetest Love, I Do Not Goe — John Donne",
+            "titleHi": "Poem 1: Sweetest Love, I Do Not Goe (जॉन डन)"
+          },
+          {
+            "id": "english-4-t1-s2",
+            "code": "4.1.2",
+            "titleEn": "Poem 2: Song of Myself — Walt Whitman",
+            "titleHi": "Poem 2: Song of Myself (वॉल्ट व्हिटमैन)"
+          },
+          {
+            "id": "english-4-t1-s3",
+            "code": "4.1.3",
+            "titleEn": "Poem 3: Now the Leaves are Falling Fast — W.H. Auden",
+            "titleHi": "Poem 3: Now the Leaves are Falling Fast (डब्ल्यू.एच. ऑडेन)"
+          }
+        ]
+      },
+      {
+        "id": "english-4-t2",
+        "code": "4.2",
+        "titleEn": "Poetry 4–5: Ode to Autumn & An Epitaph",
+        "titleHi": "पद्य 4–5: Ode to Autumn & An Epitaph",
+        "subTopics": [
+          {
+            "id": "english-4-t2-s1",
+            "code": "4.2.1",
+            "titleEn": "Poem 4: Ode to Autumn — John Keats",
+            "titleHi": "Poem 4: Ode to Autumn (जॉन कीट्स)"
+          },
+          {
+            "id": "english-4-t2-s2",
+            "code": "4.2.2",
+            "titleEn": "Poem 5: An Epitaph — Walter de la Mare",
+            "titleHi": "Poem 5: An Epitaph (वॉल्टर डी ला मेयर)"
+          }
+        ]
+      }
+    ],
+    "5": [
+      {
+        "id": "english-5-t1",
+        "code": "5.1",
+        "titleEn": "Poetry 6–8: The Soldier, Macavity & Fire-Hymn",
+        "titleHi": "पद्य 6–8: The Soldier, Macavity & Fire-Hymn",
+        "subTopics": [
+          {
+            "id": "english-5-t1-s1",
+            "code": "5.1.1",
+            "titleEn": "Poem 6: The Soldier — Rupert Brooke",
+            "titleHi": "Poem 6: The Soldier (रूपर्ट ब्रुक)"
+          },
+          {
+            "id": "english-5-t1-s2",
+            "code": "5.1.2",
+            "titleEn": "Poem 7: Macavity: The Mystery Cat — T.S. Eliot",
+            "titleHi": "Poem 7: Macavity: The Mystery Cat (टी.एस. इलियट)"
+          },
+          {
+            "id": "english-5-t1-s3",
+            "code": "5.1.3",
+            "titleEn": "Poem 8: Fire-Hymn — Keki N. Daruwalla",
+            "titleHi": "Poem 8: Fire-Hymn (केकी एन. दारूवाला)"
+          }
+        ]
+      },
+      {
+        "id": "english-5-t2",
+        "code": "5.2",
+        "titleEn": "Poetry 9–10: Snake & My Grandmother’s House",
+        "titleHi": "पद्य 9–10: Snake & My Grandmother’s House",
+        "subTopics": [
+          {
+            "id": "english-5-t2-s1",
+            "code": "5.2.1",
+            "titleEn": "Poem 9: Snake — D.H. Lawrence",
+            "titleHi": "Poem 9: Snake (डी.एच. लॉरेंस)"
+          },
+          {
+            "id": "english-5-t2-s2",
+            "code": "5.2.2",
+            "titleEn": "Poem 10: My Grandmother’s House — Kamala Das",
+            "titleHi": "Poem 10: My Grandmother’s House (कमला दास)"
+          }
+        ]
+      }
+    ],
+    "6": [
+      {
+        "id": "english-6-t1",
+        "code": "6.1",
+        "titleEn": "Story of English (BSEB Official Textbook)",
+        "titleHi": "Story of English (अंग्रेजी का इतिहास)",
+        "subTopics": [
+          {
+            "id": "english-6-t1-s1",
+            "code": "6.1.1",
+            "titleEn": "Old English, Middle English, Modern English & English as a World Language",
+            "titleHi": "प्राचीन, मध्य व आधुनिक अंग्रेजी एवं विश्व भाषा के रूप में अंग्रेजी"
+          },
+          {
+            "id": "english-6-t1-s2",
+            "code": "6.1.2",
+            "titleEn": "Story of English Drama, Novel & Major Indian English Writers",
+            "titleHi": "अंग्रेजी नाटक, उपन्यास एवं प्रमुख भारतीय लेखक"
+          }
+        ]
+      },
+      {
+        "id": "english-6-t2",
+        "code": "6.2",
+        "titleEn": "Board English Grammar & Writing Skills",
+        "titleHi": "संपूर्ण बोर्ड व्याकरण एवं लेखन",
+        "subTopics": [
+          {
+            "id": "english-6-t2-s1",
+            "code": "6.2.1",
+            "titleEn": "Time & Tense, Active-Passive Voice & Direct-Indirect Narration",
+            "titleHi": "काल (Tense), वाच्य (Voice) एवं कथन (Narration)"
+          },
+          {
+            "id": "english-6-t2-s2",
+            "code": "6.2.2",
+            "titleEn": "Prepositions, Articles, Modals, Subject-Verb Agreement, Synthesis & Spelling",
+            "titleHi": "प्रीपोज़िशन, आर्टिकल्स, मॉडल्स एवं वाक्य संयोजन"
+          },
+          {
+            "id": "english-6-t2-s3",
+            "code": "6.2.3",
+            "titleEn": "Essays (8M), Letter/Application (5M), Precis, Comprehension & Translation",
+            "titleHi": "निबंध, पत्र/आवेदन, संक्षेपण, गद्यांश एवं अनुवाद"
+          }
+        ]
+      }
+    ]
+  },
+  "urdu": {
+    "1": [
+      {
+        "id": "urdu-1-t1",
+        "code": "1.1",
+        "titleEn": "Prose Ch 1–3: Nazir Ahmad ki Kahani, Mitti ka Tel & Baaz Purane Lafzon ki Nayi Tahqeeq",
+        "titleHi": "حصہ نثر ۱ تا ۳: نذیر احمد کی کہانی، مٹی کا تیل اور بعض پرانے لفظوں کی نئی تحقیق",
+        "subTopics": [
+          {
+            "id": "urdu-1-t1-s1",
+            "code": "1.1.1",
+            "titleEn": "Ch 1: Nazir Ahmad ki Kahani (Khaka) — Mirza Farhatullah Baig",
+            "titleHi": "سبق ۱: نذیر احمد کی کہانی — مرزا فرحت اللہ بیگ"
+          },
+          {
+            "id": "urdu-1-t1-s2",
+            "code": "1.1.2",
+            "titleEn": "Ch 2: Mitti ka Tel (Mazmoon) — Khawaja Hasan Nizami",
+            "titleHi": "سبق ۲: مٹی کا تیل — خواجہ حسن نظامی"
+          },
+          {
+            "id": "urdu-1-t1-s3",
+            "code": "1.1.3",
+            "titleEn": "Ch 3: Baaz Purane Lafzon ki Nayi Tahqeeq — Syed Sulaiman Nadvi",
+            "titleHi": "سبق ۳: بعض پرانے لفظوں کی نئی تحقیق — سید سلیمان ندوی"
+          }
+        ]
+      }
+    ],
+    "2": [
+      {
+        "id": "urdu-2-t1",
+        "code": "2.1",
+        "titleEn": "Prose Ch 4–6: Inshaiya Kya Hai, Hijrat & Bagh-o-Bahar",
+        "titleHi": "حصہ نثر ۴ تا ۶: انشائیہ کیا ہے، ہجرت اور باغ و بہار",
+        "subTopics": [
+          {
+            "id": "urdu-2-t1-s1",
+            "code": "2.1.1",
+            "titleEn": "Ch 4: Inshaiya Kya Hai — Wazir Agha",
+            "titleHi": "سبق ۴: انشائیہ کیا ہے — وزیر آغا"
+          },
+          {
+            "id": "urdu-2-t1-s2",
+            "code": "2.1.2",
+            "titleEn": "Ch 5: Hijrat (Inshaiya) — Ahmad Jamal Pasha",
+            "titleHi": "سبق ۵: ہجرت — احمد جمال پاشا"
+          },
+          {
+            "id": "urdu-2-t1-s3",
+            "code": "2.1.3",
+            "titleEn": "Ch 6: Bagh-o-Bahar (Dastan) — Mir Amman Dehlavi",
+            "titleHi": "سبق ۶: باغ و بہار — میر امن دہلوی"
+          }
+        ]
+      }
+    ],
+    "3": [
+      {
+        "id": "urdu-3-t1",
+        "code": "3.1",
+        "titleEn": "Afsana (Short Stories): Toba Tek Singh, Promise, Bhoole Bisre Geet & Ibrahim Saqqa",
+        "titleHi": "حصہ افسانہ: ٹوبہ ٹیک سنگھ، پرومس، بھولے بسرے گیت اور ابراہیم سقا",
+        "subTopics": [
+          {
+            "id": "urdu-3-t1-s1",
+            "code": "3.1.1",
+            "titleEn": "Afsana 1: Toba Tek Singh — Saadat Hasan Manto",
+            "titleHi": "افسانہ ۱: ٹوبہ ٹیک سنگھ — سعادت حسن منٹو"
+          },
+          {
+            "id": "urdu-3-t1-s2",
+            "code": "3.1.2",
+            "titleEn": "Afsana 2: Promise — Jilani Bano",
+            "titleHi": "افسانہ ۲: پرومس — جیلانی بانو"
+          },
+          {
+            "id": "urdu-3-t1-s3",
+            "code": "3.1.3",
+            "titleEn": "Afsana 3: Bhoole Bisre Geet (Shafi Javed) & Afsana 4: Ibrahim Saqqa (Salam Bin Razzaq)",
+            "titleHi": "افسانہ ۳ و ۴: بھولے بسرے گیت (شفیع جاوید) اور ابراہیم سقا (سلام بن رزاق)"
+          }
+        ]
+      }
+    ],
+    "4": [
+      {
+        "id": "urdu-4-t1",
+        "code": "4.1",
+        "titleEn": "Hissa Nazm: Guftagu, Mera Safar, Kheti, Barq-e-Kaleesa & Mutashair",
+        "titleHi": "حصہ نظم: گفتگو، میرا سفر، کھیتی، برقِ کلیسا اور متشاعر",
+        "subTopics": [
+          {
+            "id": "urdu-4-t1-s1",
+            "code": "4.1.1",
+            "titleEn": "Guftagu & Mera Safar — Ali Sardar Jafri",
+            "titleHi": "نظم ۱ و ۲: گفتگو اور میرا سفر — علی سردار جعفری"
+          },
+          {
+            "id": "urdu-4-t1-s2",
+            "code": "4.1.2",
+            "titleEn": "Kheti — Ameeq Hanfi",
+            "titleHi": "نظم ۳: کھیتی — عمیق حنفی"
+          },
+          {
+            "id": "urdu-4-t1-s3",
+            "code": "4.1.3",
+            "titleEn": "Barq-e-Kaleesa (Akbar Allahabadi) & Mutashair (Zafar Kamali)",
+            "titleHi": "نظم ۴ و ۵: برقِ کلیسا (اکبر الہ آبادی) اور متشاعر (ظفر کمالی)"
+          }
+        ]
+      }
+    ],
+    "5": [
+      {
+        "id": "urdu-5-t1",
+        "code": "5.1",
+        "titleEn": "Hissa Ghazal & Marsiya: Ghalib, Yagana Changezi, Khalil-ur-Rahman Azmi & Ata Kakwi",
+        "titleHi": "حصہ غزل اور مرثیہ: غالب، یگانہ، خلیل الرحمٰن اعظمی اور عطا کاکوی",
+        "subTopics": [
+          {
+            "id": "urdu-5-t1-s1",
+            "code": "5.1.1",
+            "titleEn": "Ghazals — Mirza Ghalib & Yagana Changezi",
+            "titleHi": "غزلیات — مرزا غالب اور یگانہ چنگیزی"
+          },
+          {
+            "id": "urdu-5-t1-s2",
+            "code": "5.1.2",
+            "titleEn": "Ghazal — Khalil-ur-Rahman Azmi & Qita-e-Tarikh/Marsiya (Gham-e-Arshad) — Ata Kakwi",
+            "titleHi": "خلیل الرحمٰن اعظمی کی غزل اور مرثیہ غمِ ارشد (عطا کاکوی)"
+          }
+        ]
+      }
+    ],
+    "6": [
+      {
+        "id": "urdu-6-t1",
+        "code": "6.1",
+        "titleEn": "Urdu Qawaid (Grammar)",
+        "titleHi": "اردو قواعد (گرامر)",
+        "subTopics": [
+          {
+            "id": "urdu-6-t1-s1",
+            "code": "6.1.1",
+            "titleEn": "Ism (Marfa/Nakira), Zameer, Sifat, Fail & Zamane (Mazi, Haal, Mustaqbil)",
+            "titleHi": "اسم، ضمیر، صفت، فعل اور زمانے"
+          },
+          {
+            "id": "urdu-6-t1-s2",
+            "code": "6.1.2",
+            "titleEn": "Wahid-Jama, Tazkeer-o-Tanees, Azdad, Mutaradif, Sabiqe-Lahiqe & Muhaware",
+            "titleHi": "واحد جمع، تذکیر و تانیث، اضداد، سابقے لاحقے اور محاورے"
+          }
+        ]
+      },
+      {
+        "id": "urdu-6-t2",
+        "code": "6.2",
+        "titleEn": "Insha Pardazi (Composition)",
+        "titleHi": "انشاء پردازی (مضمون، درخواست، خطوط اور تلخیص)",
+        "subTopics": [
+          {
+            "id": "urdu-6-t2-s1",
+            "code": "6.2.1",
+            "titleEn": "Mazmoon Nigari (8M Essays), Darkhwast (Applications) & Khutoot (Letters)",
+            "titleHi": "مضمون نگاری، درخواست اور خطوط نویسی"
+          },
+          {
+            "id": "urdu-6-t2-s2",
+            "code": "6.2.2",
+            "titleEn": "Talkhees Nigari (Precis) & Ashar / Ibarat ki Tashreeh",
+            "titleHi": "تلخیص نگاری اور اشعار و عبارت کی تشریح"
+          }
+        ]
+      }
+    ]
+  }
+}

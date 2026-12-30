@@ -51,7 +51,8 @@ const ADMIN_PASSWORD = 'AbhyasOs.CrossPlatform.2027!Admin'; // >= 10 chars
 const STUDENT_PASSWORD = 'CrossPlatformStudent.2027!'; // >= 10 chars
 
 // i18n / RTL assets checked statically (no server needed).
-const STATE_HELPERS_JS = path.join(PUBLIC_DIR, 'assets', 'js', 'admin', '01-state-helpers.js');
+const I18N_JS = path.join(PUBLIC_DIR, 'assets', 'js', 'admin', '01b-i18n.js');
+const STATE_CACHE_JS = path.join(PUBLIC_DIR, 'assets', 'js', 'admin', '01c-state-network-cache.js');
 const ADMIN_CSS = path.join(PUBLIC_DIR, 'assets', 'css', 'admin.css');
 
 let phpServer = null;
@@ -203,7 +204,8 @@ function assertErrorEnvelope(label, res, expectedStatus) {
 // ============================================================================
 
 async function i18nRtlFlow() {
-  const js = fs.readFileSync(STATE_HELPERS_JS, 'utf8');
+  const js = fs.readFileSync(I18N_JS, 'utf8');
+  const stateJs = fs.readFileSync(STATE_CACHE_JS, 'utf8');
   const css = fs.readFileSync(ADMIN_CSS, 'utf8');
 
   // ADMIN_I18N.hi and ADMIN_I18N.ur objects exist with representative keys.
@@ -230,7 +232,7 @@ async function i18nRtlFlow() {
   }
 
   // t() function present.
-  ok('i18n: t() function present', /function t\(key\)/.test(js));
+  ok('i18n: t() function present', /function t\(key\)/.test(stateJs));
 
   // RTL: [dir="rtl"] rule exists.
   ok('RTL: [dir="rtl"] CSS rule present', /\[dir="rtl"\]/.test(css));

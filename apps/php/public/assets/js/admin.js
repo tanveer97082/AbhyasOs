@@ -2,7 +2,7 @@
 (() => {
   'use strict';
 
-// === admin/01-state-helpers.js ===
+// === admin/01a-constants.js ===
 const SECTION_TITLES = {
   dashboard: 'Dashboard',
   search: 'Content Search',
@@ -160,6 +160,7 @@ const SECTION_TITLES_UR = {
   search_user: 'صارف',
 };
 
+// === admin/01b-i18n.js ===
 const ADMIN_I18N = {
   en: {
     groups: { Overview: 'Overview', Content: 'Content', Community: 'Community', System: 'System' },
@@ -1915,6 +1916,7 @@ const ADMIN_I18N = {
   },
 };
 
+// === admin/01c-state-network-cache.js ===
 // In-memory state (login persists via HttpOnly PHP session cookie; zero tokens in web storage)
 let authToken = null;
 let csrfToken = document.querySelector('meta[name="csrf-token"]')?.getAttribute('content') || null;
@@ -2213,6 +2215,7 @@ let lastFocusedEl = null;
 let modalTrapHandler = null;
 let fieldErrorUid = 0;
 
+// === admin/01d-dom-ui-modals.js ===
 // ---- Safe DOM Helpers ----
 function esc(str) {
   return String(str == null ? '' : str)
@@ -2598,6 +2601,7 @@ function setMobileDrawer(open) {
   }
 }
 
+// === admin/01e-api-catalog-boot.js ===
 // ---- API Wrapper (Persistent PHP Session Cookie + CSRF + 15s Timeout) ----
 async function api(path, opts = {}) {
   const method = (opts.method || 'GET').toUpperCase();

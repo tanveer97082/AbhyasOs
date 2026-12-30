@@ -70,7 +70,7 @@ object GitHubUpdater {
         "raw.githubusercontent.com"
     )
 
-    private fun isAllowedGitHubUrl(rawUrl: String): Boolean {
+    internal fun isAllowedGitHubUrl(rawUrl: String): Boolean {
         return try {
             val u = URL(rawUrl)
             if (!u.protocol.equals("https", ignoreCase = true)) return false

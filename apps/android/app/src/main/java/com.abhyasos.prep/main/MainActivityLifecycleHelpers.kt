@@ -7,6 +7,8 @@ import android.content.Intent
 import android.content.pm.PackageManager
 import android.net.Uri
 import android.os.Build
+import android.os.SystemClock
+import android.provider.Settings
 import android.util.Log
 import android.view.ViewGroup
 import android.widget.Toast
@@ -301,4 +303,119 @@ internal fun MainActivity.requestNotificationPermissionIfNeeded() {
     if (prefs.getBoolean("notif_perm_requested", false)) return
     prefs.edit().putBoolean("notif_perm_requested", true).apply()
     ActivityCompat.requestPermissions(this, arrayOf(perm), 7402)
+}
+
+internal fun MainActivity.handleImagePickerResult(uri: Uri?) {
+    val slotId = pendingDiagramSlotId ?: return
+    pendingDiagramSlotId = null
+    if (uri != null) {
+        injectPickedImageIntoWebView(slotId, uri)
+    }
+}
+
+internal fun MainActivity.handleOcrCameraResult(success: Boolean) {
+    val photoUri = pendingOcrPhotoUri
+    pendingOcrPhotoUri = null
+    if (success && photoUri != null) {
+        runSelectedOcrOnUri(photoUri)
+    }
+}
+
+internal fun MainActivity.handleCameraPermissionResult(granted: Boolean) {
+    if (granted) {
+        launchCameraOcrCapture()
+    } else {
+        Toast.makeText(
+            this,
+            "Camera permission denied — choose an image or scan screen instead.",
+            Toast.LENGTH_SHORT
+        ).show()
+        ocrGalleryPickerLauncher.launch("image/*")
+    }
+}
+
+internal fun MainActivity.handleAudioPermissionResult(granted: Boolean) {
+    val cbId = pendingVoiceCallbackId
+    val lang = pendingVoiceLangCode
+    pendingVoiceCallbackId = ""
+    if (granted && cbId.isNotBlank()) {
+        launchNativeSpeechRecognizer(cbId, lang)
+    } else if (cbId.isNotBlank()) {
+        broadcastJsEvent(
+            "if (window.onNativeVoiceDictationState) window.onNativeVoiceDictationState(${JSONObject.quote(cbId)}, 'error', 'Microphone permission denied');"
+        )
+        Toast.makeText(this, "Microphone permission is required for voice dictation.", Toast.LENGTH_SHORT).show()
+    }
+}
+
+internal fun MainActivity.handleOverlayPermissionResult() {
+    if (Settings.canDrawOverlays(this)) {
+        AppPreferences.setFloatingAiBubbleEnabled(this, true)
+        FloatingAiTutorService.start(this, pendingFloatingTutorText)
+        pendingFloatingTutorText = ""
+        pushNativeStateToWebViews()
+        Toast.makeText(this, "🤖 System Floating AI Tutor active!", Toast.LENGTH_SHORT).show()
+    } else {
+        AppPreferences.setFloatingAiBubbleEnabled(this, false)
+        pushNativeStateToWebViews()
+    }
+}
+
+internal fun MainActivity.handleUnknownSourcesResult() {
+    runUiSafely("Complete APK installation") {
+        val apkFile = pendingInstallApkFile
+        if (apkFile != null && apkFile.exists()) {
+            when (val res = GitHubUpdater.installApk(this, apkFile)) {
+                ApkInstallResult.InstallerLaunched -> {
+                    pendingInstallApkFile = null
+                }
+                is ApkInstallResult.NeedsUnknownSourcesPermission -> {
+                    Toast.makeText(
+                        this,
+                        "Please allow 'Install unknown apps' for AbhyasOS to finish updating.",
+                        Toast.LENGTH_LONG
+                    ).show()
+                }
+                is ApkInstallResult.Error -> {
+                    Toast.makeText(this, res.message, Toast.LENGTH_LONG).show()
+                }
+            }
+        }
+    }
+}
+
+internal fun MainActivity.handleMainNewIntent(intent: Intent) {
+    if (intent.action == MainActivity.ACTION_TRIGGER_TUTOR_OCR) {
+        showOcrSourcePicker(callbackId = "floating_tutor")
+    }
+    if (intent.action == MainActivity.ACTION_SELECT_SCREEN_AREA) {
+        binding.root.post { showScreenAreaCropOverlay() }
+    }
+    if (intent.getBooleanExtra("open_notices_drawer", false)) {
+        intent.removeExtra("open_notices_drawer")
+        binding.root.post { showOfficialBsebNoticesDrawer() }
+    }
+}
+
+internal fun MainActivity.notifyExamFocusLostIfActive(reason: String) {
+    if (!isExamModeActive || suppressExamFocusViolationForPicker || isChangingConfigurations) return
+    val now = SystemClock.elapsedRealtime()
+    if (now - lastExamFocusLostMs < 500L) return
+    lastExamFocusLostMs = now
+    val safeReason = reason.ifBlank { "app_switched" }
+    broadcastJsEvent(
+        "if (typeof window.onNativeExamFocusLost === 'function') window.onNativeExamFocusLost(${JSONObject.quote(safeReason)});"
+    )
+    val payload = JSONObject().apply { put("reason", safeReason) }.toString()
+    dispatchNativeBridgeEvent("EXAM_FOCUS_LOST", payload)
+}
+
+internal fun MainActivity.logRedactedWebError(message: String?, stackTrace: String?) {
+    val safeMsg = CrashLog.redactSensitiveText(message.orEmpty().take(500))
+    if (BuildConfig.DEBUG) {
+        val safeStack = CrashLog.redactSensitiveText(stackTrace.orEmpty().take(4000))
+        Log.e("ExamPortal", "$safeMsg\n$safeStack")
+    } else {
+        Log.e("ExamPortal", safeMsg)
+    }
 }

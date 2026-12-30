@@ -4,21 +4,37 @@ on:
   push:
     branches: [main]
     paths:
-      - dashboard-original/**
-      - dashboard-demo.html
-      - demo-wizard.html
+      - "dashboard-original/**"
+      - "dashboard-demo.html"
+      - "demo-wizard.html"
+      - ".github/workflows/deploy-website.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
 
 jobs:
   deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
-    permissions:
-      contents: read
-      pages: write
-      id-token: write
-
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+
+      - name: Prepare site directory
+        run: |
+          mkdir -p _site
+          cp -r dashboard-original/* _site/
+          cp -f dashboard-demo.html _site/dashboard-demo.html
+          cp -f demo-wizard.html _site/demo-wizard.html
 
       - name: Setup Pages
         uses: actions/configure-pages@v5
@@ -26,12 +42,8 @@ jobs:
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: |
-            dashboard-original/
-            dashboard-demo.html
-            demo-wizard.html
+          path: _site
 
       - name: Deploy to GitHub Pages
-        action: upload-pages/action@3
-        with:
-          github_token: ${{ secrets.GITHUB_TOKEN }}
+        id: deployment
+        uses: actions/deploy-pages@v4

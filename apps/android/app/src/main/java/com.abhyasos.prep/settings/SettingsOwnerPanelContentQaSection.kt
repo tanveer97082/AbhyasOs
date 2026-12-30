@@ -202,7 +202,7 @@ internal fun SettingsActivity.addOwnerPanelReviewWorkflowSection(
     val hostActivity = this
 
     // 8. 🔄 Review Workflow (Phase 7.2) — chapter reviewer, comments, change summary, scheduling
-    addOwnerPanelSectionTitle(root, "8. 🔄 Review Workflow (Chapter, dp)")
+    addOwnerPanelSectionTitle(root, "8. 🔄 Review Workflow (Chapter)", dp)
     val tvRwHint = android.widget.TextView(this).apply {
         text = "Assign reviewers, add review comments, transition chapter status (draft → in-review → approved → published), " +
                "schedule publish, or unpublish via the PHP backend."

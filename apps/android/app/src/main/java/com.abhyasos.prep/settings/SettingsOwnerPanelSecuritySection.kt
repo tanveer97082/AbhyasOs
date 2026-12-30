@@ -18,7 +18,7 @@ internal fun SettingsActivity.addOwnerPanelSecurityReadinessSection(
     val hostActivity = this
 
     // 13. 🔐 Security & Incident Readiness (Phase 9.4)
-    addOwnerPanelSectionTitle(root, "13. 🔐 Security & Incident Readiness (Phase 9.4, dp)")
+    addOwnerPanelSectionTitle(root, "13. 🔐 Security & Incident Readiness (Phase 9.4)", dp)
     val tvP94Hint = android.widget.TextView(this).apply {
         text = "Secret rotation, secure headers / cookie settings, incident checklist, credential revocation, " +
                "and evidence-preserving audit retention — PHP backend (/api/admin/security/*). Mutations require " +

@@ -18,7 +18,7 @@ internal fun SettingsActivity.addOwnerPanelPrivacyOperationsSection(
     val hostActivity = this
 
     // 12. 🔒 Privacy Operations (Phase 9.3)
-    addOwnerPanelSectionTitle(root, "12. 🔒 Privacy Operations (Phase 9.3, dp)")
+    addOwnerPanelSectionTitle(root, "12. 🔒 Privacy Operations (Phase 9.3)", dp)
     val tvP93Hint = android.widget.TextView(this).apply {
         text = "Data inventory, DSAR requests (export / correction / deletion / restrict), consent/preferences, " +
                "and sensitive-data access audit. Endpoints: /api/admin/privacy/* (PHP). Mutations require re-auth " +
@@ -158,7 +158,7 @@ internal fun SettingsActivity.addOwnerPanelPrivacyOperationsSection(
     }
 
     // ---------- 12.2 DSAR requests ----------
-    addOwnerPanelSectionTitle(root, "12.2 📨 DSAR Requests (Export / Correction / Deletion / Restrict, dp)")
+    addOwnerPanelSectionTitle(root, "12.2 📨 DSAR Requests (Export / Correction / Deletion / Restrict)", dp)
     val tvDsarHint = android.widget.TextView(this).apply {
         text = "List and resolve data-subject access requests (GET/POST /api/admin/privacy/requests, resolve via POST /api/admin/privacy/requests/{id}/resolve)."
         textSize = 12.5f

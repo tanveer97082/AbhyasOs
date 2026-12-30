@@ -14,7 +14,7 @@ internal fun SettingsActivity.addOwnerPanelStaffAccountProtectionSection(
     val hostActivity = this
 
     // 10. 🔐 Staff Account Protection (Phase 9.1) — MFA, sessions, login alerts, idle timeout
-    addOwnerPanelSectionTitle(root, "10. 🔐 Staff Account Protection (Phase 9.1, dp)")
+    addOwnerPanelSectionTitle(root, "10. 🔐 Staff Account Protection (Phase 9.1)", dp)
     val tvSecHint = android.widget.TextView(this).apply {
         text = "Manage your own staff account security: two-factor (TOTP), active sessions/devices, " +
                "login alerts, idle timeout, and re-authentication before high-impact actions."
@@ -311,7 +311,7 @@ internal fun SettingsActivity.addOwnerPanelAccessReviewsSection(
     val hostActivity = this
 
     // 11. Access Reviews (Phase 9.2)
-    addOwnerPanelSectionTitle(root, "11. 🔐 Access Reviews (Phase 9.2, dp)")
+    addOwnerPanelSectionTitle(root, "11. 🔐 Access Reviews (Phase 9.2)", dp)
     val acc92Hint = android.widget.TextView(this).apply {
         text = "Least-privilege presets, temporary access expiry, and periodic access review cycles (PHP admin backend)."
         textSize = 12.5f

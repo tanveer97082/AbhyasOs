@@ -29,7 +29,7 @@ body.theme-abhyas-light {
   --text-primary: #0f172a;
   --text-secondary: #475569;
   --border-subtle: #e2e8f0;
-  --accent-primary: #059669;
+  --accent-primary: #047857;
   --accent-secondary: #0891b2;
   --accent-spark: #0891b2;
   --badge-bg: #ecfdf5;
@@ -46,9 +46,9 @@ body.theme-abhyas-light {
   --muted: #475569;
   --border: #e2e8f0;
   --border-strong: #cbd5e1;
-  --brand: #059669;
-  --brand-hover: #047857;
-  --brand-dark: #047857;
+  --brand: #047857;
+  --brand-hover: #065f46;
+  --brand-dark: #065f46;
   --brand-ink: #ffffff;
   --brand-soft: #ecfdf5;
   --topbar-bg: #ffffff;
@@ -56,9 +56,9 @@ body.theme-abhyas-light {
   --topbar-border: #e2e8f0;
   --topbar-chip-bg: #f1f5f9;
   --topbar-chip-border: #cbd5e1;
-  --ok: #059669;
+  --ok: #047857;
   --ok-soft: #ecfdf5;
-  --ok-ink: #047857;
+  --ok-ink: #065f46;
   --warn: #b45309;
   --warn-soft: #fef3c7;
   --warn-ink: #b45309;

@@ -1504,7 +1504,7 @@
                   if (window.AbhyasApp && typeof window.AbhyasApp.openSubjectiveView === 'function') {
                     window.AbhyasApp.openSubjectiveView(detail);
                   } else {
-                    setStatus('papersStatus', `${p.title} — ${detail.hasFullQuestions ? 'Full pack ready' : 'Blueprint metadata loaded (' + (p.patternLabel || '') + ')'}`, 'ok');
+                    setStatus('papersStatus', isHi ? `${p.title} — ${detail.hasFullQuestions ? 'पूर्ण पेपर सेट तैयार' : 'ब्लूप्रिंट लोड हो गया (' + (p.patternLabel || '') + ')'}` : `${p.title} — ${detail.hasFullQuestions ? 'Full pack ready' : 'Blueprint metadata loaded (' + (p.patternLabel || '') + ')'}`, 'ok');
                   }
                   const subjSel = document.getElementById('cbtSubject');
                   if (subjSel && p.subjectId) {

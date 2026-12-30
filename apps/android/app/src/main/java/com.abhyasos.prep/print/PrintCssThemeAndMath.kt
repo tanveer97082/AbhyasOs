@@ -127,9 +127,11 @@ internal object PrintCssThemeAndMath {
               }
               .tm-prog-track { height: 6px; border-radius: 999px; background: #e2e8f0; overflow: hidden; margin-bottom: 9px; }
               .tm-prog-fill { height: 100%; background: linear-gradient(90deg, #0f4c5c, #14b8a6); border-radius: 999px; transition: width 0.25s ease; }
-              .tm-pills { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 2px; }
+              .tm-pills { display: flex; gap: 6px; overflow-x: auto; padding: 0 22px 2px 0; scrollbar-width: none; scroll-snap-type: x proximity; -webkit-mask-image: linear-gradient(to right, #000 0%, #000 calc(100% - 22px), transparent 100%); mask-image: linear-gradient(to right, #000 0%, #000 calc(100% - 22px), transparent 100%); }
+              .tm-pills::-webkit-scrollbar { display: none; }
               .tm-pill {
-                flex-shrink: 0; border: 1px solid #cbd5e1; background: #f8fafc; color: #334155;
+                flex-shrink: 0; max-width: 215px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; scroll-snap-align: start;
+                border: 1px solid #cbd5e1; background: #f8fafc; color: #334155;
                 border-radius: 999px; padding: 5px 10px; font-size: 11.5px; font-weight: 700; cursor: pointer;
               }
               .tm-pill.active { background: #0f4c5c; border-color: #0f4c5c; color: #ffffff; font-weight: 800; }

@@ -20,7 +20,7 @@ internal fun SettingsActivity.applyMediumLocalization() {
     val classLabel = if (isEn) scope.displayLabelEn else scope.displayLabelHi
     val activeCount = scope.activeSubjects.size
 
-    binding.tvSettingsTopTitle.text = if (isEn) "Settings" else "सेटिंग्स (Settings)"
+    binding.tvSettingsTopTitle.text = if (isEn) "Settings" else "सेटिंग्स"
 
     // Section headers
     binding.tvCatAppearance.text = if (isEn) "APPEARANCE" else "थीम और दिखावट"

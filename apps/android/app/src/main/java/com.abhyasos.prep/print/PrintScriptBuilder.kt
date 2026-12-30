@@ -833,7 +833,7 @@ internal object PrintScriptBuilder {
                     html += '<div class="tm-pills">';
                     initialTopics.forEach(function(tp, ti) {
                       var cls = 'tm-pill' + (ti === state.activeIdx ? ' active' : '') + (state.passed[ti] ? ' passed' : '');
-                      html += '<button type="button" class="' + cls + '" data-tm-idx="' + ti + '">' + (state.passed[ti] ? '✓ ' : (ti + 1) + '. ') + tp.title.slice(0, 22) + '</button>';
+                      html += '<button type="button" class="' + cls + '" data-tm-idx="' + ti + '" title="' + String(tp.title || '').replace(/"/g, '&quot;') + '">' + (state.passed[ti] ? '✓ ' : (ti + 1) + '. ') + tp.title + '</button>';
                     });
                     html += '</div></div>';
                     html += '<div class="tm-sheet">' + cur.html + '</div>';

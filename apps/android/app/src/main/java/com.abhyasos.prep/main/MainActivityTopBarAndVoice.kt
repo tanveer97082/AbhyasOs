@@ -196,9 +196,9 @@ internal fun MainActivity.refreshGoogleAuthTopBarChip() {
             else -> "✓"
         }
         binding.topAppBar.btnTopBarGoogleAuth.contentDescription = when {
-            user != null -> user.email.ifBlank { "Google account" }
+            user != null -> user.email.ifBlank { if (isEn) "Google account" else "Google खाता" }
             isPortalGuestMode -> if (isEn) "Guest Mode — Sign in" else "गेस्ट मोड — साइन इन करें"
-            else -> "Sign in with Google"
+            else -> if (isEn) "Sign in with Google" else "Google से साइन इन करें"
         }
     }
 }

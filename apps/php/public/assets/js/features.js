@@ -814,7 +814,7 @@
       { id: 'fill_blank', icon: '✎', en: 'Fill Blanks', hi: 'रिक्त स्थान' },
       { id: 'autoplay', icon: '▶', en: 'Auto / Audio', hi: 'ऑटो / ऑडियो' },
       { id: 'match', icon: '🔗', en: 'Match Pairs', hi: 'मिलान करें' },
-      { id: 'mistakes', icon: '📕', en: 'Mistakes', hi: 'मिस्टेक' },
+      { id: 'mistakes', icon: '📕', en: 'Mistakes', hi: 'गलतियाँ' },
     ];
 
     function cleanupSprint() {
@@ -3087,7 +3087,11 @@
 
   // ---------------- Community Chat (CSP-safe external module) ----------------
   function initCommunity() {
-    const { el, clear, setStatus, toast } = ctx();
+    const { el, clear, toast } = ctx();
+    const T = (en, hi) => {
+      const lang = (typeof ctx().getLang === 'function' ? ctx().getLang() : '') || (document.documentElement.lang === 'hi' ? 'hi' : 'en');
+      return lang === 'hi' ? hi : en;
+    };
     const statusEl = document.getElementById('communityStatus');
     const groupListEl = document.getElementById('groupList');
     const createForm = document.getElementById('createGroupForm');
@@ -3148,10 +3152,10 @@
       const min = Math.floor(diff / 60000);
       const hour = Math.floor(diff / 3600000);
       const day = Math.floor(diff / 86400000);
-      if (day > 0) return `${day} day${day === 1 ? '' : 's'} ago`;
-      if (hour > 0) return `${hour} hour${hour === 1 ? '' : 's'} ago`;
-      if (min > 0) return `${min} min ago`;
-      return 'just now';
+      if (day > 0) return T(`${day} day${day === 1 ? '' : 's'} ago`, `${day} दिन पहले`);
+      if (hour > 0) return T(`${hour} hour${hour === 1 ? '' : 's'} ago`, `${hour} घंटे पहले`);
+      if (min > 0) return T(`${min} min ago`, `${min} मिनट पहले`);
+      return T('just now', 'अभी');
     }
 
     function csrfHeaders(extra = {}) {
@@ -3167,11 +3171,11 @@
       activeGroup = g;
       const nameEl = document.getElementById('chatGroupName');
       const infoEl = document.getElementById('chatGroupInfo');
-      if (nameEl) nameEl.textContent = g.name + (g.isLocked ? ' (Locked)' : '');
-      if (infoEl) infoEl.textContent = `Class: ${g.classId} • Subject: ${g.subjectId} • Tier: ${g.tier}`;
+      if (nameEl) nameEl.textContent = g.name + (g.isLocked ? T(' (Locked)', ' (लॉक्ड)') : '');
+      if (infoEl) infoEl.textContent = `${T('Class', 'कक्षा')}: ${g.classId} • ${T('Subject', 'विषय')}: ${g.subjectId} • ${T('Tier', 'स्तर')}: ${g.tier}`;
       if (lockGroupBtn) {
         lockGroupBtn.hidden = !isStaff;
-        lockGroupBtn.textContent = g.isLocked ? 'Unlock' : 'Lock';
+        lockGroupBtn.textContent = g.isLocked ? T('Unlock', 'अनलॉक') : T('Lock', 'लॉक');
       }
       if (chatEmptyEl) chatEmptyEl.hidden = true;
       if (chatHeaderEl) chatHeaderEl.hidden = false;
@@ -3181,7 +3185,7 @@
 
     function setReply(msgId, previewText) {
       replyToMessageId = msgId;
-      if (replyBannerTextEl) replyBannerTextEl.textContent = `Replying to #${msgId}: ${(previewText || 'image').slice(0, 60)}`;
+      if (replyBannerTextEl) replyBannerTextEl.textContent = T(`Replying to #${msgId}: ${(previewText || 'image').slice(0, 60)}`, `#${msgId} का उत्तर: ${(previewText || 'छवि').slice(0, 60)}`);
       if (replyBannerEl) replyBannerEl.hidden = false;
       msgContentEl?.focus();
     }
@@ -3204,12 +3208,12 @@
         const data = await res.json();
         clear(groupListEl);
         if (!data.ok) {
-          groupListEl.appendChild(el('p', { class: 'muted', text: data.error || 'Could not load groups.' }));
+          groupListEl.appendChild(el('p', { class: 'muted', text: data.error || T('Could not load groups.', 'समूह लोड नहीं हो सके।') }));
           return;
         }
         const groups = Array.isArray(data.groups) ? data.groups : [];
         if (groups.length === 0) {
-          groupListEl.appendChild(el('p', { class: 'muted', text: 'No groups yet. Create one above.' }));
+          groupListEl.appendChild(el('p', { class: 'muted', text: T('No groups yet. Create one above.', 'अभी कोई समूह नहीं है। ऊपर से नया समूह बनाएँ।') }));
           return;
         }
         groups.forEach((g) => {
@@ -3219,9 +3223,9 @@
             role: 'button',
             tabindex: '0',
           },
-            el('div', { class: 'group-class', text: `${g.classId} · ${g.subjectId} · ${g.tier}${g.isLocked ? ' · Locked' : ''}` }),
+            el('div', { class: 'group-class', text: `${g.classId} · ${g.subjectId} · ${g.tier}${g.isLocked ? T(' · Locked', ' · लॉक्ड') : ''}` }),
             el('div', { class: 'group-name', text: g.name }),
-            el('div', { class: 'group-count', text: `${Number(g.messageCount || 0)} messages` })
+            el('div', { class: 'group-count', text: `${Number(g.messageCount || 0)} ${T('messages', 'संदेश')}` })
           );
           item.addEventListener('click', () => selectGroup(g));
           item.addEventListener('keydown', (e) => {
@@ -3235,7 +3239,7 @@
         });
       } catch {
         clear(groupListEl);
-        groupListEl.appendChild(el('p', { class: 'muted', text: 'Network error loading groups.' }));
+        groupListEl.appendChild(el('p', { class: 'muted', text: T('Network error loading groups.', 'समूह लोड करने में नेटवर्क त्रुटि।') }));
       }
     }
 
@@ -3263,12 +3267,12 @@
           const imgSrc = safeImageSrc(r.imageUrl);
           const meta = el('div', { class: 'msg-meta' },
             el('span', { class: 'msg-time', text: formatTime(r.createdAt) }),
-            el('button', { type: 'button', class: 'msg-action', text: 'Report', onclick: () => reportMessage(r.id) }),
-            isStaff ? el('button', { type: 'button', class: 'msg-action msg-action-danger', text: 'Delete', onclick: () => deleteMessage(r.id) }) : null
+            el('button', { type: 'button', class: 'msg-action', text: T('Report', 'रिपोर्ट'), onclick: () => reportMessage(r.id) }),
+            isStaff ? el('button', { type: 'button', class: 'msg-action msg-action-danger', text: T('Delete', 'हटाएँ'), onclick: () => deleteMessage(r.id) }) : null
           );
           containerEl.appendChild(el('div', { class: 'message-item reply-item' },
             r.content ? el('p', { class: 'msg-text', text: r.content }) : null,
-            imgSrc ? el('img', { src: imgSrc, class: 'msg-image', alt: 'Reply image', loading: 'lazy' }) : null,
+            imgSrc ? el('img', { src: imgSrc, class: 'msg-image', alt: T('Reply image', 'उत्तर की छवि'), loading: 'lazy' }) : null,
             meta
           ));
         });
@@ -3285,13 +3289,13 @@
         });
         const data = await res.json();
         if (!data.ok) {
-          setCommStatus(data.error || 'Failed to fetch messages.', true);
+          setCommStatus(data.error || T('Failed to fetch messages.', 'संदेश लोड नहीं हो सके।'), true);
           return;
         }
         const messages = Array.isArray(data.messages) ? data.messages : [];
         clear(chatMessagesEl);
         if (messages.length === 0) {
-          chatMessagesEl.appendChild(el('p', { class: 'muted', style: 'padding:12px;', text: 'No messages yet. Say hello anonymously!' }));
+          chatMessagesEl.appendChild(el('p', { class: 'muted', style: 'padding:12px;', text: T('No messages yet. Say hello anonymously!', 'अभी कोई संदेश नहीं है। अपना पहला सवाल लिखें!') }));
           return;
         }
         for (const msg of messages) {
@@ -3303,30 +3307,30 @@
             toggleBtn = el('button', {
               type: 'button',
               class: 'msg-action',
-              text: `${expandedReplies.has(msg.id) ? 'Hide' : 'View'} replies (${replyCount})`,
+              text: `${expandedReplies.has(msg.id) ? T('Hide', 'छुपाएँ') : T('View', 'देखें')} ${T('replies', 'उत्तर')} (${replyCount})`,
             });
             toggleBtn.addEventListener('click', () => {
               if (expandedReplies.has(msg.id)) {
                 expandedReplies.delete(msg.id);
                 repliesWrap.hidden = true;
-                toggleBtn.textContent = `View replies (${replyCount})`;
+                toggleBtn.textContent = `${T('View', 'देखें')} ${T('replies', 'उत्तर')} (${replyCount})`;
               } else {
                 expandedReplies.add(msg.id);
                 repliesWrap.hidden = false;
-                toggleBtn.textContent = `Hide replies (${replyCount})`;
+                toggleBtn.textContent = `${T('Hide', 'छुपाएँ')} ${T('replies', 'उत्तर')} (${replyCount})`;
                 fetchReplies(groupId, msg.id, repliesWrap);
               }
             });
           }
           const msgDiv = el('div', { class: 'message-item' },
             msg.content ? el('p', { class: 'msg-text', text: msg.content }) : null,
-            imgSrc ? el('img', { src: imgSrc, class: 'msg-image', alt: 'Chat image', loading: 'lazy' }) : null,
+            imgSrc ? el('img', { src: imgSrc, class: 'msg-image', alt: T('Chat image', 'चैट छवि'), loading: 'lazy' }) : null,
             el('div', { class: 'msg-meta' },
               el('span', { class: 'msg-time', text: formatTime(msg.createdAt) }),
-              el('button', { type: 'button', class: 'msg-action', text: 'Reply', onclick: () => setReply(msg.id, msg.content) }),
+              el('button', { type: 'button', class: 'msg-action', text: T('Reply', 'उत्तर दें'), onclick: () => setReply(msg.id, msg.content) }),
               toggleBtn,
-              el('button', { type: 'button', class: 'msg-action', text: 'Report', onclick: () => reportMessage(msg.id) }),
-              isStaff ? el('button', { type: 'button', class: 'msg-action msg-action-danger', text: 'Delete', onclick: () => deleteMessage(msg.id) }) : null
+              el('button', { type: 'button', class: 'msg-action', text: T('Report', 'रिपोर्ट'), onclick: () => reportMessage(msg.id) }),
+              isStaff ? el('button', { type: 'button', class: 'msg-action msg-action-danger', text: T('Delete', 'हटाएँ'), onclick: () => deleteMessage(msg.id) }) : null
             ),
             repliesWrap
           );
@@ -3339,7 +3343,7 @@
           chatMessagesEl.scrollTop = chatMessagesEl.scrollHeight;
         }
       } catch {
-        setCommStatus('Network error fetching messages.', true);
+        setCommStatus(T('Network error fetching messages.', 'संदेश लाने में नेटवर्क त्रुटि।'), true);
       }
     }
 
@@ -3351,14 +3355,14 @@
           headers: csrfHeaders(),
         });
         const data = await res.json();
-        setCommStatus(data.ok ? 'Message reported for review.' : (data.error || 'Could not report message.'), !data.ok);
+        setCommStatus(data.ok ? T('Message reported for review.', 'संदेश समीक्षा के लिए रिपोर्ट किया गया।') : (data.error || T('Could not report message.', 'संदेश रिपोर्ट नहीं हो सका।')), !data.ok);
       } catch {
-        setCommStatus('Network error reporting message.', true);
+        setCommStatus(T('Network error reporting message.', 'रिपोर्ट करने में नेटवर्क त्रुटि।'), true);
       }
     }
 
     async function deleteMessage(messageId) {
-      if (!isStaff || !window.confirm('Delete this message?')) return;
+      if (!isStaff || !window.confirm(T('Delete this message?', 'क्या यह संदेश हटाएँ?'))) return;
       try {
         const res = await fetch(`/api/v1/community/messages/${messageId}`, {
           method: 'DELETE',
@@ -3367,14 +3371,14 @@
         });
         const data = await res.json();
         if (!data.ok) {
-          setCommStatus(data.error || 'Could not delete message.', true);
+          setCommStatus(data.error || T('Could not delete message.', 'संदेश हटाया नहीं जा सका।'), true);
           return;
         }
-        setCommStatus('Message deleted.');
+        setCommStatus(T('Message deleted.', 'संदेश हटाया गया।'));
         await fetchMessages(activeGroupId, false);
         loadGroups();
       } catch {
-        setCommStatus('Network error deleting message.', true);
+        setCommStatus(T('Network error deleting message.', 'संदेश हटाने में नेटवर्क त्रुटि।'), true);
       }
     }
 
@@ -3390,21 +3394,21 @@
         });
         const data = await res.json();
         if (!data.ok) {
-          setCommStatus(data.error || 'Could not update group lock state.', true);
+          setCommStatus(data.error || T('Could not update group lock state.', 'समूह की स्थिति नहीं बदल सकी।'), true);
           return;
         }
         activeGroup.isLocked = nextLocked;
         updateChatHeader(activeGroup);
-        setCommStatus(nextLocked ? 'Group locked.' : 'Group unlocked.');
+        setCommStatus(nextLocked ? T('Group locked.', 'समूह लॉक किया गया।') : T('Group unlocked.', 'समूह अनलॉक किया गया।'));
         loadGroups();
       } catch {
-        setCommStatus('Network error updating group.', true);
+        setCommStatus(T('Network error updating group.', 'समूह अपडेट करने में नेटवर्क त्रुटि।'), true);
       }
     }
 
     async function sendMessage() {
       if (!activeGroupId) {
-        setCommStatus('Select a group first.', true);
+        setCommStatus(T('Select a group first.', 'पहले एक समूह चुनें।'), true);
         return;
       }
       const content = (msgContentEl?.value || '').trim();
@@ -3425,7 +3429,7 @@
         });
         const data = await res.json();
         if (!data.ok) {
-          setCommStatus(data.error || 'Failed to send message.', true);
+          setCommStatus(data.error || T('Failed to send message.', 'संदेश भेजना विफल।'), true);
           return;
         }
         const repliedTo = replyToMessageId;
@@ -3437,7 +3441,7 @@
         await fetchMessages(activeGroupId, true);
         loadGroups();
       } catch {
-        setCommStatus('Network error sending message.', true);
+        setCommStatus(T('Network error sending message.', 'संदेश भेजने में नेटवर्क त्रुटि।'), true);
       }
     }
 
@@ -3462,18 +3466,18 @@
         });
         const data = await res.json();
         if (!data.ok) {
-          setCommStatus(data.error || 'Could not create group (sign in required).', true);
+          setCommStatus(data.error || T('Could not create group (sign in required).', 'समूह नहीं बन सका (लॉगिन आवश्यक)।'), true);
           return;
         }
         const nameInput = document.getElementById('newGroupName');
         if (nameInput) nameInput.value = '';
         createForm.hidden = true;
-        setCommStatus('Group created.');
-        toast('Group created.', 'ok');
+        setCommStatus(T('Group created.', 'समूह बन गया।'));
+        toast(T('Group created.', 'समूह बन गया।'), 'ok');
         await loadGroups();
         if (data.group) selectGroup(data.group);
       } catch {
-        setCommStatus('Network error creating group.', true);
+        setCommStatus(T('Network error creating group.', 'समूह बनाने में नेटवर्क त्रुटि।'), true);
       }
     });
 
@@ -3494,7 +3498,7 @@
       if (!file) return;
       const formData = new FormData();
       formData.append('file', file);
-      setCommStatus('Uploading image…');
+      setCommStatus(T('Uploading image…', 'छवि अपलोड हो रही है…'));
       try {
         const res = await fetch('/api/v1/uploads', {
           method: 'POST',
@@ -3505,17 +3509,23 @@
         const data = await res.json();
         if (!data.ok || !data.url) {
           clearImage();
-          setCommStatus(data.error || 'Upload failed.', true);
+          setCommStatus(data.error || T('Upload failed.', 'अपलोड विफल रहा।'), true);
           return;
         }
         uploadedImageUrl = data.url;
         if (imgPreviewEl) imgPreviewEl.src = data.url;
         if (imagePreviewEl) imagePreviewEl.hidden = false;
-        setCommStatus('Image ready to send.');
+        setCommStatus(T('Image ready to send.', 'छवि भेजने के लिए तैयार है।'));
       } catch {
         clearImage();
-        setCommStatus('Network error uploading image.', true);
+        setCommStatus(T('Network error uploading image.', 'छवि अपलोड करने में नेटवर्क त्रुटि।'), true);
       }
+    });
+
+    window.addEventListener('abhyas:lang', () => {
+      if (activeGroup) updateChatHeader(activeGroup);
+      loadGroups();
+      if (activeGroupId > 0) fetchMessages(activeGroupId, false);
     });
 
     window.communityPageLoaded = async () => {

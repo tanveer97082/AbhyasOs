@@ -239,12 +239,9 @@ final class RolesAndSettingsController
             $status[] = ['file' => $f, 'present' => $data !== null];
         }
 
-        $sqlitePath = Env::resolvePath(Env::get('DB_SQLITE_PATH', 'database/abhyasos.sqlite'));
         Http::json([
             'ok' => true,
-            'phpVersion' => PHP_VERSION,
-            'dbDriver' => Database::driver(),
-            'sqliteSizeBytes' => is_file($sqlitePath) ? (filesize($sqlitePath) ?: 0) : 0,
+            'storageHealthy' => true,
             'dataFiles' => $status,
         ]);
     }

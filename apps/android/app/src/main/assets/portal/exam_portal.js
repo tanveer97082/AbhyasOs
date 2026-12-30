@@ -2460,6 +2460,29 @@
       return { maskedSvg: cleanSvgRaw, labels };
     }
   }
+  function expandPairedTableRowsPortal(tbl) {
+    if (!tbl || !Array.isArray(tbl.headers) || !Array.isArray(tbl.rows)) return [];
+    const headers = tbl.headers;
+    const h0 = String(headers[0] || "").trim().toLowerCase();
+    const h2 = String(headers[2] || "").trim().toLowerCase();
+    const h0Prefix = h0.split(/[\s(]+/)[0] || "";
+    const isTwinPairTable = headers.length === 4 && Boolean(h0) && (h0 === h2 || (h0Prefix.length >= 2 && h2.indexOf(h0Prefix) === 0));
+    const out = [];
+    tbl.rows.forEach((row) => {
+      if (!Array.isArray(row) || row.length < 2) return;
+      if (isTwinPairTable) {
+        const l1 = String(row[0] || "").trim();
+        const r1 = String(row[1] || "").trim();
+        if (l1 && r1) out.push({ headers: [headers[0], headers[1]], row: [l1, r1] });
+        const l2 = String(row[2] || "").trim();
+        const r2v = String(row[3] || "").trim();
+        if (l2 && r2v) out.push({ headers: [headers[2], headers[3]], row: [l2, r2v] });
+      } else {
+        out.push({ headers, row });
+      }
+    });
+    return out;
+  }
   function buildLastHourSubjectDigest(chapters, useEn) {
     return chapters.map((ch) => {
       const title = useEn && ch.titleEnglish || ch.titleHindi || `Ch ${ch.id}`;
@@ -2489,8 +2512,8 @@
       }
       const tbl = useEn && ch.tableEn || ch.table;
       if (items.length < 4 && tbl && tbl.rows?.length) {
-        tbl.rows.slice(0, 2).forEach((r2) => {
-          if (r2.length >= 2) pushUnique(`${r2[0]} → ${r2.slice(1).join(" | ")}`);
+        expandPairedTableRowsPortal(tbl).slice(0, 3).forEach((entry) => {
+          if (entry.row.length >= 2) pushUnique(`${entry.row[0]} → ${entry.row.slice(1).join(" | ")}`);
         });
       }
       return { chapterId: ch.id, title, items: items.slice(0, 4) };
@@ -3718,10 +3741,6 @@
       dy = 0;
       draggingHorizontal = false;
       lockedVertical = false;
-      try {
-        shellEl.setPointerCapture(ev.pointerId);
-      } catch {
-      }
     });
     shellEl.addEventListener("pointermove", (ev) => {
       if (pointerId !== ev.pointerId || dismissed) return;
@@ -3731,6 +3750,10 @@
         if (Math.abs(dx) > 10 && Math.abs(dx) > Math.abs(dy) * 1.1) {
           draggingHorizontal = true;
           shellEl.classList.add("is-dragging");
+          try {
+            shellEl.setPointerCapture(ev.pointerId);
+          } catch {
+          }
         } else if (Math.abs(dy) > 14 && Math.abs(dy) > Math.abs(dx)) {
           lockedVertical = true;
           return;
@@ -3768,7 +3791,7 @@
         }, dismissDelayMs);
         return;
       }
-      const wasTap = !cancelled && !draggingHorizontal && !lockedVertical && Math.abs(dx) < 12 && Math.abs(dy) < 12;
+      const wasTap = !cancelled && !draggingHorizontal && !lockedVertical && Math.abs(dx) < 16 && Math.abs(dy) < 16;
       resetTransform();
       if (wasTap) {
         shellEl.dataset.justHandledAt = String(Date.now());
@@ -10132,7 +10155,7 @@
     const subjectRows = subjects.map((s) => {
       const tags = [
         `<span style="font-size:10px;font-weight:900;background:#0f172a;color:#fff;border-radius:12px;padding:2px 7px">BOARD</span>`,
-        s.neet ? `<span style="font-size:10px;font-weight:900;background:#16a34a;color:#fff;border-radius:12px;padding:2px 7px">NEET</span>` : "",
+        s.neet ? `<span style="font-size:10px;font-weight:900;background:#047857;color:#fff;border-radius:12px;padding:2px 7px">NEET</span>` : "",
         s.jee ? `<span style="font-size:10px;font-weight:900;background:#7c3aed;color:#fff;border-radius:12px;padding:2px 7px">JEE</span>` : ""
       ].join(" ");
       return `<div style="padding:8px 0;border-bottom:1px solid #e2e8f0">
@@ -13616,7 +13639,8 @@
       });
       const tbl = useEn && ch.tableEn ? ch.tableEn : ch.table;
       if (tbl && Array.isArray(tbl.rows)) {
-        tbl.rows.slice(0, 4).forEach((r2) => {
+        expandPairedTableRowsPortal(tbl).slice(0, 6).forEach((entry) => {
+          const r2 = entry.row;
           if (Array.isArray(r2) && r2.length >= 2) push(`${r2[0]} → ${r2.slice(1).join(" | ")}`);
         });
       }
@@ -14114,7 +14138,8 @@ ${found}` : found;
           const pairs = [];
           const tbl = useEn && chapter.tableEn ? chapter.tableEn : chapter.table;
           if (tbl && Array.isArray(tbl.rows)) {
-            tbl.rows.forEach((r2) => {
+            expandPairedTableRowsPortal(tbl).forEach((entry) => {
+              const r2 = entry.row;
               if (Array.isArray(r2) && r2.length >= 2) {
                 const l = String(r2[0] || "").trim();
                 const v = String(r2[1] || "").trim();
@@ -16296,12 +16321,82 @@ ${found}` : found;
         fn.bindPortalAuthModalEvents();
         bindPortalUninstallModalEvents();
       }
+      const viewAsWrap = document.getElementById("portalViewAsPillWrap");
       const viewAsBtn = document.getElementById("btnPortalViewAsPill");
-      if (viewAsBtn) viewAsBtn.onclick = function(e) {
-        e.stopPropagation();
-        state.portalViewAsMenuOpen = !state.portalViewAsMenuOpen;
-        renderPortalGlobalOverlays();
-      };
+      if (viewAsWrap && viewAsBtn) {
+        const VIEW_AS_POS_KEY = "abhyasos_viewas_pos_v1";
+        const applyViewAsCoords = function(leftPx, topPx) {
+          const rect = viewAsWrap.getBoundingClientRect();
+          const w = Math.max(rect.width || 130, 120);
+          const h = Math.max(rect.height || 34, 34);
+          const maxLeft = Math.max(10, window.innerWidth - w - 10);
+          const minTop = 58;
+          const maxTop = Math.max(minTop, window.innerHeight - h - 66);
+          const clLeft = Math.min(maxLeft, Math.max(10, Math.round(leftPx)));
+          const clTop = Math.min(maxTop, Math.max(minTop, Math.round(topPx)));
+          viewAsWrap.style.left = clLeft + "px";
+          viewAsWrap.style.top = clTop + "px";
+          viewAsWrap.style.right = "auto";
+          viewAsWrap.style.bottom = "auto";
+          viewAsWrap.classList.toggle("align-right", clLeft + w / 2 > window.innerWidth / 2);
+          viewAsWrap.classList.toggle("menu-down", clTop < window.innerHeight * 0.45);
+        };
+        try {
+          const savedPos = JSON.parse(localStorage.getItem(VIEW_AS_POS_KEY) || "null");
+          if (savedPos && Number.isFinite(savedPos.left) && Number.isFinite(savedPos.top)) {
+            applyViewAsCoords(savedPos.left, savedPos.top);
+          }
+        } catch (_e) {
+        }
+        let vDrag = false, vMoved = false, vSx = 0, vSy = 0, vOx = 0, vOy = 0;
+        viewAsBtn.addEventListener("pointerdown", function(ev) {
+          if (ev.button > 0) return;
+          vDrag = true;
+          vMoved = false;
+          vSx = ev.clientX;
+          vSy = ev.clientY;
+          const rect = viewAsWrap.getBoundingClientRect();
+          vOx = rect.left;
+          vOy = rect.top;
+        });
+        viewAsBtn.addEventListener("pointermove", function(ev) {
+          if (!vDrag) return;
+          const dx = ev.clientX - vSx;
+          const dy = ev.clientY - vSy;
+          if (!vMoved && (Math.abs(dx) >= 8 || Math.abs(dy) >= 8)) {
+            vMoved = true;
+            viewAsWrap.classList.add("is-dragging");
+            try {
+              viewAsBtn.setPointerCapture(ev.pointerId);
+            } catch (_e) {
+            }
+          }
+          if (!vMoved) return;
+          applyViewAsCoords(vOx + dx, vOy + dy);
+        });
+        const finishViewAsDrag = function() {
+          if (!vDrag) return;
+          vDrag = false;
+          viewAsWrap.classList.remove("is-dragging");
+          if (vMoved) {
+            viewAsBtn.dataset.justDraggedAt = String(Date.now());
+            const rPos = viewAsWrap.getBoundingClientRect();
+            try {
+              localStorage.setItem(VIEW_AS_POS_KEY, JSON.stringify({ left: Math.round(rPos.left), top: Math.round(rPos.top) }));
+            } catch (_e) {
+            }
+          }
+        };
+        viewAsBtn.addEventListener("pointerup", finishViewAsDrag);
+        viewAsBtn.addEventListener("pointercancel", finishViewAsDrag);
+        viewAsBtn.onclick = function(e) {
+          e.stopPropagation();
+          const lastDrag = Number(viewAsBtn.dataset.justDraggedAt || 0);
+          if (Date.now() - lastDrag < 260) return;
+          state.portalViewAsMenuOpen = !state.portalViewAsMenuOpen;
+          renderPortalGlobalOverlays();
+        };
+      }
       document.querySelectorAll("#portalViewAsPillMenu [data-portal-view-as]").forEach(function(b) {
         b.onclick = function() {
           fn.applyPortalViewAsRole(this.getAttribute("data-portal-view-as") || "");
@@ -17143,13 +17238,13 @@ ${found}` : found;
       };
       const name = a.displayName || a.email || fn.t("User", "उपयोगकर्ता");
       const titles = {
-        admin: "🛡️ Admin Command Dashboard",
-        owner: "👑 Owner Command Center",
-        tutor: "👨‍🏫 Tutor Studio Dashboard",
-        mentor: "🧭 Mentor Batch Dashboard",
-        tester: "🧪 QA Tester Lab"
+        admin: fn.t("🛡️ Admin Command Dashboard", "🛡️ एडमिन कमांड डैशबोर्ड"),
+        owner: fn.t("👑 Owner Command Center", "👑 ओनर कमांड सेंटर"),
+        tutor: fn.t("👨‍🏫 Tutor Studio Dashboard", "👨‍🏫 ट्यूटर स्टूडियो डैशबोर्ड"),
+        mentor: fn.t("🧭 Mentor Batch Dashboard", "🧭 मेंटर बैच डैशबोर्ड"),
+        tester: fn.t("🧪 QA Tester Lab", "🧪 QA टेस्टर लैब")
       };
-      const title = customDoc ? `${String(customDoc.icon || "🎭")} ${String(customDoc.label || customDoc.name || activeRole)} Dashboard` : titles[activeRole] || "📊 Role Dashboard";
+      const title = customDoc ? `${String(customDoc.icon || "🎭")} ${String(customDoc.label || customDoc.name || activeRole)} ${fn.t("Dashboard", "डैशबोर्ड")}` : titles[activeRole] || fn.t("📊 Role Dashboard", "📊 रोल डैशबोर्ड");
       let kpiGrid = "";
       let extraControls = "";
       if (activeRole === "tutor") {
@@ -17168,17 +17263,17 @@ ${found}` : found;
           return (tot ? Math.round(cor / tot * 100) : 0) + "%";
         };
         kpiGrid = renderPortalKpiGridHtml([
-          kpiCard(covOf("physics"), "Physics Mastery"),
-          kpiCard(covOf("chemistry"), "Chemistry Mastery"),
-          kpiCard(covOf("biology"), "Biology Mastery"),
-          kpiCard(String(overridesCount), "Edited / Custom Qs")
+          kpiCard(covOf("physics"), fn.t("Physics Mastery", "भौतिकी प्रवीणता")),
+          kpiCard(covOf("chemistry"), fn.t("Chemistry Mastery", "रसायन प्रवीणता")),
+          kpiCard(covOf("biology"), fn.t("Biology Mastery", "जीव विज्ञान प्रवीणता")),
+          kpiCard(String(overridesCount), fn.t("Edited / Custom Qs", "संशोधित प्रश्न"))
         ]);
         extraControls = `
         ${renderPortalRoleActionsRowHtml(`
-          <button type="button" class="btn btn-sm" data-portal-tutor-quiz="physics">⚡ Physics Quiz</button>
-          <button type="button" class="btn btn-sm" data-portal-tutor-quiz="chemistry">🧪 Chemistry Quiz</button>
-          <button type="button" class="btn btn-sm" data-portal-tutor-quiz="biology">🧬 Biology Quiz</button>
-          <button type="button" class="btn btn-sm" data-portal-tutor-quiz="mathematics">📐 Maths Quiz</button>
+          <button type="button" class="btn btn-sm" data-portal-tutor-quiz="physics">⚡ ${fn.t("Physics Quiz", "भौतिकी क्विज़")}</button>
+          <button type="button" class="btn btn-sm" data-portal-tutor-quiz="chemistry">🧪 ${fn.t("Chemistry Quiz", "रसायन क्विज़")}</button>
+          <button type="button" class="btn btn-sm" data-portal-tutor-quiz="biology">🧬 ${fn.t("Biology Quiz", "जीव विज्ञान क्विज़")}</button>
+          <button type="button" class="btn btn-sm" data-portal-tutor-quiz="mathematics">📐 ${fn.t("Maths Quiz", "गणित क्विज़")}</button>
           <button type="button" class="btn btn-primary btn-sm" id="btnPortalToggleTutorGen">📝 ${fn.t("Tutor Question Generator", "प्रश्न जनरेटर")}</button>
           ${a.isAdmin ? `<button type="button" class="btn btn-sm" data-portal-role-admin-tab="questions">📚 ${fn.t("Question Bank", "प्रश्न बैंक")}</button>` : ""}
         `)}
@@ -17187,20 +17282,20 @@ ${found}` : found;
             <div style="font-weight:800;font-size:12.5px;margin-bottom:6px;">📝 ${fn.t("Quick Tutor MCQ Generator", "त्वरित MCQ निर्माण")}</div>
             <div class="admin-subgrid" style="margin-bottom:6px;">
               <select id="selTutorGenSub" style="padding:7px;border-radius:8px;border:1px solid var(--border);background:var(--bg);color:var(--ink);font-size:12px;">
-                <option value="biology">Biology</option><option value="physics">Physics</option><option value="chemistry">Chemistry</option><option value="mathematics">Mathematics</option>
+                <option value="biology">${fn.t("Biology", "जीव विज्ञान")}</option><option value="physics">${fn.t("Physics", "भौतिकी")}</option><option value="chemistry">${fn.t("Chemistry", "रसायन विज्ञान")}</option><option value="mathematics">${fn.t("Mathematics", "गणित")}</option>
               </select>
-              <input type="number" id="inpTutorGenCh" min="1" max="20" value="1" placeholder="Chapter #" style="padding:7px;border-radius:8px;border:1px solid var(--border);background:var(--bg);color:var(--ink);font-size:12px;" />
+              <input type="number" id="inpTutorGenCh" min="1" max="20" value="1" placeholder="${fn.t("Chapter #", "अध्याय #")}" style="padding:7px;border-radius:8px;border:1px solid var(--border);background:var(--bg);color:var(--ink);font-size:12px;" />
             </div>
             <input type="text" id="inpTutorGenQ" placeholder="${fn.t("Enter MCQ question...", "MCQ प्रश्न लिखें...")}" style="width:100%;padding:7px 9px;border-radius:8px;border:1px solid var(--border);background:var(--bg);color:var(--ink);font-size:12px;margin-bottom:6px;" />
             <div class="admin-subgrid" style="margin-bottom:6px;">
-              <input type="text" id="inpTutorGenO0" placeholder="Option A" style="padding:6px 8px;border-radius:8px;border:1px solid var(--border);background:var(--bg);color:var(--ink);font-size:12px;" />
-              <input type="text" id="inpTutorGenO1" placeholder="Option B" style="padding:6px 8px;border-radius:8px;border:1px solid var(--border);background:var(--bg);color:var(--ink);font-size:12px;" />
-              <input type="text" id="inpTutorGenO2" placeholder="Option C" style="padding:6px 8px;border-radius:8px;border:1px solid var(--border);background:var(--bg);color:var(--ink);font-size:12px;" />
-              <input type="text" id="inpTutorGenO3" placeholder="Option D" style="padding:6px 8px;border-radius:8px;border:1px solid var(--border);background:var(--bg);color:var(--ink);font-size:12px;" />
+              <input type="text" id="inpTutorGenO0" placeholder="${fn.t("Option A", "विकल्प A")}" style="padding:6px 8px;border-radius:8px;border:1px solid var(--border);background:var(--bg);color:var(--ink);font-size:12px;" />
+              <input type="text" id="inpTutorGenO1" placeholder="${fn.t("Option B", "विकल्प B")}" style="padding:6px 8px;border-radius:8px;border:1px solid var(--border);background:var(--bg);color:var(--ink);font-size:12px;" />
+              <input type="text" id="inpTutorGenO2" placeholder="${fn.t("Option C", "विकल्प C")}" style="padding:6px 8px;border-radius:8px;border:1px solid var(--border);background:var(--bg);color:var(--ink);font-size:12px;" />
+              <input type="text" id="inpTutorGenO3" placeholder="${fn.t("Option D", "विकल्प D")}" style="padding:6px 8px;border-radius:8px;border:1px solid var(--border);background:var(--bg);color:var(--ink);font-size:12px;" />
             </div>
             <div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap;">
               <select id="selTutorGenAns" style="padding:6px 8px;border-radius:8px;border:1px solid var(--border);background:var(--bg);color:var(--ink);font-size:12px;">
-                <option value="0">Ans: A</option><option value="1">Ans: B</option><option value="2">Ans: C</option><option value="3">Ans: D</option>
+                <option value="0">${fn.t("Ans: A", "उत्तर: A")}</option><option value="1">${fn.t("Ans: B", "उत्तर: B")}</option><option value="2">${fn.t("Ans: C", "उत्तर: C")}</option><option value="3">${fn.t("Ans: D", "उत्तर: D")}</option>
               </select>
               <button type="button" class="btn btn-primary btn-sm" id="btnPortalTutorSaveQ">💾 ${fn.t("Save Question", "प्रश्न सहेजें")}</button>
               <span class="fb-cell-sub" style="font-size:11px;">${fn.esc(state.portalTutorDraftStatus)}</span>
@@ -17217,10 +17312,10 @@ ${found}` : found;
           return x && x.total > 0 && x.correct / x.total < 0.6;
         }).slice(0, 4);
         kpiGrid = renderPortalKpiGridHtml([
-          usersKpiHtml("Batch Students"),
-          kpiCard(String(lowStreak), "Low-Streak Alerts"),
-          kpiCard(String(weakList.length), "Weak Topics"),
-          kpiCard(wb.focusIndex24h != null ? wb.focusIndex24h + "/100" : "—", "Focus Index")
+          usersKpiHtml(fn.t("Batch Students", "बैच छात्र")),
+          kpiCard(String(lowStreak), fn.t("Low-Streak Alerts", "कम स्ट्रीक अलर्ट")),
+          kpiCard(String(weakList.length), fn.t("Weak Topics", "कमज़ोर टॉपिक")),
+          kpiCard(wb.focusIndex24h != null ? wb.focusIndex24h + "/100" : "—", fn.t("Focus Index", "फ़ोकस सूचकांक"))
         ]);
         const mentorBatchHint = state.portalAdminLoading && users.length === 0 ? fn.t("Loading batch students…", "बैच छात्र लोड हो रहे हैं…") : users.length === 0 ? fn.t("No batch students loaded yet. Tap Refresh Batch to check.", "अभी कोई बैच छात्र लोड नहीं है। जाँचने के लिए बैच रीफ़्रेश करें।") : "";
         extraControls = `
@@ -17241,13 +17336,13 @@ ${found}` : found;
           `Email Auth: ${state.portalAuthSettings.emailAuthEnabled ? "ON" : "OFF"}`,
           `WhatsApp OTP: ${waOn ? "ON" : "OFF"}`,
           `Phone SMS: ${state.portalAuthSettings.phoneSmsEnabled ? "ON" : "OFF"}`,
-          `Phone Focus Gate: ${state.portalRequirePhoneFocus ? "ON" : "OFF"}`
+          `${fn.t("Focus Gate", "फ़ोकस गेट")}: ${state.portalRequirePhoneFocus ? "ON" : "OFF"}`
         ];
         kpiGrid = renderPortalKpiGridHtml([
-          kpiCard(String(openCrashes), "Open Crashes"),
+          kpiCard(String(openCrashes), fn.t("Open Crashes", "सक्रिय क्रैश")),
           kpiCard(waOn ? "ON" : "OFF", "WhatsApp OTP"),
-          kpiCard(state.portalRequirePhoneFocus ? "ON" : "OFF", "Focus Gate"),
-          kpiCard(String(state.portalCustomRoles.length), "Custom Roles")
+          kpiCard(state.portalRequirePhoneFocus ? "ON" : "OFF", fn.t("Focus Gate", "फ़ोकस गेट")),
+          kpiCard(String(state.portalCustomRoles.length), fn.t("Custom Roles", "कस्टम रोल"))
         ]);
         extraControls = `
         ${renderPortalRoleActionsRowHtml(flags.map(function(f) {
@@ -17257,7 +17352,7 @@ ${found}` : found;
           <button type="button" class="btn btn-sm" id="btnPortalSimulateCrash">🧪 ${fn.t("Crash Sim", "क्रैश सिम्युलेटर")}</button>
           <button type="button" class="btn btn-sm" id="btnPortalTesterToggleFocusFlag">🎛️ ${fn.t("Toggle Focus Flag", "फ़ोकस फ़्लैग बदलें")}</button>
           <button type="button" class="btn btn-sm" id="btnPortalToggleDemoBuilder">🎭 ${fn.t("Demo Student Builder", "डेमो छात्र बिल्डर")}</button>
-          <button type="button" class="btn btn-sm" data-portal-view-as="student">🎓 ${fn.t("View as Student", "Student व्यू")}</button>
+          <button type="button" class="btn btn-sm" data-portal-view-as="student">🎓 ${fn.t("View as Student", "छात्र व्यू")}</button>
         `)}
         ${state.portalTesterFlagMsg ? `<div style="font-size:11px;font-weight:700;color:var(--brand);margin-top:6px;">${fn.esc(state.portalTesterFlagMsg)}</div>` : ""}
         ${renderPortalDemoBuilderHtml()}
@@ -17268,10 +17363,10 @@ ${found}` : found;
           return perms[k] === true;
         });
         kpiGrid = renderPortalKpiGridHtml([
-          kpiCard(String(grantedKeys.length), "Capabilities"),
-          kpiCard(String(customDoc.trackScope || "All"), "Track Scope"),
-          kpiCard(String(customDoc.frontPageMode || "custom"), "Workspace Mode"),
-          usersKpiHtml("Active Users")
+          kpiCard(String(grantedKeys.length), fn.t("Capabilities", "क्षमताएँ")),
+          kpiCard(String(customDoc.trackScope || fn.t("All", "सभी")), fn.t("Track Scope", "ट्रैक सीमा")),
+          kpiCard(String(customDoc.frontPageMode || "custom"), fn.t("Workspace Mode", "कार्यक्षेत्र मोड")),
+          usersKpiHtml(fn.t("Active Users", "सक्रिय छात्र"))
         ]);
         extraControls = `
         ${renderPortalRoleActionsRowHtml(grantedKeys.map(function(k) {
@@ -17281,28 +17376,28 @@ ${found}` : found;
           ${perms.canEditQuestions ? `<button type="button" class="btn btn-sm" data-portal-role-admin-tab="questions">📚 ${fn.t("Questions", "प्रश्न")}</button>` : ""}
           ${perms.canLaunchLiveTests ? `<button type="button" class="btn btn-sm" data-portal-role-admin-tab="tests">🔴 ${fn.t("Live Tests", "लाइव टेस्ट")}</button>` : ""}
           ${perms.canViewCrashReports ? `<button type="button" class="btn btn-sm" data-portal-role-admin-tab="crashes">🐞 ${fn.t("Crashes", "क्रैश")}</button>` : ""}
-          ${perms.canEditFirebaseRules ? `<button type="button" class="btn btn-sm" data-portal-role-admin-tab="studio">🔥 ${fn.t("Firebase Studio", "Firebase Studio")}</button>` : ""}
-          ${perms.canCreateRoles ? `<button type="button" class="btn btn-sm" data-portal-role-admin-tab="roles">🎭 ${fn.t("Role Architect", "Role Architect")}</button>` : ""}
-          ${perms.canApproveUninstall ? `<button type="button" class="btn btn-sm" data-portal-role-admin-tab="uninstall">🔒 ${fn.t("Uninstall Queue", "अनइंस्टॉल")}</button>` : ""}
-          <button type="button" class="btn btn-sm" data-portal-view-as="student">🎓 ${fn.t("View as Student", "Student व्यू")}</button>
+          ${perms.canEditFirebaseRules ? `<button type="button" class="btn btn-sm" data-portal-role-admin-tab="studio">🔥 ${fn.t("Firebase Studio", "Firebase स्टूडियो")}</button>` : ""}
+          ${perms.canCreateRoles ? `<button type="button" class="btn btn-sm" data-portal-role-admin-tab="roles">🎭 ${fn.t("Role Architect", "रोल प्रबंधन")}</button>` : ""}
+          ${perms.canApproveUninstall ? `<button type="button" class="btn btn-sm" data-portal-role-admin-tab="uninstall">🔒 ${fn.t("Uninstall Queue", "अनइंस्टॉल कतार")}</button>` : ""}
+          <button type="button" class="btn btn-sm" data-portal-view-as="student">🎓 ${fn.t("View as Student", "छात्र व्यू")}</button>
         `)}
       `;
       } else if (a.isAdmin || activeRole === "admin" || activeRole === "owner") {
         kpiGrid = renderPortalKpiGridHtml([
-          usersKpiHtml("Active Users"),
-          kpiCard(String(pendingUninstall), "Uninstall Queue"),
-          kpiCard(String(openCrashes), "Open Crashes"),
-          kpiCard(waOn ? "WA ON" : "Email+Google", "Auth Gateway")
+          usersKpiHtml(fn.t("Active Users", "सक्रिय छात्र")),
+          kpiCard(String(pendingUninstall), fn.t("Uninstall Queue", "अनइंस्टॉल कतार")),
+          kpiCard(String(openCrashes), fn.t("Open Crashes", "सक्रिय क्रैश")),
+          kpiCard(waOn ? "WA ON" : "Email+Google", fn.t("Auth Gateway", "लॉगिन गेटवे"))
         ]);
         extraControls = `
         ${renderPortalRoleActionsRowHtml(`
-          <button type="button" class="btn btn-sm" data-portal-role-admin-tab="studio">🔥 ${fn.t("Firebase Studio", "Firebase Studio")}</button>
-          <button type="button" class="btn btn-sm" data-portal-role-admin-tab="roles">🎭 ${fn.t("Role Architect", "Role Architect")}</button>
-          <button type="button" class="btn btn-sm" data-portal-role-admin-tab="auth">🔐 ${fn.t("Auth & OTP", "Auth & OTP")}</button>
+          <button type="button" class="btn btn-sm" data-portal-role-admin-tab="studio">🔥 ${fn.t("Firebase Studio", "Firebase स्टूडियो")}</button>
+          <button type="button" class="btn btn-sm" data-portal-role-admin-tab="roles">🎭 ${fn.t("Role Architect", "रोल प्रबंधन")}</button>
+          <button type="button" class="btn btn-sm" data-portal-role-admin-tab="auth">🔐 ${fn.t("Auth & OTP", "लॉगिन व OTP")}</button>
           <button type="button" class="btn btn-sm" data-portal-role-admin-tab="updates">🏪 ${fn.t("Update Router", "अपडेट राउटर")}</button>
           <button type="button" class="btn btn-sm" data-portal-role-admin-tab="uninstall">🔒 ${fn.t("Uninstall Queue", "अनइंस्टॉल")} (${pendingUninstall})</button>
           <button type="button" class="btn btn-sm" id="btnPortalToggleDemoBuilder">🎭 ${fn.t("Demo Student Builder", "डेमो छात्र बिल्डर")}</button>
-          <button type="button" class="btn btn-sm" data-portal-view-as="student">🎓 ${fn.t("View as Student", "Student व्यू")}</button>
+          <button type="button" class="btn btn-sm" data-portal-view-as="student">🎓 ${fn.t("View as Student", "छात्र व्यू")}</button>
         `)}
         ${renderPortalDemoBuilderHtml()}
         ${renderPortalAdminSystemHealthHtml()}
@@ -18346,8 +18441,8 @@ ${found}` : found;
           ${remMin > 0 ? `<span class="role-badge-pill">⏱ ${remMin}m</span>` : ""}
         </div>
         <div class="otp-channel-tabs">
-          <button type="button" class="btn btn-sm otp-channel-tab ${activeTab === "email" ? "btn-primary" : ""}" data-portal-dual-otp-tab="email">📧 ${fn.t("Email OTP", "ईमेल OTP")}</button>
-          ${waEnabled ? `<button type="button" class="btn btn-sm otp-channel-tab ${activeTab === "whatsapp" ? "btn-primary" : ""}" data-portal-dual-otp-tab="whatsapp">💬 ${fn.t("WhatsApp OTP", "व्हाट्सऐप OTP")}</button>` : ""}
+          <button type="button" class="btn btn-sm otp-channel-tab ${activeTab === "email" ? "is-active" : ""}" data-portal-dual-otp-tab="email">📧 ${fn.t("Email OTP", "ईमेल OTP")}</button>
+          ${waEnabled ? `<button type="button" class="btn btn-sm otp-channel-tab ${activeTab === "whatsapp" ? "is-active" : ""}" data-portal-dual-otp-tab="whatsapp">💬 ${fn.t("WhatsApp OTP", "व्हाट्सऐप OTP")}</button>` : ""}
         </div>
         ${activeTab === "email" ? `
           <input type="email" id="inpPortalDualOtpEmail" value="${fn.esc(state.portalDualOtpEmailVal || defaultEmail || "")}" placeholder="you@example.com" style="${inputSm}" />
@@ -18590,8 +18685,8 @@ ${found}` : found;
 
           ${showSms ? `
           <div class="otp-channel-tabs portal-auth-channels">
-            <button type="button" class="btn btn-sm otp-channel-tab ${authTab === "phone" ? "btn-primary" : ""}" data-portal-auth-tab="phone">📱 ${fn.t("Mobile SMS", "मोबाइल SMS")}</button>
-            <button type="button" class="btn btn-sm otp-channel-tab ${authTab === "otp" ? "btn-primary" : ""}" data-portal-auth-tab="otp">🔐 ${fn.t("Quick OTP", "त्वरित OTP")}</button>
+            <button type="button" class="btn btn-sm otp-channel-tab ${authTab === "phone" ? "is-active" : ""}" data-portal-auth-tab="phone">📱 ${fn.t("Mobile SMS", "मोबाइल SMS")}</button>
+            <button type="button" class="btn btn-sm otp-channel-tab ${authTab === "otp" ? "is-active" : ""}" data-portal-auth-tab="otp">🔐 ${fn.t("Quick OTP", "त्वरित OTP")}</button>
           </div>
           ` : ""}
 
@@ -20450,7 +20545,7 @@ ${found}` : found;
         const xpTag = fn.parsePortalStudyXpTag(row.mode_tag);
         const isXpRow = sc !== "mega";
         const scoreLabel = isXpRow ? `${Math.round(row.composite_xp != null ? row.composite_xp : row.score || 0)} XP` : `${fn.formatHalfMarkPortal(row.score)}/${Math.round(row.max_marks || 70)}`;
-        return `<div class="lb-row ${row.isMe ? "me" : ""}">${lbCfg.showRank !== false ? `<div style="width:32px;text-align:center;font-weight:900;">${medal}</div>` : ""}<div style="flex:1;min-width:0;"><div style="font-weight:800;font-size:12.4px;">${fn.esc(row.student_name)} ${row.isMe ? `<span style="font-size:9.5px;padding:1px 5px;border-radius:4px;background:var(--brand);color:#fff;">YOU</span>` : ""}</div>${lbCfg.showLocation !== false ? `<div style="font-size:10.6px;color:var(--muted);">${fn.esc(row.district)} · ${fn.esc(String(row.subject_id || "").toUpperCase())}</div>` : ""}${isXpRow && xpTag.isXp ? `<div class="lb-xp-breakdown"><span>⚡ ${xpTag.questions} Qs</span><span>⏱ ${xpTag.focusMinutes}m</span><span>📖 ${xpTag.chapters} Ch</span>${lbCfg.showStreak !== false ? `<span>🔥 ${xpTag.streak}d</span>` : ""}</div>` : ""}</div>${lbCfg.showScore !== false ? `<div style="text-align:right;"><div style="font-weight:900;font-size:12.5px;">${scoreLabel}</div><div style="font-size:10.5px;color:var(--ok);font-weight:700;">${row.accuracy_pct || 0}% acc</div></div>` : ""}</div>`;
+        return `<div class="lb-row ${row.isMe ? "me" : ""}">${lbCfg.showRank !== false ? `<div style="width:32px;text-align:center;font-weight:900;">${medal}</div>` : ""}<div style="flex:1;min-width:0;"><div style="font-weight:800;font-size:12.4px;">${fn.esc(row.student_name)} ${row.isMe ? `<span style="font-size:9.5px;padding:1px 5px;border-radius:4px;background:var(--brand);color:var(--brand-ink,#fff);">${fn.t("YOU", "आप")}</span>` : ""}</div>${lbCfg.showLocation !== false ? `<div style="font-size:10.6px;color:var(--muted);">${fn.esc(row.district)} · ${fn.esc(String(row.subject_id || "").toUpperCase())}</div>` : ""}${isXpRow && xpTag.isXp ? `<div class="lb-xp-breakdown"><span>⚡ ${xpTag.questions} Qs</span><span>⏱ ${xpTag.focusMinutes}m</span><span>📖 ${xpTag.chapters} Ch</span>${lbCfg.showStreak !== false ? `<span>🔥 ${xpTag.streak}d</span>` : ""}</div>` : ""}</div>${lbCfg.showScore !== false ? `<div style="text-align:right;"><div style="font-weight:900;font-size:12.5px;">${scoreLabel}</div><div style="font-size:10.5px;color:var(--ok-ink,var(--ok));font-weight:700;">${row.accuracy_pct || 0}% ${fn.t("acc", "सटीकता")}</div></div>` : ""}</div>`;
       }).join("")}
           </div>
           <div class="lb-pinned-me">
@@ -22482,7 +22577,8 @@ ${found}` : found;
         }
         const tbl = useEn && chapter.tableEn ? chapter.tableEn : chapter.table;
         if (tbl && Array.isArray(tbl.rows)) {
-          tbl.rows.forEach((row, i) => {
+          expandPairedTableRowsPortal(tbl).forEach((entry, i) => {
+            const row = entry.row;
             if (row && row.length >= 2) addPair(`tbl_${chapter.id}_${i}`, row[0], row[1], chapter.id);
           });
         }
@@ -23286,9 +23382,26 @@ ${found}` : found;
       const isUrQr = fn.isUrduSubjectPortal(state.qrSubjectId);
       const useEnQr = fn.useEnglishFor(state.qrSubjectId);
       const activeChIds = fn.getQrActiveChapterIds(qrSubSummary);
-      const activeChapters = fn.getQrActiveChapters(state.qrSubjectId, qrSubSummary);
+      const missingQrIds = activeChIds.filter((cid) => !state.subjectChapterCache.has(state.qrSubjectId + ":" + Number(cid)));
+      const hasAsyncBridge = typeof fn.getSubjectFullAsync === "function" && window.AndroidBridge && typeof window.AndroidBridge.getSubjectJsonAsync === "function";
+      const qrAsyncFetchKey = `${state.qrSubjectId}:${activeChIds.join(",")}`;
+      let activeChapters = [];
+      if (missingQrIds.length > 0 && hasAsyncBridge && state.qrLoading !== qrAsyncFetchKey) {
+        state.qrLoading = qrAsyncFetchKey;
+        fn.getSubjectFullAsync(state.qrSubjectId, activeChIds).then(() => {
+          if (state.qrLoading === qrAsyncFetchKey) state.qrLoading = false;
+          if (MODE === "revision") renderRevisionView();
+        }).catch(() => {
+          if (state.qrLoading === qrAsyncFetchKey) state.qrLoading = false;
+        });
+      }
+      const isQrFetching = missingQrIds.length > 0 && hasAsyncBridge && Boolean(state.qrLoading);
+      if (!isQrFetching) {
+        if (state.qrLoading) state.qrLoading = false;
+        activeChapters = fn.getQrActiveChapters(state.qrSubjectId, qrSubSummary);
+      }
       const activeCh = activeChapters[0];
-      const cards = fn.buildMultiChapterFlashcards(state.qrSubjectId, activeChapters, state.qrTopicFilter);
+      const cards = isQrFetching ? [] : fn.buildMultiChapterFlashcards(state.qrSubjectId, activeChapters, state.qrTopicFilter);
       if (state.qrCardIdx >= cards.length) state.qrCardIdx = 0;
       const knownCount = cards.filter((c) => state.quickRev.cardMastery[c.id] && state.quickRev.cardMastery[c.id].status === "known").length;
       const reviseCount = cards.filter((c) => state.quickRev.cardMastery[c.id] && state.quickRev.cardMastery[c.id].status === "revise").length;
@@ -23365,13 +23478,14 @@ ${found}` : found;
       </div>`;
       })();
       let bodyHtml = "";
-      if (state.qrMode === "chapter_quiz") {
+      if (isQrFetching) {
+        bodyHtml = `<div class="qr-skeleton" aria-busy="true"><div class="qr-skeleton-avatar"></div><div class="qr-skeleton-line long"></div><div class="qr-skeleton-line short"></div><div class="qr-skeleton-line short"></div></div>`;
+      } else if (state.qrMode === "chapter_quiz") {
         if (activeChapters.length > 0 && (!state.portalChapterQuiz || state.portalChapterQuiz.subjectId !== state.qrSubjectId || state.portalChapterQuiz.scopeKey !== activeScopeKey)) {
           state.portalChapterQuiz = fn.buildPortalChapter10Quiz(state.qrSubjectId, activeChapters);
         }
         bodyHtml = state.portalChapterQuiz ? fn.renderPortalChapterQuizHtml(state.portalChapterQuiz) : `<div class="weak-meta">${fn.t("Select a chapter to start the 10-question NCERT quiz.", "10-प्रश्न NCERT क्विज़ के लिए अध्याय चुनें।")}</div>`;
       } else if (state.qrMode === "flashcards") {
-        state.qrLoading = true;
         const filterBar = _sharedRenderFlashcardFilterBarHtml({
           subjectId: state.qrSubjectId,
           bioDefsOnly: state.qrBioDefsOnly,
@@ -23384,7 +23498,6 @@ ${found}` : found;
         ${filterBar}
         <div id="qrFcDeckArea">${fn.renderQrFlashcardDeckHtml(cards, knownCount, reviseCount, isUrQr)}</div>
       `;
-      state.qrLoading = false;
       } else if (state.qrMode === "due_today") {
         if (dueQueue.length === 0) {
           bodyHtml = `
@@ -23527,7 +23640,7 @@ ${found}` : found;
               const isM = Boolean(matchedMap[pinN] || matchedMap[String(pinN)]);
               const isSel = selPin !== null && Number(selPin) === pinN;
               const isW = Boolean(wrongInfo && Number(wrongInfo.pin) === pinN);
-              const inlineStyle = isM ? "background:#10b981 !important;border:2px solid #059669 !important;color:#ffffff !important;opacity:1 !important;" : isW ? "background:#ef4444 !important;border:2px solid #dc2626 !important;color:#ffffff !important;opacity:1 !important;" : isSel ? "background:rgba(59,130,246,0.22) !important;border:2px solid #3b82f6 !important;color:inherit !important;opacity:1 !important;" : "";
+              const inlineStyle = isM ? "background:#047857 !important;border:2px solid #065f46 !important;color:#ffffff !important;opacity:1 !important;" : isW ? "background:#b91c1c !important;border:2px solid #991b1b !important;color:#ffffff !important;opacity:1 !important;" : isSel ? "background:rgba(59,130,246,0.22) !important;border:2px solid #3b82f6 !important;color:inherit !important;opacity:1 !important;" : "";
               return `<button type="button" class="diag-slot-btn ${isM ? "is-matched" : ""} ${isSel ? "is-selected" : ""} ${isW ? "is-wrong-shake" : ""}"${inlineStyle ? ` style="${inlineStyle}"` : ""} data-diagram-pin="${pinN}" data-diag-id="${fn.esc(diag.id)}" ${isM ? "disabled" : ""}>${isM ? "✓ " + pinN : "Pin " + pinN}</button>`;
             }).join("")}</div>
                <div class="diagram-pins-grid">${shuffledLbls.map((lbl) => {
@@ -23535,7 +23648,7 @@ ${found}` : found;
               const isM = Boolean(matchedMap[lblN] || matchedMap[String(lblN)]);
               const isSel = selLblNum !== null && Number(selLblNum) === lblN;
               const isW = Boolean(wrongInfo && Number(wrongInfo.labelNum) === lblN);
-              const inlineStyle = isM ? "background:#10b981 !important;border:2px solid #059669 !important;color:#ffffff !important;opacity:1 !important;" : isW ? "background:#ef4444 !important;border:2px solid #dc2626 !important;color:#ffffff !important;opacity:1 !important;" : isSel ? "background:rgba(59,130,246,0.22) !important;border:2px solid #3b82f6 !important;color:inherit !important;opacity:1 !important;" : "";
+              const inlineStyle = isM ? "background:#047857 !important;border:2px solid #065f46 !important;color:#ffffff !important;opacity:1 !important;" : isW ? "background:#b91c1c !important;border:2px solid #991b1b !important;color:#ffffff !important;opacity:1 !important;" : isSel ? "background:rgba(59,130,246,0.22) !important;border:2px solid #3b82f6 !important;color:inherit !important;opacity:1 !important;" : "";
               return `<button type="button" class="diag-match-pill ${isM ? "is-matched" : ""} ${isSel ? "is-selected" : ""} ${isW ? "is-wrong-shake" : ""}"${inlineStyle ? ` style="${inlineStyle}"` : ""} data-diagram-label="${lblN}" data-diag-match-label="${lblN}" data-diag-label-text="${fn.esc(lbl.text)}" data-diag-id="${fn.esc(diag.id)}" ${isM ? "disabled" : ""}><span>${isM ? "✓" : isW ? "✕" : isSel ? "●" : "•"}</span><span>${fn.esc(lbl.text)}</span></button>`;
             }).join("")}</div>`;
           } else {
@@ -23933,7 +24046,7 @@ ${found}` : found;
             const isSel = !isMatched && selLeftId === itemId;
             const isWrong = !isMatched && wrongLeftId === itemId;
             const cls = `match-item ${isMatched ? "matched" : isWrong ? "wrong" : isSel ? "selected" : ""}`;
-            const inlineStyle = isMatched ? "background:#10b981 !important;border:2px solid #059669 !important;color:#ffffff !important;opacity:1 !important;" : isWrong ? "background:#ef4444 !important;border:2px solid #dc2626 !important;color:#ffffff !important;opacity:1 !important;" : isSel ? "background:rgba(59,130,246,0.22) !important;border:2px solid #3b82f6 !important;color:inherit !important;opacity:1 !important;" : "";
+            const inlineStyle = isMatched ? "background:#047857 !important;border:2px solid #065f46 !important;color:#ffffff !important;opacity:1 !important;" : isWrong ? "background:#b91c1c !important;border:2px solid #991b1b !important;color:#ffffff !important;opacity:1 !important;" : isSel ? "background:rgba(59,130,246,0.22) !important;border:2px solid #3b82f6 !important;color:inherit !important;opacity:1 !important;" : "";
             return `<button type="button" class="${cls}"${inlineStyle ? ` style="${inlineStyle}"` : ""} data-match-left="${fn.esc(itemId)}" ${isMatched ? "disabled" : ""}>${isMatched ? "✓ " : ""}${fn.escMath(li.text)}</button>`;
           }).join("")}
             </div>
@@ -23944,7 +24057,7 @@ ${found}` : found;
             const isSel = !isMatched && selRightId === itemId;
             const isWrong = !isMatched && wrongRightId === itemId;
             const cls = `match-item ${isMatched ? "matched" : isWrong ? "wrong" : isSel ? "selected" : ""}`;
-            const inlineStyle = isMatched ? "background:#10b981 !important;border:2px solid #059669 !important;color:#ffffff !important;opacity:1 !important;" : isWrong ? "background:#ef4444 !important;border:2px solid #dc2626 !important;color:#ffffff !important;opacity:1 !important;" : isSel ? "background:rgba(59,130,246,0.22) !important;border:2px solid #3b82f6 !important;color:inherit !important;opacity:1 !important;" : "";
+            const inlineStyle = isMatched ? "background:#047857 !important;border:2px solid #065f46 !important;color:#ffffff !important;opacity:1 !important;" : isWrong ? "background:#b91c1c !important;border:2px solid #991b1b !important;color:#ffffff !important;opacity:1 !important;" : isSel ? "background:rgba(59,130,246,0.22) !important;border:2px solid #3b82f6 !important;color:inherit !important;opacity:1 !important;" : "";
             return `<button type="button" class="${cls}"${inlineStyle ? ` style="${inlineStyle}"` : ""} data-match-right="${fn.esc(itemId)}" ${isMatched ? "disabled" : ""}>${isMatched ? "✓ " : ""}${fn.escMath(ri.text)}</button>`;
           }).join("")}
             </div>
@@ -23957,12 +24070,14 @@ ${found}` : found;
           if (drillRows.length >= 6) return;
           const tbl = useEnQr && chItem.tableEn ? chItem.tableEn : chItem.table;
           if (tbl && Array.isArray(tbl.rows) && tbl.rows.length) {
-            tbl.rows.slice(0, 2).forEach((r2, ri) => {
+            expandPairedTableRowsPortal(tbl).slice(0, 4).forEach((entry, ri) => {
+              const r2 = entry.row;
+              const hdrs = entry.headers;
               if (drillRows.length < 6) {
                 drillRows.push({
                   id: `tbl_${state.qrSubjectId}_${chItem.id}_${ri}`,
-                  prompt: `Ch ${chItem.id} · ${tbl.headers[0] || fn.t("Topic", "विषय")}: ${r2[0] || ""}`,
-                  answer: tbl.headers.slice(1).map((h, hi) => `${h}: ${r2[hi + 1] || ""}`).join(" | ")
+                  prompt: `Ch ${chItem.id} · ${hdrs[0] || fn.t("Topic", "विषय")}: ${r2[0] || ""}`,
+                  answer: hdrs.slice(1).map((h, hi) => `${h}: ${r2[hi + 1] || ""}`).join(" | ")
                 });
               }
             });
@@ -24412,7 +24527,7 @@ ${found}` : found;
         window.localStorage.setItem("abhyasos_feed_notices_seen_v1", JSON.stringify([...seenSet].slice(-500)));
       } catch (e) {
       }
-      listEl.innerHTML = parts.length ? parts.join("") : `<div style="padding:18px;text-align:center;color:#64748b">${fn.t("No notices in this section yet. Tap Refresh to fetch again.", "इस भाग में अभी कोई सूचना नहीं है। फिर fetch करने के लिए Refresh दबाएँ।")}</div>`;
+      listEl.innerHTML = parts.length ? parts.join("") : `<div style="padding:18px;text-align:center;color:var(--muted)">${fn.t("No notices in this section yet. Tap Refresh to fetch again.", "इस भाग में अभी कोई सूचना नहीं है। फिर fetch करने के लिए Refresh दबाएँ।")}</div>`;
       const boardBtn = document.getElementById("btnPortalOpenBoardNotices");
       if (boardBtn) {
         boardBtn.onclick = function() {
@@ -24443,7 +24558,7 @@ ${found}` : found;
         </div>
         <button type="button" class="btn btn-sm" id="btnPortalNoticesRefresh">🔄 ${fn.t("Refresh / Fetch Now", "Refresh करें")}</button>
       </div>
-      <p style="font-size:12.5px;color:#475569;line-height:1.55;margin:8px 2px">${fn.t(
+      <p style="font-size:12.5px;color:var(--muted);line-height:1.55;margin:8px 2px">${fn.t(
         "This page auto-fetches on open from official sources (daily sync). Tap Refresh anytime to fetch again right now. Every notice shows full details with the official PDF source link at the bottom.",
         "यह पेज खुलने पर आधिकारिक स्रोतों से auto-fetch करता है (रोज़ sync)। कभी भी Refresh दबाकर अभी फिर fetch कर सकते हैं। हर सूचना में पूरी जानकारी और नीचे आधिकारिक PDF source link दिखता है।"
       )}</p>
@@ -26727,7 +26842,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
         catalog.push({
           id: p.id,
           category: "models",
-          categoryLabel: "Official BSEB Model Set",
+          categoryLabel: fn.t("Official BSEB Model Set", "आधिकारिक BSEB मॉडल सेट"),
           subjectId: p.subjectId,
           subjectHindi: p.subjectHindi,
           year: p.year,
@@ -26745,11 +26860,11 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
       });
       const sentupYears = [2026, 2025, 2024, 2023, 2022, 2021, 2020, 2019, 2018];
       const ncertThemes = [
-        { key: "line1", hi: "NCERT Line-by-Line Master — Part I (Units 1–2)", ur: "این سی ای آر ٹی مکمل مشق — حصہ اول (نثر و خاکہ)", diff: "ncert" },
-        { key: "line2", hi: "NCERT Line-by-Line Master — Part II (Core Chapters)", ur: "این سی ای آر ٹی مکمل مشق — حصہ دوم (افسانہ و انشائیہ)", diff: "ncert" },
-        { key: "exemplar", hi: "NCERT Exemplar Conceptual & Assertion-Reason Set", ur: "تصوراتی و ادبی تنقید ماسٹر سیٹ (Exemplar)", diff: "ncert" },
-        { key: "diagram", hi: "Diagram, Formula & Key-Term Master Drill", ur: "اردو قواعد، اصنافِ ادب اور شعری اصطلاحات ماسٹر سیٹ", diff: "ncert" },
-        { key: "full", hi: "Complete Syllabus NCERT Mastery Paper", ur: "مکمل نصاب این سی ای آر ٹی ماسٹر پیپر", diff: "ncert" }
+        { key: "line1", hi: "NCERT Line-by-Line Master — भाग I (इकाई 1–2)", en: "NCERT Line-by-Line Master — Part I (Units 1–2)", ur: "این سی ای آر ٹی مکمل مشق — حصہ اول (نثر و خاکہ)", diff: "ncert" },
+        { key: "line2", hi: "NCERT Line-by-Line Master — भाग II (मुख्य अध्याय)", en: "NCERT Line-by-Line Master — Part II (Core Chapters)", ur: "این سی ای آر ٹی مکمل مشق — حصہ دوم (افسانہ و انشائیہ)", diff: "ncert" },
+        { key: "exemplar", hi: "NCERT Exemplar व अभिकथन-तर्क मास्टर सेट", en: "NCERT Exemplar Conceptual & Assertion-Reason Set", ur: "تصوراتی و ادبی تنقید ماسٹر سیٹ (Exemplar)", diff: "ncert" },
+        { key: "diagram", hi: "आरेख, सूत्र व मुख्य शब्द मास्टर अभ्यास", en: "Diagram, Formula & Key-Term Master Drill", ur: "اردو قواعد، اصنافِ ادب اور شعری اصطلاحات ماسٹر سیٹ", diff: "ncert" },
+        { key: "full", hi: "संपूर्ण पाठ्यक्रम NCERT मास्टर पेपर", en: "Complete Syllabus NCERT Mastery Paper", ur: "مکمل نصاب این سی ای آر ٹی ماسٹر پیپر", diff: "ncert" }
       ];
       subs.forEach((sub) => {
         const bp = fn.getBoardBlueprint(sub.id);
@@ -26760,12 +26875,12 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
         catalog.push({
           id: `expected-2027-${sub.id}`,
           category: "models",
-          categoryLabel: `${activeYr} Expected Full Board Set`,
+          categoryLabel: fn.t(`${activeYr} Expected Full Board Set`, `${activeYr} संभावित पूर्ण बोर्ड सेट`),
           subjectId: sub.id,
           subjectHindi: sub.nameHindi,
           year: activeYr,
-          title: isUr ? `متوقع مکمل بورڈ پیپر ${activeYr} — ${sub.nameHindi}` : `Expected Full Board Paper ${activeYr} — ${sub.nameHindi}`,
-          patternLabel: isUr ? `بہار بورڈ پیٹرن (۳ گھنٹے ۱۵ منٹ): ${bp.mcqTotal} معروضی (${bp.mcqCap} حل کریں) · ${bp.shortTotal} مختصر (${bp.shortCap}) · ${bp.longTotal} طویل (${bp.longCap})` : `Exact ${marks}-Mark Pattern (3h 15m): ${bp.mcqTotal} MCQs (Attempt ${bp.mcqCap}) · ${bp.shortTotal} Short (${bp.shortCap}) · ${bp.longTotal} Long (${bp.longCap})`,
+          title: isUr ? `متوقع مکمل بورڈ پیپر ${activeYr} — ${sub.nameHindi}` : fn.t(`Expected Full Board Paper ${activeYr} — ${sub.nameEnglish || sub.nameHindi}`, `संभावित पूर्ण बोर्ड पेपर ${activeYr} — ${sub.nameHindi}`),
+          patternLabel: isUr ? `بہار بورڈ پیٹرن (۳ گھنٹے ۱۵ منٹ): ${bp.mcqTotal} معروضی (${bp.mcqCap} حل کریں) · ${bp.shortTotal} مختصر (${bp.shortCap}) · ${bp.longTotal} طویل (${bp.longCap})` : fn.t(`Exact ${marks}-Mark Pattern (3h 15m): ${bp.mcqTotal} MCQs (Attempt ${bp.mcqCap}) · ${bp.shortTotal} Short (${bp.shortCap}) · ${bp.longTotal} Long (${bp.longCap})`, `पूर्ण ${marks}-अंक पैटर्न (3घं 15मि): ${bp.mcqTotal} MCQ (${bp.mcqCap} हल करें) · ${bp.shortTotal} लघु (${bp.shortCap}) · ${bp.longTotal} दीर्घ (${bp.longCap})`),
           totalMarks: marks,
           durationMinutes: 195,
           predictedTopics: (sub.chapterSummaries || []).slice(0, 4).map((c) => c.titleHindi),
@@ -26779,17 +26894,18 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
         });
         sentupYears.forEach((yr, idx) => {
           const isComp = idx % 2 === 1;
-          const kindLabel = isComp ? "Compartment Paper" : "Sent-Up Exam Paper";
-          const title = isUr ? `بہار بورڈ ${isComp ? "کمپارٹمنٹل" : "سینٹ اپ"} امتحان ${yr} — ${sub.nameHindi}` : `BSEB ${kindLabel} ${yr} — ${sub.nameHindi}`;
+          const kindLabelEn = isComp ? "Compartment Paper" : "Sent-Up Exam Paper";
+          const kindLabelHi = isComp ? "कम्पार्टमेंट पेपर" : "सेंट-अप परीक्षा पेपर";
+          const title = isUr ? `بہار بورڈ ${isComp ? "کمپارٹمنٹل" : "سینٹ اپ"} امتحان ${yr} — ${sub.nameHindi}` : fn.t(`BSEB ${kindLabelEn} ${yr} — ${sub.nameEnglish || sub.nameHindi}`, `BSEB ${kindLabelHi} ${yr} — ${sub.nameHindi}`);
           catalog.push({
             id: `sentup-${sub.id}-${yr}`,
             category: "sentup",
-            categoryLabel: `BSEB ${kindLabel}`,
+            categoryLabel: fn.t(`BSEB ${kindLabelEn}`, `BSEB ${kindLabelHi}`),
             subjectId: sub.id,
             subjectHindi: sub.nameHindi,
             year: yr,
             title,
-            patternLabel: isUr ? `پری بورڈ پیٹرن (${marks} نمبر · ۳ گھنٹے ۱۵ منٹ): ${bp.mcqTotal} معروضی (${bp.mcqCap}) · ${bp.shortTotal} مختصر (${bp.shortCap}) · ${bp.longTotal} طویل (${bp.longCap})` : `Exact ${marks}-Mark ${kindLabel} · ${bp.mcqTotal}→${bp.mcqCap} MCQs · ${bp.shortTotal}→${bp.shortCap} (2M) · ${bp.longTotal}→${bp.longCap} (5M) · 195 Min`,
+            patternLabel: isUr ? `پری بورڈ پیٹرن (${marks} نمبر · ۳ گھنٹے ۱۵ منٹ): ${bp.mcqTotal} معروضی (${bp.mcqCap}) · ${bp.shortTotal} مختصر (${bp.shortCap}) · ${bp.longTotal} طویل (${bp.longCap})` : fn.t(`Exact ${marks}-Mark ${kindLabelEn} · ${bp.mcqTotal}→${bp.mcqCap} MCQs · ${bp.shortTotal}→${bp.shortCap} (2M) · ${bp.longTotal}→${bp.longCap} (5M) · 195 Min`, `${marks}-अंक ${kindLabelHi} · ${bp.mcqTotal}→${bp.mcqCap} MCQ · ${bp.shortTotal}→${bp.shortCap} (2M) · ${bp.longTotal}→${bp.longCap} (5M) · 195 मि`),
             totalMarks: marks,
             durationMinutes: 195,
             predictedTopics: (sub.chapterSummaries || []).slice(idx % Math.max(1, chCount - 2), idx % Math.max(1, chCount - 2) + 3).map((c) => c.titleHindi),
@@ -26810,12 +26926,12 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
           catalog.push({
             id: `ncert-${sub.id}-${th.key}`,
             category: "ncert",
-            categoryLabel: "NCERT Exemplar & Master",
+            categoryLabel: fn.t("NCERT Exemplar & Master", "NCERT एक्ज़ेम्पलर व मास्टर"),
             subjectId: sub.id,
             subjectHindi: sub.nameHindi,
             year: 2026,
-            title: isUr ? `${th.ur} — ${sub.nameHindi}` : `${th.hi} — ${sub.nameHindi}`,
-            patternLabel: isUr ? "تصوراتی اور نصابی معروضی + مختصر سوالات · ۴۵ منٹ" : "Conceptual, Diagram & Assertion-Reason Practice · 45 Min",
+            title: isUr ? `${th.ur} — ${sub.nameHindi}` : `${fn.t(th.en, th.hi)} — ${fn.useEnglishFor(sub.id) ? (sub.nameEnglish || sub.nameHindi) : sub.nameHindi}`,
+            patternLabel: isUr ? "تصوراتی اور نصابی معروضی + مختصر سوالات · ۴۵ منٹ" : fn.t("Conceptual, Diagram & Assertion-Reason Practice · 45 Min", "अवधारणा, आरेख व कथन-कारण अभ्यास · 45 मिनट"),
             totalMarks: 40,
             durationMinutes: 45,
             predictedTopics: (sub.chapterSummaries || []).slice(0, 3).map((c) => c.titleHindi),
@@ -26831,16 +26947,16 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
         });
         for (let n2 = 1; n2 <= 10; n2++) {
           const isRapid = n2 >= 6;
-          const title = isRapid ? isUr ? `۱۵ منٹ تیز رفتار مشق (Rapid Drill) — سیٹ ${n2} · ${sub.nameHindi}` : `15-Minute Rapid Drill — Set ${n2} (${sub.nameHindi})` : isUr ? `بورڈ VVI گیس پیپر — سیٹ ${n2} · ${sub.nameHindi}` : `Board VVI Guess Paper — Set ${n2} (${sub.nameHindi})`;
+          const title = isRapid ? isUr ? `۱۵ منٹ تیز رفتار مشق (Rapid Drill) — سیٹ ${n2} · ${sub.nameHindi}` : fn.t(`15-Minute Rapid Drill — Set ${n2} (${sub.nameEnglish || sub.nameHindi})`, `15-मिनट रैपिड अभ्यास — सेट ${n2} (${sub.nameHindi})`) : isUr ? `بورڈ VVI گیس پیپر — سیٹ ${n2} · ${sub.nameHindi}` : fn.t(`Board VVI Guess Paper — Set ${n2} (${sub.nameEnglish || sub.nameHindi})`, `बोर्ड VVI गेस पेपर — सेट ${n2} (${sub.nameHindi})`);
           catalog.push({
             id: `vvi-${sub.id}-set${n2}`,
             category: "vvi",
-            categoryLabel: isRapid ? "15-Min Rapid Drill" : "Board VVI Guess Set",
+            categoryLabel: isRapid ? fn.t("15-Min Rapid Drill", "15-मिनट रैपिड अभ्यास") : fn.t("Board VVI Guess Set", "बोर्ड VVI गेस सेट"),
             subjectId: sub.id,
             subjectHindi: sub.nameHindi,
             year: 2026,
             title,
-            patternLabel: isRapid ? isUr ? "۲۰ اہم ترین معروضی سوالات · ۱۵ منٹ اسپیڈ ڈرل" : "20 High-Yield MCQs · 15-Min Speed Drill" : isUr ? `اہم ترین بورڈ گیس پیپر: ۳۵ معروضی + ۸ مختصر + ۳ طویل` : `High-Probability Board Guess: 35 MCQs · 8 Short (2M) · 3 Long (5M)`,
+            patternLabel: isRapid ? isUr ? "۲۰ اہم ترین معروضی سوالات · ۱۵ منٹ اسپیڈ ڈرل" : fn.t("20 High-Yield MCQs · 15-Min Speed Drill", "20 प्रमुख MCQ · 15-मिनट तेज़ अभ्यास") : isUr ? `اہم ترین بورڈ گیس پیپر: ۳۵ معروضی + ۸ مختصر + ۳ طویل` : fn.t("High-Probability Board Guess: 35 MCQs · 8 Short (2M) · 3 Long (5M)", "महत्वपूर्ण बोर्ड गेस पेपर: 35 MCQ · 8 लघु (2M) · 3 दीर्घ (5M)"),
             totalMarks: isRapid ? 20 : 66,
             durationMinutes: isRapid ? 15 : 90,
             predictedTopics: [],
@@ -27346,12 +27462,12 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
         html += `<div class="card" style="margin:10px 0;">🔒 ${fn.t("Exam Packs are currently restricted by Admin for your level.", "Exam Packs अभी admin द्वारा आपके स्तर के लिए बंद हैं।")}</div>`;
       }
       if (fn.isPortalFeatureActive("official_notices") || fn.isPortalFeatureActive("exam_packs")) {
-        html += `<div style="border:1.5px solid var(--border,#e2e8f0);border-radius:14px;padding:11px;margin:10px 0;background:#fff">
+        html += `<div style="border:1.5px solid var(--border);border-radius:14px;padding:11px;margin:10px 0;background:var(--card);color:var(--ink)">
         <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap">
-          <b style="font-size:14px">🔔 ${fn.t("Official Notices — Board + JEE + NEET", "आधिकारिक सूचनाएँ — बोर्ड + JEE + NEET")}</b>
+          <b style="font-size:14px;color:var(--ink)">🔔 ${fn.t("Official Notices — Board + JEE + NEET", "आधिकारिक सूचनाएँ — बोर्ड + JEE + NEET")}</b>
           <button type="button" class="btn btn-primary btn-sm" id="btnPortalOpenNoticesPage">${fn.t("Open Notices Page", "सूचना पेज खोलें")}<span data-portal-notices-badge></span> →</button>
         </div>
-        <div style="font-size:12px;color:#64748b;margin-top:4px">${fn.t("Full details + official PDF source link on every notice. Auto-fetches on open; Refresh button inside.", "हर सूचना में पूरी जानकारी + आधिकारिक PDF source link। खुलने पर auto-fetch; अंदर Refresh button है।")}</div>
+        <div style="font-size:12px;color:var(--muted);margin-top:4px">${fn.t("Full details + official PDF source link on every notice. Auto-fetches on open; Refresh button inside.", "हर सूचना में पूरी जानकारी + आधिकारिक PDF source link। खुलने पर auto-fetch; अंदर Refresh button है।")}</div>
       </div>`;
       }
       html += `
@@ -27779,7 +27895,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
               <span>🎯 ${fn.t("Daily Goal Progress", "दैनिक लक्ष्य प्रगति")}</span>
               <span style="color:var(--brand);">${solvedToday}/${state.targetDailyGoal} (${pct}%)</span>
             </div>
-            <div class="bar-track" style="margin:0;"><div class="bar-fill ${pct >= 100 ? "high" : "mid"}" style="width:${pct}%;"></div></div>
+            ${solvedToday === 0 ? `<div style="font-size:11.6px;color:var(--muted);padding:4px 0;">🌱 ${fn.t("0 questions/cards completed today — start a quick revision set or test to kick off today's streak!", "आज अभी तक 0 प्रश्न/कार्ड हुए हैं — स्ट्रीक शुरू करने के लिए तुरंत अभ्यास या टेस्ट खोलें!")}</div>` : `<div class="bar-track" style="margin:0;"><div class="bar-fill ${pct >= 100 ? "high" : "mid"}" style="width:${pct}%;"></div></div>`}
           </div>
           <div style="display:flex;justify-content:flex-end;">
             <button type="button" class="btn btn-primary btn-sm" id="btnStreakPracticeNow">🚀 ${fn.t("Practice Daily Target", "दैनिक लक्ष्य अभ्यास")}</button>

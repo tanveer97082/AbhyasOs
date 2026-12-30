@@ -61,7 +61,7 @@ internal fun SettingsActivity.refreshGoogleAuthUi() {
             role != "student" -> role.replaceFirstChar { it.uppercase() }
             else -> "Google"
         }
-        binding.cardUpdates.tvAuthTitle.text = if (isEn) "Signed in · Tap to Sign Out" else "साइन इन · साइन आउट करने के लिए टैप करें"
+        binding.cardUpdates.tvAuthTitle.text = if (isEn) "Signed in · Tap to Sign Out" else "लॉग-इन सक्रिय · साइन आउट करने के लिए टैप करें"
         binding.cardUpdates.tvGoogleAuthStatus.text =
             "$rolePrefix: " + user.email.ifBlank { user.displayName.ifBlank { "Account linked" } }
     } else {
@@ -201,28 +201,33 @@ internal fun SettingsActivity.runGoogleAuthToggle() {
     binding.cardUpdates.rowGoogleAuth.isEnabled = false
     lifecycleScope.launch {
         try {
+            val isEn = AppPreferences.getStudyMedium(hostActivity) == StudyMedium.ENGLISH
             if (GoogleSignInManager.currentUser(hostActivity) != null) {
                 GoogleSignInManager.signOut(hostActivity)
                 refreshGoogleAuthUi()
-                Toast.makeText(hostActivity, "Signed out of Google", Toast.LENGTH_SHORT).show()
+                Toast.makeText(
+                    hostActivity,
+                    if (isEn) "Signed out of Google" else "Google से साइन आउट हो गया",
+                    Toast.LENGTH_SHORT
+                ).show()
             } else {
-                val isEn = AppPreferences.getStudyMedium(hostActivity) == StudyMedium.ENGLISH
                 if (!GoogleSignInManager.confirmPolicyConsent(hostActivity, isEn)) {
                     return@launch
                 }
                 val result = GoogleSignInManager.signIn(hostActivity)
                 refreshGoogleAuthUi()
                 result.onSuccess { user ->
+                    val name = user.displayName.ifBlank { user.email.ifBlank { if (isEn) "Student" else "छात्र" } }
                     Toast.makeText(
                         hostActivity,
-                        "Welcome, ${user.displayName.ifBlank { user.email.ifBlank { "Student" } }}!",
+                        if (isEn) "Welcome, $name!" else "स्वागत है, $name!",
                         Toast.LENGTH_SHORT
                     ).show()
                 }
                 result.onFailure { err ->
                     Toast.makeText(
                         hostActivity,
-                        "Google sign-in failed: ${err.message ?: "Please try again"}",
+                        if (isEn) "Google sign-in failed: ${err.message ?: "Please try again"}" else "Google साइन इन विफल: ${err.message ?: "पुनः प्रयास करें"}",
                         Toast.LENGTH_LONG
                     ).show()
                 }

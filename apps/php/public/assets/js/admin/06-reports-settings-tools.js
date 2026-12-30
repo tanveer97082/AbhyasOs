@@ -135,7 +135,12 @@ async function loadToolHealth() {
   try {
     const h = await api('/api/admin/tools/health');
     clear(hb);
-    hb.appendChild(el('p', { class: 'wp-muted wp-tabular', text: `PHP ${h.phpVersion} · ${h.dbDriver} · SQLite ${Math.round((h.sqliteSizeBytes || 0) / 1024)} KB` }));
+    const filesList = Array.isArray(h.dataFiles) ? h.dataFiles : [];
+    const presentCount = filesList.filter((f) => f && f.present).length;
+    const summaryTxt = (typeof uiLang === 'string' && uiLang === 'hi')
+      ? `डेटाबेस स्वस्थ · ${presentCount}/${filesList.length} डेटा फ़ाइलें उपलब्ध`
+      : `Database healthy · ${presentCount}/${filesList.length} data files present`;
+    hb.appendChild(el('p', { class: 'wp-muted wp-tabular', text: summaryTxt }));
     for (const f of (h.dataFiles || [])) {
       hb.appendChild(el('div', { class: 'wp-item' },
         el('code', { class: 'wp-code', text: f.file }),

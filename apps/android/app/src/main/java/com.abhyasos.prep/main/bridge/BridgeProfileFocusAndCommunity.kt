@@ -380,16 +380,19 @@ internal fun MainActivity.bridgeRequestGoogleSignIn() {
         result.exceptionOrNull()?.let { obj.put("error", it.message ?: "Google sign-in failed") }
         val payload = obj.toString()
         host.syncAuthResultToChromeAndWebView(payload)
+        val isEn = AppPreferences.getStudyMedium(host) == StudyMedium.ENGLISH
         result.onSuccess { user ->
             if (!host.isFinishing && !host.isDestroyed) {
-                host.showActionError(
-                    "Welcome, ${user.displayName.ifBlank { user.email.ifBlank { "Student" } }}!"
-                )
+                val name = user.displayName.ifBlank { user.email.ifBlank { if (isEn) "Student" else "छात्र" } }
+                host.showActionError(if (isEn) "Welcome, $name!" else "स्वागत है, $name!")
             }
         }
         result.onFailure { err ->
             if (!host.isFinishing && !host.isDestroyed) {
-                host.showActionError("Google sign-in failed: ${err.message ?: "Please try again"}")
+                host.showActionError(
+                    if (isEn) "Google sign-in failed: ${err.message ?: "Please try again"}"
+                    else "Google साइन इन विफल: ${err.message ?: "पुनः प्रयास करें"}"
+                )
             }
         }
     }
@@ -460,10 +463,10 @@ internal fun MainActivity.bridgeTriggerAutoGoogleOneTap() {
         if (result.isSuccess && !host.isFinishing && !host.isDestroyed) {
             val payload = GoogleSignInManager.authStateJson(host)
             host.syncAuthResultToChromeAndWebView(payload)
+            val isEn = AppPreferences.getStudyMedium(host) == StudyMedium.ENGLISH
             result.getOrNull()?.let { user ->
-                host.showActionError(
-                    "Welcome, ${user.displayName.ifBlank { user.email.ifBlank { "Student" } }}!"
-                )
+                val name = user.displayName.ifBlank { user.email.ifBlank { if (isEn) "Student" else "छात्र" } }
+                host.showActionError(if (isEn) "Welcome, $name!" else "स्वागत है, $name!")
             }
         }
     }
@@ -507,7 +510,9 @@ private fun MainActivity.bridgeEmailPasswordAuth(email: String?, password: Strin
         host.syncAuthResultToChromeAndWebView(payload)
         result.onSuccess { user ->
             if (!host.isFinishing && !host.isDestroyed) {
-                host.showActionError("Welcome, ${user.email.ifBlank { "Student" }}!")
+                val isEn = AppPreferences.getStudyMedium(host) == StudyMedium.ENGLISH
+                val name = user.email.ifBlank { if (isEn) "Student" else "छात्र" }
+                host.showActionError(if (isEn) "Welcome, $name!" else "स्वागत है, $name!")
             }
         }
     }

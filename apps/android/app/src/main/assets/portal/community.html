@@ -30,9 +30,9 @@
       --border: #e2e8f0;
       --ink: #0f172a;
       --muted: #475569;
-      --accent: #059669;
+      --accent: #047857;
       --accent-ink: #ffffff;
-      --accent-soft: rgba(5, 150, 105, 0.12);
+      --accent-soft: rgba(4, 120, 87, 0.12);
       --danger: #b91c1c;
       --danger-soft: rgba(185, 28, 28, 0.1);
     }
@@ -180,12 +180,12 @@
   <div class="toast-inline" id="inlineToast" hidden></div>
 
   <div class="pill-row" id="scopeBar" hidden>
-    <button type="button" class="pill active" data-scope="all">All</button>
-    <button type="button" class="pill" data-scope="district">My District</button>
+    <button type="button" class="pill active" data-scope="all" id="btnScopeAll">All</button>
+    <button type="button" class="pill" data-scope="district" id="btnScopeDistrict">My District</button>
   </div>
 
   <main class="main" id="mainView">
-    <div class="empty">Loading groups…</div>
+    <div class="empty" id="initialLoading">Loading groups…</div>
   </main>
 
   <form class="composer" id="composer" hidden>
@@ -202,6 +202,7 @@
         activeGroup: null,
         messages: [],
         scope: 'all',
+        medium: 'hi',
         loading: false,
         error: '',
       };
@@ -212,11 +213,30 @@
       var btnBack = document.getElementById('btnBack');
       var btnRefresh = document.getElementById('btnRefresh');
       var scopeBar = document.getElementById('scopeBar');
+      var btnScopeAll = document.getElementById('btnScopeAll');
+      var btnScopeDistrict = document.getElementById('btnScopeDistrict');
       var composer = document.getElementById('composer');
       var msgInput = document.getElementById('msgInput');
       var btnSend = document.getElementById('btnSend');
       var inlineToast = document.getElementById('inlineToast');
       var toastTimer = null;
+
+      function isEn() {
+        return String(state.medium || '').toLowerCase() === 'en';
+      }
+      function t(en, hi) {
+        return isEn() ? en : hi;
+      }
+
+      function applyLanguageStatic() {
+        document.documentElement.lang = isEn() ? 'en' : 'hi';
+        if (btnScopeAll) btnScopeAll.textContent = t('All', 'सभी');
+        if (btnScopeDistrict) btnScopeDistrict.textContent = t('My District', 'मेरा जिला');
+        if (msgInput) msgInput.placeholder = t('Write a doubt or reply anonymously…', 'अपना प्रश्न या उत्तर गुमनाम रूप से लिखें…');
+        if (btnSend) btnSend.textContent = t('Send', 'भेजें');
+        if (btnBack) btnBack.setAttribute('aria-label', t('Back', 'पीछे'));
+        if (btnRefresh) btnRefresh.setAttribute('aria-label', t('Refresh', 'रीफ़्रेश'));
+      }
 
       function normalizeTheme(raw) {
         var val = String(raw || '').trim().toLowerCase();
@@ -241,20 +261,37 @@
         applyTheme(typeof themeOrDark === 'string' ? themeOrDark : (themeOrDark ? 'abhyas-dark' : 'abhyas-light'), '');
       };
 
+      window.setStudyMedium = function (med) {
+        state.medium = String(med || '').toLowerCase() === 'en' ? 'en' : 'hi';
+        applyLanguageStatic();
+        render();
+      };
+
       window.syncFromNative = function (payloadJson) {
         try {
           var data = typeof payloadJson === 'string' ? JSON.parse(payloadJson) : (payloadJson || {});
           applyTheme(data.themeMode || (data.dark ? 'abhyas-dark' : 'abhyas-light'), data.accentColor || '');
+          if (data.studyMedium) {
+            state.medium = String(data.studyMedium).toLowerCase() === 'en' ? 'en' : 'hi';
+            applyLanguageStatic();
+            render();
+          }
         } catch (_e) { /* ignore */ }
       };
 
       try {
-        if (window.AndroidBridge && typeof window.AndroidBridge.getThemeMode === 'function') {
-          var initTheme = window.AndroidBridge.getThemeMode();
-          var initAccent = typeof window.AndroidBridge.getCustomAccentHex === 'function' ? window.AndroidBridge.getCustomAccentHex() : '';
-          applyTheme(initTheme, initAccent);
+        if (window.AndroidBridge) {
+          if (typeof window.AndroidBridge.getThemeMode === 'function') {
+            var initTheme = window.AndroidBridge.getThemeMode();
+            var initAccent = typeof window.AndroidBridge.getCustomAccentHex === 'function' ? window.AndroidBridge.getCustomAccentHex() : '';
+            applyTheme(initTheme, initAccent);
+          }
+          if (typeof window.AndroidBridge.getStudyMedium === 'function') {
+            state.medium = String(window.AndroidBridge.getStudyMedium() || '').toLowerCase() === 'en' ? 'en' : 'hi';
+          }
         }
       } catch (_e) { /* ignore */ }
+      applyLanguageStatic();
 
       function showToast(msg) {
         if (!inlineToast) return;
@@ -279,23 +316,25 @@
         composer.hidden = !inChat;
 
         if (inChat) {
-          hdrTitle.textContent = state.activeGroup.name || state.activeGroup.title || 'Group Chat';
-          hdrSub.textContent = state.activeGroup.class_id ? ('Class ' + state.activeGroup.class_id + ' · Anonymous') : 'Anonymous Group';
+          hdrTitle.textContent = state.activeGroup.name || state.activeGroup.title || t('Group Chat', 'ग्रुप चैट');
+          hdrSub.textContent = state.activeGroup.class_id
+            ? (t('Class ', 'कक्षा ') + state.activeGroup.class_id + t(' · Anonymous', ' · गुमनाम'))
+            : t('Anonymous Group', 'गुमनाम समूह');
         } else {
-          hdrTitle.textContent = 'Community Chat';
-          hdrSub.textContent = 'Class-wise Anonymous Groups';
+          hdrTitle.textContent = t('Community Chat', 'कम्युनिटी चैट');
+          hdrSub.textContent = t('Class-wise Anonymous Groups', 'कक्षा-वार गुमनाम समूह');
         }
 
         if (state.loading) {
-          mainView.innerHTML = '<div class="empty">Loading…</div>';
+          mainView.innerHTML = '<div class="empty">' + esc(t('Loading…', 'लोड हो रहा है…')) + '</div>';
           return;
         }
         if (state.error) {
           mainView.innerHTML =
             '<div class="err-box">' +
-              '<div style="font-weight:700;margin-bottom:6px;">Unable to load community</div>' +
+              '<div style="font-weight:700;margin-bottom:6px;">' + esc(t('Unable to load community', 'कम्युनिटी लोड नहीं हो सकी')) + '</div>' +
               '<div>' + esc(state.error) + '</div>' +
-              '<button type="button" class="btn" id="btnRetryErr" style="margin-top:10px;">Retry</button>' +
+              '<button type="button" class="btn" id="btnRetryErr" style="margin-top:10px;">' + esc(t('Retry', 'पुनः प्रयास करें')) + '</button>' +
             '</div>';
           var retry = document.getElementById('btnRetryErr');
           if (retry) retry.onclick = function () { inChat ? fetchMessages() : fetchGroups(); };
@@ -304,15 +343,17 @@
 
         if (!inChat) {
           if (!state.groups.length) {
-            mainView.innerHTML = '<div class="empty">No active groups available right now.<button type="button" class="btn" id="btnRetryEmpty">Refresh</button></div>';
+            mainView.innerHTML = '<div class="empty">' + esc(t('No active groups available right now.', 'अभी कोई सक्रिय समूह उपलब्ध नहीं है।')) + '<button type="button" class="btn" id="btnRetryEmpty">' + esc(t('Refresh', 'रीफ़्रेश')) + '</button></div>';
             var r2 = document.getElementById('btnRetryEmpty');
             if (r2) r2.onclick = fetchGroups;
             return;
           }
           mainView.innerHTML = state.groups.map(function (g, idx) {
-            var name = g.name || g.title || ('Group ' + (g.id || idx + 1));
-            var desc = g.description || (g.subject_id ? g.subject_id : 'Anonymous student discussion');
-            var count = g.message_count != null ? (g.message_count + ' msgs') : (g.class_id ? ('Class ' + g.class_id) : 'Open');
+            var name = g.name || g.title || (t('Group ', 'समूह ') + (g.id || idx + 1));
+            var desc = g.description || (g.subject_id ? g.subject_id : t('Anonymous student discussion', 'गुमनाम छात्र चर्चा'));
+            var count = g.message_count != null
+              ? (g.message_count + t(' msgs', ' संदेश'))
+              : (g.class_id ? (t('Class ', 'कक्षा ') + g.class_id) : t('Open', 'खुला'));
             return '<button type="button" class="group-item" data-idx="' + idx + '">' +
               '<div style="min-width:0;">' +
                 '<div class="group-name">' + esc(name) + '</div>' +
@@ -334,11 +375,11 @@
         }
 
         if (!state.messages.length) {
-          mainView.innerHTML = '<div class="empty">No messages yet. Ask the first question below!</div>';
+          mainView.innerHTML = '<div class="empty">' + esc(t('No messages yet. Ask the first question below!', 'अभी कोई संदेश नहीं। नीचे पहला प्रश्न पूछें!')) + '</div>';
           return;
         }
         mainView.innerHTML = state.messages.map(function (m) {
-          var author = m.display_name || m.author_name || m.anon_name || 'Student';
+          var author = m.display_name || m.author_name || m.anon_name || t('Student', 'छात्र');
           var ts = m.created_at || m.timestamp || '';
           var body = m.content || m.message || m.text || '';
           return '<div class="msg">' +
@@ -360,7 +401,7 @@
           window.AndroidBridge.fetchCommunityGroups('portal_groups');
         } else {
           state.loading = false;
-          state.error = 'Native community bridge unavailable.';
+          state.error = t('Native community bridge unavailable.', 'नेटिव कम्युनिटी ब्रिज उपलब्ध नहीं है।');
           render();
         }
       }
@@ -374,7 +415,7 @@
           window.AndroidBridge.fetchCommunityMessages('portal_msgs', Number(state.activeGroup.id || 0), 0, state.scope, '');
         } else {
           state.loading = false;
-          state.error = 'Native community bridge unavailable.';
+          state.error = t('Native community bridge unavailable.', 'नेटिव कम्युनिटी ब्रिज उपलब्ध नहीं है।');
           render();
         }
       }
@@ -384,12 +425,12 @@
         try {
           var data = typeof raw === 'string' ? JSON.parse(raw) : raw;
           if (!data || data.ok === false) {
-            state.error = (data && data.error) || 'Could not load groups.';
+            state.error = (data && data.error) || t('Could not load groups.', 'समूह लोड नहीं हो सके।');
           } else {
             state.groups = Array.isArray(data.groups) ? data.groups : (Array.isArray(data.data) ? data.data : []);
           }
         } catch (e) {
-          state.error = 'Invalid server response.';
+          state.error = t('Invalid server response.', 'अमान्य सर्वर प्रतिक्रिया।');
         }
         render();
       };
@@ -399,12 +440,12 @@
         try {
           var data = typeof raw === 'string' ? JSON.parse(raw) : raw;
           if (!data || data.ok === false) {
-            state.error = (data && data.error) || 'Could not load messages.';
+            state.error = (data && data.error) || t('Could not load messages.', 'संदेश लोड नहीं हो सके।');
           } else {
             state.messages = Array.isArray(data.messages) ? data.messages : (Array.isArray(data.data) ? data.data : []);
           }
         } catch (e) {
-          state.error = 'Invalid server response.';
+          state.error = t('Invalid server response.', 'अमान्य सर्वर प्रतिक्रिया।');
         }
         render();
       };
@@ -414,7 +455,7 @@
         try {
           var data = typeof raw === 'string' ? JSON.parse(raw) : raw;
           if (!data || data.ok === false) {
-            showToast((data && data.error) || 'Failed to send message.');
+            showToast((data && data.error) || t('Failed to send message.', 'संदेश भेजना विफल रहा।'));
             return;
           }
           msgInput.value = '';

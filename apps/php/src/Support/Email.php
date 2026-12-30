@@ -56,7 +56,7 @@ final class Email
         $headers = [];
         $headers[] = 'From: ' . self::formatAddress($fromName, $from);
         $headers[] = 'Reply-To: ' . $from;
-        $headers[] = 'X-Mailer: AbhyasOS-PHP/' . PHP_VERSION;
+        $headers[] = 'X-Mailer: AbhyasOS';
         if ($isHtml) {
             $headers[] = 'MIME-Version: 1.0';
             $headers[] = 'Content-Type: text/html; charset=UTF-8';

@@ -231,7 +231,7 @@ if ($path === '/api' || str_starts_with($path, '/api/')) {
     }
 
     match (true) {
-        $method === 'GET' && $path === '/api/health' => Http::json(['ok' => true, 'service' => 'abhyasos-php', 'php' => PHP_VERSION]),
+        $method === 'GET' && $path === '/api/health' => Http::json(['ok' => true, 'service' => 'abhyasos-php']),
 
         // Notes, Taxonomy & Per-Class Offline Manifest
         $method === 'GET' && $path === '/api/subjects' => (new NotesController())->subjects(),
